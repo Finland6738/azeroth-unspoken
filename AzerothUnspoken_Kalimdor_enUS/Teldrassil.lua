@@ -1695,4 +1695,1176 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_teldrassil", [==[
 		"Rain's over. The leaves will be dripping on my neck for a good while yet, but I'll take it.",
 		"Done raining, by the look of it. Now the whole forest smells like it's just been washed.",
 	},
+	["tel.journey.w25.landfall.001"] = {
+		"comes down with a jolt that runs from heel to jaw, and sits a moment longer in the saddle before trusting {g:his|her} knees.",
+		"is set down on the sand harder than expected, and stays put in the saddle until the world stops sliding sideways.",
+		"feels the landing arrive all at once in the spine, and waits, hands still on the straps, for it to finish traveling upward.",
+	},
+	["tel.journey.w25.landfall.002"] = {
+		"The island came up out of the water slowly, first a dark line, then a green one, then far too much of it to take in at once.",
+		"Out on the water there was nothing, and then there was a shape, and the shape kept getting bigger until it was all there was.",
+		"A smudge on the rim of the water, then a smudge with edges, then bark. Coming in is a matter of the world filling in its details.",
+	},
+	["tel.journey.w25.landfall.003"] = {
+		"Every part of me arrived. I checked.",
+		"All limbs present. The hippogryph may take a bow.",
+		"Down, and in one piece. Several pieces would have made for a worse landing.",
+	},
+	["tel.journey.w25.landfall.004"] = {
+		"uncurls {g:his|her} fingers from the harness one by one, surprised by how hard they had been holding on.",
+		"lets go of the straps and flexes both hands, which have plainly been gripping far tighter than anyone admitted.",
+	},
+	["tel.journey.w25.landfall.005"] = {
+		"My legs still think they're folded around a saddle. They'll learn.",
+		"Standing feels like a trick I used to know. It's coming back to me.",
+		"The ground is very still. Suspiciously still, after all that swaying.",
+	},
+	["tel.journey.w25.landfall.006"] = {
+		"feels the last wingbeat stir the sand into small ridges around {g:his|her} boots, then the air goes slack and quiet.",
+		"steps off as the wings fold, and the fine sand blown up by the landing settles over {g:his|her} boots like flour.",
+		"watches the grit thrown up by the touch-down drift back to the beach in a slow, glittering haze, a few grains at a time catching the light.",
+	},
+	["tel.journey.w25.landfall.007"] = {
+		"Before the island, the tree. It stood up out of the horizon well before there was any shore beneath it, as if it didn't need one.",
+		"I saw the trunk first, rising from a sea that seemed to have nothing to hold it up. The land under it showed itself only at the end.",
+	},
+	["tel.journey.w25.landfall.008"] = {
+		"dismounts with more dignity than the landing deserved, and brushes a feather off {g:his|her} sleeve as if it had never been there.",
+		"climbs down and straightens {g:his|her} clothes with great care, as though the last minute of wobbling had happened to someone else.",
+	},
+	["tel.journey.w25.landfall.009"] = {
+		"In the last stretch the water turned from deep blue to green, then to pale sand showing through. That was how I knew we were close.",
+		"The color of the water told me first: dark, then green, then so clear I could count the ripples on the bottom.",
+		"Near the end the sea gave up its depth all at once. One moment it was a dark floor, the next I could see weed swaying under us.",
+	},
+	["tel.journey.w25.landfall.010"] = {
+		"Thank you. That's quite enough sky for one sitting.",
+		"Lovely flight. I'll be over here, holding very still for a bit.",
+	},
+	["tel.journey.w25.landfall.011"] = {
+		"rocks forward as the hippogryph's hooves find the ground: a skip, a second skip, then a scrape through the sand before it stops.",
+		"rides out the landing as a string of hops along the beach, each lower than the last, until the beast stands and shakes itself.",
+		"is jolted forward as the front hooves dig in and the hind ones follow a heartbeat later, ploughing two furrows in the sand.",
+	},
+	["tel.journey.w25.landfall.012"] = {
+		"I will say this for landing on sand: it forgives. My knees, less so.",
+		"Sand is the kindest thing to come down on, and still my knees filed a complaint.",
+	},
+	["tel.journey.w25.landfall.013"] = {
+		"stands still while the rush of the flight drains out of {g:his|her} ears, and the first thing to fill the gap is the hiss of foam on sand.",
+		"waits for the roar of the wind to leave {g:his|her} head; what replaces it is small and close, water shifting pebbles at the edge.",
+		"hears the ringing of the air fade little by little, until a single gull somewhere along the beach is the loudest thing left.",
+	},
+	["tel.journey.w25.landfall.014"] = {
+		"Arriving by air means arriving all at once. No road to warm up on; just the sea, and then this.",
+		"There's no getting used to a place slowly when you come in on wings. One moment it's a smudge, the next you're standing in it.",
+		"On foot a place comes at you a field and a hedge at a time. From the saddle it simply appears, and asks you to keep up.",
+	},
+	["tel.journey.w25.landfall.015"] = {
+		"checks {g:his|her} belt and pockets by touch, one after another, the way travelers do after anything that shakes.",
+		"pats down {g:his|her} pack to make sure nothing stayed behind in the air, and seems faintly surprised that nothing did.",
+	},
+	["tel.journey.w25.landfall.016"] = {
+		"Remind me: was it the sand that rushed up, or was it us going down?",
+		"The ground came up to meet me. Very kind of it, if a touch eager.",
+	},
+	["tel.journey.w25.landfall.017"] = {
+		"Out there everything was blue and moving. Here everything is green and brown and stays where it's put. My eyes need a moment for the change.",
+		"The flight was all water and glare. Now there's bark, moss, wooden roofs, and my eyes don't know which to settle on.",
+	},
+	["tel.journey.w25.landfall.018"] = {
+		"stamps once, then twice, testing the beach like a plank that might give.",
+		"taps a heel against the packed sand, as if the ground needed to prove itself before being trusted with the rest.",
+	},
+	["tel.journey.w25.landfall.019"] = {
+		"From out on the water the tree looked like the mast of a ship too big to sail. Only near the end did the hull turn into an island.",
+		"A mast with a green sail, I thought at first. Then the island rose under it, and the mast became a trunk, and the sail became a forest.",
+		"For most of the approach I couldn't decide what I was looking at: a pillar, a mast, a column of smoke gone green. Only the sand settled it.",
+	},
+	["tel.journey.w25.landfall.020"] = {
+		"slides down the hippogryph's flank rather than stepping, and lands in a crouch that might, from a distance, pass for style.",
+		"half climbs, half drops from the saddle, and turns the stumble into a deliberate-looking stretch.",
+	},
+	["tel.journey.w25.landfall.021"] = {
+		"A long flight, and the sea all the way. My eyes are full of blue; it'll take a while for the green to get in.",
+		"So much water passed under me that the sand feels like a rumor. I keep expecting it to roll.",
+	},
+	["tel.journey.w25.landfall.022"] = {
+		"climbs down after the long crossing in stages, as if each joint had to be asked separately.",
+		"unfolds from the saddle stiffly at the end of a long flight: one knee, then the back, then the neck, last of all.",
+	},
+	["tel.journey.w25.landfall.023"] = {
+		"That went on a while. I believe I've earned a sit on something that doesn't flap.",
+		"My back has taken the shape of a saddle. It may decide to keep it.",
+	},
+	["tel.journey.w25.landfall.024"] = {
+		"Long enough over the water that I started naming the waves. It's a relief to look at something that doesn't change.",
+		"That was a great deal of sea. Here is a tree that will still be in the same place tomorrow, and I find that comforting.",
+	},
+	["tel.journey.w25.landfall.025"] = {
+		"comes down in the dark onto pale sand that the moon turns almost white, and the village lanterns glow violet among the roots.",
+		"lands by moonlight, the beach a silver strip, the water black behind and soft lights hanging in the village ahead.",
+	},
+	["tel.journey.w25.landfall.026"] = {
+		"Dawn found the island before I did. By the time we touched the sand, the first light was already sliding down the bark toward the water.",
+		"We came in with the dawn behind us, and the tree caught it high up first, well before any of it reached the beach.",
+	},
+	["tel.journey.w25.landfall.027"] = {
+		"lands on sand pocked by the rain, and hurries in under the roots, where the drops come down slower and fatter from far above.",
+		"drops onto the beach wet through, rain running off the feathers ahead, and makes for the nearest overhang of root.",
+	},
+	["tel.journey.w25.landfall.028"] = {
+		"Wet from above, wet from below. The sea and the rain came to an agreement.",
+		"Swimming would have been drier. Possibly quicker, too.",
+	},
+	["tel.journey.w25.landfall.029"] = {
+		"There. Good landing. I'd clap, but I'm still holding on.",
+		"Thank you, friend. Go and have your fish, or whatever it is you eat.",
+	},
+	["tel.journey.w25.landfall.030"] = {
+		"rides the last low swoop over the shallows with the water near enough to touch, then the sand, then stillness.",
+		"holds on as the hippogryph flares its wings in the final moment, the whole beast braking against the air, before the hooves bite sand.",
+	},
+	["tel.journey.w25.landfall.031"] = {
+		"I've decided I like landings best. Not for the landing. For what comes after it, which is not flying.",
+		"Of the whole flight, my favorite part is this one: the part where it's over and nobody needs me to hold on.",
+	},
+	["tel.journey.w25.liftwing.001"] = {
+		"climbs past a root as broad as a road, its bark crusted white with salt where the waves reach, and then the root is below and behind.",
+		"rises alongside a great root slick with weed at the waterline, close enough to see the shells clinging to it, then clears it all at once.",
+	},
+	["tel.journey.w25.liftwing.002"] = {
+		"The village shrinks to a handful of roofs. The tree doesn't shrink at all; it just gets harder to believe.",
+		"Rut'theran is already a toy village, all curved roofs and tiny lamps. The tree behind it isn't any smaller for my going.",
+		"The tree doesn't get any smaller as I climb. Everything else does, politely, as if making room for it.",
+	},
+	["tel.journey.w25.liftwing.003"] = {
+		"sees the pier pass beneath, a thin brown stroke on the green water, with someone at the end of it no bigger than a pin.",
+		"looks down at the pier as it slides by, its posts and boards shrinking to a line someone drew on the water.",
+	},
+	["tel.journey.w25.liftwing.004"] = {
+		"From this height I can see that it's the island hanging onto the tree, not the other way round: a little skirt of sand and rock around a giant's ankle.",
+		"The island is barely an island at all from up here: a fringe of shore around the tree's foot, as if the ground had gathered there for shelter.",
+		"Whole, the island is a rim of sand with a giant standing on it. I'd always pictured it the other way round.",
+	},
+	["tel.journey.w25.liftwing.005"] = {
+		"Still enormous. I was hoping it would look reasonable from up here.",
+		"Nope. Even from up here it's too big.",
+	},
+	["tel.journey.w25.liftwing.006"] = {
+		"feels the air change as the hippogryph clears the shelter of the roots: still and mild one moment, then a cold shove from the open sea.",
+		"takes the first gust full on the moment the climb rises above the roots, where the sheltered air ends and the sea wind begins.",
+	},
+	["tel.journey.w25.liftwing.007"] = {
+		"Seen from above, the roots braid down into the shallows, and the water between them is a dozen different greens.",
+		"Between the roots the sea pools in pockets, each its own shade of green. From the ground I never noticed.",
+		"From above I can see the paths the tide takes between the roots, little channels worn smooth in the sand.",
+	},
+	["tel.journey.w25.liftwing.008"] = {
+		"climbs in a series of lurches, each stroke of the wings a stair that the hippogryph takes two at once.",
+		"rises in uneven heaves, as if the hippogryph were climbing a staircase only it can see.",
+	},
+	["tel.journey.w25.liftwing.009"] = {
+		"Strange to see how little ground the tree stands on. A rim of sand, some stone, and under the rest of it, the sea.",
+		"All that height, and from here it seems to stand on almost nothing: a scrap of beach and roots plunging into deep water.",
+		"A ring of foam, a strip of shore, then the deep. The biggest thing I've ever seen rests on almost nothing.",
+	},
+	["tel.journey.w25.liftwing.010"] = {
+		"watches the village dwindle into the folds of the roots until only its lamps show, and then not even those.",
+		"sees the violet roofs of Rut'theran fold into the shade between the roots, as if the tree were drawing a blanket over them.",
+	},
+	["tel.journey.w25.liftwing.011"] = {
+		"Up, up, up. That's it, good beast.",
+		"Higher. Good. Keep going.",
+	},
+	["tel.journey.w25.liftwing.012"] = {
+		"The tree goes on with its centuries whether I'm at its foot or out over the water. I find that restful, not sad.",
+		"My going doesn't register with something that old. That's not an insult; it's a kind of permission.",
+		"I'm a moment in the life of that tree, and a quick one. Strange how that makes leaving easier.",
+	},
+	["tel.journey.w25.liftwing.013"] = {
+		"watches the shoreline unfold as the flight climbs: a curve of pale sand, dark rocks, roots, then sand again, as if the island were writing the same word over and over.",
+		"follows the curve of the shore with {g:his|her} eyes, sand and stone and root in turn, until it bends out of sight behind the trunk.",
+	},
+	["tel.journey.w25.liftwing.014"] = {
+		"I walked all over that village and never once saw it whole. Took a hippogryph to manage it.",
+		"Funny: from the ground Rut'theran felt like a maze. From up here it's six roofs and a pier.",
+		"All my wrong turns down there, and from up here the whole village fits under my thumb.",
+	},
+	["tel.journey.w25.liftwing.015"] = {
+		"blinks hard as the climb carries {g:him|her} out of the tree's shade and into the bright open air above the water.",
+		"comes out of the shade of the roots into the open, and has to squint until {g:his|her} eyes catch up.",
+	},
+	["tel.journey.w25.liftwing.016"] = {
+		"Every kaldorei knows the tree from beneath. So few of us ever see it like this, from outside, all of it at once.",
+		"I've walked its roots and its high paths, and never seen it whole until the moment I leave it.",
+	},
+	["tel.journey.w25.liftwing.017"] = {
+		"feels the hippogryph level off once the roots are well below, its wingbeats lengthening into an easy, rolling rhythm.",
+		"settles as the climbing stops and the beast's stroke slows into something steady enough to sit on without thinking.",
+		"eases in the saddle once the hippogryph stops climbing and starts simply flying, the difference plain in every stroke.",
+	},
+	["tel.journey.w25.liftwing.018"] = {
+		"Wave to the tree, everyone. It won't wave back.",
+		"Goodbye, tree. You were very... tall. That's all I've got.",
+	},
+	["tel.journey.w25.liftwing.019"] = {
+		"My feet ache from the planks and the sand. Up here they hang free and have nothing more to do.",
+		"At last my legs have nothing to do. They dangle and are grateful.",
+		"No more planks, no more sand in my boots. Well, some sand in my boots.",
+	},
+	["tel.journey.w25.liftwing.020"] = {
+		"watches one great root run out under the water and fade into the green, and wonders how far it goes before it ends.",
+		"follows a root out past the shoreline until the sea swallows it, a dark shape growing fainter under the waves.",
+	},
+	["tel.journey.w25.liftwing.021"] = {
+		"Leaving at dusk, the island goes violet behind me, roots and roofs and all, as if dipped in the same dye.",
+		"The last light is on the tree's bark as I climb, a warm stripe sliding upward while the shore below goes dim.",
+	},
+	["tel.journey.w25.liftwing.022"] = {
+		"climbs into full daylight, the sun hot on {g:his|her} back and the sea below throwing it back in sheets.",
+		"rises from the roots into bright sun, and the hippogryph's shadow skims the water far below, small and quick.",
+	},
+	["tel.journey.w25.liftwing.023"] = {
+		"Islands are good for leaving. You always know exactly when you've gone.",
+		"With an island there's no doubt about the moment you leave: the sand ends, and that's it.",
+		"On an island, leaving has an edge you can see. I like that better than roads that just fade out.",
+	},
+	["tel.journey.w25.liftwing.024"] = {
+		"Higher than the roots now. That's farther than I'd ever climb on my own.",
+		"Look, we're above the roots already.",
+	},
+	["tel.journey.w25.liftwing.025"] = {
+		"goes quiet as the island turns slowly beneath the climbing flight, and does not look away from it until it is behind.",
+		"keeps {g:his|her} eyes on the island while it wheels below, the way one watches a friend's face at a parting.",
+		"keeps turning to look at the island as it dwindles, as though memorizing it for later.",
+	},
+	["tel.journey.w25.liftwing.026"] = {
+		"The hippogryph climbs as if it's late for something. I'm not, but I'm not about to argue with whoever has the wings.",
+		"Somebody is enjoying this. I think it's the hippogryph.",
+	},
+	["tel.journey.w25.liftwing.027"] = {
+		"rests a hand flat on the saddle and looks at the roots of the tree a while, with the stillness of someone taking leave of an elder.",
+		"turns in the saddle to keep the roots in view a little more, the way a kaldorei might look back at a sleeping elder.",
+	},
+	["tel.journey.w25.liftwing.028"] = {
+		"I take back everything I said about heights. Mostly.",
+		"Fine. Fine! This is fine. Higher is fine.",
+	},
+	["tel.journey.w25.liftwing.029"] = {
+		"keeps an eye on the beach falling away beneath: the footprints vanish first, the hippogryph's among them, then the beach itself thins to a line.",
+		"notes the tracks in the sand below blurring and vanishing as the climb steepens, and soon the whole beach is a pale ribbon.",
+	},
+	["tel.journey.w25.outbound.001"] = {
+		"feels the hippogryph gather itself on the perch, a coil of muscle under the saddle, and then the boards of Rut'theran are simply gone from beneath {g:him|her}.",
+		"grips the saddle as the hippogryph crouches, springs, and leaves the perch shaking behind it.",
+		"is lifted off the perch in one clean spring, the wood creaking under the hippogryph's hooves as it lets go.",
+	},
+	["tel.journey.w25.outbound.002"] = {
+		"Three wingbeats, and the village noise is already behind me. The fourth takes the voices too.",
+		"The first stroke of the wings lifts me off the boards; by the third, nobody on the perch could hear me if I called.",
+		"Up off the roost, and the noises of the village peel away from me one by one, like leaves from a branch in wind.",
+	},
+	["tel.journey.w25.outbound.003"] = {
+		"And up. No, don't look at me, look where you're going.",
+		"Off we go. Eyes forward, please; I'll do the looking down.",
+	},
+	["tel.journey.w25.outbound.004"] = {
+		"takes a second turn of the reins around {g:his|her} wrist as the perch drops away.",
+		"tucks a loose strap under {g:his|her} knee in the last moment before the perch falls behind, then forgets it entirely.",
+	},
+	["tel.journey.w25.outbound.005"] = {
+		"I always mean to say a proper farewell to a place before leaving. Then the wings open, and the moment is spent.",
+		"There was something I meant to tell someone in the village. It will keep; it has to, now.",
+		"No time for goodbyes. The beast decides when we leave, and it has decided.",
+	},
+	["tel.journey.w25.outbound.006"] = {
+		"leaves a scatter of sand behind on the perch as the hippogryph kicks off, its hooves drumming once on the wood.",
+		"is airborne in a single lurch; behind, a little sand sifts down between the planks of the roost.",
+	},
+	["tel.journey.w25.outbound.007"] = {
+		"Every time the beast jumps, some old part of me insists we're falling. It takes about four wingbeats to be argued out of it.",
+		"My stomach stays on the perch for a moment after the rest of me leaves. It always catches up, grumbling.",
+		"Each takeoff, the same lurch and the same silly thought: this is it, we're going in the water. Then we don't.",
+	},
+	["tel.journey.w25.outbound.008"] = {
+		"Farewell, Rut'theran. Keep the lanterns lit.",
+		"Off I go. Mind the pier for me, all of you.",
+	},
+	["tel.journey.w25.outbound.009"] = {
+		"watches a figure on the pier lift a hand, and lifts one back before the distance makes it pointless.",
+		"catches someone on the pier following the flight with their eyes, and holds the look until the face is only a speck.",
+		"trades a nod with a stranger on the pier as the hippogryph passes over, two people who will not meet again and both know it.",
+	},
+	["tel.journey.w25.outbound.010"] = {
+		"Leaving this tree feels less like leaving a place than like tiptoeing out of a room where someone very old is asleep.",
+		"Only now, above the water, do I notice how quietly I'd been walking down there. As if the tree might wake.",
+		"The tree doesn't watch me go. I'm almost sure of that. Almost.",
+	},
+	["tel.journey.w25.outbound.011"] = {
+		"Did I pay the innkeeper? I think I paid the innkeeper.",
+		"Hold on, did I leave my... no. Never mind. Fly.",
+	},
+	["tel.journey.w25.outbound.012"] = {
+		"pulls {g:his|her} hood tight as the first gust off the water finds the gap at {g:his|her} collar.",
+		"hunches against the cold that comes up off the water the moment the perch is left behind.",
+	},
+	["tel.journey.w25.outbound.013"] = {
+		"No more roads for a while. Someone else does the steering, and all I have to do is not let go.",
+		"For once the way is not mine to choose. I hold on, and the beast knows the rest.",
+		"Somebody else's wings, somebody else's sense of direction. All I bring is my weight and my trust.",
+	},
+	["tel.journey.w25.outbound.014"] = {
+		"makes a small, undignified sound as the hippogryph dips a little before it climbs, and pretends afterward that it was a cough.",
+		"lets out a yelp at the first drop of the wings, then clears {g:his|her} throat as though nothing happened.",
+	},
+	["tel.journey.w25.outbound.015"] = {
+		"I leave the tree the way one leaves a parent's side: glad of the road, and a little ashamed of being glad.",
+		"Every flight off the island pulls the same thread in me. Teldrassil lets us go; it never quite lets go of us.",
+	},
+	["tel.journey.w25.outbound.016"] = {
+		"settles {g:his|her} weight back as the hippogryph tilts upward, knees tight, and the village slides under its belly.",
+		"leans into the climb, knees pressed to the beast's flanks, while the roofs of Rut'theran slip under it and out behind.",
+	},
+	["tel.journey.w25.outbound.017"] = {
+		"My hands always grip too hard for the first minute. Then they remember the saddle won't throw me, and ease off on their own.",
+		"Knuckles white, as ever, until the hippogryph finds its rhythm. Then my fingers loosen without asking me.",
+		"I've flown often enough to know better, and still my fingers lock onto the saddle as if it owed them money.",
+	},
+	["tel.journey.w25.outbound.018"] = {
+		"Easy, there. There's sky enough for both of us.",
+		"No hurry, friend. Find your stroke.",
+	},
+	["tel.journey.w25.outbound.019"] = {
+		"hears the last of the village go: a shutter, a call, a laugh, each thinner than the one before, then only wind and wings.",
+		"listens to Rut'theran fall silent behind, sound by sound, until nothing is left of it but the creak of the saddle.",
+		"hears the surf under the pier, then only the surf, then not even that, as the climb takes {g:him|her} into the noise of the wind itself.",
+	},
+	["tel.journey.w25.outbound.020"] = {
+		"A leaf from the village has ridden up with me, stuck to my sleeve. It's going to be very confused later.",
+		"There's a leaf caught in my collar, a stowaway from the roost. I don't have the heart to throw it overboard.",
+	},
+	["tel.journey.w25.outbound.021"] = {
+		"rises out of the lantern glow of Rut'theran into the night, and below, the lamps of the village shrink to a cluster of violet sparks.",
+		"climbs away from the village in the dark, its few lights pooling small and purple at the foot of the roots.",
+	},
+	["tel.journey.w25.outbound.022"] = {
+		"Whatever I came to this island for is done, or done enough. The rest can stay down there with the sand.",
+		"I'm leaving with my business here finished, or near enough to finished that the sea can have the rest.",
+		"Nothing left undone that can't wait. That's as close to finished as anyone gets.",
+	},
+	["tel.journey.w25.outbound.023"] = {
+		"If anyone asks, I was never afraid of heights. Write that down.",
+		"I'm perfectly calm. This is my calm face.",
+	},
+	["tel.journey.w25.outbound.024"] = {
+		"ducks as the hippogryph's wing sweeps up past {g:his|her} shoulder on the first stroke, close enough to ruffle {g:his|her} hair.",
+		"flinches from the great wing rising beside {g:him|her}, then laughs at {g:himself|herself} as it falls in a slow beat.",
+	},
+	["tel.journey.w25.outbound.025"] = {
+		"I'll remember the island by small things: the creak of the pier boards, the color of the roofs, a gull that wouldn't move off a post.",
+		"What stays with me isn't the tree. It's a bent nail on the pier, a lamp with a cracked shade, a gull that owned one post.",
+		"I'll forget the big things first, I know it. It's the smell of the wet planks I'll keep.",
+	},
+	["tel.journey.w25.outbound.026"] = {
+		"pats a pocket, then another, with the sudden look of someone who has left something on the island, then gives up with a shrug.",
+		"checks {g:his|her} belt and bags in quick order as the perch falls away, and seems satisfied, or at least resigned.",
+	},
+	["tel.journey.w25.outbound.027"] = {
+		"The roots will keep the shore while I'm away. They kept it before I was born; they'll keep it after.",
+		"Whatever I meet out there, this tree will stand where I left it. That's the gift of being kaldorei: one fixed thing.",
+	},
+	["tel.journey.w25.outbound.028"] = {
+		"Bye, roofs! Bye, pier! Bye, very large tree!",
+		"Goodbye, Rut'theran. You were small and kind.",
+	},
+	["tel.journey.w25.outbound.029"] = {
+		"Night flights off the island are the quietest thing I know. The village lamps below, a few stars above, and wings in between.",
+		"In the dark the sea is just a deeper dark, and the only sign of it is the hush of surf fading behind me.",
+	},
+	["tel.journey.w25.outbound.030"] = {
+		"Hup! There. Wasn't so hard, was it?",
+		"And that's the ground gone. Lovely.",
+	},
+	["tel.journey.w25.outbound.031"] = {
+		"I never know what to do with my face when I leave a place. Up here, at least, nobody's watching it.",
+		"Leaving always makes me a little solemn, then a little silly. The hippogryph gets the silly part.",
+	},
+	["tel.journey.w25.perch.001"] = {
+		"sees the keeper give the beast's neck one last pat and step back, and the hippogryph takes that as all the permission it needs.",
+		"catches the keeper's small gesture, a palm laid flat on the feathered neck and lifted away, and the beast leaves the roost at once.",
+		"feels the hippogryph wait for the hand on its neck to lift; the instant it does, they are in the air.",
+	},
+	["tel.journey.w25.perch.002"] = {
+		"The keeper whispered something into the feathers by its ear before we went. Not to me. I'd give a good deal to know what.",
+		"A word in the hippogryph's ear, too low to catch, and then the push-off. Whatever was said, the beast understood it better than I would have.",
+		"For each beast there's a word, said close and quiet at the edge of the perch. I've never once caught one.",
+	},
+	["tel.journey.w25.perch.003"] = {
+		"notices the other hippogryphs on the roost turn their heads in a row to watch one of their own go, like idlers leaning on a fence.",
+		"is watched off the perch by a whole row of feathered heads, turning together, judging the launch.",
+	},
+	["tel.journey.w25.perch.004"] = {
+		"Thank the keeper for me! I forgot, and now I'm rather too high up to come back and do it.",
+		"Thanks for the saddle! And the bird! I'll shout the rest from up here!",
+	},
+	["tel.journey.w25.perch.005"] = {
+		"The edge of the perch is worn pale where hooves push off. Countless departures, and the wood remembers every one.",
+		"There's a dip in the planks at the launching edge, smoothed by hooves. I add my small share to it.",
+		"The launching board is scuffed down to a pale hollow. Generations of hooves did that, one push after another.",
+	},
+	["tel.journey.w25.perch.006"] = {
+		"leaves the roost just as the keeper turns away to the next beast, brush already in hand.",
+		"glances down once: the keeper is already busy with another hippogryph, combing out its wing as if this flight had never happened.",
+		"sees, as the beast clears the edge, the launching board already being swept for whoever comes next.",
+	},
+	["tel.journey.w25.perch.007"] = {
+		"The keeper's routine never changes: girth, eye, a word, a step back. I've started counting along, like a charm.",
+		"First the girth is checked, then the beast's eye, then one quiet word. Only then the step away. I wait for that step.",
+		"Four things before every flight from here, always in the same order. By the fourth I've stopped being nervous. Mostly.",
+	},
+	["tel.journey.w25.perch.008"] = {
+		"hears a feed bucket rattle somewhere on the roost below; every feathered head turns toward it, none toward the departing rider.",
+		"takes off to the sound of a pail being set down on the perch, which interests the other hippogryphs a great deal more than {g:his|her} going.",
+		"is barely off the boards when someone below rattles a bucket, and the whole roost forgets {g:him|her} at once.",
+	},
+	["tel.journey.w25.perch.009"] = {
+		"Ready. Truly. Don't let it know I'm lying.",
+		"I'm perfectly calm. Please nobody tell the bird otherwise.",
+	},
+	["tel.journey.w25.perch.010"] = {
+		"leaves the roost by lantern light; below, a lamp on the perch swings once in farewell and shrinks to a spark.",
+		"rises off the perch into the dark, the village lanterns spread out underneath like embers on a hearth.",
+		"trusts the beast to launch without hesitation into the night air, with eyes far better than {g:his|her} own.",
+	},
+	["tel.journey.w25.perch.011"] = {
+		"The rain beads on the hippogryph's feathers and rolls straight off. On me it doesn't roll anywhere. It moves in.",
+		"Feathers shed rain. Cloaks drink it. The beast is dry and I'm the sponge on its back.",
+	},
+	["tel.journey.w25.perch.012"] = {
+		"leaves at first light with a hippogryph that has plainly been awake and fidgeting since well before anyone else, and goes off the perch with a shriek of pure delight.",
+		"senses the beast's eagerness in the early light; it hardly waits for the keeper's step back before it leaps.",
+	},
+	["tel.journey.w25.perch.013"] = {
+		"The keeper never wishes anyone luck. Just a nod, as if luck were for people who hadn't checked their buckles.",
+		"No farewell from the roost, only a nod at the harness. Around here, that counts as a blessing.",
+		"I looked back for a wave. The keeper was watching the beast's wings, not me. Quite right.",
+	},
+	["tel.journey.w25.perch.014"] = {
+		"finds the keeper there before the hooves have stopped, one hand on the bridle and a single low word, and the beast goes still.",
+		"barely has time to sit up before the bridle is taken in hand, and a quiet voice coaxes the hippogryph down from the flight.",
+		"sees the keeper step in close as the beast settles, a hand on its neck, and the last of the wildness goes out of it.",
+	},
+	["tel.journey.w25.perch.015"] = {
+		"The keeper looks the beast over first and me second, and only the beast gets the smile. Fair enough. It did the work.",
+		"I get a glance. The hippogryph gets a careful look, a stroke and a soft word. I know my place in this partnership.",
+		"Somebody asks after the beast before anybody asks after me. That's how it should be here, and I find I don't mind.",
+	},
+	["tel.journey.w25.perch.016"] = {
+		"stands aside while the keeper checks the hippogryph's legs one by one, lifting each hoof like a farrier.",
+		"watches the keeper crouch and run careful hands down each of the beast's legs, then lift a hoof to look at it against the light.",
+	},
+	["tel.journey.w25.perch.017"] = {
+		"The keeper's fingers run the length of each wing, feeling for a split quill. None. Then I get looked over too, much faster.",
+		"Every landing ends with an inspection. The wings first, quill by quill. Me last, and briefly, from a distance.",
+		"A broken feather would ground it for weeks, I'm told. So each wing is read like a ledger before anything else.",
+	},
+	["tel.journey.w25.perch.018"] = {
+		"It flew well. Tell it I said so; it won't take it from me.",
+		"Good beast, that. Give it something nice from the bucket, would you?",
+	},
+	["tel.journey.w25.perch.019"] = {
+		"hears the hippogryphs on the roost greet the returning beast with low, clucking calls, and it answers each of them on the way to its place.",
+		"steps off as a soft chorus rises from the perch: the other hippogryphs, muttering at the one that has just come down.",
+		"notices the beasts on the roost lean toward the new arrival and touch beaks with it, one after another, like neighbors at a gate.",
+	},
+	["tel.journey.w25.perch.020"] = {
+		"A bucket is waiting by the perch, and the hippogryph knew it was there from high up. I could tell by the landing.",
+		"It landed fast and walked off faster. Something on that roost smells better than I do.",
+		"Something rattled on the roost as we came in, and I swear the beast doubled its speed for the last stretch.",
+	},
+	["tel.journey.w25.perch.021"] = {
+		"steps clear as the keeper begins brushing the sand and grit off the beast's flank in broad, even strokes, the rider already forgotten.",
+		"lingers a moment to watch the hippogryph being rubbed down, the brush working along its feathers the way they lie.",
+		"is left standing while a stiff brush goes to work on the beast's flanks, and nobody seems to expect {g:him|her} to do anything but leave.",
+	},
+	["tel.journey.w25.perch.022"] = {
+		"A greeting in our own tongue, quietly, from the keeper seeing to the beast. One phrase, and the shore under my boots feels like ours.",
+		"Down from the saddle, and a soft word of Darnassian from the roost. I hadn't known I was waiting for it.",
+	},
+	["tel.journey.w25.perch.023"] = {
+		"comes down into a pool of lamplight held up beside the perch, and the hippogryph's eyes flash gold in it before the beast settles.",
+		"lands in the dark by the roost, where a single lantern is lifted high to show the last few feet.",
+		"steps off into the night air of the roost, the beasts on their perches nothing but shapes and the soft glint of watching eyes.",
+	},
+	["tel.journey.w25.perch.024"] = {
+		"Same beast as the last time? It's giving me the same look.",
+		"Don't tell me. It remembers me. That expression is not affection.",
+	},
+	["tel.journey.w25.perch.025"] = {
+		"The roost after a flight smells of warm feathers, oiled leather and something sharp and green that gets rubbed into the beaks.",
+		"Feathers, leather oil, damp straw. The smell of the perch reaches me before my legs are back under me.",
+		"There's a green salve smell about the roost, the keeper's work on cracked beaks and sore hooves. I'd know it anywhere now.",
+	},
+	["tel.journey.w25.perch.026"] = {
+		"The hippogryph's first act on the ground was a full shake in the rain, aimed, I swear, at me. I was already soaked. It wanted to be sure.",
+		"Rain on the roost, and a wet bird shaking itself an arm's length away. There's no dry spot left on me to ruin.",
+	},
+	["tel.journey.w25.plumage.001"] = {
+		"feels the hippogryph rouse every feather at once, a shiver from crest to tail, and then the perch is gone from under them.",
+		"sits through the great ruffle the beast always gives before a leap, every feather lifting and falling flat, and then they are off.",
+		"rides out the shudder that runs down the hippogryph's back as it fluffs itself up, then drops with it off the edge of the roost.",
+	},
+	["tel.journey.w25.plumage.002"] = {
+		"I always forget the antlers until the first turn, when a tine sweeps past a hand's width from my ear.",
+		"Antlers. On a bird. Every time we bank I'm reminded of them by something sharp passing very close to my face.",
+		"The beast turns its head to test the air, and its antlers trim it a finger's length from my nose.",
+	},
+	["tel.journey.w25.plumage.003"] = {
+		"Mind the antlers, mind the... fine, you mind them. You've had them longer.",
+		"Easy with the head! Those antlers are the sharpest thing up here, and they're right by my ear.",
+	},
+	["tel.journey.w25.plumage.004"] = {
+		"rides three drumming strides along the boards of the roost, then a fourth that finds nothing at all.",
+		"counts the hippogryph's hoofbeats along the perch, one, two, three, and on the fourth there is only air beneath them.",
+		"hears the hooves strike the planks hard and fast, a run-up like a horse at a fence, before the wings take over.",
+	},
+	["tel.journey.w25.plumage.005"] = {
+		"The feathers under my palms lie layered like roof shingles. The wind can't get between them. My fingers keep trying.",
+		"Under my hands the plumage is dry, close and warm, every feather overlapping the next: a roof that flies.",
+		"I bury my fingers in the neck feathers as we climb, and find them warmer the deeper I go.",
+	},
+	["tel.journey.w25.plumage.006"] = {
+		"Before the leap it turned its whole head sideways to look at me with one amber eye. Checking the cargo, I suppose.",
+		"One round eye fixed on me, unblinking, as it stepped to the edge. Then it decided I would do, and jumped.",
+		"It gave me a slow, thorough look over its shoulder before leaving the boards. I've had warmer welcomes from bankers.",
+	},
+	["tel.journey.w25.plumage.007"] = {
+		"lets the hippogryph nibble once at a loose strap with the tip of its beak; satisfied, or bored, it spreads its wings and goes.",
+		"waits while the beast tests a buckle with its beak, judges the saddle fast enough, and throws itself off the roost.",
+	},
+	["tel.journey.w25.plumage.008"] = {
+		"This one has opinions. It left the perch a moment before I was ready, purely to make a point.",
+		"It went while I was still settling, and I'd wager it did so on purpose. Proud animals do not like to be kept waiting.",
+		"I hadn't finished getting comfortable. The hippogryph had finished waiting. Its vote counted more.",
+	},
+	["tel.journey.w25.plumage.009"] = {
+		"Yes, yes, you're very beautiful. Everyone on the roost agrees. Now fly.",
+		"Easy, proud thing. I know you're the best of them. Show me.",
+	},
+	["tel.journey.w25.plumage.010"] = {
+		"ducks as the wings open wider than the roost itself, tips brushing its posts, and the first downstroke lifts a puff of loose down from the boards.",
+		"sees the wings unfold to their full span, longer than the perch is wide, before the first great stroke pulls them up and out.",
+		"keeps low in the saddle while the hippogryph spreads its wings; at the first beat, dust and stray down whirl off the planks below.",
+	},
+	["tel.journey.w25.plumage.011"] = {
+		"It must be molting. Every wingbeat sheds a little puff of down behind us, as if we were leaving a trail to find our way back.",
+		"Down drifts off the beast with each stroke and swirls in our wake. If this keeps up, the keeper will have to knit it a coat.",
+	},
+	["tel.journey.w25.plumage.012"] = {
+		"My people have ridden these beasts for longer than most kingdoms have stood. None of that history helps my stomach on the first drop.",
+		"Kaldorei and hippogryphs: an old friendship, the elders say. The friendship does not extend to a gentle start.",
+		"The first lurch off the perch still catches me, after all the hippogryphs I've known. Some things a kaldorei never stops feeling.",
+	},
+	["tel.journey.w25.plumage.013"] = {
+		"flinches at the call the hippogryph gives as it leaves the roost, high and ringing, and the others on the perch answer it one by one.",
+		"hears the beast cry out as it launches, and the hippogryphs left behind take up the cry, one voice after another.",
+	},
+	["tel.journey.w25.plumage.014"] = {
+		"Under the saddle I can feel the great chest muscles bunch and pull with each stroke, like rowing, only upward.",
+		"Every wingbeat starts somewhere under my knees: a heave of muscle, then the lift. I'm sitting right on top of the work.",
+		"Its back keeps a rhythm: the heave, the pull, the glide. My body learns it before my head does.",
+	},
+	["tel.journey.w25.plumage.015"] = {
+		"feels the hippogryph come down hind hooves first, then front, a two-beat stop that jolts up through the saddle.",
+		"rocks forward as the beast lands, back hooves and then fore, the jar of it running up the spine and out through the teeth.",
+		"is pitched gently forward as the hooves bite into the ground one pair after the other, and the wings flare a last time to brake.",
+	},
+	["tel.journey.w25.plumage.016"] = {
+		"The moment I'm off, it shakes itself from beak to tail and every feather drops back exactly where it belongs. I'd pay to rearrange myself that neatly.",
+		"One good shake and the beast looks freshly groomed. I look like something dragged here by the collar.",
+		"It ruffles, settles, and is perfect. I run a hand through my hair and make things worse.",
+	},
+	["tel.journey.w25.plumage.017"] = {
+		"Thank you. No, you can't have my hat.",
+		"Lovely flight. Now let go of my sleeve, please; it isn't food.",
+	},
+	["tel.journey.w25.plumage.018"] = {
+		"is nudged in the shoulder by the flat of the hippogryph's antlers, which may be thanks, or may be a hint to move along.",
+		"gets a firm push from the beast's antlered head as soon as {g:his|her} boots touch the ground, and steps aside as told.",
+		"feels a feathered head press against {g:his|her} back, hard enough to move {g:him|her} a step toward the path.",
+	},
+	["tel.journey.w25.plumage.019"] = {
+		"The outer feathers are cold from the high air. Underneath, when I lay my palm flat, the body is as warm as a loaf from the oven.",
+		"Cold on top, warm below: I keep my hand on its flank a moment longer than I need to.",
+		"The chill of the flight sits on the tips of its feathers. A finger's depth down, the beast is warm as a hearthstone.",
+	},
+	["tel.journey.w25.plumage.020"] = {
+		"It started preening before I'd even found my feet, as if carrying me had mussed it beyond bearing.",
+		"The beast is already combing its wing with its beak, very pointedly, right where my knee was.",
+		"Out of the saddle, and it sets about tidying every feather I touched. I try not to take it personally.",
+	},
+	["tel.journey.w25.plumage.021"] = {
+		"looks down at the landing ground: sharp, neat hoofprints in the sand, and beside them {g:his|her} own boots, clumsier.",
+		"notices how cleanly the hippogryph's hooves cut the ground where it came down, and how badly {g:his|her} own boots smudge them.",
+	},
+	["tel.journey.w25.plumage.022"] = {
+		"You fly like a dream and land like a sack of turnips. I say that with love.",
+		"Gentle as a feather up there. Down here, less so. My teeth noticed.",
+		"Perfect flight. The landing, we'll discuss in private.",
+	},
+	["tel.journey.w25.plumage.023"] = {
+		"watches the hippogryph stand with beak open and sides heaving after the landing, feathers lifted to let the heat out.",
+		"waits while the beast cools itself, wings half open and beak agape the way birds do, before it will let itself be led.",
+	},
+	["tel.journey.w25.plumage.024"] = {
+		"It went straight for the water trough without a backward look. Fair. I'd do the same, with ale.",
+		"No goodbye from the hippogryph, only the sound of it drinking deep. Honest creature.",
+		"The trough first, the rider never. I know exactly where I stand.",
+	},
+	["tel.journey.w25.plumage.025"] = {
+		"It's tired too, after all that way. The wingtips droop as it walks back to the perch, and I like it better for that.",
+		"A long flight shows on the beast as well: a slower step, wings carried low and loose. We earned our rest together.",
+	},
+	["tel.journey.w25.plumage.026"] = {
+		"Up close, now that I'm standing, its eyes don't look like a bird's at all: deep, ringed, patient. It looks at me as if it remembered every rider before me.",
+		"It holds my gaze for a moment after I climb down. There's something old in that look, older than any saddle.",
+		"A hippogryph's eye, seen from the ground, is a dark pool with a gold rim. I look away first. I always do.",
+	},
+	["tel.journey.w25.plumage.027"] = {
+		"rests {g:his|her} brow briefly against the hippogryph's neck after dismounting, a kaldorei thanks, and the beast holds still for it.",
+		"lays a palm on the beast's breast and murmurs in Darnassian, and the hippogryph lowers its head to listen, as these creatures do for their own people.",
+	},
+	["tel.journey.w25.plumage.028"] = {
+		"pats the beast's neck by way of thanks, and the hippogryph, being proud, pretends not to have noticed.",
+		"offers the hippogryph a grateful scratch under the beak; it permits this exactly until it grows bored, then turns away.",
+		"says a quiet thank-you to the beast, which stares out over the water as though it had never met {g:him|her} in its life.",
+	},
+	["tel.journey.w25.rootward.001"] = {
+		"walks up from the waterline into the first shade of the roots, and the light changes color around {g:him|her}, sea-bright to a dim, leafy green.",
+		"leaves the open beach behind in a dozen paces and passes into the shade of the great roots, where the light turns soft and green.",
+		"crosses the line where glare becomes shade, a step that feels like going indoors, though nothing overhead but wood and leaves makes the roof.",
+	},
+	["tel.journey.w25.rootward.002"] = {
+		"Up close the trunk isn't a trunk at all. It's a country of ridges and gullies, with moss growing in the valleys.",
+		"Near enough to touch, the bark stops being bark. It's cliffs and canyons, small ones, and somewhere in them a beetle going about its business.",
+		"I can't see the tree from here. I can see one furrow of it, deep enough to hide my arm, and that's plenty to be going on with.",
+	},
+	["tel.journey.w25.rootward.003"] = {
+		"nods to a Sentinel at her post beside the path; she answers with the smallest tilt of the head, eyes already back on the water.",
+		"passes a Sentinel standing watch near the roost, who gives the new arrival one measured glance and leaves it at that.",
+	},
+	["tel.journey.w25.rootward.004"] = {
+		"Somebody planted this. I keep coming back to that. Somebody dug a hole, and this is what came up.",
+		"It's a tree. A planted tree. There was a first green shoot of it once, and somebody watered it.",
+	},
+	["tel.journey.w25.rootward.005"] = {
+		"Now, where does a traveler find a bench around here?",
+		"First things first: somewhere to sit that isn't moving.",
+	},
+	["tel.journey.w25.rootward.006"] = {
+		"follows a root down to where it enters the sea, ringed with weed and small white shells as far up as the tide reaches.",
+		"rests a hand on a root as thick as a house where it sinks into the shallows, its skin crusted with shells below the tideline.",
+	},
+	["tel.journey.w25.rootward.007"] = {
+		"Far overhead the leaves are moving, and the sound reaches the beach late and faint, like a crowd whispering in another room.",
+		"There's a hush coming down from above: leaves too high to see, talking among themselves.",
+		"Something rustles very far up, and by the time it gets down to me it's hardly a sound at all, more a change in the quiet.",
+	},
+	["tel.journey.w25.rootward.008"] = {
+		"picks out the path leading inland between the roots and sets off on it at an unhurried pace, still finding {g:his|her} land legs.",
+		"turns away from the beach toward the village paths, walking a little wide-footed until the ground and {g:his|her} stride agree.",
+	},
+	["tel.journey.w25.rootward.009"] = {
+		"The kaldorei say this tree was grown to replace one they gave up. Standing at its foot, I can't imagine what the first one looked like.",
+		"I've heard it said the night elves grew this tree to win back something they lost in a war. From down here it looks like a very large way of not saying goodbye.",
+	},
+	["tel.journey.w25.rootward.010"] = {
+		"starts to look up at the trunk, thinks better of it, and looks at the village instead, which is a reasonable size.",
+		"glances up the tree, then quickly back down to the roofs of the village, which at least are a sensible size.",
+	},
+	["tel.journey.w25.rootward.011"] = {
+		"The light here comes down tinted, as if it had passed through a great many leaves on its way and picked up a little green from each.",
+		"Every bit of light at the foot of the tree is secondhand. It's been through a whole forest before it reaches me.",
+		"Down among the roots the light has a used look, softened and handed on, like a coat with someone else's shape still in it.",
+	},
+	["tel.journey.w25.rootward.012"] = {
+		"Hello, tree. Don't mind me; I'm only passing beneath.",
+		"Pardon me. Just someone small, down here at your feet.",
+	},
+	["tel.journey.w25.rootward.013"] = {
+		"hears voices from the village, low and unhurried kaldorei voices, and among them a laugh that carries out over the water.",
+		"catches the murmur of the village as the wings fall quiet: a door, a few words in Darnassian, a basket set down on wood.",
+		"picks out, under the surf, the small sounds of the village at work: a mallet on a peg, a lid closing, someone calling a name.",
+	},
+	["tel.journey.w25.rootward.014"] = {
+		"Whatever is up there, it's held up by this. Every leaf, every pool, every path in the crown rests on the wood I'm looking at.",
+		"I keep thinking of the weight. A whole forest somewhere above, and all of it standing on what's in front of me.",
+		"There are lakes up in those branches, I'm told. Lakes. I put my palm on the bark and try to feel them, and feel only wood.",
+	},
+	["tel.journey.w25.rootward.015"] = {
+		"This side of the water at last. The bark, the hush, the voices pitched low; I didn't know how much I'd missed the quiet.",
+		"Under our tree again. Even its shade feels like a hand on my shoulder.",
+	},
+	["tel.journey.w25.rootward.016"] = {
+		"Elune keep the ones who fly out, and thanks to her for the ones who come back. I'm one of the second kind, for now.",
+		"A word of thanks to Elune, said under my breath where only the tree can hear it.",
+	},
+	["tel.journey.w25.rootward.017"] = {
+		"lays a palm flat against the nearest root as the hippogryph is led away, the way one greets a door that has always opened.",
+		"touches the bark of a root in passing, briefly, without looking, the gesture of someone for whom this wood is no stranger.",
+	},
+	["tel.journey.w25.rootward.018"] = {
+		"passes under a curved wooden eave on the way in from the beach, the timber shaped the way the kaldorei like it, all sweeping lines and no corners.",
+		"looks over the village roofs, swept up at the ends like the prows of boats, and the ramps winding among the roots.",
+		"notes that nothing in the village is quite straight: beams bend, rails curve, even the steps lean a little, as if grown rather than built.",
+	},
+	["tel.journey.w25.rootward.019"] = {
+		"Somewhere up in that crown is a city, and down here is me, and between us a lot of wood. I'm content with my end of it.",
+		"The view from the bottom of a world tree is mostly tree. I'm told the top is nicer. I'm in no hurry to check.",
+	},
+	["tel.journey.w25.rootward.020"] = {
+		"Feet down, head up. Now let's see what this village has in the way of a warm meal.",
+		"Ground, sand, trees. Everything a traveler could want; something hot would finish it.",
+	},
+	["tel.journey.w25.rootward.021"] = {
+		"arrives as the light goes, and the lanterns of the village are coming on one by one between the roots, soft as fireflies.",
+		"touches down at dusk on a beach gone the color of a bruise, the water dark and the lowest bark of the tree catching the last red.",
+	},
+	["tel.journey.w25.rootward.022"] = {
+		"Sun on the water at my back and shade ahead. The tree keeps the sun for itself, mostly, and leaves the village what slips through.",
+		"Bright on the beach, dim under the roots. The day stops a few steps in, where the tree decides it should.",
+	},
+	["tel.journey.w25.rootward.023"] = {
+		"For a moment nobody needs anything from me. The beast is being seen to, the village is busy, and I'm just someone standing on sand.",
+		"Nobody at the roost asks where I've been. That suits me. I'd rather stand here a little and let the flight finish settling.",
+	},
+	["tel.journey.w25.rootward.024"] = {
+		"steps carefully over a root that has broken up through the path, smoothed to a shine by everyone who stepped over it first.",
+		"ducks under a low arch of root on the way up from the sand, its underside polished pale by the heads and hands of travelers.",
+		"uses a knob of root as a handhold on the slope up from the beach, and finds it already worn into the shape of a grip.",
+	},
+	["tel.journey.w25.rootward.025"] = {
+		"The bark smells new. Not old wood, damp and patient, but something sharp and green, like a cut stem.",
+		"Under the salt there's a smell of sap, fresh as a snapped twig. For something this size it smells absurdly young.",
+		"I'd expected the foot of a world tree to smell of age, of cellars and leaf mold. It smells of spring instead, which I wasn't ready for.",
+	},
+	["tel.journey.w25.rootward.026"] = {
+		"Down from the sky, and straight away I'm staring up at it again. Some habits don't land.",
+		"You'd think after flying I'd have had my fill of looking up.",
+	},
+	["tel.journey.w25.rootward.027"] = {
+		"bows slightly toward the keeper of the roost before walking off, and is answered with the same small, grave courtesy.",
+		"inclines {g:his|her} head to the roost and its keeper on leaving the sand, a courtesy the kaldorei return without a word.",
+	},
+	["tel.journey.w25.rootward.028"] = {
+		"An island is a good place to arrive. Whatever was chasing me would have to swim.",
+		"There's something settling about water on every side. Whatever I left behind would need a boat.",
+	},
+	["tel.journey.w25.rootward.029"] = {
+		"notices a faint rosy shimmer among the village buildings, the portal that leads up into the crown, and gives it a thoughtful look before turning back to the beach.",
+		"spots the glow of the portal among the roots, pale pink and steady, the one door on this shore that opens upward.",
+	},
+	["tel.journey.w25.rootward.030"] = {
+		"A small village tucked in at the foot of something enormous, and it goes about its business as if the tree weren't there.",
+		"Fishing nets, lanterns, a roof to mend. The village lives at the foot of a giant and fusses over small things, which seems right to me.",
+	},
+	["tel.journey.w25.rootward.031"] = {
+		"Would anyone mind if I just sat on this root for a moment? No? Good.",
+		"This root looks like a bench to me. I'm calling it a bench.",
+	},
+	["tel.journey.w25.rootward.032"] = {
+		"Nobody writes songs about arriving. There's nothing to it: you stand, you look around, you pick a direction. I've come to like it best.",
+		"Landings are dull, people say. I find them the most honest part: no wind, no view, just me and wherever I've ended up.",
+	},
+	["tel.journey.w25.seaward.001"] = {
+		"One moment there's bark and sand in every direction; the next, half the world is water and it goes on to the edge of seeing.",
+		"Clear of the roots, the sea opens like a book dropped flat: wide, blue, and saying nothing yet.",
+		"The roots fall behind and suddenly there's no edge to anything. Water, then more water, then the sky starting where it stops.",
+	},
+	["tel.journey.w25.seaward.002"] = {
+		"looks down past the hippogryph's shoulder at water turning from pale green over the sand to a deep, cold blue.",
+		"watches the shallows go from glassy green to dark blue as the shore falls behind and the bottom drops out of sight.",
+		"peers down at the sandbars under the clear water, pale tongues reaching out from the shore and giving up one by one.",
+	},
+	["tel.journey.w25.seaward.003"] = {
+		"That's a lot of water. Has anyone counted it?",
+		"So much sea. I'd forgotten how much of it there is.",
+	},
+	["tel.journey.w25.seaward.004"] = {
+		"Out here the only sounds are wings and wind. Even my own thoughts come out quieter.",
+		"Over the open water nothing answers. The wind takes every sound and doesn't give it back.",
+		"It's so quiet over the water that I hear the leather of the saddle every time I shift.",
+	},
+	["tel.journey.w25.seaward.005"] = {
+		"passes a gull hanging still on the wind, and the bird turns one eye on the hippogryph and decides it is not worth a fuss.",
+		"overtakes a pair of gulls riding the updraft off the waves; they give the hippogryph a wide, offended berth.",
+	},
+	["tel.journey.w25.seaward.006"] = {
+		"Under these waves, the kaldorei say, lie the old shores they walked before the sea came in.",
+		"There was dry ground under all this water once, before the world broke; so the kaldorei tell it. From up here I almost believe them.",
+		"A priestess in the village told me the sea remembers forests. Looking down at all this water, I've no reason to doubt her.",
+	},
+	["tel.journey.w25.seaward.007"] = {
+		"squints at the light on the water, a field of small bright scales shifting with every gust.",
+		"narrows {g:his|her} eyes against the glitter coming off the waves, a thousand tiny flashes that never stay put.",
+	},
+	["tel.journey.w25.seaward.008"] = {
+		"From this height the waves look like wrinkles in a blanket. I'd still rather not test how soft they are.",
+		"The sea is all creases from up here, like a bedsheet nobody has smoothed. It is not, I remind myself, a bed.",
+		"Seen from up here the swell looks lazy, rolling over in its sleep. Down there, I suspect, it's anything but.",
+	},
+	["tel.journey.w25.seaward.009"] = {
+		"leans out a little to see the white lines of surf break around the roots, then thinks better of leaning.",
+		"risks a glance over the side at the foam marking the roots, and straightens again rather quickly.",
+	},
+	["tel.journey.w25.seaward.010"] = {
+		"Open water ahead and nothing on it. It's the closest thing to a blank page the world offers.",
+		"Nothing but sea in front of me. For a minute, everything I owe anyone is very far away.",
+		"Ahead, nothing but blue. My head clears as if someone had opened a window in it.",
+	},
+	["tel.journey.w25.seaward.011"] = {
+		"Look at that. You can see the bottom near the shore.",
+		"Look how clear it is down there. Every stone on the sand.",
+	},
+	["tel.journey.w25.seaward.012"] = {
+		"rides out over water so deep it is nearly black, and the roots behind look like the toes of something standing in the sea up to its knees.",
+		"crosses the line where the shallows end, and the water goes dark and bottomless beneath the beast's hooves.",
+	},
+	["tel.journey.w25.seaward.013"] = {
+		"The sea doesn't care who's crossing it. There's a rest in that; nobody down there expects anything of me.",
+		"Nothing on the water knows my name. After so many faces, that's a mercy.",
+		"The waves have no opinion about me at all. After a village full of people having one, I could almost hug them.",
+	},
+	["tel.journey.w25.seaward.014"] = {
+		"spots a dark shape gliding under the surface below, a fish or a log or something else, and loses it in the chop before deciding which.",
+		"follows something dark sliding under the swell until the chop hides it for good.",
+	},
+	["tel.journey.w25.seaward.015"] = {
+		"I could drop a coin from here and the sea would never even notice.",
+		"If I sneezed now, the fish would be talking about it for a week.",
+	},
+	["tel.journey.w25.seaward.016"] = {
+		"rises into the rain off Rut'theran, the drops stinging sideways, the sea below beaten gray and dimpled all over.",
+		"climbs through slanting rain, and the water beneath is pocked everywhere like hammered tin.",
+	},
+	["tel.journey.w25.seaward.017"] = {
+		"Wet feathers, wet saddle, wet me. The hippogryph doesn't mind; it isn't wearing wool.",
+		"Flying into rain is like walking into a wet curtain that never ends.",
+	},
+	["tel.journey.w25.seaward.018"] = {
+		"sees the horizon flatten out ahead into one clean line, water below it and air above, nothing else at all.",
+		"faces a horizon so empty and level it might have been drawn with a rule.",
+		"follows the sea out to an edge so flat and clean that it looks cut, with not one thing standing on it.",
+	},
+	["tel.journey.w25.seaward.019"] = {
+		"Tell the fish I said hello. From a respectful distance.",
+		"Nobody wave at the fish. They'll want to come along.",
+	},
+	["tel.journey.w25.seaward.020"] = {
+		"Down on the sand the sea smelled of weed and wet wood. Up here it smells of almost nothing, just cold.",
+		"Funny how the smell of salt thins out with height. By now it's only a hint, like a word half remembered.",
+		"The salt is fainter at this height; what's left is cold and clean and smells of nothing I can name.",
+	},
+	["tel.journey.w25.seaward.021"] = {
+		"flies out into a dawn that lays a pale road across the water, and the hippogryph follows it as though it were meant for them.",
+		"leaves the shore as the first light spreads over the sea, gray turning to rose at the edges of the waves.",
+	},
+	["tel.journey.w25.seaward.022"] = {
+		"The wind up here has nowhere it needs to be. For a little while, neither do I.",
+		"Wind in my face and nothing to do but sit. I don't get many moments like this.",
+		"The wind has nothing to carry but me, and it seems in no hurry about it.",
+	},
+	["tel.journey.w25.seaward.023"] = {
+		"lets one hand trail out into the rushing air, fingers spread, the way a child trails a hand from a boat.",
+		"opens {g:his|her} fingers into the wind and feels it push back, steady as a current.",
+	},
+	["tel.journey.w25.seaward.024"] = {
+		"Sea below, sky above, and me in the gap between on a beast with wings. Some moments forgive a lot of muddy roads.",
+		"Whatever the road has cost me, this minute pays some of it back: open water, open air, and wings.",
+		"I've crossed bogs and briars and every kind of mud to earn a minute like this. Wings, water, and the wide air.",
+	},
+	["tel.journey.w25.seaward.025"] = {
+		"Now that's a view worth the fare.",
+		"Worth every copper, this.",
+	},
+	["tel.journey.w25.seaward.026"] = {
+		"says something quiet in the kaldorei tongue as the shore falls behind, too low for the wind to carry.",
+		"speaks a word of farewell in {g:his|her} own tongue as the roots drop away, and the wind takes it out over the water.",
+	},
+	["tel.journey.w25.seaward.027"] = {
+		"Everyone who leaves an island leaves a little of it behind on the sand. I wonder what I left.",
+		"I took nothing from the island and left nothing on it. That bothers me more than it should.",
+		"Islands keep a little of everyone who goes. I feel lighter, and can't tell whether that's a good thing.",
+	},
+	["tel.journey.w25.seaward.028"] = {
+		"sees farther than seems fair in the clear air, the sea laid out in bands of blue, each a little paler toward the edge of the world.",
+		"has the whole clear sea to look at, not a smudge on it anywhere, and the hippogryph's wings beating time across it.",
+	},
+	["tel.journey.w25.seaward.029"] = {
+		"The sea keeps its own counsel. Whatever is under all that blue, it isn't telling a rider who passes over in a hurry.",
+		"All that water and not one secret given away. The sea is a better keeper of things than any vault.",
+	},
+	["tel.journey.w25.seaward.030"] = {
+		"notices how the waves near the island run in ranks toward the roots, while farther out they wander as they please.",
+		"makes out the swell lined up in rows near the shore, marching on the roots, and loose and aimless farther out.",
+	},
+	["tel.journey.w25.shoreline.001"] = {
+		"watches a small crab sidle out from under a stranded clump of kelp, consider the newly arrived boots, and sidle back.",
+		"notices a crab the size of a coin tracking sideways across the wet sand, entirely unimpressed by wings.",
+		"sees a row of tiny holes in the sand close up, one after another, as whatever lives in them decides the visitor is too large to bother with.",
+	},
+	["tel.journey.w25.shoreline.002"] = {
+		"After the wind, everything sounds close. The surf, a gull, the creak of a plank on the pier; I could reach out and touch each one.",
+		"The quiet after flying isn't quiet. It's every small sound the wind was hiding: water on sand, wood settling, someone humming.",
+		"Up there one sound swallowed all the others. Down here they come back one by one, like guests who waited politely outside.",
+	},
+	["tel.journey.w25.shoreline.003"] = {
+		"glances along the pier, where a few figures wait with their packs and the planks shine dark wherever the spray reaches them.",
+		"looks out at the pier running into the water, its pilings furred with weed, gulls standing on the posts like sentries.",
+		"follows with {g:his|her} eyes the line of the pier out over the water, where a rope slaps lazily against a post with each swell.",
+	},
+	["tel.journey.w25.shoreline.004"] = {
+		"Sand in my boots already. I've been standing here for the space of a sigh and the beach has moved in.",
+		"The beach wasted no time. Two steps, and there's sand in places sand has no business being.",
+	},
+	["tel.journey.w25.shoreline.005"] = {
+		"crouches at the edge of the water and lets the next wave run cold over {g:his|her} fingers, as if to make sure the sea is still the sea.",
+		"dips a hand into a tide pool among the rocks; something small and quick vanishes under a stone.",
+	},
+	["tel.journey.w25.shoreline.006"] = {
+		"Now that the wind has let go of me I can smell things again: wet wood, kelp drying on the sand, a thread of smoke from the village.",
+		"The air up there smelled of nothing. Down here it smells of everything at once, and most of it is seaweed.",
+		"Smells come back in a crowd after a flight. Tar on the pilings, moss, something cooking that I'd very much like to meet.",
+	},
+	["tel.journey.w25.shoreline.007"] = {
+		"Mind the crabs, everyone. They were here first.",
+		"Watch your step; the beach has residents.",
+	},
+	["tel.journey.w25.shoreline.008"] = {
+		"wrings a little seawater out of the hem of {g:his|her} cloak, where the last swoop over the waves dragged it through the crests.",
+		"finds the cuffs of {g:his|her} sleeves damp and stiff from the low pass over the water, and rolls them back.",
+	},
+	["tel.journey.w25.shoreline.009"] = {
+		"The kaldorei once lived beside a well of power that drowned a world, I'm told, and now they live on an island with the sea at the door. I wonder if they ever forget it's there.",
+		"Someone told me the sea out there covers what used to be the night elves' oldest land. They planted their new tree with its feet in it.",
+		"Looking at the water now, flat and harmless, it's hard to believe the stories the kaldorei tell about what lies under it.",
+	},
+	["tel.journey.w25.shoreline.010"] = {
+		"watches a gull land on a post near the roost, fold its wings with a shrug, and stare as one flier at another.",
+		"is studied, from the end of a piling, by a gull that has clearly made a great many landings and thinks little of this one.",
+	},
+	["tel.journey.w25.shoreline.011"] = {
+		"The sand here is fine and pale, almost silver, and it squeaks under my boots. I didn't know sand could do that.",
+		"Pale sand, so fine it squeaks when I shift my weight. The island even sounds different underfoot.",
+	},
+	["tel.journey.w25.shoreline.012"] = {
+		"Smell that? Wet wood and sea grass. Better than anything up in the air.",
+		"Ah. Things to smell again.",
+	},
+	["tel.journey.w25.shoreline.013"] = {
+		"notices the dark line the tide has left on the lowest roots, and how far below it the water sits now.",
+		"reads the tide on the roots at the waterline: a band of weed, a band of shell, then dry bark the sea never reaches.",
+		"sees barnacles crusting the underside of a root where it dips toward the surf, and above them, sharply, clean bark.",
+	},
+	["tel.journey.w25.shoreline.014"] = {
+		"The water I just crossed looks harmless from here, flat and shining. From above it looked bottomless, and I believed it.",
+		"From the shore the sea is just a sea: waves, foam, a gull. From the saddle it was a floor I didn't want to test.",
+	},
+	["tel.journey.w25.shoreline.015"] = {
+		"kicks a clump of wet sand off one heel against a root, then off the other, then gives up as the next step collects more.",
+		"knocks the damp sand off {g:his|her} boots against a root, and two steps later has a fresh coat.",
+	},
+	["tel.journey.w25.shoreline.016"] = {
+		"The gulls here have watched hippogryphs land all their lives. Their silence is a review.",
+		"Not one gull looked up when we came in. Tough crowd, the gulls of Rut'theran.",
+	},
+	["tel.journey.w25.shoreline.017"] = {
+		"stands on the wet margin where each wave thins to a glassy film, and watches the light shiver in it before it sinks into the sand.",
+		"watches the foam draw back across the sand in a lace of bubbles, popping one by one, until only the dark wet is left.",
+	},
+	["tel.journey.w25.shoreline.018"] = {
+		"The beach had no idea I was coming, and it holds me up anyway. There's a kindness in that I don't often notice.",
+		"The shore was here before I flew in and will be here after, and for now it carries my weight without a word.",
+	},
+	["tel.journey.w25.shoreline.019"] = {
+		"I've seen enough sea for a while. Point me at something with bark on it.",
+		"No more water, please. Not even in a cup, for a little while.",
+	},
+	["tel.journey.w25.shoreline.020"] = {
+		"combs {g:his|her} fingers through hair the wind has knotted into something new, and decides the island has seen worse.",
+		"tugs at a knot the wind tied in {g:his|her} hair over the water, then leaves it, for the moment, as a souvenir.",
+	},
+	["tel.journey.w25.shoreline.021"] = {
+		"Clear all the way in. The water was so bright I had to squint, and now the shade of the roots feels like cool water on the eyes.",
+		"Not a cloud on the crossing. My eyes are still full of glitter from the sea, and the green shade here is a relief.",
+	},
+	["tel.journey.w25.shoreline.022"] = {
+		"steps off onto a dark beach where the only light is the village's soft glow and the stars doubled in the still water.",
+		"lands in the hush of night; the surf is a pale line, and above the roots the stars end sharply where the canopy begins.",
+	},
+	["tel.journey.w25.shoreline.023"] = {
+		"Ishnu-alah. It's good to hear this shore again.",
+		"Here I am, old roots. Ishnu-alah.",
+	},
+	["tel.journey.w25.shoreline.024"] = {
+		"I turn and look back over the water, and there's nothing out there but waves, as if the flight had never happened.",
+		"Behind me the sea has already closed over our path. No mark of the flight anywhere, just waves doing what they always do.",
+	},
+	["tel.journey.w25.shoreline.025"] = {
+		"steps aside on the sand to let a pair of night elves pass toward the pier, and gets a polite, unhurried nod from each.",
+		"moves out of the way of someone carrying a net down to the water, and they share the narrow strip of beach with a nod.",
+	},
+	["tel.journey.w25.shoreline.026"] = {
+		"Funny how the ground sways most once you're standing on it. The flight was steadier than this beach.",
+		"I was fine in the air. It's the sand that's rocking.",
+	},
+	["tel.journey.w25.shoreline.027"] = {
+		"stands where root, sand and sea all meet in one tangle, and for a moment can't tell where the island ends and the tree begins.",
+		"looks at the place where the shore gives way to bark without any clear border, sand drifted deep against the wood.",
+	},
+	["tel.journey.w25.shoreline.028"] = {
+		"After that long a flight, the waves on the beach seem to keep the rhythm of the wings. I'll hear them in my sleep.",
+		"So long in the air that my ears still count wingbeats. The surf is doing its best to replace them.",
+	},
+	["tel.journey.w25.shoreline.029"] = {
+		"picks up a shell from the tideline, turns it over to see the pearly inside, and pockets it without quite knowing why.",
+		"stoops for a spiral shell half buried by the landing, blows the sand out of it, and keeps it.",
+	},
+	["tel.journey.w25.shoreline.030"] = {
+		"Driftwood all along the beach, bleached and smooth. I wonder how much of it was once part of this tree, and how far it drifted before the sea gave it back.",
+		"A pale branch lies in the surf, polished by the waves. Even the tree's scraps end up beautiful here.",
+	},
+	["tel.journey.w25.shoreline.031"] = {
+		"hears the tree before seeing anything of it: a deep groan of wood somewhere in the roots, slow as a ship riding at anchor.",
+		"pauses at a low creak from the roots overhead, the sound of something vast shifting its weight by a hair.",
+	},
+	["tel.journey.w25.tackle.001"] = {
+		"tugs the chest strap one last time out of habit as the beast drops from the perch; it holds, as it always does.",
+		"gives the girth a final pull by feel, eyes ahead, and the hippogryph takes it as a signal.",
+		"runs a thumb along the buckle at {g:his|her} hip while the roost falls away, finds it closed, then checks it once more for luck.",
+	},
+	["tel.journey.w25.tackle.002"] = {
+		"Horn buckles, wooden toggles, leather oiled to the color of bark. Hardly a scrap of iron anywhere in this harness.",
+		"The tack here is mostly horn and wood and soft leather. It creaks rather than clinks, which seems to suit the beast.",
+	},
+	["tel.journey.w25.tackle.003"] = {
+		"Straps tight, knees in, eyes open. Somebody remind me about the eyes.",
+		"Knees in. Hands low. Don't look down. Too late.",
+		"Right knee, left knee, both hands... and the eyes stay shut, thank you.",
+	},
+	["tel.journey.w25.tackle.004"] = {
+		"First beat lifts, second dips, third finds the rhythm. The trick is to ride the dip and not fight it.",
+		"Every flight from here starts with that sag between the first two wingbeats. Fight it and your teeth rattle. Let it go and it's a swing.",
+		"Up, a little down, then up for good. Knowing the dip is coming is half of riding a hippogryph.",
+	},
+	["tel.journey.w25.tackle.005"] = {
+		"leans forward into the climb the way riders here are taught, chin nearly buried in the neck feathers.",
+		"folds low over the hippogryph's neck as it climbs, making less of {g:himself|herself} for the wind to catch.",
+	},
+	["tel.journey.w25.tackle.006"] = {
+		"The stirrups swing loose in the leap, and for a moment my feet hunt for them in empty air. Then they find them, by memory.",
+		"Every launch kicks my boots out of the stirrups. Every time, they find their way back before I think about it.",
+	},
+	["tel.journey.w25.tackle.007"] = {
+		"Reins? There are reins? Ah. Decorative.",
+		"I'm holding the reins, which I'm told is mostly for my own comfort.",
+		"Which way do I pull to stop? Neither? Wonderful.",
+	},
+	["tel.journey.w25.tackle.008"] = {
+		"You don't steer a hippogryph. You hold on and agree with it.",
+		"The keeper's advice, more or less: sit still, hold fast, and let the beast do the thinking. It's good advice for a lot of things.",
+		"There's no steering. The hippogryph knows the way better than any map, and it lets me come along.",
+	},
+	["tel.journey.w25.tackle.009"] = {
+		"rides with the saddle creaking under {g:him|her} at every stroke of the wings, a steady leather sound beneath the roar of the air.",
+		"settles into the saddle's creak and sway as the hippogryph climbs, leather and feathers moving together.",
+		"listens to the tack answer each wingbeat: a creak of leather, a soft knock of horn on horn, and the creak once more.",
+	},
+	["tel.journey.w25.tackle.010"] = {
+		"wraps the loose end of a strap twice around {g:his|her} wrist before the leap, and down on the perch the keeper gives a small nod of approval.",
+		"grips the pommel with both hands, catches the hippogryph's sideways glance, and lets go with one to look more relaxed.",
+	},
+	["tel.journey.w25.tackle.011"] = {
+		"Leaving the perch is a fall, a deliberate one. Then the wings catch it and turn it into something else.",
+		"For one instant we drop. Then the air thickens under the wings and the falling turns into flying.",
+		"Every takeoff from here begins by going down. I've grown used to it. My stomach hasn't, and never will.",
+	},
+	["tel.journey.w25.tackle.012"] = {
+		"Leaving the roost, I catch myself murmuring to the beast in Darnassian, the way the keepers do. It answers the tone, if not the words.",
+		"A few words in our own tongue at the edge of the perch, and the hippogryph tilts its head to listen. Some things are older than saddles.",
+	},
+	["tel.journey.w25.tackle.013"] = {
+		"Lovely creature. Lovely height. I'll look down when it stops being lovely.",
+		"Well done, beauty, smooth as oil. Let's keep everything that's on top of you right where it is.",
+	},
+	["tel.journey.w25.tackle.014"] = {
+		"sets {g:his|her} boots deeper in the stirrups as the roost drops behind, knees pressed hard to the beast's sides.",
+		"presses {g:his|her} knees into the feathered flanks and feels the hippogryph answer by steadying its climb.",
+		"shifts {g:his|her} weight back a little as they clear the perch, and the beast evens out under {g:him|her}, as if grateful.",
+	},
+	["tel.journey.w25.tackle.015"] = {
+		"works at the chest buckle with fingers stiff from the wind; it takes three tries to open.",
+		"fumbles the strap loose with chilled fingers, then shakes {g:his|her} hands out before trying the second one.",
+		"picks at a knot of strap the air has pulled tight, while the hippogryph waits with visible patience.",
+	},
+	["tel.journey.w25.tackle.016"] = {
+		"Getting off is always harder than getting on: one leg over, the stirrup turning under my boot, the ground further down than it looked.",
+		"Mounting is a leap of faith. Dismounting is a slow, undignified slide, and every hippogryph here has seen it a thousand times.",
+		"There's no graceful way down from a hippogryph. Some riders make it look easy. I am not some riders.",
+	},
+	["tel.journey.w25.tackle.017"] = {
+		"Legs, report. Legs? ...Ah. There you are.",
+		"Knees, you can unbend now. That's an order.",
+		"Somebody hold the bird. I'm going to stand very still for a moment.",
+	},
+	["tel.journey.w25.tackle.018"] = {
+		"slides down the hippogryph's flank with the saddle leather squealing all the way, and lands in a crouch that turns into a stagger.",
+		"swings a leg over and drops, the stirrup leather twisting and squeaking, and finds the ground with both feet and one hand.",
+	},
+	["tel.journey.w25.tackle.019"] = {
+		"The saddle has left its shape on me. I'll walk like a rider for a good while, and everyone on this shore will know it.",
+		"I can feel exactly where every seam of that saddle ran. Leather remembers, and so, apparently, do I.",
+	},
+	["tel.journey.w25.tackle.020"] = {
+		"A long flight, and my knees have taken the shape of the saddle. They'll unbend in their own time, and not before.",
+		"All that time astride, and now my legs are a pair of tongs. I'll stand here until they remember being legs.",
+		"So much time in the stirrups leaves its own ache, low and stubborn. I greet it like an acquaintance I never liked.",
+	},
+	["tel.journey.w25.tackle.021"] = {
+		"helps the keeper lift the saddle off, and the hippogryph rolls its shoulders and rouses all over in plain relief.",
+		"takes one side of the saddle while the keeper takes the other, and as the weight comes off, the beast gives a slow, contented shiver.",
+	},
+	["tel.journey.w25.tackle.022"] = {
+		"My hands are still curled around a strap that isn't there. It takes them a while to believe the flight is over.",
+		"Off the beast, and my fingers keep their grip on nothing. I open and close them until they agree to let go.",
+		"I've been on the ground for a full minute and my right hand is still holding the reins in spirit.",
+	},
+	["tel.journey.w25.tackle.023"] = {
+		"Whoever designed these stirrups, I'd like a word. Just the one, and not a kind one.",
+		"Fine saddle. Fine beast. Who decided the buckles go where nobody can reach them?",
+		"Lovely harness. Pity it takes two people and a prayer to undo.",
+	},
+	["tel.journey.w25.tackle.024"] = {
+		"works a finger into one ear, the roar of the flight still lodged there, and hears the surf come back slowly underneath it.",
+		"stands with {g:his|her} head tilted while the rush of air drains away and small sounds return: water, voices, a buckle clinking.",
+		"shakes {g:his|her} head like a swimmer, and the noise of the flight gives way to the plain sounds of the shore.",
+	},
+	["tel.journey.w25.tackle.025"] = {
+		"The best moment of any landing here is the last little bounce, when I know it's done and the saddle stops moving.",
+		"There's a final jolt when the beast settles its weight, and then stillness. I enjoy that stillness more than I admit.",
+	},
+	["tel.journey.w25.tackle.026"] = {
+		"comes down as the light fails, and hands over the reins while the first lamps are being lit along the roost.",
+		"lands in the last of the evening light; someone is already moving down the perch with a taper, and the beasts' feathers catch each new flame.",
+	},
+	["tel.journey.w25.tackle.027"] = {
+		"The harness smell stays in my gloves: leather oil, feathers, a little of the green salve. It will keep me company through the next errand.",
+		"I sniff my glove without meaning to. Hippogryph. It's not unpleasant, which surprises me every time.",
+		"My sleeves smell of feathers and saddle grease. I'll carry the roost around with me for a while, whether I like it or not.",
+	},
+	["tel.journey.w25.tackle.028"] = {
+		"That was a long sit. If anyone needs me, I'll be standing up for a while.",
+		"After a flight like that, I'm never sitting down again. Not until somebody offers me a chair.",
+	},
 ]==])

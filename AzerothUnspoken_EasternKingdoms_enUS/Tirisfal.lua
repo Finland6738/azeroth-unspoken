@@ -1684,4 +1684,1178 @@ AU:RegisterRegionalTexts("tirisfalglades", "enUS", "eastern_tirisfal", [==[
 		"Cleared up. Now I can see the Scarlet towers on the hills again. Can't say I missed them.",
 		"Clear, they call this. In Tirisfal that means you can see a little farther into the gray. Not much more to see, mind.",
 	},
+	["tir.journey.w25.claw.001"] = {
+		"rides out the scrape of the bat's hind claws coming free of the broken parapet one after the other, and then there is nothing under them but air.",
+		"feels the beast let go of its stone perch claw by claw, a dry scratching that ends in a sudden swinging drop and then the climb.",
+		"eyes the hooked feet that gripped the ledge fold up beneath the bat's belly as it heaves itself into the gray light.",
+	},
+	["tir.journey.w25.claw.002"] = {
+		"notices the little hooked claws at the bend of each wing flexing as the bat climbs, as though it still wished for something to hold.",
+		"sees the thumb-claw on the near wing open and close with every stroke, grasping at the air like a hand that misses a railing.",
+		"keeps an eye on the small talons along the wings' leading edges, twitching with each beat: the only part of the beast that seems nervous.",
+	},
+	["tir.journey.w25.claw.003"] = {
+		"keeps a firm grip on the reins as the bat jinks left for no reason anyone could name, then right, then straight up.",
+		"is tossed about for the first few strokes while the bat tries three directions before settling, sulkily, on one.",
+		"holds on through a sideways lurch the bat seems to think was clever, and one ear twitches back as if waiting for praise.",
+	},
+	["tir.journey.w25.claw.004"] = {
+		"My fingers have found the pommel and refuse to let it go. I didn't tell them to. They simply decided.",
+		"I'm holding on with more than my hands. Knees, heels, sheer will. The bat doesn't seem to notice any of it.",
+		"Grip the pommel, knees in, let the beast do the thinking. That's all the handler told me, and it'll have to do.",
+	},
+	["tir.journey.w25.claw.005"] = {
+		"Mind your fingers, handler. It's got more claws than sense.",
+		"Off you go, then. Claws in, ears up, and try not to drop me.",
+		"All right, all right, I'm holding on. You can stop squeaking.",
+	},
+	["tir.journey.w25.claw.006"] = {
+		"rises from a perch scored with countless claw marks, pale grooves cut into the old stone by bats that left from this same spot before.",
+		"leaves behind a ledge worn smooth in two places, where bat after bat has gripped and let go, gripped and let go.",
+	},
+	["tir.journey.w25.claw.007"] = {
+		"Those claws had better be folded. I'm fond of my knees.",
+		"Tuck your feet in, beast. You're dangling them like fishing lines.",
+	},
+	["tir.journey.w25.claw.008"] = {
+		"comes down with a scrape of claws on stone as the bat grabs the nearest broken ledge and swings to a stop, then slides from the saddle.",
+		"feels the beast's hind feet hook onto a toppled block with a dry screech, and the whole bat shudders still; {g:he|she} climbs down at once.",
+		"is set down with a jolt as the bat's claws bite into the cracked flagstones, scrabble, and finally hold.",
+	},
+	["tir.journey.w25.claw.009"] = {
+		"finds three fresh scratches in the leather of the saddle where the bat's wing-claw caught it in the landing, and runs a finger over them.",
+		"notices a small rip in the hem of {g:his|her} cloak, the work of a wing-claw on the way down, and sighs at it.",
+	},
+	["tir.journey.w25.claw.010"] = {
+		"steps clear as the bat, freed of its rider, lifts a hind foot and scratches behind one enormous ear with every sign of relief.",
+		"observes the bat hook a wing-claw into the fur of its own chest and groom itself briskly, as if wiping off the memory of the passenger.",
+		"climbs down, and from that moment ceases to exist for the bat, which is far too busy picking at its claws with its teeth.",
+	},
+	["tir.journey.w25.claw.011"] = {
+		"Up close, on the ground, its claws are bigger than I thought. Hooked, black, and worn pale at the tips from all the stone they've gripped.",
+		"I'd never looked properly at its feet until now. Five hooks each, and a grip that scored the flagstone where it came down.",
+		"Standing beside it now, I can see the claws it grabbed the stones with: hooks like a butcher's, and the bat flexing them idly, the way a person cracks their knuckles.",
+	},
+	["tir.journey.w25.claw.012"] = {
+		"Careful with those feet, you'll have the flagstones up.",
+		"You can let go of the rock now. We've stopped.",
+		"Easy, easy. I'm off. You can unclench.",
+	},
+	["tir.journey.w25.claw.013"] = {
+		"Don't fuss, handler. I've had worse than a crooked landing. From the wrong side of the grave, even.",
+		"Cold hands, cold beast, cold stones. We get along fine, the three of us.",
+	},
+	["tir.journey.w25.claw.014"] = {
+		"I'll admit it: the moment those claws closed on the stones, I closed my eyes. Don't tell the handler.",
+		"There's half a second, coming in, when the bat reaches out with its feet and you don't know yet if the stone will hold. I don't love that half second.",
+	},
+	["tir.journey.w25.departing.001"] = {
+		"sees the roofs of Brill come into view by the road, small and crooked, a thread of smoke standing up from one chimney.",
+		"picks out Brill as the bat climbs: a huddle of steep roofs by the road, and smoke from the inn's chimney leaning in the wind.",
+	},
+	["tir.journey.w25.departing.002"] = {
+		"The lake to the south lies flat as a pewter tray. Nothing moves on it. Nothing ever seems to have moved on it.",
+		"Off to the south the lake has the dull shine of an old spoon. It is the only bright thing in sight, and it isn't very bright.",
+	},
+	["tir.journey.w25.departing.003"] = {
+		"turns with the bat to face east, where low dark hills hold the horizon and the Glades fade into them without a border.",
+		"looks out to the east as the bat climbs, to the far hills where the Scarlet Crusade keeps its watch, dark and small and patient.",
+	},
+	["tir.journey.w25.departing.004"] = {
+		"A cart crawls along the road below, small as a beetle and about as quick. I'd wave if I thought it would help.",
+		"Somebody's cart on the road, the size of a crumb. I'm going faster than anyone in Tirisfal right now, and it shows.",
+		"Look at the road from up here. Every rut I ever cursed, all in a row.",
+	},
+	["tir.journey.w25.departing.005"] = {
+		"Look at Brill. I could hide it behind my thumb.",
+		"Seen from this high, Brill's no bigger than a thumbnail. Feels rude to say so.",
+	},
+	["tir.journey.w25.departing.006"] = {
+		"sees a windmill out in the fields, its sails stripped to the bare lattice, still nodding round now and then out of habit.",
+		"looks down on a windmill whose sails are only bones of wood now, turning a slow half-turn as the bat goes over.",
+	},
+	["tir.journey.w25.departing.007"] = {
+		"Tirisfal has a color I've never found a name for. Not gray. Not green. The color of something left out too many seasons.",
+		"I've tried to name the color of the Glades as seen from the air. Ash with moss in it, maybe. Or a coat nobody has washed since the plague.",
+	},
+	["tir.journey.w25.departing.008"] = {
+		"notices, as the Glades spread out below, that nothing down there casts a shadow; the gray light comes from everywhere and nowhere.",
+		"sees the country below lit flat and even by the gray light, no shadow under any tree, as if the whole region had been painted on a wall.",
+	},
+	["tir.journey.w25.departing.009"] = {
+		"Every farmhouse I fly over has its door standing open. Nobody closed up when they left. Nobody was in a state to.",
+		"From the air you notice the doors. Every farm down there left its door ajar, the way you do when you mean to come straight back.",
+	},
+	["tir.journey.w25.departing.010"] = {
+		"goes over a graveyard in the fields, the headstones lined up in neat rows, the only straight lines left in the Glades.",
+		"looks down at a walled graveyard below, its stones standing in rows tidier than anything else in sight.",
+	},
+	["tir.journey.w25.departing.011"] = {
+		"spots a Deathguard patrol on the road below, a few dark beads moving along a gray thread.",
+		"sees a file of Deathguard marching the road below, so small that they seem to stand still while the road slides past.",
+	},
+	["tir.journey.w25.departing.012"] = {
+		"I always want to wave at the people on the road. They never look up. Up is not a direction anyone in Tirisfal has much use for.",
+		"Every time, the urge to wave at someone below. Nobody ever looks this way. In Tirisfal people watch the ground, and with reason.",
+		"I wave anyway, sometimes. Tirisfal doesn't wave back.",
+	},
+	["tir.journey.w25.departing.013"] = {
+		"climbs high enough to see the dark woods of Tirisfal crowding the fields, twisted trunks leaning together like old gossips.",
+		"gains height over the edge of the twisted woods, their bare crowns knotted so close they look like a single dark tangle of rope.",
+	},
+	["tir.journey.w25.departing.014"] = {
+		"Leaving always feels lighter than it should. Nothing up here asks me for anything. The wind doesn't count.",
+		"Whatever I left undone down there stays down there for now. The bat carries me and nothing else.",
+		"No one can reach me for a while. The thought sits nicely.",
+	},
+	["tir.journey.w25.departing.015"] = {
+		"All of this was a kingdom. Fields, mills, a capital, a king. One turn of the head takes in everything that was lost.",
+		"The heart of old Lordaeron lies under the wings, and I can take it in with a single look. A kingdom shouldn't fit in one look.",
+	},
+	["tir.journey.w25.departing.016"] = {
+		"looks out over the Glades and finds the haze doing what it always does: making the near hills and the far ones seem the same distance away.",
+		"gazes across the country as the bat levels out, the sickly haze flattening every distance so that the farthest farm seems no farther than the nearest.",
+	},
+	["tir.journey.w25.departing.017"] = {
+		"Bye, Tirisfal. Keep the gray warm for me.",
+		"Farewell, dead fields. You'll keep.",
+		"Off I go. Gray behind, gray ahead.",
+	},
+	["tir.journey.w25.departing.018"] = {
+		"skims fields where the old furrows still run straight under the dead grass, plowed for a harvest that never came in.",
+		"sees from above the furrows of a farm that nobody harvested, still faintly visible, like writing scraped off a page.",
+	},
+	["tir.journey.w25.departing.019"] = {
+		"Tirisfal from the air: gray, then grayer, then a bit of brown for variety. Somebody should paint it. Somebody with one pot of paint.",
+		"Up here you can see all the colors of the Glades at once. Both of them.",
+	},
+	["tir.journey.w25.departing.020"] = {
+		"settles into the saddle once the climb levels, the ruins behind, the Glades ahead, nothing in between but wind.",
+		"relaxes {g:his|her} grip a little as the bat finds level flight, and lets the gray country slide by under the wings.",
+	},
+	["tir.journey.w25.departing.021"] = {
+		"These are our fields now, dead or not. The living didn't want them. We took what was left and made a country of it.",
+		"From up here I can see all of it: the dead farms, the dark woods, the stubborn roofs by the road. Ours, every gray yard of it.",
+	},
+	["tir.journey.w25.departing.022"] = {
+		"follows with {g:his|her} eyes a stream winding toward the lake, a dull silver thread through the gray.",
+		"traces from the saddle a creek running south through the fields, the only thing down there that moves with any purpose.",
+	},
+	["tir.journey.w25.departing.023"] = {
+		"Wind in my face, ruins at my back. That'll do.",
+		"Air. Plenty of it, all moving. Good.",
+		"Open air and no walls. That's more like it.",
+	},
+	["tir.journey.w25.departing.024"] = {
+		"The first minute up is the only time Tirisfal surprises me. After that, it's fields.",
+		"For about a minute, climbing out of the ruins, the Glades look like something new. Then my eyes remember them.",
+	},
+	["tir.journey.w25.departing.025"] = {
+		"tracks the old road winding away from the ruins until it thins to a scratch and the haze rubs it out.",
+		"turns {g:his|her} head to follow the road out of the ruins as far as it can be followed, until the haze takes it.",
+	},
+	["tir.journey.w25.departing.026"] = {
+		"A dead tree on a hill below holds up its branches as if someone asked it a question. It looks like it's still waiting for the answer.",
+		"There's a bare tree on a rise below with its arms flung up. It's been surrendering to nobody for years.",
+	},
+	["tir.journey.w25.departing.027"] = {
+		"spots a scarecrow in a field far below, still on duty, guarding nothing from no one.",
+		"notices a scarecrow down in the fields, arms out, still keeping crows off ground where nothing has grown in years.",
+	},
+	["tir.journey.w25.departing.028"] = {
+		"Up here I'm nobody's errand-runner. Just a passenger on a bat, and the bat isn't asking questions.",
+		"For a while nobody can hand me a task, a parcel or a complaint. That alone is worth the smell.",
+	},
+	["tir.journey.w25.departing.029"] = {
+		"There goes the ground. I'll want it back later.",
+		"Up. Away. Lovely. Nobody mention the smell.",
+	},
+	["tir.journey.w25.departing.030"] = {
+		"Every graveyard in Tirisfal is half empty, and from up here the open graves look like gaps in a smile. I try not to think about who walked out of them.",
+		"From the air the graveyards have holes in their rows. Not all the dead stayed put. Some of them, I suppose, are walking the roads below.",
+	},
+	["tir.journey.w25.departing.031"] = {
+		"watches a farmstead slide by under the wings, its roof fallen in so that from above it looks like an open box with nothing in it.",
+		"sees a roofless barn pass below, its beams laid bare like the ruled lines of a ledger with nothing written in it.",
+	},
+	["tir.journey.w25.departing.032"] = {
+		"The wind goes straight through me up here. Through the stitches, through the gaps. I never mind. It's the one cold I'm made for.",
+		"Cold fingers on the harness, cold wind through my seams. When you're dead, flying is just a question of weather.",
+	},
+	["tir.journey.w25.departing.033"] = {
+		"Walking to Brill is a fair stretch of road. From up here the whole walk is the width of my hand.",
+		"Brill sits by the road like a cat by a door: small, hunched, and not about to move.",
+	},
+	["tir.journey.w25.departing.034"] = {
+		"wheels once above the ruins as the bat chooses its heading, and the whole of Tirisfal turns slowly around {g:him|her} like a great gray wheel.",
+		"circles the ruins once while the bat finds its bearing, fields and woods and the far shine of the lake swinging past in turn.",
+	},
+	["tir.journey.w25.departing.035"] = {
+		"Nobody to say goodbye to on the stones. Nobody expects one. That's Tirisfal's kindest habit.",
+		"No one stood in the courtyard to see me off. No one ever does. I've decided I prefer it.",
+		"The stones don't miss anyone who leaves. I find that restful.",
+	},
+	["tir.journey.w25.departing.036"] = {
+		"Rain on the way up. The bat doesn't mind. The bat, as far as I can tell, has never minded anything.",
+		"Flying up into the rain. Somewhere below, the ruins get wetter without me. They'll cope.",
+	},
+	["tir.journey.w25.departing.037"] = {
+		"Up into the night. The ruins below are only darker shapes on dark, and somewhere a single brazier burns.",
+		"Taking off at night is like falling upward. No ground, no sky, only the bat working and the cold.",
+	},
+	["tir.journey.w25.departing.038"] = {
+		"leaves the ruins at dusk, Brill's few windows already lit, small and yellow beside the darkening road.",
+		"lifts away into the dusk, the haze over the fields turning the color of a bruise and the first lamps pricking out in the farmhouses still lived in.",
+	},
+	["tir.journey.w25.departing.039"] = {
+		"Clear air for once. I can see all the way to the hills. Don't get used to it, I tell myself.",
+		"A clear day over Tirisfal. Somebody write it down.",
+	},
+	["tir.journey.w25.downwing.001"] = {
+		"circles the ruins once, low enough to count the missing roof tiles, before the bat drops into the broken courtyard.",
+		"comes down in a tight spiral over the old capital, the walls wheeling past until the bat's claws find the flagstones.",
+		"is brought down in slow, wide turns above the ruined walls, the courtyard swinging closer with every pass.",
+	},
+	["tir.journey.w25.downwing.002"] = {
+		"lands with a scrape of claws on cracked stone, and a puff of old dust rises around the bat's feet and settles again.",
+		"is set down hard among the fallen blocks, grit skittering away from the claws in every direction.",
+		"comes to rest on a slab that tilts under the bat's weight and rocks back with a hollow knock, loud in the quiet ruins.",
+	},
+	["tir.journey.w25.downwing.003"] = {
+		"That landing was the bat's idea, not mine.",
+		"I'd like it noted that I did not scream.",
+		"Down. The bat and I will be discussing that last turn.",
+	},
+	["tir.journey.w25.downwing.004"] = {
+		"The ground comes up faster than it ever seems to from the saddle. One moment it's a gray smear, the next it's a particular crack in a particular flagstone.",
+		"Funny how the last stretch always goes quickest. The Glades hang down there like a painting, and then all at once there's a stone right under the claws.",
+		"Height turns everything into a map. Landing undoes it fast: the map becomes a road, the road becomes a crack, and the crack is under my boot.",
+	},
+	["tir.journey.w25.downwing.005"] = {
+		"drops past the shell of the old throne hall, close enough to see the carving on its cornice worn down to soft lumps.",
+		"glides in low over the roofless hall where a king once sat, and lands in the courtyard that used to receive his guests.",
+	},
+	["tir.journey.w25.downwing.006"] = {
+		"sees the woods of Tirisfal rise to meet the bat, black and crooked, every branch bent the same way, as if the whole forest had flinched once and never straightened.",
+		"passes low over the twisted woods near the ruins, their bare crowns close enough to brush, before the walls open and the courtyard takes {g:him|her} in.",
+		"sinks toward the ruins over a stand of dead trees whose branches reach up as though the bat might be worth catching.",
+	},
+	["tir.journey.w25.downwing.007"] = {
+		"descends with the roofs of Brill sliding out of sight behind a hill, and then there is only wall, and stone, and the jolt of the claws.",
+		"follows the gleam of the lake as it drops below the line of the walls as the bat descends, the wide view folding shut like a book.",
+		"sees the road to Brill sink below the rim of the walls as the bat drops, a pale stripe swallowed by stone.",
+	},
+	["tir.journey.w25.downwing.008"] = {
+		"No need to wave. I'm sure everyone here saw that landing.",
+		"Lovely. I always wanted to arrive somewhere in a puff of my own dust.",
+		"Tell me nobody saw the bit where I hugged its neck.",
+	},
+	["tir.journey.w25.downwing.009"] = {
+		"The Glades come up slowly at first, like a gray cloth being lifted, and then all at once they're weeds and stone and the crooked line of a road.",
+		"First the Glades are a color, then a texture, then single things: a fence post, a dead stalk, a beetle on a flagstone.",
+	},
+	["tir.journey.w25.downwing.010"] = {
+		"makes out the ruined capital climbing out of the haze, gate after gate, as if the bat were sinking into a city that has not yet heard it fell.",
+		"heads down toward Lordaeron's old capital as it hardens out of the gray: first the keep, then the walls, then the rubble filling every street between.",
+		"watches the old capital assemble itself out of the gray as the bat drops: a tower, a curtain wall, a gate, each one broken, each one more there than the last.",
+	},
+	["tir.journey.w25.downwing.011"] = {
+		"touches down on paving that the weeds have been prising apart for years, a pale stalk crushed under the bat's claw and springing up again.",
+		"comes to ground on flagstones split by thistles, the only things in the courtyard that seem to be growing on purpose.",
+	},
+	["tir.journey.w25.downwing.012"] = {
+		"Coming down, the beat of the wings bounced back from the old walls, so that for a moment it sounded like a whole flight of bats landing with us.",
+		"The ruins answered every wingbeat on the way down. Now the bat is quiet, and the walls have nothing left to repeat.",
+		"Each beat of the wings came back to me twice off the walls. On the ground I count only my own steps, and they hardly echo at all.",
+	},
+	["tir.journey.w25.downwing.013"] = {
+		"feels the bat brace its wings and drop the last few feet like a sack, and is down before {g:he|she} has quite decided to be.",
+		"rides out the bat's final lurch, a drop of a man's height onto the stones, and is jolted from heel to crown.",
+	},
+	["tir.journey.w25.downwing.014"] = {
+		"Just before the walls cut off the view, I saw the hills to the east, where the Scarlet Crusade keeps its towers. Down in the courtyard you'd never know they were there.",
+		"The last thing I saw over the walls was the far eastern hills. Then the stones closed around me, and the Crusade's country was somebody else's problem.",
+	},
+	["tir.journey.w25.downwing.015"] = {
+		"comes down into the ruins in the dark, guided by the handler's lantern swinging at the edge of the courtyard, the only light in sight.",
+		"lands among the dark shapes of the ruins, the night so thick that only the scrape of claws on stone says the ground has arrived.",
+	},
+	["tir.journey.w25.downwing.016"] = {
+		"The bat brought me in with the dawn, and for a few minutes the broken towers had pink edges. Then the gray took them back.",
+		"Dawn on the ruins: just enough color to remind me what this place would look like if anyone still lived in it.",
+	},
+	["tir.journey.w25.downwing.017"] = {
+		"lands as the last light drains out of the ruins, the walls going from gray to darker gray to a single shape against the dusk.",
+		"drops in at dusk among stones losing their edges one by one, and stands until the handler's lamp is the brightest thing left.",
+	},
+	["tir.journey.w25.downwing.018"] = {
+		"drops through the fog and meets the courtyard almost by surprise, the stones looming up out of the white a moment before the claws touch.",
+		"lands blind in the fog, and for a while the ruins are only the stone underfoot and the handler's voice somewhere to the left.",
+	},
+	["tir.journey.w25.downwing.019"] = {
+		"Clear for once. You can see right across Tirisfal from up there, and none of it improves with the view.",
+		"Clear air over the Glades. Rarer than a smile in these ruins.",
+	},
+	["tir.journey.w25.downwing.020"] = {
+		"Down, and nobody shot at us. Tirisfal's being polite.",
+		"No one waiting, nothing burning. A good landing, by Tirisfal standards.",
+	},
+	["tir.journey.w25.downwing.021"] = {
+		"The bat's claws left four pale scratches on the flagstone. There are hundreds of them here, crossing and recrossing: every landing this courtyard has ever had, written in the stone.",
+		"I keep finding claw marks in the paving, old ones under new ones. The bats have been writing their own history over the king's.",
+		"Every bat that ever landed here left its mark in the paving. I look for the mark of mine and can't tell it from the others.",
+	},
+	["tir.journey.w25.downwing.022"] = {
+		"Coming down, I picked out a single chimney smoking among Brill's roofs and kept my eyes on it until the walls hid it.",
+		"Someone had a fire going under Brill's roofs. From the bat it was the only moving thing in the Glades, a thin thread I followed all the way down.",
+	},
+	["tir.journey.w25.handler.001"] = {
+		"sits still while the handler tugs once at every strap, slaps the saddle twice, and steps back to let the bat go.",
+		"gets a last look from the handler, a curt nod from that stitched face, before the bat is loosed into the air.",
+		"notices the handler's cold hand test the girth one final time; then a click of the tongue, and the bat surges up off the stones.",
+	},
+	["tir.journey.w25.handler.002"] = {
+		"The handler whispered something into the bat's ear before letting go. Not to me. I suspect the bat got better instructions than I did.",
+		"He spoke to the beast, not to me, low and fond, the way you'd send off a child on an errand. The bat flicked an ear and went.",
+		"Whatever the handler said to the bat at the last moment, it worked. It's flying straight, for once.",
+	},
+	["tir.journey.w25.handler.003"] = {
+		"listens to the harness creak and settle as the bat finds its rhythm, buckles knocking softly against its furred shoulders.",
+		"rides out a lurch as the saddle shifts a finger's width to one side when the beast banks, and the straps tighten against it with a groan of old leather.",
+		"rises with the rings of the harness clinking in time with the wings, a small, steady sound under the great leathery beat.",
+	},
+	["tir.journey.w25.handler.004"] = {
+		"The handler checked the bat's wings for tears before he let me climb on. Not my straps. The wings. I'd say he has his priorities right.",
+		"I watched him run a thumb over every fold of that wing, slowly, before he even looked at me. The beast comes first with him, and maybe that's the safest way.",
+	},
+	["tir.journey.w25.handler.005"] = {
+		"My thanks. Tell your bat I'm a light rider.",
+		"Thanks. I'll try not to hold the reins like a drowning cat.",
+		"Obliged. And no, I won't kick it.",
+	},
+	["tir.journey.w25.handler.006"] = {
+		"I wonder what the handler did before he died. Kept horses, maybe, or hounds. His hands knew the bat's buckles without looking.",
+		"Someone taught that handler to care for beasts once, well before the plague. The habit outlived him.",
+		"There's a stableman's patience in the way he moves. Whatever he was among the living, that part of him stayed.",
+	},
+	["tir.journey.w25.handler.007"] = {
+		"glances back once and finds the handler still standing among the stones with his face turned up, watching the bat and not the rider.",
+		"looks down to find the handler already shrinking among the broken stones, one hand raised, though whether to {g:him|her} or to the bat is hard to say.",
+		"spots the handler's thin figure falling away below, motionless, following the bat with his glowing eyes until the walls hide him.",
+	},
+	["tir.journey.w25.handler.008"] = {
+		"catches the handler's low, rasping whistle, and the bat answers it with a twitch of every muscle and a leap upward.",
+		"is sent off with a single word from the handler, too low and dry to make out, and a flat-handed pat on the bat's flank.",
+	},
+	["tir.journey.w25.handler.009"] = {
+		"I got the feeling the handler trusts the bat with me less than he trusts me to the bat. He may have a point.",
+		"The handler's last look said it plainly: be gentle with it. Not with me. With it.",
+		"He checked the bat's mood before he checked my seat. There's a ranking here, and I'm not at the top of it.",
+	},
+	["tir.journey.w25.handler.010"] = {
+		"The trick, the handler said, is to lean with the bat and never against it. So I lean, and the bat seems to approve, or at least it stops wobbling.",
+		"Lean in, don't fight it. Easier said on the ground. Up here my whole body wants to sit back and grab.",
+	},
+	["tir.journey.w25.handler.011"] = {
+		"steps off to find the handler already there, cold fingers closing on the bridle, murmuring to the bat in a low, scraped voice.",
+		"hands the reins to the handler, who takes them without a word and turns at once to look the bat over from ears to claws.",
+		"climbs down while the handler catches the bridle and leans his forehead briefly against the bat's snout, a gesture over almost before it is seen.",
+	},
+	["tir.journey.w25.handler.012"] = {
+		"He checks the bat before he checks on me. Wings first, then feet, then a hand along its jaw. I don't mind. It did the hard part.",
+		"The handler unfolds each wing in turn, gently, holding it to the gray light to look for tears. I've seen less care given to the living.",
+		"I wonder if the bats know how lucky they are. The handler treats them better than most people treat their friends.",
+	},
+	["tir.journey.w25.handler.013"] = {
+		"watches the handler reach into a pouch and hold up something small and wriggling, which the bat snaps from his fingers with startling delicacy.",
+		"steps aside as the handler tosses the bat a handful of beetles from a jar, and the beast catches every one before it hits the ground.",
+		"sees the handler hold out a strip of dried something on his open palm, and the bat take it as gently as a horse taking an apple.",
+	},
+	["tir.journey.w25.handler.014"] = {
+		"looks back to see the bat already hanging head-down under a cracked arch, wrapped in its wings like a purse drawn shut, one ear still turning.",
+		"lingers as the handler coaxes the bat up onto the underside of a broken lintel, where it hooks on and swings upside down, perfectly content.",
+	},
+	["tir.journey.w25.handler.015"] = {
+		"Your bat flies well. Lands like a falling chair, but flies well.",
+		"Here's your beast back, handler. It's in better shape than I am.",
+		"Thank you. Give it something nice; it earned it.",
+	},
+	["tir.journey.w25.handler.016"] = {
+		"passes the handler's corner of the ruins, where a pot of grease, a stiff brush and a coil of spare straps sit neatly on a fallen capital.",
+		"notices the handler's little store tucked against a broken wall: tins of salve, strips of mending leather, a bone needle threaded and ready.",
+		"walks past a cracked stone bench the handler has made his own, its top crowded with buckles, rags and a jar of something for wing leather.",
+	},
+	["tir.journey.w25.handler.017"] = {
+		"He talks to them. Not commands; talk. Something about the weather, something about me, I think. The bat listens better than most people would.",
+		"I caught a few words as I stepped away. He was telling the bat it had done well. Nobody has said that to me in a while.",
+		"Hums, too, while he works: a thin, tuneless sound through his teeth, meant for the bats. They seem to like it.",
+	},
+	["tir.journey.w25.handler.018"] = {
+		"pauses to see the handler find a nick in the trailing edge of a wing, frown at it, and dab it with salve from a little tin.",
+		"stays near as the handler holds the bat's wing open against the light, tracing a small tear with one bony finger before reaching for needle and thread.",
+	},
+	["tir.journey.w25.handler.019"] = {
+		"stands aside while the handler unbuckles the girth with quick, practiced tugs, and the saddle comes away from the bat's back with a damp sound.",
+		"waits while the handler works the straps loose and lifts the saddle off, then runs a flat hand over the bat's fur where the leather sat.",
+		"steps back as the buckles chime and the handler strips the harness off the bat and hangs it, strap by strap, on a nail driven into an old pillar.",
+	},
+	["tir.journey.w25.handler.020"] = {
+		"Has it got a name? No? Probably wiser.",
+		"Does it bite? Ah. Good to know before, not after.",
+		"I'd tip you, but I think you'd rather I tipped the bat.",
+	},
+	["tir.journey.w25.handler.021"] = {
+		"Everything the handler cares for here is alive and warm, and he is neither. He doesn't seem to find that strange. I do, a little.",
+		"A dead man tending living beasts in the ruins of a fallen capital. Put that way it sounds grim. Watching him scratch a bat's chin, it doesn't.",
+		"He's gentler with the bats than anyone I've seen with a horse. Perhaps when you've lost what he lost, you keep hold of what's left to care for.",
+	},
+	["tir.journey.w25.handler.022"] = {
+		"Not one question from the handler about the flight. He asked the bat, with his hands, and the bat told him.",
+		"Not a word for me from the handler, just a glance to see nothing's missing, and then all his attention on the beast. Fair enough.",
+	},
+	["tir.journey.w25.handler.023"] = {
+		"comes down out of the fog with the bat calling all the way, a thin shrill sound the handler answers with a whistle from among the fallen blocks.",
+		"drops out of the fog onto stones that appear only at the last moment, the bat finding them by ear while {g:his|her} own eyes find nothing.",
+	},
+	["tir.journey.w25.handler.024"] = {
+		"hears the handler greet the bat first, a low croon that sets the beast's ears trembling, and only then spare a nod for the rider.",
+		"sees the handler's hand come up, not toward {g:him|her} but to the bat's muzzle, cupping it the way one cups a lantern.",
+	},
+	["tir.journey.w25.homestone.001"] = {
+		"From up there the capital still has its shape: the ring of walls, the gate, the climb to the keep. It's only on landing that it turns back into rubble.",
+		"The walls of the old capital hold their outline while you stay high. Come down, and it breaks into a thousand separate stones.",
+		"High up, the capital is a plan drawn on the land. Low down, it's a mess of stones, and the bat has just set me in the middle of the mess.",
+	},
+	["tir.journey.w25.homestone.002"] = {
+		"People came to this courtyard once in their best clothes, to see a king. Now they come by bat, smelling of bat, and nobody is waiting but the handler.",
+		"Under these boots is the paving where crowds pressed in for royal processions. These days it gets the dust of travel and a bat with opinions.",
+		"Banners once hung from these walls for the king's guests. The bats hang from them now, and they greet arrivals with about the same warmth.",
+	},
+	["tir.journey.w25.homestone.003"] = {
+		"lands beside a pedestal with nothing on it but two worn stone feet, and steps carefully around them.",
+		"alights next to an empty plinth and, stepping off, notices the two carved boots still standing on it, the rest of the figure gone who knows where.",
+	},
+	["tir.journey.w25.homestone.004"] = {
+		"Every time I land here I try to guess which of these heaps was a tower. I'm never sure, and nobody alive can tell me.",
+		"That mound of rubble by the wall could have been a stair, or a guardhouse, or a stable. The ruins keep their secrets by forgetting them.",
+	},
+	["tir.journey.w25.homestone.005"] = {
+		"Down among the broken walls. The living see a ruin; I see the roof over our city, cracked and still on guard.",
+		"Our ruins, our handler, our gray. It isn't pretty, but nobody here asks me to hide what I am.",
+	},
+	["tir.journey.w25.homestone.006"] = {
+		"lands inside the old walls, where a gate's iron hinges still hang from the stone, rusted shut on nothing.",
+		"drops down by a gateway with no gate, two great hinges rusted to the jamb, and walks through it out of habit rather than need.",
+	},
+	["tir.journey.w25.homestone.007"] = {
+		"A kingdom ended here, and the courtyard doesn't look any different for it. Stones don't mourn; they just lie where they fell.",
+		"It's strange to land in the middle of a great ending and find it so ordinary: weeds, cracked paving, a handler who has seen a thousand arrivals.",
+		"All the grief this place has seen, and the courtyard just takes the bat's weight and says nothing. I suppose that's what stone is for.",
+	},
+	["tir.journey.w25.homestone.008"] = {
+		"Good thing I've no lunch left to lose. Perks of being dead.",
+		"That dive would've stopped a living heart. Lucky me.",
+	},
+	["tir.journey.w25.homestone.009"] = {
+		"King Terenas must have looked out over this courtyard a thousand times. I doubt he ever pictured a bat landing in it.",
+		"This was the heart of a kingdom once. Now it's where the bats come down. History has a crude sense of humor.",
+		"A king held court a few strides from where my boots are now. The court is gone; the bats keep the appointments.",
+	},
+	["tir.journey.w25.homestone.010"] = {
+		"walks away from the bat across a square where the paving still shows the ruts of royal carriages, worn deep and going nowhere now.",
+		"crosses the courtyard on foot, past old wheel ruts sunk into the stone by carts that came here when there was a court to come to.",
+	},
+	["tir.journey.w25.homestone.011"] = {
+		"Lordaeron's old capital: grand entrance, no doors, no roof, no host. Still, the courtyard's free.",
+		"The finest arrival hall in the Eastern Kingdoms, if you don't mind the rubble, the weeds, and the fact that it's been dead for years.",
+		"Arrivals, this way: past the rubble, around the hole, mind the bat. The old capital keeps no porter.",
+	},
+	["tir.journey.w25.homestone.012"] = {
+		"lands in the lee of a broken arch whose keystone has slipped a hand's width and hangs there, patient, over the heads of everyone who passes.",
+		"comes down beneath a cracked archway, its keystone sagging out of line, and does not linger under it.",
+	},
+	["tir.journey.w25.homestone.013"] = {
+		"I always forget how big this place is until I'm standing in it.",
+		"Everything looks smaller from the saddle. Especially the rubble.",
+		"This courtyard could hold an army. Right now it holds me and a bat.",
+	},
+	["tir.journey.w25.homestone.014"] = {
+		"Arthas rode in through these gates to a hero's welcome. I came in over the walls on a bat. I like my entrance better.",
+		"The prince came home here to cheering crowds, and the crowds learned what he had become. Setting foot on these stones, I can almost hear the cheering stop.",
+	},
+	["tir.journey.w25.homestone.015"] = {
+		"For the living this is a ruin with a bat roost. For me it's the doorstep, and I know which stones wobble.",
+		"Other peoples land here and look around for the way. I land and my feet already know where to go.",
+	},
+	["tir.journey.w25.homestone.016"] = {
+		"lands on stones still blackened in places by the fires that burned when the capital fell, the soot worked deep into the grain.",
+		"steps down onto paving scorched black at the edges, an old burn the haze has never managed to wash out.",
+	},
+	["tir.journey.w25.homestone.017"] = {
+		"After a long flight the ruins look different: not grim, only patient. After hours in the air, anything that stays put feels like a gift.",
+		"So much gray went by under me on the way here that the courtyard's gray seems almost friendly.",
+	},
+	["tir.journey.w25.homestone.018"] = {
+		"lands among the ruins and walks off without a glance back, at ease among the dead stones the way only the dead can be.",
+		"steps down and moves through the rubble with the unhurried ease of one who no longer needs the living's permission to be here.",
+	},
+	["tir.journey.w25.homestone.019"] = {
+		"The living get stiff legs from a flight. I get stiff stitches. At least mine don't complain out loud.",
+		"One of my seams has loosened on the descent. I'll mend it later; the handler's needle is for leather, not for me.",
+	},
+	["tir.journey.w25.homestone.020"] = {
+		"Mind your bat, handler. It tried to nibble my ear on the way down, and I'm attached to that ear. Loosely, but still.",
+		"Home stones. Even the dust here knows me.",
+	},
+	["tir.journey.w25.homestone.021"] = {
+		"Is it me, or does this courtyard get emptier every time?",
+		"Quiet up here. Too quiet for a capital, but just right for a landing.",
+		"Every time I land, this place seems to have lost one more stone.",
+	},
+	["tir.journey.w25.homestone.022"] = {
+		"Look at all this. They built a capital to stand forever, and it didn't outlive its king.",
+		"Some city this was. You can tell from the gate alone.",
+	},
+	["tir.journey.w25.homestone.023"] = {
+		"Lordaeron fell all at once, they say, but its stones are taking their time. Every landing, a fresh chip, a block a little looser.",
+		"The kingdom ended in a season. The ruins mean to take centuries over it.",
+	},
+	["tir.journey.w25.homestone.024"] = {
+		"No one has swept this courtyard since the fall, and still it's tidy in its way: everything heavy already lies where it was going to land.",
+		"The rubble here has settled for good. Even a bat landing in the middle of it can't shift a single block.",
+	},
+	["tir.journey.w25.homestone.025"] = {
+		"touches down and, out of some old courtesy, dips {g:his|her} head toward the empty hall before turning away.",
+		"faces the old keep after landing and waits a moment as if to be announced, then laughs quietly at {g:himself|herself}.",
+	},
+	["tir.journey.w25.leatherwing.001"] = {
+		"hears the bat's wings snap open on either side with a sound like a wet sail filling, and the cracked courtyard drops away beneath.",
+		"is jolted upward as the bat unfurls its wings, each one wider than a market stall, and claws at the air until it holds.",
+		"clings on while the great wings open with a leathery crack, and the bat throws itself off the stones in one ungainly heave.",
+	},
+	["tir.journey.w25.leatherwing.002"] = {
+		"The first three wingbeats are always the worst. The bat flaps like it has just remembered it can fly and doesn't quite believe it.",
+		"Up, in jerks. A bat doesn't climb so much as argue its way into the air, flap by stubborn flap.",
+		"No graceful glide to begin with, oh no. The bat lurches, drops a foot, then flaps as if the ground had insulted it.",
+	},
+	["tir.journey.w25.leatherwing.003"] = {
+		"Easy now. Flap like you mean it, not like you're shaking out a rug.",
+		"Up we go, you great leather umbrella.",
+		"Steady, steady. I didn't pay for the lurching.",
+	},
+	["tir.journey.w25.leatherwing.004"] = {
+		"rises with the gray light showing through the bat's stretched wings, every vein in the thin leather drawn dark against it.",
+		"climbs under wings so thin the pale sky glows through them, a web of dark veins spread to either side like cracks in old glass.",
+	},
+	["tir.journey.w25.leatherwing.005"] = {
+		"I keep thinking: what if it decides to rest the way bats do, upside down? I'd like some warning before it tries.",
+		"Nobody has ever explained to me what stops a bat from flipping over in the air to hang off nothing. Trust in the handler, I suppose.",
+		"Bats sleep hanging by their feet. I'm riding on top of one. I try not to think about what happens if it gets drowsy.",
+	},
+	["tir.journey.w25.leatherwing.006"] = {
+		"Was that squeal for me? Lovely. I squealed back, inside.",
+		"If you shriek like that every time we leave the ground, I'll start doing it too.",
+		"Yes, yes, I heard you. All of Tirisfal heard you.",
+	},
+	["tir.journey.w25.leatherwing.007"] = {
+		"is carried up on a thin, piercing squeal that the bat lets out as it leaves the stones, high enough to set the teeth on edge.",
+		"rises to the bat's shriek, a sound so sharp and so high it seems to start somewhere inside {g:his|her} own skull.",
+	},
+	["tir.journey.w25.leatherwing.008"] = {
+		"The smell rises with us: musk, damp fur, something sour I won't name. Up here the wind should carry it off. It does not.",
+		"Every stroke of the wings pumps another gust of bat at me. Musty, lukewarm, unmistakable.",
+		"I'd hoped the air would be clean once we were off the ground. The bat brought its own.",
+	},
+	["tir.journey.w25.leatherwing.009"] = {
+		"is lifted by a wingspan wider than the gap between the ruined pillars, the broken courtyard sliding out from under its shadow.",
+		"rises beneath wings that spread wider than two carts end to end, each downstroke flattening the weeds between the cracked flagstones.",
+	},
+	["tir.journey.w25.leatherwing.010"] = {
+		"Under the saddle the bat is warm, and its body works like a bellows with every stroke. Whatever I think of it, it is very much alive.",
+		"I can feel the beast's ribs moving against my knees, quick and hard. A living engine, furred and stubborn, and it has decided to carry me.",
+		"Through the leather I can feel the muscles of its shoulders bunch and let go, bunch and let go. It's the only rhythm up here I trust.",
+	},
+	["tir.journey.w25.leatherwing.011"] = {
+		"follows the bat's great ears as they swivel forward, then back toward {g:him|her}, then forward, as if listening to the whole Glades at once.",
+		"rides behind tall, ribbed ears that turn this way and that as the bat climbs, catching sounds no rider will ever hear.",
+		"rises behind a pair of ears as big as shovels, each one twitching at something far off and saying nothing about it.",
+	},
+	["tir.journey.w25.leatherwing.012"] = {
+		"It makes small clicking sounds as it flies, over and over. The handler says that's how it sees. I'd rather it used its eyes, frankly.",
+		"Click, click, click from somewhere in its throat. Apparently it finds its way by the echoes. I'm choosing to believe that.",
+	},
+	["tir.journey.w25.leatherwing.013"] = {
+		"Wings out, ears up, stink on. Off we go.",
+		"A fine thing, being carried off by a giant bat. On purpose.",
+		"Remind me why I chose this. Oh yes. It beats walking.",
+	},
+	["tir.journey.w25.leatherwing.014"] = {
+		"rides with a hand buried in the fur at the bat's neck, coarse and bristly, warm and faintly greasy to the touch.",
+		"feels the bat's pelt ripple under {g:his|her} palm as the wings work, a mat of dark fur that has clearly never met a brush it liked.",
+		"settles into the dip between the bat's shoulders, where the fur is thickest and smells most of the roost.",
+	},
+	["tir.journey.w25.leatherwing.015"] = {
+		"The sound of it is what I never get used to: not a flutter, a slap. Leather on air, over and over, like wet washing snapped on a line.",
+		"Feathered things whisper when they fly. This one claps. Every stroke, a dull and heavy clap right under my knees.",
+	},
+	["tir.journey.w25.leatherwing.016"] = {
+		"The bat doesn't flinch at my cold hands the way a horse would. The dead and their beasts understand each other, or at least they don't complain.",
+		"A living horse would shy at me. This bat never has. Maybe to a creature of the dark, a cold rider is simply a quiet one.",
+		"My fingers are as cold as the stones we left, and the bat couldn't care less. One of the few creatures in the world that doesn't.",
+	},
+	["tir.journey.w25.leatherwing.017"] = {
+		"rises into the dusk on a bat that seems to wake fully only now, its strokes stronger and surer as the light drains out of the Glades.",
+		"climbs into the failing light, and the bat, a creature of the dusk, flies as though it had been waiting all along for this moment.",
+	},
+	["tir.journey.w25.leatherwing.018"] = {
+		"Rain beads on the bat's wings and runs off the edges in strings. It doesn't seem to mind. I mind enough for both of us.",
+		"The leather of the wings goes dark and slick in the rain, and every stroke throws a spatter across my knees. Lovely.",
+	},
+	["tir.journey.w25.leatherwing.019"] = {
+		"From the saddle I can see the side of its face: the crumpled nose, the little teeth, the eye like a wet bead. It is not a face built to inspire trust.",
+		"Somebody should tell the bat that its face is the least reassuring thing about it. Then again, it has never asked.",
+		"That wrinkled snout, those needle teeth. If I looked like that I'd fly away from people too.",
+	},
+	["tir.journey.w25.leatherwing.020"] = {
+		"There's a dip between each stroke, a little fall, and then the wings catch us again. Up, down, up. I'm learning to let my body go with it.",
+		"A bat flies in steps: a beat, a drop, a beat. My knees learned that before I did.",
+		"Every stroke lifts me, and every pause between strokes drops me a hand's width. After a while it almost feels like being rocked.",
+	},
+	["tir.journey.w25.leatherwing.021"] = {
+		"You know, for something that smells like a cellar, you fly rather well.",
+		"Not bad, bat. Not bad at all. Keep it up.",
+		"Higher, if you please. The view improves the less I can smell you.",
+	},
+	["tir.journey.w25.leatherwing.022"] = {
+		"In the fog the bat flies by its clicks alone. I can't see its ears, let alone the ground. I hope it's listening hard.",
+		"Fog all round, and the bat simply keeps going, chirping into the blank. One of us knows where we are, and it isn't me.",
+	},
+	["tir.journey.w25.leatherwing.023"] = {
+		"rises in a whirl of grit and dead leaves thrown up by the first strokes, blinking it away as the courtyard falls behind.",
+		"lifts off the stones in a gust of the bat's making: dust, flakes of moss and one startled beetle go spinning.",
+		"climbs out of the haze of dust the wings have beaten up from the old flagstones, the bat sneezing once, loudly.",
+	},
+	["tir.journey.w25.leatherwing.024"] = {
+		"Bats don't land. They stop flying near the ground and let the stones sort it out.",
+		"That was a landing in the way a dropped sack is a landing. Still, here I am, and the bat looks pleased with itself.",
+		"Some beasts glide in. This one flapped, dropped, flapped again, and met the ground at an angle I'm still thinking about.",
+	},
+	["tir.journey.w25.leatherwing.025"] = {
+		"Thank you for not dropping me. I know it crossed your mind.",
+		"Good bat. Mostly. That last swoop we'll discuss in private.",
+		"There. You can stop shrieking now, we're down.",
+	},
+	["tir.journey.w25.leatherwing.026"] = {
+		"slides down as the bat folds its wings in sections, like a merchant shutting up a stall, until it is a heap of dark leather on the stones.",
+		"steps away while the great wings crumple shut beside {g:him|her}, joint by joint, and the bat shrinks to half the size it was aloft.",
+		"takes in the wings closing up the way a fan does, in creased folds, the last finger-bones tucking down against the bat's sides.",
+	},
+	["tir.journey.w25.leatherwing.027"] = {
+		"I'll carry the bat with me for a while: on my gloves, in my cloak, in the seams of everything. There's no hurrying it off.",
+		"My sleeves smell of musk and roost. I sniff one, regret it, and decide to stop sniffing things.",
+		"The wind kept the smell behind me up there. Down here it catches up all at once.",
+	},
+	["tir.journey.w25.leatherwing.028"] = {
+		"My ears are still ringing from that squeal it gave coming in. A sound like a needle being drawn through the air.",
+		"The bat shrieked once on the way down, and I swear the stones themselves winced. My ears certainly did.",
+		"There's a thin whine left in my head where the bat's cry went through it. It fades slowly, like a struck glass.",
+	},
+	["tir.journey.w25.leatherwing.029"] = {
+		"My legs think they're still clamped around a bat. They'll be told otherwise in a few steps.",
+		"Knees bowed like a cooper's barrel. Give them a moment; they'll straighten when they feel like it.",
+		"Walking feels strange. My thighs still want to grip something, and the ground offers nothing to grip.",
+	},
+	["tir.journey.w25.leatherwing.030"] = {
+		"steps down beside the bat's heaving flanks and feels the heat coming off the beast, its fur damp where the girth ran.",
+		"climbs off and stands by while the bat's sides rise and fall hard, the effort of the flight still working through it.",
+		"leaves the saddle to the bat's shudder, a ripple that runs all the way from its ears to its folded wings as it settles.",
+	},
+	["tir.journey.w25.leatherwing.031"] = {
+		"The living climb off a bat shaking and green. I climb off the same as I climbed on. Death has a few small mercies.",
+		"No pounding heart, no sick lurch after the drop. Whatever else I lost, I lost those, and on a bat that's no great loss.",
+		"The others stagger off these beasts. I just step down, stiff in the joints as ever, and the bat doesn't even look round.",
+	},
+	["tir.journey.w25.leatherwing.032"] = {
+		"Next time, a little less diving. My ears would thank you.",
+		"I didn't know bats could fly sideways. I know now.",
+	},
+	["tir.journey.w25.leatherwing.033"] = {
+		"I owe that bat a thank you, and I have no idea how to say it in a way a bat would care about.",
+		"I patted it, the way you'd pat a horse. It looked at me as if I'd done something very strange. Perhaps I had.",
+		"It's ugly, it stinks, it screams, and it carried me across the sky without complaint. I've known worse companions.",
+	},
+	["tir.journey.w25.leatherwing.034"] = {
+		"climbs down stiffly after the long flight, and the bat, just as stiff, stretches one wing out across the stones and leaves it there a while.",
+		"slides from the saddle at the end of a long flight and stands rubbing {g:his|her} thighs, while the bat shakes itself from ears to toes.",
+	},
+	["tir.journey.w25.leatherwing.035"] = {
+		"A long flight on a bat is a long time spent listening to leather slap the air. The quiet now is almost loud.",
+		"That went on and on. My fingers have set in the shape of the reins, and I have to open them one by one.",
+	},
+	["tir.journey.w25.leatherwing.036"] = {
+		"Ground feels oddly flat after a bat. No dip, no lift, no lurch. I keep waiting for the next stroke.",
+		"My body is still rising and falling with wings that have stopped. I stand very still and let it settle.",
+	},
+	["tir.journey.w25.leatherwing.037"] = {
+		"comes down in the rain beside a bat that shakes itself like a dog the instant it is down, spraying {g:him|her} from head to foot.",
+		"climbs off a rain-soaked bat whose fur has gone flat and spiky, and whose smell, wet, is something new and terrible.",
+	},
+	["tir.journey.w25.leatherwing.038"] = {
+		"The bat seems happier coming in like this, in the dark, with its ears wide and its clicks quick. Of the two of us, it's the one made for the night.",
+		"In the dark the bat came down cleaner than I've ever seen it do. This is its time, not mine.",
+	},
+	["tir.journey.w25.leatherwing.039"] = {
+		"steps away as the bat opens its jaws in an enormous yawn, all pink gums and tiny white points, then closes them with a click and looks bored.",
+		"glances back at a yawn wide enough to swallow a hat, before the bat settles its chin on the stones and shuts its eyes.",
+	},
+	["tir.journey.w25.leatherwing.040"] = {
+		"gets a parting sniff from the bat, its wrinkled nose pushed briefly against {g:his|her} shoulder, wet and cold and gone before {g:he|she} can react.",
+		"is nudged once by the bat's snout on the way off, a blunt push that might be farewell or might be a demand for food.",
+	},
+	["tir.journey.w25.leatherwing.041"] = {
+		"My eyes still sting from the grit the wings kicked up coming in. Some welcome.",
+		"I'll be shaking dust from my collar for a while. The bat brought half the courtyard up with it when it landed.",
+	},
+	["tir.journey.w25.leatherwing.042"] = {
+		"If anyone asks, I meant to come down that fast.",
+		"Off. Gladly. With love, but gladly.",
+		"That beast and I have an understanding. It flies, I hold on, and neither of us mentions the smell.",
+	},
+	["tir.journey.w25.leatherwing.043"] = {
+		"Thanks for the ride. I'll wash it off eventually.",
+		"Down, dry, and only a little deaf. I'll take it.",
+	},
+	["tir.journey.w25.leatherwing.044"] = {
+		"Funny: in the air I hated every lurch, and now that I'm down I almost miss the noise of those wings.",
+		"Already the bat looks smaller, folded up on the stones. Hard to believe that heap of leather was carrying me through the air a moment ago.",
+	},
+	["tir.journey.w25.ruinward.001"] = {
+		"passes over the roofless shell of the old palace, its great hall reduced to four walls and a floor full of drifted leaves.",
+		"rises above the gutted palace of the kings, close enough to count the empty window frames down one side.",
+		"clears the palace's broken roofline, where beams still jut out over nothing like the ribs of a wreck.",
+	},
+	["tir.journey.w25.ruinward.002"] = {
+		"From up here the courtyard has a pattern. Rings of paving, a rosette of darker stones at the center. Someone chose that, once.",
+		"Only from the air can you see the paving was laid in circles. Whoever planned this courtyard meant it to be admired from the towers.",
+	},
+	["tir.journey.w25.ruinward.003"] = {
+		"rises over a gatehouse with no gate, the iron hinge-pins still sunk in the stone, waiting for doors that burned when the city fell.",
+		"clears the old gate arch, where the hinges still jut from the stone and hold up nothing at all.",
+	},
+	["tir.journey.w25.ruinward.004"] = {
+		"There's a staircase down there that climbs three flights and stops in the air. From the bat, it looks almost proud of itself.",
+		"I can see a stair that goes up and up and then simply ends. The bat does what it couldn't.",
+	},
+	["tir.journey.w25.ruinward.005"] = {
+		"tops the outer wall, where a Deathguard on the walkway turns a glowing gaze up at the bat and then back to the road.",
+		"crosses the wall above a lone Deathguard sentry, who glances up, decides the bat is none of his business, and looks away.",
+	},
+	["tir.journey.w25.ruinward.006"] = {
+		"The streets of the lower city are still there if you know how to look: lines of rubble, a doorstep, a hearthstone with nothing around it.",
+		"From above, the old town is just outlines. A square of stones where a house was. A smaller square inside it: the hearth.",
+	},
+	["tir.journey.w25.ruinward.007"] = {
+		"Kings lived down there once. Now it's the bats that come and go.",
+		"A whole royal court, and the only procession leaving from here has leather wings.",
+		"That was a palace. Now it's a perch.",
+	},
+	["tir.journey.w25.ruinward.008"] = {
+		"rises past a bell tower with no bell, its empty frame open on four sides to the wind of the climb.",
+		"climbs alongside a hollow belfry, the beam where the bell once hung still black with old soot.",
+	},
+	["tir.journey.w25.ruinward.009"] = {
+		"Up close the ruins are rubble and nettles and a certain smell. From here they're almost a city plan. Distance is kind to masonry.",
+		"On foot they're a mess of broken stone. Ten wingbeats up, they look like someone's careful drawing of a city.",
+	},
+	["tir.journey.w25.ruinward.010"] = {
+		"looks down past the bat's shoulder at a doorway still barred by a fallen, charred beam, as though someone meant to keep the fire out.",
+		"glimpses, as the bat banks, a blackened beam lying across a doorway below, the door behind it gone to ash.",
+	},
+	["tir.journey.w25.ruinward.011"] = {
+		"Each wingbeat takes a piece of the ruins away: a wall, then a tower, then the whole broken crown of the hill folded into the haze.",
+		"The ruins don't so much fall away as shrink politely, wall by wall, until the hill wears them like a crumbled hat.",
+	},
+	["tir.journey.w25.ruinward.012"] = {
+		"flies low over a dry fountain in the old square, its basin choked with leaves and its carved spout still open-mouthed.",
+		"rises above a broken fountain whose stone fish still gape at a basin that has held only dead leaves for years.",
+	},
+	["tir.journey.w25.ruinward.013"] = {
+		"Banners must have ridden out of that gate once, a whole column of them, trumpets and all. I'm leaving above it, on a bat, with a pack that clinks.",
+		"The kings' processions left through that gate below, I suppose. Mine is one bat and a bag of odds and ends.",
+	},
+	["tir.journey.w25.ruinward.014"] = {
+		"watches the ivy on the outer walls turn from leaves to a dark stain to nothing, as the bat gains height.",
+		"sees the ruins lose their details as the bat climbs: first the cracks go, then the ivy, then the windows.",
+	},
+	["tir.journey.w25.ruinward.015"] = {
+		"Somebody ran a market in that square. Somebody shouted prices across it. The bat doesn't care, and from up here neither does the square.",
+		"Down in that square there were stalls once; the cart ruts still show from up here. The rest of the noise went with the people.",
+	},
+	["tir.journey.w25.ruinward.016"] = {
+		"sees three ruined towers fall into line, one behind another, like a single tower that has been cut into slices.",
+		"lines up, as the bat wheels, three broken towers one behind the other, until they make one tower sliced through at different heights.",
+	},
+	["tir.journey.w25.ruinward.017"] = {
+		"Home drops away under the wings. Ruins on top, the city underneath: not much to look at, but it never asked me to be alive.",
+		"The ruins shrink behind me. Strange thing to call home, a broken palace with the dead keeping house beneath it. It suits me.",
+	},
+	["tir.journey.w25.ruinward.018"] = {
+		"passes above what were palace gardens, the clipped hedges grown out into shapeless walls of thorn.",
+		"flies over the ruined gardens of the kings, where the paths can still be traced under the weeds like old scars.",
+	},
+	["tir.journey.w25.ruinward.019"] = {
+		"Goodbye, ruins. Try not to fall down any further while I'm away.",
+		"Don't crumble without me.",
+		"Stay where you are, old stones. You're good at it.",
+	},
+	["tir.journey.w25.ruinward.020"] = {
+		"In the gaps between the stones there's a faint green glow, coming up from below. From the air it looks as if the hill is thinking.",
+		"A thread of green light leaks out of the shafts in the ruins. Seen from up here, the hill seems to have something burning inside it, quietly.",
+	},
+	["tir.journey.w25.ruinward.021"] = {
+		"I wonder what the courtiers saw from these towers. Probably the same fields, greener, with someone in them.",
+		"The kings must have stood up there and looked out on all this. Same hills, same roads. A different color entirely.",
+	},
+	["tir.journey.w25.ruinward.022"] = {
+		"glances down at a toppled column lying across the old processional way, broken into three neat drums like a dropped stack of coins.",
+		"passes over a fallen column on the paved avenue below, split into drums that lie in a row as if someone meant to put it back.",
+	},
+	["tir.journey.w25.ruinward.023"] = {
+		"There are stairs in the ruins that go down into the dark, and from up here you can see how many. More than any visitor ever counts.",
+		"From above, the ruins are full of holes going down: stairwells, shafts, broken cellars. The hill is more hollow than it lets on.",
+	},
+	["tir.journey.w25.ruinward.024"] = {
+		"Somebody built all that to last forever. It nearly worked.",
+		"Those walls were meant to outlive everyone. They have, mostly.",
+		"All that stone, and the bats outlast it.",
+	},
+	["tir.journey.w25.ruinward.025"] = {
+		"rises over the ruins where a tattered Forsaken banner snaps on a broken pole, the only thing in the courtyard moving faster than the bat.",
+		"goes past a ragged banner of the Forsaken nailed to the wall, its cloth stiff and stained, flapping once as the wings go by.",
+	},
+	["tir.journey.w25.ruinward.026"] = {
+		"The ruins look tidier with every wingbeat. Give me another minute and they'll look freshly built.",
+		"Higher up, the cracks go first, then the rubble. Give it a little more and the old capital looks almost fit for a coronation.",
+	},
+	["tir.journey.w25.ruinward.027"] = {
+		"rises beside the stump of a great tower whose top half lies spread across the courtyard below, each block where it fell.",
+		"climbs past a tower snapped off at the middle, and sees below the rest of it laid out in a wide fan of stone across the paving.",
+	},
+	["tir.journey.w25.ruinward.028"] = {
+		"rises over the ruins as the dawn picks out the tops of the broken towers first, gray going to a pale, tired gold.",
+		"climbs into the dawn, the first light catching the jagged tops of the towers while the courtyard below still sits in shadow.",
+	},
+	["tir.journey.w25.ruinward.029"] = {
+		"Sometimes I look back and swear the ruins are watching me go. Ruins don't watch. These ones manage anyway.",
+		"I glance back at the ruins as the bat turns, and the empty windows look back. It's only gray light through broken stone. Mostly.",
+	},
+	["tir.journey.w25.settling.001"] = {
+		"The wings fold, and the quiet comes in so fast it's almost loud. I can hear grit settling.",
+		"When the wings stop, the silence doesn't arrive all at once. It comes back in pieces: a loose pebble, a creak of harness, then nothing.",
+		"No more wings. My ears keep listening for them anyway, like a tongue looking for a missing tooth.",
+	},
+	["tir.journey.w25.settling.002"] = {
+		"slides down from the saddle and stands a moment with one hand still on the harness, waiting for {g:his|her} knees to agree that the flight is over.",
+		"unhooks {g:his|her} boots from the stirrups and climbs down stiffly, flexing fingers that have forgotten how to open.",
+		"lowers {g:himself|herself} from the bat with more care than grace, testing the paving with one boot before trusting it with the other.",
+	},
+	["tir.journey.w25.settling.003"] = {
+		"Thank you, bat. Truly. Now let go of my cloak.",
+		"Off you go, then. Somebody here will find you a better rider.",
+		"Good flight. Mostly. The middle part, anyway.",
+	},
+	["tir.journey.w25.settling.004"] = {
+		"I spent the whole descent planning a graceful dismount. My legs had other plans.",
+		"In my head I stepped off like the hero of a ballad. In fact it was more of a slither.",
+	},
+	["tir.journey.w25.settling.005"] = {
+		"is met by the bat handler before the claws have even settled, a dry hand already reaching for the reins.",
+		"lands to find the handler waiting at the edge of the rubble; he takes the bat's head and murmurs to it, low, and the beast quiets.",
+		"has hardly let go of the saddle before the handler is there, checking the harness buckles with quick dead fingers.",
+	},
+	["tir.journey.w25.settling.006"] = {
+		"Down here the gray light has a different weight. Up there it was something to fly through; on the stones it just sits on everything.",
+		"The haze looked thin from the saddle. Standing in it, it's the color of everything: walls, weeds, my own sleeves.",
+	},
+	["tir.journey.w25.settling.007"] = {
+		"Mind the loose stones, everyone. I nearly lost an ankle to that one.",
+		"Careful where you step here. Half this courtyard is still deciding whether to fall over.",
+		"Watch the slab by the gate. It rocks, and it's louder than it looks.",
+	},
+	["tir.journey.w25.settling.008"] = {
+		"steps clear just as the bat shakes itself out from ears to claws, spraying a fine gray dust over half the courtyard.",
+		"has barely set foot on the paving when the bat gives a great full-body shudder, and {g:he|she} gets a face full of whatever the beast was carrying in its fur.",
+		"is stepping away when the bat sneezes, a wet, astonishing sound, and the handler doesn't even look up.",
+	},
+	["tir.journey.w25.settling.009"] = {
+		"picks a few bits of grit out of {g:his|her} collar, shakes out {g:his|her} cloak, and only then looks around.",
+		"spends the first moments on the ground brushing dust from {g:his|her} sleeves, as though the ruins would mind.",
+		"runs a hand through {g:his|her} hair, finds it full of grit and knots, and gives up on it until later.",
+	},
+	["tir.journey.w25.settling.010"] = {
+		"After all that noise of wings, my own footsteps sound rude.",
+		"I'm walking softly and I don't know why. After the racket of the flight, the ruins just seem to ask for it.",
+		"Without the wings, the ruins are so still that I can hear my boots creak.",
+	},
+	["tir.journey.w25.settling.011"] = {
+		"He's all yours. Mind the left wing; it's been sulking.",
+		"Here you are, handler. One bat, slightly used.",
+		"Your beast, back in one piece. Me too, more or less.",
+	},
+	["tir.journey.w25.settling.012"] = {
+		"watches the handler feel along the bat's wing bones, testing each joint by touch, before leading the beast back to its perch.",
+		"hands the reins over and watches the handler look the bat over the way a cooper looks over a returned barrel: slowly, and without a word.",
+	},
+	["tir.journey.w25.settling.013"] = {
+		"I can tell exactly where I sat in the saddle: it's the only part of me that isn't covered in dust.",
+		"My hair has set into the shape of the flight. It'll take the whole walk to argue it down.",
+		"There's grit in my collar, grit in my gloves, and somehow grit in my ears. The flight packs it in everywhere.",
+	},
+	["tir.journey.w25.settling.014"] = {
+		"settles near the roost, where the other bats hang folded in their rows and turn their great ears, one after another, toward the arrival.",
+		"lands below a row of resting bats that rustle and shift on their perches, then settle, as if counting the returned one before going back to sleep.",
+	},
+	["tir.journey.w25.settling.015"] = {
+		"Which way out of this rubble? Every arch looks the same from down here.",
+		"On my feet. Now to find a way through all this masonry.",
+	},
+	["tir.journey.w25.settling.016"] = {
+		"My knees think the flight is still going. I'll give them a moment to catch up.",
+		"Every joint I own has an opinion about that saddle, and they're all sharing it now.",
+		"Stiff in the knees, stiff in the hands, and the stones are in no hurry to make it better.",
+	},
+	["tir.journey.w25.settling.017"] = {
+		"gets a curt nod from the handler and nothing more, which in these ruins counts as a warm welcome.",
+		"receives from the handler a single rasped word of greeting, and that is the whole ceremony.",
+	},
+	["tir.journey.w25.settling.018"] = {
+		"lands under the empty gaze of a sentry posted on a broken wall, who watches the landing and then turns back to watching nothing.",
+		"climbs off within sight of a lone sentry on the rubble, who follows the landing without a flicker and goes back to the gray horizon.",
+	},
+	["tir.journey.w25.settling.019"] = {
+		"lets go of the harness one finger at a time, the leather straps leaving pale marks across {g:his|her} palms.",
+		"pries {g:his|her} hands from the saddle horn and shakes them out, the grip of the flight still locked in the knuckles.",
+	},
+	["tir.journey.w25.settling.020"] = {
+		"Did anyone else feel the ground tilt, or was that just me?",
+		"Give me a moment. My legs are still in the saddle.",
+		"Is it normal for the ground to feel this far away and this close at once?",
+	},
+	["tir.journey.w25.settling.021"] = {
+		"Down here the air smells of damp mortar and old ash. Up there it smelled of nothing at all, which was almost worse.",
+		"The first thing the ruins give back is a smell: crumbled mortar, moss, and something burnt in some forgotten year, almost sweet now.",
+		"Moss and chill mortar. Not a pleasant smell, but an honest one, and it means I've stopped moving.",
+	},
+	["tir.journey.w25.settling.022"] = {
+		"The handler doesn't speak, the bat doesn't speak, the walls certainly don't. It's a good place to put my thoughts back in order.",
+		"No one here asks how the flight was. In Tirisfal, arriving is a private matter.",
+		"Nobody shouts a welcome, nobody asks for news. The ruins let me arrive in peace, and I'm grateful for it.",
+	},
+	["tir.journey.w25.settling.023"] = {
+		"steps out of the bat's shadow into the flat gray light of the ruins, where nothing casts much of a shadow at all.",
+		"climbs down into a gray, even light that makes every stone in the courtyard look the same age.",
+	},
+	["tir.journey.w25.settling.024"] = {
+		"The handler is already talking to the bat, low and steady. I'd wager the bat gets more kindness here than most travelers do.",
+		"I was handed down from the saddle with less ceremony than the bat gets led to its perch. Fair enough; it did the flying.",
+		"Claws first, rider second: the handler checked the bat before he so much as looked at me. I approve. The bat did the hard part.",
+	},
+	["tir.journey.w25.settling.025"] = {
+		"looks down at {g:his|her} boots, finds them gray to the ankle with the dust of Lordaeron's great courtyard, and decides that counts as a souvenir.",
+		"stamps {g:his|her} feet on the paving to wake them up, raising small gray puffs that drift off and settle on the ruins they came from.",
+	},
+	["tir.journey.w25.settling.026"] = {
+		"watches the bat fold its wings the way a clerk folds a letter, edge to edge, before it shuffles off on its knuckles.",
+		"stands aside while the bat gathers its great wings in against its body, crease by crease, and goes still.",
+		"sees the bat tuck its wings with a dry leathery creak and drop onto all fours, suddenly half its size and twice as awkward.",
+	},
+	["tir.journey.w25.settling.027"] = {
+		"Exactly where I meant to be. Good bat.",
+		"Landed, and nothing broken. I'll take it.",
+		"Down where I aimed. The bat gets the credit; I get the dust.",
+	},
+	["tir.journey.w25.settling.028"] = {
+		"Somewhere in the descent I decided I'd never fly again. Somewhere on the stones I changed my mind. It's a familiar cycle.",
+		"Every landing I swear off bats. Every departure I forget I swore.",
+		"On the way down: never again. On the stones: well, maybe. By the gate I'll be planning the next flight.",
+	},
+	["tir.journey.w25.settling.029"] = {
+		"looks up from the courtyard at the gray above, trying to find the line the bat came down along, and finds only haze.",
+		"tips {g:his|her} head back once on the ground, as if the path of the descent might still be drawn on the air.",
+	},
+	["tir.journey.w25.settling.030"] = {
+		"Down in the rain. The flagstones are slick and the bat is sulking, and honestly I'm with the bat.",
+		"Rain on the ruins, rain running down the old walls in black streaks. The bat shook itself and I got most of it.",
+	},
+	["tir.journey.w25.settling.031"] = {
+		"That was a long time in the saddle. My legs have forgotten they belong to me and are only now being reminded.",
+		"A long flight, and the stillness at the end of it feels almost wrong, like a song stopping mid-verse.",
+	},
+	["tir.journey.w25.settling.032"] = {
+		"climbs down after the long flight in stages: one leg, a pause, the other leg, and a hand on the bat's flank until the stones stop drifting.",
+		"stands in the courtyard for a while after the long ride, rolling {g:his|her} shoulders until they remember how to sit straight.",
+	},
+	["tir.journey.w25.settling.033"] = {
+		"Long flight. If anyone needs me, I'll be standing very still for a bit.",
+		"That went on forever. Somebody hold the bat; I want to be sure it isn't going anywhere.",
+		"My legs think we're still up there. After that much flying, I can't blame them.",
+	},
+	["tir.journey.w25.settling.034"] = {
+		"Steady, steady. There. Feet first, the way the handler likes.",
+		"Landed among kings. Well, among their furniture.",
+	},
+	["tir.journey.w25.settling.035"] = {
+		"Thanks for the ride, handler. I'll pretend I enjoyed it.",
+		"Your bat found the one flat stone in the whole ruin. Clever beast.",
+	},
+	["tir.journey.w25.settling.036"] = {
+		"I wonder whether the handler remembers this courtyard from before. Plenty of the Forsaken must have walked here living. I don't ask; it seems a rude question to arrive with.",
+		"The handler moves through the ruins without looking down, the way you walk in a house you've known all your life. Perhaps that's exactly what this is to him.",
+	},
+	["tir.journey.w25.settling.037"] = {
+		"The bat is already forgetting me. A twitch of the ears, a yawn full of teeth, and I'm just another weight it carried.",
+		"I thought we'd shared something up there, the bat and I. It yawned at me and turned away. So much for that.",
+		"The bat didn't even look back when the handler led it off. I've been dismissed by grander creatures, but not often.",
+	},
+	["tir.journey.w25.settling.038"] = {
+		"After the wings, my ears ring a little, and the ring has the same pitch as the gray light. I can't explain it better than that.",
+		"There's a hum left in my ears from the flight. It fades the way the haze fades at the edge of sight: never quite all the way.",
+	},
+	["tir.journey.w25.settling.039"] = {
+		"is down before the dust has finished rising, and walks out of it toward the broken gate, eyes narrowed.",
+		"steps out of the swirl of grit the landing kicked up and blinks the courtyard back into focus.",
+	},
+	["tir.journey.w25.settling.040"] = {
+		"lands near the handler's work: a coil of spare straps, a bucket, a stool worn smooth, the whole trade of the roost laid out on a broken step.",
+		"climbs down beside a heap of harness waiting for repair, and steps over it with care, as one does with someone else's tools.",
+	},
+	["tir.journey.w25.settling.041"] = {
+		"lands among the stones and finds a spider rebuilding its web between two fallen blocks, unbothered by bats or by anyone.",
+		"steps off beside two fallen blocks and the web strung between them, which has survived the wings better than the ruins survived the war.",
+	},
+	["tir.journey.w25.upwing.001"] = {
+		"feels the bat gather itself on the flagstones, a bunch of muscle under the saddle, and then the courtyard is simply not there.",
+		"sits tight as the bat crouches, springs, and leaves a little whirl of grit spinning where its claws had been.",
+		"is jolted upward as the bat kicks off from the cracked stones, the gravel of the courtyard rattling in its wake.",
+	},
+	["tir.journey.w25.upwing.002"] = {
+		"There's always that first drop off the edge before the wings catch. I know it's coming. My hands never believe me.",
+		"The bat falls a yard before it climbs. Every time I forget, and every time my fingers remember.",
+		"First the drop, then the climb. The bat insists on the order.",
+	},
+	["tir.journey.w25.upwing.003"] = {
+		"Mind the archway. Mind the... fine. You minded it.",
+		"Up, up, up. Good. Now stay up.",
+		"That was a wall. You know that was a wall, yes?",
+	},
+	["tir.journey.w25.upwing.004"] = {
+		"tightens both hands on the saddle as the courtyard tilts away, flagstones sliding sideways out of view.",
+		"grips the harness while the ground swings under the bat's first turn, the broken paving wheeling like a dropped plate.",
+	},
+	["tir.journey.w25.upwing.005"] = {
+		"The sound changes first. Down among the walls every wingbeat came back as an echo. Out here nothing answers it.",
+		"Below, the stones threw each flap of the wings back at me. A few beats higher the echo gives up, and there is only air.",
+	},
+	["tir.journey.w25.upwing.006"] = {
+		"is followed up by a puff of courtyard dust, which keeps pace for a few yards and then thinks better of it.",
+		"rises trailing a plume of grit from the courtyard that chases the bat a little way, loses interest, and sinks back.",
+	},
+	["tir.journey.w25.upwing.007"] = {
+		"First minute in the air: the wind finds the gap at my collar, the loose buckle on my pack, the glove seam I never mended.",
+		"The wind goes over me like a guard at a gate: collar, cuffs, every buckle I didn't tighten. Nothing gets past it.",
+		"A few wingbeats up and the air is already searching my clothes for gaps. It finds every one.",
+	},
+	["tir.journey.w25.upwing.008"] = {
+		"watches the bat's shadow slide across the cracked courtyard, slip over the lip of the wall, and drop away into the rubble beyond.",
+		"sees {g:his|her} own shadow, joined to the bat's, run over the broken paving and fall off the edge of the ruins.",
+	},
+	["tir.journey.w25.upwing.009"] = {
+		"Steady now. You keep flying, I'll keep quiet. Fair trade.",
+		"Easy. No rolls, no dives, and you won't hear a word out of me.",
+		"No tricks, please. I've seen what became of the towers.",
+	},
+	["tir.journey.w25.upwing.010"] = {
+		"leans forward over the bat's neck as the climb steepens, for all the good it does.",
+		"hunches low in the saddle during the steep first climb, as though taking up less room might help the wings.",
+	},
+	["tir.journey.w25.upwing.011"] = {
+		"Everything in my pack shifts at once. Somewhere in there a flask is now upside down. I'll find out which later.",
+		"The bag on my back rearranges itself on the climb. I hear something clink that should not clink.",
+	},
+	["tir.journey.w25.upwing.012"] = {
+		"rises with a corner of {g:his|her} cloak snapping behind like a flag nobody asked for.",
+		"pulls away from the ruins while {g:his|her} cloak cracks and flaps, signaling to no one in particular.",
+		"climbs with {g:his|her} cloak streaming out behind, cracking like a sail with nowhere to be.",
+	},
+	["tir.journey.w25.upwing.013"] = {
+		"One moment the stones are under me, solid and cold. The next they're something I'm looking at.",
+		"Strange how quickly the ground stops being where I stand and starts being a view.",
+		"A wingbeat, and the courtyard goes from floor to picture.",
+	},
+	["tir.journey.w25.upwing.014"] = {
+		"sets a loose stone rolling as the bat pushes off, and hears it clatter down a flight of broken steps somewhere below.",
+		"leaves behind the click of a pebble knocked loose by the takeoff, still bouncing down the ruined stair as the wings climb.",
+	},
+	["tir.journey.w25.upwing.015"] = {
+		"Try not to scrape anything historic on the way up.",
+		"Careful with the towers. They can't afford to lose any more of themselves.",
+	},
+	["tir.journey.w25.upwing.016"] = {
+		"My hands tighten on their own on the climb. I tell them it's fine. They tighten more.",
+		"I didn't decide to grip this hard. My fingers did, somewhere around the top of the wall.",
+	},
+	["tir.journey.w25.upwing.017"] = {
+		"bursts up out of the ring of broken walls into open air, the bat's wings cracking like wet canvas on each downstroke.",
+		"climbs free of the ruins all at once, the leathery wings snapping taut and the whole country flung wide underneath.",
+	},
+	["tir.journey.w25.upwing.018"] = {
+		"The handler said something just as the bat lifted off. Advice, probably. It's down there now, with the rest of the ground.",
+		"The handler called something after me at the last moment. Too late to hear it. I hope it wasn't important.",
+	},
+	["tir.journey.w25.upwing.019"] = {
+		"squints into the rush of air in the first minute of the flight, eyes narrowed until the bat settles into its stroke.",
+		"blinks hard against the wind of the climb, the ruins blurring below until the wings find their rhythm.",
+	},
+	["tir.journey.w25.upwing.020"] = {
+		"I count wingbeats until the climb levels off. Usually around ten. This time twelve, and I choose not to take it personally.",
+		"Ten wingbeats, more or less, from the stones to level flight. I count them every time, as if it were my job.",
+	},
+	["tir.journey.w25.upwing.021"] = {
+		"pulls {g:his|her} collar up with one hand and keeps the other on the harness while the bat claws its way out of the courtyard's still air.",
+		"hunches into {g:his|her} cloak against the first cold rush above the walls, one hand never leaving the strap.",
+	},
+	["tir.journey.w25.upwing.022"] = {
+		"Every takeoff, the same promise: this time I'll look elegant. Every takeoff, the bat lurches and I look like a sack of turnips.",
+		"I had planned a dignified departure. The bat had other plans, mostly involving a lurch.",
+		"I keep meaning to leave gracefully. The bat keeps meaning otherwise.",
+	},
+	["tir.journey.w25.upwing.023"] = {
+		"Higher. Higher. That's fine. That's enough. That's... fine.",
+		"Nobody look down. I'm looking down.",
+		"Up's fine. Up's good. Just don't do the wobble.",
+	},
+	["tir.journey.w25.upwing.024"] = {
+		"hears the last sounds of the ruins fall away under the wings: a loose shutter knocking, a voice at the courtyard's edge, then only air.",
+		"leaves behind, one by one, the small noises of the ruins: a door creaking somewhere, the handler's mutter, the scrape of a sentry's boot.",
+	},
+	["tir.journey.w25.upwing.025"] = {
+		"My ears ring a little on the climb. Then the ringing becomes the wind, and the wind becomes the flight.",
+		"The air turns thin and cold over the walls and hums in my ears. Good. A hum is better than thinking.",
+	},
+	["tir.journey.w25.upwing.026"] = {
+		"is carried out over the edge of the ruins with a sideways swoop, the bat testing the air before it commits to climbing.",
+		"feels the bat drop a wing, swing out over the rubble, and only then start to climb in earnest.",
+	},
+	["tir.journey.w25.upwing.027"] = {
+		"gives the handler, already small below, a nod that the handler does not return.",
+		"glances back at the handler shrinking on the flagstones, who has already turned to the next bat without a wave.",
+	},
+	["tir.journey.w25.upwing.028"] = {
+		"rises out of the ruins into a thin, steady rain, the drops running off the bat's wings in strings as it climbs.",
+		"climbs into the rain, the wet flagstones of the courtyard shining dully below and then gone.",
+	},
+	["tir.journey.w25.upwing.029"] = {
+		"lifts off into a thick fog, the ruined towers turning to soft shapes and then to nothing a few wingbeats up.",
+		"climbs through the fog with only the bat's wingbeats to say which way is up, the courtyard gone a yard below the claws.",
+	},
 ]==])

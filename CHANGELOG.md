@@ -8,6 +8,51 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W25: the capital Undercity, its thoughts and quest turn-ins, and the flights of Teldrassil and Tirisfal Glades (issue #138)
+
+The twenty-fifth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), strict and random need. Its pools were
+the first row of the table after the journey fix of the need model: the `journey` pools of **Teldrassil** and
+**Tirisfal Glades** (640 texts each: 35 strict + 605 random) and the **capital Undercity** (1,720), all with the
+`zone` condition. **1,260 intentions, 3,000 texts per language** (6,000 in both), written by fourteen parallel writer
+subagents (authors `ai-w25-<unit>`, Opus at medium effort), each on its own angle and its own id families, trimmed to
+each pool's need (no text over it: 14 third variants dropped), and passed through the archive (drafts, `cli dups
+--state draft` with no exact and no near duplicate and no over-used opening or closing, submit, owner sample, approve,
+export; the round trip is an empty diff). No literary piece and no `tier` field; the invented sayings and customs are
+attributed to a voice. The addon goes from 31,188 to **32,448 intentions** and from 74,642 to **77,642 texts per
+language**. Ids are `und.<event>.w25.<family>.NNN` in `eastern_undercity`, `tel.journey.w25.<family>.NNN` in
+`kalimdor_teldrassil` and `tir.journey.w25.<family>.NNN` in `eastern_tirisfal`.
+
+- **Added: Undercity thoughts** (`muse`, 672 intentions, 1,589 texts) in seven angles: how the city is built (rings,
+  vaults, crypts, sluices, masonry), the Royal Apothecary Society seen from outside (its rumors told only as whispers),
+  the Forsaken as people, history (Terenas, the prince, the plague, the Banshee Queen, the Scarlet Crusade, the pact
+  with the Horde) as memory or as voices, the work and trade of the quarters, the character's own errands and small
+  moments, and sound, light and stillness (the priests of the Forgotten Shadow quoted, never preached).
+- **Added: Undercity quest turn-ins** (`quest_complete`, 55 intentions, 131 texts): the hand-over by dead hands, what
+  comes after it, and what the character says aloud. No line names the quest, the giver or the reward, or says where
+  the work was done or how the character came down to the city.
+- **Added: the flights of Teldrassil** (`journey`, 266 intentions, 640 texts: 320 at take-off, 320 at landing), at the
+  hippogryph roost of Rut'theran Village, and **of Tirisfal Glades** (267 intentions, 640 texts: 320 and 320), at the
+  bat handler on the ruins of the old capital above Undercity: the places where `World:CheckFlightStart` and
+  `CheckFlightEnd` fire for those zones (ADR 0050 amendment). No line claims the character is inside Darnassus or
+  Undercity, a take-off line never says where the flight goes, a landing line never says where it came from, and only
+  `journeyMin = 300` lines (14) speak of a long flight. The hippogryph and the bat are the rider's mount there without
+  a `faction`: only one side flies from each.
+- **A zone line holds for the whole place and nothing more**, as in W16-W24: no "our people", home ground or the queen
+  as the speaker's own without a `race` or `faction` (`race = "Scourge"` or a guest's own race, `faction = "Horde"`,
+  `not = {race = "Scourge"}` for a living guest's view, `race = "NightElf"` on Teldrassil; at most 1 line in 8 per
+  writer, 72 lines in all), no claim that the character is new, no quarter named as "here" without its client
+  `subzone` (Trade, Magic, Rogues', War and Royal Quarter, The Apothecarium; 50 lines), no fight against the citizens,
+  and **the Forsaken body rule** for Undercity and Tirisfal: the hearer may be dead or alive, so no breath, heartbeat,
+  sweat, warm blood or own hunger, and no own rot or stitches without `race = "Scourge"`. Undercity lines have no sky,
+  hour or weather and no `time`, `weather` or `indoors` (the city is underground; the client flag is uncertain); the
+  flights write `time` or `weather` when they name them (41 lines). Place names stay English in Italian ("i Reietti",
+  "la Dama Oscura" as the archive writes them).
+- **The gap after W25** (per language): soft and strict need met (gap **0**, the strict 70 of the journey fix
+  written); random need 276,109, gap **201,964** (was 204,964, exactly 3,000 less). **70 waves** left. The next row
+  of WAVES.md is now the capitals **Ironforge** (1,266: its small pools) and **Undercity** (1,734).
+- **Measured.** `run_tests` M2: pick 35.9 → **35.9** thousand Lua instructions (p95 61.5 → **61.5**) (reference 36.4, fails at 54.6); `bench_pool` (C0j): a pick on pools grown 16 times costs **35.9** against **35.5** on today's (**1.01** times; gate 1.25). `bench_scale`: memory 62.8 → 65.0 MB, pick 25.5 → 25.5 thousand instructions (p95 54.1); bytes per synthetic rule 1,679 → 1,710 at 10,000 rules, 1,244 → 1,267 at 50,000. `bench_trial --long 20`, seeds 1-5, first exact repetition (mean) and repeated share, main → W25: orc **9.4** h and **1.2%**, troll **9.3** h and **1.6%**, human **11.4** h and **1.5%**, identical seed by seed (no route of the trial reaches Undercity, Teldrassil or Tirisfal Glades).
+- **Tests:** counts: base intentions 32405, lines loaded 32412; README totals. No test needed a change of logic.
+
 ### Need model: `journey` place lines only where a flight starts or ends (ADR 0050, amendment)
 
 Found by W23 (PR #317): the engine offers `journey` only when a flight starts or ends (`World:CheckFlightStart` and

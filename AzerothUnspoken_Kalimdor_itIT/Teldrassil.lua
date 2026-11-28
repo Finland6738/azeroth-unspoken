@@ -1695,4 +1695,1176 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_teldrassil", [==[
 		"La pioggia è finita. Le foglie mi gocceranno sul collo ancora per un bel pezzo, ma mi accontento.",
 		"Ha smesso di piovere, a quanto pare. Ora tutta la foresta profuma di bucato.",
 	},
+	["tel.journey.w25.landfall.001"] = {
+		"tocca terra con un sobbalzo che sale dai talloni fino ai denti, e resta in sella ancora un attimo prima di fidarsi delle ginocchia.",
+		"atterra sulla sabbia più bruscamente del previsto, e non si muove dalla sella finché il mondo non smette di scivolare di lato.",
+		"sente l'atterraggio piombare tutto insieme nella schiena, e aspetta, le mani ancora sulle cinghie, che finisca di salire.",
+	},
+	["tel.journey.w25.landfall.002"] = {
+		"L'isola è salita dall'acqua piano piano: prima una riga scura, poi una verde, poi troppa per guardarla tutta insieme.",
+		"Sull'acqua non c'era niente, poi una sagoma, e la sagoma è cresciuta finché non è rimasta solo lei.",
+		"Una macchia sul bordo dell'acqua, poi una macchia con dei contorni, poi corteccia. Arrivare è il mondo che completa i dettagli.",
+	},
+	["tel.journey.w25.landfall.003"] = {
+		"Ci sono tutte le braccia e tutte le gambe. Ho controllato.",
+		"Arti al completo. L'ippogrifo può fare l'inchino.",
+		"A terra, e in un pezzo solo. In più pezzi sarebbe stato un atterraggio peggiore.",
+	},
+	["tel.journey.w25.landfall.004"] = {
+		"stacca le dita dalle cinghie una per una, e si accorge solo ora di quanto stringessero.",
+		"molla le cinghie e apre e chiude le mani, che a quanto pare hanno stretto molto più forte di quanto si volesse ammettere.",
+	},
+	["tel.journey.w25.landfall.005"] = {
+		"Le gambe credono ancora di stringere una sella. Impareranno.",
+		"Stare in piedi è un trucco che conoscevo. Mi sta tornando in mente.",
+		"La terra è immobile. Fin troppo immobile, dopo tutto quel dondolare.",
+	},
+	["tel.journey.w25.landfall.006"] = {
+		"vede il battito d'ali finale disegnare piccole creste nella sabbia attorno agli stivali, poi l'aria si affloscia e tace.",
+		"smonta mentre le ali si chiudono, e la sabbia fine sollevata dall'atterraggio si posa sugli stivali come farina.",
+		"guarda il pulviscolo sollevato dall'atterraggio ricadere sulla spiaggia in una nuvoletta lenta e scintillante, granello dopo granello nella luce.",
+	},
+	["tel.journey.w25.landfall.007"] = {
+		"Prima dell'isola, l'albero. Si è alzato dall'orizzonte molto prima che sotto comparisse una riva, come se non gliene servisse una.",
+		"Ho visto il tronco per primo, piantato in un mare che non sembrava avere niente per reggerlo. La terra sotto si è fatta vedere solo alla fine.",
+	},
+	["tel.journey.w25.landfall.008"] = {
+		"smonta con più dignità di quanta l'atterraggio ne meritasse, e si toglie una piuma dalla manica come se non ci fosse mai stata.",
+		"scende e si sistema i vestiti con grande cura, come se l'ultimo minuto di sbandamenti fosse capitato a qualcun altro.",
+	},
+	["tel.journey.w25.landfall.009"] = {
+		"Nell'ultimo tratto l'acqua è passata dal blu fondo al verde, poi alla sabbia chiara che traspariva. Così ho capito che c'eravamo quasi.",
+		"Me l'ha detto prima il colore dell'acqua: scuro, poi verde, poi così limpido da contare le increspature sul fondo.",
+		"Verso la fine il mare ha rinunciato tutto d'un tratto alla sua profondità. Prima era un pavimento scuro, poi si vedevano le alghe ondeggiare sotto di noi.",
+	},
+	["tel.journey.w25.landfall.010"] = {
+		"Grazie. Per stavolta di cielo ne ho avuto abbastanza.",
+		"Bel volo. Adesso resto qui a non muovermi per un po'.",
+	},
+	["tel.journey.w25.landfall.011"] = {
+		"sente gli zoccoli dell'ippogrifo trovare il suolo: un saltello, un altro, poi una scivolata nella sabbia prima di fermarsi.",
+		"asseconda l'atterraggio, una fila di balzi sulla spiaggia, ognuno più basso del precedente, finché la bestia si ferma e si scrolla.",
+		"riceve uno scossone in avanti quando gli zoccoli anteriori si piantano e i posteriori seguono un istante dopo, scavando due solchi nella sabbia.",
+	},
+	["tel.journey.w25.landfall.012"] = {
+		"Una cosa va detta per la sabbia: perdona. Le mie ginocchia un po' meno.",
+		"Sulla sabbia si atterra nel modo più gentile possibile, e le ginocchia hanno protestato lo stesso.",
+	},
+	["tel.journey.w25.landfall.013"] = {
+		"rimane immobile mentre il rombo del volo svanisce dalle orecchie, e la prima cosa a riempire il vuoto è il sibilo della schiuma sulla sabbia.",
+		"aspetta che il ruggito del vento se ne vada dalla testa; al suo posto arriva qualcosa di piccolo e vicino, l'acqua che sposta i sassolini sul bordo.",
+		"sente il fischio dell'aria spegnersi poco a poco, finché un solo gabbiano, da qualche parte sulla spiaggia, resta il suono più forte.",
+	},
+	["tel.journey.w25.landfall.014"] = {
+		"Arrivare dal cielo vuol dire arrivare tutto d'un colpo. Nessuna strada per abituarsi: solo il mare, e poi questo.",
+		"Con le ali non c'è modo di abituarsi a un posto con calma. Un attimo prima è una macchia, quello dopo ci sei dentro.",
+		"A piedi un posto ti viene incontro un campo e una siepe per volta. Dalla sella compare e basta, e ti chiede di stargli dietro.",
+	},
+	["tel.journey.w25.landfall.015"] = {
+		"controlla a tastoni la cintura e le tasche, una dopo l'altra, come fa chi viaggia dopo qualunque cosa che scuota.",
+		"tasta lo zaino per assicurarsi che niente sia rimasto per aria, e pare quasi stupirsi che sia tutto lì.",
+	},
+	["tel.journey.w25.landfall.016"] = {
+		"Ricordatemi: è la sabbia che è venuta su, o siamo noi che siamo scesi?",
+		"Il terreno mi è venuto incontro. Molto gentile, forse un po' troppo zelante.",
+	},
+	["tel.journey.w25.landfall.017"] = {
+		"Là fuori era tutto azzurro e in movimento. Qui è tutto verde e marrone, e resta dove l'hanno messo. Gli occhi hanno bisogno di un attimo.",
+		"Il volo era solo acqua e riverbero. Adesso ci sono corteccia, muschio, tetti di legno, e lo sguardo non sa dove posarsi.",
+	},
+	["tel.journey.w25.landfall.018"] = {
+		"pesta un piede, poi una seconda volta, saggiando la spiaggia come un'asse che potrebbe cedere.",
+		"batte un tallone sulla sabbia compatta, come se il terreno dovesse dimostrare qualcosa prima di ricevere tutto il peso.",
+	},
+	["tel.journey.w25.landfall.019"] = {
+		"Dal largo l'albero sembrava l'albero maestro di una nave troppo grande per salpare. Solo alla fine lo scafo è diventato un'isola.",
+		"Un albero maestro con una vela verde, ho pensato all'inizio. Poi l'isola è affiorata sotto, l'albero è diventato tronco e la vela una foresta.",
+		"Per quasi tutto l'avvicinamento non sapevo cosa stessi guardando: un pilastro, un albero di nave, una colonna di fumo diventata verde. L'ha deciso la sabbia.",
+	},
+	["tel.journey.w25.landfall.020"] = {
+		"scivola giù dal fianco dell'ippogrifo invece di scendere, e finisce su un ginocchio, in una posa che da lontano potrebbe sembrare voluta.",
+		"un po' scende e un po' cade dalla sella, e trasforma l'inciampo in uno stiramento dall'aria studiatissima.",
+	},
+	["tel.journey.w25.landfall.021"] = {
+		"Un volo lungo, e mare per tutto il tempo. Ho gli occhi pieni di azzurro; ci vorrà un po' perché il verde riesca a entrare.",
+		"Mi è passata sotto così tanta acqua che la sabbia sembra una diceria. Continuo ad aspettarmi che ondeggi.",
+	},
+	["tel.journey.w25.landfall.022"] = {
+		"scende dalla sella a tappe dopo il lungo volo, come se a ogni giuntura si dovesse chiedere il permesso a parte.",
+		"si districa dalla sella a fatica alla fine di un volo lungo: prima un ginocchio, poi la schiena, per ultimo il collo.",
+	},
+	["tel.journey.w25.landfall.023"] = {
+		"È durata parecchio. Credo di meritarmi una seduta su qualcosa che non sbatte le ali.",
+		"La schiena ha preso la forma della sella. Potrebbe decidere di tenersela.",
+	},
+	["tel.journey.w25.landfall.024"] = {
+		"Abbastanza tempo sull'acqua da cominciare a dare un nome alle onde. Che sollievo guardare qualcosa che resta uguale.",
+		"Quanta acqua, per tutto quel tempo. Qui c'è un albero che domani sarà ancora allo stesso posto, e la cosa mi consola.",
+	},
+	["tel.journey.w25.landfall.025"] = {
+		"scende nel buio su una sabbia chiara che la luna rende quasi bianca, mentre le lanterne del villaggio brillano viola tra le radici.",
+		"atterra al chiaro di luna: la spiaggia è una striscia d'argento, alle spalle l'acqua nera, davanti le luci tenui del villaggio.",
+	},
+	["tel.journey.w25.landfall.026"] = {
+		"L'alba ha trovato l'isola prima di me. Quando abbiamo toccato la sabbia, la prima luce stava già scendendo per la corteccia verso l'acqua.",
+		"Siamo arrivati con l'alba alle spalle, e l'albero l'ha presa per primo, in alto, molto prima che un po' ne arrivasse sulla spiaggia.",
+	},
+	["tel.journey.w25.landfall.027"] = {
+		"atterra sulla sabbia butterata dalla pioggia e corre al riparo sotto le radici, dove le gocce cadono più lente e più grosse da lassù.",
+		"scende con i vestiti zuppi, la pioggia che cola dalle piume davanti a sé, e cerca il primo riparo sotto una radice.",
+	},
+	["tel.journey.w25.landfall.028"] = {
+		"Acqua da sopra, acqua da sotto. Il mare e la pioggia si sono messi d'accordo.",
+		"A nuoto sarebbe stato più asciutto. E forse più veloce.",
+	},
+	["tel.journey.w25.landfall.029"] = {
+		"Ecco. Bell'atterraggio. Applaudirei, ma mi sto ancora tenendo.",
+		"Grazie, amico. Va' a mangiarti il tuo pesce, o qualunque cosa mangi.",
+	},
+	["tel.journey.w25.landfall.030"] = {
+		"asseconda l'ultima picchiata radente sull'acqua bassa, così vicina da poterla toccare, poi la sabbia, poi l'immobilità.",
+		"sente l'ippogrifo spalancare le ali all'ultimo istante, tutta la bestia che frena contro l'aria, prima che gli zoccoli mordano la sabbia.",
+	},
+	["tel.journey.w25.landfall.031"] = {
+		"Ho deciso che gli atterraggi sono la parte che preferisco. Non per l'atterraggio in sé: per quello che viene dopo, cioè non volare.",
+		"Di tutto il volo, il pezzo che preferisco è questo: quando è finito e nessuno mi chiede più di tenermi.",
+	},
+	["tel.journey.w25.liftwing.001"] = {
+		"sale accanto a una radice larga come una strada, la corteccia incrostata di sale bianco dove arrivano le onde, e poi la radice è sotto e alle spalle.",
+		"si alza vicino a una grande radice viscida di alghe sul pelo dell'acqua, tanto da vedere le conchiglie attaccate, poi d'un tratto la supera.",
+	},
+	["tel.journey.w25.liftwing.002"] = {
+		"Il villaggio si riduce a una manciata di tetti. L'albero non si riduce affatto: diventa solo più difficile da credere.",
+		"Rut'theran è già un villaggio giocattolo, tutto tetti ricurvi e lanterne minuscole. L'albero alle sue spalle non si fa più piccolo perché me ne vado.",
+		"L'albero non rimpicciolisce mentre salgo. Lo fa tutto il resto, con garbo, come per fargli spazio.",
+	},
+	["tel.journey.w25.liftwing.003"] = {
+		"vede il molo passare sotto, un tratto marrone sottile sull'acqua verde, con qualcuno in fondo non più grande di uno spillo.",
+		"abbassa lo sguardo sul molo che scorre via, pali e assi ridotti a una riga tracciata sull'acqua.",
+	},
+	["tel.journey.w25.liftwing.004"] = {
+		"Da quest'altezza si vede che è l'isola ad aggrapparsi all'albero, e non il contrario: un piccolo orlo di sabbia e roccia attorno alla caviglia di un gigante.",
+		"Da quassù l'isola quasi non è un'isola: una frangia di riva attorno al piede dell'albero, come se il terreno vi si fosse raccolto per ripararsi.",
+		"Vista intera, l'isola è un orlo di sabbia con un gigante in piedi sopra. Me l'ero sempre figurata al contrario.",
+	},
+	["tel.journey.w25.liftwing.005"] = {
+		"Sempre enorme. Speravo che da quassù sembrasse ragionevole.",
+		"Niente da fare. Anche dall'alto è troppo grande.",
+	},
+	["tel.journey.w25.liftwing.006"] = {
+		"sente cambiare l'aria quando l'ippogrifo esce dal riparo delle radici: ferma e tiepida un attimo prima, poi una spinta fredda dal mare aperto.",
+		"prende in pieno la prima raffica appena la salita supera le radici, dove finisce l'aria riparata e comincia il vento di mare.",
+	},
+	["tel.journey.w25.liftwing.007"] = {
+		"Viste dall'alto, le radici si intrecciano fino ai bassi fondali, e l'acqua tra l'una e l'altra ha una dozzina di verdi diversi.",
+		"Tra le radici il mare si raccoglie in sacche, ognuna con il suo verde. Da terra non me n'ero mai {g:accorto|accorta}.",
+		"Dall'alto vedo le vie che la marea si apre tra le radici, piccoli canali levigati nella sabbia.",
+	},
+	["tel.journey.w25.liftwing.008"] = {
+		"sale a scossoni, e ogni colpo d'ala è un gradino che l'ippogrifo fa due alla volta.",
+		"si alza a strappi irregolari, come se l'ippogrifo salisse una scala che vede solo lui.",
+	},
+	["tel.journey.w25.liftwing.009"] = {
+		"Strano vedere su quanto poco terreno poggia l'albero. Un orlo di sabbia, un po' di pietra, e sotto tutto il resto il mare.",
+		"Tutta quell'altezza, e da qui pare poggiare su quasi niente: un ritaglio di spiaggia e radici che sprofondano nell'acqua fonda.",
+		"Un anello di schiuma, una striscia di riva, poi l'abisso. La cosa più grande che abbia mai visto si regge sul quasi niente.",
+	},
+	["tel.journey.w25.liftwing.010"] = {
+		"guarda il villaggio rimpicciolire tra le pieghe delle radici finché si vedono solo le lanterne, e poi nemmeno quelle.",
+		"vede i tetti viola di Rut'theran ritirarsi nell'ombra tra le radici, come se l'albero ci tirasse sopra una coperta.",
+	},
+	["tel.journey.w25.liftwing.011"] = {
+		"Su, su, su. Così, brava bestia.",
+		"Più in alto. Bene. Continua.",
+	},
+	["tel.journey.w25.liftwing.012"] = {
+		"L'albero continua i suoi secoli che io sia ai suoi piedi o sopra l'acqua. Lo trovo riposante, non triste.",
+		"La mia partenza non conta niente per una cosa così antica. Non è un'offesa; è una specie di permesso.",
+		"Sono un istante nella vita di quell'albero, e pure fugace. Strano come questo renda più facile partire.",
+	},
+	["tel.journey.w25.liftwing.013"] = {
+		"osserva la costa che si srotola mentre il volo sale: una curva di sabbia chiara, rocce scure, radici, poi sabbia daccapo, come se l'isola scrivesse sempre la stessa parola.",
+		"segue con gli occhi la curva della riva, sabbia, pietra e radice a turno, finché non piega fuori vista dietro il tronco.",
+	},
+	["tel.journey.w25.liftwing.014"] = {
+		"Ho girato tutto quel villaggio senza vederlo mai intero. C'è voluto un ippogrifo.",
+		"Buffo: da terra Rut'theran sembrava un labirinto. Da quassù sono sei tetti e un molo.",
+		"Tutte le svolte sbagliate laggiù, e da quassù il villaggio intero mi sta sotto il pollice.",
+	},
+	["tel.journey.w25.liftwing.015"] = {
+		"sbatte forte le palpebre quando la salita {g:lo|la} porta fuori dall'ombra dell'albero, nella luce aperta sopra l'acqua.",
+		"esce dal riparo delle radici all'aperto, e deve strizzare gli occhi finché la vista non si abitua.",
+	},
+	["tel.journey.w25.liftwing.016"] = {
+		"Ogni kaldorei conosce l'albero da sotto. Pochi di noi lo vedono così, da fuori, tutto in una volta.",
+		"Ho percorso le sue radici e i suoi sentieri alti, e non l'ho mai visto intero se non nel momento in cui lo lascio.",
+	},
+	["tel.journey.w25.liftwing.017"] = {
+		"sente l'ippogrifo stabilizzarsi quando le radici sono ben sotto, e i battiti d'ala si distendono in un ritmo facile e ondeggiante.",
+		"si rilassa quando la salita finisce e il colpo d'ala della bestia rallenta in qualcosa di abbastanza regolare da starci sopra senza pensarci.",
+		"si scioglie in sella quando l'ippogrifo smette di salire e comincia semplicemente a volare: la differenza si sente in ogni battito.",
+	},
+	["tel.journey.w25.liftwing.018"] = {
+		"Salutate l'albero, gente. Tanto non risponde.",
+		"Addio, albero. Eri molto... alto. Non mi viene altro.",
+	},
+	["tel.journey.w25.liftwing.019"] = {
+		"I piedi mi fanno male per le assi e la sabbia. Quassù penzolano liberi e non hanno più niente da fare.",
+		"Finalmente, dopo un bel pezzo, le gambe non hanno niente da fare. Penzolano, e ringraziano.",
+		"Basta assi, basta sabbia negli stivali. Be', un po' di sabbia negli stivali.",
+	},
+	["tel.journey.w25.liftwing.020"] = {
+		"guarda una grande radice correre sott'acqua e sbiadire nel verde, e si chiede fin dove arrivi prima di finire.",
+		"segue una radice oltre la riva finché il mare non la inghiotte, una sagoma scura sempre più tenue sotto le onde.",
+	},
+	["tel.journey.w25.liftwing.021"] = {
+		"Al crepuscolo, mentre parto, l'isola si fa viola alle mie spalle, radici, tetti e tutto, come intinta nella stessa tinta.",
+		"L'ultima luce sta sulla corteccia dell'albero mentre salgo, una striscia calda che scivola in su mentre la riva sotto si spegne.",
+	},
+	["tel.journey.w25.liftwing.022"] = {
+		"sale in piena luce, il sole caldo sulla schiena e il mare sotto che lo rimanda indietro a lastre.",
+		"sbuca dalle radici nel sole vivo, e l'ombra dell'ippogrifo sfiora l'acqua laggiù, piccola e veloce.",
+	},
+	["tel.journey.w25.liftwing.023"] = {
+		"Le isole sono fatte bene per partire: sai sempre il momento esatto in cui te ne sei {g:andato|andata}.",
+		"Con un'isola non c'è dubbio sul momento della partenza: la sabbia finisce, ed è fatta.",
+		"Su un'isola la partenza ha un bordo che si vede. Mi piace di più delle strade che sfumano e basta.",
+	},
+	["tel.journey.w25.liftwing.024"] = {
+		"Siamo già sopra le radici. Da {g:solo|sola} non ci sarei mai {g:arrivato|arrivata}.",
+		"Guarda, siamo già più in alto delle radici.",
+	},
+	["tel.journey.w25.liftwing.025"] = {
+		"resta in silenzio mentre l'isola ruota piano sotto il volo che sale, e non distoglie lo sguardo finché non è alle spalle.",
+		"tiene gli occhi sull'isola mentre gira laggiù, come si guarda il viso di un amico al momento di salutarsi.",
+		"continua a voltarsi a guardare l'isola che si rimpicciolisce, come per impararla a memoria.",
+	},
+	["tel.journey.w25.liftwing.026"] = {
+		"L'ippogrifo sale come se fosse in ritardo. Io non lo sono, ma non mi metto a discutere con chi ha le ali.",
+		"Qualcuno qui si sta divertendo. Credo sia l'ippogrifo.",
+	},
+	["tel.journey.w25.liftwing.027"] = {
+		"posa una mano piatta sulla sella e guarda per un po' le radici dell'albero, con l'immobilità di chi prende congedo da un anziano.",
+		"si gira in sella per tenere ancora un poco le radici in vista, come un kaldorei guarderebbe un anziano addormentato.",
+	},
+	["tel.journey.w25.liftwing.028"] = {
+		"Ritiro tutto quello che ho detto sull'altezza. Quasi tutto.",
+		"D'accordo. D'accordo! Va tutto bene. Più in alto va bene.",
+	},
+	["tel.journey.w25.liftwing.029"] = {
+		"guarda la spiaggia allontanarsi sotto: prima spariscono le impronte, comprese quelle dell'ippogrifo, poi la spiaggia stessa si assottiglia in una riga.",
+		"vede le tracce sulla sabbia sfocarsi e sparire mentre la salita si fa ripida, e presto l'intera spiaggia è un nastro chiaro.",
+	},
+	["tel.journey.w25.outbound.001"] = {
+		"sente l'ippogrifo raccogliersi sul trespolo, un fascio di muscoli sotto la sella, e d'un tratto le assi di Rut'theran non ci sono più.",
+		"si tiene alla sella mentre l'ippogrifo si acquatta, scatta e lascia il trespolo a tremare dietro di sé.",
+		"lascia il trespolo con un solo balzo pulito, il legno che scricchiola sotto gli zoccoli dell'ippogrifo nel momento in cui si stacca.",
+	},
+	["tel.journey.w25.outbound.002"] = {
+		"Tre colpi d'ala, e il chiasso del villaggio è già alle spalle. Al quarto se ne vanno anche le voci.",
+		"Il primo battito mi stacca dalle assi; al terzo, se chiamassi qualcuno sul trespolo, non mi sentirebbe nessuno.",
+		"Via dal posatoio, e i rumori del villaggio mi si staccano di dosso uno per uno, come foglie da un ramo nel vento.",
+	},
+	["tel.journey.w25.outbound.003"] = {
+		"E su. No, non guardare me, guarda dove vai.",
+		"Si parte. Occhi avanti, per favore: a guardare giù ci penso io.",
+	},
+	["tel.journey.w25.outbound.004"] = {
+		"si avvolge le redini un'altra volta attorno al polso mentre il trespolo sprofonda.",
+		"infila una cinghia allentata sotto il ginocchio un istante prima che il trespolo resti indietro, e poi non ci pensa più.",
+	},
+	["tel.journey.w25.outbound.005"] = {
+		"Ogni volta mi riprometto di salutare per bene un posto prima di partire. Poi le ali si aprono, e il momento è passato.",
+		"C'era una cosa che volevo dire a qualcuno, giù al villaggio. Aspetterà: ormai non ha scelta.",
+		"Niente tempo per i saluti. Quando si parte lo decide la bestia, e ha deciso.",
+	},
+	["tel.journey.w25.outbound.006"] = {
+		"si lascia dietro una spruzzata di sabbia sul trespolo quando l'ippogrifo si dà la spinta, e gli zoccoli battono una volta sul legno.",
+		"si ritrova in aria con un solo strattone; dietro, un po' di sabbia scivola tra le assi del posatoio.",
+	},
+	["tel.journey.w25.outbound.007"] = {
+		"Ogni volta che la bestia salta, una parte antica di me giura che stiamo cadendo. Ci vogliono quattro colpi d'ala per convincerla del contrario.",
+		"Lo stomaco resta sul trespolo un attimo dopo che il resto di me è partito. Poi mi raggiunge, sempre brontolando.",
+		"A ogni partenza lo stesso sobbalzo, e lo stesso pensiero sciocco: ecco, finiamo in acqua. Poi non ci finiamo.",
+	},
+	["tel.journey.w25.outbound.008"] = {
+		"Addio, Rut'theran. Tenete accese le lanterne.",
+		"Io vado. Badate voi al molo, eh.",
+	},
+	["tel.journey.w25.outbound.009"] = {
+		"vede una figura sul molo alzare la mano, e risponde prima che la distanza renda il gesto inutile.",
+		"sorprende qualcuno sul molo a seguire il volo con gli occhi, e ricambia lo sguardo finché il viso non è che un puntino.",
+		"scambia un cenno con uno sconosciuto sul molo mentre l'ippogrifo gli passa sopra: due persone che non si rivedranno, e lo sanno entrambe.",
+	},
+	["tel.journey.w25.outbound.010"] = {
+		"Lasciare quest'albero sembra meno lasciare un posto che uscire in punta di piedi da una stanza dove dorme qualcuno di molto vecchio.",
+		"Solo adesso, sopra l'acqua, mi accorgo di quanto camminassi piano laggiù. Come se l'albero potesse svegliarsi.",
+		"L'albero non mi guarda partire. Ne sono quasi {g:sicuro|sicura}. Quasi.",
+	},
+	["tel.journey.w25.outbound.011"] = {
+		"Ho pagato l'oste? Mi pare di aver pagato l'oste.",
+		"Aspetta, ho lasciato il mio... no. Niente. Vola.",
+	},
+	["tel.journey.w25.outbound.012"] = {
+		"si stringe il cappuccio mentre la prima raffica dal mare trova lo spiraglio del colletto.",
+		"incassa la testa tra le spalle contro il freddo che sale dall'acqua appena il trespolo resta indietro.",
+	},
+	["tel.journey.w25.outbound.013"] = {
+		"Niente strade per un po'. A guidare ci pensa un altro, e io devo solo non mollare la presa.",
+		"Per una volta non tocca a me scegliere la via. Mi tengo forte, e il resto lo sa la bestia.",
+		"Ali altrui, senso dell'orientamento altrui. Io ci metto solo il mio peso e la mia fiducia.",
+	},
+	["tel.journey.w25.outbound.014"] = {
+		"si lascia sfuggire un versetto poco dignitoso quando l'ippogrifo cala un poco prima di salire, e poi finge che fosse un colpo di tosse.",
+		"strilla al primo affondo delle ali, poi si schiarisce la gola come se niente fosse.",
+	},
+	["tel.journey.w25.outbound.015"] = {
+		"Lascio l'albero come si lascia il fianco di un genitore: con la voglia di partire, e un po' di vergogna per quella voglia.",
+		"Ogni volo che lascia l'isola tira lo stesso filo dentro di me. Teldrassil ci lascia andare; non ci lascia mai del tutto.",
+	},
+	["tel.journey.w25.outbound.016"] = {
+		"sposta il peso all'indietro mentre l'ippogrifo s'impenna, le ginocchia strette, e il villaggio gli scivola sotto il ventre.",
+		"asseconda la salita, le ginocchia premute sui fianchi della bestia, mentre i tetti di Rut'theran passano sotto e finiscono alle spalle.",
+	},
+	["tel.journey.w25.outbound.017"] = {
+		"Le mani stringono sempre troppo, il primo minuto. Poi si ricordano che la sella non mi disarciona, e mollano da sole.",
+		"Nocche bianche, come sempre, finché l'ippogrifo non trova il suo ritmo. Poi le dita si allentano senza chiedermi il permesso.",
+		"Ho volato abbastanza da saperlo, eppure le dita si piantano sulla sella come se dovesse loro dei soldi.",
+	},
+	["tel.journey.w25.outbound.018"] = {
+		"Con calma, bella bestia. Di cielo ce n'è per tutti e due.",
+		"Niente fretta, amico. Trova il tuo passo.",
+	},
+	["tel.journey.w25.outbound.019"] = {
+		"sente andarsene l'ultimo del villaggio: un'imposta, un richiamo, una risata, ognuno più sottile del precedente, poi solo vento e ali.",
+		"ascolta Rut'theran ammutolire alle spalle, un suono dopo l'altro, finché non ne resta che lo scricchiolio della sella.",
+		"sente la risacca sotto il molo, poi solo la risacca, poi nemmeno quella, mentre la salita {g:lo|la} porta dentro il rumore stesso del vento.",
+	},
+	["tel.journey.w25.outbound.020"] = {
+		"Una foglia del villaggio è salita con me, incollata alla manica. Più tardi sarà molto confusa.",
+		"Ho una foglia impigliata nel colletto, clandestina dal posatoio. Non ho cuore di buttarla fuori bordo.",
+	},
+	["tel.journey.w25.outbound.021"] = {
+		"si alza dal chiarore delle lanterne di Rut'theran nella notte, e sotto le luci del villaggio si stringono in un grappolo di scintille viola.",
+		"sale nel buio lontano dal villaggio, e le poche luci si raccolgono piccole e violacee ai piedi delle radici.",
+	},
+	["tel.journey.w25.outbound.022"] = {
+		"Qualunque cosa fossi {g:venuto|venuta} a fare su quest'isola, è fatta, o fatta abbastanza. Il resto può restare laggiù, con la sabbia.",
+		"Parto con i miei affari chiusi, o quasi chiusi: quel che manca se lo può tenere il mare.",
+		"Niente in sospeso che non possa aspettare. Più di così, nessuno chiude mai i conti.",
+	},
+	["tel.journey.w25.outbound.023"] = {
+		"Se qualcuno chiede, non ho mai avuto paura dell'altezza. Scrivetelo.",
+		"Calma assoluta. Questa è la mia faccia da persona calma.",
+	},
+	["tel.journey.w25.outbound.024"] = {
+		"abbassa la testa quando l'ala dell'ippogrifo risale accanto alla spalla al primo colpo, tanto vicina da scompigliare i capelli.",
+		"si ritrae davanti alla grande ala che si alza al suo fianco, poi ride di sé quando ricade in un battito lento.",
+	},
+	["tel.journey.w25.outbound.025"] = {
+		"Ricorderò l'isola per le cose piccole: lo scricchiolio delle assi del molo, il colore dei tetti, un gabbiano che non voleva saperne di lasciare un palo.",
+		"Quello che mi resta non è l'albero. È un chiodo storto sul molo, una lanterna col paralume incrinato, un gabbiano padrone di un palo.",
+		"Le cose grandi le dimenticherò per prime, lo so. Mi resterà l'odore delle assi bagnate.",
+	},
+	["tel.journey.w25.outbound.026"] = {
+		"si tasta una tasca, poi un'altra, con l'aria improvvisa di chi ha dimenticato qualcosa sull'isola, e rinuncia con un'alzata di spalle.",
+		"controlla cintura e borse in fretta mentre il trespolo si allontana, e pare rassegnarsi, se non proprio tranquillizzarsi.",
+	},
+	["tel.journey.w25.outbound.027"] = {
+		"Le radici custodiranno la riva mentre sono via. La custodivano prima che nascessi; la custodiranno dopo.",
+		"Qualunque cosa incontri là fuori, quest'albero resterà dove l'ho lasciato. È il dono di essere kaldorei: una cosa ferma.",
+	},
+	["tel.journey.w25.outbound.028"] = {
+		"Ciao, tetti! Ciao, molo! Ciao, albero enorme!",
+		"Addio, Rut'theran. Piccola e gentile, sei stata.",
+	},
+	["tel.journey.w25.outbound.029"] = {
+		"I voli notturni dall'isola sono la cosa più quieta che conosca. Le lanterne del villaggio sotto, qualche stella sopra, e in mezzo le ali.",
+		"Di notte il mare è solo un buio più fondo, e lo riconosco soltanto dal fruscio della risacca che svanisce dietro di me.",
+	},
+	["tel.journey.w25.outbound.030"] = {
+		"Op! Ecco fatto. Non era poi così difficile, no?",
+		"Ed ecco che il terreno se n'è andato. Che bello.",
+	},
+	["tel.journey.w25.outbound.031"] = {
+		"Non so mai che faccia fare quando lascio un posto. Quassù, almeno, non la guarda nessuno.",
+		"Partire mi rende sempre un po' {g:serio|seria}, poi un po' {g:sciocco|sciocca}. La parte sciocca se la prende l'ippogrifo.",
+	},
+	["tel.journey.w25.perch.001"] = {
+		"vede chi custodisce il posatoio dare un'ultima pacca al collo della bestia e farsi indietro, e all'ippogrifo basta come permesso.",
+		"coglie il piccolo gesto di chi bada agli ippogrifi, un palmo posato sul collo piumato e poi sollevato, e la bestia lascia subito il trespolo.",
+		"sente l'ippogrifo aspettare che la mano sul suo collo si stacchi; nell'istante in cui succede, sono già in aria.",
+	},
+	["tel.journey.w25.perch.002"] = {
+		"Prima di partire, chi custodisce il posatoio ha sussurrato qualcosa tra le piume vicino all'orecchio. Non a me. Pagherei bene per sapere cosa.",
+		"Una parola nell'orecchio dell'ippogrifo, troppo bassa per capirla, e poi lo slancio. Qualunque cosa fosse, la bestia l'ha capita meglio di quanto avrei fatto io.",
+		"Per ogni bestia c'è una parola, detta piano e da vicino sull'orlo del trespolo. Non ne ho mai capita una.",
+	},
+	["tel.journey.w25.perch.003"] = {
+		"nota gli altri ippogrifi girare la testa tutti insieme per guardare uno dei loro che parte, come sfaccendati appoggiati a una staccionata.",
+		"lascia il posatoio sotto lo sguardo di una fila di teste piumate che si voltano insieme, a giudicare la partenza.",
+	},
+	["tel.journey.w25.perch.004"] = {
+		"Un grazie a chi custodisce il posatoio, da parte mia! L'ho scordato, e da quassù tornare indietro è scomodo.",
+		"Grazie per la sella! E per l'uccello! Il resto lo grido da quassù!",
+	},
+	["tel.journey.w25.perch.005"] = {
+		"Il bordo del posatoio è consumato e chiaro dove gli zoccoli prendono lo slancio. Partenze senza numero, e il legno se le ricorda tutte.",
+		"Sull'orlo del trespolo le assi fanno una conca, levigata dagli zoccoli. Ci aggiungo anch'io la mia piccola parte.",
+		"L'asse da cui si parte è scavata fino a una conca pallida. Generazioni di zoccoli, una spinta dopo l'altra.",
+	},
+	["tel.journey.w25.perch.006"] = {
+		"lascia il posatoio proprio mentre chi lo custodisce passa alla bestia successiva, con la spazzola già in mano.",
+		"dà un'occhiata in basso: chi bada agli ippogrifi è già alle prese con un altro, a pettinargli l'ala come se questo volo non fosse mai esistito.",
+		"vede, mentre la bestia supera l'orlo, che l'asse di partenza viene già spazzata per chi verrà dopo.",
+	},
+	["tel.journey.w25.perch.007"] = {
+		"Il rituale di chi custodisce il posatoio non cambia mai: sottopancia, occhio, una parola, un passo indietro. Ho preso a contare insieme, come una formula portafortuna.",
+		"Prima il sottopancia, poi l'occhio della bestia, poi una parola sottovoce. Solo dopo, il passo indietro. Io aspetto quel passo.",
+		"Quattro gesti prima di ogni volo da qui, sempre nello stesso ordine. Al quarto la paura mi è passata. Quasi.",
+	},
+	["tel.journey.w25.perch.008"] = {
+		"sente un secchio di mangime tintinnare da qualche parte sul posatoio; tutte le teste piumate si girano da quella parte, nessuna verso chi parte.",
+		"si alza in volo al rumore di un secchio posato sulle assi, che agli altri ippogrifi interessa molto più della sua partenza.",
+		"ha appena lasciato le tavole quando qualcuno, sotto, scuote un secchio, e l'intero trespolo si scorda di {g:lui|lei} all'istante.",
+	},
+	["tel.journey.w25.perch.009"] = {
+		"{g:Pronto|Pronta}. Davvero. Non fateglielo capire che mento.",
+		"Calma assoluta, la mia. Che nessuno dica all'uccello come stanno le cose.",
+	},
+	["tel.journey.w25.perch.010"] = {
+		"lascia il posatoio alla luce delle lanterne; sotto, una lampada oscilla una volta in segno di saluto e si riduce a una scintilla.",
+		"si alza dal trespolo nel buio, le lanterne del villaggio sparse là sotto come braci in un focolare.",
+		"si affida alla bestia, che si lancia senza esitare nell'aria notturna con occhi molto migliori dei suoi.",
+	},
+	["tel.journey.w25.perch.011"] = {
+		"La pioggia fa perline sulle piume dell'ippogrifo e scivola via. Su di me non scivola da nessuna parte: si sistema.",
+		"Le piume respingono la pioggia, i mantelli la bevono. La bestia è asciutta e io sono la spugna sulla sua groppa.",
+	},
+	["tel.journey.w25.perch.012"] = {
+		"parte alle prime luci con un ippogrifo che si vede sveglio e irrequieto da prima di tutti, e lascia il posatoio con uno strillo di pura gioia.",
+		"sente la smania della bestia nella luce dell'alba; quasi non aspetta che le assi si sgombrino prima di saltare.",
+	},
+	["tel.journey.w25.perch.013"] = {
+		"Chi custodisce il posatoio non augura mai buona fortuna. Solo un cenno, come se la fortuna servisse a chi non ha controllato le fibbie.",
+		"Nessun saluto, solo un cenno verso i finimenti. Da queste parti vale come una benedizione.",
+		"Ho cercato un saluto con lo sguardo. Giù al trespolo guardavano le ali della bestia, non me. Giusto così.",
+	},
+	["tel.journey.w25.perch.014"] = {
+		"trova chi custodisce il posatoio già lì prima che gli zoccoli si fermino, una mano sulla briglia e una sola parola sottovoce, e la bestia si quieta.",
+		"fa appena in tempo a raddrizzarsi in sella che la briglia è già in buone mani, e una voce sommessa riporta l'ippogrifo giù dal volo.",
+		"vede chi bada agli ippogrifi farsi vicino mentre la bestia si assesta, una mano sul collo, e l'ultimo resto di selvatico se ne va.",
+	},
+	["tel.journey.w25.perch.015"] = {
+		"Chi custodisce il posatoio guarda prima la bestia e poi me, e il sorriso è solo per la bestia. Giusto. Il lavoro l'ha fatto lei.",
+		"A me tocca un'occhiata. All'ippogrifo uno sguardo attento, una carezza e una parola gentile. So qual è il mio ruolo in questa società.",
+		"Qui si chiede della bestia prima che di me. È giusto così, e scopro che non mi dispiace.",
+	},
+	["tel.journey.w25.perch.016"] = {
+		"si fa da parte mentre le zampe dell'ippogrifo vengono controllate una per una, ogni zoccolo sollevato come da un maniscalco.",
+		"guarda le mani attente che scorrono su ogni zampa della bestia, poi sollevano uno zoccolo per esaminarlo controluce.",
+	},
+	["tel.journey.w25.perch.017"] = {
+		"Le dita di chi custodisce il posatoio percorrono ogni ala per tutta la lunghezza, cercando una penna spaccata. Niente. Poi tocca a me, molto più in fretta.",
+		"Ogni atterraggio finisce con un'ispezione. Prima le ali, penna per penna. Io alla fine, di sfuggita e da lontano.",
+		"Una penna rotta lo terrebbe a terra per settimane, mi hanno detto. Per questo ogni ala si legge come un registro, prima di tutto il resto.",
+	},
+	["tel.journey.w25.perch.018"] = {
+		"Ha volato bene. Diteglielo voi da parte mia: da me non lo accetta.",
+		"Brava bestia, questa. Dategli qualcosa di buono dal secchio, va bene?",
+	},
+	["tel.journey.w25.perch.019"] = {
+		"sente gli ippogrifi del posatoio salutare la bestia che rientra con richiami bassi e chioccianti, e lei risponde a ciascuno mentre va al suo posto.",
+		"scende mentre dal trespolo sale un coro sommesso: gli altri ippogrifi che borbottano a quello appena atterrato.",
+		"nota le bestie sui trespoli sporgersi verso l'ultimo arrivato e toccargli il becco, una dopo l'altra, come vicini davanti a un cancello.",
+	},
+	["tel.journey.w25.perch.020"] = {
+		"Accanto al posatoio aspetta un secchio, e l'ippogrifo lo sapeva già da lassù. Si capiva dall'atterraggio.",
+		"È atterrato in fretta e se n'è andato più in fretta ancora. Sul trespolo c'è qualcosa che lo attira più della mia compagnia.",
+		"Qualcosa ha tintinnato sul posatoio mentre scendevamo, e giurerei che la bestia ha raddoppiato la velocità nell'ultimo tratto.",
+	},
+	["tel.journey.w25.perch.021"] = {
+		"si scosta mentre sabbia e polvere vengono spazzolate via dal fianco della bestia con colpi ampi e regolari, e chi l'ha cavalcata è già dimenticato.",
+		"si ferma un momento a guardare l'ippogrifo che viene strigliato, la spazzola che segue le piume nel loro verso.",
+		"resta lì mentre una spazzola dura si mette all'opera sui fianchi della bestia, e nessuno sembra aspettarsi da {g:lui|lei} altro che andarsene.",
+	},
+	["tel.journey.w25.perch.022"] = {
+		"Mi saluta nella nostra lingua, piano, chi custodisce il posatoio mentre si occupa della bestia. Una frase, e la riva sotto gli stivali sembra nostra.",
+		"Giù di sella, e dal trespolo una parola gentile in darnassiano. Non sapevo di aspettarla.",
+	},
+	["tel.journey.w25.perch.023"] = {
+		"scende in una pozza di luce, una lampada tenuta alta accanto al posatoio, e gli occhi dell'ippogrifo vi lampeggiano d'oro prima che si quieti.",
+		"atterra nel buio accanto al trespolo, dove una lanterna viene sollevata per indicare gli ultimi palmi di strada.",
+		"mette piede nell'aria notturna del posatoio, le bestie sui trespoli ridotte a sagome e al luccichio di occhi che osservano.",
+	},
+	["tel.journey.w25.perch.024"] = {
+		"È lo stesso dell'ultima volta? Mi guarda nello stesso modo.",
+		"Non ditemelo. Si ricorda di me. Quella faccia non è affetto.",
+	},
+	["tel.journey.w25.perch.025"] = {
+		"Il posatoio dopo un volo sa di piume calde, cuoio unto e qualcosa di verde e pungente che viene strofinato sui becchi.",
+		"Piume, olio da cuoio, paglia umida. L'odore del trespolo mi raggiunge prima che le gambe mi rispondano.",
+		"Attorno al posatoio c'è odore di unguento verde, quello per i becchi screpolati e gli zoccoli doloranti. Ormai lo riconoscerei ovunque.",
+	},
+	["tel.journey.w25.perch.026"] = {
+		"Il primo gesto dell'ippogrifo a terra è stata una scrollata in piena pioggia, mirata, ci giurerei, su di me. Ero già {g:fradicio|fradicia}. Voleva andare sul sicuro.",
+		"Pioggia sul posatoio e un uccello bagnato che si scrolla a un braccio da me. Non mi resta un punto asciutto da rovinare.",
+	},
+	["tel.journey.w25.plumage.001"] = {
+		"sente l'ippogrifo arruffare tutte le piume insieme, un brivido dalla cresta alla coda, e subito il posatoio non c'è più.",
+		"aspetta che passi il grande scrollone che la bestia si concede prima di ogni salto: le piume si sollevano, ricadono, e poi via.",
+		"regge il fremito che corre per tutta la schiena dell'ippogrifo mentre si gonfia tutto, poi scivola con lui oltre il bordo del posatoio.",
+	},
+	["tel.journey.w25.plumage.002"] = {
+		"Mi dimentico sempre dei palchi fino alla prima virata, quando una punta mi passa a un palmo dall'orecchio.",
+		"Corna di cervo. Su un uccello. A ogni virata me lo ricorda qualcosa di appuntito che mi sfiora la faccia.",
+		"La bestia gira la testa per saggiare l'aria, e le sue corna la tagliano a un dito dal mio naso.",
+	},
+	["tel.journey.w25.plumage.003"] = {
+		"Attento alle corna, attento alle... va bene, pensaci tu. Le porti da più tempo di me.",
+		"Piano con la testa! Quelle corna sono la cosa più appuntita quassù, e stanno a un palmo da me.",
+	},
+	["tel.journey.w25.plumage.004"] = {
+		"sente tre falcate di zoccoli rimbombare sulle assi del posatoio, poi una quarta che non tocca più niente.",
+		"conta i colpi degli zoccoli sulle tavole, uno, due, tre, e al quarto sotto di loro c'è solo aria.",
+		"sente gli zoccoli battere forte e svelti sul legno, una rincorsa da cavallo davanti a una staccionata, poi le ali fanno il resto.",
+	},
+	["tel.journey.w25.plumage.005"] = {
+		"Le piume sotto i palmi sono sovrapposte come le tegole di un tetto. L'aria non riesce a infilarcisi. Le mie dita ci provano lo stesso.",
+		"Sotto le mani il piumaggio è asciutto, fitto e tiepido, ogni penna sopra l'altra: un tetto che vola.",
+		"Affondo le dita tra le piume del collo mentre saliamo, e più vado a fondo più le trovo calde.",
+	},
+	["tel.journey.w25.plumage.006"] = {
+		"Prima del salto ha girato tutta la testa di lato per guardarmi con un occhio color ambra. Controllava il carico, immagino.",
+		"Un occhio tondo piantato su di me, senza un battito di palpebre, mentre andava verso il bordo. Poi ha deciso che andavo bene, e si è buttato.",
+		"Prima di lasciare le assi mi ha squadrato da capo a piedi da sopra la spalla. Ho avuto accoglienze più calde dai banchieri.",
+	},
+	["tel.journey.w25.plumage.007"] = {
+		"lascia che l'ippogrifo mordicchi una cinghia allentata con la punta del becco; soddisfatto, o annoiato, apre le ali e parte.",
+		"aspetta che la bestia saggi una fibbia col becco, giudichi la sella ben stretta e si lanci giù dal trespolo.",
+	},
+	["tel.journey.w25.plumage.008"] = {
+		"Questo ha le sue idee. Ha lasciato il posatoio un attimo prima del mio via, solo per farmi capire chi comanda.",
+		"È partito mentre mi sistemavo ancora, e scommetto che l'ha fatto apposta. Le bestie orgogliose non amano aspettare.",
+		"Io non avevo finito di sistemarmi. L'ippogrifo aveva finito di aspettare. Il suo voto contava di più.",
+	},
+	["tel.journey.w25.plumage.009"] = {
+		"Sì, sì, sei bellissimo. Lo dicono tutti, sul posatoio. Adesso vola.",
+		"Piano, orgoglioso. Lo so che sei il migliore. Fammelo vedere.",
+	},
+	["tel.journey.w25.plumage.010"] = {
+		"si abbassa mentre le ali si aprono più larghe del posatoio, le punte che sfiorano i pali, e il primo colpo solleva dalle assi un soffio di piumino.",
+		"vede le ali spiegarsi in tutta la loro apertura, più ampie del trespolo stesso, prima che il primo grande colpo li porti su e via.",
+		"resta {g:basso|bassa} in sella mentre l'ippogrifo spiega le ali; al primo battito polvere e piumino volano via dalle tavole.",
+	},
+	["tel.journey.w25.plumage.011"] = {
+		"Dev'essere in muta. A ogni colpo d'ala lascia dietro di sé un ciuffo di piumino, come una traccia per ritrovare la strada.",
+		"Il piumino si stacca dalla bestia a ogni battito e mulina nella scia. Di questo passo al posatoio toccherà fargli un cappotto a maglia.",
+	},
+	["tel.journey.w25.plumage.012"] = {
+		"Il mio popolo cavalca queste bestie da più tempo di quanto molti regni siano rimasti in piedi. Tutta quella storia non aiuta il mio stomaco al primo tuffo.",
+		"Kaldorei e ippogrifi: un'amicizia antica, dicono gli anziani. L'amicizia non arriva fino a una partenza gentile.",
+		"Il primo scossone giù dal posatoio mi sorprende sempre, dopo tutti gli ippogrifi che ho conosciuto. Certe cose, un kaldorei non smette mai di sentirle.",
+	},
+	["tel.journey.w25.plumage.013"] = {
+		"trasale al richiamo che l'ippogrifo lancia lasciando il trespolo, alto e squillante, e gli altri sul posatoio rispondono uno dopo l'altro.",
+		"sente la bestia gridare mentre si lancia, e gli ippogrifi rimasti indietro raccolgono il grido, una voce dietro l'altra.",
+	},
+	["tel.journey.w25.plumage.014"] = {
+		"Sotto la sella sento i grandi muscoli del petto contrarsi e tirare a ogni colpo, come remare, ma verso l'alto.",
+		"Ogni battito d'ala comincia da qualche parte sotto le mie ginocchia: una spinta di muscoli, poi la salita. Ho tutta quella fatica proprio sotto di me.",
+		"Nella sua schiena c'è un ritmo: la spinta, la trazione, la planata. Il mio corpo lo impara prima della mia testa.",
+	},
+	["tel.journey.w25.plumage.015"] = {
+		"sente l'ippogrifo toccare terra prima con gli zoccoli posteriori, poi con gli anteriori: un arresto in due tempi che risale attraverso la sella.",
+		"ondeggia in avanti all'atterraggio, zoccoli di dietro e poi davanti, e il colpo sale su per la schiena fino ai denti.",
+		"viene {g:spinto|spinta} dolcemente in avanti mentre gli zoccoli mordono il terreno, un paio dopo l'altro, e le ali si allargano un'ultima volta per frenare.",
+	},
+	["tel.journey.w25.plumage.016"] = {
+		"Appena scendo, si scuote dal becco alla coda e ogni piuma torna esattamente al suo posto. Pagherei per rimettermi in ordine così.",
+		"Una bella scrollata e la bestia sembra appena strigliata. Io sembro una cosa trascinata fin qui per il bavero.",
+		"Si arruffa, si assesta, ed è perfetto. Io mi passo una mano tra i capelli e peggioro la situazione.",
+	},
+	["tel.journey.w25.plumage.017"] = {
+		"Grazie. No, il cappello non te lo do.",
+		"Bel volo. Adesso molla la mia manica, per favore: non è roba da mangiare.",
+	},
+	["tel.journey.w25.plumage.018"] = {
+		"riceve una spinta sulla spalla dal piatto delle corna dell'ippogrifo: forse un ringraziamento, forse un invito a togliersi di mezzo.",
+		"si prende una spinta decisa dalla testa cornuta della bestia appena gli stivali toccano terra, e si sposta come le viene chiesto.",
+		"sente una testa piumata premere contro la sua schiena, quanto basta per {g:spostarlo|spostarla} di un passo verso il sentiero.",
+	},
+	["tel.journey.w25.plumage.019"] = {
+		"Le piume di fuori sono fredde d'alta quota. Sotto, se poso il palmo, il corpo è caldo come una pagnotta appena sfornata.",
+		"Freddo sopra, caldo sotto: tengo la mano sul suo fianco un momento più del necessario.",
+		"Il gelo del volo resta sulle punte delle piume. Un dito più giù, la bestia è calda come una pietra del focolare.",
+	},
+	["tel.journey.w25.plumage.020"] = {
+		"Ha cominciato a lisciarsi le penne prima ancora che ritrovassi l'equilibrio, come se portarmi l'avesse spettinato oltre ogni sopportazione.",
+		"La bestia si sta già pettinando l'ala col becco, con molta intenzione, proprio dove stava il mio ginocchio.",
+		"Appena fuori di sella, si mette a riordinare ogni piuma che ho toccato. Cerco di non offendermi.",
+	},
+	["tel.journey.w25.plumage.021"] = {
+		"guarda il terreno dell'atterraggio: impronte di zoccoli nette e precise nella sabbia, e accanto quelle dei suoi stivali, più goffe.",
+		"nota con che pulizia gli zoccoli dell'ippogrifo hanno inciso il suolo dove si è posato, e quanto male i suoi stivali le pasticciano.",
+	},
+	["tel.journey.w25.plumage.022"] = {
+		"Voli come un sogno e atterri come un sacco di rape. Lo dico con affetto.",
+		"Lassù leggero come una piuma. Quaggiù un po' meno. I miei denti se ne sono accorti.",
+		"Volo perfetto. Dell'atterraggio parliamo in privato.",
+	},
+	["tel.journey.w25.plumage.023"] = {
+		"guarda l'ippogrifo fermo, becco aperto e fianchi che si alzano e si abbassano, le piume sollevate per far uscire il caldo.",
+		"aspetta che la bestia si rinfreschi, ali socchiuse e becco spalancato come fanno gli uccelli, prima di lasciarsi condurre.",
+	},
+	["tel.journey.w25.plumage.024"] = {
+		"È andato dritto all'abbeveratoio senza voltarsi. Giusto. Farei lo stesso, ma con la birra.",
+		"Nessun saluto dall'ippogrifo, solo il rumore delle sue lunghe sorsate. Bestia onesta.",
+		"Prima l'abbeveratoio, e chi gli stava in groppa può aspettare. So benissimo qual è il mio posto.",
+	},
+	["tel.journey.w25.plumage.025"] = {
+		"È stanco anche lui, dopo tanta strada. Le punte delle ali gli pendono mentre torna al posatoio, e mi piace di più per questo.",
+		"Il volo lungo si vede anche sulla bestia: passo più lento, ali portate basse e molli. Il riposo ce lo siamo guadagnato insieme.",
+	},
+	["tel.journey.w25.plumage.026"] = {
+		"Da vicino, ora che sono a terra, i suoi occhi non sembrano affatto quelli di un uccello: profondi, cerchiati, pazienti. Mi guarda come se ricordasse ogni cavaliere venuto prima di me.",
+		"Mi tiene lo sguardo per un momento dopo che scendo di sella. In quell'occhiata c'è qualcosa di vecchio, più vecchio di ogni sella.",
+		"L'occhio di un ippogrifo, visto da terra, è una pozza scura con l'orlo d'oro. Abbasso lo sguardo io, prima di lui. Succede sempre.",
+	},
+	["tel.journey.w25.plumage.027"] = {
+		"appoggia per un momento la fronte al collo dell'ippogrifo dopo essere {g:sceso|scesa}, un ringraziamento kaldorei, e la bestia resta immobile per riceverlo.",
+		"posa il palmo sul petto della bestia e mormora in darnassiano, e l'ippogrifo china la testa ad ascoltare, come fanno queste creature con la loro gente.",
+	},
+	["tel.journey.w25.plumage.028"] = {
+		"dà una pacca riconoscente sul collo della bestia, e l'ippogrifo, orgoglioso com'è, fa finta di non essersene accorto.",
+		"offre all'ippogrifo una grattatina di ringraziamento sotto il becco; lui la concede esattamente finché gli va, poi si volta.",
+		"ringrazia sottovoce la bestia, che fissa l'acqua come se non l'avesse mai {g:visto|vista} in vita sua.",
+	},
+	["tel.journey.w25.rootward.001"] = {
+		"risale dalla battigia fino alla prima ombra delle radici, e la luce intorno cambia colore: dal riverbero del mare a un verde fioco di foglie.",
+		"si lascia la spiaggia aperta alle spalle in una dozzina di passi ed entra nell'ombra delle grandi radici, dove la luce si fa morbida e verde.",
+		"supera il confine tra riverbero e ombra, un passo che pare entrare in casa, anche se a fare da tetto sono soltanto legno e foglie.",
+	},
+	["tel.journey.w25.rootward.002"] = {
+		"Da vicino il tronco non è un tronco. È un paese di creste e burroni, con il muschio che cresce nelle valli.",
+		"Abbastanza vicina da toccarla, la corteccia smette di essere corteccia: diventa scogliere e canyon in miniatura, con uno scarabeo che ci si fa gli affari suoi.",
+		"Da qui l'albero non lo vedo. Vedo un solco solo, abbastanza fondo da nasconderci un braccio, e per cominciare basta e avanza.",
+	},
+	["tel.journey.w25.rootward.003"] = {
+		"saluta con un cenno una Sentinella al suo posto accanto al sentiero; lei risponde con un minimo inclinare del capo, lo sguardo già di nuovo sull'acqua.",
+		"passa accanto a una Sentinella di guardia vicino al posatoio, che concede a chi arriva un'occhiata misurata e la chiude lì.",
+	},
+	["tel.journey.w25.rootward.004"] = {
+		"Qualcuno l'ha piantato. Continuo a tornarci sopra. Qualcuno ha scavato una buca, e da lì è venuto fuori questo.",
+		"È un albero. Piantato. C'è stato un primo germoglio verde, una volta, e qualcuno l'ha annaffiato.",
+	},
+	["tel.journey.w25.rootward.005"] = {
+		"Allora, dove trova una panca un viaggiatore da queste parti?",
+		"Prima le cose importanti: un posto per sedersi che stia fermo.",
+	},
+	["tel.journey.w25.rootward.006"] = {
+		"segue una radice giù fino a dove entra nel mare, cerchiata di alghe e di conchigliette bianche fin dove arriva la marea.",
+		"appoggia una mano su una radice grossa come una casa, là dove sprofonda nell'acqua bassa, la pelle incrostata di conchiglie sotto il segno della marea.",
+	},
+	["tel.journey.w25.rootward.007"] = {
+		"Lassù in alto le foglie si muovono, e il suono arriva alla spiaggia tardi e fioco, come una folla che bisbiglia in un'altra stanza.",
+		"Dall'alto scende un fruscio: foglie troppo in alto per vederle, che parlano tra loro.",
+		"Qualcosa fruscia lassù, lontanissimo, e quando arriva fino a me è appena un suono, più che altro un cambiamento nel silenzio.",
+	},
+	["tel.journey.w25.rootward.008"] = {
+		"individua il sentiero che si inoltra tra le radici e lo imbocca senza fretta, mentre le gambe si riabituano alla terra.",
+		"volta le spalle alla spiaggia e si avvia verso i sentieri del villaggio, a gambe un po' larghe finché il terreno e i passi non si mettono d'accordo.",
+	},
+	["tel.journey.w25.rootward.009"] = {
+		"I kaldorei dicono di aver fatto crescere quest'albero per sostituirne uno a cui hanno rinunciato. Ai suoi piedi non riesco a immaginare com'era il primo.",
+		"Ho sentito dire che gli elfi della notte hanno coltivato quest'albero per riavere qualcosa perso in guerra. Da quaggiù sembra un modo molto grande di non dire addio.",
+	},
+	["tel.journey.w25.rootward.010"] = {
+		"fa per alzare lo sguardo sul tronco, ci ripensa, e guarda il villaggio, che ha dimensioni ragionevoli.",
+		"dà un'occhiata su per l'albero, poi torna in fretta ai tetti del villaggio, che almeno sono di una misura sensata.",
+	},
+	["tel.journey.w25.rootward.011"] = {
+		"La luce qui arriva tinta, come se fosse passata attraverso un'infinità di foglie strada facendo e da ognuna avesse preso un po' di verde.",
+		"Ai piedi dell'albero la luce è tutta di seconda mano. Ha attraversato un'intera foresta prima di arrivare a me.",
+		"Giù tra le radici la luce ha un'aria usata, ammorbidita e passata di mano, come un cappotto che conserva ancora la forma di qualcun altro.",
+	},
+	["tel.journey.w25.rootward.012"] = {
+		"Salve, albero. Non badare a me; passo soltanto qui sotto.",
+		"Con permesso. C'è solo qualcuno di piccolo, qui ai tuoi piedi.",
+	},
+	["tel.journey.w25.rootward.013"] = {
+		"sente le voci dal villaggio, voci kaldorei basse e senza fretta, e tra loro una risata che si allarga sull'acqua.",
+		"coglie il brusio del villaggio mentre le ali tacciono: una porta, qualche parola in darnassiano, un cesto appoggiato sul legno.",
+		"distingue, sotto la risacca, i piccoli rumori del villaggio che lavora: un mazzuolo su un piolo, un coperchio che si chiude, qualcuno che chiama un nome.",
+	},
+	["tel.journey.w25.rootward.014"] = {
+		"Qualunque cosa ci sia lassù, la regge questo. Ogni foglia, ogni stagno, ogni sentiero della chioma poggia sul legno che ho davanti.",
+		"Continuo a pensare al peso. Un'intera foresta, lassù, e tutta quanta sta in piedi su ciò che ho di fronte.",
+		"Mi dicono che tra quei rami ci sono dei laghi. Dei laghi. Appoggio il palmo sulla corteccia e provo a sentirli, e sento solo legno.",
+	},
+	["tel.journey.w25.rootward.015"] = {
+		"Dalla parte giusta dell'acqua, finalmente. La corteccia, il silenzio, le voci tenute basse: non sapevo quanto mi fosse mancata la quiete.",
+		"Sotto il nostro albero, finalmente. Persino la sua ombra è come una mano sulla spalla.",
+	},
+	["tel.journey.w25.rootward.016"] = {
+		"Elune protegga chi parte in volo, e grazie a lei per chi ritorna. Per ora sono tra i secondi.",
+		"Una parola di grazie a Elune, detta a mezza voce dove solo l'albero può sentirla.",
+	},
+	["tel.journey.w25.rootward.017"] = {
+		"appoggia il palmo su una radice mentre l'ippogrifo viene portato via, come si saluta una porta che si è sempre aperta.",
+		"sfiora di passaggio la corteccia di una radice, un attimo, senza guardare, il gesto di chi questo legno lo conosce bene.",
+	},
+	["tel.journey.w25.rootward.018"] = {
+		"passa sotto una gronda di legno ricurva rientrando dalla spiaggia, il legno lavorato come piace ai kaldorei, tutto linee ampie e niente spigoli.",
+		"osserva i tetti del villaggio, rialzati alle estremità come prue di barche, e le rampe che girano tra le radici.",
+		"nota che nel villaggio niente è davvero dritto: le travi si piegano, le ringhiere curvano, persino i gradini pendono un poco, come cresciuti invece che costruiti.",
+	},
+	["tel.journey.w25.rootward.019"] = {
+		"Lassù nella chioma c'è una città, quaggiù ci sono io, e in mezzo un mucchio di legno. Mi tengo volentieri la mia estremità.",
+		"La vista dal fondo di un albero del mondo è soprattutto albero. Mi dicono che in cima è più bella. Non ho fretta di verificare.",
+	},
+	["tel.journey.w25.rootward.020"] = {
+		"Piedi a terra, testa alta. Vediamo cos'ha da offrire questo villaggio in fatto di pasti caldi.",
+		"Terra, sabbia, alberi. Tutto quello che un viaggiatore può desiderare; manca solo qualcosa di caldo.",
+	},
+	["tel.journey.w25.rootward.021"] = {
+		"arriva mentre la luce se ne va, e le lanterne del villaggio si accendono una dopo l'altra tra le radici, tenui come lucciole.",
+		"scende al crepuscolo su una spiaggia color livido, l'acqua scura e la corteccia più bassa dell'albero che prende l'ultimo rosso.",
+	},
+	["tel.journey.w25.rootward.022"] = {
+		"Il sole sull'acqua alle spalle e l'ombra davanti. L'albero il sole se lo tiene quasi tutto, e al villaggio lascia quel che filtra.",
+		"Luce piena sulla spiaggia, penombra sotto le radici. Il giorno si ferma pochi passi più in là, dove decide l'albero.",
+	},
+	["tel.journey.w25.rootward.023"] = {
+		"Per un attimo nessuno ha bisogno di me. Della bestia si occupa qualcun altro, il villaggio ha da fare, e io sono solo qualcuno in piedi sulla sabbia.",
+		"Al posatoio nessuno mi chiede da dove arrivo. Mi va bene così. Preferisco restare un po' qui e lasciare che il volo finisca di posarsi.",
+	},
+	["tel.journey.w25.rootward.024"] = {
+		"scavalca con cura una radice spuntata in mezzo al sentiero, lucidata da tutti quelli che l'hanno scavalcata prima.",
+		"si china sotto un basso arco di radice risalendo dalla sabbia, la parte di sotto levigata e chiara per le teste e le mani dei viaggiatori.",
+		"si aggrappa a un nodo di radice sul pendio che sale dalla spiaggia, e lo trova già consumato a forma di presa.",
+	},
+	["tel.journey.w25.rootward.025"] = {
+		"La corteccia ha un odore nuovo. Non legno vecchio, umido e paziente, ma qualcosa di aspro e verde, come un gambo appena tagliato.",
+		"Sotto il sale c'è odore di linfa, fresco come un rametto spezzato. Per una cosa così grande, sa di giovane in modo assurdo.",
+		"Mi aspettavo che ai piedi di un albero del mondo si sentisse odore di vecchio, di cantina e foglie marce. Invece sa di primavera, e mi ha colto alla sprovvista.",
+	},
+	["tel.journey.w25.rootward.026"] = {
+		"Appena giù dal cielo e già lo sto fissando di nuovo. Certe abitudini non atterrano.",
+		"Uno penserebbe che dopo il volo ne avrei abbastanza di guardare in alto.",
+	},
+	["tel.journey.w25.rootward.027"] = {
+		"accenna un inchino a chi custodisce il posatoio prima di allontanarsi, e riceve in cambio la stessa piccola, seria cortesia.",
+		"china il capo verso il posatoio e chi lo custodisce lasciando la sabbia, una cortesia che i kaldorei ricambiano senza parole.",
+	},
+	["tel.journey.w25.rootward.028"] = {
+		"Un'isola è un buon posto in cui arrivare. Qualunque cosa mi inseguisse dovrebbe farsela a nuoto.",
+		"L'acqua tutt'intorno ha qualcosa di rassicurante. Qualunque cosa io abbia lasciato indietro avrebbe bisogno di una barca.",
+	},
+	["tel.journey.w25.rootward.029"] = {
+		"nota un tenue luccichio rosato tra gli edifici del villaggio, il portale che sale fino alla chioma, e lo osserva pensoso prima di voltarsi verso la spiaggia.",
+		"scorge tra le radici il bagliore del portale, rosa pallido e costante, l'unica porta di questa riva che si apre verso l'alto.",
+	},
+	["tel.journey.w25.rootward.030"] = {
+		"Un villaggetto rannicchiato ai piedi di qualcosa di enorme, che bada ai fatti suoi come se l'albero non ci fosse.",
+		"Reti da pesca, lanterne, un tetto da riparare. Il villaggio vive ai piedi di un gigante e si occupa delle piccole cose, e mi sembra giusto così.",
+	},
+	["tel.journey.w25.rootward.031"] = {
+		"Qualcuno si offende se mi siedo su questa radice per un momento? No? Bene.",
+		"Questa radice mi sembra una panca. Da adesso è una panca.",
+	},
+	["tel.journey.w25.rootward.032"] = {
+		"Nessuno scrive canzoni sull'arrivo. Non c'è niente da raccontare: ti fermi, ti guardi intorno, scegli una direzione. È la parte che ho finito per preferire.",
+		"Dicono che gli atterraggi siano noiosi. Per me sono la parte più onesta: niente vento, niente panorama, solo io e il posto dove mi ritrovo.",
+	},
+	["tel.journey.w25.seaward.001"] = {
+		"Un momento prima ci sono corteccia e sabbia da ogni parte; quello dopo, mezzo mondo è acqua, e continua fin dove arriva lo sguardo.",
+		"Fuori dalle radici, il mare si apre come un libro lasciato cadere piatto: largo, azzurro, e per ora muto.",
+		"Le radici restano indietro e d'un tratto niente ha più un bordo. Acqua, poi altra acqua, poi il cielo che comincia dove lei finisce.",
+	},
+	["tel.journey.w25.seaward.002"] = {
+		"guarda giù oltre la spalla dell'ippogrifo l'acqua che passa dal verde chiaro sopra la sabbia a un blu fondo e freddo.",
+		"osserva i bassi fondali farsi da verde vetro a blu scuro, mentre la riva resta indietro e il fondo sparisce alla vista.",
+		"scruta le secche sotto l'acqua limpida, lingue chiare che si allungano dalla riva e si arrendono una dopo l'altra.",
+	},
+	["tel.journey.w25.seaward.003"] = {
+		"Quanta acqua. Qualcuno l'ha mai contata?",
+		"Tutto quel mare. Mi ero {g:scordato|scordata} quanto ce ne fosse.",
+	},
+	["tel.journey.w25.seaward.004"] = {
+		"Qui fuori gli unici suoni sono le ali e il vento. Anche i pensieri mi escono più piano.",
+		"Sull'acqua aperta niente risponde. Il vento si prende ogni suono e non lo restituisce.",
+		"Sull'acqua c'è un silenzio tale che sento il cuoio della sella ogni volta che mi muovo.",
+	},
+	["tel.journey.w25.seaward.005"] = {
+		"supera un gabbiano sospeso immobile nel vento: l'uccello punta un occhio sull'ippogrifo e decide che non vale la pena agitarsi.",
+		"sorpassa una coppia di gabbiani che cavalcano la corrente sopra le onde; quelli lasciano all'ippogrifo un ampio varco, offesi.",
+	},
+	["tel.journey.w25.seaward.006"] = {
+		"Sotto queste onde, dicono i kaldorei, ci sono le rive di un tempo, quelle che percorrevano prima che il mare le coprisse.",
+		"C'era terra asciutta sotto tutta quest'acqua, un tempo, prima che il mondo si spezzasse: così raccontano i kaldorei. Da quassù quasi ci credo.",
+		"Al villaggio una sacerdotessa mi ha detto che il mare ricorda le foreste. A guardare tutta quest'acqua, non ho motivo di dubitarne.",
+	},
+	["tel.journey.w25.seaward.007"] = {
+		"strizza gli occhi alla luce sull'acqua, un campo di scaglie lucenti che si spostano a ogni raffica.",
+		"socchiude gli occhi contro lo scintillio delle onde, mille piccoli lampi che non stanno mai fermi.",
+	},
+	["tel.journey.w25.seaward.008"] = {
+		"Da quest'altezza le onde sembrano grinze su una coperta. Preferisco comunque non verificare quanto sia morbida.",
+		"Il mare da quassù è tutto pieghe, come un lenzuolo che nessuno ha lisciato. Non è un letto, mi ricordo.",
+		"Viste dall'alto le onde sembrano pigre, si rigirano nel sonno. Laggiù, sospetto, sono tutt'altro.",
+	},
+	["tel.journey.w25.seaward.009"] = {
+		"si sporge un poco per vedere le righe bianche della risacca che si rompono attorno alle radici, poi ci ripensa.",
+		"azzarda un'occhiata oltre il fianco, alla schiuma che segna le radici, e si raddrizza piuttosto in fretta.",
+	},
+	["tel.journey.w25.seaward.010"] = {
+		"Davanti, acqua aperta e niente sopra. È quanto di più simile a una pagina bianca il mondo sappia offrire.",
+		"Solo mare, di fronte a me. Per un minuto, tutto quello che devo a qualcuno è lontanissimo.",
+		"Nient'altro che azzurro, là avanti. La testa mi si schiarisce, come se qualcuno ci avesse aperto una finestra.",
+	},
+	["tel.journey.w25.seaward.011"] = {
+		"Guarda lì. Vicino alla riva si vede il fondo.",
+		"Guarda com'è limpida laggiù. Si conta ogni sasso sulla sabbia.",
+	},
+	["tel.journey.w25.seaward.012"] = {
+		"esce sopra un'acqua così fonda da sembrare nera, e le radici alle spalle paiono le dita dei piedi di qualcosa immerso nel mare fino alle ginocchia.",
+		"oltrepassa il punto dove finiscono i bassi fondali, e sotto gli zoccoli della bestia l'acqua si fa scura e senza fondo.",
+	},
+	["tel.journey.w25.seaward.013"] = {
+		"Al mare non importa chi lo attraversa. C'è del riposo in questo: laggiù nessuno si aspetta niente da me.",
+		"Niente sull'acqua conosce il mio nome. Dopo tante facce, è una grazia.",
+		"Le onde non hanno nessuna opinione su di me. Dopo un villaggio intero di gente che ne aveva una, quasi le abbraccerei.",
+	},
+	["tel.journey.w25.seaward.014"] = {
+		"scorge una sagoma scura che scivola sotto la superficie, un pesce o un tronco o chissà cosa, e la perde tra le onde prima di decidere.",
+		"segue qualcosa di scuro che scivola sotto il moto ondoso, finché le increspature non lo nascondono del tutto.",
+	},
+	["tel.journey.w25.seaward.015"] = {
+		"Se lasciassi cadere una moneta da qui, il mare non se ne accorgerebbe nemmeno.",
+		"Se starnutissi adesso, i pesci ne parlerebbero per una settimana.",
+	},
+	["tel.journey.w25.seaward.016"] = {
+		"sale nella pioggia sopra Rut'theran, le gocce che pungono di traverso, il mare sotto battuto, grigio e tutto bucherellato.",
+		"sale attraverso la pioggia obliqua, e l'acqua sotto è butterata ovunque come latta martellata.",
+	},
+	["tel.journey.w25.seaward.017"] = {
+		"Piume bagnate, sella bagnata, io {g:bagnato|bagnata}. All'ippogrifo non importa: lui non porta la lana.",
+		"Volare nella pioggia è come entrare in una tenda bagnata che non finisce mai.",
+	},
+	["tel.journey.w25.seaward.018"] = {
+		"vede l'orizzonte appiattirsi davanti in un'unica linea netta, acqua sotto e aria sopra, nient'altro.",
+		"ha davanti un orizzonte così vuoto e piatto che sembra tirato col righello.",
+		"segue il mare fino a un bordo così piano e pulito da sembrare tagliato, senza una sola cosa a interromperlo.",
+	},
+	["tel.journey.w25.seaward.019"] = {
+		"Salutatemi i pesci. Da una distanza rispettosa.",
+		"Nessuno saluti i pesci, che poi vogliono venire anche loro.",
+	},
+	["tel.journey.w25.seaward.020"] = {
+		"Giù sulla sabbia il mare sapeva di alghe e legno bagnato. Quassù non sa quasi di niente, solo di freddo.",
+		"Strano come l'odore del sale si diradi salendo. Ormai è solo un accenno, come una parola mezza dimenticata.",
+		"A quest'altezza il sale si sente appena; quel che resta è freddo, pulito, e non sa di niente che io sappia nominare.",
+	},
+	["tel.journey.w25.seaward.021"] = {
+		"vola incontro a un'alba che stende una strada pallida sull'acqua, e l'ippogrifo la segue come se fosse fatta apposta.",
+		"lascia la riva mentre la prima luce si allarga sul mare, e il grigio diventa rosa sui bordi delle onde.",
+	},
+	["tel.journey.w25.seaward.022"] = {
+		"Il vento quassù non ha nessun posto dove andare. Per un poco, nemmeno io.",
+		"Vento in faccia e niente da fare se non stare in sella. Non mi capitano spesso momenti così.",
+		"Il vento non ha altro da portare che me. E non sembra avere fretta.",
+	},
+	["tel.journey.w25.seaward.023"] = {
+		"lascia scorrere una mano nell'aria che corre, le dita aperte, come un bambino la lascia penzolare da una barca.",
+		"apre le dita nel vento e lo sente spingere indietro, regolare come una corrente.",
+	},
+	["tel.journey.w25.seaward.024"] = {
+		"Mare sotto, cielo sopra, e io nello spazio in mezzo su una bestia alata. Certi momenti ripagano parecchie strade fangose.",
+		"Qualunque cosa mi sia costata la strada, questo minuto ne restituisce un po': acqua aperta, aria aperta, e ali.",
+		"Ho attraversato acquitrini, rovi e ogni genere di fango per guadagnarmi un minuto così. Ali, acqua e cielo largo.",
+	},
+	["tel.journey.w25.seaward.025"] = {
+		"Questo sì che è un panorama che vale il prezzo.",
+		"Vale ogni moneta, questo.",
+	},
+	["tel.journey.w25.seaward.026"] = {
+		"dice qualcosa a bassa voce nella lingua dei kaldorei mentre la riva resta indietro, troppo piano perché il vento lo porti.",
+		"pronuncia una parola di commiato nella propria lingua mentre le radici sprofondano, e il vento la porta via sull'acqua.",
+	},
+	["tel.journey.w25.seaward.027"] = {
+		"Chi lascia un'isola ne lascia anche un po' sulla sabbia. Chissà cosa ci ho lasciato io.",
+		"Dall'isola non ho preso niente e non ci ho lasciato niente. Mi pesa più di quanto dovrebbe.",
+		"Le isole si tengono un po' di chiunque parta. Mi sento più {g:leggero|leggera}, e non so se sia un bene.",
+	},
+	["tel.journey.w25.seaward.028"] = {
+		"vede più lontano di quanto sembri giusto nell'aria tersa: il mare disteso a fasce d'azzurro, ognuna un po' più chiara verso il bordo del mondo.",
+		"ha tutto il mare limpido da guardare, senza una macchia da nessuna parte, e le ali dell'ippogrifo che ci battono sopra il tempo.",
+	},
+	["tel.journey.w25.seaward.029"] = {
+		"Il mare tiene per sé i suoi pensieri. Qualunque cosa ci sia sotto tutto quell'azzurro, non la racconta a chi ci passa sopra di fretta.",
+		"Tutta quell'acqua e nemmeno un segreto lasciato scappare. Il mare custodisce meglio di qualsiasi forziere.",
+	},
+	["tel.journey.w25.seaward.030"] = {
+		"nota come le onde vicino all'isola corrono in file verso le radici, mentre più al largo vagano come vogliono.",
+		"distingue il moto ondoso in fila vicino alla riva, in marcia contro le radici, e sciolto, senza una direzione, più al largo.",
+	},
+	["tel.journey.w25.shoreline.001"] = {
+		"osserva un granchietto sgusciare di lato da sotto un ciuffo di alghe arenate, valutare gli stivali appena arrivati e tornare indietro.",
+		"nota un granchio grande come una moneta che avanza di sbieco sulla sabbia bagnata, per nulla colpito dalle ali.",
+		"vede una fila di buchini nella sabbia chiudersi uno dopo l'altro, mentre chi ci abita decide che il visitatore è troppo grosso per occuparsene.",
+	},
+	["tel.journey.w25.shoreline.002"] = {
+		"Dopo il vento ogni suono sembra vicino. La risacca, un gabbiano, il cigolio di un'asse del pontile: potrei toccarli uno per uno.",
+		"Il silenzio dopo il volo non è silenzio. È ogni piccolo rumore che il vento nascondeva: acqua sulla sabbia, legno che si assesta, qualcuno che canticchia.",
+		"Lassù un solo suono inghiottiva tutti gli altri. Quaggiù ritornano a uno a uno, come ospiti che hanno aspettato educatamente fuori.",
+	},
+	["tel.journey.w25.shoreline.003"] = {
+		"guarda verso il pontile, dove qualche figura aspetta con lo zaino e le assi luccicano scure dove arrivano gli spruzzi.",
+		"osserva il pontile che s'inoltra nell'acqua, i pali coperti d'alghe e i gabbiani in piedi sui paletti come sentinelle.",
+		"segue con lo sguardo il pontile che corre sull'acqua, dove una cima schiaffeggia pigra un palo a ogni onda.",
+	},
+	["tel.journey.w25.shoreline.004"] = {
+		"Già sabbia negli stivali. Sono a terra da un sospiro e la spiaggia si è già trasferita da me.",
+		"La spiaggia non ha perso tempo. Due passi, e c'è sabbia dove la sabbia non dovrebbe stare.",
+	},
+	["tel.journey.w25.shoreline.005"] = {
+		"si accovaccia sul bordo dell'acqua e lascia che l'onda successiva scorra fredda sulle dita, come per assicurarsi che il mare sia ancora il mare.",
+		"immerge una mano in una pozza di marea tra gli scogli; qualcosa di piccolo e svelto sparisce sotto un sasso.",
+	},
+	["tel.journey.w25.shoreline.006"] = {
+		"Adesso che il vento mi ha lasciato andare sento di nuovo gli odori: legno bagnato, alghe che seccano sulla sabbia, un filo di fumo dal villaggio.",
+		"Lassù l'aria non sapeva di niente. Quaggiù sa di tutto insieme, e soprattutto di alghe.",
+		"Dopo un volo gli odori tornano tutti in folla. Catrame sui pali, muschio, qualcosa che cuoce e che vorrei tanto conoscere.",
+	},
+	["tel.journey.w25.shoreline.007"] = {
+		"Attenti ai granchi. C'erano prima loro.",
+		"Occhio a dove mettete i piedi: la spiaggia è abitata.",
+	},
+	["tel.journey.w25.shoreline.008"] = {
+		"strizza un po' d'acqua di mare dall'orlo del mantello, che l'ultima picchiata sulle onde ha trascinato tra le creste.",
+		"si ritrova i polsini delle maniche umidi e rigidi per il passaggio radente sull'acqua, e li rimbocca.",
+	},
+	["tel.journey.w25.shoreline.009"] = {
+		"Mi hanno raccontato che un tempo i kaldorei vivevano accanto a un pozzo di potere che ha affogato un mondo, e ora abitano un'isola con il mare sulla soglia. Chissà se se ne scordano mai.",
+		"Qualcuno mi ha detto che quel mare copre quella che un tempo era la terra più antica degli elfi della notte. E il loro nuovo albero ci tiene i piedi dentro.",
+		"A guardarla adesso, piatta e innocua, è difficile credere alle storie che i kaldorei raccontano su quello che c'è sotto quest'acqua.",
+	},
+	["tel.journey.w25.shoreline.010"] = {
+		"guarda un gabbiano posarsi su un palo vicino al posatoio, chiudere le ali con una scrollata e lanciare un'occhiata da collega.",
+		"si sente osservare, dalla cima di un palo, da un gabbiano che di atterraggi ne ha fatti moltissimi e non pensa granché di questo.",
+	},
+	["tel.journey.w25.shoreline.011"] = {
+		"La sabbia qui è fine e chiara, quasi argentata, e scricchiola sotto gli stivali; non sapevo che la sabbia potesse farlo.",
+		"Sabbia chiara, così fine che scricchiola quando sposto il peso. Quest'isola suona diversa persino sotto i piedi.",
+	},
+	["tel.journey.w25.shoreline.012"] = {
+		"Lo sentite? Legno bagnato ed erba di mare. Meglio di qualunque cosa ci sia lassù in aria.",
+		"Ah. Finalmente qualcosa da annusare.",
+	},
+	["tel.journey.w25.shoreline.013"] = {
+		"nota la riga scura che la marea ha lasciato sulle radici più basse, e quanto più sotto stia adesso l'acqua.",
+		"legge la marea sulle radici a pelo d'acqua: una fascia di alghe, una di conchiglie, poi corteccia asciutta dove il mare non arriva mai.",
+		"vede i denti di cane incrostare il lato inferiore di una radice dove s'abbassa verso la risacca, e sopra, netta, la corteccia pulita.",
+	},
+	["tel.journey.w25.shoreline.014"] = {
+		"L'acqua appena attraversata da qui sembra innocua, piatta e luccicante. Dall'alto sembrava senza fondo, e ci credevo.",
+		"Dalla riva il mare è solo mare: onde, schiuma, un gabbiano. Dalla sella era un pavimento che non volevo collaudare.",
+	},
+	["tel.journey.w25.shoreline.015"] = {
+		"si stacca un grumo di sabbia bagnata da un tallone battendolo contro una radice, poi dall'altro, poi rinuncia: il passo seguente ne raccoglie altra.",
+		"batte gli stivali contro una radice per scrollare la sabbia umida, e due passi dopo ne ha già una mano nuova.",
+	},
+	["tel.journey.w25.shoreline.016"] = {
+		"I gabbiani qui hanno visto atterrare ippogrifi da sempre. Il loro silenzio è una recensione.",
+		"Neanche un gabbiano ha alzato la testa quando siamo arrivati. Pubblico difficile, i gabbiani di Rut'theran.",
+	},
+	["tel.journey.w25.shoreline.017"] = {
+		"resta sul bordo bagnato dove ogni onda si assottiglia in un velo di vetro, e guarda la luce tremarci dentro prima che sprofondi nella sabbia.",
+		"guarda la schiuma ritirarsi sulla sabbia in un merletto di bollicine che scoppiano una a una, finché resta solo il bagnato scuro.",
+	},
+	["tel.journey.w25.shoreline.018"] = {
+		"La spiaggia non sapeva che stavo arrivando, eppure mi regge lo stesso. C'è una gentilezza in questo che di solito non noto.",
+		"La riva c'era prima che arrivassi in volo e ci sarà dopo, e per ora porta il mio peso senza dire niente.",
+	},
+	["tel.journey.w25.shoreline.019"] = {
+		"Di mare per un po' ne ho visto abbastanza. Indicatemi qualcosa con la corteccia.",
+		"Basta acqua, per favore. Nemmeno in un bicchiere, per un po'.",
+	},
+	["tel.journey.w25.shoreline.020"] = {
+		"si passa le dita tra i capelli che il vento ha annodato in una forma nuova, e decide che l'isola ha visto di peggio.",
+		"tira un nodo che il vento ha fatto nei capelli sopra l'acqua, poi lo lascia lì, per il momento, come ricordo.",
+	},
+	["tel.journey.w25.shoreline.021"] = {
+		"Sereno fino all'ultimo. L'acqua era così luminosa da costringermi a strizzare gli occhi, e ora l'ombra delle radici è come acqua fresca sulle palpebre.",
+		"Neanche una nuvola durante la traversata. Ho ancora gli occhi pieni di scintille di mare, e quest'ombra verde è un sollievo.",
+	},
+	["tel.journey.w25.shoreline.022"] = {
+		"scende su una spiaggia buia dove l'unica luce è il chiarore tenue del villaggio e le stelle raddoppiate nell'acqua ferma.",
+		"atterra nel silenzio della notte: la risacca è una riga pallida, e sopra le radici le stelle finiscono di netto dove comincia la chioma.",
+	},
+	["tel.journey.w25.shoreline.023"] = {
+		"Ishnu-alah. È bello risentire questa riva.",
+		"Eccomi qua, vecchie radici. Ishnu-alah.",
+	},
+	["tel.journey.w25.shoreline.024"] = {
+		"Mi giro a guardare l'acqua, e là fuori non c'è altro che onde, come se il volo non fosse mai avvenuto.",
+		"Alle mie spalle il mare ha già richiuso la nostra scia. Del volo nessuna traccia, solo onde che fanno quello che fanno sempre.",
+	},
+	["tel.journey.w25.shoreline.025"] = {
+		"si scosta sulla sabbia per lasciar passare due elfi della notte diretti al pontile, e riceve da ciascuno un cenno cortese e senza fretta.",
+		"si fa da parte per qualcuno che porta una rete verso l'acqua, e si dividono la stretta striscia di spiaggia con un cenno.",
+	},
+	["tel.journey.w25.shoreline.026"] = {
+		"Buffo come la terra ondeggi di più quando ci sei sopra. Il volo era più stabile di questa spiaggia.",
+		"In aria stavo benissimo. È la sabbia che dondola.",
+	},
+	["tel.journey.w25.shoreline.027"] = {
+		"si ferma dove radice, sabbia e mare si incontrano in un solo groviglio, e per un attimo non sa dire dove finisce l'isola e comincia l'albero.",
+		"guarda il punto in cui la riva cede alla corteccia senza un confine preciso, la sabbia ammucchiata alta contro il legno.",
+	},
+	["tel.journey.w25.shoreline.028"] = {
+		"Dopo un volo così lungo, le onde sulla spiaggia sembrano tenere il ritmo delle ali. Le sentirò anche nel sonno.",
+		"Tanto tempo in aria che le orecchie contano ancora i battiti d'ali. La risacca fa del suo meglio per sostituirli.",
+	},
+	["tel.journey.w25.shoreline.029"] = {
+		"raccoglie una conchiglia sul bordo della marea, la gira per vederne l'interno madreperlaceo, e se la mette in tasca senza sapere bene perché.",
+		"si china su una conchiglia a spirale mezza sepolta dall'atterraggio, ci soffia via la sabbia e la tiene.",
+	},
+	["tel.journey.w25.shoreline.030"] = {
+		"Legni portati dal mare su tutta la spiaggia, sbiancati e lisci. Chissà quanti erano parte di quest'albero, e quanta strada hanno fatto prima che il mare li restituisse.",
+		"Un ramo chiaro giace nella risacca, levigato dalle onde. Qui persino gli avanzi dell'albero finiscono per essere belli.",
+	},
+	["tel.journey.w25.shoreline.031"] = {
+		"sente l'albero prima di vederne qualcosa: un gemito profondo di legno da qualche parte tra le radici, lento come una nave all'ancora.",
+		"si ferma a un cigolio basso tra le radici sopra la testa, il suono di qualcosa di immenso che sposta il peso di un capello.",
+	},
+	["tel.journey.w25.tackle.001"] = {
+		"dà per abitudine un ultimo strattone alla cinghia del petto mentre la bestia si lascia cadere dal posatoio; tiene, come sempre.",
+		"tira il sottopancia un'ultima volta a tentoni, gli occhi avanti, e l'ippogrifo lo prende per un segnale.",
+		"passa il pollice sulla fibbia al fianco mentre il trespolo si allontana: chiusa. Ci ripassa sopra, per scaramanzia.",
+	},
+	["tel.journey.w25.tackle.002"] = {
+		"Fibbie di corno, alamari di legno, cuoio unto fino a prendere il colore della corteccia. In questi finimenti il ferro quasi non c'è.",
+		"Qui i finimenti sono quasi tutti corno, legno e cuoio morbido. Scricchiolano invece di tintinnare, e alla bestia sembra piacere così.",
+	},
+	["tel.journey.w25.tackle.003"] = {
+		"Cinghie strette, ginocchia dentro, occhi aperti. Qualcuno mi ricordi degli occhi.",
+		"Ginocchia strette. Mani basse. Non guardare giù. Troppo tardi.",
+		"Ginocchio destro, ginocchio sinistro, tutte e due le mani... e gli occhi restano chiusi, grazie.",
+	},
+	["tel.journey.w25.tackle.004"] = {
+		"Il primo battito solleva, il secondo affonda, il terzo trova il ritmo. Il segreto è seguire l'affondo senza opporsi.",
+		"Ogni volo da qui comincia con quel cedimento tra i primi due colpi d'ala. Se ti irrigidisci ti battono i denti; se lo lasci fare, è un'altalena.",
+		"Su, un po' giù, poi su per davvero. Sapere che il calo arriva è metà dell'arte di cavalcare un ippogrifo.",
+	},
+	["tel.journey.w25.tackle.005"] = {
+		"si piega in avanti nella salita come insegnano qui, il mento quasi sepolto tra le piume del collo.",
+		"si stringe sul collo dell'ippogrifo mentre sale, per lasciare all'aria meno presa possibile.",
+	},
+	["tel.journey.w25.tackle.006"] = {
+		"Nel salto le staffe ballano libere, e per un attimo i piedi le cercano nel vuoto. Poi le ritrovano, a memoria.",
+		"Ogni partenza mi sfila gli stivali dalle staffe. Ogni volta ci tornano da soli, prima ancora che ci pensi.",
+	},
+	["tel.journey.w25.tackle.007"] = {
+		"Redini? Ci sono le redini? Ah. Per bellezza.",
+		"Tengo le redini, che a quanto pare servono soprattutto a tranquillizzare me.",
+		"Da che parte tiro per fermarlo? Da nessuna? Splendido.",
+	},
+	["tel.journey.w25.tackle.008"] = {
+		"Un ippogrifo non si guida. Ci si tiene e gli si dà ragione.",
+		"Il consiglio ricevuto al posatoio, più o meno: non muoverti, tieniti forte e lascia pensare la bestia. Vale per parecchie cose.",
+		"Niente timone. L'ippogrifo conosce la rotta meglio di qualunque mappa, e mi porta con sé.",
+	},
+	["tel.journey.w25.tackle.009"] = {
+		"ha la sella che scricchiola sotto di sé a ogni colpo d'ala, un rumore regolare di cuoio sotto il rombo dell'aria.",
+		"si abbandona al cigolio e al dondolio della sella mentre l'ippogrifo sale, cuoio e piume che si muovono insieme.",
+		"ascolta i finimenti rispondere a ogni battito: uno scricchiolio di cuoio, un colpetto di corno contro corno, poi daccapo il cuoio.",
+	},
+	["tel.journey.w25.tackle.010"] = {
+		"si avvolge due volte al polso il capo libero di una cinghia prima del salto, e giù dal posatoio arriva un piccolo cenno di approvazione.",
+		"stringe il pomo della sella con tutte e due le mani, incrocia l'occhiata di traverso dell'ippogrifo e ne stacca una per darsi un'aria più tranquilla.",
+	},
+	["tel.journey.w25.tackle.011"] = {
+		"Lasciare il posatoio è una caduta, ma voluta. Poi le ali la prendono e la trasformano in qualcos'altro.",
+		"Per un istante precipitiamo. Poi l'aria si fa densa sotto le ali e la caduta diventa volo.",
+		"Ogni partenza da qui comincia scendendo. Io ci ho fatto l'abitudine. Il mio stomaco no, e non la farà mai.",
+	},
+	["tel.journey.w25.tackle.012"] = {
+		"Lasciando il posatoio mi sorprendo a mormorare alla bestia in darnassiano, come fa chi la custodisce. Risponde al tono, se non alle parole.",
+		"Due parole nella nostra lingua sull'orlo del trespolo, e l'ippogrifo piega la testa per ascoltare. Certe cose sono più antiche delle selle.",
+	},
+	["tel.journey.w25.tackle.013"] = {
+		"Bella bestia. Bella altezza. Guarderò giù quando smetterà di essere bella.",
+		"Brava bestia, liscia come l'olio. Teniamo tutto quello che hai in groppa esattamente dov'è.",
+	},
+	["tel.journey.w25.tackle.014"] = {
+		"affonda gli stivali nelle staffe mentre il posatoio resta indietro, le ginocchia premute forte contro i fianchi della bestia.",
+		"stringe le ginocchia contro i fianchi piumati e sente l'ippogrifo rispondere rendendo la salita più regolare.",
+		"sposta il peso un poco all'indietro superato il trespolo, e la bestia si stabilizza sotto quel peso, quasi grata.",
+	},
+	["tel.journey.w25.tackle.015"] = {
+		"armeggia con la fibbia del petto, le dita rigide per l'aria del volo; ci vogliono tre tentativi per aprirla.",
+		"allenta la cinghia a fatica con le dita intirizzite, poi scuote le mani prima di passare alla seconda.",
+		"cerca di sciogliere un nodo di cinghia che il volo ha stretto, mentre l'ippogrifo aspetta con una pazienza ben visibile.",
+	},
+	["tel.journey.w25.tackle.016"] = {
+		"Scendere è sempre più difficile che salire: una gamba oltre la groppa, la staffa che gira sotto lo stivale, il terreno più giù di come sembrava.",
+		"Salire in sella è un atto di fede. Scendere è una scivolata lenta e poco dignitosa, e ogni ippogrifo qui l'ha vista mille volte.",
+		"Non esiste un modo elegante di scendere da un ippogrifo. C'è chi lo fa sembrare facile. Io non sono tra quelli.",
+	},
+	["tel.journey.w25.tackle.017"] = {
+		"Gambe, rapporto. Gambe? ...Ah. Eccovi.",
+		"Ginocchia, potete raddrizzarvi. È un ordine.",
+		"Qualcuno tenga l'uccello. Io resto immobile qui per un momento.",
+	},
+	["tel.journey.w25.tackle.018"] = {
+		"scivola giù per il fianco dell'ippogrifo con il cuoio della sella che stride per tutta la discesa, e tocca terra in una mezza accosciata che diventa un barcollio.",
+		"scavalca con una gamba e si lascia cadere, la staffa che si torce cigolando, e trova il terreno con tutti e due i piedi e una mano.",
+	},
+	["tel.journey.w25.tackle.019"] = {
+		"La sella mi ha lasciato addosso la sua forma. Per un bel pezzo avrò l'andatura di chi è appena sceso di sella, e su questa riva lo capiranno tutti.",
+		"Sento esattamente dove passava ogni cucitura di quella sella. Il cuoio non dimentica, e a quanto pare nemmeno io.",
+	},
+	["tel.journey.w25.tackle.020"] = {
+		"Un volo lungo, e le ginocchia hanno preso la forma della sella. Si raddrizzeranno quando vorranno loro, non prima.",
+		"Tanto tempo a cavalcioni, e adesso le gambe sono un paio di tenaglie. Resto qui finché non si ricordano di essere gambe.",
+		"Tante ore nelle staffe lasciano un dolore tutto loro, basso e testardo. Lo saluto come un conoscente che non mi è mai piaciuto.",
+	},
+	["tel.journey.w25.tackle.021"] = {
+		"aiuta a sollevare la sella dalla groppa, e l'ippogrifo fa rotolare le spalle e si arruffa tutto, chiaramente sollevato.",
+		"regge un lato della sella mentre dall'altro la tiene chi custodisce il posatoio, e quando il peso se ne va la bestia ha un brivido lento di contentezza.",
+	},
+	["tel.journey.w25.tackle.022"] = {
+		"Le mani sono ancora piegate attorno a una cinghia che non c'è. Ci mettono un po' a credere che il volo sia finito.",
+		"Giù dalla bestia, e le dita continuano a stringere il niente. Le apro e le chiudo finché non accettano di mollare.",
+		"Sono a terra da un minuto buono e la mano destra stringe ancora le redini, almeno nello spirito.",
+	},
+	["tel.journey.w25.tackle.023"] = {
+		"Chiunque abbia progettato queste staffe, vorrei dirgli una parola. Una sola, e non gentile.",
+		"Bella sella. Bella bestia. Chi ha deciso di mettere le fibbie dove nessuno ci arriva?",
+		"Bei finimenti. Peccato che per slacciarli servano due persone e una preghiera.",
+	},
+	["tel.journey.w25.tackle.024"] = {
+		"si infila un dito in un orecchio, dove il rombo del volo è rimasto incastrato, e sente lentamente riaffiorare la risacca.",
+		"resta con la testa piegata mentre il fischio dell'aria se ne va dalle orecchie e tornano i piccoli suoni: l'acqua, delle voci, una fibbia che tintinna.",
+		"scuote la testa come chi esce dall'acqua, e il rumore del volo lascia il posto ai suoni semplici della riva.",
+	},
+	["tel.journey.w25.tackle.025"] = {
+		"Il momento migliore di ogni atterraggio qui è l'ultimo piccolo rimbalzo, quando so che è finita e la sella smette di muoversi.",
+		"C'è un ultimo scossone quando la bestia assesta il peso, e poi la quiete. Quella quiete mi piace più di quanto ammetta.",
+	},
+	["tel.journey.w25.tackle.026"] = {
+		"scende mentre la luce cala, e consegna le redini mentre sul posatoio si accendono le prime lampade.",
+		"atterra nell'ultima luce della sera; sul trespolo qualcuno passa già con un cero acceso, e le piume delle bestie colgono ogni nuova fiamma.",
+	},
+	["tel.journey.w25.tackle.027"] = {
+		"L'odore dei finimenti mi resta nei guanti: olio da cuoio, piume, un po' d'unguento verde. Mi farà compagnia per tutta la prossima commissione.",
+		"Annuso il guanto senza volerlo. Ippogrifo. Non è sgradevole, e ogni volta mi stupisce.",
+		"Le maniche sanno di piume e di grasso da sella. Mi porterò dietro il posatoio per un po', che mi piaccia o no.",
+	},
+	["tel.journey.w25.tackle.028"] = {
+		"È stata una lunga seduta. Se qualcuno mi cerca, starò in piedi per un bel po'.",
+		"Dopo un volo così non mi siedo mai più. Almeno finché qualcuno non mi offre una sedia.",
+	},
 ]==])
