@@ -1684,4 +1684,1178 @@ AU:RegisterRegionalTexts("tirisfalglades", "itIT", "eastern_tirisfal", [==[
 		"Si è schiarito. Adesso rivedo le torri della Scarlet Crusade sulle colline. Non posso dire che mi mancassero.",
 		"Sereno, lo chiamano. A Tirisfal vuol dire che nel grigio vedi un po' più lontano. Non che ci sia molto di più da vedere, eh.",
 	},
+	["tir.journey.w25.claw.001"] = {
+		"sente gli artigli posteriori del pipistrello staccarsi dal parapetto spezzato, uno dopo l'altro, e poi sotto non c'è che aria.",
+		"avverte la bestia mollare il suo trespolo di pietra un artiglio per volta, un raschio secco che finisce in un tuffo ondeggiante e poi nella salita.",
+		"osserva le zampe uncinate che stringevano la sporgenza ripiegarsi sotto il ventre del pipistrello, mentre si issa nella luce grigia.",
+	},
+	["tir.journey.w25.claw.002"] = {
+		"nota i piccoli artigli uncinati alla piega di ogni ala che si flettono mentre il pipistrello sale, come se volesse ancora qualcosa a cui aggrapparsi.",
+		"vede l'artiglio sul gomito dell'ala più vicina aprirsi e chiudersi a ogni colpo, a stringere l'aria come una mano che non trova il corrimano.",
+		"tiene d'occhio i piccoli artigli sul bordo delle ali, che si contraggono a ogni battuta: l'unica parte della bestia che sembri nervosa.",
+	},
+	["tir.journey.w25.claw.003"] = {
+		"tiene ben strette le redini mentre il pipistrello scarta a sinistra senza ragione apparente, poi a destra, poi dritto in su.",
+		"si lascia sballottare per i primi colpi d'ala, mentre il pipistrello prova tre direzioni prima di sceglierne una, imbronciato.",
+		"regge a uno scarto di lato che il pipistrello sembra trovare brillante, e un orecchio si piega all'indietro come in attesa di un complimento.",
+	},
+	["tir.journey.w25.claw.004"] = {
+		"Le dita hanno trovato il pomo della sella e non vogliono lasciarlo. Non gliel'ho detto io. Hanno deciso da sole.",
+		"Mi tengo con più che le mani. Ginocchia, talloni, pura ostinazione. Il pipistrello non sembra accorgersi di niente.",
+		"Stringere il pomo, ginocchia dentro, e lasciare che pensi la bestia. È tutto quello che mi ha detto l'addestratore, e dovrà bastare.",
+	},
+	["tir.journey.w25.claw.005"] = {
+		"Attento alle dita, addestratore. Ha più artigli che giudizio.",
+		"E vai, allora. Artigli dentro, orecchie su, e cerca di non farmi cadere.",
+		"Va bene, va bene, mi tengo. Puoi smettere di squittire.",
+	},
+	["tir.journey.w25.claw.006"] = {
+		"si stacca da un trespolo segnato da innumerevoli graffi d'artiglio, solchi chiari incisi nella pietra antica dai pipistrelli partiti da quello stesso punto.",
+		"si lascia dietro una sporgenza consumata in due punti, dove un pipistrello dopo l'altro ha stretto e mollato, stretto e mollato.",
+	},
+	["tir.journey.w25.claw.007"] = {
+		"Quegli artigli sarà meglio che siano ripiegati. Alle mie ginocchia ci tengo.",
+		"Ritira le zampe, bestia. Le fai penzolare come lenze da pesca.",
+	},
+	["tir.journey.w25.claw.008"] = {
+		"scende con un raschio d'artigli sulla pietra, mentre il pipistrello afferra la prima sporgenza spezzata e si ferma dondolando; poi scivola giù dalla sella.",
+		"sente le zampe posteriori della bestia agganciarsi a un blocco crollato con uno stridio secco, e il pipistrello si ferma tremando; smonta subito.",
+		"tocca le pietre con un sobbalzo quando gli artigli del pipistrello mordono le lastre crepate, raspano e finalmente tengono.",
+	},
+	["tir.journey.w25.claw.009"] = {
+		"trova tre graffi freschi nel cuoio della sella, dove l'artiglio dell'ala si è impigliato atterrando, e ci passa sopra un dito.",
+		"nota un piccolo strappo nell'orlo del mantello, opera di un artiglio dell'ala durante la discesa, e ci sospira sopra.",
+	},
+	["tir.journey.w25.claw.010"] = {
+		"si fa da parte mentre il pipistrello, libero dal carico, solleva una zampa e si gratta dietro un orecchio enorme con evidente sollievo.",
+		"osserva il pipistrello infilare un artiglio dell'ala nel pelo del petto e strigliarsi di gran lena, come per togliersi di dosso il ricordo del passeggero.",
+		"scende, e da quel momento per il pipistrello non esiste più: è troppo occupato a pulirsi gli artigli con i denti.",
+	},
+	["tir.journey.w25.claw.011"] = {
+		"Da vicino, a terra, gli artigli sono più grandi di quanto pensassi. Uncinati, neri, e consumati in punta da tutta la pietra che hanno stretto.",
+		"Non gli avevo mai guardato bene le zampe fino ad ora. Cinque uncini ciascuna, e una presa che ha rigato la lastra dove è sceso.",
+		"Adesso che gli sto accanto vedo gli artigli con cui ha afferrato le pietre: uncini da macellaio, che il pipistrello flette pigro, come chi fa scrocchiare le nocche.",
+	},
+	["tir.journey.w25.claw.012"] = {
+		"Piano con quelle zampe, che mi sollevi le lastre.",
+		"Puoi mollare il sasso, adesso. Siamo fermi.",
+		"Calma, calma. Sono a terra. Puoi rilassarti.",
+	},
+	["tir.journey.w25.claw.013"] = {
+		"Non preoccupatevi per me, addestratore. Ho visto di peggio di un atterraggio storto. Dalla parte sbagliata della tomba, per giunta.",
+		"Mani fredde, bestia fredda, pietre fredde. Andiamo d'accordo, noi tre.",
+	},
+	["tir.journey.w25.claw.014"] = {
+		"Lo ammetto: nel momento in cui quegli artigli si sono chiusi sulle pietre, ho chiuso gli occhi. Non ditelo all'addestratore.",
+		"C'è mezzo istante, all'arrivo, in cui il pipistrello allunga le zampe e non sai ancora se la pietra terrà. Quel mezzo istante non mi piace.",
+	},
+	["tir.journey.w25.departing.001"] = {
+		"vede comparire i tetti di Brill accanto alla strada, piccoli e storti, con un filo di fumo che sale da un camino.",
+		"distingue Brill mentre il pipistrello sale: un mucchietto di tetti spioventi accanto alla strada, e il fumo del camino della locanda piegato dal vento.",
+	},
+	["tir.journey.w25.departing.002"] = {
+		"Il lago a sud è liscio come un vassoio di peltro. Sopra non si muove nulla, e pare che non si sia mai mosso nulla.",
+		"A sud il lago ha il lucore spento di un vecchio cucchiaio. È l'unica cosa chiara in vista, e chiara proprio non è.",
+	},
+	["tir.journey.w25.departing.003"] = {
+		"si volta col pipistrello verso est, dove basse colline scure reggono l'orizzonte e Tirisfal vi sfuma dentro senza confine.",
+		"guarda a oriente mentre il pipistrello sale, verso le colline lontane dove la Scarlet Crusade fa la guardia, scure, piccole e pazienti.",
+	},
+	["tir.journey.w25.departing.004"] = {
+		"Sulla strada laggiù striscia un carro, grande come uno scarafaggio e veloce più o meno uguale. Saluterei, se servisse.",
+		"Un carretto sulla strada, grande come una briciola. In questo momento vado più veloce di chiunque a Tirisfal, e si vede.",
+		"Guarda la strada da quassù. Tutte le buche che ho maledetto, in fila.",
+	},
+	["tir.journey.w25.departing.005"] = {
+		"Guarda Brill. Potrei nasconderla dietro il pollice.",
+		"Vista da quassù Brill non è più grande di un'unghia. Sembra scortese dirlo.",
+	},
+	["tir.journey.w25.departing.006"] = {
+		"scorge un mulino a vento in mezzo ai campi, le pale ridotte al traliccio nudo, che ogni tanto fa ancora un giro per abitudine.",
+		"guarda dall'alto un mulino le cui pale sono ormai solo ossa di legno, e lo vede compiere un mezzo giro lento al passaggio del pipistrello.",
+	},
+	["tir.journey.w25.departing.007"] = {
+		"Tirisfal ha un colore a cui non ho mai trovato un nome. Non è grigio, non è verde. È il colore di una cosa lasciata fuori troppe stagioni.",
+		"Ho provato a dare un nome al colore di Tirisfal visto dall'aria. Cenere con dentro il muschio, forse. O un mantello che nessuno lava dai tempi della piaga.",
+	},
+	["tir.journey.w25.departing.008"] = {
+		"nota, mentre Tirisfal si allarga di sotto, che laggiù niente fa ombra: la luce grigia viene da ogni parte e da nessuna.",
+		"vede la campagna illuminata piatta e uniforme dalla luce grigia, nessuna ombra sotto gli alberi, come se l'intera regione fosse dipinta su un muro.",
+	},
+	["tir.journey.w25.departing.009"] = {
+		"Ogni fattoria che sorvolo ha la porta spalancata. Nessuno ha chiuso, andandosene. Nessuno era in condizione di farlo.",
+		"Dall'aria si notano le porte. Ogni fattoria laggiù ha lasciato l'uscio socchiuso, come si fa quando si conta di tornare subito.",
+	},
+	["tir.journey.w25.departing.010"] = {
+		"sorvola un cimitero in mezzo ai campi, le lapidi allineate in file ordinate, le uniche linee dritte rimaste a Tirisfal.",
+		"abbraccia con lo sguardo un cimitero cintato, le pietre in file più ordinate di qualunque altra cosa in vista.",
+	},
+	["tir.journey.w25.departing.011"] = {
+		"scorge una pattuglia della Deathguard sulla strada, qualche perlina scura che scorre su un filo grigio.",
+		"vede una fila di Deathguard in marcia sulla strada, così minuscoli che sembrano fermi mentre è la strada a scorrere.",
+	},
+	["tir.journey.w25.departing.012"] = {
+		"Mi viene sempre voglia di salutare quelli sulla strada. Non alzano mai gli occhi. A Tirisfal guardare in su non serve a molto.",
+		"Ogni volta la tentazione di salutare qualcuno laggiù. Nessuno alza mai lo sguardo. A Tirisfal si guarda per terra, e non senza motivo.",
+		"A volte saluto lo stesso. Tirisfal non ricambia.",
+	},
+	["tir.journey.w25.departing.013"] = {
+		"sale abbastanza da vedere i boschi scuri di Tirisfal stringersi intorno ai campi, tronchi contorti chini l'uno sull'altro come vecchie comari.",
+		"guadagna quota sopra il margine dei boschi contorti, le chiome spoglie annodate così fitte da sembrare un unico groviglio di corda scura.",
+	},
+	["tir.journey.w25.departing.014"] = {
+		"Partire mi sembra sempre più leggero di quanto dovrebbe. Quassù niente mi chiede niente. Il vento non conta.",
+		"Quello che ho lasciato a metà resta laggiù, per ora. Il pipistrello porta me e nient'altro.",
+		"Per un po' nessuno può raggiungermi. Il pensiero mi sta comodo.",
+	},
+	["tir.journey.w25.departing.015"] = {
+		"Tutto questo era un regno. Campi, mulini, una capitale, un re. Con un giro di testa si abbraccia tutto quello che è andato perduto.",
+		"Il cuore del vecchio Lordaeron è sotto le ali, e posso abbracciarlo con un'occhiata. Un regno non dovrebbe stare in un'occhiata sola.",
+	},
+	["tir.journey.w25.departing.016"] = {
+		"guarda Tirisfal e trova la foschia a fare il solito: le colline vicine e quelle lontane sembrano alla stessa identica distanza.",
+		"spazia con lo sguardo mentre il pipistrello si stabilizza, e la foschia malata appiattisce ogni distanza: la fattoria più lontana non pare più distante della vicina.",
+	},
+	["tir.journey.w25.departing.017"] = {
+		"Ciao, Tirisfal. Tienimi in caldo il grigio.",
+		"Addio, campi morti. Non andrete da nessuna parte.",
+		"Si parte. Grigio dietro, grigio davanti.",
+	},
+	["tir.journey.w25.departing.018"] = {
+		"sorvola campi dove i vecchi solchi corrono ancora dritti sotto l'erba morta, arati per un raccolto che non è mai arrivato.",
+		"vede dall'alto i solchi di una fattoria che nessuno ha mietuto, ancora appena visibili, come una scritta raschiata via da una pagina.",
+	},
+	["tir.journey.w25.departing.019"] = {
+		"Tirisfal dall'alto: grigio, poi più grigio, poi un po' di marrone per variare. Qualcuno dovrebbe dipingerla. Qualcuno con un solo vasetto di colore.",
+		"Si vedono tutti i colori di Tirisfal in un colpo solo, quassù. Tutti e due.",
+	},
+	["tir.journey.w25.departing.020"] = {
+		"si sistema in sella quando la salita si spiana: le rovine alle spalle, Tirisfal davanti, e in mezzo solo il vento.",
+		"allenta un poco la presa quando il pipistrello trova il volo piano, e lascia scorrere sotto le ali la campagna grigia.",
+	},
+	["tir.journey.w25.departing.021"] = {
+		"Questi campi ora sono nostri, morti o no. I vivi non li volevano. Abbiamo preso quel che restava e ne abbiamo fatto un paese.",
+		"Lo vedo tutto, quassù: le fattorie morte, i boschi scuri, i tetti testardi accanto alla via. Nostro, ogni metro grigio.",
+	},
+	["tir.journey.w25.departing.022"] = {
+		"segue con gli occhi un ruscello che serpeggia verso il lago, un filo d'argento opaco in mezzo al grigio.",
+		"segue dalla sella un torrente che scende a sud tra i campi, l'unica cosa laggiù che si muova con uno scopo.",
+	},
+	["tir.journey.w25.departing.023"] = {
+		"Vento in faccia, rovine alle spalle. Mi basta.",
+		"Aria. Tanta, e tutta in movimento. Bene.",
+		"Aria aperta e niente muri. Così va meglio.",
+	},
+	["tir.journey.w25.departing.024"] = {
+		"Il primo minuto in volo è l'unico momento in cui Tirisfal mi sorprende. Dopo, sono campi.",
+		"Per un minuto o giù di lì, uscendo dalle rovine, la regione sembra una cosa nuova. Poi gli occhi se la ricordano.",
+	},
+	["tir.journey.w25.departing.025"] = {
+		"insegue con lo sguardo la vecchia strada che si allontana dalle rovine, finché diventa un graffio e la foschia la cancella.",
+		"gira la testa per seguire la strada fuori dalle rovine fin dove si riesce, finché la foschia non se la prende.",
+	},
+	["tir.journey.w25.departing.026"] = {
+		"Un albero morto su una collina laggiù tiene i rami alzati come se qualcuno gli avesse fatto una domanda. Sembra che aspetti ancora la risposta.",
+		"Su un'altura c'è un albero spoglio con le braccia alzate. Sono anni che si arrende a nessuno.",
+	},
+	["tir.journey.w25.departing.027"] = {
+		"scorge laggiù uno spaventapasseri in un campo, ancora in servizio, a fare la guardia a niente contro nessuno.",
+		"nota uno spaventapasseri lontano, braccia aperte, che tiene ancora lontani i corvi da un campo dove da anni non cresce niente.",
+	},
+	["tir.journey.w25.departing.028"] = {
+		"Quassù non faccio commissioni per nessuno. Sono solo {g:un passeggero|una passeggera} su un pipistrello, e il pipistrello non fa domande.",
+		"Per un po' nessuno può affidarmi un compito, un pacco o una lamentela. Basta questo a ripagare l'odore.",
+	},
+	["tir.journey.w25.departing.029"] = {
+		"Ecco che se ne va la terra. Più tardi la rivoglio.",
+		"Su. Via. Splendido. Nessuno parli dell'odore.",
+	},
+	["tir.journey.w25.departing.030"] = {
+		"Ogni cimitero di Tirisfal è mezzo vuoto, e da quassù le fosse aperte sembrano buchi in un sorriso. Cerco di non pensare a chi ne è uscito.",
+		"Dall'aria i cimiteri hanno vuoti nelle file. Non tutti i morti sono rimasti al loro posto. Qualcuno, immagino, cammina sulle strade là sotto.",
+	},
+	["tir.journey.w25.departing.031"] = {
+		"guarda una fattoria scorrere sotto le ali, il tetto crollato al punto che dall'alto sembra una scatola aperta e vuota.",
+		"vede passare sotto di sé un fienile senza tetto, le travi nude come le righe di un registro dove non è scritto niente.",
+	},
+	["tir.journey.w25.departing.032"] = {
+		"Quassù il vento mi passa dritto attraverso. Tra le cuciture, tra i vuoti. Non mi dà fastidio. È l'unico freddo per cui sono {g:fatto|fatta}.",
+		"Dita fredde sulle cinghie, vento freddo tra le mie cuciture. Da morti, volare è solo questione di tempo che fa.",
+	},
+	["tir.journey.w25.departing.033"] = {
+		"La strada per Brill, a piedi, è un bel pezzo. Da quassù tutto il tragitto è largo quanto la mia mano.",
+		"Brill se ne sta accanto alla strada come un gatto davanti a una porta: piccola, ingobbita, e per niente intenzionata a spostarsi.",
+	},
+	["tir.journey.w25.departing.034"] = {
+		"compie un giro sopra le rovine mentre il pipistrello sceglie la rotta, e tutta Tirisfal ruota piano tutt'intorno, come una grande ruota grigia.",
+		"gira una volta intorno alle rovine mentre il pipistrello trova la direzione, e campi, boschi e il riflesso lontano del lago sfilano via a turno.",
+	},
+	["tir.journey.w25.departing.035"] = {
+		"Sulle pietre nessuno a cui dire addio. Nessuno se lo aspetta. È l'abitudine più gentile di Tirisfal.",
+		"Nel cortile non c'era nessuno a salutarmi. Non c'è mai. Ho deciso che mi sta bene così.",
+		"Le pietre non sentono la mancanza di chi parte. Lo trovo riposante.",
+	},
+	["tir.journey.w25.departing.036"] = {
+		"Pioggia in salita. Al pipistrello non importa. A quanto ne so, al pipistrello non è mai importato niente.",
+		"Si sale dentro la pioggia. Laggiù le rovine si bagnano anche senza di me. Se la caveranno.",
+	},
+	["tir.journey.w25.departing.037"] = {
+		"Su, dentro la notte. Le rovine sotto sono solo forme più scure sullo scuro, e da qualche parte brilla un braciere solitario.",
+		"Decollare di notte è come cadere all'insù. Niente terra, niente cielo, solo il pipistrello che lavora e il freddo.",
+	},
+	["tir.journey.w25.departing.038"] = {
+		"lascia le rovine al crepuscolo, con le poche finestre di Brill già accese, piccole e gialle accanto alla strada che si scurisce.",
+		"si allontana nel crepuscolo, la foschia sopra i campi che prende il colore di un livido e le prime lanterne accese nelle fattorie ancora abitate.",
+	},
+	["tir.journey.w25.departing.039"] = {
+		"Aria limpida, per una volta. Vedo fino alle colline. Non farci l'abitudine, mi dico.",
+		"Una giornata limpida su Tirisfal. Qualcuno se lo segni.",
+	},
+	["tir.journey.w25.downwing.001"] = {
+		"fa un giro basso sopra le rovine, tanto da poter contare le tegole che mancano, prima che il pipistrello si lasci cadere nel cortile spezzato.",
+		"scende a spirale stretta sulla vecchia capitale: le mura ruotano tutt'intorno finché gli artigli del pipistrello non trovano il lastricato.",
+		"plana a larghe volute sulle mura in rovina, e a ogni giro il cortile si fa più vicino.",
+	},
+	["tir.journey.w25.downwing.002"] = {
+		"atterra con uno stridio di artigli sulla pietra crepata, e uno sbuffo di polvere vecchia si alza attorno alle zampe del pipistrello, poi ricade.",
+		"tocca terra di colpo tra i blocchi caduti, e la ghiaia schizza via dagli artigli in ogni direzione.",
+		"si posa su una lastra che si inclina sotto il peso del pipistrello e ricade con un colpo sordo, forte nel silenzio delle rovine.",
+	},
+	["tir.journey.w25.downwing.003"] = {
+		"Quell'atterraggio l'ha deciso il pipistrello, non io.",
+		"Che resti agli atti: non ho urlato.",
+		"A terra. Io e il pipistrello dovremo parlare di quell'ultima virata.",
+	},
+	["tir.journey.w25.downwing.004"] = {
+		"Dalla sella il suolo sale sempre più in fretta di quanto pensi. Un attimo prima è una macchia grigia, quello dopo è una certa crepa in una certa lastra.",
+		"Strano come l'ultimo tratto voli via. Le Tirisfal restano sospese laggiù come dipinte, e poi d'un tratto c'è una pietra proprio sotto gli artigli.",
+		"L'altezza trasforma tutto in una mappa. L'atterraggio disfa il lavoro in fretta: la mappa diventa una strada, la strada una crepa, e la crepa è sotto il mio stivale.",
+	},
+	["tir.journey.w25.downwing.005"] = {
+		"scende rasente al guscio dell'antica sala del trono, tanto vicino da vedere gli intagli del cornicione consumati fino a diventare grumi.",
+		"arriva basso sopra la sala senza tetto dove un tempo sedeva un re, e atterra nel cortile che una volta riceveva i suoi ospiti.",
+	},
+	["tir.journey.w25.downwing.006"] = {
+		"vede i boschi di Tirisfal salire incontro al pipistrello, neri e storti, ogni ramo piegato dalla stessa parte, come se la foresta intera avesse sussultato una volta e non si fosse più raddrizzata.",
+		"sorvola basso i boschi contorti vicino alle rovine, le cime spoglie a portata di mano, finché le mura si aprono e il cortile {g:lo|la} accoglie.",
+		"cala verso le rovine sopra un boschetto di alberi morti, i cui rami si tendono verso l'alto come se il pipistrello valesse la pena di acchiapparlo.",
+	},
+	["tir.journey.w25.downwing.007"] = {
+		"scende mentre i tetti di Brill scivolano dietro una collina, e poi ci sono solo muro, pietra e lo strattone degli artigli.",
+		"guarda il riflesso del lago sparire sotto la linea delle mura mentre il pipistrello cala, e la grande veduta si richiude come un libro.",
+		"vede la strada per Brill affondare sotto il bordo delle mura mentre il pipistrello perde quota, una striscia pallida inghiottita dalla pietra.",
+	},
+	["tir.journey.w25.downwing.008"] = {
+		"Non serve salutare: quell'atterraggio l'hanno visto tutti.",
+		"Splendido. Ho sempre sognato di arrivare da qualche parte in uno sbuffo della mia stessa polvere.",
+		"Ditemi che nessuno ha visto il momento in cui gli abbracciavo il collo.",
+	},
+	["tir.journey.w25.downwing.009"] = {
+		"All'inizio le Tirisfal salgono piano, come un telo grigio sollevato da terra, poi d'un tratto sono erbacce, pietra e la linea storta di una strada.",
+		"Prima le Tirisfal sono un colore, poi una trama, poi cose singole: il palo di una staccionata, uno stelo secco, uno scarabeo su una lastra.",
+	},
+	["tir.journey.w25.downwing.010"] = {
+		"vede la capitale in rovina emergere dalla foschia, porta dopo porta, come se il pipistrello scendesse in una città che non ha ancora saputo di essere caduta.",
+		"punta verso la vecchia capitale di Lordaeron che prende forma nel grigio: prima la rocca, poi le mura, poi le macerie che riempiono ogni strada.",
+		"guarda la vecchia capitale ricomporsi dal grigio mentre il pipistrello perde quota: una torre, una cortina di mura, una porta, ognuna spezzata, ognuna più presente della precedente.",
+	},
+	["tir.journey.w25.downwing.011"] = {
+		"tocca terra su un lastricato che le erbacce separano da anni, uno stelo pallido schiacciato dall'artiglio del pipistrello che subito si rialza.",
+		"arriva a terra su lastre spaccate dai cardi, le sole cose nel cortile che sembrano crescere con convinzione.",
+	},
+	["tir.journey.w25.downwing.012"] = {
+		"Durante la discesa il colpo delle ali rimbalzava sulle vecchie mura, e per un attimo è sembrato che atterrasse con noi uno sciame intero di pipistrelli.",
+		"Le rovine hanno risposto a ogni colpo d'ala, mentre scendevamo. Adesso il pipistrello tace, e le mura non hanno più niente da ripetere.",
+		"Ogni colpo d'ala mi tornava indietro due volte dai muri. A terra conto solo i miei passi, e quasi non fanno eco.",
+	},
+	["tir.journey.w25.downwing.013"] = {
+		"sente il pipistrello irrigidire le ali e lasciarsi cadere per l'ultimo tratto come un sacco, e si ritrova a terra prima di averlo deciso.",
+		"asseconda l'ultimo sobbalzo del pipistrello, un salto dell'altezza di un uomo sulle pietre, e la scossa sale dai talloni fino alla testa.",
+	},
+	["tir.journey.w25.downwing.014"] = {
+		"Poco prima che le mura chiudessero la vista, ho visto le colline a est, dove la Scarlet Crusade tiene le sue torri. Giù nel cortile non lo diresti mai.",
+		"L'ultima cosa che ho visto oltre le mura sono state le colline lontane a est. Poi le pietre mi si sono chiuse intorno, e le terre della Scarlet Crusade sono diventate un problema di qualcun altro.",
+	},
+	["tir.journey.w25.downwing.015"] = {
+		"scende tra le rovine nel buio, con la lanterna dell'addestratore che oscilla ai margini del cortile, l'unica luce in vista.",
+		"atterra tra le sagome scure delle rovine, in una notte così fitta che solo lo stridio degli artigli sulla pietra annuncia che il suolo è arrivato.",
+	},
+	["tir.journey.w25.downwing.016"] = {
+		"Il pipistrello mi ha portato giù con l'alba, e per qualche minuto le torri spezzate hanno avuto i bordi rosa. Poi il grigio se le è riprese.",
+		"L'alba sulle rovine: quel tanto di colore che basta a ricordarmi come sarebbe questo posto se qualcuno ci vivesse ancora.",
+	},
+	["tir.journey.w25.downwing.017"] = {
+		"atterra mentre l'ultima luce scola via dalle rovine, e le mura passano dal grigio a un grigio più scuro, fino a diventare un'unica sagoma contro il tramonto.",
+		"plana al crepuscolo tra pietre che perdono i contorni a una a una, e resta lì finché la lampada dell'addestratore non è la cosa più luminosa rimasta.",
+	},
+	["tir.journey.w25.downwing.018"] = {
+		"cala attraverso la nebbia e incontra il cortile quasi di sorpresa: le pietre spuntano dal bianco un istante prima che gli artigli le tocchino.",
+		"atterra alla cieca nella nebbia, e per un po' le rovine sono soltanto la pietra sotto i piedi e la voce dell'addestratore da qualche parte a sinistra.",
+	},
+	["tir.journey.w25.downwing.019"] = {
+		"Sereno, per una volta. Da lassù si vede tutta Tirisfal, e nessuna parte ci guadagna.",
+		"Aria limpida sulle Tirisfal. Più rara di un sorriso tra queste rovine.",
+	},
+	["tir.journey.w25.downwing.020"] = {
+		"Giù, e nessuno ci ha tirato addosso. Tirisfal fa la gentile.",
+		"Nessuno ad aspettare, niente in fiamme. Un buon atterraggio, per gli standard di Tirisfal.",
+	},
+	["tir.journey.w25.downwing.021"] = {
+		"Gli artigli del pipistrello hanno lasciato quattro graffi chiari sulla lastra. Ce ne sono centinaia, qui, che si incrociano e si sovrappongono: ogni atterraggio che questo cortile abbia mai visto, scritto nella pietra.",
+		"Continuo a trovare segni d'artigli nel lastricato, i vecchi sotto i nuovi. I pipistrelli scrivono la loro storia sopra quella del re.",
+		"Ogni pipistrello che sia mai atterrato qui ha lasciato il segno nel lastricato. Cerco quello del mio e non lo distinguo dagli altri.",
+	},
+	["tir.journey.w25.downwing.022"] = {
+		"Scendendo, ho trovato un unico comignolo che fumava tra i tetti di Brill e non l'ho perso di vista finché le mura non l'hanno nascosto.",
+		"Qualcuno aveva acceso un fuoco sotto i tetti di Brill. Dal pipistrello era l'unica cosa che si muovesse in tutte le Tirisfal, un filo sottile che ho seguito fino a terra.",
+	},
+	["tir.journey.w25.handler.001"] = {
+		"non si muove mentre l'addestratore dà uno strattone a ogni cinghia, batte due colpi sulla sella e si fa indietro per lasciar andare il pipistrello.",
+		"riceve un ultimo sguardo dall'addestratore, un cenno secco da quel volto ricucito, prima che il pipistrello venga lasciato all'aria.",
+		"percepisce la mano fredda dell'addestratore saggiare il sottopancia un'ultima volta; poi uno schiocco di lingua, e il pipistrello si slancia via dalle pietre.",
+	},
+	["tir.journey.w25.handler.002"] = {
+		"L'addestratore ha sussurrato qualcosa all'orecchio del pipistrello prima di mollarlo. Non a me. Ho il sospetto che la bestia abbia avuto istruzioni migliori delle mie.",
+		"Ha parlato alla bestia, non a me, piano e con affetto, come si manda un bambino a fare una commissione. Il pipistrello ha mosso un orecchio ed è partito.",
+		"Qualunque cosa gli abbia detto l'addestratore all'ultimo, ha funzionato. Per una volta vola dritto.",
+	},
+	["tir.journey.w25.handler.003"] = {
+		"sente l'imbracatura scricchiolare e assestarsi mentre il pipistrello trova il ritmo, le fibbie che battono piano sulle spalle pelose.",
+		"regge allo scossone quando la sella scivola di un dito da un lato mentre la bestia vira, e le cinghie si tendono a trattenerla con un gemito di cuoio vecchio.",
+		"sale con gli anelli dell'imbracatura che tintinnano a tempo con le ali, un suono piccolo e costante sotto il ritmo largo del cuoio.",
+	},
+	["tir.journey.w25.handler.004"] = {
+		"L'addestratore ha controllato che le ali del pipistrello non avessero strappi prima di farmi salire. Non le mie cinghie: le ali. Direi che ha le priorità giuste.",
+		"L'ho visto passare il pollice su ogni piega di quell'ala, piano, prima ancora di guardarmi. Per lui viene prima la bestia, e forse è il modo più sicuro.",
+	},
+	["tir.journey.w25.handler.005"] = {
+		"Grazie. Dite al vostro pipistrello che peso poco.",
+		"Grazie. Cercherò di non stringere le redini come un gatto che annega.",
+		"Grazie davvero. E no, non gli darò calci.",
+	},
+	["tir.journey.w25.handler.006"] = {
+		"Mi chiedo cosa facesse l'addestratore prima di morire. Teneva cavalli, forse, o cani da caccia. Le sue mani trovavano le fibbie del pipistrello senza guardare.",
+		"Qualcuno gli avrà insegnato a curare le bestie, ben prima della piaga. L'abitudine gli è sopravvissuta.",
+		"C'è una pazienza da stalliere nel modo in cui si muove. Qualunque cosa fosse tra i vivi, quella parte di lui è rimasta.",
+	},
+	["tir.journey.w25.handler.007"] = {
+		"si volta una volta e vede l'addestratore ancora in piedi tra le pietre, il viso all'insù, a guardare il pipistrello e non chi lo cavalca.",
+		"guarda giù e vede l'addestratore che già rimpicciolisce tra le pietre spezzate, una mano alzata, ma se il saluto sia per chi vola o per la bestia non si capisce.",
+		"scorge la figura magra dell'addestratore allontanarsi di sotto, immobile, a seguire il pipistrello con gli occhi accesi finché le mura non lo nascondono.",
+	},
+	["tir.journey.w25.handler.008"] = {
+		"coglie il fischio basso e roco dell'addestratore, e il pipistrello risponde con un fremito di tutti i muscoli e un balzo nell'aria.",
+		"riceve il congedo con una sola parola dell'addestratore, troppo bassa e secca per capirla, e una pacca a mano aperta sul fianco del pipistrello.",
+	},
+	["tir.journey.w25.handler.009"] = {
+		"Ho avuto l'impressione che l'addestratore affidi il pipistrello a me meno volentieri di quanto affidi me al pipistrello. Forse ha ragione.",
+		"L'ultimo sguardo dell'addestratore era chiarissimo: trattalo bene. Non me. Lui.",
+		"Ha controllato l'umore del pipistrello prima di controllare come stavo in sella. C'è una classifica, e io non sono in testa.",
+	},
+	["tir.journey.w25.handler.010"] = {
+		"Il segreto, ha detto l'addestratore, è piegarsi con il pipistrello e mai contro. Così mi piego, e lui sembra approvare, o almeno smette di ondeggiare.",
+		"Piegarsi in avanti, non opporsi. Facile a dirsi da terra. Quassù tutto il corpo vorrebbe tirarsi indietro e aggrapparsi.",
+	},
+	["tir.journey.w25.handler.011"] = {
+		"smonta e trova l'addestratore già lì, le dita fredde chiuse sulla briglia, a mormorare al pipistrello con una voce bassa e raschiata.",
+		"consegna le redini all'addestratore, che le prende senza una parola e si volta subito a esaminare il pipistrello dalle orecchie agli artigli.",
+		"scende mentre l'addestratore afferra la briglia e appoggia per un attimo la fronte sul muso del pipistrello, un gesto finito quasi prima che lo si veda.",
+	},
+	["tir.journey.w25.handler.012"] = {
+		"Controlla il pipistrello prima di chiedere di me. Prima le ali, poi le zampe, poi una mano sulla mascella. Non mi offendo. La fatica l'ha fatta lui.",
+		"L'addestratore spiega un'ala per volta, piano, tenendola contro la luce grigia per cercare gli strappi. Ho visto riservare meno cure ai vivi.",
+		"Chissà se i pipistrelli sanno quanto sono fortunati. L'addestratore li tratta meglio di come molti trattano gli amici.",
+	},
+	["tir.journey.w25.handler.013"] = {
+		"guarda l'addestratore frugare in una borsa e sollevare qualcosa di piccolo che si dimena, che il pipistrello gli toglie dalle dita con sorprendente delicatezza.",
+		"si scansa mentre l'addestratore lancia alla bestia una manciata di scarafaggi da un vasetto, e il pipistrello li prende tutti al volo prima che tocchino le pietre.",
+		"vede l'addestratore porgere una striscia di qualcosa di essiccato sul palmo aperto, e il pipistrello prenderla con la grazia di un cavallo che accetta una mela.",
+	},
+	["tir.journey.w25.handler.014"] = {
+		"si volta e vede il pipistrello già appeso a testa in giù sotto un arco crepato, avvolto nelle ali come una borsa chiusa, un orecchio che ancora si gira.",
+		"si attarda mentre l'addestratore convince il pipistrello a salire sotto un architrave spezzato, dove si aggancia e penzola a testa in giù, contentissimo.",
+	},
+	["tir.journey.w25.handler.015"] = {
+		"Il vostro pipistrello vola bene. Atterra come una sedia che cade, ma vola bene.",
+		"Ecco la vostra bestia, addestratore. È messa meglio di me.",
+		"Grazie. Dategli qualcosa di buono; se l'è guadagnato.",
+	},
+	["tir.journey.w25.handler.016"] = {
+		"passa accanto all'angolo dell'addestratore tra le rovine, dove un vaso di grasso, una spazzola dura e un rotolo di cinghie di ricambio stanno in ordine su un capitello caduto.",
+		"nota la piccola scorta dell'addestratore riparata contro un muro spezzato: barattoli di unguento, strisce di cuoio per i rammendi, un ago d'osso già infilato.",
+		"passa davanti a una panca di pietra crepata che l'addestratore ha fatto sua, coperta di fibbie, stracci e un vasetto di qualcosa per il cuoio delle ali.",
+	},
+	["tir.journey.w25.handler.017"] = {
+		"Ci parla. Non ordini: chiacchiere. Qualcosa sul tempo, qualcosa su di me, credo. Il pipistrello ascolta meglio di quanto farebbe quasi chiunque.",
+		"Allontanandomi ho colto qualche parola. Diceva al pipistrello che era stato bravo. A me non lo dice nessuno da un pezzo.",
+		"Mentre lavora, l'addestratore canticchia ai pipistrelli, un suono sottile e stonato tra i denti. Sembra che a loro piaccia.",
+	},
+	["tir.journey.w25.handler.018"] = {
+		"si ferma un attimo a guardare l'addestratore che trova un taglietto sul bordo posteriore di un'ala, lo osserva accigliato e ci picchietta sopra un po' d'unguento da un barattolino.",
+		"rimane lì vicino mentre l'addestratore tiene aperta l'ala del pipistrello contro la luce, segue con un dito ossuto un piccolo strappo e poi cerca ago e filo.",
+	},
+	["tir.journey.w25.handler.019"] = {
+		"si fa da parte mentre l'addestratore slaccia il sottopancia con strattoni rapidi ed esperti, e la sella si stacca dal dorso del pipistrello con un rumore umido.",
+		"guarda l'addestratore allentare le cinghie e sollevare la sella, poi passare una mano aperta sul pelo del pipistrello dove poggiava il cuoio.",
+		"sente tintinnare le fibbie mentre l'addestratore toglie l'imbracatura al pipistrello e la appende, cinghia dopo cinghia, a un chiodo piantato in un vecchio pilastro.",
+	},
+	["tir.journey.w25.handler.020"] = {
+		"Ha un nome? No? Forse è più saggio così.",
+		"Morde? Ah. Meglio saperlo prima che dopo.",
+		"Vi darei una mancia, ma credo preferireste che la dessi al pipistrello.",
+	},
+	["tir.journey.w25.handler.021"] = {
+		"Tutto ciò di cui l'addestratore si prende cura qui è vivo e caldo, e lui non è né l'una cosa né l'altra. Non sembra trovarlo strano. Io un po' sì.",
+		"Un morto che accudisce bestie vive tra le rovine di una capitale caduta. Detto così suona cupo. A guardarlo grattare il mento a un pipistrello, no.",
+		"Con i pipistrelli è più delicato di chiunque abbia mai visto con un cavallo. Forse, quando hai perso quello che ha perso lui, ti tieni stretto quel che resta da curare.",
+	},
+	["tir.journey.w25.handler.022"] = {
+		"L'addestratore non mi ha chiesto com'è andato il volo. L'ha chiesto al pipistrello, con le mani, e il pipistrello gliel'ha detto.",
+		"Neanche una parola per me dall'addestratore, solo un'occhiata per vedere che non mi manchi niente, e poi tutta l'attenzione per la bestia. Giusto così.",
+	},
+	["tir.journey.w25.handler.023"] = {
+		"scende dalla nebbia con il pipistrello che chiama per tutta la discesa, un suono acuto e sottile a cui l'addestratore risponde con un fischio da qualche punto tra le pietre.",
+		"sbuca dalla nebbia su pietre che compaiono solo all'ultimo, il pipistrello che le trova a orecchio mentre gli occhi di chi lo cavalca non trovano niente.",
+	},
+	["tir.journey.w25.handler.024"] = {
+		"sente l'addestratore salutare prima il pipistrello, con un canto basso che fa tremare le orecchie della bestia, e solo dopo arriva un cenno anche per chi è sceso.",
+		"vede alzarsi la mano dell'addestratore, che però va dritta al muso del pipistrello e lo raccoglie come si raccoglie una lanterna.",
+	},
+	["tir.journey.w25.homestone.001"] = {
+		"Da lassù la capitale ha ancora la sua forma: la cerchia delle mura, la porta, la salita verso la rocca. Diventa macerie solo quando atterri.",
+		"Finché resti in alto, le mura della vecchia capitale tengono il disegno. Scendi, e si sbriciolano in mille pietre, ognuna per conto suo.",
+		"In alto la capitale è una pianta disegnata sul terreno. In basso è un caos di pietre, e il pipistrello mi ha appena posato nel bel mezzo del caos.",
+	},
+	["tir.journey.w25.homestone.002"] = {
+		"Un tempo la gente veniva in questo cortile col vestito buono, per vedere un re. Adesso arriva in pipistrello, con l'odore del pipistrello addosso, e ad aspettarla c'è solo l'addestratore.",
+		"Sotto questi stivali c'è il selciato dove la folla si accalcava per i cortei reali. Adesso gli tocca la polvere dei viaggi e un pipistrello pieno di opinioni.",
+		"Un tempo da queste mura pendevano stendardi per gli ospiti del re. Adesso ci pendono i pipistrelli, e accolgono chi arriva più o meno con lo stesso calore.",
+	},
+	["tir.journey.w25.homestone.003"] = {
+		"atterra accanto a un piedistallo vuoto, dove sono rimasti soltanto due piedi di pietra consumati, e scendendo ci gira attorno con cura.",
+		"si posa vicino a un basamento spoglio e, smontando, nota i due stivali scolpiti ancora in piedi lassù; il resto della figura è finito chissà dove.",
+	},
+	["tir.journey.w25.homestone.004"] = {
+		"Ogni volta che atterro qui provo a indovinare quale di questi cumuli fosse una torre. Non lo so mai con certezza, e nessuno dei vivi saprebbe dirmelo.",
+		"Quel mucchio di macerie contro il muro poteva essere una scala, un corpo di guardia, una stalla. Le rovine custodiscono i loro segreti dimenticandoli.",
+	},
+	["tir.journey.w25.homestone.005"] = {
+		"Giù tra le mura spezzate. I vivi vedono una rovina; io vedo il tetto della nostra città, crepato ma ancora di guardia.",
+		"Le nostre rovine, il nostro addestratore, il nostro grigio. Non è bello, ma qui nessuno mi chiede di nascondere quello che sono.",
+	},
+	["tir.journey.w25.homestone.006"] = {
+		"atterra dentro le vecchie mura, dove i cardini di ferro di una porta pendono ancora dalla pietra, arrugginiti e chiusi sul nulla.",
+		"si cala accanto a un portale senza battenti, due grossi cardini incrostati di ruggine, e ci passa attraverso per abitudine più che per bisogno.",
+	},
+	["tir.journey.w25.homestone.007"] = {
+		"Qui è finito un regno, e il cortile non sembra diverso per questo. Le pietre non portano il lutto: restano dove sono cadute.",
+		"È strano atterrare nel mezzo di una grande fine e trovarla così ordinaria: erbacce, lastricato spaccato, un addestratore che ha visto mille arrivi.",
+		"Tutto il dolore che questo posto ha visto, e il cortile si limita a reggere il peso del pipistrello senza dire niente. Immagino che la pietra serva a questo.",
+	},
+	["tir.journey.w25.homestone.008"] = {
+		"Per fortuna non ho un pranzo da perdere. I vantaggi di essere morti.",
+		"Quella picchiata avrebbe fermato un cuore vivo. Che fortuna la mia.",
+	},
+	["tir.journey.w25.homestone.009"] = {
+		"Re Terenas avrà guardato questo cortile mille volte. Dubito che si sia mai immaginato un pipistrello che ci atterra.",
+		"Un tempo questo era il cuore di un regno. Adesso è il posto dove scendono i pipistrelli. La storia ha un senso dell'umorismo piuttosto rozzo.",
+		"Un re teneva corte a pochi passi da dove sono ora i miei stivali. La corte non c'è più; gli appuntamenti li rispettano i pipistrelli.",
+	},
+	["tir.journey.w25.homestone.010"] = {
+		"si allontana dal pipistrello attraverso una piazza dove il lastricato porta ancora i solchi delle carrozze reali, profondi e ormai diretti da nessuna parte.",
+		"attraversa il cortile a piedi, oltre vecchi solchi di ruote scavati nella pietra da carri che venivano qui quando c'era una corte da raggiungere.",
+	},
+	["tir.journey.w25.homestone.011"] = {
+		"La vecchia capitale di Lordaeron: ingresso grandioso, niente porte, niente tetto, nessun padrone di casa. Però il cortile è gratis.",
+		"La sala d'arrivo più bella dei Regni Orientali, se non badi alle macerie, alle erbacce e al fatto che è morta da anni.",
+		"Arrivi da questa parte: oltre le macerie, intorno alla buca, attenzione al pipistrello. La vecchia capitale non ha un portinaio.",
+	},
+	["tir.journey.w25.homestone.012"] = {
+		"atterra al riparo di un arco spezzato la cui chiave di volta è scivolata di un palmo e resta lì sospesa, paziente, sopra la testa di chiunque passi.",
+		"scende sotto un arco crepato, la chiave di volta fuori asse, e non si trattiene lì sotto.",
+	},
+	["tir.journey.w25.homestone.013"] = {
+		"Mi dimentico sempre quanto è grande questo posto finché non ci sto in mezzo.",
+		"Dalla sella sembra tutto più piccolo. Soprattutto le macerie.",
+		"Questo cortile potrebbe contenere un esercito. Adesso contiene me e un pipistrello.",
+	},
+	["tir.journey.w25.homestone.014"] = {
+		"Arthas è entrato da queste porte tra le acclamazioni, come un eroe. Io ho scavalcato le mura in groppa a un pipistrello. Preferisco il mio ingresso.",
+		"Il principe tornò qui tra la folla in festa, e la folla scoprì che cosa era diventato. Posando i piedi su queste pietre, mi sembra quasi di sentire gli applausi che si spengono.",
+	},
+	["tir.journey.w25.homestone.015"] = {
+		"Per i vivi è una rovina con un posatoio per pipistrelli. Per me è la soglia di casa, e so quali pietre traballano.",
+		"Gli altri popoli atterrano qui e si guardano attorno cercando la strada. Io atterro e i piedi sanno già dove andare.",
+	},
+	["tir.journey.w25.homestone.016"] = {
+		"atterra su pietre ancora annerite qua e là dagli incendi che arsero quando cadde la capitale, la fuliggine penetrata a fondo nella grana.",
+		"mette piede su un lastricato bruciato ai bordi, una vecchia scottatura che la foschia non è mai riuscita a lavare via.",
+	},
+	["tir.journey.w25.homestone.017"] = {
+		"Dopo un volo lungo le rovine sembrano diverse: non cupe, solo pazienti. Dopo ore in aria, qualunque cosa resti ferma sembra un regalo.",
+		"Mi è passato sotto così tanto grigio, venendo qui, che il grigio del cortile sembra quasi amichevole.",
+	},
+	["tir.journey.w25.homestone.018"] = {
+		"atterra tra le rovine e si allontana senza voltarsi, a suo agio tra le pietre morte come solo i morti sanno esserlo.",
+		"scende e si muove tra le macerie con la calma di chi non ha più bisogno del permesso dei vivi per stare qui.",
+	},
+	["tir.journey.w25.homestone.019"] = {
+		"I vivi scendono dal volo con le gambe rigide. Io con le cuciture rigide. Almeno le mie non si lamentano ad alta voce.",
+		"Nella discesa mi si è allentata una cucitura. La sistemerò più tardi: l'ago dell'addestratore è per il cuoio, non per me.",
+	},
+	["tir.journey.w25.homestone.020"] = {
+		"Occhio al tuo pipistrello, addestratore. Scendendo ha provato a rosicchiarmi un orecchio, e quell'orecchio mi serve. Sta su a fatica, ma mi serve.",
+		"Pietre di casa. Qui anche la polvere mi riconosce.",
+	},
+	["tir.journey.w25.homestone.021"] = {
+		"Sono io, o questo cortile è ogni volta più vuoto?",
+		"Silenzio, quassù. Troppo per una capitale, ma giusto per un atterraggio.",
+		"Ogni volta che atterro, questo posto sembra aver perso un'altra pietra.",
+	},
+	["tir.journey.w25.homestone.022"] = {
+		"Guarda qui. Hanno costruito una capitale per l'eternità, e non è sopravvissuta al suo re.",
+		"Doveva essere una gran città. Basta la porta per capirlo.",
+	},
+	["tir.journey.w25.homestone.023"] = {
+		"Lordaeron è caduta in un colpo solo, dicono, ma le sue pietre se la prendono comoda. A ogni atterraggio, una scheggia in più, un blocco più smosso.",
+		"Il regno è finito in una stagione. Le rovine hanno intenzione di metterci secoli.",
+	},
+	["tir.journey.w25.homestone.024"] = {
+		"Nessuno spazza questo cortile dalla caduta, eppure a modo suo è in ordine: tutto ciò che era pesante giace già dove doveva cadere.",
+		"Le macerie qui si sono assestate per sempre. Nemmeno un pipistrello che ci atterra in mezzo riesce a spostare un solo blocco.",
+	},
+	["tir.journey.w25.homestone.025"] = {
+		"tocca terra e, per qualche antica cortesia, china il capo verso la sala vuota prima di voltarsi.",
+		"si mette davanti alla vecchia rocca dopo l'atterraggio e attende un istante, come in attesa di un annuncio, poi ride piano di sé.",
+	},
+	["tir.journey.w25.leatherwing.001"] = {
+		"sente le ali del pipistrello aprirsi di scatto ai due lati, con lo schiocco di una vela bagnata che si gonfia, e il cortile crepato sprofonda di sotto.",
+		"subisce uno strattone verso l'alto mentre il pipistrello spiega le ali, ciascuna più larga di un banco del mercato, e artiglia l'aria finché non lo regge.",
+		"si tiene stretto alla sella mentre le grandi ali si aprono con uno schiocco di cuoio, e il pipistrello si stacca dalle pietre con una spinta sgraziata.",
+	},
+	["tir.journey.w25.leatherwing.002"] = {
+		"I primi tre colpi d'ala sono sempre i peggiori. Il pipistrello sbatte come se si fosse appena ricordato di saper volare e non ci credesse fino in fondo.",
+		"Si sale a strattoni. Un pipistrello non prende quota: se la contratta con l'aria, colpo d'ala dopo colpo d'ala, testardo.",
+		"Altro che planata elegante. Il pipistrello sbanda, perde un palmo, poi sbatte le ali come se il terreno l'avesse offeso.",
+	},
+	["tir.journey.w25.leatherwing.003"] = {
+		"Piano. Sbatti come si deve, non come se scuotessi un tappeto.",
+		"Su, su, grosso ombrello di cuoio.",
+		"Calma, calma. Gli scossoni non erano compresi nel prezzo.",
+	},
+	["tir.journey.w25.leatherwing.004"] = {
+		"si alza con la luce grigia che filtra dalle ali tese del pipistrello, ogni vena del cuoio sottile disegnata in scuro controluce.",
+		"sale sotto ali così sottili che il cielo pallido vi traspare, una rete di vene scure aperta ai due lati come le crepe in un vetro vecchio.",
+	},
+	["tir.journey.w25.leatherwing.005"] = {
+		"Continuo a pensarci: e se decidesse di riposarsi come fanno i pipistrelli, a testa in giù? Vorrei saperlo prima che ci provi.",
+		"Nessuno mi ha mai spiegato cosa impedisca a un pipistrello di capovolgersi in volo per appendersi al nulla. La fiducia nell'addestratore, immagino.",
+		"I pipistrelli dormono appesi per i piedi. Io ne sto cavalcando uno. Cerco di non pensare a cosa succede se gli viene sonno.",
+	},
+	["tir.journey.w25.leatherwing.006"] = {
+		"Quello strillo era per me? Delizioso. Ho strillato anch'io, dentro.",
+		"Se strilli così ogni volta che ci stacchiamo da terra, comincio a farlo anch'io.",
+		"Sì, sì, ti ho sentito. Ti ha sentito tutta Tirisfal.",
+	},
+	["tir.journey.w25.leatherwing.007"] = {
+		"si leva in alto sullo strillo sottile e acuto che il pipistrello lancia lasciando le pietre, alto abbastanza da far allegare i denti.",
+		"sale al grido della bestia, un suono così aguzzo e così alto che pare nascere dentro il suo stesso cranio.",
+	},
+	["tir.journey.w25.leatherwing.008"] = {
+		"L'odore sale con noi: muschio, pelo umido, qualcosa di acido che non nomino. Quassù il vento dovrebbe portarselo via. Non lo fa.",
+		"Ogni colpo d'ala mi spinge addosso un'altra folata di pipistrello. Stantio, tiepido, inconfondibile.",
+		"Speravo che l'aria fosse pulita, una volta staccati da terra. Il pipistrello si è portato dietro la sua.",
+	},
+	["tir.journey.w25.leatherwing.009"] = {
+		"si solleva su un'apertura d'ali più larga dello spazio tra i pilastri crollati, mentre il cortile spezzato scivola via da sotto la sua ombra.",
+		"sale sotto ali più ampie di due carri messi in fila, e ogni colpo verso il basso schiaccia le erbacce tra le lastre crepate.",
+	},
+	["tir.journey.w25.leatherwing.010"] = {
+		"Sotto la sella il pipistrello è caldo, e il suo corpo lavora come un mantice a ogni colpo d'ala. Penso quel che penso, ma è vivo, e parecchio.",
+		"Sento le costole della bestia muoversi contro le ginocchia, rapide e dure. Una macchina viva, pelosa e testarda, che ha deciso di portarmi.",
+		"Attraverso il cuoio sento i muscoli delle spalle che si contraggono e si sciolgono, si contraggono e si sciolgono. Quassù è l'unico ritmo di cui mi fidi.",
+	},
+	["tir.journey.w25.leatherwing.011"] = {
+		"segue le grandi orecchie del pipistrello che si girano in avanti, poi all'indietro, poi in avanti, come se ascoltasse tutta Tirisfal insieme.",
+		"vola dietro alte orecchie nervate che si voltano di qua e di là mentre il pipistrello sale, a raccogliere suoni che nessun cavaliere sentirà mai.",
+		"sale dietro due orecchie grandi come badili, che fremono per qualcosa di lontano e non dicono che cosa.",
+	},
+	["tir.journey.w25.leatherwing.012"] = {
+		"Mentre vola fa dei piccoli schiocchi, uno dopo l'altro. L'addestratore dice che è così che vede. Preferirei che usasse gli occhi, a dirla tutta.",
+		"Tic, tic, tic, da qualche punto della gola. A quanto pare si orienta con gli echi. Scelgo di crederci.",
+	},
+	["tir.journey.w25.leatherwing.013"] = {
+		"Ali aperte, orecchie dritte, puzza addosso. Si parte.",
+		"Che bella cosa, farsi portare via da un pipistrello gigante. Di proposito.",
+		"Ricordatemi perché l'ho scelto. Ah, sì. Si fa prima che a piedi.",
+	},
+	["tir.journey.w25.leatherwing.014"] = {
+		"vola con una mano affondata nel pelo ruvido del collo del pipistrello, corto e ispido, caldo e appena untuoso al tatto.",
+		"sente il pelo della bestia incresparsi sotto il palmo mentre le ali lavorano, un feltro scuro che evidentemente non ha mai amato le spazzole.",
+		"si sistema nell'incavo tra le spalle del pipistrello, dove il pelo è più folto e sa più di nido.",
+	},
+	["tir.journey.w25.leatherwing.015"] = {
+		"Il suono è la cosa a cui non mi abituo: non un fruscio, uno schiaffo. Cuoio contro l'aria, una volta e poi un'altra, come panni bagnati sbattuti sul filo.",
+		"Le cose con le piume volano sussurrando. Questa applaude. Ogni colpo d'ala, un battimano sordo e pesante proprio sotto le ginocchia.",
+	},
+	["tir.journey.w25.leatherwing.016"] = {
+		"Il pipistrello non trasalisce alle mie mani fredde come farebbe un cavallo. I morti e le loro bestie si capiscono, o almeno non si lamentano.",
+		"Un cavallo vivo si imbizzarrirebbe, con me in sella. Questo pipistrello mai. Forse, per una creatura del buio, chi cavalca freddo cavalca soltanto tranquillo.",
+		"Ho le dita fredde come le pietre che lasciamo, e al pipistrello non importa niente. Una delle poche creature al mondo a cui non importa.",
+	},
+	["tir.journey.w25.leatherwing.017"] = {
+		"si alza nel crepuscolo su un pipistrello che sembra svegliarsi del tutto solo adesso, i colpi d'ala più forti e sicuri mentre la luce scivola via da Tirisfal.",
+		"sale nella luce che cala, e il pipistrello, bestia del crepuscolo, vola come se non avesse aspettato altro che questo momento.",
+	},
+	["tir.journey.w25.leatherwing.018"] = {
+		"La pioggia si raccoglie in gocce sulle ali del pipistrello e cola dai bordi a fili. A lui non pare importare. A me importa per tutti e due.",
+		"Sotto la pioggia il cuoio delle ali diventa scuro e lucido, e ogni colpo mi lancia uno schizzo sulle ginocchia. Che meraviglia.",
+	},
+	["tir.journey.w25.leatherwing.019"] = {
+		"Dalla sella vedo il suo muso di profilo: il naso raggrinzito, i dentini, l'occhio come una perlina bagnata. Non è un muso fatto per ispirare fiducia.",
+		"Qualcuno dovrebbe dire al pipistrello che il muso è la cosa meno rassicurante che ha. Ma lui non l'ha mai chiesto.",
+		"Quel grugno grinzoso, quei denti ad ago. Con una faccia così anch'io volerei lontano dalla gente.",
+	},
+	["tir.journey.w25.leatherwing.020"] = {
+		"Tra un colpo d'ala e l'altro c'è un avvallamento, una piccola caduta, e poi le ali ci riprendono. Su, giù, su. Sto imparando a lasciarmi andare.",
+		"Un pipistrello vola a gradini: un colpo, un calo, un colpo. Le mie ginocchia l'hanno capito prima di me.",
+		"Ogni colpo mi solleva, e ogni pausa tra un colpo e l'altro mi fa scendere di un palmo. Dopo un po' sembra quasi di essere cullati.",
+	},
+	["tir.journey.w25.leatherwing.021"] = {
+		"Sai, per una cosa che puzza di cantina, voli proprio bene.",
+		"Niente male, pipistrello. Niente male davvero. Continua così.",
+		"Più in alto, per favore. Il panorama migliora quanto meno ti sento l'odore.",
+	},
+	["tir.journey.w25.leatherwing.022"] = {
+		"Nella nebbia il pipistrello vola solo a schiocchi. Non vedo le sue orecchie, figurarsi il terreno. Spero che ascolti con attenzione.",
+		"Nebbia tutt'intorno, e il pipistrello va avanti lo stesso, squittendo nel bianco. Uno di noi due sa dove siamo, e non sono io.",
+	},
+	["tir.journey.w25.leatherwing.023"] = {
+		"si alza in un turbine di sabbia e foglie morte sollevato dai primi colpi d'ala, e sbatte le palpebre mentre il cortile resta indietro.",
+		"si stacca dalle pietre in una folata fatta dal pipistrello: polvere, scaglie di muschio e uno scarabeo sbigottito volano via.",
+		"esce dal polverone che le ali hanno sollevato dalle vecchie lastre, mentre il pipistrello starnutisce una volta, forte.",
+	},
+	["tir.journey.w25.leatherwing.024"] = {
+		"I pipistrelli non atterrano. Smettono di volare vicino al suolo e lasciano che le pietre si arrangino.",
+		"Un atterraggio, sì, come lo è un sacco lasciato cadere. Comunque eccomi qui, e il pipistrello ha l'aria soddisfatta.",
+		"Certe bestie arrivano planando. Questa ha sbattuto, è caduta, ha sbattuto ancora, e ha preso terra con un'angolazione su cui sto ancora riflettendo.",
+	},
+	["tir.journey.w25.leatherwing.025"] = {
+		"Grazie per non avermi fatto cadere. So che ci hai pensato.",
+		"Bravo pipistrello. Quasi sempre. Di quell'ultima picchiata parliamo in privato.",
+		"Ecco. Puoi smettere di strillare, siamo a terra.",
+	},
+	["tir.journey.w25.leatherwing.026"] = {
+		"scivola giù mentre il pipistrello ripiega le ali a sezioni, come un mercante che chiude la bancarella, finché non resta che un mucchio di cuoio scuro sulle pietre.",
+		"si allontana di un passo mentre le grandi ali si chiudono accartocciandosi, giuntura dopo giuntura, e il pipistrello si riduce a metà della sua mole in volo.",
+		"assiste alle ali che si chiudono come un ventaglio, in pieghe stropicciate, le ultime ossa delle dita che si accostano contro i fianchi del pipistrello.",
+	},
+	["tir.journey.w25.leatherwing.027"] = {
+		"Mi porterò dietro il pipistrello per un po': sui guanti, nel mantello, nelle cuciture di tutto. Non c'è modo di scrollarselo di dosso in fretta.",
+		"Le maniche sanno di muschio e di nido. Ne annuso una, me ne pento, e decido di smettere di annusare le cose.",
+		"Lassù il vento si teneva l'odore alle mie spalle. Quaggiù mi raggiunge tutto in un colpo.",
+	},
+	["tir.journey.w25.leatherwing.028"] = {
+		"Ho ancora le orecchie che fischiano per lo strillo che ha lanciato atterrando. Un suono come un ago tirato attraverso l'aria.",
+		"Il pipistrello ha strillato una volta durante la discesa, e giurerei che persino le pietre si sono contratte. Le mie orecchie di sicuro.",
+		"Mi è rimasto in testa un sibilo sottile, dove il grido del pipistrello è passato. Svanisce piano, come un bicchiere colpito.",
+	},
+	["tir.journey.w25.leatherwing.029"] = {
+		"Le gambe credono di stringere ancora un pipistrello. Fra qualche passo cambieranno idea.",
+		"Ginocchia arcuate come le doghe di una botte. Diamogli un momento; si raddrizzeranno quando ne avranno voglia.",
+		"Camminare è strano. Le cosce vorrebbero ancora stringere qualcosa, e la terra non offre niente da stringere.",
+	},
+	["tir.journey.w25.leatherwing.030"] = {
+		"scende accanto ai fianchi in tumulto del pipistrello e sente il calore che sale dalla bestia, il pelo umido dove passava il sottopancia.",
+		"smonta e resta accanto mentre i fianchi del pipistrello si alzano e si abbassano forte, la fatica del volo che ancora lo attraversa.",
+		"lascia la sella al brivido del pipistrello, un'onda che gli corre dalle orecchie fino alle ali ripiegate mentre si assesta.",
+	},
+	["tir.journey.w25.leatherwing.031"] = {
+		"I vivi scendono da un pipistrello tremando e verdi in faccia. Io smonto esattamente come ho montato. La morte ha qualche piccola grazia.",
+		"Niente cuore che martella, niente nausea dopo la picchiata. Qualunque cosa abbia perso, ho perso anche queste, e su un pipistrello non è una gran perdita.",
+		"Gli altri scendono da queste bestie barcollando. Io smonto e basta, con le giunture rigide come sempre, e il pipistrello non si gira neanche.",
+	},
+	["tir.journey.w25.leatherwing.032"] = {
+		"La prossima volta, un po' meno picchiate. Le mie orecchie ringrazierebbero.",
+		"Non sapevo che i pipistrelli volassero di traverso. Adesso lo so.",
+	},
+	["tir.journey.w25.leatherwing.033"] = {
+		"Devo un grazie a quel pipistrello, e non ho idea di come dirlo in un modo che a un pipistrello importi.",
+		"Gli ho dato una pacca, come si fa con un cavallo. Mi ha guardato come se avessi fatto una cosa molto strana. Forse è così.",
+		"È brutto, puzza, strilla, e mi ha portato attraverso il cielo senza lamentarsi. Ho avuto compagni peggiori.",
+	},
+	["tir.journey.w25.leatherwing.034"] = {
+		"scende a fatica dopo il lungo volo, e il pipistrello, rigido pure lui, allunga un'ala sulle pietre e la lascia lì per un po'.",
+		"scivola giù dalla sella alla fine di un lungo volo e resta lì a massaggiarsi le cosce, mentre il pipistrello si scrolla dalle orecchie alle zampe.",
+	},
+	["tir.journey.w25.leatherwing.035"] = {
+		"Un lungo volo in pipistrello è un lungo tempo passato ad ascoltare il cuoio che schiaffeggia l'aria. Il silenzio adesso è quasi assordante.",
+		"Non finiva più. Le dita hanno preso la forma delle redini, e devo riaprirle una per una.",
+	},
+	["tir.journey.w25.leatherwing.036"] = {
+		"La terra sembra stranamente piatta dopo un pipistrello. Niente cali, niente slanci, niente scossoni. Continuo ad aspettare il prossimo colpo d'ala.",
+		"Il corpo sale e scende ancora con ali che si sono fermate. Sto immobile e aspetto che si calmi.",
+	},
+	["tir.journey.w25.leatherwing.037"] = {
+		"scende sotto la pioggia accanto a un pipistrello che si scrolla come un cane appena tocca terra, e gli schizza addosso acqua dalla testa ai piedi.",
+		"smonta da un pipistrello fradicio di pioggia, il pelo appiattito a ciuffi, e l'odore, da bagnato, è qualcosa di nuovo e terribile.",
+	},
+	["tir.journey.w25.leatherwing.038"] = {
+		"Al pipistrello piace di più arrivare così, al buio, con le orecchie spalancate e gli schiocchi rapidi. Tra noi due, è lui quello fatto per la notte.",
+		"Al buio il pipistrello è sceso più pulito di quanto l'abbia mai visto fare. Questo è il suo momento, non il mio.",
+	},
+	["tir.journey.w25.leatherwing.039"] = {
+		"si allontana mentre il pipistrello spalanca le fauci in uno sbadiglio enorme, tutto gengive rosa e punte bianche, poi le chiude con uno schiocco e assume un'aria annoiata.",
+		"si volta verso uno sbadiglio largo abbastanza da ingoiare un cappello, prima che il pipistrello appoggi il mento sulle pietre e chiuda gli occhi.",
+	},
+	["tir.journey.w25.leatherwing.040"] = {
+		"riceve un'ultima annusata dal pipistrello, il naso grinzoso premuto un attimo contro la spalla, umido e freddo, sparito prima di poter reagire.",
+		"si prende una spinta del muso del pipistrello allontanandosi, un colpetto ottuso che potrebbe essere un saluto o una richiesta di cibo.",
+	},
+	["tir.journey.w25.leatherwing.041"] = {
+		"Gli occhi mi bruciano ancora per la sabbia che le ali hanno alzato scendendo. Bel benvenuto.",
+		"Mi scuoterò polvere dal colletto per un bel po'. Atterrando, il pipistrello ha sollevato mezzo cortile.",
+	},
+	["tir.journey.w25.leatherwing.042"] = {
+		"Se qualcuno chiede, volevo scendere così in fretta.",
+		"Giù. Volentieri. Con affetto, ma volentieri.",
+		"Io e quella bestia abbiamo un accordo. Lei vola, io mi tengo, e nessuno dei due parla dell'odore.",
+	},
+	["tir.journey.w25.leatherwing.043"] = {
+		"Grazie del passaggio. Prima o poi me lo laverò di dosso.",
+		"A terra, all'asciutto, con le orecchie che fischiano appena. Mi va bene così.",
+	},
+	["tir.journey.w25.leatherwing.044"] = {
+		"Buffo: in aria odiavo ogni scossone, e adesso che sono a terra quasi mi manca il rumore di quelle ali.",
+		"Già il pipistrello sembra più piccolo, tutto ripiegato sulle pietre. Difficile credere che quel mucchio di cuoio mi portasse per aria un attimo fa.",
+	},
+	["tir.journey.w25.ruinward.001"] = {
+		"passa sopra il guscio senza tetto del vecchio palazzo, la grande sala ridotta a quattro mura e un pavimento di foglie ammucchiate.",
+		"sale sopra il palazzo sventrato dei re, abbastanza vicino da contare le finestre vuote su un fianco.",
+		"supera la linea spezzata del tetto, dove le travi sporgono ancora sul vuoto come le costole di un relitto.",
+	},
+	["tir.journey.w25.ruinward.002"] = {
+		"Da quassù il cortile ha un disegno: anelli di lastre, una rosa di pietre più scure al centro. Qualcuno l'aveva scelto, un tempo.",
+		"Solo dall'alto si vede che il selciato era posato a cerchi. Chi ha progettato il cortile voleva che lo si ammirasse dalle torri.",
+	},
+	["tir.journey.w25.ruinward.003"] = {
+		"si leva sopra un corpo di guardia senza portone, coi cardini di ferro ancora piantati nella pietra ad aspettare battenti bruciati quando cadde la città.",
+		"scavalca il vecchio arco della porta, da cui i cardini sporgono ancora senza reggere più niente.",
+	},
+	["tir.journey.w25.ruinward.004"] = {
+		"Laggiù c'è una scala che sale per tre rampe e poi si ferma nel vuoto. Vista dal pipistrello sembra quasi fiera di sé.",
+		"Da qui vedo una scala che sale, sale, e poi finisce di colpo. Il pipistrello fa quello che a lei non è riuscito.",
+	},
+	["tir.journey.w25.ruinward.005"] = {
+		"sorvola le mura esterne, dove una sentinella della Deathguard sul cammino di ronda alza lo sguardo luminoso verso il pipistrello e poi torna alla strada.",
+		"passa la cinta sopra un Deathguard di guardia, che alza gli occhi, decide che il pipistrello non è affar suo e si volta.",
+	},
+	["tir.journey.w25.ruinward.006"] = {
+		"Le strade della città bassa ci sono ancora, se sai guardare: file di macerie, una soglia, la pietra di un focolare senza niente intorno.",
+		"Dall'alto il vecchio borgo è solo contorni. Un quadrato di pietre dove c'era una casa. Dentro, un quadrato più piccolo: il focolare.",
+	},
+	["tir.journey.w25.ruinward.007"] = {
+		"Un tempo laggiù ci vivevano dei re. Adesso ci vanno e vengono i pipistrelli.",
+		"Una corte intera, e l'unico corteo che parte da qui ha le ali di cuoio.",
+		"Quello era un palazzo. Adesso è un trespolo.",
+	},
+	["tir.journey.w25.ruinward.008"] = {
+		"sale accanto a un campanile senza campana, la cella vuota aperta ai quattro lati al vento della salita.",
+		"si arrampica nell'aria accanto a una cella campanaria svuotata, con la trave della campana ancora nera di fuliggine.",
+	},
+	["tir.journey.w25.ruinward.009"] = {
+		"Da vicino le rovine sono macerie, ortiche e un certo odore. Da qui sembrano quasi la pianta di una città. La distanza è generosa coi muratori.",
+		"A piedi sono un groviglio di pietre spezzate. Dieci colpi d'ala più su, sembrano il disegno accurato di una città.",
+	},
+	["tir.journey.w25.ruinward.010"] = {
+		"guarda giù oltre la spalla del pipistrello: una porta ancora sbarrata da una trave caduta e carbonizzata, come se qualcuno avesse voluto chiudere fuori l'incendio.",
+		"intravede, mentre il pipistrello vira, una trave annerita stesa di traverso su un uscio, e dietro la porta ormai ridotta in cenere.",
+	},
+	["tir.journey.w25.ruinward.011"] = {
+		"Ogni colpo d'ala si porta via un pezzo di rovine: un muro, poi una torre, poi tutta la corona spezzata del colle, ripiegata nella foschia.",
+		"Le rovine non spariscono: si rimpiccioliscono educatamente, muro dopo muro, finché il colle non le porta come un cappello sbriciolato.",
+	},
+	["tir.journey.w25.ruinward.012"] = {
+		"sorvola una fontana asciutta nella vecchia piazza, la vasca piena di foglie e la bocca scolpita ancora spalancata.",
+		"oltrepassa una fontana spezzata, i cui pesci di pietra boccheggiano verso una vasca che da anni contiene solo foglie morte.",
+	},
+	["tir.journey.w25.ruinward.013"] = {
+		"Da quella porta laggiù saranno uscite colonne di stendardi, trombe e tutto il resto. Io ci passo sopra, su un pipistrello, con uno zaino che tintinna.",
+		"I cortei dei re partivano da quella porta, immagino. Il mio è un pipistrello e una sacca di cianfrusaglie.",
+	},
+	["tir.journey.w25.ruinward.014"] = {
+		"osserva l'edera sulle mura esterne passare da foglie a macchia scura a niente, mentre il pipistrello guadagna quota.",
+		"vede le rovine perdere i dettagli man mano che il pipistrello sale: prima spariscono le crepe, poi l'edera, poi le finestre.",
+	},
+	["tir.journey.w25.ruinward.015"] = {
+		"In quella piazza qualcuno teneva un mercato. Qualcuno ci gridava i prezzi da una parte all'altra. Al pipistrello non importa, e a quest'altezza nemmeno alla piazza.",
+		"Laggiù nella piazza c'erano bancarelle, un tempo: dall'aria si vedono ancora i solchi dei carri. Il resto del chiasso se n'è andato con la gente.",
+	},
+	["tir.journey.w25.ruinward.016"] = {
+		"vede tre torri in rovina mettersi in fila una dietro l'altra, come un'unica torre tagliata a fette.",
+		"allinea, mentre il pipistrello vira, tre torri spezzate una dietro l'altra, finché non formano una sola torre tagliata ad altezze diverse.",
+	},
+	["tir.journey.w25.ruinward.017"] = {
+		"Casa si allontana sotto le ali. Rovine sopra, la città sotto: non è un granché da vedere, ma non mi ha mai chiesto di essere {g:vivo|viva}.",
+		"Le rovine si rimpiccioliscono alle spalle. Strano chiamare casa un palazzo spezzato con i morti che ci tengono bottega sotto. A me va bene così.",
+	},
+	["tir.journey.w25.ruinward.018"] = {
+		"passa sopra quelli che erano i giardini del palazzo, le siepi potate cresciute in muri informi di rovi.",
+		"vola sui giardini in rovina dei re, dove i vialetti si indovinano ancora sotto le erbacce come vecchie cicatrici.",
+	},
+	["tir.journey.w25.ruinward.019"] = {
+		"Addio, rovine. Cercate di non crollare oltre mentre non ci sono.",
+		"Non sbriciolatevi senza di me.",
+		"Restate dove siete, vecchie pietre. Vi riesce bene.",
+	},
+	["tir.journey.w25.ruinward.020"] = {
+		"Negli spiragli tra le pietre si vede un tenue bagliore verde che sale dal basso. Dall'aria sembra che il colle stia pensando.",
+		"Dai pozzi tra le rovine filtra un filo di luce verde. Visto così dall'alto, il colle pare avere qualcosa che brucia dentro, in silenzio.",
+	},
+	["tir.journey.w25.ruinward.021"] = {
+		"Chissà cosa vedevano i cortigiani da queste torri. Probabilmente gli stessi campi, più verdi, con qualcuno dentro.",
+		"I re saranno saliti lassù a guardare tutto questo. Stesse colline, stesse strade. Tutt'altro colore.",
+	},
+	["tir.journey.w25.ruinward.022"] = {
+		"abbassa lo sguardo su una colonna abbattuta di traverso sulla vecchia via delle processioni, spezzata in tre rocchi ordinati come una pila di monete caduta.",
+		"sorvola una colonna caduta sul viale lastricato, divisa in rocchi rimasti in fila come se qualcuno pensasse di rimetterla su.",
+	},
+	["tir.journey.w25.ruinward.023"] = {
+		"Tra le rovine ci sono scale che scendono nel buio, e da quassù si vede quante sono. Più di quante ne conti chi passa.",
+		"Dall'alto le rovine sono piene di buchi che vanno giù: trombe di scale, pozzi, cantine sfondate. Il colle è più cavo di quanto dia a vedere.",
+	},
+	["tir.journey.w25.ruinward.024"] = {
+		"Qualcuno ha costruito tutto quello perché durasse per sempre. C'è quasi riuscito.",
+		"Quelle mura dovevano sopravvivere a tutti. Più o meno ci sono riuscite.",
+		"Tutta quella pietra, e a resistere di più sono i pipistrelli.",
+	},
+	["tir.journey.w25.ruinward.025"] = {
+		"si solleva sulle rovine dove uno stendardo lacero dei Reietti schiocca su un'asta spezzata, l'unica cosa nel cortile più svelta del pipistrello.",
+		"passa accanto a uno stendardo sfilacciato dei Reietti inchiodato al muro, la stoffa rigida e macchiata che sbatte una volta al passaggio delle ali.",
+	},
+	["tir.journey.w25.ruinward.026"] = {
+		"Le rovine sembrano più ordinate a ogni colpo d'ala. Datemi un altro minuto e sembreranno appena costruite.",
+		"Più in alto spariscono prima le crepe, poi le macerie. Ancora un po' e la vecchia capitale sembra pronta per un'incoronazione.",
+	},
+	["tir.journey.w25.ruinward.027"] = {
+		"sale accanto al moncone di una grande torre la cui metà superiore giace sparsa nel cortile, ogni blocco dove è caduto.",
+		"supera una torre spezzata a metà, e sotto vede il resto steso a ventaglio largo sul selciato.",
+	},
+	["tir.journey.w25.ruinward.028"] = {
+		"si leva sulle rovine mentre l'alba accende per prime le cime delle torri spezzate, dal grigio a un oro pallido e stanco.",
+		"sale incontro all'alba, la prima luce sulle cime frastagliate delle torri mentre il cortile resta ancora in ombra.",
+	},
+	["tir.journey.w25.ruinward.029"] = {
+		"A volte mi volto e giurerei che le rovine mi guardino andare via. Le rovine non guardano. Queste ci riescono lo stesso.",
+		"Mi giro verso le rovine mentre il pipistrello vira, e le finestre vuote ricambiano lo sguardo. È solo luce grigia tra pietre rotte. Quasi sempre.",
+	},
+	["tir.journey.w25.settling.001"] = {
+		"Le ali si chiudono e il silenzio entra così in fretta da sembrare un rumore. Sento la polvere che si posa.",
+		"Quando le ali smettono, il silenzio non torna tutto insieme. Torna a pezzi: un sassolino che rotola, un cigolio di finimenti, poi più niente.",
+		"Niente più ali. Le orecchie continuano a cercarle lo stesso, come la lingua cerca un dente che non c'è più.",
+	},
+	["tir.journey.w25.settling.002"] = {
+		"scivola giù dalla sella e resta un momento con una mano sui finimenti, aspettando che le ginocchia si convincano che il volo è finito.",
+		"libera gli stivali dalle staffe e smonta a fatica, aprendo e chiudendo dita che non ricordano più come si distendono.",
+		"si cala dal pipistrello con più cura che grazia, e saggia il lastricato con uno stivale prima di affidargli anche l'altro.",
+	},
+	["tir.journey.w25.settling.003"] = {
+		"Grazie, pipistrello. Davvero. Adesso molla il mantello.",
+		"Su, vai pure. Qui qualcuno ti troverà un cavaliere migliore.",
+		"Bel volo. Più o meno. La parte centrale, almeno.",
+	},
+	["tir.journey.w25.settling.004"] = {
+		"Ho passato tutta la discesa a progettare uno smonto elegante. Le gambe avevano altri progetti.",
+		"Nella mia testa scendevo come l'eroe di una ballata. In realtà è stata più che altro una scivolata.",
+	},
+	["tir.journey.w25.settling.005"] = {
+		"trova l'addestratore dei pipistrelli già lì, prima ancora che gli artigli si siano posati: una mano secca afferra subito le redini.",
+		"atterra e l'addestratore è già al margine delle macerie; prende la testa del pipistrello, gli mormora qualcosa a bassa voce, e la bestia si calma.",
+		"ha appena lasciato la sella che l'addestratore è già lì, a controllare le fibbie dei finimenti con dita morte e svelte.",
+	},
+	["tir.journey.w25.settling.006"] = {
+		"Quaggiù la luce grigia pesa in un altro modo. Lassù era qualcosa da attraversare; sulle pietre si siede sopra ogni cosa e non si muove.",
+		"Dalla sella la foschia sembrava sottile. Adesso che ci sto dentro è il colore di tutto: muri, erbacce, perfino le mie maniche.",
+	},
+	["tir.journey.w25.settling.007"] = {
+		"Attenti alle pietre smosse. Per poco quella non mi costava una caviglia.",
+		"Occhio a dove mettete i piedi. Metà di questo cortile sta ancora decidendo se crollare.",
+		"Attenzione alla lastra vicino alla porta. Traballa, e fa più rumore di quanto sembri.",
+	},
+	["tir.journey.w25.settling.008"] = {
+		"si scansa giusto in tempo: il pipistrello si scrolla tutto, dalle orecchie agli artigli, e spruzza una polvere grigia fine su mezzo cortile.",
+		"ha appena messo piede sul lastricato quando il pipistrello si scuote da capo a coda, e si prende in faccia tutto quello che la bestia teneva nel pelo.",
+		"si sta allontanando quando il pipistrello starnutisce, un rumore umido e sorprendente, e l'addestratore non alza nemmeno gli occhi.",
+	},
+	["tir.journey.w25.settling.009"] = {
+		"si toglie dal colletto qualche granello di polvere, scuote il mantello e solo allora si guarda attorno.",
+		"passa i primi momenti a terra a spazzolarsi le maniche, come se alle rovine importasse.",
+		"si passa una mano tra i capelli, li trova pieni di polvere e di nodi, e rinuncia a sistemarli per ora.",
+	},
+	["tir.journey.w25.settling.010"] = {
+		"Dopo tutto quel fracasso d'ali, i miei passi sembrano quasi maleducati.",
+		"Cammino piano e non so perché. Dopo il baccano del volo, le rovine sembrano chiederlo.",
+		"Senza le ali, le rovine sono così immobili che sento scricchiolare gli stivali.",
+	},
+	["tir.journey.w25.settling.011"] = {
+		"È tutto tuo. Attento all'ala sinistra: ha il broncio.",
+		"Ecco qua, addestratore. Un pipistrello, appena usato.",
+		"La tua bestia, tutta intera. Anch'io, più o meno.",
+	},
+	["tir.journey.w25.settling.012"] = {
+		"guarda l'addestratore tastare le ossa dell'ala del pipistrello una giuntura dopo l'altra, prima di riportare la bestia al suo posatoio.",
+		"consegna le redini e osserva l'addestratore esaminare il pipistrello come un bottaio esamina una botte riportata indietro: piano, senza una parola.",
+	},
+	["tir.journey.w25.settling.013"] = {
+		"Si vede benissimo dove poggiavo in sella: è l'unico punto di me senza polvere.",
+		"I capelli hanno preso la forma del volo. Mi servirà tutta la camminata per convincerli a tornare giù.",
+		"Ho polvere nel colletto, polvere nei guanti, e chissà come anche nelle orecchie. Il volo la infila dappertutto.",
+	},
+	["tir.journey.w25.settling.014"] = {
+		"si posa vicino al posatoio, dove gli altri pipistrelli pendono ripiegati in fila e girano le grandi orecchie, uno dopo l'altro, verso chi arriva.",
+		"atterra sotto una fila di pipistrelli a riposo che frusciano e si sistemano sui trespoli, poi si calmano, come se avessero contato chi è tornato prima di riaddormentarsi.",
+	},
+	["tir.journey.w25.settling.015"] = {
+		"Da che parte si esce da queste macerie? Da quaggiù ogni arco sembra uguale.",
+		"In piedi. Adesso bisogna trovare un passaggio in mezzo a tutta questa muratura.",
+	},
+	["tir.journey.w25.settling.016"] = {
+		"Le ginocchia credono che il volo non sia finito. Concedo loro un momento per accorgersene.",
+		"Ogni giuntura che ho ha qualcosa da dire su quella sella, e me lo stanno dicendo tutte adesso.",
+		"Ginocchia rigide, mani rigide, e le pietre non hanno alcuna fretta di migliorare le cose.",
+	},
+	["tir.journey.w25.settling.017"] = {
+		"riceve dall'addestratore un cenno secco del capo e nient'altro, che tra queste rovine vale come un'accoglienza calorosa.",
+		"ottiene dall'addestratore una sola parola di saluto, raschiata in gola, ed è tutta la cerimonia.",
+	},
+	["tir.journey.w25.settling.018"] = {
+		"atterra sotto lo sguardo vuoto di una sentinella appostata su un muro spezzato, che osserva la discesa e poi torna a fissare il nulla.",
+		"smonta in vista di una sentinella solitaria sulle macerie, che segue l'atterraggio senza battere ciglio e torna all'orizzonte grigio.",
+	},
+	["tir.journey.w25.settling.019"] = {
+		"lascia i finimenti un dito dopo l'altro, e le cinghie di cuoio lasciano segni chiari sui palmi.",
+		"stacca le mani dal pomo della sella e le scuote, la presa del volo ancora chiusa nelle nocche.",
+	},
+	["tir.journey.w25.settling.020"] = {
+		"Qualcun altro ha sentito il terreno inclinarsi, o ero solo io?",
+		"Datemi un attimo. Le gambe sono ancora in sella.",
+		"È normale che il suolo sembri allo stesso tempo così lontano e così vicino?",
+	},
+	["tir.journey.w25.settling.021"] = {
+		"Quaggiù l'aria sa di malta umida e di cenere vecchia. Lassù non sapeva di niente, il che era quasi peggio.",
+		"La prima cosa che le rovine restituiscono è un odore: malta sbriciolata, muschio, e qualcosa bruciato in un anno dimenticato, ormai quasi dolce.",
+		"Muschio e malta gelida. Non è un odore piacevole, ma è onesto, e vuol dire che ho smesso di muovermi.",
+	},
+	["tir.journey.w25.settling.022"] = {
+		"L'addestratore non parla, il pipistrello non parla, i muri men che meno. È un buon posto per rimettere in fila i pensieri.",
+		"Qui nessuno chiede com'è andato il volo. A Tirisfal, arrivare è una faccenda privata.",
+		"Nessuno grida un benvenuto, nessuno chiede notizie. Le rovine mi lasciano arrivare in pace, e di questo le ringrazio.",
+	},
+	["tir.journey.w25.settling.023"] = {
+		"esce dall'ombra del pipistrello nella luce grigia e piatta delle rovine, dove niente proietta granché ombra.",
+		"scende in una luce grigia e uniforme che fa sembrare ogni pietra del cortile della stessa età.",
+	},
+	["tir.journey.w25.settling.024"] = {
+		"L'addestratore sta già parlando al pipistrello, piano e con calma. Scommetterei che qui il pipistrello riceve più gentilezza della maggior parte dei viaggiatori.",
+		"Mi hanno fatto scendere di sella con meno cerimonie di quelle con cui il pipistrello viene riportato al trespolo. Giusto così: a volare è stato lui.",
+		"L'addestratore ha controllato gli artigli del pipistrello prima ancora di guardare me. Approvo. Il lavoro duro l'ha fatto il pipistrello.",
+	},
+	["tir.journey.w25.settling.025"] = {
+		"si guarda gli stivali, grigi fino alla caviglia per la polvere del grande cortile di Lordaeron, e decide che vale come ricordo.",
+		"batte i piedi sul lastricato per risvegliarli, e solleva piccoli sbuffi grigi che si allontanano e si posano sulle rovine da cui sono venuti.",
+	},
+	["tir.journey.w25.settling.026"] = {
+		"guarda il pipistrello ripiegare le ali come uno scrivano piega una lettera, bordo contro bordo, prima di allontanarsi arrancando sulle nocche.",
+		"si fa da parte mentre il pipistrello raccoglie le grandi ali contro il corpo, piega dopo piega, e si immobilizza.",
+		"vede il pipistrello ripiegare le ali con uno scricchiolio di cuoio secco e lasciarsi cadere a quattro zampe, d'un tratto grande la metà e goffo il doppio.",
+	},
+	["tir.journey.w25.settling.027"] = {
+		"Proprio dove volevo arrivare. Bravo pipistrello.",
+		"A terra, e niente di rotto. Mi accontento.",
+		"Giù dove volevo. Il merito è del pipistrello; la polvere è mia.",
+	},
+	["tir.journey.w25.settling.028"] = {
+		"A metà discesa avevo deciso che non avrei mai più volato. Sulle pietre ho cambiato idea. È un ciclo che conosco bene.",
+		"A ogni atterraggio giuro di farla finita coi pipistrelli. A ogni partenza mi dimentico di averlo giurato.",
+		"In discesa: mai più. Sulle pietre: be', forse. Alla porta starò già pensando al prossimo volo.",
+	},
+	["tir.journey.w25.settling.029"] = {
+		"alza gli occhi dal cortile verso il grigio lassù, cercando la linea della discesa, e trova solo foschia.",
+		"piega la testa all'indietro, una volta a terra, come se la traiettoria della discesa fosse ancora disegnata nell'aria.",
+	},
+	["tir.journey.w25.settling.030"] = {
+		"Giù sotto la pioggia. Le lastre sono viscide, il pipistrello tiene il muso, e a dirla tutta sto dalla sua parte.",
+		"Pioggia sulle rovine, pioggia che scende sui vecchi muri in strisce nere. Il pipistrello si è scrollato e la maggior parte l'ho presa io.",
+	},
+	["tir.journey.w25.settling.031"] = {
+		"Un volo lungo davvero. Le gambe hanno dimenticato di appartenermi e se ne stanno ricordando solo adesso.",
+		"Dopo tanta strada in aria, l'immobilità finale sembra quasi sbagliata, come una canzone interrotta a metà strofa.",
+	},
+	["tir.journey.w25.settling.032"] = {
+		"smonta dopo il lungo volo a tappe: una gamba, una pausa, l'altra gamba, e una mano sul fianco del pipistrello finché le pietre non smettono di ondeggiare.",
+		"resta un po' nel cortile dopo il lungo viaggio, roteando le spalle finché non si ricordano come si sta dritti.",
+	},
+	["tir.journey.w25.settling.033"] = {
+		"Volo lungo. Se mi cercate, resto qui immobile per un po'.",
+		"Non finiva più. Qualcuno tenga fermo il pipistrello: voglio la certezza che non vada da nessuna parte.",
+		"Le gambe credono che siamo ancora lassù. Dopo tutto quel volo, non posso dar loro torto.",
+	},
+	["tir.journey.w25.settling.034"] = {
+		"Piano, piano. Ecco. Prima i piedi, come piace all'addestratore.",
+		"A terra tra i re. Be', tra i loro mobili.",
+	},
+	["tir.journey.w25.settling.035"] = {
+		"Grazie del passaggio, addestratore. Farò finta che mi sia piaciuto.",
+		"Il tuo pipistrello ha trovato l'unica pietra piatta di tutta la rovina. Bestia sveglia.",
+	},
+	["tir.journey.w25.settling.036"] = {
+		"Mi chiedo se l'addestratore ricordi questo cortile da prima. Molti Reietti devono averlo percorso da vivi. Non lo chiedo: appena arrivati sembra una domanda scortese.",
+		"L'addestratore si muove tra le rovine senza guardare dove mette i piedi, come si cammina in una casa conosciuta da una vita. Forse per lui è proprio questo.",
+	},
+	["tir.journey.w25.settling.037"] = {
+		"Il pipistrello mi sta già dimenticando. Uno scatto delle orecchie, uno sbadiglio pieno di denti, e sono solo un peso come tanti che ha portato.",
+		"Credevo che lassù fosse nato qualcosa, tra me e il pipistrello. Mi ha sbadigliato in faccia e si è girato. Pazienza.",
+		"Il pipistrello non si è nemmeno voltato quando l'addestratore l'ha portato via. Mi hanno congedato creature più nobili, ma non spesso.",
+	},
+	["tir.journey.w25.settling.038"] = {
+		"Dopo le ali le orecchie mi fischiano un po', e il fischio ha lo stesso tono della luce grigia. Non so spiegarlo meglio.",
+		"Il volo mi ha lasciato un ronzio nelle orecchie. Svanisce come la foschia al limite dello sguardo: mai del tutto.",
+	},
+	["tir.journey.w25.settling.039"] = {
+		"è già a terra prima che la polvere abbia finito di alzarsi, e ne esce verso la porta spezzata con gli occhi socchiusi.",
+		"esce dal mulinello di ghiaia sollevato dall'atterraggio e sbatte le palpebre finché il cortile non torna nitido.",
+	},
+	["tir.journey.w25.settling.040"] = {
+		"atterra vicino agli attrezzi dell'addestratore: un rotolo di cinghie di ricambio, un secchio, uno sgabello lisciato dall'uso, tutto il mestiere del posatoio disposto su un gradino spezzato.",
+		"smonta accanto a un mucchio di finimenti in attesa di riparazione e lo scavalca con riguardo, come si fa con gli attrezzi degli altri.",
+	},
+	["tir.journey.w25.settling.041"] = {
+		"atterra tra le pietre e trova un ragno che ricostruisce la tela tra due blocchi caduti, per nulla turbato da pipistrelli o da chiunque altro.",
+		"smonta accanto a due blocchi caduti e alla ragnatela tesa fra loro, che ha resistito alle ali meglio di quanto le rovine abbiano resistito alla guerra.",
+	},
+	["tir.journey.w25.upwing.001"] = {
+		"sente il pipistrello raccogliersi sulle lastre, un fascio di muscoli sotto la sella, e un attimo dopo il cortile non c'è più.",
+		"resta {g:aggrappato|aggrappata} mentre la bestia si acquatta, scatta, e lascia un mulinello di polvere dove posava gli artigli.",
+		"viene {g:sbalzato|sbalzata} in alto quando il pipistrello spinge sulle pietre spaccate, e la ghiaia del cortile crepita dietro di lui.",
+	},
+	["tir.journey.w25.upwing.002"] = {
+		"C'è sempre quel primo tuffo oltre il bordo, prima che le ali facciano presa. Lo so. Le mie mani non ci credono mai.",
+		"Il pipistrello cade di un passo prima di salire. Io me ne scordo ogni volta, le dita mai.",
+		"Prima il tuffo, poi la salita. Il pipistrello ci tiene all'ordine.",
+	},
+	["tir.journey.w25.upwing.003"] = {
+		"Attento all'arco. Attento al... va bene, l'hai visto.",
+		"Su, su, su. Bravo. E adesso resta lassù.",
+		"Quello era un muro. Lo sai che era un muro, vero?",
+	},
+	["tir.journey.w25.upwing.004"] = {
+		"stringe la sella con tutte e due le mani mentre il cortile si inclina e le lastre scivolano via di lato.",
+		"si tiene alle cinghie mentre la prima virata del pipistrello fa ruotare il selciato rotto come un piatto caduto.",
+	},
+	["tir.journey.w25.upwing.005"] = {
+		"La prima cosa che cambia è il suono. Tra i muri ogni colpo d'ala tornava indietro. Qui fuori nessuno risponde.",
+		"Laggiù le pietre mi rimandavano ogni sbattere d'ali. Qualche spinta più in alto l'eco si arrende, e resta l'aria e basta.",
+	},
+	["tir.journey.w25.upwing.006"] = {
+		"si lascia dietro uno sbuffo di polvere del cortile, che lo segue per qualche passo e poi ci ripensa.",
+		"sale con un pennacchio di polvere alle spalle, che insegue il pipistrello per un tratto, perde interesse e ricade giù.",
+	},
+	["tir.journey.w25.upwing.007"] = {
+		"Primo minuto in volo: il vento trova lo spiraglio del colletto, la fibbia allentata dello zaino, la cucitura del guanto mai rammendata.",
+		"Il vento mi passa addosso come una guardia alla porta: colletto, polsini, ogni fibbia lasciata lenta. Non gli sfugge niente.",
+		"Pochi colpi d'ala e l'aria fruga già nei vestiti in cerca di spiragli. Li scova tutti quanti.",
+	},
+	["tir.journey.w25.upwing.008"] = {
+		"guarda l'ombra del pipistrello correre sul cortile crepato, scavalcare il bordo del muro e sparire tra le macerie oltre.",
+		"vede la propria ombra, fusa con quella della bestia, attraversare il selciato rotto e precipitare giù dal ciglio delle rovine.",
+	},
+	["tir.journey.w25.upwing.009"] = {
+		"Calma. Tu continua a volare, io non dico una parola. Patto giusto.",
+		"Piano. Niente giri, niente picchiate, e da me non sentirai un lamento.",
+		"Niente acrobazie, per favore. Ho visto com'è finita alle torri.",
+	},
+	["tir.journey.w25.upwing.010"] = {
+		"si piega in avanti sul collo del pipistrello mentre la salita si fa ripida, per quel che serve.",
+		"si rannicchia in sella durante la prima salita ripida, come se occupare meno spazio aiutasse le ali.",
+	},
+	["tir.journey.w25.upwing.011"] = {
+		"Nello zaino si sposta tutto in un colpo. Da qualche parte una fiaschetta è finita capovolta. Scoprirò quale più tardi.",
+		"Con la salita la sacca sulla schiena si riordina da sola. Sento tintinnare qualcosa che non dovrebbe tintinnare.",
+	},
+	["tir.journey.w25.upwing.012"] = {
+		"sale con un lembo del mantello che schiocca alle spalle, come una bandiera che nessuno ha chiesto.",
+		"si allontana dalle rovine mentre il mantello sbatte e schiocca, facendo segnali a nessuno in particolare.",
+		"prende quota col mantello che garrisce dietro le spalle come una vela senza alcuna fretta.",
+	},
+	["tir.journey.w25.upwing.013"] = {
+		"Un momento le pietre sono sotto di me, dure e fredde. Quello dopo sono qualcosa che guardo.",
+		"È strano quanto in fretta la terra smetta di essere il posto dove sto e diventi un panorama.",
+		"Una spinta d'ali, e il cortile passa da pavimento a quadro.",
+	},
+	["tir.journey.w25.upwing.014"] = {
+		"fa rotolare una pietra smossa quando il pipistrello si dà la spinta, e la sente rimbalzare giù per una scala spezzata.",
+		"si lascia alle spalle il ticchettio di un sassolino staccato dal decollo, che saltella ancora giù per i gradini in rovina.",
+	},
+	["tir.journey.w25.upwing.015"] = {
+		"Cerca di non grattare niente di storico, mentre sali.",
+		"Occhio alle torri. Non possono permettersi di perdere altri pezzi.",
+	},
+	["tir.journey.w25.upwing.016"] = {
+		"Sulla salita le mani stringono da sole. Dico loro che va tutto bene. Stringono di più.",
+		"Non ho deciso io di tenermi così forte. L'hanno deciso le dita, più o meno all'altezza del muro.",
+	},
+	["tir.journey.w25.upwing.017"] = {
+		"sbuca dall'anello di mura spezzate nell'aria aperta, e a ogni battuta le ali del pipistrello schioccano come tela bagnata.",
+		"si libera tutto d'un tratto delle rovine, le ali di cuoio tese di colpo e l'intera campagna spalancata di sotto.",
+	},
+	["tir.journey.w25.upwing.018"] = {
+		"L'addestratore mi ha gridato qualcosa proprio mentre il pipistrello si staccava. Un consiglio, forse. Ora è laggiù, con tutto il resto.",
+		"All'ultimo momento l'addestratore mi ha urlato dietro qualcosa. Troppo tardi per sentirlo. Spero non fosse importante.",
+	},
+	["tir.journey.w25.upwing.019"] = {
+		"strizza gli occhi contro la corrente d'aria del primo minuto di volo, finché il pipistrello non trova il suo ritmo.",
+		"sbatte le palpebre contro il vento della salita, e le rovine si sfocano finché le ali non prendono la cadenza.",
+	},
+	["tir.journey.w25.upwing.020"] = {
+		"Conto i colpi d'ala finché la salita non si spiana. Di solito sono una decina. Stavolta dodici, e preferisco non prenderla sul personale.",
+		"Una decina di battute d'ala, più o meno, dalle pietre al volo piano. Le conto ogni volta, come se fosse un mestiere.",
+	},
+	["tir.journey.w25.upwing.021"] = {
+		"si tira su il colletto con una mano e tiene l'altra sulle cinghie, mentre il pipistrello si arrampica fuori dall'aria ferma del cortile.",
+		"si stringe nel mantello contro la prima folata fredda sopra le mura, senza mai staccare una mano dalla cinghia.",
+	},
+	["tir.journey.w25.upwing.022"] = {
+		"A ogni decollo la stessa promessa: stavolta sarò elegante. A ogni decollo il pipistrello sobbalza e sembro un sacco di rape.",
+		"Avevo in mente una partenza dignitosa. Il pipistrello aveva altri programmi, soprattutto uno scossone.",
+		"Continuo a ripromettermi un'uscita aggraziata. Il pipistrello continua a ripromettersi il contrario.",
+	},
+	["tir.journey.w25.upwing.023"] = {
+		"Più su. Più su. Va bene. Basta così. Va... bene.",
+		"Nessuno guardi giù. Io sto guardando giù.",
+		"Su va bene. Su va benissimo. Basta che non traballi.",
+	},
+	["tir.journey.w25.upwing.024"] = {
+		"sente gli ultimi rumori delle rovine scivolare via sotto le ali: un'imposta che sbatte, una voce al margine del cortile, poi niente.",
+		"si lascia dietro, uno per uno, i piccoli rumori delle rovine: una porta che cigola, il borbottio dell'addestratore, lo stridere di uno stivale di sentinella.",
+	},
+	["tir.journey.w25.upwing.025"] = {
+		"Sulla salita le orecchie mi fischiano un po'. Poi il fischio diventa vento, e il vento diventa volo.",
+		"Sopra le mura l'aria si fa sottile e fredda, e mi ronza nelle orecchie. Meglio. Un ronzio è meglio che pensare.",
+	},
+	["tir.journey.w25.upwing.026"] = {
+		"viene {g:portato|portata} oltre il ciglio delle rovine con una planata di traverso: il pipistrello saggia l'aria prima di decidersi a salire.",
+		"avverte il pipistrello abbassare un'ala, allargarsi sopra le macerie e solo allora cominciare a salire sul serio.",
+	},
+	["tir.journey.w25.upwing.027"] = {
+		"rivolge un cenno all'addestratore, già piccolo laggiù, che non lo ricambia.",
+		"si volta verso l'addestratore che rimpicciolisce sulle lastre ed è già passato al pipistrello successivo, senza un saluto.",
+	},
+	["tir.journey.w25.upwing.028"] = {
+		"si stacca dalle rovine sotto una pioggia sottile e costante, le gocce che colano a fili dalle ali del pipistrello mentre sale.",
+		"sale nella pioggia, le lastre bagnate del cortile che luccicano spente sotto di sé e poi spariscono.",
+	},
+	["tir.journey.w25.upwing.029"] = {
+		"si alza in una nebbia fitta, e dopo pochi colpi d'ala le torri in rovina diventano sagome morbide e poi niente.",
+		"sale nella nebbia con soltanto le battute d'ala a dire dov'è l'alto, il cortile svanito un passo sotto gli artigli.",
+	},
 ]==])
