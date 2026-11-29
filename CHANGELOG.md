@@ -8,6 +8,34 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W29: the rogue (issue #138)
+
+The twenty-ninth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the first rogue row,
+the **class Rogue** (2,974 texts), condition `class`. **1,347 intentions, 2,974 texts per language**, thirteen parallel
+writer subagents (authors `ai-w29-<unit>`, Opus at medium effort), trimmed to each pool's need (12 third variants
+dropped), through the archive (drafts, `cli dups --state draft` with no exact or near duplicate, submit, sample,
+approve, export; round trip empty). Ids `cls.rogue.<event>.w29.<family>.NNN`. The addon goes from 36,031 to **37,378
+intentions** and from 86,469 to **89,443 texts per language**. [Review sheet](docs/content/reviews/W29.md).
+
+- **Added: the rogue** (`base_classes`, 1,347 intentions): `muse` 1,861 in nine angles (stealth and stillness,
+  poisons and blade care, locks and pockets, the trade's codes and debts, the mind and its masks, the body of the
+  trade, wit and pride, and each race's rogue tradition with a `race` condition: about 69 texts each for the orc,
+  the troll and the Forsaken, about 52 each for the human, the dwarf, the gnome and the night elf) and `battle` 1,113
+  in four (the opener and the angle, footwork and tricks, the foe by creature type, strength, elite and name, nerve
+  and the rogue in a group), every battle rule with a short variant (ADR 0056). Lines that name or describe an
+  ability carry its Classic trainer level as `levelMin` (poisons 20, lockpicking 16, pick pocket 4, two weapons 10,
+  Vanish 22...); no talent and no single weapon is assumed; no bare battle line claims the rogue opened from hiding;
+  body words a Forsaken lacks carry `not = { race = "Scourge" }`.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): neither city has a flight master
+  inside its zone, so the pools cannot fire (the need model still asks for both).
+- **Gap after W29:** soft and strict 0; random gap **190,163** (was 193,137). **66 waves** left. The next row is the
+  priest; the rogue's last 3,341 texts come back in rows W07-W08.
+- **Measured.** M2 pick 35.5 thousand Lua instructions (p95 60.0; reference 36.4, gate 54.6). `bench_pool` 1x 34.2 /
+  16x 36.0 (1.05 times; gate 1.25). `bench_scale`: memory W28 76.0 -> W29 76.8 MB, B/rule 10k 1,175 -> 1,172, 50k
+  1,250 -> 1,247; pick 25.4 -> 25.4 kinstr. `bench_trial --long 20` seeds 1-5: no trial character is a rogue, and the
+  numbers are unchanged: orc warrior 12.3 h / 1.2%, troll mage 9.3 h / 1.6%, human paladin 11.9 h / 1.6%.
+- **Tests:** counts: base intentions 37335, lines loaded 37342, `base_classes` 5922; README totals.
+
 ### Content wave W28: the last small pools of Orgrimmar and Undercity, and the warrior (issue #138)
 
 The twenty-eighth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the last small pools of

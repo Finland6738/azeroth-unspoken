@@ -20068,4 +20068,5672 @@ NS:AddTexts("itIT", {
 		"Il corpo lento ha una sua saggezza. Non mi lascia correre dove basta camminare.",
 		"Da {g:stanco|stanca} non spreco niente: né un passo in più, né un fronzolo. Certi giorni combatto meglio proprio quando non mi resta niente da sfoggiare.",
 	},
+	["cls.rogue.battle.w29.angle.001"] = {
+		"Se si è voltato per primo, pazienza. Il davanti è dove comincio, non dove resto.",
+		"Mi trovo di fronte? Allora il davanti è solo il punto di partenza.",
+	},
+	["cls.rogue.battle.w29.angle.002"] = {
+		"L'angolo giusto non te lo regala nessuno. Ci arrivi a piedi, un passo laterale dopo l'altro.",
+		"Un buon angolo non lo consegna nessuno. Lo vanno a prendere i piedi.",
+	},
+	["cls.rogue.battle.w29.angle.003"] = {
+		"gira intorno al nemico con un mezzo cerchio senza fretta, come chi passeggia attorno a una statua che non ha ancora deciso di comprare.",
+		"compie un lento mezzo giro attorno al nemico, cercando il lato che gli piace di meno.",
+		"percorre un ampio arco attorno al nemico, scegliendo un lato da tenersi.",
+	},
+	["cls.rogue.battle.w29.angle.004"] = {
+		"Mettiti dove deve girare tutto il corpo per vederti. Girarsi gli costa un attimo, e l'attimo è mio.",
+		"Un po' di lato. Dove i suoi occhi devono faticare di più.",
+	},
+	["cls.rogue.battle.w29.angle.005"] = {
+		"Girati. No? Allora giro io.",
+		"Stai guardando dalla parte sbagliata. Niente paura, rimedio io.",
+		"Continua a guardare dov'ero. È molto lusinghiero.",
+	},
+	["cls.rogue.battle.w29.angle.006"] = {
+		"Se l'apertura è andata a vuoto, archiviala tra le lezioni e continua a muoverti.",
+		"Apertura mancata? Non c'è tempo per tenere il broncio.",
+	},
+	["cls.rogue.battle.w29.angle.007"] = {
+		"scivola a sinistra di una spalla, e d'un tratto tutta la guardia del nemico punta al vuoto.",
+		"si sposta di mezzo passo, quanto basta perché la posizione del nemico miri all'aria.",
+		"esce di un solo passo dalla linea, e la linea prosegue senza di {g:lui|lei}.",
+	},
+	["cls.rogue.battle.w29.angle.008"] = {
+		"Davanti è il posto peggiore della sala. Cambio posto.",
+		"Chi sa fare questo mestiere non resta davanti a lungo.",
+	},
+	["cls.rogue.battle.w29.angle.009"] = {
+		"Ogni nemico ha un lato che non può coprire senza voltarsi. Trovalo prima che se ne accorga.",
+		"C'è sempre un fianco che non copre senza girarsi. Arrivaci prima tu.",
+	},
+	["cls.rogue.battle.w29.angle.010"] = {
+		"Se mi hai {g:notato|notata}, complimenti. Non ti aiuterà a trovarmi una seconda volta.",
+		"Occhio buono, se mi ha {g:colto|colta}. Rimettiamolo alla prova.",
+	},
+	["cls.rogue.battle.w29.angle.011"] = {
+		"gli gira intorno finché il nemico non si ritrova a inseguire la propria spalla in un lento cerchio.",
+		"fa girare il nemico a piccoli tratti, e la sua guardia resta indietro.",
+	},
+	["cls.rogue.battle.w29.angle.012"] = {
+		"Hai una schiena come tutti. Solo che a me interessa più che agli altri.",
+		"Bella schiena. Vorrei vederla più da vicino.",
+	},
+	["cls.rogue.battle.w29.angle.013"] = {
+		"Quattro zampe, quando sono quattro, girano più lente di due. Il fianco resta scoperto un attimo più di quanto creda.",
+		"Gira come un carro. Arriva sul fianco prima che finisca.",
+	},
+	["cls.rogue.battle.w29.angle.014"] = {
+		"Sotto il ginocchio è l'unico angolo che un gigante concede. Va bene. Le ginocchia mi piacciono.",
+		"Lassù c'è la testa. Quaggiù le caviglie. Scelta facile.",
+	},
+	["cls.rogue.battle.w29.angle.015"] = {
+		"Guarda dove si raccoglie prima di scagliarsi. Mettiti in qualunque altro punto.",
+		"Si gonfia prima di colpire. L'angolo giusto è dove non si gonfia.",
+	},
+	["cls.rogue.battle.w29.angle.016"] = {
+		"Non davanti, mai davanti. E attenzione alla coda, passando.",
+		"Denti da una parte, coda dall'altra. Allora i fianchi.",
+	},
+	["cls.rogue.battle.w29.angle.017"] = {
+		"gira comunque intorno alla cosa morta, anche se ormai non le importa più da che parte guarda.",
+		"per abitudine punta al fianco del cadavere: i morti si girano rigidi come camminano.",
+		"aggira il morto che cammina come si aggira una trave caduta.",
+	},
+	["cls.rogue.battle.w29.angle.018"] = {
+		"Ai demoni piace tenere d'occhio tutto insieme. Costringilo a scegliere cosa guardare.",
+		"Vuole coprire ogni lato. Dagli due punti da guardare e prenditi il terzo.",
+	},
+	["cls.rogue.battle.w29.angle.019"] = {
+		"Quando sceglie uno di voi da odiare, fate un cenno. Io sarò dove non guarda.",
+		"Chiunque insegua, fatelo girare piano. Lo aspetto a metà del giro.",
+	},
+	["cls.rogue.battle.w29.angle.020"] = {
+		"Se si avventa sul gruppo frontalmente, va bene: anche quello che arriva dritto ha un lato opposto.",
+		"Quello che carica un gruppo intero poi fatica a girarsi.",
+	},
+	["cls.rogue.battle.w29.angle.021"] = {
+		"Lascia che metta tutto nel primo fendente. Un colpo grande lascia una porta grande.",
+		"I primi colpi grossi aprono varchi grossi. Aspettane uno.",
+	},
+	["cls.rogue.battle.w29.angle.022"] = {
+		"Se questo è il tuo modo di cogliermi sul fatto, complimenti. È anche il modo in cui ti fai prendere.",
+		"Chi ha trovato chi? Ormai non conta.",
+	},
+	["cls.rogue.battle.w29.angle.023"] = {
+		"abbassa una spalla e scivola fuori dalla linea del nemico, lasciando che qualunque primo assalto vada a vuoto.",
+		"si scansa da qualunque cosa il nemico avesse in mente di fare per prima.",
+		"cede terreno di lato, mai all'indietro, e il primo sforzo del nemico finisce nell'aria.",
+	},
+	["cls.rogue.battle.w29.angle.024"] = {
+		"L'angolo migliore è quello che ha appena smesso di guardare.",
+		"Dove la sua attenzione se n'è appena andata, lì vado io.",
+	},
+	["cls.rogue.battle.w29.angle.025"] = {
+		"Voltami le spalle, su. Solo per un attimo.",
+		"Fammi vedere la schiena. Ho qualcosa di appuntito che vuole parlarti.",
+	},
+	["cls.rogue.battle.w29.angle.026"] = {
+		"Se mi ha {g:visto|vista} prima del previsto, i prossimi istanti servono a salvare la pelle, non a vincere.",
+		"La sorpresa è saltata? Prima sopravvivi all'inizio. Vincere viene dopo.",
+	},
+	["cls.rogue.battle.w29.angle.027"] = {
+		"devia l'avvicinamento di qualche grado, puntando non al nemico ma allo spazio appena accanto.",
+		"mira accanto al nemico invece che al nemico, e arriva di sbieco.",
+	},
+	["cls.rogue.battle.w29.angle.028"] = {
+		"Guardami in faccia finché vuoi. Io non resto dove guardi.",
+		"Mettiti in guardia, se ti consola. Io lì non ci sarò.",
+	},
+	["cls.rogue.battle.w29.angle.029"] = {
+		"Se la via furba è chiusa, resta sempre quella testarda.",
+		"Niente più via furba? Andrà bene quella testarda.",
+	},
+	["cls.rogue.battle.w29.angle.030"] = {
+		"Il colpo che lo inchioda sul posto, se riesco a metterlo a segno, vale più di qualunque taglio.",
+		"Stordito e inchiodato batte ferito e furioso. Se posso, scelgo il primo.",
+	},
+	["cls.rogue.battle.w29.angle.031"] = {
+		"Un angolo non è un luogo, è un momento. Si sposta ogni volta che si sposta il nemico.",
+		"L'angolo buono vaga. Seguilo con i piedi.",
+	},
+	["cls.rogue.battle.w29.angle.032"] = {
+		"Non badare a me. Sto solo girando verso il tuo lato migliore. Cioè, il mio.",
+		"Un momento, cerco un posto migliore. Da qui la vista è pessima.",
+	},
+	["cls.rogue.battle.w29.angle.033"] = {
+		"osserva dove si impiglia l'attenzione del nemico, poi gli gira intorno dalla parte opposta.",
+		"nota dove il nemico continua a lanciare occhiate e traccia un percorso dal lato che non guarda.",
+		"legge dove il nemico si aspetta guai e va nell'altro posto.",
+	},
+	["cls.rogue.battle.w29.angle.034"] = {
+		"Quasi non vale un avvicinamento prudente. L'abitudine dice di farlo lo stesso: le abitudini costano meno delle lezioni.",
+		"Un nemico troppo facile per tutti questi giri. I piedi non vedono la differenza.",
+	},
+	["cls.rogue.battle.w29.angle.035"] = {
+		"Con questo, l'angolo è tutto ciò che ho. Se lo perdo, perdo anche il resto.",
+		"La forza non ce l'ho. Un angolo lo posso trovare. Trovalo.",
+	},
+	["cls.rogue.battle.w29.angle.036"] = {
+		"Di fronte, se proprio insisti. Lo correggo mentre ti giro intorno.",
+		"Di petto? Che cosa antiquata.",
+	},
+	["cls.rogue.battle.w29.angle.037"] = {
+		"Se proprio deve vedermi, che mi veda. Quello che vede è il punto da cui me ne vado.",
+		"Farsi vedere va bene. Restare dove ti hanno visto è l'errore.",
+	},
+	["cls.rogue.battle.w29.angle.038"] = {
+		"taglia la traiettoria del nemico di sbieco, così che il suo primo passo avanti cada accanto e non addosso.",
+		"entra di lato, e il primo passo del nemico diventa un passo verso il nulla.",
+	},
+	["cls.rogue.battle.w29.angle.039"] = {
+		"Metà del mestiere sta nel rifiutarsi di stare dove le cose puntano.",
+		"Gran parte di questo lavoro consiste nel non trovarsi davanti alle cose.",
+	},
+	["cls.rogue.battle.w29.angle.040"] = {
+		"{target}, guardi dalla parte sbagliata. Permetti?",
+		"Di qua, {target}. No, l'altro di qua.",
+	},
+	["cls.rogue.battle.w29.angle.041"] = {
+		"Guardami quanto vuoi, {target}. Guarderai il posto dove stavo.",
+		"Occhi avanti, {target}. Io passo di lato.",
+	},
+	["cls.rogue.battle.w29.angle.042"] = {
+		"scivola a sinistra con l'aria di chi ha appena notato qualcosa di interessante per terra.",
+		"si sposta di lato con un'aria quasi annoiata, ed è proprio allora che l'angolo si apre.",
+		"esce dalla linea del nemico con un'aria di totale innocenza.",
+	},
+	["cls.rogue.battle.w29.angle.043"] = {
+		"Un nemico che mi guarda in faccia ha a disposizione tutti i suoi attrezzi. Togline uno spostandoti.",
+		"Di fronte usa tutto quello che ha. Di lato, forse la metà.",
+	},
+	["cls.rogue.battle.w29.angle.044"] = {
+		"Non ti sto girando intorno. Ti sto ammirando da più direzioni.",
+		"Non muoverti, sto cercando il tuo lato migliore. Forse non ce l'hai.",
+	},
+	["cls.rogue.battle.w29.angle.045"] = {
+		"Un respiro trattenuto, un respiro lasciato andare, e il primo passo di lato esce insieme a lui.",
+		"Espira mentre ti muovi. L'angolo è più facile a polmoni vuoti.",
+	},
+	["cls.rogue.battle.w29.angle.046"] = {
+		"lascia andare un respiro lento, e quando finisce è già un passo di lato.",
+		"espira una volta dal naso, e quel soffio {g:lo|la} porta fuori dalla linea del nemico.",
+	},
+	["cls.rogue.battle.w29.angle.047"] = {
+		"Le cose che si lanciano non riescono a fermarsi per girarsi. Fatti da parte e lascia lavorare lo slancio.",
+		"Una carica promette di andare dritto. Fatti trovare altrove quando mantiene.",
+	},
+	["cls.rogue.battle.w29.angle.048"] = {
+		"Gli istruttori continuano a dire di girare sul fianco. Facile, quando la cosa non sta menando colpi verso di te.",
+		"Prendilo di fianco, dicono. Il fianco continua a spostarsi.",
+	},
+	["cls.rogue.battle.w29.angle.049"] = {
+		"trova l'angolo quasi senza guardare, come una mano esercitata da tempo trova la tasca di un cappotto.",
+		"scivola sul fianco del nemico con la disinvoltura di una lunga pratica.",
+	},
+	["cls.rogue.battle.w29.angle.050"] = {
+		"Occhio ai fianchi. A tutti e due. Non posso stare su entrambi, ma non saprai su quale.",
+		"Copriti a sinistra. O a destra. Indovina.",
+	},
+	["cls.rogue.battle.w29.angle.051"] = {
+		"Arrivare dall'altra parte di qualcosa è un viaggio di circa quattro passi, e ognuno ha da ridire.",
+		"Quattro passi fino al suo lato lontano. Ognuno è una piccola lotta a sé.",
+	},
+	["cls.rogue.battle.w29.angle.052"] = {
+		"aggira il nemico con la stessa cortesia con cui si aggira una pozzanghera, e più o meno con lo stesso rispetto.",
+		"gira attorno al nemico come si gira attorno a una sedia lasciata sulla soglia.",
+		"scansa il nemico come un ingombro su una scala affollata.",
+	},
+	["cls.rogue.battle.w29.angle.053"] = {
+		"Quando gira la testa verso qualunque altra cosa, non è un varco. È un invito.",
+		"Una testa girata è un invito firmato.",
+	},
+	["cls.rogue.battle.w29.angle.054"] = {
+		"La gente protegge il lato dove tiene l'arma. Giragli intorno dall'altra parte.",
+		"Qualunque mano usi per combattere, la spalla opposta è quella lenta.",
+	},
+	["cls.rogue.battle.w29.angle.055"] = {
+		"gira intorno alla macchina cercando il lato che il costruttore ha dimenticato di rifinire.",
+		"fa il giro dell'aggeggio come un ispettore, a caccia del lato lasciato a metà.",
+	},
+	["cls.rogue.battle.w29.angle.056"] = {
+		"Se l'apertura doveva restare un segreto, ormai non lo è più. Da qui in poi, sincerità rapida e maleducata.",
+		"Il segreto è svelato, se mai lo è stato. Allora, in fretta e senza garbo.",
+	},
+	["cls.rogue.battle.w29.angle.057"] = {
+		"Quello davanti si prende il primo colpo. Il mio compito è farlo pentire di non tenere d'occhio me.",
+		"Mentre se la vede con chi sta davanti, il giro lungo è aperto per me.",
+	},
+	["cls.rogue.battle.w29.angle.058"] = {
+		"Di questa cosa esiste una versione elegante e una brutta. Scoprirai tu quale ti tocca.",
+		"Elegante o brutta, una delle due ti tocca.",
+	},
+	["cls.rogue.battle.w29.angle.059"] = {
+		"colpisce e si sposta in un solo gesto, già a caccia dell'angolo successivo.",
+		"non resta mai dove l'ha {g:lasciato|lasciata} il primo colpo.",
+	},
+	["cls.rogue.battle.w29.angle.060"] = {
+		"Ginocchia piegate, peso in avanti, e il primo passo laterale già scelto. Il resto segue le ginocchia.",
+		"Ginocchia piegate vanno di lato prima di quelle tese. Tienile piegate.",
+	},
+	["cls.rogue.battle.w29.angle.061"] = {
+		"Stai fermo mentre ti giro intorno. È scortese voltarsi mentre qualcuno cammina.",
+		"Non girarti, ho quasi finito il giro.",
+		"Non sbirciare da sopra la spalla. Rovini la sorpresa.",
+	},
+	["cls.rogue.battle.w29.angle.062"] = {
+		"Da che parte ti girerai? Fai pure con calma. È sbagliata comunque.",
+		"Sinistra o destra? Scegline una. Io sarò sull'altra.",
+	},
+	["cls.rogue.battle.w29.angle.063"] = {
+		"Mettiti pure ben piantato davanti a me. Io in linea retta non ci vengo.",
+		"Le linee dritte sono per chi vuole farsi colpire.",
+		"Non vengo mai dritto contro le cose. Non è nella mia natura.",
+	},
+	["cls.rogue.battle.w29.angle.064"] = {
+		"Che tu mi veda o no, il risultato è lo stesso.",
+		"Che mi avessi notato o no, arrivavo comunque.",
+	},
+	["cls.rogue.battle.w29.angle.065"] = {
+		"Continua a girarti. Ti verrà il capogiro prima di prendermi.",
+		"Gira quanto vuoi. Io cammino più svelto di quanto tu ti volti.",
+	},
+	["cls.rogue.battle.w29.angle.066"] = {
+		"Permesso. Passo solo dall'altra parte.",
+		"Scusa. Devo passare. Verso il tuo fianco.",
+	},
+	["cls.rogue.battle.w29.angle.067"] = {
+		"Dovunque tu guardi, è il posto sbagliato. Non è una minaccia, è un'abitudine.",
+		"Guarda dove vuoi. Io per principio sarò altrove.",
+	},
+	["cls.rogue.battle.w29.feint.001"] = {
+		"Ginocchia morbide, peso avanti, piedi mai incrociati. Si comincia.",
+		"Mai incrociare i piedi. Piedi incrociati sono una porta aperta a una spinta.",
+		"Ginocchia sciolte, passi corti, talloni che sfiorano appena terra. Il corpo ricorda, se lo lascio fare.",
+	},
+	["cls.rogue.battle.w29.feint.002"] = {
+		"entra nella portata del nemico, dove i colpi lunghi non hanno spazio.",
+		"supera il limite della portata nemica e si sistema a una distanza troppo corta per un colpo pulito.",
+		"chiude l'ultima falcata di sbieco, finendo dentro l'arco di ogni colpo pesante.",
+	},
+	["cls.rogue.battle.w29.feint.003"] = {
+		"Indietreggia quanto vuoi. Vengo con te.",
+		"Tu fai un passo indietro, io lo faccio con te. Quasi romantico.",
+		"La distanza? Mai sentita nominare. Sono io a pestarti i piedi.",
+	},
+	["cls.rogue.battle.w29.feint.004"] = {
+		"Si gira? Mi giro anch'io. Resto sulla spalla oltre la quale non vede.",
+		"Ogni volta che ruota, io ruoto di più. Che si rincorra la coda.",
+		"Fallo girare. Chi gira sempre non è mai davvero pronto.",
+	},
+	["cls.rogue.battle.w29.feint.005"] = {
+		"accenna un colpo, lo abbandona a metà, e lascia che il nemico si difenda dal nulla.",
+		"vende un affondo con le sole spalle, poi fa tutt'altro.",
+		"finge un impegno così convincente che il nemico si prepara a un colpo che non parte mai.",
+	},
+	["cls.rogue.battle.w29.feint.006"] = {
+		"La mia spalla mente. I piedi dicono il vero. Indovina cosa guardi tu.",
+		"Guardami negli occhi, se ti aiuta. Anche loro sono complici.",
+		"Quella mossa appena accennata? Una diceria. Non credere a tutto ciò che vedi.",
+	},
+	["cls.rogue.battle.w29.feint.007"] = {
+		"Gli occhi qui. Anzi no, chiudili un attimo.",
+		"Un colpetto in faccia, e perdi un momento. Io i momenti li colleziono.",
+		"Prima la faccia. Non si colpisce quello che non si vede, e a me serve un attimo.",
+	},
+	["cls.rogue.battle.w29.feint.008"] = {
+		"Un colpo agli occhi, un giro attorno, e si riparte dal lato migliore.",
+		"Togliergli la vista per un attimo, poi usare l'attimo per cambiare lato. Mai restare dove mi ha visto l'ultima volta.",
+		"Un colpo secco alla faccia compra una pausa. La pausa serve a girargli intorno, non a gongolare.",
+	},
+	["cls.rogue.battle.w29.feint.009"] = {
+		"Formule? Non finché il mio stivale ha qualcosa da dire.",
+		"Comincia quella cantilena e te la chiudo io. Con poca grazia.",
+		"Qualunque parola tu stia radunando, il mio piede arriva prima.",
+	},
+	["cls.rogue.battle.w29.feint.010"] = {
+		"Se le mani cominciano a intrecciare, parte lo stivale.",
+		"Chi recita formule avvisa prima: una mano alzata, una parola trattenuta. È lì che interrompo, e forte.",
+		"Tieni il colpo rapido per la cantilena. Speso altrove, sparisce proprio quando serve.",
+	},
+	["cls.rogue.battle.w29.feint.011"] = {
+		"Tallone sul collo del piede. Scusa. Anzi, no.",
+		"Il mio ginocchio ha delle opinioni sulla tua coscia. Lascia che le esprima.",
+		"Gomiti, ginocchia, qualche tallone sulle dita. Combatto come una locanda affollata.",
+	},
+	["cls.rogue.battle.w29.feint.012"] = {
+		"L'onore è un bel mantello. Il mio l'ho lasciato dove non posso inciamparci.",
+		"Esiste un regolamento per queste cose. L'ho usato per pareggiare un tavolo zoppo.",
+		"Qualcuno chiamerebbe disonesto quello che sto per fare. È libero di venire a combattere al posto mio.",
+	},
+	["cls.rogue.battle.w29.feint.013"] = {
+		"Leale? Guardami. Ti sembra che io cerchi la lealtà?",
+		"Ti servirebbe un arbitro. Non c'è. Ci sono io.",
+		"Grida pure al fallo. Dai. Non viene nessuno.",
+	},
+	["cls.rogue.battle.w29.feint.014"] = {
+		"lancia qualcosa di piccolo in faccia al nemico ed entra sul sussulto.",
+		"tira un sassolino, un bottone, quel che capita, ed entra approfittando del sussulto.",
+		"scaglia un'inezia presa da una tasca verso gli occhi del nemico, ed è già in movimento prima che arrivi.",
+	},
+	["cls.rogue.battle.w29.feint.015"] = {
+		"Peso sui talloni: vuole andarsene. Peso sulle punte: sta arrivando.",
+		"Un piede scivola indietro: si prepara. Un piede si alza: arriva. E io sono già altrove.",
+		"Prima si sposta la terra sotto di lui, poi tutto il resto. Io guardo la terra.",
+	},
+	["cls.rogue.battle.w29.feint.016"] = {
+		"ruota su un tallone ed è d'un tratto al fianco del nemico.",
+		"gira sulla punta di un piede, un quarto di cerchio piccolo e pulito, e riemerge accanto al nemico.",
+		"fa mezzo giro attorno al nemico in due passi brevi, come se il terreno si fosse inclinato per aiutare.",
+	},
+	["cls.rogue.battle.w29.feint.017"] = {
+		"Hai un bel ritmo. Sto per rovinartelo.",
+		"Uno, due, uno, due. Bel tempo. Ecco un tre.",
+		"Che bel ritmo regolare. Sarò io ad andare fuori tempo.",
+	},
+	["cls.rogue.battle.w29.feint.018"] = {
+		"Mai due volte lo stesso passo. Piedi prevedibili sono piedi lenti.",
+		"Svelto, svelto, lento, poi svelto quando si aspetta lento. Che non trovi mai il conto.",
+		"Se impara il mio ritmo, ho già perso un po'. Cambialo prima che lo impari.",
+	},
+	["cls.rogue.battle.w29.feint.019"] = {
+		"abbassa la guardia con aria sgomenta, poi la rialza con un ghigno.",
+		"finge, malissimo e di proposito, di aver perso di vista il nemico.",
+		"guarda oltre la spalla del nemico con un allarme improvviso, come se arrivasse qualcosa, e colpisce mentre quello si volta.",
+	},
+	["cls.rogue.battle.w29.feint.020"] = {
+		"Mano vuota. Guardala. No, l'altra.",
+		"Questa mano è vuota. Chiedi a quell'altra cosa tiene.",
+		"Niente in questa manica. L'altra è tutta un'altra storia.",
+	},
+	["cls.rogue.battle.w29.feint.021"] = {
+		"Da vicino sono più al sicuro e ho più paura. Tutte e due le cose insieme.",
+		"Entrare sotto la guardia sembra sbagliato ogni volta. È così che so che è giusto.",
+		"Ogni nervo dice di arretrare. Il mestiere dice di entrare. Finora il mestiere ha avuto ragione.",
+	},
+	["cls.rogue.battle.w29.feint.022"] = {
+		"si attacca al nemico come una lappola a un mantello.",
+		"resta addosso al nemico da qualunque parte si torca, una seccatura a un braccio di distanza o meno.",
+		"segue ogni scarto del nemico come se vi fosse {g:legato|legata} da una corda corta e invisibile.",
+	},
+	["cls.rogue.battle.w29.feint.023"] = {
+		"Non combatto pulito. Combatto fino in fondo.",
+		"Lavoro ordinato e lavoro pulito non sono la stessa cosa. Io faccio quello ordinato.",
+		"Conosco solo colpi bassi. E funzionano benissimo, laggiù.",
+	},
+	["cls.rogue.battle.w29.feint.024"] = {
+		"Gli istruttori lo ripetono: non piantare i piedi. Va bene. Niente radici.",
+		"Gli istruttori dicono che a combattere sono i piedi; le mani si limitano a firmare.",
+		"La prima lezione di ogni istruttore è sempre quella, e non riguarda l'acciaio. Riguarda dove stare.",
+	},
+	["cls.rogue.battle.w29.feint.025"] = {
+		"Ho una dozzina di trucchi. Ne vedrai quasi tutti.",
+		"Scegli un trucco, uno qualsiasi. Troppo tardi, ho scelto io.",
+		"Trucco con le carte, con le monete, con i piedi. Soprattutto l'ultimo, temo.",
+	},
+	["cls.rogue.battle.w29.feint.026"] = {
+		"Un pizzico di polvere per i tuoi occhi. Su, stropicciali.",
+		"Ecco, un po' di polvere. Ti servirà un minuto, e a me serve quel minuto.",
+		"La polvere negli occhi è un trucchetto meschino. Ed è proprio il mio genere.",
+	},
+	["cls.rogue.battle.w29.feint.027"] = {
+		"I piedi. Ricorda i piedi. Tutto il resto lo sto ancora imparando.",
+		"Continuo a dimenticare di muovermi quando l'acciaio è fuori. Muoviti. Prima muoviti, poi pensa.",
+		"Quante cose da ricordare: l'angolo, i varchi, il finale. Comincia dai piedi, il resto forse seguirà.",
+	},
+	["cls.rogue.battle.w29.feint.028"] = {
+		"si muove con l'economia di una lunga pratica, senza sprecare un passo.",
+		"scivola in una guardia consumata dagli anni, senza alcuna fretta.",
+		"si porta in posizione con la noiosa disinvoltura di chi l'ha fatto mille volte.",
+	},
+	["cls.rogue.battle.w29.feint.029"] = {
+		"La gente sussulta per la faccia. Fingi lì, colpisci dovunque altro.",
+		"Una presa alla cintura, uno strattone alla manica. La gente odia essere maneggiata più che tagliata.",
+		"Pesta un piede, tira una cinghia, urta un gomito. La gente va in pezzi per piccole scortesie.",
+	},
+	["cls.rogue.battle.w29.feint.030"] = {
+		"Attento alla tua portata. Sto per finirci dentro.",
+		"La tua portata finisce più o meno lì. La mia comincia subito dopo.",
+		"Tutta quella portata. Peccato che io starò dove non serve a niente.",
+	},
+	["cls.rogue.battle.w29.feint.031"] = {
+		"L'ultimo passo dentro è quello caro. Dopo, tutto costa meno.",
+		"Avvicinarsi costa più di tutto. Restare vicino costa solo attenzione.",
+		"Attraversare la distanza è tutto il prezzo. Una volta dentro, basta non uscire.",
+	},
+	["cls.rogue.battle.w29.feint.032"] = {
+		"accenna al nemico un piccolo inchino beffardo, ed è già in movimento prima di finirlo.",
+		"abbozza un inchino da corte, del tutto falso, ed entra di lato.",
+		"china il capo come davanti a chi l'ha invitato a ballare, poi punta dritto al fianco del nemico.",
+	},
+	["cls.rogue.battle.w29.feint.033"] = {
+		"si abbassa sotto la guardia del nemico e riemerge dentro di essa.",
+		"si piega sotto il primo colpo e si rialza a un braccio dal nemico, senza fretta.",
+		"scivola sotto la linea d'attacco in un lampo, e d'improvviso è impossibile da tenere a distanza.",
+	},
+	["cls.rogue.battle.w29.feint.034"] = {
+		"Guarda i piedi. Non i miei, i tuoi. Stanno per confondersi.",
+		"I miei piedi hanno impegni. Parecchi, a dire il vero. Stai al passo.",
+		"Ti direi dove metterò il prossimo passo, ma non l'ho ancora deciso nemmeno io.",
+	},
+	["cls.rogue.battle.w29.feint.035"] = {
+		"pianta un piede, alza l'altro, e non resta immobile a lungo.",
+		"sposta il peso da un piede all'altro con un ritmo inquieto e costante, mai del tutto fermo.",
+		"molleggia leggero sul posto, un po' a sinistra, un po' a destra: impossibile da inchiodare.",
+	},
+	["cls.rogue.battle.w29.feint.036"] = {
+		"resta di lato rispetto alle fauci, mai proprio dove arrivano i denti.",
+		"gira largo attorno ad artigli e denti, verso il fianco dove la bestia deve torcersi per seguire.",
+		"si tiene appena fuori dalla linea della carica, lasciando che lo slancio dell'animale lo porti oltre.",
+	},
+	["cls.rogue.battle.w29.feint.037"] = {
+		"La vicinanza è la mia armatura. Da qui niente di grosso può caricare il colpo.",
+		"Dentro la sua portata non c'è spazio per un colpo pieno. È l'unica armatura che valga.",
+		"Più accorcio la distanza, più corti devono essere i suoi colpi. Con quelli corti ci convivo.",
+	},
+	["cls.rogue.battle.w29.feint.038"] = {
+		"Un passo incrociato e tutta questa furbizia finisce. Occhio ai piedi.",
+		"I trucchi funzionano solo finché i piedi sono onesti. Uno scivolone, e resto solo un bersaglio morbido.",
+		"Tutto il mestiere poggia sul non inciampare. Buffo, quanto è piccola la cosa che lo regge.",
+	},
+	["cls.rogue.battle.w29.feint.039"] = {
+		"Tu tiri a indovinare. Io scelgo. In uno scontro intero, scegliere vince.",
+		"Ogni tua mossa è un'ipotesi. Ogni mia mossa l'ho scelta prima.",
+		"Indovina bene. Io intanto sarò dove non hai indovinato.",
+	},
+	["cls.rogue.battle.w29.feint.040"] = {
+		"I guerrieri tengono la posizione. Io preferisco quella degli altri.",
+		"Stare punta contro punta è nobile. Stare di fianco alle punte è più furbo.",
+		"C'è chi si pianta come un albero. Io preferisco fare lo scoiattolo che gli gira attorno al tronco.",
+	},
+	["cls.rogue.battle.w29.feint.041"] = {
+		"cambia mano a metà gesto, e il colpo arriva dal lato sbagliato.",
+		"passa l'impugnatura da una mano all'altra e ritorno, solo per guardare gli occhi del nemico seguirla.",
+		"sposta l'arma nell'altra mano senza preavviso, poi piazza una gomitata col braccio che nessuno guardava più.",
+	},
+	["cls.rogue.battle.w29.feint.042"] = {
+		"Prima controlla l'appoggio. Metà dei miei trucchi muore su un terreno cattivo.",
+		"Attenzione all'appoggio: una radice, un sasso smosso, un tratto scivoloso. Anche il terreno combatte.",
+		"Prima del primo taglio, un'occhiata in basso. Quello che c'è sotto i piedi ha già scelto da che parte stare.",
+	},
+	["cls.rogue.battle.w29.feint.043"] = {
+		"Quello che segue è barare. Annotalo per qualcuno a cui importa.",
+		"Barare? Io? Di continuo. È l'unico motivo per cui valgo qualcosa.",
+		"Se fosse una gara, mi avrebbero già {g:squalificato|squalificata}. Per fortuna non lo è.",
+	},
+	["cls.rogue.battle.w29.feint.044"] = {
+		"Ogni falsa partenza a me costa quasi niente, a lui una guardia. Buon affare.",
+		"Fallo difendere dalla cosa sbagliata. Difendersi tiene occupati, e chi è occupato lascia porte aperte.",
+		"Mostragli una minaccia a cui deve rispondere. Poi colpisci dove la risposta ha lasciato un buco.",
+	},
+	["cls.rogue.battle.w29.feint.045"] = {
+		"Il primo passo decide il resto. Il mio l'ho pensato da un pezzo.",
+		"Chi si muove per primo sceglie la musica. Mi piacerebbe sceglierla io.",
+		"Contano i primi passi. Dopo, è soprattutto il nemico che rincorre.",
+	},
+	["cls.rogue.battle.w29.feint.046"] = {
+		"Afferro tutto quello che lasci libero: capelli, colletto, cinghia.",
+		"Colletto largo? Capelli lunghi? Cinghia penzolante? Per me sono tutte maniglie.",
+		"Tutto ciò che ti penzola addosso per me è una maniglia. La prossima volta, mettilo a posto.",
+	},
+	["cls.rogue.battle.w29.feint.047"] = {
+		"segue ogni passo indietro del nemico, senza mai cedere la distanza.",
+		"tiene la distanza esattamente dove la vuole, passo dopo passo, mentre il nemico cerca di allargarla.",
+		"incalza ogni volta che il nemico cede terreno, a una distanza tale da condividerne l'ombra.",
+	},
+	["cls.rogue.battle.w29.feint.048"] = {
+		"Arriverò a distanza di sussurro. Ma non sussurrerò.",
+		"Tra poco starò così addosso che dovrai scusarti tu, se mi pesti.",
+		"Abituati alla mia compagnia. Per tutto lo scontro, me ne starò lì a un palmo da te.",
+	},
+	["cls.rogue.battle.w29.feint.049"] = {
+		"Nessuno dà medaglie per questo modo di combattere. Meglio. Le medaglie tintinnano.",
+		"Non esistono canzoni su gomitate e piedi pestati. Non me ne serve nessuna.",
+		"Trucchetti brutti, uno dopo l'altro. Nessuno applaude. Tutti ci cascano.",
+	},
+	["cls.rogue.battle.w29.feint.050"] = {
+		"Tieni un trucco in tasca. Prima o poi lo scontro te lo chiede.",
+		"Mai spendere tutti i trucchi nei primi istanti. C'è sempre qualcosa a cui rispondere dopo.",
+		"Apri con le mosse semplici. Quelle furbe servono quando comincia a capirmi.",
+	},
+	["cls.rogue.battle.w29.feint.051"] = {
+		"Sono un bersaglio mobile. Molto mobile, poco bersaglio.",
+		"Mirami pure, se devi. Io sarò il pezzetto accanto a dove hai mirato.",
+		"Dovunque tu stia per colpire, io ho appena traslocato. Scusa il disturbo.",
+	},
+	["cls.rogue.battle.w29.flurry.001"] = {
+		"Tre tacche, quattro, cinque. Il colpo finale è già scritto lì.",
+		"Ogni taglietto va nel piatto. Alla fine lo rovescio tutto quanto.",
+		"Prima i piccoli danni, infilati uno a uno come perline. Poi stringo il filo.",
+	},
+	["cls.rogue.battle.w29.flurry.002"] = {
+		"Lascia stare i colpetti. Preoccupati di dove vanno a parare.",
+		"Graffio, graffio, graffio. Tu li conti male. Io li conto benissimo.",
+		"Ogni tacca è una moneta nel barattolo. Indovina cosa compro quando è pieno.",
+	},
+	["cls.rogue.battle.w29.flurry.003"] = {
+		"piazza un colpo rapido, poi un altro, e ognuno prepara il successivo.",
+		"lavora il nemico con colpi brevi e semplici, posati uno sull'altro come mattoni.",
+		"colpisce poco e spesso, come se contasse verso un numero che conosce solo {g:lui|lei}.",
+	},
+	["cls.rogue.battle.w29.flurry.004"] = {
+		"Tieni il colpo finale. Prima un altro varco, poi tutto insieme.",
+		"Il colpo finale è una porta che cede solo quando c'è abbastanza peso contro. Accumula.",
+		"Speso troppo presto è uno schiaffo. Aspetta un altro taglio ed è una chiusura.",
+	},
+	["cls.rogue.battle.w29.flurry.005"] = {
+		"Quella era la premessa. Questa è la sentenza.",
+		"Tutti quei colpetti erano la domanda. Ecco la mia risposta.",
+		"Finora hai letto le clausole in piccolo. Ora arriva il titolo.",
+	},
+	["cls.rogue.battle.w29.flurry.006"] = {
+		"Uno scatto, poi l'attesa. La prontezza torna, se non la supplico.",
+		"Brucio la velocità in un colpo solo, poi tengo ferme le mani finché si ricarica.",
+		"La sveltezza finisce prima di tutto il resto. Per questo non la spreco in fronzoli.",
+	},
+	["cls.rogue.battle.w29.flurry.007"] = {
+		"arretra di mezzo passo e aspetta, le mani svelte ferme per un istante.",
+		"scivola fuori portata tra una raffica e l'altra, in attesa che la velocità torni nelle gambe.",
+		"si ferma al limite della portata nemica, raccogliendo il prossimo scatto come una moneta in pugno.",
+	},
+	["cls.rogue.battle.w29.flurry.008"] = {
+		"Un attimo. Mi ricarico. Nel frattempo, sbaglia pure mira.",
+		"Concedimi una pausa tra le parti veloci. La prossima parte veloce non ti piacerà.",
+		"Quella era la parte rapida. Adesso c'è quella in cui schivo finché la rapidità non torna.",
+	},
+	["cls.rogue.battle.w29.flurry.009"] = {
+		"Picchia più forte. Ma si gira più piano. Io vivo in quella differenza.",
+		"Più pesante di me in tutto, tranne una cosa. Quella cosa è la velocità, e ne ho portata tanta.",
+		"Che si porti dietro tutto quel peso. Io porto quasi niente, ed è tutto il mio piano.",
+	},
+	["cls.rogue.battle.w29.flurry.010"] = {
+		"Bella armatura. Dev'essere scomodo girarsi, là dentro.",
+		"Tutto quel ferro, e prima devi comunque prendermi.",
+		"Hai portato un muro. Io cuoio morbido e un altro posto dove stare.",
+	},
+	["cls.rogue.battle.w29.flurry.011"] = {
+		"si muove tra cuoio leggero e angoli rapidi, senza zavorra ai piedi.",
+		"entra nello scontro leggero: cuoio morbido, giunture sciolte, niente che sferragli.",
+		"non porta ferro degno di questo nome, e si muove come chi non ne ha mai sentito la mancanza.",
+	},
+	["cls.rogue.battle.w29.flurry.012"] = {
+		"Se il colpo finale fallisce, ho speso tutto. Quindi non fallisce.",
+		"Il colpo grosso mi svuota. Se lo manco, resto solo una persona troppo vicina.",
+		"Tutto sull'ultimo colpo. Dietro non c'è nessuna riserva a cui attingere.",
+	},
+	["cls.rogue.battle.w29.flurry.013"] = {
+		"Più velocità di te, non più forza. La velocità basta.",
+		"Non ti batterò in resistenza. Ti batterò sul tempo, e quello viene prima.",
+		"La forza è una storia lunga. La velocità una corta, e io la racconto bene.",
+	},
+	["cls.rogue.battle.w29.flurry.014"] = {
+		"Un nodo, due nodi, tre. Poi tiro, e la rete si chiude tutta.",
+		"Ogni varco è un nodo sulla corda. Il colpo finale è lo strattone.",
+		"Lego, lego, lego. Poi tiro. Il nemico non vede mai i nodi, solo lo strattone.",
+	},
+	["cls.rogue.battle.w29.flurry.015"] = {
+		"scatena una raffica, poi fa un passo indietro come chi aspetta il resto.",
+		"spende una raffica improvvisa di colpi e poi, con tutta calma, si limita a togliersi di mezzo.",
+		"passa in un attimo dal turbine alla passeggiata: la velocità spesa, non ancora tornata.",
+	},
+	["cls.rogue.battle.w29.flurry.016"] = {
+		"Ecco la battuta finale. Tutto il resto era preparazione.",
+		"Ogni barzelletta ha bisogno di una premessa. Tu stai ridendo della premessa.",
+		"Ti è sfuggito il crescendo. Peccato: il finale rende di più se lo vedi arrivare.",
+	},
+	["cls.rogue.battle.w29.flurry.017"] = {
+		"Niente svolazzi. Ogni gesto rapido si ripaga, o non lo faccio.",
+		"Il gioco di gambe elegante costa quanto quello utile. Compra solo quello utile.",
+		"Di prontezza ne ho tanta e non una goccia di più. Niente va sprecato per fare scena.",
+	},
+	["cls.rogue.battle.w29.flurry.018"] = {
+		"raccoglie ogni piccolo vantaggio in un unico colpo improvviso.",
+		"smette di scalfire e, d'un tratto, mette tutto in un colpo solo.",
+		"chiude la serie di tagli pazienti e ci scaglia dietro tutto il loro peso in un colpo.",
+	},
+	["cls.rogue.battle.w29.flurry.019"] = {
+		"Prima alzo il ritmo. Poi tutto quello che segue arriva più in fretta.",
+		"Prima sveltisco le mani, come un tamburino che accelera il tempo. Il resto va dietro a quel ritmo.",
+		"Spendo un piccolo finale sulla velocità stessa. Da lì in poi lo scontro corre più veloce per me.",
+	},
+	["cls.rogue.battle.w29.flurry.020"] = {
+		"La sinistra non è per bellezza. Guarda lei, e ti prende la destra.",
+		"Una mano per distrarre, una per lavorare. Nessuna delle due è quella educata.",
+		"Tieni d'occhio la mano davanti. L'altra ti ringrazia.",
+	},
+	["cls.rogue.battle.w29.flurry.021"] = {
+		"Per un po' non arriva niente a segno. Spendi bene quel po'.",
+		"Per un breve tratto posso rendermi imprendibile. Non a lungo. Abbastanza, se uso la testa.",
+		"Un breve tratto in cui nessuno mi tocca. Usalo per migliorare la posizione, non per vantarti.",
+	},
+	["cls.rogue.battle.w29.flurry.022"] = {
+		"copre la distanza con uno scatto improvviso e per niente elegante.",
+		"attraversa lo spazio che resta con una corsa che nessuno chiamerebbe dignitosa, e arriva.",
+		"parte a rotta di collo per qualche falcata, e d'un tratto è lì, al fianco del nemico.",
+	},
+	["cls.rogue.battle.w29.flurry.023"] = {
+		"È occupato con chi gli sta davanti. Io resto sul suo fianco.",
+		"Il rumore se lo prenda la prima fila. Il mio compito è stargli al fianco e tagliare in silenzio.",
+		"Vicino al fianco, fuori dal suo sguardo, a costruire varchi mentre litiga con chi sta davanti.",
+	},
+	["cls.rogue.battle.w29.flurry.024"] = {
+		"Tieni tu la sua attenzione. Ai dettagli penso io.",
+		"Tienilo girato verso di te. Io sarò il piccolo problema ostinato al suo fianco.",
+		"Tu fai il muro. Io sarò lo spiffero che passa dalle crepe.",
+	},
+	["cls.rogue.battle.w29.flurry.025"] = {
+		"Non serviranno molti passi. Li farò comunque come si deve.",
+		"Meno portata e meno velocità di me. Terrò comunque i piedi in ordine: le abitudini contano.",
+		"Facile, forse. Ma i miei piedi non si impigriscono per nessuno.",
+	},
+	["cls.rogue.battle.w29.flurry.026"] = {
+		"spende i varchi in un colpo basso e duro che inchioda il nemico sul posto.",
+		"trasforma i varchi accumulati in un unico colpo che scuote, e il nemico rimane lì, senza più equilibrio.",
+		"scambia il vantaggio raccolto con un colpo che blocca il nemico dov'è, per un attimo senza difese.",
+	},
+	["cls.rogue.battle.w29.flurry.027"] = {
+		"Prima allento la copertura. Poi ogni taglio va più a fondo.",
+		"Spendo qualche varco per allentare ciò dietro cui si ripara. Il resto dello scontro costa meno.",
+		"Qualunque cosa lo protegga, pelle, piastre o guscio, ne sollevo un angolo prima di tutto.",
+	},
+	["cls.rogue.battle.w29.flurry.028"] = {
+		"Vado a scatti. Resta per il prossimo.",
+		"Mi accendo e mi spengo in fretta. Goditi la pausa finché dura.",
+		"Veloce, poi meno veloce, poi un fulmine. Capirai lo schema troppo tardi.",
+	},
+	["cls.rogue.battle.w29.flurry.029"] = {
+		"L'attesa tra uno scatto e l'altro non è debolezza. È la pausa nella musica.",
+		"La gente vede la raffica e non nota la pausa. È nella pausa che decido.",
+		"Colpisci, svuotati, riempiti. Ho smesso di temere il vuoto: è lì che penso.",
+	},
+	["cls.rogue.battle.w29.flurry.030"] = {
+		"Basta riscaldamento. Ecco la cosa vera.",
+		"Quelli erano gli spiccioli. Adesso l'oro.",
+		"Finora ho bussato alla porta. Adesso la scardino.",
+	},
+	["cls.rogue.battle.w29.flurry.031"] = {
+		"Ogni varco che costruisco è di questo nemico. Sprecato, se ne va con lui.",
+		"Il lavoro preparatorio non si porta altrove. Quello che costruisco qui, lo spendo qui.",
+		"Costruito su questo nemico, speso su questo nemico. Niente di ciò che accumulo viene via con me.",
+	},
+	["cls.rogue.battle.w29.flurry.032"] = {
+		"Che sia grosso e lento. Grosso e lento è la mia taglia preferita.",
+		"Qualcosa di pesante, spero. Le cose pesanti ci mettono un po' a girarsi, io no.",
+		"Se è del tipo goffo, bene. Goffo è un altro modo di dire porta aperta.",
+	},
+	["cls.rogue.battle.w29.flurry.033"] = {
+		"Tu hai più stazza. Io sto in più posti. Vediamo cosa conta.",
+		"Un buon colpo tuo basterebbe. Quindi prima dovrai trovarmi.",
+		"Braccia forti. Piedi lenti, spero. Mettiamo alla prova la speranza.",
+	},
+	["cls.rogue.battle.w29.flurry.034"] = {
+		"Niente piastre addosso. Ma neanche niente che mi rallenti.",
+		"Indosso quanto basta per essere presentabile, e non un punto che pesi.",
+		"Cuoio leggero, piedi leggeri, dita leggere. Conseguenze pesanti.",
+	},
+	["cls.rogue.battle.w29.flurry.035"] = {
+		"arriva con una raffica improvvisa di colpi brevi e veloci.",
+		"esplode in movimento: tre tagli rapidi, finiti prima che il nemico pianti i piedi.",
+		"scatta avanti tutto d'un pezzo, e la prima raffica arriva prima che il nemico si sia messo in guardia.",
+	},
+	["cls.rogue.battle.w29.flurry.036"] = {
+		"diventa un turbine di colpi brevi, mai dove era l'ultimo.",
+		"colpisce veloce e basso, ogni volta da un punto nuovo, come se fosse in più d'uno.",
+		"colpisce, si sposta, colpisce, si sposta: un piccolo vortice stretto attorno al nemico.",
+	},
+	["cls.rogue.battle.w29.flurry.037"] = {
+		"Metà della mia prontezza va nel trovare un posto migliore, non nel colpire.",
+		"La cosa più veloce che faccio non è il taglio. È il passo che lo precede.",
+		"Uno scatto di lato, poi colpisci da lì. La velocità spesa per la posizione non è mai sprecata.",
+	},
+	["cls.rogue.battle.w29.flurry.038"] = {
+		"tocca appena il nemico, quasi per gioco, come per segnare un punto.",
+		"piazza un tocco leggero, all'apparenza distratto, e il nemico non capisce a cosa servisse.",
+		"tocca il nemico una, due, tre volte, piccoli colpetti come un sarto che segna la stoffa prima del taglio.",
+	},
+	["cls.rogue.battle.w29.flurry.039"] = {
+		"Ho messo da parte qualcosa per te. Mi pare il momento.",
+		"Mi hai dato dei varchi. Io li colleziono. Ecco la collezione intera.",
+		"Pazienza, pazienza, pazienza. E adesso, niente affatto.",
+	},
+	["cls.rogue.battle.w29.flurry.040"] = {
+		"non offre niente da colpire al nemico più forte, da un fianco all'altro.",
+		"tratta la forza del nemico come una porta pesante che si apre: facile sgusciarle accanto mentre si muove.",
+		"si muove attorno al nemico più forte come un passero attorno a un bue, sempre vicino e mai preso.",
+	},
+	["cls.rogue.battle.w29.flurry.041"] = {
+		"gira dal lato opposto del nemico mentre questo si sfoga contro la prima fila.",
+		"fa un giro largo mentre il nemico è occupato con altri, e si sistema al suo fianco per il lavoro paziente.",
+		"tiene qualcun altro tra sé e lo sguardo del nemico, e lavora sul fianco.",
+	},
+	["cls.rogue.battle.w29.flurry.042"] = {
+		"Finale piccolo ora, o grosso fra tre tagli? Leggi il nemico e scegli.",
+		"Spendere presto per una chiusura modesta, o rischiare per quella grande. Dipende da cosa fa adesso.",
+	},
+	["cls.rogue.battle.w29.mark.001"] = {
+		"Mi legge l'odore, non la faccia. I miei trucchi sono fatti per gli occhi.",
+		"A un naso non importa come tengo le spalle. Allora a mentire saranno i piedi.",
+	},
+	["cls.rogue.battle.w29.mark.002"] = {
+		"Buono, eh. Non ho niente che valga la pena mangiare. O almeno, non lo cedo.",
+		"Sciò. Qui c'è poca carne e moltissimo gioco sporco.",
+	},
+	["cls.rogue.battle.w29.mark.003"] = {
+		"guarda le orecchie dell'animale, non i denti: girano per prime.",
+		"tiene d'occhio le orecchie della bestia, che tradiscono il balzo un attimo prima.",
+		"legge le orecchie della creatura, non i denti.",
+	},
+	["cls.rogue.battle.w29.mark.004"] = {
+		"Su quattro zampe gira più lento di me. Resta alla sua spalla.",
+		"Non sa voltarsi come me. La sua spalla è il posto più sicuro a portata di mano.",
+		"Restagli di fianco. Girarsi è l'unica cosa che fa male.",
+	},
+	["cls.rogue.battle.w29.mark.005"] = {
+		"Niente di personale. Sei solo tra me e dove devo andare.",
+		"Lo so, c'eri prima tu. Il giro largo non lo faccio lo stesso.",
+	},
+	["cls.rogue.battle.w29.mark.006"] = {
+		"Nei suoi occhi nessun rancore. Solo fame, o paura, o tutte e due. Quasi preferirei il rancore.",
+		"Non ce l'ha con me. Chissà perché, così è peggio.",
+	},
+	["cls.rogue.battle.w29.mark.007"] = {
+		"si abbassa all'altezza dell'animale, occhi negli occhi, come per dissuaderlo.",
+		"scende al livello della bestia, l'acciaio disteso lungo l'avambraccio.",
+	},
+	["cls.rogue.battle.w29.mark.008"] = {
+		"Neanche una tasca. Lo faccio solo per tenermi in esercizio.",
+		"Nemmeno una moneta addosso, e cerchi guai lo stesso. Pessimo affare, amico.",
+		"Niente tasche. Questa è beneficenza.",
+	},
+	["cls.rogue.battle.w29.mark.009"] = {
+		"Denti davanti, artigli davanti. Tutto quello che ha punta da una parte sola.",
+		"Tutte le sue armi guardano avanti. Io sarò l'unica cosa che non lo fa.",
+	},
+	["cls.rogue.battle.w29.mark.010"] = {
+		"Lo tieni come se qualcuno ti avesse spiegato come. Io ho imparato da gente che non spiegava.",
+		"Chi ti ha insegnato quella guardia? Fatti ridare i soldi.",
+	},
+	["cls.rogue.battle.w29.mark.011"] = {
+		"lancia un'occhiata alla cintura dell'avversario e conta le borse, per pura abitudine.",
+		"nota d'istinto quale lato della cintura nemica pesa di più.",
+	},
+	["cls.rogue.battle.w29.mark.012"] = {
+		"Mi guarda negli occhi. Bene: gli occhi sono l'unica parte di me che mente.",
+		"Che mi legga pure la faccia. Ci ho messo sopra la cosa sbagliata apposta.",
+	},
+	["cls.rogue.battle.w29.mark.013"] = {
+		"Su, minacciami. Avrò finito prima della parte migliore.",
+		"Comincia pure il discorso. Ti interrompo io.",
+		"Grida, se ti aiuta. Non ti aiuterà.",
+	},
+	["cls.rogue.battle.w29.mark.014"] = {
+		"Sotto quel mantello c'è tutto ciò che conta. E un mantello non è un'armatura.",
+		"Tanta stoffa e tante fibbie, e le parti importanti stanno sempre lì dove stanno.",
+	},
+	["cls.rogue.battle.w29.mark.015"] = {
+		"misura con un'occhiata l'allungo dell'avversario contro il proprio.",
+		"confronta le braccia dell'avversario con le proprie e scivola mezzo passo dentro la differenza.",
+	},
+	["cls.rogue.battle.w29.mark.016"] = {
+		"Stessa altezza, stesse due mani. Peccato che se ne vada uno solo.",
+		"Fatti uguali, tu e io. Cambiano solo le abitudini.",
+	},
+	["cls.rogue.battle.w29.mark.017"] = {
+		"Una persona pensa, e chi pensa esita. Quell'esitazione vale più di qualsiasi filo.",
+		"Ha una testa. Le teste si fermano a chiedersi le cose. Io no.",
+	},
+	["cls.rogue.battle.w29.mark.018"] = {
+		"Tieni le mani dove posso vederle. Ah, vecchia battuta. Le mie stanno altrove.",
+		"Mani in vista, prego. Le mie no, naturalmente.",
+	},
+	["cls.rogue.battle.w29.mark.019"] = {
+		"Togliti quell'espressione dalla faccia. Ah, è proprio la tua faccia.",
+		"Non guardarmi così. Ah, è la tua faccia di tutti i giorni.",
+	},
+	["cls.rogue.battle.w29.mark.020"] = {
+		"Non sussulterà. Pazienza: il sussulto era solo una cortesia.",
+		"Lì dentro non c'è più niente da spaventare. Meglio, spaventare fa perdere tempo.",
+	},
+	["cls.rogue.battle.w29.mark.021"] = {
+		"Torna a letto. Chi ti ha sepolto ha lavorato male.",
+		"Fuori dalla fossa, eh? Ti rimbocco le coperte io.",
+		"Già in giro? Non durerà.",
+	},
+	["cls.rogue.battle.w29.mark.022"] = {
+		"sceglie un punto dove la stoffa marcita si apre, e non lo molla più con lo sguardo.",
+		"studia le cuciture allentate addosso al morto e ne sceglie una.",
+	},
+	["cls.rogue.battle.w29.mark.023"] = {
+		"Ciò che lo tiene insieme non è carne. Trovalo, taglialo.",
+		"Qualcosa tiene in fila queste ossa. Miro ai fili.",
+		"Taglia ciò che lo regge, non ciò di cui è fatto.",
+	},
+	["cls.rogue.battle.w29.mark.024"] = {
+		"Niente borsa, niente tasche, niente maniere. Sei un pessimo bersaglio.",
+		"Neanche un soldo addosso. Che spreco di cadavere.",
+	},
+	["cls.rogue.battle.w29.mark.025"] = {
+		"I morti non si stancano. Allora dovrò essere io a non sbagliare.",
+		"Non rallenterà più tardi. Quindi il meglio va fatto subito.",
+		"Questo non si stanca. Spendi bene, spendi presto.",
+	},
+	["cls.rogue.battle.w29.mark.026"] = {
+		"si tiene fuori portata delle mani adunche, che si serrano su tutto ciò che sfiorano.",
+		"resta appena oltre le dita che artigliano l'aria.",
+	},
+	["cls.rogue.battle.w29.mark.027"] = {
+		"Vuoi un patto? Io tratto solo in monete, e tu non ne hai.",
+		"Tieniti le tue offerte. Ho visto firmare contratti peggiori in osteria.",
+	},
+	["cls.rogue.battle.w29.mark.028"] = {
+		"Si crede la cosa più furba qui intorno. È il mio tipo preferito.",
+		"Una superbia così antica lascia porte spalancate.",
+	},
+	["cls.rogue.battle.w29.mark.029"] = {
+		"stringe gli occhi nel puzzo di zolfo e trova il varco sotto il braccio del demone.",
+		"attraversa il fetore di zolfo senza rallentare, lo sguardo sul peso del demone.",
+	},
+	["cls.rogue.battle.w29.mark.030"] = {
+		"Corna, artigli, coda. Sei tutto maniglie.",
+		"Quanti appigli. Che generosità.",
+	},
+	["cls.rogue.battle.w29.mark.031"] = {
+		"Sa cosa voglio prima ancora che lo voglia. Allora smetto di volere e mi muovo.",
+		"Non pensare avanti: si nutre dei piani. Prima muoviti, poi pensa.",
+	},
+	["cls.rogue.battle.w29.mark.032"] = {
+		"Niente reni, niente ginocchia, niente nervi. Sarà un minuto lungo.",
+		"Lì dentro niente fa male nei soliti punti. Ne troverò di insoliti.",
+	},
+	["cls.rogue.battle.w29.mark.033"] = {
+		"Aspetta. Nessuno mi aveva detto di portare una pala.",
+		"Qualcuno doveva avvisarmi che servivano secchio e scopa.",
+		"Devo combatterti o raccoglierti con la paletta?",
+	},
+	["cls.rogue.battle.w29.mark.034"] = {
+		"osserva dove la cosa si raccoglie prima di ogni affondo, e segna quel punto.",
+		"individua la parte più densa della creatura e decide che quello è il centro.",
+	},
+	["cls.rogue.battle.w29.mark.035"] = {
+		"Non ha una faccia con cui guardarmi. Allora conta meno il dove, più il quando.",
+		"Niente occhi da ingannare. Solo il tempo giusto, allora.",
+	},
+	["cls.rogue.battle.w29.mark.036"] = {
+		"Non ho idea di quale sia il tuo davanti. Credo che non lo sappia neanche tu.",
+		"Davanti, dietro? Con te si tira a indovinare.",
+	},
+	["cls.rogue.battle.w29.mark.037"] = {
+		"Grosso, lento, e fiero di entrambe le cose. Ci posso lavorare.",
+		"Tutta quell'altezza e nemmeno un'occhiata alle tue caviglie.",
+	},
+	["cls.rogue.battle.w29.mark.038"] = {
+		"Stai tra i suoi piedi: non può pestare quello che ha sotto.",
+		"Con questo, vicino è più sicuro di lontano. Lontano è dove cadono i pugni.",
+	},
+	["cls.rogue.battle.w29.mark.039"] = {
+		"individua l'incavo dietro il ginocchio del gigante, molto in alto, e ci si avvia.",
+		"guarda il tendine sopra il tallone del gigante come un taglialegna guarda una tacca.",
+		"risale con lo sguardo la gamba del gigante, poi sceglie il tallone.",
+	},
+	["cls.rogue.battle.w29.mark.040"] = {
+		"Più sono grossi, più c'è da colpire.",
+		"C'è tanto di te da prendere di mira. Cercherò di non sprecarne niente.",
+		"Quanta roba. Da dove comincio?",
+	},
+	["cls.rogue.battle.w29.mark.041"] = {
+		"Le scaglie si sovrappongono come tegole. E le tegole hanno un verso.",
+		"Ogni scaglia va in un senso. Si va contro.",
+	},
+	["cls.rogue.battle.w29.mark.042"] = {
+		"Tieniti il tesoro. Voglio solo un dente da mostrare in giro.",
+		"No, il tuo tesoro non mi interessa. Quasi.",
+		"Calma. Il tuo oro è al sicuro. Più o meno.",
+	},
+	["cls.rogue.battle.w29.mark.043"] = {
+		"si tiene sul fianco del drago, a pari distanza dalle fauci e dalla coda.",
+		"scivola lungo il fianco della creatura, dove né la testa né la coda arrivano comode.",
+	},
+	["cls.rogue.battle.w29.mark.044"] = {
+		"Chi ti ha caricato? Digli che gli mando il conto delle riparazioni.",
+		"Bei rivetti. Ne prendo qualcuno.",
+	},
+	["cls.rogue.battle.w29.mark.045"] = {
+		"Ascolta il clic prima che si muova. Un clic c'è sempre.",
+		"Qualcosa lì dentro s'inceppa prima di ogni affondo. Aspetta l'inceppo.",
+	},
+	["cls.rogue.battle.w29.mark.046"] = {
+		"fa scorrere lo sguardo sulle lamiere, in cerca del pannello avvitato da una mano stanca.",
+		"studia le giunture della macchina come se stimasse una cassaforte.",
+	},
+	["cls.rogue.battle.w29.mark.047"] = {
+		"Niente tasche, ma scommetto che le tue budella di ferro valgono qualcosa.",
+		"Stai lì. Sto calcolando quali pezzi si vendono.",
+		"Resta in posa. Sto stimando gli ingranaggi.",
+	},
+	["cls.rogue.battle.w29.nerve.001"] = {
+		"La testa fredda serve. Metto la paura su una mensola e la riprendo dopo, quando c'è tempo.",
+		"Sulla mensola, la paura. La spolvero dopo.",
+	},
+	["cls.rogue.battle.w29.nerve.002"] = {
+		"Ho paura, sì. Anche le mani spaventate sono mani. Usale.",
+		"Che guardi pure, la paura, purché tenga le dita lontane dal lavoro.",
+	},
+	["cls.rogue.battle.w29.nerve.003"] = {
+		"svuota il viso di ogni espressione in un attimo, e non lascia niente da leggere.",
+		"si fa d'un tratto inespressivo in volto, ogni pensiero ripiegato dove il nemico non arriva.",
+	},
+	["cls.rogue.battle.w29.nerve.004"] = {
+		"Ho scelto da dove uscire prima ancora di scegliere dove mettermi. Ora quella parte di me può tacere.",
+		"Via d'uscita scelta. Il resto della testa è libero.",
+	},
+	["cls.rogue.battle.w29.nerve.005"] = {
+		"Avevo altri programmi per quest'ora. Quasi tutti con una sedia.",
+		"C'era una sedia che mi aspettava. Peccato.",
+	},
+	["cls.rogue.battle.w29.nerve.006"] = {
+		"In qualche taverna servono stufato a gente che ha fatto scelte migliori.",
+		"Qualcuno, adesso, mangia stufato caldo. A me tocca questo.",
+	},
+	["cls.rogue.battle.w29.nerve.007"] = {
+		"piega le dita di una mano, piano, come per controllare che rispondano.",
+		"apre e chiude il pugno una volta, e il piccolo tremito sparisce.",
+	},
+	["cls.rogue.battle.w29.nerve.008"] = {
+		"Pensieri lenti, mani svelte. Mai il contrario.",
+		"Pensa piano. Lascia che a correre siano le mani.",
+	},
+	["cls.rogue.battle.w29.nerve.009"] = {
+		"Farmi beccare da una cosa così. Al mio orgoglio serviranno dei punti.",
+		"Mi ha scoperto proprio quello. Ci rimuginerò sopra per una settimana.",
+	},
+	["cls.rogue.battle.w29.nerve.010"] = {
+		"Chi porta più ferro addosso se lo prenda. Io starò dove non guarda.",
+		"Davanti l'armatura più pesante. Io prendo l'angolo.",
+	},
+	["cls.rogue.battle.w29.nerve.011"] = {
+		"Non toccarlo ancora. Lascia che si fissi su chi lo tiene, poi vai.",
+		"Aspetta che si incolli a chi sta davanti. Allora, e solo allora.",
+	},
+	["cls.rogue.battle.w29.nerve.012"] = {
+		"resta indietro un momento, lasciando che il nemico scelga prima qualcun altro da odiare.",
+		"aspetta mezzo passo indietro, finché il nemico non sceglie chi colpire.",
+	},
+	["cls.rogue.battle.w29.nerve.013"] = {
+		"Se è proprio questo lo scontro che mi finisce, che almeno sia interessante.",
+		"Se questo scontro chiude la partita, che almeno non annoi.",
+	},
+	["cls.rogue.battle.w29.nerve.014"] = {
+		"Eccola, la stanzetta fredda nella testa dove niente urla. Restaci.",
+		"Dentro la stanza fredda. Lì niente alza la voce.",
+	},
+	["cls.rogue.battle.w29.nerve.015"] = {
+		"lascia lo sguardo morbido e largo, per abbracciare tutto lo scontro e non un punto solo.",
+		"allarga lo sguardo fino a tenere i margini dello scontro oltre al centro.",
+	},
+	["cls.rogue.battle.w29.nerve.016"] = {
+		"Fallo bene, anche se nessuno guarda. Soprattutto allora.",
+		"Lavoro pulito, pubblico o no. È l'unico orgoglio che valga la pena tenersi.",
+	},
+	["cls.rogue.battle.w29.nerve.017"] = {
+		"alza gli occhi al cielo davanti al nemico, come chi aveva tutt'altri programmi.",
+		"ha per un attimo l'aria seccata di chi è stato tirato su da una poltrona comoda.",
+	},
+	["cls.rogue.battle.w29.nerve.018"] = {
+		"Le ginocchia vorrebbero discuterne. Potranno sporgere reclamo più tardi.",
+		"Ginocchia, non adesso. Protestate dopo.",
+	},
+	["cls.rogue.battle.w29.nerve.019"] = {
+		"Cosa vuole: vincere, o essere lasciato in pace? La risposta cambia tutto.",
+		"Rabbia o paura? Si combattono in modo diverso, e voglio sapere quale.",
+	},
+	["cls.rogue.battle.w29.nerve.020"] = {
+		"posa due dita sull'impugnatura per un attimo, come certuni toccano ferro.",
+		"tocca l'impugnatura una volta, per scaramanzia, anche se negherebbe di crederci.",
+	},
+	["cls.rogue.battle.w29.nerve.021"] = {
+		"Combatti come se non dovesse arrivare nessuno. Chi arriva, è un regalo.",
+		"Non contare su nessuno. Chi si presenta è un di più.",
+	},
+	["cls.rogue.battle.w29.nerve.022"] = {
+		"scivola lungo il margine della mischia, tenendo sempre un alleato fra sé e l'attenzione del nemico.",
+		"si sposta sul fianco, con un alleato più corazzato tra sé e il nemico.",
+	},
+	["cls.rogue.battle.w29.nerve.023"] = {
+		"La voglia di scappare è un cane al guinzaglio corto. Lascialo tirare. Non mollarlo.",
+		"La fuga sta al guinzaglio. Può tirare quanto vuole.",
+	},
+	["cls.rogue.battle.w29.nerve.024"] = {
+		"borbotta tra sé qualcosa che potrebbe essere una battuta, e ne trae una certa saldezza.",
+		"mormora una frase asciutta a nessuno, e le spalle si abbassano un poco.",
+	},
+	["cls.rogue.battle.w29.nerve.025"] = {
+		"Potevo girarci intorno. Si può sempre girare intorno. Troppo tardi per pensarci.",
+		"C'era una strada più larga. Troppo tardi per rimpiangerla.",
+	},
+	["cls.rogue.battle.w29.nerve.026"] = {
+		"Il primo secondo è il più rumoroso. Superalo, e il resto si calma.",
+		"La parte peggiore è il primo istante. Poi è solo lavoro.",
+	},
+	["cls.rogue.battle.w29.nerve.027"] = {
+		"serra la mascella e smette di chiedersi se restare. La scelta è fatta.",
+		"decide, e si vede, e non torna più sulla decisione.",
+	},
+	["cls.rogue.battle.w29.nerve.028"] = {
+		"Diamo un nome alla paura. Ecco: non voglio essere colpito. Annotato. Avanti il prossimo.",
+		"Quello che temo ha un nome, ed è un nome piccolo. Vai.",
+	},
+	["cls.rogue.battle.w29.nerve.029"] = {
+		"Tienimelo fermo. Solo un momento. È tutto quello che ti chiedo.",
+		"Tienilo girato verso di te. Al resto penso io.",
+	},
+	["cls.rogue.battle.w29.nerve.030"] = {
+		"Se si gira verso di me, smetto di colpire e divento noioso. I noiosi campano di più.",
+		"Mi sta guardando. Rallenta. Sii scialbo per un attimo.",
+	},
+	["cls.rogue.battle.w29.nerve.031"] = {
+		"Butta fuori la paura col fiato e tieni il resto. Trucco da poco, funziona.",
+		"Lascia uscire la paura col prossimo respiro. Tieni il filo.",
+	},
+	["cls.rogue.battle.w29.nerve.032"] = {
+		"Una vocina in fondo alla testa dice di andarsene. La ringrazio e resto.",
+		"La vocina dice vattene. Grazie, vocina. No.",
+	},
+	["cls.rogue.battle.w29.nerve.033"] = {
+		"La calma non è la paura sparita. È la paura che si mette a sedere.",
+		"La paura non se n'è andata. Si è solo seduta.",
+	},
+	["cls.rogue.battle.w29.nerve.034"] = {
+		"L'orgoglio dice resta e fagli vedere. Il buon senso, per una volta, è d'accordo. Succede di rado.",
+		"Orgoglio e buon senso d'accordo, per una volta. Resta.",
+	},
+	["cls.rogue.battle.w29.nerve.035"] = {
+		"Volevo essere altrove. Desiderio annotato, desiderio respinto. Al lavoro.",
+		"Altrove sarebbe bello. Altrove non assume.",
+	},
+	["cls.rogue.battle.w29.nerve.036"] = {
+		"Qui nessuno mi paga per avere fegato. Questo lo faccio a prezzo di costo.",
+		"Coraggio non retribuito. Il genere che mi piace meno.",
+	},
+	["cls.rogue.battle.w29.nerve.037"] = {
+		"Il segreto per sembrare calmi è essere troppo occupati per qualunque altra cosa.",
+		"Troppo da fare per farsi prendere dal panico. La calma è tutta qui.",
+	},
+	["cls.rogue.battle.w29.nerve.038"] = {
+		"Se ne esco {g:intero|intera}, mi compro il pane buono. Quello che costa.",
+		"Prima esci da qui, poi il pane buono. Questo è il patto.",
+	},
+	["cls.rogue.battle.w29.nerve.039"] = {
+		"Il dubbio arriva all'inizio e se ne va al primo colpo ben assestato. Tieni duro fino ad allora.",
+		"Il dubbio non sopravvive al primo colpo pulito. Arrivaci.",
+	},
+	["cls.rogue.battle.w29.nerve.040"] = {
+		"Le mani lo sanno fare. Lasciale guidare, e smetti di interromperle.",
+		"Prima le mani, poi i pensieri. Non metterti in mezzo.",
+	},
+	["cls.rogue.battle.w29.nerve.041"] = {
+		"Quel formicolio gelido dietro il collo. Vecchia conoscenza. Vuol dire stare attenti.",
+		"Mi pizzica la nuca. Bene. Ascoltala.",
+	},
+	["cls.rogue.battle.w29.nerve.042"] = {
+		"Niente pensieri sul dopo. Il dopo non esiste ancora.",
+		"Il dopo è una diceria. Conta solo questo.",
+	},
+	["cls.rogue.battle.w29.nerve.043"] = {
+		"Almeno la paura è onesta. Mi sta dicendo che questo conta.",
+		"La paura si presenta solo per le cose che contano. Quindi questa conta.",
+	},
+	["cls.rogue.battle.w29.nerve.044"] = {
+		"Non sperare. Sperare è distogliere lo sguardo. Guarda.",
+		"Spera dopo. Adesso guarda.",
+	},
+	["cls.rogue.battle.w29.nerve.045"] = {
+		"Non devo vincere. Devo non perdere, che è un mestiere più discreto.",
+		"Basta non perdere. Vincere è un extra.",
+	},
+	["cls.rogue.battle.w29.nerve.046"] = {
+		"Ogni scontro comincia con una piccola bugia: andrà bene. Poi vado e la rendo vera.",
+		"Dillo, che andrà bene. Poi fallo succedere.",
+	},
+	["cls.rogue.battle.w29.nerve.047"] = {
+		"Se va storta, ho troppo orgoglio per urlare. È già qualcosa.",
+		"Qualunque cosa succeda, niente urla. L'orgoglio a qualcosa serve.",
+	},
+	["cls.rogue.battle.w29.nerve.048"] = {
+		"Farsi vedere per primi brucia. Bene. Che bruci fino in fondo.",
+		"Mi ha visto per primo. Brucia. Usa il bruciore.",
+	},
+	["cls.rogue.battle.w29.nerve.049"] = {
+		"Vorrei essere qualcuno di molto piccolo e molto lontano. E invece sono questo.",
+		"Lontano da qui, qualcuno piccolo e al sicuro. Non io.",
+	},
+	["cls.rogue.battle.w29.nerve.050"] = {
+		"stringe le spalle, si fa più {g:piccolo|piccola}, e aspetta di vedere cosa ne farà il nemico.",
+		"si rimpicciolisce un poco e aspetta di vedere come reagirà il nemico.",
+	},
+	["cls.rogue.battle.w29.nerve.051"] = {
+		"ride, una risata breve e fuori tempo, per qualcosa che nessun altro vede.",
+		"si lascia sfuggire una risatina strana, troppo presto e senza motivo.",
+	},
+	["cls.rogue.battle.w29.nerve.052"] = {
+		"ammutolisce in un modo che non ha niente di pacifico.",
+		"tace, ed è un silenzio che non riposa affatto.",
+	},
+	["cls.rogue.battle.w29.nerve.053"] = {
+		"alza il mento di un soffio: orgoglio, chiaramente, e una buona dose di testardaggine.",
+		"solleva appena il mento, tutto orgoglio e cocciutaggine.",
+	},
+	["cls.rogue.battle.w29.nerve.054"] = {
+		"borbotta una lamentela contro la fortuna in generale, senza grandi speranze che ascolti.",
+		"brontola qualcosa di acido alla sorte, che come al solito non ascolta.",
+	},
+	["cls.rogue.battle.w29.nerve.055"] = {
+		"fa un verso breve e piatto, il verso di chi corregge un piano sul momento.",
+		"emette un mugugno piatto, come chi cancella una riga e ne scrive un'altra.",
+	},
+	["cls.rogue.battle.w29.nerve.056"] = {
+		"sembra, per un solo istante senza difese, qualcuno che vorrebbe essere ovunque tranne qui.",
+		"mostra, per un attimo, la faccia di chi vorrebbe trovarsi altrove.",
+	},
+	["cls.rogue.battle.w29.nerve.057"] = {
+		"Dimmi quando ti si è attaccato. Prima non lo tocco.",
+		"Grida quando è tuo. Fino ad allora, sono un mobile.",
+		"Avvisami quando si è fissato su di te. Non un attimo prima.",
+	},
+	["cls.rogue.battle.w29.nerve.058"] = {
+		"Chi cura, qui, guarda prima la prima fila. Giusto. Allora io bado alla mia pelle.",
+		"Nessuno rattoppa me per primo. Quindi non devo farmi rattoppare.",
+	},
+	["cls.rogue.battle.w29.nerve.059"] = {
+		"tiene il conto preciso di chi il nemico sta guardando, e non è mai su quella lista.",
+		"segue l'attenzione del nemico mentre si sposta, e sta sempre dove non c'è.",
+	},
+	["cls.rogue.battle.w29.nerve.060"] = {
+		"In compagnia, la cosa coraggiosa è la cosa paziente. Aspetta.",
+		"Con gli amici davanti, il coraggio è saper aspettare.",
+	},
+	["cls.rogue.battle.w29.nerve.061"] = {
+		"Tutta questa gente fra me e lui. Potrei quasi rilassarmi. Quasi.",
+		"Parecchia armatura tra me e quel coso. Quasi una comodità.",
+	},
+	["cls.rogue.battle.w29.nerve.062"] = {
+		"lascia che sia la prima fila a prendersi l'assalto, e misura il varco che si apre dall'altra parte del nemico.",
+		"lascia ad altri la carica e cerca con gli occhi lo spazio che lascia.",
+	},
+	["cls.rogue.battle.w29.nerve.063"] = {
+		"Questo pesa più di me. Allora non scambio colpi. Scambio attimi.",
+		"Troppo forte da affrontare di petto. Affrontalo di sbieco.",
+	},
+	["cls.rogue.battle.w29.nerve.064"] = {
+		"misura la mole di quella cosa, si irrigidisce un istante, e non arretra di un passo.",
+		"squadra il nemico due volte, non gli piace nessuna delle due risposte, e resta.",
+	},
+	["cls.rogue.battle.w29.nerve.065"] = {
+		"È più debole e non lo sa. Allora fai in fretta. La fretta è gentile.",
+		"Piccolo e testardo. Farò presto.",
+	},
+	["cls.rogue.battle.w29.nerve.066"] = {
+		"diventa d'un tratto di una prudenza estrema, ogni svolazzo abbandonato, ogni gesto piccolo.",
+		"smette di mettersi in mostra. Qui serve la versione semplice e attenta.",
+	},
+	["cls.rogue.battle.w29.nerve.067"] = {
+		"{target}. Il nome me lo ricorderò, se si arriverà a tanto.",
+		"Tieni a mente il nome: {target}. Qualcuno deve farlo.",
+	},
+	["cls.rogue.battle.w29.nerve.068"] = {
+		"Il cuore picchia forte. Pazienza. Il cuore può andare nel panico, le mani sono mie.",
+		"Che il petto martelli pure. Le mani restano ferme.",
+	},
+	["cls.rogue.battle.w29.nerve.069"] = {
+		"Mi si è seccata la bocca. Tipico. Sceglie sempre il momento peggiore.",
+		"Bocca asciutta. Ignorala. Tra poco sarà piena di imprecazioni.",
+	},
+	["cls.rogue.battle.w29.nerve.070"] = {
+		"Ho visto l'inizio di abbastanza scontri da insegnare alla paura qual è il suo posto.",
+		"Io e la paura ci conosciamo da tanto. Si siede dove le dico.",
+	},
+	["cls.rogue.battle.w29.nerve.071"] = {
+		"Sto ancora imparando. Il nemico non lo sa. Fai finta di sapere.",
+		"Recita la parte di chi ha studiato tutto. Nessuno controlla.",
+	},
+	["cls.rogue.battle.w29.nerve.072"] = {
+		"pianta i piedi e lascia che la voglia di fuggire l'attraversi da parte a parte, come uno spiffero da una porta aperta.",
+		"resta immobile mentre la voglia di correre via arriva e se ne va.",
+	},
+	["cls.rogue.battle.w29.nerve.073"] = {
+		"compone il viso in una lieve noia, cosa più difficile di quanto sembri.",
+		"si dipinge in faccia un'aria annoiata, come se fosse il momento più tedioso di una lunga commissione.",
+	},
+	["cls.rogue.battle.w29.nerve.074"] = {
+		"rende piatta la voce prima di parlare, così che il nemico non ci senta altro che disprezzo.",
+		"parla basso e uniforme, senza lasciar trapelare altro che scherno.",
+	},
+	["cls.rogue.battle.w29.nerve.075"] = {
+		"fa ruotare una spalla con scioltezza, il ritratto di chi non si preoccupa. È un bel ritratto.",
+		"sembra del tutto indifferente, e ci vuole un certo impegno.",
+	},
+	["cls.rogue.battle.w29.nerve.076"] = {
+		"si raddrizza con un attimo d'imbarazzo, come chi viene sorpreso a spiare dal buco della serratura.",
+		"ha per un momento l'aria colpevole di chi si fa trovare dove non dovrebbe.",
+	},
+	["cls.rogue.battle.w29.nerve.077"] = {
+		"si blocca per un brevissimo istante quando si sente {g:visto|vista}, poi si muove come se fosse stato quello il piano fin dall'inizio.",
+		"nasconde la sorpresa della scoperta quasi prima che si veda.",
+	},
+	["cls.rogue.battle.w29.nerve.078"] = {
+		"C'è sempre qualcuno che perde il primo secondo. Che non sia io.",
+		"Il primo istante va a qualcuno. Prendilo tu.",
+	},
+	["cls.rogue.battle.w29.nerve.079"] = {
+		"Basta un passo sbagliato, da una parte o dall'altra.",
+		"Basta un errore a chiunque dei due. Fa' che sia suo.",
+	},
+	["cls.rogue.battle.w29.nerve.080"] = {
+		"Se proprio devono vedermi, che mi vedano fare le cose per bene.",
+		"Mi ha visto? Allora diamogli qualcosa che valga la pena guardare.",
+	},
+	["cls.rogue.battle.w29.nerve.081"] = {
+		"Il panico è solo fretta senza un piano. Il piano ce l'ho. Niente panico.",
+		"Al panico serve un piano che manca. Il mio è qui.",
+	},
+	["cls.rogue.battle.w29.nerve.082"] = {
+		"In fondo a me, una parte molto assennata se n'è già andata. Vigliacca. Vigliacca fortunata.",
+		"Il mio lato assennato è andato a casa. Il resto è rimasto per lo spettacolo.",
+	},
+	["cls.rogue.battle.w29.nerve.083"] = {
+		"Decidi una volta sola. Chi decide due volte inciampa.",
+		"Una decisione. Non riaprirla a metà passo.",
+	},
+	["cls.rogue.battle.w29.nerve.084"] = {
+		"Questa è la parte che nessuno insegna: stare qui, e scegliere di non andarsene.",
+		"Gli addestratori insegnano i colpi. Nessuno insegna a restare.",
+	},
+	["cls.rogue.battle.w29.nerve.085"] = {
+		"Tutti gli scontri da cui sono {g:uscito|uscita} sono cominciati proprio così. Incoraggiante.",
+		"Stesso inizio di tutti quelli che ho superato. Promette bene.",
+	},
+	["cls.rogue.battle.w29.nerve.086"] = {
+		"lancia un solo sguardo verso la strada percorsa, breve e privato, poi torna al nemico per non voltarsi più.",
+		"concede un'occhiata al cammino fatto, e poi più nessuna.",
+	},
+	["cls.rogue.battle.w29.nerve.087"] = {
+		"Paura in una mano, attenzione nell'altra. Lascia cadere la prima.",
+		"Molla la paura. Tieni la concentrazione.",
+	},
+	["cls.rogue.battle.w29.opener.001"] = {
+		"La prima mossa si sceglie molto prima del primo passo. Quando arrivo vicino, non c'è più niente da decidere.",
+		"L'apertura si decide da lontano. Da vicino non c'è spazio per pensare.",
+		"Scegli la prima mossa quando è ancora un puntino. Da vicino, le mani la eseguono e basta.",
+	},
+	["cls.rogue.battle.w29.opener.002"] = {
+		"copre gli ultimi passi con una corsa bassa e piatta, che pare sfiorare appena il terreno.",
+		"brucia l'ultimo tratto a testa bassa, con la rapidità radente di un sasso lanciato.",
+		"divora l'ultima distanza con poche falcate lunghe e basse.",
+	},
+	["cls.rogue.battle.w29.opener.003"] = {
+		"Salve. Questa era la parte educata.",
+		"Ecco fatto: i convenevoli finiscono qui.",
+		"Molto piacere. Durerà poco.",
+	},
+	["cls.rogue.battle.w29.opener.004"] = {
+		"Quel primo taglio non serve a chiudere niente. Serve a indicare al resto dello scontro dove andare.",
+		"I tagli d'apertura non chiudono. Indicano la strada.",
+		"Primo taglio, prima domanda. Il resto dello scontro è la risposta.",
+	},
+	["cls.rogue.battle.w29.opener.005"] = {
+		"Se non mi ha visto, bene. Se mi ha visto, l'apertura costa solo di più.",
+		"Entrare senza farsi notare è la via economica. Farsi notare è quella cara. Posso permettermele tutte e due.",
+	},
+	["cls.rogue.battle.w29.opener.006"] = {
+		"assesta la presa con una piccola torsione del polso, e solo allora si muove.",
+		"lascia che le dita trovino il loro posto sull'impugnatura prima che i piedi vadano da qualche parte.",
+		"prova la stretta una volta, stringe e rilascia, poi si lancia.",
+	},
+	["cls.rogue.battle.w29.opener.007"] = {
+		"Scusa, ho cominciato senza di te?",
+		"Ah, ti serviva ancora un momento? Peccato.",
+	},
+	["cls.rogue.battle.w29.opener.008"] = {
+		"La prima mossa la conosco sempre. La seconda la invento strada facendo.",
+		"Una mossa studiata al millimetro. Tutto quello che segue, improvvisato.",
+		"L'apertura è provata e riprovata. Il resto è una conversazione.",
+	},
+	["cls.rogue.battle.w29.opener.009"] = {
+		"pianta prima il piede dietro, perché il colpo d'apertura abbia qualcosa da cui spingere.",
+		"affonda il tallone arretrato come un corridore alla partenza, e poi va.",
+		"fissa il piede posteriore come un picchetto nel terreno prima della prima spinta.",
+	},
+	["cls.rogue.battle.w29.opener.010"] = {
+		"Questo lo offre la casa. Gli altri vanno sul tuo conto.",
+		"Quello era gratis. Gli altri li faccio pagare.",
+	},
+	["cls.rogue.battle.w29.opener.011"] = {
+		"Dove ci sono gambe, apri in basso. Un nemico ferito a una gamba passa tutto lo scontro a pensare alla gamba.",
+		"Mira alle gambe, se ne ha. Non si insegue bene con una gamba sola.",
+	},
+	["cls.rogue.battle.w29.opener.012"] = {
+		"arriva descrivendo una curva e non una linea, così il nemico non sa mai bene da che parte voltarsi.",
+		"si avvicina con un lungo arco, mai di fronte, come l'acqua che aggira un sasso.",
+		"non cammina mai verso il nemico, solo vicino, e poi d'un tratto non vicino ma addosso.",
+	},
+	["cls.rogue.battle.w29.opener.013"] = {
+		"Avevo preparato un'apertura bellissima. Dovrai immaginarti la versione riuscita.",
+		"Doveva esserci più stile, in quell'entrata. Usa la fantasia.",
+	},
+	["cls.rogue.battle.w29.opener.014"] = {
+		"La parte peggiore sono gli ultimi tre passi. Dopo, è solo lavoro.",
+		"Gli ultimi passi prima del primo colpo durano più di tutto lo scontro.",
+		"Da lontano c'è la calma. Da vicino c'è il lavoro. È il tratto nel mezzo che odio.",
+	},
+	["cls.rogue.battle.w29.opener.015"] = {
+		"sceglie la mossa d'apertura con la cura di un muratore che sceglie la prima pietra.",
+		"soppesa il primo colpo con l'attenzione di un cuoco che dosa il sale.",
+		"rigira la scelta del primo colpo come una moneta prima di spenderla.",
+	},
+	["cls.rogue.battle.w29.opener.016"] = {
+		"Gli istruttori dicono che l'apertura dà forma allo scontro. Che sia ordinata.",
+		"Agli istruttori piace dire che uno scontro si decide nel primo secondo. Facciamo che sia un buon secondo.",
+	},
+	["cls.rogue.battle.w29.opener.017"] = {
+		"Questo è il primo taglio. Ricordatelo. Gli altri arrivano più in fretta.",
+		"Segnati questo. È il più lento che vedrai.",
+	},
+	["cls.rogue.battle.w29.opener.018"] = {
+		"Quando in mano ho un pugnale e davanti una schiena girata, la prima mossa è una sola. L'ho provata finché il polso non ha protestato.",
+		"Pugnale in mano, schiena girata verso di me? Allora la scelta è fatta.",
+	},
+	["cls.rogue.battle.w29.opener.019"] = {
+		"Il colpo che parte dall'acquattamento, tutto l'avvicinamento lento speso in un istante: vale ogni passo, quando nessuno sente i passi.",
+		"Quando l'avvicinamento riesce, il primo colpo ripaga tutto.",
+	},
+	["cls.rogue.battle.w29.opener.020"] = {
+		"Il miglior primo colpo che conosco: quello che lo lascia stordito e inchiodato, mentre io comincio con tutto il resto.",
+		"Se il primo tocco parte di nascosto, resta lì intontito e io lavoro.",
+	},
+	["cls.rogue.battle.w29.opener.021"] = {
+		"Dove c'è una gola, la corda va lì per prima. Non prenderla sul personale.",
+		"Una gola, una corda, un inizio silenzioso. Preferisco quelli silenziosi.",
+	},
+	["cls.rogue.battle.w29.opener.022"] = {
+		"Sto ancora imparando di quale apertura fidarmi. Di questa, forse. Probabilmente.",
+		"L'istruttore ha mostrato tre modi per cominciare uno scontro. Due mi sono già usciti di mente.",
+	},
+	["cls.rogue.battle.w29.opener.023"] = {
+		"Ho aperto abbastanza scontri da sapere che il primo secondo mente. Sembra sempre meglio di com'è.",
+		"Ho alle spalle abbastanza aperture da non fidarmi più di come va la prima.",
+	},
+	["cls.rogue.battle.w29.opener.024"] = {
+		"compare al gomito del nemico con l'aria vagamente contrita di chi arriva tardi a un appuntamento.",
+		"spunta accanto al nemico come se avesse sbagliato strada e avesse trovato questo al posto della meta.",
+		"è lì, al fianco del nemico, come se quel posto fosse sempre stato suo.",
+	},
+	["cls.rogue.battle.w29.opener.025"] = {
+		"Una volta che mi muovo, niente esitazioni. Mezza apertura è peggio di nessuna.",
+		"Ormai è fatta. Un colpo cominciato e ritirato è un regalo al nemico.",
+	},
+	["cls.rogue.battle.w29.opener.026"] = {
+		"Ah. Hai conosciuto la parte affilata. Il resto di me non è da meno.",
+		"Quella era la punta. Tutto il resto di me è peggio.",
+	},
+	["cls.rogue.battle.w29.opener.027"] = {
+		"Avvicinati da dove il naso non arriva. Le bestie si fidano del naso prima che degli occhi.",
+		"Le bestie fiutano i guai prima di vederli. Scegli una via fuori dal fiuto.",
+	},
+	["cls.rogue.battle.w29.opener.028"] = {
+		"fa scorrere uno sguardo lento lungo il nemico, scegliendo il punto del primo tocco.",
+		"studia il nemico per un unico istante senza fretta, come se leggesse una mappa.",
+		"misura il nemico da cima a fondo con un'occhiata sola e sceglie un punto.",
+	},
+	["cls.rogue.battle.w29.opener.029"] = {
+		"Non muoverti. Il primo è quello più difficile da piazzare.",
+		"Smettila di agitarti. Sto prendendo la mira.",
+	},
+	["cls.rogue.battle.w29.opener.030"] = {
+		"Il primo taglio è l'unico che va dove l'avevo deciso. Vorrei che contasse.",
+		"Solo l'apertura va davvero come previsto. Che valga qualcosa.",
+		"I piani durano fino al contatto. Fa' che il contatto sia la parte buona.",
+	},
+	["cls.rogue.battle.w29.opener.031"] = {
+		"avanza con le ginocchia piegate e il peso basso, ogni passo posato prima ancora di farlo.",
+		"si fa sotto a ginocchia flesse, ogni piede appoggiato con la cura di una tazza su un tavolo pieno.",
+		"si avvicina rasoterra e con calma, poi senza alcuna calma.",
+	},
+	["cls.rogue.battle.w29.opener.032"] = {
+		"Un coltello lanciato è solo una presentazione a distanza. Poi vengo a riprenderlo di persona.",
+		"I coltelli lanciati per primi sono biglietti da visita. I miei li ritiro sempre.",
+	},
+	["cls.rogue.battle.w29.opener.033"] = {
+		"Aspetta che il suo peso cada sul piede sbagliato. È quello il momento, e non dura.",
+		"Colpisci mentre fa un passo. Una cosa a metà passo non può farci granché.",
+		"Prendilo con un piede sollevato. Su un piede solo nessuno si difende bene.",
+	},
+	["cls.rogue.battle.w29.opener.034"] = {
+		"Vorrai ricordare come è cominciata. È l'ultima parte che ha senso.",
+		"Fai attenzione all'inizio. Dopo diventa tutto confuso.",
+	},
+	["cls.rogue.battle.w29.opener.035"] = {
+		"flette una volta le dita della mano libera, un piccolo segnale privato che il lavoro è cominciato.",
+		"batte due dita sulla coscia, una volta sola, come certuni bussano prima di entrare.",
+		"sfiora l'impugnatura una volta, come chi tocca uno stipite per fortuna.",
+	},
+	["cls.rogue.battle.w29.opener.036"] = {
+		"La buona apertura va a chi se la merita. Questo si prende quella normale.",
+		"Non ogni scontro si merita la mia prima mossa migliore. A questo basta il piatto del giorno.",
+	},
+	["cls.rogue.battle.w29.opener.037"] = {
+		"Contro questo, il primo taglio dev'essere il migliore di tutti. Una seconda occasione pulita potrebbe non esserci.",
+		"Un nemico così concede una sola apertura pulita. Spendila bene.",
+	},
+	["cls.rogue.battle.w29.opener.038"] = {
+		"sceglie l'apertura con una cura insolita, come se il primo colpo fosse l'unico concesso.",
+		"indugia un attimo più del solito sul punto dove colpire per primo.",
+	},
+	["cls.rogue.battle.w29.opener.039"] = {
+		"Toc, toc. No, non rispondere. Sono già {g:entrato|entrata}.",
+		"Non ho aspettato l'invito. Le buone maniere non sono mai state il mio forte.",
+	},
+	["cls.rogue.battle.w29.opener.040"] = {
+		"Apri in alto e starà in guardia in alto per tutto lo scontro. Poi vai in basso.",
+		"Fagli vedere una minaccia in alto, all'inizio. Non smetterà più di preoccuparsene.",
+		"Fagli temere la linea alta. Poi dimenticala del tutto.",
+	},
+	["cls.rogue.battle.w29.opener.041"] = {
+		"passa dall'immobilità assoluta all'attacco pieno senza niente nel mezzo.",
+		"dall'attesa al colpo compie un passaggio invisibile, senza alcun gesto in mezzo.",
+		"non dà alcun preavviso: l'immobilità diventa direttamente il colpo.",
+	},
+	["cls.rogue.battle.w29.opener.042"] = {
+		"Preparati. Quello ero io con la mano leggera.",
+		"Quello era l'inizio morbido. Poi diventa meno morbido.",
+	},
+	["cls.rogue.battle.w29.opener.043"] = {
+		"Ogni apertura che faccio è una piccola scommessa senza altri testimoni che me.",
+		"Primo colpo, prima puntata. Nessun altro mi vede mai farla.",
+	},
+	["cls.rogue.battle.w29.opener.044"] = {
+		"fa ruotare una spalla, come se la mossa d'apertura ci fosse rimasta dentro ad aspettare.",
+		"fa spallucce una volta, sciogliendo qualcosa nelle spalle, e il primo colpo ne esce dritto.",
+		"gira il collo, uno scricchiolio di giunture, e l'apertura segue.",
+	},
+	["cls.rogue.battle.w29.opener.045"] = {
+		"Con due armi in mano, prima la secondaria, così guarda l'acciaio sbagliato. Il punto era sempre la mano principale.",
+		"Apri col filo minore. Quello buono arriva mentre sta ancora guardando l'altro.",
+	},
+	["cls.rogue.battle.w29.opener.046"] = {
+		"Mossa d'apertura. L'ho provata a lungo sui pali delle staccionate.",
+		"I pali delle staccionate non si sono mai lamentati di questa. Vediamo te.",
+	},
+	["cls.rogue.battle.w29.opener.047"] = {
+		"Nell'istante in cui l'acciaio tocca, ogni piano che avevo diventa un ricordo. Adesso ci sono solo le mani.",
+		"Contatto. I piani sono finiti, da qui in poi ci pensano le mani.",
+		"Appena comincia, la parte furba di me si siede e le mani si alzano.",
+	},
+	["cls.rogue.battle.w29.opener.048"] = {
+		"è già in movimento prima che il nemico finisca di reagire, e il primo colpo arriva prima di qualunque guardia.",
+		"colpisce prima e pensa dopo, e solo questa volta è l'ordine giusto.",
+	},
+	["cls.rogue.battle.w29.opener.049"] = {
+		"Per questa parte ti conveniva sederti. Troppo tardi.",
+		"Tieniti forte. Ah, no, vedo che non l'hai fatto.",
+		"Bisognava tenersi forte. Se ne dimenticano tutti.",
+	},
+	["cls.rogue.battle.w29.opener.050"] = {
+		"Discorso d'apertura, consegnato a mano.",
+		"Considerala la mia dichiarazione d'apertura.",
+		"Mi presenterò in breve. E con un certo filo.",
+	},
+	["cls.rogue.battle.w29.opener.051"] = {
+		"Il primo colpo è mio. Insisto.",
+		"Prego, prima tu. Anzi no, prima io.",
+		"Comincio io. È l'unica regola che rispetto.",
+	},
+	["cls.rogue.battle.w29.opener.052"] = {
+		"Mi scuserei per l'inizio, ma non mi dispiace e non è finita.",
+		"Niente scuse per quello. Ne arriva dell'altro.",
+		"Scusa per l'apertura. È una bugia, ma suona bene.",
+	},
+	["cls.rogue.battle.w29.opener.053"] = {
+		"Avvicinarsi costa fatica. Cerca di valerne la pena.",
+		"Tutta questa strada per arrivare a te. Spero tu sia interessante.",
+	},
+	["cls.rogue.battle.w29.opener.054"] = {
+		"Questa è la mia firma. Il resto della lettera segue.",
+		"Prima le iniziali. Firmerò per bene alla fine.",
+	},
+	["cls.rogue.battle.w29.opener.055"] = {
+		"Le mie ginocchia avranno qualcosa da ridire su quell'avvicinamento.",
+		"Stare accucciati è una tortura per le ginocchia. Ma prima tu.",
+		"Bell'avvicinamento. Le ginocchia non sono d'accordo.",
+	},
+	["cls.rogue.battle.w29.prey.001"] = {
+		"Troppo forte per scambiarci colpi. Basta non trovarsi dove cadono.",
+		"Mai stare dove il suo peso può raggiungermi. Tutto qui, il piano.",
+	},
+	["cls.rogue.battle.w29.prey.002"] = {
+		"Troppo per me? Mi è sempre piaciuta la roba degli altri.",
+		"Più grosso di me. Come quasi tutto. Ci ho fatto l'abitudine.",
+		"Troppo per me? Chi lo dice?",
+	},
+	["cls.rogue.battle.w29.prey.003"] = {
+		"osserva a lungo l'avversario più forte e accorcia in silenzio ogni piano.",
+		"riduce il piano alla sua parte più piccola e più sicura.",
+	},
+	["cls.rogue.battle.w29.prey.004"] = {
+		"Vattene a casa. Lo dico con gentilezza.",
+		"Puoi ancora scappare. Non lo dirò a nessuno.",
+	},
+	["cls.rogue.battle.w29.prey.005"] = {
+		"È fuori misura. Allora niente fronzoli, niente crudeltà. Svelto e pulito.",
+		"Più debole di me. La trappola, qui, è annoiarsi.",
+	},
+	["cls.rogue.battle.w29.prey.006"] = {
+		"quasi non si mette in guardia, ma gli occhi non smettono di lavorare.",
+		"tiene la guardia molle e pigra, senza mai abbassarla del tutto.",
+	},
+	["cls.rogue.battle.w29.prey.007"] = {
+		"Questo ha già ucciso gente come me. Si vede da quanto poco si affretta.",
+		"Non ha fretta. Quelli pericolosi non ne hanno mai.",
+		"Nessuna fretta, proprio. Brutto segno.",
+	},
+	["cls.rogue.battle.w29.prey.008"] = {
+		"Ah. Sei quello che le taglie pagano troppo poco.",
+		"Vali più di quanto mi pagano. Peccato.",
+	},
+	["cls.rogue.battle.w29.prey.009"] = {
+		"controlla di nuovo le cinghie del cuoio, cosa che di solito non si prende la briga di fare.",
+		"stringe ogni fibbia di un buco in più del solito.",
+	},
+	["cls.rogue.battle.w29.prey.010"] = {
+		"{target}. Ho già sentito il nome. Mai in una frase finita bene.",
+		"Così tu saresti {target}. Ti immaginavo più alto.",
+	},
+	["cls.rogue.battle.w29.prey.011"] = {
+		"{target}. Un nome vuol dire che qualcuno ne sentirà la mancanza, o pagherà per sapere chi è stato.",
+		"Chi ha un nome ha qualcuno che poi fa domande. Non lasciare risposte.",
+	},
+	["cls.rogue.battle.w29.prey.012"] = {
+		"mormora una volta il nome, {target}, come un ricettatore ripete un prezzo.",
+		"ripete piano il nome dell'avversario e lo mette da parte.",
+	},
+	["cls.rogue.battle.w29.prey.013"] = {
+		"{target}, giusto? Me lo ricorderò. A te non servirà.",
+		"Piacere, {target}. Sarà breve.",
+		"{target}. Bel nome. Peccato.",
+	},
+	["cls.rogue.battle.w29.prey.014"] = {
+		"squadra l'avversario da capo a piedi, come un sarto che prende le misure.",
+		"prende le misure all'avversario con un'occhiata sola, da sarto.",
+	},
+	["cls.rogue.battle.w29.prey.015"] = {
+		"Cosa protegge per prima cosa? È quello che ha più paura di perdere.",
+		"Guarda cosa copre. Si difende ciò di cui non si può fare a meno.",
+	},
+	["cls.rogue.battle.w29.prey.016"] = {
+		"Te lo dico sinceramente: speravo fossi più piccolo.",
+		"Da vicino sei più grosso. Succede sempre, chissà perché.",
+	},
+	["cls.rogue.battle.w29.prey.017"] = {
+		"Valutalo in fretta. In combattimento la prima impressione di solito è giusta; altrove quasi mai.",
+		"Fidati del primo sguardo. Per il secondo non c'è tempo.",
+	},
+	["cls.rogue.battle.w29.prey.018"] = {
+		"Hai l'aria di un guaio. Per tua fortuna, anch'io.",
+		"Guai, eh? Ne ho portati di miei.",
+		"Guai? Bene. Cominciavo ad annoiarmi.",
+	},
+	["cls.rogue.battle.w29.prey.019"] = {
+		"socchiude gli occhi verso l'avversario, come cercando di ricordare dove si sono già visti.",
+		"studia l'avversario con la lieve smorfia di chi cerca di collocare una faccia.",
+	},
+	["cls.rogue.battle.w29.prey.020"] = {
+		"Tutto ciò che combatte ha un vizio. Trova il suo prima che trovi il mio.",
+		"Un vizio solo. Non mi serve altro. Uno.",
+		"Fammi vedere il tuo vizio. Ce l'hanno tutti.",
+	},
+	["cls.rogue.battle.w29.prey.021"] = {
+		"Non prenderla sul personale. Lo farei a qualunque cosa stesse lì.",
+		"Posto sbagliato, furfante sbagliato.",
+	},
+	["cls.rogue.battle.w29.prey.022"] = {
+		"Bene, si è infuriato. Chi s'infuria si allunga troppo.",
+		"Lascialo infuriare. La rabbia si sbilancia in avanti.",
+	},
+	["cls.rogue.battle.w29.prey.023"] = {
+		"osserva la prima mossa dell'avversario con autentico interesse professionale.",
+		"segue da vicino la prima mossa dell'avversario, come un compratore che guarda trottare un cavallo.",
+	},
+	["cls.rogue.battle.w29.prey.024"] = {
+		"Non eri nel contratto. Per te faccio gratis.",
+		"Non sei sulla mia lista. Ti trovo un buco.",
+		"Lavoro non pagato. Il mio preferito, figurati.",
+	},
+	["cls.rogue.battle.w29.prey.025"] = {
+		"Vuole vivere quanto me. Qualcuno sta per restarci male.",
+		"Lo stesso desiderio da entrambe le parti. Se ne avvera uno solo.",
+	},
+	["cls.rogue.battle.w29.prey.026"] = {
+		"Buono. Voglio vedere dove tieni i nervi.",
+		"Calma. Cerco solo il punto in cui cedi.",
+	},
+	["cls.rogue.battle.w29.prey.027"] = {
+		"rivolge all'avversario un cenno cortese, da professionista a professionista.",
+		"saluta l'avversario con un cenno, educato e del tutto insincero.",
+	},
+	["cls.rogue.battle.w29.prey.028"] = {
+		"Non ha ancora capito cosa sono. Lasciamolo nel dubbio.",
+		"Vede una minaccia o uno spuntino? Che ci pensi ancora un momento.",
+	},
+	["cls.rogue.battle.w29.prey.029"] = {
+		"Sei proprio brutto. Non è un insulto, è una valutazione.",
+		"Non sei un granché, eh? Lo metto a verbale.",
+	},
+	["cls.rogue.battle.w29.prey.030"] = {
+		"Prima imparo fin dove arriva. Poi vivo appena fuori, finché non entro.",
+		"Trova il limite della sua portata e mettiti proprio sulla linea.",
+		"Fin dove arriva? Imparalo per prima cosa.",
+	},
+	["cls.rogue.battle.w29.prey.031"] = {
+		"studia l'avversario come farebbe con una porta chiusa: con pazienza, cercando i cardini.",
+		"guarda l'avversario come fosse una porta e ne cerca i cardini.",
+	},
+	["cls.rogue.battle.w29.prey.032"] = {
+		"Mi dispiace tanto. Temo che sarà una cosa poco educata.",
+		"Scuse anticipate. Non combatto con garbo.",
+	},
+	["cls.rogue.battle.w29.prey.033"] = {
+		"Più grosso di come sembrava da laggiù.",
+		"Giuro che è cresciuto mentre mi avvicinavo.",
+	},
+	["cls.rogue.battle.w29.prey.034"] = {
+		"Tutto rabbia e niente piano. Il mio preferito.",
+		"Tu ti porti dietro la rabbia, io un piano.",
+	},
+	["cls.rogue.battle.w29.prey.035"] = {
+		"lascia che l'avversario copra da solo gli ultimi passi, come a un appuntamento.",
+		"aspetta che l'avversario faccia da solo gli ultimi passi.",
+		"aspetta che sia l'avversario a coprire la distanza, come per risparmiarsi le gambe.",
+	},
+	["cls.rogue.battle.w29.prey.036"] = {
+		"Qualcosa che vuole la mia pelle. Schiarisce le idee, davvero.",
+		"Niente aguzza l'ingegno come qualcosa che ti vuole togliere di mezzo.",
+		"Mi vuole togliere di mezzo. Bene: nessun dubbio.",
+	},
+	["cls.rogue.battle.w29.prey.037"] = {
+		"Hai commesso un errore. Ora ti mostro quale.",
+		"In qualche punto hai sbagliato. Te lo indico io.",
+	},
+	["cls.rogue.battle.w29.prey.038"] = {
+		"A cosa pensa? Al cibo, probabilmente. Magari a me come cibo.",
+		"Mi piacerebbe sapere cosa vede. Qualcosa di piccolo e commestibile, immagino.",
+	},
+	["cls.rogue.battle.w29.prey.039"] = {
+		"accoglie l'avanzata dell'avversario con una calma chiaramente allenata.",
+		"riceve l'assalto nemico con un'aria di pazienza mite e collaudata.",
+	},
+	["cls.rogue.battle.w29.prey.040"] = {
+		"Direi che vinca il migliore, ma ti ho visto.",
+		"Vinca il migliore. Allora è deciso.",
+	},
+	["cls.rogue.battle.w29.prey.041"] = {
+		"È da solo? Guarda. Poi guarda ancora. Chi combatte da solo è più raro di quanto sembri.",
+		"Uno davanti. E i suoi amici? Di solito un amico c'è.",
+	},
+	["cls.rogue.battle.w29.prey.042"] = {
+		"Splendido. Eri nella lista delle cose da evitare.",
+		"Ottimo. Speravo di evitare proprio te.",
+		"Magnifico. Proprio quello che non avevo ordinato.",
+	},
+	["cls.rogue.battle.w29.prey.043"] = {
+		"fa una smorfia acida, da mercante a cui mostrano una moneta falsa.",
+		"guarda l'avversario con la stanca disapprovazione di un usuraio.",
+	},
+	["cls.rogue.battle.w29.prey.044"] = {
+		"Non guardarlo tutto. Guarda la parte che si muove per prima.",
+		"Mi viene addosso tutto intero, ma a cominciare è sempre una parte sola. Quella.",
+	},
+	["cls.rogue.battle.w29.prey.045"] = {
+		"Qualunque cosa tu sia, andrai bene.",
+		"Non so cosa sei. Lo scoprirò strada facendo.",
+	},
+	["cls.rogue.battle.w29.prey.046"] = {
+		"È teso nei punti sbagliati. Bene.",
+		"Rigido dove dovrebbe essere sciolto. Quella è una porta.",
+	},
+	["cls.rogue.battle.w29.prey.047"] = {
+		"accenna un sorriso storto, come se l'avversario avesse fatto una battuta passabile.",
+		"sembra trovare l'avversario vagamente divertente, il che non giova alla sua sicurezza.",
+		"sorride all'avversario come a una battuta riuscita.",
+	},
+	["cls.rogue.battle.w29.prey.048"] = {
+		"Ti propongo un accordo: tu stai lì, al resto penso io.",
+		"L'accordo è questo: tu perdi, io me ne vado.",
+		"Affare fatto? Tu stai fermo, io penso a tutto.",
+	},
+	["cls.rogue.battle.w29.prey.049"] = {
+		"Sa esattamente dove sono. Va bene: io so esattamente dov'è.",
+		"Nessuna sorpresa per nessuno dei due. Ora è solo lavoro.",
+	},
+	["cls.rogue.battle.w29.prey.050"] = {
+		"Basta così. No, più vicino. Ho cambiato idea.",
+		"Fermati lì. Anzi, no.",
+		"Continua a venire. Così. Un altro po'.",
+	},
+	["cls.rogue.battle.w29.prey.051"] = {
+		"squadra a lungo l'avversario, con l'aria di chi ha visto di meglio.",
+		"osserva il nemico con un'aria di sufficienza da fiera di paese.",
+	},
+	["cls.rogue.battle.w29.prey.052"] = {
+		"Cosa gli ruberei, se stesse fermo? Rispondi e sai dove colpire.",
+		"Trova ciò a cui tiene. Lì è lento a mollare.",
+	},
+	["cls.rogue.battle.w29.prey.053"] = {
+		"Ho avuto compagnie peggiori. Non molto peggiori.",
+		"Non sei la cosa peggiore che ho incontrato. Ci vai vicino.",
+	},
+	["cls.rogue.battle.w29.prey.054"] = {
+		"Impara qualcosa da questo, se c'è tempo. Di solito non c'è.",
+		"Ogni nemico nuovo è una lezione che si paga in anticipo.",
+	},
+	["cls.rogue.battle.w29.prey.055"] = {
+		"serra la mascella e sceglie sull'avversario l'unico punto che conta.",
+		"fissa un solo punto dell'avversario e smette di guardare altrove.",
+		"sceglie un punto dell'avversario, uno solo.",
+	},
+	["cls.rogue.battle.w29.prey.056"] = {
+		"Rilassati. Il pericolo, con me, arriva solo nei giorni buoni.",
+		"Niente paura, non è una delle mie giornate migliori. Forse.",
+	},
+	["cls.rogue.battle.w29.prey.057"] = {
+		"Questa razza non la conosco. Allora il primo scambio è tutto domande.",
+		"Forma nuova, regole nuove. Chiedi con tagli piccoli.",
+	},
+	["cls.rogue.battle.w29.prey.058"] = {
+		"Mostrami il tuo trucco migliore. Il mio te lo dico dopo.",
+		"Fammi vedere cosa sai fare. Poi ti mostro cosa ti ho preso.",
+		"Tocca a te. Che sia una bella mossa.",
+	},
+	["cls.rogue.battle.w29.prey.059"] = {
+		"osserva l'avversario come un gioielliere osserva una pietra: cercando il difetto.",
+		"cerca il difetto nell'avversario come un gioielliere che rigira una gemma fra le dita.",
+		"cerca il difetto nell'avversario, da gioielliere.",
+	},
+	["cls.rogue.battle.w29.prey.060"] = {
+		"È veloce. Più di me? Lo saprò tra un attimo.",
+		"Rapido. Più rapido di me? La risposta arriva presto.",
+	},
+	["cls.rogue.battle.w29.prey.061"] = {
+		"Ah, il tipo forte e silenzioso.",
+		"Non parli molto, eh? Mi sta bene.",
+		"Non dire niente, allora. Parlo io.",
+	},
+	["cls.rogue.battle.w29.prey.062"] = {
+		"Non odiarlo. L'odio mi mette fretta.",
+		"Niente rabbia. È un lavoro, e i lavori riescono meglio a mente lucida.",
+		"Testa fredda. Il calore rende sciatte le mani.",
+	},
+	["cls.rogue.battle.w29.prey.063"] = {
+		"fa fra sé una rapida scommessa su come si muoverà per primo l'avversario.",
+		"sembra calcolare le quote sulla prima mossa dell'avversario.",
+	},
+	["cls.rogue.battle.w29.prey.064"] = {
+		"Ciao, guaio. Ti stavo giusto cercando. No, non è vero.",
+		"Ah, sei tu. Qualunque cosa tu sia.",
+	},
+	["cls.rogue.battle.w29.prey.065"] = {
+		"Risparmia qualcosa? Un fianco rigido, un passo corto? Guarda.",
+		"Cerca la vecchia ferita. Quasi tutto ciò che combatte ne porta una.",
+	},
+	["cls.rogue.battle.w29.prey.066"] = {
+		"Risolviamola da professionisti: male e in fretta.",
+		"Comportiamoci da gente civile. In fretta.",
+	},
+	["cls.rogue.battle.w29.prey.067"] = {
+		"fa un passo indietro, non per ritirarsi, ma per vedere l'avversario tutto intero.",
+		"arretra di mezzo passo per abbracciare con lo sguardo l'intero avversario, poi torna avanti.",
+		"indietreggia una volta, solo per vedere l'avversario intero.",
+	},
+	["cls.rogue.battle.w29.prey.068"] = {
+		"Si faceva gli affari suoi. Ora si fa i miei.",
+		"Due estranei, una lotta, e nessun motivo che valga la pena dire.",
+	},
+	["cls.rogue.battle.w29.prey.069"] = {
+		"Domanda veloce: mordi? Lascia stare, lo scopro da me.",
+		"Qualche trucco che dovrei sapere? No? Allora i miei.",
+	},
+	["cls.rogue.battle.w29.prey.070"] = {
+		"Semplice o furbo? I semplici picchiano più forte. I furbi mentono.",
+		"È furbo? Le cose furbe mentono col corpo. Quelle semplici vengono e basta.",
+	},
+	["cls.rogue.battle.w29.prey.071"] = {
+		"passa dall'ozio all'attenzione da un istante all'altro, gli occhi sull'avversario.",
+		"perde ogni traccia di pigrizia nell'istante in cui l'avversario si gira nella sua direzione.",
+		"passa in un istante dall'ozio alla vigilanza.",
+	},
+	["cls.rogue.battle.w29.prey.072"] = {
+		"Pesalo: denti o acciaio, rapido o pesante, solo o no. Tre risposte, poi muoviti.",
+		"Tre domande: quanto veloce, quanto forte, quanti. Poi vai.",
+	},
+	["cls.rogue.battle.w29.prey.073"] = {
+		"Non ti conosco, e vorrei che restasse così.",
+		"Niente presentazioni. Tanto il nome lo dimenticherei.",
+	},
+	["cls.rogue.battle.w29.prey.074"] = {
+		"rivolge all'avversario il sorriso educato che i bottegai riservano ai ladri.",
+		"offre al nemico un sorriso sottile e complice.",
+	},
+	["cls.rogue.battle.w29.prey.075"] = {
+		"Lui è qui, e io pure. Tutto il resto è dettaglio.",
+		"Eccolo. Eccomi. Il resto è mestiere.",
+	},
+	["cls.rogue.battle.w29.prey.076"] = {
+		"Se vuoi scappare, è il momento. Farò finta di non vedere.",
+		"Ultima occasione per andartene. Non ti inseguo lontano.",
+	},
+	["cls.rogue.battle.w29.quip.001"] = {
+		"Mi hai visto. Complimenti. Non c'è nessun premio.",
+		"Bella vista. Applaudirei, ma ho le mani occupate.",
+		"Che occhio. Non montarti la testa.",
+	},
+	["cls.rogue.battle.w29.quip.002"] = {
+		"ha l'aria vagamente offesa di chi non pensava di farsi notare.",
+		"ha la smorfia acida di chi fa questo mestiere e si fa cogliere da un dilettante.",
+	},
+	["cls.rogue.battle.w29.quip.003"] = {
+		"Non io. Non l'ho toccato. Chi l'ha toccato, adesso è affar suo.",
+		"Per la cronaca: io non ho tirato niente. Il merito è di qualcun altro.",
+	},
+	["cls.rogue.battle.w29.quip.004"] = {
+		"Fai pure con calma. Non ho niente di meglio da fare. È una bugia, ma fai pure.",
+		"Nessuna fretta. Insomma, un po' sì. Ho da fare.",
+	},
+	["cls.rogue.battle.w29.quip.005"] = {
+		"Sia chiaro che ho provato prima con le buone maniere.",
+		"Mettetelo a verbale: la cortesia, per poco, l'avevo trovata.",
+	},
+	["cls.rogue.battle.w29.quip.006"] = {
+		"E va bene. Io ci sono, tu ci sei, e nessuno ne esce in ordine.",
+		"Nessuno ne esce pulito. Cominciamo.",
+	},
+	["cls.rogue.battle.w29.quip.007"] = {
+		"Fammi indovinare: non hai mai perso. Nemmeno io. Qualcuno qui sta per imparare qualcosa.",
+		"Mai perso? Neanch'io. Che imbarazzo.",
+	},
+	["cls.rogue.battle.w29.quip.008"] = {
+		"Qualcuno lo colpisca per primo, per favore. Sono un tipo riservato.",
+		"Prima tu. Insisto. Hai più armatura.",
+	},
+	["cls.rogue.battle.w29.quip.009"] = {
+		"Speravo che fossi un problema di qualcun altro.",
+		"Dovevi essere il mal di testa di un altro.",
+	},
+	["cls.rogue.battle.w29.quip.010"] = {
+		"Hai l'aria occupata. Prendo un appuntamento. Ah, è adesso? Splendido.",
+		"Ti trovo un buco. A quanto pare adesso.",
+	},
+	["cls.rogue.battle.w29.quip.011"] = {
+		"Ti prego, non farla lunga. Ho dei principi, e poca pazienza.",
+		"Facciamola breve. Mi annoio presto.",
+	},
+	["cls.rogue.battle.w29.quip.012"] = {
+		"indica con garbo l'alleato più vicino, come per presentare al nemico il suo vero avversario.",
+		"indirizza il nemico verso la prima fila con un piccolo gesto da cortigiano.",
+	},
+	["cls.rogue.battle.w29.quip.013"] = {
+		"Salve. Per un po' sarò io il tuo problema.",
+		"Buone notizie: adesso il tuo problema sono io. Cattive notizie: idem.",
+		"Ciao. Io sono quello che succede adesso.",
+	},
+	["cls.rogue.battle.w29.quip.014"] = {
+		"Che maleducazione, notarmi. Ricambierò con interesse.",
+		"Hai notato. Che maleducazione. La mia è peggio.",
+	},
+	["cls.rogue.battle.w29.quip.015"] = {
+		"Ho detto qualcosa di male? Non ho ancora aperto bocca.",
+		"Già ce l'hai con me? Ho appena messo piede qui.",
+	},
+	["cls.rogue.battle.w29.quip.016"] = {
+		"Vai prima tu. Mi piace guardare la gente che sbaglia.",
+		"Prego, dopo di te. Adoro un bell'errore.",
+	},
+	["cls.rogue.battle.w29.quip.017"] = {
+		"Niente paura. Faccio molto meno paura di quanto sembri. Era una bugia.",
+		"Non farei male a una mosca, chiedi in giro. Anzi, non chiedere.",
+	},
+	["cls.rogue.battle.w29.quip.018"] = {
+		"Ti disturbo? Ho l'impressione di disturbare.",
+		"Momento sbagliato? È una mia specialità.",
+	},
+	["cls.rogue.battle.w29.quip.019"] = {
+		"Niente da vedere. Cioè, ci sono io. Ma a parte me, niente.",
+		"Circolare, non c'è niente da vedere. Tranne me, purtroppo.",
+	},
+	["cls.rogue.battle.w29.quip.020"] = {
+		"Piano. Niente gesti bruschi. Quelli sono roba mia, ho la licenza.",
+		"Calma. I movimenti improvvisi sono di mia competenza.",
+	},
+	["cls.rogue.battle.w29.quip.021"] = {
+		"Io non sono davvero qui. Mi stai immaginando. Con molta fantasia, te lo concedo.",
+		"Hai le allucinazioni. Soprattutto me.",
+	},
+	["cls.rogue.battle.w29.quip.022"] = {
+		"Saltiamo la parte delle minacce? La conosco già.",
+		"Risparmiami il ringhio. Il discorso lo so a memoria.",
+	},
+	["cls.rogue.battle.w29.quip.023"] = {
+		"Oh, non fare quella faccia offesa. Non ho nemmeno cominciato.",
+		"Te la prendi già? Conserva un po' di stizza per dopo.",
+	},
+	["cls.rogue.battle.w29.quip.024"] = {
+		"Se proprio devi fissarmi, almeno fa' che ne valga la pena.",
+		"Fissarmi si paga a parte. Passo a riscuotere.",
+	},
+	["cls.rogue.battle.w29.quip.025"] = {
+		"Direi che farà più male a me che a te, ma non mento così male.",
+		"Qualcuno si farà male. Ho una mia preferenza.",
+	},
+	["cls.rogue.battle.w29.quip.026"] = {
+		"Cerca di starmi dietro. Io cerco di fare in fretta.",
+		"Tieni il passo, se ci riesci. Io farò presto.",
+	},
+	["cls.rogue.battle.w29.quip.027"] = {
+		"Nessuno svegli altro. Uno è il mio numero preferito.",
+		"Gli altri lasciateli dormire. Uno basta e avanza.",
+	},
+	["cls.rogue.battle.w29.quip.028"] = {
+		"Se viene da me, te lo lascio ai piedi. Uomo avvisato.",
+		"Se mi insegue, te lo porto dritto in braccio.",
+	},
+	["cls.rogue.battle.w29.quip.029"] = {
+		"I rumorosi davanti, per favore. Io sono la sorpresa finale.",
+		"Il chiasso davanti. Io sono il colpo di scena.",
+	},
+	["cls.rogue.battle.w29.quip.030"] = {
+		"Io resto fuori dalla sua vista, tu ci resti dentro. Giusta divisione dei compiti.",
+		"Tu sei la faccia che vede. Io la parte che no.",
+	},
+	["cls.rogue.battle.w29.quip.031"] = {
+		"Tu sei molto grosso e io sono molto irritante. Vediamo chi si stanca prima.",
+		"Grosso. Va bene. Le cose grosse fanno un bel rumore quando cadono.",
+		"Più grosso di me. Come quasi tutto. Non mi ha mai fermato.",
+	},
+	["cls.rogue.battle.w29.quip.032"] = {
+		"Lo vuoi davvero? Ti concedo un momento per ripensarci.",
+		"Ultima occasione per filartela. No? Come vuoi.",
+	},
+	["cls.rogue.battle.w29.quip.033"] = {
+		"Oh, sei importante. Si vede. Le cose importanti mi rendono prudente.",
+		"Qualcuno qui è un pezzo grosso. Mi comporterò bene. Più o meno.",
+	},
+	["cls.rogue.battle.w29.quip.034"] = {
+		"{target}, giusto? Piacere di conoscerti. Per poco.",
+		"Allora sei {target}. Mai sentito nominare. Buon inizio.",
+	},
+	["cls.rogue.battle.w29.quip.035"] = {
+		"Niente di personale, {target}. Va bene, un pochino personale.",
+		"{target}. Non muoverti. Tra poco si parla di te.",
+	},
+	["cls.rogue.battle.w29.quip.036"] = {
+		"Parlo con franchezza, cosa insolita per me: preferirei di no.",
+		"A dirla tutta? Preferirei essere ovunque tranne qui. Beato te.",
+		"Onestà, per una volta sola: non è stata un'idea mia.",
+	},
+	["cls.rogue.battle.w29.quip.037"] = {
+		"Guardami. Bene. Adesso prova a continuare a guardarmi.",
+		"Gli occhi su di me. Se ci riesci.",
+		"Guarda bene. Non servirà, ma guarda.",
+	},
+	["cls.rogue.battle.w29.quip.038"] = {
+		"Piacere di conoscerti. Me ne andrò presto, con o senza di te.",
+		"Niente presentazioni. Ti ricorderai di me più tardi, per poco.",
+	},
+	["cls.rogue.battle.w29.quip.039"] = {
+		"Ah. Quindi succede davvero. D'accordo. Mi adatto.",
+		"Cambio di programma. Adoro i cambi di programma. Mento.",
+		"Allora è così. Posso lavorarci.",
+	},
+	["cls.rogue.battle.w29.quip.040"] = {
+		"Preferirei non farlo. Lo farò benissimo lo stesso.",
+		"Controvoglia, sì. Alla leggera, mai.",
+	},
+	["cls.rogue.battle.w29.quip.041"] = {
+		"Dicono che sono un gusto da acquisire. Vediamo se ci arrivi.",
+		"Con me la gente si scioglie, alla lunga. Di solito troppo tardi.",
+	},
+	["cls.rogue.battle.w29.quip.042"] = {
+		"Volevi la mia attenzione. Complimenti, ce l'hai tutta.",
+		"Tutta la mia attenzione su di te. Ti pentirai di averla chiesta.",
+	},
+	["cls.rogue.battle.w29.quip.043"] = {
+		"Non badare a me. Sono qui solo per rovinarti i piani.",
+		"Ignorami. Ti prego. Mi semplifichi molto la vita.",
+		"Non farci caso. Tutti gli altri ci riescono benissimo.",
+	},
+	["cls.rogue.battle.w29.quip.044"] = {
+		"Ho contato fino a dieci e sei ancora qui. Che delusione.",
+		"Ancora qui? Avrei giurato che a quest'ora te ne fossi andato.",
+	},
+	["cls.rogue.battle.w29.quip.045"] = {
+		"Hai trovato il tipo sbagliato di codardia: la mia reagisce.",
+		"I vigliacchi come me mordono, se messi all'angolo.",
+		"Ho poco fegato, sì. Ma quel poco resta.",
+	},
+	["cls.rogue.battle.w29.quip.046"] = {
+		"Guardami bene. Quasi nessuno può dire di avermi visto.",
+		"Goditi la vista. È rara, e non dura.",
+		"Una bella occhiata a me. Considerati un privilegiato.",
+	},
+	["cls.rogue.battle.w29.quip.047"] = {
+		"Non mi spavento facilmente. Mi spavento in silenzio, e poi vado avanti.",
+		"Paura? In silenzio. E da fare.",
+	},
+	["cls.rogue.muse.w29.brag.001"] = {
+		"si specchia nel piatto di un coltello, non sistema niente, e l'esame, a quanto pare, è superato.",
+		"coglie il proprio riflesso in una fibbia lucida e rimette a posto una ciocca che nessuno avrebbe mai notato.",
+	},
+	["cls.rogue.muse.w29.brag.002"] = {
+		"Non guardarmi così. Entro la fine della settimana sarai spesa, e lo sai.",
+		"Resta in tasca e fai la brava. Ho dei progetti per te.",
+	},
+	["cls.rogue.muse.w29.brag.003"] = {
+		"La moneta tenuta da parte è moneta che ti possono trovare addosso. Io la spendo in fretta, in buon cibo e guanti morbidi, per pura prudenza.",
+		"Risparmiare è un'abitudine per chi non deve mai spiegare da dove vengono i soldi. Io preferisco trasformarli in cena.",
+	},
+	["cls.rogue.muse.w29.brag.004"] = {
+		"Lascio mance generose, ed è un errore. Nessuno dimentica lo sconosciuto che ha pagato troppo. La generosità è il peggior travestimento che ho.",
+		"Paghi poco e si ricordano di te. Paghi troppo e si ricordano di te con affetto. La cifra che compra l'oblio è giusta al rame, e trovarla non è mai facile.",
+	},
+	["cls.rogue.muse.w29.brag.005"] = {
+		"Di quando in quando compro qualcosa di vistoso: una sciarpa, un cappello con la piuma. Vive in fondo allo zaino. Ogni tanto vado a trovarlo.",
+		"Nel mio zaino c'è una fascia rossa che non indosserò mai in pubblico. Resta la cosa più bella che possiedo.",
+	},
+	["cls.rogue.muse.w29.brag.006"] = {
+		"Potrei far scendere un mercante a metà prezzo. Non lo faccio mai. Chi contratta resta in mente, e preferisco pagare il giusto e farmi dimenticare che strappare un affare e finire in un aneddoto.",
+		"Contrattare mi riesce benissimo, e proprio per questo non posso permettermelo. Niente resta in mente a un venditore come chi l'ha battuto.",
+	},
+	["cls.rogue.muse.w29.brag.007"] = {
+		"Per il mio lavoro migliore non ci sono testimoni, quindi il pubblico è uno solo. Per fortuna è un pubblico molto colpito.",
+		"Ogni mio trionfo ha avuto un unico applauso, il mio. Un applauso sommesso, ma sempre sincero.",
+	},
+	["cls.rogue.muse.w29.brag.008"] = {
+		"Quando all'osteria qualcuno si vanta di un furto ingegnoso, annuisco e non dico niente. A volte è roba mia. Glielo lascio.",
+		"C'è un piacere tutto particolare nel sentire uno sconosciuto descrivere il tuo lavoro, sbagliando tutto, con enorme ammirazione.",
+	},
+	["cls.rogue.muse.w29.brag.009"] = {
+		"si concede un piccolo sorriso privato, per qualcosa che nessun altro saprà mai.",
+		"ha per un attimo l'aria soddisfatta di chi la sa lunga, e non dà spiegazioni a nessuno.",
+	},
+	["cls.rogue.muse.w29.brag.010"] = {
+		"Le mie mani sono più svelte degli occhi di quasi tutti. Non lo dico per vanto. Lo dico perché è vero, e anche per vanto.",
+		"Non mi sto vantando. Sto riferendo, con precisione, quanto valgo.",
+	},
+	["cls.rogue.muse.w29.brag.011"] = {
+		"fa sparire una moneta da una mano e la fa ricomparire nell'altra davanti a un pubblico inesistente, poi ripete il gioco più lentamente, per ammirarne la fattura.",
+		"nasconde una moneta nel palmo, mostra la mano vuota a nessuno, e sembra rammaricarsi che non ci sia nessuno a stupirsi.",
+	},
+	["cls.rogue.muse.w29.brag.012"] = {
+		"Mai dire che un lavoro sarà facile. Di' che è orribile, impossibile, un disastro annunciato. Alla fortuna piace sentirsi mentire.",
+		"Qualunque cosa mi aspetti, non la chiamo mai facile prima. La fortuna sente queste cose e se la prende.",
+	},
+	["cls.rogue.muse.w29.brag.013"] = {
+		"toglie col pollice un graffio dalla punta di uno stivale, poi lo studia da tre angolazioni finché la lucentezza non va bene.",
+		"strofina una macchiolina di fango sul polsino con estrema serietà, come se ne andasse della reputazione.",
+	},
+	["cls.rogue.muse.w29.brag.014"] = {
+		"saggia una moneta fra i denti per pura abitudine, anche se non c'è nessuno a imbrogliare e niente di cui dubitare.",
+		"solleva una moneta d'argento all'altezza degli occhi e la gira piano, come un gioielliere che studia una gemma.",
+	},
+	["cls.rogue.muse.w29.brag.015"] = {
+		"So sbucciare una mela in un unico nastro senza guardare. Nel mio mestiere non serve a niente, ed è il mio vanto più grande.",
+		"Fra tutte le mie abilità, quella che sfoggio è far roteare tre mele. Nessuno si fa male e tutti applaudono. È l'unico applauso che posso accettare senza rischi.",
+	},
+	["cls.rogue.muse.w29.brag.016"] = {
+		"I miei guanti costano più dell'armatura di certa gente. Valgono ogni moneta. Coi guanti scadenti non senti niente, e sentire è il lavoro.",
+		"Porto senza lamentarmi i calzoni rattoppati. I guanti mai. Alle mani va il meglio di quello che posso permettermi.",
+	},
+	["cls.rogue.muse.w29.brag.017"] = {
+		"Mai fatto prendere. Quasi, spesso. Mi dico che il quasi fa parte dello stile.",
+		"Farmi prendere, io? Farmi notare, forse. Sospettare, di continuo. «Prendere» è una parola grossa.",
+	},
+	["cls.rogue.muse.w29.brag.018"] = {
+		"Quando un lavoro paga, per un pasto mangio da nobile: arrosto, pane buono, qualcosa di dolce. Poi si torna alle gallette e alla modestia.",
+		"Monete in mano significano un buon pasto, mangiato con calma, in un angolo, con enorme dignità. È l'unico banchetto che mi concedo.",
+	},
+	["cls.rogue.muse.w29.brag.019"] = {
+		"Mi piace impilare le monete per grandezza su un tavolo tranquillo e restare a guardarle. Non è avidità. È una specie di pagella.",
+		"L'oro sta meglio in pile piccole e ordinate. Le costruisco, le ammiro e le butto giù prima che qualcuno possa vederle.",
+	},
+	["cls.rogue.muse.w29.brag.020"] = {
+		"Argento. Che bellezza. Io e te compreremo qualcosa di inutile.",
+		"Ciao, oro. Non metterti comodo.",
+	},
+	["cls.rogue.muse.w29.brag.021"] = {
+		"Una parte sorprendente dei miei guadagni se ne va in sapone. Un ladro che sa di qualcosa è un ladro che verrà ricordato per quello.",
+		"Sapone senza profumo, bucato semplice, mai un'essenza. Nel mio mestiere l'odore migliore è nessun odore, e costa sorprendentemente caro.",
+	},
+	["cls.rogue.muse.w29.brag.022"] = {
+		"Quando gioco a dadi con gli sconosciuti, perdo un poco apposta. Chi vince viene tenuto d'occhio. Chi perde con garbo viene dimenticato, e a volte gli offrono da bere.",
+		"A carte potrei vincere quasi sempre. Mi lascio vincere solo ogni tanto, e poco. Una fortuna troppo bella attira gente.",
+	},
+	["cls.rogue.muse.w29.brag.023"] = {
+		"Ogni ladro che si proclama il migliore ti sta dicendo che non lo è. I migliori sono quelli di cui non ricordi il nome. Lascio a te indovinare dove mi colloco io.",
+		"I ladri che si vantano della propria bravura si vantano, quasi sempre, delle volte in cui li hanno presi. Io tengo la bocca chiusa: e questo dice tutto.",
+	},
+	["cls.rogue.muse.w29.brag.024"] = {
+		"La vanità nel mio mestiere è un lusso. Me ne concedo una sola: un anello, appeso a un cordino sotto la camicia, dove solo io so che c'è.",
+		"Possiedo una sola cosa bella e la tengo dove nessuno la vedrà mai. Nel mio mestiere, è così che si fa la vanità come si deve.",
+	},
+	["cls.rogue.muse.w29.brag.025"] = {
+		"prova un inchino profondo, sventola un cappello immaginario e mette via il gesto prima che qualcuno lo veda.",
+		"ripassa un piccolo cenno di cortesia, quello che si riserva agli ammiratori, e non ha ammiratori a cui rivolgerlo.",
+	},
+	["cls.rogue.muse.w29.brag.026"] = {
+		"sistema la piega del mantello finché non cade come si deve, poi la rovina subito sedendosi.",
+		"liscia una piega da una manica, poi dall'altra, anche se quel cuoio non ha mai avuto una piega in vita sua.",
+	},
+	["cls.rogue.muse.w29.brag.027"] = {
+		"Quando lascio una festa come si deve, il padrone di casa brinda ancora a me un'ora dopo, convinto che io sia nella stanza accanto.",
+		"Il mio complimento preferito è quello che non sentirò mai: «Ma è ancora qui? Avrei giurato di averci parlato un attimo fa.»",
+	},
+	["cls.rogue.muse.w29.brag.028"] = {
+		"Riconosco una moneta limata dal suono, da un capo all'altro di una stanza. Alle feste non serve a niente, ma i mercanti mi odiano.",
+		"Dammi una moneta d'argento falsa e lo saprò prima che mi si posi sul palmo. Un talento modesto. Ne parlo spesso.",
+	},
+	["cls.rogue.muse.w29.brag.029"] = {
+		"Nei giorni migliori sono una diceria. Nei peggiori, uno spiffero. In ogni caso nessuno può provare niente.",
+		"Esisto davvero? Chiedi in giro. Metà dice di sì, metà di no, e gli altri giurano di non aver visto niente. Questa è una reputazione.",
+	},
+	["cls.rogue.muse.w29.brag.030"] = {
+		"fa qualche passo con prudenza esagerata, poi qualcuno con aria spavalda, e non pare decidersi su quale delle due andature sia la sua.",
+		"prova un'andatura spavalda, se la gode per tre passi e poi la ripiega come un mantello preso in prestito.",
+	},
+	["cls.rogue.muse.w29.brag.031"] = {
+		"scaccia una briciola dalla manica con gran cerimonia, come chi congeda un cortigiano di poco conto.",
+		"si spolvera di dosso un granello con l'aria di chi si aspetta, un giorno, di essere ritratto in un quadro.",
+	},
+	["cls.rogue.muse.w29.brag.032"] = {
+		"divide un pugno di monete per metallo con dita svelte, l'oro da una parte, e concede al mucchietto dorato un lungo sguardo affettuoso.",
+		"soppesa un borsellino nel palmo, approva il peso con un cenno e lo mette via con un'aria di modesta prosperità.",
+	},
+	["cls.rogue.muse.w29.brag.033"] = {
+		"lancia in aria un coltello, lo riprende con eleganza e si guarda intorno in cerca di un applauso che non arriva.",
+		"esegue un piccolo svolazzo col coltello, si accorge che nessuno guarda, e lo rifà, meglio.",
+	},
+	["cls.rogue.muse.w29.brag.034"] = {
+		"si controlla i denti nel fianco lucido di una tazza, ne strofina uno col polpastrello e il risultato sembra accettabile.",
+		"inclina la testa davanti a un frammento di specchio, provando un'espressione ancora più facile da dimenticare della precedente.",
+	},
+	["cls.rogue.muse.w29.brag.035"] = {
+		"si stiracchia come un gatto, senza fretta, con l'aria di chi ha appena portato a termine qualcosa di cui nessuno saprà.",
+		"si appoggia all'indietro a braccia conserte, con l'espressione serena di chi l'ha fatta franca.",
+	},
+	["cls.rogue.muse.w29.brag.036"] = {
+		"rigira una moneta d'argento più e più volte, con l'aria di chi discute tra sé su quale sciocchezza comprarci.",
+		"guarda una moneta con la voglia colpevole di chi sta per sprecarla in qualcosa di grazioso.",
+	},
+	["cls.rogue.muse.w29.brag.037"] = {
+		"Un applauso sarebbe gradito. Basterà il silenzio. Basta sempre.",
+		"Lavoro splendido. Qualcuno dovrebbe dirlo. Va bene, lo dico io.",
+	},
+	["cls.rogue.muse.w29.brag.038"] = {
+		"Spendere o perdere. Io scelgo sempre spendere.",
+		"Le monete in tasca sono sfortuna che aspetta. È ora di comprare qualcosa.",
+	},
+	["cls.rogue.muse.w29.brag.039"] = {
+		"Ormai un cenno di certi portinai mi apre stanze che ad altri costano una fortuna. Quel cenno me lo sono guadagnato, e mi riempie di un orgoglio infantile.",
+		"Il mio nome, quello vero, ormai si sussurra in qualche retrobottega. Ci è voluto parecchio. Vorrei sentirlo pronunciare ad alta voce una volta sola, ma questo è il prezzo.",
+	},
+	["cls.rogue.muse.w29.brag.040"] = {
+		"Adesso posso permettermi cose belle, e ho scoperto che non le desidero granché. Una scoperta deludente, su se stessi.",
+		"Finalmente ho abbastanza monete per qualunque cosa sugli scaffali di un mercante. Guardo tutto, e compro un paio di calze. L'abitudine è più forte della ricchezza.",
+	},
+	["cls.rogue.muse.w29.brag.041"] = {
+		"Sono ancora agli inizi del mestiere, e la mia faccia annoiata è già eccellente. C'è chi non ci arriva mai.",
+		"Non so ancora molto. Ma so dare l'impressione di non sapere niente, e a quanto pare è già metà del lavoro.",
+	},
+	["cls.rogue.muse.w29.code.001"] = {
+		"Nel mestiere tutti giurano sul codice, e non ce ne sono due che lo recitino allo stesso modo. Più che una legge, è una diceria educata.",
+		"Chiedi a dieci ladri cosa dice il codice e ne avrai dieci, ciascuno cucito su misura per chi lo racconta.",
+		"Il codice è l'unica legge su cui i ladri vanno tutti d'accordo, a patto che nessuno pretenda di metterla nero su bianco.",
+	},
+	["cls.rogue.muse.w29.code.002"] = {
+		"Un pollo che qualcun altro sta già lavorando è suo, finché non se ne va. Mettersi in mezzo non è furbizia: è il modo per farsi prendere in due invece che in uno.",
+		"Se un altro paio di mani è arrivato prima, quel pollo è suo. Sgomitare è la via più rapida per dividere una cella.",
+	},
+	["cls.rogue.muse.w29.code.003"] = {
+		"Un ricettatore che non tratta ti ha già venduto a qualcuno. Tratta tu, e vattene da un'altra porta.",
+		"Quando un ricettatore accetta il primo prezzo che dico, smetto di sorridere e mi chiedo chi altro ci sia nel retrobottega.",
+	},
+	["cls.rogue.muse.w29.code.004"] = {
+		"I ricettatori pesano chi vende prima della merce. Una mano nervosa prende un terzo del valore; una annoiata, la metà.",
+		"La merce conta meno della faccia dall'altra parte del banco. Se sembri aver bisogno di soldi, i soldi si rimpiccioliscono.",
+	},
+	["cls.rogue.muse.w29.code.005"] = {
+		"Un buon ricettatore non chiede mai da dove viene una cosa. Chiede solo quanta gente la sta cercando.",
+		"Da dove viene, al ricettatore non interessa. Chi la rivuole indietro, invece, gli interessa eccome.",
+	},
+	["cls.rogue.muse.w29.code.006"] = {
+		"Una voce perde metà del suo prezzo ogni volta che cambia mano. O la compri dalla prima bocca, o lasci perdere.",
+		"Alla terza volta che lo raccontano, un segreto è solo pettegolezzo, e il pettegolezzo te lo regalano con la birra.",
+		"Gli informatori vendono roba fresca, non la verità. Quella la verifichi tu, dopo, a spese tue.",
+	},
+	["cls.rogue.muse.w29.code.007"] = {
+		"Il nome è l'unica cosa del mestiere che nessuno può sfilarmi. Posso solo lasciarlo cadere io, e una volta caduto non si pulisce più.",
+		"Le monete vanno e vengono. Un nome pulito nelle orecchie giuste si costruisce lentamente, un lavoro dopo l'altro, e si spende con una parola di troppo.",
+		"Una fortuna posso perderla e rifarmela. Se perdo il nome negli ambienti giusti, niente di quel che guadagno basterà a ricomprarlo.",
+	},
+	["cls.rogue.muse.w29.code.008"] = {
+		"Mi hanno chiamato in mille modi, in mille posti. Il trucco è rispondere a quello giusto senza alzare la testa troppo in fretta.",
+		"I nomi sono come i mantelli: ne tengo qualcuno, e quello buono non lo metto mai per lavorare.",
+	},
+	["cls.rogue.muse.w29.code.009"] = {
+		"Chi ti vende non è mai uno sconosciuto. È sempre qualcuno che hai pagato abbastanza da potersi permettere di scegliere.",
+		"In questo mestiere il tradimento di rado arriva dai nemici. I nemici non sanno abbastanza da valere una mazzetta.",
+		"Ogni tradimento del mestiere di cui ho sentito parlare aveva la stessa forma: il più vicino, il prezzo più alto, la scusa già pronta.",
+	},
+	["cls.rogue.muse.w29.code.010"] = {
+		"La lealtà, nel mestiere, non è affetto. È un'abitudine che due persone mantengono perché romperla costerebbe a entrambe.",
+		"Chiamala lealtà, se vuoi. Di solito sono due persone che hanno capito che l'altra sa troppo.",
+		"Quella che fra ladri passa per lealtà è soprattutto un attento equilibrio fra ciò che ciascuno potrebbe raccontare.",
+	},
+	["cls.rogue.muse.w29.code.011"] = {
+		"La parola più difficile del mestiere è no, detta con tanta cortesia che il cliente non ci senta dentro né una minaccia né un prezzo.",
+		"Rifiutare un lavoro è un'arte a parte. Troppo secco, e si offendono; troppo morbido, e pensano che tu stia trattando.",
+		"No, grazie, e un sorriso, e niente che resti sospeso e suoni come «per qualcosa in più».",
+	},
+	["cls.rogue.muse.w29.code.012"] = {
+		"Quando la paga è troppo buona, ti stanno pagando anche per qualcosa che nessuno ti ha ancora detto.",
+		"I clienti generosi mi spaventano. Nessuno paga di più per la parte facile.",
+	},
+	["cls.rogue.muse.w29.code.013"] = {
+		"«Basta un piccolo spavento», dice il cliente, come se la paura si dosasse a cucchiaini. Non succede mai, e quello che trabocca non lo paga lui.",
+		"Il piccolo spavento è il lavoro che i clienti credono gratis. La paura non resta mai della misura che hai ordinato.",
+	},
+	["cls.rogue.muse.w29.code.014"] = {
+		"Mai prendere da chi ha meno di te. È la regola che tutto il mestiere cita e che metà rispetta. Io cerco di stare nella metà giusta.",
+		"Tanti, nel mestiere, giurano di non derubare mai i poveri. Qualcuno lo pensa davvero. Mi piacerebbe essere contato fra quelli.",
+	},
+	["cls.rogue.muse.w29.code.015"] = {
+		"Una regola che vale la pena rispettare: mai rubare al cuoco. Le cucine si ricordano, e decidono loro cosa finisce nel tuo stufato.",
+		"Deruba un signore, se proprio devi. Un cuoco mai. Il signore ti manda le guardie; il cuoco, la cena.",
+	},
+	["cls.rogue.muse.w29.code.016"] = {
+		"Dicono che chi viene mandato da Ravenholdt non bussa e non tratta. Non ho nessuna voglia di scoprire se è vero.",
+		"Ravenholdt, sussurrano i veterani, tiene un suo registro di chi ha mancato alla parola. Preferisco non comparirci.",
+	},
+	["cls.rogue.muse.w29.code.017"] = {
+		"Quelli della Defias Brotherhood portano le maschere rosse come una divisa. Una banda che si veste tutta uguale ha dimenticato che il mestiere consiste nel non farsi notare.",
+		"Fazzoletti rossi tutti uguali, la Defias Brotherhood. Molto leali, molto coraggiosi, e facilissimi da descrivere a un magistrato.",
+	},
+	["cls.rogue.muse.w29.code.018"] = {
+		"Quelli di SI:7 servono la corona degli umani, e il loro codice ha un sigillo sopra. Non so decidere se questo lo renda più forte o soltanto più educato.",
+		"Le mani silenziose della corona, SI:7. Lo stesso mestiere di tutti gli altri, ma con una pensione e qualcuno a cui rendere conto.",
+	},
+	["cls.rogue.muse.w29.code.019"] = {
+		"Nel Cleft of Shadow nessuno ti chiede cosa facevi prima di scendere quei gradini. Ti chiedono cosa sai fare adesso, e mentre rispondi ti guardano le mani.",
+		"Agli istruttori del Cleft importa poco dove un furfante abbia imparato a fare silenzio. Conta solo che il silenzio regga.",
+	},
+	["cls.rogue.muse.w29.code.020"] = {
+		"Si dice che certi del mestiere lascino segni di gesso accanto alle porte, gli uni per gli altri: cane cattivo, gente generosa, casa da lasciar stare. Io non mi fido di un segno che non ho fatto io.",
+		"Graffi su uno stipite che a una guardia non dicono niente. Se le storie sono vere, qualcuno del mestiere parla ancora così. Li leggo, e poi controllo lo stesso.",
+	},
+	["cls.rogue.muse.w29.code.021"] = {
+		"Mai parlare di lavoro davanti a un oste. Metà di loro vende alle guardie, e l'altra metà a chi vende alle guardie.",
+		"L'oste sente tutto e non deve il silenzio a nessuno. Ordina, paga, e le chiacchiere interessanti tienile per un posto senza spillatrice.",
+	},
+	["cls.rogue.muse.w29.code.022"] = {
+		"Il giuramento di un ladro non pesa niente. Una stretta di mano con una moneta premuta fra i palmi pesa esattamente quella moneta: almeno è un numero.",
+		"Giura quanto vuoi. Crederò all'argento che hai in mano prima che alle parole che hai in bocca.",
+	},
+	["cls.rogue.muse.w29.code.023"] = {
+		"Il ladro che si vanta è il ladro il cui nome viene venduto per primo. Le storie viaggiano, e la strada per il corpo di guardia la conoscono bene.",
+		"Vantati in una taverna e qualcuno avrà trovato chi lo compra prima che tu abbia finito il boccale.",
+	},
+	["cls.rogue.muse.w29.code.024"] = {
+		"Un ladro onesto non è una barzelletta. È una cornice strettissima: mantenere ogni promessa, aprire ogni serratura, e non confondere mai le due cose.",
+		"Mantengo la parola e prendo ciò che non è mio. La gente trova strana la coppia. A me è sempre sembrata naturale.",
+	},
+	["cls.rogue.muse.w29.code.025"] = {
+		"L'informatore delle guardie mangia bene e dorme male. Tutti nel mestiere ne sanno nominare uno, e nessuno gli sta vicino.",
+		"C'è sempre qualcuno che vende nomi alla ronda. Lo riconosci dal vuoto che ha intorno in una sala affollata.",
+	},
+	["cls.rogue.muse.w29.code.026"] = {
+		"Il bottino si divide su un tavolo scoperto, con le maniche rimboccate. Non perché qualcuno sia un baro. Perché lo sono tutti.",
+		"Le parti si contano sotto gli occhi di tutti, palmi aperti. Il sospetto costa meno di una lite, e salva l'amicizia.",
+	},
+	["cls.rogue.muse.w29.code.027"] = {
+		"Fidati dell'avidità di un socio, non del suo cuore. L'avidità si misura; il cuore cambia idea senza avvisare.",
+		"Mi piace un socio che vuole soldi. Volere soldi è onesto e costante. Sono quelli che vogliono altro a preoccuparmi.",
+		"L'avidità è il socio più affidabile del mestiere. Vuole sempre la stessa cosa e non finge mai il contrario.",
+	},
+	["cls.rogue.muse.w29.code.028"] = {
+		"Se ti prendono: non sai niente, non hai mai visto nessuno, e ti chiami col primo nome noioso che ti viene in mente.",
+		"Se mi prendono, sono qualcuno di passaggio, con poca memoria e nessun amico. Una parte che provo più spesso di quanto vorrei.",
+	},
+	["cls.rogue.muse.w29.code.029"] = {
+		"Se un pollo è gentile con me prima che io abbia fatto qualcosa, lo lascio andare. Non è una regola del mestiere. È una mia, e ogni tanto mi costa.",
+		"Salto quelli che dividono il pane senza che glielo chieda. Pessimo affare, probabilmente. Ma dormo meglio.",
+	},
+	["cls.rogue.muse.w29.code.030"] = {
+		"I colpi convenuti cambiano spesso, e nel mestiere non c'è umiliazione peggiore che bussare quelli vecchi alla porta giusta.",
+		"Tre brevi e uno lungo, o erano due? A chi sta dietro lo spioncino quella pausa piace molto più che a me.",
+	},
+	["cls.rogue.muse.w29.code.031"] = {
+		"Rispettare il codice è facile finché lo rispettano tutti. La prova arriva la prima volta che qualcuno lo infrange a tue spese, e devi decidere se lo rispetti ancora.",
+		"Chiunque sa essere d'onore fra gente d'onore. Conta cosa resta della regola dopo che qualcuno ti ci ha fregato.",
+	},
+	["cls.rogue.muse.w29.code.032"] = {
+		"Il mestiere non perdona mai. Però dimentica, per un compenso ragionevole.",
+		"Di perdono, nel mestiere, non se ne parla. La memoria, invece, si può comprare a settimane.",
+	},
+	["cls.rogue.muse.w29.code.033"] = {
+		"Il codice non ha giudici né tribunali. Solo una lunga memoria che passa di mano in mano e, prima o poi, ritrova chi l'ha tradito.",
+		"Non c'è nessuno a cui fare appello, nel mestiere. Ci sono soltanto tutti gli altri, che si ricordano.",
+	},
+	["cls.rogue.muse.w29.code.034"] = {
+		"Quando due del mestiere si trovano nella stessa stanza, c'è un solo cenno del capo, e poi più niente, per sempre. È la cosa più educata che conosca.",
+		"Un cenno attraverso una sala affollata, poi nessuno dei due guarda più. Un estraneo la chiamerebbe maleducazione. Nel mestiere vuol dire «buona fortuna, e stammi alla larga».",
+	},
+	["cls.rogue.muse.w29.code.035"] = {
+		"Un biglietto da visita lasciato sul posto è una confessione firmata, solo con una calligrafia più bella.",
+		"Lascia un segno sul luogo e hai fatto il lavoro delle guardie al posto loro. La vanità ha preso più gente del mestiere di qualunque ronda.",
+	},
+	["cls.rogue.muse.w29.code.036"] = {
+		"Il retrobottega di ogni ricettatore ha lo stesso odore: polvere, olio da lampada e ricordi di altri. Non ci resto mai più del tempo della trattativa.",
+		"Scaffali di cose che qualcuno ha amato, in attesa di un compratore che non le amerà. Il retro di un ricettatore è la bottega più triste del mondo.",
+	},
+	["cls.rogue.muse.w29.code.037"] = {
+		"Un ricettatore paga un terzo. Gli altri due sono il prezzo del fatto che nessuno faccia domande, e a dirla tutta è giusto.",
+		"Una moneta su tre. È la tariffa per un compratore con poca memoria.",
+	},
+	["cls.rogue.muse.w29.code.038"] = {
+		"Avere qualcuno che garantisce per te vale più di qualunque moneta. Qualcuno ha messo il suo nome accanto al mio, e se scivolo io, cade con me.",
+		"Quando qualcuno del mestiere dice a uno sconosciuto che sono affidabile, mi sta prestando il suo nome. Intendo restituirglielo intatto.",
+	},
+	["cls.rogue.muse.w29.code.039"] = {
+		"Non garantisco per nessuno che non abbia visto mantenere una promessa che gli costava.",
+		"Garantire per uno sconosciuto? Mostrami una promessa che ha mantenuto quando romperla gli avrebbe reso di più.",
+	},
+	["cls.rogue.muse.w29.code.040"] = {
+		"Ci sono lavori che non accetto a nessun prezzo. L'elenco è breve, e lo tengo breve apposta, perché resti vero.",
+		"Molti, nel mestiere, hanno un confine che dicono di non superare mai. Il mio è tracciato con l'inchiostro, non col gesso, e ho dovuto controllarlo più di una volta.",
+	},
+	["cls.rogue.muse.w29.code.041"] = {
+		"legge due volte un pezzetto di carta, lo impara a memoria, poi lo strappa in strisce troppo piccole per significare qualcosa.",
+		"piega un bigliettino in un quadrato stretto, poi in uno ancora più piccolo, e lo infila in un punto dove nessuna perquisizione arriverebbe per prima.",
+	},
+	["cls.rogue.muse.w29.code.042"] = {
+		"scuote piano la testa verso il nulla, come se provasse un rifiuto cortese per qualcuno che non è ancora arrivato.",
+		"muove le labbra su qualche parola, si ferma, e le riprova con più garbo, come chi si esercita a dire di no.",
+	},
+	["cls.rogue.muse.w29.code.043"] = {
+		"ripete sottovoce un nome, due volte, come si fa per fissare qualcosa in memoria prima che scivoli via.",
+		"pronuncia un nome a mezza voce, una volta sola, e sembra riporlo in qualche cassetto ben custodito.",
+	},
+	["cls.rogue.muse.w29.code.044"] = {
+		"sorride appena fra sé, il sorriso storto e privato di chi ricorda un affare andato molto bene.",
+		"si lascia sfuggire una breve risata sommessa a qualche ricordo, poi si ricompone e scuote la testa, come se lo scherzo fosse costato qualcosa.",
+	},
+	["cls.rogue.muse.w29.code.045"] = {
+		"tira fuori un mozzicone di carboncino e un pezzo di carta, ci resta sopra un momento, poi rimette via tutti e due senza aver scritto niente.",
+		"scrive una sola parola, la guarda, e la cancella col pollice finché sulla carta resta solo una macchia grigia.",
+	},
+	["cls.rogue.muse.w29.code.046"] = {
+		"traccia per terra una breve linea con la punta dello stivale, la studia a lungo e, con intenzione, non la oltrepassa.",
+		"batte due volte lo stivale per terra, come un mercante che chiude un affare, e sembra risolvere qualche questione privata.",
+	},
+	["cls.rogue.muse.w29.code.047"] = {
+		"si porta per un attimo due dita alle labbra, come chi sigilla qualcosa che non verrà ripetuto.",
+		"chiude la bocca su quello che stava per dire, e le parole tornano visibilmente al loro posto.",
+	},
+	["cls.rogue.muse.w29.code.048"] = {
+		"resta immobile un istante a qualche pensiero di passaggio, la mascella serrata, poi lo lascia andare con una piccola alzata di spalle.",
+		"si ferma nel mezzo del nulla, la bocca che si indurisce, poi si scrolla di dosso il nome che {g:gli|le} era passato per la mente.",
+	},
+	["cls.rogue.muse.w29.code.049"] = {
+		"si guarda le mani come per controllare che siano ancora sue e non di chi ha pagato per ultimo.",
+		"guarda a lungo le proprie mani aperte, poi le chiude, a quanto pare soddisfatte di ciò che hanno accettato e di ciò che hanno rifiutato.",
+	},
+	["cls.rogue.muse.w29.code.050"] = {
+		"piega la testa come se sentisse una voce arrivare da lontano, la soppesa, e chiaramente decide che non vale il rame.",
+		"socchiude gli occhi, separando ciò che si sa da ciò che si dice soltanto, come un mercante separa la moneta buona da quella falsa.",
+	},
+	["cls.rogue.muse.w29.debt.001"] = {
+		"Un favore che devo è una porta lasciata aperta in casa mia. Prima o poi qualcuno ci passa.",
+		"Essere in debito è l'unica serratura che non so forzare. Si apre solo dal lato di chi aspetta.",
+		"Ogni debito che porto è una chiave di me, e la tiene in tasca qualcun altro.",
+	},
+	["cls.rogue.muse.w29.debt.002"] = {
+		"Tengo una lista di chi mi deve cosa, e non c'è niente su carta. La carta si può rubare. Lo so bene: ne ho rubata parecchia.",
+		"Niente registri, niente appunti. Ogni debito che mi spetta vive dietro i miei occhi, dove l'unico ladro che può arrivarci è la mia dimenticanza.",
+	},
+	["cls.rogue.muse.w29.debt.003"] = {
+		"Le monete sono per gli estranei. Fra gente del mestiere la vera valuta sono i favori, e il cambio varia senza preavviso.",
+		"Pagare in argento lo sanno fare tutti. Pagami con un favore e capirò che hai intenzione di farti risentire.",
+	},
+	["cls.rogue.muse.w29.debt.004"] = {
+		"Nel mestiere, se paghi un debito in anticipo, il creditore comincia a chiedersi cosa sai che lui non sa.",
+		"Niente preoccupa chi presta quanto essere pagato prima del tempo. Sa di qualcuno che mette in ordine prima di sparire.",
+	},
+	["cls.rogue.muse.w29.debt.005"] = {
+		"Mai lasciare che una persona pericolosa ti debba troppo. C'è chi salda un debito grosso sistemando il creditore.",
+		"Un debito piccolo ti fa un amico. Uno grosso, se te lo deve la persona sbagliata, ti fa un bersaglio, e il bersaglio sei tu.",
+	},
+	["cls.rogue.muse.w29.debt.006"] = {
+		"Le condizioni si dicono, non si scrivono. L'unico contratto firmato, in questo mestiere, è una confessione.",
+		"Metterlo per iscritto? Splendido. Già che ci sono, porto alle guardie anche una mappa?",
+	},
+	["cls.rogue.muse.w29.debt.007"] = {
+		"Il linguaggio dei clienti, tradotto: «discreto» vuol dire che giureranno di non averti mai visto; «urgente», che qualcun altro ha già fallito; «semplice», che nessuno ci ha ancora provato.",
+		"Quando un cliente dice «facile», aggiungo un terzo al prezzo. Quando dice «veloce», la metà. Quando dice «fidati», me ne vado.",
+		"«Niente di pericoloso», dice il cliente, e da qualche parte nella mia testa il prezzo sale come il rintocco di una campana.",
+	},
+	["cls.rogue.muse.w29.debt.008"] = {
+		"Metà prima, metà dopo. I clienti che storcono il naso sulla prima metà lo storcono ancora di più sulla seconda.",
+		"Metà in anticipo, o niente lavoro. Chi discute è chi il resto non l'avrebbe pagato comunque.",
+	},
+	["cls.rogue.muse.w29.debt.009"] = {
+		"Il prezzo di un lavoro ha tre parti: il rischio, la distanza, e la grandezza della bugia che ti racconta il cliente. L'ultima di solito è la più grossa.",
+		"Valuto un lavoro da quanto mi costerà, più quello che il cliente non ha detto, più un tanto per la faccia che ha fatto quando ho chiesto.",
+		"Ogni prezzo che dico è in realtà una domanda: quanto lo vuoi, e quanto mi stai nascondendo?",
+	},
+	["cls.rogue.muse.w29.debt.010"] = {
+		"La discrezione si paga a parte. La crudeltà sulla mia lista non ha prezzo, e i clienti che la vogliono possono cercarsi un'altra lista.",
+		"Faccio pagare il silenzio, la fretta, il pericolo. C'è una cosa sola su cui non metto cifre, e chi la chiede non riceve nessuna cifra.",
+	},
+	["cls.rogue.muse.w29.debt.011"] = {
+		"Tira sul prezzo di un lavoro silenzioso e ne avrai uno rumoroso. È il silenzio la parte che costa.",
+		"Il lavoro a buon mercato fa chiasso. Paghi il silenzio, non il fatto.",
+	},
+	["cls.rogue.muse.w29.debt.012"] = {
+		"I debiti piccoli li pago per primi: lo stalliere che ha guardato altrove, la cuoca che ha messo da parte una scodella. Quelli grossi li ricordano tutti. I piccoli, solo io.",
+		"I creditori grossi ti inseguono. Quelli piccoli smettono semplicemente di sorriderti. Io preferisco tenermi i sorrisi.",
+	},
+	["cls.rogue.muse.w29.debt.013"] = {
+		"Un oste che non fa domande riceve una mancia che non ne fa nemmeno lei.",
+		"La mancia va a chi non chiede. Il silenzio deve sempre guadagnare più della curiosità.",
+	},
+	["cls.rogue.muse.w29.debt.014"] = {
+		"Il debito peggiore è quello senza prezzo: qualcuno mi ha fatto una gentilezza e non ha chiesto niente. Non posso saldarlo, e non posso posarlo.",
+		"Meglio un debito in monete, sempre. Una gentilezza senza niente in cambio mi pesa nello zaino come un sasso che non ho il permesso di buttare.",
+		"Se devi soldi a qualcuno, puoi pagare. Se gli devi una gentilezza, gli appartieni un po' per sempre.",
+	},
+	["cls.rogue.muse.w29.debt.015"] = {
+		"Se sei in debito con la persona sbagliata smetti di appartenerti. Diventi un attrezzo che tengono in un cassetto fino al giorno in cui serve.",
+		"Ogni favore non restituito è un manico da cui qualcuno mi può sollevare.",
+	},
+	["cls.rogue.muse.w29.debt.016"] = {
+		"Un favore grosso lo puoi riscuotere una volta sola. Sprecalo per una sciocchezza e, quando conterà, pagherai il prezzo pieno.",
+		"Meglio un favore messo da parte che uno speso. Ci covo sopra come certa gente cova l'oro.",
+	},
+	["cls.rogue.muse.w29.debt.017"] = {
+		"Anche i favori maturano interessi, come le monete. Il tasso lo decide l'umore del creditore, ed è per questo che gli porto i dolci.",
+		"Un debito d'onore cresce come tutti gli altri. A volte più in fretta, se chi presta ha avuto una brutta settimana.",
+	},
+	["cls.rogue.muse.w29.debt.018"] = {
+		"Un cliente che muore in debito con me lascia una domanda a cui nessun magistrato risponde: il debito finisce nella fossa o passa agli eredi? Non ho mai trovato un modo educato per chiederlo alla vedova.",
+		"La morte salda un sacco di debiti. Peccato che non siano mai quelli verso di me.",
+	},
+	["cls.rogue.muse.w29.debt.019"] = {
+		"Non dovere niente a nessuno e non avere crediti con nessuno: è la leggerezza più grande che conosca. Dura sempre poco, e non so mai bene cosa farmene.",
+		"Conti puliti, niente dovuto né da una parte né dall'altra. È come uno zaino svuotato di tutto il peso, e stranamente come non essere di nessuno.",
+	},
+	["cls.rogue.muse.w29.debt.020"] = {
+		"Condonare un debito è la cosa più crudele che posso fare a certa gente. Passano il resto dei loro giorni a chiedersi cosa vorrò in cambio.",
+		"Di' a qualcuno che non ti deve più niente e guardagli la faccia. Gratitudine per un istante, poi una lunga occhiata inquieta alla porta.",
+	},
+	["cls.rogue.muse.w29.debt.021"] = {
+		"Riscuotere debiti ti insegna che al mondo esistono solo sei scuse, e ognuno crede che la sua sia nuova.",
+		"Si è rotta la ruota del carro, il cugino si è ammalato, i soldi stanno arrivando. Le ho sentite tutte, spesso dalla stessa bocca.",
+	},
+	["cls.rogue.muse.w29.debt.022"] = {
+		"Un cliente che paga in gioielli sta pagando in guai. Erano di qualcuno, e quel qualcuno li sta cercando.",
+		"Le monete dimenticano dove sono state. Anelli e spille ricordano tutto, e parlano al primo ricettatore che li guarda di sbieco.",
+	},
+	["cls.rogue.muse.w29.debt.023"] = {
+		"Certi clienti pagano in informazioni anziché in monete. Pesano meno da portare, ma vanno a male più in fretta del latte.",
+		"Mi hanno pagato con un segreto. Va bene. Adesso ho qualcosa da vendere prima che vada a male, e qualcuno che preferirebbe di no.",
+	},
+	["cls.rogue.muse.w29.debt.024"] = {
+		"I ricettatori amano raccontare di un'antica usanza: una moneta tagliata in due, una metà consegnata con il favore, l'altra mostrata al momento di riscuoterlo. Bella storia. Non l'ho mai vista fare, e la mia metà la terrei comunque.",
+		"Mezza moneta come promessa, dicono i veterani: si accostano le due metà e il debito va saldato. Romantico, finché non si presenta uno che non hai mai visto con l'altra metà in mano.",
+	},
+	["cls.rogue.muse.w29.debt.025"] = {
+		"«E che nessuno si faccia male», aggiunge il cliente, come fosse un dettaglio. È la clausola più cara che esista, e nessuno si offre mai di pagarla.",
+		"Ai clienti piace aggiungere in fondo «senza feriti», gratis. Rispettarla mi costa più di tutto il resto del lavoro messo insieme.",
+	},
+	["cls.rogue.muse.w29.debt.026"] = {
+		"Mai accettare «e tutto quello che trovi» come parte del compenso. Quel tutto il resto è sempre la cosa per cui ti impiccano.",
+		"«Tieniti pure quello che trovi», dicono. Gentili. Di solito è proprio il pezzo con lo stemma di famiglia sopra.",
+	},
+	["cls.rogue.muse.w29.debt.027"] = {
+		"Pensavo che tutti avessero un prezzo. Adesso penso che tutti abbiano un prezzo e una lista di cose che farebbero per quel prezzo, ed è la lista che cambia.",
+		"Quello che farei per abbastanza monete è una lista che ricontrollo ogni tanto, come si guarda una ferita. Ogni volta è un sollievo trovarla uguale.",
+	},
+	["cls.rogue.muse.w29.debt.028"] = {
+		"L'informatore si paga dopo, mai prima, e sempre un po' più del pattuito. Quel di più è ciò che lo porta alla mia porta invece che a quella di un altro.",
+		"Un rame oltre il prezzo compra il ricordo della mia faccia nella testa di un informatore. È la lealtà più a buon mercato che ci sia.",
+	},
+	["cls.rogue.muse.w29.debt.029"] = {
+		"Il mestiere ha un prezzo per quasi tutto. Per una vita tirata fuori dai guai non ne ha, ed è per questo che quei debiti non si saldano mai: si portano.",
+		"Qualcuno ti tira fuori da un brutto guaio, e da quel momento dentro di te c'è una porta che è sua. Nessun listino del mestiere la copre.",
+	},
+	["cls.rogue.muse.w29.debt.030"] = {
+		"Una guardia che mi deve qualche spicciolo vale dieci che non mi devono niente. Non per quello che farà. Per quello che all'improvviso non noterà.",
+		"Presta qualche moneta d'argento a una guardia e dimentica di chiederla indietro. Scoprirai che è diventata miope proprio dalla parte giusta.",
+	},
+	["cls.rogue.muse.w29.debt.031"] = {
+		"Quasi tutti i guinzagli del mestiere sono fatti di dadi. Indebitati con una bisca e farai lavori che avevi giurato di non toccare mai.",
+		"Con la gente del mestiere non gioco a dadi. Perdere monete va bene. Perderle con qualcuno che preferirebbe farsi pagare in favori, no.",
+	},
+	["cls.rogue.muse.w29.debt.032"] = {
+		"Ogni lavoro ha un momento in cui me ne vado e mi tengo l'anticipo. Decido dov'è prima di cominciare, perché dopo mi metterei solo a discutere.",
+		"Prima di qualunque lavoro scelgo il punto oltre il quale lascio perdere, soldi o non soldi. Deciderlo dopo vuol dire deciderlo con l'avidità nella stanza.",
+	},
+	["cls.rogue.muse.w29.debt.033"] = {
+		"I nobili pagano in promesse e fanno la faccia offesa se chiedi monete. Prendi le monete. Le promesse nel borsello non ci stanno.",
+		"La parola di un signore vale, dicono. Il suo argento vale di più, e non ha bisogno di un araldo che garantisca per lui.",
+	},
+	["cls.rogue.muse.w29.debt.034"] = {
+		"Nel mestiere non si rimborsa niente. Un lavoro andato storto si ripaga in favori, piano piano, con gli interessi e il muso lungo.",
+		"Un lavoro fatto male non si può disfare, solo restare un debito. Preferisco perdere le monete che passare una stagione a scontare una scusa.",
+	},
+	["cls.rogue.muse.w29.debt.035"] = {
+		"Un cliente che paga in ritardo sta controllando se verrò a chiedere. Vengo sempre, con educazione, all'ora che meno si aspetta.",
+		"I soldi in ritardo sono una domanda. La risposta dev'essere puntuale, cortese, e ferma davanti alla sua porta.",
+	},
+	["cls.rogue.muse.w29.debt.036"] = {
+		"Certi debiti si pagano col silenzio: tengo un segreto per qualcuno, e ogni giorno che non lo racconto è una moneta nella sua mano.",
+		"Ci sono cose che so e che non venderò mai. Non è virtù. È un debito, pagato a rate di bocca chiusa.",
+	},
+	["cls.rogue.muse.w29.debt.037"] = {
+		"divide un mucchietto di monete in pile uguali, poi le riconta una per una, a voce alta, davanti a un pubblico che non c'è.",
+		"separa qualche moneta in due pile ordinate, aggrotta la fronte e sposta un solo rame dall'una all'altra.",
+	},
+	["cls.rogue.muse.w29.debt.038"] = {
+		"passa l'unghia del pollice su una fila di tacche minuscole all'interno della cintura, come se leggesse una lista di nomi che conosce solo {g:lui|lei}.",
+		"sfiora una piccola tacca su una cinghia, poi un'altra, muovendo le labbra senza suono, come chi ripassa vecchi conti.",
+	},
+	["cls.rogue.muse.w29.debt.039"] = {
+		"mormora a nessuno in particolare una breve lista di nomi e cifre, annuendo a ciascuno come per spuntarlo.",
+		"fa un lieve cenno al vuoto, come se un debitore avesse appena fatto una promessa degna di essere ascoltata.",
+	},
+	["cls.rogue.muse.w29.debt.040"] = {
+		"rigira una sola moneta fra pollice e indice, studiandone le due facce come se una delle due {g:gli|le} dovesse qualcosa.",
+		"infila una moneta piccola e consumata in una tasca interna, lontano dalle altre, e batte una volta la mano sul punto, come si fa con una promessa.",
+	},
+	["cls.rogue.muse.w29.debt.041"] = {
+		"morde appena il bordo di una moneta, osserva il segno, e pare concludere che almeno qualcuno è stato onesto.",
+		"fa tintinnare una moneta d'argento contro un'unghia e ne ascolta il suono con la pazienza di un usuraio.",
+	},
+	["cls.rogue.muse.w29.debt.042"] = {
+		"separa una moneta dalle altre con la punta di un dito, come se venisse da un posto con cui non è bene mescolarla.",
+		"tiene due sacchetti, e lascia cadere una moneta nel più piccolo con una cura che il più grande non riceve mai.",
+	},
+	["cls.rogue.muse.w29.debt.043"] = {
+		"soppesa un sacchetto sul palmo aperto, dice una cifra a nessuno, poi conta le monete e annuisce: la stima era giusta.",
+		"solleva un sacchetto, aggrotta la fronte, lo solleva di nuovo e ci guarda dentro con l'aria di chi sospetta un resto sbagliato.",
+	},
+	["cls.rogue.muse.w29.debt.044"] = {
+		"fa un piccolo nodo in un cordino che non sembra servire a niente, poi passa il pollice su tutti i nodi che ci sono già.",
+		"aggiunge un nodo a una cordicella sfilacciata che ne è piena e la mette via senza spiegazioni.",
+	},
+	["cls.rogue.muse.w29.debt.045"] = {
+		"mette da parte una pila di monete ordinata, poi un'altra, con la faccia assorta di chi calcola quanto dovrebbe costare un lavoro.",
+		"si batte una moneta contro i denti, lo sguardo lontano: sta chiaramente dando un prezzo a qualcosa che non è ancora successo.",
+	},
+	["cls.rogue.muse.w29.debt.046"] = {
+		"fa scivolare una moneta sotto il bordo di qualcosa lì vicino, come si lascia un pagamento discreto per un favore che nessuno ha visto.",
+		"mette da parte un rame, separato dagli altri, segnato in qualche modo privato come già speso.",
+	},
+	["cls.rogue.muse.w29.debt.047"] = {
+		"conta delle condizioni su tre dita, poi ne piega una quarta con un breve cenno deciso.",
+		"alza un dito, poi due, poi esita sul terzo, mercanteggiando con un cliente invisibile.",
+	},
+	["cls.rogue.muse.w29.debt.048"] = {
+		"liscia sul ginocchio un pezzetto di carta stropicciato, legge le poche parole che ci sono scritte e annuisce, come se dopotutto una promessa fosse stata mantenuta.",
+		"spiega un biglietto pieno di pieghe, aggrotta la fronte su una cifra, e lo ripiega lungo le stesse pieghe stanche.",
+	},
+	["cls.rogue.muse.w29.dwarf.001"] = {
+		"I nani hanno fiuto per l'oro sepolto; i maestri giurano che è nel sangue. Per un ladro è un dono a metà. So dire quale sala nasconde un tesoro, e non riesco mai a smettere di cercare.",
+		"Metti un nano in una stanza sconosciuta e un vecchio istinto si mette a contare il tesoro. Nel mio mestiere, quell'istinto paga l'affitto.",
+		"Per un nano l'oro ronza. Non ad alta voce, ma in un punto dietro gli occhi. Un ladro nanico si limita a seguire il ronzio.",
+	},
+	["cls.rogue.muse.w29.dwarf.002"] = {
+		"L'Explorers' League dissotterra camere perdute e la chiama scienza. Anch'io apro stanze sigillate, e a me nessuno dà una medaglia o un museo.",
+		"Un esploratore e un tombarolo usano la stessa corda, la stessa lanterna e lo stesso piede di porco. La differenza è chi firma il rapporto.",
+		"L'Explorers' League ha un'intera sala piena di ciò che i nani hanno dissotterrato. L'ho attraversata due volte, contando le teche. Interesse puramente professionale.",
+	},
+	["cls.rogue.muse.w29.dwarf.003"] = {
+		"tira giù il corpetto di cuoio sul torace largo da nano e brontola contro le cuciture, tagliate chiaramente per qualcuno più stretto.",
+		"allarga di un buco una fibbia del cuoio, si dà una pacca sulla pancia con dignità nanica e dichiara chiusa la questione.",
+	},
+	["cls.rogue.muse.w29.dwarf.004"] = {
+		"Anche i Dark Iron hanno i loro furtivi, dicono gli esploratori della Searing Gorge. Affrontarne uno sarebbe come forzare una serratura costruita da me.",
+		"Una spia Dark Iron conoscerebbe tutti gli stessi trucchi: il passo morbido del nano sulla pietra, l'orecchio per un sasso smosso. È questo che preoccupa. Non sorprendi chi è fatto come te.",
+	},
+	["cls.rogue.muse.w29.dwarf.005"] = {
+		"Sì, un nano silenzioso. Più raro di una taverna senza birra, e due volte più pericoloso.",
+		"Un nano che non pesta i piedi? Non ditelo in giro. Vorranno studiarmi.",
+		"Stivali morbidi ai piedi di un nano. Ironforge non si è ancora ripresa dallo choc.",
+	},
+	["cls.rogue.muse.w29.dwarf.006"] = {
+		"I minatori di Dun Morogh posano il palmo sulla roccia per sentire chi scende nel tunnel. Ne ho preso l'abitudine. I muri raccontano storie a chiunque li tocchi con garbo.",
+		"La pietra è una pettegola. Appoggiaci una mano e ti racconta di ogni tacco dall'altra parte.",
+		"Della roccia i nani si fidano perché li avverta prima di crollare; io mi fido che mi avverta di chi sta arrivando.",
+	},
+	["cls.rogue.muse.w29.dwarf.007"] = {
+		"La birra scioglie la lingua di un nano più in fretta di qualsiasi moneta. Il trucco è stargli dietro boccale per boccale e ricordarsi comunque quello che ha detto. Non mi riesce mai del tutto.",
+		"Un nano assetato parla. Uno sobrio ascolta. Essere tutti e due insieme, allo stesso tavolo, è il trucco più difficile che conosca.",
+	},
+	["cls.rogue.muse.w29.dwarf.008"] = {
+		"infila una grossa treccia nanica dentro il colletto, dove non può impigliarsi, poi la liscia con la mano come un segreto ben custodito.",
+		"avvolge stretta una treccia e la lega con un laccio scuro invece della solita perla o del fermaglio vistoso, perché non resti niente che luccichi.",
+	},
+	["cls.rogue.muse.w29.dwarf.009"] = {
+		"Re Magni preferirebbe nani onesti, dicono nella Hall of Explorers. Li preferirebbe anche vivi, ed è lì che entra in gioco gente come me: scoprire le cose prima che le cose trovino lui.",
+		"Ogni trono ha i suoi servitori silenziosi. Quello di Magni Bronzebeard non fa eccezione, anche se scommetto che riderebbe a sentirlo dire ad alta voce da un nano.",
+	},
+	["cls.rogue.muse.w29.dwarf.010"] = {
+		"C'è una cocciutaggine di pietra nella carne dei nani. Quando la chiamo, veleni ed emorragie scivolano via per un po', e mi sento come un muro in cui qualcuno si è scordato di fare una porta.",
+		"La pelle di un nano sa farsi dura come il granito quando serve. I ladri degli altri popoli la invidiano più di quanto ammetteranno mai.",
+	},
+	["cls.rogue.muse.w29.dwarf.011"] = {
+		"Un tesoro non è rubato se è perso da abbastanza tempo. È solo archeologia.",
+		"Perso da mille anni, ritrovato da me. A me suona come un salvataggio.",
+		"Chi trova tiene: antica legge nanica. Più antica dell'Explorers' League, quanto meno.",
+	},
+	["cls.rogue.muse.w29.dwarf.012"] = {
+		"Da quando Gnomeregan è caduta, Ironforge ha gnomi in ogni angolo, e gli gnomi notano tutto. Un nano del mio mestiere ha dovuto imparare il silenzio accanto a gente che vede una vite allentata a quaranta passi.",
+		"Tinker Town ronza e sferraglia senza sosta. La copertura migliore di Ironforge, se non ti dispiace un po' di fuliggine.",
+	},
+	["cls.rogue.muse.w29.dwarf.013"] = {
+		"La maggior parte dei nani preferisce aprire una discussione con un fucile a cinquanta passi. Il mio modo è più vicino e più silenzioso, e quando a Ironforge qualcuno lo sente, mi guarda come se avessi rifiutato da bere gratis.",
+		"Un fucile nanico saluta tutta la valle. Io preferisco i saluti che restano tra due persone.",
+	},
+	["cls.rogue.muse.w29.dwarf.014"] = {
+		"I muratori nanici lasciano una fessura sottile come un capello attorno a ogni pannello segreto, e un ladro nanico impara a cercarla col pollice. Non riesco a passare accanto a un bel muro senza saggiarlo.",
+		"Nessun nano costruisce una camera blindata senza un secondo ingresso, dicono gli apprendisti muratori. Trovarlo è il mio genere di compito.",
+	},
+	["cls.rogue.muse.w29.dwarf.015"] = {
+		"I nani sono fatti per piantare i piedi, non per sollevarli. Insegnare ai miei stivali a posarsi con dolcezza mi ha preso più tempo di qualunque trucco imparato con una serratura.",
+		"Ogni nano cammina come se il terreno gli dovesse dei soldi. Disimparare quel passo è stato il primo lavoro che mi ha dato il mestiere.",
+		"Un nano in punta di piedi è uno spettacolo di cui i maestri della Forlorn Cavern non si stancano mai di ridere. Gliene ho dato parecchio, di cui ridere.",
+	},
+	["cls.rogue.muse.w29.dwarf.016"] = {
+		"solleva una piccola gemma e la fa girare piano, giudicandone taglio e limpidezza con l'occhio socchiuso di un nano che ha stimato moltissime pietre, lecitamente o no.",
+		"alita su una piccola gemma, la lucida sulla manica e se la porta all'occhio, borbottando una stima da gioielliere nanico.",
+	},
+	["cls.rogue.muse.w29.dwarf.017"] = {
+		"Le trappole di Uldaman le hanno piazzate mani più antiche di qualunque nano, dicono gli scavatori. Un ladro non può non ammirare una trappola che funziona ancora dopo tutto quel tempo.",
+		"Le porte dei titani a Uldaman, si dice, si chiudono ancora addosso a chi è tanto sciocco da precipitarsi. Mi piacerebbe conoscere chi le ha progettate. Per poco, e a distanza di sicurezza.",
+	},
+	["cls.rogue.muse.w29.dwarf.018"] = {
+		"La storia dei nani è un lungo elenco di porte chiuse alle spalle: sale abbandonate, camere sigillate, gallerie fatte crollare apposta. Un ladro nanico le porte le apre. Certi giorni mi chiedo se non sia una specie di ribellione.",
+		"I nani sigillano ciò che non possono difendere e giurano che un giorno verranno a riprenderlo. Io sono di quelli che ci vanno prima.",
+	},
+	["cls.rogue.muse.w29.dwarf.019"] = {
+		"L'oro pesa più di quanto sembri. Chiedetelo a un nano che ha dovuto scappare con le tasche piene.",
+		"Mai fidarsi di un nano che dice di non tenere all'oro. E nemmeno di me, badate.",
+	},
+	["cls.rogue.muse.w29.dwarf.020"] = {
+		"allarga le dita tozze da nano, poi le fa lavorare in un esercizio lento e meticoloso: la prova che mani fatte per il martello possono imparare la delicatezza.",
+		"stringe e riapre un pugno largo con estrema calma, come per convincere una mano da minatore a fare un lavoro da gioielliere.",
+	},
+	["cls.rogue.muse.w29.dwarf.021"] = {
+		"Le serrature naniche sono lavoro onesto: pesanti, testarde, senza trucchi. Quelle gnomesche ti ridono in faccia. Potendo scegliere, prendo sempre la serratura nanica.",
+		"Una serratura Bronzebeard combatte come chi l'ha fatta: di petto, senza sorprese, testarda da morire. La rispetto come rispetterei una vecchia guardia coriacea.",
+	},
+	["cls.rogue.muse.w29.dwarf.022"] = {
+		"La parola di un nano dovrebbe essere di pietra. La mia somiglia più all'argilla: tiene la forma, finché nessuno ci si appoggia.",
+		"Ironforge dà gran valore alla parola data e mantenuta. Io la mia la do con parsimonia, che per un ladro è il modo più vicino di mantenerla.",
+	},
+	["cls.rogue.muse.w29.dwarf.023"] = {
+		"si ferma ad annusare, breve e secco, come fanno i minatori nanici per saggiare il grisù in una galleria, e pare accontentarsi di quello che riferisce il naso.",
+		"arriccia il naso largo per qualcosa, annusa due volte e si rilassa: qualunque cosa fosse, un naso nanico l'ha giudicata innocua.",
+	},
+	["cls.rogue.muse.w29.forsaken.001"] = {
+		"Prima della pestilenza, Lordaeron aveva i suoi tagliaborse e i suoi scassinatori come ogni regno. Alcuni ora sono Reietti, e le vecchie abitudini sono uscite dalla tomba insieme a loro.",
+		"Ladri, soldati, fornai, scrivani: un tempo i Reietti erano tutto questo. Qualunque cosa fossi, le mie mani sembrano essersi guadagnate da vivere con qualcosa di svelto.",
+	},
+	["cls.rogue.muse.w29.forsaken.002"] = {
+		"Niente fiato da trattenere, niente cuore da calmare. I vivi passano anni a imparare un'immobilità che io ho avuto gratis il giorno della mia morte.",
+		"Un furfante vivo lotta con i propri polmoni per restare immobile. Nel mio petto non c'è niente che voglia qualcosa. Lo ammetto, non è leale.",
+		"Ai vivi l'immobilità costa fatica. Per me è lo stato di riposo. A richiedere impegno, semmai, è l'agitarmi.",
+	},
+	["cls.rogue.muse.w29.forsaken.003"] = {
+		"Mi stendo tra i caduti e divento uno in più. Nessun petto che si alza, nessun battito di palpebre. È l'unico travestimento che nessuno abbia mai smascherato.",
+		"Dovunque ci siano corpi, un Reietto può nascondersi in piena vista. Basta smettere di muoversi, e in questo i morti sono bravissimi.",
+	},
+	["cls.rogue.muse.w29.forsaken.004"] = {
+		"Le mie fiale sono rozze accanto a ciò che la Royal Apothecary Society distilla sotto Undercity. Per un filo affilato, rozze bastano. Il loro lavoro mira a qualcosa di molto più grande.",
+		"Ogni furfante reietto che compra un veleno a Undercity compra un po' dell'arte degli speziali. Cerco di non chiedermi su cosa l'abbiano provato, prima.",
+	},
+	["cls.rogue.muse.w29.forsaken.005"] = {
+		"Gli speziali tengono il loro vero lavoro dietro porte chiuse, e nel Rogues' Quarter si mormora che sia una pestilenza per rispondere a quella che ci ha uccisi. Io non chiedo. Saperlo farebbe di me un bersaglio.",
+		"Nel Rogues' Quarter di Undercity nessuno chiede agli speziali cosa stiano distillando. Chi l'ha fatto, mormorano, è diventato parte della risposta.",
+	},
+	["cls.rogue.muse.w29.forsaken.006"] = {
+		"Tra la folla, i vivi si allontanano da me. Ottimo per avere spazio, pessimo per confondermi. Un furfante reietto impara a nascondersi dietro guanti, cappuccio e un portamento impeccabile.",
+		"Nessuna folla al mondo inghiotte un cadavere che cammina. Quindi non conto sulla folla: conto sugli angoli e sul desiderio della gente di non guardarmi troppo da vicino.",
+		"Ecco un vantaggio dei Reietti di cui nessuno parla: i vivi non ci vogliono guardare. Metà del mio travestimento è il loro disgusto.",
+	},
+	["cls.rogue.muse.w29.forsaken.007"] = {
+		"Quando sto perfettamente immobile, l'unico rumore che faccio è una giuntura che si assesta. Ho imparato quali, e metto il peso dove tacciono.",
+		"Le ginocchia morte scricchiolano. Non forte, ma abbastanza. Conosco ogni cardine rumoroso di questo corpo come uno scassinatore conosce una casa.",
+	},
+	["cls.rogue.muse.w29.forsaken.008"] = {
+		"preme il pollice su un ginocchio rigido finché non cede con un piccolo schiocco secco, poi lo flette due volte, come per strappargli un po' di silenzio.",
+		"fa ruotare lentamente una caviglia rigida finché la giuntura smette di ticchettare: la manutenzione paziente di un corpo che non si ripara più da solo.",
+	},
+	["cls.rogue.muse.w29.forsaken.009"] = {
+		"Un tempo questi piedi andavano dove li indicava il Lich King. Ora ogni passo prudente è una mia scelta, e li scelgo con grandissima cura.",
+		"Una marionetta non ha bisogno di essere silenziosa: va dove la mandano e basta. Ogni passo muto che faccio adesso è una piccola prova che nessuno tira i fili.",
+		"Mandati, fatti marciare, puntati come frecce: così trattava i morti il Lich King. Io vado solo dove ho scelto, e ci vado in punta di piedi.",
+	},
+	["cls.rogue.muse.w29.forsaken.010"] = {
+		"Lady Sylvanas era una ranger prima di essere una regina, e una ranger conosce il valore dell'esploratore che torna con notizie. La gente della Dama Oscura sa mettere a frutto quelli come me.",
+		"La Regina Banshee un tempo guidava i ranger, nelle foreste degli elfi. Sa quanto valgono dei passi silenziosi, e a Undercity questo rende il mestiere rispettabile.",
+	},
+	["cls.rogue.muse.w29.forsaken.011"] = {
+		"I deathstalker servono la Dama Oscura come suoi occhi a Silverpine e oltre, si dice. Non faccio parte di loro. Guardo comunque come lavorano, e prendo appunti.",
+		"A Undercity tutti conoscono i deathstalker: gli esploratori e le lame di Sylvanas in persona. Sono altri, non io. Ma il loro modo di restare immobili merita un lungo sguardo.",
+	},
+	["cls.rogue.muse.w29.forsaken.012"] = {
+		"Le guardie riesco a ingannarle. I cani sono un'altra faccenda. Per un segugio, un Reietto ha l'odore di una cena che se n'è andata da sola. Di norma evito i canili.",
+		"Ogni cane del mondo sembra capire cosa sono da un campo di distanza. Non c'è olio né unguento che nasconda l'odore della tomba a un naso del genere.",
+		"Una sentinella la supero senza fatica. Un cane da cortile, mai. Sentono su di me l'odore della tomba e lo annunciano a tutta la valle.",
+	},
+	["cls.rogue.muse.w29.forsaken.013"] = {
+		"Undercity è stata costruita nelle cripte e nelle fogne sotto la capitale di Lordaeron. Alcuni Reietti conoscevano quei cunicoli da vivi. Gli altri li hanno imparati da morti.",
+		"Sotto la capitale in rovina si stendono le sale che la mia gente ha fatto sue. Un furfante reietto conosce la strada per scendere meglio di quella per salire, e al mestiere sta bene così.",
+		"Le fogne di Lordaeron, prima della pestilenza, erano un problema di qualcun altro. Ora sono l'ingresso dei Reietti, e ogni furfante di Undercity le impara pietra per pietra.",
+	},
+	["cls.rogue.muse.w29.forsaken.014"] = {
+		"Dicono che i morti non raccontano storie. Io ne racconto un sacco. Solo, mai a te.",
+		"La tomba l'ho già vista, e ne ho preso il silenzio. I clienti pagano di più per entrambe le cose.",
+	},
+	["cls.rogue.muse.w29.forsaken.015"] = {
+		"Nessuna fame durante un lungo appostamento. Niente crampi, niente sete, nessun prurito che non riesca a ignorare. Se i morti fossero pagati a ore, saremmo tutti ricchi.",
+		"La lunga guardia di un furfante vivo finisce quando lo dice lo stomaco. La mia finisce quando finisce il lavoro.",
+	},
+	["cls.rogue.muse.w29.forsaken.016"] = {
+		"Dita fredde: pessima compagnia, ottime per le tasche altrui. Nessuno sente un tocco che non porta calore.",
+		"Una mano viva lascia un po' di calore su tutto ciò che sfiora. La mia non lascia niente. Le tasche non si accorgono dei morti.",
+	},
+	["cls.rogue.muse.w29.forsaken.017"] = {
+		"I Reietti restano sott'acqua molto più a lungo dei vivi, e un furfante della mia gente ne approfitta. Un fiume è un corridoio che nessuno pensa a sorvegliare.",
+		"Le cose vive risalgono per prendere aria. Io me la prendo comoda, là sotto. Il fondo di un lago è un buon posto per aspettare che chi cerca si stanchi.",
+	},
+	["cls.rogue.muse.w29.forsaken.018"] = {
+		"La Scarlet Crusade tiene vedette sulle strade che escono da Tirisfal, a caccia di Reietti. Ho preso gusto a essere la cosa che si sono lasciati sfuggire.",
+		"Le pattuglie scarlatte bruciano ogni Reietto che catturano. Così l'arte di non farsi prendere è meno un passatempo che un modo per tenere le ossa lontane dal fuoco.",
+	},
+	["cls.rogue.muse.w29.forsaken.019"] = {
+		"abbassa lo sguardo a terra, nascondendo sotto la fronte il debole bagliore degli occhi, un'abitudine dei Reietti che preferiscono non farsi notare.",
+		"tiene le palpebre socchiuse, il pallido bagliore degli occhi ridotto a due fessure, come se perfino quella piccola luce fosse troppo da portarsi addosso.",
+	},
+	["cls.rogue.muse.w29.forsaken.020"] = {
+		"I vivi mi temono prima ancora che abbia fatto qualcosa. In un modo strano, mi libera. Non posso deludere chi si aspetta già il peggio.",
+		"Un furfante reietto comincia ogni incontro con i vivi già sotto sospetto. C'è un sollievo in questo: nessuna reputazione da difendere, solo una da far dimenticare.",
+		"I bambini dei vivi scappano quando mi vedono. I genitori vorrebbero poterlo fare. Essere temuti ha i suoi usi in questo mestiere, anche se non era nei miei piani.",
+	},
+	["cls.rogue.muse.w29.forsaken.021"] = {
+		"Polso? Sparito. Fiato? Sparito. Pazienza? Oh, quella ne è rimasta in abbondanza.",
+		"Nessun battito che mi tradisca. Solo le battute.",
+	},
+	["cls.rogue.muse.w29.forsaken.022"] = {
+		"Alcuni Reietti hanno l'osso scoperto alla mascella o al polso. Un furfante della mia gente impara a fasciarlo, non per vergogna, ma perché l'osso cattura la luce come la pelle non faceva mai.",
+		"L'osso scoperto è pallido, e il pallido è il colore peggiore per questo mestiere. Un furfante reietto lo fascia in un panno scuro, orgoglio o no.",
+	},
+	["cls.rogue.muse.w29.forsaken.023"] = {
+		"avvolge una striscia di stoffa pulita intorno a un polso ossuto, stretta e ordinata, perché tra guanto e manica non si veda niente di pallido.",
+		"rimette a posto un lembo di stoffa sopra un tratto pallido di polso, tra guanto e manica, e lo liscia con cura.",
+	},
+	["cls.rogue.muse.w29.forsaken.024"] = {
+		"Le guardie orche mettono mano alle armi quando un Reietto si avvicina troppo in silenzio. Ho preso l'abitudine di strisciare uno stivale lungo la strada, per cortesia verso gli alleati.",
+		"Alleati o no, le sentinelle dell'Orda non sempre mi distinguono al volo dal Flagello. I passi silenziosi non aiutano. Tra amici, faccio apposta un po' di rumore.",
+	},
+	["cls.rogue.muse.w29.forsaken.025"] = {
+		"La vecchia vita torna a brandelli, mai i volti, solo le inezie. Dove una famiglia di Lordaeron nascondeva l'argenteria buona. Come si solleva da fuori il chiavistello di un'imposta.",
+		"I nomi di prima sono spariti. Ricordo invece che a Lordaeron la gente teneva i risparmi sotto il terzo gradino. La morte ha uno strano senso delle priorità.",
+	},
+	["cls.rogue.muse.w29.forsaken.026"] = {
+		"Ogni pattuglia del Flagello nelle Plaguelands cammina come camminavo io: senza pensiero, senza cura, senza un solo passo silenzioso. Le trovo facili da evitare e difficili da perdonare.",
+		"I morti senza mente non hanno mai imparato a essere prudenti. Non ne avevano motivo: niente di loro è mai stato loro da perdere. La prudenza è il mio modo di ricordarmi che la libertà è mia.",
+	},
+	["cls.rogue.muse.w29.forsaken.027"] = {
+		"resta senza battere ciglio per un tempo imbarazzante, poi sbatte le palpebre due volte, apposta, come ricordandosi che i vivi se lo aspettano.",
+		"fissa il vuoto senza un battito di ciglia, poi ne aggiunge uno lento, come un ripensamento, per cortesia verso un eventuale osservatore vivo.",
+	},
+	["cls.rogue.muse.w29.forsaken.028"] = {
+		"Un Reietto con il filo avvelenato conferma ogni paura che i vivi hanno di noi. Ungo l'acciaio comunque. La loro paura non è mai stata un problema mio da risolvere.",
+		"Morte e veleno: per i vivi è un servizio coordinato. Preferirei che lo chiamassero lavoro accurato, ma ho smesso di aspettarlo.",
+	},
+	["cls.rogue.muse.w29.forsaken.029"] = {
+		"Il silenzio della tomba? Lo batto. Quando c'ero dentro io, la tomba sbatacchiava.",
+		"Giunture rigide, mani ferme. La morte si è presa le une e ha risparmiato le altre.",
+	},
+	["cls.rogue.muse.w29.forsaken.030"] = {
+		"Accanto alla Regina Banshee, nel Royal Quarter, sta un demone. Tutti lo vedono; nessuno si fida. Credo che ogni furfante reietto tenga un occhio distratto su quel signore del terrore, non si sa mai.",
+		"Il signore del terrore che serve Sylvanas lo fa per paura, dicono. Qualunque furfante di Undercity sa quanto dura la lealtà della paura, e lo sorveglia di conseguenza.",
+	},
+	["cls.rogue.muse.w29.forsaken.031"] = {
+		"si appoggia alla prima cosa che trova e lascia che il tempo si accumuli, senza turbarsi, con la pazienza senza sforzo di un corpo che non ha più niente con cui spazientirsi.",
+		"scivola in un'immobilità senza fatica, la carne morta che non chiede nulla, come se aspettare fosse ormai lo scopo per cui è fatta.",
+	},
+	["cls.rogue.muse.w29.gaze.001"] = {
+		"Le spalle dicono la verità molto prima della bocca. Una bugia, di solito, sta seduta troppo dritta.",
+		"Sulle spalle non si mente. Sorridere si può sempre, ma chi racconta frottole sta impalato come davanti al sarto.",
+	},
+	["cls.rogue.muse.w29.gaze.002"] = {
+		"Le storie vere hanno dei buchi: la gente scorda i pezzi noiosi. Quando ogni minuto torna, qualcuno ha fatto le prove.",
+		"I ricordi sinceri escono storti, a salti. Quelli lisci e completi li hanno confezionati apposta per me.",
+	},
+	["cls.rogue.muse.w29.gaze.003"] = {
+		"Chi comincia con «sinceramente» mi ha appena indicato la parte da non credere.",
+		"«Ti dirò la verità», fanno. Benissimo: adesso so da dove parte la bugia.",
+	},
+	["cls.rogue.muse.w29.gaze.004"] = {
+		"Quando qualcuno mi ripete la domanda, conto fino a tre fra me. È il tempo che si sta comprando.",
+		"Una domanda rimandata indietro è un piccolo prestito di tempo. Glielo concedo, e guardo come lo spendono.",
+	},
+	["cls.rogue.muse.w29.gaze.005"] = {
+		"Chi mente spesso mi guarda dritto negli occhi. Sono gli onesti a distogliere lo sguardo, imbarazzati dalla domanda.",
+		"Si crede che il bugiardo non regga lo sguardo. Quello esperto lo regge benissimo. A torcersi le mani sono i sinceri.",
+	},
+	["cls.rogue.muse.w29.gaze.006"] = {
+		"Le stanze conservano le liti anche quando la gente se ne va. Basta guardare come sono rimaste le sedie.",
+		"Una tazza a metà, uno sgabello spinto indietro, una porta socchiusa. Una stanza mi racconta com'è andata prima che qualcuno apra bocca.",
+	},
+	["cls.rogue.muse.w29.gaze.007"] = {
+		"Il tavolo più rumoroso non è mai quello pericoloso. Il pericolo ordina acqua e paga con le monete contate.",
+		"Il chiasso è solo chiasso. Io tengo d'occhio chi beve a piccoli sorsi, non lascia mancia e non chiede mai il resto.",
+	},
+	["cls.rogue.muse.w29.gaze.008"] = {
+		"Bambini e cani mi leggono dentro al primo sguardo. Ho smesso di prendermela.",
+		"Ogni mio travestimento va in pezzi davanti a un bambino piccolo, che fissa, indica e ha perfettamente ragione.",
+		"Gli adulti credono alle mie facce. I bambini mi squadrano come se avessi in testa un cappello orribile.",
+	},
+	["cls.rogue.muse.w29.gaze.009"] = {
+		"Una lettera sigillata lasciata su un tavolo è la cosa più difficile del mondo da non leggere. Qualche volta ce l'ho fatta.",
+		"I sigilli di ceralacca sono una specie di sfida. Quasi sempre tiro dritto, ed è tirare dritto la parte faticosa.",
+	},
+	["cls.rogue.muse.w29.gaze.010"] = {
+		"La curiosità mi ha cacciato in più guai dell'avidità. L'avidità, almeno, sa quando è stata pagata.",
+		"L'avidità si ferma a tasche piene. La curiosità non ha tasche, ed è per questo che non mi lascia mai dormire.",
+	},
+	["cls.rogue.muse.w29.gaze.011"] = {
+		"La bugia migliore che conosco è la verità, detta al momento sbagliato alla persona sbagliata, senza battere ciglio.",
+		"Non serve inventare niente. Scegli la cosa vera giusta, dilla dove inganna, e lascia che chi ascolta faccia il resto.",
+	},
+	["cls.rogue.muse.w29.gaze.012"] = {
+		"Ogni bugia va accudita. Se ne racconti troppe passi le giornate a sfamarle, come una stalla piena di cavalli.",
+		"Le bugie sono bestiame. Una si tiene senza fatica; una dozzina va strigliata, e morde se ne scordi il nome.",
+	},
+	["cls.rogue.muse.w29.gaze.013"] = {
+		"Mi fido della gente a piccole dosi, come monete che posso permettermi di perdere.",
+		"La fiducia la do come si dà il resto: contata, poca per volta, e mai le monete grosse per prime.",
+	},
+	["cls.rogue.muse.w29.gaze.014"] = {
+		"I pochi di cui mi fido sono quelli che hanno avuto l'occasione di tradirmi e non si sono nemmeno presi il disturbo.",
+		"Non mi fido delle promesse. Mi fido di chi poteva vendermi e ha scoperto di avere di meglio da fare.",
+	},
+	["cls.rogue.muse.w29.gaze.015"] = {
+		"Quando si fidano di me mi viene l'ansia. Qualcuno resterà deluso, e vorrei sapere prima chi.",
+		"Se qualcuno mi dà fiducia senza che la chieda, comincio a cercare il trucco. Di solito il trucco sono io.",
+	},
+	["cls.rogue.muse.w29.gaze.016"] = {
+		"Ogni tanto mi colgo in fallo: un pollice che tamburella, un sorriso che arriva troppo presto. Fa bene all'umiltà.",
+		"Studio i piccoli segnali di tutti, e brucia accorgermi dei miei. Quando bluffo mi gratto l'orecchio. Spero di averla smessa.",
+	},
+	["cls.rogue.muse.w29.gaze.017"] = {
+		"L'adulazione è la bugia più facile da riconoscere. È solo difficilissimo smettere di godersela.",
+		"Lo so benissimo quando mi lusingano. Tu continua pure.",
+	},
+	["cls.rogue.muse.w29.gaze.018"] = {
+		"La gente di rado mente sulle cose grandi. Mente su quanto ha bevuto, su quanto ha pagato e sulla paura che ha avuto.",
+		"Il vero ritratto lo fanno le bugie piccole. Chiedi a qualcuno quanto gli è costata una cosa e guarda la cifra calare.",
+	},
+	["cls.rogue.muse.w29.gaze.019"] = {
+		"Le persone buone sono le più difficili da leggere. Sotto non c'è niente da trovare, e io continuo a scavare.",
+		"Frugo nella gente onesta in cerca del trucco come cercherei un doppio fondo in un baule. Mi vergogno un po' quando non c'è.",
+	},
+	["cls.rogue.muse.w29.gaze.020"] = {
+		"Tutti vogliono che qualcuno li noti. Dài questo a una persona, anche per finta, e ti racconterà quasi tutto.",
+		"La chiave più rapida per uno sconosciuto è l'attenzione. È una cosa crudele da sapere, e la uso più di quanto vorrei.",
+	},
+	["cls.rogue.muse.w29.gaze.021"] = {
+		"Paura e avidità sono le cose più facili da leggere su una faccia. L'amore è più difficile. L'ho scambiato per entrambe.",
+		"Riconosco chi ha paura a venti passi, e chi è avido a quaranta. L'affetto, invece, lo sbaglio ancora.",
+	},
+	["cls.rogue.muse.w29.gaze.022"] = {
+		"Il primo che ride a una battuta vuole qualcosa da chi l'ha raccontata.",
+		"Anche alle risate si fa la fila. Chi sgomita per passare davanti sta cercando un favore.",
+	},
+	["cls.rogue.muse.w29.gaze.023"] = {
+		"La verità è un attrezzo come un altro. La uso con parsimonia, così funziona ancora quando mi serve davvero.",
+		"Tengo la verità per quando conta. A sprecarla per ogni sciocchezza si smussa, come un filo usato per tagliare lo spago.",
+	},
+	["cls.rogue.muse.w29.gaze.024"] = {
+		"A volte la verità è il travestimento migliore. Nessuno ci crede.",
+		"Di' chiaro e tondo cosa stai facendo. Rideranno, e poi smetteranno di guardarti.",
+	},
+	["cls.rogue.muse.w29.gaze.025"] = {
+		"Mentimi pure, se devi. Ma fallo bene: mi offenderei per una bugia scadente.",
+		"Dài, racconta frottole. Però impegnati un po'.",
+	},
+	["cls.rogue.muse.w29.gaze.026"] = {
+		"Non mi fido di chi si fida di me troppo in fretta.",
+		"Mi credi già? Allora qualcuno qui non stava attento.",
+	},
+	["cls.rogue.muse.w29.gaze.027"] = {
+		"Mentono tutti. La parte interessante è su cosa.",
+		"Certo che menti. Voglio solo sapere a quale pezzo ci tieni.",
+	},
+	["cls.rogue.muse.w29.gaze.028"] = {
+		"Quando qualcosa è nascosto, voglio sapere perché. Il perché, di solito, vale più della cosa.",
+		"Trovare ciò che è stato messo via lo sa fare chiunque. Capire chi l'ha nascosto, e di cosa aveva paura: quello è il premio.",
+	},
+	["cls.rogue.muse.w29.gaze.029"] = {
+		"Preferisco una bugia ben fatta a una verità detta male. Una buona bugia, almeno, rispetta il mio tempo.",
+		"Una verità maldestra ti fa perdere un pomeriggio. Una bugia pulita arriva al punto, e la si può sbrogliare dopo.",
+	},
+	["cls.rogue.muse.w29.gaze.030"] = {
+		"Più imparo a leggere la gente, più fatico a detestarla. Quasi tutte le bugie sono piccole e spaventate.",
+		"Sotto quasi ogni bugia c'è qualcuno che ha paura e cerca di tenersi stretta una cosa piccola e cara.",
+	},
+	["cls.rogue.muse.w29.gaze.031"] = {
+		"rigira un anello consumato fra due dita, leggendone l'usura come altri leggerebbero una lettera.",
+		"osserva a lungo un piccolo ninnolo, come se potesse confessare qualcosa su chi l'ha posseduto.",
+	},
+	["cls.rogue.muse.w29.gaze.032"] = {
+		"ripassa a mente qualche vecchia conversazione, le labbra che si muovono appena nei punti in cui l'altro aveva esitato.",
+		"rivive in silenzio un dialogo ricordato, scandendo senza voce una parola qua e là: i punti dove qualcuno ha taciuto troppo.",
+	},
+	["cls.rogue.muse.w29.gaze.033"] = {
+		"piega la testa davanti a qualche dubbio privato, con l'aria di chi rilegge un contratto fin troppo generoso.",
+		"aggrotta appena la fronte a un pensiero, la faccia di chi si è appena accorto che un'offerta era un po' troppo gentile.",
+	},
+	["cls.rogue.muse.w29.gaze.034"] = {
+		"sorride appena, a nessuno, il sorriso privato di chi ha appena capito chi mentiva, e perché.",
+		"lascia passare sul viso un piccolo sorriso d'intesa, come se un enigma su qualcun altro si fosse finalmente risolto.",
+	},
+	["cls.rogue.muse.w29.gaze.035"] = {
+		"traccia col polpastrello una pianta invisibile sul ginocchio, poi annuisce una volta, con l'aria di chi ha trovato quel che cercava.",
+		"disegna qualcosa sul palmo con la punta di un dito, una porta qui, un angolo là, e poi lo cancella.",
+	},
+	["cls.rogue.muse.w29.gaze.036"] = {
+		"appoggia il mento sul pugno, con l'aria di chi sta decidendo se un amico sia davvero un amico.",
+		"resta immobile, il mento sulla mano, a soppesare una promessa che qualcuno ha fatto un filo troppo in fretta.",
+	},
+	["cls.rogue.muse.w29.gaze.037"] = {
+		"fissa un punto lontano a occhi socchiusi, rimettendo in ordine un volto ricordato finché la bugia non torna.",
+		"strizza gli occhi nel vuoto, chiaramente a rigirarsi un viso nella memoria, in cerca dell'istante in cui l'espressione è scivolata.",
+	},
+	["cls.rogue.muse.w29.gaze.038"] = {
+		"si guarda le mani come se fossero di un estraneo, uno di cui non ha ancora deciso se fidarsi.",
+		"considera per un momento le proprie dita con aria guardinga, come si squadra una nuova conoscenza.",
+	},
+	["cls.rogue.muse.w29.gaze.039"] = {
+		"La gente risponde alla domanda che avrebbe voluto sentirsi fare. Fra quella e la mia c'è lo spazio dove sta il bello.",
+		"Chiedi qualunque cosa e ascolta la sterzata. Quello che aggirano è proprio ciò che vale la pena sapere.",
+	},
+	["cls.rogue.muse.w29.gaze.040"] = {
+		"Le parole più pericolose in qualunque lingua sono «Sarà niente». Ci campo, sul fatto che gli altri le dicano.",
+		"Da qualche parte, in questo momento, una guardia si sta dicendo che era solo il gatto. Benedetta ingenuità.",
+	},
+	["cls.rogue.muse.w29.gnome.001"] = {
+		"Chi è alto guarda sopra uno gnomo come guarda sopra uno sgabello. Sono {g:rimasto|rimasta} in piena vista davanti a stanze intere senza che nessuno mi registrasse come qualcosa di più di un mobile.",
+		"Essere piccoli non è nascondersi. È solo vivere sotto la linea a cui la gente si prende la briga di guardare.",
+		"A un bancone affollato uno gnomo vede soprattutto cinture e borselli, e sente ogni parola detta lassù sopra di loro.",
+	},
+	["cls.rogue.muse.w29.gnome.002"] = {
+		"I grimaldelli comuni sono uncinetti grossolani. I miei li ho limati secondo le tolleranze di Gnomeregan e ci ho aggiunto una levetta minuscola che nessun altro capirebbe. Gli ingegneri non sanno trattenersi.",
+		"Qualsiasi serratura è solo un meccanismo che non ha ancora conosciuto uno gnomo.",
+	},
+	["cls.rogue.muse.w29.gnome.003"] = {
+		"I sopravvissuti di Gnomeregan disegnano ancora i suoi corridoi a memoria sui tovaglioli delle taverne. Uno gnomo del mio mestiere studia quei disegni come un gatto affamato studia la dispensa: un giorno la via d'ingresso conterà.",
+		"Il portone di Gnomeregan ora è dei troggs. Ogni ladro gnomo che conosco ha un'opinione sui condotti di ventilazione.",
+	},
+	["cls.rogue.muse.w29.gnome.004"] = {
+		"Nessuno sospetta dello gnomo. È tutto il piano, dall'inizio alla fine.",
+		"Ai piccoli non si dà mai la colpa. Comodissimo, quando il colpevole è proprio il più basso della stanza.",
+	},
+	["cls.rogue.muse.w29.gnome.005"] = {
+		"regola una vite minuscola di un qualche aggeggio fatto in casa con la punta di un coltello, se lo porta all'occhio e fa un breve cenno di approvazione.",
+		"smonta un piccolo ninnolo a molla, ne allinea i pezzi in bella fila e lo rimonta con un pezzo avanzato, che finisce in tasca senza commenti.",
+	},
+	["cls.rogue.muse.w29.gnome.006"] = {
+		"Gli gnomi sono difficili da trattenere. Corde, reti, mani che afferrano: c'è qualcosa nel modo in cui è fatto uno gnomo che gli permette di divincolarsi. I maestri la chiamano arte della fuga. Io la chiamo non valere la fatica di essere legati.",
+		"Lega uno gnomo e quasi sempre avrai fatto solo un nodo. Sono {g:sgusciato|sgusciata} da legacci che terrebbero fermo un ogre adulto; più che talento, è che c'è ben poco da afferrare.",
+	},
+	["cls.rogue.muse.w29.gnome.007"] = {
+		"Mekkatorque ha avvelenato l'aria della sua stessa città per cacciare i troggs, seguendo il consiglio peggiore mai ascoltato. Un ladro di piani disperati se ne intende. I miei prevedono sempre una via d'uscita; il suo se l'era scordata.",
+		"Mai seguire il consiglio di chi ci guadagna. Gnomeregan l'ha insegnato a ogni gnomo a un prezzo terribile; il mestiere lo insegna più a buon mercato.",
+	},
+	["cls.rogue.muse.w29.gnome.008"] = {
+		"Gli gnomi costruiscono macchine che fischiano, sferragliano e ogni tanto esplodono. Uno gnomo che ama il silenzio si becca occhiate stranissime a qualunque tavolo di Tinker Town.",
+		"Proponi un ingranaggio più silenzioso a un ingegnere di Tinker Town e guardagli la faccia. Per loro il rumore è la prova che la cosa funziona.",
+	},
+	["cls.rogue.muse.w29.gnome.009"] = {
+		"abbassa una piccola lente d'ingrandimento su un occhio, cerca una scheggia sulla punta di un dito e la rialza con uno scatto preciso.",
+		"lucida su un polsino una lente grande quanto un monocolo e la rimette in una tasca cucita, a quanto pare, apposta per lei.",
+	},
+	["cls.rogue.muse.w29.gnome.010"] = {
+		"Una trappola è solo una macchina di cattivo carattere. Gli gnomi parlano a tutte le macchine; io con quelle scontrose uso solo un tono più gentile.",
+		"Molle, scatti, un filo in tensione: i meccanismi non mi hanno mai mentito. Con la gente alta non posso dire lo stesso.",
+		"Ogni trappola l'ha costruita qualcuno che ne andava fiero. Mi piace pensare che lo gnomo che la smaschera faccia un complimento a chi l'ha fatta.",
+	},
+	["cls.rogue.muse.w29.gnome.011"] = {
+		"Mani piccole, tasche piccole, ambizioni enormi.",
+		"In me è tutto compatto. Tranne i piani.",
+	},
+	["cls.rogue.muse.w29.gnome.012"] = {
+		"Tanti gnomi onesti, a Ironforge, si sentono ospiti che devono comportarsi bene. Uno gnomo del mio mestiere lo sente due volte: uno sbaglio, e lo pagano tutti i profughi, in sospetto nanico.",
+		"Un ospite non prende niente dalla tavola di chi lo accoglie. È la regola che rispetto a Ironforge, e la rispetto più di ogni altra.",
+	},
+	["cls.rogue.muse.w29.gnome.013"] = {
+		"I troggs non sono furbi, ma sono tanti, e non dormono mai tutti insieme. Chi progetta una passeggiata silenziosa dentro Gnomeregan deve fare i conti con una folla che non se ne va mai.",
+		"Passare di soppiatto accanto a un trogg è facile. Passare accanto ai quaranta successivi è aritmetica, e gli gnomi adorano l'aritmetica.",
+		"I troggs scavano, i troggs si moltiplicano, i troggs restano. Ogni piano per Gnomeregan che dimentica la terza parte è solo un bel disegno.",
+	},
+	["cls.rogue.muse.w29.gnome.014"] = {
+		"misura un breve tratto di terreno a passi accostati, tallone contro punta, poi mette via la cifra con l'aria di uno gnomo che archivia tutto.",
+		"socchiude gli occhi sullo spazio fra due oggetti, ne stima l'ampiezza ad alta voce in unità gnomesche e ha l'aria compiaciuta di chi sa che uno gnomo ci passa.",
+	},
+	["cls.rogue.muse.w29.gnome.015"] = {
+		"La maggior parte degli gnomi risolve i problemi con una macchina. Uno gnomo ladro è quello che succede quando la macchina sarebbe stata troppo rumorosa.",
+		"Ogni gnomo inventa qualcosa. Io ho inventato un modo di stare dove nessuno guarda, e ne vado più {g:fiero|fiera} che di qualsiasi aggeggio.",
+		"Il metodo gnomesco ha due rami: costruire il congegno, o diventarlo. Io ho preso il secondo.",
+	},
+	["cls.rogue.muse.w29.gnome.016"] = {
+		"Un mechanostrider si annuncia da lontanissimo. Ogni ladro gnomo che conosco ha disegnato un progetto per silenziarlo. Nessuno funziona, per ora.",
+		"Clank, frr, clank. Ingegneria splendida. Inutile per chi spera di arrivare senza farsi annunciare.",
+	},
+	["cls.rogue.muse.w29.gnome.017"] = {
+		"Passare inosservati ha un prezzo. La gente alta parla sopra la testa di uno gnomo, in tutti i sensi. Così ho imparato moltissimo, e ho anche ascoltato un mucchio di insulti.",
+		"La gente dice cose incredibili davanti a uno gnomo, come se statura e udito andassero di pari passo.",
+	},
+	["cls.rogue.muse.w29.gnome.018"] = {
+		"srotola un astuccio di cuoio morbido pieno di attrezzi minuscoli, ognuno nel suo taschino, li conta due volte con la punta di un dito e lo riarrotola con evidente affetto.",
+		"saggia contro il pollice la molla di un minuscolo attrezzo fatto in casa, aggrotta la fronte, la piega di un capello e riprova finché non risponde come si deve.",
+	},
+	["cls.rogue.muse.w29.gnome.019"] = {
+		"Gli gnomi imparano l'ingegneria più in fretta di chiunque, e gli ingegneri fanno cose che fanno bum. Da ladro, quel dono lo spendo soprattutto in cose che fanno clic.",
+		"Metà delle mie tasche contiene attrezzi del mestiere, l'altra metà attrezzi a cui nessuno ha ancora dato un nome. Mi hanno salvato tutte e due.",
+	},
+	["cls.rogue.muse.w29.gnome.020"] = {
+		"Occhio al buco. Io ci passo. Tu no.",
+		"Ogni condotto è una porta, se hai la taglia giusta.",
+	},
+	["cls.rogue.muse.w29.gnome.021"] = {
+		"Quasi tutti i ladri sognano di entrare di nascosto in qualche posto sontuoso. Un ladro gnomo sogna di entrare di nascosto a casa sua.",
+		"Ogni serratura di Gnomeregan l'hanno fatta gnomi per gnomi. Un giorno, forse, un ladro gnomo sarà la chiave migliore che resta a quella città.",
+		"Tengo a mente un elenco delle porte di Gnomeregan, quelle che descrivono i sopravvissuti. È l'unica mappa di casa che ho.",
+	},
+	["cls.rogue.muse.w29.gnome.022"] = {
+		"sfila una mano da un guanto allacciato senza slacciarlo, poi la rimette dentro, come per esercitarsi in vista di un paio di manette.",
+		"ripiega stretta una manina, il pollice infilato sotto, e la studia con occhio professionale, misurandola contro un ceppo immaginario.",
+	},
+	["cls.rogue.muse.w29.gnome.023"] = {
+		"Taglia giusta per entrare, testa giusta per uscire. La seconda conta di più.",
+		"Gli ingegneri di Gnomeregan misurano due volte. I ladri gnomi misurano la porta.",
+	},
+	["cls.rogue.muse.w29.human.001"] = {
+		"Stormwind l'hanno ricostruita scalpellini mai pagati. Metà del mestiere dei Defias è nata da quel conto rimasto aperto, e ogni ladro umano prima o poi ne sente la storia.",
+		"I Defias erano costruttori prima di diventare ladri. Un regno che si scorda di pagare i suoi muratori finisce per ritrovarseli davanti, mascherati, sulla strada per Westfall.",
+	},
+	["cls.rogue.muse.w29.human.002"] = {
+		"Un fazzoletto rosso sul viso, e ogni contadino di Westfall mi prende per un Defias. Ho rinunciato del tutto al rosso. Un colore intero, perso per il mestiere.",
+		"Metti una sciarpa rossa a Elwynn e le guardie portano subito la mano all'elsa. I Defias hanno rovinato un colore perfetto per ogni onesto borseggiatore del regno.",
+	},
+	["cls.rogue.muse.w29.human.003"] = {
+		"Gli umani si accorgono di chi cerca di non farsi notare. I maestri la chiamano una dote della razza. Io la chiamo il motivo per cui mi alleno il doppio in mezzo ai miei simili.",
+		"L'occhio umano s'impiglia in tutto ciò che è fuori posto. Utile quando sono io a guardare; umiliante quando è un altro umano a guardare me.",
+		"Gli umani sono fatti per notare chi stona in una folla, dicono i maestri di Old Town. Un ladro umano passa la vita a cercare di essere quello che sfugge persino agli altri umani.",
+	},
+	["cls.rogue.muse.w29.human.004"] = {
+		"soppesa una moneta d'argento di Stormwind sulla punta di un dito, ne morde appena il bordo e la intasca con l'aria di chi ha già conosciuto monete tosate.",
+		"lancia in aria una moneta d'argento, la riprende di piatto sul dorso della mano e ne percorre il bordo con l'unghia, cercando la limatura lasciata da un tosatore.",
+	},
+	["cls.rogue.muse.w29.human.005"] = {
+		"Gli orchi bruciarono Stormwind nella Prima Guerra. La città risorta l'ha costruita gente che ricordava quali porte avevano tenuto. Un ladro legge quel ricordo in ogni chiavistello pesante.",
+		"Le porte di Stormwind sono più robuste del necessario. Una città saccheggiata una volta non si fida mai più del tutto di un cardine, e non posso darle torto.",
+	},
+	["cls.rogue.muse.w29.human.006"] = {
+		"SI:7 serve la corona, e si dice che non dimentichi mai una faccia. Ottimo per il regno; una seccatura per qualunque umano del mio mestiere che preferirebbe essere dimenticato.",
+		"In Old Town, racconta la gente, SI:7 tiene un elenco. Mi piace pensare di non esserci. Mi piacerebbe ancora di più esserne {g:sicuro|sicura}.",
+	},
+	["cls.rogue.muse.w29.human.007"] = {
+		"Stormwind paga le sue guardie puntuali. Più di quanto abbia mai fatto con i suoi muratori.",
+		"Paghe oneste fanno guardie oneste. Stormwind l'ha imparato a caro prezzo.",
+		"Paga il muratore e ti tieni il regno. Qualcuno dovrebbe scolpirlo sopra il portone.",
+	},
+	["cls.rogue.muse.w29.human.008"] = {
+		"Gli umani raccontano tutto davanti a un boccale in una taverna affollata: debiti, liti, chi ha lasciato la città e perché. A un ladro umano non serve rubare segreti. Basta sedersi vicino al focolare e restare sobri.",
+		"Dai a un umano tre bicchieri e un orecchio comprensivo, e il resto viene da sé. Ho imparato più ai tavoli delle osterie che da qualsiasi buco della serratura.",
+		"Il pettegolezzo umano corre più di qualunque corriere. Io mi limito a mettermi dove passa.",
+	},
+	["cls.rogue.muse.w29.human.009"] = {
+		"Si dice che alcuni Reietti fossero ladri umani di Lordaeron. Stessi trucchi, stessi piccoli segnali nelle mani. Incontrarne uno sarebbe come vedere le mie abitudini andarsene in giro senza di me.",
+		"Anche Lordaeron aveva i suoi tagliaborse, prima della pestilenza. Alcuni lavorano ancora, raccontano, sotto un'altra bandiera e senza più niente da perdere.",
+	},
+	["cls.rogue.muse.w29.human.010"] = {
+		"s'ingobbisce un poco, allenta il colletto e lascia cadere le spalle: in un attimo è il ritratto di un bracciante di Elwynn stanco, mandato a fare una commissione.",
+		"si strofina un po' di polvere su un polsino e assume il passo lento e annoiato di un carrettiere alla fine di un lungo turno.",
+	},
+	["cls.rogue.muse.w29.human.011"] = {
+		"Ogni tanto accendo ancora una candela nella Cattedrale. Non per fortuna. Un ladro umano fa cose che alla Luce potrebbero non piacere, e preferisco che senta prima la mia versione.",
+		"I sacerdoti dicono che la Luce vede tutto. Quasi sempre è un buon motivo per stare attenti. Certe volte è un conforto: qualcuno ha visto anche le parti buone.",
+	},
+	["cls.rogue.muse.w29.human.012"] = {
+		"Il maestro dei ladri di Northshire se ne sta nelle stalle dietro l'abbazia. I monaci fingono di non saperlo. Molto umano.",
+		"Il mestiere lo insegnano in una stalla dietro un'abbazia piena di monaci. Agli umani i contrasti non sono mai dispiaciuti.",
+		"Monaci sul davanti, tagliaborse sul retro. Ecco a voi Northshire.",
+	},
+	["cls.rogue.muse.w29.human.013"] = {
+		"Il Syndicate è fatto di nobili di Alterac che si sono messi a rubare quando gli hanno tolto il regno. Agli umani piace disprezzarli. Li disprezzerei di più se fossero meno bravi.",
+		"Perenolde tradì l'Alleanza nella Seconda Guerra, e ora i suoi eredi guidano il Syndicate. Il tradimento, pare, è l'unica eredità che un nobile umano non sperpera mai.",
+	},
+	["cls.rogue.muse.w29.human.014"] = {
+		"prova un accento di Stormwind, poi uno di Lakeshire, poi la cadenza strascicata di Westfall, borbottando la stessa breve frase finché non sembra di qualcun altro.",
+		"borbotta un saluto con la parlata larga di Redridge, aggrotta la fronte e riprova con le vocali secche di un impiegato di Stormwind.",
+	},
+	["cls.rogue.muse.w29.human.015"] = {
+		"Un umano vuole sempre qualcosa. Terre, titoli, un posto migliore a tavola. Il desiderio è la maniglia da cui afferro la gente; cerco solo di ricordarmi che ne ho una anch'io.",
+		"Ogni umano ha un prezzo, amano dire i ricettatori di Stormwind. Hanno ragione a metà. Certi umani hanno invece un rancore, e un rancore costa meno.",
+	},
+	["cls.rogue.muse.w29.human.016"] = {
+		"Il re è sparito andando a trattare la pace, e la corte di Stormwind va avanti come se un trono si scaldasse da solo. Un ladro umano non può fare a meno di contare chi ci guadagna da una sedia vuota.",
+		"Un trono vuoto è un indovinello del genere che piace al mio mestiere. Qualcuno ci ha guadagnato, quando il re è scomparso. A Stormwind molti del mio stampo se lo chiedono, sottovoce.",
+	},
+	["cls.rogue.muse.w29.human.017"] = {
+		"Lo Stockade è pieno di Defias. Vicini deliziosi, mi dicono. Non ho intenzione di verificare.",
+		"Allo Stockade c'è la lista d'attesa, ormai. Il mio nome non ce lo metto.",
+		"In ogni cella dello Stockade c'è un Defias. Non è una prigione, è una rimpatriata.",
+	},
+	["cls.rogue.muse.w29.human.018"] = {
+		"A una guardia di Stormwind insegnano a cercare guai all'altezza della testa. Gli umani costruiscono in alto e guardano dritto, e intorno alle ginocchia succede un mucchio di cose che nessuno in tabarro vede mai.",
+		"Le guardie della città si addestrano in coppia e spettegolano in coppia. Due guardie che chiacchierano valgono una guardia che guarda, e un umano che conosce Stormwind impara ad aspettare le chiacchiere.",
+	},
+	["cls.rogue.muse.w29.human.019"] = {
+		"Old Town alleva due tipi di ladri umani: quelli che SI:7 assume e quelli a cui SI:7 dà la caccia. Spesso la stessa faccia, a qualche anno di distanza.",
+		"Tra le spie della corona e i Defias, a un ladro umano chiedono spesso da che parte sta. La risposta che lascia aperte più porte, ho scoperto, è un sorriso e nessuna risposta.",
+	},
+	["cls.rogue.muse.w29.human.020"] = {
+		"fa un cenno cortese al nulla, quella gentilezza liscia ed esercitata con cui un umano scivola oltre le domande prima che qualcuno pensi di farle.",
+		"prova un sorriso caldo e aperto, quello che i mercanti di Stormwind offrono da dietro il banco, e lo lascia spegnere appena non serve più.",
+	},
+	["cls.rogue.muse.w29.human.021"] = {
+		"Tre guerre in una sola vita, dicono i veterani, hanno insegnato a ogni casa umana a sprangare le imposte e a tenere un coltello a portata di mano. Metà della prudenza di un ladro è semplice memoria umana.",
+		"La prudenza umana l'hanno pagata le guerre: porte sprangate, argento sepolto, una pietra smossa sopra un nascondiglio in ogni cantina. Il mio mestiere, semplicemente, non ha mai smesso di farci caso.",
+		"Una casa umana ha sempre un nascondiglio sotto il pavimento e un altro che il padrone ha dimenticato. Il mio mestiere vive del secondo.",
+	},
+	["cls.rogue.muse.w29.human.022"] = {
+		"Ogni bambino di Stormwind viene messo in guardia dai borseggiatori. Qualcuno, invece, prende appunti.",
+		"Le madri di Stormwind mettono in guardia i figli da gente come me. Giusto. Lo farei anch'io.",
+	},
+	["cls.rogue.muse.w29.human.023"] = {
+		"si tocca la fronte e il petto con il rapido segno della Luce che mezza Stormwind fa senza pensarci, e sembra vagamente {g:sorpreso|sorpresa} di averlo fatto.",
+		"mormora a mezza voce qualche parola semplice alla Luce, di quelle brevi che gli umani imparano da bambini, poi scaccia il pensiero con un piccolo scatto della testa.",
+	},
+	["cls.rogue.muse.w29.hush.001"] = {
+		"Non bisbigliare. Il bisbiglio sibila, e il sibilo arriva lontano. Parla basso e sordo, piuttosto.",
+		"Basso, non piano. Un borbottio muore dopo un passo; un sussurro attraversa la stanza.",
+	},
+	["cls.rogue.muse.w29.hush.002"] = {
+		"Mai portarsi una mela sul lavoro. Pane sì, formaggio sì. Una mela è una confessione che scrocchia.",
+		"Pane morbido e formaggio discreto. Tutto quel che scricchiola sotto i denti resta a casa.",
+		"Le cose croccanti sono per le scampagnate. Sul lavoro mangio come un topo in dispensa: piano, e niente che faccia crac.",
+	},
+	["cls.rogue.muse.w29.hush.003"] = {
+		"Il rumore più forte in qualunque nascondiglio è la mia stessa deglutizione. Nessun altro la sente. Io non ci credo mai fino in fondo.",
+		"Resta immobile abbastanza a lungo e cominci a sentirti: lo schiocco della lingua, la gola che lavora. Sembra tutto assordante, e non lo è niente.",
+	},
+	["cls.rogue.muse.w29.hush.004"] = {
+		"posa quello che ha in mano prima sulla punta di due dita, poi le sfila da sotto, e l'oggetto si appoggia senza un suono.",
+		"appoggia le cose come altri adagiano un neonato addormentato: piano, con un piccolo indugio immobile alla fine.",
+	},
+	["cls.rogue.muse.w29.hush.005"] = {
+		"La lana sussurra. Il lino fruscia. La tela cerata crepita come un fuoco che attecchisce. Ogni manica che porto l'ho scelta a orecchio.",
+		"Anche la stoffa ha una voce. La lana borbotta appena, il lino raschia, la tela incerata non sta zitta un momento. Io mi vesto ascoltando.",
+		"Prima di fidarmi di una camicia nuova, ci agito le braccia dentro e ascolto. Quasi tutte vengono bocciate.",
+	},
+	["cls.rogue.muse.w29.hush.006"] = {
+		"I grilli sono le sentinelle migliori. Quando ammutoliscono intorno a me, stanno dicendo a tutti dove mi trovo.",
+		"Le bestiole nell'erba tacciono al mio passaggio, e il silenzio si allarga in cerchio con me nel mezzo. Ho imparato a muovermi più piano della loro paura.",
+	},
+	["cls.rogue.muse.w29.hush.007"] = {
+		"Fai il passo quando la ruota del carro sbatte, quando cade il martello del fabbro, quando al tavolo accanto qualcuno ride. Il rumore preso in prestito è il migliore.",
+		"Ogni cosa rumorosa nei paraggi è un mantello che posso indossare per un istante. Un'imposta sbattuta, un secchio caduto: mi muovo dentro il rumore e mi fermo quando si ferma lui.",
+	},
+	["cls.rogue.muse.w29.hush.008"] = {
+		"Tutto quell'esercizio per passare inosservati, e adesso non riesco a farmi versare da bere.",
+		"Il guaio di essere bravi in questo: anche gli osti sono persone, e nemmeno loro mi notano.",
+	},
+	["cls.rogue.muse.w29.hush.009"] = {
+		"si schiarisce la voce prima di parlare: una piccola cortesia verso chi, altrimenti, salterebbe fuori dagli stivali.",
+		"batte piano le nocche su qualcosa prima di farsi sentire, per riguardo verso chi non sapeva che fosse lì.",
+	},
+	["cls.rogue.muse.w29.hush.010"] = {
+		"Chi passa del tempo con me continua a dirmi che dovrei portare un campanello. Lo dice ridendo. Non sempre fino in fondo.",
+		"«Fai un po' di rumore quando entri», mi dicono. È uno scherzo, e non lo è. A nessuno piace trovarsi accanto qualcuno che un attimo prima non c'era.",
+	},
+	["cls.rogue.muse.w29.hush.011"] = {
+		"«Chi va là?» Due parole, e tutto dipende da cosa faccio dopo, cioè niente. Nemmeno un fremito. Quasi tutti si convincono da soli prima di contare fino a dieci.",
+		"Qualcuno chiede all'aria vuota chi c'è. L'aria e io tacciamo insieme, e dopo un po' decide che era il gatto.",
+	},
+	["cls.rogue.muse.w29.hush.012"] = {
+		"Non trattenere il fiato. Respira piano e corto. Un respiro trattenuto prima o poi esce tutto di colpo.",
+		"Trattenere il fiato è roba da dilettanti. Prima o poi ti scappa fuori come un tappo.",
+	},
+	["cls.rogue.muse.w29.hush.013"] = {
+		"So zittire una fibbia, una manica, un passo. Lo stomaco non risponde a nessuno, e sceglie sempre il momento più silenzioso per lamentarsi.",
+		"Mangia prima del lavoro delicato. La pancia vuota è l'unica spia che non si lascia comprare.",
+	},
+	["cls.rogue.muse.w29.hush.014"] = {
+		"affronta ogni tratto di ghiaia a piedi piatti e lenti, così che i sassi si assestino sotto di {g:lui|lei} invece di sparpagliarsi.",
+		"si fa strada tra i sassi smossi come se ognuno avesse qualcosa da dire e non dovesse averne l'occasione.",
+	},
+	["cls.rogue.muse.w29.hush.015"] = {
+		"Il muschio è un amico. La sabbia è onesta. Le foglie secche sono pettegole, e la ghiaia è un banditore. Imparo il terreno prima ancora delle guardie.",
+		"Ogni terreno ha il suo carattere. La terra battuta mantiene i segreti, le foglie morte spifferano tutto, e la paglia vecchia fruscia come chi si gira nel letto.",
+		"Il legno bagnato è più silenzioso di quello secco, quello marcio ancora di più, e i rametti verdi si piegano dove quelli morti si spezzano.",
+	},
+	["cls.rogue.muse.w29.hush.016"] = {
+		"C'è sempre un prurito. Il naso, un orecchio, la nuca. Il mestiere non è ignorarlo. Il mestiere è lasciare che diventi la cosa più forte del mondo e restare comunque immobili.",
+		"Il prurito arriva puntuale nel momento in cui devo restare immobile, come se aspettasse solo quello. Lo lascio strillare. Si annoia prima lui.",
+	},
+	["cls.rogue.muse.w29.hush.017"] = {
+		"Un dito premuto forte sotto il naso. Ferma lo starnuto nove volte su dieci. La decima, scappa.",
+		"Gli starnuti si possono fermare, quasi sempre. Premi qui, sotto il naso. Le altre volte chiedi scusa e vattene in fretta.",
+		"Stringi il naso, spingi forte la lingua in su, pensa a qualcosa di noioso. Gli starnuti odiano la noia.",
+	},
+	["cls.rogue.muse.w29.hush.018"] = {
+		"Ho imparato a ridere con le spalle e basta. È uno strano modo di godersi una battuta, ed è l'unico che mi è rimasto.",
+		"Succede qualcosa di buffo e il mio corpo ride senza suono, scosso come un cane che si scrolla l'acqua. Abitudine. Non so se saprei ancora ridere forte, volendo.",
+	},
+	["cls.rogue.muse.w29.hush.019"] = {
+		"apre un pezzo di carta e lo ripiega lungo le stesse pieghe, piano, finché non smette del tutto di fare rumore.",
+		"lavora un biglietto piegato tra pollice e indice, come si ammorbidiscono guanti nuovi, finché la carta non scricchiola più.",
+	},
+	["cls.rogue.muse.w29.hush.020"] = {
+		"Mi è scappato un motivetto e l'ho troncato a metà nota, come dopo uno schiaffo. Non c'era niente da cui nascondersi. All'abitudine non importa.",
+		"Mi sono uscite tre note di una canzone, e tutto il corpo si è irrigidito per l'allarme. Ci ho messo un momento a ricordare che nessuno mi stava dando la caccia.",
+	},
+	["cls.rogue.muse.w29.hush.021"] = {
+		"Il rumore di una stanza ha un livello, come l'acqua in una botte. Quando cala tutto insieme, qualcuno ha notato qualcosa. Faccio in modo che non si tratti mai di me.",
+		"Ascolta la stanza più di qualunque singola voce. Quando tutto il brusio si abbassa, gli sguardi si stanno voltando, e io voglio sapere verso cosa.",
+	},
+	["cls.rogue.muse.w29.hush.022"] = {
+		"Sst. Non tu. Gli stivali.",
+		"Zitto, tu. Sì, proprio tu, stivale sinistro. Ti ho sentito.",
+		"Zitta, cintura. Ti avevo avvisata.",
+	},
+	["cls.rogue.muse.w29.hush.023"] = {
+		"lega la punta libera di una cinghia e mette via un laccio penzolante, sistemando tutto ciò che nell'equipaggiamento potrebbe battere contro qualcos'altro.",
+		"passa in rassegna l'equipaggiamento in cerca di qualunque cosa penzoli, una nappa, una striscia di cuoio, un laccio sciolto, e la mette fuori portata delle fibbie.",
+	},
+	["cls.rogue.muse.w29.hush.024"] = {
+		"chiude gli occhi per un momento, per ascoltare meglio, e sembra contare uno per uno i suoni che ha intorno.",
+		"piega appena la testa, in ascolto, e divide i rumori vicini tra innocui e no.",
+	},
+	["cls.rogue.muse.w29.hush.025"] = {
+		"La cosa migliore che faccio non fa rumore. Non ho nessuno a cui raccontarla, e anche se l'avessi, cosa direi? «Ascolta: niente.»",
+		"I miei momenti migliori sono silenzi. Prova tu a vantarti di un silenzio.",
+	},
+	["cls.rogue.muse.w29.hush.026"] = {
+		"Cammina dietro qualcuno e fai il passo quando lo fa lui. Due passi che cadono insieme suonano come uno solo, e quello è suo.",
+		"Appoggia i piedi a tempo con chi ti precede e i tuoi passi si nascondono nei suoi. Ci vuole pratica per entrare nel ritmo di un altro senza entrare nel suo sguardo.",
+	},
+	["cls.rogue.muse.w29.hush.027"] = {
+		"Sì, mastico a bocca chiusa. E mastico anche in modo che nessuno dall'altra parte del tavolo mi senta. Buone maniere, spinte un po' oltre.",
+		"Ho maniere impeccabili a tavola. Nessuno mi ha mai sentito mangiare. A qualcuno la cosa mette i brividi.",
+	},
+	["cls.rogue.muse.w29.hush.028"] = {
+		"L'orecchio distingue male l'alto dal basso. Un rumore da una trave lassù, ai più, sembra venire da qualche punto davanti. Quell'errore è un nascondiglio.",
+		"A orecchio la gente distingue la destra dalla sinistra, più o meno. L'alto dal basso, quasi per niente. Un suono che viene dall'alto lo si dà sempre al pavimento.",
+	},
+	["cls.rogue.muse.w29.hush.029"] = {
+		"dà una scrollata leggera alla sacca e ascolta, poi infila uno straccio tra due oggetti che hanno tintinnato.",
+		"fa un piccolo saltello sul posto, uno solo, ascoltando ogni pezzo dell'equipaggiamento, e poi zittisce quello che ha risposto.",
+	},
+	["cls.rogue.muse.w29.hush.030"] = {
+		"Un cane che abbaia da qualche parte è solo un cane che abbaia. Un cane che abbaia a me è una campana suonata sopra la mia testa. Il trucco è capire quale dei due, prima del padrone.",
+		"Ai cani non importa quanto mi muovo piano. Sentono quello che c'è sotto. Quando uno attacca, non ci discuto. Me ne vado.",
+	},
+	["cls.rogue.muse.w29.hush.031"] = {
+		"Un otre mezzo pieno sciaborda come un ubriaco in una botte. Pieno o vuoto, mai a metà.",
+		"O lo bevi tutto o non lo tocchi. Un otre con un fondo d'acqua gorgoglia a ogni passo.",
+	},
+	["cls.rogue.muse.w29.hush.032"] = {
+		"aspetta che uno scricchiolio lontano finisca prima di fare il passo successivo, con la cortesia di chi lascia finire una frase.",
+		"si ferma ogni volta che qualcosa intorno fa rumore, e riparte solo quando il rumore è passato, come un ospite che aspetta il suo turno.",
+	},
+	["cls.rogue.muse.w29.hush.033"] = {
+		"Anche a una tavola amica finisco sul bordo della conversazione, dove nessuno sguardo deve posarsi su di me. Non lo decido mai. Lo decidono i piedi.",
+		"Certe abitudini non si prendono mai un giorno libero. A una festa, davanti a un fuoco, a un matrimonio, scivolo dove l'attenzione non c'è.",
+	},
+	["cls.rogue.muse.w29.hush.034"] = {
+		"Qualcuno pronuncia il mio nome dall'altra parte della stanza e io sussulto, come se mi avessero colto in fallo. Volevano solo il sale.",
+		"Sentirmi chiamare per nome mi fa ancora sobbalzare un po'. Sembra di essere colti sul fatto, anche quando è solo qualcuno che chiede se il posto è libero.",
+	},
+	["cls.rogue.muse.w29.hush.035"] = {
+		"Prima ascolta. Poi ascolta quello che si è zittito.",
+		"Senti il rumore, e poi senti il buco dove prima c'era un rumore.",
+		"Il silenzio è il messaggio. Leggilo.",
+	},
+	["cls.rogue.muse.w29.hush.036"] = {
+		"si cala su qualunque sedile capiti prendendo il peso prima sui palmi, così che il legno non abbia motivo di lamentarsi.",
+		"si siede alla maniera lenta, prima le mani, come se il sedile fosse un vecchio conoscente da non spaventare.",
+	},
+	["cls.rogue.muse.w29.hush.037"] = {
+		"fa uscire una lama di un dito dal fodero e la rimette dentro, il pollice sull'imboccatura per zittire l'acciaio.",
+		"passa un po' di cera nella gola di un fodero e prova l'estrazione due volte, ascoltando bene, finché la lama non esce silenziosa come un pensiero.",
+	},
+	["cls.rogue.muse.w29.hush.038"] = {
+		"Ho passato tanto tempo a imparare a non fare rumore che a volte mi chiedo a cosa serva la mia voce.",
+		"Passano giorni in cui le uniche parole che dico sono per un mercante. Il silenzio che ho tanto allenato adesso si allena su di me.",
+	},
+	["cls.rogue.muse.w29.hush.039"] = {
+		"Entrare in un nascondiglio è facile. Uscirne dopo un'ora, con tutto rigido e il pavimento diventato granuloso sotto di me, è lì che si fa quasi tutto il rumore.",
+		"Andarsene fa più rumore che arrivare. Gambe stanche, guardia abbassata, voglia di aver finito. Mi impongo di uscire con la stessa cura dell'arrivo.",
+	},
+	["cls.rogue.muse.w29.hush.040"] = {
+		"passa il pollice lungo la cucitura di uno stivale, trova un lembo di suola che si stacca e lo guarda storto, come se avesse detto qualcosa di villano.",
+		"piega avanti e indietro uno stivale, in ascolto del lieve schiocco di una suola che si scolla, e lo mette da parte da riparare.",
+	},
+	["cls.rogue.muse.w29.hush.041"] = {
+		"sente salire un pizzicore in gola e lo inghiotte due volte, con pazienza, finché quello non si arrende e se ne va.",
+		"piega un colpo di tosse nell'incavo del gomito, lasciandolo uscire a pezzetti troppo piccoli per arrivare lontano.",
+	},
+	["cls.rogue.muse.w29.hush.042"] = {
+		"Tutto fa rumore. L'arte sta nello scegliere quale rumore, quando, e a chi darne la colpa.",
+		"Il silenzio è impossibile. Scegliere il rumore giusto, no.",
+	},
+	["cls.rogue.muse.w29.hush.043"] = {
+		"C'è stato un tempo in cui ogni scricchiolio mi pietrificava. Adesso sento un'asse decidere di scricchiolare un attimo prima che lo faccia, e ne scendo in tempo.",
+		"A questo punto non ascolto tanto i rumori quanto la forma del silenzio che hanno intorno. Non saprei spiegarlo a chi è più nuovo del mestiere. A stento lo spiego a me.",
+	},
+	["cls.rogue.muse.w29.hush.044"] = {
+		"Sto ancora imparando a tenere i gomiti stretti. Ogni spigolo che passo lo prendo con qualcosa: una manica, un fodero, il mio goffo orgoglio.",
+		"Gli istruttori la fanno sembrare una cosa facile. Poi ci provo io, e l'equipaggiamento sferraglia, i piedi tonfano, e da qualche parte un gatto si offende.",
+	},
+	["cls.rogue.muse.w29.kaldorei.001"] = {
+		"Ogni kaldorei sa farsi immobile e semplicemente dissolversi, un dono più antico di qualunque lezione. Il mestiere del ladro mi insegna solo a continuare a camminare mentre lo faccio.",
+		"Gli altri ladri hanno dovuto imparare a sparire. Alla mia gente è toccato solo imparare a muoversi dopo.",
+		"Shadowmeld chiede immobilità; il mestiere chiede un'immobilità che cammina. Tra le due, non ho quasi scuse per farmi vedere.",
+	},
+	["cls.rogue.muse.w29.kaldorei.002"] = {
+		"Le Sentinelle mandano avanti esploratrici che non sguainano il ferro se non è necessario. Un ladro kaldorei è fatto della stessa stoffa, ammettono gli anziani, anche se lo dicono con un sospiro.",
+		"Le esploratrici delle Sentinelle e i ladri kaldorei imparano le stesse lezioni: dove mettere il piede, quanto aspettare. La differenza è a chi rispondono.",
+	},
+	["cls.rogue.muse.w29.kaldorei.003"] = {
+		"Gli anziani kaldorei ricordano la Guerra degli Antichi come il raccolto della stagione scorsa. I rancori conservati per diecimila anni sono un filone ricco per chi, nel mio mestiere, sa a chi chiedere.",
+		"In un popolo che non dimentica niente, l'abilità migliore di un ladro è essere l'unico dettaglio che nessuno si è preso la briga di ricordare.",
+	},
+	["cls.rogue.muse.w29.kaldorei.004"] = {
+		"Dopo Hyjal i kaldorei invecchiano come tutti. La prudenza di un ladro, un tempo, si misurava in secoli. Ora ogni rischio si conta in anni comuni, e io li conto.",
+		"La pazienza è facile quando l'attesa non ha fine. La mia gente ha perso quella facilità sul Monte Hyjal, e un ladro kaldorei la rimpiange in ogni lunga posta a un bersaglio.",
+		"Gli anziani parlano ancora di secoli come gli altri parlano di stagioni. Dopo Hyjal ho dovuto imparare a parlare di anni.",
+	},
+	["cls.rogue.muse.w29.kaldorei.005"] = {
+		"piega un lungo orecchio all'indietro contro i capelli e lo tiene lì un momento, perché la punta non s'impigli in niente: un'abitudine che può servire solo a un kaldorei.",
+		"lascia abbassare e rilassare le punte di entrambe le lunghe orecchie, il che, per un kaldorei, è quanto di più simile a un sospiro.",
+	},
+	["cls.rogue.muse.w29.kaldorei.006"] = {
+		"Elune osserva senza giudicare, insegnano le sacerdotesse. Spero sia vero. Un kaldorei del mio mestiere le dà moltissimo da osservare.",
+		"Non chiedo alla dea di benedire il mio lavoro. Le chiedo solo di guardare con benevolenza chi resta in piedi quando è finito.",
+		"La luce di Elune cade sugli onesti e sui furbi allo stesso modo. È la parte dell'insegnamento che preferisco.",
+	},
+	["cls.rogue.muse.w29.kaldorei.007"] = {
+		"Le corti degli Highborne di Azshara vivevano di sussurri, veleni e bugie sorridenti, dicono le cronache. Quando gli anziani guardano storto un ladro kaldorei, sospetto che sia quel ricordo che guardano storto.",
+		"Il mio mestiere ha una cattiva genealogia tra i kaldorei. Diecimila anni fa serviva una regina che ha annegato il mondo. È un'ombra lunga sotto cui lavorare.",
+	},
+	["cls.rogue.muse.w29.kaldorei.008"] = {
+		"Pazienza? Sono kaldorei. L'attesa, da noi, è un mestiere di famiglia.",
+		"Sbrigati pure, se vuoi. I kaldorei non si sbrigano.",
+	},
+	["cls.rogue.muse.w29.kaldorei.009"] = {
+		"Un corpo kaldorei si scansa dal pericolo un attimo prima degli altri; i maestri dicono che è nella razza. Non discuto. Cerco solo di non contarci troppo.",
+		"C'è una prontezza innata nella mia gente, un sussulto che arriva un attimo prima. Mi ha {g:salvato|salvata} più di una volta, e non ha mai chiesto un grazie.",
+	},
+	["cls.rogue.muse.w29.kaldorei.010"] = {
+		"traccia nell'aria una piccola mezzaluna con la punta di un dito, rapida e privata, un gesto che un estraneo scambierebbe per quello di scacciare una mosca.",
+		"mormora qualche parola in darnassiano, troppo piano perché arrivi lontano, e le spalle si sciolgono un poco.",
+	},
+	["cls.rogue.muse.w29.kaldorei.011"] = {
+		"Darnassus è giovane, per i tempi dei kaldorei, e non ha ancora imparato dove tenere i suoi segreti. Per uno del mio mestiere, una città nuova è come un giardino appena rastrellato: si vede ogni impronta.",
+		"Una città fatta crescere invece che costruita non ha cantine, né fogne, né scale di servizio dimenticate. Darnassus è un posto difficile per un ladro, e lo dico con rispetto.",
+		"Darnassus ha il sonno leggero e ricorda tutto. Due qualità che preferisco trovare in un alleato piuttosto che in un bersaglio.",
+	},
+	["cls.rogue.muse.w29.kaldorei.012"] = {
+		"Le Watchers hanno custodito i prigionieri kaldorei nei Barrow Deeps per millenni, raccontano le storie. Un ladro kaldorei sente quei racconti e impara cosa fanno cacciatrici pazienti e silenziose a chi scappa.",
+		"La mia gente aveva un tempo un ordine il cui intero mestiere era dare la caccia a chi fugge. Ci penso ogni volta che sono {g:tentato|tentata} di credere che nessuno mi stia cercando.",
+	},
+	["cls.rogue.muse.w29.kaldorei.013"] = {
+		"Nascondersi è più difficile quando si supera in altezza quasi ogni porta. I ladri gnomi non sanno quanto sono fortunati.",
+		"Le gambe lunghe sono meravigliose per andarsene. Un po' meno per accucciarsi dietro un barile.",
+		"Essere alti in questo mestiere è come essere rumorosi in biblioteca. Si può, ma tutti notano lo sforzo.",
+	},
+	["cls.rogue.muse.w29.kaldorei.014"] = {
+		"ripiega le lunghe membra kaldorei in un accovacciarsi lento e snodato, come un airone che si posa, e resta così senza un tremito.",
+		"si abbassa sui talloni, gomiti sulle ginocchia, l'alta figura kaldorei ripiegata chissà come fino a farsi abbastanza piccola da passare inosservata.",
+	},
+	["cls.rogue.muse.w29.kaldorei.015"] = {
+		"I taglialegna orchi di Ashenvale non sentono un kaldorei finché non è troppo tardi, dicono le Sentinelle. Io preferirei che non sentissero proprio niente e trovassero le loro asce misteriosamente smussate.",
+		"Il sabotaggio è la cosa più gentile che so fare per una foresta. Un'ascia col ferro allentato, una sega sparita. Niente sangue, e gli alberi restano in piedi.",
+	},
+	["cls.rogue.muse.w29.kaldorei.016"] = {
+		"Per la mia gente il silenzio non è un'abilità. È buona educazione.",
+		"Tra i kaldorei pestare i piedi è da cafoni. Mi hanno solo insegnato come si sta al mondo.",
+	},
+	["cls.rogue.muse.w29.kaldorei.017"] = {
+		"Ogni kaldorei porta con sé la lezione del Pozzo dell'Eternità: il potere desiderato troppo ti annega. I miei desideri li tengo piccoli, e facili da portare.",
+		"Gli Highborne vollero tutto e il mare se lo prese. Un ladro che prende solo quello che sta in una tasca è, a modo suo, il kaldorei più umile che ci sia.",
+	},
+	["cls.rogue.muse.w29.kaldorei.018"] = {
+		"passa il pollice sulle cuciture di un paio di morbidi stivali darnassiani, approva il lavoro con un cenno e stringe bene i lacci.",
+		"flette un piede dentro un morbido stivale darnassiano, saggiando la cedevolezza della suola come farebbe un'esploratrice delle Sentinelle prima di un lungo pattugliamento.",
+	},
+	["cls.rogue.muse.w29.kaldorei.019"] = {
+		"Agli umani il mio silenzio sembra sospetto. Tra i kaldorei è del tutto normale. Strana cosa, sembrare un furfante soprattutto per le buone maniere.",
+		"A Darnassus un kaldorei silenzioso è solo una persona ben educata; a Stormwind lo stesso silenzio mi porta dietro le guardie.",
+	},
+	["cls.rogue.muse.w29.kaldorei.020"] = {
+		"L'erboristeria kaldorei conosce cento piante gentili e qualcuna crudele. I miei veleni vengono dal secondo elenco, e tengo a mente il primo come una specie di scusa.",
+		"Ogni veleno che preparo è nato come una pianta che qualche druido saprebbe chiamare per nome. Cerco di non pensare a cosa mi direbbero al riguardo.",
+	},
+	["cls.rogue.muse.w29.kaldorei.021"] = {
+		"Tyrande guida sia le Sentinelle sia il tempio. Un ladro kaldorei vive in una terra governata da una sacerdotessa generale: conviene esserle utile, e non intralciarla mai.",
+		"Le Sentinelle hanno memoria lunga e occhi acuti. Se voglio continuare a lavorare tra la mia gente, faccio in modo che niente di quello che faccio arrivi alle orecchie di Tyrande.",
+	},
+	["cls.rogue.muse.w29.kaldorei.022"] = {
+		"tira fuori dalla tasca una piccola foglia, pressata e secca da tempo, ne osserva un momento le venature e la rimette via con cura.",
+		"liscia tra due dita una foglia pressata, un ricordo di Teldrassil a quanto pare, e la rinfila in una tasca.",
+	},
+	["cls.rogue.muse.w29.kaldorei.023"] = {
+		"lascia vibrare in gola una sola nota bassa e senza parole, l'inizio di una melodia darnassiana, e la spegne prima che possa diventare una canzone.",
+		"accenna due note di un'aria kaldorei, così piano che appena increspano il silenzio, e lascia il resto non cantato.",
+	},
+	["cls.rogue.muse.w29.knack.001"] = {
+		"Chi scala vuole i calli, chi ruba vuole polpastrelli morbidi. Io i palmi li tengo duri e le punte le limo, e tutti e due i mestieri brontolano con me.",
+		"Un polpastrello ruvido non sente un bordo sottile. Così i calli, ogni tanto, se ne vanno contro una pietra liscia, e le mani restano mezze da scalatore e mezze da ladro.",
+	},
+	["cls.rogue.muse.w29.knack.002"] = {
+		"estrae una scheggia dalla punta di un dito con l'estremità di un coltello, paziente, la lingua stretta tra i denti.",
+		"aggrotta la fronte davanti a una scheggia piantata sotto un'unghia e la convince a uscire con la punta di un coltellino, poco per volta.",
+	},
+	["cls.rogue.muse.w29.knack.003"] = {
+		"Fasciarsi con una mano sola, l'altro capo stretto tra i denti, è un'abilità che nessun istruttore insegna e che chiunque faccia questo mestiere impara, prima o poi.",
+		"Una mano, i denti e una striscia di lino. Non è elegante, ma il nodo tiene, e nessuno ha dovuto guardarmi.",
+		"Nessuno fa una fasciatura ordinata sul proprio braccio buono. Coi nodi bitorzoluti ho fatto pace.",
+	},
+	["cls.rogue.muse.w29.knack.004"] = {
+		"Arrotolo le bende ben strette e le lego ciascuna con un filo, così ne posso sfilare una senza disfare tutto il resto.",
+		"Bende sistemate nell'ordine in cui serviranno: le strisce piccole sopra, quelle lunghe sotto, per i giorni a cui preferisco non pensare.",
+	},
+	["cls.rogue.muse.w29.knack.005"] = {
+		"strappa una camicia consunta in strisce ordinate, le arrotola strette una per una e le mette via per il prossimo brutto momento.",
+		"taglia il lino in strisce con gesti attenti e regolari, contandole man mano che si accumulano.",
+	},
+	["cls.rogue.muse.w29.knack.006"] = {
+		"Una pozione serve solo se l'una o l'altra mano ci arriva senza guardare. Le mie stanno sul davanti della cintura, tappate due volte.",
+		"Il posto peggiore per una pozione è il fondo dello zaino. L'hanno imparato le mie ginocchia, a terra a frugare mentre le cose andavano male.",
+	},
+	["cls.rogue.muse.w29.knack.007"] = {
+		"Una benda chiede immobilità e un po' di tempo. Una pozione chiede solo monete. Preferisco la benda, e tengo la pozione per quando la benda sarebbe uno scherzo.",
+		"Il lino costa poco ed è lento. Le pozioni sono rapide e care. Tutta la mia vita è scegliere tra economico e rapido.",
+	},
+	["cls.rogue.muse.w29.knack.008"] = {
+		"Tieni, tu. È tutto quello che chiedo a un nodo.",
+		"Stretto abbastanza. Non discutere.",
+		"Ecco. E adesso resta dove sei, nodo.",
+	},
+	["cls.rogue.muse.w29.knack.009"] = {
+		"Il buon cuoio si adatta come una seconda pelle. Quello nuovo è uno sconosciuto educato: ci vogliono un po' di arrampicate prima che smetta di opporsi alle spalle.",
+		"Un farsetto si doma prima ai gomiti e alle spalle. Fino ad allora ogni allungo sembra una richiesta di permesso.",
+	},
+	["cls.rogue.muse.w29.knack.010"] = {
+		"La maglia di ferro fermerebbe qualche taglio in più. Ma tintinnerebbe come un sacco di cucchiai a ogni accosciata e mi inchioderebbe a terra come un mantello bagnato.",
+		"Il cuoio ogni tanto lascia passare un colpo. In cambio mi lascia piegare in due, arrampicarmi, rotolare e andarmene. Non ho mai rimpianto lo scambio.",
+		"La maglia è una giubba fatta di campanellini. Il cuoio, con tutti i suoi difetti, non ha mai suonato nemmeno una volta.",
+	},
+	["cls.rogue.muse.w29.knack.011"] = {
+		"cuce una toppa nuova sul ginocchio consumato delle gambiere, tirando l'ago con lo strattone di chi lavora il cuoio.",
+		"passa il pollice su un ginocchio diventato sottile e lucido a forza di inginocchiarsi, e scuote la testa con affetto.",
+	},
+	["cls.rogue.muse.w29.knack.012"] = {
+		"I miei guanti sono così sottili da sentire la zigrinatura di una moneta. Più spessi mi salverebbero le nocche e toglierebbero alle dita il loro buon senso.",
+		"I guanti sono un compromesso tra la mano che scala e la mano che sente. I miei pendono verso il sentire, e le nocche pagano.",
+	},
+	["cls.rogue.muse.w29.knack.013"] = {
+		"Qualche giuntura scrocchia sempre: un pollice, un polso, la mascella. Quella di turno la piego piano quando intorno tutto è fermo.",
+		"C'è sempre un cardine in me che avrebbe bisogno d'olio. Non posso oliarlo, così lo muovo con cautela e fingo che sia di qualcun altro.",
+	},
+	["cls.rogue.muse.w29.knack.014"] = {
+		"Fasciata, sgridata, rimessa al lavoro. È tutto quello che una storta ottiene da me.",
+		"Le storte non hanno riposo. Hanno una cinghia di cuoio e una parola severa.",
+	},
+	["cls.rogue.muse.w29.knack.015"] = {
+		"Le vecchie ferite adesso hanno le loro opinioni. Una protesta quando l'accosciata dura troppo, un'altra quando allungo il braccio verso l'alto. Ormai le riconosco per nome, come i clienti fissi di una taverna.",
+		"Ogni vecchio dolore ha il suo momento per lamentarsi. Non ci discuto più; mi organizzo intorno a loro.",
+	},
+	["cls.rogue.muse.w29.knack.016"] = {
+		"I polpastrelli leggono più degli occhi: la venatura del legno, la trama di una stoffa, il punto in cui una cucitura è più debole delle altre.",
+		"Gli occhi si lasciano ingannare dalla vernice. Le dita distinguono il ruvido dal liscio, l'umido dall'asciutto, il vero dal quasi.",
+	},
+	["cls.rogue.muse.w29.knack.017"] = {
+		"fa un nodo a un pezzo di corda usando una mano sola, lo scioglie e lo rifà, più in fretta.",
+		"si esercita con i nodi usando solo la sinistra, aggrotta la fronte quando uno viene storto, e ricomincia.",
+	},
+	["cls.rogue.muse.w29.knack.018"] = {
+		"Faccio sbrigare le faccende alla mano meno brava: fibbie, lacci, l'acciarino. Me ne vuole per questo, e ogni volta diventa un po' più furba.",
+		"Una mano che sa fare solo metà del lavoro è mezza mano. Così quella debole si esercita, controvoglia, finché diventa soltanto l'altra.",
+	},
+	["cls.rogue.muse.w29.knack.019"] = {
+		"Metà di questo mestiere si fa in ginocchio, e alle ginocchia nessuno ha chiesto il parere. Le imbottisco di cuoio e chiedo loro scusa, dentro di me.",
+		"Inginocchiarsi sulla pietra è una tassa lenta. Le ginocchia la pagano senza una parola, e si ricordano ogni moneta.",
+		"Se le ginocchia potessero parlare, chiederebbero un altro mestiere. Per fortuna si limitano a scricchiolare.",
+	},
+	["cls.rogue.muse.w29.knack.020"] = {
+		"L'accosciata è gentile con chi si nasconde e crudele con la parte bassa della schiena. Quando finalmente mi raddrizzo, da laggiù arriva un messaggio breve e scortese.",
+		"Stare accucciati è un prestito acceso sulla parte bassa della schiena. La schiena riscuote sempre, di solito proprio quando provo a darmi un contegno.",
+	},
+	["cls.rogue.muse.w29.knack.021"] = {
+		"massaggia il palmo di una mano col pollice dell'altra, lavorando piano verso ogni polpastrello.",
+		"affonda il pollice alla base della mano e scioglie la rigidità con piccoli cerchi.",
+	},
+	["cls.rogue.muse.w29.knack.022"] = {
+		"Le escoriazioni sono gli spiccioli del mestiere. Un gomito sbucciato, una nocca scorticata: ho smesso di contarle come ho smesso di contare le monete di rame.",
+		"Non passa giorno senza un graffio da qualche parte. Il corpo è diventato una mappa di ogni muro ruvido e di ogni asse sconnessa.",
+		"Una nocca sbucciata, uno stinco grattato, un taglietto sul pollice. Nessuno merita una benda, e tutti bruciano.",
+	},
+	["cls.rogue.muse.w29.knack.023"] = {
+		"I lividi passano per i loro colori come la frutta su uno scaffale: viola, poi verde, poi un giallo malaticcio, poi niente. Le mie tibie tengono un calendario migliore del mio.",
+		"I lividi fioriscono sugli stinchi e se ne vanno quando pare a loro. Ho smesso di chiedermi da dove venga ciascuno; la risposta è sempre qualcosa di duro.",
+	},
+	["cls.rogue.muse.w29.knack.024"] = {
+		"si fascia il polso con una striscia di cuoio morbido, avvolgendola in una spirale stretta ed esperta.",
+		"avvolge una cinghia attorno a un polso per sostegno, e prova la tenuta piegando la mano avanti e indietro.",
+	},
+	["cls.rogue.muse.w29.knack.025"] = {
+		"Dopo una lunga immobilità il corpo si rifà a scatti: un polpaccio che salta, una palpebra che sfarfalla, un dito che tamburella per conto suo.",
+		"Dopo abbastanza tempo da fermi, il corpo comincia una piccola ribellione. Lo lascio sussultare un istante, poi lo richiamo all'ordine.",
+	},
+	["cls.rogue.muse.w29.knack.026"] = {
+		"Dopo una lunga sospensione da una cornice, le dita restano piegate, come se si tenessero ancora. Devo aprirle con l'altra mano e ricordare loro che adesso c'è il pavimento.",
+		"Le dita che hanno tenuto troppo a lungo una cornice si scordano come si molla. Le apro come cardini duri e spiego loro che l'arrampicata è finita.",
+	},
+	["cls.rogue.muse.w29.knack.027"] = {
+		"Gli attrezzi si oliano, le cinghie si rammendano. Il corpo vorrebbe le stesse cure, ne riceve meno, e tiene la contabilità con precisione.",
+		"Di tutti gli attrezzi che porto, il corpo è l'unico che non posso ricomprare al mercato. Così lo allungo, lo fascio, lo faccio riposare, e mette il broncio lo stesso.",
+	},
+	["cls.rogue.muse.w29.knack.028"] = {
+		"Anni di questa vita, e le mani sono rimaste svelte mentre il resto si faceva delle opinioni. Mi sta bene. Sono le mani a portare a casa la paga.",
+		"Dopo tutto questo tempo le dita sono veloci come sempre. Sono le spalle a volermi parlare prima di ogni arrampicata.",
+	},
+	["cls.rogue.muse.w29.knack.029"] = {
+		"Solo un graffio. Soprattutto al cuoio.",
+		"Appena un taglietto. Il peggio se l'è preso il farsetto.",
+	},
+	["cls.rogue.muse.w29.knack.030"] = {
+		"Ricucio una cucitura aperta del farsetto con punti più ordinati di quelli che un guaritore metterebbe a me. Il cuoio, almeno, sta fermo.",
+		"Ago, filo cerato, uno strappo lungo la cucitura della spalla. Rammendare il cuoio riposa. Rammendare la pelle è lo stesso lavoro, solo più rumoroso.",
+	},
+	["cls.rogue.muse.w29.knack.031"] = {
+		"gira una mano per esaminare un graffio fresco sulle nocche, decide che non è niente e se ne dimentica.",
+		"osserva un taglio superficiale sull'avambraccio con la calma di chi legge una ricevuta, poi riabbassa la manica.",
+	},
+	["cls.rogue.muse.w29.knack.032"] = {
+		"La stoffa è più silenziosa. Il cuoio perdona un graffio. Vorrei un farsetto che fosse tutte e due le cose e non pesasse niente, e come me chiunque faccia questo mestiere.",
+		"C'è chi porta stoffa perché fruscia meno, chi cuoio per i gomiti. Io porto quello che mi lascia piegare in due e restare comunque presentabile.",
+	},
+	["cls.rogue.muse.w29.knack.033"] = {
+		"I miei bracciali di cuoio sono graffiati secondo un disegno che so leggere solo io: ogni muro contro cui ho fatto leva, ogni cornice da cui ho penzolato, ogni pavimento su cui ho strisciato.",
+		"Bracciali graffiati, ginocchia consunte, gomiti lucidi. Il cuoio tiene un diario, e non mente mai sulle strade che ho fatto.",
+	},
+	["cls.rogue.muse.w29.knack.034"] = {
+		"allunga goffamente una mano oltre la spalla per massaggiare un nodo testardo, non ci riesce, e si accontenta di ruotare il braccio in lenti cerchi.",
+		"affonda le nocche di una mano nel muscolo rigido alla base del collo, con una smorfia, finché non cede.",
+	},
+	["cls.rogue.muse.w29.knack.035"] = {
+		"So infilare un ago al tatto, a occhi chiusi. Nessuno me l'ha mai chiesto, ma impedisce alle dita di impigrirsi.",
+		"Piccole abilità inutili: infilare un ago alla cieca, raccogliere un granello di sale, tenere uno spillo in equilibrio su un'unghia. Le dita hanno bisogno di giochi, o si intorpidiscono.",
+	},
+	["cls.rogue.muse.w29.knack.036"] = {
+		"I graffi sono gratis, i tagli costano lino, il resto costa argento. Cerco di farmi male a buon mercato.",
+		"Ogni ferita ha il suo prezzo. Io compro nel reparto economico.",
+		"Lino per le piccole. Argento per le altre. Meglio restare sulle piccole.",
+	},
+	["cls.rogue.muse.w29.knack.037"] = {
+		"si torce da un lato e dall'altro per provare come si muove il farsetto, e allenta di un buco un laccio sul costato.",
+		"solleva entrambe le braccia sopra la testa, poi le incrocia, ascoltando il cuoio che si assesta sulle spalle.",
+	},
+	["cls.rogue.muse.w29.knack.038"] = {
+		"La rigidità è il modo in cui il corpo mi chiede dove credo di andare. Rispondo piano, una giuntura dopo l'altra, finché non mi lascia passare.",
+		"Le articolazioni rigide non rifiutano: mercanteggiano. Un po' di sfregamento, un po' di pazienza, e cedono, brontolando.",
+	},
+	["cls.rogue.muse.w29.knack.039"] = {
+		"Dita gelate, dita goffe. Tra un lavoro e l'altro le tengo sotto le ascelle, come un avaro tiene strette le sue monete.",
+		"Le dita intorpidite non sentono niente. Prima di qualsiasi cosa delicata le sfrego tra loro finché non tornano a pizzicare.",
+	},
+	["cls.rogue.muse.w29.knack.040"] = {
+		"Calma, dita. Non c'è niente da dimostrare.",
+		"Fate le brave, mani. Non adesso.",
+	},
+	["cls.rogue.muse.w29.knack.041"] = {
+		"C'è chi giura sugli elisir che rendono le mani più svelte. Per un po' le dita sembrano di un altro, e non è quello che voglio dalle dita.",
+		"Un elisir per le mani agili funziona, più o meno. Ma mi lascia la sensazione di averle prese in prestito da uno sconosciuto, e io preferisco le mie.",
+	},
+	["cls.rogue.muse.w29.knack.042"] = {
+		"chiude con un nodo la benda attorno all'avambraccio, stringe il pugno, lo riapre e annuisce: stretta, ma non troppo.",
+		"finisce di fasciare un taglio sul palmo e lo prova sull'elsa alla cintura, chiudendo e aprendo la mano due volte.",
+	},
+	["cls.rogue.muse.w29.knack.043"] = {
+		"Piegati dentro una cassa abbastanza a lungo, si scopre esattamente quante giunture si possiedono. Più del necessario, e tutte parlano.",
+		"Gli spazi stretti sono un censimento del corpo. Ogni giuntura viene contata, e ognuna presenta un reclamo.",
+	},
+	["cls.rogue.muse.w29.knack.044"] = {
+		"Tutte e dieci le dita. Buon inizio.",
+		"Dieci dita, due ginocchia, nessuna lamentela. Be', poche.",
+	},
+	["cls.rogue.muse.w29.knack.045"] = {
+		"Tengo un barattolino di grasso per le nocche screpolate. La pelle spaccata s'impiglia nella stoffa, e una mano che s'impiglia è una mano che si fa notare.",
+		"Le mani secche e screpolate raschiano contro i tessuti. Un dito di sego spalmato bene, e scivolano sulla lana come se non ci fossero mai state.",
+	},
+	["cls.rogue.muse.w29.knack.046"] = {
+		"Una vescica sul tallone cambia il modo in cui cammino, e il modo in cui cammino è metà di quello che sono, in questo mestiere. Così le vesciche si bucano, si fasciano e si prendono sul serio.",
+		"Le vesciche sono piccole, e riscrivono ogni passo. Le tratto come una voce di guardie in arrivo: presto, e come si deve.",
+	},
+	["cls.rogue.muse.w29.limber.001"] = {
+		"Alzarsi da terra senza un rumore è più difficile di qualsiasi arrampicata. Ginocchia, anche, una mano piatta a terra, e nessuna giuntura ha il permesso di scricchiolare.",
+		"Accovacciarsi lo sanno fare tutti. Rialzarsi in silenzio, con ogni articolazione che vorrebbe dire la sua, è lì che serve l'esercizio.",
+		"Per inginocchiarsi basta un attimo. Per rialzarsi senza un grugnito né uno scricchiolio ci vuole un mucchio di esercizio, e ci sto ancora lavorando.",
+	},
+	["cls.rogue.muse.w29.limber.002"] = {
+		"scende in un'accosciata bassa e risale senza aiutarsi con le mani, adagio, come per controllare che le ginocchia siano ancora d'accordo.",
+		"si lascia cadere sui talloni e torna su, tre volte, ogni volta più lentamente, senza mai poggiare le mani.",
+	},
+	["cls.rogue.muse.w29.limber.003"] = {
+		"Si atterra sull'avampiede e si lasciano piegare le ginocchia come un cardine. Il terreno deve accorgersi di me solo quando sono già altrove.",
+		"Un salto sono due problemi: lo slancio e l'atterraggio. Lo slancio è facile. È all'atterraggio che le ginocchia si guadagnano la paga.",
+		"Ginocchia morbide, avampiede, e lasciare che l'atterraggio risalga per le gambe come un'alzata di spalle.",
+	},
+	["cls.rogue.muse.w29.limber.004"] = {
+		"La prontezza si esaurisce in poche mosse e torna piano mentre resto lì con l'aria di chi non ha fretta. Ho imparato a far sembrare l'attesa una scelta.",
+		"Tre mosse svelte e le gambe sono vuote. Qualche conto dopo sono di nuovo piene. Il trucco è non far vedere mai il buco in mezzo.",
+		"La velocità non è un pozzo, è una tazza. La vuoti in fretta, aspetti che si riempia, e intanto hai l'aria annoiata.",
+	},
+	["cls.rogue.muse.w29.limber.005"] = {
+		"Nemmeno uno scricchiolio, ginocchia. Dico sul serio.",
+		"Reggete, caviglie. Solo per un'altra arrampicata.",
+		"Piano, schiena. Piano.",
+	},
+	["cls.rogue.muse.w29.limber.006"] = {
+		"Salendo, le mani trovano tutto. Scendendo, tocca ai piedi cercare alla cieca, e i piedi sono pessimi a indovinare.",
+		"In ogni arrampicata la salita è la metà facile. In discesa tasto gli appigli con la punta del piede e mi fido della calce di uno sconosciuto.",
+	},
+	["cls.rogue.muse.w29.limber.007"] = {
+		"allaccia uno stivale restando in piedi sull'altro, senza fretta, e non vacilla nemmeno una volta.",
+		"si regge su una gamba sola per stringere la fibbia di uno stivale, il ginocchio sollevato fermo come una mensola.",
+	},
+	["cls.rogue.muse.w29.limber.008"] = {
+		"Se passa la testa, il resto si può convincere. Le spalle si mettono di sbieco, i fianchi seguono, e l'orgoglio aspetta fuori.",
+		"Le fessure strette sono una questione di ordine: la testa, una spalla, poi l'altra, poi un gran dimenarsi che nessuno dovrebbe mai vedere.",
+	},
+	["cls.rogue.muse.w29.limber.009"] = {
+		"Correre lo sanno fare tutti. Fermarsi di colpo su un fondo che scivola, senza strisciare, è quello che le gambe devono imparare.",
+		"La velocità costa poco. Quello che costa è fermarsi in un passo, senza che niente scivoli e niente strusci.",
+		"Più è veloce la corsa, più costa la frenata. Metà del mio esercizio la spendo sull'ultimo passo.",
+	},
+	["cls.rogue.muse.w29.limber.010"] = {
+		"gira sull'avampiede per un mezzo cerchio pieno e termina il giro senza strusciare la suola.",
+		"ruota sul posto con tanta pulizia che la polvere sotto lo stivale quasi non si sposta.",
+	},
+	["cls.rogue.muse.w29.limber.011"] = {
+		"Le gambe non si fidano ancora di me. A ogni salto aspettano mezzo istante per capire se faccio sul serio.",
+		"Il corpo non ha ancora raggiunto il mestiere. Io so dove mettere i piedi; i piedi ci stanno ancora pensando.",
+	},
+	["cls.rogue.muse.w29.limber.012"] = {
+		"Migliaia di accosciate, e le ginocchia hanno un parere su ciascuna. Si piegano ancora. Si lamentano solo con più dettagli.",
+		"Le ginocchia ricordano ogni tetto e ogni fosso. Il lavoro lo fanno ancora; tengono solo un elenco più lungo di rimostranze.",
+	},
+	["cls.rogue.muse.w29.limber.013"] = {
+		"So fare la ruota. In tutto il mestiere non mi è servita mai, nemmeno una volta.",
+		"Sì, so camminare sulle mani. No, non è mai servito a niente.",
+	},
+	["cls.rogue.muse.w29.limber.014"] = {
+		"Dammi uno steccato e lo percorro in cima invece del sentiero accanto. Non per farmi vedere. L'equilibrio, se non lo nutri, va a male.",
+		"Una trave stretta chiama i miei piedi come la porta di una cucina chiama un randagio. Ci cammino sopra ogni volta, perché l'equilibrio arrugginisce.",
+	},
+	["cls.rogue.muse.w29.limber.015"] = {
+		"srotola la schiena una vertebra dopo l'altra, come chi impila monete, finché la schiena è del tutto diritta.",
+		"si raddrizza piano da una posizione curva, vertebra dopo vertebra, e la testa arriva per ultima.",
+	},
+	["cls.rogue.muse.w29.limber.016"] = {
+		"Restare appesi per le dita è una faccenda di conti. Dieci dita oneste comprano un po' di tempo. Nove ne comprano meno. Con otto, farei bene ad aver già trovato l'appiglio successivo.",
+		"Polpastrelli su una sporgenza: do loro un numero e lo rispetto. Quando il numero finisce, farei meglio a trovarmi dove c'è un pavimento.",
+		"A una cornice non importa quanto coraggio ho. Le importa quanto durano le mie dita, e quel numero farei bene a saperlo prima di appendermi.",
+	},
+	["cls.rogue.muse.w29.limber.017"] = {
+		"In discesa le gambe cercano di correre avanti senza di me. Passi corti, ginocchia morbide, e mai fidarsi delle promesse della ghiaia.",
+		"Correndo giù per un pendio, il corpo vuole cadere e chiamarla velocità. Tengo i passi piccoli e le ginocchia sciolte, e lo lascio credere di comandare.",
+	},
+	["cls.rogue.muse.w29.limber.018"] = {
+		"si appoggia al sostegno più vicino con l'aria di chi ha tutto il tempo del mondo, il peso su un tallone, l'altro piede già pronto.",
+		"poggia una spalla contro un palo, un ritratto dell'ozio, ma le ginocchia non sono mai del tutto tese.",
+	},
+	["cls.rogue.muse.w29.limber.019"] = {
+		"Tutto ciò che è silenzioso comincia dai fianchi. Fianchi rigidi vogliono dire passi corti, e i passi corti fanno rumore. Così i fianchi li allungo ogni volta che posso.",
+		"La gente pensa che siano i piedi. Sono le anche. Anche sciolte, passi lunghi e morbidi; anche rigide, e cammino come una sedia trascinata.",
+	},
+	["cls.rogue.muse.w29.limber.020"] = {
+		"I piedi conoscono passi che la testa ha scordato di aver imparato. Strada facendo, il corpo ha cominciato a prendere appunti per conto suo.",
+		"Metà di quello che so fare non lo so spiegare. Il corpo ha imparato e la lezione se l'è tenuta per sé.",
+	},
+	["cls.rogue.muse.w29.limber.021"] = {
+		"prova un salto da fermo, atterra morbidamente, e lo ripete altre due volte senza alcun motivo visibile.",
+		"saltella leggero da un piede all'altro, poi scatta in alto da fermo e ricade senza strusciare.",
+	},
+	["cls.rogue.muse.w29.limber.022"] = {
+		"Una corda è una scala a pioli che vuole girare. La blocchi tra i piedi, lasci sollevare le gambe, e le braccia le tieni per l'ultimo tratto.",
+		"Sulla corda le braccia cedono molto prima delle gambe. Chi sale di spalle lo scopre a metà strada.",
+	},
+	["cls.rogue.muse.w29.limber.023"] = {
+		"Prima ci si allunga. Poi si rimpiange meno.",
+		"Un attimo per sciogliersi risparmia una settimana a zoppicare.",
+	},
+	["cls.rogue.muse.w29.limber.024"] = {
+		"I gomiti sono la cosa più goffa che possiedo. Trovano ogni stipite, ogni mensola, ogni vaso su ogni mensola.",
+		"Gomiti stretti al corpo. Metà del baccano di questo mestiere viene da gomiti che vanno a spasso per conto loro.",
+	},
+	["cls.rogue.muse.w29.limber.025"] = {
+		"disegna lenti cerchi con una caviglia, poi con l'altra, come se scrivesse lettere con la punta del piede.",
+		"si siede e fa ruotare piano ogni caviglia, aggrottando appena la fronte per quella che scricchiola.",
+	},
+	["cls.rogue.muse.w29.limber.026"] = {
+		"Prima di ogni salto nel vuoto lo misuro in altezze mie. Una è niente. Due, e le ginocchia chiedono di parlarmi. Tre, e mi cerco un'altra via per scendere.",
+		"Ogni salto verso il basso si paga in ginocchia. Ho imparato a leggere il prezzo prima di saltare, non dopo, quando arriva il conto.",
+		"Saltare giù è gratis. L'atterraggio si paga in ginocchia, e le ginocchia non fanno credito.",
+	},
+	["cls.rogue.muse.w29.limber.027"] = {
+		"Dopo uno scatto violento i polmoni lavorano come il mantice di una forgia, e mi costringo a respirare dal naso perché nessuno senta che sto pagando il conto.",
+		"Le gambe si ricaricano prima dei polmoni. Resto immobile, bocca chiusa, e lascio tornare il fiato senza dirlo a nessuno.",
+	},
+	["cls.rogue.muse.w29.limber.028"] = {
+		"Nessuno mi paga per stare in forma. Ma un ginocchio che cede su una cornice costa più di qualsiasi istruttore, così faccio gli esercizi noiosi e brontolo.",
+		"Stare in forma, in questo mestiere, è soprattutto noia: le stesse piegate sulle gambe, gli stessi allungamenti lenti, lo stesso restare appesi a una trave finché le dita protestano.",
+	},
+	["cls.rogue.muse.w29.limber.029"] = {
+		"si abbassa a terra per una breve serie di piegamenti sulle punte delle dita, poi si rialza con l'aria di chi era altrove.",
+		"esegue qualche piegamento lento sui polpastrelli aperti, senza fretta, e si rialza spolverandosi i palmi.",
+	},
+	["cls.rogue.muse.w29.limber.030"] = {
+		"Un corpo piccolo si nasconde meglio; uno lungo arriva più lontano. Qualunque forma mi sia toccata, il mestiere trova il modo di usarla e il modo di lamentarsene.",
+		"Ogni corporatura ha le sue fessure dove infilarsi e le sue cornici fuori portata. Ho smesso di desiderare un'altra forma e ho imparato quella che ho.",
+	},
+	["cls.rogue.muse.w29.limber.031"] = {
+		"So attraversare una stanza camminando all'indietro senza guardare. Strana cosa di cui vantarsi, e me ne vanto moltissimo.",
+		"Indietreggiare senza un'occhiata alle spalle richiede pratica: il tallone tasta, le dita decidono, gli occhi restano dove servono.",
+	},
+	["cls.rogue.muse.w29.limber.032"] = {
+		"C'è un momento, subito dopo uno scatto, in cui le gambe sono vuote e tutto dipende dal fatto che nessuno se ne accorga. Ho preso a volergli bene come si vuol bene a un dente cariato.",
+		"La prontezza torna sempre. Mai quando la voglio, sempre qualche conto dopo, come un amico inaffidabile ma onesto.",
+	},
+	["cls.rogue.muse.w29.limber.033"] = {
+		"Su, e con garbo.",
+		"Piedi, non tradite. Mani, non mollate.",
+	},
+	["cls.rogue.muse.w29.limber.034"] = {
+		"si strofina un pizzico di polvere tra i palmi per abitudine, come fa chi si arrampica, poi sembra accorgersi che non c'è niente da scalare.",
+		"si asciuga i palmi sui calzoni, vizio da scalatore, anche se in quel momento non c'è proprio niente da scalare.",
+	},
+	["cls.rogue.muse.w29.limber.035"] = {
+		"Strisciare è un'arte che nessuno ammira. Pancia bassa, gomiti che remano, e intanto si spera che non entri nessuno.",
+		"Sotto un carro, sotto un tavolo, sotto uno steccato: il corpo impara a farsi piatto come una lettera infilata sotto la porta.",
+	},
+	["cls.rogue.muse.w29.limber.036"] = {
+		"Quando corro davvero, a rotta di collo, dura poco e consuma tutto. Dopo, le gambe sembrano prese in prestito, e chi le ha prestate le rivuole.",
+		"Uno scatto vero, di quelli che sbavano il mondo ai bordi, è un prestito breve. Le gambe lo restituiscono piano, con gli interessi.",
+	},
+	["cls.rogue.muse.w29.limber.037"] = {
+		"È negli avambracci che finisce un'arrampicata. Le dita andrebbero avanti per sempre; è la carne dietro di loro a cedere per prima.",
+		"Ho gli avambracci sempre un po' più tesi di quanto vorrei. Reggono tutto il resto: me su una cornice, me sotto un architrave, me su una corda.",
+	},
+	["cls.rogue.muse.w29.limber.038"] = {
+		"si siede a gambe incrociate, la schiena dritta, e resta così, imperturbabile, ben oltre il punto in cui la maggior parte delle ginocchia avrebbe sporto reclamo.",
+		"siede sui talloni come chi aspetta per mestiere, e pare a proprio agio quanto chiunque su un cuscino.",
+	},
+	["cls.rogue.muse.w29.limber.039"] = {
+		"Scatto, scatto, scatto, poi una piccola pausa in cui fingo di studiarmi le unghie. La gente pensa che la pausa sia stile. Sono le gambe che si riempiono.",
+		"Tre mosse veloci e una lenta: quella lenta non è eleganza, checché se ne pensi. È il conto che si rimpingua.",
+	},
+	["cls.rogue.muse.w29.limber.040"] = {
+		"Si decide durante la rincorsa. Mai sull'orlo.",
+		"Il dubbio va prima del salto. Sull'orlo serve solo a farti inciampare.",
+	},
+	["cls.rogue.muse.w29.limber.041"] = {
+		"resta a lungo sulle punte, i talloni sollevati e il corpo senza il minimo ondeggiamento, poi ridiscende senza un suono.",
+		"si solleva in punta di piedi e resta lì, in perfetto equilibrio, come se ascoltasse qualcosa con i piedi.",
+	},
+	["cls.rogue.muse.w29.limber.042"] = {
+		"Le dita dei piedi fanno metà del lavoro e non ricevono un grazie. Fanno presa, tastano, sentono il pavimento attraverso il cuoio. Ogni tanto le muovo, giusto per far sapere che le ho notate.",
+		"Suole sottili, così le dita dei piedi possono leggere il terreno. Sono l'unica parte di me che legge, durante il lavoro.",
+	},
+	["cls.rogue.muse.w29.limber.043"] = {
+		"Nuoto come un sacco di attrezzi. Nessuno ha bisogno di vederlo.",
+		"Nell'acqua tutta la mia prontezza va a fondo. Non guardate, per favore.",
+	},
+	["cls.rogue.muse.w29.limber.044"] = {
+		"Mi siedo sul bordo di ogni sedia, i piedi raccolti sotto. Da una vera stravaccata ci vogliono due mosse per uscire, e io ne voglio spendere una sola.",
+		"Le poltrone profonde sono trappole imbottite. Mi appollaio col peso in avanti, così alzarsi è un solo movimento e non una trattativa.",
+	},
+	["cls.rogue.muse.w29.limber.045"] = {
+		"Sapere esattamente fin dove arriva il mio braccio vale più di un braccio più lungo. Lo misuro contro mensole e architravi senza volerlo.",
+		"La mia portata è un numero che tengo nelle dita. Ogni mensola, ogni trave, ogni chiavistello alto viene misurato con quello, per abitudine.",
+	},
+	["cls.rogue.muse.w29.limber.046"] = {
+		"Dalle finestre si passa coi piedi avanti o con la testa avanti, mai di pancia. Di pancia è così che si resta incastrati a metà, scalciando nel vuoto.",
+		"Una finestra è una porta con delle ambizioni. Ci si passa di fianco, una gamba, il corpo, l'altra gamba, e le mani libere per il davanzale.",
+	},
+	["cls.rogue.muse.w29.limber.047"] = {
+		"si piega in avanti fino a toccarsi le punte dei piedi, resta così, e risale piano con appena una smorfia.",
+		"si piega in due, i palmi piatti accanto agli stivali, e resta così per un conto lento prima di srotolarsi.",
+	},
+	["cls.rogue.muse.w29.limber.048"] = {
+		"Attenzione alla spalla. Fa tutto il lavoro di appendersi e niente di quello di guarire.",
+		"Le spalle. Trattale bene: mi reggono quando nient'altro lo fa.",
+	},
+	["cls.rogue.muse.w29.limber.049"] = {
+		"acchiappa una mosca al volo, considera per un attimo il pugno chiuso e la lascia andare.",
+		"chiude la mano su una mosca di passaggio senza dare l'impressione di guardare, poi la riapre e guarda la mosca allontanarsi, un po' offesa.",
+	},
+	["cls.rogue.muse.w29.limber.050"] = {
+		"lascia rotolare un sassolino dal dorso della mano e lo riprende prima che tocchi terra.",
+		"lancia in alto un sassolino, lo lascia cadere oltre il fianco e lo coglie al volo all'ultimo istante, due volte.",
+	},
+	["cls.rogue.muse.w29.limber.051"] = {
+		"Afferrare una cornice è la parte facile. Poi viene la trazione: dita, polsi, gomiti, il petto oltre il bordo, e mai uno scalcio, perché scalciare striscia.",
+		"Le mani mi portano fino al bordo; la pancia mi porta oltre. Nessuno ti avverte che arrampicarsi è soprattutto una faccenda di addominali.",
+	},
+	["cls.rogue.muse.w29.mask.001"] = {
+		"Il segreto di un travestimento è un dettaglio vistoso. Dagli una zoppia o un cappello piumato, e ricorderanno quello invece di me.",
+		"I testimoni descrivono la cosa più strana che hanno visto. Allora gliene regalo una, e la abbandono all'angolo successivo.",
+	},
+	["cls.rogue.muse.w29.mask.002"] = {
+		"Il difficile, quando si fa finta di essere un altro, sono le piccole scelte. Riderebbe a una battuta brutta? Con che piede salirebbe un gradino?",
+		"Cambiarsi d'abito lo sanno fare tutti. Il guaio è sapere se quell'altra persona direbbe grazie, o chiederebbe scusa, o nessuna delle due.",
+	},
+	["cls.rogue.muse.w29.mask.003"] = {
+		"A volte porto una faccia così a lungo che mi scordo di toglierla. Poi qualcuno pronuncia il mio vero nome e trasalisco.",
+		"Dopo tanto tempo passato a essere qualcun altro, il mio nome vero suona come uno sconosciuto che chiama dall'altra parte della strada.",
+	},
+	["cls.rogue.muse.w29.mask.004"] = {
+		"Ho perso il conto di quale versione di me sia quella vera. Ho il sospetto che sia quella che se ne preoccupa.",
+		"Tante facce, e una sola resta sveglia a chiedersi quale sia. Probabilmente sono io.",
+	},
+	["cls.rogue.muse.w29.mask.005"] = {
+		"Una maschera calza un po' peggio a ogni giorno che passa. È fatta per un pomeriggio, non per una stagione.",
+		"Le facce finte sfregano. Tienine una oltre il dovuto e comincia a stringere in punti che non sapevi di avere.",
+	},
+	["cls.rogue.muse.w29.mask.006"] = {
+		"Un nome falso è facile da dare e difficile da portare. Il trucco è sceglierne uno a cui mi volterei davvero.",
+		"Scegli un nome finto che cominci come il tuo. Quando stai per dire quello sbagliato, la bocca è già a metà strada giusta.",
+	},
+	["cls.rogue.muse.w29.mask.007"] = {
+		"Un travestimento è fatto soprattutto di sicurezza. Entra come se ti avessero mandato a chiamare, e tutti daranno per scontato che sia così.",
+		"Datti l'aria di chi è atteso. La gente si inventerà da sola il motivo per cui sei lì, e lo difenderà al posto tuo.",
+	},
+	["cls.rogue.muse.w29.mask.008"] = {
+		"Fare la faccia di chi si è perso è il trucco più vecchio che conosca. Mi fa entrare, mi tira fuori dai guai e ogni tanto mi fa saltare la fila.",
+		"Una fronte aggrottata e una svolta sbagliata aprono più porte di qualsiasi chiave. Nessuno sospetta di chi chiede palesemente la strada.",
+	},
+	["cls.rogue.muse.w29.mask.009"] = {
+		"La mia coscienza non mi ferma mai. Mi segue dopo, facendo domande.",
+		"Una coscienza ce l'ho. Sul momento non fa granché: aspetta che mi sieda, e poi si schiarisce la voce.",
+	},
+	["cls.rogue.muse.w29.mask.010"] = {
+		"Il peggio di vivere di bugie è che la gentilezza comincia a sembrare un altro trucco. Anche la mia.",
+		"Ho recitato l'affetto così tante volte che quando lo provo davvero gli cerco le cuciture, come a un costume qualsiasi.",
+	},
+	["cls.rogue.muse.w29.mask.011"] = {
+		"Ho più coraggio quando nessuno sa come mi chiamo. L'anonimato presta un coraggio che non si è mai pagato.",
+		"Con un nome falso oso più di quanto avrei diritto. Col mio nome vero non ne avrei tentato nemmeno la metà.",
+	},
+	["cls.rogue.muse.w29.mask.012"] = {
+		"I nervi danno il peggio prima, mai durante. Se potessi cominciare ogni lavoro a metà, non avrei paura di niente.",
+		"A spaventare è l'attesa. Quando le mani hanno da fare, la paura non trova dove sedersi.",
+	},
+	["cls.rogue.muse.w29.mask.013"] = {
+		"Anche andarsene richiede fegato. Portare a termine un piano sbagliato lo sa fare chiunque. Per fermarsi serve spina dorsale.",
+		"C'è un coraggio che nessuno ammira: tornare indietro quando le cose si mettono male, con tutti che ti guardano rinunciare.",
+	},
+	["cls.rogue.muse.w29.mask.014"] = {
+		"Parlo fra me e me più di quanto ammetterei. Qualcuno dovrà pur sentire le parti geniali.",
+		"Il mio pubblico migliore sono io, che borbotto. Esigente, ma giusto.",
+	},
+	["cls.rogue.muse.w29.mask.015"] = {
+		"La solitudine mi si addice. È l'unica compagnia che non mi chiede mai da dove arrivo.",
+		"Stare da soli riposa. Nessuno pretende il resoconto del mio pomeriggio.",
+	},
+	["cls.rogue.muse.w29.mask.016"] = {
+		"C'è chi si sente solo in mezzo agli altri. Io il contrario: la solitudine mi prende quando qualcuno mi guarda dritto e aspetta la verità.",
+		"La compagnia la reggo. Quello che mi svuota è lo sguardo fermo e paziente di chi vorrebbe davvero conoscermi.",
+	},
+	["cls.rogue.muse.w29.mask.017"] = {
+		"Mi vesto in modo dimesso per chiunque, ma i miei guanti sono ottimi. Nessuno guarda i guanti. Lo so io, e mi basta.",
+		"Una piccola vanità: guanti di pregio sotto una manica qualunque. Nessuno li ha mai notati, ed è metà del piacere.",
+	},
+	["cls.rogue.muse.w29.mask.018"] = {
+		"Mi piace l'astuzia più della ricchezza. È una preferenza che costa cara.",
+		"Fammi scegliere fra una borsa piena e una soluzione elegante, e sbaglierò ogni volta, col sorriso.",
+	},
+	["cls.rogue.muse.w29.mask.019"] = {
+		"Nessuno loderà mai il mio lavoro migliore. Così lo lodo da me, sottovoce, con una generosità sfacciata.",
+		"I miei momenti migliori ricevono una sola recensione, sempre entusiasta. La scrivo io.",
+	},
+	["cls.rogue.muse.w29.mask.020"] = {
+		"Quello che voglio è semplice: una porta con una serratura che posso aprire solo io, e una sedia dall'altra parte.",
+		"Un giorno, una stanzetta con un solo ingresso, una sola chiave e nessun segreto altrui dentro. Tutto qui.",
+	},
+	["cls.rogue.muse.w29.mask.021"] = {
+		"Un giorno vorrei che una persona sola mi conoscesse. Non la fama: qualcuno che mi conosca fino in fondo.",
+		"Una folla che sappia il mio nome non mi serve. Mi basterebbe qualcuno che sappia tutto il resto.",
+	},
+	["cls.rogue.muse.w29.mask.022"] = {
+		"Voglio vedere tutto ciò che c'è da vedere, e farmi vedere quasi da niente.",
+		"Tutto: ogni strada, ogni stanza, guardata da vicino e lasciata esattamente com'era. È questa la mia ambizione.",
+	},
+	["cls.rogue.muse.w29.mask.023"] = {
+		"Non cerco l'oro, né la fama, né la vendetta. Mi piace il lavoro e basta. È questa la verità imbarazzante.",
+		"La gente si aspetta un motivo grandioso. Non c'è. Mi diverte, e preferirei che non si sapesse.",
+	},
+	["cls.rogue.muse.w29.mask.024"] = {
+		"La libertà, per me, è uno zaino che sollevo con una mano e nessuno che saprebbe dove cercarmi.",
+		"Possedere poco, dovere ancora meno, non dire a nessuno che strada prendo. Per quel che capisco, essere liberi è questo.",
+	},
+	["cls.rogue.muse.w29.mask.025"] = {
+		"Mento a tutti tranne che a me {g:stesso|stessa}. È la regola. Certi giorni è l'unica che riesco a rispettare.",
+		"Le bugie che racconto a me {g:stesso|stessa} sono le più pericolose. Sono le uniche che nessun altro controlla.",
+	},
+	["cls.rogue.muse.w29.mask.026"] = {
+		"I testimoni ricordano l'altezza, ma l'altezza è soprattutto portamento. Perdo una spanna solo facendo la faccia delusa.",
+		"Spalle cascanti, un ginocchio appena piegato, e lo sconosciuto alto descritto da tutti non è mai esistito.",
+	},
+	["cls.rogue.muse.w29.mask.027"] = {
+		"L'età è il travestimento più facile. Incurvati un po', rallenta, e i giovani smettono del tutto di vederti.",
+		"Aggiungi una schiena curva e un passo incerto, e la gente ti gira intorno con garbo senza degnarti di un'occhiata.",
+	},
+	["cls.rogue.muse.w29.mask.028"] = {
+		"Nessuno guarda due volte chi sta chiedendo scusa. Io tengo pronta una bella scusa, come altri un coltello di riserva.",
+		"Uno scusi, un inchino, un passo indietro. L'attrezzo migliore che porto, e nessuno me lo cerca mai addosso.",
+	},
+	["cls.rogue.muse.w29.mask.029"] = {
+		"Sorridi alla guardia. Non troppo. Un sorriso largo è una domanda; un cenno del capo è una risposta.",
+		"A una sentinella un cenno, mai un ghigno. I ghigni fanno chiedere cosa ci sia da ridere.",
+	},
+	["cls.rogue.muse.w29.mask.030"] = {
+		"Ho una faccia per i mercanti, una per le guardie e una per gli sconosciuti per strada. Quella per me la sto ancora mettendo a punto.",
+		"Ho un intero guardaroba di espressioni per gli altri. Quando non c'è nessuno non so mai quale indossare.",
+	},
+	["cls.rogue.muse.w29.mask.031"] = {
+		"La cortesia è la maschera migliore che esista. Di' per favore e grazie, e la gente si scorda di chiedersi chi sei.",
+		"Le buone maniere sono un cappuccio che nessuno nota. Tieni una porta, bada ai gomiti, e diventi soltanto «quello educato».",
+	},
+	["cls.rogue.muse.w29.mask.032"] = {
+		"La compassione è un ottimo travestimento. Un'aria un po' trasandata e un po' abbattuta, e la gente distoglie lo sguardo per educazione.",
+		"Niente fa voltare gli occhi come una lieve miseria. Funziona così bene che ogni volta mi sento in colpa.",
+	},
+	["cls.rogue.muse.w29.mask.033"] = {
+		"Ci sono cose che non farei per nessun prezzo. La lista è breve, e non la leggo mai ad alta voce, caso mai qualcuno faccia un'offerta.",
+		"Dei limiti li ho. Li tengo per me, soprattutto perché nessuno provi a comprarli.",
+	},
+	["cls.rogue.muse.w29.mask.034"] = {
+		"Il senso di colpa è solo curiosità per la versione dell'altro, arrivata in ritardo.",
+		"Il rimorso è un messaggero lento. Si presenta molto dopo, portando il punto di vista di chi stava dall'altra parte.",
+	},
+	["cls.rogue.muse.w29.mask.035"] = {
+		"Il rimpianto frequenta strane compagnie. Non arriva mai per le cose grandi: arriva per una parola, per uno sguardo sorpreso.",
+		"Quello che mi tormenta dopo non è mai ciò che mi aspetterei. Un'alzata di spalle, un grazie che non meritavo: sono le inezie a restare.",
+	},
+	["cls.rogue.muse.w29.mask.036"] = {
+		"Non mi spaventa farmi prendere. Mi spaventa farmi prendere da qualcuno che sembra deluso, invece che arrabbiato.",
+		"La rabbia la schivo. Lo sguardo sommesso e deluso di chi si aspettava di meglio è la cosa a cui non so rispondere.",
+	},
+	["cls.rogue.muse.w29.mask.037"] = {
+		"La mia paura più strana è la più banale: entrare un giorno in una stanza senza niente da nascondere, e non sapere dove mettere le mani.",
+		"Ho paura di pochissime cose. Le domande sincere, fatte con gentilezza, sono una di quelle.",
+	},
+	["cls.rogue.muse.w29.mask.038"] = {
+		"Una maschera è solo una faccia più educata.",
+		"Maschere? Le portano tutti. La mia è solo fatta meglio.",
+	},
+	["cls.rogue.muse.w29.mask.039"] = {
+		"Sono esattamente chi dico di essere. Questa settimana, almeno.",
+		"Certo che mi chiamo così. Per il momento.",
+	},
+	["cls.rogue.muse.w29.mask.040"] = {
+		"La coscienza? Ce l'ho. È piccola, ma morde.",
+		"Sì, da qualche parte qui dentro c'è una coscienza. Minuscola. Denti aguzzi.",
+	},
+	["cls.rogue.muse.w29.mask.041"] = {
+		"Ti direi il mio vero nome, ma non te lo sei guadagnato. A dire il vero, nemmeno io.",
+		"Il mio nome vero? Non è in vendita. Certi giorni nemmeno per me.",
+	},
+	["cls.rogue.muse.w29.mask.042"] = {
+		"La curiosità è un vizio. Io il mio lo coltivo con grande cura.",
+		"Dicono che la curiosità metta nei guai. La mia ha ottimo gusto in fatto di guai.",
+	},
+	["cls.rogue.muse.w29.mask.043"] = {
+		"Chiedimi quello che vuoi. Qualcosa risponderò.",
+		"Avanti, interrogami. Una risposta l'avrai. Magari non alla tua domanda.",
+	},
+	["cls.rogue.muse.w29.mask.044"] = {
+		"borbotta un nome, poi un altro, come per capire quale dei due suoni più credibile.",
+		"prova sottovoce qualche nome e li scarta uno a uno, come cappotti che non stanno bene.",
+	},
+	["cls.rogue.muse.w29.mask.045"] = {
+		"passa in rapida successione da un ghigno a un cipiglio a un'aria vagamente confusa, come un musicista che fa le scale.",
+		"si esercita in un'espressione di candida sorpresa, di quelle che basterebbero a qualunque guardia, e ne sembra {g:soddisfatto|soddisfatta}.",
+	},
+	["cls.rogue.muse.w29.mask.046"] = {
+		"cambia postura per piccoli gradi, schiena dritta, poi spalle umili, poi nulla di particolare, come se si provasse addosso degli sconosciuti.",
+		"prova una schiena curva, poi un'andatura spavalda, e infine si ferma a metà, come chi sceglie chi essere la prossima volta.",
+	},
+	["cls.rogue.muse.w29.mask.047"] = {
+		"guarda il proprio riflesso in una fibbia lucida e si concede un piccolo cenno di vanità.",
+		"intravede la propria faccia in un pezzo di metallo lucido, si sistema una ciocca e distoglie lo sguardo un po' troppo in fretta.",
+	},
+	["cls.rogue.muse.w29.mask.048"] = {
+		"tormenta un filo sciolto del guanto, aggrotta la fronte, poi decide che il guanto è troppo bello per rovinarlo e lo lascia stare.",
+		"liscia una piega della manica con una cura sorprendente, per chi si veste apposta per non farsi notare.",
+	},
+	["cls.rogue.muse.w29.mask.049"] = {
+		"si ferma un attimo, la testa appena inclinata, come chi controlla se la coscienza abbia qualcosa da aggiungere.",
+		"s'interrompe a metà di un pensiero con una lieve smorfia, come se una vocina interiore si fosse schiarita la gola.",
+	},
+	["cls.rogue.muse.w29.mask.050"] = {
+		"lancia una moneta per decidere qualcosa, la riprende e se la intasca senza guardare, come se la risposta la sapesse già.",
+		"lancia una moneta, la sbatte sul dorso della mano e non solleva la mano per vedere.",
+	},
+	["cls.rogue.muse.w29.mask.051"] = {
+		"ripete a mezza voce una breve storia, cambiando ogni volta un piccolo dettaglio finché non suona giusta.",
+		"mormora sempre le stesse poche frasi, ritoccando una parola qui, una pausa là, a lucidare un alibi.",
+	},
+	["cls.rogue.muse.w29.mask.052"] = {
+		"lascia cadere le spalle e spegne lo sguardo, e in un attimo diventa qualcuno che non merita una seconda occhiata.",
+		"cancella di colpo ogni interesse dal viso, come gesso da una lavagna, e resta uno sconosciuto perfettamente insignificante.",
+	},
+	["cls.rogue.muse.w29.mask.053"] = {
+		"ride una volta, piano, di qualche battuta privata, e chiaramente non ha intenzione di condividerla.",
+		"ridacchia fra sé di qualcosa che nessun altro vedrebbe, poi si ricompone come se l'avessero {g:colto|colta} in flagrante.",
+	},
+	["cls.rogue.muse.w29.mask.054"] = {
+		"dice qualche parola con un accento preso in prestito, storce il naso al risultato e le riprova un tono più basso.",
+		"ripete un semplice saluto con tre accenti diversi, a quanto pare scontento di tutti.",
+	},
+	["cls.rogue.muse.w29.mask.055"] = {
+		"conta qualcosa sulle dita, con l'aria di chi deve tenere in piedi più storie contemporaneamente.",
+		"enumera qualcosa sulle dita, perde il filo e ricomincia dal pollice, {g:accigliato|accigliata}: nomi, forse, o versioni dei fatti.",
+	},
+	["cls.rogue.muse.w29.mask.056"] = {
+		"canticchia qualche nota allegra, si ferma di colpo e si guarda intorno come se l'avessero {g:sorpreso|sorpresa} a essere qualcun altro.",
+		"comincia a fischiettare, ci ripensa, e torna alla faccia di chi non ha mai fischiettato in vita sua.",
+	},
+	["cls.rogue.muse.w29.mask.057"] = {
+		"si liscia i capelli con un gesto rapido, poi li arruffa di nuovo apposta: l'ordine, a quanto pare, si ricorda.",
+		"si sistema il colletto, ci pensa su e lo rimette storto, come se l'ordine fosse un rischio da evitare.",
+	},
+	["cls.rogue.muse.w29.mask.058"] = {
+		"fa rotolare un sassolino fra due dita, piano, finché qualunque cosa {g:lo|la} tormentasse sembra tacere.",
+		"rigira un sassolino liscio nel palmo, un piccolo rito privato per tenere a bada i nervi.",
+	},
+	["cls.rogue.muse.w29.mask.059"] = {
+		"si passa entrambe le mani sul viso, lentamente, come chi si toglie una maschera portata troppo a lungo.",
+		"si preme per un attimo i palmi sugli occhi, e li abbassa con una faccia più semplice e più stanca.",
+	},
+	["cls.rogue.muse.w29.mask.060"] = {
+		"prova sottovoce un «grazie» caldo e dimenticabile, il tono del buon cliente che nessuno ricorderà.",
+		"mormora qualche convenevole a nessuno, saggiandone la giusta dose di banalità.",
+	},
+	["cls.rogue.muse.w29.mask.061"] = {
+		"Ogni faccia nuova che imparo a portare mi insegna qualcosa di chi la porta davvero. Questa parte non me l'aspettavo.",
+		"Fai finta di essere un facchino stanco abbastanza a lungo e cominci a capire i facchini stanchi. È uno strano modo di diventare più buoni.",
+	},
+	["cls.rogue.muse.w29.mask.062"] = {
+		"Sto ancora imparando quali facce indossare e quando. Di solito metto quella sbagliata, poi chiedo scusa con quella giusta.",
+		"Per ora i miei travestimenti ingannano un mulo e un oste molto stanco. È un inizio.",
+	},
+	["cls.rogue.muse.w29.mask.063"] = {
+		"Il segreto del fegato è decidere prima. Così, quando arriva il momento, non resta niente su cui discutere.",
+		"Prendo la decisione presto, a mente calma, e alla versione spaventata di me non lascio diritto di voto.",
+	},
+	["cls.rogue.muse.w29.orc.001"] = {
+		"Per generazioni, un orco che colpiva di nascosto veniva nominato come si nomina un ladro a un banchetto. Ho scelto il mestiere lo stesso, e quel vecchio cipiglio me lo porto dietro.",
+		"I clan di un tempo affrontavano il nemico a viso aperto, urlando. Una lama nascosta non meritava canti, e certi anziani guardano ancora la mia come se puzzasse.",
+		"La mia gente amava la carica e la sfida dichiarata. Chi sceglie la via nascosta si porta dietro un po' della loro disapprovazione, e io le ho fatto posto nello zaino.",
+	},
+	["cls.rogue.muse.w29.orc.002"] = {
+		"Attorno ai fuochi gli anziani discutono ancora se il lavoro dell'esploratore sia onorevole. Lo discutono a gran voce, ed è così che so sempre dove sono seduti.",
+		"La via nascosta è una via d'onore? Gli anziani orchi ne discutono da sempre, ma non hanno mai smesso di chiedere a un esploratore cosa c'è più avanti.",
+		"Metà dei clan pensa che la lama dell'esploratore sia vigliacca, l'altra metà che sia furba. Tutti quanti, però, vogliono per primi le sue notizie.",
+	},
+	["cls.rogue.muse.w29.orc.003"] = {
+		"Chi è uscito dai campi di internamento racconta che la prima lezione, là dentro, era passare inosservati agli occhi delle guardie. Thrall ha liberato gli orchi da quelle mura. La lezione è rimasta, e qualcuno di noi ne ha fatto un mestiere.",
+		"Nei campi, dicono i sopravvissuti, l'orco di cui le guardie si dimenticavano era quello che mangiava. Thrall ha abbattuto quelle mura; l'arte di farsi dimenticare è sopravvissuta.",
+	},
+	["cls.rogue.muse.w29.orc.004"] = {
+		"Orgrimmar tiene i suoi guerrieri nella Valley of Honor e i suoi furfanti giù nel Cleft of Shadow. Nessuno ha avuto bisogno di mettere quell'opinione per iscritto: l'hanno costruita.",
+		"All'onore spetta una valle a cielo aperto. A quelli come me, una spaccatura nella roccia. I costruttori di Orgrimmar sono stati chiari.",
+		"I guerrieri si addestrano in alto, dove tutti li vedono. I furfanti nel Cleft, dove nessuno è costretto a guardarli. Orgrimmar è sincera sui propri gusti.",
+	},
+	["cls.rogue.muse.w29.orc.005"] = {
+		"chiude in avanti le spalle larghe e abbassa la testa, costringendo una corporatura d'orco a occupare meno mondo possibile.",
+		"raccoglie le pesanti spalle d'orco verso il basso: un corpo grande che si esercita, come spesso fa, a sembrarne uno più piccolo.",
+	},
+	["cls.rogue.muse.w29.orc.006"] = {
+		"Nessun orco sarà mai piccolo. Quindi non provo a esserlo: provo a restare immobile. Un macigno che nessuno guarda due volte vale quanto un sassolino.",
+		"Le spalle grosse non si ripiegano. Posso però smettere di muoverle, e un orco immobile si rivela soltanto un altro bozzo del paesaggio.",
+	},
+	["cls.rogue.muse.w29.orc.007"] = {
+		"Ogni orco cresce imparando a lasciar uscire il grido di guerra. Tenerlo dietro i denti, dove sbatte e vuole uscire, è la disciplina più dura di questo mestiere per chi è della mia gente.",
+		"Il grido sta nella gola di un orco fin dal primo scontro. Un furfante dell'Orda impara a ingoiarlo e a conservarlo per dopo, quando può servire a qualcosa.",
+		"Sotto le costole aspetta sempre un grido di guerra. Quasi ogni giorno lo tengo giù come un coperchio su una pentola.",
+	},
+	["cls.rogue.muse.w29.orc.008"] = {
+		"Cuoio, non maglia. Sì, ho sentito i fanti ridere. Ridono più forte di come camminano, e camminano fortissimo.",
+		"Pelle da codardi, la chiamano i fanti. Va bene. I codardi li sentono arrivare da tre colline di distanza.",
+	},
+	["cls.rogue.muse.w29.orc.009"] = {
+		"Un lupo avanza basso e muto a lungo, prima di ululare. La mia gente ha sempre amato l'ululato. Io ho preso l'altra metà della lezione.",
+		"Da prima ancora di avere un'Orda, gli orchi cavalcano i lupi. Guardane uno a caccia e c'è tutto il mestiere: ventre a terra, orecchie in avanti, e l'ululato tenuto per dopo.",
+		"I lupi hanno insegnato agli orchi a cavalcare. Avrebbero potuto insegnarci anche a cacciare in silenzio, se qualcuno avesse voluto ascoltare oltre l'ululato.",
+	},
+	["cls.rogue.muse.w29.orc.010"] = {
+		"L'Orda di Thrall è giovane e circondata. Ha bisogno di esploratori, messaggeri e mani silenziose quanto di asce. È lì che mi guadagno il mio posto.",
+		"Un'Orda giovane, con nemici su ogni confine, non può vincere tutto caricando. Qualcuno deve guardare per primo. Il Capoguerra lo sa, anche se i vecchi guerrieri brontolano.",
+	},
+	["cls.rogue.muse.w29.orc.011"] = {
+		"La parola «ombra» non piace agli orchi più anziani. L'ultima volta che il nostro popolo si fidò di qualcosa chiamato Shadow Council, finì venduto ai demoni.",
+		"Parla di ombre a un orco che ricorda la vecchia Orda e guarda il suo viso chiudersi. Gli stregoni dello Shadow Council hanno sporcato quella parola molto prima che la usasse un furfante.",
+	},
+	["cls.rogue.muse.w29.orc.012"] = {
+		"L'onore, come lo intendo io, sta nella parola data e in chi risparmio. Il punto in cui cade la lama non è mai stato parte del patto.",
+		"Nell'onore degli orchi c'è posto anche per me, a leggerlo bene. Lealtà verso i tuoi, pietà per chi è indifeso, debiti pagati. Da nessuna parte c'è scritto «di fronte».",
+		"Il mio filo non ha regole sugli angoli. La mia parola sì, e tra gli orchi è quella la parte che conta.",
+	},
+	["cls.rogue.muse.w29.orc.013"] = {
+		"Nessuno abbassa la voce vicino a un peone che trascina tronchi. Prima fai amicizia coi peoni, coi capi dopo.",
+		"I peoni sono gli orchi meglio informati che esistano. Ovunque, ignorati, e sentono ogni parola. Li ammiro, da collega.",
+	},
+	["cls.rogue.muse.w29.orc.014"] = {
+		"batte via un po' di polvere rossa dalle cuciture degli stivali: la polvere di Durotar, che dall'equipaggiamento di un orco non se ne va mai del tutto.",
+		"strofina una macchia di terra rossa di Durotar penetrata a fondo nel cuoio, all'altezza di un ginocchio, e ci rinuncia con un grugnito.",
+	},
+	["cls.rogue.muse.w29.orc.015"] = {
+		"Forte non vuol dire per forza rumoroso. Ci ho messo un po' a convincere i miei stessi piedi.",
+		"Pelle verde e passo leggero. Ridi pure: prima che tu finisca, qui non ci sarà più nessuno.",
+	},
+	["cls.rogue.muse.w29.orc.016"] = {
+		"La vecchia Orda aveva le sue spie, raccontano le storie, e una di loro era mezz'orca e nessuno si fidava di lei. Ci penso, a volte, quando i guerrieri mi guardano di traverso.",
+		"Si racconta di una spia mezz'orca ai tempi della prima guerra, usata da tutti e amata da nessuno. La storia è vecchia. Gli sguardi di traverso che descrive, no.",
+	},
+	["cls.rogue.muse.w29.orc.017"] = {
+		"Le dita di un orco sono fatte per il manico di un'ascia, non per un grimaldello. Insegnare alle mie a sentire un perno che cede è stato lento, e ogni forziere ostinato che apro è ancora una piccola soddisfazione.",
+		"In mano a un orco, un grimaldello sembra uno stuzzicadenti. Alla serratura non importa quanto è grande la mano, solo quanto è paziente.",
+	},
+	["cls.rogue.muse.w29.orc.018"] = {
+		"posa le pesanti mani verdi sulle ginocchia e le lascia lì, perfettamente immobili, come se l'immobilità fosse un muscolo da allenare.",
+		"appoggia entrambe le grandi mani sulle cosce e le tiene ferme per un lungo conteggio: una forza irrequieta a cui si insegna ad aspettare.",
+	},
+	["cls.rogue.muse.w29.orc.019"] = {
+		"Thrall è cresciuto tra gli umani e ha imparato il loro modo di leggere un campo di battaglia prima di sceglierne uno. Il Capoguerra sa quanto vale sapere le cose in anticipo. Per questo ascolta gli esploratori.",
+		"Dicono che Thrall abbia studiato le tattiche umane da schiavo e non le abbia mai dimenticate. Un capo che ha imparato a sue spese quanto valgono le informazioni rispetta il mio mestiere più dei vecchi capiclan.",
+	},
+	["cls.rogue.muse.w29.orc.020"] = {
+		"Zanne nascoste, bocca chiusa, sguardo basso. Il mio travestimento migliore. Convincente, no?",
+		"Nascondere un orco? Facile. Trovi qualcosa di più grosso e ci stai dietro.",
+	},
+	["cls.rogue.muse.w29.orc.021"] = {
+		"Il mio popolo ha passato anni sotto gli occhi dei carcerieri. Ora sono io a sorvegliare per l'Orda, da posti dove nessun carceriere ha mai pensato di guardare. Mi piace come gira la ruota.",
+		"Un tempo erano gli orchi a essere sorvegliati, contati come bestiame dietro le mura. Essere chi sorveglia sembra un debito saldato con la moneta giusta.",
+	},
+	["cls.rogue.muse.w29.orc.022"] = {
+		"Lo stomaco di un orco è rumoroso. Prima di un lungo appostamento mangio sempre, perché un brontolio di pancia arriva più lontano di qualunque passo.",
+		"Prima di ogni lavoro delicato mastico una striscia di carne secca. La pancia vuota di un orco si lamenta come un lupo di cattivo umore, e di quella compagnia faccio volentieri a meno.",
+	},
+	["cls.rogue.muse.w29.orc.023"] = {
+		"prova per qualche passo un'andatura leggera e morbida, poi si sorprende a pestare i piedi per pura abitudine d'orco e ricomincia da capo.",
+		"accenna qualche passo felpato, sente tornare nel ritmo il tonfo pesante di un tallone d'orco e riprende da principio con un sospiro.",
+	},
+	["cls.rogue.muse.w29.orc.024"] = {
+		"Erano coraggiosi, rumorosi e in torto, gli orchi che servirono i demoni. Il coraggio non disse loro nulla. Un solo esploratore silenzioso che avesse guardato dietro la tenda avrebbe forse salvato un mondo.",
+		"Nella vecchia Orda nessuno si chiese che cosa stessero davvero facendo gli stregoni. Non c'era nessuno il cui lavoro fosse guardare. Ci penso più spesso di quanto gli anziani vorrebbero.",
+	},
+	["cls.rogue.muse.w29.orc.025"] = {
+		"Orecchie fini, pelle verde, niente discorsi. Ai banchetti sono una pessima compagnia; in avanscoperta, la migliore.",
+		"Chiedimi di ululare a un banchetto e ti deluderò. Chiedimi cosa c'è oltre la prossima cresta e saprò risponderti.",
+	},
+	["cls.rogue.muse.w29.orc.026"] = {
+		"La rabbia degli orchi è un fuoco che vuole aria. Chi della mia gente sceglie questo mestiere impara a coprirla come la brace: bassa, nascosta, ancora abbastanza calda da servire.",
+		"La collera che ogni orco conosce non se ne va solo perché ho scelto un mestiere silenzioso. La piego piccola e la tengo vicina, dove scalda le mani senza illuminare la stanza.",
+	},
+	["cls.rogue.muse.w29.orc.027"] = {
+		"osserva il terreno davanti a sé con gli occhi socchiusi, come fanno i battitori orchi, cercando prima di tutto lo stelo piegato e il sasso girato.",
+		"china la testa e studia il tratto di terra più vicino con la pazienza di un battitore orco, il modo orchesco di chiedere al suolo chi è passato.",
+	},
+	["cls.rogue.muse.w29.orc.028"] = {
+		"Un fante che cade in prima linea si guadagna una canzone. Un esploratore che non torna si guadagna un'alzata di spalle. Lo sapevo quando ho scelto, e ho scelto lo stesso.",
+		"A Orgrimmar si canta di chi muore in prima linea. Gli esploratori, semplicemente, smettono di farsi vedere. È il prezzo di questo mestiere tra la mia gente, e la prima rata l'ho già pagata in orgoglio.",
+		"I guerrieri muoiono con fragore e vengono ricordati. Gli esploratori muoiono lontano e restano un'ipotesi. L'ho scelto a occhi aperti.",
+	},
+	["cls.rogue.muse.w29.orc.029"] = {
+		"I furfanti troll ridono di come si muovono gli orchi. Giusto. Accanto a un troll sembro un carro pieno di incudini.",
+		"I Darkspear del Cleft si muovono come acqua versata da una brocca. Io mi muovo come la brocca. Abbiamo deciso di studiarci a vicenda.",
+	},
+	["cls.rogue.muse.w29.orc.030"] = {
+		"Tra gli orchi si baratta più di quanto si compri. Anche il rapporto di un esploratore è una moneta, e tra la mia gente vale di più quando è breve.",
+		"Dillo breve, dillo vero, poi taci. I capi orchi vogliono un rapporto come vogliono un'ascia: semplice e affilato.",
+	},
+	["cls.rogue.muse.w29.orc.031"] = {
+		"si siede con le spalle contro qualcosa di solido e ascolta, le orecchie tese, con l'immobilità di chi ha deciso, per una volta, di non riempire il silenzio.",
+		"si accomoda senza una parola, una grande sagoma verde che tace e ascolta verso l'esterno invece di parlare.",
+	},
+	["cls.rogue.muse.w29.purse.001"] = {
+		"Le monete scendono. In qualunque borsa si raccolgono nell'angolo in basso, ed è lì che le dita vanno per prime.",
+		"Le monete si posano sempre in basso, nell'angolo più vicino a terra. Le dita imparano ad andare dritte lì e da nessun'altra parte.",
+	},
+	["cls.rogue.muse.w29.purse.002"] = {
+		"Ogni lupo che ho avvicinato di soppiatto mi ha dato la stessa risposta: niente tasche. Creature deludenti.",
+		"Prima o poi chiunque faccia questo mestiere prova a derubare un orso. L'orso non ha tasche. In compenso, ha delle opinioni.",
+	},
+	["cls.rogue.muse.w29.purse.003"] = {
+		"strofina lentamente il pollice contro due polpastrelli, come chi saggia la finezza di una farina.",
+		"sfiora col palmo il davanti di una giubba, più e più volte, esercitando un tocco troppo lieve per smuovere una ragnatela.",
+	},
+	["cls.rogue.muse.w29.purse.004"] = {
+		"Monete sì. Lettere mai. Anelli solo se il pollo ne porta più di uno.",
+		"Regole per le tasche: prendere le monete, lasciare i ricordi, e mai l'ultimo spicciolo di chi ha soltanto spiccioli.",
+		"Prendo quello che si spende. Quello che qualcuno ha tenuto per affetto, una ciocca di capelli, un fiore secco, un cavallino di legno, resta dov'era.",
+	},
+	["cls.rogue.muse.w29.purse.005"] = {
+		"Ogni tanto una tasca restituisce una cassettina ammaccata, chiusa a chiave, arrugginita, che tintinna. Anche i ladri hanno cose da nascondere ai ladri.",
+		"Alleggerisci una tasca e salta fuori una piccola cassetta ammaccata, ben chiusa. Quindi anche il derubato nascondeva qualcosa a quelli come me. Giusto.",
+	},
+	["cls.rogue.muse.w29.purse.006"] = {
+		"Tasche poco profonde, risvolti larghi, una borsa appesa a un solo laccio. La gente si veste come se volesse farsi derubare.",
+		"I sarti sono i miei soci silenziosi. Ogni tasca poco profonda è un piccolo regalo.",
+	},
+	["cls.rogue.muse.w29.purse.007"] = {
+		"Se una mano viene mai colta in una tasca, farà bene a trasformarsi in fretta in una stretta di mano.",
+		"Farsi sorprendere a metà del lavoro richiede una mossa sopra tutte: sorridere, e lasciare che la mano diventi una pacca amichevole sul braccio.",
+	},
+	["cls.rogue.muse.w29.purse.008"] = {
+		"si svuota sul palmo un mucchietto di cianfrusaglie, un mozzicone di cera, un dado solo, un fischietto di latta, e le esamina una a una con grande serietà prima di tenersi il dado.",
+		"fruga in una manciata di cianfrusaglie sottratte, mette da parte una biglia incrinata e sembra stranamente affezionarcisi.",
+	},
+	["cls.rogue.muse.w29.purse.009"] = {
+		"Quasi tutte le borse pendono da un nodo che il padrone ha stretto una volta e non ha più guardato. Quel nodo è tutta la serratura.",
+		"Il laccio di una borsa è una serratura che nessuno considera tale. Un nodo fatto alla buona, ed è come lasciare la porta socchiusa.",
+	},
+	["cls.rogue.muse.w29.purse.010"] = {
+		"La moneta non pesa niente. Quello che ho preso insieme a lei pesa un po' di più, e me lo porto dietro più a lungo.",
+		"Alleggerire una tasca è un lavoro leggero. Leggera è la moneta. Il resto è un piccolo disagio gelido che ho deciso di tenermi, per non diventare mai {g:sbadato|sbadata}.",
+	},
+	["cls.rogue.muse.w29.purse.011"] = {
+		"La tasca migliore è quella di chi sta spiegando qualcosa. Nessuno sorveglia la tasca mentre ha ragione.",
+		"Chi discute è spalancato. L'orgoglio occupa tutto lo spazio dove prima stava la prudenza.",
+	},
+	["cls.rogue.muse.w29.purse.012"] = {
+		"Quello che si cava dalle tasche è poco. Qualche spicciolo, una crosta di pane, un anello da quattro soldi. Il lavoro onesto rende di più, ed è la cosa più imbarazzante che io sappia.",
+		"Svuota tasca dopo tasca e guadagnerai comunque meno di una taglia decente. Questo, all'inizio, non te lo dice nessuno.",
+	},
+	["cls.rogue.muse.w29.purse.013"] = {
+		"Frugare i caduti è come vuotare tasche senza l'abilità. Lo faccio lo stesso, lo fanno tutti. Ma non lo conto come mestiere.",
+		"Frugare tra le cose di un nemico caduto non richiede nessun talento. Sfilare una borsa a uno vivo: quello è il mestiere.",
+	},
+	["cls.rogue.muse.w29.purse.014"] = {
+		"La maggior parte di quello che sfilo non mi serve. Lo prendo per dimostrare che le mani si ricordano ancora. Non è un buon motivo, e lo so.",
+		"Metà di quello che sottraggo non lo voglio nemmeno. È il fare che è difficile lasciare, non l'avere.",
+	},
+	["cls.rogue.muse.w29.purse.015"] = {
+		"si esercita sul proprio zaino, infilando una mano sotto la patta e ritirandola così piano che la fibbia non si muove nemmeno.",
+		"sfila una moneta dalla propria borsa senza guardare, la rimette, la sfila di nuovo, come altri tamburellerebbero con le dita.",
+	},
+	["cls.rogue.muse.w29.purse.016"] = {
+		"La moneta sfilata da una tasca conserva ancora il tepore di qualcuno. La spendo in fretta, prima che si raffreddi e cominci a sembrarmi mia.",
+		"Uno spicciolo appena uscito dalla tasca di uno sconosciuto ne conserva per un attimo il tepore. È quanto di più vicino a una stretta di mano mi capiti.",
+	},
+	["cls.rogue.muse.w29.purse.017"] = {
+		"Mai da chi sta davanti a una tomba. Mai da chi conta gli spiccioli due volte. Certe tasche sono sacre, qualunque cosa ne pensino i maestri.",
+		"C'è un elenco di persone che non derubo. È più lungo di quello delle persone che derubo, e mi dicono che non fa bene agli affari.",
+	},
+	["cls.rogue.muse.w29.purse.018"] = {
+		"Tagliare il laccio di una borsa è roba grossolana. Scioglierlo è arte. Ma niente batte il malcapitato che la posa per indicare qualcosa.",
+		"Il coltello è per i dilettanti e il nodo per gli artisti, ma le borse migliori sono quelle posate su un banco per un momento.",
+	},
+	["cls.rogue.muse.w29.purse.019"] = {
+		"Tante tasche custodiscono una lettera mai spedita. Piegata, ripiegata, morbida come stoffa nelle pieghe. Quelle le rimetto a posto.",
+		"Una lettera mai spedita, consumata a forza di tirarla fuori e rileggerla. Credo che mezzo mondo ne porti una addosso, e io non ne ho mai tenuta una.",
+	},
+	["cls.rogue.muse.w29.purse.020"] = {
+		"Quasi tutti portano addosso un portafortuna. Una zampa di coniglio, un chiodo storto, un sassolino di casa. Non ne ho mai preso uno. La fortuna rubata è la peggiore da portarsi dietro.",
+		"I portafortuna restano nelle loro tasche. Qualunque fortuna esista al mondo, preferisco non farla arrabbiare con me.",
+	},
+	["cls.rogue.muse.w29.purse.021"] = {
+		"Conta le chiavi alla cintura di qualcuno e sai che lavoro fa. Tante piccole: un dispensiere. Tre pesanti: un carceriere. Una sola appesa a un cordino sotto la camicia: qualcosa di personale.",
+		"Al collo, su un cordino, una chiave sola dice più di un intero mazzo tintinnante al fianco. Il mazzo custodisce una dispensa. Il cordino custodisce un segreto.",
+	},
+	["cls.rogue.muse.w29.purse.022"] = {
+		"Le guardie hanno sempre i dadi in tasca. Truccati, una volta su due. Anche la legge bara un po', quando si annoia.",
+		"Guarda nelle tasche di una guardia qualsiasi e troverai dei dadi. Sono le uniche persone che conosco che giocano d'azzardo in servizio e lo chiamano vigilanza.",
+	},
+	["cls.rogue.muse.w29.purse.023"] = {
+		"I mercanti girano con due borse: una magra da mostrare e una grassa in un posto scomodo. Il posto scomodo è sempre lo stesso.",
+		"Un mercante che paga da una borsa magra ne ha una grassa legata dove nessuna persona per bene guarderebbe. Per fortuna nessuno mi ha mai chiesto di essere una persona per bene.",
+	},
+	["cls.rogue.muse.w29.purse.024"] = {
+		"Più il viandante è povero, più roba si porta addosso. Una vita intera in due tasche: ecco qualcuno da lasciare in pace.",
+		"I ricchi portano poco con sé: le loro cose stanno in casa. Sono quelli con tutto cucito dentro la giubba ad avere di più da perdere.",
+	},
+	["cls.rogue.muse.w29.purse.025"] = {
+		"Le tasche degli studiosi sono inchiostro e briciole. Quelle dei minatori, una polvere di roccia che non va più via. I soldati portano una cote e qualcosa di casa.",
+		"Nella tasca del grembiule di un cuoco ci sono sale e un coltellino. In quella di un contadino, semi: sempre qualche seme, non si sa mai.",
+		"I cacciatori portano carne secca e una corda d'arco di ricambio. Gli scrivani, ceralacca e tre tipi di pennino.",
+	},
+	["cls.rogue.muse.w29.purse.026"] = {
+		"si tasta le tasche nell'ordine in cui le proverebbe un ladro, e sposta le monete nell'ultima.",
+		"saggia le proprie tasche con un tocco leggero da ladro, poi sposta qualche moneta in una cucitura più sicura, per nulla {g:convinto|convinta} del risultato.",
+	},
+	["cls.rogue.muse.w29.purse.027"] = {
+		"Una tasca non è che una serratura che si è scordata di chiudersi.",
+		"Le tasche. Sacchetti pieni di fiducia.",
+	},
+	["cls.rogue.muse.w29.purse.028"] = {
+		"Una borsa aperta lasciata su un tavolo mi fa prudere le dita come una ferita che si rimargina. Mi siedo sulle mani, ed è più difficile di qualsiasi serratura.",
+		"Le monete incustodite sono una prova, e io detesto le prove che mi impongo da me.",
+	},
+	["cls.rogue.muse.w29.purse.029"] = {
+		"intreccia le dita e le tiene ferme, come chi tiene al guinzaglio corto un cane irrequieto.",
+		"giunge le mani con decisione, come se avessero idee proprie da tenere d'occhio.",
+	},
+	["cls.rogue.muse.w29.purse.030"] = {
+		"Le commissioni normali sono difficili. Compro il pane come chiunque, e una parte di me ha già capito dove il fornaio tiene l'incasso.",
+		"Dal fornaio pago, sorrido, conto il resto. E per tutto il tempo una parte di me registra che il cassetto dell'incasso si inceppa.",
+	},
+	["cls.rogue.muse.w29.purse.031"] = {
+		"La tasca che conta non è mai quella ovvia. Cuciture interne, un falso orlo, il risvolto di uno stivale. La gente si crede furba, e lo è tutta negli stessi posti.",
+		"Anche le tasche nascoste hanno una forma. Una cucitura troppo spessa, un orlo che cade storto. La stoffa chiacchiera, se sai ascoltarla.",
+	},
+	["cls.rogue.muse.w29.purse.032"] = {
+		"cuce una tasca stretta nella fodera di una manica, con punti piccoli, regolari, del tutto anonimi.",
+		"spezza un filo coi denti e liscia una tasca interna appena cucita, perché nemmeno un ladro la trovi. Soprattutto un ladro.",
+	},
+	["cls.rogue.muse.w29.purse.033"] = {
+		"Il giorno in cui qualcuno mi sfila la borsa andrò su tutte le furie per un attimo, poi gli offrirò da bere e gli chiederò come ha fatto.",
+		"Se mai qualcuno riuscirà a svuotarmi una tasca, mi arrabbierò per poco. Poi vorrò delle lezioni.",
+	},
+	["cls.rogue.muse.w29.purse.034"] = {
+		"fa passare una moneta da una manica all'altra e ritorno, con tale scioltezza che le mani non sembrano mai incontrarsi.",
+		"fa sparire una moneta nel palmo, mostra la mano vuota e la ritira fuori dall'altra manica, per un pubblico di nessuno.",
+	},
+	["cls.rogue.muse.w29.purse.035"] = {
+		"allenta il laccio della propria borsa, lo rifà con un nodo difficile da sciogliere e dà uno strattone per esserne {g:sicuro|sicura}.",
+		"riannoda due volte i lacci di una borsa da cintura, il secondo nodo più strano del primo, e pare compiacersi di quanto sia scomodo.",
+	},
+	["cls.rogue.muse.w29.purse.036"] = {
+		"Dita leggere, coscienza pesante. Sulla seconda ci sto lavorando.",
+		"Mani svelte, rimorsi lenti. Ma i rimorsi arrivano sempre.",
+	},
+	["cls.rogue.muse.w29.troll.001"] = {
+		"Mezza giornata tra i rami per un solo buon momento: così aspettano i cacciatori della giungla della mia gente. Il mestiere che gli altri chiamano nuovo è la cosa più antica che un troll conosca.",
+		"Molto prima che qualcuno lo chiamasse mestiere da furfante, i troll stavano distesi sui rami sopra i sentieri della giungla, ad aspettare. Solo che non gli abbiamo mai dato un nome elegante.",
+	},
+	["cls.rogue.muse.w29.troll.002"] = {
+		"I Darkspear furono cacciati da un'isola all'altra prima che il Capoguerra ci trovasse. Una piccola tribù in fuga impara presto a colpire una volta e a essere altrove prima che arrivi la risposta.",
+		"Inseguita sul mare, in minoranza su ogni costa: la storia della mia tribù è il mestiere che pratico. Colpire, dileguarsi, sopravvivere per colpire un'altra volta.",
+		"Isola dopo isola, costa dopo costa, sempre dalla parte più debole. Per i Darkspear sopravvivere non ha mai voluto dire resistere: voleva dire non trovarsi dove cadeva il colpo.",
+	},
+	["cls.rogue.muse.w29.troll.003"] = {
+		"Un cacciatore di teste della tribù può restare al limite di una radura per ore senza un fremito, dicono gli anziani. La caccia alle teste non è la mia via. La pazienza, però, gliel'ho presa in prestito.",
+		"Dei cacciatori di teste Darkspear tutti lodano il lancio. Pochi notano quanto aspettano prima di lanciare. È quella la parte che studio.",
+	},
+	["cls.rogue.muse.w29.troll.004"] = {
+		"I troll lanciano bene. Lance, asce, coltelli, insulti. I coltelli sono gli unici che gli addestratori mi lasciano provare di proposito.",
+		"Il braccio di un troll è fatto per lanciare, dicono i cacciatori, e non ho motivo di contraddirli. Un coltello che lascia la mia mano resta la cosa più naturale che faccio.",
+		"Dai a un troll qualunque cosa con una punta e un po' di peso, e troverà un bersaglio. Io preferisco quelli che non vedono mai la mano muoversi.",
+	},
+	["cls.rogue.muse.w29.troll.005"] = {
+		"Ai loa piace il cacciatore astuto più di quello chiassoso, dicono gli stregoni della tribù. Non chiedo loro granché. Cerco solo di fare il genere di lavoro che guarderebbero sogghignando.",
+		"Alcuni loa sono imbroglioni anche loro, raccontano le vecchie storie. Se guardano il mio lavoro, spero che almeno uno se la rida.",
+	},
+	["cls.rogue.muse.w29.troll.006"] = {
+		"Stipiti, rami bassi, travi di taverna. La mia gente cresce alta, e i furfanti alti passano metà della vita piegati in due. Si scopre che è un'ottima postura per il mestiere.",
+		"Nessuno si aspetta che qualcuno della mia statura sia proprio quello che non ha notato. La mole di un troll è un travestimento che funziona al contrario.",
+	},
+	["cls.rogue.muse.w29.troll.007"] = {
+		"Cappuccio contro zanne. Zanne contro cappuccio. Tutti i giorni, la stessa lite.",
+		"Chi disegna i cappucci non ha mai conosciuto un troll.",
+	},
+	["cls.rogue.muse.w29.troll.008"] = {
+		"Vol'jin è un cacciatore d'ombre, e si fida di chi si muove in silenzio. Quando la tribù ha bisogno di occhi da qualche parte, sono quelli come me a partire.",
+		"Il nostro capo cammina con gli spiriti e vede più di quanto dica. Un furfante Darkspear serve Vol'jin nello stesso modo: vedere molto, dire poco.",
+	},
+	["cls.rogue.muse.w29.troll.009"] = {
+		"Guarda un raptor che bracca. Testa dritta, coda ferma, ogni passo calcolato. I troll li cavalcano da tanto tempo; qualcuno di noi ha anche imparato a camminare come loro.",
+		"Un raptor a caccia tiene la testa perfettamente immobile mentre il corpo si muove sotto. Ci ho messo parecchio a imitarlo, e ci sono quasi.",
+		"I raptor non caricano fino agli ultimi passi. Prima è tutto uno scivolare lento, a testa ferma. È la migliore lezione di avvicinamento che conosca.",
+	},
+	["cls.rogue.muse.w29.troll.010"] = {
+		"I troll della foresta dell'antico impero Amani combatterono gli elfi dalle cime degli alberi per secoli, raccontano le storie. La mia tribù non è Amani, ma ogni troll ritrova quel genere di guerra nei racconti dei vecchi.",
+		"Nei racconti più antichi, i cacciatori troll colpivano gli elfi dai rami e sparivano prima che le frecce rispondessero. Gli imperi sono caduti. Il trucco dei rami no.",
+	},
+	["cls.rogue.muse.w29.troll.011"] = {
+		"Calma, mon. Un troll che ti sorride è solo un troll che ti sorride. Quasi sempre.",
+		"Non badare a me, mon. Solo qualcuno di alto con le dita lunghe che si riposa un po'.",
+	},
+	["cls.rogue.muse.w29.troll.012"] = {
+		"Le lunghe braccia di un troll arrivano a una borsa alla cintura da un passo più lontano di quanto chiunque si aspetti. Le tasche non sanno quanto arriva lontano un Darkspear.",
+		"Un troll sfila un borsello da un passo e mezzo di distanza. La gente sorveglia lo spazio che crede vicino. Il nostro è più largo.",
+	},
+	["cls.rogue.muse.w29.troll.013"] = {
+		"I vecchi dardi della tribù erano intinti nei veleni della giungla molto prima che un mercante vendesse una fiala. Quando un troll sceglie questo mestiere, le mani ricordano qualcosa che la testa non ha mai imparato.",
+		"Cerbottane e dardi intinti sono un'antica arte troll, dicono gli stregoni della tribù. I veleni nella borsa di un furfante sono solo il ramo più giovane di un albero molto vecchio.",
+		"I troll intingevano dardi quando gli altri popoli affilavano ancora bastoni, si vantano gli stregoni della tribù. Una fiala nella borsa di un furfante è, in un certo senso, l'eredità di tutto un popolo.",
+	},
+	["cls.rogue.muse.w29.troll.014"] = {
+		"Gli anziani Darkspear dicono che il veleno va trattato con rispetto, mani pulite e nessuno a guardare. Ogni volta che tiro fuori una fiala rispetto tutte e tre le regole.",
+		"Tra i troll il veleno non è un imbroglio. È uno strumento da cacciatore, antico quanto la lancia. Ungo un filo con la stessa calma che la mia gente mette in un dardo.",
+	},
+	["cls.rogue.muse.w29.troll.015"] = {
+		"allunga lentamente un lungo braccio, come per misurare la distanza da qualcosa di invisibile, poi lo ritira con una soddisfazione silenziosa.",
+		"tende il braccio fino in fondo, quanto può tenderlo un troll, e sfiora l'aria con un dito, come a segnare dove si troverebbe la cintura di uno sconosciuto distratto.",
+	},
+	["cls.rogue.muse.w29.troll.016"] = {
+		"Le Echo Isles sono appena al largo, abbastanza vicine da vederle da Sen'jin, e per ora irraggiungibili. Tengo da parte un piccolo piano per loro, come si tiene un coltello per un'occasione speciale.",
+		"Casa è un anello di isole che la tribù ha dovuto lasciare. Finché non torneremo, il mestiere è un modo per restare all'erta e avere qualcosa da fare.",
+	},
+	["cls.rogue.muse.w29.troll.017"] = {
+		"Tra i troll, un bel trucco vale le stesse risate di una bella caccia. Gli orchi aggrottano la fronte davanti al mio mestiere. La mia gente mi chiede solo come ho fatto.",
+		"Gli orchi si tormentano chiedendosi se la via nascosta sia onorevole. Ai troll interessa solo se ha funzionato, e se c'era da ridere.",
+		"Chiedi a un orco del mio mestiere e ti farà un discorso sull'onore. Chiedilo a un troll e avrai un sogghigno e una storia su un sandalo sparito.",
+	},
+	["cls.rogue.muse.w29.troll.018"] = {
+		"si abbassa sui talloni, le lunghe braccia sciolte, e si fa così immobile che solo il lento volgersi del viso tra le zanne rivela che osserva qualcosa.",
+		"si appoggia sui talloni con un'agevole pazienza da troll, le mani a penzoloni tra le ginocchia, e il volto che segue lentamente qualcosa di indefinito.",
+	},
+	["cls.rogue.muse.w29.troll.019"] = {
+		"A Stranglethorn, raccontano, i sacerdoti Gurubashi cercano di risvegliare Hakkar. Se ci riescono, servirà ogni troll capace di muoversi senza farsi vedere, e io voglio esserci.",
+		"Un dio del sangue che si agita sotto Zul'Gurub è un problema dei troll prima che di chiunque altro. Fra tutte le mani silenziose della tribù, vorrei che le mie fossero tra le più ferme.",
+	},
+	["cls.rogue.muse.w29.troll.020"] = {
+		"Pazienza da felino, braccia da troll, e le buone maniere di nessuno dei due.",
+		"I cacciatori della tribù lo dicono sempre: chi aspetta, mangia.",
+	},
+	["cls.rogue.muse.w29.troll.021"] = {
+		"Le ferite dei troll si chiudono in fretta, e questo rende imprudenti alcuni della mia gente. Un buon furfante della tribù si scansa lo stesso, come se la sua carne guarisse lenta come quella di chiunque.",
+		"Guarire in fretta è un dono e una trappola. I Darkspear che ci fanno troppo affidamento smettono di togliersi di mezzo, e un giorno la ferita è più grande del dono.",
+	},
+	["cls.rogue.muse.w29.troll.022"] = {
+		"I cacciatori d'ombre della tribù camminano tra i vivi e gli spiriti. Il mio lavoro è più semplice del loro. Eppure sono gli unici che non mi chiedono mai perché l'ho scelto.",
+		"Non ho spiriti che mi sussurrano, la via dei cacciatori d'ombre non è la mia. Ma quando uno di loro mi guarda, lo fa con il cenno di chi sa quanto costa la pazienza.",
+	},
+	["cls.rogue.muse.w29.troll.023"] = {
+		"fa scorrere distrattamente il pollice lungo una zanna, cercando scheggiature con la stessa cura che riserva a un filo affilato.",
+		"batte un'unghia contro una zanna e ascolta il debole schiocco, come se fosse una serratura pronta a rispondere.",
+	},
+	["cls.rogue.muse.w29.troll.024"] = {
+		"Ai Darkspear gli orchi hanno dato una casa in Durotar, e la tribù ripaga con le lance. Un furfante troll ripaga con ciò che le lance non sanno fare: sapere dove dorme il nemico.",
+		"L'Orda ha accolto una tribù che non aveva più un posto dove andare. Io pago la mia parte di quel debito in informazioni, che all'Orda mancano sempre.",
+		"Durotar ha dato alla mia tribù una costa su cui fermarsi. Io do all'Orda un paio d'occhi nei posti dove i suoi stendardi non possono arrivare.",
+	},
+	["cls.rogue.muse.w29.troll.025"] = {
+		"La mia gente perdona quasi tutto a un bel trucco. Un trucco che fa ammazzare uno della tribù, mai. È su quel confine che cammino.",
+		"Tra i troll l'astuzia si ammira; l'astuzia alle spalle di un altro troll si ricorda a lungo. Sto attento a non finire dalla parte sbagliata.",
+	},
+	["cls.rogue.muse.w29.troll.026"] = {
+		"I murloc hanno cacciato la mia tribù da più di una spiaggia, ammettono gli anziani quando credono che nessuno ascolti. Ho imparato a rispettare qualunque cosa riesca a prendere di sorpresa un troll.",
+		"Se vuoi imparare l'imboscata, studia i murloc. Nessuno ama ammetterlo, ma hanno colto i Darkspear alla sprovvista più volte di quante la tribù voglia contare.",
+	},
+	["cls.rogue.muse.w29.troll.027"] = {
+		"So tacere in zandali e in orchesco. Il comune, invece, faccio finta di non capirlo.",
+		"Il silenzio è uguale in ogni lingua. Perfino in zandali, che di suo è una lingua chiassosa.",
+	},
+	["cls.rogue.muse.w29.troll.028"] = {
+		"La giungla insegna che il cacciatore sull'albero è a sua volta cacciato da qualcosa su un albero più alto. Un furfante troll non dimentica mai di guardare in alto.",
+		"A Sen'jin i cacciatori dicono che la prima regola di un'imboscata è guardare sopra di te, nel caso qualcuno abbia avuto la stessa idea. Io guardo, ogni volta.",
+		"Nella giungla ogni ramo può nascondere un altro cacciatore paziente. Per questo i troll guardano prima in alto e poi in basso.",
+	},
+	["cls.rogue.muse.w29.troll.029"] = {
+		"soppesa un piccolo coltello sul palmo aperto, lo inclina verso la punta delle dita e annuisce, come i cacciatori Darkspear valutano una lancia prima di un tiro lungo.",
+		"bilancia un piccolo coltello su due lunghe dita, gli occhi socchiusi, giudicandone il lancio come i cacciatori della tribù giudicano una lancia.",
+	},
+	["cls.rogue.muse.w29.troll.030"] = {
+		"si lascia sfuggire una bassa risatina da troll per qualche pensiero privato, poi la soffoca dietro una mano lunga con un'occhiata colpevole intorno.",
+		"ridacchia piano per qualcosa che nessun altro vede, un suono profondo e rotondo da troll, che tiene a freno quasi subito.",
+	},
+	["cls.rogue.muse.w29.troll.031"] = {
+		"Molti Darkspear rivolgono una parola ai loa prima di una caccia. Io la dico prima di un lavoro delicato. Non è una richiesta, solo un modo per far sapere loro dove guardare.",
+		"Ogni tanto borbotto una parola ai loa, prima della parte difficile. Non chiedo aiuto. Li invito soltanto a guardare.",
+	},
+	["cls.rogue.muse.w29.tumbler.001"] = {
+		"I grimaldelli tornano nel rotolo sempre nello stesso ordine: uncino, rastrello, quello sottile, quello piegato. Allungo la mano senza guardare e trovo quello giusto.",
+		"Tengo i ferri in un ordine fisso, così la mano che fruga nel rotolo non deve mai pensarci.",
+		"Prima l'uncino, poi il rastrello, poi quello sottile. Un rotolo in ordine è un rotolo veloce.",
+	},
+	["cls.rogue.muse.w29.tumbler.002"] = {
+		"srotola una striscia di cuoio su un ginocchio, conta con la punta di un dito i ferri che contiene e la riavvolge, {g:soddisfatto|soddisfatta}.",
+		"dispone in fila una serie di ferri sottili, li sfiora uno a uno col pollice e li ripone nello stesso identico ordine.",
+	},
+	["cls.rogue.muse.w29.tumbler.003"] = {
+		"Ormai i fabbri vendono chiavi universali, d'argento, d'oro e di metalli più rari. Un mestiere intero battuto sul prezzo da un pezzo di metallo e un martello.",
+		"In qualche fucina c'è un fabbro che batte una chiave capace di aprire quello che apro io. Cerco di non prenderla sul personale.",
+	},
+	["cls.rogue.muse.w29.tumbler.004"] = {
+		"Gli ingegneri aprono i forzieri con una carica esplosiva e la chiamano arte. Chiedete al contenuto cosa ne pensa.",
+		"Far saltare il coperchio non è aprire una serratura. È solo un modo molto rumoroso di arrendersi.",
+	},
+	["cls.rogue.muse.w29.tumbler.005"] = {
+		"Tutto sta nella tensione. Troppa e non si muove niente, troppo poca e ricade tutto. A pensarci, quasi tutto nella vita funziona così.",
+		"Una pressione lieve sulla leva, più lieve di quanto sembri ragionevole. Le serrature puniscono la mano pesante, proprio come le persone.",
+	},
+	["cls.rogue.muse.w29.tumbler.006"] = {
+		"solleva all'altezza dell'occhio un grimaldello piegato, lo guarda storto e lo raddrizza con pazienza tra due unghie.",
+		"lima una sbavatura sulla punta di un ferro con colpi lenti e pazienti, saggiandola sul pollice dopo ognuno.",
+	},
+	["cls.rogue.muse.w29.tumbler.007"] = {
+		"Il rumore peggiore del mestiere è un ferro che si spezza dentro una serratura. Metà è ancora lì dentro, e la serratura lo sa.",
+		"Spezzi un grimaldello nella toppa e hai regalato un ricordino alla serratura, e a te un'ora buona di pesca per recuperarlo.",
+	},
+	["cls.rogue.muse.w29.tumbler.008"] = {
+		"Gli scrigni promettono tanto. Un tintinnio pesante, un coperchio decorato, e dentro: quattro monete d'argento e un anello che nessuno vuole.",
+		"Ogni scrigno tintinna come un tesoro. Quasi tutti mentono.",
+		"Più lo scrigno è bello, più triste è il rame che contiene. Ho smesso di lasciarmi incantare dalle incisioni.",
+	},
+	["cls.rogue.muse.w29.tumbler.009"] = {
+		"Aprirlo per te? Certo. Prima dimmi cosa c'è dentro, così so che è davvero tuo.",
+		"Te lo apro volentieri. Dimmi solo cosa speri di trovarci, per mio divertimento.",
+	},
+	["cls.rogue.muse.w29.tumbler.010"] = {
+		"I maestri tengono serrature d'esercizio, graffiate e sbiadite intorno alla toppa da tutte le mani maldestre a cui hanno insegnato.",
+		"In qualche sala d'addestramento c'è una serratura d'esercizio che porta ancora i miei graffi, insieme a quelli di tutti gli altri.",
+	},
+	["cls.rogue.muse.w29.tumbler.011"] = {
+		"Le serrature dei nani sono pesanti e oneste: ti combattono a viso aperto. Quelle degli gnomi sono piene di molle che sembrano ridere di te.",
+		"Ogni popolo costruisce le serrature come costruisce tutto il resto. I nani le fanno testarde, gli gnomi furbe, i goblin economiche, con la chiave venduta a parte.",
+	},
+	["cls.rogue.muse.w29.tumbler.012"] = {
+		"percorre con la punta di un dito il bordo del coperchio prima di toccare la serratura, cercando un filo, un ago, qualunque cosa non dovrebbe esserci.",
+		"sbircia di sbieco dentro una toppa, come si guarderebbe in fondo a un pozzo, prima di avvicinarci qualsiasi attrezzo.",
+	},
+	["cls.rogue.muse.w29.tumbler.013"] = {
+		"Un ago nascosto in una toppa è l'idea più meschina che sia mai venuta in mente a qualcuno. Qualcuno si è seduto a tavolino e ha deciso di fare male a chi sarebbe venuto dopo.",
+		"I forzieri con l'ago nella serratura mi offendono più di quelli con le guardie. La guardia, almeno, deve restare sveglia.",
+	},
+	["cls.rogue.muse.w29.tumbler.014"] = {
+		"Non fare così. Ho conosciuto le tue cugine, e alla fine hanno ceduto tutte.",
+		"Non sei furba quanto chi ti ha costruita. Nessuna di voi lo è mai.",
+	},
+	["cls.rogue.muse.w29.tumbler.015"] = {
+		"I grimaldelli arrugginiscono prima dei coltelli, perché sono più sottili. Una goccia d'olio, uno straccio asciutto, e mai lasciarli in una tasca umida.",
+		"L'acciaio sottile non perdona niente. Un puntino di ruggine su un ferro e striscia come uno stivale nel fango.",
+	},
+	["cls.rogue.muse.w29.tumbler.016"] = {
+		"Un forziere ricco con una serratura da poco è una confessione: a qualcuno importava come appariva, non come teneva.",
+		"Quercia intagliata, angoli d'ottone e una serratura di latta che un bambino aprirebbe a forza di insistere. Il padrone ha comprato l'aria della sicurezza, e ha avuto esattamente quella.",
+	},
+	["cls.rogue.muse.w29.tumbler.017"] = {
+		"appoggia l'orecchio a un coperchio, lo picchietta una volta con una nocca e ascolta come risponde.",
+		"bussa due volte sul fianco di una cassetta e ascolta il vuoto all'interno, come se potesse confessare cosa contiene.",
+	},
+	["cls.rogue.muse.w29.tumbler.018"] = {
+		"Non tutte le serrature tengono fuori i ladri. Alcune tengono dentro qualcosa. Ho imparato a chiedermi quale delle due, prima di cominciare.",
+		"Certi forzieri sono chiusi per il bene del mondo, non del padrone. Quelli li studio due volte, e a volte li lascio stare.",
+	},
+	["cls.rogue.muse.w29.tumbler.019"] = {
+		"Quando una serratura cede non è che si apra: smette di rifiutare. La leva gira di un capello, e il resto è cortesia.",
+		"Il cedimento, quando arriva, è minuscolo: un ammorbidirsi sotto la leva, come una presa che decide di mollare.",
+	},
+	["cls.rogue.muse.w29.tumbler.020"] = {
+		"Non sto forzando niente. Sto chiedendo alla serratura un secondo parere.",
+		"Scassinare? Ma no. Aiuto solo questo coperchio a ricordarsi come si apre.",
+	},
+	["cls.rogue.muse.w29.tumbler.021"] = {
+		"Le cassette militari nelle vecchie rovine sono le peggiori da aprire. Una camicia di ricambio, un pettine, una lettera piegata stretta. Chi le possedeva non tornerà a prendere niente.",
+		"I bauli ammaccati lasciati nei posti deserti custodiscono le cose più piccole: un pettine, un calzino, un animaletto intagliato. Li apro, e poi lascio passare un momento.",
+	},
+	["cls.rogue.muse.w29.tumbler.022"] = {
+		"posa una cassetta ostinata, la fulmina con lo sguardo e la riprende in mano, a quanto pare incapace di lasciare a metà la contesa.",
+		"rigira e rigira una piccola cassetta chiusa, come un indovinello che l'abbia {g:offeso|offesa} di persona.",
+	},
+	["cls.rogue.muse.w29.tumbler.023"] = {
+		"Ogni cassetta che apro insegna alle dita qualcosa che poi non si prendono la briga di dirmi. Mi accorgo solo, più avanti, che una serratura difficile ha smesso di esserlo.",
+		"L'abilità cresce nelle dita, non nella testa. Un giorno una serratura che mi aveva battuto si arrende e basta, e non saprei dire cosa sia cambiato.",
+	},
+	["cls.rogue.muse.w29.tumbler.024"] = {
+		"Arnesi da scasso venduti apertamente al banco, con tanto di ricevuta se la chiedi. Il mondo è più strano di qualsiasi gilda.",
+		"Ho comprato i miei ferri da un mercante rispettabilissimo che mi ha augurato buon viaggio. Nemmeno una domanda.",
+	},
+	["cls.rogue.muse.w29.tumbler.025"] = {
+		"Piano. Piano. Eccoti qua.",
+		"Zitta, adesso. Quasi. Quasi. Ecco.",
+		"Con calma, con calma. Brava.",
+	},
+	["cls.rogue.muse.w29.tumbler.026"] = {
+		"Ogni tanto incontro una serratura fatta così bene che aprirla sembra una scortesia. Lo faccio lo stesso, ma mi tolgo un cappello immaginario davanti a chi l'ha costruita.",
+		"Una serratura davvero bella meriterebbe un pubblico. Invece ha soltanto me, che ammiro il lavoro mentre lo disfo.",
+	},
+	["cls.rogue.muse.w29.tumbler.027"] = {
+		"richiude a chiave una cassetta ormai vuota, con cura, per un senso dell'ordine che nessuno {g:gli|le} riconoscerà mai.",
+		"chiude un coperchio vuoto e rimette la serratura com'era, come se la cassetta avesse diritto alla sua dignità.",
+	},
+	["cls.rogue.muse.w29.tumbler.028"] = {
+		"Metà dei briganti sulle strade si porta dietro una cassetta chiusa e nessuno ne ha la chiave. C'è un fabbro di serrature, chissà dove, che se la passa benissimo.",
+		"Un bandito che si trascina una cassetta che non sa aprire, e la difende con la vita. C'è una specie di fede triste, in questo.",
+	},
+	["cls.rogue.muse.w29.tumbler.029"] = {
+		"Con certe serrature perdo. Le metto giù, mi allontano e torno con le dita più fresche. Non è una sconfitta, se la serratura è ancora lì la volta dopo.",
+		"Perdere contro una serratura è permesso. Forzarla no. La forza è quello che si usa quando si è smesso di ascoltare.",
+	},
+	["cls.rogue.muse.w29.tumbler.030"] = {
+		"si infila dietro l'orecchio un pezzetto di fil di ferro rigido, come uno scrivano fa con la penna, giusto per sicurezza.",
+		"tiene un ricambio di fil di ferro piegato infilato in una cucitura della manica, e con un pizzico controlla che ci sia ancora.",
+	},
+	["cls.rogue.muse.w29.tumbler.031"] = {
+		"I forzieri con la trappola mi hanno insegnato più umiltà di qualunque maestro. La insegnano in fretta, e sulle dita.",
+		"Niente rende umili come un forziere che morde. Una puntura sul pollice, l'orgoglio ammaccato e una lezione che non servirà ripetere.",
+	},
+	["cls.rogue.muse.w29.tumbler.032"] = {
+		"Tre serrature su una cassetta così piccola. Qualcuno non si fidava proprio di qualcun altro.",
+		"Due serrature e una cinghia? Allora nascondi qualcosa di bello.",
+	},
+	["cls.rogue.muse.w29.tumbler.033"] = {
+		"Fatto. Non dire alla cassetta quanto ci ho messo.",
+		"Aperta. Non parliamo di quanto ci è voluto.",
+		"Ecco. Nessuno deve sapere dei primi tre tentativi.",
+	},
+	["cls.rogue.muse.w29.tumbler.034"] = {
+		"Cassetta tra le ginocchia, gomiti sulle cosce, testa piegata verso l'orecchio buono. Ogni serratura che ho aperto l'ho aperta in quella stessa posa sgraziata.",
+		"C'è una postura apposta: ginocchia su, cassetta in basso, spalle curve. Da lontano sembra dolore. È solo concentrazione.",
+	},
+	["cls.rogue.muse.w29.tumbler.035"] = {
+		"Le vecchie fortezze sono piene di porte la cui chiave è morta con qualcuno. Per quelle porte, sono la cosa più vicina a un erede.",
+		"Certe porte delle vecchie rocche aspettano la loro chiave da molto tempo. Dovranno accontentarsi di me.",
+	},
+	["cls.rogue.muse.w29.tumbler.036"] = {
+		"fa un piccolo cenno del capo a una serratura che ha finalmente ceduto, come a un avversario che si è battuto bene.",
+		"saluta con un breve inchino del capo un coperchio che si è infine arreso, come si rende omaggio a un degno rivale.",
+	},
+	["cls.rogue.muse.w29.tumbler.037"] = {
+		"La cassetta più furba che riesca a immaginare non ha nessuna toppa. Di sicuro qualche gnomo l'ha già costruita, ed è contentissimo.",
+		"Vivo nel timore discreto dello gnomo che un giorno costruirà una cassetta senza alcuna toppa.",
+	},
+	["cls.rogue.muse.w29.tumbler.038"] = {
+		"Prima di toccare una serratura guardo sotto il sasso piatto più vicino. Funziona più spesso di quanto sarebbe dignitoso ammettere.",
+		"Per ogni serratura che ha bisogno dei miei ferri ce n'è un'altra con la chiave sotto lo zerbino. Controllo prima lo zerbino. L'orgoglio è per chi ha tempo da perdere.",
+	},
+	["cls.rogue.muse.w29.tumbler.039"] = {
+		"So indovinare cosa c'è in uno scrigno dal peso, con uno scarto di poche monete d'argento. È un talento inutile, e me ne vanto parecchio.",
+		"Soppesarlo sul palmo, scuoterlo, ascoltare. Monete, un anello, un sassolino avvolto in un panno: di solito ci azzecco, e di solito sono monete.",
+	},
+	["cls.rogue.muse.w29.tumbler.040"] = {
+		"Le serrature vecchie non sono furbe, sono rigide. Una goccia d'olio, un po' di tempo perché penetri, poi una mano gentile. Come svegliare un vecchio cane.",
+		"Le serrature arrugginite non chiedono abilità. Chiedono pazienza e olio, e qualche parola gentile, come un vecchio mulo.",
+	},
+	["cls.rogue.muse.w29.tumbler.041"] = {
+		"Ogni serratura davanti a cui passo: potrei. Non lo faccio. Ma potrei.",
+		"Potrei aprire metà delle porte che incontro. Non lo farò. Però è bello saperlo.",
+	},
+	["cls.rogue.muse.w29.tumbler.042"] = {
+		"Guanti e serrature non vanno d'accordo. A ogni paio che possiedo ho tagliato la punta delle dita, e così sembrano più poveri di me.",
+		"I guanti senza dita non sono una moda. Sono il patto tra un cuoio che protegge e una serratura che vuole essere sentita.",
+	},
+	["cls.rogue.muse.w29.tumbler.043"] = {
+		"Niente brucia come aprire un forziere e trovare intorno alla toppa i graffi di un altro ladro, e dentro niente. Qualcuno più maldestro è arrivato prima.",
+		"Su una serratura che mi interessava, i segni dei ferri di qualcun altro. Segni sgraziati, frettolosi. Eppure chi li ha lasciati è arrivato prima.",
+	},
+	["cls.rogue.muse.w29.tumbler.044"] = {
+		"Una chiave conosce una serratura sola. Un grimaldello deve fare amicizia con tutte quelle che incontra. So bene quale dei due preferirei essere.",
+		"Le chiavi sono fedeli a una porta sola. I grimaldelli sono dei farfalloni. Scopro di preferire i farfalloni.",
+	},
+	["cls.rogue.muse.w29.tumbler.045"] = {
+		"infila un ferro nella toppa con la cura di chi cerca di infilare un ago su un carro in movimento.",
+		"lavora una piccola serratura con movimenti del polso così minimi che quasi non si vedono, le labbra strette dall'attenzione.",
+	},
+	["cls.rogue.muse.w29.tumbler.046"] = {
+		"Il mondo è disseminato di forzieri che non sono di nessuno: sotto una rupe, accanto a un fuoco spento, mezzo affondati nella riva di un fiume. Ho smesso di chiedermi di chi siano e tengo i ferri a portata di mano.",
+		"Chi lascia un forziere chiuso a chiave sul ciglio di una strada e se ne va? Qualcuno, di continuo. Ho smesso di chiedermelo.",
+	},
+	["cls.rogue.muse.w29.tumbler.047"] = {
+		"Un salvadanaio di latta, un bambino che ha perso la chiave e un ferro che sa esattamente cosa fare. Certi lavori li farei gratis, e infatti li faccio.",
+		"Di tutto quello che queste mani aprono, la cosa migliore è la scatola di latta di un bambino la cui chiave è finita in un pozzo.",
+	},
+	["cls.rogue.muse.w29.tumbler.048"] = {
+		"Il brutto sogno di ogni scassinatore: in ginocchio davanti a una toppa, a un passo dalla riuscita, e la porta si apre dall'interno.",
+		"Resta in ginocchio davanti a una porta abbastanza a lungo e prima o poi qualcuno la aprirà dall'altra parte. Tieni pronta una storia. Meglio, due.",
+	},
+	["cls.rogue.muse.w29.tumbler.049"] = {
+		"I graffi intorno a una toppa mi dicono come vive il padrone. Pochi e ordinati: una persona sobria. Una raggiera fitta: qualcuno che rientra barcollando.",
+		"Una toppa lucida dice che la cassetta si apre spesso. Una opaca, incrostata, dice che quello che c'è dentro è stato dimenticato, o lo si evita.",
+	},
+	["cls.rogue.muse.w29.tumbler.050"] = {
+		"Una casa si legge dai cardini. Se cigolano, il padrone vuole sentire la porta. Se sono oliati fino al silenzio, non vuole che la senta nessuno. Il secondo caso è più interessante.",
+		"Un cardine che cigola è un guardiano che costa poco. Qualcuno ha scelto di non oliarlo, e io mi chiedo sempre perché.",
+	},
+	["cls.rogue.muse.w29.tumbler.051"] = {
+		"osserva i cardini di una porta con più interesse della serratura, e sembra imparare qualcosa dal lato su cui sono montati.",
+		"guarda da che parte si apre una porta prima ancora di guardarne la maniglia, e mette da parte la risposta senza dire niente.",
+	},
+	["cls.rogue.muse.w29.tumbler.052"] = {
+		"Chiudi una porta a chiave e hai appeso un'insegna: qui dentro c'è qualcosa che vale.",
+		"Niente fa pubblicità come un lucchetto.",
+	},
+	["cls.rogue.muse.w29.tumbler.053"] = {
+		"Una semplice sbarra di legno di traverso alla porta batte qualsiasi serratura che conosca. Niente toppa, niente molle, niente con cui parlare. Solo un'asse a cui non importa niente.",
+		"La serratura migliore del mondo è una trave calata dietro una porta. Non ha un meccanismo da ingannare né un'opinione da far cambiare.",
+	},
+	["cls.rogue.muse.w29.tumbler.054"] = {
+		"trova in fondo a una tasca una vecchia chiave che non apre più niente, e la tiene lo stesso.",
+		"rigira tra pollice e indice una vecchia chiave, di qualche porta che non esiste più, e la rimette in tasca.",
+	},
+	["cls.rogue.muse.w29.tumbler.055"] = {
+		"Le porte mi si aprono dappertutto, in un modo o nell'altro. Nessuna è la mia.",
+		"So superare quasi ogni porta del mondo. Su nessuna c'è il mio nome.",
+	},
+	["cls.rogue.muse.w29.tumbler.056"] = {
+		"Prima di dire che una porta è chiusa a chiave, spingila. Tirala. Sollevala un poco. Quasi tutte le porte stanno solo facendo il broncio.",
+		"Metà delle porte 'chiuse a chiave' che incontro sono solo gonfie nel telaio. Basta una spallata e una scusa.",
+	},
+	["cls.rogue.muse.w29.tumbler.057"] = {
+		"La chiave è sotto il vaso. O sotto la pietra smossa accanto al gradino. O appesa a un gancio dietro l'imposta. In ogni angolo del mondo la gente nasconde le chiavi negli stessi cinque posti.",
+		"Nessuno ha mai nascosto una chiave in un posto furbo. L'ha nascosta in un posto che crede furbo, ed è sempre lo stesso.",
+	},
+	["cls.rogue.muse.w29.tumbler.058"] = {
+		"Basta premere una chiave nella cera morbida per il tempo di uno starnuto, e possiedi una copia della porta di qualcuno.",
+		"Una chiave prestata per un momento è una chiave regalata per sempre, se c'è un grumo di cera morbida a portata di mano. Non ho mai capito perché la gente presti le chiavi.",
+	},
+	["cls.rogue.muse.w29.tumbler.059"] = {
+		"Le chiavi stanno addosso, non appese a un chiodo vicino alla porta. Consiglio gratuito.",
+		"Tieni le chiavi su di te. Su di te, non vicino a te.",
+		"Una chiave appesa a un chiodo è una chiave prestata al mondo intero.",
+	},
+	["cls.rogue.muse.w29.tumbler.060"] = {
+		"I diari hanno le serrature più fragili di tutte. Non ne ho mai aperto uno. Certe cose sono chiuse a chiave soprattutto per dire: per favore, no.",
+		"La serratura di un diario è una richiesta educata fatta in ottone. La rispetto, e chi conosce il mio mestiere se ne stupisce.",
+	},
+	["cls.rogue.muse.w29.tumbler.061"] = {
+		"pulisce una toppa dalla sporcizia con un fuscello attorcigliato, prima di tentare qualcosa di più raffinato.",
+		"infila una scheggia di legno in una toppa per liberarla, poi esamina quello che ne esce come un guaritore che osserva una lingua.",
+	},
+	["cls.rogue.muse.w29.tumbler.062"] = {
+		"passa in rassegna un anello di chiavi spaiate di provenienza ignota, alzandole una a una come se potessero dire di quale porta sentono la mancanza.",
+		"fa tintinnare un mazzo di chiavi orfane e spaiate, lo mette da parte e lo riprende, senza decidersi a buttarne nemmeno una.",
+	},
+	["cls.rogue.muse.w29.tumbler.063"] = {
+		"solleva un coperchio dello spessore di un'unghia e lo tiene così, in attesa, prima di aprirlo del tutto.",
+		"alza piano un coperchio dal lato, tenendo la mano ben lontana dal davanti, come fa chiunque sia già stato punto una volta.",
+	},
+	["cls.rogue.muse.w29.tumbler.064"] = {
+		"Ciao, serratura. Mi concedi questo ballo?",
+		"Adesso siamo solo noi due, serratura. Fai la brava.",
+	},
+	["cls.rogue.muse.w29.unseen.001"] = {
+		"La prima occhiata non è niente: scivola su tutto. È la seconda quella che guarda davvero. Non dare a nessuno un motivo per una seconda.",
+		"Gli occhi sfiorano. Si fermano solo quando qualcosa s'impiglia. Tutto il mio lavoro sta nel non avere spigoli a cui uno sguardo possa agganciarsi.",
+		"Un'occhiata è fortuna. Due sono una domanda. Tre, un problema.",
+	},
+	["cls.rogue.muse.w29.unseen.002"] = {
+		"Non fissare mai la persona che stai evitando. Uno sguardo si sente, come uno spiffero sulla nuca. Guardale gli stivali, la spalla, qualunque altra cosa.",
+		"Chi viene guardato se ne accorge. Non so come, ma se ne accorge. Così chi devo evitare lo osservo con la coda dell'occhio, e mai a lungo.",
+	},
+	["cls.rogue.muse.w29.unseen.003"] = {
+		"Con le guardie me la cavo. Il problema sono i bambini. Nessuno gli ha ancora insegnato cosa ignorare.",
+		"Ingannare una guardia, d'accordo. Ma un bambinetto? Vede tutto, e poi indica col dito.",
+		"Cani, bambini e ubriachi fradici. Non gli sfugge niente, e nessuno gli crede.",
+	},
+	["cls.rogue.muse.w29.unseen.004"] = {
+		"I gatti mi osservano come un professionista ne osserva un altro. Un gatto non l'ho mai ingannato, e ho smesso di prenderla sul personale.",
+		"Un gatto sa sempre esattamente dove mi trovo, e non lo dice mai. Il miglior collega che avrò mai, e il meno utile.",
+	},
+	["cls.rogue.muse.w29.unseen.005"] = {
+		"Non è mai il corpo a farsi vedere per primo. È il luccichio: una fibbia, un anello, il lucido di un occhio, un sorriso. I sorrisi li tengo per dopo.",
+		"Tutto ciò che luccica fa la spia. Il metallo, il vetro, i denti. Ho imparato a sorridere a labbra chiuse.",
+	},
+	["cls.rogue.muse.w29.unseen.006"] = {
+		"Di tutto quello che ho addosso, è il viso a prendere più luce. Il mento si abbassa, il cappuccio avanza, e le mani restano infilate dove nessuno le nota.",
+		"La pelle è più chiara della stoffa, di qualunque colore sia. Un mento basso e un paio di guanti fanno per me più di qualsiasi mantello scuro.",
+	},
+	["cls.rogue.muse.w29.unseen.007"] = {
+		"La gente non vede una persona. Vede la sagoma di una persona: una testa su due spalle. Spezza la sagoma e vedrà un mucchio di qualcosa.",
+		"Gli occhi cercano una testa sulle spalle. Dagli invece un profilo bitorzoluto, e passano oltre.",
+	},
+	["cls.rogue.muse.w29.unseen.008"] = {
+		"Mai fermarsi dove si diventa una sagoma contro qualcosa di più chiaro. Un crinale con il cielo aperto dietro, una porta illuminata, un muro pallido. È così che le persone diventano bersagli.",
+		"Contro uno sfondo luminoso chiunque diventa una figurina ritagliata, netta come la carta. Io mi tengo sempre alle spalle qualcosa di più scuro e più fitto.",
+	},
+	["cls.rogue.muse.w29.unseen.009"] = {
+		"ha l'abitudine di rallentare accanto a ogni candela, perché la fiammella non si pieghi a segnalarne il passaggio.",
+		"passa accanto alle fiamme libere con un'andatura pigra, mai abbastanza svelta da farne inchinare una.",
+	},
+	["cls.rogue.muse.w29.unseen.010"] = {
+		"Quello che l'angolo dell'occhio coglie è il movimento. Le forme le perdona. Così, al margine dello sguardo di chiunque, smetto di essere una cosa che si muove.",
+		"Nessuno ha mai notato una cosa ferma con la coda dell'occhio. È il guizzo che vedono. I miei guizzi li tengo per quando si sono voltati.",
+	},
+	["cls.rogue.muse.w29.unseen.011"] = {
+		"Quando una testa si gira, gli occhi restano ciechi per tutto il movimento. È il varco più breve che esista, e ho imparato ad attraversarlo.",
+		"Guarda una guardia che volge lo sguardo da sinistra a destra. Mentre la testa ruota, gli occhi vedono solo una macchia confusa. In quella macchia io vivo per mezzo istante.",
+	},
+	["cls.rogue.muse.w29.unseen.012"] = {
+		"Nessuno guarda in alto. Mai. Che non cambino.",
+		"Si guarda avanti, a volte in basso, quasi mai in su. Il soffitto è la stanza più riservata di ogni casa.",
+		"Travi, cornicioni, la cima di un armadio. Tutti vuoti, a sentire chiunque abbia controllato.",
+	},
+	["cls.rogue.muse.w29.unseen.013"] = {
+		"Un cespuglio ti nasconde agli occhi. Un muro ti nasconde da tutto. Sappi dietro quale dei due ti trovi.",
+		"Nascondersi e ripararsi non sono la stessa cosa. Una tenda fa l'una. La pietra fa tutte e due.",
+	},
+	["cls.rogue.muse.w29.unseen.014"] = {
+		"gira verso l'interno una fibbia lucida della cintura, come altri girerebbero uno specchio contro il muro.",
+		"spegne con un velo di fuliggine un fermaglio troppo lucido dell'equipaggiamento, poi lo tiene a distanza per vedere se ammicca ancora.",
+	},
+	["cls.rogue.muse.w29.unseen.015"] = {
+		"Il vetro è una spia che lavora per tutte e due le parti. Una finestra mi mostra la stanza, e mostra me alla stanza. Non mi metto mai dove un vetro può vedermi.",
+		"Le cose lucide ricambiano lo sguardo. Una finestra, un catino d'acqua ferma, un elmo lustrato su una mensola: ognuno è un occhietto che mi sono {g:scordato|scordata} di contare.",
+	},
+	["cls.rogue.muse.w29.unseen.016"] = {
+		"Mai mettersi addosso niente che profumi. La gente dimentica le facce, ma i profumi se li ricorda.",
+		"Il sapone ai fiori è per chi vuole farsi trovare.",
+	},
+	["cls.rogue.muse.w29.unseen.017"] = {
+		"si volta a guardare il terreno alle sue spalle, leggendo le proprie tracce come farebbe un estraneo, e ne sembra appena {g:scontento|scontenta}.",
+		"si guarda alle spalle, sulla strada appena fatta, in cerca di segni come altri cercherebbero una moneta caduta.",
+	},
+	["cls.rogue.muse.w29.unseen.018"] = {
+		"Nessuno va dritto verso ciò che vuole raggiungere senza farsi vedere. Io ci arrivo come scende una foglia: di sbieco, senza fretta, in apparenza {g:diretto|diretta} altrove.",
+		"Avvicinati come chi va da un'altra parte. Una traiettoria che passa di lato non attira lo sguardo. Una puntata dritta addosso, sempre.",
+	},
+	["cls.rogue.muse.w29.unseen.019"] = {
+		"Il dolore più strano del mestiere: qualcuno che conosco mi passa accanto, così vicino da potermi toccare, e non mi vede. È un successo. Non sembra un successo.",
+		"Quando una persona che conosco mi sfiora a un braccio di distanza senza accorgersi di me, dovrei esserne {g:contento|contenta}. Invece vorrei dire il suo nome, solo per esistere un attimo.",
+	},
+	["cls.rogue.muse.w29.unseen.020"] = {
+		"Ti beccano dove non dovresti essere? Fai la faccia smarrita e chiedi dov'è la latrina. Funziona molto più spesso di quanto dovrebbe.",
+		"Se qualcuno ti trova dove non dovresti stare, non irrigidirti. Fai l'aria imbarazzata e chiedi dov'è l'uscita. La gente adora dare indicazioni.",
+	},
+	["cls.rogue.muse.w29.unseen.021"] = {
+		"Il momento peggiore non è quando ti vedono. È l'istante dopo, quando gli sguardi si sono incrociati e nessuno ha ancora deciso cosa significhi.",
+		"Gli sguardi si incontrano, e per un attimo tutto resta in bilico. Un sorriso, un cenno, un'aria annoiata, e spesso pende dalla mia parte. Se scappi, mai.",
+	},
+	["cls.rogue.muse.w29.unseen.022"] = {
+		"Mentre aspetto porto avanti un'intera conversazione nella testa. Qualcuno deve pur parlarmi, e di solito nessun altro sa che sono lì.",
+		"Le attese lunghe mi rendono loquace dentro. Discuto con me, mi racconto barzellette, e non ne rido nemmeno una ad alta voce.",
+	},
+	["cls.rogue.muse.w29.unseen.023"] = {
+		"esce da una lunga immobilità un pezzo alla volta, una caviglia, un fianco, una mano rigida, svegliando ognuno senza un rumore.",
+		"scioglie la rigidità delle membra pezzo per pezzo dopo una sosta troppo lunga, piano come chi esce in punta di piedi da una stanza di bambini.",
+	},
+	["cls.rogue.muse.w29.unseen.024"] = {
+		"fissa lo sguardo su un punto lontano e lascia che tutto il resto si fermi intorno a quello, come l'acqua che si posa in una ciotola.",
+		"sceglie un punto distante da guardare e diventa così immobile che sembrano svegli soltanto gli occhi.",
+	},
+	["cls.rogue.muse.w29.unseen.025"] = {
+		"Quando aspetto, conto le cose: le pietre di un muro, i chiodi di una porta, quante volte una guardia annoiata si gratta un orecchio. Il primato per gli orecchi è quattordici.",
+		"Nelle attese lunghe la mente vaga. Va bene, lasciala fare. La regola è che vaghi solo lei.",
+	},
+	["cls.rogue.muse.w29.unseen.026"] = {
+		"Se mi vedi, niente paura: non sto lavorando.",
+		"Mi vedi? Allora sono in giorno di riposo.",
+		"Mi noti? Vuol dire che non è lavoro.",
+	},
+	["cls.rogue.muse.w29.unseen.027"] = {
+		"La luce ha dei bordi, e i bordi non sono mai netti. C'è una fascia morbida dove sfuma, larga una mano o un passo, e lì preferisco stare, più che da una parte o dall'altra.",
+		"Né nella luce né nel buio: nella sbavatura in mezzo. Un occhio abituato all'una non capisce granché dell'altro.",
+	},
+	["cls.rogue.muse.w29.unseen.028"] = {
+		"scivola, senza dare l'impressione di scegliere, verso l'unico punto nei paraggi su cui lo sguardo di nessuno continua a passare.",
+		"finisce, come per caso, nell'unico posto lì vicino dove nessuno sguardo arriva del tutto.",
+	},
+	["cls.rogue.muse.w29.unseen.029"] = {
+		"Entro in una stanza e nessuno alza gli occhi. Una volta era un'abilità. Adesso non so se riuscirei a farli voltare nemmeno volendo.",
+		"Certi giorni mi piacerebbe che qualcuno mi notasse per caso, come succede alla gente normale. Il caso, da me, l'ho tolto a forza di esercizio.",
+	},
+	["cls.rogue.muse.w29.unseen.030"] = {
+		"La pazienza ha una postura. Peso distribuito, mani morbide, mascella sciolta. Se la mascella è serrata, l'attesa è già persa.",
+		"Capisco come va un'attesa dalla mascella. Sciolta, e potrei restare per ore. Serrata, e sto per fare una sciocchezza.",
+	},
+	["cls.rogue.muse.w29.unseen.031"] = {
+		"Nascondersi non dipende dal buco in cui stai. Dipende da quale motivo qualcuno avrebbe di guardarci.",
+		"Un nascondiglio vale quanto le ragioni per non frugarci.",
+	},
+	["cls.rogue.muse.w29.unseen.032"] = {
+		"A volte uno sguardo si posa esattamente dove sono io, e resta, e resta. Poi se ne va. Non mi abituerò mai a quanto dura.",
+		"C'è un tipo di occhiata che ti si posa addosso senza saperlo. Resta lì, perplessa, poi scivola via. Ogni volta invecchio un po'.",
+	},
+	["cls.rogue.muse.w29.unseen.033"] = {
+		"abbassa appena il mento ogni volta che qualcuno guarda dalla sua parte, un piccolo riflesso più vecchio di qualunque decisione.",
+		"abbassa gli occhi per un istante ogni volta che un altro paio di occhi si volta verso di {g:lui|lei}, come per rispedire lo sguardo al mittente.",
+	},
+	["cls.rogue.muse.w29.unseen.034"] = {
+		"Quando mi avvicino piano, mi muovo solo mentre l'altro è occupato: un sorso, uno sbadiglio, una parola con qualcuno. Appena resta in ozio, ci resto anch'io.",
+		"Ognuno ha piccoli momenti di distrazione: si gratta, si stiracchia, si guarda le mani. Io viaggio in quei momenti, e tra l'uno e l'altro non mi muovo.",
+	},
+	["cls.rogue.muse.w29.unseen.035"] = {
+		"attraversa il terreno con la quiete automatica di una lunga pratica, come altri sbattono le palpebre senza accorgersene.",
+		"ha smesso da tempo di pensare a dove mette i piedi: scelgono da soli la via silenziosa, come l'acqua sceglie la discesa.",
+	},
+	["cls.rogue.muse.w29.unseen.036"] = {
+		"tiene chiuso un occhio a lungo prima di entrare in un posto più buio, e lo risparmia come altri risparmiano l'ultima moneta.",
+		"tiene un occhio chiuso per un po' ogni volta che passa dal chiaro alla penombra, e lo apre su un mondo che l'altro occhio sta ancora strizzando per vedere.",
+	},
+	["cls.rogue.muse.w29.unseen.037"] = {
+		"Mai fissare un fuoco se poi ti servono gli occhi. Li consuma, e ci mettono un bel po' a tornare come prima.",
+		"Chi si siede davanti alle fiamme poi non vede niente oltre il bagliore. Io do le spalle al fuoco, e vedo tutto quello che sfugge a chi lo guarda.",
+	},
+	["cls.rogue.muse.w29.unseen.038"] = {
+		"ha un modo di stare in piedi per cui qualcosa, qualunque cosa, si trova sempre tra {g:lui|lei} e gli occhi più indaffarati nei paraggi.",
+		"tiene per abitudine un piccolo ostacolo tra sé e ogni linea di vista aperta, come altri tengono la giacca abbottonata.",
+	},
+	["cls.rogue.muse.w29.unseen.039"] = {
+		"Non farsi vedere non vuol dire nascondersi. Vuol dire essere noiosi esattamente al momento giusto.",
+		"Metà del non farsi vedere sta nell'essere insignificanti apposta, e puntuali.",
+	},
+	["cls.rogue.muse.w29.unseen.040"] = {
+		"Dopo un lungo periodo senza che nessuno mi noti, mi sorprendo a cercare il mio riflesso dappertutto: una pozzanghera, una lama, una finestra. Giusto per controllare.",
+		"Un giorno intero di sguardi che mi scivolano addosso, e poi uno specchio in una locanda. Mi fermo sempre a guardare. Ciao. Eccoti.",
+	},
+	["cls.rogue.muse.w29.unseen.041"] = {
+		"La gente non vede quello che c'è. Vede quello che dovrebbe esserci, e il resto lo completa a memoria. Io cerco di sembrare una cosa che dovrebbe esserci.",
+		"L'occhio si aspetta. Vede un angolo e si ricorda di un angolo. Finché somiglio abbastanza a quello che si aspetta, non controlla mai.",
+	},
+	["cls.rogue.muse.w29.unseen.042"] = {
+		"si siede con il viso appena girato da un'altra parte, come fa chi si fa gli affari suoi, e nel giro di poco nessuno ci pensa più.",
+		"assume la postura di chi non ha niente di interessante da dire, e subito non interessa più a nessuno.",
+	},
+	["cls.rogue.muse.w29.unseen.043"] = {
+		"Tutti i bambini giocano a nascondino. Quasi tutti smettono. Io, a un certo punto, mi sono solo {g:dimenticato|dimenticata} di uscire.",
+		"Nascondino è l'unico gioco da bambini che da grande diventa un mestiere. Solo che nessuno conta più fino a dieci per me.",
+	},
+	["cls.rogue.muse.w29.unseen.044"] = {
+		"Un avvicinamento lento è fatto soprattutto di soste. Dieci parti di immobilità per una di movimento. Sbagli la proporzione e ti vengono incontro a metà strada.",
+		"Arrivare vicino a qualcuno senza farsi vedere è meno un camminare che un aspettare, con qualche interruzione.",
+	},
+	["cls.rogue.muse.w29.unseen.045"] = {
+		"Essere {g:scoperto|scoperta} è come mettere il piede su un gradino che non c'è. Uno scossone, un vuoto gelido, e poi tutte le scelte insieme.",
+		"Quando mi vedono, c'è uno strattone che mi passa dritto per le ginocchia, come se il terreno si fosse mosso.",
+	},
+	["cls.rogue.muse.w29.unseen.046"] = {
+		"Gli istruttori dicono che l'occhio va a ciò che si muove, l'orecchio a ciò che cambia. Non muoverti, non cambiare. Facile a dirsi.",
+		"Ciò che si muove si vede, ciò che cambia si sente. Così dicono gli istruttori, e poi ti guardano fallire su tutti e due i fronti.",
+	},
+	["cls.rogue.muse.w29.unseen.047"] = {
+		"A qualsiasi spettacolo, un giocoliere, una rissa, un bardo, finisco per guardare il pubblico. L'unica faccia non rivolta all'esibizione è quella che mi preoccupa.",
+		"Tutti guardano chi si esibisce. Io guardo chi non lo fa. Abitudine, e mi rende pessima compagnia a uno spettacolo.",
+	},
+	["cls.rogue.muse.w29.unseen.048"] = {
+		"tira giù la manica su un polso chiaro senza pensarci, come altri si lisciano i capelli.",
+		"si sistema un polsino sul dorso della mano, un gesto distratto, perché nessun lembo di pelle attiri lo sguardo.",
+	},
+	["cls.rogue.muse.w29.unseen.049"] = {
+		"lascia il corpo morbido invece di tenerlo rigido, come un mantello appeso a un chiodo, e si vede che potrebbe restare così a lungo.",
+		"si assesta in un'immobilità rilassata e comoda: niente di serrato, niente che tremi.",
+	},
+	["cls.rogue.muse.w29.unseen.050"] = {
+		"Il segreto dell'attesa è smettere di aspettare ed esserci e basta.",
+		"Non aspettare. Resta soltanto in un posto, a lungo.",
+	},
+	["cls.rogue.muse.w29.unseen.051"] = {
+		"Gran parte della mia vita è successa dove nessuno guardava. Certi giorni mi chiedo se sia successa davvero.",
+		"Nessun testimone: la prima regola del mestiere e, a quanto pare, un modo solitario di passare la vita.",
+	},
+	["cls.rogue.muse.w29.unseen.052"] = {
+		"tiene d'occhio la propria ombra come un complice distratto, senza mai lasciarla sbucare per prima da un angolo.",
+		"lancia ogni tanto un'occhiata alla propria ombra, come a una socia che ha il vizio di farsi vedere per prima.",
+	},
+	["cls.rogue.muse.w29.unseen.053"] = {
+		"La polvere sospesa in un raggio di luce mostra ogni movimento dell'aria. Attraversalo e tutto il raggio si agita come una bandiera. Io ci giro intorno.",
+		"Un raggio di luce pieno di pulviscolo è un filo teso fatto di niente. Disturbalo e balla per chiunque stia guardando.",
+	},
+	["cls.rogue.muse.w29.unseen.054"] = {
+		"Quando qualcuno per poco non mi vede, il cuore batte così forte che mi pare debba tradirmi. Non è mai successo. Il cuore è un vigliacco, non un traditore.",
+		"Uno scampato pericolo, e il cuore comincia a martellare contro le costole come un ospite chiuso fuori. Lo sento soltanto io.",
+	},
+	["cls.rogue.muse.w29.venom.001"] = {
+		"Chi mi vende i reagenti non chiede mai a cosa servono, e io non chiedo chi altro li compra. Un'amicizia fatta di due domande mai poste.",
+		"Al banco dei reagenti nessuno dei due fa la domanda ovvia. È il commercio più onesto che conosca.",
+		"Io e chi mi vende i reagenti non abbiamo mai parlato di cosa ci faccio. Si parla di prezzi, e di nient'altro.",
+	},
+	["cls.rogue.muse.w29.venom.002"] = {
+		"stappa una fiala tenendola a distanza di braccio, si sventola l'odore verso il naso una volta sola e la richiude con una smorfia.",
+		"inclina una fiala controluce e ne giudica il colore come un gioielliere davanti a una pietra sospetta.",
+	},
+	["cls.rogue.muse.w29.venom.003"] = {
+		"L'acciaio lascia una ferita che si vede. Il veleno ne lascia una che continua a lavorare quando ho già voltato le spalle. Non ho mai deciso cosa provo al riguardo.",
+		"Un taglio finisce quando la lama esce. Quello che ci spalmo sopra, invece, va avanti. A questo cerco di non pensare.",
+		"Certi tagli si chiudono e si dimenticano. Quelli che preparo prima continuano a parlare molto dopo lo scontro. Io li sento comunque.",
+	},
+	["cls.rogue.muse.w29.venom.004"] = {
+		"Non leccarti le dita. Regola numero uno, e anche dalla due alla cinque.",
+		"Le dita lontane dalla bocca. Lo dico ad alta voce, perché il giorno che me ne scordo sarà un giorno breve.",
+		"Guanti addosso, bocca chiusa, mani lontane dalla faccia. Ecco tutta la lezione.",
+	},
+	["cls.rogue.muse.w29.venom.005"] = {
+		"Ricoprire un filo richiede tre passate lente, e durante quelle tre passate non posso fare altro. Il posto dove sedermi lo scelgo con molta cura.",
+		"Ci vuole qualche istante per preparare bene una lama. Qualche istante con entrambe le mani occupate e niente da impugnare. Prima scelgo il posto.",
+		"L'acciaio lo preparo con le spalle contro qualcosa di solido. Mani occupate, occhi liberi: è l'unico modo sicuro.",
+	},
+	["cls.rogue.muse.w29.venom.006"] = {
+		"pulisce il collo di una fiala con uno straccio, poi lo ripiega verso l'interno perché la parte macchiata non tocchi nulla.",
+		"ripiega due volte su se stesso uno straccio macchiato prima di metterlo via, con il lato sporco ben sepolto.",
+	},
+	["cls.rogue.muse.w29.venom.007"] = {
+		"I maestri dicono che la lezione migliore sui veleni sia assaggiare, poco e al sicuro, il proprio lavoro. Ho deciso di fidarmi sulla parola.",
+		"C'è chi giura che bisogna conoscere il sapore di ciò che si prepara. Io preferisco conoscerlo per sentito dire.",
+	},
+	["cls.rogue.muse.w29.venom.008"] = {
+		"Quello che appesantisce le gambe è il veleno che mi pesa di più. Qualcosa prova a fuggire, le gambe non ubbidiscono, e mi guarda come se avessi barato. Ed è così.",
+		"Fra tutte le fiale, quella che rallenta i passi è la meno amata. Nessuno ha l'aria più tradita di chi non riesce a scappare.",
+	},
+	["cls.rogue.muse.w29.venom.009"] = {
+		"Sì, l'odore è voluto. No, non va via lavando.",
+		"Quell'odore? Rischi del mestiere. Se ti dà fastidio, la panca è lunga.",
+	},
+	["cls.rogue.muse.w29.venom.010"] = {
+		"Tengo l'antidoto sempre nella stessa tasca, dalla parte della mano che mi resterebbe se l'altra si intorpidisse.",
+		"L'antidoto sta a sinistra, sempre. Se la destra mi tradisce, la sinistra saprà comunque dove andare.",
+	},
+	["cls.rogue.muse.w29.venom.011"] = {
+		"dispone tre fiale in fila, le gira perché le etichette guardino tutte dalla stessa parte, e solo allora si mette al lavoro.",
+		"allinea le fiale prima di cominciare, con le etichette tutte in fuori, con l'ordine di uno scrivano davanti ai calamai.",
+	},
+	["cls.rogue.muse.w29.venom.012"] = {
+		"Il veleno non è più crudele di una lama. È solo più lento, e la lentezza ti lascia il tempo di guardare cos'hai fatto.",
+		"Dicono che il veleno sia l'arma dei vigliacchi. Può darsi. È guardare, dopo, che richiede fegato.",
+		"Adagio, il veleno fa quello che l'acciaio fa di colpo. La differenza è che io resto a guardare.",
+	},
+	["cls.rogue.muse.w29.venom.013"] = {
+		"Etichette. Metto l'etichetta a tutto. L'unica fiala senza nome della mia vita mi ha regalato qualche giorno molto istruttivo.",
+		"Ogni fiala ha la sua etichetta, anche quelle su cui non ho dubbi. Soprattutto quelle.",
+	},
+	["cls.rogue.muse.w29.venom.014"] = {
+		"rinfodera una lama trattata tenendola ben lontana dalla propria gamba, adagio, come chi porta una tazza colma.",
+		"ripone una lama unta di veleno con una cura esagerata, lontana dalla coscia fino all'ultimo dito.",
+		"porta la lama appena unta con la punta in basso, lontana dal corpo, finché non è al sicuro nel fodero.",
+	},
+	["cls.rogue.muse.w29.venom.015"] = {
+		"Bottiglietta, io e te abbiamo un patto. Tu resti tappata, io mi tengo tutte le dita.",
+		"Resta tappata. Non ti ho mai chiesto altro.",
+	},
+	["cls.rogue.muse.w29.venom.016"] = {
+		"I reagenti sono roba banale: polvere, un po' di pasta, vetro vuoto. Nessuno li guarderebbe due volte in una sacca. È metà del loro valore.",
+		"Polvere in un cartoccio, un vasetto di qualcosa di grigio, qualche fiala vuota. I miei acquisti più pericolosi sembrano gli avanzi di un calderaio.",
+	},
+	["cls.rogue.muse.w29.venom.017"] = {
+		"La polvere la doso con la punta di un coltello, mai con un cucchiaio che un giorno potrei usare per mangiare. Il coltello lo sopporta. La cena no.",
+		"Nel mio corredo c'è un cucchiaio che non ha mai visto il cibo e non lo vedrà mai. Ha un solo compito, ed è un compito sgradevole.",
+		"Niente di ciò che tocca i reagenti tocca mai una tazza. I due corredi viaggiano ai lati opposti della sacca.",
+	},
+	["cls.rogue.muse.w29.venom.018"] = {
+		"controlla col pollice il tappo di ogni fiala, spingendolo giù un po' più del necessario.",
+		"passa il pollice su una fila di tappi e preme quelli che sporgono.",
+	},
+	["cls.rogue.muse.w29.venom.019"] = {
+		"Il rumore peggiore che conosca è uno schiocco attutito dentro la mia sacca. Tutto si ferma finché non scopro quale bottiglia fosse.",
+		"Un piccolo scricchiolio nella sacca, e resto immobile. Poi la ricerca lenta, prudente, tasca dopo tasca.",
+	},
+	["cls.rogue.muse.w29.venom.020"] = {
+		"Un filo avvelenato non resta tale per sempre. Dopo un po', o dopo abbastanza tagli, torna semplice acciaio, e lo so solo io.",
+		"Ogni dose si consuma sul metallo: tanti tagli, tanto tempo, poi la lama torna pulita. Tengo il conto senza volerlo.",
+		"L'acciaio beve un po' di veleno a ogni taglio. Prima o poi torna sobrio, e devo ricordarmi di accorgermene.",
+	},
+	["cls.rogue.muse.w29.venom.021"] = {
+		"Puzza come il malumore di una palude. Così sai che è pronto.",
+		"Verdognolo, denso e francamente maleducato. Perfetto.",
+	},
+	["cls.rogue.muse.w29.venom.022"] = {
+		"Non avveleno cibo, pozzi o coppe. Solo l'acciaio, in uno scontro che ho scelto io. È l'unica linea fra me e qualcosa che non voglio diventare.",
+		"Su una lama, in combattimento, sì. In una coppa o in un pozzo, mai. Certe linee le traccio da me, e le traccio profonde.",
+		"La mia regola su dove va il veleno è corta: sul mio acciaio, e da nessun'altra parte.",
+	},
+	["cls.rogue.muse.w29.venom.023"] = {
+		"infila una fiala nella punta di uno stivale di ricambio dentro la sacca, dove una caduta troverebbe cuoio e non vetro.",
+		"dà una leggera scossa alla sacca e ascolta se il vetro tintinna, prima di rimettersela in spalla.",
+	},
+	["cls.rogue.muse.w29.venom.024"] = {
+		"C'è un odore che arriva appena prima che un composto vada storto: più acuto, quasi dolce. Ho imparato a posare la ciotola appena lo sento.",
+		"Dolce vuol dire sbagliato. Quando l'intruglio comincia a odorare di dolce, lo poso e faccio un passo indietro.",
+	},
+	["cls.rogue.muse.w29.venom.025"] = {
+		"Certi nemici il veleno se lo scrollano di dosso come acqua. Molto umiliante, e molto costoso.",
+		"Non tutto ciò che cammina ha sangue in cui il veleno possa viaggiare. L'ho imparato a caro prezzo.",
+	},
+	["cls.rogue.muse.w29.venom.026"] = {
+		"Quando porto due lame, ognuna ha il suo veleno. Gli abbinamenti sono roba da matrimoni.",
+		"Due fili, due veleni diversi, quando le lame sono due. La varietà rende il lavoro meno noioso.",
+	},
+	["cls.rogue.muse.w29.venom.027"] = {
+		"si ferma a metà del lavoro per esaminare una piccola macchia verdastra sul polsino, e decide, con aria grave, che c'era già prima.",
+		"nota una macchiolina fresca su una manica e la tampona con l'angolo di uno straccio, con grande cura, senza strofinare.",
+	},
+	["cls.rogue.muse.w29.venom.028"] = {
+		"Guanti per mescolare, mani nude per combattere. Il passaggio dagli uni alle altre è un piccolo rito che non salto mai.",
+		"I guanti per i composti hanno una borsa tutta loro e non toccano mai nient'altro di mio.",
+	},
+	["cls.rogue.muse.w29.venom.029"] = {
+		"Tutti i venditori di reagenti che ho conosciuto hanno la stessa faccia: mite, ordinata, un po' annoiata. Sospetto sia la faccia più prudente per quel mestiere.",
+		"Chi vende reagenti non sembra mai curioso. Nel loro mestiere la curiosità accorcia le carriere.",
+	},
+	["cls.rogue.muse.w29.venom.030"] = {
+		"Questa è per le gambe. Quella per tutto il resto. Non confonderle. E non berne nessuna.",
+		"Il verde rallenta, l'altro morde subito. So qual è quale. Quasi sempre.",
+	},
+	["cls.rogue.muse.w29.venom.031"] = {
+		"I vecchi del mestiere raccontano di una dose distratta che costò a qualcuno una lunga settimana di tremori. Ogni volta che stappo una fiala penso alla settimana di quello sconosciuto.",
+		"Ogni maestro ha una storia su una dose presa alla leggera. Nessuna finisce bene, e sono tutte brevi.",
+	},
+	["cls.rogue.muse.w29.venom.032"] = {
+		"versa un pizzico di polvere su un quadratino di carta, lo osserva con gli occhi socchiusi e ne fa ricadere qualche granello nel vasetto.",
+		"fa scendere la polvere da un cartoccio con la punta di un coltello, un granello prudente dopo l'altro.",
+	},
+	["cls.rogue.muse.w29.venom.033"] = {
+		"Un filo avvelenato vuole un fodero che non si pulisca mai con lo stesso straccio di altre cose. Possiedo un numero ridicolo di stracci.",
+		"Stracci per il veleno, stracci per l'acciaio, stracci per la faccia. Separati come due gatti che non si sopportano.",
+	},
+	["cls.rogue.muse.w29.venom.034"] = {
+		"Fra i veleni, quello rapido è il più gentile, se mai ce n'è uno. Chiude la faccenda invece di trascinarla.",
+		"Se devo, preferisco quello rapido. Un dolore breve è una grazia, perfino quando viene da me.",
+		"Delle due fiale che porto, preferisco quella che fa in fretta. Pietà, di un certo tipo. Del mio tipo.",
+	},
+	["cls.rogue.muse.w29.venom.035"] = {
+		"inclina avanti e indietro una fiala nuova, osserva con quanta lentezza il contenuto segue il vetro e annuisce, come se avesse ricevuto una risposta.",
+		"fa ruotare piano una fiala e guarda il liquido denso scivolare lungo le pareti, giudicandolo a occhio.",
+	},
+	["cls.rogue.muse.w29.venom.036"] = {
+		"Il vetro pulito conta. Un granello di roba vecchia in una fiala nuova e l'intera dose diventa una pozzanghera carissima.",
+		"Ogni fiala vuota la sciacquo tre volte prima di riusarla. Il risparmio è una virtù. Le sorprese no.",
+	},
+	["cls.rogue.muse.w29.venom.037"] = {
+		"Il veleno non è una scorciatoia. Sono compiti a casa.",
+		"Tutti credono che il veleno sia la via pigra. Non hanno mai passato un'ora a macinare polvere.",
+		"Leggere, dosare, ripulire. Lavoro da scrivano, con conseguenze peggiori.",
+	},
+	["cls.rogue.muse.w29.venom.038"] = {
+		"Ogni volta che preparo la lama immagino lo scivolone: il pollice, il filo, il taglietto. Immaginarlo è il modo per evitarlo.",
+		"Un graffio da una lama pulita non è niente. Da questa è una settimana bruttissima. I pollici li tengo ben indietro.",
+	},
+	["cls.rogue.muse.w29.venom.039"] = {
+		"Nessuno vuole sedermi accanto mentre preparo i miei intrugli. Giusto. Non lo vorrei neanch'io.",
+		"Preparare veleni è un lavoro solitario. La gente si allontana dall'odore, e da quello che significa.",
+		"Preparo i veleni in disparte, per scelta e per cortesia. Nessuno dovrebbe sentire quest'odore a cena.",
+	},
+	["cls.rogue.muse.w29.venom.040"] = {
+		"rigira fra le dita un vecchio tappo macchiato, poi lo lascia cadere in una borsa riservata alle cose da non usare mai due volte.",
+		"ripone un tappo incrinato in una borsa a parte invece di gettarlo per terra, dove qualche animale potrebbe trovarlo.",
+	},
+	["cls.rogue.muse.w29.venom.041"] = {
+		"I maestri dicono che il primo veleno che s'impara è quello che rallenta le gambe. Non per uccidere: per far andare lo scontro dove vuoi tu.",
+		"Il primo veleno che si impara, dicono i maestri, serve a controllare, non a uccidere. L'ho trovato vero, e un po' deludente.",
+	},
+	["cls.rogue.muse.w29.venom.042"] = {
+		"C'è un mercante che mi crede un giardiniere molto zelante. Lascio che continui a crederlo.",
+		"Compro erbacce a mazzi e non pianto mai niente. Chi me le vende ha smesso di chiedermi del giardino.",
+		"Chi mi vende i reagenti crede che io abbia un terribile problema di topi. Non l'ho mai smentito.",
+	},
+	["cls.rogue.muse.w29.venom.043"] = {
+		"posa una lama trattata su un panno anziché per terra, col filo rivolto altrove, come se potesse mordere qualcuno per sbaglio.",
+		"adagia l'acciaio unto su un panno piegato, col filo verso l'esterno, e non lo perde d'occhio finché non è nel fodero.",
+	},
+	["cls.rogue.muse.w29.venom.044"] = {
+		"Piano. Versare adagio. Niente eroismi.",
+		"Mano ferma. Ecco. Qui nessuno deve fare l'eroe.",
+	},
+	["cls.rogue.muse.w29.venom.045"] = {
+		"Compra tempo, il veleno. E il tempo è la prima cosa che manca a chi porta solo cuoio addosso.",
+		"Con il cuoio addosso, ogni scontro che accorcio è uno scontro da cui esco sulle mie gambe. Una fiala è solo uno scontro più corto, in bottiglia.",
+		"Il cuoio devia un colpo, non lo ferma. Il veleno vuol dire meno colpi da deviare.",
+	},
+	["cls.rogue.muse.w29.whet.001"] = {
+		"L'acciaio racconta come è stato trattato. Il mio dovrebbe dire: spesso, con delicatezza, e mai di fretta.",
+		"Ogni filo è il diario di come è stato curato. Vorrei che il mio fosse il più noioso possibile.",
+		"Buon acciaio e cattiva cura fanno una cattiva lama. Acciaio scadente e buona cura possono sorprenderti.",
+	},
+	["cls.rogue.muse.w29.whet.002"] = {
+		"passa leggermente l'unghia del pollice di traverso sul filo, cercando quel lieve attrito che dice che morde ancora bene.",
+		"prova il filo sull'unghia del pollice, aggrotta la fronte e cerca la cote.",
+		"appoggia leggera l'unghia del pollice sul filo, la fa scorrere e ascolta il minuscolo graffio come se fosse una voce.",
+	},
+	["cls.rogue.muse.w29.whet.003"] = {
+		"La cote vuole prima l'acqua. Avere fretta in questo passaggio è il modo migliore per ritrovarsi con una lama rigata e l'umore rovinato.",
+		"Bagna la pietra, aspetta, poi comincia. Anche l'attesa fa parte del filo, ma nessuno ci crede.",
+		"Una cote asciutta è una cote di cattivo umore. Dalle acqua e un momento, e sarà gentile con l'acciaio.",
+	},
+	["cls.rogue.muse.w29.whet.004"] = {
+		"Non tutto quello che potrei portare ha un filo. Una mazza vuole una pietra da zavorra al posto della cote, e molto meno romanticismo.",
+		"Quando l'arma che ho in mano è smussata per natura, curarla vuol dire peso ed equilibrio, non filo. Meno poesia, stessa pazienza.",
+	},
+	["cls.rogue.muse.w29.whet.005"] = {
+		"appoggia il piatto della lama sul palmo aperto e chiude gli occhi, soppesandola come un mercante soppesa il grano.",
+		"soppesa una lama nel palmo, poi la sposta di un pollice lungo l'impugnatura e la soppesa da capo.",
+	},
+	["cls.rogue.muse.w29.whet.006"] = {
+		"Una lama sbilanciata ti fa faticare per ogni taglio. Non te ne accorgi finché non ne impugni una che non lo è, e da lì non te lo scordi più.",
+		"L'equilibrio è quello che nessuno vede e tutti sentono. Soprattutto nel polso, e molto più tardi.",
+		"Troppo pesante in punta e la mano si stanca. Troppo leggera e il taglio non va da nessuna parte. Nel mezzo c'è una lama di cui fidarsi.",
+	},
+	["cls.rogue.muse.w29.whet.007"] = {
+		"Tieni onesto il filo e lui terrà onesto te. È questo l'accordo.",
+		"Il filo spuntato ti mente proprio quando conta. Alla mia non lascio l'occasione.",
+	},
+	["cls.rogue.muse.w29.whet.008"] = {
+		"Affilare non è limare a forza. Premi troppo e consumi solo l'acciaio, ogni volta un po' più sottile, finché non resta niente di cui andare fieri.",
+		"Pressione leggera, stesso angolo, molte passate. Le mani pesanti divorano una lama.",
+	},
+	["cls.rogue.muse.w29.whet.009"] = {
+		"conta le passate muovendo appena le labbra: tante da un lato, esattamente altrettante dall'altro.",
+		"affila con un conto regolare, cambiando lato sempre allo stesso numero, come chi tiene il passo di una danza.",
+	},
+	["cls.rogue.muse.w29.whet.010"] = {
+		"Olio sull'acciaio, non troppo. Una macchia di ruggine nasce più piccola di una pulce e finisce in una lama di cui non ti puoi fidare.",
+		"La ruggine è paziente. Io devo esserlo più di lei, che è una strana gara a cui dedicare la vita.",
+		"Un velo d'olio, steso finché quasi non si vede. Di più raccoglie solo sporcizia.",
+	},
+	["cls.rogue.muse.w29.whet.011"] = {
+		"fa scorrere uno straccio unto lungo tutta la lama in un'unica passata lenta, poi la solleva per vedere la luce correre sul piatto.",
+		"passa sulla lama un ritaglio di lana unta e ne esamina la lucentezza con l'occhio severo di un cuoco che assaggia la zuppa.",
+		"unge la lama con due dita in passate lunghe e uniformi, poi ne toglie quasi tutto.",
+	},
+	["cls.rogue.muse.w29.whet.012"] = {
+		"Spendo più monete in olio e coti che in birra. Gli osti piangerebbero a saperlo.",
+		"Il mio unico lusso è una buona cote. Tutto il resto che possiedo è rammendato due volte.",
+	},
+	["cls.rogue.muse.w29.whet.013"] = {
+		"I coltelli da lancio sono un'altra bestia. Peso in avanti, niente impugnature eleganti, niente che si impigli uscendo da una manica.",
+		"Una lama da lancio non deve essere bella. Deve essere bilanciata, semplice, e facile da perdere senza rimpianti.",
+	},
+	["cls.rogue.muse.w29.whet.014"] = {
+		"fa fare un giro a un coltello da lancio, lo riprende per la lama fra due dita e aggrotta la fronte per una piccola sbavatura vicino alla punta.",
+		"allinea una fila di coltelli da lancio e prova ogni punta sull'unghia, mettendone da parte uno con aria contrariata.",
+	},
+	["cls.rogue.muse.w29.whet.015"] = {
+		"Un coltello lanciato è un coltello che forse non rivedrò più. Ci penso prima di lasciarlo andare.",
+		"Ogni lancio è un piccolo addio. Dopo raccolgo quel che riesco, e me ne manca sempre uno.",
+		"Conto i coltelli lanciati come altri contano i bambini a una fiera. Ne manca sempre uno, e c'è sempre un attimo di panico.",
+	},
+	["cls.rogue.muse.w29.whet.016"] = {
+		"Nello stivale, la lama deve stare piatta contro il polpaccio, altrimenti ogni passo la annuncia.",
+		"Il coltello nello stivale è una promessa che mi faccio, più che un'arma. Così piatto che dimentico di averlo, finché non mi serve.",
+		"Manica, stivale, cintura, il fondo della schiena. Il resto dell'elenco non lo dico a nessuno.",
+	},
+	["cls.rogue.muse.w29.whet.017"] = {
+		"infila una lama sottile nella manica, flette il polso due volte per assestarla e sembra dimenticarsene all'istante.",
+		"sistema un coltello stretto lungo l'interno dell'avambraccio e ci tira sopra il polsino con due dita.",
+	},
+	["cls.rogue.muse.w29.whet.018"] = {
+		"Un fodero va messo dove la mano cade da sola quando riposa. Così, quando la allunghi, sembra un gesto qualsiasi.",
+		"Porto l'impugnatura dove alla mano piace già starsene appesa. Nessuno si irrigidisce davanti a una mano che fa quel che fanno tutte le mani.",
+	},
+	["cls.rogue.muse.w29.whet.019"] = {
+		"Ciao, tu. Togliamoti di dosso l'ultimo scontro.",
+		"Non muoverti. Non farà male a nessuno dei due.",
+	},
+	["cls.rogue.muse.w29.whet.020"] = {
+		"Pulire una lama dopo uno scontro è il momento in cui tutto diventa vero. La cote e lo straccio mi chiedono cosa ho fatto, e io rispondo sinceramente.",
+		"Lo straccio torna via scuro, e per un attimo lo guardo più a lungo del necessario.",
+	},
+	["cls.rogue.muse.w29.whet.021"] = {
+		"fa scorrere una scheggia di legno lungo la scanalatura accanto alla guardia, stanando lo sporco sfuggito allo straccio.",
+		"fruga con la punta di un rametto la giuntura fra lama e impugnatura, con la pazienza di chi scuce un orlo.",
+	},
+	["cls.rogue.muse.w29.whet.022"] = {
+		"Il rivestimento dell'impugnatura conta quanto il filo. Una mano che scivola è peggio di una lama spuntata.",
+		"Rifascio l'impugnatura quando il cuoio diventa lucido. Lucido vuol dire scivoloso, e scivoloso vuol dire sorprese.",
+		"Il cuoio bagnato si ritira asciugando. Lo avvolgo umido e lascio che stringa da solo l'impugnatura.",
+	},
+	["cls.rogue.muse.w29.whet.023"] = {
+		"avvolge una striscia di cuoio nuova attorno all'impugnatura, stretta e sovrapposta, e ne tiene fermo il capo col pollice finché la colla non fa presa.",
+		"srotola una fascia logora dall'impugnatura, la studia, e comincia ad avvolgerne una nuova con giri piccoli e precisi.",
+	},
+	["cls.rogue.muse.w29.whet.024"] = {
+		"I fabbri vendono le coti per grana, dalla grossa alla fine. Ne ho diverse, e torno sempre alla più economica, come a una vecchia scarpa.",
+		"Una pietra fine per rifinire, una grossa per i danni. La grossa lavora molto più di quanto vorrei.",
+	},
+	["cls.rogue.muse.w29.whet.025"] = {
+		"Le tacche mi preoccupano più delle ferite. Una ferita si rimargina. Una tacca nel filo aspetta il momento peggiore per impigliarsi.",
+		"C'è una tacca vicino alla punta che non riesco a togliere del tutto. So esattamente dov'è, come si sa di un dente che balla.",
+	},
+	["cls.rogue.muse.w29.whet.026"] = {
+		"tiene la lama di taglio all'altezza degli occhi e la traguarda adagio, cercando la minima curvatura.",
+		"socchiude un occhio lungo la lama come un falegname che controlla se un'asse è storta.",
+	},
+	["cls.rogue.muse.w29.whet.027"] = {
+		"Una lama che sussurra quando esce ha un fodero troppo largo. Una che s'inceppa ne ha uno troppo stretto. Io voglio quella che non dice niente.",
+		"Fuori senza raschiare, dentro senza sbatacchiare. È tutto ciò che chiedo a un fodero, ed è più di quanto molti sappiano dare.",
+		"Un buon fodero tiene l'acciaio come una buona mano tiene una tazza: con fermezza, e pronto a lasciarla.",
+	},
+	["cls.rogue.muse.w29.whet.028"] = {
+		"strofina col polpastrello un po' di cera sulla bocca del fodero, poi estrae e rinfodera la lama tre volte per provarlo.",
+		"rade un ricciolo di legno dall'interno del fodero con la punta di un coltello, provando l'incastro dopo ogni passata.",
+	},
+	["cls.rogue.muse.w29.whet.029"] = {
+		"La gente ammira una lama scintillante. La mia è opaca sul piatto e lucida solo sul filo. I riflessi fanno la spia.",
+		"La lucidatura a specchio è roba da cerimonie. Il piatto della mia lama è opaco apposta, perché non mandi lampi nel momento sbagliato.",
+	},
+	["cls.rogue.muse.w29.whet.030"] = {
+		"L'acciaio sopravvive alla mano che lo cura, se la mano è attenta. Un giorno qualcun altro affilerà questa lama. Spero che sia gentile con lei.",
+		"Un giorno questo filo sarà la faccenda di qualcun altro. Vorrei passarlo in condizioni migliori di come mi è arrivato.",
+	},
+	["cls.rogue.muse.w29.whet.031"] = {
+		"Ecco. Abbastanza affilata da tagliare una diceria a metà.",
+		"Bene. Adesso fai paura un'altra volta.",
+	},
+	["cls.rogue.muse.w29.whet.032"] = {
+		"L'angolo è tutto. Cambialo a metà e hai affilato due lame diverse, male tutte e due.",
+		"Scegli un angolo e restagli fedele. Un polso che vaga lascia un filo che vaga.",
+		"Tieni l'angolo come terresti un segreto: sempre uguale, sotto qualunque pressione.",
+	},
+	["cls.rogue.muse.w29.whet.033"] = {
+		"passa la lama sul cuoio della cintura qualche volta, avanti e indietro, rifinendo il filo come farebbe un barbiere.",
+		"rifinisce il filo sul risvolto interno di uno stivale con colpi rapidi e leggeri, poi lo pulisce sulla manica.",
+	},
+	["cls.rogue.muse.w29.whet.034"] = {
+		"Due lame vogliono il doppio della cura, e la seconda ne riceve sempre un po' meno. Cerco di cambiare quella da cui comincio.",
+		"La lama della mano debole è la sorella trascurata. Ho cominciato ad affilarla per prima, per senso di colpa.",
+	},
+	["cls.rogue.muse.w29.whet.035"] = {
+		"Mai nascondere un coltello dove devi chinarti per prenderlo. Chinarsi è una frase che tutti sanno leggere.",
+		"Un coltello nascosto che non raggiungo stando a sedere è solo un segreto pesante.",
+		"Se per trovarla devo frugarmi addosso, non è nascosta: è persa.",
+	},
+	["cls.rogue.muse.w29.whet.036"] = {
+		"fa qualche passo, si ferma, aggiusta una cinghia nascosta all'altezza delle reni e riprende, con aria soddisfatta.",
+		"si tira avanti il mantello per coprire l'elsa che porta sulla schiena, e controlla la piega sopra una spalla.",
+	},
+	["cls.rogue.muse.w29.whet.037"] = {
+		"L'acciaio bagnato non entra mai nel fodero. Piuttosto faccio un miglio con la lama nuda e gocciolante che ritrovarla poi piena di lentiggini arancioni.",
+		"Prima asciugarla, sempre. Un fodero l'umido se lo tiene come un rancore.",
+	},
+	["cls.rogue.muse.w29.whet.038"] = {
+		"Ruggine. Su di te. Dopo tutto quello che ho fatto per te.",
+		"Guardati, tutta macchie come una mela vecchia. Una vergogna.",
+	},
+	["cls.rogue.muse.w29.whet.039"] = {
+		"Affilare è il momento in cui mi fermo più volentieri. È la pietra a dettare il ritmo, e per una volta lascio decidere qualcun altro.",
+		"Il ritmo della cote è l'unico che non devo sorvegliare. Tutto il resto lo sto contando.",
+		"Pietra, acciaio, il piccolo rumore regolare dei due insieme. Per un po' non devo rispondere di nient'altro.",
+	},
+	["cls.rogue.muse.w29.whet.040"] = {
+		"prova il filo appena affilato su un pelo di lana sfilacciato, e annuisce quando si spezza senza bisogno di tirare.",
+		"si rade qualche pelo sul dorso dell'avambraccio col filo appena fatto, esamina la chiazza e ha l'aria di chi è contento del lavoro.",
+	},
+	["cls.rogue.muse.w29.whet.041"] = {
+		"Mi chiedono perché affili una lama che non ho ancora usato. Perché il giorno in cui serve è un pessimo giorno per cominciare.",
+		"Si affila prima, non dopo. Dopo è troppo tardi, e le mani sono meno ferme.",
+	},
+	["cls.rogue.muse.w29.whet.042"] = {
+		"I coltelli da lancio viaggiano a tre a tre. Uno per mancare, uno per farli sussultare, uno che volevo davvero.",
+		"I coltelli da lancio costano poco per un motivo: si perdono. I miei sono semplici, e mi ci affeziono lo stesso.",
+	},
+	["cls.rogue.muse.w29.whet.043"] = {
+		"stacca con l'unghia una crosticina di fango secco dalla guardia e ne scuote via la polvere.",
+		"lucida distrattamente il pomolo sulla manica, lo sguardo perso su niente di preciso.",
+	},
+	["cls.rogue.muse.w29.whet.044"] = {
+		"L'acciaio scadente si riconosce alla cote: si sbriciola invece di affilarsi. Ho imparato a comprare dai fabbri lenti.",
+		"Un fabbro svelto fa una lama graziosa. Uno lento fa un filo che regge. Alla cote si distinguono subito.",
+	},
+	["cls.rogue.muse.w29.whet.045"] = {
+		"Resta affilata. Qualcuno qui deve pur esserlo.",
+		"Io e te, lama. Tu tieni il filo, io tengo la testa.",
+	},
+	["cls.rogue.muse.w29.wry.001"] = {
+		"Qualunque guardia saluta il guerriero in corazza e poi fissa me a lungo. L'acciaio riceve un cenno, il cuoio una domanda.",
+		"Le guardie scavalcano con lo sguardo l'armatura pesante e si fermano su di me. Il cuoio morbido, chissà perché, ricorda loro il dovere.",
+	},
+	["cls.rogue.muse.w29.wry.002"] = {
+		"prova un sorriso degno di fiducia, lo tiene un istante e poi ci rinuncia come a una causa persa.",
+		"si esercita in un'espressione onesta davanti a nessuno, e l'espressione non persuade nemmeno chi la indossa.",
+	},
+	["cls.rogue.muse.w29.wry.003"] = {
+		"Stare accanto a un mago è come stare accanto a un falò che ha delle opinioni. Si sta al caldo, e tutti gli occhi ti trovano.",
+		"Ai maghi piace accendersi una fiammella sul palmo. Anche a me piacciono i maghi: da lontano, ben fuori dal chiarore.",
+	},
+	["cls.rogue.muse.w29.wry.004"] = {
+		"I paladini dicono la verità senza nemmeno controllare prima se convenga. Li guardo come si guarda un giocoliere di coltelli: con ammirazione, e un passo indietro.",
+		"Fai una domanda a un paladino e ti dà la risposta, tutta intera, gratis. Io con una vita così non durerei un giorno.",
+	},
+	["cls.rogue.muse.w29.wry.005"] = {
+		"Uno sciamano chiede aiuto alla terra e la terra risponde. Io chiedo a un cassetto incastrato di aprirsi piano e quello strilla. Ognuno ha il suo dono.",
+		"Gli sciamani portano totem che vibrano di spiriti. Io porto uno spillo storto e una faccia speranzosa. Gli spiriti non mi hanno mai cercato.",
+	},
+	["cls.rogue.muse.w29.wry.006"] = {
+		"Il compagno animale di un cacciatore mi scova in qualunque folla e mi si siede accanto tutto soddisfatto. Il cacciatore non chiede mai scusa.",
+		"Fra tutti gli occhi di una folla, i primi a individuarmi sono quelli della bestia di un cacciatore. Scodinzola, fa le fusa o ringhia, e tutti si voltano a vedere perché.",
+	},
+	["cls.rogue.muse.w29.wry.007"] = {
+		"Basta passare un'ora accanto a uno stregone col suo demone al seguito e di colpo la persona affidabile sono io. Potrei quasi abituarmici.",
+		"Gli stregoni sono l'unica compagnia accanto a cui sembro la scelta onesta. La gente si scosta dal demone e viene dritta da me, e non ho cuore di disilluderla.",
+	},
+	["cls.rogue.muse.w29.wry.008"] = {
+		"Se un giorno mi impiccano, spero almeno in una corda come si deve. Mi seccherebbe finire su una cosa sfilacciata.",
+		"Ogni ladro tiene una battuta pronta per il patibolo. La mia la sto ancora lucidando. Ci tengo che faccia ridere.",
+	},
+	["cls.rogue.muse.w29.wry.009"] = {
+		"Ho già scelto le mie ultime parole: «Non ero io.» Brevi, familiari, e forse perfino vere.",
+		"Qualunque cosa mi faccia fuori, so già cosa dirò: «A mia discolpa, era già aperto.»",
+	},
+	["cls.rogue.muse.w29.wry.010"] = {
+		"strofina tra pollice e indice un rame consumato, l'unica moneta che non spende mai, e lo rimette nella stessa identica tasca.",
+		"sfiora il rame portafortuna cucito in un polsino: un piccolo rito così rapido che potrebbe passare per una grattata.",
+	},
+	["cls.rogue.muse.w29.wry.011"] = {
+		"Mai fischiettare durante un lavoro, dicono i vecchi del mestiere. Non so perché. Non ho mai fischiettato e non mi hanno mai preso: chi sono io per discutere?",
+		"Chi fischietta mentre lavora si tira dietro le guardie, giurano i più vecchi del mestiere. Nessuno l'ha mai verificato, e nessuno ci tiene.",
+	},
+	["cls.rogue.muse.w29.wry.012"] = {
+		"Prima lo stivale sinistro, sempre. Non credo che conti. Solo che non conosco nessuno che abbia cominciato dal destro e sia ancora qui a raccontarlo.",
+		"Allaccio il sinistro prima del destro. Pura superstizione. Smetterei, se trovassi una ragione più forte dell'abitudine.",
+	},
+	["cls.rogue.muse.w29.wry.013"] = {
+		"Vesti abbastanza dimesso da sparire tra la gente e prima o poi qualcuno ti mette in mano un rame per pietà. Li tengo: rifiutarli sembrerebbe scortese.",
+		"Il mio travestimento migliore, a quanto pare, è «anima in disgrazia». Certi sconosciuti di buon cuore mi offrono una scodella di zuppa. Non ho il coraggio di dire che ho appena mangiato.",
+	},
+	["cls.rogue.muse.w29.wry.014"] = {
+		"Tutta la mia cura, e un gatto riesce ancora a fissarmi finché non mi sento in dovere di andarmene.",
+		"I gatti vedono tutto e non lo dicono a nessuno. Fra tutte le creature, sono le uniche che mi fanno sentire un dilettante.",
+	},
+	["cls.rogue.muse.w29.wry.015"] = {
+		"Ho letto ogni avviso di taglia su ogni bacheca che ho incontrato. In nessuno ci sono io. Mi dico che è bravura. Una piccola parte di me si offende.",
+		"Nessuno si è mai preso la briga di disegnare la mia faccia su un manifesto. Per il mestiere, splendido. Per l'amor proprio, un po' meno.",
+	},
+	["cls.rogue.muse.w29.wry.016"] = {
+		"Compravo il pane. Tutto qui. I miei piedi camminano così, punto.",
+		"Pane. Cercavo del pane. Devono proprio guardarmi tutti così?",
+	},
+	["cls.rogue.muse.w29.wry.017"] = {
+		"Gli osti mi danno un'occhiata e mi assegnano il tavolo vicino alla porta. L'avrei scelto comunque, ma brucia un po' essere letti così in fretta.",
+		"Ogni oste mi fa sedere dove può tenermi d'occhio. Buffo: è lo stesso posto che avrei scelto io per tenere d'occhio lui.",
+	},
+	["cls.rogue.muse.w29.wry.018"] = {
+		"inciampa in qualcosa di assolutamente banale e si ricompone con la dignità sbrigativa di chi l'aveva fatto apposta.",
+		"inciampa nel nulla, si raddrizza all'istante e si guarda intorno per capire se il mondo se n'è accorto.",
+	},
+	["cls.rogue.muse.w29.wry.019"] = {
+		"So aprire quasi tutto senza un suono. Mi è anche capitato, più di una volta, di spingere con forza una porta che andava tirata. Tutte e due le cose sono vere. Se ne racconta una sola.",
+		"Con tutta la mia attenzione, le porte che mi sconfiggono non sono mai quelle chiuse a chiave. Sono quelle che si aprono dall'altra parte.",
+	},
+	["cls.rogue.muse.w29.wry.020"] = {
+		"Niente rovina un'uscita discreta come una moneta che scivola dalla manica e rotola tintinnando lontanissimo. Tutti si voltano. Io accenno un inchino.",
+		"Una moneta caduta è la cosa più rumorosa del mondo. Quando è mia, la raccolgo con calma, come se volessi proprio esaminare il pavimento.",
+	},
+	["cls.rogue.muse.w29.wry.021"] = {
+		"Che nome ho dato l'ultima volta? Era buono. Convincente. Sparito del tutto.",
+		"Un nome l'ho detto di sicuro. Un bel nome, facile da dimenticare. Infatti l'ho dimenticato anch'io.",
+	},
+	["cls.rogue.muse.w29.wry.022"] = {
+		"Sparisce qualcosa e tutte le teste si girano verso chi veste di cuoio morbido. Di solito sono l'unica persona presente che di sicuro non l'ha presa.",
+		"Basta perdere un anello vicino a me e il primo sospetto sono io. È un complimento, in un certo senso, e un'offesa per chi l'ha davvero in tasca.",
+	},
+	["cls.rogue.muse.w29.wry.023"] = {
+		"Devo ai guerrieri più di quanto sappiano. Ogni volta che uno di loro urla e carica, una dozzina d'occhi va da quella parte, e nessuno dalla mia.",
+		"Viva i guerrieri e i loro strilli. Niente mi regala un minuto tranquillo come qualcun altro che fa baccano con piena convinzione.",
+	},
+	["cls.rogue.muse.w29.wry.024"] = {
+		"I sacerdoti mi guardano con una tristezza dolce e paziente, come se avessero già cominciato a pregare per me. Non l'ho mai chiesto. Ho il sospetto che funzioni.",
+		"Quando un sacerdote mi augura la pace, il suo tono somiglia meno a una benedizione e più a un'allusione.",
+	},
+	["cls.rogue.muse.w29.wry.025"] = {
+		"I druidi diventano felini e se ne vanno in giro senza un rumore. Io ci ho messo un'eternità a imparare quello che a loro viene cambiando forma. Ingiusto è dire poco.",
+		"Un druido in forma di felino si muove più piano di me, e nemmeno ci prova. Ho deciso di non pensarci.",
+	},
+	["cls.rogue.muse.w29.wry.026"] = {
+		"Due ladri nello stesso posto passano tutto il tempo a fingere educatamente di non vedersi, e ognuno sa benissimo dove l'altro tiene i coltelli.",
+		"Saluta un altro del mestiere e non ricevi niente. Ignoralo, e ti regala un sorrisetto d'approvazione.",
+	},
+	["cls.rogue.muse.w29.wry.027"] = {
+		"Nessuno in questo mestiere parla di invecchiare. Non è modestia. È che l'argomento salta fuori così di rado.",
+		"I ladri si ritirano in campagna, dice la gente. Di solito sotto.",
+	},
+	["cls.rogue.muse.w29.wry.028"] = {
+		"A volte una guardia incrocia il mio sguardo, mi fa l'occhiolino e tira dritto. Non saprò mai cosa sapeva. Mi rovina la settimana.",
+		"Niente mi turba come una guardia che sorride. Il cipiglio lo capisco. Un sorriso vuol dire che sa qualcosa, o crede di saperlo.",
+	},
+	["cls.rogue.muse.w29.wry.029"] = {
+		"Le guardie adulte mi guardano attraverso. Un bambino di sei anni mi vede subito e mi indica. Non ho mai trovato una tecnica che funzioni coi bambini.",
+		"I bambini non si lasciano ingannare da niente. Mi vedono, mi indicano e lo annunciano a chiunque possa sentire, con enorme soddisfazione.",
+	},
+	["cls.rogue.muse.w29.wry.030"] = {
+		"Quando qualcuno mi fa i complimenti per gli stivali, do per scontato che mi stia prendendo le misure per una descrizione. Ringrazio lo stesso. L'educazione non costa nulla.",
+		"Se uno sconosciuto mi dice che ho gli occhi buoni, passo il resto della giornata a chiedermi dove ho sbagliato.",
+	},
+	["cls.rogue.muse.w29.wry.031"] = {
+		"La prima moneta di ogni lavoro va al primo mendicante che incontro. Non è bontà. Certi del mestiere giurano che la fortuna se ne accorge, e non ho voglia di scoprire il contrario.",
+		"Una moneta di ogni lavoro va a chi ne ha più bisogno. Chiamatela carità. Io la chiamo dare alla fortuna la sua parte.",
+	},
+	["cls.rogue.muse.w29.wry.032"] = {
+		"I mercanti mi fissano le mani per tutto il tempo che guardo la merce. Ho cominciato a guardarla molto lentamente, così fanno un po' di esercizio.",
+		"Un mercante che mi vede arrivare sposta le cosette di valore in fondo al banco. Ammiro l'istinto. Farei lo stesso.",
+	},
+	["cls.rogue.muse.w29.wry.033"] = {
+		"Faccia innocente. Innocente. No, così è peggio.",
+		"Sopracciglia rilassate. Bocca morbida. Ecco: nessun pericolo. Quasi.",
+	},
+	["cls.rogue.muse.w29.wry.034"] = {
+		"Se qualcuno chiede, ero qui tutto il tempo. Ed è vero. È proprio questo che lo rende sospetto.",
+		"Per la cronaca, non ho fatto niente. Mi piacerebbe vederlo scritto da qualche parte, per una volta.",
+	},
+	["cls.rogue.muse.w29.wry.035"] = {
+		"Si dice che lo SI:7 tenga un fascicolo su chiunque valga la pena di sorvegliare. Certi giorni ne ho la certezza, di esserci dentro. Altri mi offendo all'idea di non esserci.",
+		"Corre voce che lo SI:7 conosca il nome di ogni ladro del regno. Mi piacerebbe sapere quale hanno scritto per me.",
+	},
+	["cls.rogue.muse.w29.wry.036"] = {
+		"Si dice che chi viene mandato da Ravenholdt non bussi mai. Io busso a tutto, così almeno nessuno mi scambierà per uno dei loro.",
+		"Quelli di Ravenholdt, raccontano, non si vedono mai arrivare. Io ogni tanto mi faccio vedere arrivare apposta, per evitare equivoci.",
+	},
+	["cls.rogue.muse.w29.wry.037"] = {
+		"A Orgrimmar la gente gira alla larga dal Cleft of Shadow, e chi ne esce si becca una lunga occhiata. Ho imparato a godermela, quell'occhiata.",
+		"Accenna a qualche affare nel Cleft of Shadow e guarda le sopracciglia di un soldato salire. Anche i più duri, dopo, tengono una mano sulla borsa.",
+	},
+	["cls.rogue.muse.w29.wry.038"] = {
+		"fruga in ogni tasca cercando una moneta che giurerebbe di avere, trova un bottone, e lo rimette via con dignità.",
+		"rovescia una tasca con speranza, ci trova solo pelucchi e la rimette a posto come se fosse tutto previsto.",
+	},
+	["cls.rogue.muse.w29.wry.039"] = {
+		"C'è chi nel mestiere si porta dietro una zampa di coniglio. Io porto lacci di ricambio. L'unica fortuna di cui mi fido è quella con cui ci si allacciano gli stivali.",
+		"Amuleti, gettoni, nodi portafortuna: li ho visti tutti alle cinture di chi fa il mio mestiere. L'amuleto più affidabile che conosca è una tasca senza buchi.",
+	},
+	["cls.rogue.muse.w29.wry.040"] = {
+		"Se mai mi prendono, ho intenzione di comportarmi con tale cortesia che si sentiranno in colpa.",
+		"Se dovesse finire in una cella, almeno nessuno lì dentro avrà mai avuto maniere migliori delle mie. Il carceriere sentirà la mia mancanza.",
+	},
+	["cls.rogue.muse.w29.wry.041"] = {
+		"I maghi attraversano un portale e sono in una capitale in un istante. Io cammino. A ogni miglio mi dico che forma il carattere.",
+		"L'invidia non mi appartiene. Quasi. Poi un mago si fa comparire la cena dal nulla e mi ricordo quanto costa una pagnotta.",
+	},
+	["cls.rogue.muse.w29.wry.042"] = {
+		"I guaritori tengono un po' di pazienza in più per me. Chi fa il mio mestiere tende ad aver bisogno di rattoppi in posti strani, e a spiegarli male.",
+		"Chiedi a un guaritore dove si fanno male quelli come me e sospirerà. Dita, caviglie e orgoglio, più o meno in quest'ordine.",
+	},
+	["cls.rogue.muse.w29.wry.043"] = {
+		"Per una persona che studia ogni via d'uscita, mi perdo con una facilità sorprendente su una strada aperta.",
+		"Una porta nascosta la trovo in un minuto. Un cartello stradale, in un'ora. Il mestiere affina certi sensi e lascia marcire gli altri.",
+	},
+	["cls.rogue.muse.w29.wry.044"] = {
+		"Cammina in silenzio abbastanza a lungo e diventi un pericolo per la gente comune. Faccio cadere vassoi interi a cuochi adulti solo salutandoli.",
+		"Metà delle persone che saluto fa un salto. Ho cominciato a schiarirmi la voce con educazione prima di parlare. Serve a poco.",
+	},
+	["cls.rogue.muse.w29.wry.045"] = {
+		"canticchia qualche nota, si sorprende a farlo e smette con aria colpevole.",
+		"comincia a fischiettare, ci ripensa e trasforma il fischio in un colpetto di tosse molto dignitoso.",
+	},
+	["cls.rogue.muse.w29.wry.046"] = {
+		"Nessuno in questo mestiere chiede un'indennità di rischio. Il lavoro intero è rischio. La paga è solo una diceria.",
+		"Rischioso? Certo. Se non lo fosse, lo farebbe qualcuno di onesto a metà prezzo.",
+	},
+	["cls.rogue.muse.w29.wry.047"] = {
+		"Ogni tanto penso a un lavoro onesto. Poi penso agli orari, al padrone, alla divisa di lana che pizzica, e mi passa.",
+		"Avrei potuto fare il fornaio. In piedi prima degli uccelli, farina nelle orecchie, e la paga in rame. No, grazie.",
+	},
+	["cls.rogue.muse.w29.wry.048"] = {
+		"si guarda alle spalle per abitudine mentre fa qualcosa di assolutamente innocente, poi ride piano di sé.",
+		"assume un'aria colpevole senza alcun motivo, se ne accorge e prova a sembrare innocente, il che è persino peggio.",
+	},
+	["cls.rogue.muse.w29.wry.049"] = {
+		"posa una moneta sempre a faccia in su, mai al rovescio, come se contasse qualcosa.",
+		"lancia una moneta per decidere una sciocchezza, la risposta non va bene, e la rilancia finché la moneta non si mette d'accordo.",
+	},
+	["cls.rogue.muse.w29.wry.050"] = {
+		"In ogni paese i cani mi abbaiano dietro. Non per ostilità: più che altro un commento professionale.",
+		"Nessun cane si è mai fidato di me, e nessun cane ha mai sbagliato. Li rispetto per questo, dall'altro lato della strada.",
+	},
+	["cls.rogue.muse.w29.wry.051"] = {
+		"La morte e le tasse. Una la schivo da sempre. Datemi tempo per l'altra.",
+		"Tasse? Mai pagata una. Con la morte ci sto lavorando.",
+	},
+	["cls.rogue.muse.w29.wry.052"] = {
+		"Che splendida giornata: nessuno mi ha degnato di uno sguardo.",
+		"Nessuno si è accorto di me. Potrei piangere d'orgoglio.",
+	},
+	["cls.rogue.muse.w29.wry.053"] = {
+		"Basta restare immobili in una casa elegante, con addosso qualcosa di semplice, e qualcuno ti mette in mano un vassoio. Ho portato più vassoi di quanti voglia ammettere.",
+		"Il travestimento più semplice del mondo è un grembiule da servitore. Il guaio è che poi la gente si aspetta che servi davvero.",
+	},
+	["cls.rogue.muse.w29.wry.054"] = {
+		"Ogni mia cicatrice ha una storia buffa e una vera. Racconto quella buffa. Quella vera di solito riguarda uno steccato che non avevo visto.",
+		"Chiedimi di una cicatrice e mi invento lì per lì qualcosa di eroico. Chiedimelo due volte e avrai un eroe diverso. La verità c'entra con un gradino.",
+	},
+	["cls.rogue.muse.w29.wry.055"] = {
+		"Quando qualcuno mi chiede che lavoro faccio, rispondo «un po' di tutto». È la bugia più sincera che conosca. Soprattutto il «tutto».",
+		"«E tu di che ti occupi?» «Oh, di questo e di quello.» Soprattutto di quello. Del quello non chiedete mai.",
+	},
+	["cls.rogue.muse.w29.wry.056"] = {
+		"bussa due volte sul legno più vicino dopo aver detto qualcosa di speranzoso, poi una terza, per scrupolo.",
+		"si lascia sfuggire un commento ottimista, fa una smorfia per averlo detto ad alta voce e tocca piano del legno per annullarlo.",
+	},
+	["cls.rogue.muse.w29.wry.057"] = {
+		"ripassa tra sé una spiegazione perfettamente innocente per qualcosa di cui nessuno ha chiesto.",
+		"sembra preparare un alibi, in silenzio e nei minimi dettagli, senza un motivo che chiunque saprebbe indicare.",
+	},
+	["cls.rogue.muse.w29.wry.058"] = {
+		"indietreggia contro qualcosa che sferraglia, si blocca, e poi finge con enorme convinzione che sia stato qualcun altro.",
+		"fa cadere un oggettino, lo riprende a un dito da terra e si lascia sfuggire un minuscolo verso compiaciuto.",
+	},
+	["cls.rogue.muse.w29.wry.059"] = {
+		"legge un immaginario avviso di taglia sospeso nell'aria, aggrotta la fronte per la scarsa somiglianza e corregge il naso con un dito.",
+		"finge di tenere un avviso di taglia accanto al proprio viso, giudica la somiglianza scarsa e lascia cadere lo scherzo.",
+	},
+	["cls.rogue.muse.w29.wry.060"] = {
+		"Io, {g:un ladro|una ladra}? Mi ferisci. Hai ragione, ma mi ferisci.",
+		"Io avrei un'aria losca? Solo in parte, te lo assicuro.",
+	},
+	["cls.rogue.muse.w29.wry.061"] = {
+		"Moneta fortunata, lacci fortunati, stivale sinistro fortunato. Bene. Niente può andare storto.",
+		"Tocchiamo ferro. Un'altra volta. Ecco. Adesso vediamo se il mondo ci prova.",
+	},
+	["cls.rogue.muse.w29.wry.062"] = {
+		"Nessuno ha visto. Bene. Andiamo avanti.",
+		"Non è mai successo. D'accordo? D'accordo.",
+	},
+	["cls.rogue.muse.w29.wry.063"] = {
+		"Gli addestratori hanno un sorriso tutto loro per i principianti che provano a camminare piano. Ultimamente l'ho visto spesso.",
+		"I miei addestratori continuano a dirmi che migliorerò. Lo dicono con grande gentilezza, ed è così che capisco quanto ho ancora da fare.",
+	},
 }, "base_classes")
