@@ -4168,4 +4168,3148 @@ AU:RegisterRegionalTexts("tirisfalglades", "enUS", "eastern_undercity", [==[
 		"If gratitude down here were any drier, you could light a fire with it.",
 		"Careful, all that enthusiasm might crack the walls.",
 	},
+	["und.dawn.w26.firstlight.001"] = {
+		"sees the bank's clerks unbind their ledgers and lay out fresh quills in a neat row, the first tidy act of the city's dawn.",
+		"watches an auctioneer pin the first new lots of the dawn to the board, smoothing each notice flat with the side of a hand.",
+		"hears shutters fold back at stall after stall around the ring, one merchant then the next, the dawn arriving below as a sound of hinges.",
+	},
+	["und.dawn.w26.firstlight.002"] = {
+		"The living guests are drifting out of the inn rooms, rubbing their faces, stiff and squinting. That's the only dawn bell this city has.",
+		"Somewhere near the inn a kettle is going for the guests who still need warming. It must be dawn up there; the dead never bother with kettles.",
+		"An orc yawning so wide his tusks click comes past the bank, and a troll behind him with his hair flattened on one side. Dawn, then. The dead never look like that.",
+	},
+	["und.dawn.w26.firstlight.003"] = {
+		"Must be dawn. The bank line just doubled and everyone in it looks annoyed.",
+		"Dawn up top, I'd guess. The apothecaries have lit their first burners.",
+		"Smells like dawn: lamp oil, fresh ink, and somebody's very early complaint.",
+	},
+	["und.dawn.w26.firstlight.004"] = {
+		"hears the first measured clatter of drill start up somewhere toward the War Quarter, trainers calling the count; dawn reaches the city as a schedule.",
+		"notices the stalls that sell to the living lay out their goods first: bread, cheese, dried apples. Dawn, somewhere overhead, and the guests will come looking.",
+		"counts a handful of Forsaken gatherers shouldering empty baskets and heading for the lifts together, the way farmhands set out at dawn for the fields.",
+	},
+	["und.farewell.w26.godspeed.001"] = {
+		"Off you go, then. Whatever you're off to do, I never saw anyone leave.",
+		"Farewell. If anyone asks, you were never here, and neither was I.",
+		"Go on. This city keeps secrets well; count your leaving among them.",
+	},
+	["und.farewell.w26.godspeed.002"] = {
+		"Keep to the lit side of the passages, and farewell.",
+		"Goodbye. Stay where the torches are; the dark corners have tenants of their own.",
+		"Take the bright way out, if there is one. Be well.",
+	},
+	["und.farewell.w26.godspeed.003"] = {
+		"Keep your will your own, and farewell.",
+		"Go without a master. No voice of command in your head, wherever you walk.",
+		"May you always choose your own road. We fought hard enough for the right.",
+	},
+	["und.farewell.w26.godspeed.004"] = {
+		"Farewell, ally. Even the part of the Horde that lives under a ruin wishes you well.",
+		"Strength to you on the road. Tell the Warchief the Forsaken are keeping their word.",
+		"Safe going, and keep the Horde's name high up there.",
+	},
+	["und.farewell.w26.godspeed.005"] = {
+		"Bye. I'll stop there; this city repeats everything you say.",
+		"Goodbye, goodbye, goodbye. Only one of those was me.",
+		"Farewell! There: the vaults will go on saying it for a good while.",
+	},
+	["und.farewell.w26.godspeed.006"] = {
+		"Goodbye! If you find the way out on your first try, keep it quiet; people get jealous.",
+		"Off with you. Left, then right, then ask a guard. That's how everyone does it.",
+		"So long. The way out is up; past that, I can't help you.",
+	},
+	["und.farewell.w26.godspeed.007"] = {
+		"Farewell. If a bat takes an interest in you on the way out, don't encourage it.",
+		"Bye now. And if something flaps at your ear, keep walking.",
+		"Goodbye. The bats will see you out; they see everyone out, asked or not.",
+	},
+	["und.farewell.w26.godspeed.008"] = {
+		"I'll let you go. Softly, now; nobody here likes a door slammed.",
+		"Go quietly, and be well. The city prefers its partings gentle.",
+		"Leave without a fuss; it's how things are done in this city. Goodbye.",
+	},
+	["und.farewell.w26.godspeed.009"] = {
+		"Be well, wherever you're bound. Up, or further down.",
+		"Safe travels, whichever way the lift takes you.",
+		"Farewell. Some leave this city for Tirisfal, some for deeper places. Choose well.",
+	},
+	["und.farewell.w26.godspeed.010"] = {
+		"That's all, then. Off with you, and keep clear of the green.",
+		"Go on. And whatever you drop near a canal, let it stay dropped.",
+		"Farewell. Mind the sludge on your way; it's less patient than it looks.",
+	},
+	["und.farewell.w26.godspeed.011"] = {
+		"Goodbye. And whatever an apothecary offers you on the way out, the answer is no.",
+		"Take care. Don't drink anything that bubbles without a flame under it.",
+		"Off you trot, and steer clear of free samples. Nothing in this city is free.",
+	},
+	["und.farewell.w26.godspeed.012"] = {
+		"Mind yourself. These rings swallow people quietly; don't let them have you.",
+		"Be careful going. This city loses folk the way old houses lose keys.",
+		"Go safely. I'd hate to hear you'd taken a wrong turn into somewhere dark.",
+	},
+	["und.farewell.w26.godspeed.013"] = {
+		"Farewell, by the old courtesy: a bow, a word, and no looking back.",
+		"I take my leave as Lordaeron's court once did, they tell me: with a bow too deep for the occasion.",
+		"A bow, then, and my leave. Some manners outlived the kingdom.",
+	},
+	["und.farewell.w26.godspeed.014"] = {
+		"Safe going. The Deathguard keep Tirisfal; you keep yourself.",
+		"So long. If you're heading up, the Deathguard will keep an eye on you as far as Brill, more or less.",
+		"Go carefully. The guards can watch the roads; they can't watch your back.",
+	},
+	["und.farewell.w26.godspeed.015"] = {
+		"Farewell. Keep your pack shut; the rats read an open bag as an invitation.",
+		"Bye. Mind your purse strings; the rats in this city have quick teeth.",
+		"Off you go. Check your pockets at the top; the rats are thorough.",
+	},
+	["und.farewell.w26.godspeed.016"] = {
+		"Go carefully up there. The Scarlets light their fires before they ask any questions.",
+		"Farewell. Keep off the Crusade's roads; they burn first and pray after.",
+		"Take care. Red tabards on a hill mean the long way round.",
+	},
+	["und.farewell.w26.godspeed.017"] = {
+		"So long. If you need me, try the auction house queue; I seem to live in it now.",
+		"Bye! I'll be at the bank, arguing with a ledger.",
+		"Farewell! You'll find me wherever the queue is longest.",
+	},
+	["und.farewell.w26.godspeed.018"] = {
+		"Leaving already? Then go. The city will be down here, being itself.",
+		"Farewell. These halls have watched a whole kingdom leave; one more departure won't trouble them.",
+	},
+	["und.greet.w26.salute.001"] = {
+		"Hello! If I look a little green, blame the lamps. They do it to everyone.",
+		"Greetings. You look green, I look green; it's the light, not the company.",
+		"Hi there. Don't fret about the color of your face; this city tints everybody.",
+	},
+	["und.greet.w26.salute.002"] = {
+		"Hello. Sorry, I've picked up the local habit of speaking in a whisper.",
+		"Good to see you. Forgive the hush; these halls seem to ask for it.",
+		"Psst. Hi. No idea why I'm whispering, but everyone else is.",
+	},
+	["und.greet.w26.salute.003"] = {
+		"Greetings. Your mind your own, and mine mine. That is greeting enough.",
+		"Free will to you, friend. It's the one gift the Lich King can't take back.",
+		"Hail. Nobody pulling your strings? Good. That makes two of us without a master.",
+	},
+	["und.greet.w26.salute.004"] = {
+		"Greetings, and may the Dark Lady keep her watch over you.",
+		"Well met in the Banshee Queen's city. She guards us all; the least we owe is a nod.",
+		"Hello. The Dark Lady's shadow covers the whole city, so you're in good keeping.",
+	},
+	["und.greet.w26.salute.005"] = {
+		"Hail, friend of the Horde. Our allies keep a strange house, but a well-guarded one.",
+		"Strength and honor, even this far beneath the earth.",
+		"Good meeting, comrade. Even under a ruined kingdom, the pact holds.",
+	},
+	["und.greet.w26.salute.006"] = {
+		"Hello. If something squeaks behind you, that was a rat. Not me.",
+		"Greetings! Ignore the rat on my boot; it seems to think we've been introduced.",
+		"Oh, hello. I took you for one more rat. You're far better company.",
+	},
+	["und.greet.w26.salute.007"] = {
+		"Greetings, in the old courtesy of Lordaeron. Somebody down here should keep it up.",
+		"A bow, as they bowed at court when there was still a court above. Hello.",
+		"Good meeting. I'm told Lordaeron's nobles greeted with a hand on the heart; I'll borrow that.",
+	},
+	["und.greet.w26.salute.008"] = {
+		"Hail, and peace on your business, whatever it is. Nobody here asks.",
+		"Hello. I won't ask what brings you. It's the polite thing in this city.",
+		"Greetings. Your errand's your own; I only wanted to say hello.",
+	},
+	["und.greet.w26.salute.009"] = {
+		"Hello. Cold hands? Mine too. The stone takes it out of everyone.",
+		"Greetings. Forgive the chilly fingers; these vaults leave a chill on whatever they touch.",
+		"Good to meet you. Rub your hands together if you like; nobody here will find it odd.",
+	},
+	["und.greet.w26.salute.010"] = {
+		"Hello. Step in close a moment; something large and stitched is coming through.",
+		"Greetings. Let the big fellow pass first, then we can talk.",
+		"Ah, hello. Mind your toes; the city's largest guard is doing its rounds.",
+	},
+	["und.greet.w26.salute.011"] = {
+		"Greetings. I'd offer you a light, but this city has torches to spare.",
+		"Hello! Plenty of torches, plenty of green. Lovely to see a face in between.",
+		"Nice to meet you. Stand by the torch; for a good few paces it's the friendliest thing around.",
+	},
+	["und.greet.w26.salute.012"] = {
+		"Hello there. Whatever brought you under the ruins, I hope it was worth the trip down.",
+		"Greetings. It's a long way down to this city; good of you to make it.",
+		"Here you are, at the bottom of everything. Hello.",
+	},
+	["und.greet.w26.salute.013"] = {
+		"Hello. It's good to hear a voice in this city that isn't counting coins or giving orders.",
+		"Greetings. Most voices in these halls bark or mutter. Yours does neither, I hope.",
+		"Ah, a greeting. They're rarer than gold down here, so: hello.",
+	},
+	["und.greet.w26.salute.014"] = {
+		"I greet you the way the old crypt-keepers greeted mourners, a guard once told me: softly, with the door held.",
+		"Softly, then, the way these crypts were built to be spoken in. Greetings.",
+		"Hello, in a low voice, out of old respect. These halls held the dead long before they held a city.",
+	},
+	["und.greet.w26.salute.015"] = {
+		"Hello! In line too? The bank clerks take their time over every coin.",
+		"Greetings. If you're waiting on the auctioneers, settle in. They don't hurry.",
+		"Hi. Business in the Trade Quarter, or just passing round the rings?",
+	},
+	["und.greet.w26.salute.016"] = {
+		"Hail. Keep it brief; my feet have done six rings already.",
+		"Hello. That's the whole greeting; this city doesn't reward long ones.",
+		"Hm. Hi. Don't take the scowl to heart; it's for the damp.",
+	},
+	["und.greet.w26.salute.017"] = {
+		"Hello. Duck a little; the bats like this height for some reason.",
+		"Greetings! Something leathery just brushed my hair. I'll assume it was a bat.",
+	},
+	["und.greet.w26.salute.018"] = {
+		"Hello. For a moment I took you for a shadow on the wall. A face is better.",
+		"Greetings. This light turns everyone into a silhouette until they speak. You've spoken: hello.",
+		"Ah, someone real. Hi. The torchlight plays tricks on these walls.",
+	},
+	["und.greet.w26.salute.019"] = {
+		"Hi! Do I reek of the Apothecarium? I passed its doors once and never quite aired out.",
+		"Greetings. If I squint, it's the apothecaries' fumes, not you.",
+		"Hello. Don't stand too close; I've been loitering near the vats.",
+	},
+	["und.greet.w26.salute.020"] = {
+		"A nod for you, and a proper hello besides. Manners keep well in the cold.",
+		"Greetings, given properly. In a city of short nods, I like to say the whole word.",
+		"Hello, and a bow to go with it. The city may be grim; I needn't be.",
+	},
+	["und.greet.w26.salute.021"] = {
+		"Hello. Hello. That second one was the vaults; they answer for me.",
+		"Greetings, quietly. Say anything louder and the arches say it back.",
+		"Hi! Pardon, that came out louder than I meant. The stone throws it about.",
+	},
+	["und.greet.w26.salute.022"] = {
+		"Greetings. Half the world would like this city burned; it makes a kind word worth more.",
+		"Hello. With so many above wishing this place gone, I greet whoever I can.",
+		"Pleased to meet you. The Crusade preaches fire for these halls; I'd rather offer a hello.",
+	},
+	["und.greet.w26.salute.023"] = {
+		"Hello. Smile for the guard; they like knowing who talks to whom.",
+		"Greetings. The guards are watching this chat; let's give them something dull to report.",
+	},
+	["und.memory_return.w26.return.001"] = {
+		"crosses a bridge without touching the rail, then catches the one loose post at the far end before it can wobble, the way only a regular would know to.",
+		"steps over the one cracked flagstone at the bottom of a ramp without looking down; {g:his|her} feet learned it some visits ago.",
+		"takes the long curve of the ring at an even pace, turning off a step before the arch {g:he|she} wants.",
+	},
+	["und.memory_return.w26.return.002"] = {
+		"I knew the city by ear before I saw it properly: the clank of one particular gate, the scrape of a crate dragged along the same groove. My memory keeps sounds better than faces.",
+		"Funny which things come back first. Not the arches. A gate somewhere along the ring that clanks twice when it shuts, always twice.",
+	},
+	["und.memory_return.w26.return.003"] = {
+		"A month or more away, and the crate someone left by the bank is still there, still nailed shut. Nobody here is in a hurry to find out what's in anything.",
+		"More than a month, and that crate by the bank hasn't moved an inch. I'm starting to think it lives here.",
+		"Over a month above, and the city has changed one thing I can see: a new lamp on the bend where I always used to stumble. Somebody else stumbled too, it seems.",
+	},
+	["und.memory_return.w26.return.004"] = {
+		"passes a Forsaken porter bent under a crate and has the odd feeling it is the same porter, and the same crate, as a week ago.",
+		"recognizes a porter on the ring, a week older and not a day different, still carrying something heavy toward somewhere else.",
+	},
+	["und.memory_return.w26.return.005"] = {
+		"I've stopped counting the rings when I walk them. My feet count for me, and they've never yet been wrong.",
+		"Somewhere along the visits I stopped reading the arches. Now I know where I am the way I know which hand is which.",
+		"There was a time I needed the signs. I can't say when it ended. Just that, some visit ago, I stopped looking up.",
+	},
+	["und.memory_return.w26.return.006"] = {
+		"Back down below. Someone warn the rats, they'll want to tidy up.",
+		"I'm back. No, don't get up, any of you. Not that you were going to.",
+	},
+	["und.memory_return.w26.return.007"] = {
+		"The stone here keeps no trace of the last time I walked it. I keep all of it, every turn. It hardly seems a fair trade.",
+		"I remember this city in some detail. The city remembers me not at all. That's the usual arrangement between people and stone.",
+	},
+	["und.memory_return.w26.return.008"] = {
+		"Home, as near as I have one. The damp settles back into my joints like a cat into its own chair, and I don't mind it.",
+		"Down the last ramp, and something in my stitched shoulders lets go. The world above is borrowed. This is ours.",
+		"The Dark Lady's banners, the slow traffic of my own people. Coming back is the only part of travel I've never had to learn.",
+	},
+	["und.memory_return.w26.return.009"] = {
+		"I've learned to bring gloves down here. The cold of these vaults finds living fingers first, and it remembers mine.",
+		"Each visit I'm a little better dressed for this place. Thicker cloak, warmer gloves. The dead need neither, and they watch me bundle up with polite interest.",
+	},
+	["und.memory_return.w26.return.010"] = {
+		"Good to see our allies' city standing. Tell whoever's in charge of the damp that the Horde sends its regards.",
+		"Back among the allies. They still don't smile, and I still don't expect them to. It works.",
+	},
+	["und.memory_return.w26.return.011"] = {
+		"I have a bench now. Nobody gave it to me; I just sat on it enough times that it started to feel like mine.",
+		"There's a stretch of wall by the bank that fits my back exactly. I didn't choose it. Visit after visit, it chose me.",
+		"Some visits back I started taking the same seat near the auction house. Now I'd feel strange taking any other.",
+	},
+	["und.memory_return.w26.return.012"] = {
+		"trades a short nod with a merchant behind a counter; neither speaks, and both seem to consider the matter settled.",
+		"catches the eye of a guard at {g:his|her} post and gets back the smallest tilt of a helmet, which from that guard counts as a welcome.",
+	},
+	["und.memory_return.w26.return.013"] = {
+		"Weeks away, and my eyes still remember the green half-dark down here. They settle into it faster each time, like a key into a lock it knows.",
+		"Two weeks or more away, and the first stretch of the ring is a blur of green. Then my eyes recall the trick of this place, and the corners come back one by one.",
+	},
+	["und.memory_return.w26.return.014"] = {
+		"Ask me the way. Go on. I'm wrong far less often than I used to be.",
+		"I know these rings well enough to give directions now. Good ones, mostly.",
+		"Need a hand finding your way? I've been coming here long enough to get lost properly.",
+	},
+	["und.memory_return.w26.return.015"] = {
+		"In my memory the ring curved to the left. It curves to the right. I've been carrying a mirror image of this city around with me, and it served perfectly well.",
+		"I'd have sworn the bank stood on the other side. Memory is a careless mapmaker, and still it got me here.",
+	},
+	["und.memory_return.w26.return.016"] = {
+		"The last time I was here ended badly. I walk slower now, as if the floor might remember it.",
+		"My last visit left a bad taste. The city never noticed, and that indifference is a kindness I'll take.",
+		"I left this place in poor shape last time. Nobody down here asks about such things. I've never been so grateful for a city's manners.",
+	},
+	["und.memory_return.w26.return.017"] = {
+		"slows at the foot of a ramp, as though a thought had caught up, and then goes on down without looking back.",
+		"pauses on a bridge longer than the crossing needs, one hand on the rail, before walking on at a steadier pace.",
+	},
+	["und.memory_return.w26.return.018"] = {
+		"This city saw me at my worst last time. Fine. It can watch me leave with things put right.",
+		"Things went wrong on my last visit. I've come back with a steadier hand and fewer illusions; let's see what the city makes of that.",
+		"Last time here I came apart a little. This time I mean to keep every piece where it belongs.",
+	},
+	["und.memory_return.w26.return.019"] = {
+		"My last visit didn't go well. Let's not talk about it, and let's not have a second one like it.",
+		"Last time here was bad. This time I'd settle for dull.",
+	},
+	["und.memory_return.w26.return.020"] = {
+		"People here are used to visitors who come back worse off than they left. Nobody asks, and the not-asking is a courtesy I hadn't known I needed.",
+		"In a city of those who came back from the worst, my own bad visit feels small. Not lighter. Only smaller, set beside theirs.",
+	},
+	["und.memory_return.w26.return.021"] = {
+		"A week and a little more away. The canals have not risen or fallen by a finger that I can see. I find I'd been half expecting them to.",
+		"Over a week gone, and I catch myself checking the city for changes like a pocket for coins. Nothing's missing. Nothing's been added either.",
+	},
+	["und.memory_return.w26.return.022"] = {
+		"walks straight past a merchant's practiced call without breaking stride, with the serene deafness of someone who has heard it many visits over.",
+		"steps neatly around the stall where the loudest seller waits, a detour {g:he|she} plainly learned some visits back and no longer thinks about.",
+	},
+	["und.npc_meet.w26.asker.001"] = {
+		"is kept waiting while the asker finishes a line of script, blots it twice and caps the ink; only then does the request begin, in a voice like turning pages.",
+		"stands at the desk until the last word of some letter is written and dusted dry, and then receives the asker's whole and rather unnerving attention.",
+		"waits through the sound of a quill finishing its business, a blotter pressed down, a drawer shut, and is then looked at as though summoned.",
+	},
+	["und.npc_meet.w26.asker.002"] = {
+		"Elsewhere they tell you you're the only one who can help. Down here I'm told I'll do. Oddly, I trust it more.",
+		"No flattery in the asking. 'You are available,' I'm told, 'and that is sufficient.' I've had worse letters of recommendation.",
+		"'You will do,' says the asker, which in any other city would sting. Here it sounds like a lock being turned the right way.",
+	},
+	["und.npc_meet.w26.asker.003"] = {
+		"If you've been rehearsing this, I'm ready to hear the final version.",
+		"Start wherever it starts. I'll keep up.",
+		"Skip the courtesies. They're lovely here, but I'm listening already.",
+	},
+	["und.npc_meet.w26.asker.004"] = {
+		"Before a word is said, the asker looks past my shoulder, then past the other one. In this city a request is a thing you make sure nobody else overhears.",
+		"A glance to the left, one to the right, a step deeper into the alcove. Whatever comes next is meant for me and the walls, nobody else.",
+		"The asker waits for two passing Forsaken to turn the corner before speaking at all. Down here walls have ears, and the ears take notes.",
+	},
+	["und.npc_meet.w26.asker.005"] = {
+		"hears the asker give a name, a title and the name of the office that grants the title, all in one unbroken, dusty sentence.",
+		"is greeted with a short formal bow and a long formal introduction, every rank and duty listed, as though the old court still kept the minutes.",
+	},
+	["und.npc_meet.w26.asker.006"] = {
+		"The asker mentions payment before mentioning anything else. Not greed, I think. In Undercity, it's how you show you're serious.",
+		"First the terms, then the trouble. It's backwards from anywhere else, and much less likely to end in a quarrel.",
+		"Payment is settled in a sentence before the trouble is even named. I'm starting to like how this city does business.",
+	},
+	["und.npc_meet.w26.asker.007"] = {
+		"notices the asker folding a scrap of paper into smaller and smaller squares through the whole preamble, until it is the size of a fingernail.",
+		"watches a slip of paper being creased, and creased again, by fingers that seem not to know they are doing it, while the asking takes its time.",
+		"sees a thumbnail running back and forth along the edge of the desk, in a groove the asker has clearly been wearing for years.",
+	},
+	["und.npc_meet.w26.asker.008"] = {
+		"'Once, I'd have seen to it myself,' is how it starts. No word on what changed. In this city the answer is usually the same, and nobody needs it said.",
+		"The preamble opens with what the asker used to be able to do. The rest hangs in the pause, and I don't fill it.",
+	},
+	["und.npc_meet.w26.asker.009"] = {
+		"That's a very long pause. Is it for effect, or are you deciding whether I'm worth it?",
+		"I can wait as long as you can. No, I suppose I can't. Go ahead.",
+		"Do you always rehearse your silences, or did you save that one for me?",
+	},
+	["und.npc_meet.w26.asker.010"] = {
+		"The word 'Horde' comes with a small pause before it, as if it were being tried on. The Forsaken haven't quite got used to asking the Horde for things.",
+		"Every sentence the asker gives me ends with 'for the pact,' said carefully, like a password. Asking favors of the Horde is still a new habit down here.",
+	},
+	["und.npc_meet.w26.asker.011"] = {
+		"has a lamp turned up and held close for a moment, as the asker studies {g:his|her} face for whatever it is people here look for in a face.",
+		"is examined by lamplight, briefly and frankly, before the asker sets the lamp down and seems to have decided something.",
+		"is held in the yellow of a lantern for a long moment, then let go of it, as if the asker had read what was needed.",
+	},
+	["und.npc_meet.w26.asker.012"] = {
+		"I'm offered a seat before the asking: the lid of some old coffin laid across two crates. Refusing seems rude. Asking whose coffin seems ruder.",
+		"The asker pats a bench for me, a slab of old marble with letters worn off the front. I sit. It's clearly what the slab is for now.",
+	},
+	["und.npc_meet.w26.asker.013"] = {
+		"is addressed mid-sentence, as if the asker had been explaining the matter to the wall for some while and simply turned to a better listener.",
+		"arrives in the middle of a speech already under way, which the asker continues without a pause, only now facing {g:him|her}.",
+	},
+	["und.npc_meet.w26.asker.014"] = {
+		"The courtesy is perfect, which makes me listen harder to what's under it. In this city a request is rarely only what it says.",
+		"Polite, precise, and very calm. I've learned to give the calm requests of Undercity a second hearing, after the first one's over.",
+		"Every courtesy is in its place, every word chosen. I nod along and keep a small part of myself standing by the door.",
+	},
+	["und.npc_meet.w26.asker.015"] = {
+		"Say it the way you need to. I'll judge it after, not during.",
+		"I'll hear all of it before I answer. Fair?",
+	},
+	["und.npc_meet.w26.asker.016"] = {
+		"is beckoned in from the passage by a hand through a half-open door, and finds the asker already seated, as though the conversation had been booked.",
+		"becomes aware of the asker standing in a doorway that was empty a moment ago, a hand raised, not to wave, only to be seen.",
+	},
+	["und.npc_meet.w26.asker.017"] = {
+		"On the asker's desk lies a small framed picture, face down. It stays face down the whole time, and so do my questions about it.",
+		"There's a little portrait on the desk, turned to the wood. I notice I'm not the only one carefully not looking at it.",
+	},
+	["und.npc_meet.w26.asker.018"] = {
+		"Asked by another Forsaken, the preamble is short. No flinching, no careful politeness about my face. Just the matter, between colleagues of the grave.",
+		"Nobody pretends not to notice what's left of my face, and nobody stares at it either. Among the Forsaken a request can start with the request.",
+	},
+	["und.npc_meet.w26.asker.019"] = {
+		"is asked, before anything else, whether {g:he|she} can read; the answer is noted down, and the asking goes on.",
+		"is first questioned, very gravely, about {g:his|her} handwriting, and only once that is settled about anything else.",
+	},
+	["und.npc_meet.w26.asker.020"] = {
+		"I'm listening. Not promising. Listening.",
+		"Go slowly. Down here I've learned the details matter.",
+	},
+	["und.npc_meet.w26.hostess.001"] = {
+		"The innkeeper's first look goes to my boots: how far, how worn, how tired. The face comes second, and by then the price of the room is already decided.",
+		"Boots first, then shoulders, then the face. By the time a word of welcome comes, the whole of my road has been read off my feet.",
+		"Innkeepers everywhere read the boots before the face. This one does it slower and more thoroughly, and misses nothing.",
+	},
+	["und.npc_meet.w26.hostess.002"] = {
+		"is asked by the innkeeper, with perfect politeness, which meal is wanted: the kind that gets eaten, or the kind one simply sits with for company.",
+		"hears the innkeeper put the question without a trace of awkwardness: a plate to eat from, or a plate to keep the hands busy?",
+		"is offered two bills of fare in the same even voice, one for those who eat and one for those who only remember eating.",
+	},
+	["und.npc_meet.w26.hostess.003"] = {
+		"The innkeeper turns the guest book to a fresh page. The first pages, I glimpse, are in another hand and another ink: names written by the living, before the fall.",
+		"A heavy register on the counter, opened near the back. The front is older, all faded names. Some of them, I suspect, now sit at these tables.",
+		"The register is old enough that its early pages are turned with two fingers, carefully, past the names of the living, to reach the page where mine will go.",
+	},
+	["und.npc_meet.w26.hostess.004"] = {
+		"An offer to make this inn my home: the words every innkeeper in the world says. Said in a crypt, by a dead host, they come out stranger and somehow more honest.",
+		"Make this place your home, says the innkeeper, the same phrase I've heard in every town with a hearth. Here it sounds less like a formula and more like an offer.",
+		"It's said the way all innkeepers say it: this inn can be your home. In a city built inside a tomb, I hadn't expected the offer to move me.",
+	},
+	["und.npc_meet.w26.hostess.005"] = {
+		"notices that the innkeeper tends the little fire kept for living guests from arm's length, feeding it with tongs and never once warming a hand.",
+		"sees the innkeeper bank the coals of the guests' brazier with a long iron, standing well back, the way one handles something useful and unfriendly.",
+		"takes in how the innkeeper walks around the guests' fire rather than past it, in a wide, polite curve, the way one steps around a dog asleep on the floor.",
+	},
+	["und.npc_meet.w26.hostess.006"] = {
+		"A chair, a lamp, and no questions about where I've been. I'll pay extra for the last one.",
+		"Just a corner and a candle. The rest of the world can wait outside your door.",
+	},
+	["und.npc_meet.w26.hostess.007"] = {
+		"Without looking at the book, the innkeeper names the free room. The third bed on the left creaks; the second hasn't creaked since the plague. I'll take the second.",
+		"Ask for a quiet bed and the innkeeper introduces each bed's voice, one by one, like a kennel master presenting hounds. Mine, apparently, sighs.",
+		"Every bed has a temper, the innkeeper explains, and recommends the most even-tempered for me. It turns out to mean the one that complains least.",
+	},
+	["und.npc_meet.w26.hostess.008"] = {
+		"watches the innkeeper drag out a broad, low bench unasked as a tauren ducks under the lintel, and set it where the ceiling is highest.",
+		"looks on as the innkeeper fetches a stool twice the width of the others from the back, the moment a tauren's horns appear in the doorway.",
+	},
+	["und.npc_meet.w26.hostess.009"] = {
+		"The welcome is word-perfect, the warmth exactly where a host's warmth belongs. Like an old tune on a cracked fiddle: every note right, and something under the notes missing.",
+		"Every courtesy in its proper place, every phrase polished. The innkeeper plays hospitality the way a musician plays from memory a piece no longer heard.",
+	},
+	["und.npc_meet.w26.hostess.010"] = {
+		"News from up top? The ruins are still ruined and the road to Brill is still the road to Brill.",
+		"You want news? The courtyard's still in pieces, Tirisfal's still gray, and the crusaders are as unhappy as ever.",
+	},
+	["und.npc_meet.w26.hostess.011"] = {
+		"No food offered, and none expected. The innkeeper sets out a chair, a candle and the latest gossip. For one of the dead, that's the whole menu, and it's well served.",
+		"Between two of the dead the innkeeper skips the stew and the talk of beds entirely. A chair, a nod, a bit of gossip about the apothecaries. It feels like being a regular.",
+	},
+	["und.npc_meet.w26.hostess.012"] = {
+		"finds the candle at the nearest table already trimmed before {g:he|she} reaches it; the innkeeper has a way of seeing a guest's path a few steps ahead.",
+		"is steered toward a table by the innkeeper with a small turn of the wrist, and finds its wick freshly trimmed, its chair pulled out at exactly the right angle.",
+		"is shown to a chair the innkeeper has already turned out from the table, the candle beside it just lit, as though {g:his|her} arrival had been expected for a while.",
+	},
+	["und.npc_meet.w26.hostess.013"] = {
+		"An apology for the damp in the rooms comes first, as if it were a personal failing. It's the only thing in Undercity anyone seems to apologize for.",
+		"A word of regret about the damp, from the innkeeper, before anything else. Courtesy has kept down here better than dry linen has.",
+		"Before the price, before the welcome, the innkeeper is sorry about the damp. Nobody in this city apologizes for the dark; the damp is apparently another matter.",
+	},
+	["und.npc_meet.w26.hostess.014"] = {
+		"is greeted by an innkeeper whose apron is pressed into creases sharp enough to slice bread, and whose hands stay folded on it until there is something to do.",
+		"notices the innkeeper's apron: spotless, starched, creased like a dress uniform, the one crisp thing in a room where everything else has gone soft with damp.",
+	},
+	["und.npc_meet.w26.hostess.015"] = {
+		"I'll take whatever chair you'd sit in, if you were the sitting kind.",
+		"Put me wherever the noise is least. You'll know; you've listened to this room longer than anyone.",
+		"Room for one more? I'll be no trouble. Quieter than the canals, at least.",
+	},
+	["und.npc_meet.w26.hostess.016"] = {
+		"Tired, solvent, unlikely to start a fight: the innkeeper's verdict, reached in one glance and written on nothing. I'd like to know what else was in the column.",
+		"One glance across the counter and I've been sorted: pays, stays, no trouble. Innkeepers keep a ledger in their heads, and this one has had a long time to keep it.",
+		"The innkeeper's eyes do the arithmetic before the mouth does the welcome: what I'll want, what I'll pay, what I'll break. I seem to come out ahead.",
+	},
+	["und.npc_meet.w26.hostess.017"] = {
+		"sees the innkeeper glance up at the doorway with every new step, quickly and then away, like someone still half expecting a particular face.",
+		"can't help noticing how the innkeeper's eyes go to the door each time it moves, and come back each time a little slower.",
+		"catches the innkeeper looking past {g:him|her} at the door, just for a moment, the way one checks whether a long-awaited letter has come.",
+	},
+	["und.npc_meet.w26.hostess.018"] = {
+		"I hear the innkeeper greet an orc with a word of Orcish, carefully shaped, a little stiff. Learned for the trade, and learned well enough to be meant.",
+		"The innkeeper has a few words for every guest's tongue: Orcish for the grunts, something low and rolling for the tauren. Not much. Enough to set a mug down kindly.",
+	},
+	["und.npc_meet.w26.hostess.019"] = {
+		"hears {other} sort through a heavy ring of keys, many more keys than rooms, each one still tagged with a little label in faded ink.",
+		"watches the innkeeper choose a key from a ring that holds three times as many keys as the inn has doors, as if the rest were simply never thrown away.",
+	},
+	["und.npc_meet.w26.sentry.001"] = {
+		"passes a guard whose mail has been mended with wire wherever the rings gave out, each repair neat, none of them the same color as the rest.",
+		"walks past a Deathguard whose mail is patched with loops of black wire, so many that the old armor is more mending than metal.",
+		"notices that the guard at the ramp wears mail darned like a stocking, wire twisted through every gap the years have opened.",
+	},
+	["und.npc_meet.w26.sentry.002"] = {
+		"I got 'citizen' first, then a pause, then 'traveler' instead. Old words from a kingdom that had citizens; the habit is slower to die than the kingdom was.",
+		"'Citizen,' the guard began, and stopped, and corrected it to 'traveler.' Somewhere under that helm, Lordaeron is still handing out titles.",
+		"Citizen, the guard almost calls me. The word gets halfway out before it remembers there is no kingdom left to be a citizen of.",
+	},
+	["und.npc_meet.w26.sentry.003"] = {
+		"watches a guard give directions with the butt of a halberd, swung round to point down a corridor, the free hand never once leaving the haft.",
+		"sees a guard show someone the right ramp by pointing with the end of a polearm instead of a finger, tapping the stone twice where the turn comes.",
+		"catches a guard answering a lost tauren with a sweep of the halberd's foot toward the right bridge, the grip on the shaft as fixed as the rest of the figure.",
+	},
+	["und.npc_meet.w26.sentry.004"] = {
+		"This guard reads me in a fixed order: hands first, then belt, then boots, and only last the face. Faces lie down here. Hands are harder to hide.",
+		"Hands, belt, boots, face. That is the route the guard's eyes take, every time, as if someone drilled it into the watch long ago and it stuck.",
+		"Hands first. Then the belt, the boots, and the face last of all. The guard's look keeps to that order the way a patrol keeps to its round.",
+	},
+	["und.npc_meet.w26.sentry.005"] = {
+		"The guard's voice comes out of the helm a little behind the words, as if it had to climb up from somewhere farther down.",
+		"When the guard speaks, the helm gives it a tin edge, and the sentence ends flat, with no rise at all. Questions and orders sound exactly alike.",
+		"A short word from under the visor, hollow and dry. I can't tell if it was a greeting or a warning, and I suspect the guard doesn't mind which.",
+	},
+	["und.npc_meet.w26.sentry.006"] = {
+		"passes a guard standing with all the weight on one leg; the other is bound in strips of wood and leather, and it holds the post just the same.",
+		"notes a Deathguard planted at the arch on one sound leg and one splinted with lath and cord, upright as any of the others.",
+		"finds a guard whose splinted leg has been painted the same dark as the armor, so that at a glance the mending passes for part of the uniform.",
+	},
+	["und.npc_meet.w26.sentry.007"] = {
+		"Hands where you can see them, I know. You might tell me where that is, exactly.",
+		"Hands in plain view, as always. If you'd like them higher, a nod will do.",
+	},
+	["und.npc_meet.w26.sentry.008"] = {
+		"Everything on the guard is old: the mail, the boots, the tabard gone brown. Everything except the halberd's edge, oiled and bright and newer than the hand on it.",
+		"Patched boots, a faded tabard, a helm with a dent nobody hammered out. And then the head of the halberd, kept like a mirror. I know which the guard cares about.",
+		"Nothing about this guard is new except the steel at the end of the pole. That is very new. I take note, and walk on.",
+	},
+	["und.npc_meet.w26.sentry.009"] = {
+		"walks under the gaze of a guard in a helm of the old royal pattern, the crest filed off its brow and the bare patch left brighter than the rest of the steel.",
+		"catches sight of a guard whose helm still has the shape of the kingdom's household troops, though whatever crest it wore has been ground away.",
+		"is watched from under an old helm of the palace guard, its crest scraped off long ago so that only four rivet holes remember it.",
+	},
+	["und.npc_meet.w26.sentry.010"] = {
+		"Odd: the guard isn't watching me, but my shadow on the wall, the torchlight stretching it long. Maybe a shadow tells more than a face does.",
+		"The guard's gaze rests on my shadow where the torch throws it up the stone. Whatever it learns there seems to be enough, and it looks away.",
+	},
+	["und.npc_meet.w26.sentry.011"] = {
+		"sees a guard return a passing orc's salute, fist to breastplate, a beat late and very exact, like a word practiced in a foreign tongue.",
+		"observes a Deathguard answer a grunt's thump on the chest with the same gesture, stiffly, the way a copyist reproduces a signature from a model.",
+	},
+	["und.npc_meet.w26.sentry.012"] = {
+		"My stitches get looked over the way a tailor checks a seam, professionally, and then the guard gives a small nod. I pass. Down here that counts as a welcome home.",
+		"A look at the stitching on my wrist, a look at my face, a nod. Among the dead, the guards check your seams the way the living check your papers.",
+	},
+	["und.npc_meet.w26.sentry.013"] = {
+		"No need to turn. I know the way, and I know you'll watch me walk it.",
+		"I won't ask directions. You'd only point, and then watch to see if I listened.",
+		"Save your eyes the trouble; I know where I'm going. You'll follow me with them anyway, won't you?",
+	},
+	["und.npc_meet.w26.sentry.014"] = {
+		"The guard's nod to me is exact to the inch: an ally's nod, measured by treaty. Not one inch warmer, and not one colder either.",
+		"For a member of the Horde, the guard has a particular nod. I've seen the one for strangers. Ours is a little deeper and no friendlier.",
+	},
+	["und.npc_meet.w26.sentry.015"] = {
+		"notices rows of small notches cut into the haft of a guard's halberd, grouped in fives, though there is no telling what they count.",
+		"glimpses tally marks scored down a guard's polearm, hundreds of them, too worn at the bottom to read and fresh at the top.",
+		"spots a column of scratches down the shaft a guard is holding, neat as a ledger; whatever they count, the counting isn't finished.",
+	},
+	["und.npc_meet.w26.sentry.016"] = {
+		"Nothing to report, I take it? You say it so well without saying it.",
+		"Don't let me interrupt the standing. You've clearly practiced.",
+		"I'd ask how the watch is going, but I think I'm looking at the answer.",
+	},
+	["und.npc_meet.w26.sentry.017"] = {
+		"My name, the guard asks, and writes nothing down. I think it is only to hear one spoken aloud that isn't a password or an order.",
+		"Name? the guard asks, and I give it, and nothing is noted. The guard just repeats it once, quietly, as if trying it for weight.",
+	},
+	["und.npc_meet.w26.sentry.018"] = {
+		"Somebody ought to thank you for standing here. Consider it done.",
+		"You keep this arch, I'll keep to the middle of the walk. Fair trade?",
+		"Easy, I'm only passing. You'll have nothing to write up about me.",
+	},
+	["und.npc_meet.w26.sentry.019"] = {
+		"spots a guard push something small and dry back under the cuff of a gauntlet, a pressed flower perhaps, before facing the corridor once more.",
+		"catches a guard turning a dried sprig between two fingers, then sliding it away under a strap the moment anyone draws near.",
+	},
+	["und.npc_meet.w26.tutor.001"] = {
+		"is made to repeat the same small motion until it stops looking like a question, and only then does the trainer speak.",
+		"repeats one plain movement at the trainer's request, again and once more, until the trainer's head tilts a degree and stays there.",
+		"goes through the first motion under a stare that does not blink, and is told, very quietly, to begin over from the feet.",
+	},
+	["und.npc_meet.w26.tutor.002"] = {
+		"The first thing this teacher does is find a clean page and write my name at the top. Above it, pages and pages of other names, a few struck through with one tidy line.",
+		"My name goes into a ledger of pupils before I've learned a thing. Some of the names above mine have a thin line through them. Nobody explains the line.",
+	},
+	["und.npc_meet.w26.tutor.003"] = {
+		"I can come back later, if you'd rather finish staring at me first.",
+		"Take your time sizing me up. I gather that's the local custom.",
+		"Is that a frown, or does your face just rest that way? Either way, I'm ready.",
+	},
+	["und.npc_meet.w26.tutor.004"] = {
+		"The corrections come in an old, courtly phrasing, the manners Lordaeron taught before it fell. It's like being schooled by a book that learned to stand up.",
+		"Formal words, formal pauses, a bow before the first instruction. Whatever school this teacher came from, it closed with the kingdom.",
+	},
+	["und.npc_meet.w26.tutor.005"] = {
+		"waits while the trainer trims a lamp wick with two fingers, adjusts it, studies it, and only then turns to look.",
+		"is kept standing while a wick is trimmed, a sleeve smoothed and a page turned down; the lesson, it seems, starts when the room is in order.",
+	},
+	["und.npc_meet.w26.tutor.006"] = {
+		"'Acceptable,' says the trainer, and an apprentice in the corner looks up in surprise. I gather that's high praise in this city.",
+		"I get one word for my effort: 'adequate.' From the way a passing pupil glances over, I may have just been showered with honors.",
+	},
+	["und.npc_meet.w26.tutor.007"] = {
+		"Tell me what I'm doing wrong. All of it. I'd rather hear it down here than find out up there.",
+		"Don't soften it for me. Say it plainly and I'll fix it.",
+		"Every bad habit I have, point at it. I won't take offense.",
+	},
+	["und.npc_meet.w26.tutor.008"] = {
+		"This teacher never looks me in the face. It's my hands that get studied, the way a jeweler studies a setting. Down here faces say little, and hands say everything.",
+		"Eyes on my hands, the whole time. Not rude, I think. In a city where faces have stopped telling much, hands are where you read a person.",
+		"My hands are taken and turned over, palms, knuckles, wrists, the way a buyer checks a tool. Only after that am I looked at at all.",
+	},
+	["und.npc_meet.w26.tutor.009"] = {
+		"takes in the trainer's corner of the ring: one chair, one table, a rack of tools hidden under a dark cloth, everything placed as if measured.",
+		"notices that nothing in the trainer's alcove is out of line: the chair square to the table, the cover over the rack folded at exact corners.",
+	},
+	["und.npc_meet.w26.tutor.010"] = {
+		"I died knowing less than I know now. Every lesson down here is a small theft from the grave, and my teacher seems to take the same quiet pleasure in it.",
+		"The Lich King taught us by command. This one teaches by asking me to try. After that, being corrected feels almost like a courtesy.",
+	},
+	["und.npc_meet.w26.tutor.011"] = {
+		"has to lean close to catch the trainer's first words, spoken barely above the drip of the walls, and suspects that leaning in was the first lesson.",
+		"bends nearer to hear an instruction said almost under the voice, and is rewarded with a slight nod for the effort.",
+		"learns, before anything else, that the trainer will not raise that thin voice to be heard, and moves a step closer to make it unnecessary.",
+	},
+	["und.npc_meet.w26.tutor.012"] = {
+		"I'm here to learn, not to be liked. Begin when you're ready.",
+		"Whatever you teach, teach it as if I'll need it. I probably will.",
+		"No compliments needed. Just tell me where to stand.",
+	},
+	["und.npc_meet.w26.tutor.013"] = {
+		"There's a bench for those waiting their turn, and two are on it ahead of me: an orc drumming a heel, a Forsaken who hasn't stirred once. The first lesson here is the bench.",
+		"I wait my turn behind a troll who keeps sighing and a Forsaken who keeps perfectly still. Pupils of this teacher learn waiting first, apparently in one of two styles.",
+		"A queue on a bench: a tauren folded small, an orc cracking knuckles, a Forsaken with a book open and unread. I sit at the end and become part of the furniture.",
+	},
+	["und.npc_meet.w26.tutor.014"] = {
+		"is pointed to a patch of floor worn pale by a long line of earlier pupils, and stands there, as asked, in the footprints of all of them.",
+		"takes {g:his|her} place on a spot of floor scuffed smooth by every pupil before, and finds the feet settle into it without being told.",
+		"is sent, with one crooked finger, to a pale mark worn into the floor, and stays on it, aware of how many have stood there first.",
+	},
+	["und.npc_meet.w26.tutor.015"] = {
+		"No 'good luck' at parting, the way trainers say it elsewhere. Just 'later, once more.' Luck doesn't seem to be something this city believes in.",
+		"Other teachers wish me luck when I go. This one simply tells me when to come back. I think, down here, that's the warmer of the two.",
+	},
+	["und.npc_meet.w26.tutor.016"] = {
+		"notices a pale outline on the trainer's coat where a crest of the old kingdom was once sewn, and was carefully unpicked, and never replaced.",
+		"sees, on the breast of the trainer's coat, the faint shape of a badge long since removed, the cloth darker there, like a shadow kept on purpose.",
+		"spots the trainer's cuffs pinned back with old brass, neat as for a parade, on a coat that has outlived its regiment.",
+	},
+	["und.npc_meet.w26.tutor.017"] = {
+		"Show me once. I'll ask if I need it twice.",
+		"Go on, then. I listen better than I look.",
+	},
+	["und.npc_meet.w26.tutor.018"] = {
+		"Whoever stands here in a hundred years may hear these same corrections in this same dry voice. Nothing in this city seems to plan on leaving.",
+		"I have the feeling this teacher has said every one of these sentences a thousand times, and will say them a thousand more, to pupils not yet born. It makes me listen harder.",
+	},
+	["und.npc_meet.w26.tutor.019"] = {
+		"watches the trainer draw a heavy curtain across the alcove, muffling the ring outside to a murmur, before a single word is spent on {g:him|her}.",
+		"is admitted past a half-drawn curtain, which the trainer pulls shut without comment, and the corridor's noise drops away.",
+	},
+	["und.npc_meet.w26.tutor.020"] = {
+		"A dead teacher and a living pupil. I keep waiting for that to matter, and it doesn't: a wrong angle is a wrong angle in any city.",
+		"I half expected the dead to teach differently. They don't. A bad habit gets the same flat look here as anywhere above ground.",
+	},
+	["und.npc_meet.w26.vaultkeep.001"] = {
+		"watches the banker turn a ledger's pages with a long paddle of polished wood, never once letting a fingertip touch the paper.",
+		"sees a ledger as thick as a doorstep opened at the counter, the right page found without searching, and a ruler laid under the line.",
+		"takes in the ledger on its slanted desk, weighted at each corner with a small lead block, so the pages lie flat for a hand that will not hurry.",
+	},
+	["und.npc_meet.w26.vaultkeep.002"] = {
+		"I ask whether my savings will earn anything here. The answer, very dry: 'Nothing in this vault grows.' I decide that's a policy, not a joke.",
+		"No interest, no fees, no promises. 'Coin doesn't multiply in the dark,' I'm told. Somehow it sounds like a law of nature down here.",
+		"'Coin keeps. It does not breed,' the banker says when I ask about returns, and goes back to writing.",
+	},
+	["und.npc_meet.w26.vaultkeep.003"] = {
+		"hears the contents of {g:his|her} box read back in a flat, even voice, every item in order, down to the last bent copper, without a glance at any list.",
+		"listens as the banker recites what {g:he|she} left in keeping, item by item, from memory, in the tone of a notary reading out a will.",
+	},
+	["und.npc_meet.w26.vaultkeep.004"] = {
+		"The banker's gloves have been darned at every fingertip, neatly, many times. Whoever wears them handles other people's things with great care, and has for a long while.",
+		"Thin gloves, mended and mended again at the tips. You don't wear out gloves like that by being careless with what isn't yours.",
+		"Gray gloves, darned at the tips so often that the mending has become the glove. Careful hands, then, and for a very long time.",
+	},
+	["und.npc_meet.w26.vaultkeep.005"] = {
+		"Count it twice if you like. I'm in no rush, and you're clearly not either.",
+		"Put it somewhere dark and dull. I hear you've got plenty of both.",
+		"Just the usual. Keep it, forget it's there, give it back when I ask.",
+	},
+	["und.npc_meet.w26.vaultkeep.006"] = {
+		"observes that the banker writes with the lamp turned low, face close to the page, as if the eyes themselves gave enough to see by.",
+		"sees the clerk lean into the ledger until the faint shine of two eyes lies on the paper, and the lamp beside it seems mostly for the guests.",
+	},
+	["und.npc_meet.w26.vaultkeep.007"] = {
+		"Not a single question about where any of this came from. Here, I think, that's a private matter, like a cause of death.",
+		"A stained bundle and a perfectly clean one are taken with the same expression. Asking where things came from seems to be bad manners in this city.",
+		"Nobody at the counter wonders aloud how I came by any of it. Discretion here isn't a service. It's simply the house style.",
+	},
+	["und.npc_meet.w26.vaultkeep.008"] = {
+		"glimpses, in a tray behind the counter, a handful of old coins stamped with a king's head, set apart from the rest and never offered in change.",
+		"notices a small dish of tarnished coins of the old kingdom at the banker's elbow, kept apart, polished, and plainly not for spending.",
+	},
+	["und.npc_meet.w26.vaultkeep.009"] = {
+		"My fingers fumble with a buckle, and the banker simply waits, perfectly still, until I'm done. It's the least impatient waiting I've ever been given.",
+		"I drop a coin and chase it under the counter. When I come up, the banker hasn't moved an inch, the pen still poised, as if the moment had held itself for me.",
+		"I fumble the clasp of my pack twice. Across the counter there's no sigh, no drumming finger, only stillness, waiting exactly as long as it takes.",
+	},
+	["und.npc_meet.w26.vaultkeep.010"] = {
+		"watches a small brass bell rung once on the counter, and a hooded runner appear from the back with {g:his|her} box, as silent coming as going.",
+		"hears a single tap of a bell, and a figure arrives out of the dark behind the counter, sets down a box, and leaves without a sound.",
+	},
+	["und.npc_meet.w26.vaultkeep.011"] = {
+		"Behind the counter, rows of boxes with no dust on them, and a few at the end that are thick with it. I don't ask which owners stopped coming. The banker clearly knows.",
+		"Some boxes in the racks are tied with a black thread. The banker sees me notice and says nothing, which is answer enough.",
+		"A few boxes on the high shelf have gone soft with dust, the only dust in the whole bank. I don't ask whose they are. I think I'd rather not be told.",
+	},
+	["und.npc_meet.w26.vaultkeep.012"] = {
+		"Everything in, nothing out. I'll be back for it when I need it.",
+		"My box, if you'd be so kind. You'll know which.",
+	},
+	["und.npc_meet.w26.vaultkeep.013"] = {
+		"is handed a slip with the deposit written out in a script so small and even it looks engraved, and the ink, somehow, already dry.",
+		"gets a receipt the size of a playing card, filled edge to edge in tiny letters, and the advice, unasked, never to lose it.",
+	},
+	["und.npc_meet.w26.vaultkeep.014"] = {
+		"There's one person in Azeroth who knows exactly what I own, down to the last loose button, and it's this quiet clerk in a cellar. I find that oddly companionable.",
+		"The banker knows the full inventory of my life better than I do. It ought to feel exposing. Instead it feels like being kept.",
+	},
+	["und.npc_meet.w26.vaultkeep.015"] = {
+		"hears a ring of keys stir at the banker's belt, a small dry music, and goes quiet as the right one is chosen without looking.",
+		"spies the long chain of keys hung at the banker's side, each tagged with a sliver of bone, and none of them ever needing to be searched for.",
+	},
+	["und.npc_meet.w26.vaultkeep.016"] = {
+		"For all I know, my savings sleep a few vaults from where I was first buried. The banker doesn't find this funny. I do, a little.",
+		"I keep my coin in a crypt now. Before, I kept myself in one. Progress, of a kind, and the banker nods as if it's a common joke among the clients.",
+	},
+	["und.npc_meet.w26.vaultkeep.017"] = {
+		"Look after it. I'll be back for it, one way or another.",
+		"Mind it well. I worked hard for every scrap of that.",
+	},
+	["und.npc_meet.w26.vaultkeep.018"] = {
+		"watches the banker push {g:his|her} coins into stacks of ten with the tip of a pen, square them, and only then deign to write a figure.",
+		"sees the scattered coins on the counter herded into neat columns by a single fingertip, each column the same height, before anything is recorded.",
+		"is made to wait while a scatter of copper becomes a row of identical towers, nudged into line with a pen's end.",
+	},
+	["und.npc_meet.w26.vaultkeep.019"] = {
+		"Before anything is stored, the banker asks me for a word, any word, and writes it beside my name. I choose one I'll remember. It feels oddly like a vow.",
+		"A word of my choosing goes into the ledger next to my name, so that nobody else can claim my box. I pick it carefully. Down here, it's the closest thing to a signature I have.",
+	},
+	["und.npc_meet.w26.vaultkeep.020"] = {
+		"No need to smile. I trust you more when you don't.",
+		"Don't tell me where you keep it. I'd only worry.",
+	},
+	["und.npc_meet.w26.vendor.001"] = {
+		"watches the merchant wrap a customer's purchase in a sheet torn from an old proclamation of the kingdom, the royal seal folded inward without a second look.",
+		"notices that the paper the merchant wraps things in is old print: a decree of Lordaeron, torn into handy squares, the royal seal turning up on every third parcel.",
+		"looks on while the merchant tears a page from a thick bundle of the realm's old notices, curfews and tax rolls, and uses it to wrap a candle stub.",
+	},
+	["und.npc_meet.w26.vendor.002"] = {
+		"Two taps on the counter, always, before the merchant speaks. The way a market crier once rang a handbell, maybe, shrunk down to a fingertip.",
+		"The merchant knocks twice on the wood before every price, softly, like asking the table's permission. I start waiting for it.",
+		"Knock, knock, on the boards, and then the price. A habit from some market above where it meant something. Down here it just means: listen.",
+	},
+	["und.npc_meet.w26.vendor.003"] = {
+		"sees the merchant turn the lamp up for an orc customer and down again for the Forsaken one who follows, a small courtesy each way.",
+		"finds the stall's lamp brightened for a tauren at the counter and dimmed the moment a dead buyer steps up, as if light were offered to taste.",
+		"spots the merchant adjusting the wick with each new buyer: higher for living eyes, lower for the dead, who seem to like it dim.",
+	},
+	["und.npc_meet.w26.vendor.004"] = {
+		"Show me what you'd buy yourself. I'll trust that over anything on the sign.",
+		"Never mind the best seller. Which one would you keep for yourself?",
+	},
+	["und.npc_meet.w26.vendor.005"] = {
+		"What's the oldest thing on this table? Not for sale? Then the second oldest.",
+		"Which of these has been here longest? I like to buy what's been waiting.",
+	},
+	["und.npc_meet.w26.vendor.006"] = {
+		"There's a stool on my side of the counter and none on the merchant's. One of us might tire; the stall was arranged with that in mind.",
+		"The only seat at the stall is for customers. The merchant stands, has always stood, and will be standing when I pass this way next.",
+		"One stool, and it's on the customer's side. The merchant has stood behind that counter long enough to forget that sitting was ever part of the trade.",
+	},
+	["und.npc_meet.w26.vendor.007"] = {
+		"observes the merchant measure rope the old market way, from fingertip to shoulder, length after length, counting each one in a dry murmur.",
+		"sees cloth sold by the arm at a stall, the merchant stretching each length against one stiff arm and calling the count aloud without hurry.",
+	},
+	["und.npc_meet.w26.vendor.008"] = {
+		"No calling out, no patter. The merchant has simply set every item at a slight angle, so the lamplight finds it, and lets the goods make the case.",
+		"The stall says nothing aloud. Everything on it is turned a little toward the lamp, buckles and knives and bottles, and that is the whole pitch.",
+		"Not a word of patter from this merchant. Every bottle and buckle is tipped toward the lamp instead, so the light does the selling.",
+	},
+	["und.npc_meet.w26.vendor.009"] = {
+		"Among the change in the merchant's tray, a few old coins of Lordaeron, every one turned face down. Nobody here wants the old king's profile looking up at them.",
+		"The merchant's coin tray holds a handful of the kingdom's old silver, all lying face down. I don't ask whose face. I think I know.",
+		"Old silver of the kingdom in the merchant's till, every piece face down, as though the profile on it were a stare nobody wants to meet.",
+	},
+	["und.npc_meet.w26.vendor.010"] = {
+		"is quoted a price in a whisper, the merchant leaning in as if the figure were a secret between the two of them and the next stall must not hear.",
+		"hears the price murmured across the counter, low and confidential, though nothing about a coil of rope seems to call for discretion.",
+		"leans in to catch the price, which the merchant gives in a low murmur meant for one listener only, as if haggling were a kind of confession.",
+	},
+	["und.npc_meet.w26.vendor.011"] = {
+		"The merchant's eyes go to my pack before my purse: how full, how heavy, how much more it can take. A practical soul. A sale nobody can carry is no sale.",
+		"Before a word of welcome, a glance at the straps of my bag, measuring the room left in it. The merchant is selling to the bag, not to me.",
+	},
+	["und.npc_meet.w26.vendor.012"] = {
+		"Everything on this table has been mended at least once: a resoled boot, a bucket with a new band, a lantern with a pane of horn. Nothing in this city is thrown away while it can still serve.",
+		"Patched, rewired, restitched, rehandled: the merchant sells nothing that hasn't been saved once already. Second lives seem to be the house specialty.",
+		"A mended boot, a belt with one fresh buckle, a kettle with a new spout. Nothing here is new, and nothing is broken. The merchant sells survivors.",
+	},
+	["und.npc_meet.w26.vendor.013"] = {
+		"In the Drag a trader would have shouted the price across the street before I stopped walking. This one waits in silence until I ask, as if the asking were the first payment.",
+		"Horde markets are loud; I'm used to being sold to. Here the merchant waits for me to speak first, and the quiet makes me want to buy something.",
+	},
+	["und.npc_meet.w26.vendor.014"] = {
+		"stands at the counter while the merchant reaches behind without turning and pulls exactly the right item from a wall of identical drawers, as if the hand knew the shop better than the eyes.",
+		"sees a merchant answer a request by opening one small drawer among fifty, not looking, and laying the thing on the counter before the question is finished.",
+		"follows a merchant's fingers to a single spool of thread in a cabinet of a hundred drawers, found on the first try while the eyes never leave the customer.",
+	},
+	["und.npc_meet.w26.vendor.015"] = {
+		"The merchant drops the smile kept for living customers the moment I step up. Between two of the dead it's plain business, and I find I prefer it.",
+		"No show for me: no welcome, no patter, no pretending the goods are fresh. One of the dead selling to another. It's restful.",
+	},
+	["und.npc_meet.w26.vendor.016"] = {
+		"Take your time. I'm in no hurry, and I doubt you've ever been in one.",
+		"No rush. Whatever you're counting, count it twice; I'll wait.",
+	},
+	["und.npc_meet.w26.vendor.017"] = {
+		"reads the painted board over a stall, and under the fresh letters the ghost of an older sign shows through: some other trade, some other street, long gone.",
+		"notices the merchant's board has been painted over at least twice, and that the oldest letters, still faintly legible, belong to a shop of the living city above.",
+		"glances up at a stall's board, freshly lettered, and sees through the paint the faint shape of an older name, from when the shop stood in the city above.",
+	},
+	["und.npc_meet.w26.vendor.018"] = {
+		"One of the weights on the merchant's scale is a plain gold ring. It weighs true, apparently. I don't ask what else it used to do.",
+		"Among the brass weights on the scale sits a ring, thin and gold. The merchant uses it for the smallest measures and wipes it clean after each one.",
+	},
+	["und.npc_meet.w26.vendor.019"] = {
+		"sets down a buckle after looking it over, and {other} slides it back a finger's width to precisely where it lay before, without comment.",
+		"picks up a lamp to look at it and puts it back; the merchant at once nudges it a quarter turn, so it faces the aisle again like all the others.",
+	},
+	["und.npcd_guard_open.w26.gopen.001"] = {
+		"Keep to the walkways and off the rails. They were old when the city above still stood.",
+		"Walk the bridges, don't lean on them. The ironwork is older than my post, and my post is not young.",
+		"Stay off the railings. They've held a long time, and nobody's promised they'll hold for you.",
+	},
+	["und.npcd_guard_open.w26.gopen.002"] = {
+		"Ask. I've heard every question twice.",
+		"Your question. Briefly.",
+	},
+	["und.npcd_guard_open.w26.gopen.003"] = {
+		"You walk under the Dark Lady's banner. Every corridor of her city is kept, and you may ask your way through any of them.",
+		"This city is held by the Dark Lady's will and our watch. Within it, you'll be answered. What do you seek?",
+		"In the Banshee Queen's name, the ways are open to those who keep her peace. Ask.",
+	},
+	["und.npcd_guard_open.w26.gopen.004"] = {
+		"If it's about the lifts, I don't run them, I don't fix them, and I've given up apologizing for them.",
+		"Let me guess. The lifts. Everyone's first complaint and nobody's last.",
+	},
+	["und.npcd_guard_open.w26.gopen.005"] = {
+		"Speak plainly. The Crusade sends people who talk sweetly and look everywhere but at me.",
+		"Look at me when you talk. Those who won't usually have a Scarlet reason for it.",
+		"Plain words, please. The sweet-tongued ones are the ones we watch.",
+	},
+	["und.npcd_guard_open.w26.gopen.006"] = {
+		"Mind your feet. Some of the stones along this ring are lids, and what's under them was somebody once.",
+		"Tread lightly near the walls. These were crypts before they were streets, and the old names are still under the dust.",
+	},
+	["und.npcd_guard_open.w26.gopen.007"] = {
+		"Step into the lamplight. I like to see who I'm talking to, and so does my partner across the way.",
+		"Closer, where the torch reaches. I answer better when I can see a face.",
+		"Into the light, if you please. Shadows are for the Rogues' Quarter, and they're welcome to them.",
+	},
+	["und.npcd_guard_open.w26.gopen.008"] = {
+		"Don't mind me if I don't blink. I gave it up some while back. Your question?",
+		"I'm listening. I'm always listening. It's most of the job, and all of the fun.",
+		"No need to shout. In this city a whisper reaches the far end of the ring before you've finished it.",
+	},
+	["und.npcd_guard_open.w26.gopen.009"] = {
+		"Horde colors. Good. The Dark Lady's allies walk her city freely; just keep to its ways.",
+		"Anyone who stands with the Warchief is welcome on this watch. What do you need from it?",
+	},
+	["und.npcd_guard_open.w26.gopen.010"] = {
+		"Keep moving if you've nowhere to be; stand aside if you do. Either way, not in the middle of the bridge.",
+		"Ask while you walk, if you like. I'll point. I've had practice.",
+		"This post sees all the city's traffic sooner or later. Something tells me you're looking for a particular part of it.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.001"] = {
+		"Living guests ask me for blankets, the others for quiet. Which can I find you?",
+		"Blankets or silence? I keep plenty of both, and the guests sort themselves out.",
+		"Some want warmth, some want stillness. Tell me which, and I'll point you to the right corner.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.002"] = {
+		"Sit by the brazier if the damp's in your joints. It's the one warm corner I can promise anyone.",
+		"Take the stool by the coals. Whatever you are, the damp gets into everybody here sooner or later.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.003"] = {
+		"Welcome under the Dark Lady's roof. My small corner of it, anyway, and the stools are mine to offer.",
+		"The queen keeps the city; I keep this room. Come in, and be kept a while.",
+		"Come in out of the corridor. In the Dark Lady's city there are few doors I'd call warm; this is one of them.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.004"] = {
+		"An innkeeper in a city where half the guests never sleep. Keeps me humble, and keeps the sheets clean.",
+		"Rest is a strange trade to keep among folk who need so little of it. Still, the beds are made. Somebody always comes.",
+		"Half my guests never touch the bed. They take the chair. I don't argue; a chair lets out just as well.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.005"] = {
+		"Pull up a stool. Anyone coming down from above has news on their boots, and I collect it.",
+		"Sit, sit. You've the look of someone who's been up in the world, and down here we're always short of the world.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.006"] = {
+		"Boots off the table, weapons off the bed, and everything else as you like it.",
+		"House rules are short: no boots on the table, no blades on the pillow. The rest is your own affair.",
+		"Two rules under this roof. Boots stay on the floor, steel stays off the sheets. Make yourself comfortable.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.007"] = {
+		"The quiet room at the end is free. Nobody in it but a candle, and the candle keeps to itself.",
+		"There's a room at the back where the noise of the ring doesn't reach. Take it, if you've thinking to do.",
+		"If it's peace you're after, the last room has it. Thick walls, a door that shuts, and nobody next door who talks.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.008"] = {
+		"Mind the step down as you come in. Everyone meets it once. After that, you're old acquaintances.",
+		"Careful, there's a step. There's always a step. The builders of this place loved a step.",
+		"In you come, and down one. Everybody forgets the step. The step never forgets anybody.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.009"] = {
+		"Set down whatever you've been carrying. Bags, worries, the road. I'll mind the first, at least.",
+		"Put your pack down. Whatever else you're carrying, this is as good a place as any to set that down too.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.010"] = {
+		"This room kept some great family's silver once, I'm told. The silver's gone. The room is still good at keeping things safe, people included.",
+		"Before the fall this was a storeroom for a fine house above. Now it stores travelers. Come in; it has held worse cargo.",
+	},
+	["und.npcd_merchant_open.w26.mopen.001"] = {
+		"Everything on these shelves was counted when I opened and will be counted when I close. Look as long as you like.",
+		"Browse freely. I count the stock twice over; my eyes have nothing better to do.",
+		"Take your time. The shelves are counted, and so are the fingers of everyone who touches them. Only joking. Mostly.",
+	},
+	["und.npcd_merchant_open.w26.mopen.002"] = {
+		"Step in off the walkway. Goods keep better away from the canal air, and so do customers.",
+		"Come in from the corridor, the draft off the canals gets into everything. My stock included, if I let it.",
+	},
+	["und.npcd_merchant_open.w26.mopen.003"] = {
+		"The Dark Lady's peace makes for honest trade. Nobody shouts at my counter, and nobody runs off without settling.",
+		"Under the queen's law a bargain is a bargain. I keep mine, and I expect the same. Now, what catches your eye?",
+		"Our city trades slower than most, but it never forgets a debt, and never forgets a fair dealer either.",
+	},
+	["und.npcd_merchant_open.w26.mopen.004"] = {
+		"Don't mind the dust. It isn't neglect. It's character, and it comes free with every purchase.",
+		"Yes, it's dusty. Dust is how you know a thing has lasted. Everything here has lasted.",
+		"Dusty, yes. In this city dust is a mark of respect: it means things are left in peace.",
+	},
+	["und.npcd_merchant_open.w26.mopen.005"] = {
+		"Turn it toward the lamp and look close. I'd rather you find a flaw here than out on the road.",
+		"Hold it up to the light, go on. A seller who won't let you look is selling the dark.",
+		"Bring it under the lamp. I won't have anyone say I let the gloom do my selling.",
+	},
+	["und.npcd_merchant_open.w26.mopen.006"] = {
+		"Speak up a little; my ears aren't what they were. Nothing of mine is what it was, except the stock, which is better.",
+		"Louder, if you please. My hearing went the way of the rest of me. The haggling, I can still hear perfectly.",
+	},
+	["und.npcd_merchant_open.w26.mopen.007"] = {
+		"Take all the time you need. I once watched a customer spend half a candle choosing a needle. A good needle, in the end.",
+		"No hurry at my counter. People have stood here a whole candle's length over a spool of thread, and gone away pleased.",
+		"Look slowly. A purchase made in a rush comes back to the counter, and nobody enjoys that.",
+	},
+	["und.npcd_merchant_open.w26.mopen.008"] = {
+		"Horde coin spends well at this counter. The Dark Lady's allies get an honest scale and a straight answer.",
+		"Horde colors, I see. Our allies' money is as good as our own here, and I'll treat it so.",
+	},
+	["und.npcd_merchant_open.w26.mopen.009"] = {
+		"Most of what I sell came down from the ruins above, cleaned and mended. Every piece was somebody's. Now it can be yours.",
+		"Mended things, mostly. Lordaeron left a great deal behind it, and I give it a second use.",
+	},
+	["und.npcd_merchant_open.w26.mopen.010"] = {
+		"Ah. A customer who stops instead of hurrying past. Already my favorite of the shift.",
+		"You stopped. Most people walk straight by on their way to the bank. Let me make it worth the pause.",
+		"Good, someone with a moment to spare. The auction house can wait; my counter can't, not for long.",
+	},
+	["und.quest_complete.w26.aftermath.001"] = {
+		"A clerk behind me has already called the next name. My share of the city's business was closed with a single dip of a quill.",
+		"Before I had even turned around, the next one was being waved forward. The city files its errands the way it files everything: promptly, and without a backward look.",
+		"The counter was cleared for the next caller before my boots had left it. Nobody here lets a finished thing sit around.",
+	},
+	["und.quest_complete.w26.aftermath.002"] = {
+		"passes a Forsaken sweeping the same stretch of walkway with a broom worn to a stub, who does not look up as {g:he|she} goes by.",
+		"walks by a sweeper bent over a broom worn nearly to the binding; the broom keeps its rhythm, and the work just handed over goes unremarked.",
+		"steps over the end of a broom as a Forsaken sweeper works past, and earns not so much as a pause in the stroke.",
+	},
+	["und.quest_complete.w26.aftermath.003"] = {
+		"Nobody stops me to ask how it went. I find I'd rehearsed an answer anyway, a modest one, and now I'm carrying it around with nowhere to put it.",
+		"I had a little speech ready in case anyone asked. Nobody asked. The speech is still in my pocket, next to the pay.",
+	},
+	["und.quest_complete.w26.aftermath.004"] = {
+		"The city didn't notice. Fine. I'll notice on its behalf.",
+		"Not one head turned. Good; I'll do the cheering myself, quietly.",
+		"Nobody looked up. I'll take that as the local form of applause.",
+	},
+	["und.quest_complete.w26.aftermath.005"] = {
+		"stands aside for a handcart of empty bottles rattling toward the Apothecarium, then walks on in the gap it leaves.",
+		"lets a cart of clinking empty flasks go by first, then follows in the clear space behind it.",
+	},
+	["und.quest_complete.w26.aftermath.006"] = {
+		"The winged ironwork over the arch looks down at me exactly as it did before. I don't know what I expected; a wink, maybe.",
+		"The iron gargoyles on the arch haven't changed their opinion of me. They had none to begin with.",
+	},
+	["und.quest_complete.w26.aftermath.007"] = {
+		"The odd thing about finishing is the hands: they stay ready for a while, as if the job might come back for them.",
+		"Nobody has told my hands it's over. They stay half-closed for a few paces, ready for work that isn't there.",
+		"My fingers keep curling around nothing. It takes a whole stretch of walkway before they believe the job is gone.",
+	},
+	["und.quest_complete.w26.aftermath.008"] = {
+		"pauses at the edge of the walkway and looks down into the deep middle of the city, where small figures go about business of their own.",
+		"leans over a cold parapet and watches the lower ring, where nobody knows or cares what was just settled up here.",
+	},
+	["und.quest_complete.w26.aftermath.009"] = {
+		"A guard on the bridge moves the spear to the other shoulder as I pass. That's the nearest thing to a fanfare I'll get, and it wasn't meant as one.",
+		"The only salute on my way out was a sentry shifting a spear from one hand to the other. I'm choosing to count it.",
+	},
+	["und.quest_complete.w26.aftermath.010"] = {
+		"That's settled, and the stone didn't so much as creak. Tough audience.",
+		"Finished, and the whole city carried on as if I'd sneezed. Tough crowd.",
+		"Job's finished, and the walls didn't blink. Hard room.",
+	},
+	["und.quest_complete.w26.aftermath.011"] = {
+		"There's a moment just after every job when I'm nobody in particular. Undercity is very good at that moment. It makes it last.",
+		"Between one job and the next I'm just another cloak on the ring. This city lets that stretch out longer than most.",
+	},
+	["und.quest_complete.w26.aftermath.012"] = {
+		"looks around as if for someone to tell, and finds only a Forsaken mending a lantern, absorbed in a stubborn wick.",
+		"glances about as though to share the news, and meets only the back of a lamplighter fussing with a wick that will not take.",
+	},
+	["und.quest_complete.w26.aftermath.013"] = {
+		"No one will look twice at me on the way out. Gray among gray, I fold back into the city, and after a job that plainness feels like a blanket.",
+		"Among my own people, finishing a task earns no stare and no fuss. I slip back into the city like a page into a book.",
+	},
+	["und.quest_complete.w26.aftermath.014"] = {
+		"walks away through a knot of tauren waiting at a stall, who part around {g:him|her} without a pause in their low talk.",
+		"threads through a group of tauren by a stall; they shift aside without breaking off their slow, rumbling conversation.",
+	},
+	["und.quest_complete.w26.aftermath.015"] = {
+		"The ring curves away ahead and behind, so the counter I came from vanishes almost at once. Convenient: twenty steps and the job is out of sight.",
+		"Undercity's curves hide everything after a few paces, including the place I was just paid. It makes letting go easy.",
+	},
+	["und.quest_complete.w26.aftermath.016"] = {
+		"hears a heavy book slam shut somewhere behind and does not turn; whatever was written in it no longer needs {g:him|her}.",
+		"catches, at {g:his|her} back, the thud of a thick volume closing, and keeps walking.",
+	},
+	["und.quest_complete.w26.aftermath.017"] = {
+		"Anyone want to hear how it went? No? Correct answer, honestly.",
+		"I could tell the story. Judging by the faces, I won't.",
+		"It makes a good tale, if anybody asks. Nobody will. Fair enough.",
+	},
+	["und.quest_complete.w26.aftermath.018"] = {
+		"After a job I half expect the city to feel lighter. It feels exactly as heavy as before, and somehow that steadies me.",
+		"I always think the vaults will look different once the work is done. They never do. Same damp, same stone, same faint bitterness drifting from the Apothecarium.",
+	},
+	["und.quest_complete.w26.aftermath.019"] = {
+		"slows beside a Forsaken patching a torn banner stretched on a frame, and watches the needle go in and out a few times before moving on.",
+		"stops a moment by a banner being mended on a wooden frame, follows the needle with idle eyes, then goes on.",
+	},
+	["und.quest_complete.w26.aftermath.020"] = {
+		"Three people just hurried past with the look I must have worn on the way in: something to deliver, nothing else in the world. I feel almost sorry for them.",
+		"Everyone heading the other way carries an errand in the set of their shoulders. Mine is off now. I wonder if it shows.",
+	},
+	["und.quest_complete.w26.aftermath.021"] = {
+		"comes to a fork in the walkway and stands there longer than the choice deserves, with nothing urgent left to decide.",
+		"halts where two passages split and simply looks from one to the other, for once in no hurry to pick.",
+		"reaches a place where three ways meet and takes the middle one for no better reason than that it is the middle.",
+	},
+	["und.quest_complete.w26.aftermath.022"] = {
+		"Walking out of an ally's city with an ally's pay. Thrall wanted the Horde to trust these people; maybe trust, seen from the ground, is only this: a small job, done, and nobody making a fuss.",
+		"Thrall's doubts about this city are no secret. Every job like this one is a small argument against them, made without a word.",
+	},
+	["und.quest_complete.w26.aftermath.023"] = {
+		"If I tripped and fell flat right now, the city would step around me with the same polite indifference. It's oddly comforting, mattering that little.",
+		"Nobody here would notice if I stood on this spot until the lamps burned down. There's a kind of freedom in that.",
+	},
+	["und.quest_complete.w26.aftermath.024"] = {
+		"walks away past a pair of Deathguard dicing on an upturned crate, who never lift their eyes from the game.",
+		"passes two off-duty guards bent over a game of dice on a crate; one curses softly at a throw, and neither so much as glances up.",
+	},
+	["und.quest_complete.w26.aftermath.025"] = {
+		"I'll see myself out. I usually do, down here.",
+		"No escort needed. I know the way out, more or less.",
+		"Don't get up. I can find the ramp on my own.",
+	},
+	["und.quest_complete.w26.ledgerline.001"] = {
+		"signs where a bony finger taps, then again where it taps a second time, then initials a third place nobody explains.",
+		"puts a name to the line indicated and a second mark beside it, and is told the third copy will be filled in later by someone else.",
+	},
+	["und.quest_complete.w26.ledgerline.002"] = {
+		"Do I sign, make a mark, or just nod? Every desk down here has its own rule.",
+		"Sign here, or there? I've learned not to guess in this city.",
+	},
+	["und.quest_complete.w26.ledgerline.003"] = {
+		"The ledger was old enough that its first pages were in a living hand: rounder letters, a browner ink. Then a gap. Then the cramped new writing, carrying on the count.",
+		"I glimpsed the front of the book as it was opened: a neat, careful script for a page or two, then blank leaves, then this sharper hand taking up the tally where the other stopped.",
+	},
+	["und.quest_complete.w26.ledgerline.004"] = {
+		"watches the fresh entry dusted with fine sand from a horn, the sand tipped back into the horn, and the ledger shut with a soft clap.",
+		"waits while the ink of the new line is dried with a sprinkle of pounce and the book is turned toward {g:him|her}, briefly, to show the thing done.",
+		"sees {g:his|her} line in the book blotted with a square of felt kept for nothing else, pressed once, lifted, and laid back in its little box.",
+	},
+	["und.quest_complete.w26.ledgerline.005"] = {
+		"My name in their book is spelled wrong. I decided to say nothing. If anything goes badly, they'll blame the wrong me.",
+		"They wrote my name down with one letter out of place. I let it stand. A slightly different me can take the credit, and the trouble.",
+	},
+	["und.quest_complete.w26.ledgerline.006"] = {
+		"Put it down plainly. No flourishes; I won't be reading it twice.",
+		"Write it short. Done, paid, closed. That's all it needs to say.",
+	},
+	["und.quest_complete.w26.ledgerline.007"] = {
+		"watches a Deathguard officer press a seal into hot wax at the foot of a page, hold it down for a slow count of five, and lift it clean.",
+		"stands a little straighter without meaning to while an officer of the Deathguard seals the record, the stamp held down long and steady.",
+	},
+	["und.quest_complete.w26.ledgerline.008"] = {
+		"Every line on that page was a finished errand. I tried to count them upside down while I waited, and gave up. This city runs on people like me.",
+		"From my side of the desk the page was a column of closed errands, each with a name and a tick. Mine went at the bottom. It looked very small and very correct.",
+	},
+	["und.quest_complete.w26.ledgerline.009"] = {
+		"Is that a tick or a cross? From here I can't tell whether I passed.",
+		"A tick, I hope. I've had enough crosses for one lifetime.",
+	},
+	["und.quest_complete.w26.ledgerline.010"] = {
+		"stands by while a mage copies the details of the work into a small book with a lock, locks it, and pockets the key and the book separately.",
+		"sees the record written twice, once in plain ink and once in a script that shifts faintly as it dries, by a mage who explains neither.",
+	},
+	["und.quest_complete.w26.ledgerline.011"] = {
+		"They wanted an account of everything, in order, before the reward came out. I gave it plain. Down here plain is a courtesy.",
+		"I was made to tell it from the beginning, slowly, while a pen kept pace. Not one question. Only the pen, catching every word.",
+	},
+	["und.quest_complete.w26.ledgerline.012"] = {
+		"No receipt? Then I'll trust your memory. I hear it runs long down here.",
+		"Just your word, no paper? Fine. The dead are said to forget nothing.",
+	},
+	["und.quest_complete.w26.ledgerline.013"] = {
+		"watches a merchant cut a notch in a tally stick, split it lengthwise and keep one half, offering the other with a dry little bow.",
+		"receives, along with the reward, one half of a split tally stick, its notches matching the half the merchant keeps.",
+	},
+	["und.quest_complete.w26.ledgerline.014"] = {
+		"The pen they gave me to sign with was a crow's feather cut down to a stub. Everything here is used until there's nothing left to use.",
+		"I signed with a quill worn so short my knuckles were in the ink. Nothing in this city is thrown out while it still writes.",
+	},
+	["und.quest_complete.w26.ledgerline.015"] = {
+		"watches the delivery given a label, a number and a line in the ledger before {g:his|her} own name is written anywhere at all.",
+		"notes that the delivery goes into the book first, carefully, and {g:he|she} goes in after it, in smaller letters.",
+	},
+	["und.quest_complete.w26.ledgerline.016"] = {
+		"Enter it as done. Not as attempted. Done.",
+		"Write 'finished', not 'tried'. There's a difference, and I'd like it on the page.",
+	},
+	["und.quest_complete.w26.ledgerline.017"] = {
+		"My name went into the ledger beside the task, in the same ink as everyone else's. Not 'servant of', not 'thrall'. Just a name, and a job it finished. Freedom looks like that, sometimes.",
+		"In this book I'm written down as someone who did a job, not a thing that was used. After the Lich King, I read that line twice.",
+	},
+	["und.quest_complete.w26.ledgerline.018"] = {
+		"smudges the signature with a sleeve and is handed, without a word, a fresh page to sign from the start.",
+		"blots {g:his|her} own name by accident and watches the giver tear out the whole page, fold it in four and put it in a drawer rather than waste it.",
+	},
+	["und.quest_complete.w26.ledgerline.019"] = {
+		"The desk has a groove worn into it where a thousand rewards have been pushed across. Mine followed the groove like water.",
+		"There's a smooth track down the middle of that desk, polished by everything ever slid along it. My pay came to me down the same worn path.",
+	},
+	["und.quest_complete.w26.ledgerline.020"] = {
+		"Read it back to me, will you? I'd like to know what I'll be remembered for.",
+		"Before you close the book, what did you write? Humor me.",
+	},
+	["und.quest_complete.w26.ledgerline.021"] = {
+		"sees a troll envoy scrawl a mark in a little ledger of its own with exaggerated care, tongue between the tusks, then show it off like a painting.",
+		"finds a troll signing for the matter with a long looping mark and grinning at the Forsaken clerk who frowns at it.",
+	},
+	["und.quest_complete.w26.ledgerline.022"] = {
+		"The ink they keep for signatures smells of iron and something sharper. I signed fast and didn't sniff the nib.",
+		"Their ink is thin and rust-brown, and it stings the nose. I wrote my name without asking what it's made of. A wise habit, in this city.",
+	},
+	["und.quest_complete.w26.ledgerline.023"] = {
+		"Initials or the whole name? The whole name, then. I've earned the ink.",
+		"My full name, if you don't mind. I'd like it on record somewhere solid.",
+		"All of it, every letter. A job like this deserves the full signature.",
+	},
+	["und.quest_complete.w26.ledgerline.024"] = {
+		"I tried to read the column next to my entry. 'Outcome', it said, and then a word in cipher. I'll never know what I achieved, officially.",
+		"Beside my name in the book there's a column for remarks. They wrote something in it. Short. I couldn't read it upside down, and I wasn't going to ask.",
+		"That ledger has a column for remarks. Mine holds a single word, and I'll be wondering about that word for a good while.",
+	},
+	["und.quest_complete.w26.ledgerline.025"] = {
+		"They tilted the lamp so the light fell on my side of the desk while I signed, and swung it back to theirs when I'd done. Even the light gets handed over here.",
+		"The lamp was turned toward me for the signing and away again for the counting. A small thing, done every time, I'd guess.",
+		"Light, like everything else down here, is lent for the length of the business. The lamp swung back to their side the moment I put the pen down.",
+	},
+	["und.quest_complete.w26.ledgerline.026"] = {
+		"They asked for my mark twice: once for the reward, once to confirm I had received the reward. In Undercity you sign for the signing.",
+		"Two signatures: one to say I'd been paid, one to say I agreed I'd been paid. The dead are thorough. Nobody will ever argue with this ledger.",
+	},
+	["und.quest_complete.w26.ledgerline.027"] = {
+		"The clerk read my entry back for me to confirm: my name, the task in three words, and 'concluded'. Three words is about what I'd want said of it.",
+		"'Concluded,' the clerk read, and looked up for my agreement. I agreed. It's a good word; it doesn't boast.",
+	},
+	["und.quest_complete.w26.nod.001"] = {
+		"is handed the reward balanced on the limb of an unstrung bow, held out level and steady until it is taken.",
+		"takes the payment from the tip of a dark ranger's bow, offered flat across the table like an edge turned carefully aside.",
+	},
+	["und.quest_complete.w26.nod.002"] = {
+		"The apothecary thanked me without looking up from the burner. I think. It may have been a remark to the burner.",
+		"'Good,' said the apothecary, to the flask. I've decided some of that was meant for me.",
+	},
+	["und.quest_complete.w26.nod.003"] = {
+		"Stay seated. I can find the end of this talk on my own.",
+		"No ceremony needed. I know where the end of the talk is.",
+	},
+	["und.quest_complete.w26.nod.004"] = {
+		"gets a salute from a Deathguard officer, sharp, exact and creaking faintly at the elbow, and returns something looser.",
+		"is saluted, gauntlet to brow, with a creak of old leather; {g:his|her} own answering gesture comes half a beat late.",
+	},
+	["und.quest_complete.w26.nod.005"] = {
+		"The merchant's thanks came with a list of other things I might like to buy while I was standing there. Gratitude, Undercity style: with a catalogue.",
+		"'Thank you,' said the merchant, and then, without a pause, here is what else is for sale. I respect the thrift of it.",
+	},
+	["und.quest_complete.w26.nod.006"] = {
+		"is thanked by a mage who has plainly written the words down in advance and reads them off a card, then tucks the card away for the next person.",
+		"hears a short thanks read from a card by a mage, who files the card back into a stack of identical ones.",
+	},
+	["und.quest_complete.w26.nod.007"] = {
+		"The giver said my name at the end. Only that, my name, as if checking it was right. It's the nearest thing to warmth I've had down here, and it was plenty.",
+		"They used my name when they thanked me. Not 'you', not 'runner'. A small thing. It landed.",
+	},
+	["und.quest_complete.w26.nod.008"] = {
+		"You can say 'well done'. It won't spoil. Nothing down here does.",
+		"'Well done' is only two words. I won't tell anyone you spent them.",
+	},
+	["und.quest_complete.w26.nod.009"] = {
+		"gets a thump on the shoulder from an orc envoy, who at once looks around to see whether the Forsaken nearby found it vulgar.",
+		"is clapped on the arm by an orc, who then glances at the silent clerks along the walkway and folds both arms, as if to take it back.",
+	},
+	["und.quest_complete.w26.nod.010"] = {
+		"They kept sorting vials with one hand and paid me with the other. Two jobs at once, and mine was the less interesting.",
+		"Half their attention on me, half on the tray of vials they never stopped sorting. I've been thanked by busier people. Not by many.",
+	},
+	["und.quest_complete.w26.nod.011"] = {
+		"My respects to whoever you answer to.",
+		"Pass my regards up the line. I know it runs higher than this desk.",
+	},
+	["und.quest_complete.w26.nod.012"] = {
+		"receives a tauren's thanks in a low rumble the vaults seem to like, carrying it round the curve further than the city's own voices ever go.",
+		"is thanked by a tauren envoy at full, gentle volume; a few hooded heads turn at the sound of so much warmth.",
+	},
+	["und.quest_complete.w26.nod.013"] = {
+		"Two fingers lifted from the desk: that was the thanks and the dismissal both. I've learned to read it from across a room.",
+		"A brief lift of two fingers, and the eyes back on the papers. Thanks and goodbye in one movement. Efficient people.",
+		"Two fingers, raised and lowered. In some cities that's rude. Here it's a whole speech of thanks, and I've stopped wanting a longer one.",
+	},
+	["und.quest_complete.w26.nod.014"] = {
+		"If the next one's as tidy as this, I'll be back.",
+		"Keep the next one for me. I like how you run this desk.",
+	},
+	["und.quest_complete.w26.nod.015"] = {
+		"is thanked by a warlock while a small imp on the desk counts the reward aloud, wrongly, and is ignored.",
+		"picks up the reward from a warlock's desk, where a small imp mutters the total, gets it wrong, and is flicked off the edge.",
+	},
+	["und.quest_complete.w26.nod.016"] = {
+		"For a moment the giver looked at me the way you'd look through a window onto a street you used to live on. Then it passed, and the reward came out.",
+		"Something crossed that still face as I waited, a look aimed past me at some living year. It lasted a moment. Then business.",
+	},
+	["und.quest_complete.w26.nod.017"] = {
+		"Lok'tar, friend. Your city's too quiet for me, but your word is good.",
+		"Good work, honest pay. Tell your queen the Horde noticed.",
+	},
+	["und.quest_complete.w26.nod.018"] = {
+		"is examined over a pair of spectacles that cannot possibly still be needed, then thanked, then examined once more.",
+		"is peered at through thick lenses, thanked, and peered at again, as though to make sure the thanks went to the right person.",
+	},
+	["und.quest_complete.w26.nod.019"] = {
+		"The Forsaken desk paid me as a member of the Horde, in a voice that made it sound like a clause in a contract. It is one. I signed it too.",
+		"'On behalf of the Horde,' said the clerk, flat as a seal on wax. Allies by treaty, not by fondness. I'll take it; treaties last longer.",
+	},
+	["und.quest_complete.w26.nod.020"] = {
+		"No speeches. I like you already.",
+		"Short and finished. You'd do well in any army.",
+	},
+	["und.quest_complete.w26.nod.021"] = {
+		"sees the giver hesitate, half rise as if to offer a hand, think better of it, and nod instead.",
+		"notices the giver begin to reach across the desk, stop, and turn the movement into a nod, a little stiff, a little kind.",
+	},
+	["und.quest_complete.w26.nod.022"] = {
+		"I was thanked on behalf of the Royal Apothecary Society, all of it, by its full name. I've never been thanked by an institution before. It felt like being stamped.",
+		"The thanks came in the Society's name, not the apothecary's own. Very formal. I half expected a seal pressed to my forehead.",
+	},
+	["und.quest_complete.w26.nod.023"] = {
+		"For the Dark Lady. Let it be known higher up that one of her own did this.",
+		"Mark it as ours. The city should know its own dead still pull their weight.",
+	},
+	["und.quest_complete.w26.nod.024"] = {
+		"The Forsaken pay the way they talk: no more than needed. Among the Darkspear a job like that earns a drink and a song. Here it earned a nod. Both count, mon.",
+		"The Darkspear would have drunk to this. The dead give it a nod. I'll take the nod; the drink I can find on my own.",
+	},
+	["und.quest_complete.w26.nod.025"] = {
+		"leans in to catch thanks spoken in a voice worn down to a dry rasp, and catches them.",
+		"has to ask for the thanks to be repeated, they came out so hoarse; the giver repeats them, word for word, no louder.",
+	},
+	["und.quest_complete.w26.nod.026"] = {
+		"The officer asked one question, the right one, and wrote my answer down without comment. Plenty of living captains would have listened less.",
+		"One question from the Deathguard, sharp and exact. One answer from me. Then the reward. I like an officer who wastes nobody's time.",
+		"No praise from the officer, only a question that showed the job had been understood down to the last detail. That's the praise.",
+	},
+	["und.quest_complete.w26.nod.027"] = {
+		"watches a quartermaster check the reward off a list of stores, frown at a shortfall elsewhere on the page, and hand it over still frowning, though not at {g:him|her}.",
+		"gets the reward from a quartermaster in the middle of an argument about missing rope with someone out of sight; it comes across mid-sentence.",
+		"takes the reward from a quartermaster who pauses a stock count to hand it over and resumes at the right number without looking.",
+	},
+	["und.quest_complete.w26.nod.028"] = {
+		"The giver thanked me the way you'd thank someone for shutting a window: sincerely, briefly, already thinking about the next draft.",
+		"Their thanks were real. Small and exact, like the right key.",
+		"I've learned to hear the thanks inside the business words. 'Received' means thank you. 'Received well' means rather more.",
+	},
+	["und.quest_complete.w26.nod.029"] = {
+		"You've a fine way with silence. I mean that as praise.",
+		"Not one wasted word. I could learn from you.",
+		"So brief. Don't change it on my account.",
+	},
+	["und.quest_complete.w26.nod.030"] = {
+		"Someone pushed a stool toward me while the reward was counted. Nobody else at that desk would ever need one. I sat, and took it as the kindness it was.",
+		"A seat was offered me, which no one dead would want. Somebody here remembers that the living get tired. I sat, to be polite.",
+	},
+	["und.quest_complete.w26.onward.001"] = {
+		"First the bank, to put this somewhere safe. Then the auction house, to look at things I can't afford. That's my idea of a reward.",
+		"Bank first, then a slow walk past the auction boards, then wherever my feet decide. It's the closest thing this city offers to a holiday.",
+	},
+	["und.quest_complete.w26.onward.002"] = {
+		"sets off toward the bank at a brisk, purposeful walk that has slowed to an amble by the second bridge.",
+		"heads for the outer ring meaning to go straight to the bank, and within a dozen paces is drawn aside by a cobbler's stall.",
+	},
+	["und.quest_complete.w26.onward.003"] = {
+		"I could take another job. I could also sit on that bench and look at the wall. The wall is winning.",
+		"There's surely more work waiting on some desk nearby. There's also a bench, empty, right there. I know which one I'm choosing.",
+		"Somebody, somewhere in these rings, has another task with my name on it. It can wait while I admire this pillar.",
+	},
+	["und.quest_complete.w26.onward.004"] = {
+		"The inn. Then everything else.",
+		"First a seat at the inn. The rest of the world can queue.",
+		"Inn first. Thinking later.",
+	},
+	["und.quest_complete.w26.onward.005"] = {
+		"sits down on a stone step at the edge of the walkway and stretches out {g:his|her} legs, in nobody's way and in no hurry.",
+		"lowers {g:himself|herself} onto a ledge by a pillar and rolls one stiff ankle, then the other.",
+		"finds a step out of the traffic and sits, elbows on knees, letting the city pass at eye level for a while.",
+	},
+	["und.quest_complete.w26.onward.006"] = {
+		"My feet have plenty to say about these ramps. I'll sit down and let them say it.",
+		"My knees would like a word about all this climbing. I'll listen, as soon as I find a bench.",
+	},
+	["und.quest_complete.w26.onward.007"] = {
+		"Near the bank stands a mailbox. I could write to someone. I could also not, and enjoy having nobody to report to.",
+		"I might send a letter from the mailbox by the bank. Or I might just stand next to it, enjoying owing nobody a report.",
+	},
+	["und.quest_complete.w26.onward.008"] = {
+		"Next job can wait. My boots can't.",
+		"Whatever's next, it waits until I've found a chair.",
+		"More work? Later. My feet have filed a complaint.",
+	},
+	["und.quest_complete.w26.onward.009"] = {
+		"drifts toward the auction house and stands at the back of the small crowd there, only looking, the pay still untouched.",
+		"joins the idlers at the edge of the auction floor, hands clasped behind the back, enjoying the prices from a safe distance.",
+	},
+	["und.quest_complete.w26.onward.010"] = {
+		"Somewhere on this ring is a trainer who'd be glad of my coin. Somewhere else is a quiet corner. The corner has never once asked me to practice.",
+		"I should see a trainer while I'm in the city. I should do a great many things. The quiet corner by that pillar is closer than any of them.",
+	},
+	["und.quest_complete.w26.onward.011"] = {
+		"The trouble with being paid is that now I have to decide what for. I liked it better when the job did the deciding.",
+		"A job tells my hands what to do. Pay doesn't; it just sits there, waiting for me to have a plan.",
+	},
+	["und.quest_complete.w26.onward.012"] = {
+		"Where's the quietest corner of this city? Asking for my feet.",
+		"Anybody know a corner down here where nobody needs anything? I'd pay. Slightly.",
+		"Is there a ledge anywhere down here that isn't somebody's post? I'll take it.",
+	},
+	["und.quest_complete.w26.onward.013"] = {
+		"rubs the back of {g:his|her} neck with one hand and rolls {g:his|her} shoulders until something gives.",
+		"works a knot out of one shoulder with the heel of a hand, eyes half shut.",
+		"stretches both arms overhead until the joints complain, then lets them drop with a satisfied grunt.",
+	},
+	["und.quest_complete.w26.onward.014"] = {
+		"Tired, but the good kind: the kind that goes with a finished thing rather than a waiting one.",
+		"Weariness after a job is a different animal from weariness during one. This kind lets me sit down.",
+	},
+	["und.quest_complete.w26.onward.015"] = {
+		"The inn has a fire, of sorts, and a chair that doesn't wobble if you sit on the left side. That's where I'm going.",
+		"I know a chair at the inn that only wobbles if you lean right. I'm going to go and lean left on it for a good while.",
+	},
+	["und.quest_complete.w26.onward.016"] = {
+		"takes a scrap of paper from a pocket, crosses something off with a thumbnail, and regards what is left with a faint grimace.",
+		"pulls out a creased list, scores one line through with a fingernail, and frowns at the lines still below it.",
+		"unfolds a crumpled note, reads it twice, and folds it away again, deciding that whatever it says can keep.",
+	},
+	["und.quest_complete.w26.onward.017"] = {
+		"The next task on my list is surely waiting somewhere else. I'll give it time to miss me.",
+		"Whatever comes next can learn patience from the Forsaken. I'm in no hurry to meet it.",
+	},
+	["und.quest_complete.w26.onward.018"] = {
+		"Too many low arches for horns like mine. I'll find somewhere with a high ceiling and stand in it for a while, just to unbend.",
+		"Every arch down here was built for someone shorter. My neck paid for this job too; next I'm finding a tall room to stand up straight in.",
+	},
+	["und.quest_complete.w26.onward.019"] = {
+		"makes for the inn, stops halfway, considers the auction house, and in the end goes neither way, choosing a quiet stretch of wall to lean on.",
+		"hesitates between the bank and the inn so long that two passers-by have to change course.",
+	},
+	["und.quest_complete.w26.onward.020"] = {
+		"Next I mend what needs mending: a strap, a buckle, a frayed seam. Small jobs for my own hands, for once.",
+		"A frayed strap, a loose buckle: my own small repairs come next. Nobody pays for these, and nobody hurries me either.",
+	},
+	["und.quest_complete.w26.onward.021"] = {
+		"That's that. Now somebody point me at something that isn't a job.",
+		"Is there anything to do in this city that isn't work? Asking honestly.",
+		"Finished. Now, what does one do here for fun? Don't answer that.",
+	},
+	["und.quest_complete.w26.onward.022"] = {
+		"I'm going to walk one full ring for no reason at all. Not to deliver, not to find anyone. Just to see the city without a task blinkering me.",
+		"One loop of the ring with nothing to find and nothing to carry. I've never seen this city that way. I want to know what it looks like.",
+	},
+	["und.quest_complete.w26.onward.023"] = {
+		"settles onto a bench among other Forsaken at rest, and sits as they do: perfectly still, a figure of patient stone.",
+		"sits down among the resting dead along the ring and goes as still as they are, without the least effort.",
+	},
+	["und.quest_complete.w26.onward.024"] = {
+		"A brazier near the inn gives off a little real heat. A few minutes with my hands over it, and I've earned every one.",
+		"My fingers are stiff from the chill of these vaults. Next stop: the nearest brazier, and I'm not sharing.",
+	},
+	["und.quest_complete.w26.onward.025"] = {
+		"slows to read the painted signs over the shopfronts one by one, the way one only does with nowhere to be.",
+		"lingers at each doorway along the ring, reading the signs, idle in a way the work did not allow.",
+	},
+	["und.quest_complete.w26.onward.026"] = {
+		"The lifts are right over there, and the whole world is up them. I'm going to stand here a moment longer first.",
+		"Up those lifts there's more work, more road, more of everything. Down here, for a moment, there's just me and a wall.",
+	},
+	["und.quest_complete.w26.onward.027"] = {
+		"squints along the curving walkway toward the inn's lantern, measuring the distance against the ache in {g:his|her} legs.",
+		"eyes the long curve to the inn, then the shorter one to a bench, and lets the legs settle the matter.",
+	},
+	["und.quest_complete.w26.paid.001"] = {
+		"Exactly what we agreed. Anything more would have made me suspicious.",
+		"That's the sum we named. Good. Generosity down here would worry me.",
+	},
+	["und.quest_complete.w26.paid.002"] = {
+		"I checked the reward before I left the counter. Not from distrust; the giver watched me check, and seemed to approve.",
+		"I looked the payment over right there, in front of them. They nodded at that, as if counting were the polite thing and pocketing it unseen the rude one.",
+	},
+	["und.quest_complete.w26.paid.003"] = {
+		"Ah. Paid in the local currency: coin and silence.",
+		"Coin and not a word over. The usual rate, then.",
+	},
+	["und.quest_complete.w26.paid.004"] = {
+		"is offered the reward and, when {g:he|she} hesitates, the giver pushes it a finger's width closer, no more.",
+		"pauses over the reward a moment too long, and it is nudged a little nearer, patiently, by the corner of a ledger.",
+	},
+	["und.quest_complete.w26.paid.005"] = {
+		"I said 'thank you' out of habit, and it rang wrong in the hush, too bright, like a dropped spoon. I'd say it the same way twice, though.",
+		"My thanks came out louder than I meant. Down here that happens to any voice not trained to the vaults. They pretended not to notice, which was kind.",
+	},
+	["und.quest_complete.w26.paid.006"] = {
+		"Paid in full. Let's both remember it that way.",
+		"Settled, and settled fairly. I'll say so to anyone who asks.",
+	},
+	["und.quest_complete.w26.paid.007"] = {
+		"receives the reward tied up in a strip of old banner, the faded edge of some Lordaeron color still showing at the knot.",
+		"is handed a bundle wrapped in a scrap of old pennant, its colors faded past naming, and turns it over once before accepting it.",
+	},
+	["und.quest_complete.w26.paid.008"] = {
+		"I took the reward with fingers that no longer feel its weight. So I counted it by sight instead. Habits change when the body does.",
+		"My fingers don't tell me how heavy a purse is anymore. I judged it by eye and trusted the giver. We're all learning new ways to count.",
+	},
+	["und.quest_complete.w26.paid.009"] = {
+		"Generous. For down here. Elsewhere I'd call it modest, but elsewhere isn't paying.",
+		"A fair sum. Not a grand one. Grand would look out of place in this light.",
+	},
+	["und.quest_complete.w26.paid.010"] = {
+		"collects the reward through a narrow slot in an iron grille, the gap barely wide enough, the clerk's eyes the only thing visible behind it.",
+		"is paid through a hatch in a barred window: the reward comes out on a wooden paddle and the hatch shuts again with a clack.",
+	},
+	["und.quest_complete.w26.paid.011"] = {
+		"I asked what it would be used for. The giver simply went on holding out the reward until I took it, which was answer enough.",
+		"One question, I allowed myself. The reply was the reward, held out a little further. I took the hint along with the pay.",
+	},
+	["und.quest_complete.w26.paid.012"] = {
+		"Hand it here. My arms are tired, but not that tired.",
+		"Over it comes. Gently, if you can; I've done all my lifting for a while.",
+	},
+	["und.quest_complete.w26.paid.013"] = {
+		"is made to hold the reward up to the lamp and agree, aloud, that it is undamaged before the giver will let the matter close.",
+		"is required to say, in so many words, that the reward is whole and as promised; only then is the book shut.",
+	},
+	["und.quest_complete.w26.paid.014"] = {
+		"The reward is useful. I keep waiting for the catch. In this city the catch is usually that there isn't one, and that's unsettling in itself.",
+		"Honest pay, no strings. I looked for the strings twice. Undercity is very hard to trust when it's being fair.",
+	},
+	["und.quest_complete.w26.paid.015"] = {
+		"Horde business, done the Horde's way. My thanks to your queen's people.",
+		"Between allies: fair pay, and well met.",
+	},
+	["und.quest_complete.w26.paid.016"] = {
+		"The Earth Mother teaches that what is taken should be repaid. These folk have forgotten much, but not that. On that much ground I can stand beside them.",
+		"Among the tauren a finished task earns a story by the fire. Down here it earned a fair price and a nod. Different songs, the same respect.",
+	},
+	["und.quest_complete.w26.paid.017"] = {
+		"has barely lifted the reward when a rag passes over the spot where it lay, and the counter is ready for whoever comes next.",
+		"sees the counter wiped down behind the reward even as it is taken, as though the exchange had left a mark that wanted removing.",
+	},
+	["und.quest_complete.w26.paid.018"] = {
+		"There was someone waiting behind me with work of their own, perfectly patient, perfectly silent. I took my reward faster than I wanted to.",
+		"A hooded figure stood behind me the whole time, not fidgeting, not sighing. That kind of patience hurries you more than any shove.",
+		"Behind me, the next in line waited without shifting a foot. I hurried anyway, though nobody asked me to.",
+	},
+	["und.quest_complete.w26.paid.019"] = {
+		"I won't ask what it cost you to set this aside. Thank you for it.",
+		"This came out of somebody's stores, I know. I'll put it to good use.",
+	},
+	["und.quest_complete.w26.paid.020"] = {
+		"listens to the closing words of the business spoken in a fixed form: the same words, by the giver's tone, said to everyone who has ever stood at that desk.",
+		"hears the matter declared closed in a set phrase worn smooth with use, and catches in it the cadence of an old Lordaeron court.",
+	},
+	["und.quest_complete.w26.paid.021"] = {
+		"My arms only noticed what they'd been carrying when it left them. The reward weighs less, and I'm grateful for the difference.",
+		"Setting the work down on that counter felt better than being paid for it. The pay was fine. The setting down was better.",
+	},
+	["und.quest_complete.w26.paid.022"] = {
+		"That's it? No trumpets? Fine by me; I hate trumpets.",
+		"No fanfare. Good. It would only echo.",
+	},
+	["und.quest_complete.w26.paid.023"] = {
+		"The giver kept a polite distance from my side of the desk, as if a living body's warmth were a draft to be careful of. I stepped back a little to make it easier.",
+		"I noticed them leaning away, just slightly, from the living heat of me. Not rude. Considerate, almost. I took the reward and gave them their room.",
+	},
+	["und.quest_complete.w26.paid.024"] = {
+		"gets the reward, then is stopped with a raised finger while one small coin is taken back: an overpayment, corrected without apology.",
+		"watches one stray copper retrieved from the pile at the last instant, the giver's accounts plainly mattering more than appearances.",
+		"is short a copper for one moment, then exactly right, as the giver finds the missing piece in a cuff and adds it with grave precision.",
+	},
+	["und.quest_complete.w26.paid.025"] = {
+		"I heard myself say 'all in order, thank you' in a dry, flat voice I didn't know I had. The city's accent gets into you at the counter first.",
+		"My thanks came out clipped and level, just like theirs. A few turn-ins down here and you start to talk like the desk.",
+	},
+	["und.quest_complete.w26.quietpay.001"] = {
+		"I'm going to buy something useless with part of this. Not much. Just enough to prove the pay is mine and not the job's.",
+		"A small, foolish purchase: that's my rule once a job is done. A ribbon, a trinket, a pretty bottle. Proof that I'm more than the work.",
+		"Some of this goes on nonsense, on principle. The rest can be sensible. The nonsense comes first.",
+	},
+	["und.quest_complete.w26.quietpay.002"] = {
+		"stops at a stall and buys a small thing of no use at all, turning it over in {g:his|her} fingers with evident satisfaction.",
+		"spends a single coin on a trinket from a tray, and pockets it with the care others give to treasure.",
+		"buys a small carved button of dark wood from a tray of oddments and tucks it away, smiling a little at nothing.",
+	},
+	["und.quest_complete.w26.quietpay.003"] = {
+		"The best part of a job isn't the pay. It's the walk just after, when nobody needs anything from me and every turning is optional.",
+		"Fine pay. The real wage is the walk, with my hands loose and my head empty.",
+	},
+	["und.quest_complete.w26.quietpay.004"] = {
+		"I'm treating myself. Don't ask to what; I haven't decided.",
+		"Something nice for me, I think. Undercity permitting.",
+		"A small treat is owed. I'm the one who owes it, and I pay my debts.",
+	},
+	["und.quest_complete.w26.quietpay.005"] = {
+		"I'll take a cup at the inn and hold it longer than I need to. The holding is the reward.",
+		"A cup from the innkeeper, cradled, barely touched. Some rewards are mostly about having something in your hands that isn't work.",
+	},
+	["und.quest_complete.w26.quietpay.006"] = {
+		"I keep touching the pocket where the pay sits. Not from fear of thieves. It's just nice to have something to show for it, even only to myself.",
+		"Every few steps my hand finds the pay again through the cloth. It isn't greed. It's just good to have proof.",
+	},
+	["und.quest_complete.w26.quietpay.007"] = {
+		"stops at a glassware stall, lets the merchant show {g:him|her} a dozen tiny bottles, buys none, and leaves looking pleased anyway.",
+		"spends a while admiring a merchant's tray of colored vials without buying a thing, which the merchant seems to have expected.",
+	},
+	["und.quest_complete.w26.quietpay.008"] = {
+		"In this city a reward is a reward; nobody wraps it in speeches. I'll do the wrapping myself, in a quiet corner with my boots off.",
+		"Nobody here dresses up the pay. I'll see to that myself: boots off, back to a wall, nothing to do.",
+	},
+	["und.quest_complete.w26.quietpay.009"] = {
+		"A small celebration's in order. Very small. I don't want to alarm anyone.",
+		"I'm celebrating. Quietly. This city would object to the other kind.",
+		"Consider this my parade. It's me, walking slightly faster.",
+	},
+	["und.quest_complete.w26.quietpay.010"] = {
+		"The pay is the smaller half. The bigger half is knowing I said I'd do it and then did. Nobody can auction that.",
+		"Coin gets spent. A kept word doesn't; it just stays, and I like that it stays.",
+	},
+	["und.quest_complete.w26.quietpay.011"] = {
+		"finds a niche in the wall just wide enough to sit in and folds into it, out of the traffic, with the look of someone content.",
+		"tucks {g:himself|herself} into an empty alcove off the walkway, out of everyone's path, and stays there a while with nothing to do.",
+	},
+	["und.quest_complete.w26.quietpay.012"] = {
+		"In Durotar a job done earns a cup of grog and a shout. Here I'll settle for the grog, if I can find any, and do the shouting in my head.",
+		"In Orgrimmar this would earn a roar and a round. Down here I'll buy my own round and keep the roar to myself.",
+	},
+	["und.quest_complete.w26.quietpay.013"] = {
+		"Something small for me: a new pair of laces. That's all. It feels absurdly like a prize.",
+		"New bootlaces from a stall on the ring. I didn't need them. I wanted to buy something nobody had asked me to.",
+	},
+	["und.quest_complete.w26.quietpay.014"] = {
+		"Pay in my pocket and nobody waiting on me. Best two facts in the world.",
+		"Paid, and free of errands. I'd take those two in either order.",
+		"Paid up, and spoken for by nobody. Lovely.",
+	},
+	["und.quest_complete.w26.quietpay.015"] = {
+		"I'll set a little of this aside for no reason, in a pouch of its own. Sooner or later I'll forget why and find it, and it'll feel like being paid twice.",
+		"Part of every reward goes into a pouch I never open. Eventually it will surprise me. That's the plan.",
+	},
+	["und.quest_complete.w26.quietpay.016"] = {
+		"stops at a merchant's table to haggle over something small, wins by a single copper, and walks off with an absurd air of triumph.",
+		"talks a stallholder down by one copper over a trifle, and leaves as though a battle had been won.",
+	},
+	["und.quest_complete.w26.quietpay.017"] = {
+		"For a little while the pay stays whole. Spent, it's only things. Unspent, it's still the job, finished.",
+		"I won't touch it for a bit. While it's whole it still feels like the work itself, done and solid in my pocket.",
+	},
+	["und.quest_complete.w26.quietpay.018"] = {
+		"takes off one boot on a step at the side of the walkway, shakes out a pebble, and pulls it back on with the slow care of someone who has earned it.",
+		"sits to empty a stone from a boot, and takes far longer over it than the stone requires.",
+	},
+	["und.quest_complete.w26.quietpay.019"] = {
+		"My reward to myself is simple: stand still and let the city move around me.",
+		"Small luxury: being the one thing on this ring that isn't going anywhere.",
+	},
+	["und.quest_complete.w26.quietpay.020"] = {
+		"That pays for my next pair of boots. Or half of them. A good heel, anyway.",
+		"There's my new cloak. Well, the hem of it.",
+	},
+	["und.quest_complete.w26.quietpay.021"] = {
+		"There's a pleasure in being paid by people who don't pretend. The pay is honest; I can enjoy it without owing anyone a smile.",
+		"No forced cheer, no flattery: just the pay. It's easier to enjoy a reward nobody tried to sweeten.",
+	},
+	["und.quest_complete.w26.quietpay.022"] = {
+		"hums a few tuneless notes along the ring, then stops, a little embarrassed, when the vault hands them back.",
+		"allows {g:himself|herself} three hummed notes of some tune before the stillness of the ring shames them into silence.",
+	},
+	["und.quest_complete.w26.quietpay.023"] = {
+		"The reward I like best is the one nobody hands me: a little stretch of time that belongs to no one else.",
+		"Nobody hands it over at a counter, but it's the part of the pay I value most: a few minutes nobody has claimed.",
+	},
+	["und.quest_complete.w26.quietpay.024"] = {
+		"I've earned a sit. And I intend to collect.",
+		"Somebody owes me a chair. Me, I think. I'm collecting.",
+	},
+	["und.quest_complete.w26.quietpay.025"] = {
+		"I don't tire as the living do, but after work a stiffness settles in the joints the apothecaries mended. A slow turn of the ring loosens it. That's my reward.",
+		"My joints creak where the stitching is oldest. A turn around the ring and a long sit will quiet them. I ask nothing more.",
+	},
+	["und.quest_complete.w26.quietpay.026"] = {
+		"buys a paper twist of something sweet-smelling from a peddler, holds it close a moment, and tucks it away unopened, an indulgence left unexplained.",
+		"pays a peddler for a small sprig of dried herbs, holds it to {g:his|her} face for a moment, and smiles faintly.",
+	},
+	["und.quest_complete.w26.quietpay.027"] = {
+		"I'm allowed to be pleased with myself for the length of one ring. Then it's back to being sensible.",
+		"One full ring of smugness, that's the ration. I intend to walk slowly.",
+	},
+	["und.quest_complete.w26.receipt.001"] = {
+		"waits while the reward is unwrapped from a square of oilcloth, checked against a slip of paper, and wrapped up again before it is passed across.",
+		"watches the payment come out of a locked tin: two turns of a small key, and the tin set back exactly where it stood.",
+	},
+	["und.quest_complete.w26.receipt.002"] = {
+		"Before they'd take it, I had to repeat what I'd been sent for, word for word. Proof I understood the job, I suppose. Or proof I'm not somebody else.",
+		"Before the reward came out, I had to say the task back to them, like a pupil reciting a lesson. I passed, apparently.",
+	},
+	["und.quest_complete.w26.receipt.003"] = {
+		"Count it in front of me, if you like. I'd rather we both knew.",
+		"Go on, check it over. I'll wait; in your place I'd do the same.",
+	},
+	["und.quest_complete.w26.receipt.004"] = {
+		"is paid by the light of a single candle stub, which the giver pinches out the moment the business is done.",
+		"stands by while a candle is lit for no other purpose than to read the proof by, and snuffed between two dry fingers once it has been read.",
+	},
+	["und.quest_complete.w26.receipt.005"] = {
+		"My reward came wrapped in a page of an old almanac: dates for sowing, dates for fairs, a kingdom's whole calendar. Nobody here sows anything now. The paper still has its uses.",
+		"Wrapped in a torn leaf of some Lordaeron almanac, the payment. Sowing dates for fields long gone to weeds. I read them twice before folding it away.",
+	},
+	["und.quest_complete.w26.receipt.006"] = {
+		"is asked to step back from the counter a pace before the reward is set down, then forward a pace to collect it: a small dance the giver seems to insist on.",
+		"is waved back, then beckoned forward; the reward goes down on the wood only when nobody is leaning on it.",
+	},
+	["und.quest_complete.w26.receipt.007"] = {
+		"Exact. Not a copper over, not a copper short. I've been overpaid in other cities and liked it less.",
+		"The sum matched the promise to the last copper. There's something restful in being paid by people who never round up.",
+	},
+	["und.quest_complete.w26.receipt.008"] = {
+		"slides the proof of the work across, and it is turned face down at once, as though even the counter should not read it.",
+		"sets down what was asked for and sees it covered with a cloth before anyone else on the walkway can get a look.",
+	},
+	["und.quest_complete.w26.receipt.009"] = {
+		"No, don't wrap it. I'll carry it as it is. People should see that somebody got paid.",
+		"Leave it unwrapped. Let the whole ring see a job paid for.",
+	},
+	["und.quest_complete.w26.receipt.010"] = {
+		"The tauren envoy pressed the reward on me with both hands, as if it were a gift and not a wage. Out of place down here, that kindness. I kept it anyway.",
+		"A tauren paid me, slow and grave, with a little bow of the horns that nearly took a lantern down. Nobody else in this city bows like that.",
+		"Of everyone who has paid me in this city, the tauren held on longest: a wage handed over like a gift. It didn't belong down here. I didn't mind.",
+	},
+	["und.quest_complete.w26.receipt.011"] = {
+		"is paid by a Deathguard officer who will not sit for it, counting the reward out standing, as if a chair were a weakness.",
+		"takes the reward from a Deathguard officer upright behind the table, back straight, the empty chair pushed neatly in.",
+		"accepts the payment from an officer of the Deathguard who rises to hand it over and sits again the instant it leaves the gauntlet.",
+	},
+	["und.quest_complete.w26.receipt.012"] = {
+		"The mage never touched the reward. It slid across the desk to me on its own, with a faint violet shimmer, and the mage was already reading.",
+		"No hand passed me anything. The reward drifted over the table at the flick of a finger and stopped at my edge of it. Mages: too busy even to lean.",
+	},
+	["und.quest_complete.w26.receipt.013"] = {
+		"No, I won't sell it straight back to you at a discount. Nice try, though.",
+		"Kind of you to offer to buy it back on the spot. At half, I notice. I'll keep it.",
+	},
+	["und.quest_complete.w26.receipt.014"] = {
+		"is asked to put the delivery down on a square of slate, not on the wood, and to take the reward from a dish on the far side, never from a hand.",
+		"follows a curt gesture: the work onto the slate, the reward out of the dish, and nothing at all passed hand to hand across the apothecary's bench.",
+	},
+	["und.quest_complete.w26.receipt.015"] = {
+		"The dark ranger set the reward down and stepped back from it, a full pace, the way you back off from a snare you've just laid. I took it anyway.",
+		"The ranger left the payment on the table between us and drew back before I could reach. Old habits of the woods, maybe, in a city without a single tree.",
+	},
+	["und.quest_complete.w26.receipt.016"] = {
+		"Is that all of it, or is there a second half you're keeping back for luck?",
+		"All of it? Then we're square, and I won't make you count it twice.",
+	},
+	["und.quest_complete.w26.receipt.017"] = {
+		"receives the reward together with a paper slip explaining, in four numbered points, how it is not to be used.",
+		"is handed the reward with a note of instructions pinned to it, so short and so stern it reads like a sentence passed in court.",
+	},
+	["und.quest_complete.w26.receipt.018"] = {
+		"The little box my reward came in still had a name burned into the lid, half sanded away. Not the giver's, I think. Somebody's, once.",
+		"Someone had tried to scrape a house name off the casket my pay came in. They had nearly managed it. I didn't try to read the rest.",
+	},
+	["und.quest_complete.w26.receipt.019"] = {
+		"Thank you. I know it's not the custom here to say it back, so I'll say it for both of us.",
+		"Thanks. No, you needn't answer. I'll carry both halves of it.",
+	},
+	["und.quest_complete.w26.receipt.020"] = {
+		"gets the reward from an orc envoy who slaps it down with a grunt, then, glancing round at the hushed walkway, finishes the thanks at half volume.",
+		"hears an orc's thanks begin at a war-camp bellow and sink to a mutter halfway through, as the vaults throw it back far too loud.",
+	},
+	["und.quest_complete.w26.receipt.021"] = {
+		"There was a moment when neither of us knew who should let go first. The dead are patient; I let go.",
+		"For an instant we both held the reward, each waiting on the other. I gave way. Nobody wins a contest of patience in this city.",
+	},
+	["und.quest_complete.w26.receipt.022"] = {
+		"accepts the reward off a dented pewter tray held out at arm's length, like a dish offered to a guest not quite trusted with the table.",
+		"is offered the reward on a small tray, the arm holding it fully extended, and takes it with the odd sense of being served at dinner.",
+	},
+	["und.quest_complete.w26.receipt.023"] = {
+		"I'd rehearsed something modest to say when they thanked me. I'll save it. It keeps well, like everything down here.",
+		"I had a gracious little answer ready in case of praise. It's still folded in my pocket, unused.",
+	},
+	["und.quest_complete.w26.receipt.024"] = {
+		"The clerk asked whether I wanted the reward now or held for me. Held where? I didn't care to learn which vault.",
+		"They offered to keep my reward safe until I wanted it. In this city, safe has too many meanings. I took it now.",
+		"'Shall it be held for you?' Held by whom, in what, for how long? I said now, please, and meant every word.",
+	},
+	["und.quest_complete.w26.receipt.025"] = {
+		"is compared, feature by feature, against a few lines of description on a card before the reward is released.",
+		"waits while a clerk reads a short description off a card, looks up, reads it again, and at last seems satisfied {g:he|she} is who {g:he|she} claims to be.",
+		"stands to be checked against a written description, the clerk's eyes going from the card to {g:his|her} face three times.",
+	},
+	["und.quest_complete.w26.receipt.026"] = {
+		"I was made to wait while they finished writing a sentence about something else entirely. A long sentence. Then the reward, as if no time had passed.",
+		"They held up one finger, finished a line of their own, set the full stop, and only then looked at me. Priorities, written in ink.",
+		"The pen didn't stop for me. It finished its sentence, its full stop, its little flourish, and then there was room for my reward.",
+	},
+	["und.quest_complete.w26.receipt.027"] = {
+		"You've dealt fairly with me. I'll remember which counter.",
+		"Fair dealing. I'll come back to this counter before any other.",
+	},
+	["und.quest_complete.w26.receipt.028"] = {
+		"Leave it on the wood. I'll take it from there.",
+		"Set it down; I'll pick it up. That seems to be the custom.",
+		"Just put it on the counter. No need to hand it to me.",
+	},
+	["und.quest_complete.w26.receipt.029"] = {
+		"On the corner of the desk, under a little glass bell, sat a pressed flower from the world above, long gone brown. Nobody here keeps things without reason. I looked at it the whole time I was being paid.",
+		"A dried flower under glass at the giver's elbow, brown as tea. I took my reward and asked nothing, but I'll remember the flower longer than the reward.",
+	},
+	["und.quest_complete.w26.receipt.030"] = {
+		"The reward came tied with a knot I didn't know, flat and tight and impossible to undo with one hand. I'll learn it. Everything here is tied to stay tied.",
+		"A flat, hard knot on the bundle, the kind a gravedigger might use. I picked at it all through the thanks and never got it loose.",
+	},
+	["und.quest_complete.w26.weighing.001"] = {
+		"I keep weighing it: a small thing to me, maybe a large one to them. Or the other way round. The dead are hard to read.",
+		"To me it was a job. To them it might be a real step forward, or a footnote. Nobody here tells you which.",
+	},
+	["und.quest_complete.w26.weighing.002"] = {
+		"Whom did that serve? The city, the Dark Lady, some apothecary with a grudge? Up the ramp the question still walks beside me.",
+		"Every job here passes through so many hands before it reaches its purpose that I can't see the end of it. I tell myself that's normal. I tell myself twice.",
+		"Clean pay, as far as it goes. I'm less sure about the hands it passes through next, and the ones after those.",
+	},
+	["und.quest_complete.w26.weighing.003"] = {
+		"Hope that was for the right side. Whichever one that is down here.",
+		"I'd like to believe that helped the right people. I'd like a lot of things.",
+		"I'll choose to believe it was for something good. Choosing is allowed here, I'm told.",
+	},
+	["und.quest_complete.w26.weighing.004"] = {
+		"We are few, and the Scarlet Crusade burns whatever it catches. A finished task is a wall made a little thicker. I don't need the thanks; I need the wall.",
+		"Every errand done for this city is one less weakness the living can use against us. That's the only reward I really count.",
+	},
+	["und.quest_complete.w26.weighing.005"] = {
+		"The pay is fair. The question is whether I am, for taking it without asking more.",
+		"Fair pay for a job I didn't fully understand. I've struck worse bargains, and walked away with a cleaner conscience.",
+	},
+	["und.quest_complete.w26.weighing.006"] = {
+		"stops in the middle of the walkway, frowns at nothing, and seems to turn the finished business over once more before walking on.",
+		"pauses mid-stride as if weighing something in one palm, then shakes {g:his|her} head slightly and goes on.",
+		"slows, lips pressed thin, plainly running back over the business just closed, then lets it go with a small shrug.",
+	},
+	["und.quest_complete.w26.weighing.007"] = {
+		"The worth of a job in this city is never in the pay. It's in what the Deathguard can stop worrying about, and what the apothecaries can start on.",
+		"I do the sums as I walk: some pay for me, one worry fewer for someone on a wall I'll never stand on, one more line for a clerk. Small sums. Somebody here adds them all up.",
+	},
+	["und.quest_complete.w26.weighing.008"] = {
+		"If whoever's behind this is pleased, I'd like to know why. If they're not, I'd like to know that too. I'll know neither.",
+		"Down here, a pleased silence and a disappointed one sound exactly alike. I walk on without knowing which I got.",
+	},
+	["und.quest_complete.w26.weighing.009"] = {
+		"Worth it? Ask me after I've spent the pay.",
+		"Was it worth it? I'll tell you once I know what it was for.",
+		"Worth the walk? The pay says yes. My knees abstain.",
+	},
+	["und.quest_complete.w26.weighing.010"] = {
+		"I'm among the living and they aren't, and still I just did their work and took their pay like any hired hand. The strangest part is how little strange it felt.",
+		"A living pair of hands, working for the dead, paid in the same coin as anyone else. I expected it to trouble me more.",
+	},
+	["und.quest_complete.w26.weighing.011"] = {
+		"The Horde will never hear of this job. Not Orgrimmar, not Thunder Bluff. And still, in the balance between those cities and this one, a grain has shifted.",
+		"Nobody will sing it in Orgrimmar or tell it in Thunder Bluff. But the Horde is a pair of scales, and I just set a grain on this city's side.",
+		"It's a small weight, but the pact between the Forsaken and the rest of the Horde is made of small weights. This one I set myself.",
+	},
+	["und.quest_complete.w26.weighing.012"] = {
+		"There's a pride that comes from doing a thing well for people who will never praise it. I can't say it's a healthy kind. I'm keeping it anyway.",
+		"Pride without an audience is a quiet, stubborn thing. This city is full of it, and I seem to be catching it.",
+	},
+	["und.quest_complete.w26.weighing.013"] = {
+		"looks back once toward the counter, a short, unreadable look, as if a question had come too late to be asked.",
+		"glances back over a shoulder, then away, a question plainly left unasked.",
+	},
+	["und.quest_complete.w26.weighing.014"] = {
+		"Elsewhere a job like this earns a slap on the back. Here it earns a silence, and I'm starting to think the silence is the heavier coin.",
+		"A slap on the back is gone in a moment. The silence this city gives instead stays with me for a whole ring.",
+	},
+	["und.quest_complete.w26.weighing.015"] = {
+		"I'll never know if it worked. That's the price of working for a city that keeps its secrets under glass.",
+		"Whether it worked, whether it mattered: those answers stay in the city's cellars, behind doors nobody will ask me through.",
+	},
+	["und.quest_complete.w26.weighing.016"] = {
+		"I did what was asked. What it's used for sits on their conscience, not mine. I think.",
+		"My part's clean. Theirs, I couldn't say.",
+		"I did the job. The rest is on whoever ordered it.",
+	},
+	["und.quest_complete.w26.weighing.017"] = {
+		"The Forsaken have no surplus of anything: allies, time, patience with the living. A finished job is one of the few things they can always use.",
+		"This city runs short of almost everything but need. I've just filled a sliver of it.",
+	},
+	["und.quest_complete.w26.weighing.018"] = {
+		"Who did I really work for? The clerk, the Deathguard, the Dark Lady, the city itself? Probably all of them, at different distances, like rings around the same deep center.",
+		"My work went into the outer ring and will roll inward, hand to hand, toward a center I'll never see. That's the shape of this city.",
+	},
+	["und.quest_complete.w26.weighing.019"] = {
+		"takes up the walk again at a slower pace than before, as though the finished work had left something else behind to carry.",
+		"goes off unhurried, shoulders oddly heavier for someone who has just set a burden down.",
+	},
+	["und.quest_complete.w26.weighing.020"] = {
+		"I'd decided to stop wondering what these jobs are for. Ten paces out and I'm wondering.",
+		"Every time, the same promise: no questions. Every time, the questions start before I reach the next arch.",
+	},
+	["und.quest_complete.w26.weighing.021"] = {
+		"It's a decent feeling, being useful. Down here it comes with a small shadow attached: useful to what, exactly?",
+		"Being useful ought to feel simpler than this. In this city it always comes with a footnote.",
+	},
+	["und.quest_complete.w26.weighing.022"] = {
+		"That'll help somebody. I'd just like to know who.",
+		"Someone down here is better off now. I hope they deserve it.",
+		"Good. With luck, whoever it helps is someone I'd like.",
+	},
+	["und.quest_complete.w26.weighing.023"] = {
+		"The work weighs nothing now; it's left my hands. What I think about it weighs a little, and that part I get to keep.",
+		"A job is light once it's gone. The thinking about it is the part I carry out with me.",
+	},
+	["und.quest_complete.w26.weighing.024"] = {
+		"The Darkspear elders say a favor done for the dead gets paid back slow, but it gets paid. These dead pay at once. I don't know what to make of that.",
+		"A favor for the dead, an elder of my tribe would say, comes back to you in strange coin. This one came back in ordinary coin, which is stranger.",
+	},
+	["und.quest_complete.w26.weighing.025"] = {
+		"I wonder if the one who asked even knows what it's for. Down here, orders come from further down.",
+		"Maybe the one who paid me doesn't know either. In this city everybody takes instructions from a ring further in.",
+	},
+	["und.quest_complete.w26.weighing.026"] = {
+		"walks past a crate marked for the Royal Apothecary Society and slows, as though suddenly wondering what it holds and whom it was meant for.",
+		"slows beside a sealed crate waiting on the walkway, considers it with a new and uneasy interest, and moves on.",
+	},
+	["und.quest_complete.w26.weighing.027"] = {
+		"Put that down as a favor to the Horde. Somebody ought to keep score.",
+		"One for the Horde, I suppose. Or for whoever's counting.",
+		"Tell whoever keeps the Horde's ledger: one more from this city.",
+	},
+	["und.quest_complete.w26.weighing.028"] = {
+		"In some corner of this city my small job joins a hundred others nobody will ever list together. No monument, then; only a city that keeps working.",
+		"There'll be no statue for any of this. The city itself is the monument: it works, and it lasts, built out of jobs like mine.",
+	},
+	["und.rest_enter.w26.bench.001"] = {
+		"sits at the end of a stone bench beside a Forsaken who does not move, does not look over, and does not need to. The bench is long enough for both.",
+		"takes the free half of a bench already occupied by a motionless Forsaken; neither says a word, and the arrangement seems to suit them both.",
+	},
+	["und.rest_enter.w26.bench.002"] = {
+		"The Forsaken across from me has kept the same page open since I came. Not reading, I think. Just keeping it company.",
+		"A Forsaken woman on the next bench holds a closed book on her knees and looks at nothing. I try her way of resting. It's harder than it looks.",
+	},
+	["und.rest_enter.w26.bench.003"] = {
+		"sits on a step worn hollow in the middle, and lets {g:his|her} weight sink into the dip that a great many others made before {g:him|her}.",
+		"lowers {g:himself|herself} onto a worn stair, where countless others have sat and left the stone shaped to fit.",
+		"chooses a stair whose edge has been rounded smooth by years of sitters, and adds {g:his|her} own small share to the wearing.",
+	},
+	["und.rest_enter.w26.bench.004"] = {
+		"A tauren is lying full length on a bench built for someone half his size, hooves hanging off the end. He looks happier than anyone in the city.",
+		"There's an orc dozing upright against a pillar, arms folded, entirely at peace. I envy him, and I'm not even sure what for.",
+	},
+	["und.rest_enter.w26.bench.005"] = {
+		"sits on the lip of a bridge with {g:his|her} feet over the canal, watching the slow green surface carry nothing anywhere.",
+		"perches on the edge of a stone bridge, legs dangling above the canal, and follows a lazy ripple until it gives up.",
+	},
+	["und.rest_enter.w26.bench.006"] = {
+		"The niche I'm sitting in was cut for a coffin once. It fits a living back or a dead one about as well. Nobody minds the change of tenant.",
+		"This alcove was made to hold the dead of Lordaeron. Now it holds whoever needs to sit, and I suspect the stone prefers it.",
+	},
+	["und.rest_enter.w26.bench.007"] = {
+		"Is this seat taken? No? Then it's mine for a while.",
+		"Mind if I sit? Don't answer. I'm already sitting.",
+		"Move over a little, friend. There. We'll both fit.",
+	},
+	["und.rest_enter.w26.bench.008"] = {
+		"shares a bench with a troll who is carving something small with great patience. Neither asks the other's business. The shavings gather between their feet.",
+		"sits near a troll whittling at a scrap of pale wood, and watches the knife go round and round until watching is all there is.",
+	},
+	["und.rest_enter.w26.bench.009"] = {
+		"Some Forsaken here sit so still the stone looks restless beside them. I try it, and give up when my foot starts tapping.",
+		"Around me, Forsaken sit as if someone had set them down and forgotten them. I'm worse at it. I shift, I look around, I shift back.",
+	},
+	["und.rest_enter.w26.bench.010"] = {
+		"sits within reach of a torch bracket and watches the flame stand upright in the still air, as if it too had nowhere to be.",
+		"settles below a wall torch whose flame hardly stirs, and lets {g:his|her} gaze rest on it the way a hand rests on a table.",
+	},
+	["und.rest_enter.w26.bench.011"] = {
+		"No earth under me, only cut stone. The Earth Mother is a long way above these vaults, but a bench is a bench, and my legs are grateful to it.",
+		"Far from the grass and from anything the Earth Mother grows. Still, sitting is the same everywhere: the weight goes down, and the thoughts come up.",
+	},
+	["und.rest_enter.w26.bench.012"] = {
+		"Oof. Stone's cold, but it doesn't move. I'll take it.",
+		"Ahh. Cold seat, steady walls. Good enough.",
+	},
+	["und.rest_enter.w26.bench.013"] = {
+		"sits on an upturned crate beside a merchant's stall; the merchant glances over, decides {g:he|she} is not buying, and leaves {g:him|her} in peace.",
+		"borrows an empty crate near a vendor's table, earns one appraising look, and is treated as part of the furniture from then on.",
+	},
+	["und.rest_enter.w26.bench.014"] = {
+		"Two Forsaken on the bench behind me are arguing about the proper way to fold a map. I can't stop listening. It's the most peaceful argument I've ever heard.",
+		"Behind me, a pair of Forsaken bicker softly over whose turn it is to fetch the lamp oil. Nobody raises a voice. I could listen to this for an hour.",
+		"Someone near me is explaining, at length and very calmly, why a certain cellar door sticks. I hope it's a long explanation.",
+	},
+	["und.rest_enter.w26.bench.015"] = {
+		"sits near a pair of Forsaken who speak, in low and careful voices, of a street in Lordaeron that no longer exists. {g:He|She} does not interrupt; it seems to be a kind of rest for them.",
+		"takes a seat by two Forsaken trading memories of a market square long gone, and stays quiet, as one does near something private.",
+	},
+	["und.rest_enter.w26.bench.016"] = {
+		"My joints creak when I sit. Bone on bone, a little dry. The living groan at the same moment; I just make a different noise.",
+		"Sitting down, my knees answer with a dry click. Dead joints complain too. Down here nobody turns to look.",
+	},
+	["und.rest_enter.w26.bench.017"] = {
+		"On the floor with my back to a pillar. Not dignified. Very effective.",
+		"Back to the column, legs out, pack for an armrest. The finest chair in the city, and nobody else wants it.",
+		"A pillar behind me, flagstones under me, nothing in front of me. Furniture enough.",
+	},
+	["und.rest_enter.w26.bench.018"] = {
+		"sits near the inn's doorway without going in, close enough to hear the low talk inside and far enough not to be part of it.",
+		"settles on the step outside the inn, borrowing its murmur without paying for its chairs.",
+	},
+	["und.rest_enter.w26.bench.019"] = {
+		"Nobody has offered me a chair, a cup or a word. I've rarely felt so thoroughly welcome.",
+		"In most cities someone would ask if I'm lost. Here they let me sit in a corner until I know where I am.",
+	},
+	["und.rest_enter.w26.bench.020"] = {
+		"Room for one more on this bench? I don't make a sound.",
+		"I'll sit here and pass for a piece of the wall.",
+	},
+	["und.rest_enter.w26.repose.001"] = {
+		"Behind me a Deathguard is standing at a post so I don't have to. I feel the debt, and I feel it lift off the back of my neck.",
+		"Someone else is on watch now. The Deathguard keep this city's corners, and my eyes can stop checking every one of them.",
+		"Every post in this city has a sentry at it. That means, for a while, that none of them needs me.",
+	},
+	["und.rest_enter.w26.repose.002"] = {
+		"watches a city guard pass along the ring, unhurried, and counts the steps until the next one comes. By the third round {g:he|she} has stopped counting.",
+		"marks the slow round of the guards along the ring, the same pace each time, and lets that steady beat do the watching for {g:him|her}.",
+	},
+	["und.rest_enter.w26.repose.003"] = {
+		"The inn is one choice. A bench is another. The bank queue, if I'm honest, is a third: nobody moves in it for a good while.",
+		"Plenty of places to stop in this city. The inn has chairs, the alcoves have stone, and the line at the bank has people standing perfectly still.",
+	},
+	["und.rest_enter.w26.repose.004"] = {
+		"considers the inn over in the Trade Quarter, decides against the noise of it, and takes the first empty stretch of wall instead.",
+		"thinks of the inn for a moment, then settles for a quiet archway that asks nothing and sends no bill.",
+		"weighs a room at the inn against a bare corner of the ring, and picks the corner, which has never once asked for coin.",
+	},
+	["und.rest_enter.w26.repose.005"] = {
+		"Up in the Glades the Scarlet Crusade would burn half the people in this hall. Down here they sit with their backs to the door, and so do I.",
+		"Nobody here is waiting for me to drop my guard. That is the whole of the rest: not the quiet, just the absence of someone watching for a gap.",
+	},
+	["und.rest_enter.w26.repose.006"] = {
+		"I'm sitting down. Anyone who needs me can find me right here, not moving.",
+		"If anyone asks, I'm busy. Very busy. Sitting.",
+		"Don't mind me. I'm going to stand very still and think about nothing.",
+	},
+	["und.rest_enter.w26.repose.007"] = {
+		"passes under a Forsaken banner hung slack in the still air, and beneath it {g:his|her} shoulders come down an inch.",
+		"lingers beneath a slack banner of the Forsaken, where the guards stand thickest, and lets their vigilance stand in for {g:his|her} own.",
+	},
+	["und.rest_enter.w26.repose.008"] = {
+		"These crypts were built for rest of the longest kind. It seems only fair to borrow a little of it, the short kind, and give it back when I leave.",
+		"The kings of Lordaeron were laid down in these vaults to rest for good. I only need a sliver of that, and I mean to take it.",
+	},
+	["und.rest_enter.w26.repose.009"] = {
+		"hands {g:his|her} pack to the floor rather than letting it drop, as if it deserved better, and sits down beside it.",
+		"lowers the pack with care onto the flagstones and stays next to it like a companion owed some courtesy.",
+	},
+	["und.rest_enter.w26.repose.010"] = {
+		"Nobody in Undercity tells you to cheer up. It's the most restful thing about the place.",
+		"This city never asks how I am. It lets me be however I am, which is more than most inns manage.",
+		"No one down here insists I look pleased. My face can do whatever it likes, and what it likes is nothing.",
+	},
+	["und.rest_enter.w26.repose.011"] = {
+		"Home, as much as anything is home now. The stone doesn't flinch at what I am, and neither does anyone walking past.",
+		"This is ours. Not the ruins above, not the kingdom that was: these rings, these arches. I let myself be in them.",
+	},
+	["und.rest_enter.w26.repose.012"] = {
+		"pats a pocket out of habit, finds the coin still there, and seems faintly surprised the city has not charged for the privilege of sitting down.",
+		"checks {g:his|her} purse by reflex, finds it as full as before, and settles back as though that were the true sign of safety.",
+	},
+	["und.rest_enter.w26.repose.013"] = {
+		"Nothing to guard, nothing to fetch, nobody to find. I sit with the list empty and let it stay that way.",
+		"For once there is no next thing. I keep reaching for it out of habit, and my hand keeps closing on air.",
+		"No errand is pulling at my sleeve. It's an odd feeling, like a strap gone slack.",
+	},
+	["und.rest_enter.w26.repose.014"] = {
+		"Good. Somewhere I can stop.",
+		"That'll do. Walls, guards, a place to sit.",
+	},
+	["und.rest_enter.w26.repose.015"] = {
+		"An ally's city, not mine, but the guards at the posts would stand for me too if it came to it. That's enough to sit down on.",
+		"The Forsaken keep this peace, and the pact lends it to me. I'll take it gladly, and say thank you by keeping quiet.",
+	},
+	["und.rest_enter.w26.repose.016"] = {
+		"finds an alcove with a single way in and settles at its back, where nothing can come from behind and nothing needs to.",
+		"chooses a niche with one opening and sits deep inside it, facing out, the old habit satisfied enough to fall quiet.",
+	},
+	["und.rest_enter.w26.repose.017"] = {
+		"The safest place I know is full of the dead and smells like an apothecary's bad week. I've stopped arguing with that.",
+		"I keep looking for the catch. The catch is that the city doesn't care enough about me to have one.",
+	},
+	["und.rest_enter.w26.repose.018"] = {
+		"The rest starts before I've chosen where to take it. Somewhere between the arch and the bench, the road lets go.",
+		"I haven't even sat down and something has already let go. The city does that: it starts the rest for you.",
+	},
+	["und.rest_enter.w26.repose.019"] = {
+		"The guards here never smile and never hurry. I trust both of those things more than I'd trust a welcome.",
+		"Not one guard has asked my business. They watch the city, not me, and that's the kind of watching a body can rest under.",
+		"A Deathguard glances at me and away, the way you check a door is shut. Then I'm simply part of what is being kept safe.",
+	},
+	["und.rest_enter.w26.repose.020"] = {
+		"Nobody's chasing me down here. I'd almost forgotten what that's like.",
+		"Guards on every corner. Finally, it's someone else's turn to worry.",
+	},
+	["und.rest_enter.w26.stillhour.001"] = {
+		"The mind keeps walking after the feet have stopped. Back along the road it goes, picking things up: a word I shouldn't have said, a turn I should have taken.",
+		"My legs have quit, but my thoughts are still out there, retracing the road, checking every choice like a guard checking doors.",
+		"I've stopped moving. My head hasn't. It is still out on the road somewhere, deciding things I already decided.",
+	},
+	["und.rest_enter.w26.stillhour.002"] = {
+		"sits quite still, eyes on nothing, lips moving faintly now and then, as if going back over a conversation and trying other answers.",
+		"rests with a faraway look, and once shakes {g:his|her} head a little, as if arguing with something that happened on the road.",
+	},
+	["und.rest_enter.w26.stillhour.003"] = {
+		"I go over the accounts in my head: what I spent, what I earned, what I lost through a hole in a pocket. The sum comes out the same as always. Close enough.",
+		"Counting coin in my head because I'm too comfortable to count it in my hand. The answer is 'some'. That will do.",
+	},
+	["und.rest_enter.w26.stillhour.004"] = {
+		"Thinking of nothing is harder than it sounds. A face from the road keeps drifting back. I let it sit with me; it seems to want the rest too.",
+		"I try to empty my head, and a stranger's face from the road walks right into it. Fine. Sit down, then. There's room.",
+	},
+	["und.rest_enter.w26.stillhour.005"] = {
+		"takes out a scrap of paper, writes three words on it, crosses out two, and tucks it away looking satisfied.",
+		"jots something in a small notebook, frowns at it, adds a line, and closes the cover as if the matter were now settled.",
+	},
+	["und.rest_enter.w26.stillhour.006"] = {
+		"Half the people in this hall have already been through the end and come out the other side. Beside that, my worries shrink to a sensible size.",
+		"It's hard to make much of a small trouble in a city whose people have outlasted their own deaths. My worries sit down quietly, like the rest of me.",
+	},
+	["und.rest_enter.w26.stillhour.007"] = {
+		"Let me think. No, let me not think. That's better.",
+		"Quiet, please. I'm having a thought, and I'd like it to be my last for a while.",
+	},
+	["und.rest_enter.w26.stillhour.008"] = {
+		"Nothing in the light here moves on, so the rest has no edges to it. I'll stand up when I'm done, not when the lamps tell me to.",
+		"No light down here goes thin or long. Without it nudging me, I can't tell how long I've been sitting, and I find I don't mind.",
+	},
+	["und.rest_enter.w26.stillhour.009"] = {
+		"lets the thoughts come one after another and go the same way, like travelers along the ring, nodding to each and keeping none.",
+		"sits and watches {g:his|her} own thoughts pass as {g:he|she} might watch passersby on a bridge: a glance each, no conversation.",
+	},
+	["und.rest_enter.w26.stillhour.010"] = {
+		"Somewhere in all that walking I learned something. I'll find out what once I've sat here long enough for it to surface.",
+		"There's a lesson in the road just walked; there usually is. It'll float up if I stay put. Things do, in this city.",
+	},
+	["und.rest_enter.w26.stillhour.011"] = {
+		"starts to plan the next errand, stops halfway through, and visibly decides that the plan can wait in the queue like everyone else.",
+		"begins counting what still needs doing, gets to four, and gives up with a small shrug at the ceiling.",
+	},
+	["und.rest_enter.w26.stillhour.012"] = {
+		"Resting is when the road catches up. The things I had no time to feel out there are waiting on the bench beside me.",
+		"While I was moving, I didn't have to look at any of it. Now I've stopped, and it all comes and sits down, polite and patient.",
+		"Out there I kept ahead of it. In here it walks in after me, takes the seat on my left, and waits for me to turn.",
+	},
+	["und.rest_enter.w26.stillhour.013"] = {
+		"I had a plan for what to do next. I've forgotten it. Lovely.",
+		"There was something I meant to do. It can find me if it's important.",
+	},
+	["und.rest_enter.w26.stillhour.014"] = {
+		"A tune I heard on the road is still going round in my head. Down here, with nothing louder, it finally plays itself out and stops.",
+		"Some melody from out there has followed me in. I let it finish. The city is quiet enough to hear the last note.",
+	},
+	["und.rest_enter.w26.stillhour.015"] = {
+		"closes {g:his|her} eyes for a slow count of ten, opens them, and finds the city exactly where {g:he|she} left it.",
+		"shuts {g:his|her} eyes briefly, only to stop looking for a while, and opens them on the same patient stone.",
+	},
+	["und.rest_enter.w26.stillhour.016"] = {
+		"Rest used to mean sleep. Now it means this: sitting still while the mind does what the body no longer needs. I've made my peace with the trade.",
+		"I don't tire the old way. What wears out is the attention, the endless reading of living faces. Among the Forsaken I can set that down.",
+	},
+	["und.rest_enter.w26.stillhour.017"] = {
+		"Among the dead, I notice how much noise a living body makes just sitting: the creak of the bench, the rustle of cloth, the fidgeting. I try to be quieter and fail.",
+		"Nobody else on this bench will need supper later. The thought is oddly friendly: I'm the guest, and they are patient hosts.",
+	},
+	["und.rest_enter.w26.stillhour.018"] = {
+		"rubs a thumb along the edge of {g:his|her} map, folds it, and puts it away unread. Directions can wait.",
+		"opens a map, looks at it without seeing, and folds it shut. The road will still be on it later.",
+	},
+	["und.rest_enter.w26.stillhour.019"] = {
+		"turns a small thing over in {g:his|her} fingers, a pebble picked up somewhere along the road, as if it held the whole journey.",
+		"takes out some small keepsake of the road, a button or a stone, looks at it a long while, and pockets it.",
+	},
+	["und.rest_enter.w26.stillhour.020"] = {
+		"Give me a moment. I'm putting my thoughts away.",
+		"One moment. Let my head catch up with my feet.",
+	},
+	["und.rest_enter.w26.stillhour.021"] = {
+		"Funny. The moment I sit, I remember everything I forgot to do.",
+		"So much for a clear head. Mine's full of the road.",
+	},
+	["und.rest_enter.w26.unclench.001"] = {
+		"finds {g:his|her} own fist closed tight around a strap, and opens it, finger by finger, until the hand lies flat on {g:his|her} knee.",
+		"lets {g:his|her} hand fall from the pack strap, where it had been gripping all along without {g:him|her} noticing.",
+	},
+	["und.rest_enter.w26.unclench.002"] = {
+		"My shoulders have been up around my ears the whole road. I only find out now, as they come down.",
+		"Shoulders down. I didn't know they were up. They've been up for miles.",
+	},
+	["und.rest_enter.w26.unclench.003"] = {
+		"stretches {g:his|her} fingers wide, then curls them, then lets them hang, like someone testing that the hands still belong to {g:him|her}.",
+		"flexes {g:his|her} cold fingers slowly, the stiffness working its way out of the knuckles.",
+		"presses {g:his|her} palms flat against {g:his|her} thighs and holds them there until the tremor in them gives up.",
+	},
+	["und.rest_enter.w26.unclench.004"] = {
+		"There's a hum in my ears that the road put there. Down here it fades slowly, like a bell someone stopped striking.",
+		"My ears are still ringing with every noise from out there. In this quiet the ringing drains away, and I can hear the stone.",
+	},
+	["und.rest_enter.w26.unclench.005"] = {
+		"My feet. Oh, my feet. Somebody take them away and bring me new ones.",
+		"Weight off the feet. That's all I ask. Just the feet.",
+		"Sit. Now. Before my legs decide for me.",
+	},
+	["und.rest_enter.w26.unclench.006"] = {
+		"unclenches {g:his|her} jaw, which has been set hard for a long while, as if braced against a blow that never came.",
+		"lets {g:his|her} teeth part and {g:his|her} jaw hang easy, the last of the road's tension draining out through the face.",
+	},
+	["und.rest_enter.w26.unclench.007"] = {
+		"The wall at my back is cold and doesn't give. I lean on it with my whole weight, the way I'd never lean on a person.",
+		"I give the wall all of my weight. It takes it without comment. Not many things in the world will do that.",
+	},
+	["und.rest_enter.w26.unclench.008"] = {
+		"sets the pack down and stands a moment with {g:his|her} arms floating up a little, as if they had forgotten how to hang empty.",
+		"drops the pack, and {g:his|her} arms drift oddly upward without it, unused to having nothing to carry.",
+	},
+	["und.rest_enter.w26.unclench.009"] = {
+		"The ache arrives now that it's allowed. It waited politely all through the road, and now it wants a word.",
+		"Nothing hurt while I was moving. Sit down, and every bruise steps forward to introduce itself.",
+		"Funny how the knocks of the road keep their manners. Not one complained until I stopped.",
+	},
+	["und.rest_enter.w26.unclench.010"] = {
+		"eases out of a stance {g:he|she} has been holding without knowing it: weight off the toes, back onto the heels, knees soft.",
+		"shifts {g:his|her} weight back off the balls of {g:his|her} feet; the lean of someone ready for trouble goes out of {g:him|her}, and {g:he|she} simply stands.",
+	},
+	["und.rest_enter.w26.unclench.011"] = {
+		"My hands keep drifting toward where trouble usually comes from. Left, right, behind. There's no trouble. They'll get the message eventually.",
+		"Every so often my hand drifts to my belt, ready for something. I tell it there's nothing. It doesn't listen, but it's learning.",
+	},
+	["und.rest_enter.w26.unclench.012"] = {
+		"What passes for muscle in me lets go a little. The stitches stop pulling. Among the Forsaken I don't have to hold myself together quite so hard.",
+		"Outside, I carry myself carefully, so the living won't stare at the seams. Here, I let the seams be seams.",
+	},
+	["und.rest_enter.w26.unclench.013"] = {
+		"sits back and lets {g:his|her} head rest against the stone, handing its weight over to the wall in one long, slow sag.",
+		"tips {g:his|her} head back against a pillar and leaves it there, heavy and unattended.",
+	},
+	["und.rest_enter.w26.unclench.014"] = {
+		"There. Now I can put it all down.",
+		"This is where I stop holding on. Good.",
+	},
+	["und.rest_enter.w26.unclench.015"] = {
+		"My knees have opinions about the road. I let them air them, quietly, while I sit.",
+		"Stiffness in the legs, a weight behind the eyes. Ordinary things. Down here I have the leisure to notice them.",
+	},
+	["und.rest_enter.w26.unclench.016"] = {
+		"kneels to loosen a boot lace pulled too tight, and the relief of it shows plainly on {g:his|her} face.",
+		"works a boot loose at the heel, leaves it on but slack, and spreads {g:his|her} toes inside it.",
+	},
+	["und.rest_enter.w26.unclench.017"] = {
+		"It takes a while to stop being ready. The readiness drains out of me slowly, like water through a cracked jar.",
+		"Being alert is a habit, and habits are slow to leave. I sit and wait for this one to notice it isn't needed.",
+	},
+	["und.rest_enter.w26.unclench.018"] = {
+		"My face has been set to 'don't bother me' for so long it's stuck. I'll let it slide off on its own.",
+		"I've been frowning at strangers since the road began. Here, with nobody worth frowning at, my brow finally gives up.",
+	},
+	["und.rest_enter.w26.unclench.019"] = {
+		"Ah. First time in a good while my shoulders are where they belong.",
+		"Easy. Nobody needs a fist in here.",
+	},
+	["und.subzone_enter.w26.apoth.001"] = {
+		"finds two apothecaries of the Royal Apothecary Society holding a phial up to the green light between them, arguing in murmurs over whether it is the right shade of yellow.",
+		"slows by a bench where a pair of apothecaries tilt a sample back and forth under a lamp, disagreeing about its color in the precise, chilly tones of old colleagues.",
+		"overhears an argument in the Apothecarium carried on entirely in whispers: one apothecary says amber, the other says straw, and the sample in question goes on darkening while they decide.",
+	},
+	["und.subzone_enter.w26.apoth.002"] = {
+		"The doors of the Apothecarium are kept shut, and I soon see why: on one bench a powder is being weighed in grains so fine that a draft from the corridor would scatter a whole session's work.",
+		"An apothecary weighs a pinch of gray dust on a scale with pans no bigger than coins, and freezes when I come in. I close the door behind me very gently.",
+		"Little brass scales on every table, and an apothecary at one of them shielding the pan with a cupped hand. In here, the worst thing a guest can bring is a gust of air.",
+	},
+	["und.subzone_enter.w26.apoth.003"] = {
+		"passes an assistant of the Apothecarium scrubbing out a great copper vat with sand and a liquid that fizzes on contact, hood pulled low, working the same patch until it shines.",
+		"edges by a hooded assistant bent into a vat, scouring its belly with sand and something that hisses softly, the brush going round with the patience of a scullery hand.",
+		"sidesteps a puddle spreading from a vat being scoured in the Apothecarium; the assistant at work does not look up, only nudges the wet sand away from the passing boots with a foot.",
+	},
+	["und.subzone_enter.w26.apoth.004"] = {
+		"I'll stand right here by the door. Nothing ever gets spilled by the door.",
+		"Don't mind me. I'm only here to look, from a respectful distance, near the exit.",
+	},
+	["und.subzone_enter.w26.apoth.005"] = {
+		"The labels in the Apothecarium use the old marks of Lordaeron's chemists, the same signs a village herbalist in Brill would have chalked on a jar. The work has changed. The handwriting hasn't.",
+		"I recognize the symbols on these bottles: the ordinary shorthand of the living kingdom's apothecaries, for a pinch, a dram, a boiling. They use it now for things no village healer ever brewed.",
+		"There's something homely about the notation here, the same crabbed marks you'd see in any apothecary's shop in old Lordaeron. It makes what they're brewing harder to look at, not easier.",
+	},
+	["und.subzone_enter.w26.apoth.006"] = {
+		"Talk of a new plague is only ever a whisper in the Apothecarium, and the whisperers stop when an apothecary of the Society walks past. Then they start again, a little lower.",
+		"I catch one word between two assistants, plague, and then a senior apothecary turns the corner and both are suddenly absorbed in rinsing glass.",
+		"Rumors live in the corners here: something new, something for the Scourge, or for someone else. Nobody says it outright, and the bench-masters make sure of that.",
+	},
+	["und.subzone_enter.w26.apoth.007"] = {
+		"The same benches in the Apothecarium turn out remedies and poisons, sometimes from the same pot, an hour apart. The only difference I can see is the color of the cork.",
+		"One table here makes healing draughts; the next makes something nobody would drink twice. The apothecaries move between them without changing their gloves or their expression.",
+		"Remedy or poison, the work looks identical: the same careful pouring, the same stir, the same label in the same hand. The intent is the only ingredient I can't see.",
+	},
+	["und.subzone_enter.w26.apoth.008"] = {
+		"hears a steady crunch from a mortar in a corner of the Apothecarium, glances that way, and decides not to ask what is being ground.",
+		"becomes aware of a dry grinding at the next bench, a pestle working something brittle into powder, and keeps {g:his|her} eyes resolutely on the far wall.",
+		"listens to an apothecary pounding something in a stone bowl with slow, even strokes; whatever it is crackles like a twig, and {g:he|she} chooses not to look closer.",
+	},
+	["und.subzone_enter.w26.apoth.009"] = {
+		"Alchemy brewed the plague in the grain that killed me. In the Apothecarium the Society means to answer the Scourge with alchemy of its own. I try to find that fitting.",
+		"The plague that emptied Lordaeron began in vials and sacks of grain. I stand among the Society's vials and tell myself these ones point the other way.",
+	},
+	["und.subzone_enter.w26.apoth.010"] = {
+		"Do they label the antidotes a different color? Asking for my peace of mind.",
+		"Which of these is the cure? Just so I know which one to run toward.",
+	},
+	["und.subzone_enter.w26.apoth.011"] = {
+		"notices that the leather apron of an apothecary at the nearest bench is riddled with small burnt holes, each one patched over with a neat square of hide.",
+		"spots an apron hanging on a hook in the Apothecarium so dotted with scorch marks and patches that it looks quilted; its owner is wearing a newer one, already marked.",
+		"glances at the gloves of a passing apothecary: stained to the wrist in a dozen colors, mended at the fingertips, the leather eaten thin in patches.",
+	},
+	["und.subzone_enter.w26.apoth.012"] = {
+		"A board in the Apothecarium is pinned with moths in neat rows, each with a tiny paper tag. Even the insects of Tirisfal get catalogued down here.",
+		"Someone keeps a collection of beetles and moths on a corkboard, labeled in a minute hand. Not everything in the Apothecarium is sinister; some of it is just very thorough.",
+	},
+	["und.subzone_enter.w26.apoth.013"] = {
+		"makes room for an orc porter who sets down a crate of dried herbs at the Apothecarium's threshold, takes a signature, and leaves faster than he came, wiping his hands on his trousers.",
+		"eyes a tauren hauler as he delivers sacks of roots from the Barrens to an apothecary's counter, accepts a nod for payment, and backs out of the room without quite turning around.",
+		"meets a troll courier handing over a bundle of herbs at the Apothecarium's door, who refuses the offer to come in with a broad, polite grin and is gone before the ink of the receipt is dry.",
+	},
+	["und.subzone_enter.w26.apoth.014"] = {
+		"A filter in the Apothecarium drips into a beaker, slow as a clock: one bead, a long pause, another. Somebody must know exactly how many drops make a day's work.",
+		"Through the murmur of the benches I keep hearing one sound, a single drop falling from a filter into glass, regular as a tally that isn't mine to keep. I lose track at forty.",
+		"The slowest work here is a drip: a cloth cone over a flask, one bead at a time sliding through. The apothecary beside it has a book open and doesn't seem to mind the wait.",
+	},
+	["und.subzone_enter.w26.apoth.015"] = {
+		"If anything in here hisses at me, I'm leaving, and I won't ask whether it was the pot.",
+		"The first thing that bubbles in my direction, I'm gone. No offense to the bubbles.",
+	},
+	["und.subzone_enter.w26.apoth.016"] = {
+		"notices a stone basin of clean water kept just inside the Apothecarium, a ladle on its rim and a folded cloth beside it, for whoever splashes something on themselves.",
+		"spots a trough of fresh water by the entrance of the Apothecarium, the only clear water in sight, with a sign above it in plain letters: rinse first, then report.",
+		"sees an assistant plunge a forearm into the rinsing basin by the Apothecarium's door, hold it there a long moment, then dry it and return to the bench without a word.",
+	},
+	["und.subzone_enter.w26.apoth.017"] = {
+		"Shafts in the ceiling of the Apothecarium draw the fumes up and away, toward the ruins above. Somewhere up there in Tirisfal, I suppose, a patch of ground smells very odd.",
+		"The vents here pull the vapors upward with a faint, endless sigh of air. Whatever the Society cooks, the courtyard of the old palace gets the leftovers.",
+	},
+	["und.subzone_enter.w26.apoth.018"] = {
+		"The apothecaries glance at a living visitor with polite, measuring interest, the way a baker looks at a sack of good flour. I keep moving.",
+		"Being alive in the Apothecarium earns me more attention than I'd like: a look from every bench, brief and professional, like a tailor guessing a size.",
+	},
+	["und.subzone_enter.w26.magicq.001"] = {
+		"watches an apprentice of the Magic Quarter conjure a small loaf, frown at its crust, and dismiss it into nothing to start over.",
+		"sees a young mage hold up a conjured loaf to the light, judge it lopsided, and let it fade from his palm while his trainer says nothing at all.",
+		"pauses as a student mage calls up a cup of water, sniffs it, and lets it vanish, the trainer beside her already pointing at the floor for another try.",
+	},
+	["und.subzone_enter.w26.magicq.002"] = {
+		"The mages and the warlocks share the Magic Quarter and very little else. Each keeps to one side of the hall, like two families at a funeral who were never introduced.",
+		"Two crafts under one vault. The mages walk on the left, the warlocks on the right, and the middle of the floor stays curiously empty.",
+		"Nobody drew a line down the Magic Quarter, but everyone walks as if someone had: robes of one cut on this side, robes of another on that.",
+	},
+	["und.subzone_enter.w26.magicq.003"] = {
+		"steps past an imp perched on a railing of the Magic Quarter, which comments on every passer-by in a voice like a kettle coming to the boil.",
+		"is heckled by an imp squatting on a ledge outside a warlock's door; the little thing has an opinion on {g:his|her} boots, and shares it.",
+	},
+	["und.subzone_enter.w26.magicq.004"] = {
+		"The floor of the Magic Quarter is a palimpsest of chalk circles, scrubbed half away and drawn over, older rings showing through the new ones like veins.",
+		"Chalk circles everywhere underfoot: some fresh and sharp, some little more than ghosts in the grain of the stone. Nobody here ever seems to finish cleaning the floor.",
+		"I count three circles drawn over each other on one flagstone, each a different hand, each half rubbed out. The Magic Quarter's floor is a notebook nobody throws away.",
+	},
+	["und.subzone_enter.w26.magicq.005"] = {
+		"Careful where you step. Some of these chalk marks look like they're still awake.",
+		"I'll walk around the circles, thank you. I've no wish to find out what they're for.",
+	},
+	["und.subzone_enter.w26.magicq.006"] = {
+		"One of the old mages of the Magic Quarter, I'm told, kept rooms in Dalaran before the plague. He still sorts his books the way the Kirin Tor did, and lets nobody move them.",
+		"A guard says half the gray robes here studied under the Kirin Tor once, when Dalaran stood whole and Lordaeron had a king. They teach like people quoting a vanished school.",
+		"Rumor has it some masters of the Magic Quarter were trained in Dalaran, a few days' ride from the capital, back when riding there was a pleasant trip.",
+	},
+	["und.subzone_enter.w26.magicq.007"] = {
+		"spots a student copying signs off a carved wall of the Magic Quarter by the faint light of her own fingertip, the glow bobbing along the lines as she reads.",
+		"comes across a pupil hunched against a pillar, transcribing old carved figures by a small light held between thumb and forefinger, a page balanced on one knee.",
+	},
+	["und.subzone_enter.w26.magicq.008"] = {
+		"Every so often a soft thump of displaced air rolls through the Magic Quarter, like a door shutting in another room. Nobody so much as turns.",
+		"Somewhere behind a pillar the air pops, a small dull clap, and a mage is either gone or arrived. The others keep reading.",
+		"The Magic Quarter has its own punctuation: a muffled pop now and again, a mage stepping in or out of thin air. I'm the only one who flinches.",
+	},
+	["und.subzone_enter.w26.magicq.009"] = {
+		"passes a voidwalker waiting outside a trainer's door of the Magic Quarter, hunched and patient as a servant holding its master's coat.",
+		"makes out a voidwalker hovering by a doorway, arms folded against its dim bulk, the picture of a footman who has been told to wait and intends to wait forever.",
+		"edges by a voidwalker parked against the wall of the Magic Quarter; it turns its blank head to follow {g:him|her} a little way, then loses interest.",
+	},
+	["und.subzone_enter.w26.magicq.010"] = {
+		"Everyone muttering to themselves, and for once nobody thinks it's odd.",
+		"Magic Quarter. Talk to yourself here and you blend right in.",
+		"I can feel a hum through my boots. Normal, or should someone be told?",
+	},
+	["und.subzone_enter.w26.magicq.011"] = {
+		"Odd patches of the Magic Quarter's stone are warm to the touch, in a city where every wall is cold. Something was practiced there, and the stone hasn't quite let go of it.",
+		"I put a hand to a pillar and pull it back: the stone is warm, here and nowhere else along the hall. Leftover work, someone's long hours of practice soaked into the rock.",
+	},
+	["und.subzone_enter.w26.magicq.012"] = {
+		"The warlocks of the Magic Quarter look at me a moment too long, as if they could read the necromancy that raised me like a signature at the foot of a page.",
+		"Some here study the very arts that dragged me out of the grave. When a robed figure's eyes rest on my stitches, I can't tell if it's sympathy or professional interest.",
+	},
+	["und.subzone_enter.w26.magicq.013"] = {
+		"slows as a trainer of the Magic Quarter corrects a pupil's gesture, taking the gray wrist between two fingers and turning it a quarter inch.",
+		"watches a mage tutor stop a recitation with a raised hand, repeat a single syllable slowly, and wait while the pupil says it back until the vowel comes out right.",
+	},
+	["und.subzone_enter.w26.magicq.014"] = {
+		"A sign by one trainer's door of the Magic Quarter asks visitors, in two languages, not to knock during demonstrations. The door beside it has been replaced at least once.",
+		"Someone has nailed a notice to a door here: no knocking while a lesson is on. The scorch around the frame suggests the rule came after the lesson, not before.",
+		"The newest door in the Magic Quarter is the one with the polite notice on it. I can guess why it's the newest.",
+	},
+	["und.subzone_enter.w26.magicq.015"] = {
+		"stands under a vault of the Magic Quarter where faint symbols have been cut into the keystones, some glowing weakly, others long gone dark and filled with dust.",
+		"looks up at the arches of the Magic Quarter, where carved marks run along every rib, a few still lit from within like embers under ash.",
+	},
+	["und.subzone_enter.w26.magicq.016"] = {
+		"So many books, and not a single one I'd dare open in here.",
+		"Every robe in this quarter carries a book. I carry a map. I feel underdressed.",
+		"Quiet, busy and faintly singed. The Magic Quarter is exactly what I pictured.",
+	},
+	["und.subzone_enter.w26.magicq.017"] = {
+		"A Forsaken mage and a troll apprentice argue over a diagram in the Magic Quarter, both jabbing the same line, both entirely sure. Learning makes odd neighbors of everyone.",
+		"Near a lectern an orc in borrowed robes listens to a Forsaken scholar explain something with chalk. They don't agree; they don't stop either. It looks almost friendly.",
+	},
+	["und.subzone_enter.w26.magicq.018"] = {
+		"makes way for a mage of the Magic Quarter sweeping a fine white rime off the flagstones with a broom, though nothing else in the hall is cold enough to make frost.",
+		"steps over a patch of frost glittering on the floor of the Magic Quarter, where a pupil's practice has gone wide; an older mage is already scraping at it with the edge of a slate.",
+		"skirts a broom-wielding apprentice who is clearing a drift of rime from under a lectern, muttering at it as though it were the rime's fault.",
+	},
+	["und.subzone_enter.w26.magicq.019"] = {
+		"Most of the robes in the Magic Quarter were cut for living bodies and altered since: taken in at the ribs, pinned at the shoulder, the sleeves turned up. Clothes that outlasted the life they were made for.",
+		"Look closely at the scholars' robes here and you can see the old seams let out and stitched in again. Somebody sewed these for a living mage. The same mage still wears them, narrower now.",
+		"Fine robes in the Magic Quarter, and nearly all of them refitted: a dart at the waist, a tuck at the collar. Good cloth, it seems, survives its owner's death better than the owner did.",
+	},
+	["und.subzone_enter.w26.roguesq.001"] = {
+		"runs a glance along a shelf of battered lockboxes in the Rogues' Quarter, every keyhole ringed with fine scratches, one box clicking open in a pupil's hands as {g:he|she} goes by.",
+		"considers a row of iron strongboxes set out like loaves on a baker's rack, each scarred around the lock, and a young rogue working at one with two thin picks and an absent look.",
+		"stops at a table in the Rogues' Quarter where a trainer drops a lock in front of a pupil, turns over a small glass of sand, and waits.",
+	},
+	["und.subzone_enter.w26.roguesq.002"] = {
+		"The lamps in the Rogues' Quarter hang low and far apart, placed so the corners stay dark. Someone chose every one of those shadows.",
+		"Nobody forgot to light the corners here. The sconces are set so that the dark pools exactly where a person might want to stand.",
+		"In the rest of the city the shadows happen. In the Rogues' Quarter they look arranged, like furniture.",
+	},
+	["und.subzone_enter.w26.roguesq.003"] = {
+		"My boots crunch on the floor of the Rogues' Quarter. There's grit scattered here, fine and even. Nobody sweeps it, and I suspect that's the point: no one walks in unheard.",
+		"A thin layer of grit covers the flagstones, and every step I take sounds like a confession. The people who live here somehow make no sound on it at all.",
+	},
+	["und.subzone_enter.w26.roguesq.004"] = {
+		"sees a cloaked figure peel away from a wall of the Rogues' Quarter as {g:he|she} approaches and walk off the other way, unhurried, as if a watch had simply changed hands.",
+		"notices a shape in a doorway step out, fall into the passing crowd and vanish two strides later; the doorway behind it is already occupied by someone else.",
+	},
+	["und.subzone_enter.w26.roguesq.005"] = {
+		"Nobody's following me. I checked twice. That's what bothers me.",
+		"If anyone here wants me, I'm sure they already know where I'm headed.",
+		"Lovely quiet in this quarter. The listening kind.",
+	},
+	["und.subzone_enter.w26.roguesq.006"] = {
+		"Everyone in the Rogues' Quarter stands with a wall at their back. After a minute here, so do I, and I didn't decide it.",
+		"I notice that nobody in this quarter stands in the open. Every back has a stone behind it. By the second corner, mine does too.",
+		"There's no rule posted, but the whole quarter keeps it: shoulders to the wall, eyes to the room. My body learns it before my mind agrees.",
+	},
+	["und.subzone_enter.w26.roguesq.007"] = {
+		"watches two pupils of the Rogues' Quarter spar with wooden knives, so fast and so quiet that the only sound is the soft knock of wood on a leather sleeve.",
+		"pauses by a pair of rogues trading feints with blunt practice knives; each touch is marked with a nod, never a word, and they reset as if nothing had happened.",
+	},
+	["und.subzone_enter.w26.roguesq.008"] = {
+		"If the rumors are right, some of the shadows of the Rogues' Quarter did this same work once for Terenas's court, listening at the doors of a living palace.",
+		"People murmur that the old king's spies are down here still, dead now, keeping their habits. They served Lordaeron's crown, and now they serve whoever sits in its cellar.",
+		"A merchant claims half the masters of this quarter learned their trade in the service of Lordaeron's crown. True or not, they move like people who once had a palace to haunt.",
+	},
+	["und.subzone_enter.w26.roguesq.009"] = {
+		"strolls past a rogue trainer walking a coin over the knuckles of one gray hand while talking to a pupil, never once glancing down at it.",
+		"blinks as a coin dances across a trainer's knuckles in the Rogues' Quarter, vanishes, and reappears in the pupil's own pocket; the pupil checks, twice.",
+	},
+	["und.subzone_enter.w26.roguesq.010"] = {
+		"The trainers here talk in short sentences, and half of those are hands: a tap on the wrist, two fingers raised, a palm turned down. Whole lessons pass without a word.",
+		"In the Rogues' Quarter a conversation can be two finger-taps and a tilt of the head. I catch one, I think. I wouldn't swear to what it said.",
+	},
+	["und.subzone_enter.w26.roguesq.011"] = {
+		"Among the living I'm too quiet, too still. In the Rogues' Quarter those aren't flaws. They're the first two lessons, and I came already knowing them.",
+		"A body that doesn't fidget, doesn't creak, doesn't need to shift its weight. Up in the world it unsettles people. Down here a trainer gives me an approving look.",
+	},
+	["und.subzone_enter.w26.roguesq.012"] = {
+		"picks out a row of pegs in the Rogues' Quarter hung with cloaks all of one dark, dull shade, as though the whole quarter had agreed on a single color for not being seen.",
+		"passes a rack of hooded cloaks hanging by a trainer's alcove, every one the same muddy black, the hems all darkened with the grime of the canals.",
+	},
+	["und.subzone_enter.w26.roguesq.013"] = {
+		"I'll just walk through. Slowly. Nothing to steal, nothing to sell.",
+		"Don't mind me. I'm the least interesting purse in this quarter.",
+	},
+	["und.subzone_enter.w26.roguesq.014"] = {
+		"Somewhere out of sight in the Rogues' Quarter, a deck of cards is being shuffled, over and over, the soft riffle never stopping long enough to deal a hand.",
+		"I keep hearing cards: the whisper of a deck cut and shuffled, somewhere behind a pillar. It never turns into a game. It's just hands keeping in practice.",
+		"A riffle of cards follows me down the hall, always from the next alcove over. When I look, there's no one at the table.",
+	},
+	["und.subzone_enter.w26.roguesq.015"] = {
+		"catches sight of a small polished plate of metal set high in a corner of the Rogues' Quarter, angled so that whoever stands below can see around the bend without stepping out.",
+		"notices little mirrors of dull steel fixed at the turns of the Rogues' Quarter's passages, and in one of them a pair of glowing eyes that blink and are gone.",
+	},
+	["und.subzone_enter.w26.roguesq.016"] = {
+		"A practice dummy in the Rogues' Quarter wears a full suit of old plate, and it's pierced only at the joints: the armpit, the back of the knee, the gap under the helm. A lesson in where armor ends.",
+		"The dummy here isn't battered all over like those in the War Quarter. Its old armor is untouched except for small neat holes where the plates meet.",
+		"Someone has painted thin white rings on a training dummy's joints. Inside every ring the canvas is worn through; outside them, not a mark.",
+	},
+	["und.subzone_enter.w26.roguesq.017"] = {
+		"lingers at the edge of the Rogues' Quarter's dimness, where a lone Forsaken sits on a step oiling a pair of gloves with slow care, the only one in sight not watching anybody.",
+		"pauses near a figure perched on a crate, mending the lining of a hood by feel in the near-dark, needle going in and out without a glance.",
+	},
+	["und.subzone_enter.w26.roguesq.018"] = {
+		"Every doorway in this quarter seems occupied. Do they rent them by the hour?",
+		"So many people standing in doorways. Is there a waiting list for a good one?",
+	},
+	["und.subzone_enter.w26.roguesq.019"] = {
+		"Nobody in the Rogues' Quarter says a name aloud. I hear 'you', 'that one', 'the friend by the canal'. Names are the one thing here nobody gives away for free.",
+		"Listen long enough in this quarter and you notice what's missing: names. People are 'him', 'the tall one', 'your man'. A name, here, is something you pay for.",
+		"In the Rogues' Quarter even greetings come without names. A nod, a 'you again', and the conversation starts as if both sides had agreed to forget who the other is.",
+	},
+	["und.subzone_enter.w26.roguesq.020"] = {
+		"makes out a low whistle crossing the Rogues' Quarter from one end to the other, two notes, answered by two more from somewhere else, and then nothing.",
+		"catches a soft two-note whistle passing between alcoves, picked up and handed on like a message along a line of hands until it fades past the next arch.",
+	},
+	["und.subzone_enter.w26.royalq.001"] = {
+		"crosses a floor of old tiles in the Royal Quarter where the crest of Lordaeron is still set in the pattern, worn down to a pale ghost in the middle by the feet of the dead.",
+		"walks over the inlaid crest of the old kingdom, half rubbed away, its crown and border faint as a watermark; the guards of the Royal Quarter step on it without a downward glance.",
+		"treads across a royal emblem set in the flagstones, the colors long gone, only the outline of the crown left where every visitor to the Royal Quarter has to walk over it.",
+	},
+	["und.subzone_enter.w26.royalq.002"] = {
+		"Petitioners wait on the benches of the Royal Quarter, Forsaken mostly, papers folded in their laps. Nobody speaks. Nobody seems to expect an answer soon, and nobody leaves.",
+		"A row of benches along the wall, and on them a row of Forsaken with folded letters, sitting as still as the stone. Court, it seems, still keeps its waiting rooms.",
+		"I pass the petitioners: a line of the dead with their requests rolled tight, the edges soft from handling. However long they've waited, they look ready to wait longer.",
+	},
+	["und.subzone_enter.w26.royalq.003"] = {
+		"stands aside as a banshee drifts across the hall of the Royal Quarter a hand's width above the floor, a thin, wordless note trailing after her like the hem of a dress.",
+		"feels the chill of a banshee passing close in the Royal Quarter, pale and half there, humming something too low to be a tune; the guards do not turn their heads.",
+	},
+	["und.subzone_enter.w26.royalq.004"] = {
+		"Somewhere beyond these halls, people murmur, the dreadlord Varimathras keeps his place at the queen's side. In the Royal Quarter they say his name the way you'd step around a hole in the floor.",
+		"Varimathras. I hear the name once in the Royal Quarter, from a guard to another, low, and then the talk changes subject as if a door had been shut on it.",
+		"The court has a dreadlord in its service, the whispers go. Nobody in this quarter says so out loud; they say 'him', and glance at the inner doors.",
+	},
+	["und.subzone_enter.w26.royalq.005"] = {
+		"I'll keep my voice down. Just in case it carries all the way in.",
+		"Quiet steps, short words. This isn't a quarter for chatter.",
+	},
+	["und.subzone_enter.w26.royalq.006"] = {
+		"passes a clerk at a narrow desk by the arches of the Royal Quarter, who looks up, writes a single line in a ledger, and lowers the pen until the next visitor.",
+		"is noted, it seems: a scribe of the Royal Quarter writes something in a slim book as {g:he|she} goes by, without a question asked and without a word of explanation.",
+		"draws one glance from a clerk perched behind a writing desk at the Royal Quarter's edge, and hears the scratch of a pen recording, presumably, that someone came in.",
+	},
+	["und.subzone_enter.w26.royalq.007"] = {
+		"Somewhere above all this lies the throne room where Terenas died at his son's hand. The new court sits beneath the old one, like a root that kept growing under a felled tree.",
+		"Up there, in the ruins, is the hall where Arthas came home and killed his father. Down here a different crown holds court, deep under the old one, in the cellars of the same palace.",
+		"The Royal Quarter is built under the bones of a palace. The king of the living fell up above; the queen of the dead rules below. Same stones, a few floors apart.",
+	},
+	["und.subzone_enter.w26.royalq.008"] = {
+		"witnesses a change of the guard in the Royal Quarter carried out without a single command: one sentinel steps in, one steps out, and the post is never empty for so much as a blink.",
+		"sees two guards of the Royal Quarter trade places at a doorway in perfect silence, a half-step, a turn, and the relieved one walks away as if he had never stood there.",
+		"comes upon the relief of the Royal Quarter's guard: no word, no salute, just one armored figure sliding into the space another leaves, smooth as a bolt into its socket.",
+	},
+	["und.subzone_enter.w26.royalq.009"] = {
+		"Our queen's quarter. I don't need to see her to feel that the city has a center, and that I'm standing near it.",
+		"The Royal Quarter. She freed us, and this is where she keeps that freedom. I walk a little straighter here without meaning to.",
+	},
+	["und.subzone_enter.w26.royalq.010"] = {
+		"The ironwork of the Royal Quarter is the city's finest: spikes curled like thorns along every rail, and every point filed sharp, as if the ornament expected to be used.",
+		"Even the railings here are made to warn. Black iron twists into barbs and hooks, beautiful and a little too pointed, the kind of beauty that keeps you at arm's length.",
+		"I stop to look at a railing in the Royal Quarter: wrought thorns, curved leaves of iron, and between them points sharp enough to draw a line on a finger. I don't test it.",
+	},
+	["und.subzone_enter.w26.royalq.011"] = {
+		"Best manners, now. Whatever the Warchief thinks of this court, I'm a guest in it.",
+		"Thrall made the pact; I'll keep it. Shoulders back, mouth shut.",
+	},
+	["und.subzone_enter.w26.royalq.012"] = {
+		"steps aside for a courier hurrying through the Royal Quarter with a satchel of letters sealed in black wax; the guards part for him and close behind without breaking their stillness.",
+		"keeps clear of a Forsaken messenger passing the sentinels of the Royal Quarter at a near-run, a fistful of sealed dispatches held to his chest, nobody stopping him and nobody asking.",
+		"is overtaken by a runner bound inward with black-sealed letters, who slows to a dignified walk exactly at the guards and speeds up again the moment he is past.",
+	},
+	["und.subzone_enter.w26.royalq.013"] = {
+		"The floors of the Royal Quarter are the only clean ones in the city. Somebody scrubs them, and I've never once caught them at it.",
+		"Not a stain, not a puddle, not a stray scrap of cloth: the Royal Quarter is kept the way a palace hall is kept, by servants who vanish when anyone looks.",
+		"Everywhere else in Undercity the floor tells you what passed by. In the Royal Quarter it tells you nothing at all. Someone sees to that, constantly.",
+	},
+	["und.subzone_enter.w26.royalq.014"] = {
+		"She was ranger-general of Quel'Thalas once. I catch myself looking for something elven in the Royal Quarter, a leaf in the iron, a curve of the old forests. If it's there, it's been put away.",
+		"Somewhere in this court's taste there ought to be something of Quel'Thalas, the land its queen died defending. I look for it in the carvings and find only Lordaeron's stone.",
+	},
+	["und.subzone_enter.w26.royalq.015"] = {
+		"pauses beneath a tattered tapestry left hanging in the Royal Quarter, a procession of the old kingdom's knights whose colors have gone the shade of cold tea.",
+		"halts under a long wall-hanging of riders and banners, frayed at the hem and faded nearly to one color, kept in its place by a court that took everything else down.",
+		"notices an old tapestry along one wall of the Royal Quarter, its embroidered king and knights rubbed pale, a single bright thread of gold still catching the lamplight.",
+	},
+	["und.subzone_enter.w26.royalq.016"] = {
+		"No shops, no shouting. You can hear your own boots in here, and mine are saying too much.",
+		"Royal Quarter. Quiet enough that I can hear myself think, which is rarely good news.",
+		"Not a single stall. I didn't know this city had a place where nobody wants my money.",
+	},
+	["und.subzone_enter.w26.royalq.017"] = {
+		"notices an orc envoy waiting in the Royal Quarter with a sealed tube under one arm, standing very straight, plainly uneasy among the dead and plainly determined not to show it.",
+		"falls in briefly behind a pair of troll emissaries being walked through the Royal Quarter by an escort; they chat in low voices until the inner arches, then fall quiet all at once.",
+	},
+	["und.subzone_enter.w26.royalq.018"] = {
+		"notes that the guards of the Royal Quarter stand with their backs to the inner doors and their faces to the hall, so that whatever lies beyond is kept from every visitor alike.",
+		"takes in the guards' arrangement in the Royal Quarter: every one of them faces outward, toward the visitors, and not one has a glance to spare for the doors at their backs.",
+	},
+	["und.subzone_enter.w26.tradeq.001"] = {
+		"Some of the coins changing hands in the Trade Quarter still carry King Terenas's profile. The merchants take them without a word and lay them face down.",
+		"Old Lordaeron silver still turns up at these counters, the dead king's face rubbed thin by fingers. Nobody refuses it. Nobody looks at it long, either.",
+		"A coin with Terenas on it rolls off a counter and rings across the floor. The stallholder picks it up, turns it so the king faces the wood, and goes on counting.",
+	},
+	["und.subzone_enter.w26.tradeq.002"] = {
+		"hears a porter's barrow squeal its way around the ring of the Trade Quarter, the noise leaving and coming back from the far side of the curve long after the porter is gone.",
+		"follows the shriek of a dry wheel along the Trade Quarter's curve; a porter goes by bent under crates, and his barrow keeps complaining long after he has turned the bend.",
+	},
+	["und.subzone_enter.w26.tradeq.003"] = {
+		"The Trade Quarter curves away on both sides, so the market never ends in sight. There is always one more shop coming around the bend.",
+		"No street here runs straight. The ring bends gently out of view, and every few steps it hands me another counter I hadn't seen.",
+		"A market built in a circle has no last stall. I keep walking and the next awning keeps arriving, patient as a tide.",
+	},
+	["und.subzone_enter.w26.tradeq.004"] = {
+		"watches a tailor measure a Forsaken customer twice at the shoulder, chalk a seam well loose, and say nothing about why.",
+		"pauses by a tailor's alcove where a robe is being let out for a Forsaken buyer, with room left at the seams for stitches the customer does not mention.",
+		"admires a tailor of the Trade Quarter pinning a hem with care around a shin that is more bone than leg, quick and matter-of-fact, the way any tailor works around a limp.",
+	},
+	["und.subzone_enter.w26.tradeq.005"] = {
+		"The price slates in the Trade Quarter are written twice: once in the tidy hand of Lordaeron's shopkeepers, and once below in big Orcish strokes for the allies.",
+		"Every chalked price here comes in two scripts, the old Lordaeron letters on top and Orcish underneath, a little crooked, as if added in a hurry after the pact.",
+		"Two alphabets on every slate: the merchant's own neat letters, and under them the same figure in Orcish. The alliance, as far as I can tell, is mostly written in chalk.",
+	},
+	["und.subzone_enter.w26.tradeq.006"] = {
+		"Do they ever shut up shop in this quarter? I've yet to see a single shutter down.",
+		"Every counter open, every lamp lit. Does anybody in the Trade Quarter ever go home?",
+		"Not one closed door on the whole ring. I'm starting to think they've forgotten how.",
+	},
+	["und.subzone_enter.w26.tradeq.007"] = {
+		"passes beneath a lamp-trimmer working the Trade Quarter from a ladder, topping up wick after wick and moving the ladder along the ring by a single stride each time.",
+		"steps around the foot of a ladder where a lamp-trimmer reaches up to a sconce, trims it, climbs down and carries the ladder one lamp farther, without hurry.",
+	},
+	["und.subzone_enter.w26.tradeq.008"] = {
+		"A merchant told me the alcoves of the Trade Quarter once held the coffins of Lordaeron's guild-masters. She said it lightly, and kept her stock on the old shelves all the same.",
+		"The shop niches here are just the right depth for a coffin, and a stallholder swears that's what they were, for the city's wealthy dead. Now they hold rope and candles.",
+		"According to the woman selling thread, I'm standing in front of an old burial niche. Her spools sit where a guild-master lay. She seems to think he wouldn't mind the trade.",
+	},
+	["und.subzone_enter.w26.tradeq.009"] = {
+		"observes a tauren duck under a lintel of the Trade Quarter built for human heads, misjudge it by a horn's width, and earn the silent attention of every stallholder in sight.",
+		"sees a tauren customer fold nearly double to fit under a shop arch of the Trade Quarter, while the shopkeeper inside waits with the patience of someone who has seen many horns meet that stone.",
+	},
+	["und.subzone_enter.w26.tradeq.010"] = {
+		"A leatherworker of the Trade Quarter has hides stretched on frames along the wall, and the sharp smell of tanning bark from Tirisfal cuts through everything else in the ring.",
+		"Frames of drying hides line one stretch of the ring. The tanner works the edges with a blunt scraper, and the bark smell of the Glades hangs over his whole corner.",
+		"By the leatherworker's frames the air turns bitter with oak bark. For a few steps the Trade Quarter smells like a forest floor in Tirisfal, and then it doesn't.",
+	},
+	["und.subzone_enter.w26.tradeq.011"] = {
+		"passes two Forsaken stallholders bent over a board game between customers, pieces from three different sets on one board, a match that looks to have been going for weeks.",
+		"notices a game laid out on an upturned crate between two counters, mismatched pieces mid-move; when a customer comes, the player simply rises, sells, and sits back down to think.",
+	},
+	["und.subzone_enter.w26.tradeq.012"] = {
+		"Nobody haggles loudly down here. They just name a price and wait until you feel foolish.",
+		"No shouting, no bargaining, just a flat number and a long silence. Fine. I'll pay the silence.",
+		"In other markets they'd yell at me to buy. Here they simply wait, and somehow it works better.",
+	},
+	["und.subzone_enter.w26.tradeq.013"] = {
+		"stops beside the mailbox of the Trade Quarter, where a Forsaken clerk sorts a bundle of letters into slots, pausing on one addressed in a living child's round hand.",
+		"lingers while a postal clerk at the Trade Quarter's mailbox squares a stack of envelopes, reads each name under the lamp, and drops them through with a soft, regular clap.",
+		"lingers by the mailbox long enough to see a Forsaken post its letter, hesitate, and stand there a moment with the empty hand still raised to the slot.",
+	},
+	["und.subzone_enter.w26.tradeq.014"] = {
+		"The bank of the Trade Quarter keeps its clerks behind a counter so tall that only their eyes show over it. Two green lamps, a pen, and my savings.",
+		"Bankers here peer at you over the counter like owls over a ledge. The glow of their eyes is the only light on that side of the wood.",
+	},
+	["und.subzone_enter.w26.tradeq.015"] = {
+		"The Trade Quarter. I know which counter gives honest weight, which clerk counts slowly on purpose, and where to stand out of the way. It's good to know a market by heart.",
+		"My own city's market. I could walk the ring with my eyes shut and name every stall by its noise: the scale, the scissors, the creak of the tanner's frames.",
+		"Back among our own stalls. Nobody here stares at my jaw or counts my stitches; they only count my coins, which is the kind of attention I can afford.",
+	},
+	["und.subzone_enter.w26.tradeq.016"] = {
+		"An ally's market. I'll pay their prices and keep my opinions; that's what a pact is for.",
+		"The Forsaken sell to the Horde at fair weight. The least I can do is buy without making faces.",
+	},
+	["und.subzone_enter.w26.tradeq.017"] = {
+		"hears the auctioneers of the Trade Quarter read out a lot in voices flat as slate, while a small brass bell marks every closing bid with a single dry tap.",
+		"pauses at the auction counter, where a clerk reads the lots in a level voice and a tiny bell taps once each time a sale is sealed, like a spoon against a cup.",
+		"listens to the slow liturgy of the auction counter: a name, a figure, a tap of the bell, and the next name, never louder, never faster.",
+	},
+	["und.subzone_enter.w26.tradeq.018"] = {
+		"A cook's counter in the Trade Quarter sells to the living guests and nobody else, and its owner, who can't taste a thing, seasons by recipe card and by the faces of her customers.",
+		"The food stall here belongs to a Forsaken who no longer eats. She reads the spices off a stained card and watches the orc at her counter chew, waiting for his verdict.",
+		"Somebody runs a cookshop down here for the allies. She tastes nothing herself, so she watches her customers eat, very closely, like a scholar reading a hard page.",
+	},
+	["und.subzone_enter.w26.tradeq.019"] = {
+		"Bank on one side, auctions on the other. My purse is the rope in this tug of war.",
+		"Between the vault and the auction bell, my coins have two places to die. Choose wisely, coins.",
+	},
+	["und.subzone_enter.w26.warq.001"] = {
+		"runs an eye along a weapon rack of the War Quarter where every grip has been wrapped in fresh, rough leather, thick enough for fingers that no longer close quite as tight as they did.",
+		"notes that the practice weapons in the War Quarter all wear new grips of coarse hide, wound thick and tacky, so that a dead hand can hold on as well as a living one.",
+		"takes in a rack of training weapons whose handles are bound and rebound in leather, layer over layer, built up for hands that have lost some of their grip.",
+	},
+	["und.subzone_enter.w26.warq.002"] = {
+		"A trainer of the War Quarter keeps a ledger of pupils on a stand by the wall. Some names have a neat line drawn through them, and beside each line, in the same hand, a place in the Glades.",
+		"On a lectern near the drill lies a roll of names. A few are struck out, carefully, never scribbled. The trainer turns the page without looking at them, which is its own kind of looking.",
+		"The War Quarter's roll of pupils is long, and here and there a name has been crossed through with one straight stroke. Nobody tells me where those soldiers went. The ledger does: a word, Scarlet, written small.",
+	},
+	["und.subzone_enter.w26.warq.003"] = {
+		"stops to watch an orc and a Forsaken spar in the War Quarter: the orc roars with every blow, the Forsaken answers without a sound, and both keep glancing at the trainer for the verdict.",
+		"lingers by a sparring pair of the War Quarter, an orc who bellows and a Forsaken who never makes a noise, the din and the silence taking turns as if they had rehearsed it.",
+	},
+	["und.subzone_enter.w26.warq.004"] = {
+		"Oil, old leather and cold iron. Most honest smell in the whole city.",
+		"Smells like a barracks in here. After the rest of Undercity, that's a compliment.",
+		"War Quarter. Rust, grease and good straps. I could stay a while.",
+	},
+	["und.subzone_enter.w26.warq.005"] = {
+		"The sparring ground of the War Quarter is spread with sawdust, pale and resinous. Somebody hauls it down from the pine mills of Tirisfal, and somebody sweeps it out once it goes dark with grime.",
+		"Fresh sawdust on the drill floor, still smelling of pine. It must come down from the Glades by the cartload, the one clean smell in a quarter of oil and iron.",
+	},
+	["und.subzone_enter.w26.warq.006"] = {
+		"Under the Forsaken banners of the War Quarter hangs an older cloth, faded blue and white: a pennant of Lordaeron's army, kept by someone and hung lower down, where it doesn't argue with the new colors.",
+		"Behind the drill yard, beneath the new standards, I spot a scrap of the old kingdom's blue and white. Nobody took it down. Nobody hung it high either.",
+		"One pennant in the War Quarter doesn't match: the blue and white of the king's old regiments, frayed to a lattice. It hangs below the others like a junior officer who refuses to retire.",
+	},
+	["und.subzone_enter.w26.warq.007"] = {
+		"Watch your feet in the War Quarter. Somebody's always dropped a helmet.",
+		"Mind the gauntlet on the floor. There's always one, and it's never anybody's.",
+	},
+	["und.subzone_enter.w26.warq.008"] = {
+		"halts as a sergeant of the War Quarter reads out a list of postings in a dry voice, Brill, the Bulwark, the coast, and soldiers step forward at their names without a word.",
+		"comes upon a sergeant calling the roll for the Deathguard's watches in the Glades, each name answered by a single step forward and a scrape of boots on stone.",
+		"waits while an officer of the War Quarter pins a fresh posting sheet to a pillar; within moments a ring of Forsaken soldiers has gathered to read it, silent, unhurried.",
+	},
+	["und.subzone_enter.w26.warq.009"] = {
+		"Somewhere in the War Quarter a grindstone turns under a foot treadle, the long rasp of an edge going round and round, steady as a cart on a cobbled road.",
+		"The grindstone never seems to stop here. Whoever works it keeps the treadle going at the same pace, and the hiss of metal on stone becomes the floor I walk on.",
+		"Under all the drill noise there's a quieter one: a whetstone wheel turning, a slow scrape, a pause, the scrape again. The patient part of war.",
+	},
+	["und.subzone_enter.w26.warq.010"] = {
+		"Orcs and trolls drill in the War Quarter too, under Forsaken eyes. The pact looks its best in places like this: one side grunts at every blow, the other never makes a sound, and the trainer corrects both.",
+		"A troll sparring with a Forsaken, a tauren holding the dummy steady for them both. Whatever the chieftains think of each other, the Horde trains well together down here.",
+	},
+	["und.subzone_enter.w26.warq.011"] = {
+		"Dented breastplates stand along one wall of the War Quarter like a row of sentries, each with a chalk ring around its worst dent and a word beside it: high, late, open.",
+		"The trainers keep their failures on display: old armor on stands, every dent circled in chalk with a note. One says only 'again'. Another says 'never'.",
+		"A line of ruined cuirasses on wooden stands, each wound in the metal labeled in chalk. The War Quarter teaches from the armor of those who learned the lesson the hard way.",
+	},
+	["und.subzone_enter.w26.warq.012"] = {
+		"pauses at an armorer's bench where a helm is being fitted to a Forsaken soldier, the armorer packing felt where a cheek is missing so the steel will sit true.",
+		"glances into an armorer's alcove as a smith shapes the lining of a helmet to a Forsaken face, pressing in padding with his thumbs where the bone shows, frowning until the fit is right.",
+		"spots an armorer of the War Quarter adjusting a gorget for a soldier whose jaw is wired shut, loosening one strap, tightening another, with the care of a tailor at a wedding.",
+	},
+	["und.subzone_enter.w26.warq.013"] = {
+		"If I train here long enough, do I learn to hit things without grunting?",
+		"Nobody here shouts on the blow. I'll try it. Quietly. Probably badly.",
+	},
+	["und.subzone_enter.w26.warq.014"] = {
+		"Along the edges of the War Quarter old tombs still show their carved knights, stone hands folded on stone hilts. The drill goes on around them, and nobody leans a weapon on a lid.",
+		"Crypt lids line the walls of the drill yard, each with a knight cut in relief, faces worn smooth. They were buried with honors once. Now they watch the training, and the training is careful around them.",
+		"The War Quarter was a soldiers' crypt before it was a barracks, and it shows: effigies of armored men lie along the walls, gauntlets crossed, still on duty in their way.",
+	},
+	["und.subzone_enter.w26.warq.015"] = {
+		"hears a drillmaster of the War Quarter count the cadence in a flat voice, numbers and nothing else, and a line of soldiers move to each number as if pulled by the same string.",
+		"listens as a trainer calls the strokes, one, two, three, four, toneless as a tally, while a dozen pupils answer each count with a single movement and no other sound.",
+		"follows the War Quarter's drill by ear alone: a dead voice counting, a dozen boots striking the floor at once, a pause, the count beginning over.",
+	},
+	["und.subzone_enter.w26.warq.016"] = {
+		"The trainers here never ask a Forsaken what they were before. In the War Quarter you are what you can still lift, and how long you can keep it up.",
+		"Nobody in the War Quarter asks me about my old life. They check my grip, my stance, which joints still bend. The rest stays buried, where I left it.",
+	},
+	["und.subzone_enter.w26.warq.017"] = {
+		"watches a pupil at the weapon master's racks in the War Quarter lift a polearm, a mace and a heavy axe in turn, weigh each with a frown, and put back all three.",
+		"lingers near the weapon master's corner, where a young soldier tests the balance of weapon after weapon on two fingers while the master leans on the wall and waits for the right one.",
+		"eyes the long racks of the War Quarter's weapon master, every kind of arm hung in its place, and the master himself watching a pupil choose, saying nothing until the pupil chooses wrong.",
+	},
+	["und.subzone_enter.w26.warq.018"] = {
+		"A smithy's hammer somewhere in the War Quarter keeps time with the drill and never quite manages it, always half a beat behind, like a soldier who hasn't learned the count.",
+		"The anvil and the drill argue under the vault: the smith's hammer falls on its own rhythm, the drill on another, and every so often they agree by accident.",
+		"Two rhythms fill the War Quarter, the drill's count and a smith's hammer, and they never quite meet. My feet can't decide which one to follow.",
+	},
+	["und.thanks.w26.grateful.001"] = {
+		"My thanks. Little is given for nothing under these vaults, and that makes this worth more.",
+		"In a city that counts every coin, a gift stands out. Thank you.",
+		"Gratitude, plainly given. Things done freely are scarce down here.",
+	},
+	["und.thanks.w26.grateful.002"] = {
+		"I owe you, and debts don't rot in this city. You'll have it back.",
+		"Thanks. Consider it written down; the bankers here never let a ledger fade.",
+		"That's a debt, then. Down here they last longer than their owners.",
+	},
+	["und.thanks.w26.grateful.003"] = {
+		"Thank you. Dead or not, I still know a kindness when it finds me.",
+		"Thanks. The grave took a great deal from me; it didn't take my manners.",
+		"You have my gratitude, for what a dead {g:man's|woman's} gratitude is worth. More than you'd think.",
+	},
+	["und.thanks.w26.grateful.004"] = {
+		"Good. Thanks. Don't tell the guards I was grateful; they'll think I'm sickening for something.",
+		"Thanks. And not a word to anyone; I've a grim face to keep up.",
+		"Obliged. Let's leave it there before someone takes notes.",
+	},
+	["und.thanks.w26.grateful.005"] = {
+		"If anyone in the Trade Quarter asks, I paid you handsomely. Thanks!",
+		"Much obliged. Tell the merchants I tipped well; it'll do my name good.",
+		"Thanks. Word gets round this city fast; let it say I was generous.",
+	},
+	["und.thanks.w26.grateful.006"] = {
+		"That's a kindness I didn't expect under the ruins. Thank you.",
+		"Kindness is about the last thing anyone looks for down here. Thanks for proving that wrong.",
+		"Kindly done, and unlooked for. Thanks.",
+	},
+	["und.thanks.w26.grateful.007"] = {
+		"With thanks, in the old Lordaeron manner: head bowed, hand open.",
+		"I thank you as they once did at the court above: briefly, and with a bow.",
+		"My thanks, and a bow the old kingdom would have approved of.",
+	},
+	["und.thanks.w26.grateful.008"] = {
+		"Thanks, and a nod. The Forsaken taught me a nod can carry the rest.",
+		"A nod, then, and my gratitude. This city has made me sparing with words.",
+		"Grateful. You'll get no long speech, only this nod, and it's sincere.",
+	},
+	["und.thanks.w26.grateful.009"] = {
+		"The apothecaries would love to know what makes a person that decent. Thanks; I won't tell them.",
+		"Ha, thanks. Kindness like that, the Apothecarium would want to bottle.",
+		"Grateful, truly. Keep that up and someone in a stained apron will want to study you.",
+	},
+	["und.thanks.w26.grateful.010"] = {
+		"Kindly done. Truly, kindly.",
+		"Appreciated. That's not a word I use lightly in this city.",
+		"Short words, but I mean every one: thank you.",
+	},
+	["und.thanks.w26.grateful.011"] = {
+		"Thanks! That's the first thing in a while that hasn't smelled of the canals.",
+		"Cheers. The lamps look a shade less green, somehow.",
+		"Oh, thank you. Even the ironwork on the walls looks friendlier now.",
+	},
+	["und.thanks.w26.grateful.012"] = {
+		"Thank you. I'll say it softly; voices carry here, and this one is meant for you.",
+		"Thanks, quietly. Not everything said in these halls needs an audience.",
+		"My gratitude, kept low. These arches would only pass it round.",
+	},
+	["und.thanks.w26.grateful.013"] = {
+		"This city is built from things people did for themselves. This wasn't one. Thanks.",
+		"Most hands here are busy with their own affairs. Yours weren't. Thank you for that.",
+	},
+	["und.thanks.w26.grateful.014"] = {
+		"Cheers. Next time there's a bank queue, I'll hold your place.",
+		"Thanks! Find me if you ever need someone to haul a crate up a ramp.",
+	},
+	["und.travel.w26.homestone.001"] = {
+		"There's a bid at the auction house I was watching climb. It'll close without me, and I'll never know who wanted that thing so badly.",
+		"Somebody is about to win the bidding I was following. I'll never learn who. The stone doesn't wait for gossip.",
+		"Two strangers were in the middle of outbidding each other, and the stone takes me before the end. Every story down here stops halfway for me.",
+	},
+	["und.travel.w26.homestone.002"] = {
+		"closes a hand over the hearthstone while a Forsaken clerk is still mid-sentence; the sentence finishes politely, to an empty patch of floor.",
+		"lets the stone's glow rise just as a nearby merchant begins a long explanation, and leaves the explanation to the lamp.",
+	},
+	["und.travel.w26.homestone.003"] = {
+		"For a moment the stone's pale light and the city's green argue over my hands. The stone wins, as it always does.",
+		"The hearthstone glows a clean, plain color, the only one down here that isn't green. Then it's the only color there is.",
+		"Green lamplight on one side, the stone's own glow on the other. They meet on my knuckles, and the vaults let go.",
+	},
+	["und.travel.w26.homestone.004"] = {
+		"Hold that thought. I'll come back for it, probably.",
+		"Don't wait up. I mean that kindly.",
+		"Mind my spot, will you? I won't be long. Probably.",
+	},
+	["und.travel.w26.homestone.005"] = {
+		"Nobody watches me go. Nobody watched me come, either. The city keeps its eyes on its own work and lets travelers pass like drafts.",
+		"The dead go on with their business as the light takes me. I'm one more small disturbance in a city that has outlasted bigger ones.",
+	},
+	["und.travel.w26.homestone.006"] = {
+		"draws the hearthstone's glow up under a ledge where a rat sits washing its face. The rat pauses, considers, and goes on washing.",
+		"has a single witness as the stone's light gathers: a rat on a pipe, which has seen stranger things vanish and goes back to its crumb.",
+	},
+	["und.travel.w26.homestone.007"] = {
+		"The arches go last. They fold one into the next like a hand of cards closing, and the city is put away.",
+		"First the voices thin, then the lamps. The vaults hold out longest, curve upon curve, until even they give way to the stone's light.",
+		"One arch, then the arch behind it, then the dark behind that: the city closes ring by ring, from the inside out.",
+	},
+	["und.travel.w26.homestone.008"] = {
+		"The damp will stay in my cloak a good while after. Undercity always travels a little way with whoever leaves it.",
+		"Wherever I end up, I'll smell of these vaults for a while. The city sends a little of itself along, whether you ask or not.",
+		"The apothecaries' sharp smell is still in my sleeves as the light rises. It'll be the last of the city to let go.",
+	},
+	["und.travel.w26.homestone.009"] = {
+		"folds a list of errands in half, three of them still undone, and lets the hearthstone take {g:him|her} from between two arches.",
+		"tucks the unfinished errands back into a pocket for some other visit, and is gone from the ring before the next porter passes.",
+	},
+	["und.travel.w26.homestone.010"] = {
+		"The chill of the vaults lets go of my fingers last. A cold like that doesn't so much leave as get left behind.",
+		"Everything goes at once except the cold in my hands. It lingers a moment longer, the city's grip loosening one finger after another.",
+		"As the light comes, my hands are the last thing to remember the vaults: stiff, cold, and then suddenly somewhere else.",
+	},
+	["und.weather_change.w26.drench.001"] = {
+		"stops beside a Deathguard at the foot of a ramp wringing out the hem of a sodden tabard, slowly and thoroughly, as if it were a duty on the roster.",
+		"finds a guard just down from the ruins squeezing rainwater out of a tabard, twist by patient twist, onto the flagstones.",
+		"passes a Deathguard back from a post above, wringing a dark puddle out of one sleeve without a word or any hurry.",
+	},
+	["und.weather_change.w26.drench.002"] = {
+		"The letter waiting for me at the mailbox is soft at the corners and the ink has bled. It's raining in Tirisfal, then, and the post came through it.",
+		"Mail's come down damp. Somebody's careful handwriting has run into little blue rivers: rain on the road above.",
+		"Every letter in the box feels like a wet leaf this time. Rain over Tirisfal, and the couriers didn't bother with oilcloth.",
+	},
+	["und.weather_change.w26.drench.003"] = {
+		"stops to let a merchant drag a crate of candles back from the wall, where a sheet of rainwater has started to run down the old stone.",
+		"steps around a seller hauling her bolts of cloth away from an archway, the stone behind them suddenly dark and glistening with rain from above.",
+		"sees a stallkeeper slide every box on his counter a hand's width inward, eyes on the wall, where the rain overhead has found a way in.",
+	},
+	["und.weather_change.w26.drench.004"] = {
+		"Raining up top. You can tell: everyone coming down looks like they lost an argument with a bucket.",
+		"It's pouring on the Glades. Look at the hoods on anyone just down from above. Every one of them is sulking.",
+		"Rain above, I'd wager. Nobody walks that grimly unless their boots are full.",
+	},
+	["und.weather_change.w26.drench.005"] = {
+		"A wet leaf is stuck to the heel of the courier ahead of me, brown and bright with rain. It rode all the way down from the Glades without anyone asking it.",
+		"Someone tracked a whole smell down the ramp: wet earth, rotting leaves, rain on old orchards. For a moment the vault smells of Tirisfal.",
+		"Rain must be soaking the Glades. The air near the lifts smells of turned soil and drenched bark, a smell the city can't make for itself.",
+	},
+	["und.weather_change.w26.drench.006"] = {
+		"hears a new note under the usual murmur of the city: the old sewer channels running full and fast, carrying the rain of Lordaeron somewhere deeper.",
+		"pauses at a drain cover and listens to water rushing below it, loud and hurried, the rain above passing straight through the city on its way down.",
+		"feels the flagstones carry a low, steady rush, the ancient drains under the ring swallowing whatever the rain pours onto the ruins above.",
+	},
+	["und.weather_change.w26.drench.007"] = {
+		"Rain above, and the damp finds its way into my wrappings. For a while I'll smell of the grave more than usual. Nobody here will mention it.",
+		"Rain used to run off me. Now it seeps down into the vaults and into the seams of me, and the stitches tighten like wet rope.",
+		"Wet weather in Tirisfal. My joints know before the drains do; the old cracks in me drink the damp like a cellar wall.",
+	},
+	["und.weather_change.w26.drench.008"] = {
+		"watches a rat haul itself out of an overflowing drain, shake the rainwater from its coat in one furious shiver, and stalk off looking insulted.",
+		"steps back as a bedraggled rat climbs from a flooded gutter onto the walkway, flicks the wet from its whiskers, and glares up at the world above.",
+		"spots three rats sitting in a row on a dry ledge above a gurgling grate, waiting out the rain like travelers under an awning.",
+	},
+	["und.weather_change.w26.drench.009"] = {
+		"The ramps are printed with mud, boots and hooves and paws, every set of them fresh from the rain. A Forsaken with a broom follows them down, erasing the map.",
+		"Wet tracks all the way down from the lifts, a muddy record of who came in from the rain. By the bank they thin out; by the inn they're gone.",
+		"Somebody is pushing rainwater off the walkway into the canal with a wide wooden broom, stroke after stroke. That's a job that only exists when Tirisfal is wet.",
+	},
+	["und.weather_change.w26.drench.010"] = {
+		"Going up? Take a hood. The guards say the steps to the ruins are running like a brook.",
+		"If you're headed above, wrap your pack. It's coming down hard, by all the dripping.",
+		"Mind your maps if you're going up. Rain on the Glades, and paper's the first thing it ruins.",
+	},
+	["und.weather_change.w26.drench.011"] = {
+		"A guard by the ramp is oiling every link of his mail and muttering about rust. The rain hasn't touched him. He's preparing for it on principle.",
+		"Two guards are arguing about the rain above, whether it'll get into the hinges of the gates. Neither of them has been up there since the shift began.",
+		"Rain over the ruins, says the guard, and goes back to rubbing grease into his gauntlet with the face of someone who's lost this fight before.",
+	},
+	["und.weather_change.w26.drench.012"] = {
+		"catches the hiss and spit of a torch by the lift shafts where the rain is finding it from above, until a guard lifts it from its bracket and sets it further in.",
+		"eyes a lamp in its cage near the lifts sputtering at each falling drop, smoke curling, while a Forsaken patiently slides an iron lid over it.",
+		"pauses as a brazier near the entrance gives a sharp hiss, a few drops of rain having made the long trip down just to land in it.",
+	},
+	["und.weather_change.w26.drench.013"] = {
+		"The herb seller's bundles came down soaked, and she's laying them out on a rack to dry. An apothecary is already haggling, rain or no rain.",
+		"Wet herbs at the stall, the flowers limp as old lettuce. The seller blames the rain over the Glades and charges the same.",
+		"An apothecary sends back a basket of wet roots and demands dry ones. The runner points up, toward the rain, and shrugs the shrug of the whole profession.",
+	},
+	["und.weather_change.w26.drench.014"] = {
+		"stands back as a Forsaken steps off the lift soaked through, water running from cloak and hood and jaw alike, and walks on without so much as shaking a sleeve.",
+		"meets a Forsaken just in from the rain above who simply lets it drip, unhurried, as if wetness were something that happened to other people.",
+		"stands aside for a Forsaken courier who comes down drenched, rain beading on bare bone, and does not wipe a drop of it away.",
+	},
+	["und.weather_change.w26.fairsky.001"] = {
+		"watches the trickle under an old arch slow to a drip, then to nothing, and a merchant carry off the bucket she had set beneath it, the weather above having let go.",
+		"hears a leak above a stall falter and stop; the seller glances up, nods once, and empties her pail into the canal. Fair weather in Tirisfal.",
+		"notices that the wet streak on a vault wall has stopped growing, its edges already paling: the weather over the ruins must have turned.",
+	},
+	["und.weather_change.w26.fairsky.002"] = {
+		"The boots coming down the ramps are dusty now instead of muddy. Fair up in the Glades, then; the road's dried out.",
+		"Dust, not mud, on the hems of the travelers. That's how fair weather looks from down here: a little gray powder on a cloak.",
+		"Somebody's pack left a dry, pale smear of road dust on the counter. The Glades have dried, if the dust is anything to go by.",
+	},
+	["und.weather_change.w26.fairsky.003"] = {
+		"Weather's turned fair up top, they say. Lovely for anyone in a hurry. Look around; that's nobody.",
+		"Clear over the Glades, apparently. Somebody tell the city. Actually, don't. It won't care.",
+		"Fine weather in Tirisfal. I'll write it down, right under 'still underground.'",
+	},
+	["und.weather_change.w26.fairsky.004"] = {
+		"looks up as a single dry leaf comes spinning down out of the dark above a walkway and lands at the feet of a Forsaken, who picks it up, turns it over, and lets it fall into the canal.",
+		"spots a crisp, brittle leaf skittering along the flagstones near the lifts, blown down by the fair breeze over Tirisfal.",
+		"stops as a curled, crackling leaf drifts down a lift shaft and settles on the stone, dry as paper: the Glades have had a fair spell.",
+	},
+	["und.weather_change.w26.fairsky.005"] = {
+		"A troll steps off the lift squinting hard, eyes still full of the brightness up there. It takes him a good while to find the lamps.",
+		"The tauren coming down blinks and rubs her eyes, dazzled from above, and walks into a pillar's shadow with visible relief.",
+		"Everyone arriving squints for the first few steps, as if the dark were bright. Fair weather above has spoiled their eyes for the city.",
+	},
+	["und.weather_change.w26.fairsky.006"] = {
+		"sees the line for the lifts going up grow longer than usual, packs shouldered, everyone keen to make the road while the weather above holds fair.",
+		"notices travelers gathering at the foot of the shafts, checking straps and buckles, the word passed among them that Tirisfal is clear.",
+		"watches a whole party of orcs and trolls shuffle toward the lifts at once, the fair weather above emptying the inn faster than any bell.",
+	},
+	["und.weather_change.w26.fairsky.007"] = {
+		"Fair weather up top, and the guards don't seem pleased. Clear roads mean the Scarlet patrols ride farther, one of them says, and the Deathguard bury more of their own.",
+		"The guards greet the news of clear weather above with a grunt. The crusaders march when it's fine, they say, and the dead of the Glades pay for it.",
+		"Nobody down here cheers a fair spell in the Glades. A guard explains it to me in four words: crusaders like dry boots.",
+	},
+	["und.weather_change.w26.fairsky.008"] = {
+		"Clear up there, they say. The crusaders can see a long way in that. So can the Deathguard.",
+		"Fair over Tirisfal. Good for the lookouts, whichever side they're on.",
+		"Weather's cleared on the Glades. Every watchtower up there will be earning its keep.",
+	},
+	["und.weather_change.w26.fairsky.009"] = {
+		"The dark seams in the vault are paling, slowly, from the edges in. Somewhere above, the weather has turned dry, and the stone is the last to hear of it.",
+		"Dry patches are spreading across the flagstones where the wet had lain so long, little pale islands. Fair up top, and the city is drying out at its own pace.",
+		"The stain on the wall by the stair is shrinking. Clear weather in Tirisfal reaches down here as a slow drying, a tide going out of the stone.",
+	},
+	["und.weather_change.w26.fairsky.010"] = {
+		"steps aside for a herb runner coming down with an armful of cuttings, dry and crackling and smelling of open fields, gathered while the Glades are fair.",
+		"catches the scent of dry grass and crushed stems as a gatherer passes with a full basket, the fair weather above sent down in a bundle.",
+		"sees an apothecary's runner tip a basket of dry, rustling herbs onto a counter, each stalk crisp from the clear weather in Tirisfal.",
+	},
+	["und.weather_change.w26.fairsky.011"] = {
+		"'Fair up top,' says the banker to the clerk, and the clerk to the courier, and the courier to me. Down here, good weather travels as gossip.",
+		"I've heard that it's clear over Tirisfal four times on one walk around the ring, from four mouths, each one telling it as though it were a scandal.",
+		"The news of fair weather has gone around the whole ring faster than any courier, from stall to stall, told low, like a rumor about somebody's wedding.",
+	},
+	["und.weather_change.w26.fairsky.012"] = {
+		"turns as a Deathguard comes down off a post above and shakes out a cloak that is, for once, perfectly dry, a fine dust drifting from its folds.",
+		"catches a guard back from the upper posts slapping the dust off his gloves with something close to contentment, the weather above having given him a dry watch.",
+	},
+	["und.weather_change.w26.fairsky.013"] = {
+		"An orc at the bank is already rolling his shoulders toward the lifts. Clear up there, he says to no one, and he means to stand in it a while.",
+		"The living visitors are restless; a fair spell over the Glades pulls at them like a tide. One tauren hasn't even unpacked.",
+		"A troll tells his friend the weather's fine above and they should go and stand in it, just stand, for a bit. The friend is already walking.",
+	},
+	["und.weather_change.w26.fairsky.014"] = {
+		"Fair weather up there. There was a time I'd have gone up to feel it on my face. Now I'm content to hear about it, and that contentment frightens me a little.",
+		"Clear over Tirisfal, says the courier. I nod as if it were news from a far-off town: glad for it, in no hurry to visit.",
+		"Knowing it's fair above makes the city feel a few fathoms deeper. Home is the place you don't have to climb out of, I suppose.",
+	},
+	["und.weather_change.w26.murk.001"] = {
+		"notices fine beads of water clinging to the brows and lashes of everyone stepping down from above, the fog of the Glades worn in like a veil.",
+		"makes way for a troll come down with every tusk and braid jeweled with tiny drops, the fog of Tirisfal still sitting on him like dew on a fence.",
+		"sees by a lamp that a traveler's dark cloak is pale with fog-damp, every thread of it silvered.",
+	},
+	["und.weather_change.w26.murk.002"] = {
+		"The couriers are late, every one. Fog in the Glades, says the last to arrive; she found the road by touching fence posts, one after another.",
+		"A runner comes in late and unrepentant. Fog so thick up there, he says, he walked the last mile by the sound of the river.",
+		"The mail's slow. A courier explains to the clerk, at length, that in this fog the road to Brill keeps wandering off without her.",
+	},
+	["und.weather_change.w26.murk.003"] = {
+		"Fog over the Glades, the guard says. The Deathguard will be doubling the posts on the road. Nobody likes a crusader they can't see.",
+		"Heard the fog's down on Tirisfal. Bad weather for sentries. Good weather for anyone sneaking.",
+		"Fog up top. If you're heading out, keep to the road and say who you are before anyone has to ask.",
+	},
+	["und.weather_change.w26.murk.004"] = {
+		"feels a soft, clammy cold gathered at the foot of the lifts, the kind that does not blow but settles, the fog above pressing its weight down the shafts.",
+		"steps into a pocket of still, wet chill at the bottom of the shafts and out again, as if through the edge of the fog lying on Tirisfal.",
+		"lingers where the lifts come down and finds the air thick and quiet there, tasting faintly of wet grass, the fog's own cold come visiting.",
+	},
+	["und.weather_change.w26.murk.005"] = {
+		"glances at a guard by the lifts running a rag down the length of his halberd, wiping away a gray film of fog-damp, then starting again from the top.",
+		"watches a guard just down from the ruins dab at the eyeholes of his helm with a glove, still fogged over from the Glades.",
+		"notices the guards coming off the upper posts all carry the same dull sheen on their mail, the fog of Tirisfal dried onto it like dew on a blade.",
+	},
+	["und.weather_change.w26.murk.006"] = {
+		"The iron rails along the walkway are beaded with cold water. Fog up in the Glades; the metal down here always tells on it.",
+		"Every railing I touch comes away wet. The fog isn't down here, but its cold is, seeping out of the iron.",
+		"The chains, the hinges, the bars of the lamp cages: all of them weeping little drops. That's fog in Tirisfal, written in rust's first draft.",
+	},
+	["und.weather_change.w26.murk.007"] = {
+		"Some farmer up top lost a whole cart in the fog, the guards are saying. The horse came home on its own and looked smug about it.",
+		"Fog so thick in the Glades, I hear, a wagon went missing between two fence posts. Horse found its way back. Driver's still out there, arguing with a tree.",
+		"Lost cart, found horse, missing driver. That's the fog report from upstairs.",
+	},
+	["und.weather_change.w26.murk.008"] = {
+		"An herbalist at the stalls is packing her satchel in a hurry. Fog up top, she says; the plants of the Glades open up in the damp and practically pick themselves.",
+		"The gatherers are heading up while the fog lasts. Mushrooms and mosses, a Forsaken herbalist tells me, are never so sharp as when they've drunk a fog.",
+		"Fog means the apothecaries' runners go out in force, baskets on their arms. Something in the Glades only gives itself up when the air is wet and gray.",
+	},
+	["und.weather_change.w26.murk.009"] = {
+		"sees each lamp near the lift shafts wear a faint ring of haze, the damp the fog has pushed down softening every flame.",
+		"finds the torches by the lifts burning blurred and haloed, their light smudged by a cold wet air come down from the Glades.",
+		"pauses where the lamps nearest the shafts glow inside little globes of mist, like candles seen through a dirty window.",
+	},
+	["und.weather_change.w26.murk.010"] = {
+		"A Deathguard told me, half joking, that the fog over Tirisfal is the kingdom's old dead who never got up. She didn't laugh at the end of it.",
+		"When fog lies on the Glades, an old guard says, it's the ones the plague took and kept, walking the fields where the farms were. He says it like a weather report.",
+		"There's a saying among the guards, I'm told: fog in Tirisfal is the old capital remembering itself. Nobody down here repeats it loudly.",
+	},
+	["und.weather_change.w26.murk.011"] = {
+		"Foggy up top, they say. I'll wait it out. The ruins have kept this long; they'll keep a while more.",
+		"No hurry to go up in this fog. Lordaeron fell once already, and I'd rather not trip over the pieces.",
+	},
+	["und.weather_change.w26.murk.012"] = {
+		"sees a traveler step off the lift still holding up a lit lantern, needed every step of the way through the fog above, and pinch out the wick looking faintly sheepish.",
+		"watches an orc come down with a lantern held high before him, as if the fog had followed him in, then lower it slowly when the city's lamps take over.",
+		"notices a courier arrive with a lantern burning in broad lamplight, forgotten in her hand since the fog, and smother it under her glove.",
+	},
+	["und.weather_change.w26.murk.013"] = {
+		"Fewer living faces on the ring than usual. Fog on the Glades keeps the travelers at the inns up the road, the innkeeper says, and the lifts come down half empty.",
+		"The lifts keep arriving with nobody on them. Fog up top; the living stay where they can see their hands.",
+		"Quiet at the bank, quiet at the auction house. Nobody crosses the Glades in a fog like this unless they must, a clerk tells me, and fewer must than you'd think.",
+	},
+	["und.weather_change.w26.murk.014"] = {
+		"passes a row of cloaks hung on pegs beside a brazier near the inn, all of them gently steaming off the fog of Tirisfal.",
+		"spies the innkeeper's helper draping traveling cloaks over a rail by the fire, gray with fog-damp, a faint steam rising from every fold.",
+		"steps around a line of boots set near a brazier to dry, each pair beaded with the fine wet of the fog above, the leather slowly paling as it dries.",
+	},
+	["und.weather_change.w26.rumble.001"] = {
+		"marks a thin sift of dust falling from a seam in the vault at each far-off boom, settling on a merchant's counter until she lays a cloth over her wares.",
+		"brushes a fine grit from {g:his|her} shoulder; the thunder above is shaking loose a little of the old ceiling with every peal.",
+		"watches dust trickle from between two vault stones each time the storm overhead rolls, a slow hourglass nobody turned.",
+	},
+	["und.weather_change.w26.rumble.002"] = {
+		"hears a row of glass vials chatter on a shelf as thunder rolls through the stone, and sees the alchemist behind the counter lay a flat hand on them without looking up.",
+		"notices a stall's hanging flasks tick against each other with each distant crack of the storm, the seller's long fingers stilling them one by one.",
+		"catches the faint clink of a whole shelf of bottles shivering at once; somewhere far above, the storm has just struck close to the ruins.",
+	},
+	["und.weather_change.w26.rumble.003"] = {
+		"Hear that? Thunder. Or the Apothecarium. Either way, I'm not going up to check.",
+		"That rumble's either a storm over the Glades or an experiment gone wrong. I'll take the storm.",
+		"Thunder, I think. Down here you learn not to ask what else it could be.",
+	},
+	["und.weather_change.w26.rumble.004"] = {
+		"The canals have a current I've never seen in them, sliding toward the deep drains, driven by the storm water pouring in from above.",
+		"Storm above. The channels below the walkways are running quick and choppy, slapping the stone, as if the whole city had suddenly been tilted.",
+		"Usually the green water just sits. Now it moves, ridged and hurrying, fed by every gutter the storm is filling up top.",
+	},
+	["und.weather_change.w26.rumble.005"] = {
+		"hears the storm's wind find the lift shafts and sound them like the neck of a bottle, one long hollow note held over the whole ring.",
+		"stops as a deep, wavering moan comes down from the shafts: the gale over Tirisfal blowing across the mouths of the old wells.",
+		"listens to a low hoot that rises and falls from somewhere above the lifts, the storm playing the city like a clay whistle.",
+	},
+	["und.weather_change.w26.rumble.006"] = {
+		"A courier comes down with half a cloak; the other half, she says, is somewhere over Brill by now. The storm up there has opinions.",
+		"The runner who just came in has hair standing every way and a scratch from a flying branch. Storm in the Glades, he says, and the ruins are howling.",
+		"A messenger stamps in, wild-eyed, cloak flapping in rags. The wind up there, she tells the guard, nearly carried her into the lake.",
+	},
+	["und.weather_change.w26.rumble.007"] = {
+		"sees every torch along the ring lean the same way at once, pushed by a gust driven down the shafts, then slowly straighten as if nothing happened.",
+		"watches the flames in their iron cages flatten and stream sideways for a moment, the storm above shoving air down into the city.",
+		"notices the lamplight shudder all down the corridor in one wave, from the lifts inward, the wind of the storm reaching places it never should.",
+	},
+	["und.weather_change.w26.rumble.008"] = {
+		"Storm over the Glades. Good. Let the crusaders polish their armor in that.",
+		"Thunder up top. Somewhere a Scarlet is standing guard in a puddle, and I find that very restful.",
+	},
+	["und.weather_change.w26.rumble.009"] = {
+		"No sound reaches me from the storm, not really. Only a pressure in the ears, slow and heavy, each time the thunder leans on the stone above.",
+		"It isn't hearing, exactly. The storm over Tirisfal arrives as a dull push behind the ears, and then a faint ringing when it lets go.",
+		"Thunder through this much rock is felt more than heard: a thickness in the ears, a hum in the teeth, gone before I can name it.",
+	},
+	["und.weather_change.w26.rumble.010"] = {
+		"watches two Forsaken lean their weight on an iron hatch in the wall and bolt it shut, cutting off a roar of storm water pouring down some forgotten chute.",
+		"sees a workman haul a sluice gate down across a channel, the brown water of the storm above backing up behind it, foaming and furious.",
+		"steps aside for a Forsaken carrying a long iron hook to a grating, where the storm has jammed branches and leaves torn from the Glades.",
+	},
+	["und.weather_change.w26.rumble.011"] = {
+		"An old guard by the bank stops talking at each thunderclap and starts counting in a whisper. Habit, he says, from the siege, when the stones were coming over the walls.",
+		"Every time the storm cracks, the Forsaken clerk beside me flinches and then smooths her ledger, as if thunder were a thing she was told to ignore, a long time ago.",
+		"A guard tells me thunder still sounds like the city falling. He was on the walls when it did, he says, and every storm brings it back down.",
+	},
+	["und.weather_change.w26.rumble.012"] = {
+		"My knees knew about this storm before the thunder did. Stone above, stone below, and still the weather finds the joints.",
+		"A deep ache in the shoulders, and then the first far rumble. Whatever the city keeps out, the storm gets in anyway, by way of the shoulders.",
+		"Funny thing: under all this rock, I still feel the storm in my wrists, a dull grumble that arrives just ahead of the real one.",
+	},
+	["und.weather_change.w26.rumble.013"] = {
+		"sees the benches near the inn fill with wet orcs and trolls who have decided the storm above can wait for them, rather than the other way round.",
+		"spots a knot of travelers settling by the inn door with their packs still on, cocking their heads at every rumble, plainly in no hurry to go back up.",
+		"passes a tauren seated on the floor by the inn with his back to a pillar, ears flicking at each roll of thunder, waiting it out as patiently as stone.",
+	},
+	["und.weather_change.w26.rumble.014"] = {
+		"A sharp, scorched smell drifts down the lift shafts, like a struck flint the size of a house. Lightning, the guards say, somewhere in the ruins.",
+		"The air near the lifts smells briefly of hot iron and split stone. One of the old towers up there took a strike, a guard mutters, as if it had it coming.",
+		"Something up in the ruins was hit; you can smell it even here, a clean burnt sharpness, and the guards at the lifts look at each other and say nothing.",
+	},
 ]==])

@@ -6613,4 +6613,2254 @@ AU:RegisterRegionalTexts("dunmorogh", "enUS", "eastern_ironforge", [==[
 		"This city measures everything: ore by the weight, ale by the mug, grudges by the generation. I've no idea what scale to put this on. Maybe that's what makes it mine.",
 		"Ironforge has a measure for everything but this. The ore has its scales, the stout its mugs, the feuds their centuries. My small job doesn't fit any of them, and I don't mind.",
 	},
+	["ifo.dawn.w26.daybreak.001"] = {
+		"watches the clerks of the Vault of Ironforge unlock their ledgers one by one and set them squarely on the counters; whatever the hour is outside, the bank has decided it is morning.",
+		"listens as a bank clerk unbars a shutter and straightens a pen beside the ink: the first small sounds of the Vault waking up with the dawn outside.",
+		"hears keys turning one after another along the counters of the bank as the clerks come on; dawn, by the bank's reckoning, has arrived.",
+	},
+	["ifo.dawn.w26.daybreak.002"] = {
+		"The smell of sausages frying has started up somewhere near the tavern, and the porters are drifting toward it in ones and twos. That's the dawn, as far as anyone in here can tell.",
+		"Somebody is frying onions at this hour, which means it's dawn outside. In a city without windows, the cooks keep the clock.",
+		"First the smell of fat in a pan, then the clatter of bowls, then the porters lining up. Under the mountain, dawn arrives through the nose.",
+	},
+	["ifo.dawn.w26.daybreak.003"] = {
+		"notices an auction clerk pinning up the first lots of the day, while two early bidders already hover at her elbow pretending not to be in a hurry.",
+		"finds the auction house waking: a clerk with chalk on her sleeves, a fresh list of lots, and the same three early dwarves who seem to be there every dawn.",
+		"catches an auctioneer clearing his throat at the empty counter, practicing, while the first bidders of the dawn shuffle in with their purses.",
+	},
+	["ifo.dawn.w26.daybreak.004"] = {
+		"Somewhere toward the Mystic Ward the priests will be lighting fresh candles for the dawn. I can't hear them from here, but the hall feels different, as if someone had opened a window in a house that has none.",
+		"It's dawn outside, a guard says. The priests of the Hall of Mysteries greet it every morning without ever seeing it, which strikes me as either great faith or great patience.",
+		"Dawn, apparently. In the Mystic Ward they'll be murmuring their first words to the Light, under all this rock. I suppose the Light doesn't need a window either.",
+	},
+	["ifo.dawn.w26.daybreak.005"] = {
+		"hears the first tram car of the dawn rattle into Tinker Town in the distance, and sees a gnome asleep over a workbench lift her head at the sound, goggles askew, and reach for a wrench.",
+		"glimpses a gnome stirring at her bench as the dawn's first tram comes clanking in from Stormwind, blinking at the half-built device in front of her, and picking up exactly where she left off.",
+		"sees the first early passengers come up from the tram, still yawning, clutching their bags; the dawn car from Stormwind is in, and Tinker Town begins to bustle around them.",
+	},
+	["ifo.dawn.w26.daybreak.006"] = {
+		"Dawn, is it? The shutters are only half up, so I'll take that as a yes.",
+		"Early yet. Even the merchants are still yawning.",
+		"If that's the dawn crowd, I'm glad I'm not the one opening the shop.",
+	},
+	["ifo.dawn.w26.daybreak.007"] = {
+		"Dawn is when the lamp-keepers do their rounds with the oil cans, while the halls are still thin. They work along the walls without a word, and the light steadies behind them, lamp by lamp.",
+		"The halls at dawn belong to the people who keep the city running: a lamp-keeper with an oil can, a water carrier with two buckets, a boy with a broom. By the time the crowds come, all of it will look as if it did itself.",
+	},
+	["ifo.dusk.w26.nightfall.001"] = {
+		"stands back as the merchants along the hall pull their shutters down one after another, each pausing to count the day's coin into a small locked box before the night.",
+		"hears shutters rattle down along the shops of the city as dusk falls outside, and a merchant counting half aloud behind one of them.",
+		"lingers by a shopkeeper as she drapes a cloth over her wares, locks the box with the day's takings, and gives the counter a last pat, as if putting a beast to bed.",
+	},
+	["ifo.dusk.w26.nightfall.002"] = {
+		"Somebody in the tavern is tuning a fiddle, badly, and someone else is pushing two tables together. Dusk outside, then: the hour this city stops making things and starts making noise.",
+		"The tavern's door has stopped swinging shut; it just stays open, and the voices spill out into the hall. A guard passing says it's dusk outside. Inside it's the start of something louder.",
+		"At dusk, they say, the Stonefire puts out its extra benches. I can hear them scraping into place from here, and the first song that never gets past its second line.",
+	},
+	["ifo.dusk.w26.nightfall.003"] = {
+		"meets the night watch filing out toward the gate in heavier cloaks, and a guard lighting the braziers by the entrance against the dark that is coming down outside.",
+		"marks the guards at the entrance changing into thick cloaks and lighting two braziers by the threshold; dusk, outside, and the night watch means to be warm for it.",
+		"passes the guardroom by the entrance just as the dusk watch is handed its lanterns, each guard checking wick and oil before stepping out toward the gate.",
+	},
+	["ifo.dusk.w26.nightfall.004"] = {
+		"Dusk outside, by the sound of it: somewhere a dwarf is calling a child's name down the hall, patiently the first time, less patiently the third.",
+		"The names have started: mothers and fathers calling small dwarves in from wherever they've been running all day. It must be dusk out there; the city's young are being gathered up like tools at the end of a shift.",
+		"A small gnome is being marched past by an older one, protesting all the way that it can't possibly be dusk already. The older one has clearly heard this argument before.",
+	},
+	["ifo.dusk.w26.nightfall.005"] = {
+		"watches a patrol of mountaineers come in from the gate as dusk falls outside, hand their reports to a sergeant, and stand in a tired row while he reads every one.",
+		"makes room for a returning patrol, mud to the shins, heading for the guardroom with their reports before the dark comes down outside.",
+		"spots the returning mountaineers stacking their rifles in a rack by the entrance at dusk, each keeping a hand on the stock a moment longer than needed.",
+	},
+	["ifo.dusk.w26.nightfall.006"] = {
+		"Dusk out there, the guards say. That's the day's work done, whether it's done or not.",
+		"Day's ending outside. Whoever's buying, I'm listening.",
+		"Dusk, by the shutters. Time to find a bench and let the day go.",
+	},
+	["ifo.dusk.w26.nightfall.007"] = {
+		"The trainers of the Military Ward will be sending their pupils off about now; you can hear the last practice blows from far down the hall, slower, then none. Dusk, then, out there.",
+		"Dusk outside. The scholars of the Hall of Explorers will be rolling up their maps and weighting them down for the night, and arguing, I'd bet, about whose turn it is to put out the lamps.",
+	},
+	["ifo.farewell.w26.parting.001"] = {
+		"I'm off. If anyone asks, I went that way and never once looked back at the auction house.",
+		"Farewell. I'm leaving before the auction house tempts me again.",
+		"Off I go, purse lighter and heart heavier. The auction house won this round.",
+	},
+	["ifo.farewell.w26.parting.002"] = {
+		"Go with the mountain's strength in yer legs.",
+		"Off ye go, and mind the loose scree on the way down. The mountain sheds it for friend and stranger alike.",
+		"Fare ye well, and may the stone under ye never shift.",
+	},
+	["ifo.farewell.w26.parting.003"] = {
+		"Goodbye. I'm going somewhere I can hear myself think. Possibly Loch Modan.",
+		"I'm off to find a silence. There isn't one left in this city.",
+		"So long. My ears are begging me to go somewhere without anvils.",
+	},
+	["ifo.farewell.w26.parting.004"] = {
+		"There'll be a lamp burning somewhere in these halls when you come back. There always is.",
+		"Go well. Whatever you meet outside, these walls will be just as thick when you return.",
+		"Mind yourself. I'd like to see that face again, in this light or any other.",
+	},
+	["ifo.farewell.w26.parting.005"] = {
+		"I'm taking the tram, and I'll spend the whole ride not thinking about what's above the tunnel. Goodbye.",
+		"Goodbye for now. The tram's waiting, and I've a whole ride of not thinking about the deep to get through.",
+		"Be seeing you. If the tram shakes, look for whoever's gripping the seat hardest. That's me.",
+	},
+	["ifo.farewell.w26.parting.006"] = {
+		"Farewell. I'll nod to the guards on my way out; one of these years they'll nod back.",
+		"I mean to make a guard smile on my way out. Wish me luck; nobody ever has.",
+		"So long. If I get a nod out of a guard as I go, I'll count it a victory.",
+	},
+	["ifo.farewell.w26.parting.007"] = {
+		"Farewell. May whatever tests you out there find tempered steel, not brittle iron.",
+		"Come back the way good iron comes out of the quench: harder, and without a crack. Go well.",
+		"Safe roads. May the world strike you only where you're strongest.",
+	},
+	["ifo.farewell.w26.parting.008"] = {
+		"Bye for now. I'm off to the Hall of Explorers, where I'll be lectured, dusted and probably labeled.",
+		"The Explorers' League wants a word, and their words come in volumes. Farewell.",
+		"If I'm not back soon, look in the Hall of Explorers, on a shelf, between two old pots. Goodbye.",
+	},
+	["ifo.farewell.w26.parting.009"] = {
+		"Goodbye. Whatever road you take, keep clear of Grim Batol. Every dwarf I've asked says the same.",
+		"Fare you well. And if the road takes you near Grim Batol, let it take you around.",
+		"Go safely. The old miners say some roads in Khaz Modan are best left to the dark. Believe them.",
+	},
+	["ifo.farewell.w26.parting.010"] = {
+		"It's a long walk to the gate from anywhere in this city; I'd better start now. Farewell.",
+		"In Ironforge, leaving takes longer than arriving. Something about the ring. Goodbye.",
+	},
+	["ifo.farewell.w26.parting.011"] = {
+		"Farewell, said softly. Under all these hammers, you'll have to read it on my lips.",
+		"So long. I'll say it quietly; the anvils can keep the rest of the noise.",
+		"A city this loud makes a quiet goodbye feel like a secret. Here's mine.",
+	},
+	["ifo.farewell.w26.parting.012"] = {
+		"Farewell. Next time, the first round at the Stonefire Tavern is on you.",
+		"You know where to find me: somewhere near the Stonefire, explaining myself. Bye for now.",
+		"See you. If you're thirsty, look for the slowest mug at the Stonefire. It'll be mine.",
+	},
+	["ifo.farewell.w26.parting.013"] = {
+		"Bye! If a gnome offers you a faster way out, take the stairs.",
+		"A gnome just offered to fling me to the gate. I'm walking. Goodbye.",
+		"Should a tinker offer you a shortcut, smile and take the long way. Farewell!",
+	},
+	["ifo.farewell.w26.parting.014"] = {
+		"I'm away. The Alliance has work outside the mountain, and I mean to do my share.",
+		"Somewhere out there the Alliance needs another pair of hands. Mine are leaving now. Farewell.",
+		"Ironforge sends its iron to every front of the Alliance; I'm just one more piece of it. Goodbye.",
+	},
+	["ifo.farewell.w26.parting.015"] = {
+		"Farewell. A stop at the Vault, then the road. Everything I own is either in there or on me.",
+		"One last visit to the Vault, so I can leave with less to lose. Goodbye.",
+		"I'll drop my things at the Vault; the road doesn't need to carry them. So long.",
+	},
+	["ifo.farewell.w26.parting.016"] = {
+		"Be as patient as this rock, and as hard to wear down. Farewell.",
+		"Meet what's out there the way this mountain meets the cold: without moving an inch. Go well.",
+	},
+	["ifo.farewell.w26.parting.017"] = {
+		"If I owe anyone money in this city, I've just left on a very long trip. Farewell.",
+		"Goodbye! If a merchant asks after me, I was never here, and I paid in full.",
+		"I'm leaving. Should a gnome come looking for whoever borrowed his wrench, you never saw me.",
+	},
+	["ifo.farewell.w26.parting.018"] = {
+		"Off you go. I'll stay a while longer and listen to the city on your behalf.",
+		"I'm staying on a little; someone has to keep this bench from getting lonely. Farewell.",
+	},
+	["ifo.farewell.w26.parting.019"] = {
+		"Farewell. And if you pass a miner on the way out, wish them a good seam; the miners say it brings luck.",
+		"Wish the next miner you meet a good seam. They say it's the kindest thing you can tell them. Goodbye.",
+	},
+	["ifo.greet.w26.hail.001"] = {
+		"Hello! If your knees ache, it's the ramps. This city was built for shorter legs and longer patience.",
+		"Took the long ramp too? Every step in Ironforge lands a little lower than the knee expects. Greetings.",
+		"Mind the steps, friend. They were cut for dwarven strides, and they don't forgive the rest. Hail!",
+	},
+	["ifo.greet.w26.hail.002"] = {
+		"Hello! Speak up, would you? I stood too close to the smiths and my ears are still ringing.",
+		"What? No, say it again. Half the city is hammering and the other half is shouting over it. Greetings!",
+		"Good to see you. Wave if you're saying something; my ears gave up two anvils ago.",
+	},
+	["ifo.greet.w26.hail.003"] = {
+		"Hello there. If a gnome runs past shouting numbers, don't follow. Nobody ever learns what they were counting.",
+		"Watch your toes; the gnomes are moving something with too many wheels. Hail, by the way.",
+		"Greetings! You haven't seen a small brass part rolling this way? A gnome asked me, and now I'm worried too.",
+	},
+	["ifo.greet.w26.hail.004"] = {
+		"Stone and hearth to ye. There's room for one more under Magni's roof.",
+		"Hail! Ye're welcome by any fire in Ironforge, and there are a great many fires.",
+		"Well met. May yer hammer find the hot iron and yer boots the dry road.",
+	},
+	["ifo.greet.w26.hail.005"] = {
+		"Hail. Going in circles? Don't fret: the city's one great ring. Walk long enough and you'll pass your own door.",
+		"If you're looking for somewhere, keep the Great Forge on one hand and you'll get there eventually. Hello!",
+		"Everyone in Ironforge gets lost once a week. It's a ring, so they get found once a week too. Greetings.",
+	},
+	["ifo.greet.w26.hail.006"] = {
+		"Sit a moment if you like. This bench is the only quiet thing for a hundred yards.",
+		"Pull up a crate. Nobody in this hall will notice two more people resting. Hello.",
+		"There's room on this step, if your legs want a rest. Greetings.",
+	},
+	["ifo.greet.w26.hail.007"] = {
+		"Hail! If you heard a bang just now, it was the gunsmiths. If you didn't, it was them as well.",
+		"That crack you heard? A gunsmith testing a barrel. They do it often and warn nobody. Hello.",
+		"Don't duck, it's only the gunsmiths of the Military Ward. Well, duck a little. Greetings!",
+	},
+	["ifo.greet.w26.hail.008"] = {
+		"You can loosen that collar. Nobody in Ironforge has been cold since the walls were cut. Hello.",
+		"Fold that cloak over your arm, friend. In here it's only something heavy to carry. Greetings.",
+		"Shed a layer or two; the furnaces heat every hall whether you asked them or not. Good to see you.",
+	},
+	["ifo.greet.w26.hail.009"] = {
+		"Greetings. If anyone from the Explorers' League asks you about old pottery, smile and keep walking.",
+		"Careful, there's dust on your sleeve. In this city some scholar will want to catalog it. Hello!",
+		"You look like someone who's sat through an hour on Uldaman. It shows in the eyes. Hail.",
+	},
+	["ifo.greet.w26.hail.010"] = {
+		"Hello. If you pass through Tinker Town, spare the gnomes a word. Exile is long, and a greeting costs nothing.",
+		"The gnomes of this city lost a whole city under the ground. I greet every one I pass now. Greetings to you too.",
+		"Keep a kind word for the gnomes you meet. Gnomeregan isn't coming back soon. Hail.",
+	},
+	["ifo.greet.w26.hail.011"] = {
+		"Hello! Did a ram just walk past without its rider, or am I seeing things?",
+		"If you smell wool and hay, there's a ram somewhere in the hall. Not me. Probably. Greetings.",
+		"Someone's ram has slipped its lead and is eating a merchant's sign. Wonderful city. Hail!",
+	},
+	["ifo.greet.w26.hail.012"] = {
+		"Greetings, and peace to you for as long as the stone holds.",
+		"In a city cut from one mountain, a greeting may as well be solid. Here's mine: hail.",
+		"Good meeting. May your business in these halls be as sound as their walls.",
+	},
+	["ifo.greet.w26.hail.013"] = {
+		"Heading for the Deeprun Tram? Hold the rail, and don't think about how much rock is above it. Hello.",
+		"Just come up from the tram? You walk like the floor's still moving. Greetings.",
+		"Riding the tram? Keep your eyes on the far end of the car and the tunnel won't bother you. Hail.",
+	},
+	["ifo.greet.w26.hail.014"] = {
+		"Hello. You're coming from the auction house; nobody else looks that pleased and that poor.",
+		"Bought something at auction? You have the face of someone who paid too much and loves it. Greetings.",
+		"If you're bound for the auction house, go now, before the crowd remembers it exists. Hail.",
+	},
+	["ifo.greet.w26.hail.015"] = {
+		"Hello. Keep your voice down near the Forlorn Cavern; the folk there prefer to be greeted by nobody.",
+		"Hail, softly. Those who walk the Forlorn Cavern don't care for loud hellos.",
+		"Greetings, said low. Near the Forlorn Cavern even a hello wears a dark cloak.",
+	},
+	["ifo.greet.w26.hail.016"] = {
+		"Hail. This mountain keeps faith with the Alliance, and so do I. Well met.",
+		"Between Ironforge and Stormwind there's a tram and a treaty, and both still run. Greetings.",
+		"Well met. Under this mountain the Alliance keeps its forge and its word. I keep mine.",
+	},
+	["ifo.greet.w26.hail.017"] = {
+		"Hello. Excuse the smell of coal; I walked past the smelters and it followed me.",
+		"Forgive the soot. I stood near the furnaces for a moment and now I'm wearing them. Greetings.",
+		"Don't mind the soot on my sleeve. In Ironforge you can't cross a hall without collecting some. Hail.",
+	},
+	["ifo.greet.w26.hail.018"] = {
+		"Hail. Coming from the Mystic Ward? You smell of candle wax and polished brass.",
+		"You've wax on your cuff. Someone's been lighting candles in the Hall of Mysteries. Greetings.",
+		"Been near the Hall of Mysteries? You walk quietly, the way people do after. Hello.",
+	},
+	["ifo.greet.w26.hail.019"] = {
+		"Hello. Mind the lamp oil underfoot; somebody's been refilling the sconces.",
+		"Step around that puddle of oil. The lamplighters came through a minute ago. Greetings.",
+		"Careful, the floor's slick by that sconce. Someone was topping up the lamps. Hail!",
+	},
+	["ifo.greet.w26.hail.020"] = {
+		"If you're going to see the king, stand straight. The throne room makes everyone feel short, even dwarves. Hail.",
+		"Mind your manners near the High Seat; the guards there have no sense of humor at all. Greetings.",
+		"Bound for the High Seat? Bow low. The hall is so tall that everyone ends up feeling small anyway. Hello.",
+	},
+	["ifo.greet.w26.hail.021"] = {
+		"Hello! Want a bit of this bread? Dwarven baking: it's either a meal or a whetstone.",
+		"Care for a crust? It's dwarven bread, so chew carefully and with respect. Greetings.",
+		"Share this loaf with me, would you? It's too hard for one jaw. Hail!",
+	},
+	["ifo.greet.w26.hail.022"] = {
+		"Hello, hello! Gnomeregan sends its greetings, from wherever Gnomeregan is keeping itself these days.",
+		"Greetings! A gnome in exile says hello, and means it twice over.",
+	},
+	["ifo.greet.w26.hail.023"] = {
+		"Hello! Forgive me if I talk in time with the hammers. Stay here long enough and you will too.",
+		"Have you noticed everyone here talks to the beat of the anvils? Listen. There. Greetings.",
+	},
+	["ifo.jest.w26.jest.001"] = {
+		"The Explorers' League dug up a pot in Uldaman and spent a year arguing which end was the top.",
+		"Ask the Explorers' League the age of a rock and you'll get a number, a lecture and a second rock.",
+		"I left a boot in the Hall of Explorers. When I came back it was labeled 'early dwarven, purpose unknown'.",
+	},
+	["ifo.jest.w26.jest.002"] = {
+		"A gnome told me his new device was perfectly safe. Then he took three steps back.",
+		"In Tinker Town, 'it worked the first time' is how a story starts when nobody believes it.",
+		"Gnomes measure an invention's success by how far away they were standing.",
+	},
+	["ifo.jest.w26.jest.003"] = {
+		"The Forlorn Cavern isn't dark because of the rogues. The rogues are there because it's dark.",
+		"They keep the lamps low in the Forlorn Cavern. Saves oil, and nobody wants to see anyone's face anyway.",
+		"Someone in the Forlorn Cavern emptied my pocket and left a note: 'Watch yourself.' Fair.",
+	},
+	["ifo.jest.w26.jest.004"] = {
+		"Dwarves don't build stairs. They build ledges and dare you.",
+		"Every step in this city suits a dwarf's stride. Tall folk get exercise; dwarves get revenge.",
+		"A human asked why Ironforge's ceilings are so high when dwarves are so short. 'Room to think big,' said a dwarf.",
+	},
+	["ifo.jest.w26.jest.005"] = {
+		"The Vault of Ironforge is so deep my coins send letters to the surface.",
+		"I asked the Vault to keep my gold safe. They took it so far into the mountain I may need a pick to get it back.",
+		"My savings went into the Vault of Ironforge. I'm told they're very happy down there and don't want visitors.",
+	},
+	["ifo.jest.w26.jest.006"] = {
+		"A ram in the Military Ward has a better stance than half the warriors training there.",
+		"The rams here are stubborn, loud and fond of headbutts. The dwarves say they chose them for the family likeness.",
+		"I tried to stare down a ram. The ram won, then ate my sleeve.",
+	},
+	["ifo.jest.w26.jest.007"] = {
+		"The Deeprun Tram is gnome-built and dwarf-approved. The dwarves approved it from the far end of the tunnel.",
+		"Gnomes call the tram a triumph of engineering. Dwarves call it a long hole. Both ride it, quietly.",
+	},
+	["ifo.memory_return.w26.back.001"] = {
+		"For the first few streets the din is everything. Then my ears remember how to set it aside, like a pack carried before, and the city goes back to being a place instead of a noise.",
+		"It takes a few hundred paces for my hearing to settle. The clangor sinks into the floor of things, the way it did last time, and I can hear people talking.",
+		"The noise hits first, as it always does, and then, quicker than it used to, it sinks down under everything else. My ears have learned this city.",
+	},
+	["ifo.memory_return.w26.back.002"] = {
+		"cuts through a side passage without slowing, a shortcut learned on some earlier visit, and comes out exactly where {g:he|she} meant to.",
+		"turns down a narrow stair that saves half a ring of walking, without a moment's thought, as only someone who has been lost here once would know to.",
+		"skips the long way round and takes the back passage, the feet choosing it before the head can, as on a visit before.",
+	},
+	["ifo.memory_return.w26.back.003"] = {
+		"Ironforge! You haven't moved an inch. I'd have been disappointed if you had.",
+		"Hello again, big rock. Loud as ever, warm as ever, right where you belong.",
+		"Exactly where I left you. Mountains are reliable that way.",
+	},
+	["ifo.memory_return.w26.back.004"] = {
+		"By now the guards' blank look feels almost like a greeting. It isn't. But I've stopped taking it personally, and that's a kind of belonging.",
+		"I've passed the guards enough times that they've stopped watching my hands. Not my face, mind. Just my hands. It's progress.",
+		"The guards and I have reached an understanding by now: they don't ask, I don't linger, and we each pretend the other is part of the wall.",
+	},
+	["ifo.memory_return.w26.back.005"] = {
+		"moves through the halls at the city's own pace, stepping out of a cart's path a moment before the carter shouts, as regulars here learn to.",
+		"falls into the rhythm of the city without effort: a sidestep for a hauler, a pause at the crowded stair, a nod to a merchant who nods back.",
+		"steps over the one loose paving stone in the hall without looking down, the way a regular steps over a sleeping dog.",
+	},
+	["ifo.memory_return.w26.back.006"] = {
+		"Ten visits or so, and I have opinions about the benches of this city: which wobble, which are warm, which belong by long custom to one particular old dwarf.",
+		"I know this city well enough now to have favorite steps. Not favorite places. Steps. The third on that stair has a dip that fits my heel.",
+		"The sign of a regular: I can complain about Ironforge in detail. The draft by the bank, the stair that's one step too tall. I'd defend it to anyone else.",
+	},
+	["ifo.memory_return.w26.back.007"] = {
+		"I've stopped looking up when I come in. That's what so many visits do: the city stops being a sight and becomes a list of errands, and I'm not sure which I prefer.",
+		"There was a time every hall here made me stop. Now I walk them with my eyes on my list. Familiarity is a comfort and a small theft at once.",
+	},
+	["ifo.memory_return.w26.back.008"] = {
+		"I should be paying rent on this city by now.",
+		"If they ever carve niches for regulars, save me one by the warm wall.",
+		"Somebody tell the masons. I've worn a groove in their floor.",
+	},
+	["ifo.memory_return.w26.back.009"] = {
+		"A week away, and the only change I can find is a new lamp in the passage by the bank, its brass still bright. I'm absurdly pleased to have noticed.",
+		"Seven days gone. Someone has rehung a shop sign near the Commons in the meantime; it hung crooked before and hangs straight now, and that's the whole of the news.",
+		"Only a week. The city has had time to change one small thing for me to find: fresh whitewash on a doorframe, still smelling of lime.",
+	},
+	["ifo.memory_return.w26.back.010"] = {
+		"stamps the dust of weeks off {g:his|her} boots onto stone swept so clean that the little gray heap looks like an accusation.",
+		"knocks weeks of road out of {g:his|her} cloak just inside the halls, and a sweeper nearby sighs and reaches for the broom without a word.",
+	},
+	["ifo.memory_return.w26.back.011"] = {
+		"A month or more away. The old dwarf who used to sit by the stair isn't there. Probably nothing; dwarves move about like anyone. I look for him twice all the same.",
+		"Over a month gone, and one stall I knew has a different face behind it. The goods are the same. I find it was the face I wanted.",
+		"It's been a good month or more. The halls are as they were; it's the people who shift a little while you're away, like stones settling in a wall.",
+	},
+	["ifo.memory_return.w26.back.012"] = {
+		"A month away and I'd forgotten how loud it is. I'd also forgotten how much I liked that.",
+		"Has it been a month? The place hasn't noticed. Good.",
+	},
+	["ifo.memory_return.w26.back.013"] = {
+		"My last time in Ironforge did not end well. The walls are just as thick as they were, and that's all I ask of them now.",
+		"It went wrong, the last visit. I come in carrying that, and the mountain takes the weight the way it takes everything: without a word, and without letting it show.",
+		"I haven't forgotten how my last stay here ended. Nor has my body. The warmth of the halls works on the stiffness slowly, as if it knew.",
+	},
+	["ifo.memory_return.w26.back.014"] = {
+		"rests a palm on a pillar for a moment, the way one steadies a ladder before climbing, and then goes on in.",
+		"slows near the spot where the last visit turned sour, gives it a short, level look, and chooses another stair.",
+		"lingers a moment longer than needed at the first crossing of halls, then picks a direction with deliberate calm, as if the last visit had been a wrong turn and nothing more.",
+	},
+	["ifo.memory_return.w26.back.015"] = {
+		"Last time here went badly, so I begin with something small and sure: a purchase at a stall, paid in full, a nod given and returned. A visit can be mended from one corner, like a torn cloak.",
+		"I won't let the last visit set the tone. First, an ordinary errand, done properly. The bad memory can sit in a corner while I see to it.",
+	},
+	["ifo.memory_return.w26.back.016"] = {
+		"After how it ended last time, I'm glad of the din. A hundred conversations, a cart, somebody laughing: no room left in my head for the other thing.",
+		"The clamor of the halls has a use I never valued before. It fills every gap where the memory of last time would like to sit down.",
+	},
+	["ifo.memory_return.w26.back.017"] = {
+		"Home. The word arrives before I've thought it. Under this much stone I stop listening for what's behind me.",
+		"Under the mountain I was born to, my shoulders drop a finger's width without asking me, as they always do here.",
+		"My own people in every hall, even the ones I'll never meet. Coming home is mostly the feeling that nobody needs telling who I am.",
+	},
+	["ifo.memory_return.w26.back.018"] = {
+		"Not my city. But it's the one that took us in, and coming back to it I feel the knot Gnomeregan left loosen by a turn, like a nut on a bolt.",
+		"Among the dwarves and their enormous doors once more. A borrowed home is still a home; I only keep a list, somewhere, of what we'll give back.",
+	},
+	["ifo.memory_return.w26.back.019"] = {
+		"stops at a rail {g:he|she} knows and looks over, less at the hall than at the picture of it carried away last time, checking one against the other.",
+		"leans on a familiar railing for a moment, comparing the halls below with the ones remembered, and finds them in good agreement.",
+	},
+	["ifo.memory_return.w26.back.020"] = {
+		"Did anyone miss me? Don't answer. I can tell from the hammering.",
+		"Same city, same noise, slightly older me.",
+	},
+	["ifo.npc_meet.w26.meet.001"] = {
+		"notices a shallow dimple worn into the floor where a guard rests the butt of a polearm, the stone hollowed by years of the same small knock.",
+		"glances down at the guard's post and finds a little cup worn into the paving, exactly the size of the haft's foot, polished by every shift that ever stood there.",
+		"sees the guard ground the haft in a hollow of the floor that fits it like a socket, a groove the stone has given up to one spot and one habit.",
+	},
+	["ifo.npc_meet.w26.meet.002"] = {
+		"I arrive just as the watch changes. The two guards trade a few words I can't follow, the outgoing one points out three faces in the crowd, and one of the faces is mine.",
+		"A handover between guards, done in a murmur: what's been seen, who's to be watched. A thumb tilts my way halfway through. I decide not to take it personally.",
+		"I've walked into the changing of a post. The fresh guard listens to the tired one, nods at each point, then looks straight at me as if I'd been the last item on the list.",
+	},
+	["ifo.npc_meet.w26.meet.003"] = {
+		"'Traveler,' says the guard, as to everyone: the merchant, the gnome with the cart, me. One word to file the whole world under, and it saves a great deal of asking.",
+		"'Move along, traveler.' The pie-seller who has stood on that corner for years got exactly the same words a moment ago. Nobody gets special treatment from that helmet.",
+	},
+	["ifo.npc_meet.w26.meet.004"] = {
+		"No need for directions. I'll just walk until you frown, then turn.",
+		"Is that a nod, or are you only settling the helmet? I'll take it as a nod.",
+	},
+	["ifo.npc_meet.w26.meet.005"] = {
+		"is asked by the innkeeper whether {g:he|she} means to tie {g:his|her} hearthstone to this inn, and waits while the answer is written down as though it were a lease.",
+		"watches the innkeeper make a short note in a book kept under the bar: whose stone is bound to this hearth, and since when. The list is long, and in several hands.",
+		"hears the innkeeper put the old question, whether this is to be the inn {g:his|her} stone remembers, in the tone of a clerk taking down a name.",
+	},
+	["ifo.npc_meet.w26.meet.006"] = {
+		"watches the innkeeper's thumb pick the right key out of a heavy iron ring by touch alone, each key filed a little differently, while the other hand goes on pouring.",
+		"is handed a key the innkeeper finds without looking, one of a dozen on a great iron ring, each told apart by a notch the thumb knows better than the eye.",
+	},
+	["ifo.npc_meet.w26.meet.007"] = {
+		"Behind the bar sits a crate of things guests have left: a glove, a pipe, a single boot, a book with a ribbon in it. Everything gets collected eventually, the innkeeper says. The boot has been there a while.",
+		"There's a box under the counter for what travelers forget. The innkeeper keeps it the way the Vault of Ironforge keeps gold: nothing thrown away, nothing asked about.",
+		"A glove, a pipe, half a map, one boot. The innkeeper's box of forgotten things is better stocked than some shops, and guarded nearly as carefully.",
+	},
+	["ifo.npc_meet.w26.meet.008"] = {
+		"Bind my stone here, would you? I've been tied to worse inns, and charged more for it.",
+		"Put my name in your book. If something has to pull me back somewhere, let it be a place with stew.",
+	},
+	["ifo.npc_meet.w26.meet.009"] = {
+		"empties a pack of odds and ends onto the merchant's counter and watches them sorted in silence into two heaps, one of them much larger and plainly worthless.",
+		"sets down a bundle of things picked up on the road, and the merchant sorts through it with two fingers, the way one picks over lentils for grit.",
+		"tips out a sack of oddments for the merchant, who sifts them with the end of a pencil, buys three, and leaves the rest where they lie as if they might bite.",
+	},
+	["ifo.npc_meet.w26.meet.010"] = {
+		"The merchant turns my belt over and reads the wear like a page: salt here, a scorch there, a buckle bent by something heavy. Not one question, and somehow I've told the whole trip.",
+		"Handing my things over for mending is like handing over a diary. The merchant runs a thumb along every scuff and nods, as if the scuffs were reporting in.",
+		"Every scrape on my gear earns a look and a small grunt from the merchant. I had no idea my boots had so much to say about me.",
+	},
+	["ifo.npc_meet.w26.meet.011"] = {
+		"has a buckle turned over by the merchant and tilted to the lamp, until a tiny maker's stamp shows through the soot; the merchant grunts at it, in approval or in pity.",
+		"watches the merchant hunt for the maker's mark on {g:his|her} gear before naming any figure, find it under a smear of grime, and sniff, unimpressed by whoever struck it.",
+	},
+	["ifo.npc_meet.w26.meet.012"] = {
+		"What'll you give me for this lot? Be gentle. It's had a hard life.",
+		"I'll sell you all of it. Even the parts I can't name.",
+	},
+	["ifo.npc_meet.w26.meet.013"] = {
+		"pays the trainer's fee into an iron box that nobody so much as glances at; the lesson has started before the coins stop rattling.",
+		"drops the fee into the trainer's box, and the trainer never looks at it once, eyes already fixed on {g:his|her} feet.",
+		"counts out the fee, and the trainer waves it toward a box on the shelf without looking, the way a smith waves off a spark.",
+	},
+	["ifo.npc_meet.w26.meet.014"] = {
+		"The trainer hears what I'm asking for and frowns. 'Later. You're not ready for it, and it would only teach you bad habits.' The worst of it is that I believe every word.",
+		"Some of what I want is refused, flatly: too soon, I'm told, and a lesson taken too soon sets crooked. The trainer says it the way a mason talks about mortar.",
+		"I asked for more than I can carry yet. The trainer didn't laugh, which was worse. A slow shake of the head, and one word: later.",
+	},
+	["ifo.npc_meet.w26.meet.015"] = {
+		"The trainer says nothing while I try it. Not a sound. The quiet stretches until I can hear my own mistake in it.",
+		"Nothing from the trainer during the attempt, not even a grunt. An old trick, I think: leave a pupil alone with the silence and let the silence do the correcting.",
+	},
+	["ifo.npc_meet.w26.meet.016"] = {
+		"How long did it take you to learn this? On second thought, I don't want to know.",
+		"Tell me what to practice. I'll do it badly until I do it well.",
+	},
+	["ifo.npc_meet.w26.meet.017"] = {
+		"listens to a request so smooth it has plainly been rehearsed, until the asker stumbles on one detail and the practiced words give way to plain ones.",
+		"hears a speech polished to the last pause, and then the one part that wasn't: a hitch, a swallow, and the real request underneath.",
+	},
+	["ifo.npc_meet.w26.meet.018"] = {
+		"Before the trouble is even mentioned, the asker looks over my boots, my pack and my hands, deciding whether I'm worth the telling. I seem to pass. Narrowly.",
+		"I'm measured first: gear, scars, the state of my boots. Only when the sum comes out right does the asking begin.",
+		"There's arithmetic in that look. Whoever's asking is weighing me against the problem, and the face says the result is close.",
+	},
+	["ifo.npc_meet.w26.meet.019"] = {
+		"Every asker has a reason not to go. This one's is a bad knee, presented with a small rub, as though the knee ought to apologize for itself.",
+		"There's always a reason the one asking can't go. The shop, the knee, the cousin. Here it's the shop, and a glance back at it, as if it might burn down the moment it's left alone.",
+	},
+	["ifo.npc_meet.w26.meet.020"] = {
+		"You'd go yourself, I expect, if it weren't for something. Never mind what. I'll go.",
+		"Take your time. I'd rather hear it slowly than twice.",
+		"Whatever it is, you've clearly been carrying it a while. Hand it over.",
+	},
+	["ifo.npc_meet.w26.meet.021"] = {
+		"waits while the banker sends a clerk into the back for {g:his|her} things, and listens to the footsteps go a surprisingly long way into the rock before they stop.",
+		"hears a clerk's boots recede into the vaults behind the counter, on and on, then a pause, then the same long walk the other way with one small box.",
+		"stands at the counter while a runner's steps fade into the deep stone behind the banker, far enough to make the vault seem larger than the city around it.",
+	},
+	["ifo.npc_meet.w26.meet.022"] = {
+		"The banker mentions, very evenly, that more room can be had in the vault. The price follows a moment later, and the pause between the two is the most eloquent thing I've heard in a long while.",
+		"More space is available, the banker says, as one might mention that a cure exists for something I didn't know I had. Then the cost. I'll think about it, I say, and the banker writes that down too.",
+	},
+	["ifo.npc_meet.w26.meet.023"] = {
+		"waits as the banker trims a quill with a small knife, tests the point on a thumbnail, and trims it once more before writing a single word.",
+		"stands by while the banker shaves a fresh point onto a pen, holds it up to the lamp, and only then dips it, as if {g:his|her} deposit deserved a new nib.",
+	},
+	["ifo.npc_meet.w26.meet.024"] = {
+		"No need to count it twice. You'll count it twice anyway, won't you.",
+		"A deposit, please. And if anyone asks, I keep my fortune somewhere else.",
+		"I'll be quick. I can see the queue behind me getting older.",
+	},
+	["ifo.npc_meet.w26.meet.025"] = {
+		"stands aside as a gryphon comes down onto the roost and the gryphon master unbuckles its rider, who climbs off stiff-legged and takes the first few steps like a sailor.",
+		"makes room while the gryphon master unstraps a traveler just landed, peels the stiff fingers off the reins one by one, and hands over a mug without a word.",
+	},
+	["ifo.npc_meet.w26.meet.026"] = {
+		"Every so often the gryphon master turns toward the far halls, listening for something in the draft from the gate. Whatever it says, the beasts are told before the travelers are.",
+		"The gryphon master keeps half an ear on the air that comes in from the gate, and judges by it how the beasts will fly. I can't hear anything in it. The gryphons can.",
+		"Before each flight the gryphon master gives the beast a look, and then the passage to the gate a longer one, as if reading the mood of the mountain outside.",
+	},
+	["ifo.npc_meet.w26.meet.027"] = {
+		"A slate by the roost is covered in chalk: marks in rows, some rubbed out, some underlined twice. The gryphon master's whole trade, kept in a hand nobody else could read.",
+		"There's a board beside the perches, crowded with tallies and little pointing marks. Who has flown and who is due in, I think. One row, I suspect, ranks the gryphons by temper.",
+	},
+	["ifo.npc_meet.w26.meet.028"] = {
+		"Does it know the way better than I do? Good. Then we'll get along.",
+		"I'll hold on. You tell it not to show off.",
+		"Any advice? Besides keeping my feet in and my mouth shut.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.001"] = {
+		"The birds are restless; they like a passenger. Where shall it be?",
+		"Step up. This one's been pacing the roost waiting for an excuse to fly.",
+		"Saddles checked, straps new. Name a place you've been, and we'll take you there.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.002"] = {
+		"Don't mind the hissing. It's how they say hello. The biting is how they say goodbye.",
+		"Keep your fingers where the gryphon can see them, and nowhere near its beak. Now, where to?",
+		"If one of them stares at you, stare back. They respect that. Mostly.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.003"] = {
+		"Mind the heat off the Forge. They love it; it keeps their wings loose. Where are you headed?",
+		"Right beside the Forge is the warmest roost in the Alliance. The beasts know it and never want to leave.",
+		"They grumble when they leave the forge-heat, but they fly the better for it. Name your place.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.004"] = {
+		"The roost stands ready. Choose your road through the air, and it will be flown.",
+		"Every route we keep is open to you. Speak the name of one.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.005"] = {
+		"You look like you'd rather not walk. Wise. Let me check the straps and you're off.",
+		"Tired feet? There's no shame in letting something with wings carry you for a while.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.001"] = {
+		"Carry on, then. I'll be on this spot if you need me, and probably if you don't.",
+		"Off you go. You know where I stand. Literally.",
+		"Safe walking. You know where to find me: exactly here.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.002"] = {
+		"Move along. If anyone asks, I was alert the whole time.",
+		"Off with you. And if the sergeant comes by, my back was straighter than this.",
+		"Go on. I have to get back to staring at that pillar. Very suspicious pillar.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.003"] = {
+		"Go with the king's peace, and carry it well past the gate.",
+		"The watch thanks you for your courtesy. Walk safely, under the mountain and beyond it.",
+		"Go in peace. The halls stay guarded behind you.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.004"] = {
+		"Mind how you go. Not an order, just a wish.",
+		"Look after yourself out there. I'd rather see you walk back in than hear about you.",
+		"Take care. Faces that stop to talk make a long watch shorter.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.005"] = {
+		"Watch the ramp by the gate; more boots than you'd believe have polished it smooth.",
+		"Heading out? Button up at the gate. Whatever's waiting outside, it's colder than in here.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.006"] = {
+		"On your way. The lamps are lit end to end; follow them and you'll be fine.",
+		"Stay where the lamps are and you'll never be lost for long.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.001"] = {
+		"The bank and the auction house both sit in the Commons. Coin goes into one and comes out of the other.",
+		"Need the vault or the auction house? The Commons, both of them, near enough to shout across.",
+		"A bed and a mug? The Stonefire Tavern, in the Commons. You'll hear it before you find the door.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.002"] = {
+		"Weapons drill, or someone to shout at you properly? The Hall of Arms, in the Military Ward.",
+		"The Military Ward is where the fighters train; the Hall of Arms is the loud end of it.",
+		"Gunsmiths and drillmasters keep to the Military Ward. Follow the barked orders.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.003"] = {
+		"Priests, paladins and mages keep to the Hall of Mysteries, in the Mystic Ward. Lower your voice when you get there.",
+		"The Mystic Ward is the quiet district. The Hall of Mysteries stands in it, and the candles tell you when you've arrived.",
+		"Servants of the Light or scholars of the arcane? Try the Hall of Mysteries, Mystic Ward. Wipe your boots.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.004"] = {
+		"The tram to Stormwind leaves from Tinker Town. Look for the gears, and keep your sleeves away from them.",
+		"Deeprun Tram? Tinker Town. If something whistles at you on the way, it's a machine, not a person. Usually.",
+		"Tinker Town has the tram and the tinkers. Both run on steam and enthusiasm.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.005"] = {
+		"The Explorers' League keeps its books and its finds in the Hall of Explorers. Any scholar there will talk your ear off.",
+		"The king holds court in the High Seat. Go respectfully, and don't touch the guards' halberds.",
+		"Maps and old stones? The Hall of Explorers. Crowns and counsel? The High Seat. Don't mix them up; both have tempers.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.006"] = {
+		"The Forlorn Cavern is where the lamps run thin. Rogues and warlocks do their business there, and they do it quietly.",
+		"Want the Forlorn Cavern? Follow the lamps until there aren't any. Watch your purse among the rogues.",
+		"Shady trades, warlocks and rogues: that's the Forlorn Cavern. Mind your purse and your manners.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.007"] = {
+		"The gryphon master keeps the roost at the Great Forge, right in the heart of the city. You can't miss the feathers.",
+		"Flights leave from the Great Forge. Find the roost, find the flight master, and don't feed anything with a beak.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.001"] = {
+		"Hold there a moment. Good. Nothing wrong, I just like to see a face before it walks past me.",
+		"Easy. If you stop for me, I stop for you. What do you need?",
+		"You've a question in your eyes. Ask it; standing here is what I'm for.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.002"] = {
+		"Eight hours on this spot and you're the first to speak to me instead of the wall. Go on.",
+		"Talking to a guard of your own free will? Most folk walk by as if I were a pillar with a helmet.",
+		"Mind, I'm not a statue. The statues get dusted more often, but I answer questions.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.003"] = {
+		"By the king's charge I keep this hall. Speak your need plainly, and it will be heard.",
+		"You stand under the king's peace, and I'm one of the hands that hold it up. How can I help?",
+		"Under this roof the law of the throne reaches every corner. Ask, and I'll answer as its servant.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.004"] = {
+		"Keep to the side of the hall when the carts come through. Now, what is it?",
+		"Step out of the cart lane, friend, before something heavy decides for you. There. Speak.",
+		"You're standing where the haulers turn. Come over by the wall and tell me what you're after.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.005"] = {
+		"Long watch, this one. A voice that isn't shouting for a smith is a kindness. What can I do?",
+		"You've a tired walk about you. Lean on the pillar if you like; I won't tell. What's the trouble?",
+		"It's not often someone stops to ask me anything kindly. Go ahead.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.006"] = {
+		"Knock the road off your boots before you track it down my hall. Better. What brings you to me?",
+		"There's grit in your hood still; somebody's done some walking. Need something?",
+		"Half the road came in on those boots. Never mind, the sweepers need the work. Speak up.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.007"] = {
+		"Any friend of the Alliance is a friend at this post. Ask whatever you like.",
+		"The Alliance has a hall in this mountain, and you're standing in it. How can the watch serve?",
+		"You march under the same banners we do. The watch is yours to ask; what will it be?",
+	},
+	["ifo.npcd_guard_open.w26.gopen.008"] = {
+		"Speak up. Between the bellows and the anvils, I've been reading lips for years.",
+		"Louder, please. My ears work fine, but the hall eats every other word.",
+		"If you want to be heard, lean in. The forge talks over everybody, me included.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.009"] = {
+		"This post has had a guard on it since before the tram tunnel was dug. These days it's me. Ask.",
+		"There's been a guard on this spot longer than anyone can remember. Right now that's me, so ask away.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.001"] = {
+		"Safe road. Your bench will forget you by supper, but I won't.",
+		"Go well. I'll tell the regulars you said goodbye; they'll pretend they noticed.",
+		"Careful of the step going out. Everyone remembers it coming in and forgets it leaving.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.002"] = {
+		"Wherever it is you're going, there's a room here when you're done with it.",
+		"Go, then. And if the world out there is unkind, you know where the kitchen door is.",
+		"Take care of yourself. A tavern's only as good as the people who come back to it.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.003"] = {
+		"Leaving already? The ale won't drink itself. Well, the regulars will see to it.",
+		"Run along, then. I'll pour your share into somebody who's staying.",
+		"Farewell. Your chair's already been claimed; this crowd never wastes a seat.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.004"] = {
+		"Go with bread in your bag and the good word of the house behind you.",
+		"May you find a roof as sound as this one, wherever you sleep next.",
+		"The house wishes you a safe road and a dry floor at the end of it.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.005"] = {
+		"I'll keep the lamp in the corner lit a while longer, in case you forgot something.",
+		"If you left anything behind, it'll be on the shelf by the door, same as everyone's.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.006"] = {
+		"Off to fight for the Alliance, or just off? Either way, come back in one piece.",
+		"Give the Alliance my best, wherever you find it. And come back with stories.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.001"] = {
+		"There was a bang from Tinker Town; I heard it over the singing. Nobody hurt, they say, but a few eyebrows will take a while to grow back.",
+		"Something went off in Tinker Town an hour ago. The tinkers came in for a drink to celebrate. I'm told it worked.",
+		"The tinkers set off something loud. One of them sat at that table and explained it to me at length. I understood the word 'oops'.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.002"] = {
+		"The Explorers' League had a crate of stones delivered, and two scholars nearly came to blows over whether one of them is a tablet or a doorstep.",
+		"Word from the Hall of Explorers: a new find came in packed in straw. They've let nobody see it, so everybody's talking about it.",
+		"A League scholar drank here till closing, muttering about a carving nobody can read. Paid in full, mind, so I didn't argue.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.003"] = {
+		"One of the apprentices dozed off against a warm wall by the Great Forge. The master let the lad sleep, then dropped a hammer right by his ear.",
+		"Gossip from the Forge: an apprentice fell asleep standing up at the bellows. Kept pumping, too. They're calling it a talent.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.004"] = {
+		"Word is the king tried a new brew at the High Seat and said nothing at all. Every brewer in the city is taking that as praise.",
+		"Rumor has it a cask went up to the king's table and came back empty with no message attached. The brewers have argued over what it means ever since.",
+		"One brewer swears the king finished the whole sample. A rival swears he finished it out of politeness. They're both drinking here, at opposite ends of the room.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.005"] = {
+		"The priests of the Hall of Mysteries sent word asking us to sing a little softer. We did, for nearly a whole song.",
+		"A paladin came by to ask, very politely, if the singing could end by the time the candles are changed in the Mystic Ward. We're considering it.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.006"] = {
+		"The tram stopped halfway down the tunnel for a while. The passengers came out swearing they'd walk next time. None of them will.",
+		"Somebody's ram refused to get off the tram at this end. Took four guards and a carrot.",
+		"The tinkers fixed a squeak in the tram, they say. Now it whistles instead, and the regulars miss the squeak.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.001"] = {
+		"There's a corner table nobody's claimed and a loaf just out of the oven. Either interest you?",
+		"Bread's warm, benches are cleared, and the barrel on the end was tapped not an hour ago. Sit where you like.",
+		"Thirsty, peckish, or just sore in the feet? I see to all three.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.002"] = {
+		"Sit, sit. The noise isn't a brawl, it's a song. You can tell because nobody's bleeding.",
+		"Don't mind the singing in the back. They're celebrating something. They've forgotten what.",
+		"Pay the table at the back no attention. They lost an argument with a cask an hour ago and are still sulking.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.003"] = {
+		"Put your pack down. Whatever it is out there, it can wait on the far side of my door.",
+		"Leave the road at the threshold. In here, the worst that happens is a cold supper, and I don't serve those.",
+		"Come in properly, you're hovering. Nobody in this room wants anything from you but your company.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.004"] = {
+		"Let me guess: a room, a hot basin and a door that locks. I've got all three.",
+		"A bed with a thick blanket and a wall between you and the singers. That's what you look like you need.",
+		"You want a room. Everyone with that walk wants a room. Come, I'll find you a quiet one.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.005"] = {
+		"Alliance colors, are they? Then the first mug comes with a nod from the house.",
+		"Soldiers of the Alliance drink in this room all year round. One more friend always fits.",
+		"There's always room on the bench for someone wearing those colors. Sit with the others.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.006"] = {
+		"The house of the Stonefire opens to you. Rest, eat, and stay under its roof as long as it takes.",
+		"Guest-right holds under this roof as surely as the king's law outside it. Be welcome.",
+		"Whoever crosses that threshold in peace is a guest of the house. That's the oldest rule of the tavern, and I keep it.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.007"] = {
+		"Before you ask: yes, the stew is mutton, and no, I won't say whose.",
+		"If it's the cheese you smell, that's on purpose. Sit down anyway.",
+		"The porridge is thick enough to hold a spoon upright. I've had complaints, mostly from spoons.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.008"] = {
+		"Lamp's trimmed, room's aired, and I've just thrown the drunk out of your chair. Sit.",
+		"I keep one bench empty for whoever walks in looking like that. Right now it's yours.",
+		"Mind the step, it catches everyone. Now sit, and tell me what you're having.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.009"] = {
+		"Your hands look stiff. Come stand by the kitchen; it's the warmest spot in the room.",
+		"Over by the ovens with you, and give those fingers a chance to work properly.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.001"] = {
+		"Pleasure doing business. Come back before I sell the rest to someone less pleasant.",
+		"Good dealing. Come back when your pack is light and your purse is heavy.",
+		"Go well. And if anything I sold you breaks, bring it back and we'll both be surprised.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.002"] = {
+		"Off you go. I'll pretend that haggle was close.",
+		"Farewell. You drove a hard bargain, and I let you think so.",
+		"Go on, then. Tell your friends my generosity will ruin me. They won't believe you, but it's good for trade.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.003"] = {
+		"A trade well made is a bond well kept. Go safely.",
+		"Go with my thanks and sound goods. Both should last.",
+		"May your purse stay full and your stitches hold. Fare you well.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.004"] = {
+		"Look after that gear and it'll look after you. Safe road.",
+		"Come back without a scratch, would you? Those are my favorite customers.",
+		"I'll keep an eye out for anything you might want next time. Mind yourself.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.005"] = {
+		"Good trading, friend of the Alliance. Whatever you face out there, face it well equipped.",
+		"Go well. Every buckle I sell to the Alliance is a buckle against its enemies.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.006"] = {
+		"That's you sorted. Next time, bring a bigger bag.",
+		"There, all wrapped. Take it easy on the stairs with that.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.001"] = {
+		"Bidding war at the auction house over an old dented helm, of all things. Two bidders, one helm, and neither will say why.",
+		"Busy at the auction house: somebody listed a crate with no label, and half the Commons bid on it out of curiosity.",
+		"Word at the auction house is someone keeps buying every lockbox listed. Nobody knows who, and it's driving the clerks mad.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.002"] = {
+		"Coal's been coming in late. The smiths of the Great Forge say they can manage, but they say it louder than usual.",
+		"Half the city's patching its bellows, and I can't keep leather on the shelf.",
+		"The forges are hungry for charcoal this month. Anyone with a cart and a strong back could do worse than haul it.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.003"] = {
+		"The Explorers' League bought every shovel I had. Didn't say where they're digging. They never do.",
+		"League folk were in buying rope and lamp oil by the barrel. Something big out in the Badlands, if you ask me, which they didn't.",
+		"Scholars from the Hall of Explorers are buying brushes. Small soft ones. You don't dust a rock that gently unless you think it's something more.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.004"] = {
+		"The tinkers have bought up every coil of copper wire in the Commons. Whatever they're building, it's long.",
+		"Copper wire's scarce. Tinker Town took it all, and if you ask what for, they draw you a diagram.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.005"] = {
+		"A cart of cheese from Kharanos tipped over in the gate hall. The guards cleaned it up very slowly, and very thoroughly.",
+		"Kharanos sent up more cheese than anyone ordered. Every stall in the Commons smells of it, mine included.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.001"] = {
+		"Look all you want. I only charge for the things you carry off.",
+		"Browsing's free, haggling's welcome, and leaving empty-handed is allowed, though I'll sigh.",
+		"Have a good look. If something's missing from the counter, ask; there's more in the back.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.002"] = {
+		"Careful with that one, it's heavier than it looks. Everything in this shop is. It's a point of pride.",
+		"Pick it up if you like. Two hands, mind. The last customer used one and we both regretted it.",
+		"Go on, test the weight. Nothing on my shelves rattles, and nothing bends.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.003"] = {
+		"Back from somewhere or off to somewhere? Either way, I've what you'll be wanting.",
+		"You've the look of someone with a road ahead. Let's make sure you don't set out short of anything.",
+		"Coming or going, the counter's the same. Tell me what you're short of.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.004"] = {
+		"Good trade is an old custom under this mountain. Come, let's honor it.",
+		"My counter, my word, my goods. All three are sound. What do you seek?",
+		"A fair price and a firm handshake: that's how business is done in this city. Shall we begin?",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.005"] = {
+		"Close the curtain behind you, would you? Keeps the hammering out and the prices in.",
+		"Ah, a buyer, not a courier. The courier's been in three times asking for someone who isn't me.",
+		"Come in before the draft does. The draft never buys anything.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.006"] = {
+		"Take your time. I've had a loud lot through here; a quiet customer is a rest for me too.",
+		"No hurry. Lean on the counter, look around. I'll be here while you decide.",
+		"I'll trim the lamp so you can see the stitching properly. Good goods deserve a good look.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.007"] = {
+		"This counter's been worn down by three generations of elbows. Add yours.",
+		"The stone of this counter is older than any of my stock, and my stock isn't young. What can I show you?",
+		"Lean on it, everyone does. That dip in the counter took a hundred years of customers to make.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.008"] = {
+		"Selling, buying, or swapping a story? I deal in all three, but only two of them pay my rent.",
+		"Got anything to sell? I buy as well as I sell, and I'm honest about both.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.009"] = {
+		"There you are! Not that I was waiting, but I was hoping someone would come and save me from the dusting.",
+		"Good, a face. I've been talking to the shelves, and they're poor company.",
+		"Hello! Mind the crates on the floor; the delivery came early and the shelves are still full.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.001"] = {
+		"Lamp oil, wicks, tallow candles. Under a mountain, light is the first thing anyone runs out of.",
+		"Candles by the dozen, and lantern glass that won't crack in the heat. You'd be surprised how many forget about light.",
+		"Oil for lamps, spare chimneys, tinder in tins. Everything to keep the dark where it belongs.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.002"] = {
+		"Hard cheese, smoked sausage, dark bread that keeps for weeks. Food that travels and doesn't complain.",
+		"Oatcakes, dried mutton, and a crock of mustard that'll wake you better than any bell.",
+		"Travel bread, salted meat, a wedge of cheese sealed in wax. Fill a pack and forget about cooking.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.003"] = {
+		"Files, tongs, whetstones, a few chisels with good tempers. Tools that'll outlast your patience.",
+		"Hammers, picks, a mallet for when the hammer's too much. Whatever trade you keep, something on this table fits your hand.",
+		"Needles, thread, leather awls and a dozen kinds of buckle. Mending, mostly. The world tears things.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.004"] = {
+		"Packs with double seams, pouches that close tight, a belt that won't give at the buckle. Carry more, lose less.",
+		"Satchels, coin purses, a strongbox if you've got the arms for it. Everything for keeping things kept.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.005"] = {
+		"Flux, coal by the sack, a crucible or two. If you work metal, that shelf has what you need.",
+		"Smelting supplies, mostly: flux, coal, sand for the molds. The forges go through it faster than I can stock it.",
+	},
+	["ifo.npcd_trainer_open.w26.topen.001"] = {
+		"Ready to work? Good. Show me what you've kept and what you've let slip.",
+		"Come. Let's see what the road has taught you, and what it's taught you wrong.",
+		"Lessons first, talk after. What have you come to learn?",
+	},
+	["ifo.npcd_trainer_open.w26.topen.002"] = {
+		"Ah, someone who comes on their own. Rare. Most of them get sent.",
+		"You're early, or I'm late. Either way, let's not waste the hall.",
+		"I've taught people with thicker skulls than this mountain. You'll manage.",
+	},
+	["ifo.npcd_trainer_open.w26.topen.003"] = {
+		"What I know was handed to me by those before me. I'll hand it on, if you'll take it with care.",
+		"Knowledge kept is knowledge wasted. Sit, and let's pass some along.",
+		"Every teacher in this city owes a debt to an older one. I pay mine forward. Shall we start?",
+	},
+	["ifo.npcd_trainer_open.w26.topen.004"] = {
+		"You look tired. Good; tired students listen. Sit down a moment first.",
+		"Let your shoulders drop. Nobody learns anything clenched. There. Now.",
+	},
+	["ifo.npcd_trainer_open.w26.topen.005"] = {
+		"The hall's noisy, so I'll speak up. What do you need from me?",
+		"To work, then. Tell me what you want to learn and I'll tell you what it'll take.",
+	},
+	["ifo.pray.w26.pray.001"] = {
+		"Stone of the mountain, older than every hammer that shaped you: bear one more small life in your halls.",
+		"Deep rock, you were here before the first chisel touched you. Hold steady a little longer.",
+		"Old stone, cut and carved and still unbroken: lend me a little of that.",
+	},
+	["ifo.pray.w26.pray.002"] = {
+		"Fire of the forges, you never sleep. Keep watch over the ones who can't stay awake.",
+		"Whatever lives in the forge-fire: burn the doubt out of me, and leave the rest.",
+		"Flame that softens iron, soften what's gone hard in me, just a little.",
+	},
+	["ifo.pray.w26.pray.003"] = {
+		"Whatever listens in the deep places: the gnomes lost their city to the dark below. Let them have it back.",
+		"For Gnomeregan, and for everyone who didn't get out: let the deep be gentle with them.",
+		"You who hear prayers under the earth, hear one for the exiles in Tinker Town.",
+	},
+	["ifo.pray.w26.pray.004"] = {
+		"Light, keep watch over the halls of Khaz Modan, and over the hands that keep the forges lit.",
+		"Holy Light, be in the hammer and the anvil, and in whoever stands between them.",
+		"Light in the mountain and around it: let the anvils of Ironforge ring for peace as often as for war.",
+	},
+	["ifo.pray.w26.pray.005"] = {
+		"For the clans that broke apart in the War of the Three Hammers: let the stone remember they were once one.",
+		"Whatever listens down here: three clans of dwarves fought each other once. Let it stay once.",
+	},
+	["ifo.pray.w26.pray.006"] = {
+		"Deep places, keep the ones out on the roads of Dun Morogh, and bring them in to the warm.",
+		"Whatever hears a quiet word inside a mountain: watch the gate, and everyone still on the far side of it.",
+	},
+	["ifo.pray.w26.pray.007"] = {
+		"If the Titans truly shaped the dwarves from stone, as the League's scholars hold, let some of that patience reach me.",
+		"Makers of the deep, whoever you were: the scholars say you shaped a people from stone. Steady my hand a little too.",
+	},
+	["ifo.pray.w26.pray.008"] = {
+		"You who keep watch over the anvils: keep the smiths' fingers whole and their eyes clear.",
+		"Whatever guards the hands of the forge, guard them well. This whole city is made by them.",
+	},
+	["ifo.reputation_change.w26.standing.001"] = {
+		"Someone thinks better of me than they did. In a city that keeps grudges and debts for centuries, a rising name is a small thing. I'll keep it like a good tool: oiled, and close to hand.",
+		"A little more goodwill, somewhere. The dwarves around me measure trust in generations; mine has gone up by a few days' worth. I'll take it all the same.",
+		"Better thought of, now. Nobody in these halls turns a head, and I'm glad: good news, like good iron, should cool slowly.",
+	},
+	["ifo.reputation_change.w26.standing.002"] = {
+		"walks on with a step a shade heavier and surer, like someone who has just had a name entered in good ink.",
+		"lifts {g:his|her} chin a fraction among the passers-by, though nothing in the halls has changed but the weight of {g:his|her} own name.",
+		"lets {g:his|her} shoulders settle wider in the press of the crowd, as if an account kept somewhere far off had just closed in {g:his|her} favor.",
+	},
+	["ifo.reputation_change.w26.standing.003"] = {
+		"My good name just went up. I'd drink to it, but this whole city drinks anyway. Who'd notice?",
+		"Somebody out there trusts me a little more. Let's not make a habit of disappointing them.",
+	},
+	["ifo.reputation_change.w26.standing.004"] = {
+		"Thought of a little worse, somewhere. In a city that writes its grudges into its histories, I feel it more than I'd like: a mark in a book I'll never read.",
+		"My standing has slipped. The miners say a good name is like a seam of ore, slow to find and quick to flood. I'll have to start bailing.",
+		"Lower in someone's regard. The halls are as warm as ever; I'm the one who has gone a degree colder.",
+	},
+	["ifo.reputation_change.w26.standing.005"] = {
+		"Less welcome somewhere. Fine. This city never trusted anyone it hadn't watched for twenty years anyway.",
+		"Down in someone's estimation. I'll live. Dwarves have held grudges against better than me.",
+	},
+	["ifo.rest_enter.w26.easing.001"] = {
+		"My jaw has been clenched for hours. I only know it because it has just let go.",
+		"Something unlocks in my jaw, and I realize I've been biting down through the whole last stretch.",
+		"The teeth come apart. I hadn't noticed they'd been pressed together all this while.",
+	},
+	["ifo.rest_enter.w26.easing.002"] = {
+		"rolls each ankle in turn, listening to the joints click, and winces with something very close to pleasure.",
+		"circles one ankle and then the other until they crack, and makes a face that could go either way.",
+		"works {g:his|her} ankles round in slow circles, wincing, then grinning at the wince.",
+	},
+	["ifo.rest_enter.w26.easing.003"] = {
+		"First thing to go is the listening. Then the shoulders. The hands go last; they always think they'll be needed one more time.",
+		"The ears let go before anything else, then the neck. My hands hold out longest, still half curled, still expecting to be wanted.",
+		"It goes in an order: ears, shoulders, back, and the hands at the very end, reluctant, like sentries nobody has told the watch is over.",
+	},
+	["ifo.rest_enter.w26.easing.004"] = {
+		"Funny how the body waits for permission before it admits how tired it is. Walls this thick count as permission.",
+		"The tiredness was there all along, I think. It just had the manners to wait until I was somewhere safe.",
+		"Odd. Out there I was fine. Under all this rock my legs have suddenly remembered every step.",
+	},
+	["ifo.rest_enter.w26.easing.005"] = {
+		"Every joint I own is filing a complaint. In here they might finally get a hearing.",
+		"My knees have formed a council and voted against standing. I'm inclined to respect the vote.",
+		"Give me a quarter hour and I'll be a person again. A half, if anyone's counting.",
+	},
+	["ifo.rest_enter.w26.easing.006"] = {
+		"Ironforge is the loudest place I know, and still my ears stop ringing here. Different noise. Nobody is trying to kill anyone with it.",
+		"All this hammering, and the ringing in my ears is finally fading. It's an honest racket; it doesn't want anything from me.",
+	},
+	["ifo.rest_enter.w26.easing.007"] = {
+		"lets a belt out a notch, then another, and gives a low grunt of the deepest satisfaction.",
+		"loosens {g:his|her} belt by two holes and sits back with the look of someone signing a peace treaty.",
+	},
+	["ifo.rest_enter.w26.easing.008"] = {
+		"My hands are shaking a little, now that they're allowed to. They kept still for as long as they had to.",
+		"A tremor in the fingers, arriving late, the way the shaking always does once it's safe.",
+		"The hands wait until it's over to tremble. I let them. They earned it.",
+	},
+	["ifo.rest_enter.w26.easing.009"] = {
+		"kneads the back of {g:his|her} neck with one hand, eyes half shut, while the city goes about its business all around.",
+		"digs a thumb into a knot at the base of the skull and holds it there until it gives, wearing a faraway look.",
+		"rubs at a stiff neck with slow fingers, head tipped forward, letting the noise of the halls wash past unheard.",
+	},
+	["ifo.rest_enter.w26.easing.010"] = {
+		"My fingers stay curled for a while around nothing, still shaped for a grip. Slowly they forget what they were holding.",
+		"Opening the hand all the way takes longer than it should. It has been a fist, or near enough, for too long.",
+	},
+	["ifo.rest_enter.w26.easing.011"] = {
+		"stretches both arms high until something in the back cracks like kindling, and holds the pose a good while longer than dignity allows.",
+		"reaches up, and up, until the spine gives a series of small pops, then sags with a grunt that turns two dwarven heads.",
+	},
+	["ifo.rest_enter.w26.easing.012"] = {
+		"The weight comes off in layers. The pack first, then the watchfulness, then something underneath that I don't have a name for.",
+		"Pack, then gloves, then the alert way of standing. The last layer doesn't come off with the hands. It just thins.",
+	},
+	["ifo.rest_enter.w26.easing.013"] = {
+		"Sit down, says every part of me. For once, I'm listening.",
+		"This spot's fine. Any spot's fine. Just somewhere I can stop holding myself up.",
+	},
+	["ifo.rest_enter.w26.easing.014"] = {
+		"The toes have been keeping score of everything I asked of them. Now they want it read out, one complaint per toe.",
+		"Ten toes, ten grievances. I'll hear them all, in order, and dismiss none.",
+	},
+	["ifo.rest_enter.w26.easing.015"] = {
+		"sits on a stone ledge, meaning only to stay a moment, and the moment goes on, and on, as if the ledge had been expecting {g:him|her}.",
+		"lowers onto a shelf of carved rock for just a minute and quietly lets the minute stretch into something longer.",
+	},
+	["ifo.rest_enter.w26.easing.016"] = {
+		"This is my people's stone. I don't need to try to rest here; it happens to me whether I mean it to or not.",
+		"Among my own, under my own rock, the tiredness comes out of me like heat out of an ingot set aside to cool. No hurrying it, and no stopping it either.",
+	},
+	["ifo.rest_enter.w26.easing.017"] = {
+		"lets {g:his|her} eyes close for a slow count of ten, then opens them again, faintly surprised to find that nothing whatever has changed.",
+		"shuts {g:his|her} eyes a moment on the bustle of the hall, and when they open again the face has lost a few of its hard lines.",
+	},
+	["ifo.rest_enter.w26.easing.018"] = {
+		"My back has started cracking like a fire settling. Don't mind me. It's a good sign.",
+		"Everything that was clenched is unclenching. Not pretty, but you can hear it from across the hall.",
+	},
+	["ifo.rest_enter.w26.hearthside.001"] = {
+		"The heat here doesn't come from one fire. It comes out of the stone on every side, so no half of me is left out in the cold.",
+		"At a campfire one side roasts and the other freezes. In Ironforge the warmth comes from everywhere at once, and nobody has to turn like a spit.",
+		"The halls give back heat from every direction. There's nothing to turn toward, and nothing to turn away from.",
+	},
+	["ifo.rest_enter.w26.hearthside.002"] = {
+		"holds both hands out toward a brazier, turns them over, then back again, browning them evenly like bread on a griddle.",
+		"warms {g:his|her} palms at a brazier, then the backs, then the palms again, with the patience of someone toasting bread.",
+	},
+	["ifo.rest_enter.w26.hearthside.003"] = {
+		"The Stonefire for noise, the forge for heat, some quiet stair for neither. Ironforge has a rest for every temper. I'm still working out which temper I've got.",
+		"I could go and be one more voice in the tavern. Or I could find a niche in the rock and let the tavern be a sound from far off. Both are rest; they just face different ways.",
+		"Tavern or quiet corner. I've been standing at that fork for a while, and the standing itself is starting to feel like rest.",
+	},
+	["ifo.rest_enter.w26.hearthside.004"] = {
+		"A seat, a mug, and nobody asking anything of me for an hour. That's the entire plan.",
+		"One mug. One chair. One hour of nobody needing me. I've had grander ambitions, never better ones.",
+		"All I want is a chair that doesn't wobble and a mug that doesn't empty. One of those is easy.",
+	},
+	["ifo.rest_enter.w26.hearthside.005"] = {
+		"wraps both hands around a pewter mug and does not drink from it, only holds it, as if the warmth of it were the whole point.",
+		"cradles a mug for a long while without lifting it, letting the warm pewter do its work on stiff fingers.",
+	},
+	["ifo.rest_enter.w26.hearthside.006"] = {
+		"The warmth finds the cold in me in the order it went in: fingers first, then ears, then that one knee that has been complaining all along.",
+		"Hands thaw first, then the tips of the ears, and last of all the knee that's been grumbling for leagues. The heat knows the way.",
+	},
+	["ifo.rest_enter.w26.hearthside.007"] = {
+		"In the warmth my clothes start to smell like themselves again: leather, wool, a little smoke from some fire far away.",
+		"Everything I'm wearing has begun to give up its smells to the heat. Leather. Damp wool. The ghost of somebody else's campfire.",
+	},
+	["ifo.rest_enter.w26.hearthside.008"] = {
+		"opens and closes stiff fingers near a lamp, one hand and then the other, until they agree to bend all the way.",
+		"flexes chilled fingers by a lamp, slowly, coaxing each knuckle back into service.",
+	},
+	["ifo.rest_enter.w26.hearthside.009"] = {
+		"Somebody nearby is cooking with onions. I don't even need any. I just want to stand where the smell is.",
+		"That's fresh bread somewhere close. I'm not after a loaf. I just want to sit inside the smell for a bit.",
+	},
+	["ifo.rest_enter.w26.hearthside.010"] = {
+		"A dwarven tavern isn't for resting, exactly. It's for being loud until you're tired enough to rest. I think I'll come at it from the other end.",
+		"The tavern is a fine place to get tired in. I'm tired already, so I'll skip ahead to the part that comes after.",
+	},
+	["ifo.rest_enter.w26.hearthside.011"] = {
+		"drapes a damp cloak over a rail close to the heat and watches, with deep contentment, as it slowly begins to steam.",
+		"hangs a cloak where the warmth is thickest and settles nearby to watch the damp lift out of it in faint curls.",
+	},
+	["ifo.rest_enter.w26.hearthside.012"] = {
+		"Someone just went past shaking snow out of a hood. I've grown very fond of exactly where I'm sitting.",
+		"A traveler stamps snow off their boots by the nearest lamp. Whatever is happening outside can keep happening without me.",
+	},
+	["ifo.rest_enter.w26.hearthside.013"] = {
+		"hears a guard grumble about the storm hammering at the gate, and settles a little deeper into the warmth, in no hurry at all.",
+		"catches word that the gate is taking a beating from the storm, and edges nearer the heat with the air of someone who has made a sound decision.",
+	},
+	["ifo.rest_enter.w26.hearthside.014"] = {
+		"A tavern hand says it's well past dark outside. The halls haven't noticed, and I see no reason to be the one who tells them.",
+		"Night, apparently, according to a guard going off shift. The lamps burn as they always do. I'll keep their hours instead.",
+	},
+	["ifo.rest_enter.w26.hearthside.015"] = {
+		"Coal, hot metal, something baking. The smell of these halls goes straight past the nose and tells my shoulders they can stop.",
+		"There's a smell to Ironforge, coal and iron and bread, that reaches the back of the neck before it reaches the mind. Everything there lets go.",
+		"Hot iron and fresh loaves, all mixed up in the warm air. My nose decided I was safe before I did.",
+	},
+	["ifo.rest_enter.w26.hearthside.016"] = {
+		"The tavern can wait. First, ten minutes of being warm without anybody singing at me.",
+		"I'll go to the tavern in a bit. Right now I just want to be warm somewhere quiet and let the songs come to me through a wall.",
+	},
+	["ifo.rest_enter.w26.hearthside.017"] = {
+		"turns a little in place by the heat, letting it reach the small of the back, and the face goes slack with plain animal contentment.",
+		"stands with {g:his|her} back to a brazier, cloak lifted a few inches behind, as if warming the backs of the knees were a craft.",
+	},
+	["ifo.rest_enter.w26.hearthside.018"] = {
+		"Word from the gate is that Dun Morogh has vanished into fog. Good. Nobody out there will expect anything of me for a while.",
+		"A guard says you can't see your own hand past the gate for fog. I wasn't planning on looking at it anyway.",
+	},
+	["ifo.rest_enter.w26.rest.001"] = {
+		"More rock sits above me than I could walk across in a week. Whatever has been looking for me won't come through that.",
+		"There is a great deal of mountain between me and everything out there. I find I like it better each time I think about it.",
+		"All that granite overhead, and not one ounce of it is my problem. It just sits there, keeping things out.",
+	},
+	["ifo.rest_enter.w26.rest.002"] = {
+		"A guard on the stair yawns behind a gauntlet. When the guards of Ironforge can afford to be bored, so can I.",
+		"One of the guards is fighting a yawn and losing. That's the best news I've had in ages.",
+		"There's a guard propped against a pillar, studying the ceiling. If the guards aren't worried, I've no business being.",
+	},
+	["ifo.rest_enter.w26.rest.003"] = {
+		"notes the nearest guard, the nearest stair and the nearest bench, and then, quite deliberately, stops noting things.",
+		"takes stock of the hall out of habit, guard by guard and doorway by doorway, then lets the habit go and simply sits.",
+		"counts the guards in sight, two, then three, then loses interest in the number, which is perhaps the point.",
+	},
+	["ifo.rest_enter.w26.rest.004"] = {
+		"Nobody's been ambushed in here in a very long time. I intend to keep the streak going.",
+		"Thick walls, bored guards, no surprises. I could get used to a place where nothing happens to me.",
+		"Shout if the mountain moves. Otherwise, I'm off duty.",
+	},
+	["ifo.rest_enter.w26.rest.005"] = {
+		"Out on the road I sit facing the way I came. I sat down here facing a wall, and only noticed just now.",
+		"I've stopped picking the seat that watches the door. The mountain did that for me, without asking.",
+	},
+	["ifo.rest_enter.w26.rest.006"] = {
+		"works the buckles loose one by one, slowly, the way someone does who knows none of them will need tightening in a hurry.",
+		"undoes each strap and clasp without haste, as if for once there were all the time in the world to do them up again.",
+	},
+	["ifo.rest_enter.w26.rest.007"] = {
+		"The guards here work in pairs, and one of each pair always seems to be looking at nothing. That's the one who'd spot trouble first. I leave the watching to that one.",
+		"Two guards at the turn of the stair: one talking, one watching the hall over the other's shoulder. Somebody is minding the whole place, and it isn't me.",
+		"A guard walks the hall at a measured pace, the same pace each round, I'd bet. Something in that regularity lets me stop keeping my own.",
+	},
+	["ifo.rest_enter.w26.rest.008"] = {
+		"In the Second War half of Khaz Modan fell, and these doors never opened to the enemy. Whatever has been dogging my steps can try its luck.",
+		"An entire army once camped outside this mountain and went away with nothing. I think I can relax a little.",
+	},
+	["ifo.rest_enter.w26.rest.009"] = {
+		"No watch to keep in here. The dwarves have it covered, and frankly they're better at it than I am.",
+		"Somebody else is holding the line for once. I'm going to sit down before they change their minds.",
+	},
+	["ifo.rest_enter.w26.rest.010"] = {
+		"Doors in Ironforge are thick enough that closing one is an event. The latch drops like a verdict, and the world on the other side stops being my concern.",
+		"A heavy door swung shut somewhere nearby, iron on stone, and something in my back took it as a signal.",
+		"That sound a dwarven door makes when it closes, low and certain. I didn't know I'd been waiting for it.",
+	},
+	["ifo.rest_enter.w26.rest.011"] = {
+		"trades a short nod with a passing guard, small and square, the kind of nod that says the stairs are being watched and need not be watched twice.",
+		"catches a guard's eye in passing and gets a slow nod back, the whole of a sentry's reassurance packed into one movement of a helmeted head.",
+	},
+	["ifo.rest_enter.w26.rest.012"] = {
+		"The rock in these walls was here long before anything that ever wished me harm. It isn't going to give way on my account.",
+		"These walls are thicker than some villages are wide. Whatever trouble I carry with me, they've swallowed worse.",
+	},
+	["ifo.rest_enter.w26.rest.013"] = {
+		"Allied guards on every stair, and a king who stands with my side. If I can't let go in the Alliance's great fortress, I can't let go anywhere.",
+		"Among allies, under the biggest roof the Alliance has. My hands can stop hovering near my belt.",
+	},
+	["ifo.rest_enter.w26.rest.014"] = {
+		"Everyone in this city would turn on me if they knew. And still the warmth gets into my hands as if it didn't care whose hands they are.",
+		"The heat of an enemy's forge feels exactly like any other heat. I'm not sure what to do with that, so I'll sit here and let it puzzle me.",
+	},
+	["ifo.rest_enter.w26.rest.015"] = {
+		"Sound rock: I can hear it in the way the hammers ring off it. I don't need to look at my own mountain to know it'll hold.",
+		"A dwarf knows good stone by ear. This lot rings true from floor to vault, and I'm home inside it.",
+	},
+	["ifo.rest_enter.w26.rest.016"] = {
+		"sets the pack down on a stone ledge and, unusually, does not keep one hand on the strap.",
+		"lowers the pack to the floor and leaves it there, a whole arm's length away, which out on the road would be unthinkable.",
+	},
+	["ifo.rest_enter.w26.rest.017"] = {
+		"If anything gets past those guards, it deserves the rest more than I do.",
+		"Whatever gets past the dwarves on the doors is welcome to my seat. Until then, it's mine.",
+	},
+	["ifo.rest_enter.w26.rest.018"] = {
+		"In Gnomeregan the danger came up through the floor. Here I still catch myself listening to the stone under me, and then I make myself stop.",
+		"Dwarven floors, solid all the way down. Even so, the first thing I do is listen under my feet for digging. Old fear, borrowed safety.",
+	},
+	["ifo.rest_enter.w26.stillness.001"] = {
+		"Now that nothing needs doing, the mind starts doing it anyway, going back along every turn and choice the way a smith runs a thumb down a fresh edge.",
+		"Rest isn't quiet, at first. The head goes back over everything, feeling for the nicks like a thumb along new steel.",
+		"I sit, and my thoughts take the chance to walk back over every decision I made out there, looking for the cracks.",
+	},
+	["ifo.rest_enter.w26.stillness.002"] = {
+		"I made at least one bad choice out there. I'll find it in a moment. No hurry. The mountain isn't going anywhere.",
+		"There's a mistake with my name on it in the last stretch. I'll dig it out once my feet stop aching.",
+		"A blunder lies buried in the hours behind me. I can feel it. I'll excavate it later, like a proper dwarf.",
+	},
+	["ifo.rest_enter.w26.stillness.003"] = {
+		"sits looking at nothing in particular, lips moving faintly, counting something only {g:he|she} can see.",
+		"stares into the middle distance for a long while, the fingers of one hand tapping out a tally against a knee.",
+		"goes very still, eyes unfocused, with the look of someone adding up a long column and not liking the total.",
+	},
+	["ifo.rest_enter.w26.stillness.004"] = {
+		"Strange what comes back once the danger is off: a face in a crowd, the color of a door, a word someone said and didn't mean.",
+		"With nothing to watch for, the small things surface. Some stranger's laugh. A painted shutter. I don't know why my head kept those.",
+		"Safe at last, and my mind hands me the oddest keepsakes: a crooked signpost, a cup left on a wall, somebody's humming.",
+	},
+	["ifo.rest_enter.w26.stillness.005"] = {
+		"Let me sit a bit. My head is still out there somewhere, and I'd like it to catch up.",
+		"Give me a moment. My body's here; the rest of me is still on its way.",
+		"Don't talk to me yet. My thoughts are a few leagues behind and I want to be here when they arrive.",
+	},
+	["ifo.rest_enter.w26.stillness.006"] = {
+		"The busy part of the mind goes quiet first. What's left underneath is slower, and not always kinder.",
+		"Once the planning stops, a quieter voice starts up under it. It doesn't shout. It just asks whether it was worth it.",
+		"When the bustle in my head runs down, what's under it is plainer stuff: did I do right, and by whom.",
+	},
+	["ifo.rest_enter.w26.stillness.007"] = {
+		"I tally it up: the coin, the cuts, the things I said that I'd take back. The coin comes out best, which says something about the rest.",
+		"Profit and loss: a few coins up, some skin down, one remark I'd gladly unsay. The ledger balances, if you squint.",
+	},
+	["ifo.rest_enter.w26.stillness.008"] = {
+		"takes out a scrap of paper, writes a single line, crosses it out, and writes it again in fewer words.",
+		"unfolds a creased page, adds a note in the margin with a stub of charcoal, reads it over, and folds it away, satisfied.",
+		"scribbles something on the back of an old receipt, frowns at it, then underlines it twice.",
+	},
+	["ifo.rest_enter.w26.stillness.009"] = {
+		"A hammer two halls over keeps a slow beat, and my thoughts fall into step with it without being asked.",
+		"Thinking has a rhythm in Ironforge. There's always some far-off hammer marking it, and the mind starts walking to the beat.",
+	},
+	["ifo.rest_enter.w26.stillness.010"] = {
+		"This is usually where I'd plan my next move. I'm declining. The next move can plan itself for once.",
+		"No plans. Not one. I'm going to sit here and let tomorrow make its own arrangements.",
+		"Normally I'd be laying out the next step about now. Instead I'm watching a lamp. The lamp is winning.",
+	},
+	["ifo.rest_enter.w26.stillness.011"] = {
+		"watches a lamp flame for a long while, until {g:his|her} thoughts slow down to its pace.",
+		"fixes {g:his|her} gaze on a small steady flame in a niche and stays with it until the face relaxes.",
+	},
+	["ifo.rest_enter.w26.stillness.012"] = {
+		"The city is working all around me, a whole mountain's worth of it, and not one piece of it is mine to carry. I've been excused.",
+		"Thousands of hands at work in these halls, and none of them needs mine. There's a strange peace in being surplus.",
+		"Everyone in Ironforge has a job to see to. For the moment I don't, and nobody minds.",
+	},
+	["ifo.rest_enter.w26.stillness.013"] = {
+		"Stillness is hard to come by in a city this busy. I've managed a small one, about the size of this step.",
+		"A quiet corner in Ironforge is a rare thing. I've got one now, roughly as wide as my elbows, and I'm not giving it up.",
+	},
+	["ifo.rest_enter.w26.stillness.014"] = {
+		"Stone keeps what it's given, the old masons say. I give it the whole ugly lot of what I've been through, and let it keep that too.",
+		"The masons of my clan say rock remembers so we don't have to. I set my back to it and hand over the worst.",
+	},
+	["ifo.rest_enter.w26.stillness.015"] = {
+		"I catch myself sketching a valve in the dust of the step with one finger. Even resting, the hands want something to fix.",
+		"My fingers have drawn half a gear assembly on my knee before I notice. A gnome at rest is a gnome redesigning something.",
+	},
+	["ifo.rest_enter.w26.stillness.016"] = {
+		"walks a coin across {g:his|her} knuckles and back, not counting it, just giving the hands something to do while the thoughts settle.",
+		"turns a single coin over and over between finger and thumb, eyes elsewhere, the way some people worry a bead.",
+	},
+	["ifo.rest_enter.w26.stillness.017"] = {
+		"Thick walls make thoughts louder. Out there they had the road to drown them. In here they've got nothing to hide behind but me.",
+		"Without the noise of the road, my thoughts come out where I can see them. Some of them I'd rather not have met.",
+		"Funny, the quiet of good walls. Every half-thought I shoved aside out there steps forward and asks to be heard.",
+	},
+	["ifo.rest_enter.w26.stillness.018"] = {
+		"I'm not asleep. I'm thinking very hard with my eyes closed.",
+		"Eyes shut doesn't mean asleep. It means I'm reviewing my choices and would like some privacy.",
+		"If I look like I'm dozing, I'm not. I'm going over everything I did wrong. It takes a while.",
+	},
+	["ifo.rest_enter.w26.stillness.019"] = {
+		"A courier by the lamps says the weather has turned fair over Dun Morogh. Good to know. I'll admire it from here, by thinking about it.",
+		"Clear outside, the guards say. I find I'm content to take their word for it and stay exactly where I am.",
+	},
+	["ifo.rest_enter.w26.stillness.020"] = {
+		"overhears a guard coming off watch say that dawn is up beyond the gate, and stays put, unbothered, turning the hours behind {g:him|her} over one by one.",
+		"catches the bakers' talk of dawn breaking outside and lets it pass, far more taken up with sorting quietly through the hours just gone.",
+	},
+	["ifo.subzone_enter.w26.commons.001"] = {
+		"reads the signs hung over the shop doors of the Commons, carved and painted in pictures more than letters: a boot, a bottle, a spool of thread, plain enough for a customer from anywhere.",
+		"glances up at the shop signs swinging over the Commons, each one a carved picture, so that a stranger can find the cobbler without a word of Dwarven.",
+	},
+	["ifo.subzone_enter.w26.commons.002"] = {
+		"The Commons has a smell of its own under the forge-smoke: new leather, lamp oil, roasting meat from somewhere, and the damp wool of travelers drying out by the walls.",
+		"Leather and lamp oil, bread and boot-grease, and a pot of stew nobody is watching. The Commons smells like everybody's errands at once.",
+	},
+	["ifo.subzone_enter.w26.commons.003"] = {
+		"watches a dwarf tailor climb onto a stool to measure a tall customer across the shoulders, the tape held in her teeth and her verdict held a good while longer.",
+		"comes upon a tailor standing on a crate to reach a customer's collar, pins in her mouth, who mutters a number down to an apprentice and climbs off satisfied.",
+	},
+	["ifo.subzone_enter.w26.commons.004"] = {
+		"A merchant swore to me the Vault of Ironforge goes down further than the tavern's cellars and the city's oldest mines together. Whatever is kept down there is safe from everything but the bankers.",
+		"The bank counters are only the lid. The Vault of Ironforge runs on into the rock, the merchants say, room under room, and every coin of the Alliance that dislikes the light ends up somewhere in it.",
+	},
+	["ifo.subzone_enter.w26.commons.005"] = {
+		"Every shop in the Commons is the cheapest in Ironforge. They've all told me so.",
+		"The prices here come with a free lecture on quality. You can't refuse the lecture.",
+		"Never buy the first thing in the Commons. Walk the whole ring first. Then buy the first thing.",
+	},
+	["ifo.subzone_enter.w26.commons.006"] = {
+		"steps aside for a dwarf rolling a barrel along the floor of the Commons with one boot, steering it through the crowd as neatly as a shepherd steers a ewe.",
+		"makes room for a barrel coming through the Commons on its side, nudged along by a dwarf who never once looks down at it.",
+	},
+	["ifo.subzone_enter.w26.commons.007"] = {
+		"notices two traders haggling in silence over the heads of the crowd, across the whole width of the Commons, by fingers alone: three, a shake of the head, four, a long pause, a nod.",
+		"catches two merchants bargaining from opposite doorways with raised fingers, the whole deal struck and settled without either of them stepping out.",
+	},
+	["ifo.subzone_enter.w26.commons.008"] = {
+		"At the bank counters a human, a night elf, a gnome and a dwarf stand in one line, each in a hurry and none of them remarking on the others. It's the least ceremonious alliance I've ever seen, and maybe the most real.",
+		"The queue at the Vault is the whole Alliance in a row, elbows and all. Nobody makes a speech about it. They just wait their turn.",
+	},
+	["ifo.subzone_enter.w26.commons.009"] = {
+		"finds most counters of the Commons shuttered at this late hour, all but one, where a cobbler bent under a lamp keeps tapping nails into the heel of a boot as if the night were simply more room to work in.",
+		"walks into a Commons gone quiet with the late hour, the shops barred, a lamp still burning in one window where somebody counts the takings twice.",
+	},
+	["ifo.subzone_enter.w26.commons.010"] = {
+		"Compared with the hammers, the Commons sounds almost polite: change clinking, stools scraping, a hundred small bargains each keeping its voice down.",
+		"The noise of the Commons is a softer metal than the forge's. Coins instead of hammers, talk instead of anvils, and now and then a laugh from the tavern door.",
+	},
+	["ifo.subzone_enter.w26.commons.011"] = {
+		"Bank first, then the shops, then the Stonefire. In that order, or I'll have nothing left to put in the bank.",
+		"Tavern on one side, bank on the other. Whoever laid out the Commons understood people.",
+	},
+	["ifo.subzone_enter.w26.commons.012"] = {
+		"notices an Ironforge Guard planted by a pillar of the Commons, not watching the shops at all but the hands of the crowd, one pair after another.",
+		"picks out a guard at the heart of the Commons who never looks at faces, only at belts and purses, with the patience of a dwarf who has caught a great many pickpockets.",
+		"catches a guard of the Commons following a pair of quick hands through the crowd with nothing but his eyes, until the hands decide to buy something honestly.",
+	},
+	["ifo.subzone_enter.w26.commons.013"] = {
+		"Outside the armor-mender's there's a queue of dented people holding bits of themselves, or of their gear at least, like patients waiting on a surgeon.",
+		"The repair counters do the steadiest trade in the Commons. Everybody comes back from somewhere a little bent.",
+	},
+	["ifo.subzone_enter.w26.commons.014"] = {
+		"On a doorpost of one shop someone keeps a tally in chalk: rows of little strokes, some rubbed out, most not. Debts, I'd guess. A dwarf's memory with a dwarf's patience.",
+		"Chalk marks run up the side of a shop doorway, strokes in fives, some crossed through. Whoever is counting, they're in no hurry to stop.",
+	},
+	["ifo.subzone_enter.w26.commons.015"] = {
+		"looks up at the stout carved pillars that hold up the roof of the Commons, each one wide as a cottage, and finds the shopkeepers' lanterns hung from them like charms on a belt.",
+		"tilts {g:his|her} head back at the massive columns of the Commons, where lamps, signs and a stray cloak or two hang from every hook the masons left.",
+	},
+	["ifo.subzone_enter.w26.commons.016"] = {
+		"Mind the pack. Mind the other pack. Mind... oh, never mind.",
+		"The Commons: where I lose a little money and a lot of elbow room.",
+	},
+	["ifo.subzone_enter.w26.commons.017"] = {
+		"passes a gnome selling hot pies from a tray balanced on her head, calling her wares up to the taller customers as if they were all a little hard of hearing.",
+		"follows with {g:his|her} eyes a pie-seller working the Commons with her tray held high, the crowd parting round her like water round a rock.",
+	},
+	["ifo.subzone_enter.w26.explorers.001"] = {
+		"lingers near a League clerk who pries the lid off a crate and lifts out the straw a handful at a time, as carefully as if she were still digging, until something gray and carved shows through.",
+		"stays to see a crate unpacked in the Hall of Explorers: straw, more straw, a folded note, and at last a stone hand, which the clerk holds up as gently as a newborn.",
+		"spots a crate in the hall whose lid has been opened and nailed back down three times, each time with a new tag, as if nobody could quite agree what was inside.",
+	},
+	["ifo.subzone_enter.w26.explorers.002"] = {
+		"Everyone in the League seems to own a story about Brann Bronzebeard, and not one of them ends with him sitting still.",
+		"Brann Bronzebeard's name comes up in this hall the way the weather does elsewhere: constantly, fondly, and with no clear idea where he is.",
+	},
+	["ifo.subzone_enter.w26.explorers.003"] = {
+		"The League holds that dwarves were shaped out of stone by the Titans. A scholar explained it to me and then rapped his own forehead, twice, as evidence.",
+		"Made from stone by the makers of the world: that's what the Explorers' League believes of the dwarves. Watching them argue over a dig site, I can't say the stone has worn off.",
+		"Shaped from stone by the Titans, the League's scholars say. Looking at the dwarves in this hall, square, patient, impossible to move, I'm in no position to argue.",
+	},
+	["ifo.subzone_enter.w26.explorers.004"] = {
+		"I'll only look. I won't touch. I'll badly want to touch.",
+		"Every case in here has a card saying what it is. Not one says what it's for.",
+	},
+	["ifo.subzone_enter.w26.explorers.005"] = {
+		"stops as a dusty explorer sits on a bench in the hall and upends a boot, and a thin stream of red Badlands sand runs out onto the polished floor; a clerk arrives with a brush before the boot is back on.",
+		"looks on as a digger empties her boots by the door of the Hall of Explorers, sand pattering on the stone, and a curator quietly sweeps it into a jar and labels it.",
+		"finds a scatter of fine red grit on the floor of the Hall of Explorers, tracked in from the Badlands on somebody's boots, and nobody yet willing to sweep away anything so far-traveled.",
+	},
+	["ifo.subzone_enter.w26.explorers.006"] = {
+		"Half of every map in the Hall of Explorers is blank, and the League looks at the blank parts the way a smith looks at raw ore.",
+		"The maps on these walls trail off at the edges into nothing at all. Nobody here seems troubled by it. The blanks are the whole reason they keep packing.",
+	},
+	["ifo.subzone_enter.w26.explorers.007"] = {
+		"pauses beside a gnome measuring a carved block with calipers, writing each figure in a notebook and then measuring it once more, as though the stone might have shifted out of spite.",
+		"comes upon a surveyor kneeling by a slab of carved stone, a knotted cord stretched across it, calling numbers to a partner who writes them on her own sleeve.",
+		"waits while a scholar holds a lens over one tiny chip of carving for so long that the lamp beside her needs trimming before she looks up.",
+	},
+	["ifo.subzone_enter.w26.explorers.008"] = {
+		"Uldaman, Grim Batol, the deep old places. The League digs them open and I'm proud of it, mostly. Some of what our forebears buried, they buried on purpose.",
+		"Every crate in this hall is a piece of where we came from. I'd like to know all of it. I'd also like the League to knock before it opens Grim Batol.",
+	},
+	["ifo.subzone_enter.w26.explorers.009"] = {
+		"watches two explorers at a table lay out what they brought back, a tooth, a coin, a shard of painted pot, and trade them across like cards in a game neither means to win.",
+		"sees two diggers in the hall compare their finds by lamplight, each turning the other's treasure over and handing it back with the same small, envious nod.",
+		"catches a pair of explorers comparing the dust in their pockets, Loch Modan against the Badlands, with the seriousness of vintners.",
+	},
+	["ifo.subzone_enter.w26.explorers.010"] = {
+		"Somewhere on these walls is a map of everywhere I've been. Mostly marked 'nothing of interest', I expect.",
+		"If I ever go missing, look for me on a League map. Under 'unexplored'.",
+	},
+	["ifo.subzone_enter.w26.explorers.011"] = {
+		"pauses where a scholar has pressed a sheet of paper to a carved slab and is rubbing charcoal over it, raising the old runes out of the blankness line by line.",
+		"finds a League scholar on her knees before a carved stone, laying thin paper over it and coaxing the carving up through the page with a stick of charcoal.",
+		"watches charcoal move over a pinned sheet until a row of angular letters surfaces through the paper, and the scholar doing it sits back on her heels as if someone had spoken.",
+	},
+	["ifo.subzone_enter.w26.explorers.012"] = {
+		"The Hall of Explorers smells of old paper and packing straw, and faintly of somewhere else: the dust of a dig a long way off, still on everything that came back from it.",
+		"Straw, lamp oil, leather bindings, and under it all a dry smell I can only call distance. Everything in this hall arrived from far away, and it hasn't quite finished arriving.",
+	},
+	["ifo.subzone_enter.w26.explorers.013"] = {
+		"In one corner a dwarf is teaching apprentice diggers to read the layers of a cut: oldest at the bottom, he says, unless somebody dropped something, which somebody always has.",
+		"An old digger lecturing the League's apprentices: 'The ground tells the truth. The people who dug it before you, less so.'",
+	},
+	["ifo.subzone_enter.w26.explorers.014"] = {
+		"stops before a rack of worn-down picks and brushes on the wall of the hall, each hung with a tag giving a name and a dig, a few of the tags edged in black.",
+		"looks over a row of battered tools mounted in the Hall of Explorers like trophies: a cracked trowel, a pick worn to a stub, a brush with three bristles left, each with its owner's name.",
+	},
+	["ifo.subzone_enter.w26.explorers.015"] = {
+		"Everything in this hall is older than everyone in it. Even the dwarves.",
+		"I could lose a whole season reading the cards in these cases.",
+	},
+	["ifo.subzone_enter.w26.forge.001"] = {
+		"notices that the floor before the great anvil is worn into a shallow dish, smoothed by the feet of smiths who have stood in the same place for longer than anyone can say.",
+		"finds the stone in front of the great anvil dipped like a basin, polished by generations of boots planted in exactly the same spot.",
+		"looks down at a hollow in the floor where the smiths stand to strike, worn so deep that a small dwarf would sink into it to the ankle.",
+	},
+	["ifo.subzone_enter.w26.forge.002"] = {
+		"Listen long enough and the din comes apart into people. That smith strikes three and rests; the one beside him two, then a little tap, as if checking the iron is still paying attention.",
+		"It isn't one noise. Every smith at the Great Forge keeps a rhythm of his own, and the old hands, I'm told, can name a worker blind by the beat.",
+	},
+	["ifo.subzone_enter.w26.forge.003"] = {
+		"Every leather apron at the Great Forge is scorched in its own pattern. You could tell the smiths apart by their burn marks, like sailors by their tattoos.",
+		"The aprons here are maps of near misses: little black islands where a spark landed and the leather held. Nobody ever seems to buy a new one.",
+	},
+	["ifo.subzone_enter.w26.forge.004"] = {
+		"watches a smith raise a finished blade to the glow, sight along its edge with one eye shut, and hand it back to the apprentice without a word, to be done over.",
+		"glances over at a dwarf holding a new blade up against the fire-light, turning it a quarter, and frowning; the apprentice takes it back to the anvil before the frown is finished.",
+	},
+	["ifo.subzone_enter.w26.forge.005"] = {
+		"A guard told me the fires of the Great Forge kept burning all through the Second War, while the Horde held Khaz Modan right up to the gate. They never took the mountain, he said, and the hammers never stopped to ask.",
+		"The Horde overran Khaz Modan in the Second War and never got inside. The smiths like to say the forge was the reason: nobody breaks into a mountain that is still making swords.",
+	},
+	["ifo.subzone_enter.w26.forge.006"] = {
+		"stops beside a great iron scale where miners tip out their sacks of ore, and a clerk with a stub of chalk calls each weight to a ledger-keeper who never looks up.",
+		"keeps an eye on a sack of ore going onto the forge's weighing scale, the beam swinging and settling, and a clerk chalking the figure on a slate already crowded with figures.",
+	},
+	["ifo.subzone_enter.w26.forge.007"] = {
+		"Warm enough in here to bake bread on the railings. I suspect somebody has.",
+		"I can feel this heat in my teeth.",
+		"Two minutes standing by the Great Forge and I'd come out done to a turn.",
+	},
+	["ifo.subzone_enter.w26.forge.008"] = {
+		"notices a carter stamping slush from his boots at the edge of the forge floor; the wet prints behind him are dry before he has taken three steps.",
+		"sees snow melting off the wheels of an ore cart as it rolls up to the hoppers, dark rings spreading on the stone and vanishing almost as fast.",
+	},
+	["ifo.subzone_enter.w26.forge.009"] = {
+		"The smiths' forearms are freckled with small pale burns, dozens of them, old and new. Nobody hides them. Here they count for about as much as calluses.",
+		"Look at any smith's arms at the Great Forge: speckled with little white scars where sparks have bitten. They wear them the way a clerk wears ink on his fingers.",
+	},
+	["ifo.subzone_enter.w26.forge.010"] = {
+		"steps around a dwarf sweeping coal dust from the forge floor with a broom gone black to the handle; behind him the dust is already settling where he swept.",
+		"edges past a sweeper who works the floor of the Great Forge in long patient strokes, and who must know, from the look of him, that the job will outlive him.",
+	},
+	["ifo.subzone_enter.w26.forge.011"] = {
+		"Of everywhere in Ironforge, this is where people wait for each other. Packs on the steps, a few idlers by the rail, somebody calling a name across the heat and getting three answers.",
+		"Travelers gather around the Great Forge for no reason but that it's the middle. A dwarf calls a friend's name across the ring; two strangers turn as well, just in case.",
+		"Packs dropped on the steps, two hunters arguing about where to meet, a dwarf bellowing a name into the heat: this is where Ironforge says 'wait for me'.",
+	},
+	["ifo.subzone_enter.w26.forge.012"] = {
+		"Everything in the city smells faintly of this place. Here it just stops being faint.",
+		"Hot iron, coal and scorched leather. You can smell where Ironforge comes from.",
+	},
+	["ifo.subzone_enter.w26.forge.013"] = {
+		"lifts {g:his|her} eyes to the channels cut high in the walls, where the molten metal runs before it falls, carved so long ago that the stone around them has gone glassy and dark.",
+		"follows the bright runnels along the upper walls of the forge to where they spill over, and sees how the rock at their lips has fused black and smooth as a kettle.",
+	},
+	["ifo.subzone_enter.w26.forge.014"] = {
+		"The gnomes cross the Great Forge at a trot, the way you'd cross a kitchen where someone is carrying soup. Very sensible of them, at that height.",
+		"A gnome goes by below the level of the anvils, quick and purposeful, and every smith lifts his work a little higher without breaking rhythm.",
+	},
+	["ifo.subzone_enter.w26.forge.015"] = {
+		"lingers by a bench where a buyer raps a finished helm with a knuckle, listens, and nods; the smith seems to take the nod as payment before any coin appears.",
+		"stays to see a buyer and a smith haggle over a helm by tapping it in turns, as if the metal itself were being asked to make an offer.",
+	},
+	["ifo.subzone_enter.w26.forge.016"] = {
+		"A scholar of the League told me the Dark Iron once had forges to rival this one. They wanted a fire bigger than any forge could hold, and down in Blackrock they found it.",
+		"Under Blackrock, the old smiths say, the Dark Iron still work a forge of their own. Theirs answers to the fire lord. This one, at least, answers to the smiths.",
+	},
+	["ifo.subzone_enter.w26.forge.017"] = {
+		"If you need me, shout. On second thought, wave. Nobody hears a shout in here.",
+		"Talk to me later. Right now I can't hear myself think, let alone you.",
+	},
+	["ifo.subzone_enter.w26.forlorn.001"] = {
+		"passes a figure on a low bench running a short blade along a leather strop, slow and even, the faint hiss of it the loudest thing in that corner of the cavern.",
+		"hears the whisper of steel on leather before seeing whose it is: someone in a hood stropping a knife, eyes on the room rather than the edge.",
+		"finds a corner where someone oils a set of lockpicks laid out on a cloth, each one wiped, held to the lamp and put back in its exact place.",
+	},
+	["ifo.subzone_enter.w26.forlorn.002"] = {
+		"A small red imp sits on a ledge of the Forlorn Cavern swinging its feet, grinning at everyone who passes. Nobody looks at it. That seems to be the trick, and it seems to annoy it.",
+		"There's an imp perched on a lamp bracket at the warlocks' end, chattering to itself. Its master hasn't looked up once. I suspect that's the only discipline it respects.",
+	},
+	["ifo.subzone_enter.w26.forlorn.003"] = {
+		"notices the air of the Forlorn Cavern smells of tallow and something sharper underneath, like a match struck and put out, nothing like the clean coal-smoke of the forges.",
+		"picks up a whiff of sulfur under the candle grease of the cavern, faint and stubborn, and sees nobody else so much as wrinkle a nose.",
+		"finds the cavern's air thick with tallow and a faint sour tang that clings to cloaks, the kind of smell that has a visitor checking whether it comes from anywhere in particular.",
+	},
+	["ifo.subzone_enter.w26.forlorn.004"] = {
+		"In one corner a trainer is teaching someone to cross a strip of loose gravel without a sound. Every time a pebble clicks, she simply points back to the start.",
+		"The lessons in this cavern are almost silent. Somebody is learning to walk, of all things: heel, edge, toe, over and over, until even the gravel stops noticing.",
+		"A student in a corner is learning to open a box without the latch knowing. The teacher listens with eyes shut. Every click costs the student a fresh start.",
+	},
+	["ifo.subzone_enter.w26.forlorn.005"] = {
+		"Nobody here has asked my name. I'm beginning to like the place.",
+		"I'll keep my hands where people can see them. Everyone else here seems to keep theirs where people can't.",
+		"Lovely spot. Nobody's selling anything they'd admit to.",
+	},
+	["ifo.subzone_enter.w26.forlorn.006"] = {
+		"waits behind a buyer at a counter of small stoppered vials, where every purchase is wrapped twice in cloth and nothing is ever named aloud.",
+		"comes across a counter of tiny labeled bottles in a nook of the cavern, the labels turned to face the wall, the seller apparently content to let buyers guess.",
+		"pauses at a nook where a seller of dark little bottles counts change into a buyer's palm without a word, then turns the bottles so their labels face the stone.",
+	},
+	["ifo.subzone_enter.w26.forlorn.007"] = {
+		"Ironforge keeps a corner for the trades it would rather not watch, and then watches it anyway. Sensible people, dwarves.",
+		"A city this honest needs somewhere for its other kind of work. The dwarves gave it a cave and a few lamps, and pretended not to know the address.",
+	},
+	["ifo.subzone_enter.w26.forlorn.008"] = {
+		"Of all the enemy's mountain, this dim cavern is the one place where the light doesn't seem to be searching for me. I don't trust the feeling. I take it anyway.",
+		"Deep in the Alliance's city, the Forlorn Cavern is the first place my shoulders have come down from around my ears. Shadows don't ask whose colors you wear.",
+	},
+	["ifo.subzone_enter.w26.forlorn.009"] = {
+		"steps around a circle chalked on the floor of the cavern, scuffed by many boots, its strange marks half rubbed away, though no one seems willing to tread on what remains.",
+		"makes out pale chalk lines on the stone underfoot, the ghost of some careful circle, and sees how the people of the cavern walk around its edge without ever glancing down.",
+		"keeps to the edge of a faded chalk ring on the cavern floor, the way everyone else does, and only afterward notices doing so.",
+	},
+	["ifo.subzone_enter.w26.forlorn.010"] = {
+		"Even the fire is a different color in the Forlorn Cavern. A warlock's brazier burns with a sickly green edge, and the forge-red stops at the entrance as if it knew better.",
+		"The lamps here have a violet cast to them, or the dark makes it seem so. Either way it's the one light in Ironforge that doesn't come from honest coal.",
+	},
+	["ifo.subzone_enter.w26.forlorn.011"] = {
+		"sees someone in a corner count coins by feel without looking down, thumb flicking them from one palm to the other while the eyes stay on the room.",
+		"spots a hooded figure weighing a purse in one hand while talking of nothing much, never once opening it, and apparently knowing to the copper what is inside.",
+		"notices how little the coin clinks in this cavern: purses padded, palms closed, payment made by a touch of hands that might pass for a handshake.",
+	},
+	["ifo.subzone_enter.w26.forlorn.012"] = {
+		"Mind your purse in the Forlorn Cavern. Mind it twice. Then check it anyway.",
+		"It's not that it's dark in here. It's that the dark seems to have friends.",
+		"Friendly crowd. Not one of them has looked at me, and every one of them knows where I'm standing.",
+	},
+	["ifo.subzone_enter.w26.forlorn.013"] = {
+		"An old miner swore to me the Forlorn Cavern was the first hollow ever cut in this mountain, older than the halls, and that's why nobody ever finished smoothing it. You don't polish a beginning.",
+		"Tavern talk has it that this cavern was dug before Ironforge was Ironforge. Looking at the raw rock, the tool marks still sharp, I can believe it was left this way on purpose.",
+	},
+	["ifo.subzone_enter.w26.forlorn.014"] = {
+		"starts slightly as a figure detaches itself from a shadow nearby, nods politely and walks off, as if it had been waiting for someone else all along.",
+		"flinches as what looked like a heap of cloaks on a bench sits up, yawns, and goes back to watching the room.",
+	},
+	["ifo.subzone_enter.w26.highseat.001"] = {
+		"steps onto the long polished floor of the High Seat, so smooth that the lamps hang upside down in it, a second hall of lights under the first.",
+		"finds the floor of the king's hall buffed to such a shine that every lamp along the walls burns twice, once above and once below {g:his|her} boots.",
+		"crosses a floor in the High Seat so polished that {g:his|her} own reflection walks a step ahead, upside down and far more composed.",
+	},
+	["ifo.subzone_enter.w26.highseat.002"] = {
+		"Along the side of the hall petitioners wait their turn, each moving their lips over the same few sentences. Nobody wants to waste the king's time; everybody has rehearsed far too much.",
+		"The people waiting in the High Seat are all murmuring to themselves. Not prayers: speeches, trimmed shorter and shorter as the line moves up.",
+	},
+	["ifo.subzone_enter.w26.highseat.003"] = {
+		"looks up at the heavy banners hanging behind the dais, their colors deep and their edges stiff with gold thread, so still in the hall's quiet air that they might be carved as well.",
+		"lets {g:his|her} gaze rest on the banners above the throne, which do not stir at all, and then on the guards below them, who stir even less.",
+		"follows the gold stitching of the banners behind the dais from hem to rod, and finds the thread dulled in places and mended in others, as old as the hall's quarrels.",
+	},
+	["ifo.subzone_enter.w26.highseat.004"] = {
+		"Nobody in the High Seat says Moira's name above a murmur. The king's daughter went to Blackrock and stayed at the Dark Iron emperor's side, and the whole hall seems to keep a space where she isn't.",
+		"A guard told me, very quietly, that the princess is with Dagran Thaurissan in Blackrock Depths. He didn't say by choice. He didn't say otherwise. Then he went back to staring straight ahead.",
+	},
+	["ifo.subzone_enter.w26.highseat.005"] = {
+		"Best manners. Don't sit on anything carved, don't lean on anything gilded.",
+		"Boots wiped, voice down, hands where the guards can see them. That should do.",
+	},
+	["ifo.subzone_enter.w26.highseat.006"] = {
+		"notices that the fires of the king's hall burn low and even, tended so carefully that not one of them ever crackles.",
+		"sees an attendant feed a brazier in the High Seat with a single measured scoop of coal, wait until it catches, and step back with a small bow toward the throne.",
+		"stands a moment in the low, even warmth of the king's hall, nothing like the forge's blast: a heat meant for standing in, not for working.",
+	},
+	["ifo.subzone_enter.w26.highseat.007"] = {
+		"Envoys come to the High Seat from all over the Alliance, and you can pick them out: the ones from Stormwind in good wool, gloves in hand, trying not to gape at the carving.",
+		"The petitioners in the High Seat aren't all dwarves. A human in court clothes, a night elf with a sealed letter, a gnome with a sheaf of plans: the whole Alliance brings its business up these steps sooner or later.",
+	},
+	["ifo.subzone_enter.w26.highseat.008"] = {
+		"Whatever I've grumbled about the Bronzebeards over a mug, I leave it outside this hall. Here the king's seat is the mountain's seat, and that's mine too.",
+		"In the tavern every dwarf is a better king than the king. In the High Seat we all forget our advice.",
+	},
+	["ifo.subzone_enter.w26.highseat.009"] = {
+		"notices a scribe at a small desk near the wall, writing every petition into a ledger as thick as a doorstep and blotting each entry before the next speaker has finished clearing their throat.",
+		"observes a clerk of the court sharpen a quill, dip it, and wait, pen raised, for the hall to say something worth writing down.",
+		"comes past a clerk's desk where the ink has left a dark ring from a pot that has stood in the same place, filling and emptying, for generations.",
+	},
+	["ifo.subzone_enter.w26.highseat.010"] = {
+		"Whether the king is in his hall or out of it, the High Seat holds itself as if he were. It's the stone, I think. It learned the posture long ago.",
+		"Some rooms are only rooms until somebody important walks in. This one doesn't wait. It's been important for so long it no longer needs anyone's help.",
+		"The High Seat doesn't need the king in it to be his. Even an empty step in this hall feels spoken for.",
+	},
+	["ifo.subzone_enter.w26.highseat.011"] = {
+		"notices the steps toward the throne are shallow and many, cut to a dwarf's stride, so that every tall visitor climbing them falls into the same careful, mincing half-pace.",
+		"sees that the stairs of the High Seat were cut for short legs and long patience; the tallest petitioner in the hall takes them like someone trying not to wake a household.",
+		"glimpses a gnome petitioner take the throne steps with a little hop on each one, and a guard nearby look very determinedly at the far wall.",
+	},
+	["ifo.subzone_enter.w26.highseat.012"] = {
+		"This seat has outlasted the War of the Three Hammers, the Horde at the gate and every argument the clans could think of. Kings change. The throne seems to have decided it won't.",
+		"Bronzebeards have ruled from this hall since the clans split, a guard says, and the stone has kept every one of their quarrels to itself.",
+	},
+	["ifo.subzone_enter.w26.highseat.013"] = {
+		"Quieter than I'd expect a dwarf king's hall to be. Quieter than I'd expect any dwarf to be, frankly.",
+		"So this is where Ironforge decides things. Smaller than the forge, and louder in its own way.",
+	},
+	["ifo.subzone_enter.w26.highseat.014"] = {
+		"hears a name called down the length of the High Seat, and sees a petitioner rise, tug her coat straight and begin the long walk toward the dais.",
+		"turns at the sound of a name called down the hall; a stout traveler on a bench nearby jumps, smooths a beard and goes forward like someone stepping up to a fire.",
+	},
+	["ifo.subzone_enter.w26.highseat.015"] = {
+		"I've never seen so many people in one room glance down at their own boots. The High Seat makes everyone wonder what they've tracked in.",
+		"Everyone who comes in here touches a buckle, a belt, a sleeve. Nobody's been told to. The hall just does that to people.",
+	},
+	["ifo.subzone_enter.w26.military.001"] = {
+		"flinches at a flat crack from the gunsmiths' end of the Military Ward, then watches a dwarf wave the smoke from a long barrel and squint at a target that hasn't moved.",
+		"hears a gun go off along the Military Ward and sees nobody else so much as blink; a thread of blue smoke drifts past at head height and thins out.",
+		"picks out the bark of a test shot from a gunsmith's bench, and then the gunsmith's own small grunt, which seems to mean the barrel will do.",
+	},
+	["ifo.subzone_enter.w26.military.002"] = {
+		"Old banners hang high in the Hall of Arms, faded to the color of weak tea, the stitching gone in places. Nobody I've asked can name every one, but nobody would dream of taking one down.",
+		"Up near the roof of the Military Ward the banners of old campaigns have hung undisturbed so long that the dust on them has a nap like velvet.",
+		"The banners in the Hall of Arms have outlasted the hands that carried them. The dwarves leave them up there, faded, where the drill can see them.",
+	},
+	["ifo.subzone_enter.w26.military.003"] = {
+		"stops to watch an armorer buckle a customer into a breastplate, tugging every strap twice and rapping the plate with her knuckles like a cook testing a loaf.",
+		"waits while an armorer walks slowly round a customer in new mail, pinching here, tugging there, and finally slapping a shoulder to say it will do.",
+		"lingers while a customer in half a suit of plate turns in place for an armorer, who frowns at the gap under one arm as if it had insulted her.",
+	},
+	["ifo.subzone_enter.w26.military.004"] = {
+		"Steel sounds different in the Military Ward. At the forge it rings; here it clacks and scrapes, two people learning each other's reach blow by blow.",
+		"The forge makes the blades; the Military Ward finds out what they're good for. The sound is uglier here, and more honest.",
+	},
+	["ifo.subzone_enter.w26.military.005"] = {
+		"Nobody in the Military Ward walks. They proceed.",
+		"Stand still in here long enough and someone hands you a helmet and a place in the line.",
+		"I'm only passing through. Somebody tell the drillmaster before he counts me.",
+	},
+	["ifo.subzone_enter.w26.military.006"] = {
+		"eyes a boar lying at a hunter's feet near the trainers, chin on its forelegs, watching the drill with the patience of a beast that has never needed one.",
+		"steps around a great cat stretched out on the cool stone by the hunters' trainers, one ear turning toward every shouted order and the rest of it ignoring them all.",
+		"sees a hunter's wolf doze against the trainers' wall, waking just long enough to watch a trainee drop a bow, and then sighing back to sleep.",
+	},
+	["ifo.subzone_enter.w26.military.007"] = {
+		"A gray-bearded trainer is teaching someone to fall. Not to fight: to fall, and get up, and fall once more. The rest, he says, is detail.",
+		"The best lesson I've overheard in the Military Ward was an old trainer's: 'Your feet first. Your feet always first. Your arms can come later, if they like.'",
+	},
+	["ifo.subzone_enter.w26.military.008"] = {
+		"Whatever the Alliance can field, a good part of it learns its trade on this stone. Seeing the ranks drilling, I feel the weight of that, and a little of the comfort too.",
+		"This is where the Alliance's dwarven steel gets its manners. I'm glad, very quietly, that it's on my side.",
+	},
+	["ifo.subzone_enter.w26.military.009"] = {
+		"comes past a bench where three dwarves sit shoulder to shoulder working whetstones along blades, the rasp of it so even it might be one long sound.",
+		"comes upon a row of sharpeners at their stones, and the dry, steady scrape stays with {g:him|her} a good way into the Military Ward.",
+		"hears whetstones going on a bench nearby, three at once, so steady that the sound shows its seams only when one sharpener stops to test an edge on a thumb.",
+	},
+	["ifo.subzone_enter.w26.military.010"] = {
+		"runs an eye over the stone wall behind the practice targets, pocked with a thousand small craters, and a single neat hole dead in the center of the painted mark.",
+		"studies the stone behind the targets, pitted all over like a loaf of rye, and finds a ring of chalk drawn round the few shots someone wants remembered.",
+	},
+	["ifo.subzone_enter.w26.military.011"] = {
+		"A veteran by the drill floor told me some of these formations were first stood against Wildhammer and Dark Iron, when the worst enemy a dwarf could have was another dwarf. They kept the drills. They'd sooner not keep the memory.",
+		"The drillmasters, a guard says, still teach a battle line first shaped in the War of the Three Hammers. Old enemies leave their mark on how you stand, long after you've stopped hating them.",
+	},
+	["ifo.subzone_enter.w26.military.012"] = {
+		"pauses beside a training dummy so often mended that its stitches outnumber its straw, and whose painted face has been redrawn, judging by the layers, dozens of times.",
+		"looks over a practice dummy patched in a dozen cloths, its painted scowl touched up so often it has taken on a look of weary forgiveness.",
+	},
+	["ifo.subzone_enter.w26.military.013"] = {
+		"Listen to that. Every order shouted in here sounds like it's been shouted for a thousand years.",
+		"Somebody in here is always being told to do it once more, properly.",
+	},
+	["ifo.subzone_enter.w26.military.014"] = {
+		"The Military Ward smells of oil and leather and the straw inside the dummies. Clean smells, mostly. Effort, when it's taught properly, doesn't stink.",
+		"Gun oil, saddle soap, new leather, old straw. Even the air in the Military Ward has been told to keep itself in order.",
+	},
+	["ifo.subzone_enter.w26.military.015"] = {
+		"watches two sparring partners finish a bout, clasp forearms, and each point out the other's mistake in a single word before going at it once more.",
+		"sees a bout on the drill floor end with a clasp of forearms and two short nods, the fight over and the lesson, by the look of them, just beginning.",
+	},
+	["ifo.subzone_enter.w26.mystic.001"] = {
+		"notices a small globe of pale blue light hanging over a mage's desk in the Mystic Ward, steady as a lamp and quite without smoke, while the candles around it gutter enviously.",
+		"sees a reader in the Mystic Ward working by a conjured light that floats at her shoulder, cool and silent, and moves when she turns a page.",
+		"stops by a desk where a conjured light hangs over an open book, so still and clean that the reader beside it has let her candle burn out without noticing.",
+	},
+	["ifo.subzone_enter.w26.mystic.002"] = {
+		"A dwarf on a bench in the Hall of Mysteries is telling a priest his arm is nothing, really, while holding it like a parcel he'd rather not drop. The priest agrees, kindly, and starts work anyway.",
+		"In the Mystic Ward everyone who comes in hurt insists it's only a scratch. The healers have plainly heard this before, and simply roll up their sleeves.",
+		"Someone limps into the healers' corner of the Mystic Ward, sits, and starts to explain. The priest is already unwinding a bandage. Explanations, here, come afterward.",
+	},
+	["ifo.subzone_enter.w26.mystic.003"] = {
+		"passes a priest and a paladin bent over the same open book, disagreeing about a single line in voices so low it sounds like agreement.",
+		"slows near two robed figures arguing in whispers over a passage of an old text, each tapping the page in turn as if the words might settle it.",
+	},
+	["ifo.subzone_enter.w26.mystic.004"] = {
+		"watches the smoke from a censer in the Mystic Ward climb in one unbroken thread toward the roof, untroubled by any draft, as if the hall had been built to keep it straight.",
+		"sees incense rise from a brass bowl in a single gray line, so still that a passing robe sets it swaying and everyone near seems to wait for it to settle.",
+		"finds that nobody walks quickly past the brass censers of the Mystic Ward. The smoke would bend, and for some reason everyone here seems to mind that.",
+	},
+	["ifo.subzone_enter.w26.mystic.005"] = {
+		"In one corner of the Mystic Ward the stone is cold to the touch and a fine frost rims the mortar. Somebody's frost lessons, I imagine, practiced on the wall because it couldn't run away.",
+		"There's a patch of wall in this hall where the frost won't quite melt, in a city built around a furnace. I'd blame an apprentice mage, and I'd guess he still hears about it.",
+	},
+	["ifo.subzone_enter.w26.mystic.006"] = {
+		"An old priest told me the Light came to the dwarves late, and that they took to it the way they take to anything worth keeping: slowly, stubbornly, and for good. In this hall I can believe it.",
+		"The Light is quieter among dwarves than among humans. Less singing, more listening. Standing in the Mystic Ward, I like it that way.",
+	},
+	["ifo.subzone_enter.w26.mystic.007"] = {
+		"pauses as a student at a practice circle conjures a flicker of flame, loses it, and tries once more while the trainer waits with folded hands and no expression whatever.",
+		"is there when a student's conjuring fizzles into a puff of sparks, and the trainer simply nods at the empty air as though the next attempt were already a little better.",
+		"catches a trainer correcting a student's hands without a word, turning one wrist a little, and the next spark catching and holding.",
+	},
+	["ifo.subzone_enter.w26.mystic.008"] = {
+		"Under the murmur of the Mystic Ward there's a smaller sound, the scratch of pens: copyists bent over desks, writing out prayers, wards and remedies in hands far neater than mine.",
+		"Pens scratching. That's the real sound of this hall, once you stop listening for spells. Somebody here is always copying something out for somebody else.",
+	},
+	["ifo.subzone_enter.w26.mystic.009"] = {
+		"Quietly, now. Someone in here is either praying or concentrating, and I'd hate to spoil either.",
+		"I always lower my voice in the Mystic Ward. Mostly so the mages don't hear me.",
+		"Hall of Mysteries. The biggest mystery is where they keep finding all these candles.",
+	},
+	["ifo.subzone_enter.w26.mystic.010"] = {
+		"goes by shelves of folded linen and stoppered jars at the healers' end of the hall, each jar labeled in a careful hand and every label, it seems, revised at least once.",
+		"steps by a rack where rolled bandages wait in rows like loaves in a bakery, and a priest counts them with one finger, lips moving.",
+		"slows beside a row of salve jars in the healers' alcove, and catches a clean, bitter smell of herbs that cuts through the candle smoke.",
+	},
+	["ifo.subzone_enter.w26.mystic.011"] = {
+		"A dwarf mage, a human priest and a gnome with a scroll as long as herself share one table in the Mystic Ward. Their crafts have little in common. Their silence is exactly the same.",
+		"Mages, priests and paladins all study under this one roof, and they don't agree on much. What they share is the habit of looking up, briefly, when anyone comes in, and then back to the page.",
+	},
+	["ifo.subzone_enter.w26.mystic.012"] = {
+		"lets {g:his|her} eyes travel along the carved walls of the Hall of Mysteries, where the lamplight finds the old runes cut deep and leaves the shallow ones to the shadows.",
+		"looks up at runes cut into the stone of the Mystic Ward, some worn nearly smooth, and makes out fresh chalk in the oldest of them, as though somebody had traced it so as not to forget.",
+		"follows a line of carved runes along the wall until it runs under a bookshelf somebody set there long ago, and keeps going, presumably, behind it.",
+	},
+	["ifo.subzone_enter.w26.mystic.013"] = {
+		"The only place in Ironforge where nobody's selling anything. Nearly.",
+		"Calmer in here. Even the forge sounds like it's waiting outside the door.",
+		"Nobody in the Mystic Ward has hurried since the mountain was hollowed out, I'd wager.",
+	},
+	["ifo.subzone_enter.w26.mystic.014"] = {
+		"The Mystic Ward is where Ironforge keeps its patience. Out in the city everything is struck, hauled or shouted; in this hall it's read twice and said once.",
+		"Every city needs one room where nobody hurries. Ironforge gave it a whole ward and filled it with people who measure their lives in pages.",
+	},
+	["ifo.subzone_enter.w26.tinker.001"] = {
+		"steps carefully around a blueprint spread across the floor of Tinker Town, its corners held down by four spanners and a sleeping gnome.",
+		"picks {g:his|her} way past a great sheet of plans unrolled on the stone, weighted with wrenches and a teacup, while its owner crawls along it with a pencil in her teeth.",
+		"nearly treads on a set of plans chalked straight onto the floor of Tinker Town, and earns a sharp look from the gnome halfway through erasing a gear.",
+	},
+	["ifo.subzone_enter.w26.tinker.002"] = {
+		"A tinker told me, very matter-of-factly, how Gnomeregan was flooded with poison to drive the troggs back down. The poison worked. It just didn't know when to stop.",
+		"The gnomes don't say Gnomeregan was lost. They say it was 'evacuated', as if the word were a valve that might still be turned back.",
+	},
+	["ifo.subzone_enter.w26.tinker.003"] = {
+		"hears a muffled pop from a workbench in Tinker Town and notices that nobody looks round; one gnome simply reaches for a notebook and makes a mark.",
+		"jumps at a bang behind a workbench, and watches three gnomes call out 'fine!' in turn without looking up from their own work.",
+		"starts at a sharp report behind a stack of crates; a gnome pops up, blackened from the brows down, and announces to nobody in particular that the theory holds.",
+	},
+	["ifo.subzone_enter.w26.tinker.004"] = {
+		"Everything in Tinker Town is built to gnome height: the benches, the stools, the handles on the doors. The tall visitors go about gently stooped, like people apologizing to the furniture.",
+		"The workbenches here come up to a human's knee. The gnomes at them look perfectly comfortable, and the humans who come to buy look like ladders folded into a cupboard.",
+	},
+	["ifo.subzone_enter.w26.tinker.005"] = {
+		"Rule of Tinker Town: don't touch anything that ticks. Or hums. Or sits there quietly. The quiet ones worry me most.",
+		"If it's smoking, it's working. If it stops smoking, run. I'm told that's the local wisdom.",
+	},
+	["ifo.subzone_enter.w26.tinker.006"] = {
+		"pauses before a wall of tiny drawers, hundreds of them, where a gnome is sorting screws by size with a pair of tweezers and the serene face of a scholar.",
+		"admires a gnome sliding open one drawer out of a cabinet of hundreds without looking, taking out exactly one small bolt, and shutting it with a click.",
+		"stops beside a gnome sorting cogs into a muffin tin by their number of teeth, counting each one in a murmur.",
+	},
+	["ifo.subzone_enter.w26.tinker.007"] = {
+		"Gnomeregan is under the hills of Dun Morogh, a short walk from the gate. Close enough to visit. Too poisoned to live in. So we make a home in a corner of someone else's mountain, and keep the lamps lit.",
+		"The dwarves were generous: a corner of the mountain, no questions asked. We filled it in a season and we're grateful. But nobody in Tinker Town ever calls it more than 'for now'.",
+	},
+	["ifo.subzone_enter.w26.tinker.008"] = {
+		"The gnomes speak of High Tinker Mekkatorque the way sailors speak of a good captain in bad water: proudly, fondly, and with one eye on the waves.",
+		"Mention Mekkatorque in Tinker Town and three gnomes will tell you his latest plan, and no two versions will match. All three are perfectly confident.",
+	},
+	["ifo.subzone_enter.w26.tinker.009"] = {
+		"notices that nearly every gnome in Tinker Town wears goggles pushed up on the forehead, and that the few who wear them over their eyes are the ones everybody else gives room.",
+		"witnesses a gnome snap her goggles down over her eyes in the middle of a sentence, and the gnomes around her take one smooth step back without needing to ask why.",
+		"spots a gnome with three pairs of goggles stacked on her brow, each tinted differently, choosing among them with great care before leaning over the bench.",
+	},
+	["ifo.subzone_enter.w26.tinker.010"] = {
+		"Tinker Town smells nothing like the rest of Ironforge. Less coal, more hot copper and lamp oil, and that sharp scent of a spark that jumped somewhere it shouldn't.",
+		"Oil, solder, scorched felt, a kettle on somewhere. The gnomes cook and invent on the same bench, I'm fairly sure, and now and then confuse the two.",
+	},
+	["ifo.subzone_enter.w26.tinker.011"] = {
+		"In Tinker Town, 'nearly finished' is an address, not a promise.",
+		"Everything here is a prototype. Including, I suspect, the floor.",
+		"Less than a minute in Tinker Town and three different things have whistled at me.",
+	},
+	["ifo.subzone_enter.w26.tinker.012"] = {
+		"feels a long, low rumble come up through the floor of Tinker Town as a tram car passes deep in the tunnel, and sees a mug on a nearby bench creep a finger's width toward the edge.",
+		"notices the gnomes nearest the Deeprun Tram lay a hand flat on their benches when the floor starts to hum, holding the small parts still until the rumbling passes.",
+		"catches the faint ringing of rails from the Deeprun Tram's passage, a sound every gnome nearby seems to hear and none of them heeds.",
+	},
+	["ifo.subzone_enter.w26.tinker.013"] = {
+		"Dwarven stone, gnomish brass. The masons carved this hall for one people and the other bolted a whole town to its walls, and neither seems to mind.",
+		"The dwarves cut the arches; the gnomes hung their lives from them. It's the most patient kind of friendship, the kind that lends a ceiling and asks nothing back.",
+	},
+	["ifo.subzone_enter.w26.tinker.014"] = {
+		"stops to watch a dwarf smith and a gnome engineer argue over a single bent rod, the dwarf for hitting it and the gnome for measuring it first, each holding the tool that proves the point.",
+		"edges past a dwarf and a gnome bent over the same broken part, one saying 'heat' and the other 'numbers', with the patience of old friends who will both turn out to be right.",
+	},
+	["ifo.subzone_enter.w26.tinker.015"] = {
+		"A little clockwork squirrel trailed me for a dozen paces, ticking, then lost interest and clattered back to its gnome. I've been judged by worse.",
+		"Something mechanical has been following me since I stepped in. Small, brass, very polite. I think it's lost. I think it thinks I'm the one who's lost.",
+	},
+	["ifo.thanks.w26.thank.001"] = {
+		"Much obliged. Plain words, but in Ironforge plain is a compliment.",
+		"Thanks, and I'll leave it there. The dwarves say a short thank-you sits better than a long one.",
+		"That's all I'll say: thank you. In this city that's plenty.",
+	},
+	["ifo.thanks.w26.thank.002"] = {
+		"Thanks! I'd shake your hand, but mine's black with soot.",
+		"Have a handshake for that. The soot comes free.",
+		"I'd clap you on the shoulder, but I'd leave a black handprint. Thanks all the same!",
+	},
+	["ifo.thanks.w26.thank.003"] = {
+		"I'm grateful. Take my thanks: cut square and set to last, like the stones of this city.",
+		"You have my thanks, set as firmly as any stone in these halls.",
+		"May my thanks stand longer than these walls, and they've stood a long while.",
+	},
+	["ifo.thanks.w26.thank.004"] = {
+		"Thanks, truly. Next time you're in the Commons, the first drink's mine.",
+		"Find me at the Stonefire sometime and let me buy the round.",
+		"Cheers for that. I owe you a mug, and I always pay my mugs.",
+	},
+	["ifo.thanks.w26.thank.005"] = {
+		"Thank you. You didn't have to, and that's what makes it count.",
+		"In a city this busy, someone stopping for another is no small thing. Thanks.",
+		"Kindness that stops in the middle of a crowd is the best kind. My thanks.",
+	},
+	["ifo.thanks.w26.thank.006"] = {
+		"Thanks! I'd make a speech, but the anvils would drown it, so: thanks.",
+		"Thank you. Louder? THANK YOU. There, the smiths heard it too.",
+		"My thanks, shouted, because nothing quieter survives this hall!",
+	},
+	["ifo.thanks.w26.thank.007"] = {
+		"My thanks, and the thanks of the stone. A dwarf doesn't forget a kindness.",
+		"Ye have my thanks. Khaz Modan remembers its friends, and so do I.",
+	},
+	["ifo.thanks.w26.thank.008"] = {
+		"Thanks. You've made this a better hour under the mountain.",
+		"I'll be smiling about that all the way across the Great Forge. Thanks.",
+		"Many thanks. I'll walk lighter round the ring for that.",
+	},
+	["ifo.thanks.w26.thank.009"] = {
+		"Thanks! By gnomish reckoning that's worth at least three cogs and a spring.",
+		"A gnome would build you a machine to say this better. I only have words: thank you!",
+		"If I were a tinker, I'd make you a thank-you engine. It would probably explode. Thanks!",
+	},
+	["ifo.thanks.w26.thank.010"] = {
+		"Thank you. I don't say it as often as I should, so this one's meant.",
+		"It's a small word for a big city, but it's the one I've got. Thanks.",
+		"Say nothing back. Just know I meant it: thank you.",
+	},
+	["ifo.thanks.w26.thank.011"] = {
+		"Thanks! You're worth more than anything at the auction house.",
+		"Grateful, truly. Nothing in all the stalls of the Commons is worth as much.",
+		"If kindness sold at auction, you'd have just cost me a fortune. Much obliged.",
+	},
+	["ifo.thanks.w26.thank.012"] = {
+		"My thanks. I'd have it carved on a tablet for the Hall of Explorers, if they'd take it.",
+		"Somewhere in the Hall of Explorers there's room for one more small relic: this thank-you.",
+		"Thanks. The League keeps older things than this, but none I'd rather keep.",
+	},
+	["ifo.thanks.w26.thank.013"] = {
+		"There was little enough kindness in Khaz Modan's long wars. I'll not waste this bit. Thanks.",
+		"This mountain held through the Second War on stubbornness and small kindnesses. Thanks for one.",
+		"Gnomeregan's exiles say a kindness is worth more than a city. They should know. My thanks.",
+	},
+	["ifo.thanks.w26.thank.014"] = {
+		"Aye, thanks. Don't make a fuss about it.",
+		"Grateful. Now move along, the hall's busy.",
+	},
+	["ifo.toast.w26.toast.001"] = {
+		"Here's to the miners, who go deeper than anyone and come back up dirtier than anyone!",
+		"A mug for the miners! Every coin in this city started as their sore back.",
+		"Drink to the picks and those who swing them, down in the dark where nobody cheers.",
+	},
+	["ifo.toast.w26.toast.002"] = {
+		"Raise them to the tinkers of Tinker Town, and to every invention that hasn't exploded this week!",
+		"To gnomish engineering! May it work, and if it doesn't, may it fail somewhere else.",
+		"Mugs up for the gnomes, who never met a problem they couldn't make louder!",
+	},
+	["ifo.toast.w26.toast.003"] = {
+		"To Khaz Modan, to the Bronzebeard, and to the king on the High Seat!",
+		"Raise 'em, lads and lasses! To Magni, and to every hall he keeps!",
+		"To the mountain that never fell, not in the Second War, not ever!",
+	},
+	["ifo.toast.w26.toast.004"] = {
+		"To the Explorers' League, who'll dig up this mug in a thousand years and argue about it!",
+		"A toast for the Hall of Explorers: may they find everything, and label it kindly.",
+		"Somebody drink for Brann Bronzebeard, off exploring and missing this round!",
+	},
+	["ifo.toast.w26.toast.005"] = {
+		"Here's to the late shift at the furnaces, who keep this whole mountain warm while it dozes.",
+		"One for the stokers. Nobody sees them, and everyone's warm.",
+		"Drink to whoever's feeding the furnaces right now. They'll never hear of this mug, and that's all right.",
+	},
+	["ifo.toast.w26.toast.006"] = {
+		"Raise one for the rams of Ironforge: stubborn, loyal, and better company than most!",
+		"Here's to the rams, who've carried more dwarves home than any road!",
+		"A mug to the rams, who complain less than their riders and smell about the same.",
+	},
+	["ifo.toast.w26.toast.007"] = {
+		"To Gnomeregan! We'll drink in it again someday, once it stops glowing.",
+		"Cheers! To Mekkatorque, and to every gnome who's ever started over from a single spanner.",
+	},
+	["ifo.travel.w26.stone.001"] = {
+		"The heat goes first. Before the sound, before the stone under my boots, the warmth of the halls loosens its grip, and I know I'm already half elsewhere.",
+		"First the warmth slips off me like a cloak lifted from my shoulders. Only then does the noise follow it out.",
+		"Warmth is the first thing the hearthstone takes. My hands cool around it while the halls are still ringing on every side.",
+	},
+	["ifo.travel.w26.stone.002"] = {
+		"goes still with the hearthstone cupped in both hands, and a nearby guard's grip shifts on the haft, then eases as the familiar glow begins; that guard has seen a great many of these.",
+		"stands motionless with the hearthstone, and the guard on the nearest post watches the hands, decides they hold nothing worse than a way out, and looks elsewhere.",
+		"holds the hearthstone just inside a guard's sight; the guard's eyes rest on it a moment, judge it harmless, and go back to the crowd.",
+	},
+	["ifo.travel.w26.stone.003"] = {
+		"In a city of stonecutters, I'm holding the most valuable rock I own, and any mason here would toss it on the rubble heap without a second look.",
+		"Plain gray stone, smoothed by my thumb. A dwarf would call it poor building material. It's about to move me further than any wall ever moved anyone.",
+		"Of all the stone in Ironforge, this little lump is the only piece that wants to take me somewhere. The masons would be appalled.",
+	},
+	["ifo.travel.w26.stone.004"] = {
+		"Halfway through the stone's count I remember the thing I meant to take out of the Vault. Too late. It'll keep. Everything in there keeps.",
+		"Of course it comes to me now, with the stone already warm: the errand at the bank I'd meant to see to first. The vault will hold it; it holds everything.",
+		"The stone is already working when I remember what's still sitting in my box at the bank. Never mind. The bankers will mind it better than I would.",
+	},
+	["ifo.travel.w26.stone.005"] = {
+		"starts the hearthstone beside a gnome with a notebook, who glances at the glow, consults a pocket timer, and writes something down with every sign of interest.",
+		"draws the eye of a passing gnome, who stops to time the hearthstone's glow against a little brass clock and seems faintly disappointed by the result.",
+		"is watched closely by a gnome child, mouth open, who goes to inspect the empty floor as soon as there's nobody left to watch.",
+	},
+	["ifo.travel.w26.stone.006"] = {
+		"Nobody leaves Ironforge on foot without passing the guards and the long hall to the gate. I'm leaving with neither. It feels like slipping out of a feast in the middle of a toast.",
+		"No gate, no last look down the long hall. Leaving like this is efficient and a little rude, like walking out of a conversation before the other person has finished the sentence.",
+	},
+	["ifo.travel.w26.stone.007"] = {
+		"Finish the argument without me. I already know I'm right.",
+		"Keep the noise up. I'll want to find it just as it is.",
+		"Tell the smiths I said goodbye. They won't hear you either.",
+	},
+	["ifo.travel.w26.stone.008"] = {
+		"lets the hearthstone's pale shine rise and go unnoticed among the lamps and the red glare of the halls; in a city this bright, one small light leaving is no event at all.",
+		"is wrapped in the stone's soft glow, and in the forge-red halls nobody can tell it from any other light; the leaving happens in plain sight, and unseen.",
+	},
+	["ifo.travel.w26.stone.009"] = {
+		"Somebody nearby is counting hammer strokes aloud for an apprentice. I borrow the count. Somewhere around eight, the city stops being there.",
+		"A smith's voice, calling the strokes for a striker: one, two, three. I keep the stone close and let the count carry me. I never hear the end of it.",
+	},
+	["ifo.travel.w26.stone.010"] = {
+		"My thumb finds the worn place on the stone, the little hollow it has rubbed there over all the leavings. In a city where stairs wear down under boots, that seems only fair.",
+		"There's a hollow in the hearthstone's face the exact shape of my thumb. The stairs of Ironforge are worn the same way, by feet. Every stone here keeps a record of its use.",
+	},
+	["ifo.weather_change.w26.blizzard.001"] = {
+		"A shudder went through the floor just now. Every dwarf in sight looked up at the rock overhead, waited, then went back to work. Thunder, then, not the mountain.",
+		"The stone under my boots trembled, faintly. The miners around me glanced at the ceiling the way only miners do, and relaxed: only the storm outside, rolling over the peaks.",
+		"Something low and long went through the rock a moment ago. A smith beside me said 'thunder' before I could ask, without looking up from the anvil.",
+	},
+	["ifo.weather_change.w26.blizzard.002"] = {
+		"watches four mountaineers rope themselves together at the entrance and go out into the storm to look for a cart overdue from Kharanos, the last of them tying the knot twice.",
+		"stands aside as a roped file of mountaineers heads out into the storm to bring in whoever is stuck on the road, lanterns hung from their belts.",
+		"sees a rescue party come back in from the storm with a half-frozen carter wrapped in a guard's cloak, and feels the whole entrance hall unclench at once.",
+	},
+	["ifo.weather_change.w26.blizzard.003"] = {
+		"My ears keep popping. A dwarf at the next table says that's the storm leaning on the mountain, and that I'll get used to it. He's had four ales and is very sure.",
+		"Ears popping for no reason. 'Storm,' grunts the miner beside me. 'Weather that big pushes on the whole mountain, and the mountain pushes on you.'",
+		"My ears won't settle. The innkeeper says that's what a storm on the peaks does to anyone not born under them, and that dwarves never notice. I suspect dwarves never admit it.",
+	},
+	["ifo.weather_change.w26.blizzard.004"] = {
+		"watches the guards roll two iron braziers up to the threshold and stoke them high; with a storm on the road, nobody who staggers in should have to wait for warmth.",
+		"finds a pair of guards feeding a brazier set right inside the entrance, for the storm-beaten travelers who come in too numb to go any farther.",
+		"pauses by a brazier the guards have dragged close to the entrance, where a knot of travelers just in from the storm stand with their palms out and say nothing.",
+	},
+	["ifo.weather_change.w26.blizzard.005"] = {
+		"Nobody's going anywhere in that. Pull up a stool and tell me something I haven't heard.",
+		"Hear that grumble in the stone? That's the storm, asking to be let in. The answer's no.",
+		"A storm on the mountain. Somewhere out there a road is filling up, and I'm not on it.",
+	},
+	["ifo.weather_change.w26.blizzard.006"] = {
+		"Each time the thunder rolls, a little dust comes down from the vaults into the lamplight, fine as flour. The dwarves don't even brush it off.",
+		"The storm is too far above to hear, but not to see: every so often a thin veil of rock dust sifts down past the lamps and settles on hats and shoulders.",
+	},
+	["ifo.weather_change.w26.blizzard.007"] = {
+		"overhears the gryphon master telling a queue of travelers that nothing flies while the storm blows, and watches them sit down on their packs in one long, resigned row.",
+		"eyes the gryphon handlers hooding their beasts one by one; word is the storm has closed the routes, and the birds knew it before anyone told them.",
+		"witnesses a courier arguing with the gryphon master about the storm and losing, then trudging off toward the tavern with the dispatch still under his arm.",
+	},
+	["ifo.weather_change.w26.blizzard.008"] = {
+		"The storm has trapped a whole crowd of travelers in the city, and you can hear it in the halls: more accents than usual, more people asking the way, more strangers sharing benches because there's nowhere else.",
+		"Storm outside, so the city is full of people who meant to be gone by now. They wander the halls in their travel clothes, packs still on, as if leaving might start up any moment.",
+		"Half the people in this hall are dressed for a road they can't take. The storm has them, and they don't quite know what to do with the hours under a mountain.",
+	},
+	["ifo.weather_change.w26.blizzard.009"] = {
+		"looks up at the banners hung in the entrance hall, snapping and straining on their poles as the storm's gusts find their way in from the gate.",
+		"sees two guards lower a banner by the entrance before the storm's gusts can tear it, and fold it between them with great care, like a tablecloth after a feast.",
+	},
+	["ifo.weather_change.w26.blizzard.010"] = {
+		"An old miner at the tavern says a storm over the peaks is just the weather trying the mountain's door, and that it's been trying since before there were dwarves to hear it knock.",
+		"According to a gray-bearded miner, storms come to Dun Morogh to argue with the mountain, and the mountain has never once lost. He seemed to take it personally.",
+		"'Let it blow,' an old smith told me, hearing the storm discussed. 'It was blowing when the first hall was cut, and the hall is still here.'",
+	},
+	["ifo.weather_change.w26.blizzard.011"] = {
+		"notices the gate guards being relieved twice as often while the storm lasts, each pair coming in white-lipped and silent and heading straight for the nearest hot drink.",
+		"spots a gate guard come in off a short storm watch and stand stamping by a pillar, ice in his beard, while the sergeant counts heads to be sure everyone came back.",
+		"observes a sergeant shortening the watch on the gate for the storm, sending fresh guards out every little while and counting each one back in.",
+	},
+	["ifo.weather_change.w26.blizzard.012"] = {
+		"Down in Tinker Town the storm gauge must be ringing its little brass bell off its hook. We built it to warn of weather like this, and it warns very thoroughly.",
+		"Somewhere in Tinker Town a storm gauge is spinning itself silly. Gnomish precision: it tells us, to three decimal places, what the gate guards already said in one word.",
+	},
+	["ifo.weather_change.w26.blizzard.013"] = {
+		"Storm's shut the road. Drinks are on whoever planned to leave first.",
+		"That's a proper storm, by the faces at the gate. I'll sit it out in company, if any's going.",
+		"Listen to it out there. The mountain has broad shoulders; let it take the weather.",
+	},
+	["ifo.weather_change.w26.blizzard.014"] = {
+		"hears a storm's thunder roll down the entrance hall out of the dark beyond the gate, and sees a lamp-keeper there turn up every wick as if in answer.",
+		"listens to a far rumble come through the stone; out there it is dark and storming, the guards say, and the lamp-keepers have lit the entry twice as bright for anyone still on the road.",
+	},
+	["ifo.weather_change.w26.blizzard.015"] = {
+		"The traveler beside me came in from the storm a good while ago and still hasn't let go of the mug. Her hands have stopped shaking; the rest of her hasn't caught up yet.",
+		"I watched someone come in out of the storm and sit down without a word, cloak still on, eyes on the floor. After a while a dwarf put a bowl in front of them and walked off. That was the whole conversation.",
+	},
+	["ifo.weather_change.w26.blizzard.016"] = {
+		"notices that every table near the tavern has become a dice game, run by travelers the storm has kept from leaving, who have run out of anything else to lose.",
+		"watches stranded travelers teach each other card games from four corners of the world on an upturned crate, while word of the storm goes round with the cards.",
+	},
+	["ifo.weather_change.w26.clearing.001"] = {
+		"finds a crowd at the entrance that wasn't there before, travelers shouldering packs and checking straps; word has come in that the weather has cleared, and everyone who was waiting is leaving at once.",
+		"steps back from a sudden tide of travelers heading for the gate with their packs on; the weather has cleared outside, the guards are saying, and the waiting is over.",
+		"watches the benches near the entrance empty in a few moments, as the news that the weather has turned fair runs down the hall.",
+	},
+	["ifo.weather_change.w26.clearing.002"] = {
+		"A guard says that with the weather clear and still, the smoke from the city's vents stands straight up over the mountain like a row of pillars. Ironforge, seen from outside, writing its name.",
+		"I'm told that in fair, windless weather like this the forge smoke rises from the mountain's vents in straight gray threads you can see from Kharanos. Somewhere out there, someone is watching the city at work.",
+	},
+	["ifo.weather_change.w26.clearing.003"] = {
+		"Weather's cleared, they're saying. If you've anywhere to be, now's your chance.",
+		"Fair outside, by the sound of it. The road won't be this kind for long.",
+		"Clear out there at last. Anyone heading for Kharanos, I'd go while it holds.",
+	},
+	["ifo.weather_change.w26.clearing.004"] = {
+		"finds the tavern strangely roomy, the keeper polishing mugs nobody is waiting for; the weather outside has cleared, and half the regulars have found reasons to be on the road.",
+		"passes a tavern keeper leaning on the counter with nothing to do, glaring toward the gate as if the fair weather out there had been arranged against him personally.",
+		"sees the tavern's long tables down to a few elbows; with the weather clear, the travelers who filled them have gone, and the keeper is counting what they left.",
+	},
+	["ifo.weather_change.w26.clearing.005"] = {
+		"The mountaineers are going out in force now that the weather has cleared: long patrols, packs for days, rifles slung. Fair weather is when the road gets looked after.",
+		"Clear weather, and a whole company of mountaineers filing out to walk the roads they couldn't before. There'll be fewer surprises on the way to Kharanos by the time they're done.",
+		"Now that it's fair outside, the patrols are making up for lost time. I counted three squads leave in the time it took to buy a loaf.",
+	},
+	["ifo.weather_change.w26.clearing.006"] = {
+		"hears the gryphon master calling out routes one after another; the weather has cleared, and every flight that was held back is being called.",
+		"takes in the gryphon handlers saddling beast after beast in a hurry, a queue of travelers fidgeting behind them; fair weather on the routes at last.",
+		"stops by a gryphon handler running a hand down a restless neck and laughing; the beasts felt the weather turn before the news reached the roost, the handler says.",
+	},
+	["ifo.weather_change.w26.clearing.007"] = {
+		"The air from the gate smells different when the weather clears out there: sharp and clean, like a blade just off the whetstone. For a moment it cuts through the coal smoke, and then the city swallows it.",
+		"A cold thread of air comes in from outside, thin and very clean. Fair weather has a smell, it turns out, and in the middle of all this smoke it's like hearing your name in a crowd.",
+	},
+	["ifo.weather_change.w26.clearing.008"] = {
+		"steps aside for a procession of gnomes wheeling a contraption with three propellers toward the gate; the weather has cleared, and they mean to find out what it does.",
+		"dodges a pair of gnomes hurrying past with a crate marked in huge letters DO NOT DROP, bound for the gate; fair weather outside means something is about to be tested.",
+		"overhears a gnome stopping a guard to ask about the weather outside, hearing the word 'clear', and running back toward Tinker Town shouting for her assistants.",
+	},
+	["ifo.weather_change.w26.clearing.009"] = {
+		"The weather's cleared and the carts are on time for once: wool, tin, sacks of barley from the farms by the loch. You can hear the merchants' voices lift, one stall after another.",
+		"Fair weather outside means full carts inside. The traders of the Commons are unloading as fast as the porters can carry, and arguing about it with real cheer.",
+		"Every cart that couldn't get through is getting through at once. The halls are thick with porters, and the merchants have the contented look of people whose waiting has been paid for.",
+	},
+	["ifo.weather_change.w26.clearing.010"] = {
+		"Clear weather, they say. I'll believe it when the draft from the gate stops trying to take my ears off.",
+		"Fair out there, apparently. Lovely. I'll admire it from beside this lamp.",
+	},
+	["ifo.weather_change.w26.clearing.011"] = {
+		"meets a guard coming in from a clear, bitter night at the gate with rime silvering the edges of his helmet, and watches it turn to beads of water in the lamplight.",
+		"comes upon the guards at the threshold wrapped to the eyes; the night outside has cleared and turned hard with frost, and the cold of it comes in on every gust.",
+	},
+	["ifo.weather_change.w26.clearing.012"] = {
+		"Clear out there, they say. In weather like this you can see from the gate step all the way down the valley to Kharanos. I'll go and look in a while. A dwarf ought to see the land the mountain keeps.",
+		"The weather has cleared. Some dwarves go out on the step when it does, only to stand and look down the valley, and come back in without a word. I understand them better every year.",
+	},
+	["ifo.weather_change.w26.clearing.013"] = {
+		"pauses to let a League expedition file past toward the gate, maps rolled, picks lashed to packs, a scholar at the back still arguing about the route; the weather has cleared and they mean to use it.",
+		"steps aside for a column of diggers from the Hall of Explorers heading out at last, the weather outside fair enough to start the long walk to the Badlands.",
+		"notes a dwarf scholar checking a list against a stack of crates while porters carry them off toward the gate; fair weather, and the League's digging season starts with it.",
+	},
+	["ifo.weather_change.w26.clearing.014"] = {
+		"The people coming in now look different: chapped, cheerful, talking too loud, like folk who have had a long walk in fair weather and enjoyed every cold step of it.",
+		"You can tell the weather has turned fair by the arrivals. Nobody hurries for the lamps; they come in unbuttoning their coats and trading news, in no hurry to be warm.",
+		"Fair weather sends a different kind of traveler through the gate: slower, talkative, with red ears and a good word for the walk.",
+	},
+	["ifo.weather_change.w26.clearing.015"] = {
+		"Clear weather and an open road. If you're leaving, go well.",
+		"The guards say it's fair all down the valley. Somebody tell the gnome who's been waiting by the entrance for ages.",
+	},
+	["ifo.weather_change.w26.clearing.016"] = {
+		"makes way for two trappers coming in with a pole of hares slung between them; the weather has cleared, and the snares out on the slopes have been busy.",
+		"nods to a hunter coming in from the fair weather with a brace of birds at the belt and a pleased, quiet face, heading for whoever buys such things.",
+	},
+	["ifo.weather_change.w26.snowfall.001"] = {
+		"spots a smith's apprentice coming back from the entrance hugging a bucket heaped with snow, which the smith tips into the quench trough with the air of someone adding ice to a drink.",
+		"steps aside for an apprentice hurrying in with a pail of fresh snow from outside; the smith wants his quenching water colder than the trough alone can make it.",
+		"sees a smith send a lad out to the threshold with an empty bucket, and the lad come back with it full of snow and his ears bright red.",
+	},
+	["ifo.weather_change.w26.snowfall.002"] = {
+		"A gnome just came in with her goggles frosted white, and rather than take them off she's waiting by a lamp for them to thaw. It must be snowing hard out there.",
+		"Frosted goggles on the gnome who just walked in, and a small heap of snow sliding off her hood. She stands by the nearest lamp, blind and patient, until the lenses thaw.",
+	},
+	["ifo.weather_change.w26.snowfall.003"] = {
+		"Snow outside, is it? Then the mountain can keep the weather, and I'll keep this bench.",
+		"If that's snow on everyone's hood, I've just thought of three good reasons to stay in.",
+		"Snowing out there. Funny how all my errands suddenly moved under the roof.",
+	},
+	["ifo.weather_change.w26.snowfall.004"] = {
+		"hears a steady trickle in the stone gutter along the entrance hall, where the snow shaken off so many cloaks is running away as water.",
+		"follows the sound of running water to a narrow gutter cut along the wall near the entrance, busy with the snowmelt of everyone who has come in out of the weather.",
+		"notices the gutters by the entrance running full, the snow of outside turned to water and chattering away somewhere into the deep of the mountain.",
+	},
+	["ifo.weather_change.w26.snowfall.005"] = {
+		"A crew of guards just went out with shovels over their shoulders, grumbling. Snow on the road to Kharanos, someone says, and the road won't dig itself.",
+		"Shovels by the dozen leaning at the entrance, and wet guards trading places with dry ones. The snow out there must be coming down faster than they can shift it.",
+		"The guards are taking turns at the road with shovels. Each pair that comes back in leans the shovels on the wall, says one word about the snow, and goes to find something hot.",
+	},
+	["ifo.weather_change.w26.snowfall.006"] = {
+		"steps back as a hunter's wolf comes in from outside and shakes itself thoroughly, sending a spray of half-melted snow over everyone within reach.",
+		"watches a big cat pad in at a hunter's heel with snow clotted in its fur, and stop in the middle of the hall to lick its paws one by one, deeply offended.",
+		"has to sidestep a hunter's boar trotting in caked with snow, which leaves a trail of white clods from the threshold almost to the nearest forge.",
+	},
+	["ifo.weather_change.w26.snowfall.007"] = {
+		"A guard says the snow has made the valley so quiet that from the gate you can hear the hammers of the Great Forge carry out over the slopes. I like the thought of the city ringing out there in the white.",
+		"Snow deadens everything outside, the gate guards say: no birds, no carts, only the ring of metal going out from the mountain into the hush.",
+		"I'm told that when it snows like this, the loudest thing in Dun Morogh is Ironforge itself. Hard to picture from in here, where it's merely loud.",
+	},
+	["ifo.weather_change.w26.snowfall.008"] = {
+		"Brought the snow in with you, I see. Stand by the lamp; it'll let go of you soon enough.",
+		"You've snow down your collar. No, the other side. There.",
+	},
+	["ifo.weather_change.w26.snowfall.009"] = {
+		"turns to see a mail carrier come in with a satchel frozen stiff as a board, and spread its letters along the warm edge of a forge to dry, one by one, under the smiths' disapproving eyes.",
+		"catches a courier peeling damp letters out of a snow-crusted bag and laying them in a row on warm stone, guarding them like a hen.",
+		"notices a postal satchel propped open near a forge, its letters fanned out and steaming; the snow outside has got into the mail.",
+	},
+	["ifo.weather_change.w26.snowfall.010"] = {
+		"The mountaineers coming in off patrol say the troggs stay in their holes when it snows like this. They say it like good news and look a little disappointed.",
+		"Snow on the slopes, and the patrols back early. According to one mountaineer, nothing with sense moves in this weather, troggs included, so neither will he.",
+		"A mountaineer by the entrance is telling anyone who'll listen that heavy snow keeps the troggs underground. He can't decide whether that's comfort or warning.",
+	},
+	["ifo.weather_change.w26.snowfall.011"] = {
+		"meets a late traveler coming in from the dark with snow packed into every strap of a heavy pack, who stops just inside and stands a while in the lamplight, as if counting fingers.",
+		"passes a traveler who has walked in out of the snowy dark and stopped a few strides in, gloves off, flexing each hand slowly in the warmth.",
+	},
+	["ifo.weather_change.w26.snowfall.012"] = {
+		"Snow over the passes. The old guards call it the mountain's first wall, before stone and before steel, and I've never heard a dwarf argue with them.",
+		"Heavy snow on the roads, they say. Good. Whatever means harm to this city will have to dig its way here first, and we're better at digging.",
+	},
+	["ifo.weather_change.w26.snowfall.013"] = {
+		"Anyone going out, take a second scarf. The guards say the snow's getting into everything.",
+		"Whoever's heading for the gate: two scarves, not one. I've seen the faces coming back.",
+		"Snow out there, and plenty of it. Mind the puddles, wherever you're off to.",
+	},
+	["ifo.weather_change.w26.snowfall.014"] = {
+		"overhears a trader at the entrance reading names off a list, crossing out each cart that has come through the snow and frowning at the ones still out on the road.",
+		"finds a merchant planted near the entrance with a slate, ticking off each cart as it rolls in from the snow and staring hard at the gap where the last one should be.",
+		"picks out a dwarf with a tally board waiting by the threshold, chalking a mark each time a snow-caked cart comes in, and leaving one space on the board still empty.",
+	},
+	["ifo.weather_change.w26.snowfall.015"] = {
+		"I'd know it was snowing without a word from the gate: everyone walking past has the careful, flat-footed step of someone who spent the last hour trying not to fall over.",
+		"You can read the snow in how people walk when they come in: short steps, knees bent, arms a little out, and then, a dozen strides inside, the slow surprise of a floor that stays where it's put.",
+	},
+	["ifo.weather_change.w26.snowfall.016"] = {
+		"notices a tavern hand lining up empty mugs along the hearth to warm them; with snow outside, the drinkers coming in want the clay hot before the ale goes in.",
+		"glimpses a tavern keeper setting a row of mugs on the warm hearthstones; snow at the gate means customers who will hold a mug for its heat as much as its drink.",
+	},
+	["ifo.weather_change.w26.whiteout.001"] = {
+		"hears a handbell rung at the gate at slow, steady intervals; a guard explains that in fog like this, travelers on the road find the city by its sound.",
+		"notices a guard posted just outside the threshold with a bell, ringing it at every count of ten, so that anyone lost in the fog can walk toward it.",
+		"catches the slow clang of a bell from the entrance, over and over; the fog is down on the road, and the guards are ringing travelers in.",
+	},
+	["ifo.weather_change.w26.whiteout.002"] = {
+		"Every traveler who comes in from the fog does the same small dance: three steps into the warmth, spectacles misted solid, a pause, a wipe on a sleeve, three more steps, another wipe.",
+		"The fog outside is so wet that the warmth in here turns it to dew on whoever arrives. A scholar just came in, took off his spectacles, wiped them, put them on, and then, with a sigh, took them off for a second wipe.",
+	},
+	["ifo.weather_change.w26.whiteout.003"] = {
+		"Fog on the road, they say. You'd have to find Kharanos by the smell of its brewery.",
+		"Fog out there thick as porridge. If you're going out, hang on to someone who knows the way.",
+		"Thick fog, apparently. Good weather for watching the forge and pretending to have a plan.",
+	},
+	["ifo.weather_change.w26.whiteout.004"] = {
+		"passes an armorer rubbing oil into a rack of mail with short, cross strokes; fog on the mountain, he mutters, and the wet gets into every ring.",
+		"watches a smith wipe down a finished blade a second time and wrap it in an oiled cloth; with fog lying on the passes the damp creeps in this far, and he's taking no chances.",
+		"eyes the armorers working through their stock with oil rags, one piece after another; fog outside means damp air at the gate, and damp air means rust.",
+	},
+	["ifo.weather_change.w26.whiteout.005"] = {
+		"A guard back from the gate says that in this fog voices on the road carry strangely: you hear a carter cursing as if he stood beside you, and then wait a long while before he appears.",
+		"The fog plays games with sound out there, the guards say. A cart can be heard for an age before it's seen, and a shout can come from every side at once.",
+		"I'm told the fog on the slopes is so still that a dropped pick rings like a bell, and nobody can tell from where. It must be an odd thing to stand in, blind and hearing everything.",
+	},
+	["ifo.weather_change.w26.whiteout.006"] = {
+		"overhears a flustered traveler at the entrance insisting she set out for Kharanos; the guard listening has clearly heard the same story several times since the fog came down.",
+		"sees a carter arrive and ask, quite seriously, whether this is Kharanos. The guards, who have had a long fog of it, answer him very kindly.",
+		"witnesses a guard turning a lost pair of travelers around and pointing them back at the road with patient, careful directions; the fog keeps sending people to the wrong door.",
+	},
+	["ifo.weather_change.w26.whiteout.007"] = {
+		"The patrol that should have left long since is still sitting by the entrance, helmets in their laps. Their sergeant won't send anyone into fog where a trogg could stand three feet off and never be seen.",
+		"Fog, so the mountaineers wait. Their captain says a patrol in that is just a line of dwarves walking into things, and he'd rather lose the hour than a soldier.",
+		"The scouts are kept in while the fog lies on the slopes. One is whittling, one is asleep sitting up, and one keeps going to the gate to look at nothing.",
+	},
+	["ifo.weather_change.w26.whiteout.008"] = {
+		"stops near the entrance where a guard stands holding a lantern out toward the dark and the fog, perfectly still, so that anyone on the road has one fixed light to steer by.",
+		"finds the lamps at the threshold hung lower and brighter than usual; out in the fog and the dark, a guard explains, a light at eye level is worth ten on a wall.",
+	},
+	["ifo.weather_change.w26.whiteout.009"] = {
+		"If that fog just let you in, sit. The road will still be there when it lifts.",
+		"Fog out there, they say. No shame in waiting it out.",
+		"Whoever's waiting on the fog, there's room on this bench.",
+	},
+	["ifo.weather_change.w26.whiteout.010"] = {
+		"A hunter just came in from the fog with a hand on his wolf's back, saying he hadn't seen his own feet since the lake. The wolf looks very pleased with itself.",
+		"Through the fog by nose: a hunter swears his cat brought him the whole way in, step by step, and the cat is accepting the praise as its due.",
+	},
+	["ifo.weather_change.w26.whiteout.011"] = {
+		"notices the stone of the entrance arch beaded with fine dew where the fog outside meets the warm air of the city, and a guard who leans on it and then thinks better of it.",
+		"runs a hand along the wall near the entrance and finds it wet; the fog that lies over the road has crept in as far as the first pillars and given up there, leaving the stone damp.",
+		"sees the floor near the entrance gone dark and slick, not with boots this time but with the fog itself, settling as dew on the cool stone just inside the gate.",
+	},
+	["ifo.weather_change.w26.whiteout.012"] = {
+		"An old miner says fog on Dun Morogh is the mountain drawing its hood up, and that it's rude to go out and stare. He's staying in. So, I find, am I.",
+		"The guards have a saying, or one of them does: in fog the mountain is thinking, and you don't go walking about in someone's thoughts. He said it with a straight face.",
+		"A miner at the next table told me fog is the weather the old dwarves trusted least. Storms you hear coming, he says; fog just arrives, like a stranger already sitting at your table.",
+	},
+	["ifo.weather_change.w26.whiteout.013"] = {
+		"overhears the gryphon master telling a client he won't send a beast into fog it can't see through, at any price; the client counts out the price again, louder, and gets the same answer.",
+		"observes a gryphon handler leading a saddled beast back to its perch, unflown; fog on the routes, the word goes, and the master grounds everything with feathers.",
+		"glances at the gryphons on the roost, heads tucked, while their master tells a queue of travelers that fog is the one thing his beasts will not argue with.",
+	},
+	["ifo.weather_change.w26.whiteout.014"] = {
+		"A family of travelers came in from the fog holding hands in a chain, the smallest in the middle. They let go one by one once they were well inside, a little embarrassed.",
+		"Three dwarves just came in out of the fog with a rope tied waist to waist, and didn't untie it until they reached the first lamp. Nobody laughed; I suspect everyone in this city has done the same.",
+		"Travelers arrive from the fog in clumps, holding on to each other's packs, and come apart only once the warm air is all around them, like a knot loosening.",
+	},
+	["ifo.weather_change.w26.whiteout.015"] = {
+		"notices more travelers than usual heading toward Tinker Town with their packs; with fog lying on the road outside, the Deeprun Tram has suddenly become the sensible way to anywhere.",
+		"catches a merchant changing his mind at the entrance, taking one look at the fog-damp guards, and turning round to lead his porters toward Tinker Town and the tram instead.",
+	},
 ]==])

@@ -6613,4 +6613,2254 @@ AU:RegisterRegionalTexts("dunmorogh", "itIT", "eastern_ironforge", [==[
 		"Questa città misura tutto: il minerale a peso, la birra a boccali, i rancori a generazioni. Non ho idea su quale bilancia mettere questo. Forse è proprio questo a renderlo mio.",
 		"Ironforge ha una misura per ogni cosa, tranne che per questa. Il minerale ha le sue bilance, la stout i suoi boccali, le faide i loro secoli. Il mio piccolo lavoro non entra in nessuna, e mi va bene così.",
 	},
+	["ifo.dawn.w26.daybreak.001"] = {
+		"guarda i contabili del Vault of Ironforge aprire i registri uno alla volta e posarli ben dritti sui banconi: qualunque ora sia là fuori, la banca ha deciso che è mattina.",
+		"ascolta un impiegato della banca togliere la sbarra a un'imposta e raddrizzare una penna accanto al calamaio, i primi piccoli rumori del Vault che si sveglia mentre fuori spunta l'alba.",
+		"sente chiavi girare una dopo l'altra lungo i banconi della banca mentre gli impiegati prendono posto: secondo i conti della banca, l'alba è arrivata.",
+	},
+	["ifo.dawn.w26.daybreak.002"] = {
+		"Da qualche parte vicino alla taverna hanno cominciato a friggere salsicce, e i facchini ci si avvicinano a uno o due alla volta. Per quel che se ne può capire qui dentro, è l'alba.",
+		"Qualcuno sta friggendo cipolle a quest'ora, il che vuol dire che fuori è l'alba. In una città senza finestre l'orologio lo tengono i cuochi.",
+		"Prima l'odore del grasso in padella, poi il tintinnio delle scodelle, poi i facchini in fila. Sotto la montagna l'alba arriva dal naso.",
+	},
+	["ifo.dawn.w26.daybreak.003"] = {
+		"nota un'impiegata dell'asta che appende i primi lotti della giornata, mentre due offerenti di buon'ora le ronzano già intorno fingendo di non avere fretta.",
+		"trova la casa d'aste che si sveglia: un'impiegata col gesso sulle maniche, una lista nuova di lotti e i soliti tre nani di buon'ora che sembrano esserci a ogni alba.",
+		"sorprende un banditore che si schiarisce la voce davanti al banco vuoto, per prova, mentre i primi offerenti dell'alba entrano strascicando i piedi con le borse in mano.",
+	},
+	["ifo.dawn.w26.daybreak.004"] = {
+		"Da qualche parte verso il Mystic Ward i sacerdoti staranno accendendo candele nuove per l'alba. Da qui non li sento, ma la sala sembra diversa, come se qualcuno avesse aperto una finestra in una casa che non ne ha.",
+		"Fuori è l'alba, dice una guardia. I sacerdoti della Hall of Mysteries la salutano ogni mattina senza vederla mai, il che mi sembra o grande fede o grande pazienza.",
+		"È l'alba, pare. Nel Mystic Ward staranno mormorando le prime parole alla Luce, sotto tutta questa roccia. Immagino che nemmeno la Luce abbia bisogno di una finestra.",
+	},
+	["ifo.dawn.w26.daybreak.005"] = {
+		"sente in lontananza il primo vagone dell'alba entrare sferragliando a Tinker Town, e vede una gnoma addormentata su un banco da lavoro alzare la testa al rumore, gli occhialoni di traverso, e allungare la mano verso una chiave inglese.",
+		"guarda una gnoma riscuotersi al suo banco mentre il primo tram dell'alba arriva sferragliando da Stormwind, sbattere le palpebre davanti al congegno a metà e riprendere esattamente da dove aveva lasciato.",
+		"vede i primi passeggeri salire dal tram, ancora assonnati, stringendo i bagagli: il vagone dell'alba da Stormwind è arrivato, e Tinker Town comincia ad animarsi intorno a loro.",
+	},
+	["ifo.dawn.w26.daybreak.006"] = {
+		"È l'alba? Le imposte sono alzate solo a metà, quindi lo prendo per un sì.",
+		"È ancora presto. Persino i mercanti sbadigliano.",
+		"Se questa è la folla dell'alba, per fortuna non tocca a me aprire bottega.",
+	},
+	["ifo.dawn.w26.daybreak.007"] = {
+		"All'alba i lampionai fanno il giro con le latte d'olio, mentre le sale sono ancora mezze vuote. Lavorano lungo i muri senza dire una parola, e la luce si fa ferma dietro di loro, lampada dopo lampada.",
+		"Le sale, all'alba, appartengono a chi manda avanti la città: un lampionaio con la latta dell'olio, un portatore d'acqua con due secchi, un ragazzo con la scopa. Quando arriverà la folla, sembrerà tutto fatto da sé.",
+	},
+	["ifo.dusk.w26.nightfall.001"] = {
+		"guarda i mercanti lungo la sala abbassare le imposte uno dopo l'altro, e ognuno fermarsi a contare le monete della giornata in una cassettina chiusa a chiave prima della notte.",
+		"sente le imposte delle botteghe sbattere giù una dopo l'altra mentre fuori scende il crepuscolo, e una mercante che conta a mezza voce dietro una di esse.",
+		"si attarda accanto a una bottegaia che stende un telo sulla merce, chiude a chiave la cassetta dell'incasso e dà al banco un'ultima pacca, come si fa con una bestia da mettere a dormire.",
+	},
+	["ifo.dusk.w26.nightfall.002"] = {
+		"Nella taverna qualcuno accorda un violino, male, e qualcun altro accosta due tavoli. Fuori dunque è il crepuscolo: l'ora in cui questa città smette di fare cose e comincia a fare rumore.",
+		"La porta della taverna ha smesso di chiudersi: resta aperta, e le voci si rovesciano nella sala. Una guardia di passaggio dice che fuori è il crepuscolo. Dentro è l'inizio di qualcosa di più rumoroso.",
+		"Al tramonto, dicono, la Stonefire tira fuori le panche in più. Da qui le sento strisciare al loro posto, e la prima canzone che non va mai oltre il secondo verso.",
+	},
+	["ifo.dusk.w26.nightfall.003"] = {
+		"vede la guardia notturna sfilare verso il portone in mantelli più pesanti, e una guardia accendere i bracieri dell'ingresso contro il buio che fuori sta scendendo.",
+		"nota le guardie dell'ingresso che indossano mantelli spessi e accendono due bracieri accanto alla soglia: fuori è il crepuscolo, e il turno di notte vuole starci al caldo.",
+		"passa davanti al corpo di guardia accanto all'ingresso proprio mentre al turno del crepuscolo vengono consegnate le lanterne, e ogni guardia controlla stoppino e olio prima di avviarsi al portone.",
+	},
+	["ifo.dusk.w26.nightfall.004"] = {
+		"Fuori dev'essere il tramonto, a sentire: da qualche parte una nana chiama per nome un bambino lungo la sala, con pazienza al primo richiamo, un po' meno al terzo.",
+		"Sono cominciati i nomi: madri e padri che richiamano i piccoli nani da dovunque abbiano corso tutto il giorno. Là fuori dev'essere il crepuscolo; i giovani della città vengono raccolti come attrezzi a fine turno.",
+		"Un piccolo gnomo viene trascinato via da uno più grande, e protesta per tutta la strada che non può già essere il tramonto. Il più grande ha l'aria di chi questa discussione l'ha già sentita.",
+	},
+	["ifo.dusk.w26.nightfall.005"] = {
+		"guarda una ronda di montanari rientrare dal portone mentre fuori scende il tramonto, consegnare i rapporti a un sergente e restare in fila, stanchi, mentre lui li legge tutti.",
+		"si fa da parte per una ronda che rientra, fango fino agli stinchi, diretta al corpo di guardia con i rapporti prima che fuori cali il buio.",
+		"scorge i montanari di ritorno al crepuscolo riporre i fucili in una rastrelliera vicino all'ingresso, ognuno con la mano sul calcio un attimo più del necessario.",
+	},
+	["ifo.dusk.w26.nightfall.006"] = {
+		"Fuori è il crepuscolo, dicono le guardie. Il lavoro della giornata è finito, che sia finito o no.",
+		"Fuori la giornata se ne va. Chi offre, io ascolto.",
+		"Tramonto, a giudicare dalle imposte. È ora di trovare una panca e lasciar andare la giornata.",
+	},
+	["ifo.dusk.w26.nightfall.007"] = {
+		"I maestri del Military Ward a quest'ora staranno congedando gli allievi: si sentono da lontano gli ultimi colpi d'esercitazione, più lenti, poi più niente. Fuori dunque è il crepuscolo.",
+		"Crepuscolo, là fuori. Gli studiosi della Hall of Explorers staranno arrotolando le mappe e mettendoci sopra i pesi per la notte, e discutendo, ci scommetto, su chi tocchi spegnere le lampade.",
+	},
+	["ifo.farewell.w26.parting.001"] = {
+		"Me ne vado. Se qualcuno chiede, ho preso quella strada senza voltarmi una sola volta verso la casa d'aste.",
+		"Addio. Vado via prima che la casa d'aste mi tenti un'altra volta.",
+		"Parto con la borsa più leggera e il cuore più pesante. Questo giro l'ha vinto la casa d'aste.",
+	},
+	["ifo.farewell.w26.parting.002"] = {
+		"Va' con la forza della montagna nelle gambe.",
+		"Vai pure, e occhio ai sassi smossi in discesa. La montagna li perde per amici e stranieri allo stesso modo.",
+		"Stammi bene, e che la pietra sotto i tuoi piedi non si muova mai.",
+	},
+	["ifo.farewell.w26.parting.003"] = {
+		"Arrivederci. Vado a cercare un posto dove sentire i miei pensieri. Forse Loch Modan.",
+		"Vado in cerca di un po' di silenzio. In questa città non ne è rimasto.",
+		"Alla prossima. Le orecchie mi implorano di andare dove non ci sono incudini.",
+	},
+	["ifo.farewell.w26.parting.004"] = {
+		"Ci sarà una lampada accesa da qualche parte in queste sale, quando tornerai. C'è sempre.",
+		"Fa' buon viaggio. Qualunque cosa incontri là fuori, queste mura saranno spesse uguale al tuo ritorno.",
+		"Abbi cura di te. Quella faccia vorrei rivederla, con questa luce o con un'altra.",
+	},
+	["ifo.farewell.w26.parting.005"] = {
+		"Prendo il tram, e passerò tutto il viaggio a non pensare a cosa c'è sopra la galleria. Arrivederci.",
+		"A presto. Il tram aspetta, e mi tocca un intero viaggio a non pensare agli abissi.",
+		"Ci vediamo. Se il tram traballa, guarda chi stringe il sedile più forte: sarò io.",
+	},
+	["ifo.farewell.w26.parting.006"] = {
+		"Uscendo farò un cenno alle guardie: uno di questi anni qualcuna risponderà.",
+		"Voglio strappare un sorriso a una guardia mentre esco. Augurami fortuna: non c'è mai riuscito nessuno.",
+		"Ciao. Se una guardia mi risponde con un cenno mentre esco, la considero una vittoria.",
+	},
+	["ifo.farewell.w26.parting.007"] = {
+		"Che le prove di là fuori incontrino acciaio ben temprato, non ferro fragile. Buona strada.",
+		"Va' in pace. Torna come torna il buon ferro dalla tempra: più duro, senza crepe.",
+		"Strade sicure. Che il mondo ti colpisca solo dove sei più forte.",
+	},
+	["ifo.farewell.w26.parting.008"] = {
+		"Ciao, per ora. Vado nella Hall of Explorers: lezione, spolverata e forse pure un'etichetta.",
+		"L'Explorers' League vuole scambiare due parole, e le loro parole vengono in tomi. Addio.",
+		"Se non torno presto, cercami nella Hall of Explorers, su uno scaffale, tra due vecchi vasi.",
+	},
+	["ifo.farewell.w26.parting.009"] = {
+		"Qualunque strada tu prenda, sta' lontano da Grim Batol. Ogni nano a cui l'ho chiesto dice lo stesso.",
+		"Che tu stia bene. E se la strada ti porta vicino a Grim Batol, lascia che ti porti attorno.",
+		"Buona strada. I vecchi minatori dicono che certe strade di Khaz Modan è meglio lasciarle al buio. Credigli.",
+	},
+	["ifo.farewell.w26.parting.010"] = {
+		"Da qualunque punto di questa città il portone è lontano: meglio che mi avvii adesso. Ci vediamo.",
+		"A Ironforge partire richiede più tempo che arrivare. Colpa dell'anello. Arrivederci.",
+	},
+	["ifo.farewell.w26.parting.011"] = {
+		"Addio, detto piano. Sotto tutti questi martelli dovrai leggermelo sulle labbra.",
+		"Te lo dico sottovoce, arrivederci; il resto del rumore lo lascio alle incudini.",
+		"Una città così rumorosa rende un saluto sottovoce quasi un segreto. Eccoti il mio.",
+	},
+	["ifo.farewell.w26.parting.012"] = {
+		"La prossima volta il primo giro alla Stonefire Tavern lo offri tu. Alla prossima!",
+		"Sai dove trovarmi: dalle parti della Stonefire, a dare spiegazioni. A presto.",
+		"Se hai sete, cercami alla Stonefire: avrò il boccale più lento di tutta la sala.",
+	},
+	["ifo.farewell.w26.parting.013"] = {
+		"Ciao! Se uno gnomo ti offre un modo più veloce per uscire, prendi le scale.",
+		"Uno gnomo si è offerto di catapultarmi fino al portone. Vado a piedi. Arrivederci.",
+		"Se un inventore ti propone una scorciatoia, sorridi e fai il giro lungo. Statti bene!",
+	},
+	["ifo.farewell.w26.parting.014"] = {
+		"Vado. L'Alleanza ha da fare fuori dalla montagna, e io voglio fare la mia parte.",
+		"Là fuori l'Alleanza ha bisogno di un altro paio di mani. Le mie stanno partendo. Addio.",
+		"Ironforge manda il suo ferro su ogni fronte dell'Alleanza; io sono solo un altro pezzo. Arrivederci.",
+	},
+	["ifo.farewell.w26.parting.015"] = {
+		"Una tappa al Vault of Ironforge, poi la strada. Tutto ciò che ho è lì dentro o addosso a me.",
+		"Un'ultima visita al Vault of Ironforge, così parto con meno da perdere. Ciao.",
+		"Lascio la mia roba al Vault of Ironforge: la strada non ha bisogno di portarsela. A presto.",
+	},
+	["ifo.farewell.w26.parting.016"] = {
+		"Sii paziente come questa roccia, e altrettanto difficile da consumare. Va' in pace.",
+		"Affronta quello che c'è là fuori come questa montagna affronta il freddo: senza spostarsi di un dito.",
+	},
+	["ifo.farewell.w26.parting.017"] = {
+		"Se devo dei soldi a qualcuno in questa città, sono appena {g:partito|partita} per un viaggio lunghissimo. Arrivederci.",
+		"Ciao! Se un mercante chiede di me, qui non ci sono mai {g:stato|stata}, e ho pagato tutto.",
+		"Me ne vado. Se uno gnomo cerca chi gli ha preso in prestito la chiave inglese, tu non hai visto nessuno.",
+	},
+	["ifo.farewell.w26.parting.018"] = {
+		"Vai pure. Io resto ancora un po' e ascolto la città anche per te.",
+		"Io rimango ancora un po': qualcuno deve pur tenere compagnia a questa panca. Statti bene.",
+	},
+	["ifo.farewell.w26.parting.019"] = {
+		"E se incontri un minatore sulla via d'uscita, auguragli una buona vena: i minatori dicono che porta fortuna.",
+		"Augura una buona vena al prossimo minatore che incontri. Dicono che sia la cosa più gentile da dirgli. Ciao.",
+	},
+	["ifo.greet.w26.hail.001"] = {
+		"Salve! Se ti fanno male le ginocchia, è colpa delle rampe. Qui si costruisce per gambe corte e pazienza lunga.",
+		"Anche tu dalla rampa lunga? A Ironforge ogni gradino arriva un po' più in basso di quanto il ginocchio si aspetti.",
+		"Occhio ai gradini: sono tagliati per il passo dei nani, e con gli altri non perdonano. Salute!",
+	},
+	["ifo.greet.w26.hail.002"] = {
+		"Salve! Parla più forte, per favore: ho passato troppo tempo accanto ai fabbri e mi fischiano le orecchie.",
+		"Come? No, ripeti. Mezza città martella e l'altra metà ci grida sopra. Ben trovati tutti!",
+		"Che bello vederti. Fammi un segno se mi stai parlando: le orecchie si sono arrese due incudini fa.",
+	},
+	["ifo.greet.w26.hail.003"] = {
+		"Se ti passa accanto uno gnomo urlando numeri, non seguirlo. Nessuno ha mai capito cosa stessero contando.",
+		"Occhio ai piedi: gli gnomi stanno spostando qualcosa con troppe ruote. E salute, già che ci sono.",
+		"Ciao! Hai visto rotolare qui un pezzetto d'ottone? Me l'ha chiesto uno gnomo, e ora sono {g:preoccupato|preoccupata} anch'io.",
+	},
+	["ifo.greet.w26.hail.004"] = {
+		"Pietra e focolare a te. Sotto il tetto di Magni c'è posto per uno in più.",
+		"Salute! C'è posto per te accanto a qualunque fuoco di Ironforge, e qui di fuochi ce n'è a non finire.",
+		"Che il martello ti trovi il ferro caldo, e gli stivali la strada asciutta. Salute a te.",
+	},
+	["ifo.greet.w26.hail.005"] = {
+		"Hai perso la strada? Niente paura: la città è un grande anello. Cammina abbastanza e ripassi davanti alla tua porta.",
+		"Se cerchi un posto, tieni la Great Forge da un lato e prima o poi ci arrivi. Salve!",
+		"A Ironforge tutti si perdono una volta alla settimana. Ma è un anello, quindi una volta alla settimana si ritrovano.",
+	},
+	["ifo.greet.w26.hail.006"] = {
+		"Siediti un momento, se vuoi. Questa panca è l'unica cosa tranquilla nel raggio di cento passi.",
+		"Prendi una cassa e accomodati. In questa sala nessuno farà caso a due persone in più che riposano.",
+		"C'è posto su questo gradino, se le gambe chiedono una pausa. Ciao.",
+	},
+	["ifo.greet.w26.hail.007"] = {
+		"Salve! Se hai appena sentito un botto, erano gli armaioli. Se non l'hai sentito, erano loro lo stesso.",
+		"Quello schiocco? Un armaiolo che prova una canna. Lo fanno spesso, e non avvisano mai nessuno. Ciao.",
+		"Non abbassarti, sono solo gli armaioli del Military Ward. Be', abbassati un pochino. Salute!",
+	},
+	["ifo.greet.w26.hail.008"] = {
+		"Puoi slacciarti il colletto. A Ironforge nessuno patisce più il freddo da quando hanno scavato le mura.",
+		"Piegati il mantello sul braccio. Qui dentro è solo un peso da portarsi dietro. Saluti.",
+		"Togliti uno strato o due: le fornaci scaldano ogni sala, che tu lo chieda o no. Che bello vederti.",
+	},
+	["ifo.greet.w26.hail.009"] = {
+		"Saluti. Se qualcuno dell'Explorers' League ti chiede di vecchi cocci, sorridi e tira dritto.",
+		"Hai della polvere sulla manica. In questa città qualche studioso della Hall of Explorers vorrà catalogarla.",
+		"Hai l'aria di chi si è sorbito un'ora di lezione su Uldaman. Si vede dagli occhi. Salute.",
+	},
+	["ifo.greet.w26.hail.010"] = {
+		"Se passi per Tinker Town, rivolgi una parola agli gnomi. L'esilio è lungo, e un saluto non costa niente.",
+		"Gli gnomi di questa città hanno perso un'intera città sotto terra. Ora saluto ognuno che incontro. Salute anche a te.",
+		"Tieni una parola gentile per gli gnomi che incontri. Gnomeregan non tornerà tanto presto. Salve.",
+	},
+	["ifo.greet.w26.hail.011"] = {
+		"Salve! Mi è appena passato accanto un ariete senza cavaliere, o vedo cose che non ci sono?",
+		"Se senti odore di lana e fieno, c'è un ariete da qualche parte nella sala. Non sono io. Credo.",
+		"L'ariete di qualcuno è scappato e si sta mangiando l'insegna di un mercante. Che città meravigliosa. Salute!",
+	},
+	["ifo.greet.w26.hail.012"] = {
+		"Pace a te, per tutto il tempo che la pietra regge.",
+		"In una città scavata in una sola montagna, anche un saluto dev'essere solido. Eccoti il mio: salute.",
+		"Buon incontro. Che i tuoi affari in queste sale siano saldi come le loro mura.",
+	},
+	["ifo.greet.w26.hail.013"] = {
+		"Vai al Deeprun Tram? Tieniti al corrimano, e non pensare a quanta roccia c'è sopra. Ciao.",
+		"Arrivi dal tram? Cammini come se il pavimento si muovesse ancora. Salve.",
+		"Prendi il tram? Tieni gli occhi in fondo al vagone e la galleria non ti darà fastidio. Saluti.",
+	},
+	["ifo.greet.w26.hail.014"] = {
+		"Salve. Vieni dalla casa d'aste: nessun altro ha un'aria così contenta e così squattrinata.",
+		"Hai comprato qualcosa all'asta? Hai la faccia di chi ha pagato troppo ed è felice così.",
+		"Se vai alla casa d'aste, vai subito, prima che la folla si ricordi che esiste. Ciao.",
+	},
+	["ifo.greet.w26.hail.015"] = {
+		"Abbassa la voce vicino alla Forlorn Cavern: la gente laggiù preferisce non essere salutata da nessuno.",
+		"Salute, piano piano. Chi gira per la Forlorn Cavern non ama i saluti a voce alta.",
+		"Ciao, a bassa voce. Vicino alla Forlorn Cavern anche i saluti portano il mantello scuro.",
+	},
+	["ifo.greet.w26.hail.016"] = {
+		"Salute. Questa montagna tiene fede all'Alleanza, e io pure. {g:Lieto|Lieta} d'incontrarti.",
+		"Tra Ironforge e Stormwind ci sono un tram e un trattato, e funzionano ancora tutti e due. Saluti.",
+		"Sotto questa montagna l'Alleanza tiene la sua forgia e la sua parola. Io tengo la mia. Salve.",
+	},
+	["ifo.greet.w26.hail.017"] = {
+		"Ciao. Scusa l'odore di carbone: ho attraversato le fonderie e mi è venuto dietro.",
+		"Perdona la fuliggine. Ho sostato un attimo vicino alle fornaci e adesso me le porto addosso.",
+		"Non badare alla fuliggine sulla manica. A Ironforge non si attraversa una sala senza raccoglierne un po'.",
+	},
+	["ifo.greet.w26.hail.018"] = {
+		"Salute. Vieni dal Mystic Ward? Sai di cera di candela e di ottone lucidato.",
+		"Hai della cera sul polsino. Qualcuno ha acceso candele nella Hall of Mysteries. Saluti.",
+		"Vieni dalla Hall of Mysteries? Cammini piano, come fa la gente dopo esserci stata.",
+	},
+	["ifo.greet.w26.hail.019"] = {
+		"Attenzione all'olio delle lampade per terra: qualcuno ha appena riempito le lucerne. Ciao.",
+		"Gira intorno a quella pozza d'olio. Sono appena passati i lampionai. Salve.",
+		"Il pavimento scivola, vicino a quella lucerna. Qualcuno stava rabboccando le lampade. Salute!",
+	},
+	["ifo.greet.w26.hail.020"] = {
+		"Se vai a vedere il re, sta' dritto: la sala del trono fa sentire bassi tutti, persino i nani. Salute.",
+		"Buone maniere, vicino all'High Seat: le guardie lì non hanno il minimo senso dell'umorismo. Saluti.",
+		"Vai all'High Seat? Inchinati bene. La sala è così alta che ci si sente piccoli lo stesso.",
+	},
+	["ifo.greet.w26.hail.021"] = {
+		"Salve! Ne vuoi un pezzo di questo pane? Cucina nanica: o è un pasto o è una cote.",
+		"Una crosta? È pane dei nani: mastica piano e con rispetto. Saluti.",
+		"Dividi con me questa pagnotta? È troppo dura per una mascella sola. Ciao!",
+	},
+	["ifo.greet.w26.hail.022"] = {
+		"Ciao, ciao! Gnomeregan ti manda i suoi saluti, ovunque Gnomeregan si sia cacciata di questi tempi.",
+		"Saluti da chi vive in esilio, e li manda con il doppio del cuore.",
+	},
+	["ifo.greet.w26.hail.023"] = {
+		"Salve! Scusa se parlo a tempo coi martelli. Resta qui abbastanza e lo farai anche tu.",
+		"Hai notato che qui tutti parlano al ritmo delle incudini? Ascolta. Ecco. Salute.",
+	},
+	["ifo.jest.w26.jest.001"] = {
+		"L'Explorers' League ha dissotterrato un vaso a Uldaman e ha passato un anno a discutere quale fosse il sopra.",
+		"Chiedi all'Explorers' League l'età di un sasso e avrai un numero, una lezione e un secondo sasso.",
+		"Ho dimenticato uno stivale nella Hall of Explorers. Al ritorno aveva un cartellino: 'antico nanico, uso ignoto'.",
+	},
+	["ifo.jest.w26.jest.002"] = {
+		"Uno gnomo mi ha giurato che il suo nuovo congegno era sicurissimo. Poi ha fatto tre passi indietro.",
+		"A Tinker Town, 'ha funzionato al primo colpo' è l'inizio delle storie a cui nessuno crede.",
+		"Gli gnomi misurano il successo di un'invenzione da quanto lontano si trovavano.",
+	},
+	["ifo.jest.w26.jest.003"] = {
+		"La Forlorn Cavern non è buia per colpa dei ladri. I ladri ci stanno perché è buia.",
+		"Nella Forlorn Cavern tengono le lampade basse. Si risparmia olio, e tanto nessuno vuole vedere le facce degli altri.",
+		"Laggiù nella Forlorn Cavern qualcuno mi ha svuotato una tasca e mi ha lasciato un biglietto: 'Sta' {g:attento|attenta}'. Giusto.",
+	},
+	["ifo.jest.w26.jest.004"] = {
+		"I nani non costruiscono scale. Costruiscono sporgenze, e ti sfidano.",
+		"Ogni gradino di questa città è fatto per il passo di un nano. Gli alti fanno esercizio, i nani si vendicano.",
+		"Un umano ha chiesto perché i soffitti di Ironforge siano così alti, se i nani sono bassi. 'Per pensare in grande', ha detto un nano.",
+	},
+	["ifo.jest.w26.jest.005"] = {
+		"Il Vault of Ironforge è così profondo che le mie monete mandano lettere in superficie.",
+		"Ho chiesto al Vault di tenermi l'oro al sicuro. L'hanno portato così dentro la montagna che forse mi servirà un piccone per riaverlo.",
+		"I miei risparmi sono finiti nel Vault of Ironforge. Mi dicono che stanno benissimo laggiù e non vogliono visite.",
+	},
+	["ifo.jest.w26.jest.006"] = {
+		"Un ariete del Military Ward ha una postura migliore di metà dei guerrieri che si allenano lì.",
+		"Gli arieti qui sono testardi, rumorosi e amanti delle testate. I nani dicono di averli scelti per la somiglianza di famiglia.",
+		"Ho provato a sfidare un ariete con lo sguardo. Ha vinto lui, e poi si è mangiato la mia manica.",
+	},
+	["ifo.jest.w26.jest.007"] = {
+		"Il Deeprun Tram è costruito dagli gnomi e approvato dai nani. I nani l'hanno approvato dall'altro capo della galleria.",
+		"Gli gnomi chiamano il tram un trionfo dell'ingegneria. I nani lo chiamano un buco lungo. Ci salgono tutti e due, in silenzio.",
+	},
+	["ifo.memory_return.w26.back.001"] = {
+		"Per le prime vie il frastuono è tutto. Poi le orecchie si ricordano come metterlo da parte, come uno zaino già portato, e la città torna a essere un luogo invece che un rumore.",
+		"Ci vogliono qualche centinaio di passi perché l'udito si assesti. Il clangore scivola sul fondo delle cose, come l'altra volta, e torno a sentire la gente che parla.",
+		"Prima arriva il rumore, come sempre, e poi, più in fretta di una volta, affonda sotto tutto il resto. Le mie orecchie hanno imparato questa città.",
+	},
+	["ifo.memory_return.w26.back.002"] = {
+		"taglia per un passaggio laterale senza rallentare, una scorciatoia imparata in qualche visita precedente, e sbuca proprio dove voleva.",
+		"imbocca senza pensarci una scala stretta che risparmia mezzo giro dell'anello, come sa fare solo chi qui si è già perso una volta.",
+		"evita il giro lungo e prende il passaggio sul retro: lo scelgono i piedi prima della testa, come in un'altra visita.",
+	},
+	["ifo.memory_return.w26.back.003"] = {
+		"Ironforge! Non ti sei mossa di un pollice. Se l'avessi fatto, ci sarei {g:rimasto|rimasta} male.",
+		"Ciao di nuovo, roccia mia. Rumorosa come sempre, calda come sempre, al tuo posto.",
+		"Proprio dove ti avevo lasciata. Le montagne sono affidabili, in questo.",
+	},
+	["ifo.memory_return.w26.back.004"] = {
+		"Ormai lo sguardo vuoto delle guardie mi sembra quasi un saluto. Non lo è. Ma ho smesso di prenderla sul personale, ed è già un modo di appartenere.",
+		"Ho incrociato le guardie tante di quelle volte che hanno smesso di guardarmi le mani. La faccia no, attenzione: solo le mani. È un progresso.",
+		"Dopo tante visite, tra me e le guardie si è stabilita un'intesa: loro non chiedono, io non mi attardo, e ciascuno finge che l'altro faccia parte del muro.",
+	},
+	["ifo.memory_return.w26.back.005"] = {
+		"si muove per le sale al passo stesso della città, togliendosi dalla traiettoria di un carretto un attimo prima che il carrettiere gridi, come imparano a fare gli habitué.",
+		"entra senza sforzo nel ritmo della città: un passo di lato per un portatore, una sosta alla scala affollata, un cenno a un mercante che lo ricambia.",
+		"scavalca senza guardare l'unica lastra smossa della sala, come chi è di casa scavalca un cane addormentato.",
+	},
+	["ifo.memory_return.w26.back.006"] = {
+		"Una decina di visite, e ho ormai delle opinioni sulle panche di questa città: quali traballano, quali sono calde, quali appartengono per antica usanza a un certo vecchio nano.",
+		"Conosco questa città abbastanza da avere dei gradini preferiti. Non dei posti: dei gradini. Il terzo di quella scala ha un avvallamento che si adatta al mio tallone.",
+		"Il segno dell'habitué: so lamentarmi di Ironforge nei dettagli. La corrente d'aria vicino alla banca, la scala con un gradino troppo alto. Con chiunque altro la difenderei.",
+	},
+	["ifo.memory_return.w26.back.007"] = {
+		"Ho smesso di alzare gli occhi quando entro. Ecco cosa fanno tante visite: la città smette di essere uno spettacolo e diventa un elenco di commissioni, e non so cosa preferisca.",
+		"C'è stato un tempo in cui ogni sala mi faceva fermare. Adesso le percorro con gli occhi sulla lista delle cose da fare. La familiarità è un conforto e insieme un piccolo furto.",
+	},
+	["ifo.memory_return.w26.back.008"] = {
+		"A questo punto dovrei pagare l'affitto a questa città.",
+		"Se mai scaveranno nicchie per i clienti abituali, tenetemene una vicino al muro caldo.",
+		"Qualcuno avverta i muratori. Nel loro pavimento ho scavato un solco.",
+	},
+	["ifo.memory_return.w26.back.009"] = {
+		"Una settimana via, e l'unico cambiamento che riesco a trovare è una lampada nuova nel passaggio vicino alla banca, l'ottone ancora lucente. Sono assurdamente {g:contento|contenta} di essermene {g:accorto|accorta}.",
+		"Sette giorni lontano. Nel frattempo qualcuno ha riappeso l'insegna di una bottega vicino al Commons: prima pendeva storta, ora è dritta, e la notizia finisce qui.",
+		"Solo una settimana. La città ha avuto il tempo di cambiare una cosa piccola, perché io la trovassi: una mano di bianco fresco su uno stipite, che odora ancora di calce.",
+	},
+	["ifo.memory_return.w26.back.010"] = {
+		"batte dagli stivali la polvere di settimane su una pietra spazzata così bene che il mucchietto grigio sembra un'accusa.",
+		"scuote dal mantello settimane di strada appena dentro le sale, e uno spazzino lì vicino sospira e allunga la mano verso la scopa senza una parola.",
+	},
+	["ifo.memory_return.w26.back.011"] = {
+		"Un mese o più lontano. Il vecchio nano che sedeva vicino alla scala non c'è. Probabilmente non vuol dire niente: i nani si spostano come tutti. Lo cerco con gli occhi due volte lo stesso.",
+		"Più di un mese via, e dietro un banco che conoscevo c'è un'altra faccia. La merce è la stessa. Mi accorgo che era la faccia che volevo.",
+		"È passato un buon mese, forse più. Le sale sono come le avevo lasciate; è la gente che si sposta un poco mentre sei via, come pietre che si assestano in un muro.",
+	},
+	["ifo.memory_return.w26.back.012"] = {
+		"Un mese via e avevo dimenticato quanto fa rumore. Avevo dimenticato anche quanto mi piacesse.",
+		"È già passato un mese? Il posto non se n'è accorto. Bene.",
+	},
+	["ifo.memory_return.w26.back.013"] = {
+		"L'ultima volta a Ironforge non è finita bene. I muri sono spessi come allora, ed è tutto quello che chiedo loro, adesso.",
+		"È andata storta, l'ultima visita. Entro portandomela dietro, e la montagna ne prende il peso come prende tutto: senza una parola, e senza darlo a vedere.",
+		"Non ho dimenticato come è finito il mio ultimo soggiorno qui. Nemmeno il corpo l'ha dimenticato. Il tepore delle sale lavora sulla rigidità piano piano, come se sapesse.",
+	},
+	["ifo.memory_return.w26.back.014"] = {
+		"appoggia per un attimo il palmo su una colonna, come si tiene ferma una scala prima di salirci, e poi prosegue.",
+		"rallenta vicino al punto in cui l'ultima visita si è guastata, gli rivolge un'occhiata breve e ferma, e sceglie un'altra scala.",
+		"si attarda più del necessario al primo incrocio di sale, poi sceglie una direzione con calma voluta, come se l'ultima visita fosse stata una svolta sbagliata e niente più.",
+	},
+	["ifo.memory_return.w26.back.015"] = {
+		"L'ultima volta qui è andata male, così comincio da qualcosa di piccolo e sicuro: un acquisto a un banco, pagato per intero, un cenno dato e ricambiato. Una visita si rammenda partendo da un angolo, come un mantello strappato.",
+		"Non lascerò che l'ultima visita detti il tono. Per prima cosa una commissione qualunque, fatta come si deve. Il brutto ricordo può aspettare in un angolo mentre la sbrigo.",
+	},
+	["ifo.memory_return.w26.back.016"] = {
+		"Dopo come è finita l'ultima volta, il baccano mi fa piacere. Cento conversazioni, un carretto, qualcuno che ride: nella testa non resta posto per l'altra cosa.",
+		"Il frastuono delle sale ha un'utilità che non avevo mai apprezzato. Riempie ogni spazio dove il ricordo dell'ultima volta vorrebbe mettersi a sedere.",
+	},
+	["ifo.memory_return.w26.back.017"] = {
+		"Casa. La parola arriva prima che la pensi. Sotto tanta pietra smetto di tendere l'orecchio a quello che ho alle spalle.",
+		"Sotto la montagna in cui sono {g:nato|nata}, le spalle mi scendono di un dito senza chiedermi il permesso, come sempre qui.",
+		"La mia gente in ogni sala, anche quella che non incontrerò mai. Tornare a casa è soprattutto sentire che nessuno ha bisogno di sapere chi sono.",
+	},
+	["ifo.memory_return.w26.back.018"] = {
+		"Non è la mia città. Ma è quella che ci ha accolti, e tornandoci sento il nodo lasciato da Gnomeregan allentarsi di un giro, come un dado su un bullone.",
+		"Tra i nani e le loro porte enormi, un'altra volta. Una casa in prestito resta una casa; solo, da qualche parte, tengo l'elenco di quello che restituiremo.",
+	},
+	["ifo.memory_return.w26.back.019"] = {
+		"si ferma a una ringhiera che conosce e guarda di sotto, più che la sala l'immagine che se n'era {g:portato|portata} via l'ultima volta, confrontando l'una con l'altra.",
+		"si appoggia un momento a una balaustra familiare, mette a confronto le sale là sotto con quelle che ricordava, e le trova in buon accordo.",
+	},
+	["ifo.memory_return.w26.back.020"] = {
+		"Qualcuno ha sentito la mia mancanza? Non rispondete. Lo capisco dal martellare.",
+		"Stessa città, stesso rumore, io un po' più {g:vecchio|vecchia}.",
+	},
+	["ifo.npc_meet.w26.meet.001"] = {
+		"nota una conca poco profonda consumata nel pavimento, là dove una guardia appoggia il calcio dell'asta: la pietra scavata da anni dello stesso piccolo colpo.",
+		"abbassa gli occhi sul posto della guardia e trova una coppetta incavata nel lastrico, larga quanto il piede dell'asta, lucidata da ogni turno che ci si è mai fermato.",
+		"vede la guardia piantare l'asta in un incavo del pavimento che la accoglie come una presa, un solco che la pietra ha ceduto a un solo punto e a una sola abitudine.",
+	},
+	["ifo.npc_meet.w26.meet.002"] = {
+		"Arrivo proprio al cambio della guardia. Le due sentinelle si scambiano qualche parola che non afferro, quella che smonta indica tre facce tra la folla, e una delle tre è la mia.",
+		"Un passaggio di consegne tra guardie, fatto a mezza voce: che cosa si è visto, chi va tenuto d'occhio. A metà un pollice si piega verso di me. Scelgo di non offendermi.",
+		"Mi capita sotto gli occhi il cambio di un posto di guardia. La sentinella fresca ascolta quella stanca, annuisce a ogni punto, poi mi guarda dritto in faccia come se fossi l'ultima voce dell'elenco.",
+	},
+	["ifo.npc_meet.w26.meet.003"] = {
+		"«Viandante», dice la guardia, come a tutti: al mercante, allo gnomo col carretto, a me. Una parola sola sotto cui archiviare il mondo intero, e risparmia un sacco di domande.",
+		"«Circolare, viandante.» Un attimo fa il venditore di pasticci che sta su quell'angolo da anni si è preso le stesse identiche parole. Da quell'elmo non escono favoritismi.",
+	},
+	["ifo.npc_meet.w26.meet.004"] = {
+		"Niente indicazioni, grazie. Cammino finché non aggrotti la fronte, poi giro.",
+		"È un cenno di saluto, o stai solo sistemando l'elmo? Lo prendo per un cenno.",
+	},
+	["ifo.npc_meet.w26.meet.005"] = {
+		"si sente chiedere dall'oste se intende legare la sua pietra a questa locanda, e aspetta mentre la risposta viene messa per iscritto come fosse un contratto d'affitto.",
+		"osserva l'oste annotare due parole in un libro tenuto sotto il banco: di chi è la pietra legata a questo focolare, e da quando. L'elenco è lungo, e scritto da più mani.",
+		"sente l'oste porre la vecchia domanda, se sarà questa la locanda che la sua pietra ricorderà, col tono di un impiegato che prende nota di un nome.",
+	},
+	["ifo.npc_meet.w26.meet.006"] = {
+		"osserva il pollice dell'oste scegliere al tatto la chiave giusta da un pesante anello di ferro, ognuna limata in modo un po' diverso, mentre l'altra mano continua a versare.",
+		"riceve una chiave che l'oste trova senza guardare, una fra una dozzina infilate su un grosso anello di ferro, ognuna riconoscibile da una tacca che il pollice conosce meglio dell'occhio.",
+	},
+	["ifo.npc_meet.w26.meet.007"] = {
+		"Dietro il banco c'è una cassa di cose lasciate dagli ospiti: un guanto, una pipa, uno stivale spaiato, un libro con dentro un nastro. Prima o poi vengono a riprendersi tutto, dice l'oste. Lo stivale è lì da un pezzo.",
+		"Sotto il banco c'è una scatola per quello che i viandanti dimenticano. L'oste la custodisce come il Vault of Ironforge custodisce l'oro: non si butta niente, non si chiede niente.",
+		"Un guanto, una pipa, mezza mappa, uno stivale. La scatola delle cose dimenticate dell'oste è più fornita di certe botteghe, e sorvegliata quasi con la stessa cura.",
+	},
+	["ifo.npc_meet.w26.meet.008"] = {
+		"Me la leghi qui, la pietra? Mi è toccato di peggio, e a prezzo più alto.",
+		"Scrivi il mio nome nel tuo libro. Se proprio qualcosa deve riportarmi da qualche parte, che sia un posto con lo stufato.",
+	},
+	["ifo.npc_meet.w26.meet.009"] = {
+		"rovescia sul banco del mercante uno zaino di cianfrusaglie e le guarda dividere in silenzio in due mucchi, uno dei quali molto più grande e chiaramente senza valore.",
+		"posa un fagotto di roba raccolta per strada, e il mercante la passa in rassegna con due dita, come si cernono le lenticchie per togliere i sassolini.",
+		"svuota per il mercante un sacco di oggetti spaiati; il mercante li smuove con la punta di una matita, ne compra tre e lascia il resto dov'è, come se potesse mordere.",
+	},
+	["ifo.npc_meet.w26.meet.010"] = {
+		"Il mercante rigira la mia cintura e ne legge l'usura come una pagina: sale qui, una bruciatura là, una fibbia piegata da qualcosa di pesante. Nessuna domanda, eppure il viaggio l'ho già raccontato tutto.",
+		"Consegnare la mia roba da riparare è come consegnare un diario. Il mercante passa il pollice su ogni graffio e annuisce, come se i graffi stessero facendo rapporto.",
+		"Ogni sbucciatura del mio equipaggiamento si guadagna un'occhiata e un grugnito del mercante. Non sapevo che i miei stivali avessero tanto da dire sul mio conto.",
+	},
+	["ifo.npc_meet.w26.meet.011"] = {
+		"si vede rigirare una fibbia dal mercante, inclinata verso la lampada finché sotto la fuliggine non spunta un minuscolo timbro dell'artefice; il mercante ci borbotta sopra, per approvazione o per compatimento.",
+		"guarda il mercante cercare il marchio dell'artefice sul suo equipaggiamento prima di fare qualunque cifra, trovarlo sotto una macchia di sporco e tirare su col naso, per nulla colpito da chi l'ha impresso.",
+	},
+	["ifo.npc_meet.w26.meet.012"] = {
+		"Quanto mi dai per questa roba? Con delicatezza. Ha avuto una vita dura.",
+		"Ti vendo tutto. Anche i pezzi di cui non so il nome.",
+	},
+	["ifo.npc_meet.w26.meet.013"] = {
+		"versa il compenso dell'istruttore in una cassetta di ferro che nessuno degna di uno sguardo; la lezione è già cominciata prima che le monete smettano di tintinnare.",
+		"lascia cadere il compenso nella cassetta di chi insegna, che non la guarda nemmeno: ha già gli occhi fissi sui suoi piedi.",
+		"conta il compenso, e l'istruttore lo indirizza con un gesto verso una cassetta sullo scaffale senza guardare, come un fabbro che scaccia una scintilla.",
+	},
+	["ifo.npc_meet.w26.meet.014"] = {
+		"L'istruttore sente che cosa chiedo e aggrotta la fronte. «Più avanti. Non è il momento, e ti insegnerebbe solo cattive abitudini.» Il peggio è che ci credo, parola per parola.",
+		"Una parte di quello che voglio mi viene negata, secca: troppo presto, mi dicono, e una lezione presa in anticipo si rapprende storta. Chi insegna lo dice come un muratore parla della malta.",
+		"Ho chiesto più di quanto io sia in grado di reggere. L'istruttore non ha riso, ed è stato peggio. Solo un lento cenno di diniego e una parola: più avanti.",
+	},
+	["ifo.npc_meet.w26.meet.015"] = {
+		"Mentre ci provo, l'istruttore tace. Neanche un suono. Il silenzio si allunga finché ci sento dentro il mio errore.",
+		"Da chi insegna, durante il tentativo, niente, nemmeno un grugnito. Un vecchio trucco, credo: lasciare l'allievo solo col silenzio, e lasciare che a correggerlo sia il silenzio.",
+	},
+	["ifo.npc_meet.w26.meet.016"] = {
+		"Quanto ci hai messo a imparare questo? Anzi, lascia stare. Non voglio saperlo.",
+		"Dimmi su cosa esercitarmi. Lo farò male finché non lo farò bene.",
+	},
+	["ifo.npc_meet.w26.meet.017"] = {
+		"ascolta una richiesta tanto liscia da essere stata chiaramente provata, finché chi chiede inciampa su un dettaglio e le parole studiate cedono il passo a quelle semplici.",
+		"sente un discorso limato fino all'ultima pausa, e poi l'unica parte che non lo era: un intoppo, un groppo in gola, e sotto la vera richiesta.",
+	},
+	["ifo.npc_meet.w26.meet.018"] = {
+		"Prima ancora di nominare il guaio, chi chiede mi squadra stivali, zaino e mani, per decidere se valga la pena raccontarmelo. Pare che io passi. Per poco.",
+		"Prima vengo {g:misurato|misurata}: equipaggiamento, cicatrici, lo stato degli stivali. Solo quando i conti tornano comincia la richiesta.",
+		"C'è dell'aritmetica in quello sguardo. Chi chiede mi sta pesando contro il problema, e la faccia dice che il risultato è in bilico.",
+	},
+	["ifo.npc_meet.w26.meet.019"] = {
+		"Chiunque chieda ha una ragione per non andarci. Qui è un ginocchio malandato, presentato con una piccola strofinata, come se fosse il ginocchio a dover chiedere scusa.",
+		"C'è sempre un motivo per cui chi chiede non può andare. La bottega, il ginocchio, il cugino. Qui è la bottega, con un'occhiata all'indietro, come se dovesse prendere fuoco appena lasciata sola.",
+	},
+	["ifo.npc_meet.w26.meet.020"] = {
+		"Ci andresti di persona, immagino, se non fosse per qualcosa. Non importa cosa. Ci vado io.",
+		"Fai con calma. Preferisco sentirla piano che due volte.",
+		"Qualunque cosa sia, è chiaro che te la porti dietro da un po'. Passala a me.",
+	},
+	["ifo.npc_meet.w26.meet.021"] = {
+		"aspetta che il banchiere mandi un commesso nel retro a prendere le sue cose, e ascolta i passi spingersi sorprendentemente lontano nella roccia prima di fermarsi.",
+		"sente gli stivali di un commesso allontanarsi nei sotterranei dietro il banco, avanti e avanti, poi una pausa, poi lo stesso lungo tragitto in senso inverso con una sola scatoletta.",
+		"resta al banco mentre i passi di un garzone si perdono nella pietra profonda alle spalle del banchiere, tanto lontano da far sembrare il caveau più grande della città che lo circonda.",
+	},
+	["ifo.npc_meet.w26.meet.022"] = {
+		"Il banchiere accenna, con voce piattissima, che nel caveau si può avere più spazio. Il prezzo arriva un attimo dopo, e la pausa tra le due cose è la frase più eloquente che abbia sentito da un pezzo.",
+		"C'è altro spazio disponibile, dice il banchiere, come si accennerebbe all'esistenza di una cura per un male che non sapevo di avere. Poi il costo. Ci penserò, dico, e il banchiere annota anche questo.",
+	},
+	["ifo.npc_meet.w26.meet.023"] = {
+		"aspetta che il banchiere temperi una penna d'oca con un coltellino, ne provi la punta sull'unghia del pollice e la rifili ancora una volta prima di scrivere una sola parola.",
+		"resta in attesa mentre il banchiere ricava una punta nuova da una penna, la alza verso la lampada e solo allora la intinge, come se il suo deposito meritasse un pennino fresco.",
+	},
+	["ifo.npc_meet.w26.meet.024"] = {
+		"Non serve contarlo due volte. Lo conterai due volte comunque, vero?",
+		"Un deposito, grazie. E se qualcuno chiede, il mio patrimonio lo tengo altrove.",
+		"Faccio in fretta. Vedo la fila alle mie spalle che invecchia.",
+	},
+	["ifo.npc_meet.w26.meet.025"] = {
+		"si fa da parte mentre un grifone si posa sul trespolo e il maestro dei grifoni slaccia le cinghie di chi lo cavalca, che scende con le gambe rigide e cammina per un tratto come un marinaio.",
+		"fa spazio mentre il maestro dei grifoni libera dalle cinghie chi è appena atterrato, ne stacca dalle redini le dita intorpidite una per una e porge un boccale senza dire niente.",
+	},
+	["ifo.npc_meet.w26.meet.026"] = {
+		"Ogni tanto il maestro dei grifoni si gira verso le sale lontane, in ascolto di qualcosa nello spiffero che arriva dal portone. Qualunque cosa dica, lo sanno prima le bestie dei viaggiatori.",
+		"Il maestro dei grifoni tiene mezzo orecchio sull'aria che entra dal portone, e da quella giudica come voleranno le bestie. Io non ci sento niente. I grifoni sì.",
+		"Prima di ogni volo il maestro dei grifoni dà un'occhiata alla bestia, e poi una più lunga al passaggio verso il portone, come a leggere l'umore della montagna là fuori.",
+	},
+	["ifo.npc_meet.w26.meet.027"] = {
+		"Una lavagna accanto al trespolo è coperta di gesso: segni in fila, alcuni cancellati, altri sottolineati due volte. Tutto il mestiere del maestro dei grifoni, tenuto in una calligrafia che nessun altro saprebbe leggere.",
+		"C'è una tavola accanto ai trespoli, fitta di tacche e di segni che indicano. Chi è partito e chi è atteso, credo. Una riga, sospetto, mette in fila i grifoni per caratteraccio.",
+	},
+	["ifo.npc_meet.w26.meet.028"] = {
+		"Conosce la strada meglio di me? Bene. Allora andremo d'accordo.",
+		"Io mi tengo forte. Tu digli di non fare il fanfarone.",
+		"Qualche consiglio? A parte tenere dentro i piedi e chiusa la bocca.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.001"] = {
+		"Le bestie sono irrequiete: a loro piace avere un passeggero. Dove si va?",
+		"Fatti avanti. Questo qui camminava avanti e indietro sul posatoio in attesa di una scusa per volare.",
+		"Selle controllate, cinghie nuove. Dimmi un posto dove sei già {g:stato|stata}, e ti ci portiamo.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.002"] = {
+		"Non badare ai sibili. È il loro modo di salutare. Il morso è per gli addii.",
+		"Tieni le dita dove il grifone le vede, e lontano dal becco. Allora, dove andiamo?",
+		"Se uno ti fissa, fissalo anche tu. Lo rispettano. Quasi sempre.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.003"] = {
+		"Attenzione al calore della forgia. A loro piace: gli tiene sciolte le ali. Dove sei {g:diretto|diretta}?",
+		"Accanto alla forgia c'è il posatoio più caldo dell'Alleanza. Le bestie lo sanno, e non se ne vorrebbero mai andare.",
+		"Brontolano quando lasciano il caldo della forgia, ma poi volano meglio. Scegli la meta.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.004"] = {
+		"Il posatoio è pronto. Scegli la tua strada nell'aria, e la percorreremo in volo.",
+		"Ogni rotta che teniamo ti è aperta. Pronunciane il nome.",
+	},
+	["ifo.npcd_flightmaster_open.w26.fopen.005"] = {
+		"Hai l'aria di chi preferirebbe non camminare. Scelta saggia. Controllo le cinghie e parti.",
+		"Piedi stanchi? Non c'è niente di male nel farsi portare per un po' da qualcosa con le ali.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.001"] = {
+		"Vai pure. Io resto su questo punto, se ti servo, e probabilmente anche se non ti servo.",
+		"Su, in marcia. Sai dove sto. Alla lettera.",
+		"Buon cammino. Sai dove trovarmi: esattamente qui.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.002"] = {
+		"Circola. Se qualcuno chiede, ero all'erta tutto il tempo.",
+		"Fila. E se passa il sergente, la mia schiena era più dritta di così.",
+		"Va' pure. Devo tornare a fissare quella colonna. Colonna molto sospetta.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.003"] = {
+		"Va' con la pace del re, e portala con onore oltre il portone.",
+		"La guardia ti ringrazia della cortesia. Che il cammino ti sia sicuro, sotto la montagna e oltre.",
+		"Va' in pace. Alle tue spalle, le sale restano sorvegliate.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.004"] = {
+		"Bada a te. Non è un ordine, solo un augurio.",
+		"Abbi cura di te, là fuori. Preferisco vederti rientrare che sentir parlare di te.",
+		"Riguardati. Il turno è lungo, e chi si ferma a parlare lo accorcia.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.005"] = {
+		"Attenzione alla rampa vicino al portone: l'hanno lucidata più stivali di quanti crederesti.",
+		"Esci? Abbottonati al portone. Qualunque cosa ci sia fuori, fa più freddo che qui dentro.",
+	},
+	["ifo.npcd_guard_bye.w26.gbye.006"] = {
+		"In cammino. Le lampade sono accese da un capo all'altro: seguile e andrà tutto bene.",
+		"Puoi andare. Resta dove ci sono le lampade e non ti perderai a lungo.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.001"] = {
+		"La banca e la casa d'aste stanno entrambe nel Commons. Le monete entrano in una ed escono dall'altra.",
+		"Ti serve il caveau o la casa d'aste? Nel Commons, tutti e due, a portata di voce.",
+		"Un letto e un boccale? La Stonefire Tavern, nel Commons. La senti prima di trovarne la porta.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.002"] = {
+		"Esercitazioni d'armi, o qualcuno che ti strilli addosso come si deve? La Hall of Arms, nel Military Ward.",
+		"Nel Military Ward si addestrano i combattenti; la Hall of Arms ne è la parte più rumorosa.",
+		"Armaioli e istruttori stanno nel Military Ward. Segui gli ordini urlati.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.003"] = {
+		"Sacerdoti, paladini e maghi stanno alla Hall of Mysteries, nel Mystic Ward. Quando ci arrivi, abbassa la voce.",
+		"Il Mystic Ward è il quartiere silenzioso. Lì sorge la Hall of Mysteries, e te ne accorgi dalle candele.",
+		"Servitori della Luce o studiosi dell'arcano? Prova alla Hall of Mysteries, nel Mystic Ward. E pulisciti gli stivali.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.004"] = {
+		"Il tram per Stormwind parte da Tinker Town. Cerca gli ingranaggi, e tieni le maniche lontane.",
+		"Il Deeprun Tram? A Tinker Town. Se lungo la strada qualcosa ti fischia dietro, è una macchina, non una persona. Di solito.",
+		"A Tinker Town trovi il tram e gli inventori. Vanno avanti tutti e due a vapore ed entusiasmo.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.005"] = {
+		"L'Explorers' League tiene libri e reperti nella Hall of Explorers. Lì qualunque studioso ti farà una testa così.",
+		"Il re tiene corte nell'High Seat. Vai con rispetto, e non toccare le alabarde delle guardie.",
+		"Mappe e pietre antiche? La Hall of Explorers. Corone e consiglio? L'High Seat. Non confonderli: sono permalosi tutti e due.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.006"] = {
+		"La Forlorn Cavern è dove le lampade si fanno rade. Ladri e stregoni sbrigano lì i loro affari, e li sbrigano in silenzio.",
+		"Cerchi la Forlorn Cavern? Segui le lampade finché non finiscono. Tra i ladri, tieni d'occhio la borsa.",
+		"Mestieri loschi, stregoni e ladri: quella è la Forlorn Cavern. Bada alla borsa e alle buone maniere.",
+	},
+	["ifo.npcd_guard_directions.w26.gdir.007"] = {
+		"Il maestro dei grifoni tiene il posatoio alla Great Forge, nel cuore della città. Le piume non le puoi mancare.",
+		"I voli partono dalla Great Forge. Trova il posatoio, trova il maestro di volo, e non dare da mangiare a niente che abbia il becco.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.001"] = {
+		"Fermati un attimo. Bene. Niente di male: mi piace solo vedere una faccia prima che mi passi davanti.",
+		"Tranquillità. Se ti fermi tu, mi fermo anch'io. Di cosa hai bisogno?",
+		"Hai una domanda negli occhi. Falla pure: sto qui apposta.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.002"] = {
+		"Otto ore su questa mattonella, e tu sei la prima persona che parla con me invece che col muro. Dimmi.",
+		"Parlare con una guardia di tua spontanea volontà? Quasi tutti tirano dritto, come se fossi una colonna con l'elmo.",
+		"Bada, non sono una statua. Le statue le spolverano più spesso, ma a rispondere ci penso io.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.003"] = {
+		"Per incarico del re custodisco questa sala. Di' chiaramente cosa ti occorre, e sarai {g:ascoltato|ascoltata}.",
+		"Sei sotto la pace del re, e io sono una delle mani che la reggono. Come posso aiutarti?",
+		"Sotto questa volta la legge del trono arriva in ogni angolo. Chiedi, e ti risponderò da suo servitore.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.004"] = {
+		"Stai di lato quando passano i carri. Allora, che c'è?",
+		"Esci dalla corsia dei carri, prima che qualcosa di pesante decida per te. Ecco. Parla.",
+		"Sei proprio dove girano i portatori. Vieni qui contro il muro e dimmi cosa cerchi.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.005"] = {
+		"Turno lungo, questo. Una voce che non urla per chiamare un fabbro è una gentilezza. Cosa posso fare?",
+		"Hai il passo di chi è stanco. Appoggiati alla colonna, se vuoi: non lo dico a nessuno. Che succede?",
+		"Non capita spesso che qualcuno si fermi a chiedermi qualcosa con garbo. Coraggio, parla.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.006"] = {
+		"Scuoti via la strada dagli stivali, prima di portartela per tutta la sala. Meglio. Cosa ti porta da me?",
+		"Hai ancora polvere nel cappuccio: qualcuno ha camminato parecchio. Ti serve qualcosa?",
+		"Mezza strada è entrata qui con i tuoi stivali. Pazienza: gli spazzini hanno bisogno di lavoro. Parla pure.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.007"] = {
+		"Ogni amico dell'Alleanza è un amico a questo posto di guardia. Chiedi ciò che ti serve.",
+		"L'Alleanza ha una sala in questa montagna, e tu ci sei dentro. Come può servirti la guardia?",
+		"Marci sotto le nostre stesse bandiere. La guardia è a tua disposizione: che cosa ti serve?",
+	},
+	["ifo.npcd_guard_open.w26.gopen.008"] = {
+		"Parla forte. Tra mantici e incudini, sono anni che leggo le labbra.",
+		"Più forte, per favore. Le mie orecchie funzionano, ma la sala si mangia una parola su due.",
+		"Se vuoi farti sentire, avvicinati. La forgia copre la voce di chiunque, anche la mia.",
+	},
+	["ifo.npcd_guard_open.w26.gopen.009"] = {
+		"Questo posto ha una guardia da prima che scavassero la galleria del tram. Adesso tocca a me. Che ti occorre?",
+		"Su questo punto c'è una guardia da più tempo di quanto chiunque ricordi. Ora sono io: chiedi pure.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.001"] = {
+		"Vai, vai. La tua panca ti dimenticherà entro cena, io no.",
+		"Stammi bene. Dirò ai clienti fissi che li hai salutati; faranno finta di essersene accorti.",
+		"Occhio al gradino, uscendo. Entrando lo vedono tutti, uscendo se lo scordano.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.002"] = {
+		"Ovunque tu stia andando, quando avrai finito c'è una stanza che ti aspetta.",
+		"Vai, allora. E se il mondo là fuori ti tratta male, sai dov'è la porta della cucina.",
+		"Abbi cura di te. Una taverna vale quanto la gente che ci torna.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.003"] = {
+		"Te ne vai di già? La birra non si beve da sola. Va bene, ci penseranno i clienti fissi.",
+		"E vai, allora. Verserò la tua parte a qualcuno che resta.",
+		"Addio. La tua sedia l'hanno già presa: questa gente non spreca un posto.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.004"] = {
+		"Va' con il pane nella sacca e la buona parola della casa alle spalle.",
+		"Che tu possa trovare un tetto solido come questo, ovunque dormirai.",
+		"La casa ti augura una strada sicura e, in fondo, un pavimento asciutto.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.005"] = {
+		"Terrò accesa ancora un po' la lampada nell'angolo, nel caso tu abbia dimenticato qualcosa.",
+		"Se hai lasciato qualcosa, lo troverai sulla mensola vicino alla porta, come per tutti.",
+	},
+	["ifo.npcd_innkeeper_bye.w26.ibye.006"] = {
+		"Vai a combattere per l'Alleanza, o vai e basta? Comunque sia, torna {g:tutto|tutta} d'un pezzo.",
+		"Porta i miei saluti all'Alleanza, ovunque tu la trovi. E torna con qualche storia.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.001"] = {
+		"C'è stato un botto a Tinker Town: l'ho sentito sopra i canti. Pare che nessuno si sia fatto male, ma qualche sopracciglio ci metterà un po' a ricrescere.",
+		"Un'ora fa è saltato qualcosa a Tinker Town. Gli inventori sono venuti a brindare. Mi dicono che ha funzionato.",
+		"Gli inventori hanno fatto esplodere qualcosa di rumoroso. Uno si è seduto a quel tavolo e me l'ha spiegato per filo e per segno. Ho capito la parola «oops».",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.002"] = {
+		"All'Explorers' League hanno consegnato una cassa di pietre, e due studiosi sono quasi venuti alle mani per stabilire se una sia una tavoletta o uno scalino.",
+		"Notizie dalla Hall of Explorers: è arrivato un nuovo reperto, imballato nella paglia. Non l'hanno fatto vedere a nessuno, quindi ne parlano tutti.",
+		"Uno studioso della League ha bevuto qui fino alla chiusura, borbottando di un'incisione che nessuno sa leggere. Ha pagato tutto, perciò non ho discusso.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.003"] = {
+		"Uno degli apprendisti si è appisolato contro un muro caldo vicino alla Great Forge. Il maestro l'ha lasciato dormire, poi gli ha fatto cadere un martello accanto all'orecchio.",
+		"Pettegolezzi dalla forgia: un apprendista si è addormentato in piedi al mantice. E intanto continuava a pompare. Lo chiamano talento.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.004"] = {
+		"Si racconta che il re abbia assaggiato una birra nuova all'High Seat senza dire una parola. Tutti i birrai della città la prendono per una lode.",
+		"Gira voce che una botte sia salita alla tavola del re e sia tornata vuota, senza un biglietto. Da allora i birrai discutono su cosa voglia dire.",
+		"Un birraio giura che il re ha finito tutto l'assaggio. Un rivale giura che l'ha finito per cortesia. Bevono tutti e due qui, ai capi opposti della sala.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.005"] = {
+		"I sacerdoti della Hall of Mysteries ci hanno mandato a dire di cantare un po' più piano. L'abbiamo fatto, per quasi un'intera canzone.",
+		"È passato un paladino a chiedere, con molto garbo, se i canti potessero finire per quando cambiano le candele nel Mystic Ward. Ci stiamo pensando.",
+	},
+	["ifo.npcd_innkeeper_news.w26.inews.006"] = {
+		"Il tram si è fermato per un po' a metà galleria. I passeggeri sono usciti giurando che la prossima volta andranno a piedi. Nessuno lo farà.",
+		"Un ariete non voleva saperne di scendere dal tram, da questa parte. Ci sono volute quattro guardie e una carota.",
+		"Dicono che gli inventori abbiano sistemato un cigolio del tram. Adesso fischia, e gli habitué rimpiangono il cigolio.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.001"] = {
+		"C'è un tavolo d'angolo che nessuno ha preso e una pagnotta appena sfornata. Ti interessa l'uno o l'altra?",
+		"Il pane è caldo, le panche sono sgombre e la botte in fondo l'abbiamo spillata nemmeno un'ora fa. Siediti dove vuoi.",
+		"Sete, appetito o solo piedi indolenziti? Penso io a tutte e tre le cose.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.002"] = {
+		"Siediti, siediti. Quel baccano non è una rissa, è una canzone. Si capisce perché nessuno sanguina.",
+		"Non badare a quelli che cantano in fondo. Festeggiano qualcosa. Hanno dimenticato cosa.",
+		"Lascia perdere il tavolo in fondo: un'ora fa hanno perso una discussione con una botte, e ci tengono ancora il muso.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.003"] = {
+		"Posa lo zaino. Qualunque cosa ci sia là fuori, può aspettare dall'altra parte della mia porta.",
+		"La strada lasciala sulla soglia. Qui dentro il peggio che ti può capitare è una cena fredda, e io non ne servo.",
+		"Entra davvero, che resti sulla porta. In questa sala nessuno vuole da te altro che compagnia.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.004"] = {
+		"Indovino: una stanza, un catino d'acqua calda e una porta con la chiave. Ho tutto.",
+		"Un letto con una coperta spessa e un muro tra te e i cantanti. Ecco cosa sembra che ti serva.",
+		"Vuoi una stanza. Chiunque cammini così vuole una stanza. Vieni, te ne trovo una tranquilla.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.005"] = {
+		"Colori dell'Alleanza, eh? Allora il primo boccale te lo versa la casa, con un cenno.",
+		"I soldati dell'Alleanza bevono in questa sala tutto l'anno. Un amico in più ci sta sempre.",
+		"Sulla panca c'è sempre posto per chi porta quei colori. Siediti con gli altri.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.006"] = {
+		"La casa della Stonefire ti apre le porte. Riposa, mangia, e resta sotto il suo tetto quanto ti serve.",
+		"Il diritto dell'ospite vale sotto questo tetto quanto la legge del re fuori dalla porta. Sii {g:benvenuto|benvenuta}.",
+		"Chi varca quella soglia in pace è ospite della casa. È la regola più vecchia della taverna, e io la rispetto.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.007"] = {
+		"Prima che tu lo chieda: sì, lo stufato è di montone, e no, non ti dico di quale.",
+		"Se senti odore di formaggio, è voluto. Siediti lo stesso.",
+		"La polenta è così densa che il cucchiaio ci sta dritto. Ho avuto lamentele, perlopiù dai cucchiai.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.008"] = {
+		"Lampada pulita, stanza arieggiata, e ho appena cacciato l'ubriaco dalla tua sedia. Siediti.",
+		"Tengo sempre una panca vuota per chi entra con quella faccia. Adesso è tua.",
+		"Attenzione al gradino, fa inciampare tutti. Su, siediti e dimmi cosa prendi.",
+	},
+	["ifo.npcd_innkeeper_open.w26.iopen.009"] = {
+		"Hai le mani rigide. Vieni vicino alla cucina: è il posto più caldo della sala.",
+		"Vai vicino ai forni, e lascia che quelle dita tornino a funzionare come si deve.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.001"] = {
+		"È stato un piacere. Torna prima che venda il resto a qualcuno di meno simpatico.",
+		"Buon affare. Torna quando avrai lo zaino leggero e la borsa pesante.",
+		"Buona strada. E se qualcosa che ti ho venduto si rompe, riportamelo, e ci stupiremo tutti e due.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.002"] = {
+		"Vai pure. Farò finta che la trattativa sia stata combattuta.",
+		"Arrivederci. Hai tirato sul prezzo, e io te l'ho lasciato credere.",
+		"Vai, allora. Racconta in giro che la mia generosità mi rovinerà. Non ti crederanno, ma fa bene agli affari.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.003"] = {
+		"Un affare ben fatto è un patto ben custodito. Buon cammino.",
+		"Va' con il mio grazie e con buona merce. Dovrebbero durare tutti e due.",
+		"Che la borsa ti resti piena e le cuciture tengano. Ti saluto.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.004"] = {
+		"Tratta bene quell'attrezzatura e lei tratterà bene te. Strada sicura.",
+		"Torna senza un graffio, d'accordo? I clienti che tornano così sono i miei preferiti.",
+		"Puoi andare. Terrò d'occhio quello che potrebbe servirti la prossima volta.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.005"] = {
+		"Buoni affari a chi sta con l'Alleanza. Qualunque cosa affronterai là fuori, affrontala ben {g:equipaggiato|equipaggiata}.",
+		"Va' bene così. Ogni fibbia che vendo all'Alleanza è una fibbia contro i suoi nemici.",
+	},
+	["ifo.npcd_merchant_bye.w26.mbye.006"] = {
+		"Ecco fatto. La prossima volta porta una sacca più grande.",
+		"Ecco, tutto incartato. Fai piano sulle scale, con quello.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.001"] = {
+		"Guerra di offerte alla casa d'aste per un vecchio elmo ammaccato, figurati. Due offerenti, un elmo, e nessuno dei due dice perché.",
+		"Movimento alla casa d'aste: qualcuno ha messo in vendita una cassa senza etichetta, e mezzo Commons ha offerto per pura curiosità.",
+		"Alla casa d'aste raccontano che qualcuno compra ogni scrigno chiuso messo in vendita. Nessuno sa chi, e gli impiegati impazziscono.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.002"] = {
+		"Il carbone arriva in ritardo. I fabbri della Great Forge dicono che se la cavano, ma lo dicono più forte del solito.",
+		"Mezza città sta rattoppando i mantici, e io il cuoio sugli scaffali non riesco a tenerlo.",
+		"Questo mese le forge hanno fame di carbone di legna. Chi ha un carro e una schiena robusta potrebbe fare di peggio che trasportarlo.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.003"] = {
+		"L'Explorers' League mi ha comprato tutte le pale. Non ha detto dove scavano. Non lo dicono mai.",
+		"Quelli della League sono venuti a comprare corde e olio per lampade a barili. C'è qualcosa di grosso nelle Badlands, secondo me, ma nessuno me l'ha chiesto.",
+		"Gli studiosi della Hall of Explorers comprano pennelli. Piccoli, morbidi. Una roccia non la spolveri così piano, a meno che tu non pensi che sia qualcosa di più.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.004"] = {
+		"Gli inventori hanno comprato ogni rotolo di filo di rame del Commons. Qualunque cosa stiano costruendo, è lunga.",
+		"Il filo di rame scarseggia. Se l'è preso tutto Tinker Town, e se chiedi a che serve, ti fanno uno schema.",
+	},
+	["ifo.npcd_merchant_news.w26.mnews.005"] = {
+		"Un carro di formaggi da Kharanos si è rovesciato nell'atrio del portone. Le guardie hanno pulito molto lentamente, e molto a fondo.",
+		"Da Kharanos è arrivato più formaggio di quanto ne avesse ordinato chiunque. Ogni banco del Commons ne ha l'odore, compreso il mio.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.001"] = {
+		"Guarda quanto vuoi. Faccio pagare solo quello che ti porti via.",
+		"Curiosare non costa niente, contrattare è gradito, e andartene a mani vuote è permesso, anche se sospirerò.",
+		"Dai pure un'occhiata. Se sul banco manca qualcosa, chiedi: ce n'è dell'altro nel retro.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.002"] = {
+		"Attenzione a quello, pesa più di quanto sembra. Qui dentro pesa tutto. È una questione d'orgoglio.",
+		"Prendilo pure in mano. Con due mani, però: l'ultimo cliente ne ha usata una sola e ce ne siamo pentiti in due.",
+		"Su, sentine il peso. Sui miei scaffali niente traballa e niente si piega.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.003"] = {
+		"Di ritorno da qualche posto o in partenza per un altro? In tutti e due i casi, ho quello che ti servirà.",
+		"Hai l'aria di chi ha della strada davanti. Vediamo di non farti partire senza il necessario.",
+		"Che tu arrivi o che tu parta, il banco è lo stesso. Dimmi cosa ti manca.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.004"] = {
+		"Commerciare bene è un'antica usanza, sotto questa montagna. Vieni, onoriamola.",
+		"Il mio banco, la mia parola, la mia merce. Tutte e tre sono solide. Che cosa cerchi?",
+		"Un prezzo giusto e una stretta di mano decisa: in questa città gli affari si fanno così. Cominciamo?",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.005"] = {
+		"Chiudi la tenda dietro di te, per favore. Tiene fuori le martellate e dentro i prezzi.",
+		"Ah, qualcuno che compra, non un corriere. Il corriere è passato tre volte a chiedere di qualcuno che non sono io.",
+		"Entra prima che entri lo spiffero. Lo spiffero non compra mai niente.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.006"] = {
+		"Prenditi il tuo tempo. Mi è passata davanti tanta gente rumorosa; chi compra in silenzio è un riposo anche per me.",
+		"Nessuna fretta. Appoggiati al banco e guardati intorno. Io resto qui mentre decidi.",
+		"Sistemo lo stoppino della lampada, così vedi bene le cuciture. La buona merce merita una buona occhiata.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.007"] = {
+		"Questo banco l'hanno consumato tre generazioni di gomiti. Aggiungi il tuo.",
+		"La pietra di questo banco è più vecchia di tutta la mia merce, e la mia merce non è giovane. Cosa ti faccio vedere?",
+		"Appoggiati pure, lo fanno tutti. Quella conca nel banco l'hanno scavata cento anni di clienti.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.008"] = {
+		"Vendi, compri o scambi una storia? Tratto tutte e tre le cose, ma solo due mi pagano l'affitto.",
+		"Hai qualcosa da vendere? Compro come vendo: con onestà, in tutti e due i casi.",
+	},
+	["ifo.npcd_merchant_open.w26.mopen.009"] = {
+		"Eccoti! Non che ti aspettassi, ma speravo che qualcuno venisse a salvarmi dallo spolverare.",
+		"Bene, una faccia. Stavo parlando con gli scaffali, e sono una pessima compagnia.",
+		"Salve! Occhio alle casse per terra: la consegna è arrivata in anticipo e gli scaffali sono ancora pieni.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.001"] = {
+		"Olio per lampade, stoppini, candele di sego. Sotto una montagna, la luce è la prima cosa che finisce.",
+		"Candele a dozzine, e vetri da lanterna che non si crepano col calore. Non immagini quanti si dimenticano della luce.",
+		"Olio per lampade, tubi di ricambio, esca nelle scatolette. Tutto per tenere il buio al suo posto.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.002"] = {
+		"Formaggio stagionato, salsiccia affumicata, pane nero che dura settimane. Cibo che viaggia e non si lamenta.",
+		"Gallette d'avena, montone essiccato e un vasetto di senape che ti sveglia meglio di qualsiasi campana.",
+		"Pane da viaggio, carne salata, uno spicchio di formaggio chiuso nella cera. Riempi lo zaino e non pensare più a cucinare.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.003"] = {
+		"Lime, tenaglie, coti, qualche scalpello di buona tempra. Attrezzi che dureranno più della tua pazienza.",
+		"Martelli, picconi, un mazzuolo per quando il martello è troppo. Qualunque mestiere tu faccia, su questo tavolo c'è qualcosa adatto alla tua mano.",
+		"Aghi, filo, lesine da cuoio e una dozzina di fibbie diverse. Roba da rammendo, soprattutto. Il mondo strappa tutto.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.004"] = {
+		"Zaini a doppia cucitura, borselli che si chiudono bene, una cintura che non cede alla fibbia. Porti di più, perdi di meno.",
+		"Bisacce, borsellini, un forziere se hai le braccia per portarlo. Tutto quello che serve per tenersi le cose.",
+	},
+	["ifo.npcd_merchant_wares.w26.mwares.005"] = {
+		"Fondente, carbone a sacchi, un crogiolo o due. Se lavori il metallo, su quello scaffale trovi il necessario.",
+		"Roba da fonderia, soprattutto: fondente, carbone, sabbia per gli stampi. Le forge la consumano più in fretta di quanto riesca a rifornirmi.",
+	},
+	["ifo.npcd_trainer_open.w26.topen.001"] = {
+		"Si lavora? Bene. Fammi vedere cosa hai conservato e cosa ti è sfuggito.",
+		"Vieni. Vediamo cosa ti ha insegnato la strada, e cosa ti ha insegnato male.",
+		"Prima le lezioni, poi le chiacchiere. Che cosa vuoi imparare?",
+	},
+	["ifo.npcd_trainer_open.w26.topen.002"] = {
+		"Ah, qualcuno che viene di sua volontà. Raro. Di solito me li mandano.",
+		"O sei in anticipo tu, o sono in ritardo io. Comunque sia, non sprechiamo la sala.",
+		"Ho insegnato a gente con la testa più dura di questa montagna. Te la caverai.",
+	},
+	["ifo.npcd_trainer_open.w26.topen.003"] = {
+		"Ciò che so mi è stato consegnato da chi è venuto prima. Lo consegnerò a te, se lo prenderai con cura.",
+		"Sapere custodito è sapere sprecato. Siediti, e passiamone un po' di mano in mano.",
+		"Ogni maestro di questa città ha un debito con uno più vecchio. Io pago il mio passandolo avanti. Partiamo?",
+	},
+	["ifo.npcd_trainer_open.w26.topen.004"] = {
+		"Hai l'aria stanca. Bene: chi è stanco ascolta. Prima siediti un momento.",
+		"Lascia andare le spalle. Nessuno impara niente con i muscoli contratti. Ecco. Adesso sì.",
+	},
+	["ifo.npcd_trainer_open.w26.topen.005"] = {
+		"Non badare al rumore della sala, parlerò forte. Cosa ti serve da me?",
+		"Al lavoro, allora. Dimmi cosa vuoi imparare e ti dirò quanta fatica ci vorrà.",
+	},
+	["ifo.pray.w26.pray.001"] = {
+		"Pietra della montagna, più antica di ogni martello che ti ha dato forma: sopporta ancora una piccola vita nelle tue sale.",
+		"Roccia profonda, eri qui prima che il primo scalpello ti toccasse. Resta salda ancora un poco.",
+		"Vecchia pietra, tagliata e scolpita e ancora intera: prestamene un po'.",
+	},
+	["ifo.pray.w26.pray.002"] = {
+		"Fuoco delle forge, tu non dormi mai. Veglia su chi non riesce a restare sveglio.",
+		"Ciò che vive nel fuoco della forgia: brucia via il dubbio da me, e lascia il resto.",
+		"Fiamma che ammorbidisci il ferro, ammorbidisci un poco ciò che in me si è indurito.",
+	},
+	["ifo.pray.w26.pray.003"] = {
+		"Qualunque cosa ascolti nei luoghi profondi: gli gnomi hanno perso la loro città per il buio di sotto. Restituiscigliela.",
+		"Per Gnomeregan, e per tutti quelli che non sono riusciti a uscirne: che il profondo sia mite con loro.",
+		"Tu che ascolti le preghiere sotto la terra, ascoltane una per gli esuli di Tinker Town.",
+	},
+	["ifo.pray.w26.pray.004"] = {
+		"Luce, veglia sulle sale di Khaz Modan e sulle mani che tengono accese le forge.",
+		"Sacra Luce, sii nel martello e nell'incudine, e in chiunque stia tra i due.",
+		"Luce nella montagna e tutt'intorno: che le incudini di Ironforge suonino per la pace quanto per la guerra.",
+	},
+	["ifo.pray.w26.pray.005"] = {
+		"Per i clan che si spezzarono nella Guerra dei Tre Martelli: che la pietra ricordi che un tempo erano uno.",
+		"Qualunque cosa ascolti quaggiù: un tempo tre clan di nani si combatterono tra loro. Che resti una volta sola.",
+	},
+	["ifo.pray.w26.pray.006"] = {
+		"Luoghi profondi, custodite chi è sulle strade di Dun Morogh, e riportatelo al caldo.",
+		"Chiunque ascolti una parola sommessa dentro una montagna: veglia sul portone, e su chi è ancora dall'altra parte.",
+	},
+	["ifo.pray.w26.pray.007"] = {
+		"Se i Titani hanno davvero plasmato i nani dalla pietra, come dice l'Explorers' League, che un po' di quella pazienza arrivi a me.",
+		"Artefici del profondo, chiunque foste: dicono che abbiate plasmato un popolo dalla pietra. Rendete più salda anche la mia mano.",
+	},
+	["ifo.pray.w26.pray.008"] = {
+		"Tu che vegli sulle incudini: conserva intere le dita dei fabbri, e limpidi i loro occhi.",
+		"Ciò che protegge le mani della forgia, le protegga bene. Questa intera città è fatta da loro.",
+	},
+	["ifo.reputation_change.w26.standing.001"] = {
+		"Qualcuno ha di me un'opinione migliore di prima. In una città che conserva rancori e debiti per secoli, un nome che sale è poca cosa. Lo terrò come un buon attrezzo: oliato, e a portata di mano.",
+		"Un po' più di benevolenza, da qualche parte. I nani intorno a me misurano la fiducia in generazioni; la mia è salita di qualche giorno. La prendo comunque.",
+		"Più {g:stimato|stimata}, adesso. In queste sale nessuno gira la testa, e ne sono {g:contento|contenta}: le buone notizie, come il buon ferro, devono raffreddarsi piano.",
+	},
+	["ifo.reputation_change.w26.standing.002"] = {
+		"cammina con un passo appena più pesante e sicuro, come chi si è appena visto scrivere il nome in un registro con l'inchiostro buono.",
+		"alza il mento di un soffio tra i passanti, anche se nelle sale non è cambiato niente, se non il peso del suo nome.",
+		"allarga le spalle nella calca, come se un conto tenuto chissà dove si fosse appena chiuso a suo favore.",
+	},
+	["ifo.reputation_change.w26.standing.003"] = {
+		"Il mio buon nome è salito. Ci brinderei sopra, ma in questa città si brinda comunque. Chi se ne accorgerebbe?",
+		"Qualcuno là fuori si fida un po' di più di me. Cerchiamo di non prendere l'abitudine di deluderlo.",
+	},
+	["ifo.reputation_change.w26.standing.004"] = {
+		"Un po' meno {g:stimato|stimata}, da qualche parte. In una città che scrive i rancori nei libri di storia lo sento più di quanto vorrei: un segno in un registro che non leggerò mai.",
+		"La mia reputazione è scivolata. I minatori dicono che un buon nome è come un filone: lento da trovare, svelto ad allagarsi. Toccherà mettersi a sgottare.",
+		"Più in basso nella stima di qualcuno. Le sale sono calde come sempre; sono io ad essermi {g:raffreddato|raffreddata} di un grado.",
+	},
+	["ifo.reputation_change.w26.standing.005"] = {
+		"Meno {g:gradito|gradita} da qualche parte. Pazienza. Questa città non si è mai fidata di nessuno senza averlo tenuto d'occhio per vent'anni.",
+		"Sono {g:sceso|scesa} nella stima di qualcuno. Sopravvivrò. I nani hanno serbato rancore a gente migliore di me.",
+	},
+	["ifo.rest_enter.w26.easing.001"] = {
+		"Ho tenuto la mascella serrata per ore. Lo so solo perché adesso ha mollato.",
+		"Qualcosa mi si sblocca nella mascella, e capisco di aver stretto i denti per tutto l'ultimo tratto.",
+		"I denti si staccano. Non avevo notato che fossero rimasti serrati per tutto questo tempo.",
+	},
+	["ifo.rest_enter.w26.easing.002"] = {
+		"fa ruotare una caviglia e poi l'altra, ascoltando le articolazioni scricchiolare, con una smorfia molto simile al piacere.",
+		"gira una caviglia e poi l'altra finché non schioccano, con un'espressione che potrebbe voler dire tutto e il contrario.",
+		"muove piano le caviglie in tondo, fa una smorfia, e poi sorride della smorfia.",
+	},
+	["ifo.rest_enter.w26.easing.003"] = {
+		"La prima cosa a mollare è l'ascolto. Poi le spalle. Le mani per ultime: credono sempre che serviranno un'altra volta.",
+		"Le orecchie cedono prima di tutto il resto, poi il collo. Le mani resistono più a lungo, ancora mezze chiuse, ancora in attesa di essere chiamate.",
+		"Va con un ordine preciso: orecchie, spalle, schiena, e le mani in fondo, controvoglia, come sentinelle a cui nessuno ha detto che il turno è finito.",
+	},
+	["ifo.rest_enter.w26.easing.004"] = {
+		"Buffo come il corpo aspetti il permesso prima di ammettere quanto è stanco. Mura così spesse valgono come permesso.",
+		"La stanchezza c'era da sempre, credo. Ha solo avuto la creanza di aspettare che fossi al sicuro.",
+		"Strano. Là fuori stavo benissimo. Sotto tutta questa roccia le gambe si sono ricordate di colpo ogni singolo passo.",
+	},
+	["ifo.rest_enter.w26.easing.005"] = {
+		"Ogni articolazione che ho sta presentando un reclamo. Qui dentro, forse, qualcuno finalmente li ascolterà.",
+		"Le mie ginocchia si sono riunite in consiglio e hanno votato contro lo stare in piedi. Tendo a rispettare il voto.",
+		"Datemi un quarto d'ora e torno a essere una persona. Mezz'ora, se qualcuno tiene il conto.",
+	},
+	["ifo.rest_enter.w26.easing.006"] = {
+		"Ironforge è il posto più rumoroso che conosca, eppure qui le orecchie smettono di fischiarmi. È un altro rumore. Nessuno ci vuole ammazzare nessuno.",
+		"Tutto questo martellare, e il fischio nelle orecchie finalmente si spegne. È un baccano onesto: non vuole niente da me.",
+	},
+	["ifo.rest_enter.w26.easing.007"] = {
+		"allenta la cintura di un buco, poi di un altro, e si lascia sfuggire un grugnito di soddisfazione profondissima.",
+		"allarga la cintura di due buchi e si appoggia indietro con l'aria di chi ha appena firmato un trattato di pace.",
+	},
+	["ifo.rest_enter.w26.easing.008"] = {
+		"Le mani mi tremano un poco, adesso che possono farlo. Sono rimaste ferme finché è servito.",
+		"Un tremito nelle dita, in ritardo, come arriva sempre quando ormai si è al sicuro.",
+		"Aspettano che sia finita, le mani, prima di tremare. Le lascio fare. Se lo sono guadagnato.",
+	},
+	["ifo.rest_enter.w26.easing.009"] = {
+		"si massaggia la nuca con una mano, gli occhi socchiusi, mentre intorno la città bada ai fatti suoi.",
+		"affonda il pollice in un nodo alla base del cranio e ce lo tiene finché non cede, lo sguardo lontano.",
+		"lavora con dita lente su un collo indurito, la testa china, lasciando scorrere il rumore delle sale senza sentirlo.",
+	},
+	["ifo.rest_enter.w26.easing.010"] = {
+		"Le dita restano un po' chiuse intorno al niente, ancora a forma di presa. Piano piano dimenticano cosa stringevano.",
+		"Aprire la mano fino in fondo richiede più tempo del dovuto. È stata un pugno, o quasi, troppo a lungo.",
+	},
+	["ifo.rest_enter.w26.easing.011"] = {
+		"stende le braccia in alto finché qualcosa nella schiena non scricchiola come legna secca, e resta così ben più a lungo di quanto la dignità permetta.",
+		"si allunga verso l'alto, sempre più su, finché la schiena non fa una serie di piccoli schiocchi, poi si affloscia con un grugnito che fa voltare due teste di nani.",
+	},
+	["ifo.rest_enter.w26.easing.012"] = {
+		"Il peso se ne va a strati. Prima lo zaino, poi la vigilanza, poi qualcosa più sotto a cui non so dare un nome.",
+		"Lo zaino, poi i guanti, poi il modo guardingo di stare in piedi. L'ultimo strato non si toglie con le mani. Si assottiglia e basta.",
+	},
+	["ifo.rest_enter.w26.easing.013"] = {
+		"Siediti, mi dice ogni parte del corpo. Per una volta do retta.",
+		"Questo posto va bene. Qualsiasi posto va bene. Basta un punto dove smettere di tenermi su.",
+	},
+	["ifo.rest_enter.w26.easing.014"] = {
+		"Le dita dei piedi hanno tenuto il conto di tutto quello che ho chiesto loro. Adesso vogliono la lettura pubblica, una lagnanza a testa.",
+		"Dieci dita, dieci lamentele. Le ascolterò tutte, in ordine, senza respingerne nessuna.",
+	},
+	["ifo.rest_enter.w26.easing.015"] = {
+		"si siede su una sporgenza di pietra con l'idea di restarci un attimo, e l'attimo si allunga, e si allunga, come se la sporgenza {g:lo|la} stesse aspettando.",
+		"si lascia andare su un ripiano di roccia scolpita per un minuto appena, e senza dire niente lascia che il minuto diventi qualcos'altro.",
+	},
+	["ifo.rest_enter.w26.easing.016"] = {
+		"È la pietra della mia gente. Non devo sforzarmi di riposare, qui: mi succede, che lo voglia o no.",
+		"Fra i miei, sotto la mia roccia, la stanchezza mi esce di dosso come il calore da un lingotto messo a raffreddare. Non si può affrettarla, e nemmeno fermarla.",
+	},
+	["ifo.rest_enter.w26.easing.017"] = {
+		"chiude gli occhi per un lento conto fino a dieci, poi li riapre, appena {g:sorpreso|sorpresa} di scoprire che non è cambiato proprio niente.",
+		"chiude un momento gli occhi sul viavai della sala, e quando li riapre il viso ha perso qualcuna delle sue linee dure.",
+	},
+	["ifo.rest_enter.w26.easing.018"] = {
+		"La schiena ha cominciato a scricchiolare come un fuoco che si assesta. Non fateci caso. È buon segno.",
+		"Tutto quello che era contratto si sta sciogliendo. Non è un bello spettacolo, ma si sente dall'altra parte della sala.",
+	},
+	["ifo.rest_enter.w26.hearthside.001"] = {
+		"Qui il caldo non viene da un solo fuoco. Esce dalla pietra da ogni lato, e non resta una metà di me al gelo.",
+		"Al fuoco di un bivacco un fianco arrostisce e l'altro gela. A Ironforge il tepore arriva da tutte le parti insieme, e nessuno deve girarsi come uno spiedo.",
+		"Le sale restituiscono calore da ogni direzione. Non c'è niente verso cui girarsi, e niente da cui voltarsi.",
+	},
+	["ifo.rest_enter.w26.hearthside.002"] = {
+		"tende le mani verso un braciere, le gira, poi le rigira, dorandole per bene come pane sulla piastra.",
+		"si scalda i palmi a un braciere, poi il dorso, poi di nuovo i palmi, con la pazienza di chi abbrustolisce il pane.",
+	},
+	["ifo.rest_enter.w26.hearthside.003"] = {
+		"La Stonefire per il chiasso, la forgia per il caldo, una scala tranquilla per nessuno dei due. Ironforge ha un riposo per ogni umore. Sto ancora capendo qual è il mio.",
+		"Potrei andare a fare una voce in più nella taverna. Oppure trovarmi una nicchia nella roccia e lasciare che la taverna sia un rumore lontano. Sono riposo tutti e due; guardano solo da parti diverse.",
+		"Taverna o angolo tranquillo. È un pezzo che resto davanti a quel bivio, e il restarci comincia già a sembrare riposo.",
+	},
+	["ifo.rest_enter.w26.hearthside.004"] = {
+		"Una sedia, un boccale, e per un'ora nessuno che mi chieda niente. Il piano è tutto qui.",
+		"Un boccale. Una sedia. Un'ora senza che nessuno abbia bisogno di me. Ho avuto ambizioni più grandi, mai migliori.",
+		"Voglio solo una sedia che non traballi e un boccale che non si svuoti. Una delle due è facile.",
+	},
+	["ifo.rest_enter.w26.hearthside.005"] = {
+		"stringe con tutte e due le mani un boccale di peltro e non beve, lo tiene soltanto, come se il punto fosse tutto nel tepore.",
+		"tiene a lungo un boccale fra le mani senza portarlo alle labbra, lasciando che il peltro caldo sciolga le dita intirizzite.",
+	},
+	["ifo.rest_enter.w26.hearthside.006"] = {
+		"Il caldo trova il freddo che ho addosso nell'ordine in cui è entrato: prima le dita, poi le orecchie, poi quel ginocchio che si lamenta da sempre.",
+		"Si sgelano prima le mani, poi la punta delle orecchie, e per ultimo il ginocchio che brontola da leghe intere. Il calore conosce la strada.",
+	},
+	["ifo.rest_enter.w26.hearthside.007"] = {
+		"Al caldo i miei vestiti tornano ad avere il loro odore: cuoio, lana, un filo di fumo di chissà quale fuoco lontano.",
+		"Tutto quello che ho addosso comincia a cedere i suoi odori al calore. Cuoio. Lana umida. Il ricordo del bivacco di qualcun altro.",
+	},
+	["ifo.rest_enter.w26.hearthside.008"] = {
+		"apre e chiude le dita rigide accanto a una lanterna, una mano e poi l'altra, finché non accettano di piegarsi fino in fondo.",
+		"flette piano le dita intorpidite vicino a una lanterna, convincendo una nocca dopo l'altra a tornare in servizio.",
+	},
+	["ifo.rest_enter.w26.hearthside.009"] = {
+		"Qui vicino qualcuno sta cucinando con le cipolle. Non ne voglio nemmeno. Voglio solo stare dove arriva l'odore.",
+		"C'è pane appena sfornato, poco lontano. Non cerco una pagnotta: voglio solo sedermi dentro quel profumo per un po'.",
+	},
+	["ifo.rest_enter.w26.hearthside.010"] = {
+		"Una taverna nanica non serve proprio a riposare. Serve a fare baccano finché la stanchezza non basta per riposare. Io credo che la prenderò dall'altro capo.",
+		"La taverna è un ottimo posto per stancarsi. La stanchezza io ce l'ho già, quindi salto alla parte che viene dopo.",
+	},
+	["ifo.rest_enter.w26.hearthside.011"] = {
+		"stende un mantello umido su una ringhiera vicino al calore e guarda, con profonda soddisfazione, che comincia piano a fumare.",
+		"appende il mantello dove il caldo è più fitto e si siede lì accanto a guardare l'umido che se ne va a riccioli sottili.",
+	},
+	["ifo.rest_enter.w26.hearthside.012"] = {
+		"È appena passato qualcuno che si scuoteva la neve dal cappuccio. Di colpo questo mio angolo mi piace moltissimo.",
+		"Un viaggiatore batte gli stivali accanto alla lanterna più vicina per togliersi la neve. Qualunque cosa succeda là fuori, può continuare senza di me.",
+	},
+	["ifo.rest_enter.w26.hearthside.013"] = {
+		"sente una guardia brontolare per la tempesta che martella il portone, e si accomoda un po' più a fondo nel tepore, senza alcuna fretta.",
+		"coglie la voce che il portone sta incassando i colpi della tempesta, e si accosta un po' di più al calore con l'aria di chi ha preso una decisione assennata.",
+	},
+	["ifo.rest_enter.w26.hearthside.014"] = {
+		"Un garzone della taverna dice che fuori è buio da un pezzo. Le sale non se ne sono accorte, e non vedo perché dovrei dirglielo io.",
+		"È notte, a quanto pare, secondo una guardia che smonta dal turno. Le lanterne ardono come sempre. Mi tengo il loro orario.",
+	},
+	["ifo.rest_enter.w26.hearthside.015"] = {
+		"Carbone, metallo caldo, qualcosa che cuoce in forno. L'odore di queste sale scavalca il naso e dice alle spalle che possono fermarsi.",
+		"Ironforge ha un odore, carbone, ferro e pane, che arriva alla nuca prima che alla testa. E lì dietro tutto si scioglie.",
+		"Ferro rovente e pagnotte fresche, tutto mescolato nell'aria calda. Il naso ha deciso che ero al sicuro ancora prima che ci arrivassi io.",
+	},
+	["ifo.rest_enter.w26.hearthside.016"] = {
+		"La taverna può aspettare. Prima, dieci minuti al caldo senza nessuno che mi canti in faccia.",
+		"Fra poco passo in taverna. Per adesso voglio solo stare al caldo in un posto tranquillo e lasciare che le canzoni mi arrivino attraverso un muro.",
+	},
+	["ifo.rest_enter.w26.hearthside.017"] = {
+		"si gira appena accanto al calore per farlo arrivare in fondo alla schiena, e il viso si scioglie in una contentezza semplice, da animale.",
+		"se ne sta con le spalle a un braciere, il mantello sollevato di qualche dito dietro, come se scaldarsi l'incavo delle ginocchia fosse un mestiere.",
+	},
+	["ifo.rest_enter.w26.hearthside.018"] = {
+		"Dal portone dicono che Dun Morogh è sparita nella nebbia. Bene. Là fuori nessuno si aspetterà niente da me per un po'.",
+		"Una guardia dice che oltre il portone c'è una nebbia da non vedersi la mano. Non avevo comunque intenzione di guardarla.",
+	},
+	["ifo.rest_enter.w26.rest.001"] = {
+		"Sopra di me c'è più roccia di quanta ne attraverserei in una settimana di cammino. Qualunque cosa mi cercasse, di lì non passa.",
+		"Fra me e tutto quello che sta là fuori c'è un bel pezzo di montagna. Più ci penso, più mi piace.",
+		"Tutto quel granito sulla testa, e nemmeno un grammo è un problema mio. Se ne sta lì e tiene fuori il mondo.",
+	},
+	["ifo.rest_enter.w26.rest.002"] = {
+		"Una guardia sulle scale sbadiglia dietro il guanto di ferro. Se a Ironforge persino le guardie possono annoiarsi, posso farlo anch'io.",
+		"Uno dei soldati di ronda lotta contro uno sbadiglio, e sta perdendo. È la notizia migliore che mi arrivi da un pezzo.",
+		"C'è una guardia appoggiata a una colonna che studia il soffitto. Se non si preoccupano loro, non ho motivo di farlo io.",
+	},
+	["ifo.rest_enter.w26.rest.003"] = {
+		"prende nota della guardia più vicina, della scala più vicina, della panca più vicina, e poi, con decisione, smette di prendere nota.",
+		"passa in rassegna la sala per abitudine, guardia per guardia e porta per porta, poi lascia perdere l'abitudine e si siede e basta.",
+		"conta le guardie in vista, due, poi tre, poi perde interesse per il numero, ed è forse proprio questo il punto.",
+	},
+	["ifo.rest_enter.w26.rest.004"] = {
+		"Qui dentro nessuno cade in un'imboscata da un'eternità. Ho intenzione di non rovinare la serie.",
+		"Mura spesse, guardie annoiate, niente sorprese. Mi ci potrei abituare, a un posto dove non mi succede niente.",
+		"Chiamatemi se si muove la montagna. Per tutto il resto, sono fuori servizio.",
+	},
+	["ifo.rest_enter.w26.rest.005"] = {
+		"Lungo la strada scelgo sempre il posto che tiene d'occhio il cammino percorso. Qui ho preso posto davanti a un muro, e me ne accorgo solo adesso.",
+		"Ho smesso di scegliere il posto che sorveglia la porta. Ci ha pensato la montagna, senza chiedermi niente.",
+	},
+	["ifo.rest_enter.w26.rest.006"] = {
+		"allenta le fibbie una per una, senza fretta, come chi sa che nessuna andrà stretta di corsa.",
+		"slaccia cinghie e fermagli con calma, come se per una volta ci fosse tutto il tempo del mondo per richiuderli.",
+	},
+	["ifo.rest_enter.w26.rest.007"] = {
+		"Qui le guardie vanno a coppie, e una delle due sembra sempre fissare il vuoto. È quella che vedrebbe i guai per prima. La sorveglianza la lascio a lei.",
+		"Due guardie alla svolta della scala: una chiacchiera, l'altra sorveglia la sala da sopra la spalla del compagno. Qualcuno tiene d'occhio tutto quanto, e non sono io.",
+		"Una guardia percorre la sala con passo misurato, lo stesso a ogni giro, ci scommetterei. In quella regolarità c'è qualcosa che mi permette di smettere di tenere la mia.",
+	},
+	["ifo.rest_enter.w26.rest.008"] = {
+		"Nella Seconda Guerra mezza Khaz Modan è caduta, e queste porte al nemico non si sono mai aperte. Quello che mi sta alle calcagna può provarci, se vuole.",
+		"Un intero esercito si è accampato un tempo fuori da questa montagna e se n'è andata a mani vuote. Credo di potermi rilassare un po'.",
+	},
+	["ifo.rest_enter.w26.rest.009"] = {
+		"Qui dentro non c'è da fare la guardia. Ci pensano i nani, e a dirla tutta lo fanno meglio di me.",
+		"Per una volta la linea la tiene qualcun altro. Mi siedo prima che cambino idea.",
+	},
+	["ifo.rest_enter.w26.rest.010"] = {
+		"A Ironforge le porte sono così spesse che chiuderne una è un avvenimento. Il chiavistello cade come una sentenza, e il mondo dall'altra parte smette di riguardarmi.",
+		"Qui vicino una porta pesante si è chiusa, ferro su pietra, e qualcosa nella mia schiena l'ha preso come un segnale.",
+		"Il suono che fa una porta nanica quando si chiude, basso e sicuro. Non sapevo di averlo aspettato.",
+	},
+	["ifo.rest_enter.w26.rest.011"] = {
+		"scambia un cenno breve con una guardia di passaggio, piccolo e squadrato, di quelli che dicono che le scale sono già sorvegliate e non serve sorvegliarle due volte.",
+		"incrocia lo sguardo di una guardia e riceve in risposta un cenno lento: tutta la rassicurazione di una sentinella in un solo movimento dell'elmo.",
+	},
+	["ifo.rest_enter.w26.rest.012"] = {
+		"La roccia di queste mura c'era molto prima di chiunque mi abbia mai augurato del male. Non cederà certo per colpa mia.",
+		"Queste mura sono più spesse di certi villaggi. Qualunque guaio io mi porti dietro, hanno inghiottito di peggio.",
+	},
+	["ifo.rest_enter.w26.rest.013"] = {
+		"Guardie alleate su ogni scala, e un re che sta dalla mia parte. Se non mi lascio andare nella grande fortezza dell'Alleanza, non mi lascio andare da nessuna parte.",
+		"Fra alleati, sotto il tetto più grande che l'Alleanza possieda. Le mani possono smettere di ronzare intorno alla cintura.",
+	},
+	["ifo.rest_enter.w26.rest.014"] = {
+		"Tutta questa città mi salterebbe addosso, se sapesse. Eppure il calore mi entra nelle mani come se non gli importasse di chi sono.",
+		"Il caldo della forgia di un nemico è uguale a qualunque altro caldo. Non so bene cosa farmene, perciò resto qui a sentirlo un momento.",
+	},
+	["ifo.rest_enter.w26.rest.015"] = {
+		"Roccia sana: lo sento da come ci risuonano sopra i martelli. Non mi serve guardarla, la mia montagna, per sapere che regge.",
+		"Un nano riconosce la pietra buona a orecchio. Questa suona giusta dal pavimento alla volta, e io ci sto dentro come a casa.",
+	},
+	["ifo.rest_enter.w26.rest.016"] = {
+		"posa lo zaino su una sporgenza di pietra e, cosa insolita, non tiene una mano sulla cinghia.",
+		"appoggia lo zaino a terra e ce lo lascia, a un braccio intero di distanza: lungo la strada sarebbe impensabile.",
+	},
+	["ifo.rest_enter.w26.rest.017"] = {
+		"Se qualcosa riesce a superare quelle guardie, merita il riposo più di quanto lo meriti io.",
+		"Chi riesce a passare davanti ai nani di guardia si prenda pure il mio posto. Fino ad allora è mio.",
+	},
+	["ifo.rest_enter.w26.rest.018"] = {
+		"A Gnomeregan il pericolo è salito dal pavimento. Qui mi sorprendo ancora ad ascoltare la pietra sotto di me, e poi mi costringo a smettere.",
+		"Pavimenti nanici, solidi fino in fondo. Eppure la prima cosa che faccio è ascoltare se sotto i piedi qualcuno scava. Paura vecchia, sicurezza in prestito.",
+	},
+	["ifo.rest_enter.w26.stillness.001"] = {
+		"Adesso che non c'è niente da fare, la mente si mette a fare lo stesso: ripercorre ogni svolta e ogni scelta come un fabbro che passa il pollice lungo un filo appena battuto.",
+		"Il riposo, all'inizio, non è silenzio. La testa torna su tutto, cercando le tacche come un pollice sull'acciaio nuovo.",
+		"Mi siedo, e i pensieri ne approfittano per ripassare ogni decisione presa là fuori, in cerca delle crepe.",
+	},
+	["ifo.rest_enter.w26.stillness.002"] = {
+		"Almeno una scelta sbagliata, là fuori, l'ho fatta. Fra un momento la trovo. Nessuna fretta. La montagna non scappa.",
+		"Nell'ultimo tratto c'è un errore con il mio nome sopra. Lo tiro fuori appena smettono di farmi male i piedi.",
+		"Nelle ore passate c'è sepolto uno sbaglio. Lo sento. Lo scaverò più tardi, come farebbe un nano come si deve.",
+	},
+	["ifo.rest_enter.w26.stillness.003"] = {
+		"resta a guardare il nulla, le labbra che si muovono appena, contando qualcosa che vede solo {g:lui|lei}.",
+		"fissa a lungo un punto a mezz'aria, mentre le dita di una mano battono un conto sul ginocchio.",
+		"si fa immobile, lo sguardo perso, con l'aria di chi somma una lunga colonna e non gradisce il totale.",
+	},
+	["ifo.rest_enter.w26.stillness.004"] = {
+		"Strano cosa torna a galla quando il pericolo si allontana: una faccia tra la folla, il colore di una porta, una parola detta da qualcuno senza pensarla.",
+		"Senza niente da sorvegliare, vengono su le cose piccole. La risata di uno sconosciuto. Un'imposta dipinta. Non so perché la testa le abbia tenute.",
+		"Al sicuro, finalmente, e la mente mi porge i ricordi più strani: un cartello storto, una tazza lasciata su un muretto, qualcuno che canticchiava.",
+	},
+	["ifo.rest_enter.w26.stillness.005"] = {
+		"Lasciatemi sedere un po'. La testa è ancora là fuori, chissà dove, e vorrei che mi raggiungesse.",
+		"Concedetemi un momento. Il corpo è qui; il resto di me è ancora per strada.",
+		"Non parlatemi subito. I pensieri sono qualche lega indietro, e quando arrivano voglio esserci.",
+	},
+	["ifo.rest_enter.w26.stillness.006"] = {
+		"La parte indaffarata della mente si zittisce per prima. Quello che resta sotto è più lento, e non sempre più gentile.",
+		"Quando smetto di fare piani, sotto comincia a parlare una voce più bassa. Non grida. Chiede solo se ne valeva la pena.",
+		"Quando il trambusto nella testa si esaurisce, sotto resta roba più semplice: ho fatto bene, e per chi.",
+	},
+	["ifo.rest_enter.w26.stillness.007"] = {
+		"Faccio i conti: le monete, i graffi, le cose dette che vorrei ritirare. Le monete ne escono meglio di tutto, e questo la dice lunga sul resto.",
+		"Dare e avere: qualche moneta in più, un po' di pelle in meno, una frase che mi rimangerei volentieri. Il registro torna, a strizzare gli occhi.",
+	},
+	["ifo.rest_enter.w26.stillness.008"] = {
+		"tira fuori un pezzo di carta, scrive una riga, la cancella e la riscrive con meno parole.",
+		"spiega un foglio stropicciato, aggiunge una nota a margine con un mozzicone di carboncino, la rilegge e ripone il foglio con aria soddisfatta.",
+		"scarabocchia qualcosa sul retro di una vecchia ricevuta, ci aggrotta sopra la fronte, poi lo sottolinea due volte.",
+	},
+	["ifo.rest_enter.w26.stillness.009"] = {
+		"Un martello a due sale di distanza batte un tempo lento, e i miei pensieri ci si mettono al passo senza che glielo chieda.",
+		"A Ironforge anche pensare ha un ritmo. C'è sempre un martello lontano a segnarlo, e la mente comincia a camminarci sopra.",
+	},
+	["ifo.rest_enter.w26.stillness.010"] = {
+		"Di solito è adesso che preparo la prossima mossa. Rinuncio. Per una volta la prossima mossa si organizzi da sola.",
+		"Niente piani. Nemmeno uno. Resto qui e lascio che il domani si arrangi.",
+		"A quest'ora, normalmente, starei già studiando il passo successivo. Invece guardo una lanterna. La lanterna sta vincendo.",
+	},
+	["ifo.rest_enter.w26.stillness.011"] = {
+		"osserva a lungo la fiamma di una lanterna, finché i pensieri non rallentano al suo passo.",
+		"fissa lo sguardo su una fiammella ferma dentro una nicchia e ci resta finché il viso non si distende.",
+	},
+	["ifo.rest_enter.w26.stillness.012"] = {
+		"Tutt'intorno la città lavora, una montagna intera di lavoro, e nemmeno un pezzo tocca a me portarlo. Per una volta, il permesso ce l'ho io.",
+		"Migliaia di mani al lavoro in queste sale, e a nessuna servono le mie. C'è una pace strana nell'essere di troppo.",
+		"A Ironforge ognuno ha un mestiere da mandare avanti. Per il momento io no, e a nessuno importa.",
+	},
+	["ifo.rest_enter.w26.stillness.013"] = {
+		"In una città così indaffarata la quiete è merce rara. Ne ho rimediata una piccola, grande più o meno quanto questo gradino.",
+		"Un angolo tranquillo, a Ironforge, è una rarità. Adesso ne ho uno, largo più o meno quanto i miei gomiti, e non lo mollo.",
+	},
+	["ifo.rest_enter.w26.stillness.014"] = {
+		"La pietra tiene quello che le si dà, dicono i vecchi muratori. Io le consegno tutto il brutto che ho passato, e lascio che tenga anche quello.",
+		"I muratori del mio clan dicono che la roccia ricorda perché noi non dobbiamo farlo. Le appoggio la schiena e le passo il peggio.",
+	},
+	["ifo.rest_enter.w26.stillness.015"] = {
+		"Mi sorprendo a disegnare una valvola nella polvere del gradino con un dito. Anche a riposo, le mani vogliono qualcosa da aggiustare.",
+		"Le dita mi hanno tracciato mezzo ingranaggio sul ginocchio prima che me ne accorga. Uno gnomo a riposo è uno gnomo che riprogetta qualcosa.",
+	},
+	["ifo.rest_enter.w26.stillness.016"] = {
+		"fa camminare una moneta sulle nocche, avanti e indietro, senza contarla, solo per dare qualcosa da fare alle mani mentre i pensieri si posano.",
+		"rigira una moneta fra pollice e indice, gli occhi altrove, come c'è chi sgrana una perlina.",
+	},
+	["ifo.rest_enter.w26.stillness.017"] = {
+		"Le mura spesse rendono i pensieri più rumorosi. Là fuori c'era la strada a coprirli. Qui dentro, per nascondersi, hanno soltanto me.",
+		"Senza il rumore della strada, i pensieri vengono allo scoperto dove posso vederli. Certi avrei preferito non incontrarli.",
+		"Buffo, il silenzio delle mura buone. Ogni mezzo pensiero che là fuori ho spinto da parte si fa avanti e chiede udienza.",
+	},
+	["ifo.rest_enter.w26.stillness.018"] = {
+		"Non sto dormendo. Sto pensando moltissimo a occhi chiusi.",
+		"Occhi chiusi non vuol dire che dormo. Vuol dire che sto riesaminando le mie scelte e gradirei un po' di riservatezza.",
+		"Se sembra che sonnecchi, non è così. Sto ripassando tutto quello che ho sbagliato. Ci vuole il suo tempo.",
+	},
+	["ifo.rest_enter.w26.stillness.019"] = {
+		"Un corriere vicino alle lanterne dice che su Dun Morogh è tornato il bel tempo. Buono a sapersi. Lo ammirerò da qui, pensandoci.",
+		"Sereno, là fuori, dicono le guardie. Scopro che mi basta credergli sulla parola e restare dove sono.",
+	},
+	["ifo.rest_enter.w26.stillness.020"] = {
+		"sente una guardia che smonta dal turno dire che oltre il portone è già l'alba, e non si muove, senza alcun turbamento, rigirando a una a una le ore passate.",
+		"coglie le chiacchiere dei fornai sull'alba che spunta là fuori e lascia correre, con la testa tutta presa a riordinare in silenzio le ore appena trascorse.",
+	},
+	["ifo.subzone_enter.w26.commons.001"] = {
+		"legge le insegne appese sopra le porte delle botteghe del Commons, intagliate e dipinte più a figure che a lettere: uno stivale, una bottiglia, un rocchetto di filo, chiare per un cliente venuto da dovunque.",
+		"alza lo sguardo alle insegne che dondolano sul Commons, ognuna una figura intagliata, così che uno straniero trova il calzolaio senza sapere una parola di nanico.",
+	},
+	["ifo.subzone_enter.w26.commons.002"] = {
+		"Sotto il fumo delle forge, il Commons ha un odore tutto suo: cuoio nuovo, olio da lampada, carne arrosto da chissà dove, e la lana umida dei viaggiatori che si asciuga contro le pareti.",
+		"Cuoio e olio da lampada, pane e grasso da stivali, e una pentola di stufato che nessuno sorveglia. Il Commons sa delle commissioni di tutti, tutte insieme.",
+	},
+	["ifo.subzone_enter.w26.commons.003"] = {
+		"osserva una sarta nana salire su uno sgabello per prendere le misure di spalle a un cliente alto, il nastro stretto tra i denti e il verdetto trattenuto ancora più a lungo.",
+		"si imbatte in una sarta in piedi su una cassa per arrivare al colletto di un cliente, gli spilli in bocca, che borbotta una misura all'apprendista e scende soddisfatta.",
+	},
+	["ifo.subzone_enter.w26.commons.004"] = {
+		"Un mercante mi ha giurato che il Vault of Ironforge scende più giù delle cantine della taverna e delle miniere più vecchie della città messe insieme. Quello che ci tengono è al sicuro da tutto, tranne che dai banchieri.",
+		"I banconi sono solo il coperchio. Il Vault of Ironforge, dicono i mercanti, continua nella roccia, sala sotto sala, e ogni moneta dell'Alleanza che non ama la luce finisce lì, prima o poi.",
+	},
+	["ifo.subzone_enter.w26.commons.005"] = {
+		"Ogni bottega del Commons è la più economica di Ironforge. Me l'hanno detto tutte, una per una.",
+		"Qui i prezzi arrivano con una lezione gratuita sulla qualità. La lezione non si può rifiutare.",
+		"Mai comprare la prima cosa che vedi nel Commons. Prima fai tutto il giro. Poi compri la prima cosa.",
+	},
+	["ifo.subzone_enter.w26.commons.006"] = {
+		"si scansa per un nano che fa rotolare una botte sul pavimento del Commons con uno stivale, guidandola tra la folla con la precisione di un pastore con la sua pecora.",
+		"fa spazio a una botte che attraversa il Commons coricata su un fianco, spinta piano a colpi di stivale da un nano che non la guarda mai.",
+	},
+	["ifo.subzone_enter.w26.commons.007"] = {
+		"si accorge di due mercanti che contrattano in silenzio sopra le teste della folla, da una parte all'altra del Commons, solo con le dita: tre, un no col capo, quattro, una lunga pausa, un cenno.",
+		"sorprende due mercanti che trattano da soglie opposte a dita alzate, l'affare fatto e concluso senza che nessuno dei due metta piede fuori.",
+	},
+	["ifo.subzone_enter.w26.commons.008"] = {
+		"Ai banconi della banca un umano, un'elfa della notte, uno gnomo e un nano stanno nella stessa fila, tutti di fretta e nessuno che faccia caso agli altri. È l'alleanza meno cerimoniosa che abbia mai visto, e forse la più vera.",
+		"La fila al Vault è tutta l'Alleanza in riga, gomiti compresi. Nessuno ci fa sopra un discorso. Aspettano il proprio turno e basta.",
+	},
+	["ifo.subzone_enter.w26.commons.009"] = {
+		"trova chiusa la maggior parte delle botteghe del Commons a quest'ora tarda, tutte tranne una, dove un calzolaio chino sotto una lampada continua a piantare chiodi in una suola, come se la notte fosse solo altro spazio per lavorare.",
+		"entra in un Commons ammutolito dall'ora tarda, le botteghe sbarrate, una lampada ancora accesa a una finestra dove qualcuno conta due volte l'incasso.",
+	},
+	["ifo.subzone_enter.w26.commons.010"] = {
+		"In confronto ai martelli, il Commons suona quasi educato: monete che tintinnano, sgabelli che strisciano, cento piccoli affari che tengono bassa la voce.",
+		"Il rumore del Commons è di un metallo più tenero di quello della forgia. Monete al posto dei martelli, chiacchiere al posto delle incudini, e ogni tanto una risata dalla porta della taverna.",
+	},
+	["ifo.subzone_enter.w26.commons.011"] = {
+		"Prima la banca, poi le botteghe, poi lo Stonefire. In quest'ordine, se no non mi resta niente da mettere in banca.",
+		"La taverna da una parte, la banca dall'altra. Chi ha disegnato il Commons la gente la conosceva bene.",
+	},
+	["ifo.subzone_enter.w26.commons.012"] = {
+		"nota una guardia di Ironforge piantata accanto a una colonna del Commons, che non guarda affatto le botteghe ma le mani della folla, un paio dopo l'altro.",
+		"individua una guardia nel mezzo del Commons che non guarda mai le facce, solo cinture e borselli, con la pazienza di un nano che di borsaioli ne ha presi parecchi.",
+		"coglie una guardia del Commons che segue soltanto con gli occhi un paio di mani svelte tra la folla, finché le mani non decidono di comprare qualcosa onestamente.",
+	},
+	["ifo.subzone_enter.w26.commons.013"] = {
+		"Davanti al riparatore d'armature c'è una fila di gente ammaccata che regge pezzi di sé, o almeno dell'equipaggiamento, come pazienti in attesa del chirurgo.",
+		"I banchi delle riparazioni fanno gli affari più costanti del Commons. Tutti tornano da qualche posto un po' ammaccati.",
+	},
+	["ifo.subzone_enter.w26.commons.014"] = {
+		"Sullo stipite di una bottega qualcuno tiene il conto col gesso: file di trattini, alcuni cancellati, quasi tutti no. Debiti, direi. Una memoria nanica con una pazienza nanica.",
+		"Segni di gesso salgono lungo lo stipite di una porta, trattini a gruppi di cinque, qualcuno sbarrato. Chiunque stia contando, non ha nessuna fretta di smettere.",
+	},
+	["ifo.subzone_enter.w26.commons.015"] = {
+		"alza gli occhi ai pilastri tozzi e scolpiti che reggono la volta del Commons, ognuno largo come una casetta, e vede le lanterne dei bottegai appese lì come ciondoli a una cintura.",
+		"piega la testa all'indietro verso le colonne massicce del Commons, dove lampade, insegne e qualche mantello dimenticato pendono da ogni gancio lasciato dai muratori.",
+	},
+	["ifo.subzone_enter.w26.commons.016"] = {
+		"Occhio allo zaino. Occhio all'altro zaino. Occhio... lascia stare.",
+		"Il Commons: dove perdo un po' di soldi e parecchio spazio per i gomiti.",
+	},
+	["ifo.subzone_enter.w26.commons.017"] = {
+		"passa accanto a una gnoma che vende pasticci caldi da un vassoio in equilibrio sulla testa, e strilla la sua merce verso i clienti più alti come se fossero tutti un po' duri d'orecchi.",
+		"segue con lo sguardo una venditrice di pasticci che gira il Commons col vassoio alzato, e la folla le si apre attorno come l'acqua attorno a uno scoglio.",
+	},
+	["ifo.subzone_enter.w26.explorers.001"] = {
+		"indugia accanto a un'impiegata dell'Explorers' League che fa leva sul coperchio di una cassa e tira fuori la paglia una manciata dopo l'altra, con la cura di chi stia ancora scavando, finché non spunta qualcosa di grigio e scolpito.",
+		"resta a vedere una cassa che viene svuotata nella Hall of Explorers: paglia, altra paglia, un biglietto piegato, e infine una mano di pietra, che l'impiegata solleva con la delicatezza riservata a un neonato.",
+		"scorge nella sala una cassa il cui coperchio è stato aperto e richiodato tre volte, ogni volta con un cartellino nuovo, come se nessuno riuscisse a mettersi d'accordo su cosa ci sia dentro.",
+	},
+	["ifo.subzone_enter.w26.explorers.002"] = {
+		"Nell'Explorers' League sembra che ognuno abbia una storia su Brann Bronzebeard, e in nessuna lui se ne sta fermo.",
+		"Qui dentro il nome di Brann Bronzebeard salta fuori come altrove il tempo che fa: di continuo, con affetto, e senza la minima idea di dove sia.",
+	},
+	["ifo.subzone_enter.w26.explorers.003"] = {
+		"L'Explorers' League sostiene che i nani furono plasmati nella pietra dai Titani. Uno studioso me l'ha spiegato e poi si è bussato sulla fronte, due volte, a mo' di prova.",
+		"Fatti di pietra dai creatori del mondo: questo crede l'Explorers' League dei nani. A vederli discutere su uno scavo, non direi che la pietra sia venuta via.",
+		"Plasmati nella pietra dai Titani, dicono gli studiosi dell'Explorers' League. A guardare i nani di questa sala, squadrati, pazienti, impossibili da smuovere, non sono in condizione di obiettare.",
+	},
+	["ifo.subzone_enter.w26.explorers.004"] = {
+		"Guardo e basta. Non tocco. Avrò una voglia matta di toccare.",
+		"Ogni teca qui dentro ha un cartellino che dice cos'è. Nessuno dice a cosa serve.",
+	},
+	["ifo.subzone_enter.w26.explorers.005"] = {
+		"si ferma mentre un esploratore impolverato si siede su una panca della sala e rovescia uno stivale, e un filo di sabbia rossa delle Badlands cola sul pavimento lucido; un'impiegata arriva con la spazzola prima che lo stivale torni al piede.",
+		"guarda una scavatrice svuotare gli stivali accanto alla porta della Hall of Explorers, la sabbia che ticchetta sulla pietra, e un conservatore raccoglierla in silenzio in un barattolo e metterci un'etichetta.",
+		"trova sul pavimento della Hall of Explorers una spolverata di graniglia rossa, portata dalle Badlands sotto gli stivali di qualcuno, e nessuno ancora disposto a spazzare via qualcosa che ha viaggiato tanto.",
+	},
+	["ifo.subzone_enter.w26.explorers.006"] = {
+		"Metà di ogni mappa della Hall of Explorers è bianca, e l'Explorers' League guarda quelle parti vuote come un fabbro guarda il minerale grezzo.",
+		"Le mappe su queste pareti sfumano ai bordi nel nulla. Qui nessuno sembra preoccuparsene. I vuoti sono proprio il motivo per cui continuano a fare i bagagli.",
+	},
+	["ifo.subzone_enter.w26.explorers.007"] = {
+		"osserva uno gnomo che misura un blocco scolpito con un calibro, scrive ogni cifra su un taccuino e poi lo misura un'altra volta, come se la pietra potesse essersi spostata per dispetto.",
+		"si imbatte in un agrimensore inginocchiato accanto a una lastra scolpita, una cordicella a nodi tesa sopra, che grida numeri a una compagna che li scrive sulla propria manica.",
+		"aspetta mentre una studiosa tiene una lente su un minuscolo frammento d'intaglio così a lungo che la lampada accanto a lei va regolata prima che alzi gli occhi.",
+	},
+	["ifo.subzone_enter.w26.explorers.008"] = {
+		"Uldaman, Grim Batol, i vecchi luoghi profondi. L'Explorers' League li riapre e ne vado {g:fiero|fiera}, quasi sempre. Ma certe cose i nostri antenati le hanno sepolte apposta.",
+		"Ogni cassa di questa sala è un pezzo di dove veniamo. Vorrei sapere tutto. Vorrei anche che l'Explorers' League bussasse, prima di aprire Grim Batol.",
+	},
+	["ifo.subzone_enter.w26.explorers.009"] = {
+		"osserva due esploratori a un tavolo che dispongono ciò che hanno riportato, un dente, una moneta, un coccio di vaso dipinto, e se li scambiano come carte in una partita che nessuno dei due vuole vincere.",
+		"vede due scavatori nella sala confrontare i loro reperti alla luce di una lampada, ognuno che rigira il tesoro dell'altro e lo restituisce con lo stesso piccolo cenno invidioso.",
+		"sorprende due esploratori che confrontano la polvere nelle tasche, Loch Modan contro le Badlands, con la serietà di due vinai.",
+	},
+	["ifo.subzone_enter.w26.explorers.010"] = {
+		"Su qualcuna di queste pareti c'è una mappa di tutti i posti dove sono {g:stato|stata}. Quasi tutti segnati, immagino, «niente di interessante».",
+		"Se un giorno sparisco, cercatemi su una mappa dell'Explorers' League. Alla voce «inesplorato».",
+	},
+	["ifo.subzone_enter.w26.explorers.011"] = {
+		"capita dove uno studioso ha premuto un foglio contro una lastra scolpita e ci passa sopra il carboncino, facendo affiorare dal bianco le antiche rune, riga dopo riga.",
+		"trova una studiosa dell'Explorers' League in ginocchio davanti a una pietra intagliata, che ci stende sopra carta sottile e col carboncino fa risalire l'incisione attraverso la pagina.",
+		"guarda il carboncino scorrere su un foglio fissato finché una fila di lettere spigolose non affiora attraverso la carta, e la studiosa si risiede sui talloni come se qualcuno avesse parlato.",
+	},
+	["ifo.subzone_enter.w26.explorers.012"] = {
+		"La Hall of Explorers sa di carta vecchia e di paglia da imballo, e appena appena di un altro posto: la polvere di uno scavo lontano, ancora addosso a tutto ciò che ne è tornato.",
+		"Paglia, olio da lampada, rilegature di cuoio, e sotto a tutto un odore secco che posso chiamare solo lontananza. Ogni cosa di questa sala è arrivata da lontano, e non ha ancora finito di arrivare.",
+	},
+	["ifo.subzone_enter.w26.explorers.013"] = {
+		"In un angolo un nano insegna agli apprendisti scavatori a leggere gli strati di una sezione: i più vecchi stanno in fondo, dice, a meno che qualcuno non ci abbia fatto cadere qualcosa, e qualcuno lo fa sempre.",
+		"Un vecchio scavatore fa lezione agli apprendisti dell'Explorers' League: «La terra dice la verità. Quelli che ci hanno scavato prima di voi, un po' meno.»",
+	},
+	["ifo.subzone_enter.w26.explorers.014"] = {
+		"sosta davanti a una rastrelliera di picconi e spazzole consumati sulla parete della sala, ciascuno con un cartellino che porta un nome e uno scavo, e qualche cartellino listato a lutto.",
+		"osserva una fila di attrezzi malconci appesi nella Hall of Explorers come trofei: una cazzuola incrinata, un piccone ridotto a moncone, una spazzola con tre setole rimaste, ciascuno col nome del proprietario.",
+	},
+	["ifo.subzone_enter.w26.explorers.015"] = {
+		"Ogni cosa in questa sala è più vecchia di chiunque ci sia dentro. Perfino dei nani.",
+		"Potrei perderci una stagione intera, a leggere i cartellini di queste teche.",
+	},
+	["ifo.subzone_enter.w26.forge.001"] = {
+		"nota che il pavimento davanti alla grande incudine si è incavato come un piatto fondo, levigato dai piedi di fabbri che stanno lì da più tempo di quanto chiunque ricordi.",
+		"trova la pietra davanti alla grande incudine avvallata come una bacinella, lucidata da generazioni di stivali piantati sempre nello stesso punto.",
+		"abbassa lo sguardo su una conca nel pavimento, là dove i fabbri si piazzano per battere, consumata al punto che un nano basso ci affonderebbe fino alla caviglia.",
+	},
+	["ifo.subzone_enter.w26.forge.002"] = {
+		"Basta ascoltare un po' e il fragore si scompone in persone. Quel fabbro batte tre colpi e si ferma; quello accanto due, poi un colpetto, come per controllare che il ferro stia ancora attento.",
+		"Non è un rumore solo. Ogni fabbro della Great Forge ha un ritmo suo, e i vecchi del mestiere, mi dicono, riconoscono chi sta lavorando a occhi chiusi, solo dal ritmo dei colpi.",
+	},
+	["ifo.subzone_enter.w26.forge.003"] = {
+		"Ogni grembiule di cuoio della Great Forge ha le sue bruciature, ciascuna in un disegno diverso. Potresti distinguere i fabbri dalle macchie, come i marinai dai tatuaggi.",
+		"I grembiuli, qui, sono carte geografiche degli scampati pericoli: isolette nere dove una scintilla è caduta e il cuoio ha retto. Nessuno sembra comprarne mai uno nuovo.",
+	},
+	["ifo.subzone_enter.w26.forge.004"] = {
+		"osserva un fabbro sollevare una lama finita contro il bagliore, traguardarne il filo con un occhio chiuso e restituirla all'apprendista senza una parola, da rifare.",
+		"scorge un nano alzare una lama nuova contro la luce del fuoco, girarla di un quarto e aggrottare la fronte; l'apprendista la riporta all'incudine prima che il cipiglio sia finito.",
+	},
+	["ifo.subzone_enter.w26.forge.005"] = {
+		"Una guardia mi ha raccontato che durante la Seconda Guerra i fuochi della Great Forge non si spensero mai, mentre l'Orda teneva Khaz Modan fin sotto la porta. La montagna non la presero, disse, e i martelli non si fermarono a chiedere.",
+		"Nella Seconda Guerra l'Orda dilagò per Khaz Modan e qui dentro non entrò mai. I fabbri amano dire che il merito fu della forgia: non si dà l'assalto a una montagna che sta ancora forgiando spade.",
+	},
+	["ifo.subzone_enter.w26.forge.006"] = {
+		"si ferma accanto a una grande bilancia di ferro dove i minatori svuotano i sacchi di minerale, e un addetto con un mozzicone di gesso grida ogni peso a un contabile che non alza mai gli occhi.",
+		"tiene d'occhio un sacco di minerale che finisce sul piatto della bilancia della forgia, il giogo che oscilla e si ferma, e un addetto che segna la cifra col gesso su una lavagna già piena di cifre.",
+	},
+	["ifo.subzone_enter.w26.forge.007"] = {
+		"Fa abbastanza caldo da cuocerci il pane, sulle ringhiere. Sospetto che qualcuno l'abbia fatto.",
+		"Questo calore lo sento perfino nei denti.",
+		"Due minuti qui accanto alla Great Forge e ne esco {g:cotto|cotta} a puntino.",
+	},
+	["ifo.subzone_enter.w26.forge.008"] = {
+		"nota un carrettiere che si scrolla la neve sciolta dagli stivali al margine della forgia; le impronte bagnate dietro di lui si asciugano prima che abbia fatto tre passi.",
+		"vede la neve sciogliersi dalle ruote di un carro di minerale che arriva alle tramogge, e cerchi scuri allargarsi sulla pietra e sparire quasi subito.",
+	},
+	["ifo.subzone_enter.w26.forge.009"] = {
+		"Gli avambracci dei fabbri sono punteggiati di piccole bruciature chiare, a decine, vecchie e nuove. Nessuno le nasconde: qui valgono più o meno quanto i calli.",
+		"Basta guardare le braccia di un fabbro della Great Forge: chiazzate di cicatrici bianche dove le scintille hanno morso. Le portano come un copista porta l'inchiostro sulle dita.",
+	},
+	["ifo.subzone_enter.w26.forge.010"] = {
+		"aggira un nano che spazza la polvere di carbone dal pavimento della forgia con una scopa nera fino al manico; alle sue spalle la polvere si sta già posando dove ha appena pulito.",
+		"scivola accanto a uno spazzino che lavora il pavimento della Great Forge a colpi lunghi e pazienti, e che dall'aria sa benissimo che il lavoro gli sopravviverà.",
+	},
+	["ifo.subzone_enter.w26.forge.011"] = {
+		"Di tutta Ironforge, è qui che la gente si aspetta. Zaini sui gradini, qualche sfaccendato alla ringhiera, qualcuno che grida un nome attraverso il calore e riceve tre risposte.",
+		"I viaggiatori si radunano attorno alla Great Forge solo perché è il centro. Un nano chiama un amico da una parte all'altra dell'anello; si voltano anche due sconosciuti, non si sa mai.",
+		"Zaini mollati sui gradini, due cacciatori che discutono su dove trovarsi, un nano che urla un nome nel calore: è qui che Ironforge dice «aspettami».",
+	},
+	["ifo.subzone_enter.w26.forge.012"] = {
+		"In tutta la città c'è un vago odore di questo posto. Qui smette di essere vago.",
+		"Ferro rovente, carbone e cuoio strinato. Si sente al naso da dove viene Ironforge.",
+	},
+	["ifo.subzone_enter.w26.forge.013"] = {
+		"alza gli occhi ai canali scavati in alto nelle pareti, dove il metallo fuso scorre prima di cadere, intagliati così tanto tempo fa che la pietra attorno si è fatta vetrosa e scura.",
+		"segue i rivoli luminosi lungo le pareti alte della forgia fin dove traboccano, e vede come la roccia sul loro orlo si sia fusa, nera e liscia come un paiolo.",
+	},
+	["ifo.subzone_enter.w26.forge.014"] = {
+		"Gli gnomi attraversano la Great Forge al trotto, come si attraversa una cucina dove qualcuno porta la minestra. Saggi, alla loro altezza.",
+		"Passa uno gnomo più basso delle incudini, svelto e deciso, e ogni fabbro alza un poco il pezzo che lavora senza perdere il ritmo.",
+	},
+	["ifo.subzone_enter.w26.forge.015"] = {
+		"si attarda presso un banco dove un compratore bussa con una nocca su un elmo finito, ascolta e annuisce; il fabbro sembra prendere quel cenno per pagamento prima ancora che compaia una moneta.",
+		"resta a guardare un compratore e un fabbro che trattano un elmo picchiettandolo a turno, come se al metallo stesso toccasse fare l'offerta.",
+	},
+	["ifo.subzone_enter.w26.forge.016"] = {
+		"Uno studioso dell'Explorers' League mi ha detto che un tempo i Dark Iron avevano forge da rivaleggiare con questa. Volevano un fuoco più grande di qualsiasi forgia, e giù a Blackrock l'hanno trovato.",
+		"Sotto Blackrock, dicono i vecchi fabbri, i Dark Iron lavorano ancora a una forgia tutta loro. La loro risponde al signore del fuoco. Questa, almeno, risponde ai fabbri.",
+	},
+	["ifo.subzone_enter.w26.forge.017"] = {
+		"Se hai bisogno di me, grida. Anzi no, sbraccia: qui dentro un grido non lo sente nessuno.",
+		"Parliamone dopo. In questo momento non sento i miei pensieri, figuriamoci te.",
+	},
+	["ifo.subzone_enter.w26.forlorn.001"] = {
+		"passa accanto a una figura su una panca bassa che fa scorrere una lama corta su una coramella, lenta e regolare, e quel sibilo leggero è la cosa più rumorosa di quell'angolo della caverna.",
+		"sente il fruscio dell'acciaio sul cuoio prima di vedere di chi è: qualcuno incappucciato che affila un coltello sulla coramella, gli occhi sulla stanza e non sul filo.",
+		"trova un angolo dove qualcuno unge una serie di grimaldelli disposti su un panno, ognuno pulito, alzato verso la lampada e rimesso esattamente al suo posto.",
+	},
+	["ifo.subzone_enter.w26.forlorn.002"] = {
+		"Un piccolo imp rosso sta seduto su una sporgenza della Forlorn Cavern, dondola i piedi e sogghigna a chiunque passi. Nessuno lo guarda. Pare che il trucco sia questo, e pare che lo infastidisca.",
+		"C'è un imp appollaiato su un sostegno di lampada, dalla parte degli stregoni, che chiacchiera da solo. Il suo padrone non ha alzato gli occhi una volta. Sospetto sia l'unica disciplina che rispetta.",
+	},
+	["ifo.subzone_enter.w26.forlorn.003"] = {
+		"si accorge che l'aria della Forlorn Cavern sa di sego e di qualcosa di più acre sotto, come uno zolfanello acceso e spento, per niente simile al fumo pulito di carbone delle forge.",
+		"avverte un sentore di zolfo sotto il grasso delle candele della caverna, leggero e ostinato, e vede che nessun altro arriccia nemmeno il naso.",
+		"trova l'aria della caverna densa di sego e di un vago sentore aspro che si attacca ai mantelli, il genere d'odore che fa controllare a chi passa se venga da un posto preciso.",
+	},
+	["ifo.subzone_enter.w26.forlorn.004"] = {
+		"In un angolo un'addestratrice sta insegnando a qualcuno ad attraversare una striscia di ghiaia smossa senza un rumore. Ogni volta che un sassolino scatta, lei si limita a indicare il punto di partenza.",
+		"Le lezioni in questa caverna sono quasi mute. Qualcuno sta imparando a camminare, figurarsi: tallone, bordo, punta, da capo, finché perfino la ghiaia smette di accorgersene.",
+		"Un allievo, in un angolo, impara ad aprire una scatola senza che il fermo se ne accorga. L'insegnante ascolta a occhi chiusi. Ogni scatto costa all'allievo un nuovo inizio.",
+	},
+	["ifo.subzone_enter.w26.forlorn.005"] = {
+		"Qui nessuno mi ha chiesto come mi chiamo. Comincia a piacermi, questo posto.",
+		"Terrò le mani in vista. Tutti gli altri, qui, sembrano tenerle dove non si vedono.",
+		"Posto delizioso. Nessuno vende niente che ammetterebbe di vendere.",
+	},
+	["ifo.subzone_enter.w26.forlorn.006"] = {
+		"aspetta dietro un compratore a un banco di fialette tappate, dove ogni acquisto viene avvolto due volte nella stoffa e niente viene mai nominato ad alta voce.",
+		"scopre in una nicchia della caverna un banco di bottigliette etichettate, le etichette girate verso il muro, e il venditore a quanto pare ben contento di lasciar indovinare i clienti.",
+		"si sofferma a una nicchia dove un venditore di boccette scure conta il resto nel palmo di un compratore senza una parola, poi gira le boccette in modo che le etichette guardino la pietra.",
+	},
+	["ifo.subzone_enter.w26.forlorn.007"] = {
+		"Ironforge tiene un angolo per i mestieri che preferirebbe non guardare, e poi lo guarda lo stesso. Gente assennata, i nani.",
+		"Una città così onesta ha bisogno di un posto per l'altro genere di lavoro. I nani gli hanno dato una caverna e qualche lampada, e hanno finto di non sapere l'indirizzo.",
+	},
+	["ifo.subzone_enter.w26.forlorn.008"] = {
+		"Di tutta la montagna del nemico, questa caverna in penombra è l'unico posto dove la luce non sembra cercarmi. Non mi fido della sensazione. Me la prendo comunque.",
+		"Nel cuore della città dell'Alleanza, la Forlorn Cavern è il primo posto dove le spalle mi scendono dalle orecchie. L'ombra non chiede di chi porti i colori.",
+	},
+	["ifo.subzone_enter.w26.forlorn.009"] = {
+		"aggira un cerchio tracciato col gesso sul pavimento della caverna, sbiadito da molti stivali, i suoi strani segni mezzo cancellati, anche se pare che nessuno voglia calpestare quel che ne resta.",
+		"distingue sottili linee di gesso sulla pietra sotto i piedi, il fantasma di un cerchio tracciato con cura, e vede come la gente della caverna ne segua il bordo senza mai abbassare lo sguardo.",
+		"si tiene al margine di un cerchio di gesso sbiadito sul pavimento della caverna, come fanno tutti gli altri, e solo dopo si accorge di averlo fatto.",
+	},
+	["ifo.subzone_enter.w26.forlorn.010"] = {
+		"Nella Forlorn Cavern perfino il fuoco ha un altro colore. Il braciere di uno stregone arde con un orlo verdastro e malsano, e il rosso della forgia si ferma all'ingresso, come se la sapesse lunga.",
+		"Le lampade qui hanno un riflesso violaceo, o così fa sembrare il buio. In ogni caso è l'unica luce di Ironforge che non viene da carbone onesto.",
+	},
+	["ifo.subzone_enter.w26.forlorn.011"] = {
+		"vede qualcuno in un angolo contare monete al tatto senza abbassare lo sguardo, il pollice che le fa saltare da un palmo all'altro mentre gli occhi restano sulla stanza.",
+		"scorge una figura incappucciata che soppesa una borsa in una mano e intanto parla del più e del meno, senza mai aprirla, e a quanto pare sapendo al centesimo cosa c'è dentro.",
+		"nota quanto poco tintinnino le monete in questa caverna: borse imbottite, palmi chiusi, pagamenti fatti con un tocco di mani che potrebbe passare per una stretta.",
+	},
+	["ifo.subzone_enter.w26.forlorn.012"] = {
+		"Occhio alla borsa, nella Forlorn Cavern. Occhio due volte. E poi controlla lo stesso.",
+		"Non è che qui dentro sia buio. È che il buio sembra avere degli amici.",
+		"Gente cordiale. Nessuno ha alzato gli occhi su di me, e tutti sanno dove sono.",
+	},
+	["ifo.subzone_enter.w26.forlorn.013"] = {
+		"Un vecchio minatore mi ha giurato che la Forlorn Cavern fu il primo vuoto mai scavato in questa montagna, più antico delle sale, ed è per questo che nessuno ha mai finito di levigarla. Un inizio non si lucida.",
+		"Nelle taverne si dice che questa caverna sia stata scavata prima che Ironforge fosse Ironforge. A guardare la roccia viva, i segni degli attrezzi ancora netti, credo davvero che l'abbiano lasciata così apposta.",
+	},
+	["ifo.subzone_enter.w26.forlorn.014"] = {
+		"trasalisce appena quando una figura si stacca da un'ombra lì accanto, fa un cenno educato e se ne va, come se avesse sempre aspettato qualcun altro.",
+		"sussulta quando quello che sembrava un mucchio di mantelli su una panca si tira su, sbadiglia e torna a sorvegliare la stanza.",
+	},
+	["ifo.subzone_enter.w26.highseat.001"] = {
+		"mette piede sul lungo pavimento lucido dell'High Seat, così liscio che le lampade ci si specchiano capovolte, una seconda sala di luci sotto la prima.",
+		"trova il pavimento della sala del re lucidato a tal punto che ogni lampada lungo le pareti arde due volte, una sopra e una sotto i suoi stivali.",
+		"attraversa un pavimento dell'High Seat così lucido che il suo riflesso cammina un passo avanti, a testa in giù e molto più composto.",
+	},
+	["ifo.subzone_enter.w26.highseat.002"] = {
+		"Lungo un lato della sala i supplicanti aspettano il loro turno, e ognuno muove le labbra sulle stesse poche frasi. Nessuno vuole far perdere tempo al re; tutti si sono preparati fin troppo.",
+		"Chi aspetta all'High Seat borbotta qualcosa tra sé. Non preghiere: discorsi, sempre più corti man mano che la fila avanza.",
+	},
+	["ifo.subzone_enter.w26.highseat.003"] = {
+		"alza lo sguardo ai pesanti stendardi appesi dietro la pedana, dai colori profondi e dagli orli rigidi di filo d'oro, così immobili nell'aria quieta della sala che potrebbero essere scolpiti anch'essi.",
+		"lascia riposare lo sguardo sugli stendardi sopra il trono, che non si muovono affatto, e poi sulle guardie sotto di essi, che si muovono ancora meno.",
+		"segue i ricami d'oro degli stendardi dietro la pedana dall'orlo all'asta, e trova il filo spento in certi punti e rammendato in altri, vecchio quanto le liti della sala.",
+	},
+	["ifo.subzone_enter.w26.highseat.004"] = {
+		"All'High Seat nessuno pronuncia il nome di Moira più forte di un mormorio. La figlia del re è andata a Blackrock ed è rimasta al fianco dell'imperatore dei Dark Iron, e tutta la sala sembra tenere libero un posto dove lei non c'è.",
+		"Una guardia mi ha detto, a voce bassissima, che la principessa è con Dagran Thaurissan a Blackrock Depths. Non ha detto se per sua scelta. Non ha detto il contrario. Poi è tornata a fissare dritto davanti a sé.",
+	},
+	["ifo.subzone_enter.w26.highseat.005"] = {
+		"Le maniere migliori. Non sedersi su niente di scolpito, non appoggiarsi a niente di dorato.",
+		"Stivali puliti, voce bassa, mani dove le guardie possano vederle. Dovrebbe bastare.",
+	},
+	["ifo.subzone_enter.w26.highseat.006"] = {
+		"nota che i fuochi della sala del re ardono bassi e uniformi, curati con tanta attenzione che nessuno scoppietta mai.",
+		"vede un inserviente nutrire un braciere dell'High Seat con una sola palata misurata di carbone, aspettare che prenda e poi arretrare con un piccolo inchino verso il trono.",
+		"sosta un momento nel tepore basso e uniforme della sala del re, così diverso dalla vampata della forgia: un calore fatto per restarci, non per lavorarci.",
+	},
+	["ifo.subzone_enter.w26.highseat.007"] = {
+		"All'High Seat arrivano inviati da tutta l'Alleanza, e si riconoscono subito: quelli di Stormwind in buona lana, i guanti in mano, che cercano di non restare a bocca aperta davanti agli intagli.",
+		"Chi aspetta udienza all'High Seat non è sempre un nano. Un umano in abiti di corte, un'elfa della notte con una lettera sigillata, uno gnomo con un fascio di progetti: prima o poi tutta l'Alleanza porta qui i suoi affari.",
+	},
+	["ifo.subzone_enter.w26.highseat.008"] = {
+		"Qualunque cosa io abbia brontolato sui Bronzebeard davanti a un boccale, la lascio fuori da questa sala. Qui il seggio del re è il seggio della montagna, ed è anche mio.",
+		"In taverna ogni nano è un re migliore del re. All'High Seat ce ne dimentichiamo tutti, dei nostri consigli.",
+	},
+	["ifo.subzone_enter.w26.highseat.009"] = {
+		"nota uno scrivano a un piccolo scrittoio accanto alla parete, che annota ogni supplica in un registro spesso come un gradino e asciuga ogni riga prima che il prossimo abbia finito di schiarirsi la voce.",
+		"vede un cancelliere della corte temperare una penna, intingerla e aspettare, la penna alzata, che la sala dica qualcosa che valga la pena di scrivere.",
+		"passa davanti allo scrittoio di un cancelliere dove l'inchiostro ha lasciato un anello scuro, da un calamaio rimasto nello stesso punto, a riempirsi e svuotarsi, per generazioni.",
+	},
+	["ifo.subzone_enter.w26.highseat.010"] = {
+		"Che il re sia nella sua sala o fuori, l'High Seat si tiene come se ci fosse. È la pietra, credo. Ha imparato il portamento tanto tempo fa.",
+		"Certe stanze restano stanze finché non entra qualcuno d'importante. Questa non aspetta. È importante da così tanto che non ha più bisogno dell'aiuto di nessuno.",
+		"All'High Seat non serve che il re ci sia perché sia suo. Anche un gradino vuoto, in questa sala, sembra già promesso a qualcuno.",
+	},
+	["ifo.subzone_enter.w26.highseat.011"] = {
+		"si rende conto che i gradini verso il trono sono bassi e tanti, tagliati sul passo di un nano, così che ogni visitatore alto che li sale finisce per prendere lo stesso mezzo passo cauto e impacciato.",
+		"vede che le scale dell'High Seat sono state tagliate per gambe corte e lunga pazienza; il supplicante più alto della sala le sale come chi cerca di non svegliare la casa.",
+		"intravede un supplicante gnomo salire i gradini del trono con un saltello su ognuno, e una guardia lì vicino fissare con grande determinazione la parete in fondo.",
+	},
+	["ifo.subzone_enter.w26.highseat.012"] = {
+		"Questo seggio è sopravvissuto alla Guerra dei Tre Martelli, all'Orda davanti alla porta e a ogni lite che i clan abbiano saputo inventare. I re cambiano. Il trono sembra aver deciso di no.",
+		"I Bronzebeard regnano da questa sala da quando i clan si divisero, dice una guardia, e la pietra ha tenuto per sé ogni loro litigio.",
+	},
+	["ifo.subzone_enter.w26.highseat.013"] = {
+		"Più quieta di quanto mi aspettassi dalla sala di un re nanico. Più quieta di quanto mi aspetti da qualunque nano, a dirla tutta.",
+		"Dunque è qui che Ironforge prende le sue decisioni. Più piccola della forgia, e a modo suo più rumorosa.",
+	},
+	["ifo.subzone_enter.w26.highseat.014"] = {
+		"sente chiamare un nome da un capo all'altro dell'High Seat, e vede una supplicante alzarsi, tirarsi dritta la giacca e cominciare la lunga camminata verso la pedana.",
+		"si volta al suono di un nome chiamato giù per la sala; un viaggiatore tarchiato sulla panca lì accanto sobbalza, si liscia la barba e va avanti come chi si avvicina a un fuoco.",
+	},
+	["ifo.subzone_enter.w26.highseat.015"] = {
+		"Non ho mai visto tanta gente, in una sola stanza, abbassare gli occhi sui propri stivali. L'High Seat fa chiedere a tutti cosa si sono portati dietro sotto le suole.",
+		"Chi entra qui si tocca la fibbia, la cintura, le maniche. Nessuno gliel'ha chiesto. È la sala che fa quest'effetto.",
+	},
+	["ifo.subzone_enter.w26.military.001"] = {
+		"sussulta a uno schiocco secco dalla parte degli armaioli del Military Ward, poi guarda un nano scacciare il fumo da una lunga canna e strizzare gli occhi verso un bersaglio che non si è mosso.",
+		"sente sparare un fucile in fondo al Military Ward e vede che nessun altro batte ciglio; un filo di fumo azzurro passa all'altezza della testa e si dirada.",
+		"distingue lo scoppio di un colpo di prova dal banco di un armaiolo, e subito dopo il piccolo grugnito dell'armaiolo stesso, che pare voler dire che la canna va bene.",
+	},
+	["ifo.subzone_enter.w26.military.002"] = {
+		"In alto nella Hall of Arms pendono vecchie bandiere, sbiadite al colore del tè leggero, le cuciture saltate qua e là. Nessuno di quelli a cui ho chiesto sa dirmi il nome di tutte, ma nessuno si sognerebbe di tirarne giù una.",
+		"Vicino alla volta del Military Ward gli stendardi di antiche campagne pendono indisturbati da così tanto che la polvere ci ha fatto sopra un pelo da velluto.",
+		"Gli stendardi della Hall of Arms sono sopravvissuti alle mani che li portavano. I nani li lasciano lassù, scoloriti, dove l'esercitazione possa vederli.",
+	},
+	["ifo.subzone_enter.w26.military.003"] = {
+		"segue con gli occhi un'armaiola che allaccia una corazza a un cliente, tirando ogni cinghia due volte e bussando sulla piastra con le nocche come una cuoca che saggia una pagnotta.",
+		"aspetta mentre un armaiolo gira piano attorno a un cliente in maglia nuova, pizzicando qui, tirando là, e alla fine gli dà una pacca sulla spalla per dire che va bene.",
+		"si attarda mentre un cliente in mezza armatura gira su se stesso davanti a un'armaiola, che fissa accigliata la fessura sotto un braccio come se l'avesse offesa.",
+	},
+	["ifo.subzone_enter.w26.military.004"] = {
+		"L'acciaio suona diverso nel Military Ward. Alla forgia squilla; qui schiocca e stride, due persone che imparano colpo su colpo fin dove arriva il braccio dell'altro.",
+		"La forgia fa le lame; il Military Ward scopre a cosa servono. Qui il suono è più brutto, e più onesto.",
+	},
+	["ifo.subzone_enter.w26.military.005"] = {
+		"Nel Military Ward nessuno cammina. Si procede.",
+		"Basta restare fermi qui dentro un po' troppo e qualcuno ti mette in mano un elmo e un posto in fila.",
+		"Sono solo di passaggio. Qualcuno lo dica al maestro d'armi prima che mi conti.",
+	},
+	["ifo.subzone_enter.w26.military.006"] = {
+		"nota un cinghiale sdraiato ai piedi di un cacciatore vicino agli addestratori, il muso sulle zampe anteriori, che segue l'esercitazione con la pazienza di una bestia che non ne ha mai avuto bisogno.",
+		"aggira un grosso felino disteso sulla pietra fresca accanto agli addestratori dei cacciatori, un orecchio che si volta a ogni ordine gridato e tutto il resto che li ignora.",
+		"vede il lupo di un cacciatore sonnecchiare contro il muro degli addestratori, svegliarsi giusto il tempo di guardare un allievo lasciar cadere l'arco, e riaddormentarsi con un sospiro.",
+	},
+	["ifo.subzone_enter.w26.military.007"] = {
+		"Un addestratore dalla barba grigia sta insegnando a qualcuno a cadere. Non a combattere: a cadere, rialzarsi e cadere un'altra volta. Il resto, dice, sono dettagli.",
+		"La lezione migliore che ho sentito nel Military Ward era di un vecchio addestratore: «Prima i piedi. Sempre prima i piedi. Le braccia possono venire dopo, se ne hanno voglia.»",
+	},
+	["ifo.subzone_enter.w26.military.008"] = {
+		"Di tutto ciò che l'Alleanza può schierare, buona parte impara il mestiere su questa pietra. A vedere le file che si esercitano ne sento il peso, e anche un po' di conforto.",
+		"È qui che l'acciaio nanico dell'Alleanza impara le buone maniere. Sono {g:contento|contenta}, molto in silenzio, che stia dalla mia parte.",
+	},
+	["ifo.subzone_enter.w26.military.009"] = {
+		"passa davanti a una panca dove tre nani seduti spalla a spalla passano la cote lungo le lame, con un raschio così regolare da sembrare un unico suono lungo.",
+		"si imbatte in una fila di arrotini alle loro mole, e quel raschio secco e costante {g:lo|la} accompagna per un bel tratto dentro il Military Ward.",
+		"sente lavorare le coti su una panca vicina, tre alla volta, così regolari che il suono mostra le cuciture solo quando un arrotino si ferma a provare il filo sul pollice.",
+	},
+	["ifo.subzone_enter.w26.military.010"] = {
+		"fa scorrere lo sguardo sul muro di pietra dietro i bersagli d'esercitazione, butterato da mille piccoli crateri, e su un unico foro pulito proprio al centro del segno dipinto.",
+		"studia la pietra dietro i bersagli, tutta bucherellata come una pagnotta di segale, e trova un cerchio di gesso tracciato attorno ai pochi colpi che qualcuno vuole ricordare.",
+	},
+	["ifo.subzone_enter.w26.military.011"] = {
+		"Un veterano accanto al campo d'esercitazione mi ha detto che alcune di queste formazioni nacquero contro i Wildhammer e i Dark Iron, quando il peggior nemico di un nano era un altro nano. Le esercitazioni le hanno tenute. Il ricordo, preferirebbero di no.",
+		"I maestri d'armi, racconta una guardia, insegnano ancora uno schieramento nato nella Guerra dei Tre Martelli. I vecchi nemici lasciano il segno nel modo in cui si sta in piedi, molto dopo che si è smesso di odiarli.",
+	},
+	["ifo.subzone_enter.w26.military.012"] = {
+		"indugia accanto a un fantoccio d'addestramento rammendato così spesso che i punti sono più della paglia, e la cui faccia dipinta, a giudicare dagli strati, è stata ridisegnata decine di volte.",
+		"osserva un fantoccio rattoppato con una dozzina di stoffe diverse, la smorfia dipinta ritoccata così tante volte da aver preso un'aria di stanco perdono.",
+	},
+	["ifo.subzone_enter.w26.military.013"] = {
+		"Senti qua. Ogni ordine gridato qui dentro sembra gridato da mille anni.",
+		"Qui dentro c'è sempre qualcuno a cui dicono di rifarlo, e stavolta per bene.",
+	},
+	["ifo.subzone_enter.w26.military.014"] = {
+		"Il Military Ward sa d'olio, di cuoio e della paglia dentro i fantocci. Odori puliti, quasi tutti. La fatica, quando la si insegna per bene, non puzza.",
+		"Olio da armi, sapone da sella, cuoio nuovo, paglia vecchia. Anche l'aria del Military Ward ha ricevuto l'ordine di stare in riga.",
+	},
+	["ifo.subzone_enter.w26.military.015"] = {
+		"guarda due compagni di allenamento finire uno scontro, stringersi l'avambraccio e indicarsi a vicenda l'errore con una parola sola, prima di ricominciare.",
+		"vede chiudersi un assalto sul campo d'esercitazione con una stretta d'avambraccio e due brevi cenni: lo scontro finito e la lezione, dall'aria che hanno, appena cominciata.",
+	},
+	["ifo.subzone_enter.w26.mystic.001"] = {
+		"nota un piccolo globo di luce azzurrina sospeso sopra lo scrittoio di un mago del Mystic Ward, fermo come una lampada e senza un filo di fumo, mentre le candele attorno tremolano invidiose.",
+		"vede una lettrice del Mystic Ward che lavora al chiarore di una luce evocata, sospesa accanto alla sua spalla, fresca e silenziosa, che si sposta quando lei volta pagina.",
+		"sosta presso uno scrittoio dove una luce evocata pende sopra un libro aperto, così ferma e pulita che la lettrice accanto ha lasciato spegnersi la candela senza accorgersene.",
+	},
+	["ifo.subzone_enter.w26.mystic.002"] = {
+		"Su una panca della Hall of Mysteries un nano sta dicendo a un sacerdote che il braccio non è niente, davvero, mentre lo regge come un pacco che non vuole far cadere. Il sacerdote gli dà ragione, con garbo, e si mette al lavoro lo stesso.",
+		"Nel Mystic Ward chiunque entri ferito giura che è solo un graffio. I guaritori l'hanno chiaramente già sentito, e si limitano a rimboccarsi le maniche.",
+		"Qualcuno entra zoppicando nell'angolo dei guaritori del Mystic Ward, si siede e comincia a spiegare. Il sacerdote sta già srotolando una benda. Le spiegazioni, qui, vengono dopo.",
+	},
+	["ifo.subzone_enter.w26.mystic.003"] = {
+		"passa accanto a un sacerdote e un paladino chini sullo stesso libro aperto, in disaccordo su una sola riga, con voci così basse da sembrare un accordo.",
+		"rallenta vicino a due figure in tonaca che discutono sottovoce di un passo di un vecchio testo, battendo a turno il dito sulla pagina come se toccasse alle parole decidere.",
+	},
+	["ifo.subzone_enter.w26.mystic.004"] = {
+		"guarda il fumo di un turibolo del Mystic Ward salire verso la volta in un unico filo ininterrotto, senza che nessuna corrente lo disturbi, come se la sala fosse stata costruita per tenerlo dritto.",
+		"vede l'incenso salire da una ciotola d'ottone in una sola riga grigia, così immobile che una tonaca di passaggio lo fa ondeggiare e tutti quelli vicini sembrano aspettare che si calmi.",
+		"scopre che nessuno passa in fretta davanti ai turiboli d'ottone del Mystic Ward. Il fumo si piegherebbe, e chissà perché qui a tutti sembra importare.",
+	},
+	["ifo.subzone_enter.w26.mystic.005"] = {
+		"In un angolo del Mystic Ward la pietra è fredda al tatto e una brina sottile orla la malta. Le lezioni di gelo di qualcuno, immagino, provate sul muro perché non poteva scappare.",
+		"C'è un tratto di parete, in questa sala, dove la brina non si scioglie del tutto, in una città costruita attorno a una fornace. Darei la colpa a un apprendista mago, e scommetto che glielo rinfacciano ancora.",
+	},
+	["ifo.subzone_enter.w26.mystic.006"] = {
+		"Un vecchio sacerdote mi ha detto che la Luce è arrivata tardi tra i nani, e che l'hanno accolta come accolgono tutto ciò che vale la pena tenere: lentamente, testardamente, e per sempre. In questa sala ci credo.",
+		"Tra i nani la Luce è più silenziosa che tra gli umani. Meno canti, più ascolto. Qui, nel Mystic Ward, mi piace così.",
+	},
+	["ifo.subzone_enter.w26.mystic.007"] = {
+		"assiste a uno studente che in un cerchio d'esercizio evoca un guizzo di fiamma, lo perde e ci riprova, mentre l'addestratore aspetta a mani giunte senza alcuna espressione.",
+		"è lì quando la magia di un allievo sfrigola in uno sbuffo di scintille, e l'addestratore si limita ad annuire all'aria vuota, come se il prossimo tentativo fosse già un po' migliore.",
+		"coglie un addestratore che corregge le mani di un allievo senza dire niente, girandogli appena un polso, e la scintilla successiva che prende e tiene.",
+	},
+	["ifo.subzone_enter.w26.mystic.008"] = {
+		"Sotto il mormorio del Mystic Ward c'è un suono più piccolo, il graffiare delle penne: copisti chini sugli scrittoi che trascrivono preghiere, protezioni e rimedi con una grafia molto più ordinata della mia.",
+		"Penne che grattano. È questo il vero suono della sala, quando smetti di aspettarti magie. Qui c'è sempre qualcuno che ricopia qualcosa per qualcun altro.",
+	},
+	["ifo.subzone_enter.w26.mystic.009"] = {
+		"Piano, adesso. Qui dentro qualcuno o prega o si concentra, e mi dispiacerebbe rovinare l'una o l'altra cosa.",
+		"Nel Mystic Ward abbasso sempre la voce. Soprattutto perché i maghi non mi sentano.",
+		"Hall of Mysteries. Il mistero più grande è dove trovino tutte queste candele.",
+	},
+	["ifo.subzone_enter.w26.mystic.010"] = {
+		"sfila accanto a scaffali di lino piegato e vasetti tappati in fondo alla sala dei guaritori, ognuno con un'etichetta scritta con cura e ogni etichetta, a quanto pare, corretta almeno una volta.",
+		"si sofferma davanti a una rastrelliera dove le bende arrotolate aspettano in fila come pagnotte in una bottega, e un sacerdote le conta con un dito, muovendo le labbra.",
+		"rallenta accanto a una fila di vasetti d'unguento nell'alcova dei guaritori, e sente un odore d'erbe pulito e amaro che taglia il fumo delle candele.",
+	},
+	["ifo.subzone_enter.w26.mystic.011"] = {
+		"Un mago nano, una sacerdotessa umana e una gnoma con una pergamena lunga quanto lei condividono un tavolo del Mystic Ward. Le loro arti non hanno quasi niente in comune. Il loro silenzio è identico.",
+		"Maghi, sacerdoti e paladini studiano tutti sotto lo stesso tetto, e su poco vanno d'accordo. Quello che hanno in comune è l'abitudine di alzare gli occhi, un istante, quando entra qualcuno, e poi tornare alla pagina.",
+	},
+	["ifo.subzone_enter.w26.mystic.012"] = {
+		"lascia correre lo sguardo sulle pareti scolpite della Hall of Mysteries, dove la luce delle lampade trova le rune antiche incise in profondità e lascia alle ombre quelle più leggere.",
+		"alza gli occhi alle rune incise nella pietra del Mystic Ward, alcune consumate quasi lisce, e distingue del gesso fresco nella più vecchia, come se qualcuno l'avesse ripassata per non dimenticarla.",
+		"segue una fila di rune incise lungo la parete finché non passa sotto uno scaffale messo lì chissà quando, e prosegue, si presume, dietro.",
+	},
+	["ifo.subzone_enter.w26.mystic.013"] = {
+		"L'unico posto di Ironforge dove nessuno vende niente. O quasi.",
+		"Più calmo, qui dentro. Persino la forgia sembra aspettare fuori dalla porta.",
+		"Scommetto che nel Mystic Ward nessuno ha più avuto fretta da quando hanno scavato la montagna.",
+	},
+	["ifo.subzone_enter.w26.mystic.014"] = {
+		"Il Mystic Ward è dove Ironforge tiene la sua pazienza. Fuori, in città, tutto si batte, si trascina o si grida; in questa sala si legge due volte e si dice una.",
+		"Ogni città ha bisogno di una stanza dove nessuno abbia fretta. Ironforge gliene ha dato un intero quartiere, e l'ha riempito di gente che misura la vita in pagine.",
+	},
+	["ifo.subzone_enter.w26.tinker.001"] = {
+		"aggira con cautela un progetto disteso sul pavimento di Tinker Town, con gli angoli tenuti fermi da quattro chiavi inglesi e da uno gnomo addormentato.",
+		"si fa strada accanto a un grande foglio di disegni srotolato sulla pietra, fermato da chiavi e da una tazza da tè, mentre la proprietaria ci gattona sopra con una matita tra i denti.",
+		"per poco non calpesta un progetto disegnato col gesso direttamente sul pavimento di Tinker Town, e si becca un'occhiataccia dallo gnomo che sta cancellando a metà un ingranaggio.",
+	},
+	["ifo.subzone_enter.w26.tinker.002"] = {
+		"Un inventore mi ha raccontato, con estrema calma, come Gnomeregan fu invasa dal veleno per ricacciare giù i trogg. Il veleno ha funzionato. Solo che non sapeva quando fermarsi.",
+		"Gli gnomi non dicono che Gnomeregan è perduta. Dicono che è stata «evacuata», come se la parola fosse una valvola che si può ancora richiudere.",
+	},
+	["ifo.subzone_enter.w26.tinker.003"] = {
+		"sente uno scoppio attutito da un banco da lavoro di Tinker Town e nota che nessuno si volta; uno gnomo allunga soltanto la mano verso un taccuino e fa un segno.",
+		"sobbalza a un botto dietro un banco da lavoro, e vede tre gnomi gridare a turno «tutto a posto!» senza alzare gli occhi dal proprio lavoro.",
+		"trasalisce a uno schiocco secco dietro una pila di casse; spunta uno gnomo, annerito dalle sopracciglia in giù, che annuncia a nessuno in particolare che la teoria regge.",
+	},
+	["ifo.subzone_enter.w26.tinker.004"] = {
+		"A Tinker Town tutto è costruito ad altezza di gnomo: i banconi, gli sgabelli, le maniglie delle porte. I visitatori alti vanno in giro un po' curvi, come chi chiede scusa ai mobili.",
+		"I banchi da lavoro, qui, arrivano al ginocchio di un umano. Gli gnomi lì davanti sembrano comodissimi, e gli umani venuti a comprare sembrano scale a pioli piegate in uno sgabuzzino.",
+	},
+	["ifo.subzone_enter.w26.tinker.005"] = {
+		"Regola di Tinker Town: non toccare niente che ticchetti. O che ronzi. O che se ne stia zitto. Quelli zitti mi preoccupano più di tutti.",
+		"Se fuma, funziona. Se smette di fumare, scappa. Mi dicono che qui la saggezza è questa.",
+	},
+	["ifo.subzone_enter.w26.tinker.006"] = {
+		"contempla una parete di cassettini, centinaia, dove uno gnomo smista viti per misura con una pinzetta e il volto sereno di uno studioso.",
+		"ammira uno gnomo che apre senza guardare un cassetto su centinaia, ne prende esattamente un bulloncino e lo richiude con uno scatto.",
+		"si sofferma accanto a una gnoma che divide ingranaggi in una teglia da dolcetti secondo il numero di denti, contandoli uno a uno sottovoce.",
+	},
+	["ifo.subzone_enter.w26.tinker.007"] = {
+		"Gnomeregan è sotto le colline di Dun Morogh, a poca strada dalla porta. Abbastanza vicina per andarci. Troppo avvelenata per viverci. Così ci facciamo una casa in un angolo della montagna di qualcun altro, e teniamo accese le lampade.",
+		"I nani sono stati generosi: un angolo della montagna, nessuna domanda. L'abbiamo riempito in una stagione e ne siamo grati. Ma a Tinker Town nessuno lo chiama mai più di «per adesso».",
+	},
+	["ifo.subzone_enter.w26.tinker.008"] = {
+		"Gli gnomi parlano dell'Alto Inventore Mekkatorque come i marinai parlano di un buon capitano in acque cattive: con orgoglio, con affetto, e con un occhio alle onde.",
+		"Nomina Mekkatorque a Tinker Town e tre gnomi ti racconteranno il suo ultimo piano, e non ci saranno due versioni uguali. Tutti e tre sicurissimi.",
+	},
+	["ifo.subzone_enter.w26.tinker.009"] = {
+		"nota che quasi ogni gnomo di Tinker Town porta gli occhialoni alzati sulla fronte, e che i pochi che li tengono sugli occhi sono quelli a cui tutti gli altri lasciano spazio.",
+		"assiste alla scena di una gnoma che si cala gli occhialoni sugli occhi a metà di una frase, e degli gnomi attorno che fanno un passo indietro all'unisono, senza bisogno di chiedere perché.",
+		"scorge una gnoma con tre paia di occhialoni impilati sulla fronte, ognuno di una tinta diversa, che sceglie con grande cura prima di chinarsi sul banco.",
+	},
+	["ifo.subzone_enter.w26.tinker.010"] = {
+		"Tinker Town non ha l'odore del resto di Ironforge. Meno carbone, più rame caldo e olio da lampada, e quel sentore acre di una scintilla saltata dove non doveva.",
+		"Olio, stagno da saldare, feltro bruciacchiato, un bollitore acceso chissà dove. Gli gnomi cucinano e inventano sullo stesso banco, ne sono quasi {g:sicuro|sicura}, e ogni tanto confondono le due cose.",
+	},
+	["ifo.subzone_enter.w26.tinker.011"] = {
+		"A Tinker Town «quasi finito» è un indirizzo, non una promessa.",
+		"Qui tutto è un prototipo. Compreso, sospetto, il pavimento.",
+		"Neanche un minuto a Tinker Town e tre cose diverse mi hanno già fischiato dietro.",
+	},
+	["ifo.subzone_enter.w26.tinker.012"] = {
+		"sente salire dal pavimento di Tinker Town un brontolio lungo e basso, mentre un vagone del tram passa nel tunnel profondo, e vede un boccale su un banco vicino spostarsi di un dito verso il bordo.",
+		"osserva che gli gnomi più vicini al Deeprun Tram posano una mano aperta sul banco quando il pavimento comincia a vibrare, tenendo fermi i pezzetti finché il rombo non passa.",
+		"coglie il tintinnio leggero delle rotaie dal passaggio del Deeprun Tram, un suono che ogni gnomo nei dintorni sembra sentire e a cui nessuno bada.",
+	},
+	["ifo.subzone_enter.w26.tinker.013"] = {
+		"Pietra nanica, ottone gnomesco. I muratori hanno scolpito questa sala per un popolo, e l'altro ci ha imbullonato un'intera città sulle pareti, e a nessuno dei due sembra dispiacere.",
+		"I nani hanno scavato gli archi; gli gnomi ci hanno appeso la loro vita. È il genere d'amicizia più paziente, quella che presta un soffitto e non chiede niente in cambio.",
+	},
+	["ifo.subzone_enter.w26.tinker.014"] = {
+		"si ferma a guardare un fabbro nano e un'ingegnera gnoma che discutono su un'unica sbarra piegata, lui per prenderla a martellate e lei per misurarla prima, ciascuno con in mano l'attrezzo che gli dà ragione.",
+		"scivola accanto a un nano e a uno gnomo chini sullo stesso pezzo rotto, uno che dice «calore» e l'altro «calcoli», con la pazienza di vecchi amici che finiranno per avere ragione tutti e due.",
+	},
+	["ifo.subzone_enter.w26.tinker.015"] = {
+		"Uno scoiattolo a molla mi ha seguito per una dozzina di passi, ticchettando, poi ha perso interesse ed è tornato sferragliando dal suo gnomo. Ho subito giudizi peggiori.",
+		"Qualcosa di meccanico mi segue da quando ho messo piede qui. Piccolo, d'ottone, educatissimo. Credo che si sia perso. Credo che pensi che mi sia {g:perso|persa} io.",
+	},
+	["ifo.thanks.w26.thank.001"] = {
+		"Ti sono {g:obbligato|obbligata}. Parole semplici, ma a Ironforge 'semplice' è un complimento.",
+		"Grazie, e mi fermo qui. I nani dicono che un grazie breve sta meglio di uno lungo.",
+		"Dico solo questo: grazie. In questa città basta e avanza.",
+	},
+	["ifo.thanks.w26.thank.002"] = {
+		"Grazie! Ti stringerei la mano, ma la mia è nera di fuliggine.",
+		"Ecco una stretta di mano per ringraziarti: la fuliggine è in omaggio.",
+		"Ti darei una pacca sulla spalla, ma ci lascerei un'impronta nera. Grazie comunque!",
+	},
+	["ifo.thanks.w26.thank.003"] = {
+		"Te ne sono {g:grato|grata}. Prendi il mio grazie: squadrato e posato per durare, come le pietre di questa città.",
+		"Hai la mia gratitudine, posata salda come ogni pietra di queste sale.",
+		"Che il mio grazie duri più di queste mura, e le mura durano da un pezzo.",
+	},
+	["ifo.thanks.w26.thank.004"] = {
+		"Grazie davvero. La prossima volta che passi per il Commons, il primo bicchiere lo offro io.",
+		"Vieni a cercarmi alla Stonefire Tavern, prima o poi, e lascia che offra io un giro.",
+		"Ti ringrazio. Ti devo un boccale, e i boccali li pago sempre.",
+	},
+	["ifo.thanks.w26.thank.005"] = {
+		"Grazie. Non dovevi farlo, ed è proprio questo che conta.",
+		"In una città così indaffarata, qualcuno che si ferma per un altro non è cosa da poco. Grazie.",
+		"La gentilezza che si ferma in mezzo alla folla è la migliore. Ti ringrazio.",
+	},
+	["ifo.thanks.w26.thank.006"] = {
+		"Farei un discorso, ma le incudini lo coprirebbero, quindi: grazie.",
+		"Grazie. Più forte? GRAZIE! Ecco, l'hanno sentito anche i fabbri.",
+		"Ti ringrazio urlando, perché qui dentro niente di più sommesso sopravvive!",
+	},
+	["ifo.thanks.w26.thank.007"] = {
+		"Grazie, e grazie anche da parte della pietra. Un nano non dimentica una gentilezza.",
+		"Hai la mia gratitudine. Khaz Modan si ricorda dei suoi amici, e io pure.",
+	},
+	["ifo.thanks.w26.thank.008"] = {
+		"Grazie. Hai reso migliore quest'ora sotto la montagna.",
+		"Ci sorriderò sopra per tutta la traversata della Great Forge. Grazie.",
+		"Mille grazie. Per questo farò il giro dell'anello col passo più leggero.",
+	},
+	["ifo.thanks.w26.thank.009"] = {
+		"Secondo i conti degli gnomi questo vale almeno tre ingranaggi e una molla. Grazie!",
+		"Uno gnomo ti costruirebbe una macchina per dirlo meglio. Io ho solo parole: grazie!",
+		"Se fossi un inventore, ti costruirei una macchina dei ringraziamenti. Probabilmente esploderebbe.",
+	},
+	["ifo.thanks.w26.thank.010"] = {
+		"Grazie. Non lo dico spesso quanto dovrei, quindi questo è sentito.",
+		"È una parola piccola per una città così grande, ma è l'unica che ho. Grazie.",
+		"Non rispondere niente. Sappi solo che lo pensavo davvero: grazie.",
+	},
+	["ifo.thanks.w26.thank.011"] = {
+		"Vali più di qualsiasi cosa alla casa d'aste. Grazie!",
+		"Ti sono {g:grato|grata} davvero. In tutte le bancarelle del Commons non c'è niente che valga tanto.",
+		"Se la gentilezza si vendesse all'asta, mi avresti appena {g:rovinato|rovinata}. Grazie.",
+	},
+	["ifo.thanks.w26.thank.012"] = {
+		"Lo farei incidere su una tavoletta per la Hall of Explorers, se la accettassero. Grazie.",
+		"Nella Hall of Explorers c'è posto per un'altra piccola reliquia: questo grazie.",
+		"Grazie. L'Explorers' League custodisce cose più antiche, ma nessuna che terrei più volentieri.",
+	},
+	["ifo.thanks.w26.thank.013"] = {
+		"Nelle lunghe guerre di Khaz Modan c'è stata poca gentilezza. Questa non la sprecherò. Grazie.",
+		"Questa montagna ha retto alla Seconda Guerra a forza di ostinazione e piccole gentilezze. Grazie per una di quelle.",
+		"Gli esuli di Gnomeregan dicono che una gentilezza vale più di una città. Loro lo sanno bene. Grazie.",
+	},
+	["ifo.thanks.w26.thank.014"] = {
+		"Sì, grazie. Non facciamone un affare.",
+		"Riconoscenza, ecco. E adesso circola, che la sala è piena.",
+	},
+	["ifo.toast.w26.toast.001"] = {
+		"Alla salute dei minatori, che scendono più in fondo di tutti e risalgono più sporchi di tutti!",
+		"Un boccale per i minatori! Ogni moneta di questa città è nata dalla loro schiena dolorante.",
+		"Beviamo ai picconi e a chi li maneggia, laggiù al buio dove nessuno applaude.",
+	},
+	["ifo.toast.w26.toast.002"] = {
+		"Alzateli per gli inventori di Tinker Town, e per ogni invenzione che questa settimana non è esplosa!",
+		"All'ingegneria degli gnomi! Che funzioni, e se non funziona, che si guasti da un'altra parte.",
+		"Boccali su per gli gnomi, che non hanno mai incontrato un problema che non sapessero rendere più rumoroso!",
+	},
+	["ifo.toast.w26.toast.003"] = {
+		"A Khaz Modan, ai Bronzebeard e al re sull'High Seat!",
+		"Su i boccali, ragazzi e ragazze! A Magni, e a ogni sala che custodisce!",
+		"Alla montagna che non è mai caduta, né nella Seconda Guerra né mai!",
+	},
+	["ifo.toast.w26.toast.004"] = {
+		"All'Explorers' League, che fra mille anni dissotterrerà questo boccale e ci litigherà sopra!",
+		"Un brindisi alla Hall of Explorers: che trovino tutto, e lo etichettino con gentilezza.",
+		"Qualcuno beva per Brann Bronzebeard, che è in esplorazione e si perde questo giro!",
+	},
+	["ifo.toast.w26.toast.005"] = {
+		"Alla salute del turno tardo alle fornaci, che tiene calda l'intera montagna mentre sonnecchia.",
+		"Uno per i fuochisti. Nessuno li vede, e tutti stanno al caldo.",
+		"Beviamo a chi sta alimentando le fornaci proprio adesso. Non sapranno mai di questo boccale, e va bene così.",
+	},
+	["ifo.toast.w26.toast.006"] = {
+		"Agli arieti di Ironforge: testardi, fedeli, e compagnia migliore di molti!",
+		"Un brindisi agli arieti, che hanno riportato a casa più nani di qualsiasi strada!",
+		"Un boccale agli arieti, che si lamentano meno dei loro cavalieri e puzzano più o meno uguale.",
+	},
+	["ifo.toast.w26.toast.007"] = {
+		"A Gnomeregan! Un giorno torneremo a bere lì, quando avrà smesso di brillare.",
+		"Salute! A Mekkatorque, e a ogni gnomo che sia mai ripartito da una sola chiave inglese.",
+	},
+	["ifo.travel.w26.stone.001"] = {
+		"Per primo se ne va il caldo. Prima del suono, prima della pietra sotto gli stivali, il tepore delle sale molla la presa, e so di essere già per metà altrove.",
+		"Prima il calore mi scivola via di dosso come un mantello che qualcuno mi tolga dalle spalle. Solo dopo il rumore gli va dietro.",
+		"Il calore è la prima cosa che la pietra si prende. Le mani mi si raffreddano tutt'intorno mentre le sale risuonano ancora da ogni parte.",
+	},
+	["ifo.travel.w26.stone.002"] = {
+		"si fa immobile con la pietra fra le mani a coppa, e una guardia lì vicino stringe meglio l'asta, poi allenta la presa quando comincia il solito bagliore: ne ha viste parecchie.",
+		"si blocca con la pietra in mano, e la guardia del posto più vicino ne osserva le mani, decide che non stringono niente di peggio di una via d'uscita e guarda altrove.",
+		"tiene la pietra appena dentro il campo visivo di una guardia; gli occhi della guardia vi si posano un attimo, la giudicano innocua e tornano alla folla.",
+	},
+	["ifo.travel.w26.stone.003"] = {
+		"In una città di scalpellini tengo in mano il sasso più prezioso che possiedo, e qualunque muratore di qui lo butterebbe tra le macerie senza degnarlo di uno sguardo.",
+		"Pietra grigia qualunque, levigata dal mio pollice. Un nano la direbbe un pessimo materiale da costruzione. Sta per spostarmi più lontano di quanto un muro abbia mai spostato chiunque.",
+		"Di tutta la pietra di Ironforge, questo piccolo grumo è l'unico pezzo che voglia portarmi da qualche parte. I muratori inorridirebbero.",
+	},
+	["ifo.travel.w26.stone.004"] = {
+		"A metà del conto della pietra mi ricordo della cosa che volevo ritirare dal Vault. Troppo tardi. Aspetterà. Lì dentro aspetta tutto.",
+		"Ovviamente mi viene in mente adesso, con la pietra già calda: la commissione in banca che volevo sbrigare per prima. Il caveau la terrà; tiene tutto.",
+		"La pietra sta già lavorando quando mi ricordo di quello che è ancora nella mia cassetta in banca. Pazienza. I banchieri lo custodiranno meglio di me.",
+	},
+	["ifo.travel.w26.stone.005"] = {
+		"avvia la pietra accanto a uno gnomo con un taccuino, che lancia un'occhiata al bagliore, consulta un timer da taschino e annota qualcosa con ogni segno d'interesse.",
+		"attira lo sguardo di uno gnomo di passaggio, che si ferma a cronometrare il bagliore della pietra con un orologino d'ottone e sembra un po' deluso dal risultato.",
+		"viene {g:osservato|osservata} da vicino da un bambino gnomo a bocca aperta, che appena non resta più nessuno da guardare va a ispezionare il pavimento vuoto.",
+	},
+	["ifo.travel.w26.stone.006"] = {
+		"Nessuno lascia Ironforge a piedi senza passare davanti alle guardie e per il lungo corridoio fino al portone. Io me ne vado senza l'una cosa e senza l'altra. Sembra di sgattaiolare via da un banchetto nel mezzo di un brindisi.",
+		"Niente portone, niente ultimo sguardo lungo il gran corridoio. Andarsene così è pratico e un po' scortese, come piantare una conversazione prima che l'altro abbia finito la frase.",
+	},
+	["ifo.travel.w26.stone.007"] = {
+		"Finite la discussione senza di me. Tanto so già di avere ragione.",
+		"Continuate a fare baccano. Voglio ritrovarlo intatto.",
+		"Dite ai fabbri che li ho salutati. Tanto non sentiranno neanche voi.",
+	},
+	["ifo.travel.w26.stone.008"] = {
+		"lascia che la luce pallida della pietra salga e passi inosservata fra le lampade e il riverbero rosso delle sale: in una città così luminosa, una piccola luce che se ne va non fa notizia.",
+		"si avvolge nel tenue chiarore della pietra, e nelle sale tinte di rosso dalle forge nessuno lo distingue da qualsiasi altro lume: la partenza avviene sotto gli occhi di tutti, e nessuno la vede.",
+	},
+	["ifo.travel.w26.stone.009"] = {
+		"Qui vicino qualcuno conta ad alta voce i colpi di martello per un apprendista. Prendo in prestito il conto. Più o meno all'otto, la città smette di esserci.",
+		"La voce di un fabbro che scandisce i colpi per chi regge la mazza: uno, due, tre. Tengo stretta la pietra e lascio che il conto mi porti. La fine non la sento mai.",
+	},
+	["ifo.travel.w26.stone.010"] = {
+		"Il pollice trova il punto consumato della pietra, la piccola conca che ci ha scavato a forza di partenze. In una città dove le scale si consumano sotto gli stivali, mi pare giusto.",
+		"Sulla faccia della pietra c'è un incavo che ha la forma esatta del mio pollice. Le scale di Ironforge sono consumate allo stesso modo, dai piedi. Ogni pietra, qui, tiene il registro del proprio uso.",
+	},
+	["ifo.weather_change.w26.blizzard.001"] = {
+		"Un fremito ha attraversato il pavimento poco fa. Tutti i nani in vista hanno alzato gli occhi alla roccia sovrastante, hanno atteso, poi sono tornati al lavoro. Un tuono, allora, non la montagna.",
+		"La pietra sotto gli stivali ha tremato, appena. I minatori intorno a me hanno guardato il soffitto come sanno fare solo i minatori, e si sono rilassati: solo la tempesta di fuori, che rotola sulle vette.",
+		"Qualcosa di basso e lungo è passato nella roccia un momento fa. Un fabbro accanto a me ha detto «tuono» prima che potessi chiedere, senza alzare gli occhi dall'incudine.",
+	},
+	["ifo.weather_change.w26.blizzard.002"] = {
+		"guarda quattro montanari legarsi in cordata all'ingresso e uscire nella tempesta a cercare un carro in ritardo da Kharanos, l'ultimo che stringe il nodo due volte.",
+		"si fa da parte mentre una fila di montanari in cordata esce nella tempesta a recuperare chi è rimasto bloccato sulla strada, le lanterne appese alla cintura.",
+		"vede una squadra di soccorso rientrare dalla tempesta con un carrettiere mezzo congelato avvolto nel mantello di una guardia, e sente tutta la sala d'ingresso sciogliersi di colpo.",
+	},
+	["ifo.weather_change.w26.blizzard.003"] = {
+		"Mi si tappano le orecchie di continuo. Un nano al tavolo accanto dice che è la tempesta che si appoggia alla montagna, e che ci farò l'abitudine. Ha bevuto quattro birre ed è sicurissimo.",
+		"Orecchie tappate senza motivo. «Tempesta» grugnisce il minatore vicino a me. «Un tempo così grosso preme su tutta la montagna, e la montagna preme su di te.»",
+		"Le orecchie non mi danno pace. L'oste dice che è l'effetto di una tempesta sulle vette su chi non è nato qui sotto, e che i nani non se ne accorgono mai. Sospetto che i nani non lo ammettano mai.",
+	},
+	["ifo.weather_change.w26.blizzard.004"] = {
+		"guarda le guardie spingere due bracieri di ferro fin sulla soglia e caricarli per bene: con la tempesta sulla strada, chi entra barcollando non deve aspettare per scaldarsi.",
+		"trova un paio di guardie che alimentano un braciere piazzato appena dentro l'ingresso, per i viaggiatori battuti dalla tempesta che arrivano troppo intirizziti per andare oltre.",
+		"si ferma accanto a un braciere che le guardie hanno trascinato vicino all'ingresso, dove un gruppetto di viaggiatori appena usciti dalla tempesta tiene i palmi aperti e non dice nulla.",
+	},
+	["ifo.weather_change.w26.blizzard.005"] = {
+		"Con quel tempo nessuno va da nessuna parte. Prendi uno sgabello e raccontami qualcosa che non ho ancora sentito.",
+		"Senti come brontola la pietra? È la tempesta che chiede di entrare. La risposta è no.",
+		"Tempesta sulla montagna. Chissà dove, là fuori, una strada si sta riempiendo, e io non ci sono sopra.",
+	},
+	["ifo.weather_change.w26.blizzard.006"] = {
+		"Ogni volta che il tuono rotola, dalle volte scende un po' di polvere nella luce delle lampade, fine come farina. I nani non se la scuotono nemmeno di dosso.",
+		"La tempesta è troppo in alto per sentirla, ma non per vederla: ogni tanto un velo sottile di polvere di roccia scende accanto alle lampade e si posa su cappelli e spalle.",
+	},
+	["ifo.weather_change.w26.blizzard.007"] = {
+		"sente il maestro dei grifoni dire a una fila di viaggiatori che finché soffia la tempesta non vola niente, e li guarda sedersi sui bagagli in una lunga fila rassegnata.",
+		"nota gli addestratori che incappucciano i grifoni uno dopo l'altro: pare che la tempesta abbia chiuso le rotte, e le bestie lo sapevano prima che glielo dicesse qualcuno.",
+		"vede un corriere discutere con il maestro dei grifoni a proposito della tempesta, perdere, e trascinarsi verso la taverna con il dispaccio ancora sotto il braccio.",
+	},
+	["ifo.weather_change.w26.blizzard.008"] = {
+		"La tempesta ha intrappolato in città una folla di viaggiatori, e si sente nelle sale: più accenti del solito, più gente che chiede la strada, più sconosciuti che dividono le panche perché non c'è altro posto.",
+		"Fuori tempesta, e la città è piena di gente che a quest'ora doveva essere già partita. Girano per le sale in abiti da viaggio, zaino ancora in spalla, come se la partenza potesse ripartire da un momento all'altro.",
+		"Mezza gente in questa sala è vestita per una strada che non può prendere. La tempesta l'ha in pugno, e nessuno sa bene cosa fare delle ore sotto una montagna.",
+	},
+	["ifo.weather_change.w26.blizzard.009"] = {
+		"alza gli occhi agli stendardi appesi nella sala d'ingresso, che schioccano e tirano sulle aste quando le raffiche della tempesta trovano la strada dal portone.",
+		"vede due guardie calare uno stendardo vicino all'ingresso prima che le raffiche della tempesta lo strappino, e piegarlo in due con grande cura, come una tovaglia dopo un banchetto.",
+	},
+	["ifo.weather_change.w26.blizzard.010"] = {
+		"Un vecchio minatore alla taverna dice che una tempesta sulle vette è solo il tempo che prova la porta della montagna, e che ci prova da prima che ci fossero nani a sentirlo bussare.",
+		"Secondo un minatore dalla barba grigia, le tempeste vengono a Dun Morogh a litigare con la montagna, e la montagna non ha mai perso una volta. Sembrava prenderla come una faccenda personale.",
+		"«Lascia che soffi» mi ha detto un vecchio fabbro, sentendo parlare della tempesta. «Soffiava quando hanno scavato la prima sala, e la sala è ancora qui.»",
+	},
+	["ifo.weather_change.w26.blizzard.011"] = {
+		"nota che finché dura la tempesta le guardie del portone vengono sostituite il doppio delle volte, e ogni coppia rientra con le labbra livide e zitta, dritta verso la prima bevanda calda.",
+		"scorge una guardia rientrare da un breve turno sotto la tempesta e restare a battere i piedi accanto a un pilastro, il ghiaccio nella barba, mentre il sergente conta le teste per accertarsi che siano tornati tutti.",
+		"osserva un sergente accorciare i turni al portone per la tempesta, mandando fuori guardie fresche ogni poco e contandole una per una quando rientrano.",
+	},
+	["ifo.weather_change.w26.blizzard.012"] = {
+		"Giù a Tinker Town l'indicatore di tempeste starà suonando il suo campanellino d'ottone fino a staccarlo. L'abbiamo costruito per avvisare di un tempo così, e avvisa con grande scrupolo.",
+		"A Tinker Town c'è un misuratore di tempeste che starà girando come impazzito. Precisione gnomesca: ci dice, con tre decimali, quello che le guardie del portone hanno già detto con una parola sola.",
+	},
+	["ifo.weather_change.w26.blizzard.013"] = {
+		"La tempesta ha chiuso la strada. Da bere offre chi aveva in programma di partire per primo.",
+		"È una tempesta come si deve, a giudicare dalle facce al portone. L'aspetto passare in compagnia, se c'è qualcuno.",
+		"Sentila, là fuori. La montagna ha le spalle larghe: che il tempo se lo prenda lei.",
+	},
+	["ifo.weather_change.w26.blizzard.014"] = {
+		"sente il tuono di una tempesta rotolare giù per la sala d'ingresso dal buio oltre il portone, e vede un lampionaio alzare tutti gli stoppini, come per rispondergli.",
+		"ascolta un brontolio lontano attraversare la pietra: là fuori è buio e infuria la tempesta, dicono le guardie, e i lampionai hanno acceso l'ingresso il doppio del solito per chi è ancora sulla strada.",
+	},
+	["ifo.weather_change.w26.blizzard.015"] = {
+		"La viaggiatrice accanto a me è entrata dalla tempesta da un bel pezzo e non ha ancora lasciato il boccale. Le mani hanno smesso di tremare; il resto di lei deve ancora raggiungerle.",
+		"Ho visto qualcuno entrare dalla tempesta e sedersi senza una parola, il mantello ancora addosso, gli occhi a terra. Dopo un po' un nano gli ha messo davanti una scodella e se n'è andato. Tutta la conversazione è stata quella.",
+	},
+	["ifo.weather_change.w26.blizzard.016"] = {
+		"nota che ogni tavolo vicino alla taverna è diventato una partita a dadi, tenuta in piedi da viaggiatori che la tempesta ha bloccato e che non hanno più nient'altro da perdere.",
+		"guarda viaggiatori bloccati insegnarsi a vicenda giochi di carte dai quattro angoli del mondo su una cassa capovolta, mentre le voci sulla tempesta girano insieme alle carte.",
+	},
+	["ifo.weather_change.w26.clearing.001"] = {
+		"trova all'ingresso una folla che prima non c'era, viaggiatori che si caricano gli zaini e controllano le cinghie: è arrivata voce che il tempo si è rasserenato, e chi aspettava se ne va tutto insieme.",
+		"si scosta davanti a un'ondata improvvisa di viaggiatori diretti al portone con lo zaino in spalla: fuori il tempo si è aperto, dicono le guardie, e l'attesa è finita.",
+		"guarda le panche vicino all'ingresso svuotarsi nel giro di pochi istanti, mentre la notizia che il tempo si è fatto bello corre lungo la sala.",
+	},
+	["ifo.weather_change.w26.clearing.002"] = {
+		"Una guardia dice che con il tempo sereno e fermo il fumo degli sfiatatoi della città sale dritto sopra la montagna, come una fila di colonne. Ironforge, vista da fuori, che scrive il proprio nome.",
+		"Mi dicono che con un tempo bello e senza vento come questo il fumo delle forge esce dagli sfiatatoi della montagna in fili grigi e diritti che si vedono da Kharanos. Chissà dove, là fuori, qualcuno sta guardando la città al lavoro.",
+	},
+	["ifo.weather_change.w26.clearing.003"] = {
+		"Il tempo si è aperto, dicono. Se devi andare da qualche parte, questo è il momento.",
+		"Fuori è bello, a quanto pare. La strada non resterà così gentile a lungo.",
+		"Finalmente sereno, là fuori. Chi va a Kharanos, io partirei finché tiene.",
+	},
+	["ifo.weather_change.w26.clearing.004"] = {
+		"nota la taverna stranamente spaziosa, e l'oste che lucida boccali che nessuno aspetta: fuori il tempo si è rasserenato, e metà degli habitué ha trovato un motivo per mettersi in strada.",
+		"passa accanto a un oste appoggiato al banco senza niente da fare, che guarda storto verso il portone come se il bel tempo di fuori fosse stato organizzato contro di lui.",
+		"vede le lunghe tavolate della taverna ridotte a pochi gomiti: con il tempo sereno i viaggiatori che le riempivano se ne sono andati, e l'oste conta quello che hanno lasciato.",
+	},
+	["ifo.weather_change.w26.clearing.005"] = {
+		"Ora che il tempo si è aperto i montanari escono in forze: ronde lunghe, zaini per più giorni, fucili a tracolla. Il bel tempo è quando ci si occupa della strada.",
+		"Tempo sereno, e un'intera compagnia di montanari che sfila fuori a percorrere le strade che prima non poteva. Quando avranno finito, sulla via per Kharanos ci saranno meno sorprese.",
+		"Ora che fuori è bello, le ronde recuperano il tempo perso. Ho contato tre squadre uscire nel tempo che mi ci è voluto per comprare una pagnotta.",
+	},
+	["ifo.weather_change.w26.clearing.006"] = {
+		"ascolta il maestro dei grifoni chiamare una rotta dopo l'altra: il tempo si è aperto, e ogni volo rimasto in attesa parte tutto insieme.",
+		"guarda gli addestratori sellare un grifone dopo l'altro in tutta fretta, con una fila di viaggiatori che scalpita alle loro spalle: finalmente bel tempo sulle rotte.",
+		"si ferma accanto a un addestratore che passa una mano lungo un collo irrequieto e ride: le bestie hanno sentito il tempo cambiare prima che la notizia arrivasse al posatoio, dice.",
+	},
+	["ifo.weather_change.w26.clearing.007"] = {
+		"L'aria del portone ha un altro odore quando là fuori il tempo si rasserena: pungente e pulita, come una lama appena passata sulla cote. Per un attimo taglia il fumo del carbone, poi la città se la inghiotte.",
+		"Un filo d'aria fredda arriva da fuori, sottile e pulitissimo. Anche il bel tempo ha un odore, a quanto pare, e in mezzo a tutto questo fumo è come sentire il proprio nome in mezzo alla folla.",
+	},
+	["ifo.weather_change.w26.clearing.008"] = {
+		"si scosta davanti a un corteo di gnomi che spinge verso il portone un marchingegno a tre eliche: il tempo si è aperto, e vogliono scoprire che cosa fa.",
+		"schiva una coppia di gnomi che passa di corsa con una cassa su cui c'è scritto a lettere enormi NON FAR CADERE, diretti al portone: bel tempo fuori vuol dire che qualcosa sta per essere collaudato.",
+		"vede una gnoma fermare una guardia e chiedere che tempo fa fuori, sentire la parola «sereno» e correre verso Tinker Town chiamando a gran voce i suoi assistenti.",
+	},
+	["ifo.weather_change.w26.clearing.009"] = {
+		"Il tempo si è aperto e per una volta i carri arrivano puntuali: lana, stagno, sacchi d'orzo dalle fattorie del lago. Si sentono le voci dei mercanti alzarsi, un banco dopo l'altro.",
+		"Bel tempo fuori vuol dire carri pieni dentro. I mercanti del Commons scaricano più in fretta di quanto i facchini riescano a portare, e ci litigano sopra con autentica allegria.",
+		"Ogni carro che non riusciva a passare sta passando adesso, tutti insieme. Le sale sono piene di facchini, e i mercanti hanno l'aria contenta di chi si è visto ripagare l'attesa.",
+	},
+	["ifo.weather_change.w26.clearing.010"] = {
+		"Tempo sereno, dicono. Ci crederò quando lo spiffero del portone smetterà di cercare di portarmi via le orecchie.",
+		"Pare che fuori sia bello. Splendido. Lo ammirerò da qui, accanto a questa lampada.",
+	},
+	["ifo.weather_change.w26.clearing.011"] = {
+		"nota una guardia che rientra dal portone da una notte limpida e gelida, con la brina che gli argenta i bordi dell'elmo, e la guarda diventare goccioline d'acqua nella luce delle lampade.",
+		"vede le guardie sulla soglia imbacuccate fino agli occhi: fuori la notte si è fatta limpida e dura di gelo, e il freddo entra con ogni folata.",
+	},
+	["ifo.weather_change.w26.clearing.012"] = {
+		"Fuori si è rasserenato, dicono. Con un tempo così, dal gradino del portone si vede tutta la valle fino a Kharanos. Tra un po' vado a guardare. Un nano dovrebbe vedere la terra che la montagna custodisce.",
+		"Il tempo si è aperto. Certi nani, quando succede, escono sul gradino solo per stare lì a guardare giù per la valle, e rientrano senza una parola. Ogni anno li capisco un po' di più.",
+	},
+	["ifo.weather_change.w26.clearing.013"] = {
+		"guarda una spedizione della Explorers' League sfilare verso il portone, mappe arrotolate, picconi legati agli zaini, uno studioso in coda che discute ancora del percorso: il tempo si è aperto e intendono approfittarne.",
+		"lascia passare una colonna di scavatori della Hall of Explorers che finalmente parte, con il tempo di fuori abbastanza bello per cominciare il lungo cammino verso le Badlands.",
+		"vede uno studioso nano confrontare una lista con una pila di casse mentre i facchini le portano via verso il portone: bel tempo, e con lui comincia la stagione degli scavi della League.",
+	},
+	["ifo.weather_change.w26.clearing.014"] = {
+		"Chi entra adesso ha un'aria diversa: screpolato, allegro, con la voce troppo alta, come chi ha fatto una lunga camminata col bel tempo e si è goduto ogni passo nel freddo.",
+		"Che il tempo si sia fatto bello lo capisci da chi arriva. Nessuno corre alle lampade: entrano sbottonandosi il cappotto e scambiandosi notizie, senza nessuna fretta di scaldarsi.",
+		"Il bel tempo fa passare dal portone un altro genere di viaggiatori: più lenti, chiacchieroni, con le orecchie rosse e una buona parola per la strada.",
+	},
+	["ifo.weather_change.w26.clearing.015"] = {
+		"Tempo sereno e strada aperta. Se parti, buon cammino.",
+		"Le guardie dicono che è bello per tutta la valle. Qualcuno lo dica allo gnomo che aspetta vicino all'ingresso da una vita.",
+	},
+	["ifo.weather_change.w26.clearing.016"] = {
+		"fa spazio a due cacciatori che entrano con una pertica di lepri appesa tra loro: il tempo si è aperto, e i lacci sui pendii hanno lavorato.",
+		"saluta con un cenno un cacciatore che entra dal bel tempo con un paio di uccelli alla cintura e un'aria soddisfatta e tranquilla, diretto verso chiunque compri roba del genere.",
+	},
+	["ifo.weather_change.w26.snowfall.001"] = {
+		"osserva l'apprendista di un fabbro tornare dall'ingresso abbracciato a un secchio colmo di neve, che il fabbro rovescia nella vasca di tempra con l'aria di chi mette il ghiaccio in un bicchiere.",
+		"si scosta per lasciar passare un apprendista che rientra di corsa con un secchio di neve fresca: il fabbro vuole l'acqua della tempra più fredda di quanto la vasca sappia darla da sola.",
+		"vede un fabbro spedire un ragazzo fino alla soglia con un secchio vuoto, e il ragazzo tornare con il secchio pieno di neve e le orecchie rosso fuoco.",
+	},
+	["ifo.weather_change.w26.snowfall.002"] = {
+		"È appena entrata una gnoma con gli occhialoni bianchi di brina, e invece di toglierli aspetta accanto a una lampada che si sgelino. Là fuori deve nevicare forte.",
+		"Occhialoni gelati sulla gnoma appena arrivata, e un mucchietto di neve che le scivola dal cappuccio. Resta accanto alla prima lampada, cieca e paziente, finché le lenti non si sciolgono.",
+	},
+	["ifo.weather_change.w26.snowfall.003"] = {
+		"Fuori nevica, dici? Allora la montagna si tenga il tempo, e io mi tengo questa panca.",
+		"Se quella sui cappucci è neve, mi sono appena venuti in mente tre ottimi motivi per restare dentro.",
+		"Nevica, là fuori. Strano come tutte le mie commissioni si siano trasferite sotto il tetto in un colpo solo.",
+	},
+	["ifo.weather_change.w26.snowfall.004"] = {
+		"sente un rivolo continuo nella canaletta di pietra lungo la sala d'ingresso, dove la neve scossa da tanti mantelli se ne va in acqua.",
+		"segue un rumore d'acqua fino a una canaletta stretta scavata lungo il muro vicino all'ingresso, piena della neve sciolta di chiunque sia entrato dal maltempo.",
+		"nota le canalette accanto all'ingresso che corrono piene: la neve di fuori, fatta acqua, che chiacchiera e scende chissà dove nel fondo della montagna.",
+	},
+	["ifo.weather_change.w26.snowfall.005"] = {
+		"Una squadra di guardie è appena uscita con le pale in spalla, brontolando. Neve sulla strada per Kharanos, dice qualcuno, e la strada non si spala da sola.",
+		"Pale a decine appoggiate all'ingresso, e guardie bagnate che si danno il cambio con quelle asciutte. Là fuori la neve deve scendere più in fretta di quanto riescano a spostarla.",
+		"Le guardie si alternano sulla strada con le pale. Ogni coppia che rientra appoggia le pale al muro, dice una parola sola sulla neve e va in cerca di qualcosa di caldo.",
+	},
+	["ifo.weather_change.w26.snowfall.006"] = {
+		"fa un passo indietro quando il lupo di un cacciatore entra da fuori e si scrolla per bene, spruzzando neve mezza sciolta su chiunque sia a portata.",
+		"guarda un grosso felino entrare alle calcagna di un cacciatore con la neve aggrumata nel pelo, e fermarsi in mezzo alla sala a leccarsi le zampe una per una, profondamente offeso.",
+		"deve scansare il cinghiale di un cacciatore che entra al trotto coperto di neve, lasciando una scia di zolle bianche dalla soglia quasi fino alla prima forgia.",
+	},
+	["ifo.weather_change.w26.snowfall.007"] = {
+		"Una guardia dice che la neve ha reso la valle così silenziosa che dal portone si sentono i martelli della Great Forge spandersi sui pendii. Mi piace pensare alla città che risuona là fuori, nel bianco.",
+		"La neve spegne ogni rumore là fuori, dicono le guardie del portone: niente uccelli, niente carri, solo il suono del metallo che esce dalla montagna nel silenzio.",
+		"Mi dicono che quando nevica così la cosa più rumorosa di Dun Morogh è Ironforge stessa. Difficile immaginarlo da qui dentro, dove è soltanto rumorosa.",
+	},
+	["ifo.weather_change.w26.snowfall.008"] = {
+		"Te la sei portata dentro, la neve. Mettiti vicino alla lampada: ti lascerà in pace presto.",
+		"Hai la neve nel colletto. No, dall'altra parte. Ecco.",
+	},
+	["ifo.weather_change.w26.snowfall.009"] = {
+		"vede un postino entrare con la borsa gelata e dura come un'asse, e stendere le lettere ad asciugare lungo il bordo caldo di una forgia, una per una, sotto gli sguardi contrariati dei fabbri.",
+		"sorprende un corriere a sfilare lettere umide da una sacca incrostata di neve e ad allinearle sulla pietra calda, sorvegliandole come una chioccia.",
+		"nota una borsa della posta aperta accanto a una forgia, le lettere sparse a ventaglio che fumano: la neve di fuori è entrata nella corrispondenza.",
+	},
+	["ifo.weather_change.w26.snowfall.010"] = {
+		"I montanari che rientrano dalla ronda dicono che quando nevica così i trogg restano nelle loro tane. Lo dicono come una buona notizia, e con l'aria un po' delusa.",
+		"Neve sui pendii, e le ronde rientrano presto. Secondo un montanaro, con questo tempo non si muove niente che abbia un po' di giudizio, trogg compresi, e quindi nemmeno lui.",
+		"Un montanaro vicino all'ingresso racconta a chiunque gli dia retta che la neve fitta tiene i trogg sottoterra. Non sa decidere se sia un conforto o un avvertimento.",
+	},
+	["ifo.weather_change.w26.snowfall.011"] = {
+		"incrocia un viaggiatore tardivo che entra dal buio con la neve pressata in ogni cinghia di uno zaino pesante, si ferma appena dentro e resta un poco nella luce delle lampade, come se si contasse le dita.",
+		"passa accanto a un viaggiatore entrato dal buio carico di neve, fermo a pochi passi dall'ingresso, guanti tolti, a piegare piano le mani una alla volta nel caldo.",
+	},
+	["ifo.weather_change.w26.snowfall.012"] = {
+		"Neve sui passi. Le vecchie guardie la chiamano il primo muro della montagna, prima della pietra e prima dell'acciaio, e non ho mai sentito un nano dar loro torto.",
+		"Neve fitta sulle strade, dicono. Bene. Chi vuole male a questa città dovrà prima scavarsi la via fin qui, e a scavare siamo più bravi noi.",
+	},
+	["ifo.weather_change.w26.snowfall.013"] = {
+		"Chi esce si porti una seconda sciarpa. Le guardie dicono che la neve si infila dappertutto.",
+		"Chi va verso il portone: due sciarpe, non una. Ho visto le facce di chi torna.",
+		"Là fuori nevica, e parecchio. Attenti alle pozzanghere, ovunque andiate.",
+	},
+	["ifo.weather_change.w26.snowfall.014"] = {
+		"sente un mercante all'ingresso leggere nomi da una lista, depennando ogni carro arrivato attraverso la neve e accigliandosi per quelli ancora fuori sulla strada.",
+		"trova un mercante piantato vicino all'ingresso con una lavagnetta, che spunta ogni carro in arrivo dalla neve e fissa a lungo il vuoto dove dovrebbe esserci l'ultimo.",
+		"scorge un nano con una tavoletta che aspetta accanto alla soglia, segnando col gesso un tratto per ogni carro incrostato di neve che entra, e lasciando ancora vuoto un ultimo spazio.",
+	},
+	["ifo.weather_change.w26.snowfall.015"] = {
+		"Saprei che nevica anche senza notizie dal portone: chiunque passi ha lo stesso passo cauto e piatto di chi ha passato l'ultima ora a cercare di non cadere.",
+		"La neve si legge nel modo in cui la gente cammina quando entra: passi corti, ginocchia piegate, braccia un po' larghe, e poi, una dozzina di passi più in là, la lenta sorpresa di un pavimento che resta dove l'hanno messo.",
+	},
+	["ifo.weather_change.w26.snowfall.016"] = {
+		"nota un garzone della taverna che allinea boccali vuoti lungo il focolare per scaldarli: con la neve fuori, chi entra a bere vuole la terracotta calda prima che ci finisca dentro la birra.",
+		"intravede un oste disporre una fila di boccali sulle pietre calde del focolare: neve al portone vuol dire clienti che terranno il boccale in mano per il calore quanto per quello che c'è dentro.",
+	},
+	["ifo.weather_change.w26.whiteout.001"] = {
+		"sente una campanella suonata al portone a intervalli lenti e regolari; una guardia spiega che con una nebbia così chi è sulla strada trova la città dal suono.",
+		"nota una guardia piazzata appena fuori dalla soglia con una campana, che la suona ogni dieci colpi contati, perché chi si è perso nella nebbia possa camminarle incontro.",
+		"coglie dall'ingresso il rintocco lento di una campana, una volta dopo l'altra: la nebbia è scesa sulla strada, e le guardie chiamano dentro i viaggiatori a suon di campana.",
+	},
+	["ifo.weather_change.w26.whiteout.002"] = {
+		"Ogni viaggiatore che entra dalla nebbia fa lo stesso piccolo ballo: tre passi nel caldo, occhiali appannati del tutto, una sosta, una passata sulla manica, altri tre passi, un'altra passata.",
+		"La nebbia di fuori è così umida che il caldo di qui dentro la trasforma in rugiada su chiunque arrivi. È appena entrato uno studioso: si è tolto gli occhiali, li ha puliti, se li è rimessi, e poi, sospirando, se li è tolti per una seconda passata.",
+	},
+	["ifo.weather_change.w26.whiteout.003"] = {
+		"Nebbia sulla strada, dicono. Kharanos la troveresti solo seguendo l'odore della sua birreria.",
+		"Là fuori c'è una nebbia densa come il porridge. Se esci, aggrappati a qualcuno che conosce la strada.",
+		"Nebbia fitta, a quanto pare. Tempo ideale per guardare la forgia e fingere di avere un piano.",
+	},
+	["ifo.weather_change.w26.whiteout.004"] = {
+		"passa accanto a un armaiolo che strofina olio su una rastrelliera di cotte di maglia con colpi brevi e incrociati: nebbia sulla montagna, borbotta, e l'umido si infila in ogni anello.",
+		"guarda un fabbro ripassare una lama finita e avvolgerla in un panno unto: con la nebbia sui passi l'umido arriva fin quaggiù, e lui non vuole correre rischi.",
+		"tiene d'occhio gli armaioli che passano tutta la merce con gli stracci unti, un pezzo dopo l'altro: nebbia fuori vuol dire aria umida al portone, e aria umida vuol dire ruggine.",
+	},
+	["ifo.weather_change.w26.whiteout.005"] = {
+		"Una guardia appena rientrata dal portone dice che con questa nebbia le voci sulla strada viaggiano in modo strano: senti un carrettiere imprecare come se ti fosse accanto, e poi aspetti un bel pezzo prima che compaia.",
+		"Là fuori la nebbia gioca con i suoni, dicono le guardie. Un carro lo senti per un'eternità prima di vederlo, e un grido può arrivare da tutte le parti insieme.",
+		"Mi dicono che sui pendii la nebbia è così ferma che un piccone caduto suona come una campana, e nessuno capisce da dove. Dev'essere strano starci dentro, ciechi e attenti a ogni rumore.",
+	},
+	["ifo.weather_change.w26.whiteout.006"] = {
+		"sente una viaggiatrice agitata all'ingresso giurare di essere partita per Kharanos; la guardia che l'ascolta ha l'aria di chi ha già sentito la stessa storia parecchie volte da quando è scesa la nebbia.",
+		"vede arrivare un carrettiere che chiede, serissimo, se questa è Kharanos. Le guardie, che di nebbia ne hanno avuta abbastanza, gli rispondono con grande gentilezza.",
+		"assiste a una guardia che fa girare una coppia di viaggiatori smarriti e li rimette sulla strada con indicazioni lente e precise: la nebbia continua a mandare gente alla porta sbagliata.",
+	},
+	["ifo.weather_change.w26.whiteout.007"] = {
+		"La ronda che doveva partire da un pezzo è ancora seduta vicino all'ingresso, gli elmi in grembo. Il sergente non manda nessuno in una nebbia dove un trogg potrebbe stare a un passo senza farsi vedere.",
+		"Nebbia, quindi i montanari aspettano. Il loro capitano dice che una ronda là dentro è solo una fila di nani che sbatte contro le cose, e che preferisce perdere un'ora piuttosto che un soldato.",
+		"Gli esploratori restano dentro finché la nebbia copre i pendii. Uno intaglia un pezzo di legno, uno dorme seduto, e uno continua ad andare al portone a guardare il niente.",
+	},
+	["ifo.weather_change.w26.whiteout.008"] = {
+		"si ferma vicino all'ingresso, dove una guardia tiene una lanterna tesa verso il buio e la nebbia, immobile, perché chi è sulla strada abbia una luce ferma su cui orientarsi.",
+		"trova le lampade sulla soglia appese più basse e più luminose del solito: fuori, nella nebbia e nel buio, spiega una guardia, una luce all'altezza degli occhi ne vale dieci su un muro.",
+	},
+	["ifo.weather_change.w26.whiteout.009"] = {
+		"Se la nebbia ti ha appena lasciato entrare, siediti. La strada sarà ancora lì quando si alza.",
+		"Fuori c'è nebbia, dicono. Non c'è vergogna ad aspettare che passi.",
+		"Chi aspetta che passi la nebbia, su questa panca c'è posto.",
+	},
+	["ifo.weather_change.w26.whiteout.010"] = {
+		"Un cacciatore è appena entrato dalla nebbia con una mano sul dorso del suo lupo, dicendo che non si vedeva i piedi dal lago in poi. Il lupo ha l'aria molto soddisfatta di sé.",
+		"Attraverso la nebbia a fiuto: un cacciatore giura che il suo felino l'ha portato dentro per tutto il tragitto, passo dopo passo, e il felino accetta le lodi come gli spettano.",
+	},
+	["ifo.weather_change.w26.whiteout.011"] = {
+		"nota la pietra dell'arco d'ingresso coperta di una rugiada fine, là dove la nebbia di fuori incontra l'aria calda della città, e una guardia che ci si appoggia e poi ci ripensa.",
+		"passa una mano sul muro vicino all'ingresso e lo trova bagnato: la nebbia che copre la strada si è spinta fino ai primi pilastri e lì si è arresa, lasciando la pietra umida.",
+		"vede il pavimento vicino all'ingresso diventato scuro e scivoloso, stavolta non per gli stivali ma per la nebbia stessa, che si posa in rugiada sulla pietra fresca appena oltre il portone.",
+	},
+	["ifo.weather_change.w26.whiteout.012"] = {
+		"Un vecchio minatore dice che la nebbia su Dun Morogh è la montagna che si tira su il cappuccio, e che è maleducato uscire a fissarla. Lui resta dentro. E, a quanto pare, anch'io.",
+		"Le guardie hanno un detto, o almeno una di loro ce l'ha: con la nebbia la montagna sta pensando, e non si va a passeggio nei pensieri altrui. L'ha detto senza sorridere.",
+		"Un minatore al tavolo accanto mi ha detto che la nebbia è il tempo di cui i vecchi nani si fidavano meno. Le tempeste le senti arrivare, dice; la nebbia arriva e basta, come uno sconosciuto che trovi già seduto alla tua tavola.",
+	},
+	["ifo.weather_change.w26.whiteout.013"] = {
+		"sente il maestro dei grifoni dire a un cliente che non manderà una bestia in una nebbia in cui non vede niente, a nessun prezzo; il cliente riconta il prezzo, a voce più alta, e riceve la stessa risposta.",
+		"guarda un addestratore riportare al posatoio un grifone sellato che non ha volato: nebbia sulle rotte, corre voce, e il maestro tiene a terra tutto ciò che ha le piume.",
+		"lancia un'occhiata ai grifoni sul posatoio, la testa sotto l'ala, mentre il loro padrone spiega a una fila di viaggiatori che la nebbia è l'unica cosa con cui le sue bestie non discutono.",
+	},
+	["ifo.weather_change.w26.whiteout.014"] = {
+		"Una famiglia di viaggiatori è entrata dalla nebbia tenendosi per mano a catena, il più piccolo in mezzo. Una volta ben dentro si sono lasciati uno alla volta, un po' imbarazzati.",
+		"Tre nani sono appena entrati dalla nebbia con una corda legata da una vita all'altra, e non l'hanno sciolta finché non hanno raggiunto la prima lampada. Nessuno ha riso; sospetto che in questa città l'abbiano fatto tutti.",
+		"Dalla nebbia i viaggiatori arrivano a grappoli, aggrappati agli zaini l'uno dell'altro, e si separano solo quando l'aria calda li avvolge del tutto, come un nodo che si allenta.",
+	},
+	["ifo.weather_change.w26.whiteout.015"] = {
+		"nota più viaggiatori del solito diretti a Tinker Town con i bagagli: con la nebbia sulla strada, il Deeprun Tram è diventato all'improvviso il modo più assennato di andare ovunque.",
+		"coglie un mercante mentre cambia idea all'ingresso, dà un'occhiata alle guardie umide di nebbia e si volta per guidare i suoi portatori verso Tinker Town e il tram.",
+	},
 ]==])
