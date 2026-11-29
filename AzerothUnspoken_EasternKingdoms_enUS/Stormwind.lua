@@ -12883,4 +12883,1591 @@ AU:RegisterRegionalTexts("elwynnforest", "enUS", "eastern_stormwind", [==[
 		"Somebody get that cat off the ridge. It thinks it's braver than the storm.",
 		"There's a cat on the slates in this storm. Either it's mad or it knows something.",
 	},
+	["sw.dawn.w27.morningbell.001"] = {
+		"catches the first smell of the day before any light: ovens opened somewhere in the Trade District, and the whole street suddenly hungry.",
+		"notices that at dawn the city wakes nose first: bread, then woodsmoke, then horses, then people.",
+		"passes a bakery's open back door at dawn, a wall of warm air and flour dust rolling out into the cool street.",
+	},
+	["sw.dawn.w27.morningbell.002"] = {
+		"hears the lamp-snuffers going their round at dawn: the soft clack of the long hooked poles, and a tiny hiss as each lamp goes out.",
+		"watches a lamp-snuffer at dawn put out the street lamps one by one, so methodically that the day seems to arrive behind him in steps.",
+		"passes a lamp-snuffer working backward along the street at first light, undoing the dark lamp by lamp, with a yawn between each.",
+	},
+	["sw.dawn.w27.morningbell.003"] = {
+		"Dawn in a capital: the honest folk getting up and the dishonest folk going to bed, and for one hour they share the city, politely.",
+		"The late crowd and the early crowd pass each other at this hour like two shifts at a mine. Nobody wishes anybody good day.",
+		"At dawn you can tell who's beginning the day and who's ending it by which way they squint.",
+	},
+	["sw.dawn.w27.morningbell.004"] = {
+		"sees the first farm carts from Elwynn come rattling in at dawn, heaped with cabbages still beaded with dew from the fields.",
+		"hears wheels at dawn before seeing them: market carts from Elwynn, one after another, each with a farmer half asleep on the board.",
+		"steps aside at dawn for a cart of eggs and cream from the farms outside the walls, its driver humming to himself to keep awake.",
+	},
+	["sw.dawn.w27.morningbell.005"] = {
+		"This short stretch before the city fully wakes is the only time I can hear my own thoughts in it. I try not to waste them on anything important.",
+		"Dawn, and the city is still mostly asleep. For a little while it belongs only to me and the sweepers.",
+		"There's a quiet here at dawn that the rest of the day pays for. I like to sit in it before the bill comes.",
+	},
+	["sw.dawn.w27.morningbell.006"] = {
+		"hears, as dawn breaks, the first hammer of the day ring out from the Dwarven District, and then a second, as if answering an insult.",
+		"picks out at dawn the wheeze of bellows over in the Dwarven District, a forge being coaxed awake with curses and charcoal.",
+		"catches at dawn the smell of fresh charcoal taking in the forges of the Dwarven District, sharp under the sweeter smell of bread.",
+	},
+	["sw.dawn.w27.morningbell.007"] = {
+		"watches the dawn find the tallest things first: the spires, then the towers of the Keep, then the chimneys, leaving the streets for last.",
+		"sees the sky go from ink to pewter above the roofs, and the first pigeons drop from the eaves to hunt for crumbs.",
+		"stands while the dawn lays a pale line along the top of the city walls, a long thin seam of light where the guards walk.",
+	},
+	["sw.dawn.w27.morningbell.008"] = {
+		"Someone in Cathedral Square is already at prayer, a low line of voices carrying through the dawn quiet. The priests rise before the bakers. That says something about one of those trades.",
+		"At dawn the murmur from the Cathedral of Light carries farther than it should. The whole quarter around it wakes to the sound of other people's hope.",
+	},
+	["sw.dawn.w27.morningbell.009"] = {
+		"Too early for anyone to want anything from me. Let's enjoy it while it lasts.",
+		"Dawn. I'd say good morning, but I don't know yet whether it is.",
+		"Up before the merchants. That never happens. Somebody write it down.",
+	},
+	["sw.dawn.w27.morningbell.010"] = {
+		"hears buckets sloshing at dawn as servants sluice the steps of the grand houses, the water running off in a hurry toward the canals.",
+		"steps around a maid scrubbing a doorstep at first light, her brush going in the same three strokes and never a fourth.",
+		"passes doorsteps going dark with wet as a row of houses gets its dawn scrubbing, one bucket after another.",
+	},
+	["sw.dawn.w27.morningbell.011"] = {
+		"The dawn bell from the Cathedral, and under it a hundred shutters answering one after another, like a slow round of applause.",
+		"When the Cathedral's bell rings in the dawn, shutters come up all over the city in a clatter that runs from street to street like rumor.",
+	},
+	["sw.dusk.w27.eveningbell.001"] = {
+		"hears mothers calling children in at dusk, names flung down the streets and over the canals, and a few small voices pretending not to hear.",
+		"listens at dusk as names ring out from doorways across the quarter: called once kindly, once less kindly, then a third time in full.",
+		"notices the street games breaking up at dusk, child after child peeled off by a voice from a doorway, until one boy is left kicking a pebble on his own.",
+	},
+	["sw.dusk.w27.eveningbell.002"] = {
+		"watches the clerks spill out of the Keep and the bank at dusk, ink on their fingers, blinking like owls let out of a box.",
+		"falls in behind a line of clerks heading home at dusk, each one still muttering a sum, no two of them agreeing.",
+		"notices, as dusk settles, a young clerk walking along with a quill forgotten behind his ear, dripping a little ink onto his collar.",
+	},
+	["sw.dusk.w27.eveningbell.003"] = {
+		"Dusk, and the day's aches arrive all at once, as if they'd been waiting politely in a queue.",
+		"The light goes, and my legs remember every street they walked. Stormwind is bigger at dusk than it looked earlier.",
+		"At this hour even a mounting block starts to look like a decent armchair.",
+	},
+	["sw.dusk.w27.eveningbell.004"] = {
+		"watches swifts skim the rooftops at dusk in long screaming loops, gone into the eaves the moment the last light leaves the slate.",
+		"looks up at dusk as swallows cut low over the roofs, so many and so quick that the sky seems scribbled over.",
+		"sees bats come out at dusk from under a bridge, dozens at once, tumbling up into the darkening air above the canal.",
+	},
+	["sw.dusk.w27.eveningbell.005"] = {
+		"That's the light gone. Which means it's officially not too early for anything.",
+		"Dusk already? I had plans for the daylight. Mostly sitting.",
+		"Sun's down. Somewhere a pie is coming out of an oven with my name on it, and I mean to collect.",
+	},
+	["sw.dusk.w27.eveningbell.006"] = {
+		"sees, far off over the roofs, the high windows of the Cathedral of Light kindle from within at dusk as the candles are lit along the nave.",
+		"watches the colored glass of the Cathedral come alive at dusk, lit from inside, laying faint blues and golds across the square beneath it.",
+		"notices, as dusk deepens, acolytes' candles moving behind the Cathedral's windows like slow, patient fireflies.",
+	},
+	["sw.dusk.w27.eveningbell.007"] = {
+		"At dusk the city pulls its doors shut, and every lit window is a room I'm not in. It isn't sad, exactly. It's just a great many rooms.",
+		"Every window lighting up at this hour is somebody's supper, somebody's argument, somebody's bed. I count them like a miser.",
+		"Dusk is when a capital stops being a crowd and becomes a few thousand separate kitchens.",
+	},
+	["sw.dusk.w27.eveningbell.008"] = {
+		"catches the smell of supper rising across the quarter at dusk: onions in fat, a burned crust somewhere, and something with far too much pepper.",
+		"notices that at dusk the city starts smelling of onions, as though every kitchen had agreed on the same supper.",
+		"picks out three suppers at once in the dusk air: fish, fried bread and something sweet, each from a different direction.",
+	},
+	["sw.dusk.w27.eveningbell.009"] = {
+		"Dusk, and the forges are banking down. A day's work is done when the fire says so, and the fire says ale.",
+		"Humans call this the end of the day. For a dwarf it's the start of the important part: the bench, the mug, the tall stories.",
+		"The hammers stop at dusk, one forge after another, and you can hear the whole Dwarven District turn toward the tap.",
+	},
+	["sw.dusk.w27.eveningbell.010"] = {
+		"watches two guards at dusk herd a dawdling flock of geese off the street and into a yard, more patient with the geese than they ever are with drunks.",
+		"sees a merchant at dusk haul in his awning with a hooked pole, swearing at a ring that sticks, the same ring that sticks every evening, judging by the language.",
+		"notices a crier at dusk folding up the day's notices and tucking them under his arm, as if news, too, had to be taken in for the night.",
+	},
+	["sw.farewell.w27.parting.001"] = {
+		"Farewell. Count your fingers after any handshake in the Trade District; I just did, and they're all there.",
+		"Goodbye, then. Shake no hands near the auction house without counting your rings afterward.",
+		"Off you go. And check your purse before the next corner, not after; that's the Trade District rule.",
+	},
+	["sw.farewell.w27.parting.002"] = {
+		"Goodbye. Sign nothing a clerk slides across a desk at you, however nicely the quill is offered.",
+		"Fare you well, and keep your name off every ledger in the Keep. Once it's in, it never comes out.",
+		"Take care. If a clerk says it's only a formality, that means three more forms. Goodbye.",
+	},
+	["sw.farewell.w27.parting.003"] = {
+		"Farewell. If a quiet sort in a gray hood asks which way I went, point him at the canals.",
+		"Goodbye. Should anyone from SI:7 ask, you never saw me, and I barely saw you.",
+		"Off with you. If a stranger starts asking about me, say you last saw me muttering to myself.",
+	},
+	["sw.farewell.w27.parting.004"] = {
+		"Go on, before the Pig and Whistle notices you haven't had a drink and takes it personally.",
+		"Off you go. If you pass the Pig and Whistle, keep walking; it has a way of pulling people in by the collar.",
+		"Steer clear of the Pig and Whistle a while. Its door swings outward, and so do its regulars. Goodbye.",
+	},
+	["sw.farewell.w27.parting.005"] = {
+		"Go in peace. The regent keeps the streets; keep yourself.",
+		"Fare well. Bolvar Fordragon keeps the order of these streets. The rest of your safety I leave to you.",
+		"Peace go with you, the regent's kind: orderly, watchful, and never quite asleep.",
+	},
+	["sw.farewell.w27.parting.006"] = {
+		"Go well. I'll remember your face, and in a city this crowded that's no small promise.",
+		"Farewell. Among all the faces of Stormwind, yours I'll keep.",
+		"Goodbye. Ten thousand strangers pass these gates; I'll know you again among them.",
+	},
+	["sw.farewell.w27.parting.007"] = {
+		"Look after your boots. Stormwind's cobbles go through a sole faster than any road in Elwynn.",
+		"Take care, and get those boots resoled. These cobbles chew leather like a hungry goat.",
+		"Mind your soles. Two weeks on these cobbles and you'll be walking on your good intentions.",
+	},
+	["sw.farewell.w27.parting.008"] = {
+		"Farewell. And if a courtier smiles at you before the next corner, check you still own your boots.",
+		"Goodbye. Never trust a courtier's smile; it's usually the first line of a bill.",
+		"So long. At court a smile is a loan, and the nobles always collect.",
+	},
+	["sw.farewell.w27.parting.009"] = {
+		"Farewell, and properly. This city has buried enough people who never got to say it.",
+		"A real goodbye, then, not a nod. The old folk of Stormwind say the unsaid ones weigh the most.",
+		"Goodbye. I say it in full these days. Too many in this city still wish they'd had the chance.",
+	},
+	["sw.farewell.w27.parting.010"] = {
+		"Be off before a crier sells you a turnip you'll regret. Farewell.",
+		"Go quickly, while the criers are between two turnips.",
+		"Off with you. Every crier in the Trade District wants one more customer, and you've the face for it.",
+	},
+	["sw.farewell.w27.parting.011"] = {
+		"Goodbye. Keep out of the Stockade; the beds are free, I hear, and that's all that can be said for them.",
+		"Look after yourself, and stay on the right side of the Stockade door.",
+		"Farewell. Behave, or the Stockade will be the only place I'm sure to find you.",
+	},
+	["sw.farewell.w27.parting.012"] = {
+		"Go on. I'll stand here waving like a fool until you're round the corner.",
+		"Go along. I'll keep waving; the guards already think I'm odd.",
+		"Goodbye! I'm waving. Keep walking, or I'll have to stop, and that's always the sad part.",
+	},
+	["sw.farewell.w27.parting.013"] = {
+		"Go with your head up, the way the soldiers leave Champions' Hall.",
+		"Farewell. Carry yourself like the veterans on the steps of Champions' Hall: straight back, no hurry.",
+		"Leave as they leave Champions' Hall: chin level, eyes forward, and a nod to whoever's watching.",
+	},
+	["sw.farewell.w27.parting.014"] = {
+		"Farewell. If your shadow starts walking a step behind you, that's the Mage Quarter, not me.",
+		"Goodbye. If anything you bought in the Mage Quarter starts humming, put it down gently and walk away.",
+		"Be good. And eat nothing sold in the Mage Quarter that's warmer than it ought to be.",
+	},
+	["sw.farewell.w27.parting.015"] = {
+		"Goodbye. Send word now and then; the letter-writers on the corners will spell it for a copper.",
+		"Write, won't you? Any scribe in the Trade District will set it down for you, spelling extra.",
+		"Farewell. A letter now and then. The scribes charge by the line, so keep it short and kind.",
+	},
+	["sw.farewell.w27.parting.016"] = {
+		"Goodbye. Leave the auction house alone a while; it has your measure, and it isn't kind.",
+		"Off with you, before the auction house finds out you've still got coin.",
+		"Farewell. And remember: at the auction house, the bargain is always the thing you didn't buy.",
+	},
+	["sw.farewell.w27.parting.017"] = {
+		"Go carefully. And if someone from Westfall asks you for a copper, give two; they've had a hard road.",
+		"Farewell. Spare a coin for the Westfall folk by the walls, if you've one to spare.",
+		"Goodbye. Be kind to the ragged ones from Westfall; this city is still learning how.",
+	},
+	["sw.farewell.w27.parting.018"] = {
+		"That's it, then. Old Town doesn't do long goodbyes; somebody always pinches the end of them.",
+		"Go on, go. Long farewells in this city only give a cutpurse time to work.",
+		"Short and sweet: goodbye. Linger on a corner here and you'll be robbed or recruited.",
+	},
+	["sw.farewell.w27.parting.019"] = {
+		"May the Watch be slow to notice you and quick to come when you call.",
+		"Farewell. May every guard you pass give you a nod and keep walking.",
+		"Be well. May the guards at every gate find you dull, and every innkeeper find you welcome.",
+	},
+	["sw.farewell.w27.parting.020"] = {
+		"Goodbye. Go before Stormwind talks you into one more errand; it always has one more.",
+		"Off you go. This city always finds one last thing for you to do. Ignore it.",
+		"Farewell. Slip off now, before somebody hands you a crate and a 'just round the corner.'",
+	},
+	["sw.farewell.w27.parting.021"] = {
+		"Be safe. I mean it plainly, not the way the heralds say it at the Keep.",
+		"Take care of yourself. No flourish, no bow. Just that.",
+		"Stay well. Court folk dress a goodbye in lace; this one comes as it is.",
+	},
+	["sw.farewell.w27.parting.022"] = {
+		"Mind how you go, and keep your tankard arm loose. Farewell, from a dwarf a long way from the mountain.",
+		"Off ye go. If ye pass the Dwarven District, tell the forges I said they're too quiet.",
+		"Farewell! Stone under you and a roof over you. Stormwind manages the first part, at least.",
+	},
+	["sw.farewell.w27.parting.023"] = {
+		"Farewell. Wherever the blue and gold of the Alliance flies, there's a door open to you.",
+		"Go under the lion. The Alliance is wide, and you'll find it at your back.",
+		"Until our banners meet once more. Keep yours high.",
+	},
+	["sw.farewell.w27.parting.024"] = {
+		"Yes. Goodbye. I'll go now, quietly, like everybody does here. Ordinary. Very ordinary.",
+		"Farewell. Lovely city. I'll be walking off at a perfectly normal speed.",
+		"Goodbye, then. Is that how it's said here? Goodbye. Good. Goodbye.",
+	},
+	["sw.farewell.w27.parting.025"] = {
+		"That's me, then. Mind the stairs by the bridges; the middle of every step is worn into a little bowl.",
+		"Goodbye. Watch your feet on the steps; they're worn hollow already. This city climbs a lot.",
+		"Lift your feet on the stairs, mind. The stone's newer than it looks, and slicker. Goodbye.",
+	},
+	["sw.farewell.w27.parting.026"] = {
+		"Farewell. Keep an ear open for word of the king; the whole city does, and one more ear can't hurt.",
+		"Goodbye. If you hear any news of King Varian, any at all, the guards would weep to have it.",
+		"Go well. And if a rumor of the king's ship reaches you, bring it back. Stormwind lives on less.",
+	},
+	["sw.farewell.w27.parting.027"] = {
+		"My respects, and my good wishes. Farewell.",
+		"With respect, and with goodwill: goodbye.",
+	},
+	["sw.farewell.w27.parting.028"] = {
+		"Goodbye. If you're ever at the Gilded Rose, take the chair by the wall; the others wobble.",
+		"Farewell. A word of advice: at the Gilded Rose the stew beats the ale. Don't say I told you.",
+	},
+	["sw.farewell.w27.parting.029"] = {
+		"Farewell. Read the notice posts before you break a law; the regent adds a new one every week.",
+		"Goodbye. Mind the decrees on the posts. Half are new, and the guards have read all of them.",
+	},
+	["sw.farewell.w27.parting.030"] = {
+		"Goodbye. In a city this size two people can lose each other in one street. Don't you vanish.",
+		"Farewell. Stormwind swallows people in a crowd of a hundred. Turn round once, so I know which back is yours.",
+	},
+	["sw.greet.w27.hail.001"] = {
+		"Hello! No herald to call your name? Then I'll do it myself: a person of note. Hello.",
+		"Greetings. At court a herald would announce you. Out here you'll have to make do with my wave.",
+	},
+	["sw.jest.w27.jest.001"] = {
+		"How does anything get done at the Keep? You fill in the form for permission to fill in the form.",
+		"The court has a form for everything. I asked for the form to complain about the forms. They're out.",
+		"Petition the Keep, they said. I did. I'm told my petition is in a queue behind the queue.",
+	},
+	["sw.jest.w27.jest.002"] = {
+		"The Deeprun Tram: the only road to Ironforge where your stomach arrives an hour after you do.",
+		"I love the tram. Under the sea in a tin box with a stranger's elbow in your ear. Marvelous.",
+		"They say the tram is perfectly safe. They say it very quickly, without looking at the tunnel roof.",
+	},
+	["sw.jest.w27.jest.003"] = {
+		"In the Mage Quarter nobody asks how you've been. They ask what you've been.",
+		"A good neighbor in the Mage Quarter is one whose explosions are on a schedule.",
+		"You can always tell a Mage Quarter cat. It's the one looking at you as if you were the experiment.",
+	},
+	["sw.jest.w27.jest.004"] = {
+		"Stormwind taxes everything but the air, and I hear the clerks have a committee on it.",
+		"There's a tax on carts, a tax on stalls, and a tax on the tax. The cobbles are free, but only because nobody's thought of it.",
+		"Taxes here are like the guards: everywhere, polite, and impossible to argue with.",
+	},
+	["sw.jest.w27.jest.005"] = {
+		"The Pig and Whistle: named for how you look going in and how you sound coming out.",
+		"Why is it called the Pig and Whistle? Spend an hour inside and you'll know which one you are.",
+		"Best tavern in Old Town, the Pig and Whistle. Mostly because the others have stopped arguing the point.",
+	},
+	["sw.jest.w27.jest.006"] = {
+		"At the auction house everything has a price, and it's always yesterday's plus a bit.",
+		"I sold a rusty bucket at the auction house and bought it back for twice the price. Market forces.",
+	},
+	["sw.jest.w27.jest.007"] = {
+		"The Stockade is the only place in Stormwind with no waiting list. They'll always fit you in.",
+		"Lovely lodgings, the Stockade. Free board, guards at the door, and nobody ever checks out early.",
+		"The Stockade's very exclusive. Getting in is easy; it's the leaving they're particular about.",
+	},
+	["sw.jest.w27.jest.008"] = {
+		"SI:7 is the city's best-kept secret. Everyone in Old Town can point to the door.",
+		"How do you find SI:7? You don't. You stand still, and in a while somebody's found you.",
+		"SI:7 agents never tell anyone what they do. They don't need to; their boots are much too quiet.",
+	},
+	["sw.jest.w27.jest.009"] = {
+		"Why are the Stormwind guards so calm? They've seen every fool in the kingdom walk through that gate, some twice.",
+		"A Stormwind guard can stand still for six hours. Ask him the way and he'll walk you there in six minutes, talking the whole way.",
+		"The guards here have one expression, and it says 'I saw what you did, and I'm choosing peace.'",
+	},
+	["sw.jest.w27.jest.010"] = {
+		"The Cathedral is so big even the echoes need directions.",
+		"Drop a coin in the Cathedral and the echo hands it back to you a week later, with interest.",
+		"I coughed once in the Cathedral. It's still going.",
+	},
+	["sw.jest.w27.jest.011"] = {
+		"The humans call the tram a wonder of the age. In Gnomeregan it would have been the prototype.",
+		"Stormwind is lovely. Every door opens by hand. Every single one. By hand.",
+	},
+	["sw.memory_return.w27.back.001"] = {
+		"I know this city by its noises before anything else: a cooper's mallet somewhere behind the Trade District, two strokes and a pause, the same as ever.",
+		"The first thing I recognize is not a street but a sound: a cooper's mallet, two blows and a rest, two blows and a rest.",
+		"Funny, how a city comes back. Not the towers. A shutter banging on its hook, and a woman calling a dog that never comes.",
+	},
+	["sw.memory_return.w27.back.002"] = {
+		"buys a twist of roasted nuts from the same cart as last time and holds out the exact coins before the seller has named a price.",
+		"pays a street vendor without asking how much, and the vendor, who has seen this face before, does not bother to say.",
+		"takes a hot pie from a stall and steps out of the line with the change already counted, the way the city's regulars do it.",
+	},
+	["sw.memory_return.w27.back.003"] = {
+		"Weeks away, and someone has painted a door green on a lane I use. It's the only change I can find, and I keep glancing back at it as if it might explain itself.",
+		"Some weeks gone, and the one thing different is a door: green now, where it was brown. I resent it a little, which is absurd.",
+		"A few weeks, that's all. Enough for a door on my usual lane to change color, and for me to take it personally.",
+	},
+	["sw.memory_return.w27.back.004"] = {
+		"I've been away and the city didn't even notice. That's the nice thing about a capital: it's too busy to sulk.",
+		"Nobody threw a parade. Good. Stormwind would only have charged me for it.",
+		"Not a single soul here missed me, and I mean that as a compliment to the city.",
+	},
+	["sw.memory_return.w27.back.005"] = {
+		"Last time I left this city in a poor way. The streets don't know that. I do, and I walk them a little more carefully for it.",
+		"I went out of here badly before. The city kept no record of it; I'm the only one carrying that page.",
+		"Every corner is just as it was when I left, and I'm not. That's the trouble with going away on a bad day.",
+	},
+	["sw.memory_return.w27.back.006"] = {
+		"stops at a fountain and washes {g:his|her} hands in it for longer than the dust of any road would need.",
+		"stands a while with both hands on a parapet, looking at nothing, as if the city had to be let back in slowly.",
+		"walks the first street with {g:his|her} shoulders drawn in, and only somewhere past the third corner lets them drop.",
+	},
+	["sw.memory_return.w27.back.007"] = {
+		"I know which steps of the canal stairs are worn into a dip, and I set my feet in the dips without thinking. A city teaches you that, if you keep coming.",
+		"My feet have their own map of this place by now: the lip of stone outside the bank that catches the careless, the one shortcut that isn't.",
+		"Ten visits, or more. I've stopped choosing my way through the streets. Something in my legs does it and leaves me free to think.",
+	},
+	["sw.memory_return.w27.back.008"] = {
+		"The guards nod at me now. Not a friendly nod. A tired one, which in Stormwind is better.",
+		"I've been through this city so often the pickpockets have given up on me. Professional courtesy, I suppose.",
+		"Twenty visits at least, and the street boys have stopped offering to show me the way. I'm almost hurt.",
+	},
+	["sw.memory_return.w27.back.009"] = {
+		"A month or more gone, and the notices on the board by the bank have all been pasted over. Somebody else's lost dog, somebody else's sale. Life went on without asking my leave.",
+		"More than a month. Every notice I remember on the walls is buried under three fresh ones.",
+		"A month away, and the paper on the walls has turned over twice. The city reads fast.",
+	},
+	["sw.memory_return.w27.back.010"] = {
+		"spots a cobble freshly reset in a street walked a week before, paler than its neighbors, and steps on it on purpose.",
+		"finds a knife-grinder's cart on the same corner as last week, the wheel turning, the same thin spray of sparks.",
+		"recognizes a baker's chalk board with a week's worth of new prices written over the old ones, each a little higher.",
+	},
+	["sw.memory_return.w27.back.011"] = {
+		"Whatever the war asks of us out there, it asks in this city's name. Coming back is like reporting in: here I am, doing my part.",
+		"Every road I walk for the Alliance starts and ends somewhere like this. It does me good to see the place I'm walking for.",
+		"Under these banners, at last. Now and then somebody has to remind me what we're all out there for.",
+	},
+	["sw.memory_return.w27.back.012"] = {
+		"First thing I'm doing is sitting down somewhere that serves soup. Second thing is the same.",
+		"I've been looking forward to a Stormwind loaf for days. Don't stand between me and a bakery.",
+		"Somebody point me at bread that wasn't baked over a campfire. Any bread. I'm not fussy.",
+	},
+	["sw.memory_return.w27.back.013"] = {
+		"There's a crack in the parapet of one bridge, shaped like a hook. I look for it every time. I don't know when I started, only that I'd miss it.",
+		"I keep a private landmark in this city: a hook-shaped crack in a bridge parapet. Nobody else would notice it. I check that it's there.",
+		"One parapet, one crack in it like a fishhook. My whole secret claim on Stormwind.",
+	},
+	["sw.memory_return.w27.back.014"] = {
+		"catches a street seller's eye; the seller frowns, places the face, and raises two fingers in the lazy salute kept for people seen before.",
+		"gets a half-nod from a flower seller who cannot quite remember from where, and returns it as if they were old friends.",
+		"is pointed out by a small boy to his friend, who looks, says something unimpressed, and goes back to their game.",
+	},
+	["sw.memory_return.w27.back.015"] = {
+		"The last time I stood in Stormwind I was not myself. I'd like to be, this time. The city can help a little, simply by being ordinary.",
+		"I came away from here hurting, before. For now I'll let the noise of the streets do what noise does: crowd out the rest.",
+		"Nothing in these streets remembers how I left them. I envy the streets.",
+	},
+	["sw.memory_return.w27.back.016"] = {
+		"stops a lost-looking traveler from wandering into the wrong quarter and points the way without having to think about it.",
+		"gives directions to a farmer who has lost himself among the canals, then gives them a second time, more slowly, with landmarks.",
+		"is asked the way by a stranger and answers without a pause, then wonders, a few streets on, when this city became something {g:he|she} could explain.",
+	},
+	["sw.memory_return.w27.back.017"] = {
+		"A couple of weeks away and the price of apples has gone up. I'd ask whom to complain to, but I bet it's the regent.",
+		"Weeks gone, and somehow everything costs a copper more. The city charges interest on my absence.",
+		"Two weeks out of Stormwind and I've forgotten how to haggle like a local. Give me an hour.",
+	},
+	["sw.memory_return.w27.back.018"] = {
+		"Wherever humans have settled, they've tried to build a little of this: a square, a well, a bakery. Here is where they got it right.",
+		"Every human town I pass through is trying, a little, to be this one. I notice it most when I come back.",
+		"It isn't the grandest thing about being human, this city. But it's the first thing I'd show.",
+	},
+	["sw.memory_return.w27.back.019"] = {
+		"pauses before a milliner's window where one hat has sat unsold for as long as {g:he|she} can remember, and is oddly glad to find it there.",
+		"looks for a certain hat in a milliner's window, finds it unsold as ever, and gives it a small nod as to an acquaintance.",
+		"checks the milliner's window first of all, finds the usual unsold hat in its corner, and walks on with the air of someone whose world is in order.",
+	},
+	["sw.memory_return.w27.back.020"] = {
+		"A month and more: long enough for the trees in the Park to have changed their minds about something. The city's masonry hasn't. Masonry never does.",
+		"Over a month away. The ivy on an old wall by the canal has climbed a hand higher. That's how I know time passed here too.",
+		"More than a month. I came back half expecting to be a stranger, and the city simply picked up the conversation where we'd left it.",
+	},
+	["sw.memory_return.w27.back.021"] = {
+		"I left in a black mood last time. I'll try to be better company for the city.",
+		"Whoever I was the last time I walked these streets, I'd rather not be that twice.",
+		"Let's see if I can leave this place in better shape than I did before. Me, I mean. The city's fine.",
+	},
+	["sw.memory_return.w27.back.022"] = {
+		"falls straight into the city's way of walking: quick, a little sideways, shoulders turned to slip through the gaps between people.",
+		"is jostled once and jostles back politely, the way locals do, without breaking stride.",
+	},
+	["sw.memory_return.w27.back.023"] = {
+		"There's an old man who sits on the same step near the Trade District and counts passersby half aloud. He's there. Good. Some things should be.",
+		"The old step-sitter is in his place, lips moving, counting the crowd. I've no idea what the total is for. It reassures me all the same.",
+		"On the same step, counting. One old man keeping the tally of a whole capital. I add myself to it, quietly.",
+	},
+	["sw.memory_return.w27.back.024"] = {
+		"I know three ways across this city that avoid the crowds, and I'm not telling anyone a single one.",
+		"Ask me the quickest way to the bank. Go on. I've been waiting for someone to ask.",
+	},
+	["sw.memory_return.w27.back.025"] = {
+		"notices that a shop boarded up a few weeks back has reopened under a new sign, and slows down to read it.",
+		"finds that a sapling staked by a doorway some weeks ago has put out a dozen new leaves, and gives the stake a small, approving tap.",
+		"passes a fountain that stood dry some weeks back and runs clear now, and dips two fingers in as though to check.",
+	},
+	["sw.memory_return.w27.back.026"] = {
+		"I've come back here so often that I can't tell any more whether I'm visiting the city or it's visiting me.",
+		"Somewhere among all these returns, Stormwind stopped being a destination. Now it's a habit, and I mean that kindly.",
+		"I stopped being a guest here somewhere along the way. I couldn't name the visit; I only know the streets stopped explaining themselves.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.001"] = {
+		"Off you go. Grip with your knees, not your hands, and let the bird do the thinking.",
+		"Up and away. If you feel it drop, don't panic; it's only finding a better current.",
+		"Safe flying. Tug once to slow, twice to say you're unhappy. The bird will ignore both, but it's polite to ask.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.002"] = {
+		"Don't wave from up there. The last rider who waved lost a glove over the Trade District, and we never found it.",
+		"Hold on to your hat. Or don't, and someone in the streets below gets a new one.",
+		"And off it goes. If it tries to land on a roof halfway, just let it. It has friends up there.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.003"] = {
+		"Come back to the roost when you can. The birds remember the riders who treat them kindly.",
+		"Fly well. I'll keep a perch free for whatever bird brings you back.",
+		"Go on, then. I always watch until they're a speck. Habit. Don't mind me.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.004"] = {
+		"Harness is tight, bird is fed, ledger is signed. Nothing left for me to do but let go.",
+		"Clear the perch, everyone! Rider going up.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.005"] = {
+		"Keep your eyes open on landing. The birds always land well. The riders, less so.",
+		"If you feel sick, look at the horizon. If there's no horizon, look at the gryphon's ears. They're very calming.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.001"] = {
+		"Careful, that one's molting and in a mood about it. The one at the end is calmer. Shall I ready it?",
+		"Don't stand behind them, they kick. Don't stand in front, they peck. Beside is good. Beside is where I live.",
+		"You'll want to wait a moment; this one's still finishing its fish, and it does not share.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.002"] = {
+		"Going up? The gryphons have been pacing for an hour. They like a rider who knows what they want.",
+		"Saddles are checked, harness is oiled, the birds are restless. All that's missing is you.",
+		"Step up to the rail and pick your bird. They've all flown the roads of the kingdom more times than I can count.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.003"] = {
+		"Easy, easy. Let her smell your hand first. Gryphons decide about people quickly, and they don't change their minds.",
+		"This old fellow's carried more riders than any bird in the roost. He's slow to take off and never once late.",
+		"Talk to them a little when you mount. They don't understand a word, but they like the voice.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.004"] = {
+		"Name in the ledger, please. Not for the gryphons; they can't read. For me, so I know who to blame.",
+		"Mind your boots on the perch, I've just had it scrubbed. The gryphons won't help, but I live in hope.",
+		"Here for a flight or for the smell? Most people only come up here once for the smell.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.005"] = {
+		"The roost serves anyone with honest business in the sky. State yours, and we'll find you a mount.",
+		"Every gryphon here is the king's, and every flight is kept on record. Treat them gently and they'll carry you anywhere.",
+		"Mind the beasts as you would the regent's own horse. Flying is a privilege of the city, not a right.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.006"] = {
+		"See these marks on my arms? That's twenty years of 'good bird.' Mostly they were good.",
+		"I've got gryphon down in my hair, my soup and my bed. Don't mind it. What can I do for you?",
+		"Yes, they're loud. Loud is healthy. When a gryphon goes quiet, that's when I start to worry.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.007"] = {
+		"One of ours. Good. The birds can tell, you know; they settle faster for a friendly hand.",
+		"Alliance business in the air? Then you'll have the best of the roost, and I'll hear no thanks for it.",
+		"For the ones who carry the Alliance's errands, the birds are always ready. Pick whichever looks at you longest.",
+	},
+	["sw.npcd_flightmaster_route.w27.froute.001"] = {
+		"The birds fly the roads from above, mostly. They like a landmark under them, same as anyone.",
+		"No map needed. Every gryphon in this roost was raised on these routes; they'd fly them asleep.",
+		"They follow the same lines in the air their mothers did. I've never seen one take a shortcut, and I've never seen one get lost.",
+	},
+	["sw.npcd_flightmaster_route.w27.froute.002"] = {
+		"It's a long sit. Shift your weight now and then, or you'll walk funny when you land, and the roost hands will laugh.",
+		"Some routes are smooth, some are bumpy. The bird knows which is which and enjoys the bumpy ones far too much.",
+		"Halfway through any flight there's a stretch where nothing happens. That's when riders drop their gloves. Don't.",
+	},
+	["sw.npcd_flightmaster_route.w27.froute.003"] = {
+		"From up there the kingdom makes sense. Roads join, rivers bend, and you see why the towns sit where they do.",
+		"Watch the ground go by if you can. Folk who look down on a long ride come back seeing their maps differently.",
+		"The birds climb high over the rough country and drop low where the land is kind. Trust them in both.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.001"] = {
+		"Off you go. Keep left on the bridges; the carts won't.",
+		"Go on, then. And give way to the barrows, they never give way to anyone.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.002"] = {
+		"Move along before my sergeant sees me chatting. I'm meant to be looking stern.",
+		"Back to my stern face, then. It's harder than it looks.",
+		"Off with you. I've a very serious wall to keep an eye on.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.003"] = {
+		"Go in the king's peace. It holds, even with him away.",
+		"The watch bids you safe going. Keep the city's law and it will keep you.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.004"] = {
+		"Look after yourself. I see a lot of faces pass this post, and I like the ones that come back.",
+		"Careful out there. I'd rather nod to you again than read your name on a notice.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.005"] = {
+		"On your way. Purse in front, not behind, and you'll leave with what you came with.",
+		"Safe walking. Keep your coin where your hand can feel it.",
+		"Go well. If a stranger bumps into you and apologizes twice, check your pockets.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.006"] = {
+		"Away with you, and stay dry. The canals are deeper than they look and colder than they deserve.",
+		"Mind the canals on your way. If you must look into one, do it from a bridge, not the edge.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.007"] = {
+		"Heading out? Check your packs before the gate. It's a long walk back for a forgotten glove.",
+		"Leaving the city? Stop on the bridge and count your bags first. Saves a trip.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.008"] = {
+		"Go on. And if you hear anything about the king, come back and tell me before anyone else.",
+		"Safe road. Bring good news back with you, if there's any to be had.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.009"] = {
+		"Go with the lion at your back and the Alliance at your side.",
+		"Strength to your arm and to the Alliance. On your way.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.010"] = {
+		"Carry on. And if anyone asks, I gave you very thorough directions.",
+		"Off you trot. Try not to get lost; I'll get the blame.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.011"] = {
+		"Done? Then on your way. Next.",
+		"That's it, then. Keep moving; the street needs the room.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.012"] = {
+		"Good talking to you. Truly; the last one tried to sell me a ferret.",
+		"Mind yourself. You've been better company than most of this shift.",
+	},
+	["sw.npcd_guard_danger.w27.gdanger.001"] = {
+		"Cutpurses love the auction house crowd. Anyone pressed close in that crush is either buying or stealing.",
+		"Watch your purse around the Trade District. A thief there needs one moment of you looking at a shop window.",
+		"The worst thieves in Stormwind smile and ask you the way. Answer from a step back.",
+	},
+	["sw.npcd_guard_danger.w27.gdanger.002"] = {
+		"Westfall's gone bad. The Defias hold the farms out there now, and they don't take kindly to visitors with full packs.",
+		"If your road takes you west of Elwynn, go in company. The Brotherhood picks off the ones who walk alone.",
+		"Red masks in Westfall mean the Defias. Don't stop to ask what they want; they'll tell you with a knife.",
+	},
+	["sw.npcd_guard_danger.w27.gdanger.003"] = {
+		"Rumor says the Defias have ears in the city. I can't say if it's true. I can say I watch my tongue near the canals.",
+		"There's talk of a Defias hand in some of the thefts in the city. Talk is cheap, but so is a careless word.",
+		"Be careful whom you trust with your business. Not everyone smiling at you in Stormwind is pleased to see you.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.001"] = {
+		"The bank and the auction house are a short walk apart in the Trade District. One takes your coin to keep, the other to spend.",
+		"Bank? Trade District. Auction house? Trade District. You'll start to sense a pattern.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.002"] = {
+		"The Slaughtered Lamb is in the Mage Quarter. Mind the stairs to the cellar, and mind more what's at the bottom of them.",
+		"Looking for the Slaughtered Lamb? Mage Quarter. Drink upstairs, and don't ask about downstairs.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.003"] = {
+		"The Wizard's Sanctum stands in the Mage Quarter. Tallest thing there that isn't somebody's opinion of themselves.",
+		"Mages train at the Wizard's Sanctum, in the Mage Quarter. Knock first. Things happen in there.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.004"] = {
+		"Champions' Hall is in Old Town. Follow the soldiers with medals; they never walk anywhere else.",
+		"Old Town has the Pig and Whistle for your thirst and Champions' Hall for your pride. Both are worth a visit.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.005"] = {
+		"SI:7 keeps a house in Old Town. If they want to see you, you'll find the door. If not, look as hard as you like.",
+		"SI:7? Old Town. Don't bother knocking; they'll already know you're coming.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.006"] = {
+		"Down under the Dwarven District you'll find the Deeprun Tram. It goes to Ironforge, and it's loud the whole way.",
+		"Ironforge? Take the tram from the Dwarven District. Quicker than the passes, and kinder on the knees.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.007"] = {
+		"The Cathedral of Light is in Cathedral Square, which saves everyone a great deal of confusion.",
+		"Priests, paladins, the Archbishop himself: all at the Cathedral, in Cathedral Square. Speak softly on the steps.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.008"] = {
+		"Stormwind Keep sits up past the Trade District. Keep walking uphill and you can't miss it.",
+		"For the Keep, go up through the Trade District and carry on. If you reach the throne, you've overdone it.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.009"] = {
+		"The gryphon master keeps the beasts by the Trade District. Follow the shrieking.",
+		"Flights leave from the gryphon master, near the Trade District. You'll hear the animals before you see them.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.010"] = {
+		"The Gilded Rose, in the Trade District, if you want a bed. Clean sheets, and the stairs only creak a little.",
+		"Need a room? The Gilded Rose. Trade District. Ask anyone carrying luggage.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.011"] = {
+		"The way out is the Valley of Heroes. Big statues, big gate. If the stone turns to grass, you've already left.",
+		"Leaving? Through the Valley of Heroes. Wave to the statues; they never wave back.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.012"] = {
+		"Everything in Stormwind is either up a slope or over a bridge. Usually both.",
+		"Can't find your way? Pick a canal and follow it. They all end somewhere useful, eventually.",
+	},
+	["sw.npcd_guard_open.w27.gopen.001"] = {
+		"City watch. You've a question in your face; out with it.",
+		"Yes? Speak up, the carts make a racket on this stretch.",
+		"Ask away. I'll be looking past your shoulder at the street the whole time, so don't take it personally.",
+	},
+	["sw.npcd_guard_open.w27.gopen.002"] = {
+		"Ah, someone who wants to talk to a guard on purpose. That's my whole week brightened.",
+		"You stopped for me? Most folk only stop for us when we make them.",
+		"Go on, ask. If it's about where to get a decent pie, I've a whole speech prepared.",
+	},
+	["sw.npcd_guard_open.w27.gopen.003"] = {
+		"The peace of the regent on you. How can the watch serve?",
+		"In the young king's name, and the regent's, I bid you welcome. Mind the order of the streets and we'll get on.",
+		"Bolvar Fordragon keeps this city for the king, and we keep it for Bolvar. Speak.",
+	},
+	["sw.npcd_guard_open.w27.gopen.004"] = {
+		"Third hour on this corner and my knees have started filing complaints. What do you need?",
+		"Make it something easy. I've pointed folk to the bank eleven times since the last change of watch.",
+	},
+	["sw.npcd_guard_open.w27.gopen.005"] = {
+		"Hands where I can see them is a habit, not an accusation. Now, what is it?",
+		"Don't mind the hand on the hilt. It lives there. What can I do for you?",
+		"Easy. Everyone who walks up to a guard gets the same look; you're not special. Go on.",
+	},
+	["sw.npcd_guard_open.w27.gopen.006"] = {
+		"Question. Answer. Off you go. That's how this works.",
+		"Short questions get short answers. Long ones get a sergeant.",
+	},
+	["sw.npcd_guard_open.w27.gopen.007"] = {
+		"You look like you've had a long road. Stand by the wall a moment and get your bearings; nobody will move you on.",
+		"Glad of a friendly face. Most who stop at my post are lost, angry, or both.",
+		"Take your time. I've nowhere to be, which is rather the point of me.",
+	},
+	["sw.npcd_guard_open.w27.gopen.008"] = {
+		"If you need the watch, look for the tabard. You found one. Well done.",
+		"Watch business or your business? Either way, I'm listening.",
+	},
+	["sw.npcd_guard_open.w27.gopen.009"] = {
+		"If you're here to report a stolen purse, join the queue. If you're here to return one, you're my favorite person.",
+		"Lost something? Half the city has. The other half found it.",
+	},
+	["sw.npcd_guard_open.w27.gopen.010"] = {
+		"A friend of the Alliance is a friend of this post. What do you need?",
+		"Dwarves, gnomes, elves, all of us under one banner these days. Odd times, good times. Ask away.",
+	},
+	["sw.npcd_guard_open.w27.gopen.011"] = {
+		"Ask what you like. Only not about the king; I've no news, and having none is starting to wear on me.",
+		"If you've heard anything about the king's ship, I'm the one who should be asking you.",
+	},
+	["sw.npcd_guard_open.w27.gopen.012"] = {
+		"Mind the cart traffic and you'll live a long life in Stormwind. What's the question?",
+		"Step to the side of the street with me, out of the barrows' way. Now, then.",
+	},
+	["sw.npcd_guard_open.w27.gopen.013"] = {
+		"You've interrupted some very important standing. I'll allow it.",
+		"Ah. I was just about to do nothing for another hour. What can I do for you instead?",
+		"Oh good, a distraction. The pigeons and I had run out of things to say.",
+	},
+	["sw.npcd_guard_open.w27.gopen.014"] = {
+		"Lean in, I can't hear a thing over that hawker. There. What was it?",
+		"Sorry, say again? Someone's been shouting the price of turnips in my ear since the last bell.",
+	},
+	["sw.npcd_guard_open.w27.gopen.015"] = {
+		"I walk this same loop of street a dozen times a shift. You're the most interesting thing on it so far.",
+		"I know every loose cobble on my round. Ask me anything about this stretch and I'll have an answer.",
+		"Fifteen turns of the same patrol and nobody had stopped until you. What can I do?",
+	},
+	["sw.npcd_guard_open.w27.gopen.016"] = {
+		"Here to complain? The forms are up at Stormwind Keep. Here to chat? That's free, and quicker.",
+		"Complaints go up to the Keep, in writing, in triplicate. Questions you can bring to me.",
+	},
+	["sw.npcd_guard_open.w27.gopen.017"] = {
+		"A quiet street is a good street. Let's keep it that way between us. What do you need?",
+		"Nothing's happened on my watch so far. I'd like to end it the same way. How can I help?",
+		"Peaceable faces make a guard's work easy. Yours will do nicely.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.001"] = {
+		"Part of the job. The other part is less pleasant, so I'll take the thanks.",
+		"No trouble. Directions are the easy half of the work.",
+		"Kind of you. Most people only notice us when they want something.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.002"] = {
+		"Thanks noted. I'll tell the sergeant; he won't believe me.",
+		"Careful, I could get used to that.",
+		"A thank-you! Write it down somewhere; it doesn't happen often on this corner.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.003"] = {
+		"You're welcome. Stay out of trouble and we'll call it even.",
+		"Glad to help. Keep the peace on your side of it and I'll keep mine.",
+		"That's decent of you. Mind how you go.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.004"] = {
+		"The thanks belong to the regent. I only stand where he puts me.",
+		"Serve the Alliance as well as you thank its guards, and we'll all be safer.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.005"] = {
+		"Don't mention it. Really, don't; I'm on duty.",
+		"Any time. Well, any time I'm on shift.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.001"] = {
+		"Off you go. The door sticks; put your shoulder into it.",
+		"Safe going. Shut the door behind you, the cat gets ideas.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.002"] = {
+		"Come back with stories. I'll keep the stool warm.",
+		"Go well, and come back with an appetite. The pot never empties here.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.003"] = {
+		"Leaving already? The ale's offended. I'll calm it down.",
+		"Very well. I'll tell everyone you left in a tearing hurry; it makes the place sound exciting.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.004"] = {
+		"Settled up and square. That's the best kind of goodbye.",
+		"Your tab's clean. Go, before I find something to add.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.005"] = {
+		"Out into the city? Keep to the bridges and away from the canal edges.",
+		"Good road to you. Whatever's out there, there's a bed here when you're done with it.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.006"] = {
+		"Go well, and give the Horde nothing to sing about.",
+		"The Alliance needs good folk on their feet. Off you go, and stay on yours.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.007"] = {
+		"I've said goodbye in this doorway more times than I can count. I still mean every one.",
+		"Everyone leaves. The good ones come back and order the same thing.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.008"] = {
+		"Goodbye, and thank you for not breaking anything. You'd be amazed how rare that is.",
+		"Farewell! You were no trouble at all, which is the highest praise I give.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.009"] = {
+		"Here, take the end of the loaf. It'll only go to the pigeons otherwise.",
+		"Wrap that cheese in a cloth before you go. It's better on the road than on my shelf.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.010"] = {
+		"Go gently. The city's loud out there; it doesn't need you to be.",
+		"Mind yourself. And if it all goes wrong, you know which door to knock on.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.011"] = {
+		"I'll air the room after you. Leave the key with me, not in your pocket; you'd be the fourth this month.",
+		"Key on the counter, please. Someone always walks off with one and comes back sheepish.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.012"] = {
+		"Take care. Next one's on the house; don't tell anyone.",
+		"Off with you, and mind your head on the beam.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.013"] = {
+		"If you hear someone singing badly on your way out, that's the cook's cousin. Don't encourage him.",
+		"Farewell. The bard starts shortly, so you're leaving at exactly the right moment.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.001"] = {
+		"More? You've had all the free gossip. The rest is for regulars.",
+		"That's the lot. Anything else I'd be making up, and I only do that for nobles.",
+		"I've told you what I know. What I suspect I keep behind the counter, with the good brandy.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.002"] = {
+		"Lean closer. No, closer. There: the guards outside the Keep have doubled, and nobody's said why.",
+		"One more, and quietly: a lot of folk who drink here have stopped talking about the king at all. That says something.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.003"] = {
+		"That's all I've heard. It's been a quiet week, and I'm not complaining.",
+		"Nothing more, sorry. The best talkers haven't come in yet.",
+		"Ask me after the next crowd. I hear everything eventually; I only have to wait.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.004"] = {
+		"More? Fine: the cook says the stew is better than ever. The cook says that every week.",
+		"Here's one, then: a gnome has been asking every guard for a permit to build something tall. Nobody knows what, the gnome included.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.001"] = {
+		"A noble's carriage got stuck on a narrow bridge by the Trade District. Six guards and a mule to shift it, and the noble shouted the whole time.",
+		"Big excitement: some lord's coach wedged itself on a bridge. The mule was the only one who kept its dignity.",
+		"A bridge was blocked for an hour: a coach, a hay cart and a very stubborn goat, all meeting in the middle.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.002"] = {
+		"The acolytes at the cathedral are practicing something new. You can hear it across Cathedral Square, and the dogs howl along.",
+		"Word from Cathedral Square is the Archbishop wants the steps scrubbed spotless. The acolytes are not delighted.",
+		"Some young priests come in after their lessons and argue about the Light until I cut them off. Earnest lot.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.003"] = {
+		"Something blew up in the Dwarven District. Nobody hurt, they say, but a gnome's eyebrows may never grow back.",
+		"There's a fresh black mark on a wall down in the Dwarven District. Ask the gnomes and they'll call it a success.",
+		"The forges in the Dwarven District have been going hard. Someone's ordered a great deal of armor, and nobody will say who.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.004"] = {
+		"A clerk from the Keep drinks here. Says the regent's desk is never clear, and the candle on it never goes out.",
+		"The talk up at the Keep is all petitions. Everyone wants the regent's ear, and Lady Prestor seems to have both of them.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.005"] = {
+		"Two dwarves nearly came to blows at the auction house over a pick. The pick, I'm told, was unremarkable.",
+		"The auction house had a shouting match over a hat. A very ordinary hat. Tempers run high in there.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.006"] = {
+		"Word is the Stockade's packed to the rafters. The guards are complaining more than the prisoners.",
+		"A fellow in the Stockade tried to walk out dressed as a guard. He'd have managed it, if he'd known the password.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.007"] = {
+		"Farmers from Elwynn say the wolves have been bold near the woods. They sell the pelts here, so I can't complain.",
+		"Good Elwynn cheese has gone up. Something to do with the Westfall roads, and nobody wanting to drive a cart down them.",
+		"A shepherd came in swearing the kobolds stole his candles. Kobolds love a candle, apparently. I've started locking mine up.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.008"] = {
+		"Someone in the Mage Quarter turned their own front door purple. On purpose, they insist.",
+		"A mage's apprentice came in looking for a cat that, as far as I could tell, was invisible. I didn't ask whose fault that was.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.001"] = {
+		"In off the street with you. Pick a bench, any bench; I'll find you.",
+		"Come through. There's room by the hearth if you don't mind a little smoke.",
+		"Welcome in. Hang your cloak on a peg, if you can find one free.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.002"] = {
+		"A customer! Quick, everyone look busy and respectable.",
+		"Ah, you've found us. People usually stumble in by accident and stay on purpose.",
+		"Welcome! The ale is honest, the stew is mostly honest, and the gossip is never honest at all.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.003"] = {
+		"You look like you've been carrying the world on your back. Put it down by the door; nobody will steal it.",
+		"Sit before you fall over. We'll do the talking part after.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.004"] = {
+		"Shut the door and listen to that: half of Stormwind's noise, gone. That's what you pay for.",
+		"Out of the racket at last. In here it's only my racket, and I keep it friendly.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.005"] = {
+		"Bread's just out of the oven. You've timed that better than most.",
+		"Smell that? Fresh loaves. Sit, and I'll cut you the heel; it's the best part.",
+		"There's broth on the fire and a crust to go with it. Come in.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.006"] = {
+		"Come in. If you're a noble, the good chair is taken. If you're not, it's taken anyway, but I'll be friendlier about it.",
+		"Everyone's served the same in this house, from masons to minor lords. The lords complain more.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.007"] = {
+		"Alliance coin spends the same whatever hand it comes from. Come in and sit.",
+		"Dwarf, gnome, elf or human, the Alliance drinks at one table in this house.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.008"] = {
+		"Quiet corner, is it? Thought so. There's one by the window nobody fights over.",
+		"I can tell a person who wants company from one who doesn't. The back table's free.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.009"] = {
+		"Come in, come in. The regulars won't bite; they're too busy arguing about the regent.",
+		"Don't mind the stares. The regulars look at everyone who walks in as if they owed them money.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.010"] = {
+		"Welcome. The cook's in a mood, so order something simple and praise it loudly.",
+		"In you come. If you hear shouting from the kitchen, that's love. Mostly.",
+		"Sit anywhere. The cook burned the first pot, so the second will be excellent; guilt is a fine seasoning.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.011"] = {
+		"Be welcome under this roof. Whatever the road was, it stops at the threshold.",
+		"This house keeps an old custom: a stranger's first cup is poured without a question.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.012"] = {
+		"Full house. Grab what's free and wave when you want to order.",
+		"Two hands, twenty tables. Give me a moment and I'm yours.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.013"] = {
+		"Welcome in. Smell that? That's a hearth, a ham and nothing whatsoever from the canals.",
+		"In from the streets? Good. This is the only room in the city that smells of stew and not of canal.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.014"] = {
+		"I never forget a face, and I never mention one either. That's the house rule here.",
+		"Whoever you are and wherever you're from, it's all the same to my kettle.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.015"] = {
+		"You've walked in just as I tapped a fresh barrel. Lucky timing, or a good nose?",
+		"Ale, cider, or something hot in a bowl? I can do all three, though not all at once.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.016"] = {
+		"One rule at my tables: no arguing about the nobles. Everywhere else in the city, go wild.",
+		"Talk about anything you like but the masons' guild. The last argument cost me three chairs.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.017"] = {
+		"Come in. The cat has the best stool, but she'll move for a paying guest. Eventually.",
+		"If something brushes your ankle, it's the cat. If it bites, it's also the cat.",
+		"Sit where the cat isn't. That leaves most of the room.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.018"] = {
+		"In this house there's always a cup kept full for the king's return. The rest are for sale. Come in.",
+		"Sit beside the king's chair if you like, only not in it. We're keeping it for him.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.019"] = {
+		"Coin on the counter when you're ready, not before. I like to earn it first.",
+		"No need to show me your purse at the door. I trust a face until the bill arrives.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.001"] = {
+		"There's a room at the top of the stairs with a lock that works and a bed that doesn't sag. Yours, if you like.",
+		"Small room, clean sheets, a jug of water and a door that shuts. What more does anyone need?",
+		"Second door on the left. The bed's been made and the blanket's been beaten. Go on up.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.002"] = {
+		"Sleep as long as you need. Nobody knocks on that door until you open it yourself.",
+		"Go and lie down. I'll keep the noise down here, or try to.",
+		"You look like you could sleep standing up. Spare yourself the trouble: there's a bed.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.003"] = {
+		"The room above the kitchen is warm and smells of bacon. Some call that a flaw. I call it a feature.",
+		"Room's ready. The last guest snored like a gnomish engine, so you'll find it peaceful by comparison.",
+		"Take the corner room. The street noise doesn't reach it; the walls are thick on that side.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.004"] = {
+		"I'll send a candle up with you. The stairs are steep and the landing is as dark as a cellar.",
+		"Here's your key and a candle stub. Bring back the key, at least.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.005"] = {
+		"Rest. The walls are high and the watch is awake; there's nothing for you to keep an eye on.",
+		"Lie down and let somebody else guard the door. That's what the city pays them for.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.001"] = {
+		"That bench by the wall has your name on it. Not literally; someone carved a rude word there instead.",
+		"Pull up that stool. It's steadier than it looks, and so am I.",
+		"Sit, sit. Your feet will thank you, even if you don't.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.002"] = {
+		"Sit with your back to the wall, if that's how you rest easiest. Plenty do.",
+		"Take the end of the long table. The talk is friendliest down there.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.003"] = {
+		"Sit anywhere but the third stool. It's been broken for a year and I keep it as a lesson.",
+		"Not that chair; it belongs to a very large dwarf who'll be in any moment. Try that one.",
+		"Grab a seat before the masons finish work. Then it's elbows everywhere.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.004"] = {
+		"Sit down and I'll bring the mug to you. Saves the floor from what happens when people carry their own.",
+		"Settle in. A drink comes faster to someone sitting; that's how I run things.",
+		"Off your feet. Folk standing about in an inn make the other guests nervous.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.005"] = {
+		"Sit with the soldiers if you like; any friend of the Alliance is welcome at that table.",
+		"That table's all Alliance folk, just back from their postings. They'll make room.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.001"] = {
+		"No need. Your coin did the thanking already.",
+		"It's what the house is for. Glad it did its job.",
+		"Don't thank me; thank the cook. Then again, don't. It goes to the cook's head.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.002"] = {
+		"That's kind. A thank-you makes the dishes lighter, somehow.",
+		"There's a place for you here, and I mean that.",
+		"Any time. The door's never shut to someone who says thank you.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.003"] = {
+		"Careful, the regulars will think I'm being nice to someone.",
+		"Thanks, is it? Most of my lot only manage a grunt.",
+		"Thank me? I'll chalk it on the board with the other rare sightings.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.004"] = {
+		"The pleasure was the house's. Come back and let it have more of it.",
+		"It's an honor to keep a good table for good guests.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.005"] = {
+		"Glad to. Now go and sleep it off.",
+		"Don't mention it. Truly. The cook's listening.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.001"] = {
+		"Off you go. If anything breaks, bring back the pieces and the story; I collect both.",
+		"Mind how you carry that. It's yours now, and so is the blame.",
+		"Safe roads. And if anyone admires it, you know where to send them.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.002"] = {
+		"Come back in one piece. Customers in pieces don't buy much.",
+		"Look after yourself out there. I've grown used to that face.",
+		"Go carefully. The city needs people who come back, and so does my ledger.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.003"] = {
+		"Already? I had three more things to show you. Next time, then, and I'll have four.",
+		"Leaving with nothing? Brave. Most people at least buy a candle out of guilt.",
+		"Fine, go. The goods will sulk, but they'll still be here.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.004"] = {
+		"Check the straps before you set out, not after. That's free advice; the straps were not.",
+		"Keep your purse close in the Trade District crowds. Not every hand there is reaching for its own pocket.",
+		"Wrap the fragile things in something soft. You'd be amazed how many bottles never make it to the end of the Valley of Heroes whole.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.005"] = {
+		"Thank you for stopping. Even a look is company on a long trading day.",
+		"Pleased you came by. Mind the crowd on your way.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.006"] = {
+		"Spend the rest wisely. Or spend it here; I find that very wise.",
+		"Go on, then. Earn it back somewhere dangerous and bring it to me somewhere safe.",
+		"Farewell. I'll keep your coins company until you need more of my goods.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.007"] = {
+		"Fair trade, fair travels. That's how it's said at the counters of Stormwind, and I've never found a better way.",
+		"Go with my thanks. The bargain was fair on both sides, and that's rarer than it ought to be.",
+		"Our business is done, and done well. May every door you knock on be as honest as mine.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.008"] = {
+		"On your way, then. If you pass a crier shouting about a sale, it's not mine. Mine are real.",
+		"Off with you before I start telling you about my rheumatism. Nobody leaves once I start on that.",
+		"Go on. And if a guard stops you, you paid for that. I'll swear to it.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.009"] = {
+		"Go well, and may the Alliance stand beside you. Whatever's out there, you'll meet it better prepared than most.",
+		"Keep the lion's banner flying out there. We'll keep the shelves full back here.",
+		"Off to fight for all of us? Then the last strap is on me. Don't argue.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.001"] = {
+		"Lower? I'd have an easier time lowering the towers of the Keep.",
+		"You've a good haggling face. Mine is better, and it's had more practice.",
+		"Make your offer. I'll look shocked, you'll look hurt, and we'll both end up at the price on the tag.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.002"] = {
+		"That price is what it cost me plus enough to keep the shutters up. Take off any more and you're taking off my shutters.",
+		"I don't haggle, but I'll throw in honest advice: you won't find it better made anywhere inside these walls.",
+		"The maker asked a fair price of me, and I ask a fair price of you. Squeeze me and you squeeze the maker.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.003"] = {
+		"Haggling in Stormwind? This isn't a bazaar. Here the price is written down, and the ink is dry.",
+		"You could try the auction house. They'll let you haggle with a dozen strangers and you'll still pay more.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.004"] = {
+		"I'll not lower the price, but I'll wrap it properly and tell you how to keep it. That's worth more.",
+		"If coin is short, buy the plain one and come back for the better when you can. I'll set it aside a while.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.001"] = {
+		"Word is the bank's taken on two new clerks. They count slower than the old ones, so bring a stool.",
+		"The criers at the auction house have started competing over who shouts longest. Nobody's winning, least of all our ears.",
+		"Someone keeps feeding the ducks in the canals until they can barely float. The guards have opinions about it.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.002"] = {
+		"A wagon came in from Westfall short half its load. The drivers won't say who stopped them, and they all keep quiet the same way.",
+		"The carters have started traveling in threes on the western road. Nobody admits why, and everybody knows.",
+		"A man came by asking for red cloth, a great deal of it, and paid without a word. I sold it. I wish I hadn't.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.003"] = {
+		"Folk swear the young king was seen at a window of the Keep, looking down the Valley of Heroes. Waiting for his father, they say.",
+		"The guards tell me Bolvar Fordragon's lamp burns late up in the Keep. A regent's work never seems to finish.",
+		"There's a collection at the Cathedral of Light for the families out west. I put in a candle's worth. It felt small.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.004"] = {
+		"A noble's steward bought every pair of gloves I had and sent half back for the wrong shade of blue. Court fashion, apparently.",
+		"Lady Prestor's name comes up at every table in the Trade District lately. Funny how nobody can say exactly why they like her so.",
+		"The nobles are throwing a banquet up near the Keep. Their cooks bought out my salt. The rest of us can eat bland.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.005"] = {
+		"The Pig and Whistle had its tables broken twice in one week. The owner says it's good for business; the carpenter certainly agrees.",
+		"Somebody in the Dwarven District set off something loud enough to rattle my shelves. Nobody hurt, they say. Just eyebrows.",
+		"There's a new face behind the bar at the Gilded Rose, and the regulars are sulking. They'll come round. They always do.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.006"] = {
+		"The Stockade's full up, the guards say. They've started asking pickpockets to wait their turn.",
+		"The apprentices in the Mage Quarter have been paying for their sweets in little sparkling charms. The baker hasn't decided if that's money.",
+		"Somebody chipped the nose off one of the statues in the Valley of Heroes. Half the city is outraged, the other half wants to know whose nose.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.001"] = {
+		"Ah, someone with the look of a buyer. Don't argue, I've been reading faces across this counter for years.",
+		"You have the face of someone who needs something and doesn't know what yet. That's my favorite face.",
+		"Let me guess: you came for one thing and you'll leave with three. Most do.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.002"] = {
+		"Over here, out of the crowd. Stormwind's streets push you along if you let them.",
+		"Step out of the traffic a moment. Nobody shops well with an elbow in their ribs.",
+		"Come out of the stream of people for a moment. Shopping on the move is how purses get cut.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.003"] = {
+		"Before you ask: no, the shop next door is not cheaper. They just shout louder.",
+		"Whatever the fellow across the way told you about me, half of it is true, and it's the good half.",
+		"My neighbor will tell you his goods are better. Ask him why he keeps buying mine.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.004"] = {
+		"Take your time. I've had customers in a hurry all day and not one of them knew what they wanted.",
+		"No rush. Look as long as you like; the goods don't mind being looked at.",
+		"Set your pack down a moment, if you like. Choosing goes better with both hands free.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.005"] = {
+		"One moment, let me finish this column. There. Every copper accounted for, and now it's your turn.",
+		"Sorry, I was adding up the ledger. It never adds up the way I'd like. What can I do for you?",
+		"Finally, somebody. Good: the ledger was starting to feel lonely.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.006"] = {
+		"Clean boots, clean hands? Good. The guards have been by twice asking after a thief, and I'd rather you weren't one.",
+		"Hands in plain sight, please. Nothing personal: it's the city, not you.",
+		"Browse all you like. I'll be watching your hands, but I watch everybody's hands. It's a habit, not an accusation.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.007"] = {
+		"Let me guess what wore out first: the boots, the straps or the patience? I can only help with two of those.",
+		"Everyone who comes through needs the same three things and forgets the fourth. Let's find your fourth.",
+		"Most people only notice what they lack once they're halfway to the next town. Better to notice it here.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.008"] = {
+		"Glad you stopped. Trade is the oldest courtesy there is: you offer coin, I offer goods, and nobody draws steel.",
+		"Be welcome at my counter. Whatever you buy here, I stand behind it, and my name with it.",
+		"Greetings, and fair dealing to you. I'll not cheat you, and I'll ask the same courtesy back.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.009"] = {
+		"Tired of the auction house already? Everyone ends up back at a proper counter sooner or later.",
+		"The auction house sells you things. I sell you things and tell you what they're for. That's the difference.",
+		"Nobody at the auction house will look you in the eye and say 'that one will hold.' I will.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.010"] = {
+		"Have a seat on the crate if your feet hurt. It's not for sale, so it's the one thing here you can use for free.",
+		"There's a heel of bread on the shelf behind me if you're hungry. Customers who aren't hungry choose better.",
+		"Lean on the counter if you like, it's sturdier than it looks. I built it to hold up arguments.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.011"] = {
+		"Sorry about the hammering next door. They've been fixing the same shutter since the spring.",
+		"Don't mind the noise from the street. Stormwind is never quiet, and I've learned to sell over it.",
+		"Speak up if you need to. Between the carts and the criers, I've gone a little deaf in one ear.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.012"] = {
+		"Trade's been slow, so you have my whole attention. Lucky you, or unlucky, depending on how long I talk.",
+		"You're the first in a while to stop for something other than directions. Go on, make my ledger happy.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.013"] = {
+		"Good to see the Alliance colors at my counter. Anyone who stands for the city gets my honest prices, which are also my only prices.",
+		"One of ours, by the look of you. Come, the good stock is for those who keep the roads open.",
+		"Keeping the roads safe for the rest of us? The least I can do is see you properly outfitted.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.014"] = {
+		"When you've chosen, coins go on the counter, not in my hand. I like to hear them land; it tells me more than a face does.",
+		"I take honest coin from anywhere, so long as it rings true on the counter. Have a look around.",
+		"Copper, silver, gold, I don't mind which. I only mind when it's none of them.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.015"] = {
+		"Yes, it's all as dusty as it looks. Dust means it's been waiting for the right buyer.",
+		"Don't judge the stock by the sign. The sign's been up longer than I have, and it's held up worse.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.001"] = {
+		"No, thank you. It's not every customer who says it, and I remember the ones who do.",
+		"Kind of you. I'll put it in the ledger next to the coins: one thank-you, gratefully received.",
+		"Thanks are the only thing I can't sell, so I'll keep that one.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.002"] = {
+		"Don't thank me, thank the carter who hauled it in and the mule who hauled him.",
+		"Thank me by coming back with a full purse. I'm sentimental that way.",
+		"You're welcome. My knees thank you as well; every sale is one less crate to lift.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.003"] = {
+		"That's kindly said. Most folk just grab and go. It makes the long hours lighter.",
+		"It warms me to hear it. Go well, and come by even if you need nothing.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.004"] = {
+		"A fair word for a fair trade. That's how it ought to go in Stormwind, and too seldom does.",
+		"Thanks given and taken. Our accounts are clean, and I like them best that way.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.005"] = {
+		"Thank you? Careful, I might start believing I'm a pleasure to deal with.",
+		"Gratitude! At a market counter! Somebody fetch a guard, I think I'm being robbed of my bad temper.",
+		"Say it louder, so the fellow across the way hears what happens to people who shop here.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.001"] = {
+		"Left side is for the road: rope, flint, things that keep you fed and dry. Right side is for people who think they'll never need the left.",
+		"Everything a traveler forgets, sorted by how often it's forgotten. The front shelf is mostly needles and thread.",
+		"Packs, straps, buckles, and the little pouches nobody thinks they need until a pocket tears.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.002"] = {
+		"That shelf is the sensible things. This shelf is the things people buy instead. I do well out of both.",
+		"Don't touch the top row, it's balanced. Not for sale, just balanced. It took me ages.",
+		"Most of it is useful. Some of it is pretty. A very little of it is both, and that's what I keep behind the counter.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.003"] = {
+		"Feel the stitching on that. Tight and even. A woman in Old Town does them for me, and she won't be rushed.",
+		"Leather from Elwynn Forest, tanned slow. Turn it over: the inside is as good as the outside, which is the only test that matters.",
+		"Every buckle on this table has been bent and straightened by my own hands. If it breaks, it wasn't one of mine.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.004"] = {
+		"Candles, soap, a good whetstone, salt in a jar that seals. The dull things. The dull things are what a life is made of.",
+		"If you need a lamp, take the plain one. The fancy one is for nobles, and it smokes like one.",
+		"Cloth by the length, thread by the spool, buttons by the handful. Nobody ever needs exactly one button.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.005"] = {
+		"I keep the better pieces where sticky fingers can't reach them. You look honest enough. Here.",
+		"This one I'd sell to anybody. This one only to someone I like. Don't ask which one you're getting.",
+		"All of it works. Some of it works beautifully. The difference is in the price, and the price you'll see in a moment.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.006"] = {
+		"For those who fight for the Alliance I keep the sturdy kind: thick seams, double straps, nothing that rattles on a march.",
+		"Soldiers' goods, mostly. Things that get muddy and keep working. The barracks buy from me, so you're in good company.",
+		"Kit for the long campaigns: oilcloth, spare laces, a tin cup that won't dent. Every one of ours who went to the front wanted those three.",
+	},
+	["sw.npcd_trainer_advice.w27.tadvice.001"] = {
+		"Learn to rest between efforts. Anyone can push; it's the pause that tells you where you are.",
+		"Do the dull part properly. Every skill I know rests on a part nobody wants to practice.",
+		"Watch someone better than you, and then watch someone worse. You'll learn from both, and more from the second.",
+	},
+	["sw.npcd_trainer_advice.w27.tadvice.002"] = {
+		"Never trust a lesson that felt easy. Either you already knew it, or you missed the point.",
+		"When you get it wrong, laugh first and grumble second. It's better for the work.",
+		"Write down what you got wrong, not what you got right. The right things you'll remember anyway; mistakes have a way of sneaking off.",
+	},
+	["sw.npcd_trainer_advice.w27.tadvice.003"] = {
+		"Mastery isn't a door you walk through. It's a floor you keep laying, and you never quite finish it.",
+		"Be patient with your hands. They learn slower than your head, but they forget much slower too.",
+		"Whatever you learn here, teach it to someone someday. Nothing settles a skill like having to explain it.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.001"] = {
+		"Go and use it. A lesson left unused goes stale faster than bread.",
+		"That's enough for one sitting. Let it settle before you pile more on.",
+		"Go and get it wrong a few times out there, then come back and tell me how.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.002"] = {
+		"Out, before I think of something else to correct.",
+		"That's all I can stand for one visit. You too, I expect. Off with you.",
+		"Leave while you still remember everything. It's downhill from the door.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.003"] = {
+		"You did well. Don't let it go to your head; let it go to your hands.",
+		"I've seen worse students become very good. I've seen better ones stop trying. Keep trying.",
+		"Come back when you feel like going further. I'll be here, being difficult.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.004"] = {
+		"Go with what you've learned and use it well. That's the only fee I ask beyond the coin.",
+		"The lesson is yours now. Carry it honestly.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.005"] = {
+		"Practice somewhere with a soft floor. Trust me on that.",
+		"Out you go. And if anyone asks who taught you, say my name only if it went well.",
+	},
+	["sw.npcd_trainer_open.w27.topen.001"] = {
+		"Closer. I don't teach from across a yard. Let me see how you stand before you tell me anything.",
+		"Stand there. No, there. Good. I like to see a student's feet before I hear their questions.",
+		"Wait. Don't speak yet. Let me look at you a moment. People tell me more by standing still than by talking.",
+	},
+	["sw.npcd_trainer_open.w27.topen.002"] = {
+		"Ah, good. The one before you just left with half of what I told him. Let's see if you keep more.",
+		"Here to learn, or here to be told you're doing fine? I only do the first one.",
+		"If you've come for compliments, try a tavern. Here you'll get corrections.",
+	},
+	["sw.npcd_trainer_open.w27.topen.003"] = {
+		"Every lesson I give has been given before, and learned before. You're in a long line. Stand in it well.",
+		"Teaching is an old trust in Stormwind. I give what I was given, and one day you'll do the same.",
+		"I was taught by someone better than me, who was taught by someone better still. Let's see where you fit.",
+	},
+	["sw.npcd_trainer_open.w27.topen.004"] = {
+		"Sit a moment if you need to. Tired students listen better than rested ones, I find, but they forget faster.",
+		"Take a moment. Shake out your hands. Whatever you were doing before you came, leave it at the door.",
+		"No hurry. A lesson started in a rush is a lesson started badly.",
+	},
+	["sw.npcd_trainer_open.w27.topen.005"] = {
+		"Mind the bench, it's got a wobble. So did I, once. We've both been fixed.",
+		"Don't mind the dents in the wall. Students. Not one of them did it on purpose, and not one of them did it twice.",
+		"Whatever you're about to ask, someone asked it this week, and wrongly. Go ahead, you can't do worse.",
+	},
+	["sw.npcd_trainer_open.w27.topen.006"] = {
+		"Stormwind trains a lot of people. Most of them come back, and most of them come back to me. Let's make you one of those.",
+		"Somebody taught every mason who laid these streets. Teaching is how a city stands up. So: what do you know?",
+		"There's always something new to learn in Stormwind, and always someone who wants to charge you for it. Lucky for you, that's my job.",
+	},
+	["sw.npcd_trainer_open.w27.topen.007"] = {
+		"The Alliance needs people who know what they're doing. Let's make sure you're one of them.",
+		"Whoever goes out under the Alliance's banner goes better for a lesson first. Sit, and listen.",
+		"Good to see one of ours keeping sharp. The front lines are long, and they're held by people who practiced.",
+	},
+	["sw.pray.w27.pray.001"] = {
+		"Whatever listens over these roofs: keep the patrols kind and the cutpurses clumsy.",
+		"Whoever hears a city's prayers: soft hands for the guards, slow hands for the thieves.",
+		"To whatever watches Stormwind: let the Watch be gentle, and the pickpockets all thumbs.",
+	},
+	["sw.pray.w27.pray.002"] = {
+		"Stones of this city, you have stood twice. Stand a while longer, for those who sleep beneath you.",
+		"Old stone, new stone, set on the same ground: hold, and remember the hands that set you.",
+		"Walls of Stormwind, keep faith with the ones who raised you, and with the ones who never saw you finished.",
+	},
+	["sw.pray.w27.pray.003"] = {
+		"Whoever hears prayers here: bring the king's ship in, or bring his people peace without it.",
+		"If anything listens: let the waiting end, one way or the other, for the boy on the throne.",
+		"Whatever keeps the lost at sea: give Stormwind its king back, or give it the strength to stop watching the gate.",
+	},
+	["sw.pray.w27.pray.004"] = {
+		"Whatever listens: a roof for the Westfall folk by the walls, and bread before the roof.",
+		"To anything that cares: warm the ones sleeping in the doorways, and send them work before winter.",
+		"Whoever hears the poor of a city: let the Westfall farmers find a field again, and a table waiting where the furrows end.",
+	},
+	["sw.pray.w27.pray.005"] = {
+		"Whatever keeps soldiers: let the names they swear by in Champions' Hall never be read aloud as losses.",
+		"To whatever watches the marching: may every soldier who signs on in Champions' Hall live to grumble about it.",
+	},
+	["sw.pray.w27.pray.006"] = {
+		"Whoever listens: long years for the young king, honest counsel for him, and fewer whispers in his ear.",
+		"Give the boy on the throne patient teachers and wary friends, whatever you are that hears this.",
+		"Whatever watches over the Keep: keep the young king's ear clear of sweet voices.",
+	},
+	["sw.pray.w27.pray.007"] = {
+		"For those who lived here before the fire: may the new streets lie lightly on you.",
+		"First city, under this one: forgive the noise of the second.",
+		"Rest, all of you who knew the old streets. The new ones are laid over you with care.",
+	},
+	["sw.pray.w27.pray.008"] = {
+		"Whatever listens beneath the noise: one quiet hour for every tired soul in this city.",
+		"If anything can hear me over the carts and the criers: a little stillness, for whoever needs it most.",
+		"Quiet corners of Stormwind, lend some of your stillness to the ones who can't find any.",
+	},
+	["sw.pray.w27.pray.009"] = {
+		"To whatever keeps watch over those who keep watch: rest for the guards on the walls, and nothing worth seeing.",
+		"Whoever guards the guards: give the sentries a dull watch and a warm bed at the end of it.",
+		"If anything stands over the walls with them: let the sentries see nothing all their watch, and grumble about it.",
+	},
+	["sw.pray.w27.pray.010"] = {
+		"Holy Light, give the regent wisdom and the young king time to grow into his crown.",
+		"Light, keep this city as it keeps you: in stone, in song, and in plain daily work.",
+		"Light, stand by the ones who keep Stormwind running, the bakers before the barons.",
+	},
+	["sw.pray.w27.pray.011"] = {
+		"Light, and the old stone under it: keep the forges of the Dwarven District hot and the tram tunnel dry.",
+		"Light above and rock below: watch over every dwarf in this city, far as it is from the mountain.",
+	},
+	["sw.reputation_change.w27.standing.001"] = {
+		"Somewhere, someone just thought a little better of me. In a city this size a good word is a small coin; I'll spend it carefully.",
+		"Better regarded, now, by someone. Stormwind bustles on, none the wiser, and I walk through it a fraction taller.",
+		"A step up in someone's esteem. Here, where half the people around me are angling for favor at court, I'm glad mine was earned in the mud.",
+	},
+	["sw.reputation_change.w27.standing.002"] = {
+		"carries {g:himself|herself} a shade straighter for a few steps, the way people in this city do when word comes that someone important spoke well of them.",
+		"settles {g:his|her} shoulders and lifts {g:his|her} chin, a small private ceremony for a name that has just grown heavier with honor.",
+		"nods once to nobody in particular, the stiff, pleased nod of someone being knighted inside {g:his|her} own head.",
+	},
+	["sw.reputation_change.w27.standing.003"] = {
+		"Someone thinks I'm excellent. I'd like that in writing, stamped, and filed somewhere in Stormwind Keep.",
+		"My good name's gone up. In Stormwind, that and a silver will buy you a decent lunch.",
+		"There's a person somewhere who trusts me more now. Clearly they've never watched me haggle.",
+	},
+	["sw.reputation_change.w27.standing.004"] = {
+		"Less welcome somewhere. In a city that runs on letters of introduction, I feel the draft of a door closing that I hadn't even knocked on.",
+		"A standing has slipped. Stormwind keeps its favors in fine handwriting; somewhere, a line about me has just been struck through.",
+		"Thought of worse. The noise of the capital goes on just the same, and somehow that's the hardest part.",
+	},
+	["sw.reputation_change.w27.standing.005"] = {
+		"lowers {g:his|her} eyes for a few steps, as if every passerby in Stormwind could read a falling name in {g:his|her} face. None of them can.",
+		"frowns at nothing, with the look of someone who has just heard that a door somewhere will be harder to open.",
+		"rubs the back of {g:his|her} neck, a little heavier in the shoulders than a moment ago.",
+	},
+	["sw.reputation_change.w27.standing.006"] = {
+		"Someone just liked me a little less. I'll add them to the list. It's a long list. It has chapters.",
+		"My name's gone down somewhere. Ah well, it had a good run.",
+		"Less popular than I was. Don't worry, Stormwind, it isn't you I'm in trouble with. Probably.",
+	},
+	["sw.reputation_change.w27.standing.007"] = {
+		"A little more trust, given by people I may never meet. It reaches me here, among strangers, and makes them a little less strange.",
+		"Someone's goodwill has grown. Odd, how it changes the crowd: the same faces, a degree warmer, though none of them knows a thing.",
+		"Better standing, somewhere. I catch myself holding a door for the next person through, as if the good mood needed passing on.",
+	},
+	["sw.thanks.w27.thank.001"] = {
+		"In a city that charges for everything, that one came free. I noticed.",
+		"Much obliged. Stormwind bills for the very cobbles, and you gave that away. Remarkable.",
+		"Thanks. Nobody in the Trade District gives anything without a price tag. You've ruined my theory.",
+	},
+	["sw.thanks.w27.thank.002"] = {
+		"My thanks. I'd bow the way they do at court, but I'd mean it, and that would confuse everyone.",
+		"You have my thanks, with a courtier's bow, minus the lie that usually comes with it.",
+		"A courtly thank-you for you: deep bow, sincere face. The face is the unusual part.",
+	},
+	["sw.thanks.w27.thank.003"] = {
+		"Noted, with thanks. I'm writing you into my ledger, on the side that matters.",
+		"Obliged. Somewhere a clerk should stamp that: one kindness, received in good order.",
+		"Thanks. If kindness needed a form in this city, you'd have filled it in triplicate.",
+	},
+	["sw.thanks.w27.thank.004"] = {
+		"Thank you. Stormwind is a hard city to be kind in. You managed it.",
+		"Thanks, honestly. Kindness doesn't come easy on these streets, and you made it look easy.",
+		"That was gently done. It takes some doing, to be gentle in a city this busy.",
+	},
+	["sw.thanks.w27.thank.005"] = {
+		"Thanks. I'll tell SI:7 you're one of the good ones; they keep lists of everybody.",
+		"Grateful. Someone at SI:7 is writing that down, I expect. Good. Let it count for you.",
+		"Kindly done. If SI:7 is watching, and it usually is, that's a mark in your favor.",
+	},
+	["sw.thanks.w27.thank.006"] = {
+		"Obliged. That's twice the courtesy the Trade District manages in a week.",
+		"Thanks. That was more manners than I've met since the last bridge.",
+		"Much appreciated. Stormwind's politeness usually comes in shorter measures.",
+	},
+	["sw.thanks.w27.thank.007"] = {
+		"That's decent of you. The regent should hire you to set an example.",
+		"Kind of you. Somebody ought to send you up to the Keep to show the court how it's done.",
+		"Appreciated. If the nobles had half your manners, the petitions would dry up in a month.",
+	},
+	["sw.thanks.w27.thank.008"] = {
+		"You have my thanks, given the way the knights give it: once, plainly, and meant.",
+		"My thanks, then, soldier's fashion: short, straight, and no take-backs.",
+		"Thanks, said once and properly, as the old soldiers in Champions' Hall say it.",
+	},
+	["sw.thanks.w27.thank.009"] = {
+		"I'd tip my hat to you, but a pigeon on the last bridge has made a claim on it. Thanks all the same.",
+		"Thanks! Consider my hat tipped. It's had a hard week; the pigeons here have opinions.",
+		"Hat off to you, carefully; something on a rooftop got to it first. Obliged.",
+	},
+	["sw.thanks.w27.thank.010"] = {
+		"Thank you. I'll carry that across every bridge in town.",
+		"Thanks. That will keep me warm through more streets than you'd think.",
+		"A small thing to you, maybe. It'll last me a good long walk. Thanks.",
+	},
+	["sw.thanks.w27.thank.011"] = {
+		"Thanks. You've restored a little of my faith in Stormwind, and the merchants had nearly finished it off.",
+		"Truly, thanks. The merchants of this city had worn my good opinion of people thin. You've patched it.",
+		"Obliged. Between the hawkers and the clerks I'd given up on folk here. Not quite, now.",
+	},
+	["sw.thanks.w27.thank.012"] = {
+		"Thanks. Good deeds in this city usually come with a receipt. Where's yours?",
+		"No bill, no stamp, no fee? Thanks, then, and I'll look over my shoulder for the catch.",
+		"Obliged, truly. In Stormwind I'm used to the invoice arriving after the favor.",
+	},
+	["sw.thanks.w27.thank.013"] = {
+		"Thank you. There's less of that in the streets since Westfall started emptying into them.",
+		"Thanks. Kindness has been thin in this city since the farm folk came up from Westfall with nothing.",
+		"With so many from Westfall begging by the walls, I'd nearly forgotten what plain kindness looks like. Thanks.",
+	},
+	["sw.thanks.w27.thank.014"] = {
+		"Much obliged. Truly.",
+		"Many thanks. I mean every one of them.",
+	},
+	["sw.thanks.w27.thank.015"] = {
+		"I'd shout my thanks, but every crier in the Trade District would take it as a challenge.",
+		"Thanks, and I'll say it quietly; in this city a loud thank-you draws a crowd of people wanting the same.",
+	},
+	["sw.thanks.w27.thank.016"] = {
+		"Grateful to you. Stormwind runs on small turns like that, more than on any decree from the Keep.",
+		"Thanks. Stormwind stands because enough folk did what you just did. Good to see it isn't lost.",
+	},
+	["sw.thanks.w27.thank.017"] = {
+		"Thanks. If you ever need a word put in at the Keep, I know a clerk who knows a page who knows a door.",
+		"Obliged. I can't pay you, but I know a page at the Keep who owes a stable boy a favor. Somewhere in that is yours.",
+		"I've no coin to give, only a promise of influence at court, which is worth about the same. Thanks.",
+	},
+	["sw.thanks.w27.thank.018"] = {
+		"Thanks! Next time you're in the Pig and Whistle, the first cup is on me. The second is on whoever's slowest.",
+		"Find me at the Gilded Rose some time; I owe you a mug, and I hate owing.",
+		"Cheers! I'll stand you a drink the moment some tavern in Old Town lets me run a tab again.",
+	},
+	["sw.thanks.w27.thank.019"] = {
+		"I'm grateful. Not the clerk's word for it, the real one.",
+		"My hand on it, the whole hand, not the two fingers the nobles offer. Thanks.",
+		"Gratitude, then, and none of the Keep's varnish on it.",
+	},
+	["sw.thanks.w27.thank.020"] = {
+		"Thanks. A guard saw that, and I swear his face nearly moved.",
+		"Look, even the guard on the bridge approved; he blinked twice. Thanks.",
+		"Somewhere a guard just wrote 'citizen, decent' in his book, and you're the citizen. Thanks kindly.",
+	},
+	["sw.thanks.w27.thank.021"] = {
+		"Thanks. That had the manners of Cathedral Square and the speed of the Trade District.",
+		"Courteous and quick: a rare pair in this city. Thanks.",
+	},
+	["sw.thanks.w27.thank.022"] = {
+		"Ye've a dwarf's thanks, and those don't come cheap or often.",
+		"Thanks, and a hearty one. In Ironforge I'd stand ye an ale for that; here I'll stand ye two.",
+		"My thanks, the dwarven kind: loud, short, and good for a long while.",
+	},
+	["sw.thanks.w27.thank.023"] = {
+		"Thanks. Very... kind. Very Stormwind of you.",
+		"Thanks. That's how it's done here, isn't it? Thanks. Good.",
+	},
+	["sw.toast.w27.toast.001"] = {
+		"Drink to the city guard, who see everything and drink nothing until the shift ends!",
+		"A cup for the Watch: eyes open on the bridges, mouths dry till the change of guard.",
+		"Here's to the guards of Stormwind. May they look the other way just this once.",
+	},
+	["sw.toast.w27.toast.002"] = {
+		"To Westfall's harvest, whenever it comes back, and to the hands waiting to bring it in.",
+		"Raise them for the farmers of Westfall. May the next cup be poured from their own barrels.",
+		"A cup for the fields of Westfall, and for everyone in this city who still remembers how they smelled.",
+	},
+	["sw.toast.w27.toast.003"] = {
+		"To the boy on the throne and the man beside it: a long reign and short meetings!",
+		"Here's to the regent: may his patience outlast the court's petitions.",
+		"Raise one for the throne room, where every speech is too long. May this toast not be.",
+	},
+	["sw.toast.w27.toast.004"] = {
+		"Lift them for the barmaids of Old Town, who carry six tankards and a grudge without spilling either!",
+		"One for whoever serves in the Pig and Whistle: steady hands in an unsteady room.",
+		"Here's to the tavern folk of Stormwind, who've heard every lie twice and poured for both.",
+	},
+	["sw.toast.w27.toast.005"] = {
+		"Health to the builders of the Deeprun Tram! May their tunnel never spring a leak while I'm in it.",
+		"And this one for the tram tunnel. Hold back the sea a while longer, there's a good tunnel.",
+		"Drink to the gnomes and dwarves who dug under the sea, and to the seams, may every one stay shut.",
+	},
+	["sw.toast.w27.toast.006"] = {
+		"Cups up for the auction house: may it sell my junk for a fortune and never notice!",
+		"Drink to the auction house, where a broken buckle is somebody's treasure if the price is silly enough.",
+		"A health to the auction house clerks. May they lose my bid and find my profit.",
+	},
+	["sw.toast.w27.toast.007"] = {
+		"To the Alliance, from Ironforge to Darnassus: one table, many tankards.",
+		"Raise them high: to every banner of the Alliance, and to the friends who carry ours.",
+		"Fill them for the Alliance! Dwarf ale, elven wine, human bread, gnomish ingenuity, all on one table.",
+	},
+	["sw.toast.w27.toast.008"] = {
+		"To Stormwind, my home and hearth. May it stand, and may it never need to be brave again.",
+		"To home, friends. Stormwind, every stubborn stone of it.",
+		"Glasses high, for this city, which is mine. Long may its hearths stay lit.",
+	},
+	["sw.toast.w27.toast.009"] = {
+		"To King Varian, wherever the sea has him. Fill the cup and leave a little for him.",
+		"One for the king who never reached the summit. Drink slowly; the city's still waiting.",
+		"And one more, for the empty chair at the Keep, and the hope that it won't stay empty.",
+	},
+	["sw.toast.w27.toast.010"] = {
+		"To the regulars of the Slaughtered Lamb: may whatever you're keeping in that cellar stay down there!",
+		"A cup for the Slaughtered Lamb, the only tavern where the cellar is better guarded than the ale.",
+		"And the Lamb! Pleasant crowd upstairs, and downstairs, well, nobody drinks to downstairs.",
+	},
+	["sw.travel.w27.stone.001"] = {
+		"turns the hearthstone over in {g:his|her} palm while a crier is halfway through announcing a sale, and is gone before the price.",
+		"leaves Stormwind in the middle of a crier's sentence, the word 'bargain' hanging in the air where {g:he|she} stood.",
+		"lets the hearthstone's pull begin just as a hawker leans in with an offer, and the hawker finishes it to empty air.",
+	},
+	["sw.travel.w27.stone.002"] = {
+		"I had a copper ready for the beggar on the corner. It'll have to wait in my pocket for next time.",
+		"The coin I meant to give is still in my fingers as the city goes. I'll owe it.",
+		"A debt of one copper to a stranger on a street corner. I'll pay it when the stone brings me round this way.",
+	},
+	["sw.travel.w27.stone.003"] = {
+		"vanishes in front of a sleeping cat; the cat opens one eye, judges the matter beneath its notice, and closes it.",
+		"fades out a pace from a dozing tomcat, who flicks an ear and does not otherwise dignify the event.",
+	},
+	["sw.travel.w27.stone.004"] = {
+		"The last thing Stormwind gives me is a smell: fresh tar from a roof somewhere. Then nothing but the stone's hum.",
+		"Tar and baking, the city's two smells fighting it out. That's what I take with me.",
+		"I'll remember this departure by the roofers' tar, of all things. The mind picks strange souvenirs.",
+	},
+	["sw.travel.w27.stone.005"] = {
+		"If anyone asks, I was never in Stormwind. I left before the bill came.",
+		"Tell whoever's counting that I'll settle up later.",
+		"Excuse me. I have somewhere to be, and the stone has very firm opinions about where.",
+	},
+	["sw.travel.w27.stone.006"] = {
+		"stands very still with eyes shut while people part around {g:him|her} like water around a post, and then there is only the space where the post was.",
+		"is a still point among the passers-by for as long as the stone takes; then the passers-by close the gap, and nobody steps aside any more.",
+	},
+	["sw.travel.w27.stone.007"] = {
+		"All this stone, quarried and carried and set by hand, and one small stone in my palm undoes the whole city in a moment.",
+		"A city built of who knows how many blocks, and it's a pebble in my fist that carries me out of it.",
+		"Strange arithmetic: tons of masonry all around me, and the lightest stone in Stormwind wins.",
+	},
+	["sw.travel.w27.stone.008"] = {
+		"lets the hearthstone work while a child nearby counts aloud for a game of hide-and-seek, and is well hidden long before the count reaches ten.",
+		"vanishes during a child's hide-and-seek count, the winner of a game {g:he|she} never joined.",
+		"goes while a small voice close by is still counting toward ten, better hidden than any player in the game.",
+	},
+	["sw.travel.w27.stone.009"] = {
+		"Mind my spot, Stormwind. I won't be long. Probably.",
+		"Keep the kettle on, someone. Not for me. I'm just saying it's good practice.",
+		"Hold that thought, whoever's thinking it. I'll be back for the end.",
+	},
+	["sw.travel.w27.stone.010"] = {
+		"Leaving a capital always feels like stepping out of a conversation everyone else is still having.",
+		"The city doesn't pause for me to go. It never paused for me to come, either. I find I like it better that way.",
+		"Thousands of people, and not one will feel the gap where I stood. That's freedom, of a kind.",
+	},
+	["sw.travel.w27.stone.011"] = {
+		"leaves a shopkeeper holding out change to nobody; the shopkeeper looks at the coins, shrugs, and drops them back in the till.",
+		"is gone before a merchant has finished counting out change, and the merchant, after a decent pause, keeps it.",
+		"settles a purchase, turns to go, and goes rather further than the shopkeeper expected.",
+	},
+	["sw.travel.w27.stone.012"] = {
+		"Every moment in this city, one wrong word stood between me and the Stockade. The hearthstone is the first thing here I've trusted completely.",
+		"Out, before anyone looks twice. The hard part of Stormwind is the walking; leaving is easy.",
+		"The hood stays up until the very last instant. Then the stone takes me, and the guards can have their city back.",
+	},
+	["sw.travel.w27.stone.013"] = {
+		"brushes the dust of the street from {g:his|her} sleeve, as if it mattered, and then the street and its dust are somewhere else.",
+		"straightens {g:his|her} collar in the reflection of a shop window, satisfied, a moment before there is nobody in the glass at all.",
+		"tucks a loose strap away with great care, the last tidy act of the visit, and the hearthstone ends it.",
+	},
+	["sw.travel.w27.stone.014"] = {
+		"I'll carry the tune a street fiddler was playing for hours now, and never hear how it ends.",
+		"Halfway through a fiddler's tune, and the city cuts out. That melody will sit unfinished in my head for hours.",
+		"The fiddler had just reached the good part. I suppose I'll have to come back to learn how it goes.",
+	},
+	["sw.travel.w27.stone.015"] = {
+		"Off I go. Don't let anyone take my favorite bench.",
+		"That's me gone. Stormwind, you were loud and expensive, and I'd take you any time.",
+		"Goodbye, city. Keep the noise down while I'm out.",
+	},
 ]==])

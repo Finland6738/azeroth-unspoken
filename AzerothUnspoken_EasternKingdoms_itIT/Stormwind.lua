@@ -12883,4 +12883,1591 @@ AU:RegisterRegionalTexts("elwynnforest", "itIT", "eastern_stormwind", [==[
 		"Qualcuno levi quel gatto dal colmo. Crede di essere più coraggioso della tempesta.",
 		"C'è un gatto sulle ardesie con questa tempesta. O è matto o sa qualcosa.",
 	},
+	["sw.dawn.w27.morningbell.001"] = {
+		"coglie il primo odore della giornata prima di qualunque luce: forni aperti da qualche parte nel Trade District, e tutta la via che di colpo ha fame.",
+		"nota che all'alba la città si sveglia dal naso: il pane, poi il fumo di legna, poi i cavalli, poi la gente.",
+		"passa davanti alla porta sul retro di un forno, aperta all'alba: un muro d'aria calda e farina che rotola fuori nella strada fresca.",
+	},
+	["sw.dawn.w27.morningbell.002"] = {
+		"sente all'alba il giro degli spegnitori di lampioni: il colpo sordo delle lunghe pertiche a uncino e il minuscolo sibilo di ogni lampada che si spegne.",
+		"guarda all'alba uno spegnitore di lampioni che li spegne uno dopo l'altro, con tanto metodo che il giorno sembra arrivargli dietro a gradini.",
+		"incrocia alle prime luci uno spegnitore che risale la strada all'indietro, disfacendo il buio lampione dopo lampione, con uno sbadiglio tra l'uno e l'altro.",
+	},
+	["sw.dawn.w27.morningbell.003"] = {
+		"L'alba in una capitale: la gente onesta che si alza e quella disonesta che va a letto, e per un'ora si dividono la città, con educazione.",
+		"A quest'ora chi fa tardi e chi si alza presto si incrociano come due turni in miniera. Nessuno dà il buongiorno a nessuno.",
+		"All'alba capisci chi comincia la giornata e chi la finisce da come strizza gli occhi.",
+	},
+	["sw.dawn.w27.morningbell.004"] = {
+		"vede all'alba i primi carri dei campi di Elwynn entrare sferragliando, carichi di cavoli ancora imperlati di rugiada.",
+		"sente le ruote all'alba prima di vederle: i carri del mercato da Elwynn, uno dietro l'altro, ciascuno con un contadino mezzo addormentato a cassetta.",
+		"si scosta all'alba per un carro di uova e panna dalle fattorie fuori le mura, il carrettiere che canticchia tra i denti per restare sveglio.",
+	},
+	["sw.dawn.w27.morningbell.005"] = {
+		"Questo breve tratto prima che la città si svegli del tutto è l'unico momento in cui ci sento i miei pensieri. Cerco di non sprecarli su niente di importante.",
+		"Alba, e la città dorme ancora quasi tutta. Per un poco è soltanto mia e degli spazzini.",
+		"C'è un silenzio, qui all'alba, che il resto della giornata paga caro. Mi piace starci {g:seduto|seduta} prima che arrivi il conto.",
+	},
+	["sw.dawn.w27.morningbell.006"] = {
+		"sente, mentre spunta l'alba, il primo martello della giornata suonare dal Dwarven District, e poi un secondo, come in risposta a un'offesa.",
+		"distingue all'alba il soffio dei mantici dalle parti del Dwarven District: una forgia svegliata a forza di imprecazioni e carbonella.",
+		"coglie all'alba l'odore del carbone che prende nelle forge del Dwarven District, pungente sotto quello più dolce del pane.",
+	},
+	["sw.dawn.w27.morningbell.007"] = {
+		"guarda l'alba trovare prima le cose più alte: le guglie, poi le torri di Stormwind Keep, poi i comignoli, lasciando le strade per ultime.",
+		"vede il cielo passare dall'inchiostro al peltro sopra i tetti, e i primi piccioni scendere dalle grondaie in cerca di briciole.",
+		"resta a guardare l'alba che stende una linea chiara lungo la cima delle mura, una cucitura sottile di luce dove camminano le guardie.",
+	},
+	["sw.dawn.w27.morningbell.008"] = {
+		"Qualcuno in Cathedral Square sta già pregando, una fila bassa di voci che corre nel silenzio dell'alba. I preti si alzano prima dei fornai. Dice qualcosa, su uno dei due mestieri.",
+		"All'alba il mormorio dalla Cathedral of Light arriva più lontano del dovuto. Tutto il quartiere intorno si sveglia col suono della speranza altrui.",
+	},
+	["sw.dawn.w27.morningbell.009"] = {
+		"Troppo presto perché qualcuno voglia qualcosa da me. Godiamocela finché dura.",
+		"Alba. Direi buongiorno, ma ancora non so se lo è.",
+		"In piedi prima dei mercanti. Non succede mai. Qualcuno se lo segni.",
+	},
+	["sw.dawn.w27.morningbell.010"] = {
+		"sente all'alba lo sciabordio dei secchi: le serve lavano a grandi secchiate i gradini delle case signorili, e l'acqua corre via in fretta verso i canali.",
+		"gira intorno a una domestica che strofina una soglia alle prime luci, la spazzola che ripete gli stessi tre colpi e mai un quarto.",
+		"passa davanti a soglie che si scuriscono d'acqua: una fila di case riceve la sua lavata dell'alba, un secchio dopo l'altro.",
+	},
+	["sw.dawn.w27.morningbell.011"] = {
+		"La campana dell'alba dalla Cathedral, e sotto cento imposte che rispondono una dopo l'altra, come un applauso lento.",
+		"Quando la campana della Cathedral suona l'alba, le imposte si alzano in tutta la città con uno sbatacchio che corre di via in via come una voce di popolo.",
+	},
+	["sw.dusk.w27.eveningbell.001"] = {
+		"sente al crepuscolo le madri che chiamano dentro i figli, nomi lanciati giù per le vie e oltre i canali, e qualche vocina che fa finta di non sentire.",
+		"ascolta al crepuscolo i nomi che risuonano dalle porte di tutto il quartiere: chiamati una volta con dolcezza, una volta meno, e la terza col nome intero.",
+		"nota che al calar della sera i giochi di strada si sciolgono: un bambino dopo l'altro viene richiamato da una voce sulla porta, finché ne resta uno a calciare un sassolino per conto suo.",
+	},
+	["sw.dusk.w27.eveningbell.002"] = {
+		"guarda gli scrivani riversarsi fuori dalla Keep e dalla banca al crepuscolo, l'inchiostro sulle dita, a sbattere le palpebre come gufi liberati da una scatola.",
+		"incrocia al crepuscolo una fila di scrivani che tornano a casa, ognuno che borbotta ancora una somma, e nessuna che torna con l'altra.",
+		"nota, mentre scende la sera, un giovane scrivano che cammina con una penna d'oca dimenticata dietro l'orecchio, che gli sgocciola un po' d'inchiostro sul colletto.",
+	},
+	["sw.dusk.w27.eveningbell.003"] = {
+		"Crepuscolo, e i dolori della giornata arrivano tutti insieme, come se avessero aspettato educatamente in fila.",
+		"La luce se ne va, e le gambe si ricordano ogni via che hanno fatto. Al crepuscolo Stormwind è più grande di quanto sembrasse prima.",
+		"A quest'ora anche un paracarro comincia a sembrare una poltrona.",
+	},
+	["sw.dusk.w27.eveningbell.004"] = {
+		"guarda i rondoni sfiorare i tetti al crepuscolo in lunghi giri stridenti, e sparire sotto le grondaie appena l'ultima luce lascia l'ardesia.",
+		"alza gli occhi al crepuscolo mentre le rondini passano basse sui tetti, tante e così veloci che il cielo sembra scarabocchiato.",
+		"vede i pipistrelli uscire al crepuscolo da sotto un ponte, a decine, e ruzzolare su nell'aria che s'imbruna sopra il canale.",
+	},
+	["sw.dusk.w27.eveningbell.005"] = {
+		"Ecco, la luce se n'è andata. Il che vuol dire che ufficialmente non è più troppo presto per niente.",
+		"Già il crepuscolo? Avevo dei progetti per la luce del giorno. Perlopiù stare {g:seduto|seduta}.",
+		"Il sole è calato. Sta uscendo dal forno un pasticcio col mio nome sopra, chissà dove, e intendo ritirarlo.",
+	},
+	["sw.dusk.w27.eveningbell.006"] = {
+		"vede in lontananza, oltre i tetti, i finestroni della Cathedral of Light accendersi da dentro al crepuscolo, mentre lungo la navata si accendono le candele.",
+		"guarda le vetrate colorate della Cathedral animarsi al crepuscolo, illuminate dall'interno, gettando deboli azzurri e ori sulla piazza ai suoi piedi.",
+		"nota, mentre il crepuscolo si fa fondo, le candele dei chierici che si muovono dietro le finestre della Cathedral come lucciole lente e pazienti.",
+	},
+	["sw.dusk.w27.eveningbell.007"] = {
+		"Al crepuscolo la città chiude le sue porte, e ogni finestra accesa è una stanza in cui non ci sono. Non è tristezza, proprio. Sono solo tantissime stanze.",
+		"Ogni finestra che si accende a quest'ora è la cena di qualcuno, il litigio di qualcuno, il letto di qualcuno. Le conto come un avaro.",
+		"Il crepuscolo è l'ora in cui una capitale smette di essere una folla e diventa qualche migliaio di cucine separate.",
+	},
+	["sw.dusk.w27.eveningbell.008"] = {
+		"sente salire per il quartiere, al crepuscolo, l'odore delle cene: cipolle nello strutto, una crosta bruciata da qualche parte, e qualcosa con decisamente troppo pepe.",
+		"si accorge che al crepuscolo la città comincia a sapere di cipolla, come se tutte le cucine si fossero messe d'accordo sulla stessa cena.",
+		"distingue nell'aria del crepuscolo tre cene insieme: pesce, pane fritto e qualcosa di dolce, ognuna da una direzione diversa.",
+	},
+	["sw.dusk.w27.eveningbell.009"] = {
+		"Crepuscolo, e le forge si coprono di cenere. Il lavoro è finito quando lo dice il fuoco, e il fuoco dice birra.",
+		"Gli umani la chiamano la fine della giornata. Per un nano è l'inizio della parte importante: la panca, il boccale, le frottole.",
+		"I martelli si fermano al crepuscolo, una forgia dopo l'altra, e senti tutto il Dwarven District voltarsi verso la spina.",
+	},
+	["sw.dusk.w27.eveningbell.010"] = {
+		"guarda al crepuscolo due guardie spingere fuori dalla strada e dentro un cortile un branco di oche pigre, con più pazienza di quanta ne abbiano mai per gli ubriachi.",
+		"vede al crepuscolo un mercante ritirare la tenda con una pertica a uncino, imprecando contro un anello che s'incastra: lo stesso di ogni sera, a giudicare dal linguaggio.",
+		"nota al crepuscolo un banditore che piega gli avvisi della giornata e se li infila sotto il braccio, come se anche le notizie andassero ritirate per la notte.",
+	},
+	["sw.farewell.w27.parting.001"] = {
+		"Addio. Dopo ogni stretta di mano nel Trade District conta le dita: io l'ho appena fatto, ci sono tutte.",
+		"Arrivederci, allora. Vicino alla casa d'aste non stringere mani senza contare gli anelli subito dopo.",
+		"Vai pure. E controlla la borsa prima del prossimo angolo, non dopo: è la regola del Trade District.",
+	},
+	["sw.farewell.w27.parting.002"] = {
+		"Ciao. Non firmare niente di quello che un impiegato ti fa scivolare sul banco, per quanto gentilmente ti porga la penna.",
+		"Stammi bene, e tieni il tuo nome lontano dai registri di Stormwind Keep. Una volta entrato, non esce più.",
+		"Abbi cura di te. Se un funzionario dice che è solo una formalità, vuol dire altri tre moduli. Addio.",
+	},
+	["sw.farewell.w27.parting.003"] = {
+		"Addio. Se un tipo taciturno col cappuccio grigio ti chiede che strada ho preso, mandalo verso i canali.",
+		"Ciao. Se qualcuno dello SI:7 dovesse chiedere, tu non mi hai mai visto, e io ti ho visto a malapena.",
+		"Sparisci. Se uno sconosciuto comincia a fare domande su di me, digli che mi hai visto borbottare fra me e me.",
+	},
+	["sw.farewell.w27.parting.004"] = {
+		"Vai, prima che al Pig and Whistle si accorgano che non hai bevuto niente e se la prendano.",
+		"Va' pure. Se passi davanti al Pig and Whistle, tira dritto: ha il vizio di trascinare dentro la gente per il bavero.",
+		"Gira largo dal Pig and Whistle per un po'. La porta si spalanca sulla strada, e i clienti pure. Ciao.",
+	},
+	["sw.farewell.w27.parting.005"] = {
+		"Va' in pace. Alle strade ci pensa il reggente; a te pensaci tu.",
+		"Statti bene. All'ordine di queste strade bada Bolvar Fordragon; al resto della tua salvezza bada tu.",
+		"La pace ti accompagni, quella del reggente: ordinata, attenta, e mai del tutto addormentata.",
+	},
+	["sw.farewell.w27.parting.006"] = {
+		"Buona strada. Mi ricorderò la tua faccia, e in una città così affollata non è una promessa da poco.",
+		"Addio. Fra tutte le facce di Stormwind, la tua me la tengo.",
+		"Ciao. Da queste porte passano diecimila sconosciuti, ma il tuo viso lo riconoscerò in mezzo a loro.",
+	},
+	["sw.farewell.w27.parting.007"] = {
+		"Abbi riguardo per gli stivali. I ciottoli di Stormwind consumano una suola più in fretta di qualsiasi strada di Elwynn.",
+		"Statti bene, e fatti risuolare quegli stivali. Questi ciottoli masticano il cuoio come una capra affamata.",
+		"Occhio alle suole. Due settimane su questi ciottoli e camminerai sulle tue buone intenzioni.",
+	},
+	["sw.farewell.w27.parting.008"] = {
+		"Addio. E se un cortigiano ti sorride prima del prossimo angolo, controlla di avere ancora gli stivali.",
+		"Ciao. Non fidarti mai del sorriso di un cortigiano: di solito è la prima riga di un conto.",
+		"Alla prossima. A corte un sorriso è un prestito, e i nobili riscuotono sempre.",
+	},
+	["sw.farewell.w27.parting.009"] = {
+		"Addio, e come si deve. Questa città ha sepolto abbastanza gente che non ha fatto in tempo a dirlo.",
+		"Un saluto vero, allora, non un cenno. I vecchi di Stormwind dicono che quelli mai detti sono i più pesanti.",
+		"Ti saluto, e per intero. Troppi, in questa città, vorrebbero ancora averne avuto l'occasione.",
+	},
+	["sw.farewell.w27.parting.010"] = {
+		"Sparisci prima che un banditore ti venda una rapa di cui ti pentirai. Addio.",
+		"Fa' presto, finché i banditori sono fra una rapa e l'altra.",
+		"Su, via. Ogni banditore del Trade District cerca un ultimo cliente, e tu hai la faccia giusta.",
+	},
+	["sw.farewell.w27.parting.011"] = {
+		"Ciao. Stai lontano dallo Stockade: dicono che i letti sono gratis, ed è l'unica cosa buona che hanno.",
+		"Abbi cura di te, e resta dalla parte giusta della porta dello Stockade.",
+		"Addio. Comportati bene, o lo Stockade sarà l'unico posto dove saprò di trovarti di sicuro.",
+	},
+	["sw.farewell.w27.parting.012"] = {
+		"Vai. Resto qui a sbracciarmi senza ritegno finché non giri l'angolo.",
+		"Su, vai. Io continuo a salutare con la mano: le guardie mi guardano già storto.",
+		"Ciao! Sto salutando. Continua a camminare, o dovrò smettere, ed è sempre la parte triste.",
+	},
+	["sw.farewell.w27.parting.013"] = {
+		"Va' a testa alta, come i soldati quando escono dalla Champions' Hall.",
+		"Addio. Portati come i veterani sui gradini della Champions' Hall: schiena dritta, nessuna fretta.",
+		"Congedati come ci si congeda dalla Champions' Hall: mento alto, sguardo avanti, e un cenno a chi ti guarda.",
+	},
+	["sw.farewell.w27.parting.014"] = {
+		"Addio. Se la tua ombra comincia a camminarti un passo dietro, è colpa del Mage Quarter, non mia.",
+		"Ciao. Se qualcosa comprato nel Mage Quarter si mette a ronzare, posalo con delicatezza e allontanati.",
+		"Fa' giudizio. E non mangiare niente venduto nel Mage Quarter che sia più caldo del dovuto.",
+	},
+	["sw.farewell.w27.parting.015"] = {
+		"Ciao. Mandami notizie ogni tanto: gli scrivani agli angoli te le mettono per iscritto per un rame.",
+		"Scrivimi, d'accordo? Qualsiasi scrivano del Trade District te lo mette nero su bianco, l'ortografia si paga a parte.",
+		"Addio. Una lettera ogni tanto. Gli scrivani si fanno pagare a riga, quindi falla breve e gentile.",
+	},
+	["sw.farewell.w27.parting.016"] = {
+		"Ciao. Lascia stare la casa d'aste per un po': ti ha preso le misure, e non è gentile.",
+		"Sparisci, prima che la casa d'aste scopra che hai ancora qualche moneta.",
+		"Addio. E ricorda: alla casa d'aste l'affare è sempre quello che non hai comprato.",
+	},
+	["sw.farewell.w27.parting.017"] = {
+		"Va' con prudenza. E se qualcuno di Westfall ti chiede un rame, danne due: la loro strada è stata dura.",
+		"Addio. Una moneta per la gente di Westfall accanto alle mura, se ne hai una d'avanzo.",
+		"Ciao. Sii gentile con i poveracci venuti da Westfall: questa città sta ancora imparando a esserlo.",
+	},
+	["sw.farewell.w27.parting.018"] = {
+		"Ecco fatto. Nell'Old Town i saluti lunghi non usano: qualcuno ne ruba sempre la fine.",
+		"Su, vattene. In questa città gli addii lunghi danno solo tempo a un borseggiatore di lavorare.",
+		"Breve e chiaro: ciao. Se ti attardi a un angolo, qui o ti derubano o ti arruolano.",
+	},
+	["sw.farewell.w27.parting.019"] = {
+		"Che la Guardia sia lenta a notarti e svelta ad accorrere quando chiami.",
+		"Addio. Che ogni guardia che incontri ti faccia un cenno e tiri dritto.",
+		"Che le guardie di ogni porta ti trovino poco interessante, e ogni oste ti accolga volentieri.",
+	},
+	["sw.farewell.w27.parting.020"] = {
+		"Ciao. Vattene prima che Stormwind ti rifili un'ultima commissione: ne ha sempre un'altra pronta.",
+		"Vai pure. Questa città trova sempre un'ultima cosa da farti fare. Ignorala.",
+		"Addio. Svignatela adesso, prima che qualcuno ti metta in mano una cassa e un 'è qui dietro l'angolo'.",
+	},
+	["sw.farewell.w27.parting.021"] = {
+		"Fa' attenzione. Lo dico alla buona, non come lo dicono gli araldi a corte.",
+		"Abbi riguardo di te. Niente svolazzi, niente inchini. Solo questo.",
+		"Stammi bene. A corte un addio lo vestono di pizzo; questo arriva così com'è.",
+	},
+	["sw.farewell.w27.parting.022"] = {
+		"Bada a dove metti i piedi, e tieni sciolto il braccio del boccale. Addio, da un nano lontano dalla montagna.",
+		"Vai, vai. Se passi dal Dwarven District, di' alle forge che le trovo troppo silenziose.",
+		"Addio! Pietra sotto i piedi e un tetto sopra la testa. Stormwind almeno la prima parte ce la fa.",
+	},
+	["sw.farewell.w27.parting.023"] = {
+		"Addio. Ovunque sventoli il blu e oro dell'Alleanza, c'è una porta aperta per te.",
+		"Va' sotto il leone. L'Alleanza è grande, e te la troverai alle spalle.",
+		"Finché le nostre bandiere non si rincontrano. Tieni alta la tua.",
+	},
+	["sw.farewell.w27.parting.024"] = {
+		"Sì. Arrivederci. Adesso vado, piano, come fanno tutti qui. Normale. Normalissimo.",
+		"Addio. Città deliziosa. Ora mi allontano a un passo del tutto normale.",
+		"Arrivederci, allora. Si dice così, qui? Arrivederci. Bene. Arrivederci.",
+	},
+	["sw.farewell.w27.parting.025"] = {
+		"Io ho finito. Occhio agli scalini vicino ai ponti: il centro di ogni gradino si è già consumato a scodella.",
+		"Ciao. Guarda dove metti i piedi sugli scalini: sono già consumati, in questa città si sale parecchio.",
+		"Vai, e alza i piedi sulle scale. La pietra è più nuova di quel che sembra, e più scivolosa.",
+	},
+	["sw.farewell.w27.parting.026"] = {
+		"Addio. Tieni l'orecchio teso per qualche notizia del re: lo fa tutta la città, e un orecchio in più non guasta.",
+		"Ciao. Se senti qualcosa di re Varian, qualunque cosa, le guardie piangerebbero per averla.",
+		"Buona strada. E se ti arriva una voce sulla nave del re, riportala qui. Stormwind vive di molto meno.",
+	},
+	["sw.farewell.w27.parting.027"] = {
+		"I miei rispetti, e i miei auguri. Addio.",
+		"Con rispetto, e con tutto il bene: arrivederci.",
+	},
+	["sw.farewell.w27.parting.028"] = {
+		"Se capiti al Gilded Rose, prendi la sedia vicino al muro: le altre traballano. Ciao.",
+		"Addio. Un consiglio: al Gilded Rose lo stufato batte la birra. Non dire che te l'ho detto io.",
+	},
+	["sw.farewell.w27.parting.029"] = {
+		"Addio. Leggi gli avvisi sui pali prima di infrangere una legge: il reggente ne aggiunge una ogni settimana.",
+		"Ciao. Occhio ai decreti affissi. Metà sono nuovi, e le guardie li hanno letti tutti.",
+	},
+	["sw.farewell.w27.parting.030"] = {
+		"Addio. In una città così grande due persone si perdono in una sola strada. Tu non sparire.",
+		"Ciao. Stormwind inghiotte la gente in una folla di cento. Voltati una volta, così so qual è la tua schiena.",
+	},
+	["sw.greet.w27.hail.001"] = {
+		"Salve! Nessun araldo che annunci il tuo nome? Allora lo faccio io: una persona di riguardo. Salve.",
+		"Saluti. A corte ti annuncerebbe un araldo. Quaggiù ti devi accontentare della mia mano alzata.",
+	},
+	["sw.jest.w27.jest.001"] = {
+		"Come si combina qualcosa a Stormwind Keep? Compili il modulo per avere il permesso di compilare il modulo.",
+		"La corte ha un modulo per tutto. Ho chiesto quello per lamentarmi dei moduli. È esaurito.",
+		"Fai una supplica a corte, mi hanno detto. L'ho fatta. Pare che sia in coda dietro alla coda.",
+	},
+	["sw.jest.w27.jest.002"] = {
+		"Il Deeprun Tram: l'unica strada per Ironforge dove lo stomaco arriva un'ora dopo di te.",
+		"Adoro il tram. Sotto il mare in una scatola di latta, col gomito di uno sconosciuto nell'orecchio. Meraviglioso.",
+		"Dicono che il tram sia sicurissimo. Lo dicono molto in fretta, senza guardare il soffitto della galleria.",
+	},
+	["sw.jest.w27.jest.003"] = {
+		"Nel Mage Quarter nessuno ti chiede come stai. Ti chiedono che forma hai avuto ultimamente.",
+		"Nel Mage Quarter un buon vicino è quello che esplode a orari fissi.",
+		"Un gatto del Mage Quarter lo riconosci subito: è quello che ti guarda come se l'esperimento fossi tu.",
+	},
+	["sw.jest.w27.jest.004"] = {
+		"Stormwind tassa tutto tranne l'aria, e pare che gli impiegati ci abbiano messo su una commissione.",
+		"C'è una tassa sui carri, una sulle bancarelle e una sulla tassa. I ciottoli sono gratis solo perché nessuno ci ha ancora pensato.",
+		"Qui le tasse sono come le guardie: ovunque, cortesi, e impossibili da contraddire.",
+	},
+	["sw.jest.w27.jest.005"] = {
+		"Il Pig and Whistle: si chiama così per come sei quando entri e come suoni quando esci.",
+		"Perché si chiama Pig and Whistle? Passaci un'ora dentro e capirai quale dei due sei.",
+		"La miglior taverna dell'Old Town, il Pig and Whistle. Soprattutto perché le altre hanno smesso di discuterne.",
+	},
+	["sw.jest.w27.jest.006"] = {
+		"Alla casa d'aste tutto ha un prezzo, ed è sempre quello di ieri più un pochino.",
+		"Ho venduto un secchio arrugginito alla casa d'aste e l'ho ricomprato al doppio. Le leggi del mercato.",
+	},
+	["sw.jest.w27.jest.007"] = {
+		"Lo Stockade è l'unico posto di Stormwind senza lista d'attesa. Un posto per te lo trovano sempre.",
+		"Splendido alloggio, lo Stockade. Vitto gratis, guardie alla porta, e nessuno se ne va prima del tempo.",
+		"Lo Stockade è molto esclusivo. Entrare è facile; è sull'uscita che fanno i difficili.",
+	},
+	["sw.jest.w27.jest.008"] = {
+		"Lo SI:7 è il segreto meglio custodito della città. Chiunque nell'Old Town sa indicarti la porta.",
+		"Come si trova lo SI:7? Non lo cerchi. Aspetti, e dopo un po' qualcuno ha trovato te.",
+		"Gli agenti dello SI:7 non dicono mai a nessuno che lavoro fanno. Non serve: hanno gli stivali troppo silenziosi.",
+	},
+	["sw.jest.w27.jest.009"] = {
+		"Perché le guardie di Stormwind sono così calme? Hanno visto passare da quella porta ogni sciocco del regno, alcuni due volte.",
+		"Una guardia di Stormwind sta immobile sei ore. Chiedile la strada e ti ci porta in sei minuti, parlando per tutto il tragitto.",
+		"Le guardie di qui hanno un'espressione sola, e dice: 'Ho visto cos'hai fatto, e scelgo la pace.'",
+	},
+	["sw.jest.w27.jest.010"] = {
+		"La Cattedrale è così grande che perfino gli echi chiedono indicazioni.",
+		"Fai cadere una moneta nella Cattedrale e l'eco te la restituisce una settimana dopo, con gli interessi.",
+		"Ho tossito una volta, nella Cattedrale. Sta ancora rimbombando.",
+	},
+	["sw.jest.w27.jest.011"] = {
+		"Gli umani chiamano il tram una meraviglia dell'epoca. A Gnomeregan sarebbe stato il prototipo.",
+		"Stormwind è deliziosa. Ogni porta si apre a mano. Ognuna. A mano.",
+	},
+	["sw.memory_return.w27.back.001"] = {
+		"Riconosco questa città dai rumori, prima che da tutto il resto: il mazzuolo di un bottaio dietro il Trade District, due colpi e una pausa, come sempre.",
+		"La prima cosa che ritrovo non è una via ma un suono: il mazzuolo di un bottaio, due colpi e una sosta, due colpi e una sosta.",
+		"Strano, come torna una città. Non le torri: un'imposta che sbatte sul gancio, e una donna che chiama un cane che non viene mai.",
+	},
+	["sw.memory_return.w27.back.002"] = {
+		"compra un cartoccio di noci tostate dallo stesso carretto dell'ultima volta e porge le monete giuste prima che il venditore dica il prezzo.",
+		"paga un ambulante senza chiedere quanto, e l'ambulante, che quella faccia l'ha già vista, non si prende la briga di dirlo.",
+		"prende un pasticcio caldo da un banco ed esce dalla fila col resto già contato, come fa chi a Stormwind ci viene spesso.",
+	},
+	["sw.memory_return.w27.back.003"] = {
+		"Settimane lontano, e qualcuno ha dipinto di verde una porta in un vicolo che faccio sempre. È l'unico cambiamento che trovo, e continuo a voltarmi a guardarla come se dovesse spiegarsi.",
+		"Qualche settimana via, e l'unica differenza è una porta: verde adesso, dov'era marrone. Mi dà un po' fastidio, ed è assurdo.",
+		"Poche settimane, niente di più. Abbastanza perché una porta del mio solito vicolo cambi colore, e perché io me la prenda sul personale.",
+	},
+	["sw.memory_return.w27.back.004"] = {
+		"Sono {g:stato|stata} via e la città non se n'è nemmeno accorta. È il bello delle capitali: hanno troppo da fare per tenere il broncio.",
+		"Nessuna parata. Meglio così: Stormwind me l'avrebbe pure fatta pagare.",
+		"Qui non ha sentito la mia mancanza nessuno, e lo dico come un complimento alla città.",
+	},
+	["sw.memory_return.w27.back.005"] = {
+		"L'ultima volta me ne sono {g:andato|andata} da questa città nel modo peggiore. Le strade non lo sanno. Io sì, e ci cammino con un po' più di cautela.",
+		"L'ultima volta sono {g:uscito|uscita} di qui male. La città non ne ha tenuto traccia: quella pagina la porto solo io.",
+		"Ogni angolo è com'era quando sono {g:partito|partita}, io no. È il guaio di andarsene in una brutta giornata.",
+	},
+	["sw.memory_return.w27.back.006"] = {
+		"si ferma a una fontana e si lava le mani più a lungo di quanto chieda la polvere di qualunque strada.",
+		"resta un poco con le mani su un parapetto, senza guardare niente, come se alla città servisse tempo per rientrare.",
+		"percorre la prima via con le spalle strette, e solo dopo il terzo angolo le lascia andare.",
+	},
+	["sw.memory_return.w27.back.007"] = {
+		"So quali gradini delle scale sul canale sono consumati a conca, e ci metto i piedi senza pensarci. Una città te lo insegna, se continui a tornarci.",
+		"I miei piedi ormai hanno una mappa tutta loro di questo posto: il bordo di pietra davanti alla banca che frega i distratti, l'unica scorciatoia che non lo è.",
+		"Dieci visite, o più. Non scelgo più la strada tra le vie: lo fa qualcosa nelle gambe, e intanto penso ad altro.",
+	},
+	["sw.memory_return.w27.back.008"] = {
+		"Le guardie adesso mi fanno un cenno. Non cordiale: stanco. Che a Stormwind vale di più.",
+		"Sono {g:passato|passata} da questa città così spesso che i borseggiatori hanno rinunciato. Cortesia professionale, immagino.",
+		"Venti visite almeno, e i ragazzini di strada non si offrono più di farmi da guida. Quasi mi offendo.",
+	},
+	["sw.memory_return.w27.back.009"] = {
+		"Più di un mese via, e gli avvisi sulla bacheca vicino alla banca sono tutti coperti da altri. Il cane smarrito di qualcun altro, la svendita di qualcun altro. La vita è andata avanti senza chiedermi il permesso.",
+		"Oltre un mese. Ogni avviso che ricordavo sui muri è sepolto sotto tre fogli nuovi.",
+		"Un mese lontano, e la carta sui muri è cambiata due volte. Questa città legge in fretta.",
+	},
+	["sw.memory_return.w27.back.010"] = {
+		"nota un ciottolo appena rimesso in una strada percorsa una settimana fa, più chiaro dei vicini, e ci posa il piede apposta.",
+		"ritrova il carretto di un arrotino allo stesso angolo della settimana scorsa: la ruota che gira, lo stesso spruzzo sottile di scintille.",
+		"riconosce la lavagna di un fornaio, con una settimana di prezzi nuovi scritti sopra quelli vecchi, ogni volta un po' più alti.",
+	},
+	["sw.memory_return.w27.back.011"] = {
+		"Qualunque cosa ci chieda la guerra là fuori, ce la chiede in nome di questa città. Tornare è come fare rapporto: eccomi, faccio la mia parte.",
+		"Ogni strada che percorro per l'Alleanza comincia e finisce in un posto come questo. Mi fa bene rivedere ciò per cui cammino.",
+		"Sotto queste insegne, finalmente. Ogni tanto qualcuno deve ricordarmi per che cosa siamo tutti là fuori.",
+	},
+	["sw.memory_return.w27.back.012"] = {
+		"Per prima cosa mi siedo da qualche parte dove servono una zuppa. Per seconda cosa, idem.",
+		"Sono giorni che sogno una pagnotta di Stormwind. Non mettetevi tra me e un forno.",
+		"Qualcuno mi indichi del pane che non sia cotto su un fuoco da campo. Qualunque pane. Non faccio storie.",
+	},
+	["sw.memory_return.w27.back.013"] = {
+		"C'è una crepa nel parapetto di un ponte, a forma di uncino. La cerco ogni volta. Non so quando ho cominciato, so solo che mi mancherebbe.",
+		"Ho un punto di riferimento tutto mio, in questa città: una crepa a uncino nel parapetto di un ponte. Nessun altro ci farebbe caso. Io controllo che ci sia.",
+		"Un parapetto, una crepa a forma d'amo. Tutto il mio diritto segreto su Stormwind.",
+	},
+	["sw.memory_return.w27.back.014"] = {
+		"incrocia lo sguardo di un venditore ambulante; il venditore aggrotta la fronte, mette a fuoco la faccia e alza due dita nel saluto pigro che si riserva a chi si è già visto.",
+		"riceve un mezzo cenno da una fioraia che non ricorda bene da dove, e lo ricambia come tra vecchi amici.",
+		"si sente indicare da un ragazzino all'amico, che guarda, dice qualcosa di poco colpito e torna al loro gioco.",
+	},
+	["sw.memory_return.w27.back.015"] = {
+		"L'ultima volta che sono {g:stato|stata} a Stormwind non ero me {g:stesso|stessa}. Stavolta vorrei esserlo. La città può darmi una mano, un poco, restando ordinaria.",
+		"Me ne sono {g:andato|andata} di qui con qualcosa di rotto, l'altra volta. Adesso lascio che il chiasso delle strade faccia quello che fa il chiasso: riempire il posto del resto.",
+		"Niente in queste strade ricorda come le ho lasciate. Le invidio, le strade.",
+	},
+	["sw.memory_return.w27.back.016"] = {
+		"ferma un viaggiatore dall'aria smarrita prima che sbagli quartiere, e gli indica la strada senza doverci pensare.",
+		"spiega la strada a un contadino che si è perso tra i canali, poi gliela rispiega, più piano, con i punti di riferimento.",
+		"si sente chiedere la strada da uno sconosciuto e risponde senza esitare; qualche via più in là si domanda da quando questa città sia diventata una cosa che sa spiegare.",
+	},
+	["sw.memory_return.w27.back.017"] = {
+		"Un paio di settimane fuori e il prezzo delle mele è salito. Chiederei con chi lamentarmi, ma scommetto che è il reggente.",
+		"Settimane via, e chissà come tutto costa un rame in più. La città mi fa pagare gli interessi sull'assenza.",
+		"Due settimane lontano da Stormwind e ho scordato come si mercanteggia da queste parti. Datemi un'ora.",
+	},
+	["sw.memory_return.w27.back.018"] = {
+		"Ovunque gli umani si siano stabiliti, hanno provato a costruire un pezzetto di questo: una piazza, un pozzo, un forno. Qui ci sono riusciti.",
+		"Ogni paese umano che attraverso prova un poco a somigliare a questa città. Lo noto soprattutto quando torno.",
+		"Non è la cosa più grande dell'essere umani, questa città. Ma è la prima che farei vedere.",
+	},
+	["sw.memory_return.w27.back.019"] = {
+		"si ferma davanti alla vetrina di una modista dove un cappello resta invenduto da che ha memoria, e si scopre stranamente {g:contento|contenta} di ritrovarlo.",
+		"cerca un certo cappello nella vetrina di una modista, lo trova invenduto come sempre e gli fa un piccolo cenno, come a un conoscente.",
+		"dà per prima cosa un'occhiata alla vetrina della modista, ritrova il solito cappello invenduto nel suo angolo e riparte con l'aria di chi ha il mondo in ordine.",
+	},
+	["sw.memory_return.w27.back.020"] = {
+		"Più di un mese: abbastanza perché gli alberi del Park cambiassero idea su qualcosa. I muri della città no. I muri non cambiano mai idea.",
+		"Oltre un mese via. L'edera su un vecchio muro lungo il canale è salita di una spanna. È così che so che anche qui il tempo è passato.",
+		"Un mese abbondante. Sono {g:tornato|tornata} quasi aspettandomi di essere {g:un estraneo|un'estranea}, e la città ha ripreso il discorso dove l'avevamo lasciato.",
+	},
+	["sw.memory_return.w27.back.021"] = {
+		"Me ne sono {g:andato|andata} di umore nero, l'altra volta. Cercherò di fare miglior compagnia alla città.",
+		"Chiunque io fossi l'ultima volta che ho percorso queste strade, preferirei non esserlo una seconda.",
+		"Vediamo se stavolta riesco ad andarmene in condizioni migliori dell'altra volta. Parlo di me. La città sta benissimo.",
+	},
+	["sw.memory_return.w27.back.022"] = {
+		"riprende subito il passo della città: svelto, un po' di sbieco, le spalle girate per infilarsi tra la gente.",
+		"riceve una spinta e la restituisce con garbo, come fa la gente del posto, senza perdere il passo.",
+	},
+	["sw.memory_return.w27.back.023"] = {
+		"C'è un vecchio che siede sempre sullo stesso gradino vicino al Trade District e conta i passanti sottovoce. È lì. Bene. Certe cose devono esserci.",
+		"Il vecchio del gradino è al suo posto, le labbra che si muovono, a contare la folla. Non ho idea a cosa serva il totale. Mi rassicura lo stesso.",
+		"Sullo stesso gradino, a contare. Un vecchio che tiene il conto di un'intera capitale. Mi ci aggiungo, in silenzio.",
+	},
+	["sw.memory_return.w27.back.024"] = {
+		"Conosco tre modi per attraversare la città evitando la folla, e non ne svelo nemmeno uno.",
+		"Chiedetemi la via più breve per la banca, su. Non aspetto altro.",
+	},
+	["sw.memory_return.w27.back.025"] = {
+		"nota che una bottega sbarrata con assi qualche settimana fa ha riaperto con un'insegna nuova, e rallenta per leggerla.",
+		"scopre che un alberello legato a un paletto accanto a una porta, settimane fa, ha messo una dozzina di foglie nuove, e dà al paletto un colpetto d'approvazione.",
+		"passa accanto a una fontana che qualche settimana fa era asciutta e ora scorre limpida, e ci immerge due dita come per controllare.",
+	},
+	["sw.memory_return.w27.back.026"] = {
+		"Sono {g:tornato|tornata} qui così tante volte che non so più se sono io a visitare la città o lei a visitare me.",
+		"A forza di tornare, Stormwind ha smesso di essere una meta. Adesso è un'abitudine, e lo dico con affetto.",
+		"A un certo punto ho smesso di essere {g:un ospite|un'ospite}, qui. Non saprei dire in quale visita: so solo che le strade hanno smesso di spiegarsi.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.001"] = {
+		"Si parte. Stringi con le ginocchia, non con le mani, e lascia pensare la bestia.",
+		"Su e via. Se senti che scende di colpo, niente panico: sta solo cercando una corrente migliore.",
+		"Buon volo. Tira una volta per rallentare, due per protestare. La bestia ignorerà entrambe le cose, ma chiedere è educato.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.002"] = {
+		"Non salutare da lassù. L'ultimo che l'ha fatto ha perso un guanto sopra il Trade District, e non l'abbiamo mai più trovato.",
+		"Tieniti il cappello. O lascialo andare, e qualcuno giù per le strade ne avrà uno nuovo.",
+		"E via che va. Se a metà strada prova a posarsi su un tetto, lascialo fare. Ha degli amici lassù.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.003"] = {
+		"Torna al posatoio quando puoi. Le bestie si ricordano di chi le tratta bene.",
+		"Vola bene. Terrò un trespolo libero per la bestia che ti riporterà qui.",
+		"Vai, allora. Li guardo sempre finché non diventano un puntino. Abitudine. Non farci caso.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.004"] = {
+		"Finimenti stretti, bestia nutrita, registro firmato. Non mi resta che lasciarti andare.",
+		"Liberate il trespolo! Si decolla.",
+	},
+	["sw.npcd_flightmaster_bye.w27.fbye.005"] = {
+		"Tieni gli occhi aperti all'atterraggio. Le bestie atterrano sempre bene. Chi le cavalca, meno.",
+		"Se ti viene la nausea, guarda l'orizzonte. Se l'orizzonte non c'è, guarda le orecchie del grifone. Calmano molto.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.001"] = {
+		"Attenzione, quello sta facendo la muta e la cosa non gli va giù. Quello in fondo è più tranquillo. Te lo preparo?",
+		"Non metterti dietro, scalciano. Non metterti davanti, beccano. Di fianco va bene. Di fianco è dove vivo io.",
+		"Aspetta un attimo: questo sta ancora finendo il pesce, e non divide con nessuno.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.002"] = {
+		"Si sale? I grifoni scalpitano da un'ora. Gli piace chi sa cosa vuole.",
+		"Selle controllate, finimenti oliati, bestie irrequiete. Manchi solo tu.",
+		"Vieni alla sbarra e scegli la tua bestia. Hanno tutte volato sulle strade del regno più volte di quante ne sappia contare.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.003"] = {
+		"Piano, piano. Falle annusare la mano, prima. I grifoni decidono in fretta su una persona, e non cambiano idea.",
+		"Questo vecchio ha portato più cavalieri di qualunque altra bestia del posatoio. È lento a decollare e non ha mai fatto tardi una volta.",
+		"Parlagli un po' quando sali in sella. Non capiscono una parola, ma la voce gli piace.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.004"] = {
+		"Il nome sul registro, per favore. Non per i grifoni, che non sanno leggere. Per me, così so con chi prendermela.",
+		"Occhio agli stivali sul trespolo, l'ho appena fatto lavare. I grifoni non collaborano, ma io continuo a sperare.",
+		"Sei qui per un volo o per l'odore? Per l'odore, di solito, la gente viene una volta sola.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.005"] = {
+		"Il posatoio serve chiunque abbia affari onesti in cielo. Dimmi i tuoi, e ti troveremo una cavalcatura.",
+		"Ogni grifone qui appartiene al re, e ogni volo viene annotato. Trattali con garbo e ti porteranno ovunque.",
+		"Abbi cura delle bestie come se fossero il cavallo del reggente. Volare è un privilegio della città, non un diritto.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.006"] = {
+		"Vedi questi segni sulle braccia? Vent'anni di «brava bestia». Quasi sempre lo erano.",
+		"Ho piumino di grifone nei capelli, nella zuppa e nel letto. Non farci caso. Cosa ti serve?",
+		"Sì, sono rumorosi. Rumoroso vuol dire sano. È quando un grifone si zittisce che comincio a preoccuparmi.",
+	},
+	["sw.npcd_flightmaster_open.w27.fopen.007"] = {
+		"Dei nostri, eh? Bene. Le bestie lo sentono, sai: con una mano amica si calmano prima.",
+		"Affari dell'Alleanza per aria? Allora avrai il meglio del posatoio, e non voglio sentirmi ringraziare.",
+		"Per chi porta in giro i compiti dell'Alleanza, le bestie sono sempre pronte. Scegli quella che ti guarda più a lungo.",
+	},
+	["sw.npcd_flightmaster_route.w27.froute.001"] = {
+		"Le bestie seguono le strade dall'alto, per lo più. Gli piace avere un punto di riferimento sotto, come a tutti.",
+		"Niente mappe. Ogni grifone di questo posatoio è cresciuto su queste rotte: le volerebbe dormendo.",
+		"Seguono in aria le stesse linee delle loro madri. Non ne ho mai visto uno prendere una scorciatoia, e nemmeno perdersi.",
+	},
+	["sw.npcd_flightmaster_route.w27.froute.002"] = {
+		"È una lunga seduta. Sposta il peso ogni tanto, o quando atterri camminerai storto, e gli stallieri rideranno.",
+		"Certe rotte sono lisce, altre ballano. La bestia sa quali sono quali, e quelle che ballano le piacciono fin troppo.",
+		"A metà di ogni volo c'è un tratto in cui non succede niente. È lì che la gente perde i guanti. Tu non farlo.",
+	},
+	["sw.npcd_flightmaster_route.w27.froute.003"] = {
+		"Da lassù il regno ha un senso. Le strade si uniscono, i fiumi curvano, e capisci perché i paesi stanno dove stanno.",
+		"Guarda la terra che scorre, se ci riesci. Chi guarda giù in un volo lungo torna e vede le mappe in un altro modo.",
+		"Le bestie salgono alte sopra le terre aspre e si abbassano dove la terra è gentile. Fidati di loro in tutti e due i casi.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.001"] = {
+		"Vai pure. Sui ponti tieni la sinistra: i carri non lo faranno.",
+		"Su, allora. E dai strada alle carriole: loro non la danno a nessuno.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.002"] = {
+		"Circola, prima che il sergente mi veda a chiacchierare. Dovrei avere l'aria severa.",
+		"Torno alla mia faccia severa, allora. È più difficile di quanto sembri.",
+		"Fila via. Ho un muro molto serio da sorvegliare.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.003"] = {
+		"Va' nella pace del re. Regge, anche con lui lontano.",
+		"La guardia ti augura buon cammino. Rispetta la legge della città, e lei rispetterà te.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.004"] = {
+		"Stammi bene. Di facce ne vedo passare tante da questo posto, e mi piacciono quelle che ritornano.",
+		"Prudenza, là fuori. Preferisco salutarti un'altra volta che leggere il tuo nome su un avviso.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.005"] = {
+		"In cammino. La borsa davanti, non dietro, e te ne andrai con quello che avevi portato.",
+		"Statti bene. Tieni le monete dove la mano le sente.",
+		"Fa' buona strada. Se uno sconosciuto ti urta e si scusa due volte, controlla le tasche.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.006"] = {
+		"Vai, e resta all'asciutto. I canali sono più profondi di quanto sembrano, e più gelidi di quanto meritano.",
+		"Attenzione ai canali, per strada. Se proprio devi guardarci dentro, fallo da un ponte, non dal bordo.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.007"] = {
+		"Esci? Controlla lo zaino prima del cancello. È lunga tornare indietro per un guanto dimenticato.",
+		"Lasci la città? Fermati sul ponte e conta i bagagli, prima. Ti risparmi un viaggio.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.008"] = {
+		"Vai. E se senti qualcosa sul re, torna e dimmelo prima che a chiunque altro.",
+		"Strada sicura. E porta indietro buone notizie, se ce ne sono da trovare.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.009"] = {
+		"Va' con il leone alle spalle e l'Alleanza al fianco.",
+		"Forza al tuo braccio e all'Alleanza. In marcia.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.010"] = {
+		"Prosegui. E se qualcuno chiede, ti ho dato indicazioni accuratissime.",
+		"Trotta via. Cerca di non perderti: la colpa la danno a me.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.011"] = {
+		"Finito? Allora in marcia. Il prossimo.",
+		"Bene così. Continua a camminare: la strada ha bisogno di spazio.",
+	},
+	["sw.npcd_guard_bye.w27.gbye.012"] = {
+		"È stato un piacere parlarti. Davvero: l'ultimo ha cercato di vendermi un furetto.",
+		"Bada a te. In questo turno, poca gente è stata di compagnia migliore.",
+	},
+	["sw.npcd_guard_danger.w27.gdanger.001"] = {
+		"I tagliaborse adorano la calca della casa d'aste. Chi ti sta addosso in quella ressa sta comprando o rubando.",
+		"Occhio alla borsa nel Trade District. A un ladro basta un attimo in cui guardi una vetrina.",
+		"I ladri peggiori di Stormwind sorridono e ti chiedono la strada. Rispondi da un passo di distanza.",
+	},
+	["sw.npcd_guard_danger.w27.gdanger.002"] = {
+		"Nel Westfall le cose si sono messe male. Ormai le fattorie sono dei Defias, e non amano i visitatori con lo zaino pieno.",
+		"Se la tua strada passa a ovest di Elwynn, viaggia in compagnia. La Fratellanza fa fuori chi cammina senza compagni.",
+		"Maschere rosse nel Westfall vogliono dire Defias. Non fermarti a chiedere cosa vogliono: te lo diranno col coltello.",
+	},
+	["sw.npcd_guard_danger.w27.gdanger.003"] = {
+		"Si dice che i Defias abbiano orecchie in città. Non so se sia vero. So che vicino ai canali misuro le parole.",
+		"Si parla di una mano dei Defias dietro certi furti in città. Le chiacchiere costano poco, ma anche una parola di troppo.",
+		"Bada a chi affidi i tuoi affari. Non tutti quelli che ti sorridono a Stormwind sono contenti di vederti.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.001"] = {
+		"La banca e la casa d'aste stanno a pochi passi l'una dall'altra, nel Trade District. Una ti prende le monete per custodirle, l'altra per fartele spendere.",
+		"La banca? Trade District. La casa d'aste? Trade District. Comincerai a notare una certa regolarità.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.002"] = {
+		"Lo Slaughtered Lamb è nel Mage Quarter. Occhio alle scale della cantina, e ancora di più a quello che c'è in fondo.",
+		"Cerchi lo Slaughtered Lamb? Mage Quarter. Bevi di sopra, e non fare domande su quello che c'è di sotto.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.003"] = {
+		"Il Wizard's Sanctum si trova nel Mage Quarter. È la cosa più alta del quartiere, a parte l'opinione che certi hanno di sé.",
+		"I maghi si addestrano al Wizard's Sanctum, nel Mage Quarter. Bussa, prima. Là dentro succedono cose.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.004"] = {
+		"La Champions' Hall è nell'Old Town. Segui i soldati con le medaglie: non vanno mai da nessun'altra parte.",
+		"Nell'Old Town c'è il Pig and Whistle per la sete e la Champions' Hall per l'orgoglio. Meritano una visita tutti e due.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.005"] = {
+		"Lo SI:7 ha una sede nell'Old Town. Se vogliono vederti, la porta la troverai. Se no, puoi cercare quanto vuoi.",
+		"Lo SI:7? Old Town. Non serve bussare: sapranno già che stai arrivando.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.006"] = {
+		"Sotto il Dwarven District trovi il Deeprun Tram. Va a Ironforge, ed è rumoroso per tutto il tragitto.",
+		"Ironforge? Prendi il tram dal Dwarven District. Più rapido dei valichi, e più clemente con le ginocchia.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.007"] = {
+		"La cattedrale si trova nella Cathedral Square, il che risparmia a tutti un bel po' di confusione.",
+		"Sacerdoti, paladini, l'Arcivescovo in persona: tutti alla cattedrale, nella Cathedral Square. Sui gradini, parla piano.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.008"] = {
+		"Stormwind Keep sta oltre il Trade District, più in alto. Continua a salire e non puoi sbagliare.",
+		"Per la Keep, attraversa il Trade District e prosegui. Se arrivi al trono, hai esagerato.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.009"] = {
+		"Il maestro dei grifoni tiene le bestie vicino al Trade District. Segui gli strilli.",
+		"I voli partono dal maestro dei grifoni, accanto al Trade District. Sentirai gli animali prima di vederli.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.010"] = {
+		"Il Gilded Rose, nel Trade District, se ti serve un letto. Lenzuola pulite, e le scale scricchiolano appena.",
+		"Una stanza? Il Gilded Rose. Trade District. Chiedi a chiunque abbia dei bagagli.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.011"] = {
+		"L'uscita è dalla Valley of Heroes. Statue grandi, cancello grande. Se la pietra diventa erba, sei già fuori.",
+		"Te ne vai? Dalla Valley of Heroes. Saluta le statue: non ricambiano mai.",
+	},
+	["sw.npcd_guard_directions.w27.gdir.012"] = {
+		"A Stormwind tutto sta in cima a una salita o dall'altra parte di un ponte. Di solito tutte e due.",
+		"Non sai dove sei? Trova un canale e seguilo. Prima o poi finiscono tutti in un posto utile.",
+	},
+	["sw.npcd_guard_open.w27.gopen.001"] = {
+		"Guardia cittadina. Hai una domanda stampata in faccia: sputala.",
+		"Sì? Alza la voce, i carri fanno un fracasso tremendo su questo tratto.",
+		"Chiedi pure. Intanto guarderò la strada alle tue spalle, quindi non offenderti.",
+	},
+	["sw.npcd_guard_open.w27.gopen.002"] = {
+		"Ah, qualcuno che parla con una guardia di sua spontanea volontà. Mi hai sistemato la settimana.",
+		"Ti fermi per me? Di solito la gente si ferma solo quando glielo ordiniamo noi.",
+		"Su, chiedi. Se si tratta di dove trovare un pasticcio di carne decente, ho un discorso già pronto.",
+	},
+	["sw.npcd_guard_open.w27.gopen.003"] = {
+		"La pace del reggente sia con te. In che cosa può servirti la guardia?",
+		"In nome del giovane re e del reggente, ti do il benvenuto. Rispetta l'ordine delle strade e andremo d'accordo.",
+		"Bolvar Fordragon custodisce la città per il re, e noi la custodiamo per lui. Parla.",
+	},
+	["sw.npcd_guard_open.w27.gopen.004"] = {
+		"Terza ora su quest'angolo, e le ginocchia hanno cominciato a protestare. Che ti serve?",
+		"Che sia qualcosa di facile. Dall'ultimo cambio della guardia ho indicato la banca undici volte.",
+	},
+	["sw.npcd_guard_open.w27.gopen.005"] = {
+		"Le mani in vista sono un'abitudine, non un'accusa. Allora, di che si tratta?",
+		"Non badare alla mano sull'elsa. Abita lì. Cosa posso fare per te?",
+		"Tranquillità. Chiunque si avvicini a una guardia riceve la stessa occhiata: non sei un caso speciale. Dimmi.",
+	},
+	["sw.npcd_guard_open.w27.gopen.006"] = {
+		"Domanda. Risposta. E via. Funziona così.",
+		"Alle domande brevi rispondo io. A quelle lunghe, il sergente.",
+	},
+	["sw.npcd_guard_open.w27.gopen.007"] = {
+		"Sembri reduce da una strada lunga. Fermati un attimo accanto al muro e orientati: nessuno ti farà sloggiare.",
+		"Fa piacere una faccia amica. Chi si ferma al mio posto di solito è perso, arrabbiato, o tutte e due le cose.",
+		"Prenditi il tuo tempo. Io non devo andare da nessuna parte: è proprio questo il mio mestiere.",
+	},
+	["sw.npcd_guard_open.w27.gopen.008"] = {
+		"Se ti serve la guardia, cerca la casacca. Ne hai trovata una. Ottimo lavoro.",
+		"Affari della guardia o affari tuoi? In tutti e due i casi, ascolto.",
+	},
+	["sw.npcd_guard_open.w27.gopen.009"] = {
+		"Se vieni a denunciare una borsa rubata, mettiti in fila. Se vieni a restituirne una, sei la mia persona preferita.",
+		"Perso qualcosa? Mezza città l'ha perso. L'altra metà l'ha trovato.",
+	},
+	["sw.npcd_guard_open.w27.gopen.010"] = {
+		"Un amico dell'Alleanza è un amico di questo posto di guardia. Che ti serve?",
+		"Nani, gnomi, elfi, tutti sotto la stessa bandiera, ormai. Tempi strani, tempi buoni. Chiedi pure.",
+	},
+	["sw.npcd_guard_open.w27.gopen.011"] = {
+		"Chiedi pure quello che vuoi. Ma non del re: notizie non ne ho, e non averne comincia a pesarmi.",
+		"Se hai sentito qualcosa della nave del re, sono io che dovrei fare domande a te.",
+	},
+	["sw.npcd_guard_open.w27.gopen.012"] = {
+		"Occhio ai carri e a Stormwind vivrai a lungo. Qual è la domanda?",
+		"Mettiti di lato con me, fuori dalla strada delle carriole. Ecco, dimmi.",
+	},
+	["sw.npcd_guard_open.w27.gopen.013"] = {
+		"Hai interrotto uno stare in piedi importantissimo. Per stavolta passi.",
+		"Ah. Stavo giusto per non fare niente per un'altra ora. Cosa posso fare per te, invece?",
+		"Bene, una distrazione. Io e i piccioni non avevamo più niente da dirci.",
+	},
+	["sw.npcd_guard_open.w27.gopen.014"] = {
+		"Avvicinati, con quel venditore non sento niente. Ecco. Che dicevi?",
+		"Scusa, ripeti? È dall'ultima campana che uno mi grida all'orecchio il prezzo delle rape.",
+	},
+	["sw.npcd_guard_open.w27.gopen.015"] = {
+		"Percorro lo stesso giro di strade una dozzina di volte per turno. Finora sei la cosa più interessante che ci ho trovato.",
+		"Conosco ogni ciottolo smosso del mio giro. Chiedimi qualunque cosa su questo tratto e una risposta ce l'ho.",
+		"Quindici giri della stessa ronda, e nessuno si era fermato prima di te. Che posso fare?",
+	},
+	["sw.npcd_guard_open.w27.gopen.016"] = {
+		"Vieni a lamentarti? I moduli stanno su a Stormwind Keep. Vieni a chiacchierare? Quello è gratis, e più rapido.",
+		"I reclami salgono a Stormwind Keep, per iscritto e in triplice copia. Le domande puoi portarle a me.",
+	},
+	["sw.npcd_guard_open.w27.gopen.017"] = {
+		"Una strada tranquilla è una buona strada. Teniamola così, tu e io. Di cosa hai bisogno?",
+		"Finora, durante il mio turno, non è successo niente. Vorrei chiuderlo allo stesso modo. Come posso aiutarti?",
+		"Le facce pacifiche rendono facile il lavoro di una guardia. La tua va benissimo.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.001"] = {
+		"Fa parte del lavoro. L'altra parte è meno piacevole, quindi il grazie me lo tengo.",
+		"Nessun disturbo. Indicare la strada è la metà facile del mestiere.",
+		"Gentile. Di solito ci notano solo quando vogliono qualcosa.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.002"] = {
+		"Grazie registrato. Lo dirò al sergente: non ci crederà.",
+		"Attenzione, potrei abituarmici.",
+		"Un grazie! Segnatelo da qualche parte: su quest'angolo non capita spesso.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.003"] = {
+		"Prego. Stai lontano dai guai e siamo pari.",
+		"Felice di aiutare. Tu mantieni la pace dalla tua parte, io dalla mia.",
+		"È gentile da parte tua. Fa' attenzione per strada.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.004"] = {
+		"Il grazie spetta al reggente. Io sto solo dove lui mi mette.",
+		"Servi l'Alleanza come ringrazi le sue guardie, e saremo tutti più al sicuro.",
+	},
+	["sw.npcd_guard_thanks.w27.gthanks.005"] = {
+		"Non c'è di che. Davvero, non dirlo: sono in servizio.",
+		"Quando vuoi. Be', quando sono di turno.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.001"] = {
+		"Vai pure. La porta s'incastra: dacci una spallata.",
+		"Buona strada. Chiudi la porta dietro di te, che alla gatta vengono strane idee.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.002"] = {
+		"Torna con delle storie. Ti tengo lo sgabello caldo.",
+		"Fa' buon viaggio, e torna con appetito. Qui la pentola non si svuota mai.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.003"] = {
+		"Te ne vai già? La birra si è offesa. Ci parlo io.",
+		"Va' pure, allora. Racconterò in giro che avevi una fretta indiavolata: fa sembrare il posto movimentato.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.004"] = {
+		"Conto saldato, tutto in pari. È il miglior tipo di saluto.",
+		"Il tuo conto è pulito. Vai, prima che trovi qualcosa da aggiungere.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.005"] = {
+		"Torni in città? Tieni i ponti e stai lontano dai bordi dei canali.",
+		"Ti auguro una bella strada. Qualunque cosa ci sia là fuori, qui c'è un letto quando avrai finito.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.006"] = {
+		"Buon cammino, e non dare all'Orda niente da cantare.",
+		"All'Alleanza serve brava gente in piedi. Va', e cerca di restarci.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.007"] = {
+		"Su questa soglia ho detto addio più volte di quante possa contare. E li penso tutti, uno per uno.",
+		"Tutti se ne vanno. I migliori tornano e ordinano la stessa cosa.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.008"] = {
+		"Arrivederci, e grazie per non aver rotto niente. Non immagini quanto sia raro.",
+		"Addio! Non hai dato il minimo fastidio, ed è il complimento più alto che faccio.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.009"] = {
+		"Tieni, prendi il fondo della pagnotta. Altrimenti finisce ai piccioni.",
+		"Avvolgi quel formaggio in un panno prima di uscire. Sta meglio in viaggio che sul mio scaffale.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.010"] = {
+		"Va' con calma. Là fuori la città è rumorosa: non serve che lo sia anche tu.",
+		"Bada a te. E se va tutto storto, sai a quale porta bussare.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.011"] = {
+		"Arieggio la stanza dopo di te. Lascia la chiave a me, non in tasca: saresti il quarto cliente del mese.",
+		"La chiave sul banco, per favore. C'è sempre qualcuno che se la porta via e poi torna con la coda tra le gambe.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.012"] = {
+		"Stammi bene. Il prossimo lo offre la casa: non dirlo a nessuno.",
+		"Fila via, e occhio alla testa con la trave.",
+	},
+	["sw.npcd_innkeeper_bye.w27.ibye.013"] = {
+		"Se uscendo senti qualcuno cantare male, è il cugino del cuoco. Non incoraggiarlo.",
+		"Addio. Tra poco attacca il bardo, quindi te ne vai esattamente al momento giusto.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.001"] = {
+		"Altro? Le chiacchiere gratis le hai finite. Il resto è per i clienti fissi.",
+		"È tutto. Qualunque altra cosa me la inventerei, e lo faccio solo per i nobili.",
+		"Ti ho detto quello che so. Quello che sospetto lo tengo dietro il banco, insieme all'acquavite buona.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.002"] = {
+		"Avvicinati. No, di più. Ecco: le guardie davanti a Stormwind Keep sono raddoppiate, e nessuno ha detto perché.",
+		"Un'altra, e sottovoce: molti di quelli che bevono qui hanno smesso del tutto di parlare del re. Vorrà dire qualcosa.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.003"] = {
+		"È tutto quello che ho sentito. È stata una settimana tranquilla, e non mi lamento.",
+		"Niente di più, mi spiace. I chiacchieroni migliori non sono ancora arrivati.",
+		"Richiedimelo dopo la prossima ondata di gente. Prima o poi sento tutto: basta aspettare.",
+	},
+	["sw.npcd_innkeeper_more.w27.imore.004"] = {
+		"Altro? E va bene: il cuoco dice che lo stufato non è mai stato così buono. Il cuoco lo dice ogni settimana.",
+		"Eccone una, allora: uno gnomo va chiedendo a ogni guardia un permesso per costruire qualcosa di alto. Cosa, non lo sa nessuno, gnomo compreso.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.001"] = {
+		"La carrozza di un nobile si è incastrata su un ponte stretto vicino al Trade District. Per smuoverla hanno faticato sei guardie e un mulo, e il nobile non ha smesso un attimo di urlare.",
+		"Gran novità: la carrozza di un lord si è piantata su un ponte. L'unico che ha mantenuto la dignità è stato il mulo.",
+		"Un ponte è rimasto bloccato per un'ora: una carrozza, un carro di fieno e una capra molto testarda, tutti a incontrarsi nel mezzo.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.002"] = {
+		"Gli accoliti della cattedrale stanno provando qualcosa di nuovo. Si sente da tutta la Cathedral Square, e i cani ululano in coro.",
+		"Dalla Cathedral Square dicono che l'Arcivescovo vuole i gradini tirati a lucido. Gli accoliti non ne sono entusiasti.",
+		"Certi giovani sacerdoti passano qui dopo le lezioni e discutono della Luce finché non li zittisco. Gente seria.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.003"] = {
+		"È saltato in aria qualcosa nel Dwarven District. Nessun ferito, dicono, ma uno gnomo forse non rivedrà più le sue sopracciglia.",
+		"Nel Dwarven District c'è una macchia nera nuova su un muro. Chiedi agli gnomi e ti diranno che è stato un successo.",
+		"Le forge del Dwarven District lavorano a pieno ritmo. Qualcuno ha ordinato un mucchio di armature, e nessuno dice chi.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.004"] = {
+		"Uno scrivano di Stormwind Keep è un mio cliente. Dice che la scrivania del reggente non è mai sgombra, e la candela sopra non si spegne mai.",
+		"Su alla Keep si parla solo di suppliche. Tutti vogliono l'orecchio del reggente, e Lady Prestor sembra averli tutti e due.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.005"] = {
+		"Due nani per poco non sono venuti alle mani alla casa d'aste per un piccone. Il piccone, mi dicono, era del tutto ordinario.",
+		"Alla casa d'aste c'è stata una lite a gran voce per un cappello. Un cappello qualunque. Là dentro ci si scalda facilmente.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.006"] = {
+		"Dicono che lo Stockade sia pieno fino al soffitto. Le guardie si lamentano più dei prigionieri.",
+		"Un tizio nello Stockade ha cercato di uscire travestito da guardia. Ci sarebbe riuscito, se avesse saputo la parola d'ordine.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.007"] = {
+		"I contadini di Elwynn dicono che i lupi si fanno audaci ai margini del bosco. Le pelli le vendono qui, quindi non mi lamento.",
+		"Il buon formaggio di Elwynn è rincarato. C'entrano le strade del Westfall, e nessuno ha voglia di portarci un carro.",
+		"È entrato un pastore giurando che i coboldi gli hanno rubato le candele. Ai coboldi piacciono da matti, a quanto pare. Ho cominciato a chiudere a chiave le mie.",
+	},
+	["sw.npcd_innkeeper_news.w27.inews.008"] = {
+		"Qualcuno nel Mage Quarter ha fatto diventare viola la propria porta di casa. Apposta, giura.",
+		"Un apprendista mago è entrato a cercare un gatto che, per quanto ho capito, era invisibile. Non ho chiesto di chi fosse la colpa.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.001"] = {
+		"Dentro, via dalla strada. Scegli una panca, una qualunque: ti trovo io.",
+		"Vieni, vieni. C'è posto accanto al focolare, se un po' di fumo non ti disturba.",
+		"Entra pure. Appendi il mantello a un piolo, se ne trovi uno libero.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.002"] = {
+		"Un cliente! Presto, tutti con l'aria indaffarata e rispettabile.",
+		"Ah, ci hai trovati. Di solito la gente capita qui per caso e ci resta apposta.",
+		"Che piacere! La birra è onesta, lo stufato quasi, e le chiacchiere non lo sono mai.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.003"] = {
+		"Hai l'aria di chi si porta il mondo sulle spalle. Posalo accanto alla porta: nessuno te lo ruba.",
+		"Siediti prima di crollare. Alle chiacchiere pensiamo dopo.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.004"] = {
+		"Chiudi la porta e ascolta: metà del baccano di Stormwind, sparito. È questo che paghi.",
+		"Via dal frastuono, finalmente. Qui dentro c'è solo il mio, ed è un frastuono cordiale.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.005"] = {
+		"Il pane è appena uscito dal forno. Hai scelto il momento meglio di tanti.",
+		"Senti che profumo? Pagnotte fresche. Siediti, ti taglio la crosta del fondo: è la parte migliore.",
+		"C'è brodo sul fuoco e una crosta per accompagnarlo. Entra.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.006"] = {
+		"Accomodati. Se sei un nobile, la sedia buona è occupata. Se non lo sei, è occupata lo stesso, ma sarò più gentile.",
+		"In questa casa si serve tutti allo stesso modo, dai muratori ai lordini di campagna. I lordini si lamentano di più.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.007"] = {
+		"Le monete dell'Alleanza valgono uguale, da qualunque mano arrivino. Vieni a sederti.",
+		"Nano, gnomo, elfo o umano: in questa casa l'Alleanza beve a un tavolo solo.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.008"] = {
+		"Un angolo tranquillo, eh? Lo immaginavo. Ce n'è uno vicino alla finestra che nessuno si contende.",
+		"Lo capisco al volo chi vuole compagnia e chi no. Il tavolo in fondo è libero.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.009"] = {
+		"Entra, entra. I clienti fissi non mordono: sono troppo occupati a discutere del reggente.",
+		"Non badare alle occhiate. I clienti fissi guardano chiunque entri come se dovesse loro dei soldi.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.010"] = {
+		"Il cuoco è di cattivo umore, quindi ordina qualcosa di semplice e lodalo ad alta voce.",
+		"Dentro. Se senti urlare dalla cucina, è amore. Per lo più.",
+		"Siediti dove vuoi. Il cuoco ha bruciato la prima pentola, quindi la seconda sarà ottima: il senso di colpa è un buon condimento.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.011"] = {
+		"Questo tetto ti accoglie. Qualunque fosse la strada, si ferma sulla soglia.",
+		"In questa casa si rispetta un'usanza antica: la prima tazza a uno sconosciuto si versa senza domande.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.012"] = {
+		"Locale pieno. Prendi quello che trovi libero e chiamami quando vuoi ordinare.",
+		"Due mani, venti tavoli. Dammi un attimo e poi penso a te.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.013"] = {
+		"Entra. Senti? Focolare, prosciutto, e niente di niente dai canali.",
+		"Dalla strada? Bene. È l'unica stanza della città che sa di stufato e non di canale.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.014"] = {
+		"Non dimentico mai una faccia, e non ne parlo mai. È la regola della casa.",
+		"Chiunque tu sia e da dovunque arrivi, per il mio bollitore fa lo stesso.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.015"] = {
+		"Arrivi giusto mentre spillo una botte nuova. Tempismo fortunato o buon naso?",
+		"Birra, sidro, o qualcosa di caldo in una scodella? So fare tutte e tre le cose, anche se non insieme.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.016"] = {
+		"Una sola regola ai miei tavoli: non si litiga sui nobili. Nel resto della città, fate pure.",
+		"Parla di quello che vuoi, tranne che della gilda dei muratori. L'ultima discussione mi è costata tre sedie.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.017"] = {
+		"Entra. La gatta ha lo sgabello migliore, ma per un cliente pagante si sposta. Prima o poi.",
+		"Se qualcosa ti sfiora la caviglia, è la gatta. Se morde, è sempre la gatta.",
+		"Siediti dove non c'è la gatta. Resta quasi tutta la stanza.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.018"] = {
+		"In questa casa c'è sempre una coppa piena per il ritorno del re. Le altre sono in vendita. Entra.",
+		"Siediti pure accanto alla sedia del re, ma non sopra. La teniamo per lui.",
+	},
+	["sw.npcd_innkeeper_open.w27.iopen.019"] = {
+		"Le monete sul banco quando vuoi, non prima. Preferisco guadagnarmele.",
+		"Non serve mostrarmi la borsa sulla porta. Mi fido di una faccia finché non arriva il conto.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.001"] = {
+		"In cima alle scale c'è una stanza con una serratura che funziona e un letto che non si affossa. È tua, se vuoi.",
+		"Stanza piccola, lenzuola pulite, una brocca d'acqua e una porta che si chiude. Cosa serve di più?",
+		"Seconda porta a sinistra. Il letto è rifatto e la coperta è stata sbattuta. Sali pure.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.002"] = {
+		"Dormi quanto ti serve. Nessuno bussa a quella porta finché non la apri tu.",
+		"Va' a stenderti. Quaggiù tengo basso il rumore, o almeno ci provo.",
+		"Hai l'aria di chi dormirebbe in piedi. Risparmiati la fatica: c'è un letto.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.003"] = {
+		"La stanza sopra la cucina è calda e sa di pancetta. C'è chi lo considera un difetto. Io lo considero un pregio.",
+		"La stanza è pronta. L'ospite di prima russava come un motore gnomesco, quindi al confronto ti sembrerà una pace.",
+		"Prendi la stanza d'angolo. Il rumore della strada non ci arriva: da quella parte i muri sono spessi.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.004"] = {
+		"Ti do una candela per salire. Le scale sono ripide e il pianerottolo è buio come una cantina.",
+		"Ecco la chiave e un mozzicone di candela. Riportami almeno la chiave.",
+	},
+	["sw.npcd_innkeeper_rest.w27.irest.005"] = {
+		"Riposa. Le mura sono alte e la guardia è sveglia: non c'è niente che tu debba sorvegliare.",
+		"Stenditi e lascia che sia qualcun altro a fare la guardia alla porta. La città li paga per questo.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.001"] = {
+		"Quella panca contro il muro porta il tuo nome. Non alla lettera: qualcuno ci ha inciso una parolaccia.",
+		"Tira a te quello sgabello. È più stabile di quanto sembri, e lo sono anch'io.",
+		"Siediti, siediti. I piedi ti ringrazieranno, anche se tu no.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.002"] = {
+		"Siediti con la schiena al muro, se è così che ti riposi meglio. Lo fanno in tanti.",
+		"Prenditi il capo della tavolata. Laggiù si chiacchiera con più garbo.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.003"] = {
+		"Siediti dove vuoi, tranne il terzo sgabello. È rotto da un anno e lo tengo come lezione.",
+		"Non quella sedia: è di un nano grosso così che arriverà da un momento all'altro. Prova quella.",
+		"Prendi posto prima che i muratori smontino dal lavoro. Dopo, sono gomiti dappertutto.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.004"] = {
+		"Siediti, il boccale te lo porto io. Risparmia al pavimento quello che succede quando la gente se lo porta da sé.",
+		"Mettiti a tuo agio. A chi è seduto, da bere arriva prima: da me funziona così.",
+		"Riposa le gambe. Chi resta in piedi in una locanda innervosisce gli altri clienti.",
+	},
+	["sw.npcd_innkeeper_sit.w27.isit.005"] = {
+		"Siediti coi soldati, se vuoi: a quel tavolo ogni amico dell'Alleanza è il benvenuto.",
+		"A quel tavolo sono tutti dell'Alleanza, appena rientrati dai loro posti di guardia. Ti faranno spazio.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.001"] = {
+		"Non serve. Le tue monete mi hanno già ringraziato.",
+		"È a questo che serve la casa. Mi fa piacere che abbia fatto il suo dovere.",
+		"Non ringraziare me, ringrazia il cuoco. Anzi no: poi si monta la testa.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.002"] = {
+		"Che gentile. Un grazie rende i piatti da lavare più leggeri, chissà come.",
+		"Qui c'è posto per te, e lo dico sul serio.",
+		"Quando vuoi. La porta non è mai chiusa per chi dice grazie.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.003"] = {
+		"Attenzione, i clienti fissi penseranno che sono gentile con qualcuno.",
+		"Un grazie, addirittura? I miei clienti di solito arrivano a un grugnito, e basta.",
+		"Ringraziarmi? Lo segno col gesso sulla lavagna, insieme agli altri avvistamenti rari.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.004"] = {
+		"Il piacere è tutto della casa. Torna presto a ricordarcelo.",
+		"È un onore tenere una buona tavola per buoni ospiti.",
+	},
+	["sw.npcd_innkeeper_thanks.w27.ithanks.005"] = {
+		"Volentieri. Ora va' a smaltirla.",
+		"Figurati. Davvero, non dirlo: il cuoco ascolta.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.001"] = {
+		"Vai pure. Se qualcosa si rompe, riportami i pezzi e la storia: li colleziono tutti e due.",
+		"Occhio a come lo porti. Adesso è tuo, e anche la colpa se si rompe.",
+		"Buone strade. E se qualcuno lo ammira, sai dove mandarlo.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.002"] = {
+		"Torna senza un graffio. I clienti a pezzi comprano poco.",
+		"Abbi cura di te, là fuori. Ormai quella faccia mi è familiare.",
+		"Vai con prudenza. La città ha bisogno di gente che torna, e il mio registro pure.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.003"] = {
+		"Di già? Avevo ancora tre cose da mostrarti. Sarà per la prossima, e saranno quattro.",
+		"Te ne vai a mani vuote? Che coraggio. Di solito la gente compra almeno una candela per senso di colpa.",
+		"E va bene, vai. La merce ci resterà male, ma sarà ancora qui.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.004"] = {
+		"Controlla le cinghie prima di partire, non dopo. Il consiglio è gratis, le cinghie no.",
+		"Tieni la borsa stretta tra la folla del Trade District. Non tutte le mani lì cercano la propria tasca.",
+		"Avvolgi le cose fragili in qualcosa di morbido. Non immagini quante bottiglie non arrivano intere neanche in fondo alla Valley of Heroes.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.005"] = {
+		"Grazie della visita. Anche solo un'occhiata fa compagnia, in una lunga giornata di banco.",
+		"Mi ha fatto piacere la visita. Attenzione alla folla, uscendo.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.006"] = {
+		"Spendi il resto con giudizio. O spendilo qui: lo trovo un gran giudizio.",
+		"Vai, allora. Riguadagnale in qualche posto pericoloso e portamele in un posto sicuro.",
+		"Arrivederci. Terrò compagnia alle tue monete finché non ti servirà altra merce.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.007"] = {
+		"Affare onesto, viaggio sereno. Così si dice ai banchi di Stormwind, e non ho mai trovato di meglio.",
+		"Vai con il mio grazie. L'affare è stato onesto da entrambe le parti, ed è più raro di quanto dovrebbe.",
+		"Abbiamo concluso, e bene. Che ogni porta a cui bussi sia onesta come la mia.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.008"] = {
+		"In cammino, allora. Se senti un banditore strillare di svendite, non sono le mie. Le mie sono vere.",
+		"Vattene prima che cominci a parlarti dei miei reumatismi. Quando comincio, non se ne va più nessuno.",
+		"Vai pure. E se una guardia ti ferma, quella roba l'hai pagata. Lo giuro io.",
+	},
+	["sw.npcd_merchant_bye.w27.mbye.009"] = {
+		"Buon cammino, e che l'Alleanza ti sia accanto. Qualsiasi cosa ci sia là fuori, l'affronterai meglio di tanti.",
+		"Tieni alto lo stendardo del leone, là fuori. Noi qui terremo pieni gli scaffali.",
+		"Parti a combattere per tutti noi? Allora l'ultima cinghia la offro io. Non discutere.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.001"] = {
+		"Abbassarlo? Farei prima ad abbassare le torri di Stormwind Keep.",
+		"Hai una bella faccia da trattativa. La mia è migliore, e si è allenata di più.",
+		"Fai pure la tua offerta. Io farò la faccia scandalizzata, tu quella offesa, e finiremo tutti e due al prezzo scritto.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.002"] = {
+		"Quel prezzo è quanto mi è costato, più quanto basta a tenere su le imposte. Togli ancora e mi togli le imposte.",
+		"Non tratto, ma ti regalo un consiglio onesto: fatto meglio di così, dentro queste mura, non lo trovi.",
+		"Chi l'ha fatto mi ha chiesto un prezzo giusto, e io lo chiedo a te. Se stringi me, stringi anche chi l'ha fatto.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.003"] = {
+		"Trattare, a Stormwind? Mica siamo a un bazar. Qui il prezzo è scritto, e l'inchiostro è asciutto.",
+		"Puoi sempre provare alla casa d'aste. Lì tratti con una dozzina di sconosciuti e paghi di più lo stesso.",
+	},
+	["sw.npcd_merchant_haggle.w27.mhaggle.004"] = {
+		"Il prezzo non lo abbasso, ma te lo incarto per bene e ti spiego come tenerlo. Vale di più.",
+		"Se le monete scarseggiano, prendi quello semplice e torna per quello buono quando potrai. Te lo metto da parte per un po'.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.001"] = {
+		"Si dice che la banca abbia preso due scrivani nuovi. Contano più piano dei vecchi: portati uno sgabello.",
+		"I banditori della casa d'aste hanno cominciato a sfidarsi a chi urla più a lungo. Non vince nessuno, men che meno le nostre orecchie.",
+		"Qualcuno continua a dar da mangiare alle anatre dei canali finché quasi non galleggiano più. Le guardie hanno le loro idee in proposito.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.002"] = {
+		"Un carro è arrivato da Westfall con metà del carico. I carrettieri non dicono chi li ha fermati, e tacciono tutti allo stesso modo.",
+		"I carrettieri hanno cominciato a viaggiare in gruppi di tre sulla strada dell'ovest. Nessuno ammette il perché, e lo sanno tutti.",
+		"È passato un tale a chiedere stoffa rossa, parecchia, e ha pagato senza dire una parola. Gliel'ho venduta. Vorrei non averlo fatto.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.003"] = {
+		"La gente giura di aver visto il giovane re a una finestra di Stormwind Keep, a guardare giù per la Valley of Heroes. Aspetta suo padre, dicono.",
+		"Le guardie mi dicono che la lampada di Bolvar Fordragon resta accesa fino a tardi, su a Stormwind Keep. Il lavoro di un reggente non finisce mai.",
+		"Alla Cathedral of Light raccolgono offerte per le famiglie dell'ovest. Ho dato quanto vale una candela. Mi è sembrato poco.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.004"] = {
+		"L'intendente di un nobile ha comprato tutti i guanti che avevo e me ne ha rimandati metà: il blu era sbagliato. Moda di corte, a quanto pare.",
+		"Ultimamente il nome di Lady Prestor salta fuori a ogni tavolo del Trade District. Strano come nessuno sappia dire perché piaccia tanto.",
+		"I nobili danno un banchetto su vicino a Stormwind Keep. I loro cuochi mi hanno portato via tutto il sale. Noialtri mangeremo sciapo.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.005"] = {
+		"Al Pig and Whistle hanno rotto i tavoli due volte in una settimana. Il padrone dice che fa bene agli affari; il falegname di sicuro è d'accordo.",
+		"Qualcuno nel Dwarven District ha fatto saltare qualcosa con un botto che mi ha fatto tremare gli scaffali. Nessun ferito, dicono. Solo sopracciglia.",
+		"Dietro il banco del Gilded Rose c'è una faccia nuova, e i clienti fissi tengono il broncio. Gli passerà. Gli passa sempre.",
+	},
+	["sw.npcd_merchant_news.w27.mnews.006"] = {
+		"Lo Stockade è pieno, dicono le guardie. Ai borseggiatori ormai chiedono di aspettare il loro turno.",
+		"Gli apprendisti del Mage Quarter pagano i dolci con piccoli amuleti scintillanti. Il fornaio non ha ancora deciso se valgono come moneta.",
+		"Qualcuno ha scheggiato il naso a una delle statue della Valley of Heroes. Mezza città è indignata, l'altra metà vuole sapere di chi era il naso.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.001"] = {
+		"Ah, hai proprio l'aria di chi compra. Non ribattere: sono anni che leggo le facce da dietro questo banco.",
+		"Hai la faccia di chi ha bisogno di qualcosa e non sa ancora di cosa. È la faccia che preferisco.",
+		"Fammi indovinare: sei qui per una cosa sola e te ne andrai con tre. Succede a quasi tutti.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.002"] = {
+		"Vieni di qua, fuori dalla calca. Le strade di Stormwind ti trascinano via, se le lasci fare.",
+		"Togliti un momento dal viavai. Nessuno fa buoni acquisti con un gomito tra le costole.",
+		"Esci un attimo dal fiume di gente. È comprando di corsa che ti tagliano la borsa.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.003"] = {
+		"Prima che tu lo chieda: no, quelli accanto non costano meno. Strillano solo più forte.",
+		"Qualunque cosa ti abbia raccontato quello di fronte su di me, metà è vera. Ed è la metà buona.",
+		"Il mio vicino ti dirà che la sua merce è migliore. Chiedigli perché continua a comprare la mia.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.004"] = {
+		"Prenditela con calma. Ho avuto clienti di fretta per tutto il giorno, e nessuno sapeva cosa voleva.",
+		"Nessuna fretta. Guarda quanto vuoi: alla merce non dispiace farsi guardare.",
+		"Posa pure lo zaino, se vuoi. Si sceglie meglio con tutte e due le mani libere.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.005"] = {
+		"Un attimo, finisco questa colonna. Ecco. Ogni moneta al suo posto, e adesso tocca a te.",
+		"Scusa, stavo facendo i conti del registro. Non tornano mai come vorrei. Cosa posso fare per te?",
+		"Ah, finalmente qualcuno. Bene: il registro cominciava a sentirsi solo.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.006"] = {
+		"Stivali puliti, mani pulite? Bene. Le guardie sono passate due volte a chiedere di un ladro, e preferirei che non fossi tu.",
+		"Le mani in vista, per favore. Niente di personale: è colpa della città, non tua.",
+		"Guarda pure quanto vuoi. Terrò d'occhio le tue mani, ma tengo d'occhio le mani di tutti. È un'abitudine, non un'accusa.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.007"] = {
+		"Fammi indovinare cosa si è consumato per primo: gli stivali, le cinghie o la pazienza? Posso aiutarti solo con due su tre.",
+		"Chi passa di qui ha bisogno delle solite tre cose e si scorda la quarta. Troviamo la tua quarta.",
+		"Quasi tutti si accorgono di cosa manca a metà strada dal paese successivo. Meglio accorgersene qui.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.008"] = {
+		"Che piacere vederti. Il commercio è la cortesia più antica: tu offri monete, io offro merce, e nessuno mette mano alle armi.",
+		"Il mio banco è a tua disposizione. Qualsiasi cosa compri qui, ne rispondo io, e con me il mio nome.",
+		"Salute a te, e che l'affare sia onesto. Io non ti imbroglierò, e ti chiedo la stessa cortesia.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.009"] = {
+		"La casa d'aste ti ha già stufato? Prima o poi tutti tornano a un banco vero.",
+		"Alla casa d'aste ti vendono le cose. Io te le vendo e ti spiego anche a cosa servono. Ecco la differenza.",
+		"Nessuno, alla casa d'aste, ti guarderà negli occhi dicendo «questo regge». Io sì.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.010"] = {
+		"Siediti sulla cassa, se ti fanno male i piedi. Non è in vendita, quindi è l'unica cosa qui che puoi usare gratis.",
+		"Se hai fame, c'è un tozzo di pane sullo scaffale dietro di me. Chi non ha fame sceglie meglio.",
+		"Appoggiati pure al banco, è più solido di quanto sembri. L'ho costruito per reggere le discussioni.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.011"] = {
+		"Scusa il martellare qui accanto. Stanno aggiustando la stessa imposta da primavera.",
+		"Non badare al rumore della strada. Stormwind non sta mai zitta, e io ho imparato a vendere sopra il chiasso.",
+		"Alza pure la voce. Tra i carri e i banditori, da un orecchio ci sento un po' meno.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.012"] = {
+		"Gli affari vanno a rilento, quindi hai tutta la mia attenzione. Buon per te, o peggio per te, a seconda di quanto parlo.",
+		"Sei la prima persona da un pezzo che si ferma per qualcosa che non siano indicazioni. Su, fai contento il mio registro.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.013"] = {
+		"Fa piacere vedere i colori dell'Alleanza davanti al mio banco. Chi sta dalla parte della città ha i miei prezzi onesti, che poi sono gli unici che ho.",
+		"Sei dei nostri, si vede. Vieni, la merce buona è per chi tiene aperte le strade.",
+		"Tieni le strade sicure per tutti noi? Il minimo che posso fare è aiutarti a partire con tutto il necessario.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.014"] = {
+		"Quando hai scelto, le monete vanno sul banco, non in mano. Mi piace sentirle cadere: mi dicono più di una faccia.",
+		"Accetto monete oneste da ovunque arrivino, purché suonino giuste sul banco. Dai pure un'occhiata.",
+		"Rame, argento, oro: per me fa lo stesso. Mi dispiace solo quando non è nessuno dei tre.",
+	},
+	["sw.npcd_merchant_open.w27.mopen.015"] = {
+		"Sì, è tutto impolverato come sembra. La polvere vuol dire che stava aspettando la persona giusta.",
+		"Non giudicare la merce dall'insegna. L'insegna è lì da più tempo di me, e se l'è cavata peggio.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.001"] = {
+		"No, grazie a te. Non tutti i clienti lo dicono, e quelli che lo dicono me li ricordo.",
+		"Gentile da parte tua. Lo segno sul registro accanto alle monete: un grazie, ricevuto con gratitudine.",
+		"I ringraziamenti sono l'unica cosa che non posso vendere, quindi questo me lo tengo.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.002"] = {
+		"Non ringraziare me: ringrazia il carrettiere che l'ha portato e il mulo che ha portato lui.",
+		"Ringraziami tornando con la borsa piena. Mi commuovo facilmente, io.",
+		"Prego. Ti ringraziano anche le mie ginocchia: ogni vendita è una cassa in meno da sollevare.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.003"] = {
+		"Detto con garbo. Quasi tutti arraffano e se ne vanno. Così le ore lunghe pesano meno.",
+		"Mi fa piacere sentirlo. Buona strada, e passa anche quando non ti serve niente.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.004"] = {
+		"Una parola onesta per un affare onesto. A Stormwind dovrebbe andare sempre così, e succede troppo di rado.",
+		"Il grazie è dato e ricevuto. I nostri conti sono puliti, ed è così che mi piace.",
+	},
+	["sw.npcd_merchant_thanks.w27.mthanks.005"] = {
+		"Grazie a me? Attenzione, potrei cominciare a credere di essere una persona piacevole.",
+		"Gratitudine! A un banco del mercato! Chiamate una guardia, mi stanno rubando il cattivo umore.",
+		"Dillo più forte, così quello di fronte sente cosa succede a chi compra da me.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.001"] = {
+		"A sinistra la roba da strada: corda, acciarino, cose per mangiare e stare all'asciutto. A destra la roba per chi crede che la sinistra non gli servirà mai.",
+		"Tutto quello che chi viaggia si dimentica, in ordine di quanto spesso viene dimenticato. Il primo scaffale è quasi tutto aghi e filo.",
+		"Zaini, cinghie, fibbie, e quei sacchetti che nessuno crede di dover avere finché non si strappa una tasca.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.002"] = {
+		"Quello scaffale è per le cose sensate. Questo è per le cose che la gente compra al posto loro. Con tutti e due ci guadagno.",
+		"La fila in alto non toccarla, è in equilibrio. Non è in vendita, è solo in equilibrio. Mi ci è voluta una vita.",
+		"Quasi tutto è utile. Qualcosa è bello. Pochissimo è tutte e due le cose, ed è quello che tengo dietro al banco.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.003"] = {
+		"Senti le cuciture. Strette e regolari. Me le fa una donna dell'Old Town, e non c'è verso di metterle fretta.",
+		"Cuoio dell'Elwynn Forest, conciato con calma. Giralo: dentro è buono come fuori, ed è l'unica prova che conta.",
+		"Ogni fibbia su questo tavolo l'ho piegata e raddrizzata con le mie mani. Se si rompe, non era una delle mie.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.004"] = {
+		"Candele, sapone, una buona cote, sale in un vaso che chiude bene. Le cose noiose. Una vita è fatta di cose noiose.",
+		"Se ti serve una lampada, prendi quella semplice. Quella elegante è per i nobili, e fuma come loro.",
+		"Stoffa a metraggio, filo a rocchetti, bottoni a manciate. Nessuno ha mai bisogno di un bottone solo.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.005"] = {
+		"Le cose migliori le tengo dove le dita lunghe non arrivano. Hai l'aria abbastanza onesta. Ecco qua.",
+		"Questo lo venderei a chiunque. Questo solo a chi mi sta simpatico. Non chiedere quale ti toccherà.",
+		"Funziona tutto. Qualcosa funziona a meraviglia. La differenza sta nel prezzo, e il prezzo lo vedrai tra un attimo.",
+	},
+	["sw.npcd_merchant_wares.w27.mwares.006"] = {
+		"Per chi combatte per l'Alleanza tengo la roba robusta: cuciture spesse, doppie cinghie, niente che sbatacchi in marcia.",
+		"Roba da soldati, per lo più. Cose che si infangano e continuano a funzionare. Anche le caserme comprano da me: sei in buona compagnia.",
+		"Roba da campagne lunghe: tela cerata, lacci di ricambio, una tazza di latta che non si ammacca. Chiunque dei nostri sia partito per il fronte voleva quelle tre cose.",
+	},
+	["sw.npcd_trainer_advice.w27.tadvice.001"] = {
+		"Impara a riposare tra uno sforzo e l'altro. Spingere lo sanno fare tutti: è la pausa che ti dice a che punto sei.",
+		"Fai bene la parte noiosa. Ogni abilità che conosco poggia su una parte che nessuno vuole esercitare.",
+		"Guarda qualcuno più bravo di te, e poi qualcuno meno bravo. Imparerai da tutti e due, e di più dal secondo.",
+	},
+	["sw.npcd_trainer_advice.w27.tadvice.002"] = {
+		"Non fidarti di una lezione che ti è sembrata facile. O la sapevi già, o non hai capito il punto.",
+		"Quando sbagli, prima ridi e poi brontola. Il lavoro ne guadagna.",
+		"Annota quello che hai sbagliato, non quello che hai fatto bene. Le cose giuste te le ricordi comunque; gli errori hanno il vizio di svignarsela.",
+	},
+	["sw.npcd_trainer_advice.w27.tadvice.003"] = {
+		"La maestria non è una porta da attraversare. È un pavimento che continui a posare, e non finisci mai del tutto.",
+		"Abbi pazienza con le mani. Imparano più piano della testa, ma dimenticano molto più piano.",
+		"Qualsiasi cosa impari qui, prima o poi insegnala a qualcuno. Niente fissa un'abilità come doverla spiegare.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.001"] = {
+		"Vai e mettila in pratica. Una lezione lasciata nel cassetto invecchia prima del pane.",
+		"Per una volta basta. Lascia che si depositi, prima di aggiungerne altra.",
+		"Va' a sbagliare qualche volta là fuori, poi torna a raccontarmi come.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.002"] = {
+		"Fuori, prima che mi venga in mente qualcos'altro da correggere.",
+		"Per una visita ne ho abbastanza. Anche tu, immagino. Fuori.",
+		"Vattene finché ti ricordi ancora tutto. Dalla porta in poi è tutta discesa.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.003"] = {
+		"Te la sei cavata bene. Non montarti la testa: fallo scendere nelle mani.",
+		"Ho visto allievi peggiori diventare bravissimi. E di migliori smettere di provarci. Tu continua.",
+		"Torna quando te la senti di andare avanti. Io sarò qui, a fare il difficile.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.004"] = {
+		"Va' con quello che hai imparato, e usalo bene. È l'unico compenso che chiedo oltre alle monete.",
+		"Ora la lezione è tua. Portala con onestà.",
+	},
+	["sw.npcd_trainer_bye.w27.tbye.005"] = {
+		"Esercitati dove il pavimento è morbido. Fidati.",
+		"Su, vai. E se qualcuno ti chiede chi ti ha insegnato, fai il mio nome solo se è andata bene.",
+	},
+	["sw.npcd_trainer_open.w27.topen.001"] = {
+		"Più vicino. Non insegno a dieci passi di distanza. Fammi vedere come stai in piedi, prima di dirmi qualsiasi cosa.",
+		"Mettiti lì. No, lì. Bene. Mi piace vedere i piedi di chi impara prima di sentire le sue domande.",
+		"Aspetta. Non parlare ancora. Lasciami guardare un momento. La gente mi dice di più stando ferma che parlando.",
+	},
+	["sw.npcd_trainer_open.w27.topen.002"] = {
+		"Ah, bene. Chi c'era prima di te se n'è appena andato con metà di quello che gli ho detto. Vediamo se tu ne trattieni di più.",
+		"Sei qui per imparare o per sentirti dire che vai bene? Io faccio solo la prima cosa.",
+		"Se cerchi complimenti, prova in una taverna. Qui ricevi correzioni.",
+	},
+	["sw.npcd_trainer_open.w27.topen.003"] = {
+		"Ogni lezione che do è già stata data, e già imparata. Sei in una lunga fila. Stacci bene.",
+		"Insegnare, a Stormwind, è una fiducia antica. Do quello che mi è stato dato, e un giorno farai lo stesso.",
+		"Mi ha insegnato qualcuno più bravo di me, a cui aveva insegnato qualcuno più bravo ancora. Vediamo dove ti collochi.",
+	},
+	["sw.npcd_trainer_open.w27.topen.004"] = {
+		"Siediti un momento, se ti serve. Chi è stanco ascolta meglio di chi è riposato, ho notato, ma dimentica prima.",
+		"Prenditi un momento. Scuoti le mani. Qualsiasi cosa stessi facendo prima di venire, lasciala fuori dalla porta.",
+		"Nessuna fretta. Una lezione cominciata di corsa è una lezione cominciata male.",
+	},
+	["sw.npcd_trainer_open.w27.topen.005"] = {
+		"Occhio alla panca, traballa. Una volta traballavo anch'io. Poi ci hanno messo a posto entrambi.",
+		"Non badare alle ammaccature nel muro. Allievi. Nessuno l'ha fatto apposta, e nessuno l'ha fatto due volte.",
+		"Qualunque cosa tu stia per chiedere, qualcuno l'ha già chiesta questa settimana, e male. Coraggio, peggio di così non puoi fare.",
+	},
+	["sw.npcd_trainer_open.w27.topen.006"] = {
+		"Stormwind addestra un sacco di gente. Quasi tutti tornano, e quasi tutti tornano da me. Facciamo in modo che tu sia tra loro.",
+		"Qualcuno ha insegnato il mestiere a ogni muratore che ha posato queste strade. È così che una città sta in piedi. Allora: cosa sai fare?",
+		"A Stormwind c'è sempre qualcosa di nuovo da imparare, e sempre qualcuno che vuole fartelo pagare. Per tua fortuna, quel qualcuno sono io.",
+	},
+	["sw.npcd_trainer_open.w27.topen.007"] = {
+		"All'Alleanza serve gente che sa quello che fa. Vediamo di farti diventare una di quelle persone.",
+		"Chi parte sotto lo stendardo dell'Alleanza parte meglio con una lezione alle spalle. Siediti, e ascolta.",
+		"Fa piacere vedere qualcuno dei nostri tenersi in esercizio. Le linee del fronte sono lunghe, e le tiene chi si è allenato.",
+	},
+	["sw.pray.w27.pray.001"] = {
+		"Qualunque cosa ascolti sopra questi tetti: fa' che le ronde siano gentili e i borseggiatori maldestri.",
+		"Chiunque ascolti le preghiere di una città: mani lievi per le guardie, mani lente per i ladri.",
+		"A ciò che veglia su Stormwind: che la Guardia sia mite, e i tagliaborse tutti pollici.",
+	},
+	["sw.pray.w27.pray.002"] = {
+		"Pietre di questa città, siete state in piedi due volte. Restateci ancora un poco, per chi dorme sotto di voi.",
+		"Pietra vecchia, pietra nuova, posate sulla stessa terra: reggete, e ricordate le mani che vi hanno posato.",
+		"Mura di Stormwind, restate fedeli a chi vi ha innalzato, e a chi non vi ha mai viste finite.",
+	},
+	["sw.pray.w27.pray.003"] = {
+		"Chiunque ascolti le preghiere, qui: riporta in porto la nave del re, o dai pace alla sua gente anche senza.",
+		"Se qualcosa ascolta: che l'attesa finisca, in un modo o nell'altro, per il ragazzo sul trono.",
+		"Tu che custodisci chi si perde in mare, se ci sei: rendi a Stormwind il suo re, o dalle la forza di smettere di guardare la porta.",
+	},
+	["sw.pray.w27.pray.004"] = {
+		"Qualunque cosa ascolti: un tetto per la gente di Westfall lungo le mura, e il pane prima del tetto.",
+		"Se c'è qualcosa che ha a cuore gli ultimi: scalda chi dorme sotto le porte, e manda loro un lavoro prima dell'inverno.",
+		"Tu che ascolti i poveri di una città, chiunque tu sia: che i contadini di Westfall ritrovino un campo, e una tavola che li aspetti dove finiscono i solchi.",
+	},
+	["sw.pray.w27.pray.005"] = {
+		"Per i soldati, a chi veglia su di loro: che i nomi su cui giurano nella Champions' Hall non vengano mai letti ad alta voce fra i caduti.",
+		"A ciò che veglia su chi marcia: che ogni soldato che si arruola alla Champions' Hall viva abbastanza da lamentarsene.",
+	},
+	["sw.pray.w27.pray.006"] = {
+		"Chiunque ascolti: lunghi anni al giovane re, consiglieri onesti, e meno sussurri nel suo orecchio.",
+		"Da' al ragazzo sul trono maestri pazienti e amici guardinghi, qualunque cosa tu sia, tu che ascolti.",
+		"Lassù, sopra Stormwind Keep, se qualcuno veglia: tieni l'orecchio del giovane re lontano dalle voci troppo dolci.",
+	},
+	["sw.pray.w27.pray.007"] = {
+		"Per chi viveva qui prima del fuoco: che le strade nuove vi siano lievi.",
+		"Alla prima città, sotto questa: perdona il rumore della seconda.",
+		"Riposate, voi che conoscevate le strade di un tempo. Quelle nuove vi sono state posate sopra con cura.",
+	},
+	["sw.pray.w27.pray.008"] = {
+		"Qualunque cosa ascolti sotto il chiasso: un'ora di quiete per ogni anima stanca di questa città.",
+		"Se qualcosa riesce a sentirmi sopra i carri e i banditori: un po' di pace, per chi ne ha più bisogno.",
+		"Angoli quieti di Stormwind, prestate un po' della vostra calma a chi non ne trova.",
+	},
+	["sw.pray.w27.pray.009"] = {
+		"A ciò che veglia su chi veglia: riposo per le guardie sulle mura, e niente che valga la pena di vedere.",
+		"Chiunque faccia la guardia alle guardie: da' alle sentinelle un turno noioso e un letto caldo alla fine.",
+		"Se qualcosa sta sulle mura insieme a loro: che le sentinelle non vedano nulla per tutto il turno, e se ne lamentino.",
+	},
+	["sw.pray.w27.pray.010"] = {
+		"Santa Luce, da' saggezza al reggente e al giovane re il tempo di crescere fino alla sua corona.",
+		"Luce, custodisci questa città come lei custodisce te: nella pietra, nel canto, e nel semplice lavoro di ogni giorno.",
+		"Luce, sta' accanto a chi manda avanti Stormwind, i fornai prima dei baroni.",
+	},
+	["sw.pray.w27.pray.011"] = {
+		"Luce, e vecchia roccia sotto di lei: tieni calde le forge del Dwarven District e asciutta la galleria del tram.",
+		"Luce in alto e roccia in basso: veglia su ogni nano di questa città, lontana com'è dalla montagna.",
+	},
+	["sw.reputation_change.w27.standing.001"] = {
+		"Da qualche parte qualcuno ha appena pensato un po' meglio di me. In una città così grande una buona parola è una moneta piccola: la spenderò con giudizio.",
+		"Più {g:stimato|stimata}, adesso, da qualcuno. Stormwind continua il suo trambusto senza saperne niente, e io ci cammino in mezzo un dito più {g:alto|alta}.",
+		"Un passo avanti nella stima di qualcuno. Qui, dove metà della gente intorno a me va a caccia di favori a corte, sono {g:contento|contenta} di essermelo guadagnato nel fango.",
+	},
+	["sw.reputation_change.w27.standing.002"] = {
+		"per qualche passo si tiene un po' più {g:dritto|dritta}, come fa la gente di questa città quando arriva voce che qualcuno d'importante ha parlato bene di lei.",
+		"assesta le spalle e alza il mento: una piccola cerimonia privata per un nome che si è appena fatto più pesante d'onore.",
+		"fa un cenno secco col capo a nessuno in particolare, il cenno compiaciuto di chi viene nominato cavaliere dentro la propria testa.",
+	},
+	["sw.reputation_change.w27.standing.003"] = {
+		"Qualcuno mi trova eccellente. Lo vorrei per iscritto, timbrato e archiviato da qualche parte a Stormwind Keep.",
+		"Il mio buon nome è salito. A Stormwind, con quello e una moneta d'argento, ci scappa un pranzo decente.",
+		"C'è chi si fida di me più di prima. Evidentemente non mi ha mai {g:visto|vista} mercanteggiare.",
+	},
+	["sw.reputation_change.w27.standing.004"] = {
+		"Meno {g:gradito|gradita} da qualche parte. In una città che vive di lettere di presentazione, sento lo spiffero di una porta che si chiude, e a cui non avevo nemmeno bussato.",
+		"Una reputazione è scivolata. Stormwind tiene i suoi favori in bella calligrafia; da qualche parte, una riga su di me è appena stata cancellata.",
+		"Peggio {g:considerato|considerata}. Il rumore della capitale va avanti uguale, ed è questo, chissà perché, la parte più dura.",
+	},
+	["sw.reputation_change.w27.standing.005"] = {
+		"abbassa lo sguardo per qualche passo, come se ogni passante di Stormwind potesse leggere sul suo viso un nome in caduta. Nessuno ci riesce.",
+		"aggrotta la fronte senza motivo, con l'aria di chi ha appena saputo che da qualche parte una porta sarà più difficile da aprire.",
+		"si strofina la nuca, con le spalle un po' più pesanti di un attimo fa.",
+	},
+	["sw.reputation_change.w27.standing.006"] = {
+		"Per qualcuno sono appena {g:diventato|diventata} un po' meno {g:simpatico|simpatica}. Lo aggiungo alla lista. È lunga. Ha i capitoli.",
+		"Il mio nome è sceso da qualche parte. Pazienza, ha avuto i suoi bei giorni.",
+		"Meno popolare di prima. Tranquilla, Stormwind, non è con te che sono nei guai. Credo.",
+	},
+	["sw.reputation_change.w27.standing.007"] = {
+		"Un po' più di fiducia, concessa da gente che forse non incontrerò mai. Mi raggiunge qui, tra gli sconosciuti, e li rende un po' meno estranei.",
+		"La benevolenza di qualcuno è cresciuta. Strano come cambia la folla: le stesse facce, un grado più calde, anche se nessuno sa niente.",
+		"Una reputazione migliore, da qualche parte. Mi sorprendo a tenere la porta a chi viene dopo, come se il buonumore andasse passato di mano.",
+	},
+	["sw.thanks.w27.thank.001"] = {
+		"In una città che fa pagare tutto, questa era gratis. L'ho notato.",
+		"Ti sono {g:obbligato|obbligata}. Stormwind fa pagare perfino i ciottoli, e tu l'hai regalato. Notevole.",
+		"Grazie. Nel Trade District nessuno dà niente senza cartellino. Mi hai rovinato la teoria.",
+	},
+	["sw.thanks.w27.thank.002"] = {
+		"Grazie infinite. Farei l'inchino che si usa a corte, ma io lo penserei davvero, e confonderei tutti.",
+		"Hai la mia gratitudine, con un inchino da cortigiano, ma senza la bugia che di solito lo accompagna.",
+		"Un ringraziamento di corte: inchino profondo, faccia sincera. La faccia è la parte insolita.",
+	},
+	["sw.thanks.w27.thank.003"] = {
+		"Grazie. Ti segno nel mio registro, dalla parte che conta.",
+		"Riconoscenza piena. Da qualche parte un impiegato dovrebbe timbrarlo: una gentilezza, ricevuta in buon ordine.",
+		"Ti ringrazio. Se in questa città la gentilezza richiedesse un modulo, tu l'avresti compilato in triplice copia.",
+	},
+	["sw.thanks.w27.thank.004"] = {
+		"Ti ringrazio davvero. Stormwind è una città dove è difficile essere gentili. Tu ce l'hai fatta.",
+		"Grazie, sul serio. Su queste strade la gentilezza non viene facile, e tu l'hai fatta sembrare semplice.",
+		"Grazie di cuore. Ci vuole del bello, a essere delicati in una città così indaffarata.",
+	},
+	["sw.thanks.w27.thank.005"] = {
+		"Grazie. Dirò allo SI:7 che sei una persona per bene: tengono elenchi di tutti.",
+		"Mille grazie. Immagino che qualcuno dello SI:7 se lo stia annotando. Bene. Che conti a tuo favore.",
+		"Ti sono riconoscente. Se lo SI:7 sta guardando, e di solito guarda, questo è un punto a tuo favore.",
+	},
+	["sw.thanks.w27.thank.006"] = {
+		"Che cortesia. È il doppio della cortesia che il Trade District mette insieme in una settimana.",
+		"Grazie. Più buone maniere di quante ne abbia incontrate dall'ultimo ponte in qua.",
+		"Lo apprezzo molto. Di solito la cortesia di Stormwind arriva in dosi più piccole.",
+	},
+	["sw.thanks.w27.thank.007"] = {
+		"Molto gentile da parte tua. Il reggente dovrebbe assumerti per dare il buon esempio.",
+		"Che gentilezza. Qualcuno dovrebbe mandarti a Stormwind Keep a mostrare alla corte come si fa.",
+		"Grazie tante. Se i nobili avessero metà delle tue maniere, le suppliche finirebbero in un mese.",
+	},
+	["sw.thanks.w27.thank.008"] = {
+		"Hai la mia gratitudine, data come la danno i cavalieri: una volta, senza giri di parole, e sul serio.",
+		"Il mio grazie, allora, alla maniera dei soldati: breve, dritto, e non si ritira.",
+		"Grazie, detto una volta e come si deve, come lo dicono i vecchi soldati della Champions' Hall.",
+	},
+	["sw.thanks.w27.thank.009"] = {
+		"Grazie. Mi leverei il cappello, ma un piccione sull'ultimo ponte ci ha messo sopra le sue pretese.",
+		"Grazie! Considera il cappello sollevato. Ha avuto una settimana dura: i piccioni di qui hanno le loro opinioni.",
+		"Tanto di cappello, con cautela: qualcosa su un tetto ci è arrivato prima di me.",
+	},
+	["sw.thanks.w27.thank.010"] = {
+		"Grazie. Me lo porterò dietro su ogni ponte della città.",
+		"Mi terrà compagnia per più strade di quante immagini. Grazie.",
+		"Grazie, sai. Per te sarà poca cosa. A me basterà per un bel pezzo di cammino.",
+	},
+	["sw.thanks.w27.thank.011"] = {
+		"Grazie. Mi hai ridato un po' di fiducia in Stormwind, e i mercanti l'avevano quasi finita.",
+		"Ti ringrazio tanto. I mercanti di questa città mi avevano consumato la buona opinione della gente. Tu l'hai rattoppata.",
+		"Riconoscente, sul serio. Fra strilloni e impiegati avevo perso ogni speranza nella gente di qui. Adesso un po' meno.",
+	},
+	["sw.thanks.w27.thank.012"] = {
+		"Grazie. In questa città le buone azioni di solito arrivano con la ricevuta. Dov'è la tua?",
+		"Grazie mille. Niente conto, niente timbro, niente tassa? Mi guarderò alle spalle in cerca del trucco.",
+		"Davvero, ti ringrazio. A Stormwind mi aspetto sempre la fattura dopo il favore.",
+	},
+	["sw.thanks.w27.thank.013"] = {
+		"Grazie. Per le strade se ne vede meno, da quando Westfall ha cominciato a svuotarsi qui dentro.",
+		"Grazie di tutto. In questa città la gentilezza scarseggia da quando i contadini sono saliti da Westfall senza niente.",
+		"Con tanta gente di Westfall a mendicare lungo le mura, avevo quasi scordato com'è la gentilezza semplice. Grazie.",
+	},
+	["sw.thanks.w27.thank.014"] = {
+		"Tante grazie. Davvero.",
+		"Grazie, una per una, e le penso tutte.",
+	},
+	["sw.thanks.w27.thank.015"] = {
+		"Grazie! Lo griderei, ma ogni banditore del Trade District la prenderebbe come una sfida.",
+		"Grazie, e te lo dico a bassa voce: in questa città un grazie gridato attira una folla che vuole lo stesso.",
+	},
+	["sw.thanks.w27.thank.016"] = {
+		"Grazie. Stormwind va avanti con piccole cortesie come questa, più che con i decreti di corte.",
+		"Grazie, sul serio... Stormwind sta in piedi perché abbastanza persone hanno fatto quello che hai appena fatto tu.",
+	},
+	["sw.thanks.w27.thank.017"] = {
+		"Grazie. Se mai ti servisse una parola a Stormwind Keep, conosco un impiegato che conosce un paggio che conosce una porta.",
+		"Riconoscenza eterna. Non posso pagarti, ma conosco un paggio di corte che deve un favore a uno stalliere. Lì in mezzo c'è il tuo.",
+		"Grazie davvero. Non ho monete da darti, solo una promessa di influenza a corte, che vale più o meno lo stesso.",
+	},
+	["sw.thanks.w27.thank.018"] = {
+		"Grazie! La prossima volta che sei al Pig and Whistle, il primo boccale lo pago io. Il secondo chi è più lento.",
+		"Ti devo una birra. Cercami al Gilded Rose, prima o poi: odio avere debiti.",
+		"Grazie! Ti offro da bere appena qualche taverna dell'Old Town torna a farmi credito.",
+	},
+	["sw.thanks.w27.thank.019"] = {
+		"Ti sono {g:grato|grata}. Non nel senso degli impiegati: in quello vero.",
+		"Grazie, con tutta la mano, non con le due dita che porgono i nobili.",
+		"Gratitudine, allora, e senza la vernice di corte sopra.",
+	},
+	["sw.thanks.w27.thank.020"] = {
+		"Grazie. Una guardia ha visto, e giuro che per poco la faccia non le si è mossa.",
+		"Ringrazio. Guarda, perfino la guardia sul ponte approva: ha sbattuto le palpebre due volte.",
+		"Grazie, gentilissima persona. Da qualche parte una guardia ha appena scritto 'cittadino, per bene' sul suo taccuino, e il cittadino sei tu.",
+	},
+	["sw.thanks.w27.thank.021"] = {
+		"Grazie. Le maniere della Cathedral Square e la rapidità del Trade District, tutte e due insieme.",
+		"Che garbo, e che prontezza. In questa città è una coppia rara.",
+	},
+	["sw.thanks.w27.thank.022"] = {
+		"Hai il grazie di un nano, e non arriva né a buon mercato né spesso.",
+		"Grazie, e di quelli sostanziosi. A Ironforge ti offrirei una birra; qui te ne offro due.",
+		"Il mio grazie, alla nanica: forte, breve, e buono per parecchio tempo.",
+	},
+	["sw.thanks.w27.thank.023"] = {
+		"Grazie. Molto... gentile. Molto da Stormwind.",
+		"Grazie. Qui si fa così, vero? Grazie. Bene.",
+	},
+	["sw.toast.w27.toast.001"] = {
+		"Alla guardia cittadina, che vede tutto e non beve niente finché non finisce il turno!",
+		"Un boccale per la Guardia: occhi aperti sui ponti, gola asciutta fino al cambio.",
+		"Brindo alle guardie di Stormwind. Che per una volta guardino dall'altra parte.",
+	},
+	["sw.toast.w27.toast.002"] = {
+		"Al raccolto di Westfall, quando tornerà, e alle mani che aspettano di portarlo dentro.",
+		"Alziamoli per i contadini di Westfall. Che il prossimo bicchiere venga dalle loro botti.",
+		"Un boccale per i campi di Westfall, e per chi in questa città ricorda ancora il loro odore.",
+	},
+	["sw.toast.w27.toast.003"] = {
+		"Al ragazzo sul trono e all'uomo al suo fianco: regno lungo e udienze brevi!",
+		"Alla salute del reggente: che la sua pazienza sopravviva alle suppliche della corte.",
+		"Alla sala del trono, dove ogni discorso è troppo lungo. Che questo brindisi non lo sia.",
+	},
+	["sw.toast.w27.toast.004"] = {
+		"Alle cameriere dell'Old Town, che portano sei boccali e un rancore senza versare né gli uni né l'altro!",
+		"Un bicchiere per chi serve al Pig and Whistle: mani ferme in una sala che barcolla.",
+		"Ai tavernieri di Stormwind, che hanno sentito ogni bugia due volte e hanno versato per entrambe.",
+	},
+	["sw.toast.w27.toast.005"] = {
+		"Ai costruttori del Deeprun Tram: che la loro galleria non faccia mai acqua mentre ci sono dentro io.",
+		"Un boccale per la galleria del tram. Tieni a bada il mare ancora un po', da brava.",
+		"Bevete agli gnomi e ai nani che hanno scavato sotto il mare, e alle giunture: che restino chiuse, tutte.",
+	},
+	["sw.toast.w27.toast.006"] = {
+		"Alla casa d'aste: che venda le mie cianfrusaglie a peso d'oro e non se ne accorga mai!",
+		"Alla casa d'aste, dove una fibbia rotta è il tesoro di qualcuno, se il prezzo è abbastanza assurdo.",
+		"In alto i boccali, per gli impiegati della casa d'aste. Che perdano la mia offerta e trovino il mio guadagno.",
+	},
+	["sw.toast.w27.toast.007"] = {
+		"All'Alleanza, da Ironforge a Darnassus: un solo tavolo, tanti boccali.",
+		"Alzateli bene: a ogni stendardo dell'Alleanza, e agli amici che portano il nostro.",
+		"All'Alleanza! Birra dei nani, vino degli elfi, pane degli umani, ingegno degli gnomi, e tutto sullo stesso tavolo.",
+	},
+	["sw.toast.w27.toast.008"] = {
+		"A Stormwind, la mia casa e il mio focolare. Che resti in piedi, e non debba mai più essere coraggiosa.",
+		"A casa, amici. A Stormwind, a ogni sua pietra testarda.",
+		"Un bicchiere per questa città, che è la mia. Che i suoi focolari restino accesi a lungo.",
+	},
+	["sw.toast.w27.toast.009"] = {
+		"A re Varian, dovunque il mare lo tenga. Riempite il bicchiere e lasciatene un goccio per lui.",
+		"Uno per il re che non è mai arrivato al vertice di pace. Bevete piano: la città aspetta ancora.",
+		"Alla sedia vuota a Stormwind Keep, e alla speranza che non resti vuota.",
+	},
+	["sw.toast.w27.toast.010"] = {
+		"Agli habitué dello Slaughtered Lamb: che qualunque cosa teniate in quella cantina resti laggiù!",
+		"Un bicchiere per lo Slaughtered Lamb, l'unica taverna dove la cantina è sorvegliata meglio della birra.",
+		"Al Lamb. Clientela piacevole al piano di sopra, e di sotto... no, a quello di sotto non si brinda.",
+	},
+	["sw.travel.w27.stone.001"] = {
+		"rigira la pietra del ritorno nel palmo mentre un banditore è a metà dell'annuncio di una svendita, e sparisce prima del prezzo.",
+		"lascia Stormwind nel mezzo della frase di un banditore, con la parola «occasione» sospesa nell'aria dove stava.",
+		"lascia che il richiamo della pietra cominci proprio mentre un ambulante si sporge a fare un'offerta, e l'ambulante la finisce all'aria.",
+	},
+	["sw.travel.w27.stone.002"] = {
+		"Avevo un rame pronto per il mendicante all'angolo. Dovrà aspettare in tasca la prossima volta.",
+		"La moneta che volevo dare è ancora tra le dita mentre la città se ne va. Gliela devo.",
+		"Un debito di un rame con uno sconosciuto a un angolo di strada. Lo salderò quando la pietra mi riporterà da queste parti.",
+	},
+	["sw.travel.w27.stone.003"] = {
+		"svanisce davanti a un gatto addormentato; il gatto apre un occhio, giudica la faccenda indegna della sua attenzione e lo richiude.",
+		"si dissolve a un passo da un gattone sonnecchiante, che muove un orecchio e per il resto non degna la cosa di uno sguardo.",
+	},
+	["sw.travel.w27.stone.004"] = {
+		"L'ultima cosa che Stormwind mi regala è un odore: catrame fresco da un tetto, chissà dove. Poi solo il ronzio della pietra.",
+		"Catrame e pane al forno, i due odori della città che se la contendono. È questo che mi porto via.",
+		"Ricorderò questa partenza per il catrame dei conciatetti, figurarsi. La mente sceglie strani ricordi.",
+	},
+	["sw.travel.w27.stone.005"] = {
+		"Se qualcuno chiede, a Stormwind non ci sono mai {g:stato|stata}. Me ne sono {g:andato|andata} prima del conto.",
+		"Dite a chi tiene i conti che salderò più tardi.",
+		"Scusate. Ho un posto dove andare, e la pietra ha idee molto precise su quale.",
+	},
+	["sw.travel.w27.stone.006"] = {
+		"resta immobile a occhi chiusi mentre la gente si apre intorno come l'acqua intorno a un palo; e poi c'è solo il vuoto dove stava il palo.",
+		"è un punto fermo tra i passanti per il tempo che la pietra impiega; poi i passanti richiudono il varco, e nessuno si scosta più.",
+	},
+	["sw.travel.w27.stone.007"] = {
+		"Tutta questa pietra, cavata, trasportata e posata a mano, e una pietruzza nel palmo disfa l'intera città in un attimo.",
+		"Una città fatta di chissà quanti blocchi, e a portarmi fuori è un sasso nel pugno.",
+		"Strana aritmetica: tonnellate di muratura intorno a me, e a vincere è la pietra più leggera di Stormwind.",
+	},
+	["sw.travel.w27.stone.008"] = {
+		"lascia che la pietra del ritorno faccia il suo lavoro mentre, poco lontano, un bambino conta ad alta voce per nascondino, ed è ben {g:nascosto|nascosta} molto prima che la conta arrivi a dieci.",
+		"sparisce durante la conta di un nascondino: {g:vincitore|vincitrice} di un gioco a cui non ha mai partecipato.",
+		"se ne va mentre una vocina lì accanto conta ancora verso il dieci, più imprendibile di chiunque giochi.",
+	},
+	["sw.travel.w27.stone.009"] = {
+		"Tienimi il posto, Stormwind. Non starò via molto. Credo.",
+		"Qualcuno tenga il bollitore sul fuoco. Non per me: dico solo che è una buona abitudine.",
+		"Non perdete il filo, voi altri. Torno per il finale.",
+	},
+	["sw.travel.w27.stone.010"] = {
+		"Lasciare una capitale mi fa sempre l'effetto di uscire da una conversazione che tutti gli altri continuano a fare.",
+		"La città non si ferma perché io parta. Non si è fermata nemmeno quando sono {g:arrivato|arrivata}. Scopro che mi va bene così.",
+		"Migliaia di persone, e nessuna sentirà il vuoto dove stavo io. È una specie di libertà.",
+	},
+	["sw.travel.w27.stone.011"] = {
+		"lascia un bottegaio col resto in mano, teso verso nessuno; il bottegaio guarda le monete, alza le spalle e le rimette in cassa.",
+		"sparisce prima che un mercante abbia finito di contare il resto, e il mercante, dopo una pausa decorosa, se lo tiene.",
+		"chiude un acquisto, si volta per andarsene e se ne va parecchio più lontano di quanto il bottegaio si aspettasse.",
+	},
+	["sw.travel.w27.stone.012"] = {
+		"Ogni istante in questa città, una parola sbagliata mi separava dallo Stockade. La pietra del ritorno è la prima cosa di qui di cui mi sia {g:fidato|fidata} fino in fondo.",
+		"Via, prima che qualcuno guardi due volte. La parte difficile di Stormwind è camminarci; andarsene è facile.",
+		"Il cappuccio resta su fino all'ultimo istante. Poi la pietra mi porta via, e le guardie possono riprendersi la loro città.",
+	},
+	["sw.travel.w27.stone.013"] = {
+		"si spolvera la manica dalla polvere della strada, come se servisse, e poi la strada e la sua polvere sono altrove.",
+		"si raddrizza il colletto nel riflesso di una vetrina, {g:soddisfatto|soddisfatta}, un istante prima che nel vetro non ci sia più nessuno.",
+		"rimette a posto una cinghia allentata con gran cura, l'ultimo gesto ordinato della visita, e la pietra del ritorno lo chiude.",
+	},
+	["sw.travel.w27.stone.014"] = {
+		"Mi porterò dietro per ore il motivo che stava suonando un violinista di strada, e non ne sentirò mai la fine.",
+		"A metà del motivo di un violinista, e la città si spegne. Quella musica mi resterà in testa incompleta per ore.",
+		"Il violinista era appena arrivato alla parte bella. Dovrò tornare per sapere come va a finire.",
+	},
+	["sw.travel.w27.stone.015"] = {
+		"Io vado. Non lasciate che qualcuno mi prenda la panchina preferita.",
+		"Me ne vado. Stormwind, sei stata rumorosa e cara, e ti riprenderei quando vuoi.",
+		"Addio, città. Fai meno chiasso mentre non ci sono.",
+	},
 ]==])
