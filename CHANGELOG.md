@@ -45,7 +45,7 @@ intentions** and from 77,642 to **80,642 texts per language**. Ids are `ifo.<eve
 - **The gap after W26** (per language): soft and strict need met (gap **0**); random need 276,109, gap **198,964**
   (was 201,964, exactly 3,000 less). **69 waves** left. The next row of WAVES.md is now the small pools of the capital
   **Thunder Bluff** (1,256), Stormwind City (911) and Darnassus (699).
-- **Measured.** @@MEASURED@@
+- **Measured.** `run_tests` M2: pick 35.9 → **35.8** thousand Lua instructions (p95 61.5 → **61.5**) (reference 36.4, fails at 54.6); `bench_pool` (C0j): a pick on pools grown 16 times costs **35.9** against **35.5** on today's (**1.01** times; gate 1.25). `bench_scale`: memory 65.0 → 72.6 MB, pick 25.5 → 25.5 thousand instructions (p95 54.1); bytes per synthetic rule 1,710 → 1,222 at 10,000 rules, 1,267 → 1,258 at 50,000 (run-to-run noise on a shared machine). `bench_trial --long 20`, seeds 1-5, first exact repetition (mean) and repeated share, main → W26: orc **9.4** h and **1.2%**, troll **9.3** h and **1.6%**, human **11.4** h and **1.5%**, identical seed by seed (no route of the trial reaches Ironforge or Undercity).
 - **Tests:** counts: base intentions 33602, lines loaded 33609; README totals. No test needed a change of logic.
 
 ### Content wave W25: the capital Undercity, its thoughts and quest turn-ins, and the flights of Teldrassil and Tirisfal Glades (issue #138)
