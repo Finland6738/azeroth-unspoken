@@ -8,6 +8,38 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W28: the last small pools of Orgrimmar and Undercity, and the warrior (issue #138)
+
+The twenty-eighth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the last small pools of
+the **capital Orgrimmar** (164 texts) and **Undercity** (224 of 237), then the first class row, the **warrior** (2,586
+texts), conditions `zone` and `class`. **1,315 intentions, 2,974 texts per language**, fourteen parallel writer
+subagents (authors `ai-w28-<unit>`, Opus at medium effort), trimmed to each pool's need (7 third variants dropped),
+through the archive (drafts, `cli dups --state draft` with no exact or near duplicate, submit, sample, approve, export;
+round trip empty). Ids `org.|und.<event>.w28.<family>.NNN` and `cls.warrior.<event>.w28.<family>.NNN`. The addon goes
+from 34,716 to **36,031 intentions** and from 83,495 to **86,469 texts per language**.
+[Review sheet](docs/content/reviews/W28.md).
+
+- **Added: Orgrimmar**: the dialogue of guards, innkeepers, merchants, the wind rider master and trainers over 14 nodes
+  (164).
+- **Added: Undercity**: guard, innkeeper, merchant and trainer dialogue (123), dusk (20), dawn (8), jest, pray and
+  toast (20 each), reputation (13). **Left out:** `npcd_flightmaster_open` (13): the bat handler stands in Tirisfal
+  Glades, outside the Undercity zone, so the pool cannot fire (as Darnassus' in W27; the need model still asks for
+  both).
+- **Added: the warrior** (`base_classes`, 1,145 intentions): `muse` 1,859 in nine angles (stances and weapons, rage
+  and fatigue, armor and shields, the trainer and drills, scars and mending, honor and fear, the road and the front,
+  and each race's warrior tradition with a `race` condition, about 52 texts per race) and `battle` 727 in three
+  (the opening, holding the ground, the foe by creature type, strength and elite), every battle rule with a short
+  variant (ADR 0056). Lines that name or describe an ability carry its Classic trainer level as `levelMin` (plate 40,
+  two weapons 20, Berserker Stance 30...); no talent and no single weapon is assumed; body words a Forsaken lacks
+  carry `not = { race = "Scourge" }`.
+- **Gap after W28:** soft and strict 0; random gap **193,137** (was 196,111). **67 waves** left. The next row is the
+  rogue; the warrior's last 3,888 texts (mostly `battle`) come back in rows W06-W07.
+- **Measured.** M2 pick 35.5 thousand Lua instructions (p95 60.0; reference 36.4, gate 54.6). `bench_pool` 1x 34.2 / 16x 36.0 (1.05 times; gate 1.25).
+  `bench_scale`: memory W27 75.0 -> W28 76.0 MB, B/rule 10k 1,172 -> 1,175, 50k 1,254 -> 1,250; pick 25.5 -> 25.4
+  kinstr. `bench_trial --long 20` seeds 1-5: orc warrior first exact repetition **9.4 h -> 12.3 h**, repeated 1.2%
+  (unchanged); troll 9.3 h / 1.6% and human 11.9 h / 1.6% identical.
+- **Tests:** counts: base intentions 35988, lines loaded 35995, `base_classes` 4575; README totals. TestRelations draws 4,000 battle and victory picks (was 600) to find the companion lines in the mock warrior's grown battle pool.
+
 ### Content wave W27: the small pools of the capitals Thunder Bluff, Stormwind City and Darnassus (issue #138)
 
 The twenty-seventh content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the small pools of the

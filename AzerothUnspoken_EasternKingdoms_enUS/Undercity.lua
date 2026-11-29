@@ -7312,4 +7312,440 @@ AU:RegisterRegionalTexts("tirisfalglades", "enUS", "eastern_undercity", [==[
 		"The air near the lifts smells briefly of hot iron and split stone. One of the old towers up there took a strike, a guard mutters, as if it had it coming.",
 		"Something up in the ruins was hit; you can smell it even here, a clean burnt sharpness, and the guards at the lifts look at each other and say nothing.",
 	},
+	["und.dawn.w28.dawn.001"] = {
+		"watches a Deathguard patrol come back down the lifts at dawn, armor beaded with the damp of the Glades.",
+		"sees a returning patrol step off the lift at dawn and stand a moment, as if waiting for the city to know them again.",
+	},
+	["und.dawn.w28.dawn.002"] = {
+		"The innkeeper is sweeping up yesterday's crumbs. That's dawn, as far as this city can tell.",
+		"Somebody's sweeping the inn floor and stacking chairs on the tables. The living have finished with the tables; dawn, then.",
+	},
+	["und.dawn.w28.dawn.003"] = {
+		"Dawn up there. You can tell by how many people down here are suddenly in a hurry.",
+		"Dawn, I think. Everyone's walking faster.",
+	},
+	["und.dawn.w28.dawn.004"] = {
+		"spots fresh mud on the lift platforms at dawn, the first boots of the day bringing a little of the Glades down with them.",
+		"sees the first herbalists of the dawn come down with Tirisfal's soil still on their gloves.",
+	},
+	["und.dusk.w28.dusk.001"] = {
+		"hears an auctioneer call the last lots of the day, voice gone hoarse; dusk, then, somewhere above the ruins.",
+		"notices the auction board thinning as the day's last bids close. Dusk has reached the ruins overhead.",
+	},
+	["und.dusk.w28.dusk.002"] = {
+		"The living guests are drifting back toward the inn, mud on their boots and dusk on their shoulders. The dead don't change pace at all.",
+		"Tired faces coming down the lifts, travelers back from the Glades before dark. Dusk, up there.",
+	},
+	["und.dusk.w28.dusk.003"] = {
+		"hears the drill toward the War Quarter fall quiet; at dusk the trainers send the living recruits off and keep the dead ones at it.",
+		"notices the clatter of practice from the War Quarter thinning at dusk, until only a few tireless Forsaken are left at the posts.",
+	},
+	["und.dusk.w28.dusk.004"] = {
+		"Dusk, I'd say. The cheese seller just shut up shop on me.",
+		"Must be getting dark up top. The bank queue's vanished.",
+	},
+	["und.dusk.w28.dusk.005"] = {
+		"Night is falling over Tirisfal, I suppose. Down here the night shift looks just like the day shift, and both are awake.",
+		"Up there the dark is coming on. Down here it never left, so nobody has to get used to it.",
+	},
+	["und.dusk.w28.dusk.006"] = {
+		"notices the inn's tables filling as dusk settles on the world above: dice come out, cups go round, voices drop.",
+		"hears the inn grow louder by degrees, the living back from the roads at dusk and in no hurry to sleep.",
+	},
+	["und.dusk.w28.dusk.007"] = {
+		"At dusk the Forsaken patrols ride the lifts up in silence. Whatever walks the Glades at night, they mean to meet it first.",
+		"Dusk sends a file of Deathguard up toward the ruins, armor dull, steps even. The night above belongs to them.",
+	},
+	["und.dusk.w28.dusk.008"] = {
+		"Dusk already? The day went by without my noticing.",
+		"Is it dusk? Down here I'd never know if someone didn't tell me.",
+		"Somebody says it's dusk. I'll take their word for it.",
+	},
+	["und.dusk.w28.dusk.009"] = {
+		"sees the merchants who sell to the living lowering their prices at dusk, eager to be rid of the day's bread before it hardens.",
+		"hears a bread seller call out a dusk price, half of what it was, to anyone who still eats.",
+		"watches stale loaves go cheap at a stall near the bank, the closest thing to a sunset this city keeps.",
+	},
+	["und.jest.w28.jest.001"] = {
+		"The echo down here is wonderful. Say one nice thing and the city hears it three times.",
+		"Shout in these vaults and the echo answers. Most polite conversation I've had all week.",
+	},
+	["und.jest.w28.jest.002"] = {
+		"I asked a guard for directions and he said 'in a circle.' He wasn't wrong.",
+		"Directions in Undercity: go around. Then go around some more.",
+	},
+	["und.jest.w28.jest.003"] = {
+		"The apothecaries labeled a jar 'do not drink.' I find it touching that they think that's necessary.",
+		"Every bottle in the Apothecarium has a warning label. Some have two. One of them just says 'no.'",
+	},
+	["und.jest.w28.jest.004"] = {
+		"Even the rats down here look like they have somewhere important to be.",
+		"I saw a rat here walk past a whole cheese without stopping. Busy city.",
+	},
+	["und.jest.w28.jest.005"] = {
+		"The innkeeper said the rooms come with a view. Of the wall. It's a very nice wall.",
+		"Room with a view, I was promised. The view is stone. Excellent stone, to be fair.",
+	},
+	["und.jest.w28.jest.006"] = {
+		"Nobody in Undercity ever says 'over my dead body.' It's too easy a bet.",
+		"You don't threaten anyone here with 'over my dead body.' They just ask which part.",
+	},
+	["und.jest.w28.jest.007"] = {
+		"I tried haggling with a merchant down here. He has more patience than I have years.",
+		"Never haggle against someone with eternity on their side. You'll both still be there, and only one of you will mind.",
+	},
+	["und.jest.w28.jest.008"] = {
+		"The sewers here are part of the city. The city is also part of the sewers. Nobody agrees which came first.",
+		"Is this a city built in a sewer, or a sewer with a very ambitious city in it? Asking for a friend.",
+	},
+	["und.jest.w28.jest.009"] = {
+		"The queue at the bank is the only thing down here slower than the lifts.",
+		"I've stood in the bank queue so long the one ahead of me started telling me his life story. All of it. Both of them.",
+	},
+	["und.jest.w28.jest.010"] = {
+		"Every corridor down here was built by someone who never expected visitors. You can tell.",
+		"These corridors weren't made for guests. They were made for coffins, and coffins don't ask for signposts.",
+	},
+	["und.npcd_guard_bye.w28.gbye.001"] = {
+		"Go on, then. Keep to the walkways; the canal edges are slick.",
+		"That's all? Then mind the edges of the bridges. The railings, where there are any, aren't to be trusted.",
+	},
+	["und.npcd_guard_bye.w28.gbye.002"] = {
+		"Walk carefully. The city remembers who made trouble in it.",
+		"I'll be here. I'm always here. Try not to give me a reason to remember you.",
+	},
+	["und.npcd_guard_bye.w28.gbye.003"] = {
+		"Farewell. If you see anything strange, it's probably normal. If it's very strange, tell a guard.",
+		"Off with you. Anything odd, report it. Anything odder, run first, then report it.",
+	},
+	["und.npcd_guard_bye.w28.gbye.004"] = {
+		"Go. The Dark Lady keeps her city in order, and I keep my corner of it.",
+		"Leave in peace. Order holds here because people like me stand still for a very long time.",
+	},
+	["und.npcd_guard_bye.w28.gbye.005"] = {
+		"Don't linger on the abominations' route. They don't stop, and they don't apologize.",
+		"Clear the way when the big ones come through. They walk where they walk.",
+	},
+	["und.npcd_guard_bye.w28.gbye.006"] = {
+		"Safe travels up top. The Scarlet Crusade doesn't care whether you're coming or going.",
+		"Up the lifts and out, is it? Watch the roads of the Glades.",
+	},
+	["und.npcd_guard_bye.w28.gbye.007"] = {
+		"Mm. Off you go, then.",
+		"That's all I have for you. Go about your business.",
+	},
+	["und.npcd_guard_bye.w28.gbye.008"] = {
+		"Go well. The pact holds as long as everyone remembers their manners.",
+		"Walk where you like; the Horde is welcome here. Just keep your hands where the guards can see them.",
+	},
+	["und.npcd_guard_directions.w28.gdir.001"] = {
+		"The bank sits on the outer ring, in the Trade Quarter. Follow anyone carrying a full purse; they all end up there.",
+		"Bank? Outer ring, Trade Quarter. Walk with the crowd and you'll trip over it.",
+	},
+	["und.npcd_guard_directions.w28.gdir.002"] = {
+		"The auction house is in the Trade Quarter, near the bank. Bring patience; the bidders down here have plenty.",
+		"Auctions are held in the Trade Quarter. Ask anyone shouting a number; they'll point you on.",
+	},
+	["und.npcd_guard_directions.w28.gdir.003"] = {
+		"The inn is in the Trade Quarter. Beds for those who use them, a quiet corner for those who don't.",
+		"Need the inn? Trade Quarter, on the outer ring. The innkeeper keeps the lamps lit at all hours.",
+		"Rest? The inn, out on the Trade Quarter ring. Tell the keeper you'd like it quiet; everyone does.",
+	},
+	["und.npcd_guard_directions.w28.gdir.004"] = {
+		"Mages and warlocks keep to the Magic Quarter. If the air starts to taste of copper, you've arrived.",
+		"The Magic Quarter is down the corridors off the ring. Keep your hands off anything that hums.",
+	},
+	["und.npcd_guard_directions.w28.gdir.005"] = {
+		"The War Quarter, for steel and drill. Follow the sound of somebody being shouted at.",
+		"Warriors' trainers are in the War Quarter. You'll know it by the clatter long before you see a banner.",
+	},
+	["und.npcd_guard_directions.w28.gdir.006"] = {
+		"The Rogues' Quarter? Keep walking until you feel watched. Then walk a little further.",
+		"Rogues' Quarter. Count your coin before you go in, and once more when you come out.",
+	},
+	["und.npcd_guard_directions.w28.gdir.007"] = {
+		"The Apothecarium is where the Royal Apothecary Society works. Knock, wait, and don't sniff anything.",
+		"Alchemy and herbs? The Apothecarium. If something in there bubbles at you, step back; it isn't being friendly.",
+	},
+	["und.npcd_guard_directions.w28.gdir.008"] = {
+		"The Royal Quarter lies at the heart, where the Dark Lady holds court. Go with business, or don't go.",
+		"At the center is the Royal Quarter. The guards there are less chatty than I am, and I'm not chatty.",
+	},
+	["und.npcd_guard_directions.w28.gdir.009"] = {
+		"The way up is by the lifts. Wait for the platform to settle before you step on; people forget.",
+		"Lost your way? Walk the ring until you reach a lift. There are several, and none of them will judge you.",
+		"Zeppelins? Not down here. Take a lift up and look for the tower out in the Glades.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.001"] = {
+		"Leave your things if you like. Nothing much spoils in this cold, not even gossip.",
+		"Going out? The lamp by the door stays lit for whoever comes back.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.002"] = {
+		"Mind the lift on your way out; it gives a jolt near the top.",
+		"Careful going up. The platform always shudders before the last stretch.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.003"] = {
+		"Come back when the weariness catches up with you. Or before; I don't mind either way.",
+		"Rest well wherever you end up. If it isn't here, I'll forgive you.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.004"] = {
+		"Goodbye. I'll tell anyone who asks that I never saw you. Unless they pay better.",
+		"Farewell. Discretion comes with the room, at no extra charge.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.005"] = {
+		"Go carefully. I like the guests who come back; there are fewer of them than you'd think.",
+		"Mind yourself out there. A familiar face is rare enough down here to be worth keeping.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.006"] = {
+		"Go on, then. A chair by the wall will be free when you're back; it usually is.",
+		"Off you go. I'll keep the corner table for you; nobody else wants it anyway.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.007"] = {
+		"Leaving already? Some guests hurry, some don't. I've stopped guessing which is which.",
+		"In a hurry? Go, go. This inn has waited longer than this for less.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.008"] = {
+		"Farewell. Wipe your boots on the way back in; the sewer mud gets everywhere.",
+		"Take care. And if you come back smelling of the Apothecarium, use the side bench, not the bed.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.001"] = {
+		"A courier came down from the Glades and left without one of his gloves. It's sat on my counter three days; nobody claims it.",
+		"Someone left a single glove on the counter. Three days now. I'm starting to think the hand will come back for it.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.002"] = {
+		"The Deathguard sent a company down to rest. The quiet ones sit at the back and say nothing for hours.",
+		"Soldiers in from the Deathguard posts. They don't talk much about the Glades; they just sit.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.003"] = {
+		"Talk is the Apothecarium put out a call for rats. Big ones. Nobody's asked what for.",
+		"The apothecaries are buying rats again. My cellar has never been so popular.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.004"] = {
+		"A tauren lodged here last week and knocked his horns on every arch in the Trade Quarter. Polite about it, every time.",
+		"The tauren staying upstairs has stopped apologizing to the doorframes. They've come to an understanding.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.005"] = {
+		"Someone's been scratching marks on the lift posts. The guards say it's nothing. They've said so twice.",
+		"Fresh scratches on the lift uprights. Nothing to worry about, the guards swear. They walk past them more often all the same.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.006"] = {
+		"A cartload of embalming salts went missing between the bank and the Apothecarium. Short walk, to lose a cart on.",
+		"Somebody lost a whole crate of salts on its way to the apothecaries. Into a canal, they think. Nobody's going in to look.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.007"] = {
+		"Two priests argued at that table until the lamp burned out: whether a soul remembers the body it left. Nobody won.",
+		"Two priests of the Forgotten Shadow sat over one cup for hours, arguing about the soul. The cup stayed full.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.008"] = {
+		"The bat handlers say their animals have been restless. Bats always know something first, they say.",
+		"Word from the bat handlers: the beasts won't settle. When bats fret, they claim, something's coming.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.001"] = {
+		"Come again when the purse fills up. My stock changes; my prices are a matter of principle.",
+		"Return with more coin. I'll have new things, and the same smile.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.002"] = {
+		"A pleasure. Tell your friends, if you have any. Tell your enemies, if you don't.",
+		"Spread the word. Friends, rivals, whoever listens; coin spends the same from all of them.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.003"] = {
+		"Done and paid. Off you go before I start feeling generous.",
+		"A pleasure. Now go, before I talk you into something you don't need.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.004"] = {
+		"Mind the canal on the way out. Things dropped in there are gone for good.",
+		"Hold on to that as you cross the bridges. I don't sell twice what the sludge already took.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.005"] = {
+		"Use it well. I like to think the things I sell end up somewhere better than this stall.",
+		"Take good care of it. Most of what leaves this stall never comes back to tell me how it went.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.006"] = {
+		"The Dark Lady's peace on your road.",
+		"Walk under the Dark Lady's peace, and spend under mine.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.007"] = {
+		"Next time, bring a bag. I'm not lending crates.",
+		"You'll want a bigger pack, the way you buy. Next time, perhaps.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.008"] = {
+		"Go well. Tell them in Orgrimmar that Undercity trades fair.",
+		"Farewell, friend of the Horde. Our goods travel as far as the zeppelins do.",
+	},
+	["und.npcd_merchant_news.w28.mnews.001"] = {
+		"Linen's scarce. Half the cloth in Tirisfal goes straight to bandages.",
+		"Can't keep linen on the shelf. It gets torn up for bandages before it ever reaches me.",
+	},
+	["und.npcd_merchant_news.w28.mnews.002"] = {
+		"Prices at the auction house have gone mad this week. Someone's buying every herb in the city.",
+		"Somebody's cornering the herb trade. Peacebloom, the lot. The apothecaries are furious.",
+	},
+	["und.npcd_merchant_news.w28.mnews.003"] = {
+		"The zeppelin from Orgrimmar came in late with crates of hides. Good leather; it still smells of dust.",
+		"Hides in from Durotar on the last zeppelin. They still smell of the world outside, which down here is a selling point.",
+	},
+	["und.npcd_merchant_news.w28.mnews.004"] = {
+		"Word is the Deathguard want lamp oil by the barrel. That means long watches somewhere.",
+		"The Deathguard bought up all my lamp oil. When soldiers buy light, something is keeping them watchful.",
+		"Lamp oil's short. The Deathguard took a cartload up into the Glades, and nobody tells merchants why.",
+	},
+	["und.npcd_merchant_news.w28.mnews.005"] = {
+		"Goblin traders came down with the zeppelin and undercut half the ring. They were gone before anyone could complain.",
+		"The goblins were here, selling cheap. Now they've gone and we're all selling cheap. Thanks, goblins.",
+	},
+	["und.npcd_merchant_news.w28.mnews.006"] = {
+		"Candles are cheap this month; the chandlers made too many for a gathering that was called off.",
+		"Candles by the box, half price. Some gathering fell through and the chandlers are stuck with the lot.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.001"] = {
+		"Rope, hooks, a good lantern. Down here you need all three more often than you'd think.",
+		"Lantern hooks, chain, coils of tarred rope. Nothing pretty. Everything useful.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.002"] = {
+		"Vials, stoppers, mortars and pestles. The apothecaries buy wholesale; you may buy just the one.",
+		"Glassware, mostly. Flasks, vials, the stoppers that go with them. Everybody in this city is brewing something.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.003"] = {
+		"Food for the living, oils for the rest. I stock both and judge neither.",
+		"Bread and cheese on that side, salves and preserving oils on this one. Take whichever your body asks for.",
+		"Dried meat for those who eat, needle and gut for those who mend. Most customers want one or the other.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.004"] = {
+		"Cloth, thread, dyes in every shade of dark. Black is popular. So is a slightly different black.",
+		"Dyes? I have black, darker black, and a purple that's mostly black. Very fashionable down here.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.005"] = {
+		"Arrows, shot, a few blades with honest edges. Nothing fancy, but it all works.",
+		"Ammunition, whetstones, a rack of plain steel. Look all you like; touching costs nothing until it breaks.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.006"] = {
+		"Herbs, roots, a few things in jars I'd rather not name. All fresh, in their way.",
+		"Dried herbs on the left, pickled things on the right. Don't open the jars to sniff.",
+	},
+	["und.npcd_trainer_open.w28.topen.001"] = {
+		"Come in. Lessons first, questions after, excuses never.",
+		"My rules are short: listen, practice, and don't waste my time. Come in.",
+	},
+	["und.npcd_trainer_open.w28.topen.002"] = {
+		"Good, you came. The ones who stop coming are the ones who worry me.",
+		"Ah. There you are. Every visit is a small victory over laziness, mine as much as yours.",
+	},
+	["und.npcd_trainer_open.w28.topen.003"] = {
+		"Quietly, please. Learning wants a still room, and this city has plenty of those.",
+		"Lower your voice. The stone carries everything, and I'd rather it carried lessons.",
+	},
+	["und.npcd_trainer_open.w28.topen.004"] = {
+		"You're here and you're listening. That's half the work already.",
+		"Eyes on me. Half of learning is showing up, and the other half is not leaving.",
+	},
+	["und.npcd_trainer_open.w28.topen.005"] = {
+		"Let's see how much of the last lesson stayed with you. Then we'll add to it.",
+		"Before anything new, tell me what you remember. Memory is the first tool, and the cheapest.",
+	},
+	["und.npcd_trainer_open.w28.topen.006"] = {
+		"The Dark Lady wants her city full of people who know their trade. So: let us begin.",
+		"In this city we teach without chains, and we expect skill to be used the same way. Begin.",
+		"Will and practice: that is all I can give you. The rest is yours to carry.",
+	},
+	["und.pray.w28.pray.001"] = {
+		"Whatever keeps watch in the deep places: let the stone hold above this city, and the lamps outlast the dark.",
+		"Quiet powers under the earth, keep the vaults standing a while longer.",
+	},
+	["und.pray.w28.pray.002"] = {
+		"For the ones who lay in these crypts before the city came: may they forgive the noise above them.",
+		"Old dead of these vaults, the ones who never woke: sleep on. The new tenants mean no harm.",
+	},
+	["und.pray.w28.pray.003"] = {
+		"Whatever listens in the dark: give me a clear mind and a free will, and let no one take either.",
+		"Dark that hears, keep my thoughts my own. That is all I ask of any power.",
+		"Let my will stay mine. If anything hears that, it can have my thanks; nothing else.",
+	},
+	["und.pray.w28.pray.004"] = {
+		"For the kingdom that stood above these cellars, and the people who never saw it fall: peace.",
+		"Peace to the Lordaeron that was. Whatever hears the prayers of ruins, hear this one.",
+	},
+	["und.pray.w28.pray.005"] = {
+		"Quiet dead, keep watch on the roads above while I walk them.",
+		"You who rest, watch over the living and the walking dead alike. I'll take whatever share is mine.",
+	},
+	["und.pray.w28.pray.006"] = {
+		"Deep places, older than any king: let what is buried stay buried, unless it chooses to rise free.",
+		"Old stone, older dark: let nothing wake here that is not its own master.",
+	},
+	["und.pray.w28.pray.007"] = {
+		"Forgotten Shadow, the priests say you heard us when nothing else would. Hear me now, a little.",
+		"Shadow that remembers the forgotten, keep the chains I once wore far from me.",
+	},
+	["und.pray.w28.pray.008"] = {
+		"Spirits, ancestors, whoever hears a living voice this far underground: walk me back up to the world above.",
+		"Ancestors, this is far from your lands. If you can hear me under all this stone, stay close.",
+	},
+	["und.pray.w28.pray.009"] = {
+		"For whoever walks these rings alone: may someone stop and speak to them.",
+		"Let no one in this city go unspoken to. That's my whole prayer.",
+		"Whatever hears small prayers: send the lonely ones down here a little company.",
+	},
+	["und.reputation_change.w28.standing.001"] = {
+		"straightens a little while walking the ring; somewhere, a name has been written a shade more kindly.",
+		"walks on with the faint lightness of someone whose standing has risen, though the stone around {g:him|her} gives no sign of noticing.",
+	},
+	["und.reputation_change.w28.standing.002"] = {
+		"Trust, in a city of the dead, is slow and dry and worth more than coin. I have a little more of it now.",
+		"Somebody thinks better of me now. Here, where nobody hurries to think anything, that counts.",
+	},
+	["und.reputation_change.w28.standing.003"] = {
+		"Higher in someone's books. Down here, that's practically a parade.",
+		"Someone down here likes me a little more. I'll try not to let it go to my head.",
+	},
+	["und.reputation_change.w28.standing.004"] = {
+		"My name carries some weight under these vaults now. I'll carry it carefully; they remember everything here.",
+		"Held in high regard, they'd say. A city that keeps its grudges this long, it seems, keeps its debts of gratitude as well.",
+	},
+	["und.reputation_change.w28.standing.005"] = {
+		"Someone has marked my name down a little. In a city that forgets nothing, I'd better remember too.",
+		"A cooler regard, somewhere. The vaults don't change, but I feel the chill of it all the same.",
+	},
+	["und.reputation_change.w28.standing.006"] = {
+		"walks a little more carefully along the ring, a lost standing somewhere behind {g:him|her} like a dropped coin.",
+		"lowers {g:his|her} eyes as two guards pass, aware that somebody, somewhere, now thinks a little less of {g:him|her}.",
+		"pauses on a bridge and sets {g:his|her} jaw. Some favor has been spent, and the city keeps careful accounts.",
+	},
+	["und.toast.w28.toast.001"] = {
+		"Lamps of Undercity, this one's for you: not once have you asked to be put out.",
+		"Raise one for the lamps down here. Tireless, every one.",
+		"Here's to the lamplighters, wherever they hide. I've never seen one, and the lamps are always lit.",
+	},
+	["und.toast.w28.toast.002"] = {
+		"To the guards on the lifts: may the chains hold and the chatter stay short.",
+		"Here's to whoever greases the lift chains. Nobody thanks them, and everyone owes them.",
+	},
+	["und.toast.w28.toast.003"] = {
+		"To free will! Drink it while you have it, and keep the cup.",
+		"A toast to choosing for oneself. Whatever is in the cup, at least I picked it.",
+	},
+	["und.toast.w28.toast.004"] = {
+		"Drink to the apothecaries, and to whatever they put in this. May it be only ale.",
+		"Cheers, Apothecarium. This cup is perfectly ordinary, I'm sure. Nearly sure.",
+	},
+	["und.toast.w28.toast.005"] = {
+		"To the bridges over the canals. May nobody cross them after this cup.",
+		"Drink up, but mind the canal on the way back. The sludge takes no apologies.",
+	},
+	["und.toast.w28.toast.006"] = {
+		"To Lordaeron above, and to what endures below it.",
+		"One cup for the kingdom that fell, and one for the city that would not.",
+	},
+	["und.toast.w28.toast.007"] = {
+		"To us, who came back without being asked and stayed without permission.",
+		"Raise them, dead friends: they gave up on us once, and look at us now, drinking.",
+	},
+	["und.toast.w28.toast.008"] = {
+		"To the pact that brought us here. May it hold, and may the ale down here improve.",
+		"Lift it for the Horde's strangest corner. Cold, quiet, and on our side.",
+	},
+	["und.toast.w28.toast.009"] = {
+		"Cups up for the innkeeper, who never asks what a guest is, only what a guest will have.",
+		"Here's to a host who serves the living and the dead from the same barrel.",
+		"A cup for the keeper of this inn. No questions, cold drinks, fair measures.",
+	},
 ]==])

@@ -7312,4 +7312,440 @@ AU:RegisterRegionalTexts("tirisfalglades", "itIT", "eastern_undercity", [==[
 		"Vicino agli ascensori l'aria sa per un attimo di ferro rovente e pietra spaccata. Una delle vecchie torri lassù è stata colpita, borbotta una guardia, come se se lo fosse meritato.",
 		"Lassù fra le rovine è stato colpito qualcosa: lo si sente persino qui, un bruciato netto e pungente, e le guardie degli ascensori si guardano senza dire niente.",
 	},
+	["und.dawn.w28.dawn.001"] = {
+		"guarda una pattuglia della Deathguard tornare giù dagli ascensori all'alba, con le armature imperlate dell'umido di Tirisfal.",
+		"vede una pattuglia di ritorno scendere dall'ascensore all'alba e fermarsi un attimo, come se aspettasse che la città la riconoscesse.",
+	},
+	["und.dawn.w28.dawn.002"] = {
+		"L'oste spazza via le briciole di ieri. Questa è l'alba, per quel che la città ne sa.",
+		"Qualcuno spazza il pavimento della locanda e mette le sedie sui tavoli. I vivi hanno finito con i tavoli: è l'alba, dunque.",
+	},
+	["und.dawn.w28.dawn.003"] = {
+		"Lassù è l'alba. Si capisce da quanta gente quaggiù ha improvvisamente fretta.",
+		"L'alba, credo. Camminano tutti più svelti.",
+	},
+	["und.dawn.w28.dawn.004"] = {
+		"nota fango fresco sulle piattaforme degli ascensori all'alba: i primi stivali della giornata si portano giù un po' di Tirisfal.",
+		"vede scendere all'alba i primi erboristi, con la terra di Tirisfal ancora sui guanti.",
+	},
+	["und.dusk.w28.dusk.001"] = {
+		"sente un banditore chiamare gli ultimi lotti della giornata, con la voce ormai roca: dev'essere il crepuscolo, lassù sopra le rovine.",
+		"nota la bacheca delle aste che si svuota mentre si chiudono le ultime offerte del giorno. Sopra le rovine è arrivato il crepuscolo.",
+	},
+	["und.dusk.w28.dusk.002"] = {
+		"Gli ospiti vivi tornano verso la locanda, fango sugli stivali e il crepuscolo sulle spalle. I morti non cambiano passo per niente.",
+		"Facce stanche scendono dagli ascensori: viaggiatori tornati da Tirisfal prima del buio. Lassù è il crepuscolo.",
+	},
+	["und.dusk.w28.dusk.003"] = {
+		"sente tacere l'addestramento verso il War Quarter: al crepuscolo gli addestratori congedano le reclute vive e tengono al lavoro quelle morte.",
+		"si accorge che al crepuscolo il fracasso degli esercizi dal War Quarter si dirada, finché ai pali restano solo pochi Reietti instancabili.",
+	},
+	["und.dusk.w28.dusk.004"] = {
+		"Direi che è il crepuscolo. Il venditore di formaggi mi ha appena chiuso bottega in faccia.",
+		"Lassù deve farsi buio. La coda alla banca è sparita.",
+	},
+	["und.dusk.w28.dusk.005"] = {
+		"Su Tirisfal sta calando la notte, immagino. Quaggiù il turno di notte è identico a quello di giorno, e sono svegli tutti e due.",
+		"Lassù arriva il buio. Quaggiù non se n'è mai andato, così nessuno deve abituarcisi.",
+	},
+	["und.dusk.w28.dusk.006"] = {
+		"nota i tavoli della locanda riempirsi mentre il crepuscolo scende sul mondo di sopra: escono i dadi, girano le coppe, le voci si abbassano.",
+		"sente la locanda farsi più rumorosa a poco a poco: i vivi sono tornati dalle strade al crepuscolo e non hanno fretta di dormire.",
+	},
+	["und.dusk.w28.dusk.007"] = {
+		"Al crepuscolo le pattuglie dei Reietti salgono con gli ascensori in silenzio. Qualunque cosa giri per Tirisfal di notte, vogliono incontrarla per prime.",
+		"Il crepuscolo manda una fila di Deathguard su verso le rovine, armature opache, passi regolari. La notte di sopra è loro.",
+	},
+	["und.dusk.w28.dusk.008"] = {
+		"Già il crepuscolo? La giornata è volata senza che me ne accorgessi.",
+		"È già sera? Quaggiù non lo saprei mai, se qualcuno non me lo dicesse.",
+		"Qualcuno dice che è il crepuscolo. Mi fido sulla parola.",
+	},
+	["und.dusk.w28.dusk.009"] = {
+		"nota i mercanti che vendono ai vivi abbassare i prezzi al crepuscolo, per liberarsi del pane prima che indurisca.",
+		"sente un venditore di pane gridare il prezzo del crepuscolo, la metà di prima, a chiunque mangi ancora.",
+		"guarda le pagnotte del giorno andare via per poco a un banco vicino alla banca: la cosa più simile a un tramonto che questa città conosca.",
+	},
+	["und.jest.w28.jest.001"] = {
+		"L'eco quaggiù è meravigliosa. Dici una cosa gentile e la città la sente tre volte.",
+		"Grida sotto queste volte e l'eco ti risponde. La conversazione più educata che ho avuto in tutta la settimana.",
+	},
+	["und.jest.w28.jest.002"] = {
+		"Ho chiesto indicazioni a una guardia e mi ha detto: 'in tondo'. Non aveva torto.",
+		"Indicazioni per Undercity: gira intorno. Poi gira ancora un po'.",
+	},
+	["und.jest.w28.jest.003"] = {
+		"Gli speziali hanno scritto 'non bere' su un barattolo. Trovo commovente che pensino ce ne sia bisogno.",
+		"All'Apothecarium ogni bottiglia ha un'etichetta di avvertimento. Certe ne hanno due. Una dice soltanto: 'no'.",
+	},
+	["und.jest.w28.jest.004"] = {
+		"Pure i topi, quaggiù, hanno l'aria di dover andare da qualche parte di importante.",
+		"Ho visto un topo passare davanti a un formaggio intero senza fermarsi. Città indaffarata.",
+	},
+	["und.jest.w28.jest.005"] = {
+		"L'oste ha detto che le stanze hanno vista. Sul muro. È un muro molto bello, va detto.",
+		"Stanza con vista, mi avevano promesso. La vista è sulla pietra. Ottima pietra, per carità.",
+	},
+	["und.jest.w28.jest.006"] = {
+		"A Undercity nessuno dice mai 'sul mio cadavere'. Sarebbe una scommessa troppo facile.",
+		"Qui non minacci nessuno con 'sul mio cadavere'. Ti chiedono solo quale pezzo.",
+	},
+	["und.jest.w28.jest.007"] = {
+		"Ho provato a mercanteggiare con un venditore quaggiù. Ha più pazienza di quanti anni ho io.",
+		"Non contrattare mai con chi ha l'eternità dalla sua. Restereste lì tutti e due, ma solo a uno dei due darebbe fastidio.",
+	},
+	["und.jest.w28.jest.008"] = {
+		"Le fogne qui fanno parte della città. E la città fa parte delle fogne. Su cosa sia venuto prima nessuno è d'accordo.",
+		"È una città costruita in una fogna, o una fogna con dentro una città molto ambiziosa? Chiedo per un amico.",
+	},
+	["und.jest.w28.jest.009"] = {
+		"La coda alla banca è l'unica cosa quaggiù più lenta degli ascensori.",
+		"Sono in coda alla banca da così tanto che quello davanti a me ha cominciato a raccontarmi la sua vita. Tutta. Anzi, tutte e due.",
+	},
+	["und.jest.w28.jest.010"] = {
+		"Ogni corridoio quaggiù l'ha costruito qualcuno che non si aspettava visite. Si vede.",
+		"Questi corridoi non sono fatti per gli ospiti. Sono fatti per le bare, e le bare non chiedono cartelli.",
+	},
+	["und.npcd_guard_bye.w28.gbye.001"] = {
+		"Va' pure. Resta sulle passerelle: i bordi dei canali sono viscidi.",
+		"Tutto qui? Allora occhio ai bordi dei ponti. Le ringhiere, dove ci sono, non sono da fidarsi.",
+	},
+	["und.npcd_guard_bye.w28.gbye.002"] = {
+		"Cammina con giudizio. La città si ricorda di chi ci ha fatto confusione.",
+		"Io resto qui. Resto sempre qui. Cerca di non darmi un motivo per ricordarmi di te.",
+	},
+	["und.npcd_guard_bye.w28.gbye.003"] = {
+		"Addio. Se vedi qualcosa di strano, probabilmente è normale. Se è molto strano, avvisa una guardia.",
+		"Vai, vai. Qualcosa di insolito: segnalalo. Qualcosa di più insolito ancora: scappa, e poi segnalalo.",
+	},
+	["und.npcd_guard_bye.w28.gbye.004"] = {
+		"Va'. La Dama Oscura tiene in ordine la sua città, e io il mio angolo.",
+		"Vai in pace. Qui l'ordine regge perché quelli come me restano fermi molto, molto a lungo.",
+	},
+	["und.npcd_guard_bye.w28.gbye.005"] = {
+		"Non fermarti lungo il giro degli abomini. Non si fermano, e non chiedono scusa.",
+		"Fatti da parte quando passano quelli grossi. Vanno dove vanno, e basta.",
+	},
+	["und.npcd_guard_bye.w28.gbye.006"] = {
+		"Buon viaggio, là sopra. Alla Scarlet Crusade non importa se arrivi o te ne vai.",
+		"Su per gli ascensori e fuori, eh? Tieni d'occhio le strade di Tirisfal.",
+	},
+	["und.npcd_guard_bye.w28.gbye.007"] = {
+		"Mh. Vai pure, allora.",
+		"È tutto quello che ho da dirti. Torna alle tue faccende.",
+	},
+	["und.npcd_guard_bye.w28.gbye.008"] = {
+		"Buon cammino. Il patto regge finché ognuno si ricorda le buone maniere.",
+		"Gira pure come vuoi: l'Orda qui è di casa. Solo, tieni le mani dove le guardie possano vederle.",
+	},
+	["und.npcd_guard_directions.w28.gdir.001"] = {
+		"La banca sta sull'anello esterno, nel Trade Quarter. Va' dietro a chiunque abbia la borsa piena: finiscono tutti lì.",
+		"La banca? Anello esterno, Trade Quarter. Segui la folla e ci inciampi dentro.",
+	},
+	["und.npcd_guard_directions.w28.gdir.002"] = {
+		"La casa d'aste è nel Trade Quarter, vicino alla banca. Porta pazienza: chi fa offerte quaggiù ne ha da vendere.",
+		"Le aste si tengono nel Trade Quarter. Chiedi a chiunque stia gridando una cifra: ti indicherà la strada.",
+	},
+	["und.npcd_guard_directions.w28.gdir.003"] = {
+		"La locanda è nel Trade Quarter. Letti per chi li usa, un angolo tranquillo per chi no.",
+		"Ti serve la locanda? Trade Quarter, sull'anello esterno. L'oste tiene le lanterne accese a ogni ora.",
+		"Riposo? La locanda, sull'anello del Trade Quarter. Di' all'oste che lo vuoi tranquillo: lo chiedono tutti.",
+	},
+	["und.npcd_guard_directions.w28.gdir.004"] = {
+		"Maghi e stregoni stanno nel Magic Quarter. Quando l'aria comincia a sapere di rame, ci sei.",
+		"Il Magic Quarter è in fondo ai corridoi che partono dall'anello. Giù le mani da tutto quello che ronza.",
+	},
+	["und.npcd_guard_directions.w28.gdir.005"] = {
+		"Il War Quarter, per l'acciaio e l'addestramento. Segui il rumore di qualcuno che si prende una sgridata.",
+		"Gli addestratori dei guerrieri stanno nel War Quarter. Lo riconosci dal fracasso, molto prima che dalle insegne.",
+	},
+	["und.npcd_guard_directions.w28.gdir.006"] = {
+		"Il Rogues' Quarter? Cammina finché non hai la sensazione che qualcuno ti guardi. Poi cammina ancora un po'.",
+		"Il Rogues' Quarter. Conta le monete prima di entrarci, e contale di nuovo quando ne esci.",
+	},
+	["und.npcd_guard_directions.w28.gdir.007"] = {
+		"L'Apothecarium è dove lavora la Royal Apothecary Society. Bussa, aspetta, e non annusare niente.",
+		"Alchimia ed erbe? L'Apothecarium. Se qualcosa là dentro ti gorgoglia contro, fa' un passo indietro: non ti sta facendo le feste.",
+	},
+	["und.npcd_guard_directions.w28.gdir.008"] = {
+		"Il Royal Quarter è nel cuore della città, dove la Dama Oscura tiene corte. Vacci per affari, o non andarci.",
+		"Al centro c'è il Royal Quarter. Le guardie lì parlano meno di me, e io non parlo molto.",
+	},
+	["und.npcd_guard_directions.w28.gdir.009"] = {
+		"Per salire ci sono gli ascensori. Aspetta che la piattaforma si fermi del tutto prima di salirci: c'è chi se ne dimentica.",
+		"Hai perso la strada? Segui l'anello finché non trovi un ascensore. Ce ne sono diversi, e nessuno ti giudicherà.",
+		"Gli zeppelin? Non quaggiù. Prendi un ascensore, sali, e cerca la torre fuori, a Tirisfal.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.001"] = {
+		"Lascia pure qui la tua roba, se vuoi. Con questo freddo non si guasta niente, nemmeno i pettegolezzi.",
+		"Esci? La lanterna vicino alla porta resta accesa per chi torna.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.002"] = {
+		"Attenzione all'ascensore, uscendo: verso la cima dà uno scossone.",
+		"Occhio, salendo. La piattaforma trema sempre prima dell'ultimo tratto.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.003"] = {
+		"Torna quando la stanchezza si fa sentire. O anche prima: per me è lo stesso.",
+		"Riposa bene, ovunque tu finisca. Se non è qui, ti perdono.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.004"] = {
+		"Arrivederci. A chi chiede, dirò che non ti ho mai visto. A meno che non paghi meglio.",
+		"Addio. La discrezione è compresa nella stanza, senza sovrapprezzo.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.005"] = {
+		"Va' con prudenza. Gli ospiti che tornano mi piacciono: sono meno di quanto credi.",
+		"Abbi cura di te, là fuori. Quaggiù una faccia nota è abbastanza rara da meritare di tenersela.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.006"] = {
+		"Vai, allora. Quando torni ci sarà una sedia libera contro il muro: di solito c'è.",
+		"Vai pure. Ti tengo il tavolo d'angolo; tanto non lo vuole nessuno.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.007"] = {
+		"Già via? Certi ospiti hanno fretta, altri no. Ho smesso di indovinare chi è chi.",
+		"Hai fretta? Vai, vai. Questa locanda ha aspettato più a lungo per molto meno.",
+	},
+	["und.npcd_innkeeper_bye.w28.ibye.008"] = {
+		"Addio. Pulisciti gli stivali quando rientri: il fango delle fogne arriva dappertutto.",
+		"Statti bene. E se torni con addosso l'odore dell'Apothecarium, la panca di lato, non il letto.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.001"] = {
+		"Un corriere è sceso da Tirisfal e se n'è andato senza un guanto. Sta sul mio bancone da tre giorni: nessuno lo reclama.",
+		"Qualcuno ha lasciato un guanto solo sul bancone. Sono tre giorni. Comincio a pensare che la mano tornerà a prenderselo.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.002"] = {
+		"La Deathguard ha mandato giù una compagnia a riposare. I più silenziosi siedono in fondo e non dicono niente per ore.",
+		"Sono arrivati soldati dai presidi della Deathguard. Di Tirisfal parlano poco: se ne stanno seduti, e basta.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.003"] = {
+		"Si dice che l'Apothecarium cerchi topi. Grossi. Nessuno ha chiesto a cosa servano.",
+		"Gli speziali comprano topi un'altra volta. La mia cantina non è mai stata così frequentata.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.004"] = {
+		"La settimana scorsa ho avuto un tauren che ha sbattuto le corna contro ogni arco del Trade Quarter. Ogni volta chiedeva scusa.",
+		"Il tauren che alloggia di sopra ha smesso di chiedere scusa agli stipiti. Sono arrivati a un accordo.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.005"] = {
+		"Qualcuno incide segni sui pali degli ascensori. Le guardie dicono che non è niente. L'hanno detto due volte.",
+		"Ci sono graffi nuovi sui montanti degli ascensori. Niente di che, giurano le guardie. Ma intanto ci passano più spesso.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.006"] = {
+		"Un carico di sali per l'imbalsamazione è sparito tra la banca e l'Apothecarium. Un tragitto corto, per perderci un carro.",
+		"Qualcuno ha perso un'intera cassa di sali diretta agli speziali. In un canale, pare. Nessuno ci entrerà a cercarla.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.007"] = {
+		"Due sacerdoti hanno discusso a quel tavolo finché la lampada non si è spenta: se un'anima si ricorda il corpo che ha lasciato. Non ha vinto nessuno.",
+		"Due sacerdoti dell'Ombra Dimenticata sono rimasti ore su una sola coppa, a discutere dell'anima. La coppa è rimasta piena.",
+	},
+	["und.npcd_innkeeper_news.w28.inews.008"] = {
+		"I custodi dei pipistrelli dicono che le bestie sono irrequiete. I pipistrelli, sostengono, sanno sempre le cose per primi.",
+		"Dicono i custodi dei pipistrelli che le bestie non trovano pace. Quando i pipistrelli si agitano, giurano, sta arrivando qualcosa.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.001"] = {
+		"Torna quando la borsa si riempie. La merce cambia; i miei prezzi sono una questione di principio.",
+		"Ripassa con più monete. Avrò cose nuove, e lo stesso sorriso.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.002"] = {
+		"Un piacere. Dillo ai tuoi amici, se ne hai. Se non ne hai, dillo ai nemici.",
+		"Spargi la voce. Amici, rivali, chiunque ascolti: le monete valgono uguale da chiunque arrivino.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.003"] = {
+		"Fatto e pagato. Vai, prima che mi venga un attacco di generosità.",
+		"È stato un piacere. Ora va', prima che ti convinca a prendere qualcosa che non ti serve.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.004"] = {
+		"Occhio al canale, uscendo. Quello che ci cade dentro non torna più.",
+		"Tienilo stretto quando attraversi i ponti. Non vendo due volte quello che la melma si è già presa.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.005"] = {
+		"Usalo bene. Mi piace pensare che quello che vendo finisca in un posto migliore di questo banco.",
+		"Trattalo bene. Quasi niente di ciò che esce da questo banco torna a raccontarmi com'è andata.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.006"] = {
+		"La pace della Dama Oscura sulla tua strada.",
+		"Cammina nella pace della Dama Oscura, e spendi nella mia.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.007"] = {
+		"La prossima volta porta una sacca. Le casse non le presto.",
+		"Con il ritmo con cui compri, ti servirà uno zaino più grande. Alla prossima, magari.",
+	},
+	["und.npcd_merchant_bye.w28.mbye.008"] = {
+		"Statti bene. Di' a Orgrimmar che a Undercity si commercia onestamente.",
+		"Addio. Le nostre merci arrivano fin dove arrivano gli zeppelin, e l'Orda lo sa.",
+	},
+	["und.npcd_merchant_news.w28.mnews.001"] = {
+		"Il lino scarseggia: metà della stoffa di Tirisfal finisce dritta in bende.",
+		"Il lino non resta sugli scaffali. Viene strappato per farne bende prima ancora di arrivare da me.",
+	},
+	["und.npcd_merchant_news.w28.mnews.002"] = {
+		"All'asta i prezzi sono impazziti, questa settimana. Qualcuno compra ogni erba della città.",
+		"Qualcuno sta facendo incetta di erbe. Tutto quanto, fino all'ultimo stelo. Gli speziali sono furiosi.",
+	},
+	["und.npcd_merchant_news.w28.mnews.003"] = {
+		"Lo zeppelin da Orgrimmar è arrivato in ritardo con casse di pelli. Buon cuoio: sa ancora di polvere.",
+		"Pelli da Durotar, con l'ultimo zeppelin. Sanno ancora di aria aperta, che quaggiù è un buon argomento di vendita.",
+	},
+	["und.npcd_merchant_news.w28.mnews.004"] = {
+		"Si dice che la Deathguard voglia olio per lampade a barili. Vuol dire turni lunghi, da qualche parte.",
+		"La Deathguard si è presa tutto il mio olio per lampade. Quando i soldati comprano luce, c'è qualcosa che li tiene all'erta.",
+		"Manca l'olio per le lampade. La Deathguard ne ha portato un carro su a Tirisfal, e ai mercanti nessuno spiega perché.",
+	},
+	["und.npcd_merchant_news.w28.mnews.005"] = {
+		"Dei mercanti goblin sono scesi con lo zeppelin e hanno abbassato i prezzi a mezzo anello. Se ne sono andati prima che qualcuno potesse lamentarsi.",
+		"Sono passati i goblin, a vendere sottocosto. Ora se ne sono andati e vendiamo tutti sottocosto. Grazie, goblin.",
+	},
+	["und.npcd_merchant_news.w28.mnews.006"] = {
+		"Le candele costano poco, questo mese: i candelai ne hanno fatte troppe per un raduno poi annullato.",
+		"Candele a scatole, a metà prezzo. Un raduno è saltato e i candelai sono rimasti con tutta la merce.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.001"] = {
+		"Corda, ganci, una buona lanterna. Quaggiù servono tutte e tre più spesso di quanto pensi.",
+		"Ganci per lanterne, catene, rotoli di corda catramata. Niente di bello. Tutto utile.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.002"] = {
+		"Fiale, tappi, mortai e pestelli. Gli speziali comprano all'ingrosso; tu puoi prenderne anche uno solo.",
+		"Soprattutto vetreria. Fiasche, fiale, e i tappi giusti. In questa città tutti stanno distillando qualcosa.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.003"] = {
+		"Cibo per i vivi, oli per gli altri. Tengo tutt'e due, e non giudico nessuno.",
+		"Pane e formaggio da quella parte, unguenti e oli conservanti da questa. Prendi quello che il tuo corpo chiede.",
+		"Carne secca per chi mangia, ago e budello per chi si ricuce. Quasi tutti vogliono l'una o l'altra cosa.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.004"] = {
+		"Stoffa, filo, tinture in ogni sfumatura di scuro. Il nero va molto. Anche un nero leggermente diverso.",
+		"Tinture? Ho il nero, il nero più scuro, e un viola che è quasi nero. Quaggiù vanno di moda.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.005"] = {
+		"Frecce, pallottole, qualche lama dal filo onesto. Niente di elegante, ma funziona tutto.",
+		"Munizioni, pietre per affilare, una rastrelliera di acciaio semplice. Guarda quanto vuoi: toccare non costa niente, finché non si rompe.",
+	},
+	["und.npcd_merchant_wares.w28.mwares.006"] = {
+		"Erbe, radici, qualche cosa in barattolo che preferisco non nominare. Tutto fresco, a modo suo.",
+		"Erbe secche a sinistra, roba sotto aceto a destra. I barattoli non si aprono per annusare.",
+	},
+	["und.npcd_trainer_open.w28.topen.001"] = {
+		"Entra. Prima le lezioni, poi le domande, le scuse mai.",
+		"Le mie regole sono poche: ascolta, esercitati, e non farmi perdere tempo. Entra pure.",
+	},
+	["und.npcd_trainer_open.w28.topen.002"] = {
+		"Bene, sei qui. Sono quelli che smettono di venire a preoccuparmi.",
+		"Ah. Eccoti. Ogni visita è una piccola vittoria sulla pigrizia: la mia quanto la tua.",
+	},
+	["und.npcd_trainer_open.w28.topen.003"] = {
+		"Piano, per favore. Per imparare serve una stanza silenziosa, e questa città ne ha in abbondanza.",
+		"Abbassa la voce. La pietra porta lontano ogni suono, e preferisco che porti le lezioni.",
+	},
+	["und.npcd_trainer_open.w28.topen.004"] = {
+		"Sei qui e mi ascolti. È già metà del lavoro.",
+		"Guarda me. Imparare è per metà presentarsi e per l'altra metà non andarsene.",
+	},
+	["und.npcd_trainer_open.w28.topen.005"] = {
+		"Vediamo quanto ti è rimasto dell'ultima lezione. Poi ci aggiungiamo qualcosa.",
+		"Prima di cose nuove, dimmi cosa ricordi. La memoria è il primo attrezzo, e il più economico.",
+	},
+	["und.npcd_trainer_open.w28.topen.006"] = {
+		"La Dama Oscura vuole la sua città piena di gente che conosce il proprio mestiere. Dunque: cominciamo.",
+		"In questa città si insegna senza catene, e ci si aspetta che il sapere si usi allo stesso modo. Cominciamo.",
+		"Volontà ed esercizio: è tutto ciò che posso darti. Il resto tocca a te portarlo.",
+	},
+	["und.pray.w28.pray.001"] = {
+		"Qualunque cosa vegli nei luoghi profondi: che la pietra regga sopra questa città, e che le lampade durino più del buio.",
+		"Potenze silenziose sotto la terra, tenete in piedi le volte ancora per un po'.",
+	},
+	["und.pray.w28.pray.002"] = {
+		"Per chi riposava in queste cripte prima che arrivasse la città: che perdoni il rumore sopra di sé.",
+		"Morti antichi di queste volte, quelli che non si sono mai svegliati: dormite pure. I nuovi inquilini non vogliono fare del male.",
+	},
+	["und.pray.w28.pray.003"] = {
+		"Qualunque cosa ascolti nel buio: dammi una mente lucida e una volontà libera, e che nessuno mi tolga né l'una né l'altra.",
+		"Buio che ascolti, fa' che i miei pensieri restino miei. Non chiedo altro a nessuna potenza.",
+		"Che la mia volontà resti mia. Se qualcosa ascolta, abbia pure il mio grazie; nient'altro.",
+	},
+	["und.pray.w28.pray.004"] = {
+		"Per il regno che sorgeva sopra queste cantine, e per la gente che non l'ha visto cadere: pace.",
+		"Pace al Lordaeron che fu. Qualunque cosa ascolti le preghiere delle rovine, ascolti questa.",
+	},
+	["und.pray.w28.pray.005"] = {
+		"Morti silenziosi, vegliate sulle strade di sopra mentre le percorro.",
+		"Voi che riposate, vegliate sui vivi e su chi cammina pur essendo morto. Prenderò la parte che mi spetta.",
+	},
+	["und.pray.w28.pray.006"] = {
+		"Luoghi profondi, più antichi di ogni re: ciò che è sepolto resti sepolto, a meno che non scelga di rialzarsi libero.",
+		"Pietra antica, buio più antico: che qui non si svegli niente che non sia padrone di sé.",
+	},
+	["und.pray.w28.pray.007"] = {
+		"Ombra Dimenticata, i sacerdoti dicono che ci hai ascoltati quando nient'altro voleva farlo. Ascolta me, adesso, almeno un poco.",
+		"Ombra che ricordi i dimenticati, tieni lontane da me le catene che portavo un tempo.",
+	},
+	["und.pray.w28.pray.008"] = {
+		"Spiriti, antenati, chiunque senta una voce viva così sottoterra: riportatemi su, all'aria aperta.",
+		"Antenati, siamo lontani dalle vostre terre. Se mi sentite sotto tutta questa pietra, restatemi vicini.",
+	},
+	["und.pray.w28.pray.009"] = {
+		"Per chiunque percorra questi anelli in solitudine: che qualcuno si fermi a parlargli.",
+		"Che nessuno in questa città resti senza una parola. È tutta qui, la mia preghiera.",
+		"Qualunque cosa ascolti le preghiere piccole: manda un po' di compagnia a chi quaggiù è rimasto solo.",
+	},
+	["und.reputation_change.w28.standing.001"] = {
+		"si raddrizza un poco mentre percorre l'anello: da qualche parte, un nome è stato scritto con un po' più di benevolenza.",
+		"prosegue con la leggerezza appena percettibile di chi ha visto crescere il proprio nome, anche se la pietra intorno non dà segno di accorgersene.",
+	},
+	["und.reputation_change.w28.standing.002"] = {
+		"La fiducia, in una città di morti, è lenta, asciutta, e vale più delle monete. Adesso ne ho un po' di più.",
+		"Qualcuno adesso ha un'opinione migliore di me. Qui, dove nessuno ha fretta di pensare qualcosa, conta.",
+	},
+	["und.reputation_change.w28.standing.003"] = {
+		"Più in alto nei registri di qualcuno. Quaggiù è praticamente una parata.",
+		"Qualcuno quaggiù mi apprezza un po' di più. Cercherò di non montarmi la testa.",
+	},
+	["und.reputation_change.w28.standing.004"] = {
+		"Il mio nome adesso pesa qualcosa, sotto queste volte. Lo porterò con attenzione: qui si ricorda tutto.",
+		"Tenuto in gran conto, direbbero. Una città che serba rancore così a lungo, a quanto pare, serba anche i debiti di gratitudine.",
+	},
+	["und.reputation_change.w28.standing.005"] = {
+		"Qualcuno ha segnato il mio nome un po' più in basso. In una città che non dimentica niente, farò bene a ricordarmene anch'io.",
+		"Uno sguardo più freddo, da qualche parte. Le volte non cambiano, ma il gelo lo sento lo stesso.",
+	},
+	["und.reputation_change.w28.standing.006"] = {
+		"cammina con un po' più di cautela lungo l'anello, con un credito perduto da qualche parte alle spalle, come una moneta caduta.",
+		"abbassa lo sguardo al passaggio di due guardie, sapendo che qualcuno, da qualche parte, adesso pensa un po' meno bene di {g:lui|lei}.",
+		"si ferma su un ponte e stringe la mascella. Un favore è stato speso, e la città tiene i conti con cura.",
+	},
+	["und.toast.w28.toast.001"] = {
+		"Lampade di Undercity, questa è per voi: non avete mai chiesto una volta di essere spente.",
+		"Un brindisi alle lampade di quaggiù. Instancabili, tutte quante.",
+		"Ai lampionai, ovunque si nascondano. Non ne ho mai visto uno, e le lampade sono sempre accese.",
+	},
+	["und.toast.w28.toast.002"] = {
+		"Alle guardie degli ascensori: che le catene reggano e le chiacchiere restino brevi.",
+		"Alla salute di chi ingrassa le catene degli ascensori. Nessuno lo ringrazia, e tutti gli devono qualcosa.",
+	},
+	["und.toast.w28.toast.003"] = {
+		"Alla libera volontà! Bevetela finché ce l'avete, e tenetevi la coppa.",
+		"Un brindisi allo scegliere da sé. Qualunque cosa ci sia nella coppa, almeno l'ho scelta io.",
+	},
+	["und.toast.w28.toast.004"] = {
+		"Beviamo agli speziali, e a qualunque cosa ci abbiano messo dentro. Speriamo sia solo birra.",
+		"Salute, Apothecarium. Questa coppa è normalissima, non c'è dubbio. O quasi.",
+	},
+	["und.toast.w28.toast.005"] = {
+		"Ai ponti sopra i canali. Che nessuno li attraversi dopo questa coppa.",
+		"Bevete, ma occhio al canale tornando. La melma non accetta scuse.",
+	},
+	["und.toast.w28.toast.006"] = {
+		"Al Lordaeron di sopra, e a ciò che resiste sotto di lui.",
+		"Un sorso per il regno che è caduto, e uno per la città che non ha voluto cadere.",
+	},
+	["und.toast.w28.toast.007"] = {
+		"A noi, che siamo tornati senza che nessuno ce lo chiedesse e siamo rimasti senza permesso.",
+		"Alzate le coppe, amici morti: una volta ci avevano dato per persi, e guardateci adesso, a bere.",
+	},
+	["und.toast.w28.toast.008"] = {
+		"Al patto che ci ha portati qui. Che regga, e che la birra di quaggiù migliori.",
+		"Alziamola per l'angolo più strano dell'Orda. Freddo, silenzioso, e dalla nostra parte.",
+	},
+	["und.toast.w28.toast.009"] = {
+		"Su le coppe per l'oste, che non chiede mai che cosa sia un ospite, ma solo che cosa prenderà.",
+		"Alla salute di un oste che serve vivi e morti dalla stessa botte.",
+		"Una coppa per chi tiene questa locanda. Niente domande, bevande fresche, misure oneste.",
+	},
 ]==])

@@ -14322,4 +14322,296 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_orgrimmar", [==[
 		"guarda un bottegaio arrendersi col suo tendone e tagliare le corde, e la tempesta porta via la pelle lungo la via come un grande uccello che sbatte le ali, mentre tutti si abbassano.",
 		"si abbassa quando un tendone si strappa nella tempesta e rotola giù per la via, col padrone che lo insegue a braccia tese.",
 	},
+	["org.npcd_flightmaster_bye.w28.fbye.001"] = {
+		"Su, in sella. Non guardare giù finché non lo fa la bestia.",
+		"Via. Guarda avanti, non sotto: sotto serve solo per atterrare.",
+		"Monta e tieni lo sguardo davanti a te. La terra ci sarà ancora, quando ti servirà.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.002"] = {
+		"Tratta bene la bestia. Si ricordano di chi le ha prese a calci, e poi se la prendono con tutti.",
+		"Trattala bene, lassù. Una viverna che si affeziona a chi porta vola più morbida.",
+		"Una pacca sul collo quando atterri. È tutto il grazie che chiede una viverna.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.003"] = {
+		"Buon volo. Cerca di non lasciar cadere niente: quelli di sotto non ringraziano mai.",
+		"Vai pure. E qualunque cosa ti cada dalle tasche durante il viaggio, io non ho visto niente.",
+		"Si parte. Se ti si rivolta lo stomaco, sporgiti a sinistra. La bestia preferisce così.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.004"] = {
+		"Cinghie allacciate? Bene. Il prossimo.",
+		"Fibbie strette, piedi nelle staffe. La mia parte è fatta.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.005"] = {
+		"Vola per l'Orda. Ogni torre lungo la via saprà che sei dei nostri.",
+		"Buon viaggio. Dovunque scenderai, ci saranno una torre dell'Orda e un custode ad aspettarti.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.001"] = {
+		"Sulla mia lista ci sono solo le torri che hai già raggiunto con le tue gambe. Prima arrivaci a piedi, poi ti ci porto in volo.",
+		"Una viverna non può portarti a una torre che non hai mai visto. Trovala una volta a fatica; dopo, le bestie sapranno dove intendi.",
+		"Ogni rotta che ti offro l'hai aperta tu, arrivandoci a piedi. Scoprine altre, e la lista si allunga.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.002"] = {
+		"Da questa torre le rotte si aprono a ventaglio su tutto Kalimdor. Le più lontane sono una lunga seduta: porta pazienza.",
+		"Tutte le mie rotte passano sopra Kalimdor: qualche salto breve, qualche tratta lunga. Le bestie le conoscono una per una.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.003"] = {
+		"Le viverne sanno quali tratti di terra amano lanciare lance verso l'alto. Li aggirano. Quasi sempre.",
+		"Certe rotte curvano senza un motivo visibile. Un motivo c'è sempre, e di solito ha un arco in mano.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.004"] = {
+		"Le bestie volano le loro rotte come una guardia fa la ronda: sempre uguali, e non amano la fretta.",
+		"Non chiedere a una viverna di cambiare strada a metà. Ha imparato quella rotta, e quella avrai.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.001"] = {
+		"Il Cleft of Shadow scende fino a Ragefire Chasm. Sotto ci sono i cultisti del Burning Blade, e i trogg. Ci vai in gruppo o non ci vai.",
+		"Sotto il Cleft c'è una voragine di fuoco piena di invasati in tunica. Il Burning Blade. Non scendere là senza compagnia.",
+		"Ragefire Chasm sta sotto la città come un dente cariato. Trogg e cultisti. Chi ci scende senza nessuno non risale a testa alta.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.002"] = {
+		"Se qualcuno nella Valley of Honor ti propone un incontro amichevole, chiedi prima quanto amichevole.",
+		"Nella Valley of Honor ci si allena sul serio, e anche i lividi sono seri. Se guardi soltanto, stai lontano dal recinto.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.003"] = {
+		"Oltre la porta, la strada verso sud attraversa le terre di quilboar e Kolkar. Resta sulla strada e non fermarti.",
+		"I quilboar e i Kolkar non si avvicinano alle mura, ma lungo la strada di Durotar si fanno più audaci. Tieni d'occhio le creste.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.004"] = {
+		"Nella calca davanti alla banca e alla casa d'aste, tieni la borsa davanti a te. Le mani svelte adorano la folla.",
+		"Dove c'è folla ci sono borseggiatori. Banca piena, casa d'aste piena, dita indaffarate. Conta le monete appena esci dalla ressa.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.001"] = {
+		"Non serve ringraziare. È il turno.",
+		"Lascia stare. Mi pagano per stare qui, non per i grazie.",
+		"È il mio lavoro. Vai pure.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.002"] = {
+		"Grazie ricevute. Ora fatti da parte: sei proprio dove girano i carri.",
+		"Gentile. E stai bloccando la strada. Le due cose possono convivere.",
+		"Molto gentile. Ancora di più se ti spostassi: hai un kodo alle spalle.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.003"] = {
+		"Di solito si parla con una guardia solo quando ci si è persi o si è nei guai. È stato un bel cambiamento.",
+		"Mah. Non immagini quanto di rado qualcuno lo dica a chi monta la guardia.",
+		"Me lo tengo. Un turno lungo pesa meno, con una parola gentile.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.004"] = {
+		"Tieniti i grazie. Stai piuttosto alla larga dai guai: a me serve di più.",
+		"Vuoi ringraziarmi? Non darmi motivo di venirti a cercare.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.005"] = {
+		"Per l'Orda. Ognuno di noi ha il suo posto; il mio è questo.",
+		"Forza a te. Una guardia serve l'Orda restando ferma, e tu la servi andando avanti.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.001"] = {
+		"Altro? Una scodella, un letto, un consiglio?",
+		"Ti serve altro? Ho da mangiare, una branda e opinioni, in quest'ordine.",
+		"Cos'altro posso fare per te? Dimmelo, e ti dico se ce l'ho.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.002"] = {
+		"Se ti serve altro, grida. Con questa gente, grida più forte.",
+		"Se vuoi qualcosa, agita la mano. Qui dentro le parole non arrivano oltre il primo tavolo.",
+		"Chiamami se ti serve. Chiama due volte: la prima si perde sempre nel baccano.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.003"] = {
+		"È tutto? Allora torno ai tavoli prima che scoppi una rivolta.",
+		"Finito? Bene. I boccali non si riempiono da soli.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.004"] = {
+		"Qualunque cosa. Basta chiedere: il banco serve a questo.",
+		"Se ti serve altro, non fare complimenti. Chi viaggia chiede sempre troppo poco.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.001"] = {
+		"Ecco. La tua pietra del ritorno adesso conosce questa locanda. Ovunque tu vada, ti riporterà a questa porta.",
+		"Fatto: la pietra è legata a questo focolare. Tirala fuori lungo la strada e ti ritroverai accanto al mio fuoco.",
+		"D'ora in poi la tua pietra del ritorno risponde a questa locanda. Usala, e la strada più lunga si accorcia di colpo.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.002"] = {
+		"I letti sul retro hanno paglia fresca e coperte sbattute per bene. Prendi quello libero che preferisci.",
+		"Pellicce sulle brande, paglia sotto le pellicce. Non sarà una reggia, ma nessuno si è mai svegliato a lamentarsi.",
+		"C'è una branda libera contro la parete in fondo. Coperta pulita, muri spessi, una porta che si chiude.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.003"] = {
+		"Lascia gli stivali accanto alla porta. Qui nessuno ruba stivali. Almeno, non di recente.",
+		"Riposa quanto vuoi. Se quello nella branda accanto russa, dai un calcio al telaio: con quasi tutti funziona.",
+		"Riposati pure. Mi è capitato una volta sola di svegliare un ospite col secchio, e se l'era meritato.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.004"] = {
+		"Resta quanto ti serve. La stanza non chiede quanto è stata lunga la strada.",
+		"Lascia lo zaino in un angolo. Finché riposi, la strada non sentirà la tua mancanza.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.005"] = {
+		"Riposa tranquillamente. Dentro queste mura l'Orda veglia sui suoi.",
+		"Puoi dormire senza tenere un occhio aperto. Le guardie là fuori proteggono chiunque dell'Orda stia sotto questo tetto.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.001"] = {
+		"Prendi uno sgabello. Quello con quattro gambe: l'altro è una trappola.",
+		"Siediti, siediti. Non su quello, che balla. Quello dopo.",
+		"Trovati un posto. Occhio allo sgabello vicino al palo: gli manca un pezzo di gamba da anni.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.002"] = {
+		"Siediti accanto al focolare. Fa caldo, e nessuno disturba chi sta così vicino alle fiamme.",
+		"Il posto vicino al fuoco è libero. Prendilo prima che arrivi qualcuno più grosso.",
+		"Laggiù accanto al camino c'è spazio. Scaldati le mani e lascia scorrere il chiasso.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.003"] = {
+		"Siediti, e ti porto qualcosa di caldo prima che tu possa dire di no.",
+		"Accomodati. Una scodella arriva comunque, che tu l'abbia ordinata o no: hai l'aria di averne bisogno.",
+		"Siedi. Prima si mangia, poi si parla. Ai miei tavoli funziona così.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.004"] = {
+		"Fatti spazio sulla panca. C'è sempre posto per un altro, se tutti stringono i gomiti.",
+		"Infilati dove capita. Quella panca ha retto tre tauren insieme: reggerà anche te.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.005"] = {
+		"Siediti con le spalle al muro, se ti aiuta. Lo fanno in tanti, e nessuno chiede perché.",
+		"Prendi il tavolo nell'angolo. Lì c'è calma, almeno quanta ne concede questa città.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.001"] = {
+		"Non serve. La prossima volta pulisciti gli stivali entrando.",
+		"Figurati. Piuttosto, parla bene dello stufato in giro.",
+		"Con piacere. Lascia il fango fuori e siamo pari.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.002"] = {
+		"Belle parole. Le appendo al muro con le altre: è un muro piccolo.",
+		"Un grazie! Lo incornicerei, se avessi una cornice.",
+		"Grazie, dici? Attenzione, le guardie penseranno che hai il cuore tenero.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.003"] = {
+		"La locanda serve a questo. Torna quando la strada si fa lunga.",
+		"Sono qui per questo. Una porta che si apre e un fuoco acceso.",
+		"Tenere un posto caldo per chi viaggia è tutto il mestiere. Non mi devi niente per questo.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.004"] = {
+		"Ringrazia il cuoco. E poi non chiedere cosa c'era nella pentola.",
+		"Il lavoro l'ha fatto il cuoco. Io l'ho solo portato senza farlo cadere: per quello, prego.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.005"] = {
+		"Torna con tutti i pezzi al loro posto. Gli ospiti mi piacciono così.",
+		"Prego. Abbi cura di te là fuori, così potrai ripeterlo.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.001"] = {
+		"Questa non è un'offerta. È un insulto con dentro un numero.",
+		"Era un'offerta, quella? Ne ho sentite di migliori da un peon che chiedeva la strada.",
+		"Riprova, e stavolta cerca di crederci.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.002"] = {
+		"Venirti incontro? Sono già a metà strada. Tu sei ancora in fondo alla via.",
+		"La metà strada è il mio punto di partenza. Il resto tocca a te.",
+		"Vuoi trovarti a metà? Il mio prezzo è già quella metà.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.003"] = {
+		"E va bene. Un po' di sconto, perché mi hai fatto ridere. Acqua in bocca.",
+		"D'accordo, un piccolo ribasso. Solo perché l'hai chiesto con garbo. Non dirlo in giro.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.004"] = {
+		"Ci penso un attimo. Ecco. Ci ho pensato. No.",
+		"Fammi valutare la tua offerta. Valutata. La risposta è uguale al prezzo.",
+	},
+	["org.npcd_merchant_news.w28.mnews.001"] = {
+		"La fila alla banca arrivava fin fuori, nella Valley of Strength. Qualcuno sta spostando una fortuna in monete di rame, e ci mette una vita.",
+		"Si è fatta la coda fuori dalla banca per un'eternità. Dicono che un cliente stesse versando un intero baule di rame.",
+		"Gli impiegati della banca sono di pessimo umore. Qualcuno ha rovesciato sul banco un sacco di monete di rame sciolte e ha chiesto di contarle.",
+	},
+	["org.npcd_merchant_news.w28.mnews.002"] = {
+		"Un lupo è sfuggito al suo addestratore e ha divorato un vassoio intero di salsicce da un banco. Il cuoco vuole che il lupo paghi la multa.",
+		"Un lupo si è liberato vicino ai banchi e si è portato via un'intera filza di salsicce. I due padroni si danno la colpa a vicenda, e il lupo ha l'aria soddisfatta.",
+		"Ridono tutti del lupo che ha svaligiato il banco delle salsicce. Tutti tranne il salsicciaio.",
+	},
+	["org.npcd_merchant_news.w28.mnews.003"] = {
+		"È arrivata una carovana carica di tintura, tutta dello stesso viola. Qualcuno ha letto male un ordine, e adesso metà dei banchi dei sarti è viola.",
+		"Ogni sarto ha ricevuto tintura viola dalla stessa carovana, qualunque cosa avesse ordinato. Presto il Drag sarà pieno di viola.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.001"] = {
+		"Un piacere. Fanne buon uso, e se qualcuno chiede, sai da chi l'hai preso.",
+		"Buon affare. Racconta a chi te lo chiede da quale banco viene.",
+		"Grazie a te. Fallo vedere in giro: è la pubblicità che mi costa meno.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.002"] = {
+		"I grazie sono gratis. È l'unica cosa gratis a questo banco, quindi goditeli.",
+		"Ringraziarmi non costa niente. Tutto il resto qui costa qualcosa.",
+		"Prego. È l'unica cosa che regalo.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.003"] = {
+		"Prudenza là fuori. Preferisco riaverti come cliente che sentire cosa ti è successo.",
+		"Grazie a te. Occhio alla strada: mi piace che i clienti tornino.",
+		"Pensa a proteggerti, e la roba farà il resto.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.004"] = {
+		"Mh. Bene. Sotto a chi tocca.",
+		"Sì, sì. Chi viene dopo di te?",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.005"] = {
+		"Chi commercia bene con l'Orda, dall'Orda riceve altrettanto. Torna a trovarmi.",
+		"Gli affari onesti tra gente dell'Orda sfamano l'intera città. Grazie a te.",
+	},
+	["org.npcd_merchant_wares.w28.wares.001"] = {
+		"Focacce che durano un mese, pesce sotto sale, un vaso di radici in salamoia. Roba da viaggio che non va a male prima di te.",
+		"Tutto cibo da strada. Pane duro, pesce salato, radici sottaceto. Niente di raffinato, niente che marcisca in una bisaccia.",
+		"Se entra in uno zaino e regge una lunga marcia, ce l'ho. Pane, pesce e quelle radici in salamoia su cui giurano le carovane.",
+	},
+	["org.npcd_merchant_wares.w28.wares.002"] = {
+		"Filo di ogni spessore, pezze di lino e di lana, tinture in vasetti d'argilla. Per chi le cose le fa, non per chi le rompe.",
+		"I sarti passano prima da me. Filo, stoffa a metraggio, tinture per qualunque cosa voglia un colore.",
+		"Rocchetti, aghi, lino, lana. Impara a rammendarti i vestiti e i sarti sentiranno la tua mancanza.",
+	},
+	["org.npcd_merchant_wares.w28.wares.003"] = {
+		"Picconi per i minatori, martelli per i fabbri, una canna da pesca per chi ha pazienza. Un buon attrezzo dura più di chi lo impugna.",
+		"Ogni attrezzo di questa rastrelliera ha lavorato onestamente in mano a qualcuno. Picconi, martelli, tenaglie. Scegline uno e fallo tuo.",
+		"Devi scavare, battere o fare leva su qualcosa? Scegli un manico. Sono tutti di frassino stagionato.",
+	},
+	["org.npcd_merchant_wares.w28.wares.004"] = {
+		"Acciarino ed esca, una pentola caduta mille volte che tiene ancora l'acqua, una coperta arrotolata stretta. Roba da campo, per quando la prima locanda è a un giorno di cammino.",
+		"Coperte da campo, pentole, pietre focaie. In Durotar le locande sono lontane l'una dall'altra; più in là spariscono del tutto.",
+		"Una pentola, una pietra focaia, una coperta, un telo. Mettili insieme e ogni posto diventa un accampamento.",
+	},
+	["org.npcd_merchant_wares.w28.wares.005"] = {
+		"Acqua in brocche tappate, latte se fai in fretta, e qualcosa di più forte sotto il banco. Per quello bisogna chiedere con garbo.",
+		"Davanti l'acqua pulita. Dietro il banco, quella che acqua non è. Non ti dirò quale si vende di più.",
+		"Brocche, fiasche, otri di tutto ciò che si può bere. La roba buona la tengo in basso, dove le guardie di ronda non la vedono.",
+	},
+	["org.npcd_merchant_wares.w28.wares.006"] = {
+		"Candele, olio per lampade, qualche fiala e una cassa che non ho ancora riordinato. Frugare è permesso. Occhio al fondo: lì dentro qualcosa morde.",
+		"Un po' di tutto: stoppini, olio, fiale vuote, spago. Quello che gli altri banchi si sono scordati di tenere.",
+		"Cianfrusaglie, ma tutte utili a qualcuno. Cera, vetro, olio. Prima o poi te ne servirà una e ti ricorderai di questo banco.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.001"] = {
+		"Padroneggia la cosa semplice prima di quella ingegnosa. L'ingegno crolla, se sotto non c'è il semplice.",
+		"Fai entrare le basi così a fondo da non pensarci più. Tutto ciò che è raffinato si regge lì sopra.",
+		"Le parti semplici sono noiose. Imparale lo stesso: sono quelle che reggono quando arriva la fatica.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.002"] = {
+		"Fermati quando le mani diventano goffe. La pratica stanca insegna abitudini stanche.",
+		"Anche il riposo fa parte del lavoro. Quello che ripeti nel dormiveglia, lo farai nel dormiveglia quando conta.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.003"] = {
+		"Osserva qualcuno più bravo di te e rubagli tutto. Non è barare, è imparare.",
+		"Trova il migliore del tuo mestiere e copialo senza vergogna. È così che ha imparato a sua volta.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.004"] = {
+		"Un errore insegna una volta sola. Ripeterlo è soltanto un'abitudine.",
+		"Da ogni sbaglio si impara al primo colpo. Al secondo non è più una lezione, è una scelta.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.001"] = {
+		"Vai. Usalo prima di dimenticarlo.",
+		"Ora è tuo. Usalo presto, o ti scapperà.",
+		"Fuori, e mettilo all'opera finché è fresco.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.002"] = {
+		"Non tornare finché non l'avrai sbagliato qualche volta. Poi torna.",
+		"Vai a sbagliarlo lontano dai miei occhi. Torna quando avrai smesso.",
+		"Fallo male per un po'. Succede a tutti. Basta che non lo fai vicino a me.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.003"] = {
+		"Va' con quello che ti ho dato. A me è stato dato allo stesso modo.",
+		"Porta con te la lezione. Vale qualcosa solo quando esce da qui.",
+		"Custodiscila con cura. Un giorno la passerai a qualcun altro.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.004"] = {
+		"Per una lezione basta. Il resto lo imparerai là fuori, a tue spese.",
+		"Per adesso basta. Il mondo ti insegnerà quello che io non posso.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.005"] = {
+		"Torna quando te la senti di andare oltre. Io non mi muovo da qui.",
+		"La mia porta resta aperta. Portami le tue domande quando si saranno accumulate.",
+	},
 ]==])

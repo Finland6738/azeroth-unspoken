@@ -14322,4 +14322,296 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_orgrimmar", [==[
 		"watches a stallholder give up on his awning and cut the cords, and the storm carries the hide off down the street like a great flapping bird while everyone ducks.",
 		"ducks as a loose awning tears free in the storm and goes tumbling down the street, its owner chasing after it with both arms out.",
 	},
+	["org.npcd_flightmaster_bye.w28.fbye.001"] = {
+		"Up you go. Don't look down until the beast does.",
+		"Off with you. Eyes ahead, not below; below is for landing.",
+		"Climb on and keep your gaze forward. The ground will still be there when you want it.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.002"] = {
+		"Be gentle with the beast. They remember who kicked them, and they hold it against everyone after.",
+		"Treat the beast well up there. A wind rider that likes its passenger flies smoother.",
+		"A pat on the neck when you land. That's all the thanks a wind rider asks.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.003"] = {
+		"Safe flight. Try not to drop anything; nobody below ever says thank you.",
+		"Go on. And whatever falls out of your pockets on the way, I never saw it.",
+		"Away you go. If your stomach turns, lean left. The beast prefers it.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.004"] = {
+		"Strapped in? Good. Next.",
+		"Buckles tight, feet in the loops. That's my part done.",
+	},
+	["org.npcd_flightmaster_bye.w28.fbye.005"] = {
+		"Fly for the Horde, friend. Every tower along the way will know you for one of its own.",
+		"Go well. Wherever you come down, there's a Horde tower and a handler waiting.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.001"] = {
+		"My list only shows towers you've already reached on your own feet. Walk somewhere first, then I can fly you there.",
+		"A rider can't take you to a tower you've never seen. Find it the slow way once; after that, the beasts know where you mean.",
+		"Every route I offer is one you opened yourself, by getting there on foot. Go find more, and the list grows.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.002"] = {
+		"From this tower the routes fan out across Kalimdor. The far ones are a long sit; bring patience.",
+		"All my routes run over Kalimdor, some short hops, some long hauls. The beasts know every one.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.003"] = {
+		"The riders know which stretches of ground like to throw spears upward. They fly around those. Mostly.",
+		"Some routes bend for no reason you can see. There's always a reason, and it usually carries a bow.",
+	},
+	["org.npcd_flightmaster_route.w28.froute.004"] = {
+		"The beasts fly their routes the way a grunt walks a patrol: the same way every time, and they don't like being rushed.",
+		"Don't ask a rider to change course halfway. It learned that route, and that route is what you get.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.001"] = {
+		"The Cleft of Shadow goes down to Ragefire Chasm. Burning Blade cultists below, and troggs. Go in a group or don't go.",
+		"Under the Cleft there's a chasm of fire and fools in robes. The Burning Blade. Don't walk down there alone.",
+		"Ragefire Chasm sits under the city like a bad tooth. Troggs and cultists. Nobody goes down alone and comes back proud.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.002"] = {
+		"If someone in the Valley of Honor offers you a friendly bout, ask how friendly first.",
+		"Sparring in the Valley of Honor is honest work, and so are the bruises. If you're only watching, stand back from the yard.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.003"] = {
+		"Past the gate, the road south runs through quilboar and Kolkar country. Keep to the road and keep moving.",
+		"The quilboar and the Kolkar don't come near the walls, but out along the Durotar road they're bolder. Watch the ridges.",
+	},
+	["org.npcd_guard_danger.w28.gdanger.004"] = {
+		"In the crush by the bank and the auction house, keep your purse in front of you. Quick hands love a crowd.",
+		"Crowds mean pickpockets. Busy bank, busy auction house, busy fingers. Count your coin once you're clear of the press.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.001"] = {
+		"No thanks needed. It's the post.",
+		"Don't. I'm paid to stand here, not to be thanked.",
+		"It's the job. Go on.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.002"] = {
+		"Thanks noted. Now step aside, you're standing right where the carts turn.",
+		"Appreciated. Also, you're blocking the road. Both can be true.",
+		"Kind of you. Kinder still if you moved; there's a kodo behind you.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.003"] = {
+		"Most folk only talk to a guard when they're lost or in trouble. That made a nice change.",
+		"Huh. You'd be surprised how seldom anyone says that to the ones on watch.",
+		"I'll keep that. A long shift goes easier on a kind word.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.004"] = {
+		"Keep your thanks. Keep out of trouble instead; that helps me more.",
+		"Want to thank me? Don't give me a reason to come looking for you.",
+	},
+	["org.npcd_guard_thanks.w28.gthanks.005"] = {
+		"For the Horde. Each of us stands somewhere; this is where I stand.",
+		"Strength to you. A guard serves the Horde by staying put, and you serve it by moving on.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.001"] = {
+		"Anything else? A bowl, a bed, a bit of advice?",
+		"Something more? I've got food, a cot and opinions, in that order.",
+		"What else can I do for you? Name it, and I'll say if I have it.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.002"] = {
+		"Need anything more, shout. Over this lot, shout louder.",
+		"If you want something, wave. Nobody hears a word in here past the first table.",
+		"Call if you need me. Call twice; the first one always gets lost in the din.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.003"] = {
+		"Is that all? Then I'll get back to the tables before they riot.",
+		"Done? Good. There are mugs that won't fill themselves.",
+	},
+	["org.npcd_innkeeper_more.w28.imore.004"] = {
+		"Anything at all. You only have to ask; that's what the counter's for.",
+		"If there's more you need, don't be shy about it. Travelers rarely ask for enough.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.001"] = {
+		"There. Your hearthstone knows this inn now. Wherever you wander, it'll pull you back to this door.",
+		"Done: the stone is bound to this hearth. Break it out on the road and you'll be back by my fire.",
+		"Your hearthstone answers to this inn from now on. Use it, and the long way round turns into a short one.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.002"] = {
+		"The beds in the back have fresh straw and blankets beaten clean. Pick any that's empty.",
+		"Furs on the cots, straw under the furs. It's no palace, but nobody ever woke up complaining.",
+		"There's a cot free by the far wall. Clean blanket, thick walls, a door that shuts.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.003"] = {
+		"Leave your boots by the door. Nobody here steals boots. Nobody lately, anyway.",
+		"Rest all you like. If the one in the next cot snores, kick the frame; it works on most.",
+		"Get some rest. I've only had to wake a guest with a bucket once, and that one deserved it.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.004"] = {
+		"Stay as long as you need. The room doesn't care how long the road was.",
+		"Drop your pack in the corner. The road won't miss you while you rest.",
+	},
+	["org.npcd_innkeeper_rest.w28.irest.005"] = {
+		"Rest easy. Inside these walls the Horde keeps watch over its own.",
+		"Sleep without one eye open. The grunts outside guard everyone of the Horde under this roof.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.001"] = {
+		"Pull up a stool. Take the one with four legs; the other's a trap.",
+		"Sit, sit. Not that stool, it wobbles. The next one.",
+		"Grab a seat. Mind the stool by the post, it's been a leg short for years.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.002"] = {
+		"Sit by the hearth. It's warm, and nobody bothers anyone that close to the fire.",
+		"The seat by the fire is free. Take it before somebody bigger does.",
+		"Over by the fire, there's room. Warm your hands and let the noise go by.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.003"] = {
+		"Sit down and I'll bring something hot before you can say no.",
+		"Take a seat. A bowl's coming whether you ordered or not; you look like you need one.",
+		"Sit. Food first, talk after. That's the rule at my tables.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.004"] = {
+		"Shove up the bench. There's always room for one more, if everyone tucks their elbows in.",
+		"Squeeze in anywhere. That bench once held three tauren at once; it'll hold you.",
+	},
+	["org.npcd_innkeeper_sit.w28.isit.005"] = {
+		"Sit with your back to the wall if that helps. Plenty of folk do, and nobody asks why.",
+		"Take the corner table. It's quiet there, or as quiet as this city gets.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.001"] = {
+		"No need. Just wipe your boots on the way in next time.",
+		"Don't mention it. Mention the stew to whoever asks instead.",
+		"Glad to. Leave the mud outside, and we'll call it even.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.002"] = {
+		"Kind words. I'll hang them on the wall with the others; it's a short wall.",
+		"A thank-you! I'd frame it if I owned a frame.",
+		"Thanks, is it? Careful, the grunts will think you've gone soft.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.003"] = {
+		"That's what the inn is for. Come back whenever the road gets long.",
+		"It's what I'm here for. A door that opens and a fire that's lit.",
+		"Keeping a place warm for travelers is the whole job. You don't owe me for doing it.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.004"] = {
+		"Thank the cook. Then don't ask what went in the pot.",
+		"The cook did the work. I only carried it without dropping it, so you're welcome for that part.",
+	},
+	["org.npcd_innkeeper_thanks.w28.ithanks.005"] = {
+		"Come back in one piece. I prefer my guests that way.",
+		"You're welcome. Mind yourself out there, so you can say it a second time.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.001"] = {
+		"That's not an offer. That's an insult with a number in it.",
+		"Was that a bid? I've had better from a peon asking for directions.",
+		"Try once more, and this time try to mean it.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.002"] = {
+		"Meet you halfway? I'm already halfway. You're still out in the street.",
+		"Halfway is where I started. You'll have to walk the rest yourself.",
+		"You want to meet in the middle. Friend, my price is the middle.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.003"] = {
+		"Fine. A little off, because you made me laugh. Tell nobody.",
+		"All right, a small cut. Only because you asked politely. Keep it quiet.",
+	},
+	["org.npcd_merchant_haggle.w28.haggle.004"] = {
+		"I'll think about it. There. Thought about it. No.",
+		"Let me consider your offer. Considered. The answer's the same as the price.",
+	},
+	["org.npcd_merchant_news.w28.mnews.001"] = {
+		"The line at the bank ran clear out into the Valley of Strength. Somebody's moving a fortune in coppers, and taking forever about it.",
+		"Folk queued outside the bank for ages. Word is one customer was paying in a whole chest of coppers.",
+		"The bank clerks are in a mood. Somebody tipped a sack of loose coppers on the counter and asked for them counted.",
+	},
+	["org.npcd_merchant_news.w28.mnews.002"] = {
+		"A wolf slipped its handler and ate a whole tray of sausages off a stall. The cook wants the wolf fined.",
+		"A wolf got loose by the stalls and made off with a string of sausages. Both owners blame each other, and the wolf looks pleased.",
+		"Everybody's laughing about the wolf that robbed a sausage stall. Everybody except the sausage seller.",
+	},
+	["org.npcd_merchant_news.w28.mnews.003"] = {
+		"A caravan came in with a load of dye, all one shade of purple. Somebody misread an order, and half the tailors' stalls have gone purple.",
+		"Every tailor got purple dye off the same caravan, whatever they asked for. Expect a lot of purple on the Drag soon.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.001"] = {
+		"A pleasure. Use it well, and when anyone asks, you know where you got it.",
+		"Good trade. Tell whoever asks which stall it came from.",
+		"My thanks too. Show it off a little; it's the cheapest way I have of getting noticed.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.002"] = {
+		"Thanks are free. They're the only free thing at this stall, so enjoy them.",
+		"Thanking me costs nothing. Everything else here costs something.",
+		"You're welcome. That's the one thing I give away.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.003"] = {
+		"Go careful out there. I'd rather have you back as a customer than hear what happened.",
+		"Thank you. Mind the road; I like my buyers to come back.",
+		"Look after yourself, and the gear will look after you.",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.004"] = {
+		"Mm. Good. Next.",
+		"Yes, yes. Who's after you?",
+	},
+	["org.npcd_merchant_thanks.w28.mthanks.005"] = {
+		"Trade well with the Horde and the Horde trades well with you. Come back.",
+		"Honest dealing between Horde folk keeps the whole city fed. Thank you.",
+	},
+	["org.npcd_merchant_wares.w28.wares.001"] = {
+		"Flatbread that keeps for a month, salted fish, a jar of pickled roots. Food for the road that doesn't go bad before you do.",
+		"Travel food, all of it. Hard bread, salt fish, roots in brine. Nothing fancy, nothing that spoils in a pack.",
+		"If it fits in a pack and lasts a long march, I stock it. Bread, fish, the pickled roots the caravans swear by.",
+	},
+	["org.npcd_merchant_wares.w28.wares.002"] = {
+		"Thread in every thickness, bolts of linen and wool, dyes in little clay pots. For the ones who make things, not the ones who break them.",
+		"Tailors come to me first. Thread, cloth by the length, dye for anything that wants a color.",
+		"Spools, needles, linen, wool. Learn to mend your own clothes and the tailors will miss you.",
+	},
+	["org.npcd_merchant_wares.w28.wares.003"] = {
+		"Picks for the miners, hammers for the smiths, a fishing pole for anyone with patience. Good tools outlast whoever holds them.",
+		"Every tool on this rack has done honest work in somebody's hands. Picks, hammers, tongs. Take one and make it yours.",
+		"Need to dig, hammer or pry something loose? Choose a handle. They're all seasoned ash.",
+	},
+	["org.npcd_merchant_wares.w28.wares.004"] = {
+		"Flint and tinder, a pot that's been dropped a dozen times and still holds water, a bedroll tied tight. Camp gear, for when the nearest inn is a day's walk off.",
+		"Bedrolls, cookpots, flint. Out in Durotar the inns are far apart; farther on, they stop altogether.",
+		"A pot, a flint, a blanket, a length of canvas. Put them together and anywhere becomes a camp.",
+	},
+	["org.npcd_merchant_wares.w28.wares.005"] = {
+		"Water in stoppered jugs, milk if you're quick, and something stronger under the counter. For that one you ask nicely.",
+		"Clean water up front. Behind the counter, the kind that isn't water. I won't say which sells better.",
+		"Jugs, flasks, skins of anything drinkable. The good stuff I keep down low, where the grunts on patrol can't see it.",
+	},
+	["org.npcd_merchant_wares.w28.wares.006"] = {
+		"Candles, lamp oil, a few vials, and a box I haven't sorted yet. You're welcome to dig. Mind the bottom; something in there bites.",
+		"A bit of everything: wicks, oil, empty vials, string. Whatever the other stalls forgot to stock.",
+		"Odds and ends, every one of them useful to somebody. Wax, glass, oil. Sooner or later you'll need one and remember this stall.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.001"] = {
+		"Master the plain thing before the clever thing. Clever falls apart with nothing plain under it.",
+		"Get the basics so deep you stop thinking about them. Everything fancy stands on that.",
+		"The simple parts are dull. Learn them anyway; they're what holds when you're tired.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.002"] = {
+		"Stop when your hands go clumsy. Tired practice teaches tired habits.",
+		"Rest is part of the work. What you drill half-asleep, you'll do half-asleep when it counts.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.003"] = {
+		"Watch someone better than you, and steal everything. That's not cheating, that's learning.",
+		"Find the best in your trade and copy them shamelessly. That's how they learned too.",
+	},
+	["org.npcd_trainer_advice.w28.tadvice.004"] = {
+		"A mistake teaches once. Make the same one twice and it's only habit.",
+		"Learn from each error the first time. The second time it's no longer a lesson; it's a choice.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.001"] = {
+		"Go. Use it before you forget it.",
+		"That's yours now. Use it soon, or it'll leave you.",
+		"Out you go, and put it to work while it's fresh.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.002"] = {
+		"Don't come back until you've got it wrong a few times. Then come back.",
+		"Go and fail at it somewhere I can't watch. Return when you've stopped failing.",
+		"Practice it badly for a while. Everyone does. Just don't do it near me.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.003"] = {
+		"Go with what I've given you. It was given to me the same way.",
+		"Take the lesson with you. It's only worth something once it leaves here.",
+		"Carry it well. Someday you'll pass it to someone else.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.004"] = {
+		"That's enough for one lesson. The rest you'll learn out there, the hard way.",
+		"Enough for now. The world teaches the parts I can't.",
+	},
+	["org.npcd_trainer_bye.w28.tbye.005"] = {
+		"Come back when you're ready for more. I don't go anywhere.",
+		"My door stays open. Bring me your questions when they pile up.",
+	},
 ]==])
