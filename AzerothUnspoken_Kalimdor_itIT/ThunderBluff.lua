@@ -8508,7 +8508,7 @@ AU:RegisterRegionalTexts("mulgore", "itIT", "kalimdor_thunderbluff", [==[
 		"Qui accanto qualcuno è appena arrivato al bello della storia. Ovviamente è proprio adesso che la pietra parte.",
 	},
 	["thb.travel.w27.stone.007"] = {
-		"attira un vitello che si siede a guardare il bagliore della pietra, e che resta seduto, perplesso, quando non c'è più niente da vedere.",
+		"attira un vitello che si siede a guardare il bagliore della pietra, e che non si muove, con aria perplessa, quando non c'è più niente da vedere.",
 		"si attira lo sguardo di un vitello mentre la pietra si accende; il vitello si sporge, poi si guarda intorno cercando dove sia finita quella figura.",
 		"diventa un piccolo spettacolo per due vitelli, che battono le mani quando la luce si spegne e poi ne discutono.",
 	},
