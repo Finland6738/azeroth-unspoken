@@ -8,6 +8,46 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W26: the small pools of the capitals Ironforge and Undercity (issue #138)
+
+The twenty-sixth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need. Its pools were the first
+row of the table: the small pools of the **capital Ironforge** (1,266 texts over 27 events) and of the **capital
+Undercity** (1,734 over 14 events), all with the `zone` condition. **1,197 intentions, 3,000 texts per language**
+(6,000 in both), written by fifteen parallel writer subagents (authors `ai-w26-<unit>`, Opus at medium effort), each
+on its own events, angle and id families, trimmed to each pool's need (no text over it: 34 third variants dropped),
+and passed through the archive (drafts, `cli dups --state draft` with no exact and no near duplicate and no over-used
+opening or closing, submit, owner sample, approve, export; the round trip is an empty diff). No literary piece and no
+`tier` field; the invented sayings and customs are attributed to a voice. The addon goes from 32,448 to **33,645
+intentions** and from 77,642 to **80,642 texts per language**. Ids are `ifo.<event>.w26.<family>.NNN` in
+`eastern_ironforge` and `und.<event>.w26.<family>.NNN` in `eastern_undercity`. [Review sheet](docs/content/reviews/W26.md).
+
+- **Added: Undercity** (705 intentions): quest turn-ins (`quest_complete`, 484 texts: the hand-over itself by kind of
+  giver, and what comes after it), NPC meetings (`npc_meet`, 293: guard, innkeeper, merchant, trainer, questgiver,
+  banker; the bat handler stands outside the city), its quarters (`subzone_enter`, 289: Trade, Magic, Rogues', War and
+  Royal Quarter, The Apothecarium), rest (175), the weather of Tirisfal felt below (`weather_change`, 165: rain,
+  storm, fog, clear, only as signs and word), dawn (12), `greet` 67, `farewell` 53, `thanks` 40, returns
+  (`memory_return`, 52), the hearthstone (26) and the opening words of a guard, the innkeeper and a merchant (26 each).
+- **Added: Ironforge** (492 intentions): its districts (`subzone_enter`, 289: The Great Forge, The Commons, The
+  Military Ward, The Mystic Ward, Tinker Town, Hall of Explorers, The High Seat, The Forlorn Cavern), rest (176), the
+  weather of Dun Morogh as it reaches the mountain (`weather_change`, 166: snow, storm, fog, clear), dawn and dusk (20
+  each), the commands said there (`greet` 67, `farewell` 53, `thanks` 40, `jest`, `pray`, `toast` 20 each), NPC
+  meetings (70, ten per role), returns (52), the hearthstone (26), reputation (13) and the dialogue of its guards,
+  innkeeper, merchants, gryphon master and trainers (`npcd_*`, 214 over twelve nodes).
+- **A zone line holds for the whole city and nothing more**, as in W16-W25: no "our people", home ground, the king or
+  the queen as the speaker's own without a `race` or `faction` of the city's side (at most 1 line in 8 per writer),
+  no claim that the character is new, no district named as "here" without its client `subzone` (only the
+  `subzone_enter` lines write one), no fight against the citizens, no mount kind as the character's own without the
+  side, and the Forsaken body rule everywhere (in Undercity also no own rot, sleep or hunger without
+  `race = "Scourge"`). Both cities are roofed: no line sees the sky; Undercity lines write no `time` or `indoors` and
+  `weather` only on its own event; Ironforge lines write no `indoors` (the client flag is uncertain there) and `time`
+  or `weather` only as signs from the gate. A rest line never says how the character came in. Client names stay
+  English in Italian.
+- **The gap after W26** (per language): soft and strict need met (gap **0**); random need 276,109, gap **198,964**
+  (was 201,964, exactly 3,000 less). **69 waves** left. The next row of WAVES.md is now the small pools of the capital
+  **Thunder Bluff** (1,256), Stormwind City (911) and Darnassus (699).
+- **Measured.** @@MEASURED@@
+- **Tests:** counts: base intentions 33602, lines loaded 33609; README totals. No test needed a change of logic.
+
 ### Content wave W25: the capital Undercity, its thoughts and quest turn-ins, and the flights of Teldrassil and Tirisfal Glades (issue #138)
 
 The twenty-fifth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), strict and random need. Its pools were

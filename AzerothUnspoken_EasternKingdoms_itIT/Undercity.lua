@@ -4168,4 +4168,3148 @@ AU:RegisterRegionalTexts("tirisfalglades", "itIT", "eastern_undercity", [==[
 		"Se la gratitudine quaggiù fosse più secca, ci si accenderebbe il fuoco.",
 		"Attenzione, tutto questo entusiasmo potrebbe crepare i muri.",
 	},
+	["und.dawn.w26.firstlight.001"] = {
+		"vede gli impiegati della banca sciogliere i registri e allineare penne nuove in una fila ordinata, il primo gesto preciso dell'alba della città.",
+		"osserva un banditore appendere alla bacheca i primi lotti dell'alba, lisciando ogni avviso col taglio della mano.",
+		"sente le imposte ripiegarsi di bancarella in bancarella lungo l'anello, un mercante dopo l'altro: l'alba arriva quaggiù come un rumore di cardini.",
+	},
+	["und.dawn.w26.firstlight.002"] = {
+		"I clienti vivi escono alla spicciolata dalle stanze della locanda, si strofinano la faccia, rigidi e con gli occhi socchiusi. È l'unica campana dell'alba che questa città possieda.",
+		"Vicino alla locanda borbotta un bollitore per gli ospiti che hanno ancora bisogno di scaldarsi. Lassù dev'essere l'alba: i morti non si scomodano per un bollitore.",
+		"Passa davanti alla banca un orco che sbadiglia tanto da far schioccare le zanne, e dietro di lui un troll coi capelli schiacciati da una parte. L'alba, dunque. I morti non hanno mai quell'aria.",
+	},
+	["und.dawn.w26.firstlight.003"] = {
+		"Dev'essere l'alba. La fila alla banca è appena raddoppiata e sono tutti di malumore.",
+		"Lassù è l'alba, direi. Gli speziali hanno acceso i primi fornelli.",
+		"Odore d'alba: olio di lampada, inchiostro fresco e la prima lamentela di qualcuno.",
+	},
+	["und.dawn.w26.firstlight.004"] = {
+		"sente partire, dalle parti del War Quarter, il primo cozzare cadenzato delle esercitazioni, gli istruttori che scandiscono il ritmo: l'alba arriva in città come un orario.",
+		"nota che le bancarelle che vendono ai vivi sono le prime a esporre la merce: pane, formaggio, mele secche. Lassù è l'alba, e gli ospiti verranno a cercarla.",
+		"conta un gruppetto di raccoglitori dei Reietti che si caricano in spalla i cesti vuoti e si dirigono insieme agli ascensori, come braccianti che all'alba partono per i campi.",
+	},
+	["und.farewell.w26.godspeed.001"] = {
+		"Vai pure. Qualunque cosa tu stia per fare, io non ho visto uscire nessuno.",
+		"Addio. Se qualcuno chiede, tu qui non c'eri, e io nemmeno.",
+		"Va'. Questa città sa tenere i segreti: conta la tua partenza fra quelli.",
+	},
+	["und.farewell.w26.godspeed.002"] = {
+		"Tieniti dal lato illuminato dei passaggi, e stammi bene.",
+		"Arrivederci. Resta dove ci sono le torce: gli angoli bui hanno già i loro inquilini.",
+		"Prendi la via più illuminata per uscire, se ce n'è una. Abbi cura di te.",
+	},
+	["und.farewell.w26.godspeed.003"] = {
+		"Tieni stretta la tua volontà, e addio.",
+		"Va' senza padroni. Nessuna voce di comando nella tua testa, ovunque tu cammini.",
+		"Che la strada tu possa sempre sceglierla da te. Per questo diritto abbiamo lottato abbastanza.",
+	},
+	["und.farewell.w26.godspeed.004"] = {
+		"Addio. Anche la parte dell'Orda che vive sotto una rovina ti augura ogni bene.",
+		"Forza a te lungo la strada. Di' al Capoguerra che i Reietti tengono fede al patto.",
+		"Buon viaggio, e tieni alto il nome dell'Orda, lassù.",
+	},
+	["und.farewell.w26.godspeed.005"] = {
+		"Ciao. Mi fermo qui: questa città ripete tutto quello che dici.",
+		"Ciao, ciao, ciao. Solo uno l'ho detto io.",
+		"Addio! Ecco: le volte continueranno a ripeterlo per un bel pezzo.",
+	},
+	["und.farewell.w26.godspeed.006"] = {
+		"Arrivederci! Se trovi l'uscita al primo colpo, non dirlo in giro: la gente si ingelosisce.",
+		"Vai. A sinistra, poi a destra, poi chiedi a una guardia. Fanno tutti così.",
+		"Ci vediamo. L'uscita è verso l'alto; oltre questo, non so aiutarti.",
+	},
+	["und.farewell.w26.godspeed.007"] = {
+		"Addio. Se un pipistrello si interessa a te mentre esci, non dargli corda.",
+		"Ciao, allora. E se qualcosa ti sbatte le ali vicino all'orecchio, tira dritto.",
+		"Arrivederci. Ad accompagnarti fuori ci pensano i pipistrelli: accompagnano tutti, che lo si voglia o no.",
+	},
+	["und.farewell.w26.godspeed.008"] = {
+		"Ti lascio andare. Piano, però: qui nessuno ama le porte sbattute.",
+		"Va' in silenzio, e stammi bene. La città preferisce gli addii gentili.",
+		"Vattene senza clamore: in questa città si fa così. Arrivederci.",
+	},
+	["und.farewell.w26.godspeed.009"] = {
+		"Buona strada, che sia verso l'alto o ancora più giù.",
+		"Buon viaggio, in qualunque direzione ti porti l'ascensore.",
+		"Addio. C'è chi lascia questa città per Tirisfal, chi per posti più profondi. Scegli bene.",
+	},
+	["und.farewell.w26.godspeed.010"] = {
+		"È tutto, allora. Fila via, e stai lontano dal verde.",
+		"Su, vai. E qualunque cosa ti cada vicino a un canale, lasciala dov'è.",
+		"Addio. Occhio alla melma, lungo la strada: è meno paziente di quanto sembri.",
+	},
+	["und.farewell.w26.godspeed.011"] = {
+		"Arrivederci. E qualunque cosa ti offra uno speziale mentre esci, la risposta è no.",
+		"Abbi cura di te. Non bere niente che bolla senza un fuoco sotto.",
+		"Fila via, e alla larga dai campioni omaggio: in questa città non c'è niente di gratis.",
+	},
+	["und.farewell.w26.godspeed.012"] = {
+		"Abbi riguardo di te. Questi anelli inghiottono la gente senza rumore: non lasciarti prendere.",
+		"Va' con prudenza. Questa città perde le persone come le case vecchie perdono le chiavi.",
+		"Fa' attenzione. Mi spiacerebbe sapere che hai sbagliato svolta finendo in qualche posto buio.",
+	},
+	["und.farewell.w26.godspeed.013"] = {
+		"Addio, secondo l'antica cortesia: un inchino, una parola, e niente sguardi indietro.",
+		"Prendo congedo come si faceva alla corte di Lordaeron, così mi dicono: con un inchino troppo profondo per l'occasione.",
+		"Un inchino, allora, e mi congedo. Certe buone maniere sono sopravvissute al regno.",
+	},
+	["und.farewell.w26.godspeed.014"] = {
+		"Buon cammino. La Deathguard veglia su Tirisfal; tu pensa a te.",
+		"A presto. Se vai su, la Deathguard ti terrà d'occhio fino a Brill, più o meno.",
+		"Va' con cautela. Le guardie possono sorvegliare le strade, non le tue spalle.",
+	},
+	["und.farewell.w26.godspeed.015"] = {
+		"Addio. Tieni lo zaino chiuso: per i ratti una borsa aperta è un invito.",
+		"Ciao. Occhio ai lacci della borsa: i ratti di questa città hanno i denti svelti.",
+		"Vai pure. Controlla le tasche, una volta in cima: i ratti sono scrupolosi.",
+	},
+	["und.farewell.w26.godspeed.016"] = {
+		"Fa' attenzione, lassù. La Scarlet Crusade accende i roghi prima di fare domande.",
+		"Addio. Stai alla larga dalle strade della Scarlet Crusade: prima bruciano, poi pregano.",
+		"Abbi cura di te. Tabarri rossi su una collina vogliono dire: fai il giro lungo.",
+	},
+	["und.farewell.w26.godspeed.017"] = {
+		"A presto. Se ti servo, cercami in fila alla casa d'aste: ormai ci abito.",
+		"Ciao! Sarò in banca, a litigare con un registro.",
+		"Addio! Mi troverai dove la fila è più lunga.",
+	},
+	["und.farewell.w26.godspeed.018"] = {
+		"Già te ne vai? Allora vai. La città resterà quaggiù, uguale a se stessa.",
+		"Addio. Queste sale hanno visto andarsene un regno intero; una partenza in più non le turberà.",
+	},
+	["und.greet.w26.salute.001"] = {
+		"Ciao! Se ho un colorito verdognolo, prenditela con le lampade: lo fanno a tutti.",
+		"Salve. Tu sei verde, io sono verde: è la luce, non la compagnia.",
+		"Ehilà. Non preoccuparti del colore della tua faccia: questa città tinge chiunque.",
+	},
+	["und.greet.w26.salute.002"] = {
+		"Ciao. Scusa, ho preso il vizio del posto di parlare sottovoce.",
+		"Che bello vederti. Perdona il tono basso: queste sale sembrano pretenderlo.",
+		"Psst. Salve. Non so perché sto bisbigliando, ma lo fanno tutti.",
+	},
+	["und.greet.w26.salute.003"] = {
+		"Salute a te. La tua mente è tua, la mia è mia: come saluto basta e avanza.",
+		"Libero arbitrio a te. È l'unico dono che il Re dei Lich non può riprendersi.",
+		"Salve. Nessuno ti tira i fili? Bene. Allora siamo in due a non avere padroni.",
+	},
+	["und.greet.w26.salute.004"] = {
+		"Saluti, e che la Dama Oscura vegli su di te.",
+		"Salute, nella città della Regina Banshee. Lei protegge tutti noi; il minimo che le dobbiamo è un cenno.",
+		"Ciao. L'ombra della Dama Oscura copre tutta la città: sei in buone mani.",
+	},
+	["und.greet.w26.salute.005"] = {
+		"Salute a chi sta con l'Orda. I nostri alleati tengono una casa strana, ma ben sorvegliata.",
+		"Forza e onore, anche a questa profondità.",
+		"Buon incontro. Anche sotto un regno in rovina, il patto tiene.",
+	},
+	["und.greet.w26.salute.006"] = {
+		"Ciao. Se senti squittire alle tue spalle, è un ratto. Non io.",
+		"Salve! Non badare al ratto sul mio stivale: crede che ci abbiano già presentati.",
+		"Oh, ciao. Ti avevo scambiato per l'ennesimo ratto. Sei una compagnia molto migliore.",
+	},
+	["und.greet.w26.salute.007"] = {
+		"Ti saluto secondo l'antica cortesia di Lordaeron. Qualcuno quaggiù dovrà pur mantenerla.",
+		"Un inchino, come a corte quando lassù c'era ancora una corte. Ciao.",
+		"Buon incontro. Mi dicono che i nobili di Lordaeron salutassero con la mano sul cuore: prendo in prestito l'usanza.",
+	},
+	["und.greet.w26.salute.008"] = {
+		"Salute, e pace ai tuoi affari, quali che siano. Qui nessuno fa domande.",
+		"Ciao. Non ti chiedo cosa ti porta qui: in questa città è la cosa educata da fare.",
+		"Salve. Le tue faccende restano tue; volevo solo salutarti.",
+	},
+	["und.greet.w26.salute.009"] = {
+		"Ciao. Mani fredde? Anche le mie. La pietra le raffredda a tutti.",
+		"Salve. Perdona le dita gelide: queste volte lasciano il gelo addosso a tutto.",
+		"Piacere. Sfregati pure le mani, se vuoi: qui nessuno lo troverà strano.",
+	},
+	["und.greet.w26.salute.010"] = {
+		"Ciao. Accostati un attimo: sta passando qualcosa di grosso e ricucito.",
+		"Salve. Lasciamo passare prima il bestione, poi parliamo.",
+		"Ah, salve. Occhio ai piedi: la guardia più grossa della città sta facendo il suo giro.",
+	},
+	["und.greet.w26.salute.011"] = {
+		"Salve. Ti offrirei da accendere, ma questa città di torce ne ha d'avanzo.",
+		"Ciao! Torce in abbondanza, verde in abbondanza. Che bello vedere una faccia lì in mezzo.",
+		"Piacere di conoscerti. Mettiti vicino alla torcia: per un bel tratto è la cosa più amichevole che ci sia.",
+	},
+	["und.greet.w26.salute.012"] = {
+		"Ciao. Qualunque cosa ti abbia portato sotto le rovine, spero valesse la discesa.",
+		"Salve. Fin quaggiù la strada è lunga; bel gesto, averla fatta.",
+		"Eccoti qui, in fondo a tutto. Ciao.",
+	},
+	["und.greet.w26.salute.013"] = {
+		"Ciao. Fa bene sentire una voce, in questa città, che non stia contando monete o dando ordini.",
+		"Salve. Quasi tutte le voci in queste sale abbaiano o borbottano. Spero che la tua no.",
+		"Ah, un saluto. Quaggiù è più raro dell'oro, quindi: ciao.",
+	},
+	["und.greet.w26.salute.014"] = {
+		"Ti saluto come, a sentire una guardia, i custodi delle cripte salutavano chi veniva a piangere: piano, tenendo la porta.",
+		"Sottovoce, allora, come si parlava in queste cripte quando furono scavate. Salve.",
+		"Ciao, a voce bassa, per un vecchio rispetto. Queste sale hanno accolto i morti molto prima di accogliere una città.",
+	},
+	["und.greet.w26.salute.015"] = {
+		"Ciao! Anche tu in fila? I cassieri della banca se la prendono comoda con ogni moneta.",
+		"Salve. Se aspetti i banditori dell'asta, mettiti l'anima in pace: non hanno fretta.",
+		"Ehi. Affari nel Trade Quarter, o sei solo di passaggio per gli anelli?",
+	},
+	["und.greet.w26.salute.016"] = {
+		"Salve. Facciamola breve: i miei piedi hanno già fatto sei giri di anelli.",
+		"Ciao. Il saluto è tutto qui: questa città non premia quelli lunghi.",
+		"Mh. Ciao. Non badare al muso lungo: ce l'ho con l'umidità.",
+	},
+	["und.greet.w26.salute.017"] = {
+		"Ciao. Abbassati un po': ai pipistrelli piace questa altezza, chissà perché.",
+		"Salve! Qualcosa di coriaceo mi ha sfiorato i capelli. Voglio credere che fosse un pipistrello.",
+	},
+	["und.greet.w26.salute.018"] = {
+		"Ciao. Per un attimo ho scambiato la tua sagoma per un'ombra sul muro. Meglio una faccia.",
+		"Salve. Con questa luce tutti sembrano sagome finché non aprono bocca. Tu l'hai aperta: ciao.",
+		"Ah, c'è davvero qualcuno. Ciao. La luce delle torce fa scherzi su questi muri.",
+	},
+	["und.greet.w26.salute.019"] = {
+		"Ciao! Puzzo di Apothecarium? Ci sono {g:passato|passata} davanti una volta e l'odore non se n'è più andato.",
+		"Salve. Se strizzo gli occhi, è colpa dei fumi degli speziali, non tua.",
+		"Ehi. Non starmi troppo vicino: ho girato intorno ai tini degli speziali.",
+	},
+	["und.greet.w26.salute.020"] = {
+		"Un cenno del capo per te, e pure un saluto come si deve. Al fresco le buone maniere si conservano.",
+		"Saluti, come si deve. In una città di cenni secchi, mi piace dire la parola intera.",
+		"Ciao, con tanto di inchino. La città sarà cupa, ma io non devo per forza esserlo.",
+	},
+	["und.greet.w26.salute.021"] = {
+		"Ciao. Ciao. Il secondo l'hanno detto le volte: rispondono al posto mio.",
+		"Salve, piano. Di' qualcosa più forte e gli archi te lo ripetono.",
+		"Ehi! Pardon, mi è uscito più forte del previsto. La pietra lo fa rimbalzare ovunque.",
+	},
+	["und.greet.w26.salute.022"] = {
+		"Salve. Mezzo mondo vorrebbe questa città bruciata: una parola gentile vale il doppio.",
+		"Ciao. Con tanta gente lassù che vorrebbe veder sparire questo posto, saluto chiunque posso.",
+		"Piacere di conoscerti. La Scarlet Crusade predica il rogo per queste sale; io preferisco offrire un saluto.",
+	},
+	["und.greet.w26.salute.023"] = {
+		"Ciao. Fai un sorriso alla guardia: le piace sapere chi parla con chi.",
+		"Salve. Le guardie tengono d'occhio questa chiacchierata: diamo loro qualcosa di noioso da riferire.",
+	},
+	["und.memory_return.w26.return.001"] = {
+		"attraversa un ponte senza sfiorare il parapetto, e all'ultimo afferra il paletto allentato prima che dondoli, come sa fare solo chi ci passa spesso.",
+		"scavalca senza guardare la sola lastra incrinata ai piedi di una rampa: i suoi piedi l'hanno imparata qualche visita fa.",
+		"percorre la lunga curva dell'anello con passo regolare, e svolta un passo prima dell'arco che cerca.",
+	},
+	["und.memory_return.w26.return.002"] = {
+		"Ho riconosciuto la città dall'orecchio prima che dagli occhi: il clangore di un certo cancello, lo stridio di una cassa trascinata nel solito solco. La mia memoria tiene i suoni meglio dei volti.",
+		"Strano che cosa torna per primo. Non gli archi: un cancello lungo l'anello che, quando si chiude, batte due colpi. Sempre due.",
+	},
+	["und.memory_return.w26.return.003"] = {
+		"Più di un mese via, e la cassa che qualcuno ha lasciato vicino alla banca è ancora lì, inchiodata. Quaggiù nessuno ha fretta di scoprire che cosa c'è dentro le cose.",
+		"Oltre un mese, e quella cassa accanto alla banca non si è spostata di un dito. Comincio a pensare che abiti qui.",
+		"Un mese abbondante lassù, e la città ha cambiato una sola cosa che io veda: una lampada nuova sulla curva dove inciampavo sempre. Dev'essere inciampato qualcun altro.",
+	},
+	["und.memory_return.w26.return.004"] = {
+		"incrocia un facchino curvo sotto una cassa, e ha la strana impressione che siano lo stesso facchino e la stessa cassa di una settimana fa.",
+		"riconosce sull'anello un facchino, una settimana più vecchio e identico a prima, sempre con qualcosa di pesante da portare altrove.",
+	},
+	["und.memory_return.w26.return.005"] = {
+		"Non conto più gli anelli mentre li percorro. Li contano i piedi per me, e finora non hanno mai sbagliato.",
+		"A un certo punto, tra una visita e l'altra, ho smesso di leggere gli archi. Ora so dove sono come so qual è la destra e qual è la sinistra.",
+		"C'era un tempo in cui mi servivano le insegne. Non saprei dire quando è finito: so solo che, qualche visita fa, ho smesso di alzare gli occhi.",
+	},
+	["und.memory_return.w26.return.006"] = {
+		"Eccomi quaggiù. Qualcuno avverta i ratti, vorranno dare una sistemata.",
+		"Sono {g:tornato|tornata}. No, non alzatevi, nessuno. Non che ci pensaste.",
+	},
+	["und.memory_return.w26.return.007"] = {
+		"Questa pietra non tiene traccia dell'ultima volta che l'ho percorsa. Io invece la tengo tutta, curva per curva. Non mi pare uno scambio equo.",
+		"Io ricordo questa città nei dettagli; lei di me non ricorda niente. È il solito accordo fra le persone e la pietra.",
+	},
+	["und.memory_return.w26.return.008"] = {
+		"Casa, per quanto ne abbia una. L'umido mi torna nelle giunture come un gatto nella sua poltrona, e non mi dispiace.",
+		"L'ultima rampa, e qualcosa nelle mie spalle ricucite si scioglie. Il mondo di sopra è in prestito. Questo è nostro.",
+		"Gli stendardi della Dama Oscura, il passo lento della mia gente. Tornare è l'unica parte del viaggio che non ho mai dovuto imparare.",
+	},
+	["und.memory_return.w26.return.009"] = {
+		"Ho imparato a portarmi i guanti, quaggiù. Il freddo di queste volte cerca prima le dita dei vivi, e le mie se le ricorda.",
+		"A ogni visita mi vesto un po' meglio per questo posto: mantello più pesante, guanti più caldi. Ai morti non servono, e mi guardano imbacuccarmi con educato interesse.",
+	},
+	["und.memory_return.w26.return.010"] = {
+		"Fa piacere vedere la città dei nostri alleati ancora in piedi. Dite a chi si occupa dell'umido che l'Orda gli manda i suoi saluti.",
+		"Rieccomi tra gli alleati. Ancora non sorridono, e io ancora non me lo aspetto. Funziona così.",
+	},
+	["und.memory_return.w26.return.011"] = {
+		"Ormai ho una panca. Non me l'ha data nessuno: mi ci sono {g:seduto|seduta} tante volte che ha cominciato a sembrarmi mia.",
+		"C'è un tratto di muro vicino alla banca che combacia esattamente con la mia schiena. Non l'ho scelto io; visita dopo visita, ha scelto lui me.",
+		"Qualche visita fa ho preso l'abitudine di sedermi sempre nello stesso punto vicino alla casa d'aste. Adesso mi sembrerebbe strano sedermi altrove.",
+	},
+	["und.memory_return.w26.return.012"] = {
+		"scambia un breve cenno con un mercante dietro il banco; nessuno dei due parla, ed entrambi sembrano considerare la faccenda chiusa.",
+		"incrocia lo sguardo di una guardia al suo posto e riceve in cambio la più piccola inclinazione di elmo: da quella guardia, vale come un benvenuto.",
+	},
+	["und.memory_return.w26.return.013"] = {
+		"Settimane lontano, e i miei occhi ricordano ancora la penombra verde di quaggiù. Ogni volta ci si abituano più in fretta, come una chiave nella serratura che conosce.",
+		"Più di due settimane via, e il primo tratto dell'anello è una macchia verde. Poi gli occhi ritrovano il trucco di questo posto, e gli angoli riaffiorano uno per uno.",
+	},
+	["und.memory_return.w26.return.014"] = {
+		"Chiedetemi la strada, forza. Sbaglio molto meno di una volta.",
+		"Ormai conosco questi anelli abbastanza da dare indicazioni. Giuste, per lo più.",
+		"Serve una mano a orientarsi? Vengo qui da abbastanza tempo da sapermi perdere come si deve.",
+	},
+	["und.memory_return.w26.return.015"] = {
+		"Nel mio ricordo l'anello curvava a sinistra. Curva a destra. Mi sono {g:portato|portata} dietro questa città allo specchio, e mi è servita benissimo.",
+		"Avrei giurato che la banca stesse dall'altra parte. La memoria è una cartografa distratta, eppure fin qui mi ci ha portato.",
+	},
+	["und.memory_return.w26.return.016"] = {
+		"L'ultima volta qui è finita male. Adesso cammino più piano, come se il pavimento potesse ricordarselo.",
+		"La mia ultima visita mi ha lasciato l'amaro in bocca. La città non se n'è accorta, e quell'indifferenza è una gentilezza che accetto.",
+		"L'altra volta me ne sono {g:andato|andata} da qui in pessimo stato. Quaggiù nessuno fa domande su certe cose. Mai provata tanta gratitudine per le buone maniere di una città.",
+	},
+	["und.memory_return.w26.return.017"] = {
+		"si ferma un attimo ai piedi di una rampa, come per un pensiero arrivato in ritardo, poi scende senza voltarsi.",
+		"indugia su un ponte più del necessario, una mano sul parapetto, prima di riprendere a camminare con passo più fermo.",
+	},
+	["und.memory_return.w26.return.018"] = {
+		"L'ultima volta questa città mi ha visto al mio peggio. Va bene: adesso mi vedrà andare via con le cose a posto.",
+		"Alla mia ultima visita le cose sono andate storte. Torno con la mano più ferma e meno illusioni; vediamo che ne pensa la città.",
+		"Qui, l'altra volta, ho perso qualche pezzo per strada. Stavolta intendo tenerli tutti al loro posto.",
+	},
+	["und.memory_return.w26.return.019"] = {
+		"Com'è andata la mia ultima visita? Male. Non parliamone, e cerchiamo di non farne un'altra uguale.",
+		"L'altra volta qui è andata male. Stavolta mi accontento della noia.",
+	},
+	["und.memory_return.w26.return.020"] = {
+		"Qui la gente è abituata a chi torna in condizioni peggiori di quando è partito. Nessuno chiede, e quel non chiedere è una cortesia di cui non sapevo di avere bisogno.",
+		"In una città di gente tornata dal peggio, la mia brutta visita sembra piccola. Non più leggera: solo più piccola, accanto alle loro.",
+	},
+	["und.memory_return.w26.return.021"] = {
+		"Poco più di una settimana via. I canali non sono saliti né scesi di un dito, per quanto vedo. Mi accorgo che un po' me lo aspettavo.",
+		"Più di una settimana, e mi sorprendo a frugare la città in cerca di cambiamenti, come una tasca in cerca di monete. Non manca niente. E non c'è niente in più.",
+	},
+	["und.memory_return.w26.return.022"] = {
+		"passa dritto davanti al richiamo ben rodato di un mercante senza rallentare, con la serena sordità di chi l'ha sentito a ogni visita.",
+		"gira con precisione attorno al banco dove aspetta il venditore più rumoroso: una deviazione imparata qualche visita fa, a cui ormai non pensa più.",
+	},
+	["und.npc_meet.w26.asker.001"] = {
+		"deve aspettare che chi chiede finisca una riga di scrittura, la tamponi due volte e chiuda il calamaio; solo allora comincia la richiesta, con una voce che sembra un fruscio di pagine.",
+		"resta davanti allo scrittoio finché l'ultima parola di una lettera non è scritta e asciugata col polverino, e allora riceve l'attenzione intera, e piuttosto inquietante, di chi ha da chiedere.",
+		"aspetta che una penna d'oca finisca il suo lavoro, che si prema la carta assorbente, che si chiuda un cassetto, e solo allora riceve uno sguardo, come chi risponde a una convocazione.",
+	},
+	["und.npc_meet.w26.asker.002"] = {
+		"Altrove ti dicono che solo tu puoi aiutare. Quaggiù mi si dice che vado bene. Stranamente, mi fido di più.",
+		"Nessuna lusinga nella richiesta. «Sei disponibile», mi si dice, «e tanto basta». Ho avuto lettere di raccomandazione peggiori.",
+		"«Andrai bene», dice chi chiede, e in un'altra città farebbe male. Qui suona come una serratura girata dal verso giusto.",
+	},
+	["und.npc_meet.w26.asker.003"] = {
+		"Se l'hai provata e riprovata, sono {g:pronto|pronta} a sentire la versione definitiva.",
+		"Comincia da dove comincia. Ti sto dietro.",
+		"Lascia stare le cortesie. Qui sono bellissime, ma ti sto già ascoltando.",
+	},
+	["und.npc_meet.w26.asker.004"] = {
+		"Prima di dire una parola, chi chiede guarda oltre la mia spalla, poi oltre l'altra. In questa città una richiesta è una cosa che nessun altro deve sentire.",
+		"Un'occhiata a sinistra, una a destra, un passo più in fondo alla nicchia. Quello che viene dopo è per me e per i muri, per nessun altro.",
+		"Chi chiede aspetta che due Reietti di passaggio girino l'angolo prima di aprire bocca. Quaggiù i muri hanno orecchie, e le orecchie prendono appunti.",
+	},
+	["und.npc_meet.w26.asker.005"] = {
+		"sente chi chiede presentarsi con un nome, un titolo e il nome dell'ufficio che concede quel titolo, tutto in un'unica frase polverosa e senza pause.",
+		"riceve un breve inchino formale e una lunga presentazione formale, ogni grado e ogni incarico elencati, come se la vecchia corte tenesse ancora i verbali.",
+	},
+	["und.npc_meet.w26.asker.006"] = {
+		"Chi chiede parla di compenso prima di qualunque altra cosa. Non è avidità, credo. A Undercity è il modo di far capire che si fa sul serio.",
+		"Prima le condizioni, poi il guaio. È al contrario di come si fa altrove, e molto meno incline a finire in lite.",
+		"Il compenso si sistema in una frase, prima ancora di dare un nome al guaio. Comincia a piacermi come si fanno gli affari da queste parti.",
+	},
+	["und.npc_meet.w26.asker.007"] = {
+		"nota che chi chiede piega un pezzetto di carta in quadrati sempre più piccoli per tutto il preambolo, finché non diventa grande come un'unghia.",
+		"guarda un foglietto venire piegato, e ripiegato, da dita che sembrano non accorgersene, mentre la richiesta si prende il suo tempo.",
+		"vede un'unghia andare avanti e indietro sul bordo del tavolo, lungo un solco che chi chiede scava evidentemente da anni.",
+	},
+	["und.npc_meet.w26.asker.008"] = {
+		"«Un tempo avrei fatto da me», comincia così. Nessuna spiegazione di cosa sia cambiato. In questa città la risposta è quasi sempre la stessa, e non serve dirla.",
+		"Il preambolo si apre con ciò che chi chiede sapeva fare, una volta. Il resto resta sospeso nella pausa, e io non la riempio.",
+	},
+	["und.npc_meet.w26.asker.009"] = {
+		"È una pausa molto lunga. È per effetto, o stai decidendo se valgo la pena?",
+		"Posso aspettare quanto te. Anzi, no, credo proprio di no. Dimmi pure.",
+		"Le prove dei silenzi le fai sempre, o questo l'hai tenuto per me?",
+	},
+	["und.npc_meet.w26.asker.010"] = {
+		"La parola «Orda» arriva con una piccola pausa davanti, come se la si stesse provando addosso. I Reietti non si sono ancora abituati a chiedere favori all'Orda.",
+		"Ogni frase di chi chiede finisce con «per il patto», detto con cura, come una parola d'ordine. Chiedere favori all'Orda, quaggiù, è un'abitudine ancora nuova.",
+	},
+	["und.npc_meet.w26.asker.011"] = {
+		"si vede avvicinare una lampada al viso per un momento, mentre chi chiede ne studia i tratti in cerca di qualunque cosa qui si cerchi in una faccia.",
+		"viene {g:esaminato|esaminata} alla luce di una lampada, in fretta e senza riguardi, prima che chi chiede la posi e sembri aver deciso qualcosa.",
+		"resta per un lungo momento nel giallo di una lanterna, poi ne viene {g:liberato|liberata}, come se chi chiede avesse letto quanto bastava.",
+	},
+	["und.npc_meet.w26.asker.012"] = {
+		"Prima della richiesta mi si offre da sedere: il coperchio di una vecchia bara posato su due casse. Rifiutare sembra scortese. Chiedere di chi fosse la bara, ancora di più.",
+		"Chi chiede batte la mano su una panca per me, una lastra di marmo antico con le lettere consumate sul davanti. Mi siedo. È chiaramente a questo che serve, adesso.",
+	},
+	["und.npc_meet.w26.asker.013"] = {
+		"si sente rivolgere la parola a metà frase, come se chi chiede stesse spiegando la faccenda al muro da un pezzo e avesse appena trovato qualcuno che ascolta meglio.",
+		"arriva nel mezzo di un discorso già cominciato, che chi chiede prosegue senza fermarsi, solo che adesso {g:lo|la} guarda in faccia.",
+	},
+	["und.npc_meet.w26.asker.014"] = {
+		"La cortesia è perfetta, e proprio per questo ascolto con più attenzione quello che c'è sotto. In questa città una richiesta è raramente solo ciò che dice.",
+		"Educata, precisa, calmissima. Ho imparato a riascoltare le richieste tranquille di Undercity una seconda volta, dopo che la prima è finita.",
+		"Ogni cortesia è al suo posto, ogni parola scelta. Annuisco e tengo una piccola parte di me in piedi vicino all'uscio.",
+	},
+	["und.npc_meet.w26.asker.015"] = {
+		"Dillo come ti serve dirlo. Giudicherò dopo, non durante.",
+		"Ascolto tutto prima di rispondere. Ti pare giusto?",
+	},
+	["und.npc_meet.w26.asker.016"] = {
+		"viene {g:chiamato|chiamata} dentro dal corridoio da una mano che spunta da una porta socchiusa, e trova chi chiede già a sedere, come se il colloquio fosse stato prenotato.",
+		"si accorge di chi chiede, fermo sulla soglia di una porta che un attimo prima era vuota, una mano alzata, non per salutare, solo per farsi vedere.",
+	},
+	["und.npc_meet.w26.asker.017"] = {
+		"Sul tavolo di chi chiede c'è un piccolo ritratto in cornice, a faccia in giù. Resta così per tutto il tempo, e così le mie domande.",
+		"Sul tavolo c'è un ritrattino girato contro il legno. Mi accorgo di non essere l'unica persona a evitare con cura di guardarlo.",
+	},
+	["und.npc_meet.w26.asker.018"] = {
+		"Quando chiede un altro Reietto, il preambolo è breve. Nessun sussulto, nessuna cortesia imbarazzata sulla mia faccia. Solo la faccenda, tra colleghi della tomba.",
+		"Nessuno finge di non vedere quel che resta della mia faccia, e nessuno la fissa. Tra i Reietti una richiesta può cominciare dalla richiesta.",
+	},
+	["und.npc_meet.w26.asker.019"] = {
+		"si sente chiedere, prima di ogni altra cosa, se sa leggere; la risposta viene annotata, e la richiesta prosegue.",
+		"deve rispondere prima di tutto, con grande serietà, a domande sulla propria calligrafia, e solo dopo a qualunque altra cosa.",
+	},
+	["und.npc_meet.w26.asker.020"] = {
+		"Ti ascolto. Non prometto. Ascolto.",
+		"Vai piano. Quaggiù ho imparato che contano i dettagli.",
+	},
+	["und.npc_meet.w26.hostess.001"] = {
+		"Il primo sguardo dell'oste va ai miei stivali: quanta strada, quanta usura, quanta stanchezza. La faccia viene dopo, e a quel punto il prezzo della stanza è già deciso.",
+		"Prima gli stivali, poi le spalle, poi la faccia. Quando arriva il benvenuto, tutta la mia strada è già stata letta dai piedi.",
+		"Gli osti di ogni dove leggono gli stivali prima della faccia. Questo lo fa più lentamente e con più scrupolo, e non gli sfugge niente.",
+	},
+	["und.npc_meet.w26.hostess.002"] = {
+		"si sente chiedere dall'oste, con educazione perfetta, che tipo di pasto desideri: quello che si mangia, o quello che ci si tiene davanti per compagnia.",
+		"sente l'oste porre la domanda senza il minimo imbarazzo: un piatto da mangiare, o un piatto per tenere occupate le mani?",
+		"si vede proporre due liste con la stessa voce pacata, una per chi mangia e una per chi si limita a ricordare di averlo fatto.",
+	},
+	["und.npc_meet.w26.hostess.003"] = {
+		"L'oste volta il registro degli ospiti su una pagina bianca. Le prime pagine, intravedo, sono in un'altra grafia e un altro inchiostro: nomi scritti dai vivi, prima della caduta.",
+		"Un registro pesante sul banco, aperto verso il fondo. Il davanti è più vecchio, tutto nomi sbiaditi. Qualcuno di loro, sospetto, adesso siede a questi tavoli.",
+		"Il registro è così vecchio che le prime pagine si sfogliano con due dita, con cautela, oltre i nomi dei vivi, fino a quella dove andrà il mio.",
+	},
+	["und.npc_meet.w26.hostess.004"] = {
+		"Un'offerta: fare di questa locanda la mia casa, con le parole che dicono tutti gli osti del mondo. Dette in una cripta, da un padrone di casa morto, suonano più strane e in qualche modo più sincere.",
+		"«Fai di questo posto la tua casa», dice l'oste, la stessa formula che ho sentito in ogni paese con un focolare. Qui sembra meno una formula e più un'offerta.",
+		"Lo dice come lo dicono tutti gli osti: questa locanda può essere casa tua. In una città costruita dentro una tomba, non mi aspettavo che l'offerta mi toccasse.",
+	},
+	["und.npc_meet.w26.hostess.005"] = {
+		"nota che l'oste cura il piccolo fuoco tenuto per gli ospiti vivi stando a distanza di un braccio, lo alimenta con le molle e non ci scalda mai una mano.",
+		"vede l'oste ravvivare le braci del braciere degli ospiti con un lungo ferro, tenendosi ben indietro, come si maneggia qualcosa di utile e poco amichevole.",
+		"si accorge che l'oste gira intorno al fuoco degli ospiti invece di passarci accanto, con una curva larga ed educata, come si aggira un cane addormentato sul pavimento.",
+	},
+	["und.npc_meet.w26.hostess.006"] = {
+		"Una sedia, una lampada, e nessuna domanda su dove sono {g:stato|stata}. L'ultima cosa la pago a parte.",
+		"Solo un angolo e una candela. Il resto del mondo può aspettare fuori dalla tua porta.",
+	},
+	["und.npc_meet.w26.hostess.007"] = {
+		"Senza guardare il registro, l'oste indica la stanza libera. Il terzo letto a sinistra scricchiola; il secondo non scricchiola dai tempi della piaga. Prendo il secondo.",
+		"Chiedi un letto silenzioso e l'oste ti presenta la voce di ogni letto, uno per uno, come un canattiere presenta i suoi segugi. Il mio, pare, sospira.",
+		"Ogni letto ha il suo carattere, spiega l'oste, e per me raccomanda il più mite. Vuol dire, scopro, quello che si lamenta meno.",
+	},
+	["und.npc_meet.w26.hostess.008"] = {
+		"guarda l'oste tirare fuori una panca larga e bassa senza che nessuno glielo chieda, mentre un tauren si china sotto l'architrave, e sistemarla dove il soffitto è più alto.",
+		"assiste mentre l'oste va a prendere sul retro uno sgabello largo il doppio degli altri, appena le corna di un tauren compaiono sulla porta.",
+	},
+	["und.npc_meet.w26.hostess.009"] = {
+		"Il benvenuto è perfetto parola per parola, il calore proprio dove dovrebbe stare quello di un oste. Come una vecchia aria su un violino incrinato: tutte le note giuste, e sotto le note manca qualcosa.",
+		"Ogni cortesia al suo posto, ogni frase lucidata. L'oste suona l'ospitalità come un musicista esegue a memoria un pezzo che non sente più.",
+	},
+	["und.npc_meet.w26.hostess.010"] = {
+		"Notizie da lassù? Le rovine sono sempre in rovina e la strada per Brill è sempre la strada per Brill.",
+		"Vuoi notizie? Il cortile è a pezzi come prima, Tirisfal è grigia come sempre, e i crociati sono scontenti come al solito.",
+	},
+	["und.npc_meet.w26.hostess.011"] = {
+		"Niente cibo offerto, e nessuno se l'aspettava. L'oste mette fuori una sedia, una candela e gli ultimi pettegolezzi. Per chi è morto è tutto il menù, ed è servito bene.",
+		"Tra due morti l'oste salta del tutto lo stufato e il discorso dei letti. Una sedia, un cenno, due chiacchiere sugli speziali. Mi sento di casa.",
+	},
+	["und.npc_meet.w26.hostess.012"] = {
+		"trova la candela del tavolo più vicino già smoccolata prima di arrivarci; l'oste ha il dono di vedere la strada di un ospite qualche passo prima.",
+		"viene {g:indirizzato|indirizzata} verso un tavolo dall'oste con un piccolo giro di polso, e ne trova lo stoppino appena tagliato, la sedia scostata proprio all'angolo giusto.",
+		"viene {g:accompagnato|accompagnata} a una sedia che l'oste ha già scostato dal tavolo, la candela accanto appena accesa, come se il suo arrivo fosse atteso da un po'.",
+	},
+	["und.npc_meet.w26.hostess.013"] = {
+		"Prima di tutto arrivano le scuse per l'umido delle stanze, come se fosse una mancanza personale. È l'unica cosa, a Undercity, per cui qualcuno sembri chiedere scusa.",
+		"Una parola di rammarico per l'umido, dall'oste, prima di ogni altra cosa. Quaggiù la cortesia si è conservata meglio della biancheria asciutta.",
+		"Prima del prezzo, prima del benvenuto, l'oste si dice dispiaciuto per l'umido. In questa città nessuno chiede scusa per il buio; per l'umido, pare, è diverso.",
+	},
+	["und.npc_meet.w26.hostess.014"] = {
+		"viene {g:accolto|accolta} da un oste col grembiule stirato in pieghe così nette da poterci tagliare il pane, e le mani giunte sopra finché non c'è qualcosa da fare.",
+		"nota il grembiule dell'oste: immacolato, inamidato, con le pieghe di un'alta uniforme, l'unica cosa ben tesa in una stanza dove tutto il resto si è afflosciato per l'umido.",
+	},
+	["und.npc_meet.w26.hostess.015"] = {
+		"Prendo la sedia che sceglieresti tu, se fossi tipo da sedersi.",
+		"Mettimi dove c'è meno rumore. Tu lo sai: è da più tempo di chiunque che ascolti questa stanza.",
+		"C'è posto per un'altra persona? Non darò fastidio. Farò meno chiasso dei canali, almeno.",
+	},
+	["und.npc_meet.w26.hostess.016"] = {
+		"Stanchezza, soldi in tasca, poca voglia di risse: il verdetto dell'oste, raggiunto in un'occhiata e scritto da nessuna parte. Vorrei sapere cos'altro c'era nella colonna.",
+		"Un'occhiata oltre il banco e sono già {g:catalogato|catalogata}: paga, resta, niente guai. Gli osti tengono un registro in testa, e questo ha avuto parecchio tempo per tenerlo aggiornato.",
+		"Gli occhi dell'oste fanno i conti prima che la bocca faccia il benvenuto: cosa vorrò, cosa pagherò, cosa romperò. Mi pare di uscirne bene.",
+	},
+	["und.npc_meet.w26.hostess.017"] = {
+		"vede l'oste alzare gli occhi verso la porta a ogni passo nuovo, in fretta e poi via, come chi aspetti ancora, a metà, una certa faccia.",
+		"non può fare a meno di notare come gli occhi dell'oste vadano alla porta ogni volta che si muove, e tornino indietro ogni volta un po' più piano.",
+		"sorprende l'oste a guardare oltre {g:lui|lei}, verso la porta, solo per un attimo, come si controlla se è arrivata una lettera attesa da tempo.",
+	},
+	["und.npc_meet.w26.hostess.018"] = {
+		"Sento l'oste salutare un orco con una parola nella lingua degli orchi, pronunciata con cura, un po' rigida. Imparata per mestiere, e imparata abbastanza bene da essere sentita.",
+		"L'oste ha qualche parola per la lingua di ogni ospite: quella degli orchi per i soldati, qualcosa di basso e rotondo per i tauren. Poca roba. Abbastanza per posare un boccale con gentilezza.",
+	},
+	["und.npc_meet.w26.hostess.019"] = {
+		"sente {other} frugare in un pesante mazzo di chiavi, molte più chiavi che stanze, ciascuna ancora col suo cartellino a inchiostro sbiadito.",
+		"guarda l'oste scegliere una chiave da un mazzo che ne tiene tre volte più delle porte della locanda, come se le altre non fossero mai state buttate.",
+	},
+	["und.npc_meet.w26.sentry.001"] = {
+		"passa accanto a una guardia la cui maglia è stata rammendata col fil di ferro dovunque gli anelli hanno ceduto: ogni riparazione è precisa, nessuna dello stesso colore del resto.",
+		"supera un Deathguard dalla maglia rattoppata con giri di filo nero, tanti che ormai l'armatura è più rammendo che metallo.",
+		"nota che la guardia in fondo alla rampa porta una maglia rammendata come una calza, col filo di ferro passato in ogni buco aperto dagli anni.",
+	},
+	["und.npc_meet.w26.sentry.002"] = {
+		"Prima mi arriva «{g:cittadino|cittadina}», poi una pausa, poi «viandante». Vecchie parole di un regno che aveva dei cittadini: l'abitudine muore più piano di quanto sia morto il regno.",
+		"«{g:Cittadino|Cittadina}», attacca la guardia, poi s'interrompe e ripiega su «viandante». Sotto quell'elmo, Lordaeron continua a distribuire titoli.",
+		"Per poco la guardia non mi chiama {g:cittadino|cittadina}. La parola è già a metà strada quando si ricorda che non resta più un regno di cui essere cittadini.",
+	},
+	["und.npc_meet.w26.sentry.003"] = {
+		"osserva una guardia dare indicazioni col calcio dell'alabarda, girata a indicare un corridoio, mentre la mano libera non lascia mai l'asta.",
+		"vede una guardia mostrare a qualcuno la rampa giusta puntando col fondo dell'arma invece che con un dito, e battere due colpi sulla pietra dove arriva la svolta.",
+		"sorprende una guardia a rispondere a un tauren smarrito con una spazzata del piede dell'alabarda verso il ponte giusto, la presa sull'asta ferma come tutto il resto.",
+	},
+	["und.npc_meet.w26.sentry.004"] = {
+		"Questa guardia mi legge in un ordine preciso: prima le mani, poi la cintura, poi gli stivali, e solo alla fine la faccia. Quaggiù le facce mentono. Le mani si nascondono peggio.",
+		"Mani, cintura, stivali, faccia. È questo il percorso degli occhi della guardia, ogni volta, come se qualcuno l'avesse inculcato alla ronda tanto tempo fa e fosse rimasto lì.",
+		"Prima le mani. Poi la cintura, gli stivali, e la faccia per ultima. Lo sguardo della guardia rispetta quell'ordine come una pattuglia rispetta il suo giro.",
+	},
+	["und.npc_meet.w26.sentry.005"] = {
+		"La voce della guardia esce dall'elmo un po' in ritardo sulle parole, come se avesse dovuto risalire da un punto molto più in basso.",
+		"Quando la guardia parla, l'elmo le dà un filo di latta, e la frase finisce piatta, senza salire. Domande e ordini suonano tali e quali.",
+		"Una parola breve da sotto la visiera, vuota e secca. Non so se fosse un saluto o un avvertimento, e sospetto che alla guardia vadano bene entrambi.",
+	},
+	["und.npc_meet.w26.sentry.006"] = {
+		"passa accanto a una guardia che tiene tutto il peso su una gamba sola; l'altra è fasciata con stecche di legno e cuoio, e il posto lo tiene lo stesso.",
+		"nota un Deathguard piantato sotto l'arco su una gamba sana e una steccata con listelli e spago, dritto quanto gli altri.",
+		"trova una guardia che ha dipinto la gamba steccata dello stesso scuro dell'armatura, così che a prima vista il rimedio sembra far parte della divisa.",
+	},
+	["und.npc_meet.w26.sentry.007"] = {
+		"Le mani dove si vedono, lo so. Potresti dirmi dove, di preciso.",
+		"Mani bene in vista, come sempre. Se le vuoi più in alto, basta un cenno.",
+	},
+	["und.npc_meet.w26.sentry.008"] = {
+		"Della guardia è tutto vecchio: la maglia, gli stivali, la sopravveste diventata marrone. Tutto tranne il filo dell'alabarda, oliato e lucente, più nuovo della mano che la regge.",
+		"Stivali rattoppati, una sopravveste sbiadita, un elmo con un'ammaccatura che nessuno ha raddrizzato. E poi il ferro dell'alabarda, tenuto come uno specchio. So bene a cosa tiene la guardia.",
+		"In questa guardia niente è nuovo, tranne l'acciaio in cima all'asta. Quello lo è parecchio. Ne prendo nota, e tiro dritto.",
+	},
+	["und.npc_meet.w26.sentry.009"] = {
+		"cammina sotto lo sguardo di una guardia con un elmo di foggia reale, lo stemma limato via dalla fronte e il punto nudo più chiaro del resto dell'acciaio.",
+		"scorge una guardia il cui elmo ha ancora la forma di quelli delle truppe di palazzo, anche se lo stemma che portava è stato raschiato via.",
+		"si sente osservare da sotto un vecchio elmo della guardia di palazzo, con lo stemma tolto chissà quando: ne restano solo quattro buchi di ribattino a ricordarlo.",
+	},
+	["und.npc_meet.w26.sentry.010"] = {
+		"Strano: la guardia non guarda me, ma la mia ombra sul muro, allungata dalla luce delle torce. Forse un'ombra dice più di una faccia.",
+		"Lo sguardo della guardia si posa sulla mia sagoma, là dove la torcia la proietta su per la pietra. Qualunque cosa ci legga, sembra bastarle, e distoglie gli occhi.",
+	},
+	["und.npc_meet.w26.sentry.011"] = {
+		"vede una guardia rendere il saluto a un orco di passaggio, pugno sul pettorale, con un attimo di ritardo e molta precisione, come una parola imparata in una lingua straniera.",
+		"osserva un Deathguard rispondere al colpo sul petto di un soldato orco con lo stesso gesto, rigido, come un copista che riproduce una firma da un modello.",
+	},
+	["und.npc_meet.w26.sentry.012"] = {
+		"Le mie cuciture vengono esaminate come un sarto controlla un orlo, con professionalità, e poi la guardia fa un piccolo cenno. Sono in regola. Quaggiù vale come un bentornato a casa.",
+		"Un'occhiata ai punti sul mio polso, una alla faccia, un cenno. Tra i morti le guardie ti esaminano le cuciture come i vivi ti esaminano i documenti.",
+	},
+	["und.npc_meet.w26.sentry.013"] = {
+		"Non serve che ti volti. La strada la conosco, e so che mi guarderai percorrerla.",
+		"Non ti chiedo indicazioni. Indicheresti e basta, e poi staresti a guardare se ho dato retta.",
+		"Risparmia la fatica agli occhi: so dove vado. Tanto mi seguirai lo stesso con lo sguardo, vero?",
+	},
+	["und.npc_meet.w26.sentry.014"] = {
+		"Il cenno che la guardia mi fa è preciso al dito: il cenno per un alleato, misurato sul trattato. Non un dito più caldo, e nemmeno più freddo.",
+		"Per chi è dell'Orda la guardia ha un cenno tutto suo. Ho visto quello per gli estranei. Il nostro è appena più profondo, e per niente più amichevole.",
+	},
+	["und.npc_meet.w26.sentry.015"] = {
+		"nota file di piccole tacche incise sull'asta dell'alabarda di una guardia, raggruppate a cinque a cinque, senza che si possa capire cosa contino.",
+		"intravede segni di conteggio incisi lungo l'arma di una guardia, centinaia, consumati in basso fino a non leggersi più e freschi in cima.",
+		"scorge una colonna di graffi lungo l'asta che una guardia stringe, ordinata come un registro; qualunque cosa contino, il conto non è finito.",
+	},
+	["und.npc_meet.w26.sentry.016"] = {
+		"Niente da segnalare, immagino? Lo dici benissimo, anche senza dirlo.",
+		"Non voglio disturbare il tuo stare immobile: si vede che ci hai lavorato.",
+		"Ti chiederei come va il turno, ma credo di avere la risposta davanti agli occhi.",
+	},
+	["und.npc_meet.w26.sentry.017"] = {
+		"La guardia mi chiede il nome e non annota niente. Credo che sia solo per sentirne pronunciare uno che non sia una parola d'ordine o un comando.",
+		"«Nome?», chiede la guardia, e io lo dico, e niente viene scritto. Lo ripete una volta sola, piano, come per saggiarne il peso.",
+	},
+	["und.npc_meet.w26.sentry.018"] = {
+		"Qualcuno dovrebbe ringraziarti per stare qui di guardia. Consideralo fatto.",
+		"Tu tieni quest'arco, io mi tengo al centro del passaggio. Ti pare un buon accordo?",
+		"Calma, sto solo passando. Non avrai niente da mettere a rapporto su di me.",
+	},
+	["und.npc_meet.w26.sentry.019"] = {
+		"vede una guardia infilare sotto il polsino del guanto qualcosa di piccolo e secco, forse un fiore pressato, prima di tornare a fissare il corridoio.",
+		"sorprende una guardia a rigirare tra due dita un rametto secco, che sparisce sotto una cinghia appena qualcuno si avvicina.",
+	},
+	["und.npc_meet.w26.tutor.001"] = {
+		"deve ripetere lo stesso piccolo gesto finché smette di sembrare una domanda, e solo allora chi insegna apre bocca.",
+		"ripete un movimento semplice su richiesta dell'insegnante, una volta e poi un'altra, finché quella testa si inclina di un soffio e resta così.",
+		"esegue il primo gesto sotto uno sguardo che non sbatte mai le palpebre, e si sente dire, piano, di ricominciare dai piedi.",
+	},
+	["und.npc_meet.w26.tutor.002"] = {
+		"La prima cosa che fa l'insegnante è cercare una pagina pulita e scriverci in cima il mio nome. Sopra, pagine e pagine di altri nomi, qualcuno cancellato con una riga ordinata.",
+		"Il mio nome finisce in un registro di allievi prima ancora che abbia imparato qualcosa. Alcuni nomi sopra il mio sono attraversati da una riga sottile. Nessuno spiega la riga.",
+	},
+	["und.npc_meet.w26.tutor.003"] = {
+		"Posso tornare dopo, se prima preferisci finire di fissarmi.",
+		"Fai pure con calma a squadrarmi. Ho capito che qui si usa così.",
+		"È una smorfia o è solo la tua faccia a riposo? In ogni caso, sono {g:pronto|pronta}.",
+	},
+	["und.npc_meet.w26.tutor.004"] = {
+		"Le correzioni arrivano in un linguaggio antico e cortese, le buone maniere che Lordaeron insegnava prima di cadere. È come prendere lezione da un libro che ha imparato a stare in piedi.",
+		"Parole formali, pause formali, un inchino prima della prima istruzione. Qualunque scuola abbia formato questa persona, ha chiuso insieme al regno.",
+	},
+	["und.npc_meet.w26.tutor.005"] = {
+		"aspetta mentre l'insegnante pareggia lo stoppino di una lampada con due dita, lo regola, lo studia, e solo allora si volta a guardare.",
+		"resta in piedi mentre si pareggia uno stoppino, si liscia una manica e si piega l'angolo di una pagina: la lezione, a quanto pare, comincia quando la stanza è in ordine.",
+	},
+	["und.npc_meet.w26.tutor.006"] = {
+		"«Accettabile», dice l'insegnante, e un apprendista nell'angolo alza la testa di scatto. Devo dedurne che in questa città è un gran complimento.",
+		"Per il mio impegno ricevo una parola sola: «adeguato». Da come si volta qualcuno che passa, potrei aver appena ricevuto tutti gli onori.",
+	},
+	["und.npc_meet.w26.tutor.007"] = {
+		"Dimmi cosa sbaglio. Tutto quanto. Meglio sentirlo quaggiù che scoprirlo là fuori.",
+		"Non addolcirlo per me. Dillo chiaro e lo correggo.",
+		"Ogni mia cattiva abitudine, indicala. Non me la prenderò.",
+	},
+	["und.npc_meet.w26.tutor.008"] = {
+		"Chi insegna qui non mi guarda mai in faccia. Sono le mie mani a essere studiate, come un orafo studia un castone. Quaggiù i volti dicono poco, le mani dicono tutto.",
+		"Occhi sulle mie mani, per tutto il tempo. Non è scortesia, credo. In una città dove i volti hanno smesso di raccontare, una persona la si legge dalle mani.",
+		"Le mie mani vengono prese e girate, palmi, nocche, polsi, come fa chi compra con un attrezzo. Solo dopo vengo {g:guardato|guardata} in faccia.",
+	},
+	["und.npc_meet.w26.tutor.009"] = {
+		"osserva l'angolo dell'insegnante lungo l'anello: una sedia, un tavolo, una rastrelliera di attrezzi coperta da un drappo scuro, ogni cosa collocata come se fosse stata misurata.",
+		"si accorge che nella nicchia di chi insegna niente è fuori posto: la sedia in squadra col tavolo, il drappo sulla rastrelliera piegato ad angoli esatti.",
+	},
+	["und.npc_meet.w26.tutor.010"] = {
+		"Sono {g:morto|morta} sapendo meno di quanto so adesso. Ogni lezione quaggiù è un piccolo furto alla tomba, e chi mi insegna sembra provarci lo stesso gusto silenzioso.",
+		"Il Re dei Lich ci istruiva a forza di comandi. Qui invece mi si chiede di provare. Dopo quello, essere {g:corretto|corretta} sembra quasi una cortesia.",
+	},
+	["und.npc_meet.w26.tutor.011"] = {
+		"deve avvicinarsi per cogliere le prime parole dell'insegnante, dette appena sopra il gocciolio dei muri, e sospetta che sporgersi fosse già la prima lezione.",
+		"si china per sentire un'istruzione detta quasi sottovoce, e riceve un lieve cenno del capo per lo sforzo.",
+		"impara, prima di ogni altra cosa, che chi insegna non alzerà quella voce sottile per farsi sentire, e fa un passo avanti perché non serva.",
+	},
+	["und.npc_meet.w26.tutor.012"] = {
+		"Sono qui per imparare, non per piacere. Comincia quando vuoi.",
+		"Qualunque cosa insegni, insegnala come se mi servisse davvero. Probabilmente mi servirà.",
+		"Niente complimenti. Dimmi solo dove mettermi.",
+	},
+	["und.npc_meet.w26.tutor.013"] = {
+		"C'è una panca per chi aspetta il proprio turno, e due ci sono già prima di me: un orco che batte il tallone, un Reietto che non si è mosso una volta. La prima lezione, qui, è la panca.",
+		"Aspetto il mio turno dietro un troll che continua a sospirare e un Reietto che resta perfettamente immobile. Chi studia con questa persona impara prima di tutto ad aspettare, a quanto pare in due stili.",
+		"Una fila su una panca: un tauren raccolto per occupare poco, un orco che fa scrocchiare le nocche, un Reietto con un libro aperto e non letto. Mi siedo in fondo e divento parte dell'arredo.",
+	},
+	["und.npc_meet.w26.tutor.014"] = {
+		"si vede indicare un tratto di pavimento consumato e sbiadito da una lunga fila di allievi precedenti, e ci si mette, come richiesto, sulle orme di tutti loro.",
+		"prende posto su una chiazza di pavimento levigata da ogni allievo venuto prima, e sente i piedi sistemarsi lì senza che nessuno lo dica.",
+		"finisce, su indicazione di un dito ricurvo, sopra un segno chiaro consumato nel pavimento, e ci resta, sapendo quanti ci sono stati prima.",
+	},
+	["und.npc_meet.w26.tutor.015"] = {
+		"Niente «buona fortuna» al congedo, come dicono gli insegnanti altrove. Solo «più tardi, un'altra volta». La fortuna non sembra una cosa in cui questa città creda.",
+		"Altri insegnanti mi augurano buona fortuna quando me ne vado. Qui mi si dice soltanto quando tornare. Credo che, quaggiù, sia il congedo più affettuoso.",
+	},
+	["und.npc_meet.w26.tutor.016"] = {
+		"nota sulla giacca dell'insegnante un contorno sbiadito dove un tempo era cucito uno stemma del vecchio regno, scucito con cura e mai sostituito.",
+		"scorge, sul petto della giacca di chi insegna, la forma tenue di un distintivo tolto da tempo, la stoffa lì più scura, come un'ombra conservata apposta.",
+		"fa caso ai polsini dell'insegnante, fermati con vecchio ottone, in ordine come per una sfilata, su una giacca sopravvissuta al suo reggimento.",
+	},
+	["und.npc_meet.w26.tutor.017"] = {
+		"Fammelo vedere una volta. Se mi serve la seconda, te lo chiedo.",
+		"Comincia pure. Ascolto meglio di quanto sembri.",
+	},
+	["und.npc_meet.w26.tutor.018"] = {
+		"Chi starà qui fra cent'anni potrebbe sentire queste stesse correzioni, con questa stessa voce asciutta. In questa città niente sembra avere in programma di andarsene.",
+		"Ho la sensazione che questa persona abbia già detto ognuna di queste frasi mille volte, e che ne dirà altre mille ad allievi non ancora nati. Mi fa ascoltare con più attenzione.",
+	},
+	["und.npc_meet.w26.tutor.019"] = {
+		"guarda l'insegnante tirare una pesante tenda davanti alla nicchia, riducendo l'anello là fuori a un brusio, prima di spendere anche una sola parola.",
+		"viene {g:fatto|fatta} passare oltre una tenda socchiusa, che l'insegnante richiude senza commenti, e il rumore del corridoio si allontana.",
+	},
+	["und.npc_meet.w26.tutor.020"] = {
+		"Chi insegna non è più tra i vivi; io sì. Continuo ad aspettare che la cosa conti, e non conta: un angolo sbagliato è sbagliato in qualunque città.",
+		"Mi aspettavo, quasi, che i morti insegnassero in un altro modo. Non è così. Una cattiva abitudine riceve qui la stessa occhiata piatta che riceve ovunque sopra terra.",
+	},
+	["und.npc_meet.w26.vaultkeep.001"] = {
+		"guarda chi sta al banco girare le pagine di un registro con una lunga spatola di legno lucidato, senza mai sfiorare la carta con un polpastrello.",
+		"vede aprire al banco un registro spesso come un gradino, trovare la pagina giusta senza cercarla e posare un righello sotto la riga.",
+		"osserva il registro aperto su un leggio inclinato, fermato a ogni angolo da un piccolo blocco di piombo, perché le pagine restino distese sotto una mano che non avrà fretta.",
+	},
+	["und.npc_meet.w26.vaultkeep.002"] = {
+		"Chiedo se i miei risparmi qui renderanno qualcosa. Risposta, asciuttissima: «In questa cassaforte non cresce niente». Decido che è una regola, non una battuta.",
+		"Niente interessi, niente commissioni, niente promesse. «Le monete al buio non si moltiplicano», mi si dice. Quaggiù suona quasi come una legge di natura.",
+		"«Le monete si conservano. Non figliano», mi si risponde quando chiedo se rendono, e la penna torna a scrivere.",
+	},
+	["und.npc_meet.w26.vaultkeep.003"] = {
+		"si sente rileggere il contenuto della propria cassetta con voce piatta e uniforme, ogni oggetto in ordine, fino all'ultimo rame piegato, senza che si guardi alcun elenco.",
+		"ascolta chi sta al banco elencare ciò che ha lasciato in custodia, pezzo per pezzo, a memoria, col tono di un notaio che legge un testamento.",
+	},
+	["und.npc_meet.w26.vaultkeep.004"] = {
+		"I guanti di chi sta al banco sono rammendati su ogni polpastrello, con ordine, molte volte. Chi li porta maneggia le cose altrui con grande cura, e da parecchio tempo.",
+		"Guanti sottili, rammendati e rirammendati sulle punte. Non si consumano così dei guanti trattando male ciò che non è tuo.",
+		"Guanti grigi, così spesso rammendati sulle punte che il rammendo è diventato il guanto. Mani attente, dunque, e da moltissimo tempo.",
+	},
+	["und.npc_meet.w26.vaultkeep.005"] = {
+		"Contale due volte, se vuoi. Io non ho fretta, e tu evidentemente nemmeno.",
+		"Mettilo in un posto buio e noioso. Mi dicono che qui ne avete in abbondanza.",
+		"Il solito. Tienilo, dimentica che c'è, ridammelo quando lo chiedo.",
+	},
+	["und.npc_meet.w26.vaultkeep.006"] = {
+		"si accorge che chi sta al banco scrive con la lampada abbassata, il viso vicino alla pagina, come se gli occhi stessi bastassero a vederci.",
+		"vede chi tiene il registro chinarsi sulla pagina finché il lieve chiarore di due occhi non vi si posa, e la lampada lì accanto sembra servire soprattutto agli ospiti.",
+	},
+	["und.npc_meet.w26.vaultkeep.007"] = {
+		"Neanche una domanda su da dove venga tutta questa roba. Qui, credo, è una faccenda privata, come la causa di un decesso.",
+		"Un fagotto macchiato e uno pulitissimo vengono accolti con la stessa espressione. Chiedere la provenienza delle cose, in questa città, sembra cattiva educazione.",
+		"Al banco nessuno domanda da dove arrivi la mia roba. Qui la discrezione non è un servizio. È semplicemente lo stile della casa.",
+	},
+	["und.npc_meet.w26.vaultkeep.008"] = {
+		"intravede, in un vassoio dietro il banco, una manciata di vecchie monete con la testa di un re, tenute in disparte e mai date come resto.",
+		"nota accanto al gomito di chi sta al banco una ciotolina di monete annerite del vecchio regno, tenute da parte, lucidate, e chiaramente non da spendere.",
+	},
+	["und.npc_meet.w26.vaultkeep.009"] = {
+		"Le mie dita armeggiano con una fibbia, e chi sta al banco semplicemente aspetta, immobile, finché non ho finito. È l'attesa meno impaziente che mi sia mai stata concessa.",
+		"Mi cade una moneta e la inseguo sotto il banco. Quando riemergo, dall'altra parte nessuno si è mosso di un pollice, la penna ancora sospesa, come se il tempo si fosse fermato ad aspettarmi.",
+		"Sbaglio due volte la fibbia della sacca. Dall'altra parte del banco nessun sospiro, nessun dito che tamburella: solo immobilità, che aspetta esattamente quanto serve.",
+	},
+	["und.npc_meet.w26.vaultkeep.010"] = {
+		"guarda una campanella d'ottone suonare una volta sul banco, e una figura incappucciata sbucare dal retro con la sua cassetta, silenziosa all'andata come al ritorno.",
+		"sente un solo tocco di campanello, e dal buio dietro il banco emerge una figura che posa una cassetta e se ne va senza un rumore.",
+	},
+	["und.npc_meet.w26.vaultkeep.011"] = {
+		"Dietro il banco, file di cassette senza un granello di polvere, e in fondo alcune che ne sono coperte. Non chiedo quali proprietari abbiano smesso di venire. Al banco lo sanno benissimo.",
+		"Alcune cassette sugli scaffali sono legate con un filo nero. Dall'altra parte del banco si accorgono che l'ho notato, e nessuno dice nulla, il che è già una risposta.",
+		"Qualche cassetta sullo scaffale alto è diventata morbida di polvere, l'unica polvere di tutta la banca. Non chiedo di chi siano. Credo di preferire non saperlo.",
+	},
+	["und.npc_meet.w26.vaultkeep.012"] = {
+		"Tutto dentro, niente fuori. Tornerò a prenderlo quando mi servirà.",
+		"La mia cassetta, se sei così gentile. Saprai tu quale.",
+	},
+	["und.npc_meet.w26.vaultkeep.013"] = {
+		"si vede porgere un foglietto col deposito trascritto in una grafia così piccola e regolare da sembrare incisa, e l'inchiostro, chissà come, già asciutto.",
+		"riceve una ricevuta grande come una carta da gioco, riempita da un bordo all'altro di lettere minuscole, e il consiglio, non richiesto, di non perderla mai.",
+	},
+	["und.npc_meet.w26.vaultkeep.014"] = {
+		"C'è una sola persona in tutta Azeroth che sa esattamente cosa possiedo, fino all'ultimo bottone spaiato, ed è chi sta zitto dietro un banco, in una cantina. Lo trovo stranamente rassicurante.",
+		"Al banco conoscono l'inventario completo della mia vita meglio di me. Dovrebbe mettermi a disagio. Invece mi sento {g:custodito|custodita}.",
+	},
+	["und.npc_meet.w26.vaultkeep.015"] = {
+		"sente un mazzo di chiavi muoversi alla cintura di chi sta al banco, una piccola musica secca, e tace mentre quella giusta viene scelta senza guardare.",
+		"nota la lunga catena di chiavi appesa al fianco della persona al banco, ognuna con un cartellino d'osso, e nessuna che vada mai cercata.",
+	},
+	["und.npc_meet.w26.vaultkeep.016"] = {
+		"Per quel che ne so, i miei risparmi riposano a poche volte di distanza dalla mia prima tomba. Al banco non la trovano divertente. Io, un poco sì.",
+		"Adesso tengo le monete in una cripta. Prima ci stavo io. È un progresso, in un certo senso, e dal banco arriva un cenno, come se fosse una battuta comune tra i clienti.",
+	},
+	["und.npc_meet.w26.vaultkeep.017"] = {
+		"Abbine cura. Tornerò a prenderlo, in un modo o nell'altro.",
+		"Custodiscilo bene. Ogni briciola di questa roba mi è costata fatica.",
+	},
+	["und.npc_meet.w26.vaultkeep.018"] = {
+		"guarda chi sta al banco spingere le sue monete in pile da dieci con la punta della penna, pareggiarle, e solo allora degnarsi di scrivere una cifra.",
+		"vede le monete sparse sul banco radunate in colonnine ordinate da un solo polpastrello, tutte della stessa altezza, prima che venga registrato alcunché.",
+		"deve aspettare che un mucchietto di rame diventi una fila di torrette identiche, allineate col fondo di una penna.",
+	},
+	["und.npc_meet.w26.vaultkeep.019"] = {
+		"Prima di riporre qualunque cosa, al banco mi chiedono una parola, una qualsiasi, e la scrivono accanto al mio nome. Ne scelgo una che ricorderò. Somiglia stranamente a un giuramento.",
+		"Una parola scelta da me finisce nel registro accanto al mio nome, perché nessun altro possa reclamare la mia cassetta. La scelgo con cura. Quaggiù è la cosa più vicina a una firma che possiedo.",
+	},
+	["und.npc_meet.w26.vaultkeep.020"] = {
+		"Non serve sorridere. Mi fido di più quando non lo fai.",
+		"Non dirmi dove lo tieni. Mi preoccuperei e basta.",
+	},
+	["und.npc_meet.w26.vendor.001"] = {
+		"guarda il mercante avvolgere l'acquisto di un cliente in un foglio strappato da un vecchio proclama del regno, il sigillo reale piegato all'interno senza pensarci due volte.",
+		"scopre che la carta in cui il mercante incarta la merce è vecchia stampa: un decreto di Lordaeron, strappato in comodi quadrati, col sigillo reale che spunta su un pacchetto ogni tre.",
+		"osserva il mercante strappare una pagina da un grosso fascio di vecchi avvisi del regno, coprifuoco e ruoli delle tasse, e usarla per incartare un mozzicone di candela.",
+	},
+	["und.npc_meet.w26.vendor.002"] = {
+		"Due colpetti sul banco, sempre, prima che il mercante parli. Come un tempo un banditore suonava la campanella, forse, ridotto alla punta di un dito.",
+		"Il mercante bussa due volte sul legno prima di ogni prezzo, piano, come a chiedere il permesso al tavolo. Finisco per aspettarlo.",
+		"Toc, toc sulle assi, e poi il prezzo. Un'abitudine di qualche mercato di sopra, dove voleva dire qualcosa. Quaggiù vuol dire solo: ascolta.",
+	},
+	["und.npc_meet.w26.vendor.003"] = {
+		"vede il mercante alzare la lampada per un cliente orco e riabbassarla per il Reietto che viene dopo, una piccola cortesia in un senso e nell'altro.",
+		"vede la lampada del banco ravvivarsi per un tauren e abbassarsi appena si fa avanti un compratore morto, come se la luce si offrisse secondo i gusti.",
+		"scorge il mercante regolare lo stoppino a ogni nuovo compratore: più alto per gli occhi dei vivi, più basso per i morti, che sembrano preferirla fioca.",
+	},
+	["und.npc_meet.w26.vendor.004"] = {
+		"Fammi vedere cosa compreresti tu. Mi fido più di quello che di qualunque cartello.",
+		"Lascia stare il più venduto. Quale terresti per te?",
+	},
+	["und.npc_meet.w26.vendor.005"] = {
+		"Qual è la cosa più vecchia su questo banco? Non è in vendita? Allora la seconda più vecchia.",
+		"Quale di queste è qui da più tempo? Mi piace comprare ciò che aspetta.",
+	},
+	["und.npc_meet.w26.vendor.006"] = {
+		"C'è uno sgabello dalla mia parte del banco e nessuno dalla parte del mercante. Uno dei due potrebbe stancarsi; la bancarella è stata sistemata pensando a questo.",
+		"L'unica seduta della bancarella è per i clienti. Il mercante sta in piedi, ci è sempre stato, e ci starà quando ripasserò di qui.",
+		"Uno sgabello, e sta dalla parte del cliente. Il mercante sta dietro quel banco da abbastanza tempo da essersi scordato che sedersi abbia mai fatto parte del mestiere.",
+	},
+	["und.npc_meet.w26.vendor.007"] = {
+		"osserva il mercante misurare la corda all'antica, come al mercato, dalla punta delle dita alla spalla, un tratto dopo l'altro, contandoli con un mormorio secco.",
+		"vede vendere la stoffa a braccia a una bancarella: il mercante tende ogni tratto lungo un braccio rigido e scandisce il conto ad alta voce, senza fretta.",
+	},
+	["und.npc_meet.w26.vendor.008"] = {
+		"Niente richiami, niente imbonimenti. Il mercante ha solo inclinato un po' ogni oggetto, perché la luce della lampada lo trovi, e lascia parlare la merce.",
+		"La bancarella non dice una parola. Tutto è girato un poco verso la lampada, fibbie, coltelli e bottiglie, e questa è tutta la reclame.",
+		"Da questo mercante nemmeno una parola d'imbonimento. Ogni bottiglia e ogni fibbia è invece inclinata verso la lampada, così a vendere ci pensa la luce.",
+	},
+	["und.npc_meet.w26.vendor.009"] = {
+		"Tra il resto nel vassoio del mercante, qualche vecchia moneta di Lordaeron, tutte girate a faccia in giù. Quaggiù nessuno vuole il profilo del vecchio re che lo guarda dal basso.",
+		"Il vassoio delle monete del mercante tiene una manciata del vecchio argento del regno, tutto a faccia in giù. Non chiedo di chi sia la faccia. Credo di saperlo.",
+		"Vecchio argento del regno nella cassa del mercante, ogni pezzo a faccia in giù, come se il profilo inciso fosse uno sguardo che nessuno vuole incrociare.",
+	},
+	["und.npc_meet.w26.vendor.010"] = {
+		"si sente dire il prezzo in un sussurro, il mercante chino in avanti come se la cifra fosse un segreto fra loro due e la bancarella accanto non dovesse sentire.",
+		"sente il prezzo mormorato oltre il banco, basso e confidenziale, anche se niente in un rotolo di corda sembra richiedere discrezione.",
+		"si sporge per afferrare il prezzo, che il mercante pronuncia in un mormorio pensato per un solo ascoltatore, come se contrattare fosse una specie di confessione.",
+	},
+	["und.npc_meet.w26.vendor.011"] = {
+		"Gli occhi del mercante vanno allo zaino prima che alla borsa: quanto è pieno, quanto pesa, quanto può ancora contenere. Un tipo pratico. Una vendita che nessuno riesce a portare non è una vendita.",
+		"Prima di una parola di benvenuto, un'occhiata alle cinghie della mia sacca, a misurare lo spazio che resta. Il mercante vende alla sacca, non a me.",
+	},
+	["und.npc_meet.w26.vendor.012"] = {
+		"Tutto su questo banco è stato riparato almeno una volta: uno stivale risuolato, un secchio con un cerchio nuovo, una lanterna con un vetro di corno. In questa città non si butta niente che possa ancora servire.",
+		"Rattoppato, rilegato, ricucito, col manico rifatto: il mercante non vende niente che non sia già stato salvato una volta. Le seconde vite sembrano la specialità della casa.",
+		"Uno stivale rattoppato, una cintura con una fibbia nuova, un bollitore col beccuccio rifatto. Qui niente è nuovo, e niente è rotto. Il mercante vende dei sopravvissuti.",
+	},
+	["und.npc_meet.w26.vendor.013"] = {
+		"Nel Drag un mercante mi avrebbe gridato il prezzo da una parte all'altra della strada prima ancora che mi fermassi. Questo aspetta in silenzio che io chieda, come se chiedere fosse il primo pagamento.",
+		"I mercati dell'Orda sono rumorosi; sono {g:abituato|abituata} a farmi vendere le cose. Qui il mercante aspetta che sia io a parlare, e il silenzio mi fa venir voglia di comprare qualcosa.",
+	},
+	["und.npc_meet.w26.vendor.014"] = {
+		"resta al banco mentre il mercante allunga una mano all'indietro senza voltarsi e tira fuori proprio l'oggetto giusto da una parete di cassetti tutti uguali, come se la mano conoscesse la bottega meglio degli occhi.",
+		"vede un mercante rispondere a una richiesta aprendo un cassettino fra cinquanta, senza guardare, e posare la cosa sul banco prima che la domanda sia finita.",
+		"segue le dita di un mercante fino a un solo rocchetto di filo in un mobile di cento cassetti, trovato al primo colpo mentre gli occhi non lasciano mai il cliente.",
+	},
+	["und.npc_meet.w26.vendor.015"] = {
+		"Il mercante lascia cadere il sorriso riservato ai clienti vivi appena mi avvicino. Tra due morti sono affari e basta, e scopro che mi piace di più.",
+		"Per me niente spettacolo: niente benvenuto, niente chiacchiere, niente finta che la merce sia fresca. Un morto che vende a un altro. È riposante.",
+	},
+	["und.npc_meet.w26.vendor.016"] = {
+		"Fai con calma. Io non ho fretta, e dubito che tu ne abbia mai avuta.",
+		"Nessuna fretta. Qualunque cosa tu stia contando, contala due volte: aspetto.",
+	},
+	["und.npc_meet.w26.vendor.017"] = {
+		"legge la tavola dipinta sopra una bancarella, e sotto le lettere fresche affiora il fantasma di un'insegna più vecchia: un altro mestiere, un'altra strada, da tempo scomparsi.",
+		"si accorge che la tavola del mercante è stata ridipinta almeno due volte, e che le lettere più vecchie, ancora appena leggibili, appartengono a una bottega della città viva di sopra.",
+		"alza gli occhi alla tavola di una bancarella, scritta di fresco, e attraverso la vernice intravede la forma sbiadita di un nome più vecchio, di quando la bottega stava nella città di sopra.",
+	},
+	["und.npc_meet.w26.vendor.018"] = {
+		"Uno dei pesi sulla bilancia del mercante è un semplice anello d'oro. Pesa giusto, pare. Non chiedo a cos'altro servisse un tempo.",
+		"Tra i pesi d'ottone della bilancia c'è un anello, sottile e d'oro. Il mercante lo usa per le misure più piccole e lo pulisce dopo ogni pesata.",
+	},
+	["und.npc_meet.w26.vendor.019"] = {
+		"posa una fibbia dopo averla esaminata, e {other} la fa scivolare indietro di un dito, esattamente dove stava prima, senza commenti.",
+		"prende in mano una lampada per guardarla e la rimette giù; il mercante subito la gira di un quarto, perché torni a guardare il passaggio come tutte le altre.",
+	},
+	["und.npcd_guard_open.w26.gopen.001"] = {
+		"Resta sulle passerelle e lontano dai parapetti. Erano già vecchi quando la città di sopra era ancora in piedi.",
+		"I ponti si attraversano, non ci si appoggia. Il ferro è più antico della mia postazione, e la mia postazione non è giovane.",
+		"Stai lontano dalle ringhiere. Hanno retto a lungo, e nessuno ha promesso che reggeranno anche per te.",
+	},
+	["und.npcd_guard_open.w26.gopen.002"] = {
+		"Chiedi. Ho sentito ogni domanda almeno due volte.",
+		"La tua domanda. In breve.",
+	},
+	["und.npcd_guard_open.w26.gopen.003"] = {
+		"Cammini sotto lo stendardo della Dama Oscura. Ogni corridoio della sua città è sorvegliato, e puoi chiedere la strada per ciascuno.",
+		"Questa città la reggono la volontà della Dama Oscura e la nostra guardia. Qui dentro avrai risposta. Che cosa cerchi?",
+		"Nel nome della Regina Banshee, le vie sono aperte a chi ne rispetta la pace. Chiedi.",
+	},
+	["und.npcd_guard_open.w26.gopen.004"] = {
+		"Se è per gli ascensori, non li manovro, non li riparo, e ho smesso di scusarmi per loro.",
+		"Fammi indovinare: gli ascensori. La prima lamentela di tutti, e l'ultima di nessuno.",
+	},
+	["und.npcd_guard_open.w26.gopen.005"] = {
+		"Parla chiaro. La Scarlet Crusade manda gente dalle parole mielose, che guarda dappertutto tranne che me.",
+		"Guardami mentre parli. Chi non lo fa, di solito, ha un motivo che sa di Scarlet Crusade.",
+		"Parole semplici, grazie. Sono quelli con la lingua dolce che teniamo d'occhio.",
+	},
+	["und.npcd_guard_open.w26.gopen.006"] = {
+		"Occhio a dove metti i piedi. Alcune pietre lungo l'anello sono coperchi, e quello che c'è sotto un tempo era qualcuno.",
+		"Passo leggero vicino ai muri. Erano cripte prima di essere strade, e i vecchi nomi sono ancora sotto la polvere.",
+	},
+	["und.npcd_guard_open.w26.gopen.007"] = {
+		"Vieni nella luce della lampada. Mi piace vedere con chi parlo, e lo stesso vale per il mio collega di fronte.",
+		"Più vicino, dove arriva la torcia. Rispondo meglio quando vedo una faccia.",
+		"Nella luce, per cortesia. Le ombre sono per il Rogues' Quarter, e se le tengano pure.",
+	},
+	["und.npcd_guard_open.w26.gopen.008"] = {
+		"Non badare se non sbatto le palpebre: ho smesso da un pezzo. La tua domanda?",
+		"Ti ascolto. Ascolto sempre. È quasi tutto il mestiere, ed è l'unico divertimento.",
+		"Non c'è bisogno di gridare. In questa città un sussurro arriva in fondo all'anello prima che tu l'abbia finito.",
+	},
+	["und.npcd_guard_open.w26.gopen.009"] = {
+		"Colori dell'Orda. Bene. Gli alleati della Dama Oscura girano liberi nella sua città; basta che ne rispettino le usanze.",
+		"Chi sta con il Capoguerra è il benvenuto, sotto questa guardia. Che cosa ti serve?",
+	},
+	["und.npcd_guard_open.w26.gopen.010"] = {
+		"Se non hai dove andare, continua a camminare; se ce l'hai, fatti da parte. In ogni caso, non in mezzo al ponte.",
+		"Chiedi pure camminando. Io indico. Ho fatto pratica.",
+		"Prima o poi da questa postazione passa tutto il traffico della città. Qualcosa mi dice che ne cerchi un pezzo in particolare.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.001"] = {
+		"Gli ospiti vivi mi chiedono coperte, gli altri silenzio. Tu che cosa cerchi?",
+		"Coperte o silenzio? Ne ho in abbondanza di tutti e due, e gli ospiti si regolano da soli.",
+		"C'è chi vuole calore e chi vuole quiete. Dimmi quale, e ti indico l'angolo giusto.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.002"] = {
+		"Siediti vicino al braciere, se l'umido ti è entrato nelle giunture. È l'unico angolo caldo che posso promettere a chiunque.",
+		"Prendi lo sgabello accanto alle braci. Qualunque cosa tu sia, quaggiù l'umido prima o poi entra in tutti.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.003"] = {
+		"Ti do il benvenuto sotto il tetto della Dama Oscura. Nel mio piccolo angolo, almeno, e gli sgabelli li offro io.",
+		"La regina custodisce la città; io questa stanza. Entra, e lasciati custodire un po'.",
+		"Entra, lascia il corridoio. Nella città della Dama Oscura poche porte si possono dire calde; questa è una.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.004"] = {
+		"Fare l'oste in una città dove metà degli ospiti non dorme mai. Mi tiene con i piedi per terra, e le lenzuola pulite.",
+		"Il riposo è uno strano mestiere tra gente che ne ha così poco bisogno. Eppure i letti sono fatti. Qualcuno arriva sempre.",
+		"Metà dei miei ospiti il letto non lo tocca nemmeno: si prende la sedia. Io non discuto; anche una sedia si affitta.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.005"] = {
+		"Prendi uno sgabello. Chi scende da lassù ha notizie attaccate agli stivali, e io le colleziono.",
+		"Siedi, siedi. Hai l'aria di chi è stato in giro per il mondo, e quaggiù di mondo ce n'è sempre poco.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.006"] = {
+		"Gli stivali giù dal tavolo, le armi giù dal letto, e per il resto fai come vuoi.",
+		"Le regole della casa sono poche: niente stivali sul tavolo, niente lame sul cuscino. Il resto sono affari tuoi.",
+		"Due regole sotto questo tetto. Gli stivali restano a terra, l'acciaio lontano dalle lenzuola. Accomodati.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.007"] = {
+		"La stanza tranquilla in fondo è libera. Dentro c'è solo una candela, e la candela si fa gli affari suoi.",
+		"C'è una stanza sul retro dove il rumore dell'anello non arriva. Prendila, se hai qualcosa a cui pensare.",
+		"Se cerchi pace, l'ultima stanza ce l'ha: muri spessi, una porta che si chiude, e nessun vicino che parla.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.008"] = {
+		"Occhio al gradino, entrando. Tutti ci fanno conoscenza una volta; dopo, siete vecchi amici.",
+		"Attenzione, c'è un gradino. C'è sempre un gradino. I costruttori di questo posto adoravano i gradini.",
+		"Avanti dentro, e un gradino giù. Tutti si scordano il gradino; il gradino non si scorda di nessuno.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.009"] = {
+		"Posa quello che ti porti dietro: borse, pensieri, la strada. Almeno delle prime mi occupo io.",
+		"Metti giù lo zaino. Qualunque altra cosa ti porti addosso, questo è un buon posto per posare anche quella.",
+	},
+	["und.npcd_innkeeper_open.w26.iopen.010"] = {
+		"Un tempo, mi dicono, questa stanza custodiva l'argenteria di una grande famiglia. L'argenteria non c'è più; la stanza è ancora brava a tenere le cose al sicuro, persone comprese.",
+		"Prima della caduta era il magazzino di una bella casa di sopra. Ora ci si mettono i viaggiatori. Entra: ha visto carichi peggiori.",
+	},
+	["und.npcd_merchant_open.w26.mopen.001"] = {
+		"Tutto quello che c'è su questi scaffali è stato contato all'apertura e verrà contato alla chiusura. Guarda quanto vuoi.",
+		"Curiosa pure. Conto la merce due volte: i miei occhi non hanno niente di meglio da fare.",
+		"Fai con calma. Gli scaffali sono contati, e così le dita di chiunque li tocchi. Scherzo. Più o meno.",
+	},
+	["und.npcd_merchant_open.w26.mopen.002"] = {
+		"Entra, lascia la passerella. La merce si conserva meglio lontano dall'aria dei canali, e anche i clienti.",
+		"Vieni dentro, via dal corridoio: lo spiffero dei canali entra dappertutto. Anche nella mia merce, se glielo permetto.",
+	},
+	["und.npcd_merchant_open.w26.mopen.003"] = {
+		"La pace della Dama Oscura fa bene ai commerci onesti. Al mio banco nessuno grida, e nessuno scappa senza saldare.",
+		"Sotto la legge della regina un patto è un patto. Io mantengo i miei, e mi aspetto lo stesso. Allora, che cosa ti colpisce?",
+		"La nostra città commercia più lenta di altre, ma non dimentica mai un debito, e nemmeno chi tratta onestamente.",
+	},
+	["und.npcd_merchant_open.w26.mopen.004"] = {
+		"Non badare alla polvere. Non è trascuratezza, è carattere, e viene in omaggio con ogni acquisto.",
+		"Sì, c'è polvere. La polvere è il segno che una cosa è durata. Qui tutto è durato.",
+		"Impolverato, sì. In questa città la polvere è una forma di rispetto: vuol dire che le cose si lasciano in pace.",
+	},
+	["und.npcd_merchant_open.w26.mopen.005"] = {
+		"Giralo verso la lampada e guarda bene. Preferisco che il difetto lo trovi qui, piuttosto che per strada.",
+		"Alzalo alla luce, su. Un venditore che non ti lascia guardare ti sta vendendo il buio.",
+		"Portalo sotto la lampada. Non voglio che si dica che lascio vendere la penombra al posto mio.",
+	},
+	["und.npcd_merchant_open.w26.mopen.006"] = {
+		"Parla un po' più forte, le orecchie non sono più quelle di una volta. Niente di me è più quello di una volta, tranne la merce, che è migliorata.",
+		"Più forte, per cortesia. L'udito se n'è andato come il resto di me. Chi mercanteggia, però, lo sento benissimo.",
+	},
+	["und.npcd_merchant_open.w26.mopen.007"] = {
+		"Prenditi tutto il tempo che serve. Una volta ho visto un cliente consumare mezza candela per scegliere un ago. Un buon ago, alla fine.",
+		"Al mio banco non si ha fretta. C'è chi è rimasto qui per tutta una candela davanti a un rocchetto di filo, ed è andato via contento.",
+		"Guarda con calma. Un acquisto fatto di fretta torna al banco, e non piace a nessuno.",
+	},
+	["und.npcd_merchant_open.w26.mopen.008"] = {
+		"La moneta dell'Orda vale bene a questo banco. Agli alleati della Dama Oscura, bilancia onesta e risposte dritte.",
+		"Vedo i colori dell'Orda. Il denaro dei nostri alleati, qui, vale quanto il nostro, e così lo tratterò.",
+	},
+	["und.npcd_merchant_open.w26.mopen.009"] = {
+		"Gran parte di ciò che vendo è scesa dalle rovine di sopra, pulita e aggiustata. Ogni pezzo era di qualcuno. Ora può essere tuo.",
+		"Roba aggiustata, per lo più. Lordaeron si è lasciata dietro un sacco di cose, e io do loro una seconda vita.",
+	},
+	["und.npcd_merchant_open.w26.mopen.010"] = {
+		"Ah, qualcuno che si ferma invece di tirare dritto. Già il mio preferito del turno.",
+		"Hai rallentato. Quasi tutti tirano dritto verso la banca. Lascia che la sosta valga la pena.",
+		"Bene, qualcuno con un momento libero. La casa d'aste può aspettare; il mio banco no, non a lungo.",
+	},
+	["und.quest_complete.w26.aftermath.001"] = {
+		"Alle mie spalle uno scrivano ha già chiamato il nome successivo. La mia parte negli affari della città si è chiusa con una sola intinta di penna.",
+		"Prima che mi voltassi, già facevano cenno al prossimo. La città archivia le commissioni come archivia tutto: in fretta, e senza guardarsi indietro.",
+		"Il banco era già sgombro per il prossimo prima che i miei stivali se ne staccassero. Qui nessuno lascia in giro una cosa finita.",
+	},
+	["und.quest_complete.w26.aftermath.002"] = {
+		"passa accanto a un Reietto che spazza lo stesso tratto di camminamento con una scopa consumata fino al manico, e che non alza gli occhi al suo passaggio.",
+		"supera uno spazzino chino su una scopa ridotta quasi alla legatura; la scopa non perde il ritmo, e del lavoro appena consegnato nessuno si accorge.",
+		"scavalca la punta di una scopa mentre uno spazzino Reietto lavora lì accanto, e non ottiene nemmeno una pausa nel gesto.",
+	},
+	["und.quest_complete.w26.aftermath.003"] = {
+		"Nessuno mi ferma per chiedermi com'è andata. Mi accorgo di aver preparato comunque una risposta, modesta, e ora me la porto in giro senza sapere dove posarla.",
+		"Avevo pronto un discorsetto, se qualcuno avesse chiesto. Non ha chiesto nessuno. Il discorso è ancora in tasca, accanto alla paga.",
+	},
+	["und.quest_complete.w26.aftermath.004"] = {
+		"La città non se n'è accorta. Pazienza, me ne accorgo io per lei.",
+		"Neanche una testa si è girata. Bene: gli applausi me li faccio da me, sottovoce.",
+		"Nessuno ha alzato lo sguardo. Lo prendo come l'applauso del posto.",
+	},
+	["und.quest_complete.w26.aftermath.005"] = {
+		"si fa da parte per un carretto di bottiglie vuote che sferraglia verso l'Apothecarium, poi riprende il cammino nel varco che lascia.",
+		"lascia passare per primo un carretto di fiaschi vuoti che tintinnano, poi lo segue nello spazio libero alle sue spalle.",
+	},
+	["und.quest_complete.w26.aftermath.006"] = {
+		"Il ferro battuto ad ali sopra l'arco mi guarda esattamente come prima. Non so cosa mi aspettassi: un occhiolino, forse.",
+		"I doccioni di ferro sull'arco non hanno cambiato opinione su di me. Non ne avevano una neanche prima.",
+	},
+	["und.quest_complete.w26.aftermath.007"] = {
+		"La cosa strana del finire sono le mani: restano pronte per un po', come se il lavoro potesse tornare a prenderle.",
+		"Alle mani nessuno ha detto che è finita. Restano socchiuse per qualche passo, pronte per un lavoro che non c'è.",
+		"Le dita continuano a chiudersi sul vuoto. Ci vuole un tratto intero di camminamento perché credano che il lavoro non c'è più.",
+	},
+	["und.quest_complete.w26.aftermath.008"] = {
+		"si ferma sul bordo del camminamento e guarda giù, nel cuore profondo della città, dove piccole figure badano ai propri affari.",
+		"si sporge da un parapetto di pietra e osserva l'anello di sotto, dove nessuno sa né si chiede che cosa sia stato appena sistemato quassù.",
+	},
+	["und.quest_complete.w26.aftermath.009"] = {
+		"Una guardia sul ponte sposta la lancia sull'altra spalla mentre passo. È quanto di più simile a una fanfara riceverò, e non era nemmeno voluto.",
+		"L'unico saluto mentre me ne andavo è stato una sentinella che passava la lancia da una mano all'altra. Ho deciso di contarlo.",
+	},
+	["und.quest_complete.w26.aftermath.010"] = {
+		"Sistemato, e la pietra non ha fatto neanche uno scricchiolio. Pubblico difficile.",
+		"Finito, e la città è andata avanti come se avessi starnutito. Gente dura.",
+		"Lavoro finito, e i muri non hanno battuto ciglio. Sala difficile.",
+	},
+	["und.quest_complete.w26.aftermath.011"] = {
+		"Dopo ogni lavoro c'è un istante, subito dopo, in cui non sono nessuno in particolare. Undercity è bravissima con quell'istante: lo fa durare.",
+		"Tra un lavoro e l'altro sono solo un mantello in più sull'anello. Questa città lascia durare quel momento più di altre.",
+	},
+	["und.quest_complete.w26.aftermath.012"] = {
+		"si guarda attorno in cerca di qualcuno a cui raccontarlo, ma trova solo un Reietto che ripara una lanterna, tutto preso da uno stoppino testardo.",
+		"si guarda intorno come per dare la notizia, e incontra solo la schiena di un lampionaio alle prese con uno stoppino che non vuole prendere.",
+	},
+	["und.quest_complete.w26.aftermath.013"] = {
+		"Nessuno mi guarderà due volte mentre me ne vado. Grigio fra il grigio, torno a confondermi nella città, e dopo un lavoro quella semplicità è come una coperta.",
+		"Tra la mia gente, finire un incarico non vale né uno sguardo né una cerimonia. Torno nella città come una pagina dentro un libro.",
+	},
+	["und.quest_complete.w26.aftermath.014"] = {
+		"si allontana attraversando un capannello di tauren fermi a una bancarella, che si aprono attorno a {g:lui|lei} senza interrompere il loro parlottare sommesso.",
+		"si fa strada tra alcuni tauren davanti a una bancarella; si scostano senza smettere di parlare, piano, con quelle voci profonde.",
+	},
+	["und.quest_complete.w26.aftermath.015"] = {
+		"L'anello curva davanti e dietro, così il banco da cui vengo sparisce quasi subito. Comodo: venti passi e il lavoro è fuori vista.",
+		"Le curve di Undercity nascondono tutto dopo pochi passi, anche il posto dove mi hanno appena pagato. Lasciar andare diventa facile.",
+	},
+	["und.quest_complete.w26.aftermath.016"] = {
+		"sente alle spalle un grosso libro che si chiude di colpo e non si volta: qualunque cosa vi sia scritta, non ha più bisogno di {g:lui|lei}.",
+		"coglie dietro di sé il tonfo di un tomo che si chiude, e continua a camminare.",
+	},
+	["und.quest_complete.w26.aftermath.017"] = {
+		"Qualcuno vuole sapere com'è andata? No? Risposta giusta, a dirla tutta.",
+		"Potrei raccontarla. A giudicare dalle facce, lascio perdere.",
+		"Ci sarebbe una bella storia, se qualcuno chiedesse. Non chiederà nessuno. Giusto così.",
+	},
+	["und.quest_complete.w26.aftermath.018"] = {
+		"Dopo un lavoro mi aspetto quasi che la città sembri più leggera. Pesa esattamente come prima, e chissà perché mi rassicura.",
+		"Penso sempre che le volte sembreranno diverse, a lavoro finito. Non lo sono mai: la stessa umidità, la stessa pietra, la stessa vaga amarezza che arriva dall'Apothecarium.",
+	},
+	["und.quest_complete.w26.aftermath.019"] = {
+		"rallenta accanto a un Reietto che rattoppa uno stendardo strappato, teso su un telaio, e guarda l'ago entrare e uscire qualche volta prima di riprendere il cammino.",
+		"sosta un attimo presso uno stendardo che qualcuno rammenda su un telaio di legno, segue l'ago con lo sguardo distratto, poi riparte.",
+	},
+	["und.quest_complete.w26.aftermath.020"] = {
+		"Mi sono appena passate accanto tre persone con la faccia che dovevo avere io all'andata: qualcosa da consegnare, e nient'altro al mondo. Mi fanno quasi pena.",
+		"Chi va nella direzione opposta ha un incarico nella piega delle spalle. Il mio l'ho deposto. Chissà se si vede.",
+	},
+	["und.quest_complete.w26.aftermath.021"] = {
+		"arriva a un bivio del camminamento e ci resta più a lungo di quanto la scelta meriti, senza più niente di urgente da decidere.",
+		"indugia dove due passaggi si dividono e guarda dall'uno all'altro, per una volta senza fretta di scegliere.",
+		"arriva dove si incontrano tre passaggi e sceglie quello di mezzo, per nessun motivo migliore del fatto che sta in mezzo.",
+	},
+	["und.quest_complete.w26.aftermath.022"] = {
+		"Esco dalla città di un alleato con la paga di un alleato. Thrall voleva che l'Orda si fidasse di questa gente; forse la fiducia, vista da terra, è solo questo: un piccolo lavoro fatto, senza clamore.",
+		"I dubbi di Thrall su questa città non sono un segreto. Ogni lavoro come questo è un piccolo argomento contrario, fatto senza dire una parola.",
+	},
+	["und.quest_complete.w26.aftermath.023"] = {
+		"Se inciampassi e cadessi lungo disteso adesso, la città mi aggirerebbe con la stessa cortese indifferenza. È stranamente confortante, contare così poco.",
+		"Nessuno qui si accorgerebbe se non mi muovessi da questo punto finché le lampade non si consumano. C'è una specie di libertà, in questo.",
+	},
+	["und.quest_complete.w26.aftermath.024"] = {
+		"si allontana passando accanto a due Deathguard che giocano a dadi su una cassa rovesciata, e che non alzano mai gli occhi dal gioco.",
+		"supera due guardie fuori servizio chine su una partita a dadi sopra una cassa; una impreca piano per un tiro, e nessuna delle due alza lo sguardo.",
+	},
+	["und.quest_complete.w26.aftermath.025"] = {
+		"Trovo l'uscita da me. Quaggiù lo faccio sempre.",
+		"Niente scorta, grazie. L'uscita la conosco, più o meno.",
+		"Non alzatevi. La rampa la trovo da me.",
+	},
+	["und.quest_complete.w26.ledgerline.001"] = {
+		"firma dove batte un dito ossuto, poi ancora dove batte una seconda volta, poi mette le iniziali in un terzo punto che nessuno spiega.",
+		"mette il nome sulla riga indicata e un secondo segno accanto, e si sente dire che la terza copia la compilerà qualcun altro più tardi.",
+	},
+	["und.quest_complete.w26.ledgerline.002"] = {
+		"Firmo, faccio un segno, o basta un cenno? Ogni scrivania quaggiù ha la sua regola.",
+		"Firmo qui, o lì? In questa città ho imparato a non tirare a indovinare.",
+	},
+	["und.quest_complete.w26.ledgerline.003"] = {
+		"Il registro era così vecchio che le prime pagine erano di una mano viva: lettere più tonde, un inchiostro più bruno. Poi un vuoto. Poi la nuova scrittura fitta, che riprende il conto.",
+		"Ho intravisto l'inizio del libro mentre lo aprivano: una grafia ordinata e attenta per una pagina o due, poi fogli bianchi, poi questa mano più aguzza che riprende la conta dove l'altra si era fermata.",
+	},
+	["und.quest_complete.w26.ledgerline.004"] = {
+		"guarda la riga fresca spolverata di sabbia fine da un corno, la sabbia rimessa nel corno e il registro chiuso con un colpo leggero.",
+		"aspetta che l'inchiostro della nuova riga venga asciugato con un pizzico di polvere e che il libro venga girato verso di {g:lui|lei}, un istante, a cosa fatta.",
+		"vede la sua riga nel libro tamponata con un quadrato di feltro che serve solo a quello, premuto una volta, sollevato e rimesso nella sua scatolina.",
+	},
+	["und.quest_complete.w26.ledgerline.005"] = {
+		"Nel loro libro il mio nome è scritto sbagliato. Ho deciso di tacere. Se qualcosa va storto, se la prenderanno con la versione sbagliata di me.",
+		"Hanno scritto il mio nome con una lettera fuori posto. L'ho lasciato così. Il merito, e i guai, se li prenda un me leggermente diverso.",
+	},
+	["und.quest_complete.w26.ledgerline.006"] = {
+		"Scrivilo semplice. Niente svolazzi: non lo rileggerò.",
+		"Scrivilo breve. Fatto, pagato, chiuso. Non serve altro.",
+	},
+	["und.quest_complete.w26.ledgerline.007"] = {
+		"guarda un ufficiale della Deathguard premere un sigillo nella ceralacca calda in fondo alla pagina, tenerlo giù per un lento conto fino a cinque e sollevarlo pulito.",
+		"si raddrizza un poco senza volerlo mentre un ufficiale della Deathguard sigilla il verbale, il timbro premuto a lungo, con calma.",
+	},
+	["und.quest_complete.w26.ledgerline.008"] = {
+		"Ogni riga di quella pagina era una commissione finita. Ho provato a contarle a rovescio mentre aspettavo, e ho rinunciato. Questa città va avanti grazie a gente come me.",
+		"Vista capovolta dalla mia parte della scrivania, la pagina era una colonna di commissioni chiuse, ognuna con un nome e una spunta. La mia è finita in fondo. Sembrava piccolissima, e in perfetto ordine.",
+	},
+	["und.quest_complete.w26.ledgerline.009"] = {
+		"È una spunta o una croce? Da qui non capisco se ho superato l'esame.",
+		"Una spunta, spero. Di croci ne ho viste abbastanza per una vita intera.",
+	},
+	["und.quest_complete.w26.ledgerline.010"] = {
+		"resta in attesa mentre un mago trascrive i particolari del lavoro in un libretto col lucchetto, lo chiude e mette in tasche diverse la chiave e il libro.",
+		"vede il verbale scritto due volte, una in inchiostro comune e una in una grafia che si muove appena mentre asciuga, da un mago che non spiega né l'una né l'altra.",
+	},
+	["und.quest_complete.w26.ledgerline.011"] = {
+		"Prima della ricompensa volevano un resoconto di tutto, in ordine. L'ho dato asciutto. Quaggiù l'asciuttezza è una cortesia.",
+		"Ho dovuto raccontare tutto dall'inizio, piano, mentre una penna mi teneva dietro. Nessuna domanda. Solo la penna, che non perdeva una parola.",
+	},
+	["und.quest_complete.w26.ledgerline.012"] = {
+		"Niente ricevuta? Allora mi fido della tua memoria. Dicono che quaggiù sia lunga.",
+		"Solo la tua parola, niente carta? Va bene. Si dice che i morti non dimentichino niente.",
+	},
+	["und.quest_complete.w26.ledgerline.013"] = {
+		"guarda un mercante incidere una tacca in un bastone di conto, spaccarlo per il lungo e tenerne metà, porgendo l'altra con un piccolo inchino asciutto.",
+		"riceve, con la ricompensa, metà di un bastone di conto spaccato in due, le tacche identiche a quelle della metà che resta al mercante.",
+	},
+	["und.quest_complete.w26.ledgerline.014"] = {
+		"La penna con cui mi hanno fatto firmare era una piuma di corvo ridotta a un mozzicone. Qui tutto si usa finché non resta più niente da usare.",
+		"Ho firmato con una penna consumata al punto che le nocche finivano nell'inchiostro. In questa città non si butta niente finché scrive.",
+	},
+	["und.quest_complete.w26.ledgerline.015"] = {
+		"guarda la consegna ricevere un'etichetta, un numero e una riga nel registro prima che il suo nome compaia da qualche parte.",
+		"nota che la consegna entra nel libro per prima, con cura, e {g:lui|lei} viene dopo, in lettere più piccole.",
+	},
+	["und.quest_complete.w26.ledgerline.016"] = {
+		"Segnalo come fatto. Non come tentato. Fatto.",
+		"Scrivi «finito», non «provato». C'è differenza, e la voglio sulla pagina.",
+	},
+	["und.quest_complete.w26.ledgerline.017"] = {
+		"Il mio nome è finito nel registro accanto al compito, con lo stesso inchiostro di tutti. Non «servo di», non «schiavo». Solo un nome, e un lavoro portato a termine. A volte la libertà ha questa faccia.",
+		"In questo libro sono scritto come qualcuno che ha fatto un lavoro, non come una cosa che è stata usata. Dopo il Re dei Lich, quella riga l'ho letta due volte.",
+	},
+	["und.quest_complete.w26.ledgerline.018"] = {
+		"sbava la firma con una manica e si vede porgere, senza una parola, una pagina nuova da firmare da capo.",
+		"macchia per sbaglio il proprio nome e guarda chi paga strappare l'intera pagina, piegarla in quattro e riporla in un cassetto pur di non sprecarla.",
+	},
+	["und.quest_complete.w26.ledgerline.019"] = {
+		"La scrivania ha un solco consumato dove mille ricompense sono state spinte dall'altra parte. La mia l'ha seguito come l'acqua.",
+		"Al centro di quel tavolo c'è una pista liscia, lucidata da tutto ciò che vi è stato fatto scivolare. La mia paga è arrivata per la stessa strada consumata.",
+	},
+	["und.quest_complete.w26.ledgerline.020"] = {
+		"Me lo rileggi? Vorrei sapere per cosa mi ricorderanno.",
+		"Prima di chiudere il libro: cosa hai scritto? Accontentami.",
+	},
+	["und.quest_complete.w26.ledgerline.021"] = {
+		"vede un inviato troll tracciare un segno in un suo registrino con una cura esagerata, la lingua tra le zanne, e poi mostrarlo come fosse un dipinto.",
+		"trova un troll che firma con un lungo segno svolazzante e sorride allo scrivano reietto che lo fissa accigliato.",
+	},
+	["und.quest_complete.w26.ledgerline.022"] = {
+		"L'inchiostro che tengono per le firme sa di ferro e di qualcosa di più pungente. Ho firmato in fretta senza annusare il pennino.",
+		"Il loro inchiostro è liquido, color ruggine, e pizzica il naso. Ho scritto il mio nome senza chiedere di cosa sia fatto. Un'abitudine saggia, in questa città.",
+	},
+	["und.quest_complete.w26.ledgerline.023"] = {
+		"Iniziali o nome intero? Nome intero, allora. L'inchiostro me lo sono guadagnato.",
+		"Il nome completo, se non ti dispiace. Lo voglio agli atti da qualche parte di solido.",
+		"Tutto, lettera per lettera. Un lavoro così merita la firma intera.",
+	},
+	["und.quest_complete.w26.ledgerline.024"] = {
+		"Ho cercato di leggere la colonna accanto alla mia voce. «Esito», diceva, e poi una parola in cifra. Non saprò mai cosa ho ottenuto, ufficialmente.",
+		"Accanto al mio nome, nel libro, c'è una colonna per le note. Ci hanno scritto qualcosa. Poco. Al rovescio non riuscivo a leggerlo, e chiedere non era il caso.",
+		"In quel registro c'è una colonna per le osservazioni. Nella mia c'è una parola sola, e ci penserò per un bel pezzo.",
+	},
+	["und.quest_complete.w26.ledgerline.025"] = {
+		"Hanno inclinato la lampada perché la luce cadesse dalla mia parte mentre firmavo, e poi l'hanno riportata dalla loro. Quaggiù si consegna anche la luce.",
+		"La lampada è stata girata verso di me per la firma e di nuovo via per la conta. Un gesto piccolo, ripetuto ogni volta, immagino.",
+		"La luce, come tutto qui, si presta per la durata dell'affare. La lampada è tornata dalla loro parte appena ho posato la penna.",
+	},
+	["und.quest_complete.w26.ledgerline.026"] = {
+		"Mi hanno chiesto il segno due volte: una per la ricompensa, una per confermare di aver ricevuto la ricompensa. A Undercity si firma anche per la firma.",
+		"Due firme: una per dire che mi hanno pagato, una per dire che confermo il pagamento. I morti sono scrupolosi. Con questo registro non litigherà mai nessuno.",
+	},
+	["und.quest_complete.w26.ledgerline.027"] = {
+		"Lo scrivano mi ha riletto la voce perché la confermassi: il mio nome, il compito in tre parole, e «concluso». Tre parole: più o meno quanto vorrei se ne dicesse.",
+		"«Concluso», ha letto lo scrivano, e ha alzato gli occhi per il mio assenso. Ho assentito. È una bella parola: non si vanta.",
+	},
+	["und.quest_complete.w26.nod.001"] = {
+		"trova la ricompensa in equilibrio sul flettente di un arco senza corda, tenuto in orizzontale e immobile finché non la prende.",
+		"prende il pagamento dalla punta dell'arco di una ranger oscura, offerto di piatto sul tavolo come un filo girato con cura di lato.",
+	},
+	["und.quest_complete.w26.nod.002"] = {
+		"Lo speziale mi ha ringraziato senza alzare gli occhi dal fornello. Credo. Forse parlava col fornello.",
+		"«Bene», ha detto lo speziale, alla fiaschetta. Ho deciso che un po' era rivolto a me.",
+	},
+	["und.quest_complete.w26.nod.003"] = {
+		"Non serve alzarsi. La fine di questa chiacchierata la raggiungo da me.",
+		"Niente cerimonie. So dove finisce il discorso.",
+	},
+	["und.quest_complete.w26.nod.004"] = {
+		"riceve il saluto di un ufficiale della Deathguard, secco, preciso e con un lieve scricchiolio al gomito, e risponde con qualcosa di più sciolto.",
+		"ottiene un saluto, guanto alla fronte, con uno scricchiolio di cuoio vecchio; il gesto con cui risponde arriva con mezzo tempo di ritardo.",
+	},
+	["und.quest_complete.w26.nod.005"] = {
+		"Il ringraziamento del mercante è arrivato con un elenco di altre cose che avrei potuto comprare, già che c'ero. La gratitudine all'uso di Undercity: con catalogo.",
+		"«Grazie», ha detto il mercante, e senza pausa: ecco cos'altro c'è in vendita. Ne apprezzo l'economia.",
+	},
+	["und.quest_complete.w26.nod.006"] = {
+		"si sente ringraziare da un mago che chiaramente si è scritto le parole in anticipo e le legge da un cartoncino, poi lo mette via per il prossimo.",
+		"ascolta un breve grazie letto da un cartoncino da un mago, che lo ripone in una pila di cartoncini identici.",
+	},
+	["und.quest_complete.w26.nod.007"] = {
+		"Alla fine chi mi pagava ha detto il mio nome. Solo quello, come per verificare che fosse giusto. È la cosa più vicina al calore che ho trovato quaggiù, ed è bastata.",
+		"Mi hanno ringraziato chiamandomi per nome. Non «tu», non «corriere». Una piccolezza. È arrivata.",
+	},
+	["und.quest_complete.w26.nod.008"] = {
+		"Puoi dire «ben fatto». Non va a male. Quaggiù non va a male niente.",
+		"«Ben fatto» sono solo due parole. Non dirò a nessuno che le hai spese.",
+	},
+	["und.quest_complete.w26.nod.009"] = {
+		"si prende una pacca sulla spalla da un inviato orco, che subito si guarda intorno per vedere se i Reietti vicini l'hanno trovata volgare.",
+		"si prende una manata sul braccio da un orco che poi lancia un'occhiata agli scrivani silenziosi lungo il camminamento e incrocia le braccia, come per riprendersela.",
+	},
+	["und.quest_complete.w26.nod.010"] = {
+		"Con una mano continuavano a smistare fiale, con l'altra mi pagavano. Due lavori insieme, e il mio era il meno interessante.",
+		"Metà dell'attenzione per me, metà per il vassoio di fiale che non hanno mai smesso di ordinare. Mi hanno ringraziato persone più indaffarate. Non molte.",
+	},
+	["und.quest_complete.w26.nod.011"] = {
+		"I miei rispetti a chiunque stia sopra di te.",
+		"Porta i miei saluti più in alto. So che la catena non finisce a questa scrivania.",
+	},
+	["und.quest_complete.w26.nod.012"] = {
+		"riceve il ringraziamento di un tauren in un brontolio basso che alle volte sembra piacere, e che gira la curva più lontano di quanto arrivino mai le voci della città.",
+		"ascolta il ringraziamento di un inviato tauren, a voce piena e gentile; qualche testa incappucciata si volta a sentire tanto calore.",
+	},
+	["und.quest_complete.w26.nod.013"] = {
+		"Due dita sollevate dalla scrivania: ringraziamento e congedo insieme. Ormai lo leggo anche da un capo all'altro della sala.",
+		"Un breve alzare di due dita, e gli occhi di nuovo sulle carte. Grazie e arrivederci in un solo gesto. Gente efficiente.",
+		"Due dita, alzate e riabbassate. In certe città sarebbe scortese. Qui è un intero discorso di ringraziamento, e ho smesso di volerne uno più lungo.",
+	},
+	["und.quest_complete.w26.nod.014"] = {
+		"Se il prossimo è pulito come questo, torno.",
+		"Tienimi da parte il prossimo. Mi piace come mandi avanti questa scrivania.",
+	},
+	["und.quest_complete.w26.nod.015"] = {
+		"riceve i ringraziamenti di uno stregone mentre un piccolo imp sulla scrivania conta la ricompensa ad alta voce, sbagliando, e nessuno gli bada.",
+		"prende la ricompensa dalla scrivania di uno stregone, dove un piccolo imp borbotta il totale, lo sbaglia, e viene spinto giù dal bordo con un colpetto.",
+	},
+	["und.quest_complete.w26.nod.016"] = {
+		"Per un attimo chi mi pagava mi ha guardato come si guarda da una finestra una strada dove si è abitato. Poi è passato, ed è uscita la ricompensa.",
+		"Mentre aspettavo, su quel viso immobile è passato qualcosa, uno sguardo rivolto oltre me, a qualche anno da vivo. È durato un istante. Poi gli affari.",
+	},
+	["und.quest_complete.w26.nod.017"] = {
+		"Lok'tar, amico. La vostra città è troppo silenziosa per me, ma la vostra parola vale.",
+		"Buon lavoro, paga onesta. Di' alla tua regina che l'Orda se n'è accorta.",
+	},
+	["und.quest_complete.w26.nod.018"] = {
+		"sopporta uno sguardo da sopra un paio di occhiali che non possono più servire a nulla, poi un ringraziamento, poi un altro sguardo.",
+		"subisce lo sguardo di spesse lenti, un ringraziamento, e daccapo lo sguardo, come per controllare che il grazie sia andato alla persona giusta.",
+	},
+	["und.quest_complete.w26.nod.019"] = {
+		"Lo sportello dei Reietti mi ha pagato come membro dell'Orda, con una voce che lo faceva sembrare una clausola di contratto. Lo è. L'ho firmato anch'io.",
+		"«A nome dell'Orda», ha detto lo scrivano, piatto come un sigillo sulla cera. Alleati per trattato, non per affetto. Mi sta bene: i trattati durano di più.",
+	},
+	["und.quest_complete.w26.nod.020"] = {
+		"Niente discorsi. Mi piaci già.",
+		"Breve e chiuso. Faresti carriera in qualunque esercito.",
+	},
+	["und.quest_complete.w26.nod.021"] = {
+		"guarda chi paga esitare, alzarsi a metà come per porgere la mano, ripensarci, e limitarsi a un cenno del capo.",
+		"vede chi paga allungarsi sul tavolo, fermarsi, e trasformare il gesto in un cenno, un po' rigido, un po' gentile.",
+	},
+	["und.quest_complete.w26.nod.022"] = {
+		"Il ringraziamento è arrivato a nome della Royal Apothecary Society, tutta quanta, per esteso. Non mi aveva mai ringraziato un'istituzione. È stato come ricevere un timbro.",
+		"Il grazie è arrivato a nome della Society, non dello speziale in persona. Molto formale. Mi aspettavo quasi un sigillo sulla fronte.",
+	},
+	["und.quest_complete.w26.nod.023"] = {
+		"Per la Dama Oscura. Fa' sapere più in alto che è stato qualcuno dei suoi.",
+		"Segnalo come nostro. La città deve sapere che i suoi morti fanno ancora la loro parte.",
+	},
+	["und.quest_complete.w26.nod.024"] = {
+		"I Reietti pagano come parlano: non più del necessario. Tra i Darkspear un lavoro così vale una bevuta e una canzone. Qui è valso un cenno. Contano tutti e due, mon.",
+		"I Darkspear ci avrebbero bevuto sopra. I morti ci fanno un cenno. Mi prendo il cenno; la bevuta me la trovo da me.",
+	},
+	["und.quest_complete.w26.nod.025"] = {
+		"si china per cogliere un ringraziamento detto con una voce consumata fino a un raschio secco, e lo coglie.",
+		"deve chiedere che il ringraziamento venga ripetuto, tanto era roco; chi paga lo ripete, parola per parola, senza alzare la voce.",
+	},
+	["und.quest_complete.w26.nod.026"] = {
+		"L'ufficiale ha fatto una sola domanda, quella giusta, e ha annotato la risposta senza commenti. Tanti capitani vivi avrebbero ascoltato meno.",
+		"Una domanda dalla Deathguard, secca e precisa. Una risposta da parte mia. Poi la ricompensa. Mi piacciono gli ufficiali che non fanno perdere tempo a nessuno.",
+		"Nessuna lode dall'ufficiale, solo una domanda da cui si capiva che il lavoro era stato compreso fino all'ultimo dettaglio. È quella, la lode.",
+	},
+	["und.quest_complete.w26.nod.027"] = {
+		"guarda un quartiermastro spuntare la ricompensa da un elenco di scorte, aggrottare la fronte per un ammanco altrove sulla pagina e consegnarla ancora accigliato, ma non con {g:lui|lei}.",
+		"ottiene la ricompensa da un quartiermastro impegnato a discutere di corde mancanti con qualcuno fuori vista; arriva a metà frase.",
+		"prende la ricompensa da un quartiermastro che interrompe la conta delle scorte per porgerla e la riprende dal numero giusto senza guardare.",
+	},
+	["und.quest_complete.w26.nod.028"] = {
+		"Chi mi pagava mi ha ringraziato come si ringrazia chi ha chiuso una finestra: sinceramente, in breve, già col pensiero alla prossima corrente d'aria.",
+		"Il loro grazie era vero. Piccolo e preciso, come la chiave giusta.",
+		"Ho imparato a sentire il grazie dentro le parole d'ufficio. «Ricevuto» vuol dire grazie. «Ricevuto bene» vuol dire parecchio di più.",
+	},
+	["und.quest_complete.w26.nod.029"] = {
+		"Il tuo silenzio ha classe. Lo dico come complimento.",
+		"Nemmeno una parola sprecata. Avrei da imparare.",
+		"Che brevità. Non cambiarla per me.",
+	},
+	["und.quest_complete.w26.nod.030"] = {
+		"Mentre contavano la ricompensa qualcuno mi ha spinto davanti uno sgabello. Nessun altro a quella scrivania ne avrebbe mai avuto bisogno. Mi sono {g:seduto|seduta}, e l'ho preso per la gentilezza che era.",
+		"Chi pagava mi ha offerto una sedia, che a nessun morto servirebbe. Qualcuno qui si ricorda che i vivi si stancano. Mi sono {g:seduto|seduta}, per educazione.",
+	},
+	["und.quest_complete.w26.onward.001"] = {
+		"Prima la banca, per mettere tutto al sicuro. Poi la casa d'aste, a guardare cose che non posso permettermi. È la mia idea di premio.",
+		"Banca, poi un giro lento davanti alle bacheche delle aste, poi dove vogliono i piedi. È quanto di più simile a una festa offra questa città.",
+	},
+	["und.quest_complete.w26.onward.002"] = {
+		"si avvia verso la banca a passo svelto e deciso, che al secondo ponte è già diventato un andare a zonzo.",
+		"punta verso l'anello esterno col proposito di andare dritto in banca, e dopo una dozzina di passi si lascia distrarre dal banco di un calzolaio.",
+	},
+	["und.quest_complete.w26.onward.003"] = {
+		"Potrei prendere un altro lavoro. Potrei anche sedermi su quella panca a guardare il muro. Il muro sta vincendo.",
+		"Su qualche scrivania qui vicino c'è di sicuro altro lavoro. C'è anche una panca, vuota, proprio lì. So già cosa scelgo.",
+		"Qualcuno, in qualche punto di questi anelli, ha un altro incarico col mio nome sopra. Può aspettare mentre ammiro questo pilastro.",
+	},
+	["und.quest_complete.w26.onward.004"] = {
+		"La locanda. Poi tutto il resto.",
+		"Prima un posto alla locanda. Il resto del mondo può fare la fila.",
+		"Prima la locanda. Pensare, dopo.",
+	},
+	["und.quest_complete.w26.onward.005"] = {
+		"si siede su un gradino di pietra al bordo del camminamento e allunga le gambe, senza intralciare nessuno e senza fretta.",
+		"si cala su una sporgenza accanto a un pilastro e fa ruotare una caviglia rigida, poi l'altra.",
+		"trova un gradino fuori dal viavai e si siede, i gomiti sulle ginocchia, lasciando scorrere la città all'altezza degli occhi.",
+	},
+	["und.quest_complete.w26.onward.006"] = {
+		"I miei piedi hanno parecchio da dire su queste rampe. Mi siedo e li lascio parlare.",
+		"Le ginocchia vorrebbero scambiare due parole su tutto questo salire. Le ascolto, appena trovo una panca.",
+	},
+	["und.quest_complete.w26.onward.007"] = {
+		"Vicino alla banca c'è una cassetta della posta. Potrei scrivere a qualcuno. Oppure no, e godermi il fatto di non dover rendere conto a nessuno.",
+		"Potrei spedire una lettera dalla cassetta vicino alla banca. O potrei solo restarle accanto, e godermi il non dover fare rapporto a nessuno.",
+	},
+	["und.quest_complete.w26.onward.008"] = {
+		"Il prossimo lavoro può aspettare. I miei stivali no.",
+		"Qualunque cosa venga dopo, aspetta che io trovi una sedia.",
+		"Altro lavoro? Dopo. I piedi hanno presentato reclamo.",
+	},
+	["und.quest_complete.w26.onward.009"] = {
+		"va alla deriva verso la casa d'aste e si ferma in fondo al piccolo capannello, solo a guardare, la paga ancora intatta.",
+		"si unisce ai perdigiorno al margine della sala delle aste, mani giunte dietro la schiena, a godersi i prezzi da distanza di sicurezza.",
+	},
+	["und.quest_complete.w26.onward.010"] = {
+		"Su questo anello c'è un istruttore che sarebbe felice delle mie monete. Altrove c'è un angolo tranquillo. L'angolo non mi ha mai chiesto di esercitarmi.",
+		"Dovrei passare da un istruttore, già che sono in città. Dovrei fare un sacco di cose. L'angolo tranquillo accanto a quel pilastro è più vicino di tutte.",
+	},
+	["und.quest_complete.w26.onward.011"] = {
+		"Il guaio di essere pagati è che poi tocca decidere per cosa. Preferivo quando decideva il lavoro.",
+		"Un lavoro dice alle mani cosa fare. La paga no: se ne sta lì, ad aspettare che io abbia un'idea.",
+	},
+	["und.quest_complete.w26.onward.012"] = {
+		"Qual è l'angolo più tranquillo di questa città? Lo chiedo per i miei piedi.",
+		"Qualcuno conosce un angolo quaggiù dove nessuno ha bisogno di niente? Pagherei. Poco.",
+		"C'è una sporgenza, quaggiù, che non sia il posto di guardia di qualcuno? La prendo io.",
+	},
+	["und.quest_complete.w26.onward.013"] = {
+		"si massaggia la nuca con una mano e fa ruotare le spalle finché qualcosa non cede.",
+		"scioglie un nodo in una spalla premendo col palmo, gli occhi socchiusi.",
+		"allunga le braccia sopra la testa finché le giunture protestano, poi le lascia ricadere con un grugnito soddisfatto.",
+	},
+	["und.quest_complete.w26.onward.014"] = {
+		"Stanchezza, ma di quella buona: quella che accompagna una cosa finita, non una in attesa.",
+		"La fatica dopo un lavoro è tutt'altra bestia rispetto a quella durante. Questa mi permette di sedermi.",
+	},
+	["und.quest_complete.w26.onward.015"] = {
+		"La locanda ha un fuoco, più o meno, e una sedia che non traballa se ti siedi sulla sinistra. Vado lì.",
+		"Conosco una sedia della locanda che traballa solo se ti appoggi a destra. Vado ad appoggiarmi a sinistra, e a lungo.",
+	},
+	["und.quest_complete.w26.onward.016"] = {
+		"tira fuori di tasca un pezzo di carta, cancella qualcosa con l'unghia del pollice e guarda quel che resta con una smorfia leggera.",
+		"estrae una lista sgualcita, depenna una riga con l'unghia e aggrotta la fronte davanti a quelle che restano sotto.",
+		"spiega un biglietto spiegazzato, lo legge due volte e lo ripone, decidendo che qualunque cosa dica può aspettare.",
+	},
+	["und.quest_complete.w26.onward.017"] = {
+		"Il prossimo incarico della mia lista mi aspetta di sicuro da qualche altra parte. Gli lascerò il tempo di sentire la mia mancanza.",
+		"Quel che viene dopo può imparare la pazienza dai Reietti. Io non ho fretta di incontrarlo.",
+	},
+	["und.quest_complete.w26.onward.018"] = {
+		"Troppi archi bassi per delle corna come le mie. Cercherò un posto dal soffitto alto e ci resterò un po', solo per raddrizzarmi.",
+		"Ogni arco quaggiù è stato costruito per qualcuno più basso. Anche il collo ha pagato questo lavoro; ora cerco una sala alta dove stare finalmente dritto.",
+	},
+	["und.quest_complete.w26.onward.019"] = {
+		"si dirige verso la locanda, si ferma a metà, pensa alla casa d'aste, e alla fine non va da nessuna parte: sceglie un tratto di muro tranquillo a cui appoggiarsi.",
+		"esita tra la banca e la locanda tanto a lungo che due passanti devono cambiare strada.",
+	},
+	["und.quest_complete.w26.onward.020"] = {
+		"Ora rammendo quel che c'è da rammendare: una cinghia, una fibbia, una cucitura sfilacciata. Piccoli lavori per le mie mani, per una volta.",
+		"Una cinghia sfilacciata, una fibbia allentata: adesso tocca alle mie piccole riparazioni. Nessuno le paga, e nessuno mi mette fretta.",
+	},
+	["und.quest_complete.w26.onward.021"] = {
+		"E questa è fatta. Ora qualcuno mi indichi qualcosa che non sia un lavoro.",
+		"C'è qualcosa da fare in questa città che non sia lavorare? Lo chiedo sul serio.",
+		"Finito. Allora, cosa si fa qui per divertirsi? No, non rispondere.",
+	},
+	["und.quest_complete.w26.onward.022"] = {
+		"Farò un giro completo dell'anello senza motivo. Non per consegnare, non per cercare qualcuno. Solo per vedere la città senza un incarico davanti agli occhi.",
+		"Un giro dell'anello senza niente da cercare e niente da portare. Non ho mai visto questa città così. Voglio sapere com'è.",
+	},
+	["und.quest_complete.w26.onward.023"] = {
+		"si siede su una panca tra altri Reietti a riposo e resta come loro: perfettamente immobile, una figura di pietra paziente.",
+		"prende posto tra i morti che riposano lungo l'anello e diventa immobile quanto loro, senza il minimo sforzo.",
+	},
+	["und.quest_complete.w26.onward.024"] = {
+		"Vicino alla locanda c'è un braciere che scalda davvero un poco. Qualche minuto con le mani sopra la fiamma, e me lo sono meritato tutto.",
+		"Le dita mi si sono irrigidite col gelo umido di queste volte. Prossima tappa: il braciere più vicino, e non lo divido con nessuno.",
+	},
+	["und.quest_complete.w26.onward.025"] = {
+		"rallenta per leggere a una a una le insegne dipinte sopra le botteghe, come si fa solo quando non si deve andare da nessuna parte.",
+		"indugia a ogni porta lungo l'anello, leggendo le insegne, con un ozio che il lavoro non permetteva.",
+	},
+	["und.quest_complete.w26.onward.026"] = {
+		"Gli ascensori sono lì, e lassù c'è il mondo intero. Prima resto qui ancora un momento.",
+		"In cima a quegli ascensori c'è altro lavoro, altra strada, altro di tutto. Quaggiù, per un momento, ci siamo solo io e un muro.",
+	},
+	["und.quest_complete.w26.onward.027"] = {
+		"strizza gli occhi lungo la curva del camminamento verso la lanterna della locanda, misurando la distanza contro il dolore alle gambe.",
+		"guarda la lunga curva fino alla locanda, poi quella più breve fino a una panca, e lascia decidere alle gambe.",
+	},
+	["und.quest_complete.w26.paid.001"] = {
+		"Esattamente quanto pattuito. Di qualcosa in più avrei sospettato.",
+		"È la cifra che avevamo detto. Bene. La generosità, quaggiù, mi preoccuperebbe.",
+	},
+	["und.quest_complete.w26.paid.002"] = {
+		"Ho controllato la ricompensa prima di lasciare il banco. Non per sfiducia: chi pagava mi guardava controllare, e sembrava approvare.",
+		"Ho esaminato il pagamento lì, davanti a loro. Hanno annuito, come se contare fosse la cosa educata e intascare senza guardare quella scortese.",
+	},
+	["und.quest_complete.w26.paid.003"] = {
+		"Ah. La paga nella valuta locale: monete e silenzio.",
+		"Monete e nemmeno una parola in più. La tariffa solita, insomma.",
+	},
+	["und.quest_complete.w26.paid.004"] = {
+		"si vede offrire la ricompensa e, quando esita, chi paga la avvicina di un dito, non di più.",
+		"indugia un attimo di troppo sulla ricompensa, e quella viene spinta un poco più vicino, con pazienza, dall'angolo di un registro.",
+	},
+	["und.quest_complete.w26.paid.005"] = {
+		"Ho detto «grazie» per abitudine, e nel silenzio ha suonato storto, troppo squillante, come un cucchiaio caduto. Lo ridirei uguale, però.",
+		"Il mio grazie è uscito più forte di quanto volessi. Quaggiù succede a ogni voce non abituata alle volte. Hanno finto di non accorgersene, ed è stato gentile.",
+	},
+	["und.quest_complete.w26.paid.006"] = {
+		"Saldato per intero. Ricordiamocelo tutti e due così.",
+		"Chiuso, e chiuso onestamente. Lo dirò a chiunque me lo chieda.",
+	},
+	["und.quest_complete.w26.paid.007"] = {
+		"riceve la ricompensa legata con una striscia di vecchio stendardo, e al nodo si vede ancora un lembo sbiadito di qualche colore di Lordaeron.",
+		"rigira una volta tra le mani un fagotto avvolto in un ritaglio di vecchio gagliardetto, i colori sbiaditi oltre ogni nome, prima di accettarlo.",
+	},
+	["und.quest_complete.w26.paid.008"] = {
+		"Ho preso la ricompensa con dita che non ne sentono più il peso. Così l'ho contata a vista. Le abitudini cambiano quando cambia il corpo.",
+		"Le mie dita non mi dicono più quanto pesa una borsa. Ho stimato a occhio e mi sono {g:fidato|fidata} di chi pagava. Stiamo tutti imparando nuovi modi di contare.",
+	},
+	["und.quest_complete.w26.paid.009"] = {
+		"Generoso. Per quaggiù. Altrove lo chiamerei modesto, ma altrove non paga nessuno.",
+		"Una somma onesta. Non grandiosa. Il grandioso, sotto questa luce, stonerebbe.",
+	},
+	["und.quest_complete.w26.paid.010"] = {
+		"ritira la ricompensa attraverso una fessura stretta in una grata di ferro, appena abbastanza larga, dietro la quale si vedono solo gli occhi dello scrivano.",
+		"riscuote da uno sportello in una finestra a sbarre: la ricompensa esce su una paletta di legno e lo sportello si richiude con uno scatto.",
+	},
+	["und.quest_complete.w26.paid.011"] = {
+		"Ho chiesto a cosa sarebbe servito. Chi pagava ha continuato a porgermi la ricompensa finché non l'ho presa: risposta sufficiente.",
+		"Una domanda me la sono concessa. In risposta, la ricompensa, allungata un po' di più. Ho incassato l'allusione insieme alla paga.",
+	},
+	["und.quest_complete.w26.paid.012"] = {
+		"Dammela pure. Le braccia sono stanche, ma non fino a quel punto.",
+		"Passala qua. Piano, se puoi: per un po' ho già sollevato abbastanza.",
+	},
+	["und.quest_complete.w26.paid.013"] = {
+		"deve sollevare la ricompensa verso la lampada e ammettere ad alta voce che è integra, prima che chi paga lasci chiudere la faccenda.",
+		"deve dichiarare, parola per parola, che la ricompensa è intera e come promesso; solo allora il libro si chiude.",
+	},
+	["und.quest_complete.w26.paid.014"] = {
+		"La ricompensa è utile. Continuo ad aspettare la fregatura. In questa città la fregatura, di solito, è che non c'è, e già questo inquieta.",
+		"Paga onesta, nessun laccio. I lacci li ho cercati due volte. È difficile fidarsi di Undercity quando si comporta bene.",
+	},
+	["und.quest_complete.w26.paid.015"] = {
+		"Affari dell'Orda, sbrigati all'uso dell'Orda. Grazie alla gente della tua regina.",
+		"Tra alleati: paga giusta, e buon incontro.",
+	},
+	["und.quest_complete.w26.paid.016"] = {
+		"La Madre Terra insegna che ciò che si prende va restituito. Questa gente ha dimenticato molto, ma non questo. Su questo terreno posso stare al loro fianco.",
+		"Tra i tauren un lavoro concluso si guadagna un racconto accanto al fuoco. Quaggiù si è guadagnato un prezzo onesto e un cenno. Canti diversi, lo stesso rispetto.",
+	},
+	["und.quest_complete.w26.paid.017"] = {
+		"ha appena sollevato la ricompensa che uno straccio passa sul punto dove stava, e il banco è pronto per chi viene dopo.",
+		"vede il banco ripassato con lo straccio dietro la ricompensa mentre la prende, come se lo scambio avesse lasciato un segno da togliere.",
+	},
+	["und.quest_complete.w26.paid.018"] = {
+		"Dietro di me aspettava qualcuno con il suo lavoro da consegnare, pazientissimo, silenziosissimo. Ho preso la ricompensa più in fretta di quanto volessi.",
+		"Una figura incappucciata è rimasta dietro di me tutto il tempo, senza agitarsi, senza sbuffare. Una pazienza così mette fretta più di uno spintone.",
+		"Dietro di me, il prossimo della fila aspettava senza spostare un piede. Ho fatto in fretta lo stesso, anche se nessuno me l'aveva chiesto.",
+	},
+	["und.quest_complete.w26.paid.019"] = {
+		"Non chiedo quanto ti sia costato mettere da parte questo. Grazie.",
+		"So che viene dalle scorte di qualcuno. Lo farò fruttare.",
+	},
+	["und.quest_complete.w26.paid.020"] = {
+		"ascolta le parole di chiusura dell'affare pronunciate in una formula fissa: le stesse, a giudicare dal tono, dette a chiunque si sia mai fermato a quella scrivania.",
+		"sente l'affare dichiarato chiuso con una frase di rito, consumata dall'uso, e vi riconosce la cadenza di un'antica corte di Lordaeron.",
+	},
+	["und.quest_complete.w26.paid.021"] = {
+		"Le braccia si sono accorte di cosa portavano solo quando l'hanno lasciato. La ricompensa pesa meno, e la differenza la apprezzo.",
+		"Posare il lavoro su quel banco è stato meglio che esserne pagati. La paga andava bene. Il posare, meglio.",
+	},
+	["und.quest_complete.w26.paid.022"] = {
+		"Tutto qui? Niente trombe? Meglio, detesto le trombe.",
+		"Niente fanfara. Bene. Farebbe solo eco.",
+	},
+	["und.quest_complete.w26.paid.023"] = {
+		"Chi pagava teneva una distanza educata dalla mia parte della scrivania, come se il calore di un corpo vivo fosse una corrente d'aria da cui guardarsi. Ho fatto un passo indietro per rendere tutto più semplice.",
+		"Ho notato che si scostavano, appena, dal calore vivo che mi porto addosso. Non per scortesia: quasi per riguardo. Ho preso la ricompensa e ho lasciato loro spazio.",
+	},
+	["und.quest_complete.w26.paid.024"] = {
+		"si vede consegnare la ricompensa, poi fermare con un dito alzato mentre una monetina viene ripresa: un pagamento in eccesso, corretto senza scuse.",
+		"vede un rame di troppo sparire dal mucchio all'ultimo istante: i conti di chi paga, a quanto pare, contano più delle apparenze.",
+		"per un attimo è sotto di un rame, poi la cifra torna esatta: chi paga trova il pezzo mancante in un polsino e lo aggiunge con grave precisione.",
+	},
+	["und.quest_complete.w26.paid.025"] = {
+		"Mi è uscito un «tutto in ordine, grazie» con una voce secca e piatta che non sapevo di avere. L'accento di questa città ti entra dentro prima di tutto al banco.",
+		"Il mio grazie è uscito asciutto e piatto, proprio come il loro. Qualche consegna quaggiù e cominci a parlare come la scrivania.",
+	},
+	["und.quest_complete.w26.quietpay.001"] = {
+		"Con una parte di questa paga comprerò qualcosa di inutile. Poco. Quanto basta a dimostrare che i soldi sono miei e non del lavoro.",
+		"Un acquisto piccolo e sciocco: è la mia regola a lavoro finito. Un nastro, un gingillo, una bottiglia graziosa. La prova che sono più del lavoro.",
+		"Una parte va in sciocchezze, per principio. Il resto può essere giudizioso. Le sciocchezze vengono prima.",
+	},
+	["und.quest_complete.w26.quietpay.002"] = {
+		"compra a una bancarella una cosetta di nessuna utilità, e se la rigira fra le dita con evidente soddisfazione.",
+		"spende una sola moneta per un gingillo preso da un vassoio, e lo intasca con la cura che altri riservano a un tesoro.",
+		"compra da un vassoio di cianfrusaglie un bottoncino di legno scuro intagliato e lo mette via, sorridendo appena al nulla.",
+	},
+	["und.quest_complete.w26.quietpay.003"] = {
+		"Il meglio di un lavoro non è la paga. È la camminata subito dopo, quando nessuno ha bisogno di me e ogni svolta è facoltativa.",
+		"Il compenso va bene. Il vero salario è la camminata, con le mani sciolte e la testa vuota.",
+	},
+	["und.quest_complete.w26.quietpay.004"] = {
+		"Mi concedo un regalo. Non chiedere quale; non l'ho ancora deciso.",
+		"Qualcosa di bello per me, direi. Undercity permettendo.",
+		"Mi spetta un piccolo premio. Il debitore sono io, e i debiti li pago.",
+	},
+	["und.quest_complete.w26.quietpay.005"] = {
+		"Prenderò una tazza alla locanda e la terrò in mano più del necessario. Il tenerla è la ricompensa.",
+		"Una tazza dall'oste, stretta fra le mani, appena toccata. Certe ricompense consistono soprattutto nell'avere in mano qualcosa che non sia lavoro.",
+	},
+	["und.quest_complete.w26.quietpay.006"] = {
+		"Continuo a toccare la tasca dove sta la paga. Non per paura dei ladri: è bello avere qualcosa da mostrare, anche solo a me.",
+		"Ogni pochi passi la mano ritrova la paga attraverso la stoffa. Non è avidità. È solo bello avere una prova.",
+	},
+	["und.quest_complete.w26.quietpay.007"] = {
+		"si ferma a un banco di vetrerie, si fa mostrare dal mercante una dozzina di boccette minuscole, non ne compra nessuna e se ne va con l'aria contenta lo stesso.",
+		"passa un po' a contemplare il vassoio di fiale colorate di un mercante senza comprare niente, cosa che il mercante sembrava aver previsto.",
+	},
+	["und.quest_complete.w26.quietpay.008"] = {
+		"In questa città una ricompensa è una ricompensa: nessuno la incarta nei discorsi. La incarterò io, in un angolo tranquillo, con gli stivali tolti.",
+		"Qui nessuno abbellisce la paga. Ci penso io: via gli stivali, la schiena al muro, niente da fare.",
+	},
+	["und.quest_complete.w26.quietpay.009"] = {
+		"Ci vuole un piccolo festeggiamento. Molto piccolo. Non voglio spaventare nessuno.",
+		"Festeggio. In silenzio. Questa città non gradirebbe l'altro modo.",
+		"Questa è la mia parata. Consiste in me che allungo un po' il passo.",
+	},
+	["und.quest_complete.w26.quietpay.010"] = {
+		"La paga è la metà più piccola. Quella grande è sapere che avevo detto che l'avrei fatto, e l'ho fatto. Questo nessuno può metterlo all'asta.",
+		"Le monete si spendono. La parola mantenuta no: resta lì, e mi piace che resti.",
+	},
+	["und.quest_complete.w26.quietpay.011"] = {
+		"trova una nicchia nel muro larga appena per sedersi e ci si rannicchia, fuori dal traffico, con l'aria di chi è contento.",
+		"si infila in un'alcova vuota a lato del camminamento, fuori dal passaggio di tutti, e ci resta un po' senza fare niente.",
+	},
+	["und.quest_complete.w26.quietpay.012"] = {
+		"Nel Durotar un lavoro finito vale una coppa di grog e un urlo. Qui mi accontento del grog, se lo trovo, e l'urlo lo faccio dentro di me.",
+		"A Orgrimmar questo varrebbe un ruggito e un giro di bevute. Quaggiù il giro me lo offro io, e il ruggito lo tengo per me.",
+	},
+	["und.quest_complete.w26.quietpay.013"] = {
+		"Una cosa piccola per me: un paio di lacci nuovi. Tutto qui. Sembra assurdamente un premio.",
+		"Lacci nuovi per gli stivali, da una bancarella dell'anello. Non mi servivano. Volevo comprare qualcosa che nessuno mi avesse chiesto.",
+	},
+	["und.quest_complete.w26.quietpay.014"] = {
+		"Soldi in tasca e nessuno che mi aspetta. Le due notizie migliori del mondo.",
+		"Paga in tasca, e nessuna commissione. Le prenderei in qualunque ordine.",
+		"Paga riscossa, e nessuno che mi reclami. Bellissimo.",
+	},
+	["und.quest_complete.w26.quietpay.015"] = {
+		"Ne metterò da parte un po', senza motivo, in un sacchetto a sé. Prima o poi me ne dimenticherò, lo ritroverò, e sarà come essere pagati due volte.",
+		"Una parte di ogni ricompensa finisce in un sacchetto che non apro mai. Prima o poi mi sorprenderà. Questo è il piano.",
+	},
+	["und.quest_complete.w26.quietpay.016"] = {
+		"contratta al banco di un mercante per una sciocchezza, la spunta per una moneta di rame, e se ne va con un'aria di trionfo assurda.",
+		"strappa a un mercante un solo rame di sconto su un nonnulla, e se ne va come dopo una battaglia vinta.",
+	},
+	["und.quest_complete.w26.quietpay.017"] = {
+		"Per un po' la paga resta intera. Spesa, diventa solo cose. Non spesa, è ancora il lavoro, finito.",
+		"Non la tocco, per qualche tempo. Finché è intatta sembra ancora il lavoro stesso, compiuto e solido nella tasca.",
+	},
+	["und.quest_complete.w26.quietpay.018"] = {
+		"si toglie uno stivale su un gradino a lato del camminamento, ne fa cadere un sassolino e lo rimette con la cura lenta di chi se l'è guadagnato.",
+		"si accomoda per togliere un sasso da uno stivale, e ci mette molto più tempo di quanto il sasso richieda.",
+	},
+	["und.quest_complete.w26.quietpay.019"] = {
+		"Il premio che mi do è semplice: non muovermi e lasciare che la città mi giri attorno.",
+		"Un piccolo lusso: essere l'unica cosa su questo anello che non va da nessuna parte.",
+	},
+	["und.quest_complete.w26.quietpay.020"] = {
+		"Con questa mi ci pago il prossimo paio di stivali. O mezzo. Un buon tacco, almeno.",
+		"Ecco il mio mantello nuovo. Be', l'orlo.",
+	},
+	["und.quest_complete.w26.quietpay.021"] = {
+		"C'è un piacere nell'essere pagati da gente che non finge. La paga è onesta; me la godo senza dovere un sorriso a nessuno.",
+		"Niente allegria forzata, niente lusinghe: solo la paga. È più facile godersi una ricompensa che nessuno ha cercato di addolcire.",
+	},
+	["und.quest_complete.w26.quietpay.022"] = {
+		"canticchia qualche nota stonata lungo l'anello, poi smette, un po' a disagio, quando la volta gliele restituisce.",
+		"si concede tre note canticchiate di qualche motivo, prima che l'immobilità dell'anello le zittisca.",
+	},
+	["und.quest_complete.w26.quietpay.023"] = {
+		"La ricompensa che preferisco è quella che nessuno mi consegna: un po' di tempo che non appartiene a nessun altro.",
+		"Nessuno la porge da un banco, ma è la parte della paga a cui tengo di più: qualche minuto che nessuno reclama.",
+	},
+	["und.quest_complete.w26.quietpay.024"] = {
+		"Una sedia me la sono guadagnata, e intendo riscuoterla.",
+		"Qualcuno mi deve una sedia. Io, credo. Passo a riscuotere.",
+	},
+	["und.quest_complete.w26.quietpay.025"] = {
+		"Non mi stanco come i vivi, ma dopo un lavoro resta una rigidità nelle giunture che gli speziali mi hanno rimesso a posto. Un giro lento dell'anello la scioglie. È il mio premio.",
+		"Le giunture scricchiolano dove le cuciture sono più vecchie. Un giro dell'anello e una lunga sosta le faranno tacere. Non chiedo altro.",
+	},
+	["und.quest_complete.w26.quietpay.026"] = {
+		"compra da un ambulante un cartoccio di qualcosa dal profumo dolce, lo tiene vicino un momento e lo mette via ancora chiuso, un vizio senza spiegazioni.",
+		"paga a un ambulante un rametto di erbe secche, se lo porta al viso per un momento e accenna un sorriso.",
+	},
+	["und.quest_complete.w26.quietpay.027"] = {
+		"Ho diritto a compiacermi di me per la lunghezza di un anello. Poi si torna a essere giudiziosi.",
+		"Un anello intero di aria compiaciuta: questa è la razione. Ho intenzione di camminare piano.",
+	},
+	["und.quest_complete.w26.receipt.001"] = {
+		"aspetta che la ricompensa venga liberata da un quadrato di tela cerata, confrontata con un foglietto e richiusa prima di passare dall'altra parte.",
+		"guarda il pagamento uscire da una scatola di latta chiusa a chiave: due giri di una chiavetta, e la scatola torna esattamente dov'era.",
+	},
+	["und.quest_complete.w26.receipt.002"] = {
+		"Prima di accettare, mi hanno fatto ripetere parola per parola cosa mi era stato chiesto. Per vedere se avevo capito, immagino. O se ero davvero io.",
+		"Prima che uscisse la ricompensa ho dovuto ridire il compito, come uno scolaro interrogato. Esame superato, a quanto pare.",
+	},
+	["und.quest_complete.w26.receipt.003"] = {
+		"Contala pure davanti a me. Preferisco che lo sappiamo tutti e due.",
+		"Avanti, controlla. Aspetto: al tuo posto farei lo stesso.",
+	},
+	["und.quest_complete.w26.receipt.004"] = {
+		"incassa la paga alla luce di un mozzicone di candela, che chi paga spegne tra le dita appena l'affare è chiuso.",
+		"attende mentre si accende una candela al solo scopo di leggere la prova, e due dita secche la spengono non appena letta.",
+	},
+	["und.quest_complete.w26.receipt.005"] = {
+		"La ricompensa era avvolta in una pagina di un vecchio almanacco: date di semina, date di fiere, il calendario intero di un regno. Quaggiù nessuno semina più. La carta, però, serve ancora.",
+		"Il pagamento me l'hanno dato avvolto in un foglio strappato da un almanacco di Lordaeron. Date di semina per campi finiti alle erbacce. Le ho lette due volte prima di piegarlo.",
+	},
+	["und.quest_complete.w26.receipt.006"] = {
+		"si sente chiedere di arretrare di un passo dal banco prima che la ricompensa venga posata, poi di avanzare di un passo per prenderla: un piccolo ballo a cui chi paga sembra tenere molto.",
+		"arretra a un cenno, poi si avvicina a un altro; la ricompensa tocca il legno solo quando nessuno ci sta appoggiato.",
+	},
+	["und.quest_complete.w26.receipt.007"] = {
+		"Esatto. Non un rame in più, non un rame in meno. In altre città mi hanno strapagato, e mi è piaciuto meno.",
+		"La somma corrispondeva alla promessa fino all'ultimo rame. C'è qualcosa di riposante nell'essere pagati da gente che non arrotonda mai.",
+	},
+	["und.quest_complete.w26.receipt.008"] = {
+		"fa scivolare la prova del lavoro sul banco, e quella viene subito girata a faccia in giù, come se nemmeno il banco dovesse leggerla.",
+		"posa quanto richiesto e lo vede sparire sotto un panno prima che qualcun altro sul camminamento possa sbirciare.",
+	},
+	["und.quest_complete.w26.receipt.009"] = {
+		"No, non incartarla. La porto così. Che si veda che qualcuno è stato pagato.",
+		"Lasciala scoperta. Che tutto l'anello veda un lavoro pagato.",
+	},
+	["und.quest_complete.w26.receipt.010"] = {
+		"L'inviato tauren mi ha messo la ricompensa in mano con tutte e due le sue, come fosse un dono e non una paga. Fuori posto, quaggiù, tanta gentilezza. L'ho tenuta lo stesso.",
+		"Mi ha pagato un tauren, lento e solenne, con un piccolo inchino delle corna che per poco non buttava giù una lanterna. Nessun altro in questa città si inchina così.",
+		"Di tutti quelli che mi hanno pagato in questa città, il tauren è quello che ha trattenuto più a lungo: una paga consegnata come un dono. Quaggiù stonava. Non mi è dispiaciuto.",
+	},
+	["und.quest_complete.w26.receipt.011"] = {
+		"riceve la ricompensa da un ufficiale della Deathguard che non si siede nemmeno: la conta in piedi, come se una sedia fosse una debolezza.",
+		"prende la ricompensa da un ufficiale della Deathguard ritto dietro il tavolo, la schiena dritta, la sedia vuota spinta in ordine sotto il piano.",
+		"accetta il pagamento da un ufficiale della Deathguard che si alza per porgerlo e torna a sedersi appena lascia il guanto d'arme.",
+	},
+	["und.quest_complete.w26.receipt.012"] = {
+		"Il mago non ha mai toccato la ricompensa. È scivolata sulla scrivania fino a me da sola, con un tenue luccichio viola, e il mago era già tornato a leggere.",
+		"Nessuna mano mi ha passato niente. La ricompensa è scivolata sul tavolo a un colpetto di dito e si è fermata dalla mia parte. I maghi: troppo occupati persino per sporgersi.",
+	},
+	["und.quest_complete.w26.receipt.013"] = {
+		"No, non te la rivendo subito a prezzo scontato. Bel tentativo, però.",
+		"Gentile, offrirti di ricomprarla seduta stante. A metà prezzo, noto. La tengo.",
+	},
+	["und.quest_complete.w26.receipt.014"] = {
+		"si sente chiedere di posare la consegna su un quadrato di ardesia, non sul legno, e di prendere la ricompensa da una ciotola dall'altra parte, mai da una mano.",
+		"segue un gesto secco: il lavoro sull'ardesia, la ricompensa dalla ciotola, e niente che passi di mano in mano sul banco dello speziale.",
+	},
+	["und.quest_complete.w26.receipt.015"] = {
+		"La ranger oscura ha posato la ricompensa e se n'è allontanata di un passo intero, come ci si scosta da una trappola appena tesa. L'ho presa lo stesso.",
+		"La ranger ha lasciato il pagamento sul tavolo tra noi e si è ritratta prima che potessi allungarmi. Vecchie abitudini dei boschi, forse, in una città senza un solo albero.",
+	},
+	["und.quest_complete.w26.receipt.016"] = {
+		"È tutto, o c'è una seconda metà che tieni da parte per scaramanzia?",
+		"Tutto? Allora siamo pari, e non ti faccio ricontare.",
+	},
+	["und.quest_complete.w26.receipt.017"] = {
+		"riceve la ricompensa insieme a un foglietto che spiega, in quattro punti numerati, come non va usata.",
+		"ottiene la ricompensa con un biglietto di istruzioni appuntato sopra, così breve e severo da sembrare una condanna.",
+	},
+	["und.quest_complete.w26.receipt.018"] = {
+		"La scatoletta della ricompensa aveva ancora un nome inciso a fuoco sul coperchio, mezzo carteggiato via. Non di chi mi pagava, credo. Di qualcuno, un tempo.",
+		"Qualcuno aveva provato a raschiare via il nome di una casata dal cofanetto della mia paga. C'era quasi riuscito. Il resto non ho provato a leggerlo.",
+	},
+	["und.quest_complete.w26.receipt.019"] = {
+		"Grazie. So che qui non si usa ricambiarlo, quindi lo dico per tutti e due.",
+		"Grazie. No, non serve rispondere. Le due metà le porto io.",
+	},
+	["und.quest_complete.w26.receipt.020"] = {
+		"assiste mentre un inviato orco sbatte la ricompensa sul tavolo con un grugnito; poi l'orco si guarda intorno nel silenzio del camminamento e finisce il ringraziamento a mezza voce.",
+		"sente il ringraziamento di un orco partire come un urlo da accampamento e calare a un borbottio a metà, quando le volte glielo rimandano troppo forte.",
+	},
+	["und.quest_complete.w26.receipt.021"] = {
+		"C'è stato un attimo in cui nessuno dei due sapeva chi dovesse mollare per primo. I morti sanno aspettare; ho mollato io.",
+		"Per un istante abbiamo tenuto la ricompensa in due, ognuno ad aspettare l'altro. Ho ceduto io. In questa città le gare di pazienza non le vince nessuno.",
+	},
+	["und.quest_complete.w26.receipt.022"] = {
+		"accetta la ricompensa da un vassoio di peltro ammaccato porto a braccio teso, come un piatto offerto a un ospite a cui non si affida del tutto la tavola.",
+		"si vede offrire la ricompensa su un vassoietto, il braccio che lo regge tutto teso, e la prende con la strana sensazione di essere a cena.",
+	},
+	["und.quest_complete.w26.receipt.023"] = {
+		"Avevo preparato una frase modesta per quando mi avrebbero ringraziato. La conservo. Si mantiene bene, come tutto quaggiù.",
+		"Avevo pronta una risposta garbata in caso di lodi. È ancora piegata in tasca, intatta.",
+	},
+	["und.quest_complete.w26.receipt.024"] = {
+		"Lo scrivano mi ha chiesto se volevo la ricompensa subito o se me la teneva da parte. Da parte dove? Non mi andava di scoprire in quale cripta.",
+		"Si sono offerti di custodirmi la ricompensa al sicuro finché non mi servisse. In questa città, al sicuro ha troppi significati. L'ho presa subito.",
+		"«Gliela teniamo da parte?» Da chi, dentro cosa, per quanto? Ho detto subito, grazie, e lo pensavo parola per parola.",
+	},
+	["und.quest_complete.w26.receipt.025"] = {
+		"deve lasciarsi confrontare, tratto per tratto, con le poche righe di descrizione di un cartoncino prima che la ricompensa venga consegnata.",
+		"aspetta che uno scrivano legga una breve descrizione da un cartoncino, alzi gli occhi, rilegga, e alla fine sembri convinto che sia davvero chi dice di essere.",
+		"si lascia confrontare con una descrizione scritta: gli occhi dello scrivano vanno dal cartoncino al suo viso tre volte.",
+	},
+	["und.quest_complete.w26.receipt.026"] = {
+		"Mi hanno fatto aspettare che finissero di scrivere una frase su tutt'altro. Una frase lunga. Poi la ricompensa, come se non fosse passato un attimo.",
+		"Hanno alzato un dito, finito una loro riga, messo il punto, e solo allora mi hanno guardato. Le priorità, scritte a inchiostro.",
+		"La penna non si è fermata per me. Ha finito la frase, il punto, il piccolo svolazzo, e poi c'è stato posto per la mia ricompensa.",
+	},
+	["und.quest_complete.w26.receipt.027"] = {
+		"Hai trattato onestamente. Mi ricorderò quale banco era.",
+		"Affari onesti. Tornerò a questo banco prima che a qualunque altro.",
+	},
+	["und.quest_complete.w26.receipt.028"] = {
+		"Lasciala sul legno. Da lì la prendo io.",
+		"Posala pure; la raccolgo io. Mi pare sia l'usanza.",
+		"Mettila sul banco. Non serve che me la passi.",
+	},
+	["und.quest_complete.w26.receipt.029"] = {
+		"In un angolo della scrivania, sotto una piccola campana di vetro, c'era un fiore pressato del mondo di sopra, ormai bruno. Quaggiù nessuno tiene niente senza motivo. L'ho guardato per tutto il tempo che mi pagavano.",
+		"Un fiore secco sotto vetro accanto al gomito di chi mi pagava, bruno come il tè. Ho preso la ricompensa senza chiedere niente, ma il fiore me lo ricorderò più a lungo della ricompensa.",
+	},
+	["und.quest_complete.w26.receipt.030"] = {
+		"La ricompensa era legata con un nodo che non conoscevo, piatto e stretto, impossibile da sciogliere con una mano sola. Lo imparerò. Qui tutto è legato per restare legato.",
+		"Un nodo piatto e duro sul fagotto, di quelli che userebbe un becchino. Ci ho armeggiato per tutto il ringraziamento senza riuscire ad allentarlo.",
+	},
+	["und.quest_complete.w26.weighing.001"] = {
+		"Continuo a soppesarlo: poca cosa per me, forse molta per loro. O il contrario. I morti sono difficili da leggere.",
+		"Per me era un lavoro. Per loro può essere un vero passo avanti, o una nota a margine. Qui nessuno ti dice quale.",
+	},
+	["und.quest_complete.w26.weighing.002"] = {
+		"A chi è servito? Alla città, alla Dama Oscura, a qualche speziale con un conto in sospeso? Su per la rampa la domanda mi cammina ancora accanto.",
+		"Qui ogni lavoro passa per così tante mani prima di arrivare al suo scopo che non ne vedo la fine. Mi dico che è normale. Me lo dico due volte.",
+		"La paga era pulita. Sulle mani per cui il lavoro passerà adesso, e su quelle dopo, sono meno tranquillo.",
+	},
+	["und.quest_complete.w26.weighing.003"] = {
+		"Spero fosse per la parte giusta. Qualunque sia, quaggiù.",
+		"Vorrei credere che abbia aiutato le persone giuste. Vorrei tante cose.",
+		"Scelgo di credere che servisse a qualcosa di buono. Qui scegliere è permesso, mi dicono.",
+	},
+	["und.quest_complete.w26.weighing.004"] = {
+		"Siamo pochi, e la Scarlet Crusade brucia tutto quello che prende. Un incarico finito è un muro un po' più spesso. Non mi servono i ringraziamenti; mi serve il muro.",
+		"Ogni commissione fatta per questa città è una debolezza in meno che i vivi possono usare contro di noi. È l'unica ricompensa che conto davvero.",
+	},
+	["und.quest_complete.w26.weighing.005"] = {
+		"La paga è giusta. Il dubbio è se lo sono io, a prenderla senza fare altre domande.",
+		"Paga onesta per un lavoro che non ho capito fino in fondo. Ho fatto affari peggiori, e dopo avevo la coscienza più pulita.",
+	},
+	["und.quest_complete.w26.weighing.006"] = {
+		"si ferma in mezzo al camminamento, aggrotta la fronte verso il nulla e sembra rigirare ancora una volta la faccenda conclusa, prima di riprendere a camminare.",
+		"si arresta a metà passo, come se soppesasse qualcosa nel palmo, poi scuote appena la testa e prosegue.",
+		"rallenta, le labbra strette, con l'aria di chi ripercorre la faccenda appena chiusa, poi la lascia andare con una piccola scrollata di spalle.",
+	},
+	["und.quest_complete.w26.weighing.007"] = {
+		"In questa città il valore di un lavoro non sta mai nella paga. Sta in ciò di cui la Deathguard può smettere di preoccuparsi, e in ciò che gli speziali possono cominciare.",
+		"Faccio i conti mentre cammino: un po' di paga per me, una preoccupazione in meno per qualcuno su un muro dove non salirò mai, una riga in più per uno scrivano. Somme piccole. Qualcuno qui le somma tutte.",
+	},
+	["und.quest_complete.w26.weighing.008"] = {
+		"Se chi sta dietro a tutto questo è soddisfatto, vorrei sapere perché. Se non lo è, vorrei saperlo lo stesso. Non saprò né l'una né l'altra cosa.",
+		"Quaggiù un silenzio soddisfatto e uno deluso suonano identici. Me ne vado senza sapere quale dei due mi è toccato.",
+	},
+	["und.quest_complete.w26.weighing.009"] = {
+		"Ne valeva la pena? Chiedimelo quando avrò speso la paga.",
+		"Se ne valeva la pena? Te lo dico quando saprò a cosa serviva.",
+		"Valeva la camminata? La paga dice di sì. Le ginocchia si astengono.",
+	},
+	["und.quest_complete.w26.weighing.010"] = {
+		"Io sono tra i vivi e loro no, eppure ho appena fatto il loro lavoro e preso la loro paga come un qualsiasi bracciante. La cosa più strana è quanto poco strana mi sia sembrata.",
+		"Un paio di mani vive al servizio dei morti, pagate con la stessa moneta di chiunque. Credevo che mi avrebbe pesato di più.",
+	},
+	["und.quest_complete.w26.weighing.011"] = {
+		"L'Orda non saprà mai di questo lavoro. Orgrimmar no, Thunder Bluff nemmeno. Eppure, nell'equilibrio tra quelle città e questa, un granello si è spostato.",
+		"Non lo canteranno a Orgrimmar né lo racconteranno a Thunder Bluff. Ma l'Orda è una bilancia, e io ho appena posato un granello sul piatto di Undercity.",
+		"È un peso piccolo, ma il patto tra i Reietti e il resto dell'Orda è fatto di pesi piccoli. Questo l'ho posato io.",
+	},
+	["und.quest_complete.w26.weighing.012"] = {
+		"C'è un orgoglio che nasce dal far bene una cosa per gente che non la loderà mai. Non so se sia un orgoglio sano. Me lo tengo lo stesso.",
+		"L'orgoglio senza pubblico è una cosa quieta e testarda. Questa città ne è piena, e a quanto pare comincio a prenderlo anch'io.",
+	},
+	["und.quest_complete.w26.weighing.013"] = {
+		"si volta una sola volta verso il banco, uno sguardo breve e illeggibile, come per una domanda arrivata troppo tardi per farla.",
+		"lancia un'occhiata alle spalle, poi distoglie gli occhi: una domanda chiaramente rimasta in gola.",
+	},
+	["und.quest_complete.w26.weighing.014"] = {
+		"Altrove un lavoro così ti vale una pacca sulla spalla. Qui ti vale un silenzio, e comincio a pensare che il silenzio sia la moneta più pesante.",
+		"Una pacca sulla spalla dura un attimo. Il silenzio che questa città dà al suo posto mi accompagna per un anello intero.",
+	},
+	["und.quest_complete.w26.weighing.015"] = {
+		"Non saprò mai se ha funzionato. È il prezzo di lavorare per una città che tiene i suoi segreti sotto vetro.",
+		"Se ha funzionato, se è servito: le risposte restano nelle cantine della città, dietro porte che nessuno mi inviterà a varcare.",
+	},
+	["und.quest_complete.w26.weighing.016"] = {
+		"Ho fatto quel che mi hanno chiesto. Come lo useranno, pesa sulla loro coscienza, non sulla mia. Credo.",
+		"La mia parte è pulita. La loro non saprei.",
+		"Il lavoro l'ho fatto. Il resto è sulle spalle di chi l'ha ordinato.",
+	},
+	["und.quest_complete.w26.weighing.017"] = {
+		"Ai Reietti non avanza niente: alleati, tempo, pazienza con i vivi. Un lavoro finito è una delle poche cose che possono sempre usare.",
+		"A questa città manca quasi tutto, tranne il bisogno. Ne ho appena colmato una scheggia.",
+	},
+	["und.quest_complete.w26.weighing.018"] = {
+		"Per chi ho lavorato davvero? Lo scrivano, la Deathguard, la Dama Oscura, la città stessa? Probabilmente per tutti, a distanze diverse, come anelli attorno allo stesso centro profondo.",
+		"Il mio lavoro è entrato dall'anello esterno e rotolerà verso l'interno, di mano in mano, verso un centro che non vedrò mai. La città è fatta così.",
+	},
+	["und.quest_complete.w26.weighing.019"] = {
+		"riprende il cammino con un passo più lento di prima, come se il lavoro finito avesse lasciato qualcos'altro da portare.",
+		"si allontana senza fretta, le spalle stranamente più pesanti per chi ha appena posato un fardello.",
+	},
+	["und.quest_complete.w26.weighing.020"] = {
+		"Avevo deciso di smettere di chiedermi a cosa servono questi lavori. Dieci passi fuori, e me lo chiedo.",
+		"Ogni volta la stessa promessa: niente domande. Ogni volta le domande cominciano prima del prossimo arco.",
+	},
+	["und.quest_complete.w26.weighing.021"] = {
+		"È una bella sensazione, rendersi utili. Quaggiù però arriva con una piccola ombra attaccata: utili a cosa, di preciso?",
+		"Rendersi utili dovrebbe essere più semplice di così. In questa città arriva sempre con una nota a piè di pagina.",
+	},
+	["und.quest_complete.w26.weighing.022"] = {
+		"Aiuterà qualcuno. Vorrei solo sapere chi.",
+		"Qualcuno quaggiù ora sta meglio. Spero se lo meriti.",
+		"Bene. Con un po' di fortuna, chi ne trae vantaggio è qualcuno che mi starebbe simpatico.",
+	},
+	["und.quest_complete.w26.weighing.023"] = {
+		"Il lavoro ora non pesa niente; ha lasciato le mie mani. Quello che ne penso pesa un poco, e quello resta a me.",
+		"Un lavoro, una volta consegnato, è leggero. Il pensarci è la parte che mi porto via.",
+	},
+	["und.quest_complete.w26.weighing.024"] = {
+		"Gli anziani Darkspear dicono che un favore fatto ai morti si ripaga piano, ma si ripaga. Questi morti pagano subito. Non so cosa pensarne.",
+		"Un favore ai morti, direbbe un anziano della mia tribù, ti torna indietro in una moneta strana. Questo mi è tornato in moneta comune, ed è ancora più strano.",
+	},
+	["und.quest_complete.w26.weighing.025"] = {
+		"Mi chiedo se chi me l'ha chiesto sappia almeno a cosa serve. Quaggiù gli ordini arrivano da più in basso.",
+		"Forse non lo sa nemmeno chi mi ha pagato. In questa città ognuno prende istruzioni da un anello più interno.",
+	},
+	["und.quest_complete.w26.weighing.026"] = {
+		"passa accanto a una cassa destinata alla Royal Apothecary Society e rallenta, come se all'improvviso si chiedesse cosa contiene e per chi sia.",
+		"rallenta accanto a una cassa sigillata in attesa sul camminamento, la osserva con un interesse nuovo e inquieto, e prosegue.",
+	},
+	["und.quest_complete.w26.weighing.027"] = {
+		"Segnatelo come favore all'Orda. Qualcuno dovrà pur tenere il punteggio.",
+		"Uno per l'Orda, immagino. O per chiunque stia tenendo il conto.",
+		"Dite a chi tiene il registro dell'Orda: uno in più da questa città.",
+	},
+	["und.quest_complete.w26.weighing.028"] = {
+		"In qualche angolo di questa città il mio piccolo lavoro si unisce a cento altri che nessuno elencherà mai insieme. Nessun monumento, dunque: solo una città che continua a funzionare.",
+		"Non ci sarà nessuna statua per tutto questo. Il monumento è la città stessa: funziona, e dura, costruita con lavori come il mio.",
+	},
+	["und.rest_enter.w26.bench.001"] = {
+		"prende posto in fondo a una panca di pietra, accanto a un Reietto che non si muove, non si volta e non ne ha bisogno. La panca basta per due.",
+		"occupa la metà libera di una panca dove siede già un Reietto immobile; nessuno dei due parla, e la cosa sembra andare bene a entrambi.",
+	},
+	["und.rest_enter.w26.bench.002"] = {
+		"Il Reietto di fronte a me tiene aperta la stessa pagina dal mio arrivo. Non legge, credo. Le fa solo compagnia.",
+		"Sulla panca accanto una Reietta tiene un libro chiuso sulle ginocchia e guarda il nulla. Provo il suo modo di riposare. È più difficile di quanto sembri.",
+	},
+	["und.rest_enter.w26.bench.003"] = {
+		"si cala su un gradino consumato al centro e lascia che il proprio peso scivoli nell'incavo lasciato da tanti altri prima di {g:lui|lei}.",
+		"si abbassa su uno scalino logoro, dove innumerevoli altri si sono seduti e hanno lasciato la pietra della forma giusta.",
+		"sceglie uno scalino dallo spigolo arrotondato da anni di gente seduta, e aggiunge la sua piccola parte a quel consumarsi.",
+	},
+	["und.rest_enter.w26.bench.004"] = {
+		"Un tauren è sdraiato lungo una panca fatta per qualcuno grande la metà, con gli zoccoli che penzolano oltre il bordo. Sembra il più felice della città.",
+		"C'è un orco che sonnecchia in piedi contro una colonna, a braccia conserte, in pace con tutto. Lo invidio e non so nemmeno bene perché.",
+	},
+	["und.rest_enter.w26.bench.005"] = {
+		"si mette sul bordo di un ponte con i piedi sopra il canale, a guardare la superficie verde e lenta che non porta niente da nessuna parte.",
+		"si appollaia sul ciglio di un ponte di pietra, le gambe a penzoloni sopra il canale, e segue un'increspatura pigra finché si arrende.",
+	},
+	["und.rest_enter.w26.bench.006"] = {
+		"La nicchia dove sono {g:seduto|seduta} un tempo era scavata per una bara. Accoglie una schiena viva o una morta più o meno allo stesso modo. Nessuno ha da ridire sul cambio d'inquilino.",
+		"Quest'alcova era fatta per custodire i morti di Lordaeron. Adesso custodisce chiunque abbia bisogno di sedersi, e ho idea che la pietra preferisca così.",
+	},
+	["und.rest_enter.w26.bench.007"] = {
+		"È libero questo posto? No? Allora per un po' è mio.",
+		"Le spiace se mi siedo? Non risponda: ormai è fatta.",
+		"Fatti un po' più in là. Ecco. Ci stiamo tutti e due.",
+	},
+	["und.rest_enter.w26.bench.008"] = {
+		"divide una panca con un troll che intaglia qualcosa di piccolo con grande pazienza. Nessuno dei due chiede all'altro i fatti suoi. I trucioli si ammucchiano tra i loro piedi.",
+		"si ferma vicino a un troll che lavora di coltello un pezzetto di legno chiaro, e guarda la lama girare e girare finché non resta altro da guardare.",
+	},
+	["und.rest_enter.w26.bench.009"] = {
+		"Certi Reietti stanno seduti così immobili che accanto a loro è la pietra a sembrare irrequieta. Ci provo, e mi arrendo quando il piede comincia a battere.",
+		"Intorno a me i Reietti siedono come se qualcuno li avesse posati lì e dimenticati. Io ci riesco peggio. Mi sposto, mi guardo intorno, torno a spostarmi.",
+	},
+	["und.rest_enter.w26.bench.010"] = {
+		"resta a portata di una torcia a muro e guarda la fiamma stare dritta nell'aria ferma, come se anche lei non avesse un posto dove andare.",
+		"si sistema sotto una torcia la cui fiamma quasi non si muove, e ci lascia posare lo sguardo come una mano si posa su un tavolo.",
+	},
+	["und.rest_enter.w26.bench.011"] = {
+		"Sotto di me non c'è terra, solo pietra tagliata. La Madre Terra è molto più su di queste volte, ma una panca è una panca, e le mie gambe le sono grate.",
+		"Lontano dall'erba e da tutto ciò che la Madre Terra fa crescere. Eppure sedersi è uguale ovunque: il peso scende, e i pensieri salgono.",
+	},
+	["und.rest_enter.w26.bench.012"] = {
+		"Uff. La pietra è fredda, ma non si muove. Me la prendo.",
+		"Ah. Sedile freddo, muri saldi. Mi basta.",
+	},
+	["und.rest_enter.w26.bench.013"] = {
+		"si siede su una cassa rovesciata accanto a un banco; il mercante lancia un'occhiata, capisce che non comprerà niente e {g:lo|la} lascia in pace.",
+		"prende in prestito una cassa vuota vicino al tavolo di un venditore, si guadagna un'occhiata di valutazione e da quel momento viene {g:trattato|trattata} come parte dell'arredamento.",
+	},
+	["und.rest_enter.w26.bench.014"] = {
+		"Due Reietti sulla panca dietro di me discutono sul modo giusto di piegare una mappa. Non riesco a smettere di ascoltare. È la lite più tranquilla che abbia mai sentito.",
+		"Dietro di me due Reietti battibeccano piano su chi debba andare a prendere l'olio per le lampade. Nessuno alza la voce. Potrei starli a sentire per un'ora.",
+		"Qualcuno vicino a me sta spiegando, con calma e senza fretta, perché una certa porta di cantina si inceppa. Spero che la spiegazione sia lunga.",
+	},
+	["und.rest_enter.w26.bench.015"] = {
+		"si accomoda vicino a due Reietti che parlano, con voce bassa e attenta, di una strada di Lordaeron che non esiste più. Non li interrompe: per loro sembra una specie di riposo.",
+		"trova posto accanto a due Reietti che si scambiano ricordi di una piazza del mercato scomparsa da tempo, e resta in silenzio, come si fa davanti a qualcosa di privato.",
+	},
+	["und.rest_enter.w26.bench.016"] = {
+		"Le giunture scricchiolano quando mi siedo. Osso contro osso, un po' asciutto. I vivi gemono nello stesso momento; io faccio solo un rumore diverso.",
+		"Quando mi siedo, le ginocchia rispondono con uno schiocco secco. Anche le giunture morte si lamentano. Quaggiù nessuno si volta a guardare.",
+	},
+	["und.rest_enter.w26.bench.017"] = {
+		"Per terra, con la schiena contro una colonna. Poco dignitoso. Molto efficace.",
+		"Schiena alla colonna, gambe allungate, zaino come bracciolo. La poltrona migliore della città, e nessuno me la contende.",
+		"Una colonna dietro, le lastre sotto, niente davanti. Come mobilio basta e avanza.",
+	},
+	["und.rest_enter.w26.bench.018"] = {
+		"si siede vicino all'ingresso della locanda senza entrare, abbastanza vicino da sentire il brusio di dentro e abbastanza lontano da non farne parte.",
+		"si sistema sul gradino fuori dalla locanda, prendendo in prestito il suo brusio senza pagarne le sedie.",
+	},
+	["und.rest_enter.w26.bench.019"] = {
+		"Nessuno mi ha offerto una sedia, una tazza o una parola. Raramente un'accoglienza mi è piaciuta tanto.",
+		"In quasi tutte le città qualcuno mi chiederebbe se ho perso la strada. Qui mi lasciano in un angolo finché non capisco da me dove sono.",
+	},
+	["und.rest_enter.w26.bench.020"] = {
+		"C'è posto per un altro su questa panca? Non faccio rumore, promesso.",
+		"Mi siedo qui e per un po' mi faccio scambiare per un pezzo di muro.",
+	},
+	["und.rest_enter.w26.repose.001"] = {
+		"Alle mie spalle un Deathguard sta di guardia, così non devo farlo io. Sento il debito, e lo sento scivolarmi via dalla nuca.",
+		"La guardia adesso tocca a qualcun altro. I Deathguard sorvegliano gli angoli di questa città, e i miei occhi possono smettere di controllarli tutti.",
+		"In questa città ogni posto di guardia ha la sua sentinella. Vuol dire che, per un po', nessuno di quei posti ha bisogno di me.",
+	},
+	["und.rest_enter.w26.repose.002"] = {
+		"guarda una guardia della città passare lungo l'anello, senza fretta, e conta i passi fino alla successiva. Al terzo giro ha smesso di contare.",
+		"segue il giro lento delle guardie lungo l'anello, sempre con lo stesso passo, e lascia che sia quel ritmo regolare a stare all'erta al posto suo.",
+	},
+	["und.rest_enter.w26.repose.003"] = {
+		"La locanda è una possibilità. Una panca è un'altra. La fila della banca, a dirla tutta, è la terza: lì dentro nessuno si muove per un bel pezzo.",
+		"In questa città non mancano i posti dove fermarsi. La locanda ha le sedie, le alcove hanno la pietra, e la coda alla banca ha gente immobile come un muro.",
+	},
+	["und.rest_enter.w26.repose.004"] = {
+		"pensa alla locanda del Trade Quarter, decide che è troppo rumorosa e si prende invece il primo tratto di muro libero.",
+		"per un attimo valuta la locanda, poi si accontenta di un arco tranquillo che non chiede nulla e non presenta il conto.",
+		"mette sulla bilancia una stanza alla locanda e un angolo spoglio dell'anello, e sceglie l'angolo, che una moneta non l'ha mai pretesa.",
+	},
+	["und.rest_enter.w26.repose.005"] = {
+		"Su nelle Tirisfal Glades la Scarlet Crusade brucerebbe metà della gente di questa sala. Quaggiù siedono con le spalle alla porta, e lo faccio anch'io.",
+		"Qui nessuno aspetta che io abbassi la guardia. Il riposo è tutto lì: non il silenzio, solo il fatto che nessuno cerca un varco.",
+	},
+	["und.rest_enter.w26.repose.006"] = {
+		"Mi siedo. Chi mi cerca sa dove trovarmi: qui, e immobile.",
+		"Se qualcuno chiede, ho un impegno importante: questa panca.",
+		"Non fateci caso. Resto qui fermo come un palo a pensare a niente.",
+	},
+	["und.rest_enter.w26.repose.007"] = {
+		"passa sotto uno stendardo dei Reietti che pende floscio nell'aria ferma, e lì sotto le spalle {g:gli|le} si abbassano di un dito.",
+		"si attarda sotto uno stendardo afflosciato dei Reietti, dove le guardie sono più fitte, e lascia che la loro vigilanza faccia le veci della propria.",
+	},
+	["und.rest_enter.w26.repose.008"] = {
+		"Queste cripte furono costruite per il riposo più lungo che ci sia. Mi sembra giusto prenderne in prestito un poco, di quello breve, e restituirlo quando me ne vado.",
+		"I re di Lordaeron furono deposti in queste volte per riposare per sempre. A me ne basta una briciola, e intendo prendermela.",
+	},
+	["und.rest_enter.w26.repose.009"] = {
+		"posa lo zaino a terra invece di lasciarlo cadere, come se meritasse un trattamento migliore, e gli si mette accanto.",
+		"appoggia con cura lo zaino sulle lastre di pietra e non se ne allontana, come da un compagno a cui si deve un po' di riguardo.",
+	},
+	["und.rest_enter.w26.repose.010"] = {
+		"A Undercity nessuno ti dice di tirarti su. È la cosa più riposante di tutto il posto.",
+		"Questa città non mi chiede mai come sto. Mi lascia stare come sto, che è più di quanto sappiano fare quasi tutte le locande.",
+		"Quaggiù nessuno pretende che io abbia l'aria contenta. La faccia può fare quel che vuole, e quel che vuole è niente.",
+	},
+	["und.rest_enter.w26.repose.011"] = {
+		"Casa, per quanto ormai qualcosa possa esserlo. La pietra non trasale per quello che sono, e nemmeno chi mi passa accanto.",
+		"Questo è nostro. Non le rovine lassù, non il regno che fu: questi anelli, questi archi. Mi concedo di starci dentro.",
+	},
+	["und.rest_enter.w26.repose.012"] = {
+		"tasta una tasca per abitudine, ci trova ancora le monete e sembra vagamente {g:sorpreso|sorpresa} che la città non faccia pagare il privilegio di sedersi.",
+		"controlla la borsa per riflesso, la trova piena come prima, e si mette più comodo come se fosse quello il vero segno di sicurezza.",
+	},
+	["und.rest_enter.w26.repose.013"] = {
+		"Niente da sorvegliare, niente da recuperare, nessuno da trovare. Mi siedo con la lista vuota e la lascio così.",
+		"Per una volta non c'è una cosa dopo. Continuo a cercarla per abitudine, e la mano si chiude sul vuoto.",
+		"Nessuna commissione mi tira per la manica. È una sensazione strana, come una cinghia che si allenta.",
+	},
+	["und.rest_enter.w26.repose.014"] = {
+		"Bene. Un posto dove posso fermarmi.",
+		"Può andare. Muri, guardie, un posto per sedersi.",
+	},
+	["und.rest_enter.w26.repose.015"] = {
+		"La città di un alleato, non la mia, ma le guardie ai loro posti starebbero anche per me, se servisse. Basta per sedersi in pace.",
+		"Questa pace la tengono i Reietti, e il patto me la presta. La prendo volentieri, e ringrazio col mio silenzio.",
+	},
+	["und.rest_enter.w26.repose.016"] = {
+		"trova un'alcova con un solo ingresso e si sistema in fondo, dove niente può arrivare alle spalle e niente ha bisogno di farlo.",
+		"sceglie una nicchia con un'unica apertura e si accomoda nel fondo, lo sguardo verso l'esterno, e la vecchia abitudine, soddisfatta, finalmente tace.",
+	},
+	["und.rest_enter.w26.repose.017"] = {
+		"Il posto più sicuro che conosco è pieno di morti e ha l'odore della settimana storta di uno speziale. Ho smesso di discuterne.",
+		"Continuo a cercare la fregatura. La fregatura è che alla città non importa abbastanza di me per averne una.",
+	},
+	["und.rest_enter.w26.repose.018"] = {
+		"Il riposo comincia prima che io abbia scelto dove prenderlo. Tra l'arco e la panca, la strada molla la presa.",
+		"Non mi sono ancora {g:seduto|seduta} e qualcosa ha già mollato. La città fa così: il riposo te lo comincia lei.",
+	},
+	["und.rest_enter.w26.repose.019"] = {
+		"Le guardie qui non sorridono mai e non hanno mai fretta. Mi fido di tutte e due le cose più di quanto mi fiderei di un benvenuto.",
+		"Nessuna guardia mi ha chiesto cosa ci faccio. Sorvegliano la città, non me, ed è il genere di sorveglianza sotto cui si riesce a riposare.",
+		"Un Deathguard mi lancia un'occhiata e la distoglie, come si controlla che una porta sia chiusa. Da lì in poi sono solo una delle cose tenute al sicuro.",
+	},
+	["und.rest_enter.w26.repose.020"] = {
+		"Quaggiù non mi insegue nessuno. Quasi non ricordavo com'era.",
+		"Guardie a ogni angolo. Finalmente tocca a qualcun altro preoccuparsi.",
+	},
+	["und.rest_enter.w26.stillhour.001"] = {
+		"La mente continua a camminare dopo che i piedi si sono fermati. Torna indietro lungo la strada e raccoglie cose: una parola che non dovevo dire, una svolta che dovevo prendere.",
+		"Le gambe hanno smesso, ma i pensieri sono ancora là fuori, a ripercorrere la strada e a controllare ogni scelta come una guardia controlla le porte.",
+		"Io mi sono {g:fermato|fermata}. La testa no. È ancora per strada, a decidere cose che ho già deciso.",
+	},
+	["und.rest_enter.w26.stillhour.002"] = {
+		"resta {g:seduto|seduta} immobile, gli occhi nel vuoto, le labbra che ogni tanto si muovono appena, come se ripassasse una conversazione provando altre risposte.",
+		"riposa con lo sguardo lontano, e a un certo punto scuote appena la testa, come se discutesse con qualcosa successo per strada.",
+	},
+	["und.rest_enter.w26.stillhour.003"] = {
+		"Ripasso i conti a mente: quanto ho speso, quanto ho guadagnato, quanto ho perso da un buco in tasca. Il totale viene come sempre. Più o meno.",
+		"Conto le monete a mente perché sto troppo bene per contarle in mano. Il risultato è 'qualcuna'. Basta così.",
+	},
+	["und.rest_enter.w26.stillhour.004"] = {
+		"Non pensare a niente è più difficile di quanto sembri. Un volto incontrato per strada continua a tornare. Lo lascio sedere con me; sembra che anche lui voglia riposare.",
+		"Provo a svuotare la testa e la faccia di uno sconosciuto incontrato per strada ci entra dritta. Va bene. Siediti, allora. C'è posto.",
+	},
+	["und.rest_enter.w26.stillhour.005"] = {
+		"tira fuori un pezzo di carta, ci scrive tre parole, ne cancella due e lo rimette via con aria soddisfatta.",
+		"annota qualcosa in un taccuino, lo guarda con la fronte aggrottata, aggiunge una riga e chiude la copertina come se la faccenda fosse sistemata.",
+	},
+	["und.rest_enter.w26.stillhour.006"] = {
+		"Metà della gente in questa sala la fine l'ha già attraversata, ed è uscita dall'altra parte. In confronto, le mie preoccupazioni tornano a una misura ragionevole.",
+		"È difficile fare un dramma di un piccolo guaio in una città dove la gente è sopravvissuta alla propria morte. Le mie preoccupazioni si siedono in silenzio, come il resto di me.",
+	},
+	["und.rest_enter.w26.stillhour.007"] = {
+		"Fammi pensare. Anzi, fammi non pensare. Così va meglio.",
+		"Silenzio, per favore. Sto facendo un pensiero, e vorrei che fosse l'ultimo per un bel po'.",
+	},
+	["und.rest_enter.w26.stillhour.008"] = {
+		"Qui la luce non cambia mai, e così il riposo non ha bordi. Mi alzerò quando avrò finito, non quando me lo diranno le lampade.",
+		"Quaggiù nessuna luce si allunga o si fa sottile. Senza quel richiamo non so da quanto sono qui, e scopro che non mi importa.",
+	},
+	["und.rest_enter.w26.stillhour.009"] = {
+		"lascia che i pensieri arrivino uno dopo l'altro e se ne vadano allo stesso modo, come viandanti lungo l'anello: un cenno a ciascuno, nessuno trattenuto.",
+		"guarda passare i propri pensieri come guarderebbe i passanti su un ponte: un'occhiata a ognuno, nessuna conversazione.",
+	},
+	["und.rest_enter.w26.stillhour.010"] = {
+		"In tutto quel camminare ho imparato qualcosa. Scoprirò cosa quando sarà passato abbastanza tempo perché venga a galla.",
+		"La strada appena fatta ha una lezione da dare; di solito ce l'ha. Se non mi muovo verrà su da sola. In questa città le cose fanno così.",
+	},
+	["und.rest_enter.w26.stillhour.011"] = {
+		"comincia a pianificare la prossima commissione, si ferma a metà e decide, si vede, che il piano può aspettare in fila come tutti.",
+		"si mette a contare le cose ancora da fare, arriva a quattro e rinuncia con una piccola alzata di spalle verso il soffitto.",
+	},
+	["und.rest_enter.w26.stillhour.012"] = {
+		"Il riposo è quando la strada ti raggiunge. Le cose che là fuori non ho avuto tempo di sentire mi aspettano sulla panca, accanto a me.",
+		"Finché camminavo non dovevo guardare niente di tutto questo. Adesso mi sono {g:fermato|fermata}, e tutto arriva e si siede, educato e paziente.",
+		"Là fuori riuscivo a restare un passo avanti. Qui dentro mi viene dietro, prende il posto alla mia sinistra e aspetta che mi volti.",
+	},
+	["und.rest_enter.w26.stillhour.013"] = {
+		"Avevo un piano per quello che c'era da fare dopo. L'ho dimenticato. Che meraviglia.",
+		"Dovevo fare qualcosa. Se è importante, saprà dove trovarmi.",
+	},
+	["und.rest_enter.w26.stillhour.014"] = {
+		"Ho ancora in testa un motivo sentito per strada. Quaggiù, senza niente di più forte, finalmente arriva in fondo e si spegne.",
+		"Una melodia di là fuori mi è venuta dietro fin qui. La lascio finire. La città è abbastanza silenziosa da sentirne l'ultima nota.",
+	},
+	["und.rest_enter.w26.stillhour.015"] = {
+		"chiude gli occhi per un lento conto fino a dieci, li riapre e trova la città esattamente dove l'aveva lasciata.",
+		"abbassa le palpebre un istante, solo per smettere di guardare, e le rialza sulla stessa pietra paziente.",
+	},
+	["und.rest_enter.w26.stillhour.016"] = {
+		"Un tempo riposare voleva dire dormire. Ora vuol dire questo: stare fermi mentre la mente fa ciò di cui il corpo non ha più bisogno. Ho fatto pace con lo scambio.",
+		"Non mi stanco più come prima. Quello che si consuma è l'attenzione, il continuo leggere le facce dei vivi. Tra i Reietti posso metterla giù.",
+	},
+	["und.rest_enter.w26.stillhour.017"] = {
+		"Tra i morti mi accorgo di quanto rumore fa un corpo vivo anche solo a stare seduto: lo scricchiolio della panca, il fruscio della stoffa, il continuo agitarsi. Provo a fare più piano e non ci riesco.",
+		"Su questa panca nessun altro, più tardi, avrà bisogno di cena. È un pensiero stranamente amichevole: io l'ospite, loro i padroni di casa pazienti.",
+	},
+	["und.rest_enter.w26.stillhour.018"] = {
+		"passa il pollice sul bordo della mappa, la piega e la mette via senza leggerla. Le direzioni possono aspettare.",
+		"apre una mappa, la guarda senza vederla e la richiude. La strada ci sarà ancora, dopo.",
+	},
+	["und.rest_enter.w26.stillhour.019"] = {
+		"si rigira tra le dita una piccola cosa, un sassolino raccolto chissà dove lungo la strada, come se contenesse tutto il viaggio.",
+		"tira fuori un piccolo ricordo della strada, un bottone o un sasso, lo guarda a lungo e se lo rimette in tasca.",
+	},
+	["und.rest_enter.w26.stillhour.020"] = {
+		"Datemi un momento. Sto mettendo via i pensieri.",
+		"Un attimo. Lasciate che la testa raggiunga i piedi.",
+	},
+	["und.rest_enter.w26.stillhour.021"] = {
+		"Buffo. Appena mi siedo, mi ricordo tutto quello che ho dimenticato di fare.",
+		"Altro che testa sgombra. La mia è piena di strada.",
+	},
+	["und.rest_enter.w26.unclench.001"] = {
+		"si ritrova il pugno serrato attorno a una cinghia e lo apre, dito dopo dito, finché la mano resta distesa sul ginocchio.",
+		"lascia ricadere la mano dalla cinghia dello zaino, che stringeva da chissà quanto senza accorgersene.",
+	},
+	["und.rest_enter.w26.unclench.002"] = {
+		"Ho tenuto le spalle all'altezza delle orecchie per tutta la strada. Me ne accorgo solo adesso, mentre scendono.",
+		"Spalle giù. Non sapevo nemmeno che fossero su. Lo erano da miglia e miglia.",
+	},
+	["und.rest_enter.w26.unclench.003"] = {
+		"allarga le dita, poi le richiude, poi le lascia penzolare, come chi controlla che le mani siano ancora sue.",
+		"piega lentamente le dita fredde, mentre la rigidità se ne va dalle nocche poco a poco.",
+		"preme i palmi ben aperti sulle cosce e li tiene lì finché il tremito si arrende.",
+	},
+	["und.rest_enter.w26.unclench.004"] = {
+		"Ho un ronzio nelle orecchie che ci ha messo la strada. Quaggiù svanisce piano, come una campana che nessuno batte più.",
+		"Le orecchie mi fischiano di tutti i rumori di là fuori. In questa quiete il fischio scola via, e torno a sentire la pietra.",
+	},
+	["und.rest_enter.w26.unclench.005"] = {
+		"I piedi. Ah, i miei piedi. Qualcuno se li porti via e me ne porti di nuovi.",
+		"Un po' di riposo per i piedi. Non chiedo altro. Solo per i piedi.",
+		"Seduti. Subito. Prima che decidano le gambe al posto mio.",
+	},
+	["und.rest_enter.w26.unclench.006"] = {
+		"scioglie la mascella, rimasta serrata a lungo come in attesa di un colpo mai arrivato.",
+		"lascia che i denti si separino e la mascella si allenti, e l'ultima tensione della strada scivola via dal viso.",
+	},
+	["und.rest_enter.w26.unclench.007"] = {
+		"Il muro dietro la schiena è freddo e non cede. Ci appoggio tutto il mio peso, come non farei mai con una persona.",
+		"Do al muro tutto il mio peso. Lui lo prende senza commenti. Non sono molte le cose al mondo che lo fanno.",
+	},
+	["und.rest_enter.w26.unclench.008"] = {
+		"posa lo zaino e resta lì un momento con le braccia che si sollevano appena, come se avessero dimenticato come si sta a mani vuote.",
+		"lascia cadere lo zaino, e senza il suo peso le braccia salgono un po' per conto loro, disabituate a non portare niente.",
+	},
+	["und.rest_enter.w26.unclench.009"] = {
+		"Adesso che può, arriva il dolore. Ha aspettato educatamente per tutta la strada, e ora vuole dire la sua.",
+		"Finché camminavo non mi faceva male niente. Mi siedo, e ogni livido si fa avanti a presentarsi.",
+		"Buffo come le botte della strada sappiano stare al loro posto. Nessuna si è lamentata finché non mi sono {g:fermato|fermata}.",
+	},
+	["und.rest_enter.w26.unclench.010"] = {
+		"esce da una postura che teneva senza saperlo: il peso via dalle punte, giù sui talloni, le ginocchia morbide.",
+		"sposta il peso indietro, via dalle punte dei piedi; la tensione di chi aspetta guai {g:lo|la} abbandona, e resta semplicemente in piedi.",
+	},
+	["und.rest_enter.w26.unclench.011"] = {
+		"Le mani continuano a scivolare verso dove di solito arrivano i guai. Sinistra, destra, dietro. Guai non ce ne sono. Prima o poi lo capiranno.",
+		"Ogni tanto la mano scivola alla cintura, pronta a qualcosa. Le dico che non c'è niente. Non mi ascolta, ma sta imparando.",
+	},
+	["und.rest_enter.w26.unclench.012"] = {
+		"Quello che in me passa per muscolo si allenta un po'. I punti smettono di tirare. Tra i Reietti non devo tenermi insieme con tanta fatica.",
+		"Fuori mi porto con attenzione, perché i vivi non fissino le cuciture. Qui lascio che le cuciture siano cuciture.",
+	},
+	["und.rest_enter.w26.unclench.013"] = {
+		"si appoggia all'indietro e lascia la testa contro la pietra, consegnandone il peso al muro con un lungo, lento abbandono.",
+		"piega la testa all'indietro contro una colonna e la lascia lì, pesante e incustodita.",
+	},
+	["und.rest_enter.w26.unclench.014"] = {
+		"Ecco. Adesso posso posare tutto.",
+		"Qui posso smettere di tenere duro. Bene.",
+	},
+	["und.rest_enter.w26.unclench.015"] = {
+		"Le ginocchia hanno le loro opinioni sulla strada. Le lascio sfogare, in silenzio, mentre resto qui.",
+		"Gambe rigide, un peso dietro gli occhi. Cose normali. Quaggiù ho il tempo di accorgermene.",
+	},
+	["und.rest_enter.w26.unclench.016"] = {
+		"si inginocchia per allentare un laccio dello stivale troppo stretto, e il sollievo {g:gli|le} si legge chiaro in faccia.",
+		"allenta uno stivale dal tallone, lo lascia infilato ma lento, e ci distende dentro le dita dei piedi.",
+	},
+	["und.rest_enter.w26.unclench.017"] = {
+		"Ci vuole un po' per smettere di stare all'erta. La prontezza mi scola via piano, come acqua da un vaso incrinato.",
+		"Stare in guardia è un'abitudine, e le abitudini se ne vanno adagio. Mi siedo e aspetto che questa si accorga di non servire.",
+	},
+	["und.rest_enter.w26.unclench.018"] = {
+		"La mia faccia è rimasta in posizione 'non disturbare' così a lungo che si è incastrata. La lascerò scivolare via da sola.",
+		"Ho guardato storto gli sconosciuti per tutta la strada. Qui, senza nessuno che lo meriti, la fronte finalmente si arrende.",
+	},
+	["und.rest_enter.w26.unclench.019"] = {
+		"Ah. Era da un pezzo che le spalle non stavano così al loro posto.",
+		"Calma. Qui dentro nessuno ha bisogno di un pugno chiuso.",
+	},
+	["und.subzone_enter.w26.apoth.001"] = {
+		"trova due speziali della Royal Apothecary Society che tengono una fiala alzata verso la luce verde, discutendo a mezza voce se il giallo sia della sfumatura giusta.",
+		"rallenta vicino a un banco dove una coppia di speziali inclina avanti e indietro un campione sotto una lampada, in disaccordo sul colore coi toni precisi e gelidi dei vecchi colleghi.",
+		"sorprende nell'Apothecarium una discussione condotta solo a bisbigli: uno speziale dice ambra, l'altro dice paglia, e il campione in questione continua a scurirsi mentre decidono.",
+	},
+	["und.subzone_enter.w26.apoth.002"] = {
+		"Le porte dell'Apothecarium restano chiuse, e capisco presto perché: su un banco si pesa una polvere in grani così fini che uno spiffero dal corridoio spazzerebbe via ore di lavoro.",
+		"Uno speziale pesa un pizzico di polvere grigia su una bilancia coi piatti grandi come monete, e si irrigidisce quando entro. Chiudo la porta alle mie spalle con estrema delicatezza.",
+		"Piccole bilance d'ottone su ogni tavolo, e a una di esse uno speziale che ripara il piatto con la mano a coppa. Qui dentro la cosa peggiore che un ospite possa portare è un soffio d'aria.",
+	},
+	["und.subzone_enter.w26.apoth.003"] = {
+		"passa accanto a un aiutante dell'Apothecarium che strofina un grande tino di rame con sabbia e un liquido che frigge al contatto, il cappuccio calato, insistendo sullo stesso punto finché non brilla.",
+		"scivola oltre un aiutante incappucciato piegato dentro un tino, intento a raschiarne il fondo con sabbia e qualcosa che sibila piano, la spazzola che gira con la pazienza di uno sguattero.",
+		"schiva una pozza che si allarga da un tino in pulizia nell'Apothecarium; l'aiutante al lavoro non alza gli occhi, si limita a scostare col piede la sabbia bagnata dagli stivali di chi passa.",
+	},
+	["und.subzone_enter.w26.apoth.004"] = {
+		"Io resto qui vicino alla porta. Vicino alla porta non si rovescia mai niente.",
+		"Non fate caso a me. Sono qui solo per guardare, a rispettosa distanza, vicino all'uscita.",
+	},
+	["und.subzone_enter.w26.apoth.005"] = {
+		"Le etichette dell'Apothecarium usano i vecchi segni dei chimici di Lordaeron, gli stessi che un erborista di villaggio a Brill avrebbe tracciato col gesso su un vaso. Il lavoro è cambiato. La calligrafia no.",
+		"Riconosco i simboli su queste bottiglie: l'abbreviazione comune degli speziali del regno dei vivi, per un pizzico, una dramma, un'ebollizione. Ora la usano per cose che nessun guaritore di villaggio ha mai preparato.",
+		"C'è qualcosa di casalingo nella notazione di qui, gli stessi segni stentati che si vedevano in qualunque bottega di speziale della vecchia Lordaeron. Rende più difficile guardare ciò che preparano, non più facile.",
+	},
+	["und.subzone_enter.w26.apoth.006"] = {
+		"Nell'Apothecarium dei discorsi su una nuova piaga si sente solo un bisbiglio, e chi bisbiglia tace quando passa uno speziale della Society. Poi ricomincia, un po' più piano.",
+		"Fra due aiutanti colgo una parola, piaga, poi uno speziale anziano gira l'angolo ed entrambi si ritrovano improvvisamente assorti a sciacquare vetri.",
+		"Qui le voci vivono negli angoli: qualcosa di nuovo, qualcosa per il Flagello, o per qualcun altro. Nessuno lo dice apertamente, e i capi banco si assicurano che resti così.",
+	},
+	["und.subzone_enter.w26.apoth.007"] = {
+		"Gli stessi banchi dell'Apothecarium sfornano rimedi e veleni, a volte dalla stessa pentola, a un'ora di distanza. L'unica differenza che vedo è il colore del tappo.",
+		"Un tavolo qui prepara pozioni curative; quello accanto qualcosa che nessuno berrebbe due volte. Gli speziali passano dall'uno all'altro senza cambiare guanti né espressione.",
+		"Rimedio o veleno, il lavoro sembra identico: lo stesso versare attento, lo stesso mescolare, la stessa etichetta con la stessa grafia. L'intenzione è l'unico ingrediente che non vedo.",
+	},
+	["und.subzone_enter.w26.apoth.008"] = {
+		"sente uno scricchiolio regolare venire da un mortaio in un angolo dell'Apothecarium, getta un'occhiata da quella parte, e decide di non chiedere cosa stiano macinando.",
+		"si accorge di una macinatura secca al banco accanto, un pestello che riduce in polvere qualcosa di friabile, e tiene lo sguardo ostinatamente fisso sul muro di fronte.",
+		"ascolta uno speziale pestare qualcosa in una ciotola di pietra con colpi lenti e uguali; qualunque cosa sia, crepita come un rametto, e preferisce non guardare più da vicino.",
+	},
+	["und.subzone_enter.w26.apoth.009"] = {
+		"Fu l'alchimia a mettere nel grano la piaga che mi ha ucciso. Nell'Apothecarium la Society intende rispondere al Flagello con un'alchimia tutta sua. Cerco di trovarlo giusto.",
+		"La piaga che svuotò Lordaeron cominciò in fiale e sacchi di grano. Sto fra le fiale della Society e mi ripeto che queste puntano dall'altra parte.",
+	},
+	["und.subzone_enter.w26.apoth.010"] = {
+		"Gli antidoti hanno un'etichetta di un altro colore? Lo chiedo per la mia tranquillità.",
+		"Qual è la cura, fra tutte queste? Giusto per sapere verso quale correre.",
+	},
+	["und.subzone_enter.w26.apoth.011"] = {
+		"nota che il grembiule di cuoio di uno speziale al banco più vicino è crivellato di piccoli buchi bruciati, ognuno rattoppato con un quadratino di pelle ordinato.",
+		"scorge un grembiule appeso a un gancio dell'Apothecarium così punteggiato di bruciature e toppe da sembrare trapuntato; il padrone ne indossa uno più nuovo, già segnato.",
+		"dà un'occhiata ai guanti di uno speziale che passa: macchiati fino al polso di una dozzina di colori, rammendati sulla punta delle dita, il cuoio consumato a chiazze.",
+	},
+	["und.subzone_enter.w26.apoth.012"] = {
+		"Una tavola dell'Apothecarium è piena di falene appuntate in file ordinate, ognuna col suo cartellino di carta. Quaggiù perfino gli insetti di Tirisfal finiscono in catalogo.",
+		"Qualcuno tiene una raccolta di scarabei e falene su un pannello di sughero, etichettati con una grafia minuscola. Non tutto nell'Apothecarium è sinistro; certe cose sono solo molto meticolose.",
+	},
+	["und.subzone_enter.w26.apoth.013"] = {
+		"fa posto a un facchino orco che posa una cassa di erbe secche sulla soglia dell'Apothecarium, si fa firmare la ricevuta e se ne va più svelto di come è arrivato, pulendosi le mani sui calzoni.",
+		"tiene d'occhio un portatore tauren che consegna sacchi di radici delle Barrens al banco di uno speziale, accetta un cenno come pagamento ed esce dalla stanza a ritroso, senza mai voltarsi del tutto.",
+		"incontra sulla porta dell'Apothecarium un corriere troll che consegna un fascio d'erbe, rifiuta l'invito a entrare con un largo sorriso cortese e sparisce prima che l'inchiostro della ricevuta si sia asciugato.",
+	},
+	["und.subzone_enter.w26.apoth.014"] = {
+		"Un filtro dell'Apothecarium gocciola in un becher, lento come un orologio: una perla, una lunga pausa, un'altra. Qualcuno deve sapere con esattezza quante gocce fanno un giorno di lavoro.",
+		"Nel mormorio dei banchi continuo a sentire un solo suono, una goccia che cade da un filtro nel vetro, regolare come un conto che non tocca a me tenere. Perdo il filo a quaranta.",
+		"Il lavoro più lento qui è un gocciolio: un cono di stoffa sopra una fiasca, una perla per volta che filtra. Lo speziale accanto ha un libro aperto e non sembra curarsi dell'attesa.",
+	},
+	["und.subzone_enter.w26.apoth.015"] = {
+		"Se qualcosa qui dentro mi soffia contro, me ne vado, e non chiederò se era la pentola.",
+		"La prima cosa che gorgoglia nella mia direzione, sparisco. Senza offesa per le bolle.",
+	},
+	["und.subzone_enter.w26.apoth.016"] = {
+		"nota una vasca di pietra con acqua pulita appena dentro l'Apothecarium, un mestolo sul bordo e un panno piegato accanto, per chi si schizza addosso qualcosa.",
+		"scorge una vasca d'acqua fresca vicino all'ingresso dell'Apothecarium, l'unica acqua limpida in vista, con un cartello sopra a lettere chiare: prima sciacquare, poi riferire.",
+		"vede un aiutante immergere un avambraccio nella vasca di risciacquo accanto alla porta dell'Apothecarium, tenerlo giù a lungo, poi asciugarlo e tornare al banco senza una parola.",
+	},
+	["und.subzone_enter.w26.apoth.017"] = {
+		"Dei pozzi nel soffitto dell'Apothecarium tirano via i fumi verso l'alto, verso le rovine di sopra. Lassù a Tirisfal, immagino, c'è un pezzo di terra che ha un odore molto strano.",
+		"Le prese d'aria qui risucchiano i vapori verso l'alto con un sospiro debole e senza fine. Qualunque cosa cucini la Society, il cortile del vecchio palazzo si prende gli avanzi.",
+	},
+	["und.subzone_enter.w26.apoth.018"] = {
+		"Gli speziali guardano un visitatore vivo con un interesse cortese e misurato, come un fornaio guarda un sacco di buona farina. Io continuo a camminare.",
+		"Essere vivi nell'Apothecarium mi frutta più attenzione di quanta ne vorrei: uno sguardo da ogni banco, breve e professionale, come un sarto che indovina una taglia.",
+	},
+	["und.subzone_enter.w26.magicq.001"] = {
+		"guarda un apprendista del Magic Quarter evocare una pagnottella, aggrottare la fronte davanti alla crosta e dissolverla nel nulla per ricominciare.",
+		"vede un giovane mago alzare verso la luce una pagnotta evocata, giudicarla storta e lasciarla svanire dal palmo, mentre il maestro tace del tutto.",
+		"assiste mentre una studentessa di magia fa comparire una coppa d'acqua, la annusa e la lascia svanire, col maestro accanto che già indica il pavimento per un altro tentativo.",
+	},
+	["und.subzone_enter.w26.magicq.002"] = {
+		"Maghi e stregoni si dividono il Magic Quarter e poco altro. Ognuno tiene il suo lato della sala, come due famiglie a un funerale che nessuno ha mai presentato.",
+		"Due arti sotto la stessa volta. I maghi camminano a sinistra, gli stregoni a destra, e il centro del pavimento resta stranamente vuoto.",
+		"Nessuno ha tracciato una riga in mezzo al Magic Quarter, ma tutti camminano come se ci fosse: vesti di un taglio da questa parte, vesti di un altro da quella.",
+	},
+	["und.subzone_enter.w26.magicq.003"] = {
+		"passa accanto a un imp appollaiato su una ringhiera del Magic Quarter, che commenta ogni passante con una voce da bollitore sul fuoco.",
+		"si becca gli sberleffi di un imp accovacciato su una sporgenza fuori dalla porta di uno stregone: la bestiola ha un'opinione sui suoi stivali, e la condivide.",
+	},
+	["und.subzone_enter.w26.magicq.004"] = {
+		"Il pavimento del Magic Quarter è un palinsesto di cerchi di gesso, mezzi cancellati e ridisegnati, coi cerchi vecchi che traspaiono sotto i nuovi come vene.",
+		"Cerchi di gesso ovunque sotto i piedi: alcuni netti e freschi, altri poco più che fantasmi nella grana della pietra. Qui nessuno sembra mai finire di pulire il pavimento.",
+		"Su una sola lastra conto tre cerchi disegnati uno sull'altro, ognuno di una mano diversa, ognuno mezzo sbiadito. Il pavimento del Magic Quarter è un quaderno che nessuno butta.",
+	},
+	["und.subzone_enter.w26.magicq.005"] = {
+		"Attenti a dove mettete i piedi. Certi segni di gesso hanno l'aria di essere ancora svegli.",
+		"Io i cerchi li giro attorno, grazie. Non ho nessuna voglia di scoprire a cosa servono.",
+	},
+	["und.subzone_enter.w26.magicq.006"] = {
+		"Uno dei vecchi maghi del Magic Quarter, mi dicono, aveva le sue stanze a Dalaran prima della piaga. Ordina ancora i libri come faceva il Kirin Tor, e non lascia che nessuno li sposti.",
+		"Una guardia dice che metà delle vesti grigie di qui hanno studiato col Kirin Tor, quando Dalaran era intera e Lordaeron aveva un re. Insegnano come chi cita una scuola che non c'è più.",
+		"Si mormora che alcuni maestri del Magic Quarter si siano formati a Dalaran, a pochi giorni di cavallo dalla capitale, quando andarci era ancora un viaggio piacevole.",
+	},
+	["und.subzone_enter.w26.magicq.007"] = {
+		"vede una studentessa copiare i segni incisi su un muro del Magic Quarter alla luce fioca della punta del suo stesso dito, un bagliore che saltella lungo le righe mentre legge.",
+		"trova un allievo rannicchiato contro un pilastro, che trascrive vecchie figure scolpite alla luce di una fiammella tenuta fra pollice e indice, un foglio in bilico su un ginocchio.",
+	},
+	["und.subzone_enter.w26.magicq.008"] = {
+		"Ogni tanto un tonfo morbido d'aria spostata attraversa il Magic Quarter, come una porta che si chiude in un'altra stanza. Nessuno si volta nemmeno.",
+		"Dietro un pilastro l'aria schiocca, un piccolo colpo sordo, e un mago se n'è andato oppure è arrivato. Gli altri continuano a leggere.",
+		"Il Magic Quarter ha una sua punteggiatura: uno schiocco attutito ogni tanto, un mago che entra o esce dal nulla. Sono {g:l'unico|l'unica} a sobbalzare.",
+	},
+	["und.subzone_enter.w26.magicq.009"] = {
+		"sfila davanti a un voidwalker che aspetta fuori dalla porta di un maestro del Magic Quarter, curvo e paziente come un servitore col cappotto del padrone sul braccio.",
+		"nota un voidwalker sospeso vicino a una soglia, le braccia incrociate sulla sua mole cupa, il ritratto di un lacchè a cui è stato detto di aspettare e che intende aspettare per sempre.",
+		"scivola accanto a un voidwalker parcheggiato contro il muro del Magic Quarter; quello gira la testa senza volto per seguirne il passo un tratto, poi perde interesse.",
+	},
+	["und.subzone_enter.w26.magicq.010"] = {
+		"Tutti che borbottano da soli, e per una volta nessuno lo trova strano.",
+		"Magic Quarter. Se qui parli da solo, ti mimetizzi alla perfezione.",
+		"Sento un ronzio attraverso gli stivali. È normale, o bisogna avvisare qualcuno?",
+	},
+	["und.subzone_enter.w26.magicq.011"] = {
+		"Certi tratti della pietra del Magic Quarter sono tiepidi al tatto, in una città dove ogni muro è freddo. Lì si è fatto esercizio di qualcosa, e la pietra non l'ha ancora lasciato andare.",
+		"Appoggio una mano a un pilastro e la ritiro: la pietra è tiepida, qui e in nessun altro punto della sala. Lavoro avanzato, le ore di pratica di qualcuno assorbite nella roccia.",
+	},
+	["und.subzone_enter.w26.magicq.012"] = {
+		"Gli stregoni del Magic Quarter mi guardano un istante di troppo, come se potessero leggere la negromanzia che mi ha rialzato, firmata in fondo alla pagina.",
+		"Qui c'è chi studia proprio le arti che mi hanno trascinato fuori dalla tomba. Quando gli occhi di una figura in tunica si posano sulle mie cuciture, non so se sia compassione o interesse di mestiere.",
+	},
+	["und.subzone_enter.w26.magicq.013"] = {
+		"rallenta mentre un maestro del Magic Quarter corregge il gesto di un allievo, prendendogli il polso grigio fra due dita e girandolo di un niente.",
+		"ascolta un precettore di magia interrompere una recitazione con la mano alzata, ripetere piano una sola sillaba e aspettare che l'allievo la ridica finché la vocale non esce giusta.",
+	},
+	["und.subzone_enter.w26.magicq.014"] = {
+		"Un cartello accanto alla porta di un maestro del Magic Quarter chiede ai visitatori, in due lingue, di non bussare durante le dimostrazioni. La porta di fianco è stata sostituita almeno una volta.",
+		"Qualcuno ha inchiodato un avviso a una porta: non bussare durante la lezione. La bruciatura attorno allo stipite fa pensare che la regola sia venuta dopo la lezione, non prima.",
+		"La porta più nuova del Magic Quarter è quella con l'avviso gentile. Posso immaginare perché sia la più nuova.",
+	},
+	["und.subzone_enter.w26.magicq.015"] = {
+		"si ferma sotto una volta del Magic Quarter dove deboli simboli sono stati incisi nelle chiavi di volta, alcuni ancora tenuemente accesi, altri spenti da tempo e pieni di polvere.",
+		"alza lo sguardo agli archi del Magic Quarter, dove segni scolpiti corrono lungo ogni costolone, e qualcuno brilla ancora da dentro come brace sotto la cenere.",
+	},
+	["und.subzone_enter.w26.magicq.016"] = {
+		"Tanti libri, e nemmeno uno che oserei aprire qui dentro.",
+		"Ogni tunica di questo quartiere ha un libro sottobraccio. Io ho una mappa. Mi sento fuori posto.",
+		"Silenzioso, indaffarato e vagamente bruciacchiato. Il Magic Quarter è proprio come lo immaginavo.",
+	},
+	["und.subzone_enter.w26.magicq.017"] = {
+		"Nel Magic Quarter un mago reietto e un apprendista troll litigano su uno schema, picchiettando entrambi la stessa riga, entrambi sicurissimi. Lo studio rende tutti strani vicini.",
+		"Vicino a un leggio un orco con una tunica in prestito ascolta uno studioso reietto spiegare qualcosa col gesso. Non sono d'accordo; e non smettono. Sembra quasi amicizia.",
+	},
+	["und.subzone_enter.w26.magicq.018"] = {
+		"si scosta per lasciar passare un mago del Magic Quarter che spazza via dalle lastre una brina sottile, anche se nella sala nient'altro è tanto freddo da gelare.",
+		"scavalca una chiazza di brina che luccica sul pavimento del Magic Quarter, dove l'esercizio di un allievo è andato fuori bersaglio; un mago più anziano la sta già raschiando col bordo di una lavagnetta.",
+		"gira attorno a un apprendista armato di scopa che ripulisce un mucchietto di brina da sotto un leggio, borbottando come se la colpa fosse della brina.",
+	},
+	["und.subzone_enter.w26.magicq.019"] = {
+		"Quasi tutte le vesti del Magic Quarter sono state tagliate per corpi vivi e poi aggiustate: strette sulle costole, appuntate alla spalla, le maniche rimboccate. Abiti sopravvissuti alla vita per cui erano fatti.",
+		"Guardando bene le vesti degli studiosi si vedono le vecchie cuciture allargate e poi ristrette. Qualcuno le aveva cucite per un mago vivo. Lo stesso mago le porta ancora, più strette adesso.",
+		"Belle vesti nel Magic Quarter, e quasi tutte rifatte: una pince in vita, una piega al colletto. La buona stoffa, a quanto pare, regge alla morte del padrone meglio del padrone.",
+	},
+	["und.subzone_enter.w26.roguesq.001"] = {
+		"scorre con lo sguardo uno scaffale di cassette malconce nel Rogues' Quarter, ogni serratura circondata da graffi sottili, e una scatta aperta fra le mani di un allievo proprio mentre passa.",
+		"considera una fila di cofanetti di ferro allineati come pagnotte sulla rastrelliera di un fornaio, tutti segnati attorno alla serratura, e un giovane ladro che ne lavora uno con due grimaldelli sottili e l'aria assente.",
+		"osserva a un tavolo del Rogues' Quarter un maestro che posa una serratura davanti a un allievo, capovolge una piccola clessidra e aspetta.",
+	},
+	["und.subzone_enter.w26.roguesq.002"] = {
+		"Nel Rogues' Quarter le lampade pendono basse e lontane fra loro, messe in modo che gli angoli restino al buio. Qualcuno ha scelto ognuna di quelle ombre.",
+		"Qui nessuno si è dimenticato di illuminare gli angoli. I bracci delle lampade sono disposti in modo che il buio si raccolga proprio dove uno vorrebbe mettersi.",
+		"Nel resto della città le ombre capitano. Nel Rogues' Quarter sembrano sistemate, come i mobili.",
+	},
+	["und.subzone_enter.w26.roguesq.003"] = {
+		"Gli stivali mi scricchiolano sul pavimento del Rogues' Quarter. C'è della graniglia sparsa, fine e uniforme. Nessuno la spazza, e sospetto che sia proprio quello lo scopo: nessuno entra senza farsi sentire.",
+		"Un velo di graniglia copre le lastre, e ogni mio passo suona come una confessione. Chi vive qui, chissà come, non fa nessun rumore.",
+	},
+	["und.subzone_enter.w26.roguesq.004"] = {
+		"vede una figura incappucciata staccarsi da un muro del Rogues' Quarter al suo avvicinarsi e allontanarsi dall'altra parte, senza fretta, come se un turno di guardia fosse appena passato di mano.",
+		"nota una sagoma in una soglia uscire, confondersi coi passanti e sparire due passi dopo; la soglia alle sue spalle è già occupata da qualcun altro.",
+	},
+	["und.subzone_enter.w26.roguesq.005"] = {
+		"Nessuno mi segue. Ho controllato due volte. È questo che mi inquieta.",
+		"Se qualcuno qui mi cerca, di sicuro sa già dove sto andando.",
+		"Che bel silenzio in questo quartiere. Di quelli che ascoltano.",
+	},
+	["und.subzone_enter.w26.roguesq.006"] = {
+		"Nel Rogues' Quarter tutti stanno con un muro alle spalle. Dopo un minuto qui lo faccio anch'io, e non l'ho deciso.",
+		"Mi accorgo che in questo quartiere nessuno resta allo scoperto. Ogni schiena ha una pietra dietro. Al secondo angolo, anche la mia.",
+		"Non c'è nessun cartello, ma tutto il quartiere rispetta la regola: spalle al muro, occhi sulla sala. Il corpo la impara prima che la mente sia d'accordo.",
+	},
+	["und.subzone_enter.w26.roguesq.007"] = {
+		"guarda due allievi del Rogues' Quarter battersi con coltelli di legno, così veloci e silenziosi che l'unico suono è il tocco sordo del legno su una manica di cuoio.",
+		"resta a guardare due ladri che si scambiano finte con coltelli d'allenamento spuntati; ogni colpo andato a segno è salutato da un cenno, mai da una parola, e si rimettono in guardia come se niente fosse.",
+	},
+	["und.subzone_enter.w26.roguesq.008"] = {
+		"Se le voci sono vere, alcune delle ombre del Rogues' Quarter facevano questo stesso lavoro per la corte di Terenas, ascoltando alle porte di un palazzo ancora vivo.",
+		"Si mormora che le spie del vecchio re siano ancora quaggiù, morte adesso, con le loro abitudini di sempre. Servivano la corona di Lordaeron, e ora servono chi siede nella sua cantina.",
+		"Un mercante sostiene che metà dei maestri di questo quartiere abbiano imparato il mestiere al servizio della corona di Lordaeron. Vero o no, si muovono come chi un tempo aveva un palazzo da infestare.",
+	},
+	["und.subzone_enter.w26.roguesq.009"] = {
+		"incrocia un maestro di ladri che fa camminare una moneta sulle nocche di una mano grigia mentre parla a un allievo, senza mai abbassare gli occhi.",
+		"vede una moneta danzare sulle nocche di un maestro del Rogues' Quarter, sparire e ricomparire nella tasca dell'allievo; l'allievo controlla, due volte.",
+	},
+	["und.subzone_enter.w26.roguesq.010"] = {
+		"Qui i maestri parlano per frasi brevi, e metà sono gesti: un colpetto sul polso, due dita alzate, un palmo girato verso il basso. Intere lezioni passano senza una parola.",
+		"Una conversazione, nel Rogues' Quarter, può essere due colpetti di dito e una piega della testa. Credo di averne colta una. Non giurerei su cosa dicesse.",
+	},
+	["und.subzone_enter.w26.roguesq.011"] = {
+		"Fra i vivi sono troppo {g:silenzioso|silenziosa}, troppo immobile. Nel Rogues' Quarter non sono difetti. Sono le prime due lezioni, e le conoscevo già entrando.",
+		"Un corpo che non si agita, non scricchiola, non ha bisogno di spostare il peso. Lassù nel mondo mette a disagio. Quaggiù un maestro mi lancia un'occhiata di approvazione.",
+	},
+	["und.subzone_enter.w26.roguesq.012"] = {
+		"distingue una fila di pioli nel Rogues' Quarter carichi di mantelli tutti dello stesso colore cupo e spento, come se l'intero quartiere si fosse messo d'accordo su un'unica tinta per non farsi vedere.",
+		"costeggia una rastrelliera di mantelli col cappuccio appesi vicino alla nicchia di un maestro, tutti dello stesso nero fangoso, con gli orli scuriti dalla sporcizia dei canali.",
+	},
+	["und.subzone_enter.w26.roguesq.013"] = {
+		"Passo e basta. Piano. Niente da rubare, niente da vendere.",
+		"Non fate caso a me. Sono la borsa meno interessante di tutto il quartiere.",
+	},
+	["und.subzone_enter.w26.roguesq.014"] = {
+		"Fuori dalla vista, in un angolo del Rogues' Quarter, qualcuno mescola un mazzo di carte, ancora e ancora, e il fruscio non si ferma mai abbastanza da distribuire una mano.",
+		"Continuo a sentire carte: il sussurro di un mazzo tagliato e mescolato dietro un pilastro. Non diventa mai una partita. Sono solo mani che si tengono in esercizio.",
+		"Un frullo di carte mi accompagna lungo la sala, sempre dalla nicchia accanto. Quando guardo, al tavolo non c'è nessuno.",
+	},
+	["und.subzone_enter.w26.roguesq.015"] = {
+		"scorge una piccola lastra di metallo lucidato fissata in alto, in un angolo del Rogues' Quarter, inclinata in modo che chi sta sotto veda oltre la curva senza sporgersi.",
+		"nota piccoli specchi d'acciaio opaco fissati alle svolte dei passaggi del Rogues' Quarter, e in uno di questi un paio d'occhi luminosi che sbattono le palpebre e spariscono.",
+	},
+	["und.subzone_enter.w26.roguesq.016"] = {
+		"Un fantoccio d'allenamento del Rogues' Quarter indossa un'intera armatura vecchia, ed è forato solo alle giunture: l'ascella, il dietro del ginocchio, la fessura sotto l'elmo. Una lezione su dove finisce l'armatura.",
+		"Il fantoccio qui non è malconcio dappertutto come quelli del War Quarter. La vecchia armatura è intatta, tranne piccoli fori ordinati dove le piastre si incontrano.",
+		"Qualcuno ha dipinto sottili anelli bianchi sulle giunture di un fantoccio. Dentro ogni anello la tela è consumata; fuori, nemmeno un segno.",
+	},
+	["und.subzone_enter.w26.roguesq.017"] = {
+		"indugia ai margini della penombra del Rogues' Quarter, dove un Reietto solitario siede su un gradino e unge un paio di guanti con lenta cura, l'unico nei paraggi che non sorveglia nessuno.",
+		"fa una pausa accanto a una figura appollaiata su una cassa, che rammenda a tentoni la fodera di un cappuccio nel quasi buio, l'ago che entra ed esce senza uno sguardo.",
+	},
+	["und.subzone_enter.w26.roguesq.018"] = {
+		"In questo quartiere ogni soglia sembra occupata. Le affittano un tanto all'ora?",
+		"Quanta gente ferma sulle soglie. C'è una lista d'attesa per quelle buone?",
+	},
+	["und.subzone_enter.w26.roguesq.019"] = {
+		"Nel Rogues' Quarter nessuno pronuncia un nome ad alta voce. Sento 'tu', 'quello là', 'l'amico vicino al canale'. I nomi sono l'unica cosa che qui nessuno regala.",
+		"Ascolta abbastanza a lungo in questo quartiere e ti accorgi di cosa manca: i nomi. La gente è 'lui', 'lo spilungone', 'il tuo uomo'. Un nome, qui, si paga.",
+		"Perfino i saluti, nel Rogues' Quarter, arrivano senza nome. Un cenno, un 'ancora tu', e la conversazione comincia come se entrambi avessero deciso di dimenticare chi è l'altro.",
+	},
+	["und.subzone_enter.w26.roguesq.020"] = {
+		"sente un fischio basso attraversare il Rogues' Quarter da un capo all'altro, due note, a cui ne rispondono altre due da un altro punto, e poi più niente.",
+		"coglie un fischio leggero di due note che passa da una nicchia all'altra, ripreso e consegnato oltre come un messaggio di mano in mano, finché si spegne dietro l'arco successivo.",
+	},
+	["und.subzone_enter.w26.royalq.001"] = {
+		"attraversa un pavimento di vecchie piastrelle nel Royal Quarter dove lo stemma di Lordaeron è ancora inserito nel disegno, consumato al centro fino a un pallido fantasma dai piedi dei morti.",
+		"cammina sullo stemma intarsiato del vecchio regno, mezzo cancellato, la corona e la cornice tenui come una filigrana; le guardie del Royal Quarter ci passano sopra senza abbassare gli occhi.",
+		"calpesta un emblema reale incastonato nelle lastre, i colori svaniti da tempo, solo il contorno della corona rimasto dove ogni visitatore del Royal Quarter è costretto a passarci sopra.",
+	},
+	["und.subzone_enter.w26.royalq.002"] = {
+		"Sulle panche del Royal Quarter aspettano i postulanti, Reietti per lo più, carte piegate in grembo. Nessuno parla. Nessuno sembra aspettarsi una risposta a breve, e nessuno se ne va.",
+		"Una fila di panche lungo il muro, e su di esse una fila di Reietti con lettere piegate, immobili come la pietra. La corte, a quanto pare, ha ancora le sue anticamere.",
+		"Passo accanto ai postulanti: una fila di morti con le loro richieste arrotolate strette, i bordi ammorbiditi dal tanto maneggiarle. Per quanto abbiano già atteso, sembrano pronti ad attendere ancora un po'.",
+	},
+	["und.subzone_enter.w26.royalq.003"] = {
+		"si fa da parte mentre una banshee attraversa la sala del Royal Quarter sospesa a un palmo dal pavimento, con una nota sottile e senza parole che le va dietro come lo strascico di un abito.",
+		"sente il gelo di una banshee che {g:gli|le} passa accanto nel Royal Quarter, pallida e presente a metà, mentre canticchia qualcosa di troppo basso per essere una melodia; le guardie non girano la testa.",
+	},
+	["und.subzone_enter.w26.royalq.004"] = {
+		"Oltre queste sale, si mormora, il signore del terrore Varimathras tiene il suo posto al fianco della regina. Nel Royal Quarter pronunciano il suo nome come si gira attorno a un buco nel pavimento.",
+		"Varimathras. Sento il nome una volta sola nel Royal Quarter, da una guardia all'altra, sottovoce, e poi il discorso cambia come se gli avessero chiuso una porta in faccia.",
+		"La corte ha un signore del terrore al suo servizio, dicono i sussurri. In questo quartiere nessuno lo dice ad alta voce; dicono 'lui', e lanciano un'occhiata alle porte interne.",
+	},
+	["und.subzone_enter.w26.royalq.005"] = {
+		"Abbasso la voce. Non si sa mai che arrivi fin là dentro.",
+		"Passi leggeri, parole brevi. Questo non è un quartiere da chiacchiere.",
+	},
+	["und.subzone_enter.w26.royalq.006"] = {
+		"passa davanti a un impiegato seduto a uno scrittoio stretto sotto gli archi del Royal Quarter, che alza gli occhi, scrive una sola riga in un registro e posa la penna fino al visitatore seguente.",
+		"nota uno scrivano del Royal Quarter annotare qualcosa in un libretto sottile al suo passaggio, senza fare domande e senza una parola di spiegazione.",
+		"si attira un'occhiata da un impiegato appollaiato dietro uno scrittoio ai margini del Royal Quarter, e sente il graffio di una penna che registra, si presume, che qualcuno è entrato.",
+	},
+	["und.subzone_enter.w26.royalq.007"] = {
+		"Sopra tutto questo, in qualche punto, c'è la sala del trono dove Terenas morì per mano del figlio. La nuova corte siede sotto la vecchia, come una radice che ha continuato a crescere sotto un albero abbattuto.",
+		"Lassù, fra le rovine, c'è la sala dove Arthas tornò a casa e uccise il padre. Quaggiù un'altra corona tiene corte, nel profondo sotto la vecchia, nelle cantine dello stesso palazzo.",
+		"Il Royal Quarter è costruito sotto le ossa di un palazzo. Il re dei vivi cadde lassù; la regina dei morti regna quaggiù. Le stesse pietre, a pochi piani di distanza.",
+	},
+	["und.subzone_enter.w26.royalq.008"] = {
+		"assiste a un cambio della guardia nel Royal Quarter fatto senza un solo ordine: una sentinella entra, una esce, e il posto non resta vuoto nemmeno per un istante.",
+		"vede due guardie del Royal Quarter scambiarsi di posto davanti a una soglia in perfetto silenzio, un mezzo passo, una giravolta, e quella smontata se ne va come se quel posto non l'avesse mai occupato.",
+		"si imbatte nel cambio della guardia del Royal Quarter: nessuna parola, nessun saluto, solo una figura in armatura che scivola nello spazio lasciato da un'altra, liscia come un chiavistello nel suo alloggio.",
+	},
+	["und.subzone_enter.w26.royalq.009"] = {
+		"Il quartiere della nostra regina. Non ho bisogno di vederla per sentire che la città ha un centro, e che quel centro è a pochi passi da me.",
+		"Il Royal Quarter. Lei ci ha liberati, e qui custodisce quella libertà. Senza volerlo, cammino un po' più dritto.",
+	},
+	["und.subzone_enter.w26.royalq.010"] = {
+		"Il ferro battuto del Royal Quarter è il migliore della città: punte arricciate come spine lungo ogni ringhiera, e ogni punta limata affilata, come se l'ornamento si aspettasse di servire.",
+		"Qui perfino le ringhiere sono fatte per avvertire. Il ferro nero si attorce in uncini e barbe, bello e un po' troppo appuntito, quel genere di bellezza che ti tiene a distanza.",
+		"Mi fermo a guardare una ringhiera del Royal Quarter: spine forgiate, foglie ricurve di ferro, e fra loro punte capaci di tracciare una riga su un dito. Non ci provo.",
+	},
+	["und.subzone_enter.w26.royalq.011"] = {
+		"Buone maniere, adesso. Qualunque cosa pensi il Capoguerra di questa corte, ci sono ospite.",
+		"Thrall ha stretto il patto; io lo rispetto. Spalle dritte, bocca chiusa.",
+	},
+	["und.subzone_enter.w26.royalq.012"] = {
+		"si scosta per un corriere che attraversa di fretta il Royal Quarter con una borsa di lettere sigillate con ceralacca nera; le guardie si aprono per lui e si richiudono senza perdere la loro immobilità.",
+		"osserva un messaggero reietto superare le sentinelle del Royal Quarter quasi di corsa, un pugno di dispacci sigillati stretto al petto, senza che nessuno lo fermi né gli chieda niente.",
+		"viene {g:superato|superata} da un corriere diretto verso l'interno con lettere dal sigillo nero, che rallenta a un passo dignitoso proprio davanti alle guardie e riprende ad affrettarsi appena le ha oltrepassate.",
+	},
+	["und.subzone_enter.w26.royalq.013"] = {
+		"I pavimenti del Royal Quarter sono gli unici puliti della città. Qualcuno li lava, e non l'ho mai colto sul fatto.",
+		"Non una macchia, non una pozzanghera, non un brandello di stoffa: il Royal Quarter è tenuto come la sala di un palazzo, da servitori che spariscono appena qualcuno guarda.",
+		"Ovunque a Undercity il pavimento racconta chi è passato. Nel Royal Quarter non racconta proprio niente. Qualcuno se ne occupa, di continuo.",
+	},
+	["und.subzone_enter.w26.royalq.014"] = {
+		"Un tempo era generale dei ranger di Quel'Thalas. Mi sorprendo a cercare qualcosa di elfico nel Royal Quarter, una foglia nel ferro, una curva delle antiche foreste. Se c'è, è stato messo via.",
+		"Nel gusto di questa corte dovrebbe esserci qualcosa di Quel'Thalas, la terra che la sua regina morì difendendo. Lo cerco negli intagli e trovo soltanto la pietra di Lordaeron.",
+	},
+	["und.subzone_enter.w26.royalq.015"] = {
+		"si ferma sotto un arazzo logoro rimasto appeso nel Royal Quarter, una processione di cavalieri del vecchio regno i cui colori hanno preso la tinta del tè freddo.",
+		"si arresta sotto un lungo arazzo di cavalieri e stendardi, sfrangiato all'orlo e sbiadito quasi in un solo colore, lasciato al suo posto da una corte che ha tolto tutto il resto.",
+		"nota un vecchio arazzo lungo un muro del Royal Quarter, il re e i cavalieri ricamati ormai pallidi, un solo filo d'oro ancora acceso alla luce delle lampade.",
+	},
+	["und.subzone_enter.w26.royalq.016"] = {
+		"Niente botteghe, niente grida. Qui dentro si sentono i propri stivali, e i miei parlano troppo.",
+		"Royal Quarter. Abbastanza quiete da sentirmi pensare, il che di rado è una buona notizia.",
+		"Nemmeno una bancarella. Non sapevo che in questa città ci fosse un posto dove nessuno vuole i miei soldi.",
+	},
+	["und.subzone_enter.w26.royalq.017"] = {
+		"nota un emissario orco che aspetta nel Royal Quarter con un tubo sigillato sottobraccio, ritto come un fuso, chiaramente a disagio fra i morti e chiaramente deciso a non mostrarlo.",
+		"segue per un tratto due emissari troll accompagnati da una scorta attraverso il Royal Quarter; chiacchierano a bassa voce fino agli archi interni, poi tacciono di colpo.",
+	},
+	["und.subzone_enter.w26.royalq.018"] = {
+		"nota che le guardie del Royal Quarter stanno con le spalle alle porte interne e il viso rivolto alla sala, così che quanto c'è al di là resti precluso a ogni visitatore allo stesso modo.",
+		"osserva la disposizione delle guardie nel Royal Quarter: ognuna guarda verso l'esterno, verso i visitatori, e nessuna ha un'occhiata da concedere alle porte che ha alle spalle.",
+	},
+	["und.subzone_enter.w26.tradeq.001"] = {
+		"Nel Trade Quarter girano ancora monete col profilo di re Terenas. I mercanti le accettano senza dire niente e le posano a faccia in giù.",
+		"Ai banchi spunta ancora l'argento di Lordaeron, col volto del re morto consumato dalle dita. Nessuno lo rifiuta. Nessuno lo guarda a lungo, però.",
+		"Una moneta con Terenas sopra rotola giù da un banco e tintinna sul pavimento. Il bottegaio la raccoglie, la gira col re verso il legno e riprende a contare.",
+	},
+	["und.subzone_enter.w26.tradeq.002"] = {
+		"sente la carriola di un facchino cigolare lungo l'anello del Trade Quarter; il lamento si allontana e torna dall'altro lato della curva quando il facchino è già sparito.",
+		"segue lo stridio di una ruota secca lungo la curva del Trade Quarter: passa un facchino curvo sotto le casse, e la carriola continua a lagnarsi anche dopo che lui ha girato l'angolo.",
+	},
+	["und.subzone_enter.w26.tradeq.003"] = {
+		"Il Trade Quarter piega via da entrambi i lati, così il mercato non finisce mai sotto gli occhi. C'è sempre un'altra bottega che spunta dalla curva.",
+		"Qui nessuna strada va dritta. L'anello si incurva piano fuori dalla vista, e ogni pochi passi mi porge un banco che non avevo notato.",
+		"Un mercato costruito in cerchio non ha l'ultima bancarella. Io cammino, e la tenda successiva continua ad arrivare, paziente come la marea.",
+	},
+	["und.subzone_enter.w26.tradeq.004"] = {
+		"guarda un sarto prendere due volte la misura delle spalle a un cliente reietto, segnare col gesso una cucitura ben larga e non spiegare il perché.",
+		"si ferma davanti alla nicchia di un sarto che allarga una veste per un compratore reietto, lasciando ai bordi lo spazio per punti di sutura di cui il cliente non parla.",
+		"ammira un sarto del Trade Quarter appuntare con cura un orlo attorno a uno stinco che è più osso che gamba, svelto e pratico, come qualunque sarto lavora attorno a uno zoppo.",
+	},
+	["und.subzone_enter.w26.tradeq.005"] = {
+		"Nel Trade Quarter le lavagne dei prezzi sono scritte due volte: una con la grafia ordinata dei bottegai di Lordaeron, e sotto, a grossi tratti, in orchesco per gli alleati.",
+		"Ogni prezzo col gesso compare in due scritture, le vecchie lettere di Lordaeron in alto e l'orchesco in basso, un po' storto, come aggiunto di corsa dopo il patto.",
+		"Due alfabeti su ogni lavagna: le lettere pulite del mercante, e sotto la stessa cifra in orchesco. L'alleanza, a quanto vedo, è fatta soprattutto di gesso.",
+	},
+	["und.subzone_enter.w26.tradeq.006"] = {
+		"Ma in questo quartiere chiudono mai bottega? Non ho ancora visto una sola serranda abbassata.",
+		"Banchi tutti aperti, lampade tutte accese. Nel Trade Quarter qualcuno torna mai a casa?",
+		"Nemmeno una porta chiusa su tutto l'anello. Comincio a credere che se ne siano scordati il modo.",
+	},
+	["und.subzone_enter.w26.tradeq.007"] = {
+		"passa sotto un addetto alle lampade che lavora il Trade Quarter dall'alto di una scala, rabbocca stoppino dopo stoppino e sposta la scala lungo l'anello di un passo alla volta.",
+		"gira attorno alla base di una scala dove un lampionaio allunga il braccio verso un bracciale di ferro, lo pareggia, scende e porta la scala alla lampada successiva, senza fretta.",
+	},
+	["und.subzone_enter.w26.tradeq.008"] = {
+		"Una mercante mi ha detto che le nicchie del Trade Quarter ospitavano le bare dei maestri delle gilde di Lordaeron. L'ha detto con leggerezza, e la merce la tiene lo stesso sui vecchi ripiani.",
+		"Le nicchie delle botteghe hanno proprio la profondità giusta per una bara, e una bottegaia giura che servivano a quello, per i morti ricchi della città. Adesso ci stanno corde e candele.",
+		"Secondo la donna che vende filo, sono davanti a un antico loculo. I suoi rocchetti stanno dove giaceva un maestro di gilda. Lei pensa che non gli dispiaccia, il commercio.",
+	},
+	["und.subzone_enter.w26.tradeq.009"] = {
+		"segue con lo sguardo un tauren che si china sotto un architrave del Trade Quarter fatto per teste umane, sbaglia di un corno e si attira l'attenzione muta di tutti i bottegai nei paraggi.",
+		"vede un cliente tauren piegarsi quasi in due per passare sotto l'arco di una bottega del Trade Quarter, mentre il negoziante aspetta con la pazienza di chi ha visto molte corna incontrare quella pietra.",
+	},
+	["und.subzone_enter.w26.tradeq.010"] = {
+		"Un conciatore del Trade Quarter tiene le pelli tese su telai lungo il muro, e l'odore aspro della corteccia di Tirisfal per la concia taglia ogni altro odore dell'anello.",
+		"Un tratto dell'anello è tutto telai di pelli messe ad asciugare. Il conciatore lavora i bordi con un raschietto smussato, e sul suo angolo aleggia l'odore di corteccia delle Glades.",
+		"Vicino ai telai del conciatore l'aria si fa amara di quercia. Per qualche passo il Trade Quarter sa di sottobosco di Tirisfal, poi smette.",
+	},
+	["und.subzone_enter.w26.tradeq.011"] = {
+		"passa accanto a due bottegai reietti chini su una partita fra un cliente e l'altro, coi pezzi di tre scacchiere diverse sullo stesso tavoliere, una sfida che sembra andare avanti da settimane.",
+		"nota una partita disposta su una cassa capovolta fra due banchi, pezzi spaiati a metà mossa; quando arriva un cliente il giocatore si alza, vende, e torna a sedersi a riflettere.",
+	},
+	["und.subzone_enter.w26.tradeq.012"] = {
+		"Quaggiù nessuno contratta ad alta voce. Dicono un prezzo e aspettano che ti senta sciocco.",
+		"Niente grida, niente trattative, solo una cifra piatta e un lungo silenzio. Va bene. Pagherò il silenzio.",
+		"In altri mercati mi urlerebbero di comprare. Qui aspettano e basta, e chissà come funziona meglio.",
+	},
+	["und.subzone_enter.w26.tradeq.013"] = {
+		"sosta accanto alla cassetta della posta del Trade Quarter, dove un impiegato reietto smista un mazzo di lettere nelle fessure e indugia su una indirizzata con la grafia tonda di un bambino vivo.",
+		"osserva un addetto alla posta del Trade Quarter pareggiare una pila di buste, leggere ogni nome sotto la lampada e infilarle dentro con un colpetto lieve e regolare.",
+		"si trattiene accanto alla cassetta della posta quanto basta per vedere un Reietto imbucare la sua lettera, esitare, e fermarsi un istante con la mano vuota ancora alzata davanti alla fessura.",
+	},
+	["und.subzone_enter.w26.tradeq.014"] = {
+		"La banca del Trade Quarter tiene gli impiegati dietro un bancone così alto che spuntano soltanto gli occhi. Due lanterne verdi, una penna, e i miei risparmi.",
+		"Qui i banchieri ti scrutano da sopra il bancone come gufi da una sporgenza. Il bagliore dei loro occhi è l'unica luce da quel lato del legno.",
+	},
+	["und.subzone_enter.w26.tradeq.015"] = {
+		"Il Trade Quarter. So quale banco dà il peso giusto, quale impiegato conta piano apposta e dove mettermi per non intralciare. Fa bene conoscere un mercato a memoria.",
+		"Il mercato della mia città. Potrei fare il giro dell'anello a occhi chiusi e riconoscere ogni banco dal rumore: la bilancia, le forbici, lo scricchiolio dei telai del conciatore.",
+		"Torno fra le nostre bancarelle. Nessuno mi fissa la mascella o mi conta i punti di sutura; contano solo le mie monete, ed è un'attenzione che posso permettermi.",
+	},
+	["und.subzone_enter.w26.tradeq.016"] = {
+		"Il mercato di un alleato. Pago i loro prezzi e mi tengo le mie opinioni: a questo serve un patto.",
+		"I Reietti vendono all'Orda a peso onesto. Il minimo che posso fare è comprare senza smorfie.",
+	},
+	["und.subzone_enter.w26.tradeq.017"] = {
+		"sente i banditori del Trade Quarter leggere un lotto con voci piatte come l'ardesia, mentre un campanello d'ottone segna ogni offerta chiusa con un solo colpo secco.",
+		"indugia al banco delle aste, dove un impiegato legge i lotti a voce uguale e un campanellino suona una volta ogni volta che una vendita è conclusa, come un cucchiaio contro una tazza.",
+		"ascolta la lenta liturgia del banco delle aste: un nome, una cifra, un tocco di campanello, e il nome dopo, mai più forte, mai più in fretta.",
+	},
+	["und.subzone_enter.w26.tradeq.018"] = {
+		"Un banco di cibi nel Trade Quarter vende solo agli ospiti vivi, e la padrona, che non sente più nessun sapore, dosa le spezie leggendo una ricetta e guardando la faccia dei clienti.",
+		"Il banco del cibo qui è di una Reietta che non mangia più. Legge le spezie su un biglietto macchiato e osserva l'orco al banco masticare, in attesa del verdetto.",
+		"Quaggiù qualcuno tiene una cucina per gli alleati. Lei non assaggia niente, quindi guarda i clienti mangiare, molto da vicino, come uno studioso su una pagina difficile.",
+	},
+	["und.subzone_enter.w26.tradeq.019"] = {
+		"Banca da una parte, aste dall'altra. La mia borsa è la corda di questo tiro alla fune.",
+		"Fra il caveau e il campanello delle aste, le mie monete hanno due posti dove morire. Scegliete bene, monete.",
+	},
+	["und.subzone_enter.w26.warq.001"] = {
+		"fa scorrere lo sguardo su una rastrelliera del War Quarter dove ogni impugnatura è stata fasciata di cuoio nuovo e ruvido, spesso abbastanza per dita che non si chiudono più forte come una volta.",
+		"nota che le armi d'allenamento del War Quarter hanno tutte impugnature nuove di pelle grezza, avvolte spesse e appiccicose, perché una mano morta tenga la presa quanto una viva.",
+		"osserva una rastrelliera di armi da esercizio coi manici fasciati e rifasciati di cuoio, strato su strato, ingrossati per mani che hanno perso un po' di presa.",
+	},
+	["und.subzone_enter.w26.warq.002"] = {
+		"Un maestro del War Quarter tiene un registro degli allievi su un leggio vicino al muro. Alcuni nomi sono cancellati con una riga netta, e accanto a ogni riga, con la stessa mano, un luogo delle Glades.",
+		"Su un leggio vicino all'esercitazione c'è un elenco di nomi. Qualcuno è depennato, con cura, mai scarabocchiato. Il maestro gira pagina senza guardarli, che è un modo come un altro di guardarli.",
+		"L'elenco degli allievi del War Quarter è lungo, e qua e là un nome è barrato con un solo tratto dritto. Nessuno mi dice dove siano finiti quei soldati. Lo dice il registro: una parola, Scarlet, scritta piccola.",
+	},
+	["und.subzone_enter.w26.warq.003"] = {
+		"rimane a guardare un orco e un Reietto che si battono nel War Quarter: l'orco ruggisce a ogni colpo, il Reietto risponde senza un suono, ed entrambi lanciano occhiate al maestro in attesa del verdetto.",
+		"indugia accanto a una coppia di duellanti del War Quarter, un orco che sbraita e un Reietto che non fa mai rumore, il fracasso e il silenzio che si danno il turno come se avessero provato la scena.",
+	},
+	["und.subzone_enter.w26.warq.004"] = {
+		"Olio, cuoio vecchio e ferro freddo. L'odore più onesto di tutta la città.",
+		"Qui dentro c'è odore di caserma. Dopo il resto di Undercity, è un complimento.",
+		"War Quarter. Ruggine, grasso e cinghie buone. Potrei fermarmi un po'.",
+	},
+	["und.subzone_enter.w26.warq.005"] = {
+		"Il campo d'allenamento del War Quarter è cosparso di segatura chiara e resinosa. Qualcuno la porta giù dalle segherie di pini di Tirisfal, e qualcuno la spazza via quando diventa scura di sporco.",
+		"Segatura fresca sul pavimento dell'esercitazione, che sa ancora di pino. Deve scendere dalle Glades a carrettate, l'unico odore pulito in un quartiere d'olio e di ferro.",
+	},
+	["und.subzone_enter.w26.warq.006"] = {
+		"Sotto gli stendardi dei Reietti nel War Quarter pende un panno più vecchio, di un azzurro e un bianco sbiaditi: un pennone dell'esercito di Lordaeron, conservato da qualcuno e appeso più in basso, dove non contraddice i colori nuovi.",
+		"Dietro il cortile delle esercitazioni, sotto le insegne nuove, scorgo un brandello dell'azzurro e bianco del vecchio regno. Nessuno l'ha tolto. Nessuno l'ha appeso in alto, però.",
+		"Nel War Quarter c'è un pennone che non si intona: l'azzurro e il bianco dei vecchi reggimenti del re, sfilacciato fino a sembrare una grata. Pende sotto gli altri come un ufficiale subalterno che non vuole andare in pensione.",
+	},
+	["und.subzone_enter.w26.warq.007"] = {
+		"Occhio ai piedi nel War Quarter. Qualcuno ha sempre lasciato cadere un elmo.",
+		"Attenti al guanto di ferro per terra. Ce n'è sempre uno, e non è mai di nessuno.",
+	},
+	["und.subzone_enter.w26.warq.008"] = {
+		"si arresta mentre un sergente del War Quarter legge un elenco di destinazioni con voce secca, Brill, il Bulwark, la costa, e i soldati avanzano al loro nome senza una parola.",
+		"incappa in un sergente che fa l'appello per i turni della Deathguard nelle Glades, ogni nome che riceve in risposta un solo passo avanti e uno strascico di stivali sulla pietra.",
+		"aspetta mentre un ufficiale del War Quarter appunta a un pilastro un foglio nuovo di destinazioni; in pochi istanti un cerchio di soldati reietti si è raccolto a leggerlo, muto, senza fretta.",
+	},
+	["und.subzone_enter.w26.warq.009"] = {
+		"Da un angolo del War Quarter arriva il giro di una mola a pedale, il lungo raschio di un filo che gira e gira, regolare come un carro su una strada lastricata.",
+		"La mola qui sembra non fermarsi mai. Chi la lavora tiene il pedale allo stesso ritmo, e il sibilo del metallo sulla pietra diventa il pavimento su cui cammino.",
+		"Sotto il rumore delle esercitazioni ce n'è uno più quieto: una ruota da affilare che gira, uno sfregamento lento, una pausa, e lo sfregamento che riprende. La parte paziente della guerra.",
+	},
+	["und.subzone_enter.w26.warq.010"] = {
+		"Anche orchi e troll si esercitano nel War Quarter, sotto gli occhi dei Reietti. Il patto dà il meglio di sé in posti come questo: una parte grugnisce a ogni colpo, l'altra non fa mai un suono, e il maestro corregge entrambe.",
+		"Un troll che duella con un Reietto, un tauren che regge il fantoccio per tutti e due. Qualunque cosa pensino i capi gli uni degli altri, quaggiù l'Orda si allena bene insieme.",
+	},
+	["und.subzone_enter.w26.warq.011"] = {
+		"Lungo un muro del War Quarter stanno pettorali ammaccati come una fila di sentinelle, ognuno con un cerchio di gesso attorno all'ammaccatura peggiore e una parola accanto: alto, tardi, scoperto.",
+		"I maestri tengono in mostra i loro errori: vecchie armature sui sostegni, ogni ammaccatura cerchiata di gesso con una nota. Una dice soltanto 'ripeti'. Un'altra dice 'mai'.",
+		"Una fila di corazze rovinate su supporti di legno, ogni ferita nel metallo indicata col gesso. Il War Quarter insegna con l'armatura di chi la lezione l'ha imparata nel modo peggiore.",
+	},
+	["und.subzone_enter.w26.warq.012"] = {
+		"si sofferma al banco di un armaiolo che adatta un elmo a un soldato reietto, imbottendo di feltro il punto dove manca una guancia perché l'acciaio stia dritto.",
+		"dà un'occhiata nella nicchia di un armaiolo mentre un fabbro modella la fodera di un elmo su un volto reietto, premendo l'imbottitura coi pollici dove si vede l'osso, accigliato finché non calza a dovere.",
+		"scorge un armaiolo del War Quarter che sistema una gorgiera a un soldato dalla mascella legata col fil di ferro, allenta una cinghia, ne stringe un'altra, con la cura di un sarto a un matrimonio.",
+	},
+	["und.subzone_enter.w26.warq.013"] = {
+		"Se mi alleno qui abbastanza a lungo, imparo a colpire senza grugnire?",
+		"Qui nessuno urla quando colpisce. Ci provo. In silenzio. Probabilmente male.",
+	},
+	["und.subzone_enter.w26.warq.014"] = {
+		"Ai margini del War Quarter vecchie tombe mostrano ancora i loro cavalieri scolpiti, mani di pietra giunte su elsi di pietra. L'esercitazione continua tutt'attorno, e nessuno appoggia un'arma su un coperchio.",
+		"Coperchi di cripta corrono lungo i muri del cortile, ognuno con un cavaliere in rilievo, il volto consumato e liscio. Un tempo furono sepolti con gli onori. Ora guardano l'addestramento, e l'addestramento sta attento a loro.",
+		"Prima di essere una caserma il War Quarter era una cripta di soldati, e si vede: effigi di uomini in armatura giacciono lungo i muri, i guanti incrociati, ancora in servizio a modo loro.",
+	},
+	["und.subzone_enter.w26.warq.015"] = {
+		"sente un istruttore del War Quarter scandire il ritmo con voce piatta, numeri e nient'altro, e una fila di soldati muoversi a ogni numero come tirata dallo stesso filo.",
+		"ascolta un maestro chiamare i colpi, uno, due, tre, quattro, senza tono come un conteggio, mentre una dozzina di allievi risponde a ogni numero con un solo movimento e nessun altro suono.",
+		"segue l'esercitazione del War Quarter a orecchio: una voce morta che conta, una dozzina di stivali che battono il pavimento insieme, una pausa, il conto che ricomincia.",
+	},
+	["und.subzone_enter.w26.warq.016"] = {
+		"Qui i maestri non chiedono mai a un Reietto cos'era prima. Nel War Quarter sei quello che riesci ancora a sollevare, e per quanto tempo lo tieni su.",
+		"Nel War Quarter nessuno mi chiede della mia vecchia vita. Controllano la presa, la postura, quali giunture si piegano ancora. Il resto resta sepolto, dove l'ho lasciato.",
+	},
+	["und.subzone_enter.w26.warq.017"] = {
+		"guarda un allievo alle rastrelliere del maestro d'armi del War Quarter sollevare a turno un'arma in asta, una mazza e una pesante ascia, soppesarle accigliato e rimetterle a posto tutte e tre.",
+		"si attarda vicino all'angolo del maestro d'armi, dove un giovane soldato prova su due dita il bilanciamento di un'arma dopo l'altra mentre il maestro, appoggiato al muro, aspetta quella giusta.",
+		"squadra le lunghe rastrelliere del maestro d'armi del War Quarter, ogni tipo d'arma appeso al suo posto, e il maestro che osserva un allievo scegliere, senza dire niente finché l'allievo non sceglie male.",
+	},
+	["und.subzone_enter.w26.warq.018"] = {
+		"Il martello di una forgia del War Quarter cerca di tenere il tempo dell'esercitazione senza mai riuscirci, sempre mezzo colpo indietro, come un soldato che non ha imparato il conto.",
+		"L'incudine e l'esercitazione litigano sotto la volta: il martello del fabbro cade col suo ritmo, gli allievi con un altro, e ogni tanto si trovano d'accordo per caso.",
+		"Due ritmi riempiono il War Quarter, il conto dell'esercitazione e il martello di un fabbro, e non si incontrano mai del tutto. I miei piedi non sanno quale seguire.",
+	},
+	["und.thanks.w26.grateful.001"] = {
+		"Ti ringrazio. Sotto queste volte poco si dà per niente, e questo vale di più.",
+		"In una città che conta ogni moneta, un dono si nota. Grazie.",
+		"Gratitudine, detta semplice. Le cose fatte gratis quaggiù sono rare.",
+	},
+	["und.thanks.w26.grateful.002"] = {
+		"Ti sono in debito, e in questa città i debiti non marciscono. Te lo renderò.",
+		"Grazie. Consideralo messo per iscritto: i banchieri di qui non lasciano mai sbiadire un registro.",
+		"Allora è un debito. Quaggiù durano più dei loro padroni.",
+	},
+	["und.thanks.w26.grateful.003"] = {
+		"Grazie. {g:Morto|Morta} o no, una gentilezza la riconosco ancora quando mi trova.",
+		"Grazie. La tomba mi ha tolto parecchio, ma non le buone maniere.",
+		"Hai la mia gratitudine, per quel che vale quella di {g:un morto|una morta}. Più di quanto credi.",
+	},
+	["und.thanks.w26.grateful.004"] = {
+		"Bene. Grazie. Non dire alle guardie che ho ringraziato: penseranno che stia covando qualcosa.",
+		"Grazie. E non dirlo a nessuno: ho una faccia cupa da difendere.",
+		"{g:Obbligato|Obbligata}. Fermiamoci qui, prima che qualcuno prenda appunti.",
+	},
+	["und.thanks.w26.grateful.005"] = {
+		"Se al Trade Quarter qualcuno chiede, ti ho pagato profumatamente. Grazie!",
+		"Ti sono {g:obbligato|obbligata}. Racconta ai mercanti che ti ho lasciato una bella mancia: farà bene alla mia reputazione.",
+		"Grazie. In questa città le voci corrono: che dicano che sono {g:stato generoso|stata generosa}.",
+	},
+	["und.thanks.w26.grateful.006"] = {
+		"Una gentilezza che non mi aspettavo, sotto le rovine. Grazie.",
+		"La gentilezza è l'ultima cosa che uno cerca quaggiù. Grazie di avermi smentito.",
+		"Un gesto gentile, e inatteso. Ti ringrazio.",
+	},
+	["und.thanks.w26.grateful.007"] = {
+		"Con gratitudine, all'antica maniera di Lordaeron: capo chino, mano aperta.",
+		"Ti ringrazio come si usava un tempo alla corte di sopra: in breve, e con un inchino.",
+		"Grazie, e un inchino che il vecchio regno avrebbe approvato.",
+	},
+	["und.thanks.w26.grateful.008"] = {
+		"Grazie, e un cenno del capo. I Reietti mi hanno insegnato che un cenno può portare tutto il resto.",
+		"Un cenno, dunque, e la mia riconoscenza. Questa città mi ha reso {g:avaro|avara} di parole.",
+		"Riconoscenza, e basta: niente discorsi lunghi, solo questo cenno. Ma è sincero.",
+	},
+	["und.thanks.w26.grateful.009"] = {
+		"Agli speziali piacerebbe sapere cosa rende qualcuno così perbene. Grazie; non glielo dirò.",
+		"Ah, grazie. Una gentilezza così, l'Apothecarium vorrebbe imbottigliarla.",
+		"Davvero, ti sono riconoscente. Continua così e qualcuno col grembiule macchiato vorrà studiarti.",
+	},
+	["und.thanks.w26.grateful.010"] = {
+		"Che gentilezza. Sul serio.",
+		"Lo apprezzo. In questa città non è una parola che uso alla leggera.",
+		"Poche parole, ma le penso tutte: grazie.",
+	},
+	["und.thanks.w26.grateful.011"] = {
+		"Grazie! È la prima cosa da un bel po' che non sa di canali.",
+		"Grazie mille. Le lampade sembrano un filo meno verdi, chissà come.",
+		"Oh, grazie. Persino i ferri battuti sulle pareti sembrano più cordiali, adesso.",
+	},
+	["und.thanks.w26.grateful.012"] = {
+		"Grazie. Lo dico piano: qui le voci viaggiano, e questa è per te.",
+		"Grazie, sottovoce. Non tutto quello che si dice in queste sale ha bisogno di pubblico.",
+		"Il mio grazie, a voce bassa. Questi archi non farebbero che passarselo.",
+	},
+	["und.thanks.w26.grateful.013"] = {
+		"Questa città è fatta di cose che ognuno ha fatto per sé. Questa no. Grazie.",
+		"Quasi tutte le mani, qui, badano agli affari propri. Le tue no. Grazie.",
+	},
+	["und.thanks.w26.grateful.014"] = {
+		"Grazie mille. La prossima volta che c'è da fare la fila in banca, ti tengo il posto io.",
+		"Grazie! Cercami, se mai ti serve qualcuno per portare una cassa su per una rampa.",
+	},
+	["und.travel.w26.homestone.001"] = {
+		"C'era un'offerta alla casa d'aste che stavo guardando salire. Si chiuderà senza di me, e non saprò mai chi volesse tanto quella cosa.",
+		"Qualcuno sta per aggiudicarsi l'asta che seguivo. Non saprò mai chi. La pietra non aspetta i pettegolezzi.",
+		"Due sconosciuti stavano rilanciando l'uno sull'altro, e la pietra mi porta via prima della fine. Quaggiù, per me, ogni storia si interrompe a metà.",
+	},
+	["und.travel.w26.homestone.002"] = {
+		"chiude la mano sulla pietra del ritorno mentre un impiegato è ancora a metà frase; la frase si conclude educatamente, davanti a un pezzo di pavimento vuoto.",
+		"lascia crescere il bagliore della pietra proprio mentre un mercante lì vicino attacca una lunga spiegazione, che finirà per ascoltare solo la lampada.",
+	},
+	["und.travel.w26.homestone.003"] = {
+		"Per un istante la luce chiara della pietra e il verde della città si contendono le mie mani. Vince la pietra, come sempre.",
+		"La pietra del ritorno manda una luce semplice, pulita, l'unica quaggiù che non sia verde. Poi è l'unica luce che resta.",
+		"Da una parte il verde delle lampade, dall'altra il chiarore della pietra. Si incontrano sulle mie nocche, e le volte mi lasciano andare.",
+	},
+	["und.travel.w26.homestone.004"] = {
+		"Tienimi da parte quel pensiero, poi torno a prenderlo. Forse.",
+		"Non aspettatemi. Lo dico con affetto.",
+		"Mi tieni il posto? Non ci metto molto. Credo.",
+	},
+	["und.travel.w26.homestone.005"] = {
+		"Nessuno mi guarda partire. Nessuno mi ha guardato arrivare, del resto. La città tiene gli occhi sul suo lavoro e lascia passare i viaggiatori come spifferi.",
+		"I morti continuano le loro faccende mentre la luce mi porta via. Sono un piccolo disturbo in più, in una città che ne ha superati di ben più grandi.",
+	},
+	["und.travel.w26.homestone.006"] = {
+		"fa salire il bagliore della pietra sotto una sporgenza dove un ratto si sta lavando il muso. Il ratto si ferma, ci pensa su, e riprende a lavarsi.",
+		"ha un solo testimone mentre la luce della pietra si raccoglie: un ratto su un tubo, che ha visto sparire cose più strane e torna alla sua briciola.",
+	},
+	["und.travel.w26.homestone.007"] = {
+		"Gli archi se ne vanno per ultimi. Si richiudono uno nell'altro come un ventaglio di carte che si stringe in mano, e la città viene messa via.",
+		"Prima si diradano le voci, poi le lampade. Le volte resistono più a lungo, curva dopo curva, finché anche loro cedono alla luce della pietra.",
+		"Un arco, poi quello dietro, poi il buio ancora più in là: la città si chiude anello dopo anello, da dentro verso fuori.",
+	},
+	["und.travel.w26.homestone.008"] = {
+		"L'umido mi resterà nel mantello ancora per un bel po'. Undercity viaggia sempre un tratto insieme a chi la lascia.",
+		"Ovunque finisca, per un po' avrò addosso l'odore di queste volte. La città ti manda dietro un po' di sé, che tu lo chieda o no.",
+		"L'odore pungente degli speziali mi è ancora nelle maniche mentre la luce sale. Sarà l'ultima cosa della città a lasciarmi.",
+	},
+	["und.travel.w26.homestone.009"] = {
+		"piega a metà una lista di commissioni, tre ancora da sbrigare, e lascia che la pietra del ritorno {g:lo|la} porti via tra due archi.",
+		"rimette in tasca le commissioni non finite, per un'altra visita, e sparisce dall'anello prima che passi il facchino successivo.",
+	},
+	["und.travel.w26.homestone.010"] = {
+		"Il freddo delle volte mi lascia le dita per ultimo. Un freddo così non se ne va: semmai, viene lasciato indietro.",
+		"Tutto sparisce in un colpo, tranne il freddo nelle mani. Resta un attimo in più: la presa della città che si allenta, un dito dopo l'altro.",
+		"Quando arriva la luce, le mani sono le ultime a ricordare le volte: rigide, fredde, e poi d'improvviso altrove.",
+	},
+	["und.weather_change.w26.drench.001"] = {
+		"si sofferma accanto a una guardia della Deathguard ai piedi di una rampa che strizza l'orlo di una casacca fradicia, lentamente e con cura, come fosse un compito di servizio.",
+		"trova una guardia appena scesa dalle rovine che torce una casacca zuppa di pioggia, giro dopo giro paziente, sul selciato.",
+		"incrocia un Deathguard di ritorno da un posto di guardia lassù, che si spreme una manica gocciolante senza una parola e senza fretta.",
+	},
+	["und.weather_change.w26.drench.002"] = {
+		"La lettera che mi aspetta alla cassetta ha gli angoli molli e l'inchiostro sbavato. A Tirisfal piove, dunque, e la posta ci è passata in mezzo.",
+		"La posta è scesa umida. La calligrafia attenta di qualcuno si è sciolta in tanti rivoli azzurri: pioggia sulla strada di sopra.",
+		"Ogni lettera nella cassetta, stavolta, sembra una foglia bagnata. Piove su Tirisfal, e i corrieri non si sono presi la briga della tela cerata.",
+	},
+	["und.weather_change.w26.drench.003"] = {
+		"si ferma per lasciare che un mercante trascini una cassa di candele lontano dal muro, dove un velo d'acqua piovana ha cominciato a scorrere sulla vecchia pietra.",
+		"gira attorno a una venditrice che porta via le pezze di stoffa da sotto un arco: la pietra alle loro spalle è diventata all'improvviso scura e lucida di pioggia.",
+		"nota un bottegaio spingere ogni scatola del banco di un palmo verso l'interno, gli occhi sul muro, dove la pioggia di lassù si è aperta un varco.",
+	},
+	["und.weather_change.w26.drench.004"] = {
+		"Lassù piove. Si capisce: chiunque scenda ha la faccia di chi ha perso una lite con un secchio.",
+		"Diluvia su Tirisfal. Guarda i cappucci di chi arriva da sopra: tengono tutti il muso.",
+		"Piove, di sopra, ci scommetto. Nessuno cammina così cupo se non ha gli stivali pieni d'acqua.",
+	},
+	["und.weather_change.w26.drench.005"] = {
+		"Al tallone del corriere davanti a me è rimasta attaccata una foglia bagnata, bruna e lucida di pioggia. È scesa fin quaggiù da Tirisfal senza che nessuno glielo chiedesse.",
+		"Qualcuno si è trascinato dietro un odore intero, giù per la rampa: terra bagnata, foglie marce, pioggia su vecchi frutteti. Per un attimo la volta sa di Tirisfal.",
+		"Dev'essere un acquazzone, su Tirisfal. Vicino agli ascensori l'aria sa di terra smossa e corteccia fradicia, un odore che la città non sa fare da sé.",
+	},
+	["und.weather_change.w26.drench.006"] = {
+		"sente una nota nuova sotto il solito brusio della città: i vecchi canali di scolo pieni e veloci, che portano la pioggia di Lordaeron ancora più in fondo.",
+		"sosta accanto a un tombino ad ascoltare l'acqua che corre lì sotto, rumorosa e frettolosa: la pioggia di sopra attraversa la città senza fermarsi, diretta più giù.",
+		"avverte nel selciato un fruscio basso e costante: gli antichi scoli sotto l'anello inghiottono tutto ciò che la pioggia rovescia sulle rovine.",
+	},
+	["und.weather_change.w26.drench.007"] = {
+		"Piove, di sopra, e l'umido si infila nelle mie bende. Per un po' saprò di tomba più del solito. Qui nessuno ci farà caso.",
+		"Una volta la pioggia mi scivolava addosso. Adesso filtra giù nelle volte e nelle mie cuciture, e i punti si stringono come corda bagnata.",
+		"Tempo umido su Tirisfal. Le mie giunture lo sanno prima degli scoli: le vecchie crepe che ho addosso bevono l'umido come il muro di una cantina.",
+	},
+	["und.weather_change.w26.drench.008"] = {
+		"guarda un ratto issarsi fuori da uno scolo che trabocca, scrollarsi l'acqua di dosso con un brivido furioso e andarsene con l'aria offesa.",
+		"fa un passo indietro mentre un ratto fradicio si arrampica da un canaletto allagato sulla passerella, si scuote i baffi e lancia un'occhiataccia verso l'alto.",
+		"scorge tre ratti seduti in fila su una sporgenza asciutta, sopra una grata che gorgoglia, ad aspettare che spiova come viandanti sotto una tettoia.",
+	},
+	["und.weather_change.w26.drench.009"] = {
+		"Le rampe sono stampate di fango: stivali, zoccoli, zampe, tutti freschi di pioggia. Un Reietto con la scopa li segue in discesa e cancella la mappa.",
+		"Orme bagnate dagli ascensori in giù, un registro fangoso di chi è entrato venendo dalla pioggia. Vicino alla banca si diradano; alla locanda sono sparite.",
+		"Qualcuno spinge l'acqua piovana dalla passerella nel canale con una larga scopa di legno, un colpo dopo l'altro. È un mestiere che esiste solo quando Tirisfal è bagnata.",
+	},
+	["und.weather_change.w26.drench.010"] = {
+		"Sali? Prendi un cappuccio. Le guardie dicono che i gradini verso le rovine scorrono come un ruscello.",
+		"Se vai di sopra, avvolgi lo zaino. Viene giù forte, a giudicare da come gocciola tutto.",
+		"Occhio alle mappe, se sali. Piove su Tirisfal, e la carta è la prima cosa che se ne va.",
+	},
+	["und.weather_change.w26.drench.011"] = {
+		"Una guardia vicino alla rampa unge ogni anello della cotta borbottando sulla ruggine. La pioggia non l'ha nemmeno sfiorata. Si prepara per principio.",
+		"Due guardie discutono della pioggia di lassù, se finirà nei cardini dei cancelli. Nessuna delle due ci è salita da quando è cominciato il turno.",
+		"Piove sulle rovine, dice la guardia, e torna a spalmare grasso sul guanto d'arme con la faccia di chi questa battaglia l'ha già persa altre volte.",
+	},
+	["und.weather_change.w26.drench.012"] = {
+		"coglie lo sfrigolio di una torcia vicino ai pozzi degli ascensori, dove la pioggia la raggiunge dall'alto, finché una guardia non la stacca dal supporto e la sistema più all'interno.",
+		"tiene d'occhio una lampada nella sua gabbia, vicino agli ascensori, che tossicchia a ogni goccia che cade, il fumo che si arriccia, mentre un Reietto le fa scivolare sopra con pazienza un coperchio di ferro.",
+		"trasale appena quando un braciere vicino all'ingresso manda un sibilo secco: qualche goccia di pioggia ha fatto tutta quella strada solo per finirci dentro.",
+	},
+	["und.weather_change.w26.drench.013"] = {
+		"I mazzi dell'erborista sono scesi fradici, e lei li stende su una rastrelliera ad asciugare. Uno speziale sta già contrattando, pioggia o non pioggia.",
+		"Erbe bagnate al banco, i fiori flosci come lattuga vecchia. La venditrice dà la colpa alla pioggia su Tirisfal e il prezzo resta quello.",
+		"Uno speziale rimanda indietro un cesto di radici bagnate e le pretende asciutte. Il corriere indica in alto, verso la pioggia, e fa la scrollata di spalle di tutto il mestiere.",
+	},
+	["und.weather_change.w26.drench.014"] = {
+		"si scosta mentre un Reietto scende dall'ascensore bagnato fradicio, l'acqua che cola da mantello, cappuccio e mascella allo stesso modo, e prosegue senza nemmeno scuotere una manica.",
+		"vede arrivare un Reietto gocciolante di pioggia che si limita a lasciarla gocciolare, senza fretta, come se l'essere bagnati fosse una faccenda degli altri.",
+		"si fa da parte per un corriere dei Reietti che scende inzuppato, la pioggia in gocce sull'osso nudo, e non ne asciuga nemmeno una.",
+	},
+	["und.weather_change.w26.fairsky.001"] = {
+		"osserva il rivolo sotto un vecchio arco ridursi a un gocciolio, poi a niente, e una mercante portarsi via il secchio che ci aveva messo sotto: il tempo di sopra ha mollato la presa.",
+		"sente una perdita sopra una bancarella esitare e fermarsi; la venditrice alza gli occhi, annuisce una volta e svuota il secchio nel canale. Bel tempo su Tirisfal.",
+		"nota che la striscia bagnata sul muro di una volta ha smesso di allargarsi, gli orli già più chiari: sulle rovine il tempo deve aver girato.",
+	},
+	["und.weather_change.w26.fairsky.002"] = {
+		"Gli stivali che scendono le rampe adesso sono impolverati, non infangati. Bel tempo su Tirisfal, dunque: la strada si è asciugata.",
+		"Polvere, non fango, sugli orli dei viaggiatori. Ecco com'è il bel tempo visto da quaggiù: un po' di cipria grigia su un mantello.",
+		"Lo zaino di qualcuno ha lasciato sul banco una sbavatura secca e chiara di polvere di strada. Tirisfal si è asciugata, se la polvere vuol dire qualcosa.",
+	},
+	["und.weather_change.w26.fairsky.003"] = {
+		"Lassù il tempo si è messo al bello, dicono. Magnifico per chi ha fretta. Guardati intorno: non c'è nessuno.",
+		"Sereno su Tirisfal, a quanto pare. Qualcuno lo dica alla città. Anzi, no. Non le importerebbe.",
+		"Bel tempo a Tirisfal. Me lo segno, subito sotto 'ancora sottoterra'.",
+	},
+	["und.weather_change.w26.fairsky.004"] = {
+		"alza gli occhi mentre una foglia secca scende roteando dal buio sopra una passerella e si posa ai piedi di un Reietto, che la raccoglie, la gira e la lascia cadere nel canale.",
+		"scorge una foglia fragile e croccante saltellare sul selciato vicino agli ascensori, spinta giù dalla brezza di bel tempo sulle rovine.",
+		"si ferma quando una foglia accartocciata e frusciante scende lungo un pozzo e si posa sulla pietra, secca come carta: a Tirisfal è tornato il sereno.",
+	},
+	["und.weather_change.w26.fairsky.005"] = {
+		"Un troll scende dall'ascensore strizzando gli occhi, ancora pieni della luce di lassù. Gli ci vuole un bel po' per trovare le lampade.",
+		"La tauren che scende sbatte le palpebre e si strofina gli occhi, abbagliata dall'alto, e si infila nell'ombra di un pilastro con evidente sollievo.",
+		"Chiunque arrivi strizza gli occhi per i primi metri, come se il buio fosse accecante. Il bel tempo di sopra gli ha guastato la vista per la città.",
+	},
+	["und.weather_change.w26.fairsky.006"] = {
+		"vede la fila per gli ascensori in salita allungarsi più del solito, zaini in spalla: tutti vogliono mettersi in strada finché lassù il tempo regge.",
+		"nota dei viaggiatori radunarsi ai piedi dei pozzi a controllare cinghie e fibbie, mentre fra loro passa la voce che su Tirisfal è sereno.",
+		"osserva un'intera comitiva di orchi e troll avviarsi insieme verso gli ascensori: il bel tempo di sopra svuota la locanda più in fretta di qualunque campana.",
+	},
+	["und.weather_change.w26.fairsky.007"] = {
+		"Bel tempo di sopra, e le guardie non sembrano contente. Strade sgombre vuol dire che le pattuglie della Scarlet Crusade si spingono più lontano, dice una di loro, e la Deathguard seppellisce più dei suoi.",
+		"Le guardie accolgono con un grugnito la notizia del sereno lassù. I crociati marciano col bel tempo, dicono, e i morti di Tirisfal ne pagano il prezzo.",
+		"Quaggiù nessuno festeggia una schiarita su Tirisfal. Una guardia me lo spiega in poche parole: ai crociati piacciono gli stivali asciutti.",
+	},
+	["und.weather_change.w26.fairsky.008"] = {
+		"Lassù è sereno, dicono. Con questo tempo i crociati vedono lontano. Anche la Deathguard.",
+		"Bel tempo su Tirisfal. Ottimo per le vedette, da qualunque parte stiano.",
+		"Su Tirisfal si è schiarito. Ogni torre di guardia lassù si guadagnerà la paga.",
+	},
+	["und.weather_change.w26.fairsky.009"] = {
+		"Le giunture scure della volta schiariscono, piano, dagli orli verso il centro. Lassù il tempo si è fatto asciutto, e la pietra è l'ultima a saperlo.",
+		"Chiazze asciutte si allargano sul selciato dove l'umido è rimasto tanto a lungo, isolette chiare. Lassù fa bel tempo, e la città si asciuga coi suoi tempi.",
+		"La macchia sul muro vicino alla scala si restringe. Il sereno su Tirisfal arriva quaggiù come un'asciugatura lenta, una marea che si ritira dalla pietra.",
+	},
+	["und.weather_change.w26.fairsky.010"] = {
+		"si fa da parte per un corriere di erbe che scende con una bracciata di talee, secche e crepitanti, che sanno di campi aperti, raccolte finché su Tirisfal fa bel tempo.",
+		"coglie l'odore di erba secca e steli schiacciati al passaggio di un raccoglitore col cesto pieno: il bel tempo di sopra spedito giù in un fascio.",
+		"vede il corriere di uno speziale rovesciare su un banco un cesto di erbe secche e fruscianti, ogni stelo croccante per il sereno su Tirisfal.",
+	},
+	["und.weather_change.w26.fairsky.011"] = {
+		"'Lassù è sereno', dice il banchiere all'impiegato, e l'impiegato al corriere, e il corriere a me. Quaggiù il bel tempo viaggia come un pettegolezzo.",
+		"Che su Tirisfal sia sereno l'ho sentito dire quattro volte in un solo giro dell'anello, da quattro bocche diverse, e ognuna lo raccontava come uno scandalo.",
+		"La notizia del bel tempo ha fatto il giro dell'anello più in fretta di qualunque corriere, di banco in banco, a mezza voce, come la chiacchiera su un matrimonio.",
+	},
+	["und.weather_change.w26.fairsky.012"] = {
+		"si volta mentre un Deathguard scende da un posto di guardia di sopra e scuote un mantello che, per una volta, è perfettamente asciutto, una polvere fine che gli scivola dalle pieghe.",
+		"sorprende una guardia tornata dai posti di sopra a sbattersi la polvere dai guanti con qualcosa di simile alla soddisfazione: il tempo lassù le ha regalato un turno asciutto.",
+	},
+	["und.weather_change.w26.fairsky.013"] = {
+		"Un orco allo sportello della banca sta già girando le spalle verso gli ascensori. Lassù è sereno, dice a nessuno in particolare, e ha intenzione di starci sotto per un po'.",
+		"I visitatori vivi sono irrequieti: una schiarita su Tirisfal li tira come una marea. Un tauren non ha nemmeno disfatto lo zaino.",
+		"Un troll dice al suo compagno che di sopra fa bel tempo e che dovrebbero andare a starci, solo starci, per un po'. Il compagno si è già incamminato.",
+	},
+	["und.weather_change.w26.fairsky.014"] = {
+		"Lassù fa bel tempo. Una volta sarei {g:salito|salita} a sentirmelo in faccia. Adesso mi basta sentirne parlare, e questa pace mi spaventa un poco.",
+		"Sereno su Tirisfal, dice il corriere. Annuisco come a una notizia da una città lontana: felice per lei, nessuna fretta di andarci.",
+		"Sapere che lassù è sereno fa sembrare la città qualche braccio più profonda. Casa, immagino, è il posto da cui non devi arrampicarti fuori.",
+	},
+	["und.weather_change.w26.murk.001"] = {
+		"nota minuscole gocce d'acqua aggrappate alle sopracciglia e alle ciglia di chiunque scenda dall'alto: la nebbia di Tirisfal indossata come un velo.",
+		"fa largo a un troll sceso con zanne e trecce ingioiellate di goccioline, la nebbia di Tirisfal ancora addosso come rugiada su uno steccato.",
+		"osserva il mantello scuro di una viaggiatrice rivelarsi, sotto una lampada, imperlato di nebbia, ogni filo argentato.",
+	},
+	["und.weather_change.w26.murk.002"] = {
+		"I corrieri sono in ritardo, tutti. Nebbia su Tirisfal, dice l'ultima arrivata: ha trovato la strada toccando i paletti dei recinti, uno dopo l'altro.",
+		"Un messaggero arriva in ritardo e per niente pentito. Lassù c'è una nebbia così fitta, dice, che l'ultimo miglio l'ha fatto seguendo il rumore del fiume.",
+		"La posta va a rilento. Una corriera spiega all'impiegato, a lungo, che con questa nebbia la strada per Brill continua ad andarsene per conto suo.",
+	},
+	["und.weather_change.w26.murk.003"] = {
+		"Nebbia su Tirisfal, dice la guardia. La Deathguard raddoppierà i posti lungo la strada. A nessuno piace un crociato che non si vede.",
+		"Ho sentito che su Tirisfal è calata la nebbia. Brutto tempo per le sentinelle. Ottimo per chi si muove di nascosto.",
+		"Nebbia di sopra. Se esci, resta sulla strada e di' chi sei prima che qualcuno debba chiederlo.",
+	},
+	["und.weather_change.w26.murk.004"] = {
+		"sente un freddo morbido e umidiccio raccolto ai piedi degli ascensori, di quelli che non soffiano ma si posano: la nebbia di sopra che preme giù per i pozzi.",
+		"entra in una sacca di gelo umido e fermo in fondo ai pozzi e ne riesce, come se avesse attraversato l'orlo della nebbia posata su Tirisfal.",
+		"si attarda dove scendono gli ascensori e trova l'aria densa e quieta, con un vago sapore d'erba bagnata: il freddo della nebbia venuto in visita.",
+	},
+	["und.weather_change.w26.murk.005"] = {
+		"lancia un'occhiata a una guardia degli ascensori che passa uno straccio su tutta l'alabarda, togliendo un velo grigio di umido di nebbia, e poi ricomincia da capo.",
+		"osserva una guardia appena scesa dalle rovine tamponarsi le feritoie dell'elmo con un guanto, ancora appannate dalla nebbia di Tirisfal.",
+		"nota che le guardie che smontano dai posti di sopra hanno tutte sulla cotta lo stesso velo opaco, la nebbia di Tirisfal seccata addosso come rugiada su una lama.",
+	},
+	["und.weather_change.w26.murk.006"] = {
+		"Le ringhiere di ferro lungo la passerella sono imperlate d'acqua fredda. Nebbia su Tirisfal: il metallo, quaggiù, fa sempre la spia.",
+		"Ogni ringhiera che tocco mi lascia la mano bagnata. La nebbia quaggiù non c'è, ma il suo freddo sì, e trasuda dal ferro.",
+		"Catene, cardini, sbarre delle gabbie delle lampade: tutto piange gocce minuscole. È la nebbia di Tirisfal, scritta in brutta copia dalla ruggine.",
+	},
+	["und.weather_change.w26.murk.007"] = {
+		"Un contadino lassù ha perso un carro intero nella nebbia, dicono le guardie. Il cavallo è tornato da solo, e con l'aria compiaciuta.",
+		"A Tirisfal c'è una nebbia così fitta, dicono, che un carro è sparito fra due paletti. Il cavallo ha ritrovato la strada. Il conducente è ancora là fuori, che litiga con un albero.",
+		"Carro perso, cavallo ritrovato, conducente disperso. Ecco il bollettino della nebbia, dal piano di sopra.",
+	},
+	["und.weather_change.w26.murk.008"] = {
+		"Un'erborista fra le bancarelle si riempie la bisaccia in tutta fretta. Lassù c'è nebbia, dice: le piante di Tirisfal si aprono con l'umido e si lasciano cogliere quasi senza fatica.",
+		"I raccoglitori salgono finché dura la nebbia. Funghi e muschi, mi dice un'erborista dei Reietti, non sono mai così pungenti come quando hanno bevuto la nebbia.",
+		"Nebbia vuol dire che i corrieri degli speziali escono in massa, con i cesti al braccio. C'è qualcosa, a Tirisfal, che si lascia prendere solo quando l'aria è umida e grigia.",
+	},
+	["und.weather_change.w26.murk.009"] = {
+		"vede ogni lampada vicino ai pozzi degli ascensori avvolta in un tenue alone di foschia: l'umido spinto giù dalla nebbia ammorbidisce ogni fiamma.",
+		"trova le torce vicino agli ascensori sfocate e cerchiate d'alone, la luce sbavata da un'aria fredda e bagnata scesa da Tirisfal.",
+		"indugia dove le lampade più vicine ai pozzi brillano dentro piccoli globi di bruma, come candele viste attraverso un vetro sporco.",
+	},
+	["und.weather_change.w26.murk.010"] = {
+		"Una guardia della Deathguard mi ha detto, mezzo scherzando, che la nebbia su Tirisfal sono i vecchi morti del regno che non si sono mai rialzati. Alla fine non ha riso.",
+		"Quando la nebbia si posa su Tirisfal, dice una vecchia guardia, sono quelli che la piaga si è presa e tenuta, che camminano per i campi dove c'erano le fattorie. Lo dice come un bollettino del tempo.",
+		"Fra le guardie gira un detto, mi raccontano: la nebbia su Tirisfal è la vecchia capitale che si ricorda di sé. Quaggiù nessuno lo ripete ad alta voce.",
+	},
+	["und.weather_change.w26.murk.011"] = {
+		"Lassù c'è nebbia, dicono. Aspetto che passi. Le rovine hanno resistito fin qui, resisteranno ancora un po'.",
+		"Nessuna fretta di salire con questa nebbia. Lordaeron è già caduta una volta, e preferirei non inciampare nei pezzi.",
+	},
+	["und.weather_change.w26.murk.012"] = {
+		"vede un viaggiatore scendere dall'ascensore con una lanterna ancora accesa e alzata, servita a ogni passo nella nebbia di sopra, e spegnerne lo stoppino fra le dita con aria un po' imbarazzata.",
+		"osserva un orco scendere con la lanterna alta davanti a sé, come se la nebbia lo avesse seguito dentro, e poi abbassarla piano quando le lampade della città prendono il suo posto.",
+		"nota una corriera arrivare con una lanterna accesa in piena luce di lampade, dimenticata in mano dai tempi della nebbia, e soffocarla sotto il guanto.",
+	},
+	["und.weather_change.w26.murk.013"] = {
+		"Meno facce vive del solito lungo l'anello. La nebbia su Tirisfal tiene i viaggiatori nelle locande lungo la strada, dice l'oste, e gli ascensori scendono mezzi vuoti.",
+		"Gli ascensori continuano ad arrivare senza nessuno sopra. Nebbia di sopra: i vivi restano dove riescono a vedersi le mani.",
+		"Calma alla banca, calma alla casa d'aste. Nessuno attraversa Tirisfal con una nebbia così se non è costretto, mi dice un impiegato, e i costretti sono meno di quanto si pensi.",
+	},
+	["und.weather_change.w26.murk.014"] = {
+		"passa accanto a una fila di mantelli appesi ai pioli vicino a un braciere della locanda, che fumano piano mentre perdono la nebbia di Tirisfal.",
+		"scorge l'aiutante dell'oste stendere mantelli da viaggio su una sbarra accanto al fuoco, grigi d'umido di nebbia, un vapore leggero che sale da ogni piega.",
+		"gira attorno a una fila di stivali messi ad asciugare vicino a un braciere, ogni paio imperlato dell'umido sottile della nebbia di sopra, il cuoio che schiarisce asciugandosi.",
+	},
+	["und.weather_change.w26.rumble.001"] = {
+		"segue con lo sguardo un velo sottile di polvere che cade da una giuntura della volta a ogni tuono lontano e si posa sul banco di una mercante, finché lei non copre la merce con un telo.",
+		"si scuote dalla spalla una polvere finissima: il temporale di sopra stacca un po' del vecchio soffitto a ogni tuono.",
+		"osserva la polvere colare tra due pietre della volta ogni volta che il temporale rotola lassù, una lenta clessidra che nessuno ha girato.",
+	},
+	["und.weather_change.w26.rumble.002"] = {
+		"sente una fila di fiale di vetro tintinnare su uno scaffale mentre il tuono attraversa la pietra, e vede l'alchimista dietro il banco posarci sopra una mano aperta senza alzare gli occhi.",
+		"nota le fiasche appese di una bancarella picchiettarsi a vicenda a ogni schianto lontano del temporale, e le dita lunghe del venditore fermarle una a una.",
+		"coglie il tintinnio lieve di un intero scaffale di bottiglie che tremano insieme: molto più in alto, il fulmine è appena caduto vicino alle rovine.",
+	},
+	["und.weather_change.w26.rumble.003"] = {
+		"Senti? È un tuono. O l'Apothecarium. In ogni caso non salgo a controllare.",
+		"Quel brontolio o è un temporale su Tirisfal o è un esperimento finito male. Mi tengo il temporale.",
+		"Un tuono, credo. Quaggiù si impara a non chiedersi cos'altro potrebbe essere.",
+	},
+	["und.weather_change.w26.rumble.004"] = {
+		"Nei canali c'è una corrente che non avevo mai visto: l'acqua scivola verso gli scoli profondi, spinta da quella del temporale che entra dalle rovine.",
+		"Temporale di sopra. I canali sotto le passerelle corrono svelti e mossi, schiaffeggiano la pietra, come se qualcuno avesse inclinato la città intera.",
+		"Di solito l'acqua verde se ne sta ferma. Adesso si muove, increspata e frettolosa, nutrita da ogni grondaia che il temporale riempie lassù.",
+	},
+	["und.weather_change.w26.rumble.005"] = {
+		"sente il vento del temporale trovare i pozzi degli ascensori e suonarli come il collo di una bottiglia, una lunga nota cava sospesa su tutto l'anello.",
+		"si ferma quando dai pozzi scende un gemito profondo e tremolante: la burrasca su Tirisfal che soffia sulle bocche dei vecchi pozzi.",
+		"ascolta un ululato basso che sale e scende da qualche parte sopra gli ascensori: il temporale suona la città come un fischietto d'argilla.",
+	},
+	["und.weather_change.w26.rumble.006"] = {
+		"Una corriera scende con mezzo mantello; l'altra metà, dice, a quest'ora sarà sopra Brill. Il temporale lassù ha le sue idee.",
+		"Il messaggero appena arrivato ha i capelli dritti in ogni direzione e un graffio lasciato da un ramo volante. Temporale su Tirisfal, dice, e le rovine ululano.",
+		"Una messaggera entra pestando i piedi, gli occhi spiritati, il mantello a brandelli. Il vento lassù, racconta alla guardia, per poco non l'ha portata nel lago.",
+	},
+	["und.weather_change.w26.rumble.007"] = {
+		"vede tutte le torce lungo l'anello piegarsi insieme dalla stessa parte, spinte da una raffica cacciata giù per i pozzi, e poi raddrizzarsi piano come se niente fosse.",
+		"osserva le fiamme nelle gabbie di ferro appiattirsi e stirarsi di lato per un istante: il temporale lassù spinge aria dentro la città.",
+		"nota la luce delle lampade tremare lungo tutto il corridoio in un'unica onda, dagli ascensori verso l'interno: il vento del temporale arriva dove non dovrebbe.",
+	},
+	["und.weather_change.w26.rumble.008"] = {
+		"Temporale su Tirisfal. Bene. Che i crociati si lucidino l'armatura sotto quella roba.",
+		"Tuoni lassù. Chissà dove, un soldato della Scarlet Crusade fa la guardia in una pozzanghera, e la cosa mi riposa moltissimo.",
+	},
+	["und.weather_change.w26.rumble.009"] = {
+		"Dal temporale non mi arriva un suono, non davvero. Solo una pressione nelle orecchie, lenta e pesante, ogni volta che il tuono si appoggia sulla pietra di sopra.",
+		"Non è proprio udire. Il temporale su Tirisfal arriva come una spinta sorda dietro le orecchie, e poi un ronzio leggero quando molla la presa.",
+		"Il tuono, attraverso tutta questa roccia, si avverte più che sentirlo: un ingombro nei timpani, un fremito nei denti, sparito prima che riesca a dargli un nome.",
+	},
+	["und.weather_change.w26.rumble.010"] = {
+		"osserva due Reietti appoggiarsi con tutto il peso a una botola di ferro nel muro e sprangarla, troncando il ruggito dell'acqua di tempesta che scendeva da un condotto dimenticato.",
+		"vede un operaio calare una paratia di traverso su un canale; l'acqua torbida del temporale di sopra si accumula dietro, schiumosa e furiosa.",
+		"si scosta per lasciar passare un Reietto con un lungo uncino di ferro diretto a una grata, dove il temporale ha incastrato rami e foglie strappati a Tirisfal.",
+	},
+	["und.weather_change.w26.rumble.011"] = {
+		"Una vecchia guardia vicino alla banca smette di parlare a ogni tuono e comincia a contare sottovoce. Un'abitudine, dice, dell'assedio, quando le pietre volavano oltre le mura.",
+		"Ogni volta che il temporale schiocca, la contabile dei Reietti accanto a me sussulta e poi liscia il registro, come se il tuono fosse una cosa che le hanno insegnato a ignorare, tanto tempo fa.",
+		"Una guardia mi dice che il tuono le ricorda ancora la città che cade. Era sulle mura quando successe, racconta, e ogni temporale glielo riporta giù.",
+	},
+	["und.weather_change.w26.rumble.012"] = {
+		"Le mie ginocchia sapevano del temporale prima del tuono. Pietra sopra, pietra sotto, e il tempo trova lo stesso le giunture.",
+		"Un dolore sordo nelle spalle, e poi il primo brontolio lontano. Qualunque cosa la città tenga fuori, il temporale entra lo stesso, passando dalle spalle.",
+		"Strano: sotto tutta questa roccia, il temporale lo sento ancora nei polsi, un brontolio sordo che arriva appena prima di quello vero.",
+	},
+	["und.weather_change.w26.rumble.013"] = {
+		"vede le panche vicino alla locanda riempirsi di orchi e troll bagnati, che hanno deciso che sarà il temporale ad aspettare loro, e non il contrario.",
+		"scorge un capannello di viaggiatori sistemarsi accanto alla porta della locanda con gli zaini ancora in spalla, la testa inclinata a ogni brontolio, per nulla ansiosi di risalire.",
+		"passa accanto a un tauren seduto a terra vicino alla locanda, la schiena contro un pilastro, le orecchie che scattano a ogni rombo, ad aspettare che passi con la pazienza di una pietra.",
+	},
+	["und.weather_change.w26.rumble.014"] = {
+		"Dai pozzi degli ascensori scende un odore acre di bruciato, come una selce colpita grande quanto una casa. Un fulmine, dicono le guardie, da qualche parte fra le rovine.",
+		"Vicino agli ascensori l'aria sa per un attimo di ferro rovente e pietra spaccata. Una delle vecchie torri lassù è stata colpita, borbotta una guardia, come se se lo fosse meritato.",
+		"Lassù fra le rovine è stato colpito qualcosa: lo si sente persino qui, un bruciato netto e pungente, e le guardie degli ascensori si guardano senza dire niente.",
+	},
 ]==])
