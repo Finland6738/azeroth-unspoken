@@ -6585,4 +6585,2228 @@ AU:RegisterRegionalTexts("mulgore", "itIT", "kalimdor_thunderbluff", [==[
 		"Strano essere pagati da gente che sembra considerare il compenso la parte meno interessante.",
 		"La ricompensa me l'hanno passata come si passa il sale. Per il grazie, invece, si sono presi tutto il tempo.",
 	},
+	["thb.dawn.w27.firstsun.001"] = {
+		"sente all'opera, da qualche parte vicino, la prima scopa della giornata, che spazza via dalle assi la cenere dei fuochi coperti a colpi brevi e secchi.",
+		"osserva un vecchio tauren uscire avvolto in una coperta all'alba e spazzare la soglia di una tenda, senza fretta, come se sgombrasse la strada alle ore che devono arrivare.",
+	},
+	["thb.dawn.w27.firstsun.002"] = {
+		"Alba, e da qualche parte un solo colpo di tamburo, poi una pausa, poi un altro, come qualcuno che bussa per vedere se il giorno è in casa.",
+		"Il primo suono della città all'alba non è una voce. È un tamburo, battuto piano, una volta sola, e lasciato risuonare sopra le alture.",
+		"Qualcuno prova un tamburo prima che si alzino gli altri: un colpo, una lunga attesa, un altro ancora. L'alba capisce l'antifona.",
+	},
+	["thb.dawn.w27.firstsun.003"] = {
+		"resta sull'orlo all'arrivo dell'alba, a guardare le lunghe ombre delle mese distendersi verso ovest su Mulgore e poi cominciare, piano piano, a ritirarsi.",
+		"segue il sole che sorge mentre riporta le ombre delle rupi attraverso l'erba fino ai loro piedi, come un mandriano che riavvolge una lunga corda.",
+		"vede le colline lontane a ovest prendere per prime la luce dell'alba, rosa e piccole, mentre la pianura in mezzo resta ancora all'ombra della città.",
+	},
+	["thb.dawn.w27.firstsun.004"] = {
+		"Alba sulla pianura laggiù: i mandriani stanno già portando i kodo verso erba nuova, e i loro richiami salgono su per la parete sottili e pazienti, sempre le stesse tre note.",
+		"Alle prime luci la mandria laggiù comincia a sciogliersi, i mandriani davanti coi bastoni, e tutta la massa scura dei kodo si allarga sull'erba come acqua rovesciata.",
+	},
+	["thb.dawn.w27.firstsun.005"] = {
+		"Buongiorno. C'è già dell'acqua sul fuoco?",
+		"Tutti in piedi all'alba? Bene. Allora qualcuno saprà dov'è l'acqua calda.",
+	},
+	["thb.dawn.w27.firstsun.006"] = {
+		"vede i tessitori uscire all'alba e montare i telai negli stessi posti del giorno prima, ogni struttura infilata nelle stesse tacche consumate nella roccia.",
+		"nota una tessitrice stiracchiarsi e far scrocchiare le nocche all'alba, poi sedersi al telaio e riprendere il filo esattamente dove l'aveva lasciato.",
+		"sente i telai dell'altura occuparsi uno a uno mentre arriva l'alba, e le prime navette battere piano contro le cornici di legno.",
+	},
+	["thb.dawn.w27.firstsun.007"] = {
+		"All'alba la città parla a mezze parole: un grugnito oltre un fuoco, un nome detto piano, una ciotola passata con un cenno. Quassù nessuno spreca una frase intera così presto.",
+		"Alba, e le prime voci sono tutte profonde e sommesse, come se le alture si fossero messe d'accordo per non far rumore finché non si fossero svegliati tutti.",
+	},
+	["thb.dawn.w27.firstsun.008"] = {
+		"fa un cenno ai cacciatori che escono all'alba con gli zaini vuoti e il passo leggero: a guardarli in faccia, contano di tornare senza né l'uno né l'altro.",
+		"si scosta mentre l'alba manda via per primi i cacciatori, lance in spalla, già a discutere sottovoce su che strada abbia preso la selvaggina.",
+		"conta i primi a partire all'alba: tre cacciatori, un lupo e un tauren con la lancia che non ha ancora finito la colazione.",
+	},
+	["thb.dusk.w27.lastlight.001"] = {
+		"guarda i commercianti dell'altura centrale chiudere al crepuscolo, piegando la merce in pelli e legando ogni fagotto con lo stesso nodo, per poi sedercisi sopra a chiacchierare.",
+		"si appoggia a un palo mentre un mercante conta l'incasso al crepuscolo accanto a un fuoco, impila le monete in torrette e poi le spazza tutte in una borsa con una mano sola.",
+		"nota l'ultimo affare della giornata concluso al crepuscolo quasi senza parole, un cenno sopra un banco mezzo smontato, e il mercante che ride per essersi fatto sorprendere così tardi.",
+	},
+	["thb.dusk.w27.lastlight.002"] = {
+		"segue un Bluffwatcher di ponte in ponte all'arrivo del crepuscolo, mentre accende le torce con un tizzone tenuto in una mano enorme.",
+		"vede accendere al crepuscolo le torce ai capi dei ponti, una dopo l'altra, finché ogni passaggio non resta sospeso fra due piccoli fuochi.",
+		"coglie il cambio della guardia ai capi dei ponti col crepuscolo: un cenno, una torcia passata di mano in mano, e chi smonta se ne va senza voltarsi.",
+	},
+	["thb.dusk.w27.lastlight.003"] = {
+		"Il crepuscolo appiattisce le colline lontane di Mulgore in sagome ritagliate, una dietro l'altra, ognuna di un viola più profondo, finché l'ultima è appena una voce contro il cielo.",
+		"Il sole è sceso oltre il bordo della pianura e le colline hanno perso la profondità: solo forme sovrapposte di viola e grigio, posate sul cielo come strisce di feltro.",
+	},
+	["thb.dusk.w27.lastlight.004"] = {
+		"Si fa buio. Se qualcuno ha visto un sacchetto rotolare verso il bordo, sarebbe il momento di dirlo.",
+		"Già il crepuscolo? Avevo dei progetti per quelle ore. Vaghi, ma pur sempre progetti.",
+	},
+	["thb.dusk.w27.lastlight.005"] = {
+		"I cacciatori tornano al crepuscolo, stanchi e rumorosi, con la preda del giorno in spalla, e tutta l'altura si gira a guardare come fa un accampamento quando entra la cena.",
+		"Il crepuscolo riporta su i cacciatori, che sanno d'erba e di pelle, e c'è già qualcuno che affila un coltello per scuoiare.",
+	},
+	["thb.dusk.w27.lastlight.006"] = {
+		"guarda al crepuscolo le alture mentre le tende si accendono da dentro, ogni parete di pelle che risplende d'ambra come una lanterna fatta di cuoio.",
+		"vede le tende dell'altura lontana cominciare a brillare mentre il crepuscolo si fa fondo, i fuochi accesi dentro che rendono ogni pelle del colore del miele tenuto contro una fiamma.",
+		"resta sull'orlo nel crepuscolo a contare le tende illuminate sulle altre mese, morbidi coni arancioni contro la roccia che si scurisce.",
+	},
+	["thb.dusk.w27.lastlight.007"] = {
+		"Al crepuscolo le falene salgono dall'erba e i cuochi cominciano a coprire tutto: pentole, vasi, ciotole, con un cesto piatto o un ritaglio di pelle.",
+		"Col crepuscolo arrivano le falene, grosse e morbide, su dalla pianura, e d'un tratto ogni vaso dell'altura ha il suo coperchio.",
+	},
+	["thb.dusk.w27.lastlight.008"] = {
+		"Il crepuscolo cambia la voce della città. Si smette di contrattare, si smette di gridare da un'altura all'altra, e resta un parlare basso intorno ai fuochi e qualche lunga risata.",
+		"Una voce anziana qui vicino comincia una storia mentre il crepuscolo si posa, senza alcuna fretta. Nessuno lo annuncia: la gente si avvicina e si siede.",
+		"Mentre arriva il crepuscolo, a ogni fuoco i discorsi calano della metà, come se la città abbassasse la voce per qualcuno che sta per addormentarsi.",
+	},
+	["thb.farewell.w27.parting.001"] = {
+		"Va' piano. I tauren dicono che un congedo deve durare quanto un saluto.",
+		"Addio, detto con calma. In questa città ci si separa senza fretta, e così farò anch'io.",
+		"Arrivederci. Lo dico senza correre: sulla rupe si fa così.",
+	},
+	["thb.farewell.w27.parting.002"] = {
+		"Addio. I Bluffwatcher ti accompagneranno con lo sguardo: lo fanno con tutti, che glielo si chieda o no.",
+		"Non badare al Bluffwatcher che ti guarda andare. È il suo mestiere, e lo fa benissimo. Fai buon viaggio.",
+		"Ciao. Da qualche parte un Bluffwatcher ha già preso nota che te ne vai. Saluta, se vuoi.",
+	},
+	["thb.farewell.w27.parting.003"] = {
+		"Stammi bene. Lascia la città un po' più quieta di come l'hai trovata: le fa piacere.",
+		"Addio. Cammina con passo leggero: la rupe si accorge di chi lo fa.",
+		"Ho notato che i tauren lasciano un posto più calmo di come l'hanno trovato. Vale la pena imitarli. Abbi cura di te.",
+	},
+	["thb.farewell.w27.parting.004"] = {
+		"Va' con la Madre Terra, e torna al fuoco quando puoi.",
+		"Ti cammina accanto, la Madre Terra. Io ti accompagno solo fino all'ingresso della mia tenda.",
+		"Che il terreno ti resti saldo sotto i piedi, come vuole la Madre Terra. Il mio fuoco resta acceso.",
+	},
+	["thb.farewell.w27.parting.005"] = {
+		"Addio. Prendi un po' di pane dal fuoco prima di andare: qui nessuno te lo perdonerebbe, altrimenti.",
+		"Te ne vai a mani vuote? I tauren se la prenderanno sul personale. Arrivederci.",
+		"Vai pure. Ma qualcuno ti metterà in mano una pagnotta, prima. Accettala.",
+	},
+	["thb.farewell.w27.parting.006"] = {
+		"Addio. Va' col passo del kodo: arriva sempre, e nessuno ha da ridire.",
+		"Passo costante, mi raccomando. Un kodo non ha mai fretta e non arriva mai tardi.",
+		"Arrivederci. Prendi la via lunga e pesante, come i kodo laggiù. Non sbaglia mai.",
+	},
+	["thb.farewell.w27.parting.007"] = {
+		"Arrivederci. Ti accompagnerei come si deve, ma mi sono appena {g:sistemato|sistemata} per bene su questa pelle.",
+		"Addio! Perdona se non mi alzo. I sedili dei tauren non sono fatti per essere lasciati in fretta.",
+		"Alla prossima. Mi alzerei, ma tra me e questa pelle c'è ormai un accordo.",
+	},
+	["thb.farewell.w27.parting.008"] = {
+		"Vai pure. Se alle tue spalle attacca un tamburo, non è per la tua partenza. Probabilmente.",
+		"Addio. Quei tamburi non sono un commiato, temo. Non smettono mai abbastanza a lungo da esserlo.",
+		"Ciao! Non badare ai tamburi: suonerebbero comunque, che tu vada o resti.",
+	},
+	["thb.farewell.w27.parting.009"] = {
+		"Addio. Uno sciamano ti augurerebbe il favore di tutti gli elementi. Io mi accontento di augurarti stivali asciutti.",
+		"Gli sciamani su Spirit Rise hanno benedizioni più solenni delle mie. La mia è: guarda dove metti i piedi.",
+		"Da Spirit Rise ti arriverebbe il favore degli elementi. Da me, solo un paio di ginocchia robuste.",
+	},
+	["thb.farewell.w27.parting.010"] = {
+		"Arrivederci. Voltati una volta verso i totem: gli intagliatori dicono che è scortese non farlo.",
+		"Addio. Un'occhiata ai pali intagliati mentre vai. Mi dicono che a loro piace essere ricordati.",
+		"Girati una volta verso i totem, andando via. È la cortesia dovuta, mi ha detto un intagliatore.",
+	},
+	["thb.farewell.w27.parting.011"] = {
+		"Lok'tar, e addio. I tauren aggiungerebbero 'va' piano'. Lo aggiungo anch'io.",
+		"Forza e onore. E, come dicono sulla rupe, pazienza.",
+		"Addio, e onore all'Orda. Orgrimmar lo abbaierebbe; Thunder Bluff lo dice a bassa voce.",
+	},
+	["thb.farewell.w27.parting.012"] = {
+		"Addio. I tauren hanno attraversato le Barrens con i centauri alle calcagna per arrivare qui. Guardati le spalle.",
+		"Questa città l'ha costruita gente braccata per le pianure. Sa quanto vale una strada sicura. Trovane una.",
+		"Tieni gli occhi aperti, là fuori. I tauren l'hanno imparato dai centauri, a caro prezzo.",
+	},
+	["thb.farewell.w27.parting.013"] = {
+		"Arrivederci. La pianura laggiù sarà ancora qui quando ci penserai, paziente come un tauren.",
+		"Addio. Mulgore resta: è quello che le riesce meglio. E così questa città.",
+		"Parti quando vuoi. La rupe non va da nessuna parte, e non ti porterà rancore.",
+	},
+	["thb.farewell.w27.parting.014"] = {
+		"Buona strada, e senza fretta.",
+		"La pace ti accompagni, e ti resti accanto.",
+		"Stammi bene. Cammina piano quanto vuoi.",
+	},
+	["thb.farewell.w27.parting.015"] = {
+		"Arrivederci. Se mai incontri la Venture Company, porta loro i miei saluti, e poco altro.",
+		"Addio. Se un goblin con la sega ti chiede la strada, non mi hai mai visto, e Mulgore nemmeno.",
+		"Alla prossima. Se la Venture Company ti offre un lavoro, i tauren vorrebbero dirti una parola prima.",
+	},
+	["thb.farewell.w27.parting.016"] = {
+		"Addio. Gli speziali vicino ai Pools of Vision ti darebbero un tonico per il viaggio. Io ho solo questo saluto.",
+		"I Reietti su Spirit Rise ti metterebbero in mano una boccetta. Io ti do una buona parola: addio.",
+	},
+	["thb.farewell.w27.parting.017"] = {
+		"Addio! Se più tardi trovi una coperta nello zaino, ce l'ha messa un tauren. Lo fanno.",
+		"Ciao. Controlla le borse: su questa rupe la gente ci infila regali di nascosto.",
+		"Arrivederci! E se nello zaino compare qualcosa di pesante, è l'ospitalità dei tauren. Non opporti.",
+	},
+	["thb.farewell.w27.parting.018"] = {
+		"Strade sicure. Cairne ha innalzato questa città perché i tauren smettessero di vagare, eppure a un viandante augurerebbe ogni bene.",
+		"Addio. Una città nata per mettere fine a un lungo vagare sa ancora benedire chi continua a camminare. Cammina bene.",
+	},
+	["thb.greet.w27.hail.001"] = {
+		"Mi hanno detto che in questa città un saluto va dato con calma. Dunque. Salve. Ecco, me la sono presa comoda.",
+		"Ciao, detto piano piano, come piace agli anziani di qui. Ha funzionato?",
+		"Saluti. Mi sto esercitando in quelli senza fretta: dammi un attimo per finire.",
+	},
+	["thb.greet.w27.hail.002"] = {
+		"Pace a te. Siediti, se hai un momento: i tauren dicono che niente di importante si dice in piedi.",
+		"Salve. Prendi una pelle e mettiti a sedere: i tauren che conosco non parlano mai d'affari in piedi.",
+		"Buongiorno a chi passa. Prima ci si siede, poi si parla: me l'ha insegnato un Bluffwatcher, con garbo.",
+	},
+	["thb.greet.w27.hail.003"] = {
+		"Salute! Perdona se urlo: due tende più in là c'è un suonatore di tamburo che non ha intenzione di smettere.",
+		"SALVE! Scusa. I tamburi. O impari a parlarci sopra, o rinunci a parlare.",
+		"Salute, e scusa il volume. Lo decidono i tamburi, non io.",
+	},
+	["thb.greet.w27.hail.004"] = {
+		"Saluti, e detti con garbo. I Bluffwatcher ascoltano il tono più delle parole.",
+		"Ciao, con la voce più cortese che ho. Le guardie di questa rupe sentono una nota dura da tre ponti di distanza.",
+		"Salute, nel modo più amichevole possibile: ogni Bluffwatcher a portata d'orecchio ne sta pesando il suono.",
+	},
+	["thb.greet.w27.hail.005"] = {
+		"Piacere. Se qualcuno qui ti offre una ciotola, prendila: rifiutare richiede spiegazioni molto più lunghe.",
+		"Salute. Un consiglio insieme al saluto: a Thunder Bluff prima si accetta il cibo, e solo dopo si chiede cos'è.",
+		"Ciao. Presto ti daranno da mangiare, che tu lo voglia o no. È il modo in cui questa città ricambia il saluto.",
+	},
+	["thb.greet.w27.hail.006"] = {
+		"Che il tuo fuoco abbia legna e l'acqua ti sia vicina. Così salutano i mandriani, mi dicono.",
+		"Fuoco nutrito, acqua vicina: è il saluto dei mandriani, me l'ha detto un tauren. Mi piace più del mio.",
+		"Ti saluto con le parole dei mandriani, come le ho imparate sulla rupe: legna al fuoco, acqua vicina.",
+	},
+	["thb.greet.w27.hail.007"] = {
+		"Salute. Per generazioni i tauren hanno seguito le mandrie prima di costruire tutto questo. Fa piacere incontrare chi si ferma abbastanza da salutare.",
+		"Saluti. Un popolo di viandanti ha messo radici su un pianoro. Mi pare un buon posto per fermarsi a dire ciao.",
+		"Ciao. Per moltissimo tempo gli shu'halo non hanno mai smesso di camminare; ora hanno una città dove salutarsi. E allora, ciao.",
+	},
+	["thb.greet.w27.hail.008"] = {
+		"Ciao. Occhio alla corda vicino ai tuoi piedi: regge la tenda di qualcuno, e anche il suo umore.",
+		"Salute. Passa largo: quella fune è legata a una tenda, e la tenda è di qualcuno molto grosso.",
+	},
+	["thb.greet.w27.hail.009"] = {
+		"Salute. Un kodo ha appena muggito laggiù nella pianura. Lo prendo come un saluto anche da parte sua.",
+		"Ciao. Senti, giù in basso? Un kodo che dice qualcosa. Ho deciso che era un saluto.",
+		"Saluti da parte mia, e da quel kodo che muggisce giù a Mulgore, con le migliori intenzioni.",
+	},
+	["thb.greet.w27.hail.010"] = {
+		"Saluti. Occhio alla coperta: a giudicare dall'aspetto, qualcuno ci ha passato un'intera stagione al telaio.",
+		"Ciao. Gira intorno alla tessitura, per favore. Quei disegni hanno richiesto più tempo di quanto ne durerà questa chiacchierata.",
+		"Salute. Non sulla coperta, ti prego. Ogni fila di quella trama è passata per le dita di qualcuno.",
+	},
+	["thb.greet.w27.hail.011"] = {
+		"Accomodati accanto al mio fuoco. La mia gente non lascia mai un ospite in piedi a lungo sulla rupe.",
+		"Pace, e un posto vicino al fuoco. È l'usanza degli shu'halo, ed è la mia.",
+		"Saluti, e riposa un poco. Queste sono le alture della mia gente, e sono aperte anche a te.",
+	},
+	["thb.greet.w27.hail.012"] = {
+		"A Orgrimmar lo urlerei da un capo all'altro del Drag. Quassù lo dico sottovoce: salute.",
+		"Un saluto da orco sarebbe più rumoroso. I tauren ne hanno insegnato all'Orda uno più quieto: ciao.",
+		"Salute, al volume della rupe. A Orgrimmar lo prenderebbero per un sussurro.",
+	},
+	["thb.greet.w27.hail.013"] = {
+		"Ciao. Prenditi il tuo tempo per rispondere: a Thunder Bluff nessuno mette fretta a nessuno per una risposta.",
+		"Saluti. Rispondi quando vuoi. In questa città ho imparato ad aspettare, e sto diventando {g:bravo|brava}.",
+		"Salute. Nessuna fretta di ricambiare. Le alture hanno aspettato più a lungo per molto meno.",
+	},
+	["thb.greet.w27.hail.014"] = {
+		"Salute. Attenzione a dove posi lo zaino: in questa città metà del pavimento è il letto di qualcuno.",
+		"Ciao. Appoggia la tua roba ovunque tranne che sulle pelli. Sono letti: l'ho scoperto nel modo più imbarazzante.",
+		"Saluti. Guarda dove metti i piedi sulle pelli per terra: su quella ci dorme qualcuno.",
+	},
+	["thb.greet.w27.hail.015"] = {
+		"Salute. Dicono che i tauren salutino prima con gli occhi e poi con la bocca. Io sono ancora agli occhi.",
+		"Ciao. Mi hanno detto che qui un saluto vero comincia con una lunga occhiata. Ecco, l'occhiata è fatta.",
+		"Saluti, preceduti da un lungo sguardo, come ho visto fare sulla rupe. Troppo lungo?",
+	},
+	["thb.greet.w27.hail.016"] = {
+		"Salute. Sento dire che la tenda di Cairne non respinge nessuno. Una città guidata così merita un saluto come si deve.",
+		"Saluti. Dicono che Cairne tenga il suo fuoco aperto a ogni ospite. Mi sembra giusto offrire un saluto altrettanto aperto.",
+		"Ciao. Una città il cui capo tiene il fuoco aperto a tutti merita saluti altrettanto aperti. Ecco il mio.",
+	},
+	["thb.greet.w27.hail.017"] = {
+		"Saluti. Perdona l'erba di Mulgore sugli stivali: entra in città attaccata a chiunque.",
+		"Salute. Sì, quelli nel colletto sono semi d'erba. La pianura manda un po' di sé quassù con ogni viaggiatore.",
+		"Ciao, e scusa per l'erba. Mulgore si infila dappertutto, perfino nella città che le sta sopra.",
+	},
+	["thb.greet.w27.hail.018"] = {
+		"Pace a te. Tutto qui: quassù basta e avanza.",
+		"Pace. Tra i tauren questa sola parola vale per dieci.",
+		"Un cenno, e pace. La rupe preferisce poche parole.",
+	},
+	["thb.greet.w27.hail.019"] = {
+		"Piacere. I druidi su Elder Rise dicono che un saluto è un piccolo seme. Questo è piantato.",
+		"Salute. Su Elder Rise chiamerebbero seme anche un ciao. Io di druidico non ho niente, quindi eccone uno semplice.",
+		"Saluti. I druidi pianterebbero una parola e aspetterebbero una stagione. Io lo dico e basta: ciao.",
+	},
+	["thb.greet.w27.hail.020"] = {
+		"Salute, e pace. La fretta lasciala ai piedi del pianoro: non è brava a salire.",
+		"Ciao. Qualunque fretta tu abbia portato, posala. Questa città non sa che farsene.",
+		"Saluti. Quassù nessuno cammina veloce, e ora che mi sono {g:fermato|fermata} posso salutare come si deve.",
+	},
+	["thb.greet.w27.hail.021"] = {
+		"Ciao. Niente fango di quilboar addosso, niente segatura della Venture Company. Un saluto pulito, allora.",
+		"Salute. Che bello incontrare qualcuno che non sia uno gnoll, un quilboar o un goblin con la sega. A Mulgore scarseggiano.",
+		"Saluti! Non stai rosicchiando niente e non stai abbattendo niente. Per Mulgore è già un ottimo inizio.",
+	},
+	["thb.greet.w27.hail.022"] = {
+		"Ciao. Rispondi pure urlando: quassù il vento si porta via metà di ogni parola.",
+		"Saluti! Più forte: la brezza su questa rupe ruba la fine delle frasi.",
+	},
+	["thb.greet.w27.hail.023"] = {
+		"Saluti. Ho fatto un cenno a sei totem venendo qui: è bello farlo con qualcuno che risponde.",
+		"Salute. Dopo tanti volti intagliati, uno vivo. Ciao.",
+		"Ciao. Ho salutato pali intagliati lungo tutta la strada; nessuno prima di te aveva risposto.",
+	},
+	["thb.jest.w27.jest.001"] = {
+		"I tauren si siedono per pensare, si alzano per parlare e se ne vanno prima che tu abbia risposto. Sulla rupe una conversazione è una partita lunga.",
+		"Una chiacchierata con un tauren ha tre parti: il silenzio, la frase, e il silenzio dopo. Io continuo a interrompere la prima.",
+		"Mai finire una frase al posto di un tauren. Aspetterà, educatamente, finché non avrai finito la sua e anche la tua.",
+	},
+	["thb.jest.w27.jest.002"] = {
+		"Ho chiesto la strada a un Bluffwatcher. Una lunga pausa, un dito puntato, e non mi sono mai {g:sentito|sentita} meno {g:perso|persa} in vita mia.",
+		"I Bluffwatcher danno indicazioni con una parola e un dito. È la cosa più efficiente di tutto Kalimdor.",
+		"Chiedi la via a un Bluffwatcher e ottieni un'occhiata, un dito teso e un grugnito. Eppure è sempre giusta.",
+	},
+	["thb.jest.w27.jest.003"] = {
+		"Perché i tauren costruiscono così in alto? Così, quando un goblin fa un prezzo, possono guardarlo dall'alto in basso.",
+		"Una volta la Venture Company ha offerto di comprare un pianoro, giura un mandriano. I tauren stanno ancora decidendo se rispondere.",
+		"Un goblin ha provato a vendere un ascensore ai tauren. Loro gli hanno indicato il loro e hanno continuato a masticare.",
+	},
+	["thb.jest.w27.jest.004"] = {
+		"Una tenda non ha una porta da sbattere. In questa città i litigi se ne vanno a passo pesante e tengono il broncio su un'altra altura.",
+		"Da una tenda tauren non puoi uscire sbattendo la porta. Puoi solo scostare un lembo, molto {g:arrabbiato|arrabbiata}.",
+		"Le liti tra tauren finiscono con qualcuno che si trasferisce su un'altra altura. È tutto molto pacifico, e richiede giorni.",
+	},
+	["thb.jest.w27.jest.005"] = {
+		"I tauren continuano a offrirmi stufato. Io continuo a spiegare. Loro continuano a offrire. Credo sia una gara di gentilezza, e la sto perdendo.",
+		"Dire a un tauren che non hai bisogno di mangiare è come dire alla pianura che non le serve l'erba. Annuisce, poi porta una ciotola più grande.",
+	},
+	["thb.jest.w27.jest.006"] = {
+		"A Thunder Bluff tutto è costruito su misura di tauren, pazienza compresa. La mia ci sta in un angolino.",
+		"Qui le sedie sono da tauren, le ciotole sono da tauren, e anche la pazienza. Io resto indietro su tutte e tre.",
+		"Mi sono {g:seduto|seduta} su una sedia da tauren e i piedi non toccavano terra. Da allora sto ripensando al mio posto nel mondo.",
+	},
+	["thb.jest.w27.jest.007"] = {
+		"I kodo giù nella pianura mangiano tutto il giorno, camminano piano piano e nessuno dice mai loro di sbrigarsi. Comincio a invidiare i kodo.",
+		"Un kodo non è mai arrivato in ritardo. E non è mai arrivato puntuale. Semplicemente arriva.",
+		"L'intera filosofia del kodo: mangia, cammina, mangia. Ho conosciuto saggi con meno da mostrare per la loro.",
+	},
+	["thb.memory_return.w27.back.001"] = {
+		"La vista può aspettare. La prima cosa che torna è un bottone d'osso su un lembo di tenda, che batte contro il palo. L'avevo dimenticato finché non ha battuto.",
+		"La città mi ritorna prima coi suoi piccoli rumori che con tutto il resto: un bottone che picchia su un palo, un coperchio, qualcuno che macina farina.",
+		"Prima che io abbia guardato davvero qualcosa, le orecchie hanno già fatto il giro: un mestolo sul bordo di una pentola, una corda che ticchetta su un palo, le voci basse di gente che non grida mai.",
+	},
+	["thb.memory_return.w27.back.002"] = {
+		"passa davanti al punto dove un tempo doveva fermarsi a chiedere la strada, e non rallenta nemmeno.",
+		"prende la svolta per la banca senza degnare d'un'occhiata i totem che un tempo servivano da segnavia.",
+		"prende apposta la strada più lunga per la banca, passando accanto ai fuochi, come può fare solo chi conosce quella corta.",
+	},
+	["thb.memory_return.w27.back.003"] = {
+		"Più di un mese lontano, e il vitello che seguiva sempre chi porta l'acqua ora ha un otre tutto suo. Piccolo, ma lo porta.",
+		"Oltre un mese via, e uno dei vitelli che ricordo è cresciuto abbastanza da governare i propri zoccoli. Non inciampa più sulle assi. Quasi mi dispiace.",
+	},
+	["thb.memory_return.w27.back.004"] = {
+		"Una settimana lontano, e la coperta sul telaio vicino al sentiero è cresciuta più o meno di un palmo. Ormai misuro le mie assenze così.",
+		"Sette giorni via. La coperta sul telaio accanto al sentiero è più lunga di un dito. Al telaio nessuno ha alzato gli occhi; dubito che qualcuno abbia notato la mia assenza.",
+		"Una settimana, più o meno. Stesso telaio, stessa coperta, tre fasce d'ocra in più. È tutta la notizia, e scopro che non ne volevo una di più.",
+	},
+	["thb.memory_return.w27.back.005"] = {
+		"L'ultima volta me ne sono {g:andato|andata} senza la forza di voltarmi. Ora guardo per bene: la stessa gente tranquilla, lo stesso lavoro lento. Aiuta più di quanto dovrebbe.",
+		"La visita scorsa è finita male, e mi aspettavo quasi che la città se lo portasse addosso. Invece no. Qui niente serba rancore al posto mio.",
+		"Quell'ultima visita mi è rimasta dentro come un sasso nello stivale. La città, per parte sua, l'ha già scrollato via.",
+	},
+	["thb.memory_return.w27.back.006"] = {
+		"si concede un attimo d'immobilità, come aspettandosi che la città dica qualcosa sull'ultima volta, e riparte quando la città tace.",
+		"si muove più adagio del solito, misurando il posto contro un brutto ricordo, e scopre che il ricordo è il più piccolo dei due.",
+		"entra in silenzio, con l'aria di chi viene a saldare un vecchio conto, e scopre che qui nessuno lo teneva.",
+	},
+	["thb.memory_return.w27.back.007"] = {
+		"Non si è spostato niente? Bene. Mi seccherebbe dover reimparare i ponti.",
+		"Sono {g:tornato|tornata}, e nessuno si stupisce. Lo prendo per un benvenuto.",
+		"State pure comodi, tutti. La strada la conosco.",
+	},
+	["thb.memory_return.w27.back.008"] = {
+		"Visita dopo visita ho imparato a rallentare appena arrivo, senza che nessuno me lo dica. I piedi cambiano passo prima che lo decida io.",
+		"Un tempo arrivavo parlando in fretta e ripartivo parlando adagio. Ora vado adagio fin da subito. La città mi ha addestrato, e le lezioni non le ho sentite.",
+		"Dopo tante visite, non serve più che me lo ricordino: qui si cammina al passo della persona più anziana sul sentiero.",
+	},
+	["thb.memory_return.w27.back.009"] = {
+		"riceve un cenno da un anziano su una panca, lo stesso piccolo cenno dell'ultima volta, senza alcun segno di sorpresa.",
+		"si vede salutare da un tauren dal muso bianco con un solo chinare del capo, come se si fosse {g:allontanato|allontanata} solo per un momento.",
+		"si guadagna un'occhiata breve, per niente stupita, da chi rammenda un cesto: lo sguardo che si rivolge a un vicino di ritorno dalla fonte.",
+	},
+	["thb.memory_return.w27.back.010"] = {
+		"Un paio di settimane lontano, e dove ricordavo terra nuda ora c'è una tenda. Le pelli sono ancora chiare: non hanno avuto il tempo di scurirsi al fumo.",
+		"Settimane via, e una tenda che conoscevo è stata smontata e rimontata qualche passo più in là. Nessuno sembra considerarla una notizia.",
+	},
+	["thb.memory_return.w27.back.011"] = {
+		"Queste assi riconoscono il mio passo prima che i miei occhi riconoscano loro. Qualunque cosa io sia là fuori, qui appartengo al fuoco come ogni altro shu'halo.",
+		"Prima di tutto mi raggiunge l'odore dei nostri fuochi. Nel mondo sono di passaggio; qui la Madre Terra mi conta fra i suoi.",
+		"Fra la mia gente. Nessuno mi chiede da dove arrivo; mi chiedono se ho mangiato. È il nostro modo di dire bentornato.",
+	},
+	["thb.memory_return.w27.back.012"] = {
+		"Ogni volta che torno, la città dei nostri alleati sembra un po' meno presa in prestito. I cenni dei Bluffwatcher hanno perso la loro prudenza.",
+		"Una città alleata, e mi trattano da ospite di un alleato: niente cerimonie, niente sospetti, un posto lasciato libero accanto al fuoco. L'Orda ha fatto bene a schierarsi con questa gente.",
+	},
+	["thb.memory_return.w27.back.013"] = {
+		"saluta con un cenno tre volti di fila prima di arrivare alla banca, e riceve indietro tre cenni, ciascuno un po' più lento del precedente.",
+		"si accoda a un portatore d'acqua incrociato una dozzina di volte, che fa spazio senza voltarsi.",
+		"risponde al saluto di un mercante senza fermarsi, uno scambio levigato dall'abitudine da entrambe le parti.",
+	},
+	["thb.memory_return.w27.back.014"] = {
+		"Ci sono {g:stato|stata} abbastanza volte da avere delle opinioni. Il secondo fuoco a sinistra è il migliore. Me lo tengo per me.",
+		"Abbastanza visite da avere una panca preferita, un cuoco preferito e un'asse di cui non mi fido. È quasi una cittadinanza.",
+		"Ormai so quale cuoco riempie la ciotola senza che glielo chieda e quale aspetta che lo chieda due volte. Sono cose che si guadagnano.",
+	},
+	["thb.memory_return.w27.back.015"] = {
+		"Bello vedere che il posto non è caduto giù dalla rupe mentre non c'ero.",
+		"Stesse facce, stesso passo. Mi mancava più di quanto credessi.",
+	},
+	["thb.memory_return.w27.back.016"] = {
+		"Sono {g:tornato|tornata} apposta, per mettere sopra l'ultimo ricordo di questo posto uno migliore. Funziona già: accanto al fuoco qualcuno canticchia.",
+		"Questa città, l'ultima volta, l'ho lasciata male. Vorrei portarne via un ricordo più quieto, e intendo restare finché non l'avrò.",
+	},
+	["thb.memory_return.w27.back.017"] = {
+		"ha bisogno di un momento, dopo settimane lontano, per riabituarsi alle misure di ogni cosa: le soglie, le ciotole, quella cortesia lenta ed enorme.",
+		"si blocca davanti al primo tauren che passa: in un paio di settimane aveva dimenticato quanto spazio occupino.",
+		"si ricorda, dopo settimane altrove, come un tauren gira intorno a chi è più piccolo: largo, senza fretta, attento come un pastore intorno a un agnello.",
+	},
+	["thb.memory_return.w27.back.018"] = {
+		"La città non mi chiede mai dove sono {g:stato|stata}. Continua semplicemente a fare quello che faceva, e mi fa posto.",
+		"Qui nessuno tiene il conto di chi va e chi viene. Rientro nel mezzo delle cose come se fossi solo {g:andato|andata} a prendere l'acqua.",
+	},
+	["thb.memory_return.w27.back.019"] = {
+		"Più di un mese lontano. L'anziano che sedeva sempre accanto al secondo fuoco non c'è. Non chiedo. Quassù ho imparato che anche non chiedere è una cortesia.",
+		"Un mese via, e un posto accanto al fuoco che ricordo sempre occupato ora è vuoto. Qualcuno ci ha lasciato sopra una coperta piegata. Non la tocco.",
+	},
+	["thb.memory_return.w27.back.020"] = {
+		"tocca passando lo stesso palo consumato, per un'abitudine che non saprebbe dire quando ha preso.",
+		"passa sopra la radice che sporge sul sentiero senza abbassare lo sguardo, come si fa con una soglia attraversata molte volte.",
+	},
+	["thb.npc_meet.w27.meet.001"] = {
+		"Prima ancora della richiesta, mi viene detto che posso rifiutare. Detto subito, e chiaro, perché un rifiuto più tardi non mi costi niente.",
+		"La domanda si apre lasciando una porta socchiusa: anche no è una risposta, e verrà accolta senza offesa. Solo dopo si arriva al punto.",
+		"Ho il permesso di dire di no prima ancora di sapere a cosa dovrei dire di sì. Così, dire di no diventa molto più difficile.",
+	},
+	["thb.npc_meet.w27.meet.002"] = {
+		"osserva un dito enorme tracciare qualcosa nella polvere, fermarsi a guardarlo, poi un palmo cancellarlo del tutto: la spiegazione, a quanto pare, verrà a parole.",
+		"vede un disegno nascere nella terra fra loro due, studiato a lungo e spazzato via a metà, come se la richiesta fosse più facile da dire che da mostrare.",
+	},
+	["thb.npc_meet.w27.meet.003"] = {
+		"Dilla come viene. Non mi serve in ordine, mi basta che sia vera.",
+		"Comincia da dove comincia per te. I pezzi li metto in fila io.",
+		"{other}, è una cosa che chiederesti a un amico? Allora chiedimela così.",
+	},
+	["thb.npc_meet.w27.meet.004"] = {
+		"nota che la richiesta non comincia finché un paio di vitelli di passaggio non sono ben lontani, fuori portata d'orecchio.",
+		"regge una pausa mentre un gruppetto chiacchierone attraversa le assi e se ne va; solo allora la voce si abbassa e la domanda comincia.",
+		"si accorge che la richiesta aspetta il passaggio di un Bluffwatcher di ronda, e poi riprende a mezza voce.",
+	},
+	["thb.npc_meet.w27.meet.005"] = {
+		"La richiesta arriva con tutta la sua storia: a chi è stata fatta per prima, chi ha detto no, chi ha detto sì e poi niente. Quando arriva il mio turno, conosco tutti i personaggi.",
+		"Prima, il resoconto completo di tutti quelli a cui è già stata chiesta. Io sto più o meno in fondo a una lunga fila, e sono {g:grato|grata} che nessuno l'abbia accorciata.",
+	},
+	["thb.npc_meet.w27.meet.006"] = {
+		"Prima di voltarsi verso di me, finisce il nodo che ha fra le mani. Una cosa fatta a metà, pare, non si lascia per una non ancora cominciata.",
+		"Un ultimo punto, chiuso e tagliato coi denti, e poi tutta l'attenzione. Qualunque cosa mi verrà chiesta, l'avrò per intero.",
+	},
+	["thb.npc_meet.w27.meet.007"] = {
+		"deve nominare ad alta voce ogni cosa che lascia, e sente ripetere ogni nome prima che finisca nel baule.",
+		"elenca il deposito pezzo per pezzo, come richiesto, e ogni parola torna indietro ripetuta piano, come una lezione imparata a memoria.",
+		"deve dire cosa c'è nel fagotto, tutto quanto, mentre al banco si ascolta a occhi socchiusi, affidandolo alla memoria invece che alla pagina.",
+	},
+	["thb.npc_meet.w27.meet.008"] = {
+		"Un vitello va a prendere i bauli sul retro, e per due volte viene rimandato indietro a riportarli camminando. I miei risparmi viaggiano al passo giusto, o non viaggiano affatto.",
+		"Al giovane aiutante che porta i bauli viene detto, con molta dolcezza, che in banca non si corre. Approvo. Se corresse con le mie monete, mi preoccuperei.",
+	},
+	["thb.npc_meet.w27.meet.009"] = {
+		"Incartalo come preferisci. Farò finta che l'avrei fatto anch'io così bene.",
+		"È tutto. No, aspetta. Sì, è tutto.",
+		"{other}, se dimentico cosa ho lasciato, me lo ricorderai con garbo?",
+	},
+	["thb.npc_meet.w27.meet.010"] = {
+		"Al banco non mi è mai stato chiesto a cosa serva qualcosa. Alcune delle cose che lascio non saprei spiegarle, e finiscono nel baule lo stesso.",
+		"Nessuna domanda sul sasso strano o sulla lettera senza nome. La discrezione, quassù, ha esattamente la faccia della pazienza.",
+	},
+	["thb.npc_meet.w27.meet.011"] = {
+		"aspetta dietro un tauren che deposita una sola piuma: avvolta, scritta nel registro e riposta con la stessa cura di un sacco di monete.",
+		"sta in una breve fila davanti alla banca dove nessuno sbuffa, nessuno si sporge, e chi è davanti si prende tutto il tempo che serve.",
+	},
+	["thb.npc_meet.w27.meet.012"] = {
+		"vede le sue cose avvolte in pelle unta contro l'umido prima di finire nel baule, gli angoli ripiegati come quelli di una lettera.",
+		"vede ogni oggetto strofinato con un panno appena unto e avvolto stretto, perché niente, dentro quel baule, conosca mai l'umido.",
+	},
+	["thb.npc_meet.w27.meet.013"] = {
+		"si fa indietro mentre una viverna si posa sul trespolo in un turbine d'ali, e chi custodisce il posatoio afferra la redine al volo senza smettere di parlare.",
+		"sobbalza al battere d'ali alle sue spalle; dal posatoio si allunga soltanto una mano, che afferra una cinghia penzolante, e il discorso continua.",
+		"aspetta mentre una bestia appena arrivata viene fatta scendere dal trespolo, strigliata con un mazzo di paglia e abbeverata prima di qualunque saluto.",
+	},
+	["thb.npc_meet.w27.meet.014"] = {
+		"Chi custodisce le viverne porta un secchio di carne cruda con la stessa facilità di un borsello, e la distribuisce a turno, la bestia più grossa per ultima. Le viverne conoscono l'ordine meglio di me.",
+		"Ora del pasto al posatoio: ogni bestia ha la sua parte a turno, e la più ingorda aspetta più di tutte. C'è una lezione, e l'ingorda non la sta imparando.",
+		"Il secchio fa il giro in un ordine fisso, e nessuna bestia allunga il muso fuori turno. Ho visto taverne con maniere peggiori.",
+	},
+	["thb.npc_meet.w27.meet.015"] = {
+		"Aspetto che quella finisca di mangiare. So bene che non ci si mette fra qualcuno e il suo pasto.",
+		"Quella continua a fissarmi. Ha fame, o è solo curiosa?",
+	},
+	["thb.npc_meet.w27.meet.016"] = {
+		"Il posatoio sa di selvatico, di paglia vecchia e di qualcosa di aspro che preferisco non nominare. Chi lo custodisce non ci fa più caso, e le bestie, sospetto, non sentono altro.",
+		"Paglia, selvatico e carne cruda: un odore a cui ci si potrebbe appoggiare. In mezzo, chi custodisce le viverne sta tranquillo come in un prato.",
+	},
+	["thb.npc_meet.w27.meet.017"] = {
+		"riceve una striscia di carne secca e impara come tenerla, palmo piatto e dita unite; la viverna la prende con una delicatezza sorprendente.",
+		"porge un pezzetto di carne sul palmo aperto, come viene mostrato, e se lo vede portar via così piano che i denti quasi non si sentono.",
+		"segue un cenno e offre alla bestia più vicina un boccone, piatto sul palmo; la viverna studia prima chi lo offre, poi il boccone, e accetta entrambi.",
+	},
+	["thb.npc_meet.w27.meet.018"] = {
+		"si sente chiedere, prima della lezione, di insegnare a sua volta una cosa piccola, qualunque, e trova lo stesso ascolto grave che riceverà dopo.",
+		"scopre che la lezione comincia al contrario: prima bisogna mostrare qualcosa, la cosa che si sa fare meglio, e dall'altra parte si guarda senza una parola.",
+		"insegna a fatica un nodo, come richiesto, proprio all'insegnante; solo dopo arriva la lezione vera.",
+	},
+	["thb.npc_meet.w27.meet.019"] = {
+		"La lezione si è interrotta mentre ne volevo ancora. Per ora basta, a quanto pare. Credo che il segreto sia tutto lì.",
+		"Interrotta a metà, proprio quando andava bene. Il resto un'altra volta. Andarsene con la voglia di continuare, sembra dirmi, è il modo perché resti.",
+	},
+	["thb.npc_meet.w27.meet.020"] = {
+		"Niente sconti, per favore. Con calma quanto vuoi, ma senza sconti.",
+		"Dimmelo una volta. Se me lo devi ripetere, la colpa è mia, non tua.",
+		"{other}, sono qui per farmi correggere. Non risparmiarmi le piccole cose.",
+	},
+	["thb.npc_meet.w27.meet.021"] = {
+		"aspetta il turno dietro un altro allievo, e si sente dire sottovoce di guardare gli errori, non chi insegna.",
+		"deve prima assistere alla lezione di qualcun altro, e alla fine sa indicare ogni sbaglio prima di chi insegna.",
+	},
+	["thb.npc_meet.w27.meet.022"] = {
+		"riceve un sasso di fiume levigato, da posare sulla stuoia che preferisce; il sasso, a quanto pare, è la prenotazione.",
+		"riceve un sassolino dipinto e l'indicazione di lasciarlo su una stuoia per tenerla. Nessuno, pare, si sognerebbe di spostarlo.",
+		"prende il segno che la locanda offre, un ciottolo con una macchia d'ocra, e ne vede altri tre già posati su stuoie vicine.",
+	},
+	["thb.npc_meet.w27.meet.023"] = {
+		"Una sola domanda: mi alzo presto o tardi? Mi sistemano dalla parte di chi si alza presto, e non so se sia un complimento.",
+		"Gli ospiti vengono divisi secondo l'ora in cui si alzano: chi si alza presto vicino all'ingresso, chi dorme a lungo in fondo. Ho detto tardi. Mi hanno messo all'ingresso lo stesso.",
+	},
+	["thb.npc_meet.w27.meet.024"] = {
+		"C'è un angolo dove nessuno sta raccontando una storia? Solo per un po'.",
+		"Un posto dove sedermi con la schiena contro qualcosa di robusto. Non chiedo altro.",
+	},
+	["thb.npc_meet.w27.meet.025"] = {
+		"riceve ogni pezzo solo dopo che è stato pulito con un ritaglio di pelle morbida, sopra e sotto, come se la polvere fosse una scortesia verso chi compra.",
+		"osserva un grosso pollice passare su ogni fibbia e ogni fermaglio prima di porgerli, a levigare una sbavatura che nessun altro avrebbe sentito.",
+		"riceve la merce un pezzo dopo l'altro, ognuno rigirato fra le mani di chi vende e guardato un'ultima volta, nel caso fosse sfuggito qualcosa.",
+	},
+	["thb.npc_meet.w27.meet.026"] = {
+		"Ne ho chiesti due. Me ne è stato venduto uno, con l'invito a tornare quando sarà consumato. Nessuno mi aveva mai dissuaso dallo spendere con tanta gentilezza.",
+		"Uno basta finché non l'hai usato, mi dicono, e il secondo cordino cerato torna nel cesto. Strano modo di tenere un banco. Buono, però.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.001"] = {
+		"Questa è irrequieta dall'ultimo atterraggio. Un volo lungo la calmerebbe. Ti interessa?",
+		"Prendi quella tranquilla a sinistra. Anche quella a destra è tranquilla, finché non lo è più.",
+		"Strigliate, abbeverate e sgridate. Scegli.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.002"] = {
+		"Non fissarle. Lo prendono per una domanda, e rispondono da maleducate.",
+		"Mettiti dove la bestia ti vede. Una viverna detesta le sorprese più di quanto detesti i passeggeri.",
+		"Parlale, se vuoi. Non risponderà, ma ascolta meglio di tanti cavalieri.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.003"] = {
+		"Curo queste bestie da anni. Di ogni cicatrice che hanno conosco la storia.",
+		"Riconoscono il posatoio dall'odore. Riportale qui tutte intere, e cerca di tornarci così anche tu.",
+		"Ogni bestia qui ha portato più viaggiatori di quanti potrei contarne. Con garbo, adesso: sono vecchie amiche.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.004"] = {
+		"Gli ascensori sono lenti e le bestie veloci. Io so cosa sceglierei, ma il mio parere non è imparziale.",
+		"Pronti? La via per scendere è lunga con le corde e breve con le ali.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.005"] = {
+		"Il posatoio vola per l'Orda, e tu sei dell'Orda. Quassù non chiediamo altro.",
+		"Ogni bestia di questo posatoio serve le strade dell'Orda. Sali: sei uno dei motivi per cui volano.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.001"] = {
+		"Va' bene. Tieniti al centro dei ponti, e lascia passare chi ha fretta.",
+		"Cammina in pace, e cedi il passo a chi porta acqua. La salita più lunga l'ha fatta lui.",
+		"Buona strada. Se laggiù un kodo ti sbarra il passo, aspetta. Discutere con un kodo non è mai servito.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.002"] = {
+		"Vai pure. Io resto qui, come stavo prima che arrivassi e come starò molto dopo.",
+		"Addio. Se qualcuno chiede, ti ho aiutato moltissimo.",
+		"Buon cammino. Questo posto non si è mai spostato, e nemmeno io.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.003"] = {
+		"Che gli antenati camminino al tuo fianco, e che là fuori tu non abbia mai bisogno di un Bluffwatcher.",
+		"Porta con te la pace di questa città. Portala con cura: non è costata poco.",
+		"Le alture ti aspetteranno. Va', e torna così come te ne vai.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.004"] = {
+		"Occhio ai quilboar nella pianura, e agli gnoll vicino agli scavi della Venture Company. Per il resto, va' in pace.",
+		"Giù nella pianura i quilboar si sono fatti sfacciati, ultimamente. Tieni d'occhio l'erba alta.",
+		"Va' con prudenza. Gli gnoll di Mulgore rubano tutto ciò che resta incustodito, consigli compresi.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.005"] = {
+		"Cammina bene. Orgrimmar e Thunder Bluff sono un solo fuoco con due focolari, dicono gli anziani.",
+		"Addio, e porta il nostro saluto alla città del Capoguerra, se la tua strada passa di là.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.006"] = {
+		"Pace sulla tua strada.",
+		"Va' piano. Lascia la città in ordine come l'hai trovata.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.001"] = {
+		"Banca e casa d'aste stanno entrambe sull'altura centrale, a due passi dalla locanda. Segui le voci dei mercanti.",
+		"La banca? Altura centrale. Cerca la gente che conta due volte.",
+		"Banchieri e banditori stanno sull'altura centrale, abbastanza vicino alla locanda perché nessuna borsa faccia troppa strada.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.002"] = {
+		"Druidi e anziani stanno su Elder Rise. Laggiù parla piano: i vecchi sentono tutto e perdonano adagio.",
+		"Su Elder Rise insegnano i druidi. Lì c'è anche la tenda di Magatha Grimtotem, perciò bada alle buone maniere.",
+		"Per gli anziani, passa su Elder Rise. Portati la pazienza: lassù non si risponde mai in fretta.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.003"] = {
+		"Gli sciamani stanno su Spirit Rise. Lì ci sono anche i Reietti che addestrano sacerdoti e maghi: educati, anche se di poche parole.",
+		"Spirit Rise per sciamani, sacerdoti e maghi. Sotto ci sono i Pools of Vision, se hai a che fare col silenzio.",
+		"La grotta sotto Spirit Rise custodisce i Pools of Vision. Scendi in punta di piedi: l'acqua laggiù non ama il rumore, o così dicono gli sciamani.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.004"] = {
+		"Cacciatori e guerrieri si esercitano su Hunter Rise. Lo senti molto prima di vederlo.",
+		"Cuoio, pelli e chi insegna la caccia: Hunter Rise. Segui il rumore dei mazzuoli sul cuoio.",
+		"Hunter Rise, per chi addestra cacciatori e guerrieri. Occhio ai bersagli d'allenamento: nessun altro ci bada.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.005"] = {
+		"Il maestro delle viverne tiene il posatoio sull'altura centrale. Alza gli occhi: le bestie non passano inosservate.",
+		"La grande tenda di Cairne è sull'altura centrale. La gente ci entra con delle domande e ne esce più silenziosa.",
+		"Vuoi volare? Chiedi al maestro delle viverne, al posatoio sull'altura centrale. Quando ti avvicini, te lo diranno le bestie.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.006"] = {
+		"Gli ascensori per Mulgore partono dal bordo dell'altura centrale. Sali, reggiti, e lascia che le corde facciano il resto.",
+		"Giù in pianura? Prendi gli ascensori. Stai al centro e tieni le mani dentro.",
+		"Per Mulgore, gli ascensori. Aspetta che la piattaforma si assesti prima di scendere: chi ha fretta lo impara a sue spese.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.007"] = {
+		"Qualunque cosa cerchi, sta su un'altura, e l'altura sta oltre un ponte. La mappa è tutta qui.",
+		"Scegli un'altura e cammina. Se è quella sbagliata, il panorama ripaga comunque la camminata.",
+	},
+	["thb.npcd_guard_open.w27.gopen.001"] = {
+		"Va' dove vuoi. Ti chiedo solo di camminare come un ospite.",
+		"La città ti è aperta. Fa' in modo che resti così, senza darci motivo di chiuderla.",
+		"Pensa ai tuoi affari. Se ti guardo, è solo perché guardare è il mio mestiere.",
+	},
+	["thb.npcd_guard_open.w27.gopen.002"] = {
+		"Sto di guardia qui da così tanto che ho dato un nome ai corvi. Il tuo invece non lo so. Che ti serve?",
+		"Chiedi pure. Sto qui da tanto che anche gli uccelli hanno cominciato a farmi domande.",
+		"Parla chiaro, per favore. L'ultimo viandante che ha borbottato l'ho mandato sull'altura sbagliata.",
+	},
+	["thb.npcd_guard_open.w27.gopen.003"] = {
+		"Cairne chiede ai Bluffwatcher di custodire la sua pace a mano aperta. La mia, vedi, è aperta.",
+		"L'Alto Capo vuole che ogni ospite sia trattato da ospite. Tu bada a restarlo.",
+		"La pace su queste alture è costata cara. Un Bluffwatcher la protegge con garbo, finché il garbo basta.",
+	},
+	["thb.npcd_guard_open.w27.gopen.004"] = {
+		"Un attimo, mi si è allentata una cinghia. Ecco. Allora, cosa posso fare per te?",
+		"Un momento. Questo spallaccio fa di testa sua. Bene, ti ascolto.",
+		"Scusa, la fibbia, sempre lei. Un guerriero regge la carica dei centauri e poi perde contro una fibbia. Dimmi.",
+	},
+	["thb.npcd_guard_open.w27.gopen.005"] = {
+		"Hai sugli stivali la polvere della pianura. Battili prima di entrare da qualche parte: gli anziani ci fanno caso.",
+		"A quel palo c'è un otre appeso per chi ne ha bisogno. Bevi, poi chiedi.",
+		"Se ti serve, siediti un momento sul gradino. A Thunder Bluff nessuno ha fretta.",
+	},
+	["thb.npcd_guard_open.w27.gopen.006"] = {
+		"Una faccia in più per il mio conto. Nessuno mi chiede mai di vederlo, ma lo tengo lo stesso.",
+		"Conto chiunque passi da questo posto. Con te il numero viene bello tondo. Va' in pace.",
+		"Una tacca anche per te, allora. La prossima volta ti riconoscerò, il che è più di quanto tocchi a molti.",
+	},
+	["thb.npcd_guard_open.w27.gopen.007"] = {
+		"I colori dell'Orda. Allora questa città ti conta fra gli alleati, per parola dello stesso Alto Capo.",
+		"Porti i colori dell'Orda. L'Alto Capo ha dato la sua parola al Capoguerra, e io quella parola la mantengo.",
+		"Sei dell'Orda. Thunder Bluff ricorda chi venne quando i centauri ci davano la caccia per le Barrens.",
+	},
+	["thb.npcd_guard_open.w27.gopen.008"] = {
+		"Se un vitellino ti chiede di toccare l'equipaggiamento, lascialo fare. Lo chiedono a me ogni giorno, e ho smesso di dire di no.",
+		"Occhio ai piccoli che corrono: si sono inventati un gioco, schivare gli ospiti. E stai perdendo, sia chiaro.",
+		"Ti avverto: i bambini di qui fanno a gara a chi spaventa più passanti. Non dargli il punto.",
+	},
+	["thb.npcd_guard_open.w27.gopen.009"] = {
+		"Di' cosa ti serve. Ti indico la strada, o chiamo chi la sa.",
+		"Chiedi. Se non lo so io, lo saprà la guardia oltre il ponte.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.001"] = {
+		"Tieni, avvolto in una foglia e ancora caldo. Mangialo sul primo ponte, non sull'ultimo.",
+		"Prendi questo pane. Se non lo vuoi tu, lo vorrà qualcuno che incontri.",
+		"Un tozzo di pane per la strada. No, non è carità: è la fine della pagnotta e non la spreco.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.002"] = {
+		"Vai pure. Piegherò la tua coperta e farò finta che tu non l'abbia mai lasciata in quello stato.",
+		"Arrivederci. Al prossimo ospite dirò che non hai fatto rumore, vero o no che sia.",
+		"Ti direi di tornare presto, ma tornerai quando sarai {g:stanco|stanca}, e lo sarai.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.003"] = {
+		"Cammina con garbo sulla terra, e che la terra abbia garbo con te.",
+		"Va' in pace. L'ospite che parte è un ospite che la tenda aspetta: è l'usanza antica, dicono gli anziani.",
+		"Che sulla tua strada ci sia acqua, e alla fine un fuoco.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.004"] = {
+		"Ti tengo l'angolo vicino al palo. Nessuno protesterà: dirò che è mio.",
+		"Il tuo posto resterà qui. Probabilmente con qualcuno sopra, ma lo sposto io.",
+		"Se torni tardi, scavalca chi dorme e vieni a cercarmi. Una coperta in più c'è sempre.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.005"] = {
+		"Occhio al gradino uscendo. Tutti ci fanno caso entrando e se ne scordano andando via.",
+		"Abbassa la testa al lembo. Chissà perché, uscendo è più basso.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.006"] = {
+		"Torna con delle storie. Le rivendo al prossimo ospite, con gli interessi.",
+		"Portami notizie da dove andrai a finire. Le chiacchiere tengono acceso questo fuoco quanto la legna.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.001"] = {
+		"Il plainstrider di qualcuno è salito da solo con l'ascensore e se n'è andato come se avesse da fare. Nessuno l'ha ancora reclamato.",
+		"Sull'altura centrale gira un plainstrider senza padrone che si mangia i cesti. Se è tuo, sbrigati.",
+		"Con l'ascensore è salito un plainstrider senza cavaliere e senza vergogna. I Bluffwatcher fanno finta di non vederlo.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.002"] = {
+		"Uno degli sciamani è risalito dai Pools of Vision e non ha detto una parola. È andato dritto a dormire. Ognuno ha la sua teoria.",
+		"Notizie da Spirit Rise: l'acqua dei Pools of Vision si è increspata senza nessuno vicino. Gli sciamani dicono che lo fa. Tutti gli altri dicono di no.",
+		"Una giovane sciamana è rimasta così a lungo giù nei Pools of Vision che gli anziani hanno mandato qualcuno a prenderla. Lei giurava di essere scesa da un attimo.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.003"] = {
+		"Gli speziali Reietti di Spirit Rise hanno chiesto altri vasetti. Nessuno chiede a cosa servano. Tutti se lo domandano.",
+		"Uno dei maestri Reietti mi ha comprato una coperta. Non ho chiesto perché. Da allora non smetto di chiedermelo.",
+		"È entrato un Reietto, è rimasto un'ora accanto al fuoco, ha ringraziato e se n'è andato. Il miglior ospite della settimana.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.004"] = {
+		"Su Elder Rise si brontola. Ad alcuni Grimtotem non piace quanti ospiti l'Alto Capo lasci salire con gli ascensori. Loro brontolano; Cairne ascolta.",
+		"All'ultimo raduno i Grimtotem se ne sono stati per conto loro. Nessuno dice perché. Tutti l'hanno notato.",
+		"Gli anziani hanno discusso a lungo di qualcosa, su Elder Rise. Lo so solo perché i druidi sono scesi affamati.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.005"] = {
+		"I cacciatori hanno riportato un elmo della Venture Company trovato nell'erba. Adesso è appeso accanto al fuoco. Non chiedermi perché.",
+		"Altro baccano dagli scavi della Venture Company sulle colline, dicono i cacciatori. Come una bestia con una tosse che non passa.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.006"] = {
+		"Giù vicino agli ascensori è nato un piccolo di kodo. Mezza città è andata a vederlo. Alla madre la compagnia non è piaciuta.",
+		"I mandriani dicono che i kodo sono inquieti, in pianura. I mandriani lo dicono sempre: è il loro modo di attaccare discorso.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.001"] = {
+		"Siediti dove le coperte sono piegate: piegate vuol dire libere. Quelle ammucchiate sono il pisolino di qualcuno.",
+		"Trova una pelle che non sia di nessuno e falla tua. Quelle occupate le riconosci dal russare.",
+		"Vieni, siediti. Le coperte vicino al palo centrale sono le più calde, e nessuno le ha prese.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.002"] = {
+		"Arrivi proprio mentre il pane esce dalle pietre. Lo chiamerei fortuna, se non uscisse di continuo.",
+		"Il pane è caldo. Lo è sempre: inforno quando sono in ansia, e chi tiene una locanda è sempre un po' in ansia.",
+		"Sulla pietra piatta accanto al fuoco c'è del pane. Prendine un pezzo prima che arrivino i cacciatori e si portino via anche la pietra.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.003"] = {
+		"Posa lo zaino. Sotto questo tetto non si porta via niente, a parte i pensieri, se li lasci andare.",
+		"Lascia la tua roba accanto al lembo d'ingresso, e con lei la strada. Qui sei solo un ospite.",
+		"Metti giù il peso. Lo zaino, l'armatura, e quant'altro ti trascini dietro. Dei primi due mi occupo io.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.004"] = {
+		"Scusa le mani, sono piene di filo. Siediti, arrivo appena finisco questa fila.",
+		"Occhio al telaio: è più vecchio di me e bisbetico il doppio. Entra, entra.",
+		"Sto tessendo una coperta per il prossimo ospite che arriva intirizzito. Siediti, e magari finisce a te.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.005"] = {
+		"Non dimentico mai una faccia. I nomi sì, di continuo. Dimmi il tuo e facciamo finta che lo sapessi.",
+		"Ti conosco. O conosco i tuoi stivali. Siediti, e uno dei due si ricorderà il resto.",
+		"Siediti, siediti. Se ti ho già servito, scusa per lo stufato dell'altra volta. Se no, scusa per questo.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.006"] = {
+		"Chi arriva al fuoco mangia prima e risponde dopo. Così mia madre teneva questa tenda, e così la tengo io.",
+		"Siediti accanto al fuoco. I vecchi mandriani dicevano che chi lo divide non resta estraneo a lungo.",
+		"Il fuoco è acceso per te. Gli anziani insegnano che l'ospite è un dono; io insegno che l'ospite si pulisce gli stivali.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.007"] = {
+		"Hai l'aria di chi sta in piedi da un bel pezzo. Ecco, un cuscino su cui nessuno si è ancora seduto.",
+		"Siediti prima di cadere. Io non ho voglia di sollevarti, e tu non hai voglia di essere {g:sollevato|sollevata}.",
+		"Hai le spalle su fino alle orecchie. Giù, giù. In questa tenda non c'è niente da combattere.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.008"] = {
+		"Per la gente dell'Orda c'è sempre posto a questo fuoco. Quelli del Capoguerra mangiavano qui quando la città era ancora giovane.",
+		"Porti i colori dell'Orda, quindi ti spetta la coperta buona. Non dirlo agli altri.",
+		"Ah, l'Orda. Siediti. L'ultimo orco passato di qui mi ha raccontato una barzelletta che ancora non capisco; magari me la spieghi tu.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.009"] = {
+		"Stanze? Niente stanze. Pelli, coperte e un tetto che sbatte. Dormirai meglio di quanto credi.",
+		"Qui non c'è una porta a cui bussare, solo il lembo della tenda. L'hai trovato. Il difficile è fatto.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.001"] = {
+		"Cammina bene. E se quella cinghia sfrega, torna: preferisco aggiustarla che sentirmene parlare.",
+		"Va' in pace. Se qualcosa di quello che ti ho venduto cede, riportamelo insieme alla storia.",
+		"Addio. Usalo senza riguardi: è fatto per essere usato, non conservato.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.002"] = {
+		"Su, vai, prima che conti quanto hai pagato e cambi idea sullo sconto.",
+		"Vai pure. Spendi il resto con giudizio: la parte migliore l'hai già spesa da me.",
+		"Addio. Di' al tappeto accanto che hai comprato da me. A voce alta.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.003"] = {
+		"Che quello che porti via dal mio tappeto ti porti un poco a sua volta.",
+		"Va', e che il tuo zaino si alleggerisca solo quando lo decidi tu.",
+		"Cammina sulla terra con rispetto. Quasi tutto quello che hai comprato viene da lei.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.004"] = {
+		"Torna quando si consuma. O prima, se ti va solo di parlare.",
+		"Ne metto da parte qualcuno per te. Quando arrivano le carovane, la roba sparisce in fretta.",
+		"Occhio al cesto, uscendo: morde. Non è vero. Si rovescia, che è peggio.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.005"] = {
+		"Arrivederci. Tienilo lontano dall'umido e ti ringrazierà per anni.",
+		"Addio. Se qualcuno ti chiede dove l'hai preso, indica in alto.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.006"] = {
+		"Cammina bene. Le strade dell'Orda sono lunghe, e quello che hai comprato qui è fatto per le strade lunghe.",
+		"Buon viaggio. Se la tua strada passa da Orgrimmar, di' laggiù che sulla rupe si vende ancora roba onesta.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.001"] = {
+		"Gli aghi d'osso scarseggiano: gli intagliatori di Hunter Rise sono in ritardo. Compra quel che ti serve finché ne ho.",
+		"I conciatori vanno a rilento, in questi giorni. Un matrimonio, mi dicono, e mezza Hunter Rise è a ballare.",
+		"Le pelli salgono più in fretta di quanto i conciatori riescano a lavorarle. Quelle grezze costano poco; quelle finite no.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.002"] = {
+		"L'ultima carovana da Crossroads ha portato sale e lamentele. Il sale è andato via per primo.",
+		"Una carovana dalle Barrens è in ritardo. Saranno i centauri. Non sarà niente. I prezzi salgono comunque.",
+		"Sono arrivati mercanti da Orgrimmar a chiedere cuoio di kodo. Ogni tappeto della città ha alzato i prezzi prima che finissero di chiedere.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.003"] = {
+		"I raccoglitori sono tornati con i sacchi pieni. La pianura è stata generosa, perciò lo sarò anch'io. Un poco.",
+		"I druidi di Elder Rise comprano ogni erba secca che vedono. Nessuno sa a cosa gli serva; non lo dicono mai.",
+		"Le erbe costano poco, questa settimana. Mezza città è andata a raccoglierle dopo che gli anziani hanno lodato l'erba della pianura.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.004"] = {
+		"La Venture Company offre buone monete per il legname. Quassù nessuno gliene vende, e loro non capiscono perché.",
+		"Sono venuti dei goblin a chiedere se qualcuno commercia con la Venture Company. Ho risposto che vendo ai clienti, non a chi scava.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.005"] = {
+		"Le tessitrici di coperte sono sommerse di lavoro dall'ultimo raduno. Tutti vogliono colori nuovi.",
+		"Le perline costano care, in questo periodo. I giovani guerrieri fanno la corte, e la corte vuole perline.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.001"] = {
+		"Siediti, se vuoi. Nessuno compra bene in piedi.",
+		"Prenditi il tuo tempo. Un acquisto fatto di fretta è un acquisto restituito, e io i resi li odio.",
+		"Prendi quello sgabello. Ho notato che chi si siede compra di più, e più contento.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.002"] = {
+		"La mia bilancia era di chi mi ha insegnato il mestiere. Non ha mai imbrogliato nessuno, e non comincerà con te.",
+		"Questi pesi sono vecchi sassi di fiume. Non mentono, e nemmeno io, o quasi.",
+		"Qui tutto si pesa sulla stessa bilancia, per un capo o per uno sconosciuto. È l'unica regola di questo tappeto.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.003"] = {
+		"Un attimo solo: questo nodo deve reggere fino alle Barrens. Ecco. Cosa ti trovo?",
+		"Lasciami finire di legare questo fagotto. C'è una carovana che lo aspetta, e le carovane aspettano male.",
+		"Ancora un nodo. Giù in pianura un mercante lo aprirà e mi giudicherà da questo. Allora, cosa cerchi?",
+	},
+	["thb.npcd_merchant_open.w27.mopen.004"] = {
+		"Il mercante del tappeto accanto ti dirà che la mia roba costa troppo. Io ti dirò lo stesso della sua. Solo uno dei due sorride.",
+		"Lascia perdere il mio vicino. Buon cuore, cuciture scadenti.",
+		"Qualunque cosa ti abbiano detto di me alla bancarella accanto, è vera a metà. La metà buona.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.005"] = {
+		"Giralo. Vedi il segnetto all'interno? È di chi l'ha fatto. Vendo solo roba che ce l'ha.",
+		"Su, tasta le cuciture. Ormai ci vedo poco, perciò compro con le dita, e dovresti farlo anche tu.",
+		"Guarda il rovescio del lavoro, non il dritto. Il dritto lo sanno fare tutti.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.006"] = {
+		"Non far caso alla piccola, sta imparando il mestiere. Se ti dice un prezzo, ignoralo: è generosa.",
+		"Quello che conta le perline è il mio apprendista. Salutalo: nessuno parla mai agli apprendisti, e loro se ne accorgono.",
+		"Se ieri il mio apprendista ti ha venduto qualcosa, ti chiedo scusa. Se ti ha fatto lo sconto, chiedo scusa a me.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.007"] = {
+		"La moneta dell'Orda vale quassù quanto a Orgrimmar. Anzi, di più: io la guardo con occhio giusto.",
+		"Dall'Orda, eh? Allora ti serve roba che duri: l'Orda consuma tutto.",
+		"Per la gente del Capoguerra apro il secondo cesto. Non dirlo al primo.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.008"] = {
+		"Ah, qualcuno che sa guardare. È raro. Vieni.",
+		"Ti saluto. Tocca quello che vuoi: sussulto solo per le perline.",
+		"Ti sei {g:fermato|fermata} al tappeto giusto. Lo dico a tutti, ma stavolta è vero.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.009"] = {
+		"Pelli a sinistra, erbe a destra, il mio pranzo nel mezzo. Due di queste cose sono in vendita.",
+		"Guarda lungo la fila. Se non lo vedi, chiedi: metà di quello che ho è ancora nei cesti.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.001"] = {
+		"Pelli, conciate o grezze. Corda e spago. Osso in ogni forma che possa servire a una mano.",
+		"Cuoio per le toppe, filo per le cuciture, e i consigli sono gratis.",
+		"Tutto quello che un viandante rattoppa per strada: filo, toppe, una buona lesina.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.002"] = {
+		"Carne secca, focacce, un sacco di farina. Cibo che si conserva per una lunga camminata.",
+		"Cibo che viaggia: seccato, salato, incartato. Qui niente va a male in uno zaino.",
+		"Cibo da viaggio. Non è bello, ma riempie lo stomaco e non si offende se ci si siede sopra.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.003"] = {
+		"Cesti, ciotole, qualche coperta tessuta qui in città. Roba per un accampamento, non per una battaglia.",
+		"Coperte, soprattutto. Spesse per la pianura, più leggere per le Barrens. Scegli in base a dove dormi.",
+		"Roba tessuta: coperte, stuoie, cinghie. Colori semplici; quelli vivaci vanno via per primi.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.004"] = {
+		"Erbe della pianura, seccate e divise. Annusale: è così che riconosci quelle buone.",
+		"Sacchetti d'erbe, ognuno legato con un cordino di colore diverso. Il cordino ti dice a cosa servono, se me lo chiedi.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.005"] = {
+		"Torce, esca, una pietra focaia. Per i posti bui dove vai tu e dove io preferirei non andare.",
+		"Corda, un bel tratto. Quassù tutti vendono corda; la mia è semplicemente migliore.",
+	},
+	["thb.npcd_trainer_open.w27.topen.001"] = {
+		"Prima di cominciare, dimmi l'ultima cosa che hai sbagliato. Si parte da lì.",
+		"Prima gli errori. Poi parliamo di quello per cui sei qui.",
+		"Dimmi cosa non ti è riuscito, ultimamente. Una lezione che salta il fallimento è solo una storia.",
+	},
+	["thb.npcd_trainer_open.w27.topen.002"] = {
+		"Gli anziani dicono che una lezione è un seme: le serve tempo sotto terra. Non aspettarti di fiorire mentre parlo ancora.",
+		"Insegno adagio. Chi ha imparato in fretta da me ha anche dimenticato in fretta.",
+		"Vorrai tutto e subito. Avrai una cosa sola, e l'avrai fatta bene.",
+	},
+	["thb.npcd_trainer_open.w27.topen.003"] = {
+		"Siediti su quella stuoia. Se riesci a non muoverti mentre parlo, sei già avanti a molti.",
+		"Prima ascolta. L'ultimo allievo che non l'ha fatto si sta ancora esercitando sulla parte che viene prima di quella importante.",
+		"Sei qui per imparare, o perché qualcuno ti lodi? Io faccio solo la prima cosa.",
+	},
+	["thb.npcd_trainer_open.w27.topen.004"] = {
+		"Gli antenati hanno istruito i miei maestri, e i miei maestri hanno istruito me. Ora tocca a te metterti in fila.",
+		"Quello che so mi è stato passato come un otre durante una lunga camminata. Bevi, e passalo avanti.",
+	},
+	["thb.npcd_trainer_open.w27.topen.005"] = {
+		"Sciogli le braccia. Le spalle rigide non imparano niente.",
+		"Mettiti sulla stuoia, di fronte a me. Voglio vederti ascoltare.",
+	},
+	["thb.pray.w27.pray.001"] = {
+		"Spiriti delle mandrie che attraversarono questa pianura prima che sulle alture sorgesse una sola tenda: camminate un poco accanto a me.",
+		"Grandi mandrie antiche, che con gli zoccoli tracciaste i primi sentieri di Mulgore: prestatemi un po' della vostra pazienza.",
+		"Spiriti delle bestie che pascolavano qui prima della città: attraverso la vostra terra. Lasciatemi passare bene.",
+	},
+	["thb.pray.w27.pray.002"] = {
+		"Antichi di questo luogo alto, chiunque foste: lasciatemi passare con rispetto, senza essere di peso.",
+		"Qualunque cosa vegli su queste alture, chiedo solo di essere un ospite quieto, e di non lasciare niente di rotto.",
+		"Voi che c'eravate prima, prima dei nomi: vengo in punta di piedi. Perdonate il rumore dei miei passi.",
+	},
+	["thb.pray.w27.pray.003"] = {
+		"Madre Terra, i pianori sorreggono i tuoi figli. Sorreggi anche quelli che sono ancora là fuori, nella pianura.",
+		"Hai sollevato gli shu'halo sopra i loro cacciatori, Madre Terra. Proteggi allo stesso modo chi cammina laggiù.",
+		"La rupe è la tua mano alzata, Madre Terra. Tieni anche i luoghi bassi, dove la mia gente viaggia ancora.",
+	},
+	["thb.pray.w27.pray.004"] = {
+		"Madre Terra, tienimi lontano dall'ira e vicino alla condivisione, come mi chiedono gli anziani.",
+		"Dammi la pazienza dell'erba, Madre Terra, e la fermezza di questa pietra.",
+		"Madre di tutte le cose, fa' che le mie mani restino aperte, e che la mia collera sia breve, solo per i malvagi.",
+	},
+	["thb.pray.w27.pray.005"] = {
+		"Per quelli che i centauri travolsero nelle Barrens, molto prima che questa città esistesse: riposate in pace sotto l'erba.",
+		"Per ogni tauren caduto nel lungo cammino senza mai vedere le alture: voi che ascoltate, dite loro che è stata costruita.",
+		"Spiriti, ricordate chi fu perduto nelle razzie dei centauri. La città sta in piedi perché loro camminarono per primi.",
+	},
+	["thb.pray.w27.pray.006"] = {
+		"Roccia delle alture, hai sollevato un popolo errante sopra i suoi cacciatori. Solleva un poco anche me.",
+		"Vecchia pietra sotto le tende, hai portato un'intera città senza una parola. Insegnamelo.",
+		"Pianoro che c'eri prima che si innalzasse un solo totem: reggimi ancora per un po'.",
+	},
+	["thb.pray.w27.pray.007"] = {
+		"Spiriti delle bestie le cui pelli coprono queste tende: perdonate i cacciatori, e tenete salde le coperture.",
+		"Alle creature prese perché questa città fosse vestita e nutrita: non siete andate sprecate. Riposate.",
+	},
+	["thb.reputation_change.w27.standing.001"] = {
+		"Accanto al fuoco qualcuno si è spostato senza che lo chiedessi, per farmi posto. Poca cosa, ma quassù le piccole cose si fanno apposta.",
+		"Un tauren che conosco appena mi ha {g:chiamato|chiamata} per nome, senza farsi pregare e senza esitare prima di dirlo. Qui conta parecchio.",
+		"Nessuno mi ha detto che la mia posizione è cambiata. Semplicemente, i silenzi intorno a me si sono accorciati.",
+	},
+	["thb.reputation_change.w27.standing.002"] = {
+		"riceve da un anziano un saluto a due mani invece che a una, un piccolo cambiamento che un tempo sarebbe passato inosservato, e ora no.",
+		"nota che i cenni lungo il sentiero si sono fatti più lunghi: ogni tauren tiene il capo chino un istante in più di prima.",
+		"vede arrivare la coppa prima a sé che ai tauren già seduti intorno al fuoco, e nessuno ci trova niente da dire.",
+	},
+	["thb.reputation_change.w27.standing.003"] = {
+		"Tutti ancora cortesi. Ma la cortesia si è fatta prudente, come con un ospite di cui non si è più sicuri.",
+		"Nessuno qui direbbe una parola sgarbata. Semplicemente, ne dicono meno. Le sento mancare, una per una.",
+		"L'acqua arriva ancora quando mi siedo. Solo un po' più tardi, e chi la versa non incrocia il mio sguardo.",
+	},
+	["thb.reputation_change.w27.standing.004"] = {
+		"sente lo sguardo lento di un tauren posarsi su di sé un attimo di troppo, e poi passare oltre senza il cenno che prima lo seguiva.",
+		"vede chi tiene un banco finire col cliente precedente e poi, senza fretta, mettersi a riordinare la merce invece di servire.",
+	},
+	["thb.reputation_change.w27.standing.005"] = {
+		"Adesso sai il mio nome? Allora cercherò di meritarmi il modo in cui lo pronunci.",
+		"Quel cenno me lo prendo. Me lo sono guadagnato.",
+	},
+	["thb.rest_enter.w27.drumquiet.001"] = {
+		"Un tamburo dall'altra parte della città, lento e basso, che non chiama nessuno a niente. I pensieri cominciano a mettersi in fila dietro di lui.",
+		"Qualcuno batte piano su un tamburo a mano, senza una canzone sopra. È il suono di qualcuno che pensa, e lascia pensare anche me.",
+		"Laggiù suona un tamburo, così debole che potrei essermelo {g:immaginato|immaginata}. Preferisco non scoprirlo.",
+	},
+	["thb.rest_enter.w27.drumquiet.002"] = {
+		"ascolta un tamburo lontano che smette, riprende, smette, come se chi lo suona perdesse il filo, e sembra trovare le pause più riposanti dei colpi.",
+		"si ferma ai colpi lontani di un tamburo che rallenta, rallenta e alla fine non torna più, e resta immobile ancora per un po'.",
+		"segue un tamburo lontano con un dito sul ginocchio, perde un colpo e lascia riposare il dito.",
+	},
+	["thb.rest_enter.w27.drumquiet.003"] = {
+		"La giornata mi torna in pezzi, fuori ordine: una porta, una faccia, una svolta sbagliata. Lascio che ogni pezzo venga e vada senza raccoglierlo.",
+		"Adesso che mi sono {g:fermato|fermata}, la testa vuole riguardare tutto. E va bene. Lo guardo come uno spettacolo già visto, e me ne vado prima della fine.",
+		"Strano quali pezzi della giornata tornino a galla per primi, appena mi siedo. Mai quelli importanti. Più che altro un odore, o il cappello di qualcuno.",
+	},
+	["thb.rest_enter.w27.drumquiet.004"] = {
+		"Che quiete quassù. Di quella che si potrebbe piegare e mettere via per dopo.",
+		"Senti qua. Niente di urgente da nessuna parte. Mi ero {g:dimenticato|dimenticata} che suono avesse.",
+	},
+	["thb.rest_enter.w27.drumquiet.005"] = {
+		"distingue i suoni della città uno per volta, un pestello in una ciotola, una risata, un palo che scricchiola, e li lascia andare appena hanno un nome.",
+		"resta ad ascoltare qualcuno che macina grano in una ciotola di pietra lì vicino, il raschio lento e rotondo che continua senza fine.",
+		"sente un tauren che conta ad alta voce mentre impila qualcosa, perde il conto e ricomincia, senza un filo di stizza nella voce.",
+	},
+	["thb.rest_enter.w27.drumquiet.006"] = {
+		"I tauren parlano piano e lenti, e da poco lontano sembra un fiume sentito da una collina. Non ne capisco una parola, e non voglio capirla.",
+		"Le voci intorno a me brontolano così profonde che le sento più nelle assi che nelle orecchie. È come riposare contro un grosso animale addormentato.",
+		"Due tauren parlano a pochi passi, e ogni frase finisce più in basso di dove era cominciata, come un carro in discesa. Potrei ascoltarli per ore.",
+	},
+	["thb.rest_enter.w27.drumquiet.007"] = {
+		"Una cosa che ho detto prima continua a tornarmi in mente, e suona peggio ogni volta. Quassù finalmente perde la voce e tace.",
+		"C'è stato un momento, là fuori, che rifarei diversamente. Lo rigiro un paio di volte, poi lo poso sulle assi accanto agli stivali.",
+		"Continua a riaffiorare una faccia incontrata per strada, qualcuno che non ho aiutato quanto avrei potuto. La lascio restare con me. Questo glielo devo.",
+	},
+	["thb.rest_enter.w27.drumquiet.008"] = {
+		"resta così {g:quieto|quieta} che un uccellino si posa sull'asse accanto, si guarda intorno e se ne va poco convinto.",
+		"rimane immobile tanto a lungo che un vitellino di passaggio si ferma a controllare se dorme, decide di sì, e prosegue in punta di zoccoli.",
+	},
+	["thb.rest_enter.w27.drumquiet.009"] = {
+		"Qui nessuno trasale vedendo la mia faccia. Non mi ero {g:accorto|accorta} di quanto mi stancasse aspettare quel sussulto finché non ha smesso di arrivare.",
+		"Riposo all'aperto tra i vivi, io che vivo non sono più, e nessuno bisbiglia. I tauren hanno uno strano talento nel lasciare che le cose siano.",
+	},
+	["thb.rest_enter.w27.drumquiet.010"] = {
+		"Se qualcuno mi cerca, sto pensando. Molto lentamente. Non interrompete.",
+		"Lasciatemi stare un po'. Sto dividendo la giornata in mucchi, e quasi tutti si chiamano 'lascia perdere'.",
+	},
+	["thb.rest_enter.w27.drumquiet.011"] = {
+		"resta ad ascoltare le chiacchiere della città che si diradano fino a una sola voce, poi a nessuna, mentre la notte si posa sulle tende come un coperchio su una pentola.",
+		"sente sfrigolare l'ultimo fuoco lì vicino mentre qualcuno lo soffoca per la notte, e lascia che sia quella la fine della giornata.",
+	},
+	["thb.rest_enter.w27.drumquiet.012"] = {
+		"Un Bluffwatcher si schiarisce la gola sul posto di guardia più vicino. È il suono più rassicurante di Kalimdor.",
+		"Passano dei passi, pesanti e senza fretta, e continuano a passare. In questa città perfino le ronde sembrano dirette a fare un pisolino.",
+		"Qui vicino due guardie si scambiano qualche parola al cambio, basse e annoiate. La noia di una guardia è la notizia migliore che ci sia.",
+	},
+	["thb.rest_enter.w27.drumquiet.013"] = {
+		"La pioggia tamburella sui tetti di pelle in tutta la città, mille piccole dita. Ho smesso di pensare a qualunque cosa.",
+		"La pioggia sulle tende copre ogni voce e mi dispensa dal parlare. Mi sdraio e lascio che pensi lei al posto mio.",
+	},
+	["thb.rest_enter.w27.drumquiet.014"] = {
+		"siede con gli occhi socchiusi mentre un tauren lì vicino canticchia sul lavoro sempre la stessa breve frase, senza mai finirla.",
+		"ascolta qualcuno al telaio far correre la spola avanti e indietro, un colpo sordo a ogni capo, finché non sente altro che quei colpi.",
+		"lascia che il raschietto di un conciatore lì vicino segni il tempo, colpo lungo dopo colpo lungo, finché le palpebre non hanno la meglio.",
+	},
+	["thb.rest_enter.w27.drumquiet.015"] = {
+		"Tutto il giorno mi sono {g:portato|portata} in testa una lista: cose da comprare, da aggiustare, da dire. La metto giù per un'ora. Si conserva.",
+		"La lista delle cose da fare si riprenderà me più tardi. Per ora ci sono solo io e questo silenzio.",
+	},
+	["thb.rest_enter.w27.drumquiet.016"] = {
+		"È sempre così calmo? Non rispondete. Preferisco crederci.",
+		"È la folla più silenziosa in cui mi sia mai {g:seduto|seduta}. Chi gliel'ha insegnato?",
+	},
+	["thb.rest_enter.w27.drumquiet.017"] = {
+		"Gli anziani dicono che prima di dormire la mente va svuotata come una zucca, versata piano perché non si rovesci niente. Sto versando. Piano.",
+		"Un anziano una volta mi disse di restituire la giornata alla Madre Terra prima di riposare, pezzo per pezzo. Le do prima i pezzi duri.",
+	},
+	["thb.rest_enter.w27.drumquiet.018"] = {
+		"ascolta le voci della città cambiare mentre scende il crepuscolo, i richiami dei mercanti che lasciano il posto alle chiacchiere attorno ai fuochi, e lascia finire la propria giornata con la loro.",
+		"sente i richiami dei mercanti spegnersi uno a uno col crepuscolo, e lo prende come la parola della città: la giornata è finita.",
+	},
+	["thb.rest_enter.w27.easegrass.001"] = {
+		"stende una pelle sulle assi, ne liscia il pelo con il palmo e ci si siede sopra come se saggiasse il ghiaccio.",
+		"srotola una pelle presa in prestito, la trova un po' troppo grande e ne ripiega un angolo per farne un cuscino.",
+		"stende una pelle col pelo in su, ci riflette, la gira, e poi la rigira com'era.",
+	},
+	["thb.rest_enter.w27.easegrass.002"] = {
+		"Sotto di me una pelle di kodo, spessa come un materasso e con ancora un vago odore dell'animale. Da qualche parte un kodo mi ha reso un ultimo favore.",
+		"La pelle su cui siedo conserva la forma della bestia, una cresta dove c'era la spina dorsale. Mi ci stendo lungo, come su un sentiero.",
+		"A giudicare da quanto è consumata, questa pelle è più vecchia di certa gente che le passa accanto. Ha avuto parecchie schiene stanche su cui fare pratica.",
+	},
+	["thb.rest_enter.w27.easegrass.003"] = {
+		"Qualcuno ha lasciato un mucchio di coperte incustodito. Scelgo di leggerlo come un invito.",
+		"Questa coperta è di qualcuno? Bene. Adesso sì.",
+	},
+	["thb.rest_enter.w27.easegrass.004"] = {
+		"Le ginocchia sono rimaste piegate tra sassi e radici tutto il giorno. Distenderle su questa pelle è come posare due brocche pesanti.",
+		"Mi stendo e lascio che le assi si prendano tutto il mio peso. Hanno retto ospiti ben più grossi di me senza un lamento.",
+	},
+	["thb.rest_enter.w27.easegrass.005"] = {
+		"siede a gambe incrociate su una stuoia intrecciata e tira un filo che sporge dal disegno, poi ci ripensa e lo rimette a posto.",
+		"si sistema su una stuoia a bande rosse e ocra e ne segue una col dito finché non finisce sul bordo.",
+		"si lascia andare su una stuoia di giunchi e resta immobile abbastanza a lungo da impararne il disegno con la guancia.",
+	},
+	["thb.rest_enter.w27.easegrass.006"] = {
+		"Qualcuno tiene un quadratino d'erba in una vasca d'argilla accanto a una tenda. Ci ho messo dentro i piedi nudi. Chiederò scusa se qualcuno protesta.",
+		"Una vasca di zolle accanto all'ingresso di una tenda, verde e rasata. Ci sono {g:rimasto|rimasta} con la mano dentro come un bambino che accarezza un gatto.",
+	},
+	["thb.rest_enter.w27.easegrass.007"] = {
+		"Svegliatemi quando succede qualcosa di interessante. Con calma, eh.",
+		"Sarò su questa pelle. Se si muove, saprò che il conciatore mentiva.",
+	},
+	["thb.rest_enter.w27.easegrass.008"] = {
+		"Mi stendo sullo stesso genere di pelle su cui dormivano le tribù erranti, attraversando le pianure. Il cammino si è fermato. La pelle è rimasta uguale, e mi piace così.",
+		"Riposo su una pelle, tra gli shu'halo, con la pianura laggiù al suo posto. Certe cose che la Madre Terra ha dato alla mia gente restano esattamente com'erano.",
+	},
+	["thb.rest_enter.w27.easegrass.009"] = {
+		"si stende vicino al bordo, sopra di sé solo cielo aperto, e lascia che lo sguardo si sfochi finché il cielo non è più che un colore.",
+		"si allunga sotto il cielo aperto sul ciglio di un'altura, un braccio sugli occhi, mentre i rumori lontani della pianura salgono sottili e piccoli.",
+		"resta {g:disteso|distesa} sulle assi lisce con tutto il cielo sopra e niente in mezzo, e non sembra avere fretta di guardare altro.",
+	},
+	["thb.rest_enter.w27.easegrass.010"] = {
+		"C'è un piacere particolare nel sedersi su qualcosa che un animale ha fatto crescere e un tauren ha conciato. È più caldo di qualunque panca uscita dalle mani di un falegname.",
+		"Una panca non mi dispiacerebbe. I tauren sembrano pensare che una buona pelle sia meglio, e dopo un minuto su questa non ho argomenti.",
+		"Mi sono {g:seduto|seduta} su pietre, su casse, su tronchi caduti. Niente cede sotto di me come una pelle conciata sulle assi della rupe.",
+	},
+	["thb.rest_enter.w27.easegrass.011"] = {
+		"infila i piedi sotto una piega della coperta e si fa immobile tutto d'un colpo, come fanno le bestiole.",
+		"si tira il lembo di una coperta intrecciata sulle ginocchia e resta con le mani aperte sopra, come per impedirle di andarsene.",
+		"si tira una coperta pesante fino al mento e resta lì, una forma sotto la trama, con solo gli occhi che si muovono ancora.",
+	},
+	["thb.rest_enter.w27.easegrass.012"] = {
+		"Qui nessuno usa le sedie. Ho già smesso di sentirne la mancanza.",
+		"Terra, pelle, coperta. A Thunder Bluff ogni posto a sedere ha la stessa altezza, ed è quella giusta.",
+	},
+	["thb.rest_enter.w27.easegrass.013"] = {
+		"Ho dormito su terreni peggiori e l'ho chiamata fortuna. Questa pelle, questa quiete, una guardia a portata di voce: fortuna è dire poco.",
+		"Tanti accampamenti su sassi e radici. Al corpo serve un po' per credere che il terreno abbia smesso di litigare con lui.",
+	},
+	["thb.rest_enter.w27.easegrass.014"] = {
+		"spazzola via dei semi d'erba da una pelle prima di sedersi e, una volta {g:seduto|seduta}, ne trova altri nei polsini.",
+		"toglie a uno a uno gli steli secchi d'erba dal pelo di una coperta, un piccolo lavoro fatto lentamente apposta.",
+		"trova uno stelo d'erba della pianura impigliato nella coperta, ne mordicchia la punta e si lascia andare all'indietro.",
+	},
+	["thb.rest_enter.w27.easegrass.015"] = {
+		"Con la nebbia ferma tra le alture, la città si fa piccola e silenziosa. Solo la mia pelle, il fuoco più vicino e qualche voce sommessa. Per ora mi basta questo mondo.",
+		"La nebbia si è portata via la pianura. Non mi dispiace. Senza un panorama da tenere d'occhio, posso semplicemente stare {g:seduto|seduta}.",
+	},
+	["thb.rest_enter.w27.easegrass.016"] = {
+		"Questa coperta ha più colori di tutto quello che possiedo messo insieme. Sdraiarmici sopra mi fa sentire {g:malvestito|malvestita}.",
+		"Chiunque l'abbia tessuta, chiedo scusa per gli stivali. Li tolgo. Prima o poi.",
+	},
+	["thb.rest_enter.w27.easegrass.017"] = {
+		"Erba per gli occhi laggiù, una pelle per la schiena e niente da decidere. I tauren hanno costruito una città proprio per quest'umore.",
+		"Giù nella pianura l'erba continua a fare quello che fa l'erba. Quassù io continuo a non fare niente. L'erba non si lamenta, e io nemmeno.",
+	},
+	["thb.rest_enter.w27.easegrass.018"] = {
+		"sceglie la pelle con più ciuffi rimasti e ci affonda piano, saggiando fin dove arriva.",
+		"dà due colpetti a una pelliccia spessa, come si fa con un cane grosso, e ci si sdraia sopra.",
+		"squadra tre pelli una dopo l'altra come un compratore davanti a un banco, sceglie la più arruffata e poco dopo ci dorme sopra.",
+	},
+	["thb.rest_enter.w27.lodgerest.001"] = {
+		"La locanda c'è, se la voglio. Ma c'è anche qualunque pelle stesa accanto a qualunque fuoco. A Thunder Bluff nessuno sembra badare a dove crolla un ospite.",
+		"Potrei prendere un letto alla locanda. Potrei anche restare dove sono. Quassù vale tutto come riposo, e mi pare un gesto generoso da parte della città.",
+		"Un letto a pagamento, una pelliccia prestata, un angolo fuori mano: la città li offre tutti e tre e non ne giudica nessuno.",
+	},
+	["thb.rest_enter.w27.lodgerest.002"] = {
+		"si vede indicare un posto libero su una coperta da un tauren che, per farlo, non smette nemmeno di parlare con qualcun altro.",
+		"riceve un cenno e una mano tesa verso una pelliccia libera da un tauren alle prese con una cesta, e accetta l'offerta senza dire niente.",
+		"si vede assegnare un posto accanto al fuoco con una sola inclinazione di testa cornuta, con la naturalezza con cui si passa il sale.",
+	},
+	["thb.rest_enter.w27.lodgerest.003"] = {
+		"Non alzatevi. Un angolo me lo trovo da {g:solo|sola}. Ce ne sono parecchi.",
+		"Niente cerimonie. Una coperta e un po' di terra, e sono l'ospite più {g:contento|contenta} di Mulgore.",
+	},
+	["thb.rest_enter.w27.lodgerest.004"] = {
+		"Un Bluffwatcher mi è passato accanto senza guardarmi due volte. È la cosa più riposante che qualcuno abbia fatto per me da giorni.",
+		"I Bluffwatcher percorrono i loro posti con la calma di chi non ha mai avuto bisogno di correre. È per quella calma che posso chiudere gli occhi.",
+		"A sorvegliare questa città ci pensa qualcun altro, e lo fa molto meglio di me. Posso smettere di contare le uscite.",
+	},
+	["thb.rest_enter.w27.lodgerest.005"] = {
+		"osserva un Bluffwatcher spegnere una voce alzata tra due mercanti con una sola parola lenta, e lascia scendere anche le proprie spalle insieme alle loro.",
+		"vede la lite tra due mercanti ammutolire appena un Bluffwatcher le si ferma accanto, e la prende come un permesso di smettere di sorvegliare la folla.",
+		"nota come un battibecco davanti a un banco finisca nell'istante in cui l'ombra di un Bluffwatcher ci cade sopra, e si rilassa, {g:rassicurato|rassicurata} dall'ordine delle cose.",
+	},
+	["thb.rest_enter.w27.lodgerest.006"] = {
+		"Casa. La parola fa il suo lavoro prima ancora che mi sieda. Le mie spalle conoscono questo posto meglio di me.",
+		"Tra la mia gente, e il corpo se ne accorge per primo. Qualcosa in fondo alla schiena si scioglie, come se aspettasse il permesso degli anziani.",
+	},
+	["thb.rest_enter.w27.lodgerest.007"] = {
+		"Chiunque tenga la pace quassù, ringraziatelo da parte mia. Ho intenzione di usarne fino all'ultima briciola.",
+		"Bluffwatcher su ogni ponte. Posso permettermi un'ora di totale inutilità.",
+	},
+	["thb.rest_enter.w27.lodgerest.008"] = {
+		"Alla locanda un letto me lo troverebbero di certo. Ma tutta la città sembra una grande stanza con la porta lasciata aperta, e preferisco sdraiarmi lì.",
+		"In questa città c'è un letto vero che mi prenderebbe, a pagarlo. Per ora bastano una coperta piegata e un angolo di terra tranquillo.",
+		"Potrei andare a cercare chi tiene la locanda. Oppure restare su questa pelle e lasciare che per un'ora la locanda sia la città intera. La pelle è più vicina.",
+	},
+	["thb.rest_enter.w27.lodgerest.009"] = {
+		"trova posto accanto a un fuoco coperto per la notte, dove un vecchio tauren di guardia fa un solo cenno e torna a fissare il buio.",
+		"si stende dove arriva ancora il chiarore di un fuoco lasciato a dormire davanti a una tenda, e sente cambiare la guardia notturna sul ponte più vicino: due parole basse, poi passi che si allontanano.",
+	},
+	["thb.rest_enter.w27.lodgerest.010"] = {
+		"Nessuno qui mi ha chiesto che affari mi portano. Mi hanno chiesto se avevo mangiato. In questa città sembra l'unica domanda che conti.",
+		"Un tauren mi ha chiesto se avevo mangiato prima di chiedermi il nome. A pensarci bene, il nome non me l'ha ancora chiesto nessuno.",
+		"Sulla strada la prima domanda è sempre chi sei. Quassù è hai fame. So bene a quale preferisco rispondere.",
+	},
+	["thb.rest_enter.w27.lodgerest.011"] = {
+		"Mi hanno offerto coperta, tazza e posto a sedere prima che aprissi bocca. Dov'è il trucco? Un trucco c'è sempre.",
+		"Tre persone mi hanno già chiesto se sto {g:comodo|comoda}. Nessuno lo fa mai. Che cosa vogliono da me?",
+	},
+	["thb.rest_enter.w27.lodgerest.012"] = {
+		"Sono ospite sulla rupe dei tauren, e loro prendono la parola come una promessa. Mi scopro a comportarmi meglio solo per meritarmela.",
+		"I tauren custodiscono gli ospiti come custodiscono i fuochi: nutriti, sorvegliati, mai lasciati spegnere. È strano trovarmi dall'altra parte.",
+	},
+	["thb.rest_enter.w27.lodgerest.013"] = {
+		"sente una grossa mano posarsi sulla spalla e premere, piano, come si mette giù una pentola sulle braci; si siede, e da lì non si muove più.",
+		"riceve una ciotola d'acqua tiepida per lavarsi via la strada dalle mani, e nessuno resta lì a guardare: è la parte più gentile.",
+		"riceve una coperta piegata da qualcuno che si allontana prima che un grazie possa raggiungerlo, come se un ringraziamento rovinasse tutto.",
+	},
+	["thb.rest_enter.w27.lodgerest.014"] = {
+		"I tauren hanno vagato per generazioni senza un posto dove fermarsi. Forse per questo sono così bravi a offrirne uno agli altri.",
+		"Chi è stato braccato per generazioni attraverso le pianure sa quanto vale un posto sicuro. Qui lo regalano come se non costasse niente. È costato moltissimo.",
+	},
+	["thb.rest_enter.w27.lodgerest.015"] = {
+		"Una città dell'Orda dove ci si siede senza fare a botte per la panca. Orgrimmar avrebbe qualcosa da imparare.",
+		"Alleati che prima ti sfamano e poi fanno domande. In quel patto l'Orda ci ha guadagnato.",
+	},
+	["thb.rest_enter.w27.lodgerest.016"] = {
+		"valuta la locanda, valuta la pelle piegata più vicina, e lascia che decidano le gambe.",
+		"mette sulla bilancia un letto a pagamento e il pezzo di terra che ha già sotto i piedi, e si siede prima che la discussione sia finita.",
+		"si avvia verso la locanda, fa tre passi, guarda una coperta libera accanto a un fuoco e cambia programma senza nemmeno rallentare.",
+	},
+	["thb.rest_enter.w27.lodgerest.017"] = {
+		"I Bluffwatcher hanno l'aria di poter fermare una mandria in corsa solo mettendosi nel punto giusto. È il genere di cosa che ti fa slacciare tutto.",
+		"Ho visto un Bluffwatcher rimettere sulla strada giusta un viandante sperduto con due parole e un corno puntato. Se hanno tanta pazienza con chi si perde, ne avranno anche con chi dorme.",
+		"Basta un solo Bluffwatcher appoggiato alla lancia perché un intero tratto di città sembri una porta chiusa. E io sto dalla parte giusta.",
+	},
+	["thb.rest_enter.w27.lodgerest.018"] = {
+		"Pioggia sulle pelli e un angolo asciutto qui sotto. Non mi muovo finché non smette lei o non smetto io.",
+		"Che piova pure sulle tende quanto vuole. Ho trovato un angolo asciutto e me lo tengo stretto.",
+	},
+	["thb.rest_enter.w27.unbuckle.001"] = {
+		"allenta la cintura di un buco, poi di un altro, e sembra {g:sorpreso|sorpresa} da quanto di sé fosse rimasto stretto lì dentro.",
+		"slaccia la cinghia sul petto e lascia scivolare lo zaino lungo la schiena fino alle assi, con un tonfo sordo.",
+		"tormenta un nodo ostinato del laccio dello zaino con dita stanche e goffe e, quando cede, mette lo zaino da parte come se lo congedasse.",
+	},
+	["thb.rest_enter.w27.unbuckle.002"] = {
+		"Ho tenuto la mascella serrata dall'ultima collina. Non lo sapevo finché non si è sciolta proprio adesso, con un piccolo scatto.",
+		"Ho trovato tre nodi nelle spalle e uno nella mascella. La mascella ha ceduto per prima. Le spalle stanno ancora trattando.",
+		"Denti allentati, lingua staccata dal palato. Piccole grazie, ma le conto tutte.",
+	},
+	["thb.rest_enter.w27.unbuckle.003"] = {
+		"Via gli stivali. A chi è vicino, chiedo scusa in anticipo.",
+		"Stivali tolti. Se in questa città è scortese, nessuno me l'ha ancora detto.",
+	},
+	["thb.rest_enter.w27.unbuckle.004"] = {
+		"si preme le basi dei palmi sugli occhi, le tiene lì a lungo, e ne riemerge sbattendo le palpebre davanti a una città più morbida.",
+		"si strofina i segni che le cinghie hanno lasciato sulle spalle e li guarda {g:accigliato|accigliata}, come vecchi conoscenti.",
+		"si massaggia la nuca con una mano, a occhi chiusi, piano, come chi lavora una pasta che non ne vuole sapere di lievitare.",
+	},
+	["thb.rest_enter.w27.unbuckle.005"] = {
+		"Mi accorgo che le mani sono state pugni per ore. Le apro sulle ginocchia e restano aperte, un po' rigide, un po' stupite.",
+		"Continuo a trovarmi le dita strette attorno al nulla. Le stendo sulla pelle e dico loro, con fermezza, che la giornata è finita.",
+		"Una mano stringe ancora una cinghia che non c'è. La guardo per un attimo, come se fosse di qualcun altro, finché non si arrende.",
+	},
+	["thb.rest_enter.w27.unbuckle.006"] = {
+		"sfila la spilla del mantello e lo lascia cadere a mucchio, poi ci si siede sopra, che a quanto pare era il piano fin dall'inizio.",
+		"si toglie il mantello, ne scuote via la polvere delle pianure con uno strattone secco e lo stende per sedercisi.",
+	},
+	["thb.rest_enter.w27.unbuckle.007"] = {
+		"Ho slacciato ogni fibbia che possiedo. Sembro un pacco che qualcuno ha rinunciato a incartare, e non mi sono mai {g:sentito|sentita} meglio.",
+		"Equipaggiamento in un mucchio, uno stivale sì e uno no. In qualunque altra città una guardia farebbe domande. Qui un Bluffwatcher si limita a girarmi intorno.",
+	},
+	["thb.rest_enter.w27.unbuckle.008"] = {
+		"Ecco. Non ho più niente di stretto addosso. È tutto il mio programma per la prossima ora.",
+		"Tutto ciò che si allaccia è slacciato. Non chiedetemi di alzarmi in fretta.",
+	},
+	["thb.rest_enter.w27.unbuckle.009"] = {
+		"Il dolore alle gambe arriva adesso, naturalmente, appena sono al sicuro. Ha aspettato educatamente per tutto il tragitto.",
+		"I piedi cominciano a lamentarsi solo quando c'è qualcuno ad ascoltarli. Thunder Bluff, a quanto pare, conta.",
+	},
+	["thb.rest_enter.w27.unbuckle.010"] = {
+		"lascia cadere le spalle così in basso e così di colpo che la cinghia dello zaino ne scivola via da sola.",
+		"si siede, e la rigidità della schiena cede poco per volta nei minuti seguenti, come un nodo lasciato a sciogliersi nell'acqua.",
+		"si siede di peso e per un po' si affloscia e basta, finché anche quell'afflosciarsi sembra trovare una forma comoda.",
+	},
+	["thb.rest_enter.w27.unbuckle.011"] = {
+		"La tensione se ne va in un ordine strano: prima le mani, poi il collo, gli occhi per ultimi. Non sapevo che gli occhi potessero stancarsi di sorvegliare.",
+		"L'ultima cosa a sciogliersi è sempre lo sguardo. Anche adesso gli occhi tornano a controllare l'altro capo del ponte. Gli sto spiegando che è compito di un Bluffwatcher.",
+	},
+	["thb.rest_enter.w27.unbuckle.012"] = {
+		"si sfila entrambi i guanti e gira le mani, studiando i palmi come per controllare il lavoro della giornata.",
+		"muove piano le dita dei piedi negli stivali allentati, prima un piede e poi l'altro, come chi sveglia due bestiole.",
+		"scioglie la tensione da ogni dito, uno dopo l'altro, dalla base alla punta, con la cura distratta di chi sgrana fagioli.",
+	},
+	["thb.rest_enter.w27.unbuckle.013"] = {
+		"Tra alleati, finalmente. Via la cinghia, via la cintura, giù la guardia. Per l'Orda, e per un pisolino.",
+		"Città dell'Orda, guardie dell'Orda, stufato dell'Orda. Posso finalmente smettere di guardarmi le spalle.",
+	},
+	["thb.rest_enter.w27.unbuckle.014"] = {
+		"Ho tenuto le spalle sollevate fino alle orecchie così a lungo che pensavo abitassero lì. Ora sono scese, e mi stupisco di ritrovarmi un collo in mezzo.",
+		"Lungo la strada le spalle mi erano salite fino alle orecchie. Qui finalmente ridiscendono, piano, come uno scalatore prudente da una cengia.",
+	},
+	["thb.rest_enter.w27.unbuckle.015"] = {
+		"fa l'inventario di ogni dolore dal collo in giù, annuisce a ciascuno come un contabile, e poi semplicemente smette di contare.",
+		"si svuota le tasche su una coperta, tra il resto trova un sassolino raccolto chissà dove, lontano, e continua a rigirarlo tra le dita.",
+	},
+	["thb.rest_enter.w27.unbuckle.016"] = {
+		"Ho un dolore alla schiena che mi trascino da miglia. Mi stendo e lascio che sia lui a decidere se restare.",
+		"La rigidità ai fianchi si ritira lentamente, un po' a ogni movimento. La lascio andare al suo passo. Nessuno la insegue.",
+	},
+	["thb.rest_enter.w27.unbuckle.017"] = {
+		"Le spalle hanno appena fatto un rumore che non avevo mai sentito. Niente panico.",
+		"Mi fa male tutto. Splendido. Vuol dire che mi sono {g:fermato|fermata} abbastanza da accorgermene.",
+	},
+	["thb.rest_enter.w27.unbuckle.018"] = {
+		"Il sole ha trovato il pezzo di pelle su cui sono {g:sdraiato|sdraiata}, e mi lavora la schiena come due mani pazienti.",
+		"Luce di sole sulle assi, lenta e pesante. Ci sto dentro a occhi chiusi e lascio che sciolga la giornata nodo dopo nodo.",
+	},
+	["thb.subzone_enter.w27.elder.001"] = {
+		"arriva su Elder Rise mentre qualcuno lascia cadere il coperchio di una pentola con gran fracasso, e nessun anziano alza la testa. Qui la quiete non ha bisogno di difensori.",
+		"giunge tra le vecchie tende proprio mentre un coperchio rotola rumoroso sulla pietra. Nessuno zittisce nessuno: la calma si richiude sul rumore come l'acqua.",
+	},
+	["thb.subzone_enter.w27.elder.002"] = {
+		"Sui pali più antichi di Elder Rise la pittura è sbiadita fino al colore di un tè leggero. Un druido mi ha detto che nessuno li ridipinge: anche lo sbiadire fa parte di ciò che raccontano.",
+		"Quassù i pali dipinti sono chiari come osso vecchio. Nessuno li ritocca, mi dicono: su questa altura hanno il diritto di invecchiare come tutti.",
+	},
+	["thb.subzone_enter.w27.elder.003"] = {
+		"Elder Rise. Mi raddrizzo un po'. Qui tutti si sono guadagnati il diritto di notarlo, se non lo faccio.",
+		"Spalle dritte. Su questa altura persino il muschio sembra avere più anzianità di me.",
+	},
+	["thb.subzone_enter.w27.elder.004"] = {
+		"I druidi di Elder Rise coltivano in vasi incrinati e vecchie ceste piene di terra: una piantina qui, un ciuffo di muschio là sotto una tenda di pelle. Un giardino intero, curato a manciate.",
+		"Qualcuno, su questa altura, alleva il muschio in una ciotola, riparato dagli spifferi da una pelle tesa, e lo annaffia con il palmo a coppa. Su un pianoro di nuda roccia, questa è devozione.",
+		"Una druida è inginocchiata accanto a una cesta di terra scura non più grande di una pentola, e convince tre germogli verdi a uscire. Elder Rise tiene le sue foreste piccole e vicine.",
+	},
+	["thb.subzone_enter.w27.elder.005"] = {
+		"rallenta per lasciar passare un anziano, ma l'anziano si è fermato a metà strada per finire una frase, come se camminare e parlare insieme mancasse di rispetto a entrambe le cose.",
+		"aspetta dietro un vecchio tauren che si è arrestato in mezzo al passaggio, una mano alzata, per concludere un pensiero. Nessuno alle sue spalle borbotta: su Elder Rise una frase ha la precedenza.",
+		"aggira un anziano che si è piantato in mezzo al sentiero per finire un racconto con tutte e due le mani, e nessuno lì intorno sembra trovarlo strano.",
+	},
+	["thb.subzone_enter.w27.elder.006"] = {
+		"Su Elder Rise si lascia riposare una domanda prima di rispondere. Ho chiesto a un druido la strada per una tenda e avrei potuto contare fino a cinque prima della risposta. Che però è arrivata intera.",
+		"I discorsi, su questa altura, hanno dei vuoti dove altrove si metterebbero le interruzioni. Sto imparando ad aspettare che il silenzio passi, invece di riempirlo.",
+	},
+	["thb.subzone_enter.w27.elder.007"] = {
+		"nota quanto siano distanziate le tende di Elder Rise, con lo spazio per una passeggiata lenta e un lungo sguardo, come se affollare i vecchi fosse una forma di scortesia.",
+		"si fa strada tra tende disposte larghe sulla pietra, ognuna con il suo pezzo di silenzio, nessuna così vicina da sentire cosa si dice in quella accanto.",
+		"percorre gli ampi spazi tra le tende, dove ogni vecchio riparo se ne sta in disparte nel suo cerchio di pietra spazzata.",
+	},
+	["thb.subzone_enter.w27.elder.008"] = {
+		"I tauren che passano davanti alla tenda di Magatha Grimtotem non la guardano e non la evitano. Camminano con un passo misurato e regolare, come chi ci si è esercitato a lungo.",
+		"Di chi è quella tenda, ho chiesto. Di Magatha Grimtotem, ha risposto un druido, e poi si è messo a parlare d'altro, piuttosto in fretta.",
+	},
+	["thb.subzone_enter.w27.elder.009"] = {
+		"passa accanto a un druido che divide semi in piccoli sacchetti di pelle e li segna non con la scrittura ma con un nodo: uno, due, tre, un nodo per ogni specie.",
+		"osserva una druida di Elder Rise chiudere un sacchetto di semi con un nodo particolare, saggiarlo col pollice e posarlo in fila con gli altri, distinti soltanto al tatto.",
+	},
+	["thb.subzone_enter.w27.elder.010"] = {
+		"Un'anziana mi ha detto che Elder Rise fu il primo posto dove si stabilirono i vecchi, quando le tribù arrivarono sulle alture. Metti gli anziani in alto, ha detto, e i giovani saliranno dietro di loro.",
+		"A sentire un vecchio druido, le tribù mandarono i più anziani su questa altura prima di chiunque altro, perché gli altri avessero un motivo per salire. Non so se sia vero. Ma ha tutta l'aria di una cosa da tauren.",
+		"Prima i più vecchi: così fu abitata questa altura, dice un druido, perché il resto delle tribù avesse qualcuno verso cui salire. Vero o no, è il genere di storia che i tauren scelgono di conservare.",
+	},
+	["thb.subzone_enter.w27.elder.011"] = {
+		"Una vecchia tauren di Elder Rise ha una cicatrice chiara lungo il braccio, opera dei centauri, ai tempi del vagare. Ne parla come si parla di un inverno duro: con semplicità, senza rancore.",
+		"Gli anziani, quassù, parlano ormai delle razzie dei centauri senza collera. Non è proprio perdono. Somiglia di più a una pietra portata così a lungo da essersi levigata.",
+	},
+	["thb.subzone_enter.w27.elder.012"] = {
+		"Abbasserò la voce. Nessuno me l'ha chiesto. Su Elder Rise nessuno ha mai bisogno di chiederlo.",
+		"Che silenzio. Quel silenzio che ti fa controllare se hai fango sugli stivali.",
+		"Voce bassa, passi lenti. Le regole di Elder Rise, e nessuno le ha mai scritte.",
+	},
+	["thb.subzone_enter.w27.elder.013"] = {
+		"vede un anziano accettare un piccolo fagotto con entrambe le mani, tenerlo per un istante e poi passarlo a un piccolo tauren di passaggio, che se lo porta via con la stessa solennità con cui gli è stato dato.",
+		"guarda un vecchio tauren ricevere un dono avvolto in una pelle, soppesarlo, annuire e passarlo subito a qualcun altro. Su Elder Rise, a quanto pare, un dono deve continuare a camminare.",
+		"vede un dono cambiare mano tre volte nel giro di pochi passi, dall'anziano al druido al piccolo, e ognuno lo tiene un attimo prima di passarlo.",
+	},
+	["thb.subzone_enter.w27.elder.014"] = {
+		"sente due anziani contare sulle dita le tribù che salirono sulle alture, arrivare a numeri diversi e chiudere la questione con una lunga risata cupa.",
+		"ascolta per caso due vecchi tauren discutere, molto lentamente, di quante tribù salirono per prime sui pianori. Nessuno dei due cede, ed entrambi sembrano divertirsi un mondo.",
+	},
+	["thb.subzone_enter.w27.elder.015"] = {
+		"Hamuul Runetotem insegna ai druidi da questa altura, mi dicono. Si vede nei suoi allievi: nessuno ha fretta, e nessuno sembra smarrito.",
+		"I druidi dicono che è l'Arcidruido Hamuul Runetotem a vegliare su Elder Rise. Qualunque cosa insegni, si vede da come si muovono i suoi allievi: senza fretta, e sempre con uno scopo.",
+	},
+	["thb.subzone_enter.w27.elder.016"] = {
+		"Un anziano di Elder Rise mi ha ringraziato, così, dal nulla, per ciò che fece la gente di Thrall quando i centauri avevano messo i tauren alle strette. Sono dell'Orda: ho accettato il grazie per il Capoguerra, e mi è sembrato enorme da portare.",
+		"Quassù ricordano chi attraversò le Barrens per aiutarli. Un vecchio tauren mi ha toccato la spalla e ha detto il nome di Thrall, e ho capito che stava ringraziando tutta la nostra Orda.",
+	},
+	["thb.subzone_enter.w27.elder.017"] = {
+		"Gli anziani della mia gente siedono su questa altura. Passando tra le loro tende, mi accorgo che le corna mi si abbassano un poco, senza che lo decida.",
+		"Ogni tauren porta dentro un pezzo di questa altura: le voci che ci hanno insegnato la pazienza. Chino il capo mentre passo, e lo faccio sul serio.",
+	},
+	["thb.subzone_enter.w27.elder.018"] = {
+		"si ferma accanto a un druido che sta steccando la zampa di un pulcino di plainstrider con due rametti e una striscia di pelle, mormorandogli per tutto il tempo come se gli spiegasse il piano.",
+		"trova una druida di Elder Rise con in grembo un pulcino di plainstrider zoppo, intenta a raddrizzargli la zampa e a parlargli con voce bassa e ragionevole. Il pulcino, sorprendentemente, sembra ascoltare.",
+	},
+	["thb.subzone_enter.w27.elder.019"] = {
+		"Accanto a ogni porta di Elder Rise è appoggiato un bastone da passeggio, ciascuno intagliato in modo diverso. Capisci chi c'è dentro dal bastone fuori, come altrove lo capiresti dagli stivali.",
+		"I bastoni degli anziani restano appoggiati sulle soglie: uno avvolto nel cuoio grezzo, uno pieno di tacche, uno liscio come un sasso di fiume. Un druido mi dice che qui nessuno bussa: si legge il bastone.",
+		"Ogni soglia di Elder Rise ha il suo bastone appoggiato accanto. Quando ne manca uno, gli anziani se ne accorgono prima che qualcuno pensi di chiedere.",
+	},
+	["thb.subzone_enter.w27.elder.020"] = {
+		"trova i fuochi di Elder Rise smorzati sotto le stelle, e qualche vecchio tauren ancora sveglio lì accanto, i volti illuminati dal basso, a parlare di niente in particolare.",
+		"entra nel buio di Elder Rise, dove gli anziani che non riescono a dormire si sono stretti nelle coperte accanto alle braci e parlano con voci appena più forti del crepitio.",
+	},
+	["thb.subzone_enter.w27.elder.021"] = {
+		"Su questa altura un druido ha messo un apprendista seduto su una pelle a non fare nulla. Ogni volta che l'apprendista si agita, la lezione ricomincia. Io, solo a guardare, l'ho già fallita due volte.",
+		"Gli apprendisti druidi di Elder Rise passano una parte sorprendente delle lezioni a stare fermi. Una di loro mi ha detto che è la cosa più difficile che le abbiano chiesto, e ha lottato con un orso.",
+		"L'immobilità, su Elder Rise, è una lezione. Ho visto un apprendista druido sopportarla a denti stretti, mentre il maestro sonnecchiava. O fingeva di farlo.",
+	},
+	["thb.subzone_enter.w27.elder.022"] = {
+		"Su Elder Rise tutti sono più vecchi delle assi su cui siedono. Qui conviene badare alle buone maniere. E ai gomiti.",
+		"Se inciampo quassù, almeno una dozzina di anziani avrà visto di peggio. Consola, a modo suo.",
+	},
+	["thb.subzone_enter.w27.elder.023"] = {
+		"Le pelli delle vecchie tende di Elder Rise sono rattoppate, e molte toppe sono rattoppate a loro volta. Una tenda, quassù, è meno un riparo che il registro di ogni buco che abbia mai avuto.",
+		"Guarda da vicino una qualsiasi tenda di questa altura e troverai rammendi su rammendi, punti di ogni età. Qui non si butta niente finché si può ancora cucire.",
+		"Una tenda di Elder Rise porta i suoi rammendi senza vergogna: una toppa scura, una chiara, una cucitura di tendine più recente delle altre. Qui nessuno nasconde i rattoppi.",
+	},
+	["thb.subzone_enter.w27.elder.024"] = {
+		"osserva un vecchio tauren posare il palmo sulla pietra prima di sedersi, come per chiedere il permesso all'altura, e solo allora sistemarsi sulla coperta.",
+		"nota che gli anziani, qui, toccano il suolo prima di sedersi e di nuovo prima di alzarsi: un piccolo gesto, fatto con tanta naturalezza da sembrare un saluto.",
+		"vede un'anziana sfiorare la pietra con la punta delle dita prima di sedersi, e di nuovo, più lentamente, prima di rialzarsi.",
+	},
+	["thb.subzone_enter.w27.elder.025"] = {
+		"Bel posto per arrivare in fondo a un pensiero, per una volta.",
+		"Piano, piedi. L'altura non ha fretta, e nemmeno chi ci vive.",
+	},
+	["thb.subzone_enter.w27.elder.026"] = {
+		"Niente tamburi su Elder Rise, o almeno io non ne trovo. Quelli che sento arrivano dalle altre alture, smorzati dalla distanza in qualcosa di simile a un bussare lontano.",
+		"Qualunque tamburo abbia la città, sta da un'altra parte. Su questa altura lo senti appena, al di là dei vuoti tra i pianori, come una conversazione in un'altra tenda.",
+	},
+	["thb.subzone_enter.w27.elder.027"] = {
+		"Lascerò questa altura silenziosa come l'ho trovata. Tutto qui, il piano.",
+		"Quassù nessuno mi aspetta, e chissà perché è un sollievo.",
+	},
+	["thb.subzone_enter.w27.elder.028"] = {
+		"riceve una striscia di carne secca da un'anziana che non alza mai gli occhi dal cucito, e che sembra considerare chiusa la faccenda appena la si accetta.",
+		"si vede offrire con un cenno un pezzo di pane schiacciato da un vecchio tauren seduto accanto a una tenda, senza una parola, come se sfamare chi passa facesse parte dello stare seduti lì.",
+		"accetta una manciata di semi tostati da un vecchio tauren seduto sulla soglia di una tenda, offerta senza altra cerimonia che un cenno del capo.",
+	},
+	["thb.subzone_enter.w27.elder.029"] = {
+		"coglie la fine di una storia che un'anziana racconta a un cerchio di piccoli tauren, qualcosa su una mandria e un burrone, e il lamento deluso quando si interrompe sul più bello.",
+		"arriva a portata d'orecchio di un vecchio tauren che racconta ai piccoli gli anni del vagare, proprio mentre dice che il resto può aspettare, tra un coro di proteste.",
+	},
+	["thb.subzone_enter.w27.elder.030"] = {
+		"Qualunque pensiero avessi in testa, su questa altura suona più piccolo.",
+		"Strano. Su Elder Rise nessuno mi dice di rallentare, e io rallento lo stesso.",
+	},
+	["thb.subzone_enter.w27.elder.031"] = {
+		"Su Elder Rise c'è una tenda vuota, spazzata e chiusa con cura. Un druido mi ha detto che chi ci viveva è tornato alla terra, e chi è rimasto non è pronto a smontarla. Nessuno gli mette fretta.",
+		"Una tenda vuota e pulita sta tra le altre, il lembo d'ingresso legato con attenzione. Chi la abitava non c'è più, mi dicono. Quassù anche un'assenza ha diritto a restare un po'.",
+	},
+	["thb.subzone_enter.w27.hunter.001"] = {
+		"si imbatte in un istruttore di guerra che tiene un allievo in posizione bassa e conta ad alta voce, lentamente, perdendo il conto apposta ogni volta che le ginocchia dell'allievo cominciano a tremare.",
+		"guarda un allievo di Hunter Rise accucciato in guardia mentre l'istruttore conta, e sente il conteggio ripartire dal sette, poi di nuovo dal nove.",
+		"arriva mentre un istruttore dà l'alt, e un allievo rimasto accucciato troppo a lungo si rovescia di lato nella polvere tra risate sparse e approvazioni.",
+	},
+	["thb.subzone_enter.w27.hunter.002"] = {
+		"Tre coti al lavoro contemporaneamente su Hunter Rise, e nessuna va a tempo con le altre. Un guerriero mi ha detto che i nervi di chi combatte si giudicano dalla velocità del colpo. Il più svelto è un apprendista.",
+		"Lo stridio delle coti, su questa altura, non si ferma quasi mai. C'è sempre qualcuno che affila qualcosa, e quelli lenti, mi dicono, sono quelli da temere.",
+	},
+	["thb.subzone_enter.w27.hunter.003"] = {
+		"Corde d'arco di tendine ritorto pendono ad asciugare su una fune tra due pali di Hunter Rise, come un bucato che nessuno oserebbe toccare.",
+		"Gli arcai di questa altura torcono il tendine in corde e le appendono a stagionare in fila, ognuna segnata con un ritaglio di pelle colorata per il suo proprietario.",
+	},
+	["thb.subzone_enter.w27.hunter.004"] = {
+		"Hunter Rise. Tutti che squadrano tutti. Io squadro la carne secca, e il resto lo lascio a loro.",
+		"Quanti occhi su questa altura, e nessuno che abbia fretta. Cercherò di non sembrare commestibile.",
+	},
+	["thb.subzone_enter.w27.hunter.005"] = {
+		"scorge un addestratore di bestie di Hunter Rise inginocchiarsi a guardare negli occhi un lupo ancora giovane, a lungo, alla pari, e poi rialzarsi come se tra loro fosse stato concluso un patto.",
+		"osserva un cacciatore accovacciato muso a muso con una bestia appena presa, nessuno dei due che sbatte le palpebre, finché è la bestia a distogliere lo sguardo e il cacciatore annuisce come a un accordo raggiunto.",
+		"indugia mentre un cacciatore e un cinghiale appena addomesticato siedono uno di fronte all'altro sull'altura, immobili, a stabilire tra loro chi comanda.",
+	},
+	["thb.subzone_enter.w27.hunter.006"] = {
+		"I manichini da allenamento di Hunter Rise sono imbottiti d'erba della pianura e rattoppati con avanzi di pelle. Uno è stato rattoppato così spesso che ormai è quasi solo toppe, e continua a incassare.",
+		"Qualcuno, su questa altura, rimbottisce i manichini ogni pochi scontri, in ginocchio con una bracciata d'erba secca. È il lavoro più paziente in un posto pieno di gente paziente.",
+		"Su Hunter Rise anche i manichini hanno una storia. Uno pende un po' a sinistra, mi ha detto un guerriero, perché un istruttore una volta lo colpì più forte di qualunque essere vivente.",
+	},
+	["thb.subzone_enter.w27.hunter.007"] = {
+		"entra in un raschiare costante che arriva da qualche parte tra le tende: conciatori chini sui banchi, che lavorano l'interno di una pelle con colpi lunghi e pazienti.",
+		"segue un raspare ritmico fino a un conciatore inginocchiato su una pelle, che ci passa sopra un coltello ricurvo con colpi così regolari che si potrebbero contare.",
+		"sente il lungo raschio di un coltello da scarnatura e il grugnito del conciatore alla fine di ogni passata, un ritmo su cui sembra lavorare tutto quell'angolo dell'altura.",
+	},
+	["thb.subzone_enter.w27.hunter.008"] = {
+		"Il terreno da combattimento di Hunter Rise viene rastrellato dopo ogni scontro. Il rastrello tocca a chi ha perso. Sembra sia l'usanza, e nessuno la discute.",
+		"Dopo ogni scontro nel cortile la terra viene spianata di nuovo, e i segni del combattimento spariscono. La lezione resta, le impronte no.",
+		"Chi perde sul terreno di combattimento lo rastrella per la coppia successiva. Ho appena visto lo stesso tauren rastrellarlo tre volte, con una dignità sempre maggiore.",
+	},
+	["thb.subzone_enter.w27.hunter.009"] = {
+		"Parecchi sguardi, qui, e tutti pazienti. Meglio tenere le mani in vista.",
+		"Ammirerò tutto ad alta voce e non toccherò niente. Su questa altura mi sembra il modo educato.",
+	},
+	["thb.subzone_enter.w27.hunter.010"] = {
+		"Due cacciatori di Hunter Rise si stanno raccontando una caccia solo con le mani, senza smettere di lavorare. L'appostamento, l'attesa, il balzo. Nemmeno una parola.",
+		"Qui i cacciatori parlano con le mani mentre le mani sono occupate. Ho visto un intero inseguimento descritto nel movimento di un ago che tira il tendine.",
+	},
+	["thb.subzone_enter.w27.hunter.011"] = {
+		"gira intorno a un guerriero seduto con un elmo ammaccato tra le ginocchia, che lo riporta tondo a colpi di sasso mentre un tauren lì vicino fa una smorfia a ogni botta.",
+		"sente il tonfo sordo della pietra sul metallo e trova un guerriero di Hunter Rise che toglie l'ammaccatura da un elmo, fermandosi tra un colpo e l'altro a socchiudere gli occhi sulla forma.",
+		"trova un guerriero di Hunter Rise che raddrizza una fibbia piegata tra due pietre, portandosela davanti all'occhio dopo ogni colpetto come un gioielliere.",
+	},
+	["thb.subzone_enter.w27.hunter.012"] = {
+		"Un cacciatore brizzolato di questa altura mi ha mostrato quanto lontano sa ancora lanciare una lancia, e ha detto, senza vantarsi, che quella distanza gliel'hanno insegnata i centauri.",
+		"I cacciatori più anziani di Hunter Rise misurano la gittata in un modo che non avevo mai sentito: quanto spazio poteva coprire un centauro prima che tu tirassi di nuovo. Lo dicono con semplicità, come chi dà una ricetta.",
+	},
+	["thb.subzone_enter.w27.hunter.013"] = {
+		"passa davanti a una rastrelliera di collari e guinzagli di pelle intrecciata, di misure che vanno da quella per una lince fino a una che dev'essere per un orso.",
+		"nota la rastrelliera di un addestratore, carica di collari di ogni misura: il più piccolo non più largo di un polso, il più grande abbastanza ampio da infilarlo sulla testa di un tauren.",
+		"sosta davanti a una rastrelliera di collari per bestie, alcuni semplici, altri borchiati, uno minuscolo e ornato di perline, fatto chiaramente per qualcosa di molto amato.",
+	},
+	["thb.subzone_enter.w27.hunter.014"] = {
+		"I piccoli della città vengono su Hunter Rise per gli scarti che i conciatori buttano, e se ne vanno con borse da fionda e tamburelli grandi come un palmo.",
+		"Un conciatore, qui, tiene accanto al banco una cesta di ritagli apposta per i piccoli. Ci frugano dentro come mercanti al mercato, serissimi.",
+	},
+	["thb.subzone_enter.w27.hunter.015"] = {
+		"guarda un istruttore di guerra spostare di lato lo zoccolo di un allievo con il calcio di un bastone, senza una parola, più e più volte, finché non resta finalmente al suo posto.",
+		"segue con gli occhi un istruttore di Hunter Rise che corregge una guardia con la sola punta del bastone: un colpetto al ginocchio, uno allo zoccolo, una lunga occhiata, e un altro colpetto.",
+		"nota un istruttore mettersi alle spalle di un allievo e premergli giù le spalle con mani pesanti finché la guardia non è abbastanza bassa, poi andarsene senza dire niente.",
+	},
+	["thb.subzone_enter.w27.hunter.016"] = {
+		"I cortili di Orgrimmar somigliano a questa altura, solo con più fretta. I tauren colpiscono forte uguale. Semplicemente ci pensano prima.",
+		"Gli stessi suoni di un cortile d'addestramento orchesco: grugniti, zuffe, un istruttore che urla. Ma i tauren urlano meno e aspettano di più, e i loro allievi finiscono a terra lo stesso.",
+	},
+	["thb.subzone_enter.w27.hunter.017"] = {
+		"sente un cacciatore fischiare tre note per il suo animale, vede due bestie diverse alzare la testa, e solo una si degna di venire.",
+		"si volta al fischio di un cacciatore dall'altra parte dell'altura: anche un cinghiale, un felino e un falco si girano, e il cinghiale, che nessuno aveva chiamato, arriva trotterellando lo stesso.",
+		"china la testa mentre un fischio acuto di due note attraversa l'altura e un falco cala da un palo sul guanto di un cacciatore, e intanto tutte le bestie intorno fingono di non essersene accorte.",
+	},
+	["thb.subzone_enter.w27.hunter.018"] = {
+		"Agli istruttori di guerra di Hunter Rise piace dire che uno scontro perso lentamente insegna più di uno vinto in fretta. A giudicare dagli allievi, ne perdono parecchi, e molto lentamente.",
+		"Un'istruttrice mi ha detto che preferisce vedere un allievo cadere bene piuttosto che vincere male. Il cortile, di conseguenza, è pieno di cadute fatte con grande esercizio.",
+	},
+	["thb.subzone_enter.w27.hunter.019"] = {
+		"arriva su Hunter Rise mentre la luce si fa rossa su Mulgore, e i cacciatori richiamano le loro bestie dal bordo una per una, contandole come un mandriano a fine giornata.",
+		"giunge sull'altura al crepuscolo, mentre i cacciatori arrotolano le corde, coprono i banchi e sistemano i loro animali sul bordo, dove l'ultima luce si allunga sulla pianura.",
+	},
+	["thb.subzone_enter.w27.hunter.020"] = {
+		"Un cacciatore di qui tiene un fascio di aste impennate con le piume di tre uccelli diversi, e giura che ognuna vola con un carattere suo. Suona come superstizione; ha l'aria dell'esperienza.",
+		"Le piume contano, su questa altura. Falco per un tiro, gufo per un altro, mi dicono. Ho annuito come se l'avessi sempre saputo.",
+	},
+	["thb.subzone_enter.w27.hunter.021"] = {
+		"Ogni bestia di questa altura ha già deciso se le piaccio. Vorrei tanto sapere il verdetto.",
+		"Qualcosa con i baffi mi ha appena annusato uno stivale e se n'è andato poco colpito. Giusto.",
+	},
+	["thb.subzone_enter.w27.hunter.022"] = {
+		"Un arcaio di Hunter Rise tiene una striscia di corno sopra una pentola fumante e la piega di un dito, aspetta, e la piega ancora. Un arco, a quanto pare, è fatto soprattutto di attesa.",
+		"Qui qualcuno sta convincendo una striscia di corno a curvarsi sopra il vapore, così lentamente che non la vedevo muoversi. Torna più tardi, ha detto l'arcaio, e sarà un arco.",
+	},
+	["thb.subzone_enter.w27.hunter.023"] = {
+		"si scansa da due guerrieri che si girano intorno sulla terra battuta, muti fino al primo colpo, poi ruggenti all'unisono, come se il rumore appartenesse al colpo.",
+		"arriva al secco schiocco di due bastoni d'allenamento che si incontrano, e al grugnito basso e soddisfatto di un istruttore che ha visto un allievo parare finalmente in tempo.",
+		"passa rasente a una coppia che si allena proprio mentre un guerriero va giù di schianto, rotola e si rialza ridendo, e l'altro gli tende una mano subito afferrata.",
+	},
+	["thb.subzone_enter.w27.hunter.024"] = {
+		"Sulla rastrelliera dell'addestratore c'è un collare consumato e liscio che non viene mai offerto. Un cacciatore mi ha detto che la sua bestia non è tornata da Stonetalon, e il collare resta lì.",
+		"Su Hunter Rise c'è un guinzaglio di vecchia pelle intrecciata appeso in disparte dagli altri, che nessuno tocca. Nessuno me l'ha spiegato. Non ce n'era bisogno.",
+	},
+	["thb.subzone_enter.w27.hunter.025"] = {
+		"Bel baccano quassù. Legno contro legno, un istruttore che urla, qualcuno che perde e ci ride sopra.",
+		"Questa altura ha il suono del lavoro. Lavoro onesto, di quello che lascia lividi.",
+	},
+	["thb.subzone_enter.w27.hunter.026"] = {
+		"incrocia un cacciatore che taglia a fette spesse una coscia affumicata e le distribuisce a chiunque gli stia vicino, bestia o guerriero, senza guardare chi.",
+		"nota una pentola di qualcosa di sostanzioso che sobbolle al margine del terreno d'allenamento, e come ogni guerriero che finisce uno scontro passi a prenderne un mestolo prima di dire una parola.",
+		"si vede offrire un mestolo dalla pentola al margine del terreno d'allenamento da un guerriero convinto che chiunque le stia vicino se ne sia guadagnato un po'.",
+	},
+	["thb.subzone_enter.w27.hunter.027"] = {
+		"Su Hunter Rise gli scuoiatori si giudicano dal numero di tagli. Un tauren mi ha mostrato una pelliccia con un'unica cucitura lungo il ventre, più fiero di qualunque guerriero del cortile.",
+		"Qui una pelliccia pulita è un vanto. Meno tagli, mani migliori, dice un cacciatore, e ne solleva una con una cucitura così dritta che sembra disegnata.",
+	},
+	["thb.subzone_enter.w27.hunter.028"] = {
+		"si scansa mentre un cinghiale addomesticato scappa con il guanto di un guerriero, e il guerriero lo insegue per mezza altura, con il profondo e silenzioso divertimento di tutti i cacciatori presenti.",
+		"vede la lince di un cacciatore rubare una striscia di cuoio da un banco, e il conciatore sospirare, posare il coltello e andare a trattare.",
+		"vede il lupo di un cacciatore allontanarsi trotterellando con un intero rotolo di corda, e tre tauren alzarsi dal lavoro insieme, lentamente, con la stanchezza di chi ci è già passato.",
+	},
+	["thb.subzone_enter.w27.hunter.029"] = {
+		"Ogni istruttore di questa altura ha l'aria di aver già indovinato dove sbaglierò.",
+		"Qui intorno una lezione sta andando male a qualcuno. Per una volta non a me.",
+	},
+	["thb.subzone_enter.w27.hunter.030"] = {
+		"Un guerriero siede su un ceppo di Hunter Rise con uno zoccolo appoggiato su un blocco mentre un amico glielo pareggia con la raspa. Qui, mi dicono, ogni combattente tiene in ordine il proprio appoggio.",
+		"Qualcuno, su questa altura, lima lo zoccolo di un guerriero con una raspa, e il guerriero brontola per tutto il tempo. L'equilibrio, dice chi lima, comincia dal basso.",
+	},
+	["thb.subzone_enter.w27.pools.001"] = {
+		"entra nei Pools of Vision, e il rumore della città svanisce alla prima curva della roccia, come se alle sue spalle fosse ricaduto un pesante lembo di tenda.",
+		"passa nella grotta sotto Spirit Rise, dove i tamburi e le voci della città si assottigliano fino a sparire in pochi passi e la roccia si mette ad ascoltare al loro posto.",
+		"entra nel fresco della grotta sotto Spirit Rise, dove la pietra è umida e vicina, e la città lassù sembra all'improvviso lontanissima.",
+	},
+	["thb.subzone_enter.w27.pools.002"] = {
+		"Nei Pools of Vision i miei passi mi tornano indietro con un attimo di ritardo, più morbidi, come se la grotta li provasse prima di restituirli.",
+		"Ogni passo, quaggiù, fa eco una volta e si spegne. Cammina più piano e l'eco si fa più educata. Ho cominciato a muovermi come un ospite.",
+	},
+	["thb.subzone_enter.w27.pools.003"] = {
+		"Nei Pools of Vision un mago Reietto misura il bordo dell'acqua con una cordicella a nodi e prende appunti. I tauren vengono qui per vedere; il mago, a quanto pare, per fare rilievi.",
+		"Uno dei Reietti, quaggiù, studia le pozze come un erudito studia un libro scritto in una lingua che legge a metà: da vicino, con pazienza, e con un filo d'impazienza alla fine.",
+		"Il mago Reietto di quaggiù ha riempito mezzo taccuino sulle pozze e non sembra più vicino a niente. I tauren osservano lo sforzo con una specie di pietà gentile.",
+	},
+	["thb.subzone_enter.w27.pools.004"] = {
+		"Fresco, buio e silenzioso. Se i Reietti volevano un angolo di questa città, hanno scelto bene.",
+		"Pools of Vision. Le domande me le tengo per me. L'acqua sembra averne già abbastanza.",
+	},
+	["thb.subzone_enter.w27.pools.005"] = {
+		"cerca con lo sguardo una lampada e non ne trova nessuna che spieghi la luce: il chiarore fioco, quaggiù, sembra sollevarsi dalle pozze stesse, debole e costante.",
+		"nota che le cose più luminose della grotta sono le pozze, che trattengono una luce pallida venuta, sembra, da qualche punto sotto la loro superficie.",
+		"lascia che gli occhi si abituino alla penombra della grotta finché le pozze non spiccano come le cose più chiare, appena illuminate da una fonte che non riesce a trovare.",
+	},
+	["thb.subzone_enter.w27.pools.006"] = {
+		"Nei Pools of Vision uno sciamano tauren e un sacerdote Reietto si sono incrociati e si sono fatti un cenno, lo stesso piccolo cenno, nello stesso istante. Dentro c'era un accordo intero.",
+		"Qui sotto tauren e Reietti si sfiorano sui sentieri stretti. Nessuno si scansa più del necessario. Qualcuno, chissà dove, ha deciso che poteva funzionare.",
+	},
+	["thb.subzone_enter.w27.pools.007"] = {
+		"si accovaccia a toccare la pozza più vicina e ritrae subito le dita: l'acqua è così gelida da far dolere le nocche, e immobile in un modo perfetto e inquietante.",
+		"immerge una mano sul bordo di una pozza e sente il gelo arrivare dritto all'osso, mentre la superficie oltre le dita non trema nemmeno.",
+		"tocca il bordo di una pozza e trova la pietra più gelida dell'acqua, liscia come il corno, come se qualcuno l'avesse accarezzata per moltissimo tempo.",
+	},
+	["thb.subzone_enter.w27.pools.008"] = {
+		"Sulle cenge di roccia accanto ai Pools of Vision stanno piccole offerte: una perlina intagliata, un pizzico di grano, una treccia di pelo. Nessuno le tocca. Se le prende piano l'umidità.",
+		"Qualcuno ha lasciato un mucchietto di grano su una pietra accanto all'acqua, quaggiù, forse per ringraziare. La grotta lo custodisce con cura, come custodisce tutto.",
+	},
+	["thb.subzone_enter.w27.pools.009"] = {
+		"Quaggiù fanno eco persino i pensieri. Meglio pensarne di più silenziosi.",
+		"Bella grotta. Parlerò sottovoce. Lo fanno tutti, e non voglio essere l'unica voce forte.",
+	},
+	["thb.subzone_enter.w27.pools.010"] = {
+		"I Pools of Vision sanno di pietra bagnata e di minerali antichi e, dall'angolo dove i Reietti tengono le loro lezioni, di qualcosa di più pungente, come lo scaffale di uno speziale lasciato senza tappi.",
+		"Due odori in questa grotta: quello pulito dell'acqua, e quello amaro che i Reietti si portano dietro. Non si mescolano. Fanno a turno.",
+	},
+	["thb.subzone_enter.w27.pools.011"] = {
+		"si accorge che nessuno cammina tra le pozze in linea retta. Uno sciamano mormora che non si scavalca il riflesso di un altro, e gira con cura lungo il bordo per mostrare come si fa.",
+		"vede i tauren della grotta seguire percorsi tortuosi intorno all'acqua, senza mai attraversare i lunghi riflessi degli altri: una cortesia che uno sciamano lì accanto definisce antichissima.",
+		"segue l'esempio di uno sciamano e fa il giro lungo tra due pozze, badando a non attraversare la sagoma sbiadita del riflesso di qualcun altro sull'acqua.",
+	},
+	["thb.subzone_enter.w27.pools.012"] = {
+		"Le pozze riflettono la volta della grotta così nitidamente che la grotta sembra scendere quanto sale. Stando in mezzo, non so più quale metà sia vera.",
+		"Guarda nell'acqua, quaggiù, e la volta di pietra ti restituisce lo sguardo, capovolta e perfetta. Una seconda grotta intera, che aspetta sotto la prima.",
+		"Anche la volta, nei Pools of Vision, sta dentro l'acqua, con ogni sua crepa, tanto che mi ritrovo a camminare con cautela, come se potessi cadere verso l'alto.",
+	},
+	["thb.subzone_enter.w27.pools.013"] = {
+		"sente un sacerdote Reietto dare una lezione in un sussurro, e scopre che quaggiù il sussurro arriva più lontano di quanto arriverebbe un grido.",
+		"coglie ogni parola di una lezione mormorata da un maestro Reietto dall'altra parte della grotta: la roccia porta quella voce secca con la fedeltà di un corriere.",
+		"tende l'orecchio al mormorio secco di un maestro Reietto che scivola lungo le pareti della grotta, così chiaro anche a questa distanza che l'allievo accanto a lui sembra quasi superfluo.",
+	},
+	["thb.subzone_enter.w27.pools.014"] = {
+		"L'acqua mi mostra esattamente ciò che sono. Almeno non trasale, il che è più di quanto riescano a fare quasi tutte le facce lassù in città.",
+		"I tauren vengono qui a vedere il futuro nelle pozze. Quando mi sporgo io, vedo la mia mascella e i buchi che ci sono. Lo chiamerei il presente.",
+	},
+	["thb.subzone_enter.w27.pools.015"] = {
+		"Gli sciamani della mia gente vengono qui a vedere. Io vengo a sedermi accanto all'acqua e a lasciare che sia acqua. La Madre Terra accoglie tutti e due i tipi di visitatore.",
+		"Quaggiù, nei Pools of Vision, non chiedo niente. Mi basta sapere che qui, nel fresco e nel buio, c'è la pazienza degli antenati, e che mi è permesso avvicinarmi.",
+	},
+	["thb.subzone_enter.w27.pools.016"] = {
+		"sente un tauren canticchiare piano da qualche parte tra le pozze, e la grotta gli restituisce il motivo a pezzi, un po' fuori ordine.",
+		"ascolta un mormorio a bocca chiusa che attraversa l'acqua da qualcuno che non si vede, spezzato dalla roccia e rimandato indietro in tre o quattro echi più deboli.",
+		"sente qualcuno, fuori vista, cominciare un canto sommesso e fermarsi dopo poche note, e la grotta continua per un attimo a cantarne il frammento da sola.",
+	},
+	["thb.subzone_enter.w27.pools.017"] = {
+		"Una delle pozze della grotta è lattiginosa, mentre le altre sono limpide, e nessuno ci si siede accanto. Non ho chiesto perché. Ho deciso di non sedermici nemmeno io.",
+		"La pozza torbida in fondo viene evitata da tutti, sciamani compresi. Qualunque cosa mostri, nessuno sembra ansioso di vederla.",
+	},
+	["thb.subzone_enter.w27.pools.018"] = {
+		"Un apprendista Reietto evoca una piccola luce tremolante sopra una delle pozze, e una tauren lì vicino continua a schiarirsi la gola finché non si spegne. Quaggiù la cortesia ha molte forme.",
+		"Qualcuno ha provato un po' di magia accanto all'acqua e si è preso una lunga occhiata muta da uno sciamano. La magia è finita lì, e nessuno ha aperto bocca.",
+	},
+	["thb.subzone_enter.w27.pools.019"] = {
+		"Alcuni degli sciamani più anziani dicono che fu una visione apparsa in un'acqua come questa a dire alle tribù di smettere di vagare e di salire. Che sia storia o una bella leggenda, la raccontano sempre allo stesso modo.",
+		"Una sciamana mi ha detto che le alture furono scelte in una visione, tanto tempo fa, in pozze molto simili a queste. Le ho chiesto se da allora le pozze abbiano mostrato altro di così importante. Mostrano molto, ha risposto; è il guardare che è raro.",
+	},
+	["thb.subzone_enter.w27.pools.020"] = {
+		"segue una fila di impronte di zoccoli bagnate sulla pietra tra le pozze, ognuna che sbiadisce sotto i suoi occhi, l'ultima traccia di chi è passato prima.",
+		"nota impronte umide sulla roccia asciutta, zoccoli e stivali insieme, che si restringono piano ai bordi mentre la grotta si riprende l'acqua.",
+		"scavalca una scia di impronte umide che arriva al bordo dell'acqua e lì si ferma, come se chi le ha lasciate fosse rimasto a lungo in piedi e poi se ne fosse andato.",
+	},
+	["thb.subzone_enter.w27.pools.021"] = {
+		"Acqua quieta. Mi viene voglia di dire una cosa vera, solo per vedere se resta ferma.",
+		"Posto strano. Tutto quello che avevo pensato di dire lassù, quaggiù sembra troppo forte.",
+	},
+	["thb.subzone_enter.w27.pools.022"] = {
+		"osserva un tauren sciacquarsi le mani in un catino posto lontano dalle pozze prima di avvicinarsi, come ci si pulirebbe gli stivali sulla soglia di una tenda.",
+		"vede una sciamana fermarsi presso una piccola vasca di pietra vicino all'imbocco della grotta, bagnarsi la punta delle dita e posarle sulle palpebre prima di proseguire verso l'acqua.",
+		"vede una tauren fermarsi davanti alle pozze, sfilarsi una perlina dalla criniera e posarla su una cengia, come se davanti all'acqua si dovesse arrivare con qualcosa in meno.",
+	},
+	["thb.subzone_enter.w27.pools.023"] = {
+		"Gli istruttori Reietti sembrano molto a loro agio nei Pools of Vision. Pietra fresca, luce bassa, acqua che gocciola. Dev'essere come una Undercity più piccola e più cordiale.",
+		"Tra tutti i posti di questa città, i Reietti hanno scelto la grotta. Non mi sorprende. E non posso dire che non gli si addica.",
+	},
+	["thb.subzone_enter.w27.pools.024"] = {
+		"sfila davanti a un vecchio tauren seduto presso una pozza, con gli occhi sbiaditi dall'età, rivolto comunque verso l'acqua, come se non fosse certo per vedere che si trova lì.",
+		"vede un'anziana cieca sistemata sul bordo dell'acqua, il capo chino verso una superficie che non può vedere, perfettamente contenta di farle compagnia.",
+		"fa un cenno a una vecchia tauren che non vede più, seduta con le mani sulle ginocchia accanto a una pozza, il viso che si volta verso ogni piccolo suono dell'acqua.",
+	},
+	["thb.subzone_enter.w27.pools.025"] = {
+		"Mentre ero lì, un piccolo tauren si è infilato nei Pools of Vision, ha visto l'acqua, è rimasto a bocca aperta ed è stato riportato fuori sottobraccio da un Bluffwatcher, protestando sottovoce.",
+		"Pare che i piccoli non debbano venire quaggiù. Uno ci è venuto, ed è stato riaccompagnato fuori per la collottola, ancora col collo allungato per vedere l'acqua da sopra una spalla larga.",
+	},
+	["thb.subzone_enter.w27.pools.026"] = {
+		"Qualunque cosa ti mostri l'acqua, tienila per te. Non ti chiederò niente.",
+		"Mi siedo un po'. Niente visioni, per favore. Solo il silenzio.",
+	},
+	["thb.subzone_enter.w27.pools.027"] = {
+		"scivola oltre un istruttore Reietto che sfoglia un libro avvolto in una tela cerata contro l'umidità, scoprendone una pagina sola prima di ricoprirlo.",
+		"nota un maestro Reietto che ripara un libro aperto sotto un lembo di tela cerata, leggendo nella luce fioca della grotta con la pazienza di chi può aspettare la fine di qualunque cosa.",
+		"osserva che i libri degli istruttori Reietti stanno tutti su una mensola di roccia asciutta, ben sopra l'acqua, avvolti e legati, come gatti che tengono le zampe fuori da una pozzanghera.",
+	},
+	["thb.subzone_enter.w27.pools.028"] = {
+		"Un'apprendista sciamana si è inginocchiata accanto a una pozza e ha detto di vedere acqua. Guarda ancora, le ha detto il maestro. Lei ha guardato ancora e ha detto acqua, più lentamente. Il maestro è sembrato soddisfatto.",
+		"Quaggiù la lezione pare essere guardare finché la parola acqua non basta più. Ho sentito un'apprendista provare a dirla in quattro modi diversi.",
+	},
+	["thb.subzone_enter.w27.pools.029"] = {
+		"Acqua ferma, roccia fresca, niente che sbatte. Non sono così in ordine da settimane.",
+		"Finalmente un angolo di questa città dove niente mi tira le maniche.",
+	},
+	["thb.subzone_enter.w27.pools.030"] = {
+		"C'è qualcosa nei Pools of Vision che fa sembrare i pensieri che ho con me molto grandi e molto lontani, tutto insieme.",
+		"Accanto all'acqua continuo a pensare a cose che volevo dire a qualcuno e non ho detto. La grotta non giudica. Resta solo immobile mentre ci penso.",
+	},
+	["thb.subzone_enter.w27.spirit.001"] = {
+		"passa accanto ai totem di Spirit Rise e scorge piccole cose infilate nelle crepe del legno intagliato: una perlina, un filo d'erba ritorto, un ciuffo di pelo, ognuna lasciata da qualcuno che ci credeva.",
+		"nota le offerte incastrate nelle fenditure dei totem: una perla di conchiglia in uno, un nodo di filo rosso in un altro, nessuna sfarzosa e nessuna dimenticata.",
+		"trova un totem di Spirit Rise con un'unica piuma grigia infilata in una crepa all'altezza del ginocchio, proprio dove arriva una mano piccola.",
+	},
+	["thb.subzone_enter.w27.spirit.002"] = {
+		"Gli allievi sciamani di Spirit Rise si esercitano in coppia: uno chiama, l'altro ascolta. Uno sciamano mi ha detto che a chi ascolta tocca la parte più dura, e a giudicare dalla faccia dell'ascoltatore, ci credo.",
+		"Su Spirit Rise si insegna ad ascoltare prima di parlare. Due apprendisti siedono schiena contro schiena: uno mormora, l'altro si sforza di sentire qualcosa che non sia il mormorio.",
+		"Su questa altura due apprendisti sciamani siedono a occhi chiusi e fanno a turno: uno parla a un piccolo fuoco, l'altro prova a capire cosa gli ha risposto il fuoco. Nessuno dei due sembra sicuro.",
+	},
+	["thb.subzone_enter.w27.spirit.003"] = {
+		"osserva uno sciamano versare un filo d'acqua su una pietra rovente e chinarsi sul sibilo, la testa inclinata, come se la pietra avesse qualcosa da dire e lo dicesse in fretta.",
+		"arriva mentre una sciamana fa gocciolare acqua su un sasso tolto dal fuoco e ascolta, gli occhi socchiusi, il sibilo e lo scricchiolio mentre si raffredda.",
+		"si ferma vicino a una sciamana che spruzza gocce su una pietra scaldata dal fuoco e ne conta i sibili sottovoce.",
+	},
+	["thb.subzone_enter.w27.spirit.004"] = {
+		"I Reietti tengono il loro angolo di Spirit Rise in perfetto ordine, come fanno gli ospiti quando non sono sicuri di essere graditi. I tauren hanno smesso quasi del tutto di fissarli. Quasi.",
+		"Tra le tende degli sciamani, gli istruttori Reietti hanno il loro piccolo ordine: tutto squadrato, niente lasciato in giro. Un ospite attento resta comunque un ospite.",
+	},
+	["thb.subzone_enter.w27.spirit.005"] = {
+		"Su Spirit Rise si parla con tutto. I fuochi, le pietre, l'acqua. Io mi sento un po' fuori dal giro.",
+		"Spirit Rise. Un cenno ai totem. Costa meno che scoprire cosa succede se non lo faccio.",
+	},
+	["thb.subzone_enter.w27.spirit.006"] = {
+		"passa davanti a una fila di ciotole allineate lungo la parete di una tenda, ognuna con terra di un colore diverso, rossa, ocra, quasi nera, e uno sciamano che ne prende un pizzico da ciascuna.",
+		"nota uno sciamano di Spirit Rise inginocchiato davanti a ciotole di terra ordinate per colore, intento a sfregarne un pizzico tra pollice e indice come un mercante che saggia una stoffa.",
+		"vede uno sciamano di Spirit Rise mescolare due terre di colore diverso nel palmo, aggrottare la fronte e rimetterle nelle rispettive ciotole, granello per granello.",
+	},
+	["thb.subzone_enter.w27.spirit.007"] = {
+		"Persino i piccoli camminano con attenzione su Spirit Rise. Ne ho visto uno inseguirne un altro fin sotto un totem, fermarsi di colpo, girargli intorno piano e solo dopo rimettersi a correre.",
+		"I piccoli tauren corrono dappertutto in città, ma non su questa altura. Qui rallentano davanti a ogni totem, come si rallenta passando accanto a un anziano che dorme.",
+	},
+	["thb.subzone_enter.w27.spirit.008"] = {
+		"Gli apprendisti sciamani di Spirit Rise fanno avanti e indietro con otri d'acqua senza sosta. Uno mi ha detto che è la prima lezione, e l'ultima, e tutte quelle in mezzo.",
+		"Un'apprendista sciamana mi è passata accanto con due otri gocciolanti e una faccia scontenta. Portare l'acqua, ha detto, è il modo in cui l'acqua decide se conoscerti.",
+	},
+	["thb.subzone_enter.w27.spirit.009"] = {
+		"I focolari di Spirit Rise sono i più curati della città: cenere spazzata, pietre del cerchio abbinate, un custode per ciascuno. Altrove un fuoco da cucina è un attrezzo. Qui è un ospite.",
+		"Ogni fuoco di questa altura ha qualcuno che ne risponde. Lo capisci dalle pietre che lo circondano, scelte e posate con la stessa cura dei pali di una tenda.",
+		"Su Spirit Rise nessun fuoco resta senza custode. Ne ho passati sei, e accanto a ognuno c'era qualcuno seduto, come si siede accanto a un amico.",
+	},
+	["thb.subzone_enter.w27.spirit.010"] = {
+		"passa accanto a un apprendista sciamano con una bruciatura su una manica e odore di pelo strinato, e un maestro accanto a lui che si guarda bene dal farglielo notare.",
+		"vede un apprendista sciamano spegnere a pacche un polsino che fuma, guardarsi intorno per capire chi l'abbia visto e incontrare la faccia perfettamente impassibile del maestro.",
+		"nota che gli apprendisti di Spirit Rise hanno quasi tutti un sopracciglio più corto dell'altro. Gli sciamani che insegnano il fuoco hanno facce molto composte.",
+	},
+	["thb.subzone_enter.w27.spirit.011"] = {
+		"Un guerriero ferito giace su una coperta a Spirit Rise mentre uno sciamano gli canticchia sopra, e un sacerdote Reietto gli controlla le bende senza dire una parola. Due modi di guarire, un solo paziente.",
+		"I feriti, su Spirit Rise, vengono portati dagli sciamani, e da qualche tempo anche dai sacerdoti Reietti. Li ho visti chini tutti e due sulla stessa branda, senza che nessuno cedesse il posto all'altro.",
+	},
+	["thb.subzone_enter.w27.spirit.012"] = {
+		"Attenzione alle offerte, ai fuochi, ai piedi. Su Spirit Rise c'è parecchio a cui badare.",
+		"Meglio guardare dove metto gli stivali. Qui metà delle pietre sembra appartenere a qualcuno.",
+	},
+	["thb.subzone_enter.w27.spirit.013"] = {
+		"Su un gradino di Spirit Rise c'è un catino d'acqua che nessuno tocca. Ho chiesto se fosse da bere. Perché l'acqua possa riposare, ha detto lo sciamano, come se la risposta fosse ovvia.",
+		"Accanto ad alcune soglie stanno ciotole basse piene d'acqua, lasciate in pace. Una sciamana mi ha detto che l'acqua si stanca di essere portata in giro e vuole un posto dove sedersi.",
+		"Qualcuno ha lasciato una ciotola d'acqua limpida su un gradino e se n'è andato. Su un'altra altura sarebbe una dimenticanza. Su Spirit Rise, probabilmente, è voluto.",
+	},
+	["thb.subzone_enter.w27.spirit.014"] = {
+		"sente salire un canto da qualche parte tra le tende, un canto che non si fa mai più forte, solo più lungo, finché sembra meno una melodia che una parte dell'altura.",
+		"entra nel suono di una cantilena bassa che continua senza salire, costante come l'acqua sulla pietra, e vede che nessuno su Spirit Rise le presta un'attenzione particolare.",
+		"ascolta per un momento un canto che passa tra le tende, basso e senza interruzioni, di quelli che sembrano cominciati molto prima di chiunque e destinati a durare molto dopo.",
+	},
+	["thb.subzone_enter.w27.spirit.015"] = {
+		"Gli sciamani di Spirit Rise parlano di terra, fuoco, acqua e aria come di parenti: di quelli difficili, che si amano e si vanno a trovare con prudenza.",
+		"Uno sciamano mi ha detto che gli elementi non sono servi né padroni: somigliano di più a vicini con la memoria lunga. Su questa altura tutti si comportano di conseguenza.",
+	},
+	["thb.subzone_enter.w27.spirit.016"] = {
+		"osserva una sciamana soppesare a lungo due pietre della stessa grandezza nei palmi, posarne una e mettersi in tasca l'altra, senza che si capisca come abbia scelto.",
+		"si ferma accanto a uno sciamano che fruga in una cesta di sassi di fiume, portandoseli all'orecchio uno dopo l'altro e rimettendone giù quasi tutti.",
+		"vede uno sciamano rigirare una pietra piatta in una mano, e poi posarla su un gradino con la cura di chi restituisce una cosa avuta in prestito.",
+	},
+	["thb.subzone_enter.w27.spirit.017"] = {
+		"Accanto ai grandi totem di Spirit Rise ce ne sono alcuni piccoli e storti, intagliati dagli apprendisti. Nessuno ha buttato via quelli venuti male. Stanno lì con gli altri, a invecchiare.",
+		"Certi totem quassù sono chiaramente opera di un apprendista: una faccia storta, un naso troppo grosso. Ricevono le stesse piume dei capolavori.",
+	},
+	["thb.subzone_enter.w27.spirit.018"] = {
+		"Su questa altura gli sciamani della mia gente parlano per gli elementi. Mi tolgo dalla loro strada con qualcosa di molto simile all'orgoglio.",
+		"Il suono di questa altura, le voci basse e il crepitio, lo conosce ogni tauren. Mi fa bene sentirlo.",
+	},
+	["thb.subzone_enter.w27.spirit.019"] = {
+		"Qui gli sciamani tauren parlano a spiriti felici di rispondere. Vorrei sapere cosa sentirebbero se provassero a parlare al mio.",
+		"Tutti questi spiriti, tutto questo chiedere paziente. Al mio nessuno ha mai chiesto niente. Se n'è andato, e poi è tornato storto.",
+	},
+	["thb.subzone_enter.w27.spirit.020"] = {
+		"trova alcuni sciamani di Spirit Rise in piedi sul bordo, le mani aperte, mentre il primo sole spunta su Mulgore; non dicono nulla, lasciano che la luce arrivi.",
+		"arriva su Spirit Rise nella luce grigia del primo mattino, dove una sciamana guarda la pianura che schiarisce con i palmi rivolti in fuori, senza fretta che l'alba finisca.",
+	},
+	["thb.subzone_enter.w27.spirit.021"] = {
+		"Silenzio, quassù, ma non vuoto. Come entrare in una tenda dove tutti hanno appena smesso di parlare.",
+		"Sembra che qualcuno su questa altura stia ascoltando. Non per forza me. Ascoltando e basta.",
+	},
+	["thb.subzone_enter.w27.spirit.022"] = {
+		"Un mago Reietto, su Spirit Rise, insegna con una lavagnetta piena di segni di gesso; la sciamana di fronte tiene tutto a mente. Un piccolo tauren siede esattamente a metà strada, chiaramente incapace di decidere.",
+		"Gesso e ardesia da una parte, fumo e memoria dall'altra. Spirit Rise ha posto per le lezioni di un mago Reietto e per quelle di una sciamana, e per un piccolo curioso che va dall'una all'altro.",
+	},
+	["thb.subzone_enter.w27.spirit.023"] = {
+		"resta a guardare uno sciamano che rinnova i segni sulla pelle di una tenda con un dito intinto nell'ocra, ripassando ogni vecchia linea con esattezza, senza aggiungerne una sola.",
+		"costeggia una sciamana che ripassa simboli sbiaditi sul fianco di una tenda, il dito in un vasetto di pasta rossa, seguendo i vecchi tratti come chi ricopia una voce.",
+		"guarda una sciamana di Spirit Rise inginocchiarsi davanti a un palo consumato e ridipingere un segno che gli anni avevano quasi cancellato, tratto per tratto, senza aggiungere nulla di suo.",
+	},
+	["thb.subzone_enter.w27.spirit.024"] = {
+		"Ho chiesto a una sciamana di Spirit Rise che cosa vogliano gli elementi. Lei mi ha chiesto che cosa voglio io. La conversazione è finita lì, e chissà perché ci sto ancora pensando.",
+		"Ogni domanda che porto su questa altura mi viene restituita, un po' più pesante. Gli sciamani la chiamano risposta.",
+	},
+	["thb.subzone_enter.w27.spirit.025"] = {
+		"passa davanti a una tenda con il lembo fissato aperto, dove uno sciamano siede su una ciotola di radici che fumano e spinge il fumo amaro verso un malato addormentato con lenti colpi di piuma.",
+		"sente l'odore amaro di radici che bruciano in una ciotola d'argilla, e vede una sciamana sventolarne il fumo su qualcuno rannicchiato nel sonno su una pelle.",
+		"attraversa una scia di fumo sottile e amaro che esce da una tenda dove qualcuno viene curato, e abbassa la voce senza bisogno che glielo dicano.",
+	},
+	["thb.subzone_enter.w27.spirit.026"] = {
+		"Qualunque cosa ascolti su questa altura, non ho cattive intenzioni. Sono solo di passaggio, e bado ai fuochi.",
+		"Questa altura ha le sue buone maniere. Faccio del mio meglio per far finta di conoscerle.",
+	},
+	["thb.subzone_enter.w27.spirit.027"] = {
+		"Dicono che Cairne abbia parlato a favore dei Reietti quando l'Orda doveva decidere su di loro. Spirit Rise è il posto dove quella scelta vive: lezioni di Reietti a pochi passi dai fuochi tauren.",
+		"Qualunque cosa pensi l'Orda dei Reietti, l'Alto Capo ha fatto loro posto, e quel posto è Spirit Rise. Sembra ancora un po' sorpresa di ospitarli.",
+	},
+	["thb.subzone_enter.w27.spirit.028"] = {
+		"osserva due sciamani trasportare insieme una brace viva da un focolare all'altro in un piatto d'argilla, camminando con la cura di chi sposta qualcuno che dorme.",
+		"si fa da parte per lasciar passare due sciamani che attraversano l'altura con una brace accesa in un piatto basso, lenti e muti, per riaccendere un focolare spento.",
+		"assiste al dono di un fuoco di Spirit Rise: una brace presa da un focolare, portata per una dozzina di passi in un piatto e posata in un altro, nel silenzio più completo.",
+	},
+	["thb.subzone_enter.w27.spirit.029"] = {
+		"vede una sciamana di Spirit Rise lasciar cadere una ciotola d'argilla, mormorarle due parole di scuse e solo allora chinarsi a raccoglierla.",
+		"urta con il piede un sasso smosso e nota che lo sciamano più vicino guarda con una certa apprensione il sasso, non {g:lui|lei}.",
+	},
+	["thb.subzone_enter.w27.spirit.030"] = {
+		"Odore di pietra calda e di qualcosa di amaro. Quassù qualcuno sta lavorando, e non con le mani.",
+		"Quanto canticchiare, su questa altura. Mi unirei, ma probabilmente canticchierei alla cosa sbagliata.",
+	},
+	["thb.thanks.w27.thank.001"] = {
+		"Grazie. Lo dico piano, come si usa qui: gra... zie.",
+		"Piano, allora, al passo dei tauren: grazie. Se ci metti di più, vale il doppio.",
+		"Ti sono {g:grato|grata}, e non ho fretta di dirlo. Così mi ha insegnato questa città.",
+	},
+	["thb.thanks.w27.thank.002"] = {
+		"Grazie mille. Era una gentilezza grande quanto un tauren, e in questa città non ne fanno di più piccole.",
+		"Che generosità. Su questa rupe è tutto costruito in grande, anche quella.",
+		"Un gesto grande, e qui grande è la misura normale. Grazie.",
+	},
+	["thb.thanks.w27.thank.003"] = {
+		"Inciderei il mio grazie su un totem, se sapessi intagliare. Prendi le parole al posto del legno.",
+		"Un intagliatore lo scolpirebbe nel legno. Io posso solo dirlo, e pensarlo: grazie.",
+		"Se avessi le mani degli intagliatori, questo grazie finirebbe su un palo, sotto gli occhi di tutti.",
+	},
+	["thb.thanks.w27.thank.004"] = {
+		"Grazie, e un inchino. Gli anziani di Elder Rise lo vorrebbero più profondo.",
+		"Con un inchino, allora. Non abbastanza profondo per gli anziani di questa città, ma sincero. Grazie.",
+		"Ti ringrazio con l'inchino più basso che riesco a fare senza cadere da qualche parte.",
+	},
+	["thb.thanks.w27.thank.005"] = {
+		"Ti sono {g:grato|grata}. In questa città va detto con un cenno del capo trattenuto un po' di più. Ecco.",
+		"Un lungo cenno del capo, e un grazie insieme. È l'usanza della rupe.",
+		"Gentile da parte tua. Ho tenuto il cenno per un po': mi dicono che qui è la durata educata.",
+	},
+	["thb.thanks.w27.thank.006"] = {
+		"Gli antenati l'hanno visto. Grazie: se ne ricorderanno più a lungo di me.",
+		"I miei antenati tengono un conto lungo delle gentilezze, e questa ci entra. Grazie.",
+		"Grazie da parte mia, e anche degli antenati. Certe cose non sfuggono loro.",
+	},
+	["thb.thanks.w27.thank.007"] = {
+		"Grazie! Ti stringerei la mano, ma qualcuno ha insistito perché tenessi questa ciotola.",
+		"Ho tutte e due le mani piene di cibo che qualcuno mi ha imposto, quindi accontentati della gratitudine a voce!",
+	},
+	["thb.thanks.w27.thank.008"] = {
+		"Hai i modi di un Bluffwatcher: non dire niente, fare la cosa, andare avanti. Grazie.",
+		"Fatto in silenzio e fatto bene, come fanno tutto le guardie di questa città. Ti sono {g:obbligato|obbligata}.",
+		"Ti ringrazio. Nemmeno una parola sprecata: un Bluffwatcher non l'avrebbe fatto in modo più semplice.",
+	},
+	["thb.thanks.w27.thank.009"] = {
+		"Grazie. Non ho niente da darti in cambio, se non un posto accanto al prossimo fuoco dove mi siederò.",
+		"Se mai mi trovi accanto a un fuoco su questa rupe, c'è posto anche per te. Grazie.",
+		"Posso prometterti in cambio solo un posto accanto al fuoco dove finirò a sedermi. Grazie di cuore.",
+	},
+	["thb.thanks.w27.thank.010"] = {
+		"Grazie. Un aiuto grande come un kodo, e non parlo dell'odore.",
+		"Pesante, costante e generoso: lavoro da kodo. Qui è un complimento. Grazie.",
+		"Aiuto della taglia di un kodo, e compagnia molto migliore. Grazie!",
+	},
+	["thb.thanks.w27.thank.011"] = {
+		"Un tauren risponderebbe con una ciotola piena. Io ho solo parole con me, quindi prendi queste: grazie.",
+		"Qui ti darebbero da mangiare, per questo. Io posso offrirti solo il grazie.",
+	},
+	["thb.thanks.w27.thank.012"] = {
+		"Una città che un tempo non aveva dove posare i piedi sa quanto pesa una gentilezza. Grazie: lo sto imparando.",
+		"I tauren erano viandanti finché qualcuno non li ha aiutati. Ti direbbero che nessuna gentilezza è piccola. Grazie.",
+		"Davvero, grazie. Gli shu'halo sono stati braccati per le pianure prima di avere questa rupe; mi hanno insegnato a dirlo come si deve.",
+	},
+	["thb.thanks.w27.thank.013"] = {
+		"Grazie! I tamburi fanno un gran baccano, quindi te lo dico chiaro!",
+		"GRAZIE! Scusa, i tamburi. Volevo dirlo più piano.",
+		"Sopra i tamburi, allora, forte quanto lo permette l'educazione: grazie!",
+	},
+	["thb.thanks.w27.thank.014"] = {
+		"I Bluffwatcher dicono che sulla rupe un debito si paga con un gesto, mai con le monete. Grazie: me ne ricorderò.",
+		"Ricambierò alla maniera dei tauren: con qualcosa di fatto, non di comprato. Grazie.",
+		"Preso nota, e dovuto. Su questa rupe, mi dicono, debiti così si saldano con i fatti.",
+	},
+	["thb.toast.w27.toast.001"] = {
+		"Ai cuochi di Thunder Bluff, che non hanno mai lasciato andar via un ospite a stomaco vuoto!",
+		"Alzate i boccali ai fuochi da cucina! Su questa rupe nessuno resta digiuno, che lo voglia o no.",
+		"Una coppa per i cuochi, che sfamano ogni forestiero come fosse uno di famiglia!",
+	},
+	["thb.toast.w27.toast.002"] = {
+		"Alzala piano, bevila ancora più piano. All'usanza dei tauren!",
+		"Qui non si tracanna. Si alza la coppa, si aspetta, poi si beve. Alla pazienza!",
+		"A una coppa senza fretta, in una città senza fretta!",
+	},
+	["thb.toast.w27.toast.003"] = {
+		"Alla salute dei Bluffwatcher, che stanno ai bordi perché tutti gli altri possano sedere accanto al fuoco!",
+		"Un brindisi alle guardie sui ponti. Che i loro turni siano noiosi e il cambio arrivi presto!",
+		"Bevete ai Bluffwatcher: non hanno mai la prima coppa, quindi date a loro il primo brindisi!",
+	},
+	["thb.toast.w27.toast.004"] = {
+		"A Cairne, che ha dato all'Orda un amico sulle alture!",
+		"Al capo supremo dei tauren, e al giorno in cui i tauren si unirono all'Orda!",
+		"Una coppa per Cairne Bloodhoof, che stette al fianco di Thrall quando contava!",
+	},
+	["thb.toast.w27.toast.005"] = {
+		"Su i calici per i tessitori! Che ogni coperta di questa città sia spessa quanto la sua accoglienza.",
+		"Una coppa per i telai e per le mani che ci lavorano. Senza di loro questa città sarebbe spoglia.",
+		"Salute a chi tesse! Metà di quello che rende gentile questa rupe l'hanno fatto loro.",
+	},
+	["thb.toast.w27.toast.006"] = {
+		"Alla salute dei kodo giù nella pianura, che hanno portato tutto il peso e non ne bevono una goccia!",
+		"Alzatene una per i kodo! Hanno trascinato quassù mezza città e nessuno versa loro un goccio.",
+		"Un brindisi a tutti i kodo di Mulgore: i lavoratori più duri della pianura, e i peggio pagati.",
+	},
+	["thb.toast.w27.toast.007"] = {
+		"Alle tende che si alzarono quando finì il lungo vagare. Che non vengano mai giù.",
+		"Per le tende sulle alture, piantate da un popolo che aveva camminato abbastanza!",
+	},
+	["thb.travel.w27.stone.001"] = {
+		"sta ricevendo una coppa d'acqua da un tauren di passaggio quando la pietra compie il suo lavoro, e la coppa resta tesa verso il nulla.",
+		"lascia salire il bagliore della pietra mentre un tauren è ancora a metà del saluto, e le parole lente arrivano dove {g:lui|lei} non c'è più.",
+		"svanisce nel bel mezzo di una pausa cortese, e la cortesia, senza fretta, prosegue nel vuoto.",
+	},
+	["thb.travel.w27.stone.002"] = {
+		"In questa città un congedo come si deve dura quanto un pasto. La pietra lo sbriga in un batter d'occhio. Chiederò scusa per bene la prossima volta.",
+		"I tauren si congedano con calma, una parola per ciascuno. Io me ne vado in un lampo. Qualcuno lo troverà molto scortese.",
+		"Andarsene senza salutare, e proprio a Thunder Bluff. Gli anziani mi perdoneranno. Con calma.",
+	},
+	["thb.travel.w27.stone.003"] = {
+		"s'illumina e scompare, e il Bluffwatcher più vicino, che l'ha visto fare mille volte, non volta nemmeno un orecchio.",
+		"svanisce dalle assi sotto lo sguardo indifferente di una guardia, come si guarda una foglia cadere oltre il bordo.",
+	},
+	["thb.travel.w27.stone.004"] = {
+		"Fumo di fuochi nel colletto, un po' di polvere rossa sugli stivali. La pietra prende me, ma quelli vengono con me.",
+		"La pietra è rapida. L'odore della città è più lento: me lo porterò dietro per ore, dovunque arrivi.",
+		"La vista la perdo in un istante. Il fumo nelle maniche ci metterà ben di più ad andarsene.",
+	},
+	["thb.travel.w27.stone.005"] = {
+		"Tienimi caldo il posto accanto al fuoco. Non starò via molto.",
+		"Non aspettatemi. E non lasciate che qualcuno si prenda la coperta buona.",
+		"Tienilo a mente. La fine me la racconti la prossima volta.",
+	},
+	["thb.travel.w27.stone.006"] = {
+		"L'ultima cosa che sento è una risata bassa per una battuta che mi sono {g:perso|persa}. Non saprò mai come finiva.",
+		"Qui accanto qualcuno è appena arrivato al bello della storia. Ovviamente è proprio adesso che la pietra parte.",
+	},
+	["thb.travel.w27.stone.007"] = {
+		"attira un vitello che si siede a guardare il bagliore della pietra, e che resta seduto, perplesso, quando non c'è più niente da vedere.",
+		"si attira lo sguardo di un vitello mentre la pietra si accende; il vitello si sporge, poi si guarda intorno cercando dove sia finita quella figura.",
+		"diventa un piccolo spettacolo per due vitelli, che battono le mani quando la luce si spegne e poi ne discutono.",
+	},
+	["thb.travel.w27.stone.008"] = {
+		"Ho ancora in mano la ciotola che mi hanno dato. Dovrò riportarla. È già un motivo, comunque.",
+		"Ho ancora il cordino che un tauren mi ha prestato per legare lo zaino. Ora devo a questa città una visita, e un pezzo di spago.",
+		"Me ne vado con un cucchiaio prestato in tasca. La città me lo rinfaccerà nel modo più gentile che esista.",
+	},
+	["thb.travel.w27.stone.009"] = {
+		"posa un palmo sulle assi per un istante prima di alzare la pietra, una piccola cortesia verso il luogo, e poi non c'è più.",
+		"accenna un inchino verso il totem più vicino, un po' per scherzo e un po' no, e si lascia portare via dalla pietra.",
+	},
+	["thb.travel.w27.stone.010"] = {
+		"La mia pietra non mi ha mai chiesto di rallentare. In questa città, questo la rende la cosa più maleducata che possiedo.",
+		"L'unica cosa su queste alture che non se la prende comoda ce l'ho in mano, e si sta portando via anche me.",
+	},
+	["thb.weather_change.w27.downpour.001"] = {
+		"fa strada a un suonatore che porta al riparo dalla pioggia il grande tamburo, stretto al petto con tutte e due le braccia come si porta un bambino addormentato.",
+		"vede raccogliere i tamburi lasciati all'aperto appena comincia a piovere, ognuno portato in fretta sotto una pelle con la membrana girata in giù, come qualcosa che non deve prendere freddo.",
+		"nota che la prima cosa salvata dalla pioggia non sono mai le coperte o il cibo, ma i tamburi, portati dentro in fretta sotto il braccio di qualcuno mentre tutto il resto aspetta.",
+	},
+	["thb.weather_change.w27.downpour.002"] = {
+		"si ferma accanto a un tauren che inclina una pelle tesa fra due pali quando arriva la pioggia, così che l'acqua coli dall'angolo più basso dentro un vaso di coccio messo lì ad aspettare.",
+		"guarda raccogliere la pioggia lungo tutta l'altura: pelli inclinate sui pali, un vaso sotto ogni angolo, e qualcuno che ne assaggia già una tazza e approva.",
+		"conta i vasi che spuntano con la pioggia, messi sotto le gronde di ogni tenda, dove l'acqua scende dalla pelle in una corda sottile e lucente.",
+	},
+	["thb.weather_change.w27.downpour.003"] = {
+		"Le prime gocce colpiscono la roccia e l'odore sale subito, caldo e polveroso, appena simile a una pietra focaia battuta. Tutta l'altura ne è piena prima ancora che piova davvero.",
+		"Pioggia sulla pietra nuda della mesa. Prima che qualsiasi cosa si bagni arriva quell'odore, polvere calda e ferro, che sale dalla roccia come un sospiro della rupe.",
+		"Finalmente pioggia sulla roccia nuda, e per un attimo la rupe sa di forgia appena spenta.",
+	},
+	["thb.weather_change.w27.downpour.004"] = {
+		"C'è posto sotto quella pelle? Mi piego in quattro e non dico una parola.",
+		"Fate spazio. Alla pioggia non importa di chi sia la tettoia.",
+		"Ecco, piove. Di chi è la tenda più vicina?",
+	},
+	["thb.weather_change.w27.downpour.005"] = {
+		"nota che i Bluffwatcher si danno il cambio sotto la pioggia: uno resta fuori in testa al ponte mentre l'altro aspetta sotto la gronda, e ogni tanto si scambiano senza una parola.",
+		"guarda una guardia uscire da sotto una tettoia per dare il cambio a un'altra rimasta sotto la pioggia, e quella bagnata scrollarsi una volta, forte, dalle corna agli zoccoli, prima di prendere il posto all'asciutto.",
+		"intravede un Bluffwatcher rimasto al suo posto in testa al ponte sotto la pioggia, l'acqua che scorre a velo sulla maglia, che rifiuta la tettoia offerta da un tauren di passaggio con un piccolo cenno testardo del capo.",
+	},
+	["thb.weather_change.w27.downpour.006"] = {
+		"La pioggia ha reso i kodo della pianura scuri e lucidi come sassi di fiume. Non hanno fretta. Laggiù, sotto la pioggia, non ha fretta niente tranne l'acqua.",
+		"Dall'orlo la mandria sembra appena unta, ogni groppa che luccica sotto la pioggia. L'erba intorno è diventata così verde che quasi ronza.",
+	},
+	["thb.weather_change.w27.downpour.007"] = {
+		"siede vicino a un cuoco che solleva il coperchio di una pentola sotto la pioggia, versa l'acqua raccolta sopra direttamente nello stufato e mescola senza un briciolo di vergogna.",
+		"sente un tauren brontolare, accanto a un cuoco che lascia gocciolare la pioggia dritta nella pentola, che il brodo si allunga ogni volta che il cielo si apre.",
+		"osserva un cuoco sporgere una ciotola da sotto la tettoia, lasciare che la pioggia la riempia a metà e versarla nella pentola con l'aria di chi aggiunge una spezia rara.",
+	},
+	["thb.weather_change.w27.downpour.008"] = {
+		"La pioggia scorre giù per i totem nei solchi dell'intaglio, riempie gli occhi e trabocca dalle bocche, così che ogni volto dell'altura sembra parlare in fretta.",
+		"Gli intagliatori scavano a fondo, e ora capisco perché: con questa pioggia l'acqua segue ogni linea che hanno fatto, e i totem ne brillano dall'alto in basso.",
+	},
+	["thb.weather_change.w27.downpour.009"] = {
+		"L'orlo della mesa ha messo una dozzina di cascatelle, fili bianchi che si versano da ogni punto basso del bordo e spariscono prima di toccare l'erba.",
+		"La pioggia si raccoglie in cima alla rupe e scavalca il bordo dove può, in piccole cascate che si sfaldano in spruzzi molto prima del fondo.",
+		"Ogni crepa sull'orlo dell'altura scorre. Basta sporgersi un poco e la parete è tutta nastri d'acqua che scendono verso Mulgore.",
+	},
+	["thb.weather_change.w27.downpour.010"] = {
+		"passa accanto a due anziani che si sono tirati una coperta sopra la testa contro la pioggia e continuano lì sotto la loro partita con le pietre intagliate, solo le mani in vista.",
+		"nota due vecchi tauren rannicchiati sotto un'unica pelle nella pioggia, una tavola di sassolini fra le ginocchia, e nessuno dei due disposto a essere quello che interrompe la partita.",
+		"si scosta mentre una partita a pietre viene spostata, tavola compresa, sotto la gronda più vicina quando comincia a piovere: i due vecchi giocatori la portano insieme senza far muovere un solo pezzo.",
+	},
+	["thb.weather_change.w27.downpour.011"] = {
+		"Bella pioggia, questa. Quando avrà finito la pianura sarà verde come una coperta nuova.",
+		"Che venga giù. Dopo questa i kodo di qualcuno mangeranno bene.",
+		"Pioggia sulla rupe. L'erba là sotto la chiedeva da un pezzo.",
+	},
+	["thb.weather_change.w27.downpour.012"] = {
+		"Pioggia sulle tende di casa. Non c'è suono che conosca meglio, e nessun posto dove preferirei sentirlo che sotto il mio tetto di pelle.",
+		"Gli anziani dicono che la pioggia è la pazienza della Madre Terra che cade. Mi siedo sulla soglia e me ne lascio cadere addosso un po'.",
+	},
+	["thb.weather_change.w27.downpour.013"] = {
+		"si ferma accanto a una conciatrice seduta sotto la pioggia a far penetrare il sego in una pelle a metà lavoro; l'acqua fa perle e scivola via, e lei dice senza alzare gli occhi che è la pioggia a mostrarle dove ha saltato un punto.",
+		"incontra un conciatore che tiene di proposito una pelle ingrassata sotto la pioggia, girandola, guardando dove le gocce restano e dove scivolano: le chiazze che si impregnano, a quanto pare, sono quelle da ripassare.",
+	},
+	["thb.weather_change.w27.downpour.014"] = {
+		"Avevo appena messo piede sotto la tettoia più vicina per ripararmi dalla pioggia, e il tauren che c'era già ha spostato una cesta per lasciarmi il capo asciutto della panca. Senza dire niente. Solo la cesta, spostata.",
+		"Aveva appena cominciato a piovere quando sotto la tettoia è comparsa una pentola di qualcosa di caldo, passata di tauren in tauren fino a me. Nessuno mi ha chiesto chi fossi.",
+		"Appena ha cominciato a piovere qualcuno mi ha messo in mano una coperta asciutta, ed è tornato al lavoro prima che potessi ringraziare.",
+	},
+	["thb.weather_change.w27.fairday.001"] = {
+		"Con l'aria così limpida vedo il lavoro della Venture Company sulle colline lontane: cicatrici gialle e crude dove c'erano gli alberi, e un filo di fumo da qualche macchina.",
+		"Il cielo si è rasserenato, e con lui la vista, che non è tutta bella: verso il bordo di Mulgore le colline sono morse e spoglie a chiazze. I Bluffwatcher dicono che è la Venture Company.",
+		"Ora è abbastanza sereno da vedere i ceppi. Pendii interi ai margini della pianura rasati come stoppie, e accanto a me un Bluffwatcher che li guarda senza dire una parola.",
+	},
+	["thb.weather_change.w27.fairday.002"] = {
+		"Cielo sereno, e a sud distinguo Bloodhoof Village: un mucchietto di tende, qualche filo di fumo, piccolo come un giocattolo dimenticato nell'erba.",
+		"L'ultima nuvola se n'è andata, ed ecco Bloodhoof Village nella pianura a sud, abbastanza vicino da vedere i puntini della gente che si muove fra le tende.",
+		"Non resta una nuvola, e Bloodhoof Village è affiorato a sud come un sasso in un torrente limpido.",
+	},
+	["thb.weather_change.w27.fairday.003"] = {
+		"guarda la città disfare i bagagli mentre il cielo si apre: falde legate aperte, coperte riportate ai pali, un tamburo posato una volta ancora all'aperto.",
+		"vede arrotolare in basso le pareti delle tende lungo tutta l'altura, ora che le nuvole se ne sono andate, perché l'aria possa passare, e sente una fila di tende scricchiolare allentandosi.",
+		"si fa da parte mentre una fila di tauren riporta fuori nell'aria limpida le cose messe al coperto: ceste, telai, un vaso di tintura, un anziano addormentato su una lettiga di pelli.",
+	},
+	["thb.weather_change.w27.fairday.004"] = {
+		"Finalmente sereno. Qualcuno metta all'aria quelle coperte prima che puzzino di lupo bagnato.",
+		"Guardate lì. Un cielo che ci si vede attraverso fino in fondo.",
+		"Le nuvole se ne sono andate. Adesso nessuno ha più una scusa per restare sotto una pelle.",
+	},
+	["thb.weather_change.w27.fairday.005"] = {
+		"Sereno fino ai confini di Mulgore. Riesco a seguire la strada che esce dall'erba finché non sguscia fra le colline in direzione dei Barrens, sottile come un filo tirato via.",
+		"Dall'orlo la strada che esce da Mulgore si vede chiara come un graffio su un tavolo, fino al varco fra le colline dove cominciano i Barrens.",
+		"Il cielo si è sgombrato, e le strade di Mulgore sono saltate fuori tutte insieme, linee chiare tracciate sul verde.",
+	},
+	["thb.weather_change.w27.fairday.006"] = {
+		"vede alcuni anziani portare gli sgabelli sull'orlo appena il cielo si apre, metterli in fila e sedersi rivolti alla pianura come un pubblico che aspetta lo spettacolo.",
+		"nota i vecchi tauren che scivolano verso i bordi dell'altura ora che le nuvole se ne sono andate, e si sistemano su pelli piegate col viso al cielo aperto, senza dire assolutamente nulla.",
+		"osserva due anziani contendersi con garbo il posto migliore sull'orlo, ora che il cielo è sgombro, finché uno non ci si siede e basta e l'altro gli si mette accanto.",
+	},
+	["thb.weather_change.w27.fairday.007"] = {
+		"Ora che le nuvole sono sparite vedo un fumo sottile lontano nella pianura, vicino alle colline. L'ha visto anche un Bluffwatcher, e lo fissa come un mandriano fissa un kodo che zoppica.",
+		"Cielo sereno, vista lunga. C'è una macchia di fumo verso il bordo di Mulgore che prima non si vedeva, e due guardie ne parlano a bassa voce: quilboar, dice una.",
+	},
+	["thb.weather_change.w27.fairday.008"] = {
+		"L'aria adesso è così pulita che le voci passano da un'altura all'altra. Sulla mesa lontana qualcuno contratta per una pelle, e potrei dirvi il prezzo.",
+		"In quest'aria limpida tutta la città sembra parlare nella stanza accanto. Una risata da un'altura, una pentola da un'altra, un nome chiamato e una risposta attraverso il vuoto.",
+		"Le nuvole si sono portate via l'ovatta. Ogni martello, ogni voce sulle alture arriva pulita e piccola, come i suoni in una ciotola di pietra.",
+	},
+	["thb.weather_change.w27.fairday.009"] = {
+		"nota i cacciatori che raccolgono gli zaini mentre il cielo si apre, controllano le cinghie, guardano la pianura: con un tempo in cui si vede lontano si può cacciare.",
+		"guarda due cacciatori lasciare un fuoco in fretta appena le nuvole si alzano, uno già col dito puntato verso qualcosa lontano nell'erba.",
+		"scorge un cacciatore sull'orlo dell'altura, nell'aria limpida, contare qualcosa lontano nella pianura, muovendo le labbra e battendo un dito.",
+	},
+	["thb.weather_change.w27.fairday.010"] = {
+		"Cielo sereno su Mulgore. Bel tempo per mettersi in marcia, se l'Orda ha bisogno di noi.",
+		"Cielo aperto e vista lunga. Chi vuole dar fastidio all'Orda provi adesso ad avvicinarsi di nascosto a questa città.",
+	},
+	["thb.weather_change.w27.fairday.011"] = {
+		"Ora non c'è una nuvola, e ogni mesa posa la sua ombra sull'erba con un bordo netto e pulito, così scura accanto alla pianura luminosa da sembrare un buco.",
+		"Le nuvole se ne sono andate e il sole ha la pianura tutta per sé. Le ombre delle rupi stanno sull'erba nette come pelle tagliata.",
+	},
+	["thb.weather_change.w27.fairday.012"] = {
+		"sorprende un pittore che approfitta del cielo sereno per arrampicarsi su un totem con un vaso di rosso, ritoccando un occhio sbiadito con piccoli tratti attenti.",
+		"scorge un tauren su una scala appoggiata a un totem, ora che le nuvole sono sparite, a stendere colore nuovo su un vecchio volto intagliato, mentre un amico sotto tiene il vaso e dà consigli.",
+		"nota un tauren posare un vaso di colore accanto a un totem appena spariscono le nuvole, e poi restare semplicemente a studiarlo, senza alcuna fretta di cominciare.",
+	},
+	["thb.weather_change.w27.fairday.013"] = {
+		"Sereno, e quassù l'aria ha un filo tagliente, fredda e pulita come acqua dal fondo di un pozzo. Perfino il fumo ha un odore più netto.",
+		"Via le nuvole, e con loro la pesantezza. L'aria sa di pietra e di erba secca, e mi ritrovo a raddrizzare la schiena.",
+		"Un cielo pulito sulla rupe, e gli odori della città tornano uno dopo l'altro: pelle, fumo di cedro, i tini della tintura, lo stufato di kodo di qualcuno.",
+	},
+	["thb.weather_change.w27.fairday.014"] = {
+		"Ecco. Adesso la pianura è di nuovo al suo posto.",
+		"Il cielo è sgombro. Perfino i totem sembrano contenti.",
+		"Non ricordavo quanto si veda lontano da quassù, quando le nuvole smettono di mettersi in mezzo.",
+	},
+	["thb.weather_change.w27.mist.001"] = {
+		"si ferma all'imbocco di un ponte, dove un Bluffwatcher batte ogni tanto il bastone contro un palo cavo: chi è ancora sulle assi, nella nebbia, ha un suono verso cui camminare.",
+		"sente dal capo vicino di un ponte una guardia che batte legno su legno a ritmo regolare: con questa nebbia è l'unica cosa che dica dove sta l'altra sponda.",
+		"segue un lento toc toc nella nebbia finché accanto non prende forma un Bluffwatcher, che scandisce il tempo su un palo per chi sta ancora attraversando.",
+	},
+	["thb.weather_change.w27.mist.002"] = {
+		"Con questa nebbia ogni voce arriva dalla parte sbagliata. Qualcuno ride accanto a me, mi giro e c'è solo bianco, e molto più in là una tenda.",
+		"La nebbia si prende gioco dei suoni. Un mercante a due alture di distanza sembra a portata di mano; il tauren qui a fianco pare lontanissimo.",
+		"Il suono si fa strano in una nebbia così fitta. Ho sentito cadere un coperchio dietro di me, nitido, eppure l'unico fuoco sta da qualche parte davanti.",
+	},
+	["thb.weather_change.w27.mist.003"] = {
+		"Il fumo non riesce a salire nella nebbia, così resta disteso sull'altura all'altezza delle ginocchia, e tutta la città sa della cena degli altri.",
+		"La nebbia schiaccia giù il fumo. L'odore di ogni fuoco scivola basso fra le tende, e senza vedere una pentola so chi arrostisce e chi fa bollire.",
+	},
+	["thb.weather_change.w27.mist.004"] = {
+		"vede una tessitrice staccare le coperte dai pali una a una mentre arriva la nebbia, piegandole contro il petto prima che l'umido le appesantisca.",
+		"nota le coperte tessute tolte dai telai al primo velo di nebbia e impilate sotto una pelle, e una tessitrice dare un colpetto in cima alla pila come per calmarla.",
+		"si fa da parte mentre due tauren portano al riparo una bracciata di coperte, con la lana tenuta ben lontana dalla pietra bagnata.",
+	},
+	["thb.weather_change.w27.mist.005"] = {
+		"Non vedo l'altura accanto. Facciamo che c'è ancora.",
+		"Qualcuno mi dica che il resto della città non se n'è andato a spasso in questa nebbia.",
+		"Con una nebbia così, mi fido più delle orecchie che dei piedi.",
+	},
+	["thb.weather_change.w27.mist.006"] = {
+		"Una tauren esce dalla nebbia con ogni pelo delle braccia imperlato d'argento. Sembra spolverata di vetro minutissimo.",
+		"Sul pelo la nebbia si posa e ci resta. Il grosso tauren al fuoco accanto è diventato tutto argento, una polvere di gocce che non cade mai.",
+		"Ogni tauren che passa ha il pelo pieno di goccioline, e così sembrano tutti più vecchi, più grigi, più miti.",
+	},
+	["thb.weather_change.w27.mist.007"] = {
+		"La pianura è sparita del tutto sotto la nebbia. Restano solo i kodo: un muggito profondo che sale dal bianco senza venire da nessun punto preciso.",
+		"Niente erba, niente mandria, niente Mulgore. Solo i kodo che si chiamano laggiù, lenti e perplessi, come se avessero perso la pianura anche loro.",
+	},
+	["thb.weather_change.w27.mist.008"] = {
+		"guarda un vecchio sciamano strofinare la nebbia fra pollice e indice come un mercante che saggia una stoffa, poi annuire, a quanto pare soddisfatto della qualità.",
+		"vede uno sciamano sull'orlo con un palmo teso nella nebbia, a mormorarle qualcosa; un guerriero di passaggio dice che con questo tempo gli spiriti dell'acqua salgono a riposare sulla rupe.",
+		"passa accanto a una sciamana ferma nella nebbia, occhi chiusi e mani aperte, come chi saluta qualcuno troppo timido per avvicinarsi.",
+	},
+	["thb.weather_change.w27.mist.009"] = {
+		"nota un suonatore che tiene un tamburo sopra le braci e lo gira piano; la nebbia ne ha allentato la pelle, e bisogna convincerla a tendersi prima che torni a parlare.",
+		"si attarda accanto a un tauren che scalda la pelle di un tamburo sopra un fuoco basso, battendola ogni tanto con una nocca, finché il tonfo sordo dell'umido non lascia il posto a uno squillo.",
+		"si siede vicino a un suonatore che asciuga un tamburo reso imbronciato dalla nebbia, tenendolo al fuoco come una mano fredda, finché il suonatore non sorride alla prima nota pulita.",
+	},
+	["thb.weather_change.w27.mist.010"] = {
+		"Occhio ai bordi, tutti quanti. La nebbia non ci bada.",
+		"Restate al centro delle assi. In questo bianco il vuoto non si vede.",
+		"Resta dove senti qualche voce. Una nebbia così si inghiotte la gente.",
+	},
+	["thb.weather_change.w27.mist.011"] = {
+		"vede accendere le lanterne lungo l'altura mentre la nebbia si chiude, ognuna solo una macchia gialla e morbida, la più vicina non più chiara della più lontana.",
+		"guarda un Bluffwatcher appendere una lanterna a un palo in testa a un ponte: nella nebbia è un alone fioco, quanto basta per orientarsi.",
+		"cammina da una macchia di luce all'altra, e la nebbia è così fitta che le tende in mezzo si possono solo indovinare.",
+	},
+	["thb.weather_change.w27.mist.012"] = {
+		"Sparite le altre alture, questa sembra un accampamento in mezzo alla pianura: qualche tenda, un fuoco, un po' di voci, e nient'altro al mondo.",
+		"La nebbia ha ridotto la città a una manciata di tende e al fuoco in mezzo. Doveva essere così, penso, negli anni del vagare, prima che ci fosse una rupe su cui costruire.",
+	},
+	["thb.weather_change.w27.mist.013"] = {
+		"Nebbia sulle alture. Gli anziani dicono che è la Madre Terra che si tira su la coperta, e io non ho mai trovato un modo migliore di dirlo.",
+		"Gli anziani dicono che la nebbia è la Madre Terra che si tiene stretti i suoi figli. Qui in mezzo, con casa ridotta a tre tende e un fuoco, ci credo.",
+	},
+	["thb.weather_change.w27.mist.014"] = {
+		"sente due Bluffwatcher che percorrono l'orlo da qualche parte nella nebbia, scambiandosi una sola parola avanti e indietro per restare vicini al bordo e non oltre.",
+		"distingue una coppia di guardie che camminano lungo il ciglio dell'altura nella nebbia, mai a più di un braccio l'una dall'altra, e quella all'esterno tocca la spalla della compagna a ogni passo.",
+	},
+	["thb.weather_change.w27.mist.015"] = {
+		"Umide di nebbia, le assi tengono ogni impronta: zoccoli, stivali, i piedi stretti di un Reietto, tutto l'andirivieni della città scritto in scuro.",
+		"Assi umide nella nebbia, e ogni passo ci resta sopra un po'. Leggo chi è passato prima di me: qualcosa di grosso e con gli zoccoli, qualcosa di piccolo e svelto.",
+		"Nella nebbia le assi sono tutte impronte, scure sul chiaro: grandi zoccoli fessi, un paio di stivali, e le zampe morbide della bestia di qualche cacciatore che preferirei non incontrare.",
+	},
+	["thb.weather_change.w27.mist.016"] = {
+		"Il coperchio sulla pentola. Questa nebbia vuole assaggiare tutto.",
+		"Coprite lo stufato. Con una nebbia così finisce nella ciotola prima di voi.",
+		"Qualcuno metta un coperchio su quella pentola, prima che la nebbia la allunghi.",
+	},
+	["thb.weather_change.w27.mist.017"] = {
+		"Un falco ha rinunciato al cielo ed è sceso ad appollaiarsi in cima a un totem, piume gonfie contro la nebbia, a fissarla di traverso. Uccello assennato.",
+		"Gli uccelli delle pareti si sono zittiti in questa nebbia. Non ne vola nemmeno uno. Se non escono loro, non vedo perché dovrei io.",
+		"Un grosso uccello sta rannicchiato sul palo di una tenda, ad aspettare che la nebbia si alzi come tutti gli altri.",
+	},
+	["thb.weather_change.w27.thunder.001"] = {
+		"si lascia riportare lontano dall'orlo dal braccio largo di un Bluffwatcher mentre il temporale arriva: la guardia spinge tutti verso l'interno senza una parola, come bestie sbandate verso il recinto.",
+		"guarda i Bluffwatcher percorrere l'orlo ai primi tuoni, allontanando la gente dal vuoto con una mano sulla spalla e un cenno delle corna verso le tende.",
+		"si sposta verso l'interno quando una guardia indica, decisa, il centro dell'altura; lungo tutto l'orlo i Bluffwatcher stanno sgomberando i bordi prima che il temporale arrivi.",
+	},
+	["thb.weather_change.w27.thunder.002"] = {
+		"aiuta un tauren a far rotolare una pietra piatta sul bordo di una tenda mentre arrivano le raffiche del temporale, e ne trova altre tre già pronte, messe da parte proprio per questo.",
+		"vede legare le falde e trascinare pietre pesanti sui bordi di ogni pelle dell'altura: le tende si acquattano una dopo l'altra, come bestie che si coricano prima del brutto tempo.",
+		"segue un vecchio tauren che fa il giro di una tenda nel temporale, dando un calcio a ogni pietra di fermo per vedere che non si sia spostata, e annuisce all'ultima.",
+	},
+	["thb.weather_change.w27.thunder.003"] = {
+		"Ogni rombo di tuono sale su dalla roccia. C'è una tazza sulla panca accanto a me, e a ogni colpo cammina un po' verso il bordo.",
+		"Il tuono non è solo forte: lo sento nella pietra sotto di me, un brivido basso dopo ogni lampo. Il cucchiaio nella ciotola di qualcuno gli tiene dietro, tintinnando.",
+		"La roccia della mesa risponde al tuono. Ci appoggio una mano aperta e sento arrivare ogni rombo, un attimo dopo le orecchie.",
+	},
+	["thb.weather_change.w27.thunder.004"] = {
+		"Tutti giù dai ponti finché non passa. Non è prudenza, è aritmetica.",
+		"Non attraverso niente che abbia delle corde finché il cielo non si calma.",
+		"È arrivato il temporale. Se mi cercate, sono dalla parte dell'altura dove c'è più pietra.",
+	},
+	["thb.weather_change.w27.thunder.005"] = {
+		"Molto più in basso, i kodo si sono stretti in cerchio, i piccoli in mezzo e i grossi maschi all'esterno, teste basse contro il temporale. Nessuno gliel'ha insegnato; o qualcuno sì, tanto tempo fa.",
+		"Laggiù nella pianura la mandria si raccoglie all'arrivo del temporale, i vecchi a spallate verso l'esterno, i giovani spinti dentro. Da quassù sembra un pugno che si chiude piano.",
+	},
+	["thb.weather_change.w27.thunder.006"] = {
+		"guarda i cuochi spalare le braci in vasi di coccio e calcarci sopra i coperchi mentre il temporale soffia a raffiche, perché nessuna scintilla voli fino a una parete di pelle.",
+		"vede soffocare con la terra ogni fuoco aperto dell'altura appena arriva il temporale, e un cuoco schiacciare l'ultimo con uno zoccolo largo.",
+		"nota i guardiani del fuoco che vanno di buca in buca nel temporale, coprendo ognuna con una lastra di pietra: in una città di pelli, una scintilla vagante li preoccupa più dei fulmini.",
+	},
+	["thb.weather_change.w27.thunder.007"] = {
+		"La luce sotto questo temporale è diventata di uno strano ottone spento. Le tende, i totem, le mie mani: tutto ha un'aria vagamente malata.",
+		"Luce di tempesta, la chiamano in pianura. Tutto sull'altura ha preso il colore del rame vecchio, e la vernice dei totem brilla come accesa da dentro.",
+		"Sotto le nubi del temporale la città ha perso i colori, tranne i più strani: una coperta rossa che arde, un vaso giallo, un cielo come metallo annerito.",
+	},
+	["thb.weather_change.w27.thunder.008"] = {
+		"Tenetevi il cappello. O le corna, se ve le siete portate.",
+		"Legate bene tutto quello a cui tenete. Questo temporale non chiede permesso.",
+		"Qualcuno prenda quella coperta prima che voli fino a Bloodhoof Village.",
+	},
+	["thb.weather_change.w27.thunder.009"] = {
+		"Un attimo prima del lampo la frangia della coperta accanto a me si è sollevata e si è tesa, ogni filo dritto. Poi lo schianto. Poi si è riadagiata, come se niente fosse.",
+		"Un formicolio mi corre sulle braccia un istante prima di ogni fulmine. Lo sentono anche le nappe di un totem qui vicino: si alzano, tremano e ricadono col tuono.",
+	},
+	["thb.weather_change.w27.thunder.010"] = {
+		"nota due sciamani che guardano il temporale da sotto una tettoia e discutono sottovoce: lei conta i fulmini sulle dita, lui scuote la testa a ogni conteggio.",
+		"sta accanto a un vecchio sciamano che saluta ogni lampo del temporale con un piccolo cenno, come si fa con un conoscente rumoroso; gli spiriti del cielo, sussurra un giovane tauren, sono solo di passaggio.",
+		"vede un gruppetto di sciamani sull'orlo dell'altura voltare il viso verso il temporale e ascoltare con attenzione, come se il tuono parlasse una lingua che conoscono a metà.",
+	},
+	["thb.weather_change.w27.thunder.011"] = {
+		"Quello era vicino. Mi fischiano ancora le orecchie, una tauren dall'altra parte si strofina le sue allo stesso modo, e ci facciamo un cenno come vecchi compagni di qualcosa.",
+		"Uno schianto di tuono proprio sopra la città, così forte che subito dopo il mondo è diventato piatto e muto. Il silenzio è stato peggio.",
+		"Abbastanza vicino da scuotere i totem. Per qualche istante sento solo un fischio sottile e acuto e, sotto, qualcuno che ride.",
+	},
+	["thb.weather_change.w27.thunder.012"] = {
+		"Tuoni sulle alture. Gli anziani ci hanno insegnato a stare fermi e lasciarlo passare, come un vitello che si appiattisce nell'erba. E io non mi muovo.",
+		"Un temporale sulla rupe, e ogni nostra tenda è picchettata e appesantita. Gli anziani dicono che un popolo che dorme sulla pietra si è guadagnato il diritto di godersi il tuono.",
+	},
+	["thb.weather_change.w27.thunder.013"] = {
+		"guarda un mercante dell'altura centrale raccogliere un intero banco di merce in una grande pelle e annodarne gli angoli mentre il temporale colpisce, con un gesto così pratico da non prendere alcun tempo.",
+		"vede i commercianti mettere al riparo tutto ciò che è leggero e piazzare pietre nella bocca delle ceste, mentre il temporale strattona i banchi vuoti rimasti fuori.",
+	},
+	["thb.weather_change.w27.thunder.014"] = {
+		"Uno schianto di tuono, e poi le mese se lo ripassano a turno: la vicina, la lontana, quella che vedo appena. Ne ho contati cinque prima che sparisse.",
+		"Ogni rombo passa di rupe in rupe come una ciotola intorno al fuoco, un po' più piano ogni volta che cambia mano.",
+		"Il temporale sembra avere più tuoni che lampi. Poi capisco che sono le alture a fare eco, e ognuna restituisce il suono con un attimo di ritardo.",
+	},
+	["thb.weather_change.w27.thunder.015"] = {
+		"Calma. Chi ha picchettato queste tende ha visto temporali peggiori di questo.",
+		"Guardate i Bluffwatcher. Non se n'è mosso uno. È così che so che va tutto bene.",
+		"È solo rumore. Rumore fortissimo e vicinissimo. Io sto qui.",
+	},
 ]==])

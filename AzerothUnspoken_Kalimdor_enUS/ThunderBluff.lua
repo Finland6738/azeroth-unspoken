@@ -6585,4 +6585,2228 @@ AU:RegisterRegionalTexts("mulgore", "enUS", "kalimdor_thunderbluff", [==[
 		"Odd to be paid by people who seem to think the payment is the least interesting part.",
 		"They handed over the reward the way you'd pass the salt. Over the thanks, though, they took their time.",
 	},
+	["thb.dawn.w27.firstsun.001"] = {
+		"hears the first broom of the day at work somewhere close, sweeping the ash of the banked fires off the planks in short dry strokes.",
+		"watches an old tauren come out wrapped in a blanket at dawn and sweep the doorway of a lodge, unhurried, as if clearing a path for the hours to come in.",
+	},
+	["thb.dawn.w27.firstsun.002"] = {
+		"Dawn, and somewhere a single drumbeat, then a pause, then another, like someone knocking to see whether the day is home.",
+		"The first sound of the city at dawn isn't a voice. It's one drum, struck softly, once, and then left to ring out over the rises.",
+		"Somebody's trying a drum before anyone else is up: one beat, a long wait, one more. The dawn takes the hint.",
+	},
+	["thb.dawn.w27.firstsun.003"] = {
+		"stands at the rim as dawn comes, watching the long shadows of the mesas lie out westward over Mulgore and then begin, very slowly, to draw back in.",
+		"follows the sunrise as it pulls the shadows of the bluffs back across the grass toward their feet, like a herder drawing in a long rope.",
+		"turns to the far western hills as they catch the dawn first, pink and small, while the plain between still lies in the shadow of the city.",
+	},
+	["thb.dawn.w27.firstsun.004"] = {
+		"Dawn on the plain below: the herders are already moving the kodo out to new grass, and their calls come up the cliff thin and patient, the same three notes over and over.",
+		"At first light the herd below starts to unfold, the herders walking ahead with their staffs, and the whole dark mass of kodo spreads out across the grass like spilled water.",
+	},
+	["thb.dawn.w27.firstsun.005"] = {
+		"Morning. Anyone got water on the boil yet?",
+		"Up at dawn, the lot of you? Good. Then somebody knows where the hot water is.",
+	},
+	["thb.dawn.w27.firstsun.006"] = {
+		"makes room for the weavers as they come out at dawn and set up their looms in the same places as the day before, each frame dropped into the same worn notches in the rock.",
+		"notices a weaver stretch and crack her knuckles at dawn, then sit down at the loom and pick up the thread exactly where she let it go.",
+		"hears the looms of the rise filling one by one as the dawn comes on, the first shuttles knocking softly against their wooden frames.",
+	},
+	["thb.dawn.w27.firstsun.007"] = {
+		"At dawn the city talks in half-words: a grunt across a fire, a name said low, a bowl handed over with a nod. Nobody up here wastes a full sentence this early.",
+		"Dawn, and the first voices are all deep and quiet, as if the rises had agreed to keep it down until everyone was awake.",
+	},
+	["thb.dawn.w27.firstsun.008"] = {
+		"nods to the hunters going out at dawn with empty packs and light steps; by the look on their faces they mean to come back with neither.",
+		"stands aside as the dawn sends the hunters off first, spears on their shoulders, already arguing quietly about which way the game went.",
+		"counts the first to leave at dawn: three hunters, one wolf, and a tauren with a spear who has not quite finished breakfast.",
+	},
+	["thb.dusk.w27.lastlight.001"] = {
+		"lingers as the traders of the main rise close up for the dusk, folding their goods into hides and tying each bundle with the same knot, then sitting on top of it to talk.",
+		"leans against a post while a merchant counts the takings at dusk beside a cookfire, stacking the coins into small towers, then sweeping them all into a pouch with one hand.",
+		"is there for the last bargain of the day, struck at dusk with hardly a word: a nod across a half-packed table, and the merchant laughing at being caught so late.",
+	},
+	["thb.dusk.w27.lastlight.002"] = {
+		"follows a Bluffwatcher from bridgehead to bridgehead as dusk comes, lighting the torches there with a brand carried in one big hand.",
+		"marks the torches at the ends of the bridges lit at dusk, one after another, until each crossing hangs between two small fires.",
+		"catches the guard changing at the bridgeheads with the dusk: a nod, a torch passed from hand to hand, and the one going off watch walking away without looking back.",
+	},
+	["thb.dusk.w27.lastlight.003"] = {
+		"Dusk flattens the far hills of Mulgore into cutouts, one behind the other, each a shade more violet than the last, until the farthest is barely a rumor against the sky.",
+		"The sun's gone down past the edge of the plain and the hills have lost their depth: just layered shapes of purple and gray, laid on the sky like strips of felt.",
+	},
+	["thb.dusk.w27.lastlight.004"] = {
+		"Getting dark. If anyone saw a small pouch roll toward the edge, now would be the time to say.",
+		"Dusk already? I had plans for those hours. Vague ones, but plans.",
+	},
+	["thb.dusk.w27.lastlight.005"] = {
+		"The hunters come back at dusk, tired and loud, with the day's take slung over their shoulders, and the whole rise turns to look the way a camp does when supper walks in.",
+		"Dusk brings the hunters back up, smelling of grass and hide, and someone is already sharpening a knife for the skinning.",
+	},
+	["thb.dusk.w27.lastlight.006"] = {
+		"looks out across the rises as the lodges light up from within, each hide wall glowing amber in the dusk like a lantern made of skin.",
+		"turns toward the tents of the far rise as they begin to glow in the deepening dusk, the fires inside them turning every hide the color of honey held up to a flame.",
+		"stands at the edge in the dusk and counts the lit lodges on the other mesas, soft orange cones against the darkening rock.",
+	},
+	["thb.dusk.w27.lastlight.007"] = {
+		"At dusk the moths come up out of the grass and the cooks start covering everything: pots, jars, bowls, with a flat basket or a scrap of hide.",
+		"With the dusk come the moths, big soft ones rising from the plain, and every jar on the rise suddenly has a lid on it.",
+	},
+	["thb.dusk.w27.lastlight.008"] = {
+		"Dusk changes the city's voice. The bargaining stops, the shouting across the rises stops, and what's left is low talk around fires and the odd long laugh.",
+		"An old voice nearby starts a story as the dusk settles, with no hurry at all. Nobody announces it; people just drift closer and sit down.",
+		"As the dusk comes on, the talk at every fire drops by half, as if the city were lowering its voice for someone about to sleep.",
+	},
+	["thb.farewell.w27.parting.001"] = {
+		"Go gently. The tauren say a parting should take as long as a greeting.",
+		"Farewell, and slowly said. They part without haste in this city, so I will too.",
+		"Goodbye. I'll make it unhurried; that's how it's done on the bluff.",
+	},
+	["thb.farewell.w27.parting.002"] = {
+		"Farewell. The Bluffwatchers will see you off; they see everyone off, asked or not.",
+		"Don't mind the Bluffwatcher watching you leave. That's the job, and they're very good at it. Safe roads.",
+		"Bye. Somewhere a Bluffwatcher has already noted that you're going. Wave if you like.",
+	},
+	["thb.farewell.w27.parting.003"] = {
+		"Be well. Leave the city a little quieter than you found it; it likes that.",
+		"Farewell. Step softly on your way; the bluff notices who does.",
+		"The tauren leave a place calmer than they found it, I've noticed. Worth copying. Take care.",
+	},
+	["thb.farewell.w27.parting.004"] = {
+		"Go with the Earth Mother, and come back to the fire when you can.",
+		"She walks beside you, the Earth Mother. I only walk you as far as my lodge's edge.",
+		"May the ground stay firm for you, as the Earth Mother wills. My fire stays lit.",
+	},
+	["thb.farewell.w27.parting.005"] = {
+		"Farewell. Take some bread from the fire before you go; nobody here will forgive you otherwise.",
+		"Leaving empty-handed? The tauren will take that personally. Goodbye.",
+		"Off you go. Mind, someone's bound to press a loaf on you first. Accept it.",
+	},
+	["thb.farewell.w27.parting.006"] = {
+		"Farewell. Go at a kodo's pace; it always gets there, and nobody argues with it.",
+		"Steady as you go. A kodo never hurries and never arrives late.",
+		"Goodbye. Take the long, plodding way, like the kodo below. It's never wrong.",
+	},
+	["thb.farewell.w27.parting.007"] = {
+		"Goodbye. I'd see you off properly, but I've only just got comfortable on this hide.",
+		"Farewell! Forgive me for not standing. Tauren seats were not made to be left quickly.",
+		"So long. I'd stand, but this hide and I have reached an understanding.",
+	},
+	["thb.farewell.w27.parting.008"] = {
+		"Off you go. If a drum starts up behind you, it isn't for your leaving. Probably.",
+		"Farewell. That drumming isn't a send-off, I'm afraid. It never stops long enough to be one.",
+		"Bye! Pay the drums no mind; they'd be going whether you left or stayed.",
+	},
+	["thb.farewell.w27.parting.009"] = {
+		"Farewell. A shaman would wish you the favor of every element. I'll settle for dry boots.",
+		"The shamans over on Spirit Rise have grander blessings than mine. Mine is: mind your step.",
+		"Spirit Rise would send you off with the elements' favor. From me, just a sturdy pair of knees.",
+	},
+	["thb.farewell.w27.parting.010"] = {
+		"Goodbye. Look back once at the totems; the carvers say it's rude not to.",
+		"Farewell. A glance back at the carved poles as you go. I'm told they like being remembered.",
+		"Turn once to the totems as you leave. That's the courtesy, a carver told me.",
+	},
+	["thb.farewell.w27.parting.011"] = {
+		"Lok'tar, and farewell. The tauren would add 'go slowly'. I'll add it too.",
+		"Strength and honor. And, as they say on the bluff, patience.",
+		"Farewell, and honor to the Horde. Orgrimmar would bark it; Thunder Bluff says it low.",
+	},
+	["thb.farewell.w27.parting.012"] = {
+		"Farewell. The tauren crossed the Barrens with centaur at their heels to get here. Mind your own heels.",
+		"This city was built by people hunted across the plains. They know what a safe road is worth. Find one.",
+		"Keep your eyes open out there. The tauren learned that from the centaur, the hard way.",
+	},
+	["thb.farewell.w27.parting.013"] = {
+		"Goodbye. The plain below will still be here when you think of it, patient as a tauren.",
+		"Farewell. Mulgore keeps; that's what it does best. So will this city.",
+		"Leave whenever you like. The bluff isn't going anywhere, and it won't hold a grudge.",
+	},
+	["thb.farewell.w27.parting.014"] = {
+		"Go well, and unhurried.",
+		"Peace go with you, and stay with you.",
+		"Be well. Walk as slowly as you like.",
+	},
+	["thb.farewell.w27.parting.015"] = {
+		"Goodbye. If you ever meet the Venture Company, give them my regards, and very little else.",
+		"Farewell. Should a goblin with a saw ask for directions, you never saw me, and you never saw Mulgore.",
+		"So long. If the Venture Company offers you work, the tauren would like a word first.",
+	},
+	["thb.farewell.w27.parting.016"] = {
+		"Farewell. The apothecaries by the Pools of Vision would give you a tonic for the road. All I have is this goodbye.",
+		"The Forsaken on Spirit Rise would hand you a vial. I'll hand you a good word instead: farewell.",
+	},
+	["thb.farewell.w27.parting.017"] = {
+		"Farewell! If you find a blanket in your pack later, a tauren put it there. They do that.",
+		"Bye. Check your bags; on this bluff people sneak gifts into them.",
+		"Goodbye! And if something heavy appears in your pack, that's tauren hospitality. Don't fight it.",
+	},
+	["thb.farewell.w27.parting.018"] = {
+		"Safe roads. Cairne raised this city so the tauren could stop wandering, and still he'd wish a wanderer well.",
+		"Farewell. A city built to end a long wandering can still bless the ones who keep walking. Walk well.",
+	},
+	["thb.greet.w27.hail.001"] = {
+		"They told me a greeting in this city should be slow. So. Hello. There, I took my time.",
+		"Hello, said slowly, the way the elders here seem to like it. Did it work?",
+		"Greetings. I'm practicing the unhurried kind; give me a moment to finish it.",
+	},
+	["thb.greet.w27.hail.002"] = {
+		"Peace to you. Sit, if you've a moment; the tauren say nothing worth saying is said standing.",
+		"Hello. Pull up a hide and sit; the tauren I've met never talk business on their feet.",
+		"Greetings. Sit first, then talk. A Bluffwatcher taught me that order, and kindly.",
+	},
+	["thb.greet.w27.hail.003"] = {
+		"Hail! Forgive the shouting; there's a drummer two lodges over with no plans to stop.",
+		"HELLO! Sorry. The drums. You learn to talk over them, or you give up talking.",
+		"Hail, and pardon the volume. The drums set it, not me.",
+	},
+	["thb.greet.w27.hail.004"] = {
+		"Greetings, and gently said. The Bluffwatchers listen to the tone more than the words.",
+		"Hello, in my politest voice. The guards of this bluff hear a hard edge in a voice from three bridges off.",
+		"Hail, friendly as I can make it. Every Bluffwatcher in earshot is weighing the sound of it.",
+	},
+	["thb.greet.w27.hail.005"] = {
+		"Well met. If someone here offers you a bowl, take it; refusing takes far longer to explain.",
+		"Hail. A word of advice with the hello: in Thunder Bluff you accept the food first and ask what it is after.",
+		"Hello. You'll be fed soon whether you like it or not. It's how this city says hello back.",
+	},
+	["thb.greet.w27.hail.006"] = {
+		"May your fire be fed and your water near. The herders greet that way, I'm told.",
+		"Fire fed, water near: that's the herders' hello, a tauren told me. I like it better than mine.",
+		"Greetings in the herders' words, as I learned them on the bluff: fed fire, near water.",
+	},
+	["thb.greet.w27.hail.007"] = {
+		"Hail. The tauren followed the herds for generations before they built this. Good to meet anyone who stops long enough to say hello.",
+		"Greetings. A people of wanderers put down roots on a mesa. Seems a fine place to stand still and say hello.",
+		"Hello. For ages the shu'halo never stopped walking; now they've a city to say hello in. So: hello.",
+	},
+	["thb.greet.w27.hail.008"] = {
+		"Hello. Mind the guy rope by your feet; it holds up somebody's tent, and their temper.",
+		"Hail. Step wide there: that cord is tied to a lodge, and the lodge belongs to someone large.",
+	},
+	["thb.greet.w27.hail.009"] = {
+		"Hail. A kodo just bellowed somewhere down on the plain. I'll take that as a greeting from it too.",
+		"Hello. Hear that, far below? A kodo, saying something. I choose to believe it was hello.",
+		"Greetings from me, and from that kodo bellowing down in Mulgore, who means well.",
+	},
+	["thb.greet.w27.hail.010"] = {
+		"Greetings. Careful of the blanket; by the look of it someone spent a whole season weaving it.",
+		"Hello. Step around the weaving, would you? Those patterns took longer than this conversation will.",
+		"Hail. Not on the blanket, please. Somebody's fingers went into every row of that.",
+	},
+	["thb.greet.w27.hail.011"] = {
+		"Sit by my fire. My people let no guest stand long on the bluff.",
+		"Peace, and a place at the fire. That is the shu'halo way, and it is mine.",
+		"Greetings, and rest a while. These are my people's high places, and they are open to you.",
+	},
+	["thb.greet.w27.hail.012"] = {
+		"In Orgrimmar I'd shout it across the Drag. Up here I'll say it quietly: hail.",
+		"An orc greeting would be louder. The tauren taught the Horde a quieter one: hello.",
+		"Hail, at bluff volume. Orgrimmar would call it a whisper.",
+	},
+	["thb.greet.w27.hail.013"] = {
+		"Hello. Take your time answering; nobody in Thunder Bluff has ever been hurried into a reply.",
+		"Greetings. Answer whenever you like. I've learned to wait in this city, and I'm getting good at it.",
+		"Hail. No hurry with the hello back. The mesas have waited longer for less.",
+	},
+	["thb.greet.w27.hail.014"] = {
+		"Hail. Careful where you drop your pack; half the floor in this city is somebody's bed.",
+		"Hello. Set your things anywhere but on the hides. Those are beds, I learned, the awkward way.",
+		"Greetings. Watch your step on the floor hides; somebody sleeps on that one.",
+	},
+	["thb.greet.w27.hail.015"] = {
+		"Hail. The tauren greet with the eyes first and the mouth after, they say. I'm still on the eyes.",
+		"Hello. I was told a proper greeting here starts with a long look. Consider it looked.",
+		"Greetings, with a long look first, as I've seen it done on the bluff. Was that too long?",
+	},
+	["thb.greet.w27.hail.016"] = {
+		"Hail. I hear Cairne's lodge turns no one away. A city run like that deserves a proper hello.",
+		"Greetings. They say Cairne keeps his fire open to any guest. Seems only right to keep a greeting just as open.",
+		"Hello. A city whose chieftain keeps an open fire can expect open greetings. Here's mine.",
+	},
+	["thb.greet.w27.hail.017"] = {
+		"Greetings. Pardon the Mulgore grass on my boots; it rides into the city on everyone.",
+		"Hail. Yes, that's grass seed in my collar. The plain sends a little of itself up with every traveler.",
+		"Hello, and sorry about the grass. Mulgore gets into everything, even the city on top of it.",
+	},
+	["thb.greet.w27.hail.018"] = {
+		"Peace to you. That's all; up here it's plenty.",
+		"Peace. Among the tauren that one word does the work of ten.",
+		"A nod, and peace. The bluff prefers few words.",
+	},
+	["thb.greet.w27.hail.019"] = {
+		"Well met. The druids up on Elder Rise say a greeting is a small seed. Consider this one planted.",
+		"Hail. On Elder Rise they'd call a hello a seed. I've nothing of the druid in me, so here's the plain kind.",
+		"Greetings. The druids would plant a word and wait a season. I'll just say it: hello.",
+	},
+	["thb.greet.w27.hail.020"] = {
+		"Hail, and peace. Leave any hurry at the foot of the mesa; it doesn't climb well.",
+		"Hello. Whatever rush you brought, set it down. This city has no use for it.",
+		"Greetings. Nobody walks fast up here, and now that I've stopped, I can say hello properly.",
+	},
+	["thb.greet.w27.hail.021"] = {
+		"Hello. No quilboar mud on you, no Venture Company sawdust. A clean greeting, then.",
+		"Hail. Nice to meet someone who isn't a gnoll, a quilboar or a goblin with a saw. Mulgore runs short of those.",
+		"Greetings! You're not gnawing on anything and you're not cutting anything down. In Mulgore that's a fine start.",
+	},
+	["thb.greet.w27.hail.022"] = {
+		"Hello. Shout it back if you like; the wind takes half of every word up here.",
+		"Greetings! Say it louder; the breeze on this bluff steals the ends of sentences.",
+	},
+	["thb.greet.w27.hail.023"] = {
+		"Greetings. I've nodded to six totems on the way over; it's good to nod at someone who nods back.",
+		"Hail. After so many carved faces, a living one. Hello.",
+		"Hello. I've been greeting carved poles all along the way; nobody before you answered.",
+	},
+	["thb.jest.w27.jest.001"] = {
+		"Tauren sit down to think, stand up to talk, and wander off before you've answered. Conversation on the bluff is a long game.",
+		"A talk with a tauren has three parts: the silence, the one sentence, and the silence after. I keep interrupting the first part.",
+		"Never finish a tauren's sentence for them. They'll wait, politely, until you've finished theirs and yours both.",
+	},
+	["thb.jest.w27.jest.002"] = {
+		"I asked a Bluffwatcher for directions. A long pause, one pointed finger, and I've never been less lost in my life.",
+		"Bluffwatchers give directions with one word and a finger. It's the most efficient thing in Kalimdor.",
+		"Ask a Bluffwatcher the way and you get a look, a point and a grunt. Somehow it's always right.",
+	},
+	["thb.jest.w27.jest.003"] = {
+		"Why do the tauren build so high? So when a goblin quotes them a price, they can look down on it.",
+		"The Venture Company once offered to buy a mesa, a herder swears. The tauren are still deciding whether to answer.",
+		"A goblin tried to sell the tauren a lift. They pointed at theirs and kept chewing.",
+	},
+	["thb.jest.w27.jest.004"] = {
+		"A tent has no door to slam. Arguments in this city just stomp off and sulk on another rise.",
+		"You can't walk out of a tauren lodge in a huff. You can only push a flap aside, very crossly.",
+		"Tauren arguments end with somebody moving to another rise. It's all very peaceful, and it takes days.",
+	},
+	["thb.jest.w27.jest.005"] = {
+		"The tauren keep offering me stew. I keep explaining. They keep offering. I think it's a kindness contest, and I'm losing.",
+		"Telling a tauren you don't need feeding is like telling the plain it doesn't need grass. They nod, then bring a bigger bowl.",
+	},
+	["thb.jest.w27.jest.006"] = {
+		"Everything in Thunder Bluff is built to tauren size, patience included. Mine fits in one corner of it.",
+		"The chairs here are tauren-sized, the bowls are tauren-sized, and so is the patience. I keep falling short of all three.",
+		"I sat in a tauren chair and my feet left the ground. I've been reconsidering my place in the world since.",
+	},
+	["thb.jest.w27.jest.007"] = {
+		"The kodo down on the plain eat all day, walk very slowly and nobody ever tells them to hurry. I'm starting to envy kodo.",
+		"A kodo has never once been late. A kodo has also never once been on time. It simply arrives.",
+		"A kodo's whole philosophy: eat, walk, eat. I've met sages with less to show for theirs.",
+	},
+	["thb.memory_return.w27.back.001"] = {
+		"The view can wait. What comes back first is a bone toggle on some tent flap, clacking against its pole; I'd forgotten it until it clacked.",
+		"The city returns to me by its small noises before anything else: a toggle knocking on a pole, a pot lid, someone grinding meal.",
+		"Before I've properly looked at anything, my ears have made the rounds: a ladle on a pot rim, a cord ticking on a pole, the low talk of people who never shout.",
+	},
+	["thb.memory_return.w27.back.002"] = {
+		"passes the spot where {g:he|she} once had to stop and ask the way, and does not even slow down.",
+		"takes the turning toward the bank without a glance at the totems that used to serve as signposts.",
+		"takes the longer way to the bank on purpose, past the cookfires, as only someone who knows the shorter one can.",
+	},
+	["thb.memory_return.w27.back.003"] = {
+		"A month and more away, and the calf who used to trail after the water-carrier has a waterskin of its own. Small, but carrying it.",
+		"Over a month gone, and one of the calves I remember has grown into its own hooves. It no longer trips on the planks. I almost miss that.",
+	},
+	["thb.memory_return.w27.back.004"] = {
+		"A week away, and the blanket on the weaving frame by the path has grown by about a hand's width. I measure my absences by it now.",
+		"Seven days gone. The blanket on the loom beside the path is a finger longer. Nobody at the loom has looked up; I doubt anyone marked my absence.",
+		"A week, near enough. Same loom, same blanket, three new bands of ochre. That's all the news, and I find I wanted exactly that much.",
+	},
+	["thb.memory_return.w27.back.005"] = {
+		"I left in no shape to look back last time. Now I look properly: the same steady people at the same slow work. It helps more than it should.",
+		"Last time ended badly, and I half expected the city to wear it too. It doesn't. Nothing here keeps a grudge on my behalf.",
+		"That last visit sits in me like a stone in a boot. The city, for its part, has already shaken it out.",
+	},
+	["thb.memory_return.w27.back.006"] = {
+		"stands still a moment, as if expecting the city to say something about last time, and moves on when it says nothing.",
+		"walks more slowly than usual, measuring the place against a bad memory, and finds the memory the smaller of the two.",
+		"comes in quietly, with the air of someone settling an old account, and finds that nobody here was keeping it.",
+	},
+	["thb.memory_return.w27.back.007"] = {
+		"Nothing's moved? Good. I'd hate to relearn the bridges.",
+		"Back, and nobody looks surprised. I'll take that as a welcome.",
+		"Stay where you are, all of you. I know the way.",
+	},
+	["thb.memory_return.w27.back.008"] = {
+		"Somewhere over many visits I learned to slow down the moment I arrive, without being told. My feet change pace before I decide to.",
+		"I used to arrive talking fast and leave talking slow. Now I am slow from the start. The city trained me, and I never felt the lessons.",
+		"Enough visits, and nobody needs to remind me anymore: here you walk at the pace of the oldest person on the path.",
+	},
+	["thb.memory_return.w27.back.009"] = {
+		"gets a nod from an elder on a bench, the same small nod as last time, given without any sign of surprise.",
+		"is acknowledged by a white-muzzled tauren with a single dip of the head, as though {g:he|she} had only stepped away for a moment.",
+		"earns a brief, unsurprised glance from someone mending a basket, the look one gives a neighbor back from fetching water.",
+	},
+	["thb.memory_return.w27.back.010"] = {
+		"A couple of weeks gone, and there's a new lodge where I remember bare ground. Its hides are still pale; they haven't had time to smoke dark yet.",
+		"Weeks away, and one tent I knew has been taken down and pitched again a few paces over. Nobody seems to think that's news.",
+	},
+	["thb.memory_return.w27.back.011"] = {
+		"These planks know my step before my eyes know the planks. Whatever I am out there, here I am one more shu'halo come back to the fire.",
+		"The smell of our own cookfires reaches me first. Out in the world I'm a traveler; here the Earth Mother counts me among her own.",
+		"Among my people. Nobody asks where I've been; they ask whether I've eaten. That is how we say welcome.",
+	},
+	["thb.memory_return.w27.back.012"] = {
+		"Every time I come back, the city of our allies feels a little less borrowed. The Bluffwatchers' nods have lost their caution.",
+		"An ally's city, and I'm treated as an ally's guest: no fuss, no suspicion, a place left at the fire. The Horde was right to stand with these people.",
+	},
+	["thb.memory_return.w27.back.013"] = {
+		"nods to three faces in a row before reaching the bank, and gets three nods back, each a little slower than the last.",
+		"falls into step behind a water-carrier passed a dozen times before, who makes room without turning round.",
+		"answers a merchant's greeting without breaking stride, the exchange worn smooth by repetition on both sides.",
+	},
+	["thb.memory_return.w27.back.014"] = {
+		"I've been up here often enough to have opinions. The second cookfire on the left is better. I'll be keeping that to myself.",
+		"Enough visits now to have a favorite bench, a favorite cook and a plank I don't trust. That's practically citizenship.",
+		"By now I know which cook fills the bowl without being asked and which waits to be asked twice. Knowledge like that is earned.",
+	},
+	["thb.memory_return.w27.back.015"] = {
+		"Good to see the place hasn't fallen off the cliff while I was gone.",
+		"Same faces, same pace. I'd missed that more than I knew.",
+	},
+	["thb.memory_return.w27.back.016"] = {
+		"I came back on purpose, to put a better memory of this place over the last one. It's already working: someone is humming by the fire.",
+		"I left this city badly last time. I'd like a quieter memory of it to carry out, and I mean to stay until I have one.",
+	},
+	["thb.memory_return.w27.back.017"] = {
+		"needs a moment, after weeks away, to get used to the size of everything once more: the doorways, the bowls, the slow, enormous courtesy.",
+		"stops short at the first tauren to pass, having forgotten in a couple of weeks just how much room they take up.",
+		"is reminded, after weeks elsewhere, how a tauren steps around a smaller person: wide, unhurried, careful as a herder around a lamb.",
+	},
+	["thb.memory_return.w27.back.018"] = {
+		"The city never asks where I've been. It simply goes on with what it was doing and makes room for me in it.",
+		"Nobody here keeps count of comings and goings. I walk back into the middle of things as if I'd only gone to fetch water.",
+	},
+	["thb.memory_return.w27.back.019"] = {
+		"More than a month away. The elder who always sat by the second fire isn't there. I don't ask. Up here I've learned that not asking is also a courtesy.",
+		"A month gone, and a seat by the fire I remember always taken is empty. Someone has left a folded blanket on it. I leave it alone.",
+	},
+	["thb.memory_return.w27.back.020"] = {
+		"touches the same weathered post in passing, out of a habit {g:he|she} could not say when {g:he|she} picked up.",
+		"steps over the root that juts across the path without looking down, as one crosses a threshold crossed many times.",
+	},
+	["thb.npc_meet.w27.meet.001"] = {
+		"Before a word of the request, I'm told I may refuse it. Said first, and plainly, so that a refusal will cost me nothing later.",
+		"The asking opens with a door left ajar: no is an answer too, and it will be heard without offense. Only then does the asking begin.",
+		"I'm given leave to say no before I'm told what to say yes to. It makes me far less likely to say no.",
+	},
+	["thb.npc_meet.w27.meet.002"] = {
+		"watches a large finger trace something in the dust, pause over it, and a palm rub it out again; the explanation, it seems, will come in words after all.",
+		"sees a shape drawn in the dirt between them, studied a while, and wiped away unfinished, as if the request were easier said than shown.",
+	},
+	["thb.npc_meet.w27.meet.003"] = {
+		"Say it however it comes. I don't need it tidy, only true.",
+		"Start wherever it starts for you. I'll put the pieces in order myself.",
+		"{other}, is this a thing you'd ask a friend? Then ask it like one.",
+	},
+	["thb.npc_meet.w27.meet.004"] = {
+		"notices that the request is not begun until a pair of passing calves are well out of earshot.",
+		"stands through a pause while a chattering group crosses the planks and goes, and only then does the voice drop and the asking start.",
+		"finds that the asking waits for a Bluffwatcher on patrol to go by, and then begins at half its former voice.",
+	},
+	["thb.npc_meet.w27.meet.005"] = {
+		"The request comes with its whole history: who was asked first, who said no, who said yes and then didn't. By the time it reaches my part, I know everyone in the story.",
+		"First, the full account of everyone else who was asked. I'm somewhere near the end of a long line, and grateful nobody shortened it.",
+	},
+	["thb.npc_meet.w27.meet.006"] = {
+		"The knot in hand is finished before I'm turned to. A thing half done, it seems, can't be set aside for a thing not yet begun.",
+		"One more stitch, tied off and bitten through, and then the whole of the attention. Whatever I'm about to be asked, I'll have all of it.",
+	},
+	["thb.npc_meet.w27.meet.007"] = {
+		"is asked to name aloud each thing being left, and hears every name said back before the banker lets it go into the chest.",
+		"lists {g:his|her} deposit piece by piece at the banker's request, each word repeated slowly, like a lesson being learned by heart.",
+		"has to say what is in the bundle, all of it, while the banker listens with eyes half closed, putting it to memory rather than to the page.",
+	},
+	["thb.npc_meet.w27.meet.008"] = {
+		"A calf fetches the chests from the back and is sent back twice to walk them instead. My savings travel at the proper pace or not at all.",
+		"The young helper who carries the chests is told, very gently, that a bank does not run. I approve. Run with my coin and I'd worry.",
+	},
+	["thb.npc_meet.w27.meet.009"] = {
+		"Wrap it however you like. I'll pretend I'd have done it that neatly.",
+		"That's all of it. No, wait. Yes, that's all of it.",
+		"{other}, if I forget what I left, will you remind me gently?",
+	},
+	["thb.npc_meet.w27.meet.010"] = {
+		"The banker has never once asked what anything is for. Some of what I leave I couldn't explain, and it goes into the chest all the same.",
+		"No question about the odd pebble or the letter with no name on it. Discretion, up here, looks exactly like patience.",
+	},
+	["thb.npc_meet.w27.meet.011"] = {
+		"waits behind a tauren depositing a single feather, which is wrapped, entered in the ledger and put away with the same care as a sack of coin.",
+		"stands in a short line at the bank where nobody leans, nobody sighs, and the one in front takes the full time the business needs.",
+	},
+	["thb.npc_meet.w27.meet.012"] = {
+		"watches {g:his|her} things wrapped in oiled hide against the damp before they go into the chest, the corners folded in like a letter's.",
+		"sees each item rubbed with a little fat on a cloth and wrapped tight, so that nothing in that chest will ever know damp.",
+	},
+	["thb.npc_meet.w27.meet.013"] = {
+		"steps back as a wind rider comes down onto the perch in a rush of wings, and the master takes the rein out of the air without breaking off the conversation.",
+		"flinches at a clap of wings behind {g:him|her}; the master only reaches out, catches a trailing strap, and goes on talking.",
+		"waits while an arriving beast is led off the perch, rubbed down with a twist of straw and given water before anyone says hello.",
+	},
+	["thb.npc_meet.w27.meet.014"] = {
+		"The master carries a bucket of raw meat as easily as a purse and hands it out by turns, the biggest beast last. The wind riders know the order better than I do.",
+		"Feeding at the roost: each beast gets its share in turn, and the greediest waits longest. There's a lesson in it, and the greedy one isn't learning it.",
+		"The bucket comes round in a fixed order and no beast reaches out of turn. I've seen taverns with worse manners.",
+	},
+	["thb.npc_meet.w27.meet.015"] = {
+		"I'll wait until that one finishes eating. I know better than to come between anyone and a meal.",
+		"That one keeps staring at me. Hungry, or only curious?",
+	},
+	["thb.npc_meet.w27.meet.016"] = {
+		"The roost smells of musk, old straw and something sharp I'd rather not name. The master no longer notices it, and the beasts, I suspect, notice nothing else.",
+		"Straw, musk and raw meat: the roost has a smell you could lean on. The master stands in the middle of it as calmly as in a meadow.",
+	},
+	["thb.npc_meet.w27.meet.017"] = {
+		"is handed a strip of dried meat and shown how to hold it, palm flat, fingers together; the wind rider takes it with surprising care.",
+		"holds out a scrap of meat on an open hand as shown, and has it lifted away so gently that the teeth are barely felt.",
+		"follows the master's nod and offers the nearest beast a morsel flat on the palm; the beast considers {g:him|her} first, then the morsel, then accepts both.",
+	},
+	["thb.npc_meet.w27.meet.018"] = {
+		"is asked, before the lesson, to teach the trainer one small thing in return, anything at all, and is listened to with the same grave care.",
+		"finds the lesson beginning backwards: the trainer wants to be shown something first, whatever {g:he|she} knows best, and watches it without a word.",
+		"fumbles through teaching the trainer a knot, at the trainer's own request, and only then is the real lesson offered.",
+	},
+	["thb.npc_meet.w27.meet.019"] = {
+		"The trainer stopped the lesson while I still wanted more. Enough for now, apparently. I think that's the whole trick of it.",
+		"Cut off halfway, just as it was going well. The rest another time. Leaving wanting more, the trainer seems to say, is how it stays with you.",
+	},
+	["thb.npc_meet.w27.meet.020"] = {
+		"Don't go easy on me. Go slowly, by all means, but not easy.",
+		"Tell me once. If I need it twice, that's my failing, not yours.",
+		"{other}, I came to be corrected. Don't spare me the small ones.",
+	},
+	["thb.npc_meet.w27.meet.021"] = {
+		"waits a turn behind another learner and is told, quietly, to watch the mistakes rather than the trainer.",
+		"is set to watch someone else's lesson first, and by the end can point out every slip before the trainer does.",
+	},
+	["thb.npc_meet.w27.meet.022"] = {
+		"is given a smooth river pebble by the innkeeper, to set on whichever mat {g:he|she} chooses; the pebble, it seems, is the reservation.",
+		"receives a small painted stone from the innkeeper and is told to leave it on a mat to claim it. Nobody, it seems, would dream of moving it.",
+		"takes the token the innkeeper offers, a pebble with a dab of ochre on it, and sees three others already resting on mats nearby.",
+	},
+	["thb.npc_meet.w27.meet.023"] = {
+		"One question from the innkeeper: do I rise early or late? I'm put with the early ones, and I can't decide whether that's a compliment.",
+		"The innkeeper sorts guests by when they get up, early risers by the flap, late ones at the back. I said late. I've been put by the flap anyway.",
+	},
+	["thb.npc_meet.w27.meet.024"] = {
+		"Is there a corner where nobody's telling a story? Just for a little while.",
+		"Somewhere I can sit with my back to something sturdy. That's all I'm after.",
+	},
+	["thb.npc_meet.w27.meet.025"] = {
+		"is handed each piece only after it has been wiped with a soft scrap of hide, front and back, as if dust were a discourtesy to the buyer.",
+		"watches a broad thumb pass over every buckle and clasp before it is handed across, smoothing off a burr nobody else would have felt.",
+		"receives the goods one by one, each turned over in the merchant's hands and looked at once more, in case something was missed.",
+	},
+	["thb.npc_meet.w27.meet.026"] = {
+		"I asked for two. The merchant sold me one and said to come back when it was worn out. I've never been talked out of spending so kindly.",
+		"One is enough until you've used it, I'm told, and the second waxed cord goes back in the basket. A strange way to run a stall. A good one.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.001"] = {
+		"This one's been restless since the last landing. A long flight would settle her. Interested?",
+		"Take the calm one on the left. The one on the right is calm too, until she isn't.",
+		"They've been groomed, watered and scolded. Choose.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.002"] = {
+		"Don't stare at them. They take it as a question, and their answers are rude.",
+		"Stand where the beast can see you. A wind rider hates a surprise more than it hates a passenger.",
+		"Speak to it, if you like. You'll get no reply, but you'll be heard more closely than most riders ever manage.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.003"] = {
+		"I've tended these beasts for years. Every scar on them, I know the story of.",
+		"They know the roost by smell. Bring them back to it in one piece, and yourself as well.",
+		"Every beast here has carried more travelers than I could count. Gently, now; they're old friends.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.004"] = {
+		"The lifts are slow and the beasts are fast. I know which I'd choose, but I'm hardly neutral.",
+		"Ready? The way down is long by rope and short by wing.",
+	},
+	["thb.npcd_flightmaster_open.w27.fopen.005"] = {
+		"The roost flies for the Horde, and the Horde is what you are. That's all the asking we do up here.",
+		"Every beast on this roost serves the Horde's roads. Climb on; you're one of the reasons they fly.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.001"] = {
+		"Go well. Keep to the middle of the bridges, and let the hurried ones pass.",
+		"Walk in peace, and give way to anyone carrying water. Theirs was the longer climb.",
+		"Safe going. If a kodo blocks the way below, wait. Arguing with one has never worked.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.002"] = {
+		"Off you go. I'll stand right here, as I did before you came and will long after.",
+		"Farewell. If anyone asks, I was tremendously helpful.",
+		"On your way. This post has never once moved, and neither have I.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.003"] = {
+		"May the ancestors walk beside you, and may you never need a Bluffwatcher out there.",
+		"Carry the peace of this city with you. Carry it carefully; it was not cheap.",
+		"The rises will keep. Go, and come back as you leave.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.004"] = {
+		"Watch for quilboar out on the plain, and gnolls near the Venture Company's diggings. Otherwise, go in peace.",
+		"Out on the plain the quilboar have grown bold lately. Keep an eye on the tall grass.",
+		"Go carefully. The gnolls of Mulgore steal anything left unwatched, good advice included.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.005"] = {
+		"Walk well, ally. Orgrimmar and Thunder Bluff are one fire with two hearths, the elders say.",
+		"Farewell, friend of the Horde. Give the Warchief's city our greeting if your road runs that way.",
+	},
+	["thb.npcd_guard_bye.w27.gbye.006"] = {
+		"Peace on your road.",
+		"Go gently. Leave the city as tidy as you found it.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.001"] = {
+		"The bank and the auction house are both on the central rise, a short walk from the inn. Follow the traders' voices.",
+		"The bank? Central rise. Look for the folk counting twice.",
+		"Bankers and auctioneers keep to the central rise, close enough to the inn that no purse travels far.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.002"] = {
+		"Druids and elders keep to Elder Rise. Speak quietly over there; the old ones hear everything and forgive slowly.",
+		"Elder Rise is where the druids teach. Magatha Grimtotem keeps her lodge there too, so mind your manners.",
+		"For the elders, cross to Elder Rise. Bring patience; nothing over there is answered quickly.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.003"] = {
+		"Shamans keep to Spirit Rise. The Forsaken who train priests and mages are over there too; civil, if quiet.",
+		"Spirit Rise for the shamans, the priests and the mages. The Pools of Vision lie beneath it, if your business is with stillness.",
+		"The cave under Spirit Rise holds the Pools of Vision. Go down softly; the water doesn't like noise, or so the shamans say.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.004"] = {
+		"Hunters and warriors drill on Hunter Rise. You'll hear it long before you see it.",
+		"Leather, hides, and those who teach the hunt: Hunter Rise. Follow the sound of mallets on leather.",
+		"Hunter Rise, for those who train hunters and warriors. Mind the practice targets; nobody else does.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.005"] = {
+		"The wind rider master keeps the roost on the central rise. Look up; the beasts are hard to miss.",
+		"Cairne's great lodge is on the central rise. Folk go in with questions and come out quieter.",
+		"Want to fly? Ask the wind rider master at the roost on the central rise. The beasts will tell you when you're close.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.006"] = {
+		"The lifts down to Mulgore leave from the edge of the central rise. Step on, hold on, and let the ropes do the work.",
+		"Down to the plain? Take the lifts. Stand in the middle and keep your hands inside.",
+		"For Mulgore, the lifts. Wait until the platform settles before you step off; the impatient learn that the hard way.",
+	},
+	["thb.npcd_guard_directions.w27.gdir.007"] = {
+		"Whatever you're looking for, it's on a rise, and the rise is across a bridge. That's the whole map.",
+		"Pick a rise and walk. If it's the wrong one, the view still pays for the trip.",
+	},
+	["thb.npcd_guard_open.w27.gopen.001"] = {
+		"Walk where you like. I only ask that you walk like a guest.",
+		"The city is open to you. Keep it that way by giving us no reason to close it.",
+		"Go about your business. If I'm watching, it's only because watching is the job.",
+	},
+	["thb.npcd_guard_open.w27.gopen.002"] = {
+		"I've stood at this post so long I've named the crows. Your name I don't know. What do you need?",
+		"Ask what you need. I've been here so long the birds have started asking me things.",
+		"Speak up, please. The last traveler who mumbled got sent to the wrong rise.",
+	},
+	["thb.npcd_guard_open.w27.gopen.003"] = {
+		"Cairne asks the Bluffwatchers to keep his peace with an open hand. You'll find mine open.",
+		"The High Chieftain wants every guest treated as a guest. Mind you remain one.",
+		"Peace on these rises was hard won. A Bluffwatcher guards it gently, for as long as gentle is enough.",
+	},
+	["thb.npcd_guard_open.w27.gopen.004"] = {
+		"Hold a moment, I've a strap come loose. There. Now, what can I do for you?",
+		"One moment. This shoulder piece has a mind of its own. Right, I'm listening.",
+		"Forgive me, the buckle again. A brave can stand against a centaur charge and still lose to a buckle. Go on.",
+	},
+	["thb.npcd_guard_open.w27.gopen.005"] = {
+		"You've dust from the plain on your boots. Stamp it off before you go in anywhere; the elders notice.",
+		"There's a waterskin hanging on that post for anyone who needs it. Drink, then ask.",
+		"Sit on the step a moment if you need to. Nobody hurries in Thunder Bluff.",
+	},
+	["thb.npcd_guard_open.w27.gopen.006"] = {
+		"One more face for my tally. Nobody ever asks to see it, but I keep it all the same.",
+		"I count everyone who passes this post. You round the number off nicely. Go in peace.",
+		"A notch for you, then. I'll know you next time, which is more than most get from me.",
+	},
+	["thb.npcd_guard_open.w27.gopen.007"] = {
+		"Horde colors. Then this city counts you among its allies, by the High Chieftain's own word.",
+		"You wear the Horde's colors. The High Chieftain gave his word to the Warchief, and I keep that word.",
+		"One of the Horde. Thunder Bluff remembers who came when the centaur were hunting us across the Barrens.",
+	},
+	["thb.npcd_guard_open.w27.gopen.008"] = {
+		"If a calf asks to touch your gear, let it. They ask me every day, and I've given up saying no.",
+		"Mind the young ones racing past. They've made a game of dodging guests, and you're losing.",
+		"A word of warning: the children here compete to see how many passersby they can startle. Don't give them the point.",
+	},
+	["thb.npcd_guard_open.w27.gopen.009"] = {
+		"Speak your need. I'll point, or I'll fetch someone who can.",
+		"Ask. If I don't know, the brave across the bridge will.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.001"] = {
+		"Here, wrapped in a leaf and still warm. Eat it on the first bridge, not the last.",
+		"Take this bread. If you don't want it, someone you meet will.",
+		"A heel of bread for the road. No, it isn't charity; it's the end of the loaf and I won't waste it.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.002"] = {
+		"Off with you. I'll fold your blanket and pretend you never left it in such a state.",
+		"Goodbye. I'll tell the next guest you were the quiet sort, true or not.",
+		"I'd say come back soon, but you'll come back when you're tired, and you will be.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.003"] = {
+		"Walk gently on the earth, and may it walk gently under you.",
+		"Go in peace. A guest who leaves is a guest the lodge waits for; that's the old way, the elders say.",
+		"May your road have water along it, and a fire at the end.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.004"] = {
+		"I'll keep the corner by the pole for you. Nobody will mind; I'll tell them it's mine.",
+		"Your spot will be here. Probably with someone in it, but I'll move them.",
+		"If you come back late, step over the sleepers and find me. There's always one more blanket.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.005"] = {
+		"Mind the step going out. Everyone minds it coming in and forgets it leaving.",
+		"Duck at the flap. It's lower on the way out, somehow.",
+	},
+	["thb.npcd_innkeeper_bye.w27.ibye.006"] = {
+		"Come back with stories. I sell them on to the next guest, with interest.",
+		"Bring me news from wherever you end up. Gossip keeps this fire going as well as wood does.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.001"] = {
+		"Somebody's plainstrider rode the lift up alone and walked off as if it had business. Nobody has claimed it yet.",
+		"There's an ownerless plainstrider wandering the central rise, eating baskets. If it's yours, I'd hurry.",
+		"A plainstrider came up the lift with no rider and no shame. The Bluffwatchers are pretending not to see it.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.002"] = {
+		"One of the shamans came up from the Pools of Vision and wouldn't say a word. Went straight to sleep. Everybody has a theory.",
+		"Word from Spirit Rise: the water in the Pools of Vision stirred with nobody near it. The shamans say it does that. Everyone else says it doesn't.",
+		"A young shaman stayed so long down in the Pools of Vision that the elders sent someone after her. She swore she'd been gone a moment.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.003"] = {
+		"The Forsaken apothecaries on Spirit Rise asked for more jars. Nobody asks what for. Everybody wonders.",
+		"One of the Forsaken teachers bought a blanket from me. I didn't ask why. I've been wondering ever since.",
+		"A Forsaken came in, sat by the fire for an hour, said thank you and left. Best guest I've had all week.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.004"] = {
+		"There's grumbling on Elder Rise. Some of the Grimtotem don't like how many guests the High Chieftain lets up the lifts. They grumble; Cairne listens.",
+		"The Grimtotem kept to themselves at the last gathering. Nobody says why. Everybody noticed.",
+		"The elders argued long over something on Elder Rise. I only know because the druids came down starving.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.005"] = {
+		"The hunters brought back a Venture Company helmet they found in the grass. It's hanging by the fire now. Don't ask me why.",
+		"More racket from the Venture Company's diggings in the hills, the hunters say. Like a beast with a cough that won't clear.",
+	},
+	["thb.npcd_innkeeper_news.w27.inews.006"] = {
+		"A kodo calf was born down by the lifts. Half the city went to look. The mother did not care for the company.",
+		"The herders say the kodo are restless on the plain. The herders always say that; it's how they start a conversation.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.001"] = {
+		"Sit wherever the blankets are folded; folded means free. The ones in a heap are somebody's nap.",
+		"Find a hide nobody has spoken for and make it yours. You'll know the taken ones by the snoring.",
+		"Come, sit. The blankets by the center pole are the warmest, and nobody has claimed them.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.002"] = {
+		"You've come just as the bread came off the stones. I'd call it luck, but it comes off the stones all the time.",
+		"The bread's warm. It always is; I bake when I'm nervous, and an innkeeper is always a little nervous.",
+		"There's bread on the flat stone by the fire. Take a piece before the hunters come in and take the stone as well.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.003"] = {
+		"Put your pack down. Nothing gets carried off under this roof except worries, if you let them go.",
+		"Leave your things by the flap, and leave the road with them. In here you're only a guest.",
+		"Set the weight down. Pack, armor, whatever else you've been hauling. I'll mind the first two.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.004"] = {
+		"Forgive my hands, they're full of yarn. Sit, and I'll be with you when this row is done.",
+		"Careful of the loom; it's older than I am and twice as cross. Come in, come in.",
+		"I'm weaving a blanket for the next guest who comes in chilled. Sit down, and it may end up yours.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.005"] = {
+		"I never forget a face. Names, yes, all the time. Tell me yours and we'll pretend I knew it.",
+		"I know you. Or I know your boots. Sit, and one of us will remember the rest.",
+		"Sit, sit. If I've served you before, I'm sorry about the last stew. If not, I'm sorry about this one.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.006"] = {
+		"Whoever reaches the fire is fed first and asked later. That's how my mother kept this lodge, and how I keep it.",
+		"Sit by the fire. The old herders used to say nobody who shares one stays a stranger for long.",
+		"The fire's lit for you. The elders teach that a guest is a gift; I teach that a guest wipes their boots.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.007"] = {
+		"You look like someone who's been on their feet a long while. Here, a cushion nobody has sat on yet.",
+		"Sit before you fall over. I've no wish to lift you, and you've no wish to be lifted.",
+		"Those shoulders are up around your ears. Down, down. Nothing in this lodge needs fighting.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.008"] = {
+		"The Horde's own always find a place at this fire. The Warchief's folk ate here when the city was still young.",
+		"You wear the Horde's colors, so you get the good blanket. Don't tell the others.",
+		"Ah, the Horde. Sit. The last orc through here told me a joke I still don't understand; maybe you can explain it.",
+	},
+	["thb.npcd_innkeeper_open.w27.iopen.009"] = {
+		"Rooms? No rooms. Hides, blankets, and a roof that flaps. You'll sleep better than you think.",
+		"There's no door to knock on, only the flap. You found it. That's the hard part done.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.001"] = {
+		"Walk well. And if that strap rubs, come back; I'd rather fix it than hear about it.",
+		"Go in peace. If anything I sold you fails, bring it back with the story.",
+		"Farewell. Use it hard; it was made to be used, not kept.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.002"] = {
+		"Go on, before I count what you paid and change my mind about the discount.",
+		"Off you go. Spend the rest wisely; the best part you've already spent with me.",
+		"Farewell. Tell the rug next door you bought from me. Loudly.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.003"] = {
+		"May what you carry from my rug carry you a little in return.",
+		"Go, and may your pack grow lighter only when you choose.",
+		"Walk on the earth with care. It gave most of what you just bought.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.004"] = {
+		"Come back when it wears out. Or before, if you only want to talk.",
+		"I'll set a few of those aside for you. Things go fast when the caravans come in.",
+		"Watch the basket on your way out; it bites. Not really. It tips over, which is worse.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.005"] = {
+		"Goodbye. Keep it out of the damp and it will thank you for years.",
+		"Farewell. If anyone asks where you got it, point up.",
+	},
+	["thb.npcd_merchant_bye.w27.mbye.006"] = {
+		"Walk well. The Horde's roads are long, and what you bought here was made for long roads.",
+		"Go in peace. If your road takes you to Orgrimmar, tell them the bluff still sells honest goods.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.001"] = {
+		"Bone needles are scarce; the carvers on Hunter Rise are behind. Buy what you need while I have any.",
+		"The leatherworkers are slow just now. Somebody's wedding, I'm told, and half of Hunter Rise is dancing.",
+		"Hides are coming up faster than the tanners can work them. Raw ones are cheap; finished ones are not.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.002"] = {
+		"The last caravan from the Crossroads brought salt and complaints. The salt sold first.",
+		"A caravan is overdue from the Barrens. Probably the centaur. Probably nothing. Prices go up either way.",
+		"Traders from Orgrimmar came asking for kodo leather. Every rug in the city raised its prices before they'd finished asking.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.003"] = {
+		"The gatherers came back with full sacks. The plain has been generous, so I'll be generous too. A little.",
+		"The druids up on Elder Rise are buying every dried herb in sight. Nobody knows what for; they never say.",
+		"Herbs are cheap this week. Half the city went gathering after the elders praised the grass.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.004"] = {
+		"The Venture Company is offering good coin for timber. Nobody up here will sell to them, and they can't work out why.",
+		"Goblins came asking whether anyone would trade with the Venture Company. I said I sell to customers, not to diggers.",
+	},
+	["thb.npcd_merchant_news.w27.mnews.005"] = {
+		"The blanket weavers are swamped since the last gathering. Everybody wants new colors.",
+		"Beads are dear just now. The young braves are courting, and courting takes beads.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.001"] = {
+		"Sit if you like. Nobody buys well standing up.",
+		"Take your time. A purchase rushed is a purchase returned, and I hate returns.",
+		"Pull up that stool. I've noticed folk who sit buy more, and buy happier.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.002"] = {
+		"My scale belonged to my teacher before me. It has never cheated anyone, and it won't start with you.",
+		"These weights are old river stones. They don't lie, and neither do I, much.",
+		"Everything here goes on the same scale, for a chieftain or a stranger. That's the only rule of this rug.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.003"] = {
+		"Half a moment; this knot has to hold all the way to the Barrens. There. What can I find you?",
+		"Let me finish tying this bundle. A caravan is waiting on it, and caravans wait badly.",
+		"One more knot. A trader down on the plain will open this and judge me by it. Now, what are you after?",
+	},
+	["thb.npcd_merchant_open.w27.mopen.004"] = {
+		"The trader on the next rug will tell you mine is overpriced. I'll tell you the same of theirs. Only one of us is smiling.",
+		"Ignore my neighbor. Good heart, poor stitching.",
+		"Whatever the next stall told you about me is half true. The good half.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.005"] = {
+		"Turn that over. See the little mark inside? That's the maker. I only sell what carries one.",
+		"Go on, feel the seams. My eyes are poor now, so I buy with my fingers, and so should you.",
+		"Look at the back of the work, not the front. Anyone can make a front.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.006"] = {
+		"Don't mind the little one, she's learning the trade. If she quotes you a price, ignore it; she's generous.",
+		"That's my apprentice counting the beads. Say hello; nobody ever talks to apprentices, and they notice.",
+		"If my apprentice sold you something yesterday, I apologize. If there was a discount, I apologize to myself.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.007"] = {
+		"Horde coin spends the same up here as in Orgrimmar. Better, even; I give it a fair look.",
+		"A friend of the Horde. Then you'll want things that last; the Horde wears everything out.",
+		"For the Warchief's people I open the second basket. Don't tell the first basket.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.008"] = {
+		"Ah. A buyer who actually looks. Those are rare. Come.",
+		"Welcome. Touch whatever you like; I'll only flinch at the beads.",
+		"You've stopped at the right rug. I say that to everyone, but this time I mean it.",
+	},
+	["thb.npcd_merchant_open.w27.mopen.009"] = {
+		"Hides on the left, herbs on the right, my lunch in the middle. Two of those are for sale.",
+		"Look along the row. If you don't see it, ask; half of what I have is still in the baskets.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.001"] = {
+		"Hides, cured or raw. Cord and twine. Bone in every shape a hand might need.",
+		"Leather for patching, thread for stitching, and the advice comes free.",
+		"Everything a traveler mends on the road: thread, patches, a good awl.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.002"] = {
+		"Dried meat, flatbread, a sack of meal. Food that keeps on a long walk.",
+		"Food that travels: dried, salted, wrapped. Nothing here spoils in a pack.",
+		"Travel food. Not pretty, but it fills a gap and doesn't mind being sat on.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.003"] = {
+		"Baskets, bowls, a few blankets woven here in the city. Things for a camp, not for a battle.",
+		"Blankets, mostly. Thick ones for the plain, thinner ones for the Barrens. Choose by where you sleep.",
+		"Woven goods: blankets, mats, straps. Plain colors; the bright ones go first.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.004"] = {
+		"Herbs from the plain, dried and sorted. Smell them; that's how you tell the good ones.",
+		"Pouches of herbs, each tied with a different color of cord. The cord tells you what it's for, if you ask me.",
+	},
+	["thb.npcd_merchant_wares.w27.mwares.005"] = {
+		"Torches, tinder, a flint. For the dark places you go that I'd rather not.",
+		"Rope, a long length of it. Everyone up here sells rope; mine is simply better.",
+	},
+	["thb.npcd_trainer_open.w27.topen.001"] = {
+		"Before we start, tell me the last thing you got wrong. That's where we begin.",
+		"Mistakes first. Then we'll talk about what you came for.",
+		"Tell me what failed you lately. A lesson that skips the failure is only a story.",
+	},
+	["thb.npcd_trainer_open.w27.topen.002"] = {
+		"The elders say a lesson is a seed: it needs time in the ground. Don't expect to bloom while I'm still talking.",
+		"I teach slowly. The ones who learned fast from me forgot fast, too.",
+		"You'll want everything at once. You'll get one thing, and you'll get it properly.",
+	},
+	["thb.npcd_trainer_open.w27.topen.003"] = {
+		"Sit on that mat. If you can sit still while I talk, you're ahead of most.",
+		"Listen first. My last pupil who didn't is still practicing the part before the important part.",
+		"Did you come to learn, or to be told you're good? I only do the first.",
+	},
+	["thb.npcd_trainer_open.w27.topen.004"] = {
+		"The ancestors taught my teachers, and my teachers taught me. Now it's your turn to stand in the line.",
+		"What I know was handed to me like a waterskin on a long walk. Drink, and pass it on.",
+	},
+	["thb.npcd_trainer_open.w27.topen.005"] = {
+		"Shake out your arms. Tight shoulders learn nothing.",
+		"Stand on the mat, square to me. I want to watch you listen.",
+	},
+	["thb.pray.w27.pray.001"] = {
+		"Spirits of the herds that crossed this plain before any lodge stood on the bluffs: walk a little way beside me.",
+		"Great herds of old, whose hooves wore the first paths of Mulgore: lend me some of your patience.",
+		"Spirits of the beasts that grazed here before the city: I pass through your country. Let me pass well.",
+	},
+	["thb.pray.w27.pray.002"] = {
+		"Old ones of this high place, whoever you were: let me pass through with respect, and be no burden.",
+		"Whatever watches over the bluffs, I ask only to be a quiet guest, and to leave nothing broken.",
+		"You who were here first, before the names: I come softly. Forgive the noise of my feet.",
+	},
+	["thb.pray.w27.pray.003"] = {
+		"Earth Mother, the mesas hold your children up. Hold up the ones still out on the plain as well.",
+		"You lifted the shu'halo above their hunters, Earth Mother. Keep the ones who walk below just as safe.",
+		"The bluff is your hand held high, Earth Mother. Hold the low places too, where my people still travel.",
+	},
+	["thb.pray.w27.pray.004"] = {
+		"Earth Mother, keep me slow to anger and quick to share, as the elders ask of me.",
+		"Give me the patience of the grass, Earth Mother, and the steadiness of this stone.",
+		"Mother of all things, let my hands stay open, and my temper short only with the wicked.",
+	},
+	["thb.pray.w27.pray.005"] = {
+		"For the ones the centaur ran down in the Barrens, long before this city stood: rest easy under the grass.",
+		"For every tauren who fell on the long walk and never saw the bluffs: you who listen, tell them it was built.",
+		"Spirits, remember those lost to the centaur raids. The city stands because they walked first.",
+	},
+	["thb.pray.w27.pray.006"] = {
+		"Rock of the bluffs, you lifted a wandering people above their hunters. Lift me a little too.",
+		"Old stone under the lodges, you have carried a whole city without a word. Teach me that.",
+		"Mesa that stood before any totem was raised: stand under me a while longer.",
+	},
+	["thb.pray.w27.pray.007"] = {
+		"Spirits of the beasts whose hides roof these lodges: forgive the hunters, and keep the roofs sound.",
+		"Creatures taken so this city could be clothed and fed: you were not wasted. Rest.",
+	},
+	["thb.reputation_change.w27.standing.001"] = {
+		"Someone at the fire shifted over without being asked, to make room for me. Small, but up here small things are done on purpose.",
+		"A tauren I barely know just used my name, unprompted and without a pause before it. Here, that counts for a great deal.",
+		"Nobody told me my standing had changed. The silences around me have simply grown shorter.",
+	},
+	["thb.reputation_change.w27.standing.002"] = {
+		"is greeted by an elder with both hands rather than one, a small change {g:he|she} would once have missed and does not miss now.",
+		"notices that the nods along the path have grown longer, each tauren holding the lowered head a moment more than before.",
+		"is handed the cup first at a cookfire, ahead of the tauren already sitting there, and nobody remarks on it.",
+	},
+	["thb.reputation_change.w27.standing.003"] = {
+		"Still courteous, all of them. But the courtesy has gone careful, the way you are with a guest you're no longer sure of.",
+		"Nobody here would say anything unkind. They simply say less. I notice every word that's missing.",
+		"The water still comes when I sit down. It comes a little later, and whoever pours it doesn't meet my eye.",
+	},
+	["thb.reputation_change.w27.standing.004"] = {
+		"feels a tauren's slow look rest on {g:him|her} a moment too long, then move on without the nod that used to follow it.",
+		"watches a merchant finish with the customer ahead and then, unhurried, start tidying the stall instead of turning to {g:him|her}.",
+	},
+	["thb.reputation_change.w27.standing.005"] = {
+		"You know my name now? Then I'll try to deserve the way you say it.",
+		"I'll take that nod. I worked for it.",
+	},
+	["thb.rest_enter.w27.drumquiet.001"] = {
+		"A drum somewhere across the city, slow and low, not calling anyone to anything. My thoughts start falling into line behind it.",
+		"Someone is tapping a hand drum softly, with no song to go with it. It's the sound of a person thinking, and it lets me do the same.",
+		"There's a drum going far off, so faint it could be my own imagining. I'd rather not find out which.",
+	},
+	["thb.rest_enter.w27.drumquiet.002"] = {
+		"listens to a drum somewhere stop, start, stop, as if the player keeps losing the thread, and seems to find the pauses more restful than the strokes.",
+		"goes still to the far strokes of a drum that slows and slows and finally doesn't come back, and stays still a while after it.",
+		"follows a distant drum with one finger on {g:his|her} knee, loses the count, and lets the finger rest.",
+	},
+	["thb.rest_enter.w27.drumquiet.003"] = {
+		"The day comes back to me in pieces, out of order: a door, a face, a bad turn in the road. I let each piece come and go without picking it up.",
+		"Now that I've stopped, my head insists on replaying everything. Fine. I'll watch it like a show I've already seen, and leave before the end.",
+		"Funny which parts of the day float up first once I sit down. Never the important ones. Mostly a smell, or someone's hat.",
+	},
+	["thb.rest_enter.w27.drumquiet.004"] = {
+		"Quiet up here. The kind you could fold up and put away for later.",
+		"Listen to that. Nothing urgent anywhere. I'd forgotten what it sounds like.",
+	},
+	["thb.rest_enter.w27.drumquiet.005"] = {
+		"picks out the sounds of the city one at a time, a pestle in a bowl, a laugh, a creaking pole, and lets each go once it has a name.",
+		"lies listening to someone grinding grain in a stone bowl nearby, the slow round scrape of it going on and on.",
+		"hears a tauren somewhere count out loud while stacking something, lose the count, and start over without any irritation in the voice.",
+	},
+	["thb.rest_enter.w27.drumquiet.006"] = {
+		"Tauren talk low and slow, and from a little way off it sounds like a river heard from a hill. I can't follow a word of it and I don't want to.",
+		"The voices around me rumble so deep I feel them in the boards more than I hear them. It's like resting against a big sleeping animal.",
+		"Two tauren are talking a few paces away, and every sentence ends lower than it started, like a cart going downhill. I could listen for hours.",
+	},
+	["thb.rest_enter.w27.drumquiet.007"] = {
+		"Something I said earlier keeps coming back, sounding worse each time. Up here it finally loses its voice and goes quiet.",
+		"There was a moment out there I'd do differently. I turn it over a few times and then set it down on the boards beside my boots.",
+		"A face from the road keeps surfacing, someone I didn't help as much as I could have. I let it sit with me. It's owed that much.",
+	},
+	["thb.rest_enter.w27.drumquiet.008"] = {
+		"sits so quietly that a small bird lands on the plank alongside, looks around, and leaves unimpressed.",
+		"stays motionless long enough that a passing calf stops to check whether {g:he|she} is asleep, decides yes, and tiptoes on.",
+	},
+	["thb.rest_enter.w27.drumquiet.009"] = {
+		"No one here flinches at my face. I hadn't noticed how much it tired me to wait for the flinch until it stopped coming.",
+		"Dead, and resting in the open among the living, and nobody is whispering. The tauren have a strange gift for letting things be.",
+	},
+	["thb.rest_enter.w27.drumquiet.010"] = {
+		"If anyone needs me, I'm thinking. Very slowly. Don't interrupt.",
+		"Leave me be a while. I'm sorting the day into piles, and most of them are labeled 'never mind'.",
+	},
+	["thb.rest_enter.w27.drumquiet.011"] = {
+		"lies listening as the talk of the city thins out to one voice, then none, and the night settles over the tents like a lid on a pot.",
+		"hears the last cookfire nearby hiss as someone smothers it for the night, and lets that be the end of the day.",
+	},
+	["thb.rest_enter.w27.drumquiet.012"] = {
+		"A Bluffwatcher clears their throat at the nearest post. It's the most reassuring sound in Kalimdor.",
+		"Footsteps pass, heavy and unhurried, and keep on passing. In this city even the patrols sound as if they're on their way to a nap.",
+		"Somewhere close by, two guards trade a few words at the change of post, low and bored. Boredom on a guard is the best news there is.",
+	},
+	["thb.rest_enter.w27.drumquiet.013"] = {
+		"Rain drumming on the hide roofs all across the city, a thousand small fingers. I've stopped thinking about anything at all.",
+		"The rain on the tents drowns out every voice and lets me off talking. I lie back and let it do my thinking for me.",
+	},
+	["thb.rest_enter.w27.drumquiet.014"] = {
+		"sits with eyes half closed while a tauren nearby hums the same short phrase over the work, again and over, never finishing it.",
+		"listens to someone at a loom send the shuttle back and forth, a soft knock at each end, until the knocks are all {g:he|she} hears.",
+		"lets the scrape of a hide scraper somewhere close mark the time, long stroke after long stroke, until the eyelids win.",
+	},
+	["thb.rest_enter.w27.drumquiet.015"] = {
+		"I've been carrying a list in my head all day: things to buy, things to mend, things to say. I'm putting it down for an hour. It'll keep.",
+		"The list of things to do will get me back later. For now it's only me and this quiet.",
+	},
+	["thb.rest_enter.w27.drumquiet.016"] = {
+		"Is it always this calm? Don't answer. I'd like to believe it is.",
+		"That's the quietest crowd I've ever sat down in. Who taught them?",
+	},
+	["thb.rest_enter.w27.drumquiet.017"] = {
+		"The elders say a mind should be emptied like a gourd before sleep, poured out slow so nothing spills. I'm pouring. Slowly.",
+		"An elder once told me to give the day back to the Earth Mother before resting, piece by piece. I hand her the hard parts first.",
+	},
+	["thb.rest_enter.w27.drumquiet.018"] = {
+		"listens to the city's voices change as dusk comes on, the trading calls giving way to talk around the fires, and lets {g:his|her} own day end with theirs.",
+		"hears the merchants' calls drop away one by one with the dusk, and takes it as the city's word that the day is done.",
+	},
+	["thb.rest_enter.w27.easegrass.001"] = {
+		"spreads a hide on the boards, smooths the hair flat with one palm, and sits on it as if testing ice.",
+		"unrolls a borrowed hide, finds it a little too big, and folds one corner under for a pillow.",
+		"lays out a hide with the fur side up, thinks about it, turns it over, and turns it back.",
+	},
+	["thb.rest_enter.w27.easegrass.002"] = {
+		"Kodo hide under me, thick as a mattress and still smelling faintly of the animal. Somewhere, a kodo did me one last favor.",
+		"The hide I'm sitting on still keeps the shape of the beast, a ridge where the spine was. I lie along it like a path.",
+		"This hide is older than some of the people walking past it, by the look of the wear. It has had a lot of tired backs to practice on.",
+	},
+	["thb.rest_enter.w27.easegrass.003"] = {
+		"Somebody's left a pile of blankets unattended. I'm choosing to read that as an invitation.",
+		"Is this blanket spoken for? Good. Now it is.",
+	},
+	["thb.rest_enter.w27.easegrass.004"] = {
+		"My knees have been bent around rocks and roots all day. Straightening them out on this hide is like setting down two heavy jugs.",
+		"I lie flat and let the boards take the whole of my weight. They've held up far bigger guests than me without a word of complaint.",
+	},
+	["thb.rest_enter.w27.easegrass.005"] = {
+		"sits cross-legged on a woven mat and picks at a loose thread in its pattern, then thinks better of it and smooths it back.",
+		"settles onto a mat woven in red and ochre bands and follows one band with a finger until it runs out at the edge.",
+		"sinks onto a reed mat and lies still long enough to learn its pattern by the feel of it against one cheek.",
+	},
+	["thb.rest_enter.w27.easegrass.006"] = {
+		"Someone keeps a little square of grass growing in a clay trough beside a tent. I've put my bare feet in it. I'll apologize if anyone asks.",
+		"A trough of turf by a tent flap, green and cropped short. I sat with one hand in it like a child stroking a cat.",
+	},
+	["thb.rest_enter.w27.easegrass.007"] = {
+		"Wake me when something interesting happens. Take your time about it.",
+		"I'll be on this hide. If it moves, I'll know the tanner was lying.",
+	},
+	["thb.rest_enter.w27.easegrass.008"] = {
+		"I lie on the same kind of hide the wandering tribes slept on, walking the plains. The walking has stopped. The hide hasn't changed, and I like that.",
+		"Rest on a hide, among the shu'halo, with the plain down below where it belongs. Some of what the Earth Mother gave my people stays exactly as it was.",
+	},
+	["thb.rest_enter.w27.easegrass.009"] = {
+		"lies back near the rim with nothing overhead but open sky, and lets {g:his|her} eyes go unfocused until the sky is only a color.",
+		"stretches out under the open sky at the edge of a rise, one arm over {g:his|her} eyes, the faraway noises of the plain coming up thin and small.",
+		"lies flat on the smooth planks with the whole sky above and nothing between, and seems in no hurry to look at anything else.",
+	},
+	["thb.rest_enter.w27.easegrass.010"] = {
+		"There's a particular pleasure in sitting on something an animal grew and a tauren cured. It's warmer than any bench a carpenter ever made.",
+		"A bench would be nice. The tauren seem to think a good hide is better, and after a minute on this one I have no counterargument.",
+		"I've sat on stone, on crates, on the backs of fallen logs. Nothing gives way under me like a cured hide on a plank floor of the bluff.",
+	},
+	["thb.rest_enter.w27.easegrass.011"] = {
+		"tucks {g:his|her} feet under a fold of blanket and goes still all at once, the way small animals do.",
+		"pulls the edge of a woven blanket over {g:his|her} knees and sits with both hands flat on it, as if to keep it from leaving.",
+		"draws a heavy blanket up to {g:his|her} chin and lies there, a shape under the weave, with only the eyes still moving.",
+	},
+	["thb.rest_enter.w27.easegrass.012"] = {
+		"Nobody here sits on chairs. I've stopped missing them already.",
+		"Ground, hide, blanket. Every seat in Thunder Bluff is the same height, and it's the right one.",
+	},
+	["thb.rest_enter.w27.easegrass.013"] = {
+		"I've slept on worse ground and called it luck. This hide, this quiet, a guard within call: luck doesn't begin to cover it.",
+		"So many camps on rocks and roots. It takes my body a while to believe the ground has stopped arguing with it.",
+	},
+	["thb.rest_enter.w27.easegrass.014"] = {
+		"brushes a scatter of grass seed off a hide before sitting, and then, sitting, finds more of it in {g:his|her} cuffs.",
+		"picks dry stalks of grass out of the fur of a blanket one by one, a small task taken slowly on purpose.",
+		"finds a stem of plains grass caught in the blanket, chews on the end of it, and lies back.",
+	},
+	["thb.rest_enter.w27.easegrass.015"] = {
+		"With the mist sitting between the rises, the city goes small and hushed. Just my hide, the nearest fire, a few soft voices. That's enough world for now.",
+		"The fog has taken the plain away. I don't mind. With no view to look after, I can simply sit.",
+	},
+	["thb.rest_enter.w27.easegrass.016"] = {
+		"This blanket has more colors than everything I own put together. I feel underdressed lying on it.",
+		"Whoever wove this, I'm sorry about the boots. I'll take them off. Eventually.",
+	},
+	["thb.rest_enter.w27.easegrass.017"] = {
+		"Grass for the eyes far below, a hide for the back, and nothing I have to decide. The tauren built a city for exactly this mood.",
+		"Down on the plain the grass goes on doing what grass does. Up here I go on doing nothing. The grass doesn't complain, and neither do I.",
+	},
+	["thb.rest_enter.w27.easegrass.018"] = {
+		"chooses the hide with the most tufts left on it and sinks into it slowly, testing how far down it goes.",
+		"pats a thick fur twice, as one pats a large dog, and lies down on it.",
+		"sizes up three hides in turn like a buyer at a stall, picks the shaggiest, and is asleep on it soon after.",
+	},
+	["thb.rest_enter.w27.lodgerest.001"] = {
+		"The inn is there if I want it. So is any patch of hide beside any fire in the city. Thunder Bluff doesn't seem to mind where a guest falls down.",
+		"I could take a bed at the inn. I could also stay right where I am. Both count as rest up here, which feels generous of the city.",
+		"A paid bed, a borrowed fur, a corner out of the way: the city offers all three and judges none of them.",
+	},
+	["thb.rest_enter.w27.lodgerest.002"] = {
+		"is waved toward a free spot on a blanket by a tauren who doesn't stop talking to someone else to do it.",
+		"gets a nod and a hand pointed at an empty fur from a tauren busy with a basket, and takes the offer without a word.",
+		"is shown a place by the fire with a single tilt of a horned head, as casually as passing the salt.",
+	},
+	["thb.rest_enter.w27.lodgerest.003"] = {
+		"Don't get up. I'll find my own corner. There seem to be plenty.",
+		"No need to fuss. A blanket and a bit of ground and I'm the happiest guest in Mulgore.",
+	},
+	["thb.rest_enter.w27.lodgerest.004"] = {
+		"A Bluffwatcher walked past without looking twice at me. That's the most restful thing anyone has done for me in days.",
+		"The Bluffwatchers pace their posts with the calm of people who've never needed to hurry. Their calm is the reason I can close my eyes.",
+		"Somebody else is keeping watch on this city, and doing it far better than I would. I can stop counting the exits.",
+	},
+	["thb.rest_enter.w27.lodgerest.005"] = {
+		"watches a Bluffwatcher settle a raised voice between two traders with one slow word, and lets {g:his|her} own shoulders come down with theirs.",
+		"sees two traders' quarrel go quiet as soon as a Bluffwatcher simply stands near it, and takes that as leave to stop watching the crowd.",
+		"notices how a squabble at a stall ends the moment a Bluffwatcher's shadow falls across it, and settles back, reassured by the order of things.",
+	},
+	["thb.rest_enter.w27.lodgerest.006"] = {
+		"Home. The word does its work before I've even sat down. My shoulders know this place better than I do.",
+		"Among my own people, and my body knows it first. Something low in my back lets go, as if it had been waiting for the elders' permission.",
+	},
+	["thb.rest_enter.w27.lodgerest.007"] = {
+		"Whoever keeps the peace up here, thank them for me. I intend to use every bit of it.",
+		"Bluffwatchers on every bridge. I can afford an hour of being completely useless.",
+	},
+	["thb.rest_enter.w27.lodgerest.008"] = {
+		"The inn would find me a bed, I'm sure. But the whole city feels like one big room with the door left open, and I'd rather lie down in that.",
+		"There's a proper bed in this city that would take me, if I paid for it. For now a folded blanket and a quiet patch of ground will do.",
+		"I could go and rouse the innkeeper. Or I could stay on this hide and let the city be my inn for an hour. The hide is closer.",
+	},
+	["thb.rest_enter.w27.lodgerest.009"] = {
+		"finds a place near a fire banked low for the night, where an old tauren on watch nods once and goes back to watching the dark.",
+		"lies down where the glow of a fire left to sleep in front of a tent still reaches, and hears the night watch change on the nearest bridge: a few low words, then steps going away.",
+	},
+	["thb.rest_enter.w27.lodgerest.010"] = {
+		"Nobody here has asked my business. They asked whether I'd eaten. In this city that seems to be the only question that matters.",
+		"A tauren asked whether I'd eaten before asking my name. Come to think of it, nobody has asked my name yet.",
+		"Out on the road the first question is always who are you. Up here it's are you hungry. I know which one I'd rather answer.",
+	},
+	["thb.rest_enter.w27.lodgerest.011"] = {
+		"I was offered a blanket, a cup and a seat before I'd said a word. Where's the catch? There's always a catch.",
+		"Three people have asked if I'm comfortable. Nobody does that. What do they want from me?",
+	},
+	["thb.rest_enter.w27.lodgerest.012"] = {
+		"I'm a guest on the tauren's bluff, and they treat the word as a promise. I catch myself behaving better just to deserve it.",
+		"The tauren keep their guests the way they keep their fires: fed, watched, never left to go out. It's strange to be on the receiving end.",
+	},
+	["thb.rest_enter.w27.lodgerest.013"] = {
+		"feels a large hand settle on {g:his|her} shoulder and press down, gently, the way one sets a heavy pot on the coals, and sits, and stays put.",
+		"is handed a bowl of warm water to wash the road off {g:his|her} hands, and nobody stays to watch, which is the kindest part.",
+		"is given a folded blanket by someone who walks off before any thanks can reach them, as though thanks would spoil it.",
+	},
+	["thb.rest_enter.w27.lodgerest.014"] = {
+		"The tauren wandered for generations with nowhere to stop. Maybe that's why they are so good at offering a place to someone else.",
+		"People who were hunted across the plains for generations know what a safe place is worth. They hand it out as if it cost nothing. It cost a great deal.",
+	},
+	["thb.rest_enter.w27.lodgerest.015"] = {
+		"A Horde city where you can sit down without fighting for the bench. Orgrimmar could learn a thing or two.",
+		"Allies who feed you first and ask questions after. The Horde got the better end of that bargain.",
+	},
+	["thb.rest_enter.w27.lodgerest.016"] = {
+		"considers the inn, considers the nearest folded hide, and lets {g:his|her} legs make the decision.",
+		"weighs a paid bed against the patch of ground already underfoot, and sits down before the argument is finished.",
+		"starts off toward the inn, gets three steps, looks at a spare blanket by a fire, and changes the plan without slowing down.",
+	},
+	["thb.rest_enter.w27.lodgerest.017"] = {
+		"The Bluffwatchers look as if they could halt a stampede just by standing in the right place. It's the kind of thing that lets a person unlace.",
+		"I saw a Bluffwatcher turn a lost traveler around with two words and a pointed horn. If they're that patient with the lost, they'll be patient with the sleeping.",
+		"One Bluffwatcher, leaning on a spear, is enough to make a whole stretch of the city feel like a closed door. I'm on the right side of it.",
+	},
+	["thb.rest_enter.w27.lodgerest.018"] = {
+		"Rain on the hides and a dry spot under them. I'm not moving until it stops or I do.",
+		"Let it rain on the tents all it likes. I've found a dry corner and I'm keeping it.",
+	},
+	["thb.rest_enter.w27.unbuckle.001"] = {
+		"works the buckle of a belt open one notch, then another, and seems surprised at how much of {g:him|her} was being held in.",
+		"undoes the strap across {g:his|her} chest and lets the pack slide down {g:his|her} back to the boards with a soft thump.",
+		"picks at a stubborn knot in a pack lace with blunt, tired fingers, and when it gives, sets the pack aside as if dismissing it.",
+	},
+	["thb.rest_enter.w27.unbuckle.002"] = {
+		"My jaw has been clenched since the last hill. I didn't know until it let go just now, with a small click.",
+		"I've found three knots in my shoulders and one in my jaw. The jaw went first. The shoulders are still negotiating.",
+		"Teeth unclenched, tongue unstuck from the roof of my mouth. Small mercies, but I'm counting every one.",
+	},
+	["thb.rest_enter.w27.unbuckle.003"] = {
+		"Off come the boots. Anyone close by, my apologies in advance.",
+		"Boots off. If that's rude in this city, nobody has told me so.",
+	},
+	["thb.rest_enter.w27.unbuckle.004"] = {
+		"presses the heels of both hands into {g:his|her} eyes, holds them there a long moment, and comes out blinking at a softer city.",
+		"rubs the red marks the straps left on {g:his|her} shoulders and frowns at them as at old acquaintances.",
+		"kneads the back of {g:his|her} own neck with one hand, eyes shut, slowly, like someone working dough that refuses to rise.",
+	},
+	["thb.rest_enter.w27.unbuckle.005"] = {
+		"My hands have been fists for hours, I realize. I open them on my knees and they stay open, a little stiff, a little surprised.",
+		"I keep finding my fingers curled around nothing. I lay them flat on the hide and tell them, firmly, that the day is over.",
+		"One hand is still gripping a strap that isn't there. I watch it a moment, as if it belonged to someone else, until it gives up.",
+	},
+	["thb.rest_enter.w27.unbuckle.006"] = {
+		"unpins {g:his|her} cloak and lets it fall in a heap, then sits on the heap, which seems to have been the plan all along.",
+		"shrugs off the cloak, shakes the dust of the plains out of it with one hard snap, and spreads it out to sit on.",
+	},
+	["thb.rest_enter.w27.unbuckle.007"] = {
+		"Every buckle I own is undone. I look like a parcel someone gave up on wrapping, and I've never felt better.",
+		"Gear in a heap, one boot on and one off. In any other city a guard would ask questions. Here a Bluffwatcher simply steps around me.",
+	},
+	["thb.rest_enter.w27.unbuckle.008"] = {
+		"There. Nothing on me is tight anymore. That's my whole plan for the next hour.",
+		"Everything that buckles is unbuckled. Don't ask me to stand up quickly.",
+	},
+	["thb.rest_enter.w27.unbuckle.009"] = {
+		"The ache in my legs arrives now, of course, as soon as I'm safe. It waited politely the whole way.",
+		"My feet only start to complain once there's someone to complain to. Thunder Bluff, apparently, counts.",
+	},
+	["thb.rest_enter.w27.unbuckle.010"] = {
+		"lets {g:his|her} shoulders drop so far and so suddenly that the pack strap slides off one of them on its own.",
+		"sits, and the stiff set of {g:his|her} back gives way by degrees over the next while, like a knot left to loosen in water.",
+		"sits down heavily and, for a while, simply sags, until even the sag seems to settle into something comfortable.",
+	},
+	["thb.rest_enter.w27.unbuckle.011"] = {
+		"The tension leaves in a strange order: hands first, then the neck, and the eyes last of all. I didn't know eyes could get tired of watching.",
+		"Last thing to relax is always the watching. Even now my eyes keep checking the far end of the bridge. I'm telling them that's a Bluffwatcher's job.",
+	},
+	["thb.rest_enter.w27.unbuckle.012"] = {
+		"pulls off both gloves and turns {g:his|her} hands over, studying the palms as if checking the day's work.",
+		"flexes {g:his|her} toes inside loosened boots, slowly, one foot and then the other, like someone waking two small animals.",
+		"works the rings of tension out of each finger in turn, base to tip, with the absent care of someone shelling beans.",
+	},
+	["thb.rest_enter.w27.unbuckle.013"] = {
+		"Among allies at last. Strap off, belt off, guard down. For the Horde, and for a nap.",
+		"Horde city, Horde guards, Horde stew. I can finally stop watching my back.",
+	},
+	["thb.rest_enter.w27.unbuckle.014"] = {
+		"I kept my shoulders up around my ears so long I'd started to think that's where they lived. They've come down now, and I'm surprised to find a neck between them.",
+		"Somewhere on the road my shoulders climbed up to my ears. Here they finally climb back down, slowly, like a careful climber off a ledge.",
+	},
+	["thb.rest_enter.w27.unbuckle.015"] = {
+		"takes a tally of every ache from the neck down, nods at each like a clerk, and then simply stops counting.",
+		"empties {g:his|her} pockets onto a blanket, finds a pebble from somewhere far away among the rest, and keeps turning it over.",
+	},
+	["thb.rest_enter.w27.unbuckle.016"] = {
+		"My back has a crick I've been carrying for miles. I lie down flat and let it decide whether it wants to stay.",
+		"The stiffness in my hips makes a slow retreat, a little each time I shift. I let it go at its own pace. Nobody is chasing it.",
+	},
+	["thb.rest_enter.w27.unbuckle.017"] = {
+		"My shoulders just made a noise I've never heard before. Nobody panic.",
+		"Everything aches. Wonderful. It means I've stopped long enough to notice.",
+	},
+	["thb.rest_enter.w27.unbuckle.018"] = {
+		"The sun has found the patch of hide I'm lying on, and it works at my back like a pair of patient hands.",
+		"Sunlight across the boards, slow and heavy. I lie in it with my eyes shut and let it unpick the day knot by knot.",
+	},
+	["thb.subzone_enter.w27.elder.001"] = {
+		"walks onto Elder Rise as someone drops a kettle lid with a clang, and not one elder looks up. The quiet here doesn't need defending.",
+		"arrives among the old lodges just as a pot lid clatters across the stone. Nobody hushes anyone; the calm simply closes over the noise like water.",
+	},
+	["thb.subzone_enter.w27.elder.002"] = {
+		"The paint on the oldest lodge poles of Elder Rise has faded to the color of weak tea. A druid told me nobody repaints them; the fading is part of what they have to say.",
+		"Up here the painted poles are pale as old bone. No one touches them up, I'm told. They're allowed to grow old like everyone else on this rise.",
+	},
+	["thb.subzone_enter.w27.elder.003"] = {
+		"Elder Rise. I'll stand up straighter. Everyone here has earned the right to notice if I don't.",
+		"Shoulders back. On this rise even the moss looks like it has seniority.",
+	},
+	["thb.subzone_enter.w27.elder.004"] = {
+		"The druids of Elder Rise grow things in cracked pots and old baskets of earth: a seedling here, a scrap of moss under a hide awning there. A whole garden, kept by the handful.",
+		"Somebody on this rise is raising moss in a bowl, shaded from the drafts by a propped-up hide, and watering it with a cupped palm. On a mesa of bare stone, that's devotion.",
+		"A druid kneels by a basket of dark soil no bigger than a stew pot, coaxing three green shoots out of it. Elder Rise keeps its forests small and close.",
+	},
+	["thb.subzone_enter.w27.elder.005"] = {
+		"slows to let an elder pass, but the elder has stopped mid-path to finish a sentence, and seems to think walking and speaking at once would be disrespectful to both.",
+		"waits behind an old tauren who has halted in the middle of the way, one hand raised, to finish a thought. Nobody behind them grumbles. On Elder Rise a sentence has the right of way.",
+		"steps around an elder who has stopped dead in the path to finish a story with both hands, and no one nearby seems to find this unusual.",
+	},
+	["thb.subzone_enter.w27.elder.006"] = {
+		"On Elder Rise people let a question sit before they answer it. I asked a druid the way to a lodge and could have counted to five before the reply came. It came out complete, though.",
+		"Talk on this rise has gaps in it where other places would put interruptions. I'm learning to wait out the silence instead of filling it.",
+	},
+	["thb.subzone_enter.w27.elder.007"] = {
+		"notices how far apart the lodges of Elder Rise are set, with room between each for a slow walk and a long look, as if crowding the old were a kind of rudeness.",
+		"makes {g:his|her} way between lodges spaced wide on the stone, each with its own patch of quiet, none close enough to overhear its neighbor.",
+		"walks the wide spaces between the lodges, where each old tent sits apart in its own circle of swept stone.",
+	},
+	["thb.subzone_enter.w27.elder.008"] = {
+		"Tauren walking past Magatha Grimtotem's lodge neither look at it nor avoid it. They pass at a careful, even pace, like people who have had a lot of practice.",
+		"Whose lodge is that, I asked. Magatha Grimtotem's, a druid said, and then talked about something else entirely, rather quickly.",
+	},
+	["thb.subzone_enter.w27.elder.009"] = {
+		"passes a druid sorting seeds into little hide pouches and marking each one not with writing but with a knot: one, two, three, a knot for every kind.",
+		"watches a druid on Elder Rise tie off a pouch of seed with a particular knot, feel it with a thumb, and set it on a row of others told apart by touch alone.",
+	},
+	["thb.subzone_enter.w27.elder.010"] = {
+		"An elder told me Elder Rise was where the old ones settled first when the tribes came to the bluffs. Put the elders up high, she said, and the young will climb after them.",
+		"According to an old druid, the tribes sent their eldest onto this rise before anyone else, so that the rest would have a reason to make the climb. I can't say if it's true. It sounds like the tauren.",
+		"Oldest first: that's how this rise was settled, a druid says, so the rest of the tribes would have someone to climb toward. True or not, it's the kind of story the tauren choose to keep.",
+	},
+	["thb.subzone_enter.w27.elder.011"] = {
+		"An old tauren on Elder Rise has a pale scar along one arm from the centaur, back in the wandering years. She mentions it the way you'd mention a bad winter: plainly, and without heat.",
+		"The elders up here speak of the centaur raids without anger now. Not forgiveness, exactly. More like a stone they've carried so long it has worn smooth.",
+	},
+	["thb.subzone_enter.w27.elder.012"] = {
+		"I'll keep my voice down. Nobody asked me to. Nobody on Elder Rise ever has to.",
+		"Quiet up here. The sort of quiet that makes you check your boots for mud.",
+		"Soft voice, slow feet. Elder Rise rules, and nobody wrote them down.",
+	},
+	["thb.subzone_enter.w27.elder.013"] = {
+		"sees an elder accept a small bundle with both hands, hold it a moment, and then hand it on to a calf passing by, who carries it off as solemnly as it was given.",
+		"watches an old tauren receive a wrapped gift, weigh it, nod, and pass it straight on to someone else. On Elder Rise a gift, it seems, is meant to keep walking.",
+		"sees a gift change hands three times in the span of a few steps, from elder to druid to calf, each holding it a moment before passing it on.",
+	},
+	["thb.subzone_enter.w27.elder.014"] = {
+		"hears two elders count the tribes that came to the bluffs on their fingers, arrive at different numbers, and settle it with a long, rumbling laugh.",
+		"overhears a pair of old tauren disagree, very slowly, about how many tribes first climbed the mesas. Neither gives way, and both seem to be enjoying it enormously.",
+	},
+	["thb.subzone_enter.w27.elder.015"] = {
+		"Hamuul Runetotem teaches the druids from this rise, I'm told. You can see it in his students: none of them hurries, and none of them looks lost.",
+		"The druids say Arch Druid Hamuul Runetotem keeps Elder Rise. Whatever he teaches, it shows in how his students move: unhurried, and always on purpose.",
+	},
+	["thb.subzone_enter.w27.elder.016"] = {
+		"An elder on Elder Rise thanked me, out of nowhere, for what Thrall's people did when the centaur had the tauren cornered. I'm Horde; I took the thanks for the Warchief, and felt very small carrying it.",
+		"Up here they remember who crossed the Barrens to help. An old tauren touched my shoulder and said Thrall's name, and I understood I was being thanked on behalf of our whole Horde.",
+	},
+	["thb.subzone_enter.w27.elder.017"] = {
+		"The elders of my people sit on this rise. Coming among their lodges, I find my horns dipping a little without my deciding it.",
+		"Every tauren carries a bit of this rise: the voices that taught us patience. I lower my head as I go, and mean it.",
+	},
+	["thb.subzone_enter.w27.elder.018"] = {
+		"stops beside a druid who is splinting the leg of a plainstrider chick with two twigs and a strip of hide, murmuring to it the whole while as if explaining the plan.",
+		"finds a druid on Elder Rise with a lame plainstrider chick in her lap, binding its leg straight and talking to it in a low, reasonable voice. The chick, remarkably, seems to be listening.",
+	},
+	["thb.subzone_enter.w27.elder.019"] = {
+		"By every lodge door on Elder Rise leans a walking stick, each carved differently. You can tell who's in by the stick outside, the way you'd tell by boots elsewhere.",
+		"The elders' staffs stand propped at their doorways: one wrapped in rawhide, one notched, one smooth as a river stone. A druid tells me nobody knocks here; they read the staff.",
+		"Every doorway on Elder Rise has its staff leaning beside it. When one is missing, the elders notice before anyone thinks to ask.",
+	},
+	["thb.subzone_enter.w27.elder.020"] = {
+		"finds the fires of Elder Rise banked low under the stars, and a few old tauren still sitting up beside them, faces lit from below, talking about nothing in particular.",
+		"walks into the dark of Elder Rise, where the elders who can't sleep have pulled their blankets close to the embers and speak in voices hardly louder than the coals.",
+	},
+	["thb.subzone_enter.w27.elder.021"] = {
+		"A druid on this rise has set an apprentice to sit on a hide and do nothing. Each time the apprentice fidgets, the lesson starts over. I've failed it twice just watching.",
+		"The druid apprentices of Elder Rise spend a surprising part of their lessons sitting still. One of them told me it's the hardest thing she has been asked to do, and she has wrestled a bear.",
+		"Stillness is a lesson on Elder Rise. I watched an apprentice druid sit through it with clenched jaw, while the teacher dozed. Or appeared to.",
+	},
+	["thb.subzone_enter.w27.elder.022"] = {
+		"Everyone on Elder Rise is older than the planks they're sitting on. I'll mind my manners and my elbows.",
+		"If I trip up here, at least a dozen elders will have seen worse. Comforting, in its way.",
+	},
+	["thb.subzone_enter.w27.elder.023"] = {
+		"The hides of the old lodges on Elder Rise are patched, and many of the patches are patched. A lodge here is less a tent than a record of every hole it ever had.",
+		"Look closely at any lodge on this rise and you'll find mending on mending, stitches of every age. Nothing is thrown out up here while it can still be sewn.",
+		"A lodge on Elder Rise wears its repairs openly: a dark patch, a pale one, a seam of sinew newer than the rest. Nobody hides the mending here.",
+	},
+	["thb.subzone_enter.w27.elder.024"] = {
+		"watches an old tauren lay a palm flat on the stone before sitting, as if asking the rise for permission, and only then settle onto the blanket.",
+		"notices that the elders here touch the ground before they sit and again before they rise, a small habit done so plainly it might be a greeting.",
+		"sees an elder brush the stone with her fingertips before lowering herself to sit, and again, more slowly, before getting up.",
+	},
+	["thb.subzone_enter.w27.elder.025"] = {
+		"Good place to think a thought all the way to the end, for once.",
+		"Slow down, feet. The rise is in no hurry, and neither is anyone on it.",
+	},
+	["thb.subzone_enter.w27.elder.026"] = {
+		"No drums on Elder Rise, or none I can find. The drumming I hear comes across from the other rises, softened by the distance into something like a far-off knocking.",
+		"Whatever drums the city keeps, they are somewhere else. On this rise you hear them only faintly, from across the gaps, like a conversation in another lodge.",
+	},
+	["thb.subzone_enter.w27.elder.027"] = {
+		"I'll leave this rise as quiet as I found it. That's the whole plan.",
+		"Nobody up here is waiting for me, and somehow that's a relief.",
+	},
+	["thb.subzone_enter.w27.elder.028"] = {
+		"is handed a strip of dried meat by an elder who never looks up from her mending, and who seems to count the matter closed once it is taken.",
+		"receives a nod and a piece of flatbread from an old tauren sitting by a lodge, offered without a word, as if feeding whoever walks by were simply part of sitting there.",
+		"accepts a handful of roasted seeds from an old tauren by a lodge door, offered with no more ceremony than a nod.",
+	},
+	["thb.subzone_enter.w27.elder.029"] = {
+		"catches the tail of a story an elder is telling to a ring of calves, something about a herd and a gully, and the disappointed groan when she stops at the best part.",
+		"comes within earshot of an old tauren telling the little ones about the wandering years, just as he says the rest will keep for later, to a chorus of protest.",
+	},
+	["thb.subzone_enter.w27.elder.030"] = {
+		"Whatever I came up here worrying about, it sounds smaller on this rise.",
+		"Funny. Nothing on Elder Rise is telling me to slow down, and I'm slowing down anyway.",
+	},
+	["thb.subzone_enter.w27.elder.031"] = {
+		"One lodge on Elder Rise stands empty, swept and tied shut. A druid said its owner has gone back to the earth, and those left aren't ready to take it down. Nobody hurries them.",
+		"A swept, empty lodge sits among the others, its flap tied with care. Its keeper is gone, I'm told. Up here an absence gets a little time to stay.",
+	},
+	["thb.subzone_enter.w27.hunter.001"] = {
+		"comes upon a warrior trainer holding a pupil in a low stance and counting aloud, slowly, losing count on purpose whenever the pupil's knees begin to shake.",
+		"stands by while a pupil on Hunter Rise crouches in a fighting stance as the trainer counts, and hears the count start over at seven, then again at nine.",
+		"arrives as a trainer calls a halt, and a pupil who has held a crouch far too long topples sideways onto the dirt to scattered, approving laughter.",
+	},
+	["thb.subzone_enter.w27.hunter.002"] = {
+		"Three whetstones going at once on Hunter Rise, none of them in time. A brave told me you can judge a warrior's nerves by the speed of the stroke. The fastest one belongs to an apprentice.",
+		"The rasp of whetstones never quite stops on this rise. Someone is always putting an edge on something, and the slow ones, I'm told, are the ones to worry about.",
+	},
+	["thb.subzone_enter.w27.hunter.003"] = {
+		"Bowstrings of twisted sinew hang drying on a line between two lodge poles on Hunter Rise, like washing nobody would dare touch.",
+		"The bowyers of this rise twist sinew into strings and hang them to cure in rows, each tagged with a scrap of colored hide for its owner.",
+	},
+	["thb.subzone_enter.w27.hunter.004"] = {
+		"Hunter Rise. Everyone sizing up everyone. I'll size up the jerky and leave the rest to them.",
+		"So many eyes on this rise, and not one of them in a hurry. I'll try not to look edible.",
+	},
+	["thb.subzone_enter.w27.hunter.005"] = {
+		"spots a beast trainer on Hunter Rise kneeling to look a half-grown wolf in the eye for a long, level moment, then standing, as if a bargain had been struck between them.",
+		"keeps still as a hunter crouches nose to nose with a newly caught beast, neither blinking, until the beast looks away first and the hunter nods as though a term had been agreed.",
+		"pauses as a hunter and a freshly tamed boar sit facing each other on the rise, very still, working out between them which of the two is in charge.",
+	},
+	["thb.subzone_enter.w27.hunter.006"] = {
+		"The training dummies on Hunter Rise are stuffed with plains grass and patched with leftover hide. One has been patched so often that it's mostly patch, and it still takes every blow.",
+		"Somebody on this rise restuffs the practice dummies after every few bouts, kneeling with an armful of dry grass. It's the most patient work in a place full of patient people.",
+		"On Hunter Rise even the practice dummies have a history. One leans a little left, a warrior told me, because a trainer once hit it harder than anything alive.",
+	},
+	["thb.subzone_enter.w27.hunter.007"] = {
+		"walks into a steady scraping from somewhere among the lodges: leatherworkers bent over their benches, working the inside of a skin with long, patient strokes.",
+		"follows a rhythmic rasping to a leatherworker kneeling over a skin, drawing a curved knife across it in strokes so even they could be counted.",
+		"hears the long scrape of a fleshing knife and the leatherworker's grunt at the end of each stroke, a rhythm the whole corner of the rise seems to work to.",
+	},
+	["thb.subzone_enter.w27.hunter.008"] = {
+		"The sparring ground on Hunter Rise is raked smooth after every bout. Whoever lost holds the rake. It seems to be the custom, and nobody argues with it.",
+		"After each fight in the yard, the dirt is raked flat again, and the marks of the bout vanish. The lesson stays; the footprints don't.",
+		"Whoever loses on the sparring ground rakes it smooth for the next pair. I've just watched the same tauren rake it three times, with growing dignity.",
+	},
+	["thb.subzone_enter.w27.hunter.009"] = {
+		"Plenty of watchers here, all of them patient. Best keep my hands where they can see them.",
+		"I'll admire things loudly and touch nothing. That seems the polite way on this rise.",
+	},
+	["thb.subzone_enter.w27.hunter.010"] = {
+		"Two hunters on Hunter Rise are telling each other about a hunt entirely with their hands, never pausing their work. The stalk, the wait, the leap. Not a word.",
+		"Hunters here talk with their hands while the hands are busy. I watched a whole chase described in the motion of a needle pulling sinew.",
+	},
+	["thb.subzone_enter.w27.hunter.011"] = {
+		"edges around a warrior sitting with a dented helm between the knees, hammering it round again with a stone while a tauren nearby winces at every blow.",
+		"hears the dull knock of stone on metal and finds a warrior on Hunter Rise beating the dent out of a helm, pausing between strokes to squint at the shape.",
+		"comes across a warrior on Hunter Rise straightening a bent buckle between two stones, holding it up to one eye after each tap like a jeweler.",
+	},
+	["thb.subzone_enter.w27.hunter.012"] = {
+		"A grizzled hunter on this rise showed me how far he can still throw a spear, and said, without any boast, that the centaur had taught him the distance.",
+		"The older hunters of Hunter Rise measure range in a way I've never heard: as far as a centaur could close before you loosed again. They say it plainly, the way you'd give a recipe.",
+	},
+	["thb.subzone_enter.w27.hunter.013"] = {
+		"runs an eye along a rack of collars and leads of braided hide, sized from something for a lynx up to something that must be meant for a bear.",
+		"notices a beast trainer's rack hung with collars of every size, the smallest no wider than a wrist, the largest big enough to slip over a tauren's head.",
+		"stops at a rack of beast collars, some plain, some studded, one tiny and beaded, plainly made for something that was much loved.",
+	},
+	["thb.subzone_enter.w27.hunter.014"] = {
+		"The calves of the city come to Hunter Rise for the scraps the leatherworkers throw out, and go away with sling pouches and toy drums the size of a palm.",
+		"A leatherworker here keeps a basket of offcuts by the bench just for the little ones. They pick through it like traders at a market, very serious.",
+	},
+	["thb.subzone_enter.w27.hunter.015"] = {
+		"stops to see a warrior trainer nudge a pupil's hoof sideways with the butt of a staff, without a word, again and again, until it finally stays where it belongs.",
+		"observes a trainer on Hunter Rise correct a stance with nothing but the tip of a staff: a tap at the knee, a tap at the hoof, a long look, one more tap.",
+		"follows the lesson as a trainer steps in behind a pupil and presses both shoulders down with heavy hands until the stance is low enough, then walks away, saying nothing.",
+	},
+	["thb.subzone_enter.w27.hunter.016"] = {
+		"The yards back in Orgrimmar feel like this rise, only faster. The tauren hit just as hard. They simply think about it first.",
+		"Same sounds as an orc training yard: grunts, scuffles, a trainer barking. But the tauren bark less and wait more, and their pupils still end up on the ground.",
+	},
+	["thb.subzone_enter.w27.hunter.017"] = {
+		"hears a hunter whistle three notes for a pet, sees two different beasts lift their heads, and watches only one bother to come.",
+		"turns at a hunter's whistle across the rise; a boar, a cat and a hawk all look over too, and the boar, who wasn't called, trots up anyway.",
+		"ducks as a shrill two-note whistle crosses the rise and a hawk drops from a lodge pole onto a hunter's glove, while every beast nearby pretends not to have noticed.",
+	},
+	["thb.subzone_enter.w27.hunter.018"] = {
+		"The warrior trainers of Hunter Rise like to say a bout lost slowly teaches more than one won fast. Judging by the pupils, they lose a great deal of them slowly.",
+		"A trainer here told me she would rather see a pupil fall well than win badly. The yard, accordingly, is full of very well-practiced falls.",
+	},
+	["thb.subzone_enter.w27.hunter.019"] = {
+		"reaches Hunter Rise as the light goes red over Mulgore, where hunters are calling their beasts in from the rim one by one and counting them like a herder at the end of the day.",
+		"comes onto the rise at dusk, as the hunters coil their lines, cover their benches, and settle their animals down at the edge, where the last light lies long across the plain.",
+	},
+	["thb.subzone_enter.w27.hunter.020"] = {
+		"A hunter here keeps a bundle of shafts fletched with the feathers of three different birds, and swears each flies with a temper of its own. Sounds like superstition; looks like experience.",
+		"On this rise the feathers matter. Hawk for one flight, owl for another, I'm told. I nodded as though I'd always known.",
+	},
+	["thb.subzone_enter.w27.hunter.021"] = {
+		"Every beast on this rise has decided whether it likes me. I'd love to know the verdict.",
+		"Something with whiskers just sniffed my boot and walked off unimpressed. Fair.",
+	},
+	["thb.subzone_enter.w27.hunter.022"] = {
+		"A bowyer on Hunter Rise holds a length of horn over a steaming pot and bends it by a finger's width, waits, and bends it again. A bow, it seems, is mostly waiting.",
+		"Somebody here is coaxing a curve into a strip of horn over steam, so slowly I couldn't see it move. Come back later, the bowyer said, and it'll be a bow.",
+	},
+	["thb.subzone_enter.w27.hunter.023"] = {
+		"steps clear of two warriors circling each other on the packed earth, both silent until the first strike, then roaring as one, as if the noise belonged to the blow.",
+		"arrives to the crack of practice staves meeting, and the low, satisfied grunt of a trainer who has seen a pupil finally block in time.",
+		"edges past a sparring pair as one warrior goes down hard, rolls, and comes up laughing, and the other offers a hand that is taken at once.",
+	},
+	["thb.subzone_enter.w27.hunter.024"] = {
+		"One collar on the beast trainer's rack is worn smooth and never offered. A hunter told me its beast didn't come back from Stonetalon, and the collar stays where it is.",
+		"There's a lead of old braided hide hanging apart from the others on Hunter Rise, untouched. Nobody explained it. Nobody needed to.",
+	},
+	["thb.subzone_enter.w27.hunter.025"] = {
+		"Good noise up here. Wood on wood, a trainer shouting, somebody losing and laughing about it.",
+		"This rise sounds like work. Honest work, the kind that leaves bruises.",
+	},
+	["thb.subzone_enter.w27.hunter.026"] = {
+		"walks by a hunter cutting a smoked haunch into thick slices and handing them round to whoever stands near, beast or brave, without looking to see which.",
+		"notices a pot of something rich simmering at the edge of the training ground, and how each warrior who finishes a bout stops by it for a ladle before saying a word.",
+		"is offered a ladle from the pot at the edge of the training ground by a warrior who seems to think anyone standing near it has earned some.",
+	},
+	["thb.subzone_enter.w27.hunter.027"] = {
+		"The skinners on Hunter Rise are judged by how few cuts they make. A tauren held up a pelt for me with a single seam down the belly and looked prouder than any warrior in the yard.",
+		"Here a clean pelt is a boast. Fewer cuts, better hands, a hunter says, and holds up one with a seam so straight it looks drawn.",
+	},
+	["thb.subzone_enter.w27.hunter.028"] = {
+		"gets out of the way as a tame boar makes off with a warrior's glove, the warrior giving chase across half the rise, to the deep and silent pleasure of every hunter watching.",
+		"looks on as a hunter's lynx steals a strip of leather from a bench and the leatherworker sighs, puts down the knife, and goes to negotiate.",
+		"grins as a hunter's wolf trots off with a whole coil of rope, and three tauren rise from their work at once, slowly, with the weariness of long experience.",
+	},
+	["thb.subzone_enter.w27.hunter.029"] = {
+		"Every trainer on this rise looks like they've already guessed what I'll do wrong.",
+		"Somewhere around here a lesson is going badly for someone. For once it isn't me.",
+	},
+	["thb.subzone_enter.w27.hunter.030"] = {
+		"A warrior sits on a stump on Hunter Rise with one hoof up on a block while a friend rasps it level. Every fighter here, I'm told, keeps their footing honest.",
+		"Somebody on this rise is filing a warrior's hoof with a rasp, and the warrior is grumbling the whole while. Balance, the filer says, starts at the bottom.",
+	},
+	["thb.subzone_enter.w27.pools.001"] = {
+		"enters the Pools of Vision, and the noise of the city falls away at the first turn of the rock, as if a heavy flap had dropped shut behind {g:him|her}.",
+		"passes into the cave under Spirit Rise, where the drums and voices of the city thin to nothing within a few steps and the rock takes over the listening.",
+		"steps into the cool of the cave under Spirit Rise, where the stone is damp and close, and the city overhead is suddenly very far away.",
+	},
+	["thb.subzone_enter.w27.pools.002"] = {
+		"My own footsteps come back to me a moment late in the Pools of Vision, softer, as if the cave were trying them on before returning them.",
+		"Every step down here echoes once and stops. Step quieter and the echo gets politer. I've started walking like a guest.",
+	},
+	["thb.subzone_enter.w27.pools.003"] = {
+		"A Forsaken mage in the Pools of Vision is measuring the water's edge with a knotted cord and making notes. The tauren come here to see; the mage, apparently, came to survey.",
+		"One of the Forsaken down here studies the pools the way a scholar studies a book in a language she half reads: closely, patiently, with a little impatience at the end.",
+		"The Forsaken mage down here has filled half a notebook about the pools and seems no closer to anything. The tauren watch the effort with a kind of gentle pity.",
+	},
+	["thb.subzone_enter.w27.pools.004"] = {
+		"Cool, dark and quiet. If the Forsaken wanted a corner of this city, they chose well.",
+		"Pools of Vision. I'll keep my questions to myself. The water seems to have plenty already.",
+	},
+	["thb.subzone_enter.w27.pools.005"] = {
+		"looks around for a lamp and finds none that explains the light: the dim glow down here seems to lift off the pools themselves, faint and steady.",
+		"notices that the brightest things in the cave are the pools, holding a pale light that seems to rise from somewhere beneath their surface.",
+		"lets {g:his|her} eyes adjust to the gloom of the cave until the pools stand out as the palest things in it, faintly lit from no source {g:he|she} can find.",
+	},
+	["thb.subzone_enter.w27.pools.006"] = {
+		"A tauren shaman and a Forsaken priest passed each other by the Pools of Vision and nodded, the same small nod, at the same moment. A whole agreement in it.",
+		"In the Pools of Vision the tauren and the Forsaken pass close on the narrow paths. Nobody steps wide. Somebody, somewhere, decided this would work.",
+	},
+	["thb.subzone_enter.w27.pools.007"] = {
+		"crouches to touch the nearest pool and draws {g:his|her} fingers back at once: the water is cold enough to ache in the knuckles, and perfectly, unsettlingly still.",
+		"dips a hand into the edge of a pool and feels the chill go straight to the bone, while the surface beyond the fingers does not so much as tremble.",
+		"touches the rim of a pool and finds the stone there colder than the water, smooth as horn, as if it had been stroked for a very long time.",
+	},
+	["thb.subzone_enter.w27.pools.008"] = {
+		"Small offerings sit on the rock ledges beside the Pools of Vision: a carved bead, a pinch of grain, a twist of braided hair. Nobody touches them. The damp slowly takes them instead.",
+		"Someone left a little heap of grain on a stone by the water down here, perhaps a thank-you. The cave keeps it carefully, the way it keeps everything.",
+	},
+	["thb.subzone_enter.w27.pools.009"] = {
+		"Down here even my thoughts echo. I'd better think quieter ones.",
+		"Lovely cave. I'll whisper. Everyone else is, and I don't want to be the only loud one.",
+	},
+	["thb.subzone_enter.w27.pools.010"] = {
+		"The Pools of Vision smell of wet stone and old minerals, and from the corner where the Forsaken keep their lessons, of something sharper, like an apothecary's shelf left unstoppered.",
+		"Two smells in this cave: the clean one of the water, and the bitter tang the Forsaken bring with them. They don't mix. They just take turns.",
+	},
+	["thb.subzone_enter.w27.pools.011"] = {
+		"notices that nobody walks between the pools in a straight line. A shaman murmurs that one doesn't step across another's reflection, and steps carefully around the edge to show how.",
+		"sees the tauren in the cave take winding paths around the water, never across the long reflections of others, a courtesy a nearby shaman calls very old.",
+		"follows a shaman's lead around the long way between two pools, careful not to cross the faint shape of someone else's reflection on the water.",
+	},
+	["thb.subzone_enter.w27.pools.012"] = {
+		"The pools reflect the roof of the cave so cleanly that the cave seems to go down as far as it goes up. Standing between the two, I'm not sure which half is real.",
+		"Look into the water down here and the stone ceiling looks back, upside down and perfect. A whole second cave, waiting under the first.",
+		"In the Pools of Vision the ceiling hangs in the water too, every crack of it, so that I find myself stepping carefully, as if I might fall upward.",
+	},
+	["thb.subzone_enter.w27.pools.013"] = {
+		"hears a Forsaken priest giving a lesson in a whisper, and finds that down here the whisper carries farther than a shout would have.",
+		"catches every word of a lesson murmured across the cave by a Forsaken teacher, the rock carrying the dry voice as faithfully as a courier.",
+		"stands still to listen as a Forsaken teacher's dry murmur slides along the cave walls, so clear at this distance that the pupil at the teacher's side seems almost unnecessary.",
+	},
+	["thb.subzone_enter.w27.pools.014"] = {
+		"The water shows me exactly what I am. At least it doesn't flinch, which is more than most faces up in the city manage.",
+		"The tauren come here to see the future in the pools. When I lean over, I see my jaw and the gaps in it. I'd call that the present.",
+	},
+	["thb.subzone_enter.w27.pools.015"] = {
+		"The shamans of my people come here to see. I come to sit by the water and let it be water. The Earth Mother keeps both kinds of visitor.",
+		"In the Pools of Vision I don't ask for anything. It's enough to know the ancestors' patience is down here, in the cool and the dark, and that I'm allowed near it.",
+	},
+	["thb.subzone_enter.w27.pools.016"] = {
+		"catches the sound of a tauren humming softly somewhere among the pools, and the cave hands the hum back in pieces, a little out of order.",
+		"listens to a low hum drifting across the water from someone out of sight, broken up by the rock and returned as three or four fainter hums.",
+		"hears someone out of sight begin a low song and stop after a few notes, and the cave goes on singing the fragment for a moment on its own.",
+	},
+	["thb.subzone_enter.w27.pools.017"] = {
+		"One pool in the cave is milky where the others are clear, and nobody sits beside it. I haven't asked why. I've decided not to sit there either.",
+		"The murky pool at the far end gets a wide berth from everyone, the shamans included. Whatever it shows, nobody seems keen to have it shown.",
+	},
+	["thb.subzone_enter.w27.pools.018"] = {
+		"A Forsaken apprentice is conjuring a small flickering light over one of the pools, and a tauren nearby keeps clearing her throat until it goes out. Politeness has many forms down here.",
+		"Somebody tried a little magic beside the water and got a long, silent look from a shaman. The magic ended there, and nobody spoke.",
+	},
+	["thb.subzone_enter.w27.pools.019"] = {
+		"Some of the older shamans say a vision seen in water like this one first told the tribes to stop wandering and climb. Whether it's history or a good story, they tell it the same way every time.",
+		"A shaman told me the bluffs were chosen in a vision long ago, in pools much like these. I asked if the pools ever showed anything so important since. They show plenty, she said; it's the looking that's rare.",
+	},
+	["thb.subzone_enter.w27.pools.020"] = {
+		"follows a line of wet hoofprints across the stone between the pools, each one fading as {g:he|she} watches, the last trace of whoever went before.",
+		"notices damp prints on the dry rock, hooves and boots both, slowly shrinking at the edges as the cave takes the water back.",
+		"steps over a trail of damp prints leading to the water's edge and stopping there, as though whoever made them had simply stood a long while and then gone.",
+	},
+	["thb.subzone_enter.w27.pools.021"] = {
+		"Quiet water. Makes me want to say something true, just to see if it holds still.",
+		"Strange place. Everything I'd planned to say up there seems too loud down here.",
+	},
+	["thb.subzone_enter.w27.pools.022"] = {
+		"pauses as a tauren rinses both hands in a basin set apart from the pools before going any nearer to them, as one might wipe one's boots at a lodge door.",
+		"waits as a shaman stops at a small stone basin near the mouth of the cave, wets her fingertips, and touches them to her eyelids before walking on toward the water.",
+		"makes room as a tauren pauses before the pools to slip a bead from her mane and set it on a ledge, as though one should come before the water carrying a little less.",
+	},
+	["thb.subzone_enter.w27.pools.023"] = {
+		"The Forsaken trainers seem very at ease in the Pools of Vision. Cool stone, low light, dripping water. It must feel like a smaller, friendlier Undercity.",
+		"Of all the places in this city, the Forsaken chose the cave. It doesn't surprise me. And I can't say it doesn't suit them.",
+	},
+	["thb.subzone_enter.w27.pools.024"] = {
+		"passes an old tauren sitting by a pool with eyes gone pale with age, facing the water anyway, as if seeing were not what brought him there at all.",
+		"comes upon a blind elder settled at the water's edge, head bowed toward a surface she cannot see, perfectly content to keep it company.",
+		"nods to an old tauren whose eyes no longer see, sitting with both hands on her knees by a pool and turning her face toward each small sound the water makes.",
+	},
+	["thb.subzone_enter.w27.pools.025"] = {
+		"A calf slipped into the Pools of Vision while I stood there, saw the water, stared, and was carried out again under a Bluffwatcher's arm, protesting in a whisper.",
+		"Children aren't meant to come down here, it seems. One did, and was walked back out by the scruff, still craning to see the water over a broad shoulder.",
+	},
+	["thb.subzone_enter.w27.pools.026"] = {
+		"Whatever the water shows you, keep it. I won't ask.",
+		"I'll sit a while. No visions, please. Just the quiet.",
+	},
+	["thb.subzone_enter.w27.pools.027"] = {
+		"slips past a Forsaken trainer turning the pages of a book wrapped in oilcloth against the damp, uncovering just one page's worth before covering it again.",
+		"spots a Forsaken teacher sheltering an open book under a fold of waxed cloth, reading in the cave's faint light with the patience of someone who can wait out anything.",
+		"notices the Forsaken trainers' books all kept on a dry shelf of rock well above the water, wrapped and tied, like cats keeping their paws out of a puddle.",
+	},
+	["thb.subzone_enter.w27.pools.028"] = {
+		"An apprentice shaman knelt by a pool and said she saw water. Look again, said her teacher. She looked again and said water, more slowly. The teacher seemed pleased.",
+		"Down here the lesson seems to be looking until the word 'water' stops being enough. I heard an apprentice try four different ways of saying it.",
+	},
+	["thb.subzone_enter.w27.pools.029"] = {
+		"Still water, cool rock, nothing flapping. My hair hasn't been this tidy in weeks.",
+		"Finally, a corner of this city where nothing tugs at my sleeves.",
+	},
+	["thb.subzone_enter.w27.pools.030"] = {
+		"Something about the Pools of Vision makes the troubles I carried in feel very large and very far away at the same time.",
+		"By the water I keep thinking of things I meant to say to people and didn't. The cave doesn't judge. It simply keeps very still while I think them.",
+	},
+	["thb.subzone_enter.w27.spirit.001"] = {
+		"passes the totems of Spirit Rise and sees small things tucked into the cracks of the carved wood: a bead, a twist of grass, a tuft of fur, each left by someone who meant it.",
+		"notices offerings pressed into the seams of the totems here, a shell bead in one, a knot of red thread in another, none of them grand and none of them forgotten.",
+		"finds a totem on Spirit Rise with a single gray feather pushed into a crack at knee height, exactly where a small hand could reach.",
+	},
+	["thb.subzone_enter.w27.spirit.002"] = {
+		"The shaman students on Spirit Rise practice in pairs: one calls, one listens. A shaman told me the listener has the harder part, and from the look on the listener's face, I believe it.",
+		"On Spirit Rise they teach listening before speaking. Two apprentices sit back to back, one murmuring, one straining to hear something other than the murmur.",
+		"Two apprentice shamans sit with their eyes shut on this rise, taking turns: one speaks to a small fire, the other tries to tell what the fire said back. Neither looks sure.",
+	},
+	["thb.subzone_enter.w27.spirit.003"] = {
+		"watches a shaman tip a little water onto a hot stone and lean close to the hiss, head tilted, as if the stone had something to say and was saying it quickly.",
+		"arrives as a shaman drips water on a stone pulled from the fire and listens, eyes half shut, to the hiss and crackle as it cools.",
+		"stops near a shaman who flicks drops onto a fire-warmed stone and counts the hisses in a whisper.",
+	},
+	["thb.subzone_enter.w27.spirit.004"] = {
+		"The Forsaken keep their corner of Spirit Rise very tidy, the way guests do when they aren't sure they're welcome. The tauren have mostly stopped staring. Mostly.",
+		"Among the shamans' lodges the Forsaken trainers have their own small order: everything squared, nothing left lying. A careful guest is still a guest.",
+	},
+	["thb.subzone_enter.w27.spirit.005"] = {
+		"Everything on Spirit Rise is being spoken to. The fires, the stones, the water. I feel a bit left out.",
+		"Spirit Rise. I'll nod to the totems. It's cheaper than finding out what happens if I don't.",
+	},
+	["thb.subzone_enter.w27.spirit.006"] = {
+		"passes a row of bowls set along a lodge wall, each holding earth of a different color, red, ochre, near black, and a shaman taking a pinch from each in turn.",
+		"notices a shaman on Spirit Rise kneeling over bowls of earth arranged by color, rubbing a pinch of each between finger and thumb like a trader testing cloth.",
+		"sees a shaman on Spirit Rise mix two colors of earth in a palm, frown, and pour them back into separate bowls grain by grain.",
+	},
+	["thb.subzone_enter.w27.spirit.007"] = {
+		"Even the calves walk carefully on Spirit Rise. I watched one chase another right up to a totem, stop dead, go around it slowly, and only then start running again.",
+		"Tauren children race all over the city, but not across this rise. Here they slow at every totem, the way you'd slow passing a sleeping elder.",
+	},
+	["thb.subzone_enter.w27.spirit.008"] = {
+		"The shaman apprentices of Spirit Rise carry water skins back and forth without end. One told me it's the first lesson, and the last, and every one in between.",
+		"An apprentice shaman passed me with two dripping water skins and a sour face. Carrying water, she said, is how the water decides whether to know you.",
+	},
+	["thb.subzone_enter.w27.spirit.009"] = {
+		"The fire pits on Spirit Rise are the best kept in the city: ash swept out, ring stones matched, a keeper for each. A cookfire elsewhere is a tool. Here it's a guest.",
+		"Each fire on this rise has someone who answers for it. You can tell by the stones around it, chosen and set as carefully as a lodge's poles.",
+		"Not one fire on Spirit Rise is left untended. I passed six and every one had someone sitting beside it, as you'd sit with a friend.",
+	},
+	["thb.subzone_enter.w27.spirit.010"] = {
+		"passes an apprentice shaman with a scorch mark on one sleeve and a smell of singed fur, and a teacher beside him very carefully not mentioning it.",
+		"sees a shaman apprentice pat out a smoldering cuff, look around to see who noticed, and meet the teacher's perfectly blank face.",
+		"notices the apprentices of Spirit Rise all seem to have one eyebrow shorter than the other. The shamans who teach fire have very steady faces.",
+	},
+	["thb.subzone_enter.w27.spirit.011"] = {
+		"A wounded brave lies on a blanket on Spirit Rise while a shaman hums over him, and a Forsaken priest checks the bandages without a word. Two ways of mending, one patient.",
+		"On Spirit Rise the hurt are brought to the shamans, and lately to the Forsaken priests as well. I watched both bend over the same cot, neither giving way to the other.",
+	},
+	["thb.subzone_enter.w27.spirit.012"] = {
+		"Mind the offerings, mind the fires, mind the feet. Spirit Rise has a lot to mind.",
+		"Careful where I put my boots here. Half the stones on this rise seem to belong to somebody.",
+	},
+	["thb.subzone_enter.w27.spirit.013"] = {
+		"A basin of water sits on a lodge step on Spirit Rise, untouched. I asked if it was for drinking. For the water to rest in, the shaman said, as though the answer were obvious.",
+		"Shallow bowls of water stand at a few doorways here, left alone. A shaman told me water grows tired of being carried and likes somewhere to sit.",
+		"Someone has left a bowl of clear water on a step here and walked away from it. On most rises that would be forgetfulness. On Spirit Rise it's probably on purpose.",
+	},
+	["thb.subzone_enter.w27.spirit.014"] = {
+		"hears a chant rising from somewhere among the lodges, one that never grows louder, only longer, until it seems less a song than a part of the rise.",
+		"walks into the sound of a low chant that keeps going without climbing, steady as water over stone, and finds no one on Spirit Rise paying it special attention.",
+		"listens a moment to a chant drifting between the lodges, low and unbroken, the kind that seems to have started long before anyone arrived and will go on long after.",
+	},
+	["thb.subzone_enter.w27.spirit.015"] = {
+		"The shamans of Spirit Rise speak of earth, fire, water and air as though they were relatives: difficult ones, the kind you love and visit carefully.",
+		"A shaman told me the elements aren't servants and aren't masters; they're more like neighbors with long memories. On this rise everyone acts accordingly.",
+	},
+	["thb.subzone_enter.w27.spirit.016"] = {
+		"watches a shaman weigh two stones of the same size in her palms for a long while, set one down, and pocket the other without any sign of how she chose.",
+		"pauses by a shaman who is picking through a basket of river stones, holding each to an ear, and setting most of them back.",
+		"catches a shaman turning a flat stone over and over in one hand, then setting it on a lodge step with the care of someone returning a borrowed thing.",
+	},
+	["thb.subzone_enter.w27.spirit.017"] = {
+		"Beside the great totems of Spirit Rise stand a few small, lopsided ones, carved by apprentices. Nobody has thrown the clumsy ones away. They stand with the others, getting older.",
+		"Some of the totems up here are plainly an apprentice's work: a crooked face, a nose too big. They're given the same feathers as the masterpieces.",
+	},
+	["thb.subzone_enter.w27.spirit.018"] = {
+		"The shamans of my people speak for the elements on this rise. I step out of their way with something close to pride.",
+		"Every tauren knows the sound of this rise, the low voices and the crackle. It does me good to hear it.",
+	},
+	["thb.subzone_enter.w27.spirit.019"] = {
+		"The tauren shamans here talk to spirits that are glad to answer them. I'd like to know what they'd hear if they tried talking to mine.",
+		"All these spirits, all this patient asking. Nobody ever asked mine anything. It went, and then it came back wrong.",
+	},
+	["thb.subzone_enter.w27.spirit.020"] = {
+		"finds a few shamans of Spirit Rise standing at the rim with open hands as the first sun comes up over Mulgore, saying nothing, letting the light arrive.",
+		"comes onto Spirit Rise in the early gray light, where a shaman faces the brightening plain with palms turned outward, in no hurry for the dawn to finish.",
+	},
+	["thb.subzone_enter.w27.spirit.021"] = {
+		"Quiet up here, but not empty. Like walking into a lodge where everyone just stopped talking.",
+		"Feels like someone on this rise is listening. Not to me, necessarily. Just listening.",
+	},
+	["thb.subzone_enter.w27.spirit.022"] = {
+		"A Forsaken mage on Spirit Rise teaches from a slate of chalk marks; the shaman across the way keeps everything in her head. A calf sits exactly between them, plainly unable to decide.",
+		"Chalk and slate on one side, smoke and memory on the other. Spirit Rise has room for a Forsaken mage's lessons and a shaman's, and a curious calf drifting from one to the other.",
+	},
+	["thb.subzone_enter.w27.spirit.023"] = {
+		"stops to watch a shaman renewing the marks on a lodge hide with a fingertip dipped in ochre, tracing each old line exactly, not adding a single new one.",
+		"passes a shaman retracing faded symbols on the side of a lodge, finger in a pot of red paste, following the old strokes as if copying a voice.",
+		"lingers while a shaman on Spirit Rise kneels before a weathered pole and paints back a mark the years had nearly taken, stroke for stroke, adding nothing of her own.",
+	},
+	["thb.subzone_enter.w27.spirit.024"] = {
+		"I asked a shaman on Spirit Rise what the elements want. She asked me what I want. That was the whole conversation, and somehow I'm still thinking about it.",
+		"Every question I bring onto this rise gets handed back to me, slightly heavier. The shamans call that an answer.",
+	},
+	["thb.subzone_enter.w27.spirit.025"] = {
+		"goes by a lodge with its flap pinned back, where a shaman sits over a bowl of smoldering roots, waving the bitter smoke toward a sleeping patient with slow strokes of a feather.",
+		"catches the bitter smell of roots burning in a clay bowl, and sees a shaman fanning the smoke over someone curled asleep on a hide.",
+		"walks through a drift of thin, bitter smoke from a lodge where someone is being tended, and lowers {g:his|her} voice without needing to be told.",
+	},
+	["thb.subzone_enter.w27.spirit.026"] = {
+		"Whatever's listening on this rise, I mean no harm. Just passing through, and minding the fires.",
+		"This rise has its own manners. I'm doing my best to look like I know them.",
+	},
+	["thb.subzone_enter.w27.spirit.027"] = {
+		"Cairne spoke for the Forsaken when the Horde was deciding about them, people say. Spirit Rise is where that choice lives: Forsaken lessons a few steps from tauren fires.",
+		"Whatever the Horde thinks of the Forsaken, the High Chieftain made room for them, and Spirit Rise is the room. It still looks a little surprised to have them.",
+	},
+	["thb.subzone_enter.w27.spirit.028"] = {
+		"watches two shamans carry a live coal from one fire pit to another between them in a clay dish, stepping as carefully as if they were moving someone asleep.",
+		"steps aside for a pair of shamans bearing a glowing coal in a shallow dish across the rise, slow and silent, to light a pit that has gone cold.",
+		"witnesses a fire on Spirit Rise being given away: a coal lifted from one pit, carried a dozen steps in a dish, and set into another, all in perfect silence.",
+	},
+	["thb.subzone_enter.w27.spirit.029"] = {
+		"glimpses a shaman on Spirit Rise dropping a clay bowl, murmuring a word of apology to it, and only then bending to pick it up.",
+		"stubs a toe on a loose stone and notices the nearest shaman looking with some concern at the stone, not at {g:him|her}.",
+	},
+	["thb.subzone_enter.w27.spirit.030"] = {
+		"Smells like hot stone and something bitter. Somebody up here is working, and it isn't with their hands.",
+		"Lot of humming on this rise. I'd hum along, but I'd probably be humming to the wrong thing.",
+	},
+	["thb.thanks.w27.thank.001"] = {
+		"Thank you. I'll say it slowly, the way it's said here: thank... you.",
+		"Slowly, then, at the tauren pace: thanks. It counts double if it takes longer.",
+		"Grateful, and in no hurry to say so. That's how this city taught me.",
+	},
+	["thb.thanks.w27.thank.002"] = {
+		"Much obliged. That was a kindness the size of a tauren, and they don't come smaller in this city.",
+		"Generous of you. Everything on this bluff is built large, generosity included.",
+		"That was big of you, and here big is the normal size. Thanks.",
+	},
+	["thb.thanks.w27.thank.003"] = {
+		"I'd carve my thanks on a totem if I could carve. Take the words instead.",
+		"A carver would cut this into wood. I can only say it, and mean it: thank you.",
+		"If I had the carvers' hands, this thank-you would go up on a pole for all to see.",
+	},
+	["thb.thanks.w27.thank.004"] = {
+		"My thanks, and a bow. The elders on Elder Rise would want it deeper.",
+		"With a bow, then. Not deep enough for this city's elders, but honest. Thank you.",
+		"Thanks, with a bow as low as I can manage without falling off something.",
+	},
+	["thb.thanks.w27.thank.005"] = {
+		"I'm grateful. In this city that comes with a nod held a little longer. There.",
+		"A long nod, and thanks to go with it. That's the bluff's way.",
+		"Kindly done. I've kept the nod going a while; I'm told that's the polite length here.",
+	},
+	["thb.thanks.w27.thank.006"] = {
+		"The ancestors saw that. Thank you; they'll remember it longer than I will.",
+		"My ancestors keep a long count of kindnesses, and this one goes in it. My thanks.",
+		"Thanks from me, and from the ancestors too. They notice such things.",
+	},
+	["thb.thanks.w27.thank.007"] = {
+		"Thanks! I'd shake your hand, but someone insisted I hold this bowl.",
+		"Both my hands are full of food somebody forced on me, so take the gratitude as spoken!",
+	},
+	["thb.thanks.w27.thank.008"] = {
+		"You've the manner of a Bluffwatcher: say nothing, do the thing, walk on. Thanks.",
+		"Done quiet and done well, the way the guards of this city do everything. Much obliged.",
+		"Obliged. Not a word wasted; a Bluffwatcher couldn't have done it plainer.",
+	},
+	["thb.thanks.w27.thank.009"] = {
+		"Thank you. I've nothing to give back but a place by the next fire I sit at.",
+		"If you ever find me by a fire on this bluff, there's room beside it for you. Thanks.",
+		"All I can promise in return is a seat at whatever fire I end up next to. My thanks.",
+	},
+	["thb.thanks.w27.thank.010"] = {
+		"Thanks. That was a kodo's worth of help, and I don't mean the smell.",
+		"Heavy, steady and generous: that's kodo work. Here, that's a compliment. Thanks.",
+		"Help as big as a kodo, and much better company. Thanks!",
+	},
+	["thb.thanks.w27.thank.011"] = {
+		"A tauren would answer with a full bowl. Words are all I carry, so take these: thanks.",
+		"Here they'd feed you for that. I can only offer the thanks itself.",
+	},
+	["thb.thanks.w27.thank.012"] = {
+		"A city that once had nowhere to stand knows what a kindness weighs. Thank you; I'm learning.",
+		"The tauren were wanderers until someone helped them. They'd tell you no kindness is small. Thanks.",
+		"Grateful, truly. The shu'halo were hunted across the plains before they had this bluff; they taught me to say it properly.",
+	},
+	["thb.thanks.w27.thank.013"] = {
+		"Thank you! The drums are loud, so I'll be plain about it!",
+		"THANKS! Sorry, the drumming. I meant it softer than that.",
+		"Over the drums, then, as loud as manners allow: thanks!",
+	},
+	["thb.thanks.w27.thank.014"] = {
+		"The Bluffwatchers say a debt on the bluff is paid in kind, never in coin. Thanks; I'll remember.",
+		"I'll repay it the tauren way: with something done, not something bought. Thanks.",
+		"Noted, and owed. On this bluff they settle such debts with deeds, I'm told.",
+	},
+	["thb.toast.w27.toast.001"] = {
+		"To the cooks of Thunder Bluff, who have never once let a guest leave light!",
+		"Raise it to the cookfires! No one goes hungry on this bluff, whether they want to or not.",
+		"A cup for the cooks, who feed every stranger as if they were family!",
+	},
+	["thb.toast.w27.toast.002"] = {
+		"Raise it slow, drink it slower. To the tauren way!",
+		"No gulping here. Lift the cup, wait, then drink. To patience!",
+		"To an unhurried cup, in an unhurried city!",
+	},
+	["thb.toast.w27.toast.003"] = {
+		"Here's to the Bluffwatchers, who stand at the edges so everyone else can sit by the fire!",
+		"One for the guards on the bridges. May their posts be dull and their relief come early!",
+		"Drink to the Bluffwatchers: they never get the first cup, so give them the first toast!",
+	},
+	["thb.toast.w27.toast.004"] = {
+		"To Cairne, who gave the Horde a friend on the bluffs!",
+		"To the High Chieftain, and the day the tauren joined the Horde!",
+		"A cup for Cairne Bloodhoof, who stood beside Thrall when it counted!",
+	},
+	["thb.toast.w27.toast.005"] = {
+		"Lift a cup for the weavers! May every blanket in this city be as thick as its welcome.",
+		"A cup for the looms and the hands at them. This city would be cold and bare without them.",
+		"Cheers to whoever weaves! Half of what makes this bluff kind is something they made.",
+	},
+	["thb.toast.w27.toast.006"] = {
+		"Here's to the kodo down on the plain, who did all the carrying and get none of the drink!",
+		"Raise one for the kodo! They hauled half this city up here and nobody pours them a drop.",
+		"A toast to every kodo in Mulgore: the hardest workers on the plain, and the worst paid.",
+	},
+	["thb.toast.w27.toast.007"] = {
+		"To the lodges that went up when the long wandering ended. May they never come down.",
+		"For the tents on the bluffs, raised by a people who had walked long enough!",
+	},
+	["thb.travel.w27.stone.001"] = {
+		"is being offered a cup of water by a passing tauren when the hearthstone finishes, and the cup is left held out to nobody.",
+		"lets the stone's glow rise while a tauren is still mid-greeting, and the slow words arrive where {g:he|she} no longer is.",
+		"vanishes in the middle of someone's courteous pause, and the courtesy, unhurried, simply carries on into empty air.",
+	},
+	["thb.travel.w27.stone.002"] = {
+		"A proper goodbye in this city takes as long as a meal. The stone does it in a blink. I'll apologize properly next visit.",
+		"Tauren take their leave slowly, with a word for each person. I'm taking mine in one flash of light. Somebody will find that very rude.",
+		"Leaving without a farewell, in Thunder Bluff of all places. The elders will forgive me. Slowly.",
+	},
+	["thb.travel.w27.stone.003"] = {
+		"glows and is gone, and the nearest Bluffwatcher, who has seen it done a thousand times, does not so much as turn an ear.",
+		"fades from the planks while a guard looks on without interest, as one watches a leaf go over the edge.",
+	},
+	["thb.travel.w27.stone.004"] = {
+		"Cookfire smoke in my collar, a little red dust on my boots. The stone takes me, but those come too.",
+		"The stone works fast. The smell of the city is slower; I'll carry it for hours, wherever I land.",
+		"I'll lose the view in an instant. The smoke in my sleeves will take a good while longer to go.",
+	},
+	["thb.travel.w27.stone.005"] = {
+		"Keep my seat by the fire warm. I won't be long.",
+		"Don't wait for me. And don't let anyone take the good blanket.",
+		"Hold that thought. I'll hear the end of it next time.",
+	},
+	["thb.travel.w27.stone.006"] = {
+		"The last thing I catch is a low tauren laugh at a joke I didn't hear. I'll never know how it ended.",
+		"Somebody nearby has just reached the good part of a story. Of course that's when the stone goes.",
+	},
+	["thb.travel.w27.stone.007"] = {
+		"is watched by a calf who sits down to see the hearthstone glow, and is still sitting, puzzled, when there is nothing left to watch.",
+		"draws a calf's stare as the stone kindles; the calf leans closer, then looks all around for where the figure went.",
+		"becomes a small show for two calves, who clap when the light goes out and argue about it afterward.",
+	},
+	["thb.travel.w27.stone.008"] = {
+		"The bowl I was given is still in my other hand. I'll have to bring it back. That's one reason, anyway.",
+		"I still have the cord a tauren lent me to tie my pack. Now I owe this city a visit, and a piece of string.",
+		"Gone with a borrowed spoon in my pocket. The city will hold that against me in the gentlest possible way.",
+	},
+	["thb.travel.w27.stone.009"] = {
+		"sets a hand flat on the planks a moment before raising the stone, a small courtesy to the place, and then is gone.",
+		"bows a little toward the nearest totem, half in jest and half not, and lets the hearthstone take {g:him|her}.",
+	},
+	["thb.travel.w27.stone.010"] = {
+		"My hearthstone has never once asked me to slow down. In this city, that makes it the rudest thing I own.",
+		"The only thing on these mesas that doesn't take its time is in my hand, and it's taking me with it.",
+	},
+	["thb.weather_change.w27.downpour.001"] = {
+		"makes way for a drummer carrying the big drum in out of the rain, held against the chest with both arms the way one carries a sleeping child.",
+		"sees the drums gathered up from the open the moment the rain begins, each one hurried under a hide with its skin turned down, like something that must not catch a chill.",
+		"notices that the first thing saved from the rain is never the blankets or the food but the drums, rushed indoors under somebody's arm while everything else waits.",
+	},
+	["thb.weather_change.w27.downpour.002"] = {
+		"pauses by a tauren tilting a stretched hide between two poles as the rain comes, so the water runs off its lowest corner into a clay jar set waiting beneath.",
+		"finds the rain being collected all along the rise: hides angled on poles, a jar under every corner, someone already tasting a cupful and nodding at it.",
+		"counts the jars that come out with the rain, set under the eaves of every lodge where the water runs off the hide in a thin bright rope.",
+	},
+	["thb.weather_change.w27.downpour.003"] = {
+		"The first drops hit the rock and the smell comes up at once, warm and dusty and faintly like a struck flint. The whole rise is full of it before it's properly raining.",
+		"Rain on the bare stone of the mesa. Before anything else gets wet there's that smell, hot dust and iron, rising off the rock like a sigh from the bluff.",
+		"Rain at last on the bare rock, and for a moment the bluff smells like a forge that has just been quenched.",
+	},
+	["thb.weather_change.w27.downpour.004"] = {
+		"Any room under that hide? I'll fold up small and say nothing.",
+		"Shove over, friend. The rain doesn't care whose awning it is.",
+		"So that's rain. Whose tent is closest?",
+	},
+	["thb.weather_change.w27.downpour.005"] = {
+		"picks out the Bluffwatchers' rhythm in the rain: one stands out in it at the bridgehead while the other waits under the eaves, and every so often they swap without a word.",
+		"looks on as a guard steps out from under an awning to relieve another who has stood out in the rain, the wet one shaking off once, hard, horns to hooves, before taking the dry spot.",
+		"glimpses a Bluffwatcher standing on at the head of the bridge through the rain, water sheeting off the mail, who refuses the awning a passing tauren offers with a small, stubborn shake of the head.",
+	},
+	["thb.weather_change.w27.downpour.006"] = {
+		"The rain has turned the kodo on the plain dark and glossy, like river pebbles. They don't hurry. Nothing down there hurries in the rain except the water.",
+		"From the edge the herd looks freshly oiled, every back gleaming in the rain. The grass around them has gone so green it almost hums.",
+	},
+	["thb.weather_change.w27.downpour.007"] = {
+		"sits near a cook who lifts the lid off a pot in the rain, tips the pooled water from it straight into the stew, and stirs without a flicker of shame.",
+		"hears a tauren grumble, beside a cook who lets the rain drip straight into the pot, that the broth gets thinner every time the sky opens.",
+		"observes a cook hold a bowl out from under the awning, let the rain half fill it, and pour it into the pot with the air of someone adding a rare spice.",
+	},
+	["thb.weather_change.w27.downpour.008"] = {
+		"Rain runs down the totems in the grooves of the carving, filling the eyes and spilling from the mouths, so every face on the rise seems to be talking fast.",
+		"The carvers cut deep, and now I see why: in this rain the water follows every line they made, and the totems shine with it from the top down.",
+	},
+	["thb.weather_change.w27.downpour.009"] = {
+		"The rim of the mesa has grown a dozen thin waterfalls, white threads pouring off every low place in the edge and gone before they reach the grass.",
+		"Rain gathers on the top of the bluff and goes over the edge wherever it can, in little falls that come apart into spray long before the bottom.",
+		"Every crack at the edge of the rise is running. Lean out a little and the cliff is all ribbons of water, pouring down toward Mulgore.",
+	},
+	["thb.weather_change.w27.downpour.010"] = {
+		"passes a pair of elders who have pulled a blanket over both their heads against the rain and gone on with their game of carved stones underneath it, only their hands showing.",
+		"notices two old tauren hunched under one hide in the rain, a board of pebbles between their knees, neither willing to be the one who stops the game.",
+		"stands back as a game of stones is moved, board and all, under the nearest eaves as the rain starts, the two old players carrying it between them without disturbing a single piece.",
+	},
+	["thb.weather_change.w27.downpour.011"] = {
+		"Good rain, this. The plain will be green as a new blanket by the time it's done.",
+		"Let it come down. Somebody's kodo will be eating well after this.",
+		"Rain on the bluff. The grass below has been asking for it.",
+	},
+	["thb.weather_change.w27.downpour.012"] = {
+		"Rain on the lodges of home. There's no sound I know better, and nowhere I'd rather hear it than under my own roof of hide.",
+		"The elders say rain is the Earth Mother's patience, falling. I sit in the doorway and let a little of it fall on me.",
+	},
+	["thb.weather_change.w27.downpour.013"] = {
+		"pauses beside a leatherworker sitting out in the rain, working tallow into a half-finished hide; water beads and rolls off it, and she says, without looking up, that the rain shows her where she has missed.",
+		"comes across a tanner holding a greased hide up to the rain on purpose, turning it, watching where the drops sit and where they slide; the patches that soak through, it seems, are the ones to work again.",
+	},
+	["thb.weather_change.w27.downpour.014"] = {
+		"I had barely ducked under the nearest awning out of the rain when the tauren already there moved a basket to give me the dry end of the bench. No word about it. Just the basket, moved.",
+		"The rain had hardly started when a pot of something hot appeared under the awning, handed from tauren to tauren until it reached me. No one asked who I was.",
+		"Somebody pressed a dry blanket into my hands the moment the rain began, and went back to work before I could say thank you.",
+	},
+	["thb.weather_change.w27.fairday.001"] = {
+		"With the air this clear I can see the Venture Company's work on the far hills: raw yellow scars where the trees used to be, and a thread of smoke from some machine.",
+		"The sky has cleared, and with it the view, which isn't all pleasant: out toward the edge of Mulgore the hills are bitten bare in patches. The Bluffwatchers say that's the Venture Company.",
+		"Clear enough now to see the stumps. Whole slopes at the rim of the plain cut down to stubble, and a Bluffwatcher beside me looking at them without a word.",
+	},
+	["thb.weather_change.w27.fairday.002"] = {
+		"Clear skies, and to the south I can pick out Bloodhoof Village: a cluster of lodges, a few threads of smoke, small as a toy someone left in the grass.",
+		"The last cloud has gone, and there's Bloodhoof Village on the plain to the south, close enough that I can see dots of people moving between the tents.",
+		"No cloud left anywhere, and Bloodhoof Village has come up out of the south like a pebble in a clean stream.",
+	},
+	["thb.weather_change.w27.fairday.003"] = {
+		"watches the city unpack itself as the sky clears: flaps tied open, blankets carried back out to the poles, a drum set down in the open once more.",
+		"sees the tent walls rolled up at the bottom all along the rise once the clouds have gone, so the air can run through, and hears a whole row of lodges creak as they loosen.",
+		"stands aside as a line of tauren carry the covered things back out into the clear air: baskets, frames, a pot of dye, a sleeping elder on a litter of hides.",
+	},
+	["thb.weather_change.w27.fairday.004"] = {
+		"Clear skies at last. Somebody air out those blankets before they start smelling like a wet wolf.",
+		"Look at that. A sky you could see straight through.",
+		"Clouds are gone. Nobody has an excuse to stay under a hide now.",
+	},
+	["thb.weather_change.w27.fairday.005"] = {
+		"Clear all the way to the edge of Mulgore. I can follow the road out of the grass until it slips through the hills toward the Barrens, thin as a thread pulled loose.",
+		"From the rim the road out of Mulgore shows plain as a scratch on a table, all the way to the gap in the hills where the Barrens begin.",
+		"The sky's cleared off, and the roads of Mulgore have all come out at once, pale lines drawn across the green.",
+	},
+	["thb.weather_change.w27.fairday.006"] = {
+		"sees a few elders carry their stools out to the rim as soon as the sky clears, set them down in a row, and sit facing the plain like an audience waiting for the performance.",
+		"notices the old tauren drifting toward the edges of the rise now the clouds are gone, settling on folded hides with their faces to the open sky, saying nothing whatsoever.",
+		"watches two elders argue amiably over the best spot at the rim, now that the sky is clear, until one simply sits in it and the other sits beside.",
+	},
+	["thb.weather_change.w27.fairday.007"] = {
+		"Now the clouds are gone I can see a thin smoke far out on the plain, near the hills. A Bluffwatcher has seen it too and is staring at it the way a herder stares at a limping kodo.",
+		"Clear sky, long sight. There's a smudge of smoke out by the edge of Mulgore that couldn't be seen before, and two guards are talking about it in low voices: quilboar, one says.",
+	},
+	["thb.weather_change.w27.fairday.008"] = {
+		"The air is so clean now that voices carry from rise to rise. Someone on the far mesa is haggling over a hide, and I could tell you the price.",
+		"In this clear air the whole city seems to be talking in the next room. A laugh from one rise, a pot from another, a name called and answered across the gap.",
+		"The clouds took the muffling with them. Every hammer, every voice on the rises comes across clean and small, like sounds in a stone bowl.",
+	},
+	["thb.weather_change.w27.fairday.009"] = {
+		"notices hunters gathering their packs as the sky clears, checking straps, looking out at the plain; weather you can see across is weather you can hunt in.",
+		"watches a pair of hunters leave a fire in a hurry once the clouds lift, one already pointing at something far out on the grass.",
+		"spots a hunter standing at the edge of the rise in the clear air and counting something far out on the plain, lips moving, one finger tapping.",
+	},
+	["thb.weather_change.w27.fairday.010"] = {
+		"Clear skies over Mulgore. Good weather to be marching, if the Horde has need of us.",
+		"Open sky and a long view. Let anyone who'd trouble the Horde try creeping up on this city now.",
+	},
+	["thb.weather_change.w27.fairday.011"] = {
+		"Cloudless now, and every mesa lays its shadow on the grass with a hard clean edge, so dark beside the bright plain that it looks like a hole.",
+		"The clouds have gone and the sun has the plain to itself. The shadows of the bluffs lie on the grass as sharp as cut hide.",
+	},
+	["thb.weather_change.w27.fairday.012"] = {
+		"catches a painter taking advantage of the clear sky to climb a totem with a pot of red, touching up a weathered eye with tiny careful strokes.",
+		"spots a tauren up a ladder against a totem, now the clouds are gone, working new color into an old carved face while a friend below holds the pot and offers opinions.",
+		"notices a tauren set a pot of paint beside a totem as soon as the clouds are gone, then simply stand and study it, in no hurry to begin.",
+	},
+	["thb.weather_change.w27.fairday.013"] = {
+		"Clear sky, and the air up here has an edge to it, cold and clean, like water from deep in a well. Even the smoke smells sharper.",
+		"The clouds have cleared off and taken the heaviness with them. The air tastes of stone and dry grass, and I find myself standing up straighter.",
+		"A clean sky over the bluff, and the city's smells come back one by one: hide, cedar smoke, the dye vats, somebody's kodo stew.",
+	},
+	["thb.weather_change.w27.fairday.014"] = {
+		"There. Now the plain's back where they left it.",
+		"Sky's clear. Even the totems look pleased about it.",
+		"I'd forgotten how far you can see from up here once the clouds stop interfering.",
+	},
+	["thb.weather_change.w27.mist.001"] = {
+		"waits at a bridgehead while a Bluffwatcher knocks a staff against a hollow post every so often, so that anyone out on the planks in the fog has a sound to walk toward.",
+		"hears, from the near end of a bridge, a guard rapping wood on wood at a steady count: in this fog it is the only thing that says where the far side is.",
+		"follows a slow knock-knock through the fog until a Bluffwatcher takes shape beside it, beating time on a post for the crossers still out on the ropes.",
+	},
+	["thb.weather_change.w27.mist.002"] = {
+		"In this fog every voice comes from the wrong side. Someone laughs at my elbow, and when I turn there's only white and, much further off, a tent.",
+		"The fog plays tricks with sound. A merchant two rises away seems close enough to touch; the tauren right beside me sounds miles off.",
+		"Sound goes strange in a fog this thick. I heard a pot lid drop behind me, clear as anything, and the only fire is somewhere ahead.",
+	},
+	["thb.weather_change.w27.mist.003"] = {
+		"The smoke can't climb through the fog, so it lies along the rise at knee height, and the whole city smells of everyone else's supper.",
+		"The fog holds the smoke down. Every cookfire drifts low between the tents, and I can tell who is roasting and who is boiling without seeing a single pot.",
+	},
+	["thb.weather_change.w27.mist.004"] = {
+		"sees a weaver lift the blankets off their poles one by one as the fog comes in, folding each against her chest before the damp can make it heavy.",
+		"notices the woven blankets taken down from the frames at the first touch of fog and stacked under a hide, a weaver patting the top of the pile as if to quiet it.",
+		"stands aside while two tauren carry an armful of blankets out of the fog and under cover, the wool held well away from the wet stone.",
+	},
+	["thb.weather_change.w27.mist.005"] = {
+		"Can't see the next rise. I'll just assume it's still there.",
+		"Somebody tell me the rest of the city didn't wander off in this fog.",
+		"Fog like this, I'd trust my ears before my feet.",
+	},
+	["thb.weather_change.w27.mist.006"] = {
+		"A tauren walks out of the fog with every hair on her arms beaded silver. She looks as if she's been dusted with very fine glass.",
+		"Fog settles on fur and stays there. The big tauren at the next fire has gone silver all over, a powder of drops that never quite falls.",
+		"Every tauren passing has a coat of tiny drops caught in the fur, so they all look older, grayer, gentler.",
+	},
+	["thb.weather_change.w27.mist.007"] = {
+		"The plain has gone under the fog completely. Only the kodo are left: a deep lowing that comes up out of the white from nowhere in particular.",
+		"No grass, no herd, no Mulgore. Just the kodo calling to each other somewhere below, slow and puzzled, as if they had lost the plain too.",
+	},
+	["thb.weather_change.w27.mist.008"] = {
+		"watches an old shaman rub the fog between finger and thumb like a trader feeling cloth, then nod, apparently satisfied with the quality.",
+		"comes upon a shaman standing at the rim with one palm held out into the fog, murmuring to it; a passing brave says the water spirits come up to rest on the bluff in weather like this.",
+		"passes a shaman who has stopped in the fog with her eyes closed and her hands open, as if greeting someone too shy to come closer.",
+	},
+	["thb.weather_change.w27.mist.009"] = {
+		"notices a drummer holding a drum over the coals, turning it slowly; the fog has slackened the skin, and it has to be coaxed tight before it will speak.",
+		"lingers by a tauren who is warming a drumhead above a low fire, tapping it now and then with one knuckle, until the dull thud of the damp gives way to a ring.",
+		"sits down near a drummer drying out a drum the fog has made sullen, held to the fire like a cold hand, until the drummer smiles at the first clean note.",
+	},
+	["thb.weather_change.w27.mist.010"] = {
+		"Mind the edges, everyone. The fog won't.",
+		"Keep to the middle of the planks. In this white the drop doesn't show.",
+		"Stay where you can hear a voice. Fog like this swallows people whole.",
+	},
+	["thb.weather_change.w27.mist.011"] = {
+		"sees lanterns lit along the rise as the fog closes in, each one only a soft yellow smudge, the nearest no brighter than the farthest.",
+		"watches a Bluffwatcher hang a lantern on a pole at the head of a bridge, where in this fog it shows as a dim bloom, enough to steer by.",
+		"walks from smudge to smudge of lantern glow, the fog so thick that the lodges in between can only be guessed at.",
+	},
+	["thb.weather_change.w27.mist.012"] = {
+		"With the other rises gone, this one feels like a camp out on the open plain: a few tents, a fire, some voices, and nothing else in the world.",
+		"The fog has cut the city down to a handful of lodges and the fire in the middle. It must have been like this, I think, in the wandering years, before there were any bluffs to build on.",
+	},
+	["thb.weather_change.w27.mist.013"] = {
+		"Fog on the rises. The elders call this the Earth Mother pulling up her blanket, and I've never found a better way to say it.",
+		"The elders say fog is the Earth Mother keeping her children close. Standing in it, with home shrunk to three tents and a fire, I believe them.",
+	},
+	["thb.weather_change.w27.mist.014"] = {
+		"hears two Bluffwatchers walking the rim somewhere out in the fog, calling a single word back and forth to keep each other near the edge and not over it.",
+		"makes out a pair of guards pacing the edge of the rise in the fog, never more than an arm apart, the one on the outside touching the other's shoulder at every step.",
+	},
+	["thb.weather_change.w27.mist.015"] = {
+		"Damp from the fog, the planks hold every print: hooves, boots, the narrow feet of a Forsaken, the whole city's comings and goings written in dark.",
+		"Damp boards in the fog, and every step stays on them a while. I can read who crossed before me: something big and hoofed, something small and quick.",
+		"The planks are all prints in this fog, dark on pale: big split hooves, a pair of boots, and the soft pads of some hunter's beast that I'd rather not meet.",
+	},
+	["thb.weather_change.w27.mist.016"] = {
+		"Lid on the pot, friend. This fog wants a taste of everything.",
+		"Cover the stew. This sort of fog gets into the bowl before you do.",
+		"Somebody put a lid on that pot before the fog waters it down.",
+	},
+	["thb.weather_change.w27.mist.017"] = {
+		"A hawk has given up on the sky and come down to sit on top of a totem, feathers fluffed out against the fog, glaring at it. Sensible bird.",
+		"The cliff birds have gone quiet in this fog. Not one of them is flying. If they won't go out in it, I can't see why I should.",
+		"A big bird sits hunched on a lodge pole, waiting for the fog to lift like everyone else.",
+	},
+	["thb.weather_change.w27.thunder.001"] = {
+		"lets a Bluffwatcher's broad arm steer {g:him|her} back from the edge as the storm comes on, the guard herding everyone inward without a word, like strays toward a pen.",
+		"watches the Bluffwatchers move along the rim as the thunder starts, turning people away from the drop with a hand on the shoulder and a jerk of the horns toward the tents.",
+		"steps inward when a guard points, firmly, at the middle of the rise; up and down the rim the Bluffwatchers are clearing the edges before the storm reaches them.",
+	},
+	["thb.weather_change.w27.thunder.002"] = {
+		"helps a tauren roll a flat stone onto the skirt of a tent as the storm gusts in, and finds three more stones already waiting, set by for exactly this.",
+		"sees flaps tied shut and heavy stones dragged onto the edges of every hide on the rise, the tents hunkering down one after another like beasts lying down before weather.",
+		"follows an old tauren around a lodge in the storm, kicking each pegging stone once to make sure it hasn't crept, then nodding at the last.",
+	},
+	["thb.weather_change.w27.thunder.003"] = {
+		"Every roll of thunder comes up through the rock. There's a cup on the bench beside me, and it walks a little toward the edge with each one.",
+		"The thunder isn't only loud; I can feel it in the stone under me, a low shudder after every flash. A spoon in someone's bowl rattles along with it.",
+		"The rock of the mesa answers the thunder. I put a hand flat on it and feel each roll arrive, a moment after my ears do.",
+	},
+	["thb.weather_change.w27.thunder.004"] = {
+		"Everyone off the bridges till this passes. That's not caution, that's arithmetic.",
+		"I'm not crossing anything with ropes in it until the sky calms down.",
+		"Storm's here. If you need me, I'll be on whichever side of the rise has the most stone.",
+	},
+	["thb.weather_change.w27.thunder.005"] = {
+		"Far below, the kodo have pulled into a ring with the calves in the middle and the big bulls on the outside, heads down to the storm. Nobody taught them that; or somebody did, long ago.",
+		"The herd on the plain is closing up as the storm comes, the old ones shouldering to the outside, the young pushed in. From up here it looks like a fist slowly closing.",
+	},
+	["thb.weather_change.w27.thunder.006"] = {
+		"watches the cooks shovel their coals into clay pots and clap the lids on as the storm gusts, so that no spark can fly loose into a hide wall.",
+		"sees every open fire on the rise smothered with earth the moment the storm arrives, a cook stamping the last one flat with a broad hoof.",
+		"notices the fire-keepers going from pit to pit in the storm, banking each under a slab of stone; in a city of hide, a loose spark worries them more than lightning.",
+	},
+	["thb.weather_change.w27.thunder.007"] = {
+		"The light under this storm has gone a strange dull brass. The tents, the totems, my own hands: everything looks faintly ill.",
+		"Storm light, they call it on the plains. Everything on the rise has turned the color of old copper, and the paint on the totems glows as if lit from inside.",
+		"Under the storm clouds the whole city has lost its colors except the strangest ones: a red blanket burning bright, a yellow pot, a sky like tarnished metal.",
+	},
+	["thb.weather_change.w27.thunder.008"] = {
+		"Hold on to your hat. Or your horns, if you brought any.",
+		"Tie down anything you love. This storm isn't asking.",
+		"Somebody grab that blanket before it flies off to Bloodhoof Village.",
+	},
+	["thb.weather_change.w27.thunder.009"] = {
+		"Just before the flash, the fringe on the blanket beside me lifted and stood out stiff, every thread on end. Then the crack. Then it lay down again, as if nothing had happened.",
+		"Something prickles along my arms an instant before each strike. The tassels on a nearby totem feel it too: they rise, tremble, and drop with the thunder.",
+	},
+	["thb.weather_change.w27.thunder.010"] = {
+		"notices two shamans watching the storm from under an awning and quietly disagreeing about it, one counting strikes on her fingers, the other shaking his head at every count.",
+		"stands near an old shaman who greets each flash of the storm with a small nod, the way one acknowledges a loud acquaintance; the spirits of the sky, a young tauren whispers, are only passing through.",
+		"sees a knot of shamans on the edge of the rise turn their faces toward the storm, listening hard, as if the thunder were speaking a language they half know.",
+	},
+	["thb.weather_change.w27.thunder.011"] = {
+		"That last one was close. My ears are still ringing, a tauren across the way is rubbing hers the same way, and we nod at each other like old comrades of something.",
+		"A crack of thunder right on top of the city, so loud the world went flat and silent for a moment after. The silence was worse.",
+		"Close enough to shake the totem poles. For a few seconds after, all I can hear is a high thin whine and, under it, someone laughing.",
+	},
+	["thb.weather_change.w27.thunder.012"] = {
+		"Thunder over the bluffs. The elders taught us to sit still and let it pass, the way a calf lies flat in the grass. I'm sitting still.",
+		"A storm on the bluff, and every lodge of ours is pegged and weighted. The elders say a people who sleep on stone have earned the right to enjoy the thunder.",
+	},
+	["thb.weather_change.w27.thunder.013"] = {
+		"watches a merchant on the main rise sweep a whole table of goods into one big hide and knot the corners as the storm hits, a motion so practiced it takes no time at all.",
+		"sees the traders pull everything light under cover and set stones in the mouths of their baskets, the storm worrying at the empty tables they leave behind.",
+	},
+	["thb.weather_change.w27.thunder.014"] = {
+		"One crack of thunder, and then the mesas take turns handing it back: the near one, the far one, the one I can barely see. I counted five before it was gone.",
+		"Each roll of thunder gets passed around the bluffs like a bowl at a fire, a little quieter every time it changes hands.",
+		"The storm seems to have more thunder than lightning. Then I realize the rises are echoing it, each one giving the sound back a moment late.",
+	},
+	["thb.weather_change.w27.thunder.015"] = {
+		"Easy. Whoever pegged these tents has seen worse storms than this one.",
+		"Look at the Bluffwatchers. Not one of them has moved. That's how I know it's fine.",
+		"It's only noise. Loud, very close noise. I'll be over here.",
+	},
 ]==])

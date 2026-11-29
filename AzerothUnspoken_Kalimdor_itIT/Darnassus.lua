@@ -6554,4 +6554,1188 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 		"nota una Sentinella che si ferma a metà passo a uno schianto di tuono, lancia un'occhiata al cielo come un ufficiale che annota un ritardatario, e riprende il giro.",
 		"scorge le Sentinelle lungo la terrazza alzare la testa tutte insieme a un lungo rombo, poi riabbassarla insieme, come d'accordo che non meritasse altro.",
 	},
+	["dar.dawn.w27.daybreak.001"] = {
+		"nota due folle che si incrociano alla locanda sul far dell'alba: i kaldorei che rientrano a riposare, e gli ospiti che scendono a colazione strizzando gli occhi.",
+		"vede gli elfi rientrare dai sentieri all'alba, lenti e silenziosi, e sistemarsi negli angoli della locanda proprio quando i visitatori di altre terre cominciano a chiedere qualcosa da mangiare.",
+		"alla porta della locanda si scosta per un elfo stanco che rientra con l'alba, e tiene aperto a un nano che esce masticando già qualcosa.",
+	},
+	["dar.dawn.w27.daybreak.002"] = {
+		"Ho appena visto sbadigliare una Sentinella. L'ha nascosto dietro la mano, con grande eleganza, ma sempre sbadiglio era. L'alba, a Darnassus, è l'ora in cui altrove si spegne la candela.",
+		"L'alba, e la bottegaia con cui sto parlando cerca chiaramente di non addormentarsi sul suo stesso banco. Farò in fretta.",
+		"La città rallenta proprio mentre io ingrano. Ho augurato un allegro buongiorno a una Sentinella e ho ricevuto lo sguardo che si riserva a chi sbatte pentole all'ora di dormire.",
+	},
+	["dar.dawn.w27.daybreak.003"] = {
+		"osserva il rovescio delle grandi foglie in alto passare, lentissimo, dal nero a un verde cupo e poi più chiaro, mentre l'alba trova la chioma molto prima dei sentieri.",
+		"alza gli occhi mentre la prima luce penetra nella volta dall'alto: le foglie più in cima si fanno d'oro, e i rami sopra le terrazze trattengono il buio ancora un poco.",
+		"sente la rugiada raccolta nelle ore buie cominciare a gocciolare dalle foglie alte mentre l'alba le scalda, un ticchettio sparso che col tempo non ha niente a che fare.",
+	},
+	["dar.dawn.w27.daybreak.004"] = {
+		"L'alba. La dea ha avuto le sue ore, e io le mie con lei. Ora posso coricarmi senza sentire di aver sprecato il buio.",
+		"Le nostre ore di veglia sono finite, e la città abbassa la voce. Elune protegga chi è ancora di guardia; tutti gli altri possono dormire.",
+		"Il mattino arriva come la fine di una lunga conversazione. Le palpebre mi si fanno pesanti proprio quando i visitatori cominciano a chiacchierare.",
+	},
+	["dar.dawn.w27.daybreak.005"] = {
+		"vede un gufo planare basso sul sentiero all'alba con qualcosa di piccolo tra gli artigli e sparire tra i rami: la sua caccia è finita.",
+		"passa accanto a un nightsaber che all'alba gira tre volte su sé stesso su una sporgenza di muschio, poi si raccoglie per dormire con il mento sulle zampe.",
+		"nota i gufi della città tacere uno dopo l'altro all'alba, finché l'ultimo verso arriva da un punto alto e suona vagamente offeso.",
+	},
+	["dar.dawn.w27.daybreak.006"] = {
+		"Buongiorno. O buon riposo, a quanto pare. Li dico tutti e due e scelgano loro.",
+		"L'alba, e la città intera se ne va a letto. Mi sento come chi arriva alla festa quando è già finita.",
+	},
+	["dar.dawn.w27.daybreak.007"] = {
+		"All'alba ho visto un artigiano avvolgere in un panno un lavoro finito, posarlo su una mensola come qualcosa che dorme e andarsene senza una parola. Adesso i banchi sono tutti miei.",
+		"All'alba il silenzio è diverso. Non è la quiete di chi fa attenzione; è la quiete di chi dorme, e mi ritrovo a camminare in punta di piedi per un motivo migliore.",
+		"Per qualche ora dopo l'alba Darnassus appartiene ai mattinieri venuti da altre terre, che non sanno bene che farsene.",
+	},
+	["dar.dusk.w27.nightfall.001"] = {
+		"guarda le bancarelle svegliarsi al crepuscolo, le merci disposte una a una, e un mercante rimasto a sonnecchiare tutto il pomeriggio di colpo dritto e con gli occhi vivaci.",
+		"nota i mercanti che arrivano mentre scende il crepuscolo, senza fretta, come se il giorno intero fosse stato solo una lunga attesa di questo momento.",
+		"vede una bottegaia aprire le imposte al crepuscolo e sporgersi a salutare il primo passante con il brio che le altre città riservano al mattino.",
+	},
+	["dar.dusk.w27.nightfall.002"] = {
+		"La città si fa più rumorosa al crepuscolo. Di poco, ma lo noto: una risata che attraversa l'acqua, passi che non si curano di essere lievi, il battere dei bastoni d'addestramento dalla Warrior's Terrace.",
+		"Il crepuscolo, e Darnassus si sveglia. Altrove non te ne accorgeresti, ma qui una sola voce alzata su un ponte vale come un tumulto.",
+		"Quando la luce cala cambia il modo di camminare della gente. Elfi che hanno vagato tutto il giorno ora hanno un posto dove andare, e ci vanno.",
+	},
+	["dar.dusk.w27.nightfall.003"] = {
+		"si fa da parte per una fila di sacerdotesse dirette al Temple of the Moon al crepuscolo, le vesti bianche che si muovono insieme, un mormorio basso che corre lungo la fila e torna indietro.",
+		"nota sempre più gente prendere i sentieri che portano al tempio man mano che il crepuscolo si fa fondo, senza fretta, con l'aria di chi va incontro a una persona cara.",
+	},
+	["dar.dusk.w27.nightfall.004"] = {
+		"Il crepuscolo, e sento la città svegliarsi nelle mie membra prima ancora di sentirla. Il sonno che il giorno mi ha dato scivola via come un mantello lasciato cadere su una sedia.",
+		"La luce se ne va e qualcosa in me si raddrizza. Gli altri popoli riposano a quest'ora; noi siamo stati fatti per cominciare.",
+		"Non c'è un'ora come questa. Il giorno molla la presa, il buio arriva gentile, e ogni kaldorei della città sta un po' più dritto, come chiamato per nome.",
+	},
+	["dar.dusk.w27.nightfall.005"] = {
+		"vede i varchi tra le foglie alte passare dal bianco a un blu profondo, uno dopo l'altro, come se qualcuno lassù stesse chiudendo le imposte.",
+		"alza lo sguardo al crepuscolo e trova i varchi della volta passati dal chiaro a un blu fondo, con una prima stella impigliata in uno, come un seme in un setaccio.",
+		"nota la pietra pallida delle terrazze trattenere più a lungo l'ultima luce del giorno, e brillare appena quando le foglie in alto sono ormai scure.",
+	},
+	["dar.dusk.w27.nightfall.006"] = {
+		"Crepuscolo: io penso alla cena e l'elfo al tavolo accanto ordina la colazione. Uno dei due ha capito questa città, e non sono io.",
+		"Il locandiere mi ha chiesto se ho dormito bene. È il crepuscolo. A Darnassus è una domanda sensatissima, e io non ho chiuso occhio.",
+		"A quest'ora i kaldorei sono freschi come acqua di fonte, e io, per conto mio, sogno una sedia.",
+	},
+	["dar.dusk.w27.nightfall.007"] = {
+		"Già il crepuscolo, e all'improvviso sono tutti così vivaci. Mi è sfuggito un segnale?",
+		"Eccoli, si svegliano tutti insieme. Farò finta di essere in piedi da ore anch'io.",
+		"La città si stiracchia e sbadiglia, e io ho già alle spalle una giornata intera. Non aspettatemi alzati. Ah, già, non c'è pericolo.",
+	},
+	["dar.farewell.w27.parting.001"] = {
+		"Addio. Cammina con passo leggero: una volta un druido mi ha detto che il muschio tiene il conto degli stivali pesanti.",
+		"Ciao. Passo morbido, se puoi. I druidi sostengono che il muschio sappia chi pesta i piedi.",
+		"Occhio ai piedi, andando: i druidi giurano che il muschio porta rancore. Addio.",
+	},
+	["dar.farewell.w27.parting.002"] = {
+		"Elune-adore. Che cammini al tuo fianco, ovunque portino i sentieri.",
+		"Lei è una compagnia migliore di me: lascia che faccia compagnia a te. Elune-adore.",
+		"Va' con la dea, come dice la mia gente: Elune-adore.",
+	},
+	["dar.farewell.w27.parting.003"] = {
+		"Addio. Se un gufo ti segue, non prenderla sul personale: uno mi è venuto dietro per tre terrazze.",
+		"Ciao. Se un gufo decide di scortarti, lascialo fare. Il mio ha rinunciato al secondo ponte.",
+		"Arrivederci. Fai un cenno ai gufi, passando: qualcuno dovrebbe pur farlo, e loro non rispondono mai.",
+	},
+	["dar.farewell.w27.parting.004"] = {
+		"Va' pure. Qualunque cosa ti aspetti può aspettare quanto basta perché io lo dica come si deve: addio.",
+		"Addio, e con calma. Questa città mi ha insegnato che un saluto non va fatto di corsa.",
+		"Congedati alla maniera kaldorei, senza fretta. Ecco. Ora, arrivederci.",
+	},
+	["dar.farewell.w27.parting.005"] = {
+		"Addio. Stai lontano dalle cascate, se ci tieni al mantello asciutto: spruzzano più lontano di quanto sembri.",
+		"Ciao. E non avvicinarti troppo al bordo delle cascate: prima o poi gli spruzzi trovano tutti.",
+		"Arrivederci. Se incontri le cascate, dagli spazio. Io l'ho imparato a mie spese, e fradicio di spruzzi.",
+	},
+	["dar.farewell.w27.parting.006"] = {
+		"Ciao. Mi ricorderò della tua faccia per anni. I kaldorei che l'hanno vista se ne ricorderanno per secoli.",
+		"Addio. Ormai ti hanno visto parlare con me: in questa città se lo ricorderanno molto, molto a lungo.",
+		"Ti avverto, i kaldorei non dimenticano un volto. In tre mi hanno salutato con un cenno, e li avevo visti una volta sola. Arrivederci.",
+	},
+	["dar.farewell.w27.parting.007"] = {
+		"Addio. Che il terreno resti saldo sotto di te, ovunque tu lo trovi, come i rami reggono questa città.",
+		"Va' in pace. Che ogni strada sia sicura sotto i piedi quanto questi rami.",
+		"Addio, e che il prossimo pavimento su cui poggerai sia saldo almeno la metà di questo albero.",
+	},
+	["dar.farewell.w27.parting.008"] = {
+		"Ciao. Raddrizza un po' la schiena quando passa una Sentinella: ho notato che se ne accorgono.",
+		"Addio. Un consiglio: il cenno di una Sentinella si guadagna. Non offenderti se ci vuole un po'.",
+		"Arrivederci. Se una Sentinella ti fa un cenno, tienilo caro. Io aspetto ancora il mio.",
+	},
+	["dar.farewell.w27.parting.009"] = {
+		"Abbi cura di te. Parlare con te ha reso questa città grande e silenziosa un po' più piccola.",
+		"Stammi bene. Hai fatto sembrare una città enorme grande quanto una bella chiacchierata.",
+		"Stai bene. Mi è piaciuto. La città è più quieta senza una voce accanto, ed era già quieta.",
+	},
+	["dar.farewell.w27.parting.010"] = {
+		"Come dicono i kaldorei, Ande'thoras-ethil: che i tuoi affanni siano meno.",
+		"Mi dicono che Ande'thoras-ethil auguri affanni più piccoli. Io te li auguro ancora più piccoli.",
+		"Ande'thoras-ethil. Le parole sono kaldorei; l'augurio è mio.",
+	},
+	["dar.farewell.w27.parting.011"] = {
+		"Ciao. E se mi vedi alla casa d'aste, non sto facendo offerte contro di te. Probabilmente.",
+		"Addio. Se ti capita di passare dalla casa d'aste, io non ti ho mai visto, e tu non hai mai visto le mie offerte.",
+		"Ciao, e buona fortuna alla casa d'aste. Non troppa, però: faccio offerte anch'io.",
+	},
+	["dar.farewell.w27.parting.012"] = {
+		"Va' in pace. Mi dicono che i kaldorei si congedano con un lungo sguardo invece che con molte parole. Ecco, questo era il mio.",
+		"Addio. A Darnassus, mi hanno detto, un congedo è uno sguardo tenuto un po' più del dovuto. Ecco.",
+		"Ecco il congedo dei kaldorei: uno sguardo lungo, e nient'altro. Be', e anche questo.",
+	},
+	["dar.farewell.w27.parting.013"] = {
+		"Ciao. Attenzione sui ponti: le ringhiere sono intagliate per essere belle, non per appoggiarcisi.",
+		"Addio. Non appoggiarti alle ringhiere dei ponti: sono fatte per essere ammirate, e lo sanno.",
+		"E occhio alle ringhiere: sono bellissime, e reggono poco. Ciao.",
+	},
+	["dar.farewell.w27.parting.014"] = {
+		"Va' pure. Se là fuori le cose si fanno dure, ricordati che in cima a un albero c'è una città tranquilla.",
+		"Addio. Quando il mondo si fa rumoroso, pensa a questo posto per un momento. Aiuta: ci ho provato.",
+		"Abbi cura di te. Porta con te un po' di questa calma. Non pesa niente, e si conserva.",
+	},
+	["dar.farewell.w27.parting.015"] = {
+		"Ciao. Se un grosso felino si mette a camminarti accanto, continua a camminare. A quanto pare è normale.",
+		"Addio. Se un felino decide di accompagnarti per un tratto, lascialo fare. Io ho smesso di chiedermi perché.",
+		"Vai, allora. Se uno dei grandi felini ti segue, non sta cacciando. Molto probabilmente si annoia.",
+	},
+	["dar.farewell.w27.parting.016"] = {
+		"Ciao, per ora. Grazie per non avermi messo fretta: si addice al posto.",
+		"Alla prossima. Non mi hai messo fretta neanche una volta. Fuori da questa città è raro.",
+		"Vai, allora. Hai ascoltato senza mai dare segni di impazienza. È più raro di quanto pensi.",
+	},
+	["dar.farewell.w27.parting.017"] = {
+		"Addio. Va' come vanno le radici: piano, in profondità, senza mai perderti.",
+		"Fai come le radici di quest'albero: con pazienza, con fermezza, e sapendo dove vai.",
+		"Addio. Che tu trovi la strada con la stessa sicurezza con cui una radice trova l'acqua.",
+	},
+	["dar.farewell.w27.parting.018"] = {
+		"Ciao. Io resto qui: mi manca mezza pagina e non devo correre da nessuna parte.",
+		"Vai pure. Io non mi muovo: questo angolo è perfetto per leggere, e me lo sono guadagnato.",
+	},
+	["dar.greet.w27.hail.001"] = {
+		"Salve. Hai una foglia sulla spalla. A Darnassus vuol dire essere vestiti come si deve.",
+		"Ciao. Ti si è attaccata una foglia da qualche parte: io la lascerei, sta bene con la città.",
+		"Salute. Hai una foglia sulla manica. Io con le mie ho rinunciato: l'albero continua a mandarne.",
+	},
+	["dar.greet.w27.hail.002"] = {
+		"Ciao! Scusa, troppo forte. Ciao.",
+		"Oh, salve. Mi è uscito più forte di quanto volessi: in questa città una voce normale sembra un grido.",
+		"Salve, salve. Perdona, il primo mi è scappato con la voce da taverna.",
+	},
+	["dar.greet.w27.hail.003"] = {
+		"Saluti, e un inchino. I kaldorei si inchinano partendo dalle spalle, e io mi sto ancora esercitando.",
+		"Piacere di vederti. Mi inchinerei come si deve, ma accanto a un kaldorei nessun inchino è come si deve.",
+		"Un inchino per te, come se ne fanno su queste terrazze: lento, e sentito.",
+	},
+	["dar.greet.w27.hail.004"] = {
+		"Salute. Occhio al grosso felino steso di traverso sul sentiero: aspetto da un pezzo che si accorga di me.",
+		"Ciao. Sai se i gatti di questa città appartengono a qualcuno, o se sono i sentieri ad appartenere a loro?",
+		"Salve. C'è un felino enorme che dorme in mezzo al sentiero. Non gli importa di nessuno, e non si sposta.",
+	},
+	["dar.greet.w27.hail.005"] = {
+		"Ciao. Dimmi il tuo nome piano piano: ho storpiato nomi kaldorei per mezza città.",
+		"Salve. Se il tuo nome ha più di tre sillabe, perdonami in anticipo.",
+		"Salute. Mi hanno corretto su un nome quattro volte tra la banca e questo punto. Il tuo, per favore, lentamente.",
+	},
+	["dar.greet.w27.hail.006"] = {
+		"Ciao. Bene, una faccia. Ho fatto tutta la strada scambiando cenni con i gufi.",
+		"Salve. Hai risposto: già questo ti rende una compagnia migliore dei gufi.",
+		"Salute. I gufi di queste terrazze rispondono al saluto con una lunga occhiata. Spero che tu faccia meglio.",
+	},
+	["dar.greet.w27.hail.007"] = {
+		"Ho imparato a dire Ishnu-alah da una Sentinella che non mi ha mai corretto. Spero di dirlo bene.",
+		"Come dicono a Darnassus: Ishnu-alah. Buona fortuna, in parole più semplici.",
+		"Ishnu-alah. Una parola kaldorei che augura fortuna, e l'unica di cui sono {g:sicuro|sicura}.",
+	},
+	["dar.greet.w27.hail.008"] = {
+		"Ciao. Anche tu in fila per la banca, o stai solo in piedi con eleganza come tutti?",
+		"Salve. Se questa è la fila per la banca, è la fila più tranquilla in cui mi sia mai {g:trovato|trovata}.",
+		"Salute. Aspetti i banchieri? In questa città contano piano, ma contano giusto.",
+	},
+	["dar.greet.w27.hail.009"] = {
+		"Ciao. Hai sentito quel fracasso dalla Warrior's Terrace? L'unica cosa rumorosa della città, e la fanno apposta.",
+		"Salve. Sulla Warrior's Terrace qualcuno ha appena lasciato cadere qualcosa di pesante, e mezza città ha sobbalzato.",
+		"Salute. Senti quel clangore dalla Warrior's Terrace? Qualcuno si allena, e il resto di Darnassus sopporta.",
+	},
+	["dar.greet.w27.hail.010"] = {
+		"Salute. Poco fa per poco non salutavo un fuoco fatuo. Sospetto che tu ascolti molto meglio.",
+		"Ciao. Almeno tu non svanisci. L'ultima cosa che ho salutato era un fuoco fatuo, e se n'è andato fluttuando.",
+		"Oh, bene, qualcuno che risponde. Sul ponte mi è passato accanto un fuoco fatuo e stavo per salutare prima lui.",
+	},
+	["dar.greet.w27.hail.011"] = {
+		"Piacere. Una druida dell'Enclave giura che all'albero piace la compagnia. Ho deciso di crederle.",
+		"Ciao. I druidi dicono che Teldrassil sa distinguere un amico da uno sconosciuto. Spero che stia facendo attenzione.",
+		"Saluti. Mi hanno detto che l'albero sente ogni saluto pronunciato in città. Quindi: ciao, albero. E ciao anche a te.",
+	},
+	["dar.greet.w27.hail.012"] = {
+		"Ciao. I ponti sono scivolosi di petali caduti: più belli che sicuri.",
+		"Salve. Poco fa sono {g:scivolato|scivolata} per mezzo ponte sui petali caduti. Nessuno ha riso, ed è stato peggio.",
+		"Salute. Se hai visto qualcuno slittare sui petali vicino all'acqua, no, non l'hai visto.",
+	},
+	["dar.greet.w27.hail.013"] = {
+		"Ciao. Hai sentito il nano che rideva vicino alla banca? Si sentiva da mezzo giro del lago.",
+		"Salve. Da qualche parte ride un nano, e ogni kaldorei a portata d'orecchio finge di non sorridere.",
+		"Salute. Quella risata è di un nano sulla Tradesmen's Terrace. La riconoscerei in qualsiasi città.",
+	},
+	["dar.greet.w27.hail.014"] = {
+		"Ciao. Se vuoi sederti, c'è posto su questa radice. È più morbida di quanto sembri.",
+		"Salve. Siediti, se vuoi. Il muschio sta facendo crescere un sedile per chiunque passi.",
+		"Ehi, salve. Prendi l'altro capo di questa radice: è larga abbastanza per due, e nessuno l'ha reclamata.",
+	},
+	["dar.greet.w27.hail.015"] = {
+		"Ciao. Non badare alle ginocchia verdi: mi sono {g:chinato|chinata} a guardare un fiore e il muschio ha riscosso il pedaggio.",
+		"Salve. Sì, sono macchie di muschio. Chiunque si inginocchi a Darnassus si rialza con un ricordo verde.",
+		"Salute. Non guardarmi le ginocchia. Un fiore andava esaminato da vicino, e il muschio si è fatto pagare.",
+	},
+	["dar.greet.w27.hail.016"] = {
+		"Saluti, a palmo aperto, come una volta mi ha mostrato una Sentinella. Spero di aver preso l'angolo giusto.",
+		"Ciao. Una sacerdotessa mi ha insegnato a salutare col palmo rivolto in su. Non sono ancora {g:sicuro|sicura} di quale sia il su.",
+		"Piacere di conoscerti. Su consiglio di una Sentinella saluto col palmo in su da giorni, e finora nessuno ha riso.",
+	},
+	["dar.greet.w27.hail.017"] = {
+		"Ciao. Hai visto la casa d'aste? Nessuno grida un'offerta. Continuo ad aspettare il baccano.",
+		"Salve. I banditori della Tradesmen's Terrace mormorano. Non sapevo che un'asta potesse mormorare.",
+		"Salute. Vengo dalla casa d'aste, dove ho offerto in un sussurro e ho perso in un sussurro.",
+	},
+	["dar.greet.w27.hail.018"] = {
+		"Ciao. Domanda veloce: l'orso vicino alla fontana è un druido, o devo preoccuparmi?",
+		"Salve. Prima di tutto, quella foca nel lago. Druido? Ti prego, dimmi druido.",
+		"Salute. In questa città saluto con garbo ogni animale, nel caso sia un druido a passeggio.",
+	},
+	["dar.greet.w27.hail.019"] = {
+		"Ciao. Craftsmen's Terrace, Tradesmen's Terrace: qual è quale? L'ho chiesto così spesso che le risposte si sono fatte più gentili.",
+		"Salve. Dimmi la verità: anche a te capita di confondere la Craftsmen's e la Tradesmen's Terrace? Ti prego, di' di sì.",
+		"Ehi, ciao. Se cerchi la banca, è sulla Tradesmen's Terrace. L'ho capito solo dopo aver sbagliato terrazza due volte.",
+	},
+	["dar.greet.w27.hail.020"] = {
+		"Ti do il benvenuto, se sei di passaggio. Io in questa città ci vivo, e mi sorprende ancora: è più giovane di metà degli alberi che ricordo.",
+		"Ciao. Questa è casa mia, e una casa giovane. Perdonala se sembra ancora che si stia assestando.",
+		"Saluti. Mettiti a tuo agio su queste terrazze. Sono la casa più nuova della mia gente, e la compagnia le fa piacere.",
+	},
+	["dar.greet.w27.hail.021"] = {
+		"Saluti. Per quanto lontano arrivi l'Alleanza, è un conforto trovarla anche così in alto.",
+		"Ciao. Alleati in Ashenvale, alleati in cima a Teldrassil: fa bene trovarsi tra loro in tutti e due i posti.",
+		"Salute. La città di un alleato è un bel posto per salutarsi. Sembra di ricevere fiducia.",
+	},
+	["dar.greet.w27.hail.022"] = {
+		"Ciao. Occhio alla radice vicino al tuo piede: ci sono {g:inciampato|inciampata} due volte.",
+		"Salute. Attenzione a quella radice. Mi ha già preso lo stivale due volte.",
+	},
+	["dar.greet.w27.hail.023"] = {
+		"Ciao. Ho appena visto una tessitrice della Craftsmen's Terrace passare un'eternità su un solo filo. Mi sento {g:frettoloso|frettolosa}.",
+		"Salve. Perdonami se vado di fretta: ho guardato lavorare i sarti, e adesso tutto mi sembra veloce.",
+	},
+	["dar.jest.w27.jest.001"] = {
+		"Ho chiesto a una druida quanti anni ha Teldrassil. 'Appena un virgulto', mi ha detto. Poi mi ha mostrato il tronco.",
+		"Una druida ha definito Teldrassil un ragazzino. Non vorrei conoscerne i nonni.",
+		"Per un druido quest'albero è un virgulto. Io ci sono {g:salito|salita}. Non è un virgulto.",
+	},
+	["dar.jest.w27.jest.002"] = {
+		"Di' 'arcano' a voce troppo alta a Darnassus e tre sacerdotesse si voltano. Dillo due volte e si uniscono anche i gufi.",
+		"A Darnassus non ci sono istruttori di magia arcana. Ci sono però moltissime sopracciglia alzate pronte per chi lo chiede.",
+		"Ho chiesto dove si allenano i maghi. Il silenzio che è seguito sta ancora andando avanti.",
+	},
+	["dar.jest.w27.jest.003"] = {
+		"Uno gnomo mi ha detto che Darnassus è bellissima. Più che altro ne ha visto il lato di sotto delle ringhiere.",
+		"Ho sentito un nano: 'Gran città. Peccato che non ci sia una sola sedia della mia misura.'",
+		"Chiedi a uno gnomo com'è Darnassus e ti descriverà, nei minimi dettagli, un gran numero di ginocchia.",
+	},
+	["dar.jest.w27.jest.004"] = {
+		"Alla locanda ho ordinato con un cenno, mi hanno servito con un cenno e ho pagato con un cenno. Bella chiacchierata.",
+		"Un pasto intero alla locanda della Craftsmen's Terrace, e nemmeno una parola. Credo che ormai io e l'oste siamo grandi amici.",
+		"L'oste sa dire 'benvenuto', 'siediti' e 'ancora?' con un sopracciglio solo.",
+	},
+	["dar.jest.w27.jest.005"] = {
+		"Ho seguito un fuoco fatuo per vedere dove andava. Andava in tondo. E, si è scoperto, anch'io.",
+		"Mai chiedere indicazioni a un fuoco fatuo. Io l'ho fatto, più o meno, e mi sono {g:ritrovato|ritrovata} alla fontana.",
+		"Un fuoco fatuo è entrato fluttuando in banca e tutta la fila ha aspettato educatamente di capire cosa volesse.",
+	},
+	["dar.jest.w27.jest.006"] = {
+		"Alcuni clienti della banca di Darnassus hanno il conto aperto da mille anni. Pensa agli interessi.",
+		"I banchieri della Tradesmen's Terrace non dimenticano un deposito. Qualcuno ricorda monete di prima che il mondo si spaccasse.",
+	},
+	["dar.jest.w27.jest.007"] = {
+		"Ho starnutito vicino al Temple of the Moon. Tre sacerdotesse si sono voltate e una Sentinella ha preso nota di qualcosa.",
+		"A Darnassus starnutire è un evento mondano. Sto ancora ricevendo occhiate dall'altra sponda del lago.",
+		"Etciù, ho fatto, a Darnassus. La città non si è ancora ripresa.",
+	},
+	["dar.memory_return.w27.back.001"] = {
+		"Lo stesso gufo sullo stesso ramo sopra la banca. O non se n'è mai andato, o conduce una vita molto regolare. Lo invidio in tutti e due i casi.",
+		"Quel gufo è ancora lì, esattamente al suo vecchio posto. Ormai ci conosciamo abbastanza da non prenderci più la briga di sbattere le palpebre.",
+		"Giurerei che il gufo sopra il sentiero mi riconosca. Ha girato la testa di un quarto, poi ha deciso che non ero una novità.",
+	},
+	["dar.memory_return.w27.back.002"] = {
+		"ricambia un cenno sul sentiero e lo trova un filo più caldo dell'ultima volta, o abbastanza da crederlo.",
+		"si sente salutare sul sentiero da qualcuno che non ricorda bene e che invece ricorda benissimo la sua faccia, e copre il vuoto con un sorriso.",
+		"riceve un cenno di riconoscimento da un volto a una bancarella, e passa un bel tratto di sentiero a cercare di ricordare dove l'ha già visto.",
+	},
+	["dar.memory_return.w27.back.003"] = {
+		"Settimane di assenza. Un rampicante vicino alla banca era ancora in boccio alla mia partenza; ora è aperto, e sembra l'unico orologio che questa città tenga.",
+		"I fiori lungo la ringhiera vicino alla scala si sono aperti dall'ultima volta. Settimane, dunque. Qui il tempo si conta in petali.",
+		"Lungo un muro stava sbocciando qualcosa di azzurro, alla mia partenza. Ora è in piena fioritura: è così che misuro le settimane di assenza.",
+	},
+	["dar.memory_return.w27.back.004"] = {
+		"Eccomi, e ancora non so pronunciare metà dei nomi di questa città. Certe cose restano fedeli.",
+		"Sono io, un'altra volta. Nessuno si alzi.",
+	},
+	["dar.memory_return.w27.back.005"] = {
+		"L'ultima volta, quando ho lasciato la città, non ero in buone condizioni. Nessuno ne parla. Qui, tacere una cosa è un modo di curarla.",
+		"Nessuno chiede di come sia finita l'altra volta. Il silenzio sull'argomento è così attento che sembra una medicazione posata su un taglio.",
+		"Qualunque cosa sia andata storta nell'ultima visita, la città se la tiene per sé. Della discrezione le sono riconoscente, e un po' ne diffido.",
+	},
+	["dar.memory_return.w27.back.006"] = {
+		"riprende a camminare tra le terrazze piano, saggiando ogni passo come chi torna su un pavimento che una volta ha ceduto, e scopre che regge.",
+		"posa ogni piede con cura per il primo tratto di sentiero, poi un po' meno, poi per niente, mentre la città intorno continua a essere normale.",
+	},
+	["dar.memory_return.w27.back.007"] = {
+		"Ho smesso di guardare in alto quando cammino qui. Un nano alla banca mi ha detto che è da lì che la città comincia a contarti quasi come un residente.",
+		"Tante visite, ormai, che do indicazioni a chi ha l'aria smarrita. Un paio di volte ci ho perfino azzeccato.",
+		"A un certo punto questa città ha smesso di essere un posto che visito ed è diventata un posto in cui so quale bancarella vende il filo buono.",
+	},
+	["dar.memory_return.w27.back.008"] = {
+		"Più di un mese via. Per i kaldorei è la pausa tra due parole, e io rientro a metà frase.",
+		"Un mese e più, per come conto io. Per come contano loro, è stato un salto nella stanza accanto a prendere qualcosa.",
+		"Abbastanza tempo via da sentire la mancanza del posto. Nemmeno lontanamente abbastanza perché il posto senta la mia.",
+	},
+	["dar.memory_return.w27.back.009"] = {
+		"Salve a tutti. Sì, sono sempre io. No, non è cambiato niente: ho controllato.",
+		"Ormai conosco la strada. Per favore, nessuno sposti niente.",
+		"La stessa faccia dell'ultima volta. Dicono che sia così che si comincia ad appartenere a un posto.",
+	},
+	["dar.memory_return.w27.back.010"] = {
+		"si ferma dove prima c'era una bancarella e la trova spostata di due passi, cosa che in questa città deve contare come un terremoto.",
+		"nota che un vaso di piante è passato da un lato all'altro di una soglia, e considera il cambiamento con la gravità che qui sembra meritare.",
+		"scorge un palo intagliato appena oliato, lì dove prima era opaco, ed è assurdamente {g:contento|contenta} di averlo notato.",
+	},
+	["dar.memory_return.w27.back.011"] = {
+		"La prima voce che sento parla darnassiano senza pensarci, e la mia risposta torna nella stessa lingua, allo stesso modo. Ecco il suono di casa.",
+		"Lontano da qui passo il tempo a tradurmi. Qui le parole arrivano nella forma in cui sono nate, e smetto di ascoltarmi la bocca.",
+		"La nostra lingua da ogni parte, finalmente. Non avevo notato quanto le mie orecchie fossero stanche delle altre.",
+	},
+	["dar.memory_return.w27.back.012"] = {
+		"Tornare qui da fuori diventa ogni volta più dolce. Le prime volte chi vendeva mi spiegava tutto due volte; stavolta una sola.",
+		"La cortesia che ricevo qui ha cambiato forma: meno attenta, più normale. Credo sia il modo kaldorei di dire che mi conoscono da un po'.",
+	},
+	["dar.memory_return.w27.back.013"] = {
+		"Due mesi via, e nessuno qui si è accorto della mia assenza. A dire il vero, qui nessuno si accorgerebbe di un decennio.",
+		"Mesi di strada. Torno aspettandomi che la città sia un po' invecchiata, e naturalmente non lo è. Sono io a esserlo.",
+	},
+	["dar.memory_return.w27.back.014"] = {
+		"indugia sul bordo di una terrazza un momento più del necessario, come per assicurarsi che il posto acconsenta ancora alla sua presenza.",
+		"rallenta accanto alla prima bancarella e ascolta una trattativa sottovoce su un rocchetto di filo come se fosse la notizia migliore da molto tempo.",
+	},
+	["dar.memory_return.w27.back.015"] = {
+		"Riproviamo, che ne dite? Con delicatezza, stavolta.",
+		"Mi comporterò meglio dell'ultima volta. È una promessa abbastanza bassa da riuscire, forse, a mantenerla.",
+	},
+	["dar.memory_return.w27.back.016"] = {
+		"Avevo dimenticato quanto qui sia tutto distante. La memoria, gentile, mi aveva accorciato le distanze.",
+		"Nella mia testa la banca era a due passi dalla locanda. I piedi hanno appena corretto la testa, con fermezza.",
+		"Ogni volta che torno, la città è più grande di come la ricordavo. Comincio a sospettare che cresca tra una visita e l'altra. In fondo è un albero.",
+	},
+	["dar.memory_return.w27.back.017"] = {
+		"passa davanti alla banca senza cercarla, sapendo esattamente dov'è, ed è vagamente {g:soddisfatto|soddisfatta} di sé.",
+		"sale la lunga scala con passo tranquillo, come fanno i frequentatori abituali, senza più fermarsi alla curva per vedere dove porta.",
+		"si scansa per un carretto di fiori recisi prima ancora che giri l'angolo: il suono delle sue ruote è ormai familiare.",
+	},
+	["dar.memory_return.w27.back.018"] = {
+		"Una parte di me si aspettava che la città mi rinfacciasse l'ultima visita. La memoria dei kaldorei è lunga, ma a quanto pare sceglie cosa tenere.",
+		"Mi aspettavo uno sguardo freddo o due. Non ce n'è stato nessuno. Un popolo che ricorda tutto deve aver imparato anche cosa lasciar andare.",
+		"Se qualcuno qui ricorda com'è finita la mia ultima visita, l'ha riposto da qualche parte lontano dal viso.",
+	},
+	["dar.memory_return.w27.back.019"] = {
+		"Prima di tutto arriva l'odore: verde, resinoso, un po' come una cassapanca di cedro. Avrei giurato di averlo dimenticato fino a questo momento.",
+		"L'odore arriva prima di ciò che si vede: corteccia e muschio schiacciato. La memoria me lo restituisce come se l'avesse tenuto in tasca.",
+	},
+	["dar.memory_return.w27.back.020"] = {
+		"nota che un muschio che l'ultima volta orlava appena un gradino ora ne copre metà, e aggira con cura la crescita nuova.",
+		"trova un alberello accanto al sentiero più alto di una buona spanna rispetto al ricordo, e per curiosità lo misura contro il proprio palmo.",
+	},
+	["dar.npc_meet.w27.meet.001"] = {
+		"La ricevuta porta una data in un computo che non so leggere. A quel ritmo, credo che tutta la mia vita stia comoda tra due tacche.",
+		"L'anno scritto sul foglietto ha tante cifre che la mia età, al confronto, sembra un arrotondamento.",
+		"Ho chiesto di che anno fosse la ricevuta. Mi hanno risposto con un numero così lungo che a metà ho smesso di seguire e ho annuito.",
+	},
+	["dar.npc_meet.w27.meet.002"] = {
+		"si accorge che le nicchie della banca non hanno numeri, solo piccoli segni intagliati, e che chi sta al banco trova quella giusta senza leggerne nessuno.",
+		"cerca un numero sul cassetto delle proprie cose e trova soltanto una minuscola ghianda intagliata, che a quanto pare fa lo stesso servizio.",
+		"vede una mano andare dritta a una nicchia fra centinaia, tutte uguali ai suoi occhi, e tornare con il fagotto giusto.",
+	},
+	["dar.npc_meet.w27.meet.003"] = {
+		"Si paga qualcosa per custodire tutto questo? No? E allora voi che ci guadagnate?",
+		"Rimetto dentro quello che avevo ritirato l'ultima volta. Intatto. Volevo solo guardarlo.",
+		"Posso lasciare un biglietto insieme alla mia roba? Per chi sarò quando tornerò a prenderla.",
+	},
+	["dar.npc_meet.w27.meet.004"] = {
+		"Ogni volta che mi riportano le mie cose, nel fagotto c'è qualcosa che non ricordavo di avere, e con lui un pezzetto della strada da cui viene.",
+		"Un sasso, una cinghia sfilacciata, un brandello di mappa. La banca custodisce le mie piccole cose meglio di quanto io custodisca i ricordi che ci vanno insieme.",
+		"A ogni visita a questo banco salta fuori un ninnolo dimenticato. Lo tengo in mano un momento, e il posto dove l'ho trovato torna, sbiadito ma intero.",
+	},
+	["dar.npc_meet.w27.meet.005"] = {
+		"aspetta il proprio turno mentre un seme, uno solo, viene depositato, avvolto, etichettato e sistemato in una nicchia tutta sua.",
+		"si ritrova in fila dietro una Sentinella che lascia in custodia un solo guanto consumato, e vede quel guanto ricevere la stessa cura di un forziere d'oro.",
+		"cede il passo a chi deve depositare tre fiori pressati, e nota che la ricevuta per quei fiori è più lunga della propria.",
+	},
+	["dar.npc_meet.w27.meet.006"] = {
+		"Chi sta al banco solleva la mia borsa, la soppesa su un palmo e la posa con l'aria di chi ha già saputo tutto. Io non ho idea di cosa.",
+		"Prima di aprirla, la mia borsa viene soppesata una volta, pensosamente. Ho l'impressione che il suo peso abbia raccontato qualcosa che nessuno mi chiede di confermare.",
+		"Una sollevata alla borsa e un cenno appena. Giurerei che il contenuto sia stato indovinato, e bene, senza sciogliere un solo nodo.",
+	},
+	["dar.npc_meet.w27.meet.007"] = {
+		"In tutta la banca non vedo una serratura. Chiederei come funziona, ma credo che la risposta sia la Sentinella sulla porta.",
+		"Niente sbarre, niente catenacci, niente serrature. Solo ottime maniere e qualcuno armato lì vicino. Mi sembra giusto.",
+	},
+	["dar.npc_meet.w27.meet.008"] = {
+		"Il mio nome viene pronunciato due volte prima che si chieda qualunque cosa, piano, come per saggiarne il peso.",
+		"Chi chiede ripete il mio nome, con cura, e solo dopo prosegue. Non l'avevo mai sentito suonare così ponderato.",
+		"Prima della richiesta, il mio nome. Detto una volta per impararlo, una per tenerlo. Alla seconda mi raddrizzo un poco.",
+	},
+	["dar.npc_meet.w27.meet.009"] = {
+		"si sente chiedere notizie del mondo di sotto prima di ogni altra cosa, e rispondendo capisce che anche questo fa parte della richiesta.",
+		"scambia qualche notizia da oltre Teldrassil con le prime parole di una richiesta, come se lo scambio avesse un prezzo fisso.",
+		"risponde per un bel po' a domande sulle strade al di là dell'albero, prima che sia chiaro chi debba aiutare chi.",
+	},
+	["dar.npc_meet.w27.meet.010"] = {
+		"Comincia da dove vuoi. Ti raggiungo strada facendo.",
+		"Non devo essere da nessun'altra parte. Davvero, continua.",
+		"È una cosa che chiederesti a un amico, o una di quelle che si chiedono solo a un estraneo?",
+	},
+	["dar.npc_meet.w27.meet.011"] = {
+		"La faccenda è recente, mi dicono. Ho imparato a chiedere: recente quanto? Stavolta la risposta è stata entro il secolo, e scelgo di trovarla rassicurante.",
+		"Recente, dice chi chiede. In questa città quella parola vuole una seconda domanda: la faccio, e la risposta arriva in decenni.",
+	},
+	["dar.npc_meet.w27.meet.012"] = {
+		"si accorge che la richiesta si interrompe ogni volta che qualcuno passa a portata d'orecchio, e riprende a metà parola appena se n'è andato.",
+		"sente il discorso fermarsi con garbo a ogni passante e ripartire esattamente da dove era rimasto, senza perdere una sillaba.",
+	},
+	["dar.npc_meet.w27.meet.013"] = {
+		"Le parole escono lisce, provate. Qualcun altro le ha già ascoltate prima di me. Chissà che fine hanno fatto gli altri.",
+		"Questa richiesta è già stata fatta: lo sento da quanto è pronunciata in modo uniforme, come un sentiero percorso tanto spesso che non serve più guardarlo.",
+	},
+	["dar.npc_meet.w27.meet.014"] = {
+		"Chiedi pure. L'Alleanza deve almeno questo a questa città, e io sono la parte che ti sta davanti.",
+		"Qualunque cosa sia, considerala chiesta a un amico. A questo serve lo stendardo, no?",
+	},
+	["dar.npc_meet.w27.meet.015"] = {
+		"non riceve alcuna chiave della stanza, solo un gettone di legno liscio da appendere accanto alla porta, e la tranquilla assicurazione che nessuno lo scambierà.",
+		"al posto della chiave riceve un piccolo segno di legno, l'intaglio smussato da altre mani, e si sente dire, con gentilezza, che basterà.",
+		"passa il pollice sull'intaglio del gettone della stanza e si chiede quanti viaggiatori, prima, abbiano fatto lo stesso piccolo gesto.",
+	},
+	["dar.npc_meet.w27.meet.016"] = {
+		"Chi tiene la locanda mi chiede quali ore tengo, di veglia o di sonno, perché la stanza resti quieta per quelle. Nessuno me l'aveva mai chiesto.",
+		"Non quanto pagherò né quanto resterò: in che ore dormo. La casa starà ferma intorno a quelle, mi promettono.",
+		"Mi hanno chiesto quando dormo, non da dove vengo. La domanda è stata come vedersi porgere una coperta.",
+	},
+	["dar.npc_meet.w27.meet.017"] = {
+		"Una stanza, grazie. Se qualcuno chiede di me, sto riposando, non mi sto nascondendo.",
+		"La stanza è lontana? Le mie gambe hanno cominciato a dire la loro.",
+		"Quella più tranquilla. Ho parlato abbastanza per un po'; vorrei stare da qualche parte che non risponda.",
+	},
+	["dar.npc_meet.w27.meet.018"] = {
+		"Il libro degli ospiti è scritto in così tante mani e alfabeti che il mio nome, quando lo aggiungo, sembra quasi rispettabile.",
+		"Rune naniche, lo stampatello ordinato di uno gnomo, lo scarabocchio frettoloso di un umano, e pagine di darnassiano fluente. Il mio segno si confonde tra gli altri, ed è tutto ciò che chiedo.",
+	},
+	["dar.npc_meet.w27.meet.019"] = {
+		"aspetta che chi tiene la locanda finisca di sistemare un cuscino per un ospite non ancora arrivato, atteso, si capisce, da un bel pezzo.",
+		"resta al banco mentre una sedia accanto al muro viene girata un poco verso la sala, pronta per qualcuno in ritardo, un ritardo già perdonato in anticipo.",
+	},
+	["dar.npc_meet.w27.meet.020"] = {
+		"La lezione si è fermata proprio dove pensavo che cominciasse. Per ora basta, mi hanno detto. Da allora rigiro in testa che cosa volesse dire quel basta.",
+		"Tre parole, una dimostrazione, e il congedo. Speravo in un'ora di insegnamento e me ne vado con un enigma grande quanto un seme.",
+		"Una lezione breve, quasi brusca: una cosa mostrata, una detta, e un cenno verso il sentiero. Sospetto che il resto debba succedere là fuori, senza nessuno a guardare.",
+	},
+	["dar.npc_meet.w27.meet.021"] = {
+		"si sente chiedere di raccontare l'ultima cosa andata storta là fuori, e vede che chi insegna la ascolta con più attenzione di tutto ciò che ha fatto bene.",
+		"comincia a elencare ciò che sa fare, ma una mano alzata interrompe l'elenco: a chi insegna interessano gli sbagli, in ordine, con i dettagli.",
+		"racconta un errore recente, un po' in imbarazzo, e finalmente riceve tutta l'attenzione di chi insegna.",
+	},
+	["dar.npc_meet.w27.meet.022"] = {
+		"Dimmi prima cosa sbaglio. Me lo ricorderò più a lungo dei complimenti.",
+		"Non andarci piano per riguardo a me. Posso farmi qualche livido e ascoltare lo stesso.",
+	},
+	["dar.npc_meet.w27.meet.023"] = {
+		"Chi insegna si appoggia un poco più su un lato: una vecchia ferita portata con la disinvoltura di un mantello. Qualunque cosa l'abbia causata, la sua lezione è stata tenuta a mente.",
+		"C'è una rigidità in una spalla che chi insegna non nomina mai e non lascia mai rallentare la dimostrazione. Imparo tanto da come la aggira quanto dalla lezione.",
+	},
+	["dar.npc_meet.w27.meet.024"] = {
+		"chiede quanto ci vorrà prima che venga facile, e in risposta riceve un'alzata di spalle così aggraziata che vale quasi come un consiglio.",
+		"vuole sapere quando potrà passare al passo successivo e riceve un piccolo, elegante sollevarsi di una spalla, che non risolve nulla e, chissà come, tutto.",
+	},
+	["dar.npc_meet.w27.meet.025"] = {
+		"allunga la mano verso un paio di guanti e se ne ritrova in mano un altro, porto con garbo, di una misura a cui non aveva pensato.",
+		"sceglie una cinghia e si vede offrire con discrezione una più corta, misurata a occhio sulla sua spalla, che calza alla perfezione.",
+		"chiede la borsa più grande e si vede mostrare la più piccola, con un cenno del capo che dice: ci starà tutto quello che porti davvero.",
+	},
+	["dar.npc_meet.w27.meet.026"] = {
+		"Mi hanno chiesto cosa ne volessi fare, prima di concludere. Ho risposto onestamente e me l'hanno venduto con un'aria di lieve sollievo.",
+		"Chi vende voleva sapere a cosa mi servisse. A quanto pare ho superato l'esame: le monete sono state prese e la merce consegnata come a qualcuno di cui si sono controllate le referenze.",
+	},
+	["dar.npc_meet.w27.meet.027"] = {
+		"No, non dirmi da dove viene. Mi sentirei solo peggio quando lo perdo.",
+		"Posso averlo senza la storia? Ho fretta, per quel che vale la fretta in questa città.",
+	},
+	["dar.npc_meet.w27.meet.028"] = {
+		"A questa bancarella non si scrive niente. Ogni vendita finisce nella memoria di chi vende, e non dubito un istante che ci resti.",
+		"Niente conti, niente ricevute, niente lavagnette. Al loro posto resto nella memoria, insieme a quello che ho comprato, e lo trovo più vincolante di qualunque firma.",
+	},
+	["dar.npc_meet.w27.meet.029"] = {
+		"fa un cenno a una Sentinella che controlla la fibbia dello stivale soltanto al tatto, senza mai abbassare gli occhi dal sentiero.",
+		"osserva una Sentinella riannodarsi un laccio allentato al polso senza guardare, come se le sue mani facessero un turno di guardia per conto loro.",
+		"passa accanto a una Sentinella che stringe una cinghia sulla spalla, le dita occupate e lo sguardo fermo davanti a sé, e in qualche modo resta l'unica cosa che lei sta guardando.",
+	},
+	["dar.npc_meet.w27.meet.030"] = {
+		"Due Sentinelle allo stesso posto, una più anziana e una più giovane. La giovane sorveglia il sentiero; l'anziana sorveglia la giovane. Forse sono la cosa meno osservata nei dintorni.",
+		"Una Sentinella sta istruendo l'altra senza una parola che io possa sentire: uno sguardo, un cenno del mento, una correzione. Per quella lezione sono solo parte del paesaggio.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.001"] = {
+		"Buon cammino. Se i sentieri ti ingannano, fermati e una Sentinella ti troverà: è più rapido del contrario.",
+		"Prosegui pure. Se perdi la strada, aspetta dove sei. Una di noi arriva sempre.",
+		"Vai pure. E grazie di aver chiesto prima: non immagini quanto pochi lo facciano.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.002"] = {
+		"Che la tua strada sia quieta e i tuoi ritorni molti.",
+		"Esci sotto i rami, e sotto i rami ritorna.",
+		"La pace ti accompagni. Non tutta: lasciane un po' alla città.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.003"] = {
+		"Attenzione alla luce del portale. C'è chi lo attraversa voltandosi a salutarmi, e laggiù gli ippogrifi se la ridono.",
+		"Guarda dove metti i piedi sui ponti. Il muschio è più bello che gentile.",
+		"Va' per la tua strada. Farò finta di non averti visto sbagliare la prima svolta.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.004"] = {
+		"Se sei in viaggio per il continente, Darkshore non è più quella di un tempo. Resta sulla strada e tieni gli occhi aperti.",
+		"Se la tua strada passa per Ashenvale, fa' un cenno alle mie sorelle là. Ne ricevono pochi.",
+		"Quando la barca ti porta ad Auberdine, fa' attenzione fuori dal villaggio. I furbolg di laggiù non sono più loro.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.005"] = {
+		"Vai. Io sarò qui. Sono quasi sempre qui.",
+		"Alla prossima. Questo posto non si sposta, e io nemmeno.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.006"] = {
+		"Va' sereno nel cammino. Il nostro patto regge finché reggono quelli che ne fanno parte.",
+		"Stammi bene. L'Alleanza resta una parola finché qualcuno non la percorre, e tu la stai percorrendo.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.001"] = {
+		"La banca è sulla Tradesmen's Terrace, accanto alla casa d'aste. Cerca la folla che finge di non avere fretta.",
+		"Monete e offerte abitano entrambe sulla Tradesmen's Terrace. Va' là e segui chi porta più roba di quanta ne avesse all'arrivo.",
+		"Sulla Tradesmen's Terrace trovi la banca, i banditori e i mercanti. Quando senti contrattare con grande cortesia, ci sei.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.002"] = {
+		"La locanda è sulla Craftsmen's Terrace, tra sarti e conciatori. Sentirai l'odore del cuoio prima di vedere la porta.",
+		"Craftsmen's Terrace: filo, pelli, erbe e pozioni, e la locanda lì in mezzo. Chi è stanco la trova senza indicazioni.",
+		"Per un letto, la Craftsmen's Terrace. Per qualunque cosa cucita, conciata o distillata, sempre la Craftsmen's Terrace. È un posto affollato.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.003"] = {
+		"I druidi stanno al Cenarion Enclave. Cammina verso il verde e continua finché il sentiero è più radice che pietra.",
+		"Il Cenarion Enclave, per i druidi. In cima siede l'arcidruido Staghelm; i suoi allievi occupano il resto.",
+		"Se cerchi un druido, l'Enclave. Se è un druido a cercare te, posso fare ben poco.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.004"] = {
+		"Il Temple of the Moon è la grande sala con la fontana all'interno. Le sacerdotesse ti troveranno prima che tu trovi loro.",
+		"Il Temple of the Moon, oltre i giardini. Vacci con discrezione: perfino io abbasso la voce sulla sua soglia.",
+		"Sacerdoti e sacerdotesse: il Temple of the Moon. I Temple Gardens tutt'intorno sono fatti per passeggiare, non per tagliare la strada.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.005"] = {
+		"Guerrieri, cacciatori e ladri si addestrano sulla Warrior's Terrace. Ascolta le corde degli archi, e le mie sorelle che correggono una postura.",
+		"La Warrior's Terrace. Quando senti qualcuno a cui dicono di riprovare da capo, ci sei quasi.",
+		"Per i mestieri delle armi, la Warrior's Terrace. Anche i cacciatori: li riconosci dalle bestie che aspettano fuori.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.006"] = {
+		"In città non ci sono ippogrifi. Prendi il portale per Rut'theran Village: chi se ne occupa li tiene vicino alla riva.",
+		"Volare? Non da quassù. Il portale ti porta a Rut'theran, ai piedi dell'albero, e lì aspettano gli ippogrifi.",
+		"La barca e gli ippogrifi stanno entrambi di sotto, a Rut'theran Village. Il portale è la via rapida per scendere, e l'unica sensata.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.007"] = {
+		"Ogni terrazza ha il suo mestiere. Dimmi il tuo, e ti indico la direzione giusta.",
+		"Dimmi cosa cerchi, non dove credi che sia. La città è più gentile con il primo tipo di domanda.",
+	},
+	["dar.npcd_guard_open.w27.gopen.001"] = {
+		"Chiedi quello che ti serve. In questo turno ho risposto a domande più strane di qualunque tua.",
+		"La tua domanda è già arrivata a metà strada. Lascia che arrivi il resto.",
+		"Sì? Tenevo d'occhio il ponte, non te.",
+	},
+	["dar.npcd_guard_open.w27.gopen.002"] = {
+		"Non badare alla gatta. Decide sugli sconosciuti prima di me, e sbaglia di rado.",
+		"La mia tigre ti ha già squadrato da capo a piedi. Esame superato. Ora tocca a me.",
+		"Se la gatta ti sbadiglia in faccia, prendilo come un complimento. I denti li tiene per chi non le piace.",
+	},
+	["dar.npcd_guard_open.w27.gopen.003"] = {
+		"Pace a te, chiunque tu sia. A prima vista non sempre capisco chi ho davanti: per questo esiste la seconda occhiata.",
+		"Ti do il benvenuto sotto i rami. Di' cosa ti serve, e la guardia ascolterà.",
+		"Cammina in pace. Se non ne porti con te, la guardia te ne presterà un po', finché resti.",
+	},
+	["dar.npcd_guard_open.w27.gopen.004"] = {
+		"Metà della guardia è in Ashenvale, quindi ti tocco io. Cercherò di valere per due.",
+		"Quasi tutte le mie sorelle sono sul fronte di Ashenvale. Noi rimaste rispondiamo al doppio delle domande. Coraggio, chiedi.",
+		"I Warsong tengono occupate le mie sorelle in Ashenvale. Quassù è più calmo, e anche la calma va sorvegliata.",
+	},
+	["dar.npcd_guard_open.w27.gopen.005"] = {
+		"Perdonami se parlo piano. Sto a questo posto da così tanto che le parole arrivano dopo lo sguardo.",
+		"Sei la prima persona che mi rivolge la parola da un pezzo. Avevo quasi dimenticato il suono delle mie risposte.",
+		"Mm? Sì. Contavo i ponti a mente. Vecchia abitudine. Chiedi.",
+	},
+	["dar.npcd_guard_open.w27.gopen.006"] = {
+		"Indovino: una terrazza, e la città ti ha già fatto perdere la bussola. Succede a tutti.",
+		"Hai perso la strada? Nessuna vergogna. Cammino su questi sentieri da anni, e alla banca ci arrivo ancora per la via più lunga.",
+		"Se cerchi l'uscita, sei la quarta persona in questo turno. Il portale sa aspettare. Anch'io.",
+	},
+	["dar.npcd_guard_open.w27.gopen.007"] = {
+		"Qualcuno dell'Alleanza. Bene. Per noi il patto è giovane, e ogni volto amico lo fa invecchiare un po'.",
+		"Salute a chi sta con l'Alleanza. Siamo arrivati tardi a quella tavola, ma per restarci.",
+		"Gente dell'Alleanza? Allora la città è aperta per te. Non abbiamo dimenticato chi venne a Hyjal.",
+	},
+	["dar.npcd_guard_open.w27.gopen.008"] = {
+		"Elune veglia sul Temple of the Moon; noi sui sentieri che ci portano. Quale dei due cerchi?",
+		"Le sacerdotesse pregano, e noi vegliamo mentre lo fanno. Tra le une e le altre, la città regge. Come posso aiutarti?",
+		"Che la dea vegli sulla tua strada. La nostra è questo ponte, ed è ben sorvegliato. Cosa cerchi?",
+	},
+	["dar.npcd_guard_open.w27.gopen.009"] = {
+		"Parla. Ascolto, anche quando gli occhi guardano altrove.",
+		"Dimmi. La guardia non si ferma per due parole, ma so fare entrambe le cose.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.001"] = {
+		"Buon viaggio. Il letto sarà rifatto prima che tu arrivi in fondo ai gradini.",
+		"Vai pure. Arieggio la stanza, e ti aspetterà come se niente fosse.",
+		"Strade sicure. La coperta che hai lasciato piegata la ripiegherò io: è il mio modo di salutare.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.002"] = {
+		"Prendi un pezzo di pane per la strada. No, insisto: nessuno esce da questa casa a mani vuote.",
+		"Tieni, un po' di frutta secca avvolta in una foglia. Viaggia meglio di quanto credi.",
+		"Prima di andare: una fetta di formaggio. Ovunque finisca la strada, saprà di questo posto.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.003"] = {
+		"Occhio al gradino, uscendo. C'era prima della locanda, e non chiede scusa a nessuno.",
+		"Arrivederci. Se hai dimenticato qualcosa, ormai è mio. Scherzo. Quasi.",
+		"Vai, allora. La civetta terrà il broncio, ma lo tiene a tutti.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.004"] = {
+		"Dormi bene ovunque dormirai. È l'unico augurio vero di chi tiene una locanda.",
+		"Va' piano. Spero che il prossimo tetto sia gentile la metà di quanto ha provato a esserlo questo.",
+		"Se là fuori il mondo è scortese, sai dove la gentilezza tiene una stanza libera.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.005"] = {
+		"Torna quando la città te lo permette. Alla fine, lo permette quasi a tutti.",
+		"La sedia vicino alla porta sentirà la tua mancanza. Ci si siedono in pochi, davvero.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.006"] = {
+		"Va' in pace, ospite di questa casa. L'accoglienza non se ne va quando te ne vai tu.",
+		"La casa ti ringrazia di averne rispettato la quiete. Cammina bene, e cammina fin qui.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.001"] = {
+		"Uno gnomo ha chiesto la strada a tre Sentinelle e ha avuto tre risposte gentilissime. L'hanno trovato addormentato in un'aiuola dei Temple Gardens, felice come non mai.",
+		"È passato uno gnomo convinto che la città nasconda apposta le sue botteghe. Gli ho detto che semplicemente facciamo meno rumore.",
+		"Un povero gnomo ha girato ogni terrazza due volte in cerca di una forgia. I druidi gli hanno offerto un tè e una predica.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.002"] = {
+		"Uno dei druidi dell'Enclave è entrato per sbaglio in forma d'orso, si è seduto, ed è tornato se stesso solo all'arrivo della zuppa.",
+		"I druidi dell'Enclave sono nervosi, ultimamente. Qualcosa che riguarda l'albero, dicono, e non aggiungono altro a chi non è dei loro.",
+		"Dall'Enclave si dice che l'arcidruido voglia più allievi. Dagli allievi si dice che vorrebbero dormire di più.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.003"] = {
+		"Una pattuglia di Sentinelle è tornata da Ashenvale con i gatti sfiniti e poche parole. Laggiù le cose non migliorano.",
+		"Le Sentinelle rientrate dal fronte hanno mangiato in silenzio e se ne sono andate presto. Quando non parlano, le notizie sono brutte.",
+		"Dicono che i Warsong taglino ogni mese un po' più vicino ad Astranaar. Qui nessuno lo dice ad alta voce.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.004"] = {
+		"La barca da Auberdine è arrivata in ritardo due volte questa settimana. I marinai danno la colpa alle correnti, i passeggeri ai marinai.",
+		"Chi scende dalla barca di Darkshore racconta che i furbolg laggiù sono diventati strani e rabbiosi. Nessuno sa dirmi perché.",
+		"Un pescatore di Auberdine giura che durante la traversata qualcosa di enorme è salito sotto la barca. Tutta la sua tavolata giura che era il vino.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.005"] = {
+		"Le sacerdotesse hanno ordinato vesti nuove per un rito al Temple of the Moon. I sarti della terrazza non dormono come si deve da giorni.",
+		"Il filo d'argento va a ruba. Qualcosa che riguarda il Temple of the Moon, dicono, e a chi tiene una locanda nessuno spiega cosa.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.006"] = {
+		"I banditori hanno litigato a gran voce. Be', hanno avuto una conversazione decisa. Qui vale come urlare.",
+		"Due mercanti della Tradesmen's Terrace si rilanciano da giorni la stessa pezza di stoffa. A nessuno dei due serve.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.001"] = {
+		"Se vuoi che la tua pietra del ritorno ti riporti a questa locanda, dillo pure. È un posto morbido dove atterrare.",
+		"Tanti viaggiatori legano la pietra a questa casa. Le stanze sono così tranquille che nessuno se ne pente.",
+		"Lego qui la tua pietra del ritorno? Ovunque tu vada, ritroverai lo stesso soffitto silenzioso.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.002"] = {
+		"Se cerchi birra, resterai a bocca asciutta, e capita spesso. Serviamo succo, vino e delle scuse.",
+		"I nani chiedono birra scura ogni volta. Io verso succo di bacche di luna, e loro lo bevono brontolando fino all'ultima goccia.",
+		"C'è il vino e c'è il succo. Una volta uno gnomo mi chiese cos'altro. Risposi: pazienza.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.003"] = {
+		"Siediti prima di dire qualunque cosa. Qualunque cosa sia, può aspettare, e io pure.",
+		"Mi dirai cosa ti serve quando le spalle ti saranno scese. In questa stanza non corre nessuno.",
+		"Prima posa lo zaino. Gli zaini parlano sopra le persone, e io preferisco sentire te.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.004"] = {
+		"La stanza di sopra ha la vista migliore e una civetta residente. C'era prima lei, quindi le travi sono sue.",
+		"Di sopra è più tranquillo, a parte la civetta, che ha le sue opinioni.",
+		"Stanze? Di due tipi: quelle con una civetta fuori dalla finestra e quelle in cui la civetta entra a farti visita.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.005"] = {
+		"C'è pane caldo, formaggio morbido e frutta raccolta su questo lato dell'albero. Siediti, ti porto un po' di tutto.",
+		"Fame? Il formaggio è di qui e ha carattere, il pane è semplice e onesto. Vanno d'accordo litigando.",
+		"Frutta, pane e una fetta di formaggio erborinato. Cibo semplice, fatto da gente che non ha mai avuto fretta.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.006"] = {
+		"Che questa tavola ti accolga. In questa casa si contano gli ospiti prima delle monete.",
+		"Un ospite sulla soglia è un dono per la casa. Entra, e lascia che sia io a dirlo.",
+		"Entra. La casa è fatta per gli ospiti; vuota, è solo una fila di stanze.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.007"] = {
+		"Quel picchiettare che senti sono i conciatori della terrazza. Smettono quando finiscono le pelli, cioè mai.",
+		"Non badare all'odore che arriva dai conciatori. Dopo la prima tazza sembra quasi accogliente.",
+		"La stanza sa un po' di erbe? Prenditela con gli alchimisti qui fuori. Gli ospiti si lamentano di rado: quasi tutti ci dormono meglio.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.008"] = {
+		"Agli amici dell'Alleanza spetta l'angolo vicino alla finestra. È un piccolo privilegio, ma sono io a concederlo.",
+		"Per chi sta con noi nell'Alleanza, la prima tazza la offre la casa. Non chiedermi perché la seconda no.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.009"] = {
+		"Volto noto o no, entra pure. Vedo passare tanti viaggiatori che ho smesso di indovinare.",
+		"Una stanza, un pasto, o solo una sedia lontano dal viavai? Posso offrirti tutte e tre le cose.",
+		"Togli pure le scarpe, se vuoi. Il pavimento è di legno tiepido, e i piedi nudi gli piacciono.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.001"] = {
+		"Ungi il cuoio prima che si secchi, e ti perdonerà qualunque cosa.",
+		"Tienilo lontano dalla salsedine, e lui terrà a te.",
+		"Abbine cura e lui farà lo stesso con te. Le cose sono semplici, in questo.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.002"] = {
+		"Torna quando si sarà consumato. O quando lo avrai perso, che capita più spesso.",
+		"Se qualcuno ti chiede dove l'hai comprato, indica. Non descrivere: indica.",
+		"Vai pure. Saluta da parte mia la casa d'aste. Capiranno.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.003"] = {
+		"Sentieri sicuri. Mi piace pensare che qualcosa di mio venga ovunque vai tu.",
+		"È una bella sensazione sapere che quello che ho fatto se ne va in giro per il mondo.",
+		"Buona strada. Qualunque cosa succeda là fuori, qui è stato fatto bene.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.004"] = {
+		"Grazie di aver scelto con calma. Rende il congedo più facile a tutti e due.",
+		"Attenzione al portale. Dalle borse cade sempre qualcosa a chi lo attraversa guardandosi indietro.",
+		"Questo banco sarà qui. È in piedi da più tempo del ponte che ha davanti.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.005"] = {
+		"Che ti serva bene, e che tu non debba mai riportarlo.",
+		"Quello che vendo è fatto per essere usato, non per stare da parte. Usalo senza riguardi.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.006"] = {
+		"Pace sulla tua strada. Che quello che porti pesi meno di quanto ti risparmia.",
+		"Stammi bene. Se mai incontri le mani che l'hanno fatto, ringraziale: sono quasi sempre le mie.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.001"] = {
+		"La seta si trova facilmente, il cuoio no. I Warsong in Ashenvale fanno scappare la selvaggina, e i sarti se la godono.",
+		"I raccoglitori di erbe dicono che le radure di Darkshore stanno inacidendo. I miei scaffali se ne sono accorti prima di loro.",
+		"L'altro giorno qualcuno ha comprato tutte le fiale vuote della terrazza. Gli alchimisti fingono di non essere curiosi.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.002"] = {
+		"È passato un nano in cerca di un piccone, e non voleva credere che in cima a un albero si scavi ben poco.",
+		"I mercanti umani che scendono dalla barca vogliono tutto a casse. Noi alle casse non siamo abituati.",
+		"Uno gnomo ha provato a vendermi un congegno che smista le monete. Gli ho detto che le mie mani lo fanno già, e non esplodono mai.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.003"] = {
+		"I banditori si lamentano che la sala sia troppo silenziosa per un'asta come si deve. Troppo silenziosa. In questa città. Pensa un po'.",
+		"Qualcuno ha lasciato un'intera pezza di stoffa su un ponte, e due Sentinelle l'hanno sorvegliata finché il padrone non è tornato a prenderla.",
+		"Due alchimisti della Craftsmen's Terrace non si parlano. I loro banchi sono uno di fronte all'altro. C'è una gran tensione.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.004"] = {
+		"I fabbricanti di frecce non stanno dietro alle richieste. Ogni Sentinella diretta in Ashenvale vuole la faretra piena, e una di scorta.",
+		"Si parla di aggiungere traversate alla barca. Si parla sempre di aggiungere traversate alla barca.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.005"] = {
+		"Il succo di bacche di luna va a ruba. Un gruppo di nani ha scoperto che dopotutto gli piace, e non l'ha detto a nessuno.",
+		"Un mercante di Stormwind è venuto a chiedere se vendiamo legname. In cima a un albero. L'ho mandato dai druidi a prendersi una predica.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.001"] = {
+		"Tocca quello che vuoi. Se non ti sta bene in mano, non è tuo, qualunque cosa costi.",
+		"Prendi in mano, soppesa. Una cosa scelta solo con gli occhi è scelta a metà.",
+		"Tienila un po' prima di decidere. Il buon lavoro si scalda nella mano che gli è destinata.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.002"] = {
+		"Sì, tengo questo banco da molto tempo. No, non ricordo l'ultimo sconto che ho fatto.",
+		"Qui non sentirai gridare. Se vuoi che qualcuno ti urli dei prezzi, c'è sempre la casa d'aste.",
+		"Ah, qualcuno che si ferma. Quasi tutti passano ammirando il banco e poi comprano alla casa d'aste.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.003"] = {
+		"Arrivi al momento giusto. Poco fa è salita merce nuova da Rut'theran, e sa ancora di mare.",
+		"Appena scesa dalla barca: un po' di roba dal continente, e un po' che il continente rivorrebbe indietro.",
+		"Parte di questa roba ha attraversato da Darkshore con l'ultima barca. Il resto non ha mai lasciato l'albero.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.004"] = {
+		"Metà di quello che vedi l'ho fatto con le mie mani. L'altra metà l'ho scelto, che è quasi altrettanto personale.",
+		"Fa' con comodo. Preferisco vendere bene una cosa sola che male cinque.",
+		"Se qui non c'è niente che faccia per te, dimmelo. Me lo ricorderò, e la prossima volta forse ci sarà.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.005"] = {
+		"Non badare al fuoco fatuo che fluttua sul banco. Gli piacciono i colori delle stoffe, e non compra mai.",
+		"Il fuoco fatuo vicino al tendone è innocuo. Va verso la cosa più luminosa, che di solito è la seta.",
+		"Quella lucina continua a venire al mio banco. Ho smesso di scacciarla: fa bene agli affari.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.006"] = {
+		"Ti do il benvenuto al mio banco. Quello che si vende qui è fatto per durare più delle mani che l'hanno fatto.",
+		"Salute a te. Tutto qui è stato fatto con tempo e cura, e con entrambi lo vendo.",
+		"Pace alla tua borsa e al tuo cammino. Guarda, e scegli con attenzione.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.007"] = {
+		"Qualcuno dell'Alleanza. Bene. Le monete degli alleati valgono uguale, ma prenderle è più piacevole.",
+		"Per gli amici dell'Alleanza, lo scaffale buono. Non costa meno, sia chiaro: è solo migliore.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.008"] = {
+		"Cosa ti serve? Qualcosa per la strada, qualcosa per le mani, o qualcosa solo da guardare?",
+		"Dimmi il bisogno e io trovo l'oggetto. È tutto il mio mestiere.",
+		"Di' cosa cerchi. Se non ce l'ho, ti dico chi ce l'ha: quassù non c'è niente di male.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.009"] = {
+		"Ogni visitatore vuole qualcosa di intagliato, qualcosa di verde o qualcosa che brilla. Due su tre li ho.",
+		"Se brilla, non è roba mia: chiedi alle sacerdotesse. Se è intagliato o tessuto, sei al banco giusto.",
+		"Vendo cose che durano. Se vuoi qualcosa che si rompa in una settimana, la barca parte da Rut'theran.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.001"] = {
+		"Stoffa tessuta sulla Craftsmen's Terrace, filo in più sfumature di blu e di viola di quante tu sappia nominarne, e pazienza in ogni cucitura.",
+		"Lino per la strada, seta per quando la strada è finita, e lana per la traversata.",
+		"Pezze di stoffa, rocchetti di filo, e borse che tengono la forma dopo anni in cui ci si è seduti sopra.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.002"] = {
+		"Erbe secche, fiale vuote, e qualche preparato già pronto, fatto da chi sa quello che fa.",
+		"Foglie per le tisane, radici per gli impacchi, e qualche polvere che ti chiederei di tenere lontana dagli occhi.",
+		"Per chi prepara da sé: fiale, boccette, ed erbe raccolte nelle radure di Teldrassil.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.003"] = {
+		"Frutta, pane, formaggio saporito e succo. Cibo semplice che non va a male prima del prossimo villaggio.",
+		"Qualcosa da mangiare in viaggio: frutta secca, pane da strada, formaggio avvolto nelle foglie.",
+		"Provviste per il viaggio. Niente di raffinato: è fatto per essere mangiato con la stanchezza addosso, in piedi.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.004"] = {
+		"Corde che non si sfilacciano con l'umido, faretre che non scricchiolano, e frecce a fasci.",
+		"Per i cacciatori: corde, faretre e aste impennate. Per tutti gli altri: le stesse cose, se c'è curiosità.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.005"] = {
+		"Articoli di cuoio: cinture, borse, guanti, e cinghie per tutto ciò che va legato.",
+		"Borse, soprattutto. Chiunque giri per questa città finisce per portare più roba del previsto.",
+	},
+	["dar.npcd_trainer_open.w27.topen.001"] = {
+		"Mostrami quello che sai già. Poi vedremo cosa vale la pena aggiungere.",
+		"Comincia da quello che sai fare senza pensarci. Ogni lezione parte da lì.",
+		"Prima di insegnarti qualunque cosa, lascia che guardi le tue mani al lavoro. Mi dicono più di quanto dirai tu.",
+	},
+	["dar.npcd_trainer_open.w27.topen.002"] = {
+		"Parte di quello che insegno è più antico di questo albero. Maneggialo con delicatezza.",
+		"L'ho imparato da chi l'aveva imparato prima della Frattura. È cambiato pochissimo, e non si lascia mettere fretta.",
+		"Qui non ci sono scorciatoie. Abbiamo avuto moltissimo tempo per cercarne una.",
+	},
+	["dar.npcd_trainer_open.w27.topen.003"] = {
+		"Ah, qualcuno che vuole imparare. Hai quell'aria: metà entusiasmo, metà speranza che io ci vada piano.",
+		"Mi dicono che insegno con la mano pesante. Me lo dicono soprattutto quelli che hanno imparato.",
+		"Siediti, o resta in piedi. Tanto la seconda la farai spesso.",
+	},
+	["dar.npcd_trainer_open.w27.topen.004"] = {
+		"Hai scelto di imparare con le tue gambe. È la parte difficile; il resto è solo lavoro.",
+		"Chi viene da me a chiedere una lezione è più coraggioso di quanto creda. Allora, vediamo.",
+	},
+	["dar.npcd_trainer_open.w27.topen.005"] = {
+		"Quando vuoi, si parte. Qui non c'è nessuna campana: si comincia quando smetti di agitarti.",
+		"Dimmi cosa senti che ti manca. Poi ti dirò cosa ti manca davvero.",
+	},
+	["dar.pray.w27.pray.001"] = {
+		"Madre del sentiero d'argento, Elune: tieni saldi i miei passi su queste terrazze e oltre.",
+		"Dea della mia gente, Elune, veglia su chi monta la guardia in Ashenvale, e un poco anche su di me.",
+		"Ascoltami, Elune, come la mia gente ti chiede da secoli: proteggi questo giovane albero, e chi ci vive.",
+	},
+	["dar.pray.w27.pray.002"] = {
+		"Dea, ora conto gli anni, come non avevo mai dovuto fare. Fa' che io li spenda bene sotto il tuo sguardo, Elune.",
+		"La mia gente ha rinunciato all'eternità a Hyjal. Elune, aiutami a usare con grazia gli anni che restano.",
+		"Da Hyjal in poi i miei anni hanno una fine. Proteggimi, Elune, dallo sprecarne anche uno solo.",
+	},
+	["dar.pray.w27.pray.003"] = {
+		"Grande albero sotto queste terrazze, resisti. Molti dormono tra i tuoi rami e non hanno altro posto.",
+		"Radici di sotto, rami di sopra: tenete al sicuro chi sta in mezzo, per un altro giro dell'anno.",
+		"Qualunque cosa viva in quest'albero e ascolti: cresci piano, cresci bene, e porta la città con delicatezza.",
+	},
+	["dar.pray.w27.pray.004"] = {
+		"Chiunque ascolti: se davvero quest'albero è cresciuto senza le antiche benedizioni, come mormorano alcuni druidi, abbia la mia. È piccola, ma data di cuore.",
+		"C'è chi dice che Teldrassil sia stato piantato senza una benedizione. Chiunque mi senta: gli do la mia, per quel che vale.",
+		"Se all'albero manca una benedizione, come dice chi è inquieto, allora tu che mi ascolti: conta anche questa.",
+	},
+	["dar.pray.w27.pray.005"] = {
+		"Acqua di questa città, che non ha mai fretta: portati via la polvere della strada, e quello che c'è sotto.",
+		"Ruscelli che attraversate ogni terrazza: prendete con voi un po' del mio peso, passando.",
+		"Acqua quieta, non ho niente da offrire se non la richiesta: fa' che io vada con la tua stessa calma.",
+	},
+	["dar.pray.w27.pray.006"] = {
+		"Chiunque ascolti le preghiere in questa città: sta' con chi combatte in Ashenvale, e con gli alberi che non possono farsi da parte.",
+		"Spiriti delle antiche foreste, se qualcuno di voi è salito fin quassù: proteggete le Sentinelle in Ashenvale, e i boschi che difendono.",
+		"Che in Ashenvale cadano meno alberi, qualunque cosa mi ascolti, e meno di quelli che stanno tra loro.",
+	},
+	["dar.pray.w27.pray.007"] = {
+		"Lampade che qui ardete senza che nessuno ve lo chieda: restate accese per chi è ancora in cammino.",
+		"Piccole luci lungo i sentieri, continuate. Qualcuno, lontano, sta tornando a casa ricordandovi.",
+	},
+	["dar.reputation_change.w27.standing.001"] = {
+		"Una buona parola su di me, chissà da dove. Sotto tutta questa pazienza sembra una cosa piccola e svelta, e me la godo in fretta, prima che venga ridimensionata.",
+		"Il mio nome è salito di un gradino nella stima di qualcuno. In una città dove la stima cresce come la corteccia, piano e ad anelli, un guadagno rapido lo prendo dove lo trovo.",
+		"L'opinione che qualcuno ha di me è migliorata. Qui nessuno si affretterà a farmelo notare, e mi sta bene così.",
+	},
+	["dar.reputation_change.w27.standing.002"] = {
+		"L'avete sentito anche voi? No? Qualcuno, in qualche angolo del mondo, ha appena cominciato a volermi bene.",
+		"Ora godo di più stima. Vi prego, non congratulatevi tutti insieme.",
+		"Buone notizie sul mio nome. Festeggerei, ma questa non mi pare una città da grida di gioia.",
+	},
+	["dar.reputation_change.w27.standing.003"] = {
+		"La mia reputazione è scivolata da qualche parte. In una città dove un rancore può sopravvivere a un regno, spero proprio che non sia qui.",
+		"Qualcuno mi stima meno. Guardo i passanti come se uno di loro potesse saperlo. Nessuno lo sa, o nessuno lo mostra, che qui è la stessa cosa.",
+		"Un nome un po' consumato. Tra gente che conserva le proprie opinioni per secoli, preferisco non chiedere dove.",
+	},
+	["dar.reputation_change.w27.standing.004"] = {
+		"si ferma sul sentiero come se qualcuno avesse pronunciato il suo nome da lontano, non trova nessuno e conserva solo la sensazione che se ne sia parlato bene.",
+		"resta un attimo immobile tra due bancarelle, in ascolto di niente in particolare, con l'aria vaga di chi è appena stato lodato in un'altra stanza.",
+	},
+	["dar.reputation_change.w27.standing.005"] = {
+		"prosegue con lo sguardo un filo più basso, come dopo una scusa che non è stata accettata.",
+		"cede il passo su un ponte stretto con più cortesia del solito, come per saldare un debito di cui qui nessuno sa niente.",
+	},
+	["dar.thanks.w27.thank.001"] = {
+		"Tieni, prendi questo fiore in cambio. Crescono su ogni gradino, quindi è un regalo modesto. Grazie.",
+		"Ti regalerei un fiore, ma la città te ne ha già regalati a migliaia. Grazie lo stesso.",
+		"Se sapessi quali fiori significano gratitudine a Darnassus, te ne coglierei uno.",
+	},
+	["dar.thanks.w27.thank.002"] = {
+		"Sono in debito con te. A Darnassus, mi pare di capire, i debiti si ricordano per secoli. Io cercherò di fare prima.",
+		"Considerami in debito. I kaldorei tengono questi conti per un'era intera: io salderò il mio più in fretta.",
+		"Ti sono davvero {g:grato|grata}, e in questa città è un impegno a lungo termine.",
+	},
+	["dar.thanks.w27.thank.003"] = {
+		"Grazie. Un gesto delicato come tutto il resto a Darnassus.",
+		"L'hai fatto con tanta delicatezza che quasi non me ne accorgevo. Grazie: questa città ti si addice.",
+		"Gentile, e senza una parola di troppo. Te ne sono {g:grato|grata}.",
+	},
+	["dar.thanks.w27.thank.004"] = {
+		"Con questo superi le fontane nella classifica delle mie cose preferite della città. Grazie.",
+		"Grazie. Adesso stai sopra le fontane e appena sotto il succo di bacche lunari.",
+		"Grazie! Hai scavalcato le cascate: sei la cosa migliore che ho trovato su queste terrazze.",
+	},
+	["dar.thanks.w27.thank.005"] = {
+		"Grazie. I druidi dicono che una gentilezza piantata su Teldrassil mette radici. Guarda crescere la tua.",
+		"Ti ringrazio. Una volta un druido mi ha detto che quassù la gentilezza attecchisce più in fretta che altrove. Adesso ci credo.",
+		"Grazie. In questa città la gentilezza cresce in fretta, o almeno così sostengono i druidi. Annaffierò la tua.",
+	},
+	["dar.thanks.w27.thank.006"] = {
+		"Detto piano, come tutto a Darnassus, ma pensato a voce piena. Grazie.",
+		"Grazie. In un'altra città lo direi più forte. Prendilo come se l'avessi gridato.",
+		"Ti ringrazio. Sottovoce, per via del posto, ma ce n'è in abbondanza.",
+	},
+	["dar.thanks.w27.thank.007"] = {
+		"Tra la mia gente la gratitudine deve durare quanto la memoria, e la mia è lunga. Grazie.",
+		"Ti ringrazio, come ringraziano i kaldorei: una volta sola, sottovoce, e per sempre.",
+	},
+	["dar.thanks.w27.thank.008"] = {
+		"Grazie. Inciderei il tuo nome su un albero, ma i druidi non me lo perdonerebbero mai. Lo ricorderò e basta.",
+		"Lo segnerei su un ramo da qualche parte, se avessi voglia di una predica da un druido. Grazie comunque.",
+		"Grazie. In un'altra foresta lo inciderei nella corteccia. In questa mi butterebbero giù dall'albero.",
+	},
+	["dar.thanks.w27.thank.009"] = {
+		"Una città così maestosa fa sentire piccolo chiunque. Tu l'hai appena resa gentile.",
+		"Grazie. Tutta questa bellezza, a volte, è troppa per una persona sola. Mi ha fatto bene.",
+		"Ti sono {g:grato|grata}. Darnassus è bellissima, e la bellezza a volte è solitaria. Adesso un po' meno.",
+	},
+	["dar.thanks.w27.thank.010"] = {
+		"Che ci sia una lampada accesa per te ovunque ti fermi. Grazie.",
+		"Che tu trovi sempre una lampada accesa e una porta aperta: te le sei meritate.",
+		"Ti sono riconoscente. Che ogni sentiero che percorri sia illuminato come questi.",
+	},
+	["dar.thanks.w27.thank.011"] = {
+		"È la cosa più rapida che mi sia successa in tutta la città. Grazie!",
+		"Grazie! Che velocità. Per i kaldorei, praticamente all'istante.",
+		"Che prontezza! Qualcuno, da queste parti, ti accuserà di avere fretta. Grazie.",
+	},
+	["dar.thanks.w27.thank.012"] = {
+		"Grazie. Se mai ti perdi su queste terrazze, cercami: conosco a memoria ogni svolta sbagliata.",
+		"Non ho molto con cui ricambiare, ma posso elencarti ogni svolta sbagliata tra la banca e il tempio. Grazie.",
+		"Grazie. Un giorno ti ripagherò con le indicazioni: la strada lunga, quella sbagliata, tutte quante.",
+	},
+	["dar.thanks.w27.thank.013"] = {
+		"Questa la tengo, schiacciata come una foglia tra le pagine. Grazie.",
+		"Grazie. Finisce tra le pagine, insieme ai fiori di questa città che ho fatto seccare.",
+		"Certi ricordi sono foglie pressate in un libro. Questo lo terrò in testa. Grazie.",
+	},
+	["dar.thanks.w27.thank.014"] = {
+		"In una città costruita da chi ha perso così tanto, la gentilezza sembra un seme piantato. Grazie.",
+		"I kaldorei hanno ricostruito tutto questo partendo da una perdita. Una gentilezza come la tua ci sta bene. Grazie.",
+	},
+	["dar.toast.w27.toast.001"] = {
+		"Su i bicchieri! È succo di bacche lunari: quando ho chiesto qualcosa di più forte, l'oste ha fatto una faccia così delusa...",
+		"Alzateli bene: succo di bacche lunari, il migliore di Kalimdor, e l'unica cosa che l'oste mi ha voluto versare.",
+		"Al succo di bacche lunari! Viola, dolce, e in qualche modo pieno di giudizio nei miei confronti.",
+	},
+	["dar.toast.w27.toast.002"] = {
+		"Ai druidi, che curano un albero grande come una montagna e non si lamentano mai della potatura.",
+		"Un bicchiere per il Cenarion Circle: tengono in crescita l'intera città, una foglia paziente dopo l'altra.",
+		"Bevi con me ai druidi dell'Enclave. L'albero cresce; loro fanno in modo che cresca con garbo.",
+	},
+	["dar.toast.w27.toast.003"] = {
+		"Un bicchiere per le Sentinelle in Ashenvale. Non lo assaggeranno mai, ma qualcuno deve pur bere alla loro salute.",
+		"Alla salute di chi monta la guardia lontano da queste terrazze. Che il turno sia noioso e il ritorno presto.",
+		"Uno per le Sentinelle che tengono la foresta. Alzatelo piano: lo preferirebbero così.",
+	},
+	["dar.toast.w27.toast.004"] = {
+		"A chi è caduto a Hyjal. La mia gente li ricorda uno per uno, e questo bicchiere anche.",
+		"Un bicchiere per Hyjal, e per l'eternità a cui la mia gente ha rinunciato lassù. Ne valeva la pena. Ne valeva.",
+		"Alle antiche foreste e all'antico Pozzo, e a tutti quelli che non sono mai saliti sull'albero con la mia gente.",
+	},
+	["dar.toast.w27.toast.005"] = {
+		"All'Alleanza, dalla pietra di Stormwind ai rami di Darnassus. Che regga.",
+		"Questo è per l'Alleanza, e per le lunghe strade tra le sue città. Che restino tutte aperte.",
+		"In alto i bicchieri per l'Alleanza. Ironforge, Stormwind e Darnassus: lontanissime, e sempre alla stessa tavola.",
+	},
+	["dar.toast.w27.toast.006"] = {
+		"Alla discrezione: quella della città, quella delle Sentinelle e, spero, la tua.",
+		"Alla città più discreta di Kalimdor. Quel che si dice a questo tavolo resta molto, molto in silenzio.",
+		"Un brindisi ai segreti ben tenuti, nell'unica città dove nessuno alza la voce abbastanza da lasciarne scappare uno.",
+	},
+	["dar.toast.w27.toast.007"] = {
+		"Alle ore lente e a nessun posto in cui dover essere. Darnassus è bravissima in entrambe le cose.",
+		"Al non fare niente, come si deve, alla maniera di questa città.",
+	},
+	["dar.travel.w27.stone.001"] = {
+		"Ero a metà di un inchino a qualcuno sul sentiero quando la pietra ha fatto il suo lavoro. Spero che l'altro abbia finito il suo.",
+		"A metà di un saluto, la pietra tira. Dovrò a quel kaldorei il resto di una cortesia, e sospetto che se ne ricorderà.",
+		"Via con un cenno fatto a metà. In una città così attenta alle buone maniere, mi darà fastidio più a lungo del viaggio.",
+	},
+	["dar.travel.w27.stone.002"] = {
+		"lascia che la pietra raccolga il suo bagliore mentre un gufo su un ramo gira tutta la testa per guardare, e sparisce prima che la testa torni al suo posto.",
+		"raccoglie il bagliore della pietra nelle mani a coppa accanto a una bancarella, e chi vende, senza alzare lo sguardo, sposta un cesto lontano dalla luce.",
+		"sparisce dal sentiero con tanta discrezione che l'unico segno è un petalo staccato che si posa piano dove stava un attimo prima.",
+	},
+	["dar.travel.w27.stone.003"] = {
+		"Mi tieni il posto? Non starò via molto.",
+		"Se qualcuno chiede, ero qui un attimo fa.",
+		"Di' agli altri che torno. Se ne accorgeranno appena.",
+	},
+	["dar.travel.w27.stone.004"] = {
+		"La pietra è calda e la città è fresca, e per un istante le tengo entrambe. Poi solo la pietra.",
+		"Un peso tiepido nel palmo, un'aria fresca e verde sul viso, e poi vince il tepore.",
+		"Le dita si chiudono sulla pietra calda e lasciano la ringhiera fresca nello stesso momento. Solo una delle due viene con me.",
+	},
+	["dar.travel.w27.stone.005"] = {
+		"si mette in tasca un baccello raccolto sul sentiero, l'unico pezzo di Darnassus che farà il viaggio.",
+		"infila un ricciolo di corteccia chiara sotto una cinghia mentre la pietra comincia a brillare: un piccolo ricordo, preso senza chiedere.",
+	},
+	["dar.travel.w27.stone.006"] = {
+		"Di tutte le lunghe camminate di questa città, quella per andarsene è l'unica che non dovrò mai fare. Ci pensa la pietra.",
+		"Andarsene è l'unica distanza breve che Darnassus conosca. Tutto il resto, qui, prende la strada lunga.",
+	},
+	["dar.travel.w27.stone.007"] = {
+		"Lasciare una città di gente così longeva mi sembra sempre come uscire a metà di una conversazione che andrà avanti identica anche senza di me.",
+		"Quello di cui si parlava intorno a me se ne starà ancora parlando quando tornerò. Qui esco sempre dal mezzo delle cose.",
+		"La città non si ferma per la mia partenza. Non si fermava nemmeno per la mia permanenza. Lo trovo stranamente gentile.",
+	},
+	["dar.travel.w27.stone.008"] = {
+		"sparisce tra un passo e l'altro, e un bambino kaldorei che ha visto tutto tira la manica di un adulto per riferire il fatto, con grande serietà.",
+		"svanisce davanti a un bambino piccolo, che considera lo spazio vuoto, decide che non vale la pena di piangere e torna al suo gioco di sassolini.",
+		"lascia che la pietra si accenda accanto a due bambini, che interrompono il gioco per guardare con il solenne interesse degli elfi molto giovani.",
+	},
+	["dar.travel.w27.stone.009"] = {
+		"Tornerò prima che qualcuno qui si accorga della mia assenza. Non è vanto. È aritmetica.",
+		"A presto, a tutti. Presto secondo i miei conti, s'intende: secondo i vostri avrete appena battuto le palpebre.",
+	},
+	["dar.travel.w27.stone.010"] = {
+		"Ci sono voluti anni di lavoro dei druidi per far crescere quest'albero così in alto. La pietra annulla tutta quell'altezza nel tempo di chiudere la mano.",
+		"Tutta la strada che l'albero ha fatto verso l'alto, anno dopo anno, e la mia piccola pietra la scavalca in un attimo, senza nemmeno sforzarsi.",
+	},
+	["dar.weather_change.w27.bright.001"] = {
+		"scorge gli ippogrifi tornati sopra la volta mentre le nubi se ne vanno, a cavalcare l'aria limpida su e giù in lunghi giri pigri, come per assicurarsi che regga.",
+		"vede un ippogrifo levarsi dalle foglie appena il cielo si schiarisce, poi un altro, finché un intero stormo sparso volteggia sopra la chioma.",
+		"segue con gli occhi gli ippogrifi che tornano nel cielo sgombro uno dopo l'altro, a riprendersi lo spazio sopra le foglie.",
+	},
+	["dar.weather_change.w27.drizzle.001"] = {
+		"nota una pioggia così fine che non cade davvero, si posa e basta, inargentando il pelo di un grande felino addormentato su un muretto senza svegliarlo.",
+		"guarda una sacerdotessa che attraversa un ponte sotto la pioggerella scuotere le goccioline dai capelli con un solo movimento del capo, e proseguire con il resto addosso.",
+	},
+	["dar.weather_change.w27.drizzle.002"] = {
+		"Questa sarebbe pioggia? Si impegna appena. L'albero si starà tenendo il resto.",
+		"Una pioggerella, quassù. Perfino il tempo bada alle buone maniere, a Darnassus.",
+	},
+	["dar.weather_change.w27.haze.001"] = {
+		"Con questa nebbia le cascate sembrano a un passo, e la voce che giurerei accanto a me appartiene a qualcuno tre ponti più in là.",
+		"La nebbia ha riordinato la città a orecchio. L'acqua pare dappertutto insieme, e niente è lontano quanto sembra.",
+		"Quello che credevo il bordo del lago era una pozzanghera. Il lago, mi dicono, sta da qualche parte alla mia sinistra.",
+	},
+	["dar.weather_change.w27.haze.002"] = {
+		"abbassa la testa senza volerlo quando un gufo sfreccia a un palmo di distanza nella nebbia: un fruscio morbido d'ali, poi niente, nemmeno una sagoma.",
+		"sente i gufi della città chiamarsi nella nebbia, versi bassi e rotondi, le uniche voci che sembrano sapere esattamente dove si trovano.",
+		"avverte qualcosa di piumato sfiorare il cappuccio nella foschia e si volta troppo tardi per vedere altro che bianco.",
+	},
+	["dar.weather_change.w27.haze.003"] = {
+		"guarda un nano girare in tondo, smarrito, nella nebbia, finché una Sentinella non gli compare al gomito, indica una sola volta e lo accompagna al ponte successivo senza dire nulla.",
+		"vede uno gnomo fermo immobile nella foschia a consultare una mappa che ormai non serve a niente, finché un elfo di passaggio non lo prende gentilmente per le spalle e lo gira dalla parte giusta.",
+		"scorge un visitatore umano che avanza nella nebbia con una mano sulla ringhiera, tastando ogni passo, mentre un elfo lo incrocia a mani libere, canticchiando.",
+	},
+	["dar.weather_change.w27.haze.004"] = {
+		"Con la nebbia la città sa ancora di più di sé stessa. Corteccia bagnata, muschio schiacciato, i fiori dolci e pesanti lungo i sentieri: tutto resta sospeso nell'aria e non se ne va.",
+		"La foschia tiene fermo ogni odore. Capisco dove stanno lavorando gli erboristi a tre terrazze di distanza, e dove qualcuno ha calpestato il muschio.",
+		"Nella nebbia l'albero odora di verde da parte a parte, come uno stelo spezzato. Mi viene da cercare il punto della rottura.",
+	},
+	["dar.weather_change.w27.haze.005"] = {
+		"trova un'erborista che tende teli sottili tra due rami nella nebbia, e vede ognuno già scurirsi mentre beve la foschia.",
+		"nota una giardiniera del tempio che dispone piatti bassi sotto le foglie gocciolanti, raccogliendo goccia a goccia l'acqua della nebbia per i germogli.",
+		"si sofferma accanto a un elfo che strizza in una giara un panno zuppo di nebbia, lo riappende al suo filo e aspetta, senza fretta, che la foschia torni a impregnarlo.",
+	},
+	["dar.weather_change.w27.haze.006"] = {
+		"Se sentite un tonfo nell'acqua, era voluto.",
+		"Attenti al bordo. Vi direi dov'è, ma la nebbia non l'ha detto neanche a me.",
+		"È arrivata la nebbia. Sarò io la sagoma che va a sbattere dappertutto.",
+	},
+	["dar.weather_change.w27.haze.007"] = {
+		"Questa nebbia è salita dalla stessa acqua che bagna Darkshore. Dicono che laggiù si posi così sulle città in rovina, come a vegliare su quel che resta.",
+		"Nebbia dal mare. Al di là di quell'acqua le rovine di Darkshore stanno nello stesso bianco, e non è rimasto nessuno ad accendervi una lampada.",
+		"La nebbia non fa differenza tra questa città giovane e quelle antiche che abbiamo lasciato sull'altra sponda. Le copre allo stesso modo, piano, come se non sapesse distinguerle.",
+	},
+	["dar.weather_change.w27.haze.008"] = {
+		"vede la nebbia entrare sotto un arco e stendersi sul pavimento in un velo basso e bianco, scorrendo attorno a caviglie e gambe di tavoli, per poi posarsi come chi ha intenzione di restare.",
+		"nota la foschia che scivola da una porta all'altezza delle ginocchia, lenta e sottile, finché il pavimento della sala sparisce e tutti sembrano camminare a guado.",
+	},
+	["dar.weather_change.w27.haze.009"] = {
+		"Per un attimo la nebbia si è diradata e un'isola è comparsa sul lago, con sopra un solo albero, nitidissima. Poi il bianco le si è richiuso addosso, e non giurerei di non essermela immaginata.",
+		"Nella foschia si è aperto un varco giusto il tempo di mostrarmi un ramo altissimo, scuro ed enorme, e si è richiuso prima che potessi capire dove si attaccasse al resto.",
+	},
+	["dar.weather_change.w27.squall.001"] = {
+		"alza lo sguardo al lampo e scopre che quassù arriva verde, setacciato da tanti strati di foglie che sul sentiero giunge come luce vista in fondo all'acqua.",
+		"nota che ogni bagliore sopra la chioma si posa sulle terrazze tinto di verde, filtrato ramo dopo ramo prima di toccare la pietra.",
+		"sbatte le palpebre a un lampo alto sopra la volta; quando ha attraversato tutte quelle foglie è solo un tremolio verde pallido, stranamente mite per quello che è.",
+	},
+	["dar.weather_change.w27.squall.002"] = {
+		"Sulla mensola accanto a me c'è una tazza d'acqua, e a ogni raffica la superficie si increspa in cerchi. Nessuno l'ha toccata. È la città intera a muoversi, appena appena.",
+		"Ho posato la tazza e l'ho guardata. Ogni volta che la tempesta si appoggia alla chioma, l'acqua dentro trema. Ho deciso di smettere di guardarla.",
+		"Il pavimento non si muove. Me lo ripeto, e l'acqua nella tazza continua a darmi torto, in silenzio.",
+	},
+	["dar.weather_change.w27.squall.003"] = {
+		"osserva un conciatore che corre lungo una rastrelliera di pelli appese mentre la tempesta monta, legandole una a una per gli angoli prima che la raffica successiva se le porti via.",
+		"vede un artigiano incastrare sassi lisci sugli angoli del telo steso su un banco di lavori lasciati a metà, e aggiungerne un altro per scaramanzia quando il tuono torna a farsi sentire.",
+		"nota i bottegai che lavorano senza dire una parola mentre il tuono cresce: legano, piegano, appesantiscono, con la disinvoltura di chi l'ha già fatto molte volte.",
+	},
+	["dar.weather_change.w27.squall.004"] = {
+		"La tempesta nella chioma ha proprio il suono della risacca: un lungo rombo che monta lassù, si rompe, si ritira. Il mare è giù in fondo, eppure eccolo comunque, tra le foglie.",
+		"Lassù i rami ruggiscono come frangenti su una spiaggia. Per abitudine mi volto verso il mare, e il rumore arriva tutto dalla parte sbagliata.",
+		"Il tuono, poi quel lungo fragore che corre per la volta, una pausa, e un'altra volta il fragore. Un'intera costa appesa sopra la mia testa.",
+	},
+	["dar.weather_change.w27.squall.005"] = {
+		"si ferma a guardare il vento della tempesta afferrare a metà una delle cascate della città e strapparne lo spruzzo di lato, così che per un attimo l'acqua sembra cadere di traverso nell'aria anziché verso il basso.",
+		"vede il lago rabbrividire sotto le raffiche: piccole onde dure che schiaffeggiano le rive delle isole, dove l'acqua di solito è liscia come un vassoio portato con cura.",
+		"segue una raffica che afferra il pennacchio di una cascata e lo scaglia sul sentiero in un velo bianco e freddo, per poi lasciarlo ricadere come se niente fosse.",
+	},
+	["dar.weather_change.w27.squall.006"] = {
+		"Mai avrei creduto di voler stare più in basso durante una tempesta. Rut'theran adesso mi sembra un posticino accogliente.",
+		"Lassù c'è un ramo grande quanto una strada che sta decidendo se restare dov'è. Non mettiamoci sotto.",
+		"Che tuono. Lo ammirerò da un posto con meno rami, se in questa città ne esiste uno.",
+	},
+	["dar.weather_change.w27.squall.007"] = {
+		"Su Hyjal una tempesta passava sull'Albero del Mondo come il maltempo su una montagna. Qui sento ogni raffica nel pavimento, e non riesco a smettere di ascoltare, in attesa che qualcosa ceda.",
+		"Il nostro vecchio albero non tremava per un tuono. Questo è giovane, e forse lo siamo tornati anche noi: facili a spaventarci, e bravi a far finta di niente.",
+		"Quando la chioma ondeggia mi ritrovo a stringere la ringhiera come si sorregge un alberello nel vento. Alcuni druidi dicono che Teldrassil non ha altra benedizione che la nostra. Forse per questo le tempeste sembrano un fatto personale.",
+	},
+	["dar.weather_change.w27.squall.008"] = {
+		"vede il nightsaber di una Sentinella girare in tondo a ogni scoppio di tuono, orecchie basse, finché lei non gli posa una mano sulla nuca e la bestia si accuccia sotto il suo palmo.",
+		"nota due grandi felini schiacciati contro un muro, la coda che sferza, gli occhi fissi in alto su una tempesta che sentono e non possono combattere.",
+		"passa accanto a un nightsaber che si è infilato, con molta cura e nessuna dignità, in uno spazio tra due radici, e sobbalza ogni volta che il tuono rotola.",
+	},
+	["dar.weather_change.w27.squall.009"] = {
+		"sente una sacerdotessa contare piano a voce alta dopo ogni lampo, e una novizia accanto a lei che conta insieme, finché tacciono tutte e due quando il tuono risponde.",
+		"passa accanto a un'anziana sacerdotessa che insegna a una più giovane a misurare la tempesta: un lampo, una conta lenta a mezza voce, poi il tuono, e un cenno del capo come se il numero la soddisfacesse.",
+	},
 ]==])

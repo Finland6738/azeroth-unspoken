@@ -6554,4 +6554,1188 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 		"marks a Sentinel stopping mid-stride at a crack of thunder, glancing once at the sky like an officer noting a late arrival, and walking on.",
 		"spots the Sentinels along the terrace lift their heads together at a long peal of thunder, then lower them together, as if they had agreed it was worth no more.",
 	},
+	["dar.dawn.w27.daybreak.001"] = {
+		"notices two crowds passing each other at the inn as dawn comes: kaldorei drifting in to rest, and guests coming down blinking for breakfast.",
+		"sees elves come in off the paths at dawn, slow and quiet, and settle into the inn's corners just as the visitors from other lands start calling for something to eat.",
+		"steps aside at the inn door for a tired elf coming in with the dawn, and holds it for a dwarf on his way out, already chewing.",
+	},
+	["dar.dawn.w27.daybreak.002"] = {
+		"I just saw a Sentinel yawn. She hid it behind her hand, very elegantly, and it was still a yawn. Dawn in Darnassus is the hour when everyone else blows out the candle.",
+		"Dawn, and the stallkeeper I'm talking to is plainly trying not to fall asleep on her own counter. I'll be quick.",
+		"The city is winding down just as I'm winding up. I wished a Sentinel a cheerful good morning and got the look you'd give someone banging pots at bedtime.",
+	},
+	["dar.dawn.w27.daybreak.003"] = {
+		"watches the undersides of the great leaves overhead turn, very slowly, from black to a deep and then a paler green, as dawn finds the crown long before it finds the paths.",
+		"looks up as the first light works into the canopy from above, the topmost leaves going gold while the boughs over the terraces are still holding the dark.",
+		"hears the dew that gathered in the dark hours begin to drip from the high leaves as the dawn warms them, a scattered patter that has nothing to do with the weather.",
+	},
+	["dar.dawn.w27.daybreak.004"] = {
+		"Dawn. The goddess has had her hours, and I have had mine with her. I can lie down now without feeling I've wasted the dark.",
+		"Our waking hours are done, and the city is lowering its voice. Elune keep the ones still out on watch; the rest of us can sleep.",
+		"Morning arrives like the end of a long conversation. My eyes grow heavy at exactly the moment the visitors start chattering.",
+	},
+	["dar.dawn.w27.daybreak.005"] = {
+		"sees an owl come in low over the path at dawn with something small in its talons and vanish into the boughs, its hunting done.",
+		"passes a nightsaber turning three times on a mossy ledge as the dawn comes, then folding itself down to sleep with its chin on its paws.",
+		"notices the owls of the city falling silent one after another at dawn, until the last hoot comes from somewhere high and sounds faintly put out.",
+	},
+	["dar.dawn.w27.daybreak.006"] = {
+		"Good morning. Or sleep well, apparently. I'll say both and let them choose.",
+		"Dawn, and the whole city is heading to bed. I feel like I turned up as the party ended.",
+	},
+	["dar.dawn.w27.daybreak.007"] = {
+		"At dawn I watched a crafter wrap a finished piece in a cloth, lay it on a shelf like something sleeping, and leave without a word. The benches are all mine now.",
+		"The quiet is different at dawn. It isn't the hush of people being careful; it's the quiet of people asleep, and I find myself tiptoeing for a better reason.",
+		"For a few hours after dawn Darnassus belongs to the early risers of other lands, and they don't quite know what to do with it.",
+	},
+	["dar.dusk.w27.nightfall.001"] = {
+		"watches the stalls wake at dusk, goods set out one by one, and a merchant who sat drowsing all afternoon suddenly upright and bright-eyed.",
+		"counts the merchants arriving as the dusk comes on, unhurried, as if the whole day had only been a long wait for this.",
+		"sees a shopkeeper open her shutters at dusk and lean out to greet the first passer-by with the brisk good cheer that other cities save for the morning.",
+	},
+	["dar.dusk.w27.nightfall.002"] = {
+		"The city gets louder at dusk. Only a little, but I notice: a laugh carried across the water, footsteps that don't bother to be soft, the clack of practice staves from Warrior's Terrace.",
+		"Dusk, and Darnassus is waking. You'd miss it anywhere else, but here a single raised voice on a bridge counts as a commotion.",
+		"Something changes in how people walk as the light goes. Elves who drifted all day now have somewhere to be, and they go there.",
+	},
+	["dar.dusk.w27.nightfall.003"] = {
+		"steps aside for a line of priestesses heading toward the Temple of the Moon at dusk, white robes moving together, a low murmur passing down the line and back.",
+		"notices more and more people taking the paths that lead to the temple as the dusk deepens, unhurried, with the look of those going to meet someone dear.",
+	},
+	["dar.dusk.w27.nightfall.004"] = {
+		"Dusk, and I feel the city wake in my own limbs before I hear it. Whatever sleep the day gave me falls away like a cloak dropped on a chair.",
+		"The light goes and something in me sits up. Other peoples rest at this hour; we were made to begin at it.",
+		"There's no hour like this one. The day lets go, the dark comes kindly, and every kaldorei in the city stands a little straighter, as if called by name.",
+	},
+	["dar.dusk.w27.nightfall.005"] = {
+		"sees the gaps between the high leaves go from white to deep blue, one by one, as if someone above were closing shutters.",
+		"looks up at dusk to find the gaps in the canopy turned from bright to deep blue, and a first star caught in one of them like a seed in a sieve.",
+		"lowers {g:his|her} eyes to the pale stone of the terraces, which holds the last of the daylight longest and glows faintly on after the leaves above have gone dark.",
+	},
+	["dar.dusk.w27.nightfall.006"] = {
+		"Dusk: I'm thinking of supper and the elf at the next table is ordering breakfast. One of us has this city right, and it isn't me.",
+		"The innkeeper asked if I'd slept well. It's dusk. In Darnassus that's a perfectly sensible question, and I hadn't slept at all.",
+		"At this hour the kaldorei are fresh as spring water, and I, for one, am ready for a chair.",
+	},
+	["dar.dusk.w27.nightfall.007"] = {
+		"Dusk already, and everyone's suddenly so lively. Did I miss a signal?",
+		"There they go, all waking up at once. I'll pretend I've been up for hours too.",
+		"The city's stretching and yawning, and I've done a full day already. Don't wait up for me. Oh, you won't.",
+	},
+	["dar.farewell.w27.parting.001"] = {
+		"Farewell. Tread lightly; a druid once told me the moss keeps count of heavy boots.",
+		"Goodbye. Walk soft, if you can. The druids claim the moss knows who stamps.",
+		"Mind your feet as you go; the druids swear the moss holds a grudge. Farewell.",
+	},
+	["dar.farewell.w27.parting.002"] = {
+		"Elune-adore. May she walk beside you, wherever the paths lead.",
+		"Elune-adore. She keeps better company than I do; let her keep yours.",
+		"Go with the goddess, as my people say it: Elune-adore.",
+	},
+	["dar.farewell.w27.parting.003"] = {
+		"Farewell. If an owl follows you, don't take it personally. One tailed me across three terraces.",
+		"So long. Should an owl decide to escort you, let it. Mine gave up at the second bridge.",
+		"Goodbye. Wave at the owls as you pass; somebody ought to, and they never wave back.",
+	},
+	["dar.farewell.w27.parting.004"] = {
+		"Go well. Whatever is waiting for you can wait long enough for me to say it properly. Farewell.",
+		"Farewell, and slowly. This city taught me that a goodbye doesn't need hurrying.",
+		"Take your leave the kaldorei way, unhurried. There. Now, goodbye.",
+	},
+	["dar.farewell.w27.parting.005"] = {
+		"Farewell. Keep clear of the falls if you value a dry cloak; they spray further than they look.",
+		"Goodbye. And stay back from the edge of the falls; the spray finds everyone sooner or later.",
+		"So long. If the falls are on your way, give them room. I learned that the damp way.",
+	},
+	["dar.farewell.w27.parting.006"] = {
+		"Goodbye. I'll remember your face for years. Any kaldorei who saw it will remember it for centuries.",
+		"Farewell. You've been seen talking to me now; in this city that'll be remembered for a very long time.",
+		"Be warned, the kaldorei never forget a face. Three of them nodded to me who I'd met only once. Goodbye.",
+	},
+	["dar.farewell.w27.parting.007"] = {
+		"Farewell. May the ground stay under you, wherever you find it, as surely as the boughs hold this city.",
+		"Go in peace. May every road you take be as sure underfoot as these branches.",
+		"Farewell, and may the next floor you stand on be half as steady as this tree.",
+	},
+	["dar.farewell.w27.parting.008"] = {
+		"Goodbye. Stand a bit straighter when a Sentinel passes; I've noticed they notice.",
+		"Farewell. A word of advice: a Sentinel's nod is earned. Don't be hurt if it takes a while.",
+		"So long. If a Sentinel nods to you, treasure it. I'm still waiting for mine.",
+	},
+	["dar.farewell.w27.parting.009"] = {
+		"Take care of yourself. Talking with you made this big, quiet city feel a size smaller.",
+		"Look after yourself. You made a very large city feel the size of one good conversation.",
+		"Be well. I liked this. The city's quieter without a voice beside me, and it was quiet already.",
+	},
+	["dar.farewell.w27.parting.010"] = {
+		"Ande'thoras-ethil, as the kaldorei say: may your troubles be fewer.",
+		"I'm told Ande'thoras-ethil wishes your troubles smaller. I wish them smaller still.",
+		"Ande'thoras-ethil. The words are kaldorei; the wish is mine.",
+	},
+	["dar.farewell.w27.parting.011"] = {
+		"Goodbye. And if you see me at the auction house, I'm not bidding against you. Probably.",
+		"Farewell. Should you pass the auction house, you've never seen me, and you've never seen my bids.",
+		"Bye, and good luck at the auction house. Not too much luck; I'm bidding too.",
+	},
+	["dar.farewell.w27.parting.012"] = {
+		"Go in peace. I'm told the kaldorei part with a long look instead of many words. Consider yourself looked at.",
+		"Farewell. A goodbye in Darnassus, someone told me, is a look held a little longer than is polite. There.",
+		"Here's the kaldorei goodbye: a long look, and nothing more. Well, and this.",
+	},
+	["dar.farewell.w27.parting.013"] = {
+		"Goodbye. Careful on the bridges; the rails were carved for looks, not for leaning on.",
+		"Farewell. Don't lean on the bridge rails; they're carved to be admired, and they know it.",
+		"And mind the railings; they're lovely, and they don't hold much. Goodbye.",
+	},
+	["dar.farewell.w27.parting.014"] = {
+		"Go well. If things turn hard out in the world, remember there's a quiet city at the top of a tree.",
+		"Farewell. When the world gets loud, think of this place for a moment. It helps; I've tried it.",
+		"Take care. Carry a little of this calm with you. It weighs nothing, and it keeps.",
+	},
+	["dar.farewell.w27.parting.015"] = {
+		"Goodbye. If a great cat falls into step beside you, keep walking. Apparently that's normal.",
+		"Farewell. Should a nightsaber decide to walk with you a while, let it. I've stopped asking why.",
+		"Off with you, then. If one of the big cats follows, it isn't hunting. Most likely it's bored.",
+	},
+	["dar.farewell.w27.parting.016"] = {
+		"Bye for now. Thank you for not hurrying me; it suits the place.",
+		"Until next time. You never once hurried me. That's rare outside this city.",
+		"Go on, then. You listened without once looking restless. That's rarer than you'd think.",
+	},
+	["dar.farewell.w27.parting.017"] = {
+		"Farewell. Go the way roots go: slowly, deep, and never once lost.",
+		"Be like the roots of this tree as you go: patient, steady, and certain of the way.",
+		"Farewell. May you find your path as surely as a root finds water.",
+	},
+	["dar.farewell.w27.parting.018"] = {
+		"Goodbye. I'm staying put; I've half a page left to read and nowhere urgent to be.",
+		"Off you go. I'm not moving; this spot is good for reading, and I've earned it.",
+	},
+	["dar.greet.w27.hail.001"] = {
+		"Hello. There's a leaf on your shoulder. In Darnassus that counts as being properly dressed.",
+		"Greetings. You've picked up a leaf somewhere; I'd leave it, it suits the city.",
+		"Hail. There's a leaf on your sleeve. I've given up on mine; the tree keeps sending more.",
+	},
+	["dar.greet.w27.hail.002"] = {
+		"Hello! Sorry, too loud. Hello.",
+		"Oh, hello. That came out louder than I meant; in this city a plain voice sounds like a shout.",
+		"Hello, hello. Apologies, the first one came out at tavern volume.",
+	},
+	["dar.greet.w27.hail.003"] = {
+		"Greetings, and a bow. The kaldorei bow from the shoulders, and I'm still practicing.",
+		"Good to meet you. I'd bow properly, but nobody bows properly next to a kaldorei.",
+		"A bow to you, the way they give them on these terraces: slow, and meant.",
+	},
+	["dar.greet.w27.hail.004"] = {
+		"Hail. Mind the nightsaber stretched across the path; I've been waiting for it to notice me for a while.",
+		"Hello there. Do you know if the cats in this city belong to anyone, or do the paths belong to them?",
+		"Hello. There's a great cat asleep across the path. It doesn't care about anyone, and it won't move.",
+	},
+	["dar.greet.w27.hail.005"] = {
+		"Hello. Tell me your name slowly; I've been mangling kaldorei names across half the city.",
+		"Greetings. If your name has more than three syllables, forgive me in advance.",
+		"Hail. I've been corrected on a name four times between the bank and this spot. Yours, please, slowly.",
+	},
+	["dar.greet.w27.hail.006"] = {
+		"Hello. Good, a face. I spent the walk over trading nods with owls.",
+		"Greetings. You answered; that already makes you better company than the owls.",
+		"Hail. The owls around these terraces return a greeting with a long stare. I hope you do better.",
+	},
+	["dar.greet.w27.hail.007"] = {
+		"Ishnu-alah. I hope I said it right; I learned it from a Sentinel who didn't correct me.",
+		"As they say in Darnassus: Ishnu-alah. Good fortune to you, in plainer words.",
+		"Ishnu-alah. A kaldorei word that wishes fortune, and the only one I'm sure of.",
+	},
+	["dar.greet.w27.hail.008"] = {
+		"Hello. Are you in line for the bank too, or just standing about elegantly like everyone else?",
+		"Greetings. If this is the line for the bank, it's the calmest line I've ever stood in.",
+		"Hail. Waiting on the bankers? They count slowly in this city, but they count right.",
+	},
+	["dar.greet.w27.hail.009"] = {
+		"Hello. Did you hear that clatter from Warrior's Terrace? The only loud thing in the city, and it's on purpose.",
+		"Greetings. Someone over on Warrior's Terrace just dropped something heavy, and half the city flinched.",
+		"Hail. Hear that ringing from Warrior's Terrace? Somebody is training, and the rest of Darnassus is enduring it.",
+	},
+	["dar.greet.w27.hail.010"] = {
+		"Hail. I almost greeted a wisp a moment ago. You're a much better listener, I suspect.",
+		"Hello. You stayed put, at least. The last thing I said hello to was a wisp, and it drifted off.",
+		"Oh, good, someone who answers. A wisp floated past me on the bridge and I nearly said hello to it first.",
+	},
+	["dar.greet.w27.hail.011"] = {
+		"Good to meet you. A druid at the Enclave swears the tree enjoys company. I've decided to take her word.",
+		"Hello. The druids say Teldrassil can tell a friend from a stranger. I hope it's paying attention.",
+		"Greetings. I've been told the tree hears every hello said in the city. So: hello, tree. And hello to you.",
+	},
+	["dar.greet.w27.hail.012"] = {
+		"Hello. The bridges are slick with fallen petals; prettier than they are safe.",
+		"Greetings. I slid halfway across a bridge on fallen petals a moment ago. Nobody laughed, which was worse.",
+		"Hail. If you saw someone skid on the petals by the water just now, no, you didn't.",
+	},
+	["dar.greet.w27.hail.013"] = {
+		"Hello. Did you hear the dwarf laughing over by the bank? It carried halfway round the lake.",
+		"Greetings. Somewhere a dwarf is laughing, and every kaldorei within earshot is pretending not to smile.",
+		"Hail. That laugh you hear is a dwarf on Tradesmen's Terrace. I'd know it in any city.",
+	},
+	["dar.greet.w27.hail.014"] = {
+		"Hello. There's room on this root if you want to sit. It's softer than it looks.",
+		"Greetings. Sit, if you like. The moss has been growing a seat for whoever comes along.",
+		"Hello. Take the other end of this root; it's wide enough for two, and nobody's claimed it.",
+	},
+	["dar.greet.w27.hail.015"] = {
+		"Hello. Ignore the green knees. I bent to look at a flower and the moss took its toll.",
+		"Greetings. Yes, those are moss stains. Anyone who kneels in Darnassus gets up wearing some.",
+		"Hail. Don't look at my knees. A flower needed close inspection and the moss charged a fee.",
+	},
+	["dar.greet.w27.hail.016"] = {
+		"Greetings, with an open palm, the way a Sentinel once showed me. I hope I've got the angle right.",
+		"Hello. A priestess taught me to greet with the palm turned up. I'm still not sure which way is up.",
+		"Well met. I've been greeting people palm up for days on a Sentinel's advice, and nobody has laughed yet.",
+	},
+	["dar.greet.w27.hail.017"] = {
+		"Hello. Have you seen the auction house? Nobody calls out a single bid. I keep waiting for the noise.",
+		"Greetings. The auctioneers on Tradesmen's Terrace murmur. I didn't know an auction could murmur.",
+		"Hail. Fresh from the auction house, where I bid in a whisper and lost in a whisper.",
+	},
+	["dar.greet.w27.hail.018"] = {
+		"Hello. Quick question: is the bear by the fountain a druid, or should I be worried?",
+		"Greetings. Before anything else, that seal in the lake. Druid? Please say druid.",
+		"Hail. In this city I greet every animal politely, in case it's a druid out for a stroll.",
+	},
+	["dar.greet.w27.hail.019"] = {
+		"Hello. Craftsmen's Terrace, Tradesmen's Terrace: which is which? I've asked so often the answers have grown kinder.",
+		"Greetings. Tell me honestly, do you ever mix up Craftsmen's and Tradesmen's Terrace? Please say yes.",
+		"Hello. If you're after the bank, it's on Tradesmen's Terrace. I only learned that after trying the wrong terrace twice.",
+	},
+	["dar.greet.w27.hail.020"] = {
+		"Welcome, if you're a guest. I live in this city, and it still surprises me; it's younger than half the trees I remember.",
+		"Hello. This is my home, and a young one. Forgive it if it still looks as if it's settling.",
+		"Greetings. Be at ease on these terraces. They're my people's newest home, and they're glad of company.",
+	},
+	["dar.greet.w27.hail.021"] = {
+		"Greetings. However far the Alliance stretches, it's a comfort to find it reaching this high.",
+		"Hello. Allies in Ashenvale, allies in the crown of Teldrassil: good to be among them in both.",
+		"Hail. An ally's city is a fine place to say hello in. It feels like being trusted.",
+	},
+	["dar.greet.w27.hail.022"] = {
+		"Hello. Mind the root by your foot; I've tripped on it twice.",
+		"Hail. Watch that root there. It's caught my boot twice already.",
+	},
+	["dar.greet.w27.hail.023"] = {
+		"Hello. I just watched a weaver over on Craftsmen's Terrace spend an age on one thread. I feel positively rushed.",
+		"Greetings. Forgive me if I'm brisk; I've been watching the tailors work, and now everything feels fast.",
+	},
+	["dar.jest.w27.jest.001"] = {
+		"I asked a druid how old Teldrassil is. 'Barely a sapling,' she said. Then she showed me the trunk.",
+		"A druid called Teldrassil a youngster. I'd hate to meet its grandparents.",
+		"To a druid this tree is a sapling. I've climbed it. That is no sapling.",
+	},
+	["dar.jest.w27.jest.002"] = {
+		"Say 'arcane' too loudly in Darnassus and three priestesses turn to look. Say it twice and the owls join in.",
+		"There are no mage trainers in Darnassus. There are, however, a great many raised eyebrows waiting for anyone who asks.",
+		"I asked where the mages train. The silence that followed is still going.",
+	},
+	["dar.jest.w27.jest.003"] = {
+		"A gnome told me Darnassus is lovely. He's mostly seen the underside of its railings.",
+		"Overheard a dwarf: 'Grand city. Wish they'd built one chair my size.'",
+		"Ask a gnome what Darnassus looks like and you'll get a detailed description of a great many knees.",
+	},
+	["dar.jest.w27.jest.004"] = {
+		"At the inn I ordered with a nod, was served with a nod and paid with a nod. Lovely chat.",
+		"A whole meal at the inn on Craftsmen's Terrace and not one word spoken. I think that makes the innkeeper and me close friends.",
+		"The innkeeper can say 'welcome', 'sit' and 'more?' with one eyebrow.",
+	},
+	["dar.jest.w27.jest.005"] = {
+		"I followed a wisp to see where it was going. It was going in circles. So, it turned out, was I.",
+		"Never ask a wisp for directions. I did, more or less, and ended up back at the fountain.",
+		"A wisp drifted into the bank and the whole line waited politely to see what it wanted.",
+	},
+	["dar.jest.w27.jest.006"] = {
+		"Some customers of the bank in Darnassus have held their accounts for a thousand years. Imagine the interest.",
+		"The bankers on Tradesmen's Terrace never forget a deposit. A few of them remember coins from before the world split.",
+	},
+	["dar.jest.w27.jest.007"] = {
+		"I sneezed near the Temple of the Moon. Three priestesses turned and one Sentinel wrote something down.",
+		"Sneezing in Darnassus is a social event. I'm still getting looks from the far side of the lake.",
+		"Achoo, I said, in Darnassus. The city has not yet recovered.",
+	},
+	["dar.memory_return.w27.back.001"] = {
+		"The same owl on the same branch over the bank. Either it never left, or it keeps a very regular life. I envy it both ways.",
+		"That owl is still there, in exactly its old spot. We've seen enough of each other by now that neither of us bothers to blink.",
+		"I'd swear the owl above the path recognizes me. It turned its head a quarter of the way round and decided I wasn't news.",
+	},
+	["dar.memory_return.w27.back.002"] = {
+		"returns a passing kaldorei's nod and finds it a fraction warmer than last time, or near enough to believe.",
+		"is greeted on the path by someone {g:he|she} doesn't quite remember, who clearly remembers {g:him|her}, and covers the gap with a smile.",
+		"receives a nod of recognition from a face at a stall, and spends a good stretch of path afterward trying to place it.",
+	},
+	["dar.memory_return.w27.back.003"] = {
+		"Weeks away. A vine by the bank was still in bud when I left; now it's open, and that seems to be the only clock this city keeps.",
+		"The flowers along the rail near the stair have opened since I was last here. Weeks, then. The city tells time with petals.",
+		"Something blue was budding along a wall when I left. It's in full flower now, and that's how I measure the weeks I was gone.",
+	},
+	["dar.memory_return.w27.back.004"] = {
+		"Back, and I still can't pronounce half the names in this city. Some things stay loyal.",
+		"It's me, once more. Don't anyone get up.",
+	},
+	["dar.memory_return.w27.back.005"] = {
+		"I left here in poor shape last time. Nobody mentions it. In this city, not mentioning a thing is a kind of tending.",
+		"No one asks how I went away before. The silence on the subject is so careful it feels like a dressing laid over a cut.",
+		"Whatever went wrong on my last visit, the city keeps it to itself. I'm grateful for the discretion, and a little suspicious of it.",
+	},
+	["dar.memory_return.w27.back.006"] = {
+		"walks the terraces slowly at first, testing each step like someone returning to a floor that once gave way, and finds that it holds.",
+		"sets each foot down with care for the first stretch of path, then a little less, then not at all, as the city goes on being ordinary around {g:him|her}.",
+	},
+	["dar.memory_return.w27.back.007"] = {
+		"I've stopped looking up when I walk here. A dwarf at the bank told me that's when the city starts counting you as something like a resident.",
+		"So many visits now that I give directions to people who look lost. Twice I was even right.",
+		"Somewhere along the way this stopped being a city I visit and became a city where I know which stall sells the good thread.",
+	},
+	["dar.memory_return.w27.back.008"] = {
+		"More than a month away. To the kaldorei that's the pause between two words, and I've walked back in mid-sentence.",
+		"A month and more, by my count. By theirs, I've barely stepped out to fetch something.",
+		"Long enough away for me to miss the place. Nowhere near long enough for the place to notice.",
+	},
+	["dar.memory_return.w27.back.009"] = {
+		"Hello, everyone. Yes, still me. No, nothing's changed; I checked.",
+		"I know my way now. Please, nobody move anything.",
+		"Same face as last time. I'm told that's how you start to belong somewhere.",
+	},
+	["dar.memory_return.w27.back.010"] = {
+		"pauses where a stall used to stand and finds it moved two paces along, which in this city must count as upheaval.",
+		"notices that a planter has been shifted from one side of a doorway to the other, and considers the change with the gravity it seems to deserve here.",
+		"spots one carved post freshly oiled where it was dull before, and is absurdly pleased to have noticed.",
+	},
+	["dar.memory_return.w27.back.011"] = {
+		"The first voice I hear speaks Darnassian without thinking, and my answer comes back in it the same way. That's what being home sounds like.",
+		"Away, I translate myself all the time. Back here, the words come in the shape they were born in, and I stop listening to my own mouth.",
+		"Our own tongue on every side once more. I hadn't noticed how tired my ears were of the others.",
+	},
+	["dar.memory_return.w27.back.012"] = {
+		"Coming back as an outsider gets gentler each time. On my early visits a merchant explained everything twice; this time, only once.",
+		"The courtesy I get here has changed shape: less careful, more ordinary. I think that's the kaldorei way of saying I've been around a while.",
+	},
+	["dar.memory_return.w27.back.013"] = {
+		"Two months gone and nobody here has noticed I was away. In fairness, nobody here would notice a decade.",
+		"Months on the road. I come back expecting the city to have aged a little, and of course it hasn't. Only I have.",
+	},
+	["dar.memory_return.w27.back.014"] = {
+		"lingers at the edge of a terrace a moment longer than needed, as if making sure the place still agrees to have {g:him|her}.",
+		"slows near the first stall and listens to a quiet haggle over a spool of thread as though it were the best news in a long while.",
+	},
+	["dar.memory_return.w27.back.015"] = {
+		"Let's try this once more, shall we? Gently, this time.",
+		"I'll behave better than last time. That's a low enough promise that I might even keep it.",
+	},
+	["dar.memory_return.w27.back.016"] = {
+		"I'd forgotten how far apart everything is here. My memory had kindly folded the distances shorter.",
+		"In my head the bank was a short stroll from the inn. My feet have just corrected my head, firmly.",
+		"Every time I come back, the city is bigger than I remembered. I'm starting to suspect it grows between visits. It is a tree, after all.",
+	},
+	["dar.memory_return.w27.back.017"] = {
+		"walks past the bank without looking for it, knowing exactly where it is, and is faintly pleased with {g:himself|herself}.",
+		"takes the long stair at an easy pace, the way the regulars do, no longer pausing at the turn to see where it goes.",
+		"steps aside for a cart of cut flowers before it has rounded the corner, the sound of its wheels long since familiar.",
+	},
+	["dar.memory_return.w27.back.018"] = {
+		"Part of me expected the city to hold the last visit against me. Kaldorei memory is long, but it seems to choose what it keeps.",
+		"I came back expecting a cool look or two. There were none. A people who remember everything must also have learned what to let go.",
+		"If anyone here remembers how my last visit ended, they've filed it somewhere far from their faces.",
+	},
+	["dar.memory_return.w27.back.019"] = {
+		"The smell reaches me first: green, resinous, a little like a cedar chest. I'd have sworn I'd forgotten it until this moment.",
+		"Before the sights, the smell: bark and crushed moss. My memory hands it back as if it had kept it in a pocket.",
+	},
+	["dar.memory_return.w27.back.020"] = {
+		"notices that a moss which only edged a step last time now covers half of it, and steps around the new growth with care.",
+		"finds a sapling by the path a clear hand taller than {g:he|she} remembers, and measures it against {g:his|her} own palm out of curiosity.",
+	},
+	["dar.npc_meet.w27.meet.001"] = {
+		"My receipt is dated in a reckoning I can't read. By its count, I suspect my whole life fits between two of its marks.",
+		"The date on the slip runs to a number of years that makes my age look like a rounding error.",
+		"I asked what year the slip was dated. The answer was a number so long I stopped following halfway and simply nodded.",
+	},
+	["dar.npc_meet.w27.meet.002"] = {
+		"notices that the bank's storage niches carry no numbers, only small carved signs, and that the banker reaches for the right one without reading any.",
+		"looks for a number on the drawer that holds {g:his|her} things and finds only a tiny carved acorn, which apparently serves just as well.",
+		"watches a hand go straight to one niche among hundreds, all alike to {g:his|her} eye, and come back with exactly the right bundle.",
+	},
+	["dar.npc_meet.w27.meet.003"] = {
+		"Is there a fee for keeping all this? No? Then what do you get out of it?",
+		"I'm putting back what I took out last time. Untouched. I only wanted to look at it.",
+		"Could I leave a note in with my things? For whoever I am when I come back for them.",
+	},
+	["dar.npc_meet.w27.meet.004"] = {
+		"Every time my things are brought out, there's something in the bundle I'd forgotten I owned, and a little piece of the road it came from.",
+		"A pebble, a frayed strap, a scrap of map. The bank keeps my odd things better than I keep the memories that go with them.",
+		"Each visit to this counter turns up one forgotten trinket. I hold it a moment and the place I found it comes back, faint and whole.",
+	},
+	["dar.npc_meet.w27.meet.005"] = {
+		"waits while a druid ahead of {g:him|her} deposits a single seed, which is wrapped, labeled and given a niche all to itself.",
+		"stands behind a Sentinel leaving one worn glove in safekeeping, and watches the glove receive exactly the care a chest of gold would.",
+		"lets a kaldorei go first with a deposit of three pressed flowers, and notes that the receipt for them is longer than {g:his|her} own.",
+	},
+	["dar.npc_meet.w27.meet.006"] = {
+		"The banker lifts my bag, weighs it in one palm, and sets it down with the look of someone who has learned everything needed. I have no idea what that was.",
+		"My bag is hefted once, thoughtfully, before it's opened. I get the feeling its weight has told a story I wasn't asked to confirm.",
+		"One lift of the bag and a slight nod. I'd swear the contents have been guessed, and guessed right, without a single knot untied.",
+	},
+	["dar.npc_meet.w27.meet.007"] = {
+		"Not a single lock in this whole bank. I'd ask how that works, but I think the Sentinel by the door is the answer.",
+		"No bars, no bolts, no locks. Just very good manners and someone armed nearby. Fair enough.",
+	},
+	["dar.npc_meet.w27.meet.008"] = {
+		"My name gets said twice before anything is asked, slowly, as if being tried for weight.",
+		"The one asking repeats my name back to me, carefully, and only then goes on. I've never heard it sound so deliberate.",
+		"Before the asking, my name. Said once to learn it, once to keep it. I stand a little straighter on the second.",
+	},
+	["dar.npc_meet.w27.meet.009"] = {
+		"is asked for news of the world below before anything else is said, and realizes, answering, that this is part of the asking.",
+		"trades a little news from beyond Teldrassil for the first words of a request, as if the exchange had a fixed price.",
+		"finds {g:himself|herself} answering questions about the roads beyond the tree for some time before it becomes clear who is meant to help whom.",
+	},
+	["dar.npc_meet.w27.meet.010"] = {
+		"Start wherever you like. I'll catch up.",
+		"I've nowhere else to be. Truly. Go on.",
+		"Is this something you'd ask a friend, or something you'd only ask a stranger?",
+	},
+	["dar.npc_meet.w27.meet.011"] = {
+		"The matter is recent, I'm told. I've learned to ask: recent how? This time the answer was within the century, which I'm choosing to find reassuring.",
+		"Recent, the one asking says. In this city that word needs a follow-up question, so I ask it, and get an answer in decades.",
+	},
+	["dar.npc_meet.w27.meet.012"] = {
+		"notices the asking stop whenever anyone passes within earshot, and pick up again, mid-word, once they have gone.",
+		"hears the request pause politely each time someone walks by, and resume exactly where it left off, not a syllable lost.",
+	},
+	["dar.npc_meet.w27.meet.013"] = {
+		"The words come out smooth, practiced. Someone has heard them before me. I wonder what became of the others.",
+		"This request has been made before; I can hear it in how evenly it's spoken, like a path walked so often it no longer needs looking at.",
+	},
+	["dar.npc_meet.w27.meet.014"] = {
+		"Ask. The Alliance owes this city that much, and I'm the part of it standing here.",
+		"Whatever it is, consider it asked of a friend. That's what the banner's for, isn't it?",
+	},
+	["dar.npc_meet.w27.meet.015"] = {
+		"is given no key to the room, only a smooth carved token to hang by the door, and a calm assurance that nobody will mistake it.",
+		"receives a small wooden token instead of a key, its carving worn soft by other hands, and is told, kindly, that it will be enough.",
+		"runs a thumb over the carving on the room's token and wonders how many travelers before {g:him|her} have made the same small gesture.",
+	},
+	["dar.npc_meet.w27.meet.016"] = {
+		"The innkeeper asks which hours I keep, waking or sleeping, so the room can be kept quiet for them. Nobody has ever asked me that.",
+		"Not what I'll pay or how long I'll stay: which hours I sleep. The house will keep still around them, I'm promised.",
+		"I was asked when I sleep, not where I've come from. The question felt like being handed a blanket.",
+	},
+	["dar.npc_meet.w27.meet.017"] = {
+		"One room, please. If anyone asks for me, I'm resting, not hiding.",
+		"Is the room far? My legs have started voicing opinions.",
+		"Whatever's quietest. I've talked enough for a while; I'd like to be somewhere that doesn't answer.",
+	},
+	["dar.npc_meet.w27.meet.018"] = {
+		"The guest book is written in so many hands and alphabets that my name, when I add it, looks almost respectable among them.",
+		"Dwarven runes, a gnome's tidy print, a human's hurried scrawl, and pages of flowing Darnassian. My mark joins the crowd and doesn't stand out, which is all I ask.",
+	},
+	["dar.npc_meet.w27.meet.019"] = {
+		"waits while the innkeeper finishes setting a cushion straight for a guest who has not yet arrived, and has clearly been expected for some while.",
+		"stands at the counter as a chair by the wall is turned a little toward the room, ready for someone who is late, and whose lateness is being forgiven in advance.",
+	},
+	["dar.npc_meet.w27.meet.020"] = {
+		"The lesson stopped right where I expected it to begin. Enough for now, I was told. I've been turning over what enough meant ever since.",
+		"Three words and one demonstration, and I was dismissed. I came hoping for an hour of teaching and left with a riddle the size of a seed.",
+		"Short, almost curt: one thing shown, one thing said, and a nod toward the path. I suspect the rest is meant to happen out there, with nobody watching.",
+	},
+	["dar.npc_meet.w27.meet.021"] = {
+		"is asked to describe the last thing that went wrong out in the world, and sees the trainer listen to it more closely than to anything {g:he|she} got right.",
+		"starts to list what {g:he|she} has mastered and is gently stopped: the trainer wants the failures, in order, with details.",
+		"recounts a recent blunder, a little embarrassed, and is rewarded, at last, with the trainer's full attention.",
+	},
+	["dar.npc_meet.w27.meet.022"] = {
+		"Tell me what I'm doing wrong first. I'll remember that longer than the praise.",
+		"Don't be gentle on my account. I can be bruised and still listen.",
+	},
+	["dar.npc_meet.w27.meet.023"] = {
+		"The trainer favors one side, very slightly: an old hurt worn as easily as a cloak. Whatever caused it, the lesson it taught has clearly been kept.",
+		"There's a stiffness in one shoulder the trainer never mentions and never lets slow the demonstration. I learn as much from watching it worked around as from the lesson.",
+	},
+	["dar.npc_meet.w27.meet.024"] = {
+		"asks how long it will take before this comes easy, and gets by way of answer a shrug so graceful it almost counts as advice.",
+		"wants to know when {g:he|she} can move on to more and receives a small, elegant lift of one shoulder, which settles nothing and somehow everything.",
+	},
+	["dar.npc_meet.w27.meet.025"] = {
+		"reaches for a pair of gloves and has a different pair put gently into {g:his|her} hands instead, a size {g:he|she} hadn't thought to ask about.",
+		"picks out a strap and is quietly offered a shorter one, measured by eye against {g:his|her} shoulder, which turns out to fit perfectly.",
+		"asks for the larger pouch and is shown the smaller, with a tilt of the head that says it will hold everything {g:he|she} actually carries.",
+	},
+	["dar.npc_meet.w27.meet.026"] = {
+		"I was asked what I meant to do with it before the sale was agreed. I gave an honest answer and was sold it with a look of mild relief.",
+		"The merchant wanted to know what the thing was for. Apparently I passed; the coins were taken and the goods handed over as if to someone whose references had been checked.",
+	},
+	["dar.npc_meet.w27.meet.027"] = {
+		"No, don't tell me where it's from. I'll only feel worse when I lose it.",
+		"Could I have it without the story? I'm in a hurry, as hurry goes in this city.",
+	},
+	["dar.npc_meet.w27.meet.028"] = {
+		"Nothing is written down at this stall. Every sale goes into the merchant's memory, and I don't doubt for a moment that it stays there.",
+		"No tally, no receipt, no slate. I've been remembered instead, along with what I bought, and I find that more binding than any signature.",
+	},
+	["dar.npc_meet.w27.meet.029"] = {
+		"nods to a Sentinel who is checking the buckle of her boot by touch alone, her eyes never once dropping from the path.",
+		"watches a Sentinel retie a loose cord at her wrist without looking down, as if her hands kept a watch of their own.",
+		"passes a Sentinel tightening a strap at her shoulder, fingers busy, gaze fixed ahead, and is somehow still the thing she is looking at.",
+	},
+	["dar.npc_meet.w27.meet.030"] = {
+		"Two Sentinels at one post, an older and a younger. The younger watches the path; the older watches the younger. I may be the least observed thing around.",
+		"One Sentinel is teaching another, without a word I can hear: a glance, a tilt of the chin, a correction. I'm only scenery for the lesson.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.001"] = {
+		"Safe walking. If the paths fool you, stand still and a Sentinel will find you; it is quicker than the other way round.",
+		"Walk on. Should you lose your way, wait where you are. One of us always comes.",
+		"Off you go. And thank you for asking first; you would be surprised how few do.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.002"] = {
+		"May your road be quiet and your returns many.",
+		"Go out under the boughs, and come back under them.",
+		"Peace go with you. Not all of it: leave some for the city.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.003"] = {
+		"Mind the portal's glow. People step through it waving back at me, and the hippogryphs below find it very funny.",
+		"Watch your feet on the bridges. The moss is prettier than it is kind.",
+		"On your way. I will pretend I did not see you take the wrong turn at the start.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.004"] = {
+		"Bound for the mainland? Darkshore is not what it was. Keep to the road and your eyes open.",
+		"On any road through Ashenvale, give my sisters there a nod. They get few enough.",
+		"Should the boat take you to Auberdine, be careful past the town. The furbolgs out there are not themselves.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.005"] = {
+		"Go. I will be here. I am nearly always here.",
+		"Until next time. This post does not move, and neither do I.",
+	},
+	["dar.npcd_guard_bye.w27.gbye.006"] = {
+		"Go safely, ally. Our pact holds as long as the people in it do.",
+		"Be well. The Alliance is only words until someone walks it, and you are walking it.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.001"] = {
+		"The bank stands on Tradesmen's Terrace, beside the auction house. Look for the crowd that pretends not to be in a hurry.",
+		"Coin and bids both live on Tradesmen's Terrace. Head there and follow the people carrying more than they came with.",
+		"Tradesmen's Terrace has the bank, the auctioneers and the merchants. When you hear haggling done very politely, you have arrived.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.002"] = {
+		"The inn is on Craftsmen's Terrace, among the tailors and leatherworkers. You will smell the leather before you see the door.",
+		"Craftsmen's Terrace: thread, hides, herbs and potions, and the inn in the middle of them. Tired people find it without directions.",
+		"For a bed, Craftsmen's Terrace. For anything sewn, tanned or brewed, also Craftsmen's Terrace. It is a busy place.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.003"] = {
+		"The druids keep to the Cenarion Enclave. Walk toward the green and keep going until the path is more root than stone.",
+		"Cenarion Enclave, for the druids. Arch Druid Staghelm sits at the top of it; his students fill the rest.",
+		"If you seek a druid, the Enclave. If a druid is seeking you, there is little I can do.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.004"] = {
+		"The Temple of the Moon is the great hall with the fountain inside. The priestesses will find you before you find them.",
+		"The Temple of the Moon, past the gardens. Go there quietly; even I lower my voice at its door.",
+		"Priests and priestesses: the Temple of the Moon. The gardens around it are for walking, not for shortcuts.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.005"] = {
+		"Warriors, hunters and rogues train on Warrior's Terrace. Listen for bowstrings, and for my sisters correcting someone's stance.",
+		"Warrior's Terrace. When you hear somebody being told to try it once more, you are close.",
+		"For the fighting trades, Warrior's Terrace. Hunters too: you will know them by the animals waiting outside.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.006"] = {
+		"There are no hippogryphs in the city. Take the portal down to Rut'theran Village; their keeper has them by the shore.",
+		"Flight? Not from up here. The portal takes you to Rut'theran, at the foot of the tree, and the hippogryphs wait there.",
+		"The boat and the hippogryphs are both below, in Rut'theran Village. The portal is the quick way down, and the only sensible one.",
+	},
+	["dar.npcd_guard_directions.w27.gdir.007"] = {
+		"Every terrace has its trade. Tell me yours, and I will point the right way.",
+		"Name what you seek, not where you think it is. The city is kinder to the first kind of question.",
+	},
+	["dar.npcd_guard_open.w27.gopen.001"] = {
+		"Ask what you need. I have answered stranger questions on this watch than yours could be.",
+		"Your question is already halfway to me. Let the rest of it come.",
+		"Yes? I was watching the bridge, not ignoring you.",
+	},
+	["dar.npcd_guard_open.w27.gopen.002"] = {
+		"Do not mind the cat. She decides about strangers faster than I do, and she is rarely wrong.",
+		"My saber has looked you over already. You passed. Now it is my turn.",
+		"A yawn from the cat is a compliment, take it as a compliment. She saves her teeth for the ones she dislikes.",
+	},
+	["dar.npcd_guard_open.w27.gopen.003"] = {
+		"Peace on you, whoever you are. At first glance I cannot always tell who stands before me; that is what the second glance is for.",
+		"I give you welcome under the boughs. Speak your need, and the watch will hear it.",
+		"Walk in peace. If you bring none, the watch will lend you some, for as long as you stay.",
+	},
+	["dar.npcd_guard_open.w27.gopen.004"] = {
+		"Half the watch is in Ashenvale, so you get me. I will try to be both halves.",
+		"Most of my sisters are on the Ashenvale line. Those of us left here answer twice the questions. Go ahead.",
+		"The Warsong keep my sisters busy in Ashenvale. It is calmer up here, and calm needs watching too.",
+	},
+	["dar.npcd_guard_open.w27.gopen.005"] = {
+		"Forgive me if I speak slowly. I have stood this post so long that the words come after the looking.",
+		"You are the first to speak to me in a good while. I had nearly forgotten the sound of my own answers.",
+		"Mm? Yes. I was counting the bridges in my head. An old habit. Ask.",
+	},
+	["dar.npcd_guard_open.w27.gopen.006"] = {
+		"Let me guess: one terrace in, and the city turned you around. It does that to everyone.",
+		"Lost your way? No shame in it. I have walked these paths for years, and I still take the long way to the bank.",
+		"Looking for the way out? You are the fourth this watch. The portal is patient. So am I.",
+	},
+	["dar.npcd_guard_open.w27.gopen.007"] = {
+		"One of the Alliance. Good. The pact is young to us, and every friendly face makes it a little older.",
+		"Welcome, friend of the Alliance. We came late to that table, but we came to stay.",
+		"An ally, then the city is open to you. We have not forgotten who came to Hyjal.",
+	},
+	["dar.npcd_guard_open.w27.gopen.008"] = {
+		"Elune keeps the Temple; we keep the paths that lead to it. Which are you looking for?",
+		"The priestesses pray, and we watch while they do. Between the two, the city holds. How can I help?",
+		"May the goddess watch your road. Ours is this bridge, and it is well watched. What do you seek?",
+	},
+	["dar.npcd_guard_open.w27.gopen.009"] = {
+		"Speak. I am listening, even when my eyes are elsewhere.",
+		"Go on. The watch does not stop for talk, but I can do both.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.001"] = {
+		"Travel well. The bed will be made again before you reach the bottom of the steps.",
+		"Off you go. I will air the room, and it will wait for you as if nothing happened.",
+		"Safe roads. The blanket you left folded I will fold once more; it is how I say goodbye.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.002"] = {
+		"Take a piece of bread for the road. No, I insist; nobody leaves this house with empty hands.",
+		"Here, some dried fruit wrapped in a leaf. It travels better than you would think.",
+		"Before you go: a wedge of cheese. Wherever the road ends, it will taste of this place.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.003"] = {
+		"Mind the step on the way out. It was there before the inn, and it apologizes to no one.",
+		"Goodbye. If you forgot something, it is mine now. I am joking. Mostly.",
+		"Go on, then. The owl will sulk, but she sulks at everyone.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.004"] = {
+		"Sleep well wherever you sleep next. That is all anyone who keeps an inn ever really wishes.",
+		"Go gently. I hope the next roof is half as kind as this one tried to be.",
+		"If the world is unkind out there, you know where kindness keeps a spare room.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.005"] = {
+		"Come back whenever the city lets you. In the end, it lets most people.",
+		"The chair by the door will miss you. It gets so few people who actually sit in it.",
+	},
+	["dar.npcd_innkeeper_bye.w27.ibye.006"] = {
+		"Go in peace, guest of this house. The welcome does not leave when you do.",
+		"The house thanks you for keeping its quiet. Walk well, and walk back.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.001"] = {
+		"A gnome asked three Sentinels the way and got three very polite answers. He was found asleep in a flower bed in the Temple Gardens, perfectly content.",
+		"A gnome came in convinced the city hides its workshops on purpose. I told him we simply make less noise about them.",
+		"Some poor gnome walked every terrace twice looking for a forge. The druids gave him tea and a lecture.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.002"] = {
+		"One of the Enclave's druids walked in as a bear by mistake, sat down, and only changed back when the soup came.",
+		"The druids at the Enclave are short-tempered lately. Something about the tree, they say, and they say no more to anyone outside the Circle.",
+		"Word from the Enclave is that the Arch Druid wants more students. Word from the students is that they want more sleep.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.003"] = {
+		"A patrol of Sentinels came back from Ashenvale with tired cats and short words. Things there are not getting better.",
+		"The Sentinels back from the front ate without a word and left early. When they do not talk, the news is bad.",
+		"I hear the Warsong cut a little closer to Astranaar every month. Nobody here says it loudly.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.004"] = {
+		"The boat from Auberdine was late twice this week. The sailors blame the currents; the passengers blame the sailors.",
+		"People off the Darkshore boat say the furbolgs there have turned strange and angry. Nobody can tell me why.",
+		"A fisherman from Auberdine swore something huge rose under the boat on the crossing. His whole table swore it was the wine.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.005"] = {
+		"The priestesses ordered new robes for some rite at the Temple of the Moon. The tailors on the terrace have not slept properly in days.",
+		"Silver thread is selling out. Something at the Temple, they say, and nobody tells an innkeeper what.",
+	},
+	["dar.npcd_innkeeper_news.w27.inews.006"] = {
+		"The auctioneers had a shouting match. Well, a firm conversation. Here that counts as shouting.",
+		"Two merchants on Tradesmen's Terrace have been outbidding each other on the same bolt of cloth for days. Neither of them needs it.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.001"] = {
+		"Should you want this inn to be where your hearthstone brings you, say so. It is a soft place to land.",
+		"Plenty of travelers tie their stone to this house. The rooms are quiet enough that none of them regret it.",
+		"Shall I bind your hearthstone here? Wherever you wander, you would come back to the same quiet ceiling.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.002"] = {
+		"If you are after ale, you will be disappointed, and you will not be the first. We serve juice, wine, and an apology.",
+		"The dwarves ask for stout every time. I pour them moonberry juice, and they drink it grumbling, to the last drop.",
+		"There is wine, and there is juice. A gnome once asked me what else. I said patience.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.003"] = {
+		"Sit before you say anything. Whatever it is will keep, and so will I.",
+		"Tell me what you need once your shoulders have come down. Nobody rushes in this room.",
+		"Put your pack down first. Packs talk over people, and I would rather hear you.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.004"] = {
+		"The room upstairs has the better view and a resident owl. She was here first, so the rafters are hers.",
+		"Upstairs is quieter, except for the owl, who has opinions.",
+		"Rooms? Two kinds: the ones with an owl outside the window, and the ones the owl comes in to visit.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.005"] = {
+		"Warm bread, soft cheese and fruit picked on this side of the tree. Sit, and a little of each is yours.",
+		"Hungry? The cheese is local and sharp, the bread plain and honest. They argue well together.",
+		"Fruit, bread and a wedge of blue cheese. Simple food, made by people who were never in a hurry.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.006"] = {
+		"Let this table take you in. In this house, guests are counted before coin.",
+		"A guest at the door is a gift to the house. Come in, and let me be the one to say so.",
+		"Come in. The house was made for guests; empty, it is only a row of rooms.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.007"] = {
+		"The tapping you hear is the leatherworkers on the terrace. They stop when they run out of hide, which is never.",
+		"Pay no attention to the smell from the tanners. After the first cup it is almost cozy.",
+		"A faint smell of herbs in the room? Blame the alchemists outside. Guests rarely complain; most of them sleep better for it.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.008"] = {
+		"Friends of the Alliance get the corner by the window. A small privilege, but it is mine to give.",
+		"For those who stand with us in the Alliance, the first cup is on the house. Do not ask me why the second is not.",
+	},
+	["dar.npcd_innkeeper_open.w27.iopen.009"] = {
+		"Familiar face or not, come in. I see so many travelers that I have stopped guessing.",
+		"A room, a meal, or just a chair out of everyone's way? I can do all three.",
+		"Take your shoes off if you like. The floor is warm wood, and it likes bare feet.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.001"] = {
+		"Oil the leather before it dries, and it will forgive you anything.",
+		"Keep it out of the salt air and it will keep you.",
+		"Take care of it and it will do the same for you. Things are simple that way.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.002"] = {
+		"Come back when it wears out. Or when you lose it, which happens more often.",
+		"If anyone asks where you bought it, point. Do not describe; point.",
+		"Off you go. Tell the auction house I said hello. They will know what I mean.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.003"] = {
+		"Safe paths. I like to think something of mine goes everywhere you go.",
+		"It is a good feeling, knowing what I made is out walking the world.",
+		"Go well. Whatever happens out there, it was well made in here.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.004"] = {
+		"Thank you for choosing slowly. It makes the parting easier for both of us.",
+		"Mind the portal. Things tumble out of bags when people step through looking back.",
+		"This stall will be here. It has stood longer than the bridge in front of it.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.005"] = {
+		"May it serve you, and may you never need to bring it back.",
+		"What I sell is meant to be used, not kept for best. Use it hard.",
+	},
+	["dar.npcd_merchant_bye.w27.mbye.006"] = {
+		"Peace on your road. May what you carry weigh less than what it saves you.",
+		"Fare you well. If you ever meet the hands that made it, thank them; they are mostly mine.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.001"] = {
+		"Silk is easy to come by and leather is not. The Warsong in Ashenvale drive the game off, and the tailors are enjoying it.",
+		"The herb pickers say the glades of Darkshore are turning sour. My shelves noticed before they did.",
+		"Someone bought every empty vial on the terrace the other day. The alchemists are pretending not to be curious.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.002"] = {
+		"A dwarf came through looking for a pick, and would not believe there is little mining done in the crown of a tree.",
+		"The human traders off the boat want everything by the crate. We are not used to crates.",
+		"A gnome tried to sell me a device that sorts coins. I told him my hands already do that, and they never explode.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.003"] = {
+		"The auctioneers complain the hall is too quiet for proper bidding. Too quiet. In this city. Imagine.",
+		"Someone left a whole bolt of cloth on a bridge, and two Sentinels guarded it until the owner came back for it.",
+		"Two alchemists on Craftsmen's Terrace are not speaking. Their stalls face each other. It is very tense.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.004"] = {
+		"The fletchers cannot keep up. Every Sentinel bound for Ashenvale wants a full quiver, and a spare.",
+		"Talk is the boat will make more crossings. There is always talk the boat will make more crossings.",
+	},
+	["dar.npcd_merchant_news.w27.mnews.005"] = {
+		"Moonberry juice is going fast. A party of dwarves discovered they like it after all, and told nobody.",
+		"A merchant from Stormwind came asking whether we sell timber. In the crown of a tree. I sent him to the druids for a lecture.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.001"] = {
+		"Touch what you like. If it does not sit right in your hand, it is not yours, whatever it costs.",
+		"Pick things up. Weigh them. A thing chosen by the eye alone is only half chosen.",
+		"Hold it a while before you decide. Good work warms to the hand that is meant for it.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.002"] = {
+		"Yes, I have kept this stall a long time. No, I do not remember the last bargain I gave.",
+		"You will find no shouting here. If you want to be shouted at about prices, there is always the auction house.",
+		"Ah, someone who stopped. Most people walk past admiring the stall and then buy at the auction house.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.003"] = {
+		"Good timing. New stock came up from Rut'theran a little while ago, still smelling of the sea.",
+		"Fresh off the boat: a few things from the mainland, and a few the mainland would like back.",
+		"Some of this crossed from Darkshore on the last boat. The rest never left the tree.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.004"] = {
+		"I made half of what is here myself. The other half I chose, which is nearly as personal.",
+		"Take your time. I would rather sell one thing well than five things badly.",
+		"If nothing here suits you, say so. I will remember, and next time there may be something.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.005"] = {
+		"Do not mind the wisp drifting over the stall. It likes the colors of the cloth, and it never buys.",
+		"The wisp by the awning is harmless. It just drifts toward whatever is brightest, which is usually the silk.",
+		"That little light keeps visiting my counter. I have stopped shooing it; it is good for business.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.006"] = {
+		"Be welcome at my stall. What is sold here was made to outlast the hands that made it.",
+		"Greetings. Everything here was made with time and care, and I sell it with both.",
+		"Peace on your purse and your path. Look, and choose with care.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.007"] = {
+		"Someone from the Alliance. Good. Allied coin spends the same, but it is pleasanter to take.",
+		"For friends of the Alliance, the good shelf. Not cheaper, mind you; just better.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.008"] = {
+		"What will it be? Something for the road, something for the hands, or something just to look at?",
+		"Name the need and I will find the thing. That is the whole of my trade.",
+		"Say what you are after. If I do not have it, I will tell you who does; there is no shame in that up here.",
+	},
+	["dar.npcd_merchant_open.w27.mopen.009"] = {
+		"Every visitor wants something carved, something green, or something that glows. I can do two of the three.",
+		"If it glows, it is not mine; ask the priestesses. If it is carved or woven, you have come to the right stall.",
+		"I sell what lasts. If you want something that breaks within a week, the boat leaves from Rut'theran.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.001"] = {
+		"Cloth woven on Craftsmen's Terrace, thread in more shades of blue and violet than you have names for, and patience in every seam.",
+		"Linen for the road, silk for when the road is over, and wool for the sea crossing.",
+		"Bolts of cloth, spools of thread, and bags that keep their shape after years of being sat on.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.002"] = {
+		"Dried herbs, empty vials, and a few things already brewed by people who know what they are doing.",
+		"Leaves for tea, roots for poultices, and a few powders I would ask you to keep away from your eyes.",
+		"For those who mix their own: vials, flasks, and herbs gathered in the glades of Teldrassil.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.003"] = {
+		"Fruit, bread, sharp cheese and juice. Plain food that will not spoil before you reach the next town.",
+		"Something to eat on the road: dried fruit, travel bread, cheese wrapped in leaves.",
+		"Food for the journey. Nothing fancy; it is meant to be eaten tired, standing up.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.004"] = {
+		"Strings that do not fray in the damp, quivers that do not creak, and arrows by the bundle.",
+		"For hunters: strings, quivers and fletched shafts. For everyone else: the same, if you are curious.",
+	},
+	["dar.npcd_merchant_wares.w27.mwares.005"] = {
+		"Leather goods: belts, bags, gloves, and straps for whatever needs strapping.",
+		"Bags, mostly. Everyone who walks this city ends up carrying more than they meant to.",
+	},
+	["dar.npcd_trainer_open.w27.topen.001"] = {
+		"Show me what you already know. Then we will see what is worth adding.",
+		"Start with what you can do without thinking. That is where every lesson begins.",
+		"Before I teach you anything, let me watch your hands work. They tell me more than you will.",
+	},
+	["dar.npcd_trainer_open.w27.topen.002"] = {
+		"Some of what I teach is older than this tree. Handle it gently.",
+		"I learned this from a teacher who learned it before the Sundering. It has hardly changed, and it will not be rushed.",
+		"There is no shortcut here. We have had a very long time to look for one.",
+	},
+	["dar.npcd_trainer_open.w27.topen.003"] = {
+		"Ah, a student. You have the look: half eager, half hoping I will go easy.",
+		"I am told I am a hard teacher. I am told so mostly by people who learned.",
+		"Sit, or stand. You will be doing the second a great deal anyway.",
+	},
+	["dar.npcd_trainer_open.w27.topen.004"] = {
+		"You came to learn on your own feet. That is the hard part; the rest is only work.",
+		"Whoever walks up to me asking to be taught is braver than they think. Now, let us see.",
+	},
+	["dar.npcd_trainer_open.w27.topen.005"] = {
+		"Ready when you are. There is no bell here; we start when you stop fidgeting.",
+		"Tell me what you feel you are missing. Then I will tell you what you are actually missing.",
+	},
+	["dar.pray.w27.pray.001"] = {
+		"Mother of the silver path, Elune: keep my steps true on these terraces and beyond them.",
+		"Goddess of my people, Elune, keep watch over those who stand guard in Ashenvale, and over me a little.",
+		"Hear me, Elune, as my people have asked you for ages: keep this young tree, and all who live in it.",
+	},
+	["dar.pray.w27.pray.002"] = {
+		"Goddess, I count years now, as I never had to before. Let me spend them well under your watch, Elune.",
+		"My people gave up forever at Hyjal. Elune, help me use the years that are left with grace.",
+		"Since Hyjal my years have an end. Keep me, Elune, from wasting a single one of them.",
+	},
+	["dar.pray.w27.pray.003"] = {
+		"Great tree beneath these terraces, hold fast. Many sleep in your branches who have nowhere else.",
+		"Roots below, boughs above: keep safe everyone in between, for one more turning of the year.",
+		"Whatever lives in this tree and listens: grow slowly, grow well, and carry the city gently.",
+	},
+	["dar.pray.w27.pray.004"] = {
+		"Whatever listens: if this tree truly grew without the old blessings, as some druids murmur, let it have mine. It's small, but freely given.",
+		"Some say Teldrassil was planted without a blessing. Whoever hears this: I give it mine, for what that's worth.",
+		"If the tree lacks a blessing, as the uneasy say, then you who hear me: count this one.",
+	},
+	["dar.pray.w27.pray.005"] = {
+		"Water of this city, never in a hurry: carry off the dust of the road, and what's under it.",
+		"Streams that run through every terrace: take a little of my weight with you as you pass.",
+		"Quiet water, I've nothing to offer but the asking: let me go as calmly as you do.",
+	},
+	["dar.pray.w27.pray.006"] = {
+		"Whoever hears prayers in this city: be with those fighting in Ashenvale, and with the trees that cannot step aside.",
+		"Spirits of the old forests, if any of you climbed up here: keep the Sentinels in Ashenvale, and the woods they guard.",
+		"Let fewer trees fall in Ashenvale, whatever hears me, and fewer of those who stand among them.",
+	},
+	["dar.pray.w27.pray.007"] = {
+		"Lamps that burn here without anyone asking: stay lit for whoever is still out on the roads.",
+		"Small lights along the paths, keep on. Somebody far away is walking home by the memory of you.",
+	},
+	["dar.reputation_change.w27.standing.001"] = {
+		"Good word about me from somewhere. Under all this patience it feels a small, quick thing, and I'll enjoy it quickly before it's put in perspective.",
+		"My name has risen a step in someone's estimation. In a city where esteem is grown like bark, slowly and in rings, I'll take a quick gain where I find it.",
+		"Someone's opinion of me has improved. Nobody here will hurry to mention it, and that suits me fine.",
+	},
+	["dar.reputation_change.w27.standing.002"] = {
+		"Did anyone else feel that? No? Someone, somewhere, has just started liking me.",
+		"I'm better thought of now. Please, nobody congratulate me all at once.",
+		"Good news about my name. I'd celebrate, but this doesn't look like a city that whoops.",
+	},
+	["dar.reputation_change.w27.standing.003"] = {
+		"My standing slipped somewhere. In a city where a grudge can outlast a kingdom, I very much hope it wasn't here.",
+		"Thought less of, somewhere. I glance at the passers-by as if one of them might know. None of them do, or none of them show it, which here is the same.",
+		"A name worn down a little. Among people who keep their opinions for centuries, I'd rather not ask where.",
+	},
+	["dar.reputation_change.w27.standing.004"] = {
+		"pauses on the path as though someone had called {g:his|her} name from far off, finds no one there, and keeps only the sense of having been spoken well of.",
+		"stops for a moment between two stalls, listening to nothing in particular, with the faint look of someone who has just been praised in another room.",
+	},
+	["dar.reputation_change.w27.standing.005"] = {
+		"walks on with {g:his|her} eyes lowered a fraction, the way one does after an apology that wasn't accepted.",
+		"lets a kaldorei pass first on a narrow bridge with more courtesy than usual, as if paying down a debt nobody here knows about.",
+	},
+	["dar.thanks.w27.thank.001"] = {
+		"Here, take this flower in return. They grow on every step, so it's a modest gift. Thanks.",
+		"I'd give you a flower, but the city's already given you thousands. Thanks all the same.",
+		"If I knew which flowers mean gratitude in Darnassus, I'd pick you one.",
+	},
+	["dar.thanks.w27.thank.002"] = {
+		"I'm in your debt. In Darnassus, I gather, debts are remembered for centuries. I'll aim for sooner.",
+		"Consider me in your debt. The kaldorei keep such accounts for an age; I'll settle mine faster.",
+		"Grateful, truly, and in this city that's a long-term arrangement.",
+	},
+	["dar.thanks.w27.thank.003"] = {
+		"Thank you. Done as gently as everything else in Darnassus.",
+		"That was done so gently I almost missed it. Thanks; this city suits you.",
+		"Kind, and not a word too many. I'm grateful.",
+	},
+	["dar.thanks.w27.thank.004"] = {
+		"That moves you ahead of the fountains on my list of favorite things in the city. Thanks.",
+		"Thank you. You now rank above the fountains and just below the moonberry juice.",
+		"Thanks! You've overtaken the falls as the best thing I've found on these terraces.",
+	},
+	["dar.thanks.w27.thank.005"] = {
+		"Thank you. The druids say a kindness planted in Teldrassil puts down roots. Watch yours grow.",
+		"My thanks. A druid once told me kindness takes root faster up here than anywhere. I believe it now.",
+		"Thanks. Kindness grows quickly in this city, or so the druids claim. I'll water yours.",
+	},
+	["dar.thanks.w27.thank.006"] = {
+		"Said softly, like everything in Darnassus, but meant at full volume. Thanks.",
+		"Thanks. In any other city I'd say it louder. Take it as loud.",
+		"My thanks. Quietly given, because of where I am, but there's plenty of it.",
+	},
+	["dar.thanks.w27.thank.007"] = {
+		"Among my people gratitude is meant to last as long as memory, and mine is long. Thank you.",
+		"My thanks, given the way the kaldorei give it: once, quietly, and for good.",
+	},
+	["dar.thanks.w27.thank.008"] = {
+		"Thanks. I'd carve your name on a tree, but the druids would never forgive me. I'll remember it instead.",
+		"I'd mark it on a branch somewhere, if I wanted a lecture from a druid. Thanks all the same.",
+		"Thanks. In another forest I'd carve it into the bark. In this one I'd be thrown off the tree.",
+	},
+	["dar.thanks.w27.thank.009"] = {
+		"A city this grand can make anyone feel small. You just made it feel kind.",
+		"Thanks. All this beauty is a bit much for one person sometimes. That helped.",
+		"I'm grateful. Darnassus is lovely, and lovely can be lonely. Less so now.",
+	},
+	["dar.thanks.w27.thank.010"] = {
+		"May there be a lamp lit for you wherever you stop. Thanks.",
+		"May you always find a lamp burning and a door open; you've earned both.",
+		"I'm grateful. May every path you walk be as well lit as these.",
+	},
+	["dar.thanks.w27.thank.011"] = {
+		"That's the quickest thing that's happened to me in this whole city. Thanks!",
+		"Thanks! That was fast. By kaldorei measure, practically instantaneous.",
+		"So prompt! Someone around here is going to call you hasty. Thanks.",
+	},
+	["dar.thanks.w27.thank.012"] = {
+		"Thanks. If you ever get lost on these terraces, look for me; I know every wrong turn by heart.",
+		"I can't repay it with much, but I can name every wrong turn between the bank and the temple. Thanks.",
+		"Thanks. One day I'll repay you with directions: the long way, the wrong way, all of them.",
+	},
+	["dar.thanks.w27.thank.013"] = {
+		"I'm keeping that one, pressed flat like a leaf between pages. Thank you.",
+		"Thanks. That goes between the pages, with the flowers I've pressed from this city.",
+		"Some keepsakes are leaves pressed in a book. This one I'll keep in my head. Thanks.",
+	},
+	["dar.thanks.w27.thank.014"] = {
+		"In a city built by people who lost so much, kindness feels like planting something. Thank you.",
+		"The kaldorei rebuilt all of this out of loss. A kindness like yours belongs in it. Thanks.",
+	},
+	["dar.toast.w27.toast.001"] = {
+		"Cups up! It's moonberry juice; the innkeeper looked so let down when I asked for anything stronger.",
+		"Raise them high: moonberry juice, the finest in Kalimdor, and the only thing the innkeeper would pour me.",
+		"Here's to moonberry juice! Purple, sweet, and somehow judging me.",
+	},
+	["dar.toast.w27.toast.002"] = {
+		"To the druids, who tend a tree the size of a mountain and never once complain about the pruning.",
+		"A cup for the Cenarion Circle: they keep this whole city growing, one patient leaf after another.",
+		"Drink with me to the druids of the Enclave. The tree grows; they make sure it grows kindly.",
+	},
+	["dar.toast.w27.toast.003"] = {
+		"Lift a cup for the Sentinels in Ashenvale. They'll never taste it, but someone ought to drink to them.",
+		"Here's to the ones standing guard far from these terraces. May their watch be dull and their return early.",
+		"One for the Sentinels holding the forest. Raise it quietly; they'd prefer it that way.",
+	},
+	["dar.toast.w27.toast.004"] = {
+		"To those who fell at Hyjal. My people remember every one of them, and so will this cup.",
+		"A cup for Hyjal, and for the forever my people gave up there. It was worth it. It was.",
+		"For the old forests and the old Well, and for everyone who never came up the tree with my people.",
+	},
+	["dar.toast.w27.toast.005"] = {
+		"To the Alliance, from the stone of Stormwind to the boughs of Darnassus. May it hold.",
+		"Let this one be for the Alliance, and the long roads between its cities. May every one of them stay open.",
+		"Cups high for the Alliance. Ironforge, Stormwind and Darnassus: a long way apart, and still one table.",
+	},
+	["dar.toast.w27.toast.006"] = {
+		"Here's to discretion: the city's, the Sentinels', and, I hope, yours.",
+		"To the most discreet city in Kalimdor. Whatever's said at this table stays very, very quiet.",
+		"A toast to keeping secrets, in the one city where nobody raises a voice enough to spill one.",
+	},
+	["dar.toast.w27.toast.007"] = {
+		"To slow hours and nowhere in particular to be. Darnassus is good at both.",
+		"To doing nothing, properly, the way this city does it.",
+	},
+	["dar.travel.w27.stone.001"] = {
+		"I was halfway through a bow to someone on the path when the stone took me. I hope they finished theirs.",
+		"Mid-greeting, the stone pulls. I'll owe that kaldorei the rest of a courtesy, and I suspect it will be remembered.",
+		"Gone with a nod only half made. In a city this careful about manners, that will bother me longer than the trip.",
+	},
+	["dar.travel.w27.stone.002"] = {
+		"lets the hearthstone gather its glow while an owl on a branch above turns its whole head to watch, and is gone before the head turns back.",
+		"draws the stone's glow up in cupped hands beside a stall, and the stallkeeper, without looking up, moves a basket out of the way of the light.",
+		"leaves the path so quietly that the only sign is a loose petal settling slowly where {g:he|she} stood.",
+	},
+	["dar.travel.w27.stone.003"] = {
+		"Keep my place, will you? I won't be long.",
+		"If anyone asks, I was here a moment ago.",
+		"Tell the others I'll be back. They'll hardly have noticed.",
+	},
+	["dar.travel.w27.stone.004"] = {
+		"The stone is warm and the city is cool, and for a moment I'm holding both. Then only the stone.",
+		"A warm weight in my palm, cool green air on my face, and then the warmth wins.",
+		"My fingers close on the warm stone and let go of the cool rail in the same moment. Only one of them comes with me.",
+	},
+	["dar.travel.w27.stone.005"] = {
+		"pockets a seed pod picked up from the path, the only piece of Darnassus that will be making the trip.",
+		"tucks a curl of pale bark under a strap as the stone begins to glow: a small keepsake, taken without asking.",
+	},
+	["dar.travel.w27.stone.006"] = {
+		"Of all the long walks in this city, the one I'll never have to make is the walk out. The stone sees to that.",
+		"Leaving is the only short distance Darnassus has. Everything else here takes the long way round.",
+	},
+	["dar.travel.w27.stone.007"] = {
+		"Leaving a city of the long-lived always feels like walking out halfway through a conversation that will go on just the same without me.",
+		"Whatever was being said around me will still be being said when I'm back. Here, I only ever step out of the middle of things.",
+		"The city doesn't pause for my going. It wasn't pausing for my staying either. I find that oddly kind.",
+	},
+	["dar.travel.w27.stone.008"] = {
+		"is gone between one step and the next, and a kaldorei child who saw it tugs at a grown-up's sleeve to report the fact, very gravely.",
+		"vanishes in front of a small child, who considers the empty space, decides it is not worth crying about, and goes back to a game of pebbles.",
+		"lets the stone flare beside a pair of children, who stop their game to watch with the solemn interest of very young elves.",
+	},
+	["dar.travel.w27.stone.009"] = {
+		"I'll be back before anyone here has noticed I left. That isn't boasting. It's arithmetic.",
+		"See you all shortly. Shortly by my count, I mean; by yours you'll barely have blinked.",
+	},
+	["dar.travel.w27.stone.010"] = {
+		"This tree took years of druids' work to grow so tall. The stone undoes all that height in the time it takes to close my hand.",
+		"All that climbing the tree has done, year on year, and my small stone gets past it in a moment without even trying.",
+	},
+	["dar.weather_change.w27.bright.001"] = {
+		"spots the hippogryphs back over the canopy as the clouds go, riding the clear air up and down in long lazy loops, as if testing that it holds.",
+		"sees a hippogryph lift out of the leaves the moment the sky clears, then another, until a whole loose flock is turning above the crown.",
+		"follows the hippogryphs with {g:his|her} eyes as they come back into the cleared sky one after another, taking back the space above the leaves.",
+	},
+	["dar.weather_change.w27.drizzle.001"] = {
+		"notices a rain so fine that it never quite falls, only settles, silvering the fur of a great cat asleep on a wall without waking it.",
+		"watches a priestess crossing a bridge in the drizzle shake the fine drops from her hair with one turn of her head, and walk on wearing the rest.",
+	},
+	["dar.weather_change.w27.drizzle.002"] = {
+		"Is this rain? It's barely trying. The tree must be keeping the rest for itself.",
+		"A drizzle, up here. Even the weather minds its manners in Darnassus.",
+	},
+	["dar.weather_change.w27.haze.001"] = {
+		"In this fog the falls sound close enough to touch, and the voice I'm sure is right beside me belongs to someone three bridges away.",
+		"The fog has rearranged the city by ear. The water seems to be everywhere at once, and nothing is quite as far away as it sounds.",
+		"What I took for the edge of the lake was a puddle. The lake, I'm told, is somewhere off to my left.",
+	},
+	["dar.weather_change.w27.haze.002"] = {
+		"ducks without meaning to as an owl passes close in the fog, a soft rush of wings and then nothing, not even a shape.",
+		"hears the owls of the city calling to each other through the fog, low and round, the only voices that seem to know exactly where they are.",
+		"feels something feathered brush past {g:his|her} hood in the mist and turns too late to see anything but white.",
+	},
+	["dar.weather_change.w27.haze.003"] = {
+		"watches a dwarf turn in a slow, lost circle in the fog until a Sentinel takes shape at his elbow, points once, and walks him to the next bridge without a word.",
+		"comes across a gnome standing very still in the mist, consulting a map that can no longer help him, until a passing elf turns him gently by the shoulders to face the right way.",
+		"spots a human visitor moving through the fog with one hand on the railing, step by careful step, while an elf strolls past the other way with both hands free, humming.",
+	},
+	["dar.weather_change.w27.haze.004"] = {
+		"The fog makes the city smell more of itself. Wet bark, crushed moss, the sweet heavy flowers along the paths: all of it hangs in the air and won't move on.",
+		"Mist holds every smell in place. I can tell where the herbalists are working three terraces off, and where someone has trodden on the moss.",
+		"In fog the tree smells green all the way through, like a stem snapped open. I keep wanting to look for the break.",
+	},
+	["dar.weather_change.w27.haze.005"] = {
+		"comes upon an herbalist stringing fine cloths between two branches in the fog, and sees each one already darkening as it drinks the mist.",
+		"notices a gardener of the temple setting out shallow dishes under the dripping leaves, collecting the fog's water drop by drop for the seedlings.",
+		"lingers by an elf who wrings a cloth heavy with mist into a jar, hangs it back on its line, and waits, unhurried, for the fog to soak it through once more.",
+	},
+	["dar.weather_change.w27.haze.006"] = {
+		"If you hear a splash, I meant to do that.",
+		"Mind the edge. I'd tell you where it is, but the fog hasn't told me.",
+		"Fog's in. I'll be the shape bumping into things.",
+	},
+	["dar.weather_change.w27.haze.007"] = {
+		"This fog came up from the same water that lies against Darkshore. They say it settles on the broken towns there in just this way, as if keeping watch over what's left.",
+		"Mist off the sea. Across that water the ruins of Darkshore are standing in the same white, with no one left there to light a lamp.",
+		"The fog makes no difference between this young city and the old ones we left on the far shore. It covers both the same way, gently, as if it can't tell them apart.",
+	},
+	["dar.weather_change.w27.haze.008"] = {
+		"sees the fog come in under an archway and spread along the floor in a low white sheet, flowing round ankles and table legs and settling like something that means to stay.",
+		"marks the mist drifting through a doorway at knee height, slow and thin, until the floor of the hall is lost and everyone seems to be wading.",
+	},
+	["dar.weather_change.w27.haze.009"] = {
+		"For a moment the fog thinned and one island stood out on the lake, a single tree on it, perfectly clear. Then the white folded over it, and I'm not sure I didn't imagine it.",
+		"A gap opened in the mist just long enough to show me one bough far above, dark and enormous, and closed before I could find where it joined the rest.",
+	},
+	["dar.weather_change.w27.squall.001"] = {
+		"looks up as the lightning comes, and finds that up here it arrives green, sifted through so many layers of leaf that it reaches the path like light seen through deep water.",
+		"notices that each flash over the crown lands on the terraces tinted green, filtered through bough after bough before it ever touches the stone.",
+		"blinks at a flash high above the canopy; by the time it has worked down through the leaves it is only a pale green flicker, oddly gentle for what it is.",
+	},
+	["dar.weather_change.w27.squall.002"] = {
+		"There's a cup of water on the ledge beside me, and with every gust its surface shivers into rings. Nobody has touched it. The whole city is moving, just very slightly.",
+		"I set my cup down and watched it. Each time the storm leans on the crown, the water inside trembles. I've decided to stop watching it.",
+		"The floor isn't moving. I keep telling myself so, and the water in my cup keeps quietly disagreeing.",
+	},
+	["dar.weather_change.w27.squall.003"] = {
+		"watches a leatherworker hurry along a rack of hanging hides as the storm builds, knotting each one down at the corners before the next gust can take it.",
+		"keeps out of the way of a crafter wedging smooth stones onto the corners of a cloth spread over a bench of half-finished work, then adding one more for luck when the thunder comes back.",
+		"notices the stallkeepers working without a word as the thunder grows, tying, folding and weighting things down with the ease of people who have done this before.",
+	},
+	["dar.weather_change.w27.squall.004"] = {
+		"The storm in the crown sounds exactly like surf: a long roar building far overhead, breaking, drawing back. The sea is down below, and here it is anyway, up in the leaves.",
+		"Up there the boughs are roaring like breakers on a beach. I keep turning toward the sea out of habit, and the noise is coming from the wrong direction entirely.",
+		"Thunder, then that long rushing roar through the canopy, then a pause, then the roar once more. A whole shoreline hanging over my head.",
+	},
+	["dar.weather_change.w27.squall.005"] = {
+		"stops to watch the storm wind catch one of the city's falls halfway down and tear its spray sideways, so that for a moment the water seems to fall across the air instead of through it.",
+		"sees the lake shiver under the gusts, small hard wavelets slapping at the shores of the islands where the water is usually as flat as a carried tray.",
+		"follows a gust as it takes the plume of a waterfall and flings it over the path in a cold white sheet, then lets it drop back as if nothing had happened.",
+	},
+	["dar.weather_change.w27.squall.006"] = {
+		"Never thought I'd want to be lower in a storm. Rut'theran sounds very cozy right now.",
+		"There's a branch up there the size of a road, deciding whether to stay put. Let's not stand under it.",
+		"What thunder. I'll admire it from somewhere with fewer branches, if this city has such a place.",
+	},
+	["dar.weather_change.w27.squall.007"] = {
+		"On Hyjal a storm passed over the World Tree like weather over a mountain. Here I feel every gust in the floor, and I cannot help listening for something to give.",
+		"Our old tree never trembled for thunder. This one is young, and so, I think, are we again: easily startled, and pretending not to be.",
+		"When the crown sways I find myself gripping the rail the way one steadies a sapling in the wind. Some druids say Teldrassil has no blessing but ours. Perhaps that is why the storms feel personal.",
+	},
+	["dar.weather_change.w27.squall.008"] = {
+		"glances over at a Sentinel's nightsaber pacing a tight circle at every peal of thunder, ears flat, until she rests one hand on the back of its neck and it lies down under her palm.",
+		"notices a pair of great cats pressed low against a wall, tails lashing, their eyes fixed upward on a storm they can hear and cannot fight.",
+		"passes a nightsaber that has squeezed itself, with great care and no dignity at all, into a gap between two roots, flinching each time the thunder rolls.",
+	},
+	["dar.weather_change.w27.squall.009"] = {
+		"overhears a priestess counting softly aloud after each flash, and a novice beside her counting with her, both falling silent together when the thunder answers.",
+		"passes an old priestess teaching a young one to measure the storm: a flash, a slow count in a low voice, then the thunder, and a nod as if the number pleased her.",
+	},
 ]==])

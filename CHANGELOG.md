@@ -8,6 +8,31 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W27: the small pools of the capitals Thunder Bluff, Stormwind City and Darnassus (issue #138)
+
+The twenty-seventh content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the small pools of the
+**capital Thunder Bluff** (1,256 texts), **Stormwind City** (911) and **Darnassus** (686 of 699), condition `zone`.
+**1,071 intentions, 2,853 texts per language**, fourteen parallel writer subagents (authors `ai-w27-<unit>`, Opus at
+medium effort), trimmed to each pool's need (2 third variants dropped), through the archive (drafts, `cli dups --state
+draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids
+`thb.|sw.|dar.<event>.w27.<family>.NNN`. The addon goes from 33,645 to **34,716 intentions** and from 80,642 to
+**83,495 texts per language**. [Review sheet](docs/content/reviews/W27.md).
+
+- **Added: Thunder Bluff**: its rises (`subzone_enter` 289), rest (175), weather (164) with dawn and dusk (20 each),
+  the commands said there (219), NPC meetings (64), returns (52), hearthstone (26), reputation (13), NPC dialogue (214).
+- **Added: Stormwind City**: farewell, thanks, jest, pray, toast, greet (244), returns (76), hearthstone (43),
+  reputation (21), dawn and dusk (61), and the dialogue of guards, innkeepers, merchants, the gryphon master and
+  trainers over 24 nodes (466).
+- **Added: Darnassus**: weather (58), dawn and dusk (20 each), the commands (220), NPC meetings (76), returns (52),
+  hearthstone (26), reputation (13), NPC dialogue (201). **Left out:** `npcd_flightmaster_open` (13): Darnassus has no
+  flight master, the pool cannot fire (the need model still asks for it).
+- City rules as in W16-W26; no `indoors = true` anywhere.
+- **Gap after W27:** soft and strict 0; random gap **196,111** (was 198,964). **68 waves** left.
+- **Measured.** `bench_pool` 1x 35.5 / 16x 35.9 (1.01 times; gate 1.25). `bench_scale` (twice each, identical):
+  memory main 72.6 -> W27 75.0 MB, B/rule 10k 1,222 -> 1,172, 50k 1,258 -> 1,254. `bench_trial --long 20` seeds 1-5:
+  orc 9.4 h / 1.2% and troll 9.3 h / 1.6% identical; human 11.4 h / 1.5% -> 11.9 h / 1.6% (Stormwind lines reached).
+- **Tests:** counts: base intentions 34673, lines loaded 34680; README totals.
+
 ### Content wave W26: the small pools of the capitals Ironforge and Undercity (issue #138)
 
 The twenty-sixth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need. Its pools were the first
