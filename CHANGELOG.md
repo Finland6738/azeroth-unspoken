@@ -8,6 +8,39 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W30: the priest (issue #138)
+
+The thirtieth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the first priest row, the
+**class Priest** (2,974 texts), condition `class`. **1,327 intentions, 2,974 texts per language**, thirteen parallel
+writer subagents (authors `ai-w30-<unit>`, Opus at medium effort), trimmed to each pool's need (5 third variants
+dropped, and one variant that assumed every priest trained in a temple), through the archive (drafts, `cli dups
+--state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids
+`cls.priest.<event>.w30.<family>.NNN`. The addon goes from 37,378 to **38,705 intentions** and from 89,443 to **92,417
+texts per language**. [Review sheet](docs/content/reviews/W30.md).
+
+- **Added: the priest** (`base_classes`, 1,327 intentions): `muse` 1,865 in nine angles (prayer and doubt, healing and
+  its cost, the holy and the shadow and the discipline between them, the sick and the dying, sermons and counsel, robes
+  and the everyday life of the calling, wit and pride, and each race's faith with a `race` condition: the Holy Light of
+  humans and dwarves, Elune of the night elves, about 69 texts each; the loa of the trolls and the shadow and the
+  burning Light of the Forsaken, about 104 each) and `battle` 1,109 in four (the first word of the fight, the healer at
+  the start of a fight alone or in a group, the foe by creature type, strength, elite and name, nerve and mercy), every
+  battle rule with a short variant (ADR 0056). A bare priest line names no deity ("what answers when I pray"): the
+  Light needs `race` Human, Dwarf or Scourge, Elune NightElf, the loa Troll; no real-world faith, scripture or liturgy.
+  Lines that name or describe a spell carry its Classic trainer level as `levelMin` (Shadow Word: Pain 4, Power Word:
+  Shield 6, Mind Blast and Resurrection 10, Psychic Scream 14, Holy Fire and Shackle Undead 20, Mind Control 30, and the
+  racial priest spells with their race); no talent is assumed; no `castOnSelf` line (that layer comes in the next
+  priest rows); body words a Forsaken lacks carry `not = { race = "Scourge" }`.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): neither city has a flight master
+  inside its zone, so the pools cannot fire (the need model still asks for both).
+- **Gap after W30:** soft and strict 0; random gap **187,189** (was 190,163). **65 waves** left. The next row is the
+  warrior again (2,974), then the hunter; the priest's last 5,924 texts (with the `castOnSelf` layer) come back in rows
+  W04-W06.
+- **Measured.** M2 pick 35.5 thousand Lua instructions (p95 60.0; reference 36.4, gate 54.6). `bench_pool` 1x 34.2 /
+  16x 36.0 (1.05 times; gate 1.25). `bench_scale`: memory W29 76.8 -> W30 79.7 MB, B/rule 10k 1,172 -> 989, 50k
+  1,247 -> 1,199; pick 25.4 -> 25.4 kinstr. `bench_trial --long 20` seeds 1-5: no trial character is a priest, and the
+  numbers are unchanged: orc warrior 12.3 h / 1.2%, troll mage 9.3 h / 1.6%, human paladin 11.9 h / 1.6%.
+- **Tests:** counts: base intentions 38662, lines loaded 38669, `base_classes` 7249; README totals.
+
 ### Content wave W29: the rogue (issue #138)
 
 The twenty-ninth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the first rogue row,
