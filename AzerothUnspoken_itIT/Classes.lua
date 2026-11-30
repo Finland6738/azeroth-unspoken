@@ -31364,4 +31364,5612 @@ NS:AddTexts("itIT", {
 		"L'astuccio degli aghi è la cosa che uso di più dopo la tazza. Chiude vesti, libri e, di tanto in tanto, una bisaccia.",
 		"Ogni sacerdote che conosco porta un ago. Pochi sanno cucire bene. La stoffa li perdona.",
 	},
+	["cls.warrior.battle.w31.cry.001"] = {
+		"Raaagh! Scusa. Esce da solo, che io lo voglia o no.",
+		"Hraaah! Perdona il chiasso. È compreso nel servizio.",
+	},
+	["cls.warrior.battle.w31.cry.002"] = {
+		"Niente parole, scusa. Ci mettono troppo, e tanto non ascolti.",
+		"Hraaah! È tutto quello che avrai. Le parole sono per dopo, davanti a un boccale.",
+	},
+	["cls.warrior.battle.w31.cry.003"] = {
+		"lancia un grido che si incrina a metà, e avanza lo stesso, come se la crepa ne facesse parte.",
+		"urla, la voce si spezza a metà, e i piedi non se ne curano.",
+	},
+	["cls.warrior.battle.w31.cry.004"] = {
+		"C'è chi grida come se cantasse. Io sembro una porta presa a calci. Pazienza.",
+		"Certi guerrieri urlano come in un coro. Io sembro un armadio che rotola giù per le scale.",
+	},
+	["cls.warrior.battle.w31.cry.005"] = {
+		"Haaa! Questo non l'ho mai provato. Si sente, vero?",
+		"Yaaargh! Non il migliore. Mi scaldo strada facendo.",
+	},
+	["cls.warrior.battle.w31.cry.006"] = {
+		"I maestri dicono che il grido serve alla pancia, non al nemico: stringe tutto ciò che deve reggere.",
+		"Grida dalla pancia, insegnano nei cortili. Ti chiude il busto come una fibbia.",
+	},
+	["cls.warrior.battle.w31.cry.007"] = {
+		"fa coincidere il grido con il primo colpo, e il nemico non capisce quale dei due l'abbia preso.",
+		"urla e colpisce nello stesso istante: un unico suono.",
+	},
+	["cls.warrior.battle.w31.cry.008"] = {
+		"Hah! Sotto!",
+		"Hrrah! Sotto, allora! Sotto!",
+		"Hop! Si entra!",
+	},
+	["cls.warrior.battle.w31.cry.009"] = {
+		"I soldati di lungo corso dicono che gli eserciti gridano perché i paurosi possano nascondersi nel rumore. Funziona anche con un esercito di uno.",
+		"Nel grido si possono riporre i nervi. C'è posto per una persona.",
+	},
+	["cls.warrior.battle.w31.cry.010"] = {
+		"ruggisce, e lì vicino qualcosa di piccolo decide di trovarsi altrove.",
+		"manda un urlo che fa scappare ogni piccola creatura a portata d'orecchio.",
+	},
+	["cls.warrior.battle.w31.cry.011"] = {
+		"È l'unica cosa gratis del mestiere, il grido. Riparazioni, maestri, coti: la voce non costa niente.",
+		"In questo lavoro tutto si paga, tranne l'urlo. Quindi urlo come si deve.",
+	},
+	["cls.warrior.battle.w31.cry.012"] = {
+		"Basso, dal petto. Un grido acuto sa di paura, e il nemico la sente, la differenza.",
+		"Tienilo basso. Gli urli acuti sembrano richieste d'aiuto.",
+	},
+	["cls.warrior.battle.w31.cry.013"] = {
+		"Raaah! La voce me la farà pagare, dopo.",
+		"Hrraaagh! Addio voce, per il resto della strada.",
+		"Yaaah! Dopo questo, raucedine assicurata.",
+	},
+	["cls.warrior.battle.w31.cry.014"] = {
+		"comincia una parola e la lascia sfaldarsi in un ruggito mentre esce.",
+		"inizia a gridare qualcosa e a metà la parola diventa solo rumore.",
+	},
+	["cls.warrior.battle.w31.cry.015"] = {
+		"Mai lo stesso grido due volte. Quel che esce è il suono che ha lo scontro, visto da dentro.",
+		"Non è mai lo stesso suono. Lo sceglie lo scontro, non io.",
+	},
+	["cls.warrior.battle.w31.cry.016"] = {
+		"Hyaaah! Resta lì e prenditela!",
+		"Hraah! Non muoverti e incassa!",
+		"Yaah! Non ti muovere, ci sono quasi!",
+	},
+	["cls.warrior.battle.w31.cry.017"] = {
+		"lancia quel genere di grido senza parole che ogni combattente sembra conoscere senza che nessuno gliel'abbia insegnato.",
+		"alza il grido senza parole che ogni guerriero, in ogni lingua, conosce.",
+	},
+	["cls.warrior.battle.w31.cry.018"] = {
+		"Gridare non porta furia: la portano solo i colpi. Il grido è per tutto il resto di me.",
+		"L'urlo non riempie la furia. Finisce nelle braccia.",
+	},
+	["cls.warrior.battle.w31.cry.019"] = {
+		"Il primo briciolo di furia che entra esce subito, in forma di grido. Ne vale la pena.",
+		"Prima furia guadagnata, prima furia spesa: tutta in voce.",
+	},
+	["cls.warrior.battle.w31.cry.020"] = {
+		"spende la prima rabbia in un grido di battaglia, e le braccia sembrano farsi pesanti nel modo giusto.",
+		"lancia il grido di battaglia, e le spalle si raddrizzano come se a ogni colpo in arrivo fosse stato aggiunto peso.",
+		"urla, e il grido si posa nelle braccia come ferro.",
+	},
+	["cls.warrior.battle.w31.cry.021"] = {
+		"Ecco il grido. Ora le braccia mi devono qualcosa.",
+		"Gridato. Adesso vediamo le braccia saldare il conto.",
+	},
+	["cls.warrior.battle.w31.cry.022"] = {
+		"La forza del grido dura un po', non per sempre. Grida presto, che vada allo scontro e non all'attesa.",
+		"Grida all'inizio. Gridato tardi, metà del suo effetto va sprecata.",
+	},
+	["cls.warrior.battle.w31.cry.023"] = {
+		"Stringetevi, tutti! Il grido arriva solo fin lì!",
+		"Venite vicino, dove mi sentite! Laggiù non vi serve a niente!",
+	},
+	["cls.warrior.battle.w31.cry.024"] = {
+		"grida, e qualcuno alle sue spalle sussulta e perde il filo di quel che stava mormorando.",
+		"lancia il grido di battaglia, e almeno uno dei compagni fa un salto.",
+	},
+	["cls.warrior.battle.w31.cry.025"] = {
+		"Il grido mette forza nelle braccia. Se c'è un mago là dietro, ci guadagna solo un mal di testa.",
+		"Dà muscoli a chiunque lo senta. A chi lavora di formule resta il rumore.",
+	},
+	["cls.warrior.battle.w31.cry.026"] = {
+		"Scusate per le orecchie. Alle braccia fa bene, giuro.",
+		"Tappatevi pure le orecchie. Le braccia mi ringrazieranno.",
+	},
+	["cls.warrior.battle.w31.cry.027"] = {
+		"dà un urlo breve e piatto, come un mandriano che chiama la mandria.",
+		"grida una volta, senza calore, semplice come un traghettatore che chiama la prossima traversata.",
+	},
+	["cls.warrior.battle.w31.cry.028"] = {
+		"Non decido più di gridare. La bocca si apre quando partono i piedi.",
+		"A un certo punto il grido ha smesso di essere una scelta. Arriva col primo passo.",
+	},
+	["cls.warrior.battle.w31.cry.029"] = {
+		"Ehi! Tu! Sì, proprio tu! Hrraaah!",
+		"Ehi! Hrraah! Ecco, adesso mi guardi.",
+	},
+	["cls.warrior.battle.w31.cry.030"] = {
+		"caccia un urlo che sorprende perfino chi l'ha lanciato, e approfitta della sorpresa.",
+		"grida più forte del previsto, pare compiacersene, e si mette al lavoro.",
+	},
+	["cls.warrior.battle.w31.cry.031"] = {
+		"Per un secondo sono solo rumore e niente buone maniere. Il mestiere lo concede, una volta a scontro.",
+		"Solo mentre grido posso essere un animale. Poi si torna al mestiere.",
+	},
+	["cls.warrior.battle.w31.cry.032"] = {
+		"Hraah! Tocca a te! Grida anche tu, se hai voce!",
+		"Questo è il mio! Sentiamo il tuo!",
+	},
+	["cls.warrior.battle.w31.cry.033"] = {
+		"Gli allievi copiano il grido del maestro. Chi non ci riesce finisce con uno tutto suo. Da qui, questo.",
+		"Quello del maestro non mi è mai riuscito. Così mi tengo questo.",
+	},
+	["cls.warrior.battle.w31.cry.034"] = {
+		"porta il grido fino in fondo, dall'inizio alla fine, come se anche questo nemico meritasse di sentirlo fatto bene.",
+		"grida tutto intero, senza tagliare niente.",
+	},
+	["cls.warrior.battle.w31.cry.035"] = {
+		"Haaa! Più grosso di me, d'accordo. Più rumoroso, mai!",
+		"Hrraah! Tu hai l'altezza. Io ho la voce.",
+	},
+	["cls.warrior.battle.w31.cry.036"] = {
+		"Le bestie capiscono un urlo meglio di qualsiasi parola. È l'unica lingua che ho in comune con loro.",
+		"Urla a un animale e capisce benissimo cosa intendi.",
+	},
+	["cls.warrior.battle.w31.cry.037"] = {
+		"spinge fuori il grido a denti stretti, più ringhio che urlo.",
+		"urla a mascella socchiusa, un suono di sega che morde legno umido.",
+	},
+	["cls.warrior.battle.w31.cry.038"] = {
+		"Sotto un elmo, il mio stesso grido sembra un orso in una botte.",
+		"Dentro un elmo, un grido di guerra assorda soprattutto chi l'ha lanciato.",
+	},
+	["cls.warrior.battle.w31.cry.039"] = {
+		"risponde a qualunque suono faccia il nemico con uno più forte, come se lo scontro fosse prima una gara di rumore.",
+		"sovrasta il nemico con la voce prima di provarci col ferro.",
+	},
+	["cls.warrior.battle.w31.cry.040"] = {
+		"Quell'urlo ha detto a chiunque nei paraggi dov'è lo scontro. Amici o nemici, adesso lo sanno.",
+		"Chi è a portata d'orecchio sa dove sono. Non c'è rimedio.",
+	},
+	["cls.warrior.battle.w31.cry.041"] = {
+		"lancia un solo grido netto, battuto una volta come una campana, e lo lascia sospeso prima di entrare.",
+		"grida una volta, limpido come una campana, ed entra sotto la sua eco.",
+	},
+	["cls.warrior.battle.w31.cry.042"] = {
+		"Ai maestri piace dire che gli eserciti gridavano molto prima che qualcuno potesse permettersi un tamburo. Certe abitudini costano meno.",
+		"Non c'è tamburo più antico della voce, o così dicono nei cortili.",
+	},
+	["cls.warrior.battle.w31.cry.043"] = {
+		"Entrare in silenzio? Io no. Mi sembrerebbe di aver scordato gli stivali.",
+		"C'è chi comincia zitto. Io mi sentirei mezzo nudo. Hraaah!",
+	},
+	["cls.warrior.battle.w31.cry.044"] = {
+		"grida, e a metà il grido diventa una risata, che in qualche modo è peggio da sentire.",
+		"urla, ride in coda all'urlo, e avanza.",
+	},
+	["cls.warrior.battle.w31.cry.045"] = {
+		"Il grido mette un punto dopo la quiete. Quel che c'era prima è una frase chiusa.",
+		"Un grido, e il silenzio è finito. Punteggiatura, niente di più.",
+	},
+	["cls.warrior.battle.w31.cry.046"] = {
+		"Rrraaah! Questo lo sentirai nei sogni!",
+		"Haaah! Ricordati questo rumore. Arriva insieme al filo.",
+		"Yaaargh! Tienilo a mente, questo suono. L'acciaio lo segue.",
+	},
+	["cls.warrior.battle.w31.cry.047"] = {
+		"Niente motti da parte mia. Solo questo: hrraaah!",
+		"I motti stanno sugli stendardi. Tieni, eccoti un rumore!",
+	},
+	["cls.warrior.battle.w31.cry.048"] = {
+		"Hrraah! Op! Op!",
+		"Haa-yah! Arrivo, arrivo!",
+	},
+	["cls.warrior.battle.w31.grip.001"] = {
+		"Un attimo fa l'impugnatura era cuoio e basta. Adesso è parte della mano.",
+		"Al primo contatto l'asta smette di essere una cosa che porto.",
+	},
+	["cls.warrior.battle.w31.grip.002"] = {
+		"lascia che il primo urto risalga dall'impugnatura fino al gomito, e stringe la mano.",
+		"assorbe nel polso lo scossone del primo contatto e chiude il pugno un po' più forte.",
+		"incassa il primo urto nel polso e serra la presa.",
+	},
+	["cls.warrior.battle.w31.grip.003"] = {
+		"Più pesante di quanto fosse in marcia. Strano come cambi il peso quando ha un compito.",
+		"Portata, l'arma è un fardello. Alzata, è un equilibrio. Stesso ferro.",
+	},
+	["cls.warrior.battle.w31.grip.004"] = {
+		"Svegliati, ferro. C'è compagnia.",
+		"Ah, ti sei svegliata, testarda. Lo sapevo che ti saresti decisa.",
+	},
+	["cls.warrior.battle.w31.grip.005"] = {
+		"lascia che il peso dell'arma si posi nell'avambraccio prima del primo colpo, come a farle una domanda.",
+		"soppesa l'arma una volta sola, un sollevamento breve, e la risposta sembra bastare.",
+		"lascia scendere il peso nell'avambraccio, poi solleva.",
+	},
+	["cls.warrior.battle.w31.grip.006"] = {
+		"Il pollice lungo l'impugnatura, non intorno. Piccole cose, primo secondo, ogni volta.",
+		"Pollice disteso sull'impugnatura. Un vezzo che non so spiegare né perdere.",
+	},
+	["cls.warrior.battle.w31.grip.007"] = {
+		"Il primo urto risale l'asta fino ai denti. È la campana: si comincia.",
+		"Contatto. La vibrazione arriva dritta ai denti, e mi sveglio del tutto.",
+	},
+	["cls.warrior.battle.w31.grip.008"] = {
+		"apre le dita sull'impugnatura e le richiude una per una, partendo dal mignolo.",
+		"richiude la mano sull'impugnatura dito per dito, dal più piccolo in su.",
+	},
+	["cls.warrior.battle.w31.grip.009"] = {
+		"Buffo. In marcia l'arma non è mai così leggera.",
+		"L'arma pesa già di meno. Devi essere fonte d'ispirazione.",
+	},
+	["cls.warrior.battle.w31.grip.010"] = {
+		"Ogni arma pende un poco da una parte. Sappi da quale, prima che il colpo arrivi.",
+		"Nessun'arma è perfettamente dritta. Senti da che parte pende, e correggi.",
+	},
+	["cls.warrior.battle.w31.grip.011"] = {
+		"sente il cuoio dell'impugnatura scivolare di un niente sotto la mano e lo blocca col pollice.",
+		"si accorge che il cuoio della presa si è allentato e lo ferma col pollice.",
+	},
+	["cls.warrior.battle.w31.grip.012"] = {
+		"L'impugnatura si sveglia prima di me. È sempre stata la più zelante delle due.",
+		"Le mani sono già nella lotta. La testa si sta ancora allacciando gli stivali.",
+	},
+	["cls.warrior.battle.w31.grip.013"] = {
+		"Senti? Questo è il suo peso. Ogni oncia è per te.",
+		"Tutto questo ferro, e ogni libbra porta il tuo nome.",
+	},
+	["cls.warrior.battle.w31.grip.014"] = {
+		"Il primo incontro fra ferro e ferro dice all'avambraccio più di quanto abbiano detto gli occhi. Ascoltalo.",
+		"Ferro contro ferro, e l'urto ne dichiara il peso. Ora il braccio sa.",
+	},
+	["cls.warrior.battle.w31.grip.015"] = {
+		"per poco non lascia cadere l'arma nella fretta, la riacciuffa per l'asta e fa finta che fosse voluto.",
+		"sbaglia la presa per un istante, si riprende e guarda storto chiunque.",
+	},
+	["cls.warrior.battle.w31.grip.016"] = {
+		"Dita morbide, palmo fermo. Una presa strozzata trema; una presa tenuta, no.",
+		"Tienila come un uccellino: abbastanza da non lasciarla, non tanto da schiacciarla.",
+	},
+	["cls.warrior.battle.w31.grip.017"] = {
+		"Attento, ho appena sistemato la presa. Non costringermi a rifarla.",
+		"Mi ci è voluto un po' per sistemare questa presa. Abbi la cortesia di meritartela.",
+	},
+	["cls.warrior.battle.w31.grip.018"] = {
+		"Ogni volta che mi siedo, qualcosa decide che è il momento buono. Ogni volta.",
+		"Mi siedo, e il mondo mi manda un nemico. Preciso come un orologio.",
+	},
+	["cls.warrior.battle.w31.grip.019"] = {
+		"Ho già tanta strada nelle gambe. Dovranno trovare ancora qualche metro, e uno scontro.",
+		"La marcia ce l'ho ancora nelle gambe. Bene: verrà anche lei.",
+	},
+	["cls.warrior.battle.w31.grip.020"] = {
+		"si toglie lo zaino da una spalla con un solo gesto e lo lascia cadere dove capita.",
+		"lascia scivolare lo zaino a terra alle spalle, senza voltarsi.",
+	},
+	["cls.warrior.battle.w31.grip.021"] = {
+		"Tutta questa strada, e l'accoglienza sei tu? Pessima ospitalità.",
+		"Tanta strada per questo benvenuto. Me lo segno.",
+	},
+	["cls.warrior.battle.w31.grip.022"] = {
+		"Le gambe stanche combattono bene uguale. Almeno, è quello che racconto loro.",
+		"I piedi progettavano una sosta. Dovranno progettare uno scontro.",
+	},
+	["cls.warrior.battle.w31.grip.023"] = {
+		"passa dall'andatura stanca alla guardia in un passo solo, e la stanchezza resta indietro come un mantello caduto.",
+		"trasforma la fatica della marcia in una guardia, tra un passo e l'altro.",
+	},
+	["cls.warrior.battle.w31.grip.024"] = {
+		"Un tratto tranquillo, e poi questo. La quiete è sempre finita così.",
+		"Per un po' c'è stata pace. La pace è lo spazio fra uno scontro e l'altro.",
+	},
+	["cls.warrior.battle.w31.grip.025"] = {
+		"si volta verso il nemico con l'aria rassegnata di chi viene richiamato al lavoro nel giorno libero.",
+		"affronta lo scontro come un impiegato stanco affronta l'ennesimo registro.",
+	},
+	["cls.warrior.battle.w31.grip.026"] = {
+		"Gli stivali sono ancora sporchi dell'ultimo. Questo aggiungerà il suo.",
+		"La terra dell'ultimo scontro è ancora sugli stivali. Aggiungiamoci quella di questo.",
+	},
+	["cls.warrior.battle.w31.grip.027"] = {
+		"si porta l'impugnatura alla fronte per lo spazio di un istante, prima del primo colpo.",
+		"si sfiora le labbra col dorso della mano armata, svelto come un'abitudine, poi colpisce.",
+		"si porta l'impugnatura alla fronte, in fretta, poi colpisce.",
+	},
+	["cls.warrior.battle.w31.grip.028"] = {
+		"Le nocche contro la coscia, due volte. Non serve a niente. Lo faccio lo stesso.",
+		"Due colpetti sulla coscia, sempre gli stessi due. Nessuno deve sapere perché.",
+	},
+	["cls.warrior.battle.w31.grip.029"] = {
+		"borbotta le solite tre parole, troppo piano perché qualcuno le capisca.",
+		"sussurra una parola privata all'arma, come fanno certi guerrieri, e la solleva.",
+	},
+	["cls.warrior.battle.w31.grip.030"] = {
+		"Prima il piede sinistro. Sempre il sinistro. Superstizione, e me la tengo.",
+		"Si parte col sinistro. Non c'è un motivo. Un guerriero ha diritto a una regola sciocca.",
+	},
+	["cls.warrior.battle.w31.grip.031"] = {
+		"batte una nocca sull'armatura, all'altezza del cuore: un piccolo gesto che certi guerrieri hanno in comune.",
+		"bussa una volta con la nocca sull'armatura del petto, un colpetto privato, per fortuna.",
+		"tocca l'armatura sul cuore, una volta sola.",
+	},
+	["cls.warrior.battle.w31.grip.032"] = {
+		"Contare fino a uno. Tutto il rito è questo. Uno, e via.",
+		"Certi guerrieri contano fino a tre. Io fino a uno. Si risparmia tempo.",
+	},
+	["cls.warrior.battle.w31.grip.033"] = {
+		"tira su la cintura di una tacca col pollice, il solito piccolo gesto, ed entra nella lotta.",
+		"dà uno strattone alla cintura col pollice prima di avanzare, come sempre.",
+	},
+	["cls.warrior.battle.w31.grip.034"] = {
+		"Aspetta, prima faccio una cosa mia. Ecco. Fatto. Adesso si combatte.",
+		"Un attimo: gesto portafortuna. Finito. Ora tocca a te pentirti.",
+	},
+	["cls.warrior.battle.w31.grip.035"] = {
+		"Si racconta che i combattenti di un tempo dedicassero il primo istante ai loro morti. Io lo dedico ai piedi.",
+		"Dicono i soldati che il primo istante spetta ai caduti. Il mio spetta all'impugnatura.",
+		"C'è chi dà il primo istante ai morti. Io lo do ai piedi.",
+	},
+	["cls.warrior.battle.w31.grip.036"] = {
+		"Ho bucato le suole per arrivare fin qui. Vedi di valerne la pena.",
+		"Lunga camminata, per incontrarti. Non sprecarla.",
+	},
+	["cls.warrior.battle.w31.grip.037"] = {
+		"Senti? L'asta ha scricchiolato. Ha voglia.",
+		"Il cuoio scricchiola quando ha fretta. Ascolta.",
+	},
+	["cls.warrior.battle.w31.grip.038"] = {
+		"chiude la mano sull'impugnatura più forte di quanto un'arma richieda, come per trattenere anche i nervi.",
+		"stringe più del necessario, le nocche in rilievo.",
+	},
+	["cls.warrior.battle.w31.nerve.001"] = {
+		"La paura arriva puntuale, come un esattore. Firmo la ricevuta e mi metto al lavoro.",
+		"Puntuale, la paura. Presa nota. Ora muoviti.",
+	},
+	["cls.warrior.battle.w31.nerve.002"] = {
+		"Sì, ho paura. E sto arrivando lo stesso. Le due cose non si sono mai escluse.",
+		"Paura? Certo. Fermarmi? No.",
+	},
+	["cls.warrior.battle.w31.nerve.003"] = {
+		"Il coraggio non è un sentimento. È un'abitudine dei piedi, e i miei ce l'hanno.",
+		"I piedi vanno avanti perché l'hanno sempre fatto. Il coraggio è quasi tutto lì: ripetizione.",
+		"Il coraggio sta nei piedi allenati.",
+	},
+	["cls.warrior.battle.w31.nerve.004"] = {
+		"apre e chiude le dita della mano libera, come per scrollarsi di dosso qualcosa, e avanza.",
+		"scuote una volta la mano libera, come per togliersi l'acqua, e attacca.",
+	},
+	["cls.warrior.battle.w31.nerve.005"] = {
+		"Se un giorno smetterò di avere paura all'inizio, vorrà dire che qualcosa in me si è rotto.",
+		"Lo spavento è un attrezzo. Chi lo perde cammina dritto contro ogni punta.",
+	},
+	["cls.warrior.battle.w31.nerve.006"] = {
+		"Mi tremano le ginocchia, ma tremano verso di te.",
+		"Tremo, sì. Nella tua direzione.",
+		"Guarda come battono le ginocchia. E guarda come continuano ad avanzare.",
+	},
+	["cls.warrior.battle.w31.nerve.007"] = {
+		"Ogni volta una vocina mi indica la via d'uscita. Ogni volta le rispondo male.",
+		"La vocina che vuole andarsene ha diritto di parola. Mai di voto.",
+	},
+	["cls.warrior.battle.w31.nerve.008"] = {
+		"lascia che la paura {g:gli|le} si veda in faccia per un passo solo, poi stringe la mascella.",
+		"porta la paura allo scoperto per un passo, poi la ripone come un mantello piegato nello zaino.",
+		"mostra la paura per un passo, poi la nasconde.",
+	},
+	["cls.warrior.battle.w31.nerve.009"] = {
+		"Dicono che con la pratica la paura passi. Sto aspettando.",
+		"Mi avevano promesso che con l'esercizio lo spavento sarebbe sparito. Bugiardi. E io sono qui lo stesso.",
+	},
+	["cls.warrior.battle.w31.nerve.010"] = {
+		"Nessuno, nel mezzo, si sente coraggioso. Il coraggio è come appare da una distanza sicura.",
+		"Coraggio è una parola per chi guarda. Da qui dentro è solo lavoro di piedi.",
+	},
+	["cls.warrior.battle.w31.nerve.011"] = {
+		"Calma. Calma. Questo lo dicevo a me, non a te.",
+		"Piano. Parlo da solo, non farci caso.",
+	},
+	["cls.warrior.battle.w31.nerve.012"] = {
+		"si borbotta qualcosa di rassicurante e attacca prima di poterci ripensare.",
+		"si dice ad alta voce che andrà tutto bene, e non aspetta risposta.",
+		"si dà una calmata in quattro parole e attacca.",
+	},
+	["cls.warrior.battle.w31.nerve.013"] = {
+		"Mani incerte, pensieri rumorosi, piedi sicuri. Uno su tre basta per cominciare.",
+		"Mani che tremano, testa piena di chiasso, piedi fermi. Comincio dai piedi.",
+	},
+	["cls.warrior.battle.w31.nerve.014"] = {
+		"Paura di te? Un po'. Paura di scappare? Quella sì, tanta.",
+		"Mi fai meno paura tu del pensiero di voltarti le spalle.",
+	},
+	["cls.warrior.battle.w31.nerve.015"] = {
+		"Paura e abitudine fanno a gara per arrivare ai piedi. Allena l'abitudine e vince lei.",
+		"L'abitudine arriva alle gambe prima della paura. Per questo va tenuta allenata.",
+	},
+	["cls.warrior.battle.w31.nerve.016"] = {
+		"avanza con la dignità rigida e attenta di chi nasconde un tremito.",
+		"viene avanti a schiena dritta, come chi non vuole far vedere che trema.",
+	},
+	["cls.warrior.battle.w31.nerve.017"] = {
+		"Oh, non mi piaci per niente. Arrivo.",
+		"Tutto in me dice di no. E tutto in me è stato messo in minoranza.",
+	},
+	["cls.warrior.battle.w31.nerve.018"] = {
+		"Forse è troppo per me. La paura fa bene a dirlo. Ci vado comunque.",
+		"Questo potrebbe farmi fuori. Meglio saperlo: sapere tiene la guardia onesta.",
+	},
+	["cls.warrior.battle.w31.nerve.019"] = {
+		"Ogni scontro comincia con una piccola bugia: sto bene. Al secondo colpo è vera.",
+		"Mi dico che non ho paura. Dopo qualche colpo non serve più ripeterlo.",
+	},
+	["cls.warrior.battle.w31.nerve.020"] = {
+		"si fa di una calma strana e piatta, quella che a volte copre la paura come un coperchio.",
+		"si chiude in un silenzio strano, un coperchio di calma premuto su quello che c'è sotto.",
+		"si copre di una calma piatta, un coperchio sulla paura.",
+	},
+	["cls.warrior.battle.w31.nerve.021"] = {
+		"Ottimo. I miei nervi avevano bisogno di moto.",
+		"Ah. Proprio quello che chiedevano i miei nervi.",
+	},
+	["cls.warrior.battle.w31.nerve.022"] = {
+		"I miei nervi sono interi. Vediamo i tuoi.",
+		"Mani ferme, testa ferma. E le tue, come reggono?",
+	},
+	["cls.warrior.battle.w31.nerve.023"] = {
+		"preme forte la lingua contro i denti, un piccolo trucco strano per tenere a bada i nervi, e si fa sotto.",
+		"serra la mascella sul vuoto e lascia che sia quella a tenere fermi i nervi.",
+	},
+	["cls.warrior.battle.w31.nerve.024"] = {
+		"Dai un nome alla paura, in fretta e in silenzio. Con un nome addosso, si mette seduta.",
+		"Dai un nome allo spavento e smette di gridare. Il mio si chiama Seccatura.",
+	},
+	["cls.warrior.battle.w31.nerve.025"] = {
+		"Se mi tremano le mani, non badateci. Tremano sempre prima di lavorare.",
+		"Nessuno parli del tremito. Smette al primo contatto.",
+	},
+	["cls.warrior.battle.w31.nerve.026"] = {
+		"Avere paura in compagnia è un'altra faccenda. Più leggera. La paura degli altri regge la mia.",
+		"Anche gli altri sono tesi. Strano quanto aiuti.",
+	},
+	["cls.warrior.battle.w31.nerve.027"] = {
+		"Chi ha paura mi stia vicino. Ce l'ho anch'io, e resto comunque davanti.",
+		"Paura? Allora siete in buona compagnia. Seguite chi ha paura e sta davanti.",
+	},
+	["cls.warrior.battle.w31.nerve.028"] = {
+		"Non c'è niente lì dentro che possa temermi a sua volta. È questo che mi turba.",
+		"Non lo si può spaventare. Chissà perché, questo spaventa me.",
+	},
+	["cls.warrior.battle.w31.nerve.029"] = {
+		"Sì, mi fai paura. La stazza fa questo effetto. Chinati, e ti faccio vedere cos'altro sono.",
+		"Mi spaventi. Complimenti. Ora inginocchiati, non ci arrivo.",
+	},
+	["cls.warrior.battle.w31.nerve.030"] = {
+		"Tu non hai nervi da perdere. Io ne ho in abbondanza. Vediamo quali contano.",
+		"In te niente paura, solo ingranaggi. La mia, almeno, mi rende svelti i piedi.",
+	},
+	["cls.warrior.battle.w31.nerve.031"] = {
+		"Alla prima mossa la schiena protesta, come fa da anni. Al terzo colpo starà zitta.",
+		"Anni di mestiere, e la schiena presenta ancora per prima il suo reclamo.",
+	},
+	["cls.warrior.battle.w31.nerve.032"] = {
+		"si mette in moto scricchiolando, una giuntura dopo l'altra, poi tutte insieme.",
+		"parte con una smorfia piccola e privata, sparita già al secondo passo.",
+	},
+	["cls.warrior.battle.w31.nerve.033"] = {
+		"Un attimo, le mie ginocchia sono più vecchie di te. Ecco. Fatto.",
+		"Aspetta che le giunture si mettano d'accordo. Bene. Si comincia.",
+	},
+	["cls.warrior.battle.w31.nerve.034"] = {
+		"Muscoli freddi. Il primo scambio fa da riscaldamento, che mi piaccia o no.",
+		"Niente ancora di sciolto. Al nemico tocca guardarmi mentre mi scaldo.",
+	},
+	["cls.warrior.battle.w31.nerve.035"] = {
+		"si rialza dalla guardia bassa con meno scatto di un tempo, e il primo colpo arriva duro come allora.",
+		"si alza con meno fretta di anni fa, e non colpisce più piano.",
+	},
+	["cls.warrior.battle.w31.nerve.036"] = {
+		"C'è una vecchia ferita che si sveglia prima di me, a ogni scontro. Il diritto di parola se l'è guadagnato.",
+		"La vecchia cicatrice parla per prima. La lascio finire, poi decido io.",
+	},
+	["cls.warrior.battle.w31.nerve.037"] = {
+		"Aspetta, ho il collo bloccato. No, non aspettare. Va bene.",
+		"Ahi. Il collo. Lascia stare, vieni qua.",
+	},
+	["cls.warrior.battle.w31.nerve.038"] = {
+		"parte con un piccolo intoppo nel passo, un resto di rigidità, e al terzo passo è sparito.",
+		"zoppica per un passo, poi se ne dimentica.",
+	},
+	["cls.warrior.battle.w31.nerve.039"] = {
+		"Da giovane sarei già a metà strada. Adesso ci arrivo con un piano.",
+		"Parto con meno scatto di una volta. In compenso mi sorprendono meno. Scambio onesto.",
+	},
+	["cls.warrior.battle.w31.nerve.040"] = {
+		"Queste ossa hanno visto scontri peggiori di te. E si presentano ancora.",
+		"Ossa vecchie, vecchie abitudini. Funzionano ancora tutte e due.",
+	},
+	["cls.warrior.battle.w31.nerve.041"] = {
+		"Tanti anni di mestiere e all'inizio mi si gelano ancora le mani. Non dirlo a nessuno.",
+		"Lunga carriera, mani fredde a ogni inizio. Certe cose non vanno in pensione.",
+	},
+	["cls.warrior.battle.w31.nerve.042"] = {
+		"Quanti primi secondi alle spalle. Nessuno è diventato più facile. Tutti sono stati superati.",
+		"Ho perso il conto degli inizi. Il sussulto resta; ho smesso di obbedirgli.",
+	},
+	["cls.warrior.battle.w31.nerve.043"] = {
+		"Stai in guardia come chi conosce il mestiere. Ti renderò onore non risparmiandomi.",
+		"Bella guardia. Ti sei guadagnato il meglio di me, e lo avrai.",
+	},
+	["cls.warrior.battle.w31.nerve.044"] = {
+		"In questo c'è una specie di parentela. Due creature che si sono rifiutate di cedere.",
+		"Io e questo nemico: nessuno dei due ha avuto il buonsenso di andarsene.",
+	},
+	["cls.warrior.battle.w31.nerve.045"] = {
+		"Finalmente qualcuno che vale la fatica. Lo dico con rispetto.",
+		"Tu sì che sei un avversario vero. È un onore. Ora difenditi.",
+	},
+	["cls.warrior.battle.w31.nerve.046"] = {
+		"si porta due dita alla fronte, un saluto da soldato rivolto solo al nemico, e avanza.",
+		"accenna un saluto rapido al nemico, mezzo per scherno e mezzo sul serio.",
+	},
+	["cls.warrior.battle.w31.nerve.047"] = {
+		"Lui ha più denti, io più pazienza. Accetto la scommessa.",
+		"I denti ce li ha lui, la pazienza io. Vediamo quale conta di più.",
+	},
+	["cls.warrior.battle.w31.nerve.048"] = {
+		"Bella presa. Chi ti ha addestrato? Lascia stare, me lo dici dopo.",
+		"Buon gioco di gambe. Peccato che ti stia per servire tutto.",
+	},
+	["cls.warrior.battle.w31.nerve.049"] = {
+		"Anche questo l'ha addestrato qualcuno, duro quanto si addestra ogni guerriero. Rispettalo, poi battilo.",
+		"Stesso cortile, altro istruttore, a quanto pare. Rispetto, e poi si passa.",
+	},
+	["cls.warrior.battle.w31.nerve.050"] = {
+		"Hai vinto più scontri di me, scommetto. Questo comincia alla pari.",
+		"Avrai un passato migliore del mio. Ma il passato non combatte.",
+	},
+	["cls.warrior.battle.w31.nerve.051"] = {
+		"regge lo sguardo del nemico, come fanno due rivali da un capo all'altro di una sala affollata.",
+		"ricambia l'occhiata del nemico senza battere ciglio, né più né meno.",
+	},
+	["cls.warrior.battle.w31.nerve.052"] = {
+		"Nemmeno lui ha chiesto di incontrarmi. È l'unica cosa su cui siamo d'accordo.",
+		"Nessuno dei due voleva questo incontro. Strano posto per trovarsi d'accordo.",
+	},
+	["cls.warrior.battle.w31.nerve.053"] = {
+		"Combatti bene e mi ricorderò di te. È l'unico premio che ho da offrire.",
+		"Fa' che sia un bello scontro. Quelli belli me li tengo.",
+	},
+	["cls.warrior.battle.w31.nerve.054"] = {
+		"Piccolo, e viene avanti lo stesso. Lo rispetto, e la chiudo comunque.",
+		"Non è alla mia altezza, e lo sa. È venuto avanti lo stesso. Onore al merito.",
+	},
+	["cls.warrior.battle.w31.nerve.055"] = {
+		"Sembri entusiasta quanto me. Cominciamo?",
+		"Nessuno dei due voleva questo. Prima tu. No, prima io.",
+	},
+	["cls.warrior.battle.w31.nerve.056"] = {
+		"risponde al ringhio della bestia con un verso basso, un predatore che ne affronta un altro.",
+		"ringhia a sua volta, e per un attimo nessuno dei due sa più chi ha cominciato.",
+	},
+	["cls.warrior.battle.w31.nerve.057"] = {
+		"Splendido, a dirla tutta. Lo ammirerò come si deve quando sarà a terra.",
+		"Bella creatura. Terribile, ma bella. Rispettala, poi al lavoro.",
+	},
+	["cls.warrior.battle.w31.nerve.058"] = {
+		"pronuncia ad alta voce un nome, {target}, una volta sola, come si fa con un rivale da ricordare.",
+		"ripete piano: {target}. Come per conservarlo, dopo.",
+	},
+	["cls.warrior.battle.w31.nerve.059"] = {
+		"Se va male, qualcuno avvisi l'armaiolo di non aspettarmi più.",
+		"Se finisce male, l'armaiolo perde un cliente fisso. Pensa all'armaiolo.",
+	},
+	["cls.warrior.battle.w31.nerve.060"] = {
+		"Nel peggiore dei casi, dopo mi riposerò moltissimo.",
+		"Se si spegne tutto, almeno smettono i dolori. Piccole consolazioni.",
+	},
+	["cls.warrior.battle.w31.nerve.061"] = {
+		"Cerca di non uccidermi. Ho dei progetti. Vaghi, ma ce li ho.",
+		"Ti prego, non uccidermi. Devo dei soldi a qualcuno. Sarebbe imbarazzante.",
+	},
+	["cls.warrior.battle.w31.nerve.062"] = {
+		"Se cado qui, almeno sarò nel verso giusto.",
+		"Se devo cadere, che sia in avanti. Risparmia a qualcuno la fatica di girarmi.",
+	},
+	["cls.warrior.battle.w31.nerve.063"] = {
+		"fa il sorriso storto di chi si è appena ricordato quanto farà male.",
+		"ride una volta, breve e senza allegria, di qualcosa che nessun altro vede, e si getta avanti.",
+	},
+	["cls.warrior.battle.w31.nerve.064"] = {
+		"Se cado, non disturbarti a rialzarmi. Già così sono difficile da gestire.",
+		"Comunque vada, nelle tue file non entro. Odio marciare al passo.",
+	},
+	["cls.warrior.battle.w31.nerve.065"] = {
+		"A ogni scontro la stessa promessa: se sopravvivo, cambio mestiere. A ogni scontro, una bugia.",
+		"Se ne esco, faccio il fornaio. Lo dico spesso. Di pane, per ora, niente.",
+	},
+	["cls.warrior.battle.w31.nerve.066"] = {
+		"Se cado, voialtri dividetevi gli stivali con giudizio. Sono buoni stivali.",
+		"Se vado giù, nessuno tocchi i miei stivali. Lo saprò.",
+	},
+	["cls.warrior.battle.w31.nerve.067"] = {
+		"mormora una battuta storta a nessuno, di quelle che servono a tenere il buio a distanza.",
+		"si racconta una battuta in mezzo al chiasso e ci sorride sopra, con aria cupa.",
+	},
+	["cls.warrior.battle.w31.nerve.068"] = {
+		"Comunque vada, sbrighiamoci. Odio i lunghi addii.",
+		"Uno di noi due sta per passare un pessimo momento. Preferirei fossi tu.",
+	},
+	["cls.warrior.battle.w31.nerve.069"] = {
+		"Non badare alla faccia che faccio. È la mia faccia da coraggio.",
+		"Questa smorfia? È il mio coraggio. Non è bello da vedere.",
+	},
+	["cls.warrior.battle.w31.nerve.070"] = {
+		"Ho sentito parlare di quelli come te. Vediamo se le storie ti rendevano giustizia.",
+		"Si raccontano storie su quelli come te. Vediamo quali sono vere.",
+	},
+	["cls.warrior.battle.w31.nerve.071"] = {
+		"fa un passo indietro senza volerlo, se ne accorge, e ne fa due avanti per annullarlo.",
+		"cede mezzo passo prima di potersi fermare, poi se lo riprende con gli interessi.",
+	},
+	["cls.warrior.battle.w31.nerve.072"] = {
+		"fa girare una caviglia in un piccolo cerchio per svegliarla, poi la pianta a terra e parte.",
+		"sgranchisce una caviglia rigida, una, due volte, e decide di fidarsi.",
+	},
+	["cls.warrior.battle.w31.rank.001"] = {
+		"Posizione da battaglia. I maestri la nominano come si dice 'stare in piedi': la forma che il corpo tiene quando non gli si chiede altro.",
+		"La posizione da battaglia, quella semplice. Tutto il resto parte da qui.",
+	},
+	["cls.warrior.battle.w31.rank.002"] = {
+		"si mette in posizione da battaglia come un fabbro si sistema all'incudine: nessun pensiero, solo la forma.",
+		"scende in posizione da battaglia, peso avanti, come chi si siede.",
+	},
+	["cls.warrior.battle.w31.rank.003"] = {
+		"Cambia posizione adesso, finché la furia è vuota. Cambiarla dopo butta via tutto quello che ho accumulato.",
+		"Scegli la posizione prima del primo colpo. Dopo, cambiarla costa furia.",
+	},
+	["cls.warrior.battle.w31.rank.004"] = {
+		"Posizione difensiva. Parole da maestro per dire 'ho intenzione di prenderne parecchie'.",
+		"Posizione difensiva: il modo educato di dire fatti sotto e dai il peggio.",
+	},
+	["cls.warrior.battle.w31.rank.005"] = {
+		"ruota i fianchi di un quarto rispetto al nemico e ripara dietro la guardia tutto ciò che conta: la posizione difensiva, da manuale.",
+		"prende la posizione difensiva, da manuale, senza lasciare niente scoperto.",
+	},
+	["cls.warrior.battle.w31.rank.006"] = {
+		"Posizione berserker. La guardia si abbassa e il mestiere lo ammette apertamente: qui si tratta di colpire per primi.",
+		"Posizione berserker: ne prendo di più, ne do di più. Patto onesto.",
+	},
+	["cls.warrior.battle.w31.rank.007"] = {
+		"lascia aprirsi la guardia nella posizione berserker, invitando i colpi come un mercante invita i clienti.",
+		"si apre in posizione berserker, guardia bassa, tutto filo e niente muro.",
+	},
+	["cls.warrior.battle.w31.rank.008"] = {
+		"Posizione berserker. Sì, vuol dire proprio quello che sembra.",
+		"La guardia è bassa apposta. Non farti illusioni.",
+	},
+	["cls.warrior.battle.w31.rank.009"] = {
+		"Una posizione non è un umore. È un attrezzo preso dalla borsa prima del lavoro, come il fabbro che sceglie le tenaglie.",
+		"Le posizioni sono attrezzi, non umori. Scegli quella giusta per il lavoro.",
+	},
+	["cls.warrior.battle.w31.rank.010"] = {
+		"Uno, e due, e guardia. Il conteggio del cortile scorre sotto ogni scontro come un tamburo che sento solo io.",
+		"Il conteggio degli esercizi parte da solo: uno, e due, guardia.",
+	},
+	["cls.warrior.battle.w31.rank.011"] = {
+		"piazza i piedi come su segni di gesso che solo i suoi occhi vedono, le vecchie righe di un cortile d'addestramento.",
+		"posa i piedi su segni invisibili, alla distanza esatta degli esercizi.",
+	},
+	["cls.warrior.battle.w31.rank.012"] = {
+		"L'addestramento è un prestito che mi sono fatto in cortile. Qui me lo restituisco.",
+		"Il cortile era il risparmio. Questo è lo spendere.",
+	},
+	["cls.warrior.battle.w31.rank.013"] = {
+		"Quando l'arma è nuova, l'addestramento non lo sa ancora. Le mani tirano per il peso della vecchia finché il primo colpo non le corregge.",
+		"Un esercizio mente sul peso di un'arma nuova. Il primo colpo lo corregge.",
+	},
+	["cls.warrior.battle.w31.rank.014"] = {
+		"Gomito! Gomito. Sì. Grazie.",
+		"I piedi! No, l'altro... ecco. Bene.",
+	},
+	["cls.warrior.battle.w31.rank.015"] = {
+		"apre con il primo fendente che ogni maestro insegna, così pulito che lo si potrebbe dipingere su un muro per gli allievi.",
+		"tira l'apertura che ogni cortile insegna per prima, semplice ed esatta.",
+	},
+	["cls.warrior.battle.w31.rank.016"] = {
+		"I maestri dicono che questo si decide settimane prima, in cortile. Vediamo cosa ho deciso.",
+		"Si è deciso tutto agli esercizi. Adesso lo scopriamo, tu e io.",
+	},
+	["cls.warrior.battle.w31.rank.017"] = {
+		"Misura. Linea. Legamento. Il mestiere ha una parola per ogni dito di questo, e nessuna per la paura.",
+		"Distanza, angolo, contatto. L'apertura sta tutta in tre parole del mestiere.",
+	},
+	["cls.warrior.battle.w31.rank.018"] = {
+		"Tu hai l'allungo. Io ho la linea. Vediamo cosa conta.",
+		"La misura è tua, la linea è mia. Risolviamola.",
+	},
+	["cls.warrior.battle.w31.rank.019"] = {
+		"vede la guardia del nemico alzarsi come gliel'ha insegnato qualche cortile, e annuisce, da artigiano ad artigiano.",
+		"riconosce nel nemico piedi addestrati e li rispetta, da artigiano.",
+	},
+	["cls.warrior.battle.w31.rank.020"] = {
+		"Bella guardia. Qualche cortile ha fatto un buon lavoro con te.",
+		"Bei piedi. Il tuo maestro si è guadagnato la paga.",
+	},
+	["cls.warrior.battle.w31.rank.021"] = {
+		"Ogni mestiere ha il suo primo gesto. Il fornaio impasta, lo scalpellino batte. Ecco il mio.",
+		"Il conciatore comincia col coltello, il cuoco col fuoco. Io con questo passo.",
+	},
+	["cls.warrior.battle.w31.rank.022"] = {
+		"I maghi hanno una parola, i cacciatori una corda. A me tocca avvicinarmi e fare il maleducato. Salve.",
+		"Gli altri cominciano da lontano. Io con una stretta di mano. Molto forte.",
+	},
+	["cls.warrior.battle.w31.rank.023"] = {
+		"fa ruotare le spalle come un falegname prima di piallare, e comincia.",
+		"va verso il nemico come un copritetti sale la scala: niente cerimonie, c'è un lavoro da fare.",
+	},
+	["cls.warrior.battle.w31.rank.024"] = {
+		"Niente di grandioso. È un mestiere, e lo faccio come tale.",
+		"Nessuna gloria. Solo il lavoro, fatto bene.",
+	},
+	["cls.warrior.battle.w31.rank.025"] = {
+		"Al lavoro, allora.",
+		"Fuori gli attrezzi, si comincia.",
+		"Rimbocchiamoci le maniche.",
+	},
+	["cls.warrior.battle.w31.rank.026"] = {
+		"Un ronzio che comincia alle mie spalle: se è un mago al lavoro, dagli un posto dove far cadere il fuoco.",
+		"Chi mormora dietro di me vuole il nemico fermo. Tienilo fermo.",
+	},
+	["cls.warrior.battle.w31.rank.027"] = {
+		"Chi l'ha attirato, ben fatto. Da qui ci penso io.",
+		"Bel richiamo. Ora è mio.",
+		"Ottimo richiamo! Il resto lascialo a me!",
+	},
+	["cls.warrior.battle.w31.rank.028"] = {
+		"va incontro a metà strada al nemico attirato, così chi l'ha richiamato non deve vederlo da vicino.",
+		"si mette sulla linea del richiamo e prende il nemico prima che arrivi.",
+	},
+	["cls.warrior.battle.w31.rank.029"] = {
+		"I passi tra il nemico e chi cura: è quello il numero che guardo. Fallo crescere.",
+		"La distanza di chi cura dallo scontro è il mio punteggio. Alzalo.",
+	},
+	["cls.warrior.battle.w31.rank.030"] = {
+		"Chi lancia fuoco là dietro, dammi due colpi prima, o te lo ritrovi addosso!",
+		"Voi del fuoco, aspettate un attimo! Che prima faccia conoscenza con me!",
+	},
+	["cls.warrior.battle.w31.rank.031"] = {
+		"ascolta gli altri mettersi al lavoro alle sue spalle, poi si piazza davanti a qualunque cosa stiano mirando.",
+		"aspetta i primi rumori degli altri al lavoro, poi entra davanti a loro.",
+	},
+	["cls.warrior.battle.w31.rank.032"] = {
+		"Ognuno al suo mestiere! Chi cura indietro, chi taglia con me!",
+		"Ciascuno al suo lavoro! Cure in fondo, botte davanti!",
+	},
+	["cls.warrior.battle.w31.rank.033"] = {
+		"L'apertura di un gruppo è come un mulino: la mia parte è la macina che porta il peso. Il resto gira intorno.",
+		"Ognuno ha una parte nel primo secondo. La mia è quella pesante.",
+	},
+	["cls.warrior.battle.w31.rank.034"] = {
+		"Se qualcuno si è portato un animale, arriverà per primo. Lascialo fare. Io arrivo più pesante.",
+		"L'animale del cacciatore, se c'è, vince sempre la corsa. Io vinco l'arrivo.",
+	},
+	["cls.warrior.battle.w31.rank.035"] = {
+		"Se tra noi c'è un ladro, è già in qualche posto furbo. Tutti gli altri, con me!",
+		"Chi si nasconde per colpire alle spalle: ti preparo una schiena da mirare!",
+	},
+	["cls.warrior.battle.w31.rank.036"] = {
+		"Una corda tesa, un mormorio, stivali che si spostano dietro di me. Ogni mestiere di un gruppo fa il suo primo rumore. Il mio è quello forte.",
+		"Ogni mestiere ha il suo suono d'apertura. Il mio copre gli altri.",
+	},
+	["cls.warrior.battle.w31.rank.037"] = {
+		"Le abitudini sono esercizi che nessuno voleva insegnare. Anche quelle cattive si presentano nel primo secondo.",
+		"Il primo secondo mostra tutto ciò che ho provato, anche gli errori.",
+	},
+	["cls.warrior.battle.w31.rank.038"] = {
+		"esegue l'apertura con la noiosa esattezza di chi potrebbe insegnarla a occhi chiusi.",
+		"apre con la noia di un maestro: ogni gesto giusto, nessuno affrettato.",
+	},
+	["cls.warrior.battle.w31.rank.039"] = {
+		"Da manuale. Pagina uno.",
+		"Pagina uno degli esercizi. Eccola che arriva.",
+	},
+	["cls.warrior.battle.w31.rank.040"] = {
+		"Ho pagato bene queste lezioni. Stai per vedere dove sono finiti i soldi.",
+		"Ogni moneta data a un maestro sta per arrivarti addosso. Tutta insieme.",
+	},
+	["cls.warrior.battle.w31.rank.041"] = {
+		"Guardia dell'aratro. Nome da contadino, e il campo sei tu.",
+		"Guardia del bue, la chiamano certi maestri. Ti ha mai preso a cornate un bue?",
+	},
+	["cls.warrior.battle.w31.rank.042"] = {
+		"Questa parte la insegnano il primo giorno. Io stavo ascoltando, per mia fortuna.",
+		"L'apertura è la prima cosa che insegnano. Resta la cosa migliore che so.",
+	},
+	["cls.warrior.battle.w31.rank.043"] = {
+		"ha guardia, piedi e presa al loro posto prima che il nemico finisca di girarsi, come un banco preparato prima del lavoro.",
+		"ha ogni parte pronta insieme, come gli attrezzi buoni su un banco.",
+	},
+	["cls.warrior.battle.w31.rank.044"] = {
+		"Allievo o maestro, in questo mestiere tutti cominciano con lo stesso passo. Solo la velocità li distingue.",
+		"Il passo d'apertura è di tutto il mestiere. Il seguito è di ciascuno.",
+	},
+	["cls.warrior.battle.w31.rank.045"] = {
+		"Questo l'ho imparato in un cortile. Tu lo impari qui.",
+		"Qualcuno me l'ha fatto entrare in testa a forza di esercizi. Ora la lezione è tua.",
+	},
+	["cls.warrior.battle.w31.rank.046"] = {
+		"muove le labbra su un conteggio muto mentre partono i primi colpi, come chi segue una ricetta.",
+		"conta senza voce durante i primi colpi.",
+	},
+	["cls.warrior.battle.w31.rank.047"] = {
+		"Il pensiero arriva tardi al primo secondo. L'addestramento è sempre puntuale.",
+		"Nel primo secondo si presenta solo ciò che è allenato. Il pensiero arriva dopo, in ritardo come al solito.",
+	},
+	["cls.warrior.battle.w31.rank.048"] = {
+		"Le regole del cortile vietavano i calci. Questo non è il cortile.",
+		"In cortile c'erano delle regole. Peccato per te, qui il cortile non c'è.",
+	},
+	["cls.warrior.battle.w31.rank.049"] = {
+		"entra seguendo il triangolo tracciato su tanti pavimenti d'addestramento: avanti, di lato, dentro.",
+		"fa il passo a triangolo degli esercizi e arriva di sbieco.",
+	},
+	["cls.warrior.battle.w31.rank.050"] = {
+		"Guardia, passo, colpo. Guarda bene, va veloce.",
+		"Tre parole del mestiere, in arrivo nell'ordine giusto.",
+		"Op! Guardia! Dentro!",
+	},
+	["cls.warrior.battle.w31.rank.051"] = {
+		"I maestri insegnano i piedi prima di consegnare l'acciaio. I piedi vanno ancora per primi.",
+		"Prima i piedi, poi l'arma. Il cortile aveva ragione.",
+	},
+	["cls.warrior.battle.w31.rank.052"] = {
+		"è in posizione da battaglia prima che chiunque possa pronunciarne il nome, ed è proprio lo scopo degli esercizi.",
+		"prende la posizione da battaglia così in fretta che pare provata. Lo è.",
+	},
+	["cls.warrior.battle.w31.rank.053"] = {
+		"La posizione difensiva non serve a stare al sicuro. Serve a meritare lo sguardo, perché nessuno guardi altrove.",
+		"Questa posizione fa sì che voglia me. È tutto lì.",
+	},
+	["cls.warrior.battle.w31.rank.054"] = {
+		"Un attimo, cambio il modo di stare in piedi. Ecco, fatto.",
+		"Aspetta, posizione sbagliata. Ecco. Ora si può cominciare.",
+	},
+	["cls.warrior.battle.w31.rank.055"] = {
+		"cambia posizione due volte avvicinandosi, provandole sul nemico come chiavi in una serratura.",
+		"cambia posizione a metà passo, con la calma di chi cambia presa.",
+	},
+	["cls.warrior.battle.w31.rank.056"] = {
+		"Capisci il mio mestiere da come sto in piedi? Bene. Risparmio le spiegazioni.",
+		"Basta un'occhiata alla posizione per sapere cosa faccio. Niente presentazioni.",
+	},
+	["cls.warrior.battle.w31.rank.057"] = {
+		"Niente di elaborato in arrivo. Roba da cortile, d'ordinanza.",
+		"Esercizio standard, questo. Ti becchi la versione regolamentare.",
+	},
+	["cls.warrior.battle.w31.rank.058"] = {
+		"Qualcuno ha insegnato ai miei maestri, e qualcuno a loro. Questa posizione è più vecchia di chiunque l'abbia tenuta.",
+		"Una lunga fila di maestri sta dentro questa sola posizione.",
+	},
+	["cls.warrior.battle.w31.rank.059"] = {
+		"Fabbri e calzolai aggiustano le cose picchiandole. Anch'io.",
+		"Certi mestieri riparano a martellate. Il mio è uno di quelli. Non ti muovere.",
+	},
+	["cls.warrior.battle.w31.rank.060"] = {
+		"Piedi? Presenti. Presa? Presente. Fegato? Quasi presente.",
+		"Appello: piedi, mani, carattere. Tutti presenti.",
+	},
+	["cls.warrior.battle.w31.rank.061"] = {
+		"ruota sulla linea del nemico in punta al piede avanzato, una girata provata finché non ha più bisogno di pensiero.",
+		"si gira verso il nemico con una sola rotazione provata, senza passetti.",
+	},
+	["cls.warrior.battle.w31.rank.062"] = {
+		"Guarda bene. Il mestiere sta in piedi così.",
+		"Guarda la posizione. È tutta la presentazione.",
+	},
+	["cls.warrior.battle.w31.rank.063"] = {
+		"Dall'inizio, come in cortile. Uno!",
+		"Come in cortile, allora. Primo tempo!",
+	},
+	["cls.warrior.buff.w31.bellow.001"] = {
+		"Stringetevi! Prendetevene un po' anche voi!",
+		"A chiunque mi abbia sentito: è vostro. Spendetelo bene.",
+		"Avvicinatevi e ascoltate! Bene. Adesso siete tutti un po' più cattivi.",
+	},
+	["cls.warrior.buff.w31.bellow.002"] = {
+		"urla, e chi è più vicino prima sussulta e poi, controvoglia, si raddrizza.",
+		"ruggisce in mezzo al gruppo, così forte che qualcuno si copre un orecchio.",
+	},
+	["cls.warrior.buff.w31.bellow.003"] = {
+		"Sì, anche voi lì in fondo. Arriva fin lì.",
+		"Ne tocca anche a chi si nasconde dietro di me. È un grido generoso.",
+	},
+	["cls.warrior.buff.w31.bellow.004"] = {
+		"Il grido arriva solo a chi è abbastanza vicino da sentirlo. Un buon motivo per starmi accanto.",
+		"La portata di un grido: più o meno quella di un insulto. Li voglio tutti lì dentro.",
+	},
+	["cls.warrior.buff.w31.bellow.005"] = {
+		"Il grido ce l'avete tutti addosso. Non lasciatelo svanire stando qui fermi.",
+		"Pagato. Usiamolo prima che finisca.",
+	},
+	["cls.warrior.buff.w31.bellow.006"] = {
+		"urla, e qualcuno del gruppo borbotta che era lì a un passo.",
+		"si lascia sfuggire un ruggito accanto agli altri e si guadagna un'occhiata stanca da chi era più vicino.",
+		"grida, e qualcuno del gruppo si allontana di mezzo passo, con intenzione.",
+	},
+	["cls.warrior.buff.w31.bellow.007"] = {
+		"Non so curare nessuno. So farli colpire più forte per un paio di minuti. È quello che ho da dare.",
+		"C'è chi dà guarigione, chi dà fuoco. Io do rumore, e il rumore li rende più forti. Scambio onesto.",
+		"Il mio unico dono al gruppo, e mi esce sotto forma di urlo. Mi somiglia.",
+	},
+	["cls.warrior.buff.w31.bellow.008"] = {
+		"Con me! Sentito? Sono le vostre braccia che si fanno più forti!",
+		"Ascoltate! Questo è il rumore del prossimo scontro che gira dalla nostra parte.",
+	},
+	["cls.warrior.buff.w31.bellow.009"] = {
+		"si guarda intorno per contare le teste, poi grida, assicurandosi che ognuno sia dentro il suono.",
+		"aspetta che i ritardatari si avvicinino prima di urlare, perché nessuno resti a mani vuote.",
+	},
+	["cls.warrior.buff.w31.bellow.010"] = {
+		"Fanno tutti una smorfia. Poi, prima del prossimo attacco, qualcuno chiede sempre se ho già gridato.",
+		"Nessuno ringrazia il grido. Ma se me lo dimentico, se ne accorgono tutti.",
+	},
+	["cls.warrior.buff.w31.shout.001"] = {
+		"Aaah! ...Braccia, quello era per voi. Svegliatevi.",
+		"Ah! Su, tutte e due!",
+	},
+	["cls.warrior.buff.w31.shout.002"] = {
+		"lancia un urlo verso nessuno in particolare, poi aspetta un attimo, come se si aspettasse una risposta che non arriva.",
+		"ruggisce all'aria vuota e piega la testa da un lato, quasi in ascolto di una replica.",
+		"ruggisce una volta, poi resta con la testa inclinata, come chi ha bussato e aspetta sulla soglia.",
+	},
+	["cls.warrior.buff.w31.shout.003"] = {
+		"Nessuno da incitare, a parte me. Ha funzionato, fin troppo bene a dirla tutta.",
+		"Un grido di raccolta senza nessuno da raccogliere. Vale lo stesso: le braccia l'hanno preso sul serio.",
+		"Un solo ascoltatore, e sono io. Ottimo pubblico: non fischia mai.",
+	},
+	["cls.warrior.buff.w31.shout.004"] = {
+		"Quello lo paga la gola. Un raschio là in fondo, come un sassolino nello stivale.",
+		"Ho gridato troppo forte. Adesso la voce sembra di qualcun altro, più vecchio e più bisbetico.",
+		"Quello ha raschiato all'uscita. Per un po' avrò la voce di un cardine arrugginito.",
+	},
+	["cls.warrior.buff.w31.shout.005"] = {
+		"Gli ultimi avanzi di collera, prima che si raffreddino. Non si butta niente.",
+		"Mi è rimasta un po' di rabbia. Meglio gridarla che tenerla a mugugnare.",
+		"C'è ancora un po' di furia che sbatacchia qua dentro. Fuori.",
+	},
+	["cls.warrior.buff.w31.shout.006"] = {
+		"si volta dallo scontro ormai chiuso e grida un'ultima volta, spendendo la collera che resta prima che si disperda.",
+		"lancia un grido secco sul silenzio, come per strizzare fuori la rabbia che rimane.",
+	},
+	["cls.warrior.buff.w31.shout.007"] = {
+		"Non ho deciso io di gridare. Ha deciso il grido, come il piede che trova un gradino salito cento volte.",
+		"Abitudine. La bocca si apre e il rumore esce prima che il pensiero si sia infilato gli stivali.",
+		"Scontro finito, bocca aperta, grido fuori. L'ordine non cambia mai.",
+	},
+	["cls.warrior.buff.w31.shout.008"] = {
+		"Prima il grido, poi si va a cercare qualcosa su cui spenderlo.",
+		"Fatto. Adesso mi serve solo qualcuno che se lo meriti.",
+	},
+	["cls.warrior.buff.w31.shout.009"] = {
+		"grida, poi si schiarisce la gola con una certa dignità, come se il primo rumore fosse stato di qualcun altro.",
+		"ruggisce, poi muove la mascella da una parte all'altra, come per controllare che sia ancora al suo posto.",
+	},
+	["cls.warrior.buff.w31.shout.010"] = {
+		"Non è molto, quello che presta un grido. Un dito di forza in più dietro ogni colpo. Gli scontri si decidono per un dito.",
+		"Presta poco. Un filo di spinta in più nelle spalle. E a poco si riduce quasi ogni scontro.",
+		"Un regalo piccolo. Ma ho visto scontri decisi da molto meno.",
+	},
+	["cls.warrior.buff.w31.shout.011"] = {
+		"Su! Su, e duro! Che il prossimo venga a sentirmi!",
+		"Hrah! Spalle, sveglia! Pugni, chiudetevi!",
+		"Rrraaah! Braccia pronte, gambe pronte, e la bocca ha già fatto la sua parte!",
+	},
+	["cls.warrior.buff.w31.shout.012"] = {
+		"pianta i piedi e libera un ruggito che parte basso nel petto ed esce tra i denti stretti.",
+		"spinge la testa in avanti e urla, i tendini del collo tesi come corde.",
+		"ruggisce di pancia, i pugni che tremano, il suono tirato su da molto più in basso della gola.",
+	},
+	["cls.warrior.buff.w31.shout.013"] = {
+		"Di tutto quello che mi porto dietro, la voce è l'unico pezzo che nessuno mi ha mai fatto pagare per ripararlo.",
+		"Nessun fabbro aggiusta una gola rauca. Per fortuna si aggiusta da sola, e gratis.",
+	},
+	["cls.warrior.buff.w31.shout.014"] = {
+		"Se qualcuno l'ha sentito, era per fare colpo. Se no, era allenamento.",
+		"C'è qualcuno in ascolto? No? Allora era una prova.",
+		"La faccia che ho appena fatto? Nessuno l'ha vista. D'accordo?",
+	},
+	["cls.warrior.buff.w31.shout.015"] = {
+		"grida con i pugni lungo i fianchi e il mento basso, come chi spalanca una porta con la sola voce.",
+		"piega appena le ginocchia e urla verso l'alto, come chi solleva un sacco su un carro.",
+	},
+	["cls.warrior.buff.w31.shout.016"] = {
+		"La forza del grido resta nelle braccia un paio di minuti, poi scivola via come un mantello prestato.",
+		"Un paio di minuti: questo è il prestito. Niente interessi, niente proroghe.",
+		"Non durerà. Non dura mai abbastanza da affezionarcisi.",
+	},
+	["cls.warrior.buff.w31.shout.017"] = {
+		"Niente, niente. Non ce l'avevo con nessuno. Con le braccia, semmai.",
+		"Non badateci. Sto solo facendo la voce grossa con i miei muscoli.",
+		"Quel rumore? Ero io. Fate pure.",
+	},
+	["cls.warrior.buff.w31.shout.018"] = {
+		"lancia un grido di guerra troppo grande per il momento, poi si dà da fare con una cinghia come se niente fosse.",
+		"urla, e nel silenzio che segue sembra un po' {g:sorpreso|sorpresa} dal proprio volume.",
+	},
+	["cls.warrior.buff.w31.shout.019"] = {
+		"Grido qui, e la distanza la copro dopo. La forza viaggia con me fino in fondo.",
+		"Grido prima di andare, così le braccia arrivano già sveglie.",
+	},
+	["cls.warrior.buff.w31.shout.020"] = {
+		"Lo sappia chiunque sia a portata d'orecchio: sono {g:pronto|pronta}, e non lo nascondo.",
+		"Chiunque ci sia là fuori, quello era il tuo avvertimento.",
+		"Avviso onesto, a chi ascolta: sto arrivando.",
+	},
+	["cls.warrior.buff.w31.shout.021"] = {
+		"I maestri insegnano il grido presto. Nessuno insegna quando smettere: chiedetelo a chi ha diviso la tavola con un guerriero.",
+		"Il grido si impara alla prima lezione. Tenerlo lontano dalla buona compagnia richiede molto di più.",
+	},
+	["cls.warrior.buff.w31.shout.022"] = {
+		"finisce il grido e resta immobile un istante, lasciando che il suono si assesti nelle spalle come uno zaino ben stretto.",
+		"lascia spegnere l'ultimo strascico del grido e assume una postura più squadrata, come se il rumore avesse lasciato qualcosa nelle ossa.",
+	},
+	["cls.warrior.buff.w31.shout.023"] = {
+		"Abbastanza forte? Le braccia dicono di sì. La gola presenta un reclamo.",
+		"Era forte abbastanza? A me è sembrato di sì. Le orecchie confermano.",
+		"Troppo forte? Non esiste. Chiedete alle mie braccia.",
+	},
+	["cls.warrior.buff.w31.shout.024"] = {
+		"A volte il grido è la prima cosa che dico ad alta voce da parecchio tempo. Strano modo di salutare il mondo.",
+		"Lunghi tratti senza nessuno con cui parlare, e poi questo. La mia voce, a tutto volume, che non dice niente.",
+	},
+	["cls.warrior.buff.w31.shout.025"] = {
+		"si massaggia la gola con due dita dopo il grido, come si fa con una nocca indolenzita.",
+		"deglutisce un paio di volte dopo il ruggito, per controllare se la voce è sopravvissuta.",
+	},
+	["cls.warrior.buff.w31.shout.026"] = {
+		"Anni di grida hanno consumato la voce fino a farla bassa e ghiaiosa. Il suo lavoro lo fa ancora.",
+		"Una volta il grido si incrinava. Troppi scontri da allora: adesso non si incrina più, raschia.",
+	},
+	["cls.warrior.buff.w31.shout.027"] = {
+		"Fare più rumore di quello che arriva dopo: ecco quasi tutto il piano.",
+		"Fare più chiasso dei guai. Prima regola dei maestri, e la più semplice.",
+	},
+	["cls.warrior.buff.w31.shout.028"] = {
+		"grida, e il silenzio che torna dopo sembra sedersi un po' più vicino di prima.",
+		"lascia andare il grido e lo ascolta assottigliarsi, finché non ne resta altro che un paio di braccia più forti.",
+	},
+	["cls.warrior.heal.w31.draught.001"] = {
+		"Scende densa e si posa in basso, e per un attimo tutto il corpo resta in attesa di vedere cosa farà.",
+		"Un sorso lento, pesante. Poi quella pausa strana, breve, prima che il male cominci a cedere.",
+	},
+	["cls.warrior.heal.w31.draught.002"] = {
+		"allenta il tappo col pollice guantato, il che richiede più del dovuto, e beve.",
+		"lotta col tappo minuscolo con dita rese goffe dal guanto, la spunta, e manda giù tutto.",
+		"si sfila un guanto coi denti per arrivare al tappo, beve, e lo rinfila.",
+	},
+	["cls.warrior.heal.w31.draught.003"] = {
+		"Morire costa più all'incudine di quanto questa costi al banco. Ho fatto i conti, a modo mio.",
+		"L'armaiolo si fa pagare ogni volta che cado. L'alchimista ogni volta che non cado. Il secondo conto è più leggero.",
+		"Ogni caduta si mangia un pezzo di vita all'armatura. Ogni boccetta un pezzo di borsa. La borsa si riprende prima.",
+	},
+	["cls.warrior.heal.w31.draught.004"] = {
+		"Qualcuno che non incontrerò mai ha pestato le radici e sorvegliato il pentolino. La mia vita è appena passata per le sue mani.",
+		"Il lavoro attento di uno sconosciuto, chiuso nel vetro. Me ne fido come di un fabbro mai visto: dal risultato.",
+	},
+	["cls.warrior.heal.w31.draught.005"] = {
+		"Sa di interno d'elmo. Me ne intendo.",
+		"Come leccare l'imbottitura di un elmo dopo una lunga marcia. Va bene. Va bene così.",
+		"Qualunque cosa ci sia dentro, ha già conosciuto l'interno di un elmo.",
+	},
+	["cls.warrior.heal.w31.draught.006"] = {
+		"Non adesso. Aspetta. Ecco: il nemico prepara il colpo grosso. Bevo mentre è occupato.",
+		"Si sceglie il momento in cui il nemico arretra per colpire forte. È quello che lascia spazio per un sorso.",
+		"Aspetto il colpo largo, quello per cui il nemico ha bisogno di un istante per raccogliersi. Quell'istante è mio.",
+	},
+	["cls.warrior.heal.w31.draught.007"] = {
+		"cede mezzo passo di terreno, quanto basta, e vuota la fiala prima di riprenderselo.",
+		"alza la fiala con la mano libera e lascia la mano dell'arma esattamente dov'era.",
+	},
+	["cls.warrior.heal.w31.draught.008"] = {
+		"Non vince niente. Compra il tempo per vincere, ed è tutto quello che chiedo al vetro.",
+		"Nessuna pozione ha mai chiuso uno scontro. Ne sposta solo la fine più in là, dove posso arrivarci prima io.",
+		"Il vetro non combatte. Mi tiene solo nello scontro abbastanza da chiuderlo.",
+	},
+	["cls.warrior.heal.w31.draught.009"] = {
+		"A chi l'ha mescolata: grazie. La prossima volta, un filo di miele.",
+		"Complimenti all'alchimista. E anche le mie lamentele.",
+		"Grazie a chi l'ha distillata. Peccato non abbia mai dovuto assaggiarla.",
+	},
+	["cls.warrior.heal.w31.draught.010"] = {
+		"solleva la boccetta e ne scruta il colore con gli occhi stretti, come se potesse aver cambiato idea, poi beve.",
+		"dà alla fiala una breve scossa, guarda il rosso posarsi, e solo allora toglie il tappo.",
+	},
+	["cls.warrior.heal.w31.draught.011"] = {
+		"La carne morta la assorbe come il cuoio secco assorbe l'olio: piano, e senza dire grazie.",
+		"Niente calore, si capisce. Solo qualcosa che si stringe, qua e là, come punti allentati che qualcuno torna a tirare.",
+		"Si raccoglie in un punto a cui non so più dare un nome, e i guasti si richiudono attorno.",
+	},
+	["cls.warrior.heal.w31.draught.012"] = {
+		"Prima caldo nella pancia, poi giù per le braccia, poi fino alle dita, come una casa accesa stanza per stanza.",
+		"Il calore trova il livido peggiore prima di qualsiasi altra cosa. Roba furba, o fortunata.",
+	},
+	["cls.warrior.heal.w31.draught.013"] = {
+		"È l'armatura più economica che mi porto dietro, e sta in una borsa alla cintura.",
+		"Vetro e rosso. Costa meno di una corazza nuova, e si indossa più in fretta.",
+		"L'unica cosa nella mia attrezzatura che ripara me, invece del contrario.",
+	},
+	["cls.warrior.heal.w31.draught.014"] = {
+		"Potrei sedermi, mangiare e aspettare. Pago l'alchimista proprio per non dovermi sedere.",
+		"Il cibo lo farebbe gratis, col tempo. E il tempo è proprio quello che non voglio spendere qui.",
+	},
+	["cls.warrior.heal.w31.draught.015"] = {
+		"beve in tre sorsi prudenti, come si beve qualcosa di troppo caldo, anche se non lo è.",
+		"prende la pozione a piccoli sorsi diffidenti, come un soldato a cui uno sconosciuto porge una tazza.",
+	},
+	["cls.warrior.heal.w31.draught.016"] = {
+		"Questa era la mia, per un po'. Il corpo ne accetta solo una certa dose, poi smette di dare retta.",
+		"Bevuta. E ora parte il conto: un'altra troppo presto e farebbe solo rimescolare lo stomaco.",
+	},
+	["cls.warrior.heal.w31.draught.017"] = {
+		"Tieni a mente quello che stavi facendo. Sto bevendo.",
+		"Un momento. Un po' di educazione.",
+		"Aspetta il tuo turno. Sono {g:occupato|occupata}.",
+	},
+	["cls.warrior.heal.w31.draught.018"] = {
+		"Al banco sembrava un furto. A metà di uno scontro, sembrava un affare.",
+		"Ho brontolato per il prezzo quando l'ho comprata. Buffo come il brontolio sia sparito.",
+		"Cara sullo scaffale, economica nel momento giusto. Strano come vanno queste cose.",
+	},
+	["cls.warrior.heal.w31.draught.019"] = {
+		"beve mentre i colpi continuano ad arrivare, e ognuno non fa che alimentare la furia che {g:gli|le} brucia dentro.",
+		"manda giù a denti stretti mentre il nemico continua a colpire, più {g:furioso|furiosa} a ogni colpo incassato.",
+	},
+	["cls.warrior.heal.w31.draught.020"] = {
+		"Ognuna viaggia avvolta in uno straccio, perché non si incrini contro l'armatura. Con il vetro sono più {g:delicato|delicata} che con qualsiasi altra cosa che possiedo.",
+		"Le sento tintinnare nello zaino quando cammino. Adesso, un tintinnio in meno.",
+	},
+	["cls.warrior.heal.w31.draught.021"] = {
+		"Il blu per chi lancia fuoco. Il rosso per chi le prende. Indovina io cosa sono.",
+		"Ai maghi le boccette blu. Al mio mestiere quelle rosse, con i lividi in omaggio.",
+	},
+	["cls.warrior.heal.w31.draught.022"] = {
+		"C'è uno scontro che avrei perso senza una di queste. Non saprò mai quale, ed è questa la cosa strana.",
+		"Ogni boccetta svuotata è una caduta che non è avvenuta. Quelle non si possono contare, nessuno può.",
+	},
+	["cls.warrior.heal.w31.draught.023"] = {
+		"beve, e per un istante tutta la faccia {g:gli|le} si accartoccia, prima di ricordarsi di restare severa.",
+		"vuota la fiala e ha un unico brivido dalla testa ai talloni, poi fa finta che non sia successo.",
+	},
+	["cls.warrior.heal.w31.draught.024"] = {
+		"I maestri d'armi dicono di bere a metà, non sull'orlo. Non sono loro a prendere i colpi, ma non hanno torto.",
+		"Bevi finché hai ancora le mani per farlo, dicono gli istruttori. Le mie mani sono d'accordo.",
+		"Meglio presto che tardi, dicono i sergenti delle esercitazioni. Tardi non ha un secondo tentativo.",
+	},
+	["cls.warrior.heal.w31.draught.025"] = {
+		"Datemi un attimo, sto bevendo. Teneteli occupati.",
+		"Pozione. Un momento, nient'altro. Tenetemeli lontani.",
+		"Se qualcuno sta curando, tenga le cure per gli altri. Ho la mia boccetta.",
+	},
+	["cls.warrior.heal.w31.draught.026"] = {
+		"Un aiuto che mi sono {g:portato|portata} dietro, tappato e in attesa. Il migliore, quando non c'è nessuno vicino.",
+		"Abbastanza spesso l'unico guaritore nei paraggi è quello nella borsa alla cintura. E non discute mai.",
+	},
+	["cls.warrior.heal.w31.draught.027"] = {
+		"si siede sulla prima cosa capace di reggerne il peso e beve piano, lo scontro ormai alle spalle.",
+		"beve a scontro finito, senza fretta, rigirandosi fra le dita la fiala vuota.",
+	},
+	["cls.warrior.heal.w31.draught.028"] = {
+		"C'è un'etichetta. È sbavata. Ho bevuto di peggio fidandomi di meno.",
+		"Il sigillo è intatto e il colore è giusto. È tutto il controllo che uno scontro concede.",
+		"Il tappo ha l'odore giusto. La mia alchimia finisce più o meno qui.",
+	},
+	["cls.warrior.heal.w31.draught.029"] = {
+		"Mi serviva più di quanto mi va di ammettere. Quindi non lo ammetto.",
+		"Non guardarmi così. Tutti ne bevono una, prima o poi.",
+		"Sì, ne ho bevuta una. E l'argomento finisce qui.",
+	},
+	["cls.warrior.heal.w31.draught.030"] = {
+		"Negli anni ne ho bevute abbastanza da riconoscere le partite buone alla prima goccia. Questa è così così.",
+		"Anni di boccette rosse. La mia lingua giudica un alchimista più in fretta di qualunque gilda.",
+	},
+	["cls.warrior.heal.w31.draught.031"] = {
+		"beve in fretta e torna avanti prima che il sapore faccia in tempo ad arrivare.",
+		"butta giù la pozione con un solo gesto e accorcia la distanza prima che il nemico finisca di colpire.",
+	},
+	["cls.warrior.heal.w31.draught.032"] = {
+		"Il tremito nella mano libera si ferma per primo. Lo noto sempre prima che il dolore se ne vada.",
+		"Prima la mano smette di tremare. Poi il ginocchio. Il dolore è sempre l'ultimo ad andarsene.",
+	},
+	["cls.warrior.heal.w31.draught.033"] = {
+		"A chi pagherà la prossima. Io, probabilmente.",
+		"Un brindisi all'affitto dell'alchimista.",
+	},
+	["cls.warrior.heal.w31.draught.034"] = {
+		"Adesso posso permettermi un altro errore. Non due.",
+		"Mi compra lo spazio per un colpo storto. Cercherò di non usarlo.",
+		"Un errore di margine, comprato e bevuto. Meglio non sprecarlo.",
+	},
+	["cls.warrior.heal.w31.flask.001"] = {
+		"rompe la cera sul collo con l'unghia del pollice e beve, scrollandosi dalle dita le briciole del sigillo.",
+		"gratta via il sigillo di cera contro il bordo di una fibbia e beve.",
+	},
+	["cls.warrior.heal.w31.flask.002"] = {
+		"Giù, e adesso viene il peggio: l'attimo prima che faccia effetto, quando il colpo successivo può ancora arrivare prima.",
+		"Bevuta. Ora è una gara fra la pozione e il nemico, e io non ho voce in capitolo.",
+	},
+	["cls.warrior.heal.w31.flask.003"] = {
+		"Questa non è una ritirata. È una pausa col tappo.",
+		"Non sto cedendo terreno. Do solo qualcosa da fare alla gola.",
+		"Chiamala una breve sosta, col vetro dentro.",
+	},
+	["cls.warrior.heal.w31.flask.004"] = {
+		"Prima le riparazioni, poi le pozioni, poi il cibo. In quest'ordine, ogni volta che passo da un mercante. Ecco perché.",
+		"Non lascio mai un paese senza qualcuna in tasca. Momenti come questo sono tutta la ragione.",
+	},
+	["cls.warrior.heal.w31.flask.005"] = {
+		"guarda per un momento il vetro vuoto, come per pesare quanto valesse davvero.",
+		"fissa un istante la fiala vuota, con un filo di rosso ancora attaccato al fondo, e la ripone senza una parola.",
+	},
+	["cls.warrior.heal.w31.flask.006"] = {
+		"Distillata per i vivi, dai vivi. Il mio corpo la accetta lo stesso, come un ospite che mangia quel che gli mettono davanti.",
+		"Gli speziali di Undercity storcerebbero il naso. Non sono loro ad avere un buco fra le costole.",
+	},
+	["cls.warrior.heal.w31.flask.007"] = {
+		"Non sa di niente. Niente sa più di niente. Mi risparmio le lamentele.",
+		"Ci si versa dentro e si vede cosa regge. Come sempre.",
+	},
+	["cls.warrior.heal.w31.flask.008"] = {
+		"Ogni taglio che avevo smesso di sentire comincia a prudere mentre si chiude. Adesso so dov'erano tutti.",
+		"Trova ferite che avevo scordato. Un graffio al polso, un livido sullo stinco. Un inventario completo.",
+		"Le ferite piccole si fanno sentire mentre si chiudono, una per una, come un appello che non ricordavo di aver chiesto.",
+	},
+	["cls.warrior.heal.w31.flask.009"] = {
+		"porta la mano alla cintura senza guardare, trova la fiala al primo colpo, e beve.",
+		"tira fuori la pozione e la stappa con un solo gesto esperto, la mano che conosce la strada da sé.",
+	},
+	["cls.warrior.heal.w31.flask.010"] = {
+		"Come svegliarsi nel mezzo dello scontro con gambe nuove e lo stesso nemico. Lo scambio mi sta bene.",
+		"È mezzo ricominciare. Il nemico si ricorda ancora quello che mi ha fatto; il mio corpo comincia a scordarselo.",
+	},
+	["cls.warrior.heal.w31.flask.011"] = {
+		"Sì, sto bevendo. No, non ti servirà.",
+		"Mi hai guardato bere, vero? Avresti fatto meglio a usare il tempo.",
+	},
+	["cls.warrior.heal.w31.flask.012"] = {
+		"L'errore che mi è costato questo resta un errore. La pozione mi evita solo di pagarlo per intero.",
+		"Un passo falso, uno squarcio, una boccetta. La boccetta non cancella il passo falso: quello me lo tengo.",
+	},
+	["cls.warrior.heal.w31.flask.013"] = {
+		"si tappa il naso con due dita come un bambino davanti alla medicina e manda giù.",
+		"beve, poi passa un momento a girare la lingua contro i denti, come per far sparire le prove.",
+		"strizza gli occhi contro il sapore prima ancora che arrivi.",
+	},
+	["cls.warrior.heal.w31.flask.014"] = {
+		"Il loro mestiere è pazienza sopra un pentolino. Il mio è l'opposto. Meno male che i due mestieri si incontrano da qualche parte, fosse pure in una boccetta.",
+		"C'è chi passa una giornata intera su un calderone perché io possa passare un attimo senza morire. Mi pare una giusta divisione del lavoro.",
+	},
+	["cls.warrior.heal.w31.flask.015"] = {
+		"Vale ogni moneta. Non dirlo al mercante.",
+		"Troppo cara, e la vale tutta. Tutte e due le cose.",
+		"Monete buone, spese bene. Abbastanza raro da dirlo ad alta voce.",
+	},
+	["cls.warrior.heal.w31.flask.016"] = {
+		"si prende di proposito il colpo successivo sull'armatura, in cambio dell'attimo che serve per bere.",
+		"offre una spalla al colpo del nemico invece di scansarsi, e beve al riparo di quella.",
+	},
+	["cls.warrior.heal.w31.flask.017"] = {
+		"Con la pozione in azione non resta che stare fermi e sentire le piccole riparazioni, una dopo l'altra.",
+		"Un momento immobile, per una volta. Sento il rattoppo in corso, come qualcuno che riordina la stanza in cui mi trovo.",
+	},
+	["cls.warrior.heal.w31.flask.018"] = {
+		"Chi le sigilla, queste cose? È più facile aprire uno scontro che questo tappo.",
+		"Ho superato di peggio di un tappo. Per un pelo.",
+	},
+	["cls.warrior.heal.w31.flask.019"] = {
+		"Metà è servita a riparare cose che si sarebbero riparate da sole. L'altra metà ha ripagato il prezzo due volte.",
+		"Troppo presto, forse. Meglio una pozione sprecata per un graffio che un graffio che cresce mentre aspetto.",
+	},
+	["cls.warrior.heal.w31.flask.020"] = {
+		"batte una volta la fiala contro l'armatura, piccola abitudine di un brindisi senza compagnia, prima di bere.",
+		"solleva la fiala di un dito verso niente di preciso, cortesia da soldato, poi la vuota.",
+	},
+	["cls.warrior.heal.w31.flask.021"] = {
+		"Funziona più piano di un tempo. O sono le ferite a essere più profonde. Dopo tanti anni, difficile dire quale delle due.",
+		"Lo stesso rosso, lo stesso prezzo, e un corpo più vecchio che lo accoglie. La boccetta non è cambiata: io sì.",
+	},
+	["cls.warrior.heal.w31.flask.022"] = {
+		"Il male è sistemato. Non sprechiamo quello che è costato.",
+		"Rattoppo fatto e pagato. Si prosegue.",
+	},
+	["cls.warrior.heal.w31.flask.023"] = {
+		"Ogni volta, al primo sorso, un piccolo dubbio: e se questa partita fosse sbagliata? Non lo è mai stata. Il dubbio arriva lo stesso.",
+		"Bevo e aspetto di scoprire se uno sconosciuto è stato attento. Finora lo è sempre stato.",
+	},
+	["cls.warrior.heal.w31.flask.024"] = {
+		"preme il palmo sulla ferita peggiore e lo tiene lì, sentendola richiudersi sotto la mano.",
+		"tiene due dita sul taglio al fianco mentre la pozione agisce, come chi controlla una cucitura.",
+	},
+	["cls.warrior.heal.w31.flask.025"] = {
+		"Bevi, piantati, rispondi.",
+		"Manda giù, piedi saldi, e avanti.",
+	},
+	["cls.warrior.heal.w31.flask.026"] = {
+		"Lo stomaco ha le sue opinioni in merito. Le ferite le hanno più rumorose. Vincono le ferite.",
+		"La pancia protesta per un momento. Lo fa sempre. Poi si rimette al lavoro come il resto di me.",
+		"Le mie interiora votano ogni volta su questa roba. Il voto è sempre risicato.",
+	},
+	["cls.warrior.heal.w31.flask.027"] = {
+		"si appoggia all'arma mentre la pozione scende, e poi, all'improvviso, non ne ha più bisogno.",
+		"beve puntellandosi sull'arma, e un attimo dopo se ne stacca come se fosse stata solo un'abitudine.",
+	},
+	["cls.warrior.heal.w31.flask.028"] = {
+		"Il mercante sorrideva quando ne ho comprata un'intera fila. I mercanti sanno chi si farà male.",
+		"Chi vende questa roba legge un guerriero a colpo d'occhio: le ammaccature, l'andatura, la cintura vuota.",
+	},
+	["cls.warrior.heal.w31.flask.029"] = {
+		"Tu hai fatto la tua parte. Adesso tocca a me.",
+		"Bel lavoro, boccetta. Il resto è mio.",
+	},
+	["cls.warrior.heal.w31.flask.030"] = {
+		"Non c'è tempo per sentirne il sapore. Mi raggiungerà la lingua a scontro finito.",
+		"Scoprirò dopo che sapore aveva. Adesso è solo una cosa bagnata che dà fastidio.",
+	},
+	["cls.warrior.heal.w31.flask.031"] = {
+		"lascia ciondolare le braccia mentre la pozione agisce, l'arma appoggiata a una gamba, e aspetta.",
+		"resta immobile dopo aver bevuto, il capo chino, a concedere al rattoppo la quiete che sembra chiedere.",
+	},
+	["cls.warrior.heal.w31.flask.032"] = {
+		"Ripara la carne e lascia la furia esattamente dov'era. Bene: quella mi serve.",
+		"La furia non beve. Aspetta, calda e paziente, che il corpo la raggiunga.",
+	},
+	["cls.warrior.heal.w31.flask.033"] = {
+		"Tre sorsi. Tanto costa una vita, a quanto pare, al banco giusto.",
+		"Nemmeno un bicchiere, e richiude uno squarcio. Certi pasti hanno fatto meno.",
+	},
+	["cls.warrior.heal.w31.flask.034"] = {
+		"Un sottile strato di vetro e la ricetta di uno sconosciuto. In certi scontri non c'è altro fra me e la terra.",
+		"Strano dovere l'ora che viene a qualcosa che sta in un pugno.",
+		"Gran parte del restare vivi è piccola, fragile, e tappata.",
+	},
+	["cls.warrior.heal.w31.flask.035"] = {
+		"beve a occhi chiusi, come se la pozione funzionasse meglio senza testimoni.",
+		"chiude gli occhi per tutto il sorso e li riapre con l'aria un po' meno braccata.",
+	},
+	["cls.warrior.heal.w31.flask.036"] = {
+		"Gli alchimisti non vedono mai il momento in cui il loro lavoro conta. Peccato. Questo ne renderebbe fiero uno.",
+		"Se chi l'ha distillata vedesse dove è finita, credo che alzerebbe i prezzi.",
+	},
+	["cls.warrior.heal.w31.flask.037"] = {
+		"Bleah. Ne valeva la pena. Credo.",
+		"Schifosa. Efficace. Schifosa.",
+	},
+	["cls.warrior.heal.w31.flask.038"] = {
+		"Una borsa di vetro rosso al fianco. Se qualcuno mi chiedesse che mestiere faccio, risponderebbe già a metà.",
+		"C'è chi si porta dietro libri, chi erbe. Quelli come me portano pozioni e le cicatrici che le hanno rese necessarie.",
+	},
+	["cls.warrior.heal.w31.flask.039"] = {
+		"Il sapore sarà ancora sulla lingua al prossimo scontro. Un promemoria, che mi piaccia o no.",
+		"Rimane. Molto dopo che la ferita si è chiusa, la bocca sta ancora discutendo col sapore.",
+	},
+	["cls.warrior.heal.w31.flask.040"] = {
+		"solleva la fiala come si solleva una coppa a un banchetto, con gravità, e la vuota fino all'ultima goccia.",
+		"svuota la fiala in un solo lungo sorso, il mento alto, con una solennità che il sapore non merita.",
+	},
+	["cls.warrior.heal.w31.knot.001"] = {
+		"chiude la benda con il nodo sull'esterno del braccio, lontano da dove l'impugnatura lo sfregherebbe.",
+		"mette il nodo sul dorso dell'avambraccio, fuori dalla presa, e lo schiaccia col pollice.",
+		"gira il braccio per fare il nodo sul lato esterno, dove né cinghie né impugnatura lo troveranno.",
+	},
+	["cls.warrior.heal.w31.knot.002"] = {
+		"Va messo dove niente lo strofina, il nodo: non sotto una cinghia, non dove poggia l'impugnatura. Gli istruttori lo dicono come una pignoleria. Non lo è.",
+		"Metti il nodo dove te ne dimenticherai. Un nodo che senti è un nodo che prima o poi si scioglie.",
+	},
+	["cls.warrior.heal.w31.knot.003"] = {
+		"fa il nodo, lo esamina, lo disfa, e lo rifà più piatto, con il cipiglio di chi ci tiene fin troppo.",
+		"lega, aggrotta la fronte, slega, lega ancora, e solo allora approva con un cenno un nodo che nessuno vedrà mai.",
+	},
+	["cls.warrior.heal.w31.knot.004"] = {
+		"Via il guanto per il nodo. Le dita escono rigide e goffe, poi d'un tratto si ricordano di essere dita.",
+		"Mani nude per l'ultimo giro. Le dita intorpidite inciampano due volte, poi trovano il nodo come se non l'avessero mai perso.",
+	},
+	["cls.warrior.heal.w31.knot.005"] = {
+		"strappa per il lungo il capo della striscia, ne fa due code, le gira in versi opposti e le annoda fra loro.",
+		"divide a metà l'ultimo palmo di stoffa e annoda le due parti attorno all'arto.",
+	},
+	["cls.warrior.heal.w31.knot.006"] = {
+		"Dividi il capo, incrocia, annoda. Niente spilla, niente fermaglio, niente da far cadere e poi cercare.",
+		"Quello a due code è il nodo che gli istruttori di primo soccorso insegnano per primo, e l'ultimo che si dimentica. Basta la stoffa stessa.",
+	},
+	["cls.warrior.heal.w31.knot.007"] = {
+		"ha appena messo i primi giri di stoffa quando arriva un colpo, e la striscia mezza legata si stacca sventolando dal braccio.",
+		"un colpo tronca la fasciatura a metà, e la benda resta appesa, inutile, mentre si rialza ad affrontarlo.",
+	},
+	["cls.warrior.heal.w31.knot.008"] = {
+		"Due giri di stoffa e un pugno nelle costole. Va bene. Il nodo può aspettare un nemico più tranquillo.",
+		"Fasciarsi con qualcosa che prova ancora a colpirmi era ambizioso. Preso nota. La stoffa dopo.",
+	},
+	["cls.warrior.heal.w31.knot.009"] = {
+		"ruggisce finché il nemico si rannicchia, inebetito dalla paura, poi cade su un ginocchio e si mette la benda prima che si riprenda.",
+		"urla finché l'avversario non si rattrappisce, e spende i secondi rubati in una fasciatura rapida e stretta.",
+	},
+	["cls.warrior.heal.w31.knot.010"] = {
+		"Trema pure un po'. Ho una benda da legare.",
+		"Resta lì a tremare. Ci metto poco.",
+	},
+	["cls.warrior.heal.w31.knot.011"] = {
+		"Il nodo è il mio modo di misurare il tremito dopo uno scontro. Al primo colpo, tutto tranquillo. Al terzo tentativo, meglio restare a terra ancora un po'.",
+		"Se il nodo chiede più tentativi, le mani dicono quello che la faccia tace.",
+	},
+	["cls.warrior.heal.w31.knot.012"] = {
+		"È dritta? Non rispondere. Tiene. Per me è dritta.",
+		"Storta, sì. Ma regge, e regge pure chi la porta.",
+		"Nodo brutto. Nodo onesto.",
+	},
+	["cls.warrior.heal.w31.knot.013"] = {
+		"Il nodo finisce sempre proprio sopra il livido. La stoffa ha fiuto.",
+		"Dovunque lo leghi, il nodo trova il punto più dolente e ci si accomoda, soddisfatto.",
+		"Atterra sul punto dolente ogni singola volta. Ho smesso di prenderla sul personale.",
+	},
+	["cls.warrior.heal.w31.knot.014"] = {
+		"Una mano annoda, l'altra regge il capo. Quando sono ferite tutte e due, entra in gioco il ginocchio, e il nodo diventa fantasioso.",
+		"Annodare col braccio ferito è una lezione di umiltà. La mano buona lavora, quella malconcia prova a rendersi utile.",
+	},
+	["cls.warrior.heal.w31.knot.015"] = {
+		"piega il gomito sotto la fasciatura nuova, cerca l'unico giro che pizzica e lo allenta con un dito.",
+		"piega e distende qualche volta la giuntura fasciata, poi infila un dito sotto un giro che morde troppo.",
+	},
+	["cls.warrior.heal.w31.knot.016"] = {
+		"I nodi delle bende sono l'unica cosa che lego con cura. Chiedete ai lacci dei miei stivali.",
+		"Il più bel nodo che farò per un pezzo. Gli stivali sono gelosi.",
+		"Guarda che nodo. Un istruttore di primo soccorso piangerebbe. Di gioia, credo.",
+	},
+	["cls.warrior.heal.w31.knot.017"] = {
+		"C'è una piccola soddisfazione tutta mia in un buon nodo. Sotto l'armatura nessuno lo vedrà. Io so che c'è.",
+		"Un buon nodo è un orgoglio segreto. Finisce sotto l'armatura e nessuno lo loda mai.",
+	},
+	["cls.warrior.heal.w31.knot.018"] = {
+		"annoda la benda, poi si accorge delle dita appiccicose e se le pulisce, con una certa dignità, sull'interno di uno stivale.",
+		"chiude il nodo e cerca dove pulirsi le dita, e dopo qualche riflessione sceglie uno stivale.",
+	},
+	["cls.warrior.heal.w31.knot.019"] = {
+		"La carne morta non si gonfia. Posso stringere la benda quanto voglio e sotto niente protesta. Una delle poche grazie della tomba.",
+		"Nessun gonfiore da prevedere, nessun formicolio alle dita ad avvisarmi. Su un braccio di Reietto la benda è stretta quanto decido io.",
+	},
+	["cls.warrior.heal.w31.knot.020"] = {
+		"avvolge la benda sopra una vecchia fila di punti con grande cura, come temendo di tirare via un filo.",
+		"fascia la ferita accanto a una cucitura di filo nero, tenendo la stoffa lontana dai punti.",
+	},
+	["cls.warrior.heal.w31.knot.021"] = {
+		"Non fa male. È una questione di principio. Quello che si scioglie, si lega.",
+		"Il dolore non c'entra. Quello che penzola va legato, punto.",
+	},
+	["cls.warrior.heal.w31.knot.022"] = {
+		"Gli speziali ci legano addosso i loro nodi, cosette ordinate. I miei sono nodi da campo. La carne non nota la differenza, e io nemmeno.",
+		"Lino sopra i punti, punti sopra la carne fredda: tre strati di rammendo, e solo quello in cima è mio.",
+	},
+	["cls.warrior.heal.w31.knot.023"] = {
+		"Le mani dei tauren sono fatte per un manico, non per un nodo. Gli istruttori di primo soccorso di Thunder Bluff dicono che non esistono mani sbagliate, e hanno una grande pazienza.",
+		"Un nodo è un lavoro minuto per dita di tauren. Ma un lavoro minuto fatto piano è comunque fatto.",
+	},
+	["cls.warrior.heal.w31.knot.024"] = {
+		"Ogni benda è una macchina con un solo pezzo mobile: il nodo. Va trattata come tale: tensione uniforme, niente gioco, collaudo prima dell'uso.",
+		"Avvolgere, tendere, bloccare. Ogni buon congegno gnomesco funziona così, e questo in più guarisce.",
+	},
+	["cls.warrior.heal.w31.knot.025"] = {
+		"Lana, dicono i guaritori nanici, mai lino: la lana tiene caldo il taglio, e il caldo risana. A Ironforge del lino non si sono mai fidati del tutto.",
+		"I nani si fasciano con la lana e ci giurano sopra. I guaritori di Ironforge dicono che il lino è per chi non conta di farsi male una seconda volta.",
+	},
+	["cls.warrior.heal.w31.knot.026"] = {
+		"chiude il nodo senza dare l'idea di pensarci: le dita lavorano mentre lo sguardo è altrove.",
+		"lega senza abbassare gli occhi, le mani che vanno da sole, come succede quando un gesto è stato ripetuto abbastanza.",
+	},
+	["cls.warrior.heal.w31.knot.027"] = {
+		"resta a terra finché la benda non ha dato tutto, e un attimo di più, quasi per cortesia verso la stoffa.",
+		"aspetta la fine della fasciatura e indugia un poco oltre, prima di alzarsi.",
+	},
+	["cls.warrior.heal.w31.knot.028"] = {
+		"Certi tagli una benda li chiude. Altri li nasconde soltanto fino al prossimo guaritore. So di che tipo è questo, e lo lego allo stesso modo.",
+		"Il lino chiude un taglio. Con uno profondo non può discutere. Lo lego con cura lo stesso, per rispetto.",
+	},
+	["cls.warrior.heal.w31.knot.029"] = {
+		"Legata. Bene. In piedi.",
+		"Nodo fatto. Mi alzo.",
+		"Questa resta al suo posto. Si va.",
+	},
+	["cls.warrior.heal.w31.knot.030"] = {
+		"dà al nodo finito uno strattone secco, poi un altro, come se gli dovesse dei soldi.",
+		"tira il nodo due volte, con sospetto, come si saggia la stretta di mano di uno sconosciuto.",
+		"saggia il nodo con uno strattone così secco da strapparsi una smorfia, e annuisce come se la smorfia fosse la prova.",
+	},
+	["cls.warrior.heal.w31.knot.031"] = {
+		"Stringere il nodo è il momento in cui decido che lo scontro è finito davvero. Prima resto in ascolto dei passi.",
+		"Non credo che uno scontro sia finito finché il nodo non è legato. Poi ci credono anche le spalle.",
+	},
+	["cls.warrior.heal.w31.knot.032"] = {
+		"Ecco. La cosa più ordinata che ho addosso, e tiene insieme il resto.",
+		"Bel nodo pulito. L'unica cosa pulita di me, al momento.",
+	},
+	["cls.warrior.heal.w31.knot.033"] = {
+		"lavora il nodo con dita tozze ed esperte: niente di elegante, tutto sicuro.",
+		"chiude la fasciatura con gesti brevi e squadrati, mani da artigiano su un lavoro piccolo.",
+	},
+	["cls.warrior.heal.w31.knot.034"] = {
+		"Strano mestiere, il mio: metà è imparare ad aprire gli altri, l'altra metà imparare a richiudermi.",
+		"Mi hanno insegnato a fare ferite e a fasciarle. La seconda lezione è stata più breve, e più utile.",
+	},
+	["cls.warrior.heal.w31.knot.035"] = {
+		"scioglie una vecchia benda irrigidita, la lascia cadere e ne lega una nuova al suo posto, senza storie.",
+		"taglia via una fasciatura sporca, la lascia cadere e rifascia il punto con stoffa pulita.",
+	},
+	["cls.warrior.heal.w31.knot.036"] = {
+		"Un capo sciolto che penzola dalla benda: temo che mi ricorderanno così. Infilalo dentro. Un po' di dignità.",
+		"Infila il capo. Chi si trascina dietro un filo di lino come lo spago di un aquilone non ispira nessuno.",
+	},
+	["cls.warrior.heal.w31.knot.037"] = {
+		"tiene fermo il capo della benda col mento, con un gomito e con molta forza di volontà, mentre l'altra mano annoda.",
+		"blocca il capo libero col gomito, annoda con una mano sola e si lascia sfuggire un versetto di trionfo appena poco dignitoso.",
+	},
+	["cls.warrior.heal.w31.knot.038"] = {
+		"Destra sopra sinistra, poi sinistra sopra destra. Gli istruttori lo ripetono finché suona come una cadenza di marcia, e tiene altrettanto bene.",
+		"Incrocia da una parte, poi dall'altra, o il nodo scivola. Gli istruttori hanno cento regole: questa non la infrango mai.",
+	},
+	["cls.warrior.heal.w31.linen.001"] = {
+		"All'istruttore di primo soccorso non importava niente dei miei scontri. Guardava le mani e diceva: più stretto, più in basso.",
+		"Chi insegna il primo soccorso non chiede chi hai battuto. Chiede se la fascia parte da sotto il taglio.",
+	},
+	["cls.warrior.heal.w31.linen.002"] = {
+		"si sistema con le spalle contro qualcosa di solido prima del primo giro di stoffa, e tiene d'occhio il lato scoperto.",
+		"sceglie un punto con un muro alle spalle, si siede, e solo allora srotola la benda.",
+		"sceglie dove sedersi con la stessa cura con cui sceglie dove piantarsi in uno scontro, poi comincia a fasciare.",
+	},
+	["cls.warrior.heal.w31.linen.003"] = {
+		"A cuccia. Resta lì. Così si fa.",
+		"Giù. Resta giù. Niente premio per chi si agita.",
+		"Nessuno si alzi. Soprattutto io.",
+	},
+	["cls.warrior.heal.w31.linen.004"] = {
+		"Per qualche secondo l'arma resta accanto a me, intatta, e le mani hanno un lavoro più gentile. Sembra di prendere in prestito la vita di qualcun altro.",
+		"Le mani che stringevano l'impugnatura ora avvolgono stoffa. Sono le stesse mani. Sembrano quasi sollevate.",
+	},
+	["cls.warrior.heal.w31.linen.005"] = {
+		"La lana pizzica, il lino scivola. Da qualche parte esiste la stoffa perfetta per le bende, e qualcuno ci va a ballare.",
+		"Il lino scivola, la lana gratta. Alla comodità ho rinunciato: mi basta che si chiuda.",
+		"Il lino per i tagli piccoli, la lana per quelli brutti, e contro il grattare della lana non c'è rimedio che tenga.",
+	},
+	["cls.warrior.heal.w31.linen.006"] = {
+		"La guarigione arriva a pezzetti, mentre la stoffa lavora. Se ti alzi in anticipo, gli ultimi pezzi vanno persi.",
+		"Paga a rate, una benda: un poco ogni secondo. Alzati prima della fine e il resto rimane nella stoffa.",
+		"Se ho fretta alla fine, la fine la perdo. L'ultima parte una benda la dà solo a chi la aspetta.",
+	},
+	["cls.warrior.heal.w31.linen.007"] = {
+		"si mette in ginocchio su una gamba per fasciarsi lo stinco, e appoggia il rotolo sull'altro ginocchio.",
+		"si abbassa su un ginocchio, posa il rotolo di stoffa sull'altro e si fascia la gamba con giri rapidi e piatti.",
+	},
+	["cls.warrior.heal.w31.linen.008"] = {
+		"È la ferita a decidere come mi siedo. Un braccio mi lascia in ginocchio. Una coscia mi mette per terra come un bambino alla fiera.",
+		"Dov'è il taglio, lì si decide la posa. Avambraccio: con dignità. Polpaccio: per terra nella polvere, stivali in avanti.",
+	},
+	["cls.warrior.heal.w31.linen.009"] = {
+		"Chiedimelo fra qualche secondo. Adesso sono un mobile.",
+		"Non parlatemi. Sono una fasciatura con delle gambe.",
+		"Un momento. Sto facendo la cosa sensata, e richiede concentrazione.",
+	},
+	["cls.warrior.heal.w31.linen.010"] = {
+		"Nel primo soccorso non ci sono racconti di guerra. Gli istruttori spiegano dove passano i vasi grossi e quando un taglio è troppo profondo. Niente di più utile, per chi combatte.",
+		"Nessuno racconta gesta eroiche sul primo soccorso. Le lezioni parlano di pressione, di stoffa pulita, dei punti in cui un taglio diventa serio.",
+	},
+	["cls.warrior.heal.w31.linen.011"] = {
+		"per la durata di una fasciatura ha un'aria quasi serena: a terra, la testa china, le mani occupate con della semplice stoffa.",
+		"tace mentre la benda lavora, a capo chino, come chi rammenda una manica accanto al fuoco.",
+	},
+	["cls.warrior.heal.w31.linen.012"] = {
+		"Prima si puliscono i bordi, poi la stoffa. È l'ordine degli istruttori, e le mani lo rispettano anche quando il taglio reclama la benda subito.",
+		"Pulisci, guarda, poi copri. Se copri subito, non saprai mai cosa c'è sotto.",
+		"Via lo sporco, e solo dopo la stoffa. Se fasci lo sporco dentro, dicono gli istruttori, lì resta, e torna con gli amici.",
+	},
+	["cls.warrior.heal.w31.linen.013"] = {
+		"Copritemi qualche secondo. Mi sto fasciando.",
+		"Guardatemi il fianco un momento. Sto mettendo la benda.",
+		"Nessuno tiri dentro altro: ho la benda in mano.",
+	},
+	["cls.warrior.heal.w31.linen.014"] = {
+		"Chi cura ha di meglio su cui spendersi che un taglio che so fasciare da me. Il lino costa poco. La sua attenzione no.",
+		"Il tempo di chi guarisce va alle ferite che ne hanno bisogno. A questa bastano stoffa e un attimo a terra, e me la cavo da me.",
+	},
+	["cls.warrior.heal.w31.linen.015"] = {
+		"si gira a metà dagli altri per fasciare il taglio, come se medicarsi in compagnia fosse un po' sconveniente.",
+		"si apparta un poco dal gruppo per bendarsi, e con un cenno allontana chiunque si avvicini.",
+	},
+	["cls.warrior.heal.w31.linen.016"] = {
+		"La seta sta più piatta della lana e non fa grinze sul gomito. Strano, le cose su cui ho cominciato ad avere un'opinione.",
+		"Con la seta la benda segue la giuntura invece di contrastarla. Non pensavo che mi importasse. Mi importa.",
+	},
+	["cls.warrior.heal.w31.linen.017"] = {
+		"Un sarto farebbe una smorfia a vedere la seta tagliata a strisce per questo. Ma il buco nel braccio non ce l'ha il sarto.",
+		"Seta su un taglio. Da qualche parte un mercante di stoffe sente un brivido e non sa perché.",
+	},
+	["cls.warrior.heal.w31.linen.018"] = {
+		"Seta. Che eleganza. Questo taglio sta facendo carriera.",
+		"Guarda qua: seta. La ferita più elegante che abbia mai avuto.",
+	},
+	["cls.warrior.heal.w31.linen.019"] = {
+		"posa sul taglio un tampone di tessuto magico piegato due volte, e ci avvolge sopra il resto con l'economia che viene solo da una lunga abitudine.",
+		"piega un quadrato di tessuto magico, lo tiene fermo col pollice e lo fissa senza sprecare un solo giro.",
+	},
+	["cls.warrior.heal.w31.linen.020"] = {
+		"Il tessuto magico si piega più piccolo della lana e tiene meglio il nodo. È tutta la magia che gli chiedo.",
+		"Non c'è niente di arcano in una benda di tessuto magico, checché ne dica il nome. È stoffa che mantiene la forma.",
+	},
+	["cls.warrior.heal.w31.linen.021"] = {
+		"Le mie bende hanno salito i gradi della stoffa insieme a me, dal lino fino a questa. I tagli, purtroppo, hanno tenuto il passo.",
+		"Con gli anni la stoffa nel mio zaino si è fatta più fine. Le ferite che copre sono peggiorate allo stesso ritmo.",
+	},
+	["cls.warrior.heal.w31.linen.022"] = {
+		"Tessuto runico, tagliato a strisce. Ogni sarto che conosco mi farebbe impiccare.",
+		"Tessuto runico su un graffio. Non ditelo ai sarti.",
+	},
+	["cls.warrior.heal.w31.linen.023"] = {
+		"Tessuto runico: spesso e morbido come nient'altro di mio. Strano lusso, mettere la stoffa più fine che abbia mai toccato sulla parte più brutta di me.",
+		"La stoffa migliore che porto finisce sulle ferite, non addosso. È l'idea di eleganza di chi combatte.",
+	},
+	["cls.warrior.heal.w31.linen.024"] = {
+		"fascia la ferita col tessuto runico: la trama pesante basta in pochi giri larghi, dove col lino ne servirebbero una dozzina.",
+		"avvolge sulla ferita il tessuto runico in tre giri larghi e infila il capo sotto, senza nodo.",
+	},
+	["cls.warrior.heal.w31.linen.025"] = {
+		"Sedersi allo scoperto per fasciare un taglio, da lontano, sembra debolezza. Da vicino è solo contabilità ben tenuta.",
+		"Da lontano pare una resa. È solo un momento per far quadrare i conti.",
+	},
+	["cls.warrior.heal.w31.linen.026"] = {
+		"Questi secondi di immobilità sono quanto di più vicino alla quiete abbia nella giornata. Li ha comprati una ferita. Me li prendo lo stesso.",
+		"Strano che i momenti più quieti che mi capitano arrivino avvolti attorno a un taglio.",
+	},
+	["cls.warrior.heal.w31.linen.027"] = {
+		"misura la benda lungo la coscia, ripiega quel che non servirà, e comincia dal lato lontano del taglio.",
+		"srotola un tratto di stoffa, lo misura a occhio sulla ferita e lo strappa un palmo più lungo, come consigliano gli istruttori.",
+	},
+	["cls.warrior.heal.w31.linen.028"] = {
+		"Quello che una benda restituisce è un filo d'acqua. La voglia di rialzarmi è una piena. Solo uno dei due sta dalla mia parte.",
+		"Ogni parte di me vuole alzarsi. La stoffa vuole qualche secondo. Vince la stoffa, perché ha ragione.",
+		"Le ginocchia vogliono tirarsi su. La stoffa vuole ancora un po'. Do ragione alla stoffa, controvoglia.",
+	},
+	["cls.warrior.heal.w31.linen.029"] = {
+		"siede per terra con la benda a metà e fissa torvo il nulla, come a sfidare il mondo a interrompere.",
+		"lancia occhiate truci da sopra la fasciatura a metà, avviso chiaro a chiunque di non cominciare niente.",
+	},
+	["cls.warrior.heal.w31.linen.030"] = {
+		"Un sarto ha fatto la stoffa, io ho fatto la benda, la benda mi rimette in piedi. Una catena corta di mestieri, e onesta in ogni anello.",
+		"Qualcuno l'ha tessuta, io l'ho tagliata e piegata, e adesso mi tiene insieme. Mi piace quante poche mani ci siano di mezzo.",
+	},
+	["cls.warrior.heal.w31.linen.031"] = {
+		"Una benda, un attimo a terra, e si riparte.",
+		"Stoffa addosso, secondi contati, in piedi. Questa è la regola.",
+	},
+	["cls.warrior.heal.w31.linen.032"] = {
+		"Una benda è una confessione scritta in stoffa: mi hanno colpito abbastanza forte da fermarmi. Alla stoffa posso confessarlo.",
+		"La fasciatura non la vede nessuno, a parte me. È l'unico posto dove posso dire: questa ha fatto male.",
+	},
+	["cls.warrior.heal.w31.linen.033"] = {
+		"allenta una fibbia per far passare la benda sotto l'armatura, poi deve lottare per richiuderla sopra la stoffa in più.",
+		"infila la fasciatura sotto una cinghia dell'armatura, e la cinghia, richiusa, chiede un buco più in là di prima.",
+	},
+	["cls.warrior.heal.w31.linen.034"] = {
+		"La benda va sotto l'armatura, mai sopra. Sopra è una fascia da parata, e nessuno è mai guarito con una fascia da parata.",
+		"La stoffa a contatto con la pelle, l'armatura sopra. Al contrario fa solo scena.",
+	},
+	["cls.warrior.heal.w31.linen.035"] = {
+		"Con la stoffa le dita sono più svelte di un tempo. Hanno imparato mentre il resto di me era occupato con l'arma.",
+		"Strada facendo le mani sono diventate brave in questo, senza dirmi niente.",
+	},
+	["cls.warrior.heal.w31.linen.036"] = {
+		"Nessuno scriverà una ballata su questa parte. Meglio così: le rime con 'benda' sarebbero tremende.",
+		"Gli eroi delle canzoni non si siedono mai a fasciarsi. Devono fare carriere molto brevi.",
+	},
+	["cls.warrior.heal.w31.linen.037"] = {
+		"strappa il lino dal rotolo con un suono breve e lacerante, che nel silenzio sembra fortissimo.",
+		"stacca una striscia dal rotolo, e per un attimo lo strappo della stoffa è la cosa più rumorosa che ci sia.",
+	},
+	["cls.warrior.heal.w31.linen.038"] = {
+		"La stoffa preme, il dolore risponde, poi a ogni giro si fa più quieto. Una discussione che vinco sempre, piano piano.",
+		"Ogni giro di lino convince il male a calmarsi un po' di più. E lui non risponde mai così forte.",
+	},
+	["cls.warrior.heal.w31.linen.039"] = {
+		"Lino. Economico, brutto, e mai una volta che abbia deluso.",
+		"Il buon vecchio lino. Non piace a nessuno, salva tutti.",
+		"Stoffa semplice, nodo semplice, fortuna semplice. Le prendo tutte e tre.",
+	},
+	["cls.warrior.heal.w31.linen.040"] = {
+		"Dopo il lino viene la lana, nel primo soccorso come in sartoria: giri più spessi, meno numerosi, e un'attesa più lunga per una guarigione più grande.",
+		"Gli istruttori ti passano dal lino alla lana quando le mani smettono di sprecare stoffa. La lana perdona meno e restituisce di più.",
+	},
+	["cls.warrior.lowhp.w31.brink.001"] = {
+		"Costole a sinistra: protestano. Braccio destro: risponde. Gambe: presenti. Avanti così.",
+		"Conta veloce. Braccia a posto, gambe a posto, il resto protesterà dopo.",
+		"Inventario: due braccia che rispondono, due gambe che reggono. Basta per combattere.",
+	},
+	["cls.warrior.lowhp.w31.brink.002"] = {
+		"Si è strappato qualcosa. Non l'armatura. Mh.",
+		"Quella era una costola. Mi mancherà, dopo.",
+		"Questo l'ho sentito scricchiolare. Immagino anche tu.",
+	},
+	["cls.warrior.lowhp.w31.brink.003"] = {
+		"saggia il peso sulla gamba ferita, sente che regge e pianta lì il piede.",
+		"sposta la guardia dal lato ferito senza cedere un solo passo.",
+	},
+	["cls.warrior.lowhp.w31.brink.004"] = {
+		"La fiala rossa è alla cintura, dove la mano sa trovarla. Fra poco.",
+		"Una pozione di cura farebbe comodo, adesso. Prima mi serve un varco abbastanza lungo per berla.",
+		"La pozione c'è. Quello che manca è un momento per allungare la mano.",
+	},
+	["cls.warrior.lowhp.w31.brink.005"] = {
+		"Una benda chiede immobilità, e questo qui non me ne concede. Dopo, allora.",
+		"Ho bende pulite nello zaino. Inutili finché qualcosa continua a colpirmi.",
+	},
+	["cls.warrior.lowhp.w31.brink.006"] = {
+		"incassa il colpo su uno spallaccio che si piega, si ammacca e non cede.",
+		"si gira perché il colpo seguente cada sull'armatura e non su ciò che le resta da proteggere.",
+		"lascia che uno spallaccio ammaccato prenda il colpo per cui è stato forgiato.",
+	},
+	["cls.warrior.lowhp.w31.brink.007"] = {
+		"Il braccio è intorpidito. Ma è ancora mio. Basta così.",
+		"Non sento la mano sinistra. Tiene lo stesso, brava.",
+	},
+	["cls.warrior.lowhp.w31.brink.008"] = {
+		"Niente sangue da perdere, solo punti da strappare. Li conterò dopo.",
+		"I morti non svengono. Cado solo se cedono le giunture, e le giunture tengono.",
+	},
+	["cls.warrior.lowhp.w31.brink.009"] = {
+		"perde un lembo di pelle morta sotto il colpo e non lo degna di uno sguardo.",
+		"sente aprirsi una cucitura nella propria carne e continua a battersi attraverso lo squarcio.",
+		"lascia un brandello di sé sull'arma nemica e si fa avanti lo stesso.",
+	},
+	["cls.warrior.lowhp.w31.brink.010"] = {
+		"Si è staccato qualcosa. Lo raccolgo dopo.",
+		"Colpisci ancora lì e mi stacchi il braccio intero. Non farti venire idee.",
+	},
+	["cls.warrior.lowhp.w31.brink.011"] = {
+		"Le dita dei piedi dentro gli stivali: le sento. Allora posso ancora reggermi.",
+		"I piedi sono ancora miei. Tutto quello che c'è sopra si può trattare.",
+		"Talloni giù, peso in avanti. I piedi sanno il loro lavoro anche se il resto lo scorda.",
+	},
+	["cls.warrior.lowhp.w31.brink.012"] = {
+		"piega le dita della mano libera una per una, come per ricontarle.",
+		"fa ruotare piano una spalla rigida fra un colpo e l'altro; la spalla obbedisce, controvoglia.",
+	},
+	["cls.warrior.lowhp.w31.brink.013"] = {
+		"Il dolore fa rapporto da tre punti insieme. Ricevuto. Aspettate il vostro turno.",
+		"Mi arrivano notizie da ogni parte nello stesso istante. Tutte annotate. Ora zitti.",
+		"Anca, polso, fianco. Tre messaggeri, un solo messaggio. L'ho letto.",
+	},
+	["cls.warrior.lowhp.w31.brink.014"] = {
+		"Ahi. Quel colpo aveva il mio nome sopra. Scritto male, per fortuna.",
+		"Ahi. Sì. Ahi. Continuiamo, va'.",
+		"Uff. Questo me lo ritroverò addosso per una settimana.",
+	},
+	["cls.warrior.lowhp.w31.brink.015"] = {
+		"strizza l'occhio pesto e tiene il nemico dal lato buono.",
+		"gira appena la testa, così a guardare è l'occhio che funziona ancora.",
+	},
+	["cls.warrior.lowhp.w31.brink.016"] = {
+		"Una fibbia è volata via. La cinghia penzola. Il pezzo però resta su. Va bene così.",
+		"L'imbottitura è schiacciata dal lato ferito. Sta ancora fra me e il prossimo colpo.",
+		"A quel pezzo resta una sola cinghia. Basta a tenerlo dove serve.",
+	},
+	["cls.warrior.lowhp.w31.brink.017"] = {
+		"Le gambe vogliono parlarmi. Dopo, gambe.",
+		"Gambe, vi sento. Non adesso.",
+	},
+	["cls.warrior.lowhp.w31.brink.018"] = {
+		"Bere in mezzo allo scontro vuol dire togliere una mano dall'arma. Scegli tu il momento, o lo sceglie lui.",
+		"La fiaschetta c'è, se si arriva a tanto. Non si è arrivati lì. Per poco.",
+		"Una pozione costa un istante che non ho. Quando il nemico arretra, quello è l'istante.",
+	},
+	["cls.warrior.lowhp.w31.brink.019"] = {
+		"sente la corazza suonare piatta sotto il colpo, e ci resta dentro.",
+		"sente saltare un rivetto; il resto della corazza serra i ranghi attorno al vuoto.",
+		"continua a battersi nella corazza storta da un lato, mentre l'acciaio fa l'ultimo lavoro onesto.",
+	},
+	["cls.warrior.lowhp.w31.brink.020"] = {
+		"Mi sono {g:morso|morsa} la lingua. Fra tutto, è quella che brucia.",
+		"Mi sono {g:morso|morsa} la lingua. Il resto, chissà perché, fa meno male.",
+	},
+	["cls.warrior.lowhp.w31.brink.021"] = {
+		"Sdraiarsi sarebbe più facile. Il più facile non è in vendita.",
+		"Il terreno è lì, paziente. Anch'io lo sono, ma in piedi.",
+		"Laggiù c'è il riposo. Quassù c'è lo scontro. Servo quassù.",
+	},
+	["cls.warrior.lowhp.w31.brink.022"] = {
+		"sente un dente che si muove e serra la mascella sopra.",
+		"muove la mascella una volta, come per controllare che si apra ancora, e la richiude con forza.",
+	},
+	["cls.warrior.lowhp.w31.brink.023"] = {
+		"Il lato sinistro si irrigidisce. Combatti col destro, allora. Piccole correzioni.",
+		"Metà di me rallenta. L'altra metà dovrà essere svelta per due.",
+		"Appoggiati al lato buono. Ogni corpo ne ha uno, anche questo, anche adesso.",
+	},
+	["cls.warrior.lowhp.w31.brink.024"] = {
+		"Ferito, sì. Finito, no. Sono parole diverse.",
+		"Una ferita non è la fine. Impara la differenza.",
+	},
+	["cls.warrior.lowhp.w31.brink.025"] = {
+		"sbatte le palpebre su un velo rosso e ritrova il nemico dove l'aveva lasciato.",
+		"lascia colare il sangue dal mento e non alza una mano per fermarlo.",
+	},
+	["cls.warrior.lowhp.w31.brink.026"] = {
+		"Dopo sarò un unico grande livido. La parola importante è dopo.",
+		"La rigidità di domani è già prenotata. Ho tutta l'intenzione di esserci.",
+	},
+	["cls.warrior.lowhp.w31.brink.027"] = {
+		"Attento all'armatura. Sto ancora pagando l'ultima riparazione.",
+		"Piano! Quel pezzo vale più di te.",
+		"Lo sai quanto chiede un fabbro per quell'ammaccatura?",
+	},
+	["cls.warrior.lowhp.w31.brink.028"] = {
+		"blocca il braccio ferito contro il fianco e combatte con una mano sola, senza storie.",
+		"tiene stretto il braccio offeso e regge tutta l'arma con quello buono.",
+	},
+	["cls.warrior.lowhp.w31.brink.029"] = {
+		"I contorni si fanno molli. Non gli occhi: i pensieri. Allora tienila semplice.",
+		"I pensieri arrivano lenti e pesanti. Pazienza. Per combattere ne bastano pochi.",
+		"Ho la testa piena di lana. Per fortuna alle mani non è mai servita.",
+	},
+	["cls.warrior.lowhp.w31.brink.030"] = {
+		"Riesco ancora a sollevarla. È l'unica domanda che conta.",
+		"Pesa. La sollevo lo stesso.",
+	},
+	["cls.warrior.lowhp.w31.brink.031"] = {
+		"si muove più piano, ora, ma ogni gesto arriva dove voleva.",
+		"mette meno forza in ogni passo, e non ne spreca nemmeno un po'.",
+	},
+	["cls.warrior.lowhp.w31.brink.032"] = {
+		"Questo corpo ha smesso da tempo di soffrire come i vivi. Adesso mi dice solo cosa si è rotto.",
+		"Il dolore è il lamento dei vivi. Il mio è un elenco. Corto, per ora.",
+	},
+	["cls.warrior.lowhp.w31.brink.033"] = {
+		"L'impugnatura scivola e si allenta. Rimettila a posto: pollice sopra, palmo piatto, chiudi.",
+		"La mano scivola sul manico. Accorcia di un dito e fermala.",
+	},
+	["cls.warrior.lowhp.w31.brink.034"] = {
+		"Mi hai aperto un po'. Non aspettarti ringraziamenti.",
+		"Bel lavoro. Pessime maniere.",
+	},
+	["cls.warrior.lowhp.w31.brink.035"] = {
+		"continua a battersi con un bracciale spaccato a metà, i pezzi ancora attaccati a una cinghia.",
+		"lascia cadere un guanto allentato e stringe l'impugnatura a mano nuda.",
+	},
+	["cls.warrior.lowhp.w31.brink.036"] = {
+		"Se arretro per bere, lui avanza. La pozione aspetta i suoi passi, non i miei.",
+		"Non ancora la fiaschetta. Quella è per quando non resta altro. Qualcos'altro resta.",
+	},
+	["cls.warrior.lowhp.w31.brink.037"] = {
+		"Stare in piedi è il mio mestiere. Lo sto facendo.",
+		"Resto su. Tutto il piano è questo, e mi piace.",
+	},
+	["cls.warrior.lowhp.w31.brink.038"] = {
+		"ondeggia, si corregge, ondeggia meno e torna in guardia.",
+		"scivola di mezzo passo di lato, se ne accorge e rientra.",
+	},
+	["cls.warrior.lowhp.w31.brink.039"] = {
+		"Ogni parte di me ha la sua opinione sul fermarsi. Nessuna ha diritto di voto.",
+		"Ginocchia, schiena, spalle: un intero consiglio di lamentele. Seduta tolta.",
+	},
+	["cls.warrior.lowhp.w31.brink.040"] = {
+		"Perdo un po'. Non farci caso. Io non ce lo faccio.",
+		"Questo andrà ricucito. Ricordamelo, se me ne scordo.",
+	},
+	["cls.warrior.lowhp.w31.brink.041"] = {
+		"si muove come insegnano le vecchie ferite: niente di largo, sprecato o bello.",
+		"combatte con l'economia di un corpo che è già stato ferito così tante altre volte.",
+	},
+	["cls.warrior.lowhp.w31.brink.042"] = {
+		"Le vecchie ferite si svegliano per spiare le nuove. Tornate a dormire.",
+		"Ogni cicatrice che ho ha scelto questo momento per farsi sentire. Anni di cicatrici. Che baccano.",
+	},
+	["cls.warrior.lowhp.w31.brink.043"] = {
+		"Risponde ancora, questo corpo. Chiedigli qualcosa di più difficile.",
+		"Si muove ancora tutto quello che mi serve. Il resto è decorazione.",
+	},
+	["cls.warrior.lowhp.w31.brink.044"] = {
+		"porta l'altra mano sull'impugnatura: una sola non la tiene più dritta.",
+		"alza la mano libera a sostenere il peso dell'arma, e la punta smette di tremare.",
+	},
+	["cls.warrior.lowhp.w31.brink.045"] = {
+		"Il peggio l'ha preso l'armatura. Dopo ringrazierò il fabbro, come si deve.",
+		"Quello sarebbe passato attraverso la pelle. Ha trovato il metallo, invece. Buon metallo.",
+	},
+	["cls.warrior.lowhp.w31.brink.046"] = {
+		"Mi hanno {g:ricucito|ricucita} mani migliori delle tue. Alla lettera.",
+		"I guaritori hanno un nome per questo genere di disastro. Poco educato.",
+	},
+	["cls.warrior.lowhp.w31.brink.047"] = {
+		"si abbassa, una cosa più piccola e più dura da finire.",
+		"si accuccia con l'arma di traverso, un muro che ha deciso di restare su.",
+	},
+	["cls.warrior.lowhp.w31.brink.048"] = {
+		"Ci siamo vicini. Da vicino si può ancora combattere.",
+		"Ecco quanto si arriva vicino. Vicino non vuol dire arrivato.",
+	},
+	["cls.warrior.lowhp.w31.brink.049"] = {
+		"sente il calore abbandonare le mani e stringe più forte per compensare.",
+		"impallidisce sotto la sporcizia, e la guardia non scende di un dito.",
+	},
+	["cls.warrior.lowhp.w31.brink.050"] = {
+		"Tre incrinate, una piegata, il resto funziona. Basta.",
+		"Braccio bene, gamba bene, fianco malissimo. Due su tre.",
+		"A occhio funziona più roba di quanta no. Si continua.",
+	},
+	["cls.warrior.lowhp.w31.brink.051"] = {
+		"Dammi un momento libero e ti mostro a cosa serve una pozione.",
+		"Fai un passo indietro, per favore? Avrei sete.",
+		"Ho una fiaschetta con dentro la tua sconfitta. Mi serve solo un attimo.",
+	},
+	["cls.warrior.lowhp.w31.brink.052"] = {
+		"Tieni, armatura. Ancora un po'.",
+		"Fibbie, tenete. Guadagnatevi la paga.",
+		"Chiunque abbia ribattuto questi rivetti, ti devo da bere.",
+	},
+	["cls.warrior.lowhp.w31.brink.053"] = {
+		"No. Io resto su.",
+		"Spiacente, cadere adesso non mi va.",
+		"Mi siedo dopo. Non prima.",
+	},
+	["cls.warrior.lowhp.w31.brink.054"] = {
+		"Taglia pure. Qui dentro non c'è niente che sanguini.",
+		"Sono {g:morto|morta} da più tempo di quanto tu ci stia provando. Insisti pure.",
+		"Cedono i punti di sutura. Il rancore no.",
+	},
+	["cls.warrior.lowhp.w31.brink.055"] = {
+		"Le gambe funzionano ancora. Brutta notizia per te.",
+		"Le mani si chiudono ancora tutte e due. Dovresti preoccupartene.",
+		"Riesco ancora ad alzarla e a fartela cadere addosso. E lo farò.",
+	},
+	["cls.warrior.lowhp.w31.brink.056"] = {
+		"Perdo sangue. E la pazienza ancora più in fretta.",
+		"Da dove viene quello, di sangue ce n'è ancora. Più o meno.",
+		"Ti sto sanguinando sui piedi. Scusa. No, non è vero.",
+	},
+	["cls.warrior.lowhp.w31.brink.057"] = {
+		"Qui nessuno ha tempo di fasciare niente. Prima si combatte.",
+		"Questa la fascio per bene dopo. Prima tu.",
+		"Le bende dopo. Adesso tu.",
+	},
+	["cls.warrior.lowhp.w31.brink.058"] = {
+		"Le mie giunture hanno visto troppi scontri per arrendersi su questo.",
+		"Ossa vecchie, armatura vecchia, carattere vecchio. Reggono tutti e tre.",
+		"Ogni dolore che ho è più vecchio di te. Non si spaventano.",
+	},
+	["cls.warrior.lowhp.w31.edge.001"] = {
+		"Eccola, la paura. Fredda nello stomaco, come previsto. Va bene: può stare a guardare.",
+		"È arrivata la paura. La conosco di vista ormai: per lei niente sedia.",
+		"Ho paura. Meglio dirlo. Le cose con un nome si rimpiccioliscono.",
+	},
+	["cls.warrior.lowhp.w31.edge.002"] = {
+		"Una voce dice arretra, trova spazio. L'altra dice resta a portata. Tutte e due mi vogliono {g:vivo|viva}.",
+		"Scappa, dice una parte. Resta, dice l'altra. Nessuna delle due mente.",
+		"Due voci: vai, resta. Tutte e due dalla mia parte.",
+	},
+	["cls.warrior.lowhp.w31.edge.003"] = {
+		"L'onore non pesa niente. Meno male: adesso non riesco a portare molto altro.",
+		"Di quel che mi resta, l'onore è la cosa più leggera. Me la tengo.",
+		"L'onore è leggero. Riesco ancora a sollevarlo.",
+	},
+	["cls.warrior.lowhp.w31.edge.004"] = {
+		"Niente trucchi da parte mia, nemmeno adesso. Avrai uno scontro leale fino in fondo.",
+		"Potrei giocare sporco. Non lo farò. È l'ultima cosa pulita che possiedo.",
+	},
+	["cls.warrior.lowhp.w31.edge.005"] = {
+		"regge lo sguardo del nemico a un braccio di distanza, come se fissarlo facesse parte dello scontro.",
+		"tiene gli occhi in quelli del nemico, così vicini ora che non vede altro.",
+	},
+	["cls.warrior.lowhp.w31.edge.006"] = {
+		"Così da vicino ha solo occhi di bestia. Affamati, non crudeli. Chissà perché, è peggio.",
+		"Da vicino è solo una cosa affamata. Niente cattiveria. Difficile odiarla, facile temerla.",
+		"Occhi di bestia, da vicino. Dentro c'è solo fame.",
+	},
+	["cls.warrior.lowhp.w31.edge.007"] = {
+		"Tu dietro gli occhi non hai niente. Io ho tutto da perdere. Indovina chi si batte di più.",
+		"Niente dietro quegli occhi. Parecchio dietro i miei.",
+		"Tu non hai niente da perdere. È il tuo punto debole, cadavere.",
+	},
+	["cls.warrior.lowhp.w31.edge.008"] = {
+		"Così da vicino vedo che anche l'altro ha paura. Questo pareggia i conti.",
+		"Anche in quella faccia c'è spavento. Due persone impaurite con un'arma in mano. La mia deve tremare meno.",
+	},
+	["cls.warrior.lowhp.w31.edge.009"] = {
+		"La paura rende svelti gli occhi. Che si limiti a questo.",
+		"Lo spavento affila la vista. Mi tengo la vista, il resto glielo rendo.",
+		"Che la paura cerchi i varchi, non le uscite.",
+	},
+	["cls.warrior.lowhp.w31.edge.010"] = {
+		"serra la mascella fino a farla scattare e continua a muovere i piedi a passi piccoli e attenti.",
+		"in viso non mostra paura. Le mani ne lasciano trapelare un poco, poi si calmano.",
+	},
+	["cls.warrior.lowhp.w31.edge.011"] = {
+		"Una parte di me cerca l'uscita. Il resto è impegnato con te.",
+		"Mezza testa vorrebbe andarsene. L'altra metà è quella che regge l'arma.",
+		"Andarmene mi tenta. Tu sei più a portata.",
+	},
+	["cls.warrior.lowhp.w31.edge.012"] = {
+		"Arretrare non è una vergogna. Arretrare alla cieca sì. Prima guarda, poi scegli.",
+		"Se me ne vado, lo faccio apposta. Se resto, pure. Il panico non vota.",
+	},
+	["cls.warrior.lowhp.w31.edge.013"] = {
+		"lancia un'occhiata verso il terreno libero, poi di nuovo al nemico, e l'attimo della scelta passa in silenzio.",
+		"pesa con un'occhiata il terreno libero alle spalle, e con un'altra il nemico davanti.",
+		"guarda una volta verso il terreno libero, poi torna al nemico.",
+	},
+	["cls.warrior.lowhp.w31.edge.014"] = {
+		"Che mi guardino o no, combatti come davanti a tutti. L'onore è solo questo.",
+		"Che qualcuno veda o no come va a finire, fallo per bene. È a questo che serve farlo per bene.",
+	},
+	["cls.warrior.lowhp.w31.edge.015"] = {
+		"Combatti bene. Lo dico adesso, nel caso non ci sia un dopo.",
+		"Bel lavoro. A ciascuno il suo merito, anche se è la mia pelle a pagarlo.",
+	},
+	["cls.warrior.lowhp.w31.edge.016"] = {
+		"Abbastanza vicino da vedere dove la guardia è sottile. È l'unica faccia che conta.",
+		"Così da vicino il nemico non è più una sagoma. È un insieme di varchi. Trovane uno.",
+		"Da vicino un nemico è fatto di varchi. Trova il più largo.",
+	},
+	["cls.warrior.lowhp.w31.edge.017"] = {
+		"Sei più forte. D'accordo. Forte non vuol dire che hai chiuso con me.",
+		"Braccia più grosse delle mie. Non vuol dire che sarai tu ad andartene.",
+		"La forza non è tutto lo scontro. Chiedimelo dopo.",
+	},
+	["cls.warrior.lowhp.w31.edge.018"] = {
+		"Sono inferiore. Un fatto, niente di più. Chi è inferiore campa d'astuzia e di rapidità: tocca essere l'una e l'altra.",
+		"È più forte di me e lo sa. Saperlo lo rende sbadato. Aspetta lo sbaglio.",
+		"Meno forza, più testa: sono questi i patti.",
+	},
+	["cls.warrior.lowhp.w31.edge.019"] = {
+		"osserva le spalle del nemico più forte, non la sua arma, e si sposta un istante prima di ogni colpo.",
+		"legge nelle spalle dell'avversario più grosso ogni colpo in arrivo, come un marinaio legge il cielo.",
+		"legge ogni colpo del nemico più forte nelle sue spalle.",
+	},
+	["cls.warrior.lowhp.w31.edge.020"] = {
+		"Ovvio che è quello grosso. È sempre quello grosso, quando sono {g:stanco|stanca}.",
+		"Chiunque me l'abbia mandato contro mi deve delle scuse.",
+		"Perché non tocca mai a quelli piccoli?",
+	},
+	["cls.warrior.lowhp.w31.edge.021"] = {
+		"Questo non è un nemico qualunque. Le mani l'hanno capito prima della testa. Ascolta le mani.",
+		"Una cosa così forte sbaglia di rado. Basta che sbagli una volta. Basta che io la veda.",
+		"Nemico raro, questo. Sbaglierà una volta. Fatti trovare.",
+	},
+	["cls.warrior.lowhp.w31.edge.022"] = {
+		"si fa sotto contro la forza terribile del nemico, dove i suoi colpi hanno meno spazio per caricarsi.",
+		"incassa sulla guardia un colpo del grande nemico, lo sente fino ai denti, e non lascia l'arma.",
+		"si incolla al grande nemico, dove i suoi colpi pieni non arrivano.",
+	},
+	["cls.warrior.lowhp.w31.edge.023"] = {
+		"Più forte di me, certo. Più furbo? Adesso si vede.",
+		"Tu picchi più forte. Io dovrò picchiare meglio.",
+	},
+	["cls.warrior.lowhp.w31.edge.024"] = {
+		"Mi surclassa, e una parte di me vuole scappare. Non ha torto. Solo che non comanda lei.",
+		"La parte di me che vorrebbe scappare ha le sue ragioni. Però l'arma non la tiene lei.",
+		"Scappare è un'opzione. Non è quella che regge l'arma.",
+	},
+	["cls.warrior.lowhp.w31.edge.025"] = {
+		"combatte l'avversario più forte come chi ripara una falla: con pazienza, una piccola toppa dopo l'altra.",
+		"non offre al nemico più forte bersagli grossi: gesti piccoli, varchi minimi.",
+	},
+	["cls.warrior.lowhp.w31.edge.026"] = {
+		"Più pesante, più lungo, più forte di me. Eppure la partita è aperta.",
+		"Hai tutti i vantaggi tranne uno: io non so quando fermarmi.",
+		"Ogni vantaggio è tuo. Tranne la testardaggine.",
+	},
+	["cls.warrior.lowhp.w31.edge.027"] = {
+		"Vuole che abbia paura. Dicono che di queste cose si nutra. E allora fa' la fame, demonio.",
+		"Sogghigna della mia paura. Che sogghigni: non avrà una briciola di più.",
+	},
+	["cls.warrior.lowhp.w31.edge.028"] = {
+		"Tutti questi anni e la paura si presenta ancora a ogni brutto scontro. Mai stata utile, mai mancata una volta.",
+		"Anni di mestiere, e la paura si fa ancora viva. Non ci bado più. Quasi.",
+	},
+	["cls.warrior.lowhp.w31.edge.029"] = {
+		"Questo angolo l'ho già visto. Ne sono anche {g:uscito|uscita}. Ricordati come.",
+		"Posto noto, questo. L'ultima volta la via d'uscita è stata non farsi prendere dal panico. Rifallo.",
+	},
+	["cls.warrior.lowhp.w31.edge.030"] = {
+		"Ho paura, e intanto colpisco. A quanto pare si possono fare tutte e due le cose.",
+		"Paura e lotta insieme. Come per chiunque sia uscito vivo da uno scontro così.",
+		"Paura, sì. Colpi, pure.",
+	},
+	["cls.warrior.lowhp.w31.edge.031"] = {
+		"Non pensare al dopo. Il dopo è una stanza in cui non posso ancora entrare.",
+		"I progetti aspettino fuori dalla porta. Qui dentro entra solo lo scontro.",
+	},
+	["cls.warrior.lowhp.w31.edge.032"] = {
+		"borbotta qualcosa a bassa voce, con calma, come si parla a un animale nervoso.",
+		"parla tra sé a parole corte e piatte, per convincere il panico a scendere.",
+	},
+	["cls.warrior.lowhp.w31.edge.033"] = {
+		"Resta. Non per coraggio. Perché voltarsi è più lento che combattere.",
+		"Scappare funziona solo se sei più veloce. Adesso non lo sono. La scelta si fa da sola.",
+		"Voltarsi è più lento di così. Resta.",
+	},
+	["cls.warrior.lowhp.w31.edge.034"] = {
+		"Non c'è vergogna nel restare in vita. Se c'è una via d'uscita, anche quella è una specie di vittoria.",
+		"Cavarsela interi conta. Chiedilo a chi non ce l'ha fatta.",
+	},
+	["cls.warrior.lowhp.w31.edge.035"] = {
+		"Nessuno ha mai detto che l'onore sia vincere. Per fortuna, adesso.",
+		"L'onore non ha mai riguardato come va a finire. Riguarda come lo faccio. Male, ma dritto.",
+	},
+	["cls.warrior.lowhp.w31.edge.036"] = {
+		"continua a combattere pulito anche adesso, niente colpi bassi, niente terra negli occhi, come se qualcuno tenesse il conto.",
+		"continua a battersi a viso aperto, senza i trucchi da quattro soldi di chi è alle strette.",
+		"combatte pulito, anche qui.",
+	},
+	["cls.warrior.lowhp.w31.edge.037"] = {
+		"Da qui sei più brutto. Non è un insulto, è un resoconto.",
+		"Da vicino non migliori. Ci avevo sperato.",
+		"La vicinanza non ti fa un favore, eh?",
+	},
+	["cls.warrior.lowhp.w31.edge.038"] = {
+		"Anche lui è stanco. Si vede da come si piazza. Le cose stanche sbagliano.",
+		"Guardalo. Anche lui soffre. Vince chi se ne dimentica per ultimo.",
+	},
+	["cls.warrior.lowhp.w31.edge.039"] = {
+		"Non scappo. Ci penso. Non scappo.",
+		"Potrei andarmene. Potrei. Non lo faccio.",
+		"I piedi dicono via. Le mani dicono no.",
+	},
+	["cls.warrior.lowhp.w31.edge.040"] = {
+		"ormai sente ogni suono che fa il nemico, e a ciascuno risponde con uno dei suoi.",
+		"combatte così addosso al nemico che non resta spazio per altro che un lavoro stretto e sporco.",
+		"risponde suono per suono al nemico, a un palmo di distanza.",
+	},
+	["cls.warrior.lowhp.w31.edge.041"] = {
+		"Non odiarlo. L'odio allarga il colpo. Rispondigli e basta.",
+		"La rabbia va bene. L'odio pesa troppo per menarlo. Lascialo a terra.",
+	},
+	["cls.warrior.lowhp.w31.edge.042"] = {
+		"Strano. Ho meno paura di cadere che di cadere per una stupidaggine. Prudenza, allora, non coraggio.",
+		"Non mi spaventa la caduta. Mi spaventa lo sbaglio stupido che viene prima. Occhio a quello.",
+		"Temi lo sbaglio stupido, non la caduta.",
+	},
+	["cls.warrior.lowhp.w31.edge.043"] = {
+		"Su come finisce ho voce in capitolo. Piccola, ma forte.",
+		"Non è finita finché non ho detto la mia.",
+		"L'ultima parola è mia. La sto ancora scrivendo.",
+	},
+	["cls.warrior.lowhp.w31.edge.044"] = {
+		"squadra il nemico da capo a piedi, con freddezza, come se ne prendesse le misure per la prima volta.",
+		"prende di nuovo le misure del nemico, più adagio, come si saggia un ponte prima di fidarsi.",
+		"prende di nuovo le misure del nemico, con calma, da vicino.",
+	},
+	["cls.warrior.lowhp.w31.edge.045"] = {
+		"Se questo è l'ultimo scontro, vorrei che fosse stato un bello scontro. Finora lo è.",
+		"Se dovesse finire qui, che finisca su un buon combattimento. Questo lo è.",
+	},
+	["cls.warrior.lowhp.w31.edge.046"] = {
+		"Pensa. Un corpo ferito questa non la vince, quindi tocca alla testa.",
+		"I muscoli si stanno esaurendo. Il cervello no. Usa quel che resta.",
+	},
+	["cls.warrior.lowhp.w31.edge.047"] = {
+		"sussulta una volta a una finta, si accorge del sussulto e lo trasforma in un passo di lato.",
+		"trasale per la finta del nemico, poi fa sembrare lo scatto voluto.",
+	},
+	["cls.warrior.lowhp.w31.edge.048"] = {
+		"scruta da vicinissimo il volto del nemico, come se lì ci fosse una risposta.",
+		"fronteggia il nemico occhi negli occhi, così da presso che lo scontro è quasi una conversazione.",
+	},
+	["cls.warrior.lowhp.w31.ember.001"] = {
+		"Ogni colpo che mi rifila passa dritto in quello che gli restituisco.",
+		"Mi ha pagato per tutto lo scontro, ferita dopo ferita. È ora di spendere.",
+		"Colpiscimi ancora. Ogni volta che lo fai, la risposta pesa di più.",
+	},
+	["cls.warrior.lowhp.w31.ember.002"] = {
+		"esce dal colpo più in fretta di come ci era entrato: il male diventa rapidità.",
+		"risponde alla ferita con una spinta che ha dietro tutta la rabbia dello scontro.",
+	},
+	["cls.warrior.lowhp.w31.ember.003"] = {
+		"Grazie. Mi stavo raffreddando.",
+		"Oh, adesso l'hai fatta grossa. Adesso sono {g:arrabbiato|arrabbiata} davvero.",
+		"Continua a colpire. Non fai che nutrirla.",
+	},
+	["cls.warrior.lowhp.w31.ember.004"] = {
+		"La rabbia è l'unica parte di me che si rafforza. Appoggiati a lei.",
+		"Tutto il resto cala. La furia sale. Segui quella che sale.",
+	},
+	["cls.warrior.lowhp.w31.ember.005"] = {
+		"emette un suono, metà dolore e metà minaccia per il nemico.",
+		"mostra i denti alla ferita come a un secondo nemico, e il minore dei due.",
+	},
+	["cls.warrior.lowhp.w31.ember.006"] = {
+		"Ogni colpo che metti a segno, alzo la voce. Pensaci.",
+		"Colpiscimi. Ti prego. Aiuta.",
+	},
+	["cls.warrior.lowhp.w31.ember.007"] = {
+		"Brace riattizzate fino al bianco. Non lasciarle lì. Usa il calore prima che passi.",
+		"È al massimo adesso, con il minimo di me per portarla. Versala in fretta.",
+	},
+	["cls.warrior.lowhp.w31.ember.008"] = {
+		"colpisce più forte adesso che all'inizio, come se le ferite fossero arrivate con gli interessi.",
+		"risponde con un peso che lo scontro un momento fa non aveva.",
+	},
+	["cls.warrior.lowhp.w31.ember.009"] = {
+		"Hai svegliato la furia. Peggio per te.",
+		"Troppo tardi per fermarsi. Mi hai {g:caricato|caricata} fino in fondo.",
+	},
+	["cls.warrior.lowhp.w31.ember.010"] = {
+		"Una furia così alta vuole allargarsi. Tienila stretta: un bersaglio, una linea.",
+		"Tanta rabbia che le mani tremano. Puntala tu, o si punta da sola.",
+		"Testa calda, mani fredde. Il calore va nel colpo, non nei piedi.",
+	},
+	["cls.warrior.lowhp.w31.ember.011"] = {
+		"si scrolla di dosso il colpo come un cane si scrolla l'acqua.",
+		"incassa, ondeggia e si rialza con qualcosa di nuovo e pericoloso sul viso.",
+	},
+	["cls.warrior.lowhp.w31.ember.012"] = {
+		"Splendido. Adesso ho parecchio con cui lavorare.",
+		"Generoso da parte tua. Te lo restituisco tutto.",
+		"Tieniti il resto. Il grosso te lo rendo.",
+	},
+	["cls.warrior.lowhp.w31.ember.013"] = {
+		"Strano mestiere. Peggio va, meglio sono {g:armato|armata}.",
+		"Nessun altro mestiere funziona così: è il perdere che paga la rimonta.",
+	},
+	["cls.warrior.lowhp.w31.ember.014"] = {
+		"si lascia sfuggire una breve risata secca davanti alla ferita e passa alla risposta.",
+		"ride una volta, un suono brutto, e torna subito all'attacco.",
+	},
+	["cls.warrior.lowhp.w31.ember.015"] = {
+		"Non cado. Non se ne discute.",
+		"Non vado giù. Non è una cosa che si mette ai voti.",
+	},
+	["cls.warrior.lowhp.w31.ember.016"] = {
+		"Il dolore dice basta. La rabbia dice no, più forte, e ha l'arma in mano.",
+		"Il male e la furia litigano. Lascia vincere la furia adesso, e il male più tardi.",
+	},
+	["cls.warrior.lowhp.w31.ember.017"] = {
+		"combatte con una luce terribile, ora, come un fuoco poco prima che crolli l'ultimo ciocco.",
+		"arde più che mai proprio sull'orlo, e ogni gesto ne è affilato.",
+	},
+	["cls.warrior.lowhp.w31.ember.018"] = {
+		"Ah. Ora la faccenda si fa seria.",
+		"Ecco qua. Adesso sto {g:attento|attenta}.",
+	},
+	["cls.warrior.lowhp.w31.ember.019"] = {
+		"Niente paroloni. Prossimo colpo, guardia su, piedi sotto di me. Poi quello dopo.",
+		"Non resta niente di furbo. Solo il colpo, la guardia, i piedi. Falli bene.",
+	},
+	["cls.warrior.lowhp.w31.ember.020"] = {
+		"rifiuta il terreno senza dire niente, semplicemente restando dov'è.",
+		"non cade, e non ne fa nemmeno un discorso.",
+	},
+	["cls.warrior.lowhp.w31.ember.021"] = {
+		"Dovevi chiudere subito. Adesso mi hai fatto arrabbiare.",
+		"Mezzo lavoro. L'altra metà la rimpiangerai.",
+	},
+	["cls.warrior.lowhp.w31.ember.022"] = {
+		"Anni così: punto più basso, furia più alta. Mi fido dello scambio.",
+		"Conosco questa sensazione da molti scontri. Il corpo si svuota e la rabbia riempie lo spazio.",
+	},
+	["cls.warrior.lowhp.w31.ember.023"] = {
+		"accoglie il colpo seguente con un umore rosso che riempie tutta la guardia.",
+		"passa dalla guardia alla ferocia in un passo, e la rabbia finalmente pesa più del dolore.",
+	},
+	["cls.warrior.lowhp.w31.ember.024"] = {
+		"{target}, mi hai {g:conciato|conciata} per le feste. Lascia che ricambi.",
+		"Due volte mi hai {g:ferito|ferita}. Contale; io lo faccio.",
+	},
+	["cls.warrior.lowhp.w31.ember.025"] = {
+		"{target} crede che io sia quasi {g:finito|finita}. Bene. Lascia che lo creda.",
+		"Crede che il peggio sia passato. Non è così, e sta per scoprirlo.",
+	},
+	["cls.warrior.lowhp.w31.ember.026"] = {
+		"serra la mascella, non dice nulla, e continua a fare il lavoro.",
+		"cala in un silenzio fermo e saldo, che in qualche modo è peggio.",
+	},
+	["cls.warrior.lowhp.w31.ember.027"] = {
+		"Giù non ci vado. Su è faticoso. Su, allora.",
+		"Cadrò quando lo decido io. Non l'ho deciso.",
+	},
+	["cls.warrior.lowhp.w31.ember.028"] = {
+		"Una voce sommessa dice sdraiati. Non è vile, è stanca. Non la ascolto.",
+		"Sotto il frastuono c'è una voce gentile che mi chiede di riposare. Le risponderò dopo.",
+	},
+	["cls.warrior.lowhp.w31.ember.029"] = {
+		"accoglie il nuovo balzo della bestia con un ruggito selvaggio quanto il suo.",
+		"ringhia di rimando all'animale, e per un istante i due hanno la stessa voce.",
+	},
+	["cls.warrior.lowhp.w31.ember.030"] = {
+		"Combatti sporco. Bene. Anch'io, quando sono {g:arrabbiato|arrabbiata} così.",
+		"Sorridi finché puoi. Mi hai fatto infuriare.",
+	},
+	["cls.warrior.lowhp.w31.ember.031"] = {
+		"Una cosa del genere non si fa arrabbiare. Pazienza: sono {g:arrabbiato|arrabbiata} per due.",
+		"Quella cosa non sente niente. Io sento tutto. Il vantaggio è mio, non suo.",
+	},
+	["cls.warrior.lowhp.w31.ember.032"] = {
+		"Tu hai già finito di vivere, io ci vado solo vicino. Mi piacciono le mie probabilità.",
+		"Ossa contro furia. So su cosa scommetterei.",
+	},
+	["cls.warrior.lowhp.w31.ember.033"] = {
+		"sorride con le labbra spaccate e si fa sotto, proprio dove il nemico meno vorrebbe.",
+		"accorcia la distanza invece di allungarla, con le ferite aperte e un ghigno.",
+	},
+	["cls.warrior.lowhp.w31.ember.034"] = {
+		"Più forte proprio adesso, naturale. Il mio corpo ha un pessimo tempismo.",
+		"Buffo. Sono al massimo della rabbia proprio quando faccio più fatica a stare su. E va bene: rabbia sia.",
+	},
+	["cls.warrior.lowhp.w31.ember.035"] = {
+		"Grosso, eh. Non cambia niente. Io resto.",
+		"Picchi come un muro che crolla. E io sono ancora qui a lamentarmene.",
+	},
+	["cls.warrior.lowhp.w31.ember.036"] = {
+		"non cede al nemico più forte nemmeno un palmo, e la rabbia riempie ogni vuoto lasciato dalla forza.",
+		"affronta il nemico più forte con la furia, là dove la forza è finita.",
+	},
+	["cls.warrior.lowhp.w31.ember.037"] = {
+		"Ecco. Adesso mi sono {g:scaldato|scaldata}.",
+		"Adesso hai acceso il fuoco. Lo senti da lì?",
+		"Ogni taglio che mi dai lo tengo da parte. Te li restituisco tutti.",
+	},
+	["cls.warrior.lowhp.w31.ember.038"] = {
+		"Ngh. Bene. Questo mi ha {g:svegliato|svegliata}.",
+		"Ah! Continua così. Quasi quasi ti ringrazio.",
+		"Ecco il colpo giusto. Quello che mi rende {g:pericoloso|pericolosa}.",
+	},
+	["cls.warrior.lowhp.w31.ember.039"] = {
+		"Vorrei presentare un reclamo. Alla tua faccia.",
+		"Qualcuno lo scriva: sono {g:seccato|seccata}.",
+		"Se l'avessi saputo, avrei messo l'altra armatura. Non ho un'altra armatura.",
+	},
+	["cls.warrior.lowhp.w31.marrow.001"] = {
+		"Se crollo, che qualcuno metta per iscritto che stavo vincendo.",
+		"Se vado giù, la versione ufficiale è che sono {g:inciampato|inciampata}.",
+		"Testimoni, se ce ne sono: ero in vantaggio.",
+	},
+	["cls.warrior.lowhp.w31.marrow.002"] = {
+		"Questa è la parte in cui dovrei sembrare {g:eroico|eroica}. Dammi un attimo.",
+		"Resistenza eroica in arrivo. Un po' traballante, ma in arrivo.",
+	},
+	["cls.warrior.lowhp.w31.marrow.003"] = {
+		"Buffo: meno resta di me, più tutto è chiaro. Peccato che in salute non mi succeda mai.",
+		"In salute non ragiono mai così bene. Una lezione che non mi piace.",
+	},
+	["cls.warrior.lowhp.w31.marrow.004"] = {
+		"Avevo dei programmi per dopo. Piccoli. Non rovinarmeli.",
+		"Senti, mi aspetta un pasto, prima o poi. Non tiriamola per le lunghe.",
+	},
+	["cls.warrior.lowhp.w31.marrow.005"] = {
+		"Male che vada, non dovrò sentire cosa ne pensa un istruttore di questo scontro. Magra consolazione.",
+		"Se non altro, nessuno mi chiederà mai di spiegare questo gioco di piedi.",
+	},
+	["cls.warrior.lowhp.w31.marrow.006"] = {
+		"sorride a nulla di preciso, come si sorride a una battuta durante un funerale, e continua il suo lavoro.",
+		"porta in faccia un sorriso storto e senza allegria, quello di chi sente una battuta pessima nel momento peggiore.",
+		"sorride storto davanti a tutto il pasticcio.",
+	},
+	["cls.warrior.lowhp.w31.marrow.007"] = {
+		"Lo martellano in testa a tutti, nei cortili d'addestramento: quando perdi, accorcia tutto. Colpi più corti, passi più corti.",
+		"Ogni istruttore dice la stessa cosa: le braccia stanche aprono troppo. Tienile strette. Piccole.",
+		"Stai perdendo? Accorcia tutto. Prima regola d'addestramento.",
+	},
+	["cls.warrior.lowhp.w31.marrow.008"] = {
+		"Gli istruttori dicono che il dolore grida e mente con la stessa voce. Ascoltalo. Non credergli.",
+		"Il dolore fa rumore, dicono gli istruttori, e rumore non vuol dire ragione.",
+	},
+	["cls.warrior.lowhp.w31.marrow.009"] = {
+		"Piedi sotto le spalle. Piedi sotto le spalle. Qualunque istruttore lo starebbe urlando.",
+		"Guardia alta, mento basso. Le prime parole di ogni istruttore, e le ultime a scordarsi.",
+		"Mento basso. Guardia alta. Piedi larghi. Come in cortile.",
+	},
+	["cls.warrior.lowhp.w31.marrow.010"] = {
+		"si abbassa nella guardia semplice che ogni istruttore insegna il primo giorno, come se le basi fossero un riparo.",
+		"ripiega sul gioco di piedi più semplice che esista, quello insegnato a chiunque abbia mai preso in mano un'arma.",
+		"torna alle basi, semplici come una prima lezione.",
+	},
+	["cls.warrior.lowhp.w31.marrow.011"] = {
+		"Chi dura, a sentire gli istruttori, è chi si è spaventato spesso e ne è uscito. Metà è fatta.",
+		"Spaventarsi spesso e uscirne spesso: è questo il trucco, giurano. Sono a metà.",
+	},
+	["cls.warrior.lowhp.w31.marrow.012"] = {
+		"Chi è ferito, insegnano, vuole chiudere in fretta e finisce per chiudere male. Pazienza, allora.",
+		"Chi è ferito ha fretta, lo sanno tutti gli istruttori. Ed è con la fretta che si peggiora. Rallenta.",
+		"La fretta fa più male. Lo sa ogni istruttore. Piano.",
+	},
+	["cls.warrior.lowhp.w31.marrow.013"] = {
+		"conta a mezza voce il ritmo del nemico, uno-due, uno-due, come un allievo in un cortile d'addestramento.",
+		"si muove su un ritmo che sente solo {g:lui|lei}, il semplice conteggio del cortile d'addestramento.",
+		"tiene il tempo sotto il frastuono: uno-due, uno-due.",
+	},
+	["cls.warrior.lowhp.w31.marrow.014"] = {
+		"Di' a chi mi troverà che avevo un piano. Non ce l'avevo. Diglielo lo stesso.",
+		"Avevo un piano. È andato un po' di traverso.",
+	},
+	["cls.warrior.lowhp.w31.marrow.015"] = {
+		"Di questo passo mi servirà una faccia nuova. Questa ne ha passate troppe.",
+		"Promemoria: pessima idea. Da archiviare sotto 'ovvio'.",
+	},
+	["cls.warrior.lowhp.w31.marrow.016"] = {
+		"Stai fermo mentre mi viene in mente qualcosa di furbo.",
+		"Un attimo. Sono {g:sicuro|sicura} di aver avuto un'idea migliore di questa.",
+		"Dammi un momento. Sto per avere un'idea geniale.",
+	},
+	["cls.warrior.lowhp.w31.marrow.017"] = {
+		"sbuffa, come se tutto il pasticcio fosse una barzelletta brutta raccontata a un tavolo d'osteria.",
+		"scuote la testa davanti alla sfacciataggine della situazione e torna al lavoro.",
+	},
+	["cls.warrior.lowhp.w31.marrow.018"] = {
+		"Bene. Adesso mi interessi.",
+		"Mi volevi {g:serio|seria}? Eccoti servito.",
+	},
+	["cls.warrior.lowhp.w31.marrow.019"] = {
+		"Piano, piano. Qui la testa non la perde nessuno, a cominciare da me.",
+		"Calma. Calma, ho detto. Era per me.",
+		"Niente panico. Soprattutto chi è armato.",
+	},
+	["cls.warrior.lowhp.w31.marrow.020"] = {
+		"Chi cura: adesso sarebbe perfetto!",
+		"Se qualcuno sa curare, sono io a cadere a pezzi!",
+	},
+	["cls.warrior.lowhp.w31.marrow.021"] = {
+		"Sto cedendo! Se si gira verso di voi, prima correte e poi date la colpa a me!",
+		"Attenti, non lo tengo ancora per molto!",
+	},
+	["cls.warrior.lowhp.w31.marrow.022"] = {
+		"Finitelo adesso, tutti! Tutto quello che avete, addosso a lui!",
+		"Colpite forte, tutti, finché è impegnato con me!",
+	},
+	["cls.warrior.lowhp.w31.marrow.023"] = {
+		"Se crollo, chi sta dietro di me si prende tutto il peso. È questa la ragione per restare in piedi. Non l'orgoglio.",
+		"Se cado qui, va dritto su chi mi sta alle spalle. Quindi: non cadere.",
+	},
+	["cls.warrior.lowhp.w31.marrow.024"] = {
+		"Non guardate me, guardate lui! Sto bene. Più o meno.",
+		"Guardate il nemico, non me! Tengo botta.",
+		"Smettetela di preoccuparvi per me e colpitelo!",
+	},
+	["cls.warrior.lowhp.w31.marrow.025"] = {
+		"Non vi racconto storie: è brutta. Un aiuto non guasterebbe.",
+		"Rapporto sincero: sono quasi al limite. Qualcuno ha una mano libera?",
+	},
+	["cls.warrior.lowhp.w31.marrow.026"] = {
+		"lancia un avvertimento da sopra la spalla senza staccare gli occhi dal nemico.",
+		"chiama gli altri con una voce arrochita: parole corte, nessuna sprecata.",
+	},
+	["cls.warrior.lowhp.w31.marrow.027"] = {
+		"L'orgoglio dice di non chiedere aiuto. L'orgoglio è uno stupido. Chiedi.",
+		"Chiedere aiuto non è debolezza. Andare giù in silenzio per non chiederlo: quella sì che è stupidità.",
+	},
+	["cls.warrior.lowhp.w31.marrow.028"] = {
+		"Quando dico via, voi andate! Non discutete, non adesso!",
+		"Al mio segnale, indietro! Tutti, al mio segnale!",
+	},
+	["cls.warrior.lowhp.w31.marrow.029"] = {
+		"Se state curando, fatelo da là dietro! Non avvicinatevi!",
+		"Chi mi rimette in sesto, stia a distanza! Mena colpi larghi!",
+	},
+	["cls.warrior.lowhp.w31.marrow.030"] = {
+		"Non devono sentirla nella mia voce. Gli altri combattono meglio se chi sta davanti sembra calmo.",
+		"Tieni la voce ferma. Prendono il coraggio da chi sta in prima fila.",
+	},
+	["cls.warrior.lowhp.w31.marrow.031"] = {
+		"Qualcuno si prenderà una bella ramanzina, dopo. Forse io.",
+		"Di questo attacco ne riparliamo dopo. A voce alta.",
+	},
+	["cls.warrior.lowhp.w31.marrow.032"] = {
+		"si sposta per tenere il nemico girato lontano dagli altri, anche se vuol dire un altro colpo addosso.",
+		"si mette di traverso sulla strada del nemico, perché resti su di sé e non sugli altri.",
+		"attira su di sé il nemico e lo tiene lontano dagli altri.",
+	},
+	["cls.warrior.lowhp.w31.marrow.033"] = {
+		"Qualcun altro faccia un turno a prenderle! Io ho già dato!",
+		"Questo lo divido volentieri! Qualcuno?",
+	},
+	["cls.warrior.lowhp.w31.marrow.034"] = {
+		"Fidati di loro. Da laggiù vedono cose che da qui dentro non vedo.",
+		"Qualunque cosa stiano facendo alle mie spalle, lascia che la facciano. Il mio compito è essere in piedi quando arriva.",
+	},
+	["cls.warrior.lowhp.w31.marrow.035"] = {
+		"Guai grossi e poca salute! Un piano, qualcuno?",
+		"Idee? È il momento delle idee!",
+	},
+	["cls.warrior.lowhp.w31.marrow.036"] = {
+		"Non aspettate me, finite il vostro e venite a darmi una mano!",
+		"Sistemate il vostro e poi il mio! Sono agli sgoccioli!",
+	},
+	["cls.warrior.lowhp.w31.marrow.037"] = {
+		"concede un'occhiata al resto della mischia, conta chi è ancora in piedi e torna al proprio nemico.",
+		"controlla gli altri con uno sguardo rapido, come se il loro equilibrio contasse più del proprio.",
+		"guarda gli altri per un istante, poi torna al suo.",
+	},
+	["cls.warrior.lowhp.w31.marrow.038"] = {
+		"Sei tu il motivo per cui si raccomanda di portarsi dietro gli amici.",
+		"Ho sentito parlare di cose come te. I racconti erano gentili.",
+	},
+	["cls.warrior.lowhp.w31.marrow.039"] = {
+		"È il genere di nemico da cui mettono in guardia gli istruttori. L'avvertimento non diceva cosa fare una volta dentro.",
+		"Per i nemici così c'è sempre un avvertimento. Su cosa fare quando ci sei dentro, tutti zitti.",
+		"Di questi avvisavano, sì. Peccato si fermassero lì.",
+	},
+	["cls.warrior.lowhp.w31.marrow.040"] = {
+		"continua a girare attorno al grande nemico in un cerchio stretto, mai dove se lo aspetta.",
+		"gira attorno al temibile avversario e non gli concede mai un bersaglio fermo.",
+	},
+	["cls.warrior.lowhp.w31.marrow.041"] = {
+		"Del tipo pericoloso, eh? Preso nota. Non ho finito.",
+		"D'accordo, sei quello tosto. Capito.",
+	},
+	["cls.warrior.lowhp.w31.marrow.042"] = {
+		"Mi hai quasi {g:preso|presa}, {target}. Quasi è una parola grossa.",
+		"Quasi. E quasi è parecchio lontano da fatto.",
+	},
+	["cls.warrior.lowhp.w31.marrow.043"] = {
+		"{target}. Mi ricorderò questo nome, comunque vada.",
+		"Imparane il nome e le abitudini. Qualunque cosa succeda, mi serviranno tutti e due.",
+	},
+	["cls.warrior.lowhp.w31.marrow.044"] = {
+		"È così che vince {target}? Non sotto i miei occhi.",
+		"Così vinci, tu? Non finché guardo.",
+	},
+	["cls.warrior.lowhp.w31.marrow.045"] = {
+		"mormora una battuta secca rivolta a nessuno, e la battuta sembra servire.",
+		"dice qualcosa di ironico sotto il frastuono, troppo piano perché qualcuno senta, e si rimette in guardia.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.001"] = {
+		"Tre sul tavolo e una è una veste? Allora erano due fin dall'inizio. Senza offesa.",
+		"Quello che è cucito per un mago lo lascio a chi saprà usarlo, se per te è uguale.",
+		"Non badare se salto quella ricamata. Con l'armatura non starebbe bene.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.002"] = {
+		"Quando c'è un anello fra le ricompense, prendo l'anello. Non si ammacca, non va riparato, e il fabbro non ci vede un soldo.",
+		"Potendo scegliere, sempre un anello. Gli anelli non si rompono mai: una piccola rivincita sull'incudine.",
+		"Gli anelli non chiedono niente al fabbro. Basta questo a farne la ricompensa migliore.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.003"] = {
+		"A volte l'unica ricompensa offerta è fatta per un mago. Allora vale esattamente quanto la paga un mercante, non di più.",
+		"Quando l'unica ricompensa vibra di una magia che non userò mai, la prendo lo stesso. Qualche mercante l'adorerà a metà prezzo.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.004"] = {
+		"Generoso da parte tua. Non offenderti se vendo quello che è pensato per un mago.",
+		"Ti ringrazio. Se qualcosa qui è fatto per un mago, ci arriverà passando per una bottega.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.005"] = {
+		"esamina ciò che viene offerto come un fabbro esamina l'acciaio nuovo: prima il peso, la lucentezza mai.",
+		"studia la ricompensa a occhi socchiusi, giudicandola solo da cosa riuscirebbe a fermare.",
+		"rigira una volta la ricompensa, saggiandola col pollice per l'unica qualità che conti: se reggerebbe.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.006"] = {
+		"I maestri dicono che a un guerriero serve l'arma lenta e pesante, non quella rapida e graziosa. Ogni volta che scelgo una ricompensa li sento.",
+		"Fra un'arma lenta e una veloce, prendo la lenta. I maestri giurano che un colpo ampio nutre meglio la furia, e finora hanno avuto ragione.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.007"] = {
+		"Cuoio o maglia di ferro? La maglia, sempre. Più pesante, più rumorosa, e fatta per me.",
+		"Il cuoio tienilo per chi conta di non essere colpito. Io conto sul contrario.",
+		"La maglia, se c'è. Il cuoio è per chi conta di schivare.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.008"] = {
+		"Se là dietro c'è qualcosa di più pesante, prendo quello. Non cerco la comodità.",
+		"Quello più pesante. La roba leggera con me non dura mai.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.009"] = {
+		"tiene in equilibrio su due dita l'arma ricevuta, trova il punto dove vuole pendere e annuisce a ciò che scopre.",
+		"fa compiere all'arma avuta in premio un giro corto e lento nell'aria, per sentire dove sta il peso, poi annuisce alla risposta.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.010"] = {
+		"Quando posso scegliere, quella che luccica mi tenta per un momento. Poi prendo quella con le cinghie più spesse.",
+		"La lucentezza è roba da piazza d'armi. Fra le ricompense guardo le cinghie, le cuciture e il peso, in quest'ordine.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.011"] = {
+		"A volte il premio è peggio di quello che indosso già. Allora è solo denaro con una forma strana.",
+		"Non tutte le ricompense sono un miglioramento. Metà sono soltanto merce che finirà sul banco di un mercante.",
+		"Se è peggio di ciò che porto, vale comunque qualcosa. Il banco di un mercante non distingue fra orgoglio e rame.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.012"] = {
+		"Generoso. Quel che posso indossare lo indosso subito; quel che non posso, lo userò bene.",
+		"Grazie. Quello che mi va bene lo metto prima di uscire. Mi risparmio di portarlo.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.013"] = {
+		"Comunque sia tagliata, una ricompensa sembra sempre andare bene. Chissà dove c'è un fabbricante di fibbie che merita una statua.",
+		"Non chiedo mai come faccia la roba data in premio ad adattarsi a qualunque corporatura. Buone cinghie, suppongo, e niente domande.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.014"] = {
+		"indossa subito il pezzo d'armatura appena ricevuto, flettendo e ruotando la spalla per capire come si muove.",
+		"allaccia lì su due piedi una parte della ricompensa, saggiando ogni fibbia con uno strattone prima di fidarsene.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.015"] = {
+		"Quando il pezzo nuovo va su, il vecchio finisce a un mercante che non saprà mai cosa ha fermato.",
+		"Cambiare una protezione consumata mi sembra sempre un po' ingrato. Quel pezzo ha preso colpi destinati a me, e adesso è solo merce.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.016"] = {
+		"Se posso scegliere, dammi il pezzo che ferma un colpo. Il bello può aspettare.",
+		"Posso scegliere? Quello che regge meglio una botta. Te lo dico chiaro: è il mio unico metro.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.017"] = {
+		"Tutto ciò che promette di rendermi più {g:saggio|saggia} lo vendo. Tutto ciò che promette di tenermi in piedi lo indosso.",
+		"Forza e un corpo più resistente: quelli li indosso. Una promessa di intuito la vendo a chi ne ha più bisogno.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.018"] = {
+		"Un'arma con cui non mi sono mai {g:allenato|allenata} è mezza ricompensa. L'altra metà è la tariffa di un maestro d'armi e un bel po' di colpi a vuoto.",
+		"Se il premio è un tipo d'arma che le mie mani non conoscono, non è ancora un premio. Sono compiti a casa.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.019"] = {
+		"Grazie di cuore. Quello che non posso indossare lo trasformerò in qualcosa da mangiare.",
+		"Mille grazie. Quello che non va bene al braccio andrà bene allo stomaco, passato per un mercante.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.020"] = {
+		"Tutto ciò che penzola va sotto il colletto. I nemici adorano le maniglie.",
+		"I pendenti vanno sotto la gorgiera. Non mi faccio sbilanciare dalla mia stessa ricompensa.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.021"] = {
+		"fa scendere un anello ricevuto in premio oltre una nocca segnata e ci rimette sopra il guanto, che lo nasconde.",
+		"infila un anello su un dito calloso, aggrotta la fronte a vederlo lì e lo nasconde sotto il guanto.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.022"] = {
+		"Un mantello è la più inutile delle armature e la più utile delle coperte. Non lo rifiuto mai.",
+		"In battaglia un mantello non ferma quasi niente; sul terreno duro, accanto a un fuoco piccolo, quasi tutto.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.023"] = {
+		"Soldi o equipaggiamento, non ho preferenze. L'acciaio, comunque, si porta meglio della gratitudine.",
+		"Prendo quel che offri. Qualcosa che tenga il filo mi farebbe piacere, ma non pretendo.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.024"] = {
+		"Scelgo le ricompense pensando allo scontro peggiore che riesco a immaginare, non all'ultimo che ho fatto. L'ultimo è già pagato.",
+		"Il trucco, quando si sceglie una ricompensa, è pensare allo scontro che ancora non c'è stato. È quello che la metterà alla prova.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.025"] = {
+		"Su alcune di queste ricompense c'è un riflesso leggero, come se un mago ci avesse sussurrato sopra. Non mi fido, ma la indosso.",
+		"La roba data così spesso ha qualcosa di lavorato dentro. Non chiedo cosa. Noto solo che colpisco più forte.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.026"] = {
+		"indugia un attimo di troppo sulla ricompensa non scelta, poi se ne allontana con uno sforzo evidente.",
+		"lancia un ultimo sguardo dispiaciuto alle altre ricompense offerte, prima di lasciarle tornare da dove sono venute.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.027"] = {
+		"Quasi tutto quello che prendo lo consumerò o lo sostituirò. L'equipaggiamento è solo il noleggio dei prossimi scontri.",
+		"Poco di ciò che ricevo in premio mi resta a lungo. Il mestiere consuma l'equipaggiamento più in fretta di quanto un fabbro riesca a venderlo.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.028"] = {
+		"Qualcosa per la testa sarebbe stato gradito, ma io non mi lamento. Quasi.",
+		"Sei gentile. Speravo in un elmo, ma la mia zucca è abbastanza dura da aspettare.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.029"] = {
+		"nota un vecchio rammendo su un pezzo ricevuto in premio, le cuciture accurate di qualcun altro, e ci passa sopra il pollice prima di indossarlo.",
+		"trova nella fodera della ricompensa le toppe di un'altra mano e le studia un momento, come se leggesse una breve lettera.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.030"] = {
+		"Da quando ho imparato a combattere con un'arma per mano, una ricompensa a una mano non è mai un ricambio. È una compagna.",
+		"Un'arma leggera fra le ricompense una volta era una curiosità. Adesso anche l'altra mano vuole essere armata.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.031"] = {
+		"posa l'arma nuova accanto alla vecchia e le confronta a lungo, lunghezza contro lunghezza, filo scheggiato contro filo intatto.",
+		"tiene la vecchia e la nuova arma una per mano, le soppesa, e non sembra {g:sicuro|sicura} di quale mettere via.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.032"] = {
+		"mette via la paga e dà una pacca all'arma al fianco, come a scusarsi di non averla ancora sostituita.",
+		"intasca la ricompensa e stringe con affetto l'impugnatura consumata dell'arma, come se avesse temuto di essere rimpiazzata.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.033"] = {
+		"Ogni tanto una ricompensa è semplicemente cibo. Sono le uniche su cui non devo mai riflettere.",
+		"Certi lavori pagano in pane e formaggio, e sono quelli che preferisco. Niente mercanti, niente fabbri: dritto al punto.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.034"] = {
+		"La ricompensa più brutta spesso è la più robusta. Un bel lavoro di solito vuol dire che qualcuno ha finito l'acciaio e ha rimediato con la lucidatura.",
+		"Ho imparato a fidarmi dell'equipaggiamento semplice. Ribattini che si vedono, cinghie che si riparano, niente che luccichi per nascondere un metallo sottile.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.035"] = {
+		"Le ricompense in maglia di ferro adesso vanno dritte al mercante. Piastre o niente, e la borsa piange in tutti e due i casi.",
+		"Da quando porto le piastre, metà di quello che mi offrono è un passo indietro. Lo prendo lo stesso e lo vendo a chi ha ancora la maglia.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.036"] = {
+		"Ho smesso di emozionarmi per le ricompense. Le buone sono rare, le cattive si vendono, e il fabbro prende la sua parte da entrambe.",
+		"Dopo abbastanza incarichi consegnati, le ricompense smettono di essere regali e diventano magazzino. Mi mancano i regali.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.037"] = {
+		"Questo si prenderà qualche colpo che sarebbe toccato a me. Grazie, e lo dico sul serio.",
+		"Tutto ciò che si mette fra me e un colpo è un regalo, qualunque cosa ti sia costato.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.038"] = {
+		"Detto fra noi, il lavoro valeva meno di questo. La mia armatura non è d'accordo, quindi taccio.",
+		"È troppo, direi. I miei guanti la pensano diversamente, e il lavoro l'hanno fatto più loro.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.039"] = {
+		"Due mani su un'arma grande, o una mano e qualcosa dietro cui ripararsi. Ogni scelta di ricompensa riapre quella vecchia discussione.",
+		"Arma grande o una protezione sul braccio: ne discutono i maestri, e ne discuto anch'io, ogni volta che una ricompensa mi lascia scegliere.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.040"] = {
+		"piega più volte fra le mani uno stivale appena ricevuto, ammorbidendo il cuoio prima che tocchi una strada.",
+		"scioglie la rigidità delle nocche di un guanto nuovo, dito per dito, prima di infilarlo.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.041"] = {
+		"Dammi un momento. Scegliere l'equipaggiamento è l'unica cosa che faccio con calma.",
+		"Aspetta, fammi guardare. È a forza di fretta che un guerriero si ritrova con la veste.",
+	},
+	["cls.warrior.quest_complete.w31.bounty.042"] = {
+		"Il premio migliore è quello a cui non penso mai durante uno scontro. L'equipaggiamento che si nota è quello che sta cedendo.",
+		"Il buon equipaggiamento sparisce addosso. Quello cattivo passa ogni scontro a ricordarmi che c'è.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.001"] = {
+		"Finito secondo il metro dei nani: durerà più di noi due.",
+		"Sistemato per sempre, come i nani sistemano le cose. Per questo non avrai bisogno di richiamarmi.",
+		"Io il lavoro a metà non lo faccio. Ironforge lo verrebbe a sapere, e non me lo toglierei più di dosso.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.002"] = {
+		"Nelle taverne di Kharanos un lavoro finito si guadagna un boccale e un brontolio su come andava fatto. Li prendo entrambi. Il brontolio è la parte nanica della lode.",
+		"I nani non lodano un lavoro, ne discutono davanti a una birra. Se nessuno discute, non valeva la pena. Spero che su questo qualcuno discuta.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.003"] = {
+		"batte due volte il palmo aperto sull'asta dell'arma, come chi firma un pezzo finito alla forgia.",
+		"pianta gli stivali ben larghi e lascia uscire un grugnito profondo e soddisfatto che sembra salire dal pavimento.",
+		"incrocia le braccia sul pettorale e annuisce piano, come un muratore davanti a un muro che non avrà bisogno di una seconda occhiata.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.004"] = {
+		"L'Explorers' League dissotterra cose che il mio popolo ha fatto secoli fa e le legge come lettere. Chissà cosa direbbero di questa, ritrovata fra mille anni. «Fatta bene», spero.",
+		"Vecchi lavori nanici saltano fuori dalle rovine di tutto Khaz Modan, ancora saldi. Il mio è più piccolo, ma vorrei che prendesse la stessa abitudine.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.005"] = {
+		"Stringiamoci la mano, allora: tra la mia gente si chiude così. Un bicchiere lo suggellerebbe meglio, ma non insisto.",
+		"Qua la mano. A un nano piace un affare chiuso con una stretta che si sente.",
+		"Una stretta di mano, allora. I nani si fidano più di una presa che di una firma.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.006"] = {
+		"I sacerdoti del Mystic Ward lo chiamerebbero un piccolo atto onesto nella Luce. Lascio che lo facciano. Io direi solo che è fatto bene.",
+		"I nani sono arrivati alla Luce dopo gli umani, dicono i sacerdoti, e l'hanno tenuta come teniamo ogni cosa: saldamente. La parola la tengo allo stesso modo.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.007"] = {
+		"Ci ho messo più del dovuto. Ogni nano lo dice di ogni lavoro, quindi non prenderla male.",
+		"C'è una locanda qui vicino? Il lavoro di un nano finisce al bancone, come una strada finisce a una porta.",
+		"Solo un po' oltre il tempo promesso. Da dove vengo io, si chiama essere in anticipo.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.008"] = {
+		"batte la punta di ogni stivale contro la cosa dura più vicina per togliere la ghiaia, uno-due, uno-due, con lo scrupolo di un minatore.",
+		"tasta ogni borsa e ogni cinghia in un ordine fisso, dall'alto in basso, e solo allora ha l'aria contenta.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.009"] = {
+		"Un nano si ricorda un debito per duecento anni, sia quando deve sia quando gli è dovuto. Questo è pari, quindi posso scordarmelo in anticipo.",
+		"Il mio popolo tiene conti nella testa che sopravvivono ai re. Fa piacere chiuderne uno pulito e liberare un po' di spazio.",
+		"Pari, dunque. A Ironforge direbbero che il registro torna e il rancore può dormire.",
+	},
+	["cls.warrior.quest_complete.w31.dwarf.010"] = {
+		"Per Ironforge e per il nome dei Bronzebeard. Non che me l'abbiano chiesto, ma mi piace dirlo.",
+		"Questo è per Khaz Modan. Incidilo nella pietra, se hai uno scalpello.",
+	},
+	["cls.warrior.quest_complete.w31.errand.001"] = {
+		"Strada facendo, ogni commissione mette i denti. Anche quelle che cominciano con un cesto.",
+		"Ti chiedono di portare un pacco, e a metà strada è già una rissa. Con le commissioni va quasi sempre così.",
+	},
+	["cls.warrior.quest_complete.w31.errand.002"] = {
+		"Quando un incarico non chiede nemmeno un colpo, le braccia si sentono derubate e le ginocchia ringraziano.",
+		"Certi compiti non chiedono mai di sguainare l'acciaio. La mano torna lo stesso all'impugnatura, come la lingua sul dente che manca.",
+		"Un lavoro senza scontro lascia i pugni perplessi. Continuano ad aspettare il loro turno.",
+	},
+	["cls.warrior.quest_complete.w31.errand.003"] = {
+		"La prossima volta di' subito che servono muscoli. Avrei sciolto le spalle prima.",
+		"Bastava scrivere «cercasi persona grossa» e ci si risparmiava la spiegazione lunga.",
+		"Chi assolda un guerriero si ritrova un guerriero. Dalla mia parte dell'accordo, nessuna sorpresa.",
+	},
+	["cls.warrior.quest_complete.w31.errand.004"] = {
+		"piega una mano che in questo lavoro ha parlato più della bocca, poi la toglie alla vista.",
+		"si strofina col pollice le nocche sbucciate dell'altra mano, come a saldare un conto a parte.",
+	},
+	["cls.warrior.quest_complete.w31.errand.005"] = {
+		"Libera il passaggio, scorta il carro, ritrova ciò che è sparito. Chiamalo come vuoi: finisce con me in mezzo a qualcosa di arrabbiato.",
+		"Nove incarichi su dieci, comunque li si metta, si riducono a stare fra un guaio e chi ce l'ha.",
+		"Le parole cambiano da una richiesta all'altra. La parte in mezzo, quella in cui mi piazzo davanti al guaio, quasi mai.",
+	},
+	["cls.warrior.quest_complete.w31.errand.006"] = {
+		"Chi mi ha mandato vede il lavoro finito. Io ho visto cosa è rimasto a terra dietro di me, e qualcuno dovrà girarci intorno.",
+		"Qui sembra tutto in ordine. Là fuori proprio no, e il disordine l'ho fatto quasi tutto io.",
+	},
+	["cls.warrior.quest_complete.w31.errand.007"] = {
+		"sta già leggendo la faccia di chiunque abbia accanto, caso mai nasconda un secondo problema.",
+		"ascolta con garbo i ringraziamenti, mentre un occhio scivola già verso la prossima faccia preoccupata.",
+		"ha l'aria di chi conta quante persone in pena ci sono a portata di voce.",
+	},
+	["cls.warrior.quest_complete.w31.errand.008"] = {
+		"Questa è chiusa. Qualunque sia il prossimo pensiero, dimmelo finché ho ancora gli stivali allacciati.",
+		"Finito. Se hai un'altra cosa in testa, adesso costa meno che dopo.",
+		"Sistemato. Hai un'altra preoccupazione? Fuori, prima che mi slacci qualcosa.",
+	},
+	["cls.warrior.quest_complete.w31.errand.009"] = {
+		"Non c'è vergogna nel fare da galoppino. I maestri non hanno mai detto di quali muscoli un guerriero debba andare fiero.",
+		"Portare qualcosa per tanta strada a uno sconosciuto è lavoro onesto. La schiena vorrebbe solo che fosse messo agli atti.",
+	},
+	["cls.warrior.quest_complete.w31.errand.010"] = {
+		"riallaccia uno stivale mentre la faccenda si chiude, come se la prossima strada fosse già sotto i piedi.",
+		"si tira lo zaino più su sulle spalle e strizza gli occhi verso dovunque aspetti la prossima commissione.",
+	},
+	["cls.warrior.quest_complete.w31.errand.011"] = {
+		"C'è un registro, chissà dove, che mi elenca alla voce «attrezzi pesanti». Mi va bene, purché l'attrezzo mangi.",
+		"Mi assoldano per le braccia, non per la conversazione. Mi sta bene: le braccia sono compagnia migliore.",
+		"Per le mie opinioni non mi ha mai assoldato nessuno. Le braccia, invece, vanno a ruba.",
+	},
+	["cls.warrior.quest_complete.w31.errand.012"] = {
+		"Da come me l'avevi chiesto, mi aspettavo una guerra. Era una faccenda con un brutto carattere.",
+		"Mi aspettavo di peggio, a sentirti. Non che mi lamenti, eh.",
+	},
+	["cls.warrior.quest_complete.w31.errand.013"] = {
+		"abbassa lo sguardo sugli stivali, su ciò che si sono portati dietro dal lavoro, e li gratta in silenzio sul primo spigolo.",
+		"si toglie da una manica qualcosa di non identificabile e lo fa volare via prima che qualcuno chieda.",
+		"si accorge di una macchia del lavoro ancora sul polso e la strofina, senza grande successo.",
+	},
+	["cls.warrior.quest_complete.w31.errand.014"] = {
+		"Le commissioni sono il modo in cui un guerriero impara il paese: ogni steccato, ogni guado, ogni scorciatoia che non lo era.",
+		"Fai abbastanza commissioni e il territorio lo impari dalle sue scorciatoie sbagliate.",
+	},
+	["cls.warrior.quest_complete.w31.errand.015"] = {
+		"Una richiesta per la prossima volta: dimmi subito cosa si può rompere.",
+		"È andata bene. Però un elenco di cose da non sfasciare avrebbe aiutato.",
+	},
+	["cls.warrior.quest_complete.w31.errand.016"] = {
+		"Mi hanno insegnato a stare in prima fila, e metà delle volte il lavoro è guardare sotto i cespugli. Va bene così: qualcuno deve pur farlo.",
+		"Gli esercizi non prevedevano la ricerca di cose perdute. Peccato: capita molto più spesso di una carica.",
+	},
+	["cls.warrior.quest_complete.w31.errand.017"] = {
+		"aspetta di essere {g:congedato|congedata}, come impara a fare l'acciaio a nolo, senza agitarsi.",
+		"resta a riposo finché la faccenda non è chiusa davvero, con una pazienza da {g:mercenario|mercenaria} indossata come un secondo mantello.",
+	},
+	["cls.warrior.quest_complete.w31.errand.018"] = {
+		"Nessuno chiede chi mette in ordine dopo che il problema è risolto. Di solito nessuno. Di solito ci pensa il tempo.",
+		"L'incarico diceva di occuparsene. Non dice mai cosa fare di quel che resta dopo.",
+		"Ogni richiesta finisce con la consegna. Nessuna parla mai di chi sgombera.",
+	},
+	["cls.warrior.quest_complete.w31.errand.019"] = {
+		"È finita. Per un po' non manderei laggiù nessuno di stomaco delicato.",
+		"Tutto sistemato, ma aspetterei qualche giorno prima di andare ad ammirare il posto.",
+	},
+	["cls.warrior.quest_complete.w31.errand.020"] = {
+		"Ogni incarico finito lascia un filo penzolante, e c'è sempre uno sconosciuto che sembra tenerne l'altro capo.",
+		"Gli incarichi vengono a catena. Chiudi un anello e senti già lo strattone del successivo.",
+		"In questo mestiere niente finisce pulito. Ogni incarico, andandosene, mi passa il lembo di un altro.",
+	},
+	["cls.warrior.quest_complete.w31.errand.021"] = {
+		"dà un colpetto all'arma: se per ringraziarla o per scusarsi, difficile dirlo.",
+		"posa un attimo il palmo sull'arma, come la mano sulla testa di un cane dopo una lunga camminata.",
+	},
+	["cls.warrior.quest_complete.w31.errand.022"] = {
+		"I problemi sono quasi sempre più grossi nel racconto che là fuori. Qualcuno deve andare a controllare: tocca a me.",
+		"La paura fa sembrare alto ogni problema. La mia parte del lavoro è andarci vicino e prenderne le misure.",
+	},
+	["cls.warrior.quest_complete.w31.errand.023"] = {
+		"Braccia a noleggio, e le braccia hanno consegnato. È stato un piacere.",
+		"Volevi che se ne occupasse qualcuno che non batte ciglio. Fatto.",
+		"Schiena forte, pazienza corta, lavoro finito. L'offerta è tutta qui.",
+	},
+	["cls.warrior.quest_complete.w31.errand.024"] = {
+		"Quando il lavoro è portare qualcosa, il problema non è mai il peso. È arrivare senza romperlo.",
+		"Trasportare è facile. Trasportare senza ammaccare niente richiede una delicatezza che nessun esercizio insegna.",
+	},
+	["cls.warrior.quest_complete.w31.errand.025"] = {
+		"sbriga la piccola faccenda della consegna con dita fatte più per un'asta, e se la cava lo stesso.",
+		"si impappina un attimo con le piccole cortesie di chi chiude un affare: la mano è più ferma su un'impugnatura che in una stretta.",
+		"sbriga l'ultima parte, quella di fino, con tutta la cura che delle mani grosse consentono, cioè poca.",
+	},
+	["cls.warrior.quest_complete.w31.errand.026"] = {
+		"Tieni a mente la mia descrizione. I problemi come il tuo di solito hanno dei cugini.",
+		"Non scordarti il mio nome. I guai di quel tipo di rado viaggiano da soli.",
+		"Ricordati dove trovarmi. Quello che ti dava fastidio, di solito, ha dei parenti.",
+	},
+	["cls.warrior.quest_complete.w31.errand.027"] = {
+		"Quando chi chiede dice «facci due chiacchiere», sa benissimo che suono ha la parola di un guerriero.",
+		"Chi chiede con garbo dice «convincili». Intende quello che intendono tutti quando si rivolgono a qualcuno in armatura.",
+	},
+	["cls.warrior.quest_complete.w31.errand.028"] = {
+		"guarda a lungo da dove è {g:venuto|venuta}, verso ciò che il lavoro si è lasciato dietro, prima di voltarsi ai ringraziamenti.",
+		"indugia sul pensiero di quel che è rimasto là fuori, poi si lascia riportare qui dalla voce di chi ringrazia.",
+	},
+	["cls.warrior.quest_complete.w31.errand.029"] = {
+		"Assoldano le braccia e non chiedono mai come stanno. Le mie vorrebbero sporgere reclamo.",
+		"Chi ha chiesto il lavoro vuole sapere com'è andata. Alle spalle non lo chiede nessuno.",
+	},
+	["cls.warrior.quest_complete.w31.errand.030"] = {
+		"Avevi detto che sarebbe stato semplice. Lo è stato, fino al momento in cui ha smesso di esserlo.",
+		"Un lavoro semplice, dicevi. Aveva le sue idee in proposito.",
+		"Semplice, mi avevi detto. Al lavoro, però, nessuno l'aveva detto.",
+	},
+	["cls.warrior.quest_complete.w31.errand.031"] = {
+		"Lo spazio fra un incarico e il successivo è l'unico momento in cui non sono il braccio di nessuno. È breve, e me ne accorgo.",
+		"Per qualche passo dopo una consegna non appartengo al problema di nessuno. Quei passi li faccio piano.",
+	},
+	["cls.warrior.quest_complete.w31.errand.032"] = {
+		"lancia un'occhiata avanti con l'espressione di chi scorre un elenco invisibile agli altri.",
+		"pare già altrove, gli occhi alla cosa successiva, mentre i ringraziamenti gli cadono alle spalle.",
+	},
+	["cls.warrior.quest_complete.w31.errand.033"] = {
+		"Quando si tratta di andare a prendere qualcosa, la cosa voluta è sempre più piccola del fastidio di procurarla.",
+		"Le commissioni di recupero sono una lezione di proporzioni: una cosa minuscola, tanta strada, e in mezzo tutta la stazza di un guerriero.",
+	},
+	["cls.warrior.quest_complete.w31.errand.034"] = {
+		"È finita. Da quelle parti, per un po', occhio a dove si mettono i piedi: non ho lavorato di fino.",
+		"Finito, ma senza eleganza. Chi passa di là guardi bene dove mette i piedi.",
+	},
+	["cls.warrior.quest_complete.w31.errand.035"] = {
+		"Quello che un posto teme lo capisci da cosa paga un guerriero per fare.",
+		"Ogni incarico è una piccola mappa delle paure di qualcuno. L'ho appena percorsa da un capo all'altro.",
+		"Chiedi per cosa la gente paga un guerriero e saprai cosa le toglie il sonno.",
+	},
+	["cls.warrior.quest_complete.w31.errand.036"] = {
+		"sta lì come un muro a nolo a cui hanno appena detto che può sedersi.",
+		"si scioglie di un grado appena: la postura di chi presta i muscoli e ha finito il turno.",
+	},
+	["cls.warrior.quest_complete.w31.errand.037"] = {
+		"Un incarico finito vuol dire che tre persone hanno saputo che c'è un guerriero in giro. Mi preparo.",
+		"La voce gira più in fretta di quanto cammini io. Il prossimo che chiede starà già provando il discorso.",
+	},
+	["cls.warrior.quest_complete.w31.errand.038"] = {
+		"Se mai ci sarà ancora qualcosa da portare, lo farò. Solo, per strada mi lamenterò un po' di più.",
+		"Trasporto volentieri per te un'altra volta. I brontolii sono compresi.",
+	},
+	["cls.warrior.quest_complete.w31.errand.039"] = {
+		"L'incarico chiedeva una fine, e le fini sono il mio mestiere. Mi piacerebbe comunque sapere se c'era un modo più gentile.",
+		"Il guerriero è la risposta a cui si ricorre quando quelle più gentili finiscono. A volte mi chiedo quanto le abbiano cercate.",
+	},
+	["cls.warrior.quest_complete.w31.errand.040"] = {
+		"Per la cronaca, i muscoli hanno anche una testa. Ha contato ogni passo.",
+		"Muscoli a nolo, certo, ma muscoli con la memoria. Mi ricorderò chi mi manda dove.",
+	},
+	["cls.warrior.quest_complete.w31.errand.041"] = {
+		"Qui vicino c'è qualcun altro che sta raccogliendo il coraggio per chiedermi qualcosa. Quasi lo sento.",
+		"C'è sempre qualcuno che gira ai margini di una consegna, in attesa del suo turno per avere un problema.",
+	},
+	["cls.warrior.quest_complete.w31.errand.042"] = {
+		"Ti serviva qualcuno che andasse dove tu non vai. È il mestiere, ed è fatto.",
+		"C'è chi va perché altri non debbano andarci. Stavolta è toccato a me, e volentieri.",
+	},
+	["cls.warrior.quest_complete.w31.errand.043"] = {
+		"«Un piccolo favore», lo chiamano sempre. Devo ancora incontrare un piccolo favore che non venga con una lunga camminata.",
+		"I piccoli favori sono i più pesanti. Quelli grossi, almeno, avvisano.",
+	},
+	["cls.warrior.quest_complete.w31.errand.044"] = {
+		"conta qualcosa sulle dita, borbotta, e abbassa un dito per sempre.",
+		"batte il pollice su una nocca: un conto privato dei lavori fatti, che non mostra a nessuno.",
+	},
+	["cls.warrior.quest_complete.w31.errand.045"] = {
+		"Chi assolda i muscoli, a lavoro finito, sta sempre un passo più in là. Non me la prendo. Non troppo.",
+		"Alla gente il guerriero piace di più quando guarda dall'altra parte.",
+	},
+	["cls.warrior.quest_complete.w31.errand.046"] = {
+		"Prima che vada: c'è un secondo lavoro nascosto dietro questo? Di solito c'è.",
+		"Aspetto un attimo, nel caso la vera richiesta arrivi adesso.",
+	},
+	["cls.warrior.quest_complete.w31.errand.047"] = {
+		"Tanti incarichi arrivano con un numero attaccato. Mai «un po'». Un numero, e sempre uno in più di quanto vorrei.",
+		"Chi assegna questi compiti adora i conti. Ultimamente ho contato cose che non sapevo andassero contate.",
+	},
+	["cls.warrior.quest_complete.w31.errand.048"] = {
+		"inarca la schiena finché qualcosa lì dentro non fa un piccolo schiocco di assenso.",
+		"si torce in vita finché la schiena non si assesta, come un mulo finalmente liberato dal basto.",
+	},
+	["cls.warrior.quest_complete.w31.errand.049"] = {
+		"C'è una sua onestà nell'essere {g:assoldato|assoldata} per la forza. Nessuno finge di volere il mio parere su qualcosa.",
+		"I muscoli sono la cosa più onesta che ho da offrire. Fanno esattamente quello che promettono.",
+	},
+	["cls.warrior.quest_complete.w31.errand.050"] = {
+		"Se vai a vedere, portati uno stomaco forte.",
+		"Puoi andare a controllare, ma a stomaco vuoto, se fossi in te.",
+	},
+	["cls.warrior.quest_complete.w31.errand.051"] = {
+		"Anni di incarichi così, e ancora non capisco da come me li chiedono quali finiranno male.",
+		"Lunghi anni di lavoro a nolo mi hanno insegnato una cosa: per le richieste educate bisogna portarsi più roba.",
+		"Ormai sono così tanti lavori che si confondono. Chi li chiedeva no: tutti mi guardavano con la stessa speranza.",
+	},
+	["cls.warrior.quest_complete.w31.errand.052"] = {
+		"Qualunque cosa ci fosse da fare là fuori, l'ha fatta qualcuno a cui non dispiace sporcarsi.",
+		"La prossima volta che un lavoro ha un centro sporco, sai di chi sono le mani da mandare.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.001"] = {
+		"Sotto il Re dei Lich portavo a termine ogni compito che mi davano, perché non c'era scelta. Questo l'ho finito perché l'avevo detto io. Stesse mani. Padrone diverso.",
+		"Un tempo i compiti venivano eseguiti attraverso di me. Ora li eseguo io. Una differenza così piccola da vedere, e così grande da sentire.",
+		"Il Flagello non ringraziava nessuno. Nemmeno io, allora. Essere ringraziati adesso è una cosa strana in cui stare.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.002"] = {
+		"Per la Dama Oscura, allora. Non ne saprà mai niente, ed è giusto così.",
+		"Segnalo come concluso a nome di Sylvanas. Lei non ha bisogno di saperlo; io sì.",
+		"Una vittoria per Sylvanas, nel suo piccolo. È nel piccolo che vincono i morti.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.003"] = {
+		"alza le spalle, e qualcosa in una spalla torna al suo posto con un piccolo scatto secco.",
+		"china la testa, e il collo risponde con un attimo di ritardo e un lieve cigolio.",
+		"intreccia le mani davanti alla cintura, di una pazienza perfetta, come chi aspetta che venga letta una somma.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.004"] = {
+		"Finito. Ti direi che mi dolgono le ossa, ma a dire il vero dolgono dalla tomba in poi.",
+		"Sì, sono {g:morto|morta}. Il lavoro però è vivo e vegeto. Dagli un'occhiata.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.005"] = {
+		"Le guardie di Undercity brontolano che la città non si fida di niente che non sia scritto due volte. Io ho mantenuto la parola senza una goccia d'inchiostro. Che conti per qualcosa.",
+		"La promessa di un Reietto vale ben poco per i vivi, lo so. Proprio per questo mantengo la mia con tanta cura.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.006"] = {
+		"Ogni volta che un vivo mi affida un compito c'è dentro una cosa strana: fiducia, data a un cadavere. Non la spreco.",
+		"A volte i vivi si fidano di una cosa morta per finire il loro lavoro. Lordaeron non aveva mai visto niente del genere, e non vorrei che diventasse un errore.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.007"] = {
+		"L'Orda ha dato un posto ai Reietti quando nessun altro lo faceva. Io pago l'affitto così.",
+		"Di' al resto dell'Orda che i morti fanno la loro parte.",
+		"Mettilo a credito dell'Orda. I Reietti tengono i conti, e non ci scordiamo una riga.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.008"] = {
+		"si allontana con un'andatura che non cambia mai, il passo di un corpo che non ha più niente da stancare.",
+		"assesta l'armatura sopra un incavo dove un tempo c'era carne, e tira le cinghie ben strette contro l'osso.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.009"] = {
+		"I morti hanno tempo, se non altro. Non ho avuto fretta. I vivi scambiano la cura per lentezza: lasciamoli fare.",
+		"Non c'è più fretta in me. L'ho finito al passo giusto per una cosa del genere, e niente in me si è lamentato.",
+	},
+	["cls.warrior.quest_complete.w31.forsaken.010"] = {
+		"Il tuo guaio è sepolto. Di sepolture me ne intendo un poco.",
+		"Sepolto, per così dire. Io lo saprei.",
+		"È finita. Ringraziami oppure no: non ho nessun posto dove dover andare.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.001"] = {
+		"Compito completato, nessuna esplosione. Per uno gnomo è un punteggio perfetto.",
+		"Finito, e niente ha preso fuoco. Il mio popolo lo chiamerebbe elegante.",
+		"Zero detonazioni dall'inizio alla fine. Scrivilo: da qualche parte è un record.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.002"] = {
+		"Fatica stimata contro fatica reale: sbagliata di un bel margine, come sempre. Gli gnomi non smettono mai di stimare, e il mondo non smette mai di correggerci.",
+		"L'avevo pianificato in passaggi ordinati. I passaggi sono venuti in un altro ordine, con qualche aggiunta. Uno gnomo impara ad amare la revisione più del progetto.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.003"] = {
+		"spunta qualcosa sulle dita una per una, muovendo le labbra per ogni voce, poi chiude la mano sull'ultima come chi archivia una pratica.",
+		"saltella una volta sulle punte e batte le mani, un solo applauso rapido, poi si ricorda di fare la faccia seria.",
+		"strizza gli occhi verso chi è più vicino, fa un rapido calcolo dietro lo sguardo e annuisce al risultato.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.004"] = {
+		"Tinker Town non smette mai di ronzare, con tutti quegli gnomi che si costruiscono la strada di casa. La mia parte non è una macchina: è un mucchio di piccoli lavori, ognuno finito. Stesso motore, ingranaggio diverso.",
+		"Ogni gnomo di Ironforge lavora alla strada di casa, dicono gli inventori, anche chi non lo sa. La mia officina è semplicemente la strada.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.005"] = {
+		"Tutto a posto! Commenti sul procedimento? Agli gnomi piacciono i commenti. Quasi sempre.",
+		"Finito. Se hai osservazioni, le prendo. Gli gnomi collezionano appunti come i nani collezionano rancori.",
+		"Tutto finito. L'ho anche cronometrato, ma il numero non lo vuoi sapere. Nemmeno io.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.006"] = {
+		"Quasi tutti gli gnomi risolvono un problema costruendo qualcosa. Io questo l'ho risolto colpendolo e rifiutandomi di andarmene. Gli inventori lo chiamerebbero rozzo. Ha funzionato al primo colpo.",
+		"Uno gnomo guerriero è una macchina strana: tutta l'astuzia del mio popolo puntata lungo una strada cortissima e molto contundente. Questa ha funzionato al primo tentativo.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.007"] = {
+		"A Mekkatorque piacciono i rapporti con le cifre. Il mio: un compito, uno gnomo, zero scuse.",
+		"Di' a Mekkatorque, se mai lo incontri, che uno gnomo ce l'ha fatta senza un solo congegno.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.008"] = {
+		"si spolvera le piccole mani con uno sfregamento rapido ed efficiente, come chi ha appena finito di saldare.",
+		"risistema le cinghie dell'equipaggiamento in un ordine nuovo, appena migliore, e approva visibilmente il miglioramento.",
+		"toglie una macchia da un guanto con la manica, lo solleva all'altezza degli occhi e lo lucida un altro po'.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.009"] = {
+		"I nani hanno aperto Ironforge al mio popolo quando Gnomeregan è caduta. Non posso ripagarli da soli, così ripago chiunque mi chieda aiuto. Questa è un'altra rata.",
+		"Di questi tempi gli gnomi vivono di una gentilezza nanica. Il minimo che uno gnomo armato possa fare è ricambiare, a voce alta e con buona mira.",
+	},
+	["cls.warrior.quest_complete.w31.gnome.010"] = {
+		"Gnomo piccolo, compito grosso, risultato pulito. È la proporzione che conta.",
+		"In proporzione, è il lavoro più duro che qualcuno abbia mai fatto per te.",
+		"A parità di peso, aiuto migliore non lo troverai.",
+	},
+	["cls.warrior.quest_complete.w31.human.001"] = {
+		"Compito eseguito, perso solo un po' di cuoio. Ecco il rapporto.",
+		"Il rapporto è semplice: è finita, sono {g:intero|intera}, e l'equipaggiamento sopravviverà.",
+		"Rientro a rapporto, come i sergenti di Stormwind lo martellano in testa a ogni recluta: compito eseguito, nessuna perdita degna di nota.",
+	},
+	["cls.warrior.quest_complete.w31.human.002"] = {
+		"Stormwind ha un ragazzo sul trono e un reggente al suo fianco, mentre il re è scomparso. Chi serve quel regno impara a finire il lavoro chiunque stia guardando dall'alto.",
+		"Nessuno sa dove sia finito re Varian. Il regno va avanti con un bambino incoronato e Bolvar accanto a lui. Vado avanti anch'io, un compito finito dopo l'altro.",
+	},
+	["cls.warrior.quest_complete.w31.human.003"] = {
+		"unisce i talloni senza pensarci, un riflesso da piazza d'armi, poi li lascia riaprire piano.",
+		"ruota il collo, fa scrocchiare una nocca e cerca con lo sguardo la panca più vicina, in quest'ordine.",
+		"infila i pollici nella cintura e dondola sui talloni, con l'aria di un soldato qualunque libero dal servizio in una taverna di Goldshire.",
+	},
+	["cls.warrior.quest_complete.w31.human.004"] = {
+		"I sacerdoti del mio popolo direbbero che è stata la Luce a guidarmi. Io direi i piedi, ma davanti a un altare non discuto.",
+		"Gli umani ringraziano la Luce per ciò che va bene. Io aggiungo una parola per un buon paio di stivali, sottovoce, nel caso la Luce non si occupi di calzature.",
+		"Il merito va alla Luce, com'è giusto tra la mia gente. Le vesciche me le tengo io: quelle sono mie.",
+	},
+	["cls.warrior.quest_complete.w31.human.005"] = {
+		"Consideralo sistemato. I sergenti dicono che un lavoro non è chiuso finché qualcuno non lo dice ad alta voce. Lo sto dicendo.",
+		"Per Stormwind, e per chi resta col lavoro in mano. È chiusa.",
+	},
+	["cls.warrior.quest_complete.w31.human.006"] = {
+		"A Stormwind una cosa così richiederebbe un impiegato, un sigillo e tre firme. Un cenno fa lo stesso lavoro, e non sbava.",
+		"Stormwind chiude i suoi affari con inchiostro e ceralacca. Un guerriero li chiude con un cenno. Il nostro è più rapido e nessuno perde le carte.",
+	},
+	["cls.warrior.quest_complete.w31.human.007"] = {
+		"Un nano direbbe che ci ho messo troppo, un elfo che ho avuto fretta. Gli umani stanno nel mezzo. È finita.",
+		"Troppo in fretta per i gusti di un elfo, troppo piano per quelli di uno gnomo. Noi umani finiamo al passo umano.",
+		"Gli umani finiscono le cose a metà strada tra la pazienza di un elfo e la testardaggine di un nano. Pare che funzioni.",
+	},
+	["cls.warrior.quest_complete.w31.human.008"] = {
+		"slaccia un bracciale, ne scuote fuori qualcosa e lo riallaccia con dita rapide ed esperte.",
+		"si scuote la strada dagli stivali, prima uno poi l'altro, come un soldato che rientra da una lunga ronda.",
+		"posa l'arma il tempo di ridare sensibilità a una mano, poi la riprende come se non l'avesse mai lasciata.",
+	},
+	["cls.warrior.quest_complete.w31.human.009"] = {
+		"Al Lion's Pride lo racconterebbero due volte, la seconda con un drago dentro. Io lo lascio della sua misura vera.",
+		"Le taverne degli umani hanno una regola: ogni impresa cresce un po' a ogni racconto. Questa parte piccola, così ha spazio.",
+	},
+	["cls.warrior.quest_complete.w31.human.010"] = {
+		"Sul mio onore, è finita. E gli umani prendono quella frase più sul serio di quanto lascino vedere.",
+		"Hai la mia parola. Gli umani ci giurano sopra più che su qualsiasi cosa porti una corona.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.001"] = {
+		"Ishnu-alah. Che la fortuna ti accompagni come ha accompagnato me.",
+		"Ande'thoras-ethil: che i tuoi affanni diminuiscano. Ho appena cominciato a dargli una mano.",
+		"Una buona parola per salutarsi, dunque: ishnu-alah. La penso fino in fondo.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.002"] = {
+		"Gli anziani di Darnassus pesano un'azione per ciò che ha risparmiato, non per ciò che ha rotto. Misurata così, questa ne esce bene.",
+		"Giudica un compito da ciò che ha lasciato in piedi, dicono gli anziani. Questo, quasi sempre, ha lasciato le cose in piedi. Posso conviverci.",
+		"Darnassus conta ciò che un combattente risparmia con la stessa cura di ciò che colpisce, dicono gli anziani. Ho risparmiato quel che potevo.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.003"] = {
+		"posa il palmo sul cuore e china il capo, una cortesia lenta e formale con dentro qualcosa del tempio.",
+		"abbassa gli occhi un istante, e quando li rialza il tenue argento che hanno sembra più quieto.",
+		"allenta la presa sull'arma un dito dopo l'altro, senza fretta, come chi libera un uccello.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.004"] = {
+		"Se Elune guarda come dicono le sacerdotesse, in questo lavoro ha visto più camminare che combattere. Spero che la dea abbia pazienza per chi cammina.",
+		"Elune tiene d'occhio anche le cose piccole, insegnano le sacerdotesse del tempio. Questa era piccola. Mi piace pensare che le sia caduta comunque sotto lo sguardo.",
+		"Il tempio insegna che a Elune i miei ringraziamenti non servono. Gliene do un po' lo stesso: fa bene a me.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.005"] = {
+		"Niente di rotto che non andasse rotto. Il mio popolo preferisce chiudere un compito con garbo.",
+		"Concluso con cura, alla maniera dei kaldorei: il lavoro compiuto e il posto lasciato intero.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.006"] = {
+		"Shan'do, dice il mio popolo per un maestro onorato sopra ogni altro. Gli istruttori del Warrior's Terrace non chiedono mai quel titolo: preferiscono vedere il lavoro finito.",
+		"Un kaldorei onora un maestro portando a termine ciò a cui l'insegnamento serviva. Ogni compito chiuso è un piccolo inchino a chi ha addestrato queste braccia.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.007"] = {
+		"Elune-adore. Che il suo sguardo su di te sia gentile come lo è stato su di me.",
+		"Come diciamo a Darnassus: Elune-adore. Il lavoro è finito; la benedizione è gratis.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.008"] = {
+		"prende un lungo respiro e lo lascia andare così piano che sembra durare un poco, come se il compito {g:lo|la} lasciasse per gradi.",
+		"sistema l'arma sulla schiena con un solo movimento fluido e un lieve fruscio di cuoio.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.009"] = {
+		"Malfurion dorme nel Sogno, e i kaldorei aspettano che si svegli. L'attesa pesa meno con qualcosa di finito alle spalle. Ora ce n'è una in più.",
+		"Il mio popolo aspetta che un arcidruido si risvegli. Le lunghe attese chiedono piccole cose finite su cui poggiare i piedi. Eccone una.",
+		"Mentre l'arcidruido dorme, noi altri badiamo al mondo desto. Io ne ho custodito un piccolo angolo.",
+	},
+	["cls.warrior.quest_complete.w31.kaldorei.010"] = {
+		"Con la mia statura ho visto tutto il lavoro fin dall'inizio. Purtroppo vederlo non l'ha reso più corto.",
+		"Da quassù il compito sembrava piccolo. Gli elfi giudicano male le cose piccole: guardiamo tutto dall'alto in basso.",
+	},
+	["cls.warrior.quest_complete.w31.oath.001"] = {
+		"Una promessa è solo un rumore finché il lavoro non la raggiunge. Raggiunta.",
+		"Le parole costano poco finché non tocca accompagnarle fino in fondo. Questa l'ho accompagnata.",
+		"Ti avevo dato una frase. Adesso sotto c'è anche il fatto.",
+	},
+	["cls.warrior.quest_complete.w31.oath.002"] = {
+		"I ringraziamenti mi cadono addosso come un regalo per cui non ho niente da dare in cambio. Non so mai dove mettere le mani.",
+		"La gratitudine è più difficile da incassare di un colpo. Per un colpo, almeno, so come piantare i piedi.",
+		"Meglio un colpo che un grazie sentito. Al colpo, almeno, so come prepararmi.",
+	},
+	["cls.warrior.quest_complete.w31.oath.003"] = {
+		"Basta, ti prego. Ancora un grazie e dovrò cercarmi un posto dove nascondermi.",
+		"Di gratitudine ne ho avuta abbastanza. Ci inciamperò fino all'uscita.",
+	},
+	["cls.warrior.quest_complete.w31.oath.004"] = {
+		"riceve i ringraziamenti come incasserebbe un colpo: piedi piantati, occhi bassi, in attesa che passi.",
+		"studia con grande interesse un punto per terra finché la gratitudine non si esaurisce.",
+		"si gratta la nuca, con l'aria di chi è più avvezzo alle urla che ai grazie.",
+	},
+	["cls.warrior.quest_complete.w31.oath.005"] = {
+		"Ho fatto ciò che mi era stato chiesto. Se andasse chiesto, è una domanda che mi porterò dietro per un po'.",
+		"Il lavoro è finito. Che fosse quello giusto, ne sono meno {g:sicuro|sicura}, e quel tipo di dubbio non lo paga nessuno.",
+	},
+	["cls.warrior.quest_complete.w31.oath.006"] = {
+		"A chi presta le braccia di rado si danno le ragioni, solo le indicazioni. Lo scopo di questo lavoro lo prendo sulla fiducia.",
+		"A chi porta l'arma nessuno deve il perché. Quasi tutti se lo tengono, e io li lascio fare.",
+		"Indicazioni, sì. Ragioni, di rado. Funziona così per chi tiene l'acciaio.",
+	},
+	["cls.warrior.quest_complete.w31.oath.007"] = {
+		"Ho dato la mia parola e l'ho mantenuta. Mettila fra le cose su cui puoi appoggiarti.",
+		"Avevi la mia parola. Adesso ne hai anche la prova.",
+	},
+	["cls.warrior.quest_complete.w31.oath.008"] = {
+		"Per me un lavoretto. Per chi me l'ha chiesto, magari la cosa peggiore della settimana. Vale la pena ricordarlo.",
+		"Quello che per me è un'ora di fastidio può essere tutto il guaio di qualcun altro. Cerco di ricordare da che parte sto.",
+		"«Piccolo» è una parola per chi fa il lavoro, mai per chi ne aveva bisogno.",
+	},
+	["cls.warrior.quest_complete.w31.oath.009"] = {
+		"abbassa il mento una volta, piano, come chi depenna una riga da un elenco che tiene dentro di sé.",
+		"china il capo con una gravità che l'occasione quasi non richiede, come se avesse sciolto un voto.",
+	},
+	["cls.warrior.quest_complete.w31.oath.010"] = {
+		"Spero fosse importante quanto diceva la tua faccia.",
+		"Quando me l'hai chiesto, la tua faccia diceva che era vitale. Continuo a fidarmi della tua faccia.",
+	},
+	["cls.warrior.quest_complete.w31.oath.011"] = {
+		"Mantenere la parola mi è costato più che darla. È il cambio di sempre, e continuo a pagarlo.",
+		"Le promesse si fanno alla leggera e si consegnano col peso addosso. Le spalle sanno quale parte ho appena finito.",
+	},
+	["cls.warrior.quest_complete.w31.oath.012"] = {
+		"scaccia i ringraziamenti con un largo gesto della mano, il che spinge solo chi ringrazia a insistere.",
+		"allontana il grazie con un gesto, come si scaccia un moscerino, ma con più garbo.",
+	},
+	["cls.warrior.quest_complete.w31.oath.013"] = {
+		"Se il lavoro aveva un'altra sponda, anche lì qualcuno aveva le sue ragioni. Nessuno mi paga per sentirle.",
+		"Ciascun lavoro ha un'altra sponda, e qualcuno fermo lì con le sue ragioni.",
+	},
+	["cls.warrior.quest_complete.w31.oath.014"] = {
+		"Detto e fatto. Niente lasciato in sospeso.",
+		"Come d'accordo. Alla lettera.",
+		"Un patto è un patto. Il mio l'ho rispettato.",
+	},
+	["cls.warrior.quest_complete.w31.oath.015"] = {
+		"Entro la fine del mese non se ne ricorderà nessuno. Forse chi me l'ha chiesto. È il numero giusto di persone.",
+		"Non ne nascerà nessuna canzone. Una persona ha un pensiero in meno, che è una cosa più piccola e migliore.",
+	},
+	["cls.warrior.quest_complete.w31.oath.016"] = {
+		"tende la mano per suggellare la cosa e, se la stringono, stringe un filo troppo forte, per l'abitudine di tenere cose che si ribellano.",
+		"stringe per un attimo appena la mano che gli viene offerta, misurando una presa allenata sulle aste.",
+	},
+	["cls.warrior.quest_complete.w31.oath.017"] = {
+		"La ricompensa finisce nello zaino. La parola mantenuta va più in fondo, dove stanno le poche cose di cui sono {g:sicuro|sicura}.",
+		"Quel che mi spetta sta in un borsello. Quel che mi dà mantenere la parola non sta da nessuna parte, e non serve che ci stia.",
+	},
+	["cls.warrior.quest_complete.w31.oath.018"] = {
+		"È fatto, come volevi. Spero che volerlo fosse saggio.",
+		"Finito. Se sia stata una gentilezza, lo dirà il tempo.",
+		"Ecco quel che chiedevi. Speriamo tutti e due che fosse la cosa giusta da chiedere.",
+	},
+	["cls.warrior.quest_complete.w31.oath.019"] = {
+		"Ringraziamenti da alluvione scampata. Io avevo fatto di meno: una pozzanghera, forse.",
+		"Ringraziamenti in eccesso, come al solito. Me ne vergognerò per almeno un miglio.",
+	},
+	["cls.warrior.quest_complete.w31.oath.020"] = {
+		"si ferma, come a misurare il lavoro finito contro la fatica che è costato, e pare arrivare a metà strada.",
+		"rigira la faccenda conclusa nella testa, in modo visibile, come un sassolino trovato nello stivale.",
+	},
+	["cls.warrior.quest_complete.w31.oath.021"] = {
+		"Se mai servisse farlo una seconda volta, chiedi. Stessa parola, mantenuta allo stesso modo.",
+		"Chiamami un'altra volta. La promessa viene con le braccia, senza sovrapprezzo.",
+	},
+	["cls.warrior.quest_complete.w31.oath.022"] = {
+		"Nessuno l'avrebbe saputo se mi fossi {g:fermato|fermata} a metà. È proprio per questo che non l'ho fatto.",
+		"La parte migliore di una parola mantenuta è che nessuno mi guardava mentre la mantenevo.",
+	},
+	["cls.warrior.quest_complete.w31.oath.023"] = {
+		"C'è chi chiede aiuto e chi vuole un'arma che non deve riportarsi a casa. Non so mai bene quale delle due io sia appena {g:stato|stata}.",
+		"Un aiuto o un'arma presa in prestito? Con quasi tutti, direi entrambi, e mi dà meno fastidio di quanto dovrebbe.",
+	},
+	["cls.warrior.quest_complete.w31.oath.024"] = {
+		"accoglie una parola gentile di ringraziamento e non ha la minima idea di cosa farne, si vede.",
+		"si irrigidisce un poco sotto la gratitudine, una fortezza senza porte per i complimenti.",
+	},
+	["cls.warrior.quest_complete.w31.oath.025"] = {
+		"Il mestiere non è solo combattere bene. È scegliere di chi fare tuoi i problemi. Questa volta credo di aver scelto bene.",
+		"La vera scelta di un guerriero viene prima di ogni scontro: di chi prendersi i guai. Questo me lo prenderei due volte.",
+	},
+	["cls.warrior.quest_complete.w31.oath.026"] = {
+		"Racconta che un guerriero ha dato la sua parola e l'ha portata fino in fondo, attraverso tutto quel che si è messo in mezzo.",
+		"Qualunque cosa si sia messa fra la mia parola e il mantenerla, ha perso.",
+	},
+	["cls.warrior.quest_complete.w31.oath.027"] = {
+		"I tuoi ringraziamenti sono... ricevuti. Con piacere. In questa parte non sono {g:bravo|brava}.",
+		"Grazie per il grazie. Ecco, più garbo di così non ne ho.",
+	},
+	["cls.warrior.quest_complete.w31.oath.028"] = {
+		"esita sulla consegna per il tempo di un pensiero trattenuto, poi la lascia andare.",
+		"per un momento sembra sul punto di chiedere qualcosa sul lavoro, poi ci ripensa.",
+	},
+	["cls.warrior.quest_complete.w31.oath.029"] = {
+		"Strano come un solo grazie possa rifare di un acciaio a nolo una persona, per un momento.",
+		"Quando mi ringraziano sono qualcuno. Quando mi assoldano sono qualcosa. Vanno bene entrambe; la prima calza meglio.",
+	},
+	["cls.warrior.quest_complete.w31.oath.030"] = {
+		"Valeva la pena farlo. Non tutti gli incarichi la valgono, quindi lo dico quando capita.",
+		"Questo valeva il mio tempo. Non lo dico a tutti.",
+		"Certi lavori sono solo lavoro. Questo aveva un senso, e voglio che tu sappia che l'ho notato.",
+	},
+	["cls.warrior.quest_complete.w31.oath.031"] = {
+		"La parola data a uno sconosciuto è la più pulita. Niente mi lega a lui se non la parola stessa.",
+		"Mantenere una promessa con qualcuno che forse non rivedrò mai: è lì che si vede se era davvero una promessa.",
+	},
+	["cls.warrior.quest_complete.w31.oath.032"] = {
+		"solleva appena il mento, con la dignità semplice di chi ha fatto esattamente ciò che aveva detto.",
+		"resta un attimo in silenzio, a piedi ben piantati, e lascia che la parola mantenuta parli da sé.",
+	},
+	["cls.warrior.quest_complete.w31.oath.033"] = {
+		"Non saprò mai se la storia che mi hanno raccontato fosse intera. La mia parte l'ho fatta con onestà: almeno quella è mia.",
+		"Le mezze verità accompagnano quasi ogni richiesta. La mia metà, almeno, era vera.",
+	},
+	["cls.warrior.quest_complete.w31.oath.034"] = {
+		"No, grazie a te. Un lavoro che vale la pena è una piccola gentilezza anche per chi lo fa.",
+		"Non ringraziarmi troppo. Avevo bisogno di dare qualcosa da fare a queste mani.",
+	},
+	["cls.warrior.quest_complete.w31.oath.035"] = {
+		"Ogni incarico ha un momento in cui mollare sembra ragionevole. La parola data è ciò che lo fa sembrare meno.",
+		"A metà di quasi ogni lavoro, arrendersi comincia ad avere senso. È lì che una promessa si guadagna il pane.",
+	},
+	["cls.warrior.quest_complete.w31.oath.036"] = {
+		"sembra riporre il momento da qualche parte dietro gli occhi, come certi si mettono in tasca un sasso liscio.",
+		"resta in silenzio un po' più di quanto la faccenda richieda, come se ne stesse ancora sommando il valore.",
+	},
+	["cls.warrior.quest_complete.w31.oath.037"] = {
+		"accetta i ringraziamenti con la disinvoltura di una lunga pratica, che non è la stessa cosa che sentircisi a proprio agio.",
+		"ha sentito così spesso ringraziamenti come questi che la faccia fa da sé la cosa giusta.",
+	},
+	["cls.warrior.quest_complete.w31.orc.001"] = {
+		"I grunt dicono che una promessa deve tornare a casa con chi l'ha fatta. Questa è tornata.",
+		"La mia parola è uscita con me ed è rientrata con me. L'onore di un orco non chiede altro.",
+		"Promesso, portato, reso. Un orco tiene i conti corti.",
+	},
+	["cls.warrior.quest_complete.w31.orc.002"] = {
+		"Gli orchi portano i debiti allo scoperto, come cicatrici. Questo è saldato, e sento tacere il punto dove pesava.",
+		"A un orco dovere qualcosa sta stretto. Essere in credito, peggio. Qui non resta né l'uno né l'altro: la chiusura più pulita che esista.",
+	},
+	["cls.warrior.quest_complete.w31.orc.003"] = {
+		"si batte una volta il pugno sul petto, il saluto dei grunt, e lascia ricadere il braccio.",
+		"porta il pugno chiuso al cuore, all'usanza degli orchi, e ce lo tiene un istante più di quanto la cortesia richieda.",
+		"si colpisce il petto col taglio del pugno, un colpo breve e sonoro, come un grunt che chiude un rapporto.",
+	},
+	["cls.warrior.quest_complete.w31.orc.004"] = {
+		"Zug zug, come dicono i peon. Lavoro finito: nessuna vergogna a usare la loro parola.",
+		"A Orgrimmar anche i peon conoscono la risposta giusta: zug zug. Finito, dunque.",
+		"Niente discorsi. Zug zug, e me ne vado.",
+	},
+	["cls.warrior.quest_complete.w31.orc.005"] = {
+		"Doomhammer lasciò a Thrall la sua armatura, il suo martello e il lavoro da finire. Gli orchi ne hanno tratto una lezione: un compito passato a te va saldato per intero.",
+		"Il Capoguerra ha portato a termine ciò che Doomhammer aveva cominciato. Al confronto, finire la commissione di un altro è poca cosa. L'abitudine è la stessa.",
+	},
+	["cls.warrior.quest_complete.w31.orc.006"] = {
+		"Se qualcuno dubita che sia stato fatto a dovere, mandalo da me. Gli orchi i dubbi li chiariscono faccia a faccia.",
+		"Dubbi sul lavoro? Che vengano a dirmelo. Un orco preferisce le lamentele consegnate di persona.",
+		"Se a qualcuno il lavoro sembra storto, trovarmi è facile. Gli orchi non si nascondono dalle lamentele.",
+	},
+	["cls.warrior.quest_complete.w31.orc.007"] = {
+		"Gli sciamani dicono che gli antenati guardano ogni orco al lavoro. Spero siano rimasti anche per le parti noiose: ce ne sono state parecchie.",
+		"Se gli antenati osservano, come raccontano gli sciamani, mi hanno visto sudare su una cosa piccola. Bene. Devono sapere che io non scelgo.",
+		"Un lavoro onesto è un'offerta agli spiriti, dicono gli sciamani. La mia è una schiena indolenzita e un compito finito: dovranno prenderla così com'è.",
+	},
+	["cls.warrior.quest_complete.w31.orc.008"] = {
+		"pianta a terra il calcio dell'arma e ci si appoggia, il mento alto, come un grunt che aspetta il congedo.",
+		"aspetta, il peso ben piantato sui due piedi, finché è chiaro che non c'è altro da fare, e solo allora si volta, come un grunt che ha sentito il rompete le righe.",
+		"sputa di lato, si pulisce la bocca col dorso del guanto e annuisce una volta: è fatta.",
+	},
+	["cls.warrior.quest_complete.w31.orc.009"] = {
+		"L'Orda può depennarla dalla sua lista.",
+		"Segnalo pure a favore dell'Orda. Anche i segni piccoli, sommati, contano.",
+	},
+	["cls.warrior.quest_complete.w31.orc.010"] = {
+		"Gli anziani dicono che un orco senza un compito inacidisce, come latte lasciato fuori. Prenderò il prossimo prima di cagliare.",
+		"Gli orchi oziosi attaccano briga, dicono gli anziani. Meglio avere del lavoro tra le mani. Questo è finito: presto ne vorrò dell'altro.",
+	},
+	["cls.warrior.quest_complete.w31.purse.001"] = {
+		"Ogni ammaccatura presa per questo lavoro ha un prezzo, e il fabbro lo conosce fino all'ultimo spicciolo. Meglio di me.",
+		"Il fabbro leggerà questo lavoro sulla mia armatura come un conto: ogni graffio una voce, ogni ammaccatura un totale.",
+		"Ogni graffio su quest'armatura è una moneta già spesa. La ricompensa lo rende solo ufficiale.",
+	},
+	["cls.warrior.quest_complete.w31.purse.002"] = {
+		"Se fossi {g:caduto|caduta} là fuori, l'armatura sarebbe tornata peggio e il fabbro mi avrebbe fatto pagare anche quello.",
+		"Cadere costa più all'incudine che sul campo. Meglio aver chiuso questo lavoro in piedi, se non altro per la borsa.",
+	},
+	["cls.warrior.quest_complete.w31.purse.003"] = {
+		"Gentile da parte tua. Ti ringrazia anche il mio armaiolo, anche se non vi conoscerete mai.",
+		"Grazie davvero. Un'incudine, chissà dove, ha appena sentito il suo nome.",
+		"Lo apprezzo. Metà è già promessa a un martello.",
+	},
+	["cls.warrior.quest_complete.w31.purse.004"] = {
+		"soppesa la borsa in una mano e lancia un'occhiata agli schinieri graffiati: è chiaro che sta facendo un conto che non torna.",
+		"guarda la ricompensa, poi il cuoio spaccato al gomito, poi di nuovo la ricompensa, e il calcolo si legge tutto sul viso.",
+		"mette via la paga, poi passa il pollice su un bracciale ammaccato, come per stimarne il prezzo.",
+	},
+	["cls.warrior.quest_complete.w31.purse.005"] = {
+		"Un'armatura consumata fino in fondo non ferma più niente. Quindi prima tappa l'incudine, e la ricompensa va dove stanno le ammaccature.",
+		"C'è un punto in cui una corazza è solo un peso con le cinghie. La mia ci è vicina. Questa paga serve a tirarla indietro.",
+		"Un'armatura consumata è una bugia raccontata al prossimo nemico. Con soldi come questi smetto di mentire.",
+	},
+	["cls.warrior.quest_complete.w31.purse.006"] = {
+		"Grazie. E adesso, dov'è l'incudine più vicina con qualcuno dietro?",
+		"Lo apprezzo. Indicami chi ripara armature da queste parti, e gliene giro quasi tutta.",
+		"Benissimo. Chi è la persona più vicina con un martello e un prezzo onesto?",
+	},
+	["cls.warrior.quest_complete.w31.purse.007"] = {
+		"Una veste di stoffa si ripara con due soldi. La maglia di ferro costa parecchio. Nessuno mi aveva detto che il mestiere ha una tassa sulle botte prese.",
+		"I maghi che ho conosciuto all'incudine spendono spiccioli. Certo, pagano in altro modo quando qualcosa li raggiunge.",
+	},
+	["cls.warrior.quest_complete.w31.purse.008"] = {
+		"Il maestro non insegna per un grazie. Qualunque cosa valga questa paga, una parte è già una lezione che non ho ancora imparato.",
+		"Monete dentro, una mossa nuova fuori. Dal maestro d'armi è l'unico banco dove non tratto mai sul prezzo.",
+		"Una parte di questo è già del maestro. Pagare per farsi sgridare da un esperto resta l'affare migliore che ci sia.",
+	},
+	["cls.warrior.quest_complete.w31.purse.009"] = {
+		"Arrivi giusto. C'è un maestro d'armi che ne vorrà quasi tutta, e una lezione per cui sono in ritardo.",
+		"Giusto in tempo. Le lezioni si pagano, e ne ho una che mi aspetta.",
+		"Perfetto. Un maestro d'armi, chissà dove, è appena diventato un po' più ricco e non lo sa.",
+	},
+	["cls.warrior.quest_complete.w31.purse.010"] = {
+		"divide la ricompensa fra due borsellini senza esitare, uno chiaramente messo da parte per la tariffa di un maestro d'armi.",
+		"fa scivolare una parte della paga in una tasca interna prima che il resto venga tentato: la quota del maestro.",
+		"tiene una moneta stretta nel pugno un attimo più delle altre: la prima del prezzo di una lezione.",
+	},
+	["cls.warrior.quest_complete.w31.purse.011"] = {
+		"Più alta la lezione, più alta la tariffa. I maestri stimano un guerriero come i fabbri l'acciaio: da quanto ha retto.",
+		"Ogni volta che torno, le lezioni costano di più. Immagino sia il modo dei maestri per dire che valgo ancora la fatica.",
+	},
+	["cls.warrior.quest_complete.w31.purse.012"] = {
+		"I maghi spendono metà della paga in acqua. Io? Pane. La furia è gratis.",
+		"Fra uno scontro e l'altro devo ricomprare solo una pagnotta e un po' di formaggio. Mestiere economico, il mio.",
+		"Una grazia dell'essere guerriero: niente conto per l'acqua. Un po' di cibo e sono {g:pronto|pronta}.",
+	},
+	["cls.warrior.quest_complete.w31.purse.013"] = {
+		"Splendido. Questo è un pasto caldo con un boccale, e forse la panca più vicina al fuoco.",
+		"Grazie. Questa diventa un pasto caldo appena trovo chi cucina.",
+		"Meraviglioso. So già che odore ha: stufato.",
+	},
+	["cls.warrior.quest_complete.w31.purse.014"] = {
+		"mette via la ricompensa e alza un poco la testa, come se cercasse già nell'aria l'odore di un fuoco da cucina.",
+		"intasca la paga e si dà una pacca sullo stomaco: una dichiarazione chiara di dove andrà la prima parte.",
+	},
+	["cls.warrior.quest_complete.w31.purse.015"] = {
+		"Un boccale solo, pagato con un lavoro che sento ancora nelle spalle. Sarà più buono di quelli offerti.",
+		"La birra comprata con una ricompensa ha un sapore tutto suo. Più che altro sa di birra, ma mi piace raccontarmi il contrario.",
+	},
+	["cls.warrior.quest_complete.w31.purse.016"] = {
+		"Cibo, riparazioni, lezioni, in quest'ordine. Quello che avanza può andare in vanità.",
+		"Prima lo stomaco, poi l'armatura, poi il maestro. Quello che sopravvive a tutti e tre può comprare qualche sciocchezza.",
+		"La mia lista di cose per cui servono i soldi va dalla pancia all'incudine. Lista corta.",
+	},
+	["cls.warrior.quest_complete.w31.purse.017"] = {
+		"Ho imparato a dare un prezzo alle cose in base a cosa fanno quando arriva un colpo. Con questo metro, quasi tutto ciò che vendono i mercanti non pesa niente.",
+		"Un buon paio di stivali vale tre anelli con le pietre. Gli anelli non marciano.",
+		"Una cosa vale quel che ferma. Ai mercanti non piace mai sentirselo dire.",
+	},
+	["cls.warrior.quest_complete.w31.purse.018"] = {
+		"La paga è paga. Io non fingo di averlo fatto per niente, e tu non fingere che sia più di quel che è.",
+		"Paga onesta per un lavoro onesto. Nessuno dei due ha bisogno di farci sopra un discorso.",
+		"Pari, allora. Soldi in cambio di lavoro, e nessuno deve un discorso.",
+	},
+	["cls.warrior.quest_complete.w31.purse.019"] = {
+		"Non tratto sul prezzo con chi mi ha appena {g:pagato|pagata}. Cattiva educazione, e porta pure male.",
+		"Quello che pensi che valga. Su un lavoro già fatto non mercanteggio.",
+		"Niente trattative su un lavoro finito. È così che il mestiere si tiene il buon nome.",
+	},
+	["cls.warrior.quest_complete.w31.purse.020"] = {
+		"appende la borsa dal lato opposto alla mano dell'arma, dove un'estrazione rapida non la prenderà mai.",
+		"sposta il borsellino sul fianco libero della cintura, lontano dall'arma, come insegna il mestiere.",
+		"infila la borsa dietro il fianco, l'unico punto che un colpo pieno non raggiunge mai.",
+	},
+	["cls.warrior.quest_complete.w31.purse.021"] = {
+		"Una parte va in munizioni, per attirare i nemici. Un sasso lanciato sembra coraggioso per circa un secondo.",
+		"Prima tappa, le munizioni. Cominciare uno scontro senza niente da tirare è una storia che non voglio sentir raccontare.",
+	},
+	["cls.warrior.quest_complete.w31.purse.022"] = {
+		"mette da parte con una certa cura una quota della paga: quella che diventerà una pozione curativa o due.",
+		"guarda il passante vuoto della cintura dove di solito pende una pozione, e sembra misurare la ricompensa su quel vuoto.",
+	},
+	["cls.warrior.quest_complete.w31.purse.023"] = {
+		"Grazie mille. Io e la mia borsa eravamo in rapporti tesi, ultimamente. Questo aiuterà.",
+		"La mia borsa teneva il broncio da un pezzo. L'hai appena rallegrata.",
+	},
+	["cls.warrior.quest_complete.w31.purse.024"] = {
+		"Fra questo e la cianfrusaglia che mi sbatacchia nello zaino, col mercante faremo una chiacchierata molto calorosa.",
+		"Oltre alla ricompensa, uno zaino di avanzi che solo un mercante potrebbe amare. Certe volte sono più ambulante che guerriero.",
+		"Metà di quello che riporto vale una moneta o due per chi ha un bancone. Il mestiere si mantiene da solo, un poco.",
+	},
+	["cls.warrior.quest_complete.w31.purse.025"] = {
+		"accetta la paga e controlla subito le cuciture del borsellino, che hanno già ceduto in momenti peggiori.",
+		"saggia con due dita la cucitura della borsa prima di affidarle il nuovo peso.",
+	},
+	["cls.warrior.quest_complete.w31.purse.026"] = {
+		"guarda lo zaino gonfio, poi la ricompensa, e sembra decidere che prima di tutto serve una sacca più grande.",
+		"cerca di far entrare la ricompensa in uno zaino già pieno fino alle fibbie, e rinuncia con un grugnito che suona come una lista della spesa.",
+	},
+	["cls.warrior.quest_complete.w31.purse.027"] = {
+		"Soldi e ringraziamenti insieme? Così mi vizi.",
+		"{g:Pagato|Pagata} e {g:ringraziato|ringraziata} in un colpo solo. Meglio che me ne vada prima di abituarmici.",
+		"Pagamento e complimenti? Attenzione, o mi vedrai tornare presto.",
+	},
+	["cls.warrior.quest_complete.w31.purse.028"] = {
+		"esita davanti alla paga, vedendo chiaramente quanto poco avesse da dare chi la offre, poi la prende con tutte e due le mani.",
+		"prende con cura la modesta ricompensa, come si prende qualcosa che a chi la dà è costato più di quanto costerebbe a un mercante.",
+	},
+	["cls.warrior.quest_complete.w31.purse.029"] = {
+		"L'armatura a piastre è splendida da indossare e rovinosa da riparare. Ogni ricompensa, d'ora in poi, è mezza riparazione.",
+		"Dal giorno in cui ho indossato le piastre, la mia borsa perde tutte le discussioni con l'incudine.",
+	},
+	["cls.warrior.quest_complete.w31.purse.030"] = {
+		"Finisce nei risparmi. Una cavalcatura mia è ancora lontana, e si avvicina a forza di ricompense come questa.",
+		"Questo va per le lezioni di equitazione. I miei piedi la pensione se la sono guadagnata più di me.",
+	},
+	["cls.warrior.quest_complete.w31.purse.031"] = {
+		"fa cadere la paga nel borsellino e tende l'orecchio al tintinnio, come se bastasse il suono a dire la somma.",
+		"lascia cadere la ricompensa nella borsa e la giudica dal rumore che fa atterrando.",
+	},
+	["cls.warrior.quest_complete.w31.purse.032"] = {
+		"Parole gentili. Anche le monete lo sono, e sono le uniche che i miei guanti capiscono.",
+		"Grazie per tutte e due le cose. Le parole me le ricordo; la paga va al fabbro.",
+	},
+	["cls.warrior.quest_complete.w31.purse.033"] = {
+		"Il conto lo faccio sempre al ritorno: quanto ha reso, meno quanto è costato all'armatura. Questo chiude in attivo. Di poco.",
+		"La paga meno le ammaccature. Secondo i miei calcoli questo lavoro mi lascia un po' più {g:ricco|ricca}, cosa che gli ultimi non hanno fatto.",
+		"Ogni lavoro ha due prezzi: quanto paga e quanto rovina l'equipaggiamento. Festeggio solo quando vince il primo.",
+	},
+	["cls.warrior.quest_complete.w31.purse.034"] = {
+		"Una moneta per usare la mola di una forgia. La cura più economica che il filo riceverà mai, e la migliore.",
+		"Una parte compra un giro alla ruota di un fabbro. Il filo si merita un'affilatura vera, non un ritocco a bordo strada.",
+	},
+	["cls.warrior.quest_complete.w31.purse.035"] = {
+		"prende la paga con una piccola smorfia, non scontenta: lo sguardo di chi la sta già dividendo in porzioni.",
+		"accetta la ricompensa e resta in silenzio un momento, a spartirla chiaramente fra fabbro, cuoco e maestro.",
+	},
+	["cls.warrior.quest_complete.w31.purse.036"] = {
+		"Avrei potuto chiedere di più. Certi lavori si prendono a qualunque prezzo, perché lasciarli lì costerebbe a qualcun altro.",
+		"Non molto, per quel che è stato. Certi lavori hanno il prezzo di quel che ha chi chiede, non di quel che valgono.",
+	},
+	["cls.warrior.quest_complete.w31.purse.037"] = {
+		"È maleducato chiedere dov'è il fabbro più economico? Lo chiedo lo stesso.",
+		"Un'ultima cosa: chi ripara le armature al prezzo più basso, da queste parti? Lo chiedo per la mia borsa.",
+	},
+	["cls.warrior.quest_complete.w31.purse.038"] = {
+		"{g:Ricco|Ricca} per il tempo esatto che serve ad arrivare a un'incudine. Non mi è mai durata di più.",
+		"Per una breve passeggiata sono una persona benestante. Poi incontro il fabbro.",
+	},
+	["cls.warrior.quest_complete.w31.purse.039"] = {
+		"tocca una cinghia sfilacciata sulla spalla, poi il nuovo peso nella borsa, e annuisce come se i due si fossero messi d'accordo.",
+		"guarda un ribattino saltato sullo spallaccio e dà un colpetto alla borsa: il problema è già pagato.",
+	},
+	["cls.warrior.quest_complete.w31.purse.040"] = {
+		"C'è un maestro d'armi che per una tariffa insegna a usare un'arma nuova. Questa forse copre la lezione, se mangio poco.",
+		"Metto da parte per imparare un'arma nuova. I maestri si fanno pagare, e fanno bene: mezza lezione è una cosa pericolosa.",
+	},
+	["cls.warrior.quest_complete.w31.purse.041"] = {
+		"Prima di qualunque equipaggiamento, qualcosa di caldo nello stomaco. Combattere a pancia vuota è un errore che faccio solo una volta alla settimana.",
+		"La ricompensa può aspettare. Ho una fame tale che me la mangerei.",
+	},
+	["cls.warrior.quest_complete.w31.purse.042"] = {
+		"I mercanti comprano a poco e vendono a caro prezzo, e ho smesso di farci caso. Un commercio onesto me lo aspetto solo dall'acciaio.",
+		"Qualunque prezzo mi diano per questo sarà un insulto. Mi prendo l'insulto: il pane lo compra lo stesso.",
+	},
+	["cls.warrior.quest_complete.w31.purse.043"] = {
+		"Pago il fabbro prima del locandiere. Un letto morbido non serve a niente se l'armatura cede al prossimo scontro.",
+		"Prima il fabbro, poi il letto. Dormire in un fosso si può; combattere con la corazza rotta no.",
+	},
+	["cls.warrior.quest_complete.w31.purse.044"] = {
+		"Le monete sono benvenute. Ma se avanza una scodella calda, non direi di no nemmeno a quella.",
+		"Ti ringrazio. Non avresti anche un pezzo di qualcosa da mangiare? Combattere mette appetito.",
+	},
+	["cls.warrior.quest_complete.w31.purse.045"] = {
+		"mormora fra sé una breve lista mentre la paga passa di mano: una cinghia, un ribattino, una pagnotta, una lezione.",
+		"conta sulle dita guantate non le monete ma i bisogni: gli stivali, la cintura, il maestro, un pasto.",
+	},
+	["cls.warrior.quest_complete.w31.purse.046"] = {
+		"Certe paghe le restituirei, se potessi far andare diversamente lo scontro. Questa no. Bene.",
+		"Ci sono soldi che pesano e soldi leggeri. Questi sono leggeri, e ne sono {g:contento|contenta}.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.001"] = {
+		"Gli anziani dicono che un'impresa resta della tribù finché non la si racconta ad alta voce al fuoco. Questa la lascio alla tribù: non vale un racconto.",
+		"I tauren narrano le proprie gesta al fuoco, dicono gli anziani, perché la tribù le pesi. Questa farebbe appena muovere la bilancia. La lascerò non detta.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.002"] = {
+		"Che la Madre Terra ti renda liscio il cammino. Il mio era accidentato, ma mi ha portato fin qui.",
+		"Cammina con leggerezza. La Madre Terra bada a come posiamo i piedi, dicono nelle pianure.",
+		"Che la Madre Terra veda andar bene il tuo lavoro, come ha visto il mio.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.003"] = {
+		"china la grande testa finché le corna si abbassano, una cortesia lenta che richiede un momento per compiersi.",
+		"sistema una treccia della criniera con due dita grosse, come chi rimette in ordine dopo il lavoro.",
+		"butta fuori un lungo soffio dalle narici larghe, un suono a metà tra un sospiro e una risata.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.004"] = {
+		"Un cacciatore tauren non lascia marcire niente della preda: pelle, ossa e carne finiscono tutte da qualche parte. Cerco di chiudere un compito allo stesso modo, senza lasciare niente in giro.",
+		"Usa la preda intera, insegnano i cacciatori di Mulgore. Allora usa il lavoro intero: finito fino all'ultimo pezzo, niente sprecato per terra.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.005"] = {
+		"Thunder Bluff insegna che la forza è fatta per essere prestata. Considera la mia prestata.",
+		"Sulle alture dicono che una schiena forte appartiene un po' a chi ne ha bisogno. A te serviva.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.006"] = {
+		"I guerrieri di Hunter Rise dicono che un lavoro finisce quando gli attrezzi sono tornati al loro posto, non prima. Prima sistemo i miei, poi sarà finito.",
+		"Non è finito finché l'arma non è riposta, dicono i guerrieri di Hunter Rise. Ecco. Adesso sì.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.007"] = {
+		"Tu hai tenuto la tua parte e io la mia. Gli anziani di Mulgore lo chiamerebbero uno scambio pulito.",
+		"Entrambe le parti mantenute. Nelle pianure è così che un patto si guadagna il nome.",
+		"Giusto da entrambi i lati. Un tauren non chiede di più a nessun accordo.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.008"] = {
+		"appoggia l'arma di traverso sulle spalle larghe, i polsi agganciati sopra, e resta così per un po', senza fretta.",
+		"appoggia l'arma contro la gamba e batte una volta le grandi mani, con un rumore di ceppo che si spacca.",
+		"fa girare piano una spalla rigida, e la grossa articolazione macina appena come una mola.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.009"] = {
+		"Madre Terra, era una cosa piccola, ma fatta sotto i tuoi occhi. Spero che sia questa la parte che conti.",
+		"La Madre Terra vede il lavoro piccolo chiaro quanto quello grande, insegnano gli anziani. Vorrei fosse vero: quasi tutto il mio è piccolo.",
+		"Se la Madre Terra pesa le azioni, questa è un sassolino. Però una pianura è fatta di sassolini, dicono gli anziani.",
+	},
+	["cls.warrior.quest_complete.w31.tauren.010"] = {
+		"Se qualcuno chiede chi è stato, di' un tauren. Al mio popolo basta così.",
+		"Non serve ricordare il mio nome. Ricorda le tribù: sono loro che mi hanno insegnato a finire le cose.",
+	},
+	["cls.warrior.quest_complete.w31.troll.001"] = {
+		"Buon mojo su questo lavoro. Chiedi ai loa, se non mi credi.",
+		"I loa guardavano, credo. A loro piacciono i lavori fatti senza scorciatoie.",
+		"Lavoro pulito. Gli spiriti non avranno niente di cui ridere.",
+	},
+	["cls.warrior.quest_complete.w31.troll.002"] = {
+		"Gli stregoni dicono che quando un lavoro va bene un troll deve qualcosa ai loa. Ho mezza crosta di pane e un bel ghigno. Avranno il ghigno.",
+		"Qualcosa per i loa, allora, come raccontano gli stregoni. Gli concedo un momento di silenzio. Mi costa più di una moneta.",
+	},
+	["cls.warrior.quest_complete.w31.troll.003"] = {
+		"sorride tanto largo da scoprire entrambe le zanne, e lascia che sia il sorriso a ringraziare.",
+		"ride una volta, basso e compiaciuto, un suono che parte dal fondo del lungo corpo.",
+		"tamburella due dita contro una zanna, un picchiettio secco, e sembra apprezzare il motivo.",
+	},
+	["cls.warrior.quest_complete.w31.troll.004"] = {
+		"Sen'jin vide in sogno uno straniero dalla pelle verde, dicono gli anziani, e la tribù seguì quel sogno fin dentro l'Orda. Ogni commissione che chiudo è una piccola prova che aveva visto giusto.",
+		"La tribù è arrivata fin qui sulla visione di un vecchio stregone. Lavori come questo servono a noi altri per fare la nostra parte.",
+	},
+	["cls.warrior.quest_complete.w31.troll.005"] = {
+		"Fatto alla maniera dei Darkspear: niente storie, niente trucchi, e un sorriso alla fine.",
+		"Questo è un lavoro da Darkspear. Rapido, silenzioso, e nessuno ha dovuto chiederlo due volte.",
+	},
+	["cls.warrior.quest_complete.w31.troll.006"] = {
+		"Zalazane siede sulle Echo Isles con la sua stregoneria e i suoi burattini. Un compito portato a termine qui fuori è una cosa in più su cui non metterà mai le mani.",
+		"Sulle Echo Isles lo stregone pazzo conta i suoi schiavi. Io conto i lavori finiti. Il mio conto mi piace di più.",
+		"I burattini di Zalazane non finiscono niente: si trascinano e basta. Un troll libero porta a termine il lavoro e se ne va ridendo. È questa la differenza che mi tengo.",
+	},
+	["cls.warrior.quest_complete.w31.troll.007"] = {
+		"Tieniti i ringraziamenti. Un troll si ricorda chi ha trattato onestamente, e tu l'hai fatto. Vale di più.",
+		"Niente grazie. Mi ricorderò che con me hai giocato pulito. I troll tengono quel genere di elenco.",
+	},
+	["cls.warrior.quest_complete.w31.troll.008"] = {
+		"fa fare all'arma mezzo giro in una mano lunga, la riprende senza guardare e la rimette al suo posto.",
+		"si gratta dietro un lungo orecchio con l'asta dell'arma, gli occhi socchiusi, con un'aria di pura contentezza.",
+		"lascia penzolare l'arma da un braccio lungo, quasi fino a terra, e la dondola piano come una lenza.",
+	},
+	["cls.warrior.quest_complete.w31.troll.009"] = {
+		"Un troll che non sa ridere a lavoro finito, dicono gli anziani, lo sta ancora facendo nella testa. Allora rido un po', e lo metto via.",
+		"Ridi quando hai finito, dicono gli anziani, o il lavoro ti segue fino a casa. Gli concedo una risata breve, quanto basta.",
+		"I troll ridono a fine lavoro, dicono i vecchi di Sen'jin, così il lavoro capisce che è finito. La mia è stata una risata sommessa. Basterà.",
+	},
+	["cls.warrior.quest_complete.w31.troll.010"] = {
+		"I Darkspear si pagano il posto nell'Orda. Ecco un po' della mia quota.",
+		"Il popolo di Vol'jin si guadagna il suo posto. Mettilo nel conto.",
+	},
+	["cls.warrior.victory.w31.company.001"] = {
+		"Chi mi lanciava roba accanto all'orecchio: bella mira. Tienila esattamente così.",
+		"Bel lavoro, là dietro. La prossima volta, un palmo più lontano dalla mia testa.",
+		"Bella mira, là dietro. Tienila lontana dalle mie orecchie.",
+	},
+	["cls.warrior.victory.w31.company.002"] = {
+		"Chi ci curava non ha detto una parola da quando è finita. Così capisco che era dura.",
+		"Guarda chi ci teneva in piedi, non il nemico. La verità di uno scontro sta sulla sua faccia.",
+		"Chi cura tace. Mi dice più di qualunque ferita.",
+	},
+	["cls.warrior.victory.w31.company.003"] = {
+		"Oh, rieccoti. Gentile da parte tua presentarti per l'ultimo pezzo.",
+		"E dal nulla, chi stava nell'ombra. Si vedeva bene, da lì?",
+		"In ritardo, ma presente. Lo conto.",
+	},
+	["cls.warrior.victory.w31.company.004"] = {
+		"Eravamo un muro pieno di buchi, e nessuno li ha lasciati vedere. Una linea non è altro.",
+		"Nessuno sicuro di nessuno, eppure ha tenuto. Le linee sono strane, così.",
+		"Una linea è solo gente che decide di non arretrare.",
+	},
+	["cls.warrior.victory.w31.company.005"] = {
+		"resta in piedi mentre gli altri si siedono a bere, la faccia verso il punto da cui verrebbero i guai.",
+		"si mette tra chi riposa e il terreno aperto, l'arma bassa.",
+	},
+	["cls.warrior.victory.w31.company.006"] = {
+		"La mia furia si svuota in un attimo e torna alla prossima lotta. Chi sta dietro deve sedersi per la sua. Strano mestiere, il mio.",
+		"Io ho già finito. Chi sta dietro deve prima sedersi a lungo.",
+	},
+	["cls.warrior.victory.w31.company.007"] = {
+		"Bene. Tutti voi. Lo penso davvero, e non lo ripeterò.",
+		"Fatto bene, ciascuno di voi. Ricordatevi che l'ho detto: capita di rado.",
+		"Buon lavoro, tutta la compagnia. Davvero.",
+	},
+	["cls.warrior.victory.w31.company.008"] = {
+		"La prossima volta che qualcuno attacca prima del mio segnale, se lo regge da sé.",
+		"Chi è partito in anticipo: entusiasmo encomiabile. Aspettami lo stesso.",
+	},
+	["cls.warrior.victory.w31.company.009"] = {
+		"tende la mano a chi è finito a terra, e tira forte.",
+		"aiuta a rialzarsi chi era caduto, poi fa finta di niente.",
+		"tira su un compagno per il polso e lo tiene fermo un attimo.",
+	},
+	["cls.warrior.victory.w31.company.010"] = {
+		"Qualunque cosa sia arrivata alle retrovie, è passata attraverso di me. Non so leggere altrimenti uno scontro in gruppo.",
+		"Se qualcosa ha toccato chi cura, è passata prima da me. Il mio conto è quello.",
+	},
+	["cls.warrior.victory.w31.company.011"] = {
+		"Se quella bestia è di uno di voi, ditele da parte mia: ha combattuto bene.",
+		"Se qualcuno si è portato dietro un animale, ha tenuto meglio di certa gente con cui ho fatto gruppo.",
+	},
+	["cls.warrior.victory.w31.company.012"] = {
+		"alza il pugno verso il fondo del gruppo: un grazie muto e semplice.",
+		"rivolge alle retrovie un cenno lento, quello che la prima fila riserva a chi lavora senza farsi vedere.",
+		"solleva l'arma verso le retrovie, un grazie breve.",
+	},
+	["cls.warrior.victory.w31.company.013"] = {
+		"Combatti bene. Non montarti la testa: io combatto meglio.",
+		"Niente male, per chi mi stava accanto. Al prossimo, cerca di starmi dietro.",
+		"Bel combattere. Il mio era meglio, ma bello.",
+	},
+	["cls.warrior.victory.w31.company.014"] = {
+		"Il fianco è rimasto libero e non ho guardato chi lo teneva. Lo chiederò.",
+		"C'era un'arma che lavorava accanto alla mia spalla, e me ne sono {g:fidato|fidata} senza guardare. Strano regalo.",
+	},
+	["cls.warrior.victory.w31.company.015"] = {
+		"Sedetevi, bevete, fate quel che fate. Io resto qui con l'aria minacciosa.",
+		"Su, riposate. Qualcuno deve restare in piedi con l'aria feroce, e io ho la faccia giusta.",
+		"Fate con comodo. Qui sono {g:l'unico|l'unica} a non aver bisogno di sedersi.",
+	},
+	["cls.warrior.victory.w31.company.016"] = {
+		"Se tra noi c'è un mago: la prossima volta avvisami della pecora. Stavo per colpirla due volte.",
+		"Chi ha trasformato quello in pecora: sembrava così innocuo che quasi gli chiedevo scusa.",
+		"Se c'è un mago: occhio alla pecora. Per poco non la colpivo.",
+	},
+	["cls.warrior.victory.w31.company.017"] = {
+		"In gruppo sono la porta, non il chiavistello. A chiudere ci pensa qualcun altro. Mi sta bene.",
+		"Il mio lavoro era prendere colpi e restare interessante. Il resto spettava agli altri, ed è giusto così.",
+		"Io sono la porta. Il chiavistello lo mette un altro. Giusto così.",
+	},
+	["cls.warrior.victory.w31.company.018"] = {
+		"Voi dietro, siete interi? Parlate. Non limitatevi a fare un cenno.",
+		"Voi in fondo: tutto a posto? A parole, per favore, non col pollice.",
+		"Retrovie, rapporto. Feriti?",
+	},
+	["cls.warrior.victory.w31.company.019"] = {
+		"torna in coda al gruppo, e solo lì lascia ciondolare l'arma.",
+		"va a mettersi tra quelli che stavano dietro, come se la prima fila fosse un posto da lasciare apposta.",
+	},
+	["cls.warrior.victory.w31.company.020"] = {
+		"La prima fila è un lavoro solitario in mezzo alla folla. Chi ti salva non lo vedi mai.",
+		"Là davanti non ne vedo nessuno. Solo dopo posso guardare con chi ho combattuto.",
+		"Davanti non vedo mai chi mi salva. Adesso guardo.",
+	},
+	["cls.warrior.victory.w31.company.021"] = {
+		"La prossima volta che qualcosa prende fuoco per terra, spostatevi. Tutti, nessuno escluso, nemmeno io.",
+		"Una regola per la prossima: se il pavimento si illumina, levatevi.",
+	},
+	["cls.warrior.victory.w31.company.022"] = {
+		"Se c'è un altro guerriero nel gruppo, contavo anche i suoi colpi. Non ne vado {g:fiero|fiera}.",
+		"Due a combattere davanti, e una piccola parte di me ha tenuto il conto fino alla fine.",
+		"Se c'era un altro combattente, una parte meschina di me contava.",
+	},
+	["cls.warrior.victory.w31.company.023"] = {
+		"Il ringraziamento di un guerriero, per tutti voi: anche la prossima volta entro {g:primo|prima} io.",
+		"Il mio grazie, per quel che vale: il prossimo colpisce me prima di voi.",
+	},
+	["cls.warrior.victory.w31.company.024"] = {
+		"batte il piatto dell'arma contro quella di un compagno: un breve tintinnio di grazie tra combattenti.",
+		"accosta l'acciaio a quello di un compagno e passa oltre senza dire nulla.",
+	},
+	["cls.warrior.victory.w31.company.025"] = {
+		"Che parlino di chi curava, di chi bruciava e di chi ha colpito per ultimo. Il lavoro davanti non è fatto per i racconti.",
+		"Nessuno racconta di chi è rimasto fermo a prendersi i colpi. Bene. Meno da dimostrare.",
+		"I racconti vanno alle retrovie. Alla prima fila, i lividi.",
+	},
+	["cls.warrior.victory.w31.company.026"] = {
+		"Chi è messo peggio? Non io. L'ho chiesto per {g:primo|prima}.",
+		"Allora, le ferite. Mostratemi le vostre e io farò finta di non averne.",
+		"Ferite, tutti. Le mie non contano.",
+	},
+	["cls.warrior.victory.w31.company.027"] = {
+		"indica con l'arma la manica strappata di un compagno finché non abbassa lo sguardo e trova il taglio.",
+		"dà un colpetto al gomito di un compagno e accenna al sangue che non aveva ancora visto.",
+		"tocca il braccio di un compagno e gli indica il taglio che non ha visto.",
+	},
+	["cls.warrior.victory.w31.company.028"] = {
+		"tiene l'arma alzata finché ogni compagno non si è mosso, almeno un poco.",
+		"non abbassa la guardia finché ognuno degli altri non ha dato un segno: una spalla, una mano, qualcosa.",
+	},
+	["cls.warrior.victory.w31.company.029"] = {
+		"Nella maggior parte dei gruppi l'ultimo colpo va a qualcun altro e le ammaccature a me. Ho fatto pace con la spartizione.",
+		"L'ultima parola in uno scontro la dice sempre qualcun altro. A me i lividi che l'hanno pagata.",
+		"L'ultimo colpo è loro, le ammaccature mie. L'ho scelto io.",
+	},
+	["cls.warrior.victory.w31.company.030"] = {
+		"A chi ci teneva in piedi: scusa se sono {g:partito|partita} in avanti. Prometterei di non farlo più, ma rideresti.",
+		"Scusa per la corsa, a chi cura. Giurerei che non ricapiterà, ma mi conosci.",
+		"Scusate la corsa in avanti. Prometterei di non rifarla, ma ridereste.",
+	},
+	["cls.warrior.victory.w31.company.031"] = {
+		"Ogni pezzo ha tenuto. È tutto quello che un piano chiede.",
+		"Ognuno di voi era dove serviva. Il segreto è tutto lì, e nessuno ci crede.",
+		"Ogni parte ha fatto il suo. Il trucco è questo.",
+	},
+	["cls.warrior.victory.w31.company.032"] = {
+		"finge di non vedere le mani tremanti di un compagno, e si piazza in modo da coprirle alla vista.",
+		"si mette davanti a un compagno che ha bisogno di un attimo, abbastanza largo da nasconderlo.",
+		"si piazza in modo da nascondere le mani tremanti di un compagno.",
+	},
+	["cls.warrior.victory.w31.company.033"] = {
+		"Ben combattuto. Ecco, l'ho detto. Non facciamone un'abitudine.",
+		"E va bene, buon lavoro. Non guardatemi così: mi è scappato.",
+	},
+	["cls.warrior.victory.w31.company.034"] = {
+		"Qualcuno mi ha detto «ben tenuto» e non sapevo che faccia fare.",
+		"Una lode dal gruppo. Ho annuito come un palo. A quanto pare devo esercitarmi anche in questo.",
+	},
+	["cls.warrior.victory.w31.company.035"] = {
+		"La prossima volta non svegliate quelli che dormono di lato. Di braccia ne ho due sole.",
+		"Il prossimo, un invito alla volta per favore. Non posso ospitare tutta la folla.",
+	},
+	["cls.warrior.victory.w31.company.036"] = {
+		"Alcuni sono quasi sconosciuti, eppure mi sarei {g:messo|messa} davanti a qualunque colpo diretto a loro. Strani, i gruppi.",
+		"Metà di voi la conosco appena. Mi metterei davanti a tutti lo stesso.",
+	},
+	["cls.warrior.victory.w31.company.037"] = {
+		"scambia un'occhiata stanca con un altro combattente del gruppo, quella di due che hanno fatto lo stesso brutto lavoro.",
+		"scambia un cenno con chi altro combatteva da vicino, breve come una ricevuta.",
+	},
+	["cls.warrior.victory.w31.company.038"] = {
+		"Se qualcuno dava ordini, non ho sentito una parola. Sembra che abbia funzionato lo stesso.",
+		"A chi gridava le indicazioni: non ne ho capita una e me la sono cavata. Continua comunque.",
+		"Ordini? Non ne ho sentito uno. Eppure ha funzionato.",
+	},
+	["cls.warrior.victory.w31.company.039"] = {
+		"Quando quelli dietro si siedono, io mi raddrizzo un poco. È l'accordo. Mi piace.",
+		"Loro si siedono, io resto in piedi. Nessuno l'ha mai deciso ad alta voce.",
+	},
+	["cls.warrior.victory.w31.company.040"] = {
+		"Bene davanti. Bene dietro. Bene tutto quello che c'era in mezzo.",
+		"Davanti, dietro e in mezzo, tutto solido. Ben fatto.",
+		"Nessun punto debole. Bellissimo.",
+	},
+	["cls.warrior.victory.w31.company.041"] = {
+		"fa rotolare le spalle e torna in testa al gruppo, come se l'ordine di marcia non si fosse mai rotto.",
+		"riprende il suo posto davanti senza che nessuno lo chieda.",
+	},
+	["cls.warrior.victory.w31.company.042"] = {
+		"In quello scontro erano tutti più svegli di me. Io ero solo più difficile da spostare. A volte è quella la parte furba.",
+		"Il lavoro di testa è successo alle mie spalle. Il mio era fare il mobile che nessuno riesce a spostare.",
+		"Gli svegli erano loro. Io ero solo chi non si spostava.",
+	},
+	["cls.warrior.victory.w31.company.043"] = {
+		"Tu conta i tuoi, io conto i miei. Chi perde porta l'attrezzatura di scorta.",
+		"I conti, prego. Chi resta indietro offre il primo giro.",
+	},
+	["cls.warrior.victory.w31.company.044"] = {
+		"Ogni occhiata verso chi sta dietro mi costa qualcosa davanti. La pagherei di nuovo.",
+		"Continuavo a guardarmi alle spalle. Brutto vizio, in uno scontro. Il migliore che ho, in gruppo.",
+		"Guardare indietro mi costa qualcosa davanti. Ne vale la pena.",
+	},
+	["cls.warrior.victory.w31.company.045"] = {
+		"posa a terra la punta dell'arma e aspetta lì finché tutto il gruppo non si è raccolto vicino.",
+		"appoggia l'arma con la punta in giù e aspetta che gli altri si avvicinino.",
+	},
+	["cls.warrior.victory.w31.company.046"] = {
+		"Restate dietro di me. In generale, intendo, non solo negli scontri.",
+		"Stesso accordo la prossima volta: io davanti, voi vivi.",
+	},
+	["cls.warrior.victory.w31.company.047"] = {
+		"La furia se n'è già andata e gli altri parlano ancora di corsa. Sono sempre {g:il primo|la prima} a tacere.",
+		"Loro ronzano. Io sono {g:vuoto|vuota}. La furia se ne va prima di ciò che tiene su loro.",
+		"Sono ancora tutti su di giri. La mia furia se n'è andata per prima.",
+	},
+	["cls.warrior.victory.w31.company.048"] = {
+		"A chi ci rattoppava: bevi, siediti, lamentati di me. Te le sei guadagnate tutte e tre.",
+		"Tu che curi, siediti. Io faccio la guardia alle tue lamentele.",
+	},
+	["cls.warrior.victory.w31.company.049"] = {
+		"rimette a posto senza chiedere la cinghia scivolata di un compagno, come si sistema il colletto a un amico.",
+		"raddrizza di passaggio la fibbia storta di un compagno, senza dire niente.",
+	},
+	["cls.warrior.victory.w31.company.050"] = {
+		"Se qualcuno di noi è a terra, la vittoria può aspettare. Tutto può aspettare.",
+		"Prima di chiamarla vittoria li voglio tutti in piedi. Fino ad allora è solo finita.",
+	},
+	["cls.warrior.victory.w31.company.051"] = {
+		"Mi sono {g:preso|presa} quasi tutti i colpi e nessun merito. Come d'accordo. Splendido accordo.",
+		"Non ringraziatemi tutti insieme. Anzi, sì. Un po' di chiasso mi farebbe bene.",
+	},
+	["cls.warrior.victory.w31.company.052"] = {
+		"Con qualcuno alle spalle sono più {g:coraggioso|coraggiosa} di quanto avrei diritto. Da {g:solo|sola} avrei fatto due passi indietro.",
+		"Il coraggio viene più facile se c'è gente da difendere. Non mi vergogno di dirlo, nella mia testa.",
+		"Con qualcuno alle spalle trovo più coraggio. Non lo dirò mai ad alta voce.",
+	},
+	["cls.warrior.victory.w31.company.053"] = {
+		"sorride al compagno più vicino, il sorriso largo e un po' sciocco di chi l'ha appena fatta franca.",
+		"incrocia lo sguardo di un compagno e ride una volta, breve e {g:sorpreso|sorpresa}.",
+		"sorride al compagno più vicino come chi l'ha fatta franca.",
+	},
+	["cls.warrior.victory.w31.company.054"] = {
+		"Ecco com'è una linea quando nessuno la spezza. Ricordatevi la sensazione.",
+		"Nessuno ha ceduto. Tenetevelo stretto: capita meno di quanto si creda.",
+		"Nessuno si è spezzato. Tenetevelo.",
+	},
+	["cls.warrior.victory.w31.company.055"] = {
+		"In gruppo non ho mai paura per me. Solo per quelli dietro che non vedo. E non passa quando è finita.",
+		"La paura in uno scontro di gruppo non è mia. È delle retrovie, e la porto io per loro.",
+		"In gruppo la mia paura è per chi sta dietro. Mai per me.",
+	},
+	["cls.warrior.victory.w31.company.056"] = {
+		"Prima che qualcuno cominci a frugare: io voglio la roba noiosa. Cinghie, fibbie. Per quelle nessuno litiga con me.",
+		"Dividetevelo come volete. A me lasciate tutto quello che si allaccia.",
+	},
+	["cls.warrior.victory.w31.company.057"] = {
+		"volta le spalle al gruppo e guarda verso l'esterno, come se lo scontro si fosse solo spostato altrove.",
+		"continua a sorvegliare la direzione da cui sono venuti i nemici, mentre gli altri si ritrovano.",
+		"si volta verso l'esterno, le spalle al gruppo, ancora di guardia.",
+	},
+	["cls.warrior.victory.w31.company.058"] = {
+		"Qualcuno mi ha tolto dalla schiena qualcosa che non ho mai visto arrivare. Gli offrirò da bere senza dirgli perché.",
+		"Un debito senza nome verso qualcuno che non ho visto. Il migliore. Lo pagherò al prossimo scontro.",
+		"Mi ha coperto le spalle qualcuno. Ripagherò senza chiedere chi.",
+	},
+	["cls.warrior.victory.w31.company.059"] = {
+		"Ben piantati, tutti. Con voi combatterei ancora.",
+		"Con questa compagnia andrei incontro anche a peggio. Volentieri.",
+		"Bella compagnia, questa. Non ditelo in giro.",
+	},
+	["cls.warrior.victory.w31.company.060"] = {
+		"Chi lancia magie vorrà parlarne. Io voglio sedermi su qualcosa che non sia un nemico.",
+		"Tutti confrontano le impressioni. Le mie dicono: ahi, e poi ancora ahi.",
+	},
+	["cls.warrior.victory.w31.company.061"] = {
+		"si china verso chi cura e dice qualcosa troppo a bassa voce per sentirlo. Qualunque cosa sia, strappa un sorriso stanco.",
+		"si accovaccia accanto a chi ha tenuto in piedi il gruppo e aspetta, in silenzio, che sia pronto.",
+		"dice qualcosa a bassa voce a chi cura, e ne ottiene un sorriso stanco.",
+	},
+	["cls.warrior.victory.w31.company.062"] = {
+		"Qualcuno mi spieghi cos'hanno fatto quelli svegli là dietro. Da davanti sembrava una rissa da taverna con le luci.",
+		"Da dov'ero io, le retrovie erano lampi e rumore. C'era un piano?",
+	},
+	["cls.warrior.victory.w31.company.063"] = {
+		"Un gruppo lo capisco dal primo scontro. Questo pende a sinistra e si fida troppo in fretta. Ci posso lavorare.",
+		"Ora so come si muovono. La prossima volta starò mezzo passo più vicino a chi parla poco.",
+		"Basta uno scontro e so da che parte pende questo gruppo. Utile.",
+	},
+	["cls.warrior.victory.w31.company.064"] = {
+		"Ah! L'avete sentito? È un gruppo che sa il fatto suo.",
+		"Così, tutti quanti, è come deve suonare.",
+		"Sentite questo silenzio? È opera nostra.",
+	},
+	["cls.warrior.victory.w31.company.065"] = {
+		"lancia un'occhiata al compagno che ha cominciato in anticipo, e la tiene un po' troppo a lungo.",
+		"fissa a lungo, senza espressione, chi ha attirato il nemico, poi sospira e lascia perdere.",
+		"riserva a chi ha cominciato prima un lungo sguardo piatto.",
+	},
+	["cls.warrior.victory.w31.company.066"] = {
+		"Chi è rimasto in silenzio là dietro ha fatto più di tutti. Non lo dirà mai. Lo dirò io al suo posto, più tardi, a qualcuno.",
+		"Chi parla meno ha fatto di più. L'ho visto succedere in ogni gruppo davanti al quale mi sono {g:messo|messa}.",
+		"Chi tace fa sempre di più. Questo gruppo non fa eccezione.",
+	},
+	["cls.warrior.victory.w31.company.067"] = {
+		"Nessuno si appoggi a me per un attimo. Sto reggendo più di quanto sembri.",
+		"Fatemi spazio. Se qualcuno mi dà una pacca sulla spalla mi affloscio come una tenda.",
+	},
+	["cls.warrior.victory.w31.company.068"] = {
+		"dà a un compagno una manata sulla schiena, così forte da far tintinnare l'armatura: tra combattenti vuol dire ben fatto.",
+		"batte una volta, forte, sullo spallaccio del combattente più vicino.",
+	},
+	["cls.warrior.victory.w31.company.069"] = {
+		"Nessuno è morto, nessuno mi ha dato la colpa, e qualcuno ha detto il mio nome con un tono gentile. Il gruppo migliore che abbia avuto.",
+		"Nessuno che mi urla dietro, a cose fatte. In certi gruppi vale come affetto.",
+	},
+	["cls.warrior.victory.w31.company.070"] = {
+		"Riposatevi. Quando siete pronti, vado avanti io. Io lo sono già.",
+		"Ditemi quando. Sarò davanti prima che vi siate alzati.",
+		"Sedetevi. Quando vi alzate, apro io la strada.",
+	},
+	["cls.warrior.victory.w31.fallen.001"] = {
+		"posa per un momento la mano sul fianco immobile, poi si rialza.",
+		"si accovaccia accanto all'animale caduto e gli tiene una mano sul fianco finché l'ultimo fremito non si spegne.",
+	},
+	["cls.warrior.victory.w31.fallen.002"] = {
+		"Ho messo piede nel suo territorio. Ha fatto quel che avrebbe fatto chiunque.",
+		"Non mi stava cacciando. Io ero semplicemente dove viveva, e me l'ha detto nell'unico modo che conosceva.",
+		"Una questione di confini, niente di più. Ha tracciato una linea e io l'ho passata: aveva ragione lui su dove corresse, e l'ha pagata.",
+	},
+	["cls.warrior.victory.w31.fallen.003"] = {
+		"Ha l'equipaggiamento rattoppato qua e là. Qualcuno, un tempo, ci ha messo cura.",
+		"Cinghie riparate, un nodo fatto due volte per scaramanzia. Aveva le sue abitudini, come me. Aveva.",
+	},
+	["cls.warrior.victory.w31.fallen.004"] = {
+		"scorre l'equipaggiamento del caduto con un cipiglio da artigiano.",
+		"esamina l'equipaggiamento del nemico caduto come farebbe un fabbro, valutando il lavoro.",
+		"passa in rassegna quel che il nemico caduto portava, fibbia per fibbia, come chi legge una lettera in una grafia che conosce appena.",
+	},
+	["cls.warrior.victory.w31.fallen.005"] = {
+		"Sotto il marcio c'è ancora una sagoma di persona. Cerco di non cercarla.",
+		"Un tempo era il vicino di qualcuno, prima che qualcosa lo rialzasse. Il marcio ne lascia quanto basta per indovinarlo.",
+	},
+	["cls.warrior.victory.w31.fallen.006"] = {
+		"Stavolta stenditi per davvero.",
+		"Stai giù. Nessuno ti tirerà più su, non finché sono nei paraggi.",
+		"Torna giù. Resta lì, e lascia che la terra ti tenga.",
+	},
+	["cls.warrior.victory.w31.fallen.007"] = {
+		"sparpaglia i resti con lo stivale, perché niente possa raccoglierli.",
+		"si gratta dai guanti una polvere grigia e appiccicosa, quella che lasciano soltanto i morti di lunga data.",
+	},
+	["cls.warrior.victory.w31.fallen.008"] = {
+		"Dov'è caduto resta un fetore acido. Un demone non lascia altro.",
+		"L'aria ha ancora un sapore sbagliato, lì dove è crollato. Mi metto da un'altra parte.",
+	},
+	["cls.warrior.victory.w31.fallen.009"] = {
+		"tocca col piede i resti dell'elementale, quasi aspettando che si rialzi.",
+		"guarda gli ultimi resti dell'elementale quietarsi del tutto, e aspetta ancora un poco per essere {g:certo|certa} che faccia sul serio.",
+	},
+	["cls.warrior.victory.w31.fallen.010"] = {
+		"misura il gigante caduto con un lungo sguardo, da capo a fondo.",
+		"percorre una volta tutta la lunghezza del gigante caduto, piano, come si misura a passi un campo da comprare.",
+	},
+	["cls.warrior.victory.w31.fallen.011"] = {
+		"si mette in tasca una scaglia caduta, senza averlo proprio deciso.",
+		"si stacca dall'armatura una scaglia e se la rigira tra le dita, come se potesse dire qualcosa.",
+	},
+	["cls.warrior.victory.w31.fallen.012"] = {
+		"ascolta l'ultimo ticchettio della macchina finché non smette.",
+		"aspetta accanto alla macchina rotta mentre qualcosa dentro ronza, rallenta e alla fine si arrende.",
+	},
+	["cls.warrior.victory.w31.fallen.013"] = {
+		"resta a lungo sopra il campione caduto, senza sorridere.",
+		"guarda a lungo il grande nemico, come per fissarsene in mente la misura prima che si rimpicciolisca nei racconti.",
+	},
+	["cls.warrior.victory.w31.fallen.014"] = {
+		"fissa il nemico caduto come un conto che non torna.",
+		"guarda il nemico a terra, poi le proprie mani, poi ancora il nemico, come se nessuno dei due spiegasse l'altro.",
+	},
+	["cls.warrior.victory.w31.fallen.015"] = {
+		"Vinto, e mi è costato quasi tutto. Quasi.",
+		"Si è portato via quasi tutto di me. Il resto me lo tengo, grazie.",
+		"Il prezzo era alto. Almeno l'ho pagato in piedi.",
+	},
+	["cls.warrior.victory.w31.fallen.016"] = {
+		"Mi avevi quasi. Non dirlo a nessuno.",
+		"Ci è mancato poco. Meno di quanto ammetterei a chiunque me lo chiedesse.",
+		"Più vicino di quanto mi piaccia. Bravo tu. Male io.",
+	},
+	["cls.warrior.victory.w31.fallen.017"] = {
+		"resta in piedi sopra il nemico caduto, per puro rifiuto di cadere.",
+		"guarda il nemico a terra e poi le proprie ferite, come chi confronta due versioni della stessa storia.",
+	},
+	["cls.warrior.victory.w31.fallen.018"] = {
+		"si volta verso {target} e ne fissa la forma nella memoria.",
+		"guarda per l'ultima volta {target}, come si legge un nome su una pietra prima di proseguire.",
+	},
+	["cls.warrior.victory.w31.fallen.019"] = {
+		"Forse qualcuno si chiederà che fine ha fatto {target}.",
+		"Qualcuno, chissà dove, sentirà la mancanza di {target}. Spero che non scopra mai con chi prendersela.",
+	},
+	["cls.warrior.victory.w31.fallen.020"] = {
+		"Adesso sembra più piccolo. Succede sempre, quando più niente li tiene in piedi.",
+		"Steso lì, è solo una forma per terra. Un attimo fa era il mondo intero.",
+	},
+	["cls.warrior.victory.w31.fallen.021"] = {
+		"Dove stava andando prima di incontrarmi? Ormai non lo saprà mai nessuno, io meno di tutti.",
+		"Avrà avuto un posto dove andare. Tutti ce l'hanno. Non ci è arrivato.",
+	},
+	["cls.warrior.victory.w31.fallen.022"] = {
+		"guarda per un po' ciò che giace lì, senza alcuna espressione.",
+		"resta a guardare il nemico caduto, il viso chiuso, come in attesa di provare qualcosa che non arriva.",
+		"lascia che il silenzio si posi su ciò che giace lì, prima di fare un solo movimento.",
+	},
+	["cls.warrior.victory.w31.fallen.023"] = {
+		"Un attimo fa era vivo e furioso. Adesso è solo d'intralcio.",
+		"Poco fa era la cosa più importante della mia vita. Adesso lo scavalco.",
+	},
+	["cls.warrior.victory.w31.fallen.024"] = {
+		"Chissà che aspetto avevo, ai suoi occhi. Qualcosa di terribile, spero.",
+		"Da dove stava, dovevo sembrare un muro di ferro e di rumore. Bene. L'idea è quella.",
+	},
+	["cls.warrior.victory.w31.fallen.025"] = {
+		"Giaci tranquillo. La contesa è chiusa.",
+		"Niente più liti tra me e te. Resta lì in pace.",
+		"Sta' fermo, adesso. Non hai più niente da dimostrarmi.",
+	},
+	["cls.warrior.victory.w31.fallen.026"] = {
+		"punzecchia il nemico caduto con la punta dell'arma, due volte, per scrupolo.",
+		"spinge il nemico caduto con lo stivale e cerca il più piccolo movimento prima di voltargli le spalle.",
+	},
+	["cls.warrior.victory.w31.fallen.027"] = {
+		"Un giorno qualcosa mi guarderà dall'alto così. Spero che si fermi un momento.",
+		"Verrà il giorno in cui a terra ci sarò io, e in piedi qualche estraneo. Che taccia quanto taccio io adesso.",
+	},
+	["cls.warrior.victory.w31.fallen.028"] = {
+		"mormora qualcosa sopra il nemico caduto, troppo piano perché altri sentano.",
+		"dice poche parole sommesse su ciò che giace lì: quelle, qualunque siano, che un guerriero tiene da parte per questo.",
+	},
+	["cls.warrior.victory.w31.fallen.029"] = {
+		"Per tutta la lotta faceva un verso basso. Lo noto solo ora che ha smesso.",
+		"Strano, cosa senti dopo. L'ultimo verso del nemico continua a risuonare quando lui ha già smesso.",
+	},
+	["cls.warrior.victory.w31.fallen.030"] = {
+		"si china a guardare da vicino il caduto, ora che non c'è rischio.",
+		"si inginocchia accanto al nemico caduto e lo studia finalmente con calma, senza la fretta della lotta.",
+	},
+	["cls.warrior.victory.w31.fallen.031"] = {
+		"Faceva ciò per cui era fatto. Anch'io. È questa la parte triste.",
+		"Era nato per combattere; a me l'hanno insegnato. Nessuno dei due ha deciso dove avrebbe portato.",
+	},
+	["cls.warrior.victory.w31.fallen.032"] = {
+		"controlla con un lento giro che il caduto fosse solo.",
+		"scruta il terreno attorno al nemico caduto in cerca di altri come lui, l'arma bassa ma pronta.",
+	},
+	["cls.warrior.victory.w31.fallen.033"] = {
+		"Qualunque cosa ti prenda adesso, spero che sia gentile.",
+		"Va' dove vanno quelli come te. Io non ti seguirò tanto presto.",
+	},
+	["cls.warrior.victory.w31.fallen.034"] = {
+		"Mi dispiace che sia finita così. Di solito finisce così.",
+		"Ti avrei lasciato in pace, se tu avessi fatto lo stesso. Ormai è tardi per entrambi.",
+		"Questa non l'ho mai voluta. Non che adesso importi.",
+	},
+	["cls.warrior.victory.w31.fallen.035"] = {
+		"Lui non sapeva il mio nome, io non sapevo il suo. Scambio equo.",
+		"Due estranei, una lotta, nessuna presentazione. Quasi tutte vanno così.",
+	},
+	["cls.warrior.victory.w31.fallen.036"] = {
+		"ricompone alla meglio il nemico caduto, con gesti sbrigativi, poi si rialza.",
+		"si prende un momento per sistemare il nemico caduto in una posa meno storta: una decenza ruvida, fatta in fretta e senza storie.",
+	},
+	["cls.warrior.victory.w31.fallen.037"] = {
+		"Una cosa che ha lottato così non dovrebbe restare così immobile.",
+		"È all'immobilità che non riesco ad abituarmi. Tutta quella furia, e poi una cosa che non si muove.",
+	},
+	["cls.warrior.victory.w31.fallen.038"] = {
+		"Qualcuno lo troverà, più tardi. Spero non chi gli voleva bene.",
+		"Chiunque lo trovi dopo, un mangiacarogne o uno dei suoi, preferisco non esserci a vederlo.",
+	},
+	["cls.warrior.victory.w31.fallen.039"] = {
+		"rivolge qualche parola secca al caduto, come per chiudere una discussione.",
+		"borbotta qualcosa di poco gentile al nemico caduto, poi qualcosa di più gentile, poi alza le spalle e lo lascia lì.",
+	},
+	["cls.warrior.victory.w31.fallen.040"] = {
+		"Lottava come chi ha un motivo. Darei molto per sapere quale.",
+		"C'era uno scopo nel suo modo di battersi, più della fame o degli ordini. Quel motivo se l'è portato giù con sé.",
+	},
+	["cls.warrior.victory.w31.fallen.041"] = {
+		"Piano. È finita. Dove sei andato non fa male niente.",
+		"Zitto, ora. Il dolore che avevi resta qui con me.",
+		"Ssst. È tutto finito. Non c'è più niente da combattere.",
+	},
+	["cls.warrior.victory.w31.fallen.042"] = {
+		"posa uno stivale sul nemico caduto, poi ci ripensa.",
+		"pianta un piede sul nemico caduto come un cacciatore in un vecchio dipinto, resta così un momento, poi scende con l'aria vagamente imbarazzata.",
+	},
+	["cls.warrior.victory.w31.fallen.043"] = {
+		"Lo dimenticherò entro la prossima lotta. Forse meritava di meglio.",
+		"Fra qualche giorno sarà uno dei tanti, confuso con gli altri. Un po' mi dispiace.",
+	},
+	["cls.warrior.victory.w31.fallen.044"] = {
+		"lascia cadere un pizzico di polvere sul nemico caduto: una sepoltura in piccolo.",
+		"raccoglie un po' di terriccio e lo sparge su ciò che giace lì, la sepoltura più piccola che si possa dare.",
+	},
+	["cls.warrior.victory.w31.fallen.045"] = {
+		"Qualcuno dovrebbe mettere in ordine qui. Non io, sia chiaro.",
+		"Le pulizie le lascio a chi è pagato per farle.",
+		"Il disordine resta a te. Io sono solo di passaggio.",
+	},
+	["cls.warrior.victory.w31.fallen.046"] = {
+		"Lascia così poco: un segno per terra, un dolore al braccio, una storia che nessuno ha chiesto.",
+		"A cose fatte, un nemico è ben poco. Un graffio, un dolore, un racconto.",
+	},
+	["cls.warrior.victory.w31.fallen.047"] = {
+		"abbraccia il caduto con un lento sguardo, come per annotarlo in un registro.",
+		"osserva il nemico caduto come un contabile legge una colonna, poi annuisce una volta e va oltre.",
+	},
+	["cls.warrior.victory.w31.fallen.048"] = {
+		"Va' pure. Non devi più combattere.",
+		"Più niente da difendere, più niente da cacciare. Va' tranquillo.",
+	},
+	["cls.warrior.victory.w31.kit.001"] = {
+		"fa scorrere il pollice lungo il filo, non di traverso, e si ferma su una tacca che prima non c'era.",
+		"trova a tatto una tacca nuova e ci preme dentro l'unghia del pollice.",
+	},
+	["cls.warrior.victory.w31.kit.002"] = {
+		"Una tacca abbastanza profonda da far presa sull'unghia. La cote la toglie; più fonda di così è lavoro da fabbro.",
+		"Fa presa sull'unghia. Lavoro da cote, non da fabbro. Bene.",
+	},
+	["cls.warrior.victory.w31.kit.003"] = {
+		"gira lentamente l'arma, chinandosi sul manico in cerca della crepa sottile che teme sempre.",
+		"bussa due volte sul manico con una nocca e ascolta, come un bottaio ascolta una botte.",
+		"flette appena il manico sul ginocchio, in cerca di un cedimento che non va.",
+	},
+	["cls.warrior.victory.w31.kit.004"] = {
+		"La testa dell'arma non balla. Bene. Qualcosa è andato per il verso giusto.",
+		"Nessun gioco nella testa dell'arma. Chiunque l'abbia montata, gli devo una parola gentile.",
+	},
+	["cls.warrior.victory.w31.kit.005"] = {
+		"tiene l'arma in equilibrio su due dita all'altezza della guardia, per sentire se la lotta ne ha spostato il peso.",
+		"posa l'arma sul palmo aperto e aspetta di vedere dove si assesta.",
+	},
+	["cls.warrior.victory.w31.kit.006"] = {
+		"In mano sta storta. Non di molto. Abbastanza da mancare di altrettanto la prossima volta, se la lascio così.",
+		"L'equilibrio si è spostato di un dito. Lo sento anche se non lo vedo.",
+		"Nell'arma si è spostato qualcosa. La mano lo sa prima dell'occhio.",
+	},
+	["cls.warrior.victory.w31.kit.007"] = {
+		"dà al pomolo un quarto di giro deciso, per vedere se si è allentato nella lotta.",
+		"muove la guardia tra pollice e indice, e grugnisce quando non si sposta.",
+	},
+	["cls.warrior.victory.w31.kit.008"] = {
+		"La cinghia si è tagliata di netto. Un nodo la terrà finché un conciatore non la vedrà e riderà di me.",
+		"Cinghia spezzata. La lego. Verrà brutta, e terrà: lo stile del guerriero in tutto e per tutto.",
+		"Strappata. Annodata. Brutta. Basta per camminarci.",
+	},
+	["cls.warrior.victory.w31.kit.009"] = {
+		"pesca un pezzo di cordino da una borsa e lega la cinghia strappata alla fibbia, stringendo il nodo coi denti.",
+		"lega una cinghia recisa con un cordino: nodo rapido, brutto, collaudato.",
+	},
+	["cls.warrior.victory.w31.kit.010"] = {
+		"Manca un rivetto sullo spallaccio. Gli altri lo reggeranno, ma brontoleranno.",
+		"Ho perso un rivetto là dietro. Non lo troverò, e passerò lo stesso un minuto a cercarlo.",
+	},
+	["cls.warrior.victory.w31.kit.011"] = {
+		"si accovaccia a raccogliere un piccolo rivetto lucente dalla polvere, lo studia e se lo intasca come una moneta.",
+		"tasta il terreno della lotta, in cerca di qualcosa di piccolo caduto.",
+	},
+	["cls.warrior.victory.w31.kit.012"] = {
+		"C'è un'ammaccatura nel pettorale che preme su una costola. Andrà raddrizzata a martellate, e un pochino anch'io.",
+		"Un'ammaccatura nel pettorale mi punge ogni volta che mi giro.",
+	},
+	["cls.warrior.victory.w31.kit.013"] = {
+		"Il fabbro fischierà, a vedere questa. Quel fischio lungo e lento che vuol dire monete.",
+		"Chissà dove, un fabbro si è appena sentito un po' più ricco e non sa perché.",
+	},
+	["cls.warrior.victory.w31.kit.014"] = {
+		"rimette dritto il colletto dell'armatura, che la lotta aveva fatto girare.",
+		"si scrolla e si torce finché l'armatura non torna a stare in squadra sul corpo.",
+	},
+	["cls.warrior.victory.w31.kit.015"] = {
+		"L'imbottitura è fradicia. Puzzerò di questa lotta fino al prossimo bucato.",
+		"La trapuntatura sotto il ferro è bagnata da parte a parte, e resterà così finché non potrò togliermela.",
+	},
+	["cls.warrior.victory.w31.kit.016"] = {
+		"Rotto il laccio dello stivale. Ma certo: il pezzo che costava meno.",
+		"Laccio dello stivale spezzato. Ogni lotta riscuote una tassa, e questa ha scelto la cosa più economica che ho.",
+	},
+	["cls.warrior.victory.w31.kit.017"] = {
+		"s'inginocchia a riannodare un laccio rotto, e lascia lo stivale allacciato un occhiello più corto.",
+		"riannoda il laccio rotto con un nodo tozzo e batte il piede per provarlo.",
+	},
+	["cls.warrior.victory.w31.kit.018"] = {
+		"La borsa alla cintura si è aperta. Metà delle mie cosette sono rimaste nella lotta, e intendo ritrovarle tutte.",
+		"La borsa alla cintura si è svuotata da sola, nel frattempo. Generosa.",
+	},
+	["cls.warrior.victory.w31.kit.019"] = {
+		"fa il giro del posto raccogliendo le cosette cadute: un ardiglione, una moneta, un pezzetto di cote.",
+		"raccoglie le cianfrusaglie cadute nella lotta e le conta dentro una borsa.",
+	},
+	["cls.warrior.victory.w31.kit.020"] = {
+		"Un colpetto contro una pietra e si ascolta. Nota pulita, arma sana. Nota sorda, lunga chiacchierata col fabbro.",
+		"Battuta piano, suona ancora giusta. È il suono che volevo sentire.",
+	},
+	["cls.warrior.victory.w31.kit.021"] = {
+		"Hai tenuto, e senza una crepa. Bel lavoro, vecchio ferro.",
+		"Ancora interi, tutti e due. Questa sì che è una società.",
+		"Né una crepa né un gioco. Alla prossima sosta ti curo come si deve.",
+	},
+	["cls.warrior.victory.w31.kit.022"] = {
+		"L'arma pesa quanto pesava all'inizio. Il braccio non è d'accordo, ma il braccio mente.",
+		"Un manico non ingrassa in una lotta. Eppure questo pare più pesante.",
+	},
+	["cls.warrior.victory.w31.kit.023"] = {
+		"studia una serie di graffi paralleli tracciati sull'armatura, e da quelli conta gli artigli.",
+		"ripercorre col dito i segni degli artigli sull'armatura, solco per solco.",
+	},
+	["cls.warrior.victory.w31.kit.024"] = {
+		"Bruciacchiata, inzuppata o presa a sassate, secondo i casi. La mia armatura ha una vita più piena di tanti.",
+		"Quella cosa ha segnato l'armatura. Lo strofino via e non lo dico a nessuno.",
+	},
+	["cls.warrior.victory.w31.kit.025"] = {
+		"raschia dall'armatura qualcosa di grigio e appiccicoso col dorso di un coltello, il viso serrato contro l'odore.",
+		"si toglie dai guanti la polvere di tomba, con un disgusto lento e accurato.",
+	},
+	["cls.warrior.victory.w31.kit.026"] = {
+		"Mi ha sanguinato olio su tutti gli stivali. Le macchine sono maleducate anche da sconfitte.",
+		"Grasso d'ingranaggi su tutto quello che ho. Luccicherò per giorni.",
+	},
+	["cls.warrior.victory.w31.kit.027"] = {
+		"Si è aperta una cucitura sotto il braccio. Non è colpa dell'armatura: le ho chiesto di allungarsi più di quanto l'avessero cucita.",
+		"Cucitura aperta sotto l'ascella. Ho allungato troppo, e l'armatura l'ha detto.",
+	},
+	["cls.warrior.victory.w31.kit.028"] = {
+		"Un dito del guanto si è piegato dalla parte sbagliata, e non so se il dito dentro sia d'accordo.",
+		"Il pollice del guanto è squarciato. Il mio pollice sta bene. Lo scambio mi va.",
+	},
+	["cls.warrior.victory.w31.kit.029"] = {
+		"allenta un bracciale per guardare la pelle sotto, poi lo riallaccia senza commenti.",
+		"solleva il bordo di un parabraccio, sbircia sotto e lo riallaccia.",
+	},
+	["cls.warrior.victory.w31.kit.030"] = {
+		"Odoro come una forgia finita in una rissa. Non è lontano dal vero.",
+		"Cuoio, olio, ferro e lotta. Come profumo, nessuno lo comprerebbe.",
+	},
+	["cls.warrior.victory.w31.kit.031"] = {
+		"controlla che l'arma scorra libera nel passante, poi riprende il cammino.",
+		"prosegue con una mano posata sull'arma al fianco, come un viandante tiene la mano sulla borsa.",
+	},
+	["cls.warrior.victory.w31.kit.032"] = {
+		"Filo sano, cinghie strette, stivali allacciati. L'equipaggiamento è pronto. Io lo raggiungo.",
+		"L'attrezzatura è pronta a partire. Chi la indossa la seguirà tra poco.",
+		"Affibbiato, annodato, allacciato. Adesso tocca alle gambe.",
+	},
+	["cls.warrior.victory.w31.kit.033"] = {
+		"Graffi nuovi sul manico. Ancora qualche lotta e non saprò più quale li ha fatti.",
+		"Segni freschi nel legno. L'arma tiene un diario; io non so leggerlo.",
+	},
+	["cls.warrior.victory.w31.kit.034"] = {
+		"si toglie una scheggia dal palmo e un'altra dall'impugnatura, senza sapere quale delle due sia più fastidiosa.",
+		"toglie una scheggia dall'impugnatura con due unghie e la butta via.",
+	},
+	["cls.warrior.victory.w31.kit.035"] = {
+		"dà alla tacca peggiore sette passate lente di cote, non una di più.",
+		"ritocca una tacca con qualche passata di cote, rimandando il lavoro vero a quando avrà un fuoco e un posto a sedere.",
+	},
+	["cls.warrior.victory.w31.kit.036"] = {
+		"si sfila un guanto, ne scuote fuori il terriccio e ci rinfila le dita con la cura di chi infila un ago.",
+		"capovolge un guanto, lo batte contro un ginocchio e se lo rimette.",
+	},
+	["cls.warrior.victory.w31.kit.037"] = {
+		"Il ferro ha tenuto, il cuoio ha tenuto, i nodi hanno tenuto. Non ho nulla da rimproverare a nessuno di loro.",
+		"Ogni fibbia ha fatto il suo dovere. Di nessuno si può dire di meglio.",
+	},
+	["cls.warrior.victory.w31.kit.038"] = {
+		"piega ogni giunto delle piastre del braccio fino in fondo, in ascolto dello stridio che vuol dire una lamina storta.",
+		"flette il gomito corazzato finché le piastre non scorrono di nuovo lisce.",
+	},
+	["cls.warrior.victory.w31.kit.039"] = {
+		"Le piastre mi hanno pizzicato la pelle all'interno del gomito a ogni colpo. Ne avrò una bella fila di segni.",
+		"Le piastre mordono il gomito a ogni lotta. Prezzo piccolo, ma sempre un prezzo.",
+	},
+	["cls.warrior.victory.w31.kit.040"] = {
+		"Qualcosa sferraglia quando mi muovo. O è l'armatura o sono io, e preferirei che fosse l'armatura.",
+		"Un tintinnio nuovo nell'equipaggiamento. Lo stanerò alla prossima sosta.",
+	},
+	["cls.warrior.victory.w31.kit.041"] = {
+		"prova a riappendere l'arma al suo passante, trova il cuoio strappato, e per ora la porta in mano.",
+		"scopre strappato il passante dell'arma, e si rassegna a tenerla in pugno.",
+	},
+	["cls.warrior.victory.w31.kit.042"] = {
+		"Quel che è bagnato sull'armatura, se lo lascio lì, alla prossima sosta è ruggine.",
+		"La ruggine non ha mai fretta. Aspetta solo che io me ne scordi.",
+	},
+	["cls.warrior.victory.w31.kit.043"] = {
+		"Avevo lasciato quella cinghia un buco troppo larga quando ho indossato l'armatura. La lotta se n'è accorta prima di me.",
+		"Cinghia lenta. Colpa mia: ho fatto in fretta a vestirmi.",
+	},
+	["cls.warrior.victory.w31.kit.044"] = {
+		"appoggia l'arma alla prima cosa solida a portata, poi, con cautela, ci si appoggia anche {g:lui|lei}.",
+		"posa l'arma con più cura di quanta ne metta nel sedersi.",
+	},
+	["cls.warrior.victory.w31.kit.045"] = {
+		"Probabilmente l'arma mi sopravvivrà. Un giorno un'altra mano troverà queste tacche e si farà delle domande.",
+		"Il ferro dura più delle braccia. Lo tengo solo in prestito.",
+	},
+	["cls.warrior.victory.w31.kit.046"] = {
+		"La suola dello stivale ha cominciato a parlare. Sbatacchia a ogni passo, come se volesse raccontare la lotta a tutti.",
+		"La suola si sta staccando. Andrò per la strada sbattendo come un'anatra.",
+	},
+	["cls.warrior.victory.w31.kit.047"] = {
+		"Quello che uso per attirare i nemici, arco, fucile o ascia da lancio, è uscito dalla lotta senza crepe.",
+		"L'arma da tiro è ancora intera. Bene. Mi servirà per cominciare la prossima.",
+	},
+	["cls.warrior.victory.w31.kit.048"] = {
+		"Con un'arma per mano, dopo c'è il doppio da riparare. Questa parte non la dice nessuno.",
+		"Due armi, due serie di tacche. Che pretese, tutte e due.",
+	},
+	["cls.warrior.victory.w31.kit.049"] = {
+		"Ferma, fibbia. Ferma. Ecco.",
+		"Adesso comincia la lotta vera: io contro questa fibbia.",
+	},
+	["cls.warrior.victory.w31.kit.050"] = {
+		"Fammi cercare le crepe, prima di fidarmi di te per la prossima.",
+		"Aspetta. Prima ti controllo, poi mi muovo.",
+	},
+	["cls.warrior.victory.w31.kit.051"] = {
+		"Riparazioni. La parola che ogni guerriero impara prima di \"vittoria\".",
+		"Ecco che se ne va la borsa, un'ammaccatura dopo l'altra.",
+	},
+	["cls.warrior.victory.w31.kit.052"] = {
+		"Mh. Questa ammaccatura è nuova. E quella. Quell'altra dico che c'era già.",
+		"Ammaccature fresche. Gli darò un nome più tardi, quando avrò pazienza.",
+	},
+	["cls.warrior.victory.w31.kit.053"] = {
+		"Chi ha fatto questa impugnatura conosceva il mestiere. Non è scivolata una volta.",
+		"Buona impugnatura. In mano non si è mai mossa. Penserò bene di chi l'ha fatta.",
+	},
+	["cls.warrior.victory.w31.kit.054"] = {
+		"Metà della roba è storta e l'altra metà manca. Una vittoria come si deve, allora.",
+		"Tutto quello che indosso ha bisogno di un punto, di una cinghia o di un fabbro.",
+	},
+	["cls.warrior.victory.w31.quarry.001"] = {
+		"Senza rancore. Tu mi avresti mangiato, dopotutto.",
+		"Mi dispiace, davvero. Però a mordere hai cominciato tu.",
+		"Mi avresti fatto a pezzi per cena. Siamo pari, allora: stai buono.",
+	},
+	["cls.warrior.victory.w31.quarry.002"] = {
+		"Tienila, la tua arma. L'hai usata abbastanza bene da meritartela.",
+		"Il tuo acciaio non lo prendo. È tuo: te lo sei guadagnato combattendo.",
+	},
+	["cls.warrior.victory.w31.quarry.003"] = {
+		"Chi ti ha addestrato ti deve un rimborso.",
+		"Qualcuno ti ha insegnato a tenere quell'arma, e dovrebbe vergognarsene.",
+		"Tenevi quell'arma come se ti dovesse dei soldi. Male, intendo.",
+	},
+	["cls.warrior.victory.w31.quarry.004"] = {
+		"Hai fatto tanta strada per perdere. Vattene da dove vieni, se ci riesci.",
+		"Tutta quella minaccia, e ti spegni come sego da quattro soldi.",
+		"Chi ti ha evocato ha sprecato la fatica.",
+	},
+	["cls.warrior.victory.w31.quarry.005"] = {
+		"sputa sul punto dove il demone è caduto, e si volta.",
+		"pesta col tallone il punto in cui il demone è crollato, come per soffocare le ultime braci di un fuoco.",
+	},
+	["cls.warrior.victory.w31.quarry.006"] = {
+		"Niente faccia da leggere, niente occhi. L'ho combattuto a orecchio.",
+		"Non ho mai capito dove stesse guardando. Difficile rispettare un nemico senza un davanti, ma ci riesco.",
+	},
+	["cls.warrior.victory.w31.quarry.007"] = {
+		"Non mi inchino a un mucchio. Nemmeno a uno che si è battuto bene.",
+		"Ridiventa parte del mondo, allora. E restaci.",
+		"Calmati. Quel che ti ha smosso ha perso interesse.",
+	},
+	["cls.warrior.victory.w31.quarry.008"] = {
+		"Tutta la lotta a guardare in su. Ora mi fa male il collo, più di tutto.",
+		"Ha combattuto da qualche parte sopra la mia testa. Ora è ai miei piedi, e occupa ancora tutta la vista.",
+	},
+	["cls.warrior.victory.w31.quarry.009"] = {
+		"Giù come una quercia. Anzi, una quercia sarebbe caduta prima.",
+		"Ci hai messo un bel po' a cadere, eh? Potevo sedermi ad aspettare.",
+		"Per raccontare questa come si deve mi servirà una scala.",
+	},
+	["cls.warrior.victory.w31.quarry.010"] = {
+		"Anche un drago piccolo lotta come se gli fosse dovuto il mondo.",
+		"Grande o piccolo che fosse, mi guardava dall'alto in basso. Almeno su questo si sbagliava.",
+	},
+	["cls.warrior.victory.w31.quarry.011"] = {
+		"Un drago, ed è a terra. Questa non c'è bisogno di abbellirla.",
+		"Scaglie e livore fino all'ultimo. Questa storia non ha bisogno di fronzoli.",
+		"Sangue di drago o no, se n'è andato come tutto il resto.",
+	},
+	["cls.warrior.victory.w31.quarry.012"] = {
+		"Niente da odiare. Solo il lavoro storto di qualche meccanico.",
+		"Con lui non ce l'ho. Ce l'ho con chi l'ha caricato e l'ha lasciato andare.",
+	},
+	["cls.warrior.victory.w31.quarry.013"] = {
+		"Rispetto per chi l'ha costruito. Per l'aggeggio, nessuno.",
+		"Bel lavoro, davvero. Peccato che fosse puntato contro di me.",
+		"A qualcuno mancherà, questo marchingegno. A me no.",
+	},
+	["cls.warrior.victory.w31.quarry.014"] = {
+		"Quello aveva una fama. La sentivo in ogni colpo.",
+		"Certi nemici sono solo nemici. Quello era un muro da smontare pietra su pietra.",
+	},
+	["cls.warrior.victory.w31.quarry.015"] = {
+		"Grosso, cattivo e a terra. Qualcuno se lo segni.",
+		"Era quello di cui tutti mettono in guardia. Bene. Adesso potranno avvertire di qualcos'altro.",
+		"Vorranno le prove. Che vengano a guardare.",
+	},
+	["cls.warrior.victory.w31.quarry.016"] = {
+		"Di quello avevo paura. Questa parte la tengo per me.",
+		"Nessuno deve sapere quanto è sembrato vicino. È a terra. Che la storia sia questa.",
+		"Ora le mani sono ferme. All'inizio no, e la cosa resta tra me e loro.",
+	},
+	["cls.warrior.victory.w31.quarry.017"] = {
+		"A chi l'ha tirato su così grosso, avrei un paio di cose da dire.",
+		"Grosso come un torrione. Ed è caduto come un torrione: piano, e poi tutto insieme.",
+	},
+	["cls.warrior.victory.w31.quarry.018"] = {
+		"Era più bravo di me. Io ho resistito di più. Non sono la stessa cosa.",
+		"Più forte, più veloce, più sicuro. E adesso è a terra, perché niente di tutto questo equivale alla testardaggine.",
+	},
+	["cls.warrior.victory.w31.quarry.019"] = {
+		"Eri di un'altra categoria. Peccato che non sia bastato.",
+		"A rigor di logica doveva finire al contrario. Per mia fortuna, la logica non combatte.",
+		"Più addestrato, meglio armato, e battuto. Giornata strana, per te.",
+	},
+	["cls.warrior.victory.w31.quarry.020"] = {
+		"Fuori dalla mia portata, e l'ho sfiancato. Tienilo a mente. Servirà.",
+		"Colpiva più forte di quanto sia giusto. Ricorderò come ho retto sotto quei colpi, non quanto facevano male.",
+	},
+	["cls.warrior.victory.w31.quarry.021"] = {
+		"Più in alto di me, eh? Non da lì sotto.",
+		"Mi superavi in tutto tranne che in una cosa. Ed era quella che contava.",
+		"Guarda un po' chi alza gli occhi, adesso.",
+	},
+	["cls.warrior.victory.w31.quarry.022"] = {
+		"Ha quasi vinto. Per questo lo stimerò di più.",
+		"Un nemico che quasi ti finisce merita di essere ricordato. Questo lo ricorderò.",
+	},
+	["cls.warrior.victory.w31.quarry.023"] = {
+		"Me ne hai tolto abbastanza da riempire un fosso. Non è bastato.",
+		"Mi hai consumato fino all'ultimo, eppure quello steso lì sei tu.",
+	},
+	["cls.warrior.victory.w31.quarry.024"] = {
+		"{target}. Questo nome lo ricorderò.",
+		"Riposa in pace, {target}. Mi hai dato uno scontro come si deve.",
+		"Il nome {target} me lo porterò dietro per un po'. Te lo sei meritato.",
+	},
+	["cls.warrior.victory.w31.quarry.025"] = {
+		"{target}. Almeno, lo era.",
+		"Quindi quello era {target}. Più grosso di nome che di fatto.",
+	},
+	["cls.warrior.victory.w31.quarry.026"] = {
+		"E questo sarebbe {target}? Che delusione.",
+		"Mi aspettavo di più, da uno chiamato {target}.",
+	},
+	["cls.warrior.victory.w31.quarry.027"] = {
+		"Ogni palmo me l'ha fatto guadagnare. Non fingerò il contrario, nemmeno in silenzio.",
+		"Quello si è meritato lo scontro che ha avuto. Non tutti se lo meritano.",
+		"Duro fino in fondo. Ne penserò bene, ed è più di quanto conceda alla maggior parte.",
+	},
+	["cls.warrior.victory.w31.quarry.028"] = {
+		"Hai combattuto bene. Qualcuno dovrebbe dirlo, e tocca a me.",
+		"Ben combattuto, qualunque cosa fossi. E lo dico sul serio.",
+		"Combattuto duramente. Riposa sapendolo.",
+	},
+	["cls.warrior.victory.w31.quarry.029"] = {
+		"rivolge al nemico caduto un breve cenno, come tra pari.",
+		"resta dove il nemico è caduto, la punta dell'arma rivolta a terra, e gli concede un cenno breve e fermo.",
+		"volge a terra la punta dell'arma davanti al nemico caduto: una piccola cortesia riservata a chi ha lottato sul serio.",
+	},
+	["cls.warrior.victory.w31.quarry.030"] = {
+		"L'hai cominciata tu. Potevi almeno finirla come si deve.",
+		"Hai scelto la lite, hai perso la lite. Storia breve, raccontata male.",
+	},
+	["cls.warrior.victory.w31.quarry.031"] = {
+		"Colpi bassi e un trucco sporco. Non ti hanno salvato, vero?",
+		"Sempre a puntare alle ginocchia. Combattere pulito ti avrebbe servito meglio.",
+		"Sporco fino alla fine. E non ti è servito a niente.",
+	},
+	["cls.warrior.victory.w31.quarry.032"] = {
+		"Non aveva più motivi per lottare, e lottava. Conosco quel tipo.",
+		"Oltre ogni buon senso, ha continuato a venirmi addosso. Mi piace pensare che farei lo stesso.",
+		"Niente più giudizio, solo testardaggine. Mentirei se dicessi che non l'ho ammirato.",
+	},
+	["cls.warrior.victory.w31.quarry.033"] = {
+		"Andato, in un modo o nell'altro. Comunque sia, non è più un problema mio.",
+		"Morto o scappato, non è più affare mio. Non vado per il sottile.",
+		"Caduto, scappato o finito da qualcun altro. La lotta è chiusa, ed è quel che m'importa.",
+	},
+	["cls.warrior.victory.w31.quarry.034"] = {
+		"Verso la fine ha esitato, una volta sola. La lotta è stata tutta lì.",
+		"L'altro lo capisce sempre un attimo prima di te. L'ho visto capirlo.",
+	},
+	["cls.warrior.victory.w31.quarry.035"] = {
+		"Valeva ogni livido. Non lo dico spesso.",
+		"Questa sì che era una lotta. Da me non sentirai lamentele.",
+		"Un buon nemico. Non ne troverò molti così.",
+	},
+	["cls.warrior.victory.w31.quarry.036"] = {
+		"Non valevi la fatica. Te l'ho dedicata comunque. Abitudine.",
+		"Trucchi da poco e una fine da poco. Li hai scelti tu, tutti e due.",
+	},
+	["cls.warrior.victory.w31.quarry.037"] = {
+		"passa oltre il nemico caduto senza abbassare lo sguardo.",
+		"lancia al nemico caduto un'occhiata, poi un'alzata di spalle, e torna alle sue faccende.",
+	},
+	["cls.warrior.victory.w31.quarry.038"] = {
+		"Ha trovato ogni falla nella mia guardia. Le chiuderò, grazie a lui.",
+		"Ogni apertura che lasciavo, l'ha tentata. Un buon maestro, a modo suo, e non lo saprà mai.",
+	},
+	["cls.warrior.victory.w31.quarry.039"] = {
+		"Senza offesa. Be', un po' di offesa sì.",
+		"Niente di personale. D'accordo, verso la fine un pochino sì.",
+	},
+	["cls.warrior.victory.w31.quarry.040"] = {
+		"Saldato. Mi dovevi qualcosa per il disturbo.",
+		"Consideriamolo chiuso. Il guaio l'hai portato tu, io te l'ho restituito.",
+		"Debito estinto. Gli interessi tienili pure.",
+	},
+	["cls.warrior.victory.w31.quarry.041"] = {
+		"Andrai bene per un racconto. Breve, ma onesto.",
+		"Questa la racconterò dritta. Hai combattuto troppo bene per aver bisogno di bugie.",
+		"Una bella storia da raccontare. Ci lascerò fuori le vanterie.",
+	},
+	["cls.warrior.victory.w31.quarry.042"] = {
+		"Mi ha preso per la parte facile della giornata. Si sbagliava.",
+		"Mi ha squadrato e ha pensato di farcela. Anch'io, al suo posto, ci avrei creduto.",
+	},
+	["cls.warrior.victory.w31.quarry.043"] = {
+		"Un consiglio per la prossima vita: prenditela con qualcuno più piccolo.",
+		"Se ti capita un'altra occasione, comincia con qualcuno più tenero di me.",
+		"La prossima volta guarda bene, prima di attaccare briga.",
+	},
+	["cls.warrior.victory.w31.quarry.044"] = {
+		"Uno in più sulla lista di quelli che volevano spezzarmi.",
+		"Voleva spezzarmi. Anche tutti gli altri su quella lista, e la lista continua ad allungarsi.",
+	},
+	["cls.warrior.victory.w31.quarry.045"] = {
+		"aggira il caduto come una cassa lasciata davanti a una porta.",
+		"gira al largo dal nemico caduto senza degnarlo di un'occhiata, come si passa accanto ai bagagli di uno sconosciuto.",
+	},
+	["cls.warrior.victory.w31.quarry.046"] = {
+		"Niente trucchi, niente fughe. È venuto dritto, e per questo mi piaceva.",
+		"Non ha mai provato a svignarsela. Qualunque altra cosa fosse, codardo non era.",
+	},
+	["cls.warrior.victory.w31.quarry.047"] = {
+		"sbuffa verso il nemico caduto, breve e sprezzante.",
+		"rivolge al nemico caduto uno sguardo lungo e piatto, quello che si riserva a chi bara alle carte.",
+	},
+	["cls.warrior.victory.w31.quarry.048"] = {
+		"A metà ho capito il suo ritmo. Da lì è stata questione di pazienza.",
+		"Ogni nemico ha un suo tempo. Questo era rapido, poi lento, poi rapido. L'ho preso su un lento.",
+	},
+	["cls.warrior.victory.w31.quarry.049"] = {
+		"Per favore, resta giù. Non ho voglia di ridiscuterne.",
+		"Non alzarti. Lo dico con gentilezza; lo dico con fermezza.",
+		"Giù, e resta giù. Per ora te lo chiedo con le buone.",
+	},
+	["cls.warrior.victory.w31.quarry.050"] = {
+		"Scontro leale. Grazie almeno di questo.",
+		"Mi hai affrontato a viso aperto. Non tutti lo fanno. Ti ringrazio, stranamente.",
+		"Pulito e duro. Lo preferisco a una vittoria a buon mercato.",
+	},
+	["cls.warrior.victory.w31.quarry.051"] = {
+		"Meglio battere uno duro che tre molli. Questo era duro.",
+		"Datemi un nemico che fa resistenza. Questo l'ha fatta fino in fondo, e mi ha fatto bene.",
+		"I nemici molli non insegnano niente. Quello era una lezione intera.",
+	},
+	["cls.warrior.victory.w31.quarry.052"] = {
+		"Tutto quel baccano, e per cosa?",
+		"Quanti strilli. Potevi mettere quella voce nella lotta.",
+	},
+	["cls.warrior.victory.w31.quarry.053"] = {
+		"si batte una volta il pugno sul petto, di fronte al nemico caduto.",
+		"si pone davanti al nemico caduto e si colpisce il petto una volta col pugno chiuso: un riconoscimento da combattente, niente di più.",
+	},
+	["cls.warrior.victory.w31.quarry.054"] = {
+		"Qualcuno segni questo punto. Qui è caduto un vero combattente.",
+		"Ricordate questo posto. Non per me: per ciò che ho dovuto battere per starci in piedi.",
+		"Che si sappia: quello ha lottato da campione.",
+	},
+	["cls.warrior.victory.w31.quarry.055"] = {
+		"Un rancore in meno a piede libero.",
+		"Un pericolo in meno per il prossimo viandante che passa di qui.",
+	},
+	["cls.warrior.victory.w31.quarry.056"] = {
+		"Colpivi come se ci credessi. Questo te lo riconosco.",
+		"Onore al merito: picchiavi come se ti pagassero.",
+		"Avevi la mano pesante. Il braccio mi parlerà di te per un po'.",
+	},
+	["cls.warrior.victory.w31.quarry.057"] = {
+		"Chiunque l'abbia cominciata, io l'ho finita. È l'ordine che preferisco.",
+		"Chi l'abbia cominciata conta poco, ormai. A chiuderla ci ho pensato io.",
+	},
+	["cls.warrior.victory.w31.quarry.058"] = {
+		"Mia o no, la conto.",
+		"Non so di chi fosse il colpo che l'ha chiuso. Io lo segno sul mio conto.",
+		"Di chi era l'ultimo colpo? Non importa. È finita.",
+	},
+	["cls.warrior.victory.w31.quarry.059"] = {
+		"Lottava sporco, e io più sporco ancora. Nessuno la metterà per iscritto.",
+		"Nessuna grazia, da nessuna parte. Solo due testardi, e uno dei due è steso.",
+	},
+	["cls.warrior.victory.w31.quarry.060"] = {
+		"Un segno per ricordarlo me l'ha lasciato. Giusto. Io gliene ho lasciati molti altri.",
+		"Mi hai dato una cicatrice per il disturbo. Io ti ho dato il resto del contratto.",
+		"Una cicatrice per ricordarti. Non che te l'avessi chiesta.",
+	},
+	["cls.warrior.victory.w31.quarry.061"] = {
+		"Di' ai tuoi superiori di mandare qualcuno di meglio.",
+		"Se quello era il tuo meglio, compiango il tuo peggio.",
+		"Va' a dire a chi ti ha fatto di impegnarsi di più.",
+	},
+	["cls.warrior.victory.w31.rival.001"] = {
+		"Altrove un altro guerriero ha appena vinto uno scontro così, più in fretta. Spero che gli faccia più male.",
+		"Qualche guerriero là fuori l'ha fatto più pulito. Pazienza. Che zoppichi lui, per questo.",
+		"Qualcuno, chissà dove, è stato più veloce. Che si tenga i dolori.",
+	},
+	["cls.warrior.victory.w31.rival.002"] = {
+		"Questo mestiere non conosce applausi. Il massimo è il cenno di un altro guerriero, e qui non c'è nessuno a farlo.",
+		"Niente ovazioni, nel mestiere delle armi. Solo un cenno da chi combatte. Qui nessuno, quindi ne faccio a meno.",
+		"Niente applausi in questo mestiere. Solo un cenno, e qui non c'è nessuno.",
+	},
+	["cls.warrior.victory.w31.rival.003"] = {
+		"Non c'è nessun altro a dirlo, quindi: lavoro discreto. Non ottimo. Discreto.",
+		"Voto onesto, per quello. Sono {g:un giudice severo|una giudice severa}, e non ce ne sono altri.",
+	},
+	["cls.warrior.victory.w31.rival.004"] = {
+		"I migliori combattenti che ho visto l'avrebbero fatto con metà dei passi. Ho smesso di invidiarli e ho cominciato a copiarli.",
+		"Qualcuno più bravo avrebbe fatto meno passi. Glieli ruberò.",
+	},
+	["cls.warrior.victory.w31.rival.005"] = {
+		"Combattere senza nessuno alle spalle da difendere è più semplice. Anche più noioso, ma non lo direi a un guaritore.",
+		"Da {g:solo|sola} c'è solo me da tenere in vita. Conti più facili, e più freddi.",
+		"Nessuno da difendere tranne me. Più semplice. Più solitario.",
+	},
+	["cls.warrior.victory.w31.rival.006"] = {
+		"Un mago l'avrebbe chiusa da venti passi. A me sono serviti tutti, ma da vicino.",
+		"Da lontano è lavoro da mago. Da vicino, è il mio. So quale preferirei raccontare in taverna.",
+		"Un mago lo fa da lontano. Io da vicino. Ognuno il suo mestiere.",
+	},
+	["cls.warrior.victory.w31.rival.007"] = {
+		"Un ladro sarebbe già sparito, un cacciatore a grattare le orecchie alla sua bestia. Io resto qui con l'acciaio in mano, come fanno sempre i guerrieri.",
+		"Gli altri mestieri, dopo, hanno qualcosa da fare. Il mio ha lo stare lì.",
+	},
+	["cls.warrior.victory.w31.rival.008"] = {
+		"Tengo in testa un rivale senza volto, un po' più bravo di me. Stavolta il rivale ha perso un passo.",
+		"Il guerriero che inseguo non esiste. Eppure l'ho appena avvicinato.",
+	},
+	["cls.warrior.victory.w31.rival.009"] = {
+		"Qualunque guerriero avesse guardato avrebbe da ridire. E io avrei da ridire su di lui.",
+		"Se un altro combattente avesse visto, avrebbe storto il naso per i piedi. E io per i suoi.",
+		"Qualunque guerriero troverebbe da ridire. Io di più sul suo.",
+	},
+	["cls.warrior.victory.w31.rival.010"] = {
+		"si porta due dita alla fronte verso nessuno in particolare, un'abitudine da combattenti che resta anche da soli.",
+		"fa un piccolo cenno allo spazio vuoto intorno, come se lì ci fosse un compagno d'allenamento a dichiarare il punto.",
+		"saluta con due dita lo spazio vuoto intorno, per abitudine.",
+	},
+	["cls.warrior.victory.w31.rival.011"] = {
+		"La gente dei campi d'allenamento le darebbe un voto basso. Danno voti bassi a tutto. È così che riconosci i guerrieri.",
+		"Qualunque cortile pieno di guerrieri la giudicherebbe duramente. È l'unico modo che conoscono di giudicare.",
+		"I guerrieri giudicano duro. A questa darei una sufficienza stentata.",
+	},
+	["cls.warrior.victory.w31.rival.012"] = {
+		"Nessuno a cui passare il merito, quindi me lo tengo. Per questa volta.",
+		"Tutto il merito, e nessuno con cui dividerlo. Me la caverò.",
+	},
+	["cls.warrior.victory.w31.rival.013"] = {
+		"Ogni guerriero impara la stessa manciata di mosse. Di proprio c'è solo l'ordine in cui ciascuno le mette. Il mio ha retto.",
+		"Le stesse lezioni di ogni combattente, nel mio ordine. Ha funzionato.",
+	},
+	["cls.warrior.victory.w31.rival.014"] = {
+		"Qualunque mercenario dica che l'avrebbe fatto meglio. Che venga a farmelo vedere.",
+		"Qualcuno dirà che avrebbe fatto di meglio. Portatelo qui.",
+	},
+	["cls.warrior.victory.w31.rival.015"] = {
+		"si volta a metà come per scambiare un'occhiata con un compagno, poi ricorda che non c'è nessuno, e alza le spalle.",
+		"guarda di lato cercando la reazione di un compagno e trova solo aria vuota.",
+	},
+	["cls.warrior.victory.w31.rival.016"] = {
+		"Il mestiere non ha gradi che contino. Solo chi è in piedi alla fine, e cosa ha imparato per arrivarci.",
+		"I titoli sono per altri mestieri. Il nostro chiede solo chi si è rialzato.",
+	},
+	["cls.warrior.victory.w31.rival.017"] = {
+		"Nel caso qualcuno tenga il conto tra i guerrieri, segnatemene un'altra.",
+		"Segnatela sulla lavagna dei guerrieri, ovunque sia. Un'altra per me.",
+	},
+	["cls.warrior.victory.w31.rival.018"] = {
+		"Chissà dove, un paladino racconta a tutti che il suo scontro era benedetto. Il mio era solo chiassoso.",
+		"Altri combattenti chiamano giuste le loro vittorie. Io chiamo la mia finita, e dolorante.",
+		"Un paladino la direbbe benedetta. Io la dico rumorosa.",
+	},
+	["cls.warrior.victory.w31.rival.019"] = {
+		"I cacciatori, dopo, hanno una bestia con cui parlare. Io ho l'arma, e non risponde mai.",
+		"Nessun compagno a cui voltarsi. L'arma, almeno, sa ascoltare.",
+	},
+	["cls.warrior.victory.w31.rival.020"] = {
+		"Qualunque combattente degno del nome la chiamerebbe una vittoria leale. È l'unico tribunale a cui rispondo.",
+		"Leale, a misura di guerriero. Nessun'altra misura mi interessa.",
+	},
+	["cls.warrior.victory.w31.rival.021"] = {
+		"Combatto meglio da {g:solo|sola} o in compagnia? Dipende a chi lo chiedo, e lo chiedo sempre e solo a me.",
+		"Meglio da {g:solo|sola}? Meglio con altri? Sosterrò entrambe le cose, discutendo con me, per tutta la strada.",
+		"Meglio da soli o in compagnia? Ne discuto con me, e perdo sempre.",
+	},
+	["cls.warrior.victory.w31.rival.022"] = {
+		"si raddrizza come se un rivale stesse guardando da qualche parte, e apre le spalle per lui.",
+		"alza il mento davanti a un pubblico di nessuno, per orgoglio di mestiere.",
+		"si erge per un rivale che non c'è.",
+	},
+	["cls.warrior.victory.w31.rival.023"] = {
+		"Ogni guerriero che ho visto cadere era più bravo di qualcuno ancora in piedi. Il mestiere non è giusto, solo onesto.",
+		"Combattenti migliori di me hanno perso contro meno. Non lo dimentico, nemmeno quando vinco.",
+		"Gente più brava di me ha perso contro meno. Non lo scordo.",
+	},
+	["cls.warrior.victory.w31.rival.024"] = {
+		"Raccontatelo agli altri guerrieri, eh? Ah. Non c'è nessuno. Lasciamo stare.",
+		"Qualcuno spargerà la voce. Chiunque. No? Lo farò io, a gran voce, più tardi.",
+	},
+	["cls.warrior.victory.w31.rival.025"] = {
+		"Lok'tar ogar. La prima parola si è avverata. La seconda può aspettare.",
+		"Lok'tar. Vittoria, dunque. L'altra metà del grido mi resta in gola, per ora.",
+	},
+	["cls.warrior.victory.w31.rival.026"] = {
+		"si batte due volte il pugno sul petto, come i grunt di Orgrimmar salutano uno scontro vinto.",
+		"si colpisce due volte il petto col pugno: saluto da grunt.",
+	},
+	["cls.warrior.victory.w31.rival.027"] = {
+		"I loa guardano, amico. Spero che lo spettacolo gli sia piaciuto.",
+		"Chissà dove un loa se la ride. Bene. A loro piace quando è un macello.",
+	},
+	["cls.warrior.victory.w31.rival.028"] = {
+		"Cairne chiede ai suoi guerrieri l'onore prima della vittoria. Credo di avergli portato entrambe, più o meno.",
+		"Prima l'onore, poi la vittoria: l'ordine di Cairne. L'ho rispettato.",
+	},
+	["cls.warrior.victory.w31.rival.029"] = {
+		"Vittoria per Sylvanas. E un poco, pochissimo, per me.",
+		"Per la Dama Oscura. Quel che avanza me lo tengo.",
+	},
+	["cls.warrior.victory.w31.rival.030"] = {
+		"batte due volte l'arma contro il guanto, come nelle caserme di Stormwind si segna uno scontro chiuso.",
+		"batte due volte acciaio su acciaio, un'abitudine da fante delle caserme.",
+	},
+	["cls.warrior.victory.w31.rival.031"] = {
+		"Questa è da raccontare ai tavoli di Ironforge. Mi toccherà pagare il giro per farlo.",
+		"Una storia per la taverna, questa. La birra la paga qualcun altro.",
+	},
+	["cls.warrior.victory.w31.rival.032"] = {
+		"I meccanici gnomi dicono che ogni successo è solo un fallimento a cui è finito il tempo. Mi prendo la chiusura anticipata.",
+		"I meccanici di Ironforge vorrebbero un resoconto completo. In breve: ha funzionato, niente è esploso, quasi.",
+		"I meccanici vorrebbero un resoconto. In breve: ha funzionato.",
+	},
+	["cls.warrior.victory.w31.rival.033"] = {
+		"Elune-adore. Piano, come le Sentinelle chiudono un turno di guardia.",
+		"Ishnu-alah. Di nuovo pace, finché dura.",
+	},
+	["cls.warrior.victory.w31.spent.001"] = {
+		"Il tremito aspetta che provi a fare qualcosa di piccolo, tipo togliere un tappo. Allora le mani si ricordano tutto.",
+		"Per combattere andavano bene. Sono i lavoretti di dopo che il tremore rovina.",
+		"Ferme per tutta la lotta, e adesso non riesco a infilare una cinghia nel suo passante.",
+	},
+	["cls.warrior.victory.w31.spent.002"] = {
+		"lascia il laccio a metà e aspetta che le mani smettano di tremare.",
+		"sbaglia due volte un nodo semplice, poi tiene le mani tese e aperte, in attesa che il tremito passi.",
+	},
+	["cls.warrior.victory.w31.spent.003"] = {
+		"Ah. Senti che voce tremolante. Adesso, mica durante. Adesso.",
+		"Un muscolo del polpaccio ha cominciato a saltare. Per tutta la lotta è stato zitto zitto.",
+	},
+	["cls.warrior.victory.w31.spent.004"] = {
+		"Il corpo sapeva quanto ci era andato vicino prima di me. Il tremito è questo: la notizia che arriva in ritardo.",
+		"Le mani scoprono solo adesso quanto ci sono andate vicino.",
+		"Il tremore è il corpo che legge il rapporto che io ho saltato.",
+	},
+	["cls.warrior.victory.w31.spent.005"] = {
+		"si raddrizza a poco a poco dalla posizione larga, con le gambe restie a credere di potersi richiudere.",
+		"riavvicina i piedi, e ci mette più del dovuto.",
+	},
+	["cls.warrior.victory.w31.spent.006"] = {
+		"Qualcosa mi ha preso di lato alla testa. Adesso tutto quello che sento ha dietro un campanellino.",
+		"Le orecchie fischiano. Saprò quanto era forte la botta quando smetteranno.",
+	},
+	["cls.warrior.victory.w31.spent.007"] = {
+		"Orecchie, tornate qui. È finita: potete smettere di starla a sentire.",
+		"Nell'orecchio sinistro c'è un ronzio che prima non c'era. Lo chiamerò ricordino.",
+		"Parla più forte, mondo. Un orecchio è ancora là, nella lotta.",
+	},
+	["cls.warrior.victory.w31.spent.008"] = {
+		"Prima il fischio, poi i miei stivali, poi i piccoli rumori di dovunque mi trovi. Il mondo che torna nell'ordine giusto.",
+		"Il suono torna a pezzi. Prima gli stivali. Il resto quando vuole.",
+	},
+	["cls.warrior.victory.w31.spent.009"] = {
+		"sbatte forte le palpebre, due volte, per togliersi qualcosa da un occhio, e solo allora si guarda intorno davvero.",
+		"si toglie un granello dall'angolo dell'occhio con il dorso del polso.",
+	},
+	["cls.warrior.victory.w31.spent.010"] = {
+		"Mi è scappato un morso alla guancia, là in mezzo. Fra tutte le ferite, proprio questa.",
+		"Morso alla lingua, e me lo sono dato io. Il nemico non arrivava così vicino.",
+	},
+	["cls.warrior.victory.w31.spent.011"] = {
+		"Caviglie, ginocchia, fianchi, schiena, collo. Risalgo la lista come un furiere, e rispondono tutti presente.",
+		"Appello, dai piedi in su. Nessun assente. Qualche ritardatario.",
+	},
+	["cls.warrior.victory.w31.spent.012"] = {
+		"piega la testa da un lato finché nel collo qualcosa non fa uno scatto sordo, poi dall'altro.",
+		"ruota piano il collo, in ascolto dell'unica giuntura che protesta sempre.",
+		"allunga il collo a destra e a sinistra, per vedere fin dove arriva.",
+	},
+	["cls.warrior.victory.w31.spent.013"] = {
+		"Adesso ogni vecchia ferita ha qualcosa da dire, dopo una lotta. Quella sul fianco è sempre la più chiacchierona.",
+		"Anni di mestiere, e le vecchie cicatrici contano le nuove.",
+	},
+	["cls.warrior.victory.w31.spent.014"] = {
+		"Un tempo dopo una lotta saltavo su. Adesso mi dispiego a rate, come un tavolino da campo.",
+		"Combattere va bene. È raddrizzarmi, dopo, che negli anni s'è fatto difficile.",
+		"In piedi, in tre movimenti. Una volta ne bastava uno.",
+	},
+	["cls.warrior.victory.w31.spent.015"] = {
+		"Nella lotta ho l'età che serve alla lotta. Dopo, la mia età vera mi raggiunge e mi si siede accanto.",
+		"La lotta non ha età. Il minuto dopo, sì.",
+	},
+	["cls.warrior.victory.w31.spent.016"] = {
+		"si preme un pugno sulle reni e ci si appoggia contro, come fanno i vecchi soldati.",
+		"affonda due nocche alla base della schiena, paziente con un vecchio dolore.",
+	},
+	["cls.warrior.victory.w31.spent.017"] = {
+		"Un taglio fresco sull'avambraccio. Tra un mese sarà una riga pallida, e non ricorderò quale lotta me l'ha dato.",
+		"Questo lascerà il segno. Si capisce da come brucia.",
+	},
+	["cls.warrior.victory.w31.spent.018"] = {
+		"Una nuova per la collezione. Non il mio lavoro migliore, ma promette bene.",
+		"Un taglio sulle nocche. Quelli non fanno mai una figura eroica, comunque li racconti.",
+		"Ecco una cicatrice in arrivo. Bruttina. Me la tengo.",
+	},
+	["cls.warrior.victory.w31.spent.019"] = {
+		"Strano come le vecchie cicatrici prudano dopo una lotta dura, come se volessero sapere com'è andata.",
+		"Dopo, ogni cicatrice che ho si sveglia e prude. Gelosia, forse.",
+	},
+	["cls.warrior.victory.w31.spent.020"] = {
+		"abbassa lo sguardo su una mano ancora piegata sulla forma dell'impugnatura, anche se l'impugnatura non c'è più.",
+		"flette una mano che resta mezza chiusa, sagomata su un manico che non c'è.",
+	},
+	["cls.warrior.victory.w31.spent.021"] = {
+		"La fasciatura mi si è stampata nel palmo, un reticolo preciso. La mano ha letto l'impugnatura per tutta la lotta.",
+		"Nel palmo c'è il disegno dell'impugnatura. Sparirà presto.",
+	},
+	["cls.warrior.victory.w31.spent.022"] = {
+		"Pelle scorticata, proprio dove il pollice incontra l'impugnatura. Non è opera del nemico. È opera mia.",
+		"Pollice scorticato. La ferita più fedele che ci sia: viene solo dal mio lavoro.",
+	},
+	["cls.warrior.victory.w31.spent.023"] = {
+		"scuote una mano in cui le due dita più piccole si sono intorpidite, e le guarda storto finché non tornano a formicolare.",
+		"si pizzica il polpastrello intorpidito, in attesa che torni a sentire.",
+	},
+	["cls.warrior.victory.w31.spent.024"] = {
+		"Gola come cuoio vecchio. Prima l'acqua; tutto il resto può fare la fila.",
+		"Darei tutta la vittoria per un sorso d'acqua, adesso.",
+		"Sete. L'ultimo scherzo della lotta, e il più meschino.",
+	},
+	["cls.warrior.victory.w31.spent.025"] = {
+		"Combattere mi mette sempre fame. Bisognerebbe rimediare, e so anche come.",
+		"Lo stomaco chiede dov'è il cibo. È stato coraggioso, poco fa: pensa di essersi guadagnato un pasto.",
+	},
+	["cls.warrior.victory.w31.spent.026"] = {
+		"Ho la gola a pezzi. Devo aver ruggito per tutto il tempo senza mai sentirmi.",
+		"Voce rauca. Non ricordo di aver urlato, ma la gola sì.",
+	},
+	["cls.warrior.victory.w31.spent.027"] = {
+		"si schiarisce la gola, prova una parola, e si accontenta di un grugnito.",
+		"tossisce una volta nel pugno, come per scoprire se la voce funziona ancora.",
+	},
+	["cls.warrior.victory.w31.spent.028"] = {
+		"Quel taglio non l'ho sentito arrivare. Chissà cos'altro non ho sentito.",
+		"Uno squarcio che non avevo notato. La lotta mi nasconde le cose, e le trovo dopo, come sassolini nello stivale.",
+	},
+	["cls.warrior.victory.w31.spent.029"] = {
+		"si tocca l'attaccatura dei capelli, si guarda i polpastrelli, e se li pulisce sulla manica senza dire nulla.",
+		"si passa una mano sulla testa e controlla il palmo: niente. Basta così.",
+	},
+	["cls.warrior.victory.w31.spent.030"] = {
+		"Le braccia rispondono. Le gambe pure. La testa è dritta, più o meno. Basta per camminare.",
+		"Tutto si piega dove deve e da nessun'altra parte. Mi va bene.",
+	},
+	["cls.warrior.victory.w31.spent.031"] = {
+		"Restare fermi è l'errore. Se glielo permetto, la rigidità fa presa come la malta.",
+		"Continua a muoverti. Fermati adesso e ogni giuntura si incolla.",
+		"Smaltiscila camminando finché è ancora morbida. Tra un po' sarà pietra.",
+	},
+	["cls.warrior.victory.w31.spent.032"] = {
+		"si rimette in cammino con i primi passi rigidi, e ritrova il ritmo della strada più o meno al decimo.",
+		"riprende a camminare zoppicando un poco, e a forza di passi la zoppia se ne va.",
+	},
+	["cls.warrior.victory.w31.spent.033"] = {
+		"Le gambe hanno lottato, ora devono anche camminare. Trovano che sia troppo.",
+		"I piedi hanno fatto tutta la lotta e faranno tutto il cammino. Qualcuno dovrebbe dividere il lavoro con più giustizia.",
+	},
+	["cls.warrior.victory.w31.spent.034"] = {
+		"Su. Cammina. Ti lamenterai dopo, con una sedia sotto.",
+		"Piedi, siete stati magnifici. Adesso portatemi da qualche parte con un tetto.",
+	},
+	["cls.warrior.victory.w31.spent.035"] = {
+		"preme le nocche spaccate di una mano contro il palmo dell'altra, come per tenerle chiuse.",
+		"esamina una fila di nocche sbucciate e le piega, un dito rigido dopo l'altro.",
+	},
+	["cls.warrior.victory.w31.spent.036"] = {
+		"Adesso la spalla scatta quando la alzo. Prima della lotta no. Preso nota.",
+		"Qualcosa nella spalla scricchiola quando la sollevo. Scricchioli pure: intanto si solleva.",
+	},
+	["cls.warrior.victory.w31.spent.037"] = {
+		"Il gomito si è piegato in un modo in cui i gomiti non si piegano. Ora è a posto, ma non ci parlo.",
+		"Per un momento il gomito è andato dalla parte sbagliata. Almeno ha ritrovato la strada.",
+		"Io e quel gomito dobbiamo chiarire dove deve stare.",
+	},
+	["cls.warrior.victory.w31.spent.038"] = {
+		"Questo corpo è l'unico equipaggiamento che nessun fabbro può sostituirmi. Dovrei ricordarmelo più spesso.",
+		"L'armatura si ricompra. I gomiti no.",
+	},
+	["cls.warrior.victory.w31.spent.039"] = {
+		"osserva un avambraccio dove un livido sta già scurendo, come chi ci legge i prossimi giorni.",
+		"tasta un livido gonfio sull'avambraccio e annuisce, come se se lo aspettasse.",
+	},
+	["cls.warrior.victory.w31.spent.040"] = {
+		"Se mi siedo adesso, rialzarmi diventa una seconda lotta. Meglio appoggiarsi a qualcosa.",
+		"Sedersi è una tentazione. È il rialzarsi, poi, che non mi convince.",
+	},
+	["cls.warrior.victory.w31.spent.041"] = {
+		"Sentito? Era la schiena che si rimetteva in ordine.",
+		"Ah, eccola. La spina dorsale è di nuovo in fila.",
+		"Uno scrocchio, due scrocchi. La schiena riapre bottega.",
+	},
+	["cls.warrior.victory.w31.spent.042"] = {
+		"si impone una postura dritta, spalle indietro, come se fosse l'ultimo esercizio della lotta.",
+		"raddrizza le spalle, un'abitudine da soldato tenuta per nessuno.",
+	},
+	["cls.warrior.victory.w31.spent.043"] = {
+		"In piedi, ed è il massimo che posso dire di questo corpo, adesso. Ci vorranno giorni prima che mi perdoni.",
+		"Ogni dolore parla con la sua voce. Quasi un coro.",
+		"Tanti dolori tutti insieme che nessuno riesce a farsi sentire.",
+	},
+	["cls.warrior.victory.w31.spent.044"] = {
+		"scende su un ginocchio, non per salutare: semplicemente l'altro ginocchio aveva deciso per tutti e due.",
+		"si cala su un ginocchio con gran cura, come si posa una cosa incrinata.",
+	},
+	["cls.warrior.victory.w31.spent.045"] = {
+		"Un momento. Certe parti di me stanno ancora ricevendo la notizia.",
+		"Vinto. Più tardi ricordami quali di questi buchi sono nuovi.",
+	},
+	["cls.warrior.victory.w31.spent.046"] = {
+		"Tutti lodano la mano che regge l'arma. L'altra ha fatto metà del lavoro e non riceve un grazie.",
+		"Anche la mano libera fa male quanto l'altra. Il merito non lo riceve mai.",
+	},
+	["cls.warrior.victory.w31.spent.047"] = {
+		"I muscoli continuano a combattere un po' dopo che mi fermo: piccoli sussulti sotto la pelle. Colpi fantasma.",
+		"Sotto la pelle qualcosa sussulta ancora, per finire una mossa già fatta.",
+	},
+	["cls.warrior.victory.w31.spent.048"] = {
+		"Là dentro qualcuno mi ha pestato un piede. Forse io.",
+		"Laggiù c'è un piede che vuole parlarmi. Lo ascolterò quando avrò tolto lo stivale.",
+	},
+	["cls.warrior.victory.w31.spent.049"] = {
+		"Le piastre pesano sulle spalle e sui fianchi. Dopo una lotta saprei dirti dove si è appoggiato ogni chilo.",
+		"Due solchi sulle clavicole, dalle piastre. Dureranno più della lotta.",
+	},
+	["cls.warrior.victory.w31.spent.050"] = {
+		"Le spalle sono andate bene. Le braccia pure. Schiena, adesso puoi smettere di tenere il muso.",
+		"Diamo merito a chi spetta: quella lotta l'hanno portata le gambe.",
+	},
+	["cls.warrior.victory.w31.spent.051"] = {
+		"Provo a chiudere il pugno e ne ottengo due terzi. Il resto tornerà coi suoi tempi.",
+		"Mezzo pugno. È tutto quello che la mano mi concede, per ora.",
+		"Le dita si chiudono, piano, e si fermano prima del palmo.",
+	},
+	["cls.warrior.victory.w31.spent.052"] = {
+		"Ci metto più di una volta a scendere da una lotta. Le braccia restano pronte molto dopo che la testa l'ha capito.",
+		"Le braccia restano in guardia ben dopo la testa. Con gli anni, sempre peggio.",
+	},
+	["cls.warrior.victory.w31.spent.053"] = {
+		"Le ossa giovani se ne fanno un baffo. Le mie hanno cominciato a collezionare ricordi.",
+		"Ogni anno il corpo si prende la lotta un po' più sul personale.",
+	},
+	["cls.warrior.victory.w31.spent.054"] = {
+		"si cala sulla cosa più vicina con la cura di chi sa esattamente quale giuntura protesterà.",
+		"si siede in due tempi prudenti, il secondo più lento del primo.",
+	},
+	["cls.warrior.victory.w31.spent.055"] = {
+		"Infilo le mani sotto le ascelle finché non si calmano. Nessuno ha bisogno di vederle ballare.",
+		"Mani sotto le ascelle. Che tremino in privato.",
+	},
+	["cls.warrior.victory.w31.spent.056"] = {
+		"si regge con una mano alla prima cosa solida mentre un tremito sottile scende lungo le gambe e se ne va dai talloni.",
+		"resta immobile mentre un tremito percorre le gambe e se ne va.",
+	},
+	["cls.warrior.victory.w31.spent.057"] = {
+		"E adesso, naturalmente, un prurito proprio in mezzo alle scapole, sotto tutto quanto. Nessun nemico al mondo è peggio.",
+		"Un prurito sotto l'armatura, fuori portata. Si rivela il vero nemico.",
+		"Sopravvivere alla lotta, e farsi battere da un prurito.",
+	},
+	["cls.warrior.victory.w31.spent.058"] = {
+		"Ho tutto storto addosso: armatura, cintura, naso. Raddrizzo quel che posso.",
+		"La cintura è girata al contrario e non ho idea di come. Le lotte sono un mistero.",
+	},
+	["cls.warrior.victory.w31.spent.059"] = {
+		"Silenzio. Il cuoio che cigola, e un dolore sordo che tiene il tempo.",
+		"Non si sente niente, solo le mie cinghie che scricchiolano. Per quelli come me, la pace ha questo suono.",
+	},
+	["cls.warrior.victory.w31.spent.060"] = {
+		"Ahi. Ecco. L'ho detto, ora è detto, e nessuno ne parli più.",
+		"Ahi. Una volta sola, per la cronaca. Ora torno a fare impressione.",
+	},
+	["cls.warrior.victory.w31.spent.061"] = {
+		"Lividi sì, ossa rotte no. Nel mio mestiere è una paga onesta.",
+		"Ammaccature, graffi, e il resto tutto al suo posto. Firmo.",
+	},
+	["cls.warrior.victory.w31.spent.062"] = {
+		"Fammi dare un'occhiata. Mh. Ho visto di peggio allo specchio.",
+		"Un'occhiata veloce. Non manca niente che io noti.",
+	},
+	["cls.warrior.victory.w31.spent.063"] = {
+		"Il naso è dove l'avevo lasciato? Mi sembra un po' più a sinistra.",
+		"Qualcosa mi ha preso sul naso. C'è ancora. Polemico, ma c'è.",
+	},
+	["cls.warrior.victory.w31.spent.064"] = {
+		"Questa la sentirò per giorni. Bene. Da qualche parte deve restare scritta.",
+		"Il corpo tiene l'archivio. Me ne parlerà per un po'.",
+	},
+	["cls.warrior.victory.w31.spent.065"] = {
+		"Si irrigidisce tutto. Chiamate un fabbro: ho bisogno d'olio.",
+		"Io scricchiolo, l'armatura scricchiola. Una bella coppia.",
+	},
+	["cls.warrior.victory.w31.spent.066"] = {
+		"Piano, adesso. Braccia giù. Lascia che il corpo capisca che è finita.",
+		"Giù, spalle. Adesso potete scendere.",
+	},
+	["cls.warrior.victory.w31.verdict.001"] = {
+		"Strano. Il punto dove è successo mi spaventa più adesso di quando ci stavo sopra.",
+		"La paura aspetta che io abbia tempo per lei. A modo suo, è educata.",
+	},
+	["cls.warrior.victory.w31.verdict.002"] = {
+		"Nel mezzo non è coraggioso nessuno. Nel mezzo si ha da fare. Coraggio è una parola per dopo.",
+		"Coraggio? Avevo da fare. La parola la scelgano gli altri, poi.",
+	},
+	["cls.warrior.victory.w31.verdict.003"] = {
+		"Il coraggio è un'abitudine come un'altra. Lo fai abbastanza spesso e smette di chiedere il permesso.",
+		"Non ho mai deciso di restare. Restare è solo ciò che fanno i piedi.",
+	},
+	["cls.warrior.victory.w31.verdict.004"] = {
+		"Ho avuto paura esattamente finché le mani non avevano niente da fare. Poi hanno avuto qualcosa.",
+		"Nei vuoti ci abita la paura. Riempili di lavoro e non sa dove mettersi.",
+	},
+	["cls.warrior.victory.w31.verdict.005"] = {
+		"lancia un'occhiata alle spalle, verso il nulla, come chi controlla una porta già sprangata.",
+		"si guarda alle spalle, non trova nessuno, e controlla di nuovo per scrupolo.",
+	},
+	["cls.warrior.victory.w31.verdict.006"] = {
+		"La testa ripassa il momento brutto, piano, come se la prima volta le fosse sfuggito qualcosa.",
+		"C'è sempre un secondo che continuerò a rivedere. Stavolta è quello in cui ho quasi perso l'appoggio.",
+		"La mente torna e ritorna sul pezzo peggiore. Lasciala fare: impara così.",
+	},
+	["cls.warrior.victory.w31.verdict.007"] = {
+		"Paura? Certo. Paura, e però qui. È questo il mestiere.",
+		"Ho avuto paura tutto il tempo. L'ho fatto comunque. Il coraggio non è mai stato altro.",
+	},
+	["cls.warrior.victory.w31.verdict.008"] = {
+		"La paura è tornata dove aspetta tra uno scontro e l'altro. Ormai ne conosco l'indirizzo.",
+		"Eccola che se ne va, la paura, fino alla prossima volta che servirà. Fedele.",
+	},
+	["cls.warrior.victory.w31.verdict.009"] = {
+		"Il momento peggiore non è stato il colpo più duro. È stato quel mezzo secondo in cui non sapevo dov'era.",
+		"Mi ha spaventato perderlo di vista, non la sua forza. Da archiviare.",
+	},
+	["cls.warrior.victory.w31.verdict.010"] = {
+		"Non vinco perché non ho paura. Vinco perché ho fatto tanta pratica ad avere paura restando in piedi.",
+		"Paura e gambe salde. Con abbastanza pratica, smettono di litigare.",
+	},
+	["cls.warrior.victory.w31.verdict.011"] = {
+		"Il cuore sta ancora correndo uno scontro finito. Lascia che completi il giro.",
+		"Il cuore non ha ancora saputo che è finita. Gli arriverà la notizia.",
+	},
+	["cls.warrior.victory.w31.verdict.012"] = {
+		"Piano. È finita. Non c'è più niente a cui stare pronti.",
+		"Riposo. Non arriva altro. Credo.",
+	},
+	["cls.warrior.victory.w31.verdict.013"] = {
+		"Calma. È finita, posso smettere di avere coraggio.",
+		"Finita. Posso mettere giù la faccia coraggiosa per un po'.",
+	},
+	["cls.warrior.victory.w31.verdict.014"] = {
+		"Se ne ho avuto paura? Sì. Sarebbe da sciocchi non averne.",
+		"Paura? Sì. Solo uno sciocco non ne avrebbe avuta, e gli sciocchi non durano.",
+	},
+	["cls.warrior.victory.w31.verdict.015"] = {
+		"Ho finito di avere paura. Per il momento.",
+		"La paura ha avuto il suo turno. Adesso tocca a me, e io mi siedo.",
+	},
+	["cls.warrior.victory.w31.verdict.016"] = {
+		"Voleva continuare a vivere quanto me. Il desiderio è toccato a uno solo dei due.",
+		"Volevamo entrambi la stessa cosa. Lo scontro ha deciso chi poteva tenersela.",
+	},
+	["cls.warrior.victory.w31.verdict.017"] = {
+		"È lavoro. Me lo ripeto, e quasi sempre è perfino vero.",
+		"Un lavoro. A dirlo chiaro pesa meno. Quasi sempre.",
+	},
+	["cls.warrior.victory.w31.verdict.018"] = {
+		"Il piacere sta nel farlo bene, non nella fine. Le due cose le tengo separate apposta, e mi costa fatica.",
+		"Il mestiere posso anche amarlo. Il resto, lo porto e basta.",
+	},
+	["cls.warrior.victory.w31.verdict.019"] = {
+		"Il mestiere mi chiede di finire ciò che comincio. Non mi ha mai chiesto di non sentire niente.",
+		"Chiudi il lavoro, dice il mestiere. Non ha detto di chiudere anche il resto.",
+	},
+	["cls.warrior.victory.w31.verdict.020"] = {
+		"resta sopra la fine di tutto un momento più del necessario, poi si volta verso la cosa successiva.",
+		"indugia un istante oltre la fine, senza dire niente, prima di riprendere.",
+	},
+	["cls.warrior.victory.w31.verdict.021"] = {
+		"Non tengo il conto. Il conto lo trasforma in un gioco, e non lo è.",
+		"C'è chi conta. Io no. I numeri lo rendono troppo leggero.",
+	},
+	["cls.warrior.victory.w31.verdict.022"] = {
+		"Qualcuno doveva farlo. Meglio uno a cui importa.",
+		"Andava fatto. Meglio da chi lo sente ancora.",
+	},
+	["cls.warrior.victory.w31.verdict.023"] = {
+		"Ormai sono tante le fini passate per le mie mani. Non ne so il numero e ho deciso di non impararlo.",
+		"Ormai ho smesso di chiedermi se diventa più leggero. Pesava di più la domanda.",
+	},
+	["cls.warrior.victory.w31.verdict.024"] = {
+		"Aveva mani e voce, e da qualche parte una ragione. È questa la parte che mi porto via.",
+		"Una persona, con le sue ragioni. Non farò finta di no.",
+	},
+	["cls.warrior.victory.w31.verdict.025"] = {
+		"Faceva solo quello che fa la sua specie. Anch'io.",
+		"Lui seguiva la sua natura, io il mio mestiere. Nessun malvagio, in questo.",
+	},
+	["cls.warrior.victory.w31.verdict.026"] = {
+		"Mettere fine a qualcosa che era già finito. Il mestiere ha angoli strani.",
+		"Difficile dire cosa gli ho tolto. Non una vita, esattamente.",
+	},
+	["cls.warrior.victory.w31.verdict.027"] = {
+		"per un po' non dice niente, la mascella che lavora, come chi mastica qualcosa che non va giù.",
+		"tace un momento, e qualunque cosa attraversi quello sguardo resta lì.",
+	},
+	["cls.warrior.victory.w31.verdict.028"] = {
+		"mormora qualche parola troppo bassa per arrivare lontano, di quelle che un soldato dice senza aspettarsi risposta.",
+		"dice qualcosa di breve e sommesso, per nessuno di quelli rimasti in piedi.",
+	},
+	["cls.warrior.victory.w31.verdict.029"] = {
+		"Né orgoglio né rimorso. Solo fatto.",
+		"Né gioia né pentimento. Finito, e basta.",
+		"Nessun canto, nessun rimpianto. Solo la cosa successiva.",
+	},
+	["cls.warrior.victory.w31.verdict.030"] = {
+		"Ci penserò dopo. Non adesso. Dopo.",
+		"Mettilo via. Lo guarderai quando ci sarà tempo.",
+	},
+	["cls.warrior.victory.w31.verdict.031"] = {
+		"Soddisfazione? Un po'. Un po' è la misura giusta.",
+		"Mi concedo un po' di soddisfazione. Un ditale. Di più traboccherebbe.",
+	},
+	["cls.warrior.victory.w31.verdict.032"] = {
+		"si concede un solo cenno breve del capo, e non un secondo.",
+		"fa un unico, piccolo cenno, come chi approva un lavoro ben fatto, e si ferma lì.",
+	},
+	["cls.warrior.victory.w31.verdict.033"] = {
+		"L'orgoglio va bene in moneta spicciola. Spendilo in grande, e il prossimo scontro si riprende il resto.",
+		"Orgoglio? Chiedimelo dopo il prossimo. Hanno il vizio di correggere i conti.",
+	},
+	["cls.warrior.victory.w31.verdict.034"] = {
+		"Se nessuno l'ha visto, meglio. L'orgoglio cresce più in fretta col pubblico.",
+		"Meglio senza spettatori. Senza testimoni una vittoria resta della taglia giusta.",
+	},
+	["cls.warrior.victory.w31.verdict.035"] = {
+		"Il buon lavoro si fa, non si indossa.",
+		"Fatto bene. Basta così. Non serve appendermelo al collo.",
+	},
+	["cls.warrior.victory.w31.verdict.036"] = {
+		"Niente regalato. È l'unico tipo di vittoria di cui mi fido.",
+		"Guadagnata fino all'ultimo pezzo. Quelle a buon mercato insegnano solo la distrazione.",
+	},
+	["cls.warrior.victory.w31.verdict.037"] = {
+		"si concede l'ombra di un sorriso, poi lo ripone come una cosa presa in prestito.",
+		"sorride, per un attimo, e sembra ripensarci.",
+	},
+	["cls.warrior.victory.w31.verdict.038"] = {
+		"Meglio fortuna che bravura. Per questa ci sono volute tutte e due.",
+		"Un po' di abilità, un po' di fortuna. Non litigherò sulle quote.",
+	},
+	["cls.warrior.victory.w31.verdict.039"] = {
+		"Nella mia testa un istruttore annuisce. Non sorride: gli istruttori non sorridono. Annuisce.",
+		"Sento in testa il silenzio di un istruttore. Da loro, il silenzio è una lode.",
+	},
+	["cls.warrior.victory.w31.verdict.040"] = {
+		"Le voci degli istruttori arrivano nel silenzio, mai durante. Furbi: durante non ascolterei.",
+		"La predica parte a cose finite. Gli istruttori in testa sanno quando parlare.",
+	},
+	["cls.warrior.victory.w31.verdict.041"] = {
+		"Tutti gli istruttori fanno la stessa faccia quando fai la cosa giusta: come se se lo aspettassero, e anche qualcosa di più.",
+		"Fai la cosa giusta e un istruttore sembra deluso: una cosa in meno da urlare.",
+	},
+	["cls.warrior.victory.w31.verdict.042"] = {
+		"Guardia bassa, passi corti, chiudere il movimento. Avevano ragione, gli istruttori. Odiosamente ragione.",
+		"Avevano ragione gli istruttori. Detesto quando hanno ragione.",
+	},
+	["cls.warrior.victory.w31.verdict.043"] = {
+		"alza gli occhi al cielo per qualcosa che sente solo {g:lui|lei}, forse la voce ricordata di un istruttore.",
+		"borbotta 'sì, sì, lo so' a nessuno in particolare.",
+	},
+	["cls.warrior.victory.w31.verdict.044"] = {
+		"si mormora una breve correzione, di quelle che gli istruttori abbaiano in cortile.",
+		"corregge la presa con uno strappo impaziente, come chi è stato ripreso.",
+	},
+	["cls.warrior.victory.w31.verdict.045"] = {
+		"Non ho deciso io di scansarmi. L'hanno deciso i piedi, come facevano in cortile fino ad annoiarsi.",
+		"Il passo prima del pensiero. L'esercizio è il corpo che risponde per primo.",
+	},
+	["cls.warrior.victory.w31.verdict.046"] = {
+		"Quella torsione del polso: non l'ho imparata io. L'ha imparata il polso.",
+		"Metà di quello che ho appena fatto non saprei spiegarla a nessuno. È proprio lo scopo dell'esercizio.",
+	},
+	["cls.warrior.victory.w31.verdict.047"] = {
+		"ripete nell'aria vuota un piccolo movimento del polso, piano, come chi confronta una lezione con quanto appena successo.",
+		"ripercorre nell'aria l'ultimo scambio a mano vuota, a metà velocità.",
+	},
+	["cls.warrior.victory.w31.verdict.048"] = {
+		"La guardia è tornata su prima che ci pensassi. L'unica amica che non ha bisogno di promemoria.",
+		"Guardia di nuovo su senza che lo chiedessi. L'esercizio è un servo fedele.",
+	},
+	["cls.warrior.victory.w31.verdict.049"] = {
+		"torna in guardia senza accorgersene, poi deve ricordarsi di abbassarla.",
+		"si rimette in guardia per pura abitudine, se ne accorge, e scioglie la posizione scuotendo la testa.",
+	},
+	["cls.warrior.victory.w31.verdict.050"] = {
+		"Ho abbassato la guardia dopo il terzo scambio. L'ho visto, l'ho passata liscia. Due volte non succede.",
+		"Guardia pigra, là in mezzo. Annotato. Se non la correggo, la pagherò.",
+	},
+	["cls.warrior.victory.w31.verdict.051"] = {
+		"Gli ho lasciato dettare il ritmo troppo a lungo. La prossima volta il ritmo è mio dal primo istante.",
+		"Ritmo suo, io dietro, e ho vinto. Così sopravvivono le cattive abitudini.",
+	},
+	["cls.warrior.victory.w31.verdict.052"] = {
+		"aggrotta la fronte guardandosi i piedi, li sposta di mezzo passo e annuisce, come chi corregge un verbale.",
+		"guarda dove aveva piantato i piedi e ne sposta uno, con aria assorta.",
+	},
+	["cls.warrior.victory.w31.verdict.053"] = {
+		"La vittoria va nello zaino. L'errore va dove lo guarderò davvero.",
+		"La vittoria me la tengo per la strada, l'errore per il cortile.",
+	},
+	["cls.warrior.victory.w31.verdict.054"] = {
+		"Troppo largo sul secondo passo. L'ho sentito mentre lo facevo.",
+		"Una volta ho allungato troppo. Mi è andata bene. La fortuna non è una tecnica.",
+	},
+	["cls.warrior.victory.w31.verdict.055"] = {
+		"conta qualcosa sulle dita, muovendo le labbra, come chi fa il conto degli errori dopo un esercizio.",
+		"borbotta tra sé un breve elenco, piegando un dito per ogni voce.",
+	},
+	["cls.warrior.victory.w31.verdict.056"] = {
+		"Più calma, la prossima volta. Velocità e sciatteria: mi è servita solo la prima.",
+		"Troppa fretta. Ho vinto comunque. La prossima, più calma.",
+	},
+	["cls.warrior.victory.w31.verdict.057"] = {
+		"Ogni scontro mi mostra una piccola cosa. Stavolta: guardo cosa mi agita davanti, non dove va il suo peso.",
+		"Lezione del momento: guarda il peso, non l'arma.",
+	},
+	["cls.warrior.victory.w31.verdict.058"] = {
+		"Vinto. Adesso la domanda onesta: ho vinto io, o ha perso lui? Solo una delle due insegna qualcosa.",
+		"L'ho vinta io, o l'ha persa lui? Vale la pena di saperlo.",
+	},
+	["cls.warrior.victory.w31.verdict.059"] = {
+		"Ho imparato qualcosa. Non so ancora cosa. Verrà a galla.",
+		"C'era una lezione, lì dentro. La troverò con calma.",
+	},
+	["cls.warrior.victory.w31.verdict.060"] = {
+		"Buona lezione. Maestro severo.",
+		"Maestro duro, quello. Ho prestato attenzione.",
+	},
+	["cls.warrior.victory.w31.verdict.061"] = {
+		"si batte due dita sulla tempia, come chi archivia qualcosa.",
+		"si porta una nocca alla fronte, il gesto di chi prende un appunto.",
+	},
+	["cls.warrior.victory.w31.verdict.062"] = {
+		"fa una smorfia, non di dolore ma per qualcosa ricordato dal mezzo dello scontro.",
+		"trasale per un ricordo di pochi secondi fa.",
+	},
+	["cls.warrior.victory.w31.verdict.063"] = {
+		"scuote le braccia e subito si mette a studiare il terreno dove hanno lavorato i piedi.",
+		"ripassa il punto dove lo scontro è girato, a occhi bassi, come una pagina.",
+	},
+	["cls.warrior.victory.w31.verdict.064"] = {
+		"scuote piano la testa verso il nulla, come si fa dopo averla scampata per un soffio in strada.",
+		"scuote appena la testa, con un mezzo sorriso, come a una battuta su di sé.",
+	},
+	["cls.warrior.victory.w31.verdict.065"] = {
+		"emette un suono lungo e basso che non è proprio una parola né proprio una risata.",
+		"fa una breve risata secca, per niente, poi tace.",
+	},
+	["cls.warrior.victory.w31.verdict.066"] = {
+		"Per un attimo, dopo, il silenzio fa rumore. Poi è solo silenzio.",
+		"Per qualche secondo il silenzio rimbomba. Poi si posa e torna normale.",
+	},
+	["cls.warrior.victory.w31.verdict.067"] = {
+		"ascolta il silenzio improvviso come si ascolta un passo sulle scale.",
+		"piega la testa verso il silenzio, come se qualcuno avesse appena fatto una domanda.",
+	},
+	["cls.warrior.victory.w31.verdict.068"] = {
+		"Tutto quel fracasso, e adesso solo un tintinnio leggero, come una campana lasciata a finire da sola.",
+		"Il silenzio torna a pezzi. Prima il ronzio, poi niente.",
+	},
+	["cls.warrior.victory.w31.verdict.069"] = {
+		"lascia che il silenzio si posi intorno senza muoversi, come per non disturbarlo.",
+		"aspetta, immobile, che gli ultimi rumori si spengano intorno.",
+	},
+	["cls.warrior.victory.w31.verdict.070"] = {
+		"Uno strano silenzio ordinato, a cose finite. Il mondo va avanti, per niente turbato.",
+		"Finita. E tutto il resto va avanti, come se niente fosse successo.",
+	},
+	["cls.warrior.victory.w31.verdict.071"] = {
+		"resta immobile, come per accertarsi che il silenzio faccia sul serio.",
+		"non si muove per un altro momento, lasciando al silenzio il tempo di dimostrarsi vero.",
+	},
+	["cls.warrior.victory.w31.verdict.072"] = {
+		"rimane un momento a occhi chiusi, come in ascolto di una voce che non c'è.",
+		"chiude gli occhi per un breve momento, e li riapre già rivolti avanti.",
+	},
+	["cls.warrior.victory.w31.verdict.073"] = {
+		"non dice niente, il che, da un guerriero dopo uno scontro, è già un giudizio.",
+		"tiene per sé qualunque cosa ne pensi.",
+	},
+	["cls.warrior.victory.w31.verdict.074"] = {
+		"Di certi scontri parlerò. Questo lo tengo esattamente come l'ho visto.",
+		"Non è da raccontare. Questo resta mio.",
+	},
+	["cls.warrior.victory.w31.verdict.075"] = {
+		"È finita, e la segno solo con un momento di immobilità. È tutta la cerimonia di un guerriero.",
+		"Il mio unico rito per uno scontro vinto: restare immobile finché decido io.",
+	},
+	["cls.warrior.victory.w31.verdict.076"] = {
+		"Sto già facendo i conti di quanto mi resta per il prossimo. Non molto. Non niente.",
+		"Cosa resta nelle braccia? Abbastanza per un altro. Penso.",
+	},
+	["cls.warrior.victory.w31.verdict.077"] = {
+		"guarda già oltre la fine dello scontro, verso quello che aspetta più avanti.",
+		"distoglie lo sguardo dallo scontro e lo punta avanti, prima ancora che la polvere si posi.",
+	},
+	["cls.warrior.victory.w31.verdict.078"] = {
+		"Questo è finito. Il prossimo è là fuori, chissà dove, ad affilare qualcosa.",
+		"Più avanti il prossimo già aspetta. Non mi dispiace. Mi dispiacerebbe di più se non ci fosse.",
+	},
+	["cls.warrior.victory.w31.verdict.079"] = {
+		"Ogni scontro vinto è una prova generale per quello in cui mi servirà davvero.",
+		"Allenamento per quello grosso, quando verrà.",
+	},
+	["cls.warrior.victory.w31.verdict.080"] = {
+		"Bene. Adesso pensa al prossimo, finché le braccia si ricordano di questo.",
+		"Tieni questo caldo nelle mani. Il prossimo lo vorrà.",
+	},
+	["cls.warrior.victory.w31.verdict.081"] = {
+		"guarda avanti prima di guardare in basso, nell'ordine di chi si aspetta dell'altro.",
+		"controlla cosa arriva prima di controllare cosa fa male.",
+	},
+	["cls.warrior.victory.w31.verdict.082"] = {
+		"Al lavoro. Il resto non si fa da solo.",
+		"Questa parte è fatta. Del lavoro ne resta parecchio.",
+	},
+	["cls.warrior.victory.w31.verdict.083"] = {
+		"Finito, e finito bene. Non c'è altro da aggiungere.",
+		"Combattuto come si deve, chiuso come si deve. Detto tutto.",
+	},
+	["cls.warrior.victory.w31.verdict.084"] = {
+		"Chiuso bene. Niente fili sciolti per chi verrà dopo.",
+		"Finito come si deve. Nessuno dovrà tornare a completarlo.",
+	},
+	["cls.warrior.victory.w31.verdict.085"] = {
+		"Lo rifarei allo stesso modo. È l'unico giudizio che conta.",
+		"Stesse scelte, se ricapitasse. Così so che era giusto.",
+	},
+	["cls.warrior.victory.w31.verdict.086"] = {
+		"A misurarlo onestamente, era più di me. Capirò come più tardi. Per ora lascio solo che sia vero.",
+		"Più grosso di me, quello. Come sia andata, lo capirò dopo.",
+	},
+	["cls.warrior.victory.w31.verdict.087"] = {
+		"Più forte di me. Va bene. La forza è solo una delle cose che uno scontro pesa.",
+		"Aveva più forza. Io più testardaggine. A quanto pare anche quella è moneta.",
+	},
+	["cls.warrior.victory.w31.verdict.088"] = {
+		"Più forte non vuol dire vincente. Bene averne conferma.",
+		"Promemoria: la forza perde con la pazienza più spesso di quanto ammetta.",
+	},
+	["cls.warrior.victory.w31.verdict.089"] = {
+		"Ho visto cadere tanti combattenti migliori di me. L'abilità non è tutto. Cerco di non pensare a cosa sia il resto.",
+		"Sono caduti guerrieri migliori di me. Conta anche la fortuna.",
+	},
+	["cls.warrior.victory.w31.verdict.090"] = {
+		"guarda il posto dove c'è stato lo scontro, poi le proprie mani, come chi confronta due resoconti.",
+		"osserva per un momento la mano libera con qualcosa di simile al sospetto.",
+	},
+	["cls.warrior.victory.w31.verdict.091"] = {
+		"tiene l'arma bassa e gli occhi in movimento, come se lo scontro fosse solo uscito un momento.",
+		"abbassa l'arma, ma non l'attenzione.",
+	},
+	["cls.warrior.victory.w31.verdict.092"] = {
+		"traccia una breve riga sul terreno col tacco, poi la cancella.",
+		"segna il terreno una volta col tacco, e con la stessa rapidità cancella il segno.",
+	},
+	["cls.warrior.victory.w31.verdict.093"] = {
+		"articola senza voce una parola sola, forse un'imprecazione contro {g:se stesso|se stessa}, poi lascia perdere.",
+		"si rivolge una parola secca, da istruttore.",
+	},
+	["cls.warrior.victory.w31.verdict.094"] = {
+		"muove le spalle e strizza gli occhi in avanti, già misurando la distanza da ciò che verrà.",
+		"scruta in avanti, come se i guai si potessero vedere arrivare da lontano.",
+	},
+	["cls.warrior.victory.w31.wry.001"] = {
+		"Niente male. Non ripeterlo: mi monterei la testa.",
+		"Decente. È il complimento più alto che conosca, e stavolta lo faccio a me.",
+		"Passabile. Nessuno mi dica il contrario, e nessuno mi dica di meglio.",
+	},
+	["cls.warrior.victory.w31.wry.002"] = {
+		"Una vocina vorrebbe una canzone su questa. Le ho spiegato che nessuno reggerebbe il ritornello.",
+		"Niente ballate per questa. Troppo corta, e l'eroe continuava a inciampare.",
+		"C'è un bardo, chissà dove, che non sta scrivendo di questo. Giusto.",
+	},
+	["cls.warrior.victory.w31.wry.003"] = {
+		"Gli applausi possono precedermi. Li raggiungerò.",
+		"Niente applausi? Va bene. Mi applaudirò dopo, in silenzio.",
+	},
+	["cls.warrior.victory.w31.wry.004"] = {
+		"Se continuo a vincere così diventerò insopportabile. Qualcuno mi fermi.",
+		"Attenzione. Altre due così e comincio a credere alla mia leggenda.",
+	},
+	["cls.warrior.victory.w31.wry.005"] = {
+		"Le lezioni si pagano all'istruttore. La correzione dei compiti, allo scontro.",
+		"Il cortile ti fa pagare in anticipo. Lo scontro manda le sue note dopo, in lividi.",
+	},
+	["cls.warrior.victory.w31.wry.006"] = {
+		"Sì, sì. Piedi sotto le spalle. Ti ho sentito le prime cento volte.",
+		"Lo so, lo so. Gomito dentro. L'ho tenuto dentro, no? Quasi sempre.",
+	},
+	["cls.warrior.victory.w31.wry.007"] = {
+		"Dicono, gli istruttori, che li sentirai finché combatti. Non hanno detto quanto suonerebbero compiaciuti.",
+		"L'istruttore che ho in testa non ha mai preso un colpo per me. Eppure parla.",
+	},
+	["cls.warrior.victory.w31.wry.008"] = {
+		"Se un istruttore ha visto qualcosa, io non c'ero.",
+		"Che gli istruttori non sappiano com'è andata. Negherebbero di avermi mai insegnato qualcosa.",
+	},
+	["cls.warrior.victory.w31.wry.009"] = {
+		"Noiosi, gli esercizi. Noiosi fino al momento in cui smettono di esserlo.",
+		"La ripetizione: una noia, fino all'istante in cui ti salva il collo.",
+	},
+	["cls.warrior.victory.w31.wry.010"] = {
+		"Quel varco che gli ho lasciato: mi piacerebbe dire che era una finta. Non era una finta.",
+		"Una finta astuta, quel buco nella guardia. O così dirò a chi chiede.",
+	},
+	["cls.warrior.victory.w31.wry.011"] = {
+		"Appunto per dopo: non rifare quella cosa che ho fatto a metà.",
+		"Qualunque cosa abbia fatto a metà, non facciamola mai più.",
+	},
+	["cls.warrior.victory.w31.wry.012"] = {
+		"Ricordami di non farlo mai più. Poi ricordamelo quando lo rifarò comunque.",
+		"Ho deciso che era una buona idea. A posteriori.",
+	},
+	["cls.warrior.victory.w31.wry.013"] = {
+		"Conta come allenamento. Allenamento costoso.",
+		"Lezione comprata. L'avrei voluta più economica.",
+	},
+	["cls.warrior.victory.w31.wry.014"] = {
+		"In vita. Era tutto il piano, ed è andato a meraviglia.",
+		"Piano: non morire. Risultato: obiettivo centrato. Impeccabile.",
+	},
+	["cls.warrior.victory.w31.wry.015"] = {
+		"Le mie ultime parole stavano per essere 'ah, no, quello no'. Dovrei prepararne di migliori.",
+		"Per poco mi servivano delle ultime parole. Devo trovarne qualcuna decente.",
+	},
+	["cls.warrior.victory.w31.wry.016"] = {
+		"Per poco un becchino non ci guadagnava una giornata di lavoro. Non stavolta, amico.",
+		"Mi spiace, becchino. Rimetti a posto la pala.",
+	},
+	["cls.warrior.victory.w31.wry.017"] = {
+		"La morte è passata, mi ha guardato bene, e ha deciso che non era il momento. Schizzinosa, la morte.",
+		"La morte mi ha letto le fibbie da vicino. Poi si è annoiata. Maleducata.",
+	},
+	["cls.warrior.victory.w31.wry.018"] = {
+		"Se fosse andata al contrario, che rabbia mi sarebbe venuta.",
+		"Per poco. Se l'avessi persa, che seccatura. Per un attimo.",
+	},
+	["cls.warrior.victory.w31.wry.019"] = {
+		"Un giorno ne perderò uno, e qualcuno dovrà raccontarlo in taverna. Spero che lo faccia sembrare meglio di com'era.",
+		"Chi racconterà il mio ultimo scontro farà bene a migliorarlo.",
+	},
+	["cls.warrior.victory.w31.wry.020"] = {
+		"Una morte l'ho già fatta. Non mi è piaciuta. Niente bis.",
+		"La morte la conosco già. Sopravvalutata. Passo, grazie.",
+	},
+	["cls.warrior.victory.w31.wry.021"] = {
+		"Dovranno impegnarsi di più per uccidere chi è già morto.",
+		"I morti non muoiono facilmente la seconda volta. Magra consolazione, ma è mia.",
+	},
+	["cls.warrior.victory.w31.wry.022"] = {
+		"Un giorno morirò in uno scontro. Ma non in uno organizzato così male.",
+		"Quando toccherà a me, sarà per mano di qualcosa con più educazione.",
+	},
+	["cls.warrior.victory.w31.wry.023"] = {
+		"Le volte che l'ho scampata per un pelo: ho smesso di contarle. Contarle mi metterebbe ansia.",
+		"Una in più sulla lista delle scampate, quella che mi rifiuto di tenere.",
+	},
+	["cls.warrior.victory.w31.wry.024"] = {
+		"Sulla mia lapide scrivete {g:testardo|testarda}, quando sarà il momento. In grande.",
+		"Quando sarà il mio turno, sulla lapide scrivete che ci hanno messo un bel po'.",
+	},
+	["cls.warrior.victory.w31.wry.025"] = {
+		"In vita, e prendo appunti per restarci.",
+		"Tra i vivi. Diciamolo: un'abitudine da conservare.",
+	},
+	["cls.warrior.victory.w31.wry.026"] = {
+		"Una parte della mia testa ha passato tutto lo scontro a comporre un reclamo contro gli stivali. Priorità.",
+		"A metà scontro pensavo a un pasto caldo. La testa vaga nei momenti più strani.",
+	},
+	["cls.warrior.victory.w31.wry.027"] = {
+		"Per la cronaca: era tutto voluto.",
+		"Tutto secondo i piani. Quali piani, lo decido dopo.",
+	},
+	["cls.warrior.victory.w31.wry.028"] = {
+		"Qualcuno scriva cosa ho appena fatto. Vorrei saperlo anch'io.",
+		"Com'è successo? Domanda sincera.",
+	},
+	["cls.warrior.victory.w31.wry.029"] = {
+		"Dicono che ai guerrieri non serva pensare. Vorrei averlo per iscritto.",
+		"In uno scontro pensare è sopravvalutato. Dopo, è obbligatorio.",
+	},
+	["cls.warrior.victory.w31.wry.030"] = {
+		"Vorrei ringraziare le gambe per essere rimaste sotto di me. E la testa, per essersi tenuta quasi sempre in disparte.",
+		"Merito a chi spetta: ai piedi. La testa non ha contribuito per niente.",
+	},
+	["cls.warrior.victory.w31.wry.031"] = {
+		"Senti? Niente. Il suono migliore di tutto lo scontro.",
+		"Ascolta. Silenzio. La parte che preferisco.",
+	},
+	["cls.warrior.victory.w31.wry.032"] = {
+		"Chi viene dopo... no. Prima mi siedo. I guai possono fare la fila.",
+		"Dov'è il... no. Alt. Due minuti. Poi cerco guai.",
+	},
+	["cls.warrior.victory.w31.wry.033"] = {
+		"Per chi mi troverà, un giorno: sono {g:caduto|caduta} discutendo.",
+		"Quando finirà, non sarà in silenzio. Avviso onesto.",
+	},
 }, "base_classes")
