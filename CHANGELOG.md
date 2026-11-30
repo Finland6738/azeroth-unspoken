@@ -8,6 +8,42 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W31: the warrior again (issue #138)
+
+The thirty-first content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the warrior's second
+row, the **class Warrior** (2,974 texts), condition `class`. The warrior's `muse` is full since W28, so the need model
+asked for the other events: `victory` 1,031, `quest_complete` 601, `battle` 460, `lowhp` 450, `heal` 340 and `buff`
+92. **1,317 intentions, 2,974 texts per language**, fourteen parallel writer subagents (authors `ai-w31-<unit>`, Opus
+at medium effort), trimmed to each pool's need (5 third variants), through the archive (drafts, `cli dups --state
+draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids
+`cls.warrior.<event>.w31.<family>.NNN`, families new to the warrior. The addon goes from 38,705 to **40,022
+intentions** and from 92,417 to **95,391 texts per language**. [Review sheet](docs/content/reviews/W31.md).
+
+- **Added: the warrior** (`base_classes`, 1,317 intentions): `victory` 1,031 in four angles (the foe the fight was
+  against, by creature type, elite, strength and a win paid in blood with `hpBelow` 0.3; the body and the gear right
+  after; what a won fight means; the others, rivals and casters, mostly with `group`); `quest_complete` 601 in three
+  (the reward and the coin; the work handed in; each people's warrior way of closing a task with a `race` condition,
+  about 25 texts per race), every line with `questJustCompleted`; `battle` 460 in two (the cry and the line among
+  casters, stances with their trainer levels; nerve, the old body with `levelMin` 30, the grip); `lowhp` 450 in two
+  (the body near the edge and the rage at its peak; the mind near the edge, calls to the group, elites); `heal` 340:
+  the healing potion (`spell` potion, 169) and the bandage on oneself (`spellKind` bandage, 171; silk, mageweave and
+  runecloth with their First Aid levels); `buff` 92: Battle Shout out of combat, the only buff a warrior casts. Every
+  `victory`, `battle` and `lowhp` rule has a short variant (ADR 0056). No talent assumed, no weapon claimed, body words
+  a Forsaken lacks carry `not = { race = "Scourge" }`.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): neither city has a flight master
+  inside its zone, so the pools cannot fire (the need model still asks for both).
+- **Gap after W31:** soft and strict 0; random gap **184,215** (was 187,189). **64 waves** left. The next row is the
+  hunter (2,974); the warrior's last 914 texts moved to rows W19-W20.
+- **Measured.** M2 pick 35.0 thousand Lua instructions (p95 59.0; reference 36.4, gate 54.6). `bench_pool` 1x 35.6 /
+  16x 34.5 (0.97 times; gate 1.25). `bench_scale`: memory W30 79.7 -> W31 80.8 MB (W30's 79.7 reproduces exactly on
+  main, so its step over W29 was real), B/rule 10k 989 -> 944, 50k 1,199 -> 1,186; pick 25.4 -> 24.8 kinstr.
+  `bench_trial --long 20` seeds 1-5: the orc warrior's first exact repetition goes **12.3 -> 14.9 h** (repeated 1.2% ->
+  1.0%), and its first repeats are Durotar `muse`, `sit.closecall` and `memory_return` lines, not warrior lines; troll
+  mage 9.3 h / 1.6% and human paladin 11.9 h / 1.6% unchanged.
+- **Tests:** counts: base intentions 39979, lines loaded 39986, `base_classes` 8566; README totals. `TestRelations`
+  draws the friend's heal line 2,000 times (was 120): the mock orc warrior's archive grew and 120 draws of seed 11 no
+  longer reached it (no W31 line is among the picks: every warrior heal line needs a potion or a bandage).
+
 ### Content wave W30: the priest (issue #138)
 
 The thirtieth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the first priest row, the
