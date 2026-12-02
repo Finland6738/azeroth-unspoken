@@ -2,6 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-11-01 (issue #215, step N3 of the NPC relationships milestone; owner decisions of 2026-11-01)
+- Amended by [ADR 0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) (2026-12-02): a humanoid NPC of
+  the character's own sex now shows the flirt answers of active romance and always declines them, in its own words; the
+  fixed rule of point 1 is unchanged (no romance, attraction, stage or vow with the same sex, ever).
 
 ## Context
 

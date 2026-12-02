@@ -32,7 +32,7 @@ Il romanticismo attivo compare solo quando valgono **tutte** queste condizioni, 
 | Asse dell'attrazione acceso | `relations.attraction` (spento di base) |
 | Romanticismo attivo acceso | `relations.romanceActive` (nuovo, **acceso** di base) |
 | L'anima non evita l'argomento *romance* | tratto `avoid` di `Personality`, valore `romance` |
-| L'NPC è idoneo | `R:RomanceEligible(npcID)`: sesso opposto, umanoide (ADR 0037) |
+| L'NPC è idoneo | `R:RomanceEligible(npcID)`: sesso opposto, umanoide (ADR 0037); per le sole risposte di corteggiamento anche `R:SameSexFlirtEligible(npcID)`, un umanoide dello stesso sesso che declina sempre (punto 25) |
 | L'NPC non è escluso | `romance.exclude` (npcID) in `Data/Romance.lua`; `romance = false` in `Data/NPCs.lua` |
 | Conoscente o più, nessun rancore | `romance.flirt.minLevel`; `rec.foe` (ADR 0041) |
 | Un momento tranquillo | fuori combattimento, vivi, nessuna schermata invasiva, non un dialogo `/au talk test` |
@@ -605,3 +605,30 @@ costruiva:
   sue frasi scelte al livello 3 e mai inviate, tolto con il consenso spento e di nuovo presente con il consenso acceso,
   l'errore `romance18`). Gli strumenti che caricano lo scaricamento (`run_tests.py`, `check_docs.py`, `check_versi.py`,
   `bench_scale.py`) lasciano fuori la cartella 18+, come lo zip principale.
+
+## 25. Corteggiare un NPC del proprio sesso (ADR 0062, decisioni del proprietario del 2026-12-02)
+
+- **Chi.** Un NPC umanoide dello stesso sesso del personaggio (`R:SameSexFlirtEligible`: le letture dell'ADR 0037,
+  entrambi i sessi noti, uguali), con tutte le altre condizioni del punto 2. Mai un giocatore.
+- **Che cosa si offre.** Le risposte della prima fase, al massimo `flirt.maxEarly` (1), livello 1, mai una risposta di
+  momento.
+- **La risposta.** `Romance:Answer` → `Romance:AnswerSameSex`: sempre *rifiuto*; nessun punteggio, nessuna attrazione
+  (neppure il −1 di un rifiuto comune), nessuna fase, nessuno slancio, nessuna gelosia. `rec.romance.st = "samesex"`
+  (una fase salvata, indice 0 come *none*), `rec.romance.ss` i tentativi, `t` e `cd` (`refuse.hours`). Il primo rifiuto
+  scrive `relation_refused` una volta; il pensiero interiore segue come per ogni rifiuto.
+- **Insistere.** Da `romance.samesex.insist` (3) tentativi: l'evento `npcd_romance_samesex_insist` (che ripiega su
+  `npcd_romance_samesex`) e `Romance:Cool`: la riga `romance_insist` (fiducia −2, per temperamento), annullata se
+  porterebbe l'NPC sotto `romance.samesex.floor` (`acquaintance`; `false` la lascia passare). Nessun rancore, nessun
+  avviso.
+- **Le frasi** (`rom.samesex.*`, pacchetto `base_romance`, voce dell'NPC, livello 1, condizioni `sex`, `disposition`,
+  `other.temperament`, `other.role`, `other.race`): per sesso e livello (sconosciuto: `neutral` e sotto; conoscente;
+  amico; grande amico e legame profondo), per temperamento in due gruppi di livello, per mestiere; il desiderio di
+  figli e il dovere del popolo per sesso, per ogni popolo vivo di Classic (`Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`,
+  `Troll`, `Tauren`; pesi 1 e 0,6), i Reietti (`Scourge`) con ragioni loro e mai figli; le frasi più ferme per sesso
+  (ogni livello, da amico in su, da conoscente in giù). Parole del mondo, nessuna etichetta moderna, mai un rimprovero
+  (il test controlla le parole dei figli e le etichette nelle due lingue).
+- **Dati salvati.** `relationships.version` 11; `R.CleanRomance` tiene `samesex` e `ss`.
+- **Interfaccia.** Niente di nuovo da disegnare: lo stesso pulsante con il cuore; `Romance:Text` non mostra nulla per
+  `samesex`; `/au romance why` dice `rom_why_samesex`; il suggerimento dell'impostazione *Romanticismo attivo* dice che
+  un NPC dello stesso sesso declina sempre.
+- **Test.** `Tests/TestRomanceSameSex.lua`. **Non verificato nel client:** `docs/G1_checklist.md`, sezione SS.

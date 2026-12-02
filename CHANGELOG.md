@@ -8,6 +8,36 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Same-sex flirts, always declined (ADR 0062)
+
+By the owner's decisions of 2026-12-02, [ADR 0062](docs/adr/0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md)
+amends ADR 0037 and ADR 0061: with **Active romance** on, a humanoid NPC of the character's own sex is now offered the
+first romantic answer too, and **always declines** it, in words of its own. Romance itself stays with the opposite sex
+only: no attraction, no stage, no beloved, no vow ever comes of it, and nothing changes with other players.
+
+- **Added: the refusal.** `R:SameSexFlirtEligible` (a humanoid of the same sex, both sexes read by the client) is a
+  second eligibility, asked only by the flirt answers and their reply (`Romance:Gate(npcID, { sameSex = true })`);
+  `Romance:AnswerSameSex` always refuses, with no score and no change of attraction, and keeps the stage `samesex` and
+  the attempts `ss` per NPC. The usual quiet follows (20 hours). From the **third** attempt the answer is firmer
+  (`npcd_romance_samesex_insist`) and the relationship loses a little trust (row `romance_insist`, trust −2), never
+  below Acquaintance unless the data says so (`romance.samesex = { insist = 3, floor = "acquaintance" }`).
+- **Added: the lines.** 94 intentions, **230 texts per language**, in pack `base_romance` (`rom.samesex.*`, events
+  `npcd_romance_samesex` and `npcd_romance_samesex_insist`), written by three Opus writer subagents at medium effort
+  and run through the archive (drafts, `cli dups` with no exact or near duplicate, submit, sample, approve, export;
+  round trip empty; [review sheet](docs/content/reviews/ROMANCE-SAMESEX.md)): a woman not drawn to women, a man not
+  drawn to men, in Azeroth's words and never a modern label; by level (brief from a stranger, courteous from an
+  acquaintance, warm from a friend, tender from a close friend), by temperament and by trade; a wish for children and
+  the people's duty for each living Classic people, only when the NPC's race is known and never for the Forsaken, who
+  give reasons of their own; and the firmer lines.
+- **Changed:** `relationships.version` 10 → **11** (an older addon keeps these data read-only, ADR 0006); the tooltip
+  of *Active romance* says that an NPC of the character's own sex always declines; `/au romance why` says so too.
+- **Tests:** `Tests/TestRomanceSameSex.lua` (the gate, always refused, no attraction, the third attempt and its floor,
+  the saved data, players, the pools, children only with a living people, never for the Forsaken, no modern label, in
+  play). The addon goes from 40,022 to **40,116 intentions**.
+- **Not tried in the game client:** whether `UnitSex` gives the sex of a same-sex NPC in a dialogue (from the gossip
+  window and from the target), whether `UnitRace` gives an NPC's race (it decides the lines about children), how the
+  firmer lines and the lost trust read in play: `docs/G1_checklist.md`, section SS.
+
 ### Content wave W31: the warrior again (issue #138)
 
 The thirty-first content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the warrior's second

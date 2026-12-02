@@ -675,4 +675,422 @@ NS:AddTexts("enUS", {
 		"From a stranger a no would sting. From {other}, it aches. I will give it time, and some room.",
 		"Courting is not owning. I knew that; now I have to live it.",
 	},
+	["rom.samesex.acq.f.n1"] = {
+		"Oh, I have gone red, have I not? You are kind, and I like our talks, but men are the ones I am drawn to. Only men.",
+		"That is... very sweet. I should say it plainly, though: I am not drawn to women. My fancy has always run toward men.",
+		"Forgive me for blushing like a girl. I am honoured, truly, but it is a man's hand I hope to hold someday, not a woman's.",
+	},
+	["rom.samesex.acq.f.n2"] = {
+		"I hardly know where to put my eyes. You have been good company, but I am not made to love women; it is men I dream of.",
+		"What a lovely thing to hear. I am a little flustered. Still, the truth is simple: I am drawn to men, not women.",
+		"Gracious. I do not want to wound you, so I will be clear: when I picture someone at my hearth, it is always a man.",
+	},
+	["rom.samesex.acq.m.n1"] = {
+		"Ah. That caught me off guard, I will admit. I am glad of your company, but I am a man for women, and only women.",
+		"Not sure what to say, so I will say it plain: men do not stir my heart. It is a woman I am hoping for.",
+		"Ha, I have gone red as a forge coal. You are decent company, but I am drawn to women. Always have been.",
+	},
+	["rom.samesex.acq.m.n2"] = {
+		"Kindly meant, I can tell, and I am a bit flustered by it. But I am not drawn to men; my thoughts go to women.",
+		"Now there is a thing nobody has said to me before. I thank you, but my heart goes looking for a woman, not a man.",
+		"I would rather be honest than clumsy, though I am managing both. I court women. That is where my heart lies, and only there.",
+	},
+	["rom.samesex.cheerful.f.far"] = {
+		"Ha! That is sweetly said, and it made me blush, but only a man with a beard and bad jokes makes me giddy.",
+		"You have a kind tongue, traveller! Save it for someone else, though; my eye wanders after the lads, never the lasses.",
+	},
+	["rom.samesex.cheerful.f.near"] = {
+		"You goose, you'll make me spill my tea! I love you dearly, but only men set my heart skipping, so you're stuck being my best friend.",
+		"Stop, stop, I'm laughing too hard! My fancy runs to men and always has. But you and me, we keep our evenings of gossip, yes?",
+	},
+	["rom.samesex.cheerful.m.far"] = {
+		"Ha, a bold compliment, and I'll take it with a grin! But my eyes only follow the ladies, so no harm done, traveller.",
+		"Kind words always land well with me! Still, it's a lady's smile I go weak for, not a fellow's, so let's leave it at a cheerful nod.",
+	},
+	["rom.samesex.cheerful.m.near"] = {
+		"Ho, you nearly made me choke on my ale! I'm fond of you, truly, but I'm a man for the ladies through and through. Pour another and stay my mate.",
+		"That's the nicest thing anyone's said to me this week! My heart chases women, though, and only women. You're still the best friend I've got.",
+	},
+	["rom.samesex.child.dwarf.f"] = {
+		"Bless ye, lass, but it's a bearded fellow that makes my heart thump, never a woman. I want a husband and a brood of children tumbling round the forge.",
+		"Nay, I'll not have ye hoping. Men are my weakness, the sootier the better, and I mean to give some lucky fellow a cradle full of Bronzebeard heirs.",
+		"That's sweet of ye, but I fancy men and only men. My dream's a stone house in Kharanos and a babe on my hip singing the old clan songs.",
+	},
+	["rom.samesex.child.dwarf.m"] = {
+		"Ye've a silver tongue, but it's wasted on me. I've only ever looked at the lasses. I want a wife and a son to take my hammer when my arm gives out.",
+		"No, lad. My beard's for a woman to tug, and someday I'll have a whole table of bairns, sons and daughters both, squabbling over the last of the ale.",
+		"I'm a man who wants a woman, plain as granite. I mean to wed and see my father's name carved again over a new cradle.",
+	},
+	["rom.samesex.child.gnome.f"] = {
+		"Oh my, that's lovely of you! But my gears only turn for men, I'm afraid. I want a husband and a little one to hand me spanners in Tinker Town.",
+		"No, no, it's men for me, always has been. I've drawn up plans for a cozy workshop, a husband, and at least three children. Very detailed plans.",
+		"Sweet of you, but I'm drawn to men. I'd love to wed one and see a daughter of mine build her first clockwork before she can walk.",
+	},
+	["rom.samesex.child.gnome.m"] = {
+		"Flattering, truly, but my compass only points at women. I'd like a wife, and a son who asks far too many questions, just like his father.",
+		"I'm a fellow for the ladies, I'm afraid. Someday I want a wife at the next bench and a little one asleep in a cradle I built myself, with a rocker that winds.",
+		"Not my circuitry, friend. Women spark me, men don't. I'd trade every invention I own for a wife and a child of my own.",
+	},
+	["rom.samesex.child.human.f"] = {
+		"Your kindness warms me, truly, yet my heart has never once leaned toward a woman. I want a husband by the fire and a cradle of my own by spring.",
+		"I could not answer you as you hope. It is men I look at, always has been, and I dream of a farmhouse loud with my own sons and daughters.",
+		"No, dear, my eye goes to the men at the harvest, not the women. Someday I mean to wed one and rock my own babe to sleep, the way my mother rocked me.",
+	},
+	["rom.samesex.child.human.m"] = {
+		"I'll not lead you on: my heart has only ever answered a woman's voice. I want a wife, a plot in Elwynn, and a son to teach the plough.",
+		"Kindly meant, I can tell, but it is women who turn my head. I have a lass in Lakeshire, and I pray we fill a house with children before I grey.",
+		"Not me, friend. I long for a woman, always have, and the day I hold a daughter of hers and mine will be the finest of my life.",
+	},
+	["rom.samesex.child.nightelf.f"] = {
+		"Your words are gentle, but through every season I have known my heart has turned toward men. Now that we age, I long for a daughter of my own.",
+		"For centuries I never thought of children. Since Hyjal I think of little else. I love men, only men, and I want a husband and a child under the moon.",
+		"No, my dear. It is a man I wait for among the trees of Teldrassil, and with him a little one to name beneath Elune's light.",
+	},
+	["rom.samesex.child.nightelf.m"] = {
+		"I am sorry, but my heart has only ever stirred for women. The world has taught us we can die. I want a wife, and a son to go on after me.",
+		"Kind of you. Yet it is a woman I hope to walk the moonwells with, and a child of ours I hope to carry on my shoulders through Darnassus.",
+		"My eyes follow the huntresses, never the hunters. Before Hyjal I would have waited an age; now I want a wife and a cradle while I still have time.",
+	},
+	["rom.samesex.child.orc.f"] = {
+		"Hah. You have courage, I will give you that. But my blood heats only for a man, and I want strong sons from him, born free, never in a camp.",
+		"No. It is a man I want beside me in Durotar. I was raised behind human walls; my children will be raised under the red sky.",
+		"I respect you, but my heart beats for men, as it always has. One day I will hand my daughter her first axe, with her father watching.",
+	},
+	["rom.samesex.child.orc.m"] = {
+		"You are bold, and I like bold. But I want a woman, only ever a woman, and a son to carry my clan's name when the curse is long forgotten.",
+		"No. My eyes go to the women of the clan. I spent my youth in a camp; I want my sons and daughters to know nothing but open sky.",
+		"Lok'tar, but no. A woman's fire is what I crave. I will take a wife, and our child will be born free in Durotar.",
+	},
+	["rom.samesex.child.tauren.f"] = {
+		"Your heart is kind, but mine walks toward the men of the herd, never the women. I want a husband and a little one to sing to under the open sky.",
+		"No, gentle one. The Earth Mother made me to love a man, and I hope she grants me a calf, a little daughter whose mane I can braid.",
+		"I am drawn to men, and only men. One day I want a mate, and a son taking his first wobbling steps in the grass of Mulgore.",
+	},
+	["rom.samesex.child.tauren.m"] = {
+		"You honour me, but my heart answers only to women. I hope the Earth Mother gives me a wife, and a son to walk the herds beside me.",
+		"No. I look for a woman to share my tent, and I dream of a calf of my own, a little one tangled in my mane.",
+		"It is women I am drawn to, gentle one. Some spring I want to watch my daughter run among the kodo of Mulgore.",
+	},
+	["rom.samesex.child.troll.f"] = {
+		"Ya sweet, mon, but dis heart only dance for de men. I be wantin' a husband an' a little one to show de loa, one day.",
+		"No, no. Dis troll like de men, always has. Gonna find me a strong one at Sen'jin an' raise a cub wit' tusks as big as his.",
+		"De spirits made me for a man's arms, not a woman's. I want children runnin' on de Echo Isles when we take dem back.",
+	},
+	["rom.samesex.child.troll.m"] = {
+		"Heh, ya flatter dis troll, but he only got eyes for de women. Want me a wife an' a son to teach de spear, by de loa.",
+		"Not for me, mon. Women be my weakness. I want little ones wit' my tusks chasin' crabs on de Sen'jin shore.",
+		"No. Dis heart beat for a woman, an' I want a daughter to grow up free of Zalazane's shadow.",
+	},
+	["rom.samesex.close.f.n1"] = {
+		"Come here, let me hold your hands a moment. I love you dearly, but not that way; my heart has always gone to men. That will never make you less to me.",
+		"You mean the world to me, and I wish I could answer as you hope. But I am drawn only to men. What we share is precious, and I am keeping every bit of it.",
+		"Oh, my dear one. I am not made to love a woman like that; it is men I long for. But you are my sister of the heart, and that I will never let go.",
+	},
+	["rom.samesex.close.f.n2"] = {
+		"I will not pretend I did not feel it in my chest when you said that. But I have only ever loved men. You are still my dearest friend, and always will be.",
+		"You have trusted me with something tender, and I will hold it gently. My heart goes to men, it always has. Nothing between us is broken by this.",
+		"Shh, do not look so worried. I am not drawn to women, that is all it is. I would walk through fire for you still, and you know it.",
+	},
+	["rom.samesex.close.m.n1"] = {
+		"Brother, come here. You are dear to me as anyone in this world, but I am drawn to women and only women. Do not ever think you have lost me over this.",
+		"I know what it cost you to say that, and I honour it. My heart turns to women; it cannot be otherwise. But you are kin to me now, and that stays.",
+		"Easy, easy. You have not spoiled anything. I am a man who loves women, that is the whole of it. You are still the one I trust above all.",
+	},
+	["rom.samesex.close.m.n2"] = {
+		"Such a big heart you have, and I am glad it found its way to me, even like this. But I love women; I cannot change that. You will always have a seat by my fire.",
+		"Do not hang your head. I am touched, more than I can say. Only, it is women I am drawn to. Our bond is worth more to me than gold, and it holds.",
+		"I would sooner lose my right arm than lose you as a friend. So hear me gently: I am not drawn to men. Nothing else changes between us.",
+	},
+	["rom.samesex.duty.dwarf.f"] = {
+		"My heart runs to men, lass, and there's duty besides. Dark Irons raid out of the Searing Gorge, troggs gnaw the deeps. Ironforge needs children, or the halls go quiet.",
+		"Me granny used to say a forge-line that ends is a fire gone out. I love men, not women, and I'll keep mine burning with sons and daughters, for the clan.",
+	},
+	["rom.samesex.duty.dwarf.m"] = {
+		"It's women I'm after, lad, and the clan wants it of me too. We lost a generation in the wars, and the Dark Irons still come. Ironforge needs sons at the gate.",
+		"My father taught me a clan is counted in cradles, not in gold. I love women, and I'll give the Bronzebeards their due in children.",
+	},
+	["rom.samesex.duty.gnome.f"] = {
+		"It's men I fancy, and the numbers frighten me. Half of us died when Gnomeregan fell, and troggs still raid the tunnels. Gnomes need children, or we become a footnote.",
+		"My grandmother counts the refugees in Tinker Town every winter, and every winter there are fewer. I love men, and I'll give our people the children it needs.",
+	},
+	["rom.samesex.duty.gnome.m"] = {
+		"Women, only women, for me. And we gnomes have a sum to balance: Gnomeregan cost us a great part of our people, and the troggs still strike. Every child born counts.",
+		"My father always said a small people can't afford to grow smaller. I love women, and I'll do my sums with a wife and children, for all of us.",
+	},
+	["rom.samesex.duty.human.f"] = {
+		"I care for men, not women, and there is more to it. Westfall buries someone every week to the Defias. Stormwind needs its children, and I mean to give my share.",
+		"My grandmother lost three brothers to the orcs and said a kingdom lives in its nurseries. I look to men for love, and to a husband for the little ones Stormwind needs.",
+	},
+	["rom.samesex.duty.human.m"] = {
+		"Women are where my heart goes, and Redridge has taught me why it matters. Gnolls take a farmer a week. If we do not raise sons, the kingdom thins to nothing.",
+		"Old soldiers in Stormwind say every empty bunk needs a son to fill it someday. My love is for women, and with a wife I will do my part for Stormwind.",
+	},
+	["rom.samesex.duty.nightelf.f"] = {
+		"I am drawn to men, not women. And we are mortal now: every Sentinel who falls in Ashenvale is gone forever. Our people need daughters, and I will bear them.",
+		"The priestesses say the kaldorei must learn to count births, as the short-lived do. My heart chooses men, and I will help fill the empty glades with children.",
+	},
+	["rom.samesex.duty.nightelf.m"] = {
+		"Women hold my heart, and the forest holds my duty. Satyrs and Horde axes bleed Ashenvale each day, and we no longer live forever. Our people must have children.",
+		"My mother says Teldrassil will be empty boughs unless we raise sons and daughters to fill it. I love women, and I mean to answer her.",
+	},
+	["rom.samesex.duty.orc.f"] = {
+		"Men, not women, are what I want. And the clans need cradles: Tiragarde's guns fire on our shore, centaur raid the Barrens. Every orc child is a warrior Durotar will need.",
+		"In my clan we say a name with no children dies twice. My heart chooses men, and I will carry our name forward for the Horde.",
+	},
+	["rom.samesex.duty.orc.m"] = {
+		"I want women, not men. And the Horde needs young blood: Kul Tirans hold Tiragarde, quilboar raid out of the Barrens. Without sons and daughters, the clans thin out.",
+		"My grandfather said the clans died once already, in the camps; we will not let them die again. I love women, and I will give my clan its children.",
+	},
+	["rom.samesex.duty.tauren.f"] = {
+		"My heart turns to men, not women. And the tribe is thin: Kolkar and Galak raid the plains every season. The Earth Mother asks us for calves, and I will give her little ones.",
+		"Cairne says the tribes are one now, and one people must grow to stay alive. I love men, and I will raise children for Thunder Bluff.",
+	},
+	["rom.samesex.duty.tauren.m"] = {
+		"Women, not men, hold my heart. And the centaur come for the herds every season; we lose braves we cannot spare. The tribe needs sons and daughters, or Mulgore empties.",
+		"The elders teach that every calf is a gift of the Earth Mother to the whole tribe. I love women, and I will bring that gift home in children of my own.",
+	},
+	["rom.samesex.duty.troll.f"] = {
+		"Dis heart go to men, not women. An' de Darkspear be few, mon. Zalazane hold our isles, an' somebody fall every day. De tribe need children.",
+		"Old granny say a tribe dat stop havin' babes stop bein' a tribe. I love de men, an' I be givin' de Darkspear what dey need.",
+	},
+	["rom.samesex.duty.troll.m"] = {
+		"I be wantin' women, not men. An' de Darkspear can't spare one empty cradle: few of us left since de Broken Isles, an' raiders come every day. Tribe need sons.",
+		"Vol'jin tell us de tribe must grow again or vanish. Dis troll love women, an' he gonna give de Darkspear strong children.",
+	},
+	["rom.samesex.fierce.f.far"] = {
+		"Bold of you, and I like boldness. But I want a man at my side, in battle and at the hearth. Find another fire.",
+		"I never dance around a thing, so here it is: men are what set me burning, not women. No insult taken, none given.",
+	},
+	["rom.samesex.fierce.f.near"] = {
+		"You have courage, sister, and I honour it. But my blood only runs hot for men. We fought side by side, and we still will.",
+		"Of all the women I know, you are the one I'd trust with my back. Not with my heart, though; that one answers to men alone. Friends to the end.",
+	},
+	["rom.samesex.fierce.m.far"] = {
+		"You speak your mind, I respect that. I'll speak mine: I'm a man for women, and nothing else. Now we both know where we stand.",
+		"No man has ever stirred me, and none will. It is women I fight for and long for. Respect to you for asking.",
+	},
+	["rom.samesex.fierce.m.near"] = {
+		"You've guts, brother, more than most. But my heart beats for women and won't be turned. Now clasp my arm; we ride together still.",
+		"I'd bleed for you on any field. But love? That I give only to women, always. Don't you dare go quiet on me over this.",
+	},
+	["rom.samesex.forsaken.f.n1"] = {
+		"There is not much heart left in this chest, and what remains still knows only men. Keep your warmth; this body has none to return.",
+		"Even dead, I remain who I was: a woman who looked at men. My husband's grave is in Brill. That is where the last of my warmth went.",
+		"My skin is cold and my heart is mostly dust, but the dust still remembers wanting a man. Not a woman, dear. Not even now.",
+	},
+	["rom.samesex.forsaken.f.n2"] = {
+		"I loved a man once, in Lordaeron, while I breathed. I still do, as best I can. The rest of me belongs to the Dark Lady, and none of it turns toward women.",
+		"My husband would laugh to see this. No, dear. I was a woman for men in life and I am one in death, and Sylvanas has the rest of me.",
+		"Between the memory of my husband and the work of the Dark Lady there is no room left, and there was never any room for a woman.",
+	},
+	["rom.samesex.forsaken.m.n1"] = {
+		"What beats in me, when anything does, beats for women still. This cold carcass cannot give you more than that honest answer.",
+		"I died a man who loved women, and the grave did not change it. My wife's name is the only warmth I have left, friend.",
+		"Half bone and stitching, that is me. And still, what little heart I kept was always for a woman, never a man. Grim joke, isn't it?",
+	},
+	["rom.samesex.forsaken.m.n2"] = {
+		"My wife died in the plague, a living woman to the end. I keep her in what remains of me. The rest serves the Dark Lady. A man has no place there.",
+		"No. In life I wanted women, and in death I want only the Dark Lady's victory. Neither has room for a man.",
+		"I remember my wife's hands, warm, in Andorhal. That is the only heart I have left, and Sylvanas commands the rest. None of it reaches for a man.",
+	},
+	["rom.samesex.friend.f.n1"] = {
+		"My whole day is brighter for hearing that. But my heart only answers to men. You and I stay friends, and nothing about that changes.",
+		"I am flattered past words, truly. Still, it is men I fall for, never women. Come sit with me anyway; you are still my friend.",
+		"That is the nicest thing I have heard in a month. But I love men, only men. Do not you dare stop being my friend over it.",
+	},
+	["rom.samesex.friend.f.n2"] = {
+		"You sweet thing. I am touched, I am. But I have only ever wanted a man beside me. You keep your place as my friend, always.",
+		"Blushing, me? Yes, a little. My heart is set toward men and will not turn, but there is no one I would rather share a drink with than you.",
+		"Honoured, that you would look at me that way. Women do not draw me, though; men do. What we have as friends stays just as it is.",
+	},
+	["rom.samesex.friend.m.n1"] = {
+		"Ha! You have got me grinning like a fool. I am drawn to women, though, only women. But you are my friend, and that is not going anywhere.",
+		"A fine thing to say to a man, and I am proud you said it to me. My heart looks to women, though. We stay friends, you and I.",
+		"Well now, I am flattered, and I will not pretend otherwise. But it is a woman I want, not a man. Our friendship stands as strong as ever.",
+	},
+	["rom.samesex.friend.m.n2"] = {
+		"You have warmed an old heart there. I cannot give you what you ask; I love women, not men. But a friend you will have, as long as I stand.",
+		"I am honoured, truly. Only, I have never been drawn to a man, and will not be. Sit, have an ale, and let us go on as the friends we are.",
+		"Not many would say that so openly, and I respect it. But it is women I court. You are still the friend I would want at my back.",
+	},
+	["rom.samesex.gruff.f.far"] = {
+		"No. I like men. That's the whole of it, and no offence meant.",
+		"Save your breath. I've only ever had eyes for men, and that won't change. Good day.",
+	},
+	["rom.samesex.gruff.f.near"] = {
+		"Hmph. You've a soft streak, I'll give you that. But I go for men, always have. Now sit down and drink with me like nothing happened.",
+		"Don't make me say it twice. My heart picks men, not women. You're still my friend, and anyone who gives you grief answers to me.",
+	},
+	["rom.samesex.gruff.m.far"] = {
+		"Not for me. I'm a man who wants a woman, plain and simple. No hard feelings.",
+		"Hm. Women are what turn my head, stranger. Nothing else to say about it.",
+	},
+	["rom.samesex.gruff.m.near"] = {
+		"Bah, you sap. I'm for the women, you know that. Doesn't change a thing between us. Pass the bread.",
+		"I'd take an axe for you, you know I would. But I only court women, and that's that. We're still brothers in this, hear?",
+	},
+	["rom.samesex.guard.f"] = {
+		"I'm on watch, so I'll be quick: I'm drawn to men, not women. Move along kindly, and stay out of trouble.",
+		"Thirty nights on this wall and nobody's said a sweeter thing to me. Still, it's a man I'd trade my watch for. Safe roads, friend.",
+	},
+	["rom.samesex.guard.m"] = {
+		"Steady, now. I keep the gate, and I keep my heart for women. No offence, and the road's open to you.",
+		"My captain would have my hide for chatting on duty, so plainly: I fancy women, only women. Walk safe in the city.",
+	},
+	["rom.samesex.innkeeper.f"] = {
+		"I pour for everyone who walks in, but I only ever lose my heart to a man at the bar. Your next drink is on the house, love, and that's all.",
+		"Sweet of you, and I've heard worse across this counter. But it's men I keep a candle in the window for. The room's still yours for the night.",
+	},
+	["rom.samesex.innkeeper.m"] = {
+		"I've wiped this bar for twenty years, and in all that time only women have caught my eye across it. Stay, eat, warm up; that much I can offer.",
+		"Kindly meant, I'm sure, but a barkeep keeps his heart for the ladies, and mine always has. The stew's hot, though, and the bed's clean.",
+	},
+	["rom.samesex.insist.f.far"] = {
+		"No. I answered you before. I am drawn to men. Good day.",
+		"I have given my answer, and it stands. Men, not women. Please stop.",
+		"Again? My answer is the same. It is men I want. Leave it there.",
+	},
+	["rom.samesex.insist.f.n1"] = {
+		"We have been over this, and my answer has not moved. I am drawn to men, not women. Please, let it rest now.",
+		"Again you ask, and again I will answer as kindly as the first time: my heart goes to men. Ask me no more.",
+		"I have told you where my heart lies, and it lies with men. I would ask you not to bring it up again.",
+	},
+	["rom.samesex.insist.f.n2"] = {
+		"No. The same no as before, and it will be the same tomorrow. I love men; that is the end of it.",
+		"You know my answer already. I am not drawn to women, and asking again will not change that. Let us speak of something else.",
+		"Enough, please. I have been honest with you each time. Men are who I want. I would like us to stop here.",
+	},
+	["rom.samesex.insist.f.near"] = {
+		"Please do not keep asking. It hurts a little, saying no to you again. I am drawn to men, and I want to keep you as my friend. Let it be.",
+		"We have had this talk, dear heart. My answer is the same: men, only men. If you ask again I fear it will come between us, and I do not want that.",
+		"I am tired of saying it, and I hate that I am tired. Women do not draw me. Leave it now, for both our sakes, so we can stay as we are.",
+	},
+	["rom.samesex.insist.m.far"] = {
+		"No. You had my answer. I am for women. Good day to you.",
+		"I said no, and I meant it. Women only. Let us leave it at that.",
+		"Again? Same answer. It is women I want. We are done here.",
+	},
+	["rom.samesex.insist.m.n1"] = {
+		"We have spoken of this already. I look to women, not men, and that has not changed since you last asked. Let it lie.",
+		"I gave you an honest answer before. I will give it again, no harsher: I love women. Do not ask me this anymore.",
+		"You have asked, and I have answered, more than once now. My heart is for women. I would thank you to let the matter go.",
+	},
+	["rom.samesex.insist.m.n2"] = {
+		"No. Same answer as before, same as it will be next time. Women, friend. Only women.",
+		"I had hoped we settled this. I am not drawn to men, and asking will not wear that down. Let us leave it.",
+		"Enough now. I have been patient and I will stay civil, but my answer is fixed: it is a woman I want.",
+	},
+	["rom.samesex.insist.m.near"] = {
+		"Brother, please. Each time you ask I have to say no again, and it wears on us both. I love women. Let it be, and keep our friendship whole.",
+		"This again? I am drawn to women, and always will be. If you press it once more, I fear it will sour what we have, and I would hate that.",
+		"It stings a bit, being asked again. My answer is the same: women. You matter too much to me to let this keep coming between us. Leave it be.",
+	},
+	["rom.samesex.melancholic.f.far"] = {
+		"How strange, to be wanted on such a grey day. But my heart has always leaned toward men. I am sorry, truly.",
+		"You are kind to notice me at all. Still, I only ever pined for men, and I would not have you hoping in vain.",
+	},
+	["rom.samesex.melancholic.f.near"] = {
+		"Dear heart, I wish I could give you the answer you want. But I have only ever loved men, the way rain only ever falls. Stay by me anyway.",
+		"It hurts a little to say no to you, of all people. My heart seeks men; it always has. Our long talks by the window are still yours.",
+	},
+	["rom.samesex.melancholic.m.far"] = {
+		"You speak softly, and I am grateful. But the only faces that haunt me are women's. Forgive me.",
+		"I have loved and lost, and every time it was a woman. That is how I am made. I am sorry to disappoint you.",
+	},
+	["rom.samesex.melancholic.m.near"] = {
+		"You were always the one who saw me clearly. So hear me clearly too: only women have ever held my heart. Yet I would be lost without your friendship.",
+		"There is an old ache in me for a woman I once knew, and it has never been a man I long for. Sit with me a while, as friends do.",
+	},
+	["rom.samesex.merchant.f"] = {
+		"Flattery won't lower my prices, and it won't win my heart either; that goes to men, only ever men. Anything else you need?",
+		"I weigh every coin twice, and I know my own heart just as well: it is men I want. Now, were you buying?",
+	},
+	["rom.samesex.merchant.m"] = {
+		"A fine compliment, and free too, my favourite price. But I sell to everyone and court only women. Shall I wrap that for you?",
+		"Every deal across this counter is honest, so here's another: it's women I'm drawn to, not men. The goods are still yours to browse.",
+	},
+	["rom.samesex.merciful.f.far"] = {
+		"Thank you, that was brave of you. Let me be honest, gently: my heart only goes out to men. I hope you are not hurt.",
+		"It was sweet of you to ask, and I am touched. But I am drawn to men, only to men. Go gently, traveller.",
+	},
+	["rom.samesex.merciful.f.near"] = {
+		"Come here, let me hold your hands a moment. I love you as a friend with all I have, but my heart was shaped for men. Nothing between us is lost.",
+		"I would never want you to feel foolish for this. I care for you deeply, only I have always loved men, never women. You are still my dearest friend.",
+	},
+	["rom.samesex.merciful.m.far"] = {
+		"I am honoured you would say so, and I mean that. But it is women I am drawn to. I hope you find what you are looking for.",
+		"Please, do not be troubled. You asked kindly, and I answer kindly: I love women, not men. Walk on in peace.",
+	},
+	["rom.samesex.merciful.m.near"] = {
+		"I won't let this make you shy around me. You are dear to me, but I have only ever loved women. Tomorrow we are friends as we were today.",
+		"Thank you for trusting me with that. I have to tell you true: a woman's heart is the only one I seek. Your place at my fire stays yours.",
+	},
+	["rom.samesex.questgiver.f"] = {
+		"I have wolves in the hills and letters to deliver, no room for this. And in truth, only men catch my fancy. Will you take the task?",
+		"Kind of you, truly, but I give my heart to men and my errands to adventurers. Only the second is open to you.",
+	},
+	["rom.samesex.questgiver.m"] = {
+		"There's trouble at the mill and bandits on the road, and you bring me sweet words. I court women, friend. The bandits, though, are all yours.",
+		"Let me be clear before I hand you this map: women are the ones I love. The work, now, that I can give you gladly.",
+	},
+	["rom.samesex.resolute.f.far"] = {
+		"I'll answer you plainly. I love men, and no one else. Thank you for the kind word all the same.",
+		"My answer is no, and it will stay no. I want a man by my side, not a woman. Fair winds to you.",
+	},
+	["rom.samesex.resolute.f.near"] = {
+		"I'll be honest, because honesty is what I owe you. I love men; that is settled in me like stone. And you are my friend; that is settled too.",
+		"No, dear one. My heart goes to men and stays there. But I am not going anywhere, and neither is our friendship.",
+	},
+	["rom.samesex.resolute.m.far"] = {
+		"I'll be clear with you. I court women and no one else. Good day, traveller.",
+		"My answer is simple and it won't change: I want a woman's love, not a man's. Go well, and no ill will between us.",
+	},
+	["rom.samesex.resolute.m.near"] = {
+		"You're my friend, so you get the truth. I love women, I always have, I always will. And you'll always have a seat at my table.",
+		"No, brother. My heart is set on women, fixed like a keel. But what we built as friends holds, and it will keep holding.",
+	},
+	["rom.samesex.stoic.f.far"] = {
+		"I thank you for the kindness. My heart is drawn to men alone, so I must decline.",
+		"That is gently offered. Yet it is a man's company I seek, never a woman's. Let us leave it there.",
+	},
+	["rom.samesex.stoic.f.near"] = {
+		"You honour me, and I will not pretend otherwise. But only men have ever stirred my heart. What we share as friends remains, unchanged.",
+		"I hear you, and I hold it with care. My love has always gone toward men. Our friendship stands as firm as it stood this morning.",
+	},
+	["rom.samesex.stoic.m.far"] = {
+		"A courteous word, and I return it. I am drawn to women only. That is my answer.",
+		"I will be plain with you. It is women I desire, not men. Go well.",
+	},
+	["rom.samesex.stoic.m.near"] = {
+		"I value what you said, and the courage it took. But my heart answers only to women. You remain my friend; nothing in that is lessened.",
+		"Let me answer as honestly as you asked. I love women, and only women. Beside that, you have my trust and my shield, as before.",
+	},
+	["rom.samesex.stranger.f.n1"] = {
+		"That is kind of you, but no. My eye goes to men, and only ever has.",
+		"Thank you, truly. I am not drawn to women, though; it is men who turn my head.",
+		"You are sweet to say it. But my heart answers to men alone, I am afraid.",
+	},
+	["rom.samesex.stranger.f.n2"] = {
+		"No, traveller. I keep my smiles for men; I always have.",
+		"A kind word, and I thank you for it. But I court men, not women.",
+		"I must say no. Women have never stirred me that way; men do.",
+	},
+	["rom.samesex.stranger.m.n1"] = {
+		"Kind of you, but no. It is women I look to, and no one else.",
+		"I thank you, stranger. Still, it is a woman I would walk beside, not a man.",
+		"Not for me. I have only ever courted women, and that will not change.",
+	},
+	["rom.samesex.stranger.m.n2"] = {
+		"No, but there is no harm in asking. I am a man who wants a woman at his side.",
+		"I will have to decline. Men do not draw me; women do, and only women.",
+		"Hm. A generous look, but wasted on me. I have eyes for women alone.",
+	},
+	["rom.samesex.trainer.f"] = {
+		"Focus, please. I'll teach you all I know, but my heart is for men, and I'd rather that be clear before the next lesson.",
+		"You've a good eye for form, I'll grant you. But I only look at men that way. Back to the lesson, then; again from the top.",
+	},
+	["rom.samesex.trainer.m"] = {
+		"Between lessons, then, a quick answer: I love women, not men. Now, show me that again, slower this time.",
+		"I've trained a hundred students and never mixed the two, and besides, it's women who win my heart. Practise hard; I'll be watching your progress.",
+	},
 }, "base_romance")

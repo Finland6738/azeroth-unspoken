@@ -774,6 +774,31 @@ graphic, or as anything but two consenting adults, report its words at once.
     - **Expect:** `AzerothUnspoken-<version>.zip` without `AzerothUnspoken_Romance18`; `AzerothUnspoken_Romance18-<version>.zip`
       with it alone. On CurseForge, only the first.
 
+## SS: same-sex flirts, always declined (ADR 0062)
+
+Built and tested outside the game only. Attraction axis and *Active romance* on. You need a humanoid NPC **of your
+character's own sex** whom you know at least as an **Acquaintance** (or after `/au relationships set npc:<number>
+affection 20` and `trust 20`), and, for SS.4, an NPC whose race the addon knows (a curated one: an innkeeper of a
+capital) and a Forsaken one.
+
+- **SS.1 · The readings.** Open an ambient dialogue with the NPC (`/au talk`), once from the gossip window and once
+  from the target. **Report:** `/run print(UnitSex("npc"), UnitSex("target"), UnitSex("player"), UnitCreatureType("target"), UnitRace("target"))`
+  with the dialogue open: whether the NPC's sex and kind come, and whether `UnitRace` gives anything for an NPC (it
+  decides the lines about children).
+- **SS.2 · The answer appears.** **Expect:** one answer with the heart after the usual ones, as with an NPC of the
+  other sex you barely know; never a *moment* answer. **Report:** no heart at all (the reading of SS.1 is missing), or
+  a heart with a non-humanoid or with an NPC below Acquaintance.
+- **SS.3 · Always declined.** Choose it. **Expect:** the NPC says no, clearly: not drawn to their own sex, in the
+  words of Azeroth (no modern label), courteous and fitting the level (brief from an acquaintance, warm from a friend,
+  tender from a close friend). `/au romance why` says *refused, as always*. The NPC detail shows no romance stage and
+  attraction does not move. No flirt with them for about 20 hours. Nothing in chat.
+- **SS.4 · Children and the Forsaken.** With an NPC whose race is known, some refusals add a wish for children or
+  the people's duty (raids, the ranks to keep full), always as the NPC's own view. **Report:** any such line from a
+  Forsaken (never), or any line that reads as a reproach.
+- **SS.5 · Insisting.** Try a third time with the same NPC (a day apart, or `/au relationships set` to skip the
+  quiet). **Expect:** a firmer answer (*we have spoken of this*), never cruel; trust drops by about 2; the NPC stays at
+  least an Acquaintance; no grudge, no level-down notice.
+
 ## Summary form (copy and fill in)
 
 ```

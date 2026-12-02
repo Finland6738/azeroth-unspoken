@@ -675,4 +675,422 @@ NS:AddTexts("itIT", {
 		"Da chiunque altro un no pungerebbe. Da {other} fa male davvero. Lascerò passare del tempo, e farò un passo indietro.",
 		"Corteggiare non vuol dire possedere. Lo sapevo; adesso tocca metterlo in pratica.",
 	},
+	["rom.samesex.acq.f.n1"] = {
+		"Oh, sono diventata rossa, vero? Sei gentile e mi piace parlare con te, ma sono gli uomini ad attirarmi. Solo loro.",
+		"È... molto dolce. Però devo dirtelo chiaro: le donne non mi attirano. Il mio cuore è sempre corso verso gli uomini.",
+		"Perdona se arrossisco come una ragazzina. Ne sono onorata, davvero, ma un giorno spero di stringere la mano di un uomo, non di una donna.",
+	},
+	["rom.samesex.acq.f.n2"] = {
+		"Non so più dove guardare. Sei stata una buona compagnia, ma non sono fatta per amare le donne; io sogno gli uomini.",
+		"È bello sentirselo dire, e mi hai un po' confusa. Ma la verità è semplice: mi attirano gli uomini, non le donne.",
+		"Accidenti. Non voglio ferirti, quindi sarò chiara: quando immagino qualcuno accanto al mio focolare, è sempre un uomo.",
+	},
+	["rom.samesex.acq.m.n1"] = {
+		"Ah. Mi hai colto alla sprovvista, lo ammetto. Mi fa piacere la tua compagnia, ma io sono uno da donne, e solo da donne.",
+		"Non so bene cosa dire, quindi lo dico senza giri: gli uomini non mi muovono il cuore. Io spero in una donna.",
+		"Ah, sono diventato rosso come un tizzone di forgia. Sei buona compagnia, amico, ma a me attirano le donne. Da sempre.",
+	},
+	["rom.samesex.acq.m.n2"] = {
+		"Lo dici con garbo, si vede, e mi hai un po' messo in imbarazzo. Ma gli uomini non mi attirano; penso alle donne.",
+		"Questa non me l'aveva mai detta nessuno. Ti ringrazio, ma il mio cuore va in cerca di una donna, non di un uomo.",
+		"Preferisco essere sincero che goffo, anche se sto riuscendo in entrambe le cose. Io corteggio le donne. Il mio cuore sta lì, e solo lì.",
+	},
+	["rom.samesex.cheerful.f.far"] = {
+		"Che dolce! Mi hai fatto arrossire, ma a farmi girare la testa è solo un uomo, magari con la barba e battute pessime.",
+		"Hai una lingua gentile, viaggiatrice! Serbala per qualcun altro, però: il mio sguardo corre dietro ai ragazzi, mai alle ragazze.",
+	},
+	["rom.samesex.cheerful.f.near"] = {
+		"Sciocchina, mi farai rovesciare il tè! Ti voglio un bene dell'anima, ma il cuore mi salta in petto solo per un uomo: resti la mia amica del cuore.",
+		"Basta, mi fai ridere troppo! Io ho sempre avuto un debole per gli uomini, da che ricordo. Però le nostre serate di chiacchiere restano, vero, cara?",
+	},
+	["rom.samesex.cheerful.m.far"] = {
+		"Che complimento sfacciato, e me lo prendo col sorriso! Ma i miei occhi seguono solo le donne, quindi nessun danno, viaggiatore.",
+		"Le parole gentili mi fanno sempre piacere! Però è il sorriso di una donna che mi fa tremare le ginocchia, non quello di un uomo: chiudiamola con un cenno allegro.",
+	},
+	["rom.samesex.cheerful.m.near"] = {
+		"Per poco non mi strozzavo con la birra! Ti voglio bene davvero, ma io sono fatto per le donne, da capo a piedi. Versane un altro e resta il mio compare.",
+		"È la cosa più carina che mi abbiano detto in tutta la settimana! Però il mio cuore corre dietro alle donne, e solo a loro. Resti il miglior amico che ho.",
+	},
+	["rom.samesex.child.dwarf.f"] = {
+		"Che tu sia benedetta, ragazza, ma è un barbuto a farmi battere il cuore, mai una donna. Voglio un marito e una nidiata di figli che ruzzolano attorno alla forgia.",
+		"No, non voglio che tu ci speri. Gli uomini sono il mio debole, più fuligginosi sono e meglio è, e intendo dare a un fortunato una culla piena di eredi Bronzebeard.",
+		"Sei dolce, ma a me piacciono gli uomini, soltanto loro. Sogno una casa di pietra a Kharanos e un bambino in braccio che canta le vecchie canzoni del clan.",
+	},
+	["rom.samesex.child.dwarf.m"] = {
+		"Hai la lingua d'argento, ma con me è fiato sprecato. Ho sempre guardato solo le ragazze. Voglio una moglie e un figlio che prenda il mio martello quando il braccio cederà.",
+		"No, ragazzo. La mia barba è fatta perché la tiri una donna, e un giorno avrò una tavolata di figli e figlie che litigano per l'ultimo goccio di birra.",
+		"Sono un uomo che cerca una donna, semplice come il granito. Voglio sposarmi e vedere il nome di mio padre inciso di nuovo sopra una culla nuova.",
+	},
+	["rom.samesex.child.gnome.f"] = {
+		"Che pensiero carino! Ma i miei ingranaggi girano solo per gli uomini, temo. Voglio un marito e un bambino che mi passi le chiavi inglesi a Tinker Town.",
+		"No, no, per me ci sono gli uomini, da sempre. Ho già i progetti di un'officina accogliente, un marito e almeno tre figli. Progetti molto dettagliati.",
+		"Sei dolce, ma sono attratta dagli uomini. Mi piacerebbe sposarne uno e vedere una figlia mia costruire il primo congegno a molla prima ancora di camminare.",
+	},
+	["rom.samesex.child.gnome.m"] = {
+		"Che lusinga, davvero, ma la mia bussola punta solo verso le donne. Vorrei una moglie, e un figlio che faccia fin troppe domande, proprio come suo padre.",
+		"Sono un tipo da donne, temo. Un giorno voglio una moglie al banco accanto e un piccolo addormentato in una culla costruita da me, con un dondolo a carica.",
+		"Non è il mio circuito, amico. Mi accendono le donne, non gli uomini. Darei ogni mia invenzione per una moglie e un figlio tutto mio.",
+	},
+	["rom.samesex.child.human.f"] = {
+		"La tua gentilezza mi scalda, davvero, ma il mio cuore non si è mai piegato verso una donna. Voglio un marito accanto al fuoco e una culla tutta mia.",
+		"Non posso risponderti come speri. Sono gli uomini che guardo, da sempre, e sogno una fattoria piena delle voci dei miei figli e delle mie figlie.",
+		"No, cara, il mio sguardo cade sugli uomini della mietitura, non sulle donne. Un giorno ne sposerò uno e cullerò un bambino mio, come mia madre cullava me.",
+	},
+	["rom.samesex.child.human.m"] = {
+		"Non ti illuderò: il mio cuore ha sempre risposto solo alla voce di una donna. Voglio una moglie, un campo nell'Elwynn e un figlio a cui insegnare l'aratro.",
+		"Detto con garbo, lo sento, ma sono le donne a farmi voltare. Ho una ragazza a Lakeshire, e prego di riempire una casa di figli prima di ingrigire.",
+		"Non io, amico. Desidero una donna, da sempre, e il giorno in cui stringerò una figlia nata da noi due sarà il più bello della mia vita.",
+	},
+	["rom.samesex.child.nightelf.f"] = {
+		"Le tue parole sono gentili, ma in ogni stagione che ho vissuto il mio cuore si è volto agli uomini. Ora che invecchiamo, desidero una figlia tutta mia.",
+		"Per secoli non ho mai pensato ai figli. Da Hyjal non penso ad altro. Amo gli uomini, soltanto loro, e voglio un marito e un bambino sotto la luna.",
+		"No, mia cara. È un uomo che aspetto tra gli alberi di Teldrassil, e con lui un bambino da chiamare per nome sotto la luce di Elune.",
+	},
+	["rom.samesex.child.nightelf.m"] = {
+		"Mi dispiace, ma il mio cuore si è sempre mosso solo per le donne. Il mondo ci ha insegnato che possiamo morire. Voglio una moglie, e un figlio che vada avanti dopo di me.",
+		"Sei gentile. Eppure è con una donna che spero di camminare tra i pozzi lunari, ed è un figlio nostro che spero di portare sulle spalle per Darnassus.",
+		"I miei occhi seguono le cacciatrici, mai i cacciatori. Prima di Hyjal avrei atteso un'era; ora voglio una moglie e una culla finché ho ancora tempo.",
+	},
+	["rom.samesex.child.orc.f"] = {
+		"Hai coraggio, te lo riconosco. Ma il mio sangue si scalda solo per un uomo, e da lui voglio figli forti, nati liberi, mai dentro un campo.",
+		"No. È un uomo che voglio accanto a me nel Durotar. Io sono cresciuta dietro mura umane; i miei figli cresceranno sotto il cielo rosso.",
+		"Ti rispetto, ma il mio cuore batte per gli uomini, come sempre. Un giorno darò a mia figlia la sua prima ascia, con suo padre a guardare.",
+	},
+	["rom.samesex.child.orc.m"] = {
+		"Sei audace, e l'audacia mi piace. Ma voglio una donna, solo una donna, e un figlio che porti il nome del mio clan quando la maledizione sarà dimenticata.",
+		"No. I miei occhi cercano le donne del clan. Ho passato la giovinezza in un campo; voglio che i miei figli e le mie figlie conoscano solo il cielo aperto.",
+		"Lok'tar, ma no. È il fuoco di una donna che desidero. Prenderò moglie, e nostro figlio nascerà libero nel Durotar.",
+	},
+	["rom.samesex.child.tauren.f"] = {
+		"Il tuo cuore è gentile, ma il mio cammina verso gli uomini della mandria, mai verso le donne. Voglio un marito e una bambina a cui cantare sotto il cielo aperto.",
+		"No, anima gentile. La Madre Terra mi ha fatta per amare un uomo, e spero che mi doni un vitellino, una piccola figlia a cui intrecciare la criniera.",
+		"Sono attratta dagli uomini, solo da loro. Un giorno voglio un compagno, e un figlio che muova i primi passi incerti nell'erba di Mulgore.",
+	},
+	["rom.samesex.child.tauren.m"] = {
+		"Mi onori, ma il mio cuore risponde solo alle donne. Spero che la Madre Terra mi conceda una moglie, e un figlio che cammini con me dietro le mandrie.",
+		"No. Cerco una donna con cui dividere la tenda, e sogno un vitellino mio, un figlio aggrovigliato nella mia criniera.",
+		"Mi attirano le donne, amico. Una primavera voglio guardare mia figlia correre tra i kodo di Mulgore.",
+	},
+	["rom.samesex.child.troll.f"] = {
+		"Che dolcezza, ma questo cuore balla solo per gli uomini. Voglio un marito e un bambino da presentare ai loa, un giorno.",
+		"No, no. A questa troll piacciono gli uomini, da sempre. Me ne troverò uno forte a Sen'jin e crescerò un cucciolo con zanne grandi come le sue.",
+		"Gli spiriti mi hanno fatta per le braccia di un uomo, non di una donna. Voglio bambini che corrono sulle Echo Isles quando le riprenderemo.",
+	},
+	["rom.samesex.child.troll.m"] = {
+		"Lusinghi questo troll, ma lui ha occhi solo per le donne. Voglio una moglie e un figlio a cui insegnare la lancia, per i loa.",
+		"Non fa per me. Il mio debole sono le donne. Voglio dei piccoli con le mie zanne che inseguono i granchi sulla spiaggia di Sen'jin.",
+		"No. Questo cuore batte per una donna, e voglio una figlia che cresca libera dall'ombra di Zalazane.",
+	},
+	["rom.samesex.close.f.n1"] = {
+		"Vieni qui, lascia che ti tenga le mani un momento. Ti voglio un bene immenso, ma non in quel modo; il mio cuore è sempre andato agli uomini. Per me non varrai mai di meno.",
+		"Sei tutto per me, e vorrei poterti rispondere come speri. Ma mi attirano solo gli uomini. Quello che abbiamo è prezioso, e me lo tengo stretto tutto.",
+		"Oh, cara mia. Non sono fatta per amare una donna così; sono gli uomini che desidero. Ma tu sei una sorella del cuore, e non ti lascerò andare mai.",
+	},
+	["rom.samesex.close.f.n2"] = {
+		"Non fingerò che non mi abbia toccato il petto, sentirtelo dire. Ma ho sempre amato solo uomini. Resti la mia amica più cara, e lo sarai sempre.",
+		"Mi hai affidato una cosa tenera, e la terrò con delicatezza. Il mio cuore va agli uomini, è sempre andato lì. Tra noi non si rompe niente.",
+		"Sst, non fare quella faccia preoccupata. Le donne non mi attirano, tutto qui. Per te camminerei ancora nel fuoco, e lo sai.",
+	},
+	["rom.samesex.close.m.n1"] = {
+		"Fratello, vieni qui. Mi sei caro come nessuno al mondo, ma a me attirano le donne, solo le donne. Non pensare mai di avermi perso per questo.",
+		"So quanto ti è costato dirlo, e lo rispetto. Il mio cuore si volge alle donne; non può essere altrimenti. Ma ormai sei di famiglia, e questo resta.",
+		"Piano, piano. Non hai rovinato niente. Sono un uomo che ama le donne, tutto qui. Resti quello di cui mi fido più di tutti.",
+	},
+	["rom.samesex.close.m.n2"] = {
+		"Hai un cuore grande, e sono contento che abbia trovato me, anche così. Ma io amo le donne, non posso cambiarlo. Avrai sempre un posto accanto al mio fuoco.",
+		"Non abbassare la testa. Mi hai toccato più di quanto sappia dire. Solo che mi attirano le donne. Il nostro legame vale più dell'oro, e tiene.",
+		"Preferirei perdere il braccio destro che perderti come amico. Quindi ascoltami con calma: gli uomini non mi attirano. Tra noi non cambia altro.",
+	},
+	["rom.samesex.duty.dwarf.f"] = {
+		"Il mio cuore corre verso gli uomini, cara, e c'è anche il dovere. I Dark Iron calano dalla Searing Gorge, i trogg rodono le profondità. Ironforge ha bisogno di figli, o le sale tacciono.",
+		"Mia nonna diceva che una stirpe che finisce è un fuoco spento. Amo gli uomini, non le donne, e terrò accesa la mia con figli e figlie, per il clan.",
+	},
+	["rom.samesex.duty.dwarf.m"] = {
+		"Sono le donne che cerco, ragazzo, e il clan me lo chiede pure. Abbiamo perso una generazione nelle guerre, e i Dark Iron vengono ancora. Ironforge vuole figli alla porta.",
+		"Mio padre mi insegnò che un clan si conta in culle, non in oro. Io amo le donne, e darò ai Bronzebeard i figli che gli spettano.",
+	},
+	["rom.samesex.duty.gnome.f"] = {
+		"A me piacciono gli uomini, e i numeri mi spaventano. Metà di noi è morta quando Gnomeregan è caduta, e i trogg assaltano ancora le gallerie. Servono bambini, o diventiamo una nota a margine.",
+		"Mia nonna conta i profughi di Tinker Town ogni inverno, e ogni inverno sono di meno. Amo gli uomini, e darò al nostro popolo i figli che gli servono.",
+	},
+	["rom.samesex.duty.gnome.m"] = {
+		"Le donne, soltanto loro. E noi gnomi abbiamo un conto da far tornare: Gnomeregan ci è costata gran parte del popolo, e i trogg colpiscono ancora. Ogni bambino che nasce conta.",
+		"Mio padre diceva sempre che un popolo piccolo non può permettersi di rimpicciolire. Amo le donne, e farò i miei conti con una moglie e dei figli, per tutti noi.",
+	},
+	["rom.samesex.duty.human.f"] = {
+		"Io amo gli uomini, non le donne, e c'è dell'altro. Nel Westfall i Defias seppelliscono qualcuno ogni settimana. Stormwind ha bisogno di figli, e voglio dare la mia parte.",
+		"Mia nonna perse tre fratelli per mano degli orchi e diceva che un regno vive nelle sue culle. Io guardo agli uomini, e a un marito per i piccoli che servono a Stormwind.",
+	},
+	["rom.samesex.duty.human.m"] = {
+		"Il mio cuore va alle donne, e Redridge mi ha insegnato perché conta. Gli gnoll si prendono un contadino a settimana. Se non cresciamo figli, il regno si svuota.",
+		"I vecchi soldati di Stormwind dicono che ogni branda vuota aspetta un figlio che la occupi, un giorno. Il mio amore è per le donne, e con una moglie farò la mia parte per Stormwind.",
+	},
+	["rom.samesex.duty.nightelf.f"] = {
+		"Sono attratta dagli uomini, non dalle donne. E ora siamo mortali: ogni Sentinella che cade nell'Ashenvale è perduta per sempre. Il nostro popolo ha bisogno di figlie, e io le darò.",
+		"Le sacerdotesse dicono che i kaldorei devono imparare a contare le nascite, come chi vive poco. Il mio cuore sceglie gli uomini, e aiuterò a riempire di bambini le radure vuote.",
+	},
+	["rom.samesex.duty.nightelf.m"] = {
+		"Le donne hanno il mio cuore, la foresta il mio dovere. Satiri e asce dell'Orda dissanguano l'Ashenvale ogni giorno, e non viviamo più per sempre. Il nostro popolo deve avere figli.",
+		"Mia madre dice che Teldrassil sarà solo rami vuoti se non cresceremo figli e figlie a riempirla. Io amo le donne, e intendo darle ascolto.",
+	},
+	["rom.samesex.duty.orc.f"] = {
+		"Voglio gli uomini, non le donne. E i clan hanno bisogno di figli: i cannoni di Tiragarde sparano sulla nostra costa, i centauri razziano le Barrens. Ogni piccolo orco è un guerriero per il Durotar.",
+		"Nel mio clan si dice che un nome senza figli muore due volte. Il mio cuore sceglie gli uomini, e porterò avanti il nostro nome per l'Orda.",
+	},
+	["rom.samesex.duty.orc.m"] = {
+		"Io voglio le donne, non gli uomini. E l'Orda ha bisogno di sangue giovane: i Kul Tirani tengono Tiragarde, i quilboar razziano dalle Barrens. Senza figli e figlie, i clan si assottigliano.",
+		"Mio nonno diceva che i clan sono già morti una volta, nei campi; non li lasceremo morire di nuovo. Amo le donne, e darò figli al mio clan.",
+	},
+	["rom.samesex.duty.tauren.f"] = {
+		"Amo gli uomini, non le donne. E la tribù è assottigliata: Kolkar e Galak razziano le pianure ogni stagione. La Madre Terra ci chiede vitelli, e io le darò dei piccoli.",
+		"Cairne dice che le tribù ora sono una sola, e un popolo solo deve crescere per restare vivo. Amo gli uomini, e crescerò figli per Thunder Bluff.",
+	},
+	["rom.samesex.duty.tauren.m"] = {
+		"Sono le donne, non gli uomini, ad avere il mio cuore. E i centauri vengono per le mandrie ogni stagione; perdiamo guerrieri che non possiamo perdere. La tribù ha bisogno di figli e figlie, o Mulgore si svuota.",
+		"Gli anziani insegnano che ogni vitello è un dono della Madre Terra a tutta la tribù. Amo le donne, e porterò quel dono a casa, con figli miei.",
+	},
+	["rom.samesex.duty.troll.f"] = {
+		"Questo cuore va agli uomini, non alle donne. E i Darkspear sono pochi. Zalazane tiene le nostre isole, e ogni giorno qualcuno cade. La tribù ha bisogno di figli.",
+		"La vecchia nonna diceva che una tribù senza bambini smette di essere una tribù. Amo gli uomini, e darò ai Darkspear quello che serve.",
+	},
+	["rom.samesex.duty.troll.m"] = {
+		"Cerco le donne, non gli uomini. E i Darkspear non possono lasciare vuota nemmeno una culla: siamo pochi dalle Broken Isles, e i predoni arrivano ogni giorno. La tribù ha bisogno di figli.",
+		"Vol'jin ci dice che la tribù deve crescere di nuovo o sparire. Questo troll ama le donne, e darà ai Darkspear figli forti.",
+	},
+	["rom.samesex.fierce.f.far"] = {
+		"Audace, e l'audacia mi piace. Ma accanto a me, in battaglia e al focolare, voglio un uomo. Cercati un altro fuoco.",
+		"Io parlo dritto, quindi eccoti la verità: sono gli uomini a infiammarmi, non le donne. Nessuna offesa presa, nessuna data.",
+	},
+	["rom.samesex.fierce.f.near"] = {
+		"Hai fegato, sorella, e lo onoro. Ma il mio sangue si scalda solo per gli uomini. Abbiamo combattuto fianco a fianco, e lo faremo ancora.",
+		"Di tutte le donne che conosco, sei quella a cui affiderei le spalle. Il cuore no: quello va solo agli uomini. Amiche fino alla fine.",
+	},
+	["rom.samesex.fierce.m.far"] = {
+		"Dici quello che pensi, e lo rispetto. Ti dico il mio: io voglio le donne, nient'altro. Ora sappiamo entrambi come stanno le cose.",
+		"Nessun uomo mi ha mai acceso, e nessuno lo farà. Per le donne combatto e per le donne sospiro. Rispetto a te per averlo chiesto.",
+	},
+	["rom.samesex.fierce.m.near"] = {
+		"Hai fegato, fratello, più di tanti. Ma il mio cuore batte per le donne e non si lascia piegare. Stringimi il braccio: cavalchiamo ancora insieme.",
+		"Per te sanguinerei su qualsiasi campo. Ma l'amore lo do solo alle donne, sempre. Non azzardarti a diventare silenzioso con me per questo.",
+	},
+	["rom.samesex.forsaken.f.n1"] = {
+		"In questo petto è rimasto poco cuore, e quel poco conosce ancora solo gli uomini. Tienti il tuo calore; questo corpo non ne ha da restituire.",
+		"Anche morta, resto quella che ero: una donna che guardava gli uomini. La tomba di mio marito è a Brill. Lì è finito il mio ultimo calore.",
+		"Ho la pelle fredda e il cuore è quasi polvere, ma quella polvere ricorda ancora di aver voluto un uomo. Non una donna, cara. Nemmeno adesso.",
+	},
+	["rom.samesex.forsaken.f.n2"] = {
+		"Ho amato un uomo, a Lordaeron, quando ancora respiravo. Lo amo ancora, come posso. Il resto di me appartiene alla Dama Oscura, e niente di me si volge alle donne.",
+		"Mio marito riderebbe a vedere questa scena. No, cara. In vita ero una donna per gli uomini e lo sono nella morte, e Sylvanas ha il resto di me.",
+		"Tra il ricordo di mio marito e il lavoro per la Dama Oscura non resta spazio, e per una donna non ce n'è mai stato.",
+	},
+	["rom.samesex.forsaken.m.n1"] = {
+		"Quel che batte in me, quando batte, batte ancora per le donne. Questa carcassa fredda non può darti altro che una risposta onesta.",
+		"Sono morto da uomo che amava le donne, e la tomba non l'ha cambiato. Il nome di mia moglie è l'unico calore che mi resta, amico.",
+		"Mezzo ossa e mezzo cuciture, ecco cosa sono. Eppure quel poco cuore che ho tenuto è sempre stato per una donna, mai per un uomo. Scherzo macabro, vero?",
+	},
+	["rom.samesex.forsaken.m.n2"] = {
+		"Mia moglie morì nella pestilenza, viva fino alla fine. La custodisco in ciò che resta di me. Il resto serve la Dama Oscura. Per un uomo non c'è posto.",
+		"No. In vita volevo le donne, e nella morte voglio solo la vittoria della Dama Oscura. In nessuna delle due c'è posto per un uomo.",
+		"Ricordo le mani di mia moglie, calde, ad Andorhal. È l'unico cuore che mi resta, e Sylvanas comanda il resto. Niente di esso cerca un uomo.",
+	},
+	["rom.samesex.friend.f.n1"] = {
+		"Mi hai illuminato la giornata, a dirmelo. Ma il mio cuore risponde solo agli uomini. Tu e io restiamo amiche, e questo non cambia.",
+		"Sono lusingata oltre ogni parola, davvero. Però io mi innamoro degli uomini, mai delle donne. Siediti con me lo stesso: resti mia amica.",
+		"È la cosa più carina che sento da un mese. Ma io amo gli uomini, soltanto loro. Non osare smettere di essermi amica per questo.",
+	},
+	["rom.samesex.friend.f.n2"] = {
+		"Che tesoro che sei. Mi hai commossa, davvero. Ma ho sempre voluto solo un uomo accanto. Il tuo posto da amica resta tuo, sempre.",
+		"Arrossire, io? Sì, un poco. Il mio cuore guarda agli uomini e non si volta, ma non c'è nessuna con cui berrei più volentieri che con te.",
+		"Sono onorata che tu mi guardi così. Ma le donne non mi attirano; gli uomini sì. Quello che siamo da amiche resta com'è.",
+	},
+	["rom.samesex.friend.m.n1"] = {
+		"Accidenti! Mi fai sorridere come uno sciocco. Però mi attirano le donne, solo loro. Ma sei mio amico, e questo non si muove di un passo.",
+		"È una bella cosa da dire a un uomo, e sono fiero che tu l'abbia detta a me. Ma il mio cuore guarda alle donne. Restiamo amici, tu e io.",
+		"Ebbene, sono lusingato, e non fingerò il contrario. Ma io voglio una donna, non un uomo. La nostra amicizia resta salda come prima.",
+	},
+	["rom.samesex.friend.m.n2"] = {
+		"Mi hai scaldato un vecchio cuore. Non posso darti quello che chiedi: amo le donne, non gli uomini. Ma un amico l'avrai, finché sto in piedi.",
+		"Sono onorato, davvero. Solo che un uomo non mi ha mai attirato, e non succederà. Siediti, prendi una birra, e andiamo avanti da amici quali siamo.",
+		"Pochi lo direbbero così apertamente, e lo rispetto. Ma io corteggio le donne. Resti l'amico che vorrei alle mie spalle.",
+	},
+	["rom.samesex.gruff.f.far"] = {
+		"No. A me piacciono gli uomini. È tutto qui, e senza offesa.",
+		"Risparmia il fiato. Ho sempre guardato solo gli uomini, e non cambierà. Buona giornata.",
+	},
+	["rom.samesex.gruff.f.near"] = {
+		"Mah. Hai un lato tenero, te lo concedo. Ma a me vanno gli uomini, da sempre. Ora siediti e bevi con me come se niente fosse.",
+		"Non farmelo ripetere. Il mio cuore sceglie gli uomini, non le donne. Resti mia amica, e chi ti dà fastidio se la vede con me.",
+	},
+	["rom.samesex.gruff.m.far"] = {
+		"Non fa per me. Sono uno che cerca una donna, punto e basta. Nessun rancore.",
+		"Mh. A farmi girare la testa sono le donne, forestiero. Non c'è altro da dire.",
+	},
+	["rom.samesex.gruff.m.near"] = {
+		"Bah, sentimentale. Io sto con le donne, lo sai. Tra noi non cambia niente. Passami il pane.",
+		"Per te prenderei un'ascia in pieno petto, lo sai. Ma io corteggio solo donne, e la storia finisce lì. Restiamo fratelli, intesi?",
+	},
+	["rom.samesex.guard.f"] = {
+		"Sono di guardia, quindi in breve: mi attraggono gli uomini, non le donne. Prosegui pure, e stai lontana dai guai.",
+		"Trenta notti su queste mura e nessuno mi ha detto niente di più dolce. Eppure lascerei il turno solo per un uomo. Strade sicure, amica.",
+	},
+	["rom.samesex.guard.m"] = {
+		"Piano, piano. Io custodisco la porta, e il mio cuore lo tengo per le donne. Senza offesa, e la strada per te è aperta.",
+		"Il capitano mi scuoierebbe se chiacchierassi in servizio, quindi te lo dico chiaro: mi piacciono le donne, solo le donne. Cammina sicuro in città.",
+	},
+	["rom.samesex.innkeeper.f"] = {
+		"Verso da bere a chiunque entri, ma il cuore lo perdo solo per qualche uomo al bancone. Il prossimo bicchiere te lo offro io, cara, e finisce lì.",
+		"Carino da parte tua, e da questo bancone ne ho sentite di peggio. Ma è per gli uomini che lascio la candela accesa alla finestra. La stanza resta tua per la notte.",
+	},
+	["rom.samesex.innkeeper.m"] = {
+		"Pulisco questo bancone da vent'anni, e in tutto quel tempo dall'altra parte mi hanno colpito solo le donne. Resta, mangia, scaldati: questo posso offrirtelo.",
+		"Detto con garbo, ne sono certo, ma il mio cuore di oste è sempre stato per le donne. In compenso lo stufato è caldo e il letto pulito.",
+	},
+	["rom.samesex.insist.f.far"] = {
+		"No. Ti ho già risposto. Mi attirano gli uomini. Buona giornata.",
+		"Ho dato la mia risposta, e resta quella. Uomini, non donne. Smettila, per favore.",
+		"Di nuovo? La risposta è la stessa. Voglio un uomo. Finisce qui.",
+	},
+	["rom.samesex.insist.f.n1"] = {
+		"Ne abbiamo già parlato, e la mia risposta non è cambiata. Mi attirano gli uomini, non le donne. Ti prego, lasciamola lì.",
+		"Me lo chiedi di nuovo, e di nuovo ti rispondo con la gentilezza della prima volta: il mio cuore va agli uomini. Non chiedermelo più.",
+		"Ti ho detto dove sta il mio cuore, e sta con gli uomini. Ti chiederei di non tornarci sopra.",
+	},
+	["rom.samesex.insist.f.n2"] = {
+		"No. Lo stesso no di prima, e domani sarà uguale. Io amo gli uomini, e la cosa finisce qui.",
+		"La mia risposta la conosci già. Le donne non mi attirano, e chiederlo ancora non cambierà nulla. Parliamo d'altro.",
+		"Basta, per favore. Sono stata sincera con te ogni volta. Voglio un uomo. Vorrei che ci fermassimo qui.",
+	},
+	["rom.samesex.insist.f.near"] = {
+		"Ti prego, non chiedermelo ancora. Mi fa un po' male dirti di nuovo di no. Mi attirano gli uomini, e voglio tenerti come amica. Lasciamo stare.",
+		"Ne abbiamo già parlato, cara. La mia risposta è la stessa: gli uomini, solo loro. Se insisti temo che si metta tra noi, e non lo voglio.",
+		"Sono stanca di ripeterlo, e mi dispiace esserlo. Le donne non mi attirano. Lasciamola qui, per tutte e due, così restiamo come siamo.",
+	},
+	["rom.samesex.insist.m.far"] = {
+		"No. La mia risposta l'hai avuta. Io sto con le donne. Buona giornata.",
+		"Ho detto di no, e lo pensavo. Solo donne. Chiudiamola qui.",
+		"Di nuovo? Stessa risposta. Voglio una donna. Abbiamo finito.",
+	},
+	["rom.samesex.insist.m.n1"] = {
+		"Di questo abbiamo già parlato. Io guardo alle donne, non agli uomini, e non è cambiato dall'ultima volta. Lasciamo perdere.",
+		"Ti ho già dato una risposta onesta. Te la ridò, senza durezza: amo le donne. Non chiedermelo più.",
+		"Hai chiesto, e ho risposto, più di una volta ormai. Il mio cuore è per le donne. Ti sarei grato se lasciassi correre.",
+	},
+	["rom.samesex.insist.m.n2"] = {
+		"No. Stessa risposta di prima, e sarà la stessa la prossima volta. Le donne, amico. Solo le donne.",
+		"Speravo che la cosa fosse chiusa. Gli uomini non mi attirano, e chiederlo non lo cambierà. Mettiamoci una pietra sopra.",
+		"Adesso basta. Sono stato paziente e resterò cortese, ma la mia risposta è ferma: voglio una donna.",
+	},
+	["rom.samesex.insist.m.near"] = {
+		"Fratello, ti prego. Ogni volta che chiedi devo dirti di nuovo di no, e ci logora tutti e due. Amo le donne. Lascia stare, e teniamo intera la nostra amicizia.",
+		"Ancora questo discorso? Mi attirano le donne, e sarà sempre così. Se insisti un'altra volta temo che guasti quello che abbiamo, e mi dispiacerebbe.",
+		"Mi brucia un po', sentirmelo chiedere ancora. La risposta è la stessa: le donne. Mi sei troppo caro per lasciare che questo continui a mettersi tra noi.",
+	},
+	["rom.samesex.melancholic.f.far"] = {
+		"Che strano, essere desiderata in un giorno così grigio. Ma il mio cuore pende da sempre dalla parte degli uomini. Mi dispiace, davvero.",
+		"Sei gentile anche solo ad accorgerti di me. Però ho sempre sospirato soltanto per gli uomini, e non voglio che tu speri invano.",
+	},
+	["rom.samesex.melancholic.f.near"] = {
+		"Cara, vorrei poterti dare la risposta che speri. Ma ho sempre amato solo gli uomini, come la pioggia sa solo cadere. Resta accanto a me lo stesso.",
+		"Mi fa un po' male dire di no proprio a te. Il mio cuore cerca gli uomini, l'ha sempre fatto. Le nostre lunghe chiacchierate alla finestra restano tue.",
+	},
+	["rom.samesex.melancholic.m.far"] = {
+		"Parli con dolcezza, e te ne sono grato. Ma gli unici volti che mi tormentano sono di donna. Perdonami.",
+		"Ho amato e ho perso, e ogni volta era una donna. Sono fatto così. Mi spiace deluderti.",
+	},
+	["rom.samesex.melancholic.m.near"] = {
+		"Sei sempre stato tu a vedermi chiaro. Allora ascoltami chiaro anche tu: solo le donne mi hanno mai tenuto il cuore. Eppure senza la tua amicizia sarei perso.",
+		"Mi porto dentro una vecchia nostalgia per una donna che ho conosciuto, e non ho mai desiderato un uomo. Siediti con me un poco, come fanno gli amici.",
+	},
+	["rom.samesex.merchant.f"] = {
+		"Le lusinghe non abbassano i miei prezzi, e nemmeno conquistano il mio cuore: quello va agli uomini, sempre e soltanto. Ti serve altro?",
+		"Peso ogni moneta due volte, e conosco il mio cuore altrettanto bene: io voglio gli uomini. Allora, compri qualcosa?",
+	},
+	["rom.samesex.merchant.m"] = {
+		"Un bel complimento, e pure gratis, il mio prezzo preferito. Ma vendo a tutti e corteggio solo le donne. Te lo incarto?",
+		"Ogni affare su questo banco è onesto, quindi eccone un altro: sono attratto dalle donne, non dagli uomini. La merce resta lì da guardare.",
+	},
+	["rom.samesex.merciful.f.far"] = {
+		"Grazie, è stato coraggioso da parte tua. Voglio essere sincera, con garbo: il mio cuore va solo agli uomini. Spero di non averti ferita.",
+		"È stato dolce da parte tua chiedermelo, e mi ha commossa. Ma sono attratta dagli uomini, soltanto da loro. Va' serena, viaggiatrice.",
+	},
+	["rom.samesex.merciful.f.near"] = {
+		"Vieni qui, lasciami stringerti le mani un momento. Ti voglio bene da amica con tutta me stessa, ma il mio cuore è fatto per gli uomini. Tra noi non si perde nulla.",
+		"Non voglio che tu ti senta sciocca per questo. Tengo moltissimo a te, solo che ho sempre amato gli uomini, mai le donne. Resti la mia amica più cara.",
+	},
+	["rom.samesex.merciful.m.far"] = {
+		"Sono onorato che tu lo dica, e lo penso davvero. Ma sono le donne ad attrarmi. Spero che tu trovi ciò che cerchi.",
+		"Ti prego, non crucciarti. Hai chiesto con garbo e con garbo rispondo: amo le donne, non gli uomini. Prosegui in pace.",
+	},
+	["rom.samesex.merciful.m.near"] = {
+		"Non lascerò che questo ti renda timido con me. Mi sei caro, ma ho occhi d'amore solo per le donne. Domani saremo amici come lo eravamo oggi.",
+		"Grazie per avermelo confidato. Devo dirti il vero: cerco soltanto il cuore di una donna. Il tuo posto accanto al mio fuoco resta tuo.",
+	},
+	["rom.samesex.questgiver.f"] = {
+		"Ho lupi sulle colline e lettere da consegnare, non c'è spazio per queste cose. E a dire il vero mi piacciono solo gli uomini. Accetti l'incarico?",
+		"Gentile davvero, ma il cuore lo do agli uomini e le commissioni agli avventurieri. Per te è aperta solo la seconda strada.",
+	},
+	["rom.samesex.questgiver.m"] = {
+		"Ci sono guai al mulino e banditi sulla strada, e tu mi porti parole dolci. Io corteggio le donne, amico. I banditi, però, sono tutti tuoi.",
+		"Lasciami essere chiaro prima di darti questa mappa: sono le donne quelle che amo. Il lavoro, invece, te lo do volentieri.",
+	},
+	["rom.samesex.resolute.f.far"] = {
+		"Ti rispondo chiaro. Io amo gli uomini, e nessun altro. Grazie comunque per la parola gentile.",
+		"La mia risposta è no, e resterà no. Al mio fianco voglio un uomo, non una donna. Buon vento a te.",
+	},
+	["rom.samesex.resolute.f.near"] = {
+		"Sarò onesta, perché a te devo l'onestà. Amo gli uomini, e questo in me è fermo come pietra. E tu sei mia amica: anche questo è fermo.",
+		"No, cara. Il mio cuore va agli uomini e lì rimane. Ma io non vado da nessuna parte, e nemmeno la nostra amicizia.",
+	},
+	["rom.samesex.resolute.m.far"] = {
+		"Sarò chiaro con te. Corteggio le donne e nessun altro. Buona giornata, viaggiatore.",
+		"La mia risposta è semplice e non cambierà: voglio l'amore di una donna, non di un uomo. Va' pure, e nessun rancore tra noi.",
+	},
+	["rom.samesex.resolute.m.near"] = {
+		"Sei mio amico, quindi ti meriti la verità. Amo le donne, le ho sempre amate e sempre le amerò. E alla mia tavola un posto per te ci sarà sempre.",
+		"No, fratello. Il mio cuore è puntato sulle donne, fermo come una chiglia. Ma ciò che abbiamo costruito da amici regge, e continuerà a reggere.",
+	},
+	["rom.samesex.stoic.f.far"] = {
+		"Ti ringrazio per la gentilezza. Il mio cuore è attratto soltanto dagli uomini, perciò devo rifiutare.",
+		"È un'offerta gentile. Eppure è la compagnia di un uomo che cerco, mai quella di una donna. Fermiamoci qui.",
+	},
+	["rom.samesex.stoic.f.near"] = {
+		"Mi onori, e non fingerò il contrario. Ma solo gli uomini hanno mai mosso il mio cuore. Ciò che ci lega come amiche resta, intatto.",
+		"Ti ascolto, e custodisco le tue parole con cura. Il mio amore è sempre andato agli uomini. La nostra amicizia resta salda come stamattina.",
+	},
+	["rom.samesex.stoic.m.far"] = {
+		"Una parola cortese, e la ricambio. Mi attraggono solo le donne. Questa è la mia risposta.",
+		"Sarò franco con te. Desidero le donne, non gli uomini. Va' in pace.",
+	},
+	["rom.samesex.stoic.m.near"] = {
+		"Apprezzo ciò che hai detto, e il coraggio che ti è costato. Ma il mio cuore risponde solo alle donne. Resti mio amico, e nulla di questo si riduce.",
+		"Lascia che risponda con la stessa onestà con cui hai chiesto. Amo le donne, soltanto le donne. Per il resto hai la mia fiducia e il mio scudo, come prima.",
+	},
+	["rom.samesex.stranger.f.n1"] = {
+		"Gentile da parte tua, ma no. Il mio sguardo cerca gli uomini, da sempre.",
+		"Grazie, davvero. Però le donne non mi attirano: è un uomo che mi fa voltare.",
+		"Sei cara a dirlo. Ma il mio cuore risponde soltanto agli uomini, mi spiace.",
+	},
+	["rom.samesex.stranger.f.n2"] = {
+		"No, viaggiatrice. I miei sorrisi li tengo per gli uomini, da sempre.",
+		"Una parola gentile, e te ne ringrazio. Ma io corteggio uomini, non donne.",
+		"Devo dirti di no. Una donna non mi ha mai smossa così; un uomo sì.",
+	},
+	["rom.samesex.stranger.m.n1"] = {
+		"Gentile, ma no. Io guardo alle donne, e a nessun altro.",
+		"Ti ringrazio, straniero. Ma accanto vorrei una donna, non un uomo.",
+		"Non fa per me, amico. Ho sempre corteggiato donne, e così resterà.",
+	},
+	["rom.samesex.stranger.m.n2"] = {
+		"No, ma chiedere non è un torto. Io sono uno che vuole una donna al fianco.",
+		"Devo declinare. Gli uomini non mi attirano; le donne sì, soltanto loro.",
+		"Mh. Uno sguardo generoso, ma sprecato con me. Ho occhi solo per le donne.",
+	},
+	["rom.samesex.trainer.f"] = {
+		"Concentrati, per favore. Ti insegnerò tutto ciò che so, ma il mio cuore è per gli uomini, e preferisco chiarirlo prima della prossima lezione.",
+		"Hai occhio per la tecnica, te lo riconosco. Ma in quel modo guardo solo gli uomini. Torniamo alla lezione, allora, e ricominciamo da capo.",
+	},
+	["rom.samesex.trainer.m"] = {
+		"Tra una lezione e l'altra, allora, una risposta veloce: amo le donne, non gli uomini. Ora rifammelo vedere, più lento.",
+		"Ho addestrato cento allievi senza mai mescolare le cose, e poi è alle donne che va il mio cuore. Allenati sodo: terrò d'occhio i tuoi progressi.",
+	},
 }, "base_romance")

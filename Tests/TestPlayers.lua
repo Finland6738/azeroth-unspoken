@@ -161,8 +161,8 @@ end
 ---------------------------------------------------------------------------
 T.run("a player record has a user block and a seen block", function()
 	Fresh()
-	T.eq(R.VERSION, 10, "relationships.version is 10 (ADR 0061 made it 10; #112 made it 9: seen.guid; N5 #217 made it 5: favours, nicknames; N6 #218 6: towns, town, heard, rival; N1 #213 7: foe, home; N8 #220 8: pets, letters)")
-	T.eq(NS.cdb.relationships.version, 10, "a new character starts at version 10")
+	T.eq(R.VERSION, 11, "relationships.version is 11 (ADR 0062 made it 11; ADR 0061 10; #112 made it 9: seen.guid; N5 #217 made it 5: favours, nicknames; N6 #218 6: towns, town, heard, rival; N1 #213 7: foe, home; N8 #220 8: pets, letters)")
+	T.eq(NS.cdb.relationships.version, 11, "a new character starts at version 11")
 	local key, rec = Person("Aldric-Stormrage", { trust = 55, affection = 45 })
 	T.ok(type(rec.user) == "table" and type(rec.seen) == "table", "both blocks exist")
 	for _, flat in ipairs({ "first", "last", "count", "trust", "affection", "label", "note", "tags", "traits", "role" }) do

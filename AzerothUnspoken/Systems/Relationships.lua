@@ -135,7 +135,7 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 local R = NS:RegisterModule("relations")
 NS.Relationships = R
 
-R.VERSION = 10                 -- forma dei dati in AzerothUnspokenCharacterDB.relationships (2: user/seen, #107; 3: met, race, #214; 4: promises, marks, oathT, #216; 5: favour, favourT, favourN, quests, nick, #217; 6: towns, town, heard, rival, #218; 7: foe, home, town betray/host/foe, #213; 8: pets, letterT, mourned, letter, #220; 9: seen.guid of players, #112; 10: romance, beloved, ADR 0061)
+R.VERSION = 11                 -- forma dei dati in AzerothUnspokenCharacterDB.relationships (2: user/seen, #107; 3: met, race, #214; 4: promises, marks, oathT, #216; 5: favour, favourT, favourN, quests, nick, #217; 6: towns, town, heard, rival, #218; 7: foe, home, town betray/host/foe, #213; 8: pets, letterT, mourned, letter, #220; 9: seen.guid of players, #112; 10: romance, beloved, ADR 0061; 11: romance stage samesex and its attempts ss, ADR 0062)
 R.MAX_NPCS = 1000
 R.COMPACT_NPCS = 900           -- dopo una compattazione se ne tengono 900
 R.MAX_PLAYERS = 300
@@ -1395,6 +1395,7 @@ function R:Sanitize()
 		NS.Diagnostics:Error("relations", ("relationships.version %d > %d: sola lettura"):format(v, self.VERSION))
 		return 0
 	end
+	-- version 11 (ADR 0062): the stage `samesex` and its counter `ss` of `romance` are new; nothing older has them.
 	-- version 10 (ADR 0061): `romance` and `beloved` start absent; R.SanitizeRomance (Systems/Romance.lua) turns a vow of
 	-- an older version into the stage `vowed` (one beloved, the others `past`).
 	-- versions 2 to 7 need no migration of NPC records: the fields of later versions (met, race: 3; promises, marks,
@@ -2023,6 +2024,16 @@ function R:RomanceEligible(npcID)
 	if not ((mine == 2 or mine == 3) and kin.sex) then return false, "unknown" end
 	if mine == kin.sex then return false, "sex" end
 	return true
+end
+
+---ADR 0062: whether this NPC may be offered a flirt that it always declines: a humanoid of the character's own sex,
+---both sexes known (the same readings as R:RomanceEligible). A separate question: the fixed rule of ADR 0037 is not
+---touched, and nothing of romance itself (attraction, stages, the beloved, the vow) ever follows from it.
+---@param npcID integer
+---@return boolean
+function R:SameSexFlirtEligible(npcID)
+	local ok, why = self:RomanceEligible(npcID)
+	return not ok and why == "sex"
 end
 
 ---@param band string a disposition band

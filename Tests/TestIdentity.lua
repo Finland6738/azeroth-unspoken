@@ -465,8 +465,8 @@ end)
 ---------------------------------------------------------------------------
 T.run("identity: saved data, version 9: GUIDs of older files are not trusted, bad and duplicate ones are dropped", function()
 	Fresh()
-	T.eq(R.VERSION, 10, "relationships.version is 10 (ADR 0061 made it 10; #112: seen.guid)")
-	T.eq(Config.characterDefaults.relationships.version, 10, "the defaults follow")
+	T.eq(R.VERSION, 11, "relationships.version is 11 (ADR 0062 made it 11; ADR 0061 10; #112: seen.guid)")
+	T.eq(Config.characterDefaults.relationships.version, 11, "the defaults follow")
 	local function Seen(guid) return { first = 1, last = 2, count = 1, guid = guid } end
 	-- a version 8 file: the addon never wrote a GUID, so one found there is not trusted
 	NS.cdb.relationships = { version = 8, npcs = {}, players = {

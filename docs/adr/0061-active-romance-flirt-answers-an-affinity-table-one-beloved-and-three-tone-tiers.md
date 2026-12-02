@@ -3,6 +3,9 @@
 - Status: Accepted (design, step R0; the engine, the interface, the content and the 18+ pack come in R1-R4, and nothing of
   it has been tried in the game client)
 - Date: 2026-11-24 (the owner's decisions of the same day; extends [ADR 0037](0037-romance-with-npcs-opposite-sex-and-the-vow.md))
+- Amended by [ADR 0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) (2026-12-02): with a humanoid NPC
+  of the character's own sex the flirt answers appear too (every other gate of point 1 holds) and are always refused
+  (events `npcd_romance_samesex` and `npcd_romance_samesex_insist`, stage `samesex`, `relationships.version` 11).
 
 ## Context
 
