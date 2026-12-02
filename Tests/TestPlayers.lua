@@ -237,10 +237,10 @@ T.run("migration of relationships.version 1 to 2", function()
 	T.eq(dara.seen.count, 0, "negative count"); T.eq(dara.seen.kinds.group, 2, "valid kind kept"); T.eq(dara.seen.kinds["Bad Kind"], nil, "bad kind dropped")
 	T.ok(#dara.seen.facts == 2 and dara.seen.facts[1].text == nil, "bad facts dropped and no text field survives")
 	-- data from a newer version stays read-only and untouched
-	NS.cdb.relationships = { version = 11, npcs = {}, players = { ["Eve-Stormrage"] = { user = { future = true }, seen = { first = 1 }, nickname = "x" } } }
+	NS.cdb.relationships = { version = 12, npcs = {}, players = { ["Eve-Stormrage"] = { user = { future = true }, seen = { first = 1 }, nickname = "x" } } }
 	R.readOnly = false
 	R:Sanitize()
-	T.ok(R.readOnly and NS.cdb.relationships.players["Eve-Stormrage"].nickname == "x" and NS.cdb.relationships.version == 11, "version 11: read-only, intact")
+	T.ok(R.readOnly and NS.cdb.relationships.players["Eve-Stormrage"].nickname == "x" and NS.cdb.relationships.version == 12, "version 12: read-only, intact")
 	Fresh()
 end)
 

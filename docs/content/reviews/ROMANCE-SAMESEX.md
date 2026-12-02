@@ -10,7 +10,7 @@
 enUS:
 > Oh, I have gone red, have I not? You are kind, and I like our talks, but men are the ones I am drawn to. Only men.
 > That is... very sweet. I should say it plainly, though: I am not drawn to women. My fancy has always run toward men.
-> Forgive me for blushing like a girl. I am honoured, truly, but it is a man's hand I hope to hold someday, not a woman's.
+> Forgive me for blushing like a girl. I am honored, truly, but it is a man's hand I hope to hold someday, not a woman's.
 
 itIT:
 > Oh, sono diventata rossa, vero? Sei gentile e mi piace parlare con te, ma sono gli uomini ad attirarmi. Solo loro.
@@ -68,8 +68,8 @@ itIT:
 - verdict: [ ] ok  [ ] fix  [ ] reject
 
 enUS:
-> I'll not lead you on: my heart has only ever answered a woman's voice. I want a wife, a plot in Elwynn, and a son to teach the plough.
-> Kindly meant, I can tell, but it is women who turn my head. I have a lass in Lakeshire, and I pray we fill a house with children before I grey.
+> I'll not lead you on: my heart has only ever answered a woman's voice. I want a wife, a plot in Elwynn, and a son to teach the plow.
+> Kindly meant, I can tell, but it is women who turn my head. I have a lass in Lakeshire, and I pray we fill a house with children before I turn gray.
 > Not me, friend. I long for a woman, always have, and the day I hold a daughter of hers and mine will be the finest of my life.
 
 itIT:
@@ -195,7 +195,7 @@ itIT:
 enUS:
 > You sweet thing. I am touched, I am. But I have only ever wanted a man beside me. You keep your place as my friend, always.
 > Blushing, me? Yes, a little. My heart is set toward men and will not turn, but there is no one I would rather share a drink with than you.
-> Honoured, that you would look at me that way. Women do not draw me, though; men do. What we have as friends stays just as it is.
+> Honored, that you would look at me that way. Women do not draw me, though; men do. What we have as friends stays just as it is.
 
 itIT:
 > Che tesoro che sei. Mi hai commossa, davvero. Ma ho sempre voluto solo un uomo accanto. Il tuo posto da amica resta tuo, sempre.
@@ -221,7 +221,7 @@ itIT:
 - verdict: [ ] ok  [ ] fix  [ ] reject
 
 enUS:
-> Steady, now. I keep the gate, and I keep my heart for women. No offence, and the road's open to you.
+> Steady, now. I keep the gate, and I keep my heart for women. No offense, and the road's open to you.
 > My captain would have my hide for chatting on duty, so plainly: I fancy women, only women. Walk safe in the city.
 
 itIT:

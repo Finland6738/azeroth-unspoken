@@ -760,7 +760,7 @@ T.run("saved data: version 8, pets cleaned and capped, no GUID; version 7 loads;
 	R:Reset("npcs")
 	T.eq(next(R:Data().pets), nil, "reset npcs: the pets go too")
 	-- a newer version: read only, and the module keeps nothing
-	NS.cdb.relationships = { version = 11, npcs = {}, players = {}, pets = { [1] = { future = true } } }
+	NS.cdb.relationships = { version = 12, npcs = {}, players = {}, pets = { [1] = { future = true } } }
 	R:Sanitize()
 	T.eq(R.readOnly, true, "a newer version: read only")
 	Call()

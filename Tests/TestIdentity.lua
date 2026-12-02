@@ -496,7 +496,7 @@ T.run("identity: saved data, version 9: GUIDs of older files are not trusted, ba
 	T.eq(d.players["Fay-Stormrage"].seen.guid, B1, "another valid one is kept")
 	T.eq(Count(d.players), 6, "no person was dropped for it")
 	-- a newer file is read only and left intact
-	NS.cdb.relationships = { version = 11, npcs = {}, players = { ["Aldric-Stormrage"] = { user = {}, seen = Seen(A1), future = 1 } } }
+	NS.cdb.relationships = { version = 12, npcs = {}, players = { ["Aldric-Stormrage"] = { user = {}, seen = Seen(A1), future = 1 } } }
 	R.readOnly = false
 	R:Sanitize()
 	T.ok(R.readOnly and NS.cdb.relationships.players["Aldric-Stormrage"].future == 1, "a newer version is read only and intact")

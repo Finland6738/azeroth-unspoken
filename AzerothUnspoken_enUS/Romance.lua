@@ -678,7 +678,7 @@ NS:AddTexts("enUS", {
 	["rom.samesex.acq.f.n1"] = {
 		"Oh, I have gone red, have I not? You are kind, and I like our talks, but men are the ones I am drawn to. Only men.",
 		"That is... very sweet. I should say it plainly, though: I am not drawn to women. My fancy has always run toward men.",
-		"Forgive me for blushing like a girl. I am honoured, truly, but it is a man's hand I hope to hold someday, not a woman's.",
+		"Forgive me for blushing like a girl. I am honored, truly, but it is a man's hand I hope to hold someday, not a woman's.",
 	},
 	["rom.samesex.acq.f.n2"] = {
 		"I hardly know where to put my eyes. You have been good company, but I am not made to love women; it is men I dream of.",
@@ -697,14 +697,14 @@ NS:AddTexts("enUS", {
 	},
 	["rom.samesex.cheerful.f.far"] = {
 		"Ha! That is sweetly said, and it made me blush, but only a man with a beard and bad jokes makes me giddy.",
-		"You have a kind tongue, traveller! Save it for someone else, though; my eye wanders after the lads, never the lasses.",
+		"You have a kind tongue, traveler! Save it for someone else, though; my eye wanders after the lads, never the lasses.",
 	},
 	["rom.samesex.cheerful.f.near"] = {
 		"You goose, you'll make me spill my tea! I love you dearly, but only men set my heart skipping, so you're stuck being my best friend.",
 		"Stop, stop, I'm laughing too hard! My fancy runs to men and always has. But you and me, we keep our evenings of gossip, yes?",
 	},
 	["rom.samesex.cheerful.m.far"] = {
-		"Ha, a bold compliment, and I'll take it with a grin! But my eyes only follow the ladies, so no harm done, traveller.",
+		"Ha, a bold compliment, and I'll take it with a grin! But my eyes only follow the ladies, so no harm done, traveler.",
 		"Kind words always land well with me! Still, it's a lady's smile I go weak for, not a fellow's, so let's leave it at a cheerful nod.",
 	},
 	["rom.samesex.cheerful.m.near"] = {
@@ -737,8 +737,8 @@ NS:AddTexts("enUS", {
 		"No, dear, my eye goes to the men at the harvest, not the women. Someday I mean to wed one and rock my own babe to sleep, the way my mother rocked me.",
 	},
 	["rom.samesex.child.human.m"] = {
-		"I'll not lead you on: my heart has only ever answered a woman's voice. I want a wife, a plot in Elwynn, and a son to teach the plough.",
-		"Kindly meant, I can tell, but it is women who turn my head. I have a lass in Lakeshire, and I pray we fill a house with children before I grey.",
+		"I'll not lead you on: my heart has only ever answered a woman's voice. I want a wife, a plot in Elwynn, and a son to teach the plow.",
+		"Kindly meant, I can tell, but it is women who turn my head. I have a lass in Lakeshire, and I pray we fill a house with children before I turn gray.",
 		"Not me, friend. I long for a woman, always have, and the day I hold a daughter of hers and mine will be the finest of my life.",
 	},
 	["rom.samesex.child.nightelf.f"] = {
@@ -767,7 +767,7 @@ NS:AddTexts("enUS", {
 		"I am drawn to men, and only men. One day I want a mate, and a son taking his first wobbling steps in the grass of Mulgore.",
 	},
 	["rom.samesex.child.tauren.m"] = {
-		"You honour me, but my heart answers only to women. I hope the Earth Mother gives me a wife, and a son to walk the herds beside me.",
+		"You honor me, but my heart answers only to women. I hope the Earth Mother gives me a wife, and a son to walk the herds beside me.",
 		"No. I look for a woman to share my tent, and I dream of a calf of my own, a little one tangled in my mane.",
 		"It is women I am drawn to, gentle one. Some spring I want to watch my daughter run among the kodo of Mulgore.",
 	},
@@ -793,7 +793,7 @@ NS:AddTexts("enUS", {
 	},
 	["rom.samesex.close.m.n1"] = {
 		"Brother, come here. You are dear to me as anyone in this world, but I am drawn to women and only women. Do not ever think you have lost me over this.",
-		"I know what it cost you to say that, and I honour it. My heart turns to women; it cannot be otherwise. But you are kin to me now, and that stays.",
+		"I know what it cost you to say that, and I honor it. My heart turns to women; it cannot be otherwise. But you are kin to me now, and that stays.",
 		"Easy, easy. You have not spoiled anything. I am a man who loves women, that is the whole of it. You are still the one I trust above all.",
 	},
 	["rom.samesex.close.m.n2"] = {
@@ -862,7 +862,7 @@ NS:AddTexts("enUS", {
 		"I never dance around a thing, so here it is: men are what set me burning, not women. No insult taken, none given.",
 	},
 	["rom.samesex.fierce.f.near"] = {
-		"You have courage, sister, and I honour it. But my blood only runs hot for men. We fought side by side, and we still will.",
+		"You have courage, sister, and I honor it. But my blood only runs hot for men. We fought side by side, and we still will.",
 		"Of all the women I know, you are the one I'd trust with my back. Not with my heart, though; that one answers to men alone. Friends to the end.",
 	},
 	["rom.samesex.fierce.m.far"] = {
@@ -901,7 +901,7 @@ NS:AddTexts("enUS", {
 	["rom.samesex.friend.f.n2"] = {
 		"You sweet thing. I am touched, I am. But I have only ever wanted a man beside me. You keep your place as my friend, always.",
 		"Blushing, me? Yes, a little. My heart is set toward men and will not turn, but there is no one I would rather share a drink with than you.",
-		"Honoured, that you would look at me that way. Women do not draw me, though; men do. What we have as friends stays just as it is.",
+		"Honored, that you would look at me that way. Women do not draw me, though; men do. What we have as friends stays just as it is.",
 	},
 	["rom.samesex.friend.m.n1"] = {
 		"Ha! You have got me grinning like a fool. I am drawn to women, though, only women. But you are my friend, and that is not going anywhere.",
@@ -910,11 +910,11 @@ NS:AddTexts("enUS", {
 	},
 	["rom.samesex.friend.m.n2"] = {
 		"You have warmed an old heart there. I cannot give you what you ask; I love women, not men. But a friend you will have, as long as I stand.",
-		"I am honoured, truly. Only, I have never been drawn to a man, and will not be. Sit, have an ale, and let us go on as the friends we are.",
+		"I am honored, truly. Only, I have never been drawn to a man, and will not be. Sit, have an ale, and let us go on as the friends we are.",
 		"Not many would say that so openly, and I respect it. But it is women I court. You are still the friend I would want at my back.",
 	},
 	["rom.samesex.gruff.f.far"] = {
-		"No. I like men. That's the whole of it, and no offence meant.",
+		"No. I like men. That's the whole of it, and no offense meant.",
 		"Save your breath. I've only ever had eyes for men, and that won't change. Good day.",
 	},
 	["rom.samesex.gruff.f.near"] = {
@@ -934,7 +934,7 @@ NS:AddTexts("enUS", {
 		"Thirty nights on this wall and nobody's said a sweeter thing to me. Still, it's a man I'd trade my watch for. Safe roads, friend.",
 	},
 	["rom.samesex.guard.m"] = {
-		"Steady, now. I keep the gate, and I keep my heart for women. No offence, and the road's open to you.",
+		"Steady, now. I keep the gate, and I keep my heart for women. No offense, and the road's open to you.",
 		"My captain would have my hide for chatting on duty, so plainly: I fancy women, only women. Walk safe in the city.",
 	},
 	["rom.samesex.innkeeper.f"] = {
@@ -986,7 +986,7 @@ NS:AddTexts("enUS", {
 		"It stings a bit, being asked again. My answer is the same: women. You matter too much to me to let this keep coming between us. Leave it be.",
 	},
 	["rom.samesex.melancholic.f.far"] = {
-		"How strange, to be wanted on such a grey day. But my heart has always leaned toward men. I am sorry, truly.",
+		"How strange, to be wanted on such a gray day. But my heart has always leaned toward men. I am sorry, truly.",
 		"You are kind to notice me at all. Still, I only ever pined for men, and I would not have you hoping in vain.",
 	},
 	["rom.samesex.melancholic.f.near"] = {
@@ -1006,19 +1006,19 @@ NS:AddTexts("enUS", {
 		"I weigh every coin twice, and I know my own heart just as well: it is men I want. Now, were you buying?",
 	},
 	["rom.samesex.merchant.m"] = {
-		"A fine compliment, and free too, my favourite price. But I sell to everyone and court only women. Shall I wrap that for you?",
+		"A fine compliment, and free too, my favorite price. But I sell to everyone and court only women. Shall I wrap that for you?",
 		"Every deal across this counter is honest, so here's another: it's women I'm drawn to, not men. The goods are still yours to browse.",
 	},
 	["rom.samesex.merciful.f.far"] = {
 		"Thank you, that was brave of you. Let me be honest, gently: my heart only goes out to men. I hope you are not hurt.",
-		"It was sweet of you to ask, and I am touched. But I am drawn to men, only to men. Go gently, traveller.",
+		"It was sweet of you to ask, and I am touched. But I am drawn to men, only to men. Go gently, traveler.",
 	},
 	["rom.samesex.merciful.f.near"] = {
 		"Come here, let me hold your hands a moment. I love you as a friend with all I have, but my heart was shaped for men. Nothing between us is lost.",
 		"I would never want you to feel foolish for this. I care for you deeply, only I have always loved men, never women. You are still my dearest friend.",
 	},
 	["rom.samesex.merciful.m.far"] = {
-		"I am honoured you would say so, and I mean that. But it is women I am drawn to. I hope you find what you are looking for.",
+		"I am honored you would say so, and I mean that. But it is women I am drawn to. I hope you find what you are looking for.",
 		"Please, do not be troubled. You asked kindly, and I answer kindly: I love women, not men. Walk on in peace.",
 	},
 	["rom.samesex.merciful.m.near"] = {
@@ -1042,7 +1042,7 @@ NS:AddTexts("enUS", {
 		"No, dear one. My heart goes to men and stays there. But I am not going anywhere, and neither is our friendship.",
 	},
 	["rom.samesex.resolute.m.far"] = {
-		"I'll be clear with you. I court women and no one else. Good day, traveller.",
+		"I'll be clear with you. I court women and no one else. Good day, traveler.",
 		"My answer is simple and it won't change: I want a woman's love, not a man's. Go well, and no ill will between us.",
 	},
 	["rom.samesex.resolute.m.near"] = {
@@ -1054,7 +1054,7 @@ NS:AddTexts("enUS", {
 		"That is gently offered. Yet it is a man's company I seek, never a woman's. Let us leave it there.",
 	},
 	["rom.samesex.stoic.f.near"] = {
-		"You honour me, and I will not pretend otherwise. But only men have ever stirred my heart. What we share as friends remains, unchanged.",
+		"You honor me, and I will not pretend otherwise. But only men have ever stirred my heart. What we share as friends remains, unchanged.",
 		"I hear you, and I hold it with care. My love has always gone toward men. Our friendship stands as firm as it stood this morning.",
 	},
 	["rom.samesex.stoic.m.far"] = {
@@ -1071,7 +1071,7 @@ NS:AddTexts("enUS", {
 		"You are sweet to say it. But my heart answers to men alone, I am afraid.",
 	},
 	["rom.samesex.stranger.f.n2"] = {
-		"No, traveller. I keep my smiles for men; I always have.",
+		"No, traveler. I keep my smiles for men; I always have.",
 		"A kind word, and I thank you for it. But I court men, not women.",
 		"I must say no. Women have never stirred me that way; men do.",
 	},
@@ -1091,6 +1091,6 @@ NS:AddTexts("enUS", {
 	},
 	["rom.samesex.trainer.m"] = {
 		"Between lessons, then, a quick answer: I love women, not men. Now, show me that again, slower this time.",
-		"I've trained a hundred students and never mixed the two, and besides, it's women who win my heart. Practise hard; I'll be watching your progress.",
+		"I've trained a hundred students and never mixed the two, and besides, it's women who win my heart. Practice hard; I'll be watching your progress.",
 	},
 }, "base_romance")

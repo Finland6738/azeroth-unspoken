@@ -797,7 +797,7 @@ NS:AddTexts("itIT", {
 		"Piano, piano. Non hai rovinato niente. Sono un uomo che ama le donne, tutto qui. Resti quello di cui mi fido più di tutti.",
 	},
 	["rom.samesex.close.m.n2"] = {
-		"Hai un cuore grande, e sono contento che abbia trovato me, anche così. Ma io amo le donne, non posso cambiarlo. Avrai sempre un posto accanto al mio fuoco.",
+		"Hai un cuore grande, e mi fa piacere che abbia trovato me, anche così. Ma io amo le donne, non posso cambiarlo. Avrai sempre un posto accanto al mio fuoco.",
 		"Non abbassare la testa. Mi hai toccato più di quanto sappia dire. Solo che mi attirano le donne. Il nostro legame vale più dell'oro, e tiene.",
 		"Preferirei perdere il braccio destro che perderti come amico. Quindi ascoltami con calma: gli uomini non mi attirano. Tra noi non cambia altro.",
 	},
@@ -885,7 +885,7 @@ NS:AddTexts("itIT", {
 	},
 	["rom.samesex.forsaken.m.n1"] = {
 		"Quel che batte in me, quando batte, batte ancora per le donne. Questa carcassa fredda non può darti altro che una risposta onesta.",
-		"Sono morto da uomo che amava le donne, e la tomba non l'ha cambiato. Il nome di mia moglie è l'unico calore che mi resta, amico.",
+		"Ho lasciato la vita da uomo che amava le donne, e la tomba non l'ha cambiato. Il nome di mia moglie è l'unico calore che mi resta, amico.",
 		"Mezzo ossa e mezzo cuciture, ecco cosa sono. Eppure quel poco cuore che ho tenuto è sempre stato per una donna, mai per un uomo. Scherzo macabro, vero?",
 	},
 	["rom.samesex.forsaken.m.n2"] = {
@@ -943,7 +943,7 @@ NS:AddTexts("itIT", {
 	},
 	["rom.samesex.innkeeper.m"] = {
 		"Pulisco questo bancone da vent'anni, e in tutto quel tempo dall'altra parte mi hanno colpito solo le donne. Resta, mangia, scaldati: questo posso offrirtelo.",
-		"Detto con garbo, ne sono certo, ma il mio cuore di oste è sempre stato per le donne. In compenso lo stufato è caldo e il letto pulito.",
+		"Detto con garbo, non ne dubito, ma il mio cuore di oste è sempre stato per le donne. In compenso lo stufato è caldo e il letto pulito.",
 	},
 	["rom.samesex.insist.f.far"] = {
 		"No. Ti ho già risposto. Mi attirano gli uomini. Buona giornata.",
@@ -973,12 +973,12 @@ NS:AddTexts("itIT", {
 	["rom.samesex.insist.m.n1"] = {
 		"Di questo abbiamo già parlato. Io guardo alle donne, non agli uomini, e non è cambiato dall'ultima volta. Lasciamo perdere.",
 		"Ti ho già dato una risposta onesta. Te la ridò, senza durezza: amo le donne. Non chiedermelo più.",
-		"Hai chiesto, e ho risposto, più di una volta ormai. Il mio cuore è per le donne. Ti sarei grato se lasciassi correre.",
+		"Hai chiesto, e ho risposto, più di una volta ormai. Il mio cuore è per le donne. Lascia correre, ti prego.",
 	},
 	["rom.samesex.insist.m.n2"] = {
 		"No. Stessa risposta di prima, e sarà la stessa la prossima volta. Le donne, amico. Solo le donne.",
 		"Speravo che la cosa fosse chiusa. Gli uomini non mi attirano, e chiederlo non lo cambierà. Mettiamoci una pietra sopra.",
-		"Adesso basta. Sono stato paziente e resterò cortese, ma la mia risposta è ferma: voglio una donna.",
+		"Adesso basta. Ho avuto pazienza e resterò cortese, ma la mia risposta è ferma: voglio una donna.",
 	},
 	["rom.samesex.insist.m.near"] = {
 		"Fratello, ti prego. Ogni volta che chiedi devo dirti di nuovo di no, e ci logora tutti e due. Amo le donne. Lascia stare, e teniamo intera la nostra amicizia.",
@@ -994,11 +994,11 @@ NS:AddTexts("itIT", {
 		"Mi fa un po' male dire di no proprio a te. Il mio cuore cerca gli uomini, l'ha sempre fatto. Le nostre lunghe chiacchierate alla finestra restano tue.",
 	},
 	["rom.samesex.melancholic.m.far"] = {
-		"Parli con dolcezza, e te ne sono grato. Ma gli unici volti che mi tormentano sono di donna. Perdonami.",
+		"Parli con dolcezza, e te ne ringrazio. Ma gli unici volti che mi tormentano sono di donna. Perdonami.",
 		"Ho amato e ho perso, e ogni volta era una donna. Sono fatto così. Mi spiace deluderti.",
 	},
 	["rom.samesex.melancholic.m.near"] = {
-		"Sei sempre stato tu a vedermi chiaro. Allora ascoltami chiaro anche tu: solo le donne mi hanno mai tenuto il cuore. Eppure senza la tua amicizia sarei perso.",
+		"Hai sempre visto chiaro dentro di me. Allora ascoltami chiaro anche tu: solo le donne mi hanno mai tenuto il cuore. Eppure senza la tua amicizia mi perderei.",
 		"Mi porto dentro una vecchia nostalgia per una donna che ho conosciuto, e non ho mai desiderato un uomo. Siediti con me un poco, come fanno gli amici.",
 	},
 	["rom.samesex.merchant.f"] = {
@@ -1059,7 +1059,7 @@ NS:AddTexts("itIT", {
 	},
 	["rom.samesex.stoic.m.far"] = {
 		"Una parola cortese, e la ricambio. Mi attraggono solo le donne. Questa è la mia risposta.",
-		"Sarò franco con te. Desidero le donne, non gli uomini. Va' in pace.",
+		"Te lo dico francamente. Desidero le donne, non gli uomini. Va' in pace.",
 	},
 	["rom.samesex.stoic.m.near"] = {
 		"Apprezzo ciò che hai detto, e il coraggio che ti è costato. Ma il mio cuore risponde solo alle donne. Resti mio amico, e nulla di questo si riduce.",
