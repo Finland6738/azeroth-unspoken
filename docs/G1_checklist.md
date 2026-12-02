@@ -1662,6 +1662,32 @@ dettagli: se uno ti sembra esplicito, o qualcosa di diverso da due adulti consen
     - **Atteso:** `AzerothUnspoken-<versione>.zip` senza `AzerothUnspoken_Romance18`; `AzerothUnspoken_Romance18-<versione>.zip`
       con lei sola. Su CurseForge, solo il primo.
 
+## SS: corteggiare un NPC del proprio sesso, sempre declinato (ADR 0062)
+
+Costruito e provato solo fuori dal gioco. Asse dell'attrazione e *Romanticismo attivo* accesi. Serve un NPC umanoide
+**dello stesso sesso del personaggio** che conosci almeno come **Conoscente** (o dopo `/au relationships set
+npc:<numero> affection 20` e `trust 20`) e, per SS.4, un NPC di cui l'addon conosce la razza (uno del registro curato:
+un locandiere di una capitale) e uno Reietto.
+
+- **SS.1 · Le letture.** Apri un dialogo ambientale con l'NPC (`/au talk`), una volta dalla finestra di dialogo e una
+  dal bersaglio. **Segnala:** `/run print(UnitSex("npc"), UnitSex("target"), UnitSex("player"), UnitCreatureType("target"), UnitRace("target"))`
+  con il dialogo aperto: se arrivano il sesso e il tipo dell'NPC, e se `UnitRace` dà qualcosa per un NPC (decide le
+  frasi sui figli).
+- **SS.2 · La risposta compare.** **Atteso:** una risposta con il cuore dopo quelle consuete, come con un NPC dell'altro
+  sesso appena conosciuto; mai una risposta di *momento*. **Segnala:** nessun cuore (manca la lettura di SS.1), oppure
+  un cuore con un non umanoide o con un NPC sotto Conoscente.
+- **SS.3 · Sempre declinato.** Sceglila. **Atteso:** l'NPC dice di no, chiaramente: non è attratto dal proprio sesso,
+  con parole di Azeroth (nessuna etichetta moderna), con garbo e secondo il livello (breve da un conoscente, caldo da
+  un amico, tenero da un grande amico). `/au romance why` dice *rifiutato, come sempre*. Il dettaglio dell'NPC non
+  mostra fasi del romanticismo e l'attrazione non si muove. Nessun corteggiamento con lui per circa 20 ore. Niente in
+  chat.
+- **SS.4 · I figli e i Reietti.** Con un NPC di razza nota, alcuni rifiuti aggiungono il desiderio di figli o il dovere
+  del popolo (le incursioni, i ranghi da tenere pieni), sempre come opinione dell'NPC. **Segnala:** una frase così da un
+  Reietto (mai), o una frase che suoni come un rimprovero.
+- **SS.5 · Insistere.** Riprova una terza volta con lo stesso NPC (a un giorno di distanza, o con `/au relationships
+  set` per saltare l'attesa). **Atteso:** una risposta più ferma (*ne abbiamo già parlato*), mai crudele; la fiducia
+  scende di circa 2; l'NPC resta almeno Conoscente; nessun rancore, nessun avviso di livello in calo.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

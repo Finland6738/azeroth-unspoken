@@ -189,8 +189,8 @@ T.run("companion: the numbers, stages and lists are data", function()
 	T.eq(c.pet.callGap, 60, "one value tuned")
 	T.eq(c.grief.band, "friend", "an unknown band ignored")
 	C:RegisterData({ pet = { callGap = 1200 } })
-	T.eq(R.VERSION, 10, "relationships.version 10 (N8 made it 8: pets, letterT, mourned, letter; #112 9: seen.guid; ADR 0061 10: romance, beloved)")
-	T.eq(Config.characterDefaults.relationships.version, 10, "the defaults follow")
+	T.eq(R.VERSION, 11, "relationships.version 11 (N8 made it 8: pets, letterT, mourned, letter; #112 9: seen.guid; ADR 0061 10: romance, beloved; ADR 0062 11: samesex)")
+	T.eq(Config.characterDefaults.relationships.version, 11, "the defaults follow")
 	T.ok(Config.defaults.relations.companion == true and Config.defaults.relations.letters == true, "both options on by default")
 end)
 
@@ -760,7 +760,7 @@ T.run("saved data: version 8, pets cleaned and capped, no GUID; version 7 loads;
 	R:Reset("npcs")
 	T.eq(next(R:Data().pets), nil, "reset npcs: the pets go too")
 	-- a newer version: read only, and the module keeps nothing
-	NS.cdb.relationships = { version = 11, npcs = {}, players = {}, pets = { [1] = { future = true } } }
+	NS.cdb.relationships = { version = 12, npcs = {}, players = {}, pets = { [1] = { future = true } } }
 	R:Sanitize()
 	T.eq(R.readOnly, true, "a newer version: read only")
 	Call()

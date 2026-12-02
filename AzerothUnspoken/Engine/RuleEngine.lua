@@ -540,7 +540,8 @@ Engine.CONDITION_VALUES = {
 	-- the companion pet and grief (N8, #220, #125): the stages and moods are filled from the data (Systems/Companion.lua)
 	petMood = {}, petStage = {}, petKind = { beast = true, demon = true }, grief = { pet = true, npc = true, ally = true },
 	-- active romance (ADR 0061): the date options are filled from the data (Systems/Romance.lua)
-	romanceStage = { none = true, interest = true, courtship = true, declared = true, vowed = true, ended = true, past = true },
+	romanceStage = { none = true, interest = true, courtship = true, declared = true, vowed = true, ended = true, past = true,
+		samesex = true },
 	romanceOutcome = { welcome = true, cold = true, refuse = true },
 	romanceMoment = { declaration = true, date = true, vow = true },
 	romancePhase = { open = true, welcome = true, cold = true, refuse = true },

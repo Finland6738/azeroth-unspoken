@@ -30,7 +30,7 @@ Active romance appears only when **every** condition holds, checked at each use 
 | Attraction axis on | `relations.attraction` (off by default) |
 | Active romance on | `relations.romanceActive` (new, **on** by default) |
 | The soul does not avoid *romance* | `Personality` trait `avoid`, value `romance` |
-| The NPC is eligible | `R:RomanceEligible(npcID)`: opposite sex, humanoid (ADR 0037) |
+| The NPC is eligible | `R:RomanceEligible(npcID)`: opposite sex, humanoid (ADR 0037); for the flirt answers only, also `R:SameSexFlirtEligible(npcID)`, a humanoid of the same sex who always declines (point 25) |
 | The NPC is not excluded | `romance.exclude` (npcIDs) in `Data/Romance.lua`; `romance = false` in `Data/NPCs.lua` |
 | Acquaintance or above, no grudge | `romance.flirt.minLevel`; `rec.foe` (ADR 0041) |
 | A calm moment | out of combat, alive, no invasive screen, not a `/au talk test` dialogue |
@@ -576,3 +576,28 @@ The engine (`Systems/Romance.lua`, `NS.Romance`) follows this spec, with these d
   lines picked at tier 3 and never sent, dropped with the consent off and back with it on, the validator's `romance18`).
   The harnesses that load the download (`run_tests.py`, `check_docs.py`, `check_versi.py`, `bench_scale.py`) leave the
   18+ folder out, as the main zip does.
+
+## 25. Same-sex flirts (ADR 0062, owner decisions of 2026-12-02)
+
+- **Who.** A humanoid NPC of the character's own sex (`R:SameSexFlirtEligible`: the readings of ADR 0037, both sexes
+  known, the same), under every other gate of point 2. Never a player.
+- **What is offered.** The flirts of the first stage, at most `flirt.maxEarly` (1), tier 1, never a moment answer.
+- **The answer.** `Romance:Answer` → `Romance:AnswerSameSex`: always *refuse*; no score, no attraction (not even the −1 of
+  an ordinary refusal), no stage, no momentum, no jealousy. `rec.romance.st = "samesex"` (a saved stage, index 0 like
+  *none*), `rec.romance.ss` the attempts, `t` and `cd` (`refuse.hours`). The first refusal writes `relation_refused`
+  once, the inner thought follows as for any refusal.
+- **Insisting.** From `romance.samesex.insist` (3) attempts: the event `npcd_romance_samesex_insist` (falling back to
+  `npcd_romance_samesex`) and `Romance:Cool`: the row `romance_insist` (trust −2, by temperament), undone if it would take
+  the NPC below `romance.samesex.floor` (`acquaintance`; `false` lets it through). No grudge, no notice.
+- **The lines** (`rom.samesex.*`, pack `base_romance`, NPC voice, tier 1, conditions `sex`, `disposition`,
+  `other.temperament`, `other.role`, `other.race`): by sex and level (stranger: `neutral` and below; acquaintance;
+  friend; close and bond), by temperament in two level groups, by role; a wish for children and the people's duty by
+  sex for each living Classic people (`Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`, `Troll`, `Tauren`; weights 1 and
+  0.6), the Forsaken (`Scourge`) with reasons of their own and never children; the firmer lines by sex (any level,
+  friend and above, acquaintance and below). In-world words, no modern labels, never a reproach (the test checks the
+  words of children and the labels in both languages).
+- **Saved data.** `relationships.version` 11; `R.CleanRomance` keeps `samesex` and `ss`.
+- **Interface.** Nothing new to draw: the same heart button; `Romance:Text` shows nothing for `samesex`;
+  `/au romance why` says `rom_why_samesex`; the tooltip of the *Active romance* setting says that an NPC of the
+  character's own sex always declines.
+- **Tests.** `Tests/TestRomanceSameSex.lua`. **Not verified in the client:** `docs/G1_checklist.md`, section SS.

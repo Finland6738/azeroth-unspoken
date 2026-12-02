@@ -231,7 +231,7 @@ T.run("romance R1: the data, the settings and the increments", function()
 	T.eq(d.romanceTone, 1, "the tone Courteous by default")
 	T.eq(d.romanceAdult, false, "the 18+ consent off by default")
 	T.eq(d.attraction, false, "the attraction axis still off by default")
-	T.eq(R.VERSION, 10, "relationships version 10")
+	T.eq(R.VERSION, 11, "relationships version 11 (ADR 0062: the stage samesex)")
 	-- a wrong tone in the saved settings goes back within 1-3
 	local s = Config.DeepCopy(Config.defaults)
 	s.relations.romanceTone = 7
@@ -776,7 +776,7 @@ T.run("romance R1: the saved data, cleaned, and the migration from version 9", f
 	} }
 	R:Sanitize()
 	local d = R:Data()
-	T.eq(d.version, 10, "version 10")
+	T.eq(d.version, R.VERSION, "version 9 moves to the current one")
 	T.eq(d.beloved, 2, "the highest attraction is the beloved")
 	T.eq(d.npcs[2].romance.st, "vowed", "vowed")
 	T.eq(d.npcs[1].romance.st, "past", "the other keeps the vow as past")

@@ -30403,3 +30403,191 @@ id,intention_id,reviewer,verdict,note,date
 20261129T185515Z-dfbe8fba8d,cls.rogue.muse.w29.brag.032,owner,approved,"W29, approved by the wave session under the owner's rule of 2026-11-02",2026-11-29T18:55:15Z
 20261129T185515Z-e1acdaaaa8,cls.rogue.muse.w29.brag.038,owner,approved,"W29, approved by the wave session under the owner's rule of 2026-11-02",2026-11-29T18:55:15Z
 20261129T185515Z-f778c0c1e5,cls.rogue.muse.w29.brag.026,owner,approved,"W29, approved by the wave session under the owner's rule of 2026-11-02",2026-11-29T18:55:15Z
+20261202T135405Z-03991b0131,rom.samesex.melancholic.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-054f7cd228,rom.samesex.fierce.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-0f85b9c701,rom.samesex.stoic.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-1f9af096bb,rom.samesex.merciful.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-20975d7f9d,rom.samesex.trainer.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-220a0c9008,rom.samesex.merciful.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-2325d87644,rom.samesex.friend.m.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-237512cb55,rom.samesex.acq.m.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-254020437e,rom.samesex.merchant.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-25520f7f58,rom.samesex.duty.orc.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-25b93bf996,rom.samesex.fierce.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-27f21c074b,rom.samesex.duty.nightelf.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-288d66afa8,rom.samesex.duty.orc.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-28b6f78fea,rom.samesex.gruff.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-2a190d040e,rom.samesex.insist.m.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-2df13b6e54,rom.samesex.duty.troll.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-313f979519,rom.samesex.child.orc.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-32437f9864,rom.samesex.close.f.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-339433dd30,rom.samesex.child.human.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-3531d97061,rom.samesex.stranger.m.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-388f5c79c3,rom.samesex.innkeeper.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-396a6d2f12,rom.samesex.acq.f.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-3b0658a831,rom.samesex.melancholic.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-3eda99980e,rom.samesex.stranger.f.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-3fb8a63fc0,rom.samesex.child.nightelf.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-404c6bc1a6,rom.samesex.child.gnome.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-410823839c,rom.samesex.friend.f.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-46b2577680,rom.samesex.trainer.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-47fed109c8,rom.samesex.forsaken.m.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-4d4b5e91e5,rom.samesex.forsaken.f.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-4ea857f5a0,rom.samesex.child.gnome.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-557ef6e014,rom.samesex.cheerful.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-56b8e15be4,rom.samesex.duty.tauren.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-591d1c0fdc,rom.samesex.fierce.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-594631ba4d,rom.samesex.merciful.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-611b71d07b,rom.samesex.questgiver.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-6414721dfa,rom.samesex.duty.gnome.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-6574db8435,rom.samesex.resolute.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-67534ee699,rom.samesex.stoic.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-680f2d5931,rom.samesex.resolute.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-69b4a586c1,rom.samesex.cheerful.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-6ce1ec1cc2,rom.samesex.child.human.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-6e511382b9,rom.samesex.duty.troll.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-727095731e,rom.samesex.child.dwarf.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-7313e9be18,rom.samesex.gruff.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-734f98c443,rom.samesex.duty.human.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-7473425b65,rom.samesex.duty.tauren.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-747ce71e36,rom.samesex.insist.m.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-7e9de7b91a,rom.samesex.insist.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-84ffe8ce9b,rom.samesex.resolute.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-87823d9c45,rom.samesex.guard.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-87a07a3832,rom.samesex.friend.m.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-891171f97e,rom.samesex.cheerful.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-8e79db62bf,rom.samesex.child.tauren.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-91c5a26edf,rom.samesex.forsaken.f.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-96a59ae582,rom.samesex.melancholic.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-a6af97d0f0,rom.samesex.duty.nightelf.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-a76f0a3850,rom.samesex.stranger.m.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-a7b69320fe,rom.samesex.duty.dwarf.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-a7fb676d1e,rom.samesex.questgiver.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-af2d12a0fe,rom.samesex.child.troll.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-b29ed858a9,rom.samesex.child.nightelf.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-b2a21f9361,rom.samesex.close.m.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-b8d4209f41,rom.samesex.forsaken.m.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-b9ed6363ee,rom.samesex.fierce.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-bb36c3c174,rom.samesex.melancholic.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-c0be725693,rom.samesex.close.f.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-c5ce65f108,rom.samesex.child.orc.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-c85c51051b,rom.samesex.insist.f.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-cbfd4844e4,rom.samesex.friend.f.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-d110815881,rom.samesex.insist.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-d33507641d,rom.samesex.duty.human.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-d4796b79a8,rom.samesex.gruff.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-d4de540868,rom.samesex.resolute.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-d6ee2b9150,rom.samesex.child.tauren.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-d75f2a1236,rom.samesex.cheerful.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-db7a678175,rom.samesex.merciful.f.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-e0860ac8fb,rom.samesex.insist.f.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-e838871a20,rom.samesex.stoic.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-e8741a2db8,rom.samesex.close.m.n2,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-e9cd828330,rom.samesex.child.troll.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-eabc5db68e,rom.samesex.stoic.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-eb60f23a99,rom.samesex.acq.f.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-ed1ea7e62d,rom.samesex.child.dwarf.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-ed47af70e5,rom.samesex.duty.dwarf.f,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-ee630e1136,rom.samesex.merchant.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-eeada84f1e,rom.samesex.stranger.f.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-efbee27599,rom.samesex.guard.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-f7eed53697,rom.samesex.innkeeper.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-f900f16d87,rom.samesex.insist.f.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-fa6e73d992,rom.samesex.acq.m.n1,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-fbd91a220f,rom.samesex.insist.m.far,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-fd684c2723,rom.samesex.duty.gnome.m,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135405Z-fef26ae348,rom.samesex.gruff.m.near,ai-ss,comment,,2026-12-02T13:54:05Z
+20261202T135409Z-008eb0d55f,rom.samesex.child.orc.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-00dff41d29,rom.samesex.merciful.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-00fc17ca34,rom.samesex.duty.human.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-036ed713e8,rom.samesex.gruff.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-05e55bbb8a,rom.samesex.child.dwarf.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-061cd6a519,rom.samesex.fierce.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-0a446b59aa,rom.samesex.stoic.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-0abb3bf331,rom.samesex.melancholic.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-0d73875ab8,rom.samesex.gruff.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-0e3f0ea112,rom.samesex.child.gnome.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-17e5a43a10,rom.samesex.merchant.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-1c7a22eda8,rom.samesex.melancholic.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-269bd319c7,rom.samesex.stoic.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-2daf0d52db,rom.samesex.merciful.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-33aae892e7,rom.samesex.close.f.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-3a0a02975b,rom.samesex.duty.gnome.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-3a7dbd72cc,rom.samesex.melancholic.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-3c45ca3530,rom.samesex.child.tauren.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-3cba088175,rom.samesex.resolute.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-3eaefac81c,rom.samesex.gruff.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-4095ae2299,rom.samesex.acq.f.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-42f5166958,rom.samesex.stoic.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-43ee49e6ca,rom.samesex.stoic.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-4484afbb28,rom.samesex.child.human.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-4560809f96,rom.samesex.duty.dwarf.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-4a99a7ec1d,rom.samesex.stranger.m.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-4ff3fc4245,rom.samesex.resolute.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-50893d5c75,rom.samesex.duty.human.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-523360d8b7,rom.samesex.child.tauren.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-566af48716,rom.samesex.insist.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-56bb823b81,rom.samesex.cheerful.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-597379aa07,rom.samesex.questgiver.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-5cb6aff00e,rom.samesex.merchant.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-63c59ee873,rom.samesex.child.nightelf.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-70b211914c,rom.samesex.close.f.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-756abc9e97,rom.samesex.duty.gnome.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-77e6abb8fa,rom.samesex.duty.orc.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-79ac1a2c88,rom.samesex.trainer.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-7a6228908c,rom.samesex.cheerful.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-7aea8c395a,rom.samesex.fierce.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-7da2781abf,rom.samesex.insist.f.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-7f2c90efe7,rom.samesex.child.gnome.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-7fa394da85,rom.samesex.innkeeper.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-80fa6619d7,rom.samesex.duty.troll.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-85413b3b51,rom.samesex.child.troll.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-8e33fe162a,rom.samesex.child.dwarf.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-902a7da37c,rom.samesex.questgiver.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-954cd251d6,rom.samesex.fierce.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-956b64966f,rom.samesex.close.m.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-961ffddb49,rom.samesex.duty.nightelf.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-98312eb92f,rom.samesex.guard.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-9865908794,rom.samesex.merciful.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-9b9adccb14,rom.samesex.gruff.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-9d2a4df5bf,rom.samesex.stranger.f.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-9f4c57c8fc,rom.samesex.insist.m.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a0fc2cff0e,rom.samesex.guard.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a1b7f91c01,rom.samesex.friend.m.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a3b58072a5,rom.samesex.forsaken.m.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a75729d074,rom.samesex.forsaken.f.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a784431308,rom.samesex.resolute.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a7e0a0394a,rom.samesex.forsaken.f.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-a9365bfbbe,rom.samesex.friend.f.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-abbc18a371,rom.samesex.stranger.m.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-ac09393349,rom.samesex.duty.nightelf.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-adc45f88df,rom.samesex.duty.tauren.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b023975bc8,rom.samesex.close.m.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b050fc2d63,rom.samesex.duty.troll.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b0a50245bd,rom.samesex.duty.tauren.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b38a2d16cd,rom.samesex.insist.f.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b38e744102,rom.samesex.child.nightelf.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b57a3352cd,rom.samesex.insist.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-b86f45b11e,rom.samesex.forsaken.m.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-c011261910,rom.samesex.insist.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-c7f72be44d,rom.samesex.child.troll.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-ccdf207906,rom.samesex.insist.m.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-d3f84a1558,rom.samesex.melancholic.f.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-d6bf969d4f,rom.samesex.acq.m.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-d715a75d5b,rom.samesex.innkeeper.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-d76ef38aa6,rom.samesex.fierce.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-dfa84bbd27,rom.samesex.cheerful.m.near,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-e11758a7cc,rom.samesex.insist.m.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-ec4b8a2d87,rom.samesex.friend.m.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-ef4a2be3bc,rom.samesex.duty.orc.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-f6722a52ad,rom.samesex.resolute.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-f8619a5744,rom.samesex.stranger.f.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-f8b1f5c4b4,rom.samesex.trainer.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fd13d46a09,rom.samesex.merciful.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fd48ce19c2,rom.samesex.duty.dwarf.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fd6a202aec,rom.samesex.acq.f.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fde275b56a,rom.samesex.acq.m.n2,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fde55792cf,rom.samesex.child.human.m,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fe2adf2559,rom.samesex.friend.f.n1,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-fe4a19851e,rom.samesex.child.orc.f,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z
+20261202T135409Z-ff509db118,rom.samesex.cheerful.f.far,owner,approved,"ADR 0062 same-sex refusals, approved by the session under the owner's rule of 2026-11-02",2026-12-02T13:54:09Z

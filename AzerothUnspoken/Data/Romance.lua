@@ -19,6 +19,9 @@
 --   tone      the default tier, the weights of the tiers when more than one fits, the night (the world's hour)
 --   dates     the date options of the popup: a tier and the conditions of the moment
 --   pack18    the optional 18+ pack (R4): its folder and the .toc field that marks it
+--   samesex   ADR 0062: a humanoid NPC of the character's own sex always declines a flirt; from the `insist`-th attempt
+--             the answer is firmer and the row romance_insist cools the relationship, never below the band `floor`
+--             (false: no floor). The quiet after each refusal is refuse.hours
 local ADDON, NS = ...
 
 NS:RegisterRelationData({
@@ -73,6 +76,7 @@ NS:RegisterRelationData({
 			{ id = "night", tier = 2, when = { romanceNight = true, resting = true } },
 		},
 		pack18 = { addon = "AzerothUnspoken_Romance18", toc = "X-AzerothUnspoken-Romance" },
+		samesex = { insist = 3, floor = "acquaintance" },
 	},
 	-- the increments of active romance (the temperament scales them like any other row)
 	increments = {
@@ -82,5 +86,7 @@ NS:RegisterRelationData({
 		romance_refused = { gain = { attraction = -1 }, decay = 1 },
 		romance_jealous = { gain = { attraction = -4, trust = -3 }, decay = 1 },
 		romance_breakup = { gain = { affection = -5 }, decay = 1 },
+		-- ADR 0062: a same-sex NPC asked again from the third time (an unwelcome insistence)
+		romance_insist = { gain = { trust = -2 }, decay = 1 },
 	},
 })

@@ -10,15 +10,20 @@
 --     romance popup, R2); one beloved at a time; jealousy after the vow; a break-up only by the player;
 --   - tone tiers: 1 Courteous (default), 2 Intimate (fade to black), 3 Explicit only with the 18+ consent and the
 --     separate pack (R4). Every romance line is chosen at one tier: a rule above the allowed tier never matches.
+--   - same-sex flirts (ADR 0062): a humanoid NPC of the character's own sex is offered the first flirt answers too and
+--     ALWAYS declines them, in words of its own (npcd_romance_samesex, and from the third attempt the firmer
+--     npcd_romance_samesex_insist, which costs a little trust); no attraction, no stage, no beloved, ever. The fixed rule
+--     of ADR 0037 (romance with the opposite sex only) is untouched: only Flirts and Answer ask for this case.
 -- Narration only and private: nothing goes to chat or the Chat Gateway, nothing changes in the game. The journal keeps
--- tokens, never a name. Saved data: `rec.romance` of an NPC record and `relationships.beloved` (version 10).
+-- tokens, never a name. Saved data: `rec.romance` of an NPC record and `relationships.beloved` (version 10; version 11
+-- adds the stage `samesex` and its counter `ss`).
 -- Until the interface of R2 says it can draw them (NS.DialogueFrame.ROMANCE, NS.RomanceFrame), no flirt and no moment is
 -- offered, and the vow of ADR 0037 keeps happening by itself.
 local ADDON, NS = ...
 local Engine, Compat, R = NS.Engine, NS.Compat, NS.Relationships
 
 ---@class AURomanceState rec.romance (saved; version 10 of the relationships)
----@field st string interest | courtship | declared | vowed | ended | past
+---@field st string interest | courtship | declared | vowed | ended | past | samesex (ADR 0062: an NPC of the character's own sex who declined)
 ---@field t? number the last flirt answered (epoch)
 ---@field rf? integer refusals in a row
 ---@field cd? number no flirt before this time
@@ -28,14 +33,15 @@ local Engine, Compat, R = NS.Engine, NS.Compat, NS.Relationships
 ---@field mo? table<string, number> the next allowed time of a moment (declaration, date)
 ---@field endT? number the break-up
 ---@field mm? integer momentum: welcomes in a row
+---@field ss? integer ADR 0062: the flirts a same-sex NPC declined (all of them)
 
 ---@class AURomance
 local Ro = NS:RegisterModule("romance")
 NS.Romance = Ro
 
 Ro.DAY = 86400
-Ro.STAGE_INDEX = { none = 0, past = 0, interest = 1, courtship = 2, declared = 3, vowed = 4, ended = -1 }
-Ro.STAGES_SAVED = { interest = true, courtship = true, declared = true, vowed = true, ended = true, past = true }
+Ro.STAGE_INDEX = { none = 0, past = 0, samesex = 0, interest = 1, courtship = 2, declared = 3, vowed = 4, ended = -1 }
+Ro.STAGES_SAVED = { interest = true, courtship = true, declared = true, vowed = true, ended = true, past = true, samesex = true }
 Ro.KINDS = { glance = true, compliment = true, gift = true, walk = true, invite = true, moment = true }
 Ro.MOMENTS = { declaration = true, date = true, vow = true }
 Ro.OUTCOMES = { welcome = true, cold = true, refuse = true }
@@ -44,11 +50,15 @@ Ro.TIERS = 3
 Ro.COUNTER_MAX = 99
 Ro.REPLY_EVENTS = { welcome = "npcd_romance_welcome", cold = "npcd_romance_cold", refuse = "npcd_romance_refuse" }
 Ro.JEALOUS_OPEN = "npcd_romance_jealous_open"
+-- ADR 0062: the refusal of a same-sex NPC, and the firmer one from romance.samesex.insist attempts on
+Ro.SAMESEX = "npcd_romance_samesex"
+Ro.SAMESEX_INSIST = "npcd_romance_samesex_insist"
 Ro.SCENE = "romance_scene"
 Ro.INNER = "romance_inner"
 -- the events of romance content: every rule of theirs carries romanceTier, none speaks as the character (validator)
 Ro.EVENTS = { npcd_romance_welcome = true, npcd_romance_cold = true, npcd_romance_refuse = true,
-	npcd_romance_jealous_open = true, romance_scene = true, romance_inner = true }
+	npcd_romance_jealous_open = true, romance_scene = true, romance_inner = true,
+	npcd_romance_samesex = true, npcd_romance_samesex_insist = true }
 Ro.MEMORIES = { declared = "relation_declared", date = "relation_date", jealous = "relation_jealous",
 	breakup = "relation_breakup", refused = "relation_refused" }
 Ro.VARIANTS = 3                -- the private lines of a jealousy and a break-up (rel_jealous_N, rel_breakup_N)
@@ -68,6 +78,7 @@ Ro.config = {
 	tone = { default = 1, mix = { [1] = 1 }, night = { from = 21, to = 5 } },
 	dates = {},
 	pack18 = { addon = "AzerothUnspoken_Romance18", toc = "X-AzerothUnspoken-Romance" },
+	samesex = { insist = 3, floor = "acquaintance" },
 }
 Ro.flirts = {}                 -- in registration order: { key, id, pack, kind, from, to, tier, roles, when, label, moment, romance18 }
 Ro.flirtByKey = {}             -- [pack .. ":" .. id] = flirt
@@ -105,7 +116,7 @@ end
 ---@param rm table
 function Ro:Merge(rm)
 	local c = self.config
-	for _, key in ipairs({ "flirt", "affinity", "refuse", "moment", "jealousy", "breakup", "tone", "pack18" }) do
+	for _, key in ipairs({ "flirt", "affinity", "refuse", "moment", "jealousy", "breakup", "tone", "pack18", "samesex" }) do
 		if type(rm[key]) == "table" then MergeInto(c[key], rm[key], 0) end
 	end
 	local ex = rm.exclude
@@ -418,7 +429,7 @@ function R.CleanRomance(r)
 		for _, m in ipairs({ "declaration", "date" }) do mo[m] = Ahead(r.mo[m], limit) end
 		if next(mo) then out.mo = mo end
 	end
-	for _, k in ipairs({ "rf", "mm" }) do
+	for _, k in ipairs({ "rf", "mm", "ss" }) do
 		if IsNumber(r[k]) and r[k] > 0 then out[k] = Clamp(math.floor(r[k]), 0, Ro.COUNTER_MAX) end
 	end
 	return out
@@ -541,12 +552,15 @@ function Ro:Excluded(npcID)
 	return entry ~= nil and entry.romance == false
 end
 
----Is active romance possible with this NPC now? Every gate of the spec (point 2), checked each time.
+---Is active romance possible with this NPC now? Every gate of the spec (point 2), checked each time. ADR 0062: with
+---opts.sameSex a humanoid NPC of the character's own sex passes too (the fourth value says so): only the flirt answers
+---and their reply ask for it, and such an NPC always declines.
 ---@param npcID integer
----@param opts? { calm?: boolean } calm = false skips the check of the moment (combat, death, screens)
+---@param opts? { calm?: boolean, sameSex?: boolean } calm = false skips the check of the moment (combat, death, screens)
 ---@return boolean ok
 ---@return string? why
 ---@return AURelationRecord? rec
+---@return boolean? same a same-sex NPC (only with opts.sameSex)
 function Ro:Gate(npcID, opts)
 	if not (R:Enabled() and R:Writable()) then return false, "relations" end
 	if not R:AttractionOn() then return false, "attraction" end
@@ -556,7 +570,8 @@ function Ro:Gate(npcID, opts)
 	local rec = R:Get("npc", npcID)
 	if not rec then return false, "unknown" end
 	local ok, why = R:RomanceEligible(npcID)
-	if not ok then return false, why end
+	local same = not ok and opts ~= nil and opts.sameSex == true and R:SameSexFlirtEligible(npcID)
+	if not ok and not same then return false, why end
 	if self:Excluded(npcID) then return false, "excluded" end
 	if rec.foe then return false, "foe" end
 	if not BandAtLeast(BandOf(rec), self.config.flirt.minLevel) then return false, "level" end
@@ -568,7 +583,7 @@ function Ro:Gate(npcID, opts)
 	local r, now = rec.romance or EMPTY, Now()
 	if r.st == "ended" and r.endT and now - r.endT < self.config.breakup.restDays * self.DAY then return false, "ended", rec end
 	if r.cd and r.cd > now then return false, "resting", rec end
-	return true, nil, rec
+	return true, nil, rec, same or nil
 end
 
 ---------------------------------------------------------------------------
@@ -746,7 +761,7 @@ end
 ---@return table[] flirts
 function Ro:Flirts(who, ctx, s)
 	if who.kind ~= "npc" or (s and (s.flirts or 0) >= self.config.flirt.perTalk) or not self:FlirtsReady() then return {} end
-	local ok, _, rec = self:Gate(who.npcID)
+	local ok, _, rec, same = self:Gate(who.npcID, { sameSex = true })
 	if not ok then return {} end
 	local r, now = rec.romance or EMPTY, Now()
 	if r.t and now - r.t < self.config.flirt.hours * 3600 then return {} end
@@ -765,7 +780,8 @@ function Ro:Flirts(who, ctx, s)
 		return f.when == nil or Engine.SafeMatch(f.when, ctx)
 	end
 	local out = {}
-	local due = self:PopupReady() and self:DueMoment(who.npcID, rec)
+	-- ADR 0062: a same-sex NPC is never offered a moment (and its stage, `samesex`, counts as none)
+	local due = not same and self:PopupReady() and self:DueMoment(who.npcID, rec)
 	if due then
 		for _, f in ipairs(self.flirts) do
 			if f.kind == "moment" and f.moment == due and Fits(f) then
@@ -964,8 +980,9 @@ end
 ---@return string? outcome
 ---@return table? parts
 function Ro:Answer(who, flirt, ctx)
-	local ok, why, rec = self:Gate(who.npcID)
+	local ok, why, rec, same = self:Gate(who.npcID, { sameSex = true })
 	if not ok then return nil, { why = why } end
+	if same then return self:AnswerSameSex(who, flirt, rec) end
 	local score, parts = self:Score(who.npcID, rec, flirt, ctx, who)
 	local outcome = self:Outcome(score)
 	local r, now, c = State(rec), Now(), self.config
@@ -992,6 +1009,63 @@ function Ro:Answer(who, flirt, ctx)
 	self.session.last = { npcID = who.npcID, flirt = flirt.key, kind = flirt.kind, outcome = outcome, score = score, parts = parts }
 	R:Changed()
 	return outcome, parts
+end
+
+---ADR 0062: the insisting cools the relationship: the row romance_insist (a little trust, scaled by the temperament),
+---undone if it would bring the NPC below romance.samesex.floor from at or above it (floor = false lets it through).
+---@param npcID integer
+---@param rec AURelationRecord
+---@return boolean cooled
+function Ro:Cool(npcID, rec)
+	local floor = self.config.samesex.floor
+	local row = R.config.increments and R.config.increments.romance_insist
+	if not row then return false end
+	local before, saved = BandOf(rec), {}
+	for axis in pairs(type(row.gain) == "table" and row.gain or EMPTY) do saved[axis] = rec[axis] or false end
+	Apply(npcID, rec, "romance_insist")
+	if type(floor) == "string" and BandAtLeast(before, floor) and not BandAtLeast(BandOf(rec), floor) then
+		for axis, v in pairs(saved) do rec[axis] = v or nil end
+		R:Changed()
+		return false
+	end
+	return true
+end
+
+---ADR 0062: a flirt to a humanoid NPC of the character's own sex. Always a refusal: no score, no attraction (not even
+---the -1 of an ordinary refusal), no stage, no momentum, no jealousy. The attempts are counted (rec.romance.ss); the
+---NPC offers no flirt for refuse.hours; from romance.samesex.insist attempts on, the relationship cools (Ro:Cool). The
+---first refusal leaves the journal line of a refusal, once per NPC, as an ordinary one does.
+---@param who AUDialogueWho
+---@param flirt table
+---@param rec AURelationRecord
+---@return string outcome always "refuse"
+---@return table parts
+function Ro:AnswerSameSex(who, flirt, rec)
+	local r, now, c = State(rec), Now(), self.config
+	if r.st == "none" then r.st = "samesex" end
+	r.ss = math.min((r.ss or 0) + 1, self.COUNTER_MAX)
+	r.t, r.cd, r.mm = now, now + c.refuse.hours * 3600, nil
+	local insist = r.ss >= (tonumber(c.samesex.insist) or 3)
+	local cooled = insist and self:Cool(who.npcID, rec) or false
+	rec.noted = rec.noted or {}
+	if not rec.noted.romance_refused then
+		rec.noted.romance_refused = true
+		Journal(self.MEMORIES.refused)
+	end
+	local parts = {}
+	self.session.last = { npcID = who.npcID, flirt = flirt.key, kind = flirt.kind, outcome = "refuse", score = 0,
+		parts = parts, sameSex = true, attempts = r.ss, insist = insist, cooled = cooled }
+	R:Changed()
+	return "refuse", parts
+end
+
+---Is this NPC's refusal the firmer one (ADR 0062): a same-sex NPC that has declined romance.samesex.insist flirts or
+---more, this one included?
+---@param rec AURelationRecord
+---@return boolean
+function Ro:Insisting(rec)
+	local ss = rec and rec.romance and rec.romance.ss or 0
+	return ss >= (tonumber(self.config.samesex.insist) or 3)
 end
 
 ---The context of a romance line: the stage, the tier, the kind, the outcome (and the moment's phase and date).
@@ -1041,6 +1115,17 @@ end
 function Ro:Reply(who, flirt, outcome, ctx)
 	local rec = R:Get("npc", who.npcID)
 	if not rec then return nil end
+	-- ADR 0062: a same-sex NPC answers from its own events, at tier 1: the firmer one first when it is insisted on, then
+	-- the ordinary one
+	if R:SameSexFlirtEligible(who.npcID) then
+		self:LineContext(ctx, rec, { romanceKind = flirt.kind, romanceOutcome = "refuse", romanceTier = 1 })
+		self:Person(ctx, who.npcID, rec)
+		for _, ev in ipairs(self:Insisting(rec) and { self.SAMESEX_INSIST, self.SAMESEX } or { self.SAMESEX }) do
+			local e = Engine:PickEntry(ev, ctx, "say")
+			if e then return { text = e.text, id = e.id } end
+		end
+		return nil
+	end
 	self:LineContext(ctx, rec, { romanceKind = flirt.kind, romanceOutcome = outcome })
 	self:Person(ctx, who.npcID, rec)
 	local tier = ctx.romanceTier
@@ -1258,7 +1343,7 @@ end
 function Ro:Text(npcID, rec)
 	if not R:AttractionOn() then return "" end
 	local st = self.Stage(rec)
-	if st == "none" then return "" end
+	if st == "none" or st == "samesex" then return "" end
 	local line = NS:L("rel_rom_stage", NS:L("rom_stage_" .. st))
 	if npcID == self:Beloved() then line = line .. " " .. NS:L("rel_rom_beloved") end
 	return line
@@ -1324,6 +1409,7 @@ function Ro:Command(rest)
 	elseif cmd == "why" then
 		local last = self.session.last
 		if not last then Say("rom_why_none") return end
+		if last.sameSex then Say("rom_why_samesex", R:DisplayName("npc", last.npcID), last.attempts or 1) return end
 		local parts = {}
 		for _, k in ipairs({ "base", "race", "class", "soul", "relation", "stage", "situation", "mood", "momentum", "random" }) do
 			local v = last.parts and last.parts[k]
@@ -1360,6 +1446,8 @@ local function Guards()
 	if NS.NPCAlive and NS.NPCAlive.RegisterDialogueEvent then
 		for _, ev in pairs(Ro.REPLY_EVENTS) do NS.NPCAlive.RegisterDialogueEvent(ev) end
 		NS.NPCAlive.RegisterDialogueEvent(Ro.JEALOUS_OPEN)
+		NS.NPCAlive.RegisterDialogueEvent(Ro.SAMESEX)
+		NS.NPCAlive.RegisterDialogueEvent(Ro.SAMESEX_INSIST)
 	end
 	Engine:SetEventGuard(Ro.SCENE, "romance", function(ctx) return ctx.romanceScene == true end)
 	Engine:SetEventGuard(Ro.INNER, "romance", function(ctx) return ctx.romanceInner == true end)

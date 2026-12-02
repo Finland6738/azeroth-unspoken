@@ -69,6 +69,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0059](0059-a-radial-emote-wheel-held-on-a-key.md) | A radial emote wheel, held on a key the player binds | accepted (offline; untested in game: key state, emotes, sounds, cursor scale, look, timings) |
 | [0060](0060-the-bard-voice-and-sharing-a-piece.md) | The Bard voice: a box of its own colour for songs and verses, and a share the player asks for | accepted (offline; relaxes D16 only for an explicit share; untested in game: colour, icon, chat messages, pacing) |
 | [0061](0061-active-romance-flirt-answers-an-affinity-table-one-beloved-and-three-tone-tiers.md) | Active romance: flirt answers, an affinity table, one beloved and three tone tiers | accepted (design, step R0; built in R1-R4) |
+| [0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) | Same-sex flirts: an NPC always declines, in its own words | accepted (offline; amends 0037 and 0061; untested in game: `UnitSex` and `UnitRace` of a dialogue's NPC) |
 
 ## Pending decisions
 
