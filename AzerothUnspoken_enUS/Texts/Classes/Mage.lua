@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the mage only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the mage only (a rule that asks exactly this class). One source per
+-- pack, context "class:mage": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:mage", "enUS", "base_combat", [==[
 	["battle.mage.01"] = {
 		"I studied thirty years for this moment. Do try to make it interesting.",
 		"Give me a moment to recall the incantation. Joking. Probably.",
@@ -11,34 +12,34 @@ NS:AddTexts("enUS", {
 		"The lines of power draw taut as harp strings. Hear my song.",
 		"The air smells of storm and parchment. Mind what you breathe.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:mage", "enUS", "base_spells", [==[
 	["buff.mage.01"] = { "A little extra intellect. I won't tell anyone you needed it." },
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:mage", "enUS", "base_life", [==[
 	["lvl.11"] = {
 		"A new formula! And hardly any eyebrows burned.",
 		"New spell learned. The book survived. The table did not.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:mage", "enUS", "base_exploration", [==[
 	["muse.mage.01"] = {
 		"Magic is like wine: a little enlightens, too much burns down your house.",
 		"Years spent studying the arcane, and I still can't fold a map properly.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:mage", "enUS", "base_social", [==[
 	["jest.mage.01"] = {
 		"No, I'm not conjuring more water. Yes, even if you ask nicely.",
 		"Next one to ask for conjured bread gets turned into a sheep.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 	["cls.mag.battle.01"] = {
 		"Really? I won't even waste a difficult formula.",
 		"This isn't even an apprentice's exercise. Let's be quick.",
@@ -1447,4 +1448,4 @@ NS:AddTexts("enUS", {
 		"I know a word that turns a body into ash. I'm deciding whether you've earned it.",
 		"There's a spell I keep for special occasions. Don't become one.",
 	},
-}, "base_classes")
+]==])

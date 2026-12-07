@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the night elf only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the night elf only (a rule that asks exactly this race and no class).
+-- One source per pack, context "race:nightelf": built at login only for a character of this race, let go otherwise
+-- (LANG-2). The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_combat", [==[
 	["battle.nelf.01"] = {
 		"Diecimila anni di veglia, e ancora il mondo produce mostri.",
 		"Ho visto querce nascere da una ghianda, e mai una guerra finire.",
@@ -255,9 +256,9 @@ NS:AddTexts("itIT", {
 		"Stai giù. Il Flagello un tempo è salito sul monte Hyjal e ha trovato i kaldorei ad aspettarlo. Come te.",
 		"Torna a riposare. Chi ti ha rialzato non troverà più niente di te da usare.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_spells", [==[
 	["race.nightelf.attack.001"] = {
 		"Rapido come il gufo!",
 		"Per la foresta!",
@@ -442,9 +443,9 @@ NS:AddTexts("itIT", {
 		"Un sassolino che ricorda un solo posto e ci tira verso. La mia gente, più di chiunque, questo lo capisce.",
 		"A casa per mezzo di una pietra. I nostri anziani storcerebbero il naso davanti alla scorciatoia; i miei piedi la ringraziano.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_life", [==[
 	["death.nelf.01"] = {
 		"Elune... ora vedo la tua luce...",
 		"La luna è vicina, stanotte. Più vicina di quanto sia mai stata.",
@@ -461,9 +462,9 @@ NS:AddTexts("itIT", {
 		"resta immobile mentre qualcosa di nuovo mette radici dentro di {g:lui|lei}, lento e sicuro come un germoglio di Teldrassil.",
 		"solleva il mento, e per un istante il bagliore negli occhi si fa un poco più intenso.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_exploration", [==[
 	["muse.nelf.01"] = {
 		"Ricordo quando questa terra era giovane. Era più bella, ed era più crudele.",
 		"I secoli passano come stagioni, e a volte mi sorprendo a salutare alberi che non ci sono più.",
@@ -927,9 +928,9 @@ NS:AddTexts("itIT", {
 		"si ferma al limite di {subzone}, la testa inclinata, separando i suoni uno a uno prima di fare un altro passo.",
 		"avanza adagio in {subzone} e lo misura con lo sguardo lungo e paziente che la sua gente riserva a ciò che intende ricordare.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_social", [==[
 	["greet.nelf.01"] = {
 		"Ishnu-alah. Che Elune illumini il tuo cammino.",
 		"Ishnu-alah. Il bosco ti ha visto arrivare molto prima di me.",
@@ -988,17 +989,17 @@ NS:AddTexts("itIT", {
 		"Alle foreste ancora in piedi, e a chi di noi le tiene in piedi!",
 		"Alzate le coppe alla luna, che beve con noi che la invitiamo o no.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_memory", [==[
 	["mem.ret.nightelf.w08.001"] = {
 		"{zone}, ancora una volta. Per la mia gente un ritorno è una breve chiacchierata con un vecchio amico: cosa è cresciuto, cosa è caduto, chi non c'è più.",
 		"Rieccomi. Guardo prima ciò che è cresciuto nel frattempo, come fa sempre la mia gente. La terra tiene un suo diario.",
 		"{zone}. Tornando, noto prima i piccoli cambiamenti: forse un alberello un po' più alto, un sentiero un po' più consumato. L'occhio di un kaldorei è fatto per le notizie lente.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_relations", [==[
 	["race.nightelf.relation_player.001"] = {
 		"{other}. Un tempo le amicizie mi sembravano foreste. Ora so che somigliano più alle stagioni, e questa intendo godermela.",
 		"Ecco {other}. Ho imparato a guardare gli amici con attenzione: il tempo è più breve per tutti, rispetto a una volta.",
@@ -1067,9 +1068,9 @@ NS:AddTexts("itIT", {
 		"{other}. Conosco quel passo: un elfo della notte impara i passi prima dei volti.",
 		"Una figura nota: {other}. Ho una memoria lunga, e custodisce le persone con più cura dei luoghi.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_context", [==[
 	["race.nightelf.npc_meet.001"] = {
 		"Cavalcature alate, e chi ne conosce l'umore. Il mio popolo non ha mai domato il cielo: gliel'ha chiesto con garbo.",
 		"Chi custodisce i voli. Mi fido più delle bestie che delle cinghie, e di chi le custodisce più di tutto.",
@@ -1216,9 +1217,9 @@ NS:AddTexts("itIT", {
 		"Io e te? Bene. Il mio popolo combatte meglio quando non si fa vedere: cercherò di giocare pulito.",
 		"Un incontro tra amici, allora. Chi perde porta i bagagli fino al prossimo accampamento.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_world", [==[
 	["race.nightelf.journey.001"] = {
 		"Su, nel vento. Da quassù il mondo sembra più giovane, e io so che non lo è.",
 		"Si sale. Sotto scivolano via foreste più vecchie di me e foreste più giovani, come amici che si congedano.",
@@ -1443,9 +1444,9 @@ NS:AddTexts("itIT", {
 		"Un posto sicuro, per ora. Ne ringrazio Elune sottovoce, come si ringrazia un ospite che non vuole cerimonie.",
 		"Riposo. Per un po' la guardia la fa Elune, e io la lascio fare.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:nightelf", "itIT", "base_dialogues", [==[
 	["race.nightelf.npcd_flightmaster_bye.w08.001"] = {
 		"Buon volo. La bestia sta tranquilla con i kaldorei: dev'essere la quiete che vi portate dietro.",
 		"Via, allora. Non ho mai visto una cavalcatura agitarsi sotto un elfo della notte. Qualunque cosa facciate, continuate.",
@@ -1535,4 +1536,4 @@ NS:AddTexts("itIT", {
 		"Gli elfi della notte imparano piano e non dimenticano niente. Lo preferisco al veloce e distratto.",
 		"Con un elfo della notte non ho mai fretta. Una lezione entra piano, come l'acqua nelle vecchie radici, ma poi resta.",
 	},
-}, "base_dialogues")
+]==])

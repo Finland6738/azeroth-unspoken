@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the hunter only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the hunter only (a rule that asks exactly this class). One source per
+-- pack, context "class:hunter": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:hunter", "enUS", "base_combat", [==[
 	["battle.hunter.01"] = {
 		"I have tracked you over three hills. There is no wood left to hide in.",
 		"I've been reading your tracks since dawn. These are the last you'll leave.",
@@ -11,30 +12,30 @@ NS:AddTexts("enUS", {
 		"A clean hunt. May your flesh feed those who come after.",
 		"Clean shot, no suffering. That's how you hunt.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:hunter", "enUS", "base_spells", [==[
 	["atk.phys.04"] = {
 		"Breathe. Aim. Let go.",
 		"Wind's dropping. Now.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:hunter", "enUS", "base_exploration", [==[
 	["muse.hunter.01"] = {
 		"The wild teaches you one thing only: whoever hurries, dies.",
 		"Tracks don't lie. People who misread them do.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:hunter", "enUS", "base_social", [==[
 	["jest.hunter.01"] = {
 		"My pet is better loved than I am. And honestly, people are right.",
 		"My pet eats better than I do. Sleeps more, too.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:hunter", "enUS", "base_classes", [==[
 	["cls.hun.battle.01"] = {
 		"I respect you, beast. That is why I will not miss.",
 		"Fine animal. I promise you a clean shot, nothing more and nothing less.",
@@ -1572,4 +1573,4 @@ NS:AddTexts("enUS", {
 		"Credit goes to steady hands and a forgiving target.",
 		"Honestly? Half skill, half the foe being terrible at dodging.",
 	},
-}, "base_classes")
+]==])

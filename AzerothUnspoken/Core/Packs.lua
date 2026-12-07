@@ -335,6 +335,8 @@ function Packs:StartLanguage()
 	if InCombat() then return self:Defer("language") end
 	self:PickLanguage()
 	for _, name in ipairs(self:OldFolders()) do self:Report("packs_old_layout", name, name) end
+	-- guard 2 (ADR 0063): the regional sources the language folder registered are encoded once the login is over
+	self:QueueEncode()
 end
 
 ---Loads the texts of the chosen language, or of English.
@@ -596,24 +598,77 @@ local function EachSource(fn)
 	end
 end
 
+-- encodes piece i of a source, kept as written until now; a piece that cannot be encoded stays as written ("kept")
+local function EncodePiece(S, i)
+	local text = S.pieces[i]
+	local enc = NS.Codec.Encode(S.kind, text)
+	if enc then
+		S.pieces[i], S.plain[i] = enc, nil
+		S.bytes = S.bytes - #text + #enc
+	else
+		S.plain[i] = "kept"
+	end
+end
+
 ---Encodes the pieces kept as written (Core/SourceCodec.lua), one at a time with a pause after each: the end of a change,
 ---once the new area speaks. A piece that cannot be encoded stays as written.
 function Packs:Compact()
 	EachSource(function(S)
 		for i = 1, #S.pieces do
 			if S.plain[i] == true then
-				local text = S.pieces[i]
-				local enc = NS.Codec.Encode(S.kind, text)
-				if enc then
-					S.pieces[i], S.plain[i] = enc, nil
-					S.bytes = S.bytes - #text + #enc
-				else
-					S.plain[i] = "kept"
-				end
+				EncodePiece(S, i)
 				Pause()
 			end
 		end
 	end)
+end
+
+---------------------------------------------------------------------------
+-- Guard 2 of ADR 0063 (LANG-2): the idle sources encoded in the background
+---------------------------------------------------------------------------
+-- The language folder registers the regional texts of every area at login, as written; a rules folder registers the
+-- rules of its continent the same way. The sources of the keys not built (the areas not visited yet, the areas left)
+-- are cut and encoded by a job of their own, a piece per pause: after the language loads and after a rules folder
+-- loads (Packs:QueueEncode), and it runs only once the login is over (Packs:Settle), outside combat, at most BUDGET_MS of
+-- a frame, and never while a change of area runs (the change goes first; the job resumes after it). It halves what the
+-- areas not visited keep. A key being built is left to its change, which encodes its pieces at its end (Packs:Compact).
+Packs.encode = nil   -- the job: { co = coroutine, again = true: asked again while it runs, a new pass follows }
+Packs.encodeStats = { runs = 0, pieces = 0, ms = 0, frames = 0, max = 0 }
+
+---Asks for the background encoding of the idle sources (a pass, or one more pass after the one running).
+function Packs:QueueEncode()
+	if self.encode then
+		self.encode.again = true
+		return
+	end
+	local e = {}
+	e.co = coroutine.create(function() Packs:EncodeIdle(e) end)
+	self.encode = e
+	self:Drive(true)
+end
+
+---The work of the background encoding (inside its coroutine): every source of a key not built, cut and encoded.
+---@param e table the job
+function Packs:EncodeIdle(e)
+	repeat
+		e.again = nil
+		EachSource(function(S, key)
+			if S.released or self.active[key] then return end
+			while S.raw and not S.released do
+				Cut(S)
+				EncodePiece(S, #S.pieces)
+				self.encodeStats.pieces = self.encodeStats.pieces + 1
+				Pause()
+			end
+			for i = 1, #S.pieces do
+				if S.plain[i] == true then
+					EncodePiece(S, i)
+					self.encodeStats.pieces = self.encodeStats.pieces + 1
+					Pause()
+				end
+			end
+		end)
+	until not e.again
 end
 
 ---Reads the entries of a source piece by piece, cutting what is not cut yet: fn(entries) for each piece, a table
@@ -649,6 +704,172 @@ function Packs:ReadSource(S, fn)
 		NS.Diagnostics:Error("packs", ("%s: the source is not valid Lua: %s"):format(S.name:sub(2), tostring(err)))
 	end
 	return true
+end
+
+-- lets a source go: its pieces are freed and it can no longer be built (until /reload). The bytes it kept, 0 if it was
+-- already let go
+local function Release(S)
+	if not S or S.released then return 0 end
+	local bytes = S.bytes
+	S.released, S.raw, S.pieces, S.plain, S.bytes = true, nil, {}, {}, 0
+	return bytes
+end
+Packs.Release = Release
+
+---------------------------------------------------------------------------
+-- Contexts of a language folder: class and race (ADR 0063, LANG-2)
+---------------------------------------------------------------------------
+-- The texts of the lines of exactly one class of the character (Texts/Classes/<Class>.lua) and of exactly one race and
+-- no class (Texts/Races/<Race>.lua) are registered as sources under a context key, "class:warrior" or "race:nightelf"
+-- (the tokens of UnitClass and UnitRace in lower case, as Engine:ReadOwn reads them), one source per pack. Reading is
+-- not building: the character's own class and race are built at once, where the file runs (the place NS:AddTexts had,
+-- so every rule gets its texts in the same order as before); the others are let go at once, never compiled, since no
+-- line of another class or race can be said in this session (ADR 0053; the character is read with the first base rule,
+-- before any language folder runs). Packs:Settle, at the end of the login, lets go whatever is left. When the character
+-- cannot be read (a development install sets AZEROTHUNSPOKEN_ALL_LINES; a client that cannot tell) every rule is
+-- registered, so every context is built. A language folder loaded after the login (the change of language of LANG-3)
+-- goes the same way: the other classes' and races' texts of the new language never become tables.
+Packs.CONTEXT_KINDS = { class = true, race = true }
+-- [key] = { kind = "class" | "race", value = token, texts = { [lang] = { { src =, pack =, built = true? }, ... } },
+-- built = { [lang] = sources built }, released = sources let go, releasedBytes = their bytes }
+Packs.contexts = {}
+Packs.settled = false   -- Packs:Settle ran: the login is over (the other contexts are let go, guard 2 may run)
+
+---The context key of "class:<token>" or "race:<token>" (lower case), its kind and its value; nil when it is not one.
+---@param v any
+---@return string? key
+---@return string? kind
+---@return string? value
+function Packs.ContextKey(v)
+	if type(v) ~= "string" then return nil end
+	local kind, value = NS.Lower(v):match("^(%a+):(%a+)$")
+	if not (kind and Packs.CONTEXT_KINDS[kind]) then return nil end
+	return kind .. ":" .. value, kind, value
+end
+
+---Can the lines of the context be the character's? True when the character's class (or race) is not known: then
+---every rule of that kind is registered (Engine:NotOwn) and its texts are needed.
+---@param kind string "class" | "race"
+---@param value string the token in lower case
+---@return boolean
+function Packs:OwnContext(kind, value)
+	local own = NS.Engine:ReadOwn()
+	local mine = own and own[kind]
+	return mine == nil or mine == value
+end
+
+---Registers the texts of a context of a language folder, as a source (Texts/Classes and Texts/Races, ADR 0063): built at
+---once for the character's own class and race, let go at once for the others.
+---@param context string "class:warrior", "race:orc"
+---@param lang string "enUS", "itIT" or the short code
+---@param packId string the base pack of the rules
+---@param source string the entries `["id"] = { variants },` (Lua source)
+function NS:RegisterContextTexts(context, lang, packId, source)
+	local key, kind, value = Packs.ContextKey(context)
+	lang = NS.Engine.LangCode(lang)
+	if not key or not lang or type(source) ~= "string" then
+		NS.Diagnostics:Error("packs", ("RegisterContextTexts(%s, %s, %s): a context (class:<token> or race:<token>), a language and a source required")
+			:format(tostring(context), tostring(lang), tostring(packId)))
+		return
+	end
+	local c = Packs.contexts[key]
+	if not c then
+		c = { kind = kind, value = value, texts = {}, built = {}, released = 0, releasedBytes = 0 }
+		Packs.contexts[key] = c
+	end
+	local t = { src = NewSource(source, lang, "=" .. key .. " " .. lang), pack = packId }
+	c.texts[lang] = c.texts[lang] or {}
+	table.insert(c.texts[lang], t)
+	if Packs:OwnContext(kind, value) then
+		Packs:BuildContext(key, lang, t)
+	else
+		-- the character is known and is of another class (race): these lines can never be said in this session. The source
+		-- goes at once, as the file runs: kept until Settle it would only raise the highest memory of the login (ADR 0063,
+		-- "measured after LANG-2")
+		c.releasedBytes = c.releasedBytes + Release(t.src)
+		c.released = c.released + 1
+	end
+end
+
+---Builds a source of a context: its texts go to the engine like NS:AddTexts, piece by piece. A class or a race never
+---changes in a session, so the source is let go once built.
+---@param key string
+---@param lang string
+---@param t table { src =, pack = }
+function Packs:BuildContext(key, lang, t)
+	self:ReadSource(t.src, function(map) NS:AddTexts(lang, map, t.pack) end)
+	t.built = true
+	local c = self.contexts[key]
+	c.built[lang] = (c.built[lang] or 0) + 1
+	Release(t.src)
+end
+
+---Lets go the sources of the contexts that were not built and are still kept, at the end of the login (Packs:Settle). A
+---safety net: NS:RegisterContextTexts already lets them go as their file runs.
+---@return integer bytes the bytes let go
+function Packs:ReleaseContexts()
+	local bytes = 0
+	for _, key in ipairs(NS.Engine.SortedKeys(self.contexts)) do
+		local c = self.contexts[key]
+		for _, lang in ipairs(NS.Engine.SortedKeys(c.texts)) do
+			for _, t in ipairs(c.texts[lang]) do
+				if not t.built and not t.src.released then
+					local n = Release(t.src)
+					c.released, c.releasedBytes, bytes = c.released + 1, c.releasedBytes + n, bytes + n
+				end
+			end
+		end
+	end
+	return bytes
+end
+
+---The keys of the contexts built in a language, "class:warrior", "race:orc", in key order (/au packs, the tests).
+---@param lang? string default: every language
+---@return string[]
+function Packs:BuiltContexts(lang)
+	local out = {}
+	for _, key in ipairs(NS.Engine.SortedKeys(self.contexts)) do
+		local c = self.contexts[key]
+		local built = false
+		for l, n in pairs(c.built) do
+			if n > 0 and (lang == nil or l == lang) then built = true end
+		end
+		if built then table.insert(out, key) end
+	end
+	return out
+end
+
+---Sources of contexts that were let go, and their bytes.
+---@return integer sources
+---@return integer bytes
+function Packs:ReleasedContexts()
+	local n, bytes = 0, 0
+	for _, c in pairs(self.contexts) do n, bytes = n + c.released, bytes + c.releasedBytes end
+	return n, bytes
+end
+
+---Problems of the contexts for the validator: a source of the character's class or race that was registered but not
+---built (its lines would have no text), a source that failed to read. { level, code, key, msg }.
+---@return { level: string, code: string, key: string, msg: string }[]
+function Packs:CheckContexts()
+	local out = {}
+	for _, key in ipairs(NS.Engine.SortedKeys(self.contexts)) do
+		local c = self.contexts[key]
+		for _, lang in ipairs(NS.Engine.SortedKeys(c.texts)) do
+			for i, t in ipairs(c.texts[lang]) do
+				local mine = self:OwnContext(c.kind, c.value)
+				if mine and not t.built then
+					table.insert(out, { level = "error", code = "contextNotBuilt", key = key .. " " .. lang,
+						msg = ("%s %s: source %d (%s) is the character's but was not built"):format(key, lang, i, tostring(t.pack)) })
+				elseif not mine and t.built then
+					table.insert(out, { level = "warning", code = "contextNotOwn", key = key .. " " .. lang,
+						msg = ("%s %s: source %d (%s) was built for a character of another %s"):format(key, lang, i,
+							tostring(t.pack), c.kind) })
+				end
+			end
+		end
+	end
+	return out
 end
 
 -- the union of sorted lists of ids, sorted, a pause every 256 ids: the order of SortedKeys (string <), whose one sort of
@@ -791,6 +1012,8 @@ function Packs:LoadFolders(region, area)
 			self.hold = self.hold - 1
 			-- a missing regional folder is not an error: the base content covers every place
 			if not ok and self:Exists(name) ~= false then self:Report("packs_region_failed", name, name, reason) end
+			-- guard 2 (ADR 0063): the sources of a folder just loaded are encoded after this change
+			if ok and not loaded then self:QueueEncode() end
 			if not loaded then Pause() end
 		end
 	end
@@ -884,40 +1107,63 @@ function Packs:Run(job)
 	self:Compact()
 end
 
--- the end of a frame's share of a change (Packs.Pause), math.huge outside Packs:Step, and the clock of the step (the
--- client's debugprofilestop resolved once per step: Pause reads it after every entry)
-local deadline, tick = math.huge, Clock
+-- the end of a frame's share of a change (Packs.Pause), math.huge outside Packs:Step, the clock of the step (the
+-- client's debugprofilestop resolved once per step: Pause reads it after every entry) and the coroutine the step runs
+-- (a change, or the background encoding)
+local deadline, tick, running = math.huge, Clock, nil
 
----Gives the frame back when its share is spent: Engine.Pause during a step. Only inside the running change, never
----while a folder loads (a pause inside a call of the client would be an error).
+---Gives the frame back when its share is spent: Engine.Pause during a step. Only inside the coroutine the step runs,
+---never while a folder loads (a pause inside a call of the client would be an error).
 function Packs.Pause()
-	local job = Packs.job
-	if Packs.hold == 0 and job and tick() >= deadline and coroutine.running() == job.co then coroutine.yield() end
+	if Packs.hold == 0 and running and tick() >= deadline and coroutine.running() == running then coroutine.yield() end
 end
 
----One frame of the change in progress: at most BUDGET_MS, never in combat (unless `force`, Packs:Complete).
+-- the background encoding may run: the login is over and no change of area is running
+local function Encoding(self)
+	return self.encode ~= nil and self.settled and self.job == nil
+end
+
+---One frame of the change in progress, or else of the background encoding (guard 2): at most BUDGET_MS, never in
+---combat (unless `force`, Packs:Complete).
 ---@param force? boolean
 function Packs:Step(force)
 	local job = self.job
-	if not job then return self:Drive(false) end
+	local e = Encoding(self) and self.encode or nil
+	if not job and not e then return self:Drive(false) end
 	if not force and InCombat() then return end
 	local now = Compat.Resolve("debugprofilestop")
 	tick = type(now) == "function" and now or Clock
 	local t0 = Clock()
 	deadline = force and math.huge or t0 + (self.BUDGET_MS or math.huge)
+	running = job and job.co or e.co
 	NS.Engine.Pause = Packs.Pause
-	local ok, err = coroutine.resume(job.co)
-	NS.Engine.Pause, deadline = nil, math.huge
-	table.insert(job.steps, Clock() - t0)
-	if not ok then
-		NS.Diagnostics:Error("packs", ("change of area %s failed: %s"):format(tostring(job.key), tostring(err)))
+	local ok, err = coroutine.resume(running)
+	local dead = coroutine.status(running) == "dead"
+	NS.Engine.Pause, deadline, running = nil, math.huge, nil
+	local ms = Clock() - t0
+	if job then
+		table.insert(job.steps, ms)
+		if not ok then
+			NS.Diagnostics:Error("packs", ("change of area %s failed: %s"):format(tostring(job.key), tostring(err)))
+		end
+		if not ok or dead then self:Finish(job, ok) end
+		return
 	end
-	if not ok or coroutine.status(job.co) == "dead" then self:Finish(job, ok) end
+	local st = self.encodeStats
+	st.frames, st.ms = st.frames + 1, st.ms + ms
+	if ms > st.max then st.max = ms end
+	if not ok then NS.Diagnostics:Error("packs", ("encoding the idle sources failed: %s"):format(tostring(err))) end
+	if not ok or dead then
+		if self.encode == e then self.encode = nil end
+		st.runs = st.runs + 1
+		self:Drive(false)
+	end
 end
 
----Ends the change in progress at once (tests, tools, a client without frames).
+---Ends the change in progress at once and, once the login is over, the background encoding (tests, tools, a client
+---without frames).
 function Packs:Complete()
-	while self.job do self:Step(true) end
+	while self.job or Encoding(self) do self:Step(true) end
 end
 
 -- the rules a pack registered
@@ -985,15 +1231,9 @@ function Packs:Trim()
 	for _, key in ipairs(keys) do
 		if total <= self.KEEP_KB * 1024 then break end
 		local b = self.builders[key]
-		local function Release(S)
-			if S and not S.released then
-				total = total - S.bytes
-				S.released, S.raw, S.pieces, S.plain, S.bytes = true, nil, {}, {}, 0
-			end
-		end
-		for _, e in ipairs(b.rules) do Release(type(e) == "table" and e.src) end
+		for _, e in ipairs(b.rules) do total = total - Release(type(e) == "table" and e.src) end
 		for _, list in pairs(b.texts) do
-			for _, t in ipairs(list) do Release(t.src) end
+			for _, t in ipairs(list) do total = total - Release(t.src) end
 		end
 		self.released[key] = true
 	end
@@ -1018,10 +1258,12 @@ function Packs:SourceBytes()
 	return kept, idle
 end
 
----Shows or hides the frame whose OnUpdate runs Packs:Step. Without a frame (a client that cannot make one) the change
----is completed at once.
+---Shows or hides the frame whose OnUpdate runs Packs:Step: shown while a change runs or the background encoding may run
+---(`on` asks for it; the frame is hidden only when neither has work). Without a frame (a client that cannot make one)
+---the work is completed at once.
 ---@param on boolean
 function Packs:Drive(on)
+	on = self.job ~= nil or Encoding(self)
 	if not self.driver and on then
 		local create = Compat.Resolve("CreateFrame")
 		local ok, f = false, nil
@@ -1069,9 +1311,14 @@ end
 ---C0f (ADR 0053): once the texts of the chosen language are in and every addon has loaded (an external pack that adds
 ---texts to the base lines loads after this addon), the ids of the base rules not registered for the character are let
 ---go: no text for them can come any more. Those of the regional packs go with their pack (Engine:FreePack).
+---ADR 0063 (LANG-2): any class or race source still kept is let go (they go as their file runs), and the background
+---encoding of the idle sources (guard 2) may start: the login is over.
 function Packs:Settle()
 	if self.textLang == nil or self.waiting == "language" then return end
 	NS.Engine:ForgetSkipped()
+	self:ReleaseContexts()
+	self.settled = true
+	self:Drive(true)
 end
 
 ---Names of the folders loaded so far (for the memory of /au prof).
@@ -1101,6 +1348,24 @@ function Packs:StatusLines()
 	local own, skip = NS.Engine.own, NS.Engine.ownStats
 	if own then
 		table.insert(lines, NS:L("packs_own", tostring(own.class or "-"), tostring(own.race or "-"), skip.rules, skip.texts))
+	end
+	-- ADR 0063 (LANG-2): what is built now, by context: the general lines, the class and race, the region and the area
+	local built = {}
+	for _, key in ipairs(self:BuiltContexts(self:TextLang())) do
+		local c = self.contexts[key]
+		table.insert(built, NS:L("packs_ctx_" .. c.kind, c.value))
+	end
+	if self.region and self.active[self.region] then table.insert(built, NS:L("packs_ctx_region", self.region)) end
+	for _, key in ipairs(NS.Engine.SortedKeys(self.active)) do
+		if key ~= self.region then table.insert(built, NS:L("packs_ctx_area", key)) end
+	end
+	local gone, goneBytes = self:ReleasedContexts()
+	table.insert(lines, NS:L("packs_contexts", #built > 0 and table.concat(built, ", ") or "-", gone,
+		("%.0f"):format(goneBytes / 1024)))
+	local st = self.encodeStats
+	if self.encode or st.frames > 0 then
+		table.insert(lines, NS:L("packs_encode", st.pieces, ("%.0f"):format(st.ms), st.frames, ("%.1f"):format(st.max),
+			NS:L(self.encode and "packs_encode_running" or "packs_encode_done")))
 	end
 	-- C0b: the regional sources kept, and the areas released to keep the bound
 	local kept = self:SourceBytes()

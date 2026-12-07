@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the tauren only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the tauren only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:tauren": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_combat", [==[
 	["battle.tauren.01"] = {
 		"The Earth Mother holds me up. And you, who holds you?",
 		"I feel the earth beneath my hooves. She holds, and so do I.",
@@ -249,9 +250,9 @@ NS:AddTexts("enUS", {
 		"Hooves, horns and a bad temper. You met all three.",
 		"That's what happens when you wake a tauren's temper. It takes a long time to wake, and longer to sleep.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_spells", [==[
 	["race.tauren.attack.001"] = {
 		"Feel the weight of the plains!",
 		"This one comes from Mulgore!",
@@ -406,9 +407,9 @@ NS:AddTexts("enUS", {
 		"A whole road folded into a pebble. Somewhere an elder of Mulgore is shaking a horned head at me.",
 		"The stone warms, and a week of walking simply does not happen. The tauren who crossed Kalimdor on foot would call it cheating, and they would be right.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_life", [==[
 	["death.tauren.01"] = {
 		"Earth Mother... I come back to you...",
 		"The grass is soft beneath me. Is that your hand, Earth Mother?",
@@ -425,9 +426,9 @@ NS:AddTexts("enUS", {
 		"Even bigger, somehow. Doorways of the world, I apologize in advance.",
 		"Stronger again. Somebody warn the low ceilings.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_exploration", [==[
 	["zone.plains.02"] = {
 		"The grass bends and rises again. So the Earth Mother taught us.",
 		"Tread lightly. The Earth Mother rests beneath the grass, and her sleep feeds us all.",
@@ -915,9 +916,9 @@ NS:AddTexts("enUS", {
 		"{subzone}. Wide enough to turn around without knocking anything over? That is my whole measure of a place.",
 		"{subzone}. I count how many things I could break here by turning too fast. Fewer than the last place, I hope.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_social", [==[
 	["greet.tauren.01"] = {
 		"May the Earth Mother guide your steps.",
 		"The plains wind has carried you here. Be welcome.",
@@ -976,17 +977,17 @@ NS:AddTexts("enUS", {
 		"To the Earth Mother, who feeds us, and to the cook, who does the hard part!",
 		"To the herds, the hunt and the hands that cook it! May the Earth Mother take her share first.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_memory", [==[
 	["mem.ret.tauren.w08.001"] = {
 		"{zone} again. My old tracks are long gone, but the ground seems to remember the weight of me.",
 		"I have walked this land before. A tauren passes nowhere lightly; perhaps that is why the earth here seems to know my step.",
 		"Familiar ground. My hooves find their way a little ahead of my thoughts, like a kodo that knows the path to water.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_relations", [==[
 	["race.tauren.relation_player.001"] = {
 		"{other}. Some people are like a good watering hole: you always remember where they are.",
 		"There is {other}. Among my people, a friend like that finds a bowl set by the fire before asking.",
@@ -1055,9 +1056,9 @@ NS:AddTexts("enUS", {
 		"I know that walk: {other}. The plains teach you to name a creature by its gait long before you see its face.",
 		"That shape is {other}, I think. Tauren eyes are made for distance; faces reach me later than outlines.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_context", [==[
 	["race.tauren.npc_meet.001"] = {
 		"{other} eyes the doorframe, then my horns, then the doorframe again. A look I know well.",
 		"Inn beds are always a little short. I will sleep curled up like a calf. I have had worse.",
@@ -1204,9 +1205,9 @@ NS:AddTexts("enUS", {
 		"A task given, and taken. My people say a promise is a stake driven into the ground: you can walk away from it, but it stays where you left it.",
 		"Another trouble on my shoulders. Fine. They are broad shoulders, and that is what they are for.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_world", [==[
 	["race.tauren.journey.001"] = {
 		"A tauren in the sky. My grandfathers would laugh, and then hold on to the saddle with both hands, as I am doing now.",
 		"Hooves were made for the earth. Up here I keep them very still and try not to think about how far away the grass is.",
@@ -1421,9 +1422,9 @@ NS:AddTexts("enUS", {
 		"lets the weight come off {g:his|her} hooves at last, and the whole great frame seems to settle a hand's breadth lower.",
 		"eases down slowly, as large things do, and lets out a long breath that seems to come up from the ground.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:tauren", "enUS", "base_dialogues", [==[
 	["race.tauren.npcd_flightmaster_bye.w08.001"] = {
 		"There, settled. The beast grumbled at the weight, but it'll carry you; it's carried worse.",
 		"Hold on, and pay no mind to the complaining. It always groans under a tauren, then flies straight and true.",
@@ -1513,4 +1514,4 @@ NS:AddTexts("enUS", {
 		"Strength you have plenty of. What I'll teach you is where to put it.",
 		"A tauren. The weight's already there; my work is to give it a direction. Let's begin.",
 	},
-}, "base_dialogues")
+]==])

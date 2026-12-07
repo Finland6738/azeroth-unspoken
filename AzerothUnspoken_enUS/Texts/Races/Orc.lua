@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the orc only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the orc only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:orc": built at login only for a character of this race, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_combat", [==[
 	["battle.demon.03"] = {
 		"Your blood poisoned my fathers. My blood will bury you.",
 		"You put the chains on us once. Now you learn what they weigh.",
@@ -256,9 +257,9 @@ NS:AddTexts("enUS", {
 		"That's how an orc settles things: plainly, and for good.",
 		"Plain, and finished. No other way is worth the name.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_spells", [==[
 	["race.orc.attack.001"] = {
 		"Free hands strike hardest!",
 		"For the clans, and for the fallen!",
@@ -411,9 +412,9 @@ NS:AddTexts("enUS", {
 		"I squeeze the stone and think of red dust. It is the closest thing an orc has to a prayer that always gets answered.",
 		"The stone pulls. Some orcs grumble that walking builds character. Nobody grumbles on the way home.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_life", [==[
 	["death.orc.01"] = {
 		"Ancestors... make room by the fire...",
 		"Ancestors... I do not come empty-handed...",
@@ -430,9 +431,9 @@ NS:AddTexts("enUS", {
 		"Stronger than yesterday. Orcs don't count years; we count what our arms can lift.",
 		"More in me than there was. The elders measure an orc by the weight carried, and mine just grew.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_exploration", [==[
 	["muse.orc.01"] = {
 		"Our fathers drank the wrong blood. We must earn our own.",
 		"Our chains were broken. It falls to us not to forge new ones.",
@@ -905,9 +906,9 @@ NS:AddTexts("enUS", {
 		"{subzone} at last. The road was long; an orc complains about that only after sitting down.",
 		"{subzone}. Sore feet, steady breath. An orc arrives on time, or arrives angry.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_social", [==[
 	["greet.orc.01"] = {
 		"Throm-ka. May your blood stay hot and your blade keen.",
 		"Throm-ka. Sit by the fire, the meat's nearly done.",
@@ -965,17 +966,17 @@ NS:AddTexts("enUS", {
 		"Thanks. When we tell it later, I didn't need the help.",
 		"Much obliged. Don't make it a habit; my pride bruises easier than my hide.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_memory", [==[
 	["mem.ret.orc.w09.001"] = {
 		"Through {zone} once more. I remember the lay of it, where the cover was, where trouble came from. An orc's memory is mostly a map of fights.",
 		"I know {zone}. An orc does not forget ground already walked: where the water was, where the danger waited.",
 		"{zone}, and the ground knows me now. The old warriors say a place walked twice is a place half won.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_relations", [==[
 	["race.orc.relation_player.001"] = {
 		"{other}. I would stand shoulder to shoulder with that one, any day, in any fight.",
 		"There is {other}. Among my people a friend is someone you would share your last water with. I would share it.",
@@ -1043,9 +1044,9 @@ NS:AddTexts("enUS", {
 		"{other}. I know that name. An orc keeps names the way the clans keep their banners: close, and not lightly.",
 		"Ah, {other}. Faces stay with me longer than names. That one stays with both.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_context", [==[
 	["race.orc.npc_meet.001"] = {
 		"Meat, a fire, and a corner where I can keep my back to the wall. That's all I ask.",
 		"Something hot, and something strong to drink. I'll pay, and I won't break anything. Probably.",
@@ -1196,9 +1197,9 @@ NS:AddTexts("enUS", {
 		"A task taken. A word given to someone in need is a debt, and orcs pay their debts.",
 		"Another trouble to break. Good. Idle hands make an orc restless.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_world", [==[
 	["race.orc.journey.001"] = {
 		"Up, on the back of a beast that could eat me. The Horde runs on trust like this.",
 		"The land drops away. From up here it is hard to say whose it is, and that is a strange comfort.",
@@ -1425,9 +1426,9 @@ NS:AddTexts("enUS", {
 		"lowers {g:himself|herself} onto a seat with a long grunt, stretches out {g:his|her} legs, and lets the weight of the road come off at last.",
 		"sets down {g:his|her} pack and sits, heavy and content, like a boulder that has finally rolled to the bottom of the hill.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:orc", "enUS", "base_dialogues", [==[
 	["race.orc.npcd_flightmaster_bye.w09.001"] = {
 		"Away you go. It's no wolf, but it runs on air, and it won't bite you for holding on.",
 		"Hold on and let the beast do the work. Orcs always want to steer; this one steers itself.",
@@ -1517,4 +1518,4 @@ NS:AddTexts("enUS", {
 		"An orc. I won't have to teach you to stand your ground. I'll have to teach you when to give some of it up.",
 		"Your people learn by doing and by getting hit. Good. We'll have plenty of both.",
 	},
-}, "base_dialogues")
+]==])

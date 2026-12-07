@@ -702,6 +702,29 @@ for cls_, race_, zone_ in OWN_CHARS:
     check(own_errors(ro) == own_errors(rl), f"{who_}: the validator finds what it finds with every line")
     check(not list(no.Diagnostics.errors.values()), f"{who_}: no error at load")
     check(any("class " + cls_.lower() in l for l in no.Packs.StatusLines(no.Packs).values()), f"{who_}: /au packs says it")
+    # LANG-2 (ADR 0063): after login only the general texts, the character's class and race and its area are built; the
+    # sources of the other classes and races are let go, none is left as written
+    built_ = list(no.Packs.BuiltContexts(no.Packs).values())
+    check(built_ == [f"class:{cls_.lower()}", f"race:{race_.lower()}"], f"{who_}: only its class and race contexts are built ({built_})")
+    ctx_ = ro.eval("""function()
+        local P, n, kept, gone = AzerothUnspoken.Packs, 0, 0, 0
+        for _, c in pairs(P.contexts) do
+            for _, list in pairs(c.texts) do
+                for _, t in ipairs(list) do
+                    n = n + 1
+                    if not t.src.released then kept = kept + 1 elseif not t.built then gone = gone + 1 end
+                end
+            end
+        end
+        return n, kept, gone
+    end""")()
+    check(ctx_[0] > 0 and ctx_[1] == 0 and ctx_[2] > 0 and no.Packs.settled,
+          f"{who_}: every class and race source is built or let go at the end of the login ({ctx_[0]} sources, {ctx_[2]} let go)")
+    active_ = sorted(no.Packs.active.keys())
+    check(active_ == sorted({no.Packs.region, no.Packs.area}) and no.Packs.area,
+          f"{who_}: the region and the area it is in are the only places built ({active_})")
+    check(any(l.startswith(no.L(no, "packs_contexts", "", 0, "")[:12]) and f"{cls_.lower()}, " in l
+              for l in no.Packs.StatusLines(no.Packs).values()), f"{who_}: /au packs shows the contexts built")
     mem_own[who_] = (ro.eval(mem_)(), rl.eval(mem_)())
     check(mem_own[who_][0] < mem_own[who_][1], f"{who_}: less memory than with every line")
 print("  memoria Lua con le sole frasi del personaggio (contro tutte, stessa zona): " + ", ".join(

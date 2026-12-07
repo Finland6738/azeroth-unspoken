@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the troll only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the troll only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:troll": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_combat", [==[
 	["battle.troll.01"] = {
 		"The loa be watching, mon. Let's give them a good show.",
 		"Hey, loa! Watch this. Here comes the good part.",
@@ -246,9 +247,9 @@ NS:AddTexts("enUS", {
 		"A scratch. Look closely: gone already.",
 		"You left a mark. Give it a minute and you won't have left even that.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_spells", [==[
 	["race.troll.attack.001"] = {
 		"From the islands, with love!",
 		"Here, a little gift from the Darkspear!",
@@ -424,9 +425,9 @@ NS:AddTexts("enUS", {
 		"The stone hums in my palm. Shortcut magic. The loa are probably laughing, watching a troll skip a week of walking.",
 		"Close the fist, think of the hearth, and the world smears like wet paint. My people crossed a sea on crowded boats; I cross a continent in a breath.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_life", [==[
 	["death.troll.01"] = {
 		"Hey... the loa owe me one...",
 		"Nobody touch my stuff... be right back, mon...",
@@ -440,9 +441,9 @@ NS:AddTexts("enUS", {
 		"More strength, more speed, and the tusks are looking good too.",
 		"Look out, world. This troll just grew taller on the inside.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_exploration", [==[
 	["zone.jungle.02"] = {
 		"You hear the drums, mon? The jungle remembers us.",
 		"Wet earth and fruit gone soft. That's the smell of home.",
@@ -908,9 +909,9 @@ NS:AddTexts("enUS", {
 		"rolls into {subzone} with that loose, swinging troll gait, as if the ground were a deck at sea.",
 		"takes the first steps into {subzone} slowly, one long hand trailing along whatever is nearest.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_social", [==[
 	["greet.troll.01"] = {
 		"Hey mon! Good day for you? Good for me, long as nobody throws a spear.",
 		"Hey! The loa are smiling today. You can feel it in the air.",
@@ -964,17 +965,17 @@ NS:AddTexts("enUS", {
 		"To full nets, sharp spears, and the spirits who keep both coming!",
 		"Raise it high: to the Darkspear, and to everyone who ever shared a fire with us!",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_memory", [==[
 	["mem.ret.troll.w09.001"] = {
 		"{zone} once more. My feet remember the paths before my head does. Trolls track by habit, even their own old trails.",
 		"I know {zone}. The smells are the same, the paths are the same. A troll forgets faces long before places.",
 		"{zone}. I have walked here before, and I think the place knows it. The spirits of a land remember who passed through with respect.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_relations", [==[
 	["race.troll.relation_player.001"] = {
 		"{other}. That one I'd let watch my things while I sleep.",
 		"Ah, {other}. The old ones have a word for people like that: the ones you share the fire with.",
@@ -1046,9 +1047,9 @@ NS:AddTexts("enUS", {
 		"{other}. I know that name the way I know the first beat of a drum. The rest comes back on its own.",
 		"Ah, {other}. A face I've filed somewhere between the good fish and the bad days. Let's see which pile.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_context", [==[
 	["race.troll.npc_meet.001"] = {
 		"Got anything from the islands? Dried fish, coconut, anything? No? Then show me the rest.",
 		"What's good today, mon? And don't say everything; I can see your face.",
@@ -1199,9 +1200,9 @@ NS:AddTexts("enUS", {
 		"Words given, words kept. Thrall kept his to the Darkspear. I can keep mine to whoever asked.",
 		"Tell me where and what. A troll's word goes as far as a troll's legs, and those go a long way.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_world", [==[
 	["race.troll.journey.001"] = {
 		"Back on the ground. My stomach is still somewhere over the last hill.",
 		"Earth. Good. Trolls belong on the earth, or in trees, or in water. Not up in the clouds.",
@@ -1418,9 +1419,9 @@ NS:AddTexts("enUS", {
 		"A roof and a fire. The bed is too short and the room too warm, but a troll has slept in worse. Up trees, mostly.",
 		"Indoors, with walls and a door that shuts. I prop it open a crack. A troll sleeps better with the air moving.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:troll", "enUS", "base_dialogues", [==[
 	["race.troll.npcd_flightmaster_bye.w09.001"] = {
 		"Fold those knees and hold on. You can unfold them again at the other end, I promise.",
 		"Tuck your elbows in. The beast has carried trolls before; it only grumbles about the legs.",
@@ -1510,4 +1511,4 @@ NS:AddTexts("enUS", {
 		"Your people mend fast, so I won't go easy. Bruises today, and the skill stays after they've faded.",
 		"A troll. Long reach, quick hands, and a laugh when things go wrong. Good; that last one matters most.",
 	},
-}, "base_dialogues")
+]==])

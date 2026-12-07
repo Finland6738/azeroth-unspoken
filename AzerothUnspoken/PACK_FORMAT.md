@@ -1341,7 +1341,13 @@ hold every text of their language, base and regional, with the same tree and fil
 class, or exactly one race and no class), `Texts\Continents\`, `Texts\Dungeons\` and `Texts\Regions\<Continent>\` (one
 file per area). Their `.toc` also has `## X-AzerothUnspoken-Language-Name` (the language's own name, `Italiano`): a
 built-in language folder without it is from an earlier version and is reported ("update every folder together"). An
-external pack does not need this field or this tree. The folders that held the regional texts before
+external pack does not need this field or this tree. A class or a race file gives its entries as a **source**, one per
+pack, under a context key (LANG-2):
+`NS:RegisterContextTexts("class:warrior", "enUS", "base_combat", [==[ ["id"] = { variants }, ... ]==])`, or
+`"race:nightelf"` (the tokens of `UnitClass` and `UnitRace` in lower case). The addon builds the source of the
+character's own class and race at login and lets the others go as their file runs: their lines can never be said by
+this character. Without a known character (a development install) every context is built.
+`NS:AddTexts` keeps working as before for every other file and for external packs. The folders that held the regional texts before
 (`AzerothUnspoken_<Region>_<language>` of the download) are retired: the addon never loads them, whatever their
 `.toc` says.
 
@@ -1479,6 +1485,8 @@ a **warning** is advice.
 | `badArc` | error or warning | a wrong `RegisterArcs` arc: invalid id, states or steps, undefined choice, unknown field (including a reward), title, account or choices missing in a language; an `arc_open`/`arc_step`/`arc_resolve` rule without `arc = { id }` or with a state the arc does not have; warning: a step without lines (the arc advances in silence) |
 | `keyCollision` | error | a script, NPC, place or arc registered under a key another pack already holds, with no `override = true`: refused (see "Keys shared between packs") |
 | `keyOverride` | warning | an entry that replaced one of another pack with `override = true`: who replaced what |
+| `contextNotBuilt` | error | a class or race source of the character's own (`NS:RegisterContextTexts`) that was not built: its lines would speak without their texts |
+| `contextNotOwn` | warning | a class or race source built for a character of another class or race |
 | `itAgreement` | warning | an Italian text with a gendered agreement outside `{g:}` / `{og:}` (see "Placeholders"): a participle or adjective in the masculine that refers to the character or the interlocutor |
 | `itAgreementOther` | warning | an Italian text where the speaker and the other person, together, are in the masculine plural («ci siamo incrociati»): wrong when both are women; write a neutral form (see "Placeholders") |
 | `weatherWord` | warning | a phrase of an event that describes the surroundings names the weather of the moment (rain, snow, fog...) without the condition `weather` (see "The world") |

@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the dwarf only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the dwarf only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:dwarf": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_combat", [==[
 	["battle.dwarf.01"] = {
 		"For my fathers' fathers! The mountain gives no ground, and neither do I.",
 		"Hang on, let me fix my beard. There. Now we're talking.",
@@ -264,9 +265,9 @@ NS:AddTexts("enUS", {
 		"When I'm back in Ironforge I'll say nothing of this, and drink twice. That's how a dwarf tells a story.",
 		"No need to boast. In Ironforge they'll read it on my face, and in how fast I empty the first mug.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_spells", [==[
 	["race.dwarf.attack.001"] = {
 		"From the mountain, with my compliments!",
 		"Feel that? That's Khaz Modan knocking.",
@@ -460,9 +461,9 @@ NS:AddTexts("enUS", {
 		"Dwarves trust stone more than roads, and here's the proof sitting in my palm.",
 		"Turn the stone and the road folds up behind me. Whoever thought of it must have been half dwarf.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_life", [==[
 	["death.dwarf.01"] = {
 		"Someone... finish my ale...",
 		"Take me... under the mountain... to my fathers...",
@@ -479,9 +480,9 @@ NS:AddTexts("enUS", {
 		"Stronger! Somebody tell the brewers; I'll be needing bigger mugs.",
 		"A notch tougher. Ironforge had better start building its doorways wider.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_exploration", [==[
 	["zone.snow.03"] = {
 		"Ah, the air of home! Cold keeps the blood awake.",
 		"Hear that crunch underfoot? That's a proper song, that is.",
@@ -954,9 +955,9 @@ NS:AddTexts("enUS", {
 		"{subzone}. Looks like the sort of place where a sensible dwarf would sink a well, a shaft and a brewery, in no particular order.",
 		"{subzone}. Under here there's a cellar waiting to be dug. I can feel it.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_social", [==[
 	["greet.dwarf.01"] = {
 		"Hail! Thirsty? I am. I always am.",
 		"Ho there! Coming down from the mountain or heading up? Either way, it's uphill.",
@@ -1009,17 +1010,17 @@ NS:AddTexts("enUS", {
 		"Thanks. There, I said it. Don't make me say it twice; it's bad for a dwarf's reputation.",
 		"Aye, thanks. Now let's both pretend I'd have managed alone.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_memory", [==[
 	["mem.ret.dwarf.w08.001"] = {
 		"{zone} once more. I know its ground now, the way you know a tunnel walked in the dark: by how it answers underfoot.",
 		"Back on ground I've walked before. A dwarf remembers a place by its footing, and this footing remembers me.",
 		"I know {zone} already. The stones haven't moved. Stones rarely do; that's why I trust them.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_relations", [==[
 	["race.dwarf.relation_player.001"] = {
 		"{other}. A debt is cut into a dwarf's memory like a rune into stone. This one's still there, sharp as the day it was made.",
 		"There goes {other}. I owe them, and a dwarf keeps that kind of tally longer than any ledger.",
@@ -1084,9 +1085,9 @@ NS:AddTexts("enUS", {
 		"There's {other}. The War of the Three Hammers ended, the old ones say. Not every feud heard the news.",
 		"{other}. Steady, now.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_context", [==[
 	["race.dwarf.npc_meet.001"] = {
 		"The first thing I check in any inn is the cellar door. A good cellar, and the rest forgives itself.",
 		"An inn is only as good as its kegs. Let's see what this keeper keeps below.",
@@ -1230,9 +1231,9 @@ NS:AddTexts("enUS", {
 		"Gnomes call, dwarves come. As it should be. You do the thinking, I'll stand in front of it.",
 		"Aye, I'll come. Gnomes and dwarves: same mountain, same tram. Lead on.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_world", [==[
 	["race.dwarf.journey.001"] = {
 		"The Wildhammer were born to this. Me, I was born to have a floor under my boots.",
 		"Hold tight, dwarf. The ground's still down there; it's just in no hurry to catch you.",
@@ -1455,9 +1456,9 @@ NS:AddTexts("enUS", {
 		"Safe walls and other people's noise. A dwarf rests best with a bit of clatter about, like a forge working through the wall.",
 		"Somewhere to lay my bones at last. Dwarves have slept on bare rock and called it comfortable; this will do nicely.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:dwarf", "enUS", "base_dialogues", [==[
 	["race.dwarf.npcd_flightmaster_bye.w08.001"] = {
 		"Up and away, then. Feet back on solid ground before you know it; I know that's what you're counting on.",
 		"Hold on tight and think of stone. You'll be standing on some again soon enough.",
@@ -1547,4 +1548,4 @@ NS:AddTexts("enUS", {
 		"A dwarf. Good: you'll be stubborn, and stubborn learns better than clever.",
 		"Once a dwarf starts a thing, there's no letting go of it. Hold on to that and we'll get along.",
 	},
-}, "base_dialogues")
+]==])

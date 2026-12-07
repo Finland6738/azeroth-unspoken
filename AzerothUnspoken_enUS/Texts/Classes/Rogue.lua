@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the rogue only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the rogue only (a rule that asks exactly this class). One source per
+-- pack, context "class:rogue": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:rogue", "enUS", "base_combat", [==[
 	["battle.rogue.01"] = {
 		"Don't look at me. Look behind you. Ah, too late.",
 		"Sorry, you dropped something. Oh, no, that was your guard.",
@@ -11,23 +12,23 @@ NS:AddTexts("enUS", {
 		"The shadows are my friends. They never cared for you.",
 		"You didn't hear me come. You won't hear me leave.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:rogue", "enUS", "base_spells", [==[
 	["atk.phys.03"] = {
 		"My hand slipped. Between your ribs.",
 		"Oops. Thought that was your pocket.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:rogue", "enUS", "base_social", [==[
 	["jest.rogue.01"] = {
 		"That purse? It was already open when I found it. In your pocket.",
 		"I don't steal. I rearrange other people's property.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:rogue", "enUS", "base_classes", [==[
 	["cls.rog.battle.01"] = {
 		"It's nothing personal. Usually.",
 		"Someone paid me for this. You didn't. Pity, for you.",
@@ -7260,4 +7261,4 @@ NS:AddTexts("enUS", {
 		"Trainers have a particular smile for beginners trying to walk softly. I've been seeing a lot of it lately.",
 		"My trainers keep telling me I'll get better. They say it very kindly, which is how I know how far I have to go.",
 	},
-}, "base_classes")
+]==])

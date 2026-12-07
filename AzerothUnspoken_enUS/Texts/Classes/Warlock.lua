@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the warlock only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the warlock only (a rule that asks exactly this class). One source per
+-- pack, context "class:warlock": built at login only for a character of this class, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:warlock", "enUS", "base_combat", [==[
 	["battle.warlock.01"] = {
 		"I have bargained with things that would drive you mad. You are a footnote.",
 		"Something is watching you from over my shoulder. I wouldn't make it angry.",
@@ -19,23 +20,23 @@ NS:AddTexts("enUS", {
 		"My blood has a price. You will pay it.",
 		"Pain is currency, and you just filled my purse.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:warlock", "enUS", "base_life", [==[
 	["lvl.09"] = {
 		"The voices grow clearer. Perhaps I should worry.",
 		"The pact grows wider. I really should read the fine print.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:warlock", "enUS", "base_exploration", [==[
 	["muse.warlock.01"] = {
 		"Everything has a price. The trick is making someone else pay it.",
 		"Power never asks how much you're willing to give. It finds out on its own.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:warlock", "enUS", "base_classes", [==[
 	["cls.wlk.battle.01"] = {
 		"Kneel, demon. I know your true name.",
 		"I've bound bigger things than you with fewer words. Down.",
@@ -1517,4 +1518,4 @@ NS:AddTexts("enUS", {
 		"For a moment, as it died, I felt something pass close to me. A draft. I'll tell myself it was a draft.",
 		"As it fell, the cold in the air deepened, just for an instant. Something on the other side had noticed.",
 	},
-}, "base_classes")
+]==])

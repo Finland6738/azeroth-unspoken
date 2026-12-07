@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the shaman only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the shaman only (a rule that asks exactly this class). One source per
+-- pack, context "class:shaman": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:shaman", "itIT", "base_combat", [==[
 	["battle.elemental.02"] = {
 		"Gli spiriti mi hanno parlato di te. Non ti hanno chiamato amico.",
 		"Spirito smarrito, qualcuno ti ha strappato al tuo equilibrio. Ti rimetterò al tuo posto.",
@@ -11,9 +12,9 @@ NS:AddTexts("itIT", {
 		"Terra, fuoco, acqua e vento: ascoltatemi ora!",
 		"Spiriti, sono qui. Prestatemi la voce del tuono.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:shaman", "itIT", "base_spells", [==[
 	["atk.nature.03"] = {
 		"Fulmine, cadi! Gli spiriti hanno fame!",
 		"Tuono, rispondi! Gli spiriti reclamano la loro parte!",
@@ -30,23 +31,23 @@ NS:AddTexts("itIT", {
 		"Antenati, restituitemi questo spirito. Ha ancora battaglie da combattere.",
 		"Antenati, aprite la mano. Questo spirito torna con me.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:shaman", "itIT", "base_life", [==[
 	["lvl.10"] = {
 		"Gli elementi parlano più forte, ora. O sono io che finalmente ascolto.",
 		"Il vento ha cambiato voce. Adesso mi chiama per nome.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:shaman", "itIT", "base_social", [==[
 	["pray.shaman.01"] = {
 		"Spiriti della terra, del fuoco, dell'acqua e del vento: siate in equilibrio, e io lo sarò con voi.",
 		"Terra sotto, cielo sopra, fuoco dentro, acqua intorno. Restate con me.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:shaman", "itIT", "base_classes", [==[
 	["cls.sha.battle.01"] = {
 		"Gli spiriti sono inquieti. Li hai offesi tu, e ora rispondono.",
 		"La terra sotto i tuoi piedi non ti vuole. Senti come trema.",
@@ -1822,4 +1823,4 @@ NS:AddTexts("itIT", {
 		"Il fulmine ha esposto le sue ragioni. Tu hai resistito fino alla fine. Ammirevole, a modo suo.",
 		"Gli spiriti hanno portato un argomento convincente. Tu l'hai perso.",
 	},
-}, "base_classes")
+]==])

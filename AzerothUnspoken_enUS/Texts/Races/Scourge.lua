@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the undead only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the undead (Scourge) only (a rule that asks exactly this race and no
+-- class). One source per pack, context "race:scourge": built at login only for a character of this race, let go
+-- otherwise (LANG-2). The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_combat", [==[
 	["battle.undead.03"] = {
 		"Slave of the Lich King... I broke my chains. You will burn in yours.",
 		"Do you still hear his voice in your skull? I don't. That's the difference between us.",
@@ -262,9 +263,9 @@ NS:AddTexts("enUS", {
 		"The grave sends its regards. It's expecting you.",
 		"Off you go. Tell the dark I said hello; we're old acquaintances.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_spells", [==[
 	["race.scourge.attack.001"] = {
 		"Feel the cold I carry!",
 		"Something from the grave, for you!",
@@ -443,9 +444,9 @@ NS:AddTexts("enUS", {
 		"A stone that pulls me home. Death took me by the hand once, too; this grip is the gentler of the two.",
 		"One squeeze of the stone and the miles vanish. For someone who once walked out of a grave, it's hardly the strangest trip.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_life", [==[
 	["death.scourge.01"] = {
 		"Again? How tedious.",
 		"Dying while dead. Twice the bother.",
@@ -463,9 +464,9 @@ NS:AddTexts("enUS", {
 		"Look at that: improving, at my age, in my condition.",
 		"Getting better! Not bad for a corpse. The apothecaries will want notes.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_exploration", [==[
 	["muse.scourge.01"] = {
 		"I no longer feel the cold. I miss it, sometimes. It was proof of being alive.",
 		"I tried to remember the taste of bread. I only remember that I liked it.",
@@ -959,9 +960,9 @@ NS:AddTexts("enUS", {
 		"{subzone}. The ground here holds its dead the usual way, quietly. I nod to them as I pass. Professional courtesy.",
 		"{subzone}. Under my feet lie those who stayed put. I envy them a little, and pity them a little more.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_social", [==[
 	["greet.scourge.01"] = {
 		"Alive? How fortunate. Enjoy it while it lasts.",
 		"Don't stare at my jaw. I'm still attached to it.",
@@ -1017,17 +1018,17 @@ NS:AddTexts("enUS", {
 		"To the Dark Lady, who gave us back our own heads! And to whoever sews them back on afterward.",
 		"To the living at this table: drink for me, I can't taste it. I'll enjoy watching.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_memory", [==[
 	["mem.ret.scourge.w09.001"] = {
 		"I remember {zone}, and that pleases me more than it should. My memory lost so much once that every place it keeps feels like a small victory.",
 		"I've been to {zone} before, and I recall it clearly. After the grave took so much of my past, each new memory I hold on to is mine twice over.",
 		"{zone}. I know this ground. The Forsaken collect memories carefully; the first collection was nearly all spilled.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_relations", [==[
 	["race.scourge.relation_player.001"] = {
 		"{other}. One of the few who never took a step back when I came close.",
 		"There's {other}. They look at me and see a person. I don't forget that.",
@@ -1097,9 +1098,9 @@ NS:AddTexts("enUS", {
 		"{other}. Fear without a heartbeat is a strange thing: no racing, no sweat, only a cold that sharpens. I keep very still.",
 		"There's {other}. Part of me wants to vanish into the crowd. The old Forsaken habit: hide first, ask later.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_context", [==[
 	["race.scourge.npc_meet.001"] = {
 		"{other} asks whether I'll be eating. A kind question, and a brave one. I say no, to spare us both.",
 		"A room? I'll take it. I don't sleep, but brooding is more comfortable with a door to close.",
@@ -1241,9 +1242,9 @@ NS:AddTexts("enUS", {
 		"Another task taken on. My will, my choice, my errand. After the Scourge, even chores feel like freedom.",
 		"A job accepted. Afterward I listen for any other voice that might have said yes for me. Silence. Good.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_world", [==[
 	["race.scourge.journey.001"] = {
 		"Up and away. The wind goes straight through me, which saves it the trouble of going around.",
 		"Flying. If I fall, at least it won't be the first time I've died.",
@@ -1476,9 +1477,9 @@ NS:AddTexts("enUS", {
 		"finds a corner out of the way, draws up {g:his|her} hood and settles into a patient, unbreathing stillness.",
 		"lowers {g:himself|herself} onto a bench and lays both hands flat on the table, as if to anchor a body that has forgotten how to tire.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:scourge", "enUS", "base_dialogues", [==[
 	["race.scourge.npcd_flightmaster_bye.w09.001"] = {
 		"Hold tight. At least the cold up there won't bother you; the living land with their teeth chattering.",
 		"Off you go. And keep that jaw well fastened; it's breezy at the top.",
@@ -1568,4 +1569,4 @@ NS:AddTexts("enUS", {
 		"Good: you don't tire, and you don't flinch at a bruise. We can go longer than I'd dare with the living.",
 		"Your people's will is your own again, they say. Good; that's the first thing any teacher needs.",
 	},
-}, "base_dialogues")
+]==])

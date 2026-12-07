@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the shaman only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the shaman only (a rule that asks exactly this class). One source per
+-- pack, context "class:shaman": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:shaman", "enUS", "base_combat", [==[
 	["battle.elemental.02"] = {
 		"The spirits have spoken of you. They did not call you friend.",
 		"Lost spirit, someone tore you out of balance. I will set you back where you belong.",
@@ -11,9 +12,9 @@ NS:AddTexts("enUS", {
 		"Earth, fire, water and wind: hear me now!",
 		"Spirits, I am here. Lend me the thunder's voice.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:shaman", "enUS", "base_spells", [==[
 	["atk.nature.03"] = {
 		"Lightning, fall! The spirits are hungry!",
 		"Thunder, answer! The spirits want their share!",
@@ -30,23 +31,23 @@ NS:AddTexts("enUS", {
 		"Ancestors, give me back this spirit. It still has battles to fight.",
 		"Ancestors, open your hand. This spirit comes back with me.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:shaman", "enUS", "base_life", [==[
 	["lvl.10"] = {
 		"The elements speak louder now. Or I am finally listening.",
 		"The wind has changed its voice. Now it calls me by name.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:shaman", "enUS", "base_social", [==[
 	["pray.shaman.01"] = {
 		"Spirits of earth, fire, water and wind: be in balance, and I will be with you.",
 		"Earth below, sky above, fire within, water around. Stay with me.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:shaman", "enUS", "base_classes", [==[
 	["cls.sha.battle.01"] = {
 		"The spirits are restless. You offended them, and now they answer.",
 		"The ground beneath your feet doesn't want you. Feel it shudder.",
@@ -1822,4 +1823,4 @@ NS:AddTexts("enUS", {
 		"The lightning made its case. You held out to the very end. Admirable, in its way.",
 		"The spirits made a strong argument. You lost it.",
 	},
-}, "base_classes")
+]==])

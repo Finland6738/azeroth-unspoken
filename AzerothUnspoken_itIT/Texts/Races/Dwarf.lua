@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the dwarf only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the dwarf only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:dwarf": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_combat", [==[
 	["battle.dwarf.01"] = {
 		"Per i padri dei miei padri! La montagna non arretra, e io nemmeno.",
 		"Un attimo che mi sistemo la barba. Ecco. Adesso sì.",
@@ -264,9 +265,9 @@ NS:AddTexts("itIT", {
 		"Quando torno a Ironforge non dirò niente di questa, e berrò il doppio. È così che un nano racconta una storia.",
 		"Inutile vantarsi. A Ironforge me lo leggeranno in faccia, e da quanto in fretta svuoto il primo boccale.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_spells", [==[
 	["race.dwarf.attack.001"] = {
 		"Dalla montagna, con i miei omaggi!",
 		"Lo senti? È Khaz Modan che bussa.",
@@ -460,9 +461,9 @@ NS:AddTexts("itIT", {
 		"I nani si fidano più della pietra che delle strade, ed eccone la prova nel palmo della mano.",
 		"Giro la pietra e la strada si ripiega alle mie spalle. Chi l'ha inventata doveva essere mezzo nano.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_life", [==[
 	["death.dwarf.01"] = {
 		"Qualcuno... finisca la mia birra...",
 		"Portatemi... sotto la montagna... dai miei padri...",
@@ -479,9 +480,9 @@ NS:AddTexts("itIT", {
 		"Più forte! Qualcuno avvisi i birrai: mi serviranno boccali più grandi.",
 		"Un gradino più {g:robusto|robusta}. A Ironforge farebbero bene ad allargare le porte.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_exploration", [==[
 	["zone.snow.03"] = {
 		"Ah, aria di casa! Il freddo tiene sveglio il sangue.",
 		"Senti come scricchiola la neve sotto gli stivali? Musica, ecco cos'è.",
@@ -954,9 +955,9 @@ NS:AddTexts("itIT", {
 		"{subzone}. Ha l'aria del posto dove un nano assennato scaverebbe un pozzo, una galleria e una birreria, in nessun ordine particolare.",
 		"{subzone}. Qua sotto c'è una cantina che aspetta solo di essere scavata. Me lo sento.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_social", [==[
 	["greet.dwarf.01"] = {
 		"Salute! Hai sete? Io sì. Io ho sempre sete.",
 		"Ehilà! Vieni dalla montagna o ci vai? In tutti e due i casi, la strada è in salita.",
@@ -1009,17 +1010,17 @@ NS:AddTexts("itIT", {
 		"Grazie. Ecco, l'ho detto. Non farmelo ripetere: fa male alla reputazione di un nano.",
 		"Sì, grazie. Adesso facciamo tutti e due finta che ce l'avrei fatta da {g:solo|sola}.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_memory", [==[
 	["mem.ret.dwarf.w08.001"] = {
 		"{zone}, ancora. Ormai ne conosco il terreno come si conosce una galleria percorsa al buio: da come risponde sotto i piedi.",
 		"Torno su un terreno che ho già percorso. Un nano ricorda i posti da come reggono il passo, e questo il mio passo se lo ricorda.",
 		"Conosco già {zone}. Le pietre non si sono spostate. Le pietre si spostano di rado: per questo mi fido di loro.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_relations", [==[
 	["race.dwarf.relation_player.001"] = {
 		"{other}. Nella memoria di un nano un debito si incide come una runa nella pietra. Questo è ancora lì, netto come il primo giorno.",
 		"Ecco {other}. Ho un debito, e un nano tiene quel genere di conti più a lungo di qualsiasi registro.",
@@ -1084,9 +1085,9 @@ NS:AddTexts("itIT", {
 		"Ecco {other}. La Guerra dei Tre Martelli è finita, dicono i vecchi. Non tutte le faide ne hanno avuto notizia.",
 		"{other}. Calma, adesso.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_context", [==[
 	["race.dwarf.npc_meet.001"] = {
 		"La prima cosa che guardo in una locanda è la porta della cantina. Con una buona cantina, il resto si perdona da sé.",
 		"Una locanda vale quanto i suoi barili. Vediamo che cosa tiene giù in cantina chi sta al banco.",
@@ -1230,9 +1231,9 @@ NS:AddTexts("itIT", {
 		"Gli gnomi chiamano, i nani rispondono. Com'è giusto. Tu pensi, io mi metto davanti.",
 		"Sì, vengo. Gnomi e nani: stessa montagna, stesso tram. Fai strada.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_world", [==[
 	["race.dwarf.journey.001"] = {
 		"I Granmartello sono nati per questo. Io sono {g:nato|nata} per avere un pavimento sotto gli stivali.",
 		"Tieniti stretto, {g:nano|nana}. La terra è ancora laggiù: solo, non ha fretta di riprenderti.",
@@ -1455,9 +1456,9 @@ NS:AddTexts("itIT", {
 		"Mura sicure e il chiasso degli altri. Un nano riposa meglio con un po' di baccano intorno, come una forgia che lavora oltre il muro.",
 		"Finalmente un posto dove posare le ossa. I nani hanno dormito sulla nuda roccia chiamandola comoda: questo andrà benissimo.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:dwarf", "itIT", "base_dialogues", [==[
 	["race.dwarf.npcd_flightmaster_bye.w08.001"] = {
 		"Su e via, allora. Tornerai con i piedi sulla terra prima di accorgertene: lo so che ci conti.",
 		"Tieniti forte e pensa alla pietra. Presto ne avrai di nuovo sotto i piedi.",
@@ -1547,4 +1548,4 @@ NS:AddTexts("itIT", {
 		"Gente di montagna, eh? Bene: la testardaggine impara meglio dell'ingegno.",
 		"Quando un nano comincia una cosa, non la molla più. Tienitelo stretto e andremo d'accordo.",
 	},
-}, "base_dialogues")
+]==])

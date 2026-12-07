@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the hunter only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the hunter only (a rule that asks exactly this class). One source per
+-- pack, context "class:hunter": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:hunter", "itIT", "base_combat", [==[
 	["battle.hunter.01"] = {
 		"Ti ho seguito per tre colline. Non c'è più bosco in cui nasconderti.",
 		"Leggo le tue tracce dall'alba. Queste sono le ultime che lasci.",
@@ -11,30 +12,30 @@ NS:AddTexts("itIT", {
 		"Una caccia pulita. Che la tua carne nutra chi viene dopo.",
 		"Colpo netto, niente sofferenza. Così si caccia.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:hunter", "itIT", "base_spells", [==[
 	["atk.phys.04"] = {
 		"Respira. Mira. Lascia andare.",
 		"Il vento cala. Ora.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:hunter", "itIT", "base_exploration", [==[
 	["muse.hunter.01"] = {
 		"La foresta ti insegna una cosa sola: chi ha fretta, muore.",
 		"Le tracce non mentono. Chi le legge male, sì.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:hunter", "itIT", "base_social", [==[
 	["jest.hunter.01"] = {
 		"Il mio animale è più amato di me. E, onestamente, ha ragione la gente.",
 		"Il mio animale mangia meglio di me. E dorme anche di più.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:hunter", "itIT", "base_classes", [==[
 	["cls.hun.battle.01"] = {
 		"Ti rispetto, bestia. Per questo non sbaglierò il colpo.",
 		"Bell'animale. Ti prometto un colpo pulito, niente di più e niente di meno.",
@@ -1572,4 +1573,4 @@ NS:AddTexts("itIT", {
 		"Il merito va alle mani ferme e a un bersaglio indulgente.",
 		"Sinceramente? Metà abilità, metà un nemico negato a schivare.",
 	},
-}, "base_classes")
+]==])

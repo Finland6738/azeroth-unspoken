@@ -1,15 +1,16 @@
--- Base texts in English, ADR 0063: the lines of the druid only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the druid only (a rule that asks exactly this class). One source per
+-- pack, context "class:druid": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:druid", "enUS", "base_combat", [==[
 	["battle.druid.01"] = {
 		"The forest has a thousand eyes, and all of them are on you.",
 		"The roots know where you step. So do I.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:druid", "enUS", "base_spells", [==[
 	["atk.nature.04"] = {
 		"Moon, look down. Show me the way.",
 		"Silver light, be my blade.",
@@ -26,9 +27,9 @@ NS:AddTexts("enUS", {
 		"As the seed after winter: be reborn.",
 		"Sprout again. Spring asks no one's leave.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:druid", "enUS", "base_classes", [==[
 	["cls.dru.battle.01"] = {
 		"You threatened the forest. The forest has claws.",
 		"You trampled the seedlings. Now take a good look at who tends them.",
@@ -1862,4 +1863,4 @@ NS:AddTexts("enUS", {
 		"Up, dust off, keep walking. That's the whole of a druid's victory dance.",
 		"No cheering. Just a nod to the land, and on.",
 	},
-}, "base_classes")
+]==])

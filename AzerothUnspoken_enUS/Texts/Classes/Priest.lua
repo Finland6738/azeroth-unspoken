@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the priest only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the priest only (a rule that asks exactly this class). One source per
+-- pack, context "class:priest": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:priest", "enUS", "base_combat", [==[
 	["battle.priest.01"] = {
 		"I will pray for your soul. Afterward.",
 		"I'll gladly bless you. First, I'll stop you.",
@@ -11,24 +12,24 @@ NS:AddTexts("enUS", {
 		"Light, receive what remains. Even the lost were yours, once.",
 		"May the Light find what I could not save.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:priest", "enUS", "base_spells", [==[
 	["heal.scourge.01"] = { "The Light still stings me a little. Take it, while it's warm." },
 	["buff.priest.01"] = {
 		"Be strong, and if you cannot, pretend. The Light will do the rest.",
 		"May the Light keep you on your feet. If it falters, I'm here.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:priest", "enUS", "base_exploration", [==[
 	["muse.priest.01"] = {
 		"Faith is not knowing it will be well. It is walking on when you don't.",
 		"One short prayer, said properly, is worth a hundred shouted at the sky.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:priest", "enUS", "base_classes", [==[
 	["cls.pri.battle.01"] = {
 		"I have blessed many souls. Today I shall dismiss one.",
 		"I will pray for you. Afterwards.",
@@ -7597,4 +7598,4 @@ NS:AddTexts("enUS", {
 		"My needle case is the most used thing I own after the cup. It closes robes, books and, now and then, a satchel.",
 		"Every priest I know carries a needle. Few of them sew well. The cloth forgives them.",
 	},
-}, "base_classes")
+]==])

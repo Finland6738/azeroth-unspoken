@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the human only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the human only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:human": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_combat", [==[
 	["battle.human.01"] = {
 		"For every burned field of Elwynn, for every home no one came back to!",
 		"For the farms, for the mills, for everyone watching the road tonight!",
@@ -273,9 +274,9 @@ NS:AddTexts("enUS", {
 		"That's how the kingdom keeps its roads open: one stubborn human after another.",
 		"The realm stands on folk who refuse to fall over. This time I refused.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_spells", [==[
 	["race.human.attack.001"] = {
 		"For the realm, and every road it keeps!",
 		"Here's a lesson they teach in Stormwind!",
@@ -474,9 +475,9 @@ NS:AddTexts("enUS", {
 		"Every human carries a little piece of some inn in a pocket. Mine is calling me toward a bed and a bowl of something hot.",
 		"Hearthstone in hand. An innkeeper is about to see a familiar face and reach for the ledger.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_life", [==[
 	["death.human.01"] = {
 		"I wanted to see Elwynn again... in summer...",
 		"The mill by the river... I wonder if it still turns...",
@@ -489,9 +490,9 @@ NS:AddTexts("enUS", {
 		"Another notch! A human life is short; might as well make it a full one.",
 		"Better than I was! Not bad for a creature with seventy years, give or take.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_exploration", [==[
 	["muse.human.01"] = {
 		"We always rebuild. Walls, homes, kingdoms. Sooner or later we'll learn not to tear them down.",
 		"Every village has its bell tower and its old woman who knows everyone's business. I miss them both.",
@@ -961,9 +962,9 @@ NS:AddTexts("enUS", {
 		"{subzone}. I wonder how it looked when there was nothing here to fear. Humans ask that of everywhere.",
 		"{subzone}. Most places have a story that starts 'before the war'. I listen for it.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_social", [==[
 	["greet.human.01"] = {
 		"Light be with you, friend.",
 		"May the Light keep your hand steady and your table full.",
@@ -1012,17 +1013,17 @@ NS:AddTexts("enUS", {
 		"To short lives and long friendships! We humans have to drink faster to fit it all in.",
 		"Raise a cup: to the king's return, the regent's patience, and whoever's paying for this round!",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_memory", [==[
 	["mem.ret.human.w08.001"] = {
 		"{zone}, once more. I catch myself noticing what's changed: a fence mended, a roof gone. Humans keep the ledger of a place without meaning to.",
 		"Back in {zone}. My eye goes straight to the small things: who fixed what, what fell down, who's still here. A short-lived people keeps close accounts.",
 		"I know {zone}, and now I'm checking it over like a village left long ago: the same well, the same faces? Humans always want to know who's still around.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_relations", [==[
 	["race.human.relation_player.001"] = {
 		"{other}! A friendly face, like a lit window on a long road.",
 		"There's {other}. Some people make any town feel like a village where you know everyone.",
@@ -1089,9 +1090,9 @@ NS:AddTexts("enUS", {
 		"{other}, my chosen ally. Kingdoms make alliances on one parchment and break them on the next. Ours is better kept.",
 		"There's {other}. An ally I picked myself. The Alliance could learn a thing or two from how we shook on it.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_context", [==[
 	["ctx.greet.human"] = {
 		"Well met. A face from home, so far from home.",
 		"Hail! I'd know that accent in the loudest market square.",
@@ -1240,9 +1241,9 @@ NS:AddTexts("enUS", {
 		"A dwarf wants me along? Then I'm in, and afterward I'll try to keep up with the drinking. Try.",
 		"Gladly. With a dwarf in front, I'll finally know what it's like to have a wall that talks back.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_world", [==[
 	["race.human.journey.001"] = {
 		"Feet on the ground. Humans were made to walk; I'm sure of it now.",
 		"Down at last. I'll leave the sky to the birds and to braver folk.",
@@ -1472,9 +1473,9 @@ NS:AddTexts("enUS", {
 		"slows down at last, and lets the safe noise of other people's business settle around {g:him|her}.",
 		"rolls {g:his|her} shoulders and breathes out, the way a farmhand does when the last cart is under cover.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:human", "enUS", "base_dialogues", [==[
 	["race.human.npcd_flightmaster_bye.w08.001"] = {
 		"Enjoy the ride. It saves you days of walking, and humans never have days to waste.",
 		"Grip the saddle. Humans always look like they're adding up the hours they've just saved.",
@@ -1564,4 +1565,4 @@ NS:AddTexts("enUS", {
 		"Humans learn fast; it's the keeping that's hard. Let's make this one stick.",
 		"You'll pick this up quickly; humans always do. My job is to see you don't drop it just as quickly.",
 	},
-}, "base_dialogues")
+]==])

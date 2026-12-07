@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the orc only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the orc only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:orc": built at login only for a character of this race, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_combat", [==[
 	["battle.demon.03"] = {
 		"Il tuo sangue ha avvelenato i miei padri. Il mio sangue ti seppellirà.",
 		"Ci avete messo le catene una volta. Ora tocca a voi sentirne il peso.",
@@ -256,9 +257,9 @@ NS:AddTexts("itIT", {
 		"Così un orco sistema le cose: senza giri di parole, e per sempre.",
 		"Semplice, e chiuso. Nessun altro modo merita questo nome.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_spells", [==[
 	["race.orc.attack.001"] = {
 		"Le mani libere colpiscono più forte!",
 		"Per i clan, e per i caduti!",
@@ -411,9 +412,9 @@ NS:AddTexts("itIT", {
 		"Stringo la pietra e penso alla polvere rossa. È quanto di più simile un orco abbia a una preghiera che riceve sempre risposta.",
 		"La pietra tira. Certi orchi brontolano che camminare tempra il carattere. Sulla strada di casa non brontola nessuno.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_life", [==[
 	["death.orc.01"] = {
 		"Antenati... preparate un posto al fuoco...",
 		"Antenati... non arrivo a mani vuote...",
@@ -430,9 +431,9 @@ NS:AddTexts("itIT", {
 		"Più forte di ieri. Gli orchi non contano gli anni: contano quanto riescono a sollevare.",
 		"In me c'è più di prima. Gli anziani misurano un orco dal peso che porta, e il mio è appena cresciuto.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_exploration", [==[
 	["muse.orc.01"] = {
 		"I nostri padri hanno bevuto il sangue sbagliato. Noi dobbiamo meritare il nostro.",
 		"Le nostre catene sono state spezzate. Tocca a noi non forgiarne di nuove.",
@@ -905,9 +906,9 @@ NS:AddTexts("itIT", {
 		"Finalmente {subzone}. La strada è stata lunga; un orco se ne lamenta solo dopo essersi seduto.",
 		"{subzone}. Piedi doloranti, respiro regolare. Un orco arriva in orario, oppure arriva arrabbiato.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_social", [==[
 	["greet.orc.01"] = {
 		"Throm-ka. Che il tuo sangue resti caldo e la tua lama affilata.",
 		"Throm-ka. Siedi vicino al fuoco, la carne è quasi pronta.",
@@ -965,17 +966,17 @@ NS:AddTexts("itIT", {
 		"Grazie. Quando lo racconteremo, l'aiuto non mi serviva.",
 		"Ti sono {g:obbligato|obbligata}. Ma che non diventi un'abitudine: il mio orgoglio si ammacca più della mia pelle.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_memory", [==[
 	["mem.ret.orc.w09.001"] = {
 		"Attraverso {zone} un'altra volta. Ne ricordo la forma, i ripari, la direzione da cui arrivavano i guai. La memoria di un orco è soprattutto una mappa di scontri.",
 		"Conosco {zone}. Un orco non dimentica un terreno che ha già calpestato: dov'era l'acqua, dove aspettava il pericolo.",
 		"{zone}, e ormai il terreno mi conosce. I vecchi guerrieri dicono che un posto percorso due volte è un posto mezzo vinto.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_relations", [==[
 	["race.orc.relation_player.001"] = {
 		"{other}. Starei spalla a spalla con questa persona, qualsiasi giorno, in qualsiasi battaglia.",
 		"Ecco {other}. Per il mio popolo un amico è qualcuno con cui divideresti l'ultima acqua. Io la dividerei.",
@@ -1043,9 +1044,9 @@ NS:AddTexts("itIT", {
 		"{other}. Conosco quel nome. Un orco custodisce i nomi come i clan custodiscono gli stendardi: da vicino, e non alla leggera.",
 		"Ah, {other}. Le facce mi restano più dei nomi. Questa mi è rimasta con tutti e due.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_context", [==[
 	["race.orc.npc_meet.001"] = {
 		"Carne, un fuoco, e un angolo dove tenere le spalle al muro. Non chiedo altro.",
 		"Qualcosa di caldo, e qualcosa di forte da bere. Pago, e non rompo niente. Probabilmente.",
@@ -1196,9 +1197,9 @@ NS:AddTexts("itIT", {
 		"Un compito accettato. La parola data a chi ha bisogno è un debito, e gli orchi pagano i debiti.",
 		"Un altro guaio da spezzare. Bene. Le mani ferme rendono un orco inquieto.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_world", [==[
 	["race.orc.journey.001"] = {
 		"Su, in groppa a una bestia che potrebbe mangiarmi. L'Orda va avanti grazie a una fiducia così.",
 		"La terra si allontana. Da quassù è difficile dire di chi sia, ed è uno strano conforto.",
@@ -1425,9 +1426,9 @@ NS:AddTexts("itIT", {
 		"si lascia andare su un sedile con un lungo grugnito, distende le gambe e lascia finalmente scivolare via il peso della strada.",
 		"posa lo zaino e si siede, pesante e {g:contento|contenta}, come un masso che è finalmente rotolato in fondo alla collina.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:orc", "itIT", "base_dialogues", [==[
 	["race.orc.npcd_flightmaster_bye.w09.001"] = {
 		"Via che si va. Non è un lupo, ma corre sull'aria, e non ti morde se ti aggrappi.",
 		"Tieniti e lascia lavorare la bestia. Gli orchi vogliono sempre guidare; questa si guida da sé.",
@@ -1517,4 +1518,4 @@ NS:AddTexts("itIT", {
 		"{g:Un orco|Un'orchessa}. Non dovrò insegnarti a non cedere terreno. Dovrò insegnarti quando cederne un po'.",
 		"La tua gente impara facendo e prendendo colpi. Bene. Ne avremo parecchio, di tutti e due.",
 	},
-}, "base_dialogues")
+]==])

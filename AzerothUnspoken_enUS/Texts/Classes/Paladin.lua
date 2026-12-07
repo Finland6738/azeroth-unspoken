@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the paladin only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the paladin only (a rule that asks exactly this class). One source per
+-- pack, context "class:paladin": built at login only for a character of this class, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:paladin", "enUS", "base_combat", [==[
 	["battle.paladin.01"] = {
 		"The Light does not ask for vengeance. It asks for justice. And today justice carries a hammer.",
 		"The Light asks me to be just, not gentle. Today I will be just.",
@@ -11,24 +12,24 @@ NS:AddTexts("enUS", {
 		"Burn bright, O Light! Let the darkness remember your name!",
 		"Light, give me a steady arm and clear eyes!",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:paladin", "enUS", "base_spells", [==[
 	["buff.paladin.01"] = { "May the Light bless you and make you steadfast as the stone of Ironforge." },
 	["rezo.paladin.01"] = {
 		"The Light does not forsake those who served it. Arise.",
 		"Rise, in the Light. Your service is not over.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:paladin", "enUS", "base_life", [==[
 	["lvl.08"] = {
 		"The Light asks more of me. I will give it more.",
 		"More strength in my hands, more weight on my shoulders. That is the Light's bargain.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	["cls.pal.battle.01"] = {
 		"Darkness has many faces. The Light has but one, and today it is mine.",
 		"What is rotten never stands long before an honest light. Let us see how long you last.",
@@ -2060,4 +2061,4 @@ NS:AddTexts("enUS", {
 		"breathes out slowly through clenched teeth and rolls the stiffness out of {g:his|her} weapon arm.",
 		"shakes out {g:his|her} weapon arm, testing the shoulder with a careful circle.",
 	},
-}, "base_classes")
+]==])

@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the tauren only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the tauren only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:tauren": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_combat", [==[
 	["battle.tauren.01"] = {
 		"La Madre Terra mi tiene in piedi. Tu, invece, chi ti sorregge?",
 		"Sento la terra sotto gli zoccoli. Lei regge, e io con lei.",
@@ -249,9 +250,9 @@ NS:AddTexts("itIT", {
 		"Zoccoli, corna e un brutto carattere. Li hai incontrati tutti e tre.",
 		"Ecco cosa succede quando svegli il carattere di un tauren. Ci mette tanto a svegliarsi, e ancora di più a riaddormentarsi.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_spells", [==[
 	["race.tauren.attack.001"] = {
 		"Senti il peso delle pianure!",
 		"Questo arriva da Mulgore!",
@@ -406,9 +407,9 @@ NS:AddTexts("itIT", {
 		"Una strada intera ripiegata in un sassolino. Da qualche parte un anziano di Mulgore sta scuotendo la testa cornuta.",
 		"La pietra si scalda, e una settimana di cammino semplicemente non succede. I tauren che attraversarono Kalimdor a piedi lo chiamerebbero imbrogliare, e avrebbero ragione.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_life", [==[
 	["death.tauren.01"] = {
 		"Madre Terra... ritorno a te...",
 		"L'erba è morbida sotto di me. Madre Terra, è la tua mano?",
@@ -425,9 +426,9 @@ NS:AddTexts("itIT", {
 		"Ancora più {g:grosso|grossa}, in qualche modo. Porte del mondo, vi chiedo scusa in anticipo.",
 		"Di nuovo più forte. Qualcuno avverta i soffitti bassi.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_exploration", [==[
 	["zone.plains.02"] = {
 		"L'erba si piega e si rialza. Così ci ha insegnato la Madre Terra.",
 		"Pestate leggeri. Sotto l'erba la Madre Terra riposa, e il suo sonno nutre tutti noi.",
@@ -915,9 +916,9 @@ NS:AddTexts("itIT", {
 		"{subzone}. Abbastanza largo da girarmi senza buttare giù niente? È tutta qui la mia misura di un posto.",
 		"{subzone}. Conto quante cose potrei rompere qui girandomi troppo in fretta. Meno che nell'ultimo posto, spero.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_social", [==[
 	["greet.tauren.01"] = {
 		"Che la Madre Terra ti guidi i passi.",
 		"Il vento delle praterie ti ha portato fin qui. Sii {og:il benvenuto|la benvenuta}.",
@@ -976,17 +977,17 @@ NS:AddTexts("itIT", {
 		"Alla Madre Terra, che ci nutre, e a chi cucina, che fa la parte faticosa!",
 		"Alle mandrie, alla caccia e alle mani che la cucinano! Che la Madre Terra ne prenda per prima la sua parte.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_memory", [==[
 	["mem.ret.tauren.w08.001"] = {
 		"Di nuovo {zone}. Le mie vecchie tracce sono sparite da un pezzo, ma il terreno sembra ricordare il mio peso.",
 		"Ho già camminato su questa terra. Un tauren non passa mai da nessuna parte alla leggera; forse per questo qui la terra sembra conoscere il mio passo.",
 		"Terreno conosciuto. Gli zoccoli trovano la strada un poco prima dei pensieri, come un kodo che sa il sentiero per l'acqua.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_relations", [==[
 	["race.tauren.relation_player.001"] = {
 		"{other}. Certe persone sono come una buona pozza d'acqua: ti ricordi sempre dove si trovano.",
 		"Ecco {other}. Dalle mie parti, a un amico così si mette una scodella accanto al fuoco prima ancora che chieda.",
@@ -1055,9 +1056,9 @@ NS:AddTexts("itIT", {
 		"Conosco quell'andatura: {other}. Le pianure insegnano a riconoscere una creatura dal passo, molto prima di vederne il muso.",
 		"Quella sagoma è {other}, mi pare. Gli occhi dei tauren sono fatti per le distanze: i volti mi arrivano dopo i contorni.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_context", [==[
 	["race.tauren.npc_meet.001"] = {
 		"{other} guarda lo stipite, poi le mie corna, poi di nuovo lo stipite. Uno sguardo che conosco bene.",
 		"I letti delle locande sono sempre un po' corti. Dormirò {g:rannicchiato|rannicchiata} come un vitello. Mi è andata peggio.",
@@ -1204,9 +1205,9 @@ NS:AddTexts("itIT", {
 		"Un compito affidato, e accettato. Il mio popolo dice che una promessa è un paletto piantato nel terreno: puoi andartene, ma resta dove l'hai lasciato.",
 		"Un altro guaio sulle spalle. Va bene: sono spalle larghe, ed è a questo che servono.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_world", [==[
 	["race.tauren.journey.001"] = {
 		"Un tauren in cielo. I miei nonni riderebbero, e poi si aggrapperebbero alla sella con tutte e due le mani, come sto facendo io.",
 		"Gli zoccoli sono fatti per la terra. Quassù li tengo ben fermi e cerco di non pensare a quanto sia lontana l'erba.",
@@ -1421,9 +1422,9 @@ NS:AddTexts("itIT", {
 		"toglie finalmente il peso dagli zoccoli, e tutta la grande mole sembra abbassarsi di un palmo.",
 		"si siede piano, come fanno le cose grandi, e lascia andare un lungo respiro che sembra salire dal suolo.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:tauren", "itIT", "base_dialogues", [==[
 	["race.tauren.npcd_flightmaster_bye.w08.001"] = {
 		"Ecco fatto. La bestia ha brontolato per il peso, ma ti porterà: ha portato di peggio.",
 		"Tieniti forte e non badare ai lamenti. Sotto un tauren sbuffa sempre, poi vola dritta e sicura.",
@@ -1513,4 +1514,4 @@ NS:AddTexts("itIT", {
 		"Di forza ne hai in abbondanza. Io ti insegnerò dove metterla.",
 		"Un tauren. Il peso c'è già; il mio lavoro è dargli una direzione. Cominciamo.",
 	},
-}, "base_dialogues")
+]==])
