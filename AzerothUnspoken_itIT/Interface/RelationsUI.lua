@@ -1,5 +1,5 @@
 -- Testi dell'interfaccia in italiano per le relazioni (S6b): finestra, comandi, messaggi.
-local ADDON, NS = ...
+local NS = AzerothUnspoken   -- the Italian folder (LoadOnDemand, ADR 0063): the core is loaded first
 
 NS:RegisterLanguage("it", {
 	ui = {

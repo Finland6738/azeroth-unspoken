@@ -275,7 +275,22 @@ function Profiler:Report(withMemory)
 		Add(("  monologues %d, composite situations %d%s"):format(d.monologues, d.composites,
 			d.composites > 0 and (" (" .. TopList(d.situations.items, function(r) return r.n end, 8) .. ")") or ""))
 	end
-	Add("Loading time is not measured by the addon (see the in-game checklist).")
+	-- ADR 0063 §3 and §7: the one LoadAddOn call that reads a language folder, at login and on a change of language
+	local P = NS.Packs
+	if P then
+		local parts = {}
+		for _, name in ipairs(P:LoadedFolders()) do
+			local f = P.catalog[name]
+			if f and f.lang and not f.region and P.loadMs[name] then table.insert(parts, ("%s %.0f ms"):format(name, P.loadMs[name])) end
+		end
+		if #parts > 0 then Add("Language folders read (one LoadAddOn call each): " .. table.concat(parts, ", ")) end
+		local sw = P.switch
+		if sw then
+			Add(("Last change of language: %s to %s, %.0f ms in one call%s"):format(tostring(sw.from), tostring(sw.to), sw.ms,
+				sw.loaded and "" or " (already in memory)"))
+		end
+	end
+	Add("The login loading screen itself is not measured by the addon (see the in-game checklist).")
 	return lines
 end
 

@@ -261,10 +261,9 @@ local function CreatureKey(localized)
 	return "other"
 end
 
+-- the grammar of the language in use, with English as the fallback (NS:Grammar, ADR 0063)
 local function LocalName(group, token, sex, fallback)
-	local lang = NS.languages[NS:Lang()]
-	local t = lang and lang.ui[group]
-	local v = t and token and t[token]
+	local v = NS:Grammar(group, token)
 	if type(v) == "table" then v = (sex == "female") and v[2] or v[1] end
 	return v or fallback
 end

@@ -426,7 +426,7 @@ end
 function SA:Text(id)
 	local by = self.texts[id] or self.texts[SplitKey(id) or ""]
 	if not by then return EMPTY end
-	return by[NS:Lang()] or by.en or by.it or EMPTY
+	return NS:Localized(by) or EMPTY
 end
 
 ---Il titolo di un arco; per una storia di un arco per più soggetti `subjectTitle` con il nome del suo NPC ({name}).
@@ -1467,8 +1467,8 @@ end
 function SA:Check()
 	local out = {}
 	local function Add(level, key, msg) table.insert(out, { level = level, key = key, msg = msg }) end
-	local languages = {}
-	for _, code in ipairs(NS.languageOrder) do if code == "it" or code == "en" then table.insert(languages, code) end end
+	-- ADR 0063: the languages of the download's folders and English, never a list written here
+	local languages = NS.Packs:ContentLanguages()
 	for _, id in ipairs(self.order) do
 		local def = self.defs[id]
 		for _, msg in ipairs(self:Validate(def)) do Add("error", id, msg) end

@@ -263,7 +263,7 @@ local function Lang() return NS:Lang() end
 ---@return string
 local function Name(t, sex)
 	if type(t) ~= "table" then return tostring(t) end
-	local v = t[Lang()] or t.en or t.it or "?"
+	local v = NS:Localized(t, Lang()) or "?"
 	if type(v) == "table" then v = (sex == "female" and v[2]) or v[1] or "?" end
 	return v
 end
@@ -4822,10 +4822,10 @@ function R:LevelText(info)
 		math.floor((progress or 0) * 100 + 0.5))
 end
 
--- the localized name of a game race token (Data/<lang>/Interface.lua raceNames), or the token
+-- the localized name of a game race token (the raceNames of the language's Interface.lua, English as the fallback:
+-- NS:Grammar, ADR 0063), or the token
 local function RaceName(token)
-	local lang = NS.languages[NS:Lang()] or NS.languages.en
-	local v = lang and lang.ui.raceNames and lang.ui.raceNames[token]
+	local v = NS:Grammar("raceNames", token)
 	if type(v) == "table" then v = v[1] end
 	return type(v) == "string" and v or token
 end

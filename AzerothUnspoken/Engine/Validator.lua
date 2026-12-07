@@ -1260,7 +1260,7 @@ function Validator:Run(opts)
 			-- monologues and their parts (#99)
 			if p.kind == "monologue" then
 				local langs = pack and DeclaredLangs(pack) or {}
-				if #langs == 0 then langs = { "en", "it" } end
+				if #langs == 0 then langs = NS.Packs:ContentLanguages() end
 				for _, b in ipairs(Validator.MonologueProblems(p, langs)) do Add(b.level, b.code, p.pack, id, b.lang, b.msg) end
 			elseif p.chainable == "only" and not chained[id] then
 				Add("warning", "orphanPart", p.pack, id, nil, "chainable = \"only\" but no monologue uses it")

@@ -87,7 +87,7 @@ L'ultima release è la **0.3.4**, un'anteprima di sviluppo come le precedenti (d
 
 Le cartelle `Tests`, `docs`, `archive` e il resto del repository non servono al gioco: non copiarli.
 
-Per aggiornare, cancella tutte le cartelle `AzerothUnspoken*` e copia le nuove (una versione nuova può aggiungere o ritirare cartelle). Cambiare la lingua delle frasi richiede di ricaricare l'interfaccia: l'addon lo propone con un pulsante. Le impostazioni stanno in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` e, per personaggio, in `AzerothUnspokenCharacterDB.lua`: non vengono toccate.
+Per aggiornare, cancella tutte le cartelle `AzerothUnspoken*` e copia le nuove (una versione nuova può aggiungere o ritirare cartelle). Cambiare lingua ha effetto subito (interfaccia e frasi insieme); la lingua di prima resta in memoria fino a un ricaricamento, che l'addon propone con un pulsante. Le lingue proposte sono le cartelle di lingua con la spunta nell'elenco degli addon. Le impostazioni stanno in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` e, per personaggio, in `AzerothUnspokenCharacterDB.lua`: non vengono toccate.
 
 ## Primo avvio
 

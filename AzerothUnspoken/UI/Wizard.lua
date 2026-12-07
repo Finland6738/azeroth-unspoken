@@ -134,12 +134,13 @@ pages[1] = { title = "wiz_step_language", build = function(p)
 	local label = Text(p, -134, "label")
 	-- the language: one row for each, the chosen one with a dot and a raised background (a ChoiceList)
 	local listSync = false
-	local list = W.ChoiceList(p, { rows = math.max(2, math.min(#NS.languageOrder, 5)), rowHeight = 28, width = INNER,
+	local list = W.ChoiceList(p, { rows = math.max(2, math.min(#NS.Packs:Languages(), 5)), rowHeight = 28, width = INNER,
 		onSelect = function(code)
 			if listSync then return end
 			NS.db.locale = code
-			-- the phrases of the new language come with the next reload (#85): a chat note now, the dialog at the end
-			NS.Packs:OnLanguageChanged(true)
+			-- ADR 0063 §7: the folder of the new language loads at once (its interface with it), so the next step is in
+			-- that language; a reload only frees the previous one, offered at the end
+			NS.Packs:OnLanguageChanged()
 			Wizard:Render()
 		end })
 	p.languages = list
@@ -152,10 +153,10 @@ pages[1] = { title = "wiz_step_language", build = function(p)
 		sample:SetText(NS:L("wiz_sample", type(name) == "string" and name ~= "" and name or NS:L("wiz_sample_name")))
 		label:SetText(NS:L("wiz_language_label"))
 		local choices = {}
-		for _, code in ipairs(NS.languageOrder) do table.insert(choices, { id = code, text = NS.languages[code].name }) end
+		for _, code in ipairs(NS.Packs:Languages()) do table.insert(choices, { id = code, text = NS.Packs:LanguageName(code) }) end
 		listSync = true
 		list:SetChoices(choices)
-		list:Select(NS.db.locale)
+		list:Select(NS:Lang())
 		listSync = false
 		note:SetText(NS:L("wiz_language_help"))
 		-- the sample box grows with a sample that takes a second line

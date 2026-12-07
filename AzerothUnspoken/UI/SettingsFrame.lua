@@ -75,8 +75,9 @@ local function Cycle(list, current)
 end
 
 local function CycleLanguage()
-	NS.db.locale = Cycle(NS.languageOrder, NS:Lang())
-	-- the phrases of the new language are in another folder: it is loaded at the next reload, offered with a button
+	-- ADR 0063 §7: the languages whose folder is ticked in the AddOns list; the new folder loads at once (after the fight
+	-- in combat), and a reload, offered by the button below, only frees the memory of the previous one
+	NS.db.locale = Cycle(NS.Packs:Languages(), NS:Lang())
 	NS.Packs:OnLanguageChanged()
 end
 
@@ -302,9 +303,9 @@ local function CreatePanel()
 	-- General
 	Header("opt_section_general")
 	Switch("opt_enabled", function() return NS.db.enabled end, function() NS.db.enabled = not NS.db.enabled end)
-	Toggle("opt_language", function() return NS.languages[NS:Lang()].name end, CycleLanguage, nil,
+	Toggle("opt_language", function() return NS.Packs:LanguageName(NS:Lang()) end, CycleLanguage, nil,
 		nil, nil, nil, 130, true)
-	-- reload after a change of language (#85): shown only while the phrases are still in the previous language
+	-- reload after a change of language (ADR 0063 §7): shown only while a previous language stays in memory
 	panel.reload = W.FlatButton(sec, "", CONTROL_W - 138, 24, function() NS.Packs:Reload() end, "primary")
 	panel.reload:SetPoint("TOPLEFT", CONTROL_X + 138, -sy)
 	rows.opt_language.reload = panel.reload
@@ -768,8 +769,9 @@ local function CreatePanel()
 		local needsReload = NS.Packs:NeedsReload()
 		panel.reload:SetText(NS:L("packs_reload_btn"))
 		panel.reload:SetShown(needsReload)
-		help:SetText((needsReload and (NS:L("packs_reload_needed", NS.languages[NS:Lang()].name,
-			NS.languages[NS:TextLang()].name) .. "\n\n") or "")
+		local kept = {}
+		for _, l in ipairs(NS.Packs:LoadedLanguages()) do table.insert(kept, NS.Packs:LanguageName(l)) end
+		help:SetText((needsReload and (NS:L("packs_reload_needed", table.concat(kept, ", ")) .. "\n\n") or "")
 			.. NS:L("chatmode_" .. NS.db.chat.mode .. "_help") .. "\n\n"
 			.. ((NS.db.interlocutor.trp3Others and not NS.db.modules.totalRP3) and (NS:L("consent_trp3_idle") .. "\n\n") or "")
 			.. FolderNotices()

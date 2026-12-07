@@ -222,8 +222,8 @@ function N:Check()
 	local keys = {}
 	for key in pairs(self.scripts) do table.insert(keys, key) end
 	table.sort(keys)
-	local languages = {}
-	for _, code in ipairs(NS.languageOrder) do if code == "it" or code == "en" then table.insert(languages, code) end end
+	-- ADR 0063: the languages of the download's folders and English, never a list written here
+	local languages = NS.Packs:ContentLanguages()
 	local R = NS.Relationships
 	for _, key in ipairs(keys) do
 		local s = self:Script(key)
@@ -366,7 +366,7 @@ function N:View()
 			choices[i] = { id = c.id, text = NS.Romance:FlirtLabel(c.flirt, lang) or c.text, romance = true, moment = c.moment }
 		else
 			local def = s.script.choices[c.id]
-			local label = def and (def.label[lang] or def.label.en or def.label.it)
+			local label = def and NS:Localized(def.label, lang)
 			choices[i] = { id = c.id, text = label or c.text }
 		end
 	end
@@ -603,7 +603,7 @@ local function ComputeChoices(self, s, node, ctx)
 	for _, cid in ipairs(node.choices or EMPTY) do
 		local c = s.script.choices[cid]
 		if c and Engine.SafeMatch(c.when, ctx) then
-			local label = c.label[lang] or c.label.en or c.label.it
+			local label = NS:Localized(c.label, lang)
 			if type(label) == "string" and label ~= "" then
 				table.insert(out, { id = cid, text = label })
 				if #out >= self.MAX_CHOICES then break end

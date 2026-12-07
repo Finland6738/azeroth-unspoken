@@ -195,7 +195,7 @@ function Ro:FlirtLabel(key, lang)
 	local f = self.flirtByKey[key]
 	if not f then return nil end
 	lang = lang or NS:Lang()
-	local label = f.label[lang] or f.label.en or f.label.it
+	local label = NS:Localized(f.label, lang)
 	return type(label) == "string" and label ~= "" and label or nil
 end
 

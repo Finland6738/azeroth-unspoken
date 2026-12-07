@@ -213,7 +213,7 @@ visible text: an argument of `SetText`, `Print`, `AddMessage` and the like, the 
 anything that reads like a sentence (two words with a space). A locale key such as `help_depth` is not text. The syntax of a slash command
 (`usage = "mode private / preview"`) is English by ADR 0023. A line that holds no text to translate (a format of a command line, a developer
 diagnostic) says so with `-- nolocale: the reason`; without a reason it fails. The same check compares the `ui` tables of
-`Data/enUS/*UI.lua` and `Data/itIT/*UI.lua` (the same keys, the same `%s` placeholders) and that every `NS:L("key")` of the UI exists.
+`AzerothUnspoken/Data/enUS/*UI.lua` and `AzerothUnspoken_itIT/Interface/*UI.lua` (the same keys, the same `%s` placeholders; ADR 0063) and that every `NS:L("key")` of the UI exists.
 
 ### 2.6 The Info page and the credits
 

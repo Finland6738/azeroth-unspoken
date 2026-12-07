@@ -83,7 +83,7 @@ T.run("prof: timings, memory and the format of the report", function()
 	T.ok(text:find("PickEntry: no samples yet", 1, true), "no samples yet before any pick")
 	T.ok(text:find("Memory (this addon): 6400 KB now", 1, true), "memory of the addon")
 	T.ok(text:find("Director: no candidates resolved yet", 1, true), "Director empty")
-	T.ok(text:find("Loading time is not measured", 1, true), "loading time is left to the checklist")
+	T.ok(text:find("loading screen itself is not measured", 1, true), "loading time is left to the checklist")
 
 	for _ = 1, 10 do NS.Engine:Pick("battle", NS:BuildContext(), "say") end
 	text = Cmd("prof")

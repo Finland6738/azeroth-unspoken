@@ -9,9 +9,12 @@ run_tests.py).
 3. The packager never names CurseForge as a place for the second zip.
 4. The folders of earlier versions (ADR 0063): the packager's list is the addon's, none is in the repository, and the
    installer removes them from the AddOns folder.
-5. One folder per language (ADR 0063): every language folder has the same tree, its .toc lists every .lua of the folder
-   and nothing else, a file of the old layout left on disk by an update is not listed (so it never loads), and the
-   regional texts read at login with the largest regional rules folder stay under 75% of Packs.KEEP_KB.
+5. One folder per language (ADR 0063): the language folders are those of tools/languages.py, every one has the same
+   Texts/ tree, every one but English has its interface under Interface/ (the same files as the core's Data/enUS, plus
+   Bindings.lua) and the core lists no interface of another language, its .toc lists every .lua of the folder and
+   nothing else, a file of the old layout left on disk by an update is not listed (so it never loads: also the old
+   AzerothUnspoken/Data/<lang>/*.lua of the interface), and the regional texts read at login with the largest regional
+   rules folder stay under 75% of Packs.KEEP_KB.
 
 Usage: python -I -X utf8 Tests/check_package.py. Exits with 1 if something fails.
 """
@@ -29,6 +32,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import install_addon  # noqa: E402
+import languages as tool_languages  # noqa: E402
 import package_release  # noqa: E402
 
 ADULT = "AzerothUnspoken_Romance18"
@@ -132,12 +136,15 @@ def check_languages():
                and os.path.isfile(os.path.join(ROOT, d, d + ".toc"))]
     languages = [d for d in folders if "X-AzerothUnspoken-Language" in toc(d)[0]
                  and "X-AzerothUnspoken-Region" not in toc(d)[0]]
-    check(languages == ["AzerothUnspoken_enUS", "AzerothUnspoken_itIT"], f"the language folders: {languages}")
-    trees = {}
+    listed = sorted(tool_languages.folder(code) for code, _, _ in tool_languages.LANGUAGES)
+    check(languages == listed, f"the language folders are those of tools/languages.py: {languages}")
+    names = {code: word for code, _, word in tool_languages.LANGUAGES}
+    trees, interfaces = {}, {}
     for d in languages:
         meta, files = toc(d)
         lang = d[len("AzerothUnspoken_"):]
-        word = {"enUS": "English", "itIT": "Italian"}.get(lang, lang)
+        word = names.get(lang, lang)
+        check(meta.get("X-AzerothUnspoken-Language") == lang, f"{d}: X-AzerothUnspoken-Language is {lang}")
         check(meta.get("Title") == "Azeroth Unspoken: " + word, f"{d}: title {meta.get('Title')!r}")
         check(bool(meta.get("X-AzerothUnspoken-Language-Name")), f"{d}: the language's name in its .toc")
         check("remove" in meta.get("Notes", "") and meta.get("LoadOnDemand") == "1", f"{d}: notes and LoadOnDemand")
@@ -145,10 +152,32 @@ def check_languages():
               f"{d}: the .toc lists every .lua of the folder, once ({len(files)})")
         check(not [f for f in OLD_ROOT_FILES if f in files],
               f"{d}: no file of the old layout is listed, so one left on disk by an update never loads")
-        trees[d] = files
+        trees[d] = [f for f in files if f.startswith("Texts/")]
+        interfaces[d] = [f for f in files if f.startswith("Interface/")]
+        check(files == [f for f in files if f == "Codec.lua"] + interfaces[d] + trees[d],
+              f"{d}: the .toc lists Codec.lua, then Interface/, then Texts/")
     first = trees.get(languages[0], []) if languages else []
     for d, files in trees.items():
-        check(files == first, f"{d}: the same tree and file names, in the same order, as {languages[0]}")
+        check(files == first, f"{d}: the same Texts/ tree and file names, in the same order, as {languages[0]}")
+    # LANG-3: the interface and grammar of every language but English are in its folder; English stays in the core
+    core_dir = tool_languages.interface_dir(ROOT, tool_languages.CORE)
+    core_ui = sorted(n for n in os.listdir(core_dir) if tool_languages.is_interface_file(n))
+    core_toc = toc("AzerothUnspoken")[1]
+    for d in languages:
+        lang = d[len("AzerothUnspoken_"):]
+        if lang == tool_languages.CORE:
+            check(not interfaces[d], f"{d}: no Interface/, the English interface is the core's ({', '.join(core_ui)})")
+            continue
+        want = sorted("Interface/" + n for n in core_ui + list(tool_languages.INTERFACE_EXTRA))
+        check(sorted(interfaces[d]) == want, f"{d}: Interface/ holds the core's interface files and Bindings.lua "
+              f"({len(interfaces[d])} of {len(want)})")
+        check(not [f for f in core_toc if f.startswith(f"Data/{lang}/")],
+              f"the core's .toc lists no file of Data/{lang}: one left on disk by an update never loads")
+        check(not os.path.isdir(os.path.join(ROOT, "AzerothUnspoken", "Data", lang)),
+              f"AzerothUnspoken/Data/{lang} is gone from the repository")
+    check(sorted(f for f in core_toc if f.startswith("Data/" + tool_languages.CORE + "/"))
+          == sorted("Data/%s/%s" % (tool_languages.CORE, n) for n in core_ui),
+          "the core's .toc lists the English interface files, all of them")
     kinds = {f.split("/")[1] for f in first if f.startswith("Texts/")}
     check(kinds == {"General", "Classes", "Races", "Continents", "Dungeons", "Regions"}, f"the contexts: {sorted(kinds)}")
     # ADR 0063 section 4.3: every area's source is read at login, and Packs:Trim bounds them with the rules' sources

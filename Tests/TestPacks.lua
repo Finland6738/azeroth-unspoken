@@ -65,8 +65,12 @@ T.run("only the chosen language is loaded", function()
 	T.eq(WithText("it"), 0, "no Italian phrase text is in memory")
 	T.eq(Packs.textLang, "en", "phrase language at start-up")
 	T.eq(NS:TextLang(), "en", "phrases in English")
-	-- the interface strings of both languages stay in the base addon (small)
-	T.ok(NS.languages.it and NS.languages.it.ui.opt_language ~= nil, "Italian interface strings in the base")
+	-- ADR 0063 (LANG-3): the Italian interface is in its folder, so it is not registered; the list and the name are read
+	-- from the folders without loading them
+	T.eq(NS.languages.it, nil, "the Italian interface is not in the core")
+	T.eq(table.concat(Packs:Languages(), ","), "en,it", "the language list: the folders ticked, English first")
+	T.eq(Packs:LanguageName("it"), "Italiano", "the name from X-AzerothUnspoken-Language-Name, without loading the folder")
+	T.eq(Calls("AzerothUnspoken_itIT"), 0, "still never asked for Italian")
 	-- the validator checks only the language in memory: no missing Italian text is reported
 	local r = NS.Validator:Run()
 	local missing = 0
@@ -151,35 +155,6 @@ T.run("the language step waits for the end of combat too", function()
 	FIRE("PLAYER_REGEN_ENABLED")
 	T.eq(Packs.textLang, "en", "done after combat")
 	Packs.textLang, Packs.textLangs = textLang, langs
-end)
-
-T.run("changing language explains the reload and offers it", function()
-	SENT = {}
-	local shown, reloaded
-	StaticPopupDialogs = {}
-	StaticPopup_Show = function(name) shown = name end
-	ReloadUI = function() reloaded = true end
-	SlashCmdList.AZEROTHUNSPOKEN("language it")
-	T.eq(NS:Lang(), "it", "the interface follows at once")
-	T.eq(NS:TextLang(), "en", "the phrases stay in English until the reload")
-	T.ok(Packs:NeedsReload(), "a reload is needed")
-	T.ok(not Loaded("AzerothUnspoken_itIT"), "the Italian folder is not loaded during the session")
-	T.ok(Printed("/reload"), "the message explains the reload")
-	T.eq(shown, "AZEROTHUNSPOKEN_RELOAD", "the dialog is offered")
-	T.ok(not reloaded, "nothing reloads without a click")
-	StaticPopupDialogs.AZEROTHUNSPOKEN_RELOAD.OnAccept()
-	T.ok(reloaded, "the button reloads")
-	-- without StaticPopup: only the message (and the button of the settings)
-	StaticPopupDialogs, StaticPopup_Show = nil, nil
-	T.eq(Packs:OfferReload(), false, "no dialog without StaticPopup, no error")
-	-- a phrase still comes, in English
-	NS.db.pacing.globalCooldownSeconds = 0
-	local rec = Engine:PickEntry("battle", NS:BuildContext(), "say")
-	T.ok(rec ~= nil, "a line is still chosen")
-	-- back to English: nothing to reload
-	SlashCmdList.AZEROTHUNSPOKEN("language en")
-	T.ok(not Packs:NeedsReload(), "English again: no reload")
-	ReloadUI = nil
 end)
 
 T.run("/au packs shows the folders", function()
@@ -1075,4 +1050,195 @@ T.run("ADR 0063: the texts of a region whose rules folder is missing are not bui
 	T.eq(Engine.pendingTexts["t.norules.1"], nil, "nothing waits for a rule that never comes")
 	Packs:Drop("t_norules")
 	Packs.builders.t_norules, Packs.used.t_norules = nil, nil
+end)
+
+---------------------------------------------------------------------------
+-- ADR 0063 (LANG-3): the language list follows the folders ticked in the AddOns list, and a change of language takes
+-- effect without /reload. These run last: a folder cannot be unloaded, so every test above runs with English only.
+---------------------------------------------------------------------------
+local function Restart(locale)
+	Packs.textLang, Packs.reported = nil, {}
+	NS.db.locale = locale
+	SENT = {}
+	local ok, err = pcall(function() Packs:StartLanguage() end)
+	T.ok(ok, "no Lua error: " .. tostring(err))
+end
+
+local function Count(text)
+	local n = 0
+	for _, s in ipairs(SENT) do
+		if type(s) == "string" and s:find(text, 1, true) then n = n + 1 end
+	end
+	return n
+end
+
+T.run("LANG-3: a folder unticked leaves the language list; the saved choice is kept, with one notice", function()
+	local itIT = ADDONS.AzerothUnspoken_itIT
+	local textLang, langs = Packs.textLang, Packs.textLangs
+	itIT.disabled = true
+	T.eq(Packs:Enabled("AzerothUnspoken_itIT"), false, "unticked: read through C_AddOns.IsAddOnLoadable")
+	T.eq(Packs:Enabled("AzerothUnspoken_enUS"), true, "English is ticked")
+	T.ok(Packs:LanguageOff("it"), "Italian is off")
+	T.eq(table.concat(Packs:Languages(), ","), "en", "only English can be chosen")
+	local calls = Calls("AzerothUnspoken_itIT")
+	Restart("it")
+	T.eq(Calls("AzerothUnspoken_itIT"), calls, "LoadAddOn is not asked for a folder that is off")
+	T.eq(Packs.textLang, "en", "the first language ticked, English first")
+	T.eq(NS:Lang(), "en", "the interface in English")
+	T.eq(NS.db.locale, "it", "the saved choice is not rewritten: ticking the folder brings it back")
+	local notice = NS:L("packs_lang_off", "Italiano", "English")
+	T.eq(Count(notice), 1, "one notice, with both names")
+	T.eq(Count("could not be loaded"), 0, "and no other")
+	-- /au language cannot choose it
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("language it")
+	T.ok(not Loaded("AzerothUnspoken_itIT"), "/au language does not load a folder that is off")
+	T.ok(Printed(NS:L("lang_list", "en = English")), "it lists the languages that can be chosen")
+	-- the settings cycle only through the languages ticked
+	T.eq(table.concat(Packs:Languages(), ","), "en", "the settings and the wizard see English only")
+	-- without IsAddOnLoadable, GetAddOnEnableState tells; without both, the folder counts as ticked and LoadAddOn's
+	-- reason DISABLED gives the same single notice
+	local loadable, enable = C_AddOns.IsAddOnLoadable, C_AddOns.GetAddOnEnableState
+	C_AddOns.IsAddOnLoadable = nil
+	T.eq(Packs:Enabled("AzerothUnspoken_itIT"), false, "GetAddOnEnableState alone")
+	C_AddOns.GetAddOnEnableState = nil
+	T.eq(Packs:Enabled("AzerothUnspoken_itIT"), nil, "neither: the client cannot tell")
+	T.eq(table.concat(Packs:Languages(), ","), "en,it", "then the folder counts as ticked")
+	Restart("it")
+	T.eq(Packs.reason.AzerothUnspoken_itIT, "DISABLED", "LoadAddOn says DISABLED")
+	T.eq(Packs.textLang, "en", "English instead")
+	T.eq(Count(notice), 1, "the same single notice")
+	T.eq(NS.db.locale, "it", "the choice still kept")
+	C_AddOns.IsAddOnLoadable, C_AddOns.GetAddOnEnableState = loadable, enable
+	itIT.disabled = nil
+	Packs.status.AzerothUnspoken_itIT, Packs.reason.AzerothUnspoken_itIT, Packs.attempts.AzerothUnspoken_itIT = nil, nil, nil
+	Packs.textLang, Packs.textLangs, Packs.reported, Packs.offNotice = textLang, langs, {}, nil
+	NS.db.locale = "en"
+	T.eq(table.concat(Packs:Languages(), ","), "en,it", "ticked again: back in the list")
+end)
+
+T.run("LANG-3: choosing Italiano in the wizard loads its folder at once, and the next step is in Italian", function()
+	Travel("Darkshore")
+	T.eq(Packs.area, "darkshore", "in Darkshore")
+	T.ok(not Loaded("AzerothUnspoken_itIT") and NS.languages.it == nil, "Italian not loaded yet")
+	-- a regional pack of the area with its texts in both languages, as sources (the earlier tests built and let go the
+	-- real areas: their sources are gone in this runtime)
+	AzerothUnspoken:RegisterRegionalPack("darkshore", function()
+		return { id = "t_lang3", registry = { ["t.lang3.1"] = { event = "zone", speaker = "inner", styles = { "ancient" } } } }
+	end)
+	AzerothUnspoken:RegisterRegionalTexts("darkshore", "enUS", "t_lang3", [==[
+	["t.lang3.1"] = { "Dark shore." },
+]==])
+	local list0 = Packs.builders.darkshore.texts
+	local enSource = list0.en[#list0.en].src
+	T.ok(Engine.byId["t.lang3.1"] and Engine.byId["t.lang3.1"].text.en ~= nil, "built at once in English")
+	T.ok(not enSource.released, "the English regional source is kept")
+	local shown, reloaded
+	-- the Italian text, as the folder would register it (the real folder's Darkshore sources come with it too)
+	local register = ADDONS.AzerothUnspoken_itIT.load
+	ADDONS.AzerothUnspoken_itIT.load = function()
+		register()
+		AzerothUnspoken:RegisterRegionalTexts("darkshore", "itIT", "t_lang3", [==[
+	["t.lang3.1"] = { "Costa oscura." },
+]==])
+	end
+	StaticPopupDialogs = {}
+	StaticPopup_Show = function(name) shown = name end
+	ReloadUI = function() reloaded = true end
+	local encodes = Packs.encodeStats.runs
+	NS.db.ui.wizardDone = false
+	NS.Wizard:Open()
+	local w = NS.Wizard:GetFrame()
+	local list = w.content.children[1].languages
+	local row
+	for _, r in ipairs(list.rows) do if r.choice and r.choice.id == "it" then row = r end end
+	T.ok(row ~= nil and row:GetText() == "Italiano", "a row for Italiano, named from the .toc")
+	local before = Calls("AzerothUnspoken_itIT")
+	row:Click()
+	T.ok(Loaded("AzerothUnspoken_itIT"), "its folder is loaded at once")
+	T.eq(Calls("AzerothUnspoken_itIT"), before + 1, "in one LoadAddOn call")
+	for _, c in ipairs(LOAD_CALLS) do T.ok(not c.combat, "outside combat: " .. c.name) end
+	T.eq(NS:Lang(), "it", "the interface is Italian")
+	T.ok(NS.languages.it and NS.languages.it.ui.wiz_step_preset ~= nil, "registered by the folder's Interface/")
+	w.next:Click()
+	local title = NS.languages.it.ui.wiz_step_preset
+	local found = false
+	local function Walk(f)
+		for _, c in ipairs(f.children or {}) do
+			if c.kind == "FontString" and c:IsShown() and (c:GetText() or ""):find(title, 1, true) then found = true end
+			Walk(c)
+		end
+	end
+	Walk(w)
+	T.ok(found, "the next step is in Italian: " .. title)
+	T.eq(NS:TextLang(), "it", "the lines too, without /reload")
+	T.eq(BINDING_NAME_AZEROTHUNSPOKEN_SPEAK, NS.languages.it.bindings.SPEAK, "the key binding names follow the addon's language")
+	-- the area the character is in, built again in Italian by an ordinary change
+	Packs:Complete()
+	T.ok(Packs.active.darkshore and Packs.active.darkshore.langs.it, "Darkshore built again in Italian")
+	local p = Engine.byId["t.lang3.1"]
+	T.ok(p and p.text.it and p.text.it[1] ~= nil and p.text.en == nil, "the area's line is rebuilt with its Italian text")
+	ADDONS.AzerothUnspoken_itIT.load = register
+	T.ok(enSource.released, "the English regional sources are let go")
+	T.ok(Packs.encodeStats.runs > encodes, "guard 2 encoded the new language's regional sources")
+	T.ok(Packs:NeedsReload(), "English stays in memory: a reload is offered to free it")
+	T.eq(Packs.switch.from, "en", "the change is recorded for /au packs and /au prof")
+	T.ok(not reloaded, "nothing reloads by itself")
+	NS.Wizard:Finish()
+	T.eq(shown, "AZEROTHUNSPOKEN_RELOAD", "the end of the wizard offers Reload now")
+	T.ok(not reloaded, "still nothing without a click")
+	StaticPopupDialogs.AZEROTHUNSPOKEN_RELOAD.OnAccept()
+	T.ok(reloaded, "the click reloads")
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("packs")
+	T.ok(Printed(NS:L("packs_switch_state", "English", "Italiano", ("%.0f"):format(Packs.switch.ms),
+		("%.0f"):format(Packs.switch.freed / 1024))), "/au packs shows the change")
+	NS.db.ui.wizardDone = true
+	StaticPopupDialogs, StaticPopup_Show, ReloadUI = nil, nil, nil
+end)
+
+T.run("LANG-3: a new language is a folder: in combat it waits; English is its fallback", function()
+	-- a third language, as a translator would add it: a folder with its .toc metadata, its interface and a text
+	local ran = 0
+	ADD_ADDON("AzerothUnspoken_deDE", { meta = { ["X-AzerothUnspoken-Language"] = "deDE",
+		["X-AzerothUnspoken-Language-Name"] = "Deutsch", LoadOnDemand = "1" }, load = function()
+		ran = ran + 1
+		AzerothUnspoken:RegisterLanguage("de", { name = "Deutsch", ui = { opt_language = "Sprache",
+			classNames = { WARRIOR = { "Krieger", "Kriegerin" } } }, bindings = { SPEAK = "Sprechen" } })
+		AzerothUnspoken:AddTexts("deDE", { ["battle.gen.12"] = { "Keinen Schritt zurück." } }, "base_combat")
+	end })
+	Packs:Discover()
+	T.ok(Packs.catalog.AzerothUnspoken_deDE and Packs.catalog.AzerothUnspoken_deDE.builtin, "found by its name and metadata")
+	T.eq(table.concat(Packs:Languages(), ","), "en,de,it", "in the list without touching the core")
+	T.eq(table.concat(Packs:ContentLanguages(), ","), "en,de,it", "and among the languages the validator checks")
+	P.combat = true
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("language de")
+	T.eq(ran, 0, "nothing loads in combat")
+	T.eq(Packs.waiting, "switch", "the change waits for the end of the fight")
+	T.ok(Printed(NS:L("packs_switch_combat", "Deutsch")), "and says so")
+	T.eq(NS.db.locale, "de", "the choice is saved")
+	T.eq(NS:Lang(), "it", "meanwhile the interface stays in the language in use")
+	P.combat = false
+	FIRE("PLAYER_REGEN_ENABLED")
+	T.eq(ran, 1, "loaded after the fight")
+	T.eq(Packs.waiting, nil, "nothing waits")
+	T.eq(NS:Lang(), "de", "the interface is German")
+	T.eq(NS:L("opt_language"), "Sprache", "its own strings")
+	T.eq(NS:L("opt_enabled"), NS.languages.en.ui.opt_enabled, "English for the strings it does not have")
+	T.eq(NS:Grammar("classNames", "WARRIOR")[1], "Krieger", "its grammar")
+	T.eq(NS:Grammar("classNames", "MAGE")[1], NS.languages.en.ui.classNames.MAGE[1], "English grammar where it has none")
+	T.eq(BINDING_NAME_AZEROTHUNSPOKEN_SPEAK, "Sprechen", "its key binding name")
+	T.eq(BINDING_NAME_AZEROTHUNSPOKEN_PAUSE, NS.BINDING_NAMES.PAUSE, "English for a name it does not have")
+	T.eq(NS:TextLang(), "de", "the lines in German")
+	-- back to English: the core's names again
+	SlashCmdList.AZEROTHUNSPOKEN("language en")
+	T.eq(NS:Lang(), "en", "English again")
+	T.eq(BINDING_NAME_AZEROTHUNSPOKEN_SPEAK, NS.BINDING_NAMES.SPEAK, "the core's English key binding names")
+	T.ok(Packs:NeedsReload(), "three languages in memory until /reload")
+	T.eq(table.concat(Packs:LoadedLanguages(), ","), "de,en,it", "listed")
+	-- the regional sources of a language left cannot be built until /reload: they were let go
+	T.ok(Packs.builders.darkshore.texts.it[1].src.released, "the Italian regional sources are let go")
+	Cleanup("AzerothUnspoken_deDE")
+	Packs:Discover()
 end)

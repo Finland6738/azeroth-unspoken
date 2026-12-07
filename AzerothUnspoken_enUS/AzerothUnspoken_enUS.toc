@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: Azeroth Unspoken: English
-## Notes: The lines of Azeroth Unspoken in English: general, class, race and place. Untick this folder to remove the language: without it the narrator has no English lines.
+## Notes: The lines of Azeroth Unspoken in English: general, class, race and place (the English interface is in the core). Untick this folder to remove the language: it leaves the language list, and without it the narrator has no English lines.
 ## Author: Finland6738
 ## Version: 0.3.4
 ## Dependencies: AzerothUnspoken
