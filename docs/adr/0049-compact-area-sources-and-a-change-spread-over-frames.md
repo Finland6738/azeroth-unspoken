@@ -62,6 +62,10 @@ Splitting does not change the bound: what visited areas keep is their encoded so
 
 So the rule of ADR 0048 stays, now for this reason: **a continent's regional folders are split by area when its regional content passes about 10,000 entries per language** (about 5 MB of source per language read in one call). Today's content (583 regional rules) is far from it, and the exporter needs nothing for it yet: an area folder is a folder with `## X-AzerothUnspoken-Areas` (ADR 0048), and the archive reads any folder that declares a region.
 
+## Update: one folder per language (LANG-0, 2026-12-07)
+
+[ADR 0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) amends §1.4 and §4 from LANG-1 on. The regional texts of a language are read at login with the language folder, so every area's texts are a source that was never built until the character goes there. `Packs:Trim` released those first ("never built first"): with one folder that would silence areas never visited, so it will release only areas that were built and left; and the idle sources are encoded in the background after login (LANG-2), not only after a build. §4 (split the texts by area past about 10,000 entries per language) no longer applies to the texts of the download; ADR 0063 §4 gives the bound that replaces it.
+
 ## Alternatives considered
 
 - **A packed file written by the exporter** (the sources encoded offline and committed in that form). The same memory at run time, but the files of the download would be unreadable in a diff, and the archive would have to decode and encode them; encoding at run time costs about 2 ms per 8 KB, once per area and session, after the area already speaks.

@@ -32,7 +32,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0022](0022-automatic-rules-ci-docs-check-and-wiki-sync.md) | Automatic rules: CI, a docs check and the wiki sync | accepted |
 | [0023](0023-english-first-addon-and-english-command-names.md) | English first: the addon starts in English and command names are always English | accepted |
 | [0024](0024-selection-index-compact-registry-and-bounded-memory.md) | Selection index, compact in-memory registry and bounded anti-repetition memory | accepted |
-| [0025](0025-language-and-regional-packs-loaded-on-demand.md) | Language packs and regional packs loaded on demand | accepted |
+| [0025](0025-language-and-regional-packs-loaded-on-demand.md) | Language packs and regional packs loaded on demand | accepted (folders and language change amended by 0063, from LANG-1) |
 | [0026](0026-player-records-user-choices-apart-from-observations.md) | Player records: what the user chose is kept apart from what the addon observed | accepted |
 | [0027](0027-sqlite-authoring-archive-and-exporter.md) | SQLite authoring archive, exporter to the pack folders and coverage reports | accepted |
 | [0028](0028-world-variables-weather-day-subzones-quests-reputation-rest-and-flight.md) | World variables: weather, day and night, subzones, quests, reputation, rest and flight | accepted |
@@ -55,8 +55,8 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0045](0045-nemesis-arcs-told-for-many-npcs-killed-by-and-the-song-of-a-fall.md) | Nemesis: arcs told for many NPCs, who killed the character, and the song of a fall | accepted |
 | [0046](0046-companion-pet-grief-the-death-of-an-ally-and-letters-in-the-journal.md) | The companion pet, grief, the death of an ally, and letters in the journal | accepted |
 | [0047](0047-observed-guid-as-an-identity-aid-for-players.md) | The observed GUID as an identity aid for players | accepted (stability unconfirmed in game) |
-| [0048](0048-column-store-and-regional-packs-by-area.md) | A column store for the rules, and regional packs built and dropped by area | accepted (loading on a change of zone untested in game) |
-| [0049](0049-compact-area-sources-and-a-change-spread-over-frames.md) | Compact sources for the regional areas, and a change of area spread over frames | accepted (frames and memory untested in game) |
+| [0048](0048-column-store-and-regional-packs-by-area.md) | A column store for the rules, and regional packs built and dropped by area | accepted (loading on a change of zone untested in game; folders of texts by area amended by 0063) |
+| [0049](0049-compact-area-sources-and-a-change-spread-over-frames.md) | Compact sources for the regional areas, and a change of area spread over frames | accepted (frames and memory untested in game; §4 and the order of `Trim` amended by 0063) |
 | [0050](0050-need-model-near-duplicates-and-content-waves.md) | A need model for the content, a near-duplicate check, and the content waves | accepted (offline tools; the rates are hypotheses) |
 | [0051](0051-tiers-mixed-by-share.md) | The tiers mixed by share, and data files under Lua's limit of constants | accepted (offline; the shares are hypotheses) |
 | [0052](0052-a-bounded-pick.md) | A bounded pick: large events sampled by tier, and the cost of a pick gated in instructions | accepted (offline tests and projections) |
@@ -70,6 +70,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0060](0060-the-bard-voice-and-sharing-a-piece.md) | The Bard voice: a box of its own colour for songs and verses, and a share the player asks for | accepted (offline; relaxes D16 only for an explicit share; untested in game: colour, icon, chat messages, pacing) |
 | [0061](0061-active-romance-flirt-answers-an-affinity-table-one-beloved-and-three-tone-tiers.md) | Active romance: flirt answers, an affinity table, one beloved and three tone tiers | accepted (design, step R0; built in R1-R4) |
 | [0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) | Same-sex flirts: an NPC always declines, in its own words | accepted (offline; amends 0037 and 0061; untested in game: `UnitSex` and `UnitRace` of a dialogue's NPC) |
+| [0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) | One folder per language, its texts split by context and built on demand | accepted (design and offline measures, step LANG-0; built in LANG-1 to LANG-4; amends 0025, 0048 and 0049; untested in game) |
 
 ## Pending decisions
 

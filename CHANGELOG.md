@@ -8,6 +8,26 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### LANG-0: one folder per language, the decision and the measures (ADR 0063)
+
+By the owner's decision of 2026-12-07 each language will become **one folder** in the AddOns list, holding its
+phrases, its regional texts and its interface (tracking issue #525). This step changes nothing in the addon: it writes
+the decision and measures it first.
+
+- **Added:** [ADR 0063](docs/adr/0063-one-folder-per-language-texts-by-context-built-on-demand.md): the folder tree
+  and where a new line goes, when each context is built and let go (race files proposed with their numbers, faction
+  not), the change of language that loads the new folder at once, key binding names that follow the addon's language,
+  the retired folders, what changes against ADR 0025 and D4, the APIs still untested in game, and the plan of LANG-1 to
+  LANG-4. ADR 0025, 0048 and 0049 get a short update pointing to it.
+- **Added:** `Tests/bench_lang_folder.py`: today's folders against one folder per language at 1×, 3× and 5× today's
+  content, in throwaway copies outside the addon tree. In lupa (not the client), Italian, at today's content: the login
+  reads 11.6 MB instead of 5.0 MB (+53 ms of CPU, +6.6 MB), and after the first area the memory is within 3.4 MB of
+  today's. **Verdict: go**, with two guards: at about 4.6× today's content the sources read at login would pass the
+  bound of `Packs:Trim`, which would then release areas never visited; so `Trim` will release only areas visited
+  (LANG-1) and idle sources will be encoded in the background (LANG-2). With both, the highest memory of a journey
+  through every area equals today's.
+- **Docs:** the ADR index, and a LANG section in `ROADMAP.md` (LANG-0 done, LANG-1 to LANG-4 to do).
+
 ### Same-sex flirts, always declined (ADR 0062)
 
 By the owner's decisions of 2026-12-02, [ADR 0062](docs/adr/0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md)

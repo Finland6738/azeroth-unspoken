@@ -57,6 +57,10 @@ Item 5 kept the continent "until the archive per continent outgrows the budget".
 
 What a region left keeps is no longer the code of its builders: the regional files of the download give their entries as a source, a string kept as encoded pieces (about a third of the compiled code), with a bound past which the areas built least recently are let go until `/reload`; a change of area is spread over frames, outside combat, and the new area enters the selection whole ([ADR 0049](0049-compact-area-sources-and-a-change-spread-over-frames.md)). Builder functions are still accepted.
 
+## Update: one folder per language (LANG-0, 2026-12-07)
+
+By the owner's decision of 2026-12-07, [ADR 0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) amends items 1, 3 and 8 from step LANG-1 on: each language becomes one folder that holds its base texts, its regional texts and (LANG-3) its interface; the folders `AzerothUnspoken_Kalimdor_<lang>` and `AzerothUnspoken_EasternKingdoms_<lang>` are retired; the regional rules folders stay as they are. The interface strings of every language leave the core except English, and a change of language loads the new folder at once instead of waiting for `/reload`. Items 2, 4, 5, 6 and 7 stay. Until LANG-1 is merged, this ADR describes `main`.
+
 ## Alternatives considered
 
 - **A build step that generates the folders** from the current `Data/` tree. It keeps the old paths, but doubles every text in the repository (source and output), needs a CI check that both agree, and would be replaced by the exporter of #87 anyway.
