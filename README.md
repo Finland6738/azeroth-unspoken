@@ -83,13 +83,13 @@ Other clients (retail, Classic Era, etc.) are neither supported nor tested. The 
 The latest release is **0.3.4**, a development preview like the first ones (0.1.0 to 0.3.3): it completes **active romance** with NPCs and adds its optional **18+ pack**, a separate download from the GitHub release only, never on CurseForge. Active romance brings flirt answers in the dialogue that the NPC may welcome, meet coldly or refuse, a romance window for the declaration, the dates and the vow, one beloved with jealousy and a break-up, and two tone tiers (Courteous, and Intimate with a fade to black); the features are in, the lines are still growing, and it has not been played through in game yet.
 
 1. Download `AzerothUnspoken-<version>.zip` from the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases) and unzip it. It holds only the addon folders. (The latest development state is the repository itself: `Code` → `Download ZIP`, or `git clone https://github.com/Finland6738/azeroth-unspoken`.)
-2. Copy **every folder whose name starts with `AzerothUnspoken`** into `World of Warcraft\_forever_\Interface\AddOns\`: the addon (`AzerothUnspoken`), the lines of each language (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`) and of each continent (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms` and their `_enUS`/`_itIT` folders). The addon loads by itself only the language you chose and only the continent you are on, outside combat: you never pick a folder.
+2. Copy **every folder whose name starts with `AzerothUnspoken`** into `World of Warcraft\_forever_\Interface\AddOns\`: the addon (`AzerothUnspoken`), one folder per language (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`) and the two continents (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms`). The addon loads by itself only the language you chose and only the continent you are on, outside combat: you never pick a folder.
 3. Optional: `AzerothUnspoken_Example`, a sample phrase pack (a line for fishing and a few tied to places), and `AzerothUnspoken_Versi`, a prototype pack of literary forms: inscriptions, remembered verses, inn rhymes, road songs, a hymn and a lament, only in your private narrator.
-4. On the character selection screen open **AddOns** and make sure every *Azeroth Unspoken* entry is ticked (the language and continent folders are marked *Load on demand*: that is expected).
+4. On the character selection screen open **AddOns** and make sure every *Azeroth Unspoken* entry is ticked (the language and continent folders are marked *Load on demand*: that is expected). A language you do not want can be unticked: *Azeroth Unspoken: Italian*, for example.
 
 The `Tests`, `docs` and `archive` folders and the rest of the repository are not needed by the game: do not copy them.
 
-To update, delete every `AzerothUnspoken*` folder and copy the new ones (a new version can add folders). Changing the language of the lines needs a reload of the interface, which the addon offers with a button. Your settings live in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` and, per character, in `AzerothUnspokenCharacterDB.lua`: they are left untouched.
+To update, delete every `AzerothUnspoken*` folder and copy the new ones (a new version can add or retire folders). Changing the language of the lines needs a reload of the interface, which the addon offers with a button. Your settings live in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` and, per character, in `AzerothUnspokenCharacterDB.lua`: they are left untouched.
 
 ## First launch
 
@@ -234,8 +234,8 @@ Repository layout:
 | Path | Contents |
 |---|---|
 | `AzerothUnspoken/` | the addon (`Core/`, `Engine/`, `Systems/`, `Integration/`, `UI/`, `Data/`) |
-| `AzerothUnspoken_enUS/`, `AzerothUnspoken_itIT/` | language packs: the texts of the lines in one language, loaded only for the chosen language |
-| `AzerothUnspoken_Kalimdor*/`, `AzerothUnspoken_EasternKingdoms*/` | regional packs: the lines bound to one continent (rules, and texts per language), loaded only there |
+| `AzerothUnspoken_enUS/`, `AzerothUnspoken_itIT/` | language packs: every line of one language, split by context under `Texts/`, loaded only for the chosen language |
+| `AzerothUnspoken_Kalimdor/`, `AzerothUnspoken_EasternKingdoms/` | regional packs: the rules of the lines bound to one continent, loaded only there (their texts are in the language folders) |
 | `AzerothUnspoken_Example/` | sample phrase pack |
 | `AzerothUnspoken_Versi/` | verses pack: a prototype of literary forms (inscriptions, songs, rhymes) |
 | `Tests/` | tests that run outside the game |

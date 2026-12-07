@@ -1,5 +1,5 @@
 -- Regional pack Eastern Kingdoms, Westfall (content wave W02: the abandoned farms, Sentinel Hill and the ruins of Moonbrook). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_EasternKingdoms_enUS/Westfall.lua and AzerothUnspoken_EasternKingdoms_itIT/Westfall.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/EasternKingdoms/Westfall.lua and AzerothUnspoken_itIT/Texts/Regions/EasternKingdoms/Westfall.lua. Built while
 -- the character is in the area "westfall" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

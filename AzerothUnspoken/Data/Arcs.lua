@@ -1,7 +1,7 @@
 -- Gli archi narrativi di base (step S9, GDD §7.5; ADR 0021): quattro micro-storie personali, più la nemesi (N7, un
 -- arco raccontato per più NPC, ADR 0045). Solo la struttura: gli stati,
 -- i passi con i loro eventi e le loro condizioni. Le battute del narratore sono regole in Data/RegistryArcs.lua; i testi
--- (titolo, racconto per stato, scelte) e le battute stanno in AzerothUnspoken_itIT/Arcs.lua e AzerothUnspoken_enUS/Arcs.lua.
+-- (titolo, racconto per stato, scelte) e le battute stanno in AzerothUnspoken_itIT/Texts/General/Arcs.lua e AzerothUnspoken_enUS/Texts/General/Arcs.lua.
 -- Un pacchetto aggiunge archi con NS:RegisterArcs{ pack, arcs, texts } (stessa forma, vedi PACK_FORMAT.md, «Story Arcs»).
 --
 -- Dati letterali, non codice (#143): nessuna funzione costruisce gli archi, così l'archivio (tools/archive) li legge, li

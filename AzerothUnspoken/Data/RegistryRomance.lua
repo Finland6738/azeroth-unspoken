@@ -1,5 +1,5 @@
 -- Active romance (ADR 0061, step R3): the lines of a romance with an NPC, tiers 1 (Courteous) and 2 (Intimate). Only the
--- rules; the texts are in AzerothUnspoken_enUS/Romance.lua and AzerothUnspoken_itIT/Romance.lua, the flirt answers in
+-- rules; the texts are in AzerothUnspoken_enUS/Texts/General/Romance.lua and AzerothUnspoken_itIT/Texts/General/Romance.lua, the flirt answers in
 -- Data/RomanceFlirts.lua. Systems/Romance.lua picks every one of these lines itself: the NPC's reply to a flirt
 -- (npcd_romance_<outcome>) and the jealous opening of the beloved's dialogue, inside the dialogue window; the scenes of
 -- the romance popup (romance_scene, the narrator's prose); a private thought after a flirt (romance_inner, through the

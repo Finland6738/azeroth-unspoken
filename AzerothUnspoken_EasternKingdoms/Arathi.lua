@@ -1,5 +1,5 @@
 -- Regional pack Eastern Kingdoms, Arathi Highlands (content wave W03: the old kingdom of Arathor, Refuge Pointe, Hammerfall and the walls of Stromgarde). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_EasternKingdoms_enUS/Arathi.lua and AzerothUnspoken_EasternKingdoms_itIT/Arathi.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/EasternKingdoms/Arathi.lua and AzerothUnspoken_itIT/Texts/Regions/EasternKingdoms/Arathi.lua. Built while
 -- the character is in the area "arathihighlands" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

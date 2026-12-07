@@ -7,10 +7,18 @@ run_tests.py).
 2. In this repository: the 18+ pack's .toc is the one of point 12.1 (LoadOnDemand, the Romance field, the dependency),
    and at HEAD (when git tracks the folder) the split puts it out of the main package.
 3. The packager never names CurseForge as a place for the second zip.
+4. The folders of earlier versions (ADR 0063): the packager's list is the addon's, none is in the repository, and the
+   installer removes them from the AddOns folder.
+5. One folder per language (ADR 0063): every language folder has the same tree, its .toc lists every .lua of the folder
+   and nothing else, a file of the old layout left on disk by an update is not listed (so it never loads), and the
+   regional texts read at login with the largest regional rules folder stay under 75% of Packs.KEEP_KB.
 
 Usage: python -I -X utf8 Tests/check_package.py. Exits with 1 if something fails.
 """
+import contextlib
+import io
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -20,6 +28,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+import install_addon  # noqa: E402
 import package_release  # noqa: E402
 
 ADULT = "AzerothUnspoken_Romance18"
@@ -64,6 +73,96 @@ def fake_repository(tmp):
     write(tmp, "README.md", "not an addon folder\n")
     subprocess.run(["git", "-C", tmp, "add", "-A"], check=True)
     return subprocess.run(["git", "-C", tmp, "write-tree"], check=True, capture_output=True, text=True).stdout.strip()
+
+
+def toc(folder):
+    """The metadata and the files (forward slashes) of the .toc of a folder of the repository."""
+    meta, files = {}, []
+    for line in open(os.path.join(ROOT, folder, folder + ".toc"), encoding="utf-8").read().splitlines():
+        m = re.match(r"##\s*([^:]+):\s*(.*)$", line.strip())
+        if m:
+            meta[m.group(1).strip()] = m.group(2).strip()
+        elif line.strip() and not line.startswith("#"):
+            files.append(line.strip().replace("\\", "/"))
+    return meta, files
+
+
+def lua_files(folder):
+    out = []
+    for base, _, names in os.walk(os.path.join(ROOT, folder)):
+        out += [os.path.relpath(os.path.join(base, n), os.path.join(ROOT, folder)).replace(os.sep, "/")
+                for n in names if n.endswith(".lua")]
+    return sorted(out)
+
+
+# the root files a language folder had before ADR 0063: an update extracted over the old folder leaves them on disk
+OLD_ROOT_FILES = ["Combat.lua", "Spells.lua", "Life.lua", "Exploration.lua", "Social.lua", "Classes.lua", "Soul.lua",
+                  "Emotions.lua", "Memory.lua", "Relations.lua", "Context.lua", "World.lua", "Situations.lua",
+                  "Monologues.lua", "Dialogues.lua", "Romance.lua", "Arcs.lua"]
+
+
+def check_retired():
+    print("4) folders of earlier versions")
+    src = open(os.path.join(ROOT, "AzerothUnspoken", "Core", "Packs.lua"), encoding="utf-8").read()
+    block = re.search(r"Packs\.RETIRED = \{(.*?)\n\}", src, re.S)
+    lua_list = ["AzerothUnspoken" + s for s in re.findall(r'ADDON \.\. "([^"]+)"', block.group(1) if block else "")]
+    check(lua_list == list(package_release.RETIRED), f"the packager's list is the addon's ({len(lua_list)} folders)")
+    for name in package_release.RETIRED:
+        check(not os.path.exists(os.path.join(ROOT, name)), f"{name} is not in the repository")
+    tmp = tempfile.mkdtemp(prefix="au_retired_")
+    try:
+        for name in (package_release.RETIRED[0], "AzerothUnspoken_Kalimdor", "SomeoneElse"):
+            write(tmp, name + "/x.lua", "-- x\n")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            found = install_addon.remove_retired(tmp, check_only=True)
+        check(found == [package_release.RETIRED[0]] and os.path.isdir(os.path.join(tmp, found[0])),
+              "--check reports a retired folder and keeps it")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            install_addon.remove_retired(tmp)
+        check(sorted(os.listdir(tmp)) == ["AzerothUnspoken_Kalimdor", "SomeoneElse"],
+              f"the installer removes the retired folder only: {sorted(os.listdir(tmp))}")
+        check(package_release.RETIRED[0] in out.getvalue() and "removed" in out.getvalue(), "and says so")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def check_languages():
+    print("5) one folder per language")
+    folders = [d for d in sorted(os.listdir(ROOT)) if d.startswith("AzerothUnspoken_")
+               and os.path.isfile(os.path.join(ROOT, d, d + ".toc"))]
+    languages = [d for d in folders if "X-AzerothUnspoken-Language" in toc(d)[0]
+                 and "X-AzerothUnspoken-Region" not in toc(d)[0]]
+    check(languages == ["AzerothUnspoken_enUS", "AzerothUnspoken_itIT"], f"the language folders: {languages}")
+    trees = {}
+    for d in languages:
+        meta, files = toc(d)
+        lang = d[len("AzerothUnspoken_"):]
+        word = {"enUS": "English", "itIT": "Italian"}.get(lang, lang)
+        check(meta.get("Title") == "Azeroth Unspoken: " + word, f"{d}: title {meta.get('Title')!r}")
+        check(bool(meta.get("X-AzerothUnspoken-Language-Name")), f"{d}: the language's name in its .toc")
+        check("remove" in meta.get("Notes", "") and meta.get("LoadOnDemand") == "1", f"{d}: notes and LoadOnDemand")
+        check(sorted(files) == lua_files(d) and len(files) == len(set(files)),
+              f"{d}: the .toc lists every .lua of the folder, once ({len(files)})")
+        check(not [f for f in OLD_ROOT_FILES if f in files],
+              f"{d}: no file of the old layout is listed, so one left on disk by an update never loads")
+        trees[d] = files
+    first = trees.get(languages[0], []) if languages else []
+    for d, files in trees.items():
+        check(files == first, f"{d}: the same tree and file names, in the same order, as {languages[0]}")
+    kinds = {f.split("/")[1] for f in first if f.startswith("Texts/")}
+    check(kinds == {"General", "Classes", "Races", "Continents", "Dungeons", "Regions"}, f"the contexts: {sorted(kinds)}")
+    # ADR 0063 section 4.3: every area's source is read at login, and Packs:Trim bounds them with the rules' sources
+    src = open(os.path.join(ROOT, "AzerothUnspoken", "Core", "Packs.lua"), encoding="utf-8").read()
+    keep = int(re.search(r"^Packs\.KEEP_KB = (\d+)", src, re.M).group(1)) * 1024
+    size = lambda d, files: sum(os.path.getsize(os.path.join(ROOT, d, f)) for f in files)   # noqa: E731
+    rules = {d: size(d, toc(d)[1]) for d in folders if "X-AzerothUnspoken-Region" in toc(d)[0]}
+    largest = max(rules.values())
+    for d, files in trees.items():
+        regional = size(d, [f for f in files if f.split("/")[:2] in
+                            (["Texts", "Regions"], ["Texts", "Continents"], ["Texts", "Dungeons"])])
+        check(0 < regional and regional + largest < 0.75 * keep,
+              f"{d}: regional texts {regional / 1048576:.1f} MB + largest rules folder {largest / 1048576:.1f} MB under "
+              f"75% of KEEP_KB ({0.75 * keep / 1048576:.0f} MB; above it, measure with /au prof before growing: ADR 0063)")
 
 
 def main():
@@ -115,6 +214,9 @@ def main():
     src = open(os.path.join(ROOT, "tools", "package_release.py"), encoding="utf-8").read()
     check("never uploaded to CurseForge" in src and "GitHub release ONLY" in src,
           "the packager says the 18+ zip goes to the GitHub release only")
+
+    check_retired()
+    check_languages()
 
     print(f"\nPackage check: {len(FAILURES)} failure(s).")
     return 1 if FAILURES else 0

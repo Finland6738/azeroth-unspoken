@@ -346,7 +346,8 @@ def discover(root):
     """The files of the folders the archive reads: [(role, relative path, region, lang)]. Folders without a language or
     a region (the base, the example, the verses) are read only for the rules of `Data/Registry*.lua` of the base and for its
     arc definitions (`Data/Arcs.lua`) and dialogue scripts (`Data/Dialogues.lua`), and in another folder (the verses,
-    #128) for its `Registry*.lua` and `Texts*.lua`, whose language is the one their `AddTexts` call names (lang None)."""
+    #128) for its `Registry*.lua` and `Texts*.lua`, whose language is the one their `AddTexts` call names (lang None).
+    A language folder holds base and regional texts in the tree of ADR 0063 (`packfiles.tree_region` tells them apart)."""
     base = "AzerothUnspoken"
     out = []
     for d in sorted(os.listdir(root)):
@@ -362,7 +363,8 @@ def discover(root):
             out += [("arcs", "%s/%s" % (d, f), None, None) for f in files if f == "Data/Arcs.lua"]
             out += [("scripts", "%s/%s" % (d, f), None, None) for f in files if f == "Data/Dialogues.lua"]
         elif lang:
-            out += [("texts", "%s/%s" % (d, f), region, lang) for f in files if f.endswith(".lua")]
+            out += [("texts", "%s/%s" % (d, f), region or packfiles.tree_region(f), lang)
+                    for f in files if f.endswith(".lua")]
         elif region:
             out += [("rules", "%s/%s" % (d, f), region, None) for f in files if f.endswith(".lua")]
         else:
@@ -432,60 +434,67 @@ def import_folders(con, root):
             continue
         src = packfiles.read(os.path.join(root, rel))
         try:
-            sf = packfiles.parse_texts(rel, src, region)
-            parts = [sf]
-            if "AddArcTexts" in src:
-                parts.append(packfiles.parse_arc_texts(rel, src))
-            packfiles.link(src, parts)
+            # one regional table, or every AddTexts table of the file (a class or race file holds one per pack)
+            tables = [packfiles.parse_texts(rel, src, region)] if region else packfiles.parse_text_tables(rel, src)
+            arc_texts = [packfiles.parse_arc_texts(rel, src)] if "AddArcTexts" in src else []
+            packfiles.link(src, tables + arc_texts)
         except Unsupported as e:
             problems.append("%s: %s" % (rel, e))
             continue
-        if sf.pack_id in skipped_packs:
-            skipped_texts.setdefault(sf.pack_id, {}).setdefault(sf.lang, 0)
-            skipped_texts[sf.pack_id][sf.lang] += len(sf.entries)
-            continue
-        if sf.pack_id not in rules:
-            problems.append("%s: texts of an unknown pack %s" % (rel, sf.pack_id))
-            continue
-        if lang is not None and sf.lang != lang:
-            problems.append("%s: language %s in the file, %s in the .toc" % (rel, sf.lang, lang))
-        if lang is None and sf.lang not in (jload(con.execute("SELECT languages FROM pack WHERE id = ?",
-                                                              (sf.pack_id,)).fetchone()["languages"]) or []):
-            problems.append("%s: language %s is not one of the pack's" % (rel, sf.lang))
-        _store_file(con, sf, sf.pack_id)
-        for id, entry in sf.entries.items():
-            row = con.execute("SELECT pack_id FROM intention WHERE id = ?", (id,)).fetchone()
-            if row is None:
-                problems.append("%s: texts for the unknown intention %s" % (rel, id))
-            elif row["pack_id"] != sf.pack_id:
-                problems.append("%s: %s belongs to the pack %s" % (rel, id, row["pack_id"]))
-            else:
-                if con.execute("SELECT 1 FROM variant WHERE intention_id = ? AND lang = ?", (id, sf.lang)).fetchone():
-                    problems.append("%s: texts of %s repeated in %s" % (rel, id, sf.lang))
-                    continue
-                set_variants(con, id, sf.lang, entry.data)
-        for at in parts[1:]:
-            if at.pack_id not in rules:
-                problems.append("%s: arc texts of an unknown pack %s" % (rel, at.pack_id))
+        for sf in sorted(tables + arc_texts, key=lambda x: x.part):
+            if sf.role == "arc_texts":
+                if sf.pack_id not in skipped_packs:
+                    _import_arc_texts(con, rel, sf, lang, rules, problems)
                 continue
-            if at.lang != lang:
-                problems.append("%s: arc texts in %s, the .toc says %s" % (rel, at.lang, lang))
-            _store_file(con, at, at.pack_id)
-            for id, entry in at.entries.items():
-                row = con.execute("SELECT pack_id FROM arc WHERE id = ?", (id,)).fetchone()
+            if sf.pack_id in skipped_packs:
+                skipped_texts.setdefault(sf.pack_id, {}).setdefault(sf.lang, 0)
+                skipped_texts[sf.pack_id][sf.lang] += len(sf.entries)
+                continue
+            if sf.pack_id not in rules:
+                problems.append("%s: texts of an unknown pack %s" % (rel, sf.pack_id))
+                continue
+            if lang is not None and sf.lang != lang:
+                problems.append("%s: language %s in the file, %s in the .toc" % (rel, sf.lang, lang))
+            if lang is None and sf.lang not in (jload(con.execute("SELECT languages FROM pack WHERE id = ?",
+                                                                  (sf.pack_id,)).fetchone()["languages"]) or []):
+                problems.append("%s: language %s is not one of the pack's" % (rel, sf.lang))
+            _store_file(con, sf, sf.pack_id)
+            for id, entry in sf.entries.items():
+                row = con.execute("SELECT pack_id FROM intention WHERE id = ?", (id,)).fetchone()
                 if row is None:
-                    problems.append("%s: journal texts for the unknown arc %s" % (rel, id))
-                elif row["pack_id"] != at.pack_id:
-                    problems.append("%s: the arc %s belongs to the pack %s" % (rel, id, row["pack_id"]))
-                elif con.execute("SELECT 1 FROM arc_text WHERE arc_id = ? AND lang = ?", (id, at.lang)).fetchone():
-                    problems.append("%s: journal texts of %s repeated in %s" % (rel, id, at.lang))
+                    problems.append("%s: texts for the unknown intention %s" % (rel, id))
+                elif row["pack_id"] != sf.pack_id:
+                    problems.append("%s: %s belongs to the pack %s" % (rel, id, row["pack_id"]))
                 else:
-                    con.execute("INSERT INTO arc_text VALUES (?,?,?)", (id, at.lang, jdump(entry.data)))
+                    if con.execute("SELECT 1 FROM variant WHERE intention_id = ? AND lang = ?", (id, sf.lang)).fetchone():
+                        problems.append("%s: texts of %s repeated in %s" % (rel, id, sf.lang))
+                        continue
+                    set_variants(con, id, sf.lang, entry.data)
     for s in skipped:
         s["texts"] = skipped_texts.get(s["pack_id"], {})
     con.execute("INSERT OR REPLACE INTO meta VALUES ('skipped', ?)", (jdump(skipped),))
     con.execute("INSERT OR REPLACE INTO meta VALUES ('problems', ?)", (jdump(problems),))
     return {"skipped": skipped, "problems": problems}
+
+
+def _import_arc_texts(con, rel, at, lang, rules, problems):
+    """The journal texts of one `AddArcTexts` table into the database."""
+    if at.pack_id not in rules:
+        problems.append("%s: arc texts of an unknown pack %s" % (rel, at.pack_id))
+        return
+    if at.lang != lang:
+        problems.append("%s: arc texts in %s, the .toc says %s" % (rel, at.lang, lang))
+    _store_file(con, at, at.pack_id)
+    for id, entry in at.entries.items():
+        row = con.execute("SELECT pack_id FROM arc WHERE id = ?", (id,)).fetchone()
+        if row is None:
+            problems.append("%s: journal texts for the unknown arc %s" % (rel, id))
+        elif row["pack_id"] != at.pack_id:
+            problems.append("%s: the arc %s belongs to the pack %s" % (rel, id, row["pack_id"]))
+        elif con.execute("SELECT 1 FROM arc_text WHERE arc_id = ? AND lang = ?", (id, at.lang)).fetchone():
+            problems.append("%s: journal texts of %s repeated in %s" % (rel, id, at.lang))
+        else:
+            con.execute("INSERT INTO arc_text VALUES (?,?,?)", (id, at.lang, jdump(entry.data)))
 
 
 def _store_file(con, sf, pack_id):
@@ -547,32 +556,86 @@ def _is_source(sf):
     return re.search(r"\[=*\[\Z", sf.prelude) is not None
 
 
+def _continued(path):
+    """The first lines of the file that continues `path`."""
+    return ("-- Continued from %s: a file holds at most %s entries (Lua keeps at most %s constants in a function, "
+            "#138).\n" % (os.path.basename(path), "{:,}".format(TEXTS_PER_FILE), "{:,}".format(packfiles.LUA_MAX_CONSTANTS)))
+
+
 def _next_file(sf, taken, n):
     """A new, empty texts file after `sf` in its group: the n-th one (`Classes_2.lua`), with the prelude of the first file
     of the group (`sf`) and the end of its call."""
     stem, ext = os.path.splitext(re.sub(r"_\d+(\.lua)$", r"\1", sf.path))
     while "%s_%d%s" % (stem, n, ext) in taken:
         n += 1
-    new = packfiles.SourceFile("%s_%d%s" % (stem, n, ext), sf.role,
-                               "-- Continued from %s: a file holds at most %s entries (Lua keeps at most %s constants in a "
-                               "function, #138).\n" % (os.path.basename(sf.path), "{:,}".format(TEXTS_PER_FILE),
-                                                       "{:,}".format(packfiles.LUA_MAX_CONSTANTS)) + sf.prelude,
+    new = packfiles.SourceFile("%s_%d%s" % (stem, n, ext), sf.role, _continued(sf.path) + sf.prelude,
                                sf.epilogue.split("\n", 1)[0] + "\n")
     new.pack_id, new.region, new.lang = sf.pack_id, sf.region, sf.lang
     return new, n
 
 
 def _toc_insert(root, out_root, after, path):
-    """Lists `path` in the .toc of its folder right after `after` (paths relative to the repository)."""
+    """Lists `path` in the .toc of its folder right after `after` (paths relative to the repository); with no `after`,
+    after the last file of the same directory, or at the end."""
     folder, name = path.split("/", 1)
-    rel_after = after.split("/", 1)[1]
     toc = folder + "/" + folder + ".toc"
     src = os.path.join(out_root, toc) if os.path.exists(os.path.join(out_root, toc)) else os.path.join(root, toc)
     lines = packfiles.read(src).split("\n")
-    at = max(i for i, l in enumerate(lines) if l.strip().replace("\\", "/") == rel_after)
-    lines.insert(at + 1, name)
+    listed = [l.strip().replace("\\", "/") for l in lines]
+    rel_after = after and after.split("/", 1)[1]
+    found = [i for i, l in enumerate(listed) if (l == rel_after if after else l and os.path.dirname(l) == os.path.dirname(name))]
+    at = found[-1] if found else max(i for i, l in enumerate(lines) if l.strip())
+    # the .toc of the download writes its paths with backslashes
+    lines.insert(at + 1, name.replace("/", "\\"))
     packfiles.write(os.path.join(out_root, toc), "\n".join(lines))
     return toc
+
+
+# the folders of the tree of a language folder that hold base texts (ADR 0063)
+_TREE = re.compile(r"^([^/]+)/Texts/(?:General|Classes|Races)/[^/]+\.lua$")
+
+
+def _tree_file(path, lang):
+    """The start of a new base texts file of a language folder (a class, a race or a category with no file yet)."""
+    kind, stem = path.rsplit("/", 2)[1:]
+    return ("-- Base texts in %s, ADR 0063: %s/%s. One call per pack; the rules are in Data/Registry*.lua of the base "
+            "addon.\nlocal NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first\n"
+            % (lang, kind, stem[:-4]))
+
+
+def _route_tree(con, folder, first, new, files, keys, added, tocs, members):
+    """Sends the new ids of a base pack and language to the files the tree of ADR 0063 names (`packfiles.tree_path`):
+    the class, the race or the category of each rule; past TEXTS_PER_FILE entries, `<name>_2.lua`. A file that does not
+    hold the pack yet gets a new `AddTexts` call; a file that does not exist yet is made and listed in the .toc."""
+    rules_path = con.execute("SELECT rules_path FROM pack WHERE id = ?", (first.pack_id,)).fetchone()["rules_path"]
+    category = re.sub(r"^Registry", "", os.path.splitext(os.path.basename(rules_path))[0])
+
+    def held(path):
+        return sum(1 for k in keys if k[0] == path for c in files[k].chunks if c[0] == "entry") + \
+            sum(len(added.get(k, ())) for k in keys if k[0] == path)
+
+    for id in new:
+        dest = "%s/%s" % (folder, packfiles.tree_path(category, get_rule(con, id)))
+        path, n, before = dest, 1, None
+        while held(path) >= TEXTS_PER_FILE:
+            n += 1
+            path, before = "%s_%d.lua" % (dest[:-4], n), path
+        k = next((k for k in members if k[0] == path), None)
+        if k is None:
+            parts = [x for x in keys if x[0] == path]
+            call = '\nNS:AddTexts("%s", {' % first.lang
+            if not parts:
+                tocs.append((before, path))
+                head = _tree_file(path, first.lang)
+                call = (_continued(before) + head if before else head) + call
+            sf = packfiles.SourceFile(path, "texts", call, '}, "%s")\n' % first.pack_id)
+            sf.pack_id, sf.lang = first.pack_id, first.lang
+            sf.part = max((files[x].part for x in parts), default=-1) + 1
+            k = (path, sf.part)
+            files[k] = sf
+            keys.append(k)
+            members.append(k)
+        added.setdefault(k, []).append(id)
 
 
 def export_folders(con, root, out_root=None, canonical=False):
@@ -581,7 +644,8 @@ def export_folders(con, root, out_root=None, canonical=False):
     `canonical`, every entry is rendered again instead of being kept as written (used to test the renderer). Returns the
     paths written. The ids no file holds yet go to the first file of their group (the same role, pack and language); a
     texts file written as a table takes them while it holds fewer than TEXTS_PER_FILE entries, then the next file of
-    the group, then a new file (added to the .toc). A file over packfiles.SAFE_CONSTANTS is refused."""
+    the group, then a new file (added to the .toc). In the tree of a language folder (ADR 0063) a new base line goes to
+    the file of its class, race or category instead (`_route_tree`). A file over packfiles.SAFE_CONSTANTS is refused."""
     out_root = out_root or root
     written = []
     keys = [(r["path"], r["part"]) for r in con.execute("SELECT path, part FROM source_file ORDER BY path, part")]
@@ -605,6 +669,10 @@ def export_folders(con, root, out_root=None, canonical=False):
         if first.role != "texts" or _is_source(first):
             added[ks[0]] = new
             continue
+        tree = _TREE.match(first.path)
+        if tree:
+            _route_tree(con, tree.group(1), first, new, files, keys, added, tocs, ks)
+            continue
         for k in ks:
             room = TEXTS_PER_FILE - sum(1 for c in files[k].chunks if c[0] == "entry" and c[1] in ids)
             added[k], new = new[:max(0, room)], new[max(0, room):]
@@ -618,7 +686,7 @@ def export_folders(con, root, out_root=None, canonical=False):
             ks.append(k)
             added[k], new = new[:TEXTS_PER_FILE], new[TEXTS_PER_FILE:]
     texts = {}
-    for k in keys:
+    for k in sorted(keys):
         sf = files[k]
         if sf.role == "rules":
             current = {r["id"]: get_rule(con, r["id"]) for r in con.execute(

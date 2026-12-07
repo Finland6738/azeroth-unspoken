@@ -1,5 +1,5 @@
 -- Regional pack Eastern Kingdoms, Badlands (content wave W03: the red rock, Kargath, the dragon bones and the dig sites of the dwarves). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_EasternKingdoms_enUS/Badlands.lua and AzerothUnspoken_EasternKingdoms_itIT/Badlands.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/EasternKingdoms/Badlands.lua and AzerothUnspoken_itIT/Texts/Regions/EasternKingdoms/Badlands.lua. Built while
 -- the character is in the area "badlands" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

@@ -1,5 +1,5 @@
 -- Regional pack Eastern Kingdoms, Dun Morogh (content wave W01: the snowfields, the valleys of the dwarves and the gnomes, Kharanos and the roads to Loch Modan). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_EasternKingdoms_enUS/DunMorogh.lua and AzerothUnspoken_EasternKingdoms_itIT/DunMorogh.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/EasternKingdoms/DunMorogh.lua and AzerothUnspoken_itIT/Texts/Regions/EasternKingdoms/DunMorogh.lua. Built while
 -- the character is in the area "dunmorogh" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, weather, the time of day and the moment are conditions inside the rules, never separate
 -- packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a wrong

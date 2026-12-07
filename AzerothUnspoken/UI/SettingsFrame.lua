@@ -82,6 +82,16 @@ end
 
 local function OnOff(v) return v and NS:L("on") or NS:L("off") end
 
+-- ADR 0063, beside the line that counts the packs: the folders of earlier versions that can be deleted, and a language
+-- folder that was not updated with the others
+local function FolderNotices()
+	local text = ""
+	local retired = NS.Packs:RetiredPresent()
+	if #retired > 0 then text = NS:L("packs_retired", table.concat(retired, ", ")) .. "\n\n" end
+	for _, name in ipairs(NS.Packs:OldFolders()) do text = text .. NS:L("packs_old_layout", name) .. "\n\n" end
+	return text
+end
+
 local function Percent(v) return v .. "%" end   -- a slider of a fraction counts in whole percent
 local function Seconds(v) return v .. " s" end
 local function Plain(v) return tostring(v) end
@@ -762,6 +772,7 @@ local function CreatePanel()
 			NS.languages[NS:TextLang()].name) .. "\n\n") or "")
 			.. NS:L("chatmode_" .. NS.db.chat.mode .. "_help") .. "\n\n"
 			.. ((NS.db.interlocutor.trp3Others and not NS.db.modules.totalRP3) and (NS:L("consent_trp3_idle") .. "\n\n") or "")
+			.. FolderNotices()
 			.. NS:L("panel_help", total, #NS.Engine.packOrder))
 		if content ~= panel then content:SetHeight(helpTop + math.ceil(help:GetStringHeight() or 0) + 16) end
 	end

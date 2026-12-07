@@ -259,6 +259,66 @@ def parse_texts(path, src, region=None, lang=None):
     return sf
 
 
+def parse_text_tables(path, src):
+    """Every `NS:AddTexts` table of a texts file that is not regional, in source order: a class or a race file of a
+    language folder holds one call per pack (ADR 0063). Raises `Unsupported` when there is none."""
+    p = _parser(src)
+    out = []
+    while p.skip_to("AddTexts"):
+        if p.peek()[1] != "(":
+            continue
+        p.take()
+        sf = SourceFile(path, "texts", "", "")
+        sf.lang = p.value()
+        p.expect(",")
+        table = p.table()
+        if p.peek()[1] == ",":
+            p.take()
+            sf.pack_id = p.value()
+        _split(src, table, sf, variants_data)
+        out.append(sf)
+    if not out:
+        raise Unsupported("no AddTexts call")
+    return out
+
+
+# ---- the tree of a language folder (ADR 0063, section 5) ---------------------------------------------------------
+
+# the folder of a continent under Texts/ -> its key (ctx.place.continent)
+CONTINENT_FOLDERS = {"Kalimdor": "kalimdor", "EasternKingdoms": "eastern"}
+CLASS_FILES = {"WARRIOR": "Warrior", "PRIEST": "Priest", "ROGUE": "Rogue", "PALADIN": "Paladin", "SHAMAN": "Shaman",
+               "DRUID": "Druid", "WARLOCK": "Warlock", "HUNTER": "Hunter", "MAGE": "Mage"}
+RACE_FILES = ("Human", "Dwarf", "Gnome", "NightElf", "Orc", "Scourge", "Tauren", "Troll")
+
+
+def tree_region(rel):
+    """The continent of a regional texts file of a language folder (`rel` is its path inside the folder):
+    Texts/Regions/<Continent>/<Area>.lua, Texts/Continents/<Continent>.lua, Texts/Dungeons/<Continent>.lua. None for any
+    other file."""
+    m = re.match(r"Texts/(?:Regions/(\w+)/[^/]+|(?:Continents|Dungeons)/([A-Za-z]+)(?:_\d+)?)\.lua$", rel)
+    return CONTINENT_FOLDERS.get(m.group(1) or m.group(2)) if m else None
+
+
+def _only(v):
+    """The single plain value of a condition, or None."""
+    if isinstance(v, list) and len(v) == 1:
+        v = v[0]
+    return v if isinstance(v, str) else None
+
+
+def tree_path(category, rule):
+    """Where the texts of a base rule go inside a language folder (ADR 0063, section 5): the file of its class when the
+    rule asks exactly one class of the character, of its race when it asks exactly one race and no class, else the file
+    of its category (the name of its rules file: Data/Registry<Category>.lua)."""
+    conditions = rule.get("conditions") or {}
+    cls, race = _only(conditions.get("class")), _only(conditions.get("race"))
+    if cls:
+        return "Texts/Classes/%s.lua" % CLASS_FILES.get(cls.upper(), cls.title())
+    if conditions.get("class") is None and race:
+        return "Texts/Races/%s.lua" % race
+    return "Texts/General/%s.lua" % category
+
+
 def structure_data(id, d):
     """An arc definition, a dialogue script or the texts of an arc: a table of keyed fields, kept as data."""
     if not isinstance(d, dict):

@@ -8,6 +8,33 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### LANG-1: one folder per language (ADR 0063)
+
+Each language is now **one folder**, shown in the AddOns list as *Azeroth Unspoken: English* and *Azeroth Unspoken:
+Italian*: it holds every line of that language, and unticking it removes them. The interface texts stay in the addon
+until a later step (#525).
+
+**If you update an older version:** delete every `AzerothUnspoken*` folder from `Interface\AddOns`, then copy the new
+ones. If you copy over the old ones, the four folders `AzerothUnspoken_Kalimdor_enUS`, `AzerothUnspoken_Kalimdor_itIT`, `AzerothUnspoken_EasternKingdoms_enUS` and `AzerothUnspoken_EasternKingdoms_itIT` stay on disk: the addon never loads them, says
+so once, and you can delete them. Settings, journal and relationships are not touched.
+
+- **Changed:** the lines of the regions moved into the language folders; inside them the texts are split by context
+  (`Texts/General/`, `Classes/`, `Races/`, `Continents/`, `Dungeons/`, `Regions/<Continent>/`), with the same tree and
+  file names in both languages. The base lines of one class or one race are now in the file of that class or race. No
+  line and no id changed, and the same picks come out of the same seed.
+- **Changed:** the regional lines of your language are now **read at login** with the language, and still built only in
+  the area you are in. In lupa (not the client), at today's content: about +53 ms of CPU and +7 MB (ADR 0063).
+- **Removed:** the four regional text folders. The regional rules folders keep their names.
+- **Added:** a notice, once per version, in the chat and in the settings, when a folder of an earlier version is on
+  disk; and "update every folder together" when a language folder was not updated with the addon.
+- **Fixed:** the memory bound on visited areas (`Packs:Trim`) never releases an area that was not visited, whose lines
+  are now in memory from login; and the lines of a continent whose rules folder is missing are not prepared for nothing.
+- **Tools:** `tools/install_addon.py` removes the folders of earlier versions from `AddOns`; the authoring archive
+  writes a new line into the file of its class, race, category, continent or area; `Tests/check_package.py` compares the
+  language trees and fails when the regional sources read at login pass 75% of the bound.
+- **Not tried in the game client:** the loading of the new folders, their titles in the AddOns list, the notices
+  (`C_AddOns.DoesAddOnExist`, `GetAddOnMetadata`) and the real login time and memory.
+
 ### LANG-0: one folder per language, the decision and the measures (ADR 0063)
 
 By the owner's decision of 2026-12-07 each language will become **one folder** in the AddOns list, holding its

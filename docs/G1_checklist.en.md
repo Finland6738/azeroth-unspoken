@@ -56,12 +56,12 @@ The reports are always in **English**, whatever language you chose: they are mea
 
 ## R1: language and regional packs (issues #85 and #101)
 
-Same steps as the section **R1** of [G1_checklist.md](G1_checklist.md) (R1.1 to R1.7).
+Same steps as the section **R1** of [G1_checklist.md](G1_checklist.md) (R1.1 to R1.8).
 
-**What it is for.** The addon is now one download with several folders: the lines of each language are in a folder of their own (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`) and the lines tied to one continent in others (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms` and their `_enUS`/`_itIT`). The addon loads by itself **only the chosen language** and **only the continent you are on**, outside combat, with `C_AddOns.LoadAddOn`: nobody has tried it in the real client yet. `/au packs` shows the state of every folder: `loaded`, `not loaded (not needed now)`, `not installed`, `could not be loaded (reason)`; its first line gives the language of the lines, the region and the counters (loads, builds, drops, waits for combat).
+**What it is for.** The addon is now one download with several folders: every line of a language, those of the regions too, is in one folder (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`; ADR 0063) and the rules of the lines tied to one continent in others (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms`). The addon loads by itself **only the chosen language** and **only the continent you are on**, outside combat, with `C_AddOns.LoadAddOn`: nobody has tried it in the real client yet. `/au packs` shows the state of every folder: `loaded`, `not loaded (not needed now)`, `not installed`, `could not be loaded (reason)`; its first line gives the language of the lines, the region and the counters (loads, builds, drops, waits for combat).
 
-- **R1.1 · Installation and first login.** Copy **every** `AzerothUnspoken*` folder of the download into `AddOns` (delete the old ones first). On the character selection screen open **AddOns**: the language and continent folders must be ticked and marked *Load on demand*. Enter the game in **Kalimdor** with **English** chosen (`/au language en` and `/reload` if needed) and type `/au packs`.
-    - **Expect:** no red error; `AzerothUnspoken_enUS ... loaded`, `AzerothUnspoken_itIT ... not loaded`; `region kalimdor`; `AzerothUnspoken_Kalimdor` and `AzerothUnspoken_Kalimdor_enUS` `loaded`, the `EasternKingdoms` folders `not loaded`.
+- **R1.1 · Installation and first login.** Copy **every** `AzerothUnspoken*` folder of the download into `AddOns` (delete the old ones first). On the character selection screen open **AddOns**: the languages are called `Azeroth Unspoken: English` and `Azeroth Unspoken: Italian`; the language and continent folders must be ticked and marked *Load on demand*. Enter the game in **Kalimdor** with **English** chosen (`/au language en` and `/reload` if needed) and type `/au packs`.
+    - **Expect:** no red error; `AzerothUnspoken_enUS ... loaded`, `AzerothUnspoken_itIT ... not loaded`; `region kalimdor`; `AzerothUnspoken_Kalimdor` `loaded`, `AzerothUnspoken_EasternKingdoms` `not loaded`.
     - **Report:** the lines of `/au packs`; if a folder says `could not be loaded`, the reason in brackets.
 - **R1.2 · Memory at login.** After a minute type `/au prof copy`.
     - **Expect:** the memory (it now adds up the addon and the loaded folders).
@@ -70,17 +70,20 @@ Same steps as the section **R1** of [G1_checklist.md](G1_checklist.md) (R1.1 to 
     - **Expect:** the windows switch to Italian at once; a chat message explains that the lines come with the next reload; a box with **Reload now** and **Later** appears, and the panel shows a **Reload now** button. Before clicking, `/au muse` still gives an English line. Click **Reload now**: after the reload `/au packs` shows the Italian folder loaded and the English one not loaded (the words are Italian now), and the lines are Italian.
     - **Report:** whether the box appears (or only the chat message), whether the button reloads, the lines of `/au packs` afterwards.
 - **R1.4 · Changing continent.** Out of combat take a boat, a zeppelin or a portal to the **other continent**. On arrival type `/au packs`; then go back and repeat.
-    - **Expect:** on arrival `region eastern` (or `kalimdor`) and the two folders of the new continent `loaded`; on the way back the loads do not grow (the folders stay loaded), builds and drops do. No freeze beyond the loading screen.
+    - **Expect:** on arrival `region eastern` (or `kalimdor`) and the folder of the new continent `loaded`; on the way back the loads do not grow (the folders stay loaded), builds and drops do. No freeze beyond the loading screen.
     - **Report:** the lines of `/au packs` both ways; if you noticed a freeze, when and how long.
 - **R1.5 · Combat.** During a fight type `/reload`. When the fight is over, type `/au packs`.
     - **Expect:** no error; after the fight the language folder is `loaded` and the waits for combat counter is at least 1. If the fight ends before the game is ready again, the counter may stay at 0: note it.
     - **Report:** the first line of `/au packs`.
-- **R1.6 · A missing folder.** With Italian chosen, untick `Azeroth Unspoken - Italian phrases` on the character selection screen and enter.
+- **R1.6 · A missing folder.** With Italian chosen, untick `Azeroth Unspoken: Italian` on the character selection screen and enter.
     - **Expect:** once in chat, the message that the folder `AzerothUnspoken_itIT` could not be loaded `(DISABLED)` (in Italian) and that the lines stay in English; the lines come in English, the windows stay Italian; no red error. Tick it again afterwards.
     - **Report:** the exact message (the reason in brackets).
 - **R1.7 · Memory after both continents.** After visiting both continents (R1.4), type `/au prof copy`.
     - **Expect:** the memory grows little compared with R1.2 (today the regional packs are small).
     - **Report:** the text.
+- **R1.8 · Folders of an earlier version (LANG-1, ADR 0063).** Update by copying the new folders **over** those of 0.3.4, deleting nothing, and enter the game.
+    - **Expect:** no red error; once in chat, the notice that names `AzerothUnspoken_Kalimdor_enUS`, `AzerothUnspoken_Kalimdor_itIT`, `AzerothUnspoken_EasternKingdoms_enUS` and `AzerothUnspoken_EasternKingdoms_itIT` as folders to delete; the same text at the bottom of the settings; `/au packs` lists them as never loaded. After the next `/reload` the chat notice does not come back. No line is repeated.
+    - **Report:** the message, the lines of `/au packs`, how long the login took, and `/au prof copy`.
 
 ## R4b: relationships with other players (issues #106, #107, #108, #109 and #110)
 

@@ -1,5 +1,5 @@
 -- Regional pack Eastern Kingdoms, Alterac Mountains (content wave W03: the snow, the ruined kingdom of Alterac and the violet dome of Dalaran). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_EasternKingdoms_enUS/Alterac.lua and AzerothUnspoken_EasternKingdoms_itIT/Alterac.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/EasternKingdoms/Alterac.lua and AzerothUnspoken_itIT/Texts/Regions/EasternKingdoms/Alterac.lua. Built while
 -- the character is in the area "alteracmountains" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

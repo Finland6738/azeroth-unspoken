@@ -1,13 +1,13 @@
 -- Azeroth Unspoken: language packs and regional packs (#85, #101, ADR 0025).
 -- One download, several folders, fully automatic (decision D4 in #130):
 --   - the base addon holds the engine, the rules, frames, vocabulary and the interface strings of every language;
---   - the phrase texts live in one LoadOnDemand folder per language (AzerothUnspoken_enUS, AzerothUnspoken_itIT):
---     at start-up only the folder of the chosen language is loaded, never the others;
---   - a region (a continent) has a folder of rules (AzerothUnspoken_Kalimdor) and one folder of texts per language
---     (AzerothUnspoken_Kalimdor_enUS), loaded when the character enters the region. WoW cannot unload an addon: a
---     regional folder registers builders (functions that return its tables), and the builders run when they are
---     needed and again on the way back. What stays in memory after leaving is the code of the builders with its
---     strings, not the tables built from them;
+--   - the phrase texts live in one LoadOnDemand folder per language (AzerothUnspoken_enUS, AzerothUnspoken_itIT),
+--     base and regional texts together, split by context under Texts/ (ADR 0063): at start-up only the folder of the
+--     chosen language is loaded, never the others;
+--   - a region (a continent) has a folder of rules (AzerothUnspoken_Kalimdor), loaded when the character enters the
+--     region. Its texts are registered by the language folder as sources (strings) that are built with its rules. WoW
+--     cannot unload an addon: a source or a builder (a function that returns tables) runs when it is needed and again
+--     on the way back. What stays in memory after leaving is the source or the code, not the tables built from it;
 --   - C0 (ADR 0048): a builder belongs to an AREA (a zone, or a capital with the zone around it: Durotar and
 --     Orgrimmar are the area "durotar", Systems/Place.lua) or to a whole continent. The area the character is in is
 --     built and every other area is dropped when the character changes zone, so only one area's tables are in memory.
@@ -25,6 +25,8 @@ NS.Packs = Packs
 Packs.META_LANGUAGE = "X-AzerothUnspoken-Language"
 Packs.META_REGION = "X-AzerothUnspoken-Region"
 Packs.META_AREAS = "X-AzerothUnspoken-Areas"   -- C0: a regional folder that holds only these areas (comma-separated)
+-- ADR 0063: the name of a language folder's language; the download's language folders of today's layout all have it
+Packs.META_LANGUAGE_NAME = "X-AzerothUnspoken-Language-Name"
 Packs.MAX_ADDONS = 1000   -- addons listed at most when looking for packs
 
 -- The folders of the download. They are known even when the client cannot list addons or read their metadata.
@@ -32,12 +34,19 @@ Packs.BUILTIN = {
 	{ name = ADDON .. "_enUS", lang = "en" },
 	{ name = ADDON .. "_itIT", lang = "it" },
 	{ name = ADDON .. "_Kalimdor", region = "kalimdor" },
-	{ name = ADDON .. "_Kalimdor_enUS", region = "kalimdor", lang = "en" },
-	{ name = ADDON .. "_Kalimdor_itIT", region = "kalimdor", lang = "it" },
 	{ name = ADDON .. "_EasternKingdoms", region = "eastern" },
-	{ name = ADDON .. "_EasternKingdoms_enUS", region = "eastern", lang = "en" },
-	{ name = ADDON .. "_EasternKingdoms_itIT", region = "eastern", lang = "it" },
 }
+
+-- Folders of earlier versions (ADR 0063): their texts are now in the language folders. One left on disk is never put in
+-- the catalog nor loaded, even though its .toc declares a language and a region: its texts would register twice.
+Packs.RETIRED = {
+	ADDON .. "_Kalimdor_enUS",
+	ADDON .. "_Kalimdor_itIT",
+	ADDON .. "_EasternKingdoms_enUS",
+	ADDON .. "_EasternKingdoms_itIT",
+}
+local retired = {}
+for _, name in ipairs(Packs.RETIRED) do retired[name] = true end
 
 ---@class AUPackFolder a folder of the download (or of an external pack) that the base addon loads on demand
 ---@field name string folder (addon) name
@@ -95,7 +104,8 @@ end
 -- Catalog
 ---------------------------------------------------------------------------
 ---Builds the catalog: the built-in folders, plus every installed addon that declares a language or a region in its
----.toc (X-AzerothUnspoken-Language, X-AzerothUnspoken-Region). Without the listing APIs only the built-in ones.
+---.toc (X-AzerothUnspoken-Language, X-AzerothUnspoken-Region). Without the listing APIs only the built-in ones. The
+---retired folders (Packs.RETIRED) are always skipped.
 function Packs:Discover()
 	local catalog = {}
 	for _, b in ipairs(self.BUILTIN) do
@@ -105,7 +115,7 @@ function Packs:Discover()
 	if state == Compat.AVAILABLE and type(n) == "number" then
 		for i = 1, math.min(n, self.MAX_ADDONS) do
 			local _, name = Compat.Query("C_AddOns.GetAddOnInfo", i)
-			if type(name) == "string" and name ~= ADDON and not catalog[name] then
+			if type(name) == "string" and name ~= ADDON and not catalog[name] and not retired[name] then
 				local _, lang = Compat.Query("C_AddOns.GetAddOnMetadata", name, self.META_LANGUAGE)
 				local _, region = Compat.Query("C_AddOns.GetAddOnMetadata", name, self.META_REGION)
 				local _, areas = Compat.Query("C_AddOns.GetAddOnMetadata", name, self.META_AREAS)
@@ -238,6 +248,54 @@ function Packs:Report(key, name, ...)
 end
 
 ---------------------------------------------------------------------------
+-- Folders of earlier versions (ADR 0063)
+---------------------------------------------------------------------------
+---The retired folders that are on disk, in the order of Packs.RETIRED. Empty when the client cannot tell
+---(no C_AddOns.DoesAddOnExist): they are skipped anyway.
+---@return string[]
+function Packs:RetiredPresent()
+	local out = {}
+	for _, name in ipairs(self.RETIRED) do
+		if self:Exists(name) == true then table.insert(out, name) end
+	end
+	return out
+end
+
+---Says once per version which retired folders can be deleted (the settings show it too, as long as they are there).
+---The addon never disables or deletes them: the AddOns list and the disk are the player's.
+---@return boolean said
+function Packs:NoticeRetired()
+	if not NS.db or NS.db.retiredNotice == NS.version then return false end
+	local names = self:RetiredPresent()
+	if #names == 0 then return false end
+	NS.db.retiredNotice = NS.version
+	NS:Print(NS:L("packs_retired", table.concat(names, ", ")))
+	return true
+end
+
+---Is a loaded language folder of the download from before ADR 0063 (its .toc has no language name)? Its regional
+---texts were in the retired folders, so the regional lines are missing until every folder is updated. False when the
+---client cannot read metadata.
+---@param name string
+---@return boolean
+function Packs:OldLayout(name)
+	local f = self.catalog[name]
+	if not (f and f.builtin and f.lang and not f.region) or self.status[name] ~= "loaded" then return false end
+	local state, value = Compat.Query("C_AddOns.GetAddOnMetadata", name, self.META_LANGUAGE_NAME)
+	return state == Compat.AVAILABLE and (type(value) ~= "string" or value == "")
+end
+
+---The loaded language folders of the old layout, in name order.
+---@return string[]
+function Packs:OldFolders()
+	local out = {}
+	for _, name in ipairs(NS.Engine.SortedKeys(self.catalog)) do
+		if self:OldLayout(name) then table.insert(out, name) end
+	end
+	return out
+end
+
+---------------------------------------------------------------------------
 -- Language (#85)
 ---------------------------------------------------------------------------
 ---Is there a folder for the phrase texts of the language? A language added by an external pack that is always
@@ -271,9 +329,16 @@ function Packs:LoadLanguage(lang)
 	return ok, failed, why
 end
 
----The language step of the start-up: only the chosen language, with English as the fallback.
+---The language step of the start-up: only the chosen language, with English as the fallback. A language folder of an
+---earlier version is reported ("update every folder together").
 function Packs:StartLanguage()
 	if InCombat() then return self:Defer("language") end
+	self:PickLanguage()
+	for _, name in ipairs(self:OldFolders()) do self:Report("packs_old_layout", name, name) end
+end
+
+---Loads the texts of the chosen language, or of English.
+function Packs:PickLanguage()
 	-- texts already in memory (folders that are not LoadOnDemand, or loaded by a test) count as loaded
 	for name, f in pairs(self.catalog) do
 		if f.lang and not f.region and self:IsLoaded(name) then
@@ -684,7 +749,11 @@ function Packs:Build(region, langs)
 			i = i + 1
 		end
 		for _, lang in ipairs(NS.Engine.SortedKeys(langs)) do
-			for _, t in ipairs(b.texts[lang] or {}) do self:BuildTexts(region, lang, t) end
+			-- ADR 0063: the language folder holds the regional texts even when the rules folder of the continent is missing
+			-- or off. Texts of a pack that has no rules here are not built: they would wait for a rule that never comes
+			for _, t in ipairs(b.texts[lang] or {}) do
+				if t.pack == nil or NS.Engine.packs[t.pack] then self:BuildTexts(region, lang, t) end
+			end
 		end
 		self.stats.builds = self.stats.builds + 1
 	end
@@ -883,13 +952,15 @@ function Packs:Finish(job, ok)
 	self:Drive(false)
 end
 
----The bound on what visited areas keep (C0b, ADR 0049): when the sources of the keys that are not built pass KEEP_KB,
----those built least recently (never built first) are released: their pieces are let go and, until /reload, the key
----builds without them. Builder functions are not counted (they are the small and the external packs).
+---The bound on what visited areas keep (C0b, ADR 0049): when the sources of the keys built and then left pass KEEP_KB,
+---those built least recently are released: their pieces are let go and, until /reload, the key builds without them. A
+---key never built is never released and not counted (ADR 0063, guard 1): the language folder registers the sources of
+---every area at login, and an area not visited yet must keep its lines. Builder functions are not counted (they are
+---the small and the external packs).
 function Packs:Trim()
 	local keys, total = {}, 0
 	for key, b in pairs(self.builders) do
-		if not self.active[key] then
+		if not self.active[key] and self.used[key] then
 			local bytes = 0
 			for _, e in ipairs(b.rules) do
 				if type(e) == "table" and not e.src.released then bytes = bytes + e.src.bytes end
@@ -907,7 +978,7 @@ function Packs:Trim()
 	end
 	if total <= self.KEEP_KB * 1024 then return end
 	table.sort(keys, function(x, y)
-		local ux, uy = self.used[x] or 0, self.used[y] or 0
+		local ux, uy = self.used[x], self.used[y]
 		if ux ~= uy then return ux < uy end
 		return x < y
 	end)
@@ -1031,7 +1102,7 @@ function Packs:StatusLines()
 	if own then
 		table.insert(lines, NS:L("packs_own", tostring(own.class or "-"), tostring(own.race or "-"), skip.rules, skip.texts))
 	end
-	-- C0b: what visited areas keep, and the areas released to keep the bound
+	-- C0b: the regional sources kept, and the areas released to keep the bound
 	local kept = self:SourceBytes()
 	local released = NS.Engine.SortedKeys(self.released)
 	if kept > 0 or #released > 0 then
@@ -1055,6 +1126,9 @@ function Packs:StatusLines()
 			or "") .. (f.lang and (" " .. f.lang) or "")) or (f.lang or "")
 		table.insert(lines, ("%s [%s]: %s"):format(name, what, text))
 	end
+	for _, name in ipairs(self:RetiredPresent()) do
+		table.insert(lines, ("%s: %s"):format(name, NS:L("packs_retired_short")))
+	end
 	return lines
 end
 
@@ -1063,6 +1137,7 @@ function Packs:OnInit()
 	self:Discover()
 	self:StartLanguage()
 	NS.EventBus:Subscribe("WORLD_ENTER", "packs", function()
+		Packs:NoticeRetired()
 		Packs:Settle()
 		Packs:Update()
 	end)

@@ -1,5 +1,6 @@
 """Install every folder of the download into the WoW Forever AddOns folder: AzerothUnspoken and every
 AzerothUnspoken_* folder of the repository (the language packs, the regional packs, the example pack and the verses).
+The folders of earlier versions (package_release.RETIRED, ADR 0063) are removed from the destination, with a message.
 
 The AddOns path is personal and never committed. It is read, in order, from:
   1. the AU_ADDONS_DIR environment variable;
@@ -7,7 +8,7 @@ The AddOns path is personal and never committed. It is read, in order, from:
 
 Usage, from the repository root (or a worktree):
   python tools/install_addon.py          install, then compare byte by byte
-  python tools/install_addon.py --check  only compare
+  python tools/install_addon.py --check  only compare (a folder of an earlier version left there fails the check)
 """
 import configparser
 import filecmp
@@ -17,6 +18,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+from package_release import RETIRED  # noqa: E402
 
 
 def addon_folders():
@@ -60,13 +63,26 @@ def same_tree(a, b):
     return all(same_tree(os.path.join(a, d), os.path.join(b, d)) for d in cmp.common_dirs)
 
 
+def remove_retired(target, check_only=False):
+    """Deletes the folders of earlier versions from the AddOns folder (only reports them with check_only). Returns the
+    ones found. Only the exact names of RETIRED are touched."""
+    found = [name for name in RETIRED if os.path.isdir(os.path.join(target, name))]
+    for name in found:
+        if check_only:
+            print(f"{name}: folder of an earlier version, still there (it is never loaded)")
+        else:
+            shutil.rmtree(os.path.join(target, name))
+            print(f"{name}: removed (folder of an earlier version: its texts are now in the language folders)")
+    return found
+
+
 def main(argv):
     target = addons_dir()
     if not target or not os.path.isdir(target):
         print("AddOns folder not configured: set AU_ADDONS_DIR or create tools/local.ini from tools/local.example.ini.")
         return 1
     check_only = "--check" in argv
-    ok = True
+    ok = not (remove_retired(target, check_only) and check_only)
     for name in addon_folders():
         src = os.path.join(ROOT, name)
         dst = os.path.join(target, name)

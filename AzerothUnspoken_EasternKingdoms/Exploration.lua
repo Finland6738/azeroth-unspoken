@@ -1,7 +1,7 @@
 -- Regional pack Eastern Kingdoms (#101, ADR 0025): rules of the exploration lines bound to a zone of Eastern Kingdoms.
--- The texts are in AzerothUnspoken_EasternKingdoms_enUS and AzerothUnspoken_EasternKingdoms_itIT. The base addon loads this folder and the one
--- of the chosen language when the character enters Eastern Kingdoms, outside combat, and drops the rules from its tables when the
--- character leaves the continent: the builder below runs again on the way back.
+-- The texts are in Texts/Continents/EasternKingdoms.lua of each language folder, read at login (ADR 0063). The base addon loads
+-- this folder when the character enters Eastern Kingdoms, outside combat, and drops the rules from its tables when the character
+-- leaves the continent: they are built again on the way back.
 local AU = AzerothUnspoken
 
 AU:RegisterRegionalPack("eastern", {

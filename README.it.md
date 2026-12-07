@@ -81,13 +81,13 @@ Altri client (retail, Classic Era, ecc.) non sono supportati né provati. L'addo
 L'ultima release è la **0.3.4**, un'anteprima di sviluppo come le precedenti (dalla 0.1.0 alla 0.3.3): completa il **romance attivo** con gli NPC e aggiunge il suo **pacchetto 18+** facoltativo, un download a parte solo nella release su GitHub, mai su CurseForge. Il romance attivo porta risposte di corteggiamento nel dialogo che l'NPC può accogliere, ricevere con freddezza o rifiutare, una finestra per la dichiarazione, gli appuntamenti e il voto, un solo amato con gelosia e rottura, e due livelli di tono (Cortese, e Intimo con dissolvenza); le funzioni ci sono, le frasi stanno ancora crescendo e non è ancora stata provata a fondo in gioco.
 
 1. Scarica `AzerothUnspoken-<versione>.zip` dalla [pagina Releases](https://github.com/Finland6738/azeroth-unspoken/releases) e decomprimilo: contiene solo le cartelle dell'addon. (Lo stato di sviluppo più recente è il repository stesso: `Code` → `Download ZIP`, oppure `git clone https://github.com/Finland6738/azeroth-unspoken`.)
-2. Copia **tutte le cartelle il cui nome comincia con `AzerothUnspoken`** in `World of Warcraft\_forever_\Interface\AddOns\`: l'addon (`AzerothUnspoken`), le frasi di ogni lingua (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`) e di ogni continente (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms` e le loro cartelle `_enUS`/`_itIT`). L'addon carica da solo solo la lingua scelta e solo il continente in cui ti trovi, fuori dal combattimento: non devi mai scegliere una cartella.
+2. Copia **tutte le cartelle il cui nome comincia con `AzerothUnspoken`** in `World of Warcraft\_forever_\Interface\AddOns\`: l'addon (`AzerothUnspoken`), una cartella per lingua (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`) e i due continenti (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms`). L'addon carica da solo solo la lingua scelta e solo il continente in cui ti trovi, fuori dal combattimento: non devi mai scegliere una cartella.
 3. Facoltativo: `AzerothUnspoken_Example`, un pacchetto di frasi di esempio (una frase per la pesca e alcune legate a luoghi), e `AzerothUnspoken_Versi`, un prototipo di forme letterarie: iscrizioni, versi ricordati, filastrocche da locanda, canzoni di viaggio, un inno e un lamento, solo nel tuo narratore privato.
-4. Alla schermata di selezione del personaggio apri **AddOn** e controlla che tutte le voci *Azeroth Unspoken* siano spuntate (le cartelle delle lingue e dei continenti sono segnate *Caricamento su richiesta*: è normale).
+4. Alla schermata di selezione del personaggio apri **AddOn** e controlla che tutte le voci *Azeroth Unspoken* siano spuntate (le cartelle delle lingue e dei continenti sono segnate *Caricamento su richiesta*: è normale). Una lingua che non ti serve si può togliere: per esempio *Azeroth Unspoken: Italian*.
 
 Le cartelle `Tests`, `docs`, `archive` e il resto del repository non servono al gioco: non copiarli.
 
-Per aggiornare, cancella tutte le cartelle `AzerothUnspoken*` e copia le nuove (una versione nuova può aggiungere cartelle). Cambiare la lingua delle frasi richiede di ricaricare l'interfaccia: l'addon lo propone con un pulsante. Le impostazioni stanno in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` e, per personaggio, in `AzerothUnspokenCharacterDB.lua`: non vengono toccate.
+Per aggiornare, cancella tutte le cartelle `AzerothUnspoken*` e copia le nuove (una versione nuova può aggiungere o ritirare cartelle). Cambiare la lingua delle frasi richiede di ricaricare l'interfaccia: l'addon lo propone con un pulsante. Le impostazioni stanno in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` e, per personaggio, in `AzerothUnspokenCharacterDB.lua`: non vengono toccate.
 
 ## Primo avvio
 
@@ -232,8 +232,8 @@ Il repository ha questa struttura:
 | Percorso | Contenuto |
 |---|---|
 | `AzerothUnspoken/` | l'addon (`Core/`, `Engine/`, `Systems/`, `Integration/`, `UI/`, `Data/`) |
-| `AzerothUnspoken_enUS/`, `AzerothUnspoken_itIT/` | pacchetti di lingua: i testi delle frasi in una lingua, caricati solo per la lingua scelta |
-| `AzerothUnspoken_Kalimdor*/`, `AzerothUnspoken_EasternKingdoms*/` | pacchetti regionali: le frasi legate a un continente (regole e testi per lingua), caricate solo lì |
+| `AzerothUnspoken_enUS/`, `AzerothUnspoken_itIT/` | pacchetti di lingua: tutte le frasi di una lingua, divise per contesto sotto `Texts/`, caricate solo per la lingua scelta |
+| `AzerothUnspoken_Kalimdor/`, `AzerothUnspoken_EasternKingdoms/` | pacchetti regionali: le regole delle frasi legate a un continente, caricate solo lì (i testi stanno nelle cartelle di lingua) |
 | `AzerothUnspoken_Example/` | pacchetto di frasi di esempio |
 | `AzerothUnspoken_Versi/` | pacchetto dei versi: prototipo di forme letterarie (iscrizioni, canzoni, filastrocche) |
 | `Tests/` | test fuori dal gioco |

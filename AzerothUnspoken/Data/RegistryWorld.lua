@@ -1,6 +1,6 @@
 -- Frasi del mondo che il client racconta (R3, #92 #93 #94 #95 #121; ADR 0028): meteo, alba e tramonto, sottozone e punti
 -- di riferimento, missioni, reputazione, locanda e volo. Solo le regole; i testi stanno in
--- AzerothUnspoken_itIT/World.lua e AzerothUnspoken_enUS/World.lua.
+-- AzerothUnspoken_itIT/Texts/General/World.lua e AzerothUnspoken_enUS/Texts/General/World.lua.
 --
 -- Condizioni nuove (Engine/RuleEngine.lua, le legge Systems/World.lua):
 --   weather = "rain" | "snow" | "storm" | "sand" | "fog" | "clear"   (il meteo letto dal client)

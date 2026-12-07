@@ -61,6 +61,8 @@ The addon is one download with several folders (see [[Installation and Updating|
 | *... (DISABLED)* | The folder is unticked in the AddOns list. | Tick every **Azeroth Unspoken** entry on the character selection screen. |
 | *... (CORRUPT)*, *(INTERFACE_VERSION)* or another reason | The game refused the folder. | Delete all the `AzerothUnspoken` folders and copy them again from a fresh download. If it repeats, [[report it|Reporting-Bugs-and-Feedback]] with the message. |
 | *the folder ... loaded but gave no content* | The folder is there but empty, damaged or from another version, so it adds no lines. `/au packs` shows it as *loaded, but gave no content*. | Delete all the `AzerothUnspoken` folders and copy them again from a fresh download, then `/reload`. |
+| *these folders belong to an earlier version and are never loaded: ...* | Folders of a version before one folder per language are still in `AddOns`. They do no harm. | Delete the folders the message names. |
+| *the folder ... is from an earlier version: update every folder together* | The language folder was not updated with the addon: its general lines still come, the lines of the regions are missing. | Delete all the `AzerothUnspoken` folders and copy them again from the new download. |
 | *no line texts could be loaded: the narrator stays silent* | Neither language folder could be loaded. Windows and commands still work. | As above: copy every folder, then `/reload`. |
 | *the regional folder AzerothUnspoken_Kalimdor could not be loaded* | The lines of that continent are missing; the lines that hold everywhere still come. | As above. |
 

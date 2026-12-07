@@ -24,13 +24,13 @@ To try the newest lines before the next release, download the repository itself 
 2. Open your game folder and go to `<WoW>\_forever_\Interface\AddOns`. Here `<WoW>` stands for the folder where World of Warcraft is installed on your computer. If the `AddOns` folder does not exist, create it.
 3. From the unzipped download, copy **every folder whose name starts with `AzerothUnspoken`** into `AddOns`. The addon is one download made of several folders, and it needs all of them:
    - **`AzerothUnspoken`**: the addon itself;
-   - **`AzerothUnspoken_enUS`** and **`AzerothUnspoken_itIT`**: the lines in English and in Italian;
-   - **`AzerothUnspoken_Kalimdor`** and **`AzerothUnspoken_EasternKingdoms`**, each with its `_enUS` and `_itIT` folder: the lines that belong to one continent;
+   - **`AzerothUnspoken_enUS`** and **`AzerothUnspoken_itIT`**: one folder per language, with every line in English or in Italian;
+   - **`AzerothUnspoken_Kalimdor`** and **`AzerothUnspoken_EasternKingdoms`**: when each line of a continent is said (its words are in the language folders);
    - **`AzerothUnspoken_Romance18`** is **not** in this zip and is never on CurseForge: it is the optional 18+ pack of the romance tone *Explicit*, for adults who want it: from 0.3.4 it is a zip of its own on the same Releases page (`AzerothUnspoken_Romance18-<version>.zip`); 0.3.3 and earlier have none. Without it nothing changes. See [[Relationships|Relationships]].
    - **`AzerothUnspoken_Example`**, a small sample phrase pack (a few lines for fishing and for some places), and **`AzerothUnspoken_Versi`**, the verses pack (inscriptions, songs and rhymes, see [[Literary Forms|Literary-Forms]]). These two are optional. See [[Phrase Packs|Phrase-Packs]].
 4. Start the game. On the character selection screen click **AddOns** and make sure every **Azeroth Unspoken** entry is ticked. Most of them are marked *Load on demand*: that is expected (see below).
 
-You do not choose anything else. The addon reads **only the language you chose**, never the other one, reads the lines of a continent **only while you are on it**, and keeps ready only the lines of the **area** you are in: a zone, or a capital with the zone around it (Durotar and Orgrimmar are one area). When you walk into another area, the lines of the old one are put away and those of the new one are prepared, a little at a time over the next frames so that the game does not stutter; the lines of the new area start once it is ready, at once for the areas of today and after a few seconds for the largest, and the general lines speak meanwhile. It does this by itself, when you log in and when you travel, and never during a fight. What an area you left keeps in memory until you reload is small; if you travel through a great many areas without reloading, the oldest ones may be put away for good until the next `/reload` (`/au packs` names them). Races, classes, weather and situations are not separate folders: they are part of the lines. Of the lines written for one class or one race, the addon keeps in memory only those of **your character's** class and race: a warrior orc never loads the lines a mage or a human says about themselves, which saves most of the memory once the lines grow. The lines about someone else's race or class (a dwarf you greet, the class of your target) are always there. Another character loads its own when you log in with it.
+You do not choose anything else. The addon reads **only the language you chose**, never the other one (its lines come in at login, all of them), reads what belongs to a continent **only while you are on it**, and keeps ready only the lines of the **area** you are in: a zone, or a capital with the zone around it (Durotar and Orgrimmar are one area). When you walk into another area, the lines of the old one are put away and those of the new one are prepared, a little at a time over the next frames so that the game does not stutter; the lines of the new area start once it is ready, at once for the areas of today and after a few seconds for the largest, and the general lines speak meanwhile. It does this by itself, when you log in and when you travel, and never during a fight. What an area you left keeps in memory until you reload is small; if you travel through a great many areas without reloading, the oldest ones may be put away for good until the next `/reload` (`/au packs` names them). Races, classes, weather and situations are not separate folders: they are part of the lines. Of the lines written for one class or one race, the addon keeps in memory only those of **your character's** class and race: a warrior orc never loads the lines a mage or a human says about themselves, which saves most of the memory once the lines grow. The lines about someone else's race or class (a dwarf you greet, the class of your target) are always there. Another character loads its own when you log in with it.
 
 Inside `AzerothUnspoken` there is a `Media` folder with the addon's pictures and three fonts (about 1.2 MB, 330 KB in the zip). The addon does not use them yet: they prepare the new look that arrives step by step. Copy the folder with the rest, and if you ever add or replace a font file, restart the game (a new font is read at start, not on `/reload`). Where each one comes from is in [docs/third-party.md](https://github.com/Finland6738/azeroth-unspoken/blob/main/docs/third-party.md).
 
@@ -46,18 +46,14 @@ After installation the folder should look like this:
     AzerothUnspoken_enUS\
     AzerothUnspoken_itIT\
     AzerothUnspoken_Kalimdor\
-    AzerothUnspoken_Kalimdor_enUS\
-    AzerothUnspoken_Kalimdor_itIT\
     AzerothUnspoken_EasternKingdoms\
-    AzerothUnspoken_EasternKingdoms_enUS\
-    AzerothUnspoken_EasternKingdoms_itIT\
     AzerothUnspoken_Example\        (optional)
     AzerothUnspoken_Versi\          (optional)
 ```
 
 ### "Load on demand" in the AddOns list
 
-In the game's AddOns list, the language and continent folders are marked *Load on demand*. It means the game does not read them at login: Azeroth Unspoken asks for the one it needs, when it needs it. Leave them ticked. If one is missing or unticked, the addon says so in the chat and carries on with what it has (see [[Troubleshooting]]).
+In the game's AddOns list, the language and continent folders are marked *Load on demand*. It means the game does not read them at login: Azeroth Unspoken asks for the one it needs, when it needs it. Leave the continent folders ticked, and the folder of every language you use. In the list the language folders are called *Azeroth Unspoken: English* and *Azeroth Unspoken: Italian*: unticking one removes that language's lines. If a folder the addon needs is missing or unticked, it says so in the chat and carries on with what it has (see [[Troubleshooting]]).
 
 > **Tip.** A common mistake is a folder nested one level too deep, such as `AddOns\azeroth-unspoken-main\AzerothUnspoken`. The game only sees folders that sit directly inside `AddOns`.
 
@@ -75,11 +71,13 @@ Type `/au debug` to see a short diagnostic report: the addon version, your clien
 
 1. Close the game.
 2. Download the new version as above.
-3. Delete **every** old `AzerothUnspoken` folder from `AddOns` (the addon, the language folders, the continent folders and any phrase pack you use) and copy the new ones in their place. A new version can add folders: copy all the folders whose name starts with `AzerothUnspoken`.
+3. Delete **every** old `AzerothUnspoken` folder from `AddOns` (the addon, the language folders, the continent folders and any phrase pack you use) and copy the new ones in their place. A new version can add or retire folders: copy all the folders whose name starts with `AzerothUnspoken`.
 
 Your settings, journal, relationships and stories are **not** stored in the addon folder, so replacing the folder keeps them. They live in the game's saved-data folder (see [[Privacy and Data|Privacy-and-Data]]).
 
 > **Tip.** Delete the old folder before copying the new one, instead of copying over it. That way no file from an old version is left behind.
+
+**From 0.3.4 or earlier** (the version after 0.3.4 puts each language in one folder): the folders `AzerothUnspoken_Kalimdor_enUS`, `AzerothUnspoken_Kalimdor_itIT`, `AzerothUnspoken_EasternKingdoms_enUS` and `AzerothUnspoken_EasternKingdoms_itIT` are no longer part of the download. If you copied over the old ones and they are still in `AddOns`, the addon never loads them, says once which ones they are (in the chat and in the settings), and you can delete them. If it says a language folder is from an earlier version, delete every `AzerothUnspoken` folder and copy the new download.
 
 ## Uninstall
 

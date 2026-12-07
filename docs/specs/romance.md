@@ -460,7 +460,7 @@ name; nothing is sent, nothing changes in the game.
 | R0 | ADR 0061, this spec and its twin, seven mockups, ROADMAP, CHANGELOG | docs merged |
 | R1 | `Systems/Romance.lua`, `Data/Romance.lua`, `Data/Relationships.lua`, `Systems/Relationships.lua` (version 10, cleaning, migration, kin from the target), `Systems/NPCAlive.lua` (flirts, validator), `Engine/RuleEngine.lua`, `Core/Consent.lua` use, `Core/Config.lua`, tests, wiki, G1 | tests pass |
 | R2 | `UI/RomanceFrame.lua`, `UI/DialogueFrame.lua`, `UI/SettingsFrame.lua`, `UI/RelationsFrame.lua`, `UI/Commands.lua`, `UI/Theme.lua` (`voice-romance`), locale files, mockups and assets, wiki | tests and mockup checks pass |
-| R3 | `Data/RegistryRomance.lua`, `AzerothUnspoken_enUS|itIT/Romance.lua`, `Data/<lang>/RelationsUI.lua`, the flirts, `romance.exclude` | counts and validator pass |
+| R3 | `Data/RegistryRomance.lua`, `AzerothUnspoken_enUS|itIT/Texts/General/Romance.lua`, `Data/<lang>/RelationsUI.lua`, the flirts, `romance.exclude` | counts and validator pass |
 | R4 | `AzerothUnspoken_Romance18/`, `tools/package_release.py`, the release workflow, its README, tests | packaging test passes |
 
 ## 19. Mockups (R0)
@@ -528,7 +528,7 @@ The engine (`Systems/Romance.lua`, `NS.Romance`) follows this spec, with these d
 - **The pack** `base_romance`: 133 rules in `Data/RegistryRomance.lua` (70 NPC replies: any NPC at both tiers, the seven
   temperaments, the five roles, the kind of flirt, the beloved, and an NPC who knows of another beloved; 11 jealous
   openings; 32 scenes: every moment and phase, the date's four options; 20 thoughts), 387 texts per language in
-  `AzerothUnspoken_enUS|itIT/Romance.lua`, written by five Opus writers on one brief and checked by the addon's
+  `AzerothUnspoken_enUS|itIT/Texts/General/Romance.lua`, written by five Opus writers on one brief and checked by the addon's
   validator. Ids `rom.<what>.<tier or phase>.<who>`. `romance_inner` has a chance of 70 and a pause of 300 s.
 - **The flirt answers**: 45 in `Data/RomanceFlirts.lua` (looks, words, small gifts found on the road, walks, invitations,
   ten by role, five intimate, four moments; the date's evening answer first). A pack turned off offers no flirt either.

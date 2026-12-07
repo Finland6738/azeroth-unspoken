@@ -1,5 +1,5 @@
 -- Regional pack Kalimdor, Feralas (content wave W03: the green rain forest, Feathermoon Stronghold, Camp Mojache and the ruins of the elves). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_Kalimdor_enUS/Feralas.lua and AzerothUnspoken_Kalimdor_itIT/Feralas.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/Kalimdor/Feralas.lua and AzerothUnspoken_itIT/Texts/Regions/Kalimdor/Feralas.lua. Built while
 -- the character is in the area "feralas" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

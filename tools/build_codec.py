@@ -54,10 +54,16 @@ def corpus(role, lang=None):
             continue
         src = packfiles.read(os.path.join(ROOT, rel))
         try:
-            sf = (packfiles.parse_rules if role == "rules" else packfiles.parse_texts)(rel, src, region)
+            if role == "rules":
+                tables = [packfiles.parse_rules(rel, src, region)]
+            elif region:
+                tables = [packfiles.parse_texts(rel, src, region)]
+            else:
+                tables = packfiles.parse_text_tables(rel, src)
         except Unsupported:
             continue
-        parts.extend(chunk[2] for chunk in sf.chunks)
+        for sf in tables:
+            parts.extend(chunk[2] for chunk in sf.chunks)
     return "".join(parts).encode("utf-8")
 
 
