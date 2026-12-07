@@ -1,15 +1,16 @@
--- Base texts in Italian, ADR 0063: the lines of the druid only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the druid only (a rule that asks exactly this class). One source per
+-- pack, context "class:druid": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:druid", "itIT", "base_combat", [==[
 	["battle.druid.01"] = {
 		"Il bosco ha mille occhi, e tutti ti guardano.",
 		"Le radici sanno dove metti i piedi. Anch'io.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:druid", "itIT", "base_spells", [==[
 	["atk.nature.04"] = {
 		"Luna, guarda giù. Mostrami la via.",
 		"Luce d'argento, fatti lama.",
@@ -26,9 +27,9 @@ NS:AddTexts("itIT", {
 		"Come il seme dopo l'inverno: rinasci.",
 		"Germoglia di nuovo. La primavera non chiede permesso.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:druid", "itIT", "base_classes", [==[
 	["cls.dru.battle.01"] = {
 		"Hai minacciato il bosco. Il bosco ha artigli.",
 		"Hai calpestato i germogli. Adesso guarda bene chi li coltiva.",
@@ -1862,4 +1863,4 @@ NS:AddTexts("itIT", {
 		"In piedi, una spolverata, e si riparte. Questa è tutta la danza della vittoria di un druido.",
 		"Niente urla di gioia. Solo un cenno alla terra, e avanti.",
 	},
-}, "base_classes")
+]==])

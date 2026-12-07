@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the warlock only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the warlock only (a rule that asks exactly this class). One source per
+-- pack, context "class:warlock": built at login only for a character of this class, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warlock", "itIT", "base_combat", [==[
 	["battle.warlock.01"] = {
 		"Ho fatto patti con cose che ti farebbero impazzire. Tu sei solo un dettaglio.",
 		"C'è qualcosa che ti osserva da sopra la mia spalla. Io non lo farei arrabbiare.",
@@ -19,23 +20,23 @@ NS:AddTexts("itIT", {
 		"Il mio sangue ha un prezzo. Lo pagherai tu.",
 		"Il dolore è moneta, e tu mi hai appena riempito la borsa.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warlock", "itIT", "base_life", [==[
 	["lvl.09"] = {
 		"Le voci si fanno più chiare. Forse dovrei preoccuparmi.",
 		"Il patto si allarga. Dovrei leggere meglio le clausole.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warlock", "itIT", "base_exploration", [==[
 	["muse.warlock.01"] = {
 		"Tutto ha un prezzo. Il trucco è far pagare qualcun altro.",
 		"Il potere non chiede mai quanto si è disposti a dare. Lo scopre da solo.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warlock", "itIT", "base_classes", [==[
 	["cls.wlk.battle.01"] = {
 		"Inginocchiati, demone. Conosco il tuo vero nome.",
 		"Ho legato creature più grosse di te con meno parole. Giù.",
@@ -1517,4 +1518,4 @@ NS:AddTexts("itIT", {
 		"Per un istante, mentre moriva, ho sentito qualcosa passarmi accanto. Uno spiffero. Mi dirò che era uno spiffero.",
 		"Mentre cadeva, il freddo nell'aria si è fatto più fondo, solo per un istante. Qualcosa dall'altra parte se n'era accorto.",
 	},
-}, "base_classes")
+]==])

@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the night elf only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the night elf only (a rule that asks exactly this race and no class).
+-- One source per pack, context "race:nightelf": built at login only for a character of this race, let go otherwise
+-- (LANG-2). The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_combat", [==[
 	["battle.nelf.01"] = {
 		"Ten thousand years of vigil, and still the world breeds monsters.",
 		"I have watched oaks rise from acorns, and never once watched a war end.",
@@ -255,9 +256,9 @@ NS:AddTexts("enUS", {
 		"Lie still. The Scourge once climbed Mount Hyjal and found the kaldorei waiting, as you did.",
 		"Back to rest. Whatever raised you will find nothing left of you to use.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_spells", [==[
 	["race.nightelf.attack.001"] = {
 		"Swift as the owl!",
 		"For the forest!",
@@ -442,9 +443,9 @@ NS:AddTexts("enUS", {
 		"A little stone that remembers one place and pulls toward it. My people, of all people, understand that.",
 		"Home by way of a stone. Our elders would frown at the shortcut; my feet are grateful for it.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_life", [==[
 	["death.nelf.01"] = {
 		"Elune... now I see your light...",
 		"The moon is close tonight. Closer than it has ever been.",
@@ -461,9 +462,9 @@ NS:AddTexts("enUS", {
 		"stands very still as something new takes root within {g:him|her}, slow and certain as a seedling of Teldrassil.",
 		"lifts {g:his|her} chin, and for a moment the glow in {g:his|her} eyes burns a shade brighter.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_exploration", [==[
 	["muse.nelf.01"] = {
 		"I remember when this land was young. It was more beautiful, and more cruel.",
 		"Centuries pass like seasons, and sometimes I catch myself greeting trees that are no longer there.",
@@ -927,9 +928,9 @@ NS:AddTexts("enUS", {
 		"pauses at the edge of {subzone}, head tilted, sorting its sounds one by one before taking another step.",
 		"eases into {subzone}, measuring it with the long, patient look {g:his|her} people give anything they mean to remember.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_social", [==[
 	["greet.nelf.01"] = {
 		"Ishnu-alah. May Elune light your path.",
 		"Ishnu-alah. The forest saw you coming long before I did.",
@@ -988,17 +989,17 @@ NS:AddTexts("enUS", {
 		"To the forests that still stand, and to those of us who keep them standing!",
 		"Raise your cups to the moon, who drinks with us whether we invite her or not.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_memory", [==[
 	["mem.ret.nightelf.w08.001"] = {
 		"{zone} again. To my people, a return is a short talk with an old friend: what has grown, what has fallen, who is gone.",
 		"Back. I look first at what has grown since, as my people always do. The land keeps its own diary.",
 		"{zone}. Coming back, I notice the small changes first: perhaps a sapling a little taller, a path worn a little deeper. A kaldorei eye is made for slow news.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_relations", [==[
 	["race.nightelf.relation_player.001"] = {
 		"{other}. Friendships used to feel like forests to me. Now I know they are more like seasons, and I mean to enjoy this one.",
 		"There is {other}. I have learned to look at friends carefully; time is shorter for all of us than it used to be.",
@@ -1067,9 +1068,9 @@ NS:AddTexts("enUS", {
 		"{other}. I know that step; a night elf learns footfalls before faces.",
 		"A familiar figure: {other}. My memory is long, and it keeps people more carefully than places.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_context", [==[
 	["race.nightelf.npc_meet.001"] = {
 		"Winged mounts, and a keeper who knows their tempers. My people never tamed the sky; we asked it politely.",
 		"A flight master. I trust the creatures more than the straps, and the keeper most of all.",
@@ -1216,9 +1217,9 @@ NS:AddTexts("enUS", {
 		"You and I? Good. My people fight best unseen; I will try to play fair.",
 		"A friendly bout, then. The loser carries the packs to the next camp.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_world", [==[
 	["race.nightelf.journey.001"] = {
 		"Up, into the wind. The world looks younger from up here, and I know better.",
 		"Rising. Below, forests older than me and forests younger slip away like friends taking leave.",
@@ -1443,9 +1444,9 @@ NS:AddTexts("enUS", {
 		"A safe place, for now. I thank Elune for it quietly, the way one thanks a host who wants no fuss.",
 		"Rest. For a while Elune keeps the watch, and I let her.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:nightelf", "enUS", "base_dialogues", [==[
 	["race.nightelf.npcd_flightmaster_bye.w08.001"] = {
 		"Fly well. The beast is calm with the kaldorei; it must be the quiet you carry.",
 		"Away with you, then. I've never had a mount fuss under a night elf. Whatever it is you do, keep doing it.",
@@ -1535,4 +1536,4 @@ NS:AddTexts("enUS", {
 		"Night elves learn slowly and forget nothing. I'll take that over quick and careless.",
 		"With a night elf I never rush. A lesson soaks in like water into old roots, but then it stays.",
 	},
-}, "base_dialogues")
+]==])

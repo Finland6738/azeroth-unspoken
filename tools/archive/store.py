@@ -598,15 +598,19 @@ _TREE = re.compile(r"^([^/]+)/Texts/(?:General|Classes|Races)/[^/]+\.lua$")
 def _tree_file(path, lang):
     """The start of a new base texts file of a language folder (a class, a race or a category with no file yet)."""
     kind, stem = path.rsplit("/", 2)[1:]
-    return ("-- Base texts in %s, ADR 0063: %s/%s. One call per pack; the rules are in Data/Registry*.lua of the base "
-            "addon.\nlocal NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first\n"
-            % (lang, kind, stem[:-4]))
+    context = packfiles.context_key(path.split("/", 1)[1])
+    what = ("One source per pack, context \"%s\": built at login only for a character of this %s (LANG-2)" % (
+        context, context.split(":")[0])) if context else "One call per pack"
+    return ("-- Base texts in %s, ADR 0063: %s/%s. %s; the rules are in Data/Registry*.lua of the base addon.\n"
+            "local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first\n"
+            % (lang, kind, stem[:-4], what))
 
 
 def _route_tree(con, folder, first, new, files, keys, added, tocs, members):
     """Sends the new ids of a base pack and language to the files the tree of ADR 0063 names (`packfiles.tree_path`):
     the class, the race or the category of each rule; past TEXTS_PER_FILE entries, `<name>_2.lua`. A file that does not
-    hold the pack yet gets a new `AddTexts` call; a file that does not exist yet is made and listed in the .toc."""
+    hold the pack yet gets a new call: `AddTexts` in a general file, a `RegisterContextTexts` source in a class or a race
+    file (LANG-2); a file that does not exist yet is made and listed in the .toc."""
     rules_path = con.execute("SELECT rules_path FROM pack WHERE id = ?", (first.pack_id,)).fetchone()["rules_path"]
     category = re.sub(r"^Registry", "", os.path.splitext(os.path.basename(rules_path))[0])
 
@@ -623,13 +627,18 @@ def _route_tree(con, folder, first, new, files, keys, added, tocs, members):
         k = next((k for k in members if k[0] == path), None)
         if k is None:
             parts = [x for x in keys if x[0] == path]
-            call = '\nNS:AddTexts("%s", {' % first.lang
+            context = packfiles.context_key(path.split("/", 1)[1])
+            if context:
+                call = '\nNS:RegisterContextTexts("%s", "%s", "%s", [==[' % (context, first.lang, first.pack_id)
+                end = "]==])\n"
+            else:
+                call, end = '\nNS:AddTexts("%s", {' % first.lang, '}, "%s")\n' % first.pack_id
             if not parts:
                 tocs.append((before, path))
                 head = _tree_file(path, first.lang)
                 call = (_continued(before) + head if before else head) + call
-            sf = packfiles.SourceFile(path, "texts", call, '}, "%s")\n' % first.pack_id)
-            sf.pack_id, sf.lang = first.pack_id, first.lang
+            sf = packfiles.SourceFile(path, "texts", call, end)
+            sf.pack_id, sf.lang, sf.context = first.pack_id, first.lang, context
             sf.part = max((files[x].part for x in parts), default=-1) + 1
             k = (path, sf.part)
             files[k] = sf
@@ -666,12 +675,14 @@ def export_folders(con, root, out_root=None, canonical=False):
         new = sorted(i for i in ids - held[g] if _db_data(con, first, i) is not None)
         if not new:
             continue
-        if first.role != "texts" or _is_source(first):
-            added[ks[0]] = new
-            continue
-        tree = _TREE.match(first.path)
+        # ADR 0063: a base line of a language folder goes to the file of its class, race or category, whether the first
+        # file of its group is a table (a general file) or a source (a class or a race file, LANG-2)
+        tree = _TREE.match(first.path) if first.role == "texts" else None
         if tree:
             _route_tree(con, tree.group(1), first, new, files, keys, added, tocs, ks)
+            continue
+        if first.role != "texts" or _is_source(first):
+            added[ks[0]] = new
             continue
         for k in ks:
             room = TEXTS_PER_FILE - sum(1 for c in files[k].chunks if c[0] == "entry" and c[1] in ids)

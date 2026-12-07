@@ -7,7 +7,9 @@ continent, ADR 0048). A *texts file* holds one
 return { ... } end)`. C0b (ADR 0049): a regional file may give its entries as a source instead,
 `AU:RegisterRegionalPack(key, { id = ..., name = ... }, [==[ ["id"] = { rule }, ... ]==])` and
 `AU:RegisterRegionalTexts(key, lang, packId, [==[ ["id"] = { variants }, ... ]==])` (the form of the download): the
-entries are read inside the string, which plays the part of the table's braces. Everything else in the file (header
+entries are read inside the string, which plays the part of the table's braces. LANG-2 (ADR 0063): a class or a race
+file of a language folder holds one `NS:RegisterContextTexts(context, lang, packId, [==[ ... ]==])` per pack, a source of
+the same form under a context key ("class:warrior", "race:orc"). Everything else in the file (header
 comments, the pack's name, other calls) is kept verbatim.
 
 A file is read as `prelude` + chunks + `epilogue`. A chunk is a *gap* (blank lines and comments between entries) or an
@@ -60,6 +62,7 @@ class SourceFile:
         self.region = None
         self.area = None          # the area key of a regional rules file (None: built on the whole continent)
         self.lang = None
+        self.context = None       # LANG-2: the context key of a class or race source ("class:warrior")
         self.entries = {}         # id -> Entry (the entries of the chunks)
         self.part = 0             # the order of the table in its file (a file can hold several, see `link`)
         self.span = None          # (start, end) of the table in the source
@@ -260,25 +263,36 @@ def parse_texts(path, src, region=None, lang=None):
 
 
 def parse_text_tables(path, src):
-    """Every `NS:AddTexts` table of a texts file that is not regional, in source order: a class or a race file of a
-    language folder holds one call per pack (ADR 0063). Raises `Unsupported` when there is none."""
+    """Every table of a texts file that is not regional, in source order: the `NS:AddTexts` calls of a general file and,
+    LANG-2 (ADR 0063), the `NS:RegisterContextTexts` sources of a class or a race file (one call per pack). Raises
+    `Unsupported` when there is none."""
     p = _parser(src)
     out = []
-    while p.skip_to("AddTexts"):
-        if p.peek()[1] != "(":
+    while p.i < len(p.tokens):
+        kind, name, _, _ = p.take()
+        if kind != "name" or name not in ("AddTexts", "RegisterContextTexts") or p.peek()[1] != "(":
             continue
         p.take()
         sf = SourceFile(path, "texts", "", "")
-        sf.lang = p.value()
-        p.expect(",")
-        table = p.table()
-        if p.peek()[1] == ",":
-            p.take()
+        if name == "RegisterContextTexts":
+            sf.context = p.value()
+            p.expect(",")
+            sf.lang = p.value()
+            p.expect(",")
             sf.pack_id = p.value()
+            p.expect(",")
+            table = _source_table(p)
+        else:
+            sf.lang = p.value()
+            p.expect(",")
+            table = p.table()
+            if p.peek()[1] == ",":
+                p.take()
+                sf.pack_id = p.value()
         _split(src, table, sf, variants_data)
         out.append(sf)
     if not out:
-        raise Unsupported("no AddTexts call")
+        raise Unsupported("no AddTexts or RegisterContextTexts call")
     return out
 
 
@@ -304,6 +318,15 @@ def _only(v):
     if isinstance(v, list) and len(v) == 1:
         v = v[0]
     return v if isinstance(v, str) else None
+
+
+def context_key(rel):
+    """LANG-2 (ADR 0063): the context key of a class or a race file of a language folder (`rel` inside the folder):
+    Texts/Classes/Warrior.lua -> "class:warrior", Texts/Races/NightElf_2.lua -> "race:nightelf"; None for any other file."""
+    m = re.match(r"Texts/(Classes|Races)/([A-Za-z]+)(?:_\d+)?\.lua$", rel)
+    if not m:
+        return None
+    return "%s:%s" % ("class" if m.group(1) == "Classes" else "race", m.group(2).lower())
 
 
 def tree_path(category, rule):

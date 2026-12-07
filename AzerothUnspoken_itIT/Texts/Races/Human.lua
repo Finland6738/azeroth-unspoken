@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the human only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the human only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:human": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_combat", [==[
 	["battle.human.01"] = {
 		"Per ogni campo bruciato di Elwynn, per ogni casa senza ritorno!",
 		"Per le fattorie, per i mulini, per chi stasera aspetta alla finestra!",
@@ -273,9 +274,9 @@ NS:AddTexts("itIT", {
 		"È così che il regno tiene aperte le sue strade: un umano testardo dopo l'altro.",
 		"Il regno si regge sulla gente che si rifiuta di cadere. Stavolta mi sono {g:rifiutato|rifiutata}.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_spells", [==[
 	["race.human.attack.001"] = {
 		"Per il regno, e per ogni strada che protegge!",
 		"Ecco una lezione che insegnano a Roccavento!",
@@ -474,9 +475,9 @@ NS:AddTexts("itIT", {
 		"Ogni umano si porta in tasca un pezzetto di qualche locanda. Il mio mi chiama verso un letto e una scodella di qualcosa di caldo.",
 		"La pietra del ritorno in mano. Un oste sta per vedere una faccia nota e allungare la mano verso il registro.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_life", [==[
 	["death.human.01"] = {
 		"Avrei voluto rivedere Elwynn... d'estate...",
 		"Il mulino sul fiume... chissà se gira ancora...",
@@ -489,9 +490,9 @@ NS:AddTexts("itIT", {
 		"Un'altra tacca! Una vita umana è breve: tanto vale riempirla.",
 		"Meglio di prima! Niente male per una creatura con settant'anni, più o meno.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_exploration", [==[
 	["muse.human.01"] = {
 		"Ricostruiamo sempre. Muri, case, regni. Prima o poi impareremo a non distruggerli.",
 		"Ogni villaggio ha il suo campanile e la sua vecchia che sa tutto di tutti. Mi mancano entrambi.",
@@ -961,9 +962,9 @@ NS:AddTexts("itIT", {
 		"{subzone}. Mi chiedo com'era quando qui non c'era niente da temere. Gli umani se lo chiedono dappertutto.",
 		"{subzone}. Quasi ogni posto ha una storia che comincia con «prima della guerra». Sto in ascolto.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_social", [==[
 	["greet.human.01"] = {
 		"La Luce sia con te, {og:amico|amica}.",
 		"Che la Luce ti tenga la mano ferma e la tavola piena.",
@@ -1012,17 +1013,17 @@ NS:AddTexts("itIT", {
 		"Alle vite brevi e alle amicizie lunghe! Noi umani dobbiamo bere più in fretta per farci stare tutto.",
 		"Alzate i boccali: al ritorno del re, alla pazienza del reggente, e a chi paga questo giro!",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_memory", [==[
 	["mem.ret.human.w08.001"] = {
 		"{zone}, ancora una volta. Mi sorprendo a notare cosa è cambiato: uno steccato riparato, un tetto crollato. Gli umani tengono il registro di un posto senza volerlo.",
 		"Di ritorno a {zone}. L'occhio va dritto alle piccole cose: chi ha aggiustato cosa, cosa è crollato, chi c'è ancora. Un popolo dalla vita breve tiene i conti stretti.",
 		"Conosco {zone}, e ora mi guardo intorno come in un villaggio lasciato tempo fa: lo stesso pozzo, le stesse facce? Gli umani vogliono sempre sapere chi è rimasto.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_relations", [==[
 	["race.human.relation_player.001"] = {
 		"{other}! Un volto amico, come una finestra accesa su una strada lunga.",
 		"Ecco {other}. Certe persone fanno sembrare qualunque città un villaggio dove conosci tutti.",
@@ -1089,9 +1090,9 @@ NS:AddTexts("itIT", {
 		"{other}, l'alleanza che ho scelto io. I regni fanno alleanze su una pergamena e le rompono sulla successiva. La nostra è tenuta meglio.",
 		"Ecco {other}. Un'alleanza scelta da me. L'Alleanza potrebbe imparare qualcosa da come ci siamo stretti la mano.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_context", [==[
 	["ctx.greet.human"] = {
 		"Salute. Un volto di casa, così lontano da casa.",
 		"Salute! Riconoscerei quell'accento anche nel mercato più rumoroso.",
@@ -1240,9 +1241,9 @@ NS:AddTexts("itIT", {
 		"Mi invita qualcuno della montagna? Allora ci sto, e dopo cercherò di stare al passo con le bevute. Cercherò.",
 		"Volentieri. Con qualcuno della montagna davanti, saprò finalmente cosa vuol dire avere un muro che risponde.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_world", [==[
 	["race.human.journey.001"] = {
 		"Piedi a terra. Gli umani sono fatti per camminare: adesso ne sono {g:convinto|convinta}.",
 		"Giù, finalmente. Il cielo lo lascio agli uccelli e alla gente più coraggiosa.",
@@ -1472,9 +1473,9 @@ NS:AddTexts("itIT", {
 		"rallenta, finalmente, e lascia che il rumore tranquillo degli affari altrui {g:gli|le} si posi intorno.",
 		"fa ruotare le spalle e sbuffa, come un bracciante quando l'ultimo carro è al coperto.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:human", "itIT", "base_dialogues", [==[
 	["race.human.npcd_flightmaster_bye.w08.001"] = {
 		"Goditi il volo. Ti risparmia giorni di cammino, e gli umani non hanno mai giorni da buttare.",
 		"Stringi la sella. Gli umani hanno sempre l'aria di chi conta le ore che ha appena risparmiato.",
@@ -1564,4 +1565,4 @@ NS:AddTexts("itIT", {
 		"Gli umani imparano in fretta; il difficile è non dimenticare. Facciamo in modo che questa resti.",
 		"Imparerai presto, gli umani imparano sempre presto. Il mio compito è fare in modo che tu non lo perda altrettanto presto.",
 	},
-}, "base_dialogues")
+]==])

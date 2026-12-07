@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the warrior only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the warrior only (a rule that asks exactly this class). One source per
+-- pack, context "class:warrior": built at login only for a character of this class, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warrior", "itIT", "base_combat", [==[
 	["battle.warrior.01"] = {
 		"Acciaio e volontà. Non mi serve altro.",
 		"Scudo su, testa giù. Il resto lo fa il braccio.",
@@ -15,16 +16,16 @@ NS:AddTexts("itIT", {
 		"Il dolore mi tiene {g:sveglio|sveglia}. Grazie per il favore.",
 		"Ho ancora fiato. E finché ho fiato, colpisco.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warrior", "itIT", "base_social", [==[
 	["jest.warrior.01"] = {
 		"La mia strategia è semplice: colpisco finché non smette di muoversi.",
 		"Tattica? Ho uno scudo. Quella è la tattica.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:warrior", "itIT", "base_classes", [==[
 	["cls.war.battle.01"] = {
 		"Ho fatto la pace con la morte molto tempo fa. Ora tocca a te.",
 		"La paura l'ho lasciata sul mio primo campo di battaglia. Tu te la sei portata dietro, vedo.",
@@ -12129,4 +12130,4 @@ NS:AddTexts("itIT", {
 		"Per chi mi troverà, un giorno: sono {g:caduto|caduta} discutendo.",
 		"Quando finirà, non sarà in silenzio. Avviso onesto.",
 	},
-}, "base_classes")
+]==])

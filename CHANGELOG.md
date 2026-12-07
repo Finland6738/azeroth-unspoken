@@ -8,6 +8,33 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### LANG-2: only your class and race are built (ADR 0063)
+
+Inside the language folder, the lines of one class or one race are now plain text that is built only for your
+character: your class and race are built at login, the other classes and races are dropped without being built. The regional
+lines of the places you have not visited yet are packed in the background, a few milliseconds per frame, outside combat.
+
+- **Changed:** `Texts/Classes/` and `Texts/Races/` hold one source per pack (`NS:RegisterContextTexts("class:warrior",
+  ...)`) instead of an `AddTexts` table. No line and no id changed: the rules, their texts in the same order, and the
+  picks of the same seed are identical before and after.
+- **Added:** guard 2 of ADR 0063: after the language loads and after a rules folder loads, the sources of the areas not
+  built are cut and encoded by a background job, at most `Packs.BUDGET_MS` (4 ms) a frame, never in combat and never
+  while a change of area runs.
+- **Added:** `/au packs` lists what is built now (the general lines, your class, your race, the region and the area),
+  how many class and race sources were let go, and the background encoding. The validator reports `contextNotBuilt`
+  (a source of your own class or race that was not built) and `contextNotOwn`.
+- **Measured** (lupa, not the client; Italian, an orc warrior, against LANG-1): at today's content, memory at login
+  24.8 → 21.7 MB, after the first area 29.0 → 25.5 MB, highest point of the journey 29.0 → 26.7 MB; at three times
+  today's content 56.0 → 47.4, 66.9 → 56.8 and 66.9 → 60.1 MB. The background encoding costs 0.7 s of CPU over about
+  240 frames after login at today's content (2.3 s over about 770 frames at 3×), at most about 5 ms in a frame.
+  Loading a second language without `/reload` (a later step) keeps 10.6 MB instead of 23.2 MB, since the other classes'
+  and races' texts are never built. Rules, texts and seeded picks are identical.
+- **Fixed (bench):** `Tests/bench_lang_folder.py` read every file twice during the login load, which moved the highest
+  memory it measured there; that figure depends on the phase of the collector (ADR 0063, "Measured after LANG-2").
+- **Tools:** the archive reads and writes the new form, and `cli export` puts a new class or race line inside the source
+  of its pack; the round trip is still an empty diff. `Tests/bench_lang_folder.py` drives the real background job.
+- **Not tried in the game client:** the time of the login and of the background job, and the memory, in the client.
+
 ### LANG-1: one folder per language (ADR 0063)
 
 Each language is now **one folder**, shown in the AddOns list as *Azeroth Unspoken: English* and *Azeroth Unspoken:

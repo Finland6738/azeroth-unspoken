@@ -1,8 +1,9 @@
--- Base texts in English, ADR 0063: the lines of the gnome only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in English, ADR 0063: the lines of the gnome only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:gnome": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_combat", [==[
 	["battle.gnome.01"] = {
 		"Calculating the odds... no, better not to know. Charge!",
 		"Interesting theory: if I run fast enough, it can't hit me. Let's test it!",
@@ -259,9 +260,9 @@ NS:AddTexts("enUS", {
 		"pauses to catch {g:his|her} breath, then pats {g:himself|herself} down with care, like a mechanic counting the bolts after a test run.",
 		"wipes {g:his|her} brow with the back of a sleeve and gives the fallen foe a short, businesslike nod.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_spells", [==[
 	["race.gnome.attack.001"] = {
 		"Applying force at the optimal angle!",
 		"Here's a little something I've been working on!",
@@ -342,9 +343,9 @@ NS:AddTexts("enUS", {
 		"Stone in hand. It's the one gadget in my pocket I'm not tempted to take apart, mostly because it would never work again.",
 		"The stone warms and tugs. I have no idea how it works, which for a gnome is the most irritating kind of magic there is.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_life", [==[
 	["death.gnome.01"] = {
 		"Note to self... recheck the math...",
 		"Design flaw... in the designer...",
@@ -357,9 +358,9 @@ NS:AddTexts("enUS", {
 		"A little stronger. Gnomeregan will need every gnome at their best when the time comes to take it back.",
 		"Better than before. When my people go home to Gnomeregan, I mean to be worth bringing.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_exploration", [==[
 	["muse.gnome.01"] = {
 		"I have a theory about everything. Sadly, none about life.",
 		"If I could take homesickness apart, I bet I'd find one bent cog inside.",
@@ -798,9 +799,9 @@ NS:AddTexts("enUS", {
 		"{subzone}. Someone remind me to measure this properly later.",
 		"{subzone}, is it? I'll want a proper look at how this place is put together before I go.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_social", [==[
 	["greet.gnome.01"] = {
 		"Hello hello! Seen a three-quarter cogged screw, by chance? No? Pity.",
 		"Hi there! Don't touch that gadget. No, not that one either.",
@@ -854,17 +855,17 @@ NS:AddTexts("enUS", {
 		"To Gnomeregan! May we see its halls again, cleaned up and humming!",
 		"Raise your mugs! To clever hands, quick feet, and the day we go home.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_memory", [==[
 	["mem.ret.gnome.w09.001"] = {
 		"{zone} again. I check my old notes against what I see: a fence moved, a path widened. A gnome likes a place that keeps its figures up to date.",
 		"Back in {zone}. Familiar ground is just a solved problem I get to enjoy a second time.",
 		"I know {zone}. A known place is like a well-oiled hinge: no squeak and, with luck, no surprises.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_relations", [==[
 	["race.gnome.relation_player.001"] = {
 		"{other}. Someone I'd hand the wrench to while my fingers are inside the machine.",
 		"There's {other}. In my trade we'd call that a load-bearing part: take it away and everything sags.",
@@ -934,9 +935,9 @@ NS:AddTexts("enUS", {
 		"{other}. Small creatures learn early when to freeze. My knees have decided it's now.",
 		"There's {other}. I'm calculating exits. There are two, and both are behind me.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_context", [==[
 	["race.gnome.npc_meet.001"] = {
 		"A teacher! Splendid. I've a list of forty questions, and I'll try to keep it to twenty.",
 		"Lessons. My favorite thing, right after taking things apart.",
@@ -1077,9 +1078,9 @@ NS:AddTexts("enUS", {
 		"A new task! Problem received, parameters noted, solution pending. Lovely.",
 		"Another job. Every errand I finish is one step closer to the day we take the city back. That's how I count them, anyway.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_world", [==[
 	["race.gnome.journey.001"] = {
 		"Lift-off! I'd love to see the wing mechanics up close. From a safe distance. Which this is not.",
 		"Altitude rising. Heart rate also rising. Both within acceptable limits, I hope.",
@@ -1302,9 +1303,9 @@ NS:AddTexts("enUS", {
 		"Resting in borrowed rooms is a gnomish specialty by now. Unpack the essentials, claim the warmest spot, and the place is home enough for the hour.",
 		"An inn, a bed, a door that shuts. Simple things. The exile taught us not to call them small.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("enUS", {
+NS:RegisterContextTexts("race:gnome", "enUS", "base_dialogues", [==[
 	["race.gnome.npcd_flightmaster_bye.w09.001"] = {
 		"Strap in twice; you're so light a gust could carry you off. There. Off you go.",
 		"Hold the pommel, not the feathers. The last gnome I sent up spent the whole trip studying the wing joints.",
@@ -1394,4 +1395,4 @@ NS:AddTexts("enUS", {
 		"A gnome. You'll grasp the idea before I've finished explaining it; the hard part will be the practice.",
 		"Small stature, quick mind, and a head full of questions. Good; ask them all, but ask them between drills.",
 	},
-}, "base_dialogues")
+]==])

@@ -5,7 +5,10 @@ Usage: python -I -X utf8 Tests/bench_lang_folder.py [--scales 1,3,5] [--lang itI
                                                    [--keep 32768] [--work DIR] [--json FILE]
 
 Since LANG-1 the repository has the one-folder layout, so only `one` can be built from it; ADR 0063 compared the two
-at commit c0c0131 (run the script from there to build `today`).
+at commit c0c0131 (run the script from there to build `today`). Since LANG-2 the class and race files of the language
+folder are sources (only the character's are built) and guard 2 of ADR 0063 is in Core/Packs.lua: the script drives
+the real background encoding (Packs.encode) one frame at a time after the login and after every change, outside the
+change, and reports its CPU time and frames; the policies compact and protect are then only for older commits.
 
 The script builds throwaway copies of the folders of the download in --work (outside the addon tree; the scratch
 folder of the system by default), at each content scale, in two layouts:
@@ -257,6 +260,10 @@ local noop = function() end
 STUB = setmetatable({
 	RegisterPack = function(self, p) table.insert(PACKS, p) end,
 	AddTexts = function(self, lang, map) table.insert(TEXTS, map) end,
+	-- LANG-2: a class or race file of a language folder gives its entries as a source
+	RegisterContextTexts = function(self, ctx, lang, pack, src)
+		table.insert(TEXTS, assert(loadstring("return {" .. src .. "}"))())
+	end,
 }, { __index = function() return noop end })
 local function Plain(v)
 	if type(v) == "string" then return { v } end
@@ -361,11 +368,14 @@ function RUN_FOLDER(dir, name)
 	for _, f in ipairs(files) do
 		local t0 = clock()
 		local s = ReadFile(dir .. "/" .. f)
+		local bytes = #s
 		local chunk = assert(loadstring(s, "@" .. name .. "/" .. f))
 		s = nil
 		chunk(name, ns)
-		table.insert(FILE_LOG, { folder = name, file = f, ms = clock() - t0, bytes = 0 })
-		FILE_LOG[#FILE_LOG].bytes = #ReadFile(dir .. "/" .. f)
+		chunk = nil
+		-- the bytes of the string read (LANG-2: reading the file again to count them put a copy of every file into the
+		-- garbage of the load, which moved the highest memory measured during it)
+		table.insert(FILE_LOG, { folder = name, file = f, ms = clock() - t0, bytes = bytes })
 	end
 end
 BENCH = { place = nil, policy = "none" }
@@ -430,6 +440,22 @@ function BENCH_COMPACT()
 	BENCH.compactMs = BENCH.compactMs + ms
 	return ms
 end
+-- LANG-2, guard 2 of ADR 0063: the background encoding of the idle sources, one Packs:Step per frame while it may run
+-- (the login is over, no change running); none before LANG-2. Returns its frames (CPU ms each)
+BENCH.encodeMs, BENCH.encodeFrames, BENCH.encodeMax = 0, 0, 0
+function BENCH_ENCODE()
+	local Packs = AzerothUnspoken.Packs
+	local frames = {}
+	while Packs.encode and Packs.settled and not Packs.job do
+		local t0 = clock()
+		Packs:Step()
+		local ms = clock() - t0
+		frames[#frames + 1] = ms
+		BENCH.encodeMs, BENCH.encodeFrames = BENCH.encodeMs + ms, BENCH.encodeFrames + 1
+		if ms > BENCH.encodeMax then BENCH.encodeMax = ms end
+	end
+	return frames
+end
 -- the highest memory while fn runs, the collector running as usual: sampled every 1,000 VM instructions (what the C
 -- code of the parser allocates is seen at the next instruction)
 function BENCH_PEAK(fn, ...)
@@ -478,6 +504,8 @@ function BENCH_CHANGE(region, area, peak)
 		table.insert(frames, clock() - t0)
 		table.insert(loads, #LOAD_CALLS - n0)
 	end
+	-- guard 2: the encoding the change asked for (a rules folder loaded) runs in the frames after it
+	BENCH_ENCODE()
 	if peak then
 		debug.sethook()
 		coroutine.create = create
@@ -552,10 +580,22 @@ def measure(dest, lang, own, policy, keep_kb, budget):
     regional_bytes = sum(f["bytes"] for f in lang_files if regional_file(f["file"]))
     regional_ms = sum(f["ms"] for f in lang_files if regional_file(f["file"]))
     G.ENTER_GAME(True, False)   # no place yet: nothing regional is built
+    login_before_kb = B.memory_kb(lua)
     compact_login_ms = 0.0
     if policy != "none":
         compact_login_ms = lua.eval("function() return BENCH_COMPACT() end")()
+    # LANG-2: the background encoding after the login, over frames (none before LANG-2)
+    enc = list(lua.eval("function() return BENCH_ENCODE() end")().values())
+    encode_login_ms, encode_login_frames = sum(enc), len(enc)
     login_kb = B.memory_kb(lua)
+    # LANG-2: the class and race contexts after the login, before the switch of language at the end
+    contexts = lua.eval("""function()
+        local P, out = AzerothUnspoken.Packs, {}
+        for _, k in ipairs(P.BuiltContexts and P:BuiltContexts() or {}) do out[#out + 1] = k end
+        local n, bytes = 0, 0
+        if P.ReleasedContexts then n, bytes = P:ReleasedContexts() end
+        return table.concat(out, ","), n, bytes
+    end""")()
     kept0, idle0 = lua.eval("function() return AzerothUnspoken.Packs:SourceBytes() end")()
     text_lang = lua.eval("function() return AzerothUnspoken.Packs.textLang end")()
 
@@ -583,12 +623,17 @@ def measure(dest, lang, own, policy, keep_kb, budget):
     switch_ms, switch_before, switch_after, switch_dropped, orphans = lua.eval(
         "function(l) return BENCH_SWITCH(l) end")(other)
     compact_ms = lua.eval("function() return BENCH.compactMs end")()
+    encode_ms, encode_frames, encode_max = lua.eval(
+        "function() return BENCH.encodeMs, BENCH.encodeFrames, BENCH.encodeMax end")()
     load_calls = [dict(x)["name"] for x in G.LOAD_CALLS.values()]
     return {"policy": policy, "text_lang": text_lang, "base_load_ms": base_ms, "base_kb": base_kb,
             "lang_load_ms": lang_ms, "lang_bytes": lang_bytes, "lang_regional_bytes": regional_bytes,
             "lang_regional_ms": regional_ms, "login_peak_kb": login_peak_kb, "login_kb": login_kb,
             "login_sources_kb": kept0 / 1024, "login_idle_kb": idle0 / 1024, "compact_login_ms": compact_login_ms,
-            "compact_ms": compact_ms, "rows": rows, "defects": sorted(defects), "first_defect": first_defect,
+            "compact_ms": compact_ms, "login_before_encode_kb": login_before_kb, "encode_login_ms": encode_login_ms,
+            "encode_login_frames": encode_login_frames, "encode_ms": encode_ms, "encode_frames": encode_frames,
+            "encode_max_ms": encode_max, "contexts_built": contexts[0], "contexts_released": contexts[1],
+            "contexts_released_kb": contexts[2] / 1024, "rows": rows, "defects": sorted(defects), "first_defect": first_defect,
             "errors": errors, "load_calls": load_calls, "switch_to": other, "switch_ms": switch_ms,
             "switch_kb": switch_after - switch_before, "switch_orphans": orphans,
             "switch_dropped_kb": switch_dropped - switch_before,
@@ -619,6 +664,9 @@ def summarize(r):
         "load_frame_max_ms": max((f for _, f in loading), default=0),
         "defects": len(r["defects"]), "first_defect": r["first_defect"],
         "compact_login_ms": r["compact_login_ms"], "compact_ms": r["compact_ms"], "errors": len(r["errors"]),
+        "login_before_encode_mb": mb(r["login_before_encode_kb"]), "encode_login_ms": r["encode_login_ms"],
+        "encode_login_frames": r["encode_login_frames"], "encode_ms": r["encode_ms"], "encode_frames": r["encode_frames"],
+        "encode_max_ms": r["encode_max_ms"],
         "switch_ms": r["switch_ms"], "switch_mb": mb(r["switch_kb"]), "switch_dropped_mb": mb(r["switch_dropped_kb"]),
         "switch_orphans": r["switch_orphans"],
     }
@@ -664,6 +712,14 @@ def main(argv):
                 print(f"  login: {s['login_mb']:.1f} MB (peak during the load {s['login_peak_mb']:.1f} MB); sources "
                       f"kept {s['login_sources_mb']:.1f} MB, idle {s['login_idle_mb']:.1f} MB"
                       + (f"; compaction at login {s['compact_login_ms']:.0f} ms CPU" if policy != "none" else ""))
+                if s["encode_frames"]:
+                    print(f"  guard 2: login {s['login_before_encode_mb']:.1f} MB before the background encoding, "
+                          f"{s['encode_login_ms']:.0f} ms CPU over {s['encode_login_frames']} frames after login; in all "
+                          f"{s['encode_ms']:.0f} ms over {s['encode_frames']} frames, at most {s['encode_max_ms']:.1f} ms "
+                          f"in one")
+                if r["contexts_built"]:
+                    print(f"  contexts built: {r['contexts_built']}; let go after login: {r['contexts_released']} "
+                          f"sources, {r['contexts_released_kb'] / 1024:.1f} MB")
                 print(f"  first area (durotar): {s['first_area_mb']:.1f} MB (peak +{s['first_area_peak_mb']:.1f} MB); "
                       f"frames that load folders {s['first_area_load_frames_ms']} ms; idle sources after it "
                       f"{s['first_area_idle_mb']:.1f} MB")

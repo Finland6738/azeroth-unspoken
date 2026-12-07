@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the rogue only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the rogue only (a rule that asks exactly this class). One source per
+-- pack, context "class:rogue": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:rogue", "itIT", "base_combat", [==[
 	["battle.rogue.01"] = {
 		"Non guardare me. Guarda dietro di te. Ah, troppo tardi.",
 		"Scusa, ti è caduto qualcosa. Ah no, era la guardia.",
@@ -11,23 +12,23 @@ NS:AddTexts("itIT", {
 		"Le ombre sono mie amiche. A te, invece, non hanno mai voluto bene.",
 		"Non mi hai sentito arrivare. Non mi sentirai andare via.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:rogue", "itIT", "base_spells", [==[
 	["atk.phys.03"] = {
 		"Mi era scivolata la mano. Tra le tue costole.",
 		"Ops. Credevo fosse la tasca.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:rogue", "itIT", "base_social", [==[
 	["jest.rogue.01"] = {
 		"Quella borsa? Era già aperta quando l'ho trovata. Nella tua tasca.",
 		"Io non rubo. Riorganizzo la proprietà altrui.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:rogue", "itIT", "base_classes", [==[
 	["cls.rog.battle.01"] = {
 		"Non è niente di personale. Di solito.",
 		"Qualcuno mi ha pagato per questo. Tu no, purtroppo per te.",
@@ -7260,4 +7261,4 @@ NS:AddTexts("itIT", {
 		"Gli addestratori hanno un sorriso tutto loro per i principianti che provano a camminare piano. Ultimamente l'ho visto spesso.",
 		"I miei addestratori continuano a dirmi che migliorerò. Lo dicono con grande gentilezza, ed è così che capisco quanto ho ancora da fare.",
 	},
-}, "base_classes")
+]==])

@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the gnome only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the gnome only (a rule that asks exactly this race and no class). One
+-- source per pack, context "race:gnome": built at login only for a character of this race, let go otherwise (LANG-2).
+-- The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_combat", [==[
 	["battle.gnome.01"] = {
 		"Calcolo le probabilità... no, meglio non saperle. All'attacco!",
 		"Teoria interessante: se corro abbastanza veloce, non mi prende. Verifichiamo!",
@@ -259,9 +260,9 @@ NS:AddTexts("itIT", {
 		"si ferma a riprendere fiato, poi si tasta da capo a piedi con cura, come un meccanico che conta i bulloni dopo un collaudo.",
 		"si asciuga la fronte col dorso della manica e rivolge al nemico caduto un breve cenno, da professionista.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_spells", [==[
 	["race.gnome.attack.001"] = {
 		"Forza applicata con l'angolo ottimale!",
 		"Ecco una cosetta su cui stavo lavorando!",
@@ -342,9 +343,9 @@ NS:AddTexts("itIT", {
 		"Pietra in mano. È l'unico aggeggio che ho in tasca che non mi viene voglia di smontare, soprattutto perché poi non funzionerebbe più.",
 		"La pietra si scalda e tira. Non ho idea di come funzioni, e per uno gnomo è il genere di magia più irritante che esista.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_life", [==[
 	["death.gnome.01"] = {
 		"Nota per me {g:stesso|stessa}... rivedere i calcoli...",
 		"Difetto di progettazione... nel progettista...",
@@ -357,9 +358,9 @@ NS:AddTexts("itIT", {
 		"Un po' più forte. Gnomeregan avrà bisogno di ogni gnomo al meglio, quando verrà il momento di riprenderla.",
 		"Meglio di prima. Quando il mio popolo tornerà a Gnomeregan, voglio essere qualcuno che valga la pena di portarsi dietro.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_exploration", [==[
 	["muse.gnome.01"] = {
 		"Ho una teoria su tutto. Purtroppo, nessuna sulla vita.",
 		"Se potessi smontare la nostalgia, scommetto che dentro ci troverei un ingranaggio storto.",
@@ -798,9 +799,9 @@ NS:AddTexts("itIT", {
 		"{subzone}. Qualcuno mi ricordi di misurarlo per bene più tardi.",
 		"{subzone}, eh? Prima di andarmene voglio dare un'occhiata seria a come è fatto questo posto.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_social", [==[
 	["greet.gnome.01"] = {
 		"Salve salve! Hai per caso visto una vite dentata da tre quarti? No? Peccato.",
 		"Ciao! Non toccare quel congegno. No, nemmeno quello.",
@@ -854,17 +855,17 @@ NS:AddTexts("itIT", {
 		"A Gnomeregan! Che possiamo rivederne le sale, ripulite e ronzanti!",
 		"Alzate i boccali! Alle mani ingegnose, ai piedi veloci, e al giorno in cui torneremo a casa.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_memory", [==[
 	["mem.ret.gnome.w09.001"] = {
 		"{zone}, ancora. Confronto i vecchi appunti con quello che vedo: uno steccato spostato, un sentiero allargato. A uno gnomo piace un posto che tiene aggiornati i suoi numeri.",
 		"Rieccomi a {zone}. Un terreno conosciuto è solo un problema risolto che posso godermi una seconda volta.",
 		"Conosco {zone}. Un posto noto è come un cardine ben oliato: niente cigolii e, con un po' di fortuna, niente sorprese.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_relations", [==[
 	["race.gnome.relation_player.001"] = {
 		"{other}. Una persona a cui passerei la chiave inglese mentre ho le dita dentro il macchinario.",
 		"Ecco {other}. Nel mio mestiere si direbbe un pezzo portante: se lo togli, cede tutto.",
@@ -934,9 +935,9 @@ NS:AddTexts("itIT", {
 		"{other}. Le creature piccole imparano presto quando restare immobili. Le mie ginocchia hanno deciso che è adesso.",
 		"Ecco {other}. Sto calcolando le uscite. Sono due, e tutte e due dietro di me.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_context", [==[
 	["race.gnome.npc_meet.001"] = {
 		"Qualcuno che insegna! Splendido. Ho una lista di quaranta domande e cercherò di fermarmi a venti.",
 		"Lezioni. La mia cosa preferita, subito dopo smontare le cose.",
@@ -1077,9 +1078,9 @@ NS:AddTexts("itIT", {
 		"Un nuovo incarico! Problema ricevuto, parametri annotati, soluzione in arrivo. Che bello.",
 		"Un altro lavoro. Ogni commissione portata a termine è un passo in più verso il giorno in cui ci riprenderemo la città. Almeno, io le conto così.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_world", [==[
 	["race.gnome.journey.001"] = {
 		"Decollo! Mi piacerebbe vedere da vicino la meccanica delle ali. Da una distanza di sicurezza. Che non è questa.",
 		"Quota in aumento. Battito cardiaco anche. Entrambi entro limiti accettabili, spero.",
@@ -1302,9 +1303,9 @@ NS:AddTexts("itIT", {
 		"Riposare in stanze prese in prestito è ormai una specialità gnomesca. Si tira fuori l'essenziale, si prende il posto più caldo, e per un'ora è casa abbastanza.",
 		"Una locanda, un letto, una porta che si chiude. Cose semplici. L'esilio ci ha insegnato a non chiamarle piccole.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:gnome", "itIT", "base_dialogues", [==[
 	["race.gnome.npcd_flightmaster_bye.w09.001"] = {
 		"Allaccia le cinghie due volte: con quel peso piuma basta una folata a portarti via. Ecco. Si parte.",
 		"Tieniti al pomo, non alle piume. L'ultimo gnomo che ho mandato su ha passato tutto il viaggio a studiare le giunture delle ali.",
@@ -1394,4 +1395,4 @@ NS:AddTexts("itIT", {
 		"{g:Uno gnomo|Una gnoma}. Capirai l'idea prima che io abbia finito di spiegarla: il difficile sarà la pratica.",
 		"Statura piccola, mente svelta e una testa piena di domande. Bene: falle tutte, ma tra un esercizio e l'altro.",
 	},
-}, "base_dialogues")
+]==])

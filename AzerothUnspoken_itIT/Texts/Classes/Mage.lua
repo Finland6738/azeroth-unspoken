@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the mage only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the mage only (a rule that asks exactly this class). One source per
+-- pack, context "class:mage": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:mage", "itIT", "base_combat", [==[
 	["battle.mage.01"] = {
 		"Ho studiato trent'anni per questo momento. Cerca di renderlo interessante.",
 		"Dammi un attimo per ricordare la formula. Scherzo. Forse.",
@@ -11,34 +12,34 @@ NS:AddTexts("itIT", {
 		"Le linee del potere si tendono come corde d'arpa. Ascolta la mia canzone.",
 		"L'aria sa di temporale e di pergamena. Occhio a cosa respiri.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:mage", "itIT", "base_spells", [==[
 	["buff.mage.01"] = { "Un po' di intelletto in più. Non dirò a nessuno che ne avevi bisogno." },
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:mage", "itIT", "base_life", [==[
 	["lvl.11"] = {
 		"Una nuova formula! E quasi senza sopracciglia bruciate.",
 		"Formula nuova imparata. Il libro è sopravvissuto, il tavolo no.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:mage", "itIT", "base_exploration", [==[
 	["muse.mage.01"] = {
 		"La magia è come il vino: un po' illumina, troppa ti brucia la casa.",
 		"Anni a studiare l'arcano, e ancora non so ripiegare una mappa come si deve.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:mage", "itIT", "base_social", [==[
 	["jest.mage.01"] = {
 		"No, non faccio altra acqua. Sì, anche se me lo chiedi gentilmente.",
 		"Il prossimo che mi chiede pane evocato diventa una pecora.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 	["cls.mag.battle.01"] = {
 		"Davvero? Non sprecherò neppure una formula difficile.",
 		"Non è nemmeno un esercizio da apprendista. Facciamo in fretta.",
@@ -1447,4 +1448,4 @@ NS:AddTexts("itIT", {
 		"Conosco una parola che trasforma un corpo in cenere. Sto decidendo se te la sei guadagnata.",
 		"C'è un incantesimo che tengo per le grandi occasioni. Non diventarlo tu.",
 	},
-}, "base_classes")
+]==])

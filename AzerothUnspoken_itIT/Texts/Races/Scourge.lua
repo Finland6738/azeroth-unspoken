@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the undead only (a rule that asks exactly this race and no
--- class). One call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the undead (Scourge) only (a rule that asks exactly this race and no
+-- class). One source per pack, context "race:scourge": built at login only for a character of this race, let go
+-- otherwise (LANG-2). The rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_combat", [==[
 	["battle.undead.03"] = {
 		"Schiavo del Re dei Lich... io ho spezzato le mie catene. Tu brucerai nelle tue.",
 		"Senti ancora la sua voce nel cranio? Io no. È questa la differenza tra noi.",
@@ -262,9 +263,9 @@ NS:AddTexts("itIT", {
 		"La tomba ti manda i suoi saluti. Ti sta aspettando.",
 		"Vai pure. Saluta il buio da parte mia: ci conosciamo da tempo.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_spells", [==[
 	["race.scourge.attack.001"] = {
 		"Senti il freddo che mi porto dentro!",
 		"Un regalo dalla tomba, per te!",
@@ -443,9 +444,9 @@ NS:AddTexts("itIT", {
 		"Una pietra che mi riporta a casa. Una volta anche la morte mi ha preso per mano: questa stretta è la più gentile delle due.",
 		"Una stretta alla pietra e le leghe svaniscono. Per chi una volta è uscito da una tomba, non è certo il viaggio più strano.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_life", [==[
 	["death.scourge.01"] = {
 		"Di nuovo? Che noia.",
 		"Morire da morti. Una seccatura due volte.",
@@ -463,9 +464,9 @@ NS:AddTexts("itIT", {
 		"Guarda un po': migliorare, alla mia età, nelle mie condizioni.",
 		"Miglioro! Non male per un cadavere. Gli speziali vorranno degli appunti.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_exploration", [==[
 	["muse.scourge.01"] = {
 		"Non sento più il freddo. Mi manca, a volte. Era una prova di essere vivi.",
 		"Ho provato a ricordare il sapore del pane. Ricordo solo che mi piaceva.",
@@ -959,9 +960,9 @@ NS:AddTexts("itIT", {
 		"{subzone}. La terra qui tiene i suoi morti come al solito, in silenzio. Passando faccio loro un cenno. Cortesia professionale.",
 		"{subzone}. Sotto i miei piedi c'è chi è rimasto al suo posto. Un po' lo invidio, e un po' di più lo compatisco.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_social", [==[
 	["greet.scourge.01"] = {
 		"Vivo? Che fortuna. Goditela finché dura.",
 		"Non fissarmi la mascella. Ci tengo ancora.",
@@ -1017,17 +1018,17 @@ NS:AddTexts("itIT", {
 		"Alla Dama Oscura, che ci ha restituito la testa! E a chi ce la ricuce dopo.",
 		"Ai vivi di questa tavola: bevete anche per me, io il sapore non lo sento. Mi godrò lo spettacolo.",
 	},
-}, "base_social")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_memory", [==[
 	["mem.ret.scourge.w09.001"] = {
 		"Mi ricordo di {zone}, e mi fa più piacere del dovuto. La mia memoria ha perso tanto, una volta, che ogni posto che trattiene mi sembra una piccola vittoria.",
 		"Sono già {g:stato|stata} a {zone}, e me lo ricordo bene. Dopo tutto il passato che la tomba si è presa, ogni nuovo ricordo che riesco a tenere è mio due volte.",
 		"{zone}. Conosco questo terreno. Noi Reietti collezioniamo i ricordi con cura: la prima raccolta è andata quasi tutta persa.",
 	},
-}, "base_memory")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_relations", [==[
 	["race.scourge.relation_player.001"] = {
 		"{other}. Una delle poche persone che non hanno mai fatto un passo indietro quando mi avvicinavo.",
 		"Ecco {other}. Mi guarda e vede una persona. Questo non lo dimentico.",
@@ -1097,9 +1098,9 @@ NS:AddTexts("itIT", {
 		"{other}. La paura senza battito è una cosa strana: niente corsa, niente sudore, solo un freddo che si fa più acuto. Resto immobile.",
 		"Ecco {other}. Una parte di me vorrebbe sparire tra la folla. Vecchia abitudine dei Reietti: prima nascondersi, poi fare domande.",
 	},
-}, "base_relations")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_context", [==[
 	["race.scourge.npc_meet.001"] = {
 		"{other} mi chiede se mangerò. Una domanda gentile, e coraggiosa. Rispondo di no, per risparmiare entrambi.",
 		"Una stanza? La prendo. Non dormo, ma rimuginare è più comodo con una porta da chiudere.",
@@ -1241,9 +1242,9 @@ NS:AddTexts("itIT", {
 		"Un altro incarico preso. La mia volontà, la mia scelta, la mia commissione. Dopo il Flagello, perfino le faccende sanno di libertà.",
 		"Un lavoro accettato. Dopo, tendo l'orecchio per sentire se un'altra voce ha detto sì al posto mio. Silenzio. Bene.",
 	},
-}, "base_context")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_world", [==[
 	["race.scourge.journey.001"] = {
 		"Su e via. Il vento mi passa attraverso, così si risparmia la fatica di girarmi intorno.",
 		"In volo. Se cado, almeno non sarà la prima volta che muoio.",
@@ -1476,9 +1477,9 @@ NS:AddTexts("itIT", {
 		"trova un angolo in disparte, tira su il cappuccio e si sistema in un'immobilità paziente, senza respiro.",
 		"si cala su una panca e posa entrambe le mani piatte sul tavolo, come per ancorare un corpo che ha dimenticato come si fa a stancarsi.",
 	},
-}, "base_world")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("race:scourge", "itIT", "base_dialogues", [==[
 	["race.scourge.npcd_flightmaster_bye.w09.001"] = {
 		"Tieniti forte. Almeno il freddo lassù non ti darà fastidio: i vivi arrivano che battono i denti.",
 		"Si parte. E tieni ben stretta quella mascella: in quota tira aria.",
@@ -1568,4 +1569,4 @@ NS:AddTexts("itIT", {
 		"Bene: non ti stanchi e non batti ciglio per un livido. Possiamo andare avanti più a lungo di quanto oserei con i vivi.",
 		"Dicono che ora la volontà dei Reietti sia di nuovo loro. Bene: è la prima cosa che serve a un maestro.",
 	},
-}, "base_dialogues")
+]==])

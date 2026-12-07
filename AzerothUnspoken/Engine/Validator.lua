@@ -1816,6 +1816,12 @@ function Validator:Run(opts)
 		for _, p in ipairs(NS.Packs:CheckKeys()) do
 			Add(p.level, p.code, nil, p.key, nil, p.msg)
 		end
+		-- ADR 0063 (LANG-2): the class and race sources of the language folders. The texts of the other classes and races
+		-- are never built in the client, and their rules are not registered (ADR 0053), so nothing here misses them; what
+		-- is checked is that the character's own were built (offline every context is built and validated)
+		for _, p in ipairs(NS.Packs:CheckContexts()) do
+			Add(p.level, p.code, nil, p.key, nil, p.msg)
+		end
 	end
 
 	-- Story Arcs (S9): definizioni, passi, scelte, testi per lingua e battute degli eventi arc_*

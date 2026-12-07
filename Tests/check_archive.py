@@ -113,6 +113,10 @@ function()
   function NS:RegisterArcs(t) table.insert(cap.arcs, t) end
   function NS:RegisterDialogues(t) table.insert(cap.dialogues, t) end
   function NS:AddTexts(lang, map, pack) table.insert(cap.texts, { lang = lang, map = map, pack = pack }) end
+  -- LANG-2 (ADR 0063): a class or a race file gives its entries as a source, read here as the game builds it
+  function NS:RegisterContextTexts(ctx, lang, pack, src)
+    table.insert(cap.texts, { lang = lang, map = assert(loadstring("return {" .. src .. "}"))(), pack = pack })
+  end
   function NS:AddArcTexts(lang, map, pack) table.insert(cap.arcTexts, { lang = lang, map = map, pack = pack }) end
   return cap, NS
 end
@@ -769,8 +773,12 @@ def language_tree():
             check('["tree.war.01"]' in warrior and '["tree.warorc.01"]' in warrior,
                   "%s: the lines of one class go to its file, with or without a race" % lang)
             orc = read("Texts/Races/Orc.lua")
-            check('["tree.orc.01"]' in orc and orc.count('}, "base_soul")') == 1,
-                  "%s: a race line goes to the file of its race, in a new call for a pack the file did not hold" % lang)
+            # LANG-2: a class or a race file holds sources, one per pack
+            call = 'NS:RegisterContextTexts("race:orc", "%s", "base_soul", [==[' % lang
+            check('["tree.orc.01"]' in orc and orc.count(call) == 1 and "AddTexts" not in orc,
+                  "%s: a race line goes to the file of its race, in a new source for a pack the file did not hold" % lang)
+            check(warrior.count('NS:RegisterContextTexts("class:warrior", "%s", "base_combat", [==[' % lang) == 1
+                  and "AddTexts" not in warrior, "%s: a new class line goes inside the source of its pack" % lang)
             both = read("Texts/General/Classes.lua")
             check('["tree.two.01"]' in both and '}, "base_classes")' in both,
                   "%s: a list of classes goes to the file of its category" % lang)

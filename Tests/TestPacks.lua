@@ -794,6 +794,234 @@ T.run("ADR 0063: a language folder of an earlier version: a clear notice, never 
 	T.eq(#Packs:OldFolders(), 0, "the folders of today are not old")
 end)
 
+---------------------------------------------------------------------------
+-- ADR 0063 (LANG-2): class and race sources built on demand, guard 2 (the idle sources encoded in the background)
+---------------------------------------------------------------------------
+local CLASSES = { "druid", "hunter", "mage", "paladin", "priest", "rogue", "shaman", "warlock", "warrior" }
+local RACES = { "dwarf", "gnome", "human", "nightelf", "orc", "scourge", "tauren", "troll" }
+
+T.run("LANG-2: without a character (a development install) every class and race is built, then its source let go", function()
+	T.eq(Engine.own, nil, "every line of every class and race in this runtime")
+	local keys = {}
+	for _, c in ipairs(CLASSES) do table.insert(keys, "class:" .. c) end
+	for _, r in ipairs(RACES) do table.insert(keys, "race:" .. r) end
+	table.sort(keys)
+	T.eq(table.concat(Packs:BuiltContexts("en"), ","), table.concat(keys, ","), "the nine classes and eight races, in English")
+	T.eq(#Packs:BuiltContexts("it"), 0, "nothing in Italian: its folder is not loaded")
+	for _, key in ipairs(keys) do
+		local c = Packs.contexts[key]
+		local n, gone = 0, 0
+		for _, t in ipairs(c.texts.en) do
+			n = n + 1
+			if t.built and t.src.released and t.src.bytes == 0 then gone = gone + 1 end
+		end
+		T.ok(n > 0 and gone == n and c.built.en == n, key .. ": every source built once and let go")
+	end
+	-- the lines of a class are in the engine, with their texts
+	T.ok(Engine.byId["battle.warrior.01"] and #Engine.byId["battle.warrior.01"].text.en >= 1, "a warrior line has its texts")
+	T.ok(Engine.byId["battle.nelf.01"] and #Engine.byId["battle.nelf.01"].text.en >= 1, "a night elf line has its texts")
+	T.eq(#Packs:CheckContexts(), 0, "the validator finds nothing wrong with the contexts")
+	T.eq(next(Engine.pendingTexts), nil, "no text waits for a rule")
+end)
+
+T.run("LANG-2: only the character's class and race are built; the others are let go at the end of the login", function()
+	Travel("Durotar")
+	local contexts, settled, own, ownRead = Packs.contexts, Packs.settled, Engine.own, Engine.ownRead
+	local skipped, stats = Engine.skipped, { rules = Engine.ownStats.rules, texts = Engine.ownStats.texts }
+	-- an orc warrior, as the client reads it before its rules are registered (ADR 0053): the mage line is not registered
+	Engine.own, Engine.ownRead, Engine.skipped = { class = "warrior", race = "orc" }, true, {}
+	Engine.ownStats.rules, Engine.ownStats.texts = 0, 0
+	NS:RegisterPack({ id = "t_ctx", languages = { "enUS" }, registry = {
+		["t.ctx.war"] = { event = "muse", speaker = "inner", styles = { "intimate" }, conditions = { class = "WARRIOR" } },
+		["t.ctx.mage"] = { event = "muse", speaker = "inner", styles = { "intimate" }, conditions = { class = "MAGE" } },
+		["t.ctx.orc"] = { event = "muse", speaker = "inner", styles = { "intimate" }, conditions = { race = "Orc" } },
+		["t.ctx.human"] = { event = "muse", speaker = "inner", styles = { "intimate" }, conditions = { race = "Human" } },
+	} })
+	T.ok(Engine.byId["t.ctx.war"] ~= nil and Engine.byId["t.ctx.mage"] == nil, "the warrior line is registered, the mage's is not")
+	Packs.contexts, Packs.settled = {}, false
+	local pendings = 0
+	for _ in pairs(Engine.pendingTexts) do pendings = pendings + 1 end
+	NS:RegisterContextTexts("class:warrior", "enUS", "t_ctx", '\t["t.ctx.war"] = { "Steel first." },\n')
+	NS:RegisterContextTexts("class:mage", "enUS", "t_ctx", '\t["t.ctx.mage"] = { "Words first." },\n')
+	NS:RegisterContextTexts("RACE:Orc", "enUS", "t_ctx", '\t["t.ctx.orc"] = { "Blood and thunder." },\n')
+	T.eq(Engine.byId["t.ctx.war"].text.en[1], "Steel first.", "the character's class is built where its file runs")
+	T.eq(Engine.byId["t.ctx.orc"].text.en[1], "Blood and thunder.", "and its race (the key is read in any case)")
+	local mage = Packs.contexts["class:mage"].texts.en[1]
+	T.ok(not mage.built and mage.src.released and mage.src.bytes == 0, "another class is let go as its file runs, never built")
+	T.eq(Engine.pendingTexts["t.ctx.mage"], nil, "its texts never became tables")
+	local now = 0
+	for _ in pairs(Engine.pendingTexts) do now = now + 1 end
+	T.eq(now, pendings, "nothing waits for a rule")
+	T.eq(Engine.ownStats.texts, 0, "and nothing was read only to be dropped")
+	T.eq(table.concat(Packs:BuiltContexts("en"), ","), "class:warrior,race:orc", "built: the class and the race of the character")
+	T.ok(Packs.contexts["class:warrior"].texts.en[1].src.released, "a built source is let go: a class never changes")
+	local n, bytes = Packs:ReleasedContexts()
+	T.ok(n == 1 and bytes > 0, ("one source let go, %d bytes"):format(bytes))
+	-- a source still kept at the end of the login (a safety net: none is, in the client) is let go by Packs:Settle
+	local kept = { src = { raw = "x", pos = 1, pieces = {}, plain = {}, bytes = 1 }, pack = "t_ctx" }
+	table.insert(Packs.contexts["class:mage"].texts.en, kept)
+	Packs:Settle()
+	T.ok(Packs.settled, "the login is over")
+	T.ok(kept.src.released and (Packs:ReleasedContexts()) == 2, "what was left is let go at the end of the login")
+	Packs:Settle()
+	T.eq((Packs:ReleasedContexts()), 2, "a second world enter changes nothing")
+	table.remove(Packs.contexts["class:mage"].texts.en)
+	Packs.contexts["class:mage"].released = 1
+	-- a folder loaded after the login (LANG-3: another language): another race goes the same way
+	NS:RegisterContextTexts("race:human", "enUS", "t_ctx", '\t["t.ctx.human"] = { "For the king." },\n')
+	local human = Packs.contexts["race:human"].texts.en[1]
+	T.ok(not human.built and human.src.released, "after the login another race is let go at once, never built")
+	T.eq(Engine.pendingTexts["t.ctx.human"], nil, "and its texts never became tables")
+	T.eq(#Packs:CheckContexts(), 0, "the validator finds nothing wrong")
+	-- /au packs shows what is built, by context
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("packs")
+	local _, gone = Packs:ReleasedContexts()
+	T.ok(Printed(NS:L("packs_contexts", "class warrior, race orc, region kalimdor, area durotar", 2,
+		("%.0f"):format(gone / 1024))), "/au packs lists the class, the race, the region and the area built")
+	-- the validator: a source of the character's own class that was not built
+	Packs.contexts["class:warrior"].texts.en[1].built = nil
+	local codes = {}
+	for _, p in ipairs(NS.Validator:Run().errors) do codes[p.code] = true end
+	T.ok(codes.contextNotBuilt, "a context of the character's not built is an error of the validator")
+	Packs.contexts["class:warrior"].texts.en[1].built = true
+	-- a wrong registration: a clear error, nothing registered
+	local errors = #NS.Diagnostics.errors
+	NS:RegisterContextTexts("faction:horde", "enUS", "t_ctx", '\t["t.ctx.war"] = { "No." },\n')
+	NS:RegisterContextTexts("class:warrior", "enUS", "t_ctx", nil)
+	T.eq(#NS.Diagnostics.errors, errors + 2, "two errors in /au debug")
+	T.eq(Packs.contexts["faction:horde"], nil, "no faction context")
+	T.eq(#Packs.contexts["class:warrior"].texts.en, 1, "nothing added")
+	Engine:DropPack("t_ctx")
+	Packs.contexts, Packs.settled, Engine.own, Engine.ownRead = contexts, settled, own, ownRead
+	Engine.skipped, Engine.ownStats.rules, Engine.ownStats.texts = skipped, stats.rules, stats.texts
+end)
+
+-- runs frames while the background encoding has work, at most `limit`
+local function Encode(limit)
+	local n = 0
+	while Packs.encode and n < (limit or 100000) do
+		UPDATE(0.016)
+		n = n + 1
+	end
+	return n
+end
+
+-- is every source of the keys not built cut and encoded (or kept as written when it cannot be)?
+local function IdleEncoded()
+	for key, b in pairs(Packs.builders) do
+		if not Packs.active[key] then
+			local list = {}
+			for _, e in ipairs(b.rules) do if type(e) == "table" then table.insert(list, e.src) end end
+			for _, ts in pairs(b.texts) do for _, t in ipairs(ts) do if t.src then table.insert(list, t.src) end end end
+			for _, S in ipairs(list) do
+				if not S.released then
+					if S.raw then return false, S.name .. " not cut" end
+					for i = 1, #S.pieces do
+						if S.plain[i] == true then return false, S.name .. " piece " .. i .. " as written" end
+					end
+				end
+			end
+		end
+	end
+	return true
+end
+
+T.run("LANG-2, guard 2: the idle sources are encoded in the background, over frames, outside combat, after a change", function()
+	Travel("Durotar")
+	Encode()
+	T.eq(Packs.encode, nil, "the encoding asked at login and after the rules folders loaded is done")
+	local ok, why = IdleEncoded()
+	T.ok(ok, "every source of an area not built is cut and encoded: " .. tostring(why))
+	T.ok(Packs.encodeStats.runs >= 1, "the job ran (the areas visited above were encoded by their changes)")
+	-- a new idle source, encoded a piece per frame
+	local piece, budget = Packs.PIECE, Packs.BUDGET_MS
+	Packs.PIECE = 64
+	local lines = {}
+	for i = 1, 40 do
+		table.insert(lines, ('\t["t.idle.%02d"] = { "Line %d of a place not visited yet, long enough for a piece." },\n'):format(i, i))
+	end
+	local text = table.concat(lines)
+	AzerothUnspoken:RegisterRegionalPack("t_idle", function()
+		local registry = {}
+		for i = 1, 40 do
+			registry[("t.idle.%02d"):format(i)] = { event = "zone", speaker = "inner", styles = { "ancient" }, conditions = { zone = "Nowhere" } }
+		end
+		return { id = "t_idle_pack", languages = { "enUS" }, registry = registry }
+	end)
+	AzerothUnspoken:RegisterRegionalTexts("t_idle", "enUS", "t_idle_pack", text)
+	local S = Packs.builders.t_idle.texts.en[1].src
+	Packs.BUDGET_MS = 0
+	local frames0, pieces0 = Packs.encodeStats.frames, Packs.encodeStats.pieces
+	Packs:QueueEncode()
+	-- in combat it waits
+	P.combat = true
+	for _ = 1, 5 do UPDATE(0.016) end
+	T.ok(S.raw == text and #S.pieces == 0, "nothing is cut in combat")
+	T.eq(Packs.encodeStats.frames, frames0, "no frame of the encoding in combat")
+	P.combat = false
+	-- a change of area goes first: the encoding waits for its end
+	Travel("Silithus")
+	T.ok(Packs.job ~= nil, "a change over frames")
+	while Packs.job do
+		UPDATE(0.016)
+		T.eq(Packs.encodeStats.pieces, pieces0, "no piece encoded while the change runs")
+	end
+	T.ok(S.raw ~= nil, "the idle source is still as written after the change")
+	local frames = Encode()
+	T.ok(frames > 10, ("then over many frames, a piece in each (%d)"):format(frames))
+	T.eq(Packs.encode, nil, "done")
+	T.ok(S.raw == nil and #S.pieces > 10, ("cut in %d pieces"):format(#S.pieces))
+	local parts = {}
+	for i, p in ipairs(S.pieces) do
+		T.ok(S.plain[i] ~= true, "piece " .. i .. " encoded (or kept when it cannot be)")
+		parts[i] = S.plain[i] and p or NS.Codec.Decode(S.kind, p)
+	end
+	T.eq(table.concat(parts), text, "the pieces decode to the exact source")
+	T.ok(S.bytes < #text, ("smaller than written (%d of %d bytes)"):format(S.bytes, #text))
+	T.ok(Packs.encodeStats.frames > frames0 and Packs.encodeStats.max >= 0, "the frames are counted for /au packs")
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("packs")
+	T.ok(Printed(NS:L("packs_encode_done")), "/au packs shows the background encoding")
+	-- nothing never visited is released, encoded or not
+	-- (as if no area had been built yet: the visited ones stay for the tests of the bound below)
+	local keep, used = Packs.KEEP_KB, Packs.used
+	Packs.KEEP_KB, Packs.used = 0, {}
+	Packs:Trim()
+	T.ok(not S.released and next(Packs.released) == nil, "an area never built keeps its source whatever the bound")
+	Packs.KEEP_KB, Packs.used = keep, used
+	-- the encoded source builds the same texts
+	Packs.BUDGET_MS = math.huge
+	Packs:Build("t_idle", { en = true })
+	T.eq(Engine.byId["t.idle.07"] and Engine.byId["t.idle.07"].text.en[1], "Line 7 of a place not visited yet, long enough for a piece.",
+		"built from the encoded pieces")
+	Packs:Drop("t_idle")
+	T.eq(Engine.byId["t.idle.07"], nil, "dropped")
+	Packs.builders.t_idle, Packs.used.t_idle, Packs.PIECE, Packs.BUDGET_MS = nil, nil, piece, budget
+	Travel("Durotar")
+end)
+
+T.run("LANG-2: switching continents and areas keeps working once the idle sources are encoded", function()
+	Travel("Durotar")
+	Encode()
+	local errors = #NS.Diagnostics.errors
+	local full = Dump()
+	Travel("Elwynn Forest")
+	Encode()
+	T.ok(Engine.byId["zone.elwynn.01"] and #Engine.byId["zone.elwynn.01"].text.en >= 1, "Elwynn built from its encoded source")
+	T.eq(Engine.byId["zone.durotar.01"], nil, "Durotar dropped")
+	Travel("Dun Morogh")
+	Encode()
+	T.ok(Packs.area == "dunmorogh" and Engine.packs.eastern_dunmorogh ~= nil, "another area of the same continent")
+	Travel("Durotar")
+	Encode()
+	T.eq(Dump(), full, "back in Durotar: the same rules, ords, texts and index")
+	local ok, why = IdleEncoded()
+	T.ok(ok, "and every idle source is encoded: " .. tostring(why))
+	T.eq(next(Packs.released), nil, "nothing was released under the bound")
+	T.eq(#NS.Diagnostics.errors, errors, "no error in /au debug")
+end)
+
 T.run("C0b: beyond the bound the areas built least recently are released", function()
 	local keep = Packs.KEEP_KB
 	Travel("Elwynn Forest")

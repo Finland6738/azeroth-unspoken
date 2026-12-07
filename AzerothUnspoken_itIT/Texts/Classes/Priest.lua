@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the priest only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the priest only (a rule that asks exactly this class). One source per
+-- pack, context "class:priest": built at login only for a character of this class, let go otherwise (LANG-2). The rules
+-- are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:priest", "itIT", "base_combat", [==[
 	["battle.priest.01"] = {
 		"Pregherò per la tua anima. Dopo.",
 		"Ti benedirò volentieri. Prima, però, ti fermo.",
@@ -11,24 +12,24 @@ NS:AddTexts("itIT", {
 		"Luce, accogli ciò che resta. Anche i perduti erano tuoi, un tempo.",
 		"Che la Luce trovi quello che io non ho saputo salvare.",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:priest", "itIT", "base_spells", [==[
 	["heal.scourge.01"] = { "La Luce mi brucia ancora un poco. Prendila tu, finché è calda." },
 	["buff.priest.01"] = {
 		"Sii forte, e se non puoi esserlo, fingi. Il resto lo farà la Luce.",
 		"La Luce ti tenga in piedi. Se esita, ci sono io.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:priest", "itIT", "base_exploration", [==[
 	["muse.priest.01"] = {
 		"La fede non è sapere che andrà bene. È camminare anche quando non lo sai.",
 		"Una preghiera breve, detta bene, vale più di cento gridate al cielo.",
 	},
-}, "base_exploration")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:priest", "itIT", "base_classes", [==[
 	["cls.pri.battle.01"] = {
 		"Ho benedetto molte anime. Oggi ne congederò una.",
 		"Pregherò per te. Dopo.",
@@ -7597,4 +7598,4 @@ NS:AddTexts("itIT", {
 		"L'astuccio degli aghi è la cosa che uso di più dopo la tazza. Chiude vesti, libri e, di tanto in tanto, una bisaccia.",
 		"Ogni sacerdote che conosco porta un ago. Pochi sanno cucire bene. La stoffa li perdona.",
 	},
-}, "base_classes")
+]==])

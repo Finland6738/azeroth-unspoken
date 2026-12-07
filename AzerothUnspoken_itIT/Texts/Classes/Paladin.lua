@@ -1,8 +1,9 @@
--- Base texts in Italian, ADR 0063: the lines of the paladin only (a rule that asks exactly this class). One
--- call per pack; the rules are in Data/Registry*.lua of the base addon.
+-- Base texts in Italian, ADR 0063: the lines of the paladin only (a rule that asks exactly this class). One source per
+-- pack, context "class:paladin": built at login only for a character of this class, let go otherwise (LANG-2). The
+-- rules are in Data/Registry*.lua of the base addon.
 local NS = AzerothUnspoken   -- language pack (LoadOnDemand, #85): the base addon is loaded first
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:paladin", "itIT", "base_combat", [==[
 	["battle.paladin.01"] = {
 		"La Luce non chiede vendetta. Chiede giustizia. E la giustizia oggi ha un martello.",
 		"La Luce mi chiede di essere {g:giusto|giusta}, non gentile. Oggi lo sarò.",
@@ -11,24 +12,24 @@ NS:AddTexts("itIT", {
 		"Ardi, o Luce! Che le tenebre ricordino il tuo nome!",
 		"Luce, dammi un braccio saldo e occhi limpidi!",
 	},
-}, "base_combat")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:paladin", "itIT", "base_spells", [==[
 	["buff.paladin.01"] = { "Che la Luce ti benedica e ti renda saldo come la pietra di Forgiardente." },
 	["rezo.paladin.01"] = {
 		"La Luce non abbandona chi l'ha servita. Alzati.",
 		"In piedi, nella Luce. Il tuo servizio non è finito.",
 	},
-}, "base_spells")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:paladin", "itIT", "base_life", [==[
 	["lvl.08"] = {
 		"La Luce mi chiede di più. Gliene darò di più.",
 		"Più forza nelle mani, più peso sulle spalle. È il patto della Luce.",
 	},
-}, "base_life")
+]==])
 
-NS:AddTexts("itIT", {
+NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	["cls.pal.battle.01"] = {
 		"Le tenebre hanno molti volti. La Luce ne ha uno solo, e oggi è il mio.",
 		"Ciò che è guasto non regge a lungo davanti a una luce onesta. Vediamo quanto reggi tu.",
@@ -2060,4 +2061,4 @@ NS:AddTexts("itIT", {
 		"espira piano tra i denti stretti e scioglie la rigidità del braccio armato.",
 		"scuote il braccio armato e saggia la spalla con un cerchio prudente.",
 	},
-}, "base_classes")
+]==])
