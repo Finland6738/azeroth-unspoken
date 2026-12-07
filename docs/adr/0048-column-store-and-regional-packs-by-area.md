@@ -84,6 +84,10 @@ Both follow-ups of §4 are done in [ADR 0049](0049-compact-area-sources-and-a-ch
 
 The rule of §4 on folders by area stays, for a new reason given in ADR 0049 §4.
 
+## Update: one folder per language (LANG-0, 2026-12-07)
+
+[ADR 0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) keeps the area as the unit built and dropped. What changes from LANG-1 on: the regional **texts** of the download are no longer in folders of their own, so they cannot be split into folders by area (§4): they are read with the language at login, kept as sources and built by area as before. The regional **rules** folders can still be split by area with `X-AzerothUnspoken-Areas`, and external packs keep that metadata.
+
 ## Alternatives considered
 
 - **Per-zone data files loaded by the addon itself** inside continent folders. Not possible: a WoW addon cannot read or run a file that its `.toc` does not list, and a `.toc` loads all its files at once. The closest is what is done: one folder holds the builders of several areas and the addon builds only one area.

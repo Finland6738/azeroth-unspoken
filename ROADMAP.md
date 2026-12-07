@@ -217,6 +217,23 @@ black, and Explicit only behind an 18+ consent and in a separate pack that never
 | SS | Same-sex flirts, always declined ([ADR 0062](docs/adr/0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md), owner decisions of 2026-12-02): the flirt answer also appears with a humanoid NPC of the character's own sex, who always refuses in in-world words (by level, temperament, role; children and the people's duty only with a known living race, never the Forsaken); the third attempt is firmer and costs a little trust; `relationships.version` 11 | done: 94 rules (230 texts per language), `Tests/TestRomanceSameSex.lua`; not tried in the game client (`docs/G1_checklist.md`, section SS) |
 | R4 | The tier-3 pack `AzerothUnspoken_Romance18` (LoadOnDemand, silent without the gate), its own zip outside the CurseForge one, a few non-graphic samples, how to write for it | in review: 9 lines and 3 flirt answers (samples), `Romance:Register18`, the validator's lock `romance18`, `tools/package_release.py` makes a second zip for the GitHub release only, `AzerothUnspoken_Romance18/README.md` |
 
+### LANG: one folder per language
+
+Decided by the owner on 2026-12-07: each language becomes **one folder** in the client's AddOns list (`AzerothUnspoken_enUS`,
+`AzerothUnspoken_itIT`), holding its phrases, its regional texts and its interface; unticking it removes the language.
+Inside the folder the texts are split by context and still built only when they are needed. Decision:
+[ADR 0063](docs/adr/0063-one-folder-per-language-texts-by-context-built-on-demand.md); tracking issue
+[#525](https://github.com/Finland6738/azeroth-unspoken/issues/525). One session and one pull request per step, merged
+by the parent session; content waves pause until LANG-1 is merged. The release that contains LANG-1 to LANG-4 is a 0.4.0.
+
+| Step | What | Model / effort | State |
+|---|---|---|---|
+| LANG-0 | ADR 0063 and the measures (`Tests/bench_lang_folder.py`): today's folders against one folder per language at 1×, 3× and 5× today's content. Docs and a bench only | Opus · high | done on 2026-12-07 (the gate: **go**, with the two guards of ADR 0063 §4 in LANG-1 and LANG-2; offline, lupa is not the client) |
+| LANG-1 | The move: the regional texts into the language folders, the context tree, `.toc` titles and notes, `X-AzerothUnspoken-Language-Name`, `Packs.BUILTIN`, the retired folders (skipped, reported once per version), `Trim` never releases an area not visited, the check of the sources read at login, `package_release.py`, `install_addon.py`, the archive paths, the wave templates, tests | Sonnet · high | to do |
+| LANG-2 | Built on demand inside the folder: class and race files as sources (the others released after login), the continent and area contexts, idle sources encoded in the background, the validator knows what is not built, `/au packs` shows the contexts | Opus · high | to do |
+| LANG-3 | Interface and grammar into the language folder (English stays in the core), the language choice follows the active folders, a change of language loads the new folder at once, key binding names from the language folder, no list of languages in the core, the guide "add a language" | Opus · high | to do |
+| LANG-4 | Wiki, mockups, README, CHANGELOG, notes for those who update, an `in-game` issue with the checks only the client can do | Sonnet · medium | to do |
+
 ### GitHub issues
 
 - Labels: `bug`, `enhancement`, `docs`, `in-game` (to be verified in the client), `content` (lines), `good first issue`, `priority:high|medium|low`.
