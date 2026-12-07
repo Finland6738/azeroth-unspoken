@@ -742,7 +742,7 @@ Packs.settled = false   -- Packs:Settle ran: the login is over (the other contex
 ---@return string? value
 function Packs.ContextKey(v)
 	if type(v) ~= "string" then return nil end
-	local kind, value = NS.Lower(v):match("^(%a+):(%a+)$")
+	local kind, value = NS.Lower(v):match("^([a-z]+):([a-z]+)$")
 	if not (kind and Packs.CONTEXT_KINDS[kind]) then return nil end
 	return kind .. ":" .. value, kind, value
 end
