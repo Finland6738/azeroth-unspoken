@@ -1,5 +1,5 @@
 -- Regional pack Kalimdor, Silithus (content wave W04: the desert of the silithid hives, Cenarion Hold and the walls of Ahn'Qiraj). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_Kalimdor_enUS/Silithus.lua and AzerothUnspoken_Kalimdor_itIT/Silithus.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/Kalimdor/Silithus.lua and AzerothUnspoken_itIT/Texts/Regions/Kalimdor/Silithus.lua. Built while
 -- the character is in the area "silithus" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

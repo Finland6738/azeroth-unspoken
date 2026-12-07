@@ -1,6 +1,6 @@
 -- Registro delle regole di base: morte, ritorno in vita e livelli.
 -- Solo le regole (evento, voce, registro, profondità, peso, condizioni). I testi, con le loro varianti,
--- stanno in AzerothUnspoken_itIT/Life.lua e AzerothUnspoken_enUS/Life.lua.
+-- stanno in AzerothUnspoken_itIT/Texts/General/Life.lua e AzerothUnspoken_enUS/Texts/General/Life.lua.
 local ADDON, NS = ...
 
 NS:RegisterPack({

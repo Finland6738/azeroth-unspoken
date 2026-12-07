@@ -1,6 +1,6 @@
 -- Registro delle regole di base: combattimento (inizio, minaccia, vittoria, ferite gravi).
 -- Solo le regole (evento, voce, registro, profondità, peso, condizioni). I testi, con le loro varianti,
--- stanno in AzerothUnspoken_itIT/Combat.lua e AzerothUnspoken_enUS/Combat.lua.
+-- stanno in AzerothUnspoken_itIT/Texts/General/Combat.lua e AzerothUnspoken_enUS/Texts/General/Combat.lua.
 local ADDON, NS = ...
 
 NS:RegisterPack({

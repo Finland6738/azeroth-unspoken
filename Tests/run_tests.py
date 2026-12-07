@@ -100,7 +100,11 @@ def in_toc(f):
     m = re.match(r"^Data[\\](itIT|enUS)[\\](\w+\.lua)$", f)
     if m and not m.group(2).endswith("UI.lua") and m.group(2) != "Interface.lua":
         pack = ADDON_NAME + "_" + m.group(1)
-        return m.group(2) in toc_files(os.path.join(ROOT, pack), pack)
+        listed = toc_files(os.path.join(ROOT, pack), pack)
+        if m.group(2) == "Classes.lua":   # ADR 0063: one file per class
+            return all("Texts\\Classes\\%s.lua" % c in listed for c in
+                       ("Warrior", "Priest", "Rogue", "Paladin", "Shaman", "Druid", "Warlock", "Hunter", "Mage"))
+        return "Texts\\General\\" + m.group(2) in listed
     return f in toc_files(ADDON, ADDON_NAME)
 
 
@@ -583,8 +587,8 @@ pl, pn = load_addon('{schemaVersion=7,settings={locale="it"}}', with_example=Fal
 loads_ = [c.name for c in pl.globals().LOAD_CALLS.values()]
 print("  LoadAddOn:", ", ".join(loads_))
 check("AzerothUnspoken_itIT" in loads_ and "AzerothUnspoken_enUS" not in loads_, "solo la cartella italiana è caricata")
-check(loads_ == ["AzerothUnspoken_itIT", "AzerothUnspoken_EasternKingdoms", "AzerothUnspoken_EasternKingdoms_itIT"],
-      "lingua all'avvio, poi la regione del personaggio (regole e testi in italiano)")
+check(loads_ == ["AzerothUnspoken_itIT", "AzerothUnspoken_EasternKingdoms"],
+      "lingua all'avvio (testi di base e regionali), poi le regole della regione del personaggio")
 by_lang = pl.eval("""function()
     local it, en = 0, 0
     for _, p in AzerothUnspoken.Engine:Rules() do

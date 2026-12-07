@@ -7,10 +7,6 @@ Disallow: /AzerothUnspoken/Data/
 Disallow: /AzerothUnspoken_enUS/
 Disallow: /AzerothUnspoken_itIT/
 Disallow: /AzerothUnspoken_EasternKingdoms/
-Disallow: /AzerothUnspoken_EasternKingdoms_enUS/
-Disallow: /AzerothUnspoken_EasternKingdoms_itIT/
 Disallow: /AzerothUnspoken_Kalimdor/
-Disallow: /AzerothUnspoken_Kalimdor_enUS/
-Disallow: /AzerothUnspoken_Kalimdor_itIT/
 Disallow: /AzerothUnspoken_Versi/
 Disallow: /authoring/

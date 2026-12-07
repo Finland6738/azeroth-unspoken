@@ -4,6 +4,9 @@ Usage: python -I -X utf8 Tests/bench_lang_folder.py [--scales 1,3,5] [--lang itI
                                                    [--layouts today,one] [--policies none,compact,protect]
                                                    [--keep 32768] [--work DIR] [--json FILE]
 
+Since LANG-1 the repository has the one-folder layout, so only `one` can be built from it; ADR 0063 compared the two
+at commit c0c0131 (run the script from there to build `today`).
+
 The script builds throwaway copies of the folders of the download in --work (outside the addon tree; the scratch
 folder of the system by default), at each content scale, in two layouts:
 
@@ -160,6 +163,11 @@ def write_toc(path, lines):
         f.write("\n".join(lines))
 
 
+def regional_file(f):
+    """Is a file of a language folder a regional one (read at login, built with its area)?"""
+    return f.replace("\\", "/").startswith(("Texts/Regions/", "Texts/Continents/", "Texts/Dungeons/", "Regions/"))
+
+
 def build_tree(dest, scale, lang, layout):
     """The folders of the download at `scale`, in `layout`. Returns the counts of the language (originals)."""
     if os.path.isdir(dest):
@@ -191,14 +199,15 @@ def build_tree(dest, scale, lang, layout):
         for f in toc_files(src, d):
             if f == "Codec.lua":
                 continue
+            f = f.replace("\\", "/")
             texts = is_lang or len(parts) == 2
             e, v = scale_file(os.path.join(src, f), os.path.join(out, f), scale, texts)
             if not mine:
                 continue
-            if is_lang:
+            if is_lang and not regional_file(f):
                 counts["base_entries"] += e
                 counts["base_variants"] += v
-            elif len(parts) == 2:
+            elif is_lang or len(parts) == 2:
                 counts["regional_entries"] += e
                 counts["regional_variants"] += v
             else:
@@ -309,7 +318,7 @@ def context_shares(lang):
     lua.globals().AzerothUnspoken = stub
     for f in toc_files(folder, BASE + "_" + lang):
         if f != "Codec.lua":
-            B.run_file(lua, os.path.join(folder, f), f, BASE + "_" + lang, stub)
+            B.run_file(lua, os.path.join(folder, f.replace("\\", "/")), f, BASE + "_" + lang, stub)
     r = lua.globals().SHARES()
     tab = lambda t: {k: v for k, v in sorted(t.items(), key=lambda kv: -kv[1])}  # noqa: E731
     return {"ids": r.ids, "total": r.total, "class": r["class"], "race": r.race, "faction": r.faction,
@@ -540,8 +549,8 @@ def measure(dest, lang, own, policy, keep_kb, budget):
     lang_files = [f for f in files if f["folder"] == lang_folder]
     lang_ms = sum(f["ms"] for f in lang_files)
     lang_bytes = sum(f["bytes"] for f in lang_files)
-    regional_bytes = sum(f["bytes"] for f in lang_files if f["file"].startswith("Regions"))
-    regional_ms = sum(f["ms"] for f in lang_files if f["file"].startswith("Regions"))
+    regional_bytes = sum(f["bytes"] for f in lang_files if regional_file(f["file"]))
+    regional_ms = sum(f["ms"] for f in lang_files if regional_file(f["file"]))
     G.ENTER_GAME(True, False)   # no place yet: nothing regional is built
     compact_login_ms = 0.0
     if policy != "none":
@@ -620,7 +629,7 @@ def main(argv):
     ap.add_argument("--scales", default="1,3,5")
     ap.add_argument("--lang", default="itIT")
     ap.add_argument("--own", default="WARRIOR/Orc", help="CLASS/Race of the character (its lines only, ADR 0053)")
-    ap.add_argument("--layouts", default="today,one")
+    ap.add_argument("--layouts", default="one", help="today needs the folders of commit c0c0131")
     ap.add_argument("--policies", default="none,compact,protect")
     ap.add_argument("--keep", type=float, default=32768, help="Packs.KEEP_KB")
     ap.add_argument("--budget", type=float, default=4.0, help="Packs.BUDGET_MS")

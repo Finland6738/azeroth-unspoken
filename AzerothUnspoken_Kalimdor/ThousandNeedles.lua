@@ -1,5 +1,5 @@
 -- Regional pack Kalimdor, Thousand Needles (content wave W02: the stone needles, Freewind Post and the salt of the Shimmering Flats). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_Kalimdor_enUS/ThousandNeedles.lua and AzerothUnspoken_Kalimdor_itIT/ThousandNeedles.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/Kalimdor/ThousandNeedles.lua and AzerothUnspoken_itIT/Texts/Regions/Kalimdor/ThousandNeedles.lua. Built while
 -- the character is in the area "thousandneedles" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

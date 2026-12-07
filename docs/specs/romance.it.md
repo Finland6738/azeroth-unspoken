@@ -481,7 +481,7 @@ diario contengono identificatori, mai un nome; non si invia nulla, nel gioco non
 | R0 | ADR 0061, questa specifica e il suo gemello, sette mockup, ROADMAP, CHANGELOG | documenti uniti |
 | R1 | `Systems/Romance.lua`, `Data/Romance.lua`, `Data/Relationships.lua`, `Systems/Relationships.lua` (versione 10, pulizia, migrazione, lettura dal bersaglio), `Systems/NPCAlive.lua` (risposte, validatore), `Engine/RuleEngine.lua`, uso di `Core/Consent.lua`, `Core/Config.lua`, test, wiki, G1 | i test passano |
 | R2 | `UI/RomanceFrame.lua`, `UI/DialogueFrame.lua`, `UI/SettingsFrame.lua`, `UI/RelationsFrame.lua`, `UI/Commands.lua`, `UI/Theme.lua` (`voice-romance`), file di lingua, mockup e asset, wiki | test e controlli dei mockup passano |
-| R3 | `Data/RegistryRomance.lua`, `AzerothUnspoken_enUS|itIT/Romance.lua`, `Data/<lingua>/RelationsUI.lua`, le risposte di corteggiamento, `romance.exclude` | conteggi e validatore passano |
+| R3 | `Data/RegistryRomance.lua`, `AzerothUnspoken_enUS|itIT/Texts/General/Romance.lua`, `Data/<lingua>/RelationsUI.lua`, le risposte di corteggiamento, `romance.exclude` | conteggi e validatore passano |
 | R4 | `AzerothUnspoken_Romance18/`, `tools/package_release.py`, il workflow di rilascio, il suo README, test | il test di pacchettizzazione passa |
 
 ## 19. Mockup (R0)
@@ -552,7 +552,7 @@ costruiva:
 - **Il pacchetto** `base_romance`: 133 regole in `Data/RegistryRomance.lua` (70 risposte degli NPC: qualunque NPC ai due
   livelli, i sette temperamenti, i cinque ruoli, il tipo di corteggiamento, la persona amata e un NPC che sa di un'altra
   persona amata; 11 aperture gelose; 32 scene: ogni momento e fase, le quattro proposte dell'appuntamento; 20 pensieri),
-  387 testi per lingua in `AzerothUnspoken_enUS|itIT/Romance.lua`, scritti da cinque scrittori Opus su un'unica
+  387 testi per lingua in `AzerothUnspoken_enUS|itIT/Texts/General/Romance.lua`, scritti da cinque scrittori Opus su un'unica
   traccia e controllati dal validatore dell'addon. Gli id sono `rom.<cosa>.<livello o fase>.<chi>`. `romance_inner` ha
   probabilità 70 e una pausa di 300 s.
 - **Le risposte di corteggiamento**: 45 in `Data/RomanceFlirts.lua` (sguardi, parole, piccoli doni trovati per strada,

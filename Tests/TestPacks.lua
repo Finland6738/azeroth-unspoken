@@ -1,4 +1,4 @@
--- Tests of the language packs (#85) and of the regional packs (#101), ADR 0025. run_tests.py loads this file with the
+-- Tests of the language packs (#85) and of the regional packs (#101), ADR 0025 and 0063. run_tests.py loads this file with the
 -- folders of the download installed as LoadOnDemand (packs = "lazy"): Core/Packs.lua loads them like in the client.
 -- The character starts in Durotar (Kalimdor), with a new installation (English).
 local NS = ...
@@ -77,8 +77,8 @@ end)
 
 T.run("the region of the character is built at login", function()
 	T.eq(Packs.region, "kalimdor", "Durotar is in Kalimdor")
-	T.ok(Loaded("AzerothUnspoken_Kalimdor") and Loaded("AzerothUnspoken_Kalimdor_enUS"), "Kalimdor rules and English texts")
-	T.ok(not Loaded("AzerothUnspoken_Kalimdor_itIT"), "not the Italian texts of Kalimdor")
+	T.ok(Loaded("AzerothUnspoken_Kalimdor"), "Kalimdor rules; its English texts came with the language folder")
+	T.ok(Packs.builders.durotar.texts.en ~= nil and Packs.builders.durotar.texts.it == nil, "English sources only")
 	T.ok(not Loaded("AzerothUnspoken_EasternKingdoms"), "not the other continent")
 	T.ok(Engine.byId["zone.durotar.01"] ~= nil, "a Durotar phrase is registered")
 	T.ok(#Engine.byId["zone.durotar.01"].text.en >= 1 and Engine.byId["zone.durotar.01"].text.it == nil, "in English only")
@@ -95,7 +95,7 @@ T.run("regional content appears and disappears with the zone", function()
 	T.eq(Engine.packs.kalimdor_exploration, nil, "Kalimdor pack dropped")
 	T.ok(not InIndex("kalimdor_exploration"), "no Kalimdor rule left in byEvent or in the index")
 	T.ok(Loaded("AzerothUnspoken_Kalimdor"), "the folder itself stays loaded (WoW cannot unload an addon)")
-	T.eq(#LOAD_CALLS, loads + 2, "two LoadAddOn: rules and English texts of the Eastern Kingdoms")
+	T.eq(#LOAD_CALLS, loads + 1, "one LoadAddOn: the rules of the Eastern Kingdoms (ADR 0063: no regional texts folder)")
 	-- the selection sees Elwynn and not Durotar
 	P.zone, P.race = "Elwynn Forest", "Human"
 	local seen = false
@@ -252,7 +252,7 @@ end)
 
 T.run("a missing regional folder degrades to the base content", function()
 	local folders = {}
-	for _, name in ipairs({ "AzerothUnspoken_EasternKingdoms", "AzerothUnspoken_EasternKingdoms_enUS" }) do
+	for _, name in ipairs({ "AzerothUnspoken_EasternKingdoms" }) do
 		folders[name] = ADDONS[name]
 		ADDONS[name] = nil
 		Packs.status[name] = nil
@@ -539,15 +539,11 @@ T.run("C0b: the regional sources are kept as compact pieces that decode exactly"
 		"Blasted Lands", "Burning Steppes", "Eastern Plaguelands", "The Barrens", "Darkshore", "Ashenvale",
 		"Stonetalon Mountains", "Thousand Needles", "Desolace", "Dustwallow Marsh", "Moonglade", "Azshara", "Tanaris",
 		"Feralas", "Western Plaguelands", "Felwood", "Un'Goro Crater", "Silithus", "Winterspring", "Durotar" }) do Travel(z) end
+	-- the files of the rules folders, and the regional texts of the English folder (ADR 0063), as their .toc lists them
 	local files = {}
-	for _, d in ipairs({ "Kalimdor", "Kalimdor_enUS", "EasternKingdoms", "EasternKingdoms_enUS" }) do
-		for _, f in ipairs({ "Durotar", "Orgrimmar", "Elwynn", "Stormwind", "Exploration", "DunMorogh", "Ironforge", "Tirisfal",
-			"Undercity", "Mulgore", "ThunderBluff", "Teldrassil", "Darnassus", "Barrens", "Darkshore", "Ashenvale", "Stonetalon",
-			"ThousandNeedles", "LochModan", "Westfall", "Redridge", "Duskwood", "Silverpine", "Wetlands", "Hillsbrad",
-			"Stranglethorn", "Desolace", "DustwallowMarsh", "Moonglade", "Azshara", "Tanaris", "Feralas", "Arathi", "Alterac",
-			"Badlands", "SearingGorge", "Hinterlands", "SwampOfSorrows", "BlastedLands", "BurningSteppes",
-			"EasternPlaguelands", "Dungeons", "WesternPlaguelands", "Felwood", "UnGoroCrater", "Silithus", "Winterspring" }) do
-			table.insert(files, ReadRepo("AzerothUnspoken_" .. d .. "/" .. f .. ".lua"))
+	for _, d in ipairs({ "AzerothUnspoken_Kalimdor", "AzerothUnspoken_EasternKingdoms", "AzerothUnspoken_enUS" }) do
+		for _, f in ipairs(READ_TOC(REPO_ROOT .. "/" .. d, d)) do
+			table.insert(files, ReadRepo(d .. "/" .. f))
 		end
 	end
 	local all = table.concat(files, "\n")
@@ -574,7 +570,7 @@ T.run("C0b: the regional sources are kept as compact pieces that decode exactly"
 			if all:find("[==[\n" .. text .. "]==]", 1, true) then found = found + 1 end
 		end
 	end
-	T.eq(sources, 98, "the forty-nine rules files and the forty-nine English texts files of the download are sources")
+	T.eq(sources, 98, "the forty-nine rules files and the forty-nine English regional texts files are sources")
 	T.eq(found, sources, "each source decodes to the exact text of its file")
 	T.ok(kept < whole * 0.6, ("the pieces are far smaller than the source (%d of %d bytes)"):format(kept, whole))
 	-- a source with no dictionary, or holding a code byte, is kept as written
@@ -665,6 +661,139 @@ T.run("C0b: a change of area is spread over frames and no pick sees a half-built
 	Travel("Durotar")
 end)
 
+---------------------------------------------------------------------------
+-- ADR 0063 (LANG-1): one folder per language, folders of earlier versions, guard 1 of Packs:Trim
+---------------------------------------------------------------------------
+-- how many lines of the chat hold `text`
+local function Said(text)
+	local n = 0
+	for _, s in ipairs(SENT) do
+		if type(s) == "string" and s:find(text, 1, true) then n = n + 1 end
+	end
+	return n
+end
+
+-- the folders of an earlier version, as they sit on disk: they declare a language and a region, and their texts are
+-- those the language folder holds now
+local function InstallRetired(calls)
+	for _, name in ipairs(Packs.RETIRED) do
+		local region = name:find("Kalimdor", 1, true) and "kalimdor" or "eastern"
+		local lang = name:sub(-4)
+		ADD_ADDON(name, { meta = { ["X-AzerothUnspoken-Region"] = region, ["X-AzerothUnspoken-Language"] = lang },
+			load = function()
+				calls.n = calls.n + 1
+				AzerothUnspoken:RegisterRegionalTexts(region == "kalimdor" and "durotar" or "elwynnforest", lang,
+					"kalimdor_durotar", [==[
+	["dur.battle.blade.01"] = { "A line of the old folder." },
+]==])
+			end })
+	end
+end
+
+T.run("ADR 0063: the retired folders on disk are never loaded, so no text registers twice", function()
+	Travel("Durotar")
+	T.eq(#Packs.RETIRED, 4, "four retired folders")
+	for _, b in ipairs(Packs.BUILTIN) do
+		for _, name in ipairs(Packs.RETIRED) do T.ok(b.name ~= name, name .. " is not built in") end
+	end
+	local function Sources()
+		local out = {}
+		for key, b in pairs(Packs.builders) do
+			for lang, list in pairs(b.texts) do table.insert(out, key .. " " .. lang .. " " .. #list) end
+		end
+		table.sort(out)
+		return table.concat(out, ",")
+	end
+	local before, texts = Sources(), #Engine.byId["dur.battle.blade.01"].text.en
+	local calls = { n = 0 }
+	InstallRetired(calls)
+	Packs:Discover()
+	for _, name in ipairs(Packs.RETIRED) do T.eq(Packs.catalog[name], nil, name .. " is not in the catalog") end
+	Travel("Elwynn Forest")
+	Travel("Durotar")
+	for _, name in ipairs(Packs.RETIRED) do T.eq(Calls(name), 0, "LoadAddOn never asked for " .. name) end
+	T.eq(calls.n, 0, "none of their files ran")
+	T.eq(Sources(), before, "the same text sources as before")
+	T.eq(#Engine.byId["dur.battle.blade.01"].text.en, texts, "the same variants")
+end)
+
+T.run("ADR 0063: the notice of the retired folders, once per version", function()
+	local version = NS.version
+	NS.db.retiredNotice = ""
+	SENT = {}
+	T.ok(Packs:NoticeRetired(), "said")
+	local list = table.concat(Packs.RETIRED, ", ")
+	T.ok(Printed(NS:L("packs_retired", list)), "the folders that can be deleted are named")
+	T.eq(NS.db.retiredNotice, version, "the version is remembered")
+	SENT = {}
+	T.eq(Packs:NoticeRetired(), false, "not again for this version")
+	FIRE("PLAYER_ENTERING_WORLD", false, true)
+	T.eq(Said(Packs.RETIRED[1]), 0, "nor at the next world enter")
+	NS.version = "9.9.9"
+	T.ok(Packs:NoticeRetired(), "again for another version")
+	NS.version = version
+	SlashCmdList.AZEROTHUNSPOKEN("packs")
+	T.ok(Printed(Packs.RETIRED[2] .. ": " .. NS:L("packs_retired_short")), "/au packs lists them")
+	-- the settings show it as long as the folders are there (the help text under the sections)
+	local panel = NS.SettingsFrame and NS.SettingsFrame.panel
+	if panel and panel.help then
+		panel:Refresh()
+		T.ok((panel.help:GetText() or ""):find(NS:L("packs_retired", list), 1, true) ~= nil, "the settings say it too")
+	else
+		T.ok(false, "the settings panel was not found")
+	end
+	-- a client without DoesAddOnExist: no notice, no error, the folders still skipped
+	local exists, disable = C_AddOns.DoesAddOnExist, C_AddOns.DisableAddOn
+	local disabled = 0
+	C_AddOns.DoesAddOnExist, C_AddOns.DisableAddOn = nil, function() disabled = disabled + 1 end
+	NS.db.retiredNotice = ""
+	SENT = {}
+	local ok, said = pcall(Packs.NoticeRetired, Packs)
+	T.ok(ok and said == false, "no notice and no error without the API")
+	Packs:Discover()
+	T.eq(Packs.catalog[Packs.RETIRED[1]], nil, "still skipped")
+	C_AddOns.DoesAddOnExist = exists
+	Packs:NoticeRetired()
+	T.eq(disabled, 0, "DisableAddOn is never called")
+	C_AddOns.DisableAddOn = disable
+	for _, name in ipairs(Packs.RETIRED) do Cleanup(name) end
+	T.eq(#Packs:RetiredPresent(), 0, "gone once deleted")
+end)
+
+T.run("ADR 0063: a language folder of an earlier version: a clear notice, never a Lua error", function()
+	local name = "AzerothUnspoken_itIT"
+	local real = ADDONS[name]
+	local textLang, langs, status = Packs.textLang, Packs.textLangs, Packs.status
+	local locale = NS.db.locale
+	local meta = {}
+	for k, v in pairs(real.meta) do meta[k] = v end
+	meta[Packs.META_LANGUAGE_NAME] = nil
+	ADDONS[name] = { meta = meta, load = function()
+		AzerothUnspoken:AddTexts("itIT", { ["battle.gen.01"] = { "Una riga di una vecchia cartella." } }, "base_combat")
+	end }
+	Packs.textLang, Packs.textLangs, Packs.status, Packs.reported = nil, {}, {}, {}
+	NS.db.locale = "it"
+	SENT = {}
+	local ok, err = pcall(function() Packs:StartLanguage() end)
+	T.ok(ok, "no Lua error: " .. tostring(err))
+	T.ok(Printed(NS:L("packs_old_layout", name)), "update every folder together")
+	T.eq(Packs.textLang, "it", "its lines still speak")
+	T.eq(#Packs:OldFolders(), 1, "the settings know it too")
+	SENT = {}
+	Packs.textLang = nil
+	Packs:StartLanguage()
+	T.eq(Said(name), 0, "said once per session")
+	-- without metadata the client cannot tell: nothing is said
+	local get = C_AddOns.GetAddOnMetadata
+	C_AddOns.GetAddOnMetadata = nil
+	T.ok(not Packs:OldLayout(name), "no verdict without GetAddOnMetadata")
+	C_AddOns.GetAddOnMetadata = get
+	ADDONS[name] = real
+	Packs.textLang, Packs.textLangs, Packs.status, Packs.reported = textLang, langs, status, {}
+	NS.db.locale = locale
+	T.eq(#Packs:OldFolders(), 0, "the folders of today are not old")
+end)
+
 T.run("C0b: beyond the bound the areas built least recently are released", function()
 	local keep = Packs.KEEP_KB
 	Travel("Elwynn Forest")
@@ -688,4 +817,34 @@ T.run("C0b: beyond the bound the areas built least recently are released", funct
 	T.eq(Engine.packs.kalimdor_durotar, nil, "Durotar has no regional lines until /reload")
 	T.ok(Engine.byId["dur.battle.blade.01"] == nil, "none of its rules")
 	Packs.KEEP_KB = keep
+end)
+T.run("ADR 0063: guard 1, an area never built keeps its source whatever the bound", function()
+	Travel("Durotar")
+	AzerothUnspoken:RegisterRegionalTexts("t_never", "enUS", "t_never_pack", [==[
+	["t.never.1"] = { "Not visited yet." },
+]==])
+	local S = Packs.builders.t_never.texts.en[1].src
+	local keep = Packs.KEEP_KB
+	Packs.KEEP_KB = 0
+	Travel("Elwynn Forest")
+	T.ok(not Packs.released.t_never and not S.released and S.bytes > 0, "never built: kept")
+	for key in pairs(Packs.released) do T.ok(Packs.used[key] ~= nil, "released only after a build: " .. key) end
+	Packs:Trim()
+	T.ok(not S.released, "still kept")
+	Packs.KEEP_KB = keep
+	Packs.builders.t_never = nil
+	Travel("Durotar")
+end)
+
+T.run("ADR 0063: the texts of a region whose rules folder is missing are not built", function()
+	Travel("Durotar")
+	local builders = Packs.builders.t_norules
+	T.eq(builders, nil, "a new key")
+	AzerothUnspoken:RegisterRegionalTexts("t_norules", "enUS", "t_norules_pack", [==[
+	["t.norules.1"] = { "No rule for me." },
+]==])
+	Packs:Build("t_norules", { en = true })
+	T.eq(Engine.pendingTexts["t.norules.1"], nil, "nothing waits for a rule that never comes")
+	Packs:Drop("t_norules")
+	Packs.builders.t_norules, Packs.used.t_norules = nil, nil
 end)

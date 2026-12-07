@@ -1,5 +1,5 @@
 -- Regional pack Kalimdor, Un'Goro Crater (content wave W04: the steaming crater, Marshal's Refuge, the devilsaurs and the crystals of the pylons). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_Kalimdor_enUS/UnGoroCrater.lua and AzerothUnspoken_Kalimdor_itIT/UnGoroCrater.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/Kalimdor/UnGoroCrater.lua and AzerothUnspoken_itIT/Texts/Regions/Kalimdor/UnGoroCrater.lua. Built while
 -- the character is in the area "ungorocrater" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

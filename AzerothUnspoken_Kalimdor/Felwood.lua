@@ -1,5 +1,5 @@
 -- Regional pack Kalimdor, Felwood (content wave W04: the corrupted forest, Talonbranch Glade, Bloodvenom Post and the tainted wells). Written through the authoring archive
--- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_Kalimdor_enUS/Felwood.lua and AzerothUnspoken_Kalimdor_itIT/Felwood.lua. Built while
+-- (tools/archive, CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Regions/Kalimdor/Felwood.lua and AzerothUnspoken_itIT/Texts/Regions/Kalimdor/Felwood.lua. Built while
 -- the character is in the area "felwood" and dropped when it leaves it (ADR 0048); the folder is loaded with the region
 -- (ADR 0025). Races, classes, factions, weather, the time of day and the moment are conditions inside the rules, never
 -- separate packs. Subzone names are those of the English Classic client and are not yet confirmed in Forever (#36): a

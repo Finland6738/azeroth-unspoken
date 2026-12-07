@@ -149,9 +149,11 @@ Config.CHAT_LIMITS = {
 ---@field bard { enabled: boolean, share: boolean, channel: string } ADR 0060: the Bard box, the Share button, its channel
 ---@field names { player: string } #281: the character's own name: first | last | both (Config.NAME_STYLES)
 ---@field ui AUUISettings
+---@field retiredNotice string ADR 0063: the version whose notice about the retired folders was printed (Core/Packs.lua)
 
 Config.defaults = {
 	locale = "en",          -- lingua delle frasi e dell'interfaccia: codice registrato con RegisterLanguage
+	retiredNotice = "",     -- ADR 0063: the version that already said which folders of earlier versions can be deleted
 	preset = "complete",
 	intensity = 50,
 	proseDepth = "literary",

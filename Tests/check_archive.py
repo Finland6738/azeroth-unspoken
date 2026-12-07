@@ -130,10 +130,11 @@ def loaded_by_the_game():
     cap, NS = lua.eval(LUA_CAPTURE)()
     lua.globals().AzerothUnspoken = NS   # the language folders take the base from this global
     load = lua.eval("function(src, n) return assert(loadstring(src, n)) end")
-    for rel in ("AzerothUnspoken/Data/RegistryArcs.lua", "AzerothUnspoken/Data/RegistryDialogues.lua",
-                "AzerothUnspoken/Data/Arcs.lua", "AzerothUnspoken/Data/Dialogues.lua",
-                "AzerothUnspoken_itIT/Arcs.lua", "AzerothUnspoken_enUS/Arcs.lua",
-                "AzerothUnspoken_itIT/Dialogues.lua", "AzerothUnspoken_enUS/Dialogues.lua"):
+    # ADR 0063: the race lines of the dialogues are in Texts/Races/ of each language folder
+    texts = ["AzerothUnspoken_%s/Texts/%s.lua" % (lang, stem) for lang in ("itIT", "enUS")
+             for stem in ["General/Arcs", "General/Dialogues"] + ["Races/" + r for r in packfiles.RACE_FILES]]
+    for rel in ["AzerothUnspoken/Data/RegistryArcs.lua", "AzerothUnspoken/Data/RegistryDialogues.lua",
+                "AzerothUnspoken/Data/Arcs.lua", "AzerothUnspoken/Data/Dialogues.lua"] + texts:
         load(packfiles.read(os.path.join(ROOT, rel)), "@" + rel)("AzerothUnspoken", NS)
 
     def conv(v):
@@ -315,7 +316,7 @@ def structures_content():
             {"npcID": 295, "extends": "innkeeper", "nodes": {"bye": {"event": "npcd_innkeeper_bye"}}}),))
         written = store.export_folders(c, root)
         check(sorted(written) == ["AzerothUnspoken/Data/Arcs.lua", "AzerothUnspoken/Data/Dialogues.lua",
-                                  "AzerothUnspoken_enUS/Arcs.lua", "AzerothUnspoken_itIT/Arcs.lua"],
+                                  "AzerothUnspoken_enUS/Texts/General/Arcs.lua", "AzerothUnspoken_itIT/Texts/General/Arcs.lua"],
               "only the files that changed are written: %s" % written)
         arcs_lua = packfiles.read(os.path.join(root, "AzerothUnspoken/Data/Arcs.lua"))
         check("wait = 300" in arcs_lua and "wait = 120" not in arcs_lua and "crossing = {" in arcs_lua and
@@ -323,8 +324,8 @@ def structures_content():
               "the edited arc is rendered again in place, the new one is appended, the comments stay")
         dlg = packfiles.read(os.path.join(root, "AzerothUnspoken/Data/Dialogues.lua"))
         check('en = "Thanks."' in dlg and '["npc:295"] = {' in dlg and dlg.count("-- IL LOCANDIERE") == 1, "the same for the scripts")
-        en = packfiles.read(os.path.join(root, "AzerothUnspoken_enUS/Arcs.lua"))
-        old_en = before["AzerothUnspoken_enUS/Arcs.lua"]
+        en = packfiles.read(os.path.join(root, "AzerothUnspoken_enUS/Texts/General/Arcs.lua"))
+        old_en = before["AzerothUnspoken_enUS/Texts/General/Arcs.lua"]
         check(en.count("NS:AddTexts(") == 1 and en.count("NS:AddArcTexts(") == 1 and "crossing = {" in en and
               en.index("crossing = {") < en.index("NS:AddTexts("), "a language file with two tables keeps both, the new journal text in its own")
         check(en[en.index("NS:AddTexts("):] == old_en[old_en.index("NS:AddTexts("):], "and the lines after it are untouched, byte for byte")
@@ -357,8 +358,8 @@ def structures_content():
               run("export") == 0, "a draft line of an arc and one of a dialogue are approved and exported")
         reg = packfiles.read(os.path.join(root, "AzerothUnspoken/Data/RegistryArcs.lua"))
         check('["arc.path.refl.test"]' in reg and 'choice = "silence"' in reg and
-              '"Quiet, here."' in packfiles.read(os.path.join(root, "AzerothUnspoken_enUS/Arcs.lua")) and
-              '"Siediti pure."' in packfiles.read(os.path.join(root, "AzerothUnspoken_itIT/Dialogues.lua")),
+              '"Quiet, here."' in packfiles.read(os.path.join(root, "AzerothUnspoken_enUS/Texts/General/Arcs.lua")) and
+              '"Siediti pure."' in packfiles.read(os.path.join(root, "AzerothUnspoken_itIT/Texts/General/Dialogues.lua")),
               "the rules and the texts land in the files of their pack and language, the arc lines after the journal texts")
         check(store.roundtrip(root) == [] and store.roundtrip(root, canonical=True) == [], "still an empty diff")
         check(run("check") == 0, "the `check` command passes on the written folders")
@@ -670,7 +671,7 @@ def file_limits():
     try:
         root, overlay = copy_repo(tmp)
         db = os.path.join(tmp, "build", "authoring.sqlite")
-        world = os.path.join(root, "AzerothUnspoken_enUS", "World.lua")
+        world = os.path.join(root, "AzerothUnspoken_enUS", "Texts", "General", "World.lua")
         held = len(packfiles.parse_texts("World.lua", packfiles.read(world)).entries)
 
         def run(*args):
@@ -686,7 +687,7 @@ def file_limits():
         ok = run("drafts", os.path.join(tmp, "drafts.jsonl")) == 0 and \
             run("approve", *["world.split.%02d" % i for i in range(3)]) == 0 and run("export") == 0
         check(ok, "three new lines are approved and exported with a bound of %d entries per texts file" % (held + 1))
-        second = os.path.join(root, "AzerothUnspoken_enUS", "World_2.lua")
+        second = os.path.join(root, "AzerothUnspoken_enUS", "Texts", "General", "World_2.lua")
         texts = packfiles.read(world)
         check('["world.split.00"]' in texts and '["world.split.01"]' not in texts,
               "the full file takes one entry, up to the bound")
@@ -694,7 +695,8 @@ def file_limits():
               packfiles.read(second).startswith("-- Continued from World.lua"),
               "the next ones go to a new file of the same pack and language")
         toc = store.parse_toc(os.path.join(root, "AzerothUnspoken_enUS", "AzerothUnspoken_enUS.toc"))[1]
-        check("World_2.lua" in toc and toc.index("World_2.lua") == toc.index("World.lua") + 1,
+        check("Texts/General/World_2.lua" in toc and
+              toc.index("Texts/General/World_2.lua") == toc.index("Texts/General/World.lua") + 1,
               "the new file is listed in the .toc right after the first one")
         check(lua_syntax_ok([second]) in (None, []), "it is valid Lua")
         store.TEXTS_PER_FILE = limit
@@ -705,6 +707,85 @@ def file_limits():
               "the written folders round-trip with an empty diff")
     finally:
         store.TEXTS_PER_FILE = limit
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def language_tree():
+    """ADR 0063: every base line of every language folder is in the file the rule of section 5 names, both languages hold
+    the same ids in the same files, and a new line goes there: a class line to the file of its class, a race line to the
+    file of its race, a list of classes to the file of its category (made and listed in the .toc when there is none)."""
+    print("THE TREE OF A LANGUAGE FOLDER (ADR 0063)")
+    con = store.build_db(":memory:", ROOT, store._no_overlay())
+    held, wrong = {}, []
+    for r in con.execute("SELECT path, part, pack_id, lang, region FROM source_file WHERE role = 'texts'"):
+        folder, _, rel = r["path"].partition("/")
+        if not rel.startswith("Texts/"):
+            continue
+        ids = [c[0] for c in con.execute("SELECT ref FROM source_chunk WHERE path = ? AND part = ? AND kind = 'entry'",
+                                         (r["path"], r["part"]))]
+        held.setdefault((rel, r["pack_id"]), {}).setdefault(r["lang"], set()).update(ids)
+        if packfiles.tree_region(rel):
+            continue
+        rules_path = con.execute("SELECT rules_path FROM pack WHERE id = ?", (r["pack_id"],)).fetchone()["rules_path"]
+        category = os.path.basename(rules_path)[len("Registry"):-len(".lua")]
+        wrong += ["%s: %s" % (r["path"], id) for id in ids
+                  if packfiles.tree_path(category, store.get_rule(con, id)) != re.sub(r"_\d+(\.lua)$", r"\1", rel)]
+    check(not wrong, "every base line is in the file of its class, race or category (%d misplaced: %s)" % (
+        len(wrong), wrong[:3]))
+    uneven = [k for k, v in held.items() if set(v) != {"enUS", "itIT"} or v["enUS"] != v["itIT"]]
+    check(not uneven, "both languages hold the same ids in the same files: %s" % uneven[:3])
+    areas = {r["area"] for r in con.execute("SELECT area FROM pack WHERE region IS NOT NULL AND area IS NOT NULL")}
+    regional = [rel for rel, _ in held if rel.startswith("Texts/Regions/")]
+    check(len(regional) == len(set(regional)) and areas and
+          all(packfiles.tree_region(rel) in ("kalimdor", "eastern") for rel in regional),
+          "one file per area under Texts/Regions/<Continent>/ (%d)" % len(regional))
+    con.close()
+
+    tmp = tempfile.mkdtemp(prefix="au-archive-tree-")
+    try:
+        root, overlay = copy_repo(tmp)
+        db = os.path.join(tmp, "build", "authoring.sqlite")
+
+        def run(*args):
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                return cli.main(["--root", root, "--overlay", overlay, "--db", db] + list(args))
+        cases = [("tree.war.01", "base_combat", {"class": "WARRIOR"}), ("tree.orc.01", "base_soul", {"race": "Orc"}),
+                 ("tree.warorc.01", "base_classes", {"class": "WARRIOR", "race": "Orc"}),
+                 ("tree.two.01", "base_classes", {"class": ["PRIEST", "PALADIN"]})]
+        drafts = [{"id": id, "pack": pack, "event": "muse", "speaker": "inner", "styles": ["intimate"], "depth": ["natural"],
+                   "conditions": cond, "author": "ai-test",
+                   "texts": {"enUS": ["Tree test %s, only here." % id], "itIT": ["Prova dell'albero %s, solo qui." % id]}}
+                  for id, pack, cond in cases]
+        with open(os.path.join(tmp, "drafts.jsonl"), "w", encoding="utf-8", newline="\n") as f:
+            f.write("".join(json.dumps(d) + "\n" for d in drafts))
+        ok = run("drafts", os.path.join(tmp, "drafts.jsonl")) == 0 and \
+            run("approve", *[c[0] for c in cases]) == 0 and run("export") == 0
+        check(ok, "four new base lines are approved and exported")
+        for lang in ("enUS", "itIT"):
+            def read(rel):
+                path = os.path.join(root, "AzerothUnspoken_" + lang, *rel.split("/"))
+                return packfiles.read(path) if os.path.isfile(path) else ""
+            warrior = read("Texts/Classes/Warrior.lua")
+            check('["tree.war.01"]' in warrior and '["tree.warorc.01"]' in warrior,
+                  "%s: the lines of one class go to its file, with or without a race" % lang)
+            orc = read("Texts/Races/Orc.lua")
+            check('["tree.orc.01"]' in orc and orc.count('}, "base_soul")') == 1,
+                  "%s: a race line goes to the file of its race, in a new call for a pack the file did not hold" % lang)
+            both = read("Texts/General/Classes.lua")
+            check('["tree.two.01"]' in both and '}, "base_classes")' in both,
+                  "%s: a list of classes goes to the file of its category" % lang)
+            toc = store.parse_toc(os.path.join(root, "AzerothUnspoken_" + lang, "AzerothUnspoken_%s.toc" % lang))[1]
+            check("Texts/General/Classes.lua" in toc, "%s: a new file is listed in the .toc" % lang)
+        written = [os.path.join(root, "AzerothUnspoken_enUS", "Texts", *p.split("/"))
+                   for p in ("Classes/Warrior.lua", "Races/Orc.lua", "General/Classes.lua")]
+        check(lua_syntax_ok(written) in (None, []), "the written files are valid Lua 5.1")
+        again = store.build_db(":memory:", root, store._no_overlay())
+        check(again.report["problems"] == [] and
+              all(store.get_variants(again, c[0], "itIT") for c in cases), "the archive reads them back")
+        again.close()
+        check(store.roundtrip(root) == [] and store.roundtrip(root, canonical=True) == [],
+              "the written folders round-trip with an empty diff")
+    finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
 
@@ -796,10 +877,10 @@ def review_flow():
         check(run("export") == 0, "export runs")
         con = store.connect(db)
         rules = packfiles.read(os.path.join(root, "AzerothUnspoken", "Data", "RegistryExploration.lua"))
-        texts_en = packfiles.read(os.path.join(root, "AzerothUnspoken_enUS", "Exploration.lua"))
-        texts_it = packfiles.read(os.path.join(root, "AzerothUnspoken_itIT", "Exploration.lua"))
+        texts_en = packfiles.read(os.path.join(root, "AzerothUnspoken_enUS", "Texts", "General", "Exploration.lua"))
+        texts_it = packfiles.read(os.path.join(root, "AzerothUnspoken_itIT", "Texts", "General", "Exploration.lua"))
         kal = packfiles.read(os.path.join(root, "AzerothUnspoken_Kalimdor", "Exploration.lua"))
-        kal_en = packfiles.read(os.path.join(root, "AzerothUnspoken_Kalimdor_enUS", "Exploration.lua"))
+        kal_en = packfiles.read(os.path.join(root, "AzerothUnspoken_enUS", "Texts", "Continents", "Kalimdor.lua"))
         check('["zone.test.new.01"] = { event = "zone", speaker = "inner", styles = { "intimate" },' in rules and
               'any = { { time = "dawn" }, { time = "dusk" } }' in rules and "weight = 2" in rules,
               "the approved rule is appended to the rules file of its pack in the canonical style")
@@ -1184,6 +1265,7 @@ emotion_content()
 monologue_content()
 literary_content()
 file_limits()
+language_tree()
 lualit_checks()
 review_flow()
 report()

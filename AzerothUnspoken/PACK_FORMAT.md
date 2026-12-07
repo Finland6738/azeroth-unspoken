@@ -3,9 +3,9 @@
 > **Licence:** this guide and its examples are under the [MIT licence](../AzerothUnspoken_Example/LICENSE): copy them freely to start your pack. A pack that uses only the interface described here may have any licence ([LICENSING.md](../LICENSING.md)); the phrases of Azeroth Unspoken itself are not covered and may not be copied ([LICENSE-CONTENT.md](../LICENSE-CONTENT.md)).
 
 The engine (`Core\`, `Engine\`, `Systems\`, `Integration\`, `UI\`) contains no texts.
-All phrases live in packs: the base rules in `Data\`, their texts in one folder per language
-(`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`), the lines bound to one continent in the regional folders, and
-additional packs in separate addons (see the `AzerothUnspoken_Example` folder). Everything works offline, inside the
+All phrases live in packs: the base rules in `Data\`, every text in one folder per language
+(`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`), the rules of the lines bound to one continent in the regional
+folders, and additional packs in separate addons (see the `AzerothUnspoken_Example` folder). Everything works offline, inside the
 addon's files. How the language and regional folders are loaded is described in
 [Language packs and regional packs](#language-packs-and-regional-packs-loaded-on-demand).
 
@@ -1313,14 +1313,14 @@ holds in its `.toc`, and the base addon finds it.
 | `## X-AzerothUnspoken-Region: kalimdor` | the folder belongs to that region: the continent token of `place.continent` (`kalimdor`, `eastern`) |
 | `## X-AzerothUnspoken-Areas: durotar, mulgore` | optional: the regional folder holds only these areas and is loaded only in one of them (without it, the folder is loaded anywhere in its region) |
 
-A **language pack** (language, no region) is a list of `AddTexts` files, like `AzerothUnspoken_enUS`:
+A **language pack** (language, no region) is a list of `AddTexts` files, in any layout:
 
 ```
 ## Interface: 16001
-## Title: Azeroth Unspoken - English phrases
+## Title: Azeroth Unspoken - German phrases
 ## Dependencies: AzerothUnspoken
 ## LoadOnDemand: 1
-## X-AzerothUnspoken-Language: enUS
+## X-AzerothUnspoken-Language: deDE
 
 Combat.lua
 ```
@@ -1335,8 +1335,18 @@ A LoadOnDemand folder that the client loads but that registers nothing (it never
 `/au packs` shows it as "loaded, but gave no content". A folder the client refuses for a reason that cannot change in
 a session (missing, disabled, corrupt, wrong interface version) is tried once, not on every continent change.
 
-A **regional pack** is a folder of rules (region, no language) and one folder of texts per language (region and
-language). The files do not register their tables directly: they give their entries as a **source**, Lua source in a
+**The language folders of the download** ([ADR 0063](../docs/adr/0063-one-folder-per-language-texts-by-context-built-on-demand.md))
+hold every text of their language, base and regional, with the same tree and file names in every language:
+`Texts\General\` (one file per category), `Texts\Classes\` and `Texts\Races\` (the lines whose rule asks exactly one
+class, or exactly one race and no class), `Texts\Continents\`, `Texts\Dungeons\` and `Texts\Regions\<Continent>\` (one
+file per area). Their `.toc` also has `## X-AzerothUnspoken-Language-Name` (the language's own name, `Italiano`): a
+built-in language folder without it is from an earlier version and is reported ("update every folder together"). An
+external pack does not need this field or this tree. The folders that held the regional texts before
+(`AzerothUnspoken_<Region>_<language>` of the download) are retired: the addon never loads them, whatever their
+`.toc` says.
+
+A **regional pack** is a folder of rules (region, no language) and its texts: in a folder of its own per language
+(region and language), or registered by a language folder, as the download does. The files do not register their tables directly: they give their entries as a **source**, Lua source in a
 string, or as a **builder**, a function that returns the tables. A source or a builder belongs to an **area** or to the
 whole **region**: the base addon builds the area the character is in (and its region) when it arrives, drops its rules
 when it leaves, and builds it again on the way back (WoW cannot unload an addon, so the folder itself stays loaded
@@ -1399,13 +1409,15 @@ end)
   spread over frames (a few milliseconds each, never in combat): the area's lines start once it is built whole, and
   the lines that hold everywhere speak meanwhile.
 - What visited areas keep has a bound (`Packs.KEEP_KB`, 32 MB of sources): past it, the sources of the areas built least
-  recently are let go, and those areas have no regional lines until `/reload`. `/au packs` shows what is kept and what
+  recently are let go (never those of an area not visited yet), and those areas have no regional lines until `/reload`. `/au packs` shows what is kept and what
   was let go. A builder function is never let go (its code cannot be).
 - Put in a regional pack only what is bound to its area: rules with `zone`, `subzone` or `place` conditions of the
   zones of that area (a line outside them would be built and never said). Generic lines stay in a language pack or in an ordinary pack, available everywhere. Races, classes,
   weather and situations are conditions, never a pack of their own.
 - The ids keep their anti-repetition memory while the region is not loaded: at login an unknown id keeps its uses
   (they fade as usual) and its last use for at most 30 days.
+- Texts registered for an area are built with it only if their `packId` is the pack of rules registered for it (or
+  already loaded): texts whose rules folder is missing are left alone.
 - A missing regional folder is not an error: the lines that hold everywhere are used. `/au packs` lists every folder
   with its state; `/au validate` checks the packs and the languages that are loaded now.
 

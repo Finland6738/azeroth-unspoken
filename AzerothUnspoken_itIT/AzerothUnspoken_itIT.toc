@@ -1,29 +1,95 @@
 ## Interface: 16001
-## Title: Azeroth Unspoken - Italian phrases
-## Notes: Texts of the phrases in Italian. Loaded by Azeroth Unspoken only when Italian is the chosen language.
+## Title: Azeroth Unspoken: Italian
+## Notes: The lines of Azeroth Unspoken in Italian: general, class, race and place. Untick this folder to remove the language: without it the narrator has no Italian lines.
 ## Author: Finland6738
 ## Version: 0.3.4
 ## Dependencies: AzerothUnspoken
 ## LoadOnDemand: 1
 ## X-AzerothUnspoken-Language: itIT
+## X-AzerothUnspoken-Language-Name: Italiano
 ## X-Category: Roleplay
 ## X-License: All rights reserved (phrases and narrative data). See LICENSING.md
 
 Codec.lua
-Combat.lua
-Spells.lua
-Life.lua
-Exploration.lua
-Social.lua
-Classes.lua
-Soul.lua
-Emotions.lua
-Memory.lua
-Relations.lua
-Context.lua
-World.lua
-Situations.lua
-Monologues.lua
-Dialogues.lua
-Romance.lua
-Arcs.lua
+Texts\General\Combat.lua
+Texts\General\Spells.lua
+Texts\General\Life.lua
+Texts\General\Exploration.lua
+Texts\General\Social.lua
+Texts\General\Soul.lua
+Texts\General\Emotions.lua
+Texts\General\Memory.lua
+Texts\General\Relations.lua
+Texts\General\Context.lua
+Texts\General\World.lua
+Texts\General\Situations.lua
+Texts\General\Monologues.lua
+Texts\General\Dialogues.lua
+Texts\General\Romance.lua
+Texts\General\Arcs.lua
+Texts\Classes\Warrior.lua
+Texts\Classes\Priest.lua
+Texts\Classes\Rogue.lua
+Texts\Classes\Paladin.lua
+Texts\Classes\Shaman.lua
+Texts\Classes\Druid.lua
+Texts\Classes\Warlock.lua
+Texts\Classes\Hunter.lua
+Texts\Classes\Mage.lua
+Texts\Races\Human.lua
+Texts\Races\Dwarf.lua
+Texts\Races\Gnome.lua
+Texts\Races\NightElf.lua
+Texts\Races\Orc.lua
+Texts\Races\Scourge.lua
+Texts\Races\Tauren.lua
+Texts\Races\Troll.lua
+Texts\Continents\Kalimdor.lua
+Texts\Continents\EasternKingdoms.lua
+Texts\Dungeons\Kalimdor.lua
+Texts\Dungeons\EasternKingdoms.lua
+Texts\Regions\Kalimdor\Durotar.lua
+Texts\Regions\Kalimdor\Orgrimmar.lua
+Texts\Regions\Kalimdor\Mulgore.lua
+Texts\Regions\Kalimdor\ThunderBluff.lua
+Texts\Regions\Kalimdor\Teldrassil.lua
+Texts\Regions\Kalimdor\Darnassus.lua
+Texts\Regions\Kalimdor\Barrens.lua
+Texts\Regions\Kalimdor\Darkshore.lua
+Texts\Regions\Kalimdor\Ashenvale.lua
+Texts\Regions\Kalimdor\Stonetalon.lua
+Texts\Regions\Kalimdor\ThousandNeedles.lua
+Texts\Regions\Kalimdor\Desolace.lua
+Texts\Regions\Kalimdor\DustwallowMarsh.lua
+Texts\Regions\Kalimdor\Moonglade.lua
+Texts\Regions\Kalimdor\Azshara.lua
+Texts\Regions\Kalimdor\Tanaris.lua
+Texts\Regions\Kalimdor\Feralas.lua
+Texts\Regions\Kalimdor\Felwood.lua
+Texts\Regions\Kalimdor\UnGoroCrater.lua
+Texts\Regions\Kalimdor\Silithus.lua
+Texts\Regions\Kalimdor\Winterspring.lua
+Texts\Regions\EasternKingdoms\Elwynn.lua
+Texts\Regions\EasternKingdoms\Stormwind.lua
+Texts\Regions\EasternKingdoms\DunMorogh.lua
+Texts\Regions\EasternKingdoms\Ironforge.lua
+Texts\Regions\EasternKingdoms\Tirisfal.lua
+Texts\Regions\EasternKingdoms\Undercity.lua
+Texts\Regions\EasternKingdoms\LochModan.lua
+Texts\Regions\EasternKingdoms\Westfall.lua
+Texts\Regions\EasternKingdoms\Redridge.lua
+Texts\Regions\EasternKingdoms\Duskwood.lua
+Texts\Regions\EasternKingdoms\Silverpine.lua
+Texts\Regions\EasternKingdoms\Wetlands.lua
+Texts\Regions\EasternKingdoms\Hillsbrad.lua
+Texts\Regions\EasternKingdoms\Stranglethorn.lua
+Texts\Regions\EasternKingdoms\Arathi.lua
+Texts\Regions\EasternKingdoms\Alterac.lua
+Texts\Regions\EasternKingdoms\Badlands.lua
+Texts\Regions\EasternKingdoms\SearingGorge.lua
+Texts\Regions\EasternKingdoms\Hinterlands.lua
+Texts\Regions\EasternKingdoms\SwampOfSorrows.lua
+Texts\Regions\EasternKingdoms\BlastedLands.lua
+Texts\Regions\EasternKingdoms\BurningSteppes.lua
+Texts\Regions\EasternKingdoms\EasternPlaguelands.lua
+Texts\Regions\EasternKingdoms\WesternPlaguelands.lua

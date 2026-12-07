@@ -10,8 +10,8 @@ editorial data, in every language, in these files:
 
 - `AzerothUnspoken/Data/` (all files);
 - `AzerothUnspoken_enUS/`, `AzerothUnspoken_itIT/`;
-- `AzerothUnspoken_EasternKingdoms/`, `AzerothUnspoken_EasternKingdoms_enUS/`, `AzerothUnspoken_EasternKingdoms_itIT/`;
-- `AzerothUnspoken_Kalimdor/`, `AzerothUnspoken_Kalimdor_enUS/`, `AzerothUnspoken_Kalimdor_itIT/`;
+- `AzerothUnspoken_EasternKingdoms/`, `AzerothUnspoken_Kalimdor/`;
+- the folders of earlier versions that held the regional texts (`AzerothUnspoken_<Region>_<language>/`);
 - `AzerothUnspoken_Versi/`;
 - `authoring/` (the authoring archive and its exports).
 

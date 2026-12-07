@@ -1,6 +1,6 @@
 -- Registro delle regole di base: zone e pensieri.
 -- Solo le regole (evento, voce, registro, profondità, peso, condizioni). I testi, con le loro varianti,
--- stanno in AzerothUnspoken_itIT/Exploration.lua e AzerothUnspoken_enUS/Exploration.lua.
+-- stanno in AzerothUnspoken_itIT/Texts/General/Exploration.lua e AzerothUnspoken_enUS/Texts/General/Exploration.lua.
 local ADDON, NS = ...
 
 NS:RegisterPack({

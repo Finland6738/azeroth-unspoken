@@ -6,7 +6,7 @@ Usage: python -I -X utf8 Tests/bench_packs.py [--addon DIR] [--regions 8] [--per
 1. Languages: the Lua memory of the real addon with no language folder, with the chosen language only (what
    Core/Packs.lua loads) and with both languages (the layout before #85).
 2. Regions: a synthetic archive of --regions regional packs of --per-region rules each (rules folder + English texts
-   folder, LoadOnDemand, like AzerothUnspoken_Kalimdor and AzerothUnspoken_Kalimdor_enUS) is installed, and the
+   folder, LoadOnDemand, like AzerothUnspoken_Kalimdor and a regional texts folder of an external pack) is installed, and the
    character travels through every region --rounds times. After every step the script forces a full collection and
    prints the memory, the LoadAddOn calls and the time of the step (load + build + drop). The same journey is then
    made without dropping (Packs.Drop disabled) to show what keeping every visited region would cost.

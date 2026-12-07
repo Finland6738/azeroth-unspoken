@@ -1,6 +1,6 @@
 -- Monologues (#99, ADR 0032): two or three whole phrases said as one intervention of the Director, only by the private
--- voices (narrator and inner voice). Only the rules; the texts are in AzerothUnspoken_enUS/Monologues.lua and
--- AzerothUnspoken_itIT/Monologues.lua.
+-- voices (narrator and inner voice). Only the rules; the texts are in AzerothUnspoken_enUS/Texts/General/Monologues.lua and
+-- AzerothUnspoken_itIT/Texts/General/Monologues.lua.
 --
 -- A monologue (`kind = "monologue"`) has no texts of its own: `parts` names the phrases it says, in order (with
 -- `order = "free"` the parts after the first may change places). Each part is a whole phrase marked `chainable`:

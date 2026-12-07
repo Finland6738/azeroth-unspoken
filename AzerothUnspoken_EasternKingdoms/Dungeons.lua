@@ -2,7 +2,7 @@
 -- (The Deadmines, The Stockade, Gnomeregan, Shadowfang Keep, Scarlet Monastery, Uldaman,
 -- The Temple of Atal'Hakkar, Blackrock Depths, Blackrock Spire, Stratholme, Scholomance; since W04 also the raids Molten Core,
 -- Blackwing Lair, Zul'Gurub and Naxxramas and the battlegrounds Arathi Basin and Alterac Valley), each written with `zone = "<instance>"`. Written through the authoring archive (tools/archive,
--- CONTRIBUTING.md); the texts are in AzerothUnspoken_EasternKingdoms_enUS/Dungeons.lua and AzerothUnspoken_EasternKingdoms_itIT/Dungeons.lua. An instance has no area of its
+-- CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Dungeons/EasternKingdoms.lua and AzerothUnspoken_itIT/Texts/Dungeons/EasternKingdoms.lua. An instance has no area of its
 -- own (ADR 0048), so these rules belong to the continent: they are built with the region and kept while the character
 -- is inside.
 local AU = AzerothUnspoken

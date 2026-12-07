@@ -1,7 +1,7 @@
 -- Regional pack Kalimdor, dungeons (content wave W03): the lines of the five-player instances of the continent
 -- (Ragefire Chasm, Wailing Caverns, Blackfathom Deeps, Razorfen Kraul, Razorfen Downs, Zul'Farrak, Maraudon, Dire Maul; since W04 also the raids Onyxia's Lair,
 -- Ruins of Ahn'Qiraj and Ahn'Qiraj and the battleground Warsong Gulch), each written with `zone = "<instance>"`. Written through the authoring archive (tools/archive,
--- CONTRIBUTING.md); the texts are in AzerothUnspoken_Kalimdor_enUS/Dungeons.lua and AzerothUnspoken_Kalimdor_itIT/Dungeons.lua. An instance has no area of its
+-- CONTRIBUTING.md); the texts are in AzerothUnspoken_enUS/Texts/Dungeons/Kalimdor.lua and AzerothUnspoken_itIT/Texts/Dungeons/Kalimdor.lua. An instance has no area of its
 -- own (ADR 0048), so these rules belong to the continent: they are built with the region and kept while the character
 -- is inside.
 local AU = AzerothUnspoken

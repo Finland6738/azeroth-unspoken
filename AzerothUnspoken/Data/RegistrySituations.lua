@@ -1,6 +1,6 @@
 -- Lines written for composite situations (#100, ADR 0032): two or more things that happen together and that one line
 -- says better than either alone (a victory at low health, a level after a hard fight, a return in the rain at dusk).
--- Only the rules; the texts are in AzerothUnspoken_enUS/Situations.lua and AzerothUnspoken_itIT/Situations.lua.
+-- Only the rules; the texts are in AzerothUnspoken_enUS/Texts/General/Situations.lua and AzerothUnspoken_itIT/Texts/General/Situations.lua.
 --
 -- The situations are data in Data/Themes.lua (`situations = {}`): the Director composes them from the candidates of
 -- the moment and the events of the last seconds, and puts their ids in ctx.situation. A line asks one with the

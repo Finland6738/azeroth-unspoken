@@ -36,7 +36,7 @@ The windows, buttons and messages switch at once. **The lines need a reload of t
 
 Until you reload, the lines keep coming in the previous language. Nothing reloads without your click.
 
-If the folder of the chosen language is missing, the addon says so once in the chat and keeps the lines in English (see [[Troubleshooting]]).
+Each language is one folder, listed on the character selection screen as *Azeroth Unspoken: English* or *Azeroth Unspoken: Italian*: untick it to remove that language's lines. If the folder of the chosen language is missing or unticked, the addon says so once in the chat and keeps the lines in English (see [[Troubleshooting]]).
 
 ![Illustrative mockup: the first-run guide in Italian](../design/mockups/png/wizard-1-it.png)
 

@@ -10,6 +10,10 @@ r"""Build the release packages: zips with the addon folders at their top level, 
 Only the files git tracks at the chosen commit go in, so nothing local slips in. The version comes from
 `AzerothUnspoken/AzerothUnspoken.toc` (`## Version:`).
 
+A zip extracted over an older install leaves the folders of earlier versions on disk (RETIRED below): the addon never
+loads them and says they can be deleted (ADR 0063); the release notes tell those who update to delete every
+AzerothUnspoken folder first.
+
 Usage, from the repository root:
   python -I tools/package_release.py            build the zips in build/ from HEAD
   python -I tools/package_release.py v0.1.0     build them from a tag or commit
@@ -24,6 +28,10 @@ ROOT = os.path.dirname(HERE)
 
 # a folder whose .toc has this field is an 18+ pack: never in the main package (docs/specs/romance.md, point 12.3)
 ADULT_FIELD = "X-AzerothUnspoken-Romance"
+
+# folders of earlier versions, the same list as Packs.RETIRED in Core/Packs.lua (Tests/check_package.py compares them)
+RETIRED = ("AzerothUnspoken_Kalimdor_enUS", "AzerothUnspoken_Kalimdor_itIT", "AzerothUnspoken_EasternKingdoms_enUS",
+           "AzerothUnspoken_EasternKingdoms_itIT")
 
 
 def git(root, *args):
