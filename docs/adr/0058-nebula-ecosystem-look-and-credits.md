@@ -1,6 +1,7 @@
 # 0058. The interface adopts the look and credits of the NEBULA ecosystem (FDCP), and replaces the flat bronze look
 
 - Status: Accepted (a plan; nothing built yet, and nothing seen in the game client). Supersedes the flat bronze window look of [#187](https://github.com/Finland6738/azeroth-unspoken/issues/187), which has no ADR of its own
+- Superseded in part by [ADR 0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md) (2026-12-08): decision 1 (separate windows) and decision 3 (two themes only). Journal, Relationships, Soul, Settings and Info become one main window like Azeroth Accord's, and the themes are Nebula, Aurora and Accord. The rest of this ADR stays
 - Date: 2026-11-23 (owner's approval of the UI-ECO plan, step UI-0; tracking issue [#284](https://github.com/Finland6738/azeroth-unspoken/issues/284))
 
 ## Context
@@ -17,9 +18,9 @@ Azeroth Unspoken adopts the NEBULA look of FDCP: the **same tokens** (names and 
 
 The owner approved seven decisions on 2026-11-23 (the seventh was added later the same day):
 
-1. **Separate windows, not one tabbed window.** Azeroth Unspoken keeps its own windows (journal, relationships, character soul, wizard, the narrator and its companions), each on the new shell with a 52-point title bar. FDCP's single main window with tabs does not fit an addon whose centre is a box on the screen.
+1. *(Superseded by [ADR 0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md), 2026-12-08: one main window like Azeroth Accord's; the narrator stays separate and the popups stay popups.)* **Separate windows, not one tabbed window.** Azeroth Unspoken keeps its own windows (journal, relationships, character soul, wizard, the narrator and its companions), each on the new shell with a 52-point title bar. FDCP's single main window with tabs does not fit an addon whose centre is a box on the screen.
 2. **Logo** (revised the same day). The title bar shows **Azeroth Unspoken's own logo**, round: the one the owner gave and [#286](https://github.com/Finland6738/azeroth-unspoken/pull/286) added as `assets/logo-source.webp` (an open parchment scroll with a green wisp, on dark teal). It is the source of `Media/logo_256.tga` and `logo_64.tga` that step UI-1 makes from it with a round mask, as FDCP does for its own logo. It is **not** FDCP's guild logo, which this addon does not use. `docs/third-party.md` states the licence of the logo.
-3. **Themes.** Only **Nebula** (default) and **Aurora**. No third theme for now; the token names are the same as FDCP's, so a theme can be added later as a table of colours.
+3. *(Superseded by [ADR 0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md), 2026-12-08: the three themes of Azeroth Accord, Nebula, Aurora and Accord.)* **Themes.** Only **Nebula** (default) and **Aurora**. No third theme for now; the token names are the same as FDCP's, so a theme can be added later as a table of colours.
 4. **Languages.** The wiki stays in English, except the About page, which has an Italian twin (`About-it.md`). The UI spec has an Italian twin as well (`docs/specs/ui-style.it.md`). `README.md` and `README.it.md` are both updated.
 5. **Ko-fi** appears only on the in-game Info page and in the documents, never as a prompt or a pop-up. The README sentence that says the addon never asks for anything in the game is reworded to say exactly that.
 6. **Credits** state the mixed licence of the project ([ADR 0034](0034-licensing-gpl-code-reserved-phrases.md)) and use the public name **Finland**. The ROADMAP rule "in the credits, use Finland6738" becomes "Finland"; the `## Author:` line of the toc stays `Finland6738`, as in FDCP. Real names, emails and personal paths never appear.
@@ -35,7 +36,7 @@ The look changes; these rules, from the UI review (#171-#194), do not. Each step
 - **Click targets** of at least 24 by 24 units, with a gap between a destructive control and its neighbours.
 - **Text** of at least 12 units, and consent and privacy text never smaller. FDCP uses 10 and 11 points for table headers and eyebrows: here they are 12.
 - **Selection is never shown by colour alone.** A selected tab, segment, chip or row also has a shape: the 2-point indicator, a raised fill, a tick or a border.
-- **Esc closes every window** (`UISpecialFrames`), each window has a close box, and the windows stack and raise as `Windows.lua` makes them (#181).
+- **Esc closes every window** (`UISpecialFrames`), each window has a close box, and the windows stack and raise as `Windows.lua` makes them (#181). Since ADR 0064 this applies to the main window and to the separate windows that remain.
 - **Reduced motion.** An *Animations* setting turns every animation off; with it off, nothing starts and every change is immediate. The only animation of the narrator stays gentle, with no flashing and no typewriter reveal.
 - **Narrator legibility.** The opacity setting applies to the background only; the text stays fully opaque, and the effective background stays at 0.55 or more (#173). The four voices differ by a written label and a shape as well as a colour (#186).
 - **Window scale** (#182) and the saved position per character keep working.
