@@ -199,3 +199,89 @@ T.run("tabelle limitate e salute segreta (issue #9)", function()
 	T.eq(Bus.stats.published, published + 2, "dopo la finestra torna un segnale")
 	P.hp = 100
 end)
+
+---------------------------------------------------------------------------
+-- FX-2 (#339, #444): duplicates on identity, one source per event
+---------------------------------------------------------------------------
+T.run("FX-2 #339: a duplicate does not move the window", function()
+	ADVANCE(100)
+	local n = 0
+	Bus:Subscribe("TEST_SLIDE", "test", function() n = n + 1 end)
+	T.ok(Bus:Publish("TEST_SLIDE", nil, { key = "k" }), "first")
+	ADVANCE(0.5); T.eq(Bus:Publish("TEST_SLIDE", nil, { key = "k" }), nil, "a repeat 0.5 s later: duplicate")
+	ADVANCE(0.4); T.eq(Bus:Publish("TEST_SLIDE", nil, { key = "k" }), nil, "a repeat 0.9 s later: duplicate")
+	ADVANCE(0.2); T.ok(Bus:Publish("TEST_SLIDE", nil, { key = "k" }), "1.1 s after the first: a new event")
+	T.eq(n, 2, "two delivered")
+end)
+
+T.run("FX-2 #339: two fights within a second are two starts and two ends", function()
+	ADVANCE(100)
+	P.combat = false
+	local starts, ends = Bus.seen.COMBAT_START or 0, Bus.seen.COMBAT_END or 0
+	FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(0.2)
+	FIRE("PLAYER_REGEN_ENABLED"); ADVANCE(0.2)
+	FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(0.2)
+	FIRE("PLAYER_REGEN_ENABLED")
+	T.eq((Bus.seen.COMBAT_START or 0) - starts, 2, "two starts")
+	T.eq((Bus.seen.COMBAT_END or 0) - ends, 2, "two ends")
+	-- a repeat of the same state is still a duplicate
+	FIRE("PLAYER_REGEN_ENABLED")
+	T.eq((Bus.seen.COMBAT_END or 0) - ends, 2, "the same end again: duplicate")
+end)
+
+T.run("FX-2 #339: the target dropped and taken again at the same instant: the last state wins", function()
+	ADVANCE(100)
+	P.target = { name = "Hogger", guid = "Creature-0-3134-0-6-448-0000A2E9A1", reaction = 2 }
+	FIRE("PLAYER_TARGET_CHANGED")
+	ADVANCE(1)
+	P.target = nil
+	FIRE("PLAYER_TARGET_CHANGED")
+	P.target = { name = "Hogger", guid = "Creature-0-3134-0-6-448-0000A2E9A1", reaction = 2 }
+	FIRE("PLAYER_TARGET_CHANGED")
+	T.eq(LastOf("TARGET_CHANGED").context.hasTarget, true, "the target taken again is delivered")
+	-- tabbing from one target to another at once: both are delivered
+	local seen = Bus.seen.TARGET_CHANGED
+	P.target = { name = "Riverpaw", guid = "Creature-0-3134-0-6-97-0000A2E9A2", reaction = 2 }
+	FIRE("PLAYER_TARGET_CHANGED")
+	T.eq(Bus.seen.TARGET_CHANGED, seen + 1, "another target at the same instant: a new state")
+	FIRE("PLAYER_TARGET_CHANGED")
+	T.eq(Bus.seen.TARGET_CHANGED, seen + 1, "the same target again: duplicate")
+	T.eq(LastOf("TARGET_CHANGED").context.guid, nil, "the GUID is a key only, never in the context")
+	P.target = nil
+end)
+
+T.run("FX-2 #339: three zone changes within 3 s: the current zone is the last one", function()
+	ADVANCE(100)
+	for _, zone in ipairs({ "Elwynn Forest", "Westfall", "Elwynn Forest" }) do
+		P.zone = zone
+		FIRE("ZONE_CHANGED_NEW_AREA")
+		ADVANCE(1)
+	end
+	T.eq(LastOf("ZONE_ENTER").context.zone, "Elwynn Forest", "back in the first zone")
+	local seen = Bus.seen.ZONE_ENTER
+	FIRE("ZONE_CHANGED_NEW_AREA")
+	T.eq(Bus.seen.ZONE_ENTER, seen, "the same zone again within the window: duplicate")
+	P.zone = "Durotar"
+end)
+
+T.run("FX-2 #444: a second source for an event is refused with a diagnostic", function()
+	local core = Bus.sources.PLAYER_DEAD
+	local errors = #Diagnostics.errors
+	local ok = Bus:AddSource("PLAYER_DEAD", { normalize = function() return nil end })
+	T.eq(ok, false, "refused")
+	T.ok(Bus.sources.PLAYER_DEAD == core, "the core source stays")
+	T.eq(#Diagnostics.errors, errors + 1, "a diagnostic")
+	T.eq(Diagnostics.errors[#Diagnostics.errors].module, "source:PLAYER_DEAD", "naming the event")
+	table.remove(Diagnostics.errors)
+	T.eq(Bus:AddSource("PLAYER_DEAD", core), true, "the same source again: nothing to refuse")
+	T.eq(#Diagnostics.errors, errors, "and no diagnostic")
+	local n = 0
+	for _, e in ipairs(Bus.sourceOrder) do if e == "PLAYER_DEAD" then n = n + 1 end end
+	T.eq(n, 1, "listed once")
+	-- removed and added again (the proximity sources do this when the option changes)
+	local def = { normalize = function() return nil end }
+	T.eq(Bus:AddSource("TEST_EVENT_FX2", def), true, "a new source")
+	Bus:RemoveSource("TEST_EVENT_FX2")
+	T.eq(Bus:AddSource("TEST_EVENT_FX2", { normalize = def.normalize }), true, "added again after RemoveSource")
+	Bus:RemoveSource("TEST_EVENT_FX2")
+end)

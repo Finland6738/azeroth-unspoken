@@ -1718,6 +1718,37 @@ Costruito e provato solo fuori dal gioco. Asse dell'attrazione e *Romanticismo a
   quel npcID, corteggia l'altra unità (del tuo sesso). **Atteso:** solo la prima risposta col cuore, rifiutata; la
   persona amata resta tale e il suo cancello resta aperto (nessuna pausa di 20 ore con lei).
 
+## FX2: eventi, missioni e promesse (step FX-2: issue #331, #332, #339, #343, #345, #413, #444, #483)
+
+Costruito e provato solo fuori dal gioco. `/au debug trace` stampa gli eventi man mano che arrivano.
+
+- **FX2.1 · Missioni una dopo l'altra (#331).** Prendi due missioni dallo stesso NPC a pochi secondi l'una dall'altra,
+  poi consegna tre missioni a un NPC più in fretta che puoi. **Atteso:** dopo le due accettazioni il dettaglio dell'NPC
+  dice *La tua parola: 2 promesse aperte*; la traccia mostra un `NPC_INTERACT` per ogni finestra di ricompensa.
+  **Segnala:** se le finestre delle missioni portano un numero di missione (`questID`) nella traccia: l'addon distingue
+  le missioni così.
+- **FX2.2 · La chiusura prima dell'accettazione (#332).** Accetta una missione normale da un NPC. **Atteso:** la
+  promessa c'è (*La tua parola: 1 promesse aperte*). **Segnala:** l'ordine di `QUEST_FINISHED` e `QUEST_ACCEPTED` nella
+  traccia, e i secondi tra i due (l'addon aspetta 5).
+- **FX2.3 · Una missione rifiutata non è una promessa (#332).** Apri la missione di un NPC e rifiutala, poi entro pochi
+  minuti prendi una missione da un avviso di taglia o da un altro oggetto. **Atteso:** nessuna promessa a quell'NPC (la
+  *parola* nel dettaglio non cambia). **Segnala:** che cosa mostra la traccia per la finestra della missione dell'oggetto
+  (un `npcID` sarebbe un problema).
+- **FX2.4 · Il gossip, poi il negozio (#343).** Da un locandiere o da un mercante che parla prima, apri il negozio dal
+  gossip e compra qualcosa. **Atteso:** la fiducia dell'NPC cresce; la traccia mostra `GOSSIP_CLOSED` con `continuing`
+  o prima dell'apertura del negozio. **Segnala:** l'ordine di `GOSSIP_CLOSED` e `MERCHANT_SHOW` e il valore di
+  `interactionIsContinuing`.
+- **FX2.5 · Finestre che si chiudono (#345).** Apri e chiudi la mappa dei voli, un addestratore e la banca; fissa la
+  dimora in una locanda (e una volta rifiuta). **Atteso:** un `NPC_INTERACT_END` per ogni chiusura (`taxi`, `trainer`,
+  `banker`, `binder` quando la dimora è fissata); dopo, le frasi non parlano più di quell'NPC. Un rifiuto non manda
+  nulla: quell'interazione scade dopo 5 minuti.
+- **FX2.6 · Vendere è una visita (#413).** Vendi dieci oggetti grigi a un mercante. **Atteso:** la colonna *Incontri* di
+  quel mercante sale di uno per la visita, non di dieci.
+- **FX2.7 · Eventi ravvicinati (#339).** Concatena due brevi combattimenti, lascia e riprendi un bersaglio, attraversa
+  avanti e indietro il confine di una zona. **Atteso:** nella traccia, un inizio e una fine per ogni combattimento,
+  l'ultimo bersaglio e la zona in cui sei. **Segnala:** qualunque errore Lua, e se compaiono frasi sul vecchio bersaglio o
+  sulla vecchia zona.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

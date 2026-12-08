@@ -2,6 +2,12 @@
 
 - Status: Accepted
 - Date: 2026-10-29 (step S6b; GDD §7.4, §10, §14; ADR 0004, 0005, 0014, 0015, 0016, 0017)
+- Amended by step FX-2 (2026-12-08, #331, #332, #343, #345, #413): the NPC of the last quest dialogue gets a quest only
+  within 5 seconds of that dialogue closing and only if the dialogue did not show another quest (`GetQuestID`); a quest
+  dialogue with no readable NPC (an object) clears it. Every window closes the interaction it opened (`TAXIMAP_CLOSED`,
+  `TRAINER_CLOSED`, `BANKFRAME_CLOSED`, `HEARTHSTONE_BOUND` for the innkeeper), and a close ends only its own window,
+  never when `GOSSIP_CLOSED` says another window follows. Purchases, sales and repairs raise the axes but are not
+  encounters.
 
 ## Context
 

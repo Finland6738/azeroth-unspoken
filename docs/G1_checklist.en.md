@@ -829,6 +829,33 @@ Built and tested outside the game only. Attraction axis and *Active romance* on.
   npcID, flirt with the other unit (of your sex). **Expect:** only the first heart answer, refused; the beloved stays
   the beloved and her gate stays open (no 20-hour rest with her).
 
+## FX2: events, quests and promises (step FX-2: issues #331, #332, #339, #343, #345, #413, #444, #483)
+
+Built and tested outside the game only. `/au debug trace` prints the events as they arrive.
+
+- **FX2.1 · Quests one after another (#331).** Take two quests from the same NPC within a few seconds, then hand in
+  three quests to one NPC as fast as you can. **Expect:** the NPC detail says *Your word: 2 open* after the two
+  acceptances; the trace shows one `NPC_INTERACT` for each reward window. **Report:** whether the quest windows carry a
+  quest number (`questID`) in the trace: the addon tells quests apart by it.
+- **FX2.2 · The close before the acceptance (#332).** Accept an ordinary quest from an NPC. **Expect:** the promise is
+  there (*Your word: 1 open*). **Report:** the order of `QUEST_FINISHED` and `QUEST_ACCEPTED` in the trace, and the
+  seconds between them (the addon waits 5).
+- **FX2.3 · A declined quest is no promise (#332).** Open an NPC's quest and decline it, then within a few minutes take
+  a quest from a wanted poster or another object. **Expect:** no promise to that NPC (the detail's *Your word* does not
+  change). **Report:** what the trace shows for the object's quest window (an `npcID` would be a problem).
+- **FX2.4 · Gossip, then the shop (#343).** At an innkeeper or a vendor who talks first, open the shop from the gossip
+  and buy something. **Expect:** the NPC's trust grows; the trace shows `GOSSIP_CLOSED` with `continuing` or before the
+  shop opens. **Report:** the order of `GOSSIP_CLOSED` and `MERCHANT_SHOW` and the value of `interactionIsContinuing`.
+- **FX2.5 · Windows that close (#345).** Open and close the flight map, a trainer and the bank; bind your hearthstone at
+  an inn (and once, refuse it). **Expect:** an `NPC_INTERACT_END` for each close (`taxi`, `trainer`, `banker`, `binder`
+  on the bind); after it the lines no longer speak of that NPC. A refused bind fires nothing: that interaction lapses
+  after 5 minutes.
+- **FX2.6 · Selling is one visit (#413).** Sell ten grey items to one merchant. **Expect:** the *Encounters* column for
+  that merchant goes up by one for the visit, not by ten.
+- **FX2.7 · Events close together (#339).** Chain two short fights, drop and retake a target, cross a zone border back
+  and forth. **Expect:** in the trace, a start and an end for each fight, the last target and the zone you are in.
+  **Report:** any Lua error, and whether lines about the old target or zone appear.
+
 ## Summary form (copy and fill in)
 
 ```

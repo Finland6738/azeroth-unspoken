@@ -122,7 +122,9 @@ for _, e in ipairs({ "ADDON_LOADED", "PLAYER_LOGIN", "PLAYER_ENTERING_WORLD", "Z
 	"PLAYER_ENTER_COMBAT", "UNIT_COMBAT", "UNIT_THREAT_LIST_UPDATE", "UNIT_THREAT_SITUATION_UPDATE", "UNIT_DIED",
 	"PARTY_KILL", "NAME_PLATE_UNIT_REMOVED",
 	-- the companion pet (N8, #220)
-	"UNIT_PET", "UNIT_HAPPINESS" }) do
+	"UNIT_PET", "UNIT_HAPPINESS",
+	-- the windows of an NPC that close (FX-2, #345)
+	"TAXIMAP_CLOSED", "TRAINER_CLOSED", "BANKFRAME_CLOSED", "HEARTHSTONE_BOUND" }) do
 	VALID_EVENTS[e] = true
 end
 C_EventUtils = { IsEventValid = function(e) return VALID_EVENTS[e] == true end }
@@ -851,6 +853,8 @@ C_QuestLog = {
 	AbandonQuest = function() end,
 }
 QUEST_GONE, QUEST_DONE, ABANDON_QUEST = {}, {}, nil
+-- FX-2 (#331): the quest the open quest dialogue shows (P.questShown); 0 when none, as in the client
+function GetQuestID() return P.questShown or 0 end
 -- posizione sulla mappa: P.pos = { x, y }; nelle istanze il client non la dà
 C_Map.GetPlayerMapPosition = function(mapID, unit)
 	if P.instance or not P.pos or unit ~= "player" then return nil end

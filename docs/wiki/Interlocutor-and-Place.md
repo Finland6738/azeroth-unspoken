@@ -23,6 +23,9 @@ The addon uses sources in a fixed order. The first one that says something wins:
 
 If nothing is known, the person is **neutral**. A role is only assigned from something reliable, such as their vendor or flight window opening: the addon does not guess. If the game hides who someone is, the addon does not use that person at all.
 
+An NPC stays your interlocutor while their window is open. Closing the shop, the flight map, the trainer or the bank, or
+binding your hearthstone, ends it; moving from an NPC's gossip to their shop does not.
+
 ### Other players' Total RP 3 profiles
 
 With your consent (**off** by default), the addon can read the **public** race, class and personality traits of other players' Total RP 3 profiles. It never reads notes, history or free text, and it saves nothing. Turn it on (two steps: a warning, then a confirmation after a couple of seconds) with `/au who trp3 on`, or **Read others' Total RP 3** in the [[settings panel|Settings]]. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]].

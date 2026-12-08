@@ -49,9 +49,11 @@ local function Fresh()
 end
 
 -- un'interazione con un NPC: il client lo mette nell'unità "npc" e lancia l'evento
-local function Talk(id, name, wowEvent)
+-- M-13 (#483): `gap` = seconds since the event before (16 by default, past every deduplication window; 0 or 1 for
+-- windows opened back to back, as the client does)
+local function Talk(id, name, wowEvent, gap)
 	P.npc = { name = name or "Pip", guid = Guid(id) }
-	ADVANCE(16)   -- oltre la finestra di deduplicazione dell'evento
+	ADVANCE(gap or 16)
 	FIRE(wowEvent or "GOSSIP_SHOW")
 end
 
@@ -355,14 +357,67 @@ T.run("mercante: acquisti, vendite e riparazioni (hook protetti)", function()
 	t = rec.trust
 	RepairAllItems()
 	T.ok(rec.trust > t + 1, "riparazione: fiducia")
-	local c = rec.count
+	local c, f2 = rec.count, rec.familiarity
 	for _ = 1, 30 do BuyMerchantItem() end
 	T.ok(rec.trust <= 1 + 3 + 2 + 0.5 + 3 + 0.001 + 5, "i tetti giornalieri tengono a freno gli acquisti ripetuti")
+	-- FX-2 (#413): purchases, sales and repairs are part of the visit the merchant window counted, not new encounters
+	T.eq(rec.count, c, "30 purchases: no new encounter")
+	T.eq(rec.count, 1, "the visit is one encounter")
+	T.ok(rec.familiarity >= f2, "the purchases still count as familiarity")
+	for _ = 1, 30 do C_Container.UseContainerItem(0, 1) end
+	T.eq(rec.count, 1, "30 grey items sold: still one encounter")
 	FIRE("MERCHANT_CLOSED")
-	local before = rec.count
+	local before, t2 = rec.count, rec.trust
 	BuyMerchantItem()
 	T.eq(rec.count, before, "a mercante chiuso non conta più")
-	T.ok(rec.count > c, "gli acquisti precedenti erano stati contati")
+	T.eq(rec.trust, t2, "a mercante chiuso nessuna fiducia")
+end)
+
+T.run("FX-2 #343: the gossip closing does not wipe the merchant that follows it", function()
+	-- an innkeeper: gossip, then the merchant window, then the gossip close arrives
+	for _, continuing in ipairs({ true, false }) do
+		Fresh()
+		Talk(900, "Locandiera Allison", "GOSSIP_SHOW")
+		Talk(900, "Locandiera Allison", "MERCHANT_SHOW", 1)
+		if continuing then FIRE("GOSSIP_CLOSED", true) else FIRE("GOSSIP_CLOSED") end
+		local label = continuing and " (interactionIsContinuing)" or " (no payload)"
+		T.eq(R.interaction and R.interaction.kind, "merchant", "the merchant is still open" .. label)
+		T.eq(NS.Interlocutor.interaction and NS.Interlocutor.interaction.kind, "merchant", "for the Interlocutor too" .. label)
+		local t = Npc(900).trust or 0
+		BuyMerchantItem()
+		T.ok(Npc(900).trust > t, "a purchase counts" .. label)
+		FIRE("MERCHANT_CLOSED")
+		T.eq(R.interaction, nil, "the merchant closes" .. label)
+		T.eq(NS.Interlocutor.interaction, nil, "for the Interlocutor too: closed" .. label)
+	end
+	-- a gossip that closes because another window follows does not end the interaction either
+	Fresh()
+	Talk(900, "Locandiera Allison", "GOSSIP_SHOW")
+	FIRE("GOSSIP_CLOSED", true)
+	T.eq(R.interaction and R.interaction.npcID, 900, "continuing: the interaction stays")
+	FIRE("GOSSIP_CLOSED", false)
+	T.eq(R.interaction, nil, "a plain close ends it")
+end)
+
+T.run("FX-2 #345: taxi, trainer, binder and bank interactions are closed by their windows", function()
+	local cases = { { "TAXIMAP_OPENED", "TAXIMAP_CLOSED" }, { "TRAINER_SHOW", "TRAINER_CLOSED" },
+		{ "CONFIRM_BINDER", "HEARTHSTONE_BOUND" }, { "BANKFRAME_OPENED", "BANKFRAME_CLOSED" } }
+	for i, c in ipairs(cases) do
+		Fresh()
+		Talk(810 + i, "Pip", c[1])
+		T.eq(R.interaction and R.interaction.npcID, 810 + i, c[1] .. ": open")
+		T.eq(NS.Interlocutor.interaction and NS.Interlocutor.interaction.npcID, 810 + i, c[1] .. ": open for the Interlocutor")
+		ADVANCE(1)
+		FIRE(c[2])
+		T.eq(R.interaction, nil, c[2] .. ": closed")
+		T.eq(NS.Interlocutor.interaction, nil, c[2] .. ": closed for the Interlocutor")
+		T.eq(NS:BuildContext().relation, nil, c[2] .. ": the context no longer carries the NPC")
+	end
+	-- a close of another window does not end the open one
+	Fresh()
+	Talk(820, "Maestro di volo", "TAXIMAP_OPENED")
+	FIRE("TRAINER_CLOSED")
+	T.eq(R.interaction and R.interaction.npcID, 820, "a trainer close leaves the flight master open")
 end)
 
 T.run("locandiere, maestro di volo, addestratore", function()

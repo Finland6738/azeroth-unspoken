@@ -2,6 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-29 (implemented in steps S1 and S2; GDD §11.2, §11.3)
+- Amended by step FX-2 (2026-12-08, #339, #444): point 2 deduplicates on identity. A duplicate is the same type and key
+  within the window of its *first* publication (a duplicate no longer moves the window), and the types of a state stream
+  (`dedupState`: combat, life, zone, target, health) are duplicates only of the state they are already in, so the last
+  state always wins. `AddSource` keeps one source per client event: a second one is refused with a diagnostic.
 
 ## Context
 
@@ -14,7 +18,7 @@ The prototype reacted directly to client events, in a single file (`Events.lua`)
    { type, timestamp, source, context = { … }, fields = { [field] = AVAILABLE | MISSING | RESTRICTED } }
    ```
    with `source` among `WOW_API`, `USER`, `ADDON`, `SIMULATED`. The current types: `WORLD_ENTER`, `ZONE_ENTER`, `COMBAT_START`, `COMBAT_END`, `HEALTH_CHANGED`, `PLAYER_DEATH`, `PLAYER_REVIVE`, `LEVEL_UP`, `TARGET_CHANGED`, `SPELL_SENT`, `SPELL_CAST`, `RESTRICTION_CHANGED`.
-2. **Deduplication**: the same type and the same key within a window (`dedupWindow`, 1 second by default, with their own windows for some types) are not published twice. Secret values do not enter the context: the field ends up `RESTRICTED` ([ADR 0005](0005-compat-secret-values-and-defensive-events.md)).
+2. **Deduplication**: the same type and the same key within a window (`dedupWindow`, 1 second by default, with their own windows for some types) are not published twice. The window runs from the first publication; in a state stream (`dedupState`) only a repeat of the current state is a duplicate (step FX-2). Secret values do not enter the context: the field ends up `RESTRICTED` ([ADR 0005](0005-compat-secret-values-and-defensive-events.md)).
 3. **No cascades**: a handler that publishes in turn puts the event in a queue (at most 32 events; those older than 5 seconds are discarded).
 4. **Subscription**: `EventBus:Subscribe(type or "*", owner, fn)`. Every handler runs inside `Diagnostics:Guard`: an error is logged and the other handlers continue.
 5. **Modules**: every system registers with `NS:RegisterModule(name)` and has an optional `OnInit`. `NS:Initialize` (on `ADDON_LOADED`) runs, in order, `Config:Load`, `Compat:Probe`, `EventBus:Start` and the `OnInit` of every module, each one isolated.

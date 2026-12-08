@@ -52,10 +52,11 @@ Bonds with NPCs grow **by themselves** from what you actually do together:
 
 - talking to them;
 - taking and handing in quests (and keeping or breaking the word you gave: see [Your word](#your-word-promises-and-oaths));
-- buying, selling and repairing at a merchant;
+- buying, selling and repairing at a merchant (they warm the merchant to you, but the visit is one encounter however
+  many things you sell);
 - flights, inns, training, the bank.
 
-Growth slows down with repetition and has daily limits, so a hundred clicks on a vendor do not make you best friends. If you do not see an NPC for a couple of weeks, familiarity slowly fades, never below a small floor.
+Quests handed in or taken one after another with the same NPC all count. Growth slows down with repetition and has daily limits, so a hundred clicks on a vendor do not make you best friends. If you do not see an NPC for a couple of weeks, familiarity slowly fades, never below a small floor.
 
 All of this is **narration only**: an NPC never behaves differently in the game because of a relationship. What changes is what the narrator, the dialogue window and the journal say.
 
@@ -115,6 +116,9 @@ The journal keeps the declaration, the first date, a jealousy, an ending and a f
 ### Your word: promises and oaths
 
 Taking a quest from an NPC is **a promise to them**. The addon remembers which quest you promised to whom, and when: nothing else (never the quest's title or text).
+
+Only the NPC whose quest window showed that quest gets the promise. A quest you declined does not tie that NPC to the
+next quest you take from a wanted poster, an object or your group.
 
 - **Abandon it** and that NPC trusts you a little less. Handing it in to someone else still counts as keeping your word.
 - **Leave it open a long time** (a week) and, when you next meet the NPC who gave it, they may remind you they are still waiting: *Marshal Dughan has waited 10 days for the task you took on, and has not forgotten it.* Not again for most of a day, and not when you are bringing it back finished.
