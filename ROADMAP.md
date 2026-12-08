@@ -92,7 +92,7 @@ UI-AC0 (docs only) runs now, beside M6. UI-AC1 starts after 0.4.0.
 
 #### M7 Accord interface → 0.5.0
 
-The plan and the owner's decisions are in #532:
+The plan and the owner's decisions are in #532. The decision is [ADR 0064](docs/adr/0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md) (it supersedes decisions 1 and 3 of ADR 0058). The spec, with the destination map and the open questions for the owner, is [docs/specs/ui-style.md](docs/specs/ui-style.md) sections 4 to 11 (Italian twin: `ui-style.it.md`). The decisions are:
 - one main window with an icon bar and tabs;
 - the narrator messages window stays separate;
 - the same three themes as Accord;
@@ -102,13 +102,20 @@ Each step also closes the UI findings its new parts fix:
 
 | Step | What, and the issues it closes | Model / effort |
 |---|---|---|
-| **UI-AC0** | ADR 0064, `docs/specs/ui-style.md` and `.it.md`, the destination map (docs only; running on 2026-12-08) | Opus · high |
+| **UI-AC0** | ADR 0064, `docs/specs/ui-style.md` and `.it.md`, the destination map (docs only) | done on 2026-12-08 (#534) |
 | **UI-AC1 Theme** | The Accord theme, M3 roles, state layers, shapes, colour vision. #500 U-13, #501 U-14, #499 U-12, #385 B-33, #470 B-77 | Opus · medium |
 | **UI-AC2 Widgets and icons** | Accord's widget kit and the Material Symbols atlas. #493 U-06, #498 U-11, #507 U-20, #502 U-15, #491 U-04, #371 B-26, #381 B-31, #458 B-70 | Opus · high |
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | Opus · high |
 | **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #373 B-27, #375 B-28, #379 B-30, #367 B-24, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75 | Opus · medium |
 | **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue. #505 U-18, #506 U-19 | Sonnet · medium |
 | **Release 0.5.0** | As above. Owner's go; smoke test recommended (every window changed). | Sonnet · medium |
+
+Risks of M7:
+- UI-AC2 and UI-AC3 change the widget kit and the window model under every view, so many offline tests (`TestWidgets`, `TestWindows`, `TestLayout`) are rewritten with them.
+- UI-AC3 adds the new command words before any doc quotes them, or `check_docs` fails.
+- A new texture such as the `symbols.tga` atlas needs a client restart, and every icon name is checked against the font in UI-AC2.
+- Nothing is seen in the game until the owner tries it.
+- The spec's open questions (§11) go to the owner before the step they concern. Each step may otherwise proceed with the proposal written there.
 
 #### M8 Robustness and content 1 → 0.6.0
 
