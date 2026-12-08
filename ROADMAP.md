@@ -80,7 +80,7 @@ Where the GDD and this file disagree, this file prevails.
 - From L1 on, **English is the default language** of the project: documentation, ADRs, PR titles and descriptions, issues and commit messages are written in English.
 - Code comments may stay as they are. Rewriting the existing code comments is out of scope: open an issue if you think it is worth doing.
 - The in-game text stays bilingual (Italian and English), as decided in ADR 0012.
-- Kept in Italian on purpose, because they are for the Italian-speaking user: `README.it.md`, the in-game checklist `docs/G1_checklist.md`, the original design spec `docs/Immersion_Director_GDD_v1.0.md` (the historical source), the review report `docs/review/REVIEW-2026-12-06.md` (a historical record; its findings are English issues) and the Italian twin of the UI spec `docs/specs/ui-style.it.md` (UI-ECO, decision 4).
+- Kept in Italian on purpose, because they are for the Italian-speaking user: `README.it.md`, the in-game checklist `docs/G1_checklist.md`, the original design spec `docs/Immersion_Director_GDD_v1.0.md` (the historical source), the review report `docs/review/REVIEW-2026-12-06.md` (a historical record; its findings are English issues) and the Italian twin of the UI spec `docs/specs/ui-style.it.md` (UI-ECO, decision 4; it carries the UI-AC sections too).
 
 ### Installation and personal paths
 
@@ -233,6 +233,34 @@ by the parent session; content waves pause until LANG-1 is merged. The release t
 | LANG-2 | Built on demand inside the folder: class and race files as sources (the others released after login), the continent and area contexts, idle sources encoded in the background, the validator knows what is not built, `/au packs` shows the contexts | Opus · high | done on 2026-12-07: the class and race files are `RegisterContextTexts` sources (only the character's built at login, the others let go as their file runs, `Packs:Settle` as the safety net), guard 2 runs in the background after the login; rules, texts and seeded picks identical before and after; measured in ADR 0063 §2 ("after LANG-2"); not tried in the game client |
 | LANG-3 | Interface and grammar into the language folder (English stays in the core), the language choice follows the active folders, a change of language loads the new folder at once, key binding names from the language folder, no list of languages in the core, the guide "add a language" | Opus · high | done on 2026-12-08: the interface and key binding names are in the language folder, the language list follows the ticked folders, a change of language needs no `/reload`, `docs/ADD_A_LANGUAGE.md` (ADR 0063 §7; not tried in game) |
 | LANG-4 | Wiki, mockups, README, CHANGELOG, notes for those who update, an `in-game` issue with the checks only the client can do | Sonnet · medium | done on 2026-12-08: wiki, mockups (an AddOns list added), READMEs, one "Languages" entry in the changelog with the upgrade notes, the in-game checks in #530 |
+
+### UI-AC: the same interface as Azeroth Accord
+
+Decided by the owner on 2026-12-08: Azeroth Unspoken takes the interface of Azeroth Accord, the owner's other addon for the same
+client. Material 3 gives the structure (colour roles, state layers, shapes, type roles, sizes, which component fits which job), FDCP and
+Accord give the look. Three themes (Nebula, Aurora and Accord, with Accord's values), colour vision as in Accord, Material Symbols icons,
+and **one main window** with a vertical icon bar and one row of tabs per destination for Journal, Relationships, Soul, Settings and Info;
+the narrator's messages window stays separate, the NPC dialogue, emote wheel, romance popup, consents and wizard stay popups. Decision:
+[ADR 0064](docs/adr/0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md), which
+supersedes decisions 1 and 3 of ADR 0058; spec: [docs/specs/ui-style.md](docs/specs/ui-style.md) sections 4 to 11 (Italian twin
+[ui-style.it.md](docs/specs/ui-style.it.md)), with the destination map; tracking issue
+[#532](https://github.com/Finland6738/azeroth-unspoken/issues/532). Accord is read only; its GPL-3.0 code may be adapted, credited in
+`docs/third-party.md` and in the file headers. No change to phrase data, phrase ids, the saved-data schema (beyond the new look settings) or the
+pack format. One session and one pull request per step, in order, merged by the parent session; nothing is tested in the game client.
+
+| Step | What | State |
+|---|---|---|
+| UI-AC0 | ADR 0064; Accord's M3 rules, its three themes and colour vision ported into `docs/specs/ui-style.md` and `.it.md`; the destination map (every window, view, tab and popup with its destination, tab, Material Symbols icon, commands and key bindings); the widgets and media to add; this section. Docs only | done on 2026-12-08 (docs only; nothing to verify in game) |
+| UI-AC1 | Theme: the Accord theme and Accord's token values, `outline` and the M3 roles (`secondary-container`, `inverse-surface`, `on-error`, ...) in the three themes, the voices in the Accord theme, state layers, the shape scale with the missing media (radii 4, 16, 20 and 28, `rr_ring2`, the pill fill, gloss and rim), the type roles with the 12-point floor, the colour vision setting and its check tool, theme switching without `/reload`. Done when tests cover token parity across the three themes, contrast and the colour-vision palettes | to do |
+| UI-AC2 | Widget kit on Accord's: buttons (filled, tonal, outlined, text, and AU's danger), icon button, chips with a check, segmented control, select menu, text area, the themed tooltip, snackbar replacing the 4-second toasts, skeleton, side sheet, sortable table, gloss; the Material Symbols atlas (`symbols.tga`) with its tool, licence and credits, and `docs/specs/ui-icons.md`. Done when every existing view still opens and the offline tests are updated | to do |
+| UI-AC3 | Shell: one main window with the icon bar and the tabs (Journal, Relationships, Soul, Settings with full-width pages, Info); commands, the Speak button and key bindings open the right destination; saved window positions moved to the new window; the client's Settings canvas in one column. Done when the journal, relationships, soul, settings and about commands open their destination and nothing of the old windows is lost | to do |
+| UI-AC4 | The separate pieces on the new kit: the narrator (messages window) and its history, the Speak button, the NPC dialogue, the wizard and the consents, the romance popup, the emote wheel; the open UI bugs the new widgets fix. Done when each uses only kit widgets and theme tokens | to do |
+| UI-AC5 | All mockups rebuilt in the three themes, a design-system sheet, an Accord-vs-Unspoken comparison, wiki, README, README.it and CHANGELOG, an `in-game` issue listing what only the client can check | to do |
+
+Related open issues, each closed only by the step that really fixes it: #500 and #499 (colour vision, narrator contrast), #493, #492 and #491
+(on/off, settings grouping, values that only cycle forward), #507 and #503 (states and toasts, text size), #470 (font, lines, capitals), #488
+(Speak button quick menu), #469 (emote wheel caption), #452 (Esc in the wizard and the consents). Open questions for the owner are in section 11
+of the spec.
 
 ### GitHub issues
 

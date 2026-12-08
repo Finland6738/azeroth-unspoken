@@ -65,12 +65,13 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0055](0055-a-cast-on-oneself-and-a-cast-on-someone-else.md) | A cast on oneself and a cast on someone else | accepted (offline; the shares are hypotheses, the target of a potion untested in game) |
 | [0056](0056-pool-shares-the-npc-voice-and-short-lines-in-battle.md) | Pool shares: the NPC's voice and the short lines in battle | accepted (offline; the shares 0.6 and 0.85 are hypotheses, untested in game) |
 | [0057](0057-a-pick-that-does-not-grow-with-its-pools.md) | A pick that does not grow with its pools: weights read where the pick needs them, and the tiers of a large group kept as it loads | accepted (offline; untested in game) |
-| [0058](0058-nebula-ecosystem-look-and-credits.md) | The interface adopts the look and credits of the NEBULA ecosystem (FDCP), and replaces the flat bronze look | accepted (a plan, UI-ECO #284; supersedes the flat bronze look of #187; nothing built or seen in game yet) |
+| [0058](0058-nebula-ecosystem-look-and-credits.md) | The interface adopts the look and credits of the NEBULA ecosystem (FDCP), and replaces the flat bronze look | accepted (UI-ECO #284; supersedes the flat bronze look of #187; decisions 1 and 3, separate windows and two themes, superseded by 0064; untested in game) |
 | [0059](0059-a-radial-emote-wheel-held-on-a-key.md) | A radial emote wheel, held on a key the player binds | accepted (offline; untested in game: key state, emotes, sounds, cursor scale, look, timings) |
 | [0060](0060-the-bard-voice-and-sharing-a-piece.md) | The Bard voice: a box of its own colour for songs and verses, and a share the player asks for | accepted (offline; relaxes D16 only for an explicit share; untested in game: colour, icon, chat messages, pacing) |
 | [0061](0061-active-romance-flirt-answers-an-affinity-table-one-beloved-and-three-tone-tiers.md) | Active romance: flirt answers, an affinity table, one beloved and three tone tiers | accepted (design, step R0; built in R1-R4) |
 | [0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) | Same-sex flirts: an NPC always declines, in its own words | accepted (offline; amends 0037 and 0061; untested in game: `UnitSex` and `UnitRace` of a dialogue's NPC) |
 | [0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) | One folder per language, its texts split by context and built on demand | accepted (design and offline measures, step LANG-0; built in LANG-1 to LANG-4; amends 0025, 0048 and 0049; untested in game) |
+| [0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md) | The interface follows Azeroth Accord: Material 3 rules, three themes, colour vision and one main window | accepted (a plan, step UI-AC0 of #532; supersedes decisions 1 and 3 of 0058; nothing built or seen in game yet) |
 
 ## Pending decisions
 
