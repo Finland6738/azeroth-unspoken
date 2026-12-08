@@ -8,6 +8,150 @@ The reference specification is [docs/Immersion_Director_GDD_v1.0.md](docs/Immers
 In place of "Immersion Director", the product is called **Azeroth Unspoken**.
 Where the GDD and this file disagree, this file prevails.
 
+## Plan to 1.0 (from 2026-12-08)
+
+This section is the plan from today to 1.0. The sections after it are the history of the steps already done.
+
+On 2026-12-08:
+- the last release was **0.3.4** (2026-11-25);
+- `main` holds 18 merged PRs that are not released yet, among them the content waves W23–W31 and the LANG revamp (ADR 0063), which changes the install;
+- there are 134 open issues: the 131 findings of the review of 2026-12-06 (#524), the client-only checks of LANG (#530), the interface plan UI-AC (#532) and #258.
+
+Each open issue below belongs to one step. A step that finds an issue already fixed closes it with a note. An issue opened later goes to the step that touches the same files, or to the next milestone.
+
+### When to open a PR
+
+- **One step, one session, one PR.** A step groups issues that touch the same files, so two open PRs never edit the same code. One session runs at a time.
+  - Exception: a docs-only or read-only session, such as a step 0 of a plan, may run beside a code step if it touches none of its files.
+- **The PR is opened when the step is done**, not before. Done means:
+  - the local suite is green for a code step (CI `Tests` counts for a content wave);
+  - `check_docs`, `check_privacy` and, for anything that goes in the zip, `check_package` pass;
+  - the docs are updated in the same PR (CONTRIBUTING §5.9).
+- **The PR closes its issues** (`Closes #N`, one line each). It names the issues it found already fixed, and the checks only the game client can do.
+- **Merge** as soon as:
+  - `Docs rule` is green;
+  - the last CI run on `main` is green.
+
+  Squash merge with the PR title. `Tests` on the PR is not awaited until 1.0 (owner, 2026-11-25), but a red run on `main` is fixed before any other merge.
+- **A content wave** is its own PR and runs only when no code step is open, so the CHANGELOG and the archive never conflict.
+
+### When to release
+
+- **One minor release at the end of each milestone below** (0.4.0, 0.5.0, …), once every step of the milestone is merged and the last CI run on `main` is green. Never in the middle of a milestone, never with `main` red.
+- **A patch release (0.x.y)** comes out within a day, outside the milestones, for:
+  - a fix of a privacy leak, of lost saved data or of a Lua error at login or in combat;
+  - a content wave block that waits more than three weeks for its milestone.
+- **No more than about four weeks between two releases.** When a milestone takes longer, the merged part is released as it is.
+- **The owner gives the go for each release**, because it is public. The Regista proposes it when the milestone is done.
+
+### How to release
+
+1. **A release PR** "Release 0.x.0" that:
+   - sets `## Version:` in every `.toc`;
+   - moves `[Unreleased]` in the CHANGELOG to `[0.x.0] - <date>`, with "Upgrading from …" notes when the install changes;
+   - brings the status lines of `README.md` / `README.it.md` up to date;
+   - runs `check_package`.
+
+   Merge it like any PR.
+2. Tag `v0.x.0` on that merge commit, then run `python -I tools/package_release.py v0.x.0` (two zips in `build/`).
+3. **The GitHub release** from the tag gets:
+   - English notes taken from the CHANGELOG, with the upgrade notes first;
+   - the main zip;
+   - the 18+ zip (GitHub only, with its "optional, adults only" line).
+4. **CurseForge**: the owner uploads the main zip only, never the 18+ zip.
+5. **Optional but recommended before 0.4.0, 0.5.0 and 1.0:** a ten-minute smoke test in the client, done by the owner if possible. Log in, open every window, change language, `/au packs`. The smoke test is not a gate (owner rule: no in-game gates before 1.0); what it finds becomes a patch release.
+
+### The milestones
+
+| Milestone | Release | What | Steps |
+|---|---|---|---|
+| **M6 Fixes and languages** | **0.4.0** | The LANG revamp (done) and the review's high-priority bugs and quick wins | FX-1 … FX-5 |
+| **M7 Accord interface** | **0.5.0** | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5 |
+| **M8 Robustness and content 1** | **0.6.0** | The remaining engine, relationship and command bugs; waves W32–W45 | FX-6 … FX-8, waves |
+| **M9 New ideas and content 2** | **0.7.0** | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
+| **M10 Voices together** | **0.8.0** | Songs and poems review, resonance between addons, Social RP (old S10) | SR-1 … SR-3 |
+| **M11 Release 1.0** | **1.0.0** | In-game test pass, polish, the remaining ideas, `Tests` required again | V-1 … V-4 |
+
+The order is a choice. M6 comes first because:
+- `main` already holds a changed install (LANG) and a privacy bug is open (#330), and both should reach players soon;
+- the Accord interface changes every window and would hold a release back for weeks.
+
+UI-AC0 (docs only) runs now, beside M6. UI-AC1 starts after 0.4.0.
+
+#### M6 Fixes and languages → 0.4.0
+
+| Step | Issues | Model / effort |
+|---|---|---|
+| LANG-0 … LANG-4 | #525 (done, ADR 0063). Client-only checks: #530 | done |
+| **FX-1 Privacy and romance** | #330 B-02 (a romance line can reach public chat), #329 B-01, #479 M-09, #353 B-17, #424 B-53, #480 M-10 | Opus · high |
+| **FX-2 Events, quests and promises** | #483 M-13 first (the tests that hide the bugs), then #331 B-03, #332 B-04, #339 B-10, #444 B-63, #343 B-12, #345 B-13, #413 B-47 | Opus · high |
+| **FX-3 Memory and places** | #333 B-05, #334 B-06, #335 B-07 and #258, #407 B-44, #405 B-43, #411 B-46, #476 M-06 | Opus · medium |
+| **FX-4 Commands, saved data and the zip** | #391 B-36 (the licence in the zip, needed before any release), #389 B-35, #359 B-20, #361 B-21, #363 B-22, #369 B-25, #471 M-01, #474 M-04, #446 B-64, #485 M-15 | Sonnet · high |
+| **FX-5 Narrator, bard and docs truth** | #336 B-08, #337 B-09, #341 B-11, #473 M-03, #430 B-56, #434 B-58, #478 M-08; #399 B-40, #484 M-14, #397 B-39, #486 M-16 (move the history below to `docs/roadmap-history.md`) | Sonnet · high |
+| **Release 0.4.0** | The release PR and the GitHub release. Owner's go. | Sonnet · medium |
+
+#### M7 Accord interface → 0.5.0
+
+The plan and the owner's decisions are in #532:
+- one main window with an icon bar and tabs;
+- the narrator messages window stays separate;
+- the same three themes as Accord;
+- colour vision as in Accord.
+
+Each step also closes the UI findings its new parts fix:
+
+| Step | What, and the issues it closes | Model / effort |
+|---|---|---|
+| **UI-AC0** | ADR 0064, `docs/specs/ui-style.md` and `.it.md`, the destination map (docs only; running on 2026-12-08) | Opus · high |
+| **UI-AC1 Theme** | The Accord theme, M3 roles, state layers, shapes, colour vision. #500 U-13, #501 U-14, #499 U-12, #385 B-33, #470 B-77 | Opus · medium |
+| **UI-AC2 Widgets and icons** | Accord's widget kit and the Material Symbols atlas. #493 U-06, #498 U-11, #507 U-20, #502 U-15, #491 U-04, #371 B-26, #381 B-31, #458 B-70 | Opus · high |
+| **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | Opus · high |
+| **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #373 B-27, #375 B-28, #379 B-30, #367 B-24, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75 | Opus · medium |
+| **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue. #505 U-18, #506 U-19 | Sonnet · medium |
+| **Release 0.5.0** | As above. Owner's go; smoke test recommended (every window changed). | Sonnet · medium |
+
+#### M8 Robustness and content 1 → 0.6.0
+
+| Step | Issues | Model / effort |
+|---|---|---|
+| **FX-6 Relationships, NPCs and companion** | #347 B-14, #349 B-15, #351 B-16, #355 B-18, #421 B-51, #422 B-52, #426 B-54, #432 B-57, #482 M-12, #487 M-17, #481 M-11 | Opus · medium |
+| **FX-7 Engine, director and events** | #357 B-19, #393 B-37, #395 B-38, #436 B-59, #438 B-60, #440 B-61, #442 B-62, #475 M-05, #472 M-02, #401 B-41, #403 B-42, #409 B-45, #419 B-50 | Opus · medium |
+| **FX-8 Arcs, sharing and commands** | #387 B-34, #428 B-55, #415 B-48, #417 B-49, #456 B-69, #462 B-72, #477 M-07 | Sonnet · high |
+| **Waves W32–W45** | One wave per session, in the order of `docs/content/WAVES.md`, between the FX steps (never while one is open) | as each wave says |
+| **Release 0.6.0** | As above | Sonnet · medium |
+
+#### M9 New ideas and content 2 → 0.7.0
+
+| Step | Issues | Model / effort |
+|---|---|---|
+| **ID-1 Player-facing extras** | #508 N-01 ("What's new" after an update), #511 N-05 (journal search), #509 N-03 (page of the day) | Sonnet · high |
+| **ID-2 New contexts** | #510 N-04 (physical context), #512 N-06 (intensity per context), #513 N-07 (idle lines), #514 N-08 (holidays), #515 N-09 (achievements) | Opus · medium |
+| **ID-3 NPCs and professions** | #518 N-12 (banker, mail, auction), #520 N-14 (professions) | Sonnet · high |
+| **Waves W46–W59** | As in M8 | as each wave says |
+| **Release 0.7.0** | As above | Sonnet · medium |
+
+#### M10 Voices together → 0.8.0
+
+The owner asked for these after the last wave. Each starts with a plan the owner approves:
+
+| Step | What | Model / effort |
+|---|---|---|
+| **SR-1 Songs and poems review** | Expand the bard's repertoire | Opus · high |
+| **SR-2 Resonance between addons** | Nearby addons exchange voices, with the owner's design choices (ADR to write) | Opus · high |
+| **SR-3 Social RP** | Old step S10: protocol, consent, safety, scenes; release only where the transport is proven. #521 N-15 and #522 N-16 here. Needs the two-client test G4 | Opus · high |
+| **Release 0.8.0** | As above | Sonnet · medium |
+
+#### M11 Release 1.0 → 1.0.0
+
+| Step | What | Model / effort |
+|---|---|---|
+| **V-1 In-game pass** (owner) | G1–G4, `docs/G1_checklist.md`, #530, the `in-game` issue of UI-AC5 and every issue still labelled `in-game`. What fails becomes issues | owner |
+| **V-2 Fixes from the pass** | One or more FX steps, grouped by file as above | per step |
+| **V-3 Polish** (old S12) | Profiling, manual, privacy, troubleshooting, Definition of Done. The last ideas, done or moved past 1.0 with the owner: #516 N-10, #517 N-11, #519 N-13, #523 N-17. `Tests` becomes required again on `main` | Sonnet · medium |
+| **V-4 Release 1.0.0** | As above, with the smoke test | Sonnet · medium |
+
+The content target of old step S11 (1,000 intentions) is already exceeded by the waves.
+
 ## Starting state (before step S1)
 
 - The working prototype was called `VociDiAzeroth/`, now archived in `archive/VociDiAzeroth/` (separate engine and database, 374 IT/EN lines).
@@ -129,10 +273,10 @@ Where the GDD and this file disagree, this file prevails.
 | S8 | M2 Living NPC (v0.3) | NPC Alive: dialogue window, states, NPC register, archetypes | Sonnet · high | done on 2026-10-29 (169 IT/EN lines, 5 archetypes; closes #41 and #42; offline tests passed; real client not tested) |
 | ✋ G3 | M2 | **In-game test**: vertical slice B (innkeeper), steps 75–83 of `docs/G1_checklist.md` | user | to do (postponed like G1 and G2) |
 | S9 | M3 Personal Stories (v0.45) | Story Arcs with states and an evolved journal | Sonnet · high | done on 2026-10-29 (4 bilingual arcs, 33 IT/EN lines; offline tests passed; real client not tested) |
-| S10 | M4 Social Beta (v0.5) | Social RP: addon protocol, consent, safety | Opus · high | to do |
+| S10 | M4 Social Beta (v0.5) | Social RP: addon protocol, consent, safety | Opus · high | moved to step SR-3 of M10 (0.8.0), see "Plan to 1.0" |
 | ✋ G4 | M4 | **Test with two clients** (SP-06) | user | to do |
-| S11 | M5 Release (v1.0) | Content up to 1,000 intentions (also across several sessions) | Opus · high | to do |
-| S12 | M5 | Polish: accessibility, profiling, manual, privacy, troubleshooting, DoD | Sonnet · medium | to do |
+| S11 | M5 Release (v1.0) | Content up to 1,000 intentions (also across several sessions) | Opus · high | exceeded by the content waves; the release is M11, see "Plan to 1.0" |
+| S12 | M5 | Polish: accessibility, profiling, manual, privacy, troubleshooting, DoD | Sonnet · medium | moved to steps UI-AC (accessibility) and V-3 of M11, see "Plan to 1.0" |
 
 ### Postponed in-game tests
 
