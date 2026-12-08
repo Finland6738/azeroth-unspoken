@@ -95,7 +95,7 @@ function NS.PlaceName(s)
 	if type(s) ~= "string" or (issecretvalue and issecretvalue(s)) then return s end
 	local name = placeCache[s]
 	if name then return name end
-	name = NS.Lower(s):gsub("^the%s+", "")
+	name = NS.Lower(s):gsub("^the +", "")
 	if placeCount >= LOWER_CACHE_MAX then placeCache, placeCount = {}, 0 end
 	placeCache[s], placeCount = name, placeCount + 1
 	return name
