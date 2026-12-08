@@ -589,9 +589,7 @@ Il testo dei rapporti è sempre in **inglese**, qualunque lingua scelga: serve p
 - **R1.5 · Combattimento.** Durante un combattimento scrivi `/reload`. Finito il combattimento, scrivi `/au packs`.
     - **Cosa aspettarti:** nessun errore; dopo il combattimento la cartella della lingua è caricata e il contatore delle attese per il combattimento è almeno 1. Se il combattimento finisce prima che il gioco sia di nuovo pronto, il contatore può restare 0: annotalo.
     - **Cosa riportare:** la prima riga di `/au packs`.
-- **R1.6 · Una cartella mancante.** Con l'italiano scelto, alla selezione del personaggio togli la spunta a `Azeroth Unspoken: Italian` ed entra.
-    - **Cosa aspettarti:** in chat, una sola volta, `non si è potuta caricare la cartella AzerothUnspoken_itIT (DISABLED)` e che le frasi restano in inglese; le frasi arrivano in inglese, le finestre restano in italiano; nessun errore rosso. Rimetti la spunta dopo.
-    - **Cosa riportare:** il messaggio esatto (il motivo tra parentesi).
+- **R1.6 · (sostituito da R1.3b).** Dal passo LANG-3 (ADR 0063) togliere la spunta a una cartella di lingua non dà più il messaggio `(DISABLED)`: fai R1.3b.
 - **R1.7 · Memoria dopo i due continenti.** Dopo aver visitato i due continenti (R1.4), scrivi `/au prof copy`.
     - **Cosa aspettarti:** la memoria cresce poco rispetto a R1.2 (oggi i pacchetti regionali sono piccoli).
     - **Cosa riportare:** il testo.

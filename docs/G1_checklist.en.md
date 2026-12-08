@@ -78,9 +78,7 @@ Same steps as the section **R1** of [G1_checklist.md](G1_checklist.md) (R1.1 to 
 - **R1.5 · Combat.** During a fight type `/reload`. When the fight is over, type `/au packs`.
     - **Expect:** no error; after the fight the language folder is `loaded` and the waits for combat counter is at least 1. If the fight ends before the game is ready again, the counter may stay at 0: note it.
     - **Report:** the first line of `/au packs`.
-- **R1.6 · A missing folder.** With Italian chosen, untick `Azeroth Unspoken: Italian` on the character selection screen and enter.
-    - **Expect:** once in chat, the message that the folder `AzerothUnspoken_itIT` could not be loaded `(DISABLED)` (in Italian) and that the lines stay in English; the lines come in English, the windows stay Italian; no red error. Tick it again afterwards.
-    - **Report:** the exact message (the reason in brackets).
+- **R1.6 · (replaced by R1.3b).** Since LANG-3 (ADR 0063) an unticked language folder no longer gives the `(DISABLED)` message: do R1.3b.
 - **R1.7 · Memory after both continents.** After visiting both continents (R1.4), type `/au prof copy`.
     - **Expect:** the memory grows little compared with R1.2 (today the regional packs are small).
     - **Report:** the text.

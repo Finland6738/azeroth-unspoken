@@ -890,7 +890,7 @@ def settings_content(lang="en", theme="nebula", reload_needed=False, others_stat
         sec(key, fn)
     help_ = T("panel_help", 1291, 9)
     if reload_needed:
-        help_ = hexed("warn", T("packs_reload_needed", LANG_NAMES["it" if lang == "en" else "en"], LANG_NAMES[lang])) + "\n\n" + help_
+        help_ = hexed("warn", T("packs_reload_needed", ", ".join(LANG_NAMES[c] for c in ("en", "it")))) + "\n\n" + help_
     out.append(text(help_, "Body", "text-2", left=LABEL_X, top=cy + 2, width=S_CONTENT - 32))
     cy += 2 + _lines(help_, S_CONTENT - 32) * 17 + 16
     return "".join(out), cy

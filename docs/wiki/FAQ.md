@@ -45,7 +45,7 @@ Only if you turn that on (it is off by default), and only race, class and person
 ## Using it
 
 **Can I use the addon in Italian?**
-Yes. The addon starts in English. Click **Italiano** in the setup wizard or type `/au language it`: the interface and the lines switch to Italian. The command names stay English (`/au journal`, not `/au diario`). See [[Languages]].
+Yes. The addon starts in English. Click **Italiano** in the setup wizard or type `/au language it`: the interface and the lines switch to Italian at once, without a reload. The command names stay English (`/au journal`, not `/au diario`). See [[Languages]].
 
 **The narrator talks too much. / Too little.**
 Change the intensity: `/au intensity 30` for less, `/au intensity 70` for more. See [[Intensity and Prose Depth|Intensity-and-Depth]].

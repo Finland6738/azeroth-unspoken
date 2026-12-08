@@ -10,9 +10,9 @@ Azeroth Unspoken speaks **English** and **Italian**. Every line exists in both l
 - **If you already chose Italian**, an update keeps it: the saved choice is never changed.
 - **Command names are always English**, in both languages (see below).
 - The setting is shared by all characters on your account.
-- Phrase packs can add more languages. A new language appears in the list as soon as its pack is installed.
+- The list of languages is made of the language folders you have installed **and ticked** in the game's AddOns list. Phrase packs can add more: a new language appears as soon as its folder is installed and ticked.
 - **Spell names are not translated.** The game client gives the addon the spell name in the client's own language, so an English client reports English names. The curated Italian lines therefore never name the spell ("questo incantesimo" instead): an English name would stand out in the middle of an Italian sentence.
-- Only the language you chose is read into memory. The download contains both, and you do not need to delete the other one.
+- Only the language you chose is read at login. The download contains both, and you do not need to delete the other one.
 
 ## How to change it
 
@@ -26,17 +26,26 @@ Short form: `/au lang`. With no code, `/au language` lists the available languag
 
 > available languages: en = English, it = Italiano. Usage: /au language <code>
 
-### After a change: reload the interface
+### One language, one folder
 
-The windows, buttons and messages switch at once. **The lines need a reload of the interface.** To save memory, the addon reads the lines of the chosen language only, from its own folder (`AzerothUnspoken_enUS` or `AzerothUnspoken_itIT`), and the other language is never loaded. When you change language:
+Everything of a language is in one folder: its lines (general, class, race and place) and, for every language but English, its interface and its key binding names. The English interface is part of the addon itself, so there is always an interface, and any text missing in another language is shown in English.
 
-- the addon explains it in the chat and shows a box with a **Reload now** button (and a **Later** button);
-- the settings panel shows the same **Reload now** button until you reload;
-- you can also type `/reload` whenever you like.
+In the AddOns list on the character selection screen the two folders are called **Azeroth Unspoken: English** (`AzerothUnspoken_enUS`) and **Azeroth Unspoken: Italian** (`AzerothUnspoken_itIT`). Unticking one removes that language: it leaves the language list.
 
-Until you reload, the lines keep coming in the previous language. Nothing reloads without your click.
+- **The folder of your language is unticked:** the addon uses the first language still ticked (English first) and says so once in the chat. Your choice is kept: tick the folder again and your language comes back by itself.
+- **No language folder is ticked:** the interface is in English and the narrator has no lines. The addon says so once.
 
-Each language is one folder, listed on the character selection screen as *Azeroth Unspoken: English* or *Azeroth Unspoken: Italian*: untick it to remove that language's lines. If the folder of the chosen language is missing or unticked, the addon says so once in the chat and keeps the lines in English (see [[Troubleshooting]]).
+### Changing takes effect at once
+
+There is no need to reload. The addon loads the folder of the new language, and the windows, the messages, the key binding names and the lines switch together; the lines of the area you are in are prepared again in the new language over the next moments. Expect a short pause when you click (its real length in game is not measured yet). **In combat** the change waits for the end of the fight, and the chat says so.
+
+The previous language stays in memory until you reload the interface, because the game cannot unload a folder. Reloading only frees that memory, and nothing ever reloads without your click:
+
+- at the end of the [[setup wizard|First-Run-Wizard]], a box offers **Reload now** or **Later**;
+- the settings panel shows a **Reload now** button while two languages are in memory;
+- after `/au language` or a change in the settings, a chat line says so.
+
+If you switch back to a language you used earlier in the same session, its interface and general lines are there at once, but the lines of the places come back only after a reload.
 
 ![Illustrative mockup: the first-run guide in Italian](../design/mockups/png/wizard-1-it.png)
 
@@ -50,9 +59,9 @@ Each language is one folder, listed on the character selection screen as *Azerot
 
 *Illustrative mockup, not an in-game screenshot: an inscription read in Italian.*
 
-![Illustrative mockup: the reload dialog after a change of language](../design/mockups/png/consent-reload.png)
+![Illustrative mockup: the reload dialog at the end of the guide](../design/mockups/png/consent-reload.png)
 
-*Illustrative mockup, not an in-game screenshot: after a change of language, a dialog offers to reload the interface.*
+*Illustrative mockup, not an in-game screenshot: at the end of the guide after a change of language, a dialog offers to free the memory of the previous one.*
 
 ## Gender in Italian
 
@@ -68,7 +77,7 @@ In the same way, any text the addon shows that is missing in Italian is shown in
 
 ## Key bindings
 
-The names of the [[key bindings|Commands]] in the game's Keybindings screen follow your **game client's** language (English or Italian), because the game reads them before the addon knows your choice.
+The names of the [[key bindings|Commands]] in the game's Keybindings screen follow **the language you chose in the addon**, not your game client's: an Italian client with English chosen shows English names. If the Keybindings screen is open while you change language, close it and open it again (not tried in game yet).
 
 ## Tips
 

@@ -8,108 +8,56 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
-### LANG-3: a language follows its folder, and changes without a reload (ADR 0063)
-
-A language is now everything in its folder, its interface included, and the list of languages is the folders you tick
-in the AddOns list. Changing language takes effect at once.
-
-- **Changed:** the Italian interface, its grammar (class and race names) and its key binding names moved from
-  `AzerothUnspoken/Data/itIT/` into `AzerothUnspoken_itIT/Interface/`. English stays in the core and is the fallback of
-  every other language, one text or name at a time. Old `Data/itIT` files left on disk by an update never load.
-- **Changed:** the wizard, the settings and `/au language` offer only the languages whose folder is installed and
-  ticked, with the name from its `.toc`. If the folder of your language is unticked, the addon uses the first one ticked
-  (English first), says so once, and keeps your choice: tick the folder again and your language comes back.
-- **Changed:** a change of language no longer waits for `/reload`: the new folder loads at once (after the fight, in
-  combat), the interface and the lines switch together, and the area you are in is built again in the new language.
-  Choosing *Italiano* in the first step of the wizard makes the next step Italian. The previous language stays in
-  memory until `/reload`, which the settings offer with **Reload now** (never without a click); its regional lines
-  come back only after a reload.
-- **Changed:** the key binding names follow the language chosen in the addon, not the game client's: an Italian client
-  with English chosen now shows English names.
-- **Fixed:** a language loaded after the login kept the texts of other classes' and races' rules waiting in memory.
-- **Added:** `docs/ADD_A_LANGUAGE.md`, and one list of languages for the tools (`tools/languages.py`): adding a language is
-  a folder and one line there, with no change to the code of the core. `/au packs` and `/au prof` show how long each
-  language folder took to load and the last change of language.
-- **Measured** (lupa, not the client; Italian, an orc warrior): a change of language costs 0.31 s of CPU in one frame at
-  today's content (0.90 s at three times it), then the area is rebuilt over frames; it keeps 4.6 MB more until
-  `/reload` (12.3 MB at 3×) instead of 10.6 MB (32.9 MB). The change does not wait for a loading screen; the real time is
-  checked in game with `/au prof`. Rules, texts and seeded picks are identical.
-- **Not tried in the game client:** the AddOns list's ticked state as the addon reads it, the key binding names set by a
-  language folder, and the time of a change of language.
-
-### LANG-2: only your class and race are built (ADR 0063)
-
-Inside the language folder, the lines of one class or one race are now plain text that is built only for your
-character: your class and race are built at login, the other classes and races are dropped without being built. The regional
-lines of the places you have not visited yet are packed in the background, a few milliseconds per frame, outside combat.
-
-- **Changed:** `Texts/Classes/` and `Texts/Races/` hold one source per pack (`NS:RegisterContextTexts("class:warrior",
-  ...)`) instead of an `AddTexts` table. No line and no id changed: the rules, their texts in the same order, and the
-  picks of the same seed are identical before and after.
-- **Added:** guard 2 of ADR 0063: after the language loads and after a rules folder loads, the sources of the areas not
-  built are cut and encoded by a background job, at most `Packs.BUDGET_MS` (4 ms) a frame, never in combat and never
-  while a change of area runs.
-- **Added:** `/au packs` lists what is built now (the general lines, your class, your race, the region and the area),
-  how many class and race sources were let go, and the background encoding. The validator reports `contextNotBuilt`
-  (a source of your own class or race that was not built) and `contextNotOwn`.
-- **Measured** (lupa, not the client; Italian, an orc warrior, against LANG-1): at today's content, memory at login
-  24.8 → 21.7 MB, after the first area 29.0 → 25.5 MB, highest point of the journey 29.0 → 26.7 MB; at three times
-  today's content 56.0 → 47.4, 66.9 → 56.8 and 66.9 → 60.1 MB. The background encoding costs 0.7 s of CPU over about
-  240 frames after login at today's content (2.3 s over about 770 frames at 3×), at most about 5 ms in a frame.
-  Loading a second language without `/reload` (a later step) keeps 10.6 MB instead of 23.2 MB, since the other classes'
-  and races' texts are never built. Rules, texts and seeded picks are identical.
-- **Fixed (bench):** `Tests/bench_lang_folder.py` read every file twice during the login load, which moved the highest
-  memory it measured there; that figure depends on the phase of the collector (ADR 0063, "Measured after LANG-2").
-- **Tools:** the archive reads and writes the new form, and `cli export` puts a new class or race line inside the source
-  of its pack; the round trip is still an empty diff. `Tests/bench_lang_folder.py` drives the real background job.
-- **Not tried in the game client:** the time of the login and of the background job, and the memory, in the client.
-
-### LANG-1: one folder per language (ADR 0063)
+### Languages: one folder per language (for 0.4.0, ADR 0063, #525)
 
 Each language is now **one folder**, shown in the AddOns list as *Azeroth Unspoken: English* and *Azeroth Unspoken:
-Italian*: it holds every line of that language, and unticking it removes them. The interface texts stay in the addon
-until a later step (#525).
+Italian*. It holds everything of that language: its lines and, for every language but English, its interface and key
+binding names. Unticking it removes the language. Changing language takes effect at once, without `/reload`. No line
+and no phrase id changed, and your settings, journal and relationships are not touched.
 
-**If you update an older version:** delete every `AzerothUnspoken*` folder from `Interface\AddOns`, then copy the new
-ones. If you copy over the old ones, the four folders `AzerothUnspoken_Kalimdor_enUS`, `AzerothUnspoken_Kalimdor_itIT`, `AzerothUnspoken_EasternKingdoms_enUS` and `AzerothUnspoken_EasternKingdoms_itIT` stay on disk: the addon never loads them, says
-so once, and you can delete them. Settings, journal and relationships are not touched.
+**Upgrading from 0.3.x:** delete every `AzerothUnspoken*` folder from `Interface\AddOns`, then extract the new zip. If
+you copy over the old folders instead, `AzerothUnspoken_Kalimdor_enUS`, `AzerothUnspoken_Kalimdor_itIT`,
+`AzerothUnspoken_EasternKingdoms_enUS` and `AzerothUnspoken_EasternKingdoms_itIT` stay on disk, as do the old
+`AzerothUnspoken\Data\itIT` files. They do no harm: they are never loaded, the addon names the old folders once, and you
+can delete them.
 
-- **Changed:** the lines of the regions moved into the language folders; inside them the texts are split by context
-  (`Texts/General/`, `Classes/`, `Races/`, `Continents/`, `Dungeons/`, `Regions/<Continent>/`), with the same tree and
-  file names in both languages. The base lines of one class or one race are now in the file of that class or race. No
-  line and no id changed, and the same picks come out of the same seed.
-- **Changed:** the regional lines of your language are now **read at login** with the language, and still built only in
-  the area you are in. In lupa (not the client), at today's content: about +53 ms of CPU and +7 MB (ADR 0063).
-- **Removed:** the four regional text folders. The regional rules folders keep their names.
-- **Added:** a notice, once per version, in the chat and in the settings, when a folder of an earlier version is on
-  disk; and "update every folder together" when a language folder was not updated with the addon.
-- **Fixed:** the memory bound on visited areas (`Packs:Trim`) never releases an area that was not visited, whose lines
-  are now in memory from login; and the lines of a continent whose rules folder is missing are not prepared for nothing.
-- **Tools:** `tools/install_addon.py` removes the folders of earlier versions from `AddOns`; the authoring archive
-  writes a new line into the file of its class, race, category, continent or area; `Tests/check_package.py` compares the
-  language trees and fails when the regional sources read at login pass 75% of the bound.
-- **Not tried in the game client:** the loading of the new folders, their titles in the AddOns list, the notices
-  (`C_AddOns.DoesAddOnExist`, `GetAddOnMetadata`) and the real login time and memory.
+For players:
 
-### LANG-0: one folder per language, the decision and the measures (ADR 0063)
+- **Changed:** the wizard, the settings and `/au language` offer only the languages whose folder is installed and
+  ticked. If the folder of your language is unticked, the addon uses the first one ticked (English first), says so
+  once and keeps your choice: tick the folder again and your language comes back.
+- **Changed:** a change of language loads the new folder at once (after the fight, in combat): interface and lines
+  switch together, and the area you are in is prepared again. Choosing *Italiano* in the first step of the wizard makes
+  the next step Italian. The previous language stays in memory until a reload, offered by **Reload now** in the
+  settings and at the end of the wizard, never without a click; its regional lines come back only after a reload.
+- **Changed:** key binding names follow the language chosen in the addon, not the game client's.
+- **Changed:** the regional lines of your language are read at login with the language, and still prepared only in the
+  area you are in. Only the lines of your own class and race are built, and the lines of places not visited yet are
+  packed in the background, outside combat, so they take less memory.
+- **Removed:** the four folders of regional lines. The two continent folders, which hold the rules, keep their names.
+- **Added:** a notice when a folder of an earlier version is on disk (once per version, in the chat and in the
+  settings), and "update every folder together" when a language folder was not updated with the addon. `/au packs` and
+  `/au prof` show what is built and how long the language folders and a change of language took.
 
-By the owner's decision of 2026-12-07 each language will become **one folder** in the AddOns list, holding its
-phrases, its regional texts and its interface (tracking issue #525). This step changes nothing in the addon: it writes
-the decision and measures it first.
+For pack authors and developers:
 
-- **Added:** [ADR 0063](docs/adr/0063-one-folder-per-language-texts-by-context-built-on-demand.md): the folder tree
-  and where a new line goes, when each context is built and let go (race files proposed with their numbers, faction
-  not), the change of language that loads the new folder at once, key binding names that follow the addon's language,
-  the retired folders, what changes against ADR 0025 and D4, the APIs still untested in game, and the plan of LANG-1 to
-  LANG-4. ADR 0025, 0048 and 0049 get a short update pointing to it.
-- **Added:** `Tests/bench_lang_folder.py`: today's folders against one folder per language at 1×, 3× and 5× today's
-  content, in throwaway copies outside the addon tree. In lupa (not the client), Italian, at today's content: the login
-  reads 11.6 MB instead of 5.0 MB (+53 ms of CPU, +6.6 MB), and after the first area the memory is within 3.4 MB of
-  today's. **Verdict: go**, with two guards: at about 4.6× today's content the sources read at login would pass the
-  bound of `Packs:Trim`, which would then release areas never visited; so `Trim` will release only areas visited
-  (LANG-1) and idle sources will be encoded in the background (LANG-2). With both, the highest memory of a journey
-  through every area equals today's.
-- **Docs:** the ADR index, and a LANG section in `ROADMAP.md` (LANG-0 done, LANG-1 to LANG-4 to do).
+- Inside a language folder the texts are split by context (`Texts/General/`, `Classes/`, `Races/`, `Continents/`,
+  `Dungeons/`, `Regions/<Continent>/`), the same tree in every language; class and race files are
+  `NS:RegisterContextTexts` sources. The validator reports `contextNotBuilt` and `contextNotOwn`. The external pack
+  format keeps working.
+- Adding a language is a folder and one line in `tools/languages.py` ([Add a language](docs/ADD_A_LANGUAGE.md)); the
+  core names no language but English.
+- `tools/install_addon.py` removes the folders of earlier versions; `Tests/check_package.py` compares the language
+  trees and bounds the regional sources read at login; `Tests/bench_lang_folder.py` has the measures. Rules, texts and
+  seeded picks are identical to before.
+- **Fixed:** areas not visited are never released to save memory; a language loaded after login keeps no texts of
+  other classes and races waiting.
+- **Docs:** wiki, mockups and READMEs describe the new folders; a mockup of the AddOns list was added.
+
+Measured offline in lupa, **not in the game client** (Italian, an orc warrior, today's content): memory 21.7 MB at
+login and 26.7 MB at the highest point of a journey; a change of language takes 0.31 s of CPU in one frame and keeps
+4.6 MB more until `/reload`. The figures at other scales are in ADR 0063. What only the client can check is listed in
+the `in-game` issue #530.
 
 ### Same-sex flirts, always declined (ADR 0062)
 
