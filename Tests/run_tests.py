@@ -151,7 +151,13 @@ check(wheel_ is not None and "default" not in wheel_.group(1).lower(), "and has 
 boot_ = open(os.path.join(ADDON, "Core", "Bootstrap.lua"), encoding="utf-8").read()
 for m_ in re.finditer(r'<Binding name="(\w+)"[^>]*>\s*(\w+)\(', bindings):
     check(G[m_.group(2)] is not None, f"{m_.group(1)}: {m_.group(2)} exists after the load")
-    check(boot_.count(f"BINDING_NAME_{m_.group(1)} = ") == 2, f"{m_.group(1)}: a name in English and in Italian")
+    # ADR 0063 (LANG-3): the English name in the core (NS.BINDING_NAMES), the Italian one in its folder
+    # (AzerothUnspoken_itIT/Interface/Bindings.lua), set for the language chosen in the addon
+    key_ = m_.group(1)[len("AZEROTHUNSPOKEN_"):]
+    it_names_ = NS.languages["it"] and NS.languages["it"].bindings
+    check(bool(NS.BINDING_NAMES[key_]) and G["BINDING_NAME_" + m_.group(1)] == NS.BINDING_NAMES[key_]
+          and bool(it_names_ and it_names_[key_]), f"{m_.group(1)}: a name in English and in Italian")
+check("GetLocale" not in boot_, "the key binding names do not follow the client's locale (ADR 0063)")
 for f in toc_files(ADDON, ADDON_NAME):
     check(os.path.isfile(os.path.join(ADDON, f.replace("\\", "/"))), f"file del .toc esistente: {f}")
 for f in ("Integration\\ChatGateway.lua", "UI\\NarratorFrame.lua", "Systems\\Director.lua", "UI\\Wizard.lua"):
