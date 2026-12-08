@@ -355,8 +355,9 @@ def discover(root):
         if not (d.startswith(base) and os.path.isfile(toc)):
             continue
         meta, files = parse_toc(toc)
-        # C0b: the dictionary of the compact sources (tools/build_codec.py) is not content
-        files = [f for f in files if os.path.basename(f) != "Codec.lua"]
+        # C0b: the dictionary of the compact sources (tools/build_codec.py) is not content; ADR 0063 (LANG-3): nor the
+        # interface, grammar and key binding names of a language folder (Interface/), which the archive does not hold
+        files = [f for f in files if os.path.basename(f) != "Codec.lua" and not f.startswith("Interface/")]
         lang, region = meta.get("X-AzerothUnspoken-Language"), meta.get("X-AzerothUnspoken-Region")
         if d == base:
             out += [("rules", "%s/%s" % (d, f), None, None) for f in files if re.match(r"Data/Registry[A-Za-z]*\.lua$", f)]
