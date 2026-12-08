@@ -201,15 +201,18 @@ local function Trp3(rest, db)
 end
 
 local function Language(rest, db)
+	-- ADR 0063 §7: the languages whose folder is ticked in the AddOns list
 	local code = NS.Config:NormalizeLocale(rest)
+	if code and not NS.Packs:IsAvailable(code) then code = nil end
 	if code then
 		db.locale = code
-		NS:Print(NS:L("lang_set", NS.languages[code].name))
+		NS:Print(NS:L("lang_set", NS.Packs:LanguageName(code)))
 		NS.Packs:OnLanguageChanged()
+		NS.Config:Changed("locale")
 	else
 		local names = {}
-		for _, c in ipairs(NS.languageOrder) do
-			table.insert(names, c .. " = " .. NS.languages[c].name)
+		for _, c in ipairs(NS.Packs:Languages()) do
+			table.insert(names, c .. " = " .. NS.Packs:LanguageName(c))
 		end
 		NS:Print(NS:L("lang_list", table.concat(names, ", ")))
 	end
@@ -339,7 +342,7 @@ end
 
 local function Stats()
 	local total, byEvent = NS.Engine:Stats(NS:TextLang())
-	NS:Print(NS:L("stats", total, NS.languages[NS:TextLang()].name))
+	NS:Print(NS:L("stats", total, NS.Packs:LanguageName(NS:TextLang())))
 	local keys = {}
 	for ev in pairs(byEvent) do table.insert(keys, ev) end
 	table.sort(keys)

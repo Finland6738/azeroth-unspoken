@@ -577,9 +577,12 @@ Il testo dei rapporti è sempre in **inglese**, qualunque lingua scelga: serve p
 - **R1.2 · Memoria all'accesso.** Dopo un minuto scrivi `/au prof copy`.
     - **Cosa aspettarti:** la memoria (ora somma l'addon e le cartelle caricate).
     - **Cosa riportare:** il testo.
-- **R1.3 · Cambio di lingua e ricaricamento.** Nelle impostazioni clicca **Lingua delle frasi** fino a **Italiano**.
-    - **Cosa aspettarti:** le finestre passano subito all'italiano; in chat un messaggio spiega che le frasi arrivano al prossimo ricaricamento; compare una finestra con **Ricarica adesso** e **Più tardi**, e nel pannello un pulsante **Ricarica adesso**. Prima di cliccare, `/au muse` dà ancora una frase in inglese. Clicca **Ricarica adesso**: dopo il ricaricamento `/au packs` mostra `AzerothUnspoken_itIT ... caricata` e `AzerothUnspoken_enUS ... non caricata`, e le frasi sono in italiano.
-    - **Cosa riportare:** se la finestra compare (o solo il messaggio in chat), se il ricaricamento parte dal pulsante, le righe di `/au packs` dopo.
+- **R1.3 · Cambio di lingua senza ricaricare (ADR 0063, LANG-3).** Nelle impostazioni clicca **Lingua delle frasi** fino a **Italiano**.
+    - **Cosa aspettarti:** una breve pausa, poi le finestre passano all'italiano; in chat una riga dice che l'addon ora è in italiano e che l'inglese resta in memoria fino a `/reload`; `/au muse` dà subito una frase **italiana**; nel pannello c'è un pulsante **Ricarica adesso** (nessuna finestra si apre da sola). `/au packs` mostra `AzerothUnspoken_itIT ... caricata (N ms)` e una riga sull'ultimo cambio di lingua; `/au prof copy` ha "Last change of language: en to it, N ms in one call". Apri *Opzioni → Comandi → AddOn*: i nomi dei tasti di Azeroth Unspoken sono in italiano. Clicca **Ricarica adesso**: dopo il ricaricamento è caricata solo la cartella italiana.
+    - **Cosa riportare:** quanto è sembrata lunga la pausa, la riga "Last change of language" di `/au prof copy`, i nomi dei tasti prima e dopo (se puoi, con la finestra dei comandi aperta durante il cambio), le righe di `/au packs`.
+- **R1.3b · Una cartella di lingua senza spunta.** Alla selezione del personaggio togli la spunta a `Azeroth Unspoken: Italian` con l'italiano scelto, poi entra.
+    - **Cosa aspettarti:** un solo avviso in chat che la cartella italiana è spenta e l'addon usa l'inglese; le impostazioni e `/au language` offrono solo l'inglese. Rimetti la spunta ed entra: l'addon torna in italiano, senza scegliere nulla.
+    - **Cosa riportare:** l'avviso, l'elenco delle lingue, se l'italiano è tornato da solo.
 - **R1.4 · Cambio di continente.** Fuori dal combattimento prendi una nave, uno zeppelin o un portale per l'**altro continente**. Appena arrivato scrivi `/au packs`; poi torna indietro e ripeti.
     - **Cosa aspettarti:** all'arrivo `regione eastern` (o `kalimdor`), la cartella del nuovo continente caricata; al ritorno i caricamenti non aumentano (le cartelle restano caricate), aumentano costruzioni e rilasci. Nessun blocco del gioco oltre la schermata di caricamento.
     - **Cosa riportare:** le righe di `/au packs` all'andata e al ritorno; se hai notato un blocco, quando e quanto.

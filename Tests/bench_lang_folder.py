@@ -514,22 +514,37 @@ function BENCH_CHANGE(region, area, peak)
 	local kept, idle = Packs:SourceBytes()
 	return before, top, BENCH_MEM(), frames, loads, kept, idle
 end
--- a change of language without /reload: the folder of the other language is loaded at once (its files run in one call)
+-- a change of language without /reload (LANG-3, ADR 0063 section 7): the real path of a click in the settings. The folder
+-- of the other language is loaded at once (its files run in one LoadAddOn call), the previous language's regional
+-- sources are let go and the area the character is in is built again over frames; then guard 2 encodes the new
+-- regional sources in the background. Before LANG-3 the script only timed LoadLanguage
 function BENCH_SWITCH(lang)
 	local NS = AzerothUnspoken
+	local Packs, Engine = NS.Packs, NS.Engine
 	local before = BENCH_MEM()
 	NS.db.locale = lang
 	local t0 = clock()
-	NS.Packs:LoadLanguage(lang)
-	local ms = clock() - t0
-	local after = BENCH_MEM()
-	-- the texts of rules never registered (other classes and races: Engine:ForgetSkipped ran at login) wait as pending
-	-- tables; what they cost is what an engine that still dropped them would save
-	local Engine, n = NS.Engine, 0
-	for id in pairs(Engine.pendingTexts) do
-		if not Engine.ordOf[id] then Engine.pendingTexts[id] = nil; n = n + 1 end
+	NS.Packs:OnLanguageChanged()
+	local click = clock() - t0
+	local loadMs = Packs.switch and Packs.switch.ms or 0
+	local frames, rebuild, top = 0, 0, 0
+	while Packs.job do
+		local t = clock()
+		Packs:Step()
+		local d = clock() - t
+		frames, rebuild = frames + 1, rebuild + d
+		if d > top then top = d end
 	end
-	return ms, before, after, BENCH_MEM(), n
+	local enc0, encF0 = BENCH.encodeMs, BENCH.encodeFrames
+	BENCH_ENCODE()
+	local after = BENCH_MEM()
+	-- the texts of rules never registered (other classes and races) left waiting as pending tables: none since LANG-3
+	local n = 0
+	for id in pairs(Engine.pendingTexts) do
+		if not Engine.ordOf[id] then n = n + 1 end
+	end
+	return loadMs, click, frames, rebuild, top, BENCH.encodeMs - enc0, BENCH.encodeFrames - encF0, before, after, n,
+		Packs.switch and Packs.switch.freed or 0
 end
 function BENCH_RELEASED()
 	local Packs, out = AzerothUnspoken.Packs, {}
@@ -620,8 +635,12 @@ def measure(dest, lang, own, policy, keep_kb, budget):
                      "released": released, "never_visited_released": bad})
     errors = list(lua.eval("function() return BENCH_ERRORS() end")().values())
     other = "en" if short != "en" else "it"
-    switch_ms, switch_before, switch_after, switch_dropped, orphans = lua.eval(
+    (switch_ms, switch_click_ms, switch_frames, switch_rebuild_ms, switch_frame_max, switch_encode_ms,
+     switch_encode_frames, switch_before, switch_after, orphans, switch_freed) = lua.eval(
         "function(l) return BENCH_SWITCH(l) end")(other)
+    # the LoadAddOn of the other language's folder, in the bench's clock (CPU of the thread): the CPU of its files
+    other_folder = BASE + "_" + {"en": "enUS", "it": "itIT"}.get(other, other)
+    switch_ms = sum(dict(x)["ms"] for x in G.FILE_LOG.values() if dict(x)["folder"] == other_folder)
     compact_ms = lua.eval("function() return BENCH.compactMs end")()
     encode_ms, encode_frames, encode_max = lua.eval(
         "function() return BENCH.encodeMs, BENCH.encodeFrames, BENCH.encodeMax end")()
@@ -635,8 +654,10 @@ def measure(dest, lang, own, policy, keep_kb, budget):
             "encode_max_ms": encode_max, "contexts_built": contexts[0], "contexts_released": contexts[1],
             "contexts_released_kb": contexts[2] / 1024, "rows": rows, "defects": sorted(defects), "first_defect": first_defect,
             "errors": errors, "load_calls": load_calls, "switch_to": other, "switch_ms": switch_ms,
+            "switch_click_ms": switch_click_ms, "switch_frames": switch_frames, "switch_rebuild_ms": switch_rebuild_ms,
+            "switch_frame_max_ms": switch_frame_max, "switch_encode_ms": switch_encode_ms,
+            "switch_encode_frames": switch_encode_frames, "switch_freed_kb": switch_freed / 1024,
             "switch_kb": switch_after - switch_before, "switch_orphans": orphans,
-            "switch_dropped_kb": switch_dropped - switch_before,
             "folder_ms": {f"{x['folder']}/{x['file']}": round(x["ms"], 2) for x in files if x["folder"] != BASE}}
 
 
@@ -667,8 +688,11 @@ def summarize(r):
         "login_before_encode_mb": mb(r["login_before_encode_kb"]), "encode_login_ms": r["encode_login_ms"],
         "encode_login_frames": r["encode_login_frames"], "encode_ms": r["encode_ms"], "encode_frames": r["encode_frames"],
         "encode_max_ms": r["encode_max_ms"],
-        "switch_ms": r["switch_ms"], "switch_mb": mb(r["switch_kb"]), "switch_dropped_mb": mb(r["switch_dropped_kb"]),
-        "switch_orphans": r["switch_orphans"],
+        "switch_ms": r["switch_ms"], "switch_mb": mb(r["switch_kb"]), "switch_orphans": r["switch_orphans"],
+        "switch_click_ms": r["switch_click_ms"], "switch_frames": r["switch_frames"],
+        "switch_rebuild_ms": r["switch_rebuild_ms"], "switch_frame_max_ms": r["switch_frame_max_ms"],
+        "switch_encode_ms": r["switch_encode_ms"], "switch_encode_frames": r["switch_encode_frames"],
+        "switch_freed_mb": r["switch_freed_kb"] / 1024,
     }
 
 
@@ -732,9 +756,12 @@ def main(argv):
                 print(f"  areas released before their first visit: {s['defects']}"
                       + (f" (first at step {s['first_defect'][0]}, entering {s['first_defect'][1]}: "
                          f"{s['first_defect'][2]})" if s["first_defect"] else "") + f"; errors in /au debug {s['errors']}")
-                print(f"  switch to {r['switch_to']} without /reload: {s['switch_ms']:.0f} ms CPU in one call, "
-                      f"+{s['switch_mb']:.1f} MB until /reload, +{s['switch_dropped_mb']:.1f} MB without the texts of "
-                      f"the {s['switch_orphans']} ids of other classes and races")
+                print(f"  switch to {r['switch_to']} without /reload: LoadAddOn {s['switch_ms']:.0f} ms CPU in one call, "
+                      f"the click's frame {s['switch_click_ms']:.0f} ms; the area again over {s['switch_frames']} frames "
+                      f"({s['switch_rebuild_ms']:.0f} ms, at most {s['switch_frame_max_ms']:.1f} ms in one); guard 2 "
+                      f"{s['switch_encode_ms']:.0f} ms over {s['switch_encode_frames']} frames; +{s['switch_mb']:.1f} MB "
+                      f"until /reload ({s['switch_freed_mb']:.1f} MB of the previous regional sources let go); "
+                      f"{s['switch_orphans']} texts of other classes and races left waiting")
                 for e in r["errors"][:3]:
                     print(f"    {e}")
                 sys.stdout.flush()

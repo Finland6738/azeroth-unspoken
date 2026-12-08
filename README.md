@@ -89,7 +89,7 @@ The latest release is **0.3.4**, a development preview like the first ones (0.1.
 
 The `Tests`, `docs` and `archive` folders and the rest of the repository are not needed by the game: do not copy them.
 
-To update, delete every `AzerothUnspoken*` folder and copy the new ones (a new version can add or retire folders). Changing the language of the lines needs a reload of the interface, which the addon offers with a button. Your settings live in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` and, per character, in `AzerothUnspokenCharacterDB.lua`: they are left untouched.
+To update, delete every `AzerothUnspoken*` folder and copy the new ones (a new version can add or retire folders). Changing the language takes effect at once (the interface and the lines together); the previous language stays in memory until a reload, which the addon offers with a button. The languages offered are the language folders ticked in the AddOns list. Your settings live in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` and, per character, in `AzerothUnspokenCharacterDB.lua`: they are left untouched.
 
 ## First launch
 

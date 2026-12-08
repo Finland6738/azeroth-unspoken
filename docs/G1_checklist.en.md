@@ -66,9 +66,12 @@ Same steps as the section **R1** of [G1_checklist.md](G1_checklist.md) (R1.1 to 
 - **R1.2 · Memory at login.** After a minute type `/au prof copy`.
     - **Expect:** the memory (it now adds up the addon and the loaded folders).
     - **Report:** the text.
-- **R1.3 · Changing language and reloading.** In the settings click **Phrase language** until **Italiano**.
-    - **Expect:** the windows switch to Italian at once; a chat message explains that the lines come with the next reload; a box with **Reload now** and **Later** appears, and the panel shows a **Reload now** button. Before clicking, `/au muse` still gives an English line. Click **Reload now**: after the reload `/au packs` shows the Italian folder loaded and the English one not loaded (the words are Italian now), and the lines are Italian.
-    - **Report:** whether the box appears (or only the chat message), whether the button reloads, the lines of `/au packs` afterwards.
+- **R1.3 · Changing language without reloading (ADR 0063, LANG-3).** In the settings click **Phrase language** until **Italiano**.
+    - **Expect:** a short pause, then the windows switch to Italian; a chat line says the addon is now in Italian and English stays in memory until `/reload`; `/au muse` gives an **Italian** line at once; the panel shows a **Reload now** button (no box opens by itself). `/au packs` shows `AzerothUnspoken_itIT ... caricata (N ms)` and a line on the last change of language; `/au prof copy` has "Last change of language: en to it, N ms in one call". Open *Options → Keybindings → AddOns*: the names of the Azeroth Unspoken keys are Italian. Click **Reload now**: after the reload only the Italian folder is loaded.
+    - **Report:** how long the pause felt, the "Last change of language" line of `/au prof copy`, the key binding names before and after (with the key bindings window open during the change, if you can), the lines of `/au packs`.
+- **R1.3b · A language folder unticked.** At the character selection screen untick `Azeroth Unspoken: Italian` with Italian chosen, then enter.
+    - **Expect:** one chat notice that the Italian folder is off and the addon uses English; the settings and `/au language` offer English only. Tick it again and enter: the addon is Italian again, with no choice to make.
+    - **Report:** the notice, the language list, whether Italian came back by itself.
 - **R1.4 · Changing continent.** Out of combat take a boat, a zeppelin or a portal to the **other continent**. On arrival type `/au packs`; then go back and repeat.
     - **Expect:** on arrival `region eastern` (or `kalimdor`) and the folder of the new continent `loaded`; on the way back the loads do not grow (the folders stay loaded), builds and drops do. No freeze beyond the loading screen.
     - **Report:** the lines of `/au packs` both ways; if you noticed a freeze, when and how long.

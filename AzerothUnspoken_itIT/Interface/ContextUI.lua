@@ -1,5 +1,5 @@
 -- Testi dell'interfaccia in italiano per l'interlocutore e il luogo (S6c): ruoli, tratti, comandi /au place e /au who.
-local ADDON, NS = ...
+local NS = AzerothUnspoken   -- the Italian folder (LoadOnDemand, ADR 0063): the core is loaded first
 
 NS:RegisterLanguage("it", {
 	ui = {

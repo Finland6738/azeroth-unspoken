@@ -22,46 +22,31 @@ NS.version = "0.3.4"
 AzerothUnspoken = NS     -- API pubblica per i pacchetti di frasi, le macro e il debug
 
 BINDING_HEADER_AZEROTHUNSPOKEN = "Azeroth Unspoken"
--- nomi dei tasti: la schermata dei comandi si legge prima che l'utente scelga la lingua dell'addon
--- (Compat is not loaded yet: the call is protected here)
-if GetLocale and select(2, pcall(GetLocale)) == "itIT" then
-	BINDING_NAME_AZEROTHUNSPOKEN_SPEAK = "Conferma e pronuncia la frase proposta (o improvvisa)"
-	BINDING_NAME_AZEROTHUNSPOKEN_PAUSE = "Pausa immediata del narratore (attiva/disattiva)"
-	BINDING_NAME_AZEROTHUNSPOKEN_REROLL = "Cambia la frase proposta con un'altra"
-	BINDING_NAME_AZEROTHUNSPOKEN_NPC = "Dialogo ambientale con l'NPC (apri/chiudi)"
+-- Key binding names (ADR 0063 §7): they follow the language chosen in the addon, not the client's. The core sets the
+-- English names here; a language folder registers its own (Interface/Bindings.lua, `bindings` of NS:RegisterLanguage)
+-- and NS:ApplyBindingNames sets them when that language is in use. A change back to English sets these again.
+NS.BINDING_NAMES = {
+	SPEAK = "Confirm and speak the proposed line (or improvise)",
+	PAUSE = "Pause the narrator immediately (toggle)",
+	REROLL = "Swap the proposed line for another one",
+	NPC = "Ambient dialogue with the NPC (open/close)",
 	-- #183: every action of the proposal bar, the history, the journal and the NPC answers have a key
-	BINDING_NAME_AZEROTHUNSPOKEN_DISCARD = "Scarta la frase proposta"
-	BINDING_NAME_AZEROTHUNSPOKEN_EDIT = "Modifica la frase proposta (mai in combattimento)"
-	BINDING_NAME_AZEROTHUNSPOKEN_CHANNEL = "Canale successivo per la frase proposta"
-	BINDING_NAME_AZEROTHUNSPOKEN_HISTORY = "Cronologia del narratore (apri/chiudi)"
-	BINDING_NAME_AZEROTHUNSPOKEN_JOURNAL = "Diario (apri/chiudi)"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER1 = "Dialogo con l'NPC: risposta 1"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER2 = "Dialogo con l'NPC: risposta 2"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER3 = "Dialogo con l'NPC: risposta 3"
+	DISCARD = "Discard the proposed line",
+	EDIT = "Edit the proposed line (never in combat)",
+	CHANNEL = "Next channel for the proposed line",
+	HISTORY = "Narrator history (open/close)",
+	JOURNAL = "Journal (open/close)",
+	ANSWER1 = "NPC dialogue: answer 1",
+	ANSWER2 = "NPC dialogue: answer 2",
+	ANSWER3 = "NPC dialogue: answer 3",
 	-- ADR 0061: the flirt answers come after the neutral ones, as 4 and 5
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER4 = "Dialogo con l'NPC: risposta 4"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER5 = "Dialogo con l'NPC: risposta 5"
+	ANSWER4 = "NPC dialogue: answer 4",
+	ANSWER5 = "NPC dialogue: answer 5",
 	-- ADR 0059: held, it opens the emote wheel; released, it plays the emote under the cursor (the key ships unbound)
-	BINDING_NAME_AZEROTHUNSPOKEN_WHEEL = "Ruota delle emote (tieni premuto, rilascia per scegliere)"
-	BINDING_NAME_AZEROTHUNSPOKEN_WHEEL_NEXT = "Ruota delle emote: preset successivo"
-else
-	BINDING_NAME_AZEROTHUNSPOKEN_SPEAK = "Confirm and speak the proposed line (or improvise)"
-	BINDING_NAME_AZEROTHUNSPOKEN_PAUSE = "Pause the narrator immediately (toggle)"
-	BINDING_NAME_AZEROTHUNSPOKEN_REROLL = "Swap the proposed line for another one"
-	BINDING_NAME_AZEROTHUNSPOKEN_NPC = "Ambient dialogue with the NPC (open/close)"
-	BINDING_NAME_AZEROTHUNSPOKEN_DISCARD = "Discard the proposed line"
-	BINDING_NAME_AZEROTHUNSPOKEN_EDIT = "Edit the proposed line (never in combat)"
-	BINDING_NAME_AZEROTHUNSPOKEN_CHANNEL = "Next channel for the proposed line"
-	BINDING_NAME_AZEROTHUNSPOKEN_HISTORY = "Narrator history (open/close)"
-	BINDING_NAME_AZEROTHUNSPOKEN_JOURNAL = "Journal (open/close)"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER1 = "NPC dialogue: answer 1"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER2 = "NPC dialogue: answer 2"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER3 = "NPC dialogue: answer 3"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER4 = "NPC dialogue: answer 4"
-	BINDING_NAME_AZEROTHUNSPOKEN_ANSWER5 = "NPC dialogue: answer 5"
-	BINDING_NAME_AZEROTHUNSPOKEN_WHEEL = "Emote wheel (hold, release to choose)"
-	BINDING_NAME_AZEROTHUNSPOKEN_WHEEL_NEXT = "Emote wheel: next preset"
-end
+	WHEEL = "Emote wheel (hold, release to choose)",
+	WHEEL_NEXT = "Emote wheel: next preset",
+}
+for key, text in pairs(NS.BINDING_NAMES) do _G["BINDING_NAME_AZEROTHUNSPOKEN_" .. key] = text end
 
 ---------------------------------------------------------------------------
 -- Minuscole e maiuscole sicure per il testo UTF-8
@@ -116,49 +101,107 @@ end
 ---------------------------------------------------------------------------
 -- Lingue
 ---------------------------------------------------------------------------
-NS.languages = {}      -- [codice] = { name = "Italiano", ui = { ... } }
+NS.languages = {}      -- [code] = { name = "Italiano", ui = { ... }, bindings = { [key] = name } }
 NS.languageOrder = {}
 
--- Registra una lingua (o aggiunge testi d'interfaccia a una esistente).
--- Il codice è quello di due lettere usato nei pacchetti: "it", "en", "de"...
+-- Registers a language (or adds interface texts to one that exists). The code is the two-letter one of the packs: "it",
+-- "en", "de"... English is registered by the core (Data/enUS); every other language by its own folder
+-- (AzerothUnspoken_<lang>/Interface, ADR 0063), when that folder loads.
 function NS:RegisterLanguage(code, info)
 	local lang = self.languages[code]
 	if not lang then
 		lang = { name = code, ui = {} }
 		self.languages[code] = lang
-		-- l'inglese è sempre la prima scelta (procedura guidata, pannello); le altre seguono nell'ordine di registrazione
+		-- English always comes first; the others in the order they register
 		table.insert(self.languageOrder, code == "en" and 1 or (#self.languageOrder + 1), code)
 	end
 	if info.name then lang.name = info.name end
 	for k, v in pairs(info.ui or {}) do lang.ui[k] = v end
-	-- la lingua scelta in una sessione precedente, registrata solo ora da un pacchetto esterno
+	if info.bindings then
+		lang.bindings = lang.bindings or {}
+		for k, v in pairs(info.bindings) do lang.bindings[k] = v end
+	end
+	-- the language chosen in an earlier session, registered only now by its folder or an external pack
 	local Config = self.Config
 	if Config and Config.pendingLocale == code and self.db then
 		self.db.locale = code
 		Config.pendingLocale = nil
 	end
+	if info.bindings and code == self:Lang() then self:ApplyBindingNames() end
 end
 
--- lingua in uso: quella scelta, se è registrata; altrimenti l'inglese
+---The language in use: the chosen one when it is registered (its folder is loaded); otherwise the language of the
+---phrase texts loaded instead (ADR 0063 §7: the chosen folder is unticked, the first enabled one is used and the choice
+---stays saved), else English, whose interface is in the core.
+---@return string
 function NS:Lang()
 	local code = (self.db and self.db.locale) or "en"
 	if self.languages[code] then return code end
+	local packs = self.Packs
+	local fallback = packs and packs.textLang
+	if fallback and self.languages[fallback] then return fallback end
 	return "en"
 end
 
--- Language of the phrase texts (#85): the chosen one when its language pack is loaded; after a change of language,
--- until /reload, the one loaded at start-up (Core/Packs.lua). The interface follows NS:Lang() at once.
+-- Language of the phrase texts (#85): the chosen one when its texts are in memory (Core/Packs.lua).
 function NS:TextLang()
 	if self.Packs then return self.Packs:TextLang() end
 	return self:Lang()
 end
 
--- testi dell'interfaccia nella lingua scelta, con ripiego sull'inglese (la lingua di base)
+-- interface texts in the language in use, with English (the core's) as the fallback
 function NS:L(key, ...)
 	local lang = self.languages[self:Lang()]
 	local s = (lang and lang.ui[key]) or (self.languages.en and self.languages.en.ui[key]) or key
 	if select("#", ...) > 0 then return s:format(...) end
 	return s
+end
+
+---A word of the grammar of the language in use (ADR 0063): `classNames`, `raceNames`, `factionNames`... of the `ui` of
+---a language, by game token; the English of the core when the language in use has none. The value may be a pair
+---{ masculine, feminine } or a string.
+---@param group string
+---@param token any
+---@return any
+function NS:Grammar(group, token)
+	if token == nil then return nil end
+	local lang = self.languages[self:Lang()]
+	local t = lang and lang.ui[group]
+	local v = type(t) == "table" and t[token] or nil
+	if v == nil then
+		local en = self.languages.en
+		t = en and en.ui[group]
+		v = type(t) == "table" and t[token] or nil
+	end
+	return v
+end
+
+---A text of a table by language ({ en = ..., it = ... }, inline in the core's data): the language asked, else English,
+---else the first language in code order (ADR 0063: no language is named here but English, the core's).
+---@param map any
+---@param lang? string default: the language in use
+---@return any
+function NS:Localized(map, lang)
+	if type(map) ~= "table" then return nil end
+	local v = map[lang or self:Lang()]
+	if v == nil then v = map.en end
+	if v == nil then
+		local first
+		for code in pairs(map) do
+			if type(code) == "string" and (first == nil or code < first) then first = code end
+		end
+		v = first and map[first]
+	end
+	return v
+end
+
+---Sets the key binding names of the language in use (ADR 0063 §7): its folder's names, else the core's English ones.
+function NS:ApplyBindingNames()
+	local lang = self.languages[self:Lang()]
+	local names = lang and lang.bindings
+	for key, text in pairs(self.BINDING_NAMES) do
+		_G["BINDING_NAME_AZEROTHUNSPOKEN_" .. key] = (names and names[key]) or text
+	end
 end
 
 function NS:Print(msg)

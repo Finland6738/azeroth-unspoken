@@ -725,7 +725,7 @@ C_DateAndTime = { IsDayTime = function()
 	return P.hour >= 5 and P.hour < 21
 end }
 -- Installed addons (#85, #101): ADDONS[name] = { meta = { [field] = value }, loaded, fail = reason, raise = message,
--- load = function }. LoadAddOn runs load() and then ADDON_LOADED, like the client; LOAD_CALLS records every call
+-- load = function, disabled = true: unticked in the AddOns list (ADR 0063) }. LoadAddOn runs load() and then ADDON_LOADED, like the client; LOAD_CALLS records every call
 -- with the combat state. The base addon is installed and loaded.
 ADDONS = { AzerothUnspoken = { meta = {}, loaded = true } }
 ADDON_LIST = { "AzerothUnspoken" }
@@ -742,6 +742,7 @@ C_AddOns = {
 		local a = ADDONS[AddonName(name)]
 		if not a then return false, "MISSING" end
 		if a.raise then error(a.raise) end
+		if a.disabled then return false, "DISABLED" end
 		if a.fail then return false, a.fail end
 		if a.loaded then return true, nil end
 		a.loaded = true
@@ -755,6 +756,18 @@ C_AddOns = {
 		return loaded, loaded
 	end,
 	DoesAddOnExist = function(name) return ADDONS[AddonName(name)] ~= nil end,
+	-- ADR 0063 §7: the ticked state, as the dump gives it (character, demandLoaded); a test removes them to try without
+	IsAddOnLoadable = function(name, character, demandLoaded)
+		local a = ADDONS[AddonName(name)]
+		if not a then return false, "MISSING" end
+		if a.disabled or a.fail == "DISABLED" then return false, "DISABLED" end
+		return true, nil
+	end,
+	GetAddOnEnableState = function(name, character)
+		local a = ADDONS[AddonName(name)]
+		if not a or a.disabled or a.fail == "DISABLED" then return 0 end
+		return 2
+	end,
 	GetNumAddOns = function() return #ADDON_LIST end,
 	GetAddOnInfo = function(i)
 		local name = AddonName(i)

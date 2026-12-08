@@ -1293,8 +1293,9 @@ AzerothUnspoken:RegisterPack({
 
 - Texts for ids of **other packs** (including the base one) are **added as variants**: a translation brings a new
   language, an extra text in the same language sits alongside the existing ones (an identical text is not duplicated).
-- Missing interface texts fall back to English (the base language of the addon). See `Data\enUS\Interface.lua` for all the keys. Command names are never translated: only the descriptions and messages are, so a language pack adds `help_*` descriptions and messages, not command words.
-- A language registered by a pack stays the one chosen by the user from one session to the next.
+- Missing interface texts fall back to English (the base language of the addon). See `Data\enUS\Interface.lua` for all the keys. Command names are never translated: only the descriptions and messages are, so a language pack adds `help_*` descriptions and messages, not command words. The grammar tables of `ui` (`classNames`, `raceNames`...) fall back to English one name at a time (`NS:Grammar`).
+- A language may also name the key bindings: `RegisterLanguage("de", { bindings = { SPEAK = "...", PAUSE = "..." } })`, the keys of `NS.BINDING_NAMES` in `Core/Bootstrap.lua`. They are set while that language is in use; a name it does not give stays English.
+- A language registered by a pack stays the one chosen by the user from one session to the next. The language list of the wizard, the settings and `/au language` holds the languages registered and those whose folder (`## X-AzerothUnspoken-Language`) is installed and ticked in the AddOns list ([ADR 0063](../docs/adr/0063-one-folder-per-language-texts-by-context-built-on-demand.md)); a whole new language of the download is a folder of its own: see [docs/ADD_A_LANGUAGE.md](../docs/ADD_A_LANGUAGE.md).
 - The old name `AzerothUnspoken:AddTranslations(language, map)` and the pack field `translations` still work.
 
 ## Language packs and regional packs (loaded on demand)
@@ -1327,7 +1328,10 @@ Combat.lua
 
 Its files start with `local NS = AzerothUnspoken` (a LoadOnDemand addon gets its own `...`, not the addon's) and then
 call `NS:AddTexts("enUS", { ... }, "base_combat")` as before. Only the folder of the chosen language is loaded; if it
-is missing, the base addon says so and uses English. A pack that is not LoadOnDemand (no `LoadOnDemand` line, like the
+is missing, the base addon says so and uses English; if it is unticked in the AddOns list, the language leaves the list
+and the first language ticked is used (English first), with one notice, the choice staying saved. A change of language
+loads the new folder at once, outside combat, and builds the current area again in that language; the previous language
+stays in memory until `/reload`. A pack that is not LoadOnDemand (no `LoadOnDemand` line, like the
 example pack) is loaded by the client at login and keeps working as it always did, with every language inside.
 
 A LoadOnDemand folder that the client loads but that registers nothing (it never calls `NS:AddTexts`, `NS:RegisterPack`,
@@ -1339,9 +1343,12 @@ a session (missing, disabled, corrupt, wrong interface version) is tried once, n
 hold every text of their language, base and regional, with the same tree and file names in every language:
 `Texts\General\` (one file per category), `Texts\Classes\` and `Texts\Races\` (the lines whose rule asks exactly one
 class, or exactly one race and no class), `Texts\Continents\`, `Texts\Dungeons\` and `Texts\Regions\<Continent>\` (one
-file per area). Their `.toc` also has `## X-AzerothUnspoken-Language-Name` (the language's own name, `Italiano`): a
-built-in language folder without it is from an earlier version and is reported ("update every folder together"). An
-external pack does not need this field or this tree. A class or a race file gives its entries as a **source**, one per
+file per area). Every language but English also holds its interface, grammar and key binding names in `Interface\`
+(English is in the core, the fallback). Their `.toc` also has `## X-AzerothUnspoken-Language-Name` (the language's own
+name, `Italiano`, shown in the language list without loading the folder): a built-in language folder without it is from
+an earlier version and is reported ("update every folder together"). A language folder of the download is any addon
+named `AzerothUnspoken_<xxYY>` that declares that language: the core lists none by name. An external pack does not need
+this field or this tree. A class or a race file gives its entries as a **source**, one per
 pack, under a context key (LANG-2):
 `NS:RegisterContextTexts("class:warrior", "enUS", "base_combat", [==[ ["id"] = { variants }, ... ]==])`, or
 `"race:nightelf"` (the tokens of `UnitClass` and `UnitRace` in lower case). The addon builds the source of the

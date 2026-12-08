@@ -8,6 +8,35 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### LANG-3: a language follows its folder, and changes without a reload (ADR 0063)
+
+A language is now everything in its folder, its interface included, and the list of languages is the folders you tick
+in the AddOns list. Changing language takes effect at once.
+
+- **Changed:** the Italian interface, its grammar (class and race names) and its key binding names moved from
+  `AzerothUnspoken/Data/itIT/` into `AzerothUnspoken_itIT/Interface/`. English stays in the core and is the fallback of
+  every other language, one text or name at a time. Old `Data/itIT` files left on disk by an update never load.
+- **Changed:** the wizard, the settings and `/au language` offer only the languages whose folder is installed and
+  ticked, with the name from its `.toc`. If the folder of your language is unticked, the addon uses the first one ticked
+  (English first), says so once, and keeps your choice: tick the folder again and your language comes back.
+- **Changed:** a change of language no longer waits for `/reload`: the new folder loads at once (after the fight, in
+  combat), the interface and the lines switch together, and the area you are in is built again in the new language.
+  Choosing *Italiano* in the first step of the wizard makes the next step Italian. The previous language stays in
+  memory until `/reload`, which the settings offer with **Reload now** (never without a click); its regional lines
+  come back only after a reload.
+- **Changed:** the key binding names follow the language chosen in the addon, not the game client's: an Italian client
+  with English chosen now shows English names.
+- **Fixed:** a language loaded after the login kept the texts of other classes' and races' rules waiting in memory.
+- **Added:** `docs/ADD_A_LANGUAGE.md`, and one list of languages for the tools (`tools/languages.py`): adding a language is
+  a folder and one line there, with no change to the code of the core. `/au packs` and `/au prof` show how long each
+  language folder took to load and the last change of language.
+- **Measured** (lupa, not the client; Italian, an orc warrior): a change of language costs 0.31 s of CPU in one frame at
+  today's content (0.90 s at three times it), then the area is rebuilt over frames; it keeps 4.6 MB more until
+  `/reload` (12.3 MB at 3×) instead of 10.6 MB (32.9 MB). The change does not wait for a loading screen; the real time is
+  checked in game with `/au prof`. Rules, texts and seeded picks are identical.
+- **Not tried in the game client:** the AddOns list's ticked state as the addon reads it, the key binding names set by a
+  language folder, and the time of a change of language.
+
 ### LANG-2: only your class and race are built (ADR 0063)
 
 Inside the language folder, the lines of one class or one race are now plain text that is built only for your

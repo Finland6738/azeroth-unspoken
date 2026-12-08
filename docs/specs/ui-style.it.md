@@ -210,7 +210,7 @@ testo visibile: argomento di `SetText`, `Print`, `AddMessage` e simili, valore d
 qualunque cosa che sembri una frase (due parole con uno spazio). Una chiave come `help_depth` non è testo. La sintassi di un comando
 (`usage = "mode private / preview"`) è in inglese per l'ADR 0023. Una riga che non ha testo da tradurre (il formato di una riga di comando, una
 diagnostica per chi sviluppa) lo dice con `-- nolocale: il motivo`; senza motivo fallisce. Lo stesso controllo confronta le tabelle `ui` di
-`Data/enUS/*UI.lua` e `Data/itIT/*UI.lua` (le stesse chiavi, gli stessi segnaposto `%s`) e che ogni `NS:L("chiave")` dell'interfaccia esista.
+`AzerothUnspoken/Data/enUS/*UI.lua` e `AzerothUnspoken_itIT/Interface/*UI.lua` (le stesse chiavi, gli stessi segnaposto `%s`; ADR 0063) e che ogni `NS:L("chiave")` dell'interfaccia esista.
 
 ### 2.6 La pagina Info e i crediti
 

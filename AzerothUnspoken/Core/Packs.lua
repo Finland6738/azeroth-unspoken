@@ -1,9 +1,11 @@
 -- Azeroth Unspoken: language packs and regional packs (#85, #101, ADR 0025).
 -- One download, several folders, fully automatic (decision D4 in #130):
---   - the base addon holds the engine, the rules, frames, vocabulary and the interface strings of every language;
---   - the phrase texts live in one LoadOnDemand folder per language (AzerothUnspoken_enUS, AzerothUnspoken_itIT),
---     base and regional texts together, split by context under Texts/ (ADR 0063): at start-up only the folder of the
---     chosen language is loaded, never the others;
+--   - the base addon holds the engine, the rules, frames, vocabulary and the English interface;
+--   - everything of a language lives in its LoadOnDemand folder (AzerothUnspoken_enUS, AzerothUnspoken_itIT; ADR 0063):
+--     its interface and grammar (Interface/, every language but English), its base and regional texts, split by context
+--     under Texts/. At start-up only the folder of the chosen language is loaded, never the others. The core knows no
+--     language by name: the language folders are the addons named AzerothUnspoken_<xxYY> that declare that language
+--     (`## X-AzerothUnspoken-Language`), and the list the player chooses from is the folders ticked in the AddOns list;
 --   - a region (a continent) has a folder of rules (AzerothUnspoken_Kalimdor), loaded when the character enters the
 --     region. Its texts are registered by the language folder as sources (strings) that are built with its rules. WoW
 --     cannot unload an addon: a source or a builder (a function that returns tables) runs when it is needed and again
@@ -29,10 +31,10 @@ Packs.META_AREAS = "X-AzerothUnspoken-Areas"   -- C0: a regional folder that hol
 Packs.META_LANGUAGE_NAME = "X-AzerothUnspoken-Language-Name"
 Packs.MAX_ADDONS = 1000   -- addons listed at most when looking for packs
 
--- The folders of the download. They are known even when the client cannot list addons or read their metadata.
+-- The regional rules folders of the download. They are known even when the client cannot list addons or read their
+-- metadata. The language folders are not listed here (ADR 0063: adding a language touches no file of the core): they are
+-- found by their name and metadata (Packs:Discover), and without the listing APIs by the client's locale.
 Packs.BUILTIN = {
-	{ name = ADDON .. "_enUS", lang = "en" },
-	{ name = ADDON .. "_itIT", lang = "it" },
 	{ name = ADDON .. "_Kalimdor", region = "kalimdor" },
 	{ name = ADDON .. "_EasternKingdoms", region = "eastern" },
 }
@@ -88,6 +90,15 @@ local function InCombat()
 end
 Packs.InCombat = InCombat
 
+-- Clock in milliseconds (the client's debugprofilestop through Compat, else os.clock): the timing of a language load and
+-- of a change of area, for /au packs and /au prof
+local function Clock()
+	local ms = Compat.SafeCall("debugprofilestop")
+	if type(ms) == "number" then return ms end
+	return os and os.clock and os.clock() * 1000 or 0
+end
+Packs.Clock = Clock
+
 local function RegionKey(v)
 	if type(v) ~= "string" then return nil end
 	v = NS.Lower(v):gsub("[^a-z_]", "")
@@ -96,16 +107,23 @@ local function RegionKey(v)
 end
 
 local function LangName(code)
-	local l = code and NS.languages[code]
-	return l and l.name or tostring(code)
+	return Packs:LanguageName(code)
 end
+
+-- the folder of the download for a language: AzerothUnspoken_<xxYY> (ADR 0063). The short code of its name, or nil
+local function FolderLang(name)
+	local code = type(name) == "string" and name:match("^" .. ADDON .. "_(%a%a%u%u)$")
+	return code and NS.Engine.LangCode(code:sub(1, 2):lower() .. code:sub(3)) or nil
+end
+Packs.FolderLang = FolderLang
 
 ---------------------------------------------------------------------------
 -- Catalog
 ---------------------------------------------------------------------------
----Builds the catalog: the built-in folders, plus every installed addon that declares a language or a region in its
----.toc (X-AzerothUnspoken-Language, X-AzerothUnspoken-Region). Without the listing APIs only the built-in ones. The
----retired folders (Packs.RETIRED) are always skipped.
+---Builds the catalog: the built-in regional folders, plus every installed addon that declares a language or a region in
+---its .toc (X-AzerothUnspoken-Language, X-AzerothUnspoken-Region). A language folder of the download is one named
+---AzerothUnspoken_<xxYY> that declares that language (`builtin`). Without the listing APIs (ADR 0063 §7): the English
+---folder and the folder of the client's locale, if they exist. The retired folders (Packs.RETIRED) are always skipped.
 function Packs:Discover()
 	local catalog = {}
 	for _, b in ipairs(self.BUILTIN) do
@@ -121,8 +139,19 @@ function Packs:Discover()
 				local _, areas = Compat.Query("C_AddOns.GetAddOnMetadata", name, self.META_AREAS)
 				lang, region = NS.Engine.LangCode(lang), RegionKey(region)
 				if lang or region then
-					catalog[name] = { name = name, lang = lang, region = region, areas = region and Packs.AreaSet(areas) }
+					catalog[name] = { name = name, lang = lang, region = region, areas = region and Packs.AreaSet(areas),
+						builtin = (lang and not region and FolderLang(name) == lang) or nil }
 				end
+			end
+		end
+	else
+		-- the client cannot list its addons: the folders of English and of the client's language, by name
+		local locale = Compat.SafeCall("GetLocale")
+		for _, code in ipairs({ "enUS", type(locale) == "string" and locale or false }) do
+			local name = code and (ADDON .. "_" .. code)
+			local lang = name and FolderLang(name)
+			if lang and not catalog[name] and self:Exists(name) ~= false then
+				catalog[name] = { name = name, lang = lang, builtin = true }
 			end
 		end
 	end
@@ -216,7 +245,9 @@ function Packs:Load(name)
 	end
 	if GivenUp(self, name) then return false, self.reason[name] end
 	local before = self.registrations
+	local t0 = Clock()
 	local state, loaded, reason = Compat.Query("C_AddOns.LoadAddOn", name)
+	self.loadMs[name] = Clock() - t0
 	if state == Compat.MISSING then
 		reason = "NO_API"
 	elseif state ~= Compat.AVAILABLE then
@@ -296,8 +327,122 @@ function Packs:OldFolders()
 end
 
 ---------------------------------------------------------------------------
--- Language (#85)
+-- Language (#85, ADR 0063 §7)
 ---------------------------------------------------------------------------
+Packs.loadMs = {}       -- [name] = milliseconds of its LoadAddOn call (the language folders: the cost of ADR 0063 §3)
+Packs.switch = nil      -- the last change of language: { from, to, ms, loaded = the folder was read for it, freed }
+Packs.offNotice = nil   -- the language whose folder was found off at start-up (one notice, the choice stays saved)
+
+---Is the folder ticked in the AddOns list for this character? Read through Compat with C_AddOns.IsAddOnLoadable (the
+---reason tells a folder off, or one whose dependency is off) or C_AddOns.GetAddOnEnableState; nil when the client can
+---tell neither (then it counts as enabled and LoadAddOn's reason DISABLED catches it). Never in the dump's tests: #82.
+---@param name string
+---@return boolean?
+function Packs:Enabled(name)
+	if self.status[name] == "loaded" then return true end
+	local who = Compat.SafeCall("UnitName", "player")
+	who = type(who) == "string" and who ~= "" and who or nil
+	local state, loadable, reason
+	if who then
+		state, loadable, reason = Compat.Query("C_AddOns.IsAddOnLoadable", name, who, true)
+	else
+		state, loadable, reason = Compat.Query("C_AddOns.IsAddOnLoadable", name)
+	end
+	if state == Compat.AVAILABLE and type(loadable) == "boolean" then
+		-- a folder loaded on demand may be reported as such: it is not off; a folder not installed is not "off" either
+		-- (LoadAddOn says MISSING)
+		if reason == "MISSING" then return nil end
+		return loadable or reason == "DEMAND_LOADED"
+	end
+	if who then
+		state, loadable = Compat.Query("C_AddOns.GetAddOnEnableState", name, who)
+	else
+		state, loadable = Compat.Query("C_AddOns.GetAddOnEnableState", name)
+	end
+	if state == Compat.AVAILABLE and type(loadable) == "number" then return loadable > 0 end
+	return nil
+end
+
+---Is every folder of the language off in the AddOns list? False when it has none, or when the client cannot tell.
+---@param lang string
+---@return boolean
+function Packs:LanguageOff(lang)
+	local names = Folders(nil, lang)
+	if #names == 0 then return false end
+	for _, name in ipairs(names) do
+		if self:Enabled(name) ~= false then return false end
+	end
+	return true
+end
+
+---The languages the player can choose (the wizard, the settings, /au language): those whose folder is installed and
+---ticked, and those registered with no folder (an external pack always loaded; English, when its folder is not
+---installed at all). English first, then the others by code. With none, English: the core's interface (ADR 0063 §7).
+---@return string[]
+function Packs:Languages()
+	local out, seen, withFolder = {}, {}, {}
+	for _, f in pairs(self.catalog) do
+		if f.lang and not f.region then withFolder[f.lang] = true end
+	end
+	for _, lang in ipairs(NS.Engine.SortedKeys(withFolder)) do
+		if not self:LanguageOff(lang) then
+			table.insert(out, lang)
+			seen[lang] = true
+		end
+	end
+	for _, code in ipairs(NS.languageOrder) do
+		if not withFolder[code] and not seen[code] then
+			table.insert(out, code)
+			seen[code] = true
+		end
+	end
+	table.sort(out, function(x, y)
+		if (x == "en") ~= (y == "en") then return x == "en" end
+		return x < y
+	end)
+	if #out == 0 then out[1] = "en" end
+	return out
+end
+
+---The languages the addon's own content must cover (the validator's checks of the dialogue answers, the arcs, the
+---monologues): English and the language of every language folder of the download in the catalog, English first. A
+---language added by an external pack is not one of them.
+---@return string[]
+function Packs:ContentLanguages()
+	local set = { en = true }
+	for _, f in pairs(self.catalog) do
+		if f.builtin and f.lang and not f.region then set[f.lang] = true end
+	end
+	set.en = nil
+	local out = NS.Engine.SortedKeys(set)
+	table.insert(out, 1, "en")
+	return out
+end
+
+---Can the player choose the language now? (A folder installed and ticked, or a language registered with no folder.)
+---@param lang string
+---@return boolean
+function Packs:IsAvailable(lang)
+	for _, code in ipairs(self:Languages()) do
+		if code == lang then return true end
+	end
+	return false
+end
+
+---The name of a language, read without loading its folder (ADR 0063): `## X-AzerothUnspoken-Language-Name` of its
+---folder, else the name it registered, else its code.
+---@param code string
+---@return string
+function Packs:LanguageName(code)
+	local l = code and NS.languages[code]
+	if l and l.name and l.name ~= code then return l.name end
+	for _, name in ipairs(code and Folders(nil, code) or {}) do
+		local state, value = Compat.Query("C_AddOns.GetAddOnMetadata", name, self.META_LANGUAGE_NAME)
+		if state == Compat.AVAILABLE and type(value) == "string" and value ~= "" then return value end
+	end
+	return tostring(code)
+end
+
 ---Is there a folder for the phrase texts of the language? A language added by an external pack that is always
 ---loaded has none: its texts are already in memory.
 ---@param lang string
@@ -306,7 +451,9 @@ function Packs:HasLanguagePack(lang)
 	return #Folders(nil, lang) > 0
 end
 
----Loads the folders of a language. True if its texts are now in memory.
+---Loads the folders of a language: its interface, its key binding names and its texts register in that call. True if
+---its texts are now in memory. A language with no folder counts only when it is registered (an external pack always
+---loaded, or the core's English).
 ---@param lang string
 ---@return boolean ok
 ---@return string? failed folder that could not be loaded
@@ -314,8 +461,11 @@ end
 function Packs:LoadLanguage(lang)
 	local names = Folders(nil, lang)
 	if #names == 0 then
-		self.textLangs[lang] = true
-		return true
+		if NS.languages[lang] then
+			self.textLangs[lang] = true
+			return true
+		end
+		return false, nil, "MISSING"
 	end
 	local ok, failed, why = true, nil, nil
 	for _, name in ipairs(names) do
@@ -329,7 +479,7 @@ function Packs:LoadLanguage(lang)
 	return ok, failed, why
 end
 
----The language step of the start-up: only the chosen language, with English as the fallback. A language folder of an
+---The language step of the start-up: only the chosen language, or the first one ticked. A language folder of an
 ---earlier version is reported ("update every folder together").
 function Packs:StartLanguage()
 	if InCombat() then return self:Defer("language") end
@@ -339,7 +489,23 @@ function Packs:StartLanguage()
 	self:QueueEncode()
 end
 
----Loads the texts of the chosen language, or of English.
+---The language saved by the player. Config:Load cannot keep a language that is not registered yet (its folder loads
+---after it): the choice waits in Config.pendingLocale. When that language has a folder in the catalog, ticked or not,
+---the choice is put back at once, so that a folder unticked for a while never rewrites it (ADR 0063 §7).
+---@return string
+function Packs:SavedLang()
+	local Config = NS.Config
+	local pending = Config and Config.pendingLocale
+	if pending and NS.db and #Folders(nil, pending) > 0 then
+		NS.db.locale = pending
+		Config.pendingLocale = nil
+	end
+	return (NS.db and NS.db.locale) or "en"
+end
+
+---Loads the texts of the chosen language. Its folder off (ADR 0063 §7): the first language ticked, English first, with
+---one notice, and the saved choice is not rewritten: ticking the folder again brings the language back. No language
+---folder at all: the English interface of the core and a narrator with no lines, with one notice.
 function Packs:PickLanguage()
 	-- texts already in memory (folders that are not LoadOnDemand, or loaded by a test) count as loaded
 	for name, f in pairs(self.catalog) do
@@ -348,26 +514,39 @@ function Packs:PickLanguage()
 			self.textLangs[f.lang] = true
 		end
 	end
-	local lang = NS:Lang()
-	local ok, failed, reason = self:LoadLanguage(lang)
+	local lang = self:SavedLang()
+	local off = self:LanguageOff(lang)
+	local ok, failed, reason = false, nil, nil
+	if not off then ok, failed, reason = self:LoadLanguage(lang) end
 	if self.textLangs[lang] then
 		self.textLang = lang
 		if not ok then self:Report("packs_failed", failed, failed, reason) end
+		NS:ApplyBindingNames()
 		return
 	end
-	self:Report("packs_failed", failed, failed or "?", reason or "?")
-	if lang ~= "en" and (self:LoadLanguage("en") and self.textLangs.en) then
-		self.textLang = "en"
-		self:Report("packs_fallback", "en", LangName("en"))
-		return
+	off = off or reason == "DISABLED"
+	for _, code in ipairs(self:Languages()) do
+		if code ~= lang and not self:LanguageOff(code) and (self:LoadLanguage(code) and self.textLangs[code]) then
+			self.textLang = code
+			if off then
+				self.offNotice = lang
+				self:Report("packs_lang_off", lang, LangName(lang), LangName(code))
+			else
+				self:Report("packs_failed", failed, failed or "?", reason or "?")
+				self:Report("packs_fallback", code, LangName(code))
+			end
+			NS:ApplyBindingNames()
+			return
+		end
 	end
-	-- nothing to fall back on: the narrator stays silent for the phrases, the rest of the addon works
+	-- nothing to fall back on: the narrator stays silent for the phrases, the rest of the addon works in English
 	self.textLang = lang
 	self:Report("packs_none", lang)
+	NS:ApplyBindingNames()
 end
 
----Language of the phrase texts: the chosen one when its texts are in memory, otherwise the one loaded at start-up
----(after a change of language, until /reload; or English when the chosen folder is missing).
+---Language of the phrase texts: the chosen one when its texts are in memory, otherwise the one loaded instead (its
+---folder off or missing, or a change of language waiting for the end of combat).
 ---@return string
 function Packs:TextLang()
 	local lang = NS:Lang()
@@ -383,20 +562,92 @@ function Packs:TextsLoaded(lang)
 	return self.textLangs[lang] == true or not self:HasLanguagePack(lang)
 end
 
----After a change of language: the phrases follow at the next /reload.
----@return boolean
-function Packs:NeedsReload()
-	return self:TextLang() ~= NS:Lang()
+---The languages whose phrase texts are in memory, in code order.
+---@return string[]
+function Packs:LoadedLanguages()
+	local out = {}
+	for lang in pairs(self.textLangs) do
+		if self:HasLanguagePack(lang) then table.insert(out, lang) end
+	end
+	table.sort(out)
+	return out
 end
 
----Called when the user changes the language (settings, /au language, wizard). Explains that a reload is needed and,
----except in the wizard, offers it with a button: reloading is a player action, it is never done without a click.
----@param quiet? boolean no dialog (the wizard shows the note itself)
-function Packs:OnLanguageChanged(quiet)
-	if not self:NeedsReload() then return false end
-	NS:Print(NS:L("packs_reload_needed", LangName(NS:Lang()), LangName(self:TextLang())))
-	if not quiet then self:OfferReload() end
+---Would a reload free memory? After a change of language the previous language stays in memory until /reload (WoW
+---cannot unload an addon): the settings offer "Reload now" while it does (ADR 0063 §7).
+---@return boolean
+function Packs:NeedsReload()
+	return #self:LoadedLanguages() > 1
+end
+
+---Called when the user changes the language (settings, /au language, wizard). The new folder is loaded at once, outside
+---combat (in combat after it, PLAYER_REGEN_ENABLED): its interface, key binding names and texts register, and the area
+---the character is in is built again in the new language by an ordinary change (ADR 0063 §7). Reloading only frees the
+---memory of the previous language: it is offered with a button, never done without a click.
+---@return boolean changed the language of the lines changes (now or after the fight)
+function Packs:OnLanguageChanged()
+	if self.textLang == nil or self.waiting == "language" then
+		-- the language step has not run yet: it will pick the language just chosen
+		return false
+	end
+	if InCombat() then
+		self:Defer("switch")
+		NS:Print(NS:L("packs_switch_combat", LangName(NS.db and NS.db.locale)))
+		return true
+	end
+	return self:SwitchLanguage()
+end
+
+---The change of language itself (outside combat): loads the chosen language's folder in one call, lets go the regional
+---sources of every other language (they cannot be built while another language is chosen), queues guard 2 for the new
+---regional sources and builds the current area again in the new language.
+---@return boolean changed
+function Packs:SwitchLanguage()
+	local lang = (NS.db and NS.db.locale) or "en"
+	local from = self.textLang
+	if lang == from and self.textLangs[lang] then
+		NS:ApplyBindingNames()
+		return false
+	end
+	local had = self.textLangs[lang] == true
+	local t0 = Clock()
+	local ok, failed, reason = self:LoadLanguage(lang)
+	local ms = Clock() - t0
+	if not self.textLangs[lang] then
+		-- the folder could not be loaded: the interface stays in the language in use
+		NS:Print(NS:L("packs_failed", tostring(failed or lang), tostring(reason or "?")))
+		NS:ApplyBindingNames()
+		return false
+	end
+	if not ok then self:Report("packs_failed", failed, failed, reason) end
+	self.textLang = lang
+	if self.offNotice == lang then self.offNotice = nil end
+	local freed = 0
+	for _, other in ipairs(self:LoadedLanguages()) do
+		if other ~= lang then freed = freed + self:ReleaseLanguage(other) end
+	end
+	self.switch = { from = from, to = lang, ms = ms, loaded = not had, freed = freed }
+	-- guard 2 (ADR 0063): the regional sources the folder just registered are encoded in the background
+	if not had then self:QueueEncode() end
+	NS:ApplyBindingNames()
+	NS:Print(NS:L(self:NeedsReload() and "packs_switched_reload" or "packs_switched", LangName(lang)))
+	-- the area the character is in, in the new language: an ordinary change, over frames
+	self:Update()
 	return true
+end
+
+---Lets go the regional sources of a language that is no longer chosen (ADR 0063 §7): they cannot be built while another
+---language is chosen, and its lines come back after /reload. The texts already in the engine stay until /reload.
+---@param lang string
+---@return integer bytes let go
+function Packs:ReleaseLanguage(lang)
+	local bytes = 0
+	for _, key in ipairs(NS.Engine.SortedKeys(self.builders)) do
+		for _, t in ipairs(self.builders[key].texts[lang] or {}) do
+			if t.src then bytes = bytes + Packs.Release(t.src) end
+		end
+	end
+	return bytes
 end
 
 ---Shows the reload dialog, if the client has StaticPopup. False if it could not.
@@ -1045,13 +1296,6 @@ function Packs:CurrentRegion()
 	return (self:CurrentPlace())
 end
 
--- Clock in milliseconds for the timing of a change (the client's debugprofilestop through Compat, else os.clock)
-local function Clock()
-	local ms = Compat.SafeCall("debugprofilestop")
-	if type(ms) == "number" then return ms end
-	return os and os.clock and os.clock() * 1000 or 0
-end
-
 ---Follows the character: the region it is in and, C0, the area of its zone are built; every other region and area is
 ---dropped first, so a change never holds two areas at once. An unknown area (an instance, a zone outside the data)
 ---keeps the area that is built, until the character leaves the region. In combat it waits.
@@ -1069,23 +1313,25 @@ function Packs:Update()
 	if area and region then self.area = area end
 	if not self.region then return end
 	if InCombat() then return self:Defer("region") end
-	local job = self.job
-	if job and job.region == self.region and job.area == self.area then return end
+	local job, lang = self.job, self:TextLang()
+	if job and job.region == self.region and job.area == self.area and job.lang == lang then return end
 	self.job = nil
 	local want = { [self.region] = true }
 	if self.area then want[self.area] = true end
+	-- ADR 0063 §7: a key built in another language (a change of language) is dropped and built again in this one
+	local function Stale(a) return a.building or a.dropping or not a.langs[lang] end
 	local drops, builds = {}, {}
 	for _, key in ipairs(NS.Engine.SortedKeys(self.active)) do
 		local a = self.active[key]
-		if not want[key] or a.building or a.dropping then table.insert(drops, key) end
+		if not want[key] or Stale(a) then table.insert(drops, key) end
 	end
 	for _, key in ipairs({ self.region, self.area or false }) do
 		local a = key and self.active[key]
-		if key and (not a or a.building or a.dropping) then table.insert(builds, key) end
+		if key and (not a or Stale(a)) then table.insert(builds, key) end
 	end
 	if #drops == 0 and #builds == 0 then return end
 	job = { region = self.region, area = self.area, key = self.area or self.region, drops = drops, builds = builds,
-		steps = {}, t0 = Clock() }
+		lang = lang, steps = {}, t0 = Clock() }
 	job.co = coroutine.create(function() Packs:Run(job) end)
 	self.job = job
 	self:Step()
@@ -1292,10 +1538,14 @@ end
 ---------------------------------------------------------------------------
 -- Combat and events
 ---------------------------------------------------------------------------
+-- the steps that wait for the end of combat, the first in this list first: the language step of the start-up, a change
+-- of language, a change of area (Packs:Update runs after any of them)
+local WAIT_ORDER = { language = 1, switch = 2, region = 3 }
+
 ---A step waits for the end of combat (PLAYER_REGEN_ENABLED).
----@param step "language"|"region"
+---@param step "language"|"switch"|"region"
 function Packs:Defer(step)
-	if self.waiting ~= "language" then self.waiting = step end
+	if not self.waiting or WAIT_ORDER[step] < WAIT_ORDER[self.waiting] then self.waiting = step end
 	self.stats.deferred = self.stats.deferred + 1
 end
 
@@ -1304,6 +1554,7 @@ function Packs:Resume()
 	if not step or InCombat() then return end
 	self.waiting = nil
 	if step == "language" then self:StartLanguage() end
+	if step == "switch" then self:SwitchLanguage() end
 	self:Settle()
 	self:Update()
 end
@@ -1343,6 +1594,17 @@ function Packs:StatusLines()
 		table.insert(lines, NS:L("packs_change", c.key, c.rules, ("%.0f"):format(c.ms), c.frames or 1,
 			("%.1f"):format(c.max or c.ms)))
 	end
+	-- ADR 0063 §7: the last change of language, and the languages whose texts stay in memory until /reload
+	local sw = self.switch
+	if sw then
+		table.insert(lines, NS:L("packs_switch_state", LangName(sw.from), LangName(sw.to), ("%.0f"):format(sw.ms),
+			("%.0f"):format(sw.freed / 1024)))
+	end
+	if self:NeedsReload() then
+		local names = {}
+		for _, l in ipairs(self:LoadedLanguages()) do table.insert(names, LangName(l)) end
+		table.insert(lines, NS:L("packs_languages_kept", table.concat(names, ", ")))
+	end
 	if self.job then table.insert(lines, NS:L("packs_building", self.job.key, #self.job.steps)) end
 	-- C0f (ADR 0053): the lines of other classes and races, never loaded for this character
 	local own, skip = NS.Engine.own, NS.Engine.ownStats
@@ -1380,10 +1642,13 @@ function Packs:StatusLines()
 		local text
 		if state == "loaded" then
 			text = NS:L(self.empty[name] and "packs_loaded_empty" or "packs_loaded")
+			if f.lang and not f.region and self.loadMs[name] then text = text .. (" (%.0f ms)"):format(self.loadMs[name]) end
 		elseif state == "failed" then
 			text = NS:L("packs_failed_short", tostring(self.reason[name]))
 		elseif self:Exists(name) == false then
 			text = NS:L("packs_absent")
+		elseif self:Enabled(name) == false then
+			text = NS:L("packs_off")
 		else
 			text = NS:L("packs_not_loaded")
 		end

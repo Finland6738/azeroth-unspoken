@@ -1,6 +1,6 @@
 -- Testi dell'interfaccia in italiano per i dialoghi ambientali (S8): etichetta, pulsanti, motivi per cui non c'è un
--- dialogo e comando /au talk. I testi delle battute stanno in Data/itIT/Dialogues.lua.
-local ADDON, NS = ...
+-- dialogo e comando /au talk. I testi delle battute stanno in Texts/General/Dialogues.lua.
+local NS = AzerothUnspoken   -- the Italian folder (LoadOnDemand, ADR 0063): the core is loaded first
 
 NS:RegisterLanguage("it", {
 	ui = {

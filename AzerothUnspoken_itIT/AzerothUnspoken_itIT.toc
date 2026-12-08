@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: Azeroth Unspoken: Italian
-## Notes: The lines of Azeroth Unspoken in Italian: general, class, race and place. Untick this folder to remove the language: without it the narrator has no Italian lines.
+## Notes: Azeroth Unspoken in Italian: its interface, key binding names and lines (general, class, race and place). Untick this folder to remove the language: it leaves the language list, and without it the narrator has no Italian lines.
 ## Author: Finland6738
 ## Version: 0.3.4
 ## Dependencies: AzerothUnspoken
@@ -11,6 +11,12 @@
 ## X-License: All rights reserved (phrases and narrative data). See LICENSING.md
 
 Codec.lua
+Interface\Interface.lua
+Interface\ArcsUI.lua
+Interface\ContextUI.lua
+Interface\NPCUI.lua
+Interface\RelationsUI.lua
+Interface\Bindings.lua
 Texts\General\Combat.lua
 Texts\General\Spells.lua
 Texts\General\Life.lua

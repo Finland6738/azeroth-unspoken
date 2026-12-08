@@ -20,6 +20,7 @@ Rules of every picture:
 import html
 import os
 import re
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -119,8 +120,12 @@ def asset(rel):
 LOGO = "assets/logo-source.webp"
 NEBULA_LOGO = {"nebula": "assets/nebula/nebula-logo-dark.png", "aurora": "assets/nebula/nebula-logo-light.png"}
 
-# ---- the interface texts: Data/<enUS|itIT>/Interface.lua and *UI.lua, read with the real NS:RegisterLanguage -----------
-LANGS = {"en": "enUS", "it": "itIT"}
+# ---- the interface texts: Interface.lua and *UI.lua (English in AzerothUnspoken/Data/enUS, every other language in
+# AzerothUnspoken_<lang>/Interface, ADR 0063), read with the real NS:RegisterLanguage ---------------------------------------
+sys.path.insert(0, HERE)
+import languages  # noqa: E402
+
+LANGS = {short: code for code, short in languages.codes().items()}
 _TEXTS = {}
 
 
@@ -130,13 +135,15 @@ def _load(lang):
     capture = lua.eval("""function(src, name)
         local out = {}
         local NS = { RegisterLanguage = function(_, code, info) out[#out + 1] = { code = code, ui = info.ui or {} } end }
+        AzerothUnspoken = NS
         assert(loadstring(src, name))("AzerothUnspoken", NS)
+        AzerothUnspoken = nil
         return out
     end""")
     table = {}
-    folder = os.path.join(ADDON, "Data", LANGS[lang])
+    folder = languages.interface_dir(ROOT, LANGS[lang])
     for name in sorted(os.listdir(folder)):
-        if name == "Interface.lua" or name.endswith("UI.lua"):
+        if languages.is_interface_file(name):
             src = open(os.path.join(folder, name), encoding="utf-8").read()
             regs = capture(src, "@" + name)
             for i in range(1, len(regs) + 1):
@@ -154,7 +161,7 @@ def L(lang, key, *args):
             _TEXTS[code] = _load(code)
     s = _TEXTS[lang].get(key, _TEXTS["en"].get(key))
     if s is None:
-        raise KeyError(f"locale key {key!r} is not in Data/enUS or Data/itIT")
+        raise KeyError(f"locale key {key!r} is not in the English interface (AzerothUnspoken/Data/enUS)")
     return s % args if args else s
 
 

@@ -98,6 +98,10 @@ def in_toc(f):
     """A file of the database: the phrase texts are in the .toc of their language pack (#85), the rest in the base."""
     f = f.replace("/", chr(92))
     m = re.match(r"^Data[\\](itIT|enUS)[\\](\w+\.lua)$", f)
+    if m and m.group(1) != "enUS" and (m.group(2).endswith("UI.lua") or m.group(2) == "Interface.lua"):
+        # ADR 0063 (LANG-3): the interface of every language but English is in Interface/ of its folder
+        pack = ADDON_NAME + "_" + m.group(1)
+        return "Interface\\" + m.group(2) in toc_files(os.path.join(ROOT, pack), pack)
     if m and not m.group(2).endswith("UI.lua") and m.group(2) != "Interface.lua":
         pack = ADDON_NAME + "_" + m.group(1)
         listed = toc_files(os.path.join(ROOT, pack), pack)
@@ -147,7 +151,13 @@ check(wheel_ is not None and "default" not in wheel_.group(1).lower(), "and has 
 boot_ = open(os.path.join(ADDON, "Core", "Bootstrap.lua"), encoding="utf-8").read()
 for m_ in re.finditer(r'<Binding name="(\w+)"[^>]*>\s*(\w+)\(', bindings):
     check(G[m_.group(2)] is not None, f"{m_.group(1)}: {m_.group(2)} exists after the load")
-    check(boot_.count(f"BINDING_NAME_{m_.group(1)} = ") == 2, f"{m_.group(1)}: a name in English and in Italian")
+    # ADR 0063 (LANG-3): the English name in the core (NS.BINDING_NAMES), the Italian one in its folder
+    # (AzerothUnspoken_itIT/Interface/Bindings.lua), set for the language chosen in the addon
+    key_ = m_.group(1)[len("AZEROTHUNSPOKEN_"):]
+    it_names_ = NS.languages["it"] and NS.languages["it"].bindings
+    check(bool(NS.BINDING_NAMES[key_]) and G["BINDING_NAME_" + m_.group(1)] == NS.BINDING_NAMES[key_]
+          and bool(it_names_ and it_names_[key_]), f"{m_.group(1)}: a name in English and in Italian")
+check("GetLocale" not in boot_, "the key binding names do not follow the client's locale (ADR 0063)")
 for f in toc_files(ADDON, ADDON_NAME):
     check(os.path.isfile(os.path.join(ADDON, f.replace("\\", "/"))), f"file del .toc esistente: {f}")
 for f in ("Integration\\ChatGateway.lua", "UI\\NarratorFrame.lua", "Systems\\Director.lua", "UI\\Wizard.lua"):
@@ -795,6 +805,60 @@ for i_ in range(6):
     g3_.ADVANCE(400)
     n3.Gateway.Improvise(n3.Gateway)
 check(not list(n3.Diagnostics.errors.values()), f"relog: the first character speaks again without errors ({said1} lines remembered)")
+
+# 9b-ter) ADR 0063 (LANG-3): the interface of every language but English is in its folder. The files of the old layout
+# (AzerothUnspoken/Data/itIT/*.lua) that an update extracted over an older install leaves on disk are not in the core's
+# .toc: in a copy of the core with them on disk, none runs and Italian is not registered until its folder loads
+print("\nLANG-3: THE INTERFACE IN ITS FOLDER, A CHANGE OF LANGUAGE WITHOUT /RELOAD")
+import shutil, tempfile  # noqa: E401,E402
+old_root_ = tempfile.mkdtemp(prefix="au_old_layout_")
+try:
+    core_copy_ = os.path.join(old_root_, ADDON_NAME)
+    shutil.copytree(ADDON, core_copy_)
+    os.makedirs(os.path.join(core_copy_, "Data", "itIT"), exist_ok=True)
+    for n_ in ("Interface.lua", "ArcsUI.lua", "ContextUI.lua", "NPCUI.lua", "RelationsUI.lua"):
+        with open(os.path.join(core_copy_, "Data", "itIT", n_), "w", encoding="utf-8", newline="\n") as fh_:
+            fh_.write('OLD_LAYOUT_RAN = (OLD_LAYOUT_RAN or 0) + 1\nlocal _, NS = ...\n'
+                      'NS:RegisterLanguage("it", { name = "Italiano", ui = { opt_language = "OLD" } })\n')
+    rt_old = lua51.LuaRuntime(unpack_returned_tuples=True)
+    rt_old.execute(open(os.path.join(HERE, "MockWoWAPI.lua"), encoding="utf-8").read())
+    ns_old = rt_old.table()
+    for f in toc_files(core_copy_, ADDON_NAME):
+        run_file(rt_old, os.path.join(core_copy_, f.replace("\\", "/")), f, ADDON_NAME, ns_old)
+    rt_old.globals().FIRE("ADDON_LOADED", ADDON_NAME)
+    rt_old.globals().ENTER_GAME(True, False)
+    check(not [f for f in toc_files(ADDON, ADDON_NAME) if f.replace("\\", "/").startswith("Data/itIT/")],
+          "the core's .toc lists no file of Data/itIT")
+    check(rt_old.globals().OLD_LAYOUT_RAN is None, "old Data/itIT/*.lua left on disk never run")
+    check(ns_old.languages["it"] is None and ns_old.languages["en"] is not None,
+          "the core alone registers English only: Italian comes with its folder")
+finally:
+    shutil.rmtree(old_root_, ignore_errors=True)
+
+# the change of language for a character (the filter of ADR 0053 on): Italian at login, then English without /reload.
+# ADR 0063 section 7: the texts of the second language for the rules of other classes and races are dropped, never kept
+# waiting (Engine.baseClosed), and the area the character is in is built again in English
+rs_, ns_s = own_load("WARRIOR", "Orc", "Durotar", '{schemaVersion=7,settings={locale="it"}}')
+sw_ = rs_.eval("""function()
+    local NS = AzerothUnspoken
+    local function Pending() local n = 0; for _ in pairs(NS.Engine.pendingTexts) do n = n + 1 end; return n end
+    local before, texts0 = Pending(), NS.Engine.ownStats.texts
+    local lang0 = NS.Packs.textLang
+    NS.db.locale = "en"
+    local changed = NS.Packs:OnLanguageChanged()
+    NS.Packs:Complete()
+    local p = NS.Engine.byId["zone.durotar.01"]
+    return changed, before, Pending(), NS.Engine.ownStats.texts - texts0, lang0, NS.Packs.textLang, NS:Lang(),
+        p ~= nil and p.text.en ~= nil and #p.text.en > 0, NS.Packs.active.durotar ~= nil and NS.Packs.active.durotar.langs.en == true,
+        BINDING_NAME_AZEROTHUNSPOKEN_SPEAK == NS.BINDING_NAMES.SPEAK
+end""")()
+check(sw_[0] and sw_[4] == "it" and sw_[5] == "en" and sw_[6] == "en", f"warrior orc: Italian at login, English without /reload ({sw_[4]} -> {sw_[5]})")
+check(sw_[1] == 0 and sw_[2] == 0, f"warrior orc: no text of another class or race waits as a pending table ({sw_[1]} -> {sw_[2]})")
+check(sw_[3] > 0, f"warrior orc: the English texts of other classes' and races' rules are dropped ({sw_[3]} variants)")
+check(sw_[7] and sw_[8], "warrior orc: Durotar is built again in English, with its English texts")
+check(sw_[9], "warrior orc: the key binding names are the core's English ones")
+check(ns_s.Packs.NeedsReload(ns_s.Packs) and not list(ns_s.Diagnostics.errors.values()),
+      "warrior orc: Italian stays in memory until /reload, and nothing went wrong")
 
 # 9a) proiezione di scala ridotta (R1, #83 #84): un archivio sintetico di 2.000 regole. I tempi si stampano soltanto
 # (dipendono dalla macchina); la memoria per regola è un controllo. Le misure complete (10.000 e 50.000 regole) si

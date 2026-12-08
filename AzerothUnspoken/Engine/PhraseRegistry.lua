@@ -1313,6 +1313,11 @@ Engine.ownRead = false
 -- Engine:ForgetSkipped). Only the ids, for the base content a few seconds at login.
 Engine.skipped = {}
 Engine.ownStats = { rules = 0, texts = 0 }   -- rules and variants not loaded this session (/au packs)
+-- ADR 0063 §7 (LANG-3): true once the login is over with the filter on (Engine:ForgetSkipped with no pack). A base pack
+-- (registered, not regional) has all its rules by then: a text of such a pack for an id with no rule is of a rule that
+-- was not registered for the character, and is dropped like one of Engine.skipped. Without it, a language loaded after
+-- the login (a change of language) would keep the texts of the rules of other classes or races as pending tables.
+Engine.baseClosed = false
 
 local function Token(v)
 	if type(v) ~= "string" or v == "" or (NS.Compat and NS.Compat.IsSecret(v)) then return nil end
@@ -1380,6 +1385,15 @@ function Engine:ForgetSkipped(packId)
 		local pack = self.packs[id]
 		if not (pack and pack.region) then self.skipped[id] = nil end
 	end
+	self.baseClosed = self.own ~= nil
+end
+
+-- a text that can never find its rule once the login is over: its pack is a base pack (registered, not regional), whose
+-- rules are all registered, and the rule is not among them (it was of another class or race: Engine:NotOwn)
+local function ClosedText(packId)
+	if not Engine.baseClosed or type(packId) ~= "string" then return false end
+	local pack = Engine.packs[packId]
+	return pack ~= nil and not pack.region
 end
 
 ---Aggiunge una regola al registro.
@@ -1584,8 +1598,9 @@ function Engine:AddTexts(lang, id, list, packId)
 		AppendVariants(target, list, packId, SHAPE[r].pack)
 		-- the common case, a rule with no text yet in the language: the list is the new variants, no copy
 		AppendRuleVariants(r, lang, n0 == 0 and target or { unpack(target, n0 + 1) })
-	elseif next(self.skipped) and SkippedText(id, packId) then
-		-- C0f: the rule is of another class or race (Engine:NotOwn): its texts are not kept
+	elseif (next(self.skipped) and SkippedText(id, packId)) or ClosedText(packId) then
+		-- C0f: the rule is of another class or race (Engine:NotOwn): its texts are not kept (after the login, ADR 0063 §7:
+		-- the ids are forgotten, a base pack's text with no rule is one of them)
 		self.ownStats.texts = self.ownStats.texts + (type(list) == "table" and #list or 1)
 	else
 		-- in attesa della regola: il proprietario non si conosce ancora, le varianti restano tabelle fino a FlushPending

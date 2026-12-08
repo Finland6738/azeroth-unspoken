@@ -232,11 +232,11 @@ T.run("#188: the guide explains the language, the private narrator, the keys, th
 	T.ok(text:find(NS:L("voice_narrator"), 1, true) and text:find("light drains", 1, true), "welcome: a live sample of the narrator")
 	-- UI-6: the language is a ChoiceList (a row for each language, the chosen one with a dot), not a card each
 	local list = w.content.children[1].languages
-	T.eq(list:Count(), #NS.languageOrder, "one row per language")
+	T.eq(list:Count(), #NS.Packs:Languages(), "one row per language")
 	T.eq(list:Selected(), NS.db.locale, "the chosen language is marked")
 	local rowsShown = 0
 	for _, r in ipairs(list.rows) do if r:IsShown() then rowsShown = rowsShown + 1 end end
-	T.eq(rowsShown, #NS.languageOrder, "and each row is shown")
+	T.eq(rowsShown, #NS.Packs:Languages(), "and each row is shown")
 	-- the last page
 	local last = Wizard:NumberOfPages()
 	for _ = 1, last - 1 do w.next:Click() end

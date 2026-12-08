@@ -461,12 +461,15 @@ function Config:ShortLocale(v)
 	return nil
 end
 
--- "itIT", "IT", "enUS" -> "it", "en" se la lingua è registrata
+-- "itIT", "IT", "enUS" -> "it", "en" if the language is registered, or its folder is installed and ticked (ADR 0063:
+-- a language's interface registers only when its folder loads)
 function Config:NormalizeLocale(v)
 	if type(v) ~= "string" then return nil end
-	if NS.languages[v] then return v end
+	local Packs = NS.Packs
+	local function Known(code) return NS.languages[code] ~= nil or (Packs ~= nil and Packs.catalog ~= nil and Packs:IsAvailable(code)) end
+	if Known(v) then return v end
 	local short = NS.Lower(v:sub(1, 2))
-	if NS.languages[short] then return short end
+	if Known(short) then return short end
 	return nil
 end
 
@@ -506,10 +509,13 @@ function Config:Validate(settings, defaults, prefix, issues)
 			if rule then fixed = CheckRule(rule, v) end
 			if path == "locale" then
 				fixed = self:NormalizeLocale(v)
-				-- una lingua che un pacchetto esterno registrerà dopo: si ricorda e si ripristina in RegisterLanguage
+				-- a language registered later (its folder loads after the core, ADR 0063; or an external pack): the choice is
+				-- kept in pendingLocale and put back by Packs:SavedLang or NS:RegisterLanguage. Not a repair: no issue
 				if fixed == nil and type(v) == "string" then self.pendingLocale = self:ShortLocale(v) end
 			end
-			if fixed == nil then
+			if fixed == nil and path == "locale" and self.pendingLocale then
+				settings[k] = def
+			elseif fixed == nil then
 				settings[k] = def
 				table.insert(issues, ("%s: %s -> %s"):format(path, tostring(v), tostring(def)))
 			elseif fixed ~= v then

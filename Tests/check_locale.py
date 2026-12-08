@@ -2,9 +2,11 @@
 sister addon's tools/check_locale.py).
 
 Rules:
-  1. Parity. The interface texts of the addon are `ui` tables registered with NS:RegisterLanguage("en" | "it", ...) in
-     Data/<enUS|itIT>/*.lua. Each English file has an Italian twin with exactly the same keys (and the same keys inside a
-     nested table) and every string has the same printf placeholders (%s %d ...), in any order.
+  1. Parity. The interface texts of the addon are `ui` tables registered with NS:RegisterLanguage(code, ...): English in
+     AzerothUnspoken/Data/enUS/*.lua, every other language of tools/languages.py in AzerothUnspoken_<lang>/Interface/
+     (ADR 0063). Each English file has a twin in every language with exactly the same keys (and the same keys inside a
+     nested table) and every string has the same printf placeholders (%s %d ...), in any order. Every language but
+     English names the same key bindings as the core (NS.BINDING_NAMES of Core/Bootstrap.lua) in its Interface/Bindings.lua.
   2. Keys exist. Every literal key given to NS:L("key", ...) or Q:L("key") in the UI files exists in the English table (a
      missing key would show the key itself and hide the typo).
   3. No visible text is written in AzerothUnspoken/UI/*.lua and UI/Widgets/*.lua: a string literal that is an argument of a text call
@@ -26,7 +28,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 ADDON = os.path.join(ROOT, "AzerothUnspoken")
 UI_DIR = os.path.join(ADDON, "UI")
-LANGS = (("en", "enUS"), ("it", "itIT"))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import languages  # noqa: E402
+
+LANGS = tuple((short, code) for code, short in languages.codes().items())
 
 SINKS = (r"(?:SetText|SetFormattedText|Print|AddLine|AddDoubleLine|AddMessage|SendChatMessage|print|SetTitle|"
          r"SetStatusText|SetLabel|SetTooltipText|SetNotice)")
@@ -168,15 +173,18 @@ def load_languages():
     capture = lua.eval("""function(src, name)
         local out = {}
         local NS = { RegisterLanguage = function(_, code, info) out[#out + 1] = { code = code, ui = info.ui or {} } end }
+        -- a language folder's files read the global (ADR 0063); the core's get the private table as `...`
+        AzerothUnspoken = NS
         assert(loadstring(src, name))("AzerothUnspoken", NS)
+        AzerothUnspoken = nil
         return out
     end""")
     result = {}
     for code, folder in LANGS:
         result[code] = {}
-        base = os.path.join(ADDON, "Data", folder)
+        base = languages.interface_dir(ROOT, folder)
         for name in sorted(os.listdir(base)):
-            if not name.endswith(".lua") or not (name == "Interface.lua" or name.endswith("UI.lua")):
+            if not name.endswith(".lua") or not languages.is_interface_file(name):
                 continue
             regs = capture(read(os.path.join(base, name)), "@" + name)
             flat = {}
@@ -211,15 +219,23 @@ def flatten(table, prefix=""):
 
 
 def check_parity(langs):
-    en, it = langs["en"], langs["it"]
-    check(set(en) == set(it), "every English interface file has an Italian twin: " + ", ".join(sorted(en)))
+    total = 0
+    for short in langs:
+        if short != "en":
+            total += check_parity_of(langs, short)
+    return total
+
+
+def check_parity_of(langs, short):
+    en, it = langs["en"], langs[short]
+    check(set(en) == set(it), f"every English interface file has a twin in '{short}': " + ", ".join(sorted(en)))
     total = 0
     for name in sorted(set(en) & set(it)):
         a, b = en[name], it[name]
         missing_it = sorted(set(a) - set(b))
         missing_en = sorted(set(b) - set(a))
-        check(not missing_it, f"{name}: every English key is in Italian (missing: {missing_it[:6]})")
-        check(not missing_en, f"{name}: every Italian key is in English (extra: {missing_en[:6]})")
+        check(not missing_it, f"{name}: every English key is in '{short}' (missing: {missing_it[:6]})")
+        check(not missing_en, f"{name}: every '{short}' key is in English (extra: {missing_en[:6]})")
         bad = []
         for key in sorted(set(a) & set(b)):
             total += 1
@@ -230,8 +246,42 @@ def check_parity(langs):
                 pass   # one language has a masculine and a feminine form, the other only one word
             elif type(a[key]) is not type(b[key]):
                 bad.append(f"{key}: different types")
-        check(not bad, f"{name}: same placeholders in both languages ({'; '.join(bad[:4])})")
+        check(not bad, f"{name}: same placeholders in English and '{short}' ({'; '.join(bad[:4])})")
     return total
+
+
+def check_bindings():
+    """ADR 0063 section 7: the core names the key bindings in English (NS.BINDING_NAMES); every other language's folder
+    names the same ones in Interface/Bindings.lua, and the core sets no name by the client's locale."""
+    from lupa import lua51
+    boot = read(os.path.join(ADDON, "Core", "Bootstrap.lua"))
+    block = re.search(r"^NS\.BINDING_NAMES = \{\n(.*?)^\}", boot, re.M | re.S)
+    core = set(re.findall(r"^\t([A-Z0-9_]+) = \"", block.group(1), re.M)) if block else set()
+    xml = read(os.path.join(ADDON, "Bindings.xml"))
+    bound = set(re.findall(r'name="AZEROTHUNSPOKEN_([A-Z0-9_]+)"', xml))
+    check(bool(core) and core == bound, f"the core names every key of Bindings.xml in English ({len(core)} of {len(bound)})")
+    check("GetLocale" not in boot, "Core/Bootstrap.lua sets no key binding name by the client's locale")
+    lua = lua51.LuaRuntime(unpack_returned_tuples=True)
+    capture = lua.eval("""function(src, name)
+        local out = {}
+        AzerothUnspoken = { RegisterLanguage = function(_, code, info)
+            for k in pairs(info.bindings or {}) do out[#out + 1] = k end
+        end }
+        assert(loadstring(src, name))()
+        AzerothUnspoken = nil
+        return out
+    end""")
+    for short, code in LANGS:
+        if code == languages.CORE:
+            continue
+        path = os.path.join(languages.interface_dir(ROOT, code), "Bindings.lua")
+        check(os.path.isfile(path), f"{languages.folder(code)}/Interface/Bindings.lua exists")
+        if not os.path.isfile(path):
+            continue
+        keys = capture(read(path), "@Bindings.lua")
+        names = {keys[i] for i in range(1, len(keys) + 1)}
+        check(names == core, f"'{short}' names every key binding of the core ({len(names)} of {len(core)}; "
+              f"missing {sorted(core - names)[:4]}, extra {sorted(names - core)[:4]})")
 
 
 def ui_files():
@@ -276,6 +326,7 @@ def main():
         total = check_parity(langs)
         print(f"  {total} keys compared")
         check_keys_exist(langs)
+        check_bindings()
     check_hardcoded()
     print(f"Locale check: {len(FAILURES)} problem(s).")
     return 1 if FAILURES else 0

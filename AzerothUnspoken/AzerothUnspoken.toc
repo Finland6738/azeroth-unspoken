@@ -81,8 +81,7 @@ UI\EmoteWheel.lua
 UI\SettingsFrame.lua
 UI\Commands.lua
 
-# --- lingue dell'interfaccia ---
-Data\itIT\Interface.lua
+# --- the English interface (the fallback of every language; the others are in Interface/ of their folder, ADR 0063) ---
 Data\enUS\Interface.lua
 
 # --- database narrativo di base (stessa API dei pacchetti esterni, schema v2) ---
@@ -118,11 +117,7 @@ Data\RegistryArcs.lua
 Data\Arcs.lua
 Data\RegistryRomance.lua
 Data\RomanceFlirts.lua
-Data\itIT\RelationsUI.lua
 Data\enUS\RelationsUI.lua
-Data\itIT\ContextUI.lua
-Data\itIT\NPCUI.lua
-Data\itIT\ArcsUI.lua
 Data\enUS\ContextUI.lua
 Data\enUS\NPCUI.lua
 Data\enUS\ArcsUI.lua

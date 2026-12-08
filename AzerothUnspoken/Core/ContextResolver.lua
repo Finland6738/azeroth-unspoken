@@ -146,11 +146,9 @@ local function PlayerName()
 	return NS:PlayerName()
 end
 
--- nomi localizzati nella lingua scelta dall'utente (non in quella del client)
+-- localized names in the language the user chose (not the client's); English when that language has none (ADR 0063)
 local function LocalName(group, token, fallback)
-	local lang = NS.languages[NS:Lang()]
-	local t = lang and lang.ui[group]
-	local v = t and token and t[token]
+	local v = NS:Grammar(group, token)
 	if type(v) == "table" then v = (SafeCall(UnitSex, "player") == 3) and v[2] or v[1] end
 	return v or fallback
 end

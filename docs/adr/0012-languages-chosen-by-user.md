@@ -1,6 +1,6 @@
 # 0012. Languages chosen by the user, independent of the client
 
-- Status: Accepted
+- Status: Accepted; items 3, 5 and 8 amended by [ADR 0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) (LANG-3, 2026-12-08: see "Amended by ADR 0063" below)
 - Date: 2026-10-29 (from [ROADMAP.md](../../ROADMAP.md), "Decisions already made", no. 1, and the notes of S1)
 
 ## Context
@@ -17,6 +17,12 @@ The reference WoW Forever client is in English, but the addon was born for Itali
 6. **Localized names** of classes, races, factions and creature types (placeholders `{class}`, `{race}`…) come from the language chosen by the user, with the gender form (`{g:maschile|femminile}`), not from the client's.
 7. **The IT and EN variants preserve intention and register**; they are not mechanical calques (GDD §5.4).
 8. **Exception**: the key binding names in *Options → Keybindings* (`BINDING_NAME_*`; "Comandi" in the Italian client) use the client's language (`GetLocale() == "itIT"` → Italian, otherwise English), because that screen is read before the user chooses the addon's language.
+
+### Amended by ADR 0063 (LANG-3, 2026-12-08)
+
+- Item 3: a missing interface text falls back to **English**, the core's language (it already did since R1; `NS:L`, and `NS:Grammar` for the localized names of item 6), then to the key.
+- Item 5: the interface of every language but English lives in `Interface/` of its own folder (`AzerothUnspoken_itIT/Interface/Interface.lua`...); English stays in `Data/enUS/` of the core. The languages offered are the language folders installed and ticked in the client's AddOns list.
+- Item 8 is withdrawn: the key binding names follow **the language chosen in the addon**, like everything else. The core sets the English names (`NS.BINDING_NAMES`); each language folder names them in `Interface/Bindings.lua`, set when that language is in use. The folder of the chosen language loads during the login, before the key bindings window can be opened; whether that window shows names set by a LoadOnDemand folder is unproven in game (ADR 0063, section 8). An Italian client with English chosen now shows English names.
 
 ## Alternatives considered
 
@@ -36,5 +42,5 @@ The reference WoW Forever client is in English, but the addon was born for Itali
 ## References
 
 - GDD §9.
-- `Core/Bootstrap.lua` (`RegisterLanguage`, `NS:L`), `Core/Config.lua` (`NormalizeLocale`), `Data/itIT/Interface.lua`, `Data/enUS/Interface.lua`.
+- `Core/Bootstrap.lua` (`RegisterLanguage`, `NS:L`, `NS:Grammar`, `NS:ApplyBindingNames`), `Core/Config.lua` (`NormalizeLocale`), `Data/enUS/Interface.lua`, `AzerothUnspoken_itIT/Interface/Interface.lua` (ADR 0063).
 - [PACK_FORMAT.md](../../AzerothUnspoken/PACK_FORMAT.md), "New languages" section.

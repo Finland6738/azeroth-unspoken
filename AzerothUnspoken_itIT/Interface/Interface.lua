@@ -1,5 +1,5 @@
 -- Azeroth Unspoken: testi dell'interfaccia in italiano
-local ADDON, NS = ...
+local NS = AzerothUnspoken   -- the Italian folder (LoadOnDemand, ADR 0063): the core is loaded first
 
 NS:RegisterLanguage("it", {
 	name = "Italiano",
@@ -362,16 +362,23 @@ NS:RegisterLanguage("it", {
 		intensity_now = "intensità: %d (0 = narratore muto per gli eventi spontanei, 50 = bilanciato, 100 = intenso)",
 		depth_now = "profondità dello stile: %s",
 		lang_set = "lingua delle frasi: %s",
-		lang_list = "lingue disponibili: %s. Uso: /au language <codice>",
+		lang_list = "lingue disponibili (le loro cartelle con la spunta nell'elenco degli addon): %s. Uso: /au language <codice>",
 		-- pacchetti di lingua e regionali (#85, #101)
 		packs_failed = "non si è potuta caricare la cartella %s (%s). Copia in AddOns tutte le cartelle AzerothUnspoken del download e attivale nell'elenco degli addon.",
 		packs_fallback = "fino ad allora le frasi restano in %s.",
 		packs_none = "non si è potuto caricare nessun testo delle frasi: il narratore tace finché non installi le cartelle delle lingue. Il resto dell'addon funziona.",
 		packs_region_failed = "non si è potuta caricare la cartella regionale %s (%s): qui si usano solo le frasi valide ovunque.",
-		packs_reload_needed = "le frasi in %s arrivano al prossimo ricaricamento dell'interfaccia: fino ad allora restano in %s. Scrivi /reload o usa il pulsante nelle impostazioni.",
-		packs_reload_popup = "Azeroth Unspoken: le frasi in %s richiedono di ricaricare l'interfaccia. Ricaricare adesso?",
+		packs_reload_needed = "lingue in memoria: %s. Quella che non usi più ci resta finché non ricarichi l'interfaccia: Ricarica adesso la libera (nient'altro cambia).",
+		packs_reload_popup = "Azeroth Unspoken: l'addon ora è in %s. La lingua di prima resta in memoria finché non ricarichi l'interfaccia. Ricaricare adesso per liberarla?",
 		packs_reload_btn = "Ricarica adesso", packs_later = "Più tardi",
-		packs_reload_manual = "scrivi /reload per caricare le frasi della nuova lingua.",
+		packs_reload_manual = "scrivi /reload per liberare la memoria della lingua di prima.",
+		packs_lang_off = "la cartella di %s è spenta nell'elenco degli addon: l'addon usa %s. La tua scelta resta: rimetti la spunta alla cartella e torna.",
+		packs_switch_combat = "l'addon passa a %s dopo il combattimento.",
+		packs_switched = "ora l'addon è in %s.",
+		packs_switched_reload = "ora l'addon è in %s. La lingua di prima resta in memoria fino a /reload (il pulsante nelle impostazioni la libera); le sue frasi regionali tornano solo dopo un ricaricamento.",
+		packs_switch_state = "ultimo cambio di lingua: da %s a %s, la sua cartella letta in %s ms; sorgenti regionali della lingua di prima lasciate: %s KB",
+		packs_languages_kept = "lingue in memoria fino a /reload: %s",
+		packs_off = "spenta nell'elenco degli addon",
 		packs_state = "cartelle: frasi in %s, regione/area %s (caricamenti %d, costruzioni %d, rilasci %d, attese per il combattimento %d)",
 		packs_change = "ultimo cambio di area: %s, %d regole regionali costruite in %s ms distribuiti su %d fotogrammi (al massimo %s ms in uno)",
 		packs_own = "solo le frasi del personaggio: classe %s, razza %s (%d regole e %d testi di altre classi e razze non caricati)",

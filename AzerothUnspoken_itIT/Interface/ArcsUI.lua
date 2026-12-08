@@ -1,6 +1,6 @@
 -- Testi dell'interfaccia in italiano per le storie personali (S9): scheda del diario, avvisi e comando /au stories.
--- I testi degli archi (titoli, racconto, scelte) e le battute stanno in Data/itIT/Arcs.lua.
-local ADDON, NS = ...
+-- I testi degli archi (titoli, racconto, scelte) e le battute stanno in Texts/General/Arcs.lua.
+local NS = AzerothUnspoken   -- the Italian folder (LoadOnDemand, ADR 0063): the core is loaded first
 
 NS:RegisterLanguage("it", {
 	ui = {

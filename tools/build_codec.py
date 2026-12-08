@@ -30,7 +30,10 @@ SINGLES = 10                      # Core/SourceCodec.lua: SINGLES
 PAIRS = 19 * (10 + 19 + 128)      # INTROS x SECONDS
 WORD = re.compile(rb" ?[A-Za-z0-9_\x80-\xff]+")
 CODE = re.compile(rb"[\x01-\x08\x0b\x0c\x0e-\x1f\x7f]")
-LANGS = {"enUS": "en", "itIT": "it"}
+sys.path.insert(0, HERE)
+import languages  # noqa: E402
+
+LANGS = languages.codes()   # the languages of the download (tools/languages.py, ADR 0063)
 
 
 def tokens(data):
