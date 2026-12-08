@@ -22,7 +22,7 @@ Changes take effect at once. There is no Save button.
 | Setting | Default | Panel row | Command | What it does |
 |---|---|---|---|---|
 | Addon on/off | on | **Addon** | `/au on`, `/au off` | Off: no spontaneous lines, no NPC dialogues, stories stop. Commands still work. |
-| Phrase language | English (`en`) | **Phrase language** (click to cycle) | `/au language it` | Language of lines and interface. Choose it in the wizard or with the command. See [[Languages]]. |
+| Phrase language | English (`en`) | **Phrase language** (click to cycle) | `/au language it` | Language of lines and interface, among the language folders ticked in the AddOns list. It changes at once (in combat, after the fight). While two languages are in memory a **Reload now** button beside it frees the old one; it changes nothing else. See [[Languages]]. |
 | Intensity | 50 | **Intensity** (- / + by 10) | `/au intensity <0-100>` | How often the narrator speaks. 0 = silent for spontaneous events. |
 | Style depth | Literary | **Style depth** (three segments) | `/au depth natural\|literary\|elevated` | Which style of line is preferred. |
 | Literary forms | Rare | **Literary forms** (three segments) | `/au literary never\|rare\|normal` | How often verses, songs, inscriptions and tales come, in the private narrator (never offered for chat by themselves; only the Bard's Share sends one) and never in combat. Rare: about one every 20-30 minutes at intensity 50. Normal: about twice as often. Never: none at all. See [[Literary Forms|Literary-Forms]]. |

@@ -218,8 +218,8 @@ ASSETS_LIST = [
     ("settings-section-info", "x-settings-info", "Settings", "The Info section: who made the addon, the NEBULA community and its logo, the licence and the Ko-fi link to copy."),
     ("settings-panel-unrolled", "settings", "Settings", "The whole panel at once, unrolled."),
     ("settings-panel-aurora", "x-settings-aurora", "Settings", "The whole panel in the light theme Aurora; the NEBULA logo in its light art."),
-    ("settings-language-reload", "settings-reload", "Settings", "After a change of language, the panel asks for a reload."),
-    ("language-reload-dialog", "consent-reload", "Settings", "The reload dialog after a change of language."),
+    ("settings-language-reload", "settings-reload", "Settings", "After a change of language, both languages are in memory: the panel offers Reload now to free the old one."),
+    ("language-reload-dialog", "consent-reload", "Settings", "The dialog at the end of the guide after a change of language."),
     ("settings-total-rp-3-consent", "consent-trp3-others", "Settings", "Reading other players' Total RP 3 profiles asks for consent."),
     # the emote wheel (ADR 0059)
     ("emote-wheel", "emote-wheel", "Emote wheel", "Held on its key: the wheel at the cursor, the slice in the cursor's direction lit, its emote named below."),

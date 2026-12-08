@@ -1,6 +1,6 @@
 # 0063. One folder per language, its texts split by context and built on demand
 
-- Status: Accepted (design and offline measures, step LANG-0; built in LANG-1 to LANG-4, LANG-1 and LANG-2 done on 2026-12-07, LANG-2 measured in §2 "Measured after LANG-2", LANG-3 done on 2026-12-08 and measured in §7 "Built in LANG-3"; amends [ADR 0025](0025-language-and-regional-packs-loaded-on-demand.md), [ADR 0048](0048-column-store-and-regional-packs-by-area.md) and [ADR 0049](0049-compact-area-sources-and-a-change-spread-over-frames.md). **Nothing of it has run in the client**: every number below comes from lupa on one PC, and the APIs of §8 are in the dump but not proven in game)
+- Status: Accepted (design and offline measures, step LANG-0; built in LANG-1 to LANG-4, LANG-1 and LANG-2 done on 2026-12-07, LANG-2 measured in §2 "Measured after LANG-2", LANG-3 done on 2026-12-08 and measured in §7 "Built in LANG-3", LANG-4 (docs) done on 2026-12-08; amends [ADR 0025](0025-language-and-regional-packs-loaded-on-demand.md), [ADR 0048](0048-column-store-and-regional-packs-by-area.md) and [ADR 0049](0049-compact-area-sources-and-a-change-spread-over-frames.md). **Nothing of it has run in the client**: every number below comes from lupa on one PC, and the APIs of §8 are in the dump but not proven in game)
 - Date: 2026-12-07 (owner decision of 2026-12-07; tracking issue #525)
 
 ## Context
@@ -251,7 +251,7 @@ D4: "One download, several folders, fully automatic after setup. Only the langua
 | `BINDING_NAME_*` changed during the session (a change of language), with the key bindings window open or opened later | the names follow the change | the names of the login until `/reload` |
 | `C_AddOns.LoadAddOn` of a language folder after the login, outside a loading screen | a change of language without `/reload`: its time (`/au prof`, §7) | — |
 
-They go in the `in-game` issue of LANG-4 with the real login time and memory (`/au prof`), a folder with a disabled dependency, the ticked and unticked states, and the retired folders left on disk.
+They are in the `in-game` issue of LANG-4, #530, with the real login time and memory (`/au prof`), a folder with a disabled dependency, the ticked and unticked states, and the retired folders left on disk.
 
 ### 9. The plan: LANG-1 to LANG-4
 

@@ -21,7 +21,9 @@ The guide has **7 steps**, or **8 if Total RP 3 is installed**. Every step lays 
 
 A promise in one sentence: *a private narrator for your character; lines appear only on your screen and nothing reaches chat unless you choose it.* Under it, a **live sample of the narrator**, so you see the box before you change any setting.
 
-Then choose the language of the narrator's lines and of the addon's interface from the short list: **English** or **Italiano**. The chosen row has a dot and a lighter background. This does not depend on the language of your game client.
+Then choose the language of the narrator's lines and of the addon's interface from the short list: **English** or **Italiano**. The list shows the language folders installed and ticked in the game's AddOns list, so an unticked language is not offered. The chosen row has a dot and a lighter background. This does not depend on the language of your game client.
+
+The change takes effect at once: the next step is already in the language you chose. When you finish the guide after changing language, a box offers **Reload now** to free the memory of the previous one (or **Later**: nothing else changes). See [[Languages]].
 
 > **Note.** The addon starts in **English**. If you prefer Italian for the interface and the lines, choose **Italiano** on this first page. If you skipped the guide, type `/au language it`. Command names stay English in both languages. See [[Languages]].
 

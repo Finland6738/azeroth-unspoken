@@ -48,7 +48,10 @@ The narrator is quiet by design, so first check that it is really silent, not ju
 
 The addon starts in English. Type `/au language it` for Italian, or `/au language en` for English. Command names are always English, in both languages. See [[Languages]].
 
-- **Just changed language?** The windows switch at once, the lines after a reload of the interface: click **Reload now** in the box or in the settings, or type `/reload`.
+- **Just changed language?** Windows and lines switch at once, without a reload. In combat the change waits for the end of the fight (*the addon switches to ... after the fight*). The lines of the place you are in take a moment to be prepared again.
+- **Switched back to a language you used earlier today?** The lines of the places come back only after `/reload`.
+- **Your language is not in the list?** Its folder is missing or unticked in the AddOns list. Tick it on the character selection screen.
+- ***The folder of ... is off in the AddOns list***: the folder of your saved language is unticked, so the addon uses another one. Your choice is kept: tick the folder again and it comes back.
 - **The chat says a folder "could not be loaded"?** See the next section.
 
 ## A folder is missing or could not be loaded
@@ -57,16 +60,18 @@ The addon is one download with several folders (see [[Installation and Updating|
 
 | Message | What happens | What to do |
 |---|---|---|
-| *the folder AzerothUnspoken_itIT could not be loaded (MISSING) ... the lines stay in English* | The folder of your language is not installed: the lines come in English. | Copy every `AzerothUnspoken` folder of the download into `AddOns`, then `/reload`. |
-| *... (DISABLED)* | The folder is unticked in the AddOns list. | Tick every **Azeroth Unspoken** entry on the character selection screen. |
+| *(a language folder is not installed)* | The addon is in English and that language is not in the list; it may not say anything. | Copy every `AzerothUnspoken` folder of the download into `AddOns`, restart the game and choose your language again. |
+| *... (DISABLED)* | The folder is unticked in the AddOns list. | Tick the **Azeroth Unspoken** entry on the character selection screen. |
+| *the folder of ... is off in the AddOns list: the addon uses ...* | The folder of your language is unticked. The addon uses the first ticked language (English first) and keeps your choice. | Tick the folder again. To change language for good, use `/au language`. |
+| *the addon switches to ... after the fight* | You changed language in combat. | Nothing: it switches when the fight ends. |
 | *... (CORRUPT)*, *(INTERFACE_VERSION)* or another reason | The game refused the folder. | Delete all the `AzerothUnspoken` folders and copy them again from a fresh download. If it repeats, [[report it|Reporting-Bugs-and-Feedback]] with the message. |
 | *the folder ... loaded but gave no content* | The folder is there but empty, damaged or from another version, so it adds no lines. `/au packs` shows it as *loaded, but gave no content*. | Delete all the `AzerothUnspoken` folders and copy them again from a fresh download, then `/reload`. |
 | *these folders belong to an earlier version and are never loaded: ...* | Folders of a version before one folder per language are still in `AddOns`. They do no harm. | Delete the folders the message names. |
 | *the folder ... is from an earlier version: update every folder together* | The language folder was not updated with the addon: its general lines still come, the lines of the regions are missing. | Delete all the `AzerothUnspoken` folders and copy them again from the new download. |
-| *no line texts could be loaded: the narrator stays silent* | Neither language folder could be loaded. Windows and commands still work. | As above: copy every folder, then `/reload`. |
+| *no line texts could be loaded: the narrator stays silent* | No language folder is installed and ticked. Windows and commands still work, in English. | Copy every folder, tick at least one language, then `/reload`. |
 | *the regional folder AzerothUnspoken_Kalimdor could not be loaded* | The lines of that continent are missing; the lines that hold everywhere still come. | As above. |
 
-`/au packs` lists every folder with its state: *loaded*, *not loaded (not needed now)* (for example the other language, or the other continent), *not installed*, *could not be loaded* or *loaded, but gave no content*. A folder that cannot load because it is missing or disabled is tried once per session, not on every continent change; enabling or copying it needs a `/reload`. The first line also says the language of the lines and the continent the addon has loaded.
+`/au packs` lists every folder with its state: *loaded* (a language folder also says how long it took to load), *not loaded (not needed now)* (for example the other language, or the other continent), *off in the AddOns list*, *not installed*, *could not be loaded* or *loaded, but gave no content*. After a change of language it also says when the previous one is still in memory until `/reload`. A folder that cannot load because it is missing or disabled is tried once per session, not on every continent change; enabling or copying it needs a `/reload`. The first line also says the language of the lines and the continent the addon has loaded.
 
 ## Lines are not sent to chat
 

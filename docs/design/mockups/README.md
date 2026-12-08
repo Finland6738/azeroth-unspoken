@@ -3,7 +3,7 @@
 Illustrative mockups of every window of Azeroth Unspoken, built from the addon code (UI-ECO step UI-8): the sizes and
 anchors of `AzerothUnspoken/UI/`, the 31 tokens of `UI/Theme.lua` (Nebula, the default dark theme, and Aurora, the light
 one), the widgets of `UI/Widgets.lua`, the fonts the addon ships and the interface texts of `AzerothUnspoken/Data/enUS/`
-and `itIT/`, read with the addon's own registration call. The sample data (names, memories, relationships) is invented;
+and `AzerothUnspoken_itIT/Interface/`, read with the addon's own registration call. The sample data (names, memories, relationships) is invented;
 the lines are real lines of the phrase database and of the verses pack. **They are not in-game screenshots**: nothing has
 been tested in the real client yet, and every image says so, with the theme it shows.
 

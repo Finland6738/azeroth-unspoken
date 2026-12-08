@@ -64,7 +64,7 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | `/au on` | Turns the addon back on. |
 | `/au off` | Turns the addon off: no spontaneous lines, no NPC dialogues, and stories stop moving. Lines you ask for with a command, and the windows, still work. |
 | `/au pause` | Pauses the narrator immediately, for this session only. Type it again to resume. Also available as a key binding. |
-| `/au language [code]` (short form `/au lang`) | Sets the language of lines and interface: `en` (English, the default) or `it` (Italian). With no code, lists the available languages. See [[Languages]]. |
+| `/au language [code]` (short form `/au lang`) | Sets the language of lines and interface: `en` (English, the default) or `it` (Italian). With no code, lists the available languages: those whose folder is installed and ticked in the AddOns list (a code outside the list is refused). The change takes effect at once (in combat, after the fight). See [[Languages]]. |
 | `/au options` | Opens the [[settings panel|Settings]]. |
 | `/au wizard` | Reopens the [[setup wizard|First-Run-Wizard]]. |
 | `/au about` | Opens the [[settings panel|Settings]] on its **Info** section: the credits, the licence, the fan-made notice and a read-only box with the Ko-fi link, the only link the addon carries. See [[About and Credits|About]]. |
@@ -305,7 +305,7 @@ A story is named by its id or its title: `path`, `knownface`, `fallen`, `capital
 
 | Command | What it does |
 |---|---|
-| `/au packs` | Lists the phrase packs and whether each is on or off, then the folders of the download that are loaded on demand: the language of the lines, the current continent and area (for example `kalimdor/durotar`), the class and race whose lines are loaded and how many lines of other classes and races were left out, the last change of area (how many lines were prepared, in how many milliseconds, spread over how many frames, and the longest frame), whether an area is being prepared now, how much memory the areas you visited keep and which ones were put away until `/reload`, and for each language or continent folder whether it is loaded, not needed now, not installed or could not be loaded. |
+| `/au packs` | Lists the phrase packs and whether each is on or off, then the folders of the download that are loaded on demand: the language of the lines, the current continent and area (for example `kalimdor/durotar`), the class and race whose lines are loaded and how many lines of other classes and races were left out, the last change of area (how many lines were prepared, in how many milliseconds, spread over how many frames, and the longest frame), whether an area is being prepared now, how much memory the areas you visited keep and which ones were put away until `/reload`, and for each language or continent folder whether it is loaded, not needed now, off in the AddOns list, not installed or could not be loaded. A loaded language folder shows how long it took to load; after a change of language it also shows that change and which languages stay in memory until `/reload`. |
 | `/au pack <id> on\|off` | Turns a pack on or off. |
 | `/au validate [full\|<pack>]` | Checks the phrase packs for mistakes and prints a summary. `full` prints every problem; a pack id checks only that pack. |
 | `/au stats` | How many lines are available in your language, per event. |
@@ -328,7 +328,7 @@ Two commands for the people who help test the addon in the real game. Neither wr
 
 | Command | What it does |
 |---|---|
-| `/au prof` | Measures this session: how long the addon takes to pick a line and to read the situation (median and 95th percentile, in milliseconds), the memory it uses, and how many times the narrator spoke or stayed silent, and why (per reason, per event, per category and per hour of play). |
+| `/au prof` | Measures this session: how long the addon takes to pick a line and to read the situation (median and 95th percentile, in milliseconds), the memory it uses, and how many times the narrator spoke or stayed silent, and why (per reason, per event, per category and per hour of play). It also shows how long each language folder took to load and the last change of language. |
 | `/au prof copy` | The same report in a box with the text selected: press **Ctrl+C** to copy it. |
 | `/au prof reset` | Starts a new measurement. |
 | `/au probe` | Tries the client functions the next features need (weather, day and night, subzones, quests, reputation, flight, resting, hidden values, and what your target is: threat, dead, elite or rare, quest boss, creature type, faction) and prints one line each: **AVAILABLE** (it works), **MISSING** (the client does not have it) or **RESTRICTED** (the client hides or refuses it), with a sample value. The first time, it also starts counting the related game events until you log out: run it again later to see how many times each one happened. It also sums up your last three fights and two deaths (who struck first, whether the target died, who was attacking you, how many friendly NPCs were around), with numbers only: the NPC relationships will be built on what it finds. |
@@ -361,7 +361,7 @@ Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspok
 | **Emote wheel: next preset** | shows the next preset of the emote wheel, even while you hold the wheel open; the same as `/au wheel next` |
 | **NPC dialogue: answer 1**, **2**, **3** | presses the first, second or third button of the NPC dialogue window: an answer (they are numbered 1, 2, 3), **Talk** on an offer, **Close** at the end |
 
-The names of the actions follow your game client's language (Italian clients see them in Italian).
+The names of the actions follow the language you chose in the addon (see [[Languages]]), not your game client's.
 
 ## Macro examples
 

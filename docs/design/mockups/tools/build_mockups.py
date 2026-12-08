@@ -243,8 +243,9 @@ def settings_page(name, title, target, seed, view=None, scroll=0, theme="nebula"
 def build_settings():
     settings_page("settings", "Settings - the eight sections (unrolled)", "Settings", 40,
                   caption_extra="The sections scroll inside the client's Settings window (a plain stand-in): shown unrolled.")
-    settings_page("settings-reload", "Settings - language changed, reload needed (unrolled)", "Settings / Languages", 41,
-                  reload_needed=True)
+    settings_page("settings-reload", "Settings - two languages in memory, Reload now (unrolled)", "Settings / Languages", 41,
+                  reload_needed=True,
+                  caption_extra="After a change of language the button frees the memory of the previous one.")
     settings_page("settings-top", "Settings - the top of the scrolling canvas", "Settings", 42, view=600)
     import components
     settings(0, 0)   # fills components.SECTION_TOP
@@ -501,10 +502,47 @@ def build_consent():
     add("consent-trp3-others", "Consent - read other players' Total RP 3", 900, hh + 40, html_, "Consent",
         "Character-Soul-and-Total-RP-3 / Privacy-and-Data", seed=83, scale=1.25,
         caption_extra="Behind the dialog, the settings row after the consent was given with 'Name from Total RP 3' off.")
-    body = client_popup(140, 50, 360, 130, L("en", "packs_reload_needed", "Italiano", "English"), L("en", "packs_reload_btn"),
+    body = client_popup(140, 50, 360, 140, L("en", "packs_reload_popup", "English"), L("en", "packs_reload_btn"),
                         L("en", "packs_later"))
-    add("consent-reload", "Language change - reload dialog", 640, 300, body, "Consent", "Languages", seed=84,
-        caption_extra="The client's dialog (StaticPopup), drawn as a plain stand-in.")
+    add("consent-reload", "End of the guide after a change of language - reload dialog", 640, 300, body, "Consent",
+        "Languages", seed=84,
+        caption_extra="The addon already speaks the new language: reloading only frees the previous one. The client's "
+                      "dialog (StaticPopup), drawn as a plain stand-in.")
+
+
+def toc_field(folder, field):
+    """A `## Field:` line of a folder's .toc, so that the AddOns list shows the titles the client would."""
+    src = open(os.path.join(_ROOT, folder, folder + ".toc"), encoding="utf-8").read()
+    m = re.search(r"^## " + re.escape(field) + r": *(.*?)\s*$", src, re.M)
+    return m.group(1) if m else None
+
+
+# the folders of the release zip (tools/package_release.py), in the order of their titles; the 18+ pack is apart
+ADDON_FOLDERS = ("AzerothUnspoken", "AzerothUnspoken_enUS", "AzerothUnspoken_itIT", "AzerothUnspoken_EasternKingdoms",
+                 "AzerothUnspoken_Kalimdor", "AzerothUnspoken_Example", "AzerothUnspoken_Versi")
+
+
+def build_addons():
+    """The client's AddOns list on the character selection screen, a plain grey stand-in: one entry per folder, one
+    language one entry."""
+    rows = []
+    for i, folder in enumerate(ADDON_FOLDERS):
+        lod = "Load on demand" if toc_field(folder, "LoadOnDemand") == "1" else ""
+        rows.append(f'<div class="abs" style="left:18px;right:18px;top:{52 + i * 30}px;height:28px;'
+                    f'background:{"rgba(255,255,255,.05)" if i % 2 == 0 else "transparent"}">'
+                    f'<div class="abs" style="left:8px;top:6px;width:14px;height:14px;border:1px solid #888;border-radius:2px;'
+                    f'background:#1c1c1c;color:#ffd100;font:bold 12px/13px Arial,sans-serif;text-align:center">&#10003;</div>'
+                    f'<div class="abs" style="left:34px;top:6px;color:#ffd100;font:13px Arial,sans-serif">'
+                    f'{M.esc(toc_field(folder, "Title"))}</div>'
+                    f'<div class="abs" style="right:10px;top:7px;color:#999;font:11px Arial,sans-serif">{lod}</div></div>')
+    height = 52 + len(ADDON_FOLDERS) * 30 + 14
+    body = (f'<div class="abs" style="left:100px;top:56px;width:440px;height:{height}px;border:2px solid #7b7b8f;'
+            f'border-radius:6px;background:rgba(8,6,14,.97)">'
+            f'<div class="abs" style="left:0;right:0;top:14px;color:#fff;font:bold 15px Arial,sans-serif;'
+            f'text-align:center">AddOns</div>' + "".join(rows) + "</div>")
+    add("addons-list", "The AddOns list - one entry per language", 640, height + 150, body, "Installation",
+        "Installation-and-Updating", seed=85, scene="neutral",
+        caption_extra="The client's list (a plain stand-in). Unticking a language entry removes that language.")
 
 
 PROFILE_ROWS = [("idealism", 64, "64", "explicit"), ("concreteness", 40, "40", "explicit"), ("optimism", 78, "78", "explicit"),
@@ -635,7 +673,7 @@ art, icon, font or screenshot is used. The design system and the comparison with
 def main():
     write_css(MOCKUPS)
     for build in (build_narrator, build_proposal, build_speak_button, build_wizard, build_settings, build_journal,
-                  build_relations, build_consent, build_profile, build_dialogue, build_chat, build_wheel, build_aurora):
+                  build_relations, build_consent, build_addons, build_profile, build_dialogue, build_chat, build_wheel, build_aurora):
         build()
     import romance   # ADR 0061: the pages of active romance (romance-*.html)
     romance.build(add, client_popup)
