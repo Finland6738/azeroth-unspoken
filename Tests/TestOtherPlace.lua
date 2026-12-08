@@ -861,7 +861,9 @@ T.run("le frasi seguono interlocutore e luogo", function()
 	local role = w and type(w.other) == "table" and w.other.role or nil
 	T.ok(rec ~= nil and (rec.id:find("^ctx%.npcv?%.innkeeper") ~= nil
 		or (rec.id:find("^race%.orc%.npc_meet%.") ~= nil and role == "innkeeper")
-		or (rec.id:find("^npc_meet%.w%d+%.") ~= nil and (role == "innkeeper" or role == nil))),
+		or (rec.id:find("^npc_meet%.w%d+%.") ~= nil and (role == "innkeeper" or role == nil))
+		-- the innkeeper lines of the character's zone (Durotar, W16): the same eligible set, another draw (FX-3)
+		or (rec.id:find("^dur%.npc_meet%.") ~= nil and role == "innkeeper")),
 		"scelta: " .. tostring(rec and rec.id))
 	P.npc = nil
 	FIRE("GOSSIP_CLOSED")
@@ -917,18 +919,19 @@ local function Kinds(kind)
 end
 
 T.run("#31: lo stesso mapID con un altro nome è lo stesso luogo", function()
+	-- FX-3 (#333): every stay lasts over LM.PASS_MIN, or it would be only a passage
 	Fresh()
 	P.zone, P.mapID = "Elwynn Forest", 1429
-	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(60); FIRE("ZONE_CHANGED_NEW_AREA")
 	local m = NS.cdb.memories
 	T.ok(m.places["map:1429"] ~= nil and m.places["map:1429"].name == "Elwynn Forest", "luogo per mapID")
 	T.eq(Kinds("first_visit"), 1, "prima visita")
 	P.zone, P.mapID = "Westfall", 1436
-	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(60); FIRE("ZONE_CHANGED_NEW_AREA")
 	LEAP(3 * 86400)
 	-- lo stesso luogo con il nome di un client in un'altra lingua
 	P.zone, P.mapID = "Forêt d'Elwynn", 1429
-	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(60); FIRE("ZONE_CHANGED_NEW_AREA")
 	T.eq(Kinds("first_visit"), 2, "nessuna nuova prima visita (solo Westfall)")
 	T.eq(m.places["map:1429"].visits, 2, "è un ritorno")
 	T.eq(m.places["map:1429"].name, "Forêt d'Elwynn", "il nome mostrato segue il client")
@@ -937,11 +940,11 @@ T.run("#31: lo stesso mapID con un altro nome è lo stesso luogo", function()
 	T.ok(ctx.memory.repeatVisit and ctx.memory.key == "map:1429", "il contesto di memoria riconosce il luogo per chiave")
 	-- senza mapID: per nome, come prima
 	P.zone, P.mapID = "Durotar", nil
-	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(60); FIRE("ZONE_CHANGED_NEW_AREA")
 	T.ok(m.places["Durotar"] ~= nil and m.places["Durotar"].mapID == nil, "senza mapID il nome è la chiave")
 	-- poi il client dà il mapID: il luogo per nome passa al numero (adozione)
 	P.zone, P.mapID = "Westfall", 1436
-	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(60); FIRE("ZONE_CHANGED_NEW_AREA")
 	P.zone, P.mapID = "Durotar", 1411
 	ADVANCE(700); FIRE("ZONE_CHANGED_NEW_AREA")
 	T.ok(m.places["Durotar"] == nil and m.places["map:1411"] ~= nil, "adozione per nome")
@@ -967,7 +970,7 @@ T.run("#31: migrazione versionata della memoria dei luoghi (versione 1 -> 2)", f
 	LM:StartSession()
 	LM:Sanitize()
 	local m = AzerothUnspokenCharacterDB.memories
-	T.eq(m.version, 2, "versione 2")
+	T.eq(m.version, NS.LivingMemory.VERSION, "versione corrente")
 	T.ok(m.places["map:1429"] ~= nil and m.places["Elwynn Forest"] == nil, "nome con mapID verificato: chiave stabile")
 	T.ok(m.places["map:1429"].visits == 3 and m.places["map:1429"].deaths == 1 and m.places["map:1429"].mapID == 1429, "dati conservati")
 	T.eq(m.places["map:1429"].name, "Elwynn Forest", "il nome resta come etichetta")

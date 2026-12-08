@@ -319,7 +319,7 @@ Config.characterDefaults = {
 	-- stato emotivo (R4): solo emozioni lente e forti, come valore e time() (Systems/Emotion.lua, ADR 0031)
 	emotion = { version = 1, values = {} },
 	-- Living Memory (S6): ricordi, luoghi e flag. La forma e le migrazioni interne sono in Systems/LivingMemory.lua
-	memories = { version = 2, nextId = 1, entries = {}, places = {}, flags = {}, stats = {} },
+	memories = { version = 3, nextId = 1, entries = {}, places = {}, flags = {}, stats = {} },
 	-- Relazioni (S6b): NPC per npcID e giocatori scelti dall'utente. Forma e pulizia in Systems/Relationships.lua
 	relationships = { version = 12, npcs = {}, players = {} },
 	-- Story Arcs (S9): lo stato di ogni arco; forma e migrazioni interne in Systems/StoryArcs.lua

@@ -1010,7 +1010,7 @@ end
 local function Keys(prefix, values, lower)
 	local out, seen = {}, {}
 	for _, x in ipairs(values) do
-		local key = prefix .. (lower and NS.Lower(x) or tostring(x))
+		local key = prefix .. (lower == "place" and NS.PlaceName(x) or lower and NS.Lower(x) or tostring(x))
 		if not seen[key] then
 			seen[key] = true
 			table.insert(out, key)
@@ -1022,12 +1022,13 @@ end
 -- Dimensioni dell'indice, in ordine di preferenza: [1] ambito (nil = livello superiore, "place" = when.place), [2]
 -- condizione, [3] prefisso della chiave, [4] tipo dei valori, [5] campi del contesto (o di ctx.place) che la
 -- condizione confronta. Tutte sono confronti di uguaglianza di RuleEngine (MatchValue o la regola della zona): le
--- stringhe senza maiuscole, i numeri così come sono.
+-- stringhe senza maiuscole, i numeri così come sono. [6] "place": the names of places, compared by NS.PlaceName (no
+-- leading article, FX-3 #405) and also by their English names (zoneName, subzoneName: FX-3 #335, any client language).
 Engine.INDEX_DIMENSIONS = {
-	{ nil, "zone", "z:", "string", { "zone", "subzone" } },
-	{ nil, "subzone", "s:", "string", { "subzone" } },
+	{ nil, "zone", "z:", "string", { "zone", "subzone", "zoneName", "subzoneName" }, "place" },
+	{ nil, "subzone", "s:", "string", { "subzone", "subzoneName" }, "place" },
 	{ "place", "mapID", "pm:", "number", { "mapID" } },
-	{ "place", "zone", "pz:", "string", { "zone", "subzone" } },
+	{ "place", "zone", "pz:", "string", { "zone", "subzone", "zoneName", "subzoneName" }, "place" },
 	{ nil, "class", "c:", "string", { "class" } },
 	{ nil, "race", "r:", "string", { "race" } },
 	{ nil, "mood", "m:", "string", { "mood" } },
@@ -1043,7 +1044,7 @@ function Engine.IndexKeys(when)
 	for _, d in ipairs(Engine.INDEX_DIMENSIONS) do
 		local scope = d[1] and when[d[1]] or when
 		local v = type(scope) == "table" and Only(scope[d[2]], d[4])
-		if v then return Keys(d[3], v, d[4] == "string") end
+		if v then return Keys(d[3], v, d[6] or d[4] == "string") end
 	end
 	return nil
 end
@@ -1052,14 +1053,18 @@ end
 ---@param ctx table
 ---@return string[]
 function Engine.ContextKeys(ctx)
-	local keys = {}
+	local keys, seen = {}, {}
 	for _, d in ipairs(Engine.INDEX_DIMENSIONS) do
 		local scope = d[1] and ctx[d[1]] or ctx
 		if type(scope) == "table" then
 			for _, field in ipairs(d[5]) do
 				local v = scope[field]
 				if type(v) == d[4] then
-					table.insert(keys, d[3] .. (d[4] == "string" and NS.Lower(v) or tostring(v)))
+					local k = d[3] .. (d[6] == "place" and NS.PlaceName(v) or d[4] == "string" and NS.Lower(v) or tostring(v))
+					if not seen[k] then
+						seen[k] = true
+						table.insert(keys, k)
+					end
 				end
 			end
 		end

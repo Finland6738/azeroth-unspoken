@@ -2,6 +2,9 @@
 
 - Status: Accepted
 - Date: 2026-10-30 (phase R3 of the roadmap after the analyses A1 and A2, tracking issue #131; issues #92, #93, #94, #95 and #121)
+- Amended by step FX-3 (2026-12-08, #333, #335, #405): the memory ignores the zones flown over on a taxi and enters
+  the zone of arrival on `PLAYER_CONTROL_GAINED`; landmarks are found by subzone without a leading "the" and by the
+  English subzone name of a client in another language.
 
 ## Context
 

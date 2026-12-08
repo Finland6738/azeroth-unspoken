@@ -72,7 +72,8 @@ local function Zone(zone, wait)
 		ADVANCE(5)
 		LEAP(wait)
 	else
-		ADVANCE(wait or 5)
+		-- FX-3 (#333): the zone left was visited, not only crossed (a stay over LM.PASS_MIN)
+		ADVANCE(math.max(wait or 5, NS.LivingMemory.PASS_MIN))
 	end
 	P.zone = zone
 	FIRE("ZONE_CHANGED_NEW_AREA")

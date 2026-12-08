@@ -70,7 +70,15 @@ local CREATURE = {
 }
 local CREATURE_KEY = { "undead", "demon", "dragon", "elemental", "beast", "giant", "mechanical", "critter", "aberration", "humanoid" }
 
-local function CreatureKey(localized)
+-- FX-3 (#335): the creature type by the id UnitCreatureType gives as its second value, the same in every client
+-- language (1 Beast, 2 Dragonkin, 3 Demon, 4 Elemental, 5 Giant, 6 Undead, 7 Humanoid, 8 Critter, 9 Mechanical,
+-- 15 Aberration). Without an id, or for another id, the name decides as before.
+local CREATURE_BY_ID = { "beast", "dragon", "demon", "elemental", "giant", "undead", "humanoid", "critter", "mechanical",
+	[15] = "aberration" }
+NS.CREATURE_BY_ID = CREATURE_BY_ID
+
+local function CreatureKey(localized, id)
+	if type(id) == "number" and CREATURE_BY_ID[id] then return CREATURE_BY_ID[id] end
 	if not localized then return nil end
 	localized = NS.Lower(localized)
 	for i, words in ipairs(CREATURE) do
@@ -176,8 +184,8 @@ local function ReadTarget(ctx)
 	ctx.hostile = Flag(UnitCanAttack, "player", "target")
 	ctx.friendly = not ctx.hostile
 	ctx.targetDead = Flag(UnitIsDead, "target")
-	local ctype = SafeCall(UnitCreatureType, "target")
-	ctx.ctype = CreatureKey(ctype)
+	local ctype, ctypeID = SafeCall(UnitCreatureType, "target")
+	ctx.ctype = CreatureKey(ctype, ctypeID)
 	ctx.ctypeLocal = LocalName("creatureNames", ctx.ctype, ctype)
 	local cls = SafeCall(UnitClassification, "target")
 	local tl = SafeCall(UnitLevel, "target")
@@ -249,6 +257,8 @@ function NS:BuildContext(extra)
 	if self.Place then
 		ctx.place = self.Place:Read(ctx)
 		ctx.placeTraits = self.Place.Traits(ctx.place)
+		-- FX-3 (#335): the English names of the place, for the rules written with them on a client in another language
+		ctx.zoneName, ctx.subzoneName = ctx.place.zoneName, ctx.place.subzoneName
 		ctx.mood = ctx.mood or ctx.place.mood
 	end
 	-- la memoria: solo ricordi veri (prima visita, ritorno, esito dell'ultima visita, flag). nil se il modulo è spento

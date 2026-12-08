@@ -49,6 +49,7 @@ The addon recognizes:
 
 The narrator reads the game's **weather** (clear, rain, snow, storm, sand, fog), whether it is **day or night** (with dawn and dusk in between) and your **subzone**. A few places inside subzones have a name the narrator knows: the *Lion's Pride Inn* in Elwynn Forest, *Goldshire*, *Razor Hill*, *The Crossroads* in the Barrens, *Raven Hill Cemetery* in Duskwood and a dozen more. Entering one gives a line about that kind of place (an inn, a village, a graveyard, a camp, a mine, an abbey); entering any other subzone gives a shorter, general line.
 
+- Names are compared without capitals and without a leading *The*: *Crossroads* and *The Crossroads* are the same place.
 - A subzone speaks at most once every ten minutes, and only if you stay a moment: walking along a border does not make the narrator chatter.
 - Arriving in a new zone, the narrator speaks of the zone first; weather and subzone wait a few seconds.
 - If the game does not report the weather, the narrator says nothing about it.

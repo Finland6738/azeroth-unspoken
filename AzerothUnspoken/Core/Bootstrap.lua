@@ -86,6 +86,21 @@ function NS.Lower(s)
 	return low
 end
 
+---FX-3 (#405): the form in which the names of places are compared: lower-case, without a leading English article
+---("The Crossroads" and "Crossroads" are one place). Rules, places, landmarks and the selection index all use it.
+---@param s any
+---@return any
+local placeCache, placeCount = {}, 0
+function NS.PlaceName(s)
+	if type(s) ~= "string" or (issecretvalue and issecretvalue(s)) then return s end
+	local name = placeCache[s]
+	if name then return name end
+	name = NS.Lower(s):gsub("^the%s+", "")
+	if placeCount >= LOWER_CACHE_MAX then placeCache, placeCount = {}, 0 end
+	placeCache[s], placeCount = name, placeCount + 1
+	return name
+end
+
 ---Maiuscole indipendenti dalle impostazioni locali (ASCII e Latin-1 accentato); il resto resta com'è.
 ---@param s any
 ---@return string

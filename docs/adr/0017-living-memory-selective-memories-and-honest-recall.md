@@ -2,6 +2,11 @@
 
 - Status: accepted
 - Date: 2026-10-29 (step S6; GDD §7.4, §10, §11.5, §12.2, §21 A and C; ADR 0006, 0014, 0015, 0016)
+- Amended by step FX-3 (2026-12-08, #333, #334, #407, #476): a zone flown over on a taxi, or left within `PASS_MIN`
+  (30 s) without death or flight, is not a visit (what its entry wrote is taken back); a visit without uiMapID reuses
+  the place saved under its uiMapID with that name, and twins saved apart are merged at load; logging in where the
+  character logged out continues that visit; a system's permanent memory over the limit of 200 makes the oldest system
+  one ordinary again (never a player's pin, field `pin`, `memories.version` 3) and is reported in diagnostics.
 
 ## Context
 

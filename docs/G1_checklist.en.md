@@ -856,6 +856,27 @@ Built and tested outside the game only. `/au debug trace` prints the events as t
   and forth. **Expect:** in the trace, a start and an end for each fight, the last target and the zone you are in.
   **Report:** any Lua error, and whether lines about the old target or zone appear.
 
+## FX3: memory and places (step FX-3: issues #333, #334, #335, #258, #405, #407, #411, #476)
+
+Built and tested outside the game only. `/au journal places` and `/au place` show places and names.
+
+- **FX3.1 · A flight is not a visit (#333).** Fly by gryphon over two zones never visited. **Expect:** no first visit for
+  the zones flown over and no zone line in flight; on landing the zone of arrival is a visit (a first visit if new).
+  **Report:** whether `UnitOnTaxi` is true for the whole flight and false on landing, and whether
+  `PLAYER_CONTROL_GAINED` arrives when you get down.
+- **FX3.2 · The corner of a zone (#333).** Cross the corner of a new zone in under 30 seconds. **Expect:** no new place
+  in the journal. Stay a minute: **expect** the first visit.
+- **FX3.3 · A loading screen (#334).** Arrive by hearthstone or portal in a zone already visited. **Expect:** no double
+  place in `/au journal places`. **Report:** whether `/au place` shows `map -` right after the loading screen.
+- **FX3.4 · The next day (#407).** Log out in a zone and log in there the next day. **Expect:** the visits of that place
+  do not go up and there is no *Return* memory.
+- **FX3.5 · A client in another language (#335, #258).** Only if Forever has a client that is not English: `/au debug`
+  shows the `client locale` note; zone lines speak. **Report:** the subzone names `/au place` shows (they go in
+  `Data/Places.lua`, `itIT` table), whether `UnitCreatureType` gives the number as its second value, and whether auto
+  shot stays silent. On an Italian client *Scudo Divino* gives no blessing line.
+- **FX3.6 · The Crossroads (#405).** Enter the Crossroads in the Barrens. **Expect:** the landmark speaks (not the
+  general subzone line). **Report:** the exact name `/au place` shows.
+
 ## Summary form (copy and fill in)
 
 ```

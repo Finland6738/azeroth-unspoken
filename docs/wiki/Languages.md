@@ -4,7 +4,7 @@ Azeroth Unspoken speaks **English** and **Italian**. Every line exists in both l
 
 ## How it works
 
-- The addon's language is **your choice**, independent of the language of your game client. You can play an English client with Italian lines, or the other way round.
+- The addon's language is **your choice**, independent of the language of your game client (for the names of places, see below). You can play an English client with Italian lines, or the other way round.
 - The language covers both the narrator's lines and the addon's own texts (windows, buttons, messages).
 - **The addon starts in English**, for both the interface and the lines. English is the base language of the addon and Italian is the secondary one. Choose Italian on the first page of the [[setup wizard|First-Run-Wizard]], or type `/au language it`.
 - **If you already chose Italian**, an update keeps it: the saved choice is never changed.
@@ -12,6 +12,7 @@ Azeroth Unspoken speaks **English** and **Italian**. Every line exists in both l
 - The setting is shared by all characters on your account.
 - The list of languages is made of the language folders you have installed **and ticked** in the game's AddOns list. Phrase packs can add more: a new language appears as soon as its folder is installed and ticked.
 - **Spell names are not translated.** The game client gives the addon the spell name in the client's own language, so an English client reports English names. The curated Italian lines therefore never name the spell ("questo incantesimo" instead): an English name would stand out in the middle of an Italian sentence.
+- **Places on a client in another language.** The lines are written with the English names of places. On a client in another language the addon recognises **zones** by their map number, so zone lines speak whatever the client's language; **subzones and landmarks** need the client's names in a table (`Data/Places.lua`), which is still empty: on such a client those lines stay silent, and `/au debug` says so. Auto attacks and creature types are read by number on any client; other spells are classified by their English and Italian names.
 - Only the language you chose is read at login. The download contains both, and you do not need to delete the other one.
 
 ## How to change it

@@ -229,7 +229,8 @@ function NS:RegisterLandmarks(list)
 				if type(t) == "string" then lm.tags[t] = true end
 			end
 			World.landmarks[id] = lm
-			local key = Lower(lm.subzone)
+			-- FX-3 (#405): by NS.PlaceName, so "The Crossroads" and "Crossroads" are the same subzone
+			local key = NS.PlaceName(lm.subzone)
 			World.bySubzone[key] = World.bySubzone[key] or {}
 			table.insert(World.bySubzone[key], lm)
 			-- ids e tag sono i valori ammessi della condizione `landmark`
@@ -247,11 +248,14 @@ end
 ---@return table? landmark
 function World:LandmarkAt(zone, subzone, mapID)
 	if type(subzone) ~= "string" or subzone == "" then return nil end
-	local list = self.bySubzone[Lower(subzone)]
+	-- FX-3 (#335): a client in another language names the place in its language; the data has the English names
+	local zoneName, subzoneName
+	if NS.Place then zoneName, subzoneName = NS.Place:EnglishNames(zone, subzone, mapID) end
+	local list = self.bySubzone[NS.PlaceName(subzone)] or (subzoneName and self.bySubzone[NS.PlaceName(subzoneName)])
 	if not list then return nil end
 	local plain
 	for _, lm in ipairs(list) do
-		if lm.zone == nil or zone == nil or Lower(lm.zone) == Lower(zone) then
+		if lm.zone == nil or zone == nil or NS.Engine.MatchPlace(lm.zone, zone, nil, zoneName) then
 			if lm.x then
 				local x, y = Compat:PlayerPosition(lm.mapID or mapID)
 				if x then

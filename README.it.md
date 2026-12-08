@@ -160,7 +160,7 @@ L'addon risponde a `/au` e a `/unspoken`. Ogni comando ha un solo nome, inglese;
 
 Il pannello si apre con `/au options` (è registrato anche tra le opzioni degli addon del gioco: la registrazione non è ancora stata verificata nel client vero). Contiene:
 
-- **Lingua** delle frasi e dell'interfaccia, indipendente dalla lingua del client.
+- **Lingua** delle frasi e dell'interfaccia, indipendente dalla lingua del client (le zone per numero di mappa; i nomi delle sottozone per ora solo in inglese, vedi la wiki *Languages*).
 - **Intensità** (0–100) e **profondità dello stile** (Naturale, Letterario, Elevato).
 - **Pausa tra le frasi** automatiche (45 secondi predefiniti).
 - **Chat**: la modalità e il canale predefinito.

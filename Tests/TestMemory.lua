@@ -402,8 +402,12 @@ T.run("ricordi permanenti", function()
 	LM.MAX_PERMANENT = 1
 	ok, why = LM:SetPermanent(b.id, true)
 	T.ok(not ok and why == "limit", "oltre il limite dei permanenti")
+	-- FX-3 (#476): a is the player's pin, so a system's permanent memory over the limit stays ordinary (reported)
 	local c = LM:Record({ kind = "level", level = 7, importance = 2, perm = true })
 	T.ok(not c.perm, "un permanente in più alla creazione diventa ordinario")
+	T.ok(LM:Find(a.id).perm and LM:Find(a.id).pin, "il segno del giocatore resta")
+	T.ok(NS.Diagnostics.errors[1] ~= nil, "il limite è segnalato nella diagnostica")
+	NS.Diagnostics.errors = {}
 	LM.MAX_PERMANENT = saved
 	-- il reset degli ordinari lascia i permanenti, quello totale no
 	local ok2, removed = LM:Reset("ordinary")
@@ -671,7 +675,9 @@ T.run("ritorno dopo una schermata di caricamento: qualunque sia l'ordine degli e
 		if Director.log[i].event == "memory_return" or Director.log[i].event == "zone" then offered = true end
 	end
 	T.ok(not offered, "all'accesso nessun ritorno né atmosfera di zona")
-	T.eq(Data().places["Teldrassil"].visits, 2, "ma la visita è registrata")
+	-- FX-3 (#407): logging in where the character logged out continues that visit
+	T.eq(Data().places["Teldrassil"].visits, 1, "all'accesso dove si era usciti la visita continua")
+	T.eq(#Kinds("return"), 0, "nessun ricordo di ritorno")
 	-- la prima visita ordinata dei test seguenti riparte pulita
 	Fresh()
 end)
@@ -1479,6 +1485,231 @@ T.run("chiavi d'interfaccia: stesse in italiano e in inglese", function()
 		if kind ~= "story" then T.ok(it["mem_kind_" .. kind] ~= nil, "etichetta del tipo " .. kind) end
 	end
 	T.ok(it.mem_kind_story ~= nil, "etichetta del tipo story")
+end)
+
+---------------------------------------------------------------------------
+-- FX-3: memory and places (#333, #334, #407, #411, #476)
+---------------------------------------------------------------------------
+-- the zone lines offered to the Narrative Director since the log was emptied
+local function ZoneOffers()
+	local n = 0
+	for _, e in ipairs(Director.log) do if e.event == "zone" then n = n + 1 end end
+	for _, q in ipairs(Director.queue) do if q.event == "zone" then n = n + 1 end end
+	return n
+end
+
+T.run("FX-3 #333: zones flown over on a taxi are not visits; the arrival is", function()
+	Fresh()
+	NS.db.intensity, NS.db.chance.zone = 50, 100
+	Go("Durotar")
+	ADVANCE(120)
+	local firsts = #Kinds("first_visit")
+	Director.queue, Director.log = {}, {}
+	-- on the gryphon: two zones never visited are flown over
+	P.onTaxi = true
+	FIRE("PLAYER_CONTROL_LOST")
+	ADVANCE(60)
+	P.zone = "The Barrens"; FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(120)
+	P.zone = "Thousand Needles"; FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(120)
+	T.eq(Data().places["The Barrens"], nil, "no place for a zone flown over")
+	T.eq(Data().places["Thousand Needles"], nil, "nor for the second")
+	T.eq(#Kinds("first_visit"), firsts, "no false first visit")
+	T.eq(ZoneOffers(), 0, "no zone line during the flight")
+	T.eq(LM.current, nil, "the zone of departure is left")
+	T.ok(Data().places["Durotar"].visits == 1 and Data().places["Durotar"].lastOutcome == nil, "and not as a flight")
+	-- landing in Tanaris
+	P.zone = "Tanaris"; FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(30)
+	P.onTaxi = false
+	FIRE("PLAYER_CONTROL_GAINED")
+	ADVANCE(5)
+	T.ok(Data().places["Tanaris"] ~= nil and LM.current and LM.current.key == "Tanaris", "the arrival zone is entered")
+	T.eq(#Kinds("first_visit"), firsts + 1, "with its first visit")
+	T.eq(ZoneOffers(), 1, "and its zone line")
+	T.eq(LM.session.zones, 2, "the session counts Durotar and Tanaris only")
+	-- a flight inside one zone: the visit simply goes on
+	ADVANCE(300)
+	P.onTaxi = true; FIRE("PLAYER_CONTROL_LOST"); ADVANCE(60)
+	P.onTaxi = false; FIRE("PLAYER_CONTROL_GAINED"); ADVANCE(5)
+	T.eq(Data().places["Tanaris"].visits, 1, "a flight inside the zone is not a new visit")
+	-- control comes back while UnitOnTaxi still says "flying": the next tick of the memory enters the zone
+	P.onTaxi = true; FIRE("PLAYER_CONTROL_LOST"); ADVANCE(60)
+	P.zone = "Silithus"; FIRE("ZONE_CHANGED_NEW_AREA"); ADVANCE(60)
+	FIRE("PLAYER_CONTROL_GAINED"); ADVANCE(5)
+	T.ok(LM.flying and Data().places["Silithus"] == nil, "still flying for the client: nothing entered")
+	P.onTaxi = false
+	ADVANCE(LM.TICK)
+	T.ok(not LM.flying and Data().places["Silithus"] ~= nil, "the tick enters the zone of arrival")
+	P.onTaxi = nil
+end)
+
+T.run("FX-3 #333: a zone only crossed is not a visit", function()
+	Fresh()
+	Go("Westfall")
+	ADVANCE(100)
+	local firsts = #Kinds("first_visit")
+	-- the corner of Duskwood, crossed in ten seconds
+	Go("Duskwood", 5)
+	Go("Westfall", 10)
+	T.eq(Data().places["Duskwood"], nil, "no place for a zone crossed")
+	T.eq(#Kinds("first_visit"), firsts, "no first visit memory")
+	T.eq(LM.session.zones, 1, "the session does not count it")
+	T.eq(Data().places["Westfall"].visits, 1, "back in Westfall: the same visit")
+	-- a return crossed in a few seconds is taken back too
+	Go("Elwynn Forest", 100)
+	Go("Westfall", 3600)
+	ADVANCE(100)
+	local v = Data().places["Westfall"].visits
+	Go("Elwynn Forest", 10)
+	T.eq(v, 2, "a real return stays")
+	T.eq(Data().places["Westfall"].visits, v, "and leaving it later changes nothing")
+	Go("Westfall", 3600)
+	Go("Elwynn Forest", 10)
+	T.eq(Data().places["Westfall"].visits, v, "a return of a few seconds is taken back")
+	-- a short stay that ends badly is a visit: death, or flight
+	Go("Duskwood", 100)
+	ADVANCE(5); FIRE("PLAYER_DEAD")
+	P.dead = false
+	Go("Westfall", 5)
+	T.ok(Data().places["Duskwood"] ~= nil and Data().places["Duskwood"].lastOutcome == "bad", "a death keeps the visit")
+	Go("Redridge Mountains", 100)
+	P.combat = true
+	Go("Elwynn Forest", 5)
+	P.combat = false
+	T.ok(Data().places["Redridge Mountains"] ~= nil and #Kinds("flight") >= 1, "fleeing keeps the visit")
+	-- staying PASS_MIN seconds is a visit
+	Go("Duskwood", 3600)
+	Go("Elwynn Forest", LM.PASS_MIN)
+	T.eq(Data().places["Duskwood"].visits, 2, "PASS_MIN seconds make a visit")
+end)
+
+T.run("FX-3 #334: no uiMapID for a moment does not split a place", function()
+	Fresh()
+	P.zone, P.mapID = "Elwynn Forest", 1429
+	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	ADVANCE(100)
+	P.zone, P.mapID = "Westfall", 1436
+	FIRE("ZONE_CHANGED_NEW_AREA")
+	LEAP(3 * DAY)
+	-- a loading screen: C_Map.GetBestMapForUnit gives nil
+	P.zone, P.mapID = "Elwynn Forest", nil
+	ADVANCE(5); FIRE("PLAYER_ENTERING_WORLD", false, false)
+	T.eq(Data().places["Elwynn Forest"], nil, "no second place under the name")
+	T.eq(#Kinds("first_visit"), 2, "no false first visit (Elwynn and Westfall only)")
+	T.eq(Data().places["map:1429"].visits, 2, "the return counts on the place with the uiMapID")
+	T.eq(LM.current.key, "map:1429", "the visit is the uiMapID's")
+	-- then the zone event with the uiMapID: the same visit
+	P.mapID = 1429
+	ADVANCE(5); FIRE("ZONE_CHANGED_NEW_AREA")
+	T.eq(Data().places["map:1429"].visits, 2, "the same visit")
+	P.mapID = nil
+
+	-- data split before the fix is merged at load: the visits are summed, the latest visit's state is kept
+	NS.cdb.memories = { version = 2, nextId = 3, entries = {}, flags = {}, stats = {}, places = {
+		["map:1429"] = { name = "Elwynn Forest", first = 100, last = 500, arrived = 400, visits = 3, deaths = 1 },
+		["Elwynn Forest"] = { first = 50, last = 900, arrived = 800, visits = 1, deaths = 0, lastOutcome = "bad",
+			badKind = "flight" },
+		["Westfall"] = { first = 60, last = 70, visits = 1, deaths = 0 },
+	} }
+	LM:StartSession()
+	LM:Sanitize()
+	local m = Data()
+	T.eq(m.places["Elwynn Forest"], nil, "the place under the name is merged")
+	local p = m.places["map:1429"]
+	T.ok(p.visits == 4 and p.deaths == 1 and p.first == 50 and p.last == 900, "visits, deaths and dates summed")
+	T.eq(p.lastOutcome, "bad", "the state of the latest visit")
+	T.ok(m.places["Westfall"] ~= nil, "a place without a twin stays")
+	LM:Sanitize()
+	T.ok(m.places["map:1429"].visits == 4, "a second load changes nothing")
+end)
+
+T.run("FX-3 #407: logging in where the character logged out continues the visit", function()
+	Fresh()
+	Go("Teldrassil", 200)
+	Go("Darkshore", 200)
+	ADVANCE(200)
+	LM:Touch()
+	-- logged out in Darkshore; logged in the next day in Darkshore
+	Leap(DAY)
+	LM:StartSession()
+	P.zone = "Darkshore"
+	ENTER_GAME(true, false)
+	ADVANCE(4)
+	T.eq(Data().places["Darkshore"].visits, 1, "the same visit")
+	T.eq(#Kinds("return"), 0, "no return memory")
+	T.eq(LM.current.key, "Darkshore", "the character is in Darkshore")
+	-- logging in somewhere else than where it logged out is a return
+	Go("Teldrassil", 300)
+	Go("Darkshore", 300)
+	ADVANCE(300)
+	LM:Touch()
+	Leap(DAY)
+	LM:StartSession()
+	P.zone = "Teldrassil"
+	ENTER_GAME(true, false)
+	ADVANCE(4)
+	T.eq(Data().places["Teldrassil"].visits, 3, "logged out in Darkshore, logged in in Teldrassil: a return")
+end)
+
+T.run("FX-3 #411: data of a newer version is never rewritten, not even by LM:Data", function()
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, memories = { version = 99, entries = "future", places = {
+		x = { name = "x" } } } }
+	Config:Load()
+	LM:StartSession()
+	LM:Sanitize()
+	local view = LM:Data()
+	local m = AzerothUnspokenCharacterDB.memories
+	T.ok(LM.readOnly, "read-only")
+	T.ok(m.nextId == nil and m.stats == nil and m.flags == nil and m.entries == "future", "nothing added or replaced")
+	T.ok(type(view.entries) == "table" and #view.entries == 0, "the readers get an empty list")
+	T.ok(type(LM:List()) == "table" and LM:Stats().places == 1 and LM:Status():find("read-only", 1, true), "and work")
+	T.ok(m.places.x.first == nil, "the places are not cleaned either")
+	T.ok(not LM:Enabled(), "the memory is off")
+	AzerothUnspokenCharacterDB = nil
+	Config:Load()
+	LM.readOnly = false
+	NS.Diagnostics.errors = {}
+	Fresh()
+end)
+
+T.run("FX-3 #476: a system's permanent memory over the limit; the player's pins stay", function()
+	Fresh()
+	NS.Diagnostics.errors = {}
+	local saved = LM.MAX_PERMANENT
+	LM.MAX_PERMANENT = 3
+	local pin = LM:Record({ kind = "level", level = 2, importance = 2, t = 100 })
+	T.ok(LM:SetPermanent(pin.id) and LM:Find(pin.id).pin, "the player's pin")
+	local s1 = LM:Record({ kind = "story", source = "addon", perm = true, importance = 3, t = 200 })
+	local s2 = LM:Record({ kind = "story", source = "addon", perm = true, importance = 3, t = 300 })
+	T.eq(LM:CountPermanent(), 3, "at the limit")
+	local s3 = LM:Record({ kind = "story", source = "addon", perm = true, importance = 3, t = 400 })
+	T.ok(s3.perm, "the new one is permanent")
+	T.ok(not LM:Find(s1.id).perm and LM:Find(s1.id) ~= nil, "the oldest system one is ordinary again, not deleted")
+	T.ok(LM:Find(s2.id).perm and LM:Find(pin.id).perm, "the other one and the pin stay")
+	T.eq(LM:CountPermanent(), 3, "never over the limit")
+	T.ok(NS.Diagnostics.errors[1] ~= nil and NS.Diagnostics.errors[1].message:find("limit", 1, true), "reported")
+	-- the player may unpin: the mark goes
+	T.ok(LM:SetPermanent(pin.id, false) and not LM:Find(pin.id).pin, "unpinned")
+	-- all pins: the new one stays ordinary
+	LM:Reset("memories")
+	for i = 1, 3 do LM:SetPermanent(LM:Record({ kind = "level", level = i, importance = 2 }).id, true) end
+	local s4 = LM:Record({ kind = "story", source = "addon", perm = true, importance = 3 })
+	T.ok(not s4.perm and LM:CountPermanent() == 3, "every permanent is a pin: the new memory stays ordinary")
+	LM.MAX_PERMANENT = saved
+	-- migration 3: a permanent memory of a source other than "addon" was pinned by the player
+	NS.cdb.memories = { version = 2, nextId = 4, places = {}, flags = {}, stats = {}, entries = {
+		{ id = 1, t = 1, kind = "death", importance = 3, tags = {}, source = "auto", perm = true },
+		{ id = 2, t = 2, kind = "story", importance = 3, tags = {}, source = "addon", perm = true },
+		{ id = 3, t = 3, kind = "level", importance = 2, tags = {}, source = "auto" },
+	} }
+	LM:StartSession()
+	LM:Sanitize()
+	local m = Data()
+	T.eq(m.version, 3, "version 3")
+	T.ok(LM:Find(1).pin and not LM:Find(2).pin and not LM:Find(3).pin, "pins: the player's permanent memories only")
+	NS.Diagnostics.errors = {}
 end)
 
 T.run("nessun errore intercettato in tutta la prova", function()

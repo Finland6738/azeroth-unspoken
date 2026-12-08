@@ -17,6 +17,8 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 ---@field key? string chiave stabile del luogo: "map:<uiMapID>" oppure il nome della zona (memoria, issue #31)
 ---@field zone? string nome della zona nel client
 ---@field subzone? string
+---@field zoneName? string the English name of the zone (Data/Places.lua), whatever the client's language (FX-3 #335)
+---@field subzoneName? string the English name of the subzone, from the table of localised names (FX-3 #335)
 ---@field mapID? integer uiMapID (C_Map.GetBestMapForUnit)
 ---@field mapName? string nome della mappa (C_Map.GetMapInfo)
 ---@field continent? string kalimdor | eastern | ...
@@ -67,6 +69,10 @@ Place.RHYTHM = {
 -- i tag noti (per il validatore e per i tratti di ambito place); quelli dei dati si aggiungono
 Place.TAGS = {}
 Place.zones, Place.byMap, Place.subzones, Place.instances, Place.byInstanceID, Place.continents = {}, {}, {}, {}, {}, {}
+Place.subzoneByName = {}    -- FX-3 (#405): [NS.PlaceName(name)] = entry: "The Crossroads" and "Crossroads" are one
+-- FX-3 (#335): the client's names of places in its language -> the English names the data and the rules use
+-- (NS:RegisterPlaceNames, only the table of the client's locale): [NS.PlaceName(local name)] = English name
+Place.localNames = { zones = {}, subzones = {} }
 
 Place.INSTANCE_TYPES = { "none", "party", "raid", "pvp", "arena", "scenario" }
 Place.TERRITORIES = { "friendly", "hostile", "contested", "sanctuary", "combat" }
@@ -174,7 +180,10 @@ function NS:RegisterPlaces(def)
 		-- l'atmosfera principale resta disponibile come ctx.mood (S1-S4)
 		if c.mood and not NS.zoneMoods[NS.Lower(name)] then NS.zoneMoods[NS.Lower(name)] = c.mood end
 	end)
-	Each(def.subzones, "subzone", function(name, c) Place.subzones[name] = c end)
+	Each(def.subzones, "subzone", function(name, c)
+		Place.subzones[name] = c
+		Place.subzoneByName[NS.PlaceName(name)] = c
+	end)
 	Each(def.instances, "instance", function(name, c)
 		Place.instances[name] = c
 		if c.id then Place.byInstanceID[c.id] = c end
@@ -186,6 +195,49 @@ function NS:RegisterPlaces(def)
 	-- le atmosfere di NS:RegisterZoneMoods sono anche tag
 	for _, mood in pairs(NS.zoneMoods) do Place.TAGS[mood] = true end
 	DefineTraits()
+end
+
+---FX-3 (#335): the names of places of one client language, for the clients that are not English: the zone (only
+---needed where the client gives no uiMapID) and the subzone names the rules and landmarks ask in English.
+---`def = { locale = "itIT", zones = { [local name] = English name }, subzones = { ... } }`. Only the table of the
+---client's locale (GetLocale) is used; a name the table does not hold keeps its line silent, as before.
+---@param def table
+function NS:RegisterPlaceNames(def)
+	if type(def) ~= "table" or type(def.locale) ~= "string" then return end
+	if def.locale ~= (Compat.SafeCall("GetLocale") or "enUS") then return end
+	for _, kind in ipairs({ "zones", "subzones" }) do
+		for localName, english in pairs(type(def[kind]) == "table" and def[kind] or EMPTY) do
+			if type(localName) == "string" and type(english) == "string" then
+				Place.localNames[kind][NS.PlaceName(localName)] = english
+			end
+		end
+	end
+end
+
+---The English names of a place the client names in its own language (FX-3 #335): the zone by its uiMapID (the data's
+---name for that number) or by the table of localised names; the subzone by the table. nil where neither knows it.
+---@param zone? string
+---@param subzone? string
+---@param mapID? integer
+---@return string? zoneName
+---@return string? subzoneName
+function Place:EnglishNames(zone, subzone, mapID)
+	local zoneName = self.localNames.zones[NS.PlaceName(zone) or ""]
+	if not zoneName then
+		local entry = self:Lookup(mapID, zone)
+		zoneName = entry and entry.name or nil
+	end
+	local subzoneName = self.localNames.subzones[NS.PlaceName(subzone) or ""]
+	return zoneName, subzoneName
+end
+
+---The data of a subzone by its name or its English name, without caring for a leading article (FX-3 #405).
+---@param subzone? string
+---@param subzoneName? string
+---@return table?
+function Place:SubzoneEntry(subzone, subzoneName)
+	return (subzone and self.subzoneByName[NS.PlaceName(subzone)])
+		or (subzoneName and self.subzoneByName[NS.PlaceName(subzoneName)]) or nil
 end
 
 ---La voce dei dati per un luogo. Ordine: uiMapID verificato > nome del client > uiMapID non verificato.
@@ -200,6 +252,9 @@ function Place:Lookup(mapID, name, pool, byNumber)
 	local byId = mapID and byNumber[mapID]
 	if byId and byId.verified then return byId, "map" end
 	if name and pool[name] then return pool[name], "name" end
+	-- FX-3 (#335): a zone named in the client's language, known by the table of localised names
+	local english = name and pool == self.zones and self.localNames.zones[NS.PlaceName(name)]
+	if english and pool[english] then return pool[english], "name" end
 	if byId then return byId, "map?" end
 	return nil
 end
@@ -299,9 +354,13 @@ function Place:Read(ctx)
 	end
 
 	local entry, source = self:Lookup(p.mapID, p.zone)
+	p.zoneName, p.subzoneName = self:EnglishNames(p.zone, p.subzone, p.mapID)
 	if instanceType ~= "none" then
 		local ie, isrc = self:Lookup(p.instanceID, p.instanceName or p.zone, self.instances, self.byInstanceID)
-		if ie then entry, source = ie, isrc end
+		if ie then
+			entry, source = ie, isrc
+			p.zoneName = ie.name
+		end
 	end
 	p.source = source
 	if entry then
@@ -311,7 +370,7 @@ function Place:Read(ctx)
 		p.capital = entry.capital
 		p.faction = entry.faction
 	end
-	local sub = p.subzone and self.subzones[p.subzone]
+	local sub = self:SubzoneEntry(p.subzone, p.subzoneName)
 	if sub then for t in pairs(sub.tags) do p.tags[t] = true end end
 	-- l'atmosfera principale (come ctx.mood): dati della zona, poi le atmosfere registrate per nome
 	p.mood = (entry and entry.mood) or (p.zone and NS.zoneMoods[NS.Lower(p.zone)]) or nil
@@ -568,7 +627,20 @@ function Place:Command()
 	if NS.Interlocutor then NS.Interlocutor:Command() end
 end
 
+---FX-3 (#335): on a client that is not English, what follows its language and what does not. Once, in /au debug.
+---@return string? note nil on an English client
+function Place:LocaleNote()
+	local locale = Compat.SafeCall("GetLocale") or "enUS"
+	if type(locale) ~= "string" or locale:sub(1, 2) == "en" then return nil end
+	local n = 0
+	for _ in pairs(self.localNames.subzones) do n = n + 1 end
+	return ("client locale %s: zones by uiMapID; subzones and landmarks by %d localised names; spells and creature "
+		.. "names in English and Italian (creature types and auto attacks by id)"):format(locale, n)
+end
+
 function Place:OnInit()
 	self.encounter, self.last, self.queue = nil, nil, "none"
 	if not next(self.TAGS) then DefineTraits() end
+	local note = self:LocaleNote()
+	if note then NS.Diagnostics:Error("place", note) end
 end
