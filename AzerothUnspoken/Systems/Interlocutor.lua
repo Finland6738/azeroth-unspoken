@@ -506,6 +506,10 @@ EventBus:AddSource("BANKFRAME_OPENED", { normalize = function()
 	return "NPC_INTERACT", { kind = "banker", npcID = id, npcName = Str(Compat.SafeCall("UnitName", "npc")) },
 		{ key = "banker:" .. tostring(id), expect = { "npcID" } }
 end })
+-- FX-2 (#345): the bank closes (same shape as the closes in Relationships.lua)
+EventBus:AddSource("BANKFRAME_CLOSED", { normalize = function()
+	return "NPC_INTERACT_END", { kind = "banker" }, { key = "banker" }
+end })
 EventBus:AddSource("DUEL_REQUESTED", { normalize = function(playerName)
 	return "OTHER_DUEL", { name = NS.Relationships and NS.Relationships.PlayerKey(playerName) }, { key = "duel" }
 end })
@@ -591,6 +595,8 @@ function handlers.NPC_INTERACT(env)
 	local c = env.context
 	if type(c.npcID) ~= "number" then
 		I.interaction = nil
+		-- FX-2 (#332): a quest from an object is nobody's: the NPC before is not its giver
+		if c.kind == "quest_detail" then I.questGiver = nil elseif c.kind == "quest_turnin" then I.questTaker = nil end
 		return
 	end
 	local now = GetTime()
@@ -604,26 +610,47 @@ function handlers.NPC_INTERACT(env)
 		local rec = RelationRecord("npc", c.npcID)
 		if rec and rec.roleSource ~= "user" and NS.Relationships:Writable() then rec.role, rec.roleSource = role, "auto" end
 	end
-	if c.kind == "quest_detail" then I.questGiver = { npcID = c.npcID, t = now } end
-	if c.kind == "quest_turnin" then I.questTaker = { npcID = c.npcID, t = now } end
+	if c.kind == "quest_detail" then I.questGiver = { npcID = c.npcID, t = now, questID = c.questID } end
+	if c.kind == "quest_turnin" then I.questTaker = { npcID = c.npcID, t = now, questID = c.questID } end
 	if role and NS.Director then NS.Director:Offer("npc_meet") end
 end
 
-function handlers.NPC_INTERACT_END()
+-- FX-2 (#343, #345): as in Relationships.lua, a close ends only the window it names, and not when another window of the
+-- same NPC follows; a quest dialogue that closes leaves a moment for the acceptance or the turn-in
+function handlers.NPC_INTERACT_END(env)
+	local c, R = env.context, NS.Relationships
+	if c.kind == "quest" then
+		local now = GetTime()
+		if I.questGiver and not I.questGiver.closed then I.questGiver.closed = now end
+		if I.questTaker and not I.questTaker.closed then I.questTaker.closed = now end
+	end
+	local i = I.interaction
+	local window = i and R and R.CLOSES and R.CLOSES[i.kind]
+	if c.continuing or (c.kind and window and window ~= c.kind) then return end
 	I.interaction = nil
+end
+
+local function QuestCredit(who, questID, now)
+	local R = NS.Relationships
+	if R and R.QuestCredit then return R.QuestCredit(who, questID, now) end
+	return who ~= nil and now - who.t <= 900
 end
 
 function handlers.QUEST_STATE(env)
 	local now = GetTime()
-	local quest = NS.Relationships and NS.Relationships.QUEST_SECONDS or 900
-	if env.context.state == "accepted" and I.questGiver and now - I.questGiver.t <= quest then
-		local key = I.Key("npc", I.questGiver.npcID)
-		I:Note(key, "quest_given", now)
+	local state, questID = env.context.state, env.context.questID
+	if state == "accepted" and I.questGiver then
+		local who = I.questGiver
 		I.questGiver = nil
-		I:Offer(key, "npc")
-	elseif env.context.state == "turned_in" and I.questTaker and now - I.questTaker.t <= quest then
-		I:Note(I.Key("npc", I.questTaker.npcID), "quest_done", now)
+		if QuestCredit(who, questID, now) then
+			local key = I.Key("npc", who.npcID)
+			I:Note(key, "quest_given", now)
+			I:Offer(key, "npc")
+		end
+	elseif state == "turned_in" and I.questTaker then
+		local who = I.questTaker
 		I.questTaker = nil
+		if QuestCredit(who, questID, now) then I:Note(I.Key("npc", who.npcID), "quest_done", now) end
 	end
 end
 

@@ -18,6 +18,11 @@ EventBus.rawSeen = {}       -- [evento WoW] = quante volte è arrivato
 EventBus.seen = {}          -- [tipo] = quante volte è stato pubblicato
 EventBus.lastKey = {}       -- [tipo:chiave] = momento dell'ultima pubblicazione
 EventBus.lastKeyCount = 0
+-- FX-2 (#339): state streams. The types of one stream describe one state of the world (in combat or not, the zone, the
+-- target): only a repeat of the state it is already in is a duplicate, and any change of state is published, so the
+-- last state always wins. [type] = stream name.
+EventBus.dedupState = {}
+EventBus.lastState = {}     -- [stream] = { id = "type:key", t = time of its publication }
 EventBus.stats = { published = 0, delivered = 0, deduplicated = 0, dropped = 0 }
 -- secondi entro cui lo stesso tipo con la stessa chiave è un doppione (al massimo MAX_WINDOW)
 EventBus.dedupWindow = { default = 1 }
@@ -76,18 +81,29 @@ function EventBus:PruneKeys(now)
 end
 
 -- window: finestra di questa pubblicazione (prevale su quella del tipo)
+-- FX-2 (#339): a duplicate is the same event (type and key: its identity) again within the window of its first
+-- publication. A duplicate does not move the window, so a stream of repeats cannot swallow a later distinct event; in a
+-- state stream (dedupState) any other state in between makes the next one new.
 function EventBus:IsDuplicate(env, key, window)
 	window = window or self.dedupWindow[env.type]
 	if window == nil then window = key ~= nil and self.dedupWindow.default or 0 end
-	if window <= 0 then return false end
 	local id = env.type .. ":" .. tostring(key or "")
+	local stream = self.dedupState[env.type]
+	if stream then
+		local last = self.lastState[stream]
+		if window > 0 and last and last.id == id and env.timestamp - last.t < window then return true end
+		self.lastState[stream] = { id = id, t = env.timestamp }
+		return false
+	end
+	if window <= 0 then return false end
 	local last = self.lastKey[id]
+	if last ~= nil and env.timestamp - last < window then return true end
 	if last == nil then
 		if self.lastKeyCount >= MAX_KEYS then self:PruneKeys(env.timestamp) end
 		self.lastKeyCount = self.lastKeyCount + 1
 	end
 	self.lastKey[id] = env.timestamp
-	return last ~= nil and env.timestamp - last < window
+	return false
 end
 
 local function Deliver(self, env)
@@ -156,11 +172,21 @@ end
 EventBus.sources = {}
 EventBus.sourceOrder = {}
 
+-- FX-2 (#444): one source per client event. A second one for an event that already has a source is refused with a
+-- diagnostic (a pack cannot switch off a core source by replacing it); the same definition again is a no-op. A source
+-- that is wanted again after RemoveSource is added anew. Returns true when the source is in place.
 function EventBus:AddSource(wowEvent, def)
-	if not self.sources[wowEvent] then table.insert(self.sourceOrder, wowEvent) end
+	local old = self.sources[wowEvent]
+	if old == def then return true end
+	if old then
+		Diagnostics:Error("source:" .. tostring(wowEvent), "AddSource: the event already has a source; the second one is refused")
+		return false
+	end
+	table.insert(self.sourceOrder, wowEvent)
 	self.sources[wowEvent] = def
 	-- sorgente aggiunta dopo l'avvio
 	if self.frame then Compat:RegisterEvent(self.frame, wowEvent, def.unit) end
+	return true
 end
 
 -- A source that is only wanted while an option is on (nameplates and mouseover for proximity, #113): it stops being
@@ -216,6 +242,12 @@ local function DeadOrGhost()
 end
 
 EventBus.dedupWindow.ZONE_ENTER = 3
+-- FX-2 (#339): the state streams of the core (see dedupState)
+EventBus.dedupState.COMBAT_START, EventBus.dedupState.COMBAT_END = "combat", "combat"
+EventBus.dedupState.PLAYER_DEATH, EventBus.dedupState.PLAYER_REVIVE = "life", "life"
+EventBus.dedupState.ZONE_ENTER = "zone"
+EventBus.dedupState.TARGET_CHANGED = "target"
+EventBus.dedupState.HEALTH_CHANGED = "health"
 EventBus.dedupWindow.PLAYER_REVIVE = 2
 EventBus.dedupWindow.TARGET_CHANGED = 0.2
 -- il castGUID è diverso a ogni lancio: per SPELL_SENT una chiave unica non deduplicherebbe nulla (issue #9).
@@ -273,8 +305,16 @@ end })
 EventBus:AddSource("PLAYER_TARGET_CHANGED", { normalize = function()
 	local exists = Compat.SafeCall("UnitExists", "target") and true or false
 	local fields = {}
-	if exists and Compat:IsUnitIdentitySecret("target") then fields.identity = Compat.RESTRICTED end
-	return "TARGET_CHANGED", { hasTarget = exists }, { fields = fields }
+	-- FX-2 (#339): the key is who the target is (its GUID, only in memory, never in the context): dropping a target and
+	-- taking it again, or tabbing from one to another, are new states, not duplicates
+	local key = "none"
+	if exists and Compat:IsUnitIdentitySecret("target") then
+		fields.identity, key = Compat.RESTRICTED, "secret"
+	elseif exists then
+		local guid = Compat.SafeCall("UnitGUID", "target")
+		key = type(guid) == "string" and not Compat.IsSecret(guid) and guid or "target"
+	end
+	return "TARGET_CHANGED", { hasTarget = exists }, { key = key, fields = fields }
 end })
 
 EventBus:AddSource("UNIT_SPELLCAST_SENT", { unit = "player", normalize = function(unit, target, castGUID, spellID)

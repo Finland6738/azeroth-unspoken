@@ -38,6 +38,7 @@ local function Fresh()
 	P.weather = { type = 0, intensity = 0 }
 	SECRET_UNITS = {}
 	QUEST_READY, QUEST_GONE, QUEST_DONE, ABANDON_QUEST = {}, {}, {}, nil
+	P.questShown = nil
 	NS.db.locale, NS.db.enabled, NS.paused, NS.db.chance = "en", true, false, {}
 	NS.db.intensity, NS.db.proseDepth = 50, "literary"
 	NS.db.output.privateNarrator = true
@@ -51,24 +52,31 @@ local function Fresh()
 	ADVANCE(20)
 end
 
--- an interaction with an NPC: the client puts it in the "npc" unit and fires the event
-local function Talk(id, name, wowEvent)
+-- an interaction with an NPC: the client puts it in the "npc" unit and fires the event.
+-- M-13 (#483): `gap` is the time since the event before, in seconds: 16 by default (past every deduplication window),
+-- 0 or 1 for events back to back as the client fires them in a row.
+local function Talk(id, name, wowEvent, gap)
 	P.npc = { name = name, guid = Guid(id) }
-	ADVANCE(16)   -- past the deduplication window of the event
+	ADVANCE(gap or 16)
 	FIRE(wowEvent or "GOSSIP_SHOW")
 end
 
--- the quest dialogue of an NPC, then the quest accepted (QUEST_ACCEPTED carries only the quest id here)
-local function Accept(id, name, questID)
-	Talk(id, name, "QUEST_DETAIL")
+-- the quest dialogue of an NPC, then the quest accepted (QUEST_ACCEPTED carries only the quest id here). The dialogue
+-- shows the quest (GetQuestID) unless `hidden`: a client that does not say it.
+local function Accept(id, name, questID, gap, hidden)
+	P.questShown = not hidden and questID or nil
+	Talk(id, name, "QUEST_DETAIL", gap)
 	FIRE("QUEST_ACCEPTED", questID)
+	P.questShown = nil
 end
 
 -- the quest handed in: the reward dialogue of the taker, the turn-in, the quest leaving the log
-local function TurnIn(id, name, questID)
-	Talk(id, name, "QUEST_COMPLETE")
+local function TurnIn(id, name, questID, gap, hidden)
+	P.questShown = not hidden and questID or nil
+	Talk(id, name, "QUEST_COMPLETE", gap)
 	FIRE("QUEST_TURNED_IN", questID, 100, 0)
 	FIRE("QUEST_REMOVED", questID, false)
+	P.questShown = nil
 end
 
 local function Npc(id) return R:Get("npc", id) end
@@ -599,6 +607,102 @@ T.run("the quest log is still reread when a quest leaves it", function()
 	ADVANCE(World.SETTLE_QUESTS + 1)
 	World.ScanQuests = orig
 	T.ok(n > 0, "World rescans on QUEST_REMOVED")
+end)
+
+---------------------------------------------------------------------------
+-- FX-2: quests back to back, as the client fires them (M-13 #483, B-03 #331, B-04 #332)
+---------------------------------------------------------------------------
+T.run("FX-2 #331: serial turn-ins to one NPC all count, at the same second or 1-2 s apart", function()
+	for _, gap in ipairs({ 2, 1, 0 }) do
+		for _, hidden in ipairs({ false, true }) do
+			Fresh()
+			local label = ("%d s apart%s"):format(gap, hidden and ", no quest id" or "")
+			TurnIn(7001, "Marshal Dughan", 101, nil, hidden)
+			TurnIn(7001, "Marshal Dughan", 102, gap, hidden)
+			TurnIn(7001, "Marshal Dughan", 103, gap, hidden)
+			T.eq(Npc(7001) and Npc(7001).quests, 3, "three quests handed in, three counted (" .. label .. ")")
+		end
+	end
+	-- with the quest dialogue closing in between, as the client does after a reward
+	Fresh()
+	for i, q in ipairs({ 111, 112, 113 }) do
+		TurnIn(7001, "Marshal Dughan", q, i == 1 and 16 or 1)
+		FIRE("QUEST_FINISHED")
+	end
+	T.eq(Npc(7001).quests, 3, "closed in between: three counted")
+end)
+
+T.run("FX-2 #331: quests accepted back to back from one NPC are each a promise", function()
+	for _, gap in ipairs({ 3, 1, 0 }) do
+		for _, hidden in ipairs({ false, true }) do
+			Fresh()
+			local label = ("%d s apart%s"):format(gap, hidden and ", no quest id" or "")
+			Accept(7001, "Marshal Dughan", 54, nil, hidden)
+			Accept(7001, "Marshal Dughan", 55, gap, hidden)
+			T.ok(Promises()[54] and Promises()[54].npc == 7001, "the first promise (" .. label .. ")")
+			T.ok(Promises()[55] and Promises()[55].npc == 7001, "the second promise too (" .. label .. ")")
+		end
+	end
+	-- the two dialogues of one turn-in (progress, then reward) show the same quest: one event, not two
+	Fresh()
+	local seen = NS.EventBus.seen.NPC_INTERACT or 0
+	P.questShown = 54
+	Talk(7001, "Marshal Dughan", "QUEST_PROGRESS")
+	Talk(7001, "Marshal Dughan", "QUEST_COMPLETE", 1)
+	P.questShown = nil
+	T.eq((NS.EventBus.seen.NPC_INTERACT or 0) - seen, 1, "progress and reward of one quest: one dialogue")
+end)
+
+T.run("FX-2 #332: a quest is credited only to the NPC whose dialogue showed it", function()
+	-- an NPC's quest declined, then a quest from an object accepted a minute later
+	Fresh()
+	P.questShown = 54
+	Talk(7001, "Marshal Dughan", "QUEST_DETAIL")
+	FIRE("QUEST_FINISHED")
+	ADVANCE(60)
+	P.npc, P.questShown = { name = "Wanted Poster", guid = "GameObject-0-3134-0-6-180000-0000A2E9A1" }, 77
+	FIRE("QUEST_DETAIL")
+	FIRE("QUEST_ACCEPTED", 77)
+	P.questShown = nil
+	T.eq(Promises()[77], nil, "a quest from an object: no promise")
+	T.eq(Npc(7001), nil, "the NPC before is not its giver")
+	-- declined, then a quest accepted with no dialogue at all (shared by the group) a minute later
+	Fresh()
+	Talk(7001, "Marshal Dughan", "QUEST_DETAIL")
+	FIRE("QUEST_FINISHED")
+	ADVANCE(60)
+	FIRE("QUEST_ACCEPTED", 88)
+	T.eq(Promises()[88], nil, "a closed dialogue gives no promise a minute later")
+	T.eq(Npc(7001), nil, "and no quest to the NPC")
+	-- the dialogue showed one quest, another one is accepted
+	Fresh()
+	Accept(7001, "Marshal Dughan", 54)
+	T.ok(Promises()[54] ~= nil, "the quest shown is a promise")
+	P.questShown = 56
+	Talk(7001, "Marshal Dughan", "QUEST_DETAIL")
+	FIRE("QUEST_ACCEPTED", 99)
+	P.questShown = nil
+	T.eq(Promises()[99], nil, "another quest than the one shown: no promise")
+	-- the close may come before the acceptance: a moment after it, the promise is still the giver's
+	for _, hidden in ipairs({ false, true }) do
+		Fresh()
+		P.questShown = not hidden and 54 or nil
+		Talk(7001, "Marshal Dughan", "QUEST_DETAIL")
+		FIRE("QUEST_FINISHED")
+		ADVANCE(1)
+		FIRE("QUEST_ACCEPTED", 54)
+		P.questShown = nil
+		T.ok(Promises()[54] and Promises()[54].npc == 7001, "closed, then accepted 1 s later: a promise" .. (hidden and " (no quest id)" or ""))
+	end
+	-- a reward dialogue closed without the turn-in: a turn-in a minute later is nobody's
+	Fresh()
+	Talk(7002, "Captain Danuvin", "QUEST_COMPLETE")
+	FIRE("QUEST_FINISHED")
+	ADVANCE(60)
+	FIRE("QUEST_TURNED_IN", 54, 100, 0)
+	T.eq(Npc(7002), nil, "a turn-in a minute after the close: not to the NPC before")
+	-- the Interlocutor reads the same giver: nothing noted for the NPC before
+	T.eq(NS.Interlocutor.questGiver, nil, "the Interlocutor's giver is gone too")
 end)
 
 T.run("N4: every new interface text in Italian and English", function()

@@ -145,6 +145,7 @@ R.NOTE_LEN, R.LABEL_LEN, R.TAG_LEN, R.MAX_TAGS, R.NAME_LEN = 240, 24, 24, 6, 64
 R.SCAN_DELAY = 1               -- seconds between the last roster update and the group scan
 R.INTERACTION_SECONDS = 300    -- quanto resta "aperto" un dialogo con un NPC senza un evento di chiusura
 R.QUEST_SECONDS = 900          -- tra l'apertura di una quest e l'accettazione o la consegna
+R.QUEST_CLOSE_SECONDS = 5      -- FX-2 (#332): after the quest dialogue closes, the acceptance or turn-in may still arrive
 R.KNOWN_GAP = 600              -- secondi tra due richiami "NPC conosciuto" per lo stesso NPC
 R.DAY = 86400
 R.ENCOUNTER_GAP = 600          -- seconds: the same kind of encounter with the same person inside the gap is one encounter
@@ -215,7 +216,10 @@ R.rivals = {}                  -- N6 (#218): [npcID] = { [rival npcID] = kind },
 R.candidates = {}              -- [chiave] = { key, source, t }: persone proposte, solo in questa sessione
 R.dismissed = {}               -- [chiave] = true: proposte che l'utente ha scartato (solo sessione)
 R.recalls = {}                 -- [evento] = true: eventi che citano un rapporto (il validatore chiede una condizione)
-R.interaction = nil            -- { npcID, name, kind, t }: l'NPC con cui si sta parlando
+R.interaction = nil            -- { npcID, name, kind, window, t }: l'NPC con cui si sta parlando
+-- FX-2 (#343, #345): the window each interaction opens, as its closing event (NPC_INTERACT_END) names it
+R.CLOSES = { gossip = "gossip", merchant = "merchant", quest_detail = "quest", quest_turnin = "quest", taxi = "taxi",
+	trainer = "trainer", binder = "binder", banker = "banker" }
 R.session = { seen = {}, offered = {}, recognized = {}, prior = {}, proximity = { n = 0, secret = 0 } }
 R.sharedReadOnly = false       -- the shared list was written by a newer version: it is not read or changed
 
@@ -4384,20 +4388,37 @@ end
 
 local EventBus = NS.EventBus
 EventBus.dedupWindow.NPC_INTERACT = 4
-EventBus.dedupWindow.NPC_INTERACT_END = 1
+-- FX-2 (#339): a close is never dropped as a duplicate (a repeat clears nothing more; a lost one kept the old NPC)
+EventBus.dedupWindow.NPC_INTERACT_END = 0
 EventBus.dedupWindow.GROUP_CHANGED = 0     -- il gestore segna soltanto il gruppo da rileggere: nessun doppione da scartare
 -- Un dialogo con un NPC si apre (NpcSource) o si chiude (EndSource). Gli eventi sono nel dump di Forever (check_api.py
 -- legge i nomi da queste chiamate); se uno manca nel client, Compat lo segna MISSING e solo quella fonte si spegne.
+-- FX-2 (#331): a quest dialogue is identified by its quest (GetQuestID: only the number), so serial quests with the same
+-- NPC are distinct events and the two dialogues of one turn-in (progress, then reward) one; without the quest id a
+-- quest dialogue is never a duplicate.
+local function QuestShown()
+	local q = Compat.SafeCall("GetQuestID")
+	if type(q) == "number" and q > 0 and q == math.floor(q) then return q end
+	return nil
+end
 local function NpcSource(wowEvent, kind)
+	local quest = kind == "quest_detail" or kind == "quest_turnin"
 	EventBus:AddSource(wowEvent, { normalize = function()
 		local id, name, race, sex, humanoid = InteractionNPC()
-		return "NPC_INTERACT", { kind = kind, npcID = id, npcName = name, npcRace = race, npcSex = sex, npcHumanoid = humanoid },
-			{ key = kind .. ":" .. tostring(id), expect = { "npcID" } }
+		local opts = { key = kind .. ":" .. tostring(id), expect = { "npcID" } }
+		local questID
+		if quest then
+			questID = QuestShown()
+			if questID then opts.key = opts.key .. ":" .. questID else opts.window = 0 end
+		end
+		return "NPC_INTERACT", { kind = kind, npcID = id, npcName = name, npcRace = race, npcSex = sex, npcHumanoid = humanoid,
+			questID = questID }, opts
 	end })
 end
+-- FX-2 (#343): GOSSIP_CLOSED says whether another window of the same NPC follows (interactionIsContinuing)
 local function EndSource(wowEvent, kind)
-	EventBus:AddSource(wowEvent, { normalize = function()
-		return "NPC_INTERACT_END", { kind = kind }, { key = kind }
+	EventBus:AddSource(wowEvent, { normalize = function(continuing)
+		return "NPC_INTERACT_END", { kind = kind, continuing = Compat.Readable(continuing) == true or nil }, { key = kind }
 	end })
 end
 NpcSource("GOSSIP_SHOW", "gossip")
@@ -4412,6 +4433,11 @@ NpcSource("CONFIRM_BINDER", "binder")
 EndSource("GOSSIP_CLOSED", "gossip")
 EndSource("MERCHANT_CLOSED", "merchant")
 EndSource("QUEST_FINISHED", "quest")
+-- FX-2 (#345): the flight map and the trainer close; the innkeeper's question ends when the hearth is bound (a refusal
+-- fires nothing: that interaction lapses after INTERACTION_SECONDS). The bank closes in Interlocutor.lua.
+EndSource("TAXIMAP_CLOSED", "taxi")
+EndSource("TRAINER_CLOSED", "trainer")
+EndSource("HEARTHSTONE_BOUND", "binder")
 -- Quest accettate e consegnate: l'NPC è quello dell'ultimo dialogo (gli eventi non lo dicono)
 -- Anche il mondo (Systems/World.lua, #95) ascolta QUEST_STATE: per questo l'evento porta l'id della missione (solo il
 -- numero, mai testo), se il client lo dà. QUEST_ACCEPTED manda (questLogIndex, questID) in Classic e (questID) altrove.
@@ -4450,12 +4476,27 @@ end })
 
 local handlers = {}
 
+---FX-2 (#332): may a quest accepted or turned in now be credited to the NPC of the last quest dialogue? Only within
+---QUEST_SECONDS of that dialogue, within QUEST_CLOSE_SECONDS of its close, and never for another quest than the one it
+---showed: never a guess. Interlocutor.lua asks the same.
+---@param who? { t: number, closed?: number, questID?: integer }
+---@param questID? integer
+---@param now number
+---@return boolean
+function R.QuestCredit(who, questID, now)
+	if type(who) ~= "table" or now - who.t > R.QUEST_SECONDS then return false end
+	if who.questID and questID and who.questID ~= questID then return false end
+	return not (who.closed and now - who.closed > R.QUEST_CLOSE_SECONDS)
+end
+
 function handlers.NPC_INTERACT(env)
 	local c = env.context
 	if not R:Enabled() then return end
 	if type(c.npcID) ~= "number" then
 		-- identità segreta o illeggibile: nessuna relazione, e il dialogo di prima non vale più
 		R.interaction = nil
+		-- FX-2 (#332): a quest from an object (or from someone unreadable) is nobody's: the NPC before is not its giver
+		if c.kind == "quest_detail" then R.questGiver = nil elseif c.kind == "quest_turnin" then R.questTaker = nil end
 		return
 	end
 	local now = GetTime()
@@ -4465,11 +4506,12 @@ function handlers.NPC_INTERACT(env)
 		R.session.races[c.npcID] = c.npcRace
 	end
 	R:NoteKin(c.npcID, c.npcSex, c.npcHumanoid)
-	R.interaction = { npcID = c.npcID, name = c.npcName, kind = (kind == "gossip" or kind == "merchant") and kind or "other", t = now }
+	R.interaction = { npcID = c.npcID, name = c.npcName, kind = (kind == "gossip" or kind == "merchant") and kind or "other",
+		window = R.CLOSES[kind], t = now }
 	if kind == "quest_detail" then
-		R.questGiver = { npcID = c.npcID, name = c.npcName, t = now }
+		R.questGiver = { npcID = c.npcID, name = c.npcName, t = now, questID = c.questID }
 	elseif kind == "quest_turnin" then
-		R.questTaker = { npcID = c.npcID, name = c.npcName, t = now }
+		R.questTaker = { npcID = c.npcID, name = c.npcName, t = now, questID = c.questID }
 	elseif kind == "gossip" or kind == "merchant" or kind == "taxi" or kind == "trainer" or kind == "binder" then
 		R:RecordNPC(c.npcID, c.npcName, kind)
 		-- N1 (#213): the innkeeper who binds the hearth is home (guest-right)
@@ -4482,7 +4524,17 @@ function handlers.NPC_INTERACT(env)
 	R:MeetFavours(c.npcID, kind)
 end
 
-function handlers.NPC_INTERACT_END()
+function handlers.NPC_INTERACT_END(env)
+	local c = env.context
+	-- FX-2 (#332): the quest dialogue closed: what it showed can still be accepted or turned in for a moment
+	if c.kind == "quest" then
+		local now = GetTime()
+		if R.questGiver and not R.questGiver.closed then R.questGiver.closed = now end
+		if R.questTaker and not R.questTaker.closed then R.questTaker.closed = now end
+	end
+	-- FX-2 (#343): another window of the same NPC follows, or a window that is not the open one closed: nothing ends
+	local i = R.interaction
+	if c.continuing or (i and c.kind and i.window and i.window ~= c.kind) then return end
 	R.interaction = nil
 end
 
@@ -4493,14 +4545,14 @@ function handlers.QUEST_STATE(env)
 	local state, questID = env.context.state, env.context.questID
 	if state == "accepted" then
 		who, R.questGiver = R.questGiver, nil
-		if who and now - who.t <= R.QUEST_SECONDS then
+		if R.QuestCredit(who, questID, now) then
 			-- N4 (#216): the quest is a promise to the giver (only with its id: never a guess)
 			local rec = R:RecordNPC(who.npcID, who.name, "quest_accept")
 			if rec and questID then R:Promise(questID, who.npcID) end
 		end
 	elseif state == "turned_in" then
 		who, R.questTaker = R.questTaker, nil
-		local taker = who and now - who.t <= R.QUEST_SECONDS and who.npcID or nil
+		local taker = R.QuestCredit(who, questID, now) and who.npcID or nil
 		if taker then R:RecordNPC(who.npcID, who.name, "quest_turnin") end
 		if questID then R:KeepPromise(questID, taker) end
 	elseif state == "removed" and questID then
@@ -4765,7 +4817,8 @@ function R:OnMerchantAction(source)
 	if not i or i.kind ~= "merchant" or not self:Enabled() then return end
 	local frame = _G.MerchantFrame
 	if type(frame) == "table" and type(frame.IsShown) == "function" and frame:IsShown() ~= true then return end
-	self:RecordNPC(i.npcID, i.name, source)
+	-- FX-2 (#413): a purchase, sale or repair is part of the visit the merchant window already counted, not a new encounter
+	self:RecordNPC(i.npcID, i.name, source, true)
 	-- N5 (#217): a purchase may be the favour this merchant asked
 	if source == "merchant_buy" then self:FavourBought(i.npcID) end
 end

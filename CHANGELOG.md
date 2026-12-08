@@ -8,6 +8,57 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: events, quests and promises (step FX-2, for 0.4.0)
+
+The event and quest findings of the review of 2026-12-06 (#524), step FX-2 of the [plan to 1.0](ROADMAP.md). Nothing
+of it has been tried in the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX2.
+
+For players:
+
+- **Fixed (#331):** quests handed in to the same NPC one after another, or accepted one after another, all count. Before,
+  only the first quest within 4 seconds counted: three turn-ins gave the NPC one quest, and the second quest accepted
+  was never a promise.
+- **Fixed (#332):** a quest is a promise only to the NPC whose dialogue showed it. Before, an NPC whose quest you
+  declined could be credited, up to 15 minutes later, with a quest you took from an object or from your group, and
+  abandoning it then cost that NPC's trust (or an oath).
+- **Fixed (#339):** events close together are no longer lost. Two fights within a second have two starts and two ends;
+  dropping a target and taking it again at once, or tabbing to another one, is seen; after three zone changes within 3
+  seconds the current zone is the right one.
+- **Fixed (#343):** a merchant with gossip (an innkeeper, a vendor who talks first) counts your purchases, sales and
+  repairs: the gossip closing as the shop opens no longer ends the visit, and the *Buy from me* favor can be done.
+- **Fixed (#345):** closing the flight map, the trainer or the bank, or binding your hearthstone, ends the interaction
+  with that NPC. Before, for 5 minutes every line could speak of the bond with the flight master or the trainer.
+- **Fixed (#413):** buying, selling and repairing still warm a merchant to you, but no longer count as encounters:
+  selling 30 grey items is one visit, not 30.
+
+For authors and developers:
+
+- **Changed (`Core/EventBus.lua`, #339):** a duplicate is the same type and key (its identity) within the window of its
+  first publication; a duplicate no longer moves the window. New `EventBus.dedupState[type] = stream`: the types of one
+  stream describe one state, and only a repeat of the current state is a duplicate. The core streams are `combat`
+  (`COMBAT_START`, `COMBAT_END`), `life` (`PLAYER_DEATH`, `PLAYER_REVIVE`), `zone`, `target` and `health`.
+  `TARGET_CHANGED` has a key, the target's GUID, kept only in memory, never in the context.
+- **Changed (#444):** `EventBus:AddSource` refuses a second source for an event that already has one, with a
+  diagnostic (`source:<EVENT>`), and returns `false`; the same definition again is a no-op, and a source removed with
+  `RemoveSource` can be added again.
+- **Changed (#331):** a quest dialogue (`NPC_INTERACT` of kind `quest_detail` or `quest_turnin`) carries the quest id
+  (`GetQuestID`, the number only) and is keyed on it; without it, it is never a duplicate. `NPC_INTERACT_END` is never
+  dropped as a duplicate.
+- **Added (#332):** `R.QuestCredit(who, questID, now)` and `R.QUEST_CLOSE_SECONDS` (5): a quest is credited to the NPC
+  of the last quest dialogue only within `QUEST_SECONDS`, within 5 seconds of the dialogue closing, and only if the
+  dialogue did not show another quest. A quest dialogue with no readable NPC (an object) clears the giver.
+  `Systems/Interlocutor.lua` asks the same.
+- **Added (#343, #345):** `R.CLOSES` (the window each interaction opens). `NPC_INTERACT_END` carries `continuing`
+  (`GOSSIP_CLOSED`'s `interactionIsContinuing`) and ends only the window it names. New sources: `TAXIMAP_CLOSED`,
+  `TRAINER_CLOSED`, `HEARTHSTONE_BOUND` (Relationships) and `BANKFRAME_CLOSED` (Interlocutor).
+- **Changed (#413):** `R:OnMerchantAction` records the merchant without counting an encounter.
+- **Saved data:** no change. `relationships.version` stays 12 and `Config.SCHEMA_VERSION` 7.
+- **Tests:** the test clock can fire NPC events back to back (`Talk(id, name, event, gap)` in `TestPromises.lua` and
+  `TestRelations.lua`, #483), with tests "FX-2 …" in `TestPromises.lua`, `TestRelations.lua` and `TestEventBus.lua`; the
+  mock client has `GetQuestID` (`P.questShown`) and the four close events.
+- **Docs:** ADR 0014, 0018 and 0038 amended; `docs/ARCHITECTURE.md`; wiki *Relationships* and *Interlocutor and
+  Place*.
+
 ### Fixed: privacy and romance (step FX-1, for 0.4.0)
 
 The high-priority romance and privacy findings of the review of 2026-12-06 (#524), step FX-1 of the

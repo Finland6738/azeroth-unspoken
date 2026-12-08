@@ -2,6 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-11-01 (issue #216, step N4 of the NPC relationships milestone; owner decisions of 2026-11-01)
+- Amended by step FX-2 (2026-12-08, #331, #332): quests accepted back to back from one NPC are each a promise (a quest
+  dialogue is keyed on its quest id); point 1's "NPC of the last dialogue" also asks that the dialogue closed at most
+  `QUEST_CLOSE_SECONDS` (5) before and did not show another quest (`R.QuestCredit`), so a declined quest never makes a
+  later quest from an object or a group a promise to that NPC.
 
 ## Context
 
