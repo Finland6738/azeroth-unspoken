@@ -1359,8 +1359,14 @@ function Validator:Run(opts)
 						elseif not adult and tier == 3 then
 							Add("error", "romance18", p.pack, id, nil, "romanceTier = 3 only in an 18+ pack (romance18 = true)")
 						end
+						-- #330: each romance event has one voice (Romance.EVENT_VOICE): the NPC's replies speak as the NPC, the
+						-- popup's scenes as the narrator (read there only), the thought after a flirt as the inner voice. A
+						-- thought in the narrator's voice could otherwise be taken for a public line
+						local want = NS.Romance.EVENT_VOICE and NS.Romance.EVENT_VOICE[ev]
 						if p.speaker == "character" then
 							Add("error", "romanceVoice", p.pack, id, nil, ("event '%s': a romance line never speaks as the character"):format(ev))
+						elseif want and p.speaker ~= want then
+							Add("error", "romanceVoice", p.pack, id, nil, ("event '%s': a romance line speaks as '%s', not '%s'"):format(ev, want, tostring(p.speaker)))
 						end
 						break
 					end

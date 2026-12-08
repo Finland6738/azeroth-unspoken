@@ -8,6 +8,51 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: privacy and romance (step FX-1, for 0.4.0)
+
+The high-priority romance and privacy findings of the review of 2026-12-06 (#524), step FX-1 of the
+[plan to 1.0](ROADMAP.md). Nothing of it has been tried in the game client: the checks are in
+[`docs/G1_checklist.md`](docs/G1_checklist.md), section FX1.
+
+For players:
+
+- **Fixed (privacy, #330):** a romance line can never reach chat, whatever voice a phrase pack gives it. Before, a
+  pack (an 18+ one too) that wrote a romance thought in the narrator's voice could have it proposed for chat, or sent
+  by itself in automatic mode. The addon's own lines were never affected.
+- **Fixed (#329):** children excluded from romance no longer gain attraction by the slow path of the attraction axis,
+  never make the vow and are never the beloved. If an older version let it happen, it is cleared when you log in.
+- **Fixed (#479):** the exclusion is wider. Besides a list of children by number (still not verified in the client) and
+  the addon's register, any NPC whose name has a word such as *Orphan*, *Child*, *Boy*, *Girl* or *Lil* (in Italian
+  *Orfano*, *Bambina*...) is left out. A role you give an NPC by hand with `/au talk role` opens the dialogue, never the
+  romantic answers.
+- **Fixed (#329):** with *Active romance* on, the vow never happens by itself when another condition is closed (a rest
+  after a refusal, the level): it waits for the declaration and the popup.
+- **Fixed (#353):** a generic NPC can be a man and a woman with the same record. A refusal from the one of your own sex
+  no longer puts a 20-hour rest on your romance with the other, nor offers later-stage or Intimate answers.
+- **Fixed (#424):** a refused or cold romantic answer no longer shows the NPC at *Interest*.
+- **Fixed (#480):** a date that goes coldly can be asked again only after about 20 hours, like a refused one: the answer
+  can no longer be re-rolled at once until a welcome.
+
+For authors and developers:
+
+- **Changed:** `Gateway:PrivateReason(rec, ctx)` returns `"romance"` for a line whose event is in `Romance.EVENTS`, whose
+  rule lists such an event, asks a `romance*` condition or comes from an 18+ pack, or that was picked in a romance
+  context; `Reroll` drops a private pending line. ADR 0003 and the spec (point 16) say so.
+- **Changed:** the validator gives each romance event one voice (`Romance.EVENT_VOICE`, error `romanceVoice`): `npc`
+  for the replies, the jealous opening and the same-sex refusals, `narrator` for `romance_scene`, `inner` for
+  `romance_inner`.
+- **Added:** `romance.exclude.names` (words of a name) and `moment.dateColdHours` in `Data/Romance.lua`;
+  `Romance:Excluded(npcID, name)`, `Romance:ExcludedName`, `Romance:RoleFromGame`, `R:RomanceExcluded`.
+- **Changed (saved data):** `relationships.version` 11 → 12. The stage `none` is kept while a wait runs, and a
+  same-sex unit has its own wait (`sst`, `ssc`). The migration puts an `interest` below its attraction threshold back
+  to `none` and moves the waits of a `samesex` record; an older addon reads version 12 read-only. `Config.SCHEMA_VERSION`
+  stays 7, as for every change inside the relationships (ADR 0006).
+- **Tests:** `Tests/TestRomance.lua` ("FX-1 …", among them a sweep of every romance rule through every path to chat)
+  and `Tests/TestRomanceSameSex.lua` ("FX-1 #353"); the pins of `relationships.version` move to 12 (13 for "future"
+  data).
+- **Docs:** ADR 0003, 0006, 0037, 0061, 0062 amended; spec `romance.md`/`romance.it.md` point 26; wiki
+  *Relationships*, *NPC Dialogues*, *Chat Gateway*.
+
 ### Languages: one folder per language (for 0.4.0, ADR 0063, #525)
 
 Each language is now **one folder**, shown in the AddOns list as *Azeroth Unspoken: English* and *Azeroth Unspoken:

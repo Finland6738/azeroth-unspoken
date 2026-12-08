@@ -231,7 +231,7 @@ T.run("romance R1: the data, the settings and the increments", function()
 	T.eq(d.romanceTone, 1, "the tone Courteous by default")
 	T.eq(d.romanceAdult, false, "the 18+ consent off by default")
 	T.eq(d.attraction, false, "the attraction axis still off by default")
-	T.eq(R.VERSION, 11, "relationships version 11 (ADR 0062: the stage samesex)")
+	T.eq(R.VERSION, 12, "relationships version 12 (ADR 0062 made it 11; FX-1: the stage none, sst, ssc)")
 	-- a wrong tone in the saved settings goes back within 1-3
 	local s = Config.DeepCopy(Config.defaults)
 	s.relations.romanceTone = 7
@@ -947,6 +947,306 @@ T.run("romance R1: every new interface text in Italian and English", function()
 	end
 	T.ok(en.consent_romance_adult_text:find("18", 1, true) and en.consent_romance_adult_text:find("chat", 1, true),
 		"the warning says 18+ and that nothing goes to chat")
+end)
+
+---------------------------------------------------------------------------
+-- FX-1 (#330, B-02): no romance text ever leaves through the Chat Gateway, whatever voice a pack gives it
+---------------------------------------------------------------------------
+T.run("FX-1 #330: no romance line reaches chat, in any voice, mode or path", function()
+	Fresh()
+	local Gateway = NS.Gateway
+	-- a pack that writes romance in the voices the design forbids: a thought and a reply in the narrator's voice, a scene
+	-- in the inner voice. The validator refuses each one (romanceVoice); the gateway must hold even if they are loaded
+	NS:RegisterPack({ id = "rtleak", languages = { "enUS", "itIT" },
+		registry = {
+			["rtleak.inner"] = Rule("romance_inner", "narrator", { romanceTier = 1 }),
+			["rtleak.reply"] = Rule("npcd_romance_welcome", "narrator", { romanceTier = 1 }),
+			["rtleak.scene"] = Rule("romance_scene", "inner", { romanceTier = 1, romanceMoment = "date", romancePhase = "open" }),
+		},
+		texts = { enUS = { ["rtleak.inner"] = "Her smile follows you.", ["rtleak.reply"] = "She smiles at you.",
+			["rtleak.scene"] = "The lamps burn low." },
+			itIT = { ["rtleak.inner"] = "Il suo sorriso ti segue.", ["rtleak.reply"] = "Ti sorride.",
+			["rtleak.scene"] = "Le lampade si abbassano." } } })
+	local r = Validator:Run({ packs = { "rtleak" } })
+	local voice = 0
+	for _, e in ipairs(r.errors) do if e.code == "romanceVoice" then voice = voice + 1 end end
+	T.eq(voice, 3, "the validator: each romance event speaks in its own voice only")
+	-- an ordinary event whose line asks a romance condition is romance too
+	NS:RegisterPack({ id = "rtleak2", languages = { "enUS", "itIT" },
+		registry = { ["rtleak2.cond"] = Rule("battle", "narrator", { romanceStage = "vowed" }) },
+		texts = { enUS = { ["rtleak2.cond"] = "You fight for the one who waits." },
+			itIT = { ["rtleak2.cond"] = "Combatti per chi ti aspetta." } } })
+
+	-- the worst case for privacy: automatic chat with its consent, inside an instance (a /say leaves by itself there)
+	NS.db.modules.publicChat = true
+	Gateway:SetMode("AUTO_ONLY_IF_ALLOWED", { confirmAuto = true })
+	T.ok(NS.db.output.autoPublicSay, "automatic chat with its consent")
+	P.instance = true
+	local CTX = { player = "Thrall" }
+	-- the control: a narrator line of an ordinary event does leave, so the setup below could send
+	Gateway:Propose({ text = "The drums of war.", speaker = "narrator", form = "say", event = "battle" }, CTX, { auto = true })
+	T.ok(ChatSent() ~= nil, "control: an ordinary narrator line is sent in this setup")
+	SENT = {}
+	Gateway:Discard()
+
+	-- 1) every rule of every romance event in the database (the addon's own, the test packs, the bad pack), as a record
+	--    of the narrator and as one of the character, with or without its event: the gateway calls it private
+	local checked, leaks = 0, {}
+	for ev in pairs(Ro.EVENTS) do
+		for _, rule in ipairs(Engine:EventRules(ev)) do
+			for _, speaker in ipairs({ "narrator", "character" }) do
+				for _, event in ipairs({ ev, false }) do
+					checked = checked + 1
+					local rec = { id = rule.id, speaker = speaker, form = "say", text = "x", event = event or nil }
+					if Gateway:PrivateReason(rec) ~= "romance" and leaks[#leaks] ~= rule.id then table.insert(leaks, rule.id) end
+				end
+			end
+		end
+	end
+	T.ok(checked > 400, ("every romance rule checked (%d records)"):format(checked))
+	T.eq(table.concat(leaks, ", "), "", "no romance rule is ever public")
+	-- by its event alone (no rule), by a romance condition, by its context, by an 18+ pack
+	for ev in pairs(Ro.EVENTS) do
+		T.eq(Gateway:PrivateReason({ speaker = "narrator", form = "say", text = "x", event = ev }), "romance", "private by event: " .. ev)
+	end
+	T.eq(Gateway:PrivateReason({ id = "rtleak2.cond", speaker = "narrator", event = "battle" }), "romance",
+		"a line that asks a romance condition")
+	T.eq(Gateway:PrivateReason({ speaker = "narrator", event = "battle", ctx = { romanceInner = true } }), "romance",
+		"a line born in a romance context (a proposal's ctx)")
+	T.eq(Gateway:PrivateReason({ speaker = "narrator", event = "battle" }, { romanceScene = true }), "romance",
+		"a line picked in a romance context")
+	Engine.packs.rtleak2.romance18 = true
+	T.eq(Gateway:PrivateReason({ id = "rtleak2.cond", speaker = "narrator", event = "battle" }), "romance", "a rule of an 18+ pack")
+	Engine.packs.rtleak2.romance18 = nil
+
+	-- 2) every path to chat, with the bad pack's lines and nothing else to pick from
+	local savedDisabled = NS.db.disabledPacks
+	NS.db.disabledPacks = { base_romance = true, romtest_lines = true, rtbad = true }
+	for _, form in ipairs({ "say", "emote" }) do
+		for _, auto in ipairs({ true, false }) do
+			Gateway:Discard()
+			Gateway:Propose({ text = "Her smile follows you.", speaker = "narrator", form = form, event = "romance_inner",
+				id = "rtleak.inner" }, CTX, { auto = auto })
+			T.eq(ChatSent(), nil, ("Propose %s, auto %s: nothing sent"):format(form, tostring(auto)))
+			T.eq(Gateway:GetPending(), nil, ("Propose %s, auto %s: nothing proposed"):format(form, tostring(auto)))
+		end
+	end
+	-- the thought after a flirt, through the Director, exactly as Ro:Inner offers it
+	Meet(MARA, "Mara", "friend", 30)
+	local ctx = NS:BuildContext({ romanceInner = true, relationSubject = { kind = "npc", id = MARA }, romanceTier = 1 })
+	local shown, rec = Gateway:Narrate(Ro.INNER, ctx, { auto = true })
+	T.ok(shown and rec and rec.id == "rtleak.inner", "the narrator-voice thought is picked: " .. tostring(rec and rec.id))
+	T.eq(ChatSent(), nil, "the Director's path: nothing sent")
+	T.eq(Gateway:GetPending(), nil, "the Director's path: nothing proposed")
+	-- in combat: a public line would wait for the end of the fight as a proposal; a romance line never does
+	P.combat = true
+	Gateway:Narrate(Ro.INNER, ctx, { auto = true })
+	T.eq(Gateway.combatHeld.public, nil, "in combat: nothing waits to be proposed for chat")
+	P.combat = false
+	Gateway.combatHeld = { lines = {} }
+	-- the player's own paths: a romance proposal forced into the slot is dropped by SendPending and CopyToChat, and Send
+	-- refuses it whoever calls it
+	local function Force()
+		Gateway.pending = { text = "Her smile follows you.", display = "Her smile follows you.", speaker = "narrator",
+			event = "romance_inner", id = "rtleak.inner", form = "say", channel = "SAY", time = GetTime() }
+	end
+	Force()
+	local ok, why
+	Gateway:PlayerAction(function() ok, why = Gateway:SendPending() end)
+	T.ok(not ok and why == "private_only", "SendPending refuses it: " .. tostring(why))
+	Force()
+	ok, why = Gateway:CopyToChat()
+	T.ok(not ok and why == "private_only", "CopyToChat refuses it: " .. tostring(why))
+	ok, why = Gateway:Send("Her smile follows you.", "SAY", { proposal = { speaker = "narrator", event = "npcd_romance_welcome" } })
+	T.ok(not ok and why == "private_only", "Send refuses it: " .. tostring(why))
+	-- Reroll drops a romance line from the slot instead of drawing another of its event
+	Force()
+	ok, why = Gateway:Reroll()
+	T.ok(not ok and why == "private_only" and Gateway:GetPending() == nil, "Reroll drops it: " .. tostring(why))
+	T.eq(ChatSent(), nil, "after every path: nothing in chat")
+
+	NS.db.disabledPacks = savedDisabled
+	Engine:DropPack("rtleak")
+	Engine:DropPack("rtleak2")
+	Gateway:Discard()
+	P.instance = false
+	NS.db.chat.mode, NS.db.output.autoPublicSay = "PRIVATE", false
+end)
+
+---------------------------------------------------------------------------
+-- FX-1 (#329, #479): the NPCs excluded from romance, on every path
+---------------------------------------------------------------------------
+local TIMMY, ORPHAN, TAVI = 70010, 70011, 70012   -- excluded by number (a pack's list), by name; an ordinary NPC
+
+T.run("FX-1 #479: the barrier has three criteria: a number, the register, a word of the name", function()
+	Fresh()
+	Ro:Merge({ exclude = { npcIDs = { TIMMY } } })
+	T.ok(Ro:Excluded(TIMMY), "by number (romance.exclude.npcIDs)")
+	T.ok(Ro:Excluded(ILSA), "by the curated register (romance = false)")
+	T.ok(Ro:Excluded(8666) and Ro:Excluded(14305) and Ro:Excluded(14444), "the addon's own list")
+	T.ok(not Ro:Excluded(MARA), "an ordinary NPC is not")
+	for _, name in ipairs({ "Human Orphan", "Orcish Orphan", "Lil' Timmy", "LIL TIMMY", "Stormwind Urchin", "Orfanello umano",
+		"Piccola Mira", "Paperboy Kid" }) do
+		T.ok(Ro:ExcludedName(name), "by name: " .. name)
+	end
+	for _, name in ipairs({ "Mara", "Innkeeper Gryshka", "Boyle", "Kidd the Smith", "Childers", "Bambinelli", "" }) do
+		T.ok(not Ro:ExcludedName(name), "a whole word only: " .. name)
+	end
+	T.ok(not Ro:ExcludedName(nil), "no name: no word")
+	-- the name the client gave at the meeting counts, for an NPC no list names
+	Meet(ORPHAN, "Human Orphan")
+	T.ok(Ro:Excluded(ORPHAN), "the record's name excludes it")
+	T.eq(select(2, Ro:Gate(ORPHAN)), "excluded", "the gate is closed")
+	-- a pack adds words; none is taken away
+	Ro:Merge({ exclude = { names = { "Waif" } } })
+	T.ok(Ro:ExcludedName("Little Waif") and Ro:ExcludedName("Human Orphan"), "a pack's word, and the others stay")
+end)
+
+T.run("FX-1 #329: an excluded NPC gains no attraction, no vow, no stage, and is never the beloved", function()
+	Fresh()
+	Ro:Merge({ exclude = { npcIDs = { TIMMY } } })
+	-- the passive path (ADR 0037): gossip with a close friend grows attraction, never for an excluded NPC
+	local function Gossip(id, name, times)
+		for _ = 1, times do
+			Later(DAY)
+			Talk(id, name)
+			N:End("closed")
+		end
+	end
+	local mara = Meet(MARA, "Mara", "close", nil)
+	Gossip(MARA, "Mara", 3)
+	T.ok((mara.attraction or 0) > 0, "control: an ordinary NPC gains attraction by itself: " .. tostring(mara.attraction))
+	for _, x in ipairs({ { TIMMY, "Timmy" }, { ILSA, "Ilsa" }, { ORPHAN, "Human Orphan" } }) do
+		local rec = Meet(x[1], x[2], "close", nil)
+		Gossip(x[1], x[2], 3)
+		T.eq(rec.attraction, nil, x[2] .. ": no attraction")
+		T.eq(R:Romance(x[1], rec, "gossip", time(), 1, "close", {}), nil, x[2] .. ": R:Romance gives nothing")
+		-- the vow: even at the top of attraction with the label, never; RomanceVowed never makes them the beloved
+		rec.attraction = 95
+		T.eq(R:Derive(R:Axes(rec)), R.config.romance.vow.label, x[2] .. ": set up at the vow's label")
+		T.eq(R:Vow(x[1], rec), false, x[2] .. ": no vow")
+		T.ok(not (rec.noted and rec.noted.vow), x[2] .. ": nothing noted")
+		R:RomanceVowed(x[1], rec)
+		T.eq(Ro:Beloved(), nil, x[2] .. ": never the beloved")
+		T.eq(Ro:Advance(x[1], rec), "none", x[2] .. ": no stage")
+		T.eq(select(2, Ro:Gate(x[1])), "excluded", x[2] .. ": the gate")
+	end
+	T.eq(#Entries("relation_vow"), 0, "no vow in the journal")
+	-- control: the same vow for an ordinary NPC happens (no popup: ADR 0037 unchanged)
+	mara.attraction = 95
+	T.eq(R:Vow(MARA, mara), true, "control: an ordinary NPC makes the vow")
+	-- the saved data: whatever an older version wrote for an excluded NPC is cleared at load
+	NS.cdb.relationships = { version = 11, players = {}, beloved = TIMMY, npcs = {
+		[TIMMY] = { first = 1, last = 2, count = 3, name = "Timmy", attraction = 90, romance = { st = "vowed" } },
+		[ORPHAN] = { first = 1, last = 2, count = 3, name = "Human Orphan", attraction = 30, romance = { st = "courtship" } },
+		[MARA] = { first = 1, last = 2, count = 3, name = "Mara", attraction = 30, romance = { st = "courtship" } },
+	} }
+	R:Sanitize()
+	local d = R:Data()
+	T.ok(d.npcs[TIMMY].romance == nil and d.npcs[TIMMY].attraction == nil, "an excluded NPC by number: cleared")
+	T.ok(d.npcs[ORPHAN].romance == nil and d.npcs[ORPHAN].attraction == nil, "an excluded NPC by name: cleared")
+	T.eq(d.beloved, nil, "no excluded beloved")
+	T.ok(d.npcs[MARA].romance.st == "courtship" and d.npcs[MARA].attraction == 30, "an ordinary NPC keeps hers")
+end)
+
+T.run("FX-1 #329: with Active romance the vow waits for the popup even when another gate is closed", function()
+	Fresh()
+	NS.RomanceFrame = FakePopup
+	local rec = Meet(MARA, "Mara", "close", 95)
+	rec.romance = { st = "courtship", cd = time() + 3600 }   -- resting after a refusal: the gate is closed
+	T.eq(select(2, Ro:Gate(MARA)), "resting", "the gate is closed")
+	T.eq(R:Vow(MARA, rec), false, "the vow is not made by itself, skipping the declaration")
+	T.eq(Ro.Stage(rec), "courtship", "the stage stays")
+	NS.db.relations.romanceActive = false
+	T.eq(R:Vow(MARA, rec), true, "with Active romance off, ADR 0037 is unchanged")
+end)
+
+T.run("FX-1 #479: a role set by hand opens the dialogue, never the flirts", function()
+	Fresh()
+	Meet(TAVI, "Tavi", "friend", nil)
+	T.ok(I:SetTrait("npc", TAVI, "role", "merchant"), "the player says Tavi is a merchant")
+	local s = Open(TAVI, "Tavi")
+	T.ok(s and s.who.how == "user", "the dialogue opens on the player's word")
+	T.eq(#FlirtChoices(), 0, "no flirt on a role set by hand")
+	N:End("closed")
+	-- the game shows the role (an interaction this session): the flirts come
+	I.roles[TAVI] = "merchant"
+	Open(TAVI, "Tavi")
+	T.ok(#FlirtChoices() > 0, "a role the game showed: flirts")
+	N:End("closed")
+	I.roles[TAVI] = nil
+end)
+
+---------------------------------------------------------------------------
+-- FX-1 (#424, #480): a refusal is no interest; a cold date waits
+---------------------------------------------------------------------------
+T.run("FX-1 #424: a refused flirt at attraction 0 stays at no stage, and its record is let go", function()
+	Fresh()
+	local rec = Meet(MARA, "Mara", "acquaintance", nil)
+	Ro.config.affinity.base = -999
+	local who = { kind = "npc", npcID = MARA, name = "Mara", role = "innkeeper" }
+	T.eq(Ro:Answer(who, Ro.flirtByKey["romtest:glance"], NS:BuildContext()), "refuse", "refused")
+	T.eq(rec.romance and rec.romance.st, "none", "the stage stays none (was promoted to interest)")
+	T.eq(Ro:Text(MARA, rec), "", "the Relationships window shows no romance")
+	T.ok(rec.romance.cd and rec.romance.rf == 1, "the wait and the refusal are kept")
+	-- saved and loaded: the state none survives while its wait runs
+	R:Sanitize()
+	rec = Npc(MARA)
+	T.ok(rec.romance and rec.romance.st == "none" and rec.romance.cd, "saved with the stage none")
+	-- a cold answer: none too
+	Later(Ro.config.refuse.hours * 3600)
+	Ro.config.affinity.base = 0
+	Ro.config.affinity.base = Ro.config.affinity.cold + 1 - Ro:Score(MARA, rec, Ro.flirtByKey["romtest:glance"], NS:BuildContext())
+	T.eq(Ro:Answer(who, Ro.flirtByKey["romtest:glance"], NS:BuildContext()), "cold", "cold")
+	T.eq(Ro.Stage(rec), "none", "still none")
+	-- days later, with no flirt: nothing to remember, the table goes
+	Later(Ro.config.refuse.restDays * DAY)
+	Ro:Advance(MARA, rec)
+	T.eq(rec.romance, nil, "compacted at the next meeting")
+	-- a welcome above the threshold still makes interest
+	Ro.config.affinity.base = 999
+	rec.attraction = 10
+	T.eq(Ro:Answer(who, Ro.flirtByKey["romtest:glance"], NS:BuildContext()), "welcome", "welcomed")
+	T.eq(Ro.Stage(rec), "interest", "interest by attraction")
+end)
+
+T.run("FX-1 #424 #353: version 11 data move to 12", function()
+	Fresh()
+	local now = time()
+	NS.cdb.relationships = { version = 11, players = {}, npcs = {
+		[1] = { first = 1, last = 2, count = 1, attraction = 0, romance = { st = "interest", t = now - 60, cd = now + 3600 } },
+		[2] = { first = 1, last = 2, count = 1, attraction = 0, romance = { st = "interest", t = now - 30 * DAY } },
+		[3] = { first = 1, last = 2, count = 1, attraction = 12, romance = { st = "interest", t = now - 60 } },
+		[4] = { first = 1, last = 2, count = 1, romance = { st = "samesex", ss = 2, t = now - 60, cd = now + 3600 } },
+	} }
+	R:Sanitize()
+	local d = R:Data()
+	T.eq(d.version, 12, "version 12")
+	T.ok(d.npcs[1].romance.st == "none" and d.npcs[1].romance.cd, "a promoted refusal: back to none, its wait kept")
+	T.eq(d.npcs[2].romance, nil, "a promoted refusal long over: let go")
+	T.eq(d.npcs[3].romance.st, "interest", "a real interest (attraction over the threshold) stays")
+	local ss = d.npcs[4].romance
+	T.ok(ss.st == "samesex" and ss.ss == 2 and ss.ssc and ss.sst and ss.cd == nil and ss.t == nil,
+		"a same-sex record: its wait moves to sst/ssc")
+	-- a second load changes nothing (ADR 0006)
+	local before = Config.DeepCopy(d.npcs)
+	R:Sanitize()
+	T.ok(Config.DeepCopy(R:Data().npcs)[1].romance.cd == before[1].romance.cd, "a second load: the same")
+end)
+
+T.run("FX-1 #480: a cold date waits before it can be asked again", function()
+	Fresh()
+	NS.RomanceFrame = FakePopup
+	local rec = Meet(MARA, "Mara", "friend", 40)
+	rec.romance = { st = "declared" }
+	R:Data().beloved = MARA
+	T.eq(Ro.config.moment.dateColdHours, 20, "the wait of a cold date in the data")
+	Aim(MARA, Ro.config.affinity.cold + 1)
+	T.eq(Ro:Decide(MARA, "date", NS:BuildContext(), "walk"), "cold", "a cold date")
+	T.eq(Ro:DueMoment(MARA, rec), nil, "no date due right after")
+	T.eq(Ro:Decide(MARA, "date", NS:BuildContext(), "walk"), nil, "the die cannot be thrown again")
+	Later(Ro.config.moment.dateColdHours * 3600)
+	T.eq(Ro:DueMoment(MARA, rec), "date", "after the wait, a date again")
 end)
 
 T.run("romance R1: no error intercepted", function()

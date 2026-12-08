@@ -33,10 +33,10 @@ Il romanticismo attivo compare solo quando valgono **tutte** queste condizioni, 
 | Romanticismo attivo acceso | `relations.romanceActive` (nuovo, **acceso** di base) |
 | L'anima non evita l'argomento *romance* | tratto `avoid` di `Personality`, valore `romance` |
 | L'NPC è idoneo | `R:RomanceEligible(npcID)`: sesso opposto, umanoide (ADR 0037); per le sole risposte di corteggiamento anche `R:SameSexFlirtEligible(npcID)`, un umanoide dello stesso sesso che declina sempre (punto 25) |
-| L'NPC non è escluso | `romance.exclude` (npcID) in `Data/Romance.lua`; `romance = false` in `Data/NPCs.lua` |
+| L'NPC non è escluso | `Romance:Excluded`: `romance.exclude.npcIDs` o una parola del nome in `romance.exclude.names` (`Data/Romance.lua`), oppure `romance = false` in `Data/NPCs.lua`; vale su ogni percorso, anche l'attrazione passiva e il voto (FX-1, punto 26) |
 | Conoscente o più, nessun rancore | `romance.flirt.minLevel`; `rec.foe` (ADR 0041) |
 | Un momento tranquillo | fuori combattimento, vivi, nessuna schermata invasiva, non un dialogo `/au talk test` |
-| L'NPC non sta prendendo le distanze | `rec.romance.cd` (dopo i rifiuti) e la pausa dopo una rottura |
+| L'NPC non sta prendendo le distanze | `rec.romance.cd` (dopo i rifiuti) e la pausa dopo una rottura; per un'unità del sesso del personaggio, il suo `rec.romance.ssc` (punto 25) |
 
 `R.session.kin` riceve una lettura all'inizio di un dialogo ambientale aperto dal bersaglio (R1): `R.Kin("target")`
 quando l'npcID del bersaglio è l'NPC del dialogo.
@@ -51,7 +51,7 @@ predefinito proposto.
 romance = {
 	-- ADR 0037 (invariato): minLevel, gain, decay, cap, humanoid, vow = { attraction = 80, label = "lover", variants = 3 }
 	active = { default = true },
-	exclude = { npcIDs = { --[[ R3: bambini e chiunque non vada mai corteggiato ]] } },
+	exclude = { npcIDs = { --[[ R3: bambini e chiunque non vada mai corteggiato ]] }, names = { --[[ FX-1: "orphan", "orfano"... ]] } },
 	stages = {                                 -- in ordine; la fase si salva, queste sono le soglie per raggiungerla
 		{ id = "interest", attraction = 5 },
 		{ id = "courtship", attraction = 25, band = "friend" },
@@ -82,7 +82,7 @@ romance = {
 		momentum = { step = 2, max = 6 },
 	},
 	refuse = { hours = 20, streak = 3, restDays = 5 },
-	moment = { coldDays = 3, refuseDays = 7, dateHours = 20 },
+	moment = { coldDays = 3, refuseDays = 7, dateHours = 20, dateColdHours = 20 },
 	jealousy = { from = "vowed", farChance = 0.35, days = 7 },
 	breakup = { attraction = 15, affection = 5, restDays = 30, confirmSeconds = 30 },
 	tone = { default = 1, mix = { [1] = 0.6, [2] = 0.4, [3] = 0.4 }, night = { from = 21, to = 5 } },
@@ -187,7 +187,9 @@ Esiti:
 
 ## 6. Fasi e momenti
 
-Salvata in `rec.romance.st`: `none` (nessuna tabella), `interest`, `courtship`, `declared`, `vowed`, `ended`, `past`.
+Salvata in `rec.romance.st`: `none`, `interest`, `courtship`, `declared`, `vowed`, `ended`, `past` (e `samesex`, punto
+25). `none` si tiene solo finché qualcosa corre o conta (un'attesa, una serie di rifiuti); quando non resta nulla la
+tabella sparisce (FX-1, #424: un corteggiamento rifiutato o freddo non è *interesse*).
 
 - Dopo ogni cambio di attrazione (`RecordNPC`, una risposta, un appuntamento) `Romance:Advance(npcID)` porta `none` a
   `interest` e `interest` a `courtship` quando valgono le loro soglie. Non fa mai scendere una fase.
@@ -200,7 +202,7 @@ Salvata in `rec.romance.st`: `none` (nessuna tabella), `interest`, `courtship`, 
 | Momento | Maturo | Scelte nel popup | Accoglie | Freddo | Rifiuta |
 |---|---|---|---|---|---|
 | dichiarazione | corteggiamento, attrazione 50, Amico+, nessun amato | *Apri il tuo cuore* / *Non ancora* | `declared`, amato, `romance_declared`, `relation_declared` (permanente) | `mo.declaration = adesso + coldDays` | `mo.declaration = adesso + refuseDays`, `romance_refused` |
-| appuntamento | dal corteggiamento, una volta ogni `dateHours` | 2-3 proposte secondo situazione e livello, ognuna con la sua etichetta di livello / *Non stasera* | `romance_date`, cancella la gelosia, `relation_date` la prima volta | nulla | `romance_refused`, `mo.date = adesso + dateHours` |
+| appuntamento | dal corteggiamento, una volta ogni `dateHours` | 2-3 proposte secondo situazione e livello, ognuna con la sua etichetta di livello / *Non stasera* | `romance_date`, cancella la gelosia, `relation_date` la prima volta | `mo.date = adesso + dateColdHours` (FX-1, #480) | `romance_refused`, `mo.date = adesso + dateHours` |
 | voto | l'amato, attrazione 80, etichetta *amato* | *Fai il voto* / *Non ancora* | `vowed`, il voto dell'ADR 0037 (ricordo, battuta) | — (il voto non ha punteggio: l'amato accetta sempre) | — |
 
 La dichiarazione e l'appuntamento hanno il punteggio di una risposta, con la parte `stage` del momento a 0 (un momento
@@ -425,6 +427,12 @@ relationships.beloved = 12345   -- un npcID, o nil
 vicino, contatori piccoli), e `beloved` solo se quell'NPC esiste in fase `declared` o `vowed`. Migrazione 9 → 10 come
 nell'ADR (punto 10). Impostazioni dell'account: `relations.romanceActive = true`, `relations.romanceTone = 1`, `relations.romanceAdult = false`.
 
+`relationships.version` 11 → **12** (FX-1, punto 26): la fase `none` si può salvare (con le sue attese), e un'unità del
+sesso del personaggio ha `sst` (il suo ultimo corteggiamento) e `ssc` (la sua attesa), separati dai `t` e `cd` del record.
+Migrazione 11 → 12: un `interest` sotto l'attrazione di `interest` torna a `none` (e sparisce se non corre nulla), e un
+record `samesex` sposta i suoi `t` e `cd` in `sst` e `ssc`. Un addon più vecchio vede la versione 12 in sola lettura
+(ADR 0006).
+
 ## 14. Nuovi pezzi del motore
 
 - **Condizioni** (`Engine/RuleEngine.lua`, condizioni di relazione per il validatore): `romanceStage`, `romanceTier`,
@@ -460,6 +468,17 @@ Ogni testo è cortese o pudico (il livello 2 sfuma al nero), mai pubblico, mai s
 Le regole romantiche non possono usare la voce `character` (errore del validatore); il narratore non propone mai la
 chat per un evento romantico; il popup e il dialogo tengono il distintivo *dialogo ambientale dell'addon*; i ricordi del
 diario contengono identificatori, mai un nome; non si invia nulla, nel gioco non cambia nulla.
+
+FX-1 (#330) lo rende vero qualunque cosa scriva un pacchetto:
+
+- **Il Chat Gateway** (`Gateway:PrivateReason`, la guardia di ogni via verso la chat: Propose, il percorso in combattimento,
+  Reroll, SendPending, CopyToChat, Send) restituisce `"romance"` per una frase il cui evento è in `Romance.EVENTS`, la
+  cui regola elenca un tale evento, chiede una condizione `romance*` o viene da un pacchetto 18+, o che è stata scelta in
+  un contesto romantico (`romanceInner`, `romanceScene`). Qualunque voce: una frase romantica del narratore è privata
+  come una interiore.
+- **Il validatore** dà a ogni evento romantico una sola voce (`Romance.EVENT_VOICE`, errore `romanceVoice`): le risposte
+  dell'NPC, l'apertura gelosa e i rifiuti dello stesso sesso `npc`; le scene del popup `narrator` (lette solo lì); il
+  pensiero dopo un corteggiamento `inner`.
 
 ## 17. Test (per step)
 
@@ -614,7 +633,8 @@ costruiva:
   momento.
 - **La risposta.** `Romance:Answer` → `Romance:AnswerSameSex`: sempre *rifiuto*; nessun punteggio, nessuna attrazione
   (neppure il −1 di un rifiuto comune), nessuna fase, nessuno slancio, nessuna gelosia. `rec.romance.st = "samesex"`
-  (una fase salvata, indice 0 come *none*), `rec.romance.ss` i tentativi, `t` e `cd` (`refuse.hours`). Il primo rifiuto
+  (una fase salvata, indice 0 come *none*), `rec.romance.ss` i tentativi, `sst` e `ssc` (`refuse.hours`; FX-1, #353: mai
+  i `t` e `cd` del record, che appartengono al romance con il sesso opposto dello stesso npcID). Il primo rifiuto
   scrive `relation_refused` una volta; il pensiero interiore segue come per ogni rifiuto.
 - **Insistere.** Da `romance.samesex.insist` (3) tentativi: l'evento `npcd_romance_samesex_insist` (che ripiega su
   `npcd_romance_samesex`) e `Romance:Cool`: la riga `romance_insist` (fiducia −2, per temperamento), annullata se
@@ -627,8 +647,38 @@ costruiva:
   `Troll`, `Tauren`; pesi 1 e 0,6), i Reietti (`Scourge`) con ragioni loro e mai figli; le frasi più ferme per sesso
   (ogni livello, da amico in su, da conoscente in giù). Parole del mondo, nessuna etichetta moderna, mai un rimprovero
   (il test controlla le parole dei figli e le etichette nelle due lingue).
-- **Dati salvati.** `relationships.version` 11; `R.CleanRomance` tiene `samesex` e `ss`.
+- **Dati salvati.** `relationships.version` 11 (12 da FX-1); `R.CleanRomance` tiene `samesex`, `ss`, `sst` e `ssc`.
+- **Lo stesso npcID, due sessi** (FX-1, #353). Il record è per npcID e il sesso si legge per unità: un NPC generico (una
+  guardia) può essere un uomo e una donna. A un'unità del sesso del personaggio si offrono sempre la prima fase e il
+  livello 1, legge il suo ultimo corteggiamento e la sua attesa (`sst`, `ssc`) e non scrive mai `t`, `cd` o lo slancio
+  del record: la persona amata con lo stesso npcID tiene la sua fase e il suo cancello.
 - **Interfaccia.** Niente di nuovo da disegnare: lo stesso pulsante con il cuore; `Romance:Text` non mostra nulla per
   `samesex`; `/au romance why` dice `rom_why_samesex`; il suggerimento dell'impostazione *Romanticismo attivo* dice che
   un NPC dello stesso sesso declina sempre.
 - **Test.** `Tests/TestRomanceSameSex.lua`. **Non verificato nel client:** `docs/G1_checklist.md`, sezione SS.
+
+## 26. Che cosa ha fissato FX-1 (2026-12-08, #329, #330, #353, #424, #479, #480)
+
+- **Privacy (#330).** Punto 16: il Chat Gateway riconosce da solo il romance (evento, regola, condizione, pacchetto 18+,
+  contesto), e il validatore dà a ogni evento romantico una sola voce. Un test dimostra che nessuna frase romantica di
+  nessun pacchetto, in nessuna voce, modalità o via, arriva in chat (`Tests/TestRomance.lua`, "FX-1 #330").
+- **La barriera degli esclusi (#329, #479).** `Romance:Excluded(npcID, name)` ha tre criteri, ne basta uno: gli npcID di
+  `romance.exclude.npcIDs`; `romance = false` nel registro curato; una parola intera del nome dell'NPC in
+  `romance.exclude.names` (nomi del client in inglese e in italiano: *orphan*, *child*, *boy*, *girl*, *lil*, *orfano*,
+  *bambina*...). Vale su ogni percorso: il cancello, `Advance`, l'attrazione passiva di `R:Romance`, `R:Vow`,
+  `R:RomanceVowed` e `R.SanitizeRomance`, che cancella il romance e l'attrazione che una versione più vecchia ha dato a un
+  NPC escluso (e il posto della persona amata).
+- **Un ruolo dato a mano (#479).** `/au talk role` apre il dialogo ambientale, ma da solo non offre corteggiamenti: servono
+  un ruolo mostrato dal gioco (il registro curato, o un'interazione in questa sessione; `Romance:RoleFromGame`).
+- **Il voto trattenuto (#329).** Con *Romance attivo* acceso e il popup disponibile, il voto dell'ADR 0037 non accade mai da
+  solo, qualunque altro cancello sia chiuso (`R:RomanceHoldsVow` chiede l'asse e l'impostazione, non tutto il cancello):
+  si offre solo alla persona amata, dopo una dichiarazione.
+- **La fase `none` (#424).** Punto 6: un corteggiamento rifiutato o freddo lascia la fase `none`, tenuta finché corrono le
+  sue attese; l'ultimo corteggiamento e la sua serie (`rf`, `mm`) decadono dopo `refuse.restDays` senza corteggiamenti, e
+  la tabella sparisce.
+- **Un appuntamento freddo aspetta (#480).** `moment.dateColdHours` (20): prima non c'è un nuovo appuntamento, quindi il
+  dado non si ritira fino al benvenuto.
+- **Stesso npcID, due sessi (#353).** Punto 25.
+- **Domande aperte per il proprietario.** Quali NPC escludere per numero (i tre id non sono verificati nel client; altri
+  bambini richiedono id letti in gioco con `/au who`); se le parole di `romance.exclude.names` vanno bene per la lingua
+  del client; se un ruolo dato a mano debba mai permettere i corteggiamenti.

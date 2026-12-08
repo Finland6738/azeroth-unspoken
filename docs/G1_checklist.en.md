@@ -803,6 +803,32 @@ capital) and a Forsaken one.
   quiet). **Expect:** a firmer answer (*we have spoken of this*), never cruel; trust drops by about 2; the NPC stays at
   least an Acquaintance; no grudge, no level-down notice.
 
+## FX1: privacy and romance (step FX-1: issues #329, #330, #353, #424, #479, #480)
+
+Built and tested outside the game only. Attraction axis and *Active romance* on.
+
+- **FX1.1 · No romance in chat (#330).** Mode `/au mode auto` with its consent, inside an instance (where a `/say`
+  leaves by itself), then a flirt with an NPC. **Expect:** the NPC's reply, the popup's scene and the thought after it
+  appear only in the dialogue window, the popup and the narrator; no proposal, nothing in chat. Repeat with
+  `/au mode confirm`. **Report:** any romance line in the proposal bar or in chat.
+- **FX1.2 · Children (#329, #479).** Talk to Lil Timmy in Stormwind and to a Children's Week orphan (if there is one).
+  **Report:** the npcID `/au who` gives (it decides the list by number: 8666, 14305, 14444 are not verified) and the
+  exact name the client shows, in English and Italian. **Expect:** no heart answer, no attraction in the NPC detail,
+  never a vow. Report any other child you meet with npcID and name.
+- **FX1.3 · A role set by hand (#479).** With a humanoid NPC of the other sex the addon cannot classify, use
+  `/au talk role merchant` and open the dialogue. **Expect:** the dialogue opens, with no heart answers.
+- **FX1.4 · The vow held (#329).** With the popup at hand, an NPC at attraction 80 with the label *beloved* but no
+  declaration (or resting after a refusal). **Expect:** the vow does not happen by itself; it comes only as a popup
+  moment, to the beloved, after the declaration.
+- **FX1.5 · A refusal is no interest (#424).** A refused or cold flirt with an NPC you barely know. **Expect:** the NPC
+  detail does not show *Interest*.
+- **FX1.6 · A cold date waits (#480).** With the beloved, a date that goes *cold*. **Expect:** `/au romance` does not
+  open a date again at once; it can after about 20 hours.
+- **FX1.7 · Same npcID, both sexes (#353).** You need a generic guard (or another unnamed NPC) that exists as a man and
+  a woman with the same npcID: **report** whether this happens (`/au who` on both). If so: with the beloved of that
+  npcID, flirt with the other unit (of your sex). **Expect:** only the first heart answer, refused; the beloved stays
+  the beloved and her gate stays open (no 20-hour rest with her).
+
 ## Summary form (copy and fill in)
 
 ```

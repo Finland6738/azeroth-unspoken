@@ -192,8 +192,8 @@ T.run("same sex: the data, the events and the version", function()
 	for _ in pairs(row.gain) do axes = axes + 1 end
 	T.eq(axes, 1, "romance_insist touches trust only (never attraction)")
 	T.ok(Ro.EVENTS.npcd_romance_samesex and Ro.EVENTS.npcd_romance_samesex_insist, "two romance events (they carry romanceTier)")
-	T.eq(R.VERSION, 11, "relationships version 11 (ADR 0062: the stage samesex and ss)")
-	T.eq(Config.characterDefaults.relationships.version, 11, "the defaults follow")
+	T.eq(R.VERSION, 12, "relationships version 12 (ADR 0062 made it 11: the stage samesex and ss; FX-1 12)")
+	T.eq(Config.characterDefaults.relationships.version, 12, "the defaults follow")
 	T.ok(Ro.STAGES_SAVED.samesex and Ro.STAGE_INDEX.samesex == 0, "the stage samesex is saved and counts as none")
 	T.ok(Engine.CONDITION_VALUES.romanceStage.samesex, "and is a value of the condition romanceStage")
 end)
@@ -270,7 +270,8 @@ T.run("same sex: the flirt appears, early and courteous, and is always refused",
 	T.eq(rec.attraction, 60, "attraction unchanged (not even the -1 of an ordinary refusal)")
 	T.eq(rec.romance.st, "samesex", "the stage samesex")
 	T.eq(rec.romance.ss, 1, "one attempt")
-	T.ok(Near(rec.romance.cd - time(), 20 * 3600), "20 hours of quiet")
+	T.ok(Near(rec.romance.ssc - time(), 20 * 3600), "20 hours of quiet (#353: its own wait, ssc)")
+	T.eq(rec.romance.cd, nil, "#353: the shared wait of the record untouched")
 	T.eq(select(2, Ro:Gate(BRAN, { sameSex = true })), "resting", "no flirt meanwhile")
 	T.eq(Ro:Beloved(), nil, "no beloved")
 	T.eq(#Entries("relation_refused"), 1, "the journal keeps a refusal, once")
@@ -383,7 +384,7 @@ T.run("same sex: insisting never brings the NPC below Acquaintance unless the da
 	T.eq(Ro.session.last.cooled, false, "not cooled")
 	-- with no floor in the data the loss goes through
 	Ro.config.samesex.floor = false
-	rec.romance.cd = nil
+	rec.romance.ssc = nil
 	Ro:Answer(who, glance, NS:BuildContext())
 	T.ok(rec.trust < trust, "floor = false: the trust goes down")
 	T.ok(Band(rec) ~= "acquaintance", "and the level with it")
@@ -406,17 +407,60 @@ T.run("same sex: the saved data keep the stage and the attempts", function()
 	} }
 	R:Sanitize()
 	local d = R:Data()
-	T.eq(d.version, 11, "version 10 moves to 11, nothing to migrate")
+	T.eq(d.version, 12, "version 10 moves to 12")
 	T.eq(d.npcs[1].romance.st, "samesex", "the stage kept")
 	T.eq(d.npcs[1].romance.ss, 4, "the attempts kept")
-	T.ok(d.npcs[1].romance.cd ~= nil, "the quiet kept")
+	T.ok(d.npcs[1].romance.ssc ~= nil and d.npcs[1].romance.cd == nil, "the quiet kept, moved to ssc (version 12, #353)")
+	T.ok(d.npcs[1].romance.sst == 1 and d.npcs[1].romance.t == nil, "the last flirt moved to sst")
 	T.eq(d.npcs[2].romance.ss, Ro.COUNTER_MAX, "the attempts within bounds")
 	T.eq(d.beloved, nil, "never a beloved")
 	-- data of a newer version stay read-only (ADR 0006)
-	NS.cdb.relationships = { version = 12, players = {}, npcs = {} }
+	NS.cdb.relationships = { version = 13, players = {}, npcs = {} }
 	R:Sanitize()
-	T.ok(R.readOnly, "version 12: read-only")
+	T.ok(R.readOnly, "version 13: read-only")
 	R.readOnly = false
+end)
+
+T.run("FX-1 #353: a same-sex unit of the beloved's npcID never touches the beloved's record", function()
+	Fresh()
+	-- flirts of later stages and of tier 2, which a same-sex unit must never be offered
+	NS:RegisterDialogues({ pack = "ss353", flirts = {
+		{ id = "late", kind = "compliment", stage = { "declared", "vowed" }, tier = 1,
+			label = { en = "Say you missed them.", it = "Dille che ti è mancata." } },
+		{ id = "warm", kind = "invite", stage = { "none", "vowed" }, tier = 2,
+			label = { en = "Ask them to stay a while longer.", it = "Chiedile di restare ancora un po'." } },
+	} })
+	-- the beloved: a woman with Bran's npcID (a generic NPC can be both), declared, at an inn at night, tone Intimate
+	local rec = Meet(BRAN, "Bran", "close", 60, { sex = FEMALE })
+	local t0 = time() - 7 * 3600
+	rec.romance = { st = "declared", t = t0 }
+	R:Data().beloved = BRAN
+	NS.db.relations.romanceTone = 2
+	P.resting, P.hour = true, 23
+	T.eq(Ro:TierCap(rec, NS:BuildContext()), 2, "the record allows tier 2 with the beloved")
+	-- a man with the same npcID
+	Open(BRAN, "Bran", { sex = MALE })
+	local flirts = FlirtChoices()
+	T.eq(#flirts, 1, "one flirt (the first stage's maxEarly)")
+	T.eq(flirts[1] and flirts[1].flirt, "sstest:glance", "the first stage, tier 1: never 'late' nor 'warm'")
+	T.ok(N:Choose(flirts[1].index), "chosen")
+	T.eq(N.session.line.text, "Il mio cuore guarda altrove.", "a same-sex refusal")
+	N:End("closed")
+	local r = rec.romance
+	T.eq(r.st, "declared", "the beloved's stage unchanged")
+	T.eq(r.cd, nil, "no wait on the beloved's record")
+	T.eq(r.t, t0, "the beloved's last flirt unchanged")
+	T.ok(r.ssc and r.ssc > time() and r.sst and r.sst > t0, "the same-sex wait kept apart (sst, ssc)")
+	T.eq(r.ss, 1, "the attempts counted")
+	T.eq(Ro:Beloved(), BRAN, "still the beloved")
+	-- the man is resting; the woman is not
+	T.eq(select(2, Ro:Gate(BRAN, { sameSex = true })), "resting", "the same-sex unit waits")
+	Talk(BRAN, "Bran", { sex = FEMALE })
+	N:End("closed")
+	T.ok(Ro:Gate(BRAN), "the beloved's own gate stays open")
+	NS.db.relations.romanceTone = 1
+	P.resting, P.hour = false, 14
+	Ro:DropFlirts("ss353")
 end)
 
 T.run("same sex: /au romance why says so; no flirt with a player", function()

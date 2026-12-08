@@ -135,7 +135,7 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 local R = NS:RegisterModule("relations")
 NS.Relationships = R
 
-R.VERSION = 11                 -- forma dei dati in AzerothUnspokenCharacterDB.relationships (2: user/seen, #107; 3: met, race, #214; 4: promises, marks, oathT, #216; 5: favour, favourT, favourN, quests, nick, #217; 6: towns, town, heard, rival, #218; 7: foe, home, town betray/host/foe, #213; 8: pets, letterT, mourned, letter, #220; 9: seen.guid of players, #112; 10: romance, beloved, ADR 0061; 11: romance stage samesex and its attempts ss, ADR 0062)
+R.VERSION = 12                 -- forma dei dati in AzerothUnspokenCharacterDB.relationships (2: user/seen, #107; 3: met, race, #214; 4: promises, marks, oathT, #216; 5: favour, favourT, favourN, quests, nick, #217; 6: towns, town, heard, rival, #218; 7: foe, home, town betray/host/foe, #213; 8: pets, letterT, mourned, letter, #220; 9: seen.guid of players, #112; 10: romance, beloved, ADR 0061; 11: romance stage samesex and its attempts ss, ADR 0062; 12: romance stage none kept while a wait runs, #424, the same-sex wait sst/ssc, #353, FX-1)
 R.MAX_NPCS = 1000
 R.COMPACT_NPCS = 900           -- dopo una compattazione se ne tengono 900
 R.MAX_PLAYERS = 300
@@ -1395,6 +1395,8 @@ function R:Sanitize()
 		NS.Diagnostics:Error("relations", ("relationships.version %d > %d: sola lettura"):format(v, self.VERSION))
 		return 0
 	end
+	-- version 12 (FX-1): the stage `none` of `romance` is kept while a wait runs (#424), and a same-sex unit has its own
+	-- wait, `sst` and `ssc` (#353); R.SanitizeRomance moves older data (Migrate12 in Systems/Romance.lua).
 	-- version 11 (ADR 0062): the stage `samesex` and its counter `ss` of `romance` are new; nothing older has them.
 	-- version 10 (ADR 0061): `romance` and `beloved` start absent; R.SanitizeRomance (Systems/Romance.lua) turns a vow of
 	-- an older version into the stage `vowed` (one beloved, the others `past`).
@@ -2061,6 +2063,8 @@ function R:Romance(npcID, rec, source, now, temper, before, gained)
 	if not (IsNumber(base) and base > 0) or not self:AttractionOn() then return nil end
 	for _, x in pairs(gained or EMPTY) do if x < 0 then return nil end end
 	if not BandAtLeast(self, before, rm.minLevel) or not self:RomanceEligible(npcID) then return nil end
+	-- #329: an NPC excluded from romance (a child) never gains attraction, by the passive path either
+	if self.RomanceExcluded and self:RomanceExcluded(npcID, rec) then return nil end
 	local got = self:Increment(rec, "romance", now, temper,
 		{ gain = { attraction = base }, decay = rm.decay, cap = { attraction = rm.cap } })
 	local delta = got and got.attraction
@@ -2080,6 +2084,8 @@ function R:Vow(npcID, rec, popup)
 	local v = self.config.romance.vow
 	if (rec.noted and rec.noted.vow) or AxisValue(rec, "attraction") < v.attraction
 		or DerivedOf(self, rec) ~= v.label then return false end
+	-- #329: never a vow to an NPC excluded from romance, whatever its attraction
+	if self.RomanceExcluded and self:RomanceExcluded(npcID, rec) then return false end
 	if not popup and self.RomanceHoldsVow and self:RomanceHoldsVow(npcID) then return false end
 	rec.noted = rec.noted or {}
 	rec.noted.vow = true
