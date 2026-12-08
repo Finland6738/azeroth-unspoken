@@ -795,7 +795,7 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 
 | Passo | Che cosa | Pull request | Stato |
 |---|---|---|---|
-| UI-AC0 | ADR 0064, le sezioni da 4 a 11 di questa specifica e del suo gemello inglese, la sezione "UI-AC" della ROADMAP. Solo documenti | questa | fatto (solo documenti; nulla da verificare in gioco) |
+| UI-AC0 | ADR 0064, le sezioni da 4 a 11 di questa specifica e del suo gemello inglese (la sezione "UI-AC" della ROADMAP la scrive la sessione madre da questa pull request). Solo documenti | questa | fatto (solo documenti; nulla da verificare in gioco) |
 | UI-AC1 | Tema: il tema Accord e i valori di Accord, `outline` e i ruoli M3 nei tre temi, le voci in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (pavimento di 12 punti), i media della sezione 9.2 (non l'atlante), la visione dei colori (`ui.vision`, `Theme.vision`, i segni, lo strumento di controllo), il cambio senza `/reload`; test di parità dei token, contrasto e palette della visione | | |
 | UI-AC2 | Widget sul kit di Accord (sezione 9.1) e l'atlante `symbols.tga` con il suo strumento, la licenza e i crediti, `docs/specs/ui-icons.md`; ogni vista esistente si apre ancora; test offline aggiornati | | |
 | UI-AC3 | Guscio: `AzerothUnspokenWindow`, la barra di navigazione e la riga delle schede, le destinazioni della sezione 7.4, pagine delle Impostazioni a tutta larghezza, il pannello del client in una colonna, comandi e tasti della sezione 7.6, le posizioni spostate | | |

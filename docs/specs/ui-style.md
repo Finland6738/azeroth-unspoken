@@ -790,7 +790,7 @@ changes (issue #532, rules).
 
 | Step | What | Pull request | Status |
 |---|---|---|---|
-| UI-AC0 | ADR 0064, sections 4 to 11 of this spec and its Italian twin, the ROADMAP section "UI-AC". Docs only | this one | done (docs only; nothing to verify in game) |
+| UI-AC0 | ADR 0064, sections 4 to 11 of this spec and its Italian twin (the ROADMAP section "UI-AC" is written by the parent session from this pull request). Docs only | this one | done (docs only; nothing to verify in game) |
 | UI-AC1 | Theme: the Accord theme and Accord's values, `outline` and the M3 roles in the three themes, the voices in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (12-point floor), the media of section 9.2 (not the atlas), colour vision (`ui.vision`, `Theme.vision`, cues, the check tool), switching without `/reload`; tests of token parity, contrast and the vision palettes | | |
 | UI-AC2 | Widgets on Accord's kit (section 9.1) and the `symbols.tga` atlas with its tool, licence and credits, `docs/specs/ui-icons.md`; every existing view still opens; offline tests updated | | |
 | UI-AC3 | Shell: `AzerothUnspokenWindow`, the rail and the tab row, the destinations of section 7.4, full-width Settings pages, the client's canvas in one column, commands and key bindings of section 7.6, positions moved | | |
