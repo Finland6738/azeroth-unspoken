@@ -3,6 +3,9 @@
 - Status: Accepted (offline tests only; nothing of it has run in the game client)
 - Date: 2026-12-02 (the owner's decisions of the same day; amends [ADR 0037](0037-romance-with-npcs-opposite-sex-and-the-vow.md)
   and [ADR 0061](0061-active-romance-flirt-answers-an-affinity-table-one-beloved-and-three-tone-tiers.md))
+- Amended by step FX-1 (2026-12-08, #353): the record is per npcID while the sex is read per unit, so a same-sex refusal
+  keeps its own last flirt and wait (`sst`, `ssc`) and never writes the record's `t` and `cd`; a same-sex unit is
+  always offered the first stage and tier 1, whatever the record holds. `relationships.version` 12.
 
 ## Context
 

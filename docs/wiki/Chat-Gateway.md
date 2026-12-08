@@ -8,7 +8,7 @@ By default every line stays in the private [[narrator box|The-Narrator]]. If you
 
 Only two [[voices|The-Narrator]] can ever become chat: the **character** voice (as spoken words) and the **narrator** voice (as an emote). The inner voice and NPC voices never go to chat. Neither do [[NPC ambient dialogues|NPC-Dialogues]] and [[personal stories|Story-Arcs]].
 
-Some lines are private whatever their voice, in every mode (also in automatic mode, and when you press "Another" or "To chat"): the narrator's **monologues**, and **literary forms** (verses, songs, inscriptions, tales: lines tagged `lore` or `genre_*`, or in the literary category). They appear in the narrator box and nowhere else, with one exception you start yourself: the **Share** button of the [[Bard|Literary-Forms#the-bard]], which sings a song, verse or tale in chat line by line when you click it.
+Some lines are private whatever their voice, in every mode (also in automatic mode, and when you press "Another" or "To chat"): the narrator's **monologues**, **literary forms** (verses, songs, inscriptions, tales: lines tagged `lore` or `genre_*`, or in the literary category), and every line of **romance** (an NPC's reply to a romantic answer, a scene of the romance window, a private thought after it, any line of the 18+ pack), whatever voice a phrase pack gives it. They appear in the narrator box and nowhere else, with one exception you start yourself: the **Share** button of the [[Bard|Literary-Forms#the-bard]], which sings a song, verse or tale in chat line by line when you click it.
 
 ### Sharing a Bard piece
 

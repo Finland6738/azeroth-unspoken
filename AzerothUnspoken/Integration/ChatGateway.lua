@@ -53,16 +53,50 @@ Gateway.CHANNELS = NS.Config.CHAT_CHANNELS
 -- voci che possono diventare testo in chat; "inner" e "npc" restano private
 local PUBLIC_VOICE = { narrator = true, character = true }
 
+---#330 (ADR 0061, point 11): is this a line of romance? Romance is narration only and never reaches chat, whatever voice
+---a pack gives it. A line is romance when its event is one of `Romance.EVENTS`, when any event of its rule is, when its
+---rule asks a romance condition (`romanceTier`, `romanceStage`, `romanceOutcome`... every condition named `romance*`),
+---when its rule comes from an 18+ pack (`romance18`), or when it was born in a romance context (`romanceInner`,
+---`romanceScene`). Without the Romance module only the condition and the context are read.
+---@param rec table
+---@param rule? table the view of the rule (Engine.byId)
+---@param ctx? table the context the line was picked in
+---@return boolean
+local function IsRomance(rec, rule, ctx)
+	local Ro = NS.Romance
+	local events = Ro and Ro.EVENTS
+	if events and type(rec.event) == "string" and events[rec.event] then return true end
+	if rule then
+		if events and type(rule.events) == "table" then
+			for _, ev in ipairs(rule.events) do if events[ev] then return true end end
+		end
+		if type(rule.when) == "table" then
+			for k in pairs(rule.when) do
+				if type(k) == "string" and k:find("^romance") then return true end
+			end
+		end
+		local pk = rule.pack and NS.Engine.packs and NS.Engine.packs[rule.pack]
+		if type(pk) == "table" and pk.romance18 == true then return true end
+	end
+	for _, c in pairs({ rec.ctx or false, ctx or false }) do
+		if type(c) == "table" and (c.romanceInner == true or c.romanceScene == true) then return true end
+	end
+	return false
+end
+Gateway.IsRomance = IsRomance
+
 ---The central guard of the gateway (#152, #163, ADR 0003, ADR 0032): why a line can never become public text, or nil
 ---when it may. It reads the record, then the rule it came from, so it holds even when the data is wrong: a monologue
 ---(any voice: it speaks as the narrator or the inner voice and is never sent to chat), a literary line (tags `lore`,
----`genre_*`, or the literary category `lore`, #118) and a private voice (inner, npc). Every path to chat asks it:
----Propose, Reroll, SendPending, CopyToChat.
----@param rec table a phrase record or a proposal (kind, speaker, id, tags)
----@return string? why "monologue" | "literary" | "voice"
-function Gateway:PrivateReason(rec)
+---`genre_*`, or the literary category `lore`, #118), a line of romance (#330, any voice: `IsRomance`) and a private
+---voice (inner, npc). Every path to chat asks it: Propose, Reroll, SendPending, CopyToChat.
+---@param rec table a phrase record or a proposal (kind, speaker, id, tags, event, ctx)
+---@param ctx? table the context the record was picked in (Deliver, CombatRoute)
+---@return string? why "monologue" | "literary" | "romance" | "voice"
+function Gateway:PrivateReason(rec, ctx)
 	if type(rec) ~= "table" then return "voice" end
 	local rule = rec.id and NS.Engine.byId[rec.id] or nil
+	if IsRomance(rec, rule, ctx) then return "romance" end
 	if rec.kind == "monologue" or (rule and rule.kind == "monologue") then return "monologue" end
 	if type(rec.parts) == "table" and #rec.parts > 0 then return "monologue" end
 	-- D16 (#130, #163): `lore` and `genre_*` mark a literary form, which stays private whatever its voice; so does the
@@ -719,7 +753,7 @@ function Gateway:CombatRoute(rec, ctx, opts)
 	local setting = self:CombatSetting()
 	if setting == "silent" then return "dropped" end
 	local mode = self:EffectiveMode()
-	local public = not opts.privateOnly and mode ~= "PRIVATE" and not self:PrivateReason(rec)
+	local public = not opts.privateOnly and mode ~= "PRIVATE" and not self:PrivateReason(rec, ctx)
 	local held = self.combatHeld
 	if public then
 		local channel = opts.channel and self:ChannelAvailable(opts.channel) and opts.channel or self:ResolveChannel(rec)
@@ -838,7 +872,7 @@ function Gateway:Deliver(rec, ctx, opts)
 	rec.channel = channel
 
 	-- #152, #163: monologues and literary lines are private in every mode, whatever the voice says
-	local publicCapable = not self:PrivateReason(rec) and not opts.privateOnly and mode ~= "PRIVATE"
+	local publicCapable = not self:PrivateReason(rec, ctx) and not opts.privateOnly and mode ~= "PRIVATE"
 	if not publicCapable then
 		if NS.Narrator then NS.Narrator:Present(rec, opts) else NS:Print(rec.display) end
 		return true
@@ -897,13 +931,19 @@ function Gateway:Reroll()
 		self:Report("reroll_editing")
 		return false, "reroll_editing"
 	end
+	-- defence in depth (#330): a private line in the pending slot is dropped, never replaced by another of its event
+	if self:PrivateReason(p) then
+		self:Discard()
+		self:Report("private_only")
+		return false, "private_only"
+	end
 	local ctx = p.ctx or NS:BuildContext()
 	local rec
 	for _ = 1, REROLL_TRIES do
 		local pick = self:PickRecord(p.event, ctx, p.form)
 		if not pick then break end
 		-- con una sola frase disponibile il selettore ripropone la stessa: non è un'alternativa
-		if not self:PrivateReason(pick) and pick.id ~= p.id then rec = pick; break end
+		if not self:PrivateReason(pick, ctx) and pick.id ~= p.id then rec = pick; break end
 	end
 	if not rec then
 		NS:Print(NS:L("no_phrase", tostring(p.event)))

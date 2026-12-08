@@ -6,6 +6,12 @@
 - Amended by [ADR 0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) (2026-12-02): with a humanoid NPC
   of the character's own sex the flirt answers appear too (every other gate of point 1 holds) and are always refused
   (events `npcd_romance_samesex` and `npcd_romance_samesex_insist`, stage `samesex`, `relationships.version` 11).
+- Amended by step FX-1 (2026-12-08; spec point 26): the exclusion of point 1 has a second criterion, a word of the
+  NPC's name (`romance.exclude.names`), and is asked on every path, the passive attraction, the vow and the saved data
+  too (#329, #479); a role set by hand never offers a flirt (#479); the vow is held whenever *Active romance* is on
+  (#329); a refused or cold flirt leaves the stage `none` (#424); a cold date waits `moment.dateColdHours` (#480); a
+  same-sex unit keeps its own wait (#353); point 11 is enforced by the Chat Gateway for any voice (#330).
+  `relationships.version` 12.
 
 ## Context
 

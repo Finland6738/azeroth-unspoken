@@ -1692,6 +1692,32 @@ un locandiere di una capitale) e uno Reietto.
   set` per saltare l'attesa). **Atteso:** una risposta più ferma (*ne abbiamo già parlato*), mai crudele; la fiducia
   scende di circa 2; l'NPC resta almeno Conoscente; nessun rancore, nessun avviso di livello in calo.
 
+## FX1: privacy e romanticismo (step FX-1: issue #329, #330, #353, #424, #479, #480)
+
+Costruito e provato solo fuori dal gioco. Asse dell'attrazione e *Romanticismo attivo* accesi.
+
+- **FX1.1 · Niente romanticismo in chat (#330).** Modalità `/au mode auto` con il consenso, dentro un'istanza (dove un
+  `/say` parte da solo), poi un corteggiamento con un NPC. **Atteso:** la risposta dell'NPC, la scena del popup e il
+  pensiero che segue compaiono solo nella finestra di dialogo, nel popup e nel narratore; nessuna proposta, niente in
+  chat. Ripeti con `/au mode confirm`. **Segnala:** qualunque riga di romanticismo nella barra della proposta o in chat.
+- **FX1.2 · I bambini (#329, #479).** Parla con Lil Timmy a Stormwind e con un orfano della Settimana dei bambini (se
+  c'è). **Segnala:** l'npcID che dà `/au who` (decide la lista per numero: 8666, 14305, 14444 non sono verificati) e il
+  nome esatto che il client mostra, in inglese e in italiano. **Atteso:** nessuna risposta col cuore, nessuna
+  attrazione nel dettaglio dell'NPC, mai un voto. Segnala ogni altro bambino che incontri con npcID e nome.
+- **FX1.3 · Un ruolo dato a mano (#479).** Con un NPC umanoide del sesso opposto che l'addon non sa classificare, usa
+  `/au talk role merchant` e apri il dialogo. **Atteso:** il dialogo si apre, ma senza risposte col cuore.
+- **FX1.4 · Il voto trattenuto (#329).** Con il popup disponibile, un NPC all'attrazione 80 con l'etichetta *amato* ma
+  senza dichiarazione (o in pausa dopo un rifiuto). **Atteso:** il voto non accade da solo; arriva solo come momento
+  nel popup, alla persona amata, dopo la dichiarazione.
+- **FX1.5 · Un rifiuto non è interesse (#424).** Un corteggiamento rifiutato o freddo con un NPC appena conosciuto.
+  **Atteso:** il dettaglio dell'NPC non mostra *Interesse*.
+- **FX1.6 · Un appuntamento freddo aspetta (#480).** Con la persona amata, un appuntamento che va *freddo*. **Atteso:**
+  `/au romance` non riapre subito un appuntamento; si può dopo circa 20 ore.
+- **FX1.7 · Stesso npcID, due sessi (#353).** Serve una guardia generica (o un altro NPC senza nome) di cui esistono un
+  uomo e una donna con lo stesso npcID: **segnala** se succede (`/au who` su entrambi). Se sì: con la persona amata di
+  quel npcID, corteggia l'altra unità (del tuo sesso). **Atteso:** solo la prima risposta col cuore, rifiutata; la
+  persona amata resta tale e il suo cancello resta aperto (nessuna pausa di 20 ore con lei).
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

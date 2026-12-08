@@ -5,6 +5,9 @@
 - Amended by [ADR 0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) (2026-12-02): a humanoid NPC of
   the character's own sex now shows the flirt answers of active romance and always declines them, in its own words; the
   fixed rule of point 1 is unchanged (no romance, attraction, stage or vow with the same sex, ever).
+- Amended by step FX-1 (2026-12-08, #329): the NPCs excluded from romance (`romance.exclude` of ADR 0061, and a word of
+  the name) gain no attraction by this passive path and never make the vow; with *Active romance* on and the popup at
+  hand, the vow never happens by itself (it is offered to the beloved after a declaration).
 
 ## Context
 

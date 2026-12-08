@@ -31,10 +31,10 @@ Active romance appears only when **every** condition holds, checked at each use 
 | Active romance on | `relations.romanceActive` (new, **on** by default) |
 | The soul does not avoid *romance* | `Personality` trait `avoid`, value `romance` |
 | The NPC is eligible | `R:RomanceEligible(npcID)`: opposite sex, humanoid (ADR 0037); for the flirt answers only, also `R:SameSexFlirtEligible(npcID)`, a humanoid of the same sex who always declines (point 25) |
-| The NPC is not excluded | `romance.exclude` (npcIDs) in `Data/Romance.lua`; `romance = false` in `Data/NPCs.lua` |
+| The NPC is not excluded | `Romance:Excluded`: `romance.exclude.npcIDs` or a word of the name in `romance.exclude.names` (`Data/Romance.lua`), or `romance = false` in `Data/NPCs.lua`; asked on every path, the passive attraction and the vow too (FX-1, point 26) |
 | Acquaintance or above, no grudge | `romance.flirt.minLevel`; `rec.foe` (ADR 0041) |
 | A calm moment | out of combat, alive, no invasive screen, not a `/au talk test` dialogue |
-| The NPC is not resting from the character | `rec.romance.cd` (after refusals) and the break-up rest |
+| The NPC is not resting from the character | `rec.romance.cd` (after refusals) and the break-up rest; for a unit of the character's own sex, its own `rec.romance.ssc` (point 25) |
 
 `R.session.kin` gets a reading at the start of an ambient dialogue opened from the target (R1): `R.Kin("target")` when the
 target's npcID is the dialogue's NPC.
@@ -48,7 +48,7 @@ into the existing `romance` block (so a pack can change any number). Every value
 romance = {
 	-- ADR 0037 (unchanged): minLevel, gain, decay, cap, humanoid, vow = { attraction = 80, label = "lover", variants = 3 }
 	active = { default = true },
-	exclude = { npcIDs = { --[[ R3: children and others never courted ]] } },
+	exclude = { npcIDs = { --[[ R3: children and others never courted ]] }, names = { --[[ FX-1: "orphan", "child"... ]] } },
 	stages = {                                 -- in order; a stage is stored, these are the thresholds to reach it
 		{ id = "interest", attraction = 5 },
 		{ id = "courtship", attraction = 25, band = "friend" },
@@ -79,7 +79,7 @@ romance = {
 		momentum = { step = 2, max = 6 },
 	},
 	refuse = { hours = 20, streak = 3, restDays = 5 },
-	moment = { coldDays = 3, refuseDays = 7, dateHours = 20 },
+	moment = { coldDays = 3, refuseDays = 7, dateHours = 20, dateColdHours = 20 },
 	jealousy = { from = "vowed", farChance = 0.35, days = 7 },
 	breakup = { attraction = 15, affection = 5, restDays = 30, confirmSeconds = 30 },
 	tone = { default = 1, mix = { [1] = 0.6, [2] = 0.4, [3] = 0.4 }, night = { from = 21, to = 5 } },
@@ -181,7 +181,9 @@ Outcomes:
 
 ## 6. Stages and moments
 
-Stored in `rec.romance.st`: `none` (no table), `interest`, `courtship`, `declared`, `vowed`, `ended`, `past`.
+Stored in `rec.romance.st`: `none`, `interest`, `courtship`, `declared`, `vowed`, `ended`, `past` (and `samesex`, point
+25). `none` is kept only while something runs or counts (a wait, a refusal streak); with nothing left the table goes
+(FX-1, #424: a refused or cold flirt is no *interest*).
 
 - After every change of attraction (`RecordNPC`, a flirt, a date) `Romance:Advance(npcID)` moves `none` to `interest` and
   `interest` to `courtship` when their thresholds hold. It never moves a stage down.
@@ -193,7 +195,7 @@ Stored in `rec.romance.st`: `none` (no table), `interest`, `courtship`, `declare
 | Moment | Due | Choices in the popup | Welcome | Cold | Refuse |
 |---|---|---|---|---|---|
 | declaration | courtship, attraction 50, Friend+, no beloved | *Speak your heart* / *Not yet* | `declared`, beloved, `romance_declared`, `relation_declared` (permanent) | `mo.declaration = now + coldDays` | `mo.declaration = now + refuseDays`, `romance_refused` |
-| date | courtship or later, once per `dateHours` | 2-3 options by situation and tier, each with its tier chip / *Not tonight* | `romance_date`, clears jealousy, `relation_date` the first time | nothing | `romance_refused`, `mo.date = now + dateHours` |
+| date | courtship or later, once per `dateHours` | 2-3 options by situation and tier, each with its tier chip / *Not tonight* | `romance_date`, clears jealousy, `relation_date` the first time | `mo.date = now + dateColdHours` (FX-1, #480) | `romance_refused`, `mo.date = now + dateHours` |
 | vow | the beloved, attraction 80, label *beloved* | *Make the vow* / *Not yet* | `vowed`, the vow of ADR 0037 (memory, line) | — (the vow is not scored: the beloved always accepts) | — |
 
 The declaration and the date are scored like a flirt, with the moment's own `stage` part at 0 (a moment is never
@@ -406,6 +408,11 @@ relationships.beloved = 12345   -- an npcID, or nil
 future, small counters), and `beloved` only if that NPC exists with stage `declared` or `vowed`. Migration 9 → 10 as in
 the ADR (point 10). Account settings: `relations.romanceActive = true`, `relations.romanceTone = 1`, `relations.romanceAdult = false`.
 
+`relationships.version` 11 → **12** (FX-1, point 26): the stage `none` may be saved (with its waits), and a same-sex unit
+has `sst` (its last flirt) and `ssc` (its wait) apart from the record's `t` and `cd`. Migration 11 → 12: an `interest`
+below the attraction of `interest` goes back to `none` (then is let go if nothing runs), and a `samesex` record moves its
+`t` and `cd` to `sst` and `ssc`. An older addon sees version 12 read-only (ADR 0006).
+
 ## 14. New engine pieces
 
 - **Conditions** (`Engine/RuleEngine.lua`, relationship conditions for the validator): `romanceStage`, `romanceTier`,
@@ -441,6 +448,16 @@ Every text is courteous or modest (tier 2 fades to black), never public, never a
 Romance rules cannot use the speaker `character` (validator error); the narrator never offers a chat proposal for a
 romance event; the popup and the dialogue keep the badge *addon ambient dialogue*; journal memories hold tokens, never a
 name; nothing is sent, nothing changes in the game.
+
+FX-1 (#330) makes this hold whatever a pack writes:
+
+- **The Chat Gateway** (`Gateway:PrivateReason`, the guard of every path to chat: Propose, the combat route, Reroll,
+  SendPending, CopyToChat, Send) returns `"romance"` for a line whose event is in `Romance.EVENTS`, whose rule lists such
+  an event, asks a `romance*` condition or comes from an 18+ pack, or that was picked in a romance context
+  (`romanceInner`, `romanceScene`). Any voice: a narrator line of romance is private like an inner one.
+- **The validator** gives each romance event one voice (`Romance.EVENT_VOICE`, error `romanceVoice`): the NPC's replies,
+  the jealous opening and the same-sex refusals `npc`; the popup's scenes `narrator` (read there only); the thought after
+  a flirt `inner`.
 
 ## 17. Tests (per step)
 
@@ -584,7 +601,8 @@ The engine (`Systems/Romance.lua`, `NS.Romance`) follows this spec, with these d
 - **What is offered.** The flirts of the first stage, at most `flirt.maxEarly` (1), tier 1, never a moment answer.
 - **The answer.** `Romance:Answer` → `Romance:AnswerSameSex`: always *refuse*; no score, no attraction (not even the −1 of
   an ordinary refusal), no stage, no momentum, no jealousy. `rec.romance.st = "samesex"` (a saved stage, index 0 like
-  *none*), `rec.romance.ss` the attempts, `t` and `cd` (`refuse.hours`). The first refusal writes `relation_refused`
+  *none*), `rec.romance.ss` the attempts, `sst` and `ssc` (`refuse.hours`; FX-1, #353: never the record's `t` and `cd`,
+  which belong to the opposite-sex romance of the same npcID). The first refusal writes `relation_refused`
   once, the inner thought follows as for any refusal.
 - **Insisting.** From `romance.samesex.insist` (3) attempts: the event `npcd_romance_samesex_insist` (falling back to
   `npcd_romance_samesex`) and `Romance:Cool`: the row `romance_insist` (trust −2, by temperament), undone if it would take
@@ -596,8 +614,37 @@ The engine (`Systems/Romance.lua`, `NS.Romance`) follows this spec, with these d
   0.6), the Forsaken (`Scourge`) with reasons of their own and never children; the firmer lines by sex (any level,
   friend and above, acquaintance and below). In-world words, no modern labels, never a reproach (the test checks the
   words of children and the labels in both languages).
-- **Saved data.** `relationships.version` 11; `R.CleanRomance` keeps `samesex` and `ss`.
+- **Saved data.** `relationships.version` 11 (12 since FX-1); `R.CleanRomance` keeps `samesex`, `ss`, `sst` and `ssc`.
+- **The same npcID, both sexes** (FX-1, #353). The record is per npcID and the sex is read per unit: a generic NPC (a
+  guard) can be a man and a woman. A unit of the character's own sex is always offered the first stage and tier 1, reads
+  its own last flirt and wait (`sst`, `ssc`), and never writes the record's `t`, `cd` or momentum: the beloved with the
+  same npcID keeps her stage and her gate.
 - **Interface.** Nothing new to draw: the same heart button; `Romance:Text` shows nothing for `samesex`;
   `/au romance why` says `rom_why_samesex`; the tooltip of the *Active romance* setting says that an NPC of the
   character's own sex always declines.
 - **Tests.** `Tests/TestRomanceSameSex.lua`. **Not verified in the client:** `docs/G1_checklist.md`, section SS.
+
+## 26. What FX-1 settled (2026-12-08, #329, #330, #353, #424, #479, #480)
+
+- **Privacy (#330).** Point 16: the Chat Gateway knows romance on its own (event, rule, condition, 18+ pack, context),
+  and the validator gives each romance event one voice. A test proves that no romance line of any pack, in any voice,
+  mode or path, reaches chat (`Tests/TestRomance.lua`, "FX-1 #330").
+- **The exclusion barrier (#329, #479).** `Romance:Excluded(npcID, name)` holds three criteria, any one excludes: the
+  npcIDs of `romance.exclude.npcIDs`; `romance = false` in the curated register; a whole word of the NPC's name in
+  `romance.exclude.names` (English and Italian client names: *orphan*, *child*, *boy*, *girl*, *lil*, *orfano*,
+  *bambina*...). It is asked on every path: the gate, `Advance`, the passive attraction of `R:Romance`, `R:Vow`,
+  `R:RomanceVowed`, and `R.SanitizeRomance`, which clears the romance and the attraction an older version gave an
+  excluded NPC (and the beloved slot).
+- **A role set by hand (#479).** `/au talk role` opens the ambient dialogue, but no flirt is offered on it alone: the
+  flirts need a role the game showed (the curated register, or an interaction this session; `Romance:RoleFromGame`).
+- **The vow held (#329).** With *Active romance* on and the popup at hand, the vow of ADR 0037 never happens by itself,
+  whatever other gate is closed (`R:RomanceHoldsVow` asks the axis and the setting, not the whole gate): it is offered to
+  the beloved only, after a declaration.
+- **The stage `none` (#424).** Point 6: a refused or cold flirt leaves the stage `none`, kept while its waits run; the
+  last flirt and its streak (`rf`, `mm`) lapse after `refuse.restDays` without a flirt, and the table goes.
+- **A cold date waits (#480).** `moment.dateColdHours` (20): the date is not due again before it, so the die cannot be
+  thrown again until a welcome.
+- **Same npcID, both sexes (#353).** Point 25.
+- **Owner questions left open.** Which NPCs to exclude by number (the three ids are not verified in the client; more
+  children need ids read in game with `/au who`); whether the words of `romance.exclude.names` are right for the client's
+  language; whether a role set by hand should ever allow flirts.
