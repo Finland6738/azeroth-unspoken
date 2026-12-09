@@ -8,6 +8,39 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: arcs, sharing and commands (step FX-8, for 0.3.5)
+
+Findings of the review of 2026-12-06 (#524), step FX-8 of the [plan to 1.0](ROADMAP.md). Nothing of it has been tried in
+the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX8.
+
+For players:
+
+- **Fixed (#387):** *The Place of the Fall* can close at the **maximum level**, where no level comes: a change of zone an
+  hour after the reflection closes it too. The story text says so.
+- **Fixed (#428):** the nemesis stories **waiting for a free place** are capped at ten (the oldest go first), and when a
+  save has too many stories the cut at login keeps the ones under way first, then the waiting ones, then the closed ones,
+  instead of cutting in alphabetical order.
+- **Fixed (#415):** `/au relationships share all` and `/au relationships scope <name> shared` never take the account's
+  shared list over **300 people**. The people left stay with the character, and the message says how many.
+- **Fixed (#417):** when a short name fits several people (players of different realms, or two NPCs with one name) the
+  relationship commands list them and ask for the full `Name-Realm` instead of picking one at random.
+- **Fixed (#456):** the Italian error of `/au talk role` lists the words the command takes (`innkeeper`, `merchant`, ...).
+- **Fixed (#462):** `/au intensity`, `/au cooldown` and `/au chance` answer an error to a value that is not a number, and
+  `/au chance` does not save an event the addon does not know. `/au info` now suggests `/au about`.
+- **Fixed (#477):** the offer of an NPC dialogue and an open dialogue **always expire**: a renewed offer, or a timer that
+  fires an instant early, no longer leaves the button on screen.
+
+For authors and developers:
+
+- **Added:** `StoryArcs.MAX_WAITING` (10), `StoryArcs:TrimInstances(id, keep)` also trims the waiting stories;
+  `Relationships:ShareAll` returns a third number (the people it could not share); `SetScope` can answer `limit`;
+  `NPCAlive.EXPIRY_SLACK`. New texts `rel_ambiguous`, `rel_scope_limit`, `chance_unknown_event`, `values_number_0_100`,
+  `values_number_0_3600` (both languages); `rel_share_all_done` has one more number.
+- **Saved data:** no change of shape. A nemesis story that waits now stamps `t.LOCKED` (a field that already existed in
+  the shape; the history skips it). No module version and no `Config.SCHEMA_VERSION` changed.
+- **Tests:** `TestArcs`, `TestNemesis`, `TestProximityShared`, `TestRelations`, `TestNPCAlive`, `TestCommands`.
+- **Docs:** wiki *Story Arcs*, *Commands*, *Relationships*; G1 checklist FX8.
+
 ### Fixed: engine, director and events (step FX-7, for 0.3.5)
 
 Findings of the review of 2026-12-06 (#524), step FX-7 of the [plan to 1.0](ROADMAP.md). Nothing of it has been tried in

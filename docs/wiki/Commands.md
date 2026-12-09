@@ -74,12 +74,12 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 
 | Command | What it does |
 |---|---|
-| `/au intensity [0-100]` | Sets how often the narrator speaks. 0 = silent for spontaneous events, 50 = balanced (default), 100 = intense. With no number, shows the current value. |
+| `/au intensity [0-100]` | Sets how often the narrator speaks. 0 = silent for spontaneous events, 50 = balanced (default), 100 = intense. With no number, shows the current value; a word that is not a number gets an error and changes nothing. |
 | `/au depth [natural\|literary\|elevated]` | Sets the style depth (default: literary). With no value, shows the current one. |
 | `/au name [first\|last\|both]` | How the addon names your character before an emote (narrator box, emotes proposed outside `/emote`, the `/au test` preview): the first name, the last name, or both (the default). The name comes from Total RP 3 (first and last name) when *Name from Total RP 3* is on and your profile has a first name, else from your character's name, split at the first space. Without a surname every value gives the first name. With no value, shows the current choice and the name it gives. The game always writes your WoW name before an emote sent on `/emote`. See [[Settings|Settings#privacy-and-total-rp-3]]. |
 | `/au literary [never\|rare\|normal]` | How often [[literary forms|Literary-Forms]] (verses, songs, inscriptions, tales) come in the private narrator: rare (the default, about one every 20-30 minutes at intensity 50), normal (about twice as often) or never (none, not even with `/au event lore_test`). Never in combat. With no value, shows the current one. |
-| `/au cooldown <seconds>` | The minimum pause between two spontaneous lines, 0 to 3600 seconds (default 45). |
-| `/au chance [<event> <0-100>]` | The probability, in percent, that an event produces a line. With no values, lists every event and its probability. Example: `/au chance zone 60`. |
+| `/au cooldown <seconds>` | The minimum pause between two spontaneous lines, 0 to 3600 seconds (default 45). A value that is not a number gets an error and changes nothing. |
+| `/au chance [<event> <0-100>]` | The probability, in percent, that an event produces a line. With no values, lists every event and its probability. Example: `/au chance zone 60`. An event the addon does not know, or a value that is not a number, gets an error and saves nothing. |
 | `/au ignore [<spell>]` | A spell no longer produces lines. Type it again to undo. With no spell name, lists the ignored spells. Example: `/au ignore Hearthstone`. |
 
 See [[Intensity and Prose Depth|Intensity-and-Depth]] for what these mean in play.
@@ -268,7 +268,7 @@ Active romance needs the attraction axis (`/au relationships attraction on`). Se
 | `/au romance end` | Ends the romance with your beloved. [Asks first](#commands-that-delete). |
 | `/au romance why` | The parts of the last answer's score, to see why an NPC welcomed or refused. |
 
-A name can be `Name` or `Name-Realm`. An NPC is written `npc:` followed by its number, as shown by `/au relationships list`. See [[Relationships]].
+A name can be `Name` or `Name-Realm`. When a short name fits several people (two players from different realms, or two NPCs with one name) the command lists them and asks for the full `Name-Realm` (for an NPC, `npc:` and its number) instead of choosing one. An NPC is written `npc:` followed by its number, as shown by `/au relationships list`. See [[Relationships]].
 
 ## Who and where
 

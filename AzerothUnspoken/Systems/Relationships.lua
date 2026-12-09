@@ -969,6 +969,12 @@ local function SharedPlayers(self)
 end
 
 -- a character record keeps choices of its own: it wins over the shared one
+local function CountKeys(t)
+	local n = 0
+	for _ in pairs(t) do n = n + 1 end
+	return n
+end
+
 local function OwnChoices(rec)
 	return type(rec) == "table" and (rec.scope == "character" or (type(rec.user) == "table" and next(rec.user) ~= nil))
 end
@@ -4028,6 +4034,10 @@ function R:SetScope(key, scope)
 	local shared = self:Shared(true)
 	local sr = shared.players[key]
 	if not cr and not sr then return false, "missing" end
+	-- the account's list has the same cap as the character's one: a person new to it needs room (#415)
+	if scope == "shared" and not sr and OwnChoices(cr) and CountKeys(shared.players) >= self.MAX_PLAYERS then
+		return false, "limit"
+	end
 	if scope == "character" then
 		if OwnChoices(cr) then return true end
 		cr = self:CharRecord(key, true)
@@ -4050,26 +4060,30 @@ end
 ---Migration into the shared list (a user action: `/au relationships share all`): the choices this character holds for
 ---people the shared list does not have yet move there. A person the shared list already has choices for keeps this
 ---character's own choices (they win; nothing is overwritten). Nothing else changes and nothing is deleted.
+---The account's list never goes over MAX_PLAYERS (#415): once it is full the people left are not shared, and the
+---character keeps their choices.
 ---@return integer moved
 ---@return integer kept
+---@return integer skipped people not shared because the shared list is full
 function R:ShareAll()
-	if not self:Writable() or not self:Sharing() then return 0, 0 end
+	if not self:Writable() or not self:Sharing() then return 0, 0, 0 end
 	local shared = self:Shared(true)
 	local keys = {}
 	for key, cr in pairs(self:Data().players) do
 		if OwnChoices(cr) then table.insert(keys, key) end
 	end
 	table.sort(keys)
-	local moved, kept = 0, 0
+	local moved, kept, skipped = 0, 0, 0
 	for _, key in ipairs(keys) do
 		local sr = shared.players[key]
 		if sr and next(sr.user) ~= nil and next(self:Data().players[key].user) ~= nil then
 			kept = kept + 1
-		elseif self:SetScope(key, "shared") then
-			moved = moved + 1
+		else
+			local ok, why = self:SetScope(key, "shared")
+			if ok then moved = moved + 1 elseif why == "limit" then skipped = skipped + 1 end
 		end
 	end
-	return moved, kept
+	return moved, kept, skipped
 end
 
 ---The way back (a user action: `/au relationships share copy`): every person of the shared list gets a record in this
@@ -5136,7 +5150,8 @@ end
 local function Say(key, ...) NS:Print(NS:L(key, ...)) end
 
 
--- chi è "Nome": un giocatore della lista (con o senza reame) oppure "npc:ID"
+-- chi è "Nome": un giocatore della lista (con o senza reame) oppure "npc:ID". Più omonimi (reami diversi, o due NPC con
+-- lo stesso nome) non si scelgono a caso (#417): nil e l'elenco delle chiavi tra cui scegliere
 local function FindSubject(self, text)
 	local id = text:match("^npc:(%d+)$") or text:match("^npc (%d+)$")
 	if id then
@@ -5148,13 +5163,39 @@ local function FindSubject(self, text)
 	if key and self:Get("player", key) then return "player", key end
 	local lower = NS.Lower(text)
 	local d = self:Data()
+	local matches = {}
 	for k in pairs(PlayerKeys(self)) do
-		if NS.Lower(k) == NS.Lower(key or text) or NS.Lower(k:match("^[^-]+")) == lower then return "player", k end
+		if NS.Lower(k) == NS.Lower(key or text) then return "player", k end
+		if NS.Lower(k:match("^[^-]+")) == lower then table.insert(matches, k) end
 	end
+	if #matches == 1 then return "player", matches[1] end
+	if #matches > 1 then
+		table.sort(matches)
+		return nil, nil, matches
+	end
+	local npcs = {}
 	for npcID, rec in pairs(d.npcs) do
-		if rec.name and NS.Lower(rec.name) == lower then return "npc", npcID end
+		if rec.name and NS.Lower(rec.name) == lower then table.insert(npcs, npcID) end
+	end
+	if #npcs == 1 then return "npc", npcs[1] end
+	if #npcs > 1 then
+		table.sort(npcs)
+		for i, npcID in ipairs(npcs) do npcs[i] = "npc:" .. npcID end
+		return nil, nil, npcs
 	end
 	return nil
+end
+
+---The answer when nobody (or several people) matched: with several it lists them (at most five) and asks for the
+---full name, "Name-Realm" (#417).
+local function NotFound(text, matches)
+	if matches and #matches > 1 then
+		local shown = {}
+		for i = 1, math.min(5, #matches) do shown[i] = matches[i] end
+		Say("rel_ambiguous", text, table.concat(shown, ", ") .. (#matches > 5 and ", ..." or ""))
+	else
+		Say("rel_missing", text)
+	end
 end
 
 local WORDS = NS.Keywords.Register("relationships", {
@@ -5244,9 +5285,9 @@ function R:Command(rest)
 		local key = R.PlayerKey(arg)
 		if key and self:Dismiss(key) then Say("rel_dismissed", key) else Say("rel_missing", arg) end
 	elseif action == "remove" then
-		local kind, key = FindSubject(self, arg)
+		local kind, key, matches = FindSubject(self, arg)
 		if not kind then
-			Say("rel_missing", arg)
+			NotFound(arg, matches)
 		elseif not NS.Consent:Repeated("relationships remove " .. kind .. ":" .. tostring(key)) then
 			Say("rel_remove_confirm", self:DisplayName(kind, key), NS.Consent.REPEAT_SECONDS)
 		elseif self:Remove(kind, key) then
@@ -5256,8 +5297,8 @@ function R:Command(rest)
 		end
 	elseif action == "note" or action == "tags" or action == "label" then
 		local who, text = arg:match("^([^ ]+) *(.-)$")
-		local kind, key = FindSubject(self, who or "")
-		if not kind then Say("rel_missing", arg); return end
+		local kind, key, matches = FindSubject(self, who or "")
+		if not kind then NotFound(arg, matches); return end
 		if action == "note" then self:SetNote(kind, key, text)
 		elseif action == "tags" then self:SetTags(kind, key, text)
 		else self:SetLabel(kind, key, text) end
@@ -5265,18 +5306,18 @@ function R:Command(rest)
 	elseif action == "set" then
 		local who, axisWord, value = arg:match("^([^ ]+) +([^ ]+) +(-?[%d%.]+)$")
 		local axis = axisWord and AXIS_WORDS[NS.Lower(axisWord)]
-		local kind, key = FindSubject(self, who or "")
-		if not kind then Say("rel_missing", arg); return end
+		local kind, key, matches = FindSubject(self, who or "")
+		if not kind then NotFound(arg, matches); return end
 		if not axis or not self:SetAxis(kind, key, axis, tonumber(value)) then Say("rel_set_usage"); return end
 		NS:Print(Summary(self, kind, key))
 	elseif action == "detail" then
-		local kind, key = FindSubject(self, arg)
-		if kind then NS:Print(Summary(self, kind, key)) else Say("rel_missing", arg) end
+		local kind, key, matches = FindSubject(self, arg)
+		if kind then NS:Print(Summary(self, kind, key)) else NotFound(arg, matches) end
 	elseif action == "feeling" then
 		-- /au relationships feeling <name> <feeling> [<feeling>] [preset]  (none clears them)
 		local who, rest2 = arg:match("^([^ ]+) *(.-)$")
-		local kind, key = FindSubject(self, who or "")
-		if not kind then Say("rel_missing", arg); return end
+		local kind, key, matches = FindSubject(self, who or "")
+		if not kind then NotFound(arg, matches); return end
 		local list, preset, bad = {}, false, false
 		for w in NS.Lower(rest2 or ""):gmatch("[^ ,]+") do
 			local id = FEELING_WORDS[w]
@@ -5291,9 +5332,9 @@ function R:Command(rest)
 		if preset and not self:ApplyFeelingPreset(kind, key) then Say("rel_feeling_usage"); return end
 		NS:Print(Summary(self, kind, key))
 	elseif action == "forget" then
-		local kind, key = FindSubject(self, arg)
+		local kind, key, matches = FindSubject(self, arg)
 		if kind ~= "player" then
-			Say("rel_missing", arg)
+			NotFound(arg, matches)
 		elseif not NS.Consent:Repeated("relationships forget " .. key) then
 			Say("rel_forget_confirm", key, NS.Consent.REPEAT_SECONDS)
 		elseif self:ForgetObservations(key) then
@@ -5339,8 +5380,8 @@ function R:Command(rest)
 			Say("rel_share_off_tip")
 		elseif sub == "all" then
 			if not self:Sharing() then Say("rel_share_needs_on"); return end
-			local moved, kept = self:ShareAll()
-			Say("rel_share_all_done", moved, kept)
+			local moved, kept, skipped = self:ShareAll()
+			Say("rel_share_all_done", moved, kept, skipped)
 		elseif sub == "copy" then
 			if not self:Sharing() then Say("rel_share_needs_on"); return end
 			local copied, skipped = self:CopySharedHere()
@@ -5352,14 +5393,15 @@ function R:Command(rest)
 		-- /au relationships scope <name> shared|character
 		local who, word = arg:match("^([^ ]+) *(.-)$")
 		local what = word and SCOPE_WORDS[NS.Lower(word)]
-		local kind, key = FindSubject(self, who or "")
-		if kind ~= "player" then Say("rel_missing", arg); return end
+		local kind, key, matches = FindSubject(self, who or "")
+		if kind ~= "player" then NotFound(arg, matches); return end
 		if not what then Say("rel_scope_usage"); return end
 		local ok, replaced = self:SetScope(key, what)
 		if ok then
 			Say(what == "shared" and "rel_scope_shared" or "rel_scope_character", key)
 			if replaced == true then Say("rel_scope_replaced") end
 		elseif replaced == "not_sharing" then Say("rel_share_needs_on")
+		elseif replaced == "limit" then Say("rel_scope_limit", self.MAX_PLAYERS)
 		else Say("rel_missing", arg) end
 	elseif action == "identity" then
 		-- /au relationships identity [accept <name> | keep <name>]: the questions the GUID raised (#112)
@@ -5375,12 +5417,14 @@ function R:Command(rest)
 			return
 		end
 		-- the person is named as in the list ("Aldric-Realm") or by the first name
-		local key
+		local key, matches = nil, {}
 		local lower = NS.Lower(who or "")
 		for k in pairs(self.session.identity or EMPTY) do
-			if NS.Lower(k) == lower or NS.Lower(k:match("^[^-]+") or k) == lower then key = k end
+			if NS.Lower(k) == lower then key, matches = k, nil break end
+			if NS.Lower(k:match("^[^-]+") or k) == lower then table.insert(matches, k) end
 		end
-		if not key then Say("rel_missing", who); return end
+		if not key and matches and #matches == 1 then key = matches[1] end
+		if not key then table.sort(matches or EMPTY); NotFound(who, matches); return end
 		if what == "accept" then
 			local ok, why = self:AcceptIdentity(key)
 			if ok then Say("rel_id_accepted", key) else Say("rel_id_failed", key, NS:L("rel_id_why_" .. tostring(why))) end

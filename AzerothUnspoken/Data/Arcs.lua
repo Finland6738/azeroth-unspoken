@@ -67,7 +67,7 @@ NS:RegisterArcs({
 
 		---------------------------------------------------------------------------
 		-- Il luogo della caduta: una perdita. Si apre alla prima morte dopo il livello 10 (se il personaggio non evita
-		-- l'argomento), si medita tornando nel luogo in cui la visita è finita male e si chiude con il livello successivo.
+		-- l'argomento), si medita tornando nel luogo in cui la visita è finita male e si chiude con il livello successivo o, dopo un'ora, a un cambio di zona.
 		---------------------------------------------------------------------------
 		fallen = {
 			topic = "death",
@@ -77,6 +77,8 @@ NS:RegisterArcs({
 				{ from = "DISCOVERED", to = "REFLECTED", on = { "zone" }, wait = 1800, choose = "stance",
 					when = { repeatVisit = true, lastVisitBad = "death" } },
 				{ from = "REFLECTED", to = "RESOLVED", on = { "level" }, wait = 300 },
+				-- al livello massimo non ci sono livelli: un cambio di zona dopo un'ora chiude l'arco (FX-8, #387)
+				{ from = "REFLECTED", to = "RESOLVED", on = { "zone" }, wait = 3600 },
 			},
 		},
 

@@ -545,6 +545,24 @@ function N:Allowed(explicit)
 	return true
 end
 
+-- Scadenza di un'offerta o di un dialogo (#477): un solo timer con un confronto stretto non scade mai se scatta un
+-- istante prima, o se la scadenza è stata spostata (l'offerta rinnovata). Il timer scattato ricalcola quanto manca e
+-- si riarma; scade quando manca meno di EXPIRY_SLACK secondi. `live` dice se la sessione è ancora nello stato che scade.
+N.EXPIRY_SLACK = 0.25
+local function Watch(self, s, seconds, live, reason)
+	local id = s.id
+	Compat.After(seconds, function()
+		local cur = N.session
+		if not (cur and cur.id == id and live()) then return end
+		local left = cur.deadline - GetTime()
+		if left <= N.EXPIRY_SLACK then
+			N:End(reason)
+		else
+			Watch(self, cur, left, live, reason)
+		end
+	end)
+end
+
 ---------------------------------------------------------------------------
 -- Offerta, apertura, scelte, chiusura
 ---------------------------------------------------------------------------
@@ -569,22 +587,14 @@ function N:Offer(who, opts)
 	self.session, self.log = s, {}
 	self:SetState("offered", opts and opts.auto and "auto" or "command")
 	if who.npcID and opts and opts.auto then self.offered[who.npcID .. ":" .. tostring(opts.kind)] = GetTime() end
-	local id = s.id
-	Compat.After(self.OFFER_SECONDS, function()
-		local cur = N.session
-		if cur and cur.id == id and N.state == "offered" and GetTime() >= cur.deadline then N:End("offer_expired") end
-	end)
+	Watch(self, s, self.OFFER_SECONDS, function() return N.state == "offered" end, "offer_expired")
 	Refresh(self)
 	return true
 end
 
 local function Arm(self, s, seconds)
 	s.deadline = GetTime() + seconds
-	local id = s.id
-	Compat.After(seconds, function()
-		local cur = N.session
-		if cur and cur.id == id and N:IsActive() and GetTime() >= cur.deadline then N:End("idle") end
-	end)
+	Watch(self, s, seconds, function() return N:IsActive() end, "idle")
 end
 
 -- sceglie e compone la battuta del nodo; nil se nessuna regola vale

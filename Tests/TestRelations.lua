@@ -2008,3 +2008,36 @@ T.run("FX-6 B-18 (#355): an interaction never downgrades an NPC's role", functio
 	ADVANCE(2)
 	T.eq(rec.role, "guard", "a role the user chose stays")
 end)
+
+T.run("FX-8 (#417): namesakes from different realms are never picked at random", function()
+	Fresh()
+	NS.db.locale = "en"
+	local a = Person("Mira-Draenor")
+	local b = Person("Mira-Azshara")
+	local own = Person("Tamsin-Stormrage")
+	-- the short name matches both: the command asks for the full name and changes nothing
+	local out = Cmd("relationships note Mira hello")
+	T.ok(out:find("Mira-Azshara", 1, true) and out:find("Mira-Draenor", 1, true), "it lists both: " .. out)
+	T.ok(out:find("Name-Realm", 1, true), "and asks for the full name")
+	T.eq(R:Get("player", a).user.note, nil, "no note on the first")
+	T.eq(R:Get("player", b).user.note, nil, "none on the second")
+	out = Cmd("relationships remove Mira")
+	T.ok(out:find("Name-Realm", 1, true), "remove asks too")
+	T.ok(R:IsListed(a) and R:IsListed(b), "nobody removed")
+	for _ = 1, 3 do
+		Cmd("relationships tags Mira x")
+		Cmd("relationships detail Mira")
+	end
+	T.eq(R:Get("player", a).user.tags, nil, "tags the same")
+	-- the full name works, and a unique short name still does
+	Cmd("relationships note Mira-Draenor hello")
+	T.eq(R:Get("player", a).user.note, "hello", "the full name reaches the right one")
+	T.eq(R:Get("player", b).user.note, nil, "and not the other")
+	Cmd("relationships note Tamsin a note")
+	T.eq(R:Get("player", own).user.note, "a note", "a unique name still resolves")
+	-- one namesake on a foreign realm, found by the short name
+	NS.cdb.relationships.players["Rook-Draenor"] = { source = "user", user = {}, seen = { first = 1, last = 0, count = 0, kinds = {}, facts = {} } }
+	Cmd("relationships note Rook fine")
+	T.eq(R:Get("player", "Rook-Draenor").user.note, "fine", "a single foreign match is accepted")
+	T.eq(#NS.Diagnostics.errors, 0, "no Lua error")
+end)
