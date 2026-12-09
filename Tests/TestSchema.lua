@@ -362,3 +362,122 @@ T.run("il database di base ha le tre voci e tutte le profondità", function()
 	T.ok(by.inner >= 80 and by.narrator >= 19 and by.character >= 250, "voci: " .. by.inner .. "/" .. by.narrator .. "/" .. by.character)
 	T.ok(by.npc >= 12, "la voce NPC parla negli incontri con NPC dal ruolo noto (S7): " .. by.npc)
 end)
+
+-- FX-7 (#357, #436): frames and vocabulary are checked like rules; NaN and infinity are bad weights and cooldowns
+T.run("FX-7 #357 #436: bad weights and cooldowns of rules, frames and vocabulary are reported and replaced", function()
+	local before = #Engine.loadIssues
+	local nan, inf = 0 / 0, math.huge
+	NS:RegisterPack({
+		id = "t_fx7w",
+		registry = {
+			["t.fx7w.nan"] = { event = "t_fx7w_r", speaker = "inner", weight = nan },
+			["t.fx7w.inf"] = { event = "t_fx7w_r", speaker = "inner", weight = inf, cooldown = inf },
+			["t.fx7w.cdnan"] = { event = "t_fx7w_r", speaker = "inner", cooldown = nan },
+			["t.fx7w.ok"] = { event = "t_fx7w", speaker = "character" },
+		},
+		texts = { itIT = { ["t.fx7w.nan"] = "uno", ["t.fx7w.inf"] = "due", ["t.fx7w.cdnan"] = "tre",
+			["t.fx7w.ok"] = "ecco {t_fx7word}" } },
+		frames = { { id = "t.fx7w.frame", event = "t_fx7w", weight = "heavy", cooldown = "60", it = "dice: «{line}»" } },
+		vocab = { t_fx7word = { { id = "t.fx7w.v1", weight = "heavy", it = "una" }, { id = "t.fx7w.v2", weight = inf, it = "due" } } },
+	})
+	local bad = {}
+	for i = before + 1, #Engine.loadIssues do
+		local issue = Engine.loadIssues[i]
+		bad[issue.code .. ":" .. tostring(issue.id)] = true
+	end
+	T.ok(bad["badWeight:t.fx7w.nan"], "a NaN weight is reported")
+	T.ok(bad["badWeight:t.fx7w.inf"] and bad["badCooldown:t.fx7w.inf"], "infinite weight and cooldown are reported")
+	T.ok(bad["badCooldown:t.fx7w.cdnan"], "a NaN cooldown is reported")
+	T.ok(bad["badWeight:t.fx7w.frame"] and bad["badCooldown:t.fx7w.frame"], "a frame's string weight and cooldown")
+	T.ok(bad["badWeight:t.fx7w.v1"] and bad["badWeight:t.fx7w.v2"], "the vocabulary's bad weights")
+	T.eq(Engine.byId["t.fx7w.nan"].weight, 1, "NaN weight replaced by 1")
+	T.eq(Engine.byId["t.fx7w.inf"].cooldown, nil, "infinite cooldown dropped")
+	local frame
+	for _, f in ipairs(Engine.frames.t_fx7w or {}) do if f.id == "t.fx7w.frame" then frame = f end end
+	T.ok(frame and frame.weight == 1 and frame.cooldown == nil, "the frame keeps the defaults")
+	-- the event still speaks, with its frame, many times in a row (a string cooldown used to raise an error)
+	NS.db.locale = "it"
+	local ok, framed = true, 0
+	for _ = 1, 20 do
+		local good, r = pcall(Pick, "t_fx7w", "emote")
+		if not good then ok = false break end
+		if r and r.text:find("^dice:") then framed = framed + 1 end
+	end
+	T.ok(ok, "no Lua error in the picks")
+	T.ok(framed > 0, "the frame is used")
+	local r = NS.Validator:Run({ packs = { "t_fx7w" } })
+	local found = false
+	for _, it in ipairs(r.errors) do
+		if it.code == "badWeight" and it.id == "t.fx7w.frame" then found = true end
+	end
+	T.ok(found, "the validator reports the frame")
+	NS.db.disabledPacks.t_fx7w = true
+end)
+
+T.run("FX-7 #436: a weight hook that returns infinity does not make the pick deterministic", function()
+	local items = { { e = { id = "a" }, w = math.huge }, { e = { id = "b" }, w = 1 }, { e = { id = "c" }, w = 0 / 0 } }
+	local seen = {}
+	for _ = 1, 50 do
+		local it = Engine.WeightedPick(items, "t_fx7_pick", {})
+		if it then seen[it.e.id] = true end
+	end
+	T.ok(seen.b and not seen.a and not seen.c, "only the finite weight takes part")
+	T.eq(Engine.WeightedPick({ { e = { id = "a" }, w = math.huge } }, "t_fx7_pick", {}), nil, "nothing finite: no pick")
+end)
+
+-- FX-7 (#438): two different conditions never share one interned table
+T.run("FX-7 #438: the shared-condition key delimits strings", function()
+	NS:RegisterPack({
+		id = "t_fx7k",
+		registry = {
+			["t.fx7k.a"] = { event = "t_fx7k", speaker = "inner", conditions = { zone = "v,szone2=sx" } },
+			["t.fx7k.b"] = { event = "t_fx7k", speaker = "inner", conditions = { zone = "v", zone2 = "x" } },
+		},
+		texts = { itIT = { ["t.fx7k.a"] = "a", ["t.fx7k.b"] = "b" } },
+	})
+	local a, b = Engine.byId["t.fx7k.a"].when, Engine.byId["t.fx7k.b"].when
+	T.ok(a ~= b, "two tables")
+	T.eq(a.zone, "v,szone2=sx", "the first keeps its value")
+	T.eq(b.zone2, "x", "the second keeps its two fields")
+	NS.db.disabledPacks.t_fx7k = true
+end)
+
+-- FX-7 (#475): an error inside a pack's func condition reaches the diagnostics
+T.run("FX-7 #475: errors in func conditions are reported", function()
+	local errors = NS.Diagnostics.errors
+	local n = #errors
+	local function broken() error("t_fx7 broken condition") end
+	T.ok(not Engine.SafeMatch({ func = broken }, Ctx()), "the condition is false")
+	local seen = false
+	for i = 1, #errors do
+		if errors[i].module == "conditions" and errors[i].message:find("t_fx7 broken condition", 1, true) then seen = true end
+	end
+	T.ok(seen, "the error is in the diagnostics")
+	T.ok(#errors <= n + 1, "one entry")
+	Engine.SafeMatch({ func = broken }, Ctx())
+	T.ok(#errors <= n + 1, "the same error again is counted, not added")
+	T.ok(Engine.SafeMatch({ func = function() return true end }, Ctx()), "a working func still holds")
+end)
+
+-- FX-7 (#442): the vocabulary enters the anti-repetition memory only when the line comes out
+T.run("FX-7 #442: vocabulary is remembered only for a line that is emitted", function()
+	NS:RegisterPack({
+		id = "t_fx7v",
+		-- the only phrase needs {t_fx7v_a}, then {t_fx7v_none}, which has no entry: the line never comes out
+		registry = { ["t.fx7v.01"] = { event = "t_fx7v", speaker = "inner" },
+			["t.fx7v.02"] = { event = "t_fx7v2", speaker = "inner" } },
+		texts = { itIT = { ["t.fx7v.01"] = "{t_fx7v_a} e {t_fx7v_none}", ["t.fx7v.02"] = "solo {t_fx7v_a}" } },
+		vocab = { t_fx7v_a = { { id = "t.fx7v.a1", it = "uno" }, { id = "t.fx7v.a2", it = "due" } },
+			t_fx7v_none = { { id = "t.fx7v.n1", it = "{target}" } } },
+	})
+	NS.db.locale = "it"
+	local mem = NS.cdb.memory
+	mem.recent["vocab:t_fx7v_a"] = nil
+	T.eq(Pick("t_fx7v", "say", { target = nil }), nil, "the line cannot be composed")
+	T.eq(mem.recent["vocab:t_fx7v_a"], nil, "its vocabulary is not remembered")
+	T.eq(#Engine.pendingVocab, 0, "nothing left pending after the pick")
+	local r = Pick("t_fx7v2", "say")
+	T.ok(r ~= nil, "a line that comes out")
+	T.ok(mem.recent["vocab:t_fx7v_a"] and #mem.recent["vocab:t_fx7v_a"] == 1, "its vocabulary is remembered")
+	NS.db.disabledPacks.t_fx7v = true
+end)

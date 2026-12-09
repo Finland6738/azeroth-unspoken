@@ -714,6 +714,8 @@ local function Nemesis(guid)
 end
 EventBus:AddSource("UNIT_DIED", { normalize = function(guid)
 	guid = Compat.Readable(guid)
+	-- FX-7 (#472): the target of the fight dying ours makes it a victory (Systems/Triggers.lua)
+	if NS.Triggers and type(guid) == "string" then NS.Triggers:NoteDeath(guid) end
 	local nem = Nemesis(guid)
 	if nem then nem:Died(guid, "unknown") end
 	-- N8 (#220, #125): the pet, a group member, an NPC the character was close to (Systems/Companion.lua), by GUID
@@ -724,14 +726,16 @@ EventBus:AddSource("UNIT_DIED", { normalize = function(guid)
 end })
 EventBus:AddSource("PARTY_KILL", { normalize = function(attacker, victim)
 	victim = Compat.Readable(victim)
-	local nem = Nemesis(victim)
-	local which = type(victim) == "string" and Watching() and FightOf(victim)
-	if not which and not nem then return nil end
 	attacker = Compat.Readable(attacker)
 	local by = "hidden"
 	if type(attacker) == "string" then
 		by = attacker == SafeCall("UnitGUID", "player") and "me" or attacker == SafeCall("UnitGUID", "pet") and "pet" or "other"
 	end
+	-- FX-7 (#472): a kill by the character or the pet makes the fight a victory (Systems/Triggers.lua)
+	if NS.Triggers then NS.Triggers:NoteKill(by) end
+	local nem = Nemesis(victim)
+	local which = type(victim) == "string" and Watching() and FightOf(victim)
+	if not which and not nem then return nil end
 	if nem then nem:Died(victim, by) end
 	if not which then return nil end
 	return "FOE_DIED", { by = by, which = which }

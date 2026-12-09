@@ -239,3 +239,156 @@ T.run("i ritardi dei trigger: pausa, modalità e combattimento letti alla scaden
 	T.eq(#Narrator.history, n, "intensità 0 arrivata durante l'attesa: silenzio")
 	NS.db.intensity = 50
 end)
+
+-- the results the Director logged for an event since index n. The log keeps only LOG_SIZE entries, so these tests
+-- empty it first (Mark) and count from there
+local function Mark()
+	Director.log = {}
+	return 0
+end
+local function ResultsSince(n, event)
+	local out = {}
+	for i = n + 1, #Director.log do
+		if Director.log[i].event == event then table.insert(out, Director.log[i].result) end
+	end
+	return out
+end
+
+-- FX-7 (#393): the context is built only for a candidate that passes the checks that need none
+T.run("FX-7 #393: no context is built while paused, switched off or silent", function()
+	Reset()
+	local build, built = NS.BuildContext, 0
+	NS.BuildContext = function(...) built = built + 1 return build(...) end
+	NS.paused = true
+	for _ = 1, 10 do Director:Offer("attack"); ADVANCE(0.5) end
+	T.eq(built, 0, "paused: no context")
+	NS.paused = false
+	NS.db.enabled = false
+	Director:Offer("attack"); ADVANCE(0.5)
+	NS.db.enabled = true
+	NS.db.intensity = 0
+	Director:Offer("attack"); ADVANCE(0.5)
+	NS.db.intensity = 50
+	NS.db.modules.personal = false
+	Director:Offer("battle"); ADVANCE(0.5)
+	NS.db.modules.personal = true
+	T.eq(built, 0, "off, silent, module off: no context")
+	local n = Mark()
+	Director:Offer("battle"); ADVANCE(0.5)
+	T.ok(built >= 1, "a candidate that may speak gets its context")
+	T.ok(#ResultsSince(n, "battle") == 1, "and its outcome")
+	NS.BuildContext = build
+	local v = NS.NarrativeDirector:PreGate("battle")
+	T.eq(v, nil, "PreGate passes when nothing stops")
+	NS.paused = true
+	T.eq(NS.NarrativeDirector:PreGate("battle").reason, "paused", "PreGate says why")
+	NS.paused = false
+end)
+
+-- FX-7 (#440): an error on one candidate leaves the others their turn
+T.run("FX-7 #440: an error on one candidate does not cost the others their outcome", function()
+	Reset()
+	NS.db.chance.levelup, NS.db.chance.battle = 100, 100
+	local build = NS.BuildContext
+	NS.BuildContext = function(self, extra)
+		if extra and extra.t_fx7_boom then error("t_fx7 broken context") end
+		return build(self, extra)
+	end
+	local n = Mark()
+	local got
+	-- levelup goes first (higher priority) and fails; battle is still resolved
+	Director:Offer("levelup", { t_fx7_boom = true }, function(r) got = r end)
+	Director:Offer("battle")
+	ADVANCE(0.5)
+	NS.BuildContext = build
+	T.eq(ResultsSince(n, "levelup")[1], "error", "the failing candidate is logged as an error")
+	T.eq(got, "error", "its owner is told")
+	T.ok(#ResultsSince(n, "battle") == 1, "the next candidate still has an outcome: " .. tostring(ResultsSince(n, "battle")[1]))
+	local seen = false
+	for _, e in ipairs(NS.Diagnostics.errors) do
+		if e.message:find("t_fx7 broken context", 1, true) then seen = true end
+	end
+	T.ok(seen, "the error is in the diagnostics")
+end)
+
+-- FX-7 (#472): a victory needs a kill
+T.run("FX-7 #472: victory only after a kill, never after a flight or a reset", function()
+	Reset()
+	NS.db.chance.victory, NS.db.chance.battle = 100, 0
+	NS.EVENT_COOLDOWN.victory = 0
+	NS.db.pacing.globalCooldownSeconds = 0
+	-- a long fight that ends without a kill (fled, the enemy reset): no victory
+	P.target = { name = "Lupo", hostile = true, level = 5, guid = "Creature-0-1-1-1-299-0001" }
+	local n = Mark()
+	P.combat = true; FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(10)
+	P.combat = false; FIRE("PLAYER_REGEN_ENABLED"); ADVANCE(1)
+	T.eq(#ResultsSince(n, "victory"), 0, "no kill: no victory")
+	-- the character's own kill (PARTY_KILL): a victory
+	ADVANCE(100)
+	n = Mark()
+	P.combat = true; FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(8)
+	FIRE("PARTY_KILL", "Player-1-00000001", "Creature-0-1-1-1-299-0001")
+	P.combat = false; FIRE("PLAYER_REGEN_ENABLED"); ADVANCE(1)
+	T.eq(#ResultsSince(n, "victory"), 1, "a kill: a victory")
+	-- the target dead at the end, not tapped by others: a victory
+	ADVANCE(100)
+	n = Mark()
+	P.combat = true; FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(8)
+	P.target.dead = true
+	P.combat = false; FIRE("PLAYER_REGEN_ENABLED"); ADVANCE(1)
+	T.eq(#ResultsSince(n, "victory"), 1, "the target dead and ours: a victory")
+	-- the target dead but tapped by someone else: not the character's victory
+	ADVANCE(100)
+	n = Mark()
+	P.target.dead, P.target.tapDenied = false, false
+	P.combat = true; FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(8)
+	P.target.dead, P.target.tapDenied = true, true
+	P.combat = false; FIRE("PLAYER_REGEN_ENABLED"); ADVANCE(1)
+	T.eq(#ResultsSince(n, "victory"), 0, "someone else's kill: no victory")
+	-- a kill earlier in the fight is not forgotten by the end
+	ADVANCE(100)
+	n = Mark()
+	P.target = { name = "Lupo", hostile = true, level = 5, guid = "Creature-0-1-1-1-299-0002" }
+	P.combat = true; FIRE("PLAYER_REGEN_DISABLED"); ADVANCE(4)
+	P.target.dead = true
+	FIRE("UNIT_DIED", "Creature-0-1-1-1-299-0002")
+	P.target = nil
+	ADVANCE(4)
+	P.combat = false; FIRE("PLAYER_REGEN_ENABLED"); ADVANCE(1)
+	T.eq(#ResultsSince(n, "victory"), 1, "UNIT_DIED of the target during the fight: a victory")
+	P.target = nil
+end)
+
+-- FX-7 (#401): a ghost that re-enters an instance is brought back during the loading screen
+T.run("FX-7 #401: the resurrection line after re-entering an instance as a ghost", function()
+	Reset()
+	NS.db.chance.rez, NS.db.chance.death = 100, 0
+	FIRE("PLAYER_DEAD")
+	P.ghost = true
+	FIRE("PLAYER_ALIVE")   -- released: still a ghost
+	ADVANCE(5)
+	local n = Mark()
+	-- the loading screen of the instance: the character comes out of it alive, and no PLAYER_UNGHOST follows
+	P.ghost = false
+	LOADING_SCREEN("Deadmines")
+	ADVANCE(3)
+	T.eq(ResultsSince(n, "rez")[1], "spoken", "the resurrection line is offered")
+	-- a later PLAYER_UNGHOST does not offer it twice
+	n = Mark()
+	FIRE("PLAYER_UNGHOST"); ADVANCE(3)
+	T.eq(#ResultsSince(n, "rez"), 0, "only once")
+	-- entering the world as a ghost keeps the flag: the line comes at the real return
+	FIRE("PLAYER_DEAD"); P.ghost = true; FIRE("PLAYER_ALIVE"); ADVANCE(1)
+	LOADING_SCREEN("Westfall")
+	n = Mark()
+	P.ghost = false
+	FIRE("PLAYER_UNGHOST"); ADVANCE(3)
+	T.eq(ResultsSince(n, "rez")[1], "spoken", "the line at the return to life")
+	-- a death never followed by a release (no ghost) and then a loading screen: no line (the flag is cleared)
+	FIRE("PLAYER_DEAD"); ADVANCE(1)
+	n = Mark()
+	LOADING_SCREEN("Durotar")
+	ADVANCE(3)
+	T.eq(#ResultsSince(n, "rez"), 0, "no release, no resurrection line at the loading screen")
+	P.zone = "Durotar"
+end)

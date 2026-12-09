@@ -515,6 +515,7 @@ function Songbook:Pick(event, ctx, form)
 	local limit = NS.Config.CHAT_LIMITS.READING
 	local mem = NS.cdb.memory
 	for _ = 1, 6 do
+		Engine.ClearVocabUses()
 		local it = Engine.WeightedPick(items, event)
 		if not it or it.w <= 0 then return nil end
 		local p = it.e
@@ -545,6 +546,7 @@ function Songbook:Pick(event, ctx, form)
 		end
 		if text then
 			Engine.Remember(event, p.id, Engine.KeepFor(#items), p)
+			Engine.CommitVocabUses()
 			if variant and #p.text[lang] > 1 then
 				mem.variant = mem.variant or {}
 				mem.variant[p.id] = variant
@@ -556,6 +558,7 @@ function Songbook:Pick(event, ctx, form)
 				category = Engine.LITERARY_CATEGORY, style = Engine.Tone(p), variant = variant, frame = frame.id,
 				kind = p.kind, recall = frame.mode }
 		end
+		Engine.ClearVocabUses()   -- #442: the failed attempt leaves nothing to remember
 		it.w = 0
 	end
 	return nil

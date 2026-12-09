@@ -273,7 +273,12 @@ function NS:BuildContext(extra)
 	-- giorno e notte dal client (C_DateAndTime.IsDayTime, #93): nil se il client non lo dice; allora l'ora del giorno
 	-- ricade sulle soglie fisse di prima. L'alba e il tramonto sono le ore di transizione (Systems/World.lua).
 	ctx.isDay = Compat:IsDayTime()
-	ctx.time = self.World and self.World:TimeOfDay(h, ctx.isDay) or TimeOfDay(h or 12)
+	-- #403: with the hour and the day flag both unknown the time of day is unknown (nil), never "day"
+	if self.World then
+		ctx.time = self.World:TimeOfDay(type(h) == "number" and h or nil, ctx.isDay)
+	else
+		ctx.time = type(h) == "number" and TimeOfDay(h) or nil
+	end
 
 	-- il mondo (R3, Systems/World.lua): meteo, punto di riferimento, missioni, reputazione, volo
 	if self.World then self.World:Context(ctx) end

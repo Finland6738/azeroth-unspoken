@@ -8,6 +8,45 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: engine, director and events (step FX-7, for 0.3.5)
+
+Findings of the review of 2026-12-06 (#524), step FX-7 of the [plan to 1.0](ROADMAP.md). Nothing of it has been tried in
+the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX7.
+
+For players:
+
+- **Fixed (#472):** the **victory** line comes only after a kill: yours or your pet's, or your target dead and not claimed
+  by someone else. Fleeing, an enemy that resets or Feign Death no longer count as a victory.
+- **Fixed (#401):** after dying, running back as a ghost and **entering an instance**, the line for coming back to life is
+  no longer lost.
+- **Fixed (#409):** a flight whose landing the game reports unclearly now ends, and the next flight starts normally.
+- **Fixed (#403):** when the game tells neither the hour nor day and night, the narrator no longer assumes it is day.
+- **Fixed (#395):** a spell cast on someone whose identity the game hides can no longer raise an error and lose the
+  following events.
+- **Fixed (#393):** while the addon is paused, switched off or silent, the moments it receives (every spell in combat)
+  no longer cost the work of reading the whole situation.
+
+For authors and developers:
+
+- **Fixed (#357, #436):** a **frame** or a **vocabulary** entry with a bad `weight` or `cooldown` (a string, NaN,
+  infinity) is reported by the validator (`badWeight`, `badCooldown`) and gets the default, instead of breaking every pick
+  of its event. Rules refuse NaN and infinity too, and the pick ignores a non-finite weight from a weight hook.
+- **Fixed (#475):** an error inside a pack's `func` condition is listed in `/au debug` (`conditions`), counted once.
+- **Fixed (#442):** vocabulary entries enter the anti-repetition memory only when their line comes out.
+- **Fixed (#438):** two different conditions can no longer share one interned table (the key gives each string its
+  length).
+- **Fixed (#440):** an error on one candidate of a moment no longer leaves the others without an outcome: it is logged as
+  `error` (also to its `onResult`) and in the diagnostics.
+- **Fixed (#419):** the reset of the proximity unit table keeps the unit written just after it.
+- **Changed (#393):** `NarrativeDirector:PreGate(event)` holds the checks that need no context; `Director:Resolve` runs it
+  before `NS:BuildContext`. `Engine:DecayMemory` looks up only the ids in its memory instead of scanning every rule.
+- **Added:** `Engine.Finite`, `Engine.FuncFailed`, `Engine.pendingVocab` with `Engine.ClearVocabUses` and
+  `Engine.CommitVocabUses`, `Triggers:NoteKill`, `Triggers:NoteDeath`, `Triggers.TargetKilled`, `World.FLIGHT_MAX` (1800 s).
+  `World:TimeOfDay` returns nil when nothing is known.
+- **Saved data:** no change. No module version and no `Config.SCHEMA_VERSION` changed.
+- **Tests:** `TestSchema`, `TestDirector`, `TestEventBus`, `TestWorld`, `TestProximityShared`.
+- **Docs:** `PACK_FORMAT.md`; wiki *Settings*, *The Narrator*; ARCHITECTURE; G1 checklist FX7.
+
 ### Fixed: relationships, NPCs and companion (step FX-6, for 0.3.5)
 
 Findings of the review of 2026-12-06 (#524) and #540, step FX-6 of the [plan to 1.0](ROADMAP.md). Nothing of it has been

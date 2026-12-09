@@ -285,3 +285,38 @@ T.run("FX-2 #444: a second source for an event is refused with a diagnostic", fu
 	T.eq(Bus:AddSource("TEST_EVENT_FX2", { normalize = def.normalize }), true, "added again after RemoveSource")
 	Bus:RemoveSource("TEST_EVENT_FX2")
 end)
+
+-- FX-7 (#395): a raw argument or a key that is a secret value is never compared or used as a key
+T.run("FX-7 #395: secret cast target and cast id", function()
+	SPELLS[133] = "Fireball"
+	local s1, s2 = MakeSecret(), MakeSecret()
+	local published = Bus.stats.published
+	FIRE("UNIT_SPELLCAST_SENT", "player", s1, s2, 133)
+	T.eq(Bus.stats.published, published + 1, "the cast is published")
+	T.eq(Last().type, "SPELL_SENT", "as SPELL_SENT")
+	T.eq(Last().context.target, nil, "no secret target in the context")
+	T.eq(Last().context.castGUID, nil, "no secret cast id in the context")
+	FIRE("UNIT_SPELLCAST_SUCCEEDED", "player", MakeSecret(), 133)
+	T.eq(Last().type, "SPELL_CAST", "the cast with a secret id is published")
+	T.eq(Last().context.spell, "Fireball", "with its spell")
+	-- two different secret keys are not one key: no false duplicate
+	published = Bus.stats.published
+	Bus:Publish("TEST_FX7_KEY", nil, { key = MakeSecret() })
+	Bus:Publish("TEST_FX7_KEY", nil, { key = MakeSecret() })
+	T.eq(Bus.stats.published, published + 2, "secret keys are dropped, not compared")
+	-- an error while delivering never leaves the bus stuck
+	local id = "t_fx7_bad"
+	local saved = NS.Diagnostics.Guard
+	NS.Diagnostics.Guard = function(self, module, fn, ...)
+		if module:find("TEST_FX7_BOOM", 1, true) then error("t_fx7 delivery failed") end
+		return saved(self, module, fn, ...)
+	end
+	Bus:Subscribe("TEST_FX7_BOOM", id, function() end)
+	local ok = pcall(Bus.Publish, Bus, "TEST_FX7_BOOM", nil)
+	NS.Diagnostics.Guard = saved
+	T.ok(ok, "the error is caught inside Publish")
+	local got = false
+	Bus:Subscribe("TEST_FX7_AFTER", id, function() got = true end)
+	Bus:Publish("TEST_FX7_AFTER", nil)
+	T.ok(got, "the next event is delivered at once (not queued forever)")
+end)
