@@ -451,7 +451,7 @@ Commands.list = {
 	{ name = "stats", fn = function() Stats() end, usage = "stats", desc = "help_stats", group = "diagnostics" },
 	{ name = "memory", fn = function(rest)
 		-- #359: a word it does not know clears nothing
-		if rest ~= "" then NS:Print(NS:L("invalid_value", rest, "-")) return end
+		if rest ~= "" then PrintHelp("memory") return end
 		NS.cdb.memory = { uses = {}, last = {}, recent = {}, lastTone = {}, variant = {} }
 		NS:Print(NS:L("memory_reset"))
 	end, usage = "memory", desc = "help_memory", group = "diagnostics" },

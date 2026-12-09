@@ -165,7 +165,7 @@ Il pannello si apre con `/au options` (è registrato anche tra le opzioni degli 
 - **Pausa tra le frasi** automatiche (45 secondi predefiniti).
 - **Chat**: la modalità e il canale predefinito.
 - **Riquadro del narratore**: durata del testo, opacità, dimensione, posizione bloccata, cronologia, prova.
-- **Moduli**: Personale, Mondo, Dialoghi NPC, Memoria, Emozioni, Relazioni, Storie, Proposte in chat, più i preset *Completo*, *RPG personale* e *Mondo narrativo*.
+- **Moduli**: Personale, Mondo, Dialoghi NPC, Memoria, Emozioni, Relazioni, Storie, Proposte in chat (più i preset *Completo*, *RPG personale* e *Mondo narrativo*).
 - **Ruota delle emote**: il tasto (il tasto centrale del mouse dopo un secondo clic), il numero di fette (4-12), i nomi delle emote, la zona per annullare, l'attesa prima di aprire, i suoni, i preset (mostrato, nuovo, eliminato) e l'emote di ogni fetta, scelta scorrendo l'elenco del gioco o scritta.
 - **Informazioni**: chi ha fatto l'addon, la community NEBULA con il suo logo, la licenza, l'avviso di opera di fan e una casella di sola lettura con l'unico link che l'addon contiene, Ko-fi: cliccala e premi Ctrl+C. Anche `/au about`.
 - Il pulsante "pronuncia", il nome da Total RP 3, come si chiama il personaggio (*Nome del personaggio*: solo il nome, solo il cognome o entrambi) e, con un consenso a parte, la lettura dei profili pubblici degli altri (*Leggi il Total RP 3 degli altri*), il carattere del personaggio (`/au soul`), la pausa immediata, la procedura guidata.

@@ -1775,8 +1775,8 @@ Costruito e provato solo fuori dal gioco. `/au journal places` e `/au place` mos
 
 Costruito e provato solo fuori dal gioco.
 
-- **FX4.1 · Comandi che cancellano (#359, #369).** `/au journal reset place` due volte. **Atteso:** «valore non valido» e
-  nulla di cancellato. Poi `/au songbook reset`, `/au soul neutral`, `/au wheel reset`, ciascuno una volta: **atteso**
+- **FX4.1 · Comandi che cancellano (#359, #369).** `/au journal reset` seguito dalla parola sbagliata *place*, due volte.
+  **Atteso:** «valore non valido» e nulla di cancellato. Poi `/au songbook reset`, `/au soul neutral`, `/au wheel reset`, ciascuno una volta: **atteso**
   l'avviso e nulla di cambiato; di nuovo entro 30 secondi: fatto.
 - **FX4.2 · Tieni e Lascia (#361).** Nel diario, su un ricordo permanente scritto dall'addon (una storia, un titolo) il
   pulsante dice *Tieni*; dopo il clic dice *Lascia* e il ricordo resta permanente.
