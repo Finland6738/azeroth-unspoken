@@ -260,7 +260,9 @@ def markdown_files(*parts, skip=()):
             dirs[:] = [d for d in dirs if os.path.normpath(os.path.join(base, d)) not in
                        [os.path.normpath(os.path.join(ROOT, s)) for s in skip]]
             out += [os.path.join(base, n) for n in names if n.endswith(".md")]
-    return sorted(out)
+    # a skip entry may also name a single file (docs/roadmap-history.md, a log)
+    skipped_files = {os.path.normpath(os.path.join(ROOT, s)) for s in skip}
+    return sorted(f for f in out if os.path.normpath(f) not in skipped_files)
 
 
 # #162 (Q8): where the commands quoted in the docs are checked. CHANGELOG.md, ROADMAP.md, docs/roadmap-history.md and the
