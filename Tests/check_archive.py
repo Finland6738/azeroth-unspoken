@@ -211,7 +211,7 @@ def structures_content():
     check(arcs == ["capitals", "fallen", "knownface", "nemesis", "path"], "the five arcs are archived (the nemesis, N7): %s" % arcs)
     check(scripts == ["flightmaster", "guard", "innkeeper", "merchant", "trainer"], "the five dialogue scripts are archived: %s" % scripts)
     check(con.execute("SELECT COUNT(*) FROM arc_text").fetchone()[0] == 10 and
-          con.execute("SELECT COUNT(*) FROM arc_step").fetchone()[0] == 19, "the journal texts (two languages) and the 19 steps are there")
+          con.execute("SELECT COUNT(*) FROM arc_step").fetchone()[0] == 20, "the journal texts (two languages) and the 20 steps are there")
     check(con.execute("SELECT COUNT(*) FROM script_node").fetchone()[0] == 27 and
           con.execute("SELECT COUNT(*) FROM script_reply").fetchone()[0] == 22,
           "the nodes and the replies are indexed for queries")
