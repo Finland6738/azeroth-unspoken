@@ -243,7 +243,9 @@ for zone in ("Duskwood", "Westfall"):
     G2.P.zone = zone
     G2.FIRE("ZONE_CHANGED_NEW_AREA"); G2.ADVANCE(100)
 G2.ADVANCE(100); G2.P.combat = True; G2.FIRE("PLAYER_REGEN_DISABLED")
-G2.ADVANCE(60); G2.P.combat = False; G2.FIRE("PLAYER_REGEN_ENABLED")
+# FX-7 (#472): a victory needs a kill: the character strikes the last blow before the fight ends
+G2.ADVANCE(60); G2.FIRE("PARTY_KILL", "Player-1-00000001", "Creature-0-1-1-1-299-0001")
+G2.P.combat = False; G2.FIRE("PLAYER_REGEN_ENABLED")
 G2.ADVANCE(100); G2.FIRE("PLAYER_DEAD"); G2.FIRE("PLAYER_LEVEL_UP", 31)
 sent2 = list(G2.SENT.values())
 for s_ in sent2: print("  ", s_[:150])
