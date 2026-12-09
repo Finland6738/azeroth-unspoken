@@ -318,8 +318,9 @@ for ev in ("battle", "victory", "zone", "death", "levelup"):
     NS2.db.chance[ev] = 100
 G2.SENT = lua2.table()
 for zone in ("Duskwood", "Westfall"):
+    # the client changes zone and fires the event together; the line comes 3 s later (FX-3)
     G2.P.zone = zone
-    G2.ADVANCE(100); G2.FIRE("ZONE_CHANGED_NEW_AREA")
+    G2.FIRE("ZONE_CHANGED_NEW_AREA"); G2.ADVANCE(100)
 G2.ADVANCE(100); G2.P.combat = True; G2.FIRE("PLAYER_REGEN_DISABLED")
 G2.ADVANCE(60); G2.P.combat = False; G2.FIRE("PLAYER_REGEN_ENABLED")
 G2.ADVANCE(100); G2.FIRE("PLAYER_DEAD"); G2.FIRE("PLAYER_LEVEL_UP", 31)
@@ -513,7 +514,7 @@ for f_ in ("Widgets.lua", "JournalFrame.lua", "RelationsFrame.lua", "ProfileFram
 check(win_frames_ == 2, f"the named frames of the windows: W.Window and the dialogue window ({win_frames_})")
 for name in ("TestMock", "TestCompat", "TestConfig", "TestEventBus", "TestContext", "TestNames", "TestChatGateway", "TestNarrator", "TestWizardConsent", "TestWindows",
              "TestDirector", "TestNarrativeDirector", "TestSchema", "TestValidator", "TestSoul", "TestEmotion", "TestMemory", "TestRelations", "TestPlayers", "TestNPCLevels", "TestNPCRomance", "TestRomance", "TestRomanceFrame", "TestRomanceContent", "TestRomanceSameSex", "TestRomance18", "TestPromises", "TestFavours", "TestLocalReputation", "TestHostility", "TestProximityShared",
-             "TestOtherPlace", "TestNPCAlive", "TestArcs", "TestCommands", "TestProfile", "TestProbeCombat", "TestContent", "TestScale",
+             "TestOtherPlace", "TestLocale", "TestNPCAlive", "TestArcs", "TestCommands", "TestProfile", "TestProbeCombat", "TestContent", "TestScale",
              "TestSelection", "TestWorld", "TestDynamism", "TestKeyClaims", "TestPacks", "TestKeyboard", "TestLiterary",
              "TestLiteraryMeta", "TestSongbook", "TestNemesis", "TestCompanion", "TestIdentity", "TestLayout", "TestAssets", "TestTheme", "TestWidgets", "TestEmoteWheel", "TestBard"):
     # TestPacks: the folders of the download are loaded by Core/Packs.lua like in the client (#85, #101)

@@ -1749,6 +1749,28 @@ Costruito e provato solo fuori dal gioco. `/au debug trace` stampa gli eventi ma
   l'ultimo bersaglio e la zona in cui sei. **Segnala:** qualunque errore Lua, e se compaiono frasi sul vecchio bersaglio o
   sulla vecchia zona.
 
+## FX3: memoria e luoghi (step FX-3: issue #333, #334, #335, #258, #405, #407, #411, #476)
+
+Costruito e provato solo fuori dal gioco. `/au journal places` e `/au place` mostrano luoghi e nomi.
+
+- **FX3.1 · Un volo non è una visita (#333).** Vola in grifone sopra due zone mai visitate. **Atteso:** nessuna prima
+  visita per le zone sorvolate e nessuna frase di zona in volo; all'atterraggio la zona d'arrivo è una visita (prima
+  visita se nuova). **Segnala:** se `UnitOnTaxi` dice vero per tutto il volo e falso all'atterraggio, e se arriva
+  `PLAYER_CONTROL_GAINED` quando si scende.
+- **FX3.2 · Un angolo di zona (#333).** Attraversa l'angolo di una zona nuova in meno di 30 secondi. **Atteso:** nessun
+  luogo nuovo nel diario. Restaci un minuto: **atteso** la prima visita.
+- **FX3.3 · Una schermata di caricamento (#334).** Entra con una pietra del ritorno o un portale in una zona già
+  visitata. **Atteso:** nessun luogo doppio in `/au journal places`. **Segnala:** se `/au place` mostra `map -` subito
+  dopo il caricamento.
+- **FX3.4 · Il giorno dopo (#407).** Esci dal gioco in una zona e rientra il giorno dopo lì. **Atteso:** le visite di quel
+  luogo non salgono e nessun ricordo *Ritorno*.
+- **FX3.5 · Un client in un'altra lingua (#335, #258).** Solo se Forever ha un client non inglese: `/au debug` mostra la
+  nota `client locale`; le frasi di zona parlano. **Segnala:** i nomi delle sottozone che `/au place` mostra (vanno in
+  `Data/Places.lua`, tabella `itIT`), se `UnitCreatureType` dà il numero come secondo valore e se il colpo automatico
+  tace. Su un client italiano *Scudo Divino* non dà una frase di benedizione.
+- **FX3.6 · Il Crocevia (#405).** Entra al Crocevia nelle Savane. **Atteso:** il punto di riferimento parla (non la frase
+  generica di sottozona). **Segnala:** il nome esatto che `/au place` mostra.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

@@ -49,7 +49,9 @@ NS:RegisterSpellKeywords({
 			"arcane brilliance", "divine spirit", "shadow protection", "thorns", "power word: shield",
 			"amplify magic", "dampen magic", "unending breath", "water breathing",
 			"tempra", "benedizione", "marchio", "dono della natura", "intelletto arcano",
-			"spirito divino", "spine", "scudo" },
+			-- #258: the whole name of Power Word: Shield, as in English; "scudo" alone is every shield (Divine
+			-- Shield, Lightning Shield, Mana Shield, Shield Block, Shield Bash)
+			"spirito divino", "spine", "parola del potere: scudo" },
 		summon = { "summon", "ritual of", "conjure", "create", "evoca", "rituale", "crea " },
 		stealth = { "stealth", "prowl", "vanish", "furtività", "sparizione" },
 		taunt = { "taunt", "growl", "provocazione", "ringhio" },

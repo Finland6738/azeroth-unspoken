@@ -78,7 +78,7 @@ NS:RegisterPlaces({
 		["Goldshire"] = { tags = { "town" } },
 		["Lion's Pride Inn"] = { tags = { "inn" } },
 		["Razor Hill"] = { tags = { "town" } },
-		["Crossroads"] = { tags = { "town" } },
+		["The Crossroads"] = { tags = { "town" } },
 		["Light's Hope Chapel"] = { tags = { "sacred", "neutral" } },
 		["Nijel's Point"] = { tags = { "town" } },
 	},
@@ -116,4 +116,14 @@ NS:RegisterPlaces({
 		["Arathi Basin"] = { id = 529, map = 1461, kind = "pvp", tags = { "battlefield", "farmland" } },
 		["Alterac Valley"] = { id = 30, map = 1459, kind = "pvp", tags = { "battlefield", "snow", "mountain" } },
 	},
+})
+
+-- FX-3 (#335): the names of an Italian client (GetLocale "itIT") for the subzones the rules and the landmarks name in
+-- English. Zones need no names here: they are recognised by their uiMapID. The table starts empty on purpose: no name
+-- is written before it is read in an Italian client with `/au place` (docs/G1_checklist.md); until then the subzone and
+-- landmark lines of that client stay silent, and /au debug says so. Format: ["<name in the client>"] = "<English name>".
+NS:RegisterPlaceNames({
+	locale = "itIT",
+	zones = {},
+	subzones = {},
 })

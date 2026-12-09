@@ -162,7 +162,7 @@ The addon answers to `/au` and `/unspoken`. Each command has one English name; t
 
 The panel opens with `/au options` (it is also registered among the game's addon options; that registration has not yet been verified in the real client). It contains:
 
-- **Language** of lines and interface, independent of the client language.
+- **Language** of lines and interface, independent of the client language (zones by map number; subzone names still English only, see the wiki *Languages*).
 - **Intensity** (0–100) and **style depth** (Natural, Literary, Elevated).
 - **Pause between lines** for automatic lines (45 seconds by default).
 - **Chat**: the mode and the default channel.

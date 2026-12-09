@@ -8,6 +8,67 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: memory and places (step FX-3, for 0.4.0)
+
+The memory and place findings of the review of 2026-12-06 (#524), step FX-3 of the [plan to 1.0](ROADMAP.md). Nothing
+of it has been tried in the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX3.
+
+For players:
+
+- **Fixed (#333):** zones flown over on a flight path are no longer saved as first visits and say no zone line. The
+  zone you land in is entered when the flight ends. A zone you only cross, leaving it within 30 seconds without dying
+  or fleeing, is not a visit either: its first visit (or its return) is taken back.
+- **Fixed (#334):** a place is no longer split in two when the game gives no map number for a moment (a loading
+  screen): the place you already know is reused, with no false first visit. A place split this way before is merged
+  back when you log in.
+- **Fixed (#407):** logging in where you logged out continues that visit, even the next day: no extra visit and no
+  return memory.
+- **Fixed (#476):** a permanent memory recorded by the addon (a vow, a title, a story) is no longer made ordinary in
+  silence when 200 are permanent: the oldest one the addon recorded goes back to ordinary instead (it is not deleted),
+  and `/au debug` reports it. The memories you pinned yourself never lose their mark.
+- **Fixed (#335):** on a game client that is not English, the zone lines of the regions speak: zones are recognised by
+  their map number. Auto attacks (Attack, Auto Shot, Shoot, Throw) never count as a cast, and creature types are read by
+  their number, whatever the client's language. Subzone and landmark lines need the subzone names of that client,
+  which are not written yet; `/au debug` says so on such a client.
+- **Fixed (#405):** *Crossroads* and *The Crossroads* are the same subzone: a leading "The" no longer keeps a place
+  tag, a landmark or a line from matching.
+- **Fixed (#258):** on an Italian client, *Scudo Divino*, *Scudo di Fulmini*, *Scudo di Mana* and the warrior's shield
+  skills are no longer taken for a buff; only *Parola del Potere: Scudo* is.
+
+For authors and developers:
+
+- **Changed (`Systems/LivingMemory.lua`, #333):** `LM.PASS_MIN` (30 s): `LeaveZone` takes back what the entry wrote
+  (`LM:TakeBack`) when the stay was shorter and did not end in death or flight. On a taxi (`Compat:OnTaxi()`) the
+  `ZONE_ENTER` handler only leaves the current zone (`LM.flying`); `CONTROL_GAINED` then `LM:Land()` enters the zone
+  of arrival (or the next tick of the memory, if control came back before `UnitOnTaxi` said so).
+  `Systems/Triggers.lua` offers no zone line on a taxi or for a zone already left, and offers one on landing.
+- **Changed (#334):** `LM:EnterZone` without a uiMapID reuses a place saved under its uiMapID with that name
+  (`LM:FindPlace`); `LM:Sanitize` merges a name-keyed place into the uiMapID place of the same name.
+- **Changed (#407):** `EnterZone(zone, { login = true })` (from `WORLD_ENTER` with `isLogin`) continues the visit when
+  the place is `LM:LastPlaceKey()`, the place with the latest end of visit.
+- **Changed (#411):** `LM:Data()` returns a read-only view for data of a newer `memories.version` and writes nothing
+  to it (ADR 0006).
+- **Added (#476):** `LM:MakeRoomForPermanent()` and the entry field `pin` (set by `LM:SetPermanent`). Saved data:
+  `memories.version` 3; migration 3 marks as `pin` every permanent memory whose source is not `addon`.
+- **Added (#335):** `ctx.zoneName` and `ctx.subzoneName` (and the same in `ctx.place`), the English names of the place:
+  the zone by uiMapID (`Place:EnglishNames`), both by `NS:RegisterPlaceNames({ locale, zones, subzones })`, a table of
+  the client's names (only the client's locale is used; the Italian table in `Data/Places.lua` is empty until the
+  names are read in game). The `zone` and `subzone` conditions, the selection index (`Engine.INDEX_DIMENSIONS`) and
+  `World:LandmarkAt` also compare them. `Triggers.SKIP_IDS` skips auto attacks by spellID; the creature type follows
+  the second value of `UnitCreatureType` (`NS.CREATURE_BY_ID`). `Place:LocaleNote()` writes the client's limits once
+  to `/au debug`.
+- **Changed (#405):** `NS.PlaceName(name)`, lower case without a leading "the", is how place names are compared by the
+  rules (`Engine.MatchPlace`), the index keys, the subzones of `Data/Places.lua` (`Place:SubzoneEntry`) and the
+  landmarks. `Data/Places.lua` now says *The Crossroads*. The data has five more pairs that differ only by the article
+  (*Temple of the Moon*, *Apothecarium*, *Cenarion Enclave*, *Temple Gardens*, *Cleft of Shadow*); the rules that list
+  both forms keep working.
+- **Changed (#258):** the Italian `buff` keyword is `parola del potere: scudo`, not `scudo`.
+- **Saved data:** `memories.version` 2 → 3 (`pin`, migration 3); `Config.SCHEMA_VERSION` stays 7.
+- **Tests:** new `Tests/TestLocale.lua` runs under an Italian client (`GetLocale` "itIT"); `TestMemory` has a test per
+  memory issue. Every new test fails on the code before this step.
+- **Docs:** ADR 0006, 0017, 0019 and 0028 amended; wiki *Memory and Journal*, *Languages* and *Interlocutor and Place*;
+  README; G1 checklist section FX3.
+
 ### Fixed: events, quests and promises (step FX-2, for 0.4.0)
 
 The event and quest findings of the review of 2026-12-06 (#524), step FX-2 of the [plan to 1.0](ROADMAP.md). Nothing

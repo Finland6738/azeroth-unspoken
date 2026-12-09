@@ -2,6 +2,10 @@
 
 - Status: Accepted
 - Date: 2026-10-29 (step S6c; GDD §5.2, §5.3, §5.4, §7.1, §7.2, §10; ADR 0004, 0005, 0015, 0016, 0017, 0018; issue #31)
+- Amended by step FX-3 (2026-12-08, #335, #405): on a client in another language the rules still match, because
+  `ctx.place` also gives the English names of the place: the zone by its uiMapID (the data's name for that number, even
+  unverified) and zone and subzone by a table of the client's names (`NS:RegisterPlaceNames`, the client's locale
+  only). Place names are compared by `NS.PlaceName`: lower case, without a leading "the".
 
 ## Context
 

@@ -22,6 +22,7 @@ local Engine = NS.Engine
 ---@field source "auto"|"user"|"addon" chi l'ha creato
 ---@field level? integer livello del personaggio in quel momento
 ---@field perm? boolean permanente: non si compatta mai
+---@field pin? boolean the player made it permanent (/au journal pin, the journal): a system never takes the mark back (FX-3 #476)
 
 ---@class AUMemoryPlace un luogo visitato
 ---@field key string chiave stabile: "map:<uiMapID>" se il client lo dà, altrimenti il nome della zona (issue #31)
@@ -66,7 +67,7 @@ local Engine = NS.Engine
 local LM = NS:RegisterModule("memory")
 NS.LivingMemory = LM
 
-LM.VERSION = 2                 -- forma dei dati in AzerothUnspokenCharacterDB.memories (2: luoghi per uiMapID, #31)
+LM.VERSION = 3                 -- forma dei dati in AzerothUnspokenCharacterDB.memories (2: luoghi per uiMapID, #31; 3: pin, #476)
 LM.MAX_ORDINARY = 500          -- ricordi ordinari per personaggio (GDD §7.4)
 LM.COMPACT_TO = 450            -- dopo una compattazione se ne tengono 450, così non si ripete a ogni ricordo
 LM.MAX_PERMANENT = 200         -- limite ai permanenti, che non si compattano
@@ -80,6 +81,8 @@ LM.TICK = 300                  -- ogni quanti secondi si aggiorna la fine della 
 LM.FLIGHT_HP = 0.35            -- uscire da una zona sotto questa salute (o in combattimento) è una fuga
 LM.DEATH_GAP = 60              -- due morti nella stessa zona più vicine di così sono un solo ricordo
 LM.RETURN_DELAY = 3            -- secondi dall'ingresso in zona al richiamo (come l'atmosfera di zona)
+LM.PASS_MIN = 30               -- FX-3 (#333): a zone left sooner than this was only crossed, not visited
+LM.LAND_SETTLE = 1             -- seconds between regaining control and reading UnitOnTaxi at the end of a flight
 LM.MAX_TAGS, LM.TAG_LEN, LM.ZONE_LEN, LM.FLAG_LEN = 6, 24, 64, 32
 
 ---@type table<string, integer> tipo -> importanza predefinita (1-5)
@@ -94,6 +97,7 @@ LM.session = nil
 LM.current = nil               -- { zone, key, since }: la zona in cui si trova il personaggio
 LM.visit = nil                 -- com'è la visita in corso (AUMemoryContext senza flag e sessione)
 LM.recalls = {}                -- [evento] = fn(memory, ctx) -> boolean: il ricordo che lo giustifica
+LM.flying = false              -- FX-3 (#333): on a taxi flight; the zones flown over are not visits
 
 ---------------------------------------------------------------------------
 -- Utilità
@@ -169,6 +173,14 @@ function LM:Data()
 		m = {}
 		c.memories = m
 	end
+	-- FX-3 (#411, ADR 0006): data written by a newer version is only read, never reshaped or normalised
+	-- (a view for the readers: the missing parts are empty tables of the view, not of the saved data)
+	if IsNumber(m.version) and m.version > self.VERSION then
+		self.readOnly = true
+		local function Part(k) return type(m[k]) == "table" and m[k] or {} end
+		return { version = m.version, nextId = m.nextId, entries = Part("entries"), places = Part("places"),
+			flags = Part("flags"), stats = Part("stats"), readOnlyView = true }
+	end
 	if type(m.entries) ~= "table" then m.entries = {} end
 	if type(m.places) ~= "table" then m.places = {} end
 	if type(m.flags) ~= "table" then m.flags = {} end
@@ -214,6 +226,13 @@ LM.migrations = {
 		end
 		m.places = places
 	end,
+	-- 3 (FX-3, #476): `pin` tells the player's own permanent memories from those a system recorded as permanent
+	-- (every system records them with source "addon"). A permanent memory of another source was pinned by the player.
+	[3] = function(m)
+		for _, e in pairs(type(m.entries) == "table" and m.entries or {}) do
+			if type(e) == "table" and e.perm == true and e.source ~= "addon" then e.pin = true end
+		end
+	end,
 }
 
 local function CleanEntry(e)
@@ -225,6 +244,7 @@ local function CleanEntry(e)
 		importance = IsNumber(e.importance) and Clamp(math.floor(e.importance), 1, 5) or 1,
 		tags = CleanTags(e.tags), source = LM.SOURCES[e.source] and e.source or "auto",
 		level = IsNumber(e.level) and math.floor(e.level) or nil, perm = e.perm == true or nil,
+		pin = e.perm == true and e.pin == true or nil,
 	}
 end
 
@@ -269,7 +289,7 @@ function LM:Sanitize()
 	local m = self:Data()
 	if not m then return 0 end
 	local v = tonumber(m.version) or 0
-	if v > self.VERSION then
+	if m.readOnlyView or v > self.VERSION then
 		self.readOnly = true
 		NS.Diagnostics:Error("memory", ("memories.version %d > %d: sola lettura"):format(v, self.VERSION))
 		return 0
@@ -307,6 +327,33 @@ function LM:Sanitize()
 		local clean = CleanPlace(key, p)
 		if clean then places[clean.key] = clean else dropped = dropped + 1 end
 	end
+	-- FX-3 (#334): a place saved under its name while the same place is saved under its uiMapID (a visit during a
+	-- loading screen, before this fix) is one place: the two records become the one with the uiMapID
+	local byName = {}
+	for key, p in pairs(places) do
+		if p.mapID then
+			local low = NS.Lower(p.name)
+			if not byName[low] or key < byName[low] then byName[low] = key end
+		end
+	end
+	local merged = {}
+	for key, p in pairs(places) do
+		local into = not p.mapID and byName[NS.Lower(key)]
+		if into then table.insert(merged, key) end
+	end
+	table.sort(merged)
+	for _, key in ipairs(merged) do
+		local p, into = places[key], places[byName[NS.Lower(key)]]
+		into.visits = into.visits + p.visits
+		into.deaths = into.deaths + p.deaths
+		if p.first < into.first then into.first = p.first end
+		if p.last > into.last then
+			into.last, into.arrived, into.lastOutcome, into.badKind, into.badId, into.prev =
+				p.last, p.arrived, p.lastOutcome, p.badKind, p.badId, p.prev
+		end
+		into.capital = into.capital or p.capital
+		places[key] = nil
+	end
 	m.places = places
 
 	-- i nomi dei flag sono sempre in minuscolo (HasFlag e ClearFlag li abbassano): un nome con le maiuscole,
@@ -341,7 +388,7 @@ end
 ---------------------------------------------------------------------------
 function LM:StartSession()
 	self.session = { startedAt = Now(), entries = {}, deaths = 0, levels = 0, zones = 0, zoneSet = {}, seq = 0 }
-	self.current, self.visit = nil, nil
+	self.current, self.visit, self.flying = nil, nil, false
 end
 
 ---@return boolean
@@ -404,7 +451,7 @@ function LM:Record(spec)
 	if persisted then
 		e.id = m.nextId
 		m.nextId = m.nextId + 1
-		if spec.perm == true and self:CountPermanent() < self.MAX_PERMANENT then e.perm = true end
+		if spec.perm == true then e.perm = self:MakeRoomForPermanent() or nil end
 		table.insert(m.entries, e)
 		self:Compact()
 	else
@@ -427,6 +474,34 @@ function LM:CountPermanent()
 		if e.perm then n = n + 1 end
 	end
 	return n
+end
+
+---FX-3 (#476): room for one more permanent memory that a system records (`Record` with `perm = true`). Under
+---MAX_PERMANENT there is room. At the limit the oldest of the least important permanent memories that a system made
+---(not `pin`) goes back to ordinary: it is not deleted, but compaction may later remove it. The player's own pins
+---(`pin`, SetPermanent) never lose their mark; when every permanent memory is a pin, the new memory stays ordinary. Either way the limit is reported once per session in the diagnostics (/au debug).
+---@return boolean room the new memory can be permanent
+function LM:MakeRoomForPermanent()
+	local m = self:Data()
+	local count, victim = 0, nil
+	for _, e in ipairs(m and m.entries or {}) do
+		if e.perm then
+			count = count + 1
+			if not e.pin and (not victim or e.importance < victim.importance
+				or (e.importance == victim.importance and (e.t < victim.t or (e.t == victim.t and e.id < victim.id)))) then
+				victim = e
+			end
+		end
+	end
+	if count < self.MAX_PERMANENT then return true end
+	if self.session and not self.session.permLimitReported then
+		self.session.permLimitReported = true
+		NS.Diagnostics:Error("memory", ("%d permanent memories: limit reached, %s"):format(count,
+			victim and "the oldest system one becomes ordinary" or "the new one stays ordinary"))
+	end
+	if not victim then return false end
+	victim.perm = nil
+	return true
 end
 
 ---Compattazione: oltre MAX_ORDINARY ricordi ordinari si tolgono i meno significativi (importanza più bassa e,
@@ -468,11 +543,13 @@ function LM:CapPermanent()
 	local extra = #perms - self.MAX_PERMANENT
 	if extra <= 0 then return end
 	table.sort(perms, function(a, b)
+		-- the player's pins last (FX-3 #476)
+		if (a.pin or false) ~= (b.pin or false) then return not a.pin end
 		if a.importance ~= b.importance then return a.importance < b.importance end
 		if a.t ~= b.t then return a.t < b.t end
 		return a.id < b.id
 	end)
-	for i = 1, extra do perms[i].perm = nil end
+	for i = 1, extra do perms[i].perm, perms[i].pin = nil, nil end
 end
 
 ---I flag oltre MAX_FLAGS: si dimenticano i più vecchi, quelli dell'utente per ultimi.
@@ -565,6 +642,7 @@ function LM:SetPermanent(id, on)
 	if on == nil then on = not e.perm end
 	if on and not e.perm and self:CountPermanent() >= self.MAX_PERMANENT then return false, "limit" end
 	e.perm = on or nil
+	e.pin = on or nil
 	if not on then self:Compact() end
 	if NS.JournalFrame then NS.JournalFrame:Refresh() end
 	return true
@@ -725,6 +803,12 @@ function LM:EnterZone(zone, opts)
 	local mapID = IsNumber(opts.mapID) and opts.mapID > 0 and math.floor(opts.mapID) or nil
 	local key = NS.Place and NS.Place.Key(mapID, zone) or zone
 	local m, now = self:Data(), Now()
+	if not mapID and not m.places[key] then
+		-- FX-3 (#334): the client gave no uiMapID (a loading screen): a place already saved under its uiMapID with this
+		-- name is the same place, not a new one with a false "first visit"
+		local _, known = self:FindPlace(zone)
+		if known then key = known end
+	end
 	if mapID and not m.places[key] and m.places[zone] and not m.places[zone].mapID then
 		-- adozione: il luogo salvato per nome diventa il luogo con questo uiMapID
 		local old = m.places[zone]
@@ -741,7 +825,13 @@ function LM:EnterZone(zone, opts)
 
 	local p, newVisit = m.places[key], false
 	if p then p.name = zone end
-	if not p then
+	-- what this entry changes, so that a brief passage can be taken back (FX-3 #333, LeaveZone)
+	local undo = { key = key, created = not p, sessionNew = not self.session.zoneSet[key] }
+	if p and opts.login and key == self:LastPlaceKey() then
+		-- FX-3 (#407): logging in where the character logged out continues that visit, however long ago
+		p.last = math.max(p.last or now, now)
+		undo = nil
+	elseif not p then
 		p = { key = key, mapID = mapID, name = zone, first = now, last = now, arrived = now, visits = 1, deaths = 0,
 			capital = IsCapital(zone, mapID) or nil }
 		m.places[key] = p
@@ -749,11 +839,15 @@ function LM:EnterZone(zone, opts)
 		self:CapPlaces()
 		local tags = { "visit" }
 		if p.capital then table.insert(tags, "capital") end
-		self:Record({ kind = "first_visit", zone = zone, tags = tags, t = now,
+		undo.entry = self:Record({ kind = "first_visit", zone = zone, tags = tags, t = now,
 			importance = p.capital and 4 or nil })
-		if p.capital then self:SetFlag("first_capital", "auto") end
+		if p.capital and not self:HasFlag("first_capital") then
+			undo.flag = self:SetFlag("first_capital", "auto") and "first_capital" or nil
+		end
 	elseif now - (p.last or 0) >= self.VISIT_GAP then
 		newVisit = true
+		undo.before = { prev = p.prev, lastOutcome = p.lastOutcome, badKind = p.badKind, badId = p.badId,
+			visits = p.visits, arrived = p.arrived, last = p.last }
 		p.prev = { last = p.last, bad = p.lastOutcome == "bad" or nil,
 			badKind = p.lastOutcome == "bad" and p.badKind or nil }
 		p.lastOutcome, p.badKind, p.badId = nil, nil, nil
@@ -761,12 +855,13 @@ function LM:EnterZone(zone, opts)
 		p.visits = p.visits + 1
 		p.arrived, p.last = now, now
 		-- un ritorno dopo poco è solo un momento della sessione; dopo un giorno merita un ricordo
-		self:Record({ kind = "return", zone = zone, tags = { "visit" }, t = now,
+		undo.entry = self:Record({ kind = "return", zone = zone, tags = { "visit" }, t = now,
 			importance = away >= self.RETURN_GAP and 2 or 1 })
 	else
 		p.last = math.max(p.last or now, now)
+		undo = nil
 	end
-	self.current = { zone = zone, key = key, since = now }
+	self.current = { zone = zone, key = key, since = now, undo = undo }
 	self.visit = SnapshotFor(p)
 	local s = self.session
 	if not s.zoneSet[key] then
@@ -776,7 +871,51 @@ function LM:EnterZone(zone, opts)
 	return self.visit, newVisit
 end
 
+---The place the character was in most recently (the one with the latest end of visit): where it logged out.
+---@return string? key
+function LM:LastPlaceKey()
+	local m = self:Data()
+	local best, bestKey
+	for key, p in pairs(m and m.places or {}) do
+		if IsNumber(p.last) and (not best or p.last > best or (p.last == best and key < bestKey)) then
+			best, bestKey = p.last, key
+		end
+	end
+	return bestKey
+end
+
+-- FX-3 (#333): a visit left within PASS_MIN seconds, that ended neither in death nor in flight, was only a passage
+-- (the corner of a zone crossed on the road): what its entry wrote is taken back. A new place is forgotten with its
+-- "first visit" memory, a return is undone, and the session does not count the zone.
+function LM:TakeBack(cur, p)
+	local undo = cur.undo
+	local m = self:Data()
+	if undo.entry then
+		local id = undo.entry.id
+		for i, e in ipairs(m.entries) do
+			if e.id == id then table.remove(m.entries, i); break end
+		end
+		for i, e in ipairs(self.session.entries) do
+			if e == undo.entry then table.remove(self.session.entries, i); break end
+		end
+	end
+	if undo.flag then m.flags[undo.flag] = nil end
+	if undo.created then
+		m.places[undo.key] = nil
+	elseif undo.before then
+		for _, k in ipairs({ "prev", "lastOutcome", "badKind", "badId", "visits", "arrived", "last" }) do
+			p[k] = undo.before[k]
+		end
+	end
+	if undo.sessionNew and self.session.zoneSet[undo.key] then
+		self.session.zoneSet[undo.key] = nil
+		self.session.zones = math.max(0, self.session.zones - 1)
+	end
+	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+end
+
 ---Il personaggio lascia la zona attuale. Uscire in combattimento o quasi morti è una fuga: la visita finisce male.
+---Una visita lasciata entro PASS_MIN secondi senza morte né fuga era solo un passaggio: non resta (FX-3 #333).
 ---@param fled? boolean
 function LM:LeaveZone(fled)
 	local cur = self.current
@@ -784,10 +923,14 @@ function LM:LeaveZone(fled)
 	local m = self:Data()
 	local p = m and m.places[cur.key]
 	if p then
-		p.last = Now()
-		if fled and p.lastOutcome ~= "bad" then
-			local e = self:Record({ kind = "flight", zone = cur.zone, tags = { "bad", "flight" } })
-			self:MarkBad(cur.key, "flight", e)
+		if not fled and cur.undo and p.lastOutcome ~= "bad" and Now() - cur.since < self.PASS_MIN then
+			self:TakeBack(cur, p)
+		else
+			p.last = Now()
+			if fled and p.lastOutcome ~= "bad" then
+				local e = self:Record({ kind = "flight", zone = cur.zone, tags = { "bad", "flight" } })
+				self:MarkBad(cur.key, "flight", e)
+			end
 		end
 	end
 	self.current = nil
@@ -807,6 +950,8 @@ end
 
 ---Aggiorna la fine della visita in corso (così una ricarica o una disconnessione non la perdono).
 function LM:Touch()
+	-- a landing whose CONTROL_GAINED came while UnitOnTaxi still said "flying" is caught here (FX-3 #333)
+	if self.flying and NS.Compat:OnTaxi() == false then self:Land() end
 	if not self:Enabled() or not self.current then return end
 	local m = self:Data()
 	local p = m.places[self.current.key]
@@ -870,7 +1015,9 @@ local handlers = {}
 
 function handlers.WORLD_ENTER(env)
 	local c = env.context
-	local snap, newVisit = LM:EnterZone(c.zone, { mapID = c.mapID })
+	-- a loading screen ends any flight (World:CheckFlightEnd does the same)
+	LM.flying = false
+	local snap, newVisit = LM:EnterZone(c.zone, { mapID = c.mapID, login = c.isLogin == true })
 	-- una schermata di caricamento (portale, nave, zeppelin, pietra del ritorno, uscita da un'istanza) manda
 	-- PLAYER_ENTERING_WORLD, non sempre seguito da ZONE_ENTER: in quel caso il ritorno in una zona nota si offre da
 	-- qui (#47). All'accesso e dopo una ricarica no: non è un ritorno, è il primo momento della sessione.
@@ -879,12 +1026,35 @@ end
 
 function handlers.ZONE_ENTER(env)
 	if not LM:Enabled() then return end
+	-- FX-3 (#333): a zone flown over on a taxi is not a visit. The zone of departure ends here (not as a flight: the
+	-- character is safe on its mount); the zone of arrival is entered when the flight ends (CONTROL_GAINED).
+	if NS.Compat:OnTaxi() == true then
+		LM.flying = true
+		LM:LeaveZone(false)
+		return
+	end
 	-- fuga: si esce da una zona in combattimento o con poca salute (non da morti: la morte è già un esito)
 	local ratio = HealthRatio()
 	local dead = NS.Compat.SafeCall("UnitIsDeadOrGhost", "player") == true
 	local fled = not dead and (InCombat() or (ratio ~= nil and ratio < LM.FLIGHT_HP))
 	local snap, newVisit = LM:EnterZone(env.context.zone, { fled = fled, mapID = env.context.mapID })
 	if newVisit and snap and snap.repeatVisit then LM:OfferReturn(snap.key) end
+end
+
+---The end of a taxi flight (FX-3 #333): once UnitOnTaxi says the character is down, the zone it is in is entered.
+---A flight that stays inside one zone keeps that visit going: the zone was never left.
+function LM:Land()
+	if not self.flying or NS.Compat:OnTaxi() == true then return end
+	self.flying = false
+	if not self:Enabled() then return end
+	local zone = NS.Compat.SafeCall("GetRealZoneText") or NS.Compat.SafeCall("GetZoneText")
+	local mapID = NS.Place and NS.Place:ReadMap() or nil
+	local snap, newVisit = self:EnterZone(type(zone) == "string" and zone or nil, { mapID = mapID })
+	if newVisit and snap and snap.repeatVisit then self:OfferReturn(snap.key) end
+end
+
+function handlers.CONTROL_GAINED()
+	if LM.flying then NS.Compat.After(LM.LAND_SETTLE, function() LM:Land() end) end
 end
 
 function handlers.PLAYER_DEATH()

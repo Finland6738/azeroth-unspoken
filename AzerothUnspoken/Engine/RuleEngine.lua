@@ -19,6 +19,22 @@ local function MatchValue(expected, actual)
 	return expected == actual
 end
 
+-- FX-3 (#335, #405): a place name of a rule against the place: the client's names and their English names (zoneName,
+-- subzoneName: by uiMapID or by the table of localised names, Systems/Place.lua), compared by NS.PlaceName
+local function MatchPlace(expected, a, b, c, d)
+	if type(expected) == "table" then
+		for _, e in ipairs(expected) do
+			if MatchPlace(e, a, b, c, d) then return true end
+		end
+		return false
+	end
+	if type(expected) ~= "string" then return MatchValue(expected, a) or MatchValue(expected, b) end
+	local want = NS.PlaceName(expected)
+	return (type(a) == "string" and NS.PlaceName(a) == want) or (type(b) == "string" and NS.PlaceName(b) == want)
+		or (type(c) == "string" and NS.PlaceName(c) == want) or (type(d) == "string" and NS.PlaceName(d) == want)
+end
+Engine.MatchPlace = MatchPlace
+
 -- testo contenuto (senza pattern) in uno dei valori
 local function ContainsAny(patterns, value)
 	if not value then return false end
@@ -98,7 +114,8 @@ local SUB_SPECIAL = {
 			end
 			return false
 		end,
-		zone = function(v, p) return MatchValue(v, p.zone) or MatchValue(v, p.subzone) end,
+		zone = function(v, p) return MatchPlace(v, p.zone, p.subzone, p.zoneName, p.subzoneName) end,
+		subzone = function(v, p) return MatchPlace(v, p.subzone, p.subzoneName) end,
 		-- true = uno scontro in corso (o appena finito, per lastEncounter); una stringa o un elenco = per nome
 		encounter = function(v, p)
 			if type(v) == "boolean" then return (p.encounter ~= nil) == v end
@@ -166,7 +183,8 @@ local SPECIAL = {
 	levelMax = function(v, ctx) return (ctx.level or 0) <= v end,
 	intensityMin = function(v, ctx) return (ctx.intensity or 50) >= v end,
 	intensityMax = function(v, ctx) return (ctx.intensity or 50) <= v end,
-	zone     = function(v, ctx) return MatchValue(v, ctx.zone) or MatchValue(v, ctx.subzone) end,
+	zone     = function(v, ctx) return MatchPlace(v, ctx.zone, ctx.subzone, ctx.zoneName, ctx.subzoneName) end,
+	subzone  = function(v, ctx) return MatchPlace(v, ctx.subzone, ctx.subzoneName) end,
 	spell    = function(v, ctx) return ContainsAny(v, ctx.spell) end,
 	targetName = function(v, ctx) return ContainsAny(v, ctx.target) end,
 	-- C0h (ADR 0055): the cast went to the character itself (true) or to someone else (false). Only a cast of the

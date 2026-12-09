@@ -41,6 +41,10 @@ local SKIP = {
 	["auto shot"] = true, ["attack"] = true, ["shoot"] = true, ["tiro automatico"] = true,
 	["attacco"] = true, ["tiro"] = true,
 }
+-- FX-3 (#335): the same by spellID, for every client language (Classic Era numbers: Attack, Auto Shot, Shoot with a
+-- wand, Shoot with a bow, a gun or a crossbow, Throw). The names above stay for a client that gives no spellID.
+local SKIP_IDS = { [6603] = true, [75] = true, [5019] = true, [3018] = true, [2764] = true }
+Triggers.SKIP_IDS = SKIP_IDS
 
 -- C0g (ADR 0054): i gesti con cui una classe si cura o si prepara da sé senza un incantesimo delle liste (tipi di
 -- Data/Vocabulary.lua). Diventano l'evento indicato solo per le classi le cui frasi li dicono bene (classes, nil =
@@ -145,7 +149,7 @@ function handlers.SPELL_CAST(env)
 	local name = c.spell
 	if type(name) ~= "string" then return end
 	local lower = NS.Lower(name)
-	if SKIP[lower] or NS.db.ignored[lower] then return end
+	if SKIP_IDS[c.spellID] or SKIP[lower] or NS.db.ignored[lower] then return end
 
 	local kind = NS:ClassifySpell(name)
 	local inCombat = InCombat()
@@ -217,14 +221,32 @@ function handlers.LEVEL_UP(env)
 	NS.Compat.After(1, function() Fire("levelup", { level = env.context.level }) end)
 end
 
+-- FX-3 (#333): a zone flown over on a taxi gets no zone line; the zone of arrival speaks when the flight ends
+local function ZoneLine(zone)
+	if not zone or zone == lastZone or NS.Compat:OnTaxi() == true then return end
+	lastZone = zone
+	NS.Compat.After(3, function()
+		-- still there, and still on the ground: a zone crossed in a few seconds says nothing
+		local now = NS.Compat.SafeCall("GetRealZoneText") or NS.Compat.SafeCall("GetZoneText")
+		if now ~= nil and now ~= zone or NS.Compat:OnTaxi() == true then
+			-- not spoken: the next entry into this zone may speak (unless another zone was entered since)
+			if lastZone == zone then lastZone = nil end
+			return
+		end
+		if not InCombat() then Fire("zone") end
+	end)
+end
+
 function handlers.ZONE_ENTER(env)
-	local zone = env.context.zone
-	if zone and zone ~= lastZone then
-		lastZone = zone
-		NS.Compat.After(3, function()
-			if not InCombat() then Fire("zone") end
-		end)
-	end
+	ZoneLine(env.context.zone)
+end
+
+function handlers.CONTROL_GAINED()
+	NS.Compat.After(1, function()
+		if NS.Compat:OnTaxi() ~= true then
+			ZoneLine(NS.Compat.SafeCall("GetRealZoneText") or NS.Compat.SafeCall("GetZoneText"))
+		end
+	end)
 end
 
 for eventType, fn in pairs(handlers) do

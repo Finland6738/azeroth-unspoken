@@ -451,7 +451,7 @@ T.run("schemaVersion perso: le migrazioni non rifanno ciò che è già fatto", f
 	T.eq(c.personality.traits, nil, "and no field is added")
 	T.eq(c.emotion.values, "future", "emotion v2 untouched")
 	T.eq(c.relationships.players, "future", "relationships v4 untouched")
-	T.ok(c.memory ~= nil and c.memories.version == 2, "the other sections are completed as usual")
+	T.ok(c.memory ~= nil and c.memories.version == NS.LivingMemory.VERSION, "the other sections are completed as usual")
 	AzerothUnspokenDB, AzerothUnspokenCharacterDB = nil, nil
 	Config:Load()
 end)

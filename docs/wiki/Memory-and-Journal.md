@@ -8,8 +8,8 @@ The addon keeps only **significant moments**, never chat text. For example:
 
 | Memory | When it is saved |
 |---|---|
-| **First visit** | the first time you enter a zone (a capital counts more) |
-| **Return** | you come back to a zone after at least a day away |
+| **First visit** | the first time you enter a zone (a capital counts more). Zones flown over on a flight path do not count, nor a zone you only cross: leaving it within 30 seconds, without dying or fleeing, takes the visit back |
+| **Return** | you come back to a zone after at least a day away. Logging in where you logged out is not a return: the visit goes on |
 | **Death** | you die (two deaths in the same zone within a minute count as one) |
 | **Flight** | you leave a zone in combat or with low health (below about a third) |
 | **Level reached** | you gain a level (every tenth level is a milestone) |
@@ -114,7 +114,7 @@ The addon asks you to **repeat the same command within 15 seconds** to confirm. 
 
 ## Limits
 
-To keep things light, the journal keeps up to **500 ordinary memories** per character. Above that, the least significant and oldest ones are dropped first. **Permanent** memories are never dropped (up to 200). Up to 300 places and 1,000 flags are kept. Small moments of low importance stay only in the **Session** tab.
+To keep things light, the journal keeps up to **500 ordinary memories** per character. Above that, the least significant and oldest ones are dropped first. **Permanent** memories are never dropped (up to 200). When 200 are permanent and the addon records another permanent one (a vow, a title, the end of a story), the oldest permanent memory the addon recorded becomes ordinary again (it is not deleted) and `/au debug` reports it; the memories you pinned yourself always stay permanent, and when all 200 are yours the new one stays ordinary. Up to 300 places and 1,000 flags are kept. Small moments of low importance stay only in the **Session** tab.
 
 ## Settings
 
