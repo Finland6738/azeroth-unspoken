@@ -1,6 +1,6 @@
 # Azeroth Unspoken Architecture
 
-This document describes how the addon is built **today, on `main`** (version 0.3.4, with the changes of [Unreleased](../CHANGELOG.md#unreleased) for 0.4.0), and where the things the [roadmap](../ROADMAP.md) plans will plug in. The parts that are not there yet are marked as *planned*. For the reasons behind the choices see the [ADRs](adr/README.md); for the product specification, the [GDD](Immersion_Director_GDD_v1.0.md) (in Italian; §11 is the Lua architecture).
+This document describes how the addon is built **today, on `main`** (version 0.3.4, with the changes of [Unreleased](../CHANGELOG.md#unreleased) for 0.3.5), and where the things the [roadmap](../ROADMAP.md) plans will plug in. The parts that are not there yet are marked as *planned*. For the reasons behind the choices see the [ADRs](adr/README.md); for the product specification, the [GDD](Immersion_Director_GDD_v1.0.md) (in Italian; §11 is the Lua architecture).
 
 ## Contents
 
