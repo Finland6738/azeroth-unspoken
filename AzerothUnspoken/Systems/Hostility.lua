@@ -392,7 +392,8 @@ function R:Hostility(fact)
 	if fact.named or victim then
 		if not victim then
 			victim = { first = now, last = now, count = 0, met = self:Circumstances(), town = fact.town }
-			d.npcs[fact.npcID] = victim
+			-- M-12 (#482): counted and listed in its town (the prune waits for the end of this fact)
+			self:NewNpc(fact.npcID, victim)
 			if fact.name then victim.name = Text(fact.name, R.NAME_LEN) end
 		end
 		Wrong(self, fact.npcID, hostStruck and "attack_host" or "attack", true)
@@ -436,7 +437,7 @@ function R:Hostility(fact)
 		end
 	end
 	if fact.town then self:UpdateTitle(fact.town) end
-	self:CompactNPCs()
+	self:CompactNPCs(true)
 	self:Changed()
 	if notice then self:FoeNotice(notice, unpack(args)) end
 	return notice
@@ -633,8 +634,10 @@ end
 local function Died(f, by)
 	if by == "me" or by == "pet" then
 		f.killed = true
-	elseif by == "unknown" and SafeCall("IsInGroup") ~= true and SafeCall("UnitIsTapDenied", "target") ~= true then
-		-- UNIT_DIED says nothing of the killer: the character alone on an untapped target
+	elseif by == "unknown" and SafeCall("IsInGroup") ~= true and Compat.Readable(SafeCall("UnitGUID", "target")) == f.guid
+		and SafeCall("UnitIsDeadOrGhost", "player") ~= true and SafeCall("UnitIsTapDenied", "target") ~= true then
+		-- UNIT_DIED says nothing of the killer: the character alone on an untapped target. B-15 (#349): the tap is read
+		-- on the dead unit only, so it must still be the target (not one chosen after it), and the character alive
 		f.killed = f.killed or "alone"
 	elseif by == "other" then
 		-- someone else's kill: no fallback at the end may give it to the character
@@ -667,8 +670,10 @@ function H.Finish()
 	local f = H.fight
 	H.fight = nil
 	if not f then return end
+	-- B-15 (#349): never while the character lies dead (someone else finished the target)
 	if f.killed == nil and SafeCall("UnitGUID", "target") == f.guid and SafeCall("UnitIsDead", "target") == true
-		and SafeCall("UnitIsTapDenied", "target") == false and SafeCall("IsInGroup") ~= true then
+		and SafeCall("UnitIsTapDenied", "target") == false and SafeCall("IsInGroup") ~= true
+		and SafeCall("UnitIsDeadOrGhost", "player") ~= true then
 		f.killed, f.engaged = "alone", true
 	end
 	if H.pending then Resolve(H.pending) end
@@ -693,8 +698,12 @@ EventBus:AddSource("PLAYER_ENTER_COMBAT", { normalize = function()
 	if not Watching() then return nil end
 	return "FOE_SIGNAL", { who = "me" }
 end })
-EventBus:AddSource("UNIT_COMBAT", { normalize = function(unit, action)
+-- M-11 (#481): registered for the character and the target only (RegisterUnitEvent), and quiet once the fight is
+-- engaged and past its opening window: nothing after that reads a blow, so a long fight publishes nothing per hit
+EventBus:AddSource("UNIT_COMBAT", { unit = { "player", "target" }, normalize = function(unit, action)
 	if (unit ~= "player" and unit ~= "target") or not Watching() then return nil end
+	local f = H.fight
+	if f and f.engaged and Clock() > f.t0 + R.config.hostility.opening then return nil end
 	if type(action) ~= "string" or Compat.IsSecret(action) or NOT_A_BLOW[action] then return nil end
 	return "FOE_SIGNAL", { who = unit == "player" and "them" or "target" }
 end })

@@ -1830,6 +1830,36 @@ Costruito e provato solo fuori dal gioco.
   dicono che il narratore è in pausa; la **x** nasconde la scatola e la ripresa non la riporta. Il tasto di pausa e il
   pulsante dicono la stessa cosa (II / triangolo). **Segnala:** un controllo che non fa ciò che dice la sua icona.
 
+## FX6: relazioni, PNG e compagno (step FX-6: issue #347, #349, #351, #355, #421, #422, #426, #432, #482, #487, #481, #540)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX6.1 · Il colpo d'altri (#349).** Attacca un mostro con un nome e, a metà scontro, prendi come bersaglio un'altra
+  creatura mentre un altro giocatore finisce il primo. **Atteso:** nessun «è caduto per mano tua». Poi fatti uccidere da una
+  nemesi e, da morto e senza bersaglio, lascia che un altro la uccida: **Atteso:** la storia della nemesi **non** si chiude.
+  **Segnala:** se `UNIT_DIED` arriva anche per unità che non stavi combattendo.
+- **FX6.2 · Nessun lutto per chi uccidi (#351).** Attacca e uccidi un PNG neutrale che era almeno Amico. **Atteso:** nessuna
+  pagina di lutto nel diario; solo l'avviso della mano tua.
+- **FX6.3 · L'oste che vende (#355).** Con un oste fuori dal registro: fissa la locanda, poi compragli qualcosa e fai `/au who`
+  su di lui. **Atteso:** il ruolo resta **oste**, anche dopo `/reload`.
+- **FX6.4 · La mezzanotte dei limiti (#487).** Dopo mezzanotte (ora locale) parla più volte con lo stesso PNG. **Atteso:** i
+  limiti del giorno ripartono a mezzanotte locale, non all'una o alle due.
+- **FX6.5 · Il reame in caricamento (#422).** Entra in gioco e apri subito la lista delle persone. **Atteso:** le chiavi dei
+  giocatori del tuo reame hanno il nome del reame («Nome-Reame»), anche quelle create nei primi secondi.
+- **FX6.6 · Il famiglio ribattezzato (#426).** Da cacciatore, rinomina il famiglio mentre è fuori. **Atteso:** nella scheda il
+  legame resta (stesse ore, stesso stadio) con il nuovo nome. Doma un'altra bestia di un'altra specie e dalle il vecchio nome:
+  **Atteso:** un legame nuovo. **Segnala:** il GUID del famiglio (`/au debug`), per capire se il numero della specie è lì.
+- **FX6.7 · Le ore senza combattere (#426).** Tieni fuori il famiglio per un'ora senza combattere, poi `/reload`. **Atteso:**
+  le ore del legame sono cresciute di circa un'ora.
+- **FX6.8 · I nomi italiani dei luoghi (#540).** Con un client in italiano (se Forever ne ha uno): entra a **Borgodoro**, al
+  **Crocevia**, alla **Baia del Bottino** e in una valle di Orgrimmar; `/au place` e `/au debug`. **Atteso:** il nome inglese
+  del luogo compare e il punto di riferimento parla. **Segnala:** ogni nome del client diverso da quello della tabella di
+  `Data/Places.lua`.
+- **FX6.9 · Un dialogo muto (#432).** Apri un dialogo con un PNG che non ha battute adatte. **Atteso:** la finestra si chiude e
+  la familiarità del PNG non cambia.
+- **FX6.10 · Uno scontro lungo (#481).** Un combattimento di qualche minuto (meglio in incursione) con `/au debug` aperto prima
+  e dopo. **Atteso:** nessun errore, nessun rallentamento; l'avviso di attacco a un PNG resta giusto.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

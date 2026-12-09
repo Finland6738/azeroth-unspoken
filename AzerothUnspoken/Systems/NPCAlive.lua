@@ -644,17 +644,18 @@ function N:Open()
 	local s = self.session
 	local ok, why = self:Allowed(true)
 	if not ok then self:End(why == "combat" and "combat" or "disabled"); return false, why end
+	local R = s.who.kind == "npc" and NS.Relationships or nil
 	if s.who.kind == "npc" then
-		-- l'interazione reale cambia la relazione e conta una volta; un dialogo di prova non scrive niente
-		local R = NS.Relationships
 		local before = R and R:Get("npc", s.who.npcID)
 		s.first = before == nil or (before.talks or 0) == 0
-		if R then R:RecordNPC(s.who.npcID, s.who.name, "ambient", true) end
 	end
 	if not ShowNode(self, s, s.script.start) then
 		self:End("no_line")
 		return false, "no_line"
 	end
+	-- l'interazione reale cambia la relazione e conta una volta; un dialogo di prova non scrive niente. B-57 (#432): only
+	-- once a line is shown: a talk with nothing to say changes nothing
+	if R then R:RecordNPC(s.who.npcID, s.who.name, "ambient", true) end
 	self:SetState("opened")
 	if NS.Pacing then NS.Pacing:Note(GetTime()) end   -- il narratore resta in silenzio: è un momento esplicito
 	Arm(self, s, self.IDLE_SECONDS)

@@ -189,8 +189,8 @@ T.run("companion: the numbers, stages and lists are data", function()
 	T.eq(c.pet.callGap, 60, "one value tuned")
 	T.eq(c.grief.band, "friend", "an unknown band ignored")
 	C:RegisterData({ pet = { callGap = 1200 } })
-	T.eq(R.VERSION, 12, "relationships.version 12 (N8 made it 8: pets, letterT, mourned, letter; #112 9: seen.guid; ADR 0061 10: romance, beloved; ADR 0062 11: samesex; FX-1 12)")
-	T.eq(Config.characterDefaults.relationships.version, 12, "the defaults follow")
+	T.eq(R.VERSION, 13, "relationships.version 13 (FX-6 13: pet species, petNext; N8 made it 8: pets, letterT, mourned, letter; #112 9: seen.guid; ADR 0061 10: romance, beloved; ADR 0062 11: samesex; FX-1 12)")
+	T.eq(Config.characterDefaults.relationships.version, 13, "the defaults follow")
 	T.ok(Config.defaults.relations.companion == true and Config.defaults.relations.letters == true, "both options on by default")
 end)
 
@@ -760,7 +760,7 @@ T.run("saved data: version 8, pets cleaned and capped, no GUID; version 7 loads;
 	R:Reset("npcs")
 	T.eq(next(R:Data().pets), nil, "reset npcs: the pets go too")
 	-- a newer version: read only, and the module keeps nothing
-	NS.cdb.relationships = { version = 13, npcs = {}, players = {}, pets = { [1] = { future = true } } }
+	NS.cdb.relationships = { version = 14, npcs = {}, players = {}, pets = { [1] = { future = true } } }
 	R:Sanitize()
 	T.eq(R.readOnly, true, "a newer version: read only")
 	Call()
@@ -818,4 +818,55 @@ T.run("companion: /au debug status and the options grid", function()
 		end
 	end
 	NS.db.locale = "en"
+end)
+
+T.run("FX-6 B-16 (#351): no mourning for an NPC of the character's own fight", function()
+	Fresh()
+	Npc(4101, "Victim", "friend")
+	local H = R.Watch
+	H.fight = { snap = { npcID = 4101 } }
+	T.eq(C:NpcDied(4101, "Victim"), false, "the target of the fight in progress: not mourned")
+	H.fight, H.pending = nil, { snap = { npcID = 4101 } }
+	T.eq(C:NpcDied(4101, "Victim"), false, "the fight waiting to be settled: not mourned")
+	H.pending = nil
+	T.eq(C:NpcDied(4101, "Victim"), true, "no fight with them: mourned")
+end)
+
+T.run("FX-6 B-54 (#426): a rename keeps the bond, a new animal does not inherit it, ids never come back", function()
+	Fresh()
+	Call()
+	local id = C.pet.id
+	C:Pet(id).hours = 5
+	P.pet.name = "Fenris"
+	FIRE("UNIT_NAME_UPDATE", "pet")
+	ADVANCE(2)
+	T.eq(C.pet.id, id, "the same record")
+	T.eq(C:Pet(id).name, "Fenris", "renamed")
+	T.ok(C:Pet(id).hours >= 5, "the hours kept")
+	T.eq(C:Pet(id).species, 1234, "the kind of animal from the GUID, not the GUID")
+	-- another wolf of another kind, with the old record's name: a new bond
+	P.pet = nil
+	FIRE("UNIT_PET", "player")
+	ADVANCE(C.LINGER + 2)
+	Call({ name = "Fenris", guid = "Pet-0-3134-0-6-5678-0000AAAA09" })
+	T.ok(C.pet.id ~= id, "a new animal: a new record")
+	T.eq(C:Pet(C.pet.id).hours, 0, "no inherited hours")
+	-- the ids: a counter, never one used before
+	local d = R:Data()
+	local top = C.pet.id
+	d.pets[top] = nil
+	T.ok(R.NextPetId(d) > top, "the highest id let go is not reused")
+	d.petNext = nil
+	R:Sanitize()
+	T.ok(R:Data().petNext > id, "the counter starts past the ids kept")
+end)
+
+T.run("FX-6 B-54 (#426): the hours count on leaving the world, with no fight", function()
+	Fresh()
+	Call()
+	local rec = C:Pet(C.pet.id)
+	local before = rec.hours
+	ADVANCE(3600)
+	FIRE("PLAYER_LEAVING_WORLD")
+	T.ok(rec.hours - before > 0.9, "an hour of role-play counted (" .. (rec.hours - before) .. ")")
 end)

@@ -56,7 +56,7 @@ Bonds with NPCs grow **by themselves** from what you actually do together:
   many things you sell);
 - flights, inns and training (a banker adds nothing).
 
-Quests handed in or taken one after another with the same NPC all count. Growth slows down with repetition and has daily limits, so a hundred clicks on a vendor do not make you best friends. If you do not see an NPC for a couple of weeks, familiarity slowly fades, never below a small floor.
+Quests handed in or taken one after another with the same NPC all count. Growth slows down with repetition and has daily limits, so a hundred clicks on a vendor do not make you best friends. The day of those limits is your **local** day: they start again at your midnight. If you do not see an NPC for a couple of weeks, familiarity slowly fades, never below a small floor, and never by more than a month's worth in one go (so a computer clock set wrongly far ahead cannot wipe your bonds).
 
 All of this is **narration only**: an NPC never behaves differently in the game because of a relationship. What changes is what the narrator, the dialogue window and the journal say.
 
@@ -109,7 +109,7 @@ With the **Attraction axis** on, you can lead a romance yourself (setting **Acti
 - **Ending it.** Only you can end it: **End the romance** in your beloved's detail (it asks first), or `/au romance end` twice within 30 seconds. The vow, if made, stays in your journal; you can court again after 30 days.
 - **The tone.** *Courteous* by default; *Intimate* moments fade to black. *Explicit* exists only behind a two-step 18+ consent, off by default, and only with a separate optional pack, `AzerothUnspoken_Romance18`. That pack is **never on CurseForge**: from 0.3.4 it is a zip of its own, `AzerothUnspoken_Romance18-<version>.zip`, on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases) on GitHub, unzipped into `AddOns` like the other folders. It holds a few samples, mature and never graphic, and stays silent until the consent is on and the tone is *Explicit*; turning the consent off silences it at once. Authors can write their own texts for it: see its `README.md`.
 
-The journal keeps the declaration, the first date, a jealousy, an ending and a first refusal, with no names. The romantic answers are about forty-five gestures and words (a look, a compliment, a small gift found on the road, a walk, an invitation, a few of them by the NPC's trade); the NPC answers in the voice of their temperament or trade, the romance window tells each moment in a few sentences (the NPC's quoted words in the NPC's colour), and now and then a private thought follows. Every line exists in Italian and English, Courteous or Intimate. The saved relationships are version 12: an older version of the addon reads them but does not change them.
+The journal keeps the declaration, the first date, a jealousy, an ending and a first refusal, with no names. The romantic answers are about forty-five gestures and words (a look, a compliment, a small gift found on the road, a walk, an invitation, a few of them by the NPC's trade); the NPC answers in the voice of their temperament or trade, the romance window tells each moment in a few sentences (the NPC's quoted words in the NPC's colour), and now and then a private thought follows. Every line exists in Italian and English, Courteous or Intimate. The saved relationships are version 13: an older version of the addon reads them but does not change them.
 
 **Who is never courted.** Children are never part of a romance: not by the romantic answers, not by the slow attraction of the axis, never with a vow. The addon leaves out an NPC on its list (a few children, by number), one the addon's own register marks, and any NPC whose name has a word such as *Orphan*, *Child*, *Boy*, *Girl* or *Lil* (in Italian *Orfano*, *Bambina*...). An NPC left out by mistake only misses romance. A role you give an NPC by hand with `/au talk role` opens the ambient dialogue, but never the romantic answers: those need a role the game itself showed. If an older version let attraction grow with such an NPC, it is cleared when you log in.
 
@@ -186,9 +186,9 @@ Nothing changes in the game: the nemesis fights as it always did. Who killed you
 
 ### Your companion pet
 
-A hunter's beast or a warlock's demon is more than a spell: the addon keeps a **bond** with each pet you have, by its name.
+A hunter's beast or a warlock's demon is more than a spell: the addon keeps a **bond** with each pet you have, by its name and its kind. **Renaming** a pet while it is out keeps its bond; a new animal of another kind with an old pet's name starts a bond of its own.
 
-- The bond **grows with the hours the pet spends out with you**: *a new companion*, then *a familiar presence* (about 2 hours), *a trusted companion* (about 12) and *a bond beyond words* (about 40). Each step brings a line of your inner voice; the last two are written in the [[journal|Memory-and-Journal]].
+- The bond **grows with the hours the pet spends out with you**, fighting or not (the hours are counted after each fight and when you log out or reload): *a new companion*, then *a familiar presence* (about 2 hours), *a trusted companion* (about 12) and *a bond beyond words* (about 40). Each step brings a line of your inner voice; the last two are written in the [[journal|Memory-and-Journal]].
 - **Calling** it and **dismissing** it bring a short thought now and then (at most once in twenty minutes for each pet; never when the pet is simply there as you log in, or on a flight path).
 - A hunter's pet has a **mood** (happy, content, unhappy): when it changes, your character may notice. A demon has none.
 
@@ -199,7 +199,7 @@ Nothing changes in the game: the pet behaves as always. Turn the lines off with 
 The narrator **mourns once** for each loss, with a line of your inner voice, a page in the [[journal|Memory-and-Journal]] and, with the verses pack installed, a **lament** in your [[songbook|Literary-Forms]] (a private notice gives its title). A grief that comes in a fight waits for the fight to end.
 
 - **Your pet dies.** Once for each death; a pet you bring back can be mourned again another time. A pet that was already dead when you logged in is not mourned.
-- **An NPC you were close to** (Friend or above, never one you attacked) is found dead: you target them while they lie dead, or they die while you are looking at them. Not again for a month for the same NPC, at most three a session. The journal page is kept for good.
+- **An NPC you were close to** (Friend or above, never one you attacked, and never one who dies in your own fight with them) is found dead: you target them while they lie dead, or they die while you are looking at them. Not again for a month for the same NPC, at most three a session. The journal page is kept for good.
 - **A group member dies** beside you (in a party or a raid, in the open world, a dungeon or a raid; not in a battleground or an arena): one lament for each loss, at most one every five minutes (a wipe is one lament), not again for the same person for a quarter of an hour. The line may say their name, and if they are in your list it follows how you stand with them; the journal page only says *a companion of the road* and keeps **no name**. A hidden identity, a feigned death or a death the game does not confirm is never mourned.
 
 These deaths are read **without a combat log**, from the game's death signal and the group's list: this reading is **not yet confirmed in the real client** (nor tried with two players in a group). A character who avoids the topic of death hears none of these lines.
@@ -433,7 +433,7 @@ Names can be `Name` or `Name-Realm`. NPCs are written `npc:` plus their number, 
 - **Recognise nearby** writes nothing, never adds a person and never reads a hidden identity.
 - For people in your list the addon keeps the **identity code** the game gives a player, only in this character's saved data: never shown, exported, sent or shared with the account. It only lets the addon ask you whether a known name is a new character or a known person has a new name; it changes nothing by itself and keeps no code of a stranger.
 - A nemesis keeps only its NPC number, its name, the state of its story and the times, with the other stories; nothing of a fight is saved.
-- A pet keeps its name, its family, the hours together, its bond and how many times it died; an NPC keeps when you last mourned them and when they last wrote. A letter in the journal keeps only the writer's number and which letter it is. Nothing of a group member is saved: the journal page of their loss has no name.
+- A pet keeps its name, its family, its kind (the game's number for that kind of creature, never anything that identifies the one pet), the hours together, its bond and how many times it died; an NPC keeps when you last mourned them and when they last wrote. A letter in the journal keeps only the writer's number and which letter it is. Nothing of a group member is saved: the journal page of their loss has no name.
 
 See [[Privacy and Data|Privacy-and-Data]].
 
@@ -507,7 +507,7 @@ See [[Privacy and Data|Privacy-and-Data]].
 
 ## Tips
 
-- The list holds up to 1,000 NPCs and 300 players per character (and 300 in the account's shared list). If a saved list is longer than that, the addon cuts it when you log in: people you chose something about are never removed, the others go first, the least observed first, and `/au debug` says it happened.
+- The list holds up to 1,000 NPCs and 300 players per character (and 300 in the account's shared list). If a saved list is longer than that, the addon cuts it when you log in: people you chose something about (a label, a note, tags, a feeling, traits or a role) and those the story still needs (a promise, a favour, a grudge, a romance) are never removed, the others go first, the least observed first, and `/au debug` says it happened.
 - Playing several characters and want the same opinions of your friends? Try **Share with the account**, then `/au relationships share all` on the character that has them. Want one character to see a person differently? Use the scope button of that person.
 - Players you saved with an older version keep everything: your choices and the old count and last-seen date are moved to the two new sections the first time you log in.
 - The journal's **Forget everything** button does not touch relationships: use the relationships window or `/au relationships reset`.

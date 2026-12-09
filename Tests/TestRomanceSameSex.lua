@@ -192,8 +192,8 @@ T.run("same sex: the data, the events and the version", function()
 	for _ in pairs(row.gain) do axes = axes + 1 end
 	T.eq(axes, 1, "romance_insist touches trust only (never attraction)")
 	T.ok(Ro.EVENTS.npcd_romance_samesex and Ro.EVENTS.npcd_romance_samesex_insist, "two romance events (they carry romanceTier)")
-	T.eq(R.VERSION, 12, "relationships version 12 (ADR 0062 made it 11: the stage samesex and ss; FX-1 12)")
-	T.eq(Config.characterDefaults.relationships.version, 12, "the defaults follow")
+	T.eq(R.VERSION, 13, "relationships version 13 (FX-6 13; ADR 0062 made it 11: the stage samesex and ss; FX-1 12)")
+	T.eq(Config.characterDefaults.relationships.version, 13, "the defaults follow")
 	T.ok(Ro.STAGES_SAVED.samesex and Ro.STAGE_INDEX.samesex == 0, "the stage samesex is saved and counts as none")
 	T.ok(Engine.CONDITION_VALUES.romanceStage.samesex, "and is a value of the condition romanceStage")
 end)
@@ -407,7 +407,7 @@ T.run("same sex: the saved data keep the stage and the attempts", function()
 	} }
 	R:Sanitize()
 	local d = R:Data()
-	T.eq(d.version, 12, "version 10 moves to 12")
+	T.eq(d.version, 13, "version 10 moves to 13")
 	T.eq(d.npcs[1].romance.st, "samesex", "the stage kept")
 	T.eq(d.npcs[1].romance.ss, 4, "the attempts kept")
 	T.ok(d.npcs[1].romance.ssc ~= nil and d.npcs[1].romance.cd == nil, "the quiet kept, moved to ssc (version 12, #353)")
@@ -415,7 +415,7 @@ T.run("same sex: the saved data keep the stage and the attempts", function()
 	T.eq(d.npcs[2].romance.ss, Ro.COUNTER_MAX, "the attempts within bounds")
 	T.eq(d.beloved, nil, "never a beloved")
 	-- data of a newer version stay read-only (ADR 0006)
-	NS.cdb.relationships = { version = 13, players = {}, npcs = {} }
+	NS.cdb.relationships = { version = 14, players = {}, npcs = {} }
 	R:Sanitize()
 	T.ok(R.readOnly, "version 13: read-only")
 	R.readOnly = false
