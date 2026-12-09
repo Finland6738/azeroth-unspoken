@@ -1904,8 +1904,8 @@ Costruito e provato solo fuori dal gioco.
   **Atteso:** l'errore elenca `innkeeper, merchant, guard, flightmaster, trainer, banker`, e `/au talk role innkeeper`
   funziona.
 - **FX8.6 · Valori che non vanno (#462).** `/au intensity forte`, `/au cooldown presto`, `/au chance zonee 50`,
-  `/au chance zone molto`, `/au info`. **Atteso:** un errore chiaro per i primi quattro e nessuna impostazione cambiata; per
-  `/au info` il suggerimento è `/au about`.
+  `/au chance zone molto`, e la parola vecchia «info» dopo `/au`. **Atteso:** un errore chiaro per i primi quattro e
+  nessuna impostazione cambiata; per la parola «info» il suggerimento è `/au about`.
 - **FX8.7 · L'offerta del dialogo scade (#477).** Apri un mercante (compare il pulsante del dialogo), riapri lo stesso
   mercante dopo dieci secondi e non toccare il pulsante. **Atteso:** il pulsante sparisce da solo, venti secondi dopo
   l'ultima apertura. Lo stesso per un dialogo aperto e fermo (due minuti).
