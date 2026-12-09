@@ -1771,6 +1771,24 @@ Costruito e provato solo fuori dal gioco. `/au journal places` e `/au place` mos
 - **FX3.6 · Il Crocevia (#405).** Entra al Crocevia nelle Savane. **Atteso:** il punto di riferimento parla (non la frase
   generica di sottozona). **Segnala:** il nome esatto che `/au place` mostra.
 
+## FX4: comandi, dati salvati e pacchetto (step FX-4: issue #359, #361, #363, #369, #389, #391, #446, #471, #474, #485)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX4.1 · Comandi che cancellano (#359, #369).** `/au journal reset` seguito dalla parola sbagliata *place*, due volte.
+  **Atteso:** «valore non valido» e nulla di cancellato. Poi `/au songbook reset`, `/au soul neutral`, `/au wheel reset`, ciascuno una volta: **atteso**
+  l'avviso e nulla di cambiato; di nuovo entro 30 secondi: fatto.
+- **FX4.2 · Tieni e Lascia (#361).** Nel diario, su un ricordo permanente scritto dall'addon (una storia, un titolo) il
+  pulsante dice *Tieni*; dopo il clic dice *Lascia* e il ricordo resta permanente.
+- **FX4.3 · Finestre aperte (#363).** Con le impostazioni aperte, `/au off`, `/au language it`, `/au pause`. **Atteso:**
+  l'interruttore, la lingua e il pulsante di pausa cambiano subito. **Segnala:** errori in `/au debug` o scatti.
+- **FX4.4 · Dati di una versione più nuova (#389).** Con il gioco chiuso, metti `["version"] = 99` in `relationships` del
+  file del personaggio (tienine una copia) ed entra. **Atteso:** una sola riga in chat che nomina le relazioni, e lo stesso
+  testo in fondo al pannello. **Segnala:** se la riga si perde fra i messaggi dell'accesso.
+- **FX4.5 · La guida (#471).** `/au wizard`: tre preset (nessun *Social RP*) e sei moduli senza asterischi.
+- **FX4.6 · Il pacchetto (#391).** Estrai lo zip di una release di prova in `AddOns`: `LICENSE`, `LICENSE-CONTENT.md` e
+  `LICENSING.md` sono in `AzerothUnspoken/` e il gioco carica l'addon come prima.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

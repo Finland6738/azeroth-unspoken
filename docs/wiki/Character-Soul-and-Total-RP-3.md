@@ -119,7 +119,7 @@ The narrator lets the mood **colour the lines**, without naming it: after a deat
 | `/au soul avoid <topic>` | adds a topic to avoid, or removes it if already there |
 | `/au soul avoid -` | clears all topics to avoid |
 | `/au soul culture <culture>` | chooses the culture of origin: `human`, `dwarf`, `gnome`, `kaldorei`, `queldorei`, `orc`, `troll`, `tauren`, `forsaken`; `-` clears it, with no word it shows it |
-| `/au soul neutral` (`neutro`, `reset`) | clears every choice |
+| `/au soul neutral` | clears every choice; type it again within 30 seconds to confirm |
 | `/au soul trp3 on\|off` | reads traits from your own Total RP 3 profile (see below) |
 
 Every change takes effect at once.

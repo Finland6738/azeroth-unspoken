@@ -62,6 +62,8 @@ On each row you can:
 
 Deleting, forgetting and clearing cannot be undone, so their buttons have the red outline of the actions that lose data and **ask in a dialog** over the window: *"Delete this memory?"* with *This cannot be undone.*, the action's own word as the red button (**Delete**, **Forget**, **Clear**) and **Cancel**. **Esc**, **Cancel** or closing the window cancels the question and changes nothing; **Esc** closes only the dialog, not the journal. When you confirm, a short **toast** says what happened (*Memory deleted.*, *Place forgotten.*, *Flag cleared.*)  and goes by itself after a few seconds. Keeping a memory, or opening a story, asks nothing: you can undo it.
 
+The first button of a memory says what a click does. **Keep** makes it permanent and yours: it is never removed to make room (a permanent memory the addon recorded also says *Keep*: yours, it never goes back to ordinary for another). **Release**, on a memory you keep, makes it ordinary again. When the journal is full of ordinary memories, releasing one also removes the least important ones, so **Release** then has the red outline and asks first, saying how many would go.
+
 At the bottom:
 
 - **Export** shows the whole journal as text, in a window of its own that scrolls to the end however long the journal is. The text is already selected: press **Ctrl+C** to copy it (a toast says so); **Esc** or the **X** closes it. The addon cannot write files, so copying is the way to keep a copy outside the game.
@@ -80,10 +82,10 @@ A line under the table sums up what the journal holds. The colours of the window
 | `/au journal flag` | lists the flags |
 | `/au journal flag <name>` | sets a flag, or clears it if already set (letters, digits and `_`) |
 | `/au journal export` | shows the journal as text to copy |
-| `/au journal pin <n>` | makes memory `n` permanent, or not |
-| `/au journal delete <n>` | deletes memory `n` |
-| `/au journal forget <place>` | forgets a place |
-| `/au journal reset [what]` | erases memories (see below); asks for confirmation |
+| `/au journal pin <n>` | keeps memory `n` for good; on one you keep already, releases it |
+| `/au journal delete <n>` | deletes memory `n`; asks first |
+| `/au journal forget <place>` | forgets a place; asks first |
+| `/au journal reset [what]` | erases memories (see below); asks first |
 | `/au memory` | clears the list of **lines already used** (see below) |
 
 ### Resetting
@@ -98,7 +100,7 @@ A line under the table sums up what the journal holds. The colours of the window
 | `places` | the places |
 | `flags` | the flags |
 
-The addon asks you to **repeat the same command within 15 seconds** to confirm. If you do not, nothing is erased.
+A word that is not in the table erases nothing. As with [[every command that deletes|Commands#commands-that-delete]], the addon asks you to **repeat the same command within 30 seconds** to confirm. If you do not, nothing is erased.
 
 ### Two different "memories"
 
@@ -110,7 +112,7 @@ The addon asks you to **repeat the same command within 15 seconds** to confirm. 
 - See your last memories: `/au journal list`, then keep the one you like: `/au journal pin 12`.
 - Make a place feel new again: `/au journal forget Elwynn Forest`.
 - Mark something for yourself: `/au journal flag met_the_stranger`.
-- Start a character's memory over: `/au journal reset all`, then the same command again within 15 seconds.
+- Start a character's memory over: `/au journal reset all`, then the same command again within 30 seconds.
 
 ## Limits
 

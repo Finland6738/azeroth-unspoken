@@ -809,6 +809,7 @@ end
 function I:SetTRP3Consent(on)
 	on = on and true or false
 	NS.db.interlocutor.trp3Others = on
+	NS.Config:Changed("interlocutor.trp3Others")   -- #363: also when the confirmation dialog turns it on
 	return on
 end
 

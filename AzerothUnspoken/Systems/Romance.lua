@@ -84,7 +84,7 @@ Ro.config = {
 	refuse = { hours = 20, streak = 3, restDays = 5 },
 	moment = { coldDays = 3, refuseDays = 7, dateHours = 20, dateColdHours = 20 },
 	jealousy = { from = "vowed", farChance = 0, days = 7 },
-	breakup = { attraction = 15, affection = 5, restDays = 30, confirmSeconds = 30 },
+	breakup = { attraction = 15, affection = 5, restDays = 30 },
 	tone = { default = 1, mix = { [1] = 1 }, night = { from = 21, to = 5 } },
 	dates = {},
 	pack18 = { addon = "AzerothUnspoken_Romance18", toc = "X-AzerothUnspoken-Romance" },
@@ -323,6 +323,7 @@ function Ro:SetTone(tier)
 	if not NS.db then return false, "bad" end
 	NS.db.relations.romanceTone = tier
 	if tier == 3 then self:LoadPack() end
+	NS.Config:Changed("relations.romanceTone")
 	return true
 end
 
@@ -337,6 +338,7 @@ function Ro:SetAdult(on)
 			NS.db.relations.romanceTone = math.min(tonumber(NS.db.relations.romanceTone) or 1, 2)
 		end
 		self:Sync18()
+		NS.Config:Changed("relations.romanceAdult")
 		return "off"
 	end
 	if self:AdultOn() then return "on" end
@@ -349,6 +351,7 @@ NS.Consent:Register("romance_adult", { text = "consent_romance_adult_text", acce
 	if NS.db then NS.db.relations.romanceAdult = true end
 	Ro:LoadPack()
 	Ro:Sync18()
+	NS.Config:Changed("relations.romanceAdult")
 end })
 
 ---------------------------------------------------------------------------
@@ -1506,7 +1509,7 @@ function Ro:Command(rest)
 	local cmd = WORDS[NS.Lower(word or "")]
 	arg = NS.Lower(arg or "")
 	if cmd == "on" or cmd == "off" then
-		NS.db.relations.romanceActive = cmd == "on"
+		NS.Config:Set("relations.romanceActive", cmd == "on")
 		Say(cmd == "on" and "rom_on" or "rom_off")
 		if cmd == "on" and not R:AttractionOn() then Say("rom_needs_attraction_cmd") end
 	elseif cmd == "tone" then
@@ -1528,17 +1531,18 @@ function Ro:Command(rest)
 		elseif r == "on" then Say("rom_adult_on")
 		elseif r == "off" then Say("rom_adult_off") end
 	elseif cmd == "end" then
+		if arg ~= "" then
+			NS.Consent:Disarm()
+			Say("invalid_value", "end " .. arg, NS:L("values_romance"))
+			return
+		end
 		local b = self:Beloved()
 		if not b then Say("rom_end_none") return end
-		local c = self.config.breakup
-		local armed = self.session.breakup
-		if armed and armed.npcID == b and GetTime() - armed.t <= c.confirmSeconds then
-			self.session.breakup = nil
-			local name = R:DisplayName("npc", b)
+		local name = R:DisplayName("npc", b)
+		if NS.Consent:Repeated("romance end " .. tostring(b)) then
 			if self:BreakUp() then Say("rom_end_done", name) end
 		else
-			self.session.breakup = { npcID = b, t = GetTime() }
-			Say("rom_end_confirm", R:DisplayName("npc", b), c.confirmSeconds, c.restDays)
+			Say("rom_end_confirm", name, NS.Consent.REPEAT_SECONDS, self.config.breakup.restDays)
 		end
 	elseif cmd == "why" then
 		local last = self.session.last

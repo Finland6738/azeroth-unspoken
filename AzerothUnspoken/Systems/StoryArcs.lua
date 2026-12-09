@@ -1163,6 +1163,7 @@ function SA:SetEnabled(on)
 		self.owed, self.inflight = {}, nil
 	end
 	Refresh()
+	if NS.db then NS.Config:Changed("modules.storyArcs") end
 end
 
 ---------------------------------------------------------------------------

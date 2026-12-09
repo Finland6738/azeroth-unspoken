@@ -137,4 +137,31 @@ end
 ---Forgets every open question (tests, reset).
 function Consent:Reset()
 	for id in pairs(asked) do self:Cancel(id) end
+	self:Disarm()
+end
+
+---------------------------------------------------------------------------
+-- Destructive commands (#369): one rule for all of them
+---------------------------------------------------------------------------
+-- A command that deletes something and cannot be undone changes nothing the first time: it says what would be lost. The
+-- same command again within REPEAT_SECONDS does it. One command waits at a time, so a different destructive command, or
+-- the same one on a different target, asks again. The windows ask the same question with a dialog or a second click.
+Consent.REPEAT_SECONDS = 30
+local waiting     -- { action, untilT }
+
+---@param action string the command and its resolved target, e.g. "journal delete 12"
+---@return boolean confirmed true: this is the second time, do it; false: ask
+function Consent:Repeated(action)
+	local now = GetTime()
+	if waiting and waiting.action == action and now <= waiting.untilT then
+		waiting = nil
+		return true
+	end
+	waiting = { action = action, untilT = now + self.REPEAT_SECONDS }
+	return false
+end
+
+---Forgets the command that waits (a mistyped argument arms nothing, #359).
+function Consent:Disarm()
+	waiting = nil
 end

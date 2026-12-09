@@ -883,6 +883,8 @@ T.run("comando /au anima", function()
 	T.ok(T.sentContains("/au soul"), "l'aiuto (it) elenca /au soul, in inglese")
 	T.ok(not T.sentContains("/au anima"), "e non /au anima")
 	Cmd("soul neutral")
+	T.ok(not Personality:IsNeutral(), "neutro: the first time asks (#369)")
+	Cmd("soul neutral")
 	T.ok(Personality:IsNeutral() and NS.cdb.personality.archetype == "neutral", "neutro")
 	-- inglese
 	NS.db.locale = "en"

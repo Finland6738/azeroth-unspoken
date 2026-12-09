@@ -144,7 +144,7 @@ The Narrator section ends with **Pause the narrator** (**Resume the narrator** w
 
 ## Modules
 
-Modules are big switches for whole features. All are on by default, except Audio.
+Modules are big switches for whole features. All are on by default.
 
 | Module | Default | What it controls |
 |---|---|---|
@@ -155,22 +155,19 @@ Modules are big switches for whole features. All are on by default, except Audio
 | **Emotions** | on | your character's [[mood|Character-Soul-and-Total-RP-3#emotions]]: events change it, time heals it, lines follow it. Off = the narrator as before, and the saved mood is cleared. Also `/au emotion on\|off` |
 | **Relationships** | on | [[relationships|Relationships]] with NPCs and players |
 | **Stories** | on | [[personal stories|Story-Arcs]] |
-| **Social** `*` | on | not active yet: a placeholder for future social play |
 | **Chat proposals** | on | the [[Chat Gateway]]; off = private only |
-| **Audio** `*` | off | not active yet: a placeholder |
 
-Modules marked `*` do nothing in this version. In the panel each module is a name and a switch with *on* or *off* written next to it; the modules sit two on a line.
+In the panel each module is a name and a switch with *on* or *off* written next to it; the modules sit two on a line.
 
 ### Presets
 
-A preset sets several modules at once. Choose one in the wizard. Changing a single module makes the preset "Custom". Presets do not change Chat proposals, Emotions, Audio or Total RP 3.
+A preset sets several modules at once. Choose one in the wizard. Changing a single module makes the preset "Custom". Presets do not change Chat proposals, Emotions or Total RP 3.
 
-| Preset | Personal | World | NPC dialogues | Memory | Relationships | Stories | Social |
-|---|---|---|---|---|---|---|---|
-| **Complete** (default) | on | on | on | on | on | on | on |
-| **Personal RPG** | on | off | off | on | on | on | off |
-| **Narrative world** | off | on | on | on | on | off | off |
-| **Social RP** | on | off | off | on | on | off | on |
+| Preset | Personal | World | NPC dialogues | Memory | Relationships | Stories |
+|---|---|---|---|---|---|---|
+| **Complete** (default) | on | on | on | on | on | on |
+| **Personal RPG** | on | off | off | on | on | on |
+| **Narrative world** | off | on | on | on | on | off |
 
 ## Privacy and Total RP 3
 

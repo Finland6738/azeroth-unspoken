@@ -81,7 +81,7 @@ romance = {
 	refuse = { hours = 20, streak = 3, restDays = 5 },
 	moment = { coldDays = 3, refuseDays = 7, dateHours = 20, dateColdHours = 20 },
 	jealousy = { from = "vowed", farChance = 0.35, days = 7 },
-	breakup = { attraction = 15, affection = 5, restDays = 30, confirmSeconds = 30 },
+	breakup = { attraction = 15, affection = 5, restDays = 30 },
 	tone = { default = 1, mix = { [1] = 0.6, [2] = 0.4, [3] = 0.4 }, night = { from = 21, to = 5 } },
 	pack18 = { addon = "AzerothUnspoken_Romance18", toc = "X-AzerothUnspoken-Romance" },
 }
@@ -212,7 +212,7 @@ The declaration and the date are scored like a flirt, with the moment's own `sta
   `beloved = nil`; attraction `min(value, breakup.attraction)`; `romance_breakup`; `relation_breakup` (permanent); one
   inner-voice line (`rel_breakup_N`). From the Relationships window: a *danger* button **End the romance** in the beloved's
   detail and a Dialog (*End the romance with %s? The vow, if made, stays in your journal. You can court again after 30
-  days.*). From chat: `/au romance end` twice within `breakup.confirmSeconds`. After `restDays`, the stage goes back to
+  days.*). From chat: `/au romance end` twice within 30 seconds, the one rule of the commands that delete (`Consent.REPEAT_SECONDS`, #369). After `restDays`, the stage goes back to
   `none` at the next meeting.
 
 ## 8. The popup's scenes

@@ -838,3 +838,151 @@ T.run("fine scontro con il giocatore ancora in combattimento: nessun commento", 
 	T.ok(Logged("encounter_end") ~= nil or #Director.queue > 0, "a combattimento finito il commento viene offerto")
 	P.instance, P.instanceType, P.instanceName = false, nil, nil
 end)
+
+---------------------------------------------------------------------------
+-- FX-4: destructive commands (#359, #369) and the notice to open windows (#363)
+---------------------------------------------------------------------------
+local LM, R, Songbook, Soul = NS.LivingMemory, NS.Relationships, NS.Songbook, NS.Personality
+
+local function Seed()
+	NS.Consent:Reset()
+	LM:Reset("all")
+	LM:Record({ kind = "level", level = 3, importance = 2 })
+	LM:SetFlag("scene_1", "user")
+	R:Reset("all")
+	R:AddPlayer("Aldric-Stormrage", "user")
+	Soul:SetArchetype("neutral")
+	Soul:SetTrait("curiosity", 80)
+end
+
+local function Memories() return #LM:List() end
+
+T.run("FX-4 #359: a mistyped argument resets nothing and arms nothing", function()
+	Fresh()
+	Seed()
+	local n = Memories()
+	for _, command in ipairs({ "journal reset place", "journal reset places now", "relationships reset npc",
+		"relationships reset all of them" }) do
+		local out = Cmd(command)
+		Cmd(command)
+		T.ok(out:find("valore non valido", 1, true), command .. ": says it is not a value: " .. out)
+	end
+	T.eq(Memories(), n, "the journal is whole")
+	T.ok(LM:HasFlag("scene_1"), "and its flags")
+	T.ok(R:IsListed("Aldric-Stormrage"), "and the people")
+	-- a typo also drops a reset that was waiting
+	Cmd("journal reset")
+	Cmd("journal reset evrything")
+	Cmd("journal reset")
+	T.eq(Memories(), n, "the typo disarmed it")
+	-- the other destructive commands with an extra word
+	Cmd("soul neutral please"); Cmd("soul neutral please")
+	T.ok(not Soul:IsNeutral(), "/au soul neutral <word> changes nothing")
+	NS.cdb.memory.uses.x = 1
+	Cmd("memory journal")
+	T.eq(NS.cdb.memory.uses.x, 1, "/au memory <word> clears nothing")
+	NS.Consent:Reset()
+end)
+
+T.run("FX-4 #369: one rule: the same command again within 30 seconds", function()
+	Fresh()
+	local seconds = tostring(NS.Consent.REPEAT_SECONDS)
+	T.eq(seconds, "30", "the one number")
+	local function Song() NS.cdb.songbook.heard.fx4 = 1 end
+	local cases = {
+		{ "journal reset", function() return Memories() > 0 end },
+		{ "journal delete " .. "ID", function() return Memories() > 0 end },
+		{ "relationships reset", function() return R:IsListed("Aldric-Stormrage") end },
+		{ "relationships remove Aldric", function() return R:IsListed("Aldric-Stormrage") end },
+		{ "songbook reset", function() return NS.cdb.songbook.heard.fx4 ~= nil end },
+		{ "soul neutral", function() return not Soul:IsNeutral() end },
+		{ "soul archetype neutral", function() return not Soul:IsNeutral() end },
+	}
+	for _, case in ipairs(cases) do
+		Seed()
+		Song()
+		local command, there = case[1], case[2]
+		command = command:gsub("ID", function() return tostring(LM:List()[1].id) end)
+		local out = Cmd(command)
+		T.ok(there(), command .. ": the first time changes nothing")
+		T.ok(out:find(seconds .. " secondi", 1, true), command .. ": says the rule: " .. out)
+		ADVANCE(NS.Consent.REPEAT_SECONDS + 1)
+		Cmd(command)
+		T.ok(there(), command .. ": too late, it asks again")
+		Cmd("journal reset flags")
+		Cmd(command)
+		T.ok(there(), command .. ": another destructive command in between: it asks again")
+		Cmd(command)
+		T.ok(not there(), command .. ": the second time does it")
+	end
+	-- the same command on another target asks for that target
+	Seed()
+	R:AddPlayer("Brenna-Stormrage", "user")
+	Cmd("relationships remove Aldric")
+	Cmd("relationships remove Brenna")
+	T.ok(R:IsListed("Aldric-Stormrage") and R:IsListed("Brenna-Stormrage"), "neither is removed")
+	-- nothing to confirm when there is nothing to lose
+	T.ok(not Cmd("journal delete 9999"):find(seconds .. " secondi", 1, true), "an unknown memory: not found at once")
+	T.ok(not Cmd("relationships remove Nobody"):find(seconds .. " secondi", 1, true), "an unknown person too")
+	NS.Consent:Reset()
+end)
+
+T.run("FX-4 #363: a command that changes a setting tells the open windows", function()
+	Fresh()
+	local seen = {}
+	local listener = function(path) table.insert(seen, path or "*") end
+	Config:OnChange(listener)
+	local function Told(command, path)
+		seen = {}
+		Cmd(command)
+		local found = false
+		for _, p in ipairs(seen) do found = found or p == path end
+		T.ok(found, "/au " .. command .. " -> " .. path .. " (told: " .. table.concat(seen, ", ") .. ")")
+	end
+	local pack = NS.Engine.packOrder[1]
+	Told("off", "enabled"); Told("on", "enabled")
+	Told("depth natural", "proseDepth")
+	Told("channel say", "chat.channel"); Told("channel auto", "chat.channel")
+	Told("mode preview", "chat.mode"); Told("mode private", "chat.mode")
+	Told("intensity 40", "intensity")
+	Told("cooldown 10", "pacing.globalCooldownSeconds")
+	Told("literary never", "literary.frequency")
+	Told("name first", "names.player")
+	Told("combat silent", "pacing.inCombat")
+	Told("chance battle 5", "chance")
+	Told("ignore Fireball", "ignored"); Told("ignore Fireball", "ignored")
+	Told("pack " .. pack .. " off", "disabledPacks"); Told("pack " .. pack .. " on", "disabledPacks")
+	Told("button off", "ui.showButton"); Told("button on", "ui.showButton"); Told("button", "ui.showButton")
+	Told("button editor on", "ui.buttonOpensEditor"); Told("button reset", "ui.showButton")
+	Told("trp3 ooc off", "chat.respectOOC"); Told("trp3 markup on", "chat.emoteMarkup")
+	Told("language en", "locale"); Told("language it", "locale")
+	Told("emotion off", "modules.emotion"); Told("emotion on", "modules.emotion")
+	Told("stories off", "modules.storyArcs"); Told("stories on", "modules.storyArcs")
+	Told("stories max 1", "arcs.maxActive")
+	Told("talk offer off", "npcAlive.autoOffer")
+	Told("romance off", "relations.romanceActive"); Told("romance tone intimate", "relations.romanceTone")
+	Told("romance adult off", "relations.romanceAdult")
+	Told("relationships auto on", "relations.autoRegisterPlayers")
+	Told("relationships attraction on", "relations.attraction")
+	Told("relationships guid off", "relations.guidAid")
+	Told("who trp3 off", "interlocutor.trp3Others")
+	Told("bard off", "bard.enabled")
+	Told("soul curiosity 70", "personality")
+	Told("pause", "paused"); Told("pause", "paused")
+	for i, fn in ipairs(Config.listeners) do
+		if fn == listener then table.remove(Config.listeners, i) break end
+	end
+	-- the case of the issue: the panel is open, a command turns the addon off, the next click turns it on again
+	Config:Set("enabled", true)
+	local panel = NS.SettingsFrame.panel
+	panel:Show()
+	panel:Refresh()
+	local row = NS.SettingsFrame:Row("opt_enabled")
+	local on = row.text:GetText()
+	Cmd("off")
+	T.ok(row.text:GetText() ~= on, "the open panel shows the switch off")
+	row.switch:Click()
+	T.eq(NS.db.enabled, true, "and its next click does what it shows")
+	panel:Hide()
+end)
+

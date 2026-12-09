@@ -36,7 +36,6 @@ Choose a preset, a ready-made combination of modules:
 | **Complete** (default) | everything: your character, the world, NPCs, memory, stories, relationships |
 | **Personal RPG** | your character: thoughts, memories, personal stories (less world and no NPC dialogues) |
 | **Narrative world** | places, atmosphere and NPCs, less introspection (no stories) |
-| **Social RP** | for playing with others: your character, memory, relationships. Nothing is shared without your consent |
 
 ### 3. Intensity
 
@@ -50,9 +49,9 @@ The guide does not ask about **literary forms** (verses, songs, inscriptions, ta
 
 ### 5. Modules
 
-Turn single modules on or off: Personal, World, NPC dialogues, Memory, Relationships, Stories, Social, Audio. Each card says **On** or **Off** in words. Changing a module here makes your preset "Custom".
+Turn single modules on or off: Personal, World, NPC dialogues, Memory, Relationships, Stories. Each card says **On** or **Off** in words. Changing a module here makes your preset "Custom".
 
-Modules marked with `*` are not active yet. *Social* and *Audio* are placeholders for future versions: you can set them, but they do nothing today. The Social module will never share anything without your explicit consent.
+Earlier versions also offered a *Social RP* preset and the modules *Social* and *Audio*, which did nothing yet: they are gone until they do something. If you had picked *Social RP*, your preset is now "Custom" with the modules it had set: the world, NPC dialogues and stories are off. To turn them on again, run `/au wizard` and choose **Complete**, or switch them on one by one in the settings.
 
 ### 6. Total RP 3 (only if installed)
 

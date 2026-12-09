@@ -1049,8 +1049,8 @@ T.run("diario: cancellazione e permanenza dai pulsanti", function()
 	T.ok(LM:Find(second.id).perm, "il ricordo è permanente (senza domanda: si può annullare)")
 	T.ok(not f.dialog:IsShown(), "nessun dialogo")
 	T.ok(AllText(f):find("[P]", 1, true), "segnato con [P]")
-	Buttons(f, "Tieni")[1]:Click()
-	T.ok(not LM:Find(second.id).perm, "si toglie dallo stesso pulsante")
+	Buttons(f, "Lascia")[1]:Click()
+	T.ok(not LM:Find(second.id).perm, "si toglie dallo stesso pulsante, che ora dice Lascia (#361)")
 	-- luoghi: dimenticare
 	NS.JournalFrame:Open("places")
 	local places = Count(Data().places)
@@ -1192,13 +1192,15 @@ T.run("/au journal: sottocomandi", function()
 	T.ok(not LM:Find(e.id).perm, "pin lo toglie")
 	out = Run("journal pin 9999")
 	T.ok(out:find("non trovato", 1, true), "ricordo inesistente")
+	Run("journal delete " .. e.id)
 	out = Run("journal delete " .. e.id)
-	T.ok(not LM:Find(e.id) and out:find("cancellato", 1, true), "elimina")
+	T.ok(not LM:Find(e.id) and out:find("cancellato", 1, true), "elimina, la seconda volta")
 	out = Run("journal delete " .. e.id)
 	T.ok(out:find("non trovato", 1, true), "non due volte")
 	-- dimentica
+	Run("journal forget Westfall")
 	out = Run("journal forget Westfall")
-	T.ok(Data().places.Westfall == nil and out:find("dimenticato", 1, true), "dimentica un luogo")
+	T.ok(Data().places.Westfall == nil and out:find("dimenticato", 1, true), "dimentica un luogo, la seconda volta")
 	out = Run("journal forget Atlantide")
 	T.ok(out:find("non trovato", 1, true), "luogo inesistente")
 	-- aiuto
@@ -1218,7 +1220,7 @@ T.run("/au journal: sottocomandi", function()
 	T.ok(NS.Diagnostics.errors[1] == nil, "nessun errore dai comandi")
 end)
 
-T.run("/au journal reset: serve una conferma entro 15 secondi", function()
+T.run("/au journal reset: serve una conferma entro 30 secondi", function()
 	Populate()
 	local n = #Data().entries
 	local out = Run("journal reset")
@@ -1232,7 +1234,7 @@ T.run("/au journal reset: serve una conferma entro 15 secondi", function()
 	-- la conferma scade
 	Populate()
 	Run("journal reset")
-	ADVANCE(20)
+	ADVANCE(31)
 	out = Run("journal reset")
 	T.ok(out:find("Per confermare ripeti", 1, true) and #Data().entries > 0, "scaduta: chiede di nuovo")
 	-- parti diverse
@@ -1722,3 +1724,58 @@ T.run("nessun errore intercettato in tutta la prova", function()
 	T.ok(a.memory ~= b.memory, "ctx.memory è nuovo a ogni costruzione")
 	T.ok(a.memory.flags == b.memory.flags, "i flag sono condivisi (sola lettura)")
 end)
+
+---------------------------------------------------------------------------
+-- FX-4 #361: the Keep button of a permanent memory never releases it
+---------------------------------------------------------------------------
+T.run("FX-4 #361: Keep and Release follow the state, and a release that compacts asks", function()
+	Populate()
+	NS.db.locale = "it"
+	local maxOrdinary, compactTo = LM.MAX_ORDINARY, LM.COMPACT_TO
+	LM:Reset("memories")
+	for i = 1, 5 do LM:Record({ kind = "level", level = i, importance = 2, t = 100 + i }) end
+	-- a permanent memory the addon recorded: no pin
+	local vow = LM:Record({ kind = "story", source = "addon", perm = true, importance = 3, t = 500 })
+	LM.MAX_ORDINARY, LM.COMPACT_TO = 5, 3
+	T.eq(LM:CompactionOnRelease(), 3, "releasing one now would take the six ordinary ones down to three")
+	NS.JournalFrame:Open("memories")
+	local f = JFrame()
+	T.eq(#Buttons(f, "Lascia"), 0, "nothing to release: the player keeps none yet")
+	local keep = Buttons(f, "Tieni")
+	keep[1]:Click()   -- the newest row is the addon's permanent memory
+	T.ok(LM:Find(vow.id).perm and LM:Find(vow.id).pin, "Keep pins it: it stays permanent")
+	T.eq(#Data().entries, 6, "and nothing is removed")
+	T.ok(not f.dialog:IsShown(), "no question")
+	-- now the same row says Release, in the danger style, and asks first
+	local release = Buttons(f, "Lascia")
+	T.eq(#release, 1, "the kept memory says Release")
+	T.eq(release[1].style, "danger", "it loses data here")
+	release[1]:Click()
+	T.ok(f.dialog:IsShown() and f.dialog.title:GetText() == "Lasciare questo ricordo?", "it asks")
+	T.ok(AllText(f.dialog):find("3", 1, true), "and says how many memories go")
+	f.dialog.cancel:Click()
+	T.ok(LM:Find(vow.id).perm and #Data().entries == 6, "Cancel changes nothing")
+	Buttons(f, "Lascia")[1]:Click()
+	DialogConfirm(f)
+	T.eq(#Data().entries, 3, "confirmed: released and compacted")
+	NS.JournalFrame:Close()
+	-- the command: the same rule
+	LM:Reset("memories")
+	for i = 1, 5 do LM:Record({ kind = "level", level = i, importance = 2, t = 100 + i }) end
+	local story = LM:Record({ kind = "story", source = "addon", perm = true, importance = 3, t = 500 })
+	Run("journal pin " .. story.id)
+	T.ok(LM:Find(story.id).pin, "/au journal pin on the addon's permanent memory keeps it")
+	local out = Run("journal pin " .. story.id)
+	T.ok(LM:Find(story.id).perm and #Data().entries == 6, "releasing would compact: it asks")
+	T.ok(out:find("ripeti", 1, true), out)
+	Run("journal pin " .. story.id)
+	T.eq(#Data().entries, 3, "the second time releases it")
+	-- without compaction a release is at once, as before
+	LM.MAX_ORDINARY, LM.COMPACT_TO = maxOrdinary, compactTo
+	local one = LM:List()[1]
+	Run("journal pin " .. one.id)
+	Run("journal pin " .. one.id)
+	T.ok(not LM:Find(one.id).perm, "no question when nothing is lost")
+	LM:Reset("memories")
+end)
+

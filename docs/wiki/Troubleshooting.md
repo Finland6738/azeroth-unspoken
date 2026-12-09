@@ -102,6 +102,11 @@ See [[Chat Gateway]].
 - Check that another addon does not use the same key.
 - Try `/au speak`: if that works, the problem is the key binding.
 
+## "The addon could not finish starting"
+
+A line in the chat names the step that failed (`config`, `compat` or `events`). Type `/au debug` and report what it says
+([[Reporting Bugs and Feedback]]). After `config`, only the diagnostic commands answer until the problem is solved.
+
 ## No NPC dialogue
 
 `/au talk` says why. The most common reasons: no NPC selected, a hostile or unknown NPC, combat, the narrator paused, intensity 0 (the button does not appear by itself), the **NPC dialogues** module off, or the automatic offer off (`/au talk offer on`). Try `/au talk test` to see the window without a real NPC. See [[NPC Dialogues|NPC-Dialogues]].
@@ -110,7 +115,7 @@ See [[Chat Gateway]].
 
 - *memory is off* or *relationships are off*: turn the **Memory** or **Relationships** module back on in the settings. In the journal window the memory tabs say *"Memory is off"* under the tabs and their buttons are greyed out.
 - *Read-only: saved by a newer version of the addon* in the journal window: see the next point.
-- *the data comes from a newer version of the addon: it can be read, not changed*: you went back to an older version of the addon after using a newer one. Install the newer version again. This also applies to your personality and mood: from a newer version they are read, never rewritten, and `/au soul` and `/au emotion` tell you they cannot change them. Nothing is lost.
+- *the data comes from a newer version of the addon: it can be read, not changed*, or at login *your saved data comes from a newer version of Azeroth Unspoken*: you went back to an older version of the addon after using a newer one. The login line (once per session, also at the bottom of the settings panel) names what is read only: what you change there is lost at logout or `/reload`. Install the newer version again. This also applies to your personality and mood: from a newer version they are read, never rewritten, and `/au soul` and `/au emotion` tell you they cannot change them. Nothing is lost.
 - The journal fills slowly by design: only significant moments are kept.
 - Clicking **x** on a row only asks *"Delete this memory? Click OK:"*: click **OK** to confirm. The question goes away after a few seconds, on any other click, or when the window closes.
 

@@ -944,7 +944,7 @@ function N:Command(rest)
 		local on
 		on = NS.Keywords.OnOff(arg)
 		if on == nil then on = not (NS.db.npcAlive.autoOffer ~= false) end
-		NS.db.npcAlive.autoOffer = on
+		NS.Config:Set("npcAlive.autoOffer", on)
 		Say(on and "npc_offer_on" or "npc_offer_off")
 	elseif word == "status" then
 		NS:Print("NPC Alive: " .. self:Status())

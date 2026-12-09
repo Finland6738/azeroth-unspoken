@@ -378,8 +378,8 @@ local WORDS = NS.Keywords.Register("emotion", { on = "on", off = "off", reset = 
 function Emotion:Command(rest)
 	local action = WORDS[NS.Lower(rest or "")]
 	if action == "on" or action == "off" then
-		NS.db.modules.emotion = action == "on"
 		if action == "off" then self:Reset() end
+		NS.Config:Set("modules.emotion", action == "on")
 		NS:Print(NS:L(action == "on" and "emotion_on" or "emotion_off"))
 	elseif action == "reset" then
 		self:Data()

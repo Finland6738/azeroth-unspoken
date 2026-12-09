@@ -119,6 +119,18 @@ See [[The Narrator and the Four Voices|The-Narrator]].
 
 See [[Chat Gateway]] for the full picture.
 
+## Commands that delete
+
+Every command that deletes something and cannot be undone follows **one rule**: the first time it changes nothing and
+says what would be lost; **type the same command again within 30 seconds** and it does it. Another command of this kind,
+or the same one for another memory or person, asks again. A word the command does not know deletes nothing.
+
+This covers `/au journal delete`, `forget`, `reset` and a `pin` that releases a memory while the journal is full;
+`/au songbook reset`; `/au soul neutral`; `/au relationships remove`, `forget`, `reset` and `guid clear`;
+`/au wheel reset` and `delete`; `/au romance end`. The windows ask the same question with a dialog or a second click.
+What passes by itself is not asked about: the mood (`/au emotion reset`), the lines already used (`/au memory`), the
+narrator's history, window positions, and a flag, which the same command sets again.
+
 ## Asking for a line
 
 These commands ask the addon for a line for a moment you choose. Handy in macros.
@@ -150,7 +162,7 @@ Anything you write after the command is used as the target, for example `/au gre
 |---|---|
 | `/au soul` | Opens the personality window. |
 | `/au soul list` | Prints the current personality. |
-| `/au soul neutral` | Clears every choice: neutral profile. |
+| `/au soul neutral` | Clears every choice: neutral profile (also `/au soul archetype neutral`). [Asks first](#commands-that-delete). |
 | `/au soul archetype [id]` | Picks an archetype, a starting point for the sliders: `neutral`, `veteran`, `traveler`, `guardian`, `rogue`, `scholar`, `avenger`, `penitent`, `patriot`, `dreamer`. With no id, lists them. |
 | `/au soul trp3 on\|off` | Uses the public traits of your own Total RP 3 profile where you made no choice. Off by default. |
 | `/au soul <trait> <value>` | Sets a trait to a number from 0 to 100 (or `low`, `mid`, `high`). Traits: `idealism`, `concreteness`, `optimism`, `altruism`, `stoicism`, `ambition`, `spirituality`, `patriotism`, `curiosity`, `vengefulness`, `irony`; `voice` (inner voice: `off`, `quiet`, `present`, `vivid`). Use `-` (or `none`) as the value to remove a choice. With no value, shows the current one. The old words still work as shortcuts: `/au soul temperament stoic`, `/au soul faith devout` set the matching intensities. |
@@ -186,14 +198,14 @@ The emote wheel opens on its own key (see [Key bindings](#key-bindings)); these 
 |---|---|
 | `/au wheel` | Says which key opens the wheel and lists its slices. |
 | `/au wheel set <slice> <emote>` | Puts an emote in a slice (1 to 12): its name or its command, for example `/au wheel set 3 dance` or `/au wheel set 5 /lol`. An emote the game does not list is refused. |
-| `/au wheel reset` | Puts the default emote back in every slice. |
+| `/au wheel reset` | Puts the default emote back in every slice of the preset shown. [Asks first](#commands-that-delete). |
 | `/au wheel bind` | Gives the middle mouse button to the wheel. Never in combat. |
 | `/au wheel unbind` | Takes the middle mouse button back from the wheel (it then does nothing until you bind it again). |
 | `/au wheel presets` | Lists the presets; the one shown on the wheel is marked with `>`. |
 | `/au wheel save <name>` | Saves the wheel shown as a new preset (a copy you can then change) and shows it. A name that exists just shows that preset. |
 | `/au wheel use <name>` | Shows a preset on the wheel (`/au wheel use default` for the default one). |
 | `/au wheel next` | Shows the next preset (also the key *Emote wheel: next preset*). |
-| `/au wheel delete <name>` | Deletes a preset; the default one cannot be deleted. |
+| `/au wheel delete <name>` | Deletes a preset; the default one cannot be deleted. [Asks first](#commands-that-delete). |
 | `/au emotes` | Prints every emote the game lists, with its command. |
 
 ## Journal and memory
@@ -205,13 +217,13 @@ The emote wheel opens on its own key (see [Key bindings](#key-bindings)); these 
 | `/au journal places` | Prints the places you remember. |
 | `/au journal flag [name]` | With a name, sets the flag, or clears it if already set. With no name, lists the flags. Names use letters, digits and `_`. |
 | `/au journal export` | Shows the journal as text you can copy. |
-| `/au journal pin <n>` | Makes memory number `n` permanent, or no longer permanent. |
-| `/au journal delete <n>` | Deletes memory number `n`. |
-| `/au journal forget <place>` | Forgets a place: next time it is a first visit again. |
-| `/au journal reset [what]` | Erases memory. `what` is `all` (default), `memories`, `ordinary`, `places` or `flags`. Asks you to repeat the command within 15 seconds to confirm. |
+| `/au journal pin <n>` | Keeps memory number `n` for good (also a permanent one the addon recorded); on a memory you keep already, releases it. A release that would make the full journal remove other memories [asks first](#commands-that-delete). |
+| `/au journal delete <n>` | Deletes memory number `n`. [Asks first](#commands-that-delete). |
+| `/au journal forget <place>` | Forgets a place: next time it is a first visit again. [Asks first](#commands-that-delete). |
+| `/au journal reset [what]` | Erases memory. `what` is `all` (default), `memories`, `ordinary`, `places` or `flags`; any other word erases nothing. [Asks first](#commands-that-delete). |
 | `/au songbook` | Opens the journal on the **Songbook** tab: the verses, songs and inscriptions your character heard or read. |
 | `/au songbook list` | Prints the songbook. |
-| `/au songbook reset` | Empties the songbook. |
+| `/au songbook reset` | Empties the songbook. [Asks first](#commands-that-delete). |
 | `/au memory` | Clears the list of **lines already used**, so they can come up again soon. It does **not** touch the journal. No confirmation. |
 
 See [[Memory and Journal|Memory-and-Journal]].
@@ -225,11 +237,11 @@ See [[Memory and Journal|Memory-and-Journal]].
 | `/au relationships people` | Lists the people the addon suggests this session. |
 | `/au relationships add <name>` | Adds a player to your list. |
 | `/au relationships dismiss <name>` | Dismisses a suggestion until your next login. |
-| `/au relationships remove <name\|npc:ID>` | Deletes a relationship. |
+| `/au relationships remove <name\|npc:ID>` | Deletes a relationship. [Asks first](#commands-that-delete). |
 | `/au relationships detail <name>` | Prints one relationship: label, disposition and axes. |
 | `/au relationships proximity on\|off` | Recognise known players by nameplate and mouseover (this session only; off by default). `on` shows a warning; repeat after a couple of seconds, within 30 s, to confirm. `off` is immediate. |
 | `/au relationships identity [accept <name>\|keep <name>]` | Lists the questions the identity code raised (a known name that looks like a new character, a known person who may have a new name) and answers one: `accept` remembers the new code or moves the record to the new name, `keep` leaves it. Nothing changes until you answer. |
-| `/au relationships guid on\|off\|clear` | Turns the identity code on or off (on by default); `clear` forgets every stored code. Names and choices stay. |
+| `/au relationships guid on\|off\|clear` | Turns the identity code on or off (on by default); `clear` forgets every stored code ([asks first](#commands-that-delete)). Names and choices stay. |
 | `/au relationships share [on\|off\|all\|copy]` | The list of people shared by your characters (off by default). `on` shows the warning; repeat after a couple of seconds, within 30 s, to confirm. `all` moves this character's choices into it, `copy` copies the shared choices into this character. |
 | `/au relationships scope <name> shared\|character` | Whose choices count for one player. |
 | `/au relationships note <name> <text>` | Writes your private note. |
@@ -237,11 +249,11 @@ See [[Memory and Journal|Memory-and-Journal]].
 | `/au relationships label <name> <text>` | Sets your own label. |
 | `/au relationships set <name> <axis> <value>` | Sets an axis by hand. Axes: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`. |
 | `/au relationships feeling <name> <feeling> [<feeling>] [preset]` | Sets up to two feelings: `trust`, `liking`, `wariness`, `fear`, `resentment`, `gratitude` (`none` clears them). `preset` also sets the typical axes of the first one. |
-| `/au relationships forget <name>` | Forgets what the addon observed about a player (counts, encounters, facts). The person and your choices stay. |
+| `/au relationships forget <name>` | Forgets what the addon observed about a player (counts, encounters, facts). The person and your choices stay. [Asks first](#commands-that-delete). |
 | `/au relationships export` | Shows your relationships as text you can copy. |
 | `/au relationships auto on\|off` | Registers the players you meet by themselves. Off by default. |
 | `/au relationships attraction on\|off` | Turns the optional attraction axis on or off. Off by default. |
-| `/au relationships reset [all\|npcs\|players\|shared]` | Erases relationships. Asks you to repeat within 15 seconds to confirm. |
+| `/au relationships reset [all\|npcs\|players\|shared]` | Erases relationships; any other word erases nothing. [Asks first](#commands-that-delete). |
 
 ## Romance
 
@@ -253,7 +265,7 @@ Active romance needs the attraction axis (`/au relationships attraction on`). Se
 | `/au romance on\|off` | Active romance (on by default). |
 | `/au romance tone courteous\|intimate\|explicit` | The tone you allow. *Explicit* needs the 18+ consent and the separate 18+ pack. |
 | `/au romance adult on\|off` | The 18+ consent: `on` shows a warning; repeat after a couple of seconds, within 30 s, to confirm. `off` is immediate and brings the tone back to Intimate at most. |
-| `/au romance end` | Ends the romance with your beloved. Type it twice within 30 seconds. |
+| `/au romance end` | Ends the romance with your beloved. [Asks first](#commands-that-delete). |
 | `/au romance why` | The parts of the last answer's score, to see why an NPC welcomed or refused. |
 
 A name can be `Name` or `Name-Realm`. An NPC is written `npc:` followed by its number, as shown by `/au relationships list`. See [[Relationships]].

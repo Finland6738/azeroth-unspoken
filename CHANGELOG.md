@@ -8,6 +8,56 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: commands, saved data and the zip (step FX-4, for 0.4.0)
+
+Findings of the review of 2026-12-06 (#524), step FX-4 of the [plan to 1.0](ROADMAP.md). Nothing of it has been tried in
+the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX4.
+
+For players:
+
+- **Fixed (#391):** both downloads now carry the licence texts (`LICENSE`, `LICENSE-CONTENT.md`, `LICENSING.md`): in the
+  `AzerothUnspoken` folder, and in the 18+ pack's own folder.
+- **Fixed (#389):** after going back to an older version of the addon, one chat line at login and a paragraph in the
+  settings panel now say which saved data is read but not changed: what you change there is lost at logout or `/reload`.
+- **Fixed (#359):** `/au journal reset` and `/au relationships reset` with a word they do not know erase nothing and say
+  which words they take; before, a typo erased everything.
+- **Changed (#369):** every command that deletes now asks the same way: type it again within 30 seconds. New for
+  `journal delete` and `forget`, `songbook reset`, `soul neutral`, `relationships remove`, `forget` and `guid clear`,
+  `wheel reset` and `delete`; `journal reset` and `relationships reset` had 15 seconds.
+- **Fixed (#361):** in the journal, **Keep** never releases a memory any more: the button of a memory you keep says
+  **Release**, and asks first when releasing it would make the full journal remove other memories.
+- **Fixed (#363):** open windows follow a command at once (`/au off`, `/au mode`, `/au pause`, `/au soul`...); before,
+  the settings panel could show a switch the wrong way round.
+- **Removed (#471):** the *Social RP* preset and the *Social* and *Audio* modules, which did nothing yet. A character
+  who had picked *Social RP* keeps the same modules under "Custom": run `/au wizard` and choose *Complete* to get the
+  world, NPC dialogues and stories back.
+- **Fixed (#474):** an error while the addon starts is now said in the chat instead of leaving it silent.
+
+For authors and developers:
+
+- **Changed (`tools/package_release.py`, #391):** `LICENCES` are added to both zips from the commit; the build stops if
+  one is missing. `Tests/check_package.py` builds the zips of `HEAD` and checks them.
+- **Added (#389):** `Config.newerSections`, `Config:ReadOnlyParts`, `ReadOnlyNotice` and `NoticeReadOnly`, on
+  `WORLD_ENTER`.
+- **Added (#369):** `Consent:Repeated(action)`, `Consent:Disarm()`, `Consent.REPEAT_SECONDS` (30); it replaces the
+  modules' own `pendingReset` and `Romance.config.breakup.confirmSeconds`.
+- **Changed (#361):** `LM:SetPermanent(id)` without a second value keeps (pins) unless the memory is already pinned;
+  `LM:CompactionOnRelease()`.
+- **Changed (#363):** the setters behind the commands send `Config:Changed` (the Chat Gateway's mode, romance,
+  relationship and Total RP 3 consents, stories, pause).
+- **Changed (#474):** `NS:StartStep` guards the first three steps of `NS:Initialize`; without settings the rest does not
+  start.
+- **Fixed (#446):** the default of `arcs` says version 2, as the module does.
+- **Removed (#471, #485):** `Config.MODULE_LIVE`, the preset `social`, `modules.social`, `modules.audio`,
+  `output.publicChatPreview`, `privacy.*`, the character's `history`.
+- **Saved data:** no version changes. `Config.Retire` removes the retired keys at load and turns the preset `social`
+  into `custom` (ADR 0006 §9); `Config.SCHEMA_VERSION` stays 7.
+- **Tests:** a test per issue in `TestCommands`, `TestConfig`, `TestMemory` and `check_package.py`; the new Lua tests
+  fail on the code before this step.
+- **Docs:** ADR 0006 amended; wiki *Commands*, *Memory and Journal*, *First-run guide*, *Settings*, *Privacy and Data*,
+  *Relationships*, *Troubleshooting*; READMEs, CONTRIBUTING (*Making a release*), ARCHITECTURE; the mockups of the guide
+  and the settings panel redrawn.
+
 ### Fixed: memory and places (step FX-3, for 0.4.0)
 
 The memory and place findings of the review of 2026-12-06 (#524), step FX-3 of the [plan to 1.0](ROADMAP.md). Nothing

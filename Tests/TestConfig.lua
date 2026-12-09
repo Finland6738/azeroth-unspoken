@@ -12,8 +12,8 @@ T.run("predefiniti", function()
 	T.eq(db.intensity, 50, "intensità")
 	T.eq(db.proseDepth, "literary", "profondità")
 	T.ok(db.modules.personal and db.modules.world and db.modules.npc and db.modules.memory, "moduli attivi")
-	T.ok(db.modules.storyArcs and db.modules.social and db.modules.publicChat and db.modules.totalRP3, "moduli attivi 2")
-	T.eq(db.modules.audio, false, "audio spento")
+	T.ok(db.modules.storyArcs and db.modules.publicChat and db.modules.totalRP3, "moduli attivi 2")
+	T.ok(db.modules.social == nil and db.modules.audio == nil, "no placeholder modules (#471)")
 	T.eq(db.output.autoPublicSay, false, "niente /say automatico")
 	T.eq(db.chat.mode, "PRIVATE", "modalità del Chat Gateway privata")
 	T.eq(db.chat.channel, "auto", "canale automatico")
@@ -21,29 +21,27 @@ T.run("predefiniti", function()
 	T.eq(db.ui.wizardDone, false, "wizard da fare")
 	T.eq(db.ui.narrator.duration, 8, "durata del narratore")
 	T.eq(db.ui.narrator.fontSize, 14, "dimensione del testo")
-	T.ok(db.output.privateNarrator and db.output.publicChatPreview, "uscita privata")
-	T.eq(db.privacy.socialOptIn, false, "social opt-in spento")
-	T.eq(db.privacy.shareMemories, false, "ricordi non condivisi")
-	T.eq(db.privacy.acceptSceneInvites, false, "inviti non accettati")
+	T.ok(db.output.privateNarrator, "uscita privata")
+	T.ok(db.privacy == nil and db.output.publicChatPreview == nil, "no key that nothing reads (#485)")
 	T.eq(db.pacing.globalCooldownSeconds, 45, "cooldown globale")
 	T.eq(db.pacing.recentPhraseWindow, 30, "finestra anti-ripetizione")
 	T.eq(db.pacing.suppressInHighDemand, true, "sospensione nei momenti impegnativi")
 	T.ok(type(NS.cdb.memory.recent) == "table", "memoria per personaggio")
-	T.ok(NS.cdb.memories and NS.cdb.arcs and NS.cdb.history and NS.cdb.personality, "spazi per S5-S9")
-	db.modules.audio = true
-	T.eq(Config.defaults.modules.audio, false, "i predefiniti non sono condivisi")
-	db.modules.audio = false
+	T.ok(NS.cdb.memories and NS.cdb.arcs and NS.cdb.personality and NS.cdb.history == nil, "spazi per S5-S9")
+	db.modules.world = false
+	T.eq(Config.defaults.modules.world, true, "i predefiniti non sono condivisi")
+	db.modules.world = true
 end)
 
 T.run("merge senza azzeramenti", function()
 	AzerothUnspokenDB = { schemaVersion = 1, settings = {
-		intensity = 70, modules = { audio = true }, custom = "x", chance = { battle = 10 },
+		intensity = 70, modules = { world = false }, custom = "x", chance = { battle = 10 },
 	} }
 	AzerothUnspokenCharacterDB = { schemaVersion = 1, memory = { uses = { a = 2 } } }
 	Config:Load()
 	T.eq(NS.db.intensity, 70, "valore salvato conservato")
-	T.eq(NS.db.modules.audio, true, "valore annidato conservato")
-	T.eq(NS.db.modules.world, true, "chiave mancante aggiunta")
+	T.eq(NS.db.modules.world, false, "valore annidato conservato")
+	T.eq(NS.db.modules.npc, true, "chiave mancante aggiunta")
 	T.eq(NS.db.custom, "x", "chiave sconosciuta conservata")
 	T.eq(NS.db.chance.battle, 10, "probabilità dell'utente conservata")
 	T.eq(NS.db.pacing.recentPhraseWindow, 30, "tabella mancante aggiunta")
@@ -247,8 +245,9 @@ T.run("Get e Set", function()
 	T.ok(ok and v == 100, "numero limitato")
 	T.ok(not Config:Set("proseDepth", "barocco"), "valore fuori elenco")
 	T.ok(Config:Set("proseDepth", "elevated"), "valore nell'elenco")
-	ok, v = Config:Set("modules.audio", "on")
-	T.ok(ok and v == true and NS.db.modules.audio, "booleano da testo")
+	NS.db.modules.world = false
+	ok, v = Config:Set("modules.world", "on")
+	T.ok(ok and v == true and NS.db.modules.world, "booleano da testo")
 	T.ok(not Config:Set("nonEsiste", 1), "chiave sconosciuta")
 	T.ok(not Config:Set("modules", 1), "tabella intera")
 	T.ok(not Config:Set("output.autoPublicSay", "forse"), "booleano non valido")
@@ -291,9 +290,9 @@ T.run("preset e Set del Chat Gateway", function()
 	Config:Load()
 	T.ok(Config:ApplyPreset("personal"), "preset personale")
 	T.eq(NS.db.preset, "personal", "preset salvato")
-	T.ok(NS.db.modules.personal and not NS.db.modules.world and not NS.db.modules.social, "moduli del preset personale")
+	T.ok(NS.db.modules.personal and not NS.db.modules.world, "moduli del preset personale")
 	T.ok(NS.db.modules.publicChat and NS.db.modules.totalRP3, "publicChat e TRP3 non toccati")
-	T.ok(Config:ApplyPreset("complete") and NS.db.modules.world and NS.db.modules.social, "preset completo")
+	T.ok(Config:ApplyPreset("complete") and NS.db.modules.world and NS.db.modules.npc, "preset completo")
 	T.ok(not Config:ApplyPreset("inesistente"), "preset sconosciuto")
 	T.ok(Config:Set("chat.mode", "PREVIEW") and NS.db.chat.mode == "PREVIEW", "chat.mode valido")
 	T.ok(not Config:Set("chat.mode", "preview"), "chat.mode distingue le maiuscole")
@@ -454,4 +453,145 @@ T.run("schemaVersion perso: le migrazioni non rifanno ciò che è già fatto", f
 	T.ok(c.memory ~= nil and c.memories.version == NS.LivingMemory.VERSION, "the other sections are completed as usual")
 	AzerothUnspokenDB, AzerothUnspokenCharacterDB = nil, nil
 	Config:Load()
+end)
+
+---------------------------------------------------------------------------
+-- FX-4: saved data (#446, #471, #485, #389) and startup (#474)
+---------------------------------------------------------------------------
+local function Printed()
+	local out = {}
+	for _, s in ipairs(SENT) do
+		if type(s) == "string" and s:sub(1, 6) == "PRINT:" then table.insert(out, s) end
+	end
+	return table.concat(out, "\n")
+end
+
+T.run("FX-4 #446: the default of every saved section has its module's version", function()
+	local modules = { personality = NS.Personality, emotion = NS.Emotion, memories = NS.LivingMemory,
+		relationships = NS.Relationships, arcs = NS.StoryArcs, songbook = NS.Songbook }
+	local seen = 0
+	for key, def in pairs(Config.characterDefaults) do
+		if type(def) == "table" and def.version ~= nil then
+			seen = seen + 1
+			T.ok(modules[key] ~= nil, key .. ": this test knows its module")
+			T.eq(def.version, modules[key] and modules[key].VERSION, key .. ": default and module version")
+		end
+	end
+	T.eq(seen, 6, "every versioned section")
+	-- so data at the module's own version is not taken for data of a newer one
+	AzerothUnspokenDB = { schemaVersion = 7, settings = {} }
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, arcs = { version = NS.StoryArcs.VERSION, items = {} } }
+	Config:Load()
+	T.eq(next(Config.newerSections), nil, "arcs at version 2 are current")
+	T.ok(type(NS.cdb.arcs.stats) == "table", "and are completed with the defaults")
+end)
+
+T.run("FX-4 #471, #485: an old save with the Social RP preset and the unread keys loads", function()
+	local function Old()
+		return { schemaVersion = 7, settings = { preset = "social", intensity = 61,
+			modules = { personal = true, world = false, npc = false, memory = true, storyArcs = false, social = true,
+				relations = true, audio = true },
+			output = { publicChatPreview = true, privateNarrator = true },
+			privacy = { socialOptIn = true, shareMemories = false, acceptSceneInvites = false } } }
+	end
+	AzerothUnspokenDB = Old()
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, history = {}, memory = {} }
+	Config:Load()
+	local s = AzerothUnspokenDB.settings
+	T.eq(s.preset, "custom", "the preset is custom: the player's modules are not a preset any more")
+	T.ok(s.modules.personal and not s.modules.world and not s.modules.npc and not s.modules.storyArcs, "the modules stay")
+	T.ok(s.modules.social == nil and s.modules.audio == nil, "the placeholder modules are removed")
+	T.ok(s.privacy == nil and s.output.publicChatPreview == nil, "the unread keys are removed")
+	T.eq(AzerothUnspokenCharacterDB.history, nil, "and the character's empty history")
+	T.eq(s.intensity, 61, "the rest is untouched")
+	T.eq(AzerothUnspokenDB.schemaVersion, 7, "no schema change (ADR 0006)")
+	T.eq(#Config.issues, 0, "nothing reported as a repair: " .. table.concat(Config.issues, "; "))
+	Config:Load()
+	T.ok(NS.db.preset == "custom" and #Config.issues == 0, "idempotent")
+	-- a newer schema keeps its file as it is
+	AzerothUnspokenDB = Old()
+	AzerothUnspokenDB.schemaVersion = 8
+	Config:Load()
+	T.ok(AzerothUnspokenDB.settings.preset == "social" and AzerothUnspokenDB.settings.privacy.socialOptIn == true,
+		"data of a newer schema is not rewritten")
+	-- the preset is gone
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = nil, nil
+	Config:Load()
+	for _, name in ipairs(Config.PRESET_ORDER) do T.ok(name ~= "social", "no Social RP card") end
+	T.ok(Config.presets.social == nil and not Config:ApplyPreset("social"), "no Social RP preset")
+	T.ok(not Config:Set("preset", "social"), "not a value of preset")
+	T.ok(NS.languages.en.ui.preset_social == nil and NS.languages.en.ui.module_audio == nil, "no leftover texts")
+end)
+
+T.run("FX-4 #389: data from a newer version is said once, in the chat", function()
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = nil, nil
+	Config:Load()
+	SENT = {}
+	T.eq(#Config:ReadOnlyParts(), 0, "current data: nothing")
+	T.eq(Config:ReadOnlyNotice(), nil, "and no notice")
+	T.ok(not Config:NoticeReadOnly() and Printed() == "", "nothing printed")
+	-- one module's section from a newer version (the downgrade of the issue)
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, relationships = { version = NS.Relationships.VERSION + 1 } }
+	AzerothUnspokenDB = { schemaVersion = 7, settings = {} }
+	Config:Load()
+	T.eq(table.concat(Config:ReadOnlyParts(), " "), "relationships", "the section is named")
+	SENT = {}
+	T.ok(Config:NoticeReadOnly(), "said")
+	T.ok(Printed():find("newer version", 1, true) and Printed():find("relationships", 1, true), "in words: " .. Printed())
+	SENT = {}
+	T.ok(not Config:NoticeReadOnly() and Printed() == "", "once")
+	-- the login says it, without being asked
+	Config:Load()
+	SENT = {}
+	ADVANCE(60)
+	ENTER_GAME(false, true)
+	ADVANCE(5)
+	T.ok(Printed():find("newer version", 1, true), "printed on entering the world")
+	-- the whole files, and the account's shared list
+	AzerothUnspokenDB = { schemaVersion = 99, settings = {} }
+	AzerothUnspokenCharacterDB = { schemaVersion = 99, relationships = { version = 99 } }
+	Config:Load()
+	T.eq(table.concat(Config:ReadOnlyParts(), " "), "settings character", "newer schema: the files, not their sections")
+	AzerothUnspokenDB = { schemaVersion = 7, settings = {}, sharedPlayers = { version = NS.Relationships.SHARED_VERSION + 1 } }
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, memories = { version = 99 }, songbook = { version = 99 } }
+	Config:Load()
+	T.eq(table.concat(Config:ReadOnlyParts(), " "), "memories songbook sharedPlayers", "in a fixed order")
+	for _, id in ipairs(Config.READ_ONLY_PARTS) do
+		T.ok(NS.languages.en.ui["ro_part_" .. id], id .. " has a name")
+	end
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = nil, nil
+	Config:Load()
+end)
+
+T.run("FX-4 #474: a failing startup step says so and does not silence the rest", function()
+	local order, db = NS.moduleOrder, NS.db
+	local load, probe, start = Config.Load, NS.Compat.Probe, NS.EventBus.Start
+	local ran = {}
+	local probeModule = { OnInit = function() ran.module = true end }
+	NS.modules.fx4_probe = probeModule
+	NS.moduleOrder = { "fx4_probe" }
+	-- the compatibility probe and the events fail: the modules still start
+	NS.Compat.Probe = function() error("probe boom") end
+	NS.EventBus.Start = function() error("events boom") end
+	NS.Diagnostics.errors = {}
+	SENT, NS.initialized = {}, false
+	NS:Initialize()
+	T.ok(ran.module, "the modules start")
+	T.ok(Printed():find("(compat)", 1, true) and Printed():find("(events)", 1, true), "one line each: " .. Printed())
+	T.eq(#NS.Diagnostics.errors, 2, "both errors recorded")
+	-- the settings fail: nothing else can run, and the addon is not mute
+	ran = {}
+	Config.Load = function() error("config boom") end
+	NS.db = nil
+	SENT, NS.initialized = {}, false
+	NS:Initialize()
+	T.ok(not ran.module, "no module without settings")
+	T.ok(Printed():find("(config)", 1, true) and Printed():find("/au debug", 1, true), "says where to look: " .. Printed())
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("off")
+	T.ok(Printed() ~= "", "a command answers")
+	Config.Load, NS.Compat.Probe, NS.EventBus.Start, NS.moduleOrder = load, probe, start, order
+	NS.modules.fx4_probe = nil
+	NS.db = db
+	NS.Diagnostics.errors = {}
 end)

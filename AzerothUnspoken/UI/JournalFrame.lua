@@ -15,6 +15,7 @@ local Theme = NS.Theme
 ---@field label string short text of the button
 ---@field tip? string tooltip
 ---@field confirm? string key of the question: the action cannot be undone, so it asks through a Dialog first
+---@field warn? string what the Dialog says under the question (default: that it cannot be undone)
 ---@field done? string key of the toast that says the action was done (after the confirmation)
 ---@field key? string unused since UI-5 (the old armed-button identity); kept so older tabs still register
 ---@field fn fun() what to do; the list redraws by itself
@@ -87,17 +88,29 @@ end
 -- UI-3: the colours of words inside a line are tokens of the current theme (W.Hex); a theme change redraws the window
 local function Muted(text) return W.Hex("text-3") .. text .. "|r" end
 
+-- #361: the button says what a click does. "Keep" pins the memory (also a permanent one the addon recorded) and never
+-- removes anything; "Release" makes one the player keeps ordinary, and asks first when that would compact the journal
+local function KeepAction(e, drops)
+	local id = e.id
+	if e.pin then
+		return { label = NS:L("act_release"), tip = NS:L("mem_release_tip"), confirm = drops > 0 and "mem_confirm_release" or nil,
+			warn = drops > 0 and NS:L("mem_release_warn", drops) or nil, fn = function() LM:SetPermanent(id, false) end }
+	end
+	return { label = NS:L("act_keep"), tip = NS:L(e.perm and "mem_keep_perm_tip" or "mem_perm_tip"), fn = function()
+		local ok, why = LM:SetPermanent(id, true)
+		if not ok and why == "limit" then NS:Print(NS:L("mem_perm_limit")) end
+	end }
+end
+
 JournalFrame:RegisterTab("memories", { label = "mem_tab_memories", memory = true, rows = function()
 	local out = {}
+	local drops = LM:CompactionOnRelease()
 	for _, e in ipairs(LM:List()) do
 		local id = e.id
 		table.insert(out, {
 			text = ("%s%s"):format(e.perm and W.Hex("accent-text") .. "[P]|r " or "", LM:Describe(e)), t = e.t,
 			actions = {
-				{ label = NS:L("act_keep"), tip = NS:L("mem_perm_tip"), fn = function()
-					local ok, why = LM:SetPermanent(id)
-					if not ok and why == "limit" then NS:Print(NS:L("mem_perm_limit")) end
-				end },
+				KeepAction(e, drops),
 				{ label = NS:L("act_delete"), tip = NS:L("mem_delete_tip"), confirm = "mem_confirm_delete", done = "mem_toast_deleted",
 					fn = function() LM:Delete(id) end },
 			},
@@ -432,7 +445,7 @@ local function RunAction(data, k)
 	local a = data and data.item.actions and data.item.actions[k]
 	if not a or data.locked then return end
 	if a.confirm then
-		frame.dialog:Ask({ title = NS:L(a.confirm), text = NS:L("dlg_undone"), confirm = a.label, cancel = NS:L("dlg_cancel"),
+		frame.dialog:Ask({ title = NS:L(a.confirm), text = a.warn or NS:L("dlg_undone"), confirm = a.label, cancel = NS:L("dlg_cancel"),
 			danger = true, onConfirm = function() Do(a) end })
 	else
 		Do(a)

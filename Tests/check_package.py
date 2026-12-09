@@ -7,9 +7,12 @@ run_tests.py).
 2. In this repository: the 18+ pack's .toc is the one of point 12.1 (LoadOnDemand, the Romance field, the dependency),
    and at HEAD (when git tracks the folder) the split puts it out of the main package.
 3. The packager never names CurseForge as a place for the second zip.
-4. The folders of earlier versions (ADR 0063): the packager's list is the addon's, none is in the repository, and the
+4. The licence texts (#391): both zips carry LICENSE, LICENSE-CONTENT.md and LICENSING.md in their main folder, as
+   they are at the commit, and the build stops when one is missing. Checked in the throwaway repository and on the zips
+   of this repository at HEAD.
+5. The folders of earlier versions (ADR 0063): the packager's list is the addon's, none is in the repository, and the
    installer removes them from the AddOns folder.
-5. One folder per language (ADR 0063): the language folders are those of tools/languages.py, every one has the same
+6. One folder per language (ADR 0063): the language folders are those of tools/languages.py, every one has the same
    Texts/ tree, every one but English has its interface under Interface/ (the same files as the core's Data/enUS, plus
    Bindings.lua) and the core lists no interface of another language, its .toc lists every .lua of the folder and
    nothing else, a file of the old layout left on disk by an update is not listed (so it never loads: also the old
@@ -75,6 +78,8 @@ def fake_repository(tmp):
           "## X-AzerothUnspoken-Romance: 18\n\nRegistry.lua\n")
     write(tmp, f"{ADULT}/Registry.lua", "-- 18+\n")
     write(tmp, "README.md", "not an addon folder\n")
+    for name in package_release.LICENCES:
+        write(tmp, name, f"the text of {name}\n")
     subprocess.run(["git", "-C", tmp, "add", "-A"], check=True)
     return subprocess.run(["git", "-C", tmp, "write-tree"], check=True, capture_output=True, text=True).stdout.strip()
 
@@ -105,8 +110,33 @@ OLD_ROOT_FILES = ["Combat.lua", "Spells.lua", "Life.lua", "Exploration.lua", "So
                   "Monologues.lua", "Dialogues.lua", "Romance.lua", "Arcs.lua"]
 
 
+def check_licences(root, ref, out, label):
+    """Each zip of `out` holds every licence text of `ref` in its main folder."""
+    for path, folders, where in out:
+        folder = "AzerothUnspoken" if where == "curseforge" else folders[0]
+        with zipfile.ZipFile(path) as z:
+            names = set(z.namelist())
+            for name in package_release.LICENCES:
+                inside = f"{folder}/{name}"
+                want = subprocess.run(["git", "-C", root, "show", f"{ref}:{name}"], check=True, capture_output=True).stdout
+                check(inside in names and z.read(inside) == want, f"{label}: {os.path.basename(path)} holds {inside}")
+            check(z.testzip() is None, f"{label}: {os.path.basename(path)} reads back whole")
+
+
+def check_licences_missing(tmp):
+    """A tree without one of the licence texts builds nothing."""
+    subprocess.run(["git", "-C", tmp, "rm", "-q", "--cached", "LICENSE"], check=True)
+    tree = subprocess.run(["git", "-C", tmp, "write-tree"], check=True, capture_output=True, text=True).stdout.strip()
+    out_dir = os.path.join(tmp, "build_missing")
+    try:
+        package_release.build(tmp, tree, out_dir)
+        check(False, "without LICENSE the build stops")
+    except SystemExit as e:
+        check("LICENSE" in str(e) and not os.path.exists(out_dir), f"without LICENSE the build stops: {e}")
+
+
 def check_retired():
-    print("4) folders of earlier versions")
+    print("5) folders of earlier versions")
     src = open(os.path.join(ROOT, "AzerothUnspoken", "Core", "Packs.lua"), encoding="utf-8").read()
     block = re.search(r"Packs\.RETIRED = \{(.*?)\n\}", src, re.S)
     lua_list = ["AzerothUnspoken" + s for s in re.findall(r'ADDON \.\. "([^"]+)"', block.group(1) if block else "")]
@@ -131,7 +161,7 @@ def check_retired():
 
 
 def check_languages():
-    print("5) one folder per language")
+    print("6) one folder per language")
     folders = [d for d in sorted(os.listdir(ROOT)) if d.startswith("AzerothUnspoken_")
                and os.path.isfile(os.path.join(ROOT, d, d + ".toc"))]
     languages = [d for d in folders if "X-AzerothUnspoken-Language" in toc(d)[0]
@@ -219,6 +249,8 @@ def main():
         check(not package_release.is_adult("## X-AzerothUnspoken-Region: kalimdor\n"), "a regional .toc is not 18+")
         check(not package_release.is_adult("## Notes: mentions X-AzerothUnspoken-Romance in passing\n"),
               "only the field itself counts, not a mention in another line")
+        check_licences(tmp, tree, out, "throwaway repository")
+        check_licences_missing(tmp)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -243,6 +275,16 @@ def main():
     src = open(os.path.join(ROOT, "tools", "package_release.py"), encoding="utf-8").read()
     check("never uploaded to CurseForge" in src and "GitHub release ONLY" in src,
           "the packager says the 18+ zip goes to the GitHub release only")
+
+    print("4) the licence texts in the zips of this repository")
+    check(set(package_release.LICENCES) == {"LICENSE", "LICENSE-CONTENT.md", "LICENSING.md"}, "the three licence texts")
+    tmp = tempfile.mkdtemp(prefix="au_licences_")
+    try:
+        out = package_release.build(ROOT, "HEAD", tmp)
+        check(len(out) >= 2, f"the main zip and the 18+ zip ({len(out)})")
+        check_licences(ROOT, "HEAD", out, "HEAD")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
     check_retired()
     check_languages()

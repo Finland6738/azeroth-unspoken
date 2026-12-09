@@ -84,7 +84,7 @@ romance = {
 	refuse = { hours = 20, streak = 3, restDays = 5 },
 	moment = { coldDays = 3, refuseDays = 7, dateHours = 20, dateColdHours = 20 },
 	jealousy = { from = "vowed", farChance = 0.35, days = 7 },
-	breakup = { attraction = 15, affection = 5, restDays = 30, confirmSeconds = 30 },
+	breakup = { attraction = 15, affection = 5, restDays = 30 },
 	tone = { default = 1, mix = { [1] = 0.6, [2] = 0.4, [3] = 0.4 }, night = { from = 21, to = 5 } },
 	pack18 = { addon = "AzerothUnspoken_Romance18", toc = "X-AzerothUnspoken-Romance" },
 }
@@ -220,7 +220,7 @@ non è mai "in anticipo"). *Non ancora* e *Non stasera*, Esc e la casella di chi
   `beloved = nil`; attrazione `min(valore, breakup.attraction)`; `romance_breakup`; `relation_breakup` (permanente); una
   battuta della voce interiore (`rel_breakup_N`). Dalla finestra Relazioni: un pulsante *danger* **Chiudi la storia** nel
   dettaglio dell'amato e un Dialog (*Chiudere la storia con %s? Il voto, se c'è stato, resta nel diario. Potrai
-  corteggiare di nuovo fra 30 giorni.*). Dalla chat: `/au romance end` due volte entro `breakup.confirmSeconds`. Passati
+  corteggiare di nuovo fra 30 giorni.*). Dalla chat: `/au romance end` due volte entro 30 secondi, la regola unica dei comandi che cancellano (`Consent.REPEAT_SECONDS`, #369). Passati
   `restDays`, la fase torna a `none` all'incontro successivo.
 
 ## 8. Le scene del popup

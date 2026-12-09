@@ -683,6 +683,7 @@ function R:SetSetting(name, on)
 	s[name] = on and true or false
 	if name == "proximity" then self:ApplyProximity() end
 	self:Changed()
+	NS.Config:Changed("relations." .. name)   -- #363: the settings panel follows a command
 	return true
 end
 
@@ -5113,7 +5114,15 @@ function R:Command(rest)
 		if key and self:Dismiss(key) then Say("rel_dismissed", key) else Say("rel_missing", arg) end
 	elseif action == "remove" then
 		local kind, key = FindSubject(self, arg)
-		if kind and self:Remove(kind, key) then Say("rel_removed", arg) else Say("rel_missing", arg) end
+		if not kind then
+			Say("rel_missing", arg)
+		elseif not NS.Consent:Repeated("relationships remove " .. kind .. ":" .. tostring(key)) then
+			Say("rel_remove_confirm", self:DisplayName(kind, key), NS.Consent.REPEAT_SECONDS)
+		elseif self:Remove(kind, key) then
+			Say("rel_removed", arg)
+		else
+			Say("rel_missing", arg)
+		end
 	elseif action == "note" or action == "tags" or action == "label" then
 		local who, text = arg:match("^([^ ]+) *(.-)$")
 		local kind, key = FindSubject(self, who or "")
@@ -5152,7 +5161,15 @@ function R:Command(rest)
 		NS:Print(Summary(self, kind, key))
 	elseif action == "forget" then
 		local kind, key = FindSubject(self, arg)
-		if kind == "player" and self:ForgetObservations(key) then Say("rel_forgot", arg) else Say("rel_missing", arg) end
+		if kind ~= "player" then
+			Say("rel_missing", arg)
+		elseif not NS.Consent:Repeated("relationships forget " .. key) then
+			Say("rel_forget_confirm", key, NS.Consent.REPEAT_SECONDS)
+		elseif self:ForgetObservations(key) then
+			Say("rel_forgot", arg)
+		else
+			Say("rel_missing", arg)
+		end
 	elseif action == "export" then
 		if not (NS.RelationsFrame and NS.RelationsFrame:ShowExport()) then
 			local n = 0
@@ -5244,22 +5261,27 @@ function R:Command(rest)
 		-- /au relationships guid [on | off | clear]: the identity aid (#112). Off stops reading and storing GUIDs
 		local w = NS.Lower(arg)
 		if GUID_WORDS[w] == "clear" then
-			Say("rel_guid_cleared", self:ClearGuids())
+			if NS.Consent:Repeated("relationships guid clear") then
+				Say("rel_guid_cleared", self:ClearGuids())
+			else
+				Say("rel_guid_confirm", NS.Consent.REPEAT_SECONDS)
+			end
 			return
 		end
 		local on = NS.Keywords.OnOff(w)
 		if on ~= nil then self:SetSetting("guidAid", on) end
 		Say("rel_guid_now", NS:L(self:Setting("guidAid") and "on" or "off"))
 	elseif action == "reset" then
-		local what = RESET_WORDS[NS.Lower(arg)] or "all"
-		local nowT = GetTime()
-		local p = self.pendingReset
-		if p and p.what == what and nowT <= p.untilT then
-			self.pendingReset = nil
+		-- #359: no word means everything; a word that is not one of them resets nothing and arms nothing
+		local what = "all"
+		if arg ~= "" then what = RESET_WORDS[NS.Lower(arg)] end
+		if not what then
+			NS.Consent:Disarm()
+			Say("invalid_value", arg, NS:L("values_rel_reset"))
+		elseif NS.Consent:Repeated("relationships reset " .. what) then
 			Say("rel_reset_done", self:Reset(what))
 		else
-			self.pendingReset = { what = what, untilT = nowT + 15 }
-			Say("rel_reset_confirm", what)
+			Say("rel_reset_confirm", what, NS.Consent.REPEAT_SECONDS)
 		end
 	else
 		Say("rel_help")

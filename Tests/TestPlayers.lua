@@ -328,6 +328,7 @@ T.run("the window: two sections, and 'Forget observations' is not 'Remove person
 	key = Person("Aldric-Stormrage")
 	R:Observe(key, "trade")
 	SlashCmdList.AZEROTHUNSPOKEN("relationships forget Aldric")
+	SlashCmdList.AZEROTHUNSPOKEN("relationships forget Aldric")
 	T.eq(Rec(key).seen.count, 0, "/au relationships forget")
 	SlashCmdList.AZEROTHUNSPOKEN("relationships feeling Aldric trust gratitude")
 	T.ok(#Rec(key).user.feeling == 2, "/au relationships feeling")

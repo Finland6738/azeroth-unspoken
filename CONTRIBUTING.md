@@ -282,6 +282,8 @@ There is no release workflow: a release is made by hand from its tag. `python -I
 - `AzerothUnspoken-<version>.zip`: every addon folder except the 18+ pack. Attach it to the GitHub release and upload it to CurseForge.
 - `AzerothUnspoken_Romance18-<version>.zip`: the 18+ pack alone (any folder whose `.toc` has `## X-AzerothUnspoken-Romance:`). Attach it to the **GitHub release only**, with a line in the release notes saying it is optional and for adults; **never** upload it to CurseForge, and do not mention it in the CurseForge description. `Tests/check_package.py` proves the first zip never holds it.
 
+Both zips carry `LICENSE`, `LICENSE-CONTENT.md` and `LICENSING.md`, taken from the commit and added to `AzerothUnspoken/` in the main zip and to the pack's folder in the 18+ zip; the build stops if one is missing. Do not release a zip made any other way (`git archive` alone leaves the licence texts out). `Tests/check_package.py` builds both zips from `HEAD` and checks the files are inside.
+
 ## 5. Changing the code
 
 1. **Work on an issue** or open one. For big changes, talk about it first.

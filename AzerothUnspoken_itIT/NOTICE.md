@@ -11,3 +11,5 @@ Lua tables, they are a **separate work** from the GPL program, distributed toget
 - **Owner:** Finland6738.
 
 Details: [LICENSING.md](../LICENSING.md).
+
+In a download from a release, `LICENSE`, `LICENSE-CONTENT.md` and `LICENSING.md` are in the `AzerothUnspoken` folder.

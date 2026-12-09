@@ -59,6 +59,7 @@ local function SetChance(event, value)
 		return
 	end
 	NS.db.chance[event] = math.max(0, math.min(100, value))
+	NS.Config:Changed("chance")
 	NS:Print(event .. " = " .. NS.db.chance[event] .. "%")
 end
 
@@ -138,7 +139,7 @@ end
 -- l'editor invece di inviare (#189); `reset` lo rimette al suo posto
 local BUTTON_WORDS = K.Register("button", { on = "on", off = "off", editor = "editor", reset = "reset" })
 
-local function Button(rest, db)
+local function Button(rest, db)   -- every write goes through Config:Set, which tells the open windows (#363)
 	local word, arg = rest:match("^([^ ]*) *(.-)$")
 	local action = BUTTON_WORDS[NS.Lower(word)]
 	if action == "editor" then
@@ -148,19 +149,19 @@ local function Button(rest, db)
 			return
 		end
 		if on == nil then on = not db.ui.buttonOpensEditor end
-		db.ui.buttonOpensEditor = on
+		NS.Config:Set("ui.buttonOpensEditor", on)
 		NS:Print(NS:L(on and "button_editor_on" or "button_editor_off"))
 		return
 	elseif action == "reset" then
 		NS.SpeakButton:ResetPosition()
-		db.ui.showButton = true
+		NS.Config:Set("ui.showButton", true)
 		NS.UpdateButton()
 		NS:Print(NS:L("button_reset"))
 		return
 	elseif action == "on" or action == "off" then
-		db.ui.showButton = action == "on"
+		NS.Config:Set("ui.showButton", action == "on")
 	elseif rest == "" then
-		db.ui.showButton = not db.ui.showButton
+		NS.Config:Set("ui.showButton", not db.ui.showButton)
 	else
 		NS:Print(NS:L("invalid_value", rest, NS:L("values_button")))
 		return
@@ -185,7 +186,7 @@ local function Trp3(rest, db)
 		end
 		local key = what == "ooc" and "respectOOC" or "emoteMarkup"
 		if on == nil then on = not db.chat[key] end
-		db.chat[key] = on
+		NS.Config:Set("chat." .. key, on)
 		NS:Print(NS:L(what == "ooc" and (on and "trp3_ooc_on" or "trp3_ooc_off") or (on and "trp3_markup_on" or "trp3_markup_off")))
 		if what == "ooc" then NS.Gateway:Changed() end
 		return
@@ -243,7 +244,7 @@ local function Channel(rest, db)
 		return
 	end
 	if ch then
-		db.chat.channel = ch
+		NS.Config:Set("chat.channel", ch)
 	elseif rest ~= "" then
 		NS:Print(NS:L("invalid_value", rest, NS:L("values_channel")))
 	end
@@ -292,7 +293,7 @@ end
 local function Depth(rest, db)
 	local d = DEPTH_WORDS[NS.Lower(rest)]
 	if d then
-		db.proseDepth = d
+		NS.Config:Set("proseDepth", d)
 	elseif rest ~= "" then
 		NS:Print(NS:L("invalid_value", rest, NS:L("values_depth")))
 	end
@@ -328,6 +329,7 @@ local function Ignore(rest, db)
 	else
 		local key = NS.Lower(rest)
 		db.ignored[key] = (not db.ignored[key]) or nil
+		NS.Config:Changed("ignored")
 		NS:Print(NS:L(db.ignored[key] and "ignored" or "unignored", rest))
 	end
 end
@@ -336,6 +338,7 @@ local function Pack(rest, db)
 	local id, state = rest:match("^([^ ]+) *([^ ]*)$")
 	if id and NS.Engine.packs[id] then
 		db.disabledPacks[id] = (NS.Lower(state) == "off") or nil
+		NS.Config:Changed("disabledPacks")
 	end
 	ListPacks()
 end
@@ -362,9 +365,9 @@ end
 Commands.list = {
 	{ name = "help", fn = function(rest) PrintHelp(rest) end, usage = "help [<group> / <command> / all]", desc = "help_help",
 		group = "start" },
-	{ name = "on", fn = function(_, db) db.enabled = true; NS:Print(NS:L("enabled")) end, usage = "on / off", desc = "help_on",
-		group = "start" },
-	{ name = "off", fn = function(_, db) db.enabled = false; NS:Print(NS:L("disabled")) end, see = "on" },
+	{ name = "on", fn = function() NS.Config:Set("enabled", true); NS:Print(NS:L("enabled")) end, usage = "on / off",
+		desc = "help_on", group = "start" },
+	{ name = "off", fn = function() NS.Config:Set("enabled", false); NS:Print(NS:L("disabled")) end, see = "on" },
 	{ name = "pause", fn = function() NS.Director:TogglePause() end, usage = "pause", desc = "help_pause", group = "start" },
 	{ name = "debug", noDb = true, fn = function(rest) Debug(rest) end, usage = "debug [full / trace]", desc = "help_debug",
 		group = "diagnostics" },
@@ -387,7 +390,8 @@ Commands.list = {
 	{ name = "trp3", fn = Trp3, usage = "trp3 [ooc on/off / markup on/off]", desc = "help_trp3", group = "chat" },
 	{ name = "combat", fn = Combat, usage = "combat show / chat / hold / silent", desc = "help_combat", group = "chat" },
 	{ name = "narrator", fn = Narrator, usage = "narrator [history / reset / clear]", desc = "help_narrator", group = "narrator" },
-	{ name = "soul", fn = function(rest) NS.Personality:Command(rest) end,
+	-- the profile is the character's, not a setting, but an open window must follow the command all the same (#363)
+	{ name = "soul", fn = function(rest) NS.Personality:Command(rest); NS.Config:Changed("personality") end,
 		usage = "soul [list / neutral / archetype <id> / trp3 on/off / <trait> <value> / avoid <topic> / culture <culture>]", desc = "help_soul",
 		group = "character" },
 	{ name = "emotion", fn = function(rest) NS.Emotion:Command(rest) end, usage = "emotion [on / off / reset]",
@@ -416,7 +420,7 @@ Commands.list = {
 		usage = "wheel [set <slice> <emote> / reset / bind / unbind / presets / use / save / delete <name> / next]",
 		desc = "help_wheel", group = "emotes" },
 	{ name = "emotes", fn = function() NS.EmoteWheel:Command("list") end, usage = "emotes", desc = "help_emotes", group = "emotes" },
-	{ name = "who", fn = function(rest) NS.Interlocutor:Command(rest) end,
+	{ name = "who", fn = function(rest) NS.Interlocutor:Command(rest); NS.Config:Changed("who") end,
 		usage = "who [trp3 on/off / trait <trait> <value>]", desc = "help_who", group = "character" },
 	{ name = "talk", fn = function(rest) NS.NPCAlive:Command(rest) end,
 		usage = "talk [test [style] / close / role <role> / offer on/off / status]", desc = "help_talk", group = "character" },
@@ -445,7 +449,9 @@ Commands.list = {
 	{ name = "validate", fn = function(rest) NS.Validator:Command(rest) end,
 		usage = "validate [full / <pack>]", desc = "help_validate", group = "diagnostics" },
 	{ name = "stats", fn = function() Stats() end, usage = "stats", desc = "help_stats", group = "diagnostics" },
-	{ name = "memory", fn = function()
+	{ name = "memory", fn = function(rest)
+		-- #359: a word it does not know clears nothing
+		if rest ~= "" then PrintHelp("memory") return end
 		NS.cdb.memory = { uses = {}, last = {}, recent = {}, lastTone = {}, variant = {} }
 		NS:Print(NS:L("memory_reset"))
 	end, usage = "memory", desc = "help_memory", group = "diagnostics" },

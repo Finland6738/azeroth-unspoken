@@ -22,8 +22,7 @@ NS.Wizard = Wizard
 
 local frame, pageFrames, step = nil, {}, 1
 local syncing = false   -- the step indicator follows the page: its own change must not go back to the page
-local MODULE_ORDER = { "personal", "world", "npc", "memory", "relations", "storyArcs", "social", "audio" }
-local MODULE_LIVE = NS.Config.MODULE_LIVE   -- modules that already have an effect (one list with the panel, #77)
+local MODULE_ORDER = { "personal", "world", "npc", "memory", "relations", "storyArcs" }
 local Theme = NS.Theme
 local WIDTH, HEIGHT = 520, 500
 local CONTENT_TOP, CONTENT_BOTTOM = 88, 56    -- the title band with the step indicator under it, and the footer around the page
@@ -262,22 +261,17 @@ pages[5] = { title = "wiz_step_modules", build = function(p)
 		byRow[r] = byRow[r] or {}
 		table.insert(byRow[r], c)
 	end
-	local consent = Text(p, -270, "body")
 	return function()
 		head()
 		intro:SetText(NS:L("wiz_modules_help"))
 		for module, c in pairs(cards) do
-			local name = NS:L("module_" .. module)
-			if not MODULE_LIVE[module] then name = name .. " *" end
-			c:SetCard(name, Words(NS.db.modules[module]), NS.db.modules[module])
+			c:SetCard(NS:L("module_" .. module), Words(NS.db.modules[module]), NS.db.modules[module])
 		end
-		consent:SetText(NS:L("wiz_social_consent"))
 		local rows = { { intro, gap = 10 } }
 		for _, row in ipairs(byRow) do
 			row.gap = 6
 			table.insert(rows, row)
 		end
-		table.insert(rows, { consent })
 		return Flow(rows)
 	end
 end }
