@@ -102,7 +102,7 @@ When a [[nemesis|Relationships]] falls by your hand, a **song of its fall** is a
 
 With a **grief** (your pet falls, an NPC you were close to is found dead, a companion of the road dies beside you: see [[Relationships]]) a **lament** for that loss is added the same way, with a private notice. Never in chat, never during a fight.
 
-The songbook keeps at most about 300 pieces (well under 10 KB); when it is full the oldest pieces you only heard make room. `/au songbook list` prints it, `/au songbook reset` empties it. With the memory turned off nothing is noted.
+The songbook keeps at most about 300 pieces (well under 10 KB); when it is full the oldest pieces you only heard make room. `/au songbook list` prints it, `/au songbook reset` empties it (type it twice within 30 seconds). With the memory turned off nothing is noted.
 
 ![Illustrative mockup: the journal, Songbook tab](../design/mockups/png/journal-songbook.png)
 

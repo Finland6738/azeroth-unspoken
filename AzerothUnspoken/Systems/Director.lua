@@ -252,6 +252,8 @@ function Director:SetPaused(on)
 	end
 	if NS.Narrator then NS.Narrator:Refresh() end
 	if NS.UpdateButton then NS.UpdateButton() end
+	-- #363: the settings panel's Pause button says what a click does now
+	if NS.Config and NS.db then NS.Config:Changed("paused") end
 	return on
 end
 

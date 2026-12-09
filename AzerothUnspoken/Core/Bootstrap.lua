@@ -237,18 +237,34 @@ function NS:RegisterModule(name, module)
 	return module
 end
 
+---A startup step in isolation: an error goes to the diagnostics and one chat line says so (#474), because an addon that
+---stops here without a word looks as if it were not installed.
+---@param step string
+---@param fn function
+---@param owner table
+---@return boolean ok
+function NS:StartStep(step, fn, owner)
+	if self.Diagnostics:Guard("init:" .. step, fn, owner) then return true end
+	self:Print(self:L("init_failed", step))
+	return false
+end
+
 function NS:Initialize()
 	if self.initialized then return end
 	self.initialized = true
-	self.Config:Load()
-	self.Compat:Probe()
-	self.EventBus:Start()
+	self:StartStep("config", self.Config.Load, self.Config)
+	-- without the settings nothing else can work: the commands stay on the diagnostics only (UI/Commands.lua)
+	if not self.db then return end
+	self:StartStep("compat", self.Compat.Probe, self.Compat)
+	self:StartStep("events", self.EventBus.Start, self.EventBus)
 	for _, name in ipairs(self.moduleOrder) do
 		local m = self.modules[name]
 		if m.OnInit then
 			self.Diagnostics:Guard("init:" .. name, m.OnInit, m)
 		end
 	end
+	-- #389: data from a newer version is not saved; say it once the chat frame is there
+	self.EventBus:Subscribe("WORLD_ENTER", "readonly", function() NS.Config:NoticeReadOnly() end)
 end
 
 local loader = CreateFrame("Frame")

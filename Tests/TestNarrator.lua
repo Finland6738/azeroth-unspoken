@@ -138,7 +138,7 @@ T.run("cronologia recente", function()
 	Narrator:ToggleHistory()
 	T.ok(not Narrator.historyFrame:IsShown(), "cronologia chiusa")
 	-- la cronologia non si salva: nessuna traccia nei dati del personaggio
-	T.eq(#NS.cdb.history, 0, "history del personaggio resta vuota (è per S6)")
+	T.eq(NS.cdb.history, nil, "nothing about the history in the character's data (#485)")
 	T.eq(#SENT, 0, "e non finisce in chat")
 	Narrator:ClearHistory()
 	T.eq(#Narrator.history, 0, "svuotata")
@@ -352,7 +352,6 @@ T.run("wizard del primo avvio", function()
 	T.ok(NS.db.ui.wizardDone, "segnato come fatto")
 	T.eq(#NS.Diagnostics.errors, 0, "nessun errore")
 	T.eq(#Gateway.sendLog, 0, "il wizard non ha inviato nulla in chat")
-	T.eq(NS.db.privacy.socialOptIn, false, "il wizard non attiva la partecipazione social")
 	NS.db.chat.mode = "PRIVATE"
 	NS.db.locale = "it"
 
@@ -386,7 +385,6 @@ end)
 
 T.run("wizard: le scelte arrivano alle impostazioni", function()
 	Reset()
-	NS.db.modules.audio = false
 	NS.db.locale = "it"
 	NS.db.intensity = 50
 	NS.db.proseDepth = "literary"
@@ -421,25 +419,20 @@ T.run("wizard: le scelte arrivano alle impostazioni", function()
 	Find("Elevated"):Click()
 	T.eq(NS.db.proseDepth, "elevated", "profondità")
 	w.next:Click()
-	-- passo 5: un modulo. L'asterisco segna solo i moduli senza effetto (#77): NPC e Storie funzionano
-	T.ok(not Find("NPC dialogues"):GetText():find("*", 1, true), "NPC dialogues non ha l'asterisco")
-	T.ok(not Find("Stories"):GetText():find("*", 1, true), "Stories non ha l'asterisco")
-	T.ok(Find("Social *"), "Social ha l'asterisco")
-	T.ok(Find("Audio"):GetText():find("*", 1, true), "Audio ha l'asterisco")
-	for module in pairs(NS.Config.MODULE_LIVE) do
-		T.ok(NS.db.modules[module] ~= nil, "il modulo '" .. module .. "' esiste nelle impostazioni")
-	end
-	Find("Audio"):Click()
-	T.eq(NS.db.modules.audio, true, "modulo audio")
+	-- passo 5: un modulo. #471: no placeholder, so no asterisk
+	T.ok(Find("Social") == nil and Find("Audio") == nil, "no Social or Audio card")
+	T.ok(not Find("Stories"):GetText():find("*", 1, true), "no asterisk")
+	local before = NS.db.modules.storyArcs
+	Find("Stories"):Click()
+	T.eq(NS.db.modules.storyArcs, not before, "a module card flips it")
 	T.eq(NS.db.preset, "custom", "preset personalizzato dopo la modifica a mano")
-	NS.db.modules.audio = false
+	Find("Stories"):Click()
 	w.next:Click()
 	-- passo 6: la chat resta privata finché non la cambi, e il consenso social non si tocca
 	T.eq(NS.db.chat.mode, "PRIVATE", "chat privata")
 	Find("confirm to send"):Click()
 	T.eq(NS.db.chat.mode, "CONFIRM_TO_SEND", "scelta della modalità chat")
 	T.eq(NS.db.output.autoPublicSay, false, "senza invio automatico")
-	T.eq(NS.db.privacy.socialOptIn, false, "social opt-in invariato")
 	Find("Try the narrator"):Click()
 	T.ok(frame:IsShown(), "la prova mostra il narratore")
 	T.eq(Gateway:GetPending(), nil, "la prova non crea proposte")

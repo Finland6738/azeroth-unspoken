@@ -10,6 +10,10 @@ r"""Build the release packages: zips with the addon folders at their top level, 
 Only the files git tracks at the chosen commit go in, so nothing local slips in. The version comes from
 `AzerothUnspoken/AzerothUnspoken.toc` (`## Version:`).
 
+Both zips carry the licence texts (LICENCES below; #391): they live at the root of the repository, outside the addon
+folders, so a copy of each is added to the main folder of the zip (`AzerothUnspoken/` in the main package, the pack's
+own folder in an 18+ zip, which is downloaded apart). The build stops if one of them is missing at the commit.
+
 A zip extracted over an older install leaves the folders of earlier versions on disk (RETIRED below): the addon never
 loads them and says they can be deleted (ADR 0063); the release notes tell those who update to delete every
 AzerothUnspoken folder first.
@@ -22,9 +26,13 @@ import os
 import re
 import subprocess
 import sys
+import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+
+# the licence texts at the root of the repository that every zip carries (GPL-3.0 section 4 asks for its text)
+LICENCES = ("LICENSE", "LICENSE-CONTENT.md", "LICENSING.md")
 
 # a folder whose .toc has this field is an 18+ pack: never in the main package (docs/specs/romance.md, point 12.3)
 ADULT_FIELD = "X-AzerothUnspoken-Romance"
@@ -73,20 +81,44 @@ def version(root, ref):
     return m.group(1)
 
 
+def licence_texts(root, ref):
+    """{name: bytes} of the licence texts at ref. Exits if one is not there: a zip without them cannot be released."""
+    out = {}
+    for name in LICENCES:
+        if not git(root, "ls-tree", "--name-only", ref, name).decode("utf-8").strip():
+            sys.exit(f"{name} is not at {ref}: no release without the licence texts")
+        out[name] = git(root, "show", f"{ref}:{name}")
+    return out
+
+
+def add_licences(path, folder, texts):
+    """Adds the licence texts to `folder` of the zip, dated like its other files so a rebuild gives the same entries."""
+    with zipfile.ZipFile(path, "a") as z:
+        when = z.infolist()[0].date_time
+        for name, data in texts.items():
+            info = zipfile.ZipInfo(f"{folder}/{name}", date_time=when)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            z.writestr(info, data)
+
+
 def build(root=ROOT, ref="HEAD", out_dir=None):
     """Builds the zips. Returns [(path, folders, where)]: where is "curseforge" for the main package (it goes to
     CurseForge and to the GitHub release) and "github" for an 18+ pack (the GitHub release only)."""
     main, adult = addon_folders(root, ref)
     ver = version(root, ref)
+    texts = licence_texts(root, ref)
     out_dir = out_dir or os.path.join(root, "build")
     os.makedirs(out_dir, exist_ok=True)
     out = []
     path = os.path.join(out_dir, f"AzerothUnspoken-{ver}.zip")
     git(root, "archive", "--format=zip", "-9", "-o", path, ref, *main)
+    add_licences(path, "AzerothUnspoken", texts)
     out.append((path, main, "curseforge"))
     for name in adult:
         path = os.path.join(out_dir, f"{name}-{ver}.zip")
         git(root, "archive", "--format=zip", "-9", "-o", path, ref, name)
+        add_licences(path, name, texts)
         out.append((path, [name], "github"))
     return out
 

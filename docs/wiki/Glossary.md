@@ -68,7 +68,7 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **Phrase pack.** A set of lines and related content. Built-in packs come with the addon; extra packs are separate folders. See [[Phrase Packs|Phrase-Packs]].
 
-**Preset.** A ready-made combination of modules: Complete, Personal RPG, Narrative world, Social RP.
+**Preset.** A ready-made combination of modules: Complete, Personal RPG, Narrative world.
 
 **Proposal.** A line waiting for you to send, edit or discard it. Proposals wait 25 seconds.
 

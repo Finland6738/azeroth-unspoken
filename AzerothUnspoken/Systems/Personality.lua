@@ -781,6 +781,16 @@ local function Say(key, ...) NS:Print(NS:L(key, ...)) end
 
 local CLEAR_WORDS = NS.Keywords.Register("soul.clear", { ["-"] = true, none = true, reset = true, neutral = true })
 
+-- the neutral profile removes every choice of the character: a destructive command asks like every other one (#369)
+local function ResetByCommand(self)
+	if not NS.Consent:Repeated("soul neutral") then
+		Say("soul_reset_confirm", NS.Consent.REPEAT_SECONDS)
+		return
+	end
+	self:Reset()
+	Say("soul_reset_done")
+end
+
 ---Comando `/au soul ...`. Senza argomenti apre la finestra del profilo.
 ---@param rest string
 function Personality:Command(rest)
@@ -799,8 +809,12 @@ function Personality:Command(rest)
 	if action == "list" then
 		for _, line in ipairs(self:Summary()) do NS:Print(line) end
 	elseif action == "neutral" then
-		self:Reset()
-		Say("soul_reset_done")
+		if arg ~= "" then
+			NS.Consent:Disarm()
+			Say("soul_help")
+		else
+			ResetByCommand(self)
+		end
 	elseif action == "archetype" then
 		local id = NS.Lower(arg)
 		if id == "" then
@@ -813,7 +827,10 @@ function Personality:Command(rest)
 		for _, a in ipairs(self.archetypes) do
 			if a.id == id then found = a.id; break end
 		end
-		if found and self:SetArchetype(found) then
+		-- "archetype neutral" is the same reset as "neutral": it asks too (#369)
+		if found == "neutral" then
+			ResetByCommand(self)
+		elseif found and self:SetArchetype(found) then
 			Say("soul_arch_set", self:ArchetypeName(found))
 		else
 			local ids = {}

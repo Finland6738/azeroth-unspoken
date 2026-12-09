@@ -45,7 +45,11 @@ NS:RegisterLanguage("en", {
 		rel_dismissed = "suggestion dismissed: %s.", rel_missing = "not found: '%s'.", rel_removed = "relationship deleted: %s.",
 		rel_set_usage = "usage: /au relationships set <name> <axis> <value>. Axes: familiarity, trust, respect, affection, fear, loyalty, attraction.",
 		rel_auto_now = "register players by itself: %s.", rel_attraction_now = "attraction axis: %s.",
-		rel_reset_done = "relationships reset (%d).", rel_reset_confirm = "this erases the relationships (%s). To confirm, repeat the same command within 15 seconds.",
+		rel_reset_done = "relationships reset (%d).", rel_reset_confirm = "this erases the relationships (%s). To confirm, repeat the same command within %d seconds.",
+		rel_remove_confirm = "this removes %s and everything recorded about them. To confirm, repeat the same command within %d seconds.",
+		rel_forget_confirm = "this forgets what was observed about %s. To confirm, repeat the same command within %d seconds.",
+		rel_guid_confirm = "this forgets every character id kept to recognise people. To confirm, repeat the same command within %d seconds.",
+		values_rel_reset = "all, npcs, players, shared (nothing means all)",
 		-- #107 two blocks, #108 encounters, #109 feelings, #106 recognition
 		rel_col_count = "Encounters",
 		rel_section_user = "What you chose", rel_section_seen = "What the addon observed",

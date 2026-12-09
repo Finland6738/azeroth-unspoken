@@ -473,6 +473,14 @@ function Wheel:Command(rest)
 		Emotes:SetSlice(slice, token)
 		return Say("wheel_set_done", slice, Emotes:Label(token))
 	elseif word == "reset" then
+		if args ~= "" then
+			NS.Consent:Disarm()
+			return Say("wheel_usage")
+		end
+		local active = Emotes:Active()
+		if not NS.Consent:Repeated("wheel reset " .. active) then   -- nolocale: the action's id, never shown
+			return Say("wheel_reset_confirm", Emotes:PresetLabel(active), NS.Consent.REPEAT_SECONDS)
+		end
 		Emotes:ResetSlices()
 		return Say("wheel_reset_done")
 	elseif word == "bind" then
@@ -505,7 +513,11 @@ function Wheel:Command(rest)
 	elseif word == "delete" then
 		local name = Emotes:FindPreset(args)
 		if name == Emotes.DEFAULT_SET then return Say("wheel_preset_keep") end
-		if not name or not Emotes:DeletePreset(name) then return Say("wheel_preset_unknown", args) end
+		if not name then return Say("wheel_preset_unknown", args) end
+		if not NS.Consent:Repeated("wheel delete " .. name) then   -- nolocale: the action's id, never shown
+			return Say("wheel_delete_confirm", name, NS.Consent.REPEAT_SECONDS)
+		end
+		if not Emotes:DeletePreset(name) then return Say("wheel_preset_unknown", args) end
 		return Say("wheel_preset_deleted", name)
 	elseif word == "list" then
 		local l, fromClient = Emotes:List()

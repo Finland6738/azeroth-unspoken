@@ -216,6 +216,7 @@ function Gateway:SetMode(value, opts)
 	NS.Consent:Cancel("auto")
 	if mode == "PRIVATE" or not NS.db.modules.publicChat then self:Discard() end
 	self:Changed()
+	NS.Config:Changed("chat.mode")
 	return true, mode
 end
 

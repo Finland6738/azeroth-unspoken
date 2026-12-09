@@ -2,7 +2,7 @@
 --   AzerothUnspokenDB          (account)       = { schemaVersion, settings = { ... }, sharedPlayers = { version, players } }
 --     sharedPlayers: the opt-in list of people shared by the account's characters (#114), created only when the user
 --     turns the option on; its own version, shape and rules are in Systems/Relationships.lua
---   AzerothUnspokenCharacterDB (personaggio)   = { schemaVersion, memory, personality, emotion, memories, relationships, arcs, history, windows }
+--   AzerothUnspokenCharacterDB (personaggio)   = { schemaVersion, memory, personality, emotion, memories, relationships, arcs, songbook, windows }
 --     personality = { version, archetype, base, traits = { [tratto] = valore }, trp3, legacy }  (Systems/Personality.lua)
 --     emotion = { version, values = { [emozione] = { v, at } } }                   (Systems/Emotion.lua)
 --     memories = { version, nextId, entries, places, flags, stats }                (Systems/LivingMemory.lua)
@@ -102,7 +102,6 @@ Config.CHAT_LIMITS = {
 ---@class AUOutputSettings
 ---@field privateNarrator boolean riquadro del narratore (false: ripiego sulla chat locale)
 ---@field npcDialogues boolean
----@field publicChatPreview boolean non usato: l'interruttore è modules.publicChat
 ---@field autoPublicSay boolean secondo consenso per l'invio automatico
 
 ---@class AURelationSettings
@@ -129,13 +128,12 @@ Config.CHAT_LIMITS = {
 
 ---@class AUSettings
 ---@field locale string codice di due lettere registrato con RegisterLanguage
----@field preset string complete | personal | world | social | custom
+---@field preset string complete | personal | world | custom
 ---@field intensity integer 0-100
 ---@field proseDepth string natural | literary | elevated
 ---@field modules table<string, boolean>
 ---@field output AUOutputSettings
 ---@field chat AUChatSettings
----@field privacy table<string, boolean>
 ---@field pacing { globalCooldownSeconds: number, recentPhraseWindow: integer, suppressInHighDemand: boolean, inCombat: string }
 ---@field enabled boolean
 ---@field chance table<string, number> probabilità scelte dall'utente, per evento
@@ -159,13 +157,11 @@ Config.defaults = {
 	proseDepth = "literary",
 	modules = {
 		personal = true, world = true, npc = true,
-		memory = true, storyArcs = true, social = true,
-		publicChat = true, totalRP3 = true, audio = false, relations = true, emotion = true,
+		memory = true, storyArcs = true, publicChat = true, totalRP3 = true, relations = true, emotion = true,
 	},
 	output = {
 		privateNarrator = true,
 		npcDialogues = true,
-		publicChatPreview = true,
 		autoPublicSay = false,   -- secondo consenso, necessario oltre alla modalità AUTO_ONLY_IF_ALLOWED
 	},
 	-- Chat Gateway (GDD §7.7)
@@ -178,11 +174,6 @@ Config.defaults = {
 		autoMaxPerMinute = 2,    -- invii automatici al minuto
 		respectOOC = true,       -- #191: Total RP 3 says "out of character": the narrator stays private
 		emoteMarkup = false,     -- #191: an emote sent on /say or a group channel is written *like this*
-	},
-	privacy = {
-		socialOptIn = false,
-		shareMemories = false,
-		acceptSceneInvites = false,
 	},
 	pacing = {
 		globalCooldownSeconds = 45,
@@ -323,11 +314,10 @@ Config.characterDefaults = {
 	-- Relazioni (S6b): NPC per npcID e giocatori scelti dall'utente. Forma e pulizia in Systems/Relationships.lua
 	relationships = { version = 12, npcs = {}, players = {} },
 	-- Story Arcs (S9): lo stato di ogni arco; forma e migrazioni interne in Systems/StoryArcs.lua
-	arcs = { version = 1, items = {}, stats = {} },
+	arcs = { version = 2, items = {}, stats = {} },
 	-- Songbook (#122, ADR 0044): the literary pieces heard and the user's marks, ids and times only (never a text);
 	-- shape, bounds and migrations in Systems/Songbook.lua
 	songbook = { version = 1, heard = {}, learned = {}, muted = {}, favourite = {} },
-	history = {},
 	-- UI-ECO UI-3: where this character left each window, by its global name: { point, relativePoint, x, y } on UIParent
 	-- (UI/Widgets.lua W.Window). A window never moved has no entry and opens at its first place.
 	windows = {},
@@ -335,7 +325,7 @@ Config.characterDefaults = {
 
 -- regole oltre al tipo, per percorso
 Config.rules = {
-	preset = { enum = { "complete", "personal", "world", "social", "custom" } },
+	preset = { enum = { "complete", "personal", "world", "custom" } },
 	intensity = { min = 0, max = 100, integer = true },
 	proseDepth = { enum = { "natural", "literary", "elevated" } },
 	["arcs.maxActive"] = { min = 1, max = 2, integer = true },
@@ -392,22 +382,18 @@ Config.maps = {
 	end,
 }
 
--- Moduli che hanno già un effetto: l'impostazione e la guida iniziale mostrano un asterisco accanto agli altri (#77).
--- Una sola lista, perché le due schermate non si possano più allontanare.
-Config.MODULE_LIVE = { personal = true, world = true, npc = true, memory = true, storyArcs = true, relations = true,
-	emotion = true, publicChat = true }
-
--- Preset del GDD §4.1: combinazioni dei moduli. publicChat, totalRP3 e audio non cambiano col preset.
-Config.PRESET_ORDER = { "complete", "personal", "world", "social" }
+-- Preset del GDD §4.1: combinazioni dei moduli. publicChat, totalRP3 ed emotion non cambiano col preset. The "Social RP"
+-- preset and the modules `social` and `audio`, which nothing read, are gone until they do something (#471, M-01; Social RP
+-- comes back with step SR-3, #521 and #522, which must also remove them from Config.Retire).
+Config.PRESET_ORDER = { "complete", "personal", "world" }
 Config.presets = {
-	complete = { personal = true, world = true, npc = true, memory = true, storyArcs = true, social = true, relations = true },
-	personal = { personal = true, world = false, npc = false, memory = true, storyArcs = true, social = false, relations = true },
-	world = { personal = false, world = true, npc = true, memory = true, storyArcs = false, social = false, relations = true },
-	social = { personal = true, world = false, npc = false, memory = true, storyArcs = false, social = true, relations = true },
+	complete = { personal = true, world = true, npc = true, memory = true, storyArcs = true, relations = true },
+	personal = { personal = true, world = false, npc = false, memory = true, storyArcs = true, relations = true },
+	world = { personal = false, world = true, npc = true, memory = true, storyArcs = false, relations = true },
 }
 
----Applica un preset ai moduli (publicChat, totalRP3 e audio non cambiano).
----@param name string complete | personal | world | social
+---Applica un preset ai moduli (publicChat, totalRP3 ed emotion non cambiano).
+---@param name string complete | personal | world
 ---@return boolean ok false se il preset non esiste
 function Config:ApplyPreset(name)
 	local preset = self.presets[name]
@@ -416,6 +402,7 @@ function Config:ApplyPreset(name)
 	NS.db.preset = name
 	-- the proximity events follow the relations module (#164)
 	if NS.Relationships then NS.Relationships:ApplyProximity() end
+	self:Changed("preset")
 	return true
 end
 
@@ -684,6 +671,24 @@ function Config:IsNewerSchema(db)
 	return self:SchemaOf(db) > self.SCHEMA_VERSION
 end
 
+---What earlier versions saved and nothing reads (#471, #485): the preset "social" becomes "custom" with the modules it
+---had set, so the player keeps what they were playing with; the keys never read are removed. Idempotent, and not a schema
+---migration: no data that anything reads changes, and a higher schemaVersion would make an older addon read the whole
+---file only (ADR 0006 §9).
+---@param settings table
+---@param char table
+function Config.Retire(settings, char)
+	if settings.preset == "social" then settings.preset = "custom" end
+	if type(settings.modules) == "table" then settings.modules.social, settings.modules.audio = nil, nil end
+	if type(settings.output) == "table" then settings.output.publicChatPreview = nil end
+	local privacy = settings.privacy
+	if type(privacy) == "table" then
+		privacy.socialOptIn, privacy.shareMemories, privacy.acceptSceneInvites = nil, nil, nil
+		if next(privacy) == nil then settings.privacy = nil end
+	end
+	if type(char.history) == "table" and next(char.history) == nil then char.history = nil end
+end
+
 -- Dati di uno schema più nuovo (ad esempio dopo un ritorno a una versione precedente dell'addon) non si
 -- modificano: né migrazione, né Merge, né Validate, che riporterebbero al predefinito i valori che questa
 -- versione non conosce. Si lavora su una copia, scartata a fine sessione; il file salvato resta com'era.
@@ -710,11 +715,12 @@ function Config:Load()
 	if type(ui) == "table" and ui.animations == nil and type(ui.narrator) == "table" and ui.narrator.reduceMotion == true then
 		ui.animations = false
 	end
+	local char = c
+	if self.readOnly.character then char = DeepCopy(c) end
+	Config.Retire(settings, char)
 	Config.Merge(self.defaults, settings)
 	self.issues = self:Validate(settings)
 
-	local char = c
-	if self.readOnly.character then char = DeepCopy(c) end
 	-- a section written by a newer internal version of its module (personality, emotion, memories, relationships,
 	-- arcs) is neither completed nor validated: Merge and Validate would reset what this version does not know. The
 	-- module sees it as it is and goes read-only (ADR 0006 §5, #154).
@@ -728,12 +734,66 @@ function Config:Load()
 	end
 	Config.Merge(self.characterDefaults, char)
 	self:Validate(char, self.characterDefaults, "character", self.issues)
-	for key, saved in pairs(newer) do char[key] = saved end
+	self.newerSections = {}
+	for key, saved in pairs(newer) do
+		char[key] = saved
+		self.newerSections[key] = true
+	end
+	self.noticed = nil
 
 	NS.db, NS.cdb = settings, char
 	-- the account-level table, for the shared list of people (#114): data from a newer schema is not touched or used
 	NS.gdb = (not self.readOnly.global) and g or nil
 	return settings
+end
+
+---------------------------------------------------------------------------
+-- Data from a newer version (#389): it is read and never written, so what changes in this session is lost. Say it
+---------------------------------------------------------------------------
+-- the parts in the order the notice names them
+Config.READ_ONLY_PARTS = { "settings", "character", "personality", "emotion", "memories", "relationships", "arcs",
+	"songbook", "sharedPlayers" }
+
+---The parts of the saved data a newer version wrote: the whole settings or character file (schema), a section of the
+---character (its internal version) or the account's shared list of people.
+---@return string[] parts of Config.READ_ONLY_PARTS, empty when everything is saved as usual
+function Config:ReadOnlyParts()
+	local found = {}
+	local ro = self.readOnly or {}
+	if ro.global then found.settings = true end
+	if ro.character then
+		found.character = true
+	else
+		for key in pairs(self.newerSections or {}) do found[key] = true end
+	end
+	local shared = NS.gdb and NS.gdb.sharedPlayers
+	local version = NS.Relationships and NS.Relationships.SHARED_VERSION
+	if type(shared) == "table" and version and (tonumber(shared.version) or 0) > version then found.sharedPlayers = true end
+	local out = {}
+	for _, id in ipairs(self.READ_ONLY_PARTS) do
+		if found[id] then table.insert(out, id) end
+	end
+	return out
+end
+
+---The notice about data from a newer version, in the language in use; nil when everything is saved as usual.
+---@return string?
+function Config:ReadOnlyNotice()
+	local parts = self:ReadOnlyParts()
+	if #parts == 0 then return nil end
+	for i, id in ipairs(parts) do parts[i] = NS:L("ro_part_" .. id) end
+	return NS:L("ro_notice", table.concat(parts, ", "))
+end
+
+---Prints the notice once per session (login or /reload; the settings panel keeps showing it).
+---@return boolean said
+function Config:NoticeReadOnly()
+	if self.noticed or not NS.db then return false end
+	local text = self:ReadOnlyNotice()
+	if not text then return false end
+	self.noticed = true
+	NS:Print(text)
+	return true
 end
 
 ---------------------------------------------------------------------------

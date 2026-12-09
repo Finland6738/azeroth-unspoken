@@ -106,7 +106,7 @@ With the **Attraction axis** on, you can lead a romance yourself (setting **Acti
 - **Your own sex.** With a humanoid NPC of your character's own sex, the same first romantic answer appears, and the NPC **always declines** it, in their own words: clearly, kindly, without modern labels, a woman not drawn to women, a man not drawn to men. How they say it follows how well you know each other (brief from an acquaintance, warm from a friend, tender from a close friend) and their temperament and trade; some, whose people the addon knows, add that they hope for children of their own, or speak of their people's need (never the Forsaken, who give other reasons). Attraction never moves and no romance ever starts. After each no they want some quiet (about 20 hours); a generic NPC (a guard) can be a man or a woman with the same record, and the quiet after such a no never touches your romance with the other one. From the **third** time you ask the same NPC, the answer is firmer and they trust you a little less, though never below Acquaintance. This never concerns other players.
 - **A refusal is not interest.** A romantic answer the NPC refuses, or meets coldly, does not count as *Interest*: the stage comes only when attraction grows. A **date** that goes coldly can be asked again only after about 20 hours, like one refused.
 - **One beloved.** The declaration makes them your beloved; nobody else is offered one. After the vow, flirting with someone else may reach your beloved (surely in the same town, perhaps elsewhere): they greet you a little colder for some days, and a date mends it sooner.
-- **Ending it.** Only you can end it: **End the romance** in your beloved's detail (it asks first), or `/au romance end` twice. The vow, if made, stays in your journal; you can court again after 30 days.
+- **Ending it.** Only you can end it: **End the romance** in your beloved's detail (it asks first), or `/au romance end` twice within 30 seconds. The vow, if made, stays in your journal; you can court again after 30 days.
 - **The tone.** *Courteous* by default; *Intimate* moments fade to black. *Explicit* exists only behind a two-step 18+ consent, off by default, and only with a separate optional pack, `AzerothUnspoken_Romance18`. That pack is **never on CurseForge**: from 0.3.4 it is a zip of its own, `AzerothUnspoken_Romance18-<version>.zip`, on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases) on GitHub, unzipped into `AddOns` like the other folders. It holds a few samples, mature and never graphic, and stays silent until the consent is on and the tone is *Explicit*; turning the consent off silences it at once. Authors can write their own texts for it: see its `README.md`.
 
 The journal keeps the declaration, the first date, a jealousy, an ending and a first refusal, with no names. The romantic answers are about forty-five gestures and words (a look, a compliment, a small gift found on the road, a walk, an invitation, a few of them by the NPC's trade); the NPC answers in the voice of their temperament or trade, the romance window tells each moment in a few sentences (the NPC's quoted words in the NPC's colour), and now and then a private thought follows. Every line exists in Italian and English, Courteous or Intimate. The saved relationships are version 12: an older version of the addon reads them but does not change them.
@@ -321,7 +321,7 @@ What it never does:
 - it **does not read a code the game hides** (secret identities), and treats a missing or odd code as unknown: the name keeps working as before;
 - it **stops by itself for the session** if codes change too often (three mismatches), since whether they are stable in game is **not yet confirmed**.
 
-Turn it off with **Identity code** in the Options tab or `/au relationships guid off` (`on` turns it back on); `/au relationships guid clear` forgets every stored code. Removing a person, **Forget the observations** and **Forget everything** drop it too.
+Turn it off with **Identity code** in the Options tab or `/au relationships guid off` (`on` turns it back on); `/au relationships guid clear` forgets every stored code (type it twice within 30 s). Removing a person, **Forget the observations** and **Forget everything** drop it too.
 
 ## Greetings, farewells and duels follow the relationship
 
@@ -388,14 +388,14 @@ The list, People met and Options tabs also have **Export** (text to copy, in a w
 | `/au relationships people` | this session's suggestions |
 | `/au relationships add <name>` | adds a player |
 | `/au relationships dismiss <name>` | dismisses a suggestion |
-| `/au relationships remove <name\|npc:ID>` | deletes a relationship |
+| `/au relationships remove <name\|npc:ID>` | deletes a relationship; repeat within 30 s to confirm |
 | `/au relationships detail <name>` | prints one relationship (for an NPC also the level, the temperament and the first meeting) |
 | `/au relationships note <name> <text>` | sets your note |
 | `/au relationships tags <name> <tag,...>` | sets your tags |
 | `/au relationships label <name> <text>` | sets your own label |
 | `/au relationships set <name> <axis> <value>` | sets an axis |
 | `/au relationships feeling <name> <feeling> [<feeling>] [preset]` | sets up to two feelings (`trust`, `liking`, `wariness`, `fear`, `resentment`, `gratitude`; `none` clears them); `preset` also sets the typical axes |
-| `/au relationships forget <name>` | forgets what the addon observed about a player (keeps the person and your choices) |
+| `/au relationships forget <name>` | forgets what the addon observed about a player (keeps the person and your choices); repeat within 30 s to confirm |
 | `/au relationships export` | text to copy |
 | `/au relationships auto on\|off` | register players by themselves |
 | `/au relationships attraction on\|off` | the attraction axis |
@@ -405,7 +405,7 @@ The list, People met and Options tabs also have **Export** (text to copy, in a w
 | `/au relationships scope <name> shared\|character` | whose choices count for one player |
 | `/au relationships identity [accept <name>\|keep <name>]` | the questions about a changed name or a new character with a known name; `accept` or `keep` answers one |
 | `/au relationships guid on\|off\|clear` | the identity code: on or off (on by default); `clear` forgets every stored code |
-| `/au relationships reset [all\|npcs\|players\|shared]` | erases relationships (`shared`: the account's list); repeat within 15 s to confirm |
+| `/au relationships reset [all\|npcs\|players\|shared]` | erases relationships (`shared`: the account's list); repeat within 30 s to confirm |
 
 Names can be `Name` or `Name-Realm`. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
 

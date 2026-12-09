@@ -49,8 +49,7 @@ function SettingsFrame.ApplyLogo(tex, themeId)
 end
 
 local panel
-local MODULE_ORDER = { "personal", "world", "npc", "memory", "emotion", "relations", "storyArcs", "social", "publicChat", "audio" }
-local MODULE_LIVE = NS.Config.MODULE_LIVE   -- moduli con effetto già oggi (una lista sola con il wizard, #77)
+local MODULE_ORDER = { "personal", "world", "npc", "memory", "emotion", "relations", "storyArcs", "publicChat" }
 local DEPTHS = { "natural", "literary", "elevated" }
 local COOLDOWNS = { 15, 30, 45, 60, 90, 120, 180 }
 local WAITS = { 25, 60, 120 }          -- seconds a proposal waits; after the longest, until it is closed (0, #177)
@@ -157,7 +156,6 @@ local function CreatePanel()
 	local cy = scroll and 4 or 44   -- the next free line of the content, from its top: the top of the next section
 	local sec, sy                   -- the section being built, and the next free line inside it
 	local headers, rows, sections = {}, {}, {}
-	local modules = {}
 	local refreshing = false        -- the panel is setting its controls from the settings: they must not answer
 	local infoSec, infoTop, helpTop -- the Info section, its top in the content, and where the help text starts
 	panel.rows = rows           -- [key] = { label, button | switch | seg | slider + minus + plus + text } (the tests use them)
@@ -537,15 +535,10 @@ local function CreatePanel()
 
 	-- Modules: two columns of a label and its switch
 	Header("opt_section_modules")
-	local modNote = Theme.NewText(sec, "Small", "text-2")
-	modNote:SetPoint("TOPLEFT", LABEL_X, -sy)
-	modNote:SetWidth(SECTION_W - 2 * LABEL_X)
-	modNote:SetJustifyH("LEFT")
-	Next(20)
 	for i, module in ipairs(MODULE_ORDER) do
 		local col = (i - 1) % 2
 		local x = LABEL_X + col * 292
-		local row = Switch("module_" .. module, function() return NS.db.modules[module] == true end, function()
+		Switch("module_" .. module, function() return NS.db.modules[module] == true end, function()
 			NS.db.modules[module] = not NS.db.modules[module]
 			NS.db.preset = "custom"
 			if module == "publicChat" and not NS.db.modules.publicChat then NS.Gateway:Discard() end
@@ -553,8 +546,6 @@ local function CreatePanel()
 			-- the proximity events are registered only while the relations module and the option are on (#164)
 			if module == "relations" and NS.Relationships then NS.Relationships:ApplyProximity() end
 		end, nil, x, 170, x + 176, true)
-		row.module = module
-		table.insert(modules, row)
 		if col == 1 or i == #MODULE_ORDER then Next() end
 	end
 
@@ -761,17 +752,15 @@ local function CreatePanel()
 		end
 		refreshing = false
 		LayoutInfo()
-		for _, r in ipairs(modules) do
-			if not MODULE_LIVE[r.module] then r.label:SetText(NS:L("module_" .. r.module) .. " *") end
-		end
-		modNote:SetText(NS:L("opt_modules_note"))
 		local total = NS.Engine:Stats(NS:TextLang())
 		local needsReload = NS.Packs:NeedsReload()
 		panel.reload:SetText(NS:L("packs_reload_btn"))
 		panel.reload:SetShown(needsReload)
 		local kept = {}
 		for _, l in ipairs(NS.Packs:LoadedLanguages()) do table.insert(kept, NS.Packs:LanguageName(l)) end
-		help:SetText((needsReload and (NS:L("packs_reload_needed", table.concat(kept, ", ")) .. "\n\n") or "")
+		local readOnly = NS.Config:ReadOnlyNotice()   -- #389: data from a newer version is not saved
+		help:SetText((readOnly and (readOnly .. "\n\n") or "")
+			.. (needsReload and (NS:L("packs_reload_needed", table.concat(kept, ", ")) .. "\n\n") or "")
 			.. NS:L("chatmode_" .. NS.db.chat.mode .. "_help") .. "\n\n"
 			.. ((NS.db.interlocutor.trp3Others and not NS.db.modules.totalRP3) and (NS:L("consent_trp3_idle") .. "\n\n") or "")
 			.. FolderNotices()

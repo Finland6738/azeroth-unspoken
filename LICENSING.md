@@ -18,6 +18,9 @@ You may use, study, change and share the code under the terms of the GNU General
 option) any later version. If you distribute the code or a modified version of it, it must stay under the same licence,
 with its source available and the copyright notices kept. The full text is in [`LICENSE`](LICENSE).
 
+Every release zip carries `LICENSE`, `LICENSE-CONTENT.md` and `LICENSING.md`: in the `AzerothUnspoken` folder of the main
+download, and in the pack's own folder in the optional 18+ download.
+
 ### Additional permission for phrase packs (GPL-3.0, section 7)
 
 As an additional permission under section 7 of the GNU General Public License version 3, you may write, distribute and

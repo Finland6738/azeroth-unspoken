@@ -97,11 +97,13 @@ On Windows, the game keeps saved data in:
 
 ### Inside the game
 
+The commands that delete [[ask first|Commands#commands-that-delete]]: type the same command again within 30 seconds.
+
 | What to erase | How |
 |---|---|
-| Journal (memories, places, flags) | `/au journal reset` (or `memories`, `ordinary`, `places`, `flags`), then the same command again within 15 seconds; or **Forget everything** in the journal |
-| Relationships | `/au relationships reset` (or `npcs`, `players`), then again within 15 seconds; or **Forget everything** in the relationships window |
-| The shared list of the account | `/au relationships reset shared`, then again within 15 seconds (turning the option off keeps it, unused; your other characters drop the records they made only because someone was on it) |
+| Journal (memories, places, flags) | `/au journal reset` (or `memories`, `ordinary`, `places`, `flags`), then the same command again within 30 seconds; or **Forget everything** in the journal |
+| Relationships | `/au relationships reset` (or `npcs`, `players`), then again within 30 seconds; or **Forget everything** in the relationships window |
+| The shared list of the account | `/au relationships reset shared`, then again within 30 seconds (turning the option off keeps it, unused; your other characters drop the records they made only because someone was on it) |
 | The identity codes of players | `/au relationships guid clear` (names and choices stay); removing a person, **Forget the observations** and `/au relationships reset players` drop them too |
 | One memory, place or relationship | the delete buttons in the journal or relationships window, or `/au journal delete <n>`, `/au relationships remove <name>` |
 | What the addon observed about one player | **Forget observations** in the relationships window, or `/au relationships forget <name>` (the person and your choices stay) |

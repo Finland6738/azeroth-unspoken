@@ -84,7 +84,7 @@ NS:RegisterRelationData({
 		refuse = { hours = 20, streak = 3, restDays = 5 },
 		moment = { coldDays = 3, refuseDays = 7, dateHours = 20, dateColdHours = 20 },
 		jealousy = { from = "vowed", farChance = 0.35, days = 7 },
-		breakup = { attraction = 15, affection = 5, restDays = 30, confirmSeconds = 30 },
+		breakup = { attraction = 15, affection = 5, restDays = 30 },
 		tone = { default = 1, mix = { [1] = 0.6, [2] = 0.4, [3] = 0.4 }, night = { from = 21, to = 5 } },
 		dates = {
 			{ id = "walk", tier = 1 },

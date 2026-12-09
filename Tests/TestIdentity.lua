@@ -376,6 +376,8 @@ T.run("identity: forgetting observations, removing and resetting drop the GUID",
 	JoinGroup(ALDRIC, { name = "Brenna", realm = "Stormrage", player = true, guid = B1 })
 	T.ok(Guid(key) and Guid(key2), "two GUIDs stored")
 	SlashCmdList.AZEROTHUNSPOKEN("relationships guid clear")
+	T.ok(Guid(key) and Guid(key2), "the first time asks (#369)")
+	SlashCmdList.AZEROTHUNSPOKEN("relationships guid clear")
 	T.ok(Guid(key) == nil and Guid(key2) == nil, "/au relationships guid clear drops them all")
 	T.ok(R:IsListed(key) and R:IsListed(key2), "the people stay")
 end)

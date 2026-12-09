@@ -594,7 +594,15 @@ function Songbook:Command(rest)
 		action = "list"
 	end
 	if action == "reset" then
-		NS:Print(NS:L(self:Reset() and "song_reset_done" or "song_readonly"))
+		-- a destructive command asks like every other one (#369)
+		self:Data()
+		if self.readOnly then
+			NS:Print(NS:L("song_readonly"))
+		elseif NS.Consent:Repeated("songbook reset") then
+			NS:Print(NS:L(self:Reset() and "song_reset_done" or "song_readonly"))
+		else
+			NS:Print(NS:L("song_reset_confirm", NS.Consent.REPEAT_SECONDS))
+		end
 	elseif action == "list" or action == "open" then
 		local list = self:Entries()
 		NS:Print(NS:L("song_count", #list))

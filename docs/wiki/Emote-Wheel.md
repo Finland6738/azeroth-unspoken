@@ -70,7 +70,7 @@ and switch between them.
   up to 24 characters.
 - **Switching**: click *Preset* in the settings to show the next one, type `/au wheel use Tavern`, or bind the key
   **Emote wheel: next preset**. That key also works while you hold the wheel open: it changes under the cursor.
-- **Deleting**: *Delete this preset* in the settings (a second click confirms it), or `/au wheel delete Tavern`. The wheel
+- **Deleting**: *Delete this preset* in the settings (a second click confirms it), or `/au wheel delete Tavern` typed twice within 30 seconds. The wheel
   goes back to the default preset.
 - `/au wheel presets` lists them; the one shown is marked with `>`. When you have more than one, the wheel writes the name
   of the preset shown above itself.

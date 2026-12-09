@@ -1268,6 +1268,7 @@ T.run("comandi /au relationships", function()
 	Talk(1234, "Pip")
 	T.ok(Cmd("relationships detail npc:1234"):find("Pip", 1, true), "NPC per npcID")
 	T.ok(Cmd("relationships detail Pip"):find("Pip", 1, true), "NPC per nome")
+	T.ok(Cmd("relationships remove npc:1234"):find("ripeti", 1, true) and Npc(1234), "rimuovi chiede conferma (#369)")
 	T.ok(Cmd("relationships remove npc:1234"):find("eliminata", 1, true) and not Npc(1234), "rimuovi")
 	-- opzioni
 	T.ok(Cmd("relationships auto on") ~= "" and NS.db.relations.autoRegisterPlayers, "auto on")

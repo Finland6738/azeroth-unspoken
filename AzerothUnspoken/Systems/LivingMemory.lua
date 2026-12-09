@@ -630,16 +630,31 @@ function LM:Delete(id)
 	return true
 end
 
----Segna o toglie la permanenza (mai compattato).
+---How many ordinary memories releasing one permanent memory would delete now: the released one joins the ordinary ones
+---and may push them over MAX_ORDINARY, which compacts them (#361).
+---@return integer
+function LM:CompactionOnRelease()
+	local m = self:Data()
+	if not m then return 0 end
+	local ordinary = 1
+	for _, e in ipairs(m.entries) do
+		if not e.perm then ordinary = ordinary + 1 end
+	end
+	return ordinary > self.MAX_ORDINARY and ordinary - self.COMPACT_TO or 0
+end
+
+---Keeps a memory for good or releases it. Keeping it pins it: the player's permanent memories are never compacted and
+---never make room for others (`pin`, #476). Releasing makes it ordinary, which may compact (CompactionOnRelease).
 ---@param id integer
----@param on? boolean predefinito: inverte
+---@param on? boolean default: keep, unless the player already keeps it (a permanent memory the addon recorded has no
+---pin: asking to keep it pins it, it is not released, #361)
 ---@return boolean ok
----@return string? reason "limit" | "missing"
+---@return string? reason "limit" | "missing" | "readonly"
 function LM:SetPermanent(id, on)
 	if self.readOnly then return false, "readonly" end
 	local e = self:Find(id)
 	if not e then return false, "missing" end
-	if on == nil then on = not e.perm end
+	if on == nil then on = not e.pin end
 	if on and not e.perm and self:CountPermanent() >= self.MAX_PERMANENT then return false, "limit" end
 	e.perm = on or nil
 	e.pin = on or nil
@@ -1309,30 +1324,53 @@ function LM:Command(rest)
 		end
 	elseif word == "pin" then
 		local id = tonumber(arg:match("^#?(%d+)"))
-		local ok, why = false, "missing"
-		if id then ok, why = self:SetPermanent(id) end
+		local e = id and self:Find(id)
+		if not e then Say("mem_missing", arg) return end
+		local keep = not e.pin
+		-- releasing may compact: then it asks like every destructive command (#361, #369)
+		local drops = keep and 0 or self:CompactionOnRelease()
+		if drops > 0 and not NS.Consent:Repeated("journal release " .. id) then
+			Say("mem_release_confirm", id, drops, NS.Consent.REPEAT_SECONDS)
+			return
+		end
+		local ok, why = self:SetPermanent(id, keep)
 		if ok then
-			local e = self:Find(id)
-			Say(e and e.perm and "mem_perm_on" or "mem_perm_off", id)
+			Say(keep and "mem_perm_on" or "mem_perm_off", id)
 		else
 			Say(why == "limit" and "mem_perm_limit" or "mem_missing", arg)
 		end
 	elseif word == "delete" then
 		local id = tonumber(arg:match("^#?(%d+)"))
-		if id and self:Delete(id) then Say("mem_deleted", id) else Say("mem_missing", arg) end
+		local found = id and self:Find(id)
+		-- a moment of the session that was not saved is not in the journal: it goes at once, it would not outlive the session
+		if found and not NS.Consent:Repeated("journal delete " .. id) then
+			Say("mem_delete_confirm", id, self:Describe(found), NS.Consent.REPEAT_SECONDS)
+		elseif id and self:Delete(id) then
+			Say("mem_deleted", id)
+		else
+			Say("mem_missing", arg)
+		end
 	elseif word == "forget" then
-		if arg ~= "" and self:ForgetPlace(arg) then Say("mem_place_forgotten", arg) else Say("mem_missing", arg) end
+		local place, key = self:FindPlace(arg)
+		if arg == "" or not place then
+			Say("mem_missing", arg)
+		elseif not NS.Consent:Repeated("journal forget " .. key) then
+			Say("mem_forget_confirm", place.name or arg, NS.Consent.REPEAT_SECONDS)
+		elseif self:ForgetPlace(key) then
+			Say("mem_place_forgotten", arg)
+		end
 	elseif word == "reset" then
-		local what = RESET_WORDS[NS.Lower(arg:match("^([^ ]*)") or "")] or "all"
-		local nowT = GetTime()
-		local p = self.pendingReset
-		if p and p.what == what and nowT <= p.untilT then
-			self.pendingReset = nil
+		-- #359: no word means everything; a word that is not one of them resets nothing and arms nothing
+		local what = "all"
+		if arg ~= "" then what = RESET_WORDS[NS.Lower(arg)] end
+		if not what then
+			NS.Consent:Disarm()
+			Say("invalid_value", arg, NS:L("values_journal_reset"))
+		elseif NS.Consent:Repeated("journal reset " .. what) then
 			local _, removed = self:Reset(what)
 			Say("mem_reset_done", removed or 0)
 		else
-			self.pendingReset = { what = what, untilT = nowT + 15 }
-			Say("mem_reset_confirm", what)
+			Say("mem_reset_confirm", what, NS.Consent.REPEAT_SECONDS)
 		end
 	else
 		Say("mem_help")

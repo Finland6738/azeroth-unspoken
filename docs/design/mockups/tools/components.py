@@ -581,8 +581,7 @@ DEFAULTS = {"preset": "complete", "intensity": 50, "proseDepth": "literary", "ch
 LANG_NAMES = {"en": "English", "it": "Italiano"}
 MODES = ["PRIVATE", "PREVIEW", "CONFIRM_TO_SEND", "AUTO_ONLY_IF_ALLOWED"]
 MODULES = [("personal", True), ("world", True), ("npc", True), ("memory", True), ("relations", True),
-           ("storyArcs", True), ("social", True), ("audio", False)]
-LIVE = {"personal", "world", "npc", "memory", "relations", "storyArcs"}
+           ("storyArcs", True)]
 
 
 def fcard(title, sub, on=False, tag=None, big=False, width=WIZ_INNER, min_h=0, extra=""):
@@ -623,7 +622,7 @@ def wizard(step, lang="en", trp3=False, left=0, top=0, mode=0, intensity=50, aut
         c.append(ftext(T("wiz_language_help"), "small"))
     elif step == 2:
         c.append(ftext(T("wiz_preset_help"), "small"))
-        for name in ("complete", "personal", "world", "social"):
+        for name in ("complete", "personal", "world"):
             d = name == DEFAULTS["preset"]
             c.append(fcard(T("preset_" + name), T("preset_" + name + "_help"), on=d, tag=T("wiz_default_tag") if d else None))
     elif step == 3:
@@ -639,10 +638,9 @@ def wizard(step, lang="en", trp3=False, left=0, top=0, mode=0, intensity=50, aut
             c.append(fcard(T("depth_" + dep), T(f"depth_{dep}_example"), on=d, tag=T("wiz_default_tag") if d else None, min_h=70))
     elif step == 5:
         c.append(ftext(T("wiz_modules_help"), "small"))
-        cards = "".join(fcard(T("module_" + m) + ("" if m in LIVE else " *"), T("on" if on else "off"), on=on,
+        cards = "".join(fcard(T("module_" + m), T("on" if on else "off"), on=on,
                               width=(WIZ_INNER - 8) // 2, min_h=44) for m, on in MODULES)
         c.append(f'<div style="display:flex;flex-wrap:wrap;gap:8px;width:{WIZ_INNER}px">{cards}</div>')
-        c.append(ftext(T("wiz_social_consent")))
     elif step == 6:
         c.append(ftext(T("wiz_trp3_help")))
         c.append(fcard(T("opt_rpname"), T("on" if name_on else "off"), on=name_on, min_h=62))
@@ -694,9 +692,8 @@ def wizard(step, lang="en", trp3=False, left=0, top=0, mode=0, intensity=50, aut
 S_CONTENT, S_SEC, LABEL_X, CONTROL_X = 640, 608, 16, 240
 SECTION_TOP = {}
 SETTINGS_SECTIONS = ("general", "look", "wheel", "chat", "narrator", "modules", "privacy", "info")
-S_MODULES = ["personal", "world", "npc", "memory", "emotion", "relations", "storyArcs", "social", "publicChat", "audio"]
-S_MODULES_ON = {"personal", "world", "npc", "memory", "emotion", "relations", "storyArcs", "social"}
-S_LIVE = {"personal", "world", "npc", "memory", "storyArcs", "relations", "emotion", "publicChat"}
+S_MODULES = ["personal", "world", "npc", "memory", "emotion", "relations", "storyArcs", "publicChat"]
+S_MODULES_ON = {"personal", "world", "npc", "memory", "emotion", "relations", "storyArcs", "publicChat"}
 LINKS = [("kofi", "https://ko-fi.com/finland6738")]   # owner rule 2026-11-24: Ko-fi only
 
 
@@ -843,12 +840,11 @@ def settings_content(lang="en", theme="nebula", reload_needed=False, others_stat
         return p + a, sy
 
     def modules(sy):
-        p = text(T("opt_modules_note"), "Small", "text-2", left=LABEL_X, top=sy, width=S_SEC - 32)
-        sy += 20
+        p = ""
         for i, m in enumerate(S_MODULES):
             col = i % 2
             x = LABEL_X + col * 292
-            name = T("module_" + m) + ("" if m in S_LIVE else " *")
+            name = T("module_" + m)
             p += (text(name, "BodyMedium", "text-1", mode="trunc", left=x, top=sy + 5, width=150)
                   + switch(m in S_MODULES_ON, left=x + 160, top=sy - 1)
                   + text(on_off(m in S_MODULES_ON), "Body", "text-2", left=x + 212, top=sy + 5, width=70))
