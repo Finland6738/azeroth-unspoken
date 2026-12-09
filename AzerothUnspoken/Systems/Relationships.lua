@@ -135,9 +135,10 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 local R = NS:RegisterModule("relations")
 NS.Relationships = R
 
-R.VERSION = 12                 -- forma dei dati in AzerothUnspokenCharacterDB.relationships (2: user/seen, #107; 3: met, race, #214; 4: promises, marks, oathT, #216; 5: favour, favourT, favourN, quests, nick, #217; 6: towns, town, heard, rival, #218; 7: foe, home, town betray/host/foe, #213; 8: pets, letterT, mourned, letter, #220; 9: seen.guid of players, #112; 10: romance, beloved, ADR 0061; 11: romance stage samesex and its attempts ss, ADR 0062; 12: romance stage none kept while a wait runs, #424, the same-sex wait sst/ssc, #353, FX-1)
+R.VERSION = 13                 -- forma dei dati in AzerothUnspokenCharacterDB.relationships (2: user/seen, #107; 3: met, race, #214; 4: promises, marks, oathT, #216; 5: favour, favourT, favourN, quests, nick, #217; 6: towns, town, heard, rival, #218; 7: foe, home, town betray/host/foe, #213; 8: pets, letterT, mourned, letter, #220; 9: seen.guid of players, #112; 10: romance, beloved, ADR 0061; 11: romance stage samesex and its attempts ss, ADR 0062; 12: romance stage none kept while a wait runs, #424, the same-sex wait sst/ssc, #353, FX-1; 13: pets species and petNext, #426, FX-6)
 R.MAX_NPCS = 1000
 R.COMPACT_NPCS = 900           -- dopo una compattazione se ne tengono 900
+R.COMPACT_SLACK = 50           -- M-12 (#482): when the kept records alone pass the cap, retry after 50 more
 R.MAX_PLAYERS = 300
 R.COUNTER_MAX = 1e6            -- a loaded counter (encounters, tally by kind, talks) is brought back to this (#156)
 R.MAX_CANDIDATES = 40          -- proposte in memoria (mai salvate)
@@ -256,7 +257,30 @@ local function CleanText(s, n)
 	return s ~= "" and s or nil
 end
 
-local function Day(t) return math.floor((t or Now()) / R.DAY) end
+-- M-17 (#487): the day is the character's local day, so the daily caps reset at local midnight, not UTC midnight. The
+-- offset is read from the client's date() (cached per hour, so a change of summer time is seen); 0 when it fails.
+local offsetHour, offsetValue
+local function UtcOffset(t)
+	local hour = math.floor(t / 3600)
+	if hour == offsetHour then return offsetValue end
+	local off = 0
+	if type(date) == "function" then
+		local okL, l = pcall(date, "*t", t)
+		local okU, u = pcall(date, "!*t", t)
+		if okL and okU and type(l) == "table" and type(u) == "table" and IsNumber(l.yday) and IsNumber(u.yday) then
+			local d = l.yday - u.yday
+			if d > 1 then d = -1 elseif d < -1 then d = 1 end -- across the new year
+			off = d * 86400 + ((l.hour or 0) - (u.hour or 0)) * 3600 + ((l.min or 0) - (u.min or 0)) * 60
+		end
+	end
+	offsetHour, offsetValue = hour, off
+	return off
+end
+local function Day(t)
+	t = t or Now()
+	return math.floor((t + UtcOffset(t)) / R.DAY)
+end
+R.Day = Day
 
 local function Lang() return NS:Lang() end
 
@@ -282,14 +306,17 @@ function R.NpcID(guid)
 	return nil
 end
 
+-- B-52 (#422): only a successful read is kept; a failed one (nil or "" early in the loading) is asked again next time
 local ownRealm
 local function OwnRealm()
 	if ownRealm == nil then
 		local r = Compat.SafeCall("GetNormalizedRealmName")
-		ownRealm = (type(r) == "string" and r ~= "") and r or false
+		if type(r) == "string" and r ~= "" and not Compat.IsSecret(r) then ownRealm = r end
 	end
-	return ownRealm or nil
+	return ownRealm
 end
+---B-52 (#422): forgets the realm read, so the next key asks the client again (a test, or a new login)
+function R.ForgetOwnRealm() ownRealm = nil end
 
 ---La chiave di un giocatore: "Nome-Reame" (il reame del proprio personaggio se manca).
 ---@param name any
@@ -1400,6 +1427,8 @@ function R:Sanitize()
 		NS.Diagnostics:Error("relations", ("relationships.version %d > %d: sola lettura"):format(v, self.VERSION))
 		return 0
 	end
+	-- version 13 (FX-6, #426): a pet may keep `species` (the creature id of its kind) and the pets a counter of their ids,
+	-- `petNext`; both start absent, and the counter starts past the highest id kept (below).
 	-- version 12 (FX-1): the stage `none` of `romance` is kept while a wait runs (#424), and a same-sex unit has its own
 	-- wait, `sst` and `ssc` (#353); R.SanitizeRomance moves older data (Migrate12 in Systems/Romance.lua).
 	-- version 11 (ADR 0062): the stage `samesex` and its counter `ss` of `romance` are new; nothing older has them.
@@ -1455,6 +1484,12 @@ function R:Sanitize()
 		local pets, badPets = R.CleanPets(d.pets)
 		d.pets, dropped = pets, dropped + badPets
 	end
+	-- FX-6 (#426): the counter of pet ids, never below an id in use (version 13; older data starts it from the pets)
+	local petNext = IsNumber(d.petNext) and d.petNext >= 1 and math.min(math.floor(d.petNext), 1e9) or 1
+	for k in pairs(d.pets or EMPTY) do
+		if IsNumber(k) and k >= petNext then petNext = math.floor(k) + 1 end
+	end
+	d.petNext = petNext
 	d.letterT = IsNumber(d.letterT) and d.letterT > 0 and Past(d.letterT) or nil
 	d.version = self.VERSION
 	-- il tetto vale anche per i dati caricati, non solo quando se ne aggiungono (#52)
@@ -1663,23 +1698,109 @@ end
 -- N1 (#213): Systems/Hostility.lua changes the axes outside a meeting too, and leaves the same journal line
 R.AfterChange = AfterChange
 
----Toglie gli NPC meno importanti oltre il tetto (mai quelli con etichetta, nota o tag scelti dall'utente).
-function R:CompactNPCs()
+-- M-12 (#482): a count of the NPC records and an index of them by town, kept for this session only (never saved). Both
+-- are bound to the `npcs` table they were made from: a new table (a load, a reset) makes them again from scratch. The
+-- town index is checked on reading (a record gone, or moved to another town, is dropped from it).
+local npcIndex = {}
+
+local function NpcIndex(self)
 	local d = self:Data()
-	local total = 0
-	for _ in pairs(d.npcs) do total = total + 1 end
-	if total <= self.MAX_NPCS then return 0 end
+	local npcs = d and d.npcs
+	if not npcs then return nil end
+	if npcIndex.npcs ~= npcs then
+		local n, towns = 0, {}
+		for id, rec in pairs(npcs) do
+			n = n + 1
+			local t = type(rec) == "table" and rec.town
+			if t then
+				towns[t] = towns[t] or {}
+				towns[t][id] = true
+			end
+		end
+		npcIndex = { npcs = npcs, n = n, towns = towns, slack = nil }
+	end
+	return npcIndex
+end
+
+---M-12 (#482): writes a new NPC record (`npcs[id] = rec`), counts it and lists its town. The prune is left to the
+---caller, once the meeting is settled.
+---@param id integer
+---@param rec AURelationRecord
+function R:NewNpc(id, rec)
+	local d = self:Data()
+	local built = npcIndex.npcs == d.npcs
+	d.npcs[id] = rec
+	local ix = NpcIndex(self)
+	if built then ix.n = ix.n + 1 end -- else the index was just made, with this record in it
+	self:IndexTown(id, rec)
+end
+
+---M-12 (#482): the record now belongs to `rec.town`.
+---@param id integer
+---@param rec AURelationRecord
+function R:IndexTown(id, rec)
+	local ix = NpcIndex(self)
+	if not (ix and rec and rec.town) then return end
+	ix.towns[rec.town] = ix.towns[rec.town] or {}
+	ix.towns[rec.town][id] = true
+end
+
+---M-12 (#482): the NPC records of a town, from the index (stale entries are dropped as they are met).
+---@param name string
+---@return fun(): integer?, AURelationRecord?
+function R:NpcsOfTown(name)
+	local ix = NpcIndex(self)
+	local set = ix and ix.towns[name] or EMPTY
+	local npcs = ix and ix.npcs or EMPTY
+	local id
+	return function()
+		while true do
+			id = next(set, id)
+			if id == nil then return nil end
+			local rec = npcs[id]
+			if rec and rec.town == name then return id, rec end
+			-- not ours any more: dropping the current key during next() is allowed
+			if set ~= EMPTY then set[id] = nil end
+		end
+	end
+end
+
+---B-14 (#347): a record the user chose something about, or that the story still needs, is never pruned: a label, a
+---note, tags, a feeling, chosen traits or a chosen role; a promise or a broken oath (N4), a favour or a nickname (N5),
+---a grudge or the hearth (N1), a romance (ADR 0061).
+---@param d table the relationships data
+---@param id integer
+---@param rec AURelationRecord
+---@param promised table<integer, boolean>
+---@return boolean
+function R.KeptNPC(d, id, rec, promised)
+	return (rec.label or rec.note or rec.tags or rec.feeling or rec.traits or rec.roleSource == "user" or rec.oathT
+		or promised[id] or rec.favour or rec.nick or rec.foe or (d.home and d.home.npc == id) or rec.romance) and true
+		or false
+end
+
+---Toglie gli NPC meno importanti oltre il tetto (mai quelli che l'utente ha scelto o che la storia tiene: R.KeptNPC).
+---M-12 (#482): `counted` uses the session's count instead of counting the records again; when the kept records alone
+---are over the cap, the next attempt waits until `COMPACT_SLACK` more records are there, so a full list is not sorted
+---at every meeting.
+---@param counted? boolean
+---@return integer removed
+function R:CompactNPCs(counted)
+	local d = self:Data()
+	if not d then return 0 end
+	local ix = NpcIndex(self)
+	if not counted then
+		local total = 0
+		for _ in pairs(d.npcs) do total = total + 1 end
+		ix.n, ix.slack = total, nil
+	end
+	local total = ix.n
+	if total <= math.max(self.MAX_NPCS, ix.slack or 0) then return 0 end
 	local list = {}
-	-- N4 (#216): nor those waiting on a promise or remembering a broken oath
 	local promised = {}
 	for _, p in pairs(d.promises or EMPTY) do promised[p.npc] = true end
 	for id, rec in pairs(d.npcs) do
-		-- N5 (#217): nor those with an open favour or who gave a nickname
-		-- N1 (#213): nor those who keep a grudge, nor the host of the hearth
-		local home = d.home and d.home.npc == id
-		-- active romance (ADR 0061): nor those with a romance
-		if not (rec.label or rec.note or rec.tags or rec.feeling or rec.oathT or promised[id] or rec.favour or rec.nick
-			or rec.foe or home or rec.romance) then
+		if not R.KeptNPC(d, id, rec, promised) then
 			table.insert(list, { id = id, f = AxisValue(rec, "familiarity"), t = rec.last or 0 })
 		end
 	end
@@ -1694,6 +1815,8 @@ function R:CompactNPCs()
 		d.npcs[e.id] = nil
 		removed = removed + 1
 	end
+	ix.n = total - removed
+	ix.slack = ix.n > self.MAX_NPCS and ix.n + self.COMPACT_SLACK or nil
 	return removed
 end
 
@@ -1713,6 +1836,8 @@ function R:Decay(rec, now, forget)
 	local lastDay = Day(rec.last or now)
 	local from = math.max(rec.decayDay or 0, lastDay + math.floor(cfg.graceDays / k + 0.5))
 	local days = today - from
+	-- B-51 (#421): one step applies at most maxStepDays, so a clock a year ahead cannot drop every NPC to the floor
+	if IsNumber(cfg.maxStepDays) and days > cfg.maxStepDays then days = cfg.maxStepDays end
 	local f = AxisValue(rec, "familiarity")
 	local changed = false
 	if days > 0 and f > cfg.floor then
@@ -1854,7 +1979,7 @@ function R:RecordNPC(npcID, name, source, uncounted)
 	if not rec then
 		-- N2 (#214): the circumstances of the first meeting, kept for later recall
 		rec = { first = now, last = now, count = 0, met = self:Circumstances() }
-		d.npcs[npcID] = rec
+		self:NewNpc(npcID, rec)
 	end
 	-- the race, when the client gave it during this session's interaction (it rarely does for an NPC)
 	local race = self.session.races and self.session.races[npcID]
@@ -1869,6 +1994,7 @@ function R:RecordNPC(npcID, name, source, uncounted)
 		town.t, town.map = now, mapID or town.map
 		self:Hear(rec, townName, town, temper.gain)
 		rec.town = townName
+		self:IndexTown(npcID, rec)
 		if source == "quest_turnin" then town.quests = Counter((town.quests or 0) + 1) end
 	end
 	self.localQueue = {}
@@ -1897,7 +2023,7 @@ function R:RecordNPC(npcID, name, source, uncounted)
 	local q = self.localQueue
 	self.localQueue = nil
 	if q.prefix then self:LocalNotice(q.prefix, unpack(q.args, 1, q.args.n)) end
-	self:CompactNPCs()
+	self:CompactNPCs(true)
 	AfterChange(self, "npc", rec, old)
 	if warmed and d.npcs[npcID] == rec then self:Vow(npcID, rec) end
 	-- active romance (ADR 0061): the stage may move, a waiting jealousy of the beloved is told
@@ -2754,10 +2880,9 @@ function R:Esteem(name)
 	local d = self:Data()
 	local cfg = self.config.towns.esteem
 	local sum, n = 0, 0
-	for _, rec in pairs(d and d.npcs or EMPTY) do
-		if rec.town == name then
-			sum, n = sum + Clamp((self:Disposition(self:Axes(rec))), -cfg.perNpc, cfg.perNpc), n + 1
-		end
+	-- M-12 (#482): only the town's NPCs, from the session's index
+	for _, rec in self:NpcsOfTown(name) do
+		sum, n = sum + Clamp((self:Disposition(self:Axes(rec))), -cfg.perNpc, cfg.perNpc), n + 1
 	end
 	local town = d and d.towns[name]
 	return sum + (town and town.quests or 0) * cfg.perQuest, n
@@ -3819,6 +3944,8 @@ function R:Remove(kind, key)
 		key = tonumber(key)
 		if not key or not d.npcs[key] then return false end
 		d.npcs[key] = nil
+		local ix = NpcIndex(self)
+		if ix then ix.n = math.max(0, ix.n - 1) end
 		-- N4 (#216): the promises to someone the user removed go with them
 		for id, p in pairs(d.promises) do
 			if p.npc == key then d.promises[id] = nil end

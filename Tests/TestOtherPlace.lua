@@ -403,9 +403,12 @@ T.run("ruolo solo da interazioni affidabili", function()
 	T.eq(Ctx().other.role, nil, "mai indovinato")
 	-- le altre interazioni
 	P.target = nil
+	-- FX-6 (#355): one NPC per interaction (an NPC keeps the strongest role it showed, so two may not share an id)
+	local n = 0
 	for wowEvent, role in pairs({ TRAINER_SHOW = "trainer", TAXIMAP_OPENED = "flightmaster", CONFIRM_BINDER = "innkeeper",
 		QUEST_DETAIL = "questgiver", BANKFRAME_OPENED = "banker" }) do
-		Talk(6000 + #wowEvent, "NPC", wowEvent)
+		n = n + 1
+		Talk(6000 + n, "NPC", wowEvent)
 		T.eq(Ctx().other.role, role, wowEvent)
 	end
 	-- il log di combattimento non c'è tra le sorgenti

@@ -78,6 +78,31 @@ end)
 ---------------------------------------------------------------------------
 -- #405: a leading article does not split a place
 ---------------------------------------------------------------------------
+T.run("FX-6 (#540): the Italian place names of Data/Places.lua: subzone rules fire on an Italian client", function()
+	Fresh()
+	local def = NS.PLACE_NAMES and NS.PLACE_NAMES.itIT
+	T.ok(def and next(def.subzones) ~= nil, "the itIT table is filled")
+	NS:RegisterPlaceNames(def)
+	P.zone, P.mapID, P.subzone = "Foresta di Elwynn", 1429, "Borgodoro"
+	local ctx = Ctx()
+	T.eq(ctx.subzoneName, "Goldshire", "Borgodoro is Goldshire")
+	T.ok(Match({ subzone = "Goldshire" }, ctx), "a Goldshire rule fires")
+	T.ok(ctx.place.tags.town, "the subzone's tags of Data/Places.lua")
+	P.zone, P.mapID, P.subzone = "Savane", 1413, "Crocevia"
+	ctx = Ctx()
+	T.ok(Match({ subzone = "Crossroads" }, ctx) and Match({ subzone = "The Crossroads" }, ctx), "Crocevia: both forms")
+	P.subzone = "Città Vecchia"
+	T.eq(Ctx().subzoneName, "Old Town", "a name with an accent")
+	-- every line maps a name to a place the content names: English values are unique and non-empty
+	local seen = {}
+	for it, en in pairs(def.subzones) do
+		T.ok(type(it) == "string" and it ~= "" and type(en) == "string" and en ~= "", "a pair: " .. tostring(it))
+		T.ok(not seen[en], "one Italian name per English name: " .. en)
+		seen[en] = true
+		T.ok(it ~= en, "a name the client keeps in English needs no line: " .. en)
+	end
+end)
+
 T.run("#405: Crossroads and The Crossroads are one subzone", function()
 	GetLocale = englishLocale
 	Fresh()

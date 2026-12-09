@@ -592,7 +592,7 @@ end)
 T.run("hostility: saved data (version 7) is cleaned, capped and reset", function()
 	Fresh()
 	local now = time()
-	T.eq(R.VERSION, 12, "relationships.version is 12 (FX-1 made it 12; ADR 0062 11; ADR 0061 10; #112 9; N1 7, N8 8)")
+	T.eq(R.VERSION, 13, "relationships.version is 13 (FX-6 13; FX-1 made it 12; ADR 0062 11; ADR 0061 10; #112 9; N1 7, N8 8)")
 	NS.cdb.relationships = { version = 6, npcs = {
 		[1] = { first = 1, last = 2, count = 1, trust = -90, foe = { t = now - DAY, n = 3, k = 1, host = true, first = now - 9 * DAY } },
 		[2] = { first = 1, last = 2, count = 1, foe = { t = now + 99 * DAY, n = -4, k = "x", host = "yes" } },
@@ -672,6 +672,64 @@ T.run("hostility: the window, the detail and the option", function()
 	T.ok(out:find("Holds a grudge", 1, true) ~= nil, "the detail command: " .. out)
 end)
 
+
+T.run("FX-6 B-15 (#349): a death after a change of target, or with the character dead, is not by their hand", function()
+	Fresh()
+	local function Open(t)
+		P.target = t
+		ADVANCE(1)
+		FIRE("PLAYER_TARGET_CHANGED")
+		ADVANCE(2)
+		FIRE("PLAYER_ENTER_COMBAT")
+		ADVANCE(0.2)
+		t.reaction, t.threat = 2, 3
+		P.combat = true
+		FIRE("PLAYER_REGEN_DISABLED")
+		FIRE("UNIT_COMBAT", "target", "WOUND", "", 12, 1)
+		ADVANCE(5)
+	end
+	local function Close()
+		P.combat = false
+		FIRE("PLAYER_REGEN_ENABLED")
+		ADVANCE(R.config.hostility.linger + 1)
+	end
+	local t = Unit(70420, { cls = "elite" })
+	Open(t)
+	P.target = Unit(70421, { cls = "elite" })
+	FIRE("PLAYER_TARGET_CHANGED")
+	t.dead = true
+	FIRE("UNIT_DIED", t.guid)
+	Close()
+	T.eq((Npc(70420).foe or {}).k, nil, "another target now: not credited")
+	local u = Unit(70422, { cls = "elite" })
+	Open(u)
+	P.dead = true
+	u.dead = true
+	FIRE("UNIT_DIED", u.guid)
+	Close()
+	P.dead = false
+	T.eq((Npc(70422).foe or {}).k, nil, "the character dead: not credited")
+	local v = Unit(70423, { cls = "elite" })
+	Open(v)
+	v.dead = true
+	FIRE("UNIT_DIED", v.guid)
+	Close()
+	T.eq(Npc(70423).foe.k, 1, "still the target, alive, alone: credited")
+end)
+
+T.run("FX-6 M-11 (#481): UNIT_COMBAT for the character and the target only, quiet once the fight is engaged", function()
+	Fresh()
+	local src = NS.EventBus.sources.UNIT_COMBAT
+	T.ok(type(src.unit) == "table" and src.unit[1] == "player" and src.unit[2] == "target", "registered for two units")
+	local H = R.Watch
+	H.fight = { t0 = GetTime() - 60, engaged = true }
+	local before = #H.signals
+	FIRE("UNIT_COMBAT", "target", "WOUND", "", 12, 1)
+	T.eq(#H.signals, before, "engaged and past the opening: no signal")
+	H.fight = nil
+	FIRE("UNIT_COMBAT", "target", "WOUND", "", 12, 1)
+	T.eq(#H.signals, before + 1, "outside a fight: a signal")
+end)
 T.run("N1: every new interface text in Italian and English", function()
 	local it, en = NS.languages.it.ui, NS.languages.en.ui
 	local keys = { "mem_kind_relation_host", "rel_mem_host", "rel_opt_grudge", "rel_opt_grudge_tip", "rel_opt_hostility",

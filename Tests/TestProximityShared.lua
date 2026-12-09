@@ -1071,7 +1071,7 @@ T.run("#156: loaded times in the future and huge counters are brought back insid
 	local npc = NS.cdb.relationships.npcs[1234]
 	T.ok(npc.first <= now and npc.last <= now, "NPC times are not in the future")
 	T.ok(npc.count == R.COUNTER_MAX and npc.talks == R.COUNTER_MAX, "NPC counters are capped")
-	T.ok(npc.decayDay <= math.floor(now / R.DAY), "the decay day is not in the future")
+	T.ok(npc.decayDay <= R.Day(now), "the decay day is not in the future")
 	T.eq(ErrorsAbout("brought back inside their limits"), 1, "/au debug reports it once")
 	local before = Deep(NS.cdb.relationships)
 	NS.Diagnostics.errors = {}

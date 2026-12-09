@@ -992,7 +992,7 @@ T.run("migrazione dello schema 5", function()
 	T.eq(AzerothUnspokenCharacterDB.schemaVersion, 7, "personaggio a 5")
 	T.eq(AzerothUnspokenDB.schemaVersion, 7, "account a 5")
 	local d = AzerothUnspokenCharacterDB.relationships
-	T.ok(d and d.version == 12 and next(d.npcs) == nil and next(d.players) == nil, "relazioni vuote create")
+	T.ok(d and d.version == R.VERSION and next(d.npcs) == nil and next(d.players) == nil, "relazioni vuote create")
 	T.eq(NS.db.relations.autoRegisterPlayers, false, "registrazione automatica spenta nelle impostazioni nuove")
 	T.eq(NS.db.relations.attraction, false, "attrazione spenta"); T.eq(NS.db.modules.relations, true, "modulo acceso")
 	T.eq(NS.db.intensity, 33, "impostazioni precedenti conservate")
@@ -1039,7 +1039,7 @@ T.run("dati di una versione più nuova: si leggono, non si cambiano", function()
 	T.ok(Cmd("relationships list"):find("più nuova", 1, true), "il comando lo dice")
 	R.readOnly = false
 	-- da Config: schema futuro
-	AzerothUnspokenCharacterDB = { schemaVersion = 99, relationships = { version = 13, npcs = { [5] = { trust = 10 } }, players = {} } }
+	AzerothUnspokenCharacterDB = { schemaVersion = 99, relationships = { version = 14, npcs = { [5] = { trust = 10 } }, players = {} } }
 	Config:Load()
 	T.ok(Config.readOnly.character, "Config lo riconosce")
 	R:OnInit()
@@ -1682,7 +1682,7 @@ end)
 T.run("dati caricati: i contatori dei giorni passati non restano, il tetto degli NPC vale", function()
 	Fresh()
 	local d = R:Data()
-	local today = math.floor(time() / R.DAY)
+	local today = R.Day(time())   -- M-17 (#487): the character's local day
 	d.npcs[1] = { first = 1, last = 2, count = 1, familiarity = 10, today = { day = today - 3, n = { talk = 2 }, gain = { talk = { trust = 1 } } } }
 	d.npcs[2] = { first = 1, last = 2, count = 1, familiarity = 10, today = { day = today, n = { talk = 2 }, gain = { talk = { trust = 1 } } } }
 	R:Sanitize()
@@ -1704,14 +1704,14 @@ end)
 -- #50: i dati di una versione interna più nuova non si portano alla versione 1 e non si perdono campi
 T.run("relazioni di una versione più nuova: sola lettura, dati intatti", function()
 	Fresh()
-	NS.cdb.relationships = { version = 13, npcs = { [1234] = { first = 1, last = 2, count = 3, name = "Grik", mood = "futuro" } },
+	NS.cdb.relationships = { version = 14, npcs = { [1234] = { first = 1, last = 2, count = 3, name = "Grik", mood = "futuro" } },
 		players = { ["Ale-Reame"] = { seen = { first = 1, last = 2, count = 1 }, nickname = "futuro" } } }
 	NS.Diagnostics.errors = {}
 	R.readOnly = false
 	local dropped = R:Sanitize()
 	T.eq(dropped, 0, "niente scartato")
 	T.eq(R.readOnly, true, "sola lettura")
-	T.eq(NS.cdb.relationships.version, 13, "la versione resta la 13")
+	T.eq(NS.cdb.relationships.version, 14, "la versione resta la 14")
 	T.eq(NS.cdb.relationships.npcs[1234].mood, "futuro", "campo sconosciuto di un NPC conservato")
 	T.eq(NS.cdb.relationships.players["Ale-Reame"].nickname, "futuro", "campo sconosciuto di un giocatore conservato")
 	local logged = false
@@ -1893,4 +1893,118 @@ T.run("nessun errore intercettato", function()
 	local errs = {}
 	for _, e in pairs(NS.Diagnostics.errors) do table.insert(errs, tostring(e.id) .. ": " .. tostring(e.message)) end
 	T.ok(#errs == 0, "errori: " .. table.concat(errs, "; "))
+end)
+
+---------------------------------------------------------------------------
+-- FX-6: relationships, NPCs and companion
+---------------------------------------------------------------------------
+T.run("FX-6 B-14 (#347): pruning never removes an NPC whose traits or role the user chose", function()
+	Fresh()
+	local d = R:Data()
+	for i = 1, R.MAX_NPCS + 50 do d.npcs[i] = { first = 1, last = 2 + i, count = 1, familiarity = 1 } end
+	d.npcs[1] = { first = 1, last = 1, count = 1, familiarity = 0, traits = { temperament = "gruff" } }
+	d.npcs[2] = { first = 1, last = 1, count = 1, familiarity = 0, role = "innkeeper", roleSource = "user" }
+	d.npcs[3] = { first = 1, last = 1, count = 1, familiarity = 0, role = "merchant", roleSource = "auto" }
+	T.ok(R:CompactNPCs() > 0, "pruned")
+	T.ok(d.npcs[1] ~= nil, "chosen traits: kept")
+	T.ok(d.npcs[2] ~= nil, "a role the user chose: kept")
+	T.eq(d.npcs[3], nil, "a role an interaction showed: not protected")
+	Fresh()
+end)
+
+T.run("FX-6 M-12 (#482): the NPCs are counted and listed by town for the session, not counted at every meeting", function()
+	Fresh()
+	local d = R:Data()
+	for i = 1, R.MAX_NPCS do d.npcs[i] = { first = 1, last = 2 + i, count = 1, familiarity = 1 } end
+	T.eq(R:CompactNPCs(), 0, "at the cap: nothing to prune (and the count is taken)")
+	-- a new record goes through R:NewNpc: counted without a new count, pruned once over the cap
+	R:NewNpc(R.MAX_NPCS + 1, { first = 1, last = 1, count = 1, familiarity = 0, town = "Goldshire" })
+	T.ok(R:CompactNPCs(true) > 0, "over the cap with the session's count: pruned")
+	T.ok(Count(d.npcs) <= R.COMPACT_NPCS, "back under the cap: " .. Count(d.npcs))
+	-- the town index: only the town's NPCs; one moved or removed is dropped from it
+	Fresh()
+	d = R:Data()
+	d.npcs[10] = { first = 1, last = 1, count = 1, town = "Goldshire" }
+	d.npcs[11] = { first = 1, last = 1, count = 1, town = "Goldshire" }
+	d.npcs[12] = { first = 1, last = 1, count = 1, town = "Razor Hill" }
+	R:Sanitize()
+	local function Of(name)
+		local ids = {}
+		for id in R:NpcsOfTown(name) do table.insert(ids, id) end
+		table.sort(ids)
+		return table.concat(ids, ",")
+	end
+	T.eq(Of("Goldshire"), "10,11", "the town's NPCs")
+	T.eq(select(2, R:Esteem("Goldshire")), 2, "the esteem counts them")
+	R:Data().npcs[11].town = "Razor Hill"
+	R:IndexTown(11, R:Data().npcs[11])
+	T.eq(Of("Goldshire"), "10", "moved away: dropped")
+	T.eq(Of("Razor Hill"), "11,12", "and listed in the new town")
+	T.ok(R:Remove("npc", 10), "removed")
+	T.eq(Of("Goldshire"), "", "removed: dropped")
+	-- when the kept records alone pass the cap, the next attempts wait for COMPACT_SLACK more
+	Fresh()
+	d = R:Data()
+	for i = 1, R.MAX_NPCS + 5 do d.npcs[i] = { first = 1, last = 2, count = 1, note = "kept" } end
+	T.eq(R:CompactNPCs(), 0, "all kept: nothing pruned")
+	R:NewNpc(R.MAX_NPCS + 6, { first = 1, last = 1, count = 1 })
+	T.eq(R:CompactNPCs(true), 0, "within the slack: no new attempt")
+	Fresh()
+end)
+
+T.run("FX-6 B-51 (#421): a clock far ahead cannot wipe familiarity in one step", function()
+	Fresh()
+	Talk(1235)
+	local rec = Npc(1235)
+	rec.familiarity, rec.last, rec.decayDay = 60, time(), nil
+	LEAP(365 * DAY)
+	R:Decay(rec, time())
+	local cfg = R.config.decay
+	T.ok(Near(rec.familiarity, 60 - cfg.maxStepDays * cfg.perDay, 0.6), "at most maxStepDays applied (" .. rec.familiarity .. ")")
+	T.ok(rec.familiarity > cfg.floor, "not at the floor")
+	T.eq(cfg.maxStepDays, 30, "the limit is data")
+end)
+
+T.run("FX-6 B-52 (#422): a failed read of the own realm is not kept", function()
+	Fresh()
+	R.ForgetOwnRealm()
+	P.realm = ""
+	T.eq(R.PlayerKey("Bob"), "Bob", "no realm yet: the name alone")
+	P.realm = nil
+	T.eq(R.PlayerKey("Bob"), "Bob-TestRealm", "the next key asks again and gets it")
+	P.realm = "Other"
+	T.eq(R.PlayerKey("Bob"), "Bob-TestRealm", "a good read is kept for the session")
+	P.realm = nil
+	R.ForgetOwnRealm()
+end)
+
+T.run("FX-6 M-17 (#487): the day of the daily caps is the local day", function()
+	local now = time()
+	local t = os.date("*t", now)
+	t.hour, t.min, t.sec = 0, 0, 0
+	local midnight = os.time(t)
+	T.eq(R.Day(midnight) - R.Day(midnight - 1), 1, "a new day at local midnight")
+	T.eq(R.Day(midnight + 3600), R.Day(midnight + 23 * 3600), "the same local day from 1 to 23")
+end)
+
+T.run("FX-6 B-18 (#355): an interaction never downgrades an NPC's role", function()
+	Fresh()
+	local I = NS.Interlocutor
+	T.eq(I.StrongerRole("innkeeper", "merchant"), "innkeeper", "innkeeper over merchant")
+	T.eq(I.StrongerRole("merchant", "trainer"), "trainer", "trainer over merchant")
+	T.eq(I.StrongerRole(nil, "questgiver"), "questgiver", "a first role")
+	I.roles[5001] = nil
+	Talk(5001, "Hostess", "CONFIRM_BINDER")
+	ADVANCE(2)
+	local rec = Npc(5001)
+	T.ok(rec ~= nil, "met")
+	Talk(5001, "Hostess", "MERCHANT_SHOW")
+	ADVANCE(2)
+	T.eq(I.roles[5001], "innkeeper", "still an innkeeper this session")
+	T.eq(rec.role, "innkeeper", "and saved so")
+	T.eq(R:Temper(5001, rec).role, "innkeeper", "the temperament reads the innkeeper")
+	rec.role, rec.roleSource = "guard", "user"
+	Talk(5001, "Hostess", "TRAINER_SHOW")
+	ADVANCE(2)
+	T.eq(rec.role, "guard", "a role the user chose stays")
 end)

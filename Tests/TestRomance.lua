@@ -231,7 +231,7 @@ T.run("romance R1: the data, the settings and the increments", function()
 	T.eq(d.romanceTone, 1, "the tone Courteous by default")
 	T.eq(d.romanceAdult, false, "the 18+ consent off by default")
 	T.eq(d.attraction, false, "the attraction axis still off by default")
-	T.eq(R.VERSION, 12, "relationships version 12 (ADR 0062 made it 11; FX-1: the stage none, sst, ssc)")
+	T.eq(R.VERSION, 13, "relationships version 13 (FX-6 13; ADR 0062 made it 11; FX-1: the stage none, sst, ssc)")
 	-- a wrong tone in the saved settings goes back within 1-3
 	local s = Config.DeepCopy(Config.defaults)
 	s.relations.romanceTone = 7
@@ -1221,7 +1221,7 @@ T.run("FX-1 #424 #353: version 11 data move to 12", function()
 	} }
 	R:Sanitize()
 	local d = R:Data()
-	T.eq(d.version, 12, "version 12")
+	T.eq(d.version, 13, "version 13")
 	T.ok(d.npcs[1].romance.st == "none" and d.npcs[1].romance.cd, "a promoted refusal: back to none, its wait kept")
 	T.eq(d.npcs[2].romance, nil, "a promoted refusal long over: let go")
 	T.eq(d.npcs[3].romance.st, "interest", "a real interest (attraction over the threshold) stays")

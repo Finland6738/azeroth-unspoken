@@ -8,6 +8,48 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: relationships, NPCs and companion (step FX-6, for 0.3.5)
+
+Findings of the review of 2026-12-06 (#524) and #540, step FX-6 of the [plan to 1.0](ROADMAP.md). Nothing of it has been
+tried in the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX6.
+
+For players:
+
+- **Fixed (#347):** when the list of NPCs is full, an NPC whose **traits or role you chose** is never removed, as the wiki
+  says.
+- **Fixed (#349):** a nemesis or an NPC killed by someone else is no longer credited "by your hand" after you changed
+  target, or while you lay dead: an unclaimed death counts as yours only when the unit is still your target and you are
+  alive.
+- **Fixed (#351):** your character no longer mourns an NPC it has just killed.
+- **Fixed (#355):** an NPC keeps its most specific role: an innkeeper you buy from stays an innkeeper, never "a merchant".
+- **Fixed (#421):** a computer clock set far ahead can no longer wipe every bond's familiarity: one step of fading applies
+  at most a month.
+- **Fixed (#487):** the daily limits of the bonds start again at your **local** midnight, not at midnight UTC.
+- **Fixed (#422):** players of your own realm get their realm in their key even when the client did not know it yet in the
+  first moments of the login.
+- **Fixed (#426):** a **renamed** pet keeps its bond; a new animal of another kind with an old pet's name starts its own;
+  the hours with your pet count without fighting too (at logout and reload); a pet's number is never reused, so an old
+  journal page never names a new pet.
+- **Fixed (#432):** an NPC dialogue with nothing to say no longer changes the relationship.
+- **Added (#540):** the **Italian client's** names of about seventy towns, city districts and landmarks the lines name, so
+  their lines speak on an Italian client too (zones already did).
+
+For authors and developers:
+
+- **Changed (#482):** `R:CompactNPCs(counted)` uses a session count; `R:NewNpc`, `R:IndexTown`, `R:NpcsOfTown` keep a
+  count and a town index (never saved); `R:Esteem` reads only the town's NPCs; `R.COMPACT_SLACK` (50); `R.KeptNPC`.
+- **Changed (#481):** `UNIT_COMBAT` is registered for `player` and `target` only (`Compat:RegisterEvent` accepts a list of
+  two units) and publishes nothing once a fight is engaged and past its opening window.
+- **Added:** `R.Day` (the local day), `decay.maxStepDays` (30) in `Data/Relationships.lua`, `I.ROLE_RANK` and
+  `I.StrongerRole`, `C.Fought`, `C.Species`, `C:Renamed`, `R.NextPetId`, `R.ForgetOwnRealm`, the sources
+  `UNIT_NAME_UPDATE` (pet) and `PLAYER_LEAVING_WORLD` (`WORLD_LEAVE`), `NS.PLACE_NAMES.itIT`.
+- **Saved data:** `relationships.version` 12 → **13** (ADR 0006): a pet may keep `species` (the creature id of its kind,
+  never the GUID) and the pets have a counter of ids, `petNext`; both start absent and `R:Sanitize` starts the counter
+  past the ids kept. An older addon reads version 13 read-only. `Config.SCHEMA_VERSION` stays 7.
+- **Tests:** `TestRelations`, `TestCompanion`, `TestHostility`, `TestNemesis`, `TestNPCAlive`, `TestLocale`; the version
+  asserts of the other relationship tests.
+- **Docs:** wiki *Relationships*, *Interlocutor and Place*, *Languages*; ARCHITECTURE; G1 checklist FX6.
+
 ### Fixed: narrator, Bard and documents (step FX-5, for 0.3.5)
 
 Findings of the review of 2026-12-06 (#524) and the owner's report of 2026-12-08, step FX-5 of the

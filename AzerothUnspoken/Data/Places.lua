@@ -119,11 +119,90 @@ NS:RegisterPlaces({
 })
 
 -- FX-3 (#335): the names of an Italian client (GetLocale "itIT") for the subzones the rules and the landmarks name in
--- English. Zones need no names here: they are recognised by their uiMapID. The table starts empty on purpose: no name
--- is written before it is read in an Italian client with `/au place` (docs/G1_checklist.md); until then the subzone and
--- landmark lines of that client stay silent, and /au debug says so. Format: ["<name in the client>"] = "<English name>".
-NS:RegisterPlaceNames({
+-- English. Zones need no names here: they are recognised by their uiMapID. Format: ["<name in the client>"] =
+-- "<English name>". FX-6 (#540): filled with the names of the towns, city districts and landmarks the content matches,
+-- copied from the client's own Italian area names (as collected by the LibBabble-SubZone-3.0 itIT table, generated
+-- from client data). A name the Italian client keeps in English (Brill, Kharanos, Thelsamar, Astranaar...) needs no
+-- line: it already matches. Names not confirmed are left out, so their lines stay silent on an Italian client; check a
+-- handful in game with `/au place` (docs/G1_checklist.md FX3.4, FX6.8).
+-- The table is kept in NS.PLACE_NAMES too, so the tests can register it under an Italian client.
+NS.PLACE_NAMES = NS.PLACE_NAMES or {}
+NS.PLACE_NAMES.itIT = {
 	locale = "itIT",
 	zones = {},
-	subzones = {},
-})
+	subzones = {
+		["Borgodoro"] = "Goldshire",
+		["Locanda del Fiero Leone"] = "Lion's Pride Inn",
+		["Tranciacolle"] = "Razor Hill",
+		["Crocevia"] = "The Crossroads",
+		["Baia del Bottino"] = "Booty Bay",
+		["Porto Paranco"] = "Ratchet",
+		["Meccania"] = "Gadgetzan",
+		["Lungavista"] = "Everlook",
+		["Fortezza Cenariana"] = "Cenarion Hold",
+		["Cappella della Luce"] = "Light's Hope Chapel",
+		["Presidio di Nijel"] = "Nijel's Point",
+		["Abbazia della Contea del Nord"] = "Northshire Abbey",
+		["Valle della Contea del Nord"] = "Northshire Valley",
+		["Valle Crestafredda"] = "Coldridge Valley",
+		["Valle delle Sfide"] = "Valley of Trials",
+		["Albamorta"] = "Deathknell",
+		["Vallombra"] = "Shadowglen",
+		["Campo Narache"] = "Camp Narache",
+		["Villaggio di Zoccolo Sanguinario"] = "Bloodhoof Village",
+		["Villaggio di Sen'jin"] = "Sen'jin Village",
+		["Borgoscuro"] = "Darkshire",
+		["Borgolago"] = "Lakeshire",
+		["Guardiacolle"] = "Sentinel Hill",
+		["Rivoluna"] = "Moonbrook",
+		["Riva del Sud"] = "Southshore",
+		["Mulino di Tarren"] = "Tarren Mill",
+		["Porto di Menethil"] = "Menethil Harbor",
+		["Isola di Theramore"] = "Theramore Isle",
+		["Presidio di Ventolibero"] = "Freewind Post",
+		["Accampamento Mojache"] = "Camp Mojache",
+		["Roccaforte di Piumaluna"] = "Feathermoon Stronghold",
+		["Rifugio Roccia del Sole"] = "Sun Rock Retreat",
+		["Avamposto di Troncorotto"] = "Splintertree Post",
+		["Pietrachiusa"] = "Stonard",
+		["Requie del Martello"] = "Hammerfall",
+		["Forte di Guardiafatua"] = "Nethergarde Keep",
+		["Picco dell'Aquila"] = "Aerie Peak",
+		["Villaggio degli Zannatorta"] = "Revantusk Village",
+		["Forte di Grom'gol"] = "Grom'gol Base Camp",
+		["Spedizione di Nesingwary"] = "Nesingwary's Expedition",
+		["Felcimura"] = "Brackenwall Village",
+		["Predombra"] = "Shadowprey Village",
+		["Accampamento di Sanguemarcio"] = "Bloodvenom Post",
+		["Nottequieta"] = "Nighthaven",
+		["Accampamento di Ventofreddo"] = "Chillwind Camp",
+		["Valsalda"] = "Hearthglen",
+		["Mano di Tyr"] = "Tyr's Hand",
+		["Rovonero"] = "Pyrewood Village",
+		["Presidio di Morgan"] = "Morgan's Vigil",
+		["Pista dei Miraggi"] = "Mirage Raceway",
+		["Fortezza di Angor"] = "Angor Fortress",
+		["Cimiero Ardente"] = "Flame Crest",
+		["Rilievo del Magma Colante"] = "Fire Plume Ridge",
+		["Distretto Commerciale"] = "Trade District",
+		["Piazza della Cattedrale"] = "Cathedral Square",
+		["Città Vecchia"] = "Old Town",
+		["Quartiere dei Maghi"] = "Mage Quarter",
+		["Valle degli Eroi"] = "Valley of Heroes",
+		["Area del Mercato"] = "The Commons",
+		["Grande Forgia"] = "The Great Forge",
+		["Rabberciopoli"] = "Tinker Town",
+		["Valle della Forza"] = "Valley of Strength",
+		["Valle della Saggezza"] = "Valley of Wisdom",
+		["Valle dell'Onore"] = "Valley of Honor",
+		["Valle degli Spiriti"] = "Valley of Spirits",
+		["Varcolargo"] = "The Drag",
+		["Spelonca delle Ombre"] = "Cleft of Shadow",
+		["Quartiere dei Commerci"] = "Trade Quarter",
+		["Quartiere della Magia"] = "Magic Quarter",
+		["Quartiere della Guerra"] = "War Quarter",
+		["Quartiere Reale"] = "Royal Quarter",
+		["Quartiere dei Ladri"] = "Rogues' Quarter",
+	},
+}
+NS:RegisterPlaceNames(NS.PLACE_NAMES.itIT)

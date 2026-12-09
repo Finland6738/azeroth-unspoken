@@ -18,7 +18,8 @@
 -- Narration only and private: every line is in the inner voice (ChatGateway never sends it), the laments are literary
 -- pieces (never chat, D16) and the songbook keeps ids and times only. Nothing changes how a pet or an NPC behaves.
 -- Saved (relationships.version 8): the pets (`relationships.pets`: name, family, hours together, stage, deaths; no
--- GUID), when an NPC was last mourned (`mourned`) and last wrote (`letter`), the last letter (`relationships.letterT`).
+-- GUID; since version 13 the creature id of the kind, `species`, and the counter of pet ids `relationships.petNext`),
+-- when an NPC was last mourned (`mourned`) and last wrote (`letter`), the last letter (`relationships.letterT`).
 -- Of a group member nothing is saved: the journal page says "a companion of the road", without a name.
 local ADDON, NS = ...
 local Compat, EventBus, Engine, R = NS.Compat, NS.EventBus, NS.Engine, NS.Relationships
@@ -150,6 +151,8 @@ C:RegisterData({})
 ---@field hours number hours out with the character
 ---@field stage string the bond reached (an id of companion.pet.stages)
 ---@field deaths? integer deaths seen
+---@field species? integer B-54 (#426, relationships 13): the creature id the pet's GUID names (its kind of animal or
+---demon, never the GUID itself), so a new animal with the same name is not taken for the old one
 
 ---N8 (#220): the pets within their limits (called by Relationships:Sanitize): a positive whole id, a name, a known kind,
 ---times in the past; at most `pet.max` (the one seen longest ago goes first).
@@ -167,7 +170,8 @@ function R.CleanPets(pets)
 				last = IsNumber(p.last) and math.max(first, Past(p.last)) or first,
 				hours = IsNumber(p.hours) and math.max(0, math.min(p.hours, 1e6)) or 0,
 				stage = Id(p.stage) and p.stage or C.config.pet.stages[1].id,
-				deaths = IsNumber(p.deaths) and p.deaths > 0 and math.min(math.floor(p.deaths), R.COUNTER_MAX) or nil }
+				deaths = IsNumber(p.deaths) and p.deaths > 0 and math.min(math.floor(p.deaths), R.COUNTER_MAX) or nil,
+				species = IsNumber(p.species) and p.species > 0 and p.species == math.floor(p.species) and p.species or nil }
 			out[id] = rec
 			table.insert(keep, id)
 		else
@@ -185,8 +189,33 @@ function R.CleanPets(pets)
 	return out, dropped
 end
 
----The record of a pet seen now (by name, kind and family), made when it is new. nil when nothing may be written.
----@param seen { name: string, kind: string, family?: string }
+---B-54 (#426): the creature id a pet's GUID names ("Pet-0-…-<id>-…" or "Creature-0-…-<id>-…"): the kind of animal or
+---demon, the same for every pet of that kind. Only this number is kept, never the GUID.
+---@param guid any
+---@return integer?
+function C.Species(guid)
+	if type(guid) ~= "string" or Compat.IsSecret(guid) then return nil end
+	local id = guid:match("^Pet%-%d+%-%d+%-%d+%-%d+%-(%d+)%-") or guid:match("^Creature%-%d+%-%d+%-%d+%-%d+%-(%d+)%-")
+	id = id and tonumber(id)
+	return id and id > 0 and id or nil
+end
+
+---B-54 (#426): the next id of a pet: a counter kept with the pets (`relationships.petNext`), never one used before,
+---even when the pet that had it was let go.
+---@param d table the relationships data
+---@return integer
+function R.NextPetId(d)
+	local id = IsNumber(d.petNext) and d.petNext >= 1 and math.floor(d.petNext) or 1
+	for k in pairs(type(d.pets) == "table" and d.pets or EMPTY) do
+		if IsNumber(k) and k >= id then id = math.floor(k) + 1 end
+	end
+	d.petNext = id + 1
+	return id
+end
+
+---The record of a pet seen now (by name, kind, family and species), made when it is new. nil when nothing may be
+---written. B-54 (#426): a pet of another species with the same name is a new animal, with a bond of its own.
+---@param seen { name: string, kind: string, family?: string, guid?: string }
 ---@return integer? id
 ---@return AUPetRecord? rec
 ---@return boolean? new
@@ -194,17 +223,19 @@ function C:Record(seen)
 	if not (R:Enabled() and R:Writable()) then return nil end
 	local d = R:Data()
 	if type(d.pets) ~= "table" then d.pets = {} end
+	local species = self.Species(seen.guid)
 	for id, p in pairs(d.pets) do
-		if p.name == seen.name and p.kind == seen.kind and (p.family == nil or seen.family == nil or p.family == seen.family) then
+		if p.name == seen.name and p.kind == seen.kind and (p.family == nil or seen.family == nil or p.family == seen.family)
+			and (p.species == nil or species == nil or p.species == species) then
 			p.family = p.family or seen.family
+			p.species = p.species or species
 			p.last = Now()
 			return id, p, false
 		end
 	end
-	local id = 1
-	for k in pairs(d.pets) do if k >= id then id = k + 1 end end
-	local p = { name = seen.name, kind = seen.kind, family = seen.family, first = Now(), last = Now(), hours = 0,
-		stage = self.config.pet.stages[1].id }
+	local id = R.NextPetId(d)
+	local p = { name = seen.name, kind = seen.kind, family = seen.family, species = species, first = Now(), last = Now(),
+		hours = 0, stage = self.config.pet.stages[1].id }
 	d.pets[id] = p
 	d.pets = R.CleanPets(d.pets)
 	R:Changed()
@@ -473,6 +504,18 @@ local function SettleGone(gone)
 	C:Dismissed(gone.pet)
 end
 
+---B-54 (#426): the pet out now was renamed: its record takes the new name and keeps its hours and bond.
+---@param p table the pet out now
+---@param name string
+function C:Renamed(p, name)
+	local rec = p.id and self:Pet(p.id)
+	p.name = name
+	if not rec then return end
+	rec.name, rec.last = name, Now()
+	Log("rename", p.id)
+	R:Changed()
+end
+
 ---UNIT_PET for the player: a pet came, went, died or came back to life.
 function C:PetChanged()
 	if not self:Watching() then
@@ -481,6 +524,10 @@ function C:PetChanged()
 	end
 	local seen = self.ReadPet()
 	local p = self.pet
+	-- B-54 (#426): the same unit (its GUID, read now) under a new name was renamed: its record keeps the bond
+	if p and seen and seen.name ~= p.name and seen.kind == p.kind and p.guid and seen.guid == p.guid then
+		self:Renamed(p, seen.name)
+	end
 	if p and seen and seen.name == p.name and seen.kind == p.kind then
 		-- the same pet: dead now, or alive again (a revive)
 		p.guid = seen.guid or p.guid
@@ -557,6 +604,17 @@ local function DeadNPC(unit)
 	return id, Text(SafeCall("UnitName", unit))
 end
 
+---B-16 (#351): is this NPC the target of the character's fight, in progress or waiting to be settled (Hostility)?
+---@param npcID integer
+---@return boolean
+function C.Fought(npcID)
+	local H = R.Watch
+	for _, f in ipairs({ H and H.fight or false, H and H.pending or false }) do
+		if f and f.snap and f.snap.npcID == npcID then return true end
+	end
+	return false
+end
+
 ---An NPC found dead: mourned when the character was close to them (grief.band), never one they attacked, once in
 ---`againDays` days for the same NPC and `perSession` times a session.
 ---@param npcID integer
@@ -567,6 +625,9 @@ function C:NpcDied(npcID, name)
 	local rec = R:Get("npc", npcID)
 	local cfg = self.config.grief
 	if not rec or rec.foe or not self:Close(rec, cfg.band) then return false end
+	-- B-16 (#351): the NPC of the character's own fight (in progress, or waiting to be settled) is not mourned: `foe` is
+	-- written only once that fight is settled, after this death
+	if self.Fought(npcID) then return false end
 	if IsNumber(rec.mourned) and Now() - rec.mourned < cfg.againDays * DAY then return false end
 	if self.session.npc >= cfg.perSession then return false end
 	self.session.npc = self.session.npc + 1
@@ -783,6 +844,16 @@ EventBus:AddSource("UNIT_PET", { unit = "player", normalize = function(unit)
 	if unit ~= "player" then return nil end
 	return "PET_CHANGED", nil, { window = 0 }
 end })
+-- B-54 (#426): a renamed pet (its name changes, the unit stays)
+EventBus:AddSource("UNIT_NAME_UPDATE", { unit = "pet", normalize = function(unit)
+	if unit ~= "pet" then return nil end
+	return "PET_CHANGED", nil, { window = 0 }
+end })
+-- B-54 (#426): leaving the world (logout, reload, a loading screen) counts the pet's hours, fights or not
+EventBus.dedupWindow.WORLD_LEAVE = 0
+EventBus:AddSource("PLAYER_LEAVING_WORLD", { normalize = function()
+	return "WORLD_LEAVE", nil, { window = 0 }
+end })
 EventBus:AddSource("UNIT_HAPPINESS", { unit = "pet", normalize = function(unit)
 	if unit ~= "pet" then return nil end
 	return "PET_MOOD", nil, { window = 0 }
@@ -820,6 +891,11 @@ function handlers.TARGET_CHANGED()
 	if not C:Watching() then return end
 	local id, name = DeadNPC("target")
 	if id then C:NpcDied(id, name) end
+end
+
+-- B-54 (#426): the hours of a session spent without a fight count too (quiet: no line while the world goes away)
+function handlers.WORLD_LEAVE()
+	if C.pet and C:Watching() then C:Accrue(C.pet, true) end
 end
 
 function handlers.COMBAT_END()

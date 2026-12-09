@@ -153,7 +153,12 @@ function Compat:RegisterEvent(frame, event, unit)
 	end
 	local ok, res
 	if unit and frame.RegisterUnitEvent then
-		ok, res = pcall(frame.RegisterUnitEvent, frame, event, unit)
+		-- M-11 (#481): a list of units ({ "player", "target" }) is passed as RegisterUnitEvent's two unit arguments
+		if type(unit) == "table" then
+			ok, res = pcall(frame.RegisterUnitEvent, frame, event, unit[1], unit[2])
+		else
+			ok, res = pcall(frame.RegisterUnitEvent, frame, event, unit)
+		end
 	else
 		ok, res = pcall(frame.RegisterEvent, frame, event)
 	end

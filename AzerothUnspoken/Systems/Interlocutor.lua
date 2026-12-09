@@ -65,6 +65,19 @@ I.ACTIONS = { "quest_offer", "quest_given", "quest_done", "merchant", "trainer",
 -- interazione affidabile -> ruolo (il gossip da solo non dice il ruolo)
 I.ROLE_OF = { merchant = "merchant", trainer = "trainer", taxi = "flightmaster", binder = "innkeeper",
 	quest_detail = "questgiver", quest_turnin = "questgiver", banker = "banker" }
+-- B-18 (#355): the precedence of the roles an interaction shows, the most specific first. An NPC keeps the strongest it
+-- showed: an innkeeper who also sells is still an innkeeper, never downgraded to a merchant.
+I.ROLE_RANK = { innkeeper = 6, trainer = 5, flightmaster = 4, banker = 3, merchant = 2, questgiver = 1 }
+
+---B-18 (#355): the stronger of two roles shown by interactions (I.ROLE_RANK); a role outside the list keeps its place.
+---@param old? string
+---@param new? string
+---@return string?
+function I.StrongerRole(old, new)
+	if not old then return new end
+	if not new then return old end
+	return (I.ROLE_RANK[new] or 0) > (I.ROLE_RANK[old] or 0) and new or old
+end
 -- interazione -> azione
 local ACTION_OF = { merchant = "merchant", trainer = "trainer", taxi = "flight", binder = "innkeeper", banker = "banker",
 	gossip = "gossip", quest_detail = "quest_offer", quest_turnin = "quest_offer" }
@@ -382,7 +395,11 @@ function I:Build(ctx, extra)
 	end
 	-- 4. ruolo da un'interazione affidabile (in questa sessione, o salvato con la relazione dell'NPC)
 	local role = npcID and (self.roles[npcID] or (rec and rec.role))
-	if s.interaction and self.ROLE_OF[s.interaction.kind] then role = self.ROLE_OF[s.interaction.kind] end
+	-- B-18 (#355): this interaction's role only when stronger; a role the user chose is never replaced
+	if s.interaction and self.ROLE_OF[s.interaction.kind] then
+		local shown = self.ROLE_OF[s.interaction.kind]
+		role = (rec and rec.roleSource == "user" and rec.role) or self.StrongerRole(role, shown)
+	end
 	if role and Traits.defs.role.valid[role] then table.insert(layers, { name = "role", traits = { role = role } }) end
 
 	-- una persona nota solo per chiave (azione arrivata da un evento): il nome dalla relazione o dal registro
@@ -605,10 +622,14 @@ function handlers.NPC_INTERACT(env)
 	if ACTION_OF[c.kind] then I:Note(key, ACTION_OF[c.kind], now) end
 	local role = I.ROLE_OF[c.kind]
 	if role then
-		I.roles[c.npcID] = role
 		-- il ruolo ricavato si conserva con la relazione dell'NPC (se esiste), mai sopra una scelta dell'utente
+		-- B-18 (#355): and never downgraded: the strongest role shown so far stays (I.ROLE_RANK)
 		local rec = RelationRecord("npc", c.npcID)
-		if rec and rec.roleSource ~= "user" and NS.Relationships:Writable() then rec.role, rec.roleSource = role, "auto" end
+		local auto = rec and rec.roleSource ~= "user" and rec.role or nil
+		I.roles[c.npcID] = I.StrongerRole(I.StrongerRole(auto, I.roles[c.npcID]), role)
+		if rec and rec.roleSource ~= "user" and NS.Relationships:Writable() then
+			rec.role, rec.roleSource = I.roles[c.npcID], "auto"
+		end
 	end
 	if c.kind == "quest_detail" then I.questGiver = { npcID = c.npcID, t = now, questID = c.questID } end
 	if c.kind == "quest_turnin" then I.questTaker = { npcID = c.npcID, t = now, questID = c.questID } end

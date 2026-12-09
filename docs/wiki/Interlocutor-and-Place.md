@@ -21,7 +21,7 @@ The addon uses sources in a fixed order. The first one that says something wins:
 3. **The addon's own data** about well-known NPCs.
 4. **A light tendency** from class or race. It is only a weak hint, never a rule.
 
-If nothing is known, the person is **neutral**. A role is only assigned from something reliable, such as their vendor or flight window opening: the addon does not guess. If the game hides who someone is, the addon does not use that person at all.
+If nothing is known, the person is **neutral**. A role is only assigned from something reliable, such as their vendor or flight window opening: the addon does not guess. An NPC keeps the most specific role it has shown (innkeeper, then trainer, flight master, banker, merchant, quest giver): an innkeeper who also sells you bread stays an innkeeper. If the game hides who someone is, the addon does not use that person at all.
 
 An NPC stays your interlocutor while their window is open. Closing the shop, the flight map, the trainer or the bank, or
 binding your hearthstone, ends it; moving from an NPC's gossip to their shop does not.

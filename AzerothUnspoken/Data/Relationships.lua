@@ -171,7 +171,8 @@ NS.Relationships:RegisterData({
 
 	-- Solo la familiarità decade (lentamente) e solo per gli NPC calcolati dall'addon: i giocatori li decide
 	-- l'utente. Dopo `graceDays` giorni senza incontri cala di `perDay` al giorno, mai sotto `floor`.
-	decay = { graceDays = 14, perDay = 0.5, floor = 3 },
+	-- B-51 (#421): maxStepDays is the most days one step applies, so a clock set far ahead cannot wipe familiarity
+	decay = { graceDays = 14, perDay = 0.5, floor = 3, maxStepDays = 30 },
 
 	-- Etichette per cui si lascia un ricordo nel diario (una sola volta per persona e per etichetta)
 	memorable = { friend = true, comrade = true, lover = true, rival = true, enemy = true, feared = true },

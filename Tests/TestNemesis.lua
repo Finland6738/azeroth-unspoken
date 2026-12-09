@@ -515,6 +515,27 @@ end)
 ---------------------------------------------------------------------------
 -- The user's choices and the saved data
 ---------------------------------------------------------------------------
+
+T.run("FX-6 B-15 (#349): a nemesis that dies while the character lies dead, or is not the target, is not theirs", function()
+	Fresh()
+	local t = Mob(70070)
+	KilledBy(t)
+	-- dead, with no target: someone else kills the nemesis
+	P.target = nil
+	FIRE("PLAYER_TARGET_CHANGED")
+	t.dead = true
+	FIRE("UNIT_DIED", t.guid)
+	ADVANCE(N.config.linger + 1)
+	T.eq(SA:State(Key(70070)), "MARKED", "no target, dead: the story goes on")
+	local u = Mob(70071)
+	KilledBy(u)
+	-- dead, still targeting it
+	u.dead = true
+	FIRE("UNIT_DIED", u.guid)
+	ADVANCE(N.config.linger + 1)
+	T.eq(SA:State(Key(70071)), "MARKED", "the character dead: the story goes on")
+	Revive()
+end)
 T.run("the user can turn the nemeses off", function()
 	Fresh()
 	T.ok(SA:Disable("nemesis"), "disable the arc as a whole")

@@ -310,8 +310,11 @@ function N:Died(guid, by)
 	if not w then return end
 	if by == "me" or by == "pet" then
 		w.killed = true
-	elseif by == "unknown" and SafeCall("IsInGroup") ~= true and SafeCall("UnitIsTapDenied", "target") ~= true then
-		-- UNIT_DIED says nothing of the killer: the character alone on a target nobody else tapped
+	elseif by == "unknown" and SafeCall("IsInGroup") ~= true and Current() ~= nil
+		and Compat.Readable(SafeCall("UnitGUID", "target")) == guid and SafeCall("UnitIsDeadOrGhost", "player") ~= true
+		and SafeCall("UnitIsTapDenied", "target") ~= true then
+		-- UNIT_DIED says nothing of the killer: the character alone on a target nobody else tapped. B-15 (#349): only
+		-- when the dead unit is the target, the character is alive and a fight is in progress (or just ended)
 		w.killed = w.killed or "alone"
 	elseif by == "other" then
 		if w.killed ~= true then w.killed = false end
@@ -329,7 +332,8 @@ function N:FightEnded()
 	local guid = Compat.Readable(SafeCall("UnitGUID", "target"))
 	local w = type(guid) == "string" and self.watch[guid]
 	if w and w.killed == nil and not w.settling and SafeCall("UnitIsDead", "target") == true
-		and SafeCall("UnitIsTapDenied", "target") == false and SafeCall("IsInGroup") ~= true then
+		and SafeCall("UnitIsTapDenied", "target") == false and SafeCall("IsInGroup") ~= true
+		and SafeCall("UnitIsDeadOrGhost", "player") ~= true then
 		self:Died(guid, "unknown")
 	end
 	self:SingPending()

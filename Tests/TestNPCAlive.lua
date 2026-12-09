@@ -1492,3 +1492,17 @@ T.run("C0i: la voce dell'NPC tiene la sua quota anche con molte battute del ruol
 	T.ok(Engine.byId["t.c0i.innkeeper.open.01"] == nil, "il pacchetto di prova è tolto")
 	N:SetState("idle")
 end)
+
+T.run("FX-6 B-57 (#432): a talk with nothing to say does not change the relationship", function()
+	Fresh()
+	NS:RegisterDialogues({ scripts = { ghost2 = { role = "banker", start = "open",
+		nodes = { open = { event = "npcd_innkeeper_stranger_only", choices = { "x" } } },
+		choices = { x = { label = { it = "Sì", en = "Yes" } } } } } })
+	local R = NS.Relationships
+	local who = { kind = "npc", npcID = 99871, name = "Silent", role = "banker", how = "test", scriptKey = "ghost2" }
+	N.state, N.session = "offered", { who = who, script = N.scripts.ghost2, turns = 0, chosen = 0 }
+	local ok, why = N:Open()
+	T.ok(not ok and why == "no_line", "no line: " .. tostring(why))
+	T.eq(R:Get("npc", 99871), nil, "no relationship written")
+	N.scripts.ghost2, N.resolved = nil, {}
+end)
