@@ -163,6 +163,14 @@ T.run("romance R2: a flirt answer in the dialogue window: its kind, the heart, n
 	T.ok(flirt.choiceIndex > neutral.choiceIndex, "after them")
 	T.ok(flirt.auTip and flirt.auTip():find("Mara", 1, true) and flirt.auTip():find("welcome", 1, true), "the tooltip says what it is")
 	T.eq(neutral.auTip, nil, "a neutral answer has no tooltip of its own")
+	-- #337: a flirt answer cut by the button shows its whole text in the tooltip, then the explanation
+	T.ok(flirt.fullText ~= nil and flirt.fullText ~= "", "the button keeps the whole answer")
+	T.ok(not flirt.auClipped and not flirt.auTip():find(flirt.fullText, 1, true), "not cut: the tooltip is the explanation only")
+	flirt.auClipped = true
+	local tip = flirt.auTip()
+	T.eq(tip:sub(1, #flirt.fullText), flirt.fullText, "cut: the whole answer comes first")
+	T.ok(tip:find("Mara", 1, true) and tip:find("welcome", 1, true), "and the explanation follows")
+	flirt.auClipped = false
 	-- the key of its number answers it
 	Ro.config.affinity.base = 90
 	T.ok(DF:Press(flirt.choiceIndex), "its key presses it")

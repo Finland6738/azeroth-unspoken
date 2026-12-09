@@ -364,8 +364,10 @@ AzerothUnspoken_Romance18/
 
 1. **Loading**: at login and when the gate or the tone changes, if the gate is on and the tone is 3, `Romance:LoadPack()`
    calls `Compat` (`C_AddOns.LoadAddOn` or `LoadAddOn`) for the folder of `pack18.addon`. Nothing loads it otherwise.
-2. **Silence**: `NS:RegisterPack` and `NS:RegisterDialogues` keep the `romance18` flag on everything the pack registers;
-   the engine drops a `romance18` rule or flirt while the gate is off, in any state.
+2. **Silence**: an 18+ pack registers only through `Romance:Register18`, which runs a part of it while the gate is on and,
+   when the gate goes off, drops the pack's rules with their texts and its flirts (`Engine:DropPack`, `Romance:DropFlirts`);
+   with the gate off nothing of it is in the engine, in any state. (The engine itself does not look at a `romance18`
+   flag on a rule.)
 3. **Content**: a `romance18` pack may hold tier 3 only (every rule `romanceTier = 3`, every flirt `tier = 3`), and only a
    `romance18` pack may hold tier 3.
 

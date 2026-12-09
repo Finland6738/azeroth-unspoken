@@ -44,7 +44,8 @@ local function Reset()
 	NS.db.locale = "en"
 	NS.db.modules.publicChat = true
 	NS.db.chat.mode, NS.db.chat.channel = "PRIVATE", "auto"
-	NS.db.chat.floodSeconds, NS.db.chat.maxPerMinute, NS.db.chat.autoMaxPerMinute = 4, 6, 2
+	-- 16 a minute: the share's even step through the minute (#473) is 4 s, like the pause the older tests below count on
+	NS.db.chat.floodSeconds, NS.db.chat.maxPerMinute, NS.db.chat.autoMaxPerMinute = 4, 16, 2
 	NS.db.bard.enabled, NS.db.bard.share, NS.db.bard.channel = true, true, "SAY"
 	Gateway.sendLog = {}
 	Gateway.inPlayerAction = false
@@ -285,17 +286,102 @@ T.run("ADR 0060: on /emote the share goes on by itself at the pace, within the f
 	T.ok(not Bard:IsSharing(), "the share is over")
 	ADVANCE(10); UPDATE(0.3)
 	T.eq(#Public(), 5, "nothing more")
-	-- the flood limit per minute holds a share back: it waits instead of failing
+	-- the flood limit per minute holds a share back: it waits instead of failing (other lines of the player used the minute)
 	Reset()
-	NS.db.chat.maxPerMinute = 2
+	NS.db.chat.maxPerMinute = 3
 	Click(function() return Bard:Share(PIECE, "verse", "EMOTE") end)
-	ADVANCE(5); Bard:Tick()
-	T.eq(#Public(), 2, "two messages in the minute")
-	ADVANCE(5); Bard:Tick()
-	T.eq(#Public(), 2, "the third waits for the minute (flood)")
+	Gateway:LogSend(); Gateway:LogSend()
+	ADVANCE(Bard:Gap()); Bard:Tick()
+	T.eq(#Public(), 1, "the minute is used up by other lines: the second message waits (flood)")
 	T.ok(Bard:IsSharing(), "the share waits, it does not stop")
-	ADVANCE(55); Bard:Tick()
-	T.eq(#Public(), 3, "then it goes on")
+	ADVANCE(61); Bard:Tick()
+	T.eq(#Public(), 2, "then it goes on")
+	Reset()
+end)
+
+T.run("#473: the share keeps an even step through the minute and leaves room for the player's own lines", function()
+	Reset()
+	-- the defaults: six a minute, 4 s apart: the step is 60 / (6 - 1) = 12 s, not six verses in 20 s and 40 s of silence
+	NS.db.chat.floodSeconds, NS.db.chat.maxPerMinute = 4, 6
+	T.eq(Bard:Gap(), 12, "default limits: 12 s between two messages")
+	NS.db.chat.maxPerMinute = 2
+	T.eq(Bard:Gap(), 30, "two a minute: 30 s")
+	NS.db.chat.maxPerMinute = 30
+	T.eq(Bard:Gap(), 4, "thirty a minute: the Bard's own 4 s is the floor")
+	NS.db.chat.floodSeconds = 20
+	T.eq(Bard:Gap(), 20, "a larger floodSeconds still wins")
+	-- a whole share at the defaults never meets the flood limit, and a line of the player fits in the middle of it
+	Reset()
+	NS.db.chat.floodSeconds, NS.db.chat.maxPerMinute = 4, 6
+	Click(function() return Bard:Share(PIECE, "verse", "EMOTE") end)
+	for _ = 1, 4 do ADVANCE(Bard:Gap()); Bard:Tick() end
+	T.eq(#Public(), 5, "the five messages went at an even pace")
+	T.ok(not Bard:IsSharing(), "the share is over")
+	Reset()
+	NS.db.chat.floodSeconds, NS.db.chat.maxPerMinute = 4, 6
+	Click(function() return Bard:Share(PIECE .. "\nl6\nl7\nl8\nl9", "verse", "EMOTE") end)
+	for _ = 1, 4 do ADVANCE(Bard:Gap()); Bard:Tick() end
+	ADVANCE(5)
+	local floodOk = Gateway:FloodCheck(false)
+	T.ok(floodOk, "five messages in 48 s: the player's own line still has a place in the minute")
+	Reset()
+end)
+
+T.run("#473: a very long piece is not sent line by line", function()
+	Reset()
+	local verses = {}
+	for i = 1, Bard.MAX_MESSAGES do table.insert(verses, "verse " .. i) end
+	local long = "A long song\n" .. table.concat(verses, "\n")
+	local ok, why = Bard:CanShare(long, "song")
+	T.ok(not ok and why == "long", "more messages than the cap: refused (" .. tostring(why) .. ")")
+	local okShort = Bard:CanShare("A song\n" .. table.concat(verses, "\n", 1, Bard.MAX_MESSAGES - 2), "song")
+	T.ok(okShort, "a piece within the cap is fine")
+	Bard:Explain("long")
+	T.ok(Printed(NS:L("bard_why_long")), "and it says why")
+	Reset()
+end)
+
+T.run("#341: the Bard stops at once on a pause, and when the addon, public chat or sharing is switched off", function()
+	local function Running()
+		Reset()
+		Click(function() return Bard:Share(PIECE, "verse", "EMOTE") end)
+		T.ok(Bard:IsSharing(), "a share runs")
+		SENT = {}
+	end
+	-- the pause: the Director stops the share, nothing goes after it, and Resume does not start it again
+	Running()
+	NS.Director:SetPaused(true)
+	T.ok(not Bard:IsSharing(), "paused: the share is over")
+	T.ok(Printed(NS:L("bard_share_stopped_paused")), "and it says so")
+	ADVANCE(30); Bard:Tick(); UPDATE(0.3)
+	T.eq(#Public(), 0, "nothing goes to chat while paused")
+	NS.Director:SetPaused(false)
+	ADVANCE(30); Bard:Tick(); UPDATE(0.3)
+	T.eq(#Public(), 0, "and Resume does not sing the rest by itself")
+	-- Tick itself looks at the state (a pause set without the Director)
+	Running()
+	NS.paused = true
+	ADVANCE(Bard:Gap()); Bard:Tick()
+	T.ok(not Bard:IsSharing() and #Public() == 0, "Tick: paused stops the share before it sends")
+	NS.paused = false
+	-- sharing, public chat and the addon switched off
+	for _, off in ipairs({ function() NS.db.bard.share = false end, function() NS.db.modules.publicChat = false end,
+		function() NS.db.enabled = false end }) do
+		Running()
+		off()
+		ADVANCE(Bard:Gap()); Bard:Tick()
+		T.ok(not Bard:IsSharing(), "switched off: the share stops")
+		T.eq(#Public(), 0, "and sends nothing")
+		T.ok(Printed(NS:L("bard_share_stopped_off")), "and says so")
+		NS.db.bard.share, NS.db.modules.publicChat, NS.db.enabled = true, true, true
+	end
+	-- a share cannot start under a pause
+	Reset()
+	NS.paused = true
+	local ok, why = Click(function() return Bard:Share(PIECE, "verse", "EMOTE") end)
+	T.ok(not ok and why == "paused", "no share starts while paused (" .. tostring(why) .. ")")
+	T.eq(#Public(), 0, "nothing sent")
+	NS.paused = false
 	Reset()
 end)
 

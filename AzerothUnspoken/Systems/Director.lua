@@ -241,15 +241,37 @@ end
 ---------------------------------------------------------------------------
 -- Pausa immediata (tasto, pulsante del narratore, /au pause)
 ---------------------------------------------------------------------------
+-- FX-5 (#536): pause freezes, it does not throw away. The line on screen, its time, its verses and a waiting proposal stay
+-- where they are (the narrator's OnUpdate and the Gateway's wait clock read NS.paused), nothing is sent to chat (Gateway:Send
+-- refuses "paused"), and a Bard share in progress stops (#341). Resume goes on with the same line and the time it had left.
+-- A pause that lasted longer than PAUSE_STALE is a different moment: Resume then clears the frozen line instead.
+Director.PAUSE_STALE = 600   -- seconds of pause after which Resume drops the frozen line and proposal instead of continuing them
+Director.pausedAt = nil      -- GetTime() of the pause in force
+
 ---@param on boolean
 ---@return boolean
 function Director:SetPaused(on)
 	on = on and true or false
+	local was = NS.paused == true
 	NS.paused = on
-	if on then
-		if NS.Gateway then NS.Gateway:Discard() end
-		if NS.Narrator then NS.Narrator:Clear() end
+	if on and not was then
+		self.pausedAt = GetTime()
+		-- #341: a share of a piece in chat does not go on under a pause, and does not start again by itself on Resume
+		if NS.Bard then NS.Bard:Stop("paused") end
+	elseif was and not on then
+		local stale = self.pausedAt ~= nil and GetTime() - self.pausedAt > self.PAUSE_STALE
+		local length = self.pausedAt and GetTime() - self.pausedAt or 0
+		self.pausedAt = nil
+		if stale then
+			if NS.Gateway then NS.Gateway:DiscardKeeping() end
+			if NS.Narrator then NS.Narrator:Clear() end
+		elseif NS.Narrator and NS.Narrator.NotePause then
+			NS.Narrator:NotePause(length)
+		end
 	end
+	-- the Gateway's wait clock of a proposal stops with the pause and goes on with it
+	if NS.Gateway then NS.Gateway:SyncWait() end
+	if was and not on and NS.Gateway and not NS.Gateway:InCombat() then NS.Gateway:ReleaseCombat() end
 	if NS.Narrator then NS.Narrator:Refresh() end
 	if NS.UpdateButton then NS.UpdateButton() end
 	-- #363: the settings panel's Pause button says what a click does now

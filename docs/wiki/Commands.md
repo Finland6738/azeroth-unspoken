@@ -7,7 +7,7 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 - The addon answers to **`/au`** and to **`/unspoken`**. They are the same: `/unspoken journal` equals `/au journal`.
 - **Command names and their arguments are always in English, whatever language you chose.** The interface language (see [[Languages]]) changes the descriptions and messages, never the words you type. In Italian, for example, you still type `/au journal`; the addon answers in Italian.
 - Commands are not case-sensitive.
-- There are no aliases: each command has one name. The only extra spellings are a few short forms, listed in the tables (`/au lang` for `/au language`, `/au rel` for `/au relationships`, and `s`, `e`, `p`, `g`, `i` as channel names).
+- Each command has one name. The only extra spellings are a few short forms, listed in the tables (`/au lang` for `/au language`, `/au rel` for `/au relationships`, and `s`, `e`, `p`, `g`, `i` as channel names), and a few spare words for a value: `yes` and `1` for *on*, `no` and `0` for *off*, `off` for *never* in `/au literary`, `chat` for *chatframe* in `/au combat`, `full` for *both* in `/au name`.
 - Typing `/au` alone or `/au help` prints the **groups of commands**: Start, Narrator, Chat, Character, Bard, Emotes and Diagnostics. `/au help <group>` prints one group (for example `/au help chat`), `/au help <command>` one command (`/au help journal`) and `/au help all` every command. Each fits in a default chat window, except `all`: scroll the chat up to read it. Group names are typed in English, like the commands.
 - A word the addon does not know gets a short answer with the closest command, for example "Did you mean `/au journal`?" if you type `/au diario`.
 - Commands do not send anything to chat by themselves. A command that produces a line shows it in the narrator box, or as a proposal if you turned chat proposals on (see [[Chat Gateway]]).
@@ -63,7 +63,7 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | `/au help all` | Prints every command, group by group, with the diagnostics last (about 40 lines). |
 | `/au on` | Turns the addon back on. |
 | `/au off` | Turns the addon off: no spontaneous lines, no NPC dialogues, and stories stop moving. Lines you ask for with a command, and the windows, still work. |
-| `/au pause` | Pauses the narrator immediately, for this session only. Type it again to resume. Also available as a key binding. |
+| `/au pause` | Pauses the narrator immediately, for this session only: the line on screen, its time, a waiting proposal and a Bard share are frozen and nothing goes to chat. Type it again to resume the same line. Also available as a key binding. |
 | `/au language [code]` (short form `/au lang`) | Sets the language of lines and interface: `en` (English, the default) or `it` (Italian). With no code, lists the available languages: those whose folder is installed and ticked in the AddOns list (a code outside the list is refused). The change takes effect at once (in combat, after the fight). See [[Languages]]. |
 | `/au options` | Opens the [[settings panel|Settings]]. |
 | `/au wizard` | Reopens the [[setup wizard|First-Run-Wizard]]. |
@@ -356,7 +356,7 @@ Earlier development builds also accepted Italian command names and a few English
 
 ## Key bindings
 
-Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspoken**. Fourteen actions can be bound, so everything the proposal bar, the history, the journal and the NPC dialogue offer can be done without the mouse, and the emote wheel has its key. None has a key by default.
+Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspoken**. Sixteen actions can be bound, so everything the proposal bar, the history, the journal and the NPC dialogue offer can be done without the mouse, and the emote wheel has its key. None has a key by default.
 
 | Action | What it does |
 |---|---|
@@ -371,7 +371,7 @@ Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspok
 | **Ambient dialogue with the NPC (open/close)** | opens or closes the NPC dialogue |
 | **Emote wheel (hold, release to choose)** | hold to open the [[emote wheel|Emote-Wheel]] at the cursor, release to play the emote towards which the mouse points; release in the centre to cancel. Bind the middle mouse button here, or with a second click in the settings (*Emote wheel > Key*) |
 | **Emote wheel: next preset** | shows the next preset of the emote wheel, even while you hold the wheel open; the same as `/au wheel next` |
-| **NPC dialogue: answer 1**, **2**, **3** | presses the first, second or third button of the NPC dialogue window: an answer (they are numbered 1, 2, 3), **Talk** on an offer, **Close** at the end |
+| **NPC dialogue: answer 1** to **5** | presses the first to fifth button of the NPC dialogue window: an answer (they are numbered, three neutral ones and up to two flirt answers), **Talk** on an offer, **Close** at the end |
 
 The names of the actions follow the language you chose in the addon (see [[Languages]]), not your game client's.
 

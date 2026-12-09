@@ -216,7 +216,7 @@ function F:Render(view)
 				-- #183: the number is the key that answers (NPC answer 1-5)
 				b:SetText(i .. ". " .. c.text)
 				-- ADR 0061: a flirt answer: its kind, the heart, a tooltip that says what it is; a neutral one is plain
-				b.romance, b.moment = c.romance == true, c.moment
+				b.romance, b.moment, b.fullText = c.romance == true, c.moment, c.text
 				b:SetStyle(b.romance and "romance" or "secondary")
 				b.heart:SetShown(b.romance)
 				b.auTip = b.romance and b.tipFn or nil
@@ -379,7 +379,13 @@ local function Build()
 		b.heart = W.Icon(b, "heart", HEART, ROMANCE_TOKEN, "OVERLAY")
 		b.heart:SetPoint("RIGHT", b.label, "LEFT", -6, 0)
 		b.heart:Hide()
-		b.tipFn = function() return F.FlirtTip(b) end
+		-- #337: the explanation takes the place of the "whole text" tooltip of a cut label, so a cut flirt answer shows its
+		-- whole text first, then the explanation
+		b.tipFn = function()
+			local tip = F.FlirtTip(b)
+			if b.auClipped and b.fullText then return b.fullText .. "\n" .. tip end
+			return tip
+		end
 		W.Tooltip(b, b.tipFn)
 		b.auTip = nil   -- a neutral answer has no tooltip of its own (only the whole text when it is cut)
 		b:Hide()

@@ -377,6 +377,39 @@ T.run("#126: a long tale scrolls inside a box of at most twelve lines", function
 	T.ok(not Narrator:Scroll(-1), "nothing to scroll")
 end)
 
+T.run("#336: a long text opens at its beginning when no reveal runs (animations off, a proposal)", function()
+	local verses = {}
+	for i = 1, 20 do verses[i] = "Line " .. i .. " of a tale told by the fire, slow and plain." end
+	local tale = table.concat(verses, "\n")
+	-- animations off: no verse reveal, the whole text at once, and the box must show its first line
+	Reset()
+	NS.db.ui.animations = false
+	Gateway:Propose(Rec("inner", tale), CTX, {})
+	T.eq(Narrator.verses, nil, "animations off: no reveal")
+	T.ok(Narrator.scrollMax > 0, "the tale does not fit")
+	T.eq(frame.scroll:GetVerticalScroll(), 0, "it opens at the top, not scrolled to the end")
+	UPDATE(2)
+	T.eq(frame.scroll:GetVerticalScroll(), 0, "and stays there as the time runs")
+	-- the player can still scroll down by hand
+	T.ok(Narrator:Scroll(-100) and frame.scroll:GetVerticalScroll() == Narrator.scrollMax, "the wheel reaches the end")
+	-- a line asked for during a pause shows whole too, at the top
+	Reset()
+	NS.db.ui.animations = true
+	NS.paused = true
+	Gateway:Propose(Rec("inner", tale), CTX, {})
+	T.eq(Narrator.verses, nil, "paused: no reveal (its time is frozen)")
+	T.eq(frame.text:GetText(), tale, "the whole text is there")
+	T.eq(frame.scroll:GetVerticalScroll(), 0, "at the top")
+	NS.paused = false
+	-- with the reveal on, the box still follows the verses down
+	Reset()
+	Gateway:Propose(Rec("inner", tale), CTX, {})
+	local _, at = Narrator:RevealTimes(tale)
+	UPDATE(at[20] + 0.01)
+	T.eq(frame.scroll:GetVerticalScroll(), Narrator.scrollMax, "a running reveal is followed to the last line")
+	Reset()
+end)
+
 T.run("#117: the history keeps the line breaks", function()
 	Reset()
 	Gateway:Propose(Rec("inner", VERSE_EN), CTX, {})

@@ -83,6 +83,7 @@ First: **this is the default.** In *private* mode nothing ever goes to chat. Che
 | *nothing to send.* | there is no proposal waiting; press the speak key again to get one |
 | *this channel needs an action from you* | `/say` and group channels need your key press or click; use the speak key or button |
 | *channel not available right now* | you are not in a party, raid, guild or instance; change channel with `/au channel` |
+| *the narrator is paused: nothing was sent* | you paused the narrator (`/au pause`): resume it first; the proposal was waiting, frozen, and has its time again |
 | *too fast: wait a few seconds* | the flood protection: wait 4 seconds between sends, at most 6 per minute |
 | *chat is locked by the client right now* | the game locks chat at times; try again in a moment |
 | *the client blocked the send* | the game refused it. Nothing went out, the proposal is still there: press the key or button to try again |
@@ -98,7 +99,7 @@ See [[Chat Gateway]].
 
 ## The speak key does nothing
 
-- Bind it first: Options → Keybindings → AddOns → Azeroth Unspoken. None of the four keys has a default.
+- Bind it first: Options → Keybindings → AddOns → Azeroth Unspoken. None of the actions has a default key.
 - Check that another addon does not use the same key.
 - Try `/au speak`: if that works, the problem is the key binding.
 
@@ -117,7 +118,7 @@ A line in the chat names the step that failed (`config`, `compat` or `events`). 
 - *Read-only: saved by a newer version of the addon* in the journal window: see the next point.
 - *the data comes from a newer version of the addon: it can be read, not changed*, or at login *your saved data comes from a newer version of Azeroth Unspoken*: you went back to an older version of the addon after using a newer one. The login line (once per session, also at the bottom of the settings panel) names what is read only: what you change there is lost at logout or `/reload`. Install the newer version again. This also applies to your personality and mood: from a newer version they are read, never rewritten, and `/au soul` and `/au emotion` tell you they cannot change them. Nothing is lost.
 - The journal fills slowly by design: only significant moments are kept.
-- Clicking **x** on a row only asks *"Delete this memory? Click OK:"*: click **OK** to confirm. The question goes away after a few seconds, on any other click, or when the window closes.
+- Clicking **x** on a row opens a small dialog that says the memory cannot be brought back: click **Confirm** to delete it, or **Cancel** (or close the window) to keep it.
 
 ## A window or the box is in the wrong place
 

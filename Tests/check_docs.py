@@ -260,13 +260,15 @@ def markdown_files(*parts, skip=()):
             dirs[:] = [d for d in dirs if os.path.normpath(os.path.join(base, d)) not in
                        [os.path.normpath(os.path.join(ROOT, s)) for s in skip]]
             out += [os.path.join(base, n) for n in names if n.endswith(".md")]
-    return sorted(out)
+    # a skip entry may also name a single file (docs/roadmap-history.md, a log)
+    skipped_files = {os.path.normpath(os.path.join(ROOT, s)) for s in skip}
+    return sorted(f for f in out if os.path.normpath(f) not in skipped_files)
 
 
-# #162 (Q8): where the commands quoted in the docs are checked. CHANGELOG.md, ROADMAP.md and the design reviews are logs
-# of the past and keep the old names on purpose.
+# #162 (Q8): where the commands quoted in the docs are checked. CHANGELOG.md, ROADMAP.md, docs/roadmap-history.md and the
+# design reviews are logs of the past and keep the old names on purpose.
 COMMAND_DOCS = ("README.md", "README.it.md", "CONTRIBUTING.md", "AzerothUnspoken/PACK_FORMAT.md", "docs")
-COMMAND_DOCS_SKIP = ("docs/design",)
+COMMAND_DOCS_SKIP = ("docs/design", "docs/roadmap-history.md")
 # a line that says "Italian" may quote an Italian word as the example of what the addon refuses (`/au diario`)
 ITALIAN_EXAMPLE = re.compile(r"italian|italiano|italiana|italiane|did you mean|suggerimento", re.IGNORECASE)
 

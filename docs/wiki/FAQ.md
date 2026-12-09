@@ -54,7 +54,7 @@ Change the intensity: `/au intensity 30` for less, `/au intensity 70` for more. 
 Fights may take at most about four of every ten lines you hear, so places and thoughts get their turn too; death, resurrection and a new level always speak. See [[how it keeps things varied|The-Narrator#how-it-keeps-things-varied]].
 
 **How do I silence it right now?**
-`/au pause`, the **||** button on the box, or the pause key. Again to resume.
+`/au pause`, the **||** button on the box, or the pause key. Again to resume: the line on screen is frozen, not thrown away, and goes on where it stopped.
 
 **How do I make my character say a line?**
 Turn on chat proposals with `/au mode confirm`, bind the speak key, and press it when a line you like is proposed. See [[Chat Gateway]].

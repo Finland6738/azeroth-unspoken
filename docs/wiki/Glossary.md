@@ -62,7 +62,7 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **NPC voice.** Something said by a person around you. One of the four voices; it never goes to chat.
 
-**Pause.** An immediate silence of the narrator, for the session: `/au pause` or the pause key.
+**Pause.** An immediate freeze of the narrator, for the session: `/au pause` or the pause key. The line on screen and its proposal wait, nothing goes to chat, and Resume goes on with the same line.
 
 **Permanent memory.** A memory you pinned: it is never dropped from the journal.
 

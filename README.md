@@ -42,7 +42,7 @@ Azeroth Unspoken is an addon for **World of Warcraft: Forever** (Interface `1600
 **What it does (today, on `main`)**
 
 - **Private narrator.** Listens to a few game events (entering a zone, combat start and end, low health, death and revival, level-up, spells cast, greetings and meetings) and, with a probability and a pause scaled by the intensity you choose, shows you a line that fits the moment in a **box** that only you see: movable, with adjustable duration, opacity and text size, a recent history and an immediate pause.
-- **Whole, hand-written lines**, never assembled from random fragments: **40,022 intentions** in the database (the base, the verses and the regional packs), with **95,391 variants per language** (Italian and English). Each intention says the same thing in different words; variants are never repeated back to back. They are split into four voices: *character* 4,742, *inner voice* 7,094, *narrator* 2,407, *NPC* 587. They are organised by event, register (ancient, epic, tragic, intimate, everyday, ironic, ceremonial) and conditions (race, class, zone, time of day, target, group, instance, memories, relationships, interlocutor, place...).
+- **Whole, hand-written lines**, never assembled from random fragments: **40,073 intentions** in the database (the base and the regional packs; the optional verses and example packs come on top), with **95,568 variants per language** (Italian and English). Each intention says the same thing in different words; variants are never repeated back to back. They are split into four voices: *character* 11,180, *inner voice* 18,714, *narrator* 8,650, *NPC* 1,529. They are organised by event, register (ancient, epic, tragic, intimate, everyday, ironic, ceremonial) and conditions (race, class, zone, time of day, target, group, instance, memories, relationships, interlocutor, place...).
 - **Intensity and depth.** Intensity (0–100) says how often the narrator speaks; the style depth (*Natural*, *Literary*, *Elevated*) makes lines written for that tone more likely: for the key moments (arriving in a forest, returning, death, level-up, victory, greetings) there are variants written for all three. Silence is a valid outcome: no cascades of messages, one intervention per moment.
 - **Chat Gateway.** If you want, the character's lines become **chat proposals** that you confirm, edit or discard. See [Privacy and chat](#privacy-and-chat).
 - **Personality** (Character Soul, optional). Give the character a personality made of intensities from 0 to 100 that can coexist (cynical or idealist, dreamer or pragmatic, pessimist or optimist, altruism, stoicism, ambition, spirituality, patriotism, curiosity, vengefulness), irony, an inner voice and topics to avoid, starting from a ready-made archetype if you like: lines that fit come up more often, and lines that contradict what you ruled out never do. With no choices the narrator stays neutral. With [Total RP 3](#total-rp-3) and a separate consent it can start from your profile's traits. See `/au soul`.
@@ -68,7 +68,7 @@ Azeroth Unspoken is an addon for **World of Warcraft: Forever** (Interface `1600
 - It does not save chat content, nor the text of whispers.
 - It does not invent quests or rewards: stories and dialogues are the addon's own tellings, not server quests.
 
-**Planned, not yet present** (see [ROADMAP.md](ROADMAP.md)): social play between players (M4: addon-to-addon messages, only with explicit consent), audio, content up to 1,000 intentions and the 1.0 release (M5). In the settings the *Social* and *Audio* modules can already be seen, but they are placeholders (marked `*`): they do nothing.
+**Planned, not yet present** (see [ROADMAP.md](ROADMAP.md)): social play between players (addon-to-addon messages, only with explicit consent; milestone M10), audio, and the 1.0 release (M11). The content target of the early plan, 1,000 intentions, is long exceeded (40,073 today). There are no placeholder modules in the settings any more.
 
 ## Requirements
 
@@ -105,7 +105,7 @@ Type `/au` for the list of commands and `/au debug` to check that everything is 
 
 ## Commands
 
-The addon answers to `/au` and `/unspoken`. Each command has one English name; the only extra spellings are the short forms `/au lang` and `/au rel`, and the channel names `s`, `e`, `p`, `g`, `i`.
+The addon answers to `/au` and `/unspoken`. Each command has one English name; the only extra spellings are the short forms `/au lang` and `/au rel`, the channel names `s`, `e`, `p`, `g`, `i`, and a few spare words for a value (`yes`/`no`, `1`/`0`, `off` for *never*, `chat` for *chatframe*, `full` for *both*; the wiki *Commands* lists them).
 
 | Command | Effect |
 |---|---|
@@ -162,7 +162,7 @@ The addon answers to `/au` and `/unspoken`. Each command has one English name; t
 
 The panel opens with `/au options` (it is also registered among the game's addon options; that registration has not yet been verified in the real client). It contains:
 
-- **Language** of lines and interface, independent of the client language (zones by map number; subzone names still English only, see the wiki *Languages*).
+- **Language** of lines and interface, independent of the client language, with two limits on a client in another language: subzone names are English only, and spells are recognised by their English and Italian names (zones and creature types are read by number; see the wiki *Languages*).
 - **Intensity** (0–100) and **style depth** (Natural, Literary, Elevated).
 - **Pause between lines** for automatic lines (45 seconds by default).
 - **Chat**: the mode and the default channel.
@@ -171,7 +171,7 @@ The panel opens with `/au options` (it is also registered among the game's addon
 - **Emote wheel**: its key (the middle mouse button after a second click), the number of slices (4-12), the emote names, the cancel zone, the hold delay, the sounds, the presets (shown, new, deleted) and the emote of each slice, stepped through the game's list or typed.
 - **Info**: who made the addon, the NEBULA community with its logo, the licence, the fan-made notice and one read-only box with the only link the addon carries, Ko-fi: click it and press Ctrl+C. Also `/au about`.
 - The "speak" button, the name from Total RP 3, how the character is named (*Character's name*: first name, last name or both) and, with a separate consent, reading other players' public profiles (*Read others' Total RP 3*), the character's personality (`/au soul`), the immediate pause, the wizard.
-- Some choices are made **by command only**: the relationship axes and people (`/au relationships`), attraction and automatic registration of players (`/au relationships attraction|auto`), the automatic NPC dialogue offer (`/au talk offer`) and the maximum number of active stories (`/au stories max`).
+- Some choices are made **by command only**: the relationship axes and people (`/au relationships`; attraction and the automatic registration of players also have a switch in the *Options* of its window), the automatic NPC dialogue offer (`/au talk offer`) and the maximum number of active stories (`/au stories max`).
 
 ## Privacy and chat
 

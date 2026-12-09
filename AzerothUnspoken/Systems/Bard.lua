@@ -15,7 +15,8 @@ NS.Bard = Bard
 
 Bard.GENRES = { verse = true, song = true, tale = true }   -- the Bard's forms (Engine.GENRES: the rest stay where they were)
 Bard.CHANNELS = NS.Config.BARD_CHANNELS                   -- SAY, EMOTE
-Bard.GAP = 4            -- seconds at least between two messages of a share (more when chat.floodSeconds asks for more)
+Bard.GAP = 4            -- seconds at least between two messages of a share (more when the Gateway's limits ask for more, see Gap)
+Bard.MAX_MESSAGES = 30  -- #473: a piece with more messages than this (the emote included) is not shared: it would take minutes of chat
 Bard.MAX_IDLE = 120     -- a share waiting this long for a click stops
 Bard.TICK = 0.25        -- how often a running share looks at the clock
 Bard.listeners = {}
@@ -140,15 +141,19 @@ end
 ---@param text? string
 ---@param genre? string
 ---@return boolean ok
----@return string? why off | private | combat | ooc | busy | proposal | short
+---@return string? why off | private | paused | combat | ooc | busy | proposal | short | long
 function Bard:CanShare(text, genre)
 	if not Cfg().share then return false, "off" end
 	if not NS.db.modules.publicChat then return false, "private" end
+	if NS.paused then return false, "paused" end
 	if NS.Gateway:InCombat() then return false, "combat" end
 	if NS.Gateway:HeldOOC() then return false, "ooc" end
 	if self.share then return false, "busy" end
 	if NS.Gateway:GetPending() then return false, "proposal" end
-	if not Bard.Parts(text, genre) then return false, "short" end
+	local emote, verses = Bard.Parts(text, genre)
+	if not emote then return false, "short" end
+	-- #473: a very long piece is not sent line by line into public chat
+	if #verses + 1 > Bard.MAX_MESSAGES then return false, "long" end
 	return true
 end
 
@@ -176,14 +181,21 @@ function Bard:IsSharing(text)
 	return self.share ~= nil and (text == nil or self.share.text == text)
 end
 
----The pause before the next message: Bard.GAP, or the Gateway's own floodSeconds when larger.
+---The pause before the next message (#473): Bard.GAP, the Gateway's own floodSeconds, or an even step through the minute
+---(60 divided by the messages a minute the Gateway allows, less one that is left to the player's own lines), whichever
+---is largest. A share then runs at a pace the Gateway always lets through, instead of six verses in 20 s, then 40 s of
+---silence in the middle of the song and the player's own proposals refused for "flood".
 ---@return number seconds
 function Bard:Gap()
-	return math.max(Bard.GAP, NS.db.chat.floodSeconds or 0)
+	local chat = NS.db.chat
+	local cap = chat.maxPerMinute or 0
+	local step = 0
+	if cap > 0 then step = 60 / math.max(1, cap > 2 and cap - 1 or cap) end
+	return math.max(Bard.GAP, chat.floodSeconds or 0, step)
 end
 
 ---Ends the running share, with a word in chat when it stops before the end.
----@param why? string done | stop | combat | idle | ooc | failed
+---@param why? string done | stop | combat | idle | ooc | failed | paused | off
 function Bard:Stop(why)
 	if not self.share then return end
 	self.share = nil
@@ -252,13 +264,16 @@ function Bard:Next()
 	return SendNext(self)
 end
 
----The clock of a running share: in combat or out of character it stops; when the pause is over, a message the client
----lets go without a click goes; a share waiting too long for a click stops.
+---The clock of a running share: when the addon, public chat or sharing is switched off, or the narrator is paused (#341),
+---in combat or out of character it stops; when the pause is over, a message the client lets go without a click goes; a
+---share waiting too long for a click stops.
 ---@param now? number
 function Bard:Tick(now)
 	local s = self.share
 	if not s then return end
 	now = now or GetTime()
+	if NS.paused then return self:Stop("paused") end
+	if not NS.db.enabled or not NS.db.modules.publicChat or not Cfg().share then return self:Stop("off") end
 	if NS.Gateway:InCombat() then return self:Stop("combat") end
 	if NS.Gateway:HeldOOC() then return self:Stop("ooc") end
 	if self:NeedsClick() then
@@ -302,7 +317,7 @@ end
 
 ---Says why a share did not start or move on.
 ---@param why? string
-local EXPLAINED = { off = true, private = true, combat = true, ooc = true, busy = true, proposal = true, short = true,
+local EXPLAINED = { off = true, private = true, paused = true, long = true, combat = true, ooc = true, busy = true, proposal = true, short = true,
 	needs_click = true, bad_channel = true, none = true, wait = true, flood = true, lockdown = true, needs_action = true }
 function Bard:Explain(why)
 	if not why then return end

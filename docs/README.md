@@ -41,7 +41,8 @@ The documentation describes only what exists on `main` or is planned in [ROADMAP
 | [specs/ui-style.md](specs/ui-style.md) · [specs/ui-style.it.md](specs/ui-style.it.md) | the interface style (the NEBULA look of the sister addon FDCP, [ADR 0058](adr/0058-nebula-ecosystem-look-and-credits.md)): only the differences from FDCP's spec, the window list and the status of the steps UI-1 to UI-8; tracking issue [#284](https://github.com/Finland6738/azeroth-unspoken/issues/284) |
 | [review/REVIEW-2026-12-06.md](review/REVIEW-2026-12-06.md) (in Italian) | the code and documentation review of 2026-12-06 (step Q1, commit `b804d8f`): 77 bugs, 17 improvements, 20 UI/UX/accessibility findings, 17 new ideas; each finding is a GitHub issue with the label `review-2026-12-06` |
 | [REFERENCES.md](REFERENCES.md) | technical sources for WoW Forever and the API dump |
-| [../ROADMAP.md](../ROADMAP.md) | milestones, steps, progress status, notes between one step and the next |
+| [../ROADMAP.md](../ROADMAP.md) | the plan to 1.0 (milestones, steps, releases), the decisions in force and the working rules |
+| [roadmap-history.md](roadmap-history.md) | the log of the steps already done, moved out of the roadmap (S1-S12, UI-ECO, the emote wheel, the active romance, LANG, the content waves) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) | working rules, tests, Lua and EmmyLua style, git |
 
 ## Product specification

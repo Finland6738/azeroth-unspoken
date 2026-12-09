@@ -12,7 +12,7 @@ Some lines are private whatever their voice, in every mode (also in automatic mo
 
 ### Sharing a Bard piece
 
-A share is not a proposal and never comes by itself, in any mode (also in automatic mode): it starts only from your click on **Share** (or the songbook's Share row, or `/au bard sing`). It works even in the private mode, because you asked for it; it is refused while the module **Public chat** is off, in combat, while Total RP 3 says you are out of character, while a proposal waits, and while another share runs. The first message is an emote on `/emote` (*sings an old song:*), then one verse per message on the channel you chose (`/say` or `/emote`). Every message goes through the gateway's own send: one line, at most 255 bytes, never within the pause between two sends (`floodSeconds`, at least 4 seconds for a share), never past the messages per minute (the share waits), never while the game holds chat. On `/say` in the open world each verse needs a click (**Next verse**); on `/emote`, and on `/say` inside an instance, the share goes on by itself. **Stop** ends it.
+A share is not a proposal and never comes by itself, in any mode (also in automatic mode): it starts only from your click on **Share** (or the songbook's Share row, or `/au bard sing`). It works even in the private mode, because you asked for it; it is refused while the module **Public chat** is off, while the narrator is paused, in combat, while Total RP 3 says you are out of character, while a proposal waits, and while another share runs. The first message is an emote on `/emote` (*sings an old song:*), then one verse per message on the channel you chose (`/say` or `/emote`). Every message goes through the gateway's own send: one line, at most 255 bytes, never within the pause between two sends (`floodSeconds`; a share goes at an even pace through the minute, at least 4 seconds apart), never past the messages per minute (the share waits), never while the narrator is paused, never while the game holds chat. On `/say` in the open world each verse needs a click (**Next verse**); on `/emote`, and on `/say` inside an instance, the share goes on by itself. **Stop** ends it.
 
 A chat message is always **one line**. If a line written with a line break ever becomes a proposal, the break is shown and sent as " / ", and the proposal box shows exactly that.
 
@@ -113,7 +113,7 @@ The default channel is **automatic**: your character's words go to `/say` and th
 | guild | `guild` | `g` |
 | instance | `instance` | `i` |
 
-Command: `/au channel <value>`. Panel: **Default channel**. If the channel is not available (no party, no guild...), the addon tells you and nothing is sent.
+Command: `/au channel <value>`. Panel: **Default channel**. If the chosen default is not available when a line is born (no party, no guild...), that line is proposed on the **automatic** channel instead, so it can still be sent. If you cycle a proposal to a channel that is not available, or the group goes away while it waits, the addon tells you and nothing is sent.
 
 When a spoken line is sent as an emote, it is written as *says, "..."* so it still reads naturally.
 
@@ -133,7 +133,7 @@ turns it off. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3#
 
 ## In combat
 
-A chat proposal never comes up during a fight: the bar and its keys would ask for your attention when you need it most. A proposal made by a spontaneous event in combat waits for the end of the fight, and one that was already waiting when the fight began leaves the screen and comes back after it, with its time counting from then and any text you had typed in the editor. The editor itself never opens in combat: in preview mode the speak key shows the line in your chat window instead, and a second press sends it as it is. With nothing waiting, the speak key makes no new line in combat; `/au battlecry` asks for one. A line you ask for with a command is never held.
+A chat proposal never comes up during a fight: the bar and its keys would ask for your attention when you need it most. A proposal made by a spontaneous event in combat waits for the end of the fight, and one that was already waiting when the fight began leaves the screen and comes back after it, with its time counting from then and any text you had typed in the editor. If it cannot come back (another proposal is waiting by then, the mode went private, you are out of character, or it was held too long), **the text you wrote is said in your chat frame**, never dropped in silence. The editor itself never opens in combat: in preview mode the speak key shows the line in your chat window instead, and a second press sends it as it is. With nothing waiting, the speak key makes no new line in combat; `/au battlecry` asks for one. A line you ask for with a command is never held.
 
 With the **In combat** setting on **Show**, a line that automatic mode sends by itself (an emote, `/say` in an instance) still goes out in combat; any other proposal waits. See [[The Narrator and the Four Voices|The-Narrator#in-combat]].
 
@@ -150,7 +150,7 @@ To keep chat pleasant for everyone, these limits always apply:
 | Minimum time between two sends | 4 seconds |
 | Sends per minute, any channel | 6 |
 | Automatic sends per minute | 2 |
-| Longest message | 255 bytes (longer lines are cut with "...") |
+| Longest message | 255 bytes (longer lines are cut with "..."); with **To chat** the channel's prefix (`/s `) counts too, so the line in the chat box is also 255 bytes at most |
 
 If you try to send too fast, you see *"too fast: wait a few seconds before sending again."* Nothing is sent while the game's chat lockdown is active, and empty messages are never sent.
 

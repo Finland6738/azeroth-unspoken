@@ -4,9 +4,69 @@ All notable changes to this project are recorded here.
 
 The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project intends to follow [semantic versioning](https://semver.org/) from version 1.0 onwards. Until then, 0.x versions may change in ways that are not backward compatible. The v2 data schema of the phrase packs (step S3) is now stable and described in [PACK_FORMAT.md](AzerothUnspoken/PACK_FORMAT.md), but it may still change before 1.0: any changes will be announced here.
 
-Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.2`, all development previews.
+Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.4`, all development previews.
 
 ## [Unreleased]
+
+### Fixed: narrator, Bard and documents (step FX-5, for 0.4.0)
+
+Findings of the review of 2026-12-06 (#524) and the owner's report of 2026-12-08, step FX-5 of the
+[plan to 1.0](ROADMAP.md). Nothing of it has been tried in the game client: the checks are in
+[`docs/G1_checklist.md`](docs/G1_checklist.md), section FX5.
+
+For players:
+
+- **Fixed (#536):** the narrator's **pause freezes** instead of throwing away. The line on screen stays, its time and the
+  verses of a song stop, a waiting proposal stops counting down, the lines held behind it wait, and **nothing is sent to
+  chat** while paused. **Resume continues the same line** with the time it had left. After a pause of more than ten
+  minutes Resume clears the frozen line instead ([ADR 0065](docs/adr/0065-pause-freezes-the-narrator-and-resume-continues-the-same-line.md)).
+  The pause button shows Resume while paused, and its tooltip says so. Same for the Bard's box.
+- **Fixed (#341):** a Bard share in chat **stops at once** when you pause the narrator or switch off the addon, public chat
+  or sharing, with a word in chat; before, the verses kept going and the Stop button disappeared with the box.
+- **Fixed (#473):** the Bard sends at an even pace through the minute (with the default limits one verse every 12 s)
+  instead of six verses in 20 s and 40 s of silence; a line of your own still fits in the minute. A piece of more than 30
+  messages is not shared line by line.
+- **Fixed (#336):** with *Animations* off, or a very large text size, a long text opens at its beginning instead of
+  scrolled to the end.
+- **Fixed (#337):** a flirt answer cut by its button shows its whole text in the tooltip, before the explanation.
+- **Fixed (#478):** a default channel that is not there (guild without a guild, party outside a group) no longer makes
+  every proposal fail: the line is proposed on the automatic channel.
+- **Fixed (#430):** the text you wrote in a proposal that was held back at the start of a fight and cannot come back
+  (another proposal waits, the mode went private, held too long) is said in the chat frame, never dropped in silence.
+- **Fixed (#434):** **To chat** cuts the line to the channel's limit minus its prefix, so the line in the chat box is at
+  most 255 bytes.
+- **Fixed (#399):** the numbers and versions in the documents match the code: the READMEs' intentions, variants and voices
+  (40,073 intentions, 95,568 variants per language), the latest release in this file (0.3.4), key bindings (16) and
+  answers (5), the nine sections of the settings panel, the media size, the languages page, the consents (5), what the
+  privacy page lists as saved (window positions, the first meeting), the short forms of commands, the journal's delete
+  dialog, the wiki footer, ARCHITECTURE's versions of the saved data, ADR 0030 (30 s) and the 18+ locks of the romance
+  spec and ADR 0061.
+
+For authors and developers:
+
+- **Added (#536):** `Director.PAUSE_STALE` (600), `Director.pausedAt`, `Gateway:SyncWait`, `Gateway.hovered`,
+  `Narrator:NotePause`, `Gateway:SayKept`, `Gateway:DiscardKeeping`; `Gateway:Send` refuses `paused`; `Narrator:Clear` is no
+  longer called by `Director:SetPaused`.
+- **Added (#341, #473):** `Bard.MAX_MESSAGES` (30), the refusals `paused` and `long` of `Bard:CanShare`, `Bard:Gap` as the
+  largest of 4 s, `chat.floodSeconds` and 60 / (`chat.maxPerMinute` - 1); `Bard:Tick` stops for pause, the addon, public
+  chat and sharing off.
+- **Changed (#478, #434, #430):** `Gateway:ResolveChannel` falls back to automatic; `CopyToChat` and `ReleaseCombat` as above.
+- **Added (#397):** `Tests/run_fast.py` (the code and the documents, no content counts and no benchmarks), the CI job
+  `Fast checks`, and the documentation checks in front of `Wiki sync`: a broken link does not go online. The owner decides
+  when `Fast checks` becomes a required check. `Tests/harness.py` now holds the shared loader and the list of Lua tests.
+- **Added (#484):** `Tests/check_consistency.py` (versions, the numbers the READMEs quote, SavedVariables of releases),
+  `Tests/fixtures/saved-0.2.1.lua`, `saved-0.3.0.lua` and `saved-0.3.4.lua` made by those releases themselves
+  (`Tests/make_saved_fixture.py`), `Tests/TestClientLocale.lua` and a mock client whose language a test can set
+  (`CLIENT_LOCALE`).
+- **Changed (#486):** the log of the steps already done moved out of `ROADMAP.md` into
+  [`docs/roadmap-history.md`](docs/roadmap-history.md); the roadmap keeps the plan, the decisions and the rules.
+- **Saved data:** no change. The pause is a session value and nothing about it is saved; `Config.SCHEMA_VERSION` stays 7
+  and no module version moves (ADR 0006).
+- **Tests:** pause in the middle of a line, of a song and of a proposal, with nothing reaching the Gateway, in
+  `TestNarrator` and `TestChatGateway`; the Bard in `TestBard`; `TestLiterary`, `TestRomanceFrame`; the new files above.
+- **Docs:** ADR 0065; wiki *The Narrator*, *Literary Forms*, *Chat Gateway*, *Commands*, *Settings*, *Privacy and Data*,
+  *Troubleshooting*, *Installation and Updating*, *Languages*, *NPC Dialogues*, *Relationships*, *FAQ*, *Glossary*; READMEs,
+  CONTRIBUTING (the fast suite, the checks), ARCHITECTURE.
 
 ### Fixed: commands, saved data and the zip (step FX-4, for 0.4.0)
 

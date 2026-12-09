@@ -4,7 +4,7 @@ Azeroth Unspoken speaks **English** and **Italian**. Every line exists in both l
 
 ## How it works
 
-- The addon's language is **your choice**, independent of the language of your game client (for the names of places, see below). You can play an English client with Italian lines, or the other way round.
+- The addon's language is **your choice**, independent of the language of your game client, with the limits below: zones and creature types are read by number on any client, but subzones and spells are recognised by name. You can play an English client with Italian lines, or the other way round.
 - The language covers both the narrator's lines and the addon's own texts (windows, buttons, messages).
 - **The addon starts in English**, for both the interface and the lines. English is the base language of the addon and Italian is the secondary one. Choose Italian on the first page of the [[setup wizard|First-Run-Wizard]], or type `/au language it`.
 - **If you already chose Italian**, an update keeps it: the saved choice is never changed.
