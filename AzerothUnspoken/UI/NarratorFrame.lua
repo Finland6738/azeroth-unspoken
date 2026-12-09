@@ -519,11 +519,15 @@ local function TextHeights()
 	return full, shown
 end
 
----#126: the box follows the line just revealed, unless the player scrolled.
+---#126: the box follows the line just revealed, unless the player scrolled. #336: only while a reveal runs (or has run, its
+---verses are kept); a text shown whole (animations off, a proposal, a line asked for during a pause) opens at its
+---beginning, not scrolled to the end.
 ---@param shown number height of the text on screen
 function Narrator:FollowText(shown)
 	if not frame or self.userScrolled then return end
-	local offset = math.max(0, math.min(self.scrollMax or 0, shown - (self.viewHeight or shown)))
+	local v = self.verses
+	local revealing = v ~= nil and v.rec == self.current
+	local offset = revealing and math.max(0, math.min(self.scrollMax or 0, shown - (self.viewHeight or shown))) or 0
 	if offset ~= self.scrollOffset then
 		self.scrollOffset = offset
 		frame.scroll:SetVerticalScroll(offset)
@@ -727,6 +731,13 @@ function Narrator:UpdateVerses()
 	self:FollowText(frame.text:GetStringHeight())
 end
 
+---#536: the pause is over and the frozen line goes on: the lines held behind it did not age while it lasted.
+---@param seconds number how long the pause was
+function Narrator:NotePause(seconds)
+	if type(seconds) ~= "number" or seconds <= 0 then return end
+	for _, h in ipairs(self.held) do h.at = h.at + seconds end
+end
+
 function Narrator:Clear()
 	self.current = nil
 	self.verses = nil
@@ -780,7 +791,9 @@ local function Reveal(rec, seconds)
 	-- #126: a text with line breaks appears one line at a time, unless motion is reduced (then all at once, with the
 	-- same reading time); the box starts at the top
 	Narrator.verses = nil
-	if not rec.proposal and Motion.On() then
+	-- #536: a line that comes in during a pause (one the player asked for) shows whole: its verses would wait for the time
+	-- that is frozen
+	if not rec.proposal and Motion.On() and not NS.paused then
 		local lines, at = Narrator:RevealTimes(rec.display)
 		if lines then Narrator.verses = { rec = rec, lines = lines, at = at, shown = 0 } end
 	end
@@ -1143,7 +1156,7 @@ local function Build()
 	end
 	frame.closeBtn = Icon("x", function() return NS:L("tip_close") end, function() Narrator:Dismiss() end, 0)
 	frame.historyBtn = Icon("H", function() return NS:L("tip_history") end, function() Narrator:ToggleHistory() end, 1)
-	frame.pauseBtn = Icon("II", function() return NS:L("tip_pause") end, function() NS.Director:TogglePause() end, 2)
+	frame.pauseBtn = Icon("II", function() return NS:L(NS.paused and "tip_resume" or "tip_pause") end, function() NS.Director:TogglePause() end, 2)
 
 	-- #182: the text starts under the header, whatever its height. #126: inside a scroll box, as tall as the text up to
 	-- MAX_LINES lines (Layout); it takes the mouse wheel only when the text does not fit, never a click
@@ -1254,11 +1267,18 @@ local function Build()
 	W.Tooltip(sb.stopBtn, function() return NS:L("tip_share_stop") end)
 
 	frame:SetScript("OnUpdate", function(self, dt)
+		local hovered = NS.Compat:IsMouseOver(self)
+		-- #177: the mouse over the box stops the proposal's waiting time too, not only the time line (#536: so does a pause)
+		NS.Gateway:SetHovered(hovered)
+		-- #536: a pause freezes the line, its time and its verses, and the waiting proposal: nothing moves, nothing expires,
+		-- and no held line comes in. Resume goes on from the same moment.
+		if NS.paused then
+			if Narrator.proposal and NS.Gateway:GetPending() then Narrator:UpdateLabel() end
+			Narrator:UpdateTimeLine()
+			return
+		end
 		Narrator.elapsed = (Narrator.elapsed or 0) + dt
 		local remaining = Narrator.remaining or 0
-		local hovered = NS.Compat:IsMouseOver(self)
-		-- #177: the mouse over the box stops the proposal's waiting time too, not only the time line
-		NS.Gateway:SetHovered(hovered)
 		-- una proposta in attesa, un editor aperto o il mouse sul riquadro fermano il tempo
 		local waiting = Narrator.proposal and NS.Gateway:GetPending()
 		if waiting then Narrator:UpdateLabel() end   -- the countdown

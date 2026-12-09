@@ -381,8 +381,10 @@ AzerothUnspoken_Romance18/
 1. **Caricamento**: all'accesso e quando cambiano il blocco o il tono, se il blocco è acceso e il tono è 3,
    `Romance:LoadPack()` chiama `Compat` (`C_AddOns.LoadAddOn` o `LoadAddOn`) per la cartella di `pack18.addon`. Nessun
    altro lo carica.
-2. **Silenzio**: `NS:RegisterPack` e `NS:RegisterDialogues` tengono il segno `romance18` su tutto ciò che il pacchetto
-   registra; il motore scarta una regola o una risposta `romance18` finché il blocco è spento, in qualunque stato.
+2. **Silenzio**: un pacchetto 18+ si registra solo con `Romance:Register18`, che esegue una parte del pacchetto finché il
+   blocco è acceso e, quando si spegne, elimina le regole del pacchetto con i loro testi e le sue risposte
+   (`Engine:DropPack`, `Romance:DropFlirts`); con il blocco spento nulla del pacchetto è nel motore, in qualunque stato.
+   (Il motore stesso non guarda un segno `romance18` su una regola.)
 3. **Contenuto**: un pacchetto `romance18` può contenere solo il livello 3 (ogni regola `romanceTier = 3`, ogni risposta
    `tier = 3`), e solo un pacchetto `romance18` può contenere il livello 3.
 

@@ -36,7 +36,7 @@ Click it to open the dialogue. If you ignore it, it goes away by itself after ab
 - **Esc** does not close it, on purpose: Esc also closes the game's own NPC windows (gossip, vendor, quests), and the dialogue must never take part in that. Use **Close**, the **x** in its header, the key or `/au talk close`.
 - Its **text size** and **opacity** are in the Narrator section of the [[settings panel|Settings]] (**NPC dialogue text size**, **NPC dialogue opacity**), and its size follows **Window scale** in General. The line always sits under the NPC's name, and the answers under the line, so nothing overlaps at large sizes.
 
-The dialogue closes by itself if combat starts, you die, you change zone, you turn to another NPC, or you do not answer for two minutes.
+The dialogue closes by itself if combat starts, you die, you change zone, you open the window of another NPC (a vendor, a trainer, a quest giver), or you do not answer for two minutes. Only selecting another NPC does not close a dialogue that is open; it does withdraw an offer you had not accepted yet.
 
 **Romantic answers.** With the **Attraction axis** on (see [[Relationships|Relationships#romance]]), one or two extra answers may come after the usual ones, numbered 4 and 5, with an NPC of the opposite sex you know well enough: a heart before the words, a coral (Nebula) or brick red (Aurora) border and text, and a tooltip that says the NPC may welcome it, stay cold or refuse. They are always extra: the usual answers stay, and nobody is ever made to flirt. After the NPC's reply they leave the conversation. An answer that starts a moment (*Ask for a word alone*) closes the dialogue and opens the romance window. The NPC's reply fits their temperament (cheerful, gruff, stoic...) or their trade (innkeeper, guard, merchant, trainer, quest giver). With a humanoid NPC of your own sex the answer appears too, and the NPC always declines it, kindly and clearly (see [[Relationships|Relationships#active-romance]]). Children never get a romantic answer, and neither does an NPC whose role you set by hand with `/au talk role` (the role must come from the game).
 
@@ -104,7 +104,7 @@ Nothing else changes, in the game or in the addon. If the Memory or Relationship
 
 ![Illustrative mockup: an NPC dialogue with its answers](../design/mockups/png/dialogue-line.png)
 
-*Illustrative mockup, not an in-game screenshot: a line and its answers, chosen with a click or the keys 1 to 3.*
+*Illustrative mockup, not an in-game screenshot: a line and its answers, chosen with a click or the keys 1 to 5.*
 
 ![Illustrative mockup: the last line of an NPC dialogue](../design/mockups/png/dialogue-last.png)
 

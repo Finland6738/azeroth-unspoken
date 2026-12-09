@@ -63,7 +63,8 @@ end
 WOW_PROJECT_MAINLINE, WOW_PROJECT_CLASSIC, WOW_PROJECT_CAMELOT = 1, 2, 14
 WOW_PROJECT_ID = WOW_PROJECT_CAMELOT
 function GetBuildInfo() return "1.60.1", "70658", "Oct 1 2026", 16001 end
-function GetLocale() return "enUS" end
+-- the client's language (#484, M-14): English unless a test sets CLIENT_LOCALE before the addon loads (load_addon(client_locale=...))
+function GetLocale() return CLIENT_LOCALE or "enUS" end
 
 -- valori segreti: MakeSecret() crea un valore che l'addon non deve leggere
 SECRET_SET = setmetatable({}, { __mode = "k" })

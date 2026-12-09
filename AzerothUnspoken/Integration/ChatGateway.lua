@@ -279,6 +279,9 @@ end
 ---@return string channel
 function Gateway:ResolveChannel(rec)
 	local c = NS.db.chat.channel
+	-- #478: a default channel that is not there now (guild without a guild, party outside a group) is automatic for this
+	-- line, instead of a proposal born on a channel that is bound to fail
+	if c ~= "auto" and not self:ChannelAvailable(c) then c = "auto" end
 	if c == "auto" then return rec.form == "emote" and "EMOTE" or "SAY" end
 	return c
 end
@@ -442,6 +445,8 @@ function Gateway:Send(text, channel, opts)
 	-- #117: never a line break in a chat message, whoever calls Send
 	text = OneLine(Trim(text or ""))
 	if text == "" then return false, "empty" end
+	-- #536: nothing goes to chat while the narrator is paused, whoever calls Send (a frozen proposal, a Bard share)
+	if NS.paused then return false, "paused" end
 	-- #152, #163: a proposal that carries a private line is refused here too, whoever calls Send
 	if opts.proposal and self:PrivateReason(opts.proposal) then return false, "private_only" end
 	-- #191: an in-character line never leaves while Total RP 3 says the player is out of character
@@ -511,6 +516,7 @@ function Gateway:OnBlocked(env)
 		if a.proposal and not self.pending then
 			a.proposal.time, a.proposal.pausedAt = GetTime(), nil
 			self.pending = a.proposal
+			self:SyncWait()
 			if NS.Narrator and NS.Narrator.NoteBlocked then NS.Narrator:NoteBlocked(a.channel, a.proposal) end
 			self:Changed()
 		end
@@ -550,18 +556,29 @@ function Gateway:SetEditing(on)
 	end
 end
 
----#177: while the mouse is over the narrator the waiting time stops, and it resumes where it was. The narrator calls
----this every frame, so a proposal that arrives under the mouse is paused too.
----@param on boolean
-function Gateway:SetHovered(on)
+Gateway.hovered = false
+
+---The waiting time of the proposal stops while the mouse is over the narrator (#177) and while the narrator is paused
+---(#536), and resumes where it was. Called whenever either changes, and every frame by the narrator, so a proposal that
+---arrives under the mouse or during a pause is stopped too.
+function Gateway:SyncWait()
 	local p = self.pending
 	if not p then return end
-	if on and not p.pausedAt then
+	local stop = self.hovered or NS.paused == true
+	if stop and not p.pausedAt then
 		p.pausedAt = GetTime()
-	elseif not on and p.pausedAt then
+	elseif not stop and p.pausedAt then
 		p.time = p.time + (GetTime() - p.pausedAt)
 		p.pausedAt = nil
 	end
+end
+
+---#177: while the mouse is over the narrator the waiting time stops, and it resumes where it was. The narrator calls
+---this every frame.
+---@param on boolean
+function Gateway:SetHovered(on)
+	self.hovered = on and true or false
+	self:SyncWait()
 end
 
 ---Seconds the proposal still waits: nil when it waits until the player closes it (chat.pendingSeconds = 0). It can go
@@ -591,6 +608,22 @@ function Gateway:Discard()
 	if not self.pending then return end
 	self.pending = nil
 	self:Changed()
+end
+
+---#430: says in local chat the hand-written text of a proposal that goes away without being sent, so it is never lost
+---silently. Nothing for a proposal the player did not edit.
+---@param p? AUProposal
+function Gateway:SayKept(p)
+	if type(p) == "table" and type(p.edited) == "string" and p.edited ~= "" then
+		NS:Print(NS:L("gw_text_dropped", p.edited))
+	end
+end
+
+---Discard, saying the hand-written text of the proposal (#430).
+function Gateway:DiscardKeeping()
+	local p = self.pending
+	self:Discard()
+	self:SayKept(p)
 end
 
 -- testo modificato dal giocatore
@@ -663,7 +696,9 @@ function Gateway:CopyToChat()
 		self:Report("no_chat_box")
 		return false, "no_chat_box"
 	end
-	local ok, why = Compat:OpenChatWith(Clip(text, NS.Config.CHAT_LIMITS[p.channel]), p.channel)
+	-- #434: the box gets "/s " before the text, and the whole line must stay within the channel's limit
+	local room = (NS.Config.CHAT_LIMITS[p.channel] or 255) - #(Compat.CHAT_PREFIX[p.channel] or "")
+	local ok, why = Compat:OpenChatWith(Clip(text, room), p.channel)
 	if not ok then
 		why = why or "copy_failed"
 		self:Report(why)
@@ -762,7 +797,9 @@ function Gateway:CombatRoute(rec, ctx, opts)
 			and self:CanSendWithoutAction(channel) then
 			return nil
 		end
-		-- one proposal at a time, as outside a fight: the newer one takes the place of the older
+		-- one proposal at a time, as outside a fight: the newer one takes the place of the older (#430: the older one's
+		-- hand-written text is said)
+		if held.public and held.public.proposal then self:SayKept(held.public.proposal) end
 		held.public = { rec = rec, ctx = ctx, opts = opts, at = GetTime() }
 		return "held"
 	end
@@ -796,9 +833,15 @@ end
 ---pacing moment, so no spontaneous line pushes them off the box at once.
 ---@return integer released
 function Gateway:ReleaseCombat()
+	-- #536: under a pause the lines stay held; Resume releases them (Director:SetPaused)
+	if NS.db and NS.db.enabled and NS.paused then return 0 end
 	local held = self.combatHeld
 	self.combatHeld = { lines = {} }
-	if not NS.db or not NS.db.enabled or NS.paused then return 0 end
+	if not NS.db or not NS.db.enabled then
+		-- #430: hand-written text is never lost silently
+		if held.public and held.public.proposal then self:SayKept(held.public.proposal) end
+		return 0
+	end
 	local now, n = GetTime(), 0
 	local pub = held.public
 	if pub and now - pub.at <= self.HOLD_MAX_AGE then
@@ -807,13 +850,20 @@ function Gateway:ReleaseCombat()
 			if not self.pending and self:EffectiveMode() ~= "PRIVATE" and not self:PrivateReason(p) and not self:HeldOOC() then
 				p.time, p.pausedAt = now, nil
 				self.pending = p
+				self:SyncWait()
 				self:Changed()
 				if NS.Narrator then NS.Narrator:ShowProposal(p) end
 				n = n + 1
+			else
+				-- #430: it cannot come back (another proposal waits, the mode is private, out of character): its
+				-- hand-written text is said, not dropped in silence
+				self:SayKept(p)
 			end
 		elseif self:Deliver(pub.rec, pub.ctx, pub.opts) then
 			n = n + 1
 		end
+	elseif pub and pub.proposal then
+		self:SayKept(pub.proposal)   -- #430: held too long to come back
 	end
 	for _, h in ipairs(held.lines) do
 		if now - h.at <= self.HOLD_MAX_AGE then
@@ -907,6 +957,7 @@ function Gateway:Deliver(rec, ctx, opts)
 	self.pending.display = self:DisplayFor(self.pending)
 	rec.display = self.pending.display
 	rec.proposal = self.pending
+	self:SyncWait()   -- #536: a proposal born under a pause waits frozen
 	self:Changed()
 	if NS.Narrator then NS.Narrator:Present(rec) else NS:Print(rec.display) end
 	return true

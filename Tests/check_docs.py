@@ -263,10 +263,10 @@ def markdown_files(*parts, skip=()):
     return sorted(out)
 
 
-# #162 (Q8): where the commands quoted in the docs are checked. CHANGELOG.md, ROADMAP.md and the design reviews are logs
-# of the past and keep the old names on purpose.
+# #162 (Q8): where the commands quoted in the docs are checked. CHANGELOG.md, ROADMAP.md, docs/roadmap-history.md and the
+# design reviews are logs of the past and keep the old names on purpose.
 COMMAND_DOCS = ("README.md", "README.it.md", "CONTRIBUTING.md", "AzerothUnspoken/PACK_FORMAT.md", "docs")
-COMMAND_DOCS_SKIP = ("docs/design",)
+COMMAND_DOCS_SKIP = ("docs/design", "docs/roadmap-history.md")
 # a line that says "Italian" may quote an Italian word as the example of what the addon refuses (`/au diario`)
 ITALIAN_EXAMPLE = re.compile(r"italian|italiano|italiana|italiane|did you mean|suggerimento", re.IGNORECASE)
 

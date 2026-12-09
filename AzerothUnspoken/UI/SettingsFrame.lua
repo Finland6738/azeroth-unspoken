@@ -1,5 +1,5 @@
 -- Azeroth Unspoken: pannello delle impostazioni (GDD §12.2)
--- Six sections (#187; Appearance since UI-ECO UI-3) in the client's Settings canvas. UI-6 (UI-ECO): the page is on the
+-- Nine sections (#187; Appearance since UI-ECO UI-3; Emote wheel, Romance) in the client's Settings canvas. UI-6 (UI-ECO): the page is on the
 -- NEBULA look and needs no W.Adopt: a `bg` surface of its own inside the client's frame, every section a W.Section (a quiet
 -- card with its title and rule), every text a Theme font with a token. The rows use the controls of the theme: a W.Switch
 -- for an on/off setting (its state is also written in words), a W.Segmented for a choice of two to four short words, a

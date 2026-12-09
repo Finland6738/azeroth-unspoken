@@ -279,10 +279,26 @@ T.run("canali: disponibilità e scelta predefinita", function()
 	Reset()
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	NS.db.chat.channel = "PARTY"
+	-- #478: a default channel that is not available (no group) does not make every proposal fail: it is automatic
 	Gateway:Propose(Rec("say"), CTX, {})
-	T.eq(Gateway:GetPending().channel, "PARTY", "il canale scelto vale per le nuove proposte")
+	T.eq(Gateway:GetPending().channel, "SAY", "gruppo assente: la proposta nasce sul canale automatico (#478)")
+	Gateway:Discard()
+	Gateway:Propose(Rec("emote", "narrator"), CTX, {})
+	T.eq(Gateway:GetPending().channel, "EMOTE", "e un'emote su /e")
+	Gateway:Discard()
+	NS.db.chat.channel = "GUILD"
+	Gateway:Propose(Rec("say"), CTX, {})
+	T.eq(Gateway:GetPending().channel, "SAY", "gilda assente: lo stesso")
+	Gateway:Discard()
+	NS.db.chat.channel = "PARTY"
+	P.group = true
+	Gateway:Propose(Rec("say"), CTX, {})
+	T.eq(Gateway:GetPending().channel, "PARTY", "con il gruppo il canale scelto vale per le nuove proposte")
+	-- the group goes away after the proposal was born: it does not leave, and the proposal stays
+	P.group = false
+	ADVANCE(10)
 	Press()
-	T.eq(#Public(), 0, "gruppo assente: non parte")
+	T.eq(#Public(), 0, "gruppo scomparso: non parte")
 	T.eq(Gateway.lastRefusal, "channel_unavailable", "motivo")
 	T.ok(Gateway:GetPending() ~= nil, "la proposta resta")
 	P.group = true
@@ -768,7 +784,7 @@ T.run("#14: Compat.OpenChatWith e CopyToChat", function()
 	Gateway:Discard()
 	Gateway:Propose(Rec("say", nil, string.rep("è", 200)), CTX, {})
 	Gateway:CopyToChat()
-	T.ok(#opened[#opened] - #"/s " <= 255, "copia tagliata a 255 byte")
+	T.ok(#opened[#opened] <= 255, "copia tagliata a 255 byte, il prefisso del canale compreso (#434)")
 	-- senza proposta
 	ok, why = Gateway:CopyToChat()
 	T.ok(not ok and why == "empty", "senza proposta")
@@ -1389,13 +1405,14 @@ T.run("#185: the In combat setting: show, chat frame only, hold, silent", functi
 	P.combat = true
 	Gateway:Propose(Line("Sette."), CTX, {})
 	T.ok(f:IsShown() and Narrator.current.display:find("Sette.", 1, true), "explicit: shown at once")
-	-- held lines are dropped when the narrator is paused at the end of the fight
+	-- held lines wait under a pause at the end of the fight, and come on Resume (#536)
 	Narrator:Clear()
 	Gateway:Propose(Line("Otto."), CTX, { auto = true })
 	NS.Director:SetPaused(true)
 	Fight(false)
-	T.ok(not f:IsShown() and Gateway:HeldForCombat() == 0, "paused: nothing comes back")
+	T.ok(not f:IsShown() and Gateway:HeldForCombat() == 1, "paused: nothing comes back, the line stays held (#536)")
 	NS.Director:SetPaused(false)
+	T.ok(f:IsShown() and Gateway:HeldForCombat() == 0, "Resume: the held line comes back after the fight")
 	-- silent: the Narrative Director stays silent in every fight, and the Gateway drops what slips through
 	NS.db.pacing.inCombat = "silent"
 	local v = NS.NarrativeDirector:Gate("battle", { combat = true }, GetTime() + 1000)
@@ -1421,5 +1438,147 @@ T.run("#185: the In combat setting: show, chat frame only, hold, silent", functi
 	Gateway:Propose(Rec("say"), CTX, { auto = true })
 	T.eq(Gateway:GetPending(), nil, "a /say that needs the key waits for the end")
 	T.eq(Gateway:HeldForCombat(), 1, "held")
+	Reset()
+end)
+
+---------------------------------------------------------------------------
+-- FX-5: #430 hand-written text of a held proposal, #434 the prefix of the copy, #536 nothing is sent while paused
+---------------------------------------------------------------------------
+T.run("#430: the hand-written text of a proposal held at the start of a fight is never lost silently", function()
+	Reset()
+	Quiet()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	-- (a) it comes back after the fight when nothing else waits: no word needed
+	Gateway:Propose(Rec("say"), CTX, {})
+	Gateway:SetPendingText("Parole mie.")
+	Fight(true)
+	SENT = {}
+	Fight(false)
+	T.ok(Gateway:GetPending() ~= nil and not T.sentContains("Parole mie."), "it comes back and nothing is said")
+	Gateway:Discard()
+	-- (b) another proposal waits when the fight ends: the held text is said instead of dropped
+	Gateway:Propose(Rec("say"), CTX, {})
+	Gateway:SetPendingText("Parole mie.")
+	Fight(true)
+	Gateway:Propose(Rec("say", nil, "Un'altra."), CTX, {})   -- an explicit request in the fight
+	T.ok(Gateway:GetPending() ~= nil, "another proposal waits")
+	SENT = {}
+	Fight(false)
+	T.ok(T.sentContains("Parole mie."), "the text that could not come back is said in the chat frame")
+	Gateway:Discard()
+	-- (c) a newer held proposal takes the place of the older one: its text is said too
+	Reset()
+	Quiet()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	Gateway:Propose(Rec("say"), CTX, {})
+	Gateway:SetPendingText("Scritto a mano.")
+	Fight(true)
+	SENT = {}
+	Gateway:Propose(Rec("say", nil, "Nuova."), CTX, { auto = true })
+	T.ok(T.sentContains("Scritto a mano."), "replaced in the hold: its text is said")
+	Fight(false)
+	Gateway:Discard()
+	-- (d) the mode went private during the fight: it cannot come back, and says its text
+	Reset()
+	Quiet()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	Gateway:Propose(Rec("say"), CTX, {})
+	Gateway:SetPendingText("Parole private.")
+	Fight(true)
+	NS.db.chat.mode = "PRIVATE"
+	SENT = {}
+	Fight(false)
+	T.ok(T.sentContains("Parole private."), "no longer possible: the text is said")
+	-- (e) held too long
+	Reset()
+	Quiet()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	Gateway:Propose(Rec("say"), CTX, {})
+	Gateway:SetPendingText("Troppo tardi.")
+	Fight(true)
+	SENT = {}
+	P.combat = false
+	ADVANCE(Gateway.HOLD_MAX_AGE + 10)
+	FIRE("PLAYER_REGEN_ENABLED")
+	ADVANCE(1)
+	T.ok(T.sentContains("Troppo tardi."), "held past its age: the text is said")
+	-- a proposal the player did not write says nothing
+	Reset()
+	Quiet()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	Gateway:Propose(Rec("say"), CTX, {})
+	Fight(true)
+	NS.db.chat.mode = "PRIVATE"
+	SENT = {}
+	Fight(false)
+	T.eq(#SENT, 0, "a proposed line nobody edited is just gone, as before")
+	Reset()
+end)
+
+T.run("#434: the copy to the chat box keeps the whole line, the channel prefix included, within the limit", function()
+	local opened = {}
+	local saved = ChatFrame_OpenChat
+	ChatFrame_OpenChat = function(text) table.insert(opened, text) end
+	Reset()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	for _, ch in ipairs({ "SAY", "EMOTE", "YELL", "PARTY", "RAID", "GUILD", "INSTANCE_CHAT" }) do
+		P.group, P.raid, P.guild, P.instance = true, true, true, true
+		Gateway:Propose(Rec("say", nil, string.rep("è", 200)), CTX, {})
+		Gateway.pending.channel = ch
+		Gateway.pending.form = "say"
+		T.ok(Gateway:CopyToChat(), ch .. ": copied")
+		T.ok(#opened[#opened] <= 255, ch .. ": the line is within 255 bytes (" .. #opened[#opened] .. ")")
+		T.ok(opened[#opened]:find("...", 1, true), ch .. ": cut with the dots")
+		-- a valid UTF-8 text: nothing cut in the middle of a letter
+		local body = opened[#opened]:gsub("^/%a+ ", ""):gsub("%.%.%.$", "")
+		T.ok(not body:find("[\128-\191]$") or #body % 2 == 0, ch .. ": no letter cut in half")
+		Gateway:Discard()
+	end
+	-- a short line is not touched
+	Gateway:Propose(Rec("say", nil, "Breve."), CTX, {})
+	Gateway:CopyToChat()
+	T.eq(opened[#opened], "/s Breve.", "a short line is copied as it is")
+	ChatFrame_OpenChat = saved
+	Reset()
+end)
+
+T.run("#536: nothing is sent while paused, whoever asks; a proposal keeps its waiting time frozen", function()
+	Reset()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	Gateway:Propose(Rec("say"), CTX, {})
+	local p = Gateway:GetPending()
+	ADVANCE(10)
+	local left = Gateway:PendingLeft(p)
+	NS.Director:SetPaused(true)
+	-- the Gateway refuses at its door: the proposal, the Bard, anyone
+	local ok, why = Gateway:Send("hello", "EMOTE")
+	T.ok(not ok and why == "paused", "Send refuses while paused (" .. tostring(why) .. ")")
+	Press()
+	T.eq(#Public(), 0, "the speak key sends nothing")
+	T.ok(T.sentContains("pausa"), "and says the narrator is paused")
+	T.eq(Gateway.lastRefusal, "paused", "the refusal is recorded")
+	ADVANCE(300)
+	T.ok(Gateway:GetPending() == p, "the proposal is still waiting")
+	T.ok(math.abs(Gateway:PendingLeft(p) - left) < 0.01, "with the waiting time it had")
+	-- the mouse over the narrator goes on working under the pause and after it
+	Gateway:SetHovered(true)
+	Gateway:SetHovered(false)
+	T.ok(p.pausedAt ~= nil, "a hover that ends does not restart the clock under a pause")
+	NS.Director:SetPaused(false)
+	T.ok(p.pausedAt == nil and math.abs(Gateway:PendingLeft(p) - left) < 0.01, "Resume: the same waiting time")
+	Press()
+	T.eq(#Public(), 1, "after Resume it is sent")
+	-- a combat-held proposal waits for Resume
+	Reset()
+	Quiet()
+	Gateway:SetMode("CONFIRM_TO_SEND")
+	Gateway:Propose(Rec("say"), CTX, {})
+	Fight(true)
+	NS.Director:SetPaused(true)
+	Fight(false)
+	T.eq(Gateway:GetPending(), nil, "the held proposal does not come back under a pause")
+	T.eq(Gateway:HeldForCombat(), 1, "it stays held")
+	NS.Director:SetPaused(false)
+	T.ok(Gateway:GetPending() ~= nil, "Resume brings it back")
 	Reset()
 end)

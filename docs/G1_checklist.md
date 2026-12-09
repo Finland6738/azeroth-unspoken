@@ -1789,6 +1789,47 @@ Costruito e provato solo fuori dal gioco.
 - **FX4.6 · Il pacchetto (#391).** Estrai lo zip di una release di prova in `AddOns`: `LICENSE`, `LICENSE-CONTENT.md` e
   `LICENSING.md` sono in `AzerothUnspoken/` e il gioco carica l'addon come prima.
 
+## FX5: narratore, Bardo e dati (step FX-5: issue #336, #337, #341, #473, #430, #434, #478, #536)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX5.1 · Pausa a metà frase (#536).** Fai comparire una frase del narratore, aspetta un paio di secondi e premi il pulsante
+  di pausa della scatola (poi anche il tasto e `/au pause`). **Atteso:** la frase **resta**, la linea del tempo si ferma, il
+  pulsante diventa il triangolo e l'etichetta dice «in pausa»; passa un minuto: non sparisce. Alla ripresa continua **la stessa
+  frase** con il tempo che le restava, poi sparisce; non ne parte una nuova.
+- **FX5.2 · Pausa con una proposta (#536).** In modalità conferma o anteprima, con una proposta in attesa: pausa, aspetta oltre
+  25 secondi. **Atteso:** la proposta resta e il conto alla rovescia è fermo. Premi il tasto «pronuncia» e il pulsante **Invia**:
+  **nulla va in chat**, una riga dice che il narratore è in pausa. Dopo la ripresa il conto riparte da dove era e **Invia** funziona.
+- **FX5.3 · Pausa durante un canto (#536).** Con un brano a più versi (il Bardo o una poesia) pausa dopo il secondo verso.
+  **Atteso:** nessun verso nuovo e la scatola resta; alla ripresa il verso seguente arriva al suo ritmo.
+- **FX5.4 · Pausa lunga (#536).** Pausa con una frase sullo schermo e aspetta più di **dieci minuti**, poi riprendi.
+  **Atteso:** la frase (e una proposta) è sparita, nulla si è rimesso a parlare; un testo scritto a mano nella proposta compare
+  nella chat locale. **Segnala:** se dieci minuti ti sembrano troppi o pochi.
+- **FX5.5 · Frase chiesta in pausa (#536).** In pausa, premi «pronuncia» senza proposte. **Atteso:** la frase compare intera e
+  resta fino alla ripresa. Nessuna frase spontanea compare in pausa.
+- **FX5.6 · Il Bardo e la pausa (#341).** Condividi un brano di almeno 4 versi in `/e`, poi `/au pause` (e in prove separate:
+  spegni «chat pubblica», spegni «condividi», `/au off`). **Atteso:** la condivisione si ferma **subito** con una riga che dice
+  perché, nessun emote parte dopo, e il pulsante **Ferma** non resta orfano. Dopo la ripresa non ricomincia da sola.
+- **FX5.7 · Il ritmo del Bardo (#473).** Condividi un brano di 6 o più versi in `/e` con i limiti predefiniti. **Atteso:** un
+  messaggio ogni circa 12 secondi, **nessuna** pausa lunga a metà; una tua proposta fatta a metà non dà «troppo in fretta».
+  Un brano di oltre 30 messaggi non si condivide e lo dice.
+- **FX5.8 · Testo lungo con le animazioni spente (#336).** Spegni le animazioni, fai comparire un canto lungo (20 righe) o
+  un paragrafo con il testo a 28. **Atteso:** la scatola mostra **l'inizio** del testo; la rotellina scorre. Con le animazioni
+  accese i versi seguono ancora la riga appena comparsa.
+- **FX5.9 · Risposta di flirt lunga (#337).** Con l'interfaccia in italiano, un dialogo con una risposta romantica lunga.
+  **Atteso:** passando il mouse sul pulsante tagliato il suggerimento mostra **prima il testo intero** della risposta e poi la
+  spiegazione.
+- **FX5.10 · Canale predefinito che non c'è (#478).** Imposta il canale predefinito su gruppo (o gilda) e fuori da ogni gruppo
+  premi «pronuncia». **Atteso:** la proposta nasce su `/s` o `/e` (automatico) e parte; con un gruppo parte sul gruppo.
+- **FX5.11 · «In chat» a 255 byte (#434).** Una proposta con un testo molto lungo (lettere accentate) e il pulsante **In chat**.
+  **Atteso:** la riga nella casella della chat, prefisso `/s ` compreso, non supera 255 byte e termina con «...»; Invio la manda.
+- **FX5.12 · Testo scritto a mano e combattimento (#430).** Scrivi un testo tuo nell'editor di una proposta, entra in
+  combattimento e, durante lo scontro, chiedi un'altra frase (`/au greet`). **Atteso:** a fine scontro il tuo testo compare
+  nella chat locale invece di sparire senza avviso.
+- **FX5.13 · I controlli sotto pausa.** In pausa: **Scarta**, **Modifica** e il canale funzionano; **Invia** e **Condividi**
+  dicono che il narratore è in pausa; la **x** nasconde la scatola e la ripresa non la riporta. Il tasto di pausa e il
+  pulsante dicono la stessa cosa (II / triangolo). **Segnala:** un controllo che non fa ciò che dice la sua icona.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```
@@ -1955,6 +1996,9 @@ C0h su di sé ........... pozione + amico: frase all'amico? ___  cura su di sé 
 C0i voce e battaglia ... la locandiera suona come lei? ___  troppo ripetitiva? ___  frasi di battaglia brevi? ___
 Altro (strano, brutto, fastidioso): ______________________
 BD Bardo ............... colore ok? ___  /e da solo? ___  /s un clic per verso? ___  mai da solo? ___
+FX5 pausa .............. frase ferma? ___  stessa frase alla ripresa? ___  nulla in chat? ___  versi fermi? ___  dopo 10 minuti pulita? ___
+FX5 Bardo .............. pausa ferma la condivisione? ___  ritmo (s) ______  brano troppo lungo rifiutato? ___
+FX5 altro .............. testo lungo dall'inizio? ___  flirt: testo intero nel suggerimento? ___  canale non disponibile: automatico? ___  In chat <= 255? ___  testo a mano detto? ___
 ```
 
 Grazie. Con questi risultati sistemo ciò che il client vero ha smentito, prima di scrivere i prossimi pezzi (schema dati, Narrative Director).

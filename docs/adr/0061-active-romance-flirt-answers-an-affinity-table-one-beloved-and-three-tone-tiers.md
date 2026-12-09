@@ -240,8 +240,8 @@ flirt.
 
 ### 11. What stays private
 
-Nothing of romance goes to the Chat Gateway: romance rules may not use the speaker *character* (the one voice the
-narrator can propose to chat), the narrator never shows a proposal bar for them, and the flirt labels are never sent
+Nothing of romance goes to the Chat Gateway: romance rules may not use the speaker *character* (one of the two voices
+the Chat Gateway can propose to chat; the other is the *narrator*, and the Gateway refuses romance for any voice, #330), the narrator never shows a proposal bar for them, and the flirt labels are never sent
 anywhere. The popup and the dialogue say *addon ambient dialogue*. Nothing changes in the game: the NPC behaves as before.
 
 ### Smaller defaults picked in this ADR

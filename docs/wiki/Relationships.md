@@ -54,7 +54,7 @@ Bonds with NPCs grow **by themselves** from what you actually do together:
 - taking and handing in quests (and keeping or breaking the word you gave: see [Your word](#your-word-promises-and-oaths));
 - buying, selling and repairing at a merchant (they warm the merchant to you, but the visit is one encounter however
   many things you sell);
-- flights, inns, training, the bank.
+- flights, inns and training (a banker adds nothing).
 
 Quests handed in or taken one after another with the same NPC all count. Growth slows down with repetition and has daily limits, so a hundred clicks on a vendor do not make you best friends. If you do not see an NPC for a couple of weeks, familiarity slowly fades, never below a small floor.
 
