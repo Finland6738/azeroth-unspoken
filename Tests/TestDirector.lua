@@ -384,5 +384,11 @@ T.run("FX-7 #401: the resurrection line after re-entering an instance as a ghost
 	P.ghost = false
 	FIRE("PLAYER_UNGHOST"); ADVANCE(3)
 	T.eq(ResultsSince(n, "rez")[1], "spoken", "the line at the return to life")
+	-- a death never followed by a release (no ghost) and then a loading screen: no line (the flag is cleared)
+	FIRE("PLAYER_DEAD"); ADVANCE(1)
+	n = Mark()
+	LOADING_SCREEN("Durotar")
+	ADVANCE(3)
+	T.eq(#ResultsSince(n, "rez"), 0, "no release, no resurrection line at the loading screen")
 	P.zone = "Durotar"
 end)

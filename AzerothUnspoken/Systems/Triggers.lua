@@ -34,6 +34,8 @@ end
 local combatStart, lowHpDone, wasDead, lastZone
 -- FX-7 (#472): a kill in the fight that is going on (the character's or the pet's, or the target dead and ours)
 local killed = false
+-- FX-7 (#401): the character died and released the spirit (a ghost): the only way to run back into an instance
+local released = false
 local sentTargets = {}   -- [castGUID] = nome del bersaglio
 local sentCount = 0
 local MAX_SENT = 16      -- lanci in attesa di esito: i falliti o interrotti non devono accumularsi (issue #9)
@@ -136,14 +138,16 @@ function handlers.WORLD_ENTER(env)
 	local c = env.context
 	local changed = c.zone ~= nil and c.zone ~= lastZone and not (c.isLogin or c.isReload)
 	lastZone = c.zone
-	-- #401: the flag is only turned on here. A ghost that runs into an instance is brought back during the loading
-	-- screen: the world opens on a living character, and the resurrection line is offered now (PLAYER_UNGHOST may
-	-- have come before the screen, or not at all).
+	-- #401: a ghost that runs into an instance is brought back during the loading screen: the world opens on a
+	-- living character, and the resurrection line is offered now (PLAYER_UNGHOST may have come before the screen, or
+	-- not at all). Only after a release as a ghost; otherwise a world entered alive clears the flags, as before.
 	if c.deadOrGhost then
-		wasDead = true
-	elseif wasDead and c.deadOrGhost == false and not (c.isLogin or c.isReload) then
-		wasDead = false
+		wasDead, released = true, true
+	elseif wasDead and released and not (c.isLogin or c.isReload) then
+		wasDead, released = false, false
 		NS.Compat.After(1.5, function() Fire("rez") end)
+	else
+		wasDead, released = false, false
 	end
 	-- dopo una schermata di caricamento la zona nuova va offerta anche se ZONE_CHANGED_NEW_AREA arriva prima o non
 	-- arriva (#47): lastZone evita il doppione quando arriva dopo. All'accesso e dopo una ricarica no.
@@ -244,13 +248,15 @@ function handlers.HEALTH_CHANGED(env)
 end
 
 function handlers.PLAYER_DEATH()
-	wasDead = true
+	wasDead, released = true, false
 	Fire("death")
 end
 
 function handlers.PLAYER_REVIVE(env)
+	-- PLAYER_ALIVE while still dead or a ghost: the spirit was released (#401)
+	if wasDead and env.context.deadOrGhost then released = true end
 	if wasDead and not env.context.deadOrGhost then
-		wasDead = false
+		wasDead, released = false, false
 		NS.Compat.After(1.5, function() Fire("rez") end)
 	end
 end
