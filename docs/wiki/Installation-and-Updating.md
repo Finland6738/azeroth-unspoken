@@ -20,7 +20,7 @@ To try the newest lines before the next release, download the repository itself 
 
 ## Install
 
-> **Note.** The folders listed here are those of the version after 0.3.4 (0.4.0, not released yet), which the repository already has. The 0.3.4 zip also has four folders of regional lines, one for each continent and language: with 0.3.4, copy them all.
+> **Note.** The folders listed here are those of the version after 0.3.4 (0.3.5, not released yet), which the repository already has. The 0.3.4 zip also has four folders of regional lines, one for each continent and language: with 0.3.4, copy them all.
 
 1. Close the game, or stay on the character selection screen.
 2. Open your game folder and go to `<WoW>\_forever_\Interface\AddOns`. Here `<WoW>` stands for the folder where World of Warcraft is installed on your computer. If the `AddOns` folder does not exist, create it.

@@ -8,7 +8,7 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
-### Fixed: narrator, Bard and documents (step FX-5, for 0.4.0)
+### Fixed: narrator, Bard and documents (step FX-5, for 0.3.5)
 
 Findings of the review of 2026-12-06 (#524) and the owner's report of 2026-12-08, step FX-5 of the
 [plan to 1.0](ROADMAP.md). Nothing of it has been tried in the game client: the checks are in
@@ -68,7 +68,7 @@ For authors and developers:
   *Troubleshooting*, *Installation and Updating*, *Languages*, *NPC Dialogues*, *Relationships*, *FAQ*, *Glossary*; READMEs,
   CONTRIBUTING (the fast suite, the checks), ARCHITECTURE.
 
-### Fixed: commands, saved data and the zip (step FX-4, for 0.4.0)
+### Fixed: commands, saved data and the zip (step FX-4, for 0.3.5)
 
 Findings of the review of 2026-12-06 (#524), step FX-4 of the [plan to 1.0](ROADMAP.md). Nothing of it has been tried in
 the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX4.
@@ -118,7 +118,7 @@ For authors and developers:
   *Relationships*, *Troubleshooting*; READMEs, CONTRIBUTING (*Making a release*), ARCHITECTURE; the mockups of the guide
   and the settings panel redrawn.
 
-### Fixed: memory and places (step FX-3, for 0.4.0)
+### Fixed: memory and places (step FX-3, for 0.3.5)
 
 The memory and place findings of the review of 2026-12-06 (#524), step FX-3 of the [plan to 1.0](ROADMAP.md). Nothing
 of it has been tried in the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX3.
@@ -179,7 +179,7 @@ For authors and developers:
 - **Docs:** ADR 0006, 0017, 0019 and 0028 amended; wiki *Memory and Journal*, *Languages* and *Interlocutor and Place*;
   README; G1 checklist section FX3.
 
-### Fixed: events, quests and promises (step FX-2, for 0.4.0)
+### Fixed: events, quests and promises (step FX-2, for 0.3.5)
 
 The event and quest findings of the review of 2026-12-06 (#524), step FX-2 of the [plan to 1.0](ROADMAP.md). Nothing
 of it has been tried in the game client: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX2.
@@ -230,7 +230,7 @@ For authors and developers:
 - **Docs:** ADR 0014, 0018 and 0038 amended; `docs/ARCHITECTURE.md`; wiki *Relationships* and *Interlocutor and
   Place*.
 
-### Fixed: privacy and romance (step FX-1, for 0.4.0)
+### Fixed: privacy and romance (step FX-1, for 0.3.5)
 
 The high-priority romance and privacy findings of the review of 2026-12-06 (#524), step FX-1 of the
 [plan to 1.0](ROADMAP.md). Nothing of it has been tried in the game client: the checks are in
@@ -275,7 +275,7 @@ For authors and developers:
 - **Docs:** ADR 0003, 0006, 0037, 0061, 0062 amended; spec `romance.md`/`romance.it.md` point 26; wiki
   *Relationships*, *NPC Dialogues*, *Chat Gateway*.
 
-### Languages: one folder per language (for 0.4.0, ADR 0063, #525)
+### Languages: one folder per language (for 0.3.5, ADR 0063, #525)
 
 Each language is now **one folder**, shown in the AddOns list as *Azeroth Unspoken: English* and *Azeroth Unspoken:
 Italian*. It holds everything of that language: its lines and, for every language but English, its interface and key
