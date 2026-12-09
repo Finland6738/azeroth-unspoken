@@ -83,11 +83,11 @@ UI-AC0 (docs only) runs now, beside M6. UI-AC1 starts after 0.4.0.
 | Step | Issues | Model / effort |
 |---|---|---|
 | LANG-0 … LANG-4 | #525 (done, ADR 0063). Client-only checks: #530 | done |
-| **FX-1 Privacy and romance** | #330 B-02 (a romance line can reach public chat), #329 B-01, #479 M-09, #353 B-17, #424 B-53, #480 M-10 | Opus · high |
-| **FX-2 Events, quests and promises** | #483 M-13 first (the tests that hide the bugs), then #331 B-03, #332 B-04, #339 B-10, #444 B-63, #343 B-12, #345 B-13, #413 B-47 | Opus · high |
-| **FX-3 Memory and places** | #333 B-05, #334 B-06, #335 B-07 and #258, #407 B-44, #405 B-43, #411 B-46, #476 M-06 | Opus · medium |
-| **FX-4 Commands, saved data and the zip** | #391 B-36 (the licence in the zip, needed before any release), #389 B-35, #359 B-20, #361 B-21, #363 B-22, #369 B-25, #471 M-01, #474 M-04, #446 B-64, #485 M-15 | Sonnet · high |
-| **FX-5 Narrator, bard and docs truth** | #336 B-08, #337 B-09, #341 B-11, #473 M-03, #430 B-56, #434 B-58, #478 M-08; #399 B-40, #484 M-14, #397 B-39, #486 M-16 (move the history below to `docs/roadmap-history.md`) | Sonnet · high |
+| **FX-1 Privacy and romance** | #330 B-02 (a romance line can reach public chat), #329 B-01, #479 M-09, #353 B-17, #424 B-53, #480 M-10 | done (#537) |
+| **FX-2 Events, quests and promises** | #483 M-13 first (the tests that hide the bugs), then #331 B-03, #332 B-04, #339 B-10, #444 B-63, #343 B-12, #345 B-13, #413 B-47 | done (#538) |
+| **FX-3 Memory and places** | #333 B-05, #334 B-06, #335 B-07 and #258, #407 B-44, #405 B-43, #411 B-46, #476 M-06 | done (#539) |
+| **FX-4 Commands, saved data and the zip** | #391 B-36 (the licence in the zip, needed before any release), #389 B-35, #359 B-20, #361 B-21, #363 B-22, #369 B-25, #471 M-01, #474 M-04, #446 B-64, #485 M-15 | done (#541) |
+| **FX-5 Narrator, bard and docs truth** | #336 B-08, #337 B-09, #341 B-11, #473 M-03, #430 B-56, #434 B-58, #478 M-08; #399 B-40, #484 M-14, #397 B-39, #486 M-16 (the history moved to [docs/roadmap-history.md](docs/roadmap-history.md)), #536 (pause freezes the line, resume continues it; ADR 0065) | done (#542) |
 | **Release 0.4.0** | The release PR and the GitHub release. Owner's go. | Sonnet · medium |
 
 #### M7 Accord interface → 0.5.0
@@ -199,7 +199,7 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
   2. the affected documents: `docs/ARCHITECTURE.md`, an ADR (and the index) if a decision changed, `AzerothUnspoken/PACK_FORMAT.md` if the pack API changed, `README.md` and `README.it.md`, `docs/G1_checklist.md` if the behavior needs confirmation in game;
   3. **the affected wiki pages in `docs/wiki/`** for any user-visible change (commands, settings, defaults, behavior, privacy, troubleshooting).
 - **The wiki is never edited on GitHub.** `docs/wiki/` is the only source; the workflow `Wiki sync` publishes it on every merge to `main` that changes `docs/wiki/` (or by hand: Actions > Wiki sync > Run workflow). A change made in the browser is overwritten.
-- **CI must be green before merging.** The workflow `CI` (job `Tests`) runs the whole offline suite on every PR and on `main`; the workflow `Docs rule` (job `Docs rule`) fails a PR that changes `AzerothUnspoken/` or `AzerothUnspoken_Example/` without also changing `CHANGELOG.md` and at least one of `docs/` (wiki included), `README.md`, `README.it.md`, `AzerothUnspoken/PACK_FORMAT.md`. The label **`no-docs-needed`** skips the docs rule, only for pure refactors or tests. `main` is protected: both checks must pass, no force push, no deletion; no reviews are required.
+- **CI must be green before merging.** The workflow `CI` (job `Tests`) runs the whole offline suite on every PR and on `main`; the workflow `Docs rule` (job `Docs rule`) fails a PR that changes `AzerothUnspoken/` or `AzerothUnspoken_Example/` without also changing `CHANGELOG.md` and at least one of `docs/` (wiki included), `README.md`, `README.it.md`, `AzerothUnspoken/PACK_FORMAT.md`. The label **`no-docs-needed`** skips the docs rule, only for pure refactors or tests. `main` is protected: `Docs rule` must pass, no force push, no deletion; no reviews are required. Until release 1.0, `Tests` (and the faster `Fast checks`) are not required status checks: the merge does not wait for them, and a red run on `main` is fixed before the next merge (owner, 2026-11-25).
 - If CI fails, fix the cause and push again; never merge red, never skip a check, never disable the protection from a session.
 
 ### Language
