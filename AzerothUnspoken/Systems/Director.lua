@@ -93,7 +93,7 @@ end
 ---@param event string
 ---@param extra? table valori in più per il contesto
 ---@param onResult? fun(result: string) chiamata a risoluzione avvenuta: "spoken", "no_phrase", "chance", "outranked",
----  "merged" (#100: the line of a composite situation that includes it spoke) o il
+---  "merged" (#100: the line of a composite situation that includes it spoke), "error" (#440: its turn failed) o il
 ---  motivo del gate (paused, silent, module:<nome>, screen:<nome>, busy, moment, cooldown:<tipo>, budget:<categoria>)
 function Director:Offer(event, extra, onResult)
 	seq = seq + 1
@@ -178,45 +178,66 @@ function Director:Compose(c, ctx, now)
 	return found, matched
 end
 
+-- One candidate of Resolve: nil when it did not speak, its event when it did. `c.spoke` is set as soon as its line
+-- is shown, so an error after that point still ends the moment (never two lines).
+local function ResolveOne(self, c, list)
+	-- #393: the checks that need no context come first; the context (map, weather, memory, relationships) is built
+	-- only for a candidate that may speak
+	local verdict = ND:PreGate(c.event)
+	local ctx
+	if not verdict then
+		ctx = NS:BuildContext(c.extra)
+		verdict = self:Evaluate(c.event, ctx)
+	end
+	if not verdict.allow then
+		Log(c.event, verdict.reason, c, verdict.category)
+	elseif not ND:Roll(c.event, verdict) then
+		Log(c.event, "chance", c, verdict.category)
+	else
+		local situations, matched = self:Compose(c, ctx, GetTime())
+		ctx.situation = situations
+		-- #118: the categories with their own pacing (the literary forms) that cannot speak now, on any event
+		ctx.closed = Pacing:Closed(GetTime(), verdict.cooldownMul or 1, NS.db.intensity, ctx)
+		local shown, rec = NS.Gateway:Narrate(c.event, ctx, { auto = true })
+		if shown then
+			c.spoke = true
+			Pacing:Record(c.event, verdict.category, GetTime())
+			if rec and rec.category ~= verdict.category then Pacing:RecordPhrase(rec.category, GetTime(), true) end
+			-- #100: the offers the composite line was written for are merged into it, once
+			local merged = {}
+			local used = rec and rec.situation and matched and matched[rec.situation]
+			for _, r in ipairs(used or {}) do
+				r.merged = r.merged or {}
+				r.merged[rec.situation] = true
+				merged[r.seq] = true
+			end
+			if NS.Profiler then NS.Diagnostics:Guard("profiler", NS.Profiler.Shape, NS.Profiler, rec) end
+			Log(c.event, "spoken", c, verdict.category)
+			for _, other in ipairs(list) do
+				if other ~= c and other.done == nil then Log(other.event, merged[other.seq] and "merged" or "outranked", other) end
+			end
+			return c.event
+		else
+			Log(c.event, "no_phrase", c, verdict.category)
+		end
+	end
+	return nil
+end
+
 ---Risolve i candidati in attesa: al massimo un intervento, il più importante che passa il gate e il dado.
+---#440: each candidate is protected on its own: an error on one is logged ("error", and in the diagnostics) and the
+---next candidates still get their turn.
 ---@return string? event l'evento che ha parlato, oppure nil (silenzio)
 function Director:Resolve()
 	local list = self.queue
 	self.queue, self.pendingResolve = {}, false
 	ND:Order(list)
 	for _, c in ipairs(list) do
-		local ctx = NS:BuildContext(c.extra)
-		local verdict = self:Evaluate(c.event, ctx)
-		if not verdict.allow then
-			Log(c.event, verdict.reason, c, verdict.category)
-		elseif not ND:Roll(c.event, verdict) then
-			Log(c.event, "chance", c, verdict.category)
-		else
-			local situations, matched = self:Compose(c, ctx, GetTime())
-			ctx.situation = situations
-			-- #118: the categories with their own pacing (the literary forms) that cannot speak now, on any event
-			ctx.closed = Pacing:Closed(GetTime(), verdict.cooldownMul or 1, NS.db.intensity, ctx)
-			local shown, rec = NS.Gateway:Narrate(c.event, ctx, { auto = true })
-			if shown then
-				Pacing:Record(c.event, verdict.category, GetTime())
-				if rec and rec.category ~= verdict.category then Pacing:RecordPhrase(rec.category, GetTime(), true) end
-				-- #100: the offers the composite line was written for are merged into it, once
-				local merged = {}
-				local used = rec and rec.situation and matched and matched[rec.situation]
-				for _, r in ipairs(used or {}) do
-					r.merged = r.merged or {}
-					r.merged[rec.situation] = true
-					merged[r.seq] = true
-				end
-				if NS.Profiler then NS.Diagnostics:Guard("profiler", NS.Profiler.Shape, NS.Profiler, rec) end
-				Log(c.event, "spoken", c, verdict.category)
-				for _, other in ipairs(list) do
-					if other ~= c and other.done == nil then Log(other.event, merged[other.seq] and "merged" or "outranked", other) end
-				end
-				return c.event
-			else
-				Log(c.event, "no_phrase", c, verdict.category)
-			end
+		local ok, spoken = NS.Diagnostics:Guard("director:" .. c.event, ResolveOne, self, c, list)
+		if ok and spoken then return spoken end
+		if not ok then
+			if c.spoke then return c.event end
+			Log(c.event, "error", c)
 		end
 		c.done = true
 	end

@@ -27,6 +27,7 @@ World.SETTLE_REST = 2           -- secondi: il riposo deve restare acceso
 World.SETTLE_QUESTS = 1         -- secondi: il registro delle missioni cambia a raffica
 World.SETTLE_REPUTATION = 1.5
 World.SETTLE_FLIGHT = 0.8       -- secondi tra la perdita del controllo e la lettura di UnitOnTaxi
+World.FLIGHT_MAX = 1800         -- #409: seconds after which a flight that never ended is forgotten (no flight is longer)
 World.ARRIVAL_QUIET = 6         -- secondi dopo una schermata di caricamento in cui il mondo tace (parla la zona)
 World.SUBZONE_MEMORY = 600      -- secondi prima che la stessa sottozona possa parlare di nuovo
 World.MAX_SEEN = 200            -- sottozone ricordate al massimo (la sessione non cresce senza limite)
@@ -120,11 +121,12 @@ end
 ---altrimenti le soglie fisse). Senza la risposta del client valgono le soglie fisse di prima di R3.
 ---@param hour? number ora del server (GetGameTime)
 ---@param isDay? boolean C_DateAndTime.IsDayTime, o nil se non si sa
----@return string
+---@return string? period nil when neither the hour nor the day flag is known (#403, ADR 0028: unknown is never a value)
 function World:TimeOfDay(hour, isDay)
 	if isDay == false then return "night" end
 	if isDay == nil then
-		local h = hour or 12
+		if type(hour) ~= "number" then return nil end
+		local h = hour
 		if InRange(h, self.DAWN) then return "dawn" end
 		if h >= 8 and h < 18 then return "day" end
 		if InRange(h, self.DUSK) then return "dusk" end
@@ -455,17 +457,22 @@ end
 -- Un volo comincia quando, dopo aver perso il controllo, UnitOnTaxi dice vero (perdere il controllo è anche un
 -- panico o uno stordimento: lì UnitOnTaxi dice falso e non succede nulla). Se UnitOnTaxi manca, nessun volo.
 function World:CheckFlightStart()
+	-- #409: a flight that never saw its end (a lost event) is dropped after FLIGHT_MAX seconds, without an arrival
+	-- line: the next flight starts normally
+	if self.flight and GetTime() - self.flight.t > self.FLIGHT_MAX then self.flight = nil end
 	if self.flight or Compat:OnTaxi() ~= true then return end
 	self.flight = { t = GetTime() }
 	self.journey = { stage = "start", t = GetTime() }
 	if not InCombat() then Offer("journey") end
 end
 
--- Il volo finisce quando si riprende il controllo e UnitOnTaxi dice falso, o con una schermata di caricamento.
+-- Il volo finisce quando si riprende il controllo e UnitOnTaxi non dice vero, o con una schermata di caricamento.
+-- #409: an unreadable UnitOnTaxi (nil) after the control came back ends the flight too; only a clear "still on the
+-- taxi" keeps it going.
 function World:CheckFlightEnd(forced)
 	local flight = self.flight
 	if not flight then return end
-	if not forced and Compat:OnTaxi() ~= false then return end
+	if not forced and Compat:OnTaxi() == true then return end
 	self.flight = nil
 	local seconds = GetTime() - flight.t
 	self.journey = { stage = "arrival", t = GetTime(), seconds = seconds }

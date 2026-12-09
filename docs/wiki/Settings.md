@@ -47,7 +47,7 @@ These are the chances before intensity is applied. Intensity 50 keeps them as th
 |---|---|---|
 | `zone` | you enter a new zone | 40% |
 | `battle` | a fight starts | 35% |
-| `victory` | a fight ends well | 30% |
+| `victory` | a fight of at least six seconds ends with a kill: yours or your pet's, or your target dead and not claimed by someone else (fleeing, an enemy that resets or Feign Death are not victories) | 30% |
 | `lowhp` | your health gets low | 60% |
 | `death` | you die | 85% |
 | `rez` | you come back to life | 70% |

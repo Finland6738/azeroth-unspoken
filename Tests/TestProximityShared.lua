@@ -1271,3 +1271,18 @@ T.run("/au debug shows how many sightings were throttled (#164)", function()
 	T.ok(R:Status():find("throttled", 1, true) ~= nil, "the status line has the counter: " .. R:Status())
 	T.ok((R.session.proximity.throttled or 0) > 0, "and it is not zero")
 end)
+
+-- FX-7 (#419): the reset of the unit table keeps the unit written just after it
+T.run("FX-7 #419: the proximity unit table is one table after its reset", function()
+	local savedMax, savedBurst, savedRate = R.PROXIMITY_UNIT_MAX, R.PROXIMITY_BURST, R.PROXIMITY_LOOKUPS
+	R.PROXIMITY_UNIT_MAX, R.PROXIMITY_BURST, R.PROXIMITY_LOOKUPS = 3, 100, 100
+	R.session.proximity = nil
+	for i = 1, 3 do T.ok(R:ProximityAllow("nameplate" .. i), "unit " .. i) end
+	T.ok(R:ProximityAllow("nameplate9"), "the fourth unit: the table is cut")
+	local p = R.session.proximity
+	T.ok(p.units.nameplate9 ~= nil, "the unit that caused the cut is kept")
+	T.eq(p.unitCount, 1, "and counted")
+	T.ok(not R:ProximityAllow("nameplate9"), "so it is throttled right after")
+	R.PROXIMITY_UNIT_MAX, R.PROXIMITY_BURST, R.PROXIMITY_LOOKUPS = savedMax, savedBurst, savedRate
+	R.session.proximity = nil
+end)

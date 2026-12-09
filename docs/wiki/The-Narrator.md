@@ -159,9 +159,10 @@ Besides your fights, deaths and new zones, the narrator now also notices what th
 - a **new subzone**, and **named places** such as an inn, a village, a graveyard or a mine (see [[Interlocutor and Place|Interlocutor-and-Place]]);
 - your **quests**: a step finished, a quest ready to hand in, a quest handed in (more warmly after many attempts), and a change of **reputation** with a faction;
 - **resting** in an inn or a city;
-- the **start and the end of a flight**.
+- the **start and the end of a flight** (a flight ends when you get control back, even if the game does not say whether you are still on the taxi; a flight whose end was never seen is forgotten after half an hour, so the next one starts normally).
 
-These are ordinary moments: they follow the same pauses, limits and chance as everything else (see [[Settings Reference|Settings]]), they belong to the *World* module (weather, dawn, dusk, places, flights) or to the *Personal* one (quests, reputation, rest), and they are never spoken in combat. If the game does not tell the addon something (for example if the weather cannot be read), the narrator simply does not mention it: it never guesses.
+These are ordinary moments: they follow the same pauses, limits and chance as everything else (see [[Settings Reference|Settings]]), they belong to the *World* module (weather, dawn, dusk, places, flights) or to the *Personal* one (quests, reputation, rest), and they are never spoken in combat. If the game does not tell the addon something (for example if the weather cannot be read), the narrator simply does not mention it: it never guesses. When neither the hour nor day and night can be read, no line
+about the time of day is said (it is never taken for "day").
 
 ## In combat
 

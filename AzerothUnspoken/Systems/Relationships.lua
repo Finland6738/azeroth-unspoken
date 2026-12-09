@@ -4830,7 +4830,11 @@ function R:ProximityAllow(unit)
 	p.tokens = tokens - 1
 	if last == nil then
 		-- the tokens are few (about forty nameplates and the mouse): a table that keeps growing is a bug, so it is cut
-		if p.unitCount >= self.PROXIMITY_UNIT_MAX then units, p.units, p.unitCount = {}, {}, 0 end
+		-- #419: one new table for both names, so the reset keeps the unit written just below
+		if p.unitCount >= self.PROXIMITY_UNIT_MAX then
+			units = {}
+			p.units, p.unitCount = units, 0
+		end
 		p.unitCount = p.unitCount + 1
 	end
 	units[unit] = now

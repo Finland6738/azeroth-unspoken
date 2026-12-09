@@ -44,6 +44,24 @@ local function VocabExcluded(v, ctx)
 	return NS.Traits.Evaluate(v.tags, ctx.soul or EMPTY) == 0
 end
 
+-- #442: the vocabulary entries of the line being composed. They enter the anti-repetition memory only when the line
+-- comes out (CommitVocabUses), not when a phrase, a frame or a length check fails after them; each attempt of a pick
+-- starts with ClearVocabUses.
+local pendingVocab = {}
+Engine.pendingVocab = pendingVocab
+
+function Engine.ClearVocabUses()
+	for i = #pendingVocab, 1, -1 do pendingVocab[i] = nil end
+end
+
+function Engine.CommitVocabUses()
+	for i = 1, #pendingVocab do
+		local u = pendingVocab[i]
+		Remember(u.key, u.id, u.keep, u.entry)
+		pendingVocab[i] = nil
+	end
+end
+
 function Engine:Vocab(name, lang, ctx)
 	local list = self.vocab[name]
 	if not list then return nil end
@@ -57,7 +75,9 @@ function Engine:Vocab(name, lang, ctx)
 	local it = WeightedPick(items, "vocab:" .. name)
 	if not it then return nil end
 	local text = self:RenderEntry(it.e, lang, ctx, nil, true)
-	if text then Remember("vocab:" .. name, it.e.id, KeepFor(#items), it.e) end
+	if text then
+		pendingVocab[#pendingVocab + 1] = { key = "vocab:" .. name, id = it.e.id, keep = KeepFor(#items), entry = it.e }
+	end
 	return text
 end
 

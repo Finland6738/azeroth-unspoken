@@ -120,13 +120,10 @@ function Engine.TrimUses(mem, keepId)
 	return removed
 end
 
----I cooldown delle voci che esistono adesso (frasi e cornici; il vocabolario non ne ha) e gli id noti.
-local function KnownIds()
+---The cooldowns of the frames and the vocabulary that exist now, and their ids. #393: the rules are not scanned here
+---(40,000 at login): DecayMemory looks up only the ids in its memory, with Engine.ordOf and their shape.
+local function KnownFramesAndVocab()
 	local known, cooldown = {}, {}
-	for id, r in pairs(Engine.ordOf) do
-		known[id] = true
-		cooldown[id] = SHAPE[r].cooldown
-	end
 	for _, list in pairs(Engine.frames) do
 		for _, f in ipairs(list) do
 			if f.id then
@@ -150,7 +147,7 @@ function Engine:DecayMemory()
 		NS.Diagnostics:Error("memory", ("anti-repetition: %d future times or oversized counters brought back inside their limits"):format(clamped))
 	end
 	local mem = Mem()
-	local known, cooldown = KnownIds()
+	local known, cooldown = KnownFramesAndVocab()
 	local uses = mem.uses
 	-- an id not registered now may be in a regional pack not loaded yet: it decays like the others and goes when it
 	-- falls under 0.2 (a few logins) or with the cap
@@ -164,9 +161,12 @@ function Engine:DecayMemory()
 	-- cooldown finiti; quello di una voce non registrata adesso (un pacchetto regionale non ancora caricato, o un
 	-- pacchetto disinstallato) resta al massimo DORMANT_LAST_MAX secondi
 	local now = time()
+	local ordOf = Engine.ordOf
 	for id, t in pairs(mem.last) do
-		local cd = cooldown[id]
-		if known[id] then
+		local cd, isKnown = cooldown[id], known[id]
+		local r = ordOf[id]
+		if r then cd, isKnown = SHAPE[r].cooldown, true end
+		if isKnown then
 			if not (type(cd) == "number" and now - t < cd) then mem.last[id] = nil end
 		elseif not (now - t < Engine.DORMANT_LAST_MAX) then
 			mem.last[id] = nil
@@ -496,6 +496,8 @@ local function Score(entry, key, poolSize, lastTone, ctx, profile, voice)
 	return entry.weight * C * P * N * S * R * E
 end
 
+local HUGE = math.huge
+
 -- le voci usate di recente restano escluse finché ce ne sono altre disponibili
 local function WeightedPick(items, key, window)
 	local pool, total = {}, 0
@@ -509,16 +511,27 @@ local function WeightedPick(items, key, window)
 		-- #138: e is a rule's ord, or a frame. C0j: the window first, so a lazy weight (PickOwn) of a recent rule is
 		-- not computed for nothing
 		local e = it.e
-		if not recent[ID[e] or e.id] and it.w > 0 then
-			table.insert(pool, it)
-			total = total + it.w
+		if not recent[ID[e] or e.id] then
+			-- #436: only a finite weight above 0 takes part (NaN fails `w > 0`); an infinite one, from a weight hook,
+			-- would make every pick the same
+			local w = it.w
+			if w > 0 and w < HUGE then
+				pool[#pool + 1] = it
+				total = total + w
+			end
 		end
 	end
 	if total <= 0 then
-		pool = items
-		for _, it in ipairs(items) do total = total + it.w end
+		pool = {}
+		for _, it in ipairs(items) do
+			local w = it.w
+			if w > 0 and w < HUGE then
+				pool[#pool + 1] = it
+				total = total + w
+			end
+		end
 	end
-	if total <= 0 then return nil end
+	if total <= 0 or total >= HUGE then return nil end
 	items = pool
 	local r = math.random() * total
 	for _, it in ipairs(items) do
@@ -1571,6 +1584,7 @@ function Engine:PickOwn(event, ctx, form, composite)
 
 	-- più tentativi: una frase può fallire se manca una voce di vocabolario
 	for _ = 1, 6 do
+		Engine.ClearVocabUses()
 		local it = WeightedPick(items, event, window)
 		if not it then return nil end
 		local p = Engine.Rule(it.e)
@@ -1608,6 +1622,7 @@ function Engine:PickOwn(event, ctx, form, composite)
 		end
 		if text then
 			Remember(event, p.id, keep, p)
+			Engine.CommitVocabUses()
 			mem.lastTone[event] = Engine.Tone(p)
 			local partIds
 			if parts then
@@ -1648,6 +1663,7 @@ function Engine:PickOwn(event, ctx, form, composite)
 				category = p.category, style = Engine.Tone(p), variant = variant, frame = frame and frame.id,
 				kind = p.kind, parts = partIds, situation = composite and Engine.FirstSituation(p, ctx) or nil }
 		end
+		Engine.ClearVocabUses()   -- #442: the failed attempt leaves nothing to remember
 		it.w = 0
 	end
 	return nil

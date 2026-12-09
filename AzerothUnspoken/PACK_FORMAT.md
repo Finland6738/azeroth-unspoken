@@ -116,8 +116,8 @@ AzerothUnspoken:RegisterPack({
 | `styles` | registers (see below) | none (warning) |
 | `depth` | `natural`, `literary`, `elevated`: one or more | applies to all |
 | `tags` | list of labels: descriptive, or affinity with the character's traits (see below) | none |
-| `weight` | number greater than 0 | 1 |
-| `cooldown` | seconds (also `cooldownSeconds`) | none |
+| `weight` | a finite number greater than 0 (not NaN, not infinity) | 1 |
+| `cooldown` | seconds, a finite number from 0 (also `cooldownSeconds`) | none |
 | `theme` | one theme of the closed vocabulary (see "Themes and motifs") | none (no thematic novelty) |
 | `motifs` | list of zero to three motifs of the closed vocabulary | none |
 | `tier` | specificity tier: `0`-`4` or `generic`, `situation`, `region`, `zone`, `subzone`, `landmark` | deduced from the conditions |
@@ -554,6 +554,8 @@ Phrases with more conditions are more specific and receive a higher weight.
 | `func` | Lua function: `func = function(ctx) return ctx.hp > 0.9 end` |
 
 An unknown condition, or one with a wrong value, makes the phrase **never chosen** (it does not raise errors) and the validator reports it.
+A `func` that raises an error is false too (the phrase is not said), and the error is listed in `/au debug` under
+`conditions`, once with a count, so you can see why your line is silent.
 
 **Only the character's class and race are loaded** (C0f, [ADR 0053](../docs/adr/0053-lines-of-the-character-only.md)). A
 phrase whose `class` or `race` (the player's, at the top level of `conditions`, a value or a list of values) leaves out
@@ -1279,6 +1281,9 @@ A frame can also state **themes** (`themes = { "loss", "mortality" }`, from the 
 phrases of one of those themes, and is preferred for them. A frame used in the last interventions, for any event,
 weighs less: write frames that fit a register or a theme rather than one more "says".
 Frame and phrase together must fit within the 255 bytes of a message (the validator warns).
+A frame and a vocabulary entry can have a `weight` and a frame a `cooldown`, checked as for a rule: a value that is not
+a finite number (above 0 for the weight, from 0 for the cooldown) is reported by the validator (`badWeight`,
+`badCooldown`) and the engine uses the default (weight 1, no cooldown).
 
 ## New languages, translations and extra texts
 

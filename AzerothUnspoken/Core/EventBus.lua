@@ -124,9 +124,24 @@ end
 
 -- Pubblica un evento. Restituisce l'envelope, oppure nil se era un doppione.
 -- opts: vedi NewEnvelope; window = finestra di deduplicazione di questa sola pubblicazione.
+-- #395: a key that is a secret value (a cast id the client hides) is not used: no comparison or concatenation with it.
+local function Drain(self, env)
+	Deliver(self, env)
+	while #queue > 0 do
+		local nextEnv = table.remove(queue, 1)
+		if GetTime() - nextEnv.timestamp <= STALE then
+			Deliver(self, nextEnv)
+		else
+			self.stats.dropped = self.stats.dropped + 1
+		end
+	end
+end
+
 function EventBus:Publish(eventType, context, opts)
 	local env = self:NewEnvelope(eventType, context, opts)
-	if self:IsDuplicate(env, opts and opts.key, opts and opts.window) then
+	local key = opts and opts.key
+	if Compat.IsSecret(key) then key = nil end
+	if self:IsDuplicate(env, key, opts and opts.window) then
 		self.stats.deduplicated = self.stats.deduplicated + 1
 		return nil
 	end
@@ -144,17 +159,14 @@ function EventBus:Publish(eventType, context, opts)
 		table.insert(queue, env)
 		return env
 	end
+	-- #395: an error while delivering never leaves the bus "dispatching" (every later event would only be queued)
 	dispatching = true
-	Deliver(self, env)
-	while #queue > 0 do
-		local nextEnv = table.remove(queue, 1)
-		if GetTime() - nextEnv.timestamp <= STALE then
-			Deliver(self, nextEnv)
-		else
-			self.stats.dropped = self.stats.dropped + 1
-		end
-	end
+	local ok, err = pcall(Drain, self, env)
 	dispatching = false
+	if not ok then
+		for i = #queue, 1, -1 do queue[i] = nil end
+		Diagnostics:Error("eventbus", err)
+	end
 	return env
 end
 
@@ -214,7 +226,8 @@ function EventBus:OnGameEvent(wowEvent, ...)
 	if not ok or not eventType then return end
 	opts = opts or {}
 	opts.source = self.SOURCE.WOW
-	self:Publish(eventType, context, opts)
+	-- #395: the publication is protected too (a value the client hides must not cost the next events)
+	Diagnostics:Guard("publish:" .. wowEvent, self.Publish, self, eventType, context, opts)
 end
 
 function EventBus:Start()
@@ -319,12 +332,15 @@ end })
 
 EventBus:AddSource("UNIT_SPELLCAST_SENT", { unit = "player", normalize = function(unit, target, castGUID, spellID)
 	if unit ~= "player" then return nil end
+	-- #395: every raw argument is read through Compat.Readable before a comparison (a secret becomes nil)
+	target, castGUID, spellID = Compat.Readable(target), Compat.Readable(castGUID), Compat.Readable(spellID)
 	if target == "" then target = nil end
 	return "SPELL_SENT", { castGUID = castGUID, target = target, spellID = spellID }, { key = castGUID }
 end })
 
 EventBus:AddSource("UNIT_SPELLCAST_SUCCEEDED", { unit = "player", normalize = function(unit, castGUID, spellID)
 	if unit ~= "player" then return nil end
+	castGUID, spellID = Compat.Readable(castGUID), Compat.Readable(spellID)
 	return "SPELL_CAST", { castGUID = castGUID, spellID = spellID, spell = Compat:GetSpellName(spellID) },
 		{ key = castGUID, expect = { "spell" } }
 end })

@@ -284,6 +284,31 @@ local function Issue(pack, code, id, msg)
 	table.insert(Engine.loadIssues, { pack = pack and pack.id or pack, code = code, id = id, msg = msg })
 end
 
+-- #436: a finite number (not NaN, not infinity)
+local function Finite(v)
+	return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge
+end
+Engine.Finite = Finite
+
+-- #357, #436: the weight and the cooldown of a rule, a frame or a vocabulary entry, checked the same way. A weight is a
+-- finite number above 0 (default 1); a cooldown a finite number from 0 (default none). A bad value is reported to the
+-- validator and replaced by the default, so the selection never meets a string, NaN or infinity.
+local function CheckWeight(pack, id, weight)
+	if weight ~= nil and not (Finite(weight) and weight > 0) then
+		Issue(pack, "badWeight", id, ("peso '%s' non valido"):format(tostring(weight)))
+		weight = nil
+	end
+	return weight or 1
+end
+
+local function CheckCooldown(pack, id, cooldown)
+	if cooldown ~= nil and not (Finite(cooldown) and cooldown >= 0) then
+		Issue(pack, "badCooldown", id, ("cooldown '%s' non valido"):format(tostring(cooldown)))
+		cooldown = nil
+	end
+	return cooldown
+end
+
 -- numero di condizioni: le frasi più specifiche pesano di più
 local function Specificity(when)
 	if type(when) ~= "table" then return 0 end
@@ -412,7 +437,8 @@ local function KeyPart(v)
 		if v == math.floor(v) and v > -1e14 and v < 1e14 then return "n" .. v end
 		return "n" .. ("%.17g"):format(v)
 	end
-	if t == "string" then return "s" .. v end
+	-- #438: a string with its length, so a value with "," or "=" never reads as two parts of another key
+	if t == "string" then return "s" .. #v .. ":" .. v end
 	if v == nil then return "-" end
 	if t == "table" then
 		local id = tableIds[v]
@@ -1476,18 +1502,10 @@ function Engine:AddEntry(pack, id, e, legacy)
 	end
 	p.tags = SharedSet(ToSet(e.tags)) or EMPTY_SET
 
-	local weight = e.weight
-	if weight ~= nil and (type(weight) ~= "number" or weight <= 0) then
-		Issue(pack, "badWeight", id, ("peso '%s' non valido"):format(tostring(weight)))
-		weight = nil
-	end
-	p.weight = weight or 1
-	local cooldown = e.cooldown or e.cooldownSeconds
-	if cooldown ~= nil and (type(cooldown) ~= "number" or cooldown < 0) then
-		Issue(pack, "badCooldown", id, ("cooldown '%s' non valido"):format(tostring(cooldown)))
-		cooldown = nil
-	end
-	p.cooldown = cooldown
+	p.weight = CheckWeight(pack, id, e.weight)
+	local cooldown = e.cooldown
+	if cooldown == nil then cooldown = e.cooldownSeconds end
+	p.cooldown = CheckCooldown(pack, id, cooldown)
 
 	local when = e.conditions or e.when
 	if when ~= nil and type(when) ~= "table" then
@@ -1696,7 +1714,6 @@ end
 function Engine:AddFrame(pack, f)
 	NormalizeText(f, pack.id)
 	f.pack = pack.id
-	f.weight = f.weight or 1
 	f.when = f.conditions or f.when
 	f.spec = Specificity(f.when)
 	-- registri della cornice (facoltativi): il StyleResolver non la unisce a una frase di registro lontano
@@ -1706,6 +1723,9 @@ function Engine:AddFrame(pack, f)
 	f.themeSet = ToSet(f.themes)
 	pack._autoFrame = (pack._autoFrame or 0) + 1
 	f.id = f.id or (pack.id .. "#frame" .. pack._autoFrame)
+	-- #357: the same checks as a rule (a string or NaN here broke every pick of the event)
+	f.weight = CheckWeight(pack, f.id, f.weight)
+	f.cooldown = CheckCooldown(pack, f.id, f.cooldown)
 	pack.frameList = pack.frameList or {}
 	table.insert(pack.frameList, f)
 	pack.langsUsed = pack.langsUsed or {}
@@ -1732,7 +1752,8 @@ function Engine:AddVocab(pack, name, entries)
 		v.pack = pack.id
 		v.name = name
 		v.id = v.id or (pack.id .. "#" .. name .. i)
-		v.weight = v.weight or 1
+		-- #357: the same checks as a rule; the vocabulary has no cooldown of its own
+		v.weight = CheckWeight(pack, v.id, v.weight)
 		v.when = v.conditions or v.when
 		v.spec = Specificity(v.when)
 		-- tag di affinità e di argomento (#42): `topic:blood` esclude la voce a chi evita quell'argomento

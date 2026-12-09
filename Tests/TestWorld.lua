@@ -1090,3 +1090,47 @@ T.run("the shipped world content: every rule has two texts in both languages", f
 		T.ok(n >= 2, "at least two rules for " .. e .. ": " .. n)
 	end
 end)
+
+-- FX-7 (#403, ADR 0028): with neither the hour nor the day flag readable, the time of day is unknown, never "day"
+T.run("FX-7 #403: unknown hour and unknown day flag give no time of day", function()
+	Reset()
+	P.isDay = nil
+	P.hour = nil
+	local ctx = NS:BuildContext()
+	T.eq(ctx.time, nil, "ctx.time is nil")
+	T.eq(World:TimeOfDay(nil, nil), nil, "TimeOfDay(nil, nil) is nil")
+	T.eq(World:TimeOfDay(14, nil), "day", "the hour alone still gives the fixed thresholds")
+	T.eq(World:TimeOfDay(nil, false), "night", "the client's night alone is night")
+	T.eq(World:TimeOfDay(nil, true), "day", "the client's day alone is day")
+	T.ok(not Engine.Match({ time = "day" }, ctx), "a line for the day does not hold")
+	P.hour = 14
+end)
+
+-- FX-7 (#409): a landing where UnitOnTaxi answers nil still ends the flight; a flight that never ended is forgotten
+T.run("FX-7 #409: a flight ends when UnitOnTaxi answers nil on landing, and a lost flight does not block the next", function()
+	Reset()
+	P.onTaxi = true
+	FIRE("PLAYER_CONTROL_LOST")
+	ADVANCE(1.5)
+	T.ok(World.flight ~= nil, "flying")
+	ADVANCE(120)
+	local saved = UnitOnTaxi
+	UnitOnTaxi = function() return nil end
+	FIRE("PLAYER_CONTROL_GAINED")
+	ADVANCE(2)
+	T.eq(World.flight, nil, "the control came back and the taxi is not confirmed: the flight ended")
+	T.eq(World.journey and World.journey.stage, "arrival", "with its arrival")
+	UnitOnTaxi = saved
+	-- a flight whose end was never seen (no control event at all): the next flight still starts
+	Reset()
+	P.onTaxi = true
+	FIRE("PLAYER_CONTROL_LOST")
+	ADVANCE(1.5)
+	local first = World.flight
+	T.ok(first ~= nil, "a first flight")
+	ADVANCE(World.FLIGHT_MAX + 10)
+	FIRE("PLAYER_CONTROL_LOST")
+	ADVANCE(1.5)
+	T.ok(World.flight ~= nil and World.flight ~= first, "a new flight after FLIGHT_MAX")
+	P.onTaxi = false
+end)

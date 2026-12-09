@@ -32,6 +32,8 @@ function NS:GetChance(event)
 end
 
 local combatStart, lowHpDone, wasDead, lastZone
+-- FX-7 (#472): a kill in the fight that is going on (the character's or the pet's, or the target dead and ours)
+local killed = false
 local sentTargets = {}   -- [castGUID] = nome del bersaglio
 local sentCount = 0
 local MAX_SENT = 16      -- lanci in attesa di esito: i falliti o interrotti non devono accumularsi (issue #9)
@@ -104,13 +106,45 @@ local function InCombat()
 	return NS.Compat.SafeCall("UnitAffectingCombat", "player") and true or false
 end
 
+local SafeCall = NS.Compat.SafeCall
+
+---FX-7 (#472): the target is dead and the kill is the character's (or their group's): a dead hostile unit that is not
+---tapped by someone else. A player, a friend or an unreadable answer is never a kill.
+---@return boolean
+function Triggers.TargetKilled()
+	return SafeCall("UnitIsDead", "target") == true and SafeCall("UnitIsTapDenied", "target") == false
+		and SafeCall("UnitIsPlayer", "target") ~= true and SafeCall("UnitIsFriend", "player", "target") ~= true
+end
+
+---FX-7 (#472): PARTY_KILL (its source is Systems/Hostility.lua) tells who struck the last blow: "me" or "pet" is a kill.
+---@param by string "me", "pet", "other" or "hidden"
+function Triggers:NoteKill(by)
+	if combatStart and (by == "me" or by == "pet") then killed = true end
+end
+
+---FX-7 (#472): UNIT_DIED (its source is Systems/Hostility.lua) of a readable GUID: the target of the fight that died
+---ours is a kill. UNIT_DIED says nothing of the killer, so the tap decides.
+---@param guid string
+function Triggers:NoteDeath(guid)
+	if not combatStart or type(guid) ~= "string" then return end
+	if NS.Compat.Readable(SafeCall("UnitGUID", "target")) == guid and Triggers.TargetKilled() then killed = true end
+end
+
 local handlers = {}
 
 function handlers.WORLD_ENTER(env)
 	local c = env.context
 	local changed = c.zone ~= nil and c.zone ~= lastZone and not (c.isLogin or c.isReload)
 	lastZone = c.zone
-	wasDead = c.deadOrGhost
+	-- #401: the flag is only turned on here. A ghost that runs into an instance is brought back during the loading
+	-- screen: the world opens on a living character, and the resurrection line is offered now (PLAYER_UNGHOST may
+	-- have come before the screen, or not at all).
+	if c.deadOrGhost then
+		wasDead = true
+	elseif wasDead and c.deadOrGhost == false and not (c.isLogin or c.isReload) then
+		wasDead = false
+		NS.Compat.After(1.5, function() Fire("rez") end)
+	end
 	-- dopo una schermata di caricamento la zona nuova va offerta anche se ZONE_CHANGED_NEW_AREA arriva prima o non
 	-- arriva (#47): lastZone evita il doppione quando arriva dopo. All'accesso e dopo una ricarica no.
 	if changed then
@@ -181,6 +215,7 @@ end
 function handlers.COMBAT_START()
 	combatStart = GetTime()
 	lowHpDone = false
+	killed = false
 	-- un attimo di attesa perché il bersaglio sia aggiornato
 	NS.Compat.After(0.3, function()
 		if InCombat() then Fire("battle") end
@@ -190,7 +225,10 @@ end
 function handlers.COMBAT_END(env)
 	local duration = combatStart and (GetTime() - combatStart) or 0
 	combatStart = nil
-	if duration >= 6 and not env.context.deadOrGhost then
+	-- #472: a victory needs a kill. A flight, an enemy that resets or a Feign Death end the fight without one.
+	local won = killed or Triggers.TargetKilled()
+	killed = false
+	if duration >= 6 and won and not env.context.deadOrGhost then
 		Fire("victory", { duration = duration })
 	end
 end

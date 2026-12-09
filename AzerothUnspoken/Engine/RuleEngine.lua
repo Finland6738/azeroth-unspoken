@@ -138,6 +138,15 @@ local SUB_SPECIAL = {
 	},
 }
 
+-- #475: an error inside a pack's `func` condition still makes the condition false (the line is not said), but it
+-- reaches the diagnostics (/au debug), so the author sees why the line is silent. Diagnostics:Error counts a repeated
+-- message instead of adding it again.
+local function FuncFailed(err)
+	if NS.Diagnostics then NS.Diagnostics:Error("conditions", "func condition: " .. tostring(err)) end
+	return false
+end
+Engine.FuncFailed = FuncFailed
+
 local SUB_OPERATORS = {
 	["not"] = function(v, obj, ctx, scope) return not MatchSub(v, obj, ctx, scope) end,
 	any = function(v, obj, ctx, scope)
@@ -148,7 +157,8 @@ local SUB_OPERATORS = {
 	end,
 	func = function(v, obj, ctx)
 		local ok, res = pcall(v, obj, ctx)
-		return ok and res
+		if not ok then return FuncFailed(res) end
+		return res
 	end,
 }
 
@@ -419,7 +429,8 @@ local SPECIAL = {
 	chance   = function(v) return math.random(100) <= v end,
 	func     = function(v, ctx)
 		local ok, res = pcall(v, ctx)
-		return ok and res
+		if not ok then return FuncFailed(res) end
+		return res
 	end,
 	["not"]  = function(v, ctx) return not Match(v, ctx) end,
 	any      = function(v, ctx)

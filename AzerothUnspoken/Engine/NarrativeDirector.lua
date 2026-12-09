@@ -113,8 +113,37 @@ end
 ---@param ctx? table contesto di NS:BuildContext; senza, i controlli che lo richiedono sono saltati
 ---@param now? number GetTime()
 ---@return AUVerdict
+---#393: the checks of the gate that need no context (addon off, pause, module off, silent, a full-screen window). The
+---Director runs them before it builds a context, which is the costly part of a candidate. nil when they all pass.
+---@param event string
+---@return AUVerdict? verdict a refusal, or nil
+function ND:PreGate(event)
+	local db = NS.db
+	local reason
+	if not db or not db.enabled then
+		reason = "disabled"
+	elseif NS.paused then
+		reason = "paused"
+	else
+		local module = self.EVENT_MODULE[event] or "personal"
+		if db.modules[module] == false then
+			reason = "module:" .. module
+		elseif db.intensity <= 0 then
+			reason = "silent"
+		else
+			local screen = NS.Compat:InvasiveScreen()
+			if screen then reason = "screen:" .. screen end
+		end
+	end
+	if not reason then return nil end
+	return { allow = false, reason = reason, priority = self:Priority(event),
+		category = Engine.EventCategory(event) or "general" }
+end
+
 function ND:Gate(event, ctx, now)
 	now = now or GetTime()
+	local refused = self:PreGate(event)
+	if refused then return refused end
 	local priority = self:Priority(event)
 	local category = Engine.EventCategory(event) or "general"
 	local function No(reason)
@@ -122,14 +151,6 @@ function ND:Gate(event, ctx, now)
 	end
 
 	local db = NS.db
-	if not db or not db.enabled then return No("disabled") end
-	if NS.paused then return No("paused") end
-	local module = self.EVENT_MODULE[event] or "personal"
-	if db.modules[module] == false then return No("module:" .. module) end
-	if db.intensity <= 0 then return No("silent") end
-
-	local screen = NS.Compat:InvasiveScreen()
-	if screen then return No("screen:" .. screen) end
 	local important = priority >= self.PRIORITY.exceptional
 	if db.pacing.suppressInHighDemand ~= false and not important and self:HighDemand(ctx) then return No("busy") end
 	-- #185: "In combat: silent" (pacing.inCombat): no spontaneous line during any fight, important or not. The other

@@ -1860,6 +1860,28 @@ Costruito e provato solo fuori dal gioco.
 - **FX6.10 · Uno scontro lungo (#481).** Un combattimento di qualche minuto (meglio in incursione) con `/au debug` aperto prima
   e dopo. **Atteso:** nessun errore, nessun rallentamento; l'avviso di attacco a un PNG resta giusto.
 
+## FX7: motore, regista ed eventi (step FX-7: issue #357, #393, #395, #436, #438, #440, #442, #475, #472, #401, #403, #409, #419)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX7.1 · La vittoria vera (#472).** Combatti un mostro per più di sei secondi e uccidilo: **Atteso:** la frase di vittoria è
+  possibile (con `/au chance victory 100`). Poi combatti per più di sei secondi e **fuggi** finché il mostro torna indietro, e
+  da cacciatore usa **Finta Morte** a metà scontro: **Atteso:** nessuna frase di vittoria. **Segnala:** se `PARTY_KILL` arriva
+  per le uccisioni del personaggio e del famiglio (`/au probe`), e se dopo un'uccisione in gruppo la vittoria manca.
+- **FX7.2 · Fantasma in istanza (#401).** Muori dentro un'istanza, rilascia lo spirito e rientra da fantasma.
+  **Atteso:** la frase del ritorno alla vita arriva una volta sola, dopo il caricamento. **Segnala:** se arriva due volte.
+- **FX7.3 · Il volo che atterra (#409).** Fai un volo e, all'arrivo, `/au debug`. **Atteso:** «flight false»; il volo dopo
+  comincia e ha la sua frase.
+- **FX7.4 · Un incantesimo su chi è nascosto (#395).** In un'istanza o un campo di battaglia dove i nomi sono nascosti, lancia
+  incantesimi su altri giocatori. **Atteso:** nessun errore in `/au debug`; le frasi degli incantesimi dopo continuano.
+- **FX7.5 · In pausa, in combattimento (#393).** Con `/au pause`, combatti a lungo lanciando molti incantesimi, con `/au prof`
+  prima e dopo. **Atteso:** nessun rallentamento; il tempo di `BuildContext` non cresce durante la pausa.
+- **FX7.6 · Ora sconosciuta (#403).** Se il client non dà né l'ora né il giorno (`/au debug`: ora e giorno assenti).
+  **Atteso:** nessuna frase dell'alba, del giorno, del tramonto o della notte.
+- **FX7.7 · Un pacchetto con una condizione rotta (#475, #357).** Carica un pacchetto di prova con una condizione `func` che
+  solleva un errore e una cornice con `weight = "heavy"`. **Atteso:** `/au debug` elenca l'errore sotto `conditions` (una
+  volta, con il conteggio); `/au validate` segnala la cornice; le frasi dell'evento continuano a uscire.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```
