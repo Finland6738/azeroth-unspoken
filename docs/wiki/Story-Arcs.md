@@ -20,9 +20,9 @@ At most **two stories** are under way at the same time (you can lower it to one)
 |---|---|---|
 | **The Path Found Again** | `path` | You go back to the starting zone of your race, after level 12. A story about who you were and who you are. |
 | **A Familiar Face** | `knownface` | After level 5, an innkeeper, merchant, trainer, flight master or banker you keep meeting stops being a stranger. It grows as you get to know each other. |
-| **The Place of the Fall** | `fallen` | Your first death after level 10. You go back to where you fell, and carry it with you as you go on. It never begins if your character avoids the topic of death. |
+| **The Place of the Fall** | `fallen` | Your first death after level 10. You go back to where you fell, and carry it with you as you go on. It closes at your next level, or, at the maximum level where there is none, at a change of zone an hour after you went back. It never begins if your character avoids the topic of death. |
 | **The Three Gates** | `capitals` | After level 10, having visited two capitals, you walk into a third. A story about what one looks for in passing city gates. |
-| **Nemeses** | `nemesis` | An elite or rare NPC kills you in the open world. One story **for each** nemesis, *The Shadow of …* with its name, at most three at a time: *the mark*, *the long shadow*, *the feud* as it keeps bringing you down, concluded by its fall at your hand. See [[Relationships|Relationships]]. It never begins if your character avoids the topic of death. |
+| **Nemeses** | `nemesis` | An elite or rare NPC kills you in the open world. One story **for each** nemesis, *The Shadow of …* with its name, at most three at a time (more killers wait for a free place, the ten most recent are kept): *the mark*, *the long shadow*, *the feud* as it keeps bringing you down, concluded by its fall at your hand. See [[Relationships|Relationships]]. It never begins if your character avoids the topic of death. |
 
 ## How to use it
 

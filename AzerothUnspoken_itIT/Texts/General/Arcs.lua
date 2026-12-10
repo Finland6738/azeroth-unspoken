@@ -48,7 +48,7 @@ NS:AddArcTexts("itIT", {
 		summary = "Una caduta lascia un segno nel luogo in cui è avvenuta. Una storia breve su come tornarci e su ciò che ci si porta dietro quando si prosegue.",
 		states = {
 			DISCOVERED = "C'è stata una caduta, e poi un ritorno in piedi. Il luogo aspetta di essere rivisto: la storia prosegue quando ci tornerai.",
-			REFLECTED = "Hai rivisto il luogo della caduta e scelto come starci. Resta da proseguire: al prossimo livello la storia si chiude.",
+			REFLECTED = "Hai rivisto il luogo della caduta e scelto come starci. Resta da proseguire: al prossimo livello, o in cammino dopo un'ora, la storia si chiude.",
 			RESOLVED = "Hai proseguito. Un ricordo di questa storia resta nel diario.",
 		},
 		choices = {

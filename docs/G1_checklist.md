@@ -1882,6 +1882,34 @@ Costruito e provato solo fuori dal gioco.
   solleva un errore e una cornice con `weight = "heavy"`. **Atteso:** `/au debug` elenca l'errore sotto `conditions` (una
   volta, con il conteggio); `/au validate` segnala la cornice; le frasi dell'evento continuano a uscire.
 
+## FX8: archi, condivisione e comandi (step FX-8: issue #387, #428, #415, #417, #456, #462, #477)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX8.1 · La caduta al livello massimo (#387).** Con un personaggio al livello massimo: muori, torna nel luogo della morte
+  e scegli nell'arco del luogo della caduta (`/au stories`). Poi, dopo un'ora, cambia zona. **Atteso:** l'arco passa a
+  «Concluso» al cambio di zona (con il racconto di chiusura nel diario); prima dell'ora non cambia. **Segnala:** se l'arco
+  resta a «Riflessione» per sempre.
+- **FX8.2 · Troppi nemici in attesa (#428).** Con tre nemesi attive, fatti uccidere da altri mostri elite o rari
+  (almeno dodici in tutto, anche in più sessioni). **Atteso:** `/au stories list` ne mostra al massimo dieci in attesa e
+  le tre storie in corso restano; dopo `/reload` nessuna storia in corso sparisce.
+- **FX8.3 · Tutto in condivisione (#415).** Con la lista condivisa accesa e un secondo personaggio con molte persone,
+  `/au relationships share all` dal primo e dal secondo. **Atteso:** la lista dell'account non supera 300 persone; il
+  messaggio dice quante sono rimaste al personaggio; `/au relationships add` non risponde «limite» finché le persone sono
+  meno di 300.
+- **FX8.4 · Omonimi di reami diversi (#417).** Aggiungi `Nome-RealmA` e `Nome-RealmB`, poi `/au relationships note Nome
+  ciao` e `/au relationships remove Nome`. **Atteso:** il comando elenca i due e chiede il nome completo, senza scegliere
+  a caso; con `Nome-RealmA` funziona.
+- **FX8.5 · Il ruolo con l'interfaccia italiana (#456).** Con l'interfaccia in italiano: `/au talk role cuoco`.
+  **Atteso:** l'errore elenca `innkeeper, merchant, guard, flightmaster, trainer, banker`, e `/au talk role innkeeper`
+  funziona.
+- **FX8.6 · Valori che non vanno (#462).** `/au intensity forte`, `/au cooldown presto`, `/au chance zonee 50`,
+  `/au chance zone molto`, e la parola vecchia «info» dopo `/au`. **Atteso:** un errore chiaro per i primi quattro e
+  nessuna impostazione cambiata; per la parola «info» il suggerimento è `/au about`.
+- **FX8.7 · L'offerta del dialogo scade (#477).** Apri un mercante (compare il pulsante del dialogo), riapri lo stesso
+  mercante dopo dieci secondi e non toccare il pulsante. **Atteso:** il pulsante sparisce da solo, venti secondi dopo
+  l'ultima apertura. Lo stesso per un dialogo aperto e fermo (due minuti).
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

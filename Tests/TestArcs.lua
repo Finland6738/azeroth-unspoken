@@ -608,6 +608,34 @@ T.run("il luogo della caduta: apertura dalla morte, ritorno e chiusura con il li
 	T.eq(State("fallen"), "RESOLVED", "il livello chiude l'arco")
 end)
 
+T.run("il luogo della caduta: al livello massimo si chiude anche con un cambio di zona (FX-8, #387)", function()
+	Fresh()
+	P.level = 60
+	P.zone = "Durotar"
+	local item = SA:Ensure("fallen")
+	item.state, item.since, item.t = "REFLECTED", time(), { DISCOVERED = time() - 100, REFLECTED = time() }
+	item.choices.stance = "onward"
+	-- the step is a real one of the definition: a zone change after a long wait, next to the level
+	local steps = SA.defs.fallen.steps
+	T.eq(#steps, 4, "the fallen arc has a second closing step")
+	T.ok(steps[4].from == "REFLECTED" and steps[4].to == "RESOLVED" and steps[4].on[1] == "zone" and steps[4].wait >= 1800,
+		"a zone change after a wait closes it")
+	Zone("The Barrens", 700)
+	T.eq(State("fallen"), "REFLECTED", "too soon after the reflection: the arc stays")
+	Zone("Durotar", 1900)
+	Zone("The Barrens", 1900)
+	T.eq(State("fallen"), "RESOLVED", "no level to come, but a zone change an hour later closes the arc")
+	T.ok(LM:HasFlag("arc_fallen_resolved"), "the memory flag of the end")
+	-- the level still closes it when it comes first
+	Fresh()
+	item = SA:Ensure("fallen")
+	item.state, item.since, item.t = "REFLECTED", time(), { REFLECTED = time() }
+	ADVANCE(310)
+	FIRE("PLAYER_LEVEL_UP", 31)
+	ADVANCE(5)
+	T.eq(State("fallen"), "RESOLVED", "the level closes it as before")
+end)
+
 T.run("un argomento evitato dal personaggio: l'arco non si apre", function()
 	Fresh()
 	NS.Personality:SetTrait("avoid", { death = true })

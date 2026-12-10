@@ -48,7 +48,7 @@ NS:AddArcTexts("enUS", {
 		summary = "A fall leaves a mark on the place where it happened. A short story about going back, and about what you carry with you when you go on.",
 		states = {
 			DISCOVERED = "There was a fall, and then a return to your feet. The place waits to be seen again: the story goes on when you go back.",
-			REFLECTED = "You have seen the place of the fall again and chosen how to stand in it. What remains is to go on: at the next level the story closes.",
+			REFLECTED = "You have seen the place of the fall again and chosen how to stand in it. What remains is to go on: at the next level, or on the road an hour later, the story closes.",
 			RESOLVED = "You went on. A memory of this story stays in the journal.",
 		},
 		choices = {

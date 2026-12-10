@@ -83,6 +83,7 @@ SA.VERSION = 2                   -- forma dei dati in AzerothUnspokenCharacterDB
 SA.ID_LEN = 12
 SA.MAX_INSTANCES = 5             -- il massimo di `instances` di un arco
 SA.KEEP_CLOSED = 20              -- storie chiuse (o saltate) tenute per un arco per più soggetti: le più vecchie vanno
+SA.MAX_WAITING = 10              -- storie disponibili (senza posto) di un arco per più soggetti: le più vecchie vanno (FX-8, #428)
 SA.STATE_LEN = 10
 SA.MAX_ITEMS = 100
 SA.MAX_OPTIONS = 3
@@ -584,7 +585,29 @@ function SA:Sanitize()
 		if type(id) == "string" and SplitKey(id) then table.insert(stories, id) else table.insert(keys, tostring(id)) end
 	end
 	table.sort(keys)
-	table.sort(stories)
+	-- il limite di MAX_ITEMS taglia le ultime: prima le storie in corso, poi quelle disponibili, poi le chiuse (le più
+	-- recenti per prime), mai in ordine alfabetico (FX-8, #428)
+	local function Rank(raw)
+		if type(raw) ~= "table" then return 3 end
+		if raw.state == "RESOLVED" or raw.mode == "skipped" or raw.mode == "off" then return 2 end
+		if raw.waiting == true and (raw.state == nil or raw.state == "LOCKED") then return 1 end
+		return 0
+	end
+	local function Recent(raw)
+		if type(raw) ~= "table" then return 0 end
+		local t = type(raw.t) == "table" and raw.t.LOCKED
+		for _, v in ipairs({ raw.ended, raw.since, t }) do
+			if IsNumber(v) and v > 0 then return v end
+		end
+		return 0
+	end
+	table.sort(stories, function(x, y)
+		local rx, ry = Rank(a.items[x]), Rank(a.items[y])
+		if rx ~= ry then return rx < ry end
+		local tx, ty = Recent(a.items[x]), Recent(a.items[y])
+		if tx ~= ty then return tx > ty end
+		return x < y
+	end)
 	for _, id in ipairs(stories) do table.insert(keys, id) end
 	for _, id in ipairs(keys) do
 		local raw = a.items[id]
@@ -618,26 +641,37 @@ function SA:Item(id)
 	return a and a.items[id] or nil
 end
 
----Tiene al massimo KEEP_CLOSED storie chiuse o saltate di un arco per più soggetti: le più vecchie vanno. Le storie in
----corso, sospese o disponibili restano tutte (sono al massimo `instances`, più quelle che aspettano).
+---Tiene al massimo KEEP_CLOSED storie chiuse o saltate e al massimo MAX_WAITING storie disponibili (senza posto) di un
+---arco per più soggetti: le più vecchie vanno. Le storie in corso o sospese restano tutte (sono al massimo `instances`).
 ---@param id string
+---@param keep? string una storia che non va mai tolta (quella appena messa in attesa)
 ---@return integer removed
-function SA:TrimInstances(id)
+function SA:TrimInstances(id, keep)
 	local a = self:Data()
 	if not a or self.readOnly then return 0 end
-	local closed = {}
+	local closed, waiting = {}, {}
 	for _, key in ipairs(self:InstanceKeys(id)) do
 		local item = a.items[key]
-		if item.state == "RESOLVED" or item.mode == "skipped" or item.mode == "off" then table.insert(closed, key) end
+		if item.state == "RESOLVED" or item.mode == "skipped" or item.mode == "off" then
+			table.insert(closed, key)
+		elseif item.state == "LOCKED" and item.waiting then
+			table.insert(waiting, key)
+		end
 	end
-	if #closed <= self.KEEP_CLOSED then return 0 end
-	table.sort(closed, function(x, y)
-		local tx, ty = a.items[x].ended or a.items[x].since or 0, a.items[y].ended or a.items[y].since or 0
-		if tx ~= ty then return tx > ty end
-		return x < y
-	end)
-	for i = self.KEEP_CLOSED + 1, #closed do a.items[closed[i]] = nil end
-	return #closed - self.KEEP_CLOSED
+	local removed, keepKey = 0, keep
+	local function Cut(list, limit, stamp)
+		if #list <= limit then return end
+		table.sort(list, function(x, y)
+			local tx, ty = x == keepKey and math.huge or stamp(a.items[x]), y == keepKey and math.huge or stamp(a.items[y])
+			if tx ~= ty then return tx > ty end
+			return x < y
+		end)
+		for i = limit + 1, #list do a.items[list[i]] = nil end
+		removed = removed + #list - limit
+	end
+	Cut(closed, self.KEEP_CLOSED, function(item) return item.ended or item.since or 0 end)
+	Cut(waiting, self.MAX_WAITING, function(item) return item.t and item.t.LOCKED or 0 end)
+	return removed
 end
 
 -- la voce dell'arco, creata se manca (solo per un arco registrato e valido, o per una sua storia)
@@ -869,7 +903,9 @@ function SA:Apply(def, idx, opts)
 		-- l'evento d'apertura c'è stato: se i posti sono finiti l'arco resta disponibile e lo avvia il giocatore
 		if not self:HasSlotFor(def) then
 			item.waiting, item.waitStep = true, idx
+			item.t.LOCKED = item.t.LOCKED or now          -- da quando aspetta: la più vecchia va per prima (FX-8, #428)
 			if def.subject == "npc" and extra and extra.arcNpc then item.subject = CleanSubject(extra.arcNpc) end
+			if def.base then self:TrimInstances(def.base, def.id) end
 			Log(self, def.id, from, from, "waiting")
 			Notice(self, "arc_notice_available", def)
 			Refresh()
@@ -891,6 +927,7 @@ function SA:Apply(def, idx, opts)
 	item.t[step.to] = now
 	if opts.choice then item.choices[opts.choice.key] = opts.choice.option end
 	item.pending, item.waiting, item.waitStep = nil, nil, nil
+	item.t.LOCKED = nil
 	if from == "LOCKED" and def.subject == "npc" then
 		item.subject = CleanSubject(extra and extra.arcNpc) or item.subject
 	end

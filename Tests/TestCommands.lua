@@ -524,6 +524,47 @@ T.run("/au memoria, /au ignora, /au cooldown", function()
 	T.eq(NS.db.pacing.globalCooldownSeconds, 0, "cooldown 0")
 end)
 
+T.run("FX-8 #462: intensity, cooldown and chance answer an error to a value they cannot use", function()
+	for _, lang in ipairs({ "it", "en" }) do
+		Fresh()
+		NS.db.locale = lang
+		local out = Cmd("intensity loud")
+		T.ok(out:find("loud", 1, true) and out:find(NS:L("values_number_0_100"), 1, true), lang .. ": intensity: an error with the allowed values: " .. out)
+		T.eq(NS.db.intensity, 50, lang .. ": and nothing changed")
+		out = Cmd("intensity 70")
+		T.eq(NS.db.intensity, 70, lang .. ": a number still works")
+		T.ok(not out:find(NS:L("values_number_0_100"), 1, true), lang .. ": with no error")
+		out = Cmd("intensity")
+		T.ok(not out:find(NS:L("values_number_0_100"), 1, true), lang .. ": no argument: it only says the value")
+		out = Cmd("cooldown soon")
+		T.ok(out:find("soon", 1, true) and out:find(NS:L("values_number_0_3600"), 1, true), lang .. ": cooldown: an error: " .. out)
+		T.eq(NS.db.pacing.globalCooldownSeconds, 0, lang .. ": nothing changed")
+		out = Cmd("cooldown 12")
+		T.eq(NS.db.pacing.globalCooldownSeconds, 12, lang .. ": a number still works")
+		-- chance: an event nobody declared is not saved; a word as a value is an error
+		out = Cmd("chance zonee 50")
+		T.ok(out:find("zonee", 1, true), lang .. ": an unknown event is named: " .. out)
+		T.eq(NS.db.chance.zonee, nil, lang .. ": and not saved")
+		out = Cmd("chance zone lots")
+		T.ok(out:find("lots", 1, true) and out:find(NS:L("values_number_0_100"), 1, true), lang .. ": a word as a value: " .. out)
+		T.eq(NS.db.chance.zone, nil, lang .. ": nothing saved")
+		Cmd("chance zone 55")
+		T.eq(NS.db.chance.zone, 55, lang .. ": a known event with a number is saved")
+		Cmd("chance battlecry 20")
+		T.eq(NS.db.chance.battle, 20, lang .. ": the manual word maps to its event")
+		out = Cmd("chance zone")
+		T.ok(out:find("chance <event>", 1, true) ~= nil, lang .. ": one word: the usage, not a list: " .. out)
+	end
+	-- the hint of 'info' points to about, which exists, and not to stats
+	NS.db.locale = "en"
+	local out = Cmd("info")
+	T.ok(out:find("/au about", 1, true) and not out:find("/au stats", 1, true), "info suggests /au about: " .. out)
+	T.ok(Commands.byName[Commands.HINTS.info] ~= nil, "and every hint names a real command")
+	for word, target in pairs(Commands.HINTS) do
+		T.ok(Commands.byName[target] ~= nil, "the hint '" .. word .. "' names a real command: " .. target)
+	end
+end)
+
 T.run("/au off e /au on: il Narrative Director risponde 'disabled'", function()
 	Fresh()
 	local ctx = NS:BuildContext()

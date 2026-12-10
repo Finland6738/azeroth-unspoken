@@ -45,9 +45,19 @@ local function Preview(event)
 	if emote then NS:Print("|cffff8040/e|r " .. (ctx.player or "") .. " " .. emote) end   -- colour-ok: the game's emote orange in the chat frame
 end
 
-local function SetChance(event, value)
-	value = tonumber(value)
-	if value and (value ~= value or value == math.huge or value == -math.huge) then value = nil end   -- nan, inf: non sono percentuali
+local function SetChance(event, value, text)
+	local number = tonumber(value)
+	if number and (number ~= number or number == math.huge or number == -math.huge) then number = nil end   -- nan, inf: non sono percentuali
+	-- #462: a word it does not understand answers with an error, and an event nobody declared is not saved
+	if event and not number then
+		NS:Print(NS:L("invalid_value", tostring(value), NS:L("values_number_0_100")))
+		return
+	end
+	if event and not (NS.Engine.events[event] or NS.DEFAULT_CHANCE[event] or NS.db.chance[event] ~= nil) then
+		NS:Print(NS:L("chance_unknown_event", text or event))
+		return
+	end
+	value = number
 	if not event or not value then
 		local keys = {}
 		for ev in pairs(NS.DEFAULT_CHANCE) do keys[ev] = true end
@@ -285,8 +295,10 @@ local function Name(rest, db)
 end
 
 local function Intensity(rest, db)
-	local n = tonumber(rest)
-	if n then NS.Config:Set("intensity", n) end
+	-- #462: a value that is not a number answers with an error and changes nothing
+	if rest ~= "" and not NS.Config:Set("intensity", rest) then
+		NS:Print(NS:L("invalid_value", rest, NS:L("values_number_0_100")))
+	end
 	NS:Print(NS:L("intensity_now", db.intensity))
 end
 
@@ -435,11 +447,14 @@ Commands.list = {
 	end, usage = "test <event>", desc = "help_test", group = "diagnostics" },
 	{ name = "chance", fn = function(rest)
 		local ev, v = rest:match("^([^ ]+) +([^ ]+)$")
-		SetChance(ev and (MANUAL[NS.Lower(ev)] or NS.Lower(ev)), v)
+		if rest ~= "" and not ev then PrintHelp("chance") return end   -- one word: usage, not a list
+		SetChance(ev and (MANUAL[NS.Lower(ev)] or NS.Lower(ev)), v, ev)
 	end, usage = "chance <event> <0-100>", desc = "help_chance", group = "narrator" },
 	{ name = "cooldown", fn = function(rest, db)
 		-- stessi limiti delle impostazioni (0-3600): un valore non valido (nan) non cambia nulla
-		NS.Config:Set("pacing.globalCooldownSeconds", rest)
+		if rest ~= "" and not NS.Config:Set("pacing.globalCooldownSeconds", rest) then
+			NS:Print(NS:L("invalid_value", rest, NS:L("values_number_0_3600")))
+		end
 		NS:Print(NS:L("cooldown_now", db.pacing.globalCooldownSeconds))
 	end, usage = "cooldown <seconds>", desc = "help_cooldown", group = "narrator" },
 	{ name = "ignore", fn = Ignore, usage = "ignore <spell>", desc = "help_ignore", group = "narrator" },
@@ -519,7 +534,7 @@ Commands.HINTS = {
 	archi = "stories", benvenuto = "wizard", annulla = "cancel", scarta = "cancel", altra = "another", copia = "copy",
 	dire = "speak", invia = "speak", prova = "test", evento = "event", incanta = "cast", ignora = "ignore",
 	pulsante = "button", pacchetti = "packs", pacchetto = "pack", valida = "validate", controlla = "validate",
-	info = "stats", memoria = "memory", opzioni = "options", lingua = "language", canale = "channel", modo = "mode",
+	info = "about", memoria = "memory", opzioni = "options", lingua = "language", canale = "channel", modo = "mode",
 	chat = "mode", intensita = "intensity", ["intensità"] = "intensity", profondita = "depth", ["profondità"] = "depth",
 	letterarie = "literary", poesia = "literary", bardo = "bard", canta = "bard", romanticismo = "romance", amore = "romance", nome = "name", cognome = "name",
 	pausa = "pause", narratore = "narrator", anima = "soul", profilo = "soul", saluto = "greet", addio = "farewell",

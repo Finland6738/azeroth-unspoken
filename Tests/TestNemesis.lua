@@ -371,6 +371,29 @@ end)
 ---------------------------------------------------------------------------
 -- Meeting it again
 ---------------------------------------------------------------------------
+T.run("FX-8 (#428): the stories that wait for a slot are capped, the oldest go", function()
+	Fresh()
+	for i = 1, 3 do
+		KilledBy(Mob(70200 + i))
+		Revive()
+	end
+	T.eq(SA:InstanceCount("nemesis"), 3, "three live nemeses")
+	for i = 1, SA.MAX_WAITING + 3 do
+		KilledBy(Mob(71000 + i))
+		Revive()
+	end
+	local waiting = 0
+	for _, key in ipairs(SA:InstanceKeys("nemesis")) do
+		if SA:Item(key).waiting then waiting = waiting + 1 end
+	end
+	T.eq(waiting, SA.MAX_WAITING, "no more than MAX_WAITING wait")
+	T.eq(SA:Item(Key(71001)), nil, "the oldest one that waited went")
+	T.ok(SA:Item(Key(71000 + SA.MAX_WAITING + 3)) ~= nil, "the newest one waits")
+	T.eq(SA:InstanceCount("nemesis"), 3, "the live ones are untouched")
+	T.ok(SA:State(Key(70201)) ~= "LOCKED", "and still live")
+	T.eq(#NS.Diagnostics.errors, 0, "no Lua error")
+end)
+
 T.run("meeting a nemesis again: a line, not too often", function()
 	Fresh()
 	local t = Mob(70030, { name = "Gravemaw" })
@@ -597,6 +620,34 @@ T.run("saved data: version 2, stories by NPC, trimmed and kept apart", function(
 	T.eq(NS.cdb.arcs.items["nemesis#1001"], nil, "the oldest went first")
 	T.ok(NS.cdb.arcs.items["nemesis#" .. (1000 + SA.KEEP_CLOSED + 5)] ~= nil, "the newest stays")
 	T.eq(SA:State("path"), "DISCOVERED", "an arc keeps its place")
+	-- FX-8 (#428): the cut at MAX_ITEMS keeps the live stories first, then the waiting ones, then the closed (never by
+	-- the alphabet), and a nemesis arc keeps at most MAX_WAITING stories that wait for a slot
+	items = { path = { state = "DISCOVERED", mode = "active", since = 1, t = {}, choices = {} } }
+	for i = 1, SA.MAX_ITEMS do
+		items[("nemesis#%d"):format(1000 + i)] = { state = "RESOLVED", mode = "active", since = i, ended = i, t = { RESOLVED = i }, choices = {} }
+	end
+	items["nemesis#99999"] = { state = "MARKED", mode = "active", since = 5, t = { MARKED = 5 }, choices = {}, subject = { npcID = 99999 } }
+	items["nemesis#98888"] = { state = "LOCKED", mode = "active", since = 0, t = { LOCKED = 7 }, choices = {}, waiting = true, waitStep = 1,
+		subject = { npcID = 98888 } }
+	NS.cdb.arcs = { version = 2, items = items }
+	SA:Sanitize()
+	T.ok(NS.cdb.arcs.items["nemesis#99999"] ~= nil, "a live story sorts last by key and still survives the cut")
+	T.ok(NS.cdb.arcs.items["nemesis#98888"] ~= nil, "so does a waiting one")
+	T.eq(NS.cdb.arcs.items.path.state, "DISCOVERED", "and the arc")
+	items = {}
+	for i = 1, SA.MAX_WAITING + 4 do
+		items[("nemesis#%d"):format(2000 + i)] = { state = "LOCKED", mode = "active", since = 0, t = { LOCKED = i }, choices = {},
+			waiting = true, waitStep = 1, subject = { npcID = 2000 + i } }
+	end
+	NS.cdb.arcs = { version = 2, items = items }
+	SA:Sanitize()
+	local waiting = 0
+	for key, item in pairs(NS.cdb.arcs.items) do
+		if key:find("^nemesis#") and item.waiting then waiting = waiting + 1 end
+	end
+	T.eq(waiting, SA.MAX_WAITING, "the waiting stories are capped per arc at load")
+	T.eq(NS.cdb.arcs.items["nemesis#2001"], nil, "the oldest waiting one went first")
+	T.ok(NS.cdb.arcs.items["nemesis#" .. (2000 + SA.MAX_WAITING + 4)] ~= nil, "the newest stays")
 	-- a newer version is read only
 	NS.cdb.arcs = { version = 3, items = { ["nemesis#5"] = { state = "MARKED" } } }
 	SA:Sanitize()

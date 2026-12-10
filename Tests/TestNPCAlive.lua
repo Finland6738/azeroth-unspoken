@@ -368,6 +368,31 @@ T.run("una nuova offerta per lo stesso NPC non si accumula", function()
 	T.ok(not N:Offer(N:TestWho()), "un altro NPC non sostituisce un'offerta viva")
 end)
 
+T.run("FX-8 (#477): un'offerta rinnovata scade comunque, e un timer scattato in anticipo si riarma", function()
+	Fresh()
+	Talk(9100, "Mara", "MERCHANT_SHOW")
+	ADVANCE(N.OFFER_SECONDS - 5)
+	T.ok(N:Offer(N.session.who), "stesso NPC: l'offerta si rinnova")
+	ADVANCE(10)
+	T.eq(N.state, "offered", "il vecchio timer è scattato ma la scadenza è più in là: l'offerta vive")
+	ADVANCE(N.OFFER_SECONDS)
+	T.eq(N.state, "ended", "l'offerta rinnovata scade da sola")
+	T.eq(N.last.reason, "offer_expired", "motivo")
+	-- un timer che scatta un istante prima della scadenza non lascia il dialogo aperto per sempre
+	N:SetState("idle")
+	N:Start(N:TestWho())
+	N.session.deadline = N.session.deadline - 0.1       -- the timer fires 0.1 s after the deadline instead of on it...
+	ADVANCE(N.IDLE_SECONDS + 1)
+	T.eq(N.state, "ended", "scaduto")
+	N:SetState("idle")
+	N:Start(N:TestWho())
+	N.session.deadline = N.session.deadline + 0.1       -- ...or a hair before it: inside the slack, it still expires
+	ADVANCE(N.IDLE_SECONDS)
+	T.eq(N.state, "ended", "un istante in anticipo: scade lo stesso")
+	T.eq(N.last.reason, "idle", "motivo idle")
+	N:SetState("idle")
+end)
+
 T.run("un dialogo aperto e fermo scade dopo IDLE_SECONDS; ogni scelta rinnova l'attesa", function()
 	Fresh()
 	N:Start(N:TestWho())
@@ -581,6 +606,16 @@ T.run("il ruolo detto dall'utente vale come classificazione; lo stesso NPC resta
 	Talk(9300, "Oste del Ponte", "GOSSIP_SHOW")
 	T.eq(N.state, "idle", "gossip: ancora incerto")
 	T.ok(Cmd("talk role cuoco"):find(NS:L("npc_role_bad"), 1, true) ~= nil, "ruolo sconosciuto")
+	-- FX-8 (#456): the error names the words the command accepts, in every language (the command words are English)
+	for _, lang in ipairs({ "it", "en" }) do
+		NS.db.locale = lang
+		local msg = NS:L("npc_role_bad")
+		for _, word in ipairs({ "innkeeper", "merchant", "guard", "flightmaster", "trainer", "banker" }) do
+			T.ok(msg:find(word, 1, true) ~= nil, lang .. ": '" .. word .. "' is in the role error")
+			T.ok(Cmd("talk role " .. word):find(NS:L("npc_role_bad"), 1, true) == nil, lang .. ": and the command accepts it")
+		end
+	end
+	NS.db.locale = "it"
 	T.ok(Cmd("talk role innkeeper"):find("locandiere", 1, true) ~= nil, "ruolo accettato")
 	T.eq(R:Get("npc", 9300).role, "innkeeper", "salvato con la relazione")
 	T.eq(R:Get("npc", 9300).roleSource, "user", "come scelta dell'utente")

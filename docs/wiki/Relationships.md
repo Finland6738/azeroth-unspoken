@@ -299,7 +299,7 @@ How it works:
 - **Turning it on moves nothing.** What a character already chose stays its own. From then on, new people you add and new choices go to the account's list.
 - **A character's own choices win.** If a character has choices of its own for a person, those count for that character **as a whole** (they are not mixed with the account's, so a character that only wrote a note does not inherit the account's axes). Otherwise the shared choices count.
 - **Per person:** in the detail of a player, the button **Choices: shared / Choices: this character** switches it. *This character* gives it a copy of the shared choices to keep and ignores the shared ones from then on. *Shared* moves its choices into the account's list (replacing what was there). `/au relationships scope <name> shared|character` does the same.
-- **Move what you already have:** `/au relationships share all` moves the choices of this character into the shared list. Where the account already has choices for a person, **this character's own stay** and nothing is overwritten. You can repeat it.
+- **Move what you already have:** `/au relationships share all` moves the choices of this character into the shared list. Where the account already has choices for a person, **this character's own stay** and nothing is overwritten. You can repeat it. The account's list holds 300 people like the character's: when it is full the people left stay with this character (the command says how many), and `/au relationships scope <name> shared` answers that the list is full.
 - **Way back:** before turning it off, `/au relationships share copy` copies the shared choices into this character, so it keeps them. If you turn it off without copying, the shared list stays in the account, unused, and comes back if you turn it on again.
 - **Removing** a person while sharing is on removes them from the account's list, for all your characters, and every other character drops what it had noted about them only through the list when it next logs in. `/au relationships reset players` clears only this character's list; `/au relationships reset shared` clears the account's.
 
@@ -407,7 +407,7 @@ The list, People met and Options tabs also have **Export** (text to copy, in a w
 | `/au relationships guid on\|off\|clear` | the identity code: on or off (on by default); `clear` forgets every stored code |
 | `/au relationships reset [all\|npcs\|players\|shared]` | erases relationships (`shared`: the account's list); repeat within 30 s to confirm |
 
-Names can be `Name` or `Name-Realm`. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
+Names can be `Name` or `Name-Realm`; when a short name fits several people the command lists them and asks for the full one. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
 
 ## Examples
 

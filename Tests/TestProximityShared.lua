@@ -642,6 +642,38 @@ T.run("migration: sharing the character's list moves the choices, keeps what the
 	T.ok(Cmd("relationships share all"):find("0", 1, true), "the command answers")
 end)
 
+T.run("FX-8 (#415): sharing everything never takes the account's list over its limit", function()
+	Fresh()
+	local names = { "Aldric", "Brenna", "Cora", "Dave" }
+	for _, n in ipairs(names) do Person(n .. "-Stormrage", { trust = 60 }) end
+	SharingOn()
+	-- the account already holds three people from other characters, and the limit is five
+	for _, n in ipairs({ "Eve", "Finn", "Gwen" }) do
+		Shared().players[n .. "-Stormrage"] = { source = "user", user = { note = "From an alt" } }
+	end
+	local limit = R.MAX_PLAYERS
+	R.MAX_PLAYERS = 5
+	local moved, kept, skipped = R:ShareAll()
+	T.eq(moved, 2, "only two fit in the account's list")
+	T.eq(skipped, 2, "two are left with this character")
+	T.eq(kept, 0, "none kept")
+	T.eq(Count(Shared().players), 5, "the account's list is at the limit, not over it")
+	local left
+	for _, n in ipairs(names) do
+		local key = n .. "-Stormrage"
+		if R:ScopeOf(key) == "character" then left = key end
+	end
+	T.ok(left ~= nil and next(Rec(left).user) ~= nil, "a person left out keeps this character's own choices")
+	local ok, why = R:SetScope(left, "shared")
+	T.ok(not ok and why == "limit", "the scope of one person says 'limit' too: " .. tostring(why))
+	T.eq(Count(Shared().players), 5, "still five")
+	local out = Cmd("relationships scope " .. left .. " shared")
+	T.ok(out:find("5", 1, true) ~= nil, "the command tells the limit: " .. out)
+	out = Cmd("relationships share all")
+	T.ok(out:find("0", 1, true) ~= nil, "a second run has nothing more to move")
+	R.MAX_PLAYERS = limit
+end)
+
 T.run("turning it off loses nothing, and the way back (copy) keeps the choices in the character", function()
 	Fresh()
 	SharingOn()

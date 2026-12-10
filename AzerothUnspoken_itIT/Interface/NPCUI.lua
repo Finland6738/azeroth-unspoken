@@ -43,7 +43,7 @@ NS:RegisterLanguage("it", {
 		npc_already_open = "Un dialogo è già aperto: /au talk close lo chiude.",
 		npc_offer_on = "Quando apri il mercato, il volo, l'addestramento o parli con un NPC noto, compare il pulsante del dialogo ambientale.",
 		npc_offer_off = "Il pulsante del dialogo ambientale non compare più da solo: si apre con /au talk o con il tasto.",
-		npc_role_bad = "Ruoli: locandiere, mercante, guardia, volo, addestratore, banchiere.",
+		npc_role_bad = "Ruoli (le parole dei comandi sono sempre in inglese): innkeeper, merchant, guard, flightmaster, trainer, banker.",
 		npc_role_set = "Va bene: per l'addon è «%s». Vale come classificazione tua; si cambia con /au who trait role <ruolo>.",
 		npc_not_listed = "Questo NPC non è ancora nella lista delle relazioni: parlaci una volta con il dialogo di Blizzard e riprova.",
 	},
