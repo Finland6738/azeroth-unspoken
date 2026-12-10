@@ -88,9 +88,9 @@ UI-AC0 (docs only) is done. UI-AC1 starts after release 0.3.5.
 | **FX-3 Memory and places** | #333 B-05, #334 B-06, #335 B-07 and #258, #407 B-44, #405 B-43, #411 B-46, #476 M-06 | done (#539) |
 | **FX-4 Commands, saved data and the zip** | #391 B-36 (the licence in the zip, needed before any release), #389 B-35, #359 B-20, #361 B-21, #363 B-22, #369 B-25, #471 M-01, #474 M-04, #446 B-64, #485 M-15 | done (#541) |
 | **FX-5 Narrator, bard and docs truth** | #336 B-08, #337 B-09, #341 B-11, #473 M-03, #430 B-56, #434 B-58, #478 M-08; #399 B-40, #484 M-14, #397 B-39, #486 M-16 (the history moved to [docs/roadmap-history.md](docs/roadmap-history.md)), #536 (pause freezes the line, resume continues it; ADR 0065) | done (#542) |
-| **FX-6 Relationships, NPCs and companion** | #347 B-14, #349 B-15, #351 B-16, #355 B-18, #421 B-51, #422 B-52, #426 B-54, #432 B-57, #482 M-12, #487 M-17, #481 M-11; #540 (the Italian place names) | Opus · medium |
-| **FX-7 Engine, director and events** | #357 B-19, #393 B-37, #395 B-38, #436 B-59, #438 B-60, #440 B-61, #442 B-62, #475 M-05, #472 M-02, #401 B-41, #403 B-42, #409 B-45, #419 B-50 | Opus · medium |
-| **FX-8 Arcs, sharing and commands** | #387 B-34, #428 B-55, #415 B-48, #417 B-49, #456 B-69, #462 B-72, #477 M-07 | Sonnet · high |
+| **FX-6 Relationships, NPCs and companion** | #347 B-14, #349 B-15, #351 B-16, #355 B-18, #421 B-51, #422 B-52, #426 B-54, #432 B-57, #482 M-12, #487 M-17, #481 M-11; #540 (the Italian place names) | done (#545, #546) |
+| **FX-7 Engine, director and events** | #357 B-19, #393 B-37, #395 B-38, #436 B-59, #438 B-60, #440 B-61, #442 B-62, #475 M-05, #472 M-02, #401 B-41, #403 B-42, #409 B-45, #419 B-50 | done (#547) |
+| **FX-8 Arcs, sharing and commands** | #387 B-34, #428 B-55, #415 B-48, #417 B-49, #456 B-69, #462 B-72, #477 M-07 | done (#548) |
 | **Waves W32–W35** | One wave per session, in the order of `docs/content/WAVES.md`, after FX-8 (never while an FX step is open) | as each wave says |
 | **Release 0.3.5** | The release PR (every `.toc`, CHANGELOG `[0.3.5]` with the "Upgrading from 0.3.x" notes for the LANG install, README status) and the GitHub release. Owner's go; smoke test recommended (the install changed with LANG). | Sonnet · medium |
 
