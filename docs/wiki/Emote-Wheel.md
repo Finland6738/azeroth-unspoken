@@ -21,6 +21,8 @@ pretends to be a train or moos, without typing `/dance` in the chat box.
 To **cancel**, move back to the centre (the circle with a cross; the text under the wheel says *Cancel*) and let go there.
 Nothing is played.
 
+Nothing is lit until you have moved the mouse. Near a screen edge the wheel is kept on the screen, so it may open a little away from the cursor: a quick tap of the key there plays nothing, and once you move, the lit slice is the one under the cursor on the wheel you see.
+
 ![Illustrative mockup: the cursor in the centre, nothing lit](../design/mockups/png/emote-wheel-cancel.png)
 
 *Illustrative mockup, not an in-game screenshot: released here, the wheel closes and plays nothing.*

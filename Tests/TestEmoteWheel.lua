@@ -255,6 +255,61 @@ T.run("hold to open at the cursor, move to light a slice, release to play it", f
 	Reset()
 end)
 
+T.run("near a screen edge a quick tap selects nothing (#373)", function()
+	-- the wheel is kept on the screen, so its centre can be far from the cursor: the cursor is what counts
+	for _, c in ipairs({ { 512, 5, "bottom" }, { 512, 763, "top" }, { 5, 384, "left" }, { 1019, 384, "right" },
+		{ 5, 5, "bottom-left corner" }, { 1019, 763, "top-right corner" } }) do
+		Reset()
+		CURSOR[1], CURSOR[2] = c[1], c[2]
+		Wheel:Press()
+		local st = Wheel.state
+		T.ok(Wheel:IsOpen(), c[3] .. ": open")
+		T.ok(math.abs(st.cx - c[1]) + math.abs(st.cy - c[2]) > st.dead, c[3] .. ": the centre is moved away from the cursor")
+		T.eq(st.lit, nil, c[3] .. ": nothing lit when it opens")
+		Wheel.frame.scripts.OnUpdate(Wheel.frame, 0.016)
+		T.eq(st.lit, nil, c[3] .. ": nothing lit a frame later, the mouse has not moved")
+		T.eq(Wheel:Release(), "cancel", c[3] .. ": a quick tap cancels")
+		T.eq(#EMOTES_DONE, 0, c[3] .. ": nothing sent")
+	end
+	Reset()
+end)
+
+T.run("near a screen edge, moving past the dead zone lights the slice under the cursor (#373)", function()
+	Reset()
+	CURSOR[1], CURSOR[2] = 512, 5
+	Wheel:Press()
+	local st = Wheel.state
+	local function Move(dx, dy)
+		CURSOR[1], CURSOR[2] = 512 + dx, 5 + dy
+		Wheel.frame.scripts.OnUpdate(Wheel.frame, 0.016)
+	end
+	Move(0, st.dead - 5)
+	T.eq(st.lit, nil, "inside the dead zone from where it opened: nothing")
+	Move(0, st.dead + 5)
+	-- the wheel is drawn above the cursor, so the cursor is below its centre: the slice at the bottom
+	T.ok(st.cy > 5 + st.dead, "the wheel is drawn higher than the cursor")
+	T.eq(st.lit, 5, "the slice under the cursor on the wheel as drawn")
+	Move(0, st.cy - 5 + 80)
+	T.eq(st.lit, 1, "above the wheel's centre: slice 1")
+	Move(st.cx - 512 + 80, st.cy - 5)
+	T.eq(st.lit, 3, "to the right of the wheel's centre: slice 3")
+	T.eq(Wheel:Release(), "BOW", "released there: that emote")
+	Reset()
+	-- the cursor cannot be read when the wheel opens: nothing is chosen until it has been seen and has moved
+	CURSOR[1], CURSOR[2] = nil, nil
+	Wheel:Press()
+	T.ok(Wheel:IsOpen(), "opens at the centre of the screen")
+	T.eq(Wheel:Release(), "cancel", "no reading at all: cancelled")
+	Reset()
+	CURSOR[1], CURSOR[2] = nil, nil
+	Wheel:Press()
+	CURSOR[1], CURSOR[2] = 100, 100
+	Wheel.frame.scripts.OnUpdate(Wheel.frame, 0.016)
+	T.eq(Wheel.state.lit, nil, "the first reading is the starting point")
+	T.eq(Wheel:Release(), "cancel", "released there: cancelled")
+	Reset()
+end)
+
 T.run("releasing in the dead zone cancels; a release with nothing open does nothing", function()
 	Reset()
 	AzerothUnspoken_EmoteWheel("down")

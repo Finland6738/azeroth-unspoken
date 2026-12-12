@@ -270,6 +270,25 @@ local function Screen()
 	return (tonumber(UIParent:GetWidth()) or 1024) * ps / fs, (tonumber(UIParent:GetHeight()) or 768) * ps / fs
 end
 
+-- Points the wheel at the cursor, if the player has moved it beyond the dead zone from where it was when the wheel opened.
+-- Until then nothing is lit: near a screen edge the wheel is drawn away from the cursor, and the offset from its centre
+-- would already be past the dead zone. After that the slice is the one under the cursor on the wheel as drawn.
+-- When the client could not say where the cursor was at the start, the first reading is the starting point.
+function Wheel:Follow(quiet)
+	local x, y = Cursor()
+	if not x then return end
+	if not st.armed then
+		if not st.ox then
+			st.ox, st.oy = x, y
+			return
+		end
+		local dx, dy = x - st.ox, y - st.oy
+		if dx * dx + dy * dy < st.dead * st.dead then return end
+		st.armed = true
+	end
+	self:Point(x - st.cx, y - st.cy, quiet)
+end
+
 -- --- open, follow, close ------------------------------------------------------------------------------------------------
 
 ---Whether the wheel is on screen and choosing.
@@ -288,6 +307,7 @@ function Wheel:Open()
 	Layout(st.n, st.dead, Labels())
 	local sw, sh = Screen()
 	local x, y = Cursor()
+	local x_read, y_read = x, y
 	if not x then x, y = sw / 2, sh / 2 end
 	st.cx, st.cy = M.Clamp(x, y, st.r, sw, sh)
 	frame:ClearAllPoints()
@@ -299,7 +319,8 @@ function Wheel:Open()
 	end
 	st.open, st.openedAt, st.lit = true, Now(), nil
 	Light(nil)
-	if x then self:Point(x - st.cx, y - st.cy, true) end
+	-- where the cursor was when the wheel opened (nil: the client did not say); nothing is chosen until it has left this point
+	st.ox, st.oy, st.armed = x_read, y_read, false
 	Motion.PopIn(frame, Wheel.OPEN_TIME, Wheel.FROM_SCALE)
 	return true
 end
@@ -336,8 +357,7 @@ function Wheel:Update()
 			if now - st.notHeldSince >= Wheel.WATCH_GRACE then return self:Cancel() end
 		end
 	end
-	local x, y = Cursor()
-	if x then self:Point(x - st.cx, y - st.cy) end
+	self:Follow()
 end
 
 -- Closes with a fade-out (0.1 s); `now`: at once (the wheel is being hidden by the game anyway).
@@ -364,8 +384,7 @@ function Wheel:Release()
 		return "early"
 	end
 	if not st.open then return nil end
-	local x, y = Cursor()
-	if x then self:Point(x - st.cx, y - st.cy, true) end
+	self:Follow(true)
 	local token = st.lit and items[st.lit].token
 	Close(false)
 	if token then
