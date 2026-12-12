@@ -483,12 +483,9 @@ function W.Dialog(parent, name, opts)
 	end)
 	-- Esc while it asks cancels the question and nothing else: the key does not go on to the game, so the window under the
 	-- dialog stays open (the client's own Esc closes every window in UISpecialFrames at once). Any other key goes on.
-	d:EnableKeyboard(true)
-	if d.SetPropagateKeyboardInput then d:SetPropagateKeyboardInput(true) end
-	d:SetScript("OnKeyDown", function(self, key)
-		local escape = key == "ESCAPE"
-		if self.SetPropagateKeyboardInput then self:SetPropagateKeyboardInput(not escape) end
-		if escape then self:Answer(false) end
+	-- A fight cancels the question as Cancel does (#379; W.EscapeKey says what Esc does during it).
+	W.EscapeKey(d, function() d:Answer(false) end, function()
+		if d.question then d:Answer(false) end
 	end)
 	return d
 end

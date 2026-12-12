@@ -534,13 +534,9 @@ local function Build()
 
 	-- the keyboard: Esc is Skip (the defaults stay); every other key goes on to the game. Enter too (#367): it opens
 	-- the chat, and as a shortcut for Next a few presses closed the guide unread. The Next button advances.
-	frame:EnableKeyboard(true)
-	if frame.SetPropagateKeyboardInput then frame:SetPropagateKeyboardInput(true) end
-	frame:SetScript("OnKeyDown", function(self, key)
-		local escape = key == "ESCAPE"
-		if self.SetPropagateKeyboardInput then self:SetPropagateKeyboardInput(not escape) end
-		if escape then Wizard:Finish() end
-	end)
+	-- A fight leaves the guide open on its step (#379; W.EscapeKey says what Esc does during it): hiding it would mark it
+	-- as done, unread.
+	W.EscapeKey(frame, function() Wizard:Finish() end)
 	-- however it is closed, a closed guide counts as skipped: it does not come back at every login. Esc hides it through
 	-- UISpecialFrames (#174), and then ends it as Skip does. A guide hidden with the whole interface (Alt+Z, a
 	-- cinematic) is still shown: it does not end.
