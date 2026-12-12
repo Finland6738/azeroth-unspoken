@@ -5,6 +5,7 @@ The first time you enter the world with Azeroth Unspoken installed, a short guid
 ## How to use it
 
 - **Next** goes to the next step, **Back** to the previous one, and **Finish** (on the last step) closes the guide. **Enter** does nothing in the guide: it opens the chat, as usual.
+- **A fight does not close the guide**: it stays on its step, and every key goes to the game. During a fight **Esc** closes it through the game's own Esc, as *Skip* does.
 - **Every step can be skipped.** **Skip - keep the defaults** (and the **X** at the top right of the title band, and **Esc**) closes the guide at once and keeps what you have chosen so far; everything else stays at its default. The defaults are the safe ones: the narrator stays private and nothing goes to chat.
 - A row of numbered segments under the title shows where you are: the step you are on is the raised, bright one, and the chip in the title bar says it in words too (*step 3 of 7*). A click on a number jumps to that step; the answers are independent, so you can go in any order. You can drag the window to move it. It has the same frame as every other window of the addon, and its size follows the **Window scale** setting.
 - The texts you read before giving a consent (what may reach chat, reading others' Total RP 3, the social note) are in the normal text size, not the small one.

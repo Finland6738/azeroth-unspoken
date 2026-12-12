@@ -8,6 +8,18 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: keyboard in combat (#379, for 0.3.5)
+
+Finding B-30 of the review of 2026-12-06. Nothing of it has been tried in the game client, not even whether the client
+blocks the call in combat: the check is in [`docs/G1_checklist.md`](docs/G1_checklist.md), section FX11.
+
+- **Fixed (#379):** the confirmation dialogs and the first-run guide no longer call `SetPropagateKeyboardInput` in
+  combat, where the client may protect it and raise a blocked-action error on every key press. Keys never stay
+  swallowed in a fight. A dialog or a guide first built in combat takes the keyboard only when the fight ends.
+- **Changed:** when a fight starts, an open confirmation is cancelled, as **Cancel** does. The first-run guide stays
+  open on its step. During a fight **Esc** cannot be kept from the game: the game's own Esc closes the dialog together
+  with the window under it, or closes the guide as Skip does. Outside combat nothing changes.
+
 ### Fixed: first-run guide (#367, for 0.3.5)
 
 Finding B-24 of the review of 2026-12-06. Nothing of it has been tried in the game client: the check is in

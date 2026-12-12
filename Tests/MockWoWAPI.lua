@@ -420,9 +420,15 @@ function Widget:GetPoint()
 	if type(p[2]) == "table" then return p[1], p[2], p[3] or p[1], p[4] or 0, p[5] or 0 end
 	return p[1], self.parent or UIParent, p[1], p[2] or 0, p[3] or 0
 end
--- UI-5: a frame that takes the keyboard and lets a key go on or not (a Dialog's Esc): the tests read _s.propagate
+-- UI-5: a frame that takes the keyboard and lets a key go on or not (a Dialog's Esc): the tests read _s.propagate.
+-- #379: the client protects SetPropagateKeyboardInput in combat: a call made then changes nothing and is counted
+PROPAGATE_CALLS, PROPAGATE_BLOCKED = 0, 0
 function Widget:EnableKeyboard(v) self._s.keyboard = v end
-function Widget:SetPropagateKeyboardInput(v) self._s.propagate = v end
+function Widget:SetPropagateKeyboardInput(v)
+	PROPAGATE_CALLS = PROPAGATE_CALLS + 1
+	if P.combat then PROPAGATE_BLOCKED = PROPAGATE_BLOCKED + 1 return end
+	self._s.propagate = v
+end
 function Widget:SetScript(k, fn) self.scripts[k] = fn end
 function Widget:GetScript(k) return self.scripts[k] end
 function Widget:HookScript(k, fn) local old = self.scripts[k]; self.scripts[k] = function(...) if old then old(...) end fn(...) end end
@@ -710,6 +716,17 @@ function PRESS_ESCAPE()
 		if f and f:IsShown() then f:Hide(); closed = true end
 	end
 	return closed
+end
+-- #379: a key press with `frame` on screen, as the client gives it: a shown frame with the keyboard hears it and keeps it
+-- unless it was told to pass it on (the client's default keeps it). An Esc that reaches the game closes the frames of
+-- UISpecialFrames. True: the key reached the game.
+function PRESS_KEY(frame, key)
+	if frame:IsShown() and frame._s.keyboard then
+		if frame.scripts.OnKeyDown then frame.scripts.OnKeyDown(frame, key) end
+		if frame._s.propagate ~= true then return false end
+	end
+	if key == "ESCAPE" then PRESS_ESCAPE() end
+	return true
 end
 
 -- Profilo e sonda delle API (R0, #81 e #82). Ogni valore si cambia da un test; per provare un'API assente il test la

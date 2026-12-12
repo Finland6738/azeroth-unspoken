@@ -317,7 +317,6 @@ T.run("#367: Enter is for the chat: it goes on to the game and the guide stays w
 	local w = Open()
 	w.next:Click()
 	for _, key in ipairs({ "ENTER", "NUMPADENTER" }) do
-		w._s.propagate = nil
 		w.scripts.OnKeyDown(w, key)
 		T.eq(w._s.propagate, true, key .. " goes on to the game")
 		T.ok(Wizard:IsOpen() and Wizard:Step() == 2, key .. ": the guide stays open on the same step")

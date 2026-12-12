@@ -354,7 +354,7 @@ For an NPC the block underneath is **What the addon knows**: the level, the temp
 - **Forget observations** (asks for confirmation) erases only what the addon observed: the counts, the encounters and the facts. The person stays in your list with everything you chose.
 - **Remove person** (asks for confirmation) deletes the person and everything about them.
 
-Both have the red outline of the actions that lose data and **ask in a dialog** over the window: the question, a line saying what goes and that it cannot be undone, the action's own word as the red button and **Cancel**. **Esc**, **Cancel**, changing tab, opening another person or closing the window cancels the question and changes nothing (**Esc** closes only the dialog, not the window). When you confirm, a short **toast** says it was done (*Observations forgotten.*, *Person removed.*) and goes by itself after a few seconds; adding someone also gets one.
+Both have the red outline of the actions that lose data and **ask in a dialog** over the window: the question, a line saying what goes and that it cannot be undone, the action's own word as the red button and **Cancel**. **Esc**, **Cancel**, changing tab, opening another person or closing the window cancels the question and changes nothing (**Esc** closes only the dialog, not the window). If a fight starts, the question is cancelled; a question you open during a fight does not keep **Esc** to itself: it closes together with the window, and nothing changes. When you confirm, a short **toast** says it was done (*Observations forgotten.*, *Person removed.*) and goes by itself after a few seconds; adding someone also gets one.
 
 **The Options tab** (point at an option to read what it does):
 

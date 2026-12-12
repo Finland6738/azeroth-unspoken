@@ -1932,6 +1932,32 @@ Costruito e provato solo fuori dal gioco.
   si usa con il pulsante ed **Esc** chiude la guida come «Salta». **Segnala:** se la chat non si apre, se compare un
   errore di addon.
 
+## FX11: tastiera in combattimento (issue #379)
+
+Costruito e provato solo fuori dal gioco. Non si sa se il client protegga davvero `SetPropagateKeyboardInput` in
+combattimento: l'addon ora non la chiama mai durante uno scontro.
+
+- **FX11.0 · Il client la blocca? (#379).** Fuori dal combattimento esegui
+  `/run AuKbTest = CreateFrame("Frame", nil, UIParent)`; poi entra in combattimento ed esegui
+  `/run AuKbTest:SetPropagateKeyboardInput(true); print("chiamata fatta")`. **Segnala:** se compare un avviso di azione
+  bloccata (o `ADDON_ACTION_BLOCKED`) e se la riga «chiamata fatta» viene stampata. Poi `/reload`.
+- **FX11.1 · Conferma aperta quando inizia lo scontro (#379).** Apri nel Diario, nel Profilo o nelle Relazioni una
+  domanda di conferma (per esempio «Dimentica tutto») e fatti attaccare. **Atteso:** la domanda si chiude come con
+  «Annulla», la finestra resta aperta, niente viene cancellato; muoverti e usare i tasti funziona e non compare nessun
+  errore.
+- **FX11.2 · Conferma aperta durante lo scontro (#379).** In combattimento apri una di quelle domande, muoviti, poi
+  premi **Esc**. **Atteso:** i tasti vanno al gioco; Esc chiude la domanda **e** la finestra sotto, senza cancellare
+  niente.
+- **FX11.3 · La guida e lo scontro (#379).** Con la guida aperta (`/au wizard`) sul terzo passo, fatti attaccare.
+  **Atteso:** la guida resta aperta sul terzo passo e tutti i tasti vanno al gioco. Poi premi **Esc**: la guida si
+  chiude come con «Salta», una volta sola. **Segnala:** se si apre il menu di gioco al posto di chiudere la guida.
+- **FX11.4 · Dopo Esc, in combattimento (#379).** Fuori dal combattimento apri una domanda e chiudila con **Esc**; fai
+  lo stesso con la guida. Entra in combattimento e riaprile. **Atteso:** muoverti, saltare e le abilità funzionano
+  subito. **Segnala:** qualsiasi tasto che non risponde.
+- **FX11.5 · Primo uso in combattimento (#379).** Dopo `/reload`, entra in combattimento e **solo allora** apri la
+  guida con `/au wizard` (oppure una finestra con una domanda). **Atteso:** i tasti vanno al gioco. Finito lo scontro,
+  con la guida ancora aperta, **Esc** la chiude senza aprire il menu di gioco.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```
