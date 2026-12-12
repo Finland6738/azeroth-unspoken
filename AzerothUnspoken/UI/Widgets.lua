@@ -524,6 +524,8 @@ end
 ---   client reads it after the handler returns), or when a fight starts (PLAYER_REGEN_DISABLED, before the lockdown);
 --- * where it cannot be put back (a frame first built in combat, where the client's default keeps every key; an event
 ---   that comes after the lockdown) the frame lets go of the keyboard until the fight ends: no key is ever swallowed;
+--- * EnableKeyboard is given to the client only when its value changes, as it may be protected too: in a fight a frame at
+---   rest makes neither call. The two cases above that take the keyboard away are the only calls made in combat;
 --- * Esc in combat cannot be kept from the game, so this handler does nothing with it: the client's Esc hides every frame
 ---   of UISpecialFrames (the frame and the window under it), and their OnHide does the closing, once.
 ---@param frame table an unprotected frame
@@ -539,8 +541,14 @@ function W.EscapeKey(frame, onEscape, onCombat)
 		goesOn = value
 		return true
 	end
+	local keyboard   -- the value last given to EnableKeyboard; nil: none yet
 	-- the keyboard on with every key going on, or no keyboard at all
-	local function Rest() frame:EnableKeyboard(Pass(true)) end
+	local function Rest()
+		local on = Pass(true)
+		if keyboard == on then return end
+		frame:EnableKeyboard(on)
+		keyboard = on
+	end
 	frame:SetScript("OnKeyDown", function(_, key)
 		if InCombat() then Rest() return end
 		local escape = key == "ESCAPE"

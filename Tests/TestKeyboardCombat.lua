@@ -137,6 +137,23 @@ T.run("#379: the next frame after Esc can be in combat already", function()
 	T.eq(PROPAGATE_BLOCKED, 0, "no call in combat")
 end)
 
+T.run("#379: in a fight a frame at rest makes no keyboard call", function()
+	for _, late in ipairs({ false, true }) do
+		Reset()
+		local w = Guide()
+		local win, d = Window()
+		Ask(d)
+		local propagate, keyboard = PROPAGATE_CALLS, KEYBOARD_CALLS
+		Fight(late)
+		Ask(d)   -- the fight cancelled the first question
+		for _, frame in ipairs({ d, w }) do KeysReachTheGame(frame, "at rest") end
+		PRESS_KEY(d, "ESCAPE")   -- the client's Esc closes both
+		T.ok(not d:IsShown() and not Wizard:IsOpen() and not win:IsShown(), "both heard the keys until closed")
+		T.eq(PROPAGATE_CALLS, propagate, "no SetPropagateKeyboardInput" .. (late and ", late event" or ""))
+		T.eq(KEYBOARD_CALLS, keyboard, "no EnableKeyboard" .. (late and ", late event" or ""))
+	end
+end)
+
 ---------------------------------------------------------------------------
 -- the Dialog
 ---------------------------------------------------------------------------

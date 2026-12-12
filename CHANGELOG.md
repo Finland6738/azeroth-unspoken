@@ -16,6 +16,8 @@ blocks the call in combat: the check is in [`docs/G1_checklist.md`](docs/G1_chec
 - **Fixed (#379):** the confirmation dialogs and the first-run guide no longer call `SetPropagateKeyboardInput` in
   combat, where the client may protect it and raise a blocked-action error on every key press. Keys never stay
   swallowed in a fight. A dialog or a guide first built in combat takes the keyboard only when the fight ends.
+  `EnableKeyboard`, which may be protected too, is called only when its value changes: in a fight, a dialog or a guide
+  at rest makes neither call.
 - **Changed:** when a fight starts, an open confirmation is cancelled, as **Cancel** does. The first-run guide stays
   open on its step. During a fight **Esc** cannot be kept from the game: the game's own Esc closes the dialog together
   with the window under it, or closes the guide as Skip does. Outside combat nothing changes.

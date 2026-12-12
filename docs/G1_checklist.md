@@ -1934,13 +1934,17 @@ Costruito e provato solo fuori dal gioco.
 
 ## FX11: tastiera in combattimento (issue #379)
 
-Costruito e provato solo fuori dal gioco. Non si sa se il client protegga davvero `SetPropagateKeyboardInput` in
-combattimento: l'addon ora non la chiama mai durante uno scontro.
+Costruito e provato solo fuori dal gioco. Non si sa se il client protegga davvero `SetPropagateKeyboardInput` o
+`EnableKeyboard` in combattimento. L'addon non chiama mai la prima durante uno scontro, e durante uno scontro chiama la
+seconda solo per togliere la tastiera in due casi: una finestra creata per la prima volta in combattimento, oppure un
+evento di inizio scontro che arriva dopo il blocco.
 
 - **FX11.0 · Il client la blocca? (#379).** Fuori dal combattimento esegui
   `/run AuKbTest = CreateFrame("Frame", nil, UIParent)`; poi entra in combattimento ed esegui
   `/run AuKbTest:SetPropagateKeyboardInput(true); print("chiamata fatta")`. **Segnala:** se compare un avviso di azione
-  bloccata (o `ADDON_ACTION_BLOCKED`) e se la riga «chiamata fatta» viene stampata. Poi `/reload`.
+  bloccata (o `ADDON_ACTION_BLOCKED`) e se la riga «chiamata fatta» viene stampata. Poi, sempre in combattimento,
+  esegui `/run AuKbTest:EnableKeyboard(false); print("seconda chiamata fatta")` e segnala le stesse due cose per
+  `EnableKeyboard`. Infine `/reload`.
 - **FX11.1 · Conferma aperta quando inizia lo scontro (#379).** Apri nel Diario, nel Profilo o nelle Relazioni una
   domanda di conferma (per esempio «Dimentica tutto») e fatti attaccare. **Atteso:** la domanda si chiude come con
   «Annulla», la finestra resta aperta, niente viene cancellato; muoverti e usare i tasti funziona e non compare nessun
@@ -1956,7 +1960,9 @@ combattimento: l'addon ora non la chiama mai durante uno scontro.
   subito. **Segnala:** qualsiasi tasto che non risponde.
 - **FX11.5 · Primo uso in combattimento (#379).** Dopo `/reload`, entra in combattimento e **solo allora** apri la
   guida con `/au wizard` (oppure una finestra con una domanda). **Atteso:** i tasti vanno al gioco. Finito lo scontro,
-  con la guida ancora aperta, **Esc** la chiude senza aprire il menu di gioco.
+  con la guida ancora aperta, **Esc** la chiude senza aprire il menu di gioco. **Segnala:** un avviso di azione bloccata
+  su `EnableKeyboard` (qui l'addon la chiama in combattimento), e se qualche tasto resta senza risposta. Lo stesso
+  avviso va segnalato se compare appena inizia uno scontro, dopo aver usato **Esc** (l'evento arrivato tardi).
 
 ## Modulo riassuntivo (copia e compila)
 

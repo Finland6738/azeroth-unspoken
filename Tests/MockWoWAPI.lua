@@ -423,7 +423,8 @@ end
 -- UI-5: a frame that takes the keyboard and lets a key go on or not (a Dialog's Esc): the tests read _s.propagate.
 -- #379: the client protects SetPropagateKeyboardInput in combat: a call made then changes nothing and is counted
 PROPAGATE_CALLS, PROPAGATE_BLOCKED = 0, 0
-function Widget:EnableKeyboard(v) self._s.keyboard = v end
+KEYBOARD_CALLS = 0   -- EnableKeyboard may be protected too: the tests count every call
+function Widget:EnableKeyboard(v) KEYBOARD_CALLS = KEYBOARD_CALLS + 1; self._s.keyboard = v end
 function Widget:SetPropagateKeyboardInput(v)
 	PROPAGATE_CALLS = PROPAGATE_CALLS + 1
 	if P.combat then PROPAGATE_BLOCKED = PROPAGATE_BLOCKED + 1 return end
