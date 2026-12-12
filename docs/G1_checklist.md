@@ -798,8 +798,8 @@ Nessuna API nuova, ma tutto ciò che il giocatore vede e clicca: finora è stato
 - **U2 · La prima pagina.** Guarda la pagina 1.
     - **Cosa aspettarti:** «Benvenuto, viandante» (o «Welcome, traveller»), una frase che dice che il narratore è **privato** e nulla arriva in chat se non lo scegli tu, un **esempio del narratore** con il tuo nome, le **carte** delle lingue (la scelta ha il bordo dorato e un quadratino pieno). Nei punti in basso: i puntini di avanzamento, «step 1 of 7». Cambia lingua con una carta: tutta la pagina cambia lingua subito.
     - **Cosa riportare:** testi tagliati o sovrapposti, la guida in inglese e in italiano (screenshot).
-- **U3 · Saltare.** Prova ogni modo: **Salta - tieni i valori predefiniti**, la **x** in alto, il tasto **Esc**, e **Invio** (deve valere «Avanti»). Fallo in punti diversi (pagina 1, pagina 4, ultima).
-    - **Cosa aspettarti:** Salta, x ed Esc chiudono la guida, restano le scelte già fatte e il resto resta predefinito; non torna al prossimo accesso. Invio passa alla pagina dopo. Gli altri tasti (muoverti con WASD) **non** sono bloccati mentre la guida è aperta.
+- **U3 · Saltare.** Prova ogni modo: **Salta - tieni i valori predefiniti**, la **x** in alto, e il tasto **Esc**. Fallo in punti diversi (pagina 1, pagina 4, ultima).
+    - **Cosa aspettarti:** Salta, x ed Esc chiudono la guida, restano le scelte già fatte e il resto resta predefinito; non torna al prossimo accesso. Invio apre la chat e la guida resta sulla stessa pagina (vedi FX10). Gli altri tasti (muoverti con WASD) **non** sono bloccati mentre la guida è aperta.
     - **Cosa riportare:** se Esc apre invece il menu di gioco; se i tasti di movimento smettono di funzionare con la guida aperta (errore grave).
 - **U4 · Cosa può arrivare in chat.** Vai al passo della chat. Clicca **automatica (dove permesso)**.
     - **Cosa aspettarti:** la carta dice che le emote e `/say` nelle istanze partono da sole **a nome del personaggio, visibili a chi è vicino**; il clic **non** la accende: compare una **finestra di conferma** con l'avviso intero, **Attiva** e **Annulla**. **Attiva** è **disattivato per i primi 2 secondi**. Prova a cliccare due volte di seguito molto in fretta sulla carta o su **Attiva**: non deve accendersi. Dopo la pausa **Attiva** funziona; **Annulla** (o Esc) lascia tutto com'era.
@@ -1922,6 +1922,16 @@ Costruito e provato solo fuori dal gioco.
   si accende la fetta che si vede sotto il cursore sulla ruota disegnata; rilasciando parte quell'emote. Al centro dello
   schermo la ruota va come prima.
 
+## FX10: guida del primo avvio e tasto Invio (issue #367)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX10.1 · Invio con la guida aperta (#367).** Con un personaggio al primo accesso (o con la guida riaperta con
+  `/au wizard`), premi **Invio**, scrivi qualcosa in chat e invialo; poi fallo altre dieci volte, anche con l'**Invio del
+  tastierino**. **Atteso:** la chat si apre ogni volta e la guida resta sulla stessa pagina, senza chiudersi. **Avanti**
+  si usa con il pulsante ed **Esc** chiude la guida come «Salta». **Segnala:** se la chat non si apre, se compare un
+  errore di addon.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```
@@ -1951,7 +1961,7 @@ R4 morte e ritorno ..... umore dopo la morte ______  frase di ritorno allegra? (
 R4 locanda/riaccesso ... sereno in locanda? ___  solo emozioni lente salvate? ___  testo nel file? (deve essere NO) ___
 R4 carattere ........... stoico più calmo? ___  vendicativo più arrabbiato? ___
 R4 spente .............. off in /au debug? ___  file vuoto? ___
-U guida .................. compare dopo il caricamento? ___  mai in combattimento? ___  saltare: Salta/x/Esc/Invio ok? ___  WASD ok? ___
+U guida .................. compare dopo il caricamento? ___  mai in combattimento? ___  saltare: Salta/x/Esc ok? ___  Invio apre la chat? ___  WASD ok? ___
 U consensi ............... finestra di conferma? ___  «Attiva» spento 2 s? ___  doppio clic non passa (4 consensi)? ___  «acceso, serve nome»? ___
 U narratore ............. barra e tinta per voce? ___  voce interiore in altro carattere? ___  x non scarta? ___  barra leggibile EN/IT? ___  linea del tempo? ___  testo 28 ok? ___  cronologia: Esc, x, trascina, resta? ___
 U finestre ............... il narratore non resta sotto? ___  sopra se troppo grande? ___  clic alza? ___  cascata? ___  sopra la conferma? (deve essere NO) ___

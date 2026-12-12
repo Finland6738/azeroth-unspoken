@@ -283,7 +283,7 @@ T.run("#188: the defaults the guide states come from Config", function()
 	w.skip:Click()
 end)
 
-T.run("#188: every step can be skipped, with the close box, Skip, Esc and Enter", function()
+T.run("#188: every step can be skipped, with the close box, Skip and Esc", function()
 	Reset()
 	local w = Open()
 	local total = Wizard:NumberOfPages()
@@ -307,15 +307,33 @@ T.run("#188: every step can be skipped, with the close box, Skip, Esc and Enter"
 	w = Open()
 	w:Hide()   -- closed in any other way
 	T.ok(NS.db.ui.wizardDone, "a closed guide counts as skipped: it does not come back at every login")
-	w = Open()
-	w.scripts.OnKeyDown(w, "ENTER")
-	T.ok(PageTexts(w):find(NS:L("wiz_step_preset"), 1, true), "Enter is Next")
-	w.scripts.OnKeyDown(w, "W")
-	T.ok(PageTexts(w):find(NS:L("wiz_step_preset"), 1, true), "another key does nothing")
-	w.skip:Click()
 	-- nothing was chosen on the way: the defaults stay
 	T.eq(NS.db.chat.mode, Config.defaults.chat.mode, "the chat mode is still the default")
 	T.eq(NS.db.interlocutor.trp3Others, false, "and so are the consents")
+end)
+
+T.run("#367: Enter is for the chat: it goes on to the game and the guide stays where it is", function()
+	Reset()
+	local w = Open()
+	w.next:Click()
+	for _, key in ipairs({ "ENTER", "NUMPADENTER" }) do
+		w._s.propagate = nil
+		w.scripts.OnKeyDown(w, key)
+		T.eq(w._s.propagate, true, key .. " goes on to the game")
+		T.ok(Wizard:IsOpen() and Wizard:Step() == 2, key .. ": the guide stays open on the same step")
+	end
+	-- more presses than the guide has steps
+	for _ = 1, 2 * Wizard:NumberOfPages() do
+		w.scripts.OnKeyDown(w, "ENTER")
+		w.scripts.OnKeyDown(w, "NUMPADENTER")
+	end
+	T.ok(Wizard:IsOpen() and Wizard:Step() == 2, "many presses do not move it or close it")
+	T.ok(not NS.db.ui.wizardDone, "and it is not marked as done")
+	w.scripts.OnKeyDown(w, "W")
+	T.ok(w._s.propagate == true and Wizard:Step() == 2, "another key goes on to the game too")
+	w.scripts.OnKeyDown(w, "ESCAPE")
+	T.eq(w._s.propagate, false, "Esc stays with the guide")
+	T.ok(not Wizard:IsOpen() and NS.db.ui.wizardDone, "and ends it as Skip does")
 end)
 
 T.run("#188: the pages are built once, in any language", function()
