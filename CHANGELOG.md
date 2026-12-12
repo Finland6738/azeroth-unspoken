@@ -8,6 +8,41 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W32: the hunter (issue #138)
+
+The thirty-second content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Hunter**
+(2,974 texts), condition `class`. The need model asked for `muse` 1,864 and `battle` 1,110. **1,337 intentions, 2,974
+texts per language**, thirteen parallel writer subagents (authors `ai-w32-<unit>`, Opus at medium effort), written to the
+exact need of each pool, through the archive (drafts, `cli dups --state draft` with no exact or near duplicate, submit,
+sample, approve, export; round trip empty). Ids `cls.hunter.<event>.w32.<family>.NNN`, families new to the hunter. The
+addon goes from 40,073 to **41,410 intentions** and from 95,568 to **98,542 texts per language**.
+[Review sheet](docs/content/reviews/W32.md).
+
+- **Added: the hunter** (`base_classes`, 1,337 intentions): `muse` 1,864 in nine angles (provisions and the pack; hides,
+  clothes and boots; the senses and the body; reading country; the ethic of the trade; people seen by a hunter; animals as
+  fellow creatures; waiting and solitude; tools, knots and practice) and `battle` 1,110 in four (the plan of the first
+  seconds; words said to the foe; the mind at the start; the foe coming close and what goes wrong). Every `battle` rule has
+  a short variant (ADR 0056).
+- **One condition only.** Every line writes `class` and nothing else, so every hunter hears all of them; only 40 intentions
+  add `levelMin`, for an ability at its trainer level or a claim of years. No line names a bow, a gun or a crossbow, a pet at
+  the side, a people, a home, an hour or the weather.
+- **First wave on the folders of ADR 0063:** `cli export` wrote every text inside the `base_classes` source of
+  `Texts/Classes/Hunter.lua`, in both languages. Loaded offline as the client does, a hunter gets the 1,337 lines with
+  their 2,974 texts in the chosen language, and a warrior and a priest get none.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): neither city has a flight master
+  inside its zone, so the pools cannot fire (the need model still asks for both).
+- **Gap after W32:** soft and strict 0; random gap **181,241** (was 184,215). **63 waves** left. The next row is the priest
+  (2,974, its `heal` and `victory`); the hunter's last 4,313 texts moved to rows W06-W07.
+- **Measured.** M2 pick 35.3 thousand Lua instructions (p95 59.3; reference 36.4, gate 54.6). `bench_pool` 1x 35.9 / 4x 36.9 /
+  16x 34.7 (0.97 times; gate 1.25). `bench_scale`, main -> W32: memory 81.3 -> 82.1 MB, B/rule 10k 918 -> 948, 50k 1,191 ->
+  1,193; pick 25.0 -> 25.0 kinstr. Twenty simulated hours with hunter characters, seeds 1-5, first exact repetition and
+  repeated share: orc 9.9 -> 11.0 h (1.1% -> 1.3%), troll 10.6 -> 11.6 h (1.1% -> 0.9%), tauren 12.0 -> 10.9 h (1.2% -> 0.8%),
+  dwarf 12.1 -> 11.1 h (1.3% -> 1.6%), night elf 11.9 -> 10.4 h (1.2% -> 1.4%); all five 11.3 -> 11.0 h, 1.2% both: unchanged
+  within the noise of the seeds. The hunter's own lines go from 6% to 18% of what is said (793 -> 2,236 of about 12,500) with
+  one repeat among them; what repeats first is the `muse` of the starting zones (Durotar, Elwynn Forest). `bench_trial`'s own
+  characters are unchanged (orc warrior 14.9 h / 1.0%, troll mage 9.3 h / 1.6%, human paladin 11.9 h / 1.6%).
+- **Tests:** counts: base intentions 41410, lines loaded 41417, `base_classes` 9903; README totals.
+
 ### Fixed: keyboard in combat (#379, for 0.3.5)
 
 Finding B-30 of the review of 2026-12-06. Nothing of it has been tried in the game client, not even whether the client
