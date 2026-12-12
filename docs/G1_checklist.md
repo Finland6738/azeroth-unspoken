@@ -1910,6 +1910,18 @@ Costruito e provato solo fuori dal gioco.
   mercante dopo dieci secondi e non toccare il pulsante. **Atteso:** il pulsante sparisce da solo, venti secondi dopo
   l'ultima apertura. Lo stesso per un dialogo aperto e fermo (due minuti).
 
+## FX9: ruota delle emote (issue #373)
+
+Costruito e provato solo fuori dal gioco.
+
+- **FX9.1 · Un tocco rapido sul bordo (#373).** Con la ruota assegnata a un tasto, porta il mouse sul bordo basso dello
+  schermo (sopra le barre delle azioni), poi sul bordo alto, a sinistra, a destra e in un angolo; ogni volta tocca il tasto
+  senza muovere il mouse. **Atteso:** nessuna fetta si accende, il testo sotto dice «Annulla» e non parte nessuna emote.
+  **Segnala:** se la ruota si apre spostata rispetto al mouse.
+- **FX9.2 · Muoversi sul bordo (#373).** Con la ruota aperta sul bordo, sposta il mouse oltre la zona centrale. **Atteso:**
+  si accende la fetta che si vede sotto il cursore sulla ruota disegnata; rilasciando parte quell'emote. Al centro dello
+  schermo la ruota va come prima.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

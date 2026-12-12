@@ -8,6 +8,17 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: emote wheel (#373, for 0.3.5)
+
+Finding B-27 of the review of 2026-12-06. Nothing of it has been tried in the game client: the check is in
+[`docs/G1_checklist.md`](docs/G1_checklist.md), section FX9.
+
+- **Fixed (#373):** the emote wheel selects **nothing until the cursor has moved** beyond the dead zone from where it was
+  when the wheel opened. Near a screen edge the wheel is kept on the screen, so its centre is away from the cursor: a slice
+  could light without a movement, and a quick tap of the key sent a public emote. Now a tap there cancels. After the
+  movement, the lit slice is the one under the cursor on the wheel as drawn. In the middle of the screen nothing changes.
+  If the game does not say where the cursor is when the wheel opens, nothing is chosen until it has been seen and has moved.
+
 ### Fixed: arcs, sharing and commands (step FX-8, for 0.3.5)
 
 Findings of the review of 2026-12-06 (#524), step FX-8 of the [plan to 1.0](ROADMAP.md). Nothing of it has been tried in
