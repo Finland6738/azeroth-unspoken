@@ -532,14 +532,14 @@ local function Build()
 	frame.back = W.FlatButton(frame, "", 90, 24, function() Wizard:Back() end)
 	frame.back:SetPoint("RIGHT", frame.next, "LEFT", -8, 0)
 
-	-- the keyboard: Enter is Next, Esc is Skip (the defaults stay); every other key goes on to the game
+	-- the keyboard: Esc is Skip (the defaults stay); every other key goes on to the game. Enter too (#367): it opens
+	-- the chat, and as a shortcut for Next a few presses closed the guide unread. The Next button advances.
 	frame:EnableKeyboard(true)
 	if frame.SetPropagateKeyboardInput then frame:SetPropagateKeyboardInput(true) end
 	frame:SetScript("OnKeyDown", function(self, key)
-		local enter = key == "ENTER" or key == "NUMPADENTER"
 		local escape = key == "ESCAPE"
-		if self.SetPropagateKeyboardInput then self:SetPropagateKeyboardInput(not (enter or escape)) end
-		if enter then Wizard:Next() elseif escape then Wizard:Finish() end
+		if self.SetPropagateKeyboardInput then self:SetPropagateKeyboardInput(not escape) end
+		if escape then Wizard:Finish() end
 	end)
 	-- however it is closed, a closed guide counts as skipped: it does not come back at every login. Esc hides it through
 	-- UISpecialFrames (#174), and then ends it as Skip does. A guide hidden with the whole interface (Alt+Z, a

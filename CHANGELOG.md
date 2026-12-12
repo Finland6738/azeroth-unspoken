@@ -8,6 +8,16 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fixed: first-run guide (#367, for 0.3.5)
+
+Finding B-24 of the review of 2026-12-06. Nothing of it has been tried in the game client: the check is in
+[`docs/G1_checklist.md`](docs/G1_checklist.md), section FX10.
+
+- **Fixed (#367):** **Enter** opens the chat while the first-run guide is open. Enter was a shortcut for Next and did not
+  reach the game, so seven or eight presses closed the guide and marked it as done without it having been read. The
+  shortcut is gone, for Enter and for the Enter of the numeric keypad: the **Next** button advances. Esc still ends the
+  guide, as Skip does.
+
 ### Fixed: emote wheel (#373, for 0.3.5)
 
 Finding B-27 of the review of 2026-12-06. Nothing of it has been tried in the game client: the check is in
