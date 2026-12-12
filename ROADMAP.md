@@ -37,7 +37,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 
 ### When to release
 
-- **Releases follow the content waves** (owner, 2026-12-09). The release number follows the last wave it holds: **0.3.5 comes after wave W35**. So the next release is 0.3.5, after FX-6 … FX-8 and the waves W32–W35, not a 0.4.0 at the end of the fixes. A release comes out once every step before it is merged and the last CI run on `main` is green, never with `main` red. The numbers after 0.3.5 are agreed with the owner when their waves are planned; 1.0.0 stays the end of the plan.
+- **Releases follow the content waves** (owner, 2026-12-09). The release number follows the last wave it holds: **0.3.5 comes after wave W35**. So the next release is 0.3.5, after FX-6 … FX-9 and the waves W32–W35, not a 0.4.0 at the end of the fixes. A release comes out once every step before it is merged and the last CI run on `main` is green, never with `main` red. The numbers after 0.3.5 are agreed with the owner when their waves are planned; 1.0.0 stays the end of the plan.
 - **A patch release (0.x.y)** comes out within a day, outside the milestones, for:
   - a fix of a privacy leak, of lost saved data or of a Lua error at login or in combat;
   - a block of content waves that waits more than three weeks for its release.
@@ -65,7 +65,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 
 | Milestone | Release | What | Steps |
 |---|---|---|---|
-| **M6 Fixes, languages and waves to W35** | **0.3.5** | The LANG revamp (done), the review's bugs and quick wins (FX-1 … FX-5 done), the remaining engine, relationship and command bugs, then waves W32–W35 | FX-1 … FX-8, W32–W35 |
+| **M6 Fixes, languages and waves to W35** | **0.3.5** | The LANG revamp (done), the review's bugs and quick wins (FX-1 … FX-9 done), then waves W32–W35 | FX-1 … FX-9, W32–W35 |
 | **M7 Accord interface** | with the owner | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5 |
 | **M8 Content 1** | with the owner | Waves W36–W45 | waves |
 | **M9 New ideas and content 2** | with the owner | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
@@ -91,7 +91,8 @@ UI-AC0 (docs only) is done. UI-AC1 starts after release 0.3.5.
 | **FX-6 Relationships, NPCs and companion** | #347 B-14, #349 B-15, #351 B-16, #355 B-18, #421 B-51, #422 B-52, #426 B-54, #432 B-57, #482 M-12, #487 M-17, #481 M-11; #540 (the Italian place names) | done (#545, #546) |
 | **FX-7 Engine, director and events** | #357 B-19, #393 B-37, #395 B-38, #436 B-59, #438 B-60, #440 B-61, #442 B-62, #475 M-05, #472 M-02, #401 B-41, #403 B-42, #409 B-45, #419 B-50 | done (#547) |
 | **FX-8 Arcs, sharing and commands** | #387 B-34, #428 B-55, #415 B-48, #417 B-49, #456 B-69, #462 B-72, #477 M-07 | done (#548) |
-| **Waves W32–W35** | One wave per session, in the order of `docs/content/WAVES.md`, after FX-8 (never while an FX step is open) | as each wave says |
+| **FX-9 Three UI bugs before the waves** | Moved here from UI-AC4 (owner, 2026-12-12), one PR each: #373 B-27 (the emote wheel), #367 B-24 (Enter in the first-run guide), #379 B-30 (the keyboard in combat) | done (#550, #551, #552) |
+| **Waves W32–W35** | One wave per session, in the order of `docs/content/WAVES.md`, after FX-9 (never while an FX step is open) | as each wave says |
 | **Release 0.3.5** | The release PR (every `.toc`, CHANGELOG `[0.3.5]` with the "Upgrading from 0.3.x" notes for the LANG install, README status) and the GitHub release. Owner's go; smoke test recommended (the install changed with LANG). | Sonnet · medium |
 
 #### M7 Accord interface
@@ -110,7 +111,7 @@ Each step also closes the UI findings its new parts fix:
 | **UI-AC1 Theme** | The Accord theme, M3 roles, state layers, shapes, colour vision. #500 U-13, #501 U-14, #499 U-12, #385 B-33, #470 B-77 | Opus · medium |
 | **UI-AC2 Widgets and icons** | Accord's widget kit and the Material Symbols atlas. #493 U-06, #498 U-11, #507 U-20, #502 U-15, #491 U-04, #371 B-26, #381 B-31, #458 B-70 | Opus · high |
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | Opus · high |
-| **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #373 B-27, #375 B-28, #379 B-30, #367 B-24, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75 | Opus · medium |
+| **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75 | Opus · medium |
 | **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue. #505 U-18, #506 U-19 | Sonnet · medium |
 | **Release** | As above, number with the owner. Owner's go; smoke test recommended (every window changed). | Sonnet · medium |
 
