@@ -8,6 +8,47 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W34: the rogue, second row (issue #138)
+
+The thirty-fourth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Rogue** (2,974
+texts), condition `class`. The need model asked for `victory` 1,033, `quest_complete` 601, `lowhp` 451, `heal` 339, `attack` 271,
+`threat` 149, `buff` 115 and `quest_progress` 15. **1,188 intentions, 2,974 texts per language**, fifteen parallel writer
+subagents (authors `ai-w34-<unit>`, Opus at medium effort), written to the exact need of each pool, through the archive (drafts,
+`cli dups --state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids
+`cls.rogue.<event>.w34.<family>.NNN`, families new to the rogue. The addon goes from 42,740 to **43,928 intentions** and from
+101,516 to **104,490 texts per language**. [Review sheet](docs/content/reviews/W34.md).
+
+- **Added: the rogue** (`base_classes`, 1,188 intentions): `victory` in five angles (the version that will be told; the scene and
+  the leaving of it; the fight reviewed as a piece of work; the fallen foe; the first minute in the body and the kit),
+  `quest_complete` in three (the job as a contract; the moment of handing in; why one took it and what comes next), `lowhp` in two
+  (the body at the edge, the mind at the edge), `heal` in two (the potion, the bandage), `attack`, `threat`, and one for `buff` and
+  `quest_progress`.
+- **Short lines.** Every rule of the fight events, `heal`, `threat` and `buff` included, has a variant of at most 80 bytes in both
+  languages (ADR 0056), and 812 of the 2,974 English texts are 40 bytes or less.
+- **No line claims more than the event.** A rogue heals by no magic: its `heal` fires on a healing potion, a healthstone or a bandage
+  on itself, so a line names the potion or the bandage only with its condition (`spell`, `spellKind`), and a bandage line never
+  says the winding is done. `lowhp` may fire with no fight going on (a fall, a fire), so a line with a foe writes `combat`.
+  `attack` fires on any move made in a fight, so a bare line never says that it hit; 36 rules name one of thirteen moves, with its
+  trainer level. `quest_complete` fires on the turn-in: no line says who or what took it, what the work was, what was paid or that
+  anybody was grateful. No bare line names a weapon kind, two weapons, poison or a blow from hiding.
+- **Who hears them.** 2,287 texts ask nothing but the class (and the event's own field); 45 (21 rules) ask for a race, six or seven
+  texts for each of the seven races that can be a rogue; 41 about breath, heartbeat, hunger or sleep exclude the Forsaken. So a
+  rogue of any living race has 2,935 or 2,936 of the 2,974 texts and a Forsaken 2,895. The need model counts every line for all of them.
+- **Where they went:** all 1,188 in the `base_classes` source of `Texts/Classes/Rogue.lua`, race lines included, in both
+  languages. Loaded offline as the client does, a priest gets none.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): the pools cannot fire (the need model still
+  asks for both).
+- **Gap after W34:** soft and strict 0; random gap **175,293** (was 178,267). **61 waves** left. The next row is the warlock (2,974);
+  the rogue's last 367 texts moved to row W16.
+- **Measured.** M2 pick 35.3 thousand Lua instructions (p95 59.2; reference 36.4, gate 54.6). `bench_pool` 1x 35.9 / 4x 36.9 / 16x 34.7 (0.97 times; gate 1.25). `bench_scale`, main -> W34: memory 82.7 -> 83.4 MB,
+  B/rule 10k 938 -> 926, 50k 1,183 -> 1,179; pick 25.0 -> 25.0 kinstr. Twenty simulated hours with rogue characters, seeds 1-5
+  (the bench heals only for a paladin: here 20% of the fights have a healing potion, 25% are followed by a bandage and 10% by a
+  weapon preparation), first exact repetition and repeated share: orc 11.7 -> 13.5 h (1.1% -> 0.7%), Forsaken 9.7 -> 11.2 h (1.3%
+  -> 1.0%), human 9.7 -> 10.1 h (1.4% -> 1.5%), night elf 11.0 -> 11.9 h (1.5% -> 1.1%), gnome 10.5 -> 12.7 h (1.4% -> 1.2%); all
+  five 10.5 -> 11.9 h, 1.3% -> 1.1%. Among the rogue's own lines: 2,170 -> 2,765 spoken in the 25 runs (956 of them new), repeats 3
+  (0.14%) -> 2 (0.07%), none of a new line. What repeats first is still the `muse` of the starting zones (22 -> 21 of 25 runs).
+- **Tests:** counts: base intentions 43928, lines loaded 43935, `base_classes` 12421; README totals.
+
 ### Content wave W33: the priest (issue #138)
 
 The thirty-third content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Priest** (2,974
