@@ -8,6 +8,45 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W35: the warlock (issue #138)
+
+The thirty-fifth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Warlock** (2,974
+texts), condition `class`: `muse` 1,864 and `battle` 1,110. **1,233 intentions, 2,974 texts per language**, fifteen parallel
+writer subagents (authors `ai-w35-<unit>`, Opus at medium effort), written to the exact need of both pools, through the archive
+(drafts, `cli dups --state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids
+`cls.warlock.<event>.w35.<family>.NNN`, families new to the warlock. The addon goes from 43,928 to **45,161 intentions** and
+from 104,490 to **107,464 texts per language**. [Review sheet](docs/content/reviews/W35.md). It is the last wave before 0.3.5.
+
+- **Added: the warlock** (`base_classes`, 1,233 intentions): `muse` in ten angles (study and books; promises, wording and debts
+  among ordinary people; hiding the craft; other people and the other callings; demons as a people with manners; will and
+  conscience; the craft as a workshop trade; body, clothes and hands; history and lore; the rest of a life) and `battle` in five
+  (the plan of the first seconds; words to the foe; the mind at the start; power being called up; the foe coming close and what
+  goes wrong).
+- **Short lines.** Every `battle` rule has a variant of at most 80 bytes in both languages (ADR 0056); 389 of the 1,110 English
+  `battle` texts are 40 bytes or less.
+- **No line claims more than the event.** `muse` speaks only when the player asks for a thought, so nothing says what has just
+  happened or what is near. `battle` speaks 0.3 seconds after a fight begins: not known are the foe, how many, how far, what was
+  cast. **No line has a demon out, a spell already on the foe, a shard in the bag or a weapon kind**; a line that names a kind of
+  demon or an ability carries its trainer level (52 intentions).
+- **Who hears them.** 2,788 texts ask nothing but the class; 119 a level, 50 a race (orc, Forsaken, human, gnome), 11 a faction,
+  and 6 about appetite, warmth or a sneeze exclude the Forsaken. At level 60 an orc has 2,933 of the 2,974, a human and a gnome
+  2,930 each, a Forsaken 2,925. The need model counts every line for all of them.
+- **Where they went:** all 1,233 in the `base_classes` source of `Texts/Classes/Warlock.lua` in both languages. Loaded offline as
+  the client does, a mage gets none.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): the pools cannot fire (the need model still
+  asks for both).
+- **Gap after W35:** soft and strict 0; random gap **172,319** (was 175,293). **60 waves** left. The next row is the hunter (2,974);
+  the warlock's last 3,953 texts moved to rows W08 and W09.
+- **Measured.** M2 pick 35.3 kinstr (p95 59.3; reference 36.4, fails at 54.6). `bench_pool` 1x 35.9 / 4x 36.9 / 16x 34.7 (0.97 times; gate 1.25). `bench_scale`, main -> W35: memory 83.4 -> 84.1 MB;
+  B/rule 8k 974 -> 948, 12k 1,239 -> 1,222, 20k 1,245 -> 1,237, 50k 1,179 -> 1,179, but 10k 926 -> 1,322: a step of the memory that
+  `main` has between 8,000 and 12,000 synthetic rules now falls before 10,000. Pick 25.0 -> 25.0 kinstr. Twenty simulated hours
+  with warlock characters, seeds 1-5 (the bench heals only for a paladin: here 20% of the fights have a healthstone or a potion),
+  first exact repetition and repeated share: orc 10.2 -> 11.9 h (1.3% -> 1.3%), Forsaken 12.1 -> 10.1 h (1.2% -> 1.3%), human 9.8 ->
+  11.0 h (1.3% -> 1.5%), gnome 9.9 -> 10.6 h (1.0% -> 1.3%); all four 10.5 -> 10.9 h, 1.2% -> 1.3%, within the noise of the seeds. Among
+  the warlock's own lines: 1,003 -> 1,862 spoken in the 20 runs (1,339 of them new), repeats 2 (0.2%) -> 0. What repeats first is
+  still the `muse` of the starting zones (18 of 20 runs).
+- **Tests:** counts: base intentions 45161, lines loaded 45168, `base_classes` 13654; README totals.
+
 ### Fix: low-health lines only in combat, crafts are not heals or preparations
 
 - **Fixed:** `lowhp` spoke outside a fight, after a fall or with a poison that outlasted it, at a foe that was not there.
