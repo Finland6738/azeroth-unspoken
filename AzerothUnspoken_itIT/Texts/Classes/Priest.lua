@@ -7598,4 +7598,5638 @@ NS:RegisterContextTexts("class:priest", "itIT", "base_classes", [==[
 		"L'astuccio degli aghi è la cosa che uso di più dopo la tazza. Chiude vesti, libri e, di tanto in tanto, una bisaccia.",
 		"Ogni sacerdote che conosco porta un ago. Pochi sanno cucire bene. La stoffa li perdona.",
 	},
+	["cls.priest.heal.w33.askself.001"] = {
+		"Chi dà il permesso per queste cose? Io, a quanto pare. Accordato.",
+		"Potevo chiedere? Ne ho discusso tra me e me. Riunione lunga.",
+		"Posso? Posso.",
+	},
+	["cls.priest.heal.w33.askself.002"] = {
+		"Quando è per me la frase sale sul finale, come se avessi qualche dubbio.",
+		"Per me, mi esce sempre col punto interrogativo.",
+	},
+	["cls.priest.heal.w33.askself.003"] = {
+		"Se non è di disturbo, aggiungo sempre. Un po' lo è sempre.",
+		"Una spalla, per cortesia. Con comodo.",
+		"Scusate se chiedo. Ma nemmeno tanto.",
+	},
+	["cls.priest.heal.w33.askself.004"] = {
+		"L'orgoglio ha taciuto dall'inizio alla fine. Per lui è uno sforzo notevole.",
+		"Il mio orgoglio si è voltato dall'altra parte. Un signore.",
+	},
+	["cls.priest.heal.w33.askself.005"] = {
+		"Grazie. Lo penso più di quanto si sia sentito.",
+		"Dato con garbo. Preso con garbo.",
+		"Per la spalla, e per non aver chiesto come: grazie.",
+	},
+	["cls.priest.heal.w33.askself.006"] = {
+		"Il silenzio che viene dopo è beneducato. Non chiede se me lo meritavo.",
+		"Adesso non c'è più niente da dire. Che riposo.",
+	},
+	["cls.priest.heal.w33.askself.007"] = {
+		"aspetta con la testa inclinata, come se la risposta potesse avere una seconda parte.",
+		"resta in silenzio un momento più del dovuto, in ascolto.",
+	},
+	["cls.priest.heal.w33.askself.008"] = {
+		"Ci credevo, un attimo fa? Avevo troppo da fare a dirlo.",
+		"La fede, dopo. Prima il gomito.",
+		"Dubbi dall'inizio alla fine, e un braccio che si piega.",
+	},
+	["cls.priest.heal.w33.askself.009"] = {
+		"Se non c'è nessuno in ascolto, al mio ginocchio non l'hanno detto.",
+		"Parlo al vuoto? Il vuoto mi ha aggiustato un pollice.",
+	},
+	["cls.priest.heal.w33.askself.010"] = {
+		"Ho dato tre buone ragioni per farmi curare. Nessuno me ne aveva chieste.",
+		"Perché mi giustifico? Mica è una dogana.",
+	},
+	["cls.priest.heal.w33.askself.011"] = {
+		"alza gli occhi con un certo imbarazzo, come chi si fa sorprendere a parlare coi mobili.",
+		"finito di chiedere, trova subito qualcosa da sistemare alla cintura.",
+	},
+	["cls.priest.heal.w33.askself.012"] = {
+		"Per me uso la vocina, quella dei negozi dove non posso permettermi niente.",
+		"Perché bisbiglio? Mica la sto rubando.",
+	},
+	["cls.priest.heal.w33.askself.013"] = {
+		"Per questa povera creatura, ho detto. Ero io.",
+		"Conosco qualcuno che ne aveva bisogno. Molto da vicino.",
+	},
+	["cls.priest.heal.w33.askself.014"] = {
+		"Già che c'ero, potevo chiedere anche il coraggio. Mi viene in mente sempre dopo.",
+		"Avevo tutta la sua attenzione, e ho detto soltanto gomito.",
+	},
+	["cls.priest.heal.w33.askself.015"] = {
+		"Accidenti. Dell'anca non ho detto niente.",
+		"E il pollice! Dovevo dire anche il pollice.",
+	},
+	["cls.priest.heal.w33.askself.016"] = {
+		"Quando chiedo per me non so mai dove guardare. Di solito, gli stivali.",
+		"Occhi in su, occhi in giù, occhi chiusi. Se tocca a me, nessuno va bene.",
+	},
+	["cls.priest.heal.w33.askself.017"] = {
+		"A chiedere ci riesco. È ad accettare che mi vergogno.",
+		"A chi cura dovrebbero insegnare anche a ricevere. È un mestiere pure quello.",
+	},
+	["cls.priest.heal.w33.askself.018"] = {
+		"Mi aspettavo un no. Avevo già pronta la faccia.",
+		"Ogni volta mi preparo a un rifiuto. Quanta preparazione sprecata.",
+	},
+	["cls.priest.heal.w33.askself.019"] = {
+		"Nemmeno una predica in aggiunta. Sospetto.",
+		"Neanche un commento su come me la sono fatta. Io ne avrei avuti parecchi.",
+	},
+	["cls.priest.heal.w33.askself.020"] = {
+		"Mettiamo che la colpa fosse mia. Ho chiesto lo stesso. Nessuno ha sollevato la cosa.",
+		"Vale anche se me la sono cercata? Pare che valga.",
+	},
+	["cls.priest.heal.w33.askself.021"] = {
+		"Quando sto bene, le mie preghiere sono lunghe ed eleganti. Questa aveva gli stivali al contrario.",
+		"Niente eloquenza. Solo ahi, e per cortesia.",
+	},
+	["cls.priest.heal.w33.askself.022"] = {
+		"ringrazia il vuoto con un cenno, come si fa con chi ti ha fatto posto su una panca.",
+		"accenna un inchino impacciato, a nessuno, e si raddrizza in fretta.",
+	},
+	["cls.priest.heal.w33.askself.023"] = {
+		"Lo prendo. Ecco, guardate, lo prendo.",
+		"Sì. Per me. Sì.",
+	},
+	["cls.priest.heal.w33.askself.024"] = {
+		"Sono anni che chiedo per chiunque. Il nome più duro da pronunciare resta il mio.",
+		"Con tutti gli anni passati, in quel punto abbasso ancora la voce.",
+	},
+	["cls.priest.heal.w33.askself.025"] = {
+		"Vorrei sapere come suona, dall'altra parte. Un colpetto di tosse, e poi: a me, grazie.",
+		"Che figura farò, vista da dove arrivano le risposte? Piccola, immagino.",
+	},
+	["cls.priest.heal.w33.askself.026"] = {
+		"forma un'ultima parola senza suono, e la tiene per sé.",
+		"in fondo aggiunge qualcosa che non sta in nessuna preghiera, troppo piano per distinguerlo.",
+	},
+	["cls.priest.heal.w33.askself.027"] = {
+		"Quella l'ho detta sul serio. Che la dica così anche quando la spalla non è mia.",
+		"Che sincerità, quando la pelle è la mia.",
+	},
+	["cls.priest.heal.w33.askself.028"] = {
+		"passa in fretta su una parola piccola, quella che sta per il proprio nome.",
+		"parla più piano proprio dove comincia la richiesta.",
+	},
+	["cls.priest.heal.w33.askself.029"] = {
+		"Almeno qualcosa mi dà retta.",
+		"Chiedi una volta, ti rispondono una volta. Fosse così anche la gente.",
+	},
+	["cls.priest.heal.w33.askself.030"] = {
+		"Era gratitudine, quella stretta strana? Sì. Che resti un momento.",
+		"Meglio ringraziare adesso, prima di farci l'abitudine.",
+	},
+	["cls.priest.heal.w33.askself.031"] = {
+		"Togli le belle frasi, e resta una parola sola: aiutami.",
+		"Aiutami. Il resto è la carta intorno.",
+	},
+	["cls.priest.heal.w33.askself.032"] = {
+		"Silenzio, adesso. È stato detto.",
+		"Lasciatemi tacere un momento. Le chiacchiere le ho finite.",
+	},
+	["cls.priest.heal.w33.askself.033"] = {
+		"pare sul punto di aggiungere qualcosa, e non lo fa.",
+		"attacca una seconda richiesta, e la inghiotte.",
+	},
+	["cls.priest.heal.w33.askself.034"] = {
+		"dice per favore.",
+		"dice grazie, due volte.",
+	},
+	["cls.priest.heal.w33.askself.035"] = {
+		"Alla Luce ho detto la verità e basta: che faceva male. Non le è mai servito altro.",
+		"Niente discorsi, con la Luce. Faceva male, e l'ho detto.",
+	},
+	["cls.priest.heal.w33.askself.036"] = {
+		"Un inchino, o basta un grazie? Alla Luce mi vengono male tutti e due.",
+		"Mi inchino alla Luce e la schiena fa crac. Spero valga come inno.",
+	},
+	["cls.priest.heal.w33.askself.037"] = {
+		"Chiedere alla Luce fa male, e fa male quando risponde. Io chiedo.",
+		"La Luce brucia fino in fondo. È così che so che ha sentito.",
+	},
+	["cls.priest.heal.w33.askself.038"] = {
+		"La Luce potrebbe smettere di rispondere ai morti. Continuo a chiedere, anche per vedere se smette.",
+		"La Luce è testarda. I morti pure.",
+	},
+	["cls.priest.heal.w33.askself.039"] = {
+		"L'ho fatta breve, Elune. Mi sembravi occupata.",
+		"Elune, ti avrei scritto, ma il guaio era proprio il polso.",
+	},
+	["cls.priest.heal.w33.askself.040"] = {
+		"Grazie, Elune. La prossima volta farò meno rumore.",
+		"Elune, l'ho sentito. Grazie.",
+	},
+	["cls.priest.heal.w33.askself.041"] = {
+		"A Elune ho chiesto anche un po' di pazienza. Lei ha pensato al polso; il resto l'ha lasciato a me.",
+		"Elune mi dà quel che serve, e per il resto mi lascia il broncio.",
+	},
+	["cls.priest.heal.w33.askself.042"] = {
+		"A Elune dispiace, quando chiedo per me? La mia spalla dice di no.",
+		"Mi vergognavo di portare a Elune una cosa così piccola. L'ha presa come prende le grandi.",
+	},
+	["cls.priest.heal.w33.askself.043"] = {
+		"Elune, chiedo a nome mio. Elune, a nome mio ringrazio.",
+		"Per me, Elune. E a te la lode.",
+	},
+	["cls.priest.heal.w33.askself.044"] = {
+		"Loa, sono in debito. Mettetelo sul mucchio.",
+		"Spalla piccola, loa, ma il grazie è grosso.",
+	},
+	["cls.priest.heal.w33.askself.045"] = {
+		"Ho chiamato i loa senza dire quale. Qualcuno in prima fila ha alzato la mano.",
+		"Quale dei loa era? Non importa. Bel lavoro.",
+	},
+	["cls.priest.heal.w33.askself.046"] = {
+		"I loa non danno niente per niente. Chissà cosa vorranno per una spalla.",
+		"I loa che curano gratis? Meglio contarmi le dita.",
+	},
+	["cls.priest.heal.w33.askself.047"] = {
+		"Ai loa si chiede dritto. I discorsi li fiutano da lontano.",
+		"Coi loa, una cosa sola. Alla seconda si mettono a ridere.",
+	},
+	["cls.priest.heal.w33.banter.001"] = {
+		"Qualunque cosa fosse, fanne di meno.",
+		"Quello che stavi facendo, prova a farlo al contrario.",
+		"Meno di così, grazie.",
+	},
+	["cls.priest.heal.w33.banter.002"] = {
+		"Avevi una cosina lì. Ci ho pensato io.",
+		"Eri un po' in disordine. Ho dato una sistemata.",
+	},
+	["cls.priest.heal.w33.banter.003"] = {
+		"Se avanza un pezzo, non fare domande.",
+		"I pezzi dovrebbero esserci tutti. Muoviti un po' e senti se qualcosa balla.",
+		"Se cigola, io non c'entro.",
+	},
+	["cls.priest.heal.w33.banter.004"] = {
+		"Se qualcuno chiede, eri così già prima di me.",
+		"Tu non hai visto me, e io non ho visto come te lo sei fatto.",
+	},
+	["cls.priest.heal.w33.banter.005"] = {
+		"Adesso puoi ringraziarmi. O adesso. Anche adesso va bene.",
+		"Gira voce che a questo punto si dica grazie. Voci, eh.",
+		"Prego. Ecco, ho fatto tutte e due le parti.",
+	},
+	["cls.priest.heal.w33.banter.006"] = {
+		"Se non era niente, ho curato un niente magnifico.",
+		"Solo un graffio? Allora è il graffio più coccolato della zona.",
+	},
+	["cls.priest.heal.w33.banter.007"] = {
+		"Non ti serviva? Tienila per dopo.",
+		"Era di troppo? Indietro non la prendo.",
+	},
+	["cls.priest.heal.w33.banter.008"] = {
+		"Chi cura non si morde. Lo dico a tutti.",
+		"Se sei il lupo di qualcuno, niente leccate. Se non lo sei, vale lo stesso.",
+		"Se ci passi la lingua, me ne accorgo.",
+	},
+	["cls.priest.heal.w33.banter.009"] = {
+		"Non ci mettere le dita. È il mio capolavoro.",
+		"Si guarda e non si tocca. Vale anche per te.",
+	},
+	["cls.priest.heal.w33.banter.010"] = {
+		"Hai un dono: dove cade qualcosa, ci sei tu.",
+		"Farsi male è da tutti. Farsi male così è arte.",
+	},
+	["cls.priest.heal.w33.banter.011"] = {
+		"Acqua in bocca, o ne vorranno una tutti.",
+		"Ho una fama di persona insopportabile da difendere. Non una parola.",
+	},
+	["cls.priest.heal.w33.banter.012"] = {
+		"Ho avuto la mano leggera. Non farci l'abitudine.",
+		"Questa era la voce dolce. L'altra non te la auguro.",
+	},
+	["cls.priest.heal.w33.banter.013"] = {
+		"Direi che sei un disastro, ma i disastri almeno non si muovono.",
+		"Con un palo della staccionata farei prima. Così, per dire.",
+	},
+	["cls.priest.heal.w33.banter.014"] = {
+		"Di' pure che è stato un drago. Io non smentisco.",
+		"Quando lo racconti, erano in dieci e io non c'ero.",
+	},
+	["cls.priest.heal.w33.banter.015"] = {
+		"Adesso somigli meno a un incidente.",
+		"Meno catastrofe, più aneddoto.",
+		"Meglio. Quasi quasi ti presento in società.",
+	},
+	["cls.priest.heal.w33.banter.016"] = {
+		"Hai mai pensato di stare da un'altra parte?",
+		"La prossima volta che ti arriva addosso qualcosa, cedi il passo. È buona educazione.",
+	},
+	["cls.priest.heal.w33.banter.017"] = {
+		"Attenzione: vernice fresca.",
+		"Fragile, maneggiare con cura. Dico soprattutto a te.",
+	},
+	["cls.priest.heal.w33.banter.018"] = {
+		"Mi tremano le mani? No, sto ridendo.",
+		"Non rido di te. Rido nei paraggi.",
+	},
+	["cls.priest.heal.w33.banter.019"] = {
+		"Dimmi dove non fa male, che facciamo prima.",
+		"Indicami dove fa male, non dove fa scena.",
+	},
+	["cls.priest.heal.w33.banter.020"] = {
+		"Potrei insegnarti a schivare. È una lezione corta.",
+		"Abbassarsi, dicono, non costa niente.",
+	},
+	["cls.priest.heal.w33.banter.021"] = {
+		"Per te faccio sempre un'eccezione. Come per tutti.",
+		"Tra quelli che curo, tu sei senz'altro nell'elenco.",
+		"Curo volentieri solo due persone. L'altra mi dà retta.",
+	},
+	["cls.priest.heal.w33.banter.022"] = {
+		"Per l'autorità che nessuno mi ha dato: stai meglio.",
+		"Con solennità ti dichiaro in condizioni decenti.",
+	},
+	["cls.priest.heal.w33.banter.023"] = {
+		"Lo firmerei, ma poi te ne vanti.",
+		"Cerchi la mia firma? È la parte fatta bene.",
+	},
+	["cls.priest.heal.w33.banter.024"] = {
+		"Poteva andare peggio: potevi metterti a cantare.",
+		"La buona notizia: d'aspetto sei come prima. La cattiva: idem.",
+	},
+	["cls.priest.heal.w33.banter.025"] = {
+		"Anche le rose vanno curate, ma almeno non vanno in giro.",
+		"I cavoli si lasciano curare senza una parola. Prendi esempio dai cavoli.",
+		"Con le rape, mai un problema.",
+	},
+	["cls.priest.heal.w33.banter.026"] = {
+		"C'è un trucco per non farsi male. Quando lo scopro, te lo dico.",
+		"Consigli? Io faccio solo riparazioni.",
+	},
+	["cls.priest.heal.w33.banter.027"] = {
+		"Fammi indovinare: sembrava una buona idea.",
+		"Non dirmi com'è andata. Preferisco immaginarlo.",
+		"Faceva ridere, almeno?",
+	},
+	["cls.priest.heal.w33.banter.028"] = {
+		"Per colpa tua le mie preghiere ne hanno viste di tutti i colori.",
+		"La preghiera è partita. Aveva delle domande.",
+		"Ha fatto una faccia strana pure la preghiera.",
+	},
+	["cls.priest.heal.w33.banter.029"] = {
+		"Cuccia. Coi cani funziona, e in te ho grandi speranze.",
+		"Che pazienza esemplare. Ti darei un biscotto, ma l'ho mangiato io.",
+		"Bene. Adesso la zampa.",
+	},
+	["cls.priest.heal.w33.banter.030"] = {
+		"I reclami solo per iscritto: così li perdo prima.",
+		"Brontola pure. Io lo conto come un grazie.",
+	},
+	["cls.priest.heal.w33.banter.031"] = {
+		"Starti dietro è facile. Il pericolo è distrarsi.",
+		"Badare a te è come badare a un gatto in una cristalleria.",
+	},
+	["cls.priest.heal.w33.banter.032"] = {
+		"Non sto in pensiero. È la mia faccia.",
+		"Preoccuparmi, io? Curo sempre a denti stretti.",
+	},
+	["cls.priest.heal.w33.banter.033"] = {
+		"Se proprio devi rompere qualcosa, rompi un'abitudine.",
+		"La prossima volta rompi un piatto. I piatti non toccano a me.",
+	},
+	["cls.priest.heal.w33.banter.034"] = {
+		"Chiedevo pazienza, mi arrivano pazienti.",
+		"La mia pazienza è come te: ogni tanto va rimessa in sesto.",
+	},
+	["cls.priest.heal.w33.banter.035"] = {
+		"Dopo tutti questi anni, contro l'entusiasmo non ho una cura.",
+		"Anni di mestiere, e nessuna preghiera contro le belle pensate.",
+	},
+	["cls.priest.heal.w33.banter.036"] = {
+		"Se te lo dico io che hai una brutta cera, preoccupati.",
+		"So com'è fatto chi non ha più rimedio: ho uno specchio. Tu te la cavi.",
+		"Hai un aspetto peggiore del mio. Quasi.",
+	},
+	["cls.priest.heal.w33.banter.037"] = {
+		"Se trovi un dito in giro, è mio. Lo rivorrei.",
+		"È caduto qualcosa. Niente paura, era roba mia.",
+	},
+	["cls.priest.heal.w33.banter.038"] = {
+		"L'alternativa l'ho provata. Non te la consiglio.",
+		"Essere morti è tutta manutenzione. Non avere fretta.",
+	},
+	["cls.priest.heal.w33.banter.039"] = {
+		"Smettila di collezionare botte! Restituiscine qualcuna!",
+		"I colpi si danno, anche! Non si prendono soltanto!",
+	},
+	["cls.priest.heal.w33.banter.040"] = {
+		"Ho detto di colpirlo, non di abbracciarlo!",
+		"Para con qualcosa che non sia tu!",
+		"Quello ridotto così doveva essere l'altro!",
+	},
+	["cls.priest.heal.w33.banter.041"] = {
+		"Bello. Adesso fai la parte dove quello cade.",
+		"Gran spettacolo! Io salterei al finale!",
+	},
+	["cls.priest.heal.w33.banter.042"] = {
+		"Sta rovinando un lavoro mio. Offenditi!",
+		"L'avevo appena aggiustato! Diglielo da parte mia!",
+	},
+	["cls.priest.heal.w33.banter.043"] = {
+		"Ho visto! Si è stupito perfino quello!",
+		"Che coraggio! La prossima volta, però, che riflessi!",
+	},
+	["cls.priest.heal.w33.banter.044"] = {
+		"Ti sto dietro! Molto dietro! Si chiama saggezza!",
+		"Tu prendi i colpi, io mi prendo il merito!",
+	},
+	["cls.priest.heal.w33.banter.045"] = {
+		"Tieni da parte un po' di te per dopo!",
+		"Non sprecarla tutta subito! Te l'ho appena data!",
+	},
+	["cls.priest.heal.w33.banter.046"] = {
+		"Stai vincendo! Credo! Non fermarti a controllare!",
+		"Sta andando bene! Non chiedermi a chi!",
+	},
+	["cls.priest.heal.w33.banter.047"] = {
+		"Sto finendo i modi gentili per dirti di spostarti!",
+		"A destra! O a sinistra! Dovunque, ma non lì!",
+	},
+	["cls.priest.heal.w33.banter.048"] = {
+		"Annuire con gravità. Così sembra che fosse difficile.",
+		"Aggrottare la fronte prima di dire che va tutto bene. Fa salire il prezzo.",
+	},
+	["cls.priest.heal.w33.banter.049"] = {
+		"Il mestiere, in breve: dire qualcosa di sacro, poi mordersi la lingua.",
+		"La parte difficile è non dire: te l'avevo detto.",
+	},
+	["cls.priest.heal.w33.banter.050"] = {
+		"Potevo allevare lumache. Quelle sanno quando rientrare in casa.",
+		"Chi alleva lumache non deve mai gridare: torna qui.",
+		"Lumache. Potevo avere delle lumache.",
+	},
+	["cls.priest.heal.w33.banter.051"] = {
+		"Avevo pronta una battuta migliore. La tengo per il prossimo livido.",
+		"La predica la metto via. Invecchiando migliora.",
+		"Niente spiritosaggini. Troppo tardi, me n'è venuta una.",
+	},
+	["cls.priest.heal.w33.banter.052"] = {
+		"Mi è scappato un sorriso. Con un po' di fortuna è sembrato un tic.",
+		"Se prendono quel sorriso per dolcezza, addio reputazione.",
+	},
+	["cls.priest.heal.w33.banter.053"] = {
+		"Prendere in giro è l'altra metà della cura. Quella che costa meno.",
+		"Prima la preghiera, poi la battuta. Al contrario non te la perdonano.",
+	},
+	["cls.priest.heal.w33.banter.054"] = {
+		"C'è chi colleziona cucchiai. E c'è chi colleziona queste cose.",
+		"Come passatempo, io avrei consigliato la pesca.",
+		"Un passatempo ci vuole. Ma non questo.",
+	},
+	["cls.priest.heal.w33.banter.055"] = {
+		"Se ammetto che ci tengo, addio prese in giro. Quindi non lo ammetto.",
+		"Brontolare è voler bene con gli stivali ai piedi.",
+	},
+	["cls.priest.heal.w33.banter.056"] = {
+		"Le mie preghiere meriterebbero un pubblico più tranquillo.",
+		"Tanta eloquenza, e guarda per cosa la spendo.",
+	},
+	["cls.priest.heal.w33.banter.057"] = {
+		"Io finisco, e qualcuno comincia a disfare.",
+		"Io aggiusto, quello rompe. A modo suo è un dialogo.",
+	},
+	["cls.priest.heal.w33.banter.058"] = {
+		"Se quel coso sapesse che broncio tengo per un lavoro rovinato, scapperebbe.",
+		"Un lavoro così pulito, e quello ci picchia sopra. Che maniere.",
+	},
+	["cls.priest.heal.w33.banter.059"] = {
+		"Gridare qualcosa di incoraggiante. No, non quello.",
+		"Potrei urlare un consiglio, ma mi viene in mente solo ahia.",
+	},
+	["cls.priest.heal.w33.banter.060"] = {
+		"C'è chi sa consolare. Io, almeno, arrivo puntuale.",
+		"Dicono che chi cura debba avere tatto. Be', dicono tante cose.",
+	},
+	["cls.priest.heal.w33.banter.061"] = {
+		"Gratitudine o mal di pancia? Da qui non si capisce.",
+		"La prendo per gratitudine. Si fa prima.",
+		"Era un grazie. Ho deciso così.",
+	},
+	["cls.priest.heal.w33.banter.062"] = {
+		"I lupi non chiedono mai un secondo parere. È una cosa che apprezzo, nei lupi.",
+		"Quelli a quattro zampe non mi spiegano mai il mio mestiere.",
+	},
+	["cls.priest.heal.w33.banter.063"] = {
+		"fa un passo indietro, la testa inclinata, come chi non sa se firmare il quadro.",
+		"strizza gli occhi sul risultato e schiocca la lingua per un angolo solo.",
+	},
+	["cls.priest.heal.w33.banter.064"] = {
+		"fa un piccolo inchino, come se l'avesse chiesto la folla.",
+		"alza il mento e aspetta un complimento, con molta pazienza.",
+		"s'inchina a destra, poi a sinistra, nel caso ci fosse un applauso.",
+	},
+	["cls.priest.heal.w33.banter.065"] = {
+		"alza un dito ammonitore, esita, e lo agita lo stesso.",
+		"solleva un sopracciglio e affida a quello la ramanzina.",
+	},
+	["cls.priest.heal.w33.banter.066"] = {
+		"esamina il risultato con l'aria di chi compra un carretto usato.",
+		"studia il lavoro come si studia uno stufato, e pare decidere che di sale va bene così.",
+	},
+	["cls.priest.heal.w33.banter.067"] = {
+		"si spolvera i palmi come dopo aver spostato una montagna.",
+		"scuote le dita, come se la preghiera pesasse un quintale.",
+	},
+	["cls.priest.heal.w33.banter.068"] = {
+		"rivolge al lavoro un cenno soddisfatto, e a chi l'ha ricevuto uno molto meno.",
+		"guarda la cura con approvazione, e chi la porta addosso con un po' meno.",
+	},
+	["cls.priest.heal.w33.banter.069"] = {
+		"si raddrizza per fare la predica, e invece manda un'occhiata.",
+		"attacca un sermone col dito alzato, e a metà se ne stufa.",
+	},
+	["cls.priest.heal.w33.banter.070"] = {
+		"canticchia due note, tutte e due compiaciute.",
+		"borbotta qualcosa che somiglia molto a un prezzo.",
+		"fa tsk, due volte, con sentimento.",
+	},
+	["cls.priest.heal.w33.banter.071"] = {
+		"fa una smorfia a chi ha fatto il danno, e una peggiore a chi l'ha lasciato fare.",
+		"guarda storto la mischia, come chi si vede pestare il pavimento appena lavato.",
+	},
+	["cls.priest.heal.w33.banter.072"] = {
+		"nasconde un sorriso dietro la manica, senza troppa fretta.",
+		"resta impassibile, e si vede che è una fatica.",
+	},
+	["cls.priest.heal.w33.banter.073"] = {
+		"indossa l'aria severa di chi cura, ma un po' di traverso.",
+		"aggrotta la fronte per principio, poi si dimentica di continuare.",
+		"prova a fare la faccia severa, e quasi ci riesce.",
+	},
+	["cls.priest.heal.w33.bedside.001"] = {
+		"Vai, vai. Non ho più scuse per trattenerti.",
+		"Puoi andare. Almeno fingi che ti dispiaccia.",
+		"Su, sciò. Con le premure ho finito.",
+	},
+	["cls.priest.heal.w33.bedside.002"] = {
+		"Ti ho forse detto di alzarti?",
+		"Quando è ora te lo dico io. E non te l'ho detto.",
+	},
+	["cls.priest.heal.w33.bedside.003"] = {
+		"Se è una sensazione strana, è solo la cura che lavora.",
+		"Curioso, vero? Comincia sempre così.",
+	},
+	["cls.priest.heal.w33.bedside.004"] = {
+		"Quante volte mi vedi? La risposta giusta è una.",
+		"Se mi vedi doppio, ascolta la voce più seccata delle due.",
+	},
+	["cls.priest.heal.w33.bedside.005"] = {
+		"Non irrigidirti. Il brutto è già successo.",
+		"Rilassati, adesso. Dappertutto, dico.",
+	},
+	["cls.priest.heal.w33.bedside.006"] = {
+		"Guarda che puoi dirlo, che faceva male.",
+		"Non c'è nessun premio per chi non fa smorfie. Lo saprei.",
+		"Il coraggio tienilo per altri. A me di' pure ahia.",
+	},
+	["cls.priest.heal.w33.bedside.007"] = {
+		"Se non mi senti più, preoccupati. Fino ad allora, no.",
+		"Sono qui dietro. Smettila di controllare.",
+	},
+	["cls.priest.heal.w33.bedside.008"] = {
+		"Ho visto di peggio andarsene camminando.",
+		"Questa? Questa è di quelle che finiscono bene.",
+	},
+	["cls.priest.heal.w33.bedside.009"] = {
+		"Cos'è successo? In breve, però.",
+		"Sentiamo, qual era il piano? Chiedo per curiosità, non per gentilezza.",
+		"Un piano c'era, immagino?",
+	},
+	["cls.priest.heal.w33.bedside.010"] = {
+		"Fidati. O fa' finta, che il risultato è uguale.",
+		"Non serve che tu creda in me. Basta che guarisci in silenzio.",
+	},
+	["cls.priest.heal.w33.bedside.011"] = {
+		"Qualunque cosa tu stia stringendo, adesso puoi mollarla.",
+		"Molla pure. Da questa parte tengo io.",
+	},
+	["cls.priest.heal.w33.bedside.012"] = {
+		"Vai, prima che trovi qualcos'altro che non va.",
+		"Sparisci, presto. Comincio a guardare meglio.",
+	},
+	["cls.priest.heal.w33.bedside.013"] = {
+		"Hai il mio permesso di andare, e i miei dubbi per compagnia.",
+		"Va' dove devi. Che sia chiaro: non approvo.",
+	},
+	["cls.priest.heal.w33.bedside.014"] = {
+		"Se ti dà noia, vieni a cercarmi. Se non te ne dà, vieni lo stesso.",
+		"Passa a farmi vedere come va. E porta qualche pettegolezzo.",
+	},
+	["cls.priest.heal.w33.bedside.015"] = {
+		"Non devi spiegarmi niente. Io curo, non indago.",
+		"Come sia successo non lo chiedo. Tienitelo pure.",
+	},
+	["cls.priest.heal.w33.bedside.016"] = {
+		"Fammi pure il muso. Intanto funziona.",
+		"Detestami dopo. Per adesso ti fa bene.",
+	},
+	["cls.priest.heal.w33.bedside.017"] = {
+		"La volevi delicata? L'hai avuta efficace.",
+		"Modi pessimi, cure buone. Tutto non si può avere.",
+	},
+	["cls.priest.heal.w33.bedside.018"] = {
+		"Zoppica pure, se serve. Non è una parata.",
+		"Come cammini non lo guarda nessuno. Io sì, ma io non conto.",
+	},
+	["cls.priest.heal.w33.bedside.019"] = {
+		"Ho visto. Hanno visto tutti.",
+		"Sì, l'ho notato. La prossima volta cambia sistema, eh?",
+	},
+	["cls.priest.heal.w33.bedside.020"] = {
+		"Non ti chiedo altro. Buona strada.",
+		"Da dirti non ho più niente. Guarisci e basta.",
+	},
+	["cls.priest.heal.w33.bedside.021"] = {
+		"La tua parte l'hai fatta. Adesso annoiati un po'.",
+		"Il resto della cura è aspettare. Lo so, che strazio.",
+	},
+	["cls.priest.heal.w33.bedside.022"] = {
+		"Domande? Nessuna? Non capita mai.",
+		"Chiedimi quello che vuoi, ma non se era proprio necessario.",
+	},
+	["cls.priest.heal.w33.bedside.023"] = {
+		"Vuoi ringraziarmi? Fa' in modo che io non serva.",
+		"Lascia stare i grazie. Segui le istruzioni.",
+	},
+	["cls.priest.heal.w33.bedside.024"] = {
+		"Finché non lo dici tu, non mi muovo.",
+		"Vuoi che resti un poco? Non c'è bisogno di chiederlo due volte.",
+	},
+	["cls.priest.heal.w33.bedside.025"] = {
+		"Adesso puoi guardare. Io però non te lo consiglio.",
+		"Guardare sì, se ci tieni. Toccare no.",
+	},
+	["cls.priest.heal.w33.bedside.026"] = {
+		"Spaventarsi dopo è normale. Capita quasi a tutti.",
+		"Se più tardi ti viene da tremare, trema. Poi passa.",
+	},
+	["cls.priest.heal.w33.bedside.027"] = {
+		"Lamentati. Vuol dire che ti stai riprendendo.",
+		"Già brontoli? Buon segno.",
+		"Più forte. Chi tace mi preoccupa.",
+	},
+	["cls.priest.heal.w33.bedside.028"] = {
+		"Ho detto che non era niente. Lo dico sempre, che non è niente.",
+		"Niente di grave, dico, con una faccia che tengo apposta.",
+	},
+	["cls.priest.heal.w33.bedside.029"] = {
+		"Di tre istruzioni se ne scordano due. Quella che conta va detta per ultima.",
+		"Un ordine solo. Due non li ricorda nessuno.",
+	},
+	["cls.priest.heal.w33.bedside.030"] = {
+		"Dei miei consigli non ne verrà seguito uno. Ed erano buoni.",
+		"Ho dato ordini. L'aria, se non altro, li ha sentiti.",
+		"Passato il dolore, chi dà più retta a chi cura?",
+	},
+	["cls.priest.heal.w33.bedside.031"] = {
+		"Mi è uscito brusco. Però le cose brusche si ricordano.",
+		"Troppo secco, il tono? Può darsi. Sarò più gentile con chi viene dopo.",
+	},
+	["cls.priest.heal.w33.bedside.032"] = {
+		"Mai chiedere se va tutto bene. Dicono tutti di sì.",
+		"Sto bene, dice la gente. Non c'è frase più inutile.",
+	},
+	["cls.priest.heal.w33.bedside.033"] = {
+		"Sul dolore non si mente. Una bugia, e dopo non mi crede più nessuno.",
+		"Se brucia, dico che brucia. Un bruciore si perdona, una bugia meno.",
+	},
+	["cls.priest.heal.w33.bedside.034"] = {
+		"Faccia annoiata. Se chi cura si annoia, nessuno si spaventa.",
+		"Prima la mia faccia, poi la cura. Se sembro in ansia, i guai diventano due.",
+	},
+	["cls.priest.heal.w33.bedside.035"] = {
+		"Dovevo accennare alla rigidità? Ma no, che sia una sorpresa.",
+		"Ho scordato di dire che dopo indolenzisce. Pazienza, si farà sentire da sé.",
+	},
+	["cls.priest.heal.w33.bedside.036"] = {
+		"Dolcezza con chi urla, fermezza con chi tace. Altre buone maniere non ne ho.",
+		"Chi scherza va controllato due volte.",
+	},
+	["cls.priest.heal.w33.bedside.037"] = {
+		"Volevo un tono rassicurante. Sembrava un furiere che fa l'inventario.",
+		"La mia voce dolce va rivista. Pare una minaccia.",
+	},
+	["cls.priest.heal.w33.bedside.038"] = {
+		"Dico su, su. Penso: ma che ti è saltato in mente?",
+		"Ad alta voce: niente male. Dentro: non farmelo mai più.",
+	},
+	["cls.priest.heal.w33.bedside.039"] = {
+		"Lasciare andare. La troppa premura non ha mai guarito nessuno.",
+		"I consigli che mi spettavano li ho dati. Il resto non lo governo io.",
+	},
+	["cls.priest.heal.w33.bedside.040"] = {
+		"Quanta certezza, nel mio tono. Ma dove la prendo, quella voce?",
+		"Andrà tutto bene, ho detto. Vorrei sentirmelo dire anch'io, così.",
+	},
+	["cls.priest.heal.w33.bedside.041"] = {
+		"attacca un lungo avvertimento e lo sfronda fino a tre parole.",
+		"apre la bocca per una predica e la richiude dopo la prima parola.",
+	},
+	["cls.priest.heal.w33.bedside.042"] = {
+		"si abbassa prima di parlare, per non dare ordini dall'alto.",
+		"si china e parla piano, per un paio d'orecchie soltanto.",
+	},
+	["cls.priest.heal.w33.bedside.043"] = {
+		"si fa da parte e allarga un braccio, come chi apre un cancello: via libera.",
+		"agita piano le mani, come si mandano via le galline. Ma con affetto.",
+	},
+	["cls.priest.heal.w33.bedside.044"] = {
+		"agita un dito ammonitore, se ne accorge, e ritira il dito.",
+		"si sorprende a fare la paternale e la trasforma, male, in un colpo di tosse.",
+	},
+	["cls.priest.heal.w33.bedside.045"] = {
+		"inclina la testa: allora? E aspetta, con pazienza da vendere.",
+		"fa una domanda con le sole sopracciglia e attende una risposta qualunque.",
+	},
+	["cls.priest.heal.w33.bedside.046"] = {
+		"fa schioccare la lingua, ricontrolla, e annuisce controvoglia.",
+		"grugnisce. Per i suoi modi, è un grugnito affettuoso.",
+	},
+	["cls.priest.heal.w33.bedside.047"] = {
+		"mormora qualcosa a metà tra un consiglio e una ninnananna.",
+		"continua a parlottare di cose senza importanza, e lo fa apposta.",
+	},
+	["cls.priest.heal.w33.bedside.048"] = {
+		"fa tre domande di fila e non aspetta nemmeno una risposta.",
+		"chiede se fa male, preme, e lo richiede. Le due risposte vengono confrontate.",
+	},
+	["cls.priest.heal.w33.bedside.049"] = {
+		"mette su un'aria severa, che regge quasi fino alla fine della frase.",
+		"dà la buona notizia e la cattiva con la stessa identica faccia.",
+		"dice che può andare, col tono che altri riservano agli elogi.",
+	},
+	["cls.priest.heal.w33.bid.001"] = {
+		"Caricaci un po' di peso. Di più. Visto? Regge.",
+		"Prova ad appoggiarti, e dimmi se protesta.",
+	},
+	["cls.priest.heal.w33.bid.002"] = {
+		"Prurirà. Tu lascialo in pace.",
+		"Se ti gratti, me ne accorgo.",
+		"Giù le zampe da lì. Dico sul serio.",
+	},
+	["cls.priest.heal.w33.bid.003"] = {
+		"Dove fa male, adesso? Indica, senza complimenti.",
+		"Dimmi cos'è rimasto. La verità, non la versione eroica.",
+	},
+	["cls.priest.heal.w33.bid.004"] = {
+		"Impreca pure, se aiuta. Io non sento niente.",
+		"Tira tutti gli accidenti che vuoi. I migliori me li segno.",
+	},
+	["cls.priest.heal.w33.bid.005"] = {
+		"Prima cammina. Correrai quando camminare ti verrà a noia.",
+		"Passi corti. Quelli lunghi non scappano.",
+	},
+	["cls.priest.heal.w33.bid.006"] = {
+		"Smettila di scusarti. Farsi male non è maleducazione.",
+		"Le scuse tienile. A me basta sapere se tira.",
+	},
+	["cls.priest.heal.w33.bid.007"] = {
+		"Non aiutarmi. Non ne sei capace.",
+		"La mia metà la faccio io. La tua è non fare niente.",
+		"Meno collaborazione, per cortesia.",
+	},
+	["cls.priest.heal.w33.bid.008"] = {
+		"La prossima volta chiamami prima.",
+		"Grida per tempo. Grida quando ti pare ancora una sciocchezza.",
+	},
+	["cls.priest.heal.w33.bid.009"] = {
+		"Non allontanarti! Le mie preghiere hanno le gambe corte.",
+		"Se non ti vedo non ti curo. Più chiaro di così non so dirlo.",
+	},
+	["cls.priest.heal.w33.bid.010"] = {
+		"Se formicola va bene. Se non lo senti più, mi chiami.",
+		"Finché duole, lascialo dolere. Se tace di colpo, vieni a cercarmi.",
+	},
+	["cls.priest.heal.w33.bid.011"] = {
+		"Allenta tutto quello che stringe.",
+		"Quello che preme si slaccia o si toglie. Subito, per favore.",
+	},
+	["cls.priest.heal.w33.bid.012"] = {
+		"Qualcuno ti dirà di metterci del fango. No.",
+		"Niente fango, niente strutto, niente unguento segreto del cugino. Chiaro?",
+		"Avranno tutti un rimedio. Tu annuisci, e lascia perdere.",
+	},
+	["cls.priest.heal.w33.bid.013"] = {
+		"Chi ti ha detto che camminando passa, ti ha detto male.",
+		"Passa da solo, dicono. Poi però chiamano me.",
+	},
+	["cls.priest.heal.w33.bid.014"] = {
+		"Due passi indietro. Conta fino a tre. Poi torna sotto.",
+		"Cedi un po' di terreno! Non costa niente.",
+	},
+	["cls.priest.heal.w33.bid.015"] = {
+		"Non inseguirlo. Aspetta che venga lui.",
+		"La strada falla fare a lui!",
+	},
+	["cls.priest.heal.w33.bid.016"] = {
+		"Se si riapre, premi forte e chiamami. In quest'ordine.",
+		"Prima premi. Poi, se proprio vuoi, ti spaventi.",
+	},
+	["cls.priest.heal.w33.bid.017"] = {
+		"Per un po' fa' tutto con pigrizia.",
+		"Renditi inutile per qualche tempo. Hai il mio permesso.",
+		"I pesi lasciali sollevare a qualcun altro.",
+	},
+	["cls.priest.heal.w33.bid.018"] = {
+		"Continua a parlarmi. Di qualsiasi cosa. Anche di minestra.",
+		"Raccontami qualcosa di noioso. Non ho fretta.",
+	},
+	["cls.priest.heal.w33.bid.019"] = {
+		"Con chi ti cura non si discute. Se lo ricorda.",
+		"Le obiezioni, dopo. Senza, lavoro meglio.",
+	},
+	["cls.priest.heal.w33.bid.020"] = {
+		"Ripensa a cosa stavi facendo un attimo prima. Ecco, quello no.",
+		"Tieni a mente com'è andata. Soprattutto la prossima volta.",
+	},
+	["cls.priest.heal.w33.bid.021"] = {
+		"Se ti giri, tira? Prova, su.",
+		"Ruota un po'. Dall'altra parte. Lamentele?",
+	},
+	["cls.priest.heal.w33.bid.022"] = {
+		"Più caldo o più freddo? Vanno bene entrambi. Il niente, no.",
+		"Lo senti? Di' di sì, o fa' una smorfia.",
+	},
+	["cls.priest.heal.w33.bid.023"] = {
+		"Adesso ripeti. Cosa ti ho detto?",
+		"Ripeti con me: piano. Su, che non è difficile. Piano.",
+	},
+	["cls.priest.heal.w33.bid.024"] = {
+		"Più adagio. No, più adagio di così.",
+		"Questo è in fretta. Io avevo chiesto con calma.",
+	},
+	["cls.priest.heal.w33.bid.025"] = {
+		"Una cosa per volta. Qual è la peggiore?",
+		"Prima il guaio più grosso. Il resto aspetta il turno.",
+	},
+	["cls.priest.heal.w33.bid.026"] = {
+		"Per un po' non prendere decisioni importanti.",
+		"Finché non si assesta, niente firme, niente giuramenti e niente nozze.",
+	},
+	["cls.priest.heal.w33.bid.027"] = {
+		"Te lo chiedo con garbo. So chiederlo anche in un altro modo.",
+		"Questa era la voce gentile. L'altra non ti piacerebbe.",
+	},
+	["cls.priest.heal.w33.bid.028"] = {
+		"Quando comincerai a sentirti invincibile, siediti.",
+		"Tra un po' ti sembrerà di stare a meraviglia. Non crederci.",
+	},
+	["cls.priest.heal.w33.bid.029"] = {
+		"Se mi nascondi un dolore lo trovo lo stesso. Dopo, e con meno pazienza.",
+		"Altro? Pensaci, prima di dire di no.",
+		"Sputa il rospo. Cos'è che non mi dici?",
+	},
+	["cls.priest.heal.w33.bid.030"] = {
+		"Impara a cadere. Mi risparmieresti un sacco di preghiere.",
+		"Anche cadere è un'arte. Tu hai margini di miglioramento.",
+	},
+	["cls.priest.heal.w33.bid.031"] = {
+		"Prima abbassati. Il coraggio viene dopo.",
+		"Usa la testa, ma per spostarti!",
+	},
+	["cls.priest.heal.w33.bid.032"] = {
+		"Ascolta me, non questo baccano.",
+		"La mia voce. Solo la mia voce. Così, e adesso spingi.",
+		"Lascia perdere il chiasso. Il chiasso non taglia.",
+	},
+	["cls.priest.heal.w33.bid.033"] = {
+		"Tu tieni, io curo. Non si fa cambio.",
+		"Pensa alla tua metà. La mia sta andando bene.",
+	},
+	["cls.priest.heal.w33.bid.034"] = {
+		"Con questo hai un po' di tempo. Spendilo bene.",
+		"Ecco, un po' di margine per sbagliare. Non usarlo tutto.",
+	},
+	["cls.priest.heal.w33.bid.035"] = {
+		"Rallenta. C'è chiasso, ma non è una gara.",
+		"Con calma. La fretta qui non fa vincere nessuno.",
+	},
+	["cls.priest.heal.w33.bid.036"] = {
+		"Alza la guardia! Più su. Grazie.",
+		"Riparati! Le mie parole non sono infinite.",
+	},
+	["cls.priest.heal.w33.bid.037"] = {
+		"Se dico indietro, vieni indietro. D'accordo?",
+		"Quando grido, spostati. I perché li chiedi dopo.",
+	},
+	["cls.priest.heal.w33.bid.038"] = {
+		"Cerca la posizione che fa meno male, e restaci.",
+		"Mettiti come ti viene. Non c'è un modo giusto.",
+	},
+	["cls.priest.heal.w33.bid.039"] = {
+		"Tienila pulita, tienila coperta, tienila lontana dai guai.",
+		"D'ora in poi guardati dallo sporco. Più che dalle lame.",
+	},
+	["cls.priest.heal.w33.bid.040"] = {
+		"Mangia qualcosa. Qualcosa che sia cresciuto in un orto.",
+		"Da quanto non fai un pasto come si deve? Così tanto?",
+	},
+	["cls.priest.heal.w33.bid.041"] = {
+		"Lascia che le parole scendano. Non spingerle.",
+		"Non opporti alla cura. Sta dalla tua parte.",
+	},
+	["cls.priest.heal.w33.bid.042"] = {
+		"La prossima volta sbaglia in un altro modo. Questo mi ha stufato.",
+		"Un po' di fantasia. Vorrei imparare qualcosa anch'io.",
+	},
+	["cls.priest.heal.w33.bid.043"] = {
+		"Finisci una cosa, poi comincia l'altra. La cosa, adesso, è questa.",
+		"Prima guarisci. Il resto del mondo viene dopo.",
+	},
+	["cls.priest.heal.w33.bid.044"] = {
+		"Fa' finta di essere un sasso. I sassi sono pazienti modello.",
+		"Per un momento, immagina di essere un mobile.",
+	},
+	["cls.priest.heal.w33.bid.045"] = {
+		"Parlare meno. Quello che arriva è il tono.",
+		"Metà sta nella voce. L'altra metà potrei dirla in qualsiasi lingua.",
+		"Basso e lento, come se al mondo non ci fosse fretta.",
+	},
+	["cls.priest.heal.w33.bid.046"] = {
+		"Come si raccomanda la prudenza, in modo che qualcuno ascolti?",
+		"Prudenza. È la parola più inutile che ho, e continuo a regalarla.",
+	},
+	["cls.priest.heal.w33.bid.047"] = {
+		"Fare una domanda sciocca: così la paura ha qualcosa da fare.",
+		"Una domanda stupida è mezza medicina. Io ne ho una bella scorta.",
+	},
+	["cls.priest.heal.w33.bid.048"] = {
+		"Dare l'ordine come se disobbedire fosse impossibile. Ogni tanto funziona.",
+		"Non ho nessuna autorità. Il trucco è non farne mai parola.",
+	},
+	["cls.priest.heal.w33.bid.049"] = {
+		"La cosa più difficile da prescrivere è non fare niente.",
+		"Dico di non fare nulla, e sembra che abbia chiesto un regno.",
+		"Riposo: non costa, non nuoce, e non lo vuole nessuno.",
+	},
+	["cls.priest.heal.w33.bid.050"] = {
+		"A due zampe o a quattro, la parte sul riposo fingono tutti di non sentirla.",
+		"Parlo con tutto quello che curo. Non tutto risponde, e a volte mi dispiace.",
+	},
+	["cls.priest.heal.w33.bid.051"] = {
+		"alza un dito: aspettare. Il dito resta su un bel pezzo.",
+		"mostra il palmo aperto, come per fermare un carro, e lo abbassa con molta calma.",
+	},
+	["cls.priest.heal.w33.bid.052"] = {
+		"indica per terra, due volte. Vuol dire giù, e non è un consiglio.",
+		"dice una parola sola, siediti, poi incrocia le braccia e aspetta.",
+	},
+	["cls.priest.heal.w33.bid.053"] = {
+		"conta le raccomandazioni sulle dita, finisce le dita e ricomincia da capo.",
+		"elenca le cose da non fare. L'elenco è lungo, e si allunga.",
+	},
+	["cls.priest.heal.w33.bid.054"] = {
+		"ripete la stessa istruzione, parola per parola, un po' più adagio.",
+		"lo dice per la terza volta, con lo stesso identico tono della prima.",
+	},
+	["cls.priest.heal.w33.bid.055"] = {
+		"mima il sedersi, poi il riposare, poi, con gran severità, il non correre.",
+		"mostra con due dita come si cammina per un po': adagio.",
+	},
+	["cls.priest.heal.w33.bid.056"] = {
+		"mostra con le mani quante storie sono ammesse: più o meno così.",
+		"dà una dimostrazione di come ci si riposa, molto convincente, di ben due secondi.",
+		"fa cenno di venire, si ferma, e lo rifà più lento: così, non di più.",
+	},
+	["cls.priest.heal.w33.bill.001"] = {
+		"Il conto dopo! Adesso giù la testa!",
+		"Faccio pagare a bernoccolo, e gli affari vanno a gonfie vele!",
+	},
+	["cls.priest.heal.w33.bill.002"] = {
+		"La mia tariffa: sentirmi dire che avevo ragione.",
+		"Pagami in silenzio. Nel senso che voglio il silenzio.",
+	},
+	["cls.priest.heal.w33.bill.003"] = {
+		"Il conto? No, no. Te lo rinfaccio e basta.",
+		"Non mi devi niente. Te lo ricorderò a ogni pasto.",
+		"È un regalo. Di quelli che poi si nominano sempre.",
+	},
+	["cls.priest.heal.w33.bill.004"] = {
+		"Mi devi una birra, e la scelgo io.",
+		"Offri tu da bere. Roba col tappo, non dal secchio.",
+		"Fa un bicchiere di quello buono.",
+	},
+	["cls.priest.heal.w33.bill.005"] = {
+		"Voce per voce: una preghiera, due sospiri, un'occhiataccia in omaggio.",
+		"Una cura e una predica. Separate non le vendo.",
+	},
+	["cls.priest.heal.w33.bill.006"] = {
+		"Le scuse si pagano a parte.",
+		"Per le scuse chiedo il doppio. Se sono belle, faccio uno sconto.",
+	},
+	["cls.priest.heal.w33.bill.007"] = {
+		"Due monete di rame che ti rivedo presto. Mandami in rovina, ti prego.",
+		"Scommetto che torni prima che io finisca la fra... visto?",
+	},
+	["cls.priest.heal.w33.bill.008"] = {
+		"Su di te scommetterei. Poco. Un bottone.",
+		"Punterei dei bei soldi, su di te. Di qualcun altro.",
+		"Ti danno perdente. Io ci sto lo stesso.",
+	},
+	["cls.priest.heal.w33.bill.009"] = {
+		"Promettimi dieci minuti di pace. Cinque? Due?",
+		"Dammi il tempo di sedermi. Non chiedo altro.",
+		"Potresti non romperti finché non lo dico io?",
+	},
+	["cls.priest.heal.w33.bill.010"] = {
+		"Trattala bene per una settimana, e poi è tua.",
+		"È in prestito. La rivoglio senza un graffio.",
+	},
+	["cls.priest.heal.w33.bill.011"] = {
+		"Io non dico com'è successo, tu non dici quanto ho riso.",
+		"Il tuo segreto è al sicuro. A meno che non ci sia un bel pubblico.",
+	},
+	["cls.priest.heal.w33.bill.012"] = {
+		"Facciamo cambio: la mia preghiera per la tua fortuna. Anzi, tienitela.",
+		"Mi metterei al tuo posto, ma ho visto che posti scegli.",
+	},
+	["cls.priest.heal.w33.bill.013"] = {
+		"Se sorridi, metà prezzo.",
+		"Per un sorriso faccio lo sconto. Per un grugnito, la predica.",
+	},
+	["cls.priest.heal.w33.bill.014"] = {
+		"Accetto mele, formaggio e sincero pentimento.",
+		"Si può pagare in formaggio. In canzoni, meglio di no.",
+		"Niente mele? Vanno bene le pere.",
+	},
+	["cls.priest.heal.w33.bill.015"] = {
+		"Facciamo un patto: tu ti fai meno male, io mi lamento meno. Lo so, lo so.",
+		"Tu riduci i guai, io riduco le prediche.",
+	},
+	["cls.priest.heal.w33.bill.016"] = {
+		"Lo metterei sul tuo conto, ma è finita la pagina.",
+		"Il tuo conto? Lo uso come fermaporta.",
+	},
+	["cls.priest.heal.w33.bill.017"] = {
+		"Un giorno ti chiederò un favore. Ci sarà da portare roba.",
+		"Riscuoto quando meno te l'aspetti. Di solito c'è di mezzo un armadio.",
+	},
+	["cls.priest.heal.w33.bill.018"] = {
+		"Si accettano lusinghe. Comincia dalla voce.",
+		"I complimenti da questa parte. Dall'altro orecchio non ci sento.",
+	},
+	["cls.priest.heal.w33.bill.019"] = {
+		"Centinaia di pazienti, e di chi mi lamenterò? Di te.",
+		"Dopo tanti anni riesco ancora a stupirmi. Grazie, direi.",
+	},
+	["cls.priest.heal.w33.bill.020"] = {
+		"Venti, e poi ne capita un'altra. Diciannove.",
+		"Quanto durerà? Più che sperarci, ci scommetterei.",
+	},
+	["cls.priest.heal.w33.bill.021"] = {
+		"Cosa scrivo sul conto? Varie ed eventuali.",
+		"Se mandassi i conti, mi servirebbe un mulo per le consegne.",
+		"Conto: vedi conto precedente.",
+	},
+	["cls.priest.heal.w33.bill.022"] = {
+		"Un uovo a cura, non chiedo di più. Sarei il terrore dei pollai.",
+		"Se mi pagassero in uova, avrei una fortuna e una gran nausea di frittata.",
+	},
+	["cls.priest.heal.w33.bill.023"] = {
+		"Avevo scommesso con me che non sarebbe servito. Mi devo una moneta.",
+		"A scommettere sulla quiete, chi cura finisce sul lastrico.",
+	},
+	["cls.priest.heal.w33.bill.024"] = {
+		"tende il palmo come per una moneta, poi condona il debito con un gesto.",
+		"strofina pollice e indice con aria speranzosa, e la cosa finisce lì.",
+	},
+	["cls.priest.heal.w33.bill.025"] = {
+		"alza un dito per ogni voce, e presto le dita non bastano.",
+		"scrive nell'aria una lunga somma, con un dito, e la sottolinea due volte.",
+	},
+	["cls.priest.heal.w33.bill.026"] = {
+		"grida un prezzo che nel frastuono non sente nessuno.",
+		"urla qualcosa, metà consiglio e metà insulto, e l'accompagna col braccio.",
+	},
+	["cls.priest.heal.w33.bill.027"] = {
+		"traccia nell'aria un segno, come su un elenco, e poi un punto interrogativo.",
+		"soppesa una borsa immaginaria e scuote la testa.",
+	},
+	["cls.priest.heal.w33.enough.001"] = {
+		"Può andare. Il lavoro di fino lo tengo per chi se ne accorge.",
+		"Passabile. Tanto nessuno lo mette in cornice.",
+	},
+	["cls.priest.heal.w33.enough.002"] = {
+		"Cammino e mi lamento: il necessario c'è.",
+		"Per camminare basta. Per litigare, pure.",
+	},
+	["cls.priest.heal.w33.enough.003"] = {
+		"preme due dita dove faceva male, ci pensa, e lascia ricadere la manica.",
+		"tasta il punto, soppesa la risposta e tira giù la manica.",
+	},
+	["cls.priest.heal.w33.enough.004"] = {
+		"Ormai quella zoppia la chiamavo andatura.",
+		"Quasi quasi lo zoppicare lo spacciavo per passo.",
+		"Un miglio in più, e davo un nome allo zoppicare.",
+	},
+	["cls.priest.heal.w33.enough.005"] = {
+		"L'ho sopportato finché ho potuto far finta di non contare.",
+		"Da quanto lo sopportavo? Abbastanza da non sentire più i miei lamenti.",
+	},
+	["cls.priest.heal.w33.enough.006"] = {
+		"A un ponte nessuno chiede di essere bello. Gli si chiede di reggere il carro.",
+		"Se regge il carro, è un buon ponte. Con me vale lo stesso.",
+	},
+	["cls.priest.heal.w33.enough.007"] = {
+		"Terrà, in attesa di meglio.",
+		"Per adesso va, e a me serve adesso.",
+	},
+	["cls.priest.heal.w33.enough.008"] = {
+		"Essere in ordine non serve. Serve esserci alla fine.",
+		"La bella figura, dopo. Adesso reggersi.",
+	},
+	["cls.priest.heal.w33.enough.009"] = {
+		"Quel che ne resta, se ne resta, lo porto io.",
+		"Se qualcosa è rimasto, venga pure con me.",
+		"Il resto lo tengo.",
+	},
+	["cls.priest.heal.w33.enough.010"] = {
+		"Certi acciacchi si guadagnano il posto: mi dicono da che lato stare in guardia.",
+		"A poter scegliere, un acciacco lo lascerei. Per promemoria.",
+	},
+	["cls.priest.heal.w33.enough.011"] = {
+		"Nessuno brucia tutta la legnaia per asciugare un calzino.",
+		"Un calzino bagnato, un ceppo. La legnaia non si tocca.",
+	},
+	["cls.priest.heal.w33.enough.012"] = {
+		"Basta così. Di più sarebbe vanità.",
+		"Oltre, è decorazione.",
+		"Niente fronzoli.",
+	},
+	["cls.priest.heal.w33.enough.013"] = {
+		"si raddrizza per gradi, come chi prova quanto peso regge una mensola.",
+		"carica il peso poco alla volta, come su una mensola sospetta.",
+	},
+	["cls.priest.heal.w33.enough.014"] = {
+		"Quand'è che basta? Quando le frasi torno a finirle io.",
+		"Abbastanza vuol dire riuscire a pensare ad altro.",
+	},
+	["cls.priest.heal.w33.enough.015"] = {
+		"Il livido, se c'è, resti pure. Il viola mi dona.",
+		"I lividi li tengo: si intonano alla cintura.",
+	},
+	["cls.priest.heal.w33.enough.016"] = {
+		"Certi dolori li scavalco, come un cane sulla soglia. Quello no.",
+		"Con certi dolori si può fare un programma. Quello il programma lo faceva lui.",
+	},
+	["cls.priest.heal.w33.enough.017"] = {
+		"annuisce una volta, come un cuoco davanti a un sugo che meglio di così non viene.",
+		"fa il cenno del cuoco davanti al sugo: passabile.",
+	},
+	["cls.priest.heal.w33.enough.018"] = {
+		"Può bastare! A che punto ero?",
+		"Fin qui va bene. Dunque, dicevi?",
+	},
+	["cls.priest.heal.w33.enough.019"] = {
+		"Una parte di me rivorrebbe tutto com'era. Il resto si prende un braccio che funziona.",
+		"Com'era prima? Forse. Funziona? Sì.",
+	},
+	["cls.priest.heal.w33.enough.020"] = {
+		"Mezzo secchio subito vale più di uno pieno in ritardo.",
+		"Un secchio può anche non essere pieno, purché arrivi all'incendio.",
+	},
+	["cls.priest.heal.w33.enough.021"] = {
+		"lascia andare il proprio gomito un dito dopo l'altro, quasi che il braccio potesse ripensarci.",
+		"molla il braccio pian piano, e intanto lo tiene d'occhio.",
+	},
+	["cls.priest.heal.w33.enough.022"] = {
+		"Uno steccato con un palo storto le capre le tiene lo stesso.",
+		"Un palo è storto, le capre sono dentro. Buono steccato.",
+		"Per le capre è dritto abbastanza.",
+	},
+	["cls.priest.heal.w33.enough.023"] = {
+		"Storto, ma è mio e si muove.",
+		"Si muove. Non gli chiedo di ballare.",
+		"Ballare no. Camminare, forse.",
+	},
+	["cls.priest.heal.w33.enough.024"] = {
+		"Si toglie la parte ammaccata e la mela è buona. Vale anche per le persone.",
+		"Per un'ammaccatura nessuno butta la mela.",
+	},
+	["cls.priest.heal.w33.enough.025"] = {
+		"Per avere di più dovrei stendermi.",
+		"Per fare meglio dovrei stare senza muovermi. Quindi no.",
+	},
+	["cls.priest.heal.w33.enough.026"] = {
+		"Lo volevo perfetto, svelto e gratis. Ho avuto una spalla che gira.",
+		"Perfetto, svelto, gratis: tutti e tre non si danno mai.",
+		"La spalla gira. Ritiro le altre pretese.",
+	},
+	["cls.priest.heal.w33.enough.027"] = {
+		"muove una spalla, poi l'altra, le confronta e accetta la differenza.",
+		"mette a confronto le due spalle e lascia correre.",
+	},
+	["cls.priest.heal.w33.enough.028"] = {
+		"Ce la fa per la prossima cosa? Allora non ho altre domande.",
+		"Per la prossima cosa questo corpo va bene. Di quella dopo non gli chiedo.",
+	},
+	["cls.priest.heal.w33.enough.029"] = {
+		"Scricchiola, quindi funziona.",
+		"Scricchiola? Allora durerà.",
+	},
+	["cls.priest.heal.w33.enough.030"] = {
+		"Due gambe buone. C'è chi ha portato corone con meno.",
+		"Gambe, due. Braccia, due. Un patrimonio.",
+	},
+	["cls.priest.heal.w33.enough.031"] = {
+		"prova un passo, poi un altro, e del terzo fa a meno.",
+		"fa due passi di prova e pare non chiedere altro.",
+	},
+	["cls.priest.heal.w33.enough.032"] = {
+		"Inutile lucidare. Funziona.",
+		"Funziona. Giù le mani, e parlo delle mie.",
+	},
+	["cls.priest.heal.w33.enough.033"] = {
+		"Un miglio di pazienza, come per gli stivali nuovi.",
+		"Una spalla rimessa è come uno stivale nuovo: prima di maledirla, dalle un miglio.",
+	},
+	["cls.priest.heal.w33.enough.034"] = {
+		"raddrizza la cintura, la prova col pollice e lascia il resto com'è.",
+		"mette dritta la cintura e lascia storto tutto il resto.",
+	},
+	["cls.priest.heal.w33.enough.035"] = {
+		"strizza gli occhi come un muratore che si chiede se al muro serva un'altra fila.",
+		"giudica il risultato a occhio, da muratore.",
+	},
+	["cls.priest.heal.w33.enough.036"] = {
+		"fa per toccare un'altra volta il punto dolente, si ferma a metà e dà alla mano qualcosa di meglio da fare.",
+		"sta per controllare una seconda volta, poi si fa bastare la prima.",
+	},
+	["cls.priest.heal.w33.enough.037"] = {
+		"muove le dita, una per una, e arriva al numero previsto.",
+		"scuote una mano, poi l'altra: fanno il paio, più o meno.",
+	},
+	["cls.priest.heal.w33.enough.038"] = {
+		"si dà due pacche sulla spalla, come a un mulo che ha accettato di ripartire.",
+		"ringrazia la spalla con una pacca, da mulattiere.",
+	},
+	["cls.priest.heal.w33.flesh.001"] = {
+		"Prude. Non avrei mai creduto di rallegrarmi per un prurito.",
+		"È cominciato il prurito. Allora qualcosa si muove.",
+		"Prude già. Giù le unghie.",
+	},
+	["cls.priest.heal.w33.flesh.002"] = {
+		"si gratta tutt'intorno al punto guarito, mai proprio sopra.",
+		"avvicina un'unghia al prurito, poi nasconde quella mano dietro la schiena.",
+	},
+	["cls.priest.heal.w33.flesh.003"] = {
+		"Ahi. Ahi. Oh. Così va meglio.",
+		"Ahi! No, continua pure. È che sta funzionando.",
+		"Ahi. A posto. Ahi. A posto.",
+	},
+	["cls.priest.heal.w33.flesh.004"] = {
+		"Tira, come una camicia abbottonata all'asola sbagliata.",
+		"Sotto la pelle si è spostato tutto di un dito a sinistra.",
+	},
+	["cls.priest.heal.w33.flesh.005"] = {
+		"Un attimo fa stava nelle costole. Adesso è nell'anca. Dove vuole andare?",
+		"Il dolore ha fatto fagotto ed è sceso di due costole.",
+	},
+	["cls.priest.heal.w33.flesh.006"] = {
+		"Per tutto il tempo ho protetto il punto sbagliato. È un palmo più giù.",
+		"Punto sbagliato. Più giù. Quello.",
+	},
+	["cls.priest.heal.w33.flesh.007"] = {
+		"Adesso che il resto tace, si fa sentire un dente. Aspettava il suo turno.",
+		"E adesso il dente. Figurarsi se mancava il dente.",
+	},
+	["cls.priest.heal.w33.flesh.008"] = {
+		"si passa la lingua sui denti, contandoli, e il totale pare {g:soddisfarlo|soddisfarla}.",
+		"spinge con la lingua un dente che ballava. Il dente spinge a sua volta.",
+	},
+	["cls.priest.heal.w33.flesh.009"] = {
+		"Denti: presenti tutti. Uno si è offeso.",
+		"Per un po' niente croste dure, grazie.",
+	},
+	["cls.priest.heal.w33.flesh.010"] = {
+		"Prima si intorpidisce. Poi si ricorda di chi è.",
+		"Torpore, poi spilli, poi un risveglio fin troppo brusco.",
+	},
+	["cls.priest.heal.w33.flesh.011"] = {
+		"Spilli, giù giù fino al tallone. Uffa.",
+		"Mi si è addormentato un piede. Proprio adesso.",
+	},
+	["cls.priest.heal.w33.flesh.012"] = {
+		"Due costole stanno litigando, e io ci sto in mezzo.",
+		"Qualcosa ha fatto clic tra le costole. Era un buon segno?",
+		"Clic. Clic buono o clic cattivo?",
+	},
+	["cls.priest.heal.w33.flesh.013"] = {
+		"Si è sentito solo da qui? Era la mia spalla.",
+		"Quello schiocco ero io. Tutto a posto. Credo.",
+	},
+	["cls.priest.heal.w33.flesh.014"] = {
+		"Resta una piccola conca. Saprò dove trovarla.",
+		"Il male se ne va e lascia la sua sagoma.",
+		"Sparito, tranne i bordi.",
+	},
+	["cls.priest.heal.w33.flesh.015"] = {
+		"preme col pollice il punto guarito, fa una smorfia, e preme un'altra volta per sicurezza.",
+		"stuzzica il punto dolente. Poi lo stuzzica più forte.",
+	},
+	["cls.priest.heal.w33.flesh.016"] = {
+		"Pelle nuova: sente ogni piega della manica.",
+		"Questa pelle non sa niente del mondo. Le dà fastidio perfino la stoffa.",
+		"Pelle nuova. Per lei è tutto una novità.",
+	},
+	["cls.priest.heal.w33.flesh.017"] = {
+		"scosta la manica dal punto tenero e la lascia pendere larga.",
+		"arrotola una manica sopra il gomito, lontano dalla pelle che pizzica.",
+	},
+	["cls.priest.heal.w33.flesh.018"] = {
+		"Perché mi formicola il ginocchio, se ho curato il braccio?",
+		"Curo il braccio e risponde il ginocchio. Chi l'ha disegnata, questa mappa?",
+	},
+	["cls.priest.heal.w33.flesh.019"] = {
+		"Ho un muscolo lì? Ho un muscolo lì.",
+		"Sotto la scapola c'è un muscolo che nessuno mi aveva mai presentato.",
+		"Ah, a questo serve una scapola.",
+	},
+	["cls.priest.heal.w33.flesh.020"] = {
+		"Trovato. È quello il punto. Che nessuno lo tocchi.",
+		"Il posto è questo. Con un gesso ci farei un cerchio attorno.",
+	},
+	["cls.priest.heal.w33.flesh.021"] = {
+		"Diventerà viola, poi verde, poi giallo come carta vecchia.",
+		"Viola fra poco, poi verde. Sono una tavolozza.",
+	},
+	["cls.priest.heal.w33.flesh.022"] = {
+		"Il gonfiore se ne va come la folla dopo un discorso: borbottando.",
+		"Meno gonfio. Sotto c'erano delle nocche.",
+	},
+	["cls.priest.heal.w33.flesh.023"] = {
+		"Ah! Mi sento di nuovo le dita!",
+		"Mi è tornato il braccio! Ti era mancato?",
+	},
+	["cls.priest.heal.w33.flesh.024"] = {
+		"Quella gamba mi serviva. Me la sono ripresa.",
+		"Quella costola la stavo usando!",
+	},
+	["cls.priest.heal.w33.flesh.025"] = {
+		"Brucia, entrando. Conto le ossa che attraversa.",
+		"Ogni ferita mi fa male due volte: quando si apre e quando guarisce.",
+		"Ah, ecco dove c'è ancora un nervo vivo.",
+	},
+	["cls.priest.heal.w33.flesh.026"] = {
+		"La cura brucia più del taglio. Come sempre.",
+		"Il fumo? Sono solo io che guarisco.",
+	},
+	["cls.priest.heal.w33.flesh.027"] = {
+		"si irrigidisce, la mascella serrata, mentre la cura brucia sotto la pelle.",
+		"tiene la stoffa lontana dalla pelle che fuma, e aspetta.",
+	},
+	["cls.priest.heal.w33.flesh.028"] = {
+		"La carne si chiude su punti che credevo di non usare più.",
+		"Carne morta, e impara ancora. Che testarda.",
+	},
+	["cls.priest.heal.w33.flesh.029"] = {
+		"Questo dito è mio? Adesso sì.",
+		"Date un'occhiata per terra: mi manca un dito?",
+	},
+	["cls.priest.heal.w33.flesh.030"] = {
+		"Il respiro scende fino in fondo e non trova più niente di appuntito.",
+		"Riesco a inspirare contando oltre il quattro.",
+	},
+	["cls.priest.heal.w33.flesh.031"] = {
+		"Inspirare: bene. Espirare: bene. Ridere: meglio di no.",
+		"Che nessuno faccia battute. Le costole non reggono.",
+	},
+	["cls.priest.heal.w33.flesh.032"] = {
+		"prende un respiro prudente, si ferma a metà e osa l'altra metà.",
+		"inspira a piccoli sorsi, come chi entra nell'acqua fredda.",
+	},
+	["cls.priest.heal.w33.flesh.033"] = {
+		"Il cuore si è trasferito nella ferita e bussa da dentro.",
+		"La ferita ha un battito tutto suo. Sta rallentando.",
+	},
+	["cls.priest.heal.w33.flesh.034"] = {
+		"Un momento. Ho il cuore in un orecchio.",
+		"Mi sento il battito, e va fuori tempo.",
+	},
+	["cls.priest.heal.w33.flesh.035"] = {
+		"Perché guarire mette fame?",
+		"La carne si chiude e lo stomaco si apre. Sempre così.",
+	},
+	["cls.priest.heal.w33.flesh.036"] = {
+		"ha un brivido, uno solo, dal collo in giù, mentre la cura si assesta.",
+		"si strofina via la pelle d'oca dalle braccia.",
+	},
+	["cls.priest.heal.w33.flesh.037"] = {
+		"Questa cicatrice si raggrinzirà, come una bocca che sta per protestare.",
+		"Una cicatrice a forma di virgola. Dunque, continua.",
+	},
+	["cls.priest.heal.w33.flesh.038"] = {
+		"confronta due cicatrici sullo stesso avambraccio, e pare preferire la più vecchia.",
+		"passa il pollice sulla cicatrice fresca, come per stirarla.",
+	},
+	["cls.priest.heal.w33.flesh.039"] = {
+		"La mano è andata lì prima che sapessi di avere male.",
+		"L'ha saputo prima la mano. La testa ci arriva adesso.",
+		"Da quanto tempo tengo lì la mano?",
+	},
+	["cls.priest.heal.w33.flesh.040"] = {
+		"Guarire sa di ferro. Perché sa sempre di ferro?",
+		"Sapore di rame sulla lingua. Allora ha preso.",
+	},
+	["cls.priest.heal.w33.flesh.041"] = {
+		"Il ronzio si assottiglia, e dietro c'è il mondo.",
+		"Un orecchio è tornato. L'altro ci sta pensando.",
+	},
+	["cls.priest.heal.w33.flesh.042"] = {
+		"Come? Dimmelo da questa parte.",
+		"Più forte, per favore. Quell'orecchio sta ancora guarendo.",
+	},
+	["cls.priest.heal.w33.flesh.043"] = {
+		"Due di tutto. Uno di tutto. Bene, uno.",
+		"I contorni delle cose hanno smesso di passeggiare.",
+	},
+	["cls.priest.heal.w33.flesh.044"] = {
+		"si copre un occhio, poi l'altro, e confronta.",
+		"sbatte le palpebre, si conta le dita e annuisce.",
+	},
+	["cls.priest.heal.w33.flesh.045"] = {
+		"Fa meno male se smetto di chiederglielo.",
+		"Lascialo in pace, e se ne dimentica.",
+		"Non pensare al ginocchio. Il ginocchio. Accidenti.",
+	},
+	["cls.priest.heal.w33.flesh.046"] = {
+		"Di che genere? Né acuto né profondo. Un chiodo che spunta nello stivale.",
+		"Dove? Qui. Come? Come un sassolino nella scarpa, però nell'anca.",
+	},
+	["cls.priest.heal.w33.flesh.047"] = {
+		"Il dolore è un pessimo testimone. Sa dire soltanto: qui, qui, qui.",
+		"Qui, dice. Qui. Sì, ho capito.",
+	},
+	["cls.priest.heal.w33.flesh.048"] = {
+		"Sento i bordi che si cercano.",
+		"Le due rive del taglio si stringono la mano.",
+		"Si chiude da un capo, come una borsa.",
+	},
+	["cls.priest.heal.w33.flesh.049"] = {
+		"guarda la pelle che si riaccosta con l'interesse di chi osserva le formiche.",
+		"si china a guardare la ferita, fin quasi a toccarla col viso.",
+	},
+	["cls.priest.heal.w33.flesh.050"] = {
+		"Che schifo. Però è affascinante. Però che schifo.",
+		"Non guardatela mentre si chiude. Io l'ho appena fatto.",
+	},
+	["cls.priest.heal.w33.flesh.051"] = {
+		"Di chi è questo gomito tanto aguzzo? Mio, a quanto pare.",
+		"Che gomito appuntito. Giravo {g:armato|armata} e non lo sapevo.",
+	},
+	["cls.priest.heal.w33.flesh.052"] = {
+		"Il corpo aveva già cominciato per conto suo. Io gli ho solo messo fretta.",
+		"Si stava già chiudendo. Io ho dato una spinta.",
+	},
+	["cls.priest.heal.w33.flesh.053"] = {
+		"Mi tengo le costole come una tazza incrinata, e nemmeno me ne accorgo.",
+		"Giù le mani dalle costole. Non sei una tazza incrinata.",
+	},
+	["cls.priest.heal.w33.flesh.054"] = {
+		"si scopre un braccio ancora stretto alla vita, e lo scioglie.",
+		"si stacca un braccio dal fianco, con l'aria di non sapere chi ce l'abbia messo.",
+	},
+	["cls.priest.heal.w33.flesh.055"] = {
+		"Posso mollare la presa. Denti. Mani. Perfino i piedi.",
+		"Ma quando ho stretto tutta questa roba?",
+	},
+	["cls.priest.heal.w33.flesh.056"] = {
+		"Da quel lato no! L'ho appena sistemato!",
+		"Prova a sinistra. A destra è vernice fresca.",
+	},
+	["cls.priest.heal.w33.flesh.057"] = {
+		"tiene il fianco guarito lontano dal nemico.",
+		"stringe un braccio contro il fianco e affronta il nemico di sbieco.",
+	},
+	["cls.priest.heal.w33.flesh.058"] = {
+		"Fa male appena. Aspetta solo che io mi fermi.",
+		"Lo sentirò quando smetto di muovermi. Dunque, muoversi.",
+	},
+	["cls.priest.heal.w33.flesh.059"] = {
+		"Un corpo è fatto soprattutto di pezzi che non noti.",
+		"Mi ero {g:dimenticato|dimenticata} del tallone sinistro. Me l'ha ricordato lui.",
+	},
+	["cls.priest.heal.w33.flesh.060"] = {
+		"Il mignolo del piede. Tutta questa scena per il mignolo del piede.",
+		"Fra tanti posti, proprio un dito del piede.",
+	},
+	["cls.priest.heal.w33.flesh.061"] = {
+		"Il punto guarito mi tratta con freddezza, come un ospite a tavola.",
+		"Salve, pelle. Mai vista prima.",
+	},
+	["cls.priest.heal.w33.flesh.062"] = {
+		"trasale al tocco delle proprie dita, e le guarda male.",
+		"allunga la mano verso il punto dolente, si ferma prima e gira al largo.",
+	},
+	["cls.priest.heal.w33.flesh.063"] = {
+		"Che dita fredde. Mi chiedo scusa.",
+		"Mani gelide! Ma di chi... ah.",
+	},
+	["cls.priest.heal.w33.flesh.064"] = {
+		"A lamentarsi è la pelle. L'osso non dice niente, e io mi fido dell'osso.",
+		"L'osso tace. Meno male: le ossa non esagerano.",
+	},
+	["cls.priest.heal.w33.flesh.065"] = {
+		"Quello grosso faceva baccano. Adesso sento i piccoli che aveva dietro.",
+		"Il più grosso tace. Salve, piccoletti.",
+	},
+	["cls.priest.heal.w33.flesh.066"] = {
+		"Il corpo perdona più in fretta di me.",
+		"La gamba ha già perdonato. Io no.",
+	},
+	["cls.priest.heal.w33.giving.001"] = {
+		"Mica è bontà. È che a guardare non resisto.",
+		"C'è chi vede qualcuno star male e tira dritto. Vorrei sapere come fa.",
+		"Girarmi dall'altra parte? Ci ho provato.",
+	},
+	["cls.priest.heal.w33.giving.002"] = {
+		"Non è che aspetti un grazie. È che sto qui.",
+		"Se il grazie non arriva me ne accorgo, e poi mi secca essermene {g:accorto|accorta}.",
+	},
+	["cls.priest.heal.w33.giving.003"] = {
+		"Se mi ringraziano, mi studio gli stivali.",
+		"Davanti a un grazie non so mai dove mettere le braccia.",
+		"Un grazie, e divento un pezzo di legno.",
+	},
+	["cls.priest.heal.w33.giving.004"] = {
+		"E con questa quante sono? No. Lascia perdere.",
+		"Niente registro. Se comincio a segnare, comincio anche ad aspettarmi qualcosa.",
+		"I numeri li lascio agli esattori.",
+	},
+	["cls.priest.heal.w33.giving.005"] = {
+		"Essere utili fa piacere. È così che ti incastrano.",
+		"Qualcuno è nei guai e io trotto, come un cane al fischio.",
+	},
+	["cls.priest.heal.w33.giving.006"] = {
+		"Prima o poi imparerò a dire di no.",
+		"Dovrei mettermi un limite. Poi dovrei trovare chi me lo fa rispettare.",
+		"A rifiutare mi eserciterò con le cose piccole. Un biscotto, magari.",
+	},
+	["cls.priest.heal.w33.giving.007"] = {
+		"Grandi sentimenti? Mi chiedevo dove avessi messo la borsa.",
+		"A metà della buona azione mi è venuto in mente uno stivale slacciato.",
+	},
+	["cls.priest.heal.w33.giving.008"] = {
+		"Lavoro pulito. Pensarlo, in silenzio, mi è permesso.",
+		"Bel lavoro. Mi basterebbe una persona che ne capisse abbastanza da dirlo.",
+		"Preciso. Molto preciso. Ora basta, però.",
+	},
+	["cls.priest.heal.w33.giving.009"] = {
+		"Attenzione. Quello era quasi compiacimento.",
+		"Mi sento in faccia un'aria soddisfatta. Via, subito.",
+	},
+	["cls.priest.heal.w33.giving.010"] = {
+		"Il nome non me lo chiedono. In fondo mi piace.",
+		"Metà della gente che ho aiutato non mi riconoscerebbe tra la folla. Meglio.",
+	},
+	["cls.priest.heal.w33.giving.011"] = {
+		"Dato di malumore. Ha funzionato lo stesso.",
+		"Una preghiera brontolata vale quanto una dolce. Non ditelo a chi le fa dolci.",
+		"Ho brontolato dall'inizio alla fine.",
+	},
+	["cls.priest.heal.w33.giving.012"] = {
+		"Niente perché, adesso. Dare e basta.",
+		"Perché lo faccio? Ne riparliamo quando è finita.",
+		"I dubbi dopo. E in fila.",
+	},
+	["cls.priest.heal.w33.giving.013"] = {
+		"Primo pensiero: io. Secondo pensiero: e va bene.",
+		"Quella cura potevo tenermela. Ci ho pensato, e non è una bella cosa.",
+	},
+	["cls.priest.heal.w33.giving.014"] = {
+		"E il mio bel lavoro se ne va, sulle gambe altrui.",
+		"Ci appenderei un cartellino: attenzione, è costato fatica.",
+	},
+	["cls.priest.heal.w33.giving.015"] = {
+		"Quel che è dato è dato. Come si spende, non lo decido io.",
+		"Magari finirà in qualche sciocchezza. Non posso tenere anche le redini.",
+	},
+	["cls.priest.heal.w33.giving.016"] = {
+		"Come prestare un bel mantello. So già che non torna a casa.",
+		"Un prestito senza scadenza. Si chiamerà regalo, immagino.",
+	},
+	["cls.priest.heal.w33.giving.017"] = {
+		"Anni fa volevo i grazie. Poi la paga. Adesso mi basta una sedia.",
+		"Con gli anni i desideri si accorciano. Una sedia. Una porta che chiude.",
+	},
+	["cls.priest.heal.w33.giving.018"] = {
+		"La carità mette fame. Nessun credo ti avvisa.",
+		"Dopo una cosa così mangerei una forma di formaggio. Con la crosta.",
+	},
+	["cls.priest.heal.w33.giving.019"] = {
+		"Sono tra i morti e mi occupo ancora della gente. Bel riposo.",
+		"I morti dovrebbero starsene tranquilli. E invece eccomi qui, a fare la balia.",
+	},
+	["cls.priest.heal.w33.giving.020"] = {
+		"Roba da poco? Che lo credano pure.",
+		"A chi cura non si chiede mai come va. Tanto direi: bene.",
+	},
+	["cls.priest.heal.w33.giving.021"] = {
+		"respinge con un gesto un grazie che nessuno ha ancora detto.",
+		"alza il palmo per fermare un ringraziamento, ammesso che stesse arrivando.",
+	},
+	["cls.priest.heal.w33.giving.022"] = {
+		"comincia a contare sulle dita, poi le richiude.",
+		"apre la mano come per tenere un conto, e ne fa un pugno.",
+	},
+	["cls.priest.heal.w33.giving.023"] = {
+		"si guarda il palmo vuoto come se il resto non tornasse.",
+		"volta il palmo all'insù, non ci trova niente, e ha l'aria di saperlo già.",
+	},
+	["cls.priest.heal.w33.giving.024"] = {
+		"fa il cenno che un muratore fa a un muro finito.",
+		"squadra il lavoro come un muratore davanti al muro, e non aggiunge niente.",
+	},
+	["cls.priest.heal.w33.giving.025"] = {
+		"fa un passo indietro, per non farsi ringraziare da vicino.",
+		"trova qualcosa da studiare in lontananza, finché non passa il pericolo di un grazie.",
+	},
+	["cls.priest.heal.w33.giving.026"] = {
+		"dà senza guardare, e già si volta verso il prossimo guaio.",
+		"distribuisce la preghiera come pane sotto assedio: non c'è tempo di vedere chi mangia.",
+	},
+	["cls.priest.heal.w33.giving.027"] = {
+		"sorride a nessuno, se ne accorge e smette.",
+		"si concede mezzo sorriso, e l'altra metà la mette via.",
+	},
+	["cls.priest.heal.w33.giving.028"] = {
+		"si tira su le maniche. C'è sempre qualcuno.",
+		"arrotola una manica scivolata giù, come se il lavoro avesse un seguito.",
+	},
+	["cls.priest.heal.w33.giving.029"] = {
+		"canticchia due note, non di più, come chi torna da una commissione.",
+		"si fa {g:silenzioso|silenziosa}, come chi ha appena posato un vassoio colmo.",
+	},
+	["cls.priest.heal.w33.giving.030"] = {
+		"distoglie lo sguardo per {g:primo|prima}, come chi è {g:sorpreso|sorpresa} a regalare.",
+		"guarda un istante, poi altrove, come si fa quando qualcuno apre un regalo.",
+	},
+	["cls.priest.heal.w33.giving.031"] = {
+		"alza le spalle, come se fosse roba che avanzava.",
+		"fa un piccolo gesto: prendi pure, era d'impiccio.",
+		"agita una mano: roba da poco.",
+	},
+	["cls.priest.heal.w33.giving.032"] = {
+		"fa le parti come con l'ultima pagnotta, davanti alla folla.",
+		"tiene un braccio stretto al fianco, per serbare qualcosa a chi chiamerà dopo.",
+	},
+	["cls.priest.heal.w33.giving.033"] = {
+		"accenna un inchino, più al lavoro che a qualcuno.",
+		"abbassa il mento una volta, come uno scrivano che chiude un piccolo conto.",
+	},
+	["cls.priest.heal.w33.giving.034"] = {
+		"Non mi devi niente. Non inventarti un debito.",
+		"Nessun debito. Tanto perderei la ricevuta.",
+	},
+	["cls.priest.heal.w33.giving.035"] = {
+		"Tieniti il grazie. Non so mai cosa rispondere.",
+		"Mi ringrazierai dopo. Oppure no. Me ne farò una ragione.",
+	},
+	["cls.priest.heal.w33.giving.036"] = {
+		"Tienila. Io non la usavo.",
+		"Era roba mia, e adesso è tua. Curioso accordo.",
+		"Prendila. Non saprei dove metterla.",
+	},
+	["cls.priest.heal.w33.giving.037"] = {
+		"Racconta di una persona altissima. È sempre stato il mio sogno.",
+		"Non serve fare il mio nome. Se proprio devi, dillo giusto.",
+	},
+	["cls.priest.heal.w33.giving.038"] = {
+		"Niente di personale. Lo faccio a tutti.",
+		"L'avrei fatto per chiunque. Non prenderla come un'offesa.",
+	},
+	["cls.priest.heal.w33.giving.039"] = {
+		"Non ricambiare. Fai una sorpresa a qualcun altro.",
+		"Pari? E chi vuole essere pari? Aiuta il prossimo che trovi.",
+	},
+	["cls.priest.heal.w33.giving.040"] = {
+		"Gentile, io? Non si sappia in giro, o si forma la coda.",
+		"Non è gentilezza. È che passavo di qui.",
+	},
+	["cls.priest.heal.w33.giving.041"] = {
+		"E quante fanno? Mi rifiuto di saperlo.",
+		"Non sto contando. Queste dita sono alzate per un altro motivo.",
+	},
+	["cls.priest.heal.w33.giving.042"] = {
+		"Non scusarti. Ci sto apposta.",
+		"Tieniti le scuse. Non saprei dove metterle.",
+	},
+	["cls.priest.heal.w33.giving.043"] = {
+		"La prossima volta chiedi. A me non dispiace.",
+		"Guarda che puoi chiamarmi. Io vengo, sai.",
+	},
+	["cls.priest.heal.w33.giving.044"] = {
+		"È tua! Non ringraziare, usala!",
+		"Prendi! A me ci penso dopo!",
+	},
+	["cls.priest.heal.w33.giving.045"] = {
+		"A qualcuno questo lavoro deve piacere. Pare che tocchi a me.",
+		"Sì, l'ho scelto io. Sì, a mente lucida.",
+	},
+	["cls.priest.heal.w33.giving.046"] = {
+		"Niente applausi. Va be', uno.",
+		"Io mi metto qui, a fare la persona modesta.",
+	},
+	["cls.priest.heal.w33.giving.047"] = {
+		"Mica potevo tenerla in un vaso.",
+		"Serve a questo. Nella credenza non migliora.",
+	},
+	["cls.priest.heal.w33.grumble.001"] = {
+		"Ahi. No, continua. Ahi. Ho detto continua.",
+		"Non mi lamento. Faccio la cronaca.",
+		"Ahia. Non ho altro da aggiungere.",
+	},
+	["cls.priest.heal.w33.grumble.002"] = {
+		"La pelle si chiude. La manica, naturalmente, no.",
+		"Per i gomiti c'è una preghiera, per le maniche niente. Chi l'ha deciso?",
+		"Per questa manica non c'è preghiera che tenga.",
+	},
+	["cls.priest.heal.w33.grumble.003"] = {
+		"A chiunque altro, un piagnisteo così non lo lascerei passare.",
+		"Tutte queste storie per una costola. Con un altro avrei già perso la pazienza.",
+	},
+	["cls.priest.heal.w33.grumble.004"] = {
+		"Quel verso? Gli stivali.",
+		"Nessuno ha sentito squittire nessuno. Grazie.",
+		"Non ho strillato. Ho pregato, all'improvviso e in acuto.",
+	},
+	["cls.priest.heal.w33.grumble.005"] = {
+		"E ho perso un bottone. Quello, a pregare, non ricresce.",
+		"La costola mi perdonerà. Il bottone è andato per sempre.",
+	},
+	["cls.priest.heal.w33.grumble.006"] = {
+		"Se avessi pagato, pretenderei almeno una sedia.",
+		"Niente sedia, niente zuppa, niente belle parole. E questa sarebbe una cura?",
+	},
+	["cls.priest.heal.w33.grumble.007"] = {
+		"Stupido gomito. Non tu, l'altro.",
+		"Due ginocchia e una testa sola: qualcuno ha fatto economia.",
+	},
+	["cls.priest.heal.w33.grumble.008"] = {
+		"Permetti? Sto facendo i capricci con chi mi cura.",
+		"Un reclamo per volta! Prima di te c'è la spalla.",
+	},
+	["cls.priest.heal.w33.grumble.009"] = {
+		"Quella era la manica buona!",
+		"La prossima volta mira agli stivali vecchi, ti dispiace?",
+	},
+	["cls.priest.heal.w33.grumble.010"] = {
+		"Questo livido è più grande di tutto il piano che avevo.",
+		"Questo merita un nome. Qualcosa di pomposo.",
+		"Come livido, ne vado quasi {g:fiero|fiera}.",
+	},
+	["cls.priest.heal.w33.grumble.011"] = {
+		"Ah, bene, anche l'alluce. L'alluce vuole sempre dire la sua.",
+		"E all'alluce chi l'ha chiesto?",
+	},
+	["cls.priest.heal.w33.grumble.012"] = {
+		"si tira la manica strappata sul gomito, come se la manica non si notasse.",
+		"solleva un polsino rovinato e gli dedica un breve, rispettoso silenzio.",
+	},
+	["cls.priest.heal.w33.grumble.013"] = {
+		"respinge con un gesto un consiglio che nessuno ha dato.",
+		"apre la bocca per protestare, trova solo se {g:stesso|stessa} da accusare, e la richiude.",
+	},
+	["cls.priest.heal.w33.grumble.014"] = {
+		"La schiena ha da ridire. Per esteso.",
+		"Il ginocchio dà la colpa all'anca, e l'anca accusa me.",
+	},
+	["cls.priest.heal.w33.grumble.015"] = {
+		"Chi ha inventato le costole ha esagerato col numero.",
+		"Le costole. Ce n'è un mucchio, e nemmeno una con un po' di giudizio.",
+	},
+	["cls.priest.heal.w33.grumble.016"] = {
+		"finge di esaminarsi uno stivale finché il bruciore non passa.",
+		"canticchia forte sul punto che duole, come se la cosa ingannasse qualcuno.",
+	},
+	["cls.priest.heal.w33.grumble.017"] = {
+		"Piede sinistro, mi hai {g:deluso|delusa} parecchio.",
+		"A quella delle due gambe che ha cominciato: so che sei stata tu.",
+	},
+	["cls.priest.heal.w33.grumble.018"] = {
+		"Per un bel pezzo, su questa storia, non mi si potrà sopportare.",
+		"Questa spalla la tirerò fuori in ogni discorso.",
+	},
+	["cls.priest.heal.w33.grumble.019"] = {
+		"Tengo il muso. Ho il permesso di chi mi cura.",
+		"E adesso un broncio lungo e meritato.",
+	},
+	["cls.priest.heal.w33.grumble.020"] = {
+		"La costola l'ho sentita. Ho deciso di ignorarla.",
+		"Costola, hai detto la tua. Adesso zitta.",
+	},
+	["cls.priest.heal.w33.grumble.021"] = {
+		"Che si sappia: ero {g:contrario|contraria}.",
+		"Non era il caso! Ha funzionato, ma non era il caso.",
+	},
+	["cls.priest.heal.w33.grumble.022"] = {
+		"in mezzo a tutto quanto trova il tempo di mostrarsi profondamente {g:offeso|offesa}.",
+		"agita un polsino floscio verso il nemico, come una prova a carico.",
+	},
+	["cls.priest.heal.w33.grumble.023"] = {
+		"Storto, ingrato, e per giunta prude. Parlo del braccio.",
+		"Il braccio funziona. Lo fa per dispetto.",
+	},
+	["cls.priest.heal.w33.grumble.024"] = {
+		"Che dita fredde! Di chi sono? Ah. Mie.",
+		"Scaldarsi le dita prima, no? Che modi.",
+	},
+	["cls.priest.heal.w33.grumble.025"] = {
+		"Certe rampe di scale mi hanno {g:trattato|trattata} con più riguardo.",
+		"Piano! Guarda che lì sotto ci sono io.",
+	},
+	["cls.priest.heal.w33.grumble.026"] = {
+		"Gli stivali sono intatti. Ovvio: sono quelli che detesto.",
+		"Si strappa sempre la roba che mi piace. La cintura brutta, invece, è eterna.",
+	},
+	["cls.priest.heal.w33.grumble.027"] = {
+		"Tutto a posto. Tutto a posto. Ma è normale che scrocchi?",
+		"Questo scrocchio è nuovo.",
+		"Non sapevo che le spalle facessero anche rumore.",
+	},
+	["cls.priest.heal.w33.grumble.028"] = {
+		"Era tanto difficile? Sì, grazie dell'interessamento.",
+		"Valeva la pena di fare tante storie? Sì. Le rifarei.",
+	},
+	["cls.priest.heal.w33.grumble.029"] = {
+		"Quella spalla no! L'avevo appena convinta.",
+		"L'avevo appena sistemata! Un po' di rispetto per chi lavora!",
+	},
+	["cls.priest.heal.w33.grumble.030"] = {
+		"Da ricordare: lamentarsi dopo, e a lungo.",
+		"I lamenti dopo. Adesso testa bassa.",
+	},
+	["cls.priest.heal.w33.grumble.031"] = {
+		"Un buco nella manica, e naturalmente dal lato che si vede.",
+		"Diciamo che è una manica estiva.",
+		"Uno strappo così dà carattere. Alla manica, intendo.",
+	},
+	["cls.priest.heal.w33.grumble.032"] = {
+		"Protesterei con chi ha in custodia questo corpo, ma temo di essere io.",
+		"Ma chi si occupa di questo corpo? Nessuno, si vede.",
+	},
+	["cls.priest.heal.w33.grumble.033"] = {
+		"Va meglio. Adesso ha da ridire lo stomaco.",
+		"Acciacchi e fame. Ho una preghiera solo per i primi.",
+	},
+	["cls.priest.heal.w33.grumble.034"] = {
+		"{g:Morto|Morta}, e brucia lo stesso. Tipico.",
+		"Sono già {g:morto|morta} una volta. Gli acciacchi non l'hanno saputo.",
+	},
+	["cls.priest.heal.w33.grumble.035"] = {
+		"Rimettersi in sesto brucia più del danno. A qualcuno sarà sembrata una bella trovata.",
+		"Pezzi di ricambio. Continuo a chiedere pezzi di ricambio.",
+	},
+	["cls.priest.heal.w33.grumble.036"] = {
+		"Scusate, costole. L'idea è stata mia.",
+		"A questa spalla devo delle scuse e una settimana tranquilla.",
+	},
+	["cls.priest.heal.w33.grumble.037"] = {
+		"brontola piano e senza sosta, come un paiolo offeso.",
+		"discute brevemente con la propria caviglia e, a quanto pare, ha torto.",
+	},
+	["cls.priest.heal.w33.grumble.038"] = {
+		"Ho chiesto commenti? Corpo, silenzio.",
+		"Silenzio, laggiù. Sì, parlo con la caviglia.",
+	},
+	["cls.priest.heal.w33.grumble.039"] = {
+		"Mi sono {g:vestito|vestita} per pregare. Dovevo vestirmi per le disgrazie.",
+		"Stoffa. Chi guarda un mondo pericoloso e dice: stoffa?",
+	},
+	["cls.priest.heal.w33.grumble.040"] = {
+		"Perché sempre il braccio buono?",
+		"Avevo un solo gomito che mi piaceva. Uno.",
+	},
+	["cls.priest.heal.w33.joint.001"] = {
+		"Dopo potrà far male. Adesso deve solo piegarsi.",
+		"Si piega? Si piega. Tanto basta.",
+	},
+	["cls.priest.heal.w33.joint.002"] = {
+		"scuote via il torpore da un braccio senza staccare gli occhi dal nemico.",
+		"toglie il peso dalla gamba malconcia, poi, con cautela, ce lo rimette.",
+	},
+	["cls.priest.heal.w33.joint.003"] = {
+		"Le gambe volevano andarsene. Adesso hanno accettato di restare.",
+		"Le ginocchia non votano più per sedersi.",
+	},
+	["cls.priest.heal.w33.joint.004"] = {
+		"piega un ginocchio, lo ascolta, lo piega un'altra volta.",
+		"prova il ginocchio. Il ginocchio ha qualcosa da ridire.",
+	},
+	["cls.priest.heal.w33.joint.005"] = {
+		"La spalla gira, ma con un granello di sabbia dentro.",
+		"C'è sabbia in questa spalla. Però gira.",
+	},
+	["cls.priest.heal.w33.joint.006"] = {
+		"Su, giù, in tondo. Cigola, ma va.",
+		"Braccio su. Braccio giù. Braccio approvato.",
+	},
+	["cls.priest.heal.w33.joint.007"] = {
+		"Al pollice non avevo mai dato importanza. Adesso sì.",
+		"Serve un pollice per tutto. Per tutto.",
+		"Perdonami, pollice. Ti davo per scontato.",
+	},
+	["cls.priest.heal.w33.joint.008"] = {
+		"tocca col pollice la punta di ogni dito, andata e ritorno, muovendo le labbra.",
+		"piega il pollice, lo stende, aggrotta la fronte, lo ripiega.",
+	},
+	["cls.priest.heal.w33.joint.009"] = {
+		"Le dita rispondono tutte. Il mignolo con comodo.",
+		"Mignolo? Mignolo! Ah, eccoti.",
+	},
+	["cls.priest.heal.w33.joint.010"] = {
+		"Il dolore vecchio parla sempre per primo. I nuovi fanno la fila dietro.",
+		"Quel vecchio punto nell'anca. Non si perde una cura.",
+	},
+	["cls.priest.heal.w33.joint.011"] = {
+		"Dopo anni di cure, io e questa spalla siamo vicini di casa.",
+		"Di questa spalla conosco gli umori. Anni di umori.",
+	},
+	["cls.priest.heal.w33.joint.012"] = {
+		"Negli anni quel ginocchio l'ho riparato più degli stivali.",
+		"Io e quel ginocchio non ci parliamo da anni.",
+	},
+	["cls.priest.heal.w33.joint.013"] = {
+		"risparmia una gamba per abitudine di anni, la prova, e smette di risparmiarla.",
+		"per lunga abitudine, si massaggia la spalla sbagliata.",
+	},
+	["cls.priest.heal.w33.joint.014"] = {
+		"Zoppico ancora. Alla gamba non l'ha detto nessuno.",
+		"Lo zoppicare resta anche quando il motivo se n'è andato.",
+		"Smetti di zoppicare. È passata.",
+	},
+	["cls.priest.heal.w33.joint.015"] = {
+		"Zoppicare, io? È un'andatura pensosa.",
+		"Se proprio volete chiamarlo zoppicare, fate pure.",
+	},
+	["cls.priest.heal.w33.joint.016"] = {
+		"Me ne stavo {g:curvo|curva} come un punto interrogativo. Su quella schiena.",
+		"Spalle indietro. Mento in su. Ahi. Mento in giù.",
+		"Non ingobbirti. La schiena funziona: usala.",
+	},
+	["cls.priest.heal.w33.joint.017"] = {
+		"si raddrizza un osso dopo l'altro, come chi impila piatti.",
+		"torna {g:dritto|dritta} con cautela, una mano sulle reni.",
+	},
+	["cls.priest.heal.w33.joint.018"] = {
+		"Il collo a sinistra gira come un cancello, a destra come un muro.",
+		"Collo: a sinistra sì, a destra no. E sinistra sia.",
+	},
+	["cls.priest.heal.w33.joint.019"] = {
+		"Il gomito si piega in un verso solo. Ho controllato: è giusto così.",
+		"Gomito: avanti sì, indietro no. Perfetto.",
+	},
+	["cls.priest.heal.w33.joint.020"] = {
+		"La caviglia regge, purché non sappia che mi ci appoggio.",
+		"Appoggiati piano. Che la caviglia non se ne accorga.",
+	},
+	["cls.priest.heal.w33.joint.021"] = {
+		"posa il piede come se la terra scottasse, poi lo posa per bene.",
+		"resta su una gamba sola, come un airone, prima di fidarsi dell'altra.",
+		"prova prima il tallone, poi la punta.",
+	},
+	["cls.priest.heal.w33.joint.022"] = {
+		"L'anca si è assestata con un tonfo che ho sentito nei denti.",
+		"Qualcosa nell'anca è tornato dove abita.",
+	},
+	["cls.priest.heal.w33.joint.023"] = {
+		"Ba. Be. Bo. Bene, la mascella va.",
+		"Badile. Cestino. Marmellata. Mascella a posto.",
+	},
+	["cls.priest.heal.w33.joint.024"] = {
+		"muove la mascella di qua e di là, come chi mastica una parola dura.",
+		"apre e chiude la bocca, {g:muto|muta} come un pesce.",
+	},
+	["cls.priest.heal.w33.joint.025"] = {
+		"E le dita dei piedi? Non le vedo, ma mandano notizie.",
+		"Muoviti, alluce. Bravo alluce.",
+		"Dita dei piedi: risultano tutte.",
+	},
+	["cls.priest.heal.w33.joint.026"] = {
+		"So fare il pugno. Non lo farò. Però lo so fare.",
+		"Guardate: un pugno. Trema perfino.",
+	},
+	["cls.priest.heal.w33.joint.027"] = {
+		"Al posto della schiena ho un'asse.",
+		"Ho una schiena che si piega come una porta.",
+		"Piegarmi? La schiena non ne vuole sapere.",
+	},
+	["cls.priest.heal.w33.joint.028"] = {
+		"Se mi cade qualcosa, lì resta.",
+		"Quel che mi cade adesso appartiene alla terra.",
+	},
+	["cls.priest.heal.w33.joint.029"] = {
+		"si china verso lo stivale, arriva al ginocchio e fa finta che bastasse quello.",
+		"prova a toccarsi i piedi, e si accontenta delle ginocchia.",
+	},
+	["cls.priest.heal.w33.joint.030"] = {
+		"Una spalla sta più in alto dell'altra. O è sempre stato così?",
+		"Ma sono sempre {g:stato|stata} così {g:storto|storta}?",
+		"Un po' di sbieco. Forse da sempre.",
+	},
+	["cls.priest.heal.w33.joint.031"] = {
+		"Peso sul lato buono. Passerà per una posizione di guardia.",
+		"Pendi a sinistra. Dirai che è una guardia.",
+	},
+	["cls.priest.heal.w33.joint.032"] = {
+		"Guarda un po': due braccia che funzionano! Tocca a te.",
+		"Contami le braccia. Due. Che sfortuna, eh?",
+	},
+	["cls.priest.heal.w33.joint.033"] = {
+		"batte il piede a terra, forte, e la gamba curata tiene.",
+		"pianta il piede dolente, fa una smorfia, e lì lo lascia.",
+	},
+	["cls.priest.heal.w33.joint.034"] = {
+		"Ginocchio, sì. Gomito, sì. Collo, ne riparliamo.",
+		"Lato sinistro, bene. Lato destro, lasciamo stare.",
+	},
+	["cls.priest.heal.w33.joint.035"] = {
+		"Dall'alto: collo, spalle, costole. Ci fermiamo alle costole.",
+		"Controllare a scendere. Bene, bene, bene, ahi.",
+		"Dalla testa ai piedi. A metà strada, guai.",
+	},
+	["cls.priest.heal.w33.joint.036"] = {
+		"si tasta dal colletto alla cintura, come chi cerca una chiave perduta.",
+		"controlla un gomito, poi l'altro, poi il primo, per correttezza.",
+	},
+	["cls.priest.heal.w33.joint.037"] = {
+		"Un attimo. Alla gamba bisogna chiederlo con garbo.",
+		"Con comodo, gamba. Sono solo io che ti porto in giro. O è il contrario?",
+	},
+	["cls.priest.heal.w33.joint.038"] = {
+		"Non offritemi una sedia: non ne uscirei più.",
+		"Se mi siedo adesso, vi servirà una leva.",
+	},
+	["cls.priest.heal.w33.joint.039"] = {
+		"allarga il colletto con un dito e gira la testa, un poco per parte.",
+		"libera il collo dal colletto, e il collo ringrazia scricchiolando.",
+	},
+	["cls.priest.heal.w33.joint.040"] = {
+		"Non oso muoverlo. Muovilo. Oh. Si muove.",
+		"Muovilo prima di pensarci.",
+		"Su, coraggio. Un dito, non di più.",
+	},
+	["cls.priest.heal.w33.nerve.001"] = {
+		"Prima di farmi male stavo pensando a qualcosa. Ed era pure una bella idea.",
+		"Di cosa mi stavo occupando? Giusto: di non cadere.",
+	},
+	["cls.priest.heal.w33.nerve.002"] = {
+		"Il dolore si avvia. Lo spavento saluta tre volte e resta sulla porta.",
+		"Lo spavento, rispetto al dolore, viaggia sempre con più bagagli.",
+	},
+	["cls.priest.heal.w33.nerve.003"] = {
+		"Il cucchiaio l'ho preso? E perché sto pensando al cucchiaio?",
+		"La mia mente, nei momenti gravi: cucchiai.",
+		"Fra tante cose, proprio adesso mi chiedo se la bisaccia è chiusa.",
+	},
+	["cls.priest.heal.w33.nerve.004"] = {
+		"Faccia pure tutto il chiasso che vuole. A me basta sentire la mia voce.",
+		"Una parola chiara in mezzo a tanto baccano. Trovata.",
+	},
+	["cls.priest.heal.w33.nerve.005"] = {
+		"Ho avuto paura, sì. Prendo nota e volto pagina.",
+		"Paura: presente. Altro da segnalare? Niente.",
+		"Uno spavento. Ho avuto compagnie peggiori.",
+	},
+	["cls.priest.heal.w33.nerve.006"] = {
+		"Ho tremato, e la parola l'ho finita lo stesso. Può andare.",
+		"Tremare è permesso. Fermarsi a metà no.",
+	},
+	["cls.priest.heal.w33.nerve.007"] = {
+		"La calma la indosso come una cintura. Al momento è larga di un buco.",
+		"Mi era scesa la calma. L'ho tirata su.",
+	},
+	["cls.priest.heal.w33.nerve.008"] = {
+		"Ecco il coraggio, adesso che il difficile è fatto. Tipico.",
+		"Il mio coraggio è arrivato in ritardo, e pieno di scuse.",
+		"Coraggio, eccoti. Siediti dove vuoi.",
+	},
+	["cls.priest.heal.w33.nerve.009"] = {
+		"Il panico ha bussato. Avevo da fare.",
+		"Ho lasciato il panico in corridoio finché si è stufato.",
+		"Per il panico non c'è nessuno in casa.",
+	},
+	["cls.priest.heal.w33.nerve.010"] = {
+		"Molla quei denti. Loro non c'entravano.",
+		"Da quanto tengo la mascella serrata? Su, molla.",
+		"Giù le spalle. Via la lingua dai denti. Sì, così.",
+	},
+	["cls.priest.heal.w33.nerve.011"] = {
+		"Strano, quel che resta negli occhi: in mezzo a tutto contavo bottoni.",
+		"Sette bottoni. Li ho contati mentre faceva male. Perché i bottoni?",
+	},
+	["cls.priest.heal.w33.nerve.012"] = {
+		"Paura e lavoro, tutti e due insieme. Tanto nessuno controlla.",
+		"La paura non rovina il lavoro. Fa solo più rumore, dentro.",
+	},
+	["cls.priest.heal.w33.nerve.013"] = {
+		"Smetti di misurarlo, il pericolo. Tanto non rimpicciolisce.",
+		"Non fissare il pericolo. Gli piace avere pubblico.",
+	},
+	["cls.priest.heal.w33.nerve.014"] = {
+		"Il trucco è annoiarsi un po'. Dire, volere, proseguire.",
+		"Monotonia e costanza. L'emozione è roba da spettatori.",
+		"Ora ci starebbe bene uno sbadiglio.",
+	},
+	["cls.priest.heal.w33.nerve.015"] = {
+		"Una parte di me diceva: ben ti sta. Mozione respinta.",
+		"C'è una vocina cattiva che dice: lascia, che faccia male. Io curo più forte.",
+	},
+	["cls.priest.heal.w33.nerve.016"] = {
+		"Una parte di me si sta ancora scansando. Prima o poi le arriverà la notizia.",
+		"Sussulto a cose fatte, come un'eco che ha sbagliato strada.",
+		"Corpo, puoi smettere di schivare.",
+	},
+	["cls.priest.heal.w33.nerve.017"] = {
+		"Dopo tanti anni lo spavento arriva ancora per primo. Almeno si pulisce i piedi.",
+		"Anni di convivenza: ormai la mia paura la riconosco dal passo.",
+	},
+	["cls.priest.heal.w33.nerve.018"] = {
+		"Le idee rientrano una alla volta, con l'aria di chi ha fatto tardi.",
+		"Il dolore mi rende tonto il cervello. Ora si può ricominciare a pensare.",
+		"Pensa. Bene. Ora pensa qualcosa di utile.",
+	},
+	["cls.priest.heal.w33.nerve.019"] = {
+		"Che faccia ho fatto, poco fa? No, meglio non saperlo.",
+		"Quella smorfia non l'ha vista nessuno. Scelgo di crederci.",
+	},
+	["cls.priest.heal.w33.nerve.020"] = {
+		"Da lontano può sembrare coraggio. Lasciamolo credere.",
+		"Visto da vicino, l'eroismo è quasi tutto denti stretti.",
+	},
+	["cls.priest.heal.w33.nerve.021"] = {
+		"Tre cose, in fretta. Stivale. Cintura. Io.",
+		"Conta qualcosa di fermo. Le dita, per esempio. Ci sono, più o meno.",
+		"Lo stivale sinistro che fa? Regge. Bravo stivale.",
+	},
+	["cls.priest.heal.w33.nerve.022"] = {
+		"In mezzo alla preghiera mi si è infilata una canzonetta. Ha funzionato lo stesso.",
+		"Proprio quel ritornello, proprio mentre pregavo. Che tempismo.",
+	},
+	["cls.priest.heal.w33.nerve.023"] = {
+		"La paura può salire sul carro. Le redini no.",
+		"La paura dietro, insieme ai bagagli.",
+	},
+	["cls.priest.heal.w33.nerve.024"] = {
+		"A chiunque altro avrei detto di sedersi. A me dico di sbrigarmi.",
+		"Perché mi tratto così male? In fondo la parte lesa sono io.",
+	},
+	["cls.priest.heal.w33.nerve.025"] = {
+		"Il cuore galoppa ancora. Che corra, prima o poi si stanca.",
+		"Basta tamburi, cuore. Ho sentito.",
+	},
+	["cls.priest.heal.w33.nerve.026"] = {
+		"Prima il fiato, poi le parole. La dignità quando le pare.",
+		"Mi era passato di mente il respiro. Proprio quello, fra tante cose.",
+	},
+	["cls.priest.heal.w33.nerve.027"] = {
+		"C'era in me un punto di calma grande quanto una moneta. Ho parlato da lì.",
+		"Una moneta di calma. È bastata per starci sopra.",
+	},
+	["cls.priest.heal.w33.nerve.028"] = {
+		"Coraggio? Faccende. Da fuori si somigliano.",
+		"Per il terrore non c'è posto. Ho da fare.",
+		"All'eroismo va il tempo che avanza.",
+	},
+	["cls.priest.heal.w33.nerve.029"] = {
+		"Ho strillato? Ho strillato.",
+		"Cosa mi secca di più, il male o lo strillo?",
+	},
+	["cls.priest.heal.w33.nerve.030"] = {
+		"E se non avesse funzionato? No. Torna nel cassetto.",
+		"Certi pensieri stanno nel cassetto. Quello l'ho chiuso, e mi ci siedo sopra.",
+	},
+	["cls.priest.heal.w33.nerve.031"] = {
+		"Quando là fuori c'è chiasso, qui dentro si sveglia qualcuno di molto ordinato.",
+		"Bene, si è svegliata la parte fredda della testa. Le lascio la parola.",
+	},
+	["cls.priest.heal.w33.nerve.032"] = {
+		"C'è chi il dolore nemmeno lo nota. Io prendo appunti.",
+		"Faceva male soprattutto a sinistra, ed era noioso. Fine del rapporto.",
+		"Appunto per me: spiacevole.",
+	},
+	["cls.priest.heal.w33.nerve.033"] = {
+		"Fai una gran paura. Non cambia niente.",
+		"Su, spaventami. Hai tutta la mia attenzione.",
+	},
+	["cls.priest.heal.w33.nerve.034"] = {
+		"Io sto bene. Alla voce serve un attimo.",
+		"Quel tremolio era solo la voce. Non fateci caso.",
+		"Voce stridula, parole giuste.",
+	},
+	["cls.priest.heal.w33.nerve.035"] = {
+		"Silenzio. Sto mantenendo la calma.",
+		"La calma la tengo con due dita. Non urtatemi.",
+	},
+	["cls.priest.heal.w33.nerve.036"] = {
+		"Paura? Sì. Altre domande?",
+		"Certo che ho avuto paura. Ho visto tutto.",
+	},
+	["cls.priest.heal.w33.nerve.037"] = {
+		"Dunque, dicevo?",
+		"Come dicevo, prima che il ginocchio mi interrompesse.",
+	},
+	["cls.priest.heal.w33.nerve.038"] = {
+		"Ahi. Uno solo, e me lo faccio bastare.",
+		"Ahi. E non se ne parli più.",
+	},
+	["cls.priest.heal.w33.nerve.039"] = {
+		"Non mi siedo. Se mi siedo, penso.",
+		"Niente sedia, grazie. È lì che i pensieri ti raggiungono.",
+	},
+	["cls.priest.heal.w33.nerve.040"] = {
+		"Mani, fate le brave.",
+		"Basta tremare, voi due. Avete lavorato bene.",
+		"Buone, dita. Nessuno ce l'ha con voi.",
+	},
+	["cls.priest.heal.w33.nerve.041"] = {
+		"Dimenticate quella parola. L'ha detta la spalla.",
+		"Era il dolore che imprecava. Io non mi permetterei.",
+	},
+	["cls.priest.heal.w33.nerve.042"] = {
+		"Mi agiterò dopo, e per bene.",
+		"L'agitazione è rimandata. Annullata mai.",
+		"Ricordatemi di andare nel panico. Con comodo.",
+	},
+	["cls.priest.heal.w33.nerve.043"] = {
+		"Ritiro le urla. Le parole restano.",
+		"Di quel che ho detto poco fa, la metà la pensavo davvero.",
+	},
+	["cls.priest.heal.w33.nerve.044"] = {
+		"preme una mano contro l'altra finché smettono di tremare.",
+		"infila la mano che trema sotto l'altro braccio, come per il freddo.",
+		"nasconde un tremito in una piega della stoffa.",
+	},
+	["cls.priest.heal.w33.nerve.045"] = {
+		"canticchia tre note qualsiasi, tutte un po' storte.",
+		"canticchia, si ferma, e storce il naso per il motivo scelto.",
+	},
+	["cls.priest.heal.w33.nerve.046"] = {
+		"ride una volta sola, breve e fuori luogo.",
+		"si lascia sfuggire una risatina senza nessuna battuta dietro.",
+	},
+	["cls.priest.heal.w33.nerve.047"] = {
+		"apre il pugno un dito dopo l'altro, come una borsa che non vuole pagare.",
+		"si scopre un pugno ancora chiuso, e lo apre.",
+	},
+	["cls.priest.heal.w33.nerve.048"] = {
+		"si assenta per un attimo a occhi aperti, poi ritorna.",
+		"fissa il vuoto, poi pare ricordarsi di avere una faccia e la rimette a posto.",
+	},
+	["cls.priest.heal.w33.nerve.049"] = {
+		"lascia andare una manica strizzata senza pietà.",
+		"tormenta il bordo della manica, poi lo liscia come se niente fosse.",
+	},
+	["cls.priest.heal.w33.nerve.050"] = {
+		"scuote la testa una volta, forte, come per far cadere un pensiero.",
+		"scaccia qualcosa dalla fronte: una preoccupazione, a quanto pare.",
+	},
+	["cls.priest.heal.w33.nerve.051"] = {
+		"lascia uscire il fiato a poco a poco.",
+		"trattiene il fiato un po' troppo, poi si ricorda a cosa serve.",
+	},
+	["cls.priest.heal.w33.nerve.052"] = {
+		"conta fino a dieci e si ferma al sei.",
+		"conta sottovoce fino a dieci, salta il sette, e pare che basti così.",
+	},
+	["cls.priest.heal.w33.nerve.053"] = {
+		"si dà due pacche sul braccio, come a un cavallo nervoso.",
+		"parla al dolore con la voce che si usa con le bestie ombrose.",
+	},
+	["cls.priest.heal.w33.nerve.054"] = {
+		"sussulta per niente, poi si aggiusta un polsino a mo' di scusa.",
+		"sobbalza per un rumorino, poi si volta fino in fondo, come per scelta.",
+	},
+	["cls.priest.heal.w33.nerve.055"] = {
+		"ha la faccia di chi fa i conti in una cucina in fiamme.",
+		"aggrotta tutta la faccia, come un bambino davanti a una parola lunga.",
+	},
+	["cls.priest.heal.w33.nerve.056"] = {
+		"tamburella sulla cintura, sempre più piano.",
+		"batte due dita sulla gamba finché il battere trova un ritmo.",
+	},
+	["cls.priest.heal.w33.nerve.057"] = {
+		"abbassa le palpebre finché il chiasso di dentro si posa.",
+		"chiude gli occhi, li riapre, e controlla che ogni cosa sia dove stava.",
+		"si fa immobile, e lo resta per una parola o due.",
+	},
+	["cls.priest.heal.w33.nerve.058"] = {
+		"lascia una frase a metà e non torna a prenderla.",
+		"comincia una frase, la perde, e la congeda con la mano.",
+	},
+	["cls.priest.heal.w33.patient.001"] = {
+		"{g:Il|La} peggior paziente che conosca. E mi segue pure dappertutto.",
+		"Con tutti i pazienti che ci sono al mondo, mi dovevo capitare proprio io.",
+		"Mi rifiuterei, se non insistessi tanto.",
+	},
+	["cls.priest.heal.w33.patient.002"] = {
+		"Che ti avevo detto sull'abbassarsi? Ecco, appunto.",
+		"Giù la testa, dico sempre. E chi mi ascolta? Io no di certo.",
+	},
+	["cls.priest.heal.w33.patient.003"] = {
+		"Mi sono {g:chiesto|chiesta} dove faceva male, e ho mentito.",
+		"Quanto è grave? Niente, ho detto. Non mi sono {g:creduto|creduta} nemmeno per un attimo.",
+	},
+	["cls.priest.heal.w33.patient.004"] = {
+		"rimprovera a bassa voce il proprio ginocchio, che a quanto pare non ha scuse.",
+		"agita un dito contro il proprio gomito.",
+	},
+	["cls.priest.heal.w33.patient.005"] = {
+		"La faccia no. Sul resto si può trattare.",
+		"Com'è il naso? Dimmi una bugia.",
+		"Ditemi che non si vede. Con convinzione, però.",
+	},
+	["cls.priest.heal.w33.patient.006"] = {
+		"Io non ho toccato niente: era già così.",
+		"Volevo vedere se fa ancora male. Fa ancora male.",
+	},
+	["cls.priest.heal.w33.patient.007"] = {
+		"Il mio consiglio: stendersi, stare al caldo, diffidare dei sacerdoti.",
+		"Ricetta: riposo. Paziente: rifiuta. Chi cura: non si stupisce.",
+		"Due giorni di riposo, da ignorare subito.",
+	},
+	["cls.priest.heal.w33.patient.008"] = {
+		"Un gemito te lo concedo. Uno. Scegli bene il momento.",
+		"Fai {g:il bravo|la brava} e dopo ti siedi. Ultima offerta.",
+		"Se smetti di frignare, dirò a tutti che hai avuto coraggio.",
+	},
+	["cls.priest.heal.w33.patient.009"] = {
+		"prova a guardarsi dietro la spalla, fa mezzo giro su se {g:stesso|stessa} e rinuncia.",
+		"tocca il punto dolente per sapere se duole ancora, e ottiene la risposta.",
+	},
+	["cls.priest.heal.w33.patient.010"] = {
+		"Questa smorfia la conosco. Per una così ho sgridato gente.",
+		"Ah, è questa la faccia che fanno. Devo delle scuse a più d'uno.",
+	},
+	["cls.priest.heal.w33.patient.011"] = {
+		"Un secondo parere? No, litigherei anche con quello.",
+		"Non sono d'accordo con chi cura. Nemmeno con chi è in cura.",
+	},
+	["cls.priest.heal.w33.patient.012"] = {
+		"Modi pessimi. Protesterei, ma so che tipo sono.",
+		"Costa tanto trattarmi con un po' di garbo? Pare di sì.",
+	},
+	["cls.priest.heal.w33.patient.013"] = {
+		"Prima la pelle. La dignità, quando la ritrovo.",
+		"Il corpo si aggiusta a richiesta. La dignità pretende scuse scritte.",
+		"La dignità è rotolata chissà dove. Pazienza.",
+	},
+	["cls.priest.heal.w33.patient.014"] = {
+		"Fallo un'altra volta e ti lascio zoppicare.",
+		"La prossima volta la lascio storta. Per lezione.",
+		"Mi sto avvertendo. Con le buone, per adesso.",
+	},
+	["cls.priest.heal.w33.patient.015"] = {
+		"rivolge a se {g:stesso|stessa} lo sguardo che tiene in serbo per i pazienti difficili.",
+		"borbotta una ramanzina completa, fa una pausa, e borbotta una difesa fiacca.",
+	},
+	["cls.priest.heal.w33.patient.016"] = {
+		"E io mi darei retta? Figuriamoci.",
+		"Ottimo consiglio, il mio. Qualcuno dovrebbe seguirlo.",
+	},
+	["cls.priest.heal.w33.patient.017"] = {
+		"Il passo zoppo me lo tengo un po'. Mi dona.",
+		"Sì, cammino. Ma gradirei che si notasse lo sforzo.",
+		"Zoppico appena. Per fare scena.",
+	},
+	["cls.priest.heal.w33.patient.018"] = {
+		"Causa del danno: io.",
+		"Diagnosi: testa dura. Prognosi: pure.",
+		"Che cos'ho che non va? Quanto tempo avete?",
+	},
+	["cls.priest.heal.w33.patient.019"] = {
+		"Che figura. Almeno la faccio in piedi. Quasi.",
+		"Speravo in un certo contegno. Mi accontento di restare {g:intero|intera}.",
+	},
+	["cls.priest.heal.w33.patient.020"] = {
+		"Se non ti lagni c'è una torta per te. Non c'è nessuna torta.",
+		"Per questo mi sono {g:promesso|promessa} un dolce. E io non dimentico.",
+	},
+	["cls.priest.heal.w33.patient.021"] = {
+		"Mi fa male solo quando ragiono.",
+		"Se fa male? Solo quando me lo chiedono.",
+		"Ma no, è solletico. Un solletico atroce.",
+	},
+	["cls.priest.heal.w33.patient.022"] = {
+		"Che coraggio, {g:questo|questa} paziente. Mente spudoratamente, ma che coraggio.",
+		"Sono {g:stato bravissimo|stata bravissima}. Quasi neanche una parolaccia.",
+	},
+	["cls.priest.heal.w33.patient.023"] = {
+		"L'avevo notata da un pezzo. Speravo che se ne andasse da sola.",
+		"La mia cura abituale è far finta di niente. Non l'ha presa bene.",
+	},
+	["cls.priest.heal.w33.patient.024"] = {
+		"Non toccare, mi ero {g:detto|detta}. E chi tocca? Io.",
+		"Smettila di stuzzicarla. Sì, dico a me.",
+	},
+	["cls.priest.heal.w33.patient.025"] = {
+		"prova a raddrizzare la schiena con dignità, e quasi ci arriva.",
+		"si sistema il colletto con gran cura, come se il guaio fosse il colletto.",
+	},
+	["cls.priest.heal.w33.patient.026"] = {
+		"Se qualcuno chiede: {g:magnifico|magnifica}, dall'inizio alla fine.",
+		"Se la raccontate, per favore, ingrandite il colpevole.",
+		"L'ho fatto apposta. Scrivetelo.",
+	},
+	["cls.priest.heal.w33.patient.027"] = {
+		"Da anni raccomando riposo a tutti. Prima o poi dovrò provarlo.",
+		"Dopo tanti anni mi ritraggo prima ancora del contatto.",
+	},
+	["cls.priest.heal.w33.patient.028"] = {
+		"Di gente ne ho curata a migliaia. Come mi lagno io, nessuno.",
+		"Anni di mestiere, e non so stare {g:fermo|ferma} quando tocca a me.",
+	},
+	["cls.priest.heal.w33.patient.029"] = {
+		"Dove fa male? Senza stare sul vago. E senza fare teatro.",
+		"Indicami il punto. No, quella è la spalla. Anche quella è la spalla.",
+	},
+	["cls.priest.heal.w33.patient.030"] = {
+		"Avevo detto che non faceva male. Ne dico tante.",
+		"«Non sentirai niente.» Ma che sciocchezze vado raccontando?",
+	},
+	["cls.priest.heal.w33.patient.031"] = {
+		"Adesso capisco perché nessuno mi crede quando dico «quasi finito».",
+		"Ecco quanto dura un «quasi».",
+	},
+	["cls.priest.heal.w33.patient.032"] = {
+		"Il mio profilo migliore è l'altro, se qualcuno guarda.",
+		"Per un po', se non vi spiace, ammiratemi da sinistra.",
+	},
+	["cls.priest.heal.w33.patient.033"] = {
+		"L'orgoglio, purtroppo, non s'è fatto un graffio.",
+		"Quello gonfio è l'orgoglio. Lo era anche prima.",
+	},
+	["cls.priest.heal.w33.patient.034"] = {
+		"Avrei potuto chiedere aiuto. Piuttosto mi mangio la manica.",
+		"Chiedere aiuto: lo raccomando a chiunque non sia io.",
+	},
+	["cls.priest.heal.w33.patient.035"] = {
+		"Smettila di agitarti. È un ordine, da una parte e dall'altra.",
+		"Io, sta' {g:fermo|ferma}. Dico a te.",
+		"Gomiti stretti, mento alto, bocca chiusa. La mia, s'intende.",
+	},
+	["cls.priest.heal.w33.patient.036"] = {
+		"Meglio i muli. I muli, almeno, mordono qualcun altro.",
+		"Un mulo avrebbe ringraziato di più.",
+		"Perfino una capra farebbe meno storie.",
+	},
+	["cls.priest.heal.w33.patient.037"] = {
+		"Stendermi? Voglio proprio vedere chi mi obbliga. Io, forse?",
+		"Riposo, ho detto. Sciocchezze, ho risposto. La discussione continua.",
+	},
+	["cls.priest.heal.w33.patient.038"] = {
+		"Una persona di giudizio l'avrebbe fatto prima. Non ce n'erano disponibili.",
+		"La gente assennata va dal sacerdote per tempo. I sacerdoti, mai.",
+	},
+	["cls.priest.heal.w33.patient.039"] = {
+		"Guardate bene: ecco come non si fa.",
+		"Imparate da me. Io non ci riesco.",
+		"Come cattivo esempio, sto facendo un lavoro splendido.",
+	},
+	["cls.priest.heal.w33.patient.040"] = {
+		"Mi sono {g:fatto|fatta} la predica sulla prudenza. Bella predica. A metà non ascoltavo più.",
+		"Sta per arrivare la predica. Mi conosco, ho già preso la rincorsa.",
+	},
+	["cls.priest.heal.w33.patient.041"] = {
+		"Risparmiami la predica. L'ho scritta io.",
+		"Sì, sì, lo so. C'ero.",
+		"So già cosa sto per dirmi, e ho ragione.",
+	},
+	["cls.priest.heal.w33.patient.042"] = {
+		"Lì una cicatrice farebbe la sua figura. Piccola. Di buon gusto.",
+		"Se deve restare il segno, che si presti almeno a qualche abbellimento nel racconto.",
+	},
+	["cls.priest.heal.w33.patient.043"] = {
+		"Questa resta tra me e il ginocchio.",
+		"Voi non avete visto niente. Neanch'io: è stato quello il guaio.",
+	},
+	["cls.priest.heal.w33.patient.044"] = {
+		"si conta le dita, aggrotta la fronte e le riconta, più piano.",
+		"controlla che non manchi nulla, cominciando dai pezzi di cui va {g:fiero|fiera}.",
+	},
+	["cls.priest.heal.w33.patient.045"] = {
+		"Puah. Chi l'ha rimontato, questo gomito? Ah.",
+		"Lavoro scadente. Riconosco la mano.",
+	},
+	["cls.priest.heal.w33.patient.046"] = {
+		"La pazienza la distribuisco a tutti. Per me non ne avanza mai.",
+		"«Abbi pazienza», dico alla gente. Che consiglio irritante.",
+	},
+	["cls.priest.heal.w33.patient.047"] = {
+		"Se svengo, è per farmi notare.",
+		"Sarei anche {g:svenuto|svenuta}, ma qualcuno deve pur lavorare.",
+		"Se cado, prendetemi. O almeno fate la faccia triste.",
+	},
+	["cls.priest.heal.w33.patient.048"] = {
+		"Qualcuno dovrebbe tenermi d'occhio. Ho visto come mi comporto.",
+		"Non dovrebbero farmi uscire senza un sacerdote. Ah, già.",
+	},
+	["cls.priest.heal.w33.patient.049"] = {
+		"Ho deciso che non fa male. Il ginocchio non è stato interpellato.",
+		"Per tutti sto benissimo. Al ginocchio non chiedete.",
+	},
+	["cls.priest.heal.w33.patient.050"] = {
+		"fa una smorfia e si affretta a trasformarla in un cenno pensoso.",
+		"mette su una faccia coraggiosa, un po' storta, e la lascia lì.",
+	},
+	["cls.priest.heal.w33.patient.051"] = {
+		"Me la meritavo tutta, la preghiera. Be', quasi tutta.",
+		"Tante belle parole, sprecate per questo sacco di acciacchi.",
+	},
+	["cls.priest.heal.w33.patient.052"] = {
+		"Ho chiesto di cambiare guaritore. Niente da fare.",
+		"Posso cambiare guaritore? No? Allora si cambi paziente.",
+		"Con {g:questo|questa} paziente non si ragiona. Lo dicono tutti.",
+	},
+	["cls.priest.heal.w33.patient.053"] = {
+		"«Un bel respiro», dico sempre. Da questa parte, però, è un'altra faccenda.",
+		"Trattengo sempre il fiato. E a tutti dico di non farlo.",
+	},
+	["cls.priest.heal.w33.patient.054"] = {
+		"Niente applausi.",
+		"Fiori no, per favore. Monete, semmai.",
+		"Ammiratemi, ma da lontano.",
+	},
+	["cls.priest.heal.w33.patient.055"] = {
+		"Mi sgriderei di più, ma sono un tipo delicato.",
+		"Con dolcezza, per favore. Ho già a che fare con me.",
+	},
+	["cls.priest.heal.w33.patient.056"] = {
+		"Cerco un colpevole, e ogni volta mi presento io.",
+		"Colpa di chi? Fammi pensare. Fammi pensare con calma.",
+	},
+	["cls.priest.heal.w33.patient.057"] = {
+		"sta per dirsi qualcosa di tagliente, aspetta un attimo per educazione, e se lo dice.",
+		"guarda la propria spalla e scuote il capo, {g:rassegnato|rassegnata}.",
+	},
+	["cls.priest.heal.w33.patient.058"] = {
+		"Stare lontano dai guai? Ma se ci abito.",
+		"I guai mi chiamano per nome. Che confidenza.",
+		"Hanno cominciato loro, i guai.",
+	},
+	["cls.priest.heal.w33.patient.059"] = {
+		"Direi che ho imparato la lezione, ma mentire è da maleducati.",
+		"Lezione imparata. Chiedetemelo fra un'ora, e vediamo.",
+		"Non succederà più. L'ho detto anche l'altra volta.",
+	},
+	["cls.priest.heal.w33.patient.060"] = {
+		"esamina il lavoro da un lato, poi dall'altro, e non si fa complimenti.",
+		"fa un cenno al proprio lavoro, come si saluta un rivale.",
+	},
+	["cls.priest.heal.w33.patient.061"] = {
+		"Per un momento mi sono quasi {g:preoccupato|preoccupata} per me.",
+		"Non farmi più questi scherzi. Dico a me.",
+	},
+	["cls.priest.heal.w33.patient.062"] = {
+		"alza il mento per sembrare {g:illeso|illesa}, e quasi ci riesce.",
+		"piega il braccio rigido con l'orgoglio di chi ha riparato male un cancello.",
+	},
+	["cls.priest.heal.w33.patient.063"] = {
+		"Tu pensa alla spalla, e sull'anca non dico una parola.",
+		"Ancora un favore a questo corpo, e poi è in debito lui.",
+	},
+	["cls.priest.heal.w33.stubborn.001"] = {
+		"Rabbia, a cuccia. Più tardi, forse.",
+		"O la rabbia o la precisione. Comincio dalla seconda.",
+	},
+	["cls.priest.heal.w33.stubborn.002"] = {
+		"Ho deciso di restare. Non si è votato.",
+		"L'idea di restare è stata mia, e le mie idee non le ritiro.",
+	},
+	["cls.priest.heal.w33.stubborn.003"] = {
+		"C'è una parte di me che si offre sempre volontaria. Vorrei dirle due parole.",
+		"Chi è, qui dentro, che dice sempre di sì? Fuori il nome.",
+	},
+	["cls.priest.heal.w33.stubborn.004"] = {
+		"Vuole mettermi fretta. No, grazie.",
+		"Più mi si spinge, più vado piano. È un difetto, e me lo tengo.",
+	},
+	["cls.priest.heal.w33.stubborn.005"] = {
+		"Il dolore lo sopporto. È l'interruzione che non perdono.",
+		"Farmi male, passi. Ma proprio a metà di un pensiero!",
+		"Quel pensiero era quasi finito, accidenti.",
+	},
+	["cls.priest.heal.w33.stubborn.006"] = {
+		"Metà preghiera, metà dispetto. Non dirò quale metà ha funzionato.",
+		"A quanto pare, cura anche il dispetto.",
+		"Più che altro, l'ho fatto per puntiglio.",
+	},
+	["cls.priest.heal.w33.stubborn.007"] = {
+		"Arrendermi? E poi che faccio?",
+		"La resa parla sempre così piano. Non mi convince.",
+		"Cederei, ma poi dovrei spiegarmelo.",
+	},
+	["cls.priest.heal.w33.stubborn.008"] = {
+		"Sembrare peggio di come sto. Mi riesce benissimo.",
+		"Che mi creda alla fine. Un vantaggio mi farebbe comodo.",
+	},
+	["cls.priest.heal.w33.stubborn.009"] = {
+		"Ce l'avevo con gli stivali, la manica, il suolo. Adesso mi mancano i colpevoli.",
+		"Con chi ce l'avevo? Il dolore lo sapeva. Io l'ho scordato.",
+	},
+	["cls.priest.heal.w33.stubborn.010"] = {
+		"L'odio farebbe prima. Solo che mira male.",
+		"Posa quell'odio. Serve una mano libera.",
+		"Niente odio, per ora. Mi fa saltare le parole.",
+	},
+	["cls.priest.heal.w33.stubborn.011"] = {
+		"Sdraiarsi: proposta letta, esaminata, bocciata.",
+		"Avevo voglia di sdraiarmi. La voglia è rimasta lì, e io in piedi.",
+	},
+	["cls.priest.heal.w33.stubborn.012"] = {
+		"La chiamano pazienza. È testardaggine pettinata.",
+		"Pazienza? La mia ha i pugni chiusi.",
+		"Piano, dice il buon senso. Provaci, dice il resto.",
+	},
+	["cls.priest.heal.w33.stubborn.013"] = {
+		"Per poco non mi faceva perdere una parola. L'ho ripresa per principio.",
+		"So bene a che punto stavo. Lo so sempre.",
+	},
+	["cls.priest.heal.w33.stubborn.014"] = {
+		"La cura brucia. Meglio: mi arrabbio, e intanto non ho paura.",
+		"Punge come un insulto. Agli insulti rispondo bene.",
+	},
+	["cls.priest.heal.w33.stubborn.015"] = {
+		"Mi spetta un broncio. Lo riscuoto appena ho tempo.",
+		"Quel che vorrei è un broncio lungo, con la coperta.",
+	},
+	["cls.priest.heal.w33.stubborn.016"] = {
+		"Tutto qui, il guaio che hai portato?",
+		"Ho avuto schegge più ambiziose.",
+		"Era quella la parte cattiva, o c'è dell'altro?",
+	},
+	["cls.priest.heal.w33.stubborn.017"] = {
+		"Qualunque cosa tu chieda, no.",
+		"La risposta è no. Insisti pure: resta no.",
+	},
+	["cls.priest.heal.w33.stubborn.018"] = {
+		"Che modi. Stavo parlando.",
+		"Ero nel mezzo di una frase. Aspetta.",
+		"Non interrompere. Ricomincio da capo, e più forte.",
+	},
+	["cls.priest.heal.w33.stubborn.019"] = {
+		"Mi vuoi a terra? Porta una sedia, ci vorrà un po'.",
+		"A terra? Ma se da quassù si vede benissimo.",
+		"Io e la terra non ci rivolgiamo la parola.",
+	},
+	["cls.priest.heal.w33.stubborn.020"] = {
+		"Spingi pure. Cedono prima i muri.",
+		"Sono peggio di un muro: i muri non portano rancore.",
+	},
+	["cls.priest.heal.w33.stubborn.021"] = {
+		"Sì, l'ho sentito. No, non me ne vado.",
+		"Ha fatto male. Lo dico perché tu non creda che mi annoi.",
+	},
+	["cls.priest.heal.w33.stubborn.022"] = {
+		"Mi hai rotto la concentrazione. Guarda: è ricresciuta.",
+		"Quasi perdevo il segno. Quasi.",
+	},
+	["cls.priest.heal.w33.stubborn.023"] = {
+		"Resto perché ti dà fastidio.",
+		"Chiamalo coraggio, se vuoi. È puro spirito di contraddizione.",
+	},
+	["cls.priest.heal.w33.stubborn.024"] = {
+		"Più forte! Riesco ancora a sentirmi pensare.",
+		"Tanto baccano, e non ho saltato una parola.",
+		"Strepita quanto vuoi. L'ultima parola è mia.",
+	},
+	["cls.priest.heal.w33.stubborn.025"] = {
+		"Questa è la mia pazienza. La rimpiangerai.",
+		"Ho da parte una collera intera, ancora da cominciare.",
+	},
+	["cls.priest.heal.w33.stubborn.026"] = {
+		"Ho detto no!",
+		"Spostarmi io? Mai!",
+		"Da me avrai soltanto grane!",
+	},
+	["cls.priest.heal.w33.stubborn.027"] = {
+		"Se mi fai male divento una peste. Avviso fatto.",
+		"Col dolore mi viene il puntiglio.",
+	},
+	["cls.priest.heal.w33.stubborn.028"] = {
+		"Niente fretta. Mordo.",
+		"Tra un minuto torno gentile. In questo, no.",
+	},
+	["cls.priest.heal.w33.stubborn.029"] = {
+		"Macché rabbia. È la faccia che faccio quando mi curo.",
+		"Arrabbiarmi? Riparliamone quando smetto di sorridere.",
+		"Questo sopracciglio? Fa tutto da solo.",
+	},
+	["cls.priest.heal.w33.stubborn.030"] = {
+		"Dov'è la mia collera? L'avevo posata qui.",
+		"Avevo una bella rabbia avviata. La cura si è presa anche quella.",
+	},
+	["cls.priest.heal.w33.stubborn.031"] = {
+		"Certezze, nessuna. Decisioni, una.",
+		"Non chiedetemi se ci credo davvero. Dovrei controllare.",
+	},
+	["cls.priest.heal.w33.stubborn.032"] = {
+		"Sono anni che mi si vuole a terra. Per gli ordini ho poca memoria.",
+		"Anni di esercizio a non cadere. Vuoi vedere?",
+	},
+	["cls.priest.heal.w33.stubborn.033"] = {
+		"Morire l'ho già fatto. Inventati altro.",
+		"Arrivi tardi: la morte è una pratica che ho già sbrigato.",
+	},
+	["cls.priest.heal.w33.stubborn.034"] = {
+		"Ti intralcio? Bene.",
+		"Girami intorno, se ci riesci. Io non mi scanso.",
+	},
+	["cls.priest.heal.w33.stubborn.035"] = {
+		"ha una lamentela già sulla lingua, e invece raddrizza la schiena.",
+		"si rimangia un lamento intero.",
+	},
+	["cls.priest.heal.w33.stubborn.036"] = {
+		"alza un dito, come per chiedere al frastuono di aspettare, e finisce la parola.",
+		"non si volta verso il rumore finché non ha detto l'ultima parola.",
+	},
+	["cls.priest.heal.w33.stubborn.037"] = {
+		"allarga un poco i piedi e alza il mento.",
+		"pianta i talloni, come chi si è appena sentito dire di spostarsi.",
+	},
+	["cls.priest.heal.w33.stubborn.038"] = {
+		"dice una parola breve che non sta in nessuna preghiera.",
+		"borbotta qualcosa di poco gentile su tutta la faccenda.",
+	},
+	["cls.priest.heal.w33.stubborn.039"] = {
+		"ha l'aria più seccata che sofferente.",
+		"guarda storto il pericolo, come si guarda un ospite che parla a bocca piena.",
+		"schiocca la lingua verso il pericolo, una volta.",
+	},
+	["cls.priest.heal.w33.stubborn.040"] = {
+		"risponde al fracasso con uno sguardo piatto, senza fretta.",
+		"inclina la testa verso il chiasso, come chi non ha capito bene la domanda.",
+	},
+	["cls.priest.heal.w33.stubborn.041"] = {
+		"si cura senza abbassare lo sguardo, la mascella serrata.",
+		"mostra i denti, e di allegro non c'è niente.",
+	},
+	["cls.priest.heal.w33.stubborn.042"] = {
+		"guarda dritto il pericolo e fa segno di no, con calma.",
+		"muove appena le labbra verso il pericolo. Pare che dica: no.",
+	},
+	["cls.priest.heal.w33.stubborn.043"] = {
+		"non cede di un dito, e ha perfino l'aria di annoiarsi.",
+		"resta lì con l'aria stanca di una porta a cui bussano troppo spesso.",
+	},
+	["cls.priest.heal.w33.sum.001"] = {
+		"Uscite: una cura. Entrate: me, con qualche ammaccatura.",
+		"Una cura in meno, un po' di me in più. Dove si firma?",
+	},
+	["cls.priest.heal.w33.sum.002"] = {
+		"conta qualcosa sulle dita, perde il segno e si accontenta di un cenno.",
+		"comincia un conto su una mano, gli serve anche l'altra, e alza le spalle.",
+	},
+	["cls.priest.heal.w33.sum.003"] = {
+		"Una scheggia è una sciocchezza, se la togli subito. Lo so. Lo so sempre.",
+		"I mali piccoli costano poco finché restano piccoli. La seconda parte me la scordo.",
+		"Presto costa poco. Lo so, lo so.",
+	},
+	["cls.priest.heal.w33.sum.004"] = {
+		"Quel colpo è costato più a te che a me.",
+		"Colpisci pure. L'avevo messo in conto.",
+	},
+	["cls.priest.heal.w33.sum.005"] = {
+		"Una cura adesso, o tre più tardi. Fin qui ci arrivo.",
+		"Meglio subito, finché ne basta una.",
+		"Adesso. Dopo si paga il triplo.",
+	},
+	["cls.priest.heal.w33.sum.006"] = {
+		"Mi gioco una mela che tiene finché non me ne dimentico.",
+		"Piccola scommessa: tiene. In palio, una mela.",
+		"Una mela, e dico che tiene.",
+	},
+	["cls.priest.heal.w33.sum.007"] = {
+		"Prima il peggio. Il resto aspetta il suo turno.",
+		"Prima il grave, poi il brutto.",
+		"In ordine di bruttezza, prego.",
+	},
+	["cls.priest.heal.w33.sum.008"] = {
+		"Curarsi è come cogliere le pere: presto sono legno, tardi sono poltiglia.",
+		"Troppo presto è legno, troppo tardi è pappa. Le pere lo insegnano meglio dei libri.",
+		"Colta in tempo. Per un pelo.",
+	},
+	["cls.priest.heal.w33.sum.009"] = {
+		"Spalla, c'è. Gomito, c'è. Dignità, più tardi.",
+		"Il braccio va. Il ginocchio va. L'umore, non prometto.",
+	},
+	["cls.priest.heal.w33.sum.010"] = {
+		"Piano per il prossimo minuto: raddrizzarsi, guardarsi attorno, fingere che fosse previsto.",
+		"Il piano: su, un'occhiata, via. In quest'ordine, per una volta.",
+		"Su, occhi aperti, via. Un piano modesto.",
+	},
+	["cls.priest.heal.w33.sum.011"] = {
+		"O badi alla pentola o mangi cenere, dicono i cuochi da campo. La cenere si sentiva già.",
+		"I cuochi da campo lo dicono: chi non bada alla pentola cena con la fuliggine.",
+	},
+	["cls.priest.heal.w33.sum.012"] = {
+		"guarda il punto risanato come si guarda il resto prima di lasciare il banco.",
+		"ricontrolla il punto risanato come il resto di un mercante.",
+		"intasca il risultato senza ricontarlo.",
+	},
+	["cls.priest.heal.w33.sum.013"] = {
+		"Due lanci di troppo, prima di decidermi. I dadi sono stati fin troppo gentili.",
+		"Mai aspettare il terzo lancio: già il secondo era fortuna.",
+		"Dadi gentili. Non glielo chiedo due volte.",
+	},
+	["cls.priest.heal.w33.sum.014"] = {
+		"Pagato. Se ne valeva la pena, lo sanno le costole.",
+		"Tutto saldato, con buona pace delle costole.",
+		"Roba cara, ma consegnata.",
+	},
+	["cls.priest.heal.w33.sum.015"] = {
+		"Che cosa ci ho guadagnato? Il tempo per uno sbaglio migliore.",
+		"Si compra tempo. Quel che ne farò è un altro discorso.",
+		"Tempo, dunque. Anche a pezzetti va bene.",
+	},
+	["cls.priest.heal.w33.sum.016"] = {
+		"misura la distanza, poi il danno, e annuisce come se i conti tornassero.",
+		"fa mezzo passo indietro, guarda il nemico, poi il proprio braccio, e annuisce.",
+	},
+	["cls.priest.heal.w33.sum.017"] = {
+		"Trovare il varco, curarsi lì dentro, non fermarsi ad ammirare.",
+		"Ogni lotta lascia degli spazi. In uno ci ho appena messo una cura.",
+		"Un varco, una cura. Cercare il prossimo.",
+	},
+	["cls.priest.heal.w33.sum.018"] = {
+		"Vediamo. Due braccia, una testa, nessun buco nuovo.",
+		"Due gambe, una testa. Il numero è giusto.",
+		"Non manca niente. E non avanza niente.",
+	},
+	["cls.priest.heal.w33.sum.019"] = {
+		"Ho aspettato la certezza. La parte cara è stata quella.",
+		"La certezza è cara. Dovrei curarmi al primo sospetto.",
+	},
+	["cls.priest.heal.w33.sum.020"] = {
+		"soppesa una lamentela, la trova troppo pesante e la lascia per dopo.",
+		"si tiene in serbo una lamentela, e si vede.",
+	},
+	["cls.priest.heal.w33.sum.021"] = {
+		"Caro adesso, carissimo dopo.",
+		"Più tardi costava di più.",
+	},
+	["cls.priest.heal.w33.sum.022"] = {
+		"Il guado si passa con l'acqua al ginocchio. Mi è tornato in mente che era alla cintura.",
+		"Meglio attraversare con l'acqua alle caviglie. Io l'avevo già ai fianchi.",
+		"Acqua alla cintura. Prendo nota.",
+	},
+	["cls.priest.heal.w33.sum.023"] = {
+		"La regola: prima il più grave. La tentazione: prima il più rumoroso.",
+		"Il dolore che grida non è sempre il più grosso. Guardo cosa c'è sotto.",
+	},
+	["cls.priest.heal.w33.sum.024"] = {
+		"Io ho tempo. E tu?",
+		"Un momento me lo sono preso. Tu che cos'hai?",
+	},
+	["cls.priest.heal.w33.sum.025"] = {
+		"Tre cose da fare e due mani. Una è fatta. Ne resta una per mano.",
+		"Primo, curarsi: fatto. Secondo: non doverlo rifare subito.",
+		"La cura c'è. Adesso la parte lunga dell'elenco.",
+	},
+	["cls.priest.heal.w33.sum.026"] = {
+		"tiene d'occhio il nemico come il pollice di un mercante vicino alla bilancia.",
+		"finisce le parole sorvegliando il nemico, come chi compra e non si fida della bilancia.",
+	},
+	["cls.priest.heal.w33.sum.027"] = {
+		"Qualche parola in cambio di un ginocchio. Ho fatto scambi peggiori.",
+		"Fuori due parole, dentro un ginocchio. Regalato.",
+	},
+	["cls.priest.heal.w33.sum.028"] = {
+		"Da ricordare: prima.",
+		"La prossima volta, prima. Qualcuno se lo scriva.",
+		"In anticipo. Ecco la parola: in anticipo.",
+	},
+	["cls.priest.heal.w33.sum.029"] = {
+		"Se tiene, cammino. Se tiene a metà, cammino piano. Un piano c'è comunque.",
+		"Se tiene, bene. Se no, le parole le so.",
+	},
+	["cls.priest.heal.w33.sum.030"] = {
+		"Chi aspetta paga gli interessi. A chi, non è mai chiaro.",
+		"Più guardo male una ferita, più cresce? Si direbbe di sì.",
+	},
+	["cls.priest.heal.w33.sum.031"] = {
+		"Il dolore ha un orologio suo, e corre.",
+		"Se aspetti il momento buono, finisce che lo scelgono per te.",
+		"Il momento buono era un po' fa. Per fortuna è bastato questo.",
+	},
+	["cls.priest.heal.w33.sum.032"] = {
+		"Costa meno di un cerusico, e niente seghe.",
+		"Niente sega, niente cerusico. Un affare.",
+		"E la gamba resta mia. Dal cerusico non è detto.",
+	},
+	["cls.priest.heal.w33.sum.033"] = {
+		"Prima curarsi, poi mangiare. La zuppa si riscalda.",
+		"Al contrario, avrei sprecato la cena.",
+		"Cura, poi cena. Mai l'inverso.",
+	},
+	["cls.priest.heal.w33.sum.034"] = {
+		"muove le labbra come chi conta, si ferma a sette e sembra che basti.",
+		"dopo la preghiera mormora un numero. A quanto pare era quello giusto.",
+	},
+	["cls.priest.heal.w33.sum.035"] = {
+		"Quella carta l'ho tenuta in mano troppo, aspettando un guaio peggiore.",
+		"Certe carte valgono solo se le giochi presto.",
+		"Una carta nella manica non cura niente.",
+	},
+	["cls.priest.heal.w33.sum.036"] = {
+		"Questa è la tua razione, ginocchio. Fattela durare.",
+		"La tua parte, spalla. E non tornare a chiedere.",
+		"Per te è tutto, gomito.",
+	},
+	["cls.priest.heal.w33.sum.037"] = {
+		"Prima si cammina, poi si pensa. Pensare si paga a parte.",
+		"Adesso: schiena dritta, due passi, un pensiero. Il pensiero per ultimo, è il più caro.",
+	},
+	["cls.priest.heal.w33.sum.038"] = {
+		"Se quello era il suo meglio, me lo posso permettere. Se no, conviene sbrigarsi.",
+		"Era il suo meglio? I miei piani dipendono dalla risposta.",
+	},
+	["cls.priest.heal.w33.sum.039"] = {
+		"Avevo da fare. Dovevi approfittarne.",
+		"L'occasione l'hai avuta mentre mi curavo.",
+		"Troppa calma, la tua. Io ho finito.",
+	},
+	["cls.priest.heal.w33.sum.040"] = {
+		"Il dolore va pagato sulla porta, se no entra e si siede.",
+		"Prima o poi ogni male passa a riscuotere. Tanto vale farsi trovare coi soldi in mano.",
+	},
+	["cls.priest.heal.w33.sum.041"] = {
+		"traccia col dito una riga in aria, come a depennare una voce.",
+		"cancella qualcosa da un elenco che vede solo {g:lui|lei}.",
+	},
+	["cls.priest.heal.w33.sum.042"] = {
+		"Niente accorcia un elenco come curare ciò che lo rallentava.",
+		"Tutto il resto dell'elenco, d'un tratto, va più svelto.",
+		"Depennato. Il prossimo.",
+	},
+	["cls.priest.heal.w33.sum.043"] = {
+		"Anni che lo faccio, e sbaglio ancora il conto di un colpo. Sempre lo stesso.",
+		"Dopo tanti anni ci azzecco, livido più, livido meno.",
+	},
+	["cls.priest.heal.w33.sum.044"] = {
+		"Una preghiera e una smorfia. Prezzo onesto.",
+		"Due parole, una smorfia. Ho pagato di più per meno.",
+	},
+	["cls.priest.heal.w33.sum.045"] = {
+		"Quando curarsi? Prima di cominciare a scegliere i passi. Dopo è tardi.",
+		"Il segnale è quando guardo dove metto i piedi. Allora, e non oltre.",
+	},
+	["cls.priest.heal.w33.sum.046"] = {
+		"Tardi. Ha funzionato, ma tardi.",
+		"Niente complimenti: ci ho messo troppo a decidermi.",
+	},
+	["cls.priest.heal.w33.sum.047"] = {
+		"Una porta l'avrei unta molto prima. Mi tengo peggio di una porta.",
+		"Si fa prima a ungere un cardine che a cambiare la porta. Con le porte, lo so.",
+	},
+	["cls.priest.heal.w33.sum.048"] = {
+		"si ferma giusto il tempo delle parole, e non un istante di più.",
+		"concede un attimo alle parole e quello dopo al nemico.",
+	},
+	["cls.priest.heal.w33.sum.049"] = {
+		"La cura mi è costata la posizione. Adesso, la posizione.",
+		"Per curarmi ho ceduto un buon appoggio. Ora me lo riprendo.",
+	},
+	["cls.priest.heal.w33.sum.050"] = {
+		"Prima si chiude il cancello, poi si contano le pecore.",
+		"Inutile contare le pecore a cancello aperto. Adesso è chiuso. Contare.",
+	},
+	["cls.priest.heal.w33.sum.051"] = {
+		"Spesa ben fatta. Chiedetemi più tardi se la penso uguale.",
+		"Buon acquisto. Niente domande.",
+	},
+	["cls.priest.heal.w33.sum.052"] = {
+		"Lezione cara. E ho il sospetto di averla già comprata.",
+		"Che cosa ho imparato? Una cosa. Quanto è costata? Parecchio di più.",
+	},
+	["cls.priest.heal.w33.sum.053"] = {
+		"Quanta corda si lascia scorrere prima di tirare? Meno di quanta ne ho data io.",
+		"Troppa corda. La prossima volta tiro al primo strappo.",
+	},
+	["cls.priest.heal.w33.sum.054"] = {
+		"Un minuto guadagnato. Spenderlo a guardare.",
+		"Il prossimo minuto è mio, anche da sprecare. Meglio di no.",
+		"Un minuto intero, ancora da assegnare.",
+	},
+	["cls.priest.heal.w33.sum.055"] = {
+		"Un dolore, se lo porti lontano, comincia a scegliere lui la strada.",
+		"Più a lungo me lo tiro dietro, più sta lui al timone.",
+		"Adesso il timone lo riprendo io.",
+	},
+	["cls.priest.heal.w33.sum.056"] = {
+		"Prima questo. Poi tutto il resto.",
+		"Questo, prima. Il mondo si metta in fila.",
+	},
+	["cls.priest.heal.w33.sum.057"] = {
+		"Pari e patta.",
+		"Facciamo pari, costole.",
+		"Un pareggio. Me lo tengo.",
+	},
+	["cls.priest.heal.w33.sum.058"] = {
+		"alza gli occhi come chi ha trovato il totale e non lo gradisce.",
+		"ha la faccia di chi ha rifatto la somma e ottenuto lo stesso numero.",
+	},
+	["cls.priest.heal.w33.sum.059"] = {
+		"abbassa la mano che chiedeva un momento, e del momento ne avanza.",
+		"riabbassa il dito alzato: l'attimo chiesto è finito.",
+	},
+	["cls.priest.heal.w33.sum.060"] = {
+		"inclina il capo da una parte e dall'altra, come un piatto di bilancia che si assesta.",
+		"passa il peso da un piede all'altro finché i due non si mettono d'accordo.",
+	},
+	["cls.priest.heal.w33.sum.061"] = {
+		"guarda il nemico, poi lo spazio che li separa, come chi misura un campo a passi.",
+		"calcola a occhio quanto spazio resta fino al nemico.",
+	},
+	["cls.priest.heal.w33.sum.062"] = {
+		"sbriga il gesto successivo un po' più in fretta, come chi ha del tempo da recuperare.",
+		"si rimbocca la manica e si affretta, da persona in ritardo.",
+	},
+	["cls.priest.heal.w33.timing.001"] = {
+		"batte col tacco il ritmo dello scontro e parla solo dove c'è un vuoto.",
+		"segue i colpi col mento, poi infila una parola fra l'uno e l'altro.",
+	},
+	["cls.priest.heal.w33.timing.002"] = {
+		"tiene la prossima parola pronta dietro i denti, in attesa di un motivo.",
+		"si tiene in bocca una parola, per dopo.",
+	},
+	["cls.priest.heal.w33.timing.003"] = {
+		"apre la bocca per aggiungere qualcosa, vede che funziona, e la richiude.",
+		"lascia una frase a metà cantiere e si allontana.",
+	},
+	["cls.priest.heal.w33.timing.004"] = {
+		"regge il braccio stanco con l'altro e lo tiene puntato dove serve.",
+		"cambia braccio.",
+	},
+	["cls.priest.heal.w33.timing.005"] = {
+		"fa un passo a ogni passo di chi sta davanti, come in un ballo che nessuno ha chiesto.",
+		"si muove quando si muove il paziente. Si ferma quando si ferma.",
+	},
+	["cls.priest.heal.w33.timing.006"] = {
+		"Ancora un colpo, ho pensato. E poi non l'ho aspettato.",
+		"Potevo aspettare. L'idea non mi piaceva per niente.",
+	},
+	["cls.priest.heal.w33.timing.007"] = {
+		"Due battute di ritardo, secondo i miei conti. Nessun altro contava.",
+		"Un po' tardi. Io me ne sono {g:accorto|accorta}, se non altro.",
+	},
+	["cls.priest.heal.w33.timing.008"] = {
+		"Barcollava o schivava? Prima ho curato, poi me lo sono chiesto.",
+		"Inciampo o furbizia? Da quaggiù sembrano uguali.",
+	},
+	["cls.priest.heal.w33.timing.009"] = {
+		"Come saltare dentro una corda che gira: guardi, guardi, salti.",
+		"Lascia passare il colpo. Poi la parola. È passata.",
+	},
+	["cls.priest.heal.w33.timing.010"] = {
+		"Mirare dove sarà tra un attimo. Anche le preghiere vanno date in anticipo.",
+		"Il bersaglio si muove, e la cura gli va dietro. Brava, impara.",
+	},
+	["cls.priest.heal.w33.timing.011"] = {
+		"alza un dito verso il nemico, come a un bottegaio a cui si chiede di aspettare.",
+		"fa aspettare il nemico fino alla fine della frase.",
+		"fa segno: un momento.",
+	},
+	["cls.priest.heal.w33.timing.012"] = {
+		"conta i colpi sulle nocche, e quando le nocche finiscono parla.",
+		"arriva alla quarta nocca, e parla.",
+		"conta, muovendo appena le labbra.",
+	},
+	["cls.priest.heal.w33.timing.013"] = {
+		"sussulta in anticipo per un colpo destinato a un altro.",
+		"si abbassa, anche se da questa parte non mirava nessuno.",
+	},
+	["cls.priest.heal.w33.timing.014"] = {
+		"schiocca piano le dita: eccola lì.",
+		"fa schioccare la lingua: il momento era quello buono.",
+		"ha un'aria soddisfatta, per un battito di ciglia.",
+	},
+	["cls.priest.heal.w33.timing.015"] = {
+		"dondola sulla punta dei piedi, {g:pronto|pronta} a scattare da una parte o dall'altra.",
+		"tiene le ginocchia morbide.",
+		"sta come chi aspetta che gli lancino una palla.",
+	},
+	["cls.priest.heal.w33.timing.016"] = {
+		"dice le parole con un angolo della bocca, gli occhi troppo occupati per voltarsi.",
+		"prega di traverso.",
+	},
+	["cls.priest.heal.w33.timing.017"] = {
+		"riposa una mano e lascia l'altra tesa, le dita aperte, per quel che verrà.",
+		"resta {g:girato|girata} a metà, {g:pronto|pronta} a metà.",
+	},
+	["cls.priest.heal.w33.timing.018"] = {
+		"aspetta il tempo di un conto lento prima di voltarsi.",
+		"indugia. Tre, quattro, cinque. Poi va.",
+	},
+	["cls.priest.heal.w33.timing.019"] = {
+		"Uno, due, e al tre arriva quello pesante. Quindi parlo sul due.",
+		"Picchia come un cattivo tamburino: forte, e sempre in ritardo.",
+		"Conta. Impara. Arriva prima.",
+	},
+	["cls.priest.heal.w33.timing.020"] = {
+		"La mano è partita prima che decidessi. Uno dei due è sveglio.",
+		"Era una decisione? Sembrava più prendere al volo una tazza.",
+	},
+	["cls.priest.heal.w33.timing.021"] = {
+		"Il corpo è l'ultimo a sapere le buone notizie. Dagli un momento.",
+		"Sta già guarendo e ancora non lo sa.",
+	},
+	["cls.priest.heal.w33.timing.022"] = {
+		"La paura dice adesso. La paura dice sempre adesso. Io conto fino a due.",
+		"Non si cura uno spavento. Si cura un bisogno.",
+		"Serviva, o erano i miei nervi? Serviva.",
+	},
+	["cls.priest.heal.w33.timing.023"] = {
+		"Guardo fra tre, due... ho guardato al due.",
+		"Avevo detto di aspettare un momento. Il momento sarà pur passato.",
+		"Ha preso? Ha preso. Ha preso?",
+	},
+	["cls.priest.heal.w33.timing.024"] = {
+		"Dietro ogni colpo pesante resta una porta aperta. Sono {g:passato|passata} di lì.",
+		"Ha allungato troppo il colpo. Era quello che aspettavo.",
+		"Il varco era stretto. La frase pure.",
+	},
+	["cls.priest.heal.w33.timing.025"] = {
+		"Prima di parlare ho lasciato che si calmasse. In una tazza che si muove non si versa.",
+		"Aspetta la quiete, poi mettici dentro le parole.",
+	},
+	["cls.priest.heal.w33.timing.026"] = {
+		"Era quello il momento. Non suonava nessuna campana. Non suona mai.",
+		"Per poco non lo lasciavo passare. Sembrava un momento qualsiasi.",
+		"Preso. Per la coda, ma preso.",
+	},
+	["cls.priest.heal.w33.timing.027"] = {
+		"Io miravo a sinistra e tu sei a destra! Ti ha trovato lo stesso!",
+		"Prima di saltare in giro, avvisami!",
+	},
+	["cls.priest.heal.w33.timing.028"] = {
+		"Ah! Giusto a tempo.",
+		"Qualcuno ha visto che tempismo? No? Figuriamoci.",
+	},
+	["cls.priest.heal.w33.vow.001"] = {
+		"muove le labbra un poco più del necessario: in coda alla preghiera c'è un augurio che nessuno ha chiesto.",
+		"aggiunge una parola in fondo, troppo piano perché si senta.",
+	},
+	["cls.priest.heal.w33.vow.002"] = {
+		"Se chiami, mi giro. Questo posso giurarlo.",
+		"Tu grida, io mi volto. Parola mia.",
+	},
+	["cls.priest.heal.w33.vow.003"] = {
+		"Non ho promesso niente ad alta voce. Vale lo stesso.",
+		"Un voto che nessuno ha sentito. Ormai me lo devo tenere.",
+	},
+	["cls.priest.heal.w33.vow.004"] = {
+		"A me non devi niente. Lo devi al prossimo che trovi per terra.",
+		"Passa il favore a qualcuno, e siamo pari.",
+	},
+	["cls.priest.heal.w33.vow.005"] = {
+		"La mia parte finisce qui. Al resto ci pensi tu.",
+		"Ti restituisco a te.",
+		"È di nuovo roba tua. Riprenditela.",
+	},
+	["cls.priest.heal.w33.vow.006"] = {
+		"firma l'aria con un dito, come si mette il nome sotto una promessa.",
+		"scrive nell'aria qualcosa di breve, e lo lascia lì.",
+	},
+	["cls.priest.heal.w33.vow.007"] = {
+		"gira il palmo all'insù, come chi lascia andare un uccellino, e non aggiunge altro.",
+		"apre le dita, e quel che doveva andare va.",
+	},
+	["cls.priest.heal.w33.vow.008"] = {
+		"annuisce una volta, come due contadini che chiudono un affare senza carte.",
+		"fa un solo cenno del capo, e pare che qualcosa sia stato promesso.",
+		"si punta un pollice al petto, come chi si fa garante di un debito.",
+	},
+	["cls.priest.heal.w33.vow.009"] = {
+		"Ti lascio un solo incarico: una gentilezza, presto, prima che te ne scordi.",
+		"Una gentilezza, a chi ti pare. Altro non chiedo.",
+	},
+	["cls.priest.heal.w33.vow.010"] = {
+		"indugia dopo l'ultima parola, come se aspettasse un augurio rimasto indietro.",
+		"rimane un momento più di quanto serva al lavoro, poi lascia stare.",
+	},
+	["cls.priest.heal.w33.vow.011"] = {
+		"si passa un dito sulle labbra, a sigillare quello che è stato promesso.",
+		"chiude la bocca su una promessa, e non la riapre.",
+	},
+	["cls.priest.heal.w33.vow.012"] = {
+		"Avrai anche la prossima. Hai la mia parola.",
+		"Ne arriva dell'altra, ed è per te. Giuro.",
+	},
+	["cls.priest.heal.w33.vow.013"] = {
+		"Escine con tutti i pezzi. È un ordine, e anche un augurio.",
+		"Vedi di uscirne. Insisto.",
+	},
+	["cls.priest.heal.w33.vow.014"] = {
+		"finisce la preghiera, poi le manda dietro qualcosa di più corto e più feroce, come una mano sul bavero.",
+		"borbotta una promessa sotto il frastuono e pianta bene i piedi.",
+	},
+	["cls.priest.heal.w33.vow.015"] = {
+		"Ormai ho dato la mia parola. Che leggerezza. Adesso mi tocca essere all'altezza.",
+		"Chi ha la mia parola non va giù. Regola nuova, vale da subito.",
+		"Parola data. Niente scherzi.",
+	},
+	["cls.priest.heal.w33.vow.016"] = {
+		"borbotta l'augurio dentro la propria manica, dove non può imbarazzare nessuno.",
+		"nasconde una parola gentile dentro un colpo di tosse.",
+	},
+	["cls.priest.heal.w33.vow.017"] = {
+		"apre la bocca per un commiato come si deve, e ripiega su un cenno.",
+		"fa per aggiungere qualcosa, poi lo lascia dire a un gesto.",
+	},
+	["cls.priest.heal.w33.vow.018"] = {
+		"Quando la racconterai, togli me e mettici un drago.",
+		"Nel raccontarla, fammi più imponente.",
+		"Di' che ero un mistero. Fa sempre effetto.",
+	},
+	["cls.priest.heal.w33.vow.019"] = {
+		"Ciò che era aperto si chiuda. Ciò che è chiuso tenga.",
+		"Per parola e per volontà: reggi.",
+		"Reggi, e poi continua a reggere.",
+	},
+	["cls.priest.heal.w33.vow.020"] = {
+		"Dolore, hai detto la tua. Adesso fuori.",
+		"Male, puoi andare. E chiudi la porta.",
+	},
+	["cls.priest.heal.w33.vow.021"] = {
+		"dà all'ultima parola una spinta leggera, come un traghettatore che stacca la barca dalla riva.",
+		"affida l'ultima parola alla corrente e la guarda andare.",
+	},
+	["cls.priest.heal.w33.vow.022"] = {
+		"Vai dove stavi andando. E arrivaci.",
+		"Qualunque sia la tua strada, voglio che tu ne veda la fine.",
+	},
+	["cls.priest.heal.w33.vow.023"] = {
+		"La prossima volta che mi chiami, avrò da ridire. E verrò.",
+		"Brontolerò. Ma arrivo.",
+	},
+	["cls.priest.heal.w33.vow.024"] = {
+		"Che vada tutto bene non posso prometterlo. Di farci attenzione, sì.",
+		"Un solo voto: tenere gli occhi aperti.",
+		"Prometto poche cose. Guardare è una di quelle.",
+	},
+	["cls.priest.heal.w33.vow.025"] = {
+		"dice le ultime parole adagio, come chi spiega la strada a un forestiero.",
+		"chiude su una nota bassa e la lascia lì a finire il lavoro.",
+	},
+	["cls.priest.heal.w33.vow.026"] = {
+		"Promettimi una cosa sola: scappa prima.",
+		"Ripeti con me: mi abbasserò.",
+		"Giura che ti abbassi.",
+	},
+	["cls.priest.heal.w33.vow.027"] = {
+		"traccia in aria un piccolo cerchio e lo lascia aperto da un lato.",
+		"disegna un anello con un dito, poi gli fa spazio.",
+	},
+	["cls.priest.heal.w33.vow.028"] = {
+		"Avevo giurato di non voltarmi a controllare. Mi sto voltando.",
+		"Sto controllando. Alla faccia del giuramento.",
+		"Un'occhiata. Una. Poi mi fido.",
+	},
+	["cls.priest.heal.w33.vow.029"] = {
+		"Io non ti mollo. Tu vedi di non mollare me.",
+		"Io reggo, tu reggi. D'accordo?",
+		"Reggi. Reggo anch'io.",
+	},
+	["cls.priest.heal.w33.vow.030"] = {
+		"scaglia un augurio dietro la preghiera, come un secondo sasso dopo il primo.",
+		"manda la preghiera, e subito dopo un'occhiataccia perché arrivi a destinazione.",
+	},
+	["cls.priest.heal.w33.vow.031"] = {
+		"Quando è finita, vieni a cercarmi. Voglio vederti camminare.",
+		"Dopo, vieni a farmi vedere che non manca niente. Ti aspetto.",
+		"A cose finite, da me. E sulle tue gambe.",
+	},
+	["cls.priest.heal.w33.vow.032"] = {
+		"Adesso stai sotto la mia parola. Come tetto è modesto, ma tu restaci.",
+		"Hai la mia parola sulla testa. Tetto piccolo, travi buone.",
+	},
+	["cls.priest.heal.w33.vow.033"] = {
+		"Adesso la Luce sa dove trovarti. Gliel'ho detto io.",
+		"Ho parlato di te alla Luce. Regolati.",
+	},
+	["cls.priest.heal.w33.vow.034"] = {
+		"pronuncia per ultimo il nome della Luce, come un sigillo nella ceralacca.",
+		"nomina la Luce una volta sola, e le affida il resto.",
+		"accenna alla Luce di sfuggita, come si fa con un vicino fidato.",
+	},
+	["cls.priest.heal.w33.vow.035"] = {
+		"Per arrivare a te, la Luce è passata da me. Vedi di valere la scottatura.",
+		"Uscendo, bruciava. Fanne buon uso.",
+	},
+	["cls.priest.heal.w33.vow.036"] = {
+		"Alla Luce non ho mai promesso saggezza. Solo di presentarmi.",
+		"Presentarmi e chiedere. Promesse più grandi la Luce da me non ne ha avute.",
+	},
+	["cls.priest.heal.w33.vow.037"] = {
+		"dice il nome di Elune così piano che è quasi solo un movimento delle labbra.",
+		"offre a Elune il palmo aperto, poi torna alle sue faccende.",
+	},
+	["cls.priest.heal.w33.vow.038"] = {
+		"Ti lascio in custodia a Elune. È più brava di me.",
+		"Adesso sei affare di Elune. Io ho solo fatto le presentazioni.",
+	},
+	["cls.priest.heal.w33.vow.039"] = {
+		"A Elune ho promesso dolcezza. Non mi ha mai detto che sarebbe stata comoda.",
+		"Con dolcezza, Elune. Mantengo la parola.",
+	},
+	["cls.priest.heal.w33.vow.040"] = {
+		"Elune ti vede, e ti vedo anch'io. Reggi!",
+		"Sotto gli occhi suoi e miei: resisti!",
+	},
+	["cls.priest.heal.w33.vow.041"] = {
+		"Ai loa devo un'offerta. Meglio che me ne ricordi: loro non se ne scordano.",
+		"Un'offerta per i loa. Vediamo, che cosa ho addosso?",
+	},
+	["cls.priest.heal.w33.vow.042"] = {
+		"borbotta una promessa ai loa e si tasta la cintura in cerca di qualcosa da offrire.",
+		"schiocca la lingua due volte per farsi notare dai loa, poi chiede con garbo.",
+	},
+	["cls.priest.heal.w33.vow.043"] = {
+		"Ho chiesto ai loa di guardare dalla tua parte. Su con la schiena.",
+		"Ora i loa ti osservano. Fa' qualcosa che ne valga la pena.",
+		"Sorridi. I loa stanno guardando.",
+	},
+	["cls.priest.heal.w33.vow.044"] = {
+		"Loa, vi sto promettendo parecchio. Tenete su chi curo, e l'avrete.",
+		"Non lasciate la presa, loa. Il prezzo me lo direte poi.",
+	},
+	["cls.priest.heal.w33.watch.001"] = {
+		"fa mezzo giro intorno a chi ha appena curato, per vedere il lato che restava nascosto.",
+		"va a controllare anche dall'altra parte.",
+	},
+	["cls.priest.heal.w33.watch.002"] = {
+		"chiude un occhio e controlla il risultato come un falegname che guarda se la mensola pende.",
+		"strizza gli occhi, inclina la testa, e per stavolta approva.",
+	},
+	["cls.priest.heal.w33.watch.003"] = {
+		"trova qualcosa di molto noioso da guardare mentre la cura lavora.",
+		"guarda altrove, per educazione.",
+		"volta il viso, come si fa quando qualcuno si sta vestendo.",
+	},
+	["cls.priest.heal.w33.watch.004"] = {
+		"tira su una manica, la manica scende, la tira su un'altra volta, e intanto non stacca gli occhi dal lavoro.",
+		"perde, per l'ennesima volta, contro una manica.",
+	},
+	["cls.priest.heal.w33.watch.005"] = {
+		"si sposta di tre passi a sinistra, e adesso vede tutto.",
+		"scarta di lato finché davanti non c'è più niente di grosso.",
+		"si sporge di fianco, un po' troppo, per non perdere di vista una sagoma.",
+	},
+	["cls.priest.heal.w33.watch.006"] = {
+		"si accorge di avere ancora un braccio per aria, e lo ritira come il bucato.",
+		"abbassa il braccio parecchio dopo che ha smesso di servire.",
+	},
+	["cls.priest.heal.w33.watch.007"] = {
+		"si accovaccia, per giudicare la faccenda dal basso.",
+		"mette un ginocchio a terra per vedere meglio, e si rialza con un'opinione.",
+	},
+	["cls.priest.heal.w33.watch.008"] = {
+		"segue una sola figura, a destra, a sinistra, a destra, come un gatto con una falena.",
+		"in tutto quel groviglio ha occhi per una sagoma sola.",
+	},
+	["cls.priest.heal.w33.watch.009"] = {
+		"annuisce appena, a nessuno in particolare.",
+		"fa un cenno col capo a un punto nell'aria, come se gli avesse chiesto qualcosa.",
+	},
+	["cls.priest.heal.w33.watch.010"] = {
+		"si stringe le mani dietro la schiena, dove non possono più combinare niente.",
+		"mette via le mani prima che si facciano venire altre idee.",
+	},
+	["cls.priest.heal.w33.watch.011"] = {
+		"fa per andarsene, poi torna a dare una seconda occhiata.",
+		"fa quattro passi, poi il dubbio {g:lo|la} riporta indietro.",
+	},
+	["cls.priest.heal.w33.watch.012"] = {
+		"tasta col tacco se dietro c'è spazio, senza girare la testa.",
+		"indietreggia a memoria, lo sguardo sempre avanti.",
+	},
+	["cls.priest.heal.w33.watch.013"] = {
+		"imita per un attimo la postura del paziente, per capire dove tira.",
+		"si piega come si piega il paziente, e fa una smorfia nel punto giusto.",
+	},
+	["cls.priest.heal.w33.watch.014"] = {
+		"dà la spalla al frastuono e cerca di sentire una voce sola, o un ringhio, o uno scricchiolio.",
+		"fruga nel rumore in cerca dell'unico suono che conta.",
+	},
+	["cls.priest.heal.w33.watch.015"] = {
+		"lascia due dita sollevate, come per tenere il segno in un libro.",
+		"resta col dito per aria finché la cosa non ha preso.",
+	},
+	["cls.priest.heal.w33.watch.016"] = {
+		"incrocia le braccia, scopre che così non si lavora, e le scioglie.",
+		"prova a stare in piedi come chi non è in pensiero.",
+	},
+	["cls.priest.heal.w33.watch.017"] = {
+		"si alza in punta di piedi, poi dice qualcosa di breve sulla gente alta.",
+		"allunga il collo per vedere oltre la confusione.",
+	},
+	["cls.priest.heal.w33.watch.018"] = {
+		"fissa senza battere le palpebre: ai morti viene facile, al paziente un po' meno.",
+		"si dimentica di sbattere le palpebre. Nessuno lo fa notare.",
+	},
+	["cls.priest.heal.w33.watch.019"] = {
+		"arretra di tre passi, come davanti a un quadro, per vedere l'insieme.",
+		"riguarda tutto da più lontano.",
+	},
+	["cls.priest.heal.w33.watch.020"] = {
+		"si spolvera i palmi come un fornaio che ha finito con la farina.",
+		"si strofina i palmi, e la pratica è chiusa.",
+	},
+	["cls.priest.heal.w33.watch.021"] = {
+		"tende l'orecchio, come un mugnaio che sente la ruota girare a dovere.",
+		"ascolta se qualcosa cigola. Niente che valga la pena di dire.",
+	},
+	["cls.priest.heal.w33.watch.022"] = {
+		"Guarda come si regge. Il resto sono chiacchiere.",
+		"Chi sta male pende. Io cerco da che parte.",
+		"Chi ha dolore si tiene un lato per sé. Basta trovare quale.",
+	},
+	["cls.priest.heal.w33.watch.023"] = {
+		"Mi preoccupa di più chi non fa rumore.",
+		"Con i lamenti so lavorare. È il silenzio che devo andare a controllare.",
+	},
+	["cls.priest.heal.w33.watch.024"] = {
+		"Se riesco a guardare altrove, tiene. Proviamo. Guardo altrove.",
+		"La prova è semplice: ho ancora voglia di fissare?",
+	},
+	["cls.priest.heal.w33.watch.025"] = {
+		"Di scontri così conosco soprattutto le schiene.",
+		"Schiene. Saprei riconoscere chiunque dalla schiena.",
+		"Un giorno mi piacerebbe vedere una battaglia dal davanti. Anzi no, per carità.",
+	},
+	["cls.priest.heal.w33.watch.026"] = {
+		"Abbastanza vicino per arrivarci, abbastanza lontano per annoiare. Il mio posto è questo.",
+		"Che mi creda pure parte del paesaggio.",
+	},
+	["cls.priest.heal.w33.watch.027"] = {
+		"Lascia perdere il male. Cosa fa adesso? Da lì si capisce.",
+		"La prima mossa, dopo, dice più di qualunque risposta.",
+	},
+	["cls.priest.heal.w33.watch.028"] = {
+		"Ho sbattuto le palpebre. Può essere successo di tutto. Cos'è successo?",
+		"Sbattere le palpebre: la parte più rischiosa del mestiere.",
+	},
+	["cls.priest.heal.w33.watch.029"] = {
+		"Il dolore ha fretta. Se qualcuno si muove troppo svelto senza motivo, vado a vedere.",
+		"Troppa energia. Chi sta bene non ne sfoggia tanta.",
+	},
+	["cls.priest.heal.w33.watch.030"] = {
+		"I grossi barcollano tardi, i piccoli presto. Io tengo d'occhio tutti.",
+		"Grande o piccolo, prima di cadere ognuno s'inclina. È quello che cerco.",
+	},
+	["cls.priest.heal.w33.watch.031"] = {
+		"Polvere, rumore, gomiti, e lì in mezzo, chissà dove, il mio paziente.",
+		"Laggiù. No, quello è il nemico. Più a destra.",
+	},
+	["cls.priest.heal.w33.watch.032"] = {
+		"Smetti di fissare. Sta funzionando. Fissati i pollici, piuttosto.",
+		"Basta guardare, o penseranno che ci sia qualcosa di grave.",
+	},
+	["cls.priest.heal.w33.watch.033"] = {
+		"Si è fatto silenzio. Buono o cattivo? Buono, direi. Buono.",
+		"È il silenzio giusto. Quell'altro lo riconosco.",
+	},
+	["cls.priest.heal.w33.watch.034"] = {
+		"Com'era la sua postura, prima? È lì che devo tornare.",
+		"Ricorda l'insieme, com'era prima. Poi confronta.",
+	},
+	["cls.priest.heal.w33.watch.035"] = {
+		"Dopo tutti questi anni, guardo ancora due volte.",
+		"Anni passati a guardare, e il mio attrezzo migliore resta la seconda occhiata.",
+	},
+	["cls.priest.heal.w33.watch.036"] = {
+		"Stavo trattenendo il respiro. Me ne accorgo sempre dopo.",
+		"Puoi respirare, adesso. Funziona.",
+	},
+	["cls.priest.heal.w33.watch.037"] = {
+		"Cammina un po'. Fammi vedere.",
+		"Fai due passi. No, come li fai di solito.",
+		"Su, fin lì e ritorno. È per la mia tranquillità.",
+	},
+	["cls.priest.heal.w33.watch.038"] = {
+		"Tieniti allo scoperto! Mi serve la visuale libera!",
+		"Esci di lì! Sto curando a indovinare!",
+	},
+	["cls.priest.heal.w33.watch.039"] = {
+		"Fai come se non ci fossi. Sto solo fissando.",
+		"Non farci caso. Guardo così anche le porte.",
+	},
+	["cls.priest.heal.w33.watch.040"] = {
+		"Non dirmi che stai bene. Se stai bene, te lo dico io.",
+		"Bene, dici. Ridillo su una gamba sola.",
+	},
+	["cls.priest.heal.w33.watch.041"] = {
+		"si gratta il naso senza distogliere lo sguardo neanche un istante.",
+		"ha un prurito, è evidente, e non ha tempo di occuparsene.",
+	},
+	["cls.priest.heal.w33.watch.042"] = {
+		"guarda il proprio palmo, poi il paziente, poi il palmo, come chi ricontrolla un indirizzo.",
+		"si esamina il palmo, casomai ne fosse avanzata un po'.",
+	},
+	["cls.priest.heal.w33.watch.043"] = {
+		"squadra il paziente da cima a fondo, poi da fondo a cima, casomai il risultato cambiasse.",
+		"controlla tutto due volte, all'andata e al ritorno.",
+	},
+	["cls.priest.heal.w33.watch.044"] = {
+		"ferma il palmo a un dito di distanza. Non a tutti piace farsi toccare.",
+		"si avvicina, e non tocca.",
+		"porge prima il dorso della mano, come si fa con i cani altrui e con gli orgogliosi.",
+	},
+	["cls.priest.heal.w33.watch.045"] = {
+		"si sposta con lo scontro, sempre alla stessa distanza, come una barca che gira intorno all'ormeggio.",
+		"cede un passo, lo riprende, e la distanza non cambia mai.",
+	},
+	["cls.priest.heal.w33.watch.046"] = {
+		"si strofina gli occhi con le nocche e torna subito a guardare.",
+		"strizza forte gli occhi, poi li riapre sulla stessa scena.",
+		"chiude gli occhi. Ne riapre uno.",
+	},
+	["cls.priest.heal.w33.watch.047"] = {
+		"liscia l'aria col palmo in giù, come si calma un cavallo nervoso.",
+		"abbassa piano la mano, due volte: con calma, con calma.",
+	},
+	["cls.priest.heal.w33.watch.048"] = {
+		"si tira un orecchio e ci pensa su.",
+		"valuta il risultato col mento nel pugno, come una mossa a scacchi.",
+		"fa un mugolio dubbioso, poi uno più convinto.",
+	},
+	["cls.priest.heal.w33.watch.049"] = {
+		"guarda il nemico, poi il paziente, e al paziente tocca lo sguardo più lungo.",
+		"al nemico concede un'occhiata, e nemmeno intera.",
+	},
+	["cls.priest.heal.w33.watch.050"] = {
+		"lo fa senza guardare, poi guarda, per buona educazione.",
+		"si volta appena, vede che funziona, e ha l'aria di non aver mai pensato altro.",
+	},
+	["cls.priest.heal.w33.watch.051"] = {
+		"piega la testa da un lato, poi dall'altro, come una gallina davanti a un indovinello.",
+		"si avvicina. Si allontana. Annuisce.",
+	},
+	["cls.priest.heal.w33.watch.052"] = {
+		"L'ultima fila non la guarda nessuno. Vorrei che restasse così.",
+		"Per ora mi ignora. Sarà che ho una sagoma che si dimentica in fretta.",
+		"Quaggiù non c'è niente da vedere.",
+	},
+	["cls.priest.heal.w33.watch.053"] = {
+		"Se fissi qualcuno, si raddrizza. Per questo guardo di sbieco.",
+		"La postura sincera è quella che prendono quando mi guardo gli stivali.",
+		"Di sbieco. Guardare sempre di sbieco.",
+	},
+	["cls.priest.heal.w33.watch.054"] = {
+		"Com'era il nemico? Non saprei. Avevo gli occhi sul suo bersaglio.",
+		"Era grosso? Era verde? Io ho visto solo dove mirava.",
+	},
+	["cls.priest.heal.w33.watch.055"] = {
+		"Da troppo vicino vedo solo il male. Un passo indietro, e vedo chi lo porta.",
+		"Un passo indietro. L'insieme. Sì, può andare.",
+	},
+	["cls.priest.heal.w33.watch.056"] = {
+		"C'è chi si scrolla, chi resta immobile, chi finge che non sia successo niente. Tengo d'occhio chi finge.",
+		"Mai nessuno che dica ahi e basta. Devo arrivarci io.",
+	},
+	["cls.priest.heal.w33.watch.057"] = {
+		"Cosa darei per un paio d'occhi sulla nuca. E uno per gomito.",
+		"Due occhi. Chi ha deciso che bastavano non è mai stato in fondo a uno scontro.",
+		"Troppo da guardare. Guarda quello.",
+	},
+	["cls.priest.heal.w33.watch.058"] = {
+		"Ho visto pali di staccionata più sciolti. Passerà.",
+		"Per adesso sembra un cartello piantato a un bivio. Almeno punta in alto.",
+	},
+	["cls.priest.heal.w33.watch.059"] = {
+		"Finché il rumore è regolare va tutto bene. Alzo gli occhi quando perde un colpo.",
+		"Se il fracasso va a tempo, per me può continuare. È andato fuori tempo.",
+		"Il ritmo zoppicava. L'ho sentito.",
+	},
+	["cls.priest.heal.w33.watch.060"] = {
+		"Qualcosa è cambiato. Non saprei dire cosa, ma in meglio.",
+		"Un po' meno storta, la figura? Direi di sì. Un po'.",
+	},
+	["cls.priest.heal.w33.watch.061"] = {
+		"Il mio cuore batte al ritmo dei guai di qualcun altro.",
+		"Un colpo laggiù, un tonfo qui dentro. Bella organizzazione.",
+	},
+	["cls.priest.heal.w33.watch.062"] = {
+		"I nomi mi scappano. La postura di ognuno, quella me la tengo.",
+		"Riconoscerei quella sagoma in mezzo a un mercato, e il nome non saprei dirlo.",
+	},
+	["cls.priest.heal.w33.watch.063"] = {
+		"Guardo da così tanto che non so più cosa cercavo. Buon segno.",
+		"Ho smesso di aggrottare la fronte. Allora funziona.",
+		"Le mie sopracciglia non protestano. Sospetto.",
+	},
+	["cls.priest.heal.w33.watch.064"] = {
+		"Girati. Adesso dall'altra parte. Può andare.",
+		"E il lato nascosto? Fuori anche quello. Grazie.",
+		"Vediamo anche da dietro.",
+	},
+	["cls.priest.heal.w33.watch.065"] = {
+		"Ho gli occhi su di te! Tutti e due!",
+		"Continua! Non ti ho perso di vista un attimo!",
+	},
+	["cls.priest.heal.w33.watch.066"] = {
+		"Che nessuno mi urti il gomito.",
+		"Un po' di spazio, per favore. I gomiti vogliono spazio.",
+	},
+	["cls.priest.heal.w33.watch.067"] = {
+		"Via da lì davanti! Devo vedere!",
+		"Chi ho davanti si abbassi!",
+	},
+	["cls.priest.heal.w33.watch.068"] = {
+		"Ti muovi meglio quando credi che non guardi.",
+		"Mi volto un attimo e hai già un'altra cera. Interessante.",
+		"Guarda che ho visto. Rifallo come si deve.",
+	},
+	["cls.priest.heal.w33.watch.069"] = {
+		"Mettiti come stavi prima. No, prima di prima.",
+		"Più su. Più piano. Ecco, così. Questa tienila.",
+	},
+	["cls.priest.heal.w33.watch.070"] = {
+		"Quante dita sono? Il numero non importa, controllo che tu guardi.",
+		"Segui il dito. Con gli occhi, non con tutta la testa.",
+		"Guarda a sinistra. L'altra sinistra.",
+	},
+	["cls.priest.heal.w33.watch.071"] = {
+		"Se ti servo, fai rumore! Uno qualsiasi!",
+		"Urla, ringhia, scricchiola! Io capisco!",
+	},
+	["cls.priest.heal.w33.watch.072"] = {
+		"Adesso mi volto. Non farmene pentire.",
+		"Guardo un momento da un'altra parte. Mi raccomando.",
+	},
+	["cls.priest.heal.w33.weight.001"] = {
+		"Nessuno me l'ha ordinato. Ho controllato.",
+		"Né un ordine né un debito. Strano, quanto spesso capiti.",
+	},
+	["cls.priest.heal.w33.weight.002"] = {
+		"Una parte di me voleva farsi vedere. Piccola, e si guardava intorno.",
+		"Era bontà, o mi serviva un pubblico?",
+	},
+	["cls.priest.heal.w33.weight.003"] = {
+		"Invidio i bottai.",
+		"Il bottaio finisce una botte, e la botte resta finita. Pensa che vita.",
+		"Una botte non torna dopo un po' con un buco nuovo e una scusa.",
+	},
+	["cls.priest.heal.w33.weight.004"] = {
+		"Dovevo fare il pane, nella vita.",
+		"Il fornaio assaggia e sa com'è venuto. Io tiro a indovinare.",
+	},
+	["cls.priest.heal.w33.weight.005"] = {
+		"L'avrei fatto per chiunque? Vorrei rispondere di sì più in fretta.",
+		"E se fosse una canaglia? Allora una canaglia sta meglio.",
+		"Un farabutto? Può darsi. Aiutato lo stesso.",
+	},
+	["cls.priest.heal.w33.weight.006"] = {
+		"Potrei informarmi, prima di aiutare la gente. Non finirei più.",
+		"Niente domande sulla condotta. Poi toccherebbe rispondere anche a me.",
+	},
+	["cls.priest.heal.w33.weight.007"] = {
+		"Questa volta me la scorderò presto. Mi dà fastidio.",
+		"La faccia è la prima cosa che perdo. Mi resta una sciocchezza: un bottone, un'andatura.",
+	},
+	["cls.priest.heal.w33.weight.008"] = {
+		"E se non servisse a nessuno, io chi sarei?",
+		"Una settimana senza feriti e mi metterei a ispezionare i gomiti alla gente.",
+	},
+	["cls.priest.heal.w33.weight.009"] = {
+		"Qualcosa l'ho pagato. Preferisco non sapere cosa.",
+		"Mi manca qualcosa e non so dire cosa. Un nome, forse. Un motivetto.",
+		"Con che cosa ho pagato, di preciso?",
+	},
+	["cls.priest.heal.w33.weight.010"] = {
+		"Braccia come corda bagnata.",
+		"Dopo, ogni volta, mi pare di avere addosso le braccia di uno più grosso.",
+		"Chi mi ha riempito le maniche di sabbia?",
+	},
+	["cls.priest.heal.w33.weight.011"] = {
+		"Più avanti qualcuno avrà di meno per colpa di questo. Lo so. Lo so.",
+		"Quel che è andato qui non andrà al prossimo. Speriamo che il prossimo abbia fortuna.",
+		"Chi resterà senza, per questo?",
+	},
+	["cls.priest.heal.w33.weight.012"] = {
+		"Se lo merita? Dovrei assumere un giudice.",
+		"Se spettasse solo a chi lo merita, avrei una vita tranquillissima.",
+		"Meritarlo? Non è detto che lo meriti io.",
+	},
+	["cls.priest.heal.w33.weight.013"] = {
+		"Non sono {g:obbligato|obbligata} a farmi piacere tutti quelli che aiuto. Che sollievo.",
+		"Si può curare uno e trovarlo insopportabile. Anche nello stesso momento.",
+	},
+	["cls.priest.heal.w33.weight.014"] = {
+		"Il traghettatore si fa pagare prima che scendano. Gente sveglia.",
+		"Una riva, l'altra riva, una moneta, arrivederci. Quello sì che è un mestiere.",
+		"Prima il prezzo, poi il fiume. Saggio.",
+	},
+	["cls.priest.heal.w33.weight.015"] = {
+		"Il pastore chiude il recinto e ha finito. Il mio recinto dov'è?",
+		"Come pastore sarei un disastro: starei in pena per tutte le greggi della valle.",
+	},
+	["cls.priest.heal.w33.weight.016"] = {
+		"Se do tutto qui, al prossimo che grida cosa rispondo?",
+		"Quante cure ho ancora in serbo? Non guardare giù.",
+	},
+	["cls.priest.heal.w33.weight.017"] = {
+		"Doveva essere il mestiere tranquillo. Chi l'ha detto?",
+		"Ogni colpo che prende qualcun altro, un attimo dopo bussa da me.",
+	},
+	["cls.priest.heal.w33.weight.018"] = {
+		"Rompere sembra tanto più svelto.",
+		"Chi lavora d'ascia sa quando ha finito.",
+		"A un'ascia nessuno chiede pazienza.",
+	},
+	["cls.priest.heal.w33.weight.019"] = {
+		"La gente si volta e trova me. Un preavviso l'avrei gradito.",
+		"Da quando è a me che si rivolgono?",
+		"Mi pesa? Ogni tanto. Mi peserebbe di più se smettessero.",
+	},
+	["cls.priest.heal.w33.weight.020"] = {
+		"Un pensierino acido, proprio in mezzo alla buona azione.",
+		"Un po' mi ha dato fastidio. Ecco, l'ho ammesso.",
+		"Generosità sì. Buona grazia, meno.",
+	},
+	["cls.priest.heal.w33.weight.021"] = {
+		"Ho esitato. Che resti tra me e me.",
+		"Per un attimo non volevo. Nessuno l'ha visto. Io sì.",
+		"Il mio sì è arrivato in ritardo.",
+	},
+	["cls.priest.heal.w33.weight.022"] = {
+		"Anni così, e non saprei dirne dieci per nome. Dieci!",
+		"Dopo tanti anni a dare, un solco da qualche parte dovrebbe pur esserci.",
+	},
+	["cls.priest.heal.w33.weight.023"] = {
+		"Dopo tanti anni ricordo quelli che protestavano.",
+		"Cosa rimane, dopo anni e anni? Le voci. Mai quello che dicevano.",
+	},
+	["cls.priest.heal.w33.weight.024"] = {
+		"Dormire, mangiare, poi i guai altrui. Sbaglio sempre l'ordine.",
+		"Mollerei tutto per una bella dormita. Poi tornerei.",
+	},
+	["cls.priest.heal.w33.weight.025"] = {
+		"Ho il cuore in gola, e sono {g:rimasto|rimasta} qui a chiedere, nient'altro.",
+		"Chi l'avrebbe detto, che a chiedere venisse il fiatone?",
+	},
+	["cls.priest.heal.w33.weight.026"] = {
+		"Uscendo mi ha scottato. Chiamiamolo pedaggio.",
+		"A qualcuno il beneficio, a me la bruciatura. Divisione onesta.",
+	},
+	["cls.priest.heal.w33.weight.027"] = {
+		"Ho le tasche piene di pensieri altrui.",
+		"Quanti guai non miei stanno in una testa sola? Lo sto scoprendo.",
+		"Di chi è questo pensiero? Mio no.",
+	},
+	["cls.priest.heal.w33.weight.028"] = {
+		"allarga un poco i piedi, come chi ha appena consegnato una cassa.",
+		"ha un altro modo di stare in piedi, adesso, da facchino senza carico.",
+	},
+	["cls.priest.heal.w33.weight.029"] = {
+		"scrolla le braccia, come dopo aver portato due secchi.",
+		"lascia penzolare le braccia e concede loro un po' di tempo.",
+	},
+	["cls.priest.heal.w33.weight.030"] = {
+		"si preme il pollice tra le sopracciglia e ce lo lascia.",
+		"si massaggia la fronte con due dita, piano, senza dare spiegazioni.",
+	},
+	["cls.priest.heal.w33.weight.031"] = {
+		"vacilla di mezzo passo, si riprende e resta al lavoro.",
+		"raddrizza le spalle, come chi si rimette in collo tutto il carico.",
+	},
+	["cls.priest.heal.w33.weight.032"] = {
+		"apre bocca per dire quanto è costato, e la richiude.",
+		"accenna una frase, la soppesa e se la tiene.",
+	},
+	["cls.priest.heal.w33.weight.033"] = {
+		"ha l'aria di chi ha pagato e non ricorda più che cosa.",
+		"aggrotta appena la fronte, come chi è in viaggio e sente di aver scordato qualcosa a casa.",
+	},
+	["cls.priest.heal.w33.weight.034"] = {
+		"si tasta le maniche, soprappensiero, come se mancasse qualcosa.",
+		"controlla la cintura, poi una manica, in cerca di ciò che adesso pesa meno.",
+	},
+	["cls.priest.heal.w33.weight.035"] = {
+		"si appoggia alla prima cosa che trova, come per caso.",
+		"trova a cosa appoggiarsi e finge di averlo scelto per il panorama.",
+	},
+	["cls.priest.heal.w33.weight.036"] = {
+		"manda fuori un lungo respiro, e un pezzo di giornata va con lui.",
+		"soffia tra i denti, come chi cala a terra un baule.",
+	},
+	["cls.priest.heal.w33.weight.037"] = {
+		"sbatte le palpebre come chi è stato svegliato presto.",
+		"si asciuga il sudore dal labbro e fa finta di niente.",
+	},
+	["cls.priest.heal.w33.weight.038"] = {
+		"nasconde una mano malferma nella manica opposta.",
+		"si guarda tremare le dita, con un certo interesse, finché non la smettono.",
+	},
+	["cls.priest.heal.w33.weight.039"] = {
+		"ritira le dita come da una stufa, e non dice niente.",
+		"fa una smorfia nel dare, e nasconde alla vista la mano scottata.",
+	},
+	["cls.priest.heal.w33.weight.040"] = {
+		"Non chiedermi perché. Dovrei inventarmi qualcosa di nobile.",
+		"Perché tu? Eri lì, e stavi male.",
+	},
+	["cls.priest.heal.w33.weight.041"] = {
+		"Non dirmi come ti chiami. Poi starei in pena.",
+		"Il tuo nome? No, aspetta. Meglio che non lo sappia.",
+	},
+	["cls.priest.heal.w33.weight.042"] = {
+		"La pesca. Potevo darmi alla pesca.",
+		"C'è gente che di mestiere sta seduta davanti a uno stagno. Seduta!",
+	},
+	["cls.priest.heal.w33.weight.043"] = {
+		"Dietro a un tessitore nessuno è mai corso gridando aiuto.",
+		"La prossima volta, un mestiere con una porta da chiudere.",
+	},
+	["cls.priest.heal.w33.weight.044"] = {
+		"Tu lo faresti per me? Pensaci. Con calma.",
+		"Al posto mio faresti lo stesso. Non rispondere troppo in fretta.",
+	},
+	["cls.priest.heal.w33.weight.045"] = {
+		"Sto bene. È solo che sembra costoso.",
+		"Non badate alla mia faccia. Dopo fa sempre così.",
+	},
+	["cls.priest.heal.w33.weight.046"] = {
+		"Posso rifarlo qualche altra volta. Non chiedete quante.",
+		"Ce n'è ancora, da dove viene questa. Un po'.",
+	},
+	["cls.priest.heal.w33.weight.047"] = {
+		"Ho due braccia. Regolatevi.",
+		"Due di me non ci sono. Così, per dire.",
+	},
+	["cls.priest.heal.w33.weight.048"] = {
+		"Se poi salta fuori che sei una canaglia, mi arrabbio.",
+		"Non farmene pentire. Non mi riesce bene.",
+	},
+	["cls.priest.heal.w33.weight.049"] = {
+		"Questa era l'ultima. Anche quella prima.",
+		"Avevo detto che mi riposavo. Ne dico tante.",
+	},
+	["cls.priest.heal.w33.weight.050"] = {
+		"A te non pesa. A me sì. L'accordo è questo.",
+		"Non senti niente? Dalla mia parte pesava di più.",
+	},
+	["cls.priest.heal.w33.weight.051"] = {
+		"Se ti pesa, portami la borsa per un tratto.",
+		"Vuoi che siamo pari? Per un po' parla tu al posto mio.",
+	},
+	["cls.priest.heal.w33.weight.052"] = {
+		"Dormirei una settimana. Due, se nessuno urla.",
+		"Datemi una sedia e dormo prima che scricchioli.",
+	},
+	["cls.priest.heal.w33.weight.053"] = {
+		"Uno pensa che con gli anni costi meno. Macché.",
+		"Dopo tanti anni non so ancora tirare dritto. E ci ho provato, eh.",
+	},
+	["cls.priest.heal.w33.weight.054"] = {
+		"Tu hai un aspetto migliore. Io ho questo.",
+		"A te è toccata la parte buona. Goditela.",
+	},
+	["cls.priest.heal.w33.weight.055"] = {
+		"Ne valeva la pena? Non rispondere. Ormai è fatta.",
+		"Se ho aiutato la persona sbagliata, dimmelo adesso. Sottovoce.",
+	},
+	["cls.priest.heal.w33.wish.001"] = {
+		"Ti auguro un bel pezzo di strada senza niente da raccontare.",
+		"Noia. Ecco cosa ti auguro: noia.",
+	},
+	["cls.priest.heal.w33.wish.002"] = {
+		"Che il male si dimentichi più in fretta di quanto è arrivato.",
+		"Con un po' di fortuna, di tutto questo non resterà nemmeno il ricordo.",
+	},
+	["cls.priest.heal.w33.wish.003"] = {
+		"La prossima volta che cadi, che sia sul morbido.",
+		"Paglia. Se proprio devi cadere, cerca la paglia.",
+	},
+	["cls.priest.heal.w33.wish.004"] = {
+		"Piccole fortune, ma spesso. A chiunque augurerei quelle, più che una grande una volta sola.",
+		"Un sentiero asciutto, la cena presto, un nemico lento. Gli auguri devono essere pratici.",
+		"Fortuna piccola, ma tanta.",
+	},
+	["cls.priest.heal.w33.wish.005"] = {
+		"Campa più di me, se non ti spiace.",
+		"Fammi un favore: dura più di chiunque. Più di me, soprattutto.",
+	},
+	["cls.priest.heal.w33.wish.006"] = {
+		"Vorrei che finisse in una sciocchezza allegra. Un ballo, per dire. Alle cose serie va già troppa salute.",
+		"Che serva a qualcosa di bello, almeno.",
+	},
+	["cls.priest.heal.w33.wish.007"] = {
+		"Che i guai si scordino come ti chiami.",
+		"Se la sfortuna bussa, speriamo che sbagli porta.",
+		"Guai, al bivio prendete di là.",
+	},
+	["cls.priest.heal.w33.wish.008"] = {
+		"La cosa migliore che posso sperare per chi curo: non rivedersi mai per lo stesso motivo.",
+		"D'ora in poi, che io non serva più a niente.",
+	},
+	["cls.priest.heal.w33.wish.009"] = {
+		"Se gli auguri pesassero, per questo ci vorrebbe un mulo.",
+		"Ci ho infilato dentro troppa speranza. A momenti le parole scoppiavano.",
+		"Troppa speranza per così poche parole.",
+	},
+	["cls.priest.heal.w33.wish.010"] = {
+		"Fatti prendere di rado.",
+		"Svelta la gamba, buona la sorte, e quando arriva il colpo tu sii altrove.",
+		"Fortuna a te, e calcagna veloci.",
+	},
+	["cls.priest.heal.w33.wish.011"] = {
+		"Anni passati a fare auguri alla gente. Qualcuno sarà pure arrivato.",
+		"A quanti ho augurato ogni bene, in tutti questi anni? Mi servirebbe una testa più grande.",
+	},
+	["cls.priest.heal.w33.wish.012"] = {
+		"Che cosa si augura a chi la cura l'ha già avuta? Un po' di giudizio, forse.",
+		"La cura è data. Il buon senso, quello lo auguro.",
+	},
+	["cls.priest.heal.w33.wish.013"] = {
+		"Tienilo pure. Indietro non lo voglio.",
+		"Te l'ho dato, non prestato. Consumalo tutto.",
+	},
+	["cls.priest.heal.w33.wish.014"] = {
+		"Non posso andare dietro a tutti quelli che curo. Al posto mio ci mando un augurio.",
+		"L'augurio va fin là. Io non posso.",
+		"Chissà come va a finire, quando io non guardo più.",
+	},
+	["cls.priest.heal.w33.wish.015"] = {
+		"Che la strada sia gentile. E se proprio non le riesce, che sia corta.",
+		"Strada buona, o almeno breve.",
+	},
+	["cls.priest.heal.w33.wish.016"] = {
+		"Che tenga finché dura il chiasso. Dopo chiederò di più.",
+		"Fino al silenzio. Che regga fino al silenzio.",
+	},
+	["cls.priest.heal.w33.wish.017"] = {
+		"Per favore. Sono due parole piccole, e ci sto appoggiando tutto il mio peso.",
+		"Fa' che basti. Per favore.",
+	},
+	["cls.priest.heal.w33.wish.018"] = {
+		"Una benedizione senza nome sopra. Viaggia più leggera.",
+		"Su quella benedizione non ho messo il nome di nessuno. Pare che la strada l'abbia trovata.",
+		"A chi la riceve: buona salute.",
+	},
+	["cls.priest.heal.w33.wish.019"] = {
+		"Stammi bene, fa' chiasso, da' noia a qualcuno.",
+		"Continua a fare danni per un bel pezzo.",
+		"Dura un secolo, e renditi insopportabile.",
+	},
+	["cls.priest.heal.w33.wish.020"] = {
+		"C'è chi crede che un augurio detto forte vada a male. Bocca chiusa, allora.",
+		"Gli auguri si conservano meglio col coperchio. I cuochi lo dicono dei sughi, ma vale.",
+	},
+	["cls.priest.heal.w33.wish.021"] = {
+		"Denti piccoli, unghie corte, vista scarsa: così auguro che sia il prossimo guaio.",
+		"Qualunque cosa venga dopo, che abbia i denti piccoli.",
+	},
+	["cls.priest.heal.w33.wish.022"] = {
+		"Mira storta a chiunque ti voglia male.",
+		"Ti tirino pure quello che vogliono, basta che sbaglino.",
+		"Frecce storte ai tuoi nemici.",
+	},
+	["cls.priest.heal.w33.wish.023"] = {
+		"Era una preghiera o un augurio? Lo steccato tra i due non l'ho mai trovato.",
+		"Preghiera, augurio, speranza testarda. Per tutte e tre ho una voce sola.",
+		"Mezza preghiera, mezzo augurio. Che tengano tutte e due le metà.",
+	},
+	["cls.priest.heal.w33.wish.024"] = {
+		"china il capo di un dito, e a quanto pare la benedizione è quella.",
+		"accenna il più piccolo degli inchini: la benedizione è servita.",
+	},
+	["cls.priest.heal.w33.wish.025"] = {
+		"Chiesto in cambio: niente. Sperato di nascosto: parecchio.",
+		"In cambio non chiedo nulla. Però spero, e senza ritegno.",
+	},
+	["cls.priest.heal.w33.wish.026"] = {
+		"augura buona fortuna col tono di chi chiede il sale.",
+		"fa un augurio alla svelta, senza cerimonie.",
+	},
+	["cls.priest.heal.w33.wish.027"] = {
+		"sillaba tre parole senza voce e ci chiude sopra il pugno.",
+		"conta tre auguri in silenzio, e sul terzo pare ripensarci.",
+	},
+	["cls.priest.heal.w33.wish.028"] = {
+		"Se ne verrà del bene, io non lo saprò. Che venga lo stesso.",
+		"Magari da qui nascerà qualcosa di buono, lontano dai miei occhi. Mi piace pensarlo.",
+	},
+	["cls.priest.heal.w33.wish.029"] = {
+		"La prossima mano tesa, che sia amica.",
+		"Dopo questo, spero un po' di dolcezza da qualcun altro. Non posso mica fornirla solo io.",
+	},
+	["cls.priest.heal.w33.wish.030"] = {
+		"Dopo, un sonno profondo e senza sogni. Lo augurerei a chiunque, e un po' anche a me.",
+		"Dormire. Ma dormire davvero. Ecco il mio augurio.",
+	},
+	["cls.priest.heal.w33.wish.031"] = {
+		"Cibo caldo e qualcuno con la pazienza di ascoltarti. Ti auguro tutti e due.",
+		"Una buona zuppa e un buon orecchio. La mia benedizione è questa.",
+		"Mangia, lamentati, e che qualcuno ti ascolti.",
+	},
+	["cls.priest.heal.w33.wish.032"] = {
+		"si batte due volte le nocche sulla testa, in mancanza di legno.",
+		"incrocia due dita dietro la schiena e fa finta di niente.",
+	},
+	["cls.priest.heal.w33.wish.033"] = {
+		"Un augurio a chi si fa male e non finirà mai in una canzone.",
+		"Gli eroi hanno i loro brindisi. Vorrei che se ne alzasse uno per tutti gli ammaccati.",
+	},
+	["cls.priest.heal.w33.wish.034"] = {
+		"Che duri più dei miei dubbi.",
+		"Basta che sopravviva ai miei dubbi. E non è poco.",
+	},
+	["cls.priest.heal.w33.wish.035"] = {
+		"Prima prude, poi passa. Ti auguro che il poi arrivi presto.",
+		"Prima il prurito, poi niente. Poi nemmeno il ricordo.",
+	},
+	["cls.priest.heal.w33.wish.036"] = {
+		"Chiedo che duri. Quanto? Non ho mai la faccia tosta di dirlo.",
+		"Quanto tempo dovrei chiedere? Tanto. Tanto e basta.",
+	},
+	["cls.priest.heal.w33.wish.037"] = {
+		"Che il peggio sia stato questo.",
+		"Se c'è di peggio in serbo per te, spero che si perda per strada.",
+	},
+	["cls.priest.heal.w33.wish.038"] = {
+		"Il mio vero augurio? Restare senza lavoro.",
+		"Che bello sarebbe: nessuno si fa male, niente da curare, e io che imparo a fare il pane.",
+	},
+	["cls.priest.heal.w33.wish.039"] = {
+		"Tutto il brutto, più tardi. Molto più tardi. Ecco cosa spero per te.",
+		"Dopo. Che il resto venga dopo.",
+	},
+	["cls.priest.heal.w33.wish.040"] = {
+		"dà forma a un augurio senza suono, poi inclina il capo come se potesse rispondere.",
+		"sussurra un breve addio: al dolore, non a chi lo portava.",
+	},
+	["cls.priest.heal.w33.wish.041"] = {
+		"Spero che insieme sia partita anche un po' della mia testardaggine. Ne ho da vendere.",
+		"Che ci vada dietro anche la mia cocciutaggine. Tutta.",
+	},
+	["cls.priest.heal.w33.wish.042"] = {
+		"Desidero cose piccole. Quelle, ogni tanto, vengono concesse.",
+		"Chiedere poco, e chiedere spesso. Chiunque ascolti, prima o poi si stanca.",
+	},
+	["cls.priest.heal.w33.wish.043"] = {
+		"Che io arrivi in tempo per tutto quello che ho promesso.",
+		"In tempo. Fa' che io arrivi in tempo.",
+	},
+	["cls.priest.heal.w33.wish.044"] = {
+		"pronuncia due volte le parole di chiusura: una per la ferita, una per la strada.",
+		"ripete l'ultima parola, casomai non si fosse sentita.",
+	},
+	["cls.priest.heal.w33.wish.045"] = {
+		"Luce, pensaci tu quando io guardo altrove.",
+		"Luce, tieni un occhio aperto da quella parte. Io ne ho solo due.",
+	},
+	["cls.priest.heal.w33.wish.046"] = {
+		"Che la Luce ti vada avanti e tolga i sassi.",
+		"Luce sulla tua strada, e pochi sassi.",
+	},
+	["cls.priest.heal.w33.wish.047"] = {
+		"Chiedo alla Luce di essere più gentile lì che con me. A volte mi pare che ascolti.",
+		"Piano, lì, Luce. Quel che pizzica tienilo per me.",
+		"Risparmia chi curo, Luce. Me, bruciami pure.",
+	},
+	["cls.priest.heal.w33.wish.048"] = {
+		"I predicatori dell'Ombra Dimenticata riderebbero di questo augurio. L'ho fatto lo stesso.",
+		"Pensa a te, dice il credo dell'Ombra. E io qui, a fare auguri al prossimo.",
+	},
+	["cls.priest.heal.w33.wish.049"] = {
+		"Elune ti cammini accanto, dal lato che non vedi.",
+		"Dove tu non guardi, guardi Elune.",
+		"Elune alle tue spalle, dove non controlli mai.",
+	},
+	["cls.priest.heal.w33.wish.050"] = {
+		"Elune, non chiedo molto: per chi ho appena curato, tante lune.",
+		"Tante lune, Elune. Non contarle neanche.",
+	},
+	["cls.priest.heal.w33.wish.051"] = {
+		"Elune ha pazienza con le creature selvatiche e con gli sciocchi. Ovvero, con quasi tutti quelli che curo.",
+		"Dea, porta pazienza. Ci sto provando anch'io.",
+	},
+	["cls.priest.heal.w33.wish.052"] = {
+		"Puoi perdere il sentiero. Elune non perde te.",
+		"Elune rischiari anche il sentiero che prenderai per sbaglio.",
+	},
+	["cls.priest.heal.w33.wish.053"] = {
+		"Ai loa piacciono le teste dure. Vedi di piacergli.",
+		"Fa' divertire i loa, e vorranno vederti più a lungo.",
+	},
+	["cls.priest.heal.w33.wish.054"] = {
+		"Da qualunque parte tiriate, loa, tirate piano.",
+		"Piano, loa. Lì c'è già la mia parola.",
+	},
+	["cls.priest.heal.w33.wish.055"] = {
+		"Spero che i loa siano di buon umore, quando si parlerà di te.",
+		"La fortuna dei loa a te. Quella buona.",
+	},
+	["cls.priest.heal.w33.wish.056"] = {
+		"Giù le mani da lì, loa. Chiedetemi qualcos'altro.",
+		"Certi spiriti fanno raccolta di feriti. Guardate in un'altra pentola, loa: questa ha il coperchio.",
+	},
+	["cls.priest.heal.w33.word.001"] = {
+		"A metà c'è un parolone. Rallento sempre, come davanti a un gradino rotto.",
+		"Su quello lungo, per poco non inciampavo.",
+	},
+	["cls.priest.heal.w33.word.002"] = {
+		"Mezza sillaba me la sono mangiata. Ha funzionato lo stesso.",
+		"Manca una sillaba all'appello. Finora nessuna protesta.",
+		"Era la vocale giusta? La spalla dice di sì.",
+	},
+	["cls.priest.heal.w33.word.003"] = {
+		"continua a muovere le labbra per un po', quando la voce ha già smesso.",
+		"finisce a voce alta, poi ripete l'ultimo verso in silenzio.",
+	},
+	["cls.priest.heal.w33.word.004"] = {
+		"Volevo dirlo sottovoce.",
+		"Troppo forte? Era un dolore rumoroso.",
+		"Chiedo scusa. Con la botta mi si è rotto il tono basso.",
+	},
+	["cls.priest.heal.w33.word.005"] = {
+		"batte sul ginocchio il metro dei versi: lunga, breve, breve, lunga.",
+		"tiene il tempo con la punta di un dito fino all'ultima battuta, poi lo lascia riposare.",
+	},
+	["cls.priest.heal.w33.word.006"] = {
+		"In quella frase lavora una parola sola. Sapessi quale, manderei a casa le altre.",
+		"Quale pezzo è che cura? Toglierne uno per vedere, non mi fido.",
+	},
+	["cls.priest.heal.w33.word.007"] = {
+		"Ci ho infilato un per favore. Nel testo non c'è.",
+		"Il testo non prevede un per favore. Il mio sì.",
+	},
+	["cls.priest.heal.w33.word.008"] = {
+		"Il finale era quasi tutto un borbottio. Ma un borbottio convinto.",
+		"Il pezzo che mi sfuggiva l'ho canticchiato. Il motivo, almeno, è carino.",
+	},
+	["cls.priest.heal.w33.word.009"] = {
+		"Il dolore mi dà un accento. Di dove, non saprei.",
+		"Quando fa male, le mie vocali si trasferiscono all'estero.",
+	},
+	["cls.priest.heal.w33.word.010"] = {
+		"È scritta per qualcun altro: lui, lei, costui. Per me devo prima curare la grammatica.",
+		"Prima persona singolare. La forma più difficile di quel verbo.",
+	},
+	["cls.priest.heal.w33.word.011"] = {
+		"Detta a denti stretti. Vale lo stesso.",
+		"Era una preghiera. Il ringhio è in omaggio.",
+		"Mascella serrata, concetto chiaro.",
+	},
+	["cls.priest.heal.w33.word.012"] = {
+		"la coda della preghiera la canticchia invece di dirla, appena fuori nota.",
+		"lascia che il verso finale diventi un motivetto, e il motivetto niente.",
+	},
+	["cls.priest.heal.w33.word.013"] = {
+		"A metà c'è una pausa. Secondo me è il verso più bello.",
+		"È il vuoto tra le due metà a dire di più.",
+	},
+	["cls.priest.heal.w33.word.014"] = {
+		"In mezzo c'era un'imprecazione. Pare che abbia aiutato.",
+		"La quarta parola non contatela. Quella l'ha detta il dolore.",
+	},
+	["cls.priest.heal.w33.word.015"] = {
+		"Detta così piatta, poteva essere la ricetta di una minestra.",
+		"L'ho recitata come un elenco di rape. Eppure.",
+	},
+	["cls.priest.heal.w33.word.016"] = {
+		"A metà ho sentito cosa dice davvero quel verso. Quasi smettevo, per ascoltarlo.",
+		"Ah. Ecco cosa vuol dire.",
+	},
+	["cls.priest.heal.w33.word.017"] = {
+		"Le vocali aperte tirano, le consonanti dure pizzicano. Il male lo potrei disegnare a orecchio.",
+		"Quella l'ho sentita a ogni consonante.",
+	},
+	["cls.priest.heal.w33.word.018"] = {
+		"ripete piano l'ultima parola, come chi morde una moneta per vedere se è buona.",
+		"dice due volte la parola finale, la seconda con una piccola alzata di spalle.",
+	},
+	["cls.priest.heal.w33.word.019"] = {
+		"alla fine si schiarisce la gola, come se il passo solenne avesse lasciato briciole.",
+		"tossicchia con garbo, come un ospite che sta per alzarsi da tavola.",
+	},
+	["cls.priest.heal.w33.word.020"] = {
+		"Metà di quel che ho detto non saprei nemmeno scriverlo.",
+		"Non chiedetemi di metterlo per iscritto.",
+	},
+	["cls.priest.heal.w33.word.021"] = {
+		"L'aria è finita una parola prima. Mi è venuta incontro lei.",
+		"Niente fiato. Il finale l'ho pensato.",
+	},
+	["cls.priest.heal.w33.word.022"] = {
+		"Un singhiozzo, proprio sul passo solenne.",
+		"Preghiera, singhiozzo, preghiera. È tutta così.",
+	},
+	["cls.priest.heal.w33.word.023"] = {
+		"Il passo sui meriti l'ho saltato. Non mi pareva il momento di sollevare la questione.",
+		"Via la strofa sulla virtù. O non s'è notato, o qualcosa ha avuto tatto.",
+	},
+	["cls.priest.heal.w33.word.024"] = {
+		"Ho promesso prudenza. Mi è stato concesso prima che finissi di mentire.",
+		"Ho detto mai più. Ha lasciato correre.",
+	},
+	["cls.priest.heal.w33.word.025"] = {
+		"Ecco che voce ho quando fa male. Me lo chiedevo.",
+		"La mia voce, senza la vernice.",
+		"Ero io, quella voce? Sembrava di qualcuno da aiutare.",
+	},
+	["cls.priest.heal.w33.word.026"] = {
+		"comincia con una voce che trema e finisce con una che non trema più.",
+		"attacca con voce roca, e all'ultimo verso ha ritrovato il proprio tono.",
+	},
+	["cls.priest.heal.w33.word.027"] = {
+		"Dopo tanti anni il testo mi ha scavato un solco nella lingua. Ormai scende da solo.",
+		"Con gli anni che ho di mestiere, la direi anche sotto una frana.",
+	},
+	["cls.priest.heal.w33.word.028"] = {
+		"Non fate caso a me. Parlo tra me e me, e funziona.",
+		"Io parlo al mio gomito, e lui ascolta. Chi altro può dirlo?",
+	},
+	["cls.priest.heal.w33.word.029"] = {
+		"Chi l'ha scritta non mi conosceva, eppure mi calza come uno stivale vecchio.",
+		"Chissà chi l'ha detta per primo, e dove gli faceva male.",
+	},
+	["cls.priest.heal.w33.word.030"] = {
+		"Detto. Sentito. Tanto basta.",
+		"Chiesto per intero, e risposto.",
+		"Così fu chiesto. Così tenga.",
+	},
+	["cls.priest.heal.w33.word.031"] = {
+		"Osso, ricorda il tuo posto. Pelle, ricorda i tuoi confini.",
+		"Carne, fa' memoria.",
+		"Torna alla forma che avevi.",
+	},
+	["cls.priest.heal.w33.word.032"] = {
+		"A rigore era una richiesta. Aveva i modi di un ordine.",
+		"Forse ho usato un tono brusco. È venuta lo stesso. Io non l'avrei fatto.",
+	},
+	["cls.priest.heal.w33.word.033"] = {
+		"Al terzo verso pensavo ad altro. La cura no.",
+		"Alla fine stavo pensando agli stivali. Non se l'è presa.",
+	},
+	["cls.priest.heal.w33.word.034"] = {
+		"posa le frasi a distanza regolare, come chi lastrica un sentiero.",
+		"dà a ogni sillaba lo stesso peso, e non ne affretta nessuna.",
+	},
+	["cls.priest.heal.w33.word.035"] = {
+		"I guaritori da campo dicono che per sé si prega corto, altrimenti diventa un discorso.",
+		"Una riga di più, ed è un'arringa.",
+	},
+	["cls.priest.heal.w33.word.036"] = {
+		"C'è chi dice che a ringraziare presto la cura si fermi a metà. Ho aspettato. Adesso: grazie.",
+		"C'è chi crede che dirci dentro il proprio nome porti male. Sul mio ho tossito.",
+	},
+	["cls.priest.heal.w33.word.037"] = {
+		"dice l'inizio come una lamentela e la fine come una scusa.",
+		"la borbotta tutta di traverso, da un angolo della bocca.",
+	},
+	["cls.priest.heal.w33.word.038"] = {
+		"Al secondo verso mi ci ha portato l'abitudine. Da lì in poi ho cominciato a dirlo sul serio.",
+		"La bocca è partita senza di me. L'ho raggiunta sul finale.",
+	},
+	["cls.priest.heal.w33.word.039"] = {
+		"Ahi. Quella parola lì, quella con gli spigoli.",
+		"Lì in mezzo c'è un verbo che morde.",
+	},
+	["cls.priest.heal.w33.word.040"] = {
+		"Quella frase era per me. La prossima è tua.",
+		"Non stavo parlando con te!",
+		"Ti dispiace? Ero a metà di un verso.",
+	},
+	["cls.priest.heal.w33.word.041"] = {
+		"Solo i verbi. Gli aggettivi belli, in tempo di pace.",
+		"Via il preambolo, dentro la supplica.",
+	},
+	["cls.priest.heal.w33.word.042"] = {
+		"Le frasi in fila. Tutto il resto, qui, può andare in disordine.",
+		"Prima parola, seconda, terza. Il chiasso faccia pure.",
+		"La lingua è rimasta calma. Qualcosa di me doveva.",
+	},
+	["cls.priest.heal.w33.word.043"] = {
+		"prega al ritmo dei propri piedi, una parola per ogni passo.",
+		"infila l'ultimo verso tra un colpo e l'altro, e non ne cade una lettera.",
+	},
+	["cls.priest.heal.w33.word.044"] = {
+		"In questo baccano non mi sentivo nemmeno io. Qualcos'altro sì.",
+		"Con tutto questo fracasso, è passato un borbottio.",
+	},
+	["cls.priest.heal.w33.word.045"] = {
+		"Fa' pure tutto il chiasso che vuoi. Il mio l'ho già detto.",
+		"Tu mettici il rumore. Al senso ci penso io.",
+	},
+	["cls.priest.heal.w33.word.046"] = {
+		"Per poco non mi prendeva sulla virgola. Che modi.",
+		"Ma chi è che attacca la gente a metà di una vocale?",
+	},
+	["cls.priest.heal.w33.word.047"] = {
+		"sputa la frase sacra come un insulto, senza smettere di fulminare il nemico con gli occhi.",
+		"prega a squarciagola, dritto in faccia al nemico.",
+	},
+	["cls.priest.heal.w33.word.048"] = {
+		"Tu parli a colpi. Io rispondo in versi.",
+		"Colpiscimi tra un verso e l'altro, se ci riesci.",
+	},
+	["cls.priest.heal.w33.word.049"] = {
+		"prova un finale diverso, aggrotta la fronte e si tiene quello vecchio.",
+		"abbellisce l'ultimo gesto con uno svolazzo, poi pare ripensarci.",
+	},
+	["cls.priest.heal.w33.word.050"] = {
+		"conta le strofe sulle dita, e un dito avanza.",
+		"arrivando in fondo si volta, come se avesse perso una riga per strada.",
+	},
+	["cls.priest.heal.w33.word.051"] = {
+		"chiude l'ultima sillaba di scatto, come un coperchio che sbatte.",
+		"al frastuono risponde con tre parole corte.",
+	},
+	["cls.priest.heal.w33.word.052"] = {
+		"dice il nome della Luce una volta sola, senza cerimonie, come chi chiama il vicino dallo steccato.",
+		"invoca la Luce senza alzare la voce.",
+	},
+	["cls.priest.heal.w33.word.053"] = {
+		"Tante grazie, Luce. La faccio breve, che hai da lavorare.",
+		"Luce, grazie. Il discorso è tutto qui.",
+	},
+	["cls.priest.heal.w33.word.054"] = {
+		"Ahi. Sì. Grazie. Ahi.",
+		"Luce. Ahia. Luce. Ahia. È un inno breve.",
+		"Quel verso, a leggerlo, pizzicava meno.",
+	},
+	["cls.priest.heal.w33.word.055"] = {
+		"sul nome della Luce, che è la parte che scotta, stringe i denti, e finisce la frase.",
+		"pronuncia piano le parole sacre, come chi mangia ortiche di proposito.",
+	},
+	["cls.priest.heal.w33.word.056"] = {
+		"tiene il nome di Elune per ultimo, e lo posa come una cosa fragile.",
+		"parla a Elune col tono che si usa accanto a un animale addormentato.",
+	},
+	["cls.priest.heal.w33.word.057"] = {
+		"dopo il nome di Elune lascia un silenzio, lungo quanto basta per una risposta.",
+		"dice Elune, e poi per un pezzo non dice più niente.",
+	},
+	["cls.priest.heal.w33.word.058"] = {
+		"Elune mi ha sentito in mezzo a questo baccano. E tu?",
+		"Abbassa la voce. Sto parlando con Elune.",
+	},
+	["cls.priest.heal.w33.word.059"] = {
+		"detto tutto, schiocca due volte la lingua, una piccola cortesia verso i loa.",
+		"si inchina ai loa, una volta per la domanda e una per la risposta.",
+	},
+	["cls.priest.heal.w33.word.060"] = {
+		"parla ai loa a mezza bocca, come chi salda una scommessa.",
+		"ringraziati i loa, strizza l'occhio a nessuno in particolare.",
+	},
+	["cls.priest.heal.w33.word.061"] = {
+		"Sto parlando coi loa. Aspetta il tuo turno.",
+		"Ai loa piacciono le preghiere rumorose. Continua a far chiasso!",
+	},
+	["cls.priest.heal.w33.word.062"] = {
+		"Coi loa prima si lusinga, poi si chiede, poi si ringrazia. Ho fatto al contrario, ed è passata.",
+		"Ho scordato di lusingare i loa, prima. Devono essere di buonumore.",
+	},
+	["cls.priest.victory.w33.after.001"] = {
+		"muove la mascella a destra e a sinistra finché non si ricorda come si sta in pace.",
+		"smette di stringere i denti.",
+		"sbadiglia, ma solo per la mascella.",
+	},
+	["cls.priest.victory.w33.after.002"] = {
+		"si ritrova un pugno ancora chiuso e lo apre un dito dopo l'altro, quasi potesse esserci dentro qualcosa.",
+		"guarda il proprio pugno serrato e aspetta che se ne accorga.",
+		"concede a un pugno il permesso di aprirsi.",
+	},
+	["cls.priest.victory.w33.after.003"] = {
+		"si china a riallacciare uno stivale, con molta più cura di quanta ne meriti un laccio.",
+		"fa un nodo al laccio, lo disfa, lo rifà come si deve.",
+	},
+	["cls.priest.victory.w33.after.004"] = {
+		"si accorge di avere una manica arrotolata fino al gomito, la guarda storto e la srotola.",
+		"tira giù una manica che era salita al gomito per conto suo.",
+		"si studia le maniche: una su, una giù.",
+	},
+	["cls.priest.victory.w33.after.005"] = {
+		"gira piano la testa a sinistra, poi a destra, finché qualcosa nel collo scatta e si dichiara d'accordo.",
+		"inclina il capo fino a far schioccare il collo.",
+	},
+	["cls.priest.victory.w33.after.006"] = {
+		"si spazzola una spalla su cui non c'era niente.",
+		"scaccia dalla manica un granello invisibile, con grande autorità.",
+		"si spolvera un ginocchio pulitissimo.",
+	},
+	["cls.priest.victory.w33.after.007"] = {
+		"si raddrizza per gradi: prima le ginocchia, poi la schiena, e il mento per ultimo.",
+		"si distende piano, come una lettera rimasta piegata troppo a lungo.",
+		"si rimette {g:dritto|dritta} a rate.",
+	},
+	["cls.priest.victory.w33.after.008"] = {
+		"cambia presa, scuote il polso rimasto libero, poi torna alla presa di prima.",
+		"fa ruotare un polso stanco, poi l'altro, per non fare preferenze.",
+	},
+	["cls.priest.victory.w33.after.009"] = {
+		"si rigira la cintura addosso finché la fibbia non torna davanti.",
+		"scopre che la fibbia è emigrata su un fianco, e la riaccompagna al suo posto con i pollici.",
+		"raddrizza la fibbia con una nocca.",
+	},
+	["cls.priest.victory.w33.after.010"] = {
+		"alza uno stivale per guardarne la suola, poi l'altro, con un equilibrio discutibile.",
+		"esamina la suola di uno stivale saltellando sul gemello.",
+		"si pulisce uno stivale con l'altro.",
+	},
+	["cls.priest.victory.w33.after.011"] = {
+		"tende una mano col palmo in giù e la osserva finché non ha più niente da dire.",
+		"allunga le dita e aspetta che si posino, come uccelli su uno steccato.",
+	},
+	["cls.priest.victory.w33.after.012"] = {
+		"piega in due un pezzo di stoffa, poi in quattro, e lo ripone come fosse un documento.",
+		"stira uno straccio col palmo e ne ricava un quadrato perfetto.",
+	},
+	["cls.priest.victory.w33.after.013"] = {
+		"rimette dal verso giusto il colletto, sfidando chiunque ad averlo notato.",
+		"segue con le dita un colletto tutto storto e lo raddrizza a tentoni.",
+		"doma il colletto, cominciando da sinistra.",
+	},
+	["cls.priest.victory.w33.after.014"] = {
+		"abbassa le spalle. Una resta su, e bisogna dirglielo due volte.",
+		"porta le spalle indietro, poi in basso, poi dove stanno di solito.",
+		"lascia cadere una spalla, poi la vicina.",
+	},
+	["cls.priest.victory.w33.after.015"] = {
+		"infila un pollice sotto una cinghia e la scosta dal punto dove mordeva.",
+		"allenta una cinghia di un buco. Il sollievo si vede da lontano.",
+		"concede un po' di gioco a una cinghia.",
+	},
+	["cls.priest.victory.w33.after.016"] = {
+		"passa la bisaccia sull'altra spalla, ci pensa, e la rimette dov'era.",
+		"si sistema la bisaccia con una scrollata; la bisaccia non è dello stesso parere.",
+		"tira su la bisaccia. Pende. Pazienza.",
+	},
+	["cls.priest.victory.w33.after.017"] = {
+		"riaccosta i piedi con calma, come se quella posa larga fosse soltanto in prestito.",
+		"si accorge di avere ancora le gambe piantate, e scioglie la posizione.",
+	},
+	["cls.priest.victory.w33.after.018"] = {
+		"si passa un palmo sul fianco, lo esamina, e ripete l'operazione.",
+		"strofina i palmi uno contro l'altro e arriccia il naso davanti al risultato.",
+		"si guarda un palmo, poi guarda altrove.",
+	},
+	["cls.priest.victory.w33.after.019"] = {
+		"tocca col pollice la punta di ogni dito, contando sottovoce, e il totale torna.",
+		"conta le proprie dita. Poi le riconta.",
+	},
+	["cls.priest.victory.w33.after.020"] = {
+		"tasta due costole, un gomito e un ginocchio, come un carrettiere che controlla le ruote.",
+		"si passa in rassegna giuntura per giuntura, con un dito diffidente.",
+	},
+	["cls.priest.victory.w33.after.021"] = {
+		"batte un tacco, poi l'altro, finché gli stivali non tornano a calzare.",
+		"muove il piede finché non riscende in fondo allo stivale.",
+	},
+	["cls.priest.victory.w33.after.022"] = {
+		"allarga la cintura di un buco, riflette sulla questione, e la stringe com'era.",
+		"si tira su la cintura con l'aria di chi chiude bottega.",
+	},
+	["cls.priest.victory.w33.after.023"] = {
+		"allunga un braccio, sente lamentarsi una cucitura, e lo riabbassa con rispetto.",
+		"alza le braccia e ascolta che cosa ne pensa la stoffa.",
+	},
+	["cls.priest.victory.w33.after.024"] = {
+		"disegna cerchi con una caviglia, prima in un verso, poi nell'altro, e intanto la ascolta.",
+		"mette alla prova la caviglia, che brontola e ubbidisce.",
+		"posa un piede come chi chiede permesso.",
+	},
+	["cls.priest.victory.w33.after.025"] = {
+		"si preme un pollice nel palmo, come per svegliare chi ci abita.",
+		"si massaggia un pollice finché non si sveglia.",
+	},
+	["cls.priest.victory.w33.after.026"] = {
+		"si passa la lingua sui denti e fa l'appello.",
+		"saggia un dente con la lingua. Regge.",
+		"batte i denti una volta, per prova.",
+	},
+	["cls.priest.victory.w33.after.027"] = {
+		"cerca con le dita un bottone che non c'è più, e insiste per un pezzo.",
+		"chiude un fermaglio, che si lascia convincere al terzo tentativo.",
+	},
+	["cls.priest.victory.w33.after.028"] = {
+		"toglie una scheggia dal polsino e la rigira, come se potesse essere firmata.",
+		"stacca dalla stoffa tre lappole e se le allinea sul palmo.",
+	},
+	["cls.priest.victory.w33.after.029"] = {
+		"Alle ginocchia la notizia è arrivata tardi: sono ancora pronte a reggere l'urto.",
+		"Qualcuno avverta le gambe che è finita.",
+	},
+	["cls.priest.victory.w33.after.030"] = {
+		"Dita, dieci. Gomiti, due. Per i piedi mi fido.",
+		"Testa: attaccata. Braccia: una per lato. Il resto lo verifico con comodo.",
+		"Mi pare che ci sia tutto. Lo saprò alle prime scale.",
+	},
+	["cls.priest.victory.w33.after.031"] = {
+		"La testa sta ancora preparando la mossa successiva. Posa la penna, su.",
+		"Grazie, istinto. Puoi andare.",
+	},
+	["cls.priest.victory.w33.after.032"] = {
+		"Ogni cosa è tornata alla sua velocità. L'unica che corre ancora è la mia testa.",
+		"Piano. Qui di corsa ci sono soltanto io.",
+	},
+	["cls.priest.victory.w33.after.033"] = {
+		"Ho la sabbia fra i denti. Ma quando l'ho aperta, la bocca?",
+		"A quanto pare ho masticato polvere. Manca di sale.",
+	},
+	["cls.priest.victory.w33.after.034"] = {
+		"Stavo gridando? La gola dice di sì.",
+		"Mi è rimasta una voce di ghiaia. Dovevo avere parecchio da dire.",
+	},
+	["cls.priest.victory.w33.after.035"] = {
+		"Cinghia. Bisaccia. Lacci. Poi pensare, se avanza spazio.",
+		"Prima le piccole cose: che cosa si è allentato, che cosa manca, che cosa ho al rovescio.",
+	},
+	["cls.priest.victory.w33.after.036"] = {
+		"Non sederti. Se ti siedi, diventi un mobile.",
+		"Conosco questa stanchezza. Le offri una sedia, e lei ci si trasferisce.",
+	},
+	["cls.priest.victory.w33.after.037"] = {
+		"Il fiato tornerà quando gli pare, come i gatti.",
+		"Dentro l'aria. Bene. Adesso fuori.",
+	},
+	["cls.priest.victory.w33.after.038"] = {
+		"Il cuore corre ancora. Guarda che non ti insegue nessuno.",
+		"Senti come martella, qui dentro. Si stancherà prima di me.",
+	},
+	["cls.priest.victory.w33.after.039"] = {
+		"Mi {g:sono fermato|sono fermata} a riprendere fiato. Che abitudine: non ne ho più da un pezzo.",
+		"Per poco non mi mettevo ad ansimare. Il corpo si scorda di avere la dispensa.",
+	},
+	["cls.priest.victory.w33.after.040"] = {
+		"Non si è staccato niente. Si impara a controllare.",
+		"Vediamo: ho lasciato indietro qualcosa? Di me, intendo.",
+	},
+	["cls.priest.victory.w33.after.041"] = {
+		"Il tremito arriva dopo, da persona educata. Lasciamogli fare il suo giro.",
+		"Adesso tremo? Adesso? E va bene. Ma alla svelta.",
+	},
+	["cls.priest.victory.w33.after.042"] = {
+		"Dopo tutti questi anni la schiena ha diritto al suo parere. Lo vorrei solo più breve.",
+		"Anni fa, prima di protestare, la schiena mi avvertiva.",
+	},
+	["cls.priest.victory.w33.after.043"] = {
+		"Ormai questo minuto lo conosco come si conosce una scala al buio.",
+		"Dopo tanti anni il primo minuto è sempre uguale: troppo lento, troppo nitido.",
+	},
+	["cls.priest.victory.w33.after.044"] = {
+		"Nel primo minuto non si decide niente. Quello che viene in mente adesso è tutto da buttare.",
+		"Aspetta. Questo è il momento dei lacci, non delle scelte.",
+	},
+	["cls.priest.victory.w33.after.045"] = {
+		"Ho fame. Sarà anche indecente, ma ho fame lo stesso.",
+		"Primo pensiero lucido: il formaggio.",
+	},
+	["cls.priest.victory.w33.after.046"] = {
+		"Un momento. Le ginocchia stanno mettendo la cosa ai voti.",
+		"Un attimo di pazienza: io ci sono, le gambe stanno arrivando.",
+		"Camminare? Fra un attimo. Forse.",
+	},
+	["cls.priest.victory.w33.after.047"] = {
+		"Stivali, due. Borsa, chiusa. Dignità, da definire.",
+		"Braccia, gambe, umore. Due su tre sono a posto.",
+		"Non manca niente, a parte la pazienza.",
+	},
+	["cls.priest.victory.w33.after.048"] = {
+		"Adesso mi raddrizzo. A tappe.",
+		"Su, schiena. Lo so che sei capace, ti ho vista farlo.",
+	},
+	["cls.priest.victory.w33.after.049"] = {
+		"Avevo un laccio sciolto dall'inizio alla fine. Dall'inizio alla fine!",
+		"Tutto questo con uno stivale slacciato. Chiamiamola sicurezza.",
+	},
+	["cls.priest.victory.w33.after.050"] = {
+		"Adesso non farò niente, e lo farò con impegno.",
+		"Con permesso, resto qui a fare il palo.",
+	},
+	["cls.priest.victory.w33.after.051"] = {
+		"Prima respirare. Poi parlare.",
+		"Dal naso, piano. Così. Do buoni consigli, quando li ascolto.",
+	},
+	["cls.priest.victory.w33.after.052"] = {
+		"Se parlo a raffica non c'è da preoccuparsi: passa.",
+		"Dopo mi prende la chiacchiera. L'ho già detto? Mi sa che l'ho già detto.",
+	},
+	["cls.priest.victory.w33.after.053"] = {
+		"Mi do una controllata, poi torno a essere utile.",
+		"Vedo che cosa si è allentato, poi si riparte.",
+	},
+	["cls.priest.victory.w33.after.054"] = {
+		"Questa spalla, un tempo, girava anche dall'altra parte. Ne sono {g:certo|certa}.",
+		"Si piega tutto. Qualcosa perfino nel verso giusto.",
+	},
+	["cls.priest.victory.w33.fallen.001"] = {
+		"Facevi la guardia a qualcosa? Non mi è venuto in mente di chiederlo.",
+		"Che cosa mi nascondevi? Tienilo pure.",
+	},
+	["cls.priest.victory.w33.fallen.002"] = {
+		"Su questo non si esulta. Un cenno del capo può bastare.",
+		"Niente trofei. Dico sul serio.",
+	},
+	["cls.priest.victory.w33.fallen.003"] = {
+		"Colpevole di pessimo tempismo. Pena già scontata.",
+		"L'accusa era: brutto carattere. Il debito è pagato.",
+	},
+	["cls.priest.victory.w33.fallen.004"] = {
+		"Se lo chiede un bardo: grande il doppio, e tre volte più feroce.",
+		"Ogni volta che la racconterò, crescerà un po'.",
+	},
+	["cls.priest.victory.w33.fallen.005"] = {
+		"Visto da laggiù, il mostro ero io. Dimentico sempre che si può guardare da due parti.",
+		"Chissà che cosa vedeva in me. Niente di buono.",
+	},
+	["cls.priest.victory.w33.fallen.006"] = {
+		"Che cosa faceva, quando non combatteva? Non lo saprò mai, e mi dà fastidio.",
+		"Avrà avuto anche ore noiose.",
+		"Ne ho visto soltanto il lato peggiore.",
+	},
+	["cls.priest.victory.w33.fallen.007"] = {
+		"Nessuna delle preghiere che so va bene per una cosa simile. Dovrò stringerne una in vita.",
+		"Quale preghiera ci va, qui? Ne provo tre.",
+		"Qui la preghiera va larga. Ne dico metà.",
+	},
+	["cls.priest.victory.w33.fallen.008"] = {
+		"Per odiare servirebbe più tempo di quanto è durato lo scontro.",
+		"Cerco l'odio e trovo solo un avanzo di frastuono.",
+		"L'odio? Costa troppo mantenerlo.",
+	},
+	["cls.priest.victory.w33.fallen.009"] = {
+		"La compassione è un gradino, e sopra ci starei io. Resto al piano.",
+		"Niente compassione: serve solo a farmi sentire più in alto.",
+	},
+	["cls.priest.victory.w33.fallen.010"] = {
+		"Qualcosa che aveva cominciato resterà a metà.",
+		"Forse era in cammino verso un posto. Ora è in ritardo per sempre.",
+	},
+	["cls.priest.victory.w33.fallen.011"] = {
+		"Comunque vedesse il mondo, adesso nessuno lo vede più così.",
+		"Si è spento un intero modo di guardare. Non ho mai chiesto com'era.",
+	},
+	["cls.priest.victory.w33.fallen.012"] = {
+		"In mezzo a tutta quella furia sembrava più grande. Vale anche per me, immagino.",
+		"Adesso che tace, occupa meno posto.",
+	},
+	["cls.priest.victory.w33.fallen.013"] = {
+		"Un po' prima, un po' più a sinistra, e di me non avrebbe mai saputo niente.",
+		"Dieci passi più in là, e sarebbe ancora in giro per i fatti suoi.",
+		"Bastava così poco perché andasse altrimenti.",
+	},
+	["cls.priest.victory.w33.fallen.014"] = {
+		"Se aveva paura, l'ha nascosta meglio di me.",
+		"Aveva paura? Non ho avuto modo di accorgermene.",
+		"Spero che la furia non lasciasse posto alla paura.",
+	},
+	["cls.priest.victory.w33.fallen.015"] = {
+		"Giudicare non tocca a me: della lite ero una metà.",
+		"Fare da giudice, io? Sono di parte.",
+		"Colpevole o no, il caso è chiuso.",
+	},
+	["cls.priest.victory.w33.fallen.016"] = {
+		"No, non la addolcisco. Era un pericolo, e adesso non lo è. Ci metto la firma.",
+		"Un pericolo, e adesso no. Buon lavoro.",
+	},
+	["cls.priest.victory.w33.fallen.017"] = {
+		"Qualcuno, chissà dove, avrà vita più facile e non saprà mai perché.",
+		"Qualcosa di più piccolo può smettere di nascondersi.",
+	},
+	["cls.priest.victory.w33.fallen.018"] = {
+		"Fra non molto me ne dimenticherò. Dovrebbe darmi più fastidio di così.",
+		"Ti dimenticherò. Chiedo scusa in anticipo.",
+	},
+	["cls.priest.victory.w33.fallen.019"] = {
+		"Ultime parole non ne ha dette, o almeno non le ho capite.",
+		"Se alla fine ha detto qualcosa, ci stavo parlando sopra io.",
+		"Ultime parole, che io sappia, nessuna.",
+	},
+	["cls.priest.victory.w33.fallen.020"] = {
+		"Colpa mia, colpa sua, sfortuna. Le mescolo, e nessuna resta in cima.",
+		"Di chi è la colpa? Ho tre risposte e nessuna preferita.",
+	},
+	["cls.priest.victory.w33.fallen.021"] = {
+		"Mi sorprendo ad aspettare che si rialzi.",
+		"Non si rialza. Ho guardato due volte.",
+		"A terra. Davvero a terra? Sì, a terra.",
+	},
+	["cls.priest.victory.w33.fallen.022"] = {
+		"Mi dispiace, ed è un sollievo. C'è posto per tutti e due.",
+		"Prima il sollievo, poi il dispiacere. In quest'ordine.",
+	},
+	["cls.priest.victory.w33.fallen.023"] = {
+		"Cerco il rimorso come si cerca con la lingua un dente che balla. Non balla niente.",
+		"Rimorsi, finora, nessuno. Ripasso più tardi.",
+	},
+	["cls.priest.victory.w33.fallen.024"] = {
+		"Con un'ostinazione così, usata altrove, si reggeva un ponte.",
+		"Tanta fatica, e più nessun posto dove metterla.",
+	},
+	["cls.priest.victory.w33.fallen.025"] = {
+		"Così non si comincia. Qualcosa era andato storto molto prima del mio arrivo.",
+		"Il danno l'ha fatto qualcos'altro. Io ho incontrato il risultato.",
+	},
+	["cls.priest.victory.w33.fallen.026"] = {
+		"Forse, parlandone, si risolveva. Sì, ma in che lingua?",
+		"Magari bastavano due parole. Quali, però?",
+	},
+	["cls.priest.victory.w33.fallen.027"] = {
+		"I suoi guai sono finiti tutti. Dei miei, uno.",
+		"Risolti tutti i suoi problemi, e uno solo dei miei.",
+	},
+	["cls.priest.victory.w33.fallen.028"] = {
+		"Mi costringo a guardare. A chi perde si deve almeno questo.",
+		"Guarda per bene, una volta. Poi vai.",
+		"Girarsi dall'altra parte sarebbe comodo. Guardo.",
+	},
+	["cls.priest.victory.w33.fallen.029"] = {
+		"Niente di personale, per quel che ne so. Quasi quasi è peggio.",
+		"Motivi di antipatia ne ho parecchi. Tutti pratici.",
+	},
+	["cls.priest.victory.w33.fallen.030"] = {
+		"Fra gli ultimi incontri che ha fatto al mondo ci sono io. Come commiato, poca roba.",
+		"Con tanta compagnia possibile, proprio la mia.",
+	},
+	["cls.priest.victory.w33.fallen.031"] = {
+		"Le fini sono disordinate. Nessuno spazza il pavimento prima.",
+		"Ecco com'è una fine, vista da questa parte: disordinata, e senza spiegazioni.",
+	},
+	["cls.priest.victory.w33.fallen.032"] = {
+		"Non ho bisogno di pensarne male. Stava in mezzo, e anch'io.",
+		"Cattiveria? Non saprei. Stava in mezzo, questo sì.",
+	},
+	["cls.priest.victory.w33.fallen.033"] = {
+		"Se aveva un nome, preferisco non sentirlo.",
+		"Come si chiamava? No, grazie. Così pesa meno.",
+	},
+	["cls.priest.victory.w33.fallen.034"] = {
+		"E su di me, che cosa avrebbe detto? Qualcosa di più breve, credo.",
+		"A parti invertite, ci avrebbe pensato su? Ne dubito.",
+	},
+	["cls.priest.victory.w33.fallen.035"] = {
+		"Anni di nemici, e saprei descriverne forse dieci.",
+		"Ormai sono tanti. Dovrei almeno saperli distinguere.",
+	},
+	["cls.priest.victory.w33.fallen.036"] = {
+		"conta fino a dieci senza perdere d'occhio chi è caduto, e solo allora volta le spalle.",
+		"conta fino a dieci, prima di fidarsi.",
+	},
+	["cls.priest.victory.w33.fallen.037"] = {
+		"posa un rame accanto a chi ha perso, ci pensa su e se lo rimette in tasca.",
+		"lascia un rame vicino ai resti, poi torna a prenderlo.",
+		"guarda il rame, guarda il caduto, si tiene il rame.",
+	},
+	["cls.priest.victory.w33.fallen.038"] = {
+		"gira intorno al caduto invece di scavalcarlo, anche se sono passi in più.",
+		"fa il giro largo intorno a quel che resta.",
+		"si guarda bene dallo scavalcare il caduto.",
+	},
+	["cls.priest.victory.w33.fallen.039"] = {
+		"stende un pezzetto di stoffa su quel che resta. Copre ben poco.",
+		"copre quello che si può coprire con uno straccio.",
+	},
+	["cls.priest.victory.w33.fallen.040"] = {
+		"si inchina al caduto, un po' più di quanto lo scontro meritasse.",
+		"fa un cenno a chi ha perso, come tra pari.",
+		"saluta il caduto con due dita.",
+	},
+	["cls.priest.victory.w33.fallen.041"] = {
+		"compie un giro intorno al caduto, in silenzio, e si ferma dove aveva cominciato.",
+		"gira una volta, lentamente, intorno ai resti.",
+	},
+	["cls.priest.victory.w33.fallen.042"] = {
+		"conta sulle dita le cose buone da dire sul caduto, e si ferma a due.",
+		"cerca qualcosa di gentile da dire. Ci vuole un po'.",
+	},
+	["cls.priest.victory.w33.fallen.043"] = {
+		"piega la testa, come se l'altra parte avesse qualcosa da aggiungere.",
+		"aspetta una risposta, non la riceve e annuisce lo stesso.",
+		"lascia il tempo per una replica.",
+	},
+	["cls.priest.victory.w33.fallen.044"] = {
+		"mette un sassolino sopra un altro dove lo scontro è finito, e aspetta di vedere se reggono.",
+		"lascia lì un sassolino, col lato piatto in su.",
+	},
+	["cls.priest.victory.w33.fallen.045"] = {
+		"tocca il caduto con la punta dello stivale, poi gli chiede scusa.",
+		"dà un colpetto ai resti, e si scusa del colpetto.",
+	},
+	["cls.priest.victory.w33.fallen.046"] = {
+		"alza una mano per chiedere silenzio, anche se nessuno discute più.",
+		"si porta un dito alle labbra, come dopo aver confidato un segreto.",
+		"fa segno alla lite di tacere.",
+	},
+	["cls.priest.victory.w33.fallen.047"] = {
+		"guarda il caduto come si guarda una lettera arrivata troppo tardi.",
+		"guarda a lungo, come davanti a una porta chiusa.",
+	},
+	["cls.priest.victory.w33.fallen.048"] = {
+		"striscia il tallone a terra, tra sé e chi è caduto: la lite resta da quella parte.",
+		"segna una riga corta col tallone. Finisce lì.",
+	},
+	["cls.priest.victory.w33.fallen.049"] = {
+		"spezza in due una crosta di pane, ne lascia metà accanto al caduto e intasca il resto.",
+		"lascia lì mezza crosta di pane, come usa qualche viandante.",
+	},
+	["cls.priest.victory.w33.fallen.050"] = {
+		"si sistema i polsini prima dell'ultima parola, come chi va in visita.",
+		"si ricompone, come davanti a un ospite.",
+	},
+	["cls.priest.victory.w33.fallen.051"] = {
+		"La Luce arriva fino a lì? Arriva fino a me, quindi non è schizzinosa.",
+		"La Luce l'avrebbe accolta, una cosa così? Potevo chiedermelo prima.",
+	},
+	["cls.priest.victory.w33.fallen.052"] = {
+		"Eccola, la quiete che era promessa anche a me. La mia l'hanno interrotta.",
+		"A quanto pare resterà giù. Certe fortune.",
+		"Nessuno verrà a svegliarla, quella cosa. Quasi dico: bene.",
+	},
+	["cls.priest.victory.w33.fallen.053"] = {
+		"Elune piange per tutte e due le parti di uno scontro? Deve restarle ben poco tempo.",
+		"Elune, credo, non prende parte. Io sì.",
+	},
+	["cls.priest.victory.w33.fallen.054"] = {
+		"Magari qualche loa ci teneva. Meglio essere cortesi, non si sa mai.",
+		"Era il cocco di qualche loa? Buone maniere, allora.",
+		"Senza offesa per nessun loa. Davvero.",
+	},
+	["cls.priest.victory.w33.lastword.001"] = {
+		"Avevo pronto un discorso. Potevi aspettare.",
+		"C'era tutto un discorso. Pazienza.",
+		"Salto subito alla fine: addio.",
+	},
+	["cls.priest.victory.w33.lastword.002"] = {
+		"Nessuno mi ha detto come ti chiami, così un nome te lo presto io. Tienilo.",
+		"Ti chiamerò Guaio. Sempre meglio di niente.",
+		"Un nome te lo do io: Testadura.",
+	},
+	["cls.priest.victory.w33.lastword.003"] = {
+		"Scusa non te lo dico: si sentirebbe che non è vero.",
+		"Niente scuse. Solo buona creanza: addio.",
+	},
+	["cls.priest.victory.w33.lastword.004"] = {
+		"Mi dispiace. Non cambia niente, prendilo per quel che vale.",
+		"Mi dispiace sul serio, per quel che conta.",
+		"Adesso viene la parte in cui mi dispiace.",
+	},
+	["cls.priest.victory.w33.lastword.005"] = {
+		"Non sentiva ragioni. Da scrivere sulla pietra, se mai ci sarà una pietra.",
+		"Epitaffio breve: non ascoltava.",
+		"Qui è finita una gran cocciutaggine.",
+	},
+	["cls.priest.victory.w33.lastword.006"] = {
+		"Te la cavavi bene, finale a parte.",
+		"Bello scontro. Non lo dirò due volte.",
+	},
+	["cls.priest.victory.w33.lastword.007"] = {
+		"Quel che c'era fra te e me finisce qui. La mia metà la lascio andare.",
+		"Nessun rancore: non saprei dove tenerlo.",
+	},
+	["cls.priest.victory.w33.lastword.008"] = {
+		"Compatirti, no. Dopo uno scontro così sarebbe scortese.",
+		"Da me niente lacrime. Tu non ne avresti sprecate.",
+	},
+	["cls.priest.victory.w33.lastword.009"] = {
+		"Di chi è caduto non si parla male. Quindi: silenzio.",
+		"Adesso dico qualcosa di bello su di te. Dammi un momento.",
+		"A tuo favore: la puntualità.",
+	},
+	["cls.priest.victory.w33.lastword.010"] = {
+		"Se me lo chiedono, dirò che hai fatto un gran baccano.",
+		"La racconterò a tuo vantaggio. Un pochino.",
+	},
+	["cls.priest.victory.w33.lastword.011"] = {
+		"Ne valeva la pena? No, non alzarti.",
+		"E allora, di che si trattava? Niente? Tienitelo.",
+	},
+	["cls.priest.victory.w33.lastword.012"] = {
+		"Obiezioni? Nessuna. Allora è deciso.",
+		"Niente da aggiungere? Allora la questione è chiusa.",
+		"Chi tace acconsente.",
+	},
+	["cls.priest.victory.w33.lastword.013"] = {
+		"Portati via la mia rabbia: a me non serve più.",
+		"La rabbia era mia. Te la regalo.",
+	},
+	["cls.priest.victory.w33.lastword.014"] = {
+		"Chi cura sul campo dice che al nemico caduto si devono tre parole. Eccole: può bastare così.",
+		"Tre parole, come vuole l'usanza: basta, basta, basta.",
+	},
+	["cls.priest.victory.w33.lastword.015"] = {
+		"Non ti odio. Ho controllato.",
+		"Odiarti? Ti conoscevo appena.",
+		"Tutto questo, io e te, potevamo saltarlo.",
+	},
+	["cls.priest.victory.w33.lastword.016"] = {
+		"Potevi avere un duello, la folla, i corni. Ti è toccata una predica.",
+		"Meritavi le trombe. Sono arrivate le preghiere.",
+		"Trombe niente. Posso fischiettare.",
+	},
+	["cls.priest.victory.w33.lastword.017"] = {
+		"Se c'è un'altra parte, prova a cominciare con un saluto.",
+		"Dovunque tu vada, prima bussa.",
+		"La prossima volta saluta: si fa prima.",
+	},
+	["cls.priest.victory.w33.lastword.018"] = {
+		"Se avevi debiti, li dichiaro estinti.",
+		"Pari e patta. Puoi andare.",
+	},
+	["cls.priest.victory.w33.lastword.019"] = {
+		"Quel che c'era di crudele si fermi qui. Il resto vada libero.",
+		"Che il peggio di te finisca qui.",
+	},
+	["cls.priest.victory.w33.lastword.020"] = {
+		"Abbasso la voce: di chiasso ne hai già avuto la tua parte.",
+		"Sottovoce, ormai. Il fracasso è finito.",
+	},
+	["cls.priest.victory.w33.lastword.021"] = {
+		"Epitaffio, in breve: faceva sul serio.",
+		"Qualunque cosa facesse, la faceva con impegno. Un rigo, da qualche parte, lo merita.",
+	},
+	["cls.priest.victory.w33.lastword.022"] = {
+		"In certi villaggi, si racconta, per il nemico caduto si rovescia una tazza. Io ho solo un pensiero da rigirare.",
+		"Niente tazza da rovesciare, come usano alcuni. Un pensiero, allora.",
+	},
+	["cls.priest.victory.w33.lastword.023"] = {
+		"C'è chi crede che un nemico perdonato subito non possa seguirti. Sto perdonando più in fretta che posso.",
+		"Perdona in fretta, dice il proverbio, o ti viene dietro. E va bene: perdono.",
+	},
+	["cls.priest.victory.w33.lastword.024"] = {
+		"Se proprio deve tornare, che sia qualcosa di lento e lontano.",
+		"La prossima volta prova a fare il cespuglio.",
+		"Torna come muschio. Il muschio è pacifico.",
+	},
+	["cls.priest.victory.w33.lastword.025"] = {
+		"Dopo tutti questi anni cerco ancora qualcosa da dire a chi cade. Le parole si accorciano sempre più.",
+		"Anni di questo mestiere, e mi fermo ancora per ognuno.",
+	},
+	["cls.priest.victory.w33.lastword.026"] = {
+		"Per ogni nemico tengo da parte una parola buona. Stavolta è perseveranza.",
+		"Una parola buona: impegno.",
+		"Una parola buona. Datemi tempo.",
+	},
+	["cls.priest.victory.w33.lastword.027"] = {
+		"comincia una preghiera, guarda che cosa ha davanti e ne sceglie un'altra.",
+		"a metà cambia preghiera, aggrottando appena la fronte.",
+	},
+	["cls.priest.victory.w33.lastword.028"] = {
+		"si allontana, si ferma, torna indietro, aggiunge una parola e se ne va davvero.",
+		"torna indietro per un'ultima parola.",
+	},
+	["cls.priest.victory.w33.lastword.029"] = {
+		"si accovaccia, per dire le sue poche parole da vicino e non dall'alto.",
+		"si abbassa, prima di dirlo.",
+	},
+	["cls.priest.victory.w33.lastword.030"] = {
+		"agita un dito verso chi ha dato tanta noia, poi guarda il dito come se fosse maleducato.",
+		"ha due parole dure per chi ha perso, poi una più morbida.",
+	},
+	["cls.priest.victory.w33.lastword.031"] = {
+		"traccia una parola a terra, e non dice quale.",
+		"scrive una parola con la punta di un dito, poi la cancella.",
+	},
+	["cls.priest.victory.w33.lastword.032"] = {
+		"comincia una frase solenne, ne perde la fine e si fa bastare l'inizio.",
+		"apre la bocca per un epitaffio e si accontenta di un'alzata di spalle.",
+		"fa un colpetto di tosse. L'epitaffio era quello.",
+	},
+	["cls.priest.victory.w33.lastword.033"] = {
+		"Luce, questa faccenda guardala tu. Dopo uno scontro sei più giusta di me.",
+		"Luce, a questo punto pensaci tu.",
+		"Luce, usa una bilancia migliore della mia.",
+	},
+	["cls.priest.victory.w33.lastword.034"] = {
+		"Luce, fa' che resti giù. Come va a finire altrimenti, te lo racconto io.",
+		"Resta giù. Rialzarsi è sopravvalutato: ho provato.",
+	},
+	["cls.priest.victory.w33.lastword.035"] = {
+		"chiede alla Luce pazienza per il caduto e poi, più piano, anche per sé.",
+		"affida il caso del caduto alla Luce, in breve.",
+	},
+	["cls.priest.victory.w33.lastword.036"] = {
+		"Ho messo una buona parola per te con la Luce. Non farmi sfigurare.",
+		"Alla Luce ho parlato di te. Con garbo.",
+	},
+	["cls.priest.victory.w33.lastword.037"] = {
+		"Elune, trova a chi è caduto un posto più dolce della mia strada.",
+		"Elune, adesso tocca a te. Con dolcezza.",
+		"Con più garbo di me, Elune.",
+	},
+	["cls.priest.victory.w33.lastword.038"] = {
+		"dice il nome di Elune sul caduto, piano, come si accosta una porta.",
+		"sussurra qualcosa a Elune, e indica il caduto col mento.",
+	},
+	["cls.priest.victory.w33.lastword.039"] = {
+		"Elune ha visto com'è finita. Avrei voluto mostrarle qualcosa di meglio.",
+		"Elune, di questo non mi vanto.",
+	},
+	["cls.priest.victory.w33.lastword.040"] = {
+		"Se ha lasciato una preghiera a metà, Elune, prendi una delle mie al suo posto.",
+		"Una delle mie preghiere è sua, Elune. Ne ho d'avanzo.",
+	},
+	["cls.priest.victory.w33.lastword.041"] = {
+		"Va' piano, adesso. Elune ascolta.",
+		"I reclami portali a Elune: ha più pazienza di me.",
+		"Elune ascolta anche chi perde.",
+	},
+	["cls.priest.victory.w33.lastword.042"] = {
+		"Loa, c'è qualcuno in arrivo. Siate cortesi.",
+		"Loa, vi arrivano ospiti. Io sposterei le cose fragili.",
+		"Loa, occhio alle dita. Forse morde.",
+	},
+	["cls.priest.victory.w33.lastword.043"] = {
+		"I loa vorranno sapere com'era. Dirò: una gran testa di legno. A loro piace.",
+		"Ai loa che cosa racconto? Che ci ha provato.",
+	},
+	["cls.priest.victory.w33.lastword.044"] = {
+		"borbotta ai loa da che parte è andato il caduto, e indica pure, per comodità.",
+		"annuncia ai loa, in due parole, chi sta arrivando.",
+	},
+	["cls.priest.victory.w33.lastword.045"] = {
+		"Parlane coi loa. C'è la fila, e ci sono anch'io.",
+		"Lamentati coi loa. Lo fanno tutti.",
+	},
+	["cls.priest.victory.w33.lastword.046"] = {
+		"Ai loa piace saperle da chi le ha fatte, le cose. Quindi: c'ero, ho dato una mano, è finita.",
+		"Meglio che i loa lo sappiano da me. È finita.",
+	},
+	["cls.priest.victory.w33.quiet.001"] = {
+		"tasta le borse alla cintura una per una, e a ciascuna concede un piccolo cenno.",
+		"controlla tutte le tasche, e la prima due volte.",
+		"conta le tasche: sono ancora tutte tasche.",
+	},
+	["cls.priest.victory.w33.quiet.002"] = {
+		"dice qualcosa a voce troppo alta, si interrompe, e lo ripete in un tono da persone normali.",
+		"si schiarisce la gola e prova una voce più bassa.",
+		"tossisce, e ricomincia più piano.",
+	},
+	["cls.priest.victory.w33.quiet.003"] = {
+		"piega la testa di lato e aspetta ancora un rumore. Non arriva.",
+		"resta in ascolto di un fragore che è già finito.",
+		"ascolta. Niente. Annuisce.",
+	},
+	["cls.priest.victory.w33.quiet.004"] = {
+		"ripercorre con gli occhi la strada fatta dai propri piedi, da là a qui, e alza un sopracciglio.",
+		"si volta a guardare il punto di partenza: è più lontano di quanto sembrasse.",
+	},
+	["cls.priest.victory.w33.quiet.005"] = {
+		"continua a muovere le labbra anche dopo che le parole sono finite, poi chiude la bocca.",
+		"sillaba senza voce la coda di una preghiera finita.",
+	},
+	["cls.priest.victory.w33.quiet.006"] = {
+		"gira piano su di sé, come chi controlla una stanza prima di uscire.",
+		"guarda a sinistra, alle spalle, a destra, e solo dopo si guarda addosso.",
+	},
+	["cls.priest.victory.w33.quiet.007"] = {
+		"fa una risata sola, cortissima, e pare {g:stupito|stupita} di sentirla.",
+		"si lascia scappare mezza risata, e la chiude lì.",
+	},
+	["cls.priest.victory.w33.quiet.008"] = {
+		"rovescia una tasca: briciole, lanugine, un sassolino. Il sassolino lo tiene.",
+		"svuota un risvolto della manica. Ne esce terra per un vasetto.",
+		"trova una briciola, e la mangia.",
+	},
+	["cls.priest.victory.w33.quiet.009"] = {
+		"canticchia una nota stonata, si ferma, e la riprova più bassa.",
+		"accenna due battute di un motivo qualsiasi, giusto per sentire se la voce ci arriva.",
+		"fischietta due note, sbagliate entrambe.",
+	},
+	["cls.priest.victory.w33.quiet.010"] = {
+		"fa tre passi, si ferma, dà una pacca alla bisaccia e riparte.",
+		"si avvia, si blocca, controlla di avere tutto, si riavvia.",
+		"fa per andare, poi si volta a controllare.",
+	},
+	["cls.priest.victory.w33.quiet.011"] = {
+		"ripete sottovoce il proprio nome, come chi prova una chiave nella serratura.",
+		"prova a dire il proprio nome. Calza.",
+	},
+	["cls.priest.victory.w33.quiet.012"] = {
+		"sta per dire qualcosa di solenne, e invece si gratta il mento.",
+		"alza un dito per fare un'osservazione. L'osservazione se n'è andata.",
+		"comincia una frase e la lascia andare.",
+	},
+	["cls.priest.victory.w33.quiet.013"] = {
+		"si china sulla bisaccia aperta e raddrizza tutto ciò che si è rovesciato.",
+		"rimette ordine nella bisaccia, cominciando dalle cose piccole.",
+	},
+	["cls.priest.victory.w33.quiet.014"] = {
+		"fissa un punto a lungo, poi ne ritorna sbattendo le palpebre.",
+		"guarda il vuoto finché non è il vuoto ad abbassare gli occhi.",
+	},
+	["cls.priest.victory.w33.quiet.015"] = {
+		"si gratta finalmente il naso, con l'aria di chi ci pensava dal primo colpo.",
+		"si occupa, alla buon'ora, di un prurito in mezzo alle scapole.",
+		"si gratta un gomito con vera devozione.",
+	},
+	["cls.priest.victory.w33.quiet.016"] = {
+		"abbassa le due maniche fino ai polsi con un solo gesto, come un sipario.",
+		"si aggiusta i polsini, il sinistro, poi il destro, e la faccenda è chiusa.",
+	},
+	["cls.priest.victory.w33.quiet.017"] = {
+		"annusa la propria manica e si pente della curiosità.",
+		"cerca da dove viene quell'odore di bruciato, cominciando dal proprio orlo.",
+	},
+	["cls.priest.victory.w33.quiet.018"] = {
+		"si piega in avanti, le mani sulle ginocchia, e per un po' si contempla gli stivali.",
+		"rimane {g:piegato|piegata} in due per un pezzo, e torna su con tutto il comodo.",
+	},
+	["cls.priest.victory.w33.quiet.019"] = {
+		"sposta il peso da un piede all'altro, come per decidere di quale fidarsi.",
+		"prova una gamba, poi l'altra, e infine le sceglie tutte e due.",
+		"dondola sui talloni, avanti e indietro.",
+	},
+	["cls.priest.victory.w33.quiet.020"] = {
+		"si sorprende ad avere ancora la faccia feroce, e la mette via.",
+		"abbandona il cipiglio, un sopracciglio per volta.",
+		"prova una faccia più mite.",
+	},
+	["cls.priest.victory.w33.quiet.021"] = {
+		"incrocia le braccia, si trova un'aria troppo severa, e le scioglie.",
+		"prova una posa comoda. C'è da lavorarci.",
+	},
+	["cls.priest.victory.w33.quiet.022"] = {
+		"gira attorno a un punto con riguardo, come si fa dove hanno appena lavato.",
+		"sceglie il giro più lungo, e posa i piedi senza far rumore.",
+	},
+	["cls.priest.victory.w33.quiet.023"] = {
+		"Tornano per primi i rumori piccoli. Una fibbia. Uno stivale. Io.",
+		"Ah, ecco il fruscio delle mie maniche. In quel baccano l'avevo perso.",
+	},
+	["cls.priest.victory.w33.quiet.024"] = {
+		"Prima di tutto questo avevo un pensiero a metà. Dove l'ho appoggiato?",
+		"Che cosa stavo facendo, prima? Qualcosa di noioso. Lo rivorrei.",
+		"Dov'ero {g:rimasto|rimasta}? No, sul serio, dove?",
+	},
+	["cls.priest.victory.w33.quiet.025"] = {
+		"Questo silenzio è più grande di quello di prima. O sono io che ci sto dentro in un altro modo.",
+		"C'era tutto questo silenzio anche prima? Non ci facevo più caso.",
+	},
+	["cls.priest.victory.w33.quiet.026"] = {
+		"Non ho fatto che guardare un bottone lento. Fra tante cose, proprio quello.",
+		"Dello scontro ricordo poco. Le pieghe della manica sinistra, invece, saprei disegnarle.",
+	},
+	["cls.priest.victory.w33.quiet.027"] = {
+		"Quant'è durato? Una strofa, o una cena intera?",
+		"Mi è sembrato lungo. Sembrano tutti lunghi, poi stanno in una frase.",
+	},
+	["cls.priest.victory.w33.quiet.028"] = {
+		"Nella bisaccia tintinna qualcosa che prima non tintinnava. Preferirei non aprirla.",
+		"Quello era il rumore di una cosa che diventa due. Nella mia borsa, si capisce.",
+		"Un tintinnio nuovo, nella borsa. Splendido.",
+	},
+	["cls.priest.victory.w33.quiet.029"] = {
+		"Questo stivale cigola. Ha sempre cigolato?",
+		"Uno stivale che cigola. Chissà come mi muovevo in silenzio.",
+		"Cigola. Sì, grazie, ho sentito.",
+	},
+	["cls.priest.victory.w33.quiet.030"] = {
+		"I colori rientrano dai bordi. Non li avevo visti uscire.",
+		"Riesco di nuovo a vedere di lato. Per un po' è esistito soltanto il davanti.",
+	},
+	["cls.priest.victory.w33.quiet.031"] = {
+		"Ero laggiù, all'inizio? Di tutto quel camminare non ricordo un passo.",
+		"I piedi mi hanno {g:spostato|spostata} senza chiedere il permesso.",
+	},
+	["cls.priest.victory.w33.quiet.032"] = {
+		"Nessuno spiega mai che faccia bisogna fare, dopo.",
+		"Che espressione avrò addosso? Nel dubbio, la cambio.",
+		"Posso smettere di fare il muso. Piano piano.",
+	},
+	["cls.priest.victory.w33.quiet.033"] = {
+		"Stavo contando qualcosa. Sono {g:arrivato|arrivata} a quattordici. Quattordici cosa?",
+		"Ho tenuto un conto preciso, e non ho idea di che cosa.",
+	},
+	["cls.priest.victory.w33.quiet.034"] = {
+		"Lascialo stare, il silenzio. Non c'è niente da riempire.",
+		"Per un minuto niente parole. Ne ho già usate parecchie.",
+		"Che resti tutto zitto. Parlando lo rovinerei.",
+	},
+	["cls.priest.victory.w33.quiet.035"] = {
+		"Ho voglia di mettere in ordine qualcosa. Qualunque cosa. Uno scaffale sarebbe l'ideale.",
+		"Mi è venuta voglia di piegare panni. Allora è proprio finita.",
+	},
+	["cls.priest.victory.w33.quiet.036"] = {
+		"Ma perché sto gridando? Ecco, questa è la mia voce solita.",
+		"Ho parlato troppo forte? Mi sa di sì. Per un po' bisbiglio.",
+	},
+	["cls.priest.victory.w33.quiet.037"] = {
+		"Tutto qui? Tutto qui.",
+		"Finito? Finito. Lo vorrei per iscritto.",
+	},
+	["cls.priest.victory.w33.quiet.038"] = {
+		"Per un minuto niente frasi brillanti da parte di nessuno. Me {g:compreso|compresa}.",
+		"Un minuto senza commenti, per cortesia.",
+	},
+	["cls.priest.victory.w33.quiet.039"] = {
+		"Ascolta. Niente. Che gran bel niente.",
+		"Si sente qualcosa? No. Appunto.",
+	},
+	["cls.priest.victory.w33.quiet.040"] = {
+		"Come fa una manica a rovesciarsi? Con me dentro, poi?",
+		"Questa fibbia stava dall'altra parte. Potrei giurarlo.",
+	},
+	["cls.priest.victory.w33.quiet.041"] = {
+		"Le domande a dopo. E niente che abbia dei numeri.",
+		"So rispondere sì o no. Per le frasi intere, più tardi.",
+	},
+	["cls.priest.victory.w33.quiet.042"] = {
+		"Chi mi ha spostato la bisaccia? Ah. Ce l'ho addosso.",
+		"Qui c'era un bottone. Ci tenevo, a quel bottone.",
+	},
+	["cls.priest.victory.w33.quiet.043"] = {
+		"C'è odore di strinato. Spero di non essere io.",
+		"Questa è stoffa bruciata. Speriamo non sia la mia.",
+	},
+	["cls.priest.victory.w33.quiet.044"] = {
+		"Lasciatemi guardare qualcosa di noioso, per un po'.",
+		"Mi ci vorrebbe un muro da fissare. Uno qualsiasi.",
+	},
+	["cls.priest.victory.w33.quiet.045"] = {
+		"Mi {g:sono morso|sono morsa} la lingua. Per una volta, non è un modo di dire.",
+		"Ahi. Il mio gomito. L'unica cosa che non avevo vista arrivare.",
+	},
+	["cls.priest.victory.w33.quiet.046"] = {
+		"Sottovoce, per favore. Di chiasso ce n'è stato a sufficienza.",
+		"Voci basse, per un po'. A cominciare dalla mia.",
+	},
+	["cls.priest.victory.w33.twohands.001"] = {
+		"Anche chi ha un giardino pota, mi dico. Solo che a lui la siepe non risponde per le rime.",
+		"Chiamiamola potatura. La siepe avrebbe da ridire.",
+	},
+	["cls.priest.victory.w33.twohands.002"] = {
+		"La gentilezza è il mestiere. Del carattere non ho mai parlato.",
+		"Ho una voce tanto dolce. La gente si ferma lì.",
+	},
+	["cls.priest.victory.w33.twohands.003"] = {
+		"Una porta fa entrare la gente e tiene fuori il resto, e nessuno la accusa di doppiezza.",
+		"Aprire, chiudere. Una porta fa tutt'e due le cose e non ci pensa su.",
+	},
+	["cls.priest.victory.w33.twohands.004"] = {
+		"Quelli che ho assistito mi lascerebbero ancora avvicinare, se avessero visto?",
+		"Chi dovrò consolare più avanti, è meglio che questa scena non l'abbia vista.",
+	},
+	["cls.priest.victory.w33.twohands.005"] = {
+		"Dopo questo, vorrei fare una cosa innocua. Piegare un panno. Raddrizzare una sedia.",
+		"Datemi qualcosa da piegare. Qualsiasi cosa.",
+	},
+	["cls.priest.victory.w33.twohands.006"] = {
+		"si rimette la faccia gentile un pezzo per volta: prima la fronte, poi la bocca, gli occhi per ultimi.",
+		"infila le braccia nelle maniche, e chi potrebbe mai averne paura?",
+	},
+	["cls.priest.victory.w33.twohands.007"] = {
+		"Mi preoccupa il silenzio che mi si fa dentro. È lo stesso che porto al capezzale di chi sta male.",
+		"Che calma, per tutto il tempo. Da dove mi viene, una calma così?",
+	},
+	["cls.priest.victory.w33.twohands.008"] = {
+		"La gentilezza va difesa, dico. Comodo, che a difenderla e a giudicare sia sempre io.",
+		"Difendo ciò che amo. Bella frase, utile. Dovrei badare a quante volte la uso.",
+	},
+	["cls.priest.victory.w33.twohands.009"] = {
+		"Il sale conserva e il sale brucia. A nessuno viene in mente di farlo scegliere.",
+		"Nel mio impasto ci dev'essere parecchio sale.",
+	},
+	["cls.priest.victory.w33.twohands.010"] = {
+		"Conforto su una pagina, rovina su quella dopo, e non perdo mai il segno. Ma chi l'ha rilegato, questo libro?",
+		"Stesso libro, due capitoli. E leggo pure bene.",
+	},
+	["cls.priest.victory.w33.twohands.011"] = {
+		"Ho pazienza, sì. Non vuol dire che non mordo.",
+		"Ci metto molto ad arrabbiarmi. Ma ci arrivo.",
+		"Lo chiedo per favore. Una volta.",
+	},
+	["cls.priest.victory.w33.twohands.012"] = {
+		"si schiarisce la gola e prova piano la voce buona, quella che consola, come per vedere se c'è.",
+		"prova un sorriso benevolo, lo tiene un momento, e lo rimette via: funziona.",
+	},
+	["cls.priest.victory.w33.twohands.013"] = {
+		"Dico che ogni vita è preziosa, e ci credo. Ci credevo anche poco fa, dall'inizio alla fine.",
+		"Ogni vita ha un valore, dico sempre. Per un po' lo dirò a voce più bassa.",
+	},
+	["cls.priest.victory.w33.twohands.014"] = {
+		"Questo è un talento o un avvertimento? Lo chiederei, se fossi {g:certo|certa} di voler sapere.",
+		"Lo chiamerebbero un dono. Di che genere?",
+	},
+	["cls.priest.victory.w33.twohands.015"] = {
+		"Due mestieri, un grembiule solo. Vorrei sapere quale dei due ha sparso la voce sul mio conto.",
+		"Ho due mestieri, e mi chiedono sempre di uno. Lascio che scelgano loro.",
+	},
+	["cls.priest.victory.w33.twohands.016"] = {
+		"Un tempo, dopo, tremavo. Quello che è venuto al posto del tremito non so se mi piace.",
+		"Mi costa meno di una volta. Vorrei sapere chi paga la differenza.",
+	},
+	["cls.priest.victory.w33.twohands.017"] = {
+		"I vivi si aspettano chi guarisce oppure un orrore. Io gli risparmio la fatica di indovinare.",
+		"Morte, devozione e pericolo. Dovrei farmelo ricamare.",
+	},
+	["cls.priest.victory.w33.twohands.018"] = {
+		"Faccio anche matrimoni.",
+		"E adesso si torna a essere adorabili.",
+		"Guardate: un attimo, e torno una persona a modo.",
+	},
+	["cls.priest.victory.w33.twohands.019"] = {
+		"Che animo tenero, dice la gente. Anche il pane, sotto la crosta.",
+		"A chi è di pasta molle serve una crosta dura. La mia è venuta fin troppo croccante.",
+	},
+	["cls.priest.victory.w33.twohands.020"] = {
+		"Ripeto che mi difendo e basta. Ha le braccia lunghe, la mia difesa.",
+		"La chiamo difesa. Ai guai, però, è andata incontro a piedi.",
+	},
+	["cls.priest.victory.w33.twohands.021"] = {
+		"si toglie dal viso l'aria severa, e non ha fretta di sceglierne un'altra.",
+		"si strofina col pollice la piega dura della bocca, finché non si ammorbidisce.",
+	},
+	["cls.priest.victory.w33.twohands.022"] = {
+		"Della mia rabbia mi spaventano le buone maniere.",
+		"Ce l'ho anch'io, il caratteraccio. Lo tengo piegato, insieme alla biancheria buona.",
+	},
+	["cls.priest.victory.w33.twohands.023"] = {
+		"Portatemi qualcosa di rotto. Dell'altra faccenda ne ho abbastanza.",
+		"Adesso vorrei aggiustare qualcosa. Qualunque cosa. Un secchio.",
+	},
+	["cls.priest.victory.w33.twohands.024"] = {
+		"Chiedo forza, e non dico mai per farne cosa. Chi ascolta, ormai, l'avrà capito.",
+		"Le parole non chiedono mai a che mi servono. Una volta, almeno, vorrei che lo facessero.",
+	},
+	["cls.priest.victory.w33.twohands.025"] = {
+		"sospira come chi è stato interrotto nel mezzo di una gentilezza, e cerca dove l'aveva lasciata.",
+		"sfodera uno sguardo innocente. Di quelli fatti bene.",
+	},
+	["cls.priest.victory.w33.twohands.026"] = {
+		"Al mondo rimedierò. Due buone azioni, piccole, e senza testimoni.",
+		"Adesso devo una gentilezza a qualcuno. Al primo che passa.",
+	},
+	["cls.priest.victory.w33.twohands.027"] = {
+		"Dicevamo? Ah, sì. Pace a tutti.",
+		"E con questo la predica è finita.",
+		"Domande sulla lettura?",
+	},
+	["cls.priest.victory.w33.twohands.028"] = {
+		"Questa era l'altra metà del lavoro.",
+		"Sgradevole, ma andava fatto. Passiamo oltre.",
+		"Preferisco le visite ai malati.",
+	},
+	["cls.priest.victory.w33.twohands.029"] = {
+		"allenta la mascella e disfa un pugno.",
+		"sbatte le palpebre due volte, e torna al suo mestiere di curare.",
+		"mette via la voce dura.",
+	},
+	["cls.priest.victory.w33.twohands.030"] = {
+		"Sono {g:nato|nata} per curare. Eppure.",
+		"Mi riesce bene anche questo. Ahimè.",
+	},
+	["cls.priest.victory.w33.winner.001"] = {
+		"Mi sto scoprendo un sorriso in faccia, e nessuno ha raccontato barzellette.",
+		"Questo è un ghigno. Via, si rimette a posto.",
+	},
+	["cls.priest.victory.w33.winner.002"] = {
+		"Si metta agli atti: un portento. Per poco. Verso la fine.",
+		"Un momento magnifico l'ho avuto anch'io. Spero si sia visto.",
+		"Magistrale. A tratti.",
+	},
+	["cls.priest.victory.w33.winner.003"] = {
+		"comincia un gesto di trionfo e a metà strada lo trasforma in una grattatina al collo.",
+		"alza il pugno della vittoria, ma solo fino alla cintura.",
+	},
+	["cls.priest.victory.w33.winner.004"] = {
+		"Parlare prima. Allargare i piedi. Il panico, dopo.",
+		"Tre cose da correggere: meno fretta, più spazio, e zitta la lingua mentre lavoro.",
+	},
+	["cls.priest.victory.w33.winner.005"] = {
+		"Tutto secondo i piani. Il piano era farsi venire un'idea.",
+		"Se qualcuno chiede, era tutto voluto.",
+		"L'ho fatto apposta. In buona parte.",
+	},
+	["cls.priest.victory.w33.winner.006"] = {
+		"Continuo a cercare il rimorso, come la lingua quando va a cercare un dente che manca.",
+		"Non dovrei starci un po' peggio?",
+	},
+	["cls.priest.victory.w33.winner.007"] = {
+		"ripercorre lo scontro a ritroso, muovendo le labbra, e si ferma due volte allo stesso punto.",
+		"fa tre passi, si gira, e guarda male il posto dove conveniva mettersi.",
+	},
+	["cls.priest.victory.w33.winner.008"] = {
+		"Metà era fortuna. Mi piacerebbe sapere quale metà.",
+		"La fortuna ha fatto la sua parte. Spero solo che non tenga i conti.",
+		"Se succede due volte, la chiamerò bravura.",
+	},
+	["cls.priest.victory.w33.winner.009"] = {
+		"L'orgoglio è arrivato per primo. La vergogna va più piano, ma conosce l'indirizzo.",
+		"Ecco l'orgoglio. Quell'altra arriverà con calma.",
+	},
+	["cls.priest.victory.w33.winner.010"] = {
+		"Non ho una gran forza. È che ad andarmene sono {g:negato|negata}.",
+		"Chiamatela testardaggine. A quel nome risponde.",
+	},
+	["cls.priest.victory.w33.winner.011"] = {
+		"alza il mento, ci ripensa, e lo riabbassa di una tacca.",
+		"per un momento si fa più {g:alto|alta} del solito, poi restituisce il dito in più.",
+	},
+	["cls.priest.victory.w33.winner.012"] = {
+		"Come la racconterò, questa? Con onestà, spero. Dall'altra parte nessuno può più smentirmi.",
+		"È rimasta una versione sola, la mia. Andiamoci piano.",
+	},
+	["cls.priest.victory.w33.winner.013"] = {
+		"La modestia mi vieta di dire com'è andata. A meraviglia.",
+		"Non sta a me vantarmi. Se però qualcuno volesse farlo al posto mio.",
+	},
+	["cls.priest.victory.w33.winner.014"] = {
+		"Avevo in programma di morire di paura. Non c'è stato il tempo.",
+		"La paura ha avuto ragione due volte. Dovrei ringraziarla, ma poi si monta la testa.",
+	},
+	["cls.priest.victory.w33.winner.015"] = {
+		"inclina la testa come chi assaggia il brodo, e a quanto pare lo trova un po' salato.",
+		"soppesa tutta la faccenda con la mano aperta, e la mano oscilla: così così.",
+	},
+	["cls.priest.victory.w33.winner.016"] = {
+		"Questa è sistemata. Adesso fatemi andare a servire a qualcosa.",
+		"Basta vittorie. Ho da fare.",
+	},
+	["cls.priest.victory.w33.winner.017"] = {
+		"L'idea migliore mi è venuta adesso. Si scusa del ritardo.",
+		"Ah. Ecco cosa dovevo fare.",
+	},
+	["cls.priest.victory.w33.winner.018"] = {
+		"Fateci pure una canzone. La parte centrale si può saltare.",
+		"Quando lo si racconterà, ricordate che svettavo.",
+		"Nel racconto nessuno strilla. Intesi?",
+	},
+	["cls.priest.victory.w33.winner.019"] = {
+		"Una parola buona l'avevo tenuta da parte. Non è servita, ed è la cosa che mi fa più piacere.",
+		"Mi avanza una parola. Si chiama buona amministrazione.",
+	},
+	["cls.priest.victory.w33.winner.020"] = {
+		"Quanto sarà durato? A me è parso una lite per soldi.",
+		"Sembrava non finire più. Capita agli scontri brutti, e alle prediche belle.",
+	},
+	["cls.priest.victory.w33.winner.021"] = {
+		"La veste. Tutti vedono la veste e si rilassano.",
+		"Di chi prega non si preoccupa nessuno. Meglio così.",
+	},
+	["cls.priest.victory.w33.winner.022"] = {
+		"si dà una pacca sulla spalla, una sola, e poi guarda con severità la mano colpevole.",
+		"accenna un inchino, piccolissimo, rivolto a nessuno in particolare.",
+		"agita un dito verso se {g:stesso|stessa}. Non sembra un rimprovero troppo serio.",
+	},
+	["cls.priest.victory.w33.winner.023"] = {
+		"Di questo non vado {g:fiero|fiera}. Del lavoro pulito, sì. Tra le due cose c'è una parete sottile.",
+		"Orgoglio, e va bene. Che almeno mi metta in imbarazzo.",
+	},
+	["cls.priest.victory.w33.winner.024"] = {
+		"Niente applausi, per cortesia. Poi non la smetto più.",
+		"Grazie, troppo buoni. Sarò insopportabile per un bel pezzo.",
+	},
+	["cls.priest.victory.w33.winner.025"] = {
+		"A chiunque altro che avesse appena fatto lo stesso, che direi? Parole più gentili di queste.",
+		"A un'altra persona lo perdonerei, se me lo chiedesse. Io non me lo sono chiesto.",
+	},
+	["cls.priest.victory.w33.winner.026"] = {
+		"Avevo pronto un discorso per il finale. Adesso suona un po' magro.",
+		"Era prevista una bella frase di chiusura. Pazienza.",
+	},
+	["cls.priest.victory.w33.winner.027"] = {
+		"apre la bocca per vantarsi, sembra già sentire l'effetto, e la richiude.",
+		"canticchia due note allegre e smette, come chi si accorge di farlo in biblioteca.",
+	},
+	["cls.priest.victory.w33.winner.028"] = {
+		"Dirò che non avevo scelta. Una piccola c'era. L'ho scavalcata.",
+		"Non avevo scelta, dico. L'ho detto un po' troppo in fretta.",
+	},
+	["cls.priest.victory.w33.winner.029"] = {
+		"La prossima volta, meno svolazzi.",
+		"Meno chiacchiere, la prossima. Stavo per perdermi.",
+		"Da ricordare: la pausa a effetto era troppo lunga.",
+	},
+	["cls.priest.victory.w33.winner.030"] = {
+		"Chi sta in silenzio sembra innocuo. Un errore che non ho mai corretto a nessuno.",
+		"Dal silenzio si mira bene.",
+	},
+	["cls.priest.victory.w33.winner.031"] = {
+		"pare sul punto di mostrarsi {g:contento|contenta}, poi {g:dispiaciuto|dispiaciuta}, e alla fine si riannoda un laccio.",
+		"ha in faccia due espressioni insieme, tutte e due fuori misura.",
+	},
+	["cls.priest.victory.w33.winner.032"] = {
+		"Ho vinto. La parola mi sta in testa come il cappello di qualcun altro.",
+		"E così ho vinto. C'è qualcosa che si fa, in questi casi?",
+	},
+	["cls.priest.victory.w33.winner.033"] = {
+		"Ha funzionato, ed è il modo peggiore per imparare. Su quel che funziona non studia nessuno.",
+		"Ho vinto male. La vittoria lo copre: meglio guardare subito.",
+	},
+	["cls.priest.victory.w33.winner.034"] = {
+		"Accetto metà del merito. La metà più grossa.",
+		"A ciascuno il suo merito. Il grosso da questa parte, grazie.",
+	},
+	["cls.priest.victory.w33.winner.035"] = {
+		"Che contentezza. Ecco, l'ho pensato. Non mi è caduto niente in testa.",
+		"Un minuto di contentezza mi spetta. Lo prendo intero.",
+	},
+	["cls.priest.victory.w33.winner.036"] = {
+		"Chissà che faccia facevo, per tutto il tempo. Niente di ispirato, temo.",
+		"Dovevo avere un aspetto tremendo. Bene così.",
+	},
+	["cls.priest.victory.w33.winner.037"] = {
+		"Niente complimenti. Datemi piuttosto qualcosa da fare.",
+		"Gli elogi mi fanno prudere. Teneteli da parte.",
+	},
+	["cls.priest.victory.w33.winner.038"] = {
+		"conta qualcosa in silenzio, si ferma, e ricomincia da capo con meno indulgenza.",
+		"traccia nell'aria una riga con un dito, come chi depenna una voce da un elenco.",
+	},
+	["cls.priest.victory.w33.winner.039"] = {
+		"Su questo non canterà nessuno. Ci ho messo troppa prudenza.",
+		"Con la prudenza si vince, ma non ci si fa una ballata. E dire che l'avrei fischiettata.",
+	},
+	["cls.priest.victory.w33.winner.040"] = {
+		"Ho tenuto la calma per tutto il tempo. Le urla erano tecnica.",
+		"Non era uno strillo. Era punteggiatura.",
+		"Nervi di ferro. Un po' storti.",
+	},
+	["cls.priest.victory.w33.winner.041"] = {
+		"Quanta generosità mi viene, adesso che è finita. Potevo pensarci prima.",
+		"La mia clemenza arriva sempre alla fine, bella riposata.",
+	},
+	["cls.priest.victory.w33.winner.042"] = {
+		"si toglie dalla manica un granello di gloria. O forse era polvere.",
+		"si mette in posa come per un ritratto, e aspetta il pittore un po' più del dovuto.",
+	},
+	["cls.priest.victory.w33.winner.043"] = {
+		"Bene. Che altro c'è?",
+		"Qui ho finito. Dove c'è bisogno?",
+		"Un guaio in meno. Sotto il prossimo.",
+	},
+	["cls.priest.victory.w33.winner.044"] = {
+		"Senza odio è stato più facile. È meglio, o è parecchio peggio?",
+		"Tutto questo senza arrabbiarmi mai. Qualcuno dovrebbe impensierirsi. Io, credo.",
+	},
+	["cls.priest.victory.w33.winner.045"] = {
+		"Diciamo che mi sono {g:messo|messa} in un punto audace. Stupido era libero anche lui.",
+		"Posto sbagliato, risultato giusto. Non scordiamoci il primo.",
+	},
+	["cls.priest.victory.w33.winner.046"] = {
+		"se ne sta {g:dritto|dritta} e {g:severo|severa}, come chi deve giudicare una persona sola: se {g:stesso|stessa}.",
+		"si guarda a lungo gli stivali, come se toccasse a loro parlare per primi.",
+	},
+	["cls.priest.victory.w33.winner.047"] = {
+		"Dopo tanti anni preparo ancora le scuse. Solo che non so mai a chi presentarle.",
+		"Vincere non mi stupisce più da un pezzo. Esserne {g:contento|contenta}, invece, sì.",
+	},
+	["cls.priest.victory.w33.winner.048"] = {
+		"Speravo di essere ormai troppo in là con gli anni. A quanto pare sto solo migliorando.",
+		"Dopo tanti anni, miglioro ancora. C'è da allarmarsi.",
+	},
+	["cls.priest.victory.w33.winner.049"] = {
+		"La morte non mi ha impedito di migliorare.",
+		"Niente male, per chi è già stato sottoterra.",
+	},
+	["cls.priest.victory.w33.winner.050"] = {
+		"muove appena le labbra: niente male.",
+		"annuisce, come chi compra e non vuole ammettere che la merce è buona.",
+		"fa spallucce davanti al proprio successo.",
+	},
+	["cls.priest.victory.w33.winner.051"] = {
+		"Sono {g:stato|stata} io? Proprio tutto?",
+		"Continuo a guardarmi intorno in cerca di chi è stato.",
+		"Ma chi era, poco fa? Dovrebbero presentarci.",
+	},
+	["cls.priest.victory.w33.winner.052"] = {
+		"E se fosse andata al contrario? Avrei imparato moltissimo, e troppo tardi.",
+		"Che cosa ha fatto la differenza? Un capello. Vorrei tenermelo, quel capello.",
+	},
+	["cls.priest.victory.w33.winner.053"] = {
+		"La vittoria. Me la facevo più grande.",
+		"Mi aspettavo le trombe.",
+		"Sarebbe questo, il trionfo? La sedia è compresa?",
+	},
+	["cls.priest.victory.w33.winner.054"] = {
+		"si concede un sorriso piccolo, e lo consuma in fretta.",
+		"sorride, si ricorda il contegno, smette.",
+	},
+	["cls.priest.victory.w33.winner.055"] = {
+		"Dentro, nessuna festa. Solo qualcuno che spazza.",
+		"Cercavo il trionfo, e al suo posto ho trovato seduto il sollievo.",
+	},
+	["cls.priest.victory.w33.winner.056"] = {
+		"È andata meglio dell'altra volta. E peggio di quanto dirò.",
+		"Buono da tenere. Da insegnare, no.",
+		"Ho fatto di peggio, e me ne vantavo di più.",
+	},
+	["cls.priest.victory.w33.winner.057"] = {
+		"conta gli errori fino al pollice, e stabilisce che il resto era stile.",
+		"fa una smorfia a un dettaglio dello scontro, poi lascia correre.",
+	},
+	["cls.priest.victory.w33.winner.058"] = {
+		"A chi cura nessuno chiede mai delle vittorie. E dire che avrei la risposta pronta.",
+		"Chiedetemi com'è andata. Qualcuno. Chiunque.",
+	},
+	["cls.priest.victory.w33.winner.059"] = {
+		"Io mi piego. Del resto, chiedete a quello lì.",
+		"Provate a spingere una persona tranquilla. Provate, provate.",
+	},
+	["cls.priest.victory.w33.winner.060"] = {
+		"Chi gioca dice di non lodare mai i dadi ancora caldi. Li loderò sottovoce.",
+		"Fortuna. Non diciamolo forte: è vanitosa.",
+	},
+	["cls.priest.victory.w33.winner.061"] = {
+		"Preghiera, pazienza e qualche calcio.",
+		"Il mio metodo? Sperare ad alta voce.",
+		"Il segreto è la postura.",
+	},
+	["cls.priest.victory.w33.winner.062"] = {
+		"resta un po' in mezzo, come chi deve decidere se festeggiare o no.",
+		"cerca con gli occhi la prossima preoccupazione, e pare quasi di buon umore.",
+	},
+	["cls.priest.victory.w33.winner.063"] = {
+		"Adesso: rendermi utile. Poi mandar giù l'orgoglio. In quest'ordine.",
+		"E ora le cose di tutti i giorni. Più difficili, e lì non si vince mai.",
+	},
+	["cls.priest.victory.w33.winner.064"] = {
+		"fa un inchino minuscolo all'aria, che lo prende bene.",
+		"raddrizza le spalle come per ricevere una medaglia. Non arriva.",
+		"si spolvera i palmi, con un certo gusto teatrale.",
+	},
+	["cls.priest.victory.w33.winner.065"] = {
+		"Umiltà. Umiltà. Umiltà. Niente, non attacca.",
+		"Tra un minuto torno {g:modesto|modesta}.",
+	},
+	["cls.priest.victory.w33.winner.066"] = {
+		"Oh, che bello. Si può dire? È stato bello.",
+		"Ah! No, chiedo scusa. Ah!",
+		"Mi è piaciuta una parte. Quella in cui è finita.",
+	},
+	["cls.priest.victory.w33.winner.067"] = {
+		"Le ginocchia erano per andarsene. Sono finite in minoranza.",
+		"La paura è venuta con me. Guidare, non guidava lei.",
+	},
+	["cls.priest.victory.w33.winner.068"] = {
+		"Che resti agli atti: ha cominciato l'altra parte.",
+		"È stata una provocazione. Scrivetelo in cima.",
+	},
+	["cls.priest.victory.w33.winner.069"] = {
+		"rifà piano l'ultimo gesto, ci trova il difetto, e lo rifà senza.",
+		"mormora una parola in tre modi diversi, finché il terzo non convince.",
+	},
+	["cls.priest.victory.w33.winner.070"] = {
+		"Dovrei esercitarmi a perdere con eleganza. Un'altra volta, magari.",
+		"Dall'inizio alla fine, nemmeno un momento elegante. Vale lo stesso.",
+	},
+	["cls.priest.victory.w33.winner.071"] = {
+		"tossicchia con modestia.",
+		"cerca di avere l'aria di chi lo fa tutti i giorni.",
+		"si studia le unghie con grande indifferenza.",
+	},
+	["cls.priest.victory.w33.winner.072"] = {
+		"Ho fatto bene. Per una volta, diciamolo chiaro.",
+		"Un lavoro pulito. Posso dirlo?",
+		"Complimenti a me. Tanto non sente nessuno.",
+	},
+	["cls.priest.victory.w33.winner.073"] = {
+		"Goffo. Efficace. Goffo.",
+		"L'inciampo non l'ha visto nessuno, spero.",
+		"Mi do la sufficienza. Stiracchiata.",
+	},
+	["cls.priest.victory.w33.winner.074"] = {
+		"si prova addosso la vittoria, e la trova un po' larga di spalle.",
+		"pare avere un moto d'orgoglio. Poi pare ripensarci.",
+		"guarda che cosa ha vinto, e pare non sapere dove metterlo.",
+	},
 ]==])
