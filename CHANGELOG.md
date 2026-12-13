@@ -8,6 +8,49 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W33: the priest (issue #138)
+
+The thirty-third content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Priest** (2,974
+texts), conditions `class` and `castOnSelf`. The need model asked for `heal` on oneself 1,154, `heal` on someone else 1,124
+and `victory` 696. **1,330 intentions, 2,974 texts per language**, thirteen parallel writer subagents (authors
+`ai-w33-<unit>`, Opus at medium effort), written to the exact need of each pool, through the archive (drafts, `cli dups
+--state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids
+`cls.priest.<event>.w33.<family>.NNN`, families new to the priest. The addon goes from 41,410 to **42,740 intentions** and
+from 98,542 to **101,516 texts per language**. [Review sheet](docs/content/reviews/W33.md).
+
+- **Added: the priest** (`base_classes`, 1,330 intentions): `heal` on oneself in five angles (the body being mended, felt from
+  inside; the priest as its own worst patient; reckoning what a mend costs and buys; the words of asking for oneself; nerve and
+  stubbornness), `heal` on someone else in five (instructions to the healed; teasing and mock bills; the healer's eye and
+  timing; what giving does to the giver; wishes and promises) and `victory` in three (the first minute after; a word for the
+  fallen foe; the healer who has won a fight).
+- **Short lines.** Every rule of the wave, heals included, has a variant of at most 80 bytes in both languages (ADR 0056), and
+  851 of the 2,974 English texts are 40 bytes or less: a heal fires often and in the middle of a fight.
+- **No line claims more than the event.** A heal line says neither which spell it was nor that the hurt is all gone, and one on
+  oneself never says that nobody else was healed (Prayer of Healing has no target, so it counts as a cast on oneself); one on
+  someone else gives the healed no gender, body or name, since it may be somebody's wolf. A victory line knows only that a foe died.
+  Every heal on oneself excludes the potion and the healthstone, which fire the same event.
+- **Faith only with its race.** A bare line names no deity; 86 intentions (185 texts) ask for a race: the Light for humans,
+  dwarves and Forsaken, Elune for night elves, the loa for trolls, and the pain of holy healing for the Forsaken. Lines about
+  breath, heartbeat, hunger or sleep exclude the Forsaken (65 texts). So a human priest hears 2,817 of the 2,974 texts, a troll 2,836, a
+  Forsaken 2,799: the need model counts every line of the class for all of them.
+- **Where they went:** all 1,330 in the `base_classes` source of `Texts/Classes/Priest.lua`, race lines included (a rule that
+  asks a class goes to the class file), in both languages. Loaded offline as the client does, a hunter gets none.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): the pools cannot fire (the need model
+  still asks for both).
+- **Gap after W33:** soft and strict 0; random gap **178,267** (was 181,241). **62 waves** left. The next row is the rogue (2,974);
+  the priest's last 2,950 texts moved to row W11 and hold no more heals.
+- **Measured.** M2 pick 35.3 thousand Lua instructions (p95 59.2; reference 36.4, gate 54.6). `bench_pool` 1x 35.9 / 4x 36.9 /
+  16x 34.7 (0.97 times; gate 1.25). `bench_scale`, main -> W33: memory 82.1 -> 82.7 MB, B/rule 10k 948 -> 938, 50k 1,193 ->
+  1,183; pick 25.0 -> 25.0 kinstr. Twenty simulated hours with priest characters, seeds 1-5 (the bench healed only for a
+  paladin: here 70% of the fights have a heal, half on oneself and half on a friend, and 40% are followed by one on oneself),
+  first exact repetition and repeated share: human 9.8 -> 11.1 h (1.4% -> 1.2%), dwarf 10.5 -> 9.4 h (1.2% both), night elf
+  11.2 -> 12.2 h (1.4% both), troll 10.5 -> 11.7 h (1.1% -> 1.0%), Forsaken 10.7 -> 10.6 h (1.1% -> 1.2%); all five 10.5 ->
+  11.0 h, 1.2% both: unchanged within the noise of the seeds. Among the priest's heal lines alone: 349 -> 971 spoken in the 25
+  runs, repeats 2 (0.57%) -> 1 (0.10%), the first one at 17.2 -> 19.9 h. What repeats first is still the `muse` of the starting
+  zones (24 of 25 runs). `bench_trial`'s own characters are unchanged (seeds 1-3: orc warrior 12.5 h / 1.4%, troll mage
+  9.1 h / 1.4%, human paladin 8.8 h / 1.9%, the same on main).
+- **Tests:** counts: base intentions 42740, lines loaded 42747, `base_classes` 11233; README totals.
+
 ### Content wave W32: the hunter (issue #138)
 
 The thirty-second content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Hunter**
