@@ -338,6 +338,15 @@ EventBus:AddSource("UNIT_SPELLCAST_SENT", { unit = "player", normalize = functio
 	return "SPELL_SENT", { castGUID = castGUID, target = target, spellID = spellID }, { key = castGUID }
 end })
 
+-- only a profession craft is published: the client says it while the cast runs, not when it ends. A client that does
+-- not say (no event, no UnitCastingInfo, a secret value) publishes nothing, and the cast is read by its name as before
+EventBus:AddSource("UNIT_SPELLCAST_START", { unit = "player", normalize = function(unit, castGUID)
+	if unit ~= "player" then return nil end
+	castGUID = Compat.Readable(castGUID)
+	if not castGUID or Compat:IsCraftCast(castGUID) ~= true then return nil end
+	return "CRAFT_START", { castGUID = castGUID }, { key = castGUID }
+end })
+
 EventBus:AddSource("UNIT_SPELLCAST_SUCCEEDED", { unit = "player", normalize = function(unit, castGUID, spellID)
 	if unit ~= "player" then return nil end
 	castGUID, spellID = Compat.Readable(castGUID), Compat.Readable(spellID)

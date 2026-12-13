@@ -8,6 +8,16 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Fix: low-health lines only in combat, crafts are not heals or preparations
+
+- **Fixed:** `lowhp` spoke outside a fight, after a fall or with a poison that outlasted it, at a foe that was not there.
+  It now speaks only in combat; a fight that starts with health already under 30% speaks at its first health change. As
+  a result, `wounded_arrival` and `hard_won_level` count only low health met in a fight.
+- **Fixed:** brewing a healing potion counted as a heal and making a poison as a weapon preparation, because a spell is
+  read by its name. A profession craft (`isTradeskill` of `UnitCastingInfo`, read at `UNIT_SPELLCAST_START` and matched
+  by cast id) now fires neither `heal` nor `buff`; drinking the potion and applying the poison still do. Where the
+  client does not give the sign, nothing changes. Not tried in the client (G1 checklist, FX12).
+
 ### Content wave W34: the rogue, second row (issue #138)
 
 The thirty-fourth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Rogue** (2,974

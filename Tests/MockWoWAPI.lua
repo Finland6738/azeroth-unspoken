@@ -102,7 +102,7 @@ VALID_EVENTS = {}
 for _, e in ipairs({ "ADDON_LOADED", "PLAYER_LOGIN", "PLAYER_ENTERING_WORLD", "ZONE_CHANGED_NEW_AREA",
 	"PLAYER_REGEN_DISABLED", "PLAYER_REGEN_ENABLED", "UNIT_HEALTH", "PLAYER_DEAD", "PLAYER_ALIVE",
 	"PLAYER_UNGHOST", "PLAYER_LEVEL_UP", "PLAYER_TARGET_CHANGED", "UNIT_SPELLCAST_SENT",
-	"UNIT_SPELLCAST_SUCCEEDED", "ADDON_RESTRICTION_STATE_CHANGED",
+	"UNIT_SPELLCAST_START", "UNIT_SPELLCAST_SUCCEEDED", "ADDON_RESTRICTION_STATE_CHANGED",
 	-- relazioni (S6b)
 	"GOSSIP_SHOW", "GOSSIP_CLOSED", "QUEST_GREETING", "QUEST_DETAIL", "QUEST_PROGRESS", "QUEST_COMPLETE", "QUEST_FINISHED",
 	"QUEST_ACCEPTED", "QUEST_TURNED_IN", "MERCHANT_SHOW", "MERCHANT_CLOSED", "TAXIMAP_OPENED", "TRAINER_SHOW",
@@ -169,6 +169,13 @@ function UnitSex(u) local t = Subject(u or "player"); return t and t.sex end
 function UnitLevel(u) local t = Subject(u); return t and t.level end
 function UnitHealth(u) local t = Subject(u); return t and t.hp end
 function UnitHealthMax(u) local t = Subject(u); return t and t.hpMax end
+-- P.casting: the cast in progress, { name, castID, craft } (nil = none); craft is isTradeskill
+function UnitCastingInfo(u)
+	local t = Subject(u)
+	local c = t and t.casting
+	if not c then return nil end
+	return c.name, c.name, 0, 0, 0, c.craft, c.castID, false, 0
+end
 function UnitAffectingCombat(u) if u == "player" then return P.combat end local t = Subject(u); return t and t.combat or false end
 function InCombatLockdown() return P.combat end
 -- P.dead: morto, col corpo a terra; P.ghost: spirito rilasciato (fantasma). Un fantasma non è "dead" per UnitIsDead,
