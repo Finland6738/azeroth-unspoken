@@ -39,6 +39,10 @@ local released = false
 local sentTargets = {}   -- [castGUID] = nome del bersaglio
 local sentCount = 0
 local MAX_SENT = 16      -- lanci in attesa di esito: i falliti o interrotti non devono accumularsi (issue #9)
+-- profession crafts being cast ([castGUID] = true): their spell has the name of what they make ("Healing Potion",
+-- "Instant Poison"), so the name alone would read the craft as drinking or applying it
+local crafts = {}
+local craftCount = 0
 
 -- incantesimi che non meritano mai una frase
 local SKIP = {
@@ -180,8 +184,22 @@ function handlers.SPELL_SENT(env)
 	sentTargets[c.castGUID] = c.target
 end
 
+function handlers.CRAFT_START(env)
+	local guid = env.context.castGUID
+	if not guid or crafts[guid] then return end
+	-- failed or interrupted crafts never end: as for SPELL_SENT, only the last ones count
+	if craftCount >= MAX_SENT then crafts, craftCount = {}, 0 end
+	crafts[guid] = true
+	craftCount = craftCount + 1
+end
+
 function handlers.SPELL_CAST(env)
 	local c = env.context
+	local craft = c.castGUID and crafts[c.castGUID]
+	if craft then
+		crafts[c.castGUID] = nil
+		craftCount = craftCount - 1
+	end
 	local target = c.castGUID and sentTargets[c.castGUID]
 	ForgetSent(c.castGUID)
 	local name = c.spell
@@ -212,6 +230,8 @@ function handlers.SPELL_CAST(env)
 	elseif inCombat then
 		event = "attack"
 	end
+	-- a craft is neither a heal nor a preparation, whatever the name of the thing made
+	if craft and (event == "heal" or event == "buff") then return end
 	-- incantesimi generici fuori combattimento (mestieri, oggetti...) restano muti
 	if event then Fire(event, extra) end
 end
@@ -241,7 +261,9 @@ function handlers.HEALTH_CHANGED(env)
 	local c = env.context
 	-- salute nascosta dal client: nessuna decisione
 	if lowHpDone or c.deadOrGhost or c.hp == nil then return end
-	if c.hp < 0.3 then
+	-- only in a fight: after a fall, or with a poison that outlasts it, there is no foe to shout at. Outside combat
+	-- the flag stays unset, so a fight that starts under 30% still speaks at its first health change
+	if c.hp < 0.3 and InCombat() then
 		lowHpDone = true
 		Fire("lowhp")
 	end

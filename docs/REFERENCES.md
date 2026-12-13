@@ -30,7 +30,7 @@ The GDD rules (§13, §22) still apply: the final source is always the installed
 | `CombatLogGetCurrentEventInfo` | **absent**: do not base anything on the combat log (GDD §2.3) |
 | `C_Secrets.HasSecretRestrictions`, `C_Secrets.ShouldAurasBeSecret`, `issecrettable`, `hasanysecretvalues`, `canaccesssecrets` | present: Compat uses them to know whether secret values are active |
 | `UnitHealth` | the parameter is of type `UnitTokenPvPRestrictedForAddOns`: for some units the value may be limited |
-| Events `UNIT_SPELLCAST_SENT/SUCCEEDED`, `PLAYER_REGEN_DISABLED/ENABLED`, `PLAYER_DEAD`, `PLAYER_ALIVE`, `PLAYER_UNGHOST`, `PLAYER_LEVEL_UP`, `ZONE_CHANGED_NEW_AREA`, `UNIT_HEALTH`, `GOSSIP_SHOW`, `MERCHANT_SHOW`, `QUEST_DETAIL`, `QUEST_COMPLETE`, `QUEST_ACCEPTED`, `QUEST_TURNED_IN`, `CHAT_MSG_ADDON` | present, with payloads consistent with the code |
+| Events `UNIT_SPELLCAST_SENT/START/SUCCEEDED`, `PLAYER_REGEN_DISABLED/ENABLED`, `PLAYER_DEAD`, `PLAYER_ALIVE`, `PLAYER_UNGHOST`, `PLAYER_LEVEL_UP`, `ZONE_CHANGED_NEW_AREA`, `UNIT_HEALTH`, `GOSSIP_SHOW`, `MERCHANT_SHOW`, `QUEST_DETAIL`, `QUEST_COMPLETE`, `QUEST_ACCEPTED`, `QUEST_TURNED_IN`, `CHAT_MSG_ADDON` | present, with payloads consistent with the code |
 
 ## Other sources
 

@@ -1964,6 +1964,21 @@ evento di inizio scontro che arriva dopo il blocco.
   su `EnableKeyboard` (qui l'addon la chiama in combattimento), e se qualche tasto resta senza risposta. Lo stesso
   avviso va segnalato se compare appena inizia uno scontro, dopo aver usato **Esc** (l'evento arrivato tardi).
 
+## FX12: salute bassa e creazioni di professione
+
+Costruito e provato solo fuori dal gioco. Non si sa se il client dica davvero che un lancio è una creazione
+(`isTradeskill` di `UnitCastingInfo`), in particolare per i veleni del ladro. Imposta prima
+`/au chance lowhp 100`, `/au chance heal 100` e `/au chance buff 100`.
+
+- **FX12.1 · Una caduta fuori dal combattimento.** Lanciati da un'altezza che ti lasci sotto un terzo della salute, senza
+  nemici. **Atteso:** nessuna frase di salute bassa. Poi fatti attaccare prima di curarti. **Atteso:** la frase arriva al
+  primo colpo, una sola volta in quello scontro.
+- **FX12.2 · Creare una pozione e berla.** Con Alchimia, crea una pozione curativa (anche con «Crea tutte»). **Atteso:**
+  nessuna frase di cura. Poi bevine una. **Atteso:** la frase di cura arriva. **Segnala:** se parla durante la creazione.
+- **FX12.3 · Creare un veleno e applicarlo (ladro).** Crea un Veleno Istantaneo. **Atteso:** nessuna frase. Poi
+  applicalo all'arma fuori dal combattimento. **Atteso:** la frase di preparazione arriva. **Segnala:** se la creazione
+  parla ancora (il client non segna i veleni come creazione) o se l'applicazione resta muta.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

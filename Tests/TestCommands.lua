@@ -333,6 +333,90 @@ T.run("C0g: a line that speaks of a spell or of someone else is never said on a 
 end)
 
 ---------------------------------------------------------------------------
+-- A profession craft is not the gesture it is named after, and low health speaks only in a fight
+---------------------------------------------------------------------------
+-- a cast with a cast time, as the client sends it: SENT, START (UnitCastingInfo readable), SUCCEEDED
+local function TimedCast(name, craft, castID)
+	castN = castN + 1
+	local id, guid = 9000 + castN, "craft-" .. castN
+	SPELLS[id] = name
+	Director.queue, Director.log = {}, {}
+	FIRE("UNIT_SPELLCAST_SENT", "player", "", guid, id)
+	P.casting = { name = name, craft = craft, castID = castID or guid }
+	FIRE("UNIT_SPELLCAST_START", "player", guid, id)
+	P.casting = nil
+	FIRE("UNIT_SPELLCAST_SUCCEEDED", "player", guid, id)
+	local q = Director.queue[#Director.queue]
+	return q and q.event or "none"
+end
+
+T.run("a crafted potion or poison is neither a heal nor a preparation; a drunk or applied one still is", function()
+	Fresh()
+	local cls = P.class
+	P.combat = false
+	P.class = "ROGUE"
+	T.eq(TimedCast("Healing Potion", true), "none", "brewing a healing potion -> nothing")
+	T.eq(CastEvent("Healing Potion"), "heal", "drinking it -> heal")
+	T.eq(TimedCast("Instant Poison", true), "none", "making a poison -> nothing")
+	T.eq(TimedCast("Instant Poison", false), "buff", "applying it (a cast that is no craft) -> buff")
+	T.eq(CastEvent("Instant Poison"), "buff", "applying it with no cast start -> buff")
+	T.eq(TimedCast("Heavy Linen Bandage", true), "none", "sewing a bandage -> nothing")
+	-- the queue of "Create All": every craft is its own cast
+	T.eq(TimedCast("Instant Poison", true), "none", "a second poison in a row -> nothing")
+	-- unknown signs keep the reading by name
+	T.eq(TimedCast("Healing Potion", nil), "heal", "no isTradeskill -> as before")
+	T.eq(TimedCast("Healing Potion", MakeSecret()), "heal", "a secret isTradeskill -> as before")
+	T.eq(TimedCast("Healing Potion", true, "another-cast"), "heal", "the sign of another cast -> as before")
+	local info = UnitCastingInfo
+	UnitCastingInfo = nil
+	T.eq(TimedCast("Healing Potion", true), "heal", "no UnitCastingInfo -> as before")
+	UnitCastingInfo = info
+	-- crafts that never end do not pile up, and leave the next cast alone
+	for i = 1, 100 do
+		P.casting = { name = "Healing Potion", craft = true, castID = "lost-" .. i }
+		FIRE("UNIT_SPELLCAST_START", "player", "lost-" .. i, 1)
+	end
+	P.casting = nil
+	T.eq(CastEvent("Healing Potion"), "heal", "after a hundred interrupted crafts, drinking still heals")
+	T.eq(TimedCast("Healing Potion", true), "none", "and a craft is still a craft")
+	P.class = cls
+end)
+
+T.run("low health speaks only in a fight, once per fight", function()
+	Fresh()
+	local hp, hpMax, combat = P.hp, P.hpMax, P.combat
+	local function Low(value)
+		ADVANCE(2)
+		Director.queue, Director.log = {}, {}
+		P.hp, P.hpMax = value, 100
+		FIRE("UNIT_HEALTH", "player")
+		for _, q in ipairs(Director.queue) do
+			if q.event == "lowhp" then return true end
+		end
+		return false
+	end
+	local function Combat(on)
+		ADVANCE(2)
+		P.combat = on
+		FIRE(on and "PLAYER_REGEN_DISABLED" or "PLAYER_REGEN_ENABLED")
+	end
+	Combat(true)
+	Combat(false)
+	T.ok(not Low(20), "a fall outside combat: nothing")
+	T.ok(not Low(10), "a poison that goes on outside combat: nothing")
+	Combat(true)
+	T.ok(Low(9), "a fight that starts under 30% speaks at the first health change")
+	T.ok(not Low(4), "once per fight")
+	Combat(false)
+	T.ok(not Low(20), "after the fight: nothing")
+	Combat(true)
+	T.ok(not Low(80), "healthy in the next fight: nothing")
+	T.ok(Low(25), "the next fight speaks again")
+	Combat(false)
+	P.hp, P.hpMax, P.combat = hp, hpMax, combat
+end)
+
+---------------------------------------------------------------------------
 -- C0h (ADR 0055): a cast on oneself and a cast on someone else (castOnSelf)
 ---------------------------------------------------------------------------
 -- one cast of the player through the client's events; the context its line is chosen in (nil if nothing was offered)

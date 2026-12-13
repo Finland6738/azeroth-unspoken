@@ -877,6 +877,21 @@ Built and tested outside the game only. `/au journal places` and `/au place` sho
 - **FX3.6 · The Crossroads (#405).** Enter the Crossroads in the Barrens. **Expect:** the landmark speaks (not the
   general subzone line). **Report:** the exact name `/au place` shows.
 
+## FX12: low health and profession crafts
+
+Built and tested outside the game only. It is not known whether the client really says that a cast is a craft
+(`isTradeskill` of `UnitCastingInfo`), in particular for the rogue's poisons. First set `/au chance lowhp 100`,
+`/au chance heal 100` and `/au chance buff 100`.
+
+- **FX12.1 · A fall outside combat.** Jump from a height that leaves you under a third of your health, with no enemy
+  near. **Expect:** no low-health line. Then get attacked before healing. **Expect:** the line comes at the first blow,
+  once in that fight.
+- **FX12.2 · Craft a potion and drink it.** With Alchemy, brew a healing potion (also with "Create All"). **Expect:** no
+  heal line. Then drink one. **Expect:** the heal line comes. **Report:** whether it speaks while you craft.
+- **FX12.3 · Make a poison and apply it (rogue).** Make an Instant Poison. **Expect:** no line. Then apply it to your
+  weapon outside combat. **Expect:** the preparation line comes. **Report:** whether making it still speaks (the client
+  does not mark poisons as a craft) or whether applying it stays silent.
+
 ## Summary form (copy and fill in)
 
 ```

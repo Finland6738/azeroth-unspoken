@@ -460,13 +460,13 @@ genre and of a near register exists (validator warning `recallFrame` otherwise),
 |---|---|
 | `battle` | start of a combat |
 | `victory` | end of a combat that lasted at least 6 seconds |
-| `lowhp` | health below 30% (once per combat) |
+| `lowhp` | health below 30% in combat (once per combat) |
 | `death`, `rez` | death and return to life |
 | `levelup` | new level |
 | `zone` | entering a new zone |
 | `memory_return` | return to an already visited zone (memory recall: only with a real memory) |
 | `attack` | spell or ability in combat |
-| `heal`, `buff`, `travel`, `rezother` | heals, blessings, journeys, resurrection of a companion |
+| `heal`, `buff`, `travel`, `rezother` | heals, blessings, journeys, resurrection of a companion (a profession craft is never `heal` or `buff`) |
 | `weather_change`, `dawn`, `dusk`, `subzone_enter`, `landmark` | the weather changed and stayed changed; the client passes from night to day or from day to night; a new subzone; a named place (`landmark`) |
 | `quest_progress`, `quest_complete`, `reputation_change` | an objective finished or a quest ready for turn-in; a quest turned in; a reputation standing changed |
 | `rest_enter`, `journey` | resting starts (an inn, a city); a flight starts or ends (`journey = "start"` / `"arrival"`) |

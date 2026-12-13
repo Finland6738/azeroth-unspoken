@@ -86,6 +86,21 @@ function Compat.SafeCall(fn, ...)
 	return a, b, c, d
 end
 
+---Whether the character's cast in progress is a profession craft (the isTradeskill value of UnitCastingInfo, its
+---sixth). nil = unknown: no UnitCastingInfo, an error, a secret value, or the cast in progress is another one.
+---@param castGUID string
+---@return boolean|nil
+function Compat:IsCraftCast(castGUID)
+	local info = Resolve("UnitCastingInfo")
+	if type(info) ~= "function" then return nil end
+	-- Query keeps four values only, and these are the sixth and the seventh
+	local ok, _, _, _, _, _, craft, castID = pcall(info, "player")
+	if not ok then return nil end
+	craft, castID = Compat.Readable(craft), Compat.Readable(castID)
+	if type(craft) ~= "boolean" or (castID ~= nil and castID ~= castGUID) then return nil end
+	return craft
+end
+
 -- Un timer del client (C_Timer.After): true se è stato programmato, false se il client non ce l'ha o ha sollevato un
 -- errore (#166). Chi non può fare a meno dell'azione la esegue subito quando riceve false; chi può farne a meno la lascia.
 ---@param delay number secondi (un valore non valido vale 0)
