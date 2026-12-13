@@ -7261,4 +7261,5354 @@ NS:RegisterContextTexts("class:rogue", "enUS", "base_classes", [==[
 		"Trainers have a particular smile for beginners trying to walk softly. I've been seeing a lot of it lately.",
 		"My trainers keep telling me I'll get better. They say it very kindly, which is how I know how far I have to go.",
 	},
+	["cls.rogue.attack.w34.jab.001"] = {
+		"Your turn. Make it interesting.",
+		"Over to you. Surprise me.",
+		"Go on, then. I've had mine.",
+	},
+	["cls.rogue.attack.w34.jab.002"] = {
+		"Blink and you'll need it explained.",
+		"That was the quick version. There's a slow one, if you ask.",
+		"Quick, wasn't it? It takes longer to tell.",
+	},
+	["cls.rogue.attack.w34.jab.003"] = {
+		"Do miss, would you? I'd take it kindly.",
+		"Aim a little wide, please. Thank you in advance.",
+	},
+	["cls.rogue.attack.w34.jab.004"] = {
+		"I'm thoroughly tired of you.",
+		"Of all the things I could be looking at, I get you.",
+		"Are you still in front of me?",
+	},
+	["cls.rogue.attack.w34.jab.005"] = {
+		"Is that all the speed you own?",
+		"Is there a faster one of you somewhere?",
+	},
+	["cls.rogue.attack.w34.jab.006"] = {
+		"You've a weak side. I'm not saying which.",
+		"I know which way you fold. I'm keeping it to myself.",
+	},
+	["cls.rogue.attack.w34.jab.007"] = {
+		"First the hurry, then the mistake. I'm here for the mistake.",
+		"Hurry up and blunder.",
+	},
+	["cls.rogue.attack.w34.jab.008"] = {
+		"I'll stop when you do.",
+		"You quit first, then I'll think about it.",
+		"Stop? After you.",
+	},
+	["cls.rogue.attack.w34.jab.009"] = {
+		"Small change of plan. Yours.",
+		"Your plan has been altered. No, nobody asked you.",
+	},
+	["cls.rogue.attack.w34.jab.010"] = {
+		"Cross with me? Join the queue.",
+		"Be angry by all means. There's a line for that.",
+	},
+	["cls.rogue.attack.w34.jab.011"] = {
+		"Keep doing that. It's a great help to me.",
+		"Once more, just the same. I nearly had it by heart.",
+		"The same thing twice? You spoil me.",
+	},
+	["cls.rogue.attack.w34.jab.012"] = {
+		"Rather you than me.",
+		"Somebody here is losing. I checked, it isn't me.",
+		"I wouldn't be you for a sack of gold.",
+	},
+	["cls.rogue.attack.w34.jab.013"] = {
+		"Come a bit nearer. I'm saving my legs.",
+		"Closer, would you? All this walking.",
+	},
+	["cls.rogue.attack.w34.jab.014"] = {
+		"Back a little, please. You're crowding me.",
+		"Elbow room! Is that so much to ask?",
+		"Must you stand on top of me?",
+	},
+	["cls.rogue.attack.w34.jab.015"] = {
+		"Anywhere but the boots. I've only the one pair.",
+		"Scratch me, fine. Spare the boots.",
+	},
+	["cls.rogue.attack.w34.jab.016"] = {
+		"Feel free to panic.",
+		"It goes better if you panic.",
+		"A little panic from you would be a real help.",
+	},
+	["cls.rogue.attack.w34.jab.017"] = {
+		"Are you slowing down, or am I improving?",
+		"Worn out? I can pretend to be, if it's any comfort.",
+	},
+	["cls.rogue.attack.w34.jab.018"] = {
+		"Quit now. I've a boot to mend and you're keeping me from it.",
+		"Give it up. It's nothing to blush about.",
+	},
+	["cls.rogue.attack.w34.jab.019"] = {
+		"Believe me, I'd rather be elsewhere too.",
+		"I don't like you either.",
+		"You hate this. I hate this. And yet.",
+	},
+	["cls.rogue.attack.w34.jab.020"] = {
+		"Lie down. The ground won't mind.",
+		"The ground is very comfortable, I hear.",
+		"Have a seat. Lower. Lower than that.",
+	},
+	["cls.rogue.attack.w34.jab.021"] = {
+		"I'd warn you, only then you'd know.",
+		"I could explain that one, but you'd go and dodge it.",
+	},
+	["cls.rogue.attack.w34.jab.022"] = {
+		"Hate me less and watch me more.",
+		"Less temper, more looking. It's free advice.",
+	},
+	["cls.rogue.attack.w34.jab.023"] = {
+		"That's for the fright you gave me!",
+		"You made me jump. I dislike jumping.",
+		"You scared me, and now I'm cross about it.",
+	},
+	["cls.rogue.attack.w34.jab.024"] = {
+		"Say when.",
+		"Stop me when you've had your fill.",
+		"Any time you'd like this to end, do fall over.",
+	},
+	["cls.rogue.attack.w34.jab.025"] = {
+		"You'll hate the next one.",
+		"This next part is worse.",
+		"If you didn't like that, I've sad news.",
+	},
+	["cls.rogue.attack.w34.jab.026"] = {
+		"Fine. The tiring way, then.",
+		"Have it your way. The long one.",
+	},
+	["cls.rogue.attack.w34.jab.027"] = {
+		"Eyes on me. Or whatever you've got.",
+		"Watch closely, with whatever it is you watch with.",
+	},
+	["cls.rogue.attack.w34.jab.028"] = {
+		"Stubborn thing, aren't you?",
+		"What are you made of, spite?",
+		"You don't come down easily. I've noticed.",
+	},
+	["cls.rogue.attack.w34.jab.029"] = {
+		"shows {g:his|her} teeth. It might be a smile.",
+		"wears a small, unhelpful smile throughout.",
+	},
+	["cls.rogue.attack.w34.jab.030"] = {
+		"answers the foe with a shrug and a sidelong step.",
+		"shrugs, of all things, and keeps moving.",
+	},
+	["cls.rogue.attack.w34.jab.031"] = {
+		"clicks {g:his|her} tongue at the foe, as one scolds a mule.",
+		"snorts at the foe, the way one snorts at a bad joke.",
+	},
+	["cls.rogue.attack.w34.jab.032"] = {
+		"Sinister? It's only brisk.",
+		"They call this one sinister. I'd have said practical.",
+	},
+	["cls.rogue.attack.w34.jab.033"] = {
+		"Mind if I put this here?",
+		"Make way, coming through.",
+		"I'll just put this... somewhere about you.",
+	},
+	["cls.rogue.attack.w34.jab.034"] = {
+		"I've been meaning to give you this.",
+		"That's what all the rest was for.",
+		"I was a good while working up to that.",
+	},
+	["cls.rogue.attack.w34.jab.035"] = {
+		"Too much for a shrug, that one!",
+		"Go on, make light of that one.",
+		"Now laugh. I dare you.",
+	},
+	["cls.rogue.attack.w34.jab.036"] = {
+		"You left your back lying about.",
+		"A back like that, and nobody minding it?",
+	},
+	["cls.rogue.attack.w34.jab.037"] = {
+		"Tap, tap. Over here.",
+		"Don't turn round. Oh, you're going to.",
+		"No, the other way. There I am.",
+	},
+	["cls.rogue.attack.w34.jab.038"] = {
+		"Sit this one out.",
+		"Take a little rest. I insist.",
+		"You look like you need a pause. I certainly do.",
+	},
+	["cls.rogue.attack.w34.jab.039"] = {
+		"Swing away. It's mostly air here.",
+		"Go on, try. I'll be just beside it.",
+		"Aim for me. It's the surest way to miss.",
+	},
+	["cls.rogue.attack.w34.jab.040"] = {
+		"Now comes the quick part.",
+		"Everything so far was a stroll.",
+		"Ready? It gets hurried from here.",
+	},
+	["cls.rogue.attack.w34.jab.041"] = {
+		"Boot first, questions after.",
+		"That's the other thing boots are for.",
+		"With the compliments of my left boot.",
+	},
+	["cls.rogue.attack.w34.jab.042"] = {
+		"None of that, now.",
+		"Ah-ah. No.",
+		"Whatever you had in mind: no.",
+	},
+	["cls.rogue.attack.w34.jab.043"] = {
+		"Let's find out where you come loose.",
+		"All that covering. It must fasten somewhere.",
+	},
+	["cls.rogue.attack.w34.jab.044"] = {
+		"Who, me? I'm hardly here.",
+		"Don't mind me. Go and bother something bigger.",
+		"I'm nothing much, really. Forget about me.",
+	},
+	["cls.rogue.attack.w34.jab.045"] = {
+		"A fine moment for you to do nothing.",
+		"Now nothing. Nothing at all, please.",
+	},
+	["cls.rogue.attack.w34.jab.046"] = {
+		"Mind the dust!",
+		"Powder's cheap. Seeing is the costly part.",
+	},
+	["cls.rogue.attack.w34.move.001"] = {
+		"I make it up as I go. Does it show?",
+		"No idea what I do next. Worrying, isn't it?",
+		"Don't bother studying me. I'm improvising.",
+	},
+	["cls.rogue.attack.w34.move.002"] = {
+		"That looked better in my head.",
+		"Ugly, I know. I'm not proud.",
+		"Don't copy that one. I did it wrong.",
+	},
+	["cls.rogue.attack.w34.move.003"] = {
+		"Bother. I meant the other one.",
+		"Wrong trick. Never mind, it's done.",
+		"Oh, that move. I wanted its cousin.",
+	},
+	["cls.rogue.attack.w34.move.004"] = {
+		"You left a gap. I'm moving in.",
+		"Is that spot free? It is now.",
+		"A bit of room there? How kind.",
+	},
+	["cls.rogue.attack.w34.move.005"] = {
+		"If it landed, I meant it. If not, that was only the run-up.",
+		"Hit or miss, I stand by it.",
+	},
+	["cls.rogue.attack.w34.move.006"] = {
+		"Never seen that one? You're in good company.",
+		"New to you, was it? Keep it, I've others.",
+	},
+	["cls.rogue.attack.w34.move.007"] = {
+		"There was a trick in that. Do look for it.",
+		"Part of that was a trick. I forget which part.",
+		"You missed the clever bit. People do.",
+	},
+	["cls.rogue.attack.w34.move.008"] = {
+		"Ha! What a view you must have had!",
+		"Ha! I'd have paid to see that from your side.",
+	},
+	["cls.rogue.attack.w34.move.009"] = {
+		"That's my spot you're in. Shift.",
+		"You're standing exactly where I'd like to be.",
+		"Budge up!",
+	},
+	["cls.rogue.attack.w34.move.010"] = {
+		"Cold. Colder. Warm... no, cold.",
+		"Cold! Ice cold! You're hopeless at this game.",
+	},
+	["cls.rogue.attack.w34.move.011"] = {
+		"High, low, middle. You can guard two.",
+		"Top's covered, bottom's covered. And the bit between?",
+	},
+	["cls.rogue.attack.w34.move.012"] = {
+		"Ow. No, that was me. Carry on.",
+		"My own foot. Not a word.",
+	},
+	["cls.rogue.attack.w34.move.013"] = {
+		"I hope somebody's watching. I won't manage that twice.",
+		"Was anyone looking? That was rather good.",
+	},
+	["cls.rogue.attack.w34.move.014"] = {
+		"Half a step. Between clever and flattened there's only ever half a step.",
+		"Half a step too long. Trim the next.",
+	},
+	["cls.rogue.attack.w34.move.015"] = {
+		"What did my feet just do? Remember it. Then do it on purpose.",
+		"I didn't know I knew that one.",
+	},
+	["cls.rogue.attack.w34.move.016"] = {
+		"It moves, it settles, it moves. Go while it settles.",
+		"Settling. That's the moment to be rude.",
+		"Let it get comfortable. Then spoil it.",
+	},
+	["cls.rogue.attack.w34.move.017"] = {
+		"Too far to strike, too near to think. Choose.",
+		"Nearer or farther. Anything but exactly here.",
+	},
+	["cls.rogue.attack.w34.move.018"] = {
+		"Did that do anything? Don't look. Move.",
+		"Worked? Didn't? Find out on the way.",
+		"Admire it later, if there's anything to admire.",
+	},
+	["cls.rogue.attack.w34.move.019"] = {
+		"One more and I'm in trouble. One more.",
+		"Just one more, then I move. I said that last time.",
+	},
+	["cls.rogue.attack.w34.move.020"] = {
+		"That only works once. Once was just now.",
+		"There goes the good trick. What's left in the bag?",
+		"Used it up. Think of something.",
+	},
+	["cls.rogue.attack.w34.move.021"] = {
+		"The thought arrived after the elbow.",
+		"I moved, and then I had the idea. Odd way round.",
+	},
+	["cls.rogue.attack.w34.move.022"] = {
+		"If I were it, I'd hit me right about now. So, elsewhere.",
+		"Where would I hit me? Right there. Then leave there.",
+	},
+	["cls.rogue.attack.w34.move.023"] = {
+		"It watches whatever I show it. Show it something dull.",
+		"Let it follow the busy part of me.",
+		"Wave something. It loves that.",
+	},
+	["cls.rogue.attack.w34.move.024"] = {
+		"Leave it something to chase. Whatever chases stops thinking.",
+		"Let it want a bit of me. A sleeve, say. Only the sleeve.",
+	},
+	["cls.rogue.attack.w34.move.025"] = {
+		"Count wrong on purpose. One, two, five.",
+		"After two it expects three. Skip three.",
+	},
+	["cls.rogue.attack.w34.move.026"] = {
+		"What a terrible idea. I'm already doing it.",
+		"Bad idea. Too late, I'm in the middle of it.",
+		"Who thought of this? Ah. Me.",
+	},
+	["cls.rogue.attack.w34.move.027"] = {
+		"How quiet my head has gone. Only the next step in it.",
+		"No words in here. Just distances.",
+	},
+	["cls.rogue.attack.w34.move.028"] = {
+		"Am I enjoying this? Don't answer that.",
+		"I shouldn't like this as much as I do.",
+		"Part of me is having a lovely time. Which part?",
+	},
+	["cls.rogue.attack.w34.move.029"] = {
+		"Something's come loose. Buckle, strap, nerve? Later.",
+		"A strap gone slack. Of all the moments.",
+	},
+	["cls.rogue.attack.w34.move.030"] = {
+		"That one came cheap. The next will want paying for.",
+		"Save some leg for the end.",
+	},
+	["cls.rogue.attack.w34.move.031"] = {
+		"changes pace halfway through, like a cart finding a smooth stretch of road.",
+		"breaks {g:his|her} own rhythm on purpose and starts a different one.",
+		"slows, for no reason the foe could name, and then does not.",
+	},
+	["cls.rogue.attack.w34.move.032"] = {
+		"gives up two steps and takes back three.",
+		"lends the foe some ground, and collects it with interest.",
+		"trades a little ground for a better place to stand.",
+	},
+	["cls.rogue.attack.w34.move.033"] = {
+		"is no longer where {g:he|she} was.",
+		"leaves the foe an empty patch of ground to deal with.",
+	},
+	["cls.rogue.attack.w34.move.034"] = {
+		"moves small: an elbow, a hip, half a heel.",
+		"hardly seems to move, and yet the distance is a different one.",
+	},
+	["cls.rogue.attack.w34.move.035"] = {
+		"mutters something rude in the middle of it.",
+		"says a word not fit for company, mid-move.",
+		"grumbles at the foe, at the footing, at everything.",
+	},
+	["cls.rogue.attack.w34.move.036"] = {
+		"wobbles, recovers, and dares the world to mention it.",
+		"flails one arm for balance and makes it look almost deliberate.",
+		"skids a little and pretends that was the idea.",
+	},
+	["cls.rogue.attack.w34.move.037"] = {
+		"keeps the elbows close, as if crossing a shop full of crockery.",
+		"turns sideways and makes a poor target of {g:himself|herself}.",
+		"goes thin, somehow, all edge and no front.",
+	},
+	["cls.rogue.attack.w34.move.038"] = {
+		"drops, turns and rises, all in one piece.",
+		"goes low and comes up where nobody had asked for {g:him|her}.",
+		"folds, spins, unfolds.",
+	},
+	["cls.rogue.attack.w34.move.039"] = {
+		"is all footwork for a moment: scuff, scuff, turn.",
+		"lets the boots do the talking, short words, quickly said.",
+	},
+	["cls.rogue.attack.w34.move.040"] = {
+		"hesitates, on purpose or nearly.",
+		"leaves a pause where no sensible person would leave one.",
+		"stops for a blink, which is either bait or bad nerves.",
+	},
+	["cls.rogue.attack.w34.move.041"] = {
+		"makes a great show on the left and goes about {g:his|her} business on the right.",
+		"points one way with the chin and goes the other.",
+	},
+	["cls.rogue.attack.w34.move.042"] = {
+		"is suddenly in a great hurry, then suddenly in none.",
+		"rushes, stops dead, rushes.",
+	},
+	["cls.rogue.attack.w34.move.043"] = {
+		"frowns like someone threading a needle in a moving wagon.",
+		"has the busy scowl of someone doing fiddly work in bad company.",
+	},
+	["cls.rogue.attack.w34.move.044"] = {
+		"Plain one, that. I've fancier, if you last.",
+		"Nothing fancy. Fancy comes later.",
+	},
+	["cls.rogue.attack.w34.move.045"] = {
+		"Straight in, straight out, no stopping to chat.",
+		"In, out, gone. Don't stay for thanks.",
+		"Short arm, short visit.",
+	},
+	["cls.rogue.attack.w34.move.046"] = {
+		"The plain strike. Bread and salt of the whole business.",
+		"Pretty? No. Dependable.",
+	},
+	["cls.rogue.attack.w34.move.047"] = {
+		"puts a short, ugly strike where a longer one was expected.",
+		"strikes short, with the arm already on its way home.",
+	},
+	["cls.rogue.attack.w34.move.048"] = {
+		"Everything on this one. Nothing kept back.",
+		"All of it, now, before it goes stale.",
+	},
+	["cls.rogue.attack.w34.move.049"] = {
+		"stops being subtle.",
+		"gathers everything and spends it on one low, driving strike.",
+		"puts {g:his|her} whole weight behind a single mean idea.",
+	},
+	["cls.rogue.attack.w34.move.050"] = {
+		"If that isn't enough, I start from the bottom.",
+		"Please let that do. The shelf is bare.",
+	},
+	["cls.rogue.attack.w34.move.051"] = {
+		"A back can't glare at me. I prefer them.",
+		"Between the shoulders, and no dawdling.",
+		"The quiet side of anyone is the back.",
+	},
+	["cls.rogue.attack.w34.move.052"] = {
+		"finds a back turned and does not waste the invitation.",
+		"steps into the place the foe has just stopped guarding, and strikes at the back.",
+	},
+	["cls.rogue.attack.w34.move.053"] = {
+		"If that took, leave it alone. No poking.",
+		"Now don't touch it. Don't. Touch. It.",
+	},
+	["cls.rogue.attack.w34.move.054"] = {
+		"makes a nasty little jab that no fencing master would own up to teaching.",
+		"jabs, quick and mean, with no pretense of good form.",
+	},
+	["cls.rogue.attack.w34.move.055"] = {
+		"Don't block. Don't argue. Just don't be there.",
+		"Nobody home. Nobody home. Nobody home.",
+	},
+	["cls.rogue.attack.w34.move.056"] = {
+		"bends like a reed, every way but the one the blow is going.",
+		"sways, ducks, leans, and declines everything on offer.",
+		"becomes very hard to find while standing in plain view.",
+	},
+	["cls.rogue.attack.w34.move.057"] = {
+		"Keep up!",
+		"Catch me or don't, I'm off!",
+		"Legs, do your worst!",
+	},
+	["cls.rogue.attack.w34.move.058"] = {
+		"Run now, decide where on the way.",
+		"Toward it or away from it? The legs have picked. Good for them.",
+	},
+	["cls.rogue.attack.w34.move.059"] = {
+		"is off, all knees and elbows and no dignity.",
+		"breaks into a flat run, boots hammering.",
+		"goes from here to gone with nothing in between.",
+	},
+	["cls.rogue.attack.w34.move.060"] = {
+		"Don't count them. Just keep them coming.",
+		"No gaps now. One into the next into the next.",
+	},
+	["cls.rogue.attack.w34.move.061"] = {
+		"A kick. So much for the fine arts.",
+		"All that finesse, and in the end, a boot.",
+	},
+	["cls.rogue.attack.w34.move.062"] = {
+		"Shell first. The rest can wait.",
+		"Pry, don't pound. Think of an oyster.",
+		"Loosen it now, thank myself in a minute.",
+	},
+	["cls.rogue.attack.w34.move.063"] = {
+		"aims a blow that was never meant to arrive.",
+		"swings at nothing in particular, very convincingly.",
+	},
+	["cls.rogue.attack.w34.move.064"] = {
+		"A slow one, this. Set it going and mind other matters.",
+		"Give it time. It likes time.",
+		"Nothing to look at yet. Leave it to simmer.",
+	},
+	["cls.rogue.buff.w34.ready.001"] = {
+		"Trouble may start whenever it likes. For once I'm not the one it has to wait for.",
+		"Let it start. I'm early.",
+	},
+	["cls.rogue.buff.w34.ready.002"] = {
+		"Ready. Let the mistakes begin, and may most of them be other people's.",
+		"All set. Who's going to blunder first?",
+		"I'm prepared. It won't help, but it looks good.",
+	},
+	["cls.rogue.buff.w34.ready.003"] = {
+		"stands up, sits back down to see to one last detail, and then stands up for good.",
+		"starts to leave, returns for one last fix, and leaves properly.",
+	},
+	["cls.rogue.buff.w34.ready.004"] = {
+		"The dull part is done properly, so the lively part can be short. That's the whole reason I put up with the dull part.",
+		"Boring now, brief later. A fair swap.",
+		"Better bored here than sorry there.",
+	},
+	["cls.rogue.buff.w34.ready.005"] = {
+		"Of the forty things that could go wrong, this takes care of one. Thirty-nine is already a friendlier number.",
+		"One worry gone. It had friends.",
+	},
+	["cls.rogue.buff.w34.ready.006"] = {
+		"A minute spent now. I've seen what the same minute costs when you buy it late.",
+		"Spend the minute now. It's cheap now.",
+		"Slow? No. I'm paying in advance.",
+	},
+	["cls.rogue.buff.w34.ready.007"] = {
+		"Smugglers have a saying: pack slowly, so that you can leave quickly.",
+		"Pack slow, leave fast, smugglers say.",
+	},
+	["cls.rogue.buff.w34.ready.008"] = {
+		"gives a small hop on the spot, hears something rattle, finds the culprit, and hops again in perfect quiet.",
+		"hops once, listens, frowns at a buckle, and silences it.",
+		"shakes a leg, then the other. No jingle.",
+	},
+	["cls.rogue.buff.w34.ready.009"] = {
+		"I've made ready for the trouble I expect. The other kind will have to take me as it finds me.",
+		"Ready for plenty. The rest I'll invent.",
+	},
+	["cls.rogue.buff.w34.ready.010"] = {
+		"At worst I've wasted a little time. At best, exactly the same.",
+		"With any luck, all this was pointless.",
+		"Here's hoping I fussed over nothing.",
+	},
+	["cls.rogue.buff.w34.ready.011"] = {
+		"I tidy when I'm nervous. Look how very tidy everything is.",
+		"Everything's in order. So I must be worried.",
+		"Some people pace. I arrange things.",
+	},
+	["cls.rogue.buff.w34.ready.012"] = {
+		"I've done my chores. I very much doubt that whatever's waiting out there has done its own.",
+		"My chores are done. Are trouble's?",
+	},
+	["cls.rogue.buff.w34.ready.013"] = {
+		"works without hurry or fuss, like a baker before the ovens are lit.",
+		"sets to it briskly, every motion where the last one left off.",
+		"does it all by touch, gaze elsewhere.",
+	},
+	["cls.rogue.buff.w34.ready.014"] = {
+		"Always in the same order. On a bad day my mind goes wandering, and the order does the work without it.",
+		"First this, then that. Never that, then this.",
+	},
+	["cls.rogue.buff.w34.ready.015"] = {
+		"And if nothing happens, I'll be the best-prepared idler for miles around.",
+		"All this care, maybe for a picnic.",
+		"Armed to the teeth for a quiet walk. Fine by me.",
+	},
+	["cls.rogue.buff.w34.ready.016"] = {
+		"Don't hurry me. I hurry badly.",
+		"You can have it quick or you can have me useful.",
+		"It'll be ready when I say ready.",
+	},
+	["cls.rogue.buff.w34.ready.017"] = {
+		"It's an odd way to be kind to oneself, all this checking. Still, it's kindness, and I'm in no position to refuse.",
+		"This is how I look after me. It'll do.",
+		"Other folk take baths. I take precautions.",
+	},
+	["cls.rogue.buff.w34.ready.018"] = {
+		"Surprises are like soup. I prefer to know who made them, and ideally it was me.",
+		"I love a surprise, provided it's mine.",
+	},
+	["cls.rogue.buff.w34.ready.019"] = {
+		"gives the work a last look, the kind a suspicious buyer gives a cheap horse.",
+		"inspects the result, finds no fault, and looks faintly let down.",
+		"squints at the result. Barely a pass.",
+	},
+	["cls.rogue.buff.w34.ready.020"] = {
+		"In a little while I'll either be very grateful to myself or far too busy to say so.",
+		"You're welcome, me. Don't waste it.",
+	},
+	["cls.rogue.buff.w34.ready.021"] = {
+		"I feel completely ready, which is worrying. What did I forget?",
+		"Too confident. Go over it once more.",
+		"Something's missing. Or that's just how ready feels.",
+	},
+	["cls.rogue.buff.w34.ready.022"] = {
+		"That's my part seen to. The rest is up to whoever's fool enough to turn up.",
+		"I've set the table. Let's see who comes.",
+		"I'm in order. Bring on the disorder.",
+	},
+	["cls.rogue.buff.w34.ready.023"] = {
+		"I could skip this, just the once. I suspect a good many sad stories open with that very thought.",
+		"Tired or not, this gets done.",
+	},
+	["cls.rogue.buff.w34.ready.024"] = {
+		"Nobody sneeze.",
+		"If anyone feels a sneeze coming, kindly take it elsewhere.",
+		"No sudden noises, please. This is poison.",
+	},
+	["cls.rogue.buff.w34.ready.025"] = {
+		"The moment my hands are busy with poison, my nose begins to itch. It never fails, and it never gets scratched.",
+		"My nose itches. Of course. It can itch.",
+	},
+	["cls.rogue.buff.w34.ready.026"] = {
+		"works at arm's length, elbows wide, with the courtesy owed to a sleeping dog.",
+		"leans well back from the work and lets only the fingertips come close.",
+		"handles the poison as one would a wasp.",
+	},
+	["cls.rogue.buff.w34.ready.027"] = {
+		"A drop too few and it's soup. A drop too many and it's a problem, beginning with me.",
+		"Weak, it's soup. Strong, it's a funeral.",
+	},
+	["cls.rogue.buff.w34.ready.028"] = {
+		"Never go by the smell of a poison. The worst ones have lovely manners.",
+		"Smells harmless? That's it being clever.",
+	},
+	["cls.rogue.buff.w34.ready.029"] = {
+		"I stay polite with this stuff. It has never once cared whose side it was on.",
+		"Poison has no friends. I try to remember that I'm included.",
+		"Manners, now. It bites whoever's nearest.",
+	},
+	["cls.rogue.buff.w34.ready.030"] = {
+		"moves a crust of bread out of reach of the poison, considers the distance, and moves it twice as far.",
+		"eyes a crust of bread near the poison, and sadly gives it up.",
+	},
+	["cls.rogue.buff.w34.ready.031"] = {
+		"Years of poisons, boiled down to a single rule: know where you put the cork.",
+		"So many years of poisons, and the cork still hides from me.",
+		"Years of poison. My secret? Boredom.",
+	},
+	["cls.rogue.buff.w34.ready.032"] = {
+		"The stone goes hush, hush, hush along the edge. I think it means me.",
+		"Hush, says the stone. So I do.",
+	},
+	["cls.rogue.buff.w34.ready.033"] = {
+		"When it stops complaining, it's sharp. If only that worked on people.",
+		"It squeals, I scrape. It'll thank me later.",
+		"Sharp enough to settle an argument.",
+	},
+	["cls.rogue.buff.w34.ready.034"] = {
+		"draws a loose thread across the fresh edge and watches it become two.",
+		"tries the edge on a stray thread. The thread loses.",
+		"splits a thread on it, just to see.",
+	},
+	["cls.rogue.buff.w34.ready.035"] = {
+		"A nick, and no notion where it came from. I'll smooth it out and say no more about it.",
+		"Where did you get that nick? Never mind.",
+		"One nick fewer. The next is already on its way.",
+	},
+	["cls.rogue.buff.w34.ready.036"] = {
+		"A dull edge makes you push, and pushing makes you stupid.",
+		"Dull steel is work. I avoid work.",
+	},
+	["cls.rogue.buff.w34.ready.037"] = {
+		"sets the stone, finds the angle, and stops answering questions for a while.",
+		"bends over the stone, deaf to everything but the scrape.",
+		"tests the edge, frowns, and goes back to the stone.",
+	},
+	["cls.rogue.buff.w34.ready.038"] = {
+		"The edge has to be better than my aim. My aim has moods.",
+		"Keen edge, in case of poor aim.",
+	},
+	["cls.rogue.buff.w34.ready.039"] = {
+		"I've looked after the weapon. Now it's the weapon's turn to look after me.",
+		"I minded it. Now let it mind me.",
+	},
+	["cls.rogue.buff.w34.ready.040"] = {
+		"There you are. Now you've no excuse left, and sadly, neither have I.",
+		"Looking lovely, you. Try to live up to it.",
+		"Who's a good weapon? You are.",
+	},
+	["cls.rogue.buff.w34.ready.041"] = {
+		"gives the weapon two slow practice passes. The air loses both times.",
+		"tries a pass or two with the weapon, politely beating nobody.",
+	},
+	["cls.rogue.buff.w34.ready.042"] = {
+		"A weapon has no feelings, the smiths tell you. Then why does mine sulk when I neglect it?",
+		"It sulks if I forget it. I don't forget it.",
+		"Fed and watered, so to speak. No more sulking.",
+	},
+	["cls.rogue.buff.w34.ready.043"] = {
+		"No, you can't hold it. You'd only want one.",
+		"Look all you like. With your eyes, please.",
+		"Admire it from there. There is close enough.",
+	},
+	["cls.rogue.buff.w34.ready.044"] = {
+		"hefts the weapon, shifts the grip a hair, and hefts it once more, like a shopper choosing a melon.",
+		"weighs the weapon on an open palm until it lies just so.",
+	},
+	["cls.rogue.buff.w34.ready.045"] = {
+		"My thumb always lands on the same spot of the grip. It's the nearest thing I have to a signature.",
+		"See where my thumb goes? That's its seat.",
+		"Same grip, same thumb, same spot.",
+	},
+	["cls.rogue.heal.w34.gulp.001"] = {
+		"That mouthful may be worth more than my boots.",
+		"Coin, in liquid form. Gone.",
+		"Expensive, this habit of surviving.",
+	},
+	["cls.rogue.heal.w34.gulp.002"] = {
+		"The cork is still between my teeth. That explains the mumbling.",
+		"Spit out the cork. Then look dangerous.",
+		"Cork in the teeth, scowl on the face. Very dignified.",
+	},
+	["cls.rogue.heal.w34.gulp.003"] = {
+		"works the aftertaste from one cheek to the other, finds no good place for it, and swallows twice.",
+		"makes the face of a child given medicine, then hides it.",
+	},
+	["cls.rogue.heal.w34.gulp.004"] = {
+		"The trick is not to smell it first.",
+		"Swallow now, think later. With these, always in that order.",
+	},
+	["cls.rogue.heal.w34.gulp.005"] = {
+		"I keep these next to the poisons. Who arranged that pouch? Ah. I did.",
+		"It was the right bottle. I checked after drinking, which is the wrong moment.",
+		"No numb lips. So it wasn't one of the poisons.",
+	},
+	["cls.rogue.heal.w34.gulp.006"] = {
+		"Down it goes. Now comes the awkward part, while it and my insides are introduced.",
+		"Swallowed. Any moment now. Any moment.",
+	},
+	["cls.rogue.heal.w34.gulp.007"] = {
+		"Was I supposed to shake that first?",
+		"Too late to read the label.",
+		"Shake it well, or never shake it? One of those was important.",
+	},
+	["cls.rogue.heal.w34.gulp.008"] = {
+		"upends the empty bottle and taps its base until the last drop gives in.",
+		"chases the last drop around the rim with a fingertip, all elegance set aside.",
+		"shakes one last drop loose.",
+	},
+	["cls.rogue.heal.w34.gulp.009"] = {
+		"One moment. Refreshments.",
+		"A short pause for refreshments. It's over now.",
+		"Sorry, did I keep you waiting? I was drinking.",
+	},
+	["cls.rogue.heal.w34.gulp.010"] = {
+		"Some of it ran down my chin. My chin has never felt better.",
+		"Drank too fast. My collar will outlive me.",
+	},
+	["cls.rogue.heal.w34.gulp.011"] = {
+		"Honey. One spoon of honey. Is that so much to ask?",
+		"All that learning, and no alchemist owns honey?",
+		"They can teach flesh to close, but sweeten a drink? Beyond them.",
+	},
+	["cls.rogue.heal.w34.gulp.012"] = {
+		"I was saving that one. For what, exactly? For this, it turns out.",
+		"Always keeping the good bottle for something worse. Well, worse turned up.",
+	},
+	["cls.rogue.heal.w34.gulp.013"] = {
+		"I could have sold it. I'd be richer, and there'd be less of me.",
+		"Sold, it was a few coins. Drunk, it's me.",
+	},
+	["cls.rogue.heal.w34.gulp.014"] = {
+		"sniffs the bottle only now that it is empty, which helps nobody.",
+		"peers into the empty bottle with one eye, like a burglar at a keyhole, and finds no explanations.",
+	},
+	["cls.rogue.heal.w34.gulp.015"] = {
+		"You owe me a potion.",
+		"I was saving that bottle, and you made me open it. Rude.",
+		"I'm charging you for the stopper, too.",
+	},
+	["cls.rogue.heal.w34.gulp.016"] = {
+		"Quick down the gullet, slow to the knee. Everything is slow getting to the knee.",
+		"It's taking the long way to my shoulder, and stopping to chat.",
+	},
+	["cls.rogue.heal.w34.gulp.017"] = {
+		"Pardon me. That was the potion speaking.",
+		"That noise? The potion, settling in.",
+	},
+	["cls.rogue.heal.w34.gulp.018"] = {
+		"They serve worse at weddings.",
+		"Call it wine and charge double.",
+	},
+	["cls.rogue.heal.w34.gulp.019"] = {
+		"A free apple I'd question for an hour. A potion, I tip back without a word. Explain that.",
+		"I ask where everything comes from. Except this. This I just drink.",
+		"So wary of everyone, and then I drink whatever has a cork in it.",
+	},
+	["cls.rogue.heal.w34.gulp.020"] = {
+		"Whoever fills these always stops one swallow early.",
+		"That was it? A thimble holds more.",
+	},
+	["cls.rogue.heal.w34.gulp.021"] = {
+		"lets the empty bottle drop, and is two steps off before it stops rolling.",
+		"drinks side-on to the danger, and not for one swallow looks away from it.",
+		"spits out the cork and goes back in.",
+	},
+	["cls.rogue.heal.w34.gulp.022"] = {
+		"Look what you made me drink.",
+		"This grimace is for the potion. Yours comes next.",
+		"The potion is still the worst thing I've met in this fight.",
+	},
+	["cls.rogue.heal.w34.gulp.023"] = {
+		"Fight as if that was the last one. It may well be.",
+		"Drunk and gone. The next blow I'll have to dodge for free.",
+	},
+	["cls.rogue.heal.w34.gulp.024"] = {
+		"Nobody hurrying me, and I still gulped it down like stolen soup.",
+		"For once I could have sipped it. Terrible idea, sipping it.",
+	},
+	["cls.rogue.heal.w34.gulp.025"] = {
+		"Is that mint? Please let that be mint.",
+		"Hints of mint, moss and poor decisions.",
+		"Somebody boiled a hedge.",
+	},
+	["cls.rogue.heal.w34.gulp.026"] = {
+		"This isn't my usual face. It's the aftertaste.",
+		"Give my face a moment. It's still swallowing.",
+	},
+	["cls.rogue.heal.w34.gulp.027"] = {
+		"Chipped rim. I nearly needed a second one, for the lip.",
+		"Nicked my lip. The bottle bites back.",
+	},
+	["cls.rogue.heal.w34.gulp.028"] = {
+		"holds still with both cheeks full, then swallows and wins the argument.",
+		"stamps one foot, twice, until the taste has gone by.",
+	},
+	["cls.rogue.heal.w34.gulp.029"] = {
+		"After so many of these I ought to know the good vintages. There are none.",
+		"I could tell alchemists apart by the aftertaste. What a thing to have learned.",
+		"All those years of practice, and the tongue still objects.",
+	},
+	["cls.rogue.heal.w34.gulp.030"] = {
+		"Any feathers? No? Then it was the right one.",
+		"If I start to croak, find me a nice pond.",
+		"Still the right number of legs. Good.",
+	},
+	["cls.rogue.heal.w34.gulp.031"] = {
+		"I'd rather lean on a bottle than on a person. Bottles don't come round to collect.",
+		"A cork asks no questions. I like corks.",
+	},
+	["cls.rogue.heal.w34.gulp.032"] = {
+		"If I ever begin to like the taste, I'll have to change my life.",
+		"I know this flavor too well for comfort.",
+		"Bitter. Good. It should never become a habit.",
+	},
+	["cls.rogue.heal.w34.gulp.033"] = {
+		"Smugglers say if it tastes good, it's only syrup.",
+		"Foul enough to be genuine, as smugglers say.",
+	},
+	["cls.rogue.heal.w34.gulp.034"] = {
+		"wipes {g:his|her} mouth with a thumb, then studies the thumb, not entirely reassured.",
+		"holds the empty bottle at arm's length, the way one holds a fish of uncertain age.",
+		"eyes the stopper with suspicion.",
+	},
+	["cls.rogue.heal.w34.mend.001"] = {
+		"Faster, please.",
+		"No hurry. I'm only the one it hurts.",
+		"Could this hurry? I have somewhere to be.",
+	},
+	["cls.rogue.heal.w34.mend.002"] = {
+		"Face first, then the important parts.",
+		"Start with my good side. No, the other one.",
+		"Mind the nose.",
+	},
+	["cls.rogue.heal.w34.mend.003"] = {
+		"If it has to leave a scar, let it be a flattering one. The chin, say.",
+		"Let it leave a mark with a good story. I'll think of the story.",
+		"A scar? Fine. Somewhere it shows.",
+	},
+	["cls.rogue.heal.w34.mend.004"] = {
+		"One mistake, billed twice.",
+		"First it costs me the hurt, then it costs me the remedy. I should err less. Or cheaper.",
+	},
+	["cls.rogue.heal.w34.mend.005"] = {
+		"Limping was starting to suit me. Pity.",
+		"I limp better than most people walk, but this is nicer.",
+		"There goes my excuse to sit down.",
+	},
+	["cls.rogue.heal.w34.mend.006"] = {
+		"prods the sore spot with one finger, winces, and prods it once more to be sure.",
+		"presses along the hurt, inch by inch, like a burglar hunting the floorboard that creaks.",
+		"tries the bad leg. The bad leg has opinions.",
+	},
+	["cls.rogue.heal.w34.mend.007"] = {
+		"The pain's still here, but it has sat down.",
+		"It hurts more politely now.",
+		"Still sore, though it has stopped making speeches.",
+	},
+	["cls.rogue.heal.w34.mend.008"] = {
+		"You should have hurried.",
+		"You dawdled. I'm mending.",
+		"A slow finish is no finish. Look at me.",
+	},
+	["cls.rogue.heal.w34.mend.009"] = {
+		"Was this going well for you? Pity.",
+		"I was considering losing. I've changed my mind.",
+		"There's rather more of me than you were promised.",
+	},
+	["cls.rogue.heal.w34.mend.010"] = {
+		"It's working. Stall. Look busy.",
+		"Stay out of reach a little longer, and look as though I chose to.",
+		"Mending in a fight is like writing a letter on a galloping horse.",
+	},
+	["cls.rogue.heal.w34.mend.011"] = {
+		"gives up half a pace, and takes back a whole one.",
+		"keeps {g:his|her} guard high and {g:his|her} chin low while the hurt makes up its mind to leave.",
+	},
+	["cls.rogue.heal.w34.mend.012"] = {
+		"It stings less, so I feel bold. Bold is how I got stung.",
+		"Feeling better is when I get stupid. Watch for it.",
+	},
+	["cls.rogue.heal.w34.mend.013"] = {
+		"I'll be insufferable in a moment. Enjoy the calm.",
+		"The bad temper is back. I must be improving.",
+		"Good news for me. For the neighbors, less so.",
+	},
+	["cls.rogue.heal.w34.mend.014"] = {
+		"No applause. I bruise easily.",
+		"Keep the sympathy. I can't spend it.",
+	},
+	["cls.rogue.heal.w34.mend.015"] = {
+		"I'm fine, I said. Even I had doubts.",
+		"I always say I'm fine. This is what it looks like when I'm lying, and improving.",
+	},
+	["cls.rogue.heal.w34.mend.016"] = {
+		"Shoulder, better. Ribs, sulking. Knee, no comment.",
+		"Ribs first, then the knee. The elbow can wait; it knows what it did.",
+	},
+	["cls.rogue.heal.w34.mend.017"] = {
+		"It mends the hurt. The moment just before the hurt, nothing mends.",
+		"What I'd really pay for is the step before the mistake.",
+	},
+	["cls.rogue.heal.w34.mend.018"] = {
+		"Ow. Ow. Better. Ow.",
+		"It stings and it helps. Like good advice.",
+		"A remedy with a temper. I respect that.",
+	},
+	["cls.rogue.heal.w34.mend.019"] = {
+		"unclenches one fist, finds the other still clenched, and lets that go too.",
+		"stops holding one arm like a tray of eggs.",
+	},
+	["cls.rogue.heal.w34.mend.020"] = {
+		"Somewhere a gravedigger just put the shovel back.",
+		"False alarm, gravedigger.",
+		"The gravedigger can keep his deposit.",
+	},
+	["cls.rogue.heal.w34.mend.021"] = {
+		"It itches precisely where I can't reach. Mending has a sense of humor.",
+		"They say an itch means it's working. Then it's working very hard.",
+	},
+	["cls.rogue.heal.w34.mend.022"] = {
+		"Look elsewhere, please. I'm not presentable.",
+		"No portraits for the next few minutes.",
+		"Whoever wants to admire me, come back shortly.",
+	},
+	["cls.rogue.heal.w34.mend.023"] = {
+		"I see to my own hurts. It's one favor nobody can bring up later.",
+		"My own mess, my own mending.",
+	},
+	["cls.rogue.heal.w34.mend.024"] = {
+		"I said I'd be fine. I never said when.",
+		"Fine. Soon. In a manner of speaking.",
+	},
+	["cls.rogue.heal.w34.mend.025"] = {
+		"mutters something short and unrepeatable at the sore spot, and seems the better for it.",
+		"grumbles at the hurt as if it were a lodger behind with the rent.",
+	},
+	["cls.rogue.heal.w34.mend.026"] = {
+		"Bad news for you: it's working.",
+		"I'm improving. Are you?",
+		"Look well. This is the worst you'll see of me.",
+	},
+	["cls.rogue.heal.w34.mend.027"] = {
+		"All right, bones: hold together, and I'll stop throwing you at things.",
+		"A truce, knees. I'll find you a cushion.",
+	},
+	["cls.rogue.heal.w34.mend.028"] = {
+		"My thoughts are coming back in order. The last few were all the same word.",
+		"Whole sentences in my head. That's how I know it helps.",
+		"I can think past the hurt now. First thought: ouch.",
+	},
+	["cls.rogue.heal.w34.mend.029"] = {
+		"unbends from something like a hook into something like a person.",
+		"straightens by degrees, testing each one before trusting it with the next.",
+	},
+	["cls.rogue.heal.w34.mend.030"] = {
+		"There's my elbow. I'd wondered.",
+		"Oh good, the knee bends. And only in one direction.",
+		"Everything answers when called. Grumbling, but it answers.",
+	},
+	["cls.rogue.heal.w34.mend.031"] = {
+		"Sailors say if it stings, it's healing. Sailors must be terribly healthy.",
+		"Stings? Good sign, say the sailors.",
+	},
+	["cls.rogue.heal.w34.mend.032"] = {
+		"The rest will mend itself or drop off.",
+		"What's left can ache in its own time.",
+		"Enough for the urgent parts.",
+	},
+	["cls.rogue.heal.w34.mend.033"] = {
+		"sets {g:his|her} collar straight, as though that had been the injury.",
+		"feels along {g:his|her} own jaw, this side and that, and appears to approve of what is left.",
+	},
+	["cls.rogue.heal.w34.mend.034"] = {
+		"That wasn't a whimper. That was strategy.",
+		"If I made a noise just now, it was on purpose.",
+		"I did not squeak. Something squeaked.",
+	},
+	["cls.rogue.heal.w34.patch.001"] = {
+		"Ow. There, I've said it.",
+		"That hurt. I'd been meaning to mention it.",
+	},
+	["cls.rogue.heal.w34.patch.002"] = {
+		"Now I can feel the pebble in my boot. That's how I know the rest is quieting down.",
+		"Small complaints are back. Lovely.",
+	},
+	["cls.rogue.heal.w34.patch.003"] = {
+		"Next time, step left. The other left.",
+		"I told myself to take care. I never listen.",
+		"Serves me right. Both times.",
+	},
+	["cls.rogue.heal.w34.patch.004"] = {
+		"The body knows how to do this. My whole part is not to meddle, and I'm bad at my part.",
+		"It mends whether I watch or not. I watch.",
+	},
+	["cls.rogue.heal.w34.patch.005"] = {
+		"presses the sore place to find out if it still hurts. It does.",
+		"prods a rib and seems content enough.",
+	},
+	["cls.rogue.heal.w34.patch.006"] = {
+		"Thank you, legs. I don't say it enough.",
+		"Good old elbows. Never a word of praise, and here they are.",
+	},
+	["cls.rogue.heal.w34.patch.007"] = {
+		"Pain leaves like a tiresome guest: it stands up, says goodbye, and starts a new story at the door.",
+		"Going, is it? It said that before.",
+	},
+	["cls.rogue.heal.w34.patch.008"] = {
+		"Knee, rib, shoulder. Who's next?",
+		"Hush, knee. You've had your turn.",
+		"Roll call. The big toe is present. The shoulder sends its excuses.",
+	},
+	["cls.rogue.heal.w34.patch.009"] = {
+		"Is it really easing, or have I just got used to it? No matter. I'll accept either.",
+		"Is that the last of it, or is it resting?",
+	},
+	["cls.rogue.heal.w34.patch.010"] = {
+		"Falling apart? Postponed.",
+		"You'll want to start from the top. I did.",
+		"I mend faster than I learn. Bad luck for you.",
+	},
+	["cls.rogue.heal.w34.patch.011"] = {
+		"The fight hasn't noticed yet that I'm less tired than I was. I won't point it out.",
+		"A bit more of me to work with. Use it.",
+	},
+	["cls.rogue.heal.w34.patch.012"] = {
+		"No need to look brave just now. Ouch.",
+		"I can limp in peace, at last.",
+		"Quiet enough to admit it: that was unpleasant.",
+	},
+	["cls.rogue.heal.w34.patch.013"] = {
+		"takes stock by touch, top to bottom, like someone checking a house after a storm.",
+		"eases one foot to the ground, then trusts it with a little more weight.",
+		"tries out a small nod. The neck allows it.",
+	},
+	["cls.rogue.heal.w34.patch.014"] = {
+		"Whoever designed knees was in a hurry to get to the hands.",
+		"Why does a toe hurt more than a rib? Who decides these things?",
+	},
+	["cls.rogue.heal.w34.patch.015"] = {
+		"Less noise from the ribs. I can think.",
+		"It's down to grumbling. I can work with grumbling.",
+	},
+	["cls.rogue.heal.w34.patch.016"] = {
+		"Somewhere under all this, something is putting itself right without being asked. I'm touched, frankly.",
+		"A little less hurt than a moment ago. I've made plans on less.",
+	},
+	["cls.rogue.heal.w34.patch.017"] = {
+		"Take your time, ribs. I'm not going anywhere. Not quickly, anyway.",
+		"Slowly, slowly. Nobody's timing this.",
+	},
+	["cls.rogue.heal.w34.patch.018"] = {
+		"My body is a mule. It balks, it sulks, and then it carries me anyway.",
+		"Stubborn thing, this body. I can't think where it gets that.",
+		"Good mule. Slow mule. Mine.",
+	},
+	["cls.rogue.heal.w34.patch.019"] = {
+		"What did I say about showing off?",
+		"Yes, yes. Slower head, quicker feet. I know.",
+		"Clever plan, that. Whose was it? Ah.",
+	},
+	["cls.rogue.heal.w34.patch.020"] = {
+		"says one short word to {g:his|her} own knee, and it is not a kind one.",
+		"scolds an elbow in a whisper, at some length.",
+	},
+	["cls.rogue.heal.w34.patch.021"] = {
+		"I could sleep for a week. I'd settle for leaning on something.",
+		"Now that the hurt is fading, I find out how sleepy I am. One creditor leaves and lets the next one in.",
+	},
+	["cls.rogue.heal.w34.patch.022"] = {
+		"I'm hungry. That settles it: I'm recovering.",
+		"My stomach has started giving orders. Excellent.",
+	},
+	["cls.rogue.heal.w34.patch.023"] = {
+		"After so many years I can name the mistake by where the bruise sits. This one was impatience.",
+		"Years of bruises, and I still blame the floor.",
+	},
+	["cls.rogue.heal.w34.patch.024"] = {
+		"Years in this trade, and it's the knees that present the bill.",
+		"My joints are older than the rest of me.",
+	},
+	["cls.rogue.heal.w34.patch.025"] = {
+		"Presentable? No. Upright? Very nearly.",
+		"Nothing's fallen off. I checked.",
+		"I bend. I creak. I carry on.",
+	},
+	["cls.rogue.heal.w34.patch.026"] = {
+		"Skin, bone, a little obstinacy. Plain materials, and look how much they put up with.",
+		"It's the plain things that keep me upright. The grand ones always turn up late.",
+		"Bones, you're underpaid.",
+	},
+	["cls.rogue.heal.w34.patch.027"] = {
+		"scratches at the place where it itches, stops, looks elsewhere, and scratches it once more.",
+		"slaps {g:his|her} own hand away from a sore spot.",
+	},
+	["cls.rogue.heal.w34.patch.028"] = {
+		"A pot, a ferry, a bruise: none of them hurries because I stare.",
+		"Waiting, I can do. Just not when it's me I'm waiting for.",
+	},
+	["cls.rogue.heal.w34.patch.029"] = {
+		"Carry on. I'm nearly myself.",
+		"Less broken than a moment ago. Sorry to disappoint.",
+	},
+	["cls.rogue.heal.w34.patch.030"] = {
+		"shifts from the bad leg to the worse one, and then, with the fight still on, plants both.",
+		"stops guarding {g:his|her} side and starts watching the fight properly.",
+	},
+	["cls.rogue.heal.w34.patch.031"] = {
+		"I was frightened, a little. I can look at it now that the pain isn't standing in front.",
+		"That scared me. I'll only say it in here.",
+	},
+	["cls.rogue.heal.w34.patch.032"] = {
+		"Itches. Itching means progress.",
+		"Stings, itches, works. In that order.",
+	},
+	["cls.rogue.heal.w34.patch.033"] = {
+		"I treat this body badly and throw it at things, and it goes on being loyal. I'd have left me.",
+		"What do I ever do for my back? And yet, here it is, holding.",
+	},
+	["cls.rogue.heal.w34.patch.034"] = {
+		"Left arm, right arm. Friends once more?",
+		"The arm's back on speaking terms with me.",
+		"Ah, there you are, fingers.",
+	},
+	["cls.rogue.heal.w34.patch.035"] = {
+		"frowns, as though missing the pain.",
+		"straightens up by cautious stages.",
+		"gives one knee a look of deep mistrust.",
+	},
+	["cls.rogue.heal.w34.wrap.001"] = {
+		"Mmf. Cloth in my teeth. Wait.",
+		"Can't talk. My teeth are busy.",
+	},
+	["cls.rogue.heal.w34.wrap.002"] = {
+		"Every roll of bandage has an end. Finding it is the first half of the cure.",
+		"Where does this thing start?",
+		"I can find a loose thread on a stranger's coat, but not the end of my own bandage.",
+	},
+	["cls.rogue.heal.w34.wrap.003"] = {
+		"drops the roll, watches it trot away unwinding, and reels it back in by the end with great dignity.",
+		"fumbles the bandage, catches it, and starts over.",
+		"chases the loose end of the roll.",
+	},
+	["cls.rogue.heal.w34.wrap.004"] = {
+		"Cloth never asks how it happened. I'm fond of cloth.",
+		"No questions, no sermon. Just a bandage.",
+		"Cloth. Discreet as ever.",
+	},
+	["cls.rogue.heal.w34.wrap.005"] = {
+		"I wrap it as if the arm belonged to another person. One I'd be careful with.",
+		"Gently. I'd be gentle with any stranger.",
+	},
+	["cls.rogue.heal.w34.wrap.006"] = {
+		"Hold still, leg. I'm talking to you.",
+		"The leg stays here until I'm through with it. The rest of me may wander.",
+		"Stop twitching. It's for your own good.",
+	},
+	["cls.rogue.heal.w34.wrap.007"] = {
+		"If I move too soon, I waste the cloth and the time. So I don't move. I hate this.",
+		"Waiting is work too. The worst-paid kind.",
+		"Don't move. Don't move. Don't.",
+	},
+	["cls.rogue.heal.w34.wrap.008"] = {
+		"One arm's the patient, the other's the healer. They've never got along.",
+		"My left hand would like it known that this isn't its job.",
+		"Bandaging one-handed. Who thought of that?",
+	},
+	["cls.rogue.heal.w34.wrap.009"] = {
+		"winds the first turn, frowns, unwinds it, and begins a finger's width higher.",
+		"lays the first turn slowly, and the second slower still.",
+		"presses the end of the cloth flat with a thumb and starts to wind.",
+	},
+	["cls.rogue.heal.w34.wrap.010"] = {
+		"Don't wait for me. Really.",
+		"I'm bandaging. Go and bother a tree.",
+		"Worst possible place for this. Best chance I'll get.",
+	},
+	["cls.rogue.heal.w34.wrap.011"] = {
+		"A bandage in the middle of a fight is a wager that nobody looks this way for a little while.",
+		"Wind. Look up. Wind. Look up.",
+	},
+	["cls.rogue.heal.w34.wrap.012"] = {
+		"White flag? No, it's a bandage. Easy mistake.",
+		"From a distance this must look like surrender.",
+	},
+	["cls.rogue.heal.w34.wrap.013"] = {
+		"A bandage catches the eye. In my line of work that's a second injury.",
+		"I'll look interesting with this on. I work hard at not looking interesting.",
+	},
+	["cls.rogue.heal.w34.wrap.014"] = {
+		"Sorry, shoulder. My fault. I'm seeing to it.",
+		"Poor old knee. Nobody asked your opinion, did they?",
+		"I owe this arm an apology. And a bandage.",
+	},
+	["cls.rogue.heal.w34.wrap.015"] = {
+		"Too tight. Too loose. Too tight. Wonderful.",
+		"Firm, I said. Not murderous.",
+	},
+	["cls.rogue.heal.w34.wrap.016"] = {
+		"counts the turns in a mutter, skips four, and goes back for it.",
+		"mutters a number with each turn of the cloth, none of them in order.",
+		"loses count on the third turn.",
+	},
+	["cls.rogue.heal.w34.wrap.017"] = {
+		"First turn, I curse. Second turn, I bargain. By the third I'm usually fit to be spoken to.",
+		"The first turn is always the rudest.",
+	},
+	["cls.rogue.heal.w34.wrap.018"] = {
+		"Hurry this and I'll be doing it twice.",
+		"Slowly. I've already been stupid once.",
+	},
+	["cls.rogue.heal.w34.wrap.019"] = {
+		"Both hands taken, so of course I remember what's in the other pocket.",
+		"A third hand. That's all I'd ask for. A small one would do, just for holding the end.",
+		"Two hands is one too few for this.",
+	},
+	["cls.rogue.heal.w34.wrap.020"] = {
+		"No rush. The cloth works, I wait.",
+		"Nowhere to be for a moment. Good. I'm busy being wrapped.",
+	},
+	["cls.rogue.heal.w34.wrap.021"] = {
+		"It's an odd kindness, the one done with my own two hands to my own sore side.",
+		"Funny. It's the only time I'm this careful with myself.",
+		"When did I last go this slowly over anything?",
+	},
+	["cls.rogue.heal.w34.wrap.022"] = {
+		"Is this the clean side? Let's believe it is.",
+		"This one was rolled by somebody with patience. So, not by me.",
+		"Smells of the pack. Everything I own smells of the pack.",
+	},
+	["cls.rogue.heal.w34.wrap.023"] = {
+		"winds by touch alone, looking anywhere but at the hurt.",
+		"keeps the roll low and close, winding in small turns that hardly move the elbow.",
+		"goes on winding without a sound.",
+	},
+	["cls.rogue.heal.w34.wrap.024"] = {
+		"A few turns. That's all I'm asking of this fight: a few turns left in peace.",
+		"Hands, carry on without me. I'm watching the fight.",
+		"Quick hands, now. Quick, not sloppy.",
+	},
+	["cls.rogue.heal.w34.wrap.025"] = {
+		"Do you mind? I'm getting dressed.",
+		"Keep that up and I'll need a longer bandage.",
+		"Hit me once more and this goes on your bill.",
+	},
+	["cls.rogue.heal.w34.wrap.026"] = {
+		"Wrap toward the heart, the menders say. They never mention what the other arm should do meanwhile.",
+		"Below the hurt first, then up. My hands know it. My head just gets in the way.",
+		"Now, which side of the elbow was it?",
+	},
+	["cls.rogue.heal.w34.wrap.027"] = {
+		"This cloth could be a sling, a wick or a strainer. It got my arm instead.",
+		"Plain cloth. Best thing I own, right now.",
+		"Bless whoever decided to sell rags in rolls.",
+	},
+	["cls.rogue.heal.w34.wrap.028"] = {
+		"starts winding a bandage without once taking {g:his|her} eyes off the fight.",
+		"pulls the cloth around with short, angry tugs, impatient to be back in the thick of it.",
+		"ducks lower and keeps winding.",
+	},
+	["cls.rogue.heal.w34.wrap.029"] = {
+		"I can spend half a day watching a door, and I can't sit through one bandage.",
+		"Patience for everyone's business but my own.",
+	},
+	["cls.rogue.heal.w34.wrap.030"] = {
+		"Don't poke it. I know me. I'll poke it.",
+		"Under the cloth it goes, where I can't fiddle with it.",
+	},
+	["cls.rogue.heal.w34.wrap.031"] = {
+		"Peddlers say nobody buys bandages until the day after. I must be having a good year: I had one.",
+		"I packed this and grumbled about the room it took. I'd like to withdraw the grumbling.",
+		"Grumbled at the weight. Thankful now.",
+	},
+	["cls.rogue.heal.w34.wrap.032"] = {
+		"smooths a crease out of the cloth with a thumb before letting the next turn cover it.",
+		"grips the roll between {g:his|her} knees and feeds out the cloth a palm's length each turn.",
+		"hooks one end of the bandage under a finger and winds toward it.",
+	},
+	["cls.rogue.heal.w34.wrap.033"] = {
+		"Wrapping now. Complaining later.",
+		"Give it a few turns, and then ask me how I am.",
+		"Everyone admires the fighting. Nobody claps for the bandage.",
+	},
+	["cls.rogue.lowhp.w34.edge.001"] = {
+		"Which ear is that ringing in? Both. Splendid. At least they agree.",
+		"A long thin note in my ears, and nobody playing it.",
+		"Hush, ears.",
+	},
+	["cls.rogue.lowhp.w34.edge.002"] = {
+		"My left little toe feels wonderful. I'll start from there.",
+		"One toe doesn't hurt. Build on that.",
+		"Found a spot that doesn't ache. Behind the elbow. Tiny.",
+	},
+	["cls.rogue.lowhp.w34.edge.003"] = {
+		"Two of everything. Trust neither.",
+		"The outlines have come loose from things. Blink. Blink harder.",
+		"Was that always blurred?",
+	},
+	["cls.rogue.lowhp.w34.edge.004"] = {
+		"Why am I shaking? I gave no such order.",
+		"The shaking began at the wrists. To climb any higher it should ask me first.",
+		"Stop that, wrists.",
+	},
+	["cls.rogue.lowhp.w34.edge.005"] = {
+		"It has stopped hurting there. I liked it better when it hurt.",
+		"Numb to the elbow. That's the wrong sort of quiet.",
+		"Pinch it. Nothing. Hm.",
+	},
+	["cls.rogue.lowhp.w34.edge.006"] = {
+		"My own pulse is so loud it ought to pay rent.",
+		"Quiet, heart. Half the world can hear you.",
+		"Only the heart is running. The legs just listen.",
+	},
+	["cls.rogue.lowhp.w34.edge.007"] = {
+		"Up is that way. I'm fairly sure.",
+		"Balance lives somewhere behind the ears, healers say. Mine has rolled out.",
+		"Which way was up?",
+	},
+	["cls.rogue.lowhp.w34.edge.008"] = {
+		"Unclench the jaw. It isn't carrying anything.",
+		"Why are my teeth doing all the work?",
+		"Loosen the teeth. They don't hold me up.",
+	},
+	["cls.rogue.lowhp.w34.edge.009"] = {
+		"Copper on the tongue. I never liked copper, even as money.",
+		"My mouth tastes like an old key.",
+	},
+	["cls.rogue.lowhp.w34.edge.010"] = {
+		"How odd. It's all got very clear and very far away.",
+		"Sounds reach me as if through a shut door.",
+		"Everything is so slow. Or I am.",
+	},
+	["cls.rogue.lowhp.w34.edge.011"] = {
+		"Ow. No, other side. Ow.",
+		"What's the word I want? Ow. That's it.",
+	},
+	["cls.rogue.lowhp.w34.edge.012"] = {
+		"Nobody make me laugh.",
+		"No jokes, please. The ribs can't afford them.",
+	},
+	["cls.rogue.lowhp.w34.edge.013"] = {
+		"How bad does it look? On second thought, hush.",
+		"If I look the way I feel, cover the mirrors.",
+	},
+	["cls.rogue.lowhp.w34.edge.014"] = {
+		"That croak was me. I'm as surprised as anyone.",
+		"Was that my voice? I'd like the old one back.",
+		"Ahem. No. Still a croak.",
+	},
+	["cls.rogue.lowhp.w34.edge.015"] = {
+		"Everything hurts except my opinions.",
+		"The elbow's fine! A round of applause for the elbow.",
+	},
+	["cls.rogue.lowhp.w34.edge.016"] = {
+		"That's no good. That's no good at all.",
+		"Bad. Quite bad. Don't poke it.",
+		"Ooh. No. I'm not touching that.",
+	},
+	["cls.rogue.lowhp.w34.edge.017"] = {
+		"blinks hard, as though {g:his|her} eyes needed shaking loose.",
+		"squints at something near, then at something far, and seems to trust neither.",
+		"rubs one eye. It does not help.",
+	},
+	["cls.rogue.lowhp.w34.edge.018"] = {
+		"presses an elbow to {g:his|her} side and leaves it there.",
+		"folds a little around one rib, as paper folds around a stone.",
+	},
+	["cls.rogue.lowhp.w34.edge.019"] = {
+		"trembles from the knees up, with great dignity.",
+		"shakes in small, separate pieces.",
+		"scowls at a trembling hand. It goes on trembling.",
+	},
+	["cls.rogue.lowhp.w34.edge.020"] = {
+		"works {g:his|her} jaw from side to side. It clicks.",
+		"tries a tooth with {g:his|her} tongue, and frowns.",
+	},
+	["cls.rogue.lowhp.w34.edge.021"] = {
+		"knocks the heel of a hand against one ear, as if there were water in it.",
+		"covers one ear, then the other, checking for a difference.",
+	},
+	["cls.rogue.lowhp.w34.edge.022"] = {
+		"reaches for something steady and finds only {g:his|her} own belt.",
+		"hooks a thumb in {g:his|her} belt, and the arm hangs there like an empty coat.",
+	},
+	["cls.rogue.lowhp.w34.edge.023"] = {
+		"bares {g:his|her} teeth; the quarrel is with the hip.",
+		"hisses one short word of the kind not found in books.",
+	},
+	["cls.rogue.lowhp.w34.edge.024"] = {
+		"goes so still that even the pain seems to be listening.",
+		"halts halfway through a gesture; the other half is lost.",
+	},
+	["cls.rogue.lowhp.w34.edge.025"] = {
+		"Something's moving on my left. Or my left is moving.",
+		"The left eye has stopped reporting. Keep the trouble on my right.",
+		"Left side's gone blank. Turn.",
+	},
+	["cls.rogue.lowhp.w34.edge.026"] = {
+		"Ears gone. Eyes half gone. Use the half.",
+		"This humming covers every sound I need. Look, then. Look hard.",
+	},
+	["cls.rogue.lowhp.w34.edge.027"] = {
+		"Is that two of them, or one and my bad eye?",
+		"It's splitting in two. Pick the half that moves first.",
+	},
+	["cls.rogue.lowhp.w34.edge.028"] = {
+		"In through the nose. The mouth is busy swearing.",
+		"Breathe, idiot. It's free.",
+		"Air first. Then feet. Then the rest of my belongings.",
+	},
+	["cls.rogue.lowhp.w34.edge.029"] = {
+		"Sweat in the eyes. Of all the things to be beaten by.",
+		"I'm being blinded by my own forehead.",
+	},
+	["cls.rogue.lowhp.w34.edge.030"] = {
+		"Don't look at the wound. It won't run off.",
+		"Eyes up. Whatever it is down there, staring won't shrink it.",
+	},
+	["cls.rogue.lowhp.w34.edge.031"] = {
+		"See my hand shake? Now see where it's pointing.",
+		"Shaking, yes. Still aimed at you.",
+	},
+	["cls.rogue.lowhp.w34.edge.032"] = {
+		"Louder! I've got bees in both ears.",
+		"Make your noise on my other side. This ear's finished.",
+	},
+	["cls.rogue.lowhp.w34.edge.033"] = {
+		"Don't get excited. I always sway.",
+		"Who's swaying? Hold still and you'll see.",
+	},
+	["cls.rogue.lowhp.w34.edge.034"] = {
+		"Not that side! Anywhere but that side!",
+		"Fine, have that side. I'm keeping this one.",
+	},
+	["cls.rogue.lowhp.w34.edge.035"] = {
+		"Hear that crack? Mine. Bad news for you anyway.",
+		"Ngh. Was that me? That was me.",
+	},
+	["cls.rogue.lowhp.w34.edge.036"] = {
+		"I've one good eye left, and it dislikes you.",
+		"You're a blur. An ugly blur.",
+		"One eye's plenty for something that close.",
+	},
+	["cls.rogue.lowhp.w34.edge.037"] = {
+		"shakes {g:his|her} head to clear it, and plainly makes it worse.",
+		"turns the good ear toward the fight.",
+	},
+	["cls.rogue.lowhp.w34.edge.038"] = {
+		"narrows {g:his|her} eyes until the foe stops being two.",
+		"keeps blinking, as if the foe would not stay in one piece.",
+	},
+	["cls.rogue.lowhp.w34.edge.039"] = {
+		"fights bent to one side, like a door on a single hinge.",
+		"bends around the pain and does not stop moving.",
+	},
+	["cls.rogue.lowhp.w34.edge.040"] = {
+		"bites the inside of a cheek, to keep the pain in one place.",
+		"clamps a strap end between {g:his|her} teeth and keeps watching the foe.",
+	},
+	["cls.rogue.lowhp.w34.edge.041"] = {
+		"jerks aside a fraction late, and the next time later.",
+		"moves late, then too soon, hunting for a lost rhythm.",
+	},
+	["cls.rogue.lowhp.w34.edge.042"] = {
+		"gulps air as if it were about to be taxed.",
+		"pants out loud, all quiet habits forgotten.",
+	},
+	["cls.rogue.lowhp.w34.edge.043"] = {
+		"points the whole of {g:his|her} crooked body at the foe.",
+		"stands crooked, and still finds a straight line to the foe.",
+		"sways, aims, sways.",
+	},
+	["cls.rogue.lowhp.w34.gamble.001"] = {
+		"Double or nothing. I'm most of the way to nothing as it is.",
+		"Same stakes, worse odds. I'm in.",
+		"Raise the stakes. Why not.",
+	},
+	["cls.rogue.lowhp.w34.gamble.002"] = {
+		"Less than a third of me left. Let's hope it's the better third.",
+		"Under a third left. Spend it like a miser.",
+		"Not much of me in the purse. No more small expenses.",
+	},
+	["cls.rogue.lowhp.w34.gamble.003"] = {
+		"I should warn you, I've been holding something back. I forget where I put it.",
+		"My best trick comes next. Start worrying.",
+		"I have one trick left. Dread it.",
+	},
+	["cls.rogue.lowhp.w34.gamble.004"] = {
+		"Would I bet on me right now? A small sum. Borrowed.",
+		"If there's a wager on me, I don't want to hear the odds.",
+		"Long odds on me. Tempting, really.",
+	},
+	["cls.rogue.lowhp.w34.gamble.005"] = {
+		"Room for one more bad idea. Make it a large one.",
+		"If the next move's a mistake, let it be one nobody was expecting.",
+		"One bad idea left. Use it.",
+	},
+	["cls.rogue.lowhp.w34.gamble.006"] = {
+		"What have I got? Two legs, broadly speaking. A head. A foul temper. Begin there.",
+		"Assets: one stubborn streak, most of my teeth.",
+	},
+	["cls.rogue.lowhp.w34.gamble.007"] = {
+		"straightens up as though the pain were only a rumor, and dares the foe to look into it.",
+		"puts on the face of someone with a plan, slightly crooked.",
+	},
+	["cls.rogue.lowhp.w34.gamble.008"] = {
+		"mutters a sum, dislikes the answer, and starts over with kinder numbers.",
+		"adds something up in a low voice. It comes out short.",
+		"does a sum aloud and argues with the total.",
+	},
+	["cls.rogue.lowhp.w34.gamble.009"] = {
+		"I can take one more good blow, and by the look of things I'll be offered two.",
+		"I can afford one more mistake, provided it's a cheap one.",
+		"One mistake left. A cheap one, please.",
+	},
+	["cls.rogue.lowhp.w34.gamble.010"] = {
+		"I've bet myself a silver that I stay upright. I hate paying, so I'd better win.",
+		"A silver says I don't go down.",
+	},
+	["cls.rogue.lowhp.w34.gamble.011"] = {
+		"How close am I to dropping? Wouldn't you like to know.",
+		"Guess how much I've got left. Wrong.",
+		"I know how hurt I am. You're only guessing.",
+	},
+	["cls.rogue.lowhp.w34.gamble.012"] = {
+		"I look finished, so it'll want to hurry. Hurried work is full of holes.",
+		"I look beaten. Excellent bait.",
+	},
+	["cls.rogue.lowhp.w34.gamble.013"] = {
+		"Which is worse, this, or sitting quietly with it? Sitting quietly.",
+		"Doing nothing is also a choice. The expensive one.",
+		"Nothing is the dearest thing I could do.",
+	},
+	["cls.rogue.lowhp.w34.gamble.014"] = {
+		"The arithmetic says lie down. I was always dreadful at arithmetic.",
+		"I've checked the figures. The figures can go hang.",
+	},
+	["cls.rogue.lowhp.w34.gamble.015"] = {
+		"From here on it only gets worse for you. I've just decided.",
+		"Bad news for you: I've made up my mind to win.",
+		"I've decided to win. Bear with me.",
+	},
+	["cls.rogue.lowhp.w34.gamble.016"] = {
+		"Gamblers swear it's bad luck to count while you're losing. I'm counting.",
+		"Gamblers leave the table when it turns cold. I can't find the edge of the table.",
+	},
+	["cls.rogue.lowhp.w34.gamble.017"] = {
+		"picks a direction for no reason anyone could name, and trusts it.",
+		"makes up {g:his|her} mind with the speed of a person who has only one option.",
+		"decides, and does not check the decision.",
+	},
+	["cls.rogue.lowhp.w34.gamble.018"] = {
+		"Leave now and nobody ever learns how this ends. Me included.",
+		"Last offer: go away, and I won't even gloat.",
+	},
+	["cls.rogue.lowhp.w34.gamble.019"] = {
+		"Luck carried me this far and has just put me down to rest its arms.",
+		"Luck, if you were saving something for later, this is later.",
+		"Dear luck, a word in private.",
+	},
+	["cls.rogue.lowhp.w34.gamble.020"] = {
+		"A little more hurt for one clean opening. Is it dear? Pay it.",
+		"Give it a shoulder, take the opening.",
+		"Buy the opening. Never mind the price.",
+	},
+	["cls.rogue.lowhp.w34.gamble.021"] = {
+		"eyes the next exchange of blows like the last rung of a rotten ladder.",
+		"compares what is left of the fight with what is left of {g:himself|herself}, and frowns at both.",
+	},
+	["cls.rogue.lowhp.w34.gamble.022"] = {
+		"So this is the worst case. I'd pictured it taller.",
+		"The worst case? I'm in it. It's almost restful.",
+		"Could be worse. No, it couldn't.",
+	},
+	["cls.rogue.lowhp.w34.gamble.023"] = {
+		"Leave out the brave thing and the clever thing. Find the small thing that works.",
+		"One small, useful act. Then look for a second.",
+		"Small and useful. Go.",
+	},
+	["cls.rogue.lowhp.w34.gamble.024"] = {
+		"All according to plan. It's a very bad plan.",
+		"You're exactly where I want you. Don't laugh.",
+	},
+	["cls.rogue.lowhp.w34.gamble.025"] = {
+		"Running is a bet on my legs, and I've met my legs.",
+		"To learn whether I'm faster would cost the last of me.",
+		"Run? On these?",
+	},
+	["cls.rogue.lowhp.w34.gamble.026"] = {
+		"What does it expect of me now? A stagger. Give it something ruder.",
+		"It planned for me falling. And then?",
+	},
+	["cls.rogue.lowhp.w34.gamble.027"] = {
+		"Anyone selling a spare hour? I'll overpay.",
+		"I'd give good gold for a chair.",
+		"A chair. Any price.",
+	},
+	["cls.rogue.lowhp.w34.gamble.028"] = {
+		"pats {g:his|her} own chest twice, like a trader vouching for doubtful goods.",
+		"squeezes {g:his|her} own arm like fruit on a stall, and looks unsure about buying.",
+	},
+	["cls.rogue.lowhp.w34.gamble.029"] = {
+		"I'd like a word with whoever had this idea. Ah. It was mine.",
+		"Who's in charge of me? Oh. That explains it.",
+	},
+	["cls.rogue.lowhp.w34.gamble.030"] = {
+		"Some version of the next minute ends with me on my feet. Work backward from that one.",
+		"How does this end with me upright? Start there.",
+	},
+	["cls.rogue.lowhp.w34.gamble.031"] = {
+		"My guess is you're as worn out as I am. Go on, correct me.",
+		"You're hurting too. Or you hide it beautifully.",
+		"You look tired. Humor me.",
+	},
+	["cls.rogue.lowhp.w34.gamble.032"] = {
+		"Forget elegant. Trip it, shove it, bite it if it comes to that.",
+		"Ugly will do. Ugly has always been quick.",
+		"Do something ugly.",
+	},
+	["cls.rogue.lowhp.w34.gamble.033"] = {
+		"Fair warning: I'm a terrible loser.",
+		"I lose very badly. I'm told it's quite a sight.",
+	},
+	["cls.rogue.lowhp.w34.gamble.034"] = {
+		"looks at how far it is to somewhere safer, and begins to haggle over the distance.",
+		"talks the distance down, half a pace after half a pace.",
+		"haggles with {g:his|her} own legs, and settles for less.",
+	},
+	["cls.rogue.lowhp.w34.gamble.035"] = {
+		"Don't celebrate early. It's bad luck, and I worry about you.",
+		"Celebrating already? Bold.",
+	},
+	["cls.rogue.lowhp.w34.gamble.036"] = {
+		"In one piece, more or less. I'm being generous about the piece.",
+		"How many pieces? One. One and a half.",
+	},
+	["cls.rogue.lowhp.w34.gamble.037"] = {
+		"A month from now this is a funny story. Get to the month.",
+		"It'll be funny later. Later had better hurry.",
+		"Funny, eventually. Reach eventually.",
+	},
+	["cls.rogue.lowhp.w34.limp.001"] = {
+		"If I'd bought this body at a market, I'd be marching back to the stall.",
+		"This body deserved a better owner. It got me.",
+		"Poor old carcass, so badly let.",
+	},
+	["cls.rogue.lowhp.w34.limp.002"] = {
+		"The left knee has resigned. The right one is thinking it over.",
+		"One knee bends when asked. The other, when it likes.",
+		"That knee's a liar.",
+	},
+	["cls.rogue.lowhp.w34.limp.003"] = {
+		"Ankle. Then knee. Then hip. In that order, please.",
+		"Heel, toe. Heel, toe. Children manage it.",
+		"Heel first. The rest of me can follow, if it's willing.",
+	},
+	["cls.rogue.lowhp.w34.limp.004"] = {
+		"Something in my side clicks when I turn. So, no turning.",
+		"Turn from the hips. The ribs aren't receiving visitors.",
+		"Click. That used to be a silent rib.",
+	},
+	["cls.rogue.lowhp.w34.limp.005"] = {
+		"My feet look very far away. Who put them down there?",
+		"How did my own boots get so far off?",
+		"Are those mine? Those feet?",
+	},
+	["cls.rogue.lowhp.w34.limp.006"] = {
+		"Thumb and two fingers. Plenty of tools have fewer parts.",
+		"The thumb works. I can arrange the rest around a thumb.",
+		"Three good fingers. Use three.",
+	},
+	["cls.rogue.lowhp.w34.limp.007"] = {
+		"Small movements. Small, cheap movements.",
+		"Do only what costs nothing. Keep the rest for something worth it.",
+		"Move as if every inch were charged for.",
+	},
+	["cls.rogue.lowhp.w34.limp.008"] = {
+		"Legs, name your price.",
+		"A warm bath, legs. Two baths. Only keep going.",
+		"I'll oil your boots, feet. I'll walk you on moss. Anything.",
+	},
+	["cls.rogue.lowhp.w34.limp.009"] = {
+		"Yes, hip, you did mention it.",
+		"This body warned me earlier. Now it's being unbearable about it.",
+		"That hip tried to tell me. Hips are so seldom wrong.",
+	},
+	["cls.rogue.lowhp.w34.limp.010"] = {
+		"I'm limping on purpose.",
+		"This is how I walk now. Very distinguished.",
+		"It's a style of walking. Rare. Painful.",
+	},
+	["cls.rogue.lowhp.w34.limp.011"] = {
+		"Stay, leg. Stay. Stay...",
+		"Leg. Leg! Thank you.",
+	},
+	["cls.rogue.lowhp.w34.limp.012"] = {
+		"I can stand. I can also lean, which I prefer.",
+		"I'm choosing a lower position. Slowly.",
+		"Upright is such a strict word.",
+	},
+	["cls.rogue.lowhp.w34.limp.013"] = {
+		"Gently. I'm full of loose parts.",
+		"Mind me, I rattle.",
+		"If a piece of me drops off, it's still mine.",
+	},
+	["cls.rogue.lowhp.w34.limp.014"] = {
+		"puts weight on the bad leg, winces, and takes the weight back.",
+		"tests one foot, then quickly uses the other.",
+	},
+	["cls.rogue.lowhp.w34.limp.015"] = {
+		"makes a fist, slowly, to see whether it closes.",
+		"tries {g:his|her} fingers against the thumb: two answer, two are late.",
+		"shuts a hand that would rather stay open.",
+	},
+	["cls.rogue.lowhp.w34.limp.016"] = {
+		"turns with the whole body: the neck no longer does.",
+		"carries {g:his|her} neck like a cracked jug.",
+	},
+	["cls.rogue.lowhp.w34.limp.017"] = {
+		"limps: long, short. Long, short.",
+		"moves like a table with one short leg.",
+	},
+	["cls.rogue.lowhp.w34.limp.018"] = {
+		"stiffens, joint after joint, like leather left too near a fire.",
+		"moves as if the joints had been put back in the wrong order.",
+		"creaks. Audibly.",
+	},
+	["cls.rogue.lowhp.w34.limp.019"] = {
+		"mutters something to {g:his|her} own knee. It sounds like a bribe.",
+		"has words with one ankle, in private.",
+	},
+	["cls.rogue.lowhp.w34.limp.020"] = {
+		"leans further than a body should, then comes back by inches.",
+		"tips, stops, considers, straightens.",
+		"tilts like a badly hung picture.",
+	},
+	["cls.rogue.lowhp.w34.limp.021"] = {
+		"goes small: elbows in, chin down, steps short.",
+		"moves as little as possible, and even that is too much.",
+	},
+	["cls.rogue.lowhp.w34.limp.022"] = {
+		"Shake later, knees. I'll set a whole hour aside for it.",
+		"After, knees. After.",
+		"Knees, hold your complaints. I'll read them all.",
+	},
+	["cls.rogue.lowhp.w34.limp.023"] = {
+		"The grip, fingers. Only the grip.",
+		"Three fingers do the holding. The other two came for company.",
+		"Hold on, hand. I'll never ask for more.",
+	},
+	["cls.rogue.lowhp.w34.limp.024"] = {
+		"I told the arm to move. It did. Eventually.",
+		"The arm arrives after the thought. Think sooner, then.",
+	},
+	["cls.rogue.lowhp.w34.limp.025"] = {
+		"The leg won't push. It will pivot. Pivot, then.",
+		"No jumping back on that leg. Sideways.",
+		"Short steps. Long ones are for healthier people.",
+	},
+	["cls.rogue.lowhp.w34.limp.026"] = {
+		"My guard's low. Is that my arm? Lift it.",
+		"That thing sinking on my right is my arm. Fetch it up.",
+		"Arm. Up. No, up.",
+	},
+	["cls.rogue.lowhp.w34.limp.027"] = {
+		"Shoulder says no. Elbow, you're promoted.",
+		"From the wrist, all of it. The shoulder has shut for the season.",
+		"The shoulder's out. Work below it.",
+	},
+	["cls.rogue.lowhp.w34.limp.028"] = {
+		"One good side left. Put that one in the window.",
+		"Half of me is still quick. Let it meet that half.",
+		"Lead with the half that works.",
+	},
+	["cls.rogue.lowhp.w34.limp.029"] = {
+		"Who told that foot to go there? Clever foot.",
+		"My feet have begun deciding things without me.",
+	},
+	["cls.rogue.lowhp.w34.limp.030"] = {
+		"I spent years making this body quiet. Listen to it creak.",
+		"Years of work in these legs. Look at them now.",
+	},
+	["cls.rogue.lowhp.w34.limp.031"] = {
+		"If the hand opens, shut it with the other one.",
+		"Fingers slipping. Squeeze until they hate me.",
+		"Don't drop it. Don't drop it. Don't.",
+	},
+	["cls.rogue.lowhp.w34.limp.032"] = {
+		"That ankle has two good moves left in it. Spend them well.",
+		"Half my weight on a leg fit for a third. Quickly, then.",
+	},
+	["cls.rogue.lowhp.w34.limp.033"] = {
+		"Do you mind? I need that leg.",
+		"That knee was in use.",
+	},
+	["cls.rogue.lowhp.w34.limp.034"] = {
+		"I limp. You'll notice I limp toward you.",
+		"One leg's enough to reach you.",
+		"I can hop, you know.",
+	},
+	["cls.rogue.lowhp.w34.limp.035"] = {
+		"Hold, fingers! New gloves for all of you if you hold!",
+		"Arm, up! Up, you useless plank!",
+		"Legs! To me!",
+	},
+	["cls.rogue.lowhp.w34.limp.036"] = {
+		"One moment, I'm waiting for my leg.",
+		"Wait there. The rest of me is on its way.",
+		"My leg's late. It's always late.",
+	},
+	["cls.rogue.lowhp.w34.limp.037"] = {
+		"I totter. I also bite.",
+		"It's a real wobble. So is whatever comes after it.",
+		"Wobbly, yes. Harmless, ask around.",
+	},
+	["cls.rogue.lowhp.w34.limp.038"] = {
+		"This arm won't go any higher. Lucky you're in front of it.",
+		"Can't swing high. Low will do for you.",
+	},
+	["cls.rogue.lowhp.w34.limp.039"] = {
+		"switches feet, tucking the bad one behind the good.",
+		"keeps the hurt leg back, like a fact better left out of the conversation.",
+	},
+	["cls.rogue.lowhp.w34.limp.040"] = {
+		"gives ground in short, crooked steps, no two alike.",
+		"steps back, and the knee adds a step of its own.",
+	},
+	["cls.rogue.lowhp.w34.limp.041"] = {
+		"shifts {g:his|her} grip lower, then lower, hunting for a spot that will not slide.",
+		"holds on with two fingers and sheer bad temper.",
+	},
+	["cls.rogue.lowhp.w34.limp.042"] = {
+		"lets one arm hang and fights around it.",
+		"leaves the useless arm out of it and goes on with the remainder.",
+		"fights on, minus an arm.",
+	},
+	["cls.rogue.lowhp.w34.limp.043"] = {
+		"misjudges a step, saves it, and glares at the foot.",
+		"puts a foot wrong, then right, all in one lurch.",
+	},
+	["cls.rogue.lowhp.w34.limp.044"] = {
+		"goes a little wide; the shoulder no longer keeps its promises.",
+		"raises an arm that stops halfway, and makes halfway do.",
+	},
+	["cls.rogue.lowhp.w34.limp.045"] = {
+		"drops to one knee, and is up before the knee can enjoy it.",
+		"goes down on a knee and comes up swearing at the knee.",
+		"kneels, briefly, by accident.",
+	},
+	["cls.rogue.lowhp.w34.limp.046"] = {
+		"slaps {g:his|her} own thigh, hard, as one slaps a mule.",
+		"thumps a sluggish leg with a fist. The leg takes the hint.",
+	},
+	["cls.rogue.lowhp.w34.limp.047"] = {
+		"weaves like a drunk with somewhere to be.",
+		"reels, though always in the useful direction.",
+		"veers left. The plan was right.",
+	},
+	["cls.rogue.lowhp.w34.nerve.001"] = {
+		"You've used up the polite part of me.",
+		"There went my manners. You'd have liked them.",
+	},
+	["cls.rogue.lowhp.w34.nerve.002"] = {
+		"Is that rattle yours or mine?",
+		"Somebody here is making a horrible noise. Please let it be you.",
+	},
+	["cls.rogue.lowhp.w34.nerve.003"] = {
+		"Odd moment to wonder whether I left a candle burning.",
+		"Did I settle up at the last inn? Of all the times to ask.",
+		"Did I blow out that candle?",
+	},
+	["cls.rogue.lowhp.w34.nerve.004"] = {
+		"There's a tune stuck in my head, and it isn't even a good one.",
+		"If that silly tune is my last thought, I'll be livid.",
+		"Wrong moment for a tune.",
+	},
+	["cls.rogue.lowhp.w34.nerve.005"] = {
+		"Curious. Either everything has slowed down or I've become simpler.",
+		"All the unnecessary thoughts have left. Safe travels to them.",
+		"My head's gone very clear. Use it.",
+	},
+	["cls.rogue.lowhp.w34.nerve.006"] = {
+		"No. That was the polite one. Here's the other: no!",
+		"The answer's no. What was the question?",
+		"Absolutely not.",
+	},
+	["cls.rogue.lowhp.w34.nerve.007"] = {
+		"I refuse. On principle. I'll work out the principle later.",
+		"None for me, thank you.",
+	},
+	["cls.rogue.lowhp.w34.nerve.008"] = {
+		"I was in a good mood. I'd like you to know what you spoiled.",
+		"And to think I was humming.",
+	},
+	["cls.rogue.lowhp.w34.nerve.009"] = {
+		"Half of me is scared. The other half is furious, and the furious half is driving.",
+		"Get angry. It's better company than fear.",
+	},
+	["cls.rogue.lowhp.w34.nerve.010"] = {
+		"says something short and unrepeatable, with excellent diction.",
+		"insults the foe in a very level voice.",
+	},
+	["cls.rogue.lowhp.w34.nerve.011"] = {
+		"swears softly, at length, and without using the same word twice.",
+		"makes the pain a very improper suggestion.",
+		"curses like someone reading from a list.",
+	},
+	["cls.rogue.lowhp.w34.nerve.012"] = {
+		"Ow. That is my considered opinion.",
+		"I have a single remark. Ow.",
+		"Ow, and I stand by it.",
+	},
+	["cls.rogue.lowhp.w34.nerve.013"] = {
+		"You're ruining the excellent opinion I had of myself.",
+		"I'd rated myself rather higher.",
+	},
+	["cls.rogue.lowhp.w34.nerve.014"] = {
+		"Be found like this? In this state? Mortifying. Up.",
+		"Nobody finds me like this.",
+	},
+	["cls.rogue.lowhp.w34.nerve.015"] = {
+		"Treat it as a commission. What would I charge to solve it?",
+		"Pretend it's happening to a stranger. Good. Now, what's my advice?",
+	},
+	["cls.rogue.lowhp.w34.nerve.016"] = {
+		"Fear's babbling. Let it; sooner or later it says something useful.",
+		"What is the fear pointing at? Look there, then.",
+		"Talk slower, fear. I'm listening.",
+	},
+	["cls.rogue.lowhp.w34.nerve.017"] = {
+		"Don't rush me. I'm choosing my last words, and these aren't them.",
+		"Last words? I have a list. It's long.",
+	},
+	["cls.rogue.lowhp.w34.nerve.018"] = {
+		"No jokes on the gravestone, please. I've used them all.",
+		"For the gravestone: make me two inches taller.",
+	},
+	["cls.rogue.lowhp.w34.nerve.019"] = {
+		"First, don't go under. Second, find out if there's a second.",
+		"One item on the list: stay.",
+		"Order of business: endure. Then the rest.",
+	},
+	["cls.rogue.lowhp.w34.nerve.020"] = {
+		"I do hope you're enjoying this. It's wasted on me.",
+		"Is this fun for you? I find it dreadful.",
+		"Having fun? Lucky you.",
+	},
+	["cls.rogue.lowhp.w34.nerve.021"] = {
+		"begins a joke, loses the end of it, and fights on in a worse mood.",
+		"winces in the middle of an insult, and finishes the insult.",
+	},
+	["cls.rogue.lowhp.w34.nerve.022"] = {
+		"starts to say that all is well, hears how it sounds, and gives up on the sentence.",
+		"declares that it is nothing, in a voice that tells another story.",
+	},
+	["cls.rogue.lowhp.w34.nerve.023"] = {
+		"I'm fine. Did that sound fine?",
+		"Never better. No, that's a lie. Frequently better.",
+		"I'm perfectly well. More or less. Less.",
+	},
+	["cls.rogue.lowhp.w34.nerve.024"] = {
+		"You'll have to be more persuasive than that.",
+		"I remain unconvinced.",
+	},
+	["cls.rogue.lowhp.w34.nerve.025"] = {
+		"Panic wants the reins. Panic has never once known the road.",
+		"Hand panic the reins and it makes straight for the ditch.",
+		"No reins for panic.",
+	},
+	["cls.rogue.lowhp.w34.nerve.026"] = {
+		"Do you mind? I'm trying to win.",
+		"A little respect, please. I'm giving my finest performance of losing.",
+	},
+	["cls.rogue.lowhp.w34.nerve.027"] = {
+		"Half my wits are hard at work. The other half is thinking about cheese.",
+		"Why cheese? Why now?",
+		"Think. No, not about cheese.",
+	},
+	["cls.rogue.lowhp.w34.nerve.028"] = {
+		"After so many years, the narrow places are exactly as narrow.",
+		"Years of close calls, and not a dull one among them.",
+	},
+	["cls.rogue.lowhp.w34.nerve.029"] = {
+		"I've been nearly finished off by experts. You show promise.",
+		"Over the years, plenty have got me this far. Ask them about the rest.",
+		"In all my years, you're nearly my favorite.",
+	},
+	["cls.rogue.lowhp.w34.nerve.030"] = {
+		"No commentary, please. I know how it looks.",
+		"Whoever's keeping score can keep it quietly.",
+	},
+	["cls.rogue.lowhp.w34.nerve.031"] = {
+		"goes perfectly still, like someone who has heard an idea coming and does not want to scare it.",
+		"stares at nothing in particular, thinking hard.",
+		"holds quite still and lets the thinking catch up.",
+	},
+	["cls.rogue.lowhp.w34.nerve.032"] = {
+		"Tell me when you're tired. I'll pretend I'm not.",
+		"Is it over? No? Pity. For you, I mean.",
+	},
+	["cls.rogue.lowhp.w34.nerve.033"] = {
+		"Short words only. Move. Hold. Think. The long ones leak.",
+		"No speeches, not even in here.",
+		"Short thoughts. Those I can carry.",
+	},
+	["cls.rogue.lowhp.w34.nerve.034"] = {
+		"Everything in the world has something it can't stand. Find out what, and be it.",
+		"What annoys it most? Do that twice.",
+		"Be a nuisance. I have the gift.",
+	},
+	["cls.rogue.lowhp.w34.nerve.035"] = {
+		"Help would be lovely. Failing help, silence.",
+		"If anyone was planning to be heroic, please don't be shy.",
+	},
+	["cls.rogue.lowhp.w34.nerve.036"] = {
+		"There are things only I know. Careless, never to have written them down.",
+		"A few good secrets would go with me. What a waste.",
+		"My secrets would be so lonely.",
+	},
+	["cls.rogue.lowhp.w34.nerve.037"] = {
+		"My heart's running like a thief on a staircase. Let it run. I'm staying.",
+		"Such a loud heart. Shut the door on it and think.",
+		"Quiet, heart. I'm working.",
+	},
+	["cls.rogue.lowhp.w34.nerve.038"] = {
+		"starts a small courtly reverence to the foe, and regrets it halfway down.",
+		"shows the foe {g:his|her} teeth, by way of manners.",
+	},
+	["cls.rogue.lowhp.w34.nerve.039"] = {
+		"Two breaths. Give me two, and I'll be as unbearable as ever.",
+		"Breathe first, complain after. No: both.",
+	},
+	["cls.rogue.lowhp.w34.nerve.040"] = {
+		"recites what sounds like a shopping list, in a steady voice.",
+		"names three ordinary things aloud, and the voice steadies on the third.",
+	},
+	["cls.rogue.lowhp.w34.nerve.041"] = {
+		"That settles it. I don't like you.",
+		"I did try to like you. It didn't take.",
+		"I had doubts about you. They're gone.",
+	},
+	["cls.rogue.lowhp.w34.nerve.042"] = {
+		"Don't stare at the pain. It lives on attention.",
+		"Pain wants an audience. The show's canceled.",
+	},
+	["cls.rogue.lowhp.w34.nerve.043"] = {
+		"Go on, frighten me. I have a free moment.",
+		"I'd be terrified, but I haven't the time.",
+		"Terror? Put it with the rest.",
+	},
+	["cls.rogue.lowhp.w34.nerve.044"] = {
+		"Surely there's someone I'd hate to please by giving up.",
+		"Hold on, if only to annoy somebody.",
+		"Spite's a fine crutch. Lean.",
+	},
+	["cls.rogue.lowhp.w34.nerve.045"] = {
+		"There's a rhythm to it. It took getting hurt to make me listen.",
+		"Now I see how it moves. A costly lesson.",
+		"So that's how it moves.",
+	},
+	["cls.rogue.lowhp.w34.nerve.046"] = {
+		"raises one polite finger, asking the fight for a pause it will not grant.",
+		"asks for a moment's pause, gets none, and looks offended.",
+	},
+	["cls.rogue.lowhp.w34.nerve.047"] = {
+		"studies the foe like a buyer who suspects a flaw in the goods.",
+		"looks the foe over from the beginning, slowly, hunting for the mistake.",
+	},
+	["cls.rogue.lowhp.w34.nerve.048"] = {
+		"smiles at something that is plainly not funny.",
+		"chuckles, regrets chuckling, and then chuckles at that.",
+	},
+	["cls.rogue.lowhp.w34.nerve.049"] = {
+		"makes a rude gesture at the foe with the only finger that doesn't hurt.",
+		"explains to the foe, entirely in gestures, where it can go.",
+		"gestures something impolite, with feeling.",
+	},
+	["cls.rogue.lowhp.w34.nerve.050"] = {
+		"Let this be a lesson to me. I won't learn it, but let it be one.",
+		"Lesson received. Already fading.",
+	},
+	["cls.rogue.lowhp.w34.nerve.051"] = {
+		"Splendid. With a week to rehearse I couldn't have done worse.",
+		"Oh, marvelous.",
+		"Well done, me. Truly.",
+	},
+	["cls.rogue.lowhp.w34.nerve.052"] = {
+		"Would it be childish to lie down and shout? I'm asking seriously.",
+		"I'd sulk, if I had the strength.",
+	},
+	["cls.rogue.lowhp.w34.nerve.053"] = {
+		"You've made your point. Now hear mine.",
+		"My turn to disagree.",
+	},
+	["cls.rogue.quest_complete.w34.handover.001"] = {
+		"keeps the toes of one boot pointed elsewhere all through the handing-in.",
+		"is here from the waist up. From the waist down, {g:he|she} set off a while ago.",
+	},
+	["cls.rogue.quest_complete.w34.handover.002"] = {
+		"keeps both hands in plain view, and it plainly takes some thought.",
+		"lays {g:his|her} palms open at {g:his|her} sides, a courtesy that looks studied and is.",
+		"brings one hand out where it can be seen and then, after a moment's reflection, the other.",
+	},
+	["cls.rogue.quest_complete.w34.handover.003"] = {
+		"stops a full arm's length short and does the rest by leaning.",
+		"leaves a careful gap when settling the matter, wide enough for a change of mind.",
+	},
+	["cls.rogue.quest_complete.w34.handover.004"] = {
+		"straightens up for the occasion, then slowly gives the height back.",
+		"stands like a drawn line until the business is closed, and like a question mark after.",
+		"holds a respectable posture to the very end, where it runs out all at once.",
+	},
+	["cls.rogue.quest_complete.w34.handover.005"] = {
+		"goes through the account in good order, and steps over one part of it like a puddle.",
+		"arrives at one particular detail, coughs politely, and comes out on the far side of it.",
+	},
+	["cls.rogue.quest_complete.w34.handover.006"] = {
+		"starts on the long explanation, hears how it sounds, and folds it up into one word.",
+		"pares the whole affair down to five words, weighs them, and drops two.",
+		"moves {g:his|her} lips through a fine long sentence, then settles for a much shorter one.",
+	},
+	["cls.rogue.quest_complete.w34.handover.007"] = {
+		"stands slightly to one side of where a person handing in work would stand.",
+		"picks the one spot that is neither in the way nor quite in view, and settles the matter from there.",
+	},
+	["cls.rogue.quest_complete.w34.handover.008"] = {
+		"waits out the formalities with the patience of a fence post.",
+		"sits through the official part, standing, and gives no sign of where {g:his|her} mind has gone.",
+		"endures the ceremony, such as it is, and only the toes complain.",
+	},
+	["cls.rogue.quest_complete.w34.handover.009"] = {
+		"finds one hand still held out when it is all over, and uses it to scratch an elbow.",
+		"discovers an arm left hanging in the air after the handing-in, and takes it home with some dignity.",
+	},
+	["cls.rogue.quest_complete.w34.handover.010"] = {
+		"holds perfectly still until it is settled, all but one knee.",
+		"drums a quick little rhythm against one thigh, quite at odds with the calm expression above it.",
+		"shifts from foot to foot so slowly that it could almost pass for standing.",
+	},
+	["cls.rogue.quest_complete.w34.handover.011"] = {
+		"takes two steps back once it is settled, to where the whole scene fits into one look.",
+		"draws off a little as soon as the matter is closed, like a cook from a pot that spits.",
+	},
+	["cls.rogue.quest_complete.w34.handover.012"] = {
+		"goes still just before letting the job go, as though there might be a trapdoor under it.",
+		"approaches the last formality the way one approaches a dog that is probably friendly.",
+		"puts one hand to the last formality and then takes the hand back, rather faster.",
+	},
+	["cls.rogue.quest_complete.w34.handover.013"] = {
+		"lets go of the job by degrees: the grip first, then the jaw, and the shoulders last of all.",
+		"loosens from the top down as the matter closes, and the fists are the last to hear about it.",
+	},
+	["cls.rogue.quest_complete.w34.handover.014"] = {
+		"hums two notes while the matter is being settled, notices, and swallows the third.",
+		"has been humming, it turns out. The tune stops dead as soon as {g:he|she} hears it.",
+		"taps out half a tune on {g:his|her} belt and leaves it there, unfinished and rather cheerful.",
+	},
+	["cls.rogue.quest_complete.w34.handover.015"] = {
+		"has clearly brought an answer for every objection, and stands there with all of them unspent.",
+		"braces for an argument, gets to the end of the business, and has to put the whole argument away.",
+	},
+	["cls.rogue.quest_complete.w34.handover.016"] = {
+		"answers for the work with {g:his|her} chin up, like a pupil who knew the lesson and expects to be doubted.",
+		"stands by what was done, chin out, waiting for the first doubt to show itself.",
+		"sets both feet wide behind the finished work and looks ready to be argued with.",
+	},
+	["cls.rogue.quest_complete.w34.handover.017"] = {
+		"sets out the facts one by one, neatly spaced, and does not comment on the spaces.",
+		"gives the plain facts and leaves the less plain ones to a short pause.",
+	},
+	["cls.rogue.quest_complete.w34.handover.018"] = {
+		"says a farewell with {g:his|her} whole body well before the business is actually finished.",
+		"drifts a finger's width farther off with each formality. There are several.",
+		"edges off by such polite degrees that the leaving hardly counts as a movement.",
+	},
+	["cls.rogue.quest_complete.w34.handover.019"] = {
+		"keeps hold of the finished job a moment more than is needed, and then gives it up.",
+		"looks at {g:his|her} palms when it is over, as though they ought to be busy with something.",
+	},
+	["cls.rogue.quest_complete.w34.handover.020"] = {
+		"goes down an invisible list with {g:his|her} eyes, stops near the bottom, and lets that item be.",
+		"frowns over something in {g:his|her} own report, and decides in its favor.",
+		"pauses where a question would fit, leaves it room, and moves on when the room stays empty.",
+	},
+	["cls.rogue.quest_complete.w34.handover.021"] = {
+		"The report I give: done. The report I could give: an hour, with gestures.",
+		"One word will do. The other four hundred can stay with me.",
+	},
+	["cls.rogue.quest_complete.w34.handover.022"] = {
+		"I have two versions ready, both true. One of them has been combed.",
+		"Should somebody want the details, which set? The true ones, or the true ones in order?",
+		"All of it true, some of it at the back where it's hard to reach.",
+	},
+	["cls.rogue.quest_complete.w34.handover.023"] = {
+		"Where do respectable people keep their hands? I've tried four places already.",
+		"Arms crossed looks guilty. Arms loose looks ready. There must be a third kind of arm.",
+		"Hands. Two of them. Never so many as when I'm handing something in.",
+	},
+	["cls.rogue.quest_complete.w34.handover.024"] = {
+		"There's one thing I skipped. I have the answer ready, in case. The answer is 'oh, that'.",
+		"Every handing-in has one question I'd rather not hear. I know exactly where it lives.",
+		"Nobody ever asks about the middle. Please let nobody ask about the middle.",
+	},
+	["cls.rogue.quest_complete.w34.handover.025"] = {
+		"I kept one detail back. It harms nobody. I like having something left over, that's all.",
+		"A small piece of this stays mine. Not worth a copper, and I wouldn't sell it.",
+	},
+	["cls.rogue.quest_complete.w34.handover.026"] = {
+		"Stand straight, sound bored, stop before the second sentence. There, that's a report.",
+		"What was asked, what was done, full stop. It's the full stop that takes practice.",
+		"Say it flat and say it once. Anything said twice starts to smell.",
+	},
+	["cls.rogue.quest_complete.w34.handover.027"] = {
+		"I took the swearing out of the account, and the grumbling. It got very short.",
+		"Tidy it a little before it goes in. The facts can stay. The adjectives were mostly mine, and rude.",
+	},
+	["cls.rogue.quest_complete.w34.handover.028"] = {
+		"I left something out, and I don't mean the things I left out on purpose.",
+		"What was it I meant to mention? It'll come back to me far from here, enormous and obvious.",
+	},
+	["cls.rogue.quest_complete.w34.handover.029"] = {
+		"For the length of a handing-in, anyone may look at me and call it normal. How do other people bear it?",
+		"I know how to pass by. This bit, where one stops and is somebody, I do by guesswork.",
+		"Arriving, I'm good at. Leaving, too. It's the standing about in between that shows.",
+	},
+	["cls.rogue.quest_complete.w34.handover.030"] = {
+		"It's finished. There's a longer version, and it's staying with me.",
+		"That's the short version. I'm told it's my best feature.",
+	},
+	["cls.rogue.quest_complete.w34.handover.031"] = {
+		"Handled. I could explain how, but it would spoil the look of it.",
+		"The result speaks for itself. The method's a little shy.",
+		"How did it go? It went. I'd leave the poor thing alone.",
+	},
+	["cls.rogue.quest_complete.w34.handover.032"] = {
+		"Questions? None? Lovely. I'd prepared such disappointing answers.",
+		"This is the moment for questions. And that was it, gone by. Pity.",
+	},
+	["cls.rogue.quest_complete.w34.handover.033"] = {
+		"Let the record say it went smoothly. The record and I have an understanding.",
+		"Write down 'without incident'. It's a fine phrase, and roomy.",
+		"Done properly, put that down. The rest can go in the margin. A narrow margin.",
+	},
+	["cls.rogue.quest_complete.w34.handover.034"] = {
+		"By all means, check the work. I'd check me too.",
+		"Look it over as long as need be. I'm not easily offended.",
+		"Doubts are welcome. I keep a few of my own.",
+	},
+	["cls.rogue.quest_complete.w34.handover.035"] = {
+		"There used to be more to this story. It's been on a diet.",
+		"If my account has a hole in it, that's for the air.",
+	},
+	["cls.rogue.quest_complete.w34.handover.036"] = {
+		"Nothing to add. Truly. That's what it sounds like when I mean it.",
+		"Anything left out was boring. Or it wasn't, and then it's better left out.",
+	},
+	["cls.rogue.quest_complete.w34.handover.037"] = {
+		"Finished. That was the speech.",
+		"It's done, it's in, and I'm out of words. I started with three.",
+	},
+	["cls.rogue.quest_complete.w34.handover.038"] = {
+		"I'll spare everyone the difficult part. The difficult part was mostly me.",
+		"There were complaints along the way. All mine. They've been dealt with.",
+	},
+	["cls.rogue.quest_complete.w34.handover.039"] = {
+		"As asked, no more and no less. If it looks like more, that's the light.",
+		"The work's handed in. What I think of it can wait outside.",
+	},
+	["cls.rogue.quest_complete.w34.handover.040"] = {
+		"It's done, and I'll stand by it. I'd only rather not stand by it here, at length.",
+		"I'll answer for it. Briefly.",
+	},
+	["cls.rogue.quest_complete.w34.mask.001"] = {
+		"arranges {g:his|her} face into something trustworthy, beginning with the brow.",
+		"goes looking for an honest expression and comes back with a fairly good copy.",
+	},
+	["cls.rogue.quest_complete.w34.mask.002"] = {
+		"wears good manners like borrowed boots: correctly, and minding every step.",
+		"is being very polite. It seems to require the muscles of the neck.",
+		"gets through the courtesies without dropping one, like a juggler on the last day of the fair.",
+	},
+	["cls.rogue.quest_complete.w34.mask.003"] = {
+		"presses a knuckle to {g:his|her} lips, where an unwise remark has very nearly got out.",
+		"visibly swallows a joke. It goes down sideways.",
+	},
+	["cls.rogue.quest_complete.w34.mask.004"] = {
+		"shows a perfectly calm face, while down by the belt one thumb worries a loose thread to death.",
+		"is all composure from the collar up. Lower down, the fingers are holding a meeting.",
+		"picks at a cuff throughout, with an expression that knows nothing about it.",
+	},
+	["cls.rogue.quest_complete.w34.mask.005"] = {
+		"scowls a little for form's sake, in case the whole thing should be mistaken for enjoyment.",
+		"looks cross about having done well, and keeps it up with some effort.",
+	},
+	["cls.rogue.quest_complete.w34.mask.006"] = {
+		"bears the idea of being looked at the way a horse bears a blanket.",
+		"stands ready to be stared at, and something twitches along {g:his|her} jaw.",
+		"turns the less interesting side of {g:his|her} face to the world and leaves it there.",
+	},
+	["cls.rogue.quest_complete.w34.mask.007"] = {
+		"puts on the dull, decent look of someone who carries parcels and thinks about soup.",
+		"becomes, quite skillfully, a person with nothing on {g:his|her} mind.",
+	},
+	["cls.rogue.quest_complete.w34.mask.008"] = {
+		"goes as stiff as a portrait until the matter is closed, then gets the use of {g:his|her} neck back.",
+		"holds one expression from start to finish, and has to rub {g:his|her} cheeks afterward.",
+		"poses as a respectable person, a little too long, as if for a slow painter.",
+	},
+	["cls.rogue.quest_complete.w34.mask.009"] = {
+		"begins to bend at the waist, loses faith in it halfway down, and makes it an inspection of {g:his|her} boots.",
+		"attempts something courtly with one arm. It comes out closer to shooing a wasp.",
+	},
+	["cls.rogue.quest_complete.w34.mask.010"] = {
+		"tugs {g:his|her} collar straight with two fingers: respectable, for as long as this takes.",
+		"brushes at a spot that will not go, then moves one arm to cover it.",
+		"tidies {g:himself|herself} up for the handing-in, as far as the front goes.",
+	},
+	["cls.rogue.quest_complete.w34.mask.011"] = {
+		"looks proud, quite openly, for about as long as a spark lasts.",
+		"lets something like pride cross {g:his|her} face, and sees it to the door.",
+	},
+	["cls.rogue.quest_complete.w34.mask.012"] = {
+		"tries to look bored, and is let down by the eyes.",
+		"manages indifference everywhere but the eyebrows.",
+		"sets {g:his|her} features to bored, and a corner of the mouth keeps coming unstuck.",
+	},
+	["cls.rogue.quest_complete.w34.mask.013"] = {
+		"has the polite stillness of a guest who broke something and is choosing when to mention it.",
+		"stands very neatly in front of nothing in particular, as if there were something behind it.",
+	},
+	["cls.rogue.quest_complete.w34.mask.014"] = {
+		"makes a courteous gesture, correct to the inch, the sort one learns by watching people who mean it.",
+		"performs each courtesy in its proper place, a little too exactly for habit.",
+		"does the polite thing half an instant late, having first looked it up somewhere inside.",
+	},
+	["cls.rogue.quest_complete.w34.mask.015"] = {
+		"laughs very quietly at some part of the affair, and keeps that part.",
+		"is amused by something in all this. Which something, the face declines to say.",
+	},
+	["cls.rogue.quest_complete.w34.mask.016"] = {
+		"folds {g:his|her} hands in front, a pose that belongs to choirs and looks stolen from one.",
+		"tries {g:his|her} arms crossed, then behind, then hanging. None of them looks innocent.",
+		"clasps {g:his|her} hands at the back like a magistrate out for a stroll, and walks one step as one.",
+	},
+	["cls.rogue.quest_complete.w34.mask.017"] = {
+		"softens {g:his|her} stare on purpose, in stages, like someone shuttering a lantern.",
+		"looks at things a little less closely than {g:he|she} did a moment ago, out of courtesy.",
+	},
+	["cls.rogue.quest_complete.w34.mask.018"] = {
+		"shows {g:his|her} harmless side: shoulders low, elbows loose, a stoop that was not there before.",
+		"takes up less room than {g:he|she} needs until everything is settled.",
+		"rounds {g:his|her} back, slows {g:his|her} gestures, and turns into somebody's dullest cousin.",
+	},
+	["cls.rogue.quest_complete.w34.mask.019"] = {
+		"takes cover behind a modest shrug, in case there are compliments about.",
+		"squints ahead with some suspicion, like a person who has smelled praise and wants none.",
+	},
+	["cls.rogue.quest_complete.w34.mask.020"] = {
+		"lets the polite face slide off once the business is over. The one underneath looks mostly tired.",
+		"drops the pleasant expression, and for a moment does not pick up any other.",
+		"puts the company manners away, and a much plainer look comes out to stretch its legs.",
+	},
+	["cls.rogue.quest_complete.w34.mask.021"] = {
+		"To be trusted with a thing, and then to hand it in whole. It's an odd sort of weight; no strap fits it.",
+		"Whoever gives work to a stranger is betting on a face. This time it was mine. I keep turning that over.",
+	},
+	["cls.rogue.quest_complete.w34.mask.022"] = {
+		"Most of me has left already. The rest is staying on for the sake of manners.",
+		"Is this the part where I may go? It feels like it. I'll give it one more polite moment.",
+	},
+	["cls.rogue.quest_complete.w34.mask.023"] = {
+		"Too confident. Nobody innocent sounds that sure. Next time I'll put in a stammer.",
+		"I should have hesitated somewhere. The truth always sounds better with a little limp.",
+	},
+	["cls.rogue.quest_complete.w34.mask.024"] = {
+		"'Please' and 'at your service': small coins, accepted everywhere, and no one bites them.",
+		"Politeness is the best coat I know. It fits anyone, and it hides the shape of what's under it.",
+		"Say it nicely and people stop listening to what it was you said. Handy, that.",
+	},
+	["cls.rogue.quest_complete.w34.mask.025"] = {
+		"Do I look guilty? I always look guilty when I've done precisely what I said.",
+		"Every word of it true, and it still comes out like an excuse.",
+	},
+	["cls.rogue.quest_complete.w34.mask.026"] = {
+		"Suspicion I know how to stand in front of. With trust I never find the right distance.",
+		"Doubt me and I'm quite comfortable. Believe me, and I start to fidget.",
+		"Why is it easier to be watched than to be believed? I'd like to know who to ask.",
+	},
+	["cls.rogue.quest_complete.w34.mask.027"] = {
+		"Some part of me wants a 'well done'. I'll be having a stern word with it.",
+		"Waiting for praise? Me? Just standing.",
+		"Praise only embarrasses me. I'd never refuse a chance to be embarrassed, mind.",
+	},
+	["cls.rogue.quest_complete.w34.mask.028"] = {
+		"Voice level, chin level. It was the left foot that gave me away.",
+		"I had everything under control down to the knees. I'll work on the rest.",
+	},
+	["cls.rogue.quest_complete.w34.mask.029"] = {
+		"A face that gives nothing away gives people nothing to like, either. I think about that sometimes.",
+		"I've grown so good at seeming fine that I forget to look and see whether I am.",
+		"If I put the manners down for a moment, would anybody know who was standing here? Would I?",
+	},
+	["cls.rogue.quest_complete.w34.mask.030"] = {
+		"Let it not show that I enjoyed that.",
+		"Grim. Think grim. Nobody hires a person who has this much fun at it.",
+		"I liked doing it. I'll admit that to myself, and that's as far as it goes.",
+	},
+	["cls.rogue.quest_complete.w34.mask.031"] = {
+		"It's handed in. I can stop acting at ease now, and perhaps be it.",
+		"My jaw's still clenched on the last polite word. It's over, jaw. Let go.",
+	},
+	["cls.rogue.quest_complete.w34.mask.032"] = {
+		"This is my solemn face. It's all the ceremony I brought.",
+		"Picture a trumpet here. I'm not going to do the trumpet.",
+		"I'd planned a dignified pause. That was it.",
+	},
+	["cls.rogue.quest_complete.w34.mask.033"] = {
+		"Finished, and with my good manners on. They pinch.",
+		"I've been polite since I got here. Can I sit down now?",
+	},
+	["cls.rogue.quest_complete.w34.mask.034"] = {
+		"This is me being modest. It doesn't get any better than this.",
+		"It was nothing. I'm supposed to say that, aren't I? It was quite something.",
+	},
+	["cls.rogue.quest_complete.w34.mask.035"] = {
+		"I do own an honest face. It must be in the other bag.",
+		"Yes, this is how I look when I'm telling the truth. I know. I've been told.",
+		"It's my eyes, isn't it? Ignore them. Everything's just as it should be.",
+	},
+	["cls.rogue.quest_complete.w34.mask.036"] = {
+		"I'd be off by now, but leaving at once looks suspicious.",
+		"How long does one stay, after? Is there a rule? I'm guessing at about this long.",
+		"If I seem to be in a hurry, I'm not. This is simply how I stand.",
+	},
+	["cls.rogue.quest_complete.w34.mask.037"] = {
+		"Trusted with it, and it got done. I'm as pleased as anyone. More surprised, too.",
+		"People will trust me with things. I keep meaning to warn them, and then it goes well.",
+		"Whoever leaves work to someone like me has nerve, or no choice. My thanks, in either case.",
+	},
+	["cls.rogue.quest_complete.w34.mask.038"] = {
+		"Tact, I keep a little put by for the handing-in. That was the lot.",
+		"Was that courteous enough? I can do it over, with more flourishes.",
+		"I practiced a gracious ending for this. It's gone. Let's all imagine it.",
+	},
+	["cls.rogue.quest_complete.w34.mask.039"] = {
+		"Don't let the expression fool anyone. Underneath, I'm delighted.",
+		"I'm told I look displeased. This is joy. It comes out sideways.",
+		"That twitch was a smile. I'd not look for a bigger one.",
+	},
+	["cls.rogue.quest_complete.w34.mask.040"] = {
+		"Was I standing like that the whole time? Never mind. It's handed in.",
+		"If I've looked shifty, that's only my shoulders. The rest of me is above reproach.",
+		"One should look people in the eye, I'm told. I'm working up to it.",
+	},
+	["cls.rogue.quest_complete.w34.next.001"] = {
+		"And now what? I love that question. It's the only one that ever visits me without wanting something.",
+		"Nothing to do. Let's see how long I last. One, two...",
+		"Now for a stretch of time with no owner. It won't stay that way.",
+	},
+	["cls.rogue.quest_complete.w34.next.002"] = {
+		"What's next? Something with fewer opinions in it, I hope.",
+		"I pick the next one. I've a weakness for bad ideas, and it needs the exercise.",
+		"Has anybody got something strange? I've had my fill of sensible.",
+	},
+	["cls.rogue.quest_complete.w34.next.003"] = {
+		"turns one way, then the other, with every sign of enjoying that nobody has said which.",
+		"sets off, stops, and sets off in a different direction, apparently for the pleasure of it.",
+		"looks left, looks right, and leaves the decision to {g:his|her} boots.",
+	},
+	["cls.rogue.quest_complete.w34.next.004"] = {
+		"Free. It's like putting a foot down where the last stair ought to be.",
+		"The trouble with having nowhere to be is how fast I start looking for a somewhere.",
+		"All this freedom, and nobody left instructions.",
+	},
+	["cls.rogue.quest_complete.w34.next.005"] = {
+		"To do: mend the strap, sit down, stay out of trouble. I usually manage two.",
+		"My program. One: nothing. Two: more of one. Three: whatever knocks during two.",
+		"First I sit down. Then I wonder whose seat it is. And just like that I'm busy.",
+	},
+	["cls.rogue.quest_complete.w34.next.006"] = {
+		"Give me an hour of peace and I'll have it in pieces, to see how it works.",
+		"Quiet suits me for about as long as it takes to say so.",
+		"I'm told leisure is an art. I can't draw, either.",
+	},
+	["cls.rogue.quest_complete.w34.next.007"] = {
+		"takes a smooth pebble from a pouch, turns it over once, and puts it back the other way up.",
+		"moves a smooth little stone from the left pouch to the right one, where the finished jobs go.",
+	},
+	["cls.rogue.quest_complete.w34.next.008"] = {
+		"Smugglers believe bad luck trails any job that went well, so they botch something tiny straight after. I'll spill something.",
+		"The smuggler's cure for a job gone well: a very small disaster, at once, before luck picks a bigger one.",
+	},
+	["cls.rogue.quest_complete.w34.next.009"] = {
+		"Now, about that other matter. The one I wasn't asked to look into.",
+		"Nobody told me to leave the rest of it alone. I checked.",
+		"The job's over. My questions weren't hired for it, so they can stay as long as they like.",
+	},
+	["cls.rogue.quest_complete.w34.next.010"] = {
+		"Sooner or later I'll be asked what I'd do if nobody needed anything. I should have an answer. Something with a boat in it.",
+		"If nobody in the world needed anything? I'd fret. Then I'd dig a hole, so somebody could want it filled.",
+	},
+	["cls.rogue.quest_complete.w34.next.011"] = {
+		"is motionless for a moment, like a ladder when the last climber has stepped off it.",
+		"loses interest in the finished business all at once, like a child with an empty box.",
+		"is already elsewhere in spirit. The rest of {g:him|her} has yet to set off.",
+	},
+	["cls.rogue.quest_complete.w34.next.012"] = {
+		"I could stop for a while. I say it the way people say they could take up the lute.",
+		"Rest would be sensible. So would most of the things I don't do.",
+		"There's a lazy creature in me with excellent ideas. Sooner or later I'll hear it out.",
+	},
+	["cls.rogue.quest_complete.w34.next.013"] = {
+		"I was going to take a rest. Then I remembered what I'm like.",
+		"Rest? I tried it. My fingers started having ideas.",
+		"I'll rest as soon as something boring comes up.",
+	},
+	["cls.rogue.quest_complete.w34.next.014"] = {
+		"Things I finish go on without me. I picture them now and then, grown up and getting into trouble.",
+		"No one is bound to tell me how it turns out. I'll wonder anyway, at odd moments, with my mind on something else.",
+		"I hope it ends well, whatever this was the start of.",
+	},
+	["cls.rogue.quest_complete.w34.next.015"] = {
+		"Off I go, then. No, not that way. I know how that way ends.",
+		"Which way? The one I know least.",
+		"I'll go wherever good sense wouldn't. It's often a mistake and never a bore.",
+	},
+	["cls.rogue.quest_complete.w34.next.016"] = {
+		"risks one small skip, after a careful survey of who might be in the area.",
+		"pats {g:his|her} own shoulder so briefly that it could pass for brushing off dust.",
+	},
+	["cls.rogue.quest_complete.w34.next.017"] = {
+		"A small treat after each job, that's the rule. This time it's not answering anyone for a while.",
+		"My custom: one foolish thing for every sensible one. It keeps the scales from getting smug.",
+		"After work somebody else wanted, I do one thing wanted only by me. It needn't be large.",
+	},
+	["cls.rogue.quest_complete.w34.next.018"] = {
+		"The next job is already out there, making somebody pace up and down.",
+		"Right now someone may be rehearsing how to ask me a favor. I hope they leave in the awkward part.",
+	},
+	["cls.rogue.quest_complete.w34.next.019"] = {
+		"Any other worries going spare? I'm in a generous mood, and they don't last.",
+		"My kindness stays open a little longer. After that I go back to being difficult.",
+		"There's one favor left in me. Who's quickest?",
+	},
+	["cls.rogue.quest_complete.w34.next.020"] = {
+		"I nearly got fond of that one. Time to move.",
+		"Stay too long beside a good deed and it starts introducing you to people.",
+		"Two more jobs like this and I'll have a good name, a nickname and a regular table.",
+	},
+	["cls.rogue.quest_complete.w34.next.021"] = {
+		"is at a loose end for all of three steps, and then something catches {g:his|her} attention.",
+		"has hardly finished, and is already studying the first closed thing in view.",
+	},
+	["cls.rogue.quest_complete.w34.next.022"] = {
+		"Whatever it is, the answer's no. What is it?",
+		"I'm only listening. Listening isn't accepting. I've said that before, haven't I?",
+		"I'm off duty. I can hear trouble perfectly well from here.",
+	},
+	["cls.rogue.quest_complete.w34.next.023"] = {
+		"Next time I ask two questions before saying yes. One, at least. Failing that, I'll look thoughtful.",
+		"Next time I'll hear them out to the end first. Ends are where they hide the uphill part.",
+		"In future I'll say I need to think it over. I won't need to. It's a matter of dignity.",
+	},
+	["cls.rogue.quest_complete.w34.next.024"] = {
+		"I keep meaning to do something for myself. It never has the decency to be urgent.",
+		"My own affairs can wait. They've had practice.",
+		"Me? I'm near the bottom of my own list, next to the ink stain.",
+	},
+	["cls.rogue.quest_complete.w34.next.025"] = {
+		"unfolds a scrap of paper, crosses something out with real pleasure, and folds it smaller than before.",
+		"draws a line through one word on a creased scrap, then regards the word below it with less enthusiasm.",
+		"consults a much-folded note, strikes out one entry, and adds two.",
+	},
+	["cls.rogue.quest_complete.w34.next.026"] = {
+		"I'd like to know what's over there. I don't know what's over there. That's the entire plan.",
+		"I've never needed a destination, only a direction with something odd at the far end.",
+	},
+	["cls.rogue.quest_complete.w34.next.027"] = {
+		"loosens a strap by one hole, the way other people close up shop.",
+		"settles into a looser way of standing, like a shopkeeper with the shutters finally up.",
+	},
+	["cls.rogue.quest_complete.w34.next.028"] = {
+		"finds {g:his|her} hands empty, and regards them like two guests who have come early.",
+		"rolls up one sleeve, finds nothing left to roll it up for, and rolls it down.",
+	},
+	["cls.rogue.quest_complete.w34.next.029"] = {
+		"knocks one boot heel twice against the other. It might be a superstition. It might be a pebble.",
+		"turns a full circle on one heel, quickly, and leaves the job somewhere on the outside of it.",
+	},
+	["cls.rogue.quest_complete.w34.next.030"] = {
+		"Ask a human what comes next and you'll get a plan, a prayer and an excuse. I have two of the three.",
+		"Humans are forever rebuilding something. I just go about finding the loose bricks.",
+	},
+	["cls.rogue.quest_complete.w34.next.031"] = {
+		"Show a dwarf a finished tunnel, and the talk turns to the next one. I'm no better.",
+		"A dwarf between jobs is only a miner looking for a wall to bother.",
+	},
+	["cls.rogue.quest_complete.w34.next.032"] = {
+		"stands so quietly that only the long ears give it away: one has already turned toward whatever comes next.",
+		"lets {g:his|her} long ears sink by slow degrees, as the matter settles.",
+	},
+	["cls.rogue.quest_complete.w34.next.033"] = {
+		"An orc is supposed to finish loudly. I finished. That'll have to do.",
+		"No roar for this one. I'm an orc, not a signal horn.",
+	},
+	["cls.rogue.quest_complete.w34.next.034"] = {
+		"Trolls tell of a spirit that sits on the shoulder and asks what's over there. Mine is pointing already.",
+		"There's a troll saying that every finished thing still has a tail showing. I'd like to see what this one's tied to.",
+	},
+	["cls.rogue.quest_complete.w34.next.035"] = {
+		"I've already had my long rest. I didn't care for it. What else is there to do?",
+		"Being dead frees up a great deal of time. I'm open to suggestions.",
+		"The grave and I disagreed about my plans.",
+	},
+	["cls.rogue.quest_complete.w34.price.001"] = {
+		"A job costs whatever you'd have done instead. I'd have been sitting down, and I value that very highly.",
+		"What did I give up for this? A stretch of idleness, in good condition, hardly used.",
+		"For the same effort I could have done nothing at all, and done it beautifully.",
+	},
+	["cls.rogue.quest_complete.w34.price.002"] = {
+		"Whatever it was worth, it's had the full amount from me.",
+		"Paid or unpaid, it gets done properly. I just sigh louder over one of them.",
+		"If there's pay in it, good. If there isn't, I'd have liked that in larger letters.",
+	},
+	["cls.rogue.quest_complete.w34.price.003"] = {
+		"works out a sum behind half-closed eyes, frowns at the answer, and works it out a second time in {g:his|her} own favor.",
+		"murmurs a figure, halves it, looks pained, and puts a third of it back.",
+		"moves {g:his|her} lips over some private arithmetic and arrives, judging by the eyebrows, at a disappointment.",
+	},
+	["cls.rogue.quest_complete.w34.price.004"] = {
+		"Brokers call a price fair when both sides go off slightly sore. I can report on one side only: slightly sore.",
+		"Was it fair? I'd need a pair of scales, an honest witness, and the nerve to look at the answer.",
+	},
+	["cls.rogue.quest_complete.w34.price.005"] = {
+		"Expenses: patience, mostly. I'm told it grows back.",
+		"Used up on this job: one good mood, two ideas, and most of a sensible plan.",
+		"Itemized: effort, effort, sundries, effort.",
+	},
+	["cls.rogue.quest_complete.w34.price.006"] = {
+		"Work for nothing and people wonder what you're after. I'd wonder too.",
+		"No work is free. Somebody pays, and I like to hear beforehand when it's me.",
+		"Unpaid work has one virtue: no complaints about the bill.",
+	},
+	["cls.rogue.quest_complete.w34.price.007"] = {
+		"My rates are open to discussion, in one direction.",
+		"I charge less for manners and more for 'urgent'.",
+		"I've no fixed price. I've a fixed stare, and people work it out from there.",
+	},
+	["cls.rogue.quest_complete.w34.price.008"] = {
+		"squints at the finished job as though its price were chalked somewhere on it in very small numbers.",
+		"draws back half a pace, the way people draw back from a market stall before making an insulting offer.",
+	},
+	["cls.rogue.quest_complete.w34.price.009"] = {
+		"Somebody wanted this enough to ask for it. Asking is expensive. I forget that, since I so rarely do it.",
+		"The true figure would be what it's worth to whoever needed it, and that's the one number I'll never be shown.",
+	},
+	["cls.rogue.quest_complete.w34.price.010"] = {
+		"I should have asked for more. I think so after every job, which says something about the jobs, or about me.",
+		"I'd have named a higher figure, had anybody wanted a figure from me.",
+	},
+	["cls.rogue.quest_complete.w34.price.011"] = {
+		"The trouble with doing a job well is that it's remembered, kindly, the next time there's a worse one.",
+		"Do it badly and they're angry. Do it well and they have another. I've never found the safe amount of competence.",
+		"Being reliable is ruinous. Word gets about.",
+	},
+	["cls.rogue.quest_complete.w34.price.012"] = {
+		"By effort it's dear, by result it's a bargain. I vote for weighing the effort.",
+		"There's what it cost me and what it looks like it cost me. I'd prefer to be paid on the second.",
+		"Put a fair value on it. Then add the part where I kept my opinions to myself.",
+	},
+	["cls.rogue.quest_complete.w34.price.013"] = {
+		"What a job really costs turns up later, like a guest with luggage, at the moment I sit down.",
+		"I never feel the weight of a job while it's on. It waits till I've put it down, and then it introduces itself.",
+	},
+	["cls.rogue.quest_complete.w34.price.014"] = {
+		"strokes {g:his|her} chin like a merchant before a doubtful carpet, and settles on a number nobody asked to hear.",
+		"knocks twice on the nearest solid thing, like an auctioneer with one bidder and no patience.",
+	},
+	["cls.rogue.quest_complete.w34.price.015"] = {
+		"There's a discount for saying please. It's hardly ever claimed.",
+		"Flattery lowers my price. Accurate flattery lowers it more.",
+	},
+	["cls.rogue.quest_complete.w34.price.016"] = {
+		"I put a price on my work so that nobody mistakes it for devotion. Then I go and do it devotedly, and spoil the effect.",
+		"For a hireling, I took a suspicious amount of care over this. I'll have to watch that.",
+		"I say I do it for the money. It's a good line. It keeps people from looking any closer, me included.",
+	},
+	["cls.rogue.quest_complete.w34.price.017"] = {
+		"Gratitude's a lovely currency. Try buying a candle with it.",
+		"Kind words are welcome too. They're light to carry, and nobody asks where I got them.",
+		"Thanks don't jingle.",
+	},
+	["cls.rogue.quest_complete.w34.price.018"] = {
+		"Moneylenders say a favor left alone grows interest. They never say in whose direction.",
+		"Owed a favor, I feel rich. Owing one, I feel followed. After this I'd like, for a while, to feel neither.",
+	},
+	["cls.rogue.quest_complete.w34.price.019"] = {
+		"I tried to get a better price out of myself. Tough negotiator. I got nothing.",
+		"I asked myself for a raise and was told to come back later.",
+		"Between me and me, this was done at cost.",
+	},
+	["cls.rogue.quest_complete.w34.price.020"] = {
+		"holds out both palms like the pans of a scale, lets one of them sink, and shrugs at the result.",
+		"weighs the job on an imaginary balance, adds a small something to the lighter side, and lets it stand.",
+	},
+	["cls.rogue.quest_complete.w34.price.021"] = {
+		"There's the price of doing a thing, paid once, and the price of leaving it undone, which comes round like rent.",
+		"Had I left this one, I'd have gone on thinking about it. Cheaper, in the end, to do it.",
+	},
+	["cls.rogue.quest_complete.w34.price.022"] = {
+		"Worth it? Ask me once I've sat down.",
+		"I'll say whether it was worth it when I've forgotten the middle part.",
+		"Worth it. Probably. Let me consult my knees.",
+	},
+	["cls.rogue.quest_complete.w34.price.023"] = {
+		"I'd pay to know whether it mattered. Not much. A copper, and I'd want to see the answer first.",
+		"What was it all for? I never charge for that question, and I never get an answer either.",
+		"Somewhere behind this job there's a reason. I'd trade half of whatever it's worth for a look at it.",
+	},
+	["cls.rogue.quest_complete.w34.price.024"] = {
+		"Every job pays in something. At the very worst, this one paid in being over.",
+		"The best of my wages is the moment when it stops being my problem. It never lasts, but it's never late.",
+	},
+	["cls.rogue.quest_complete.w34.price.025"] = {
+		"Good value, me.",
+		"Somebody got a bargain, and I have a nasty feeling it wasn't me.",
+		"Cheap at the price. Don't spread that about.",
+	},
+	["cls.rogue.quest_complete.w34.price.026"] = {
+		"has the pinched look of a trader who has just thought, too late, of a higher number.",
+		"winces at some private total, then straightens up and wears it with dignity.",
+	},
+	["cls.rogue.quest_complete.w34.price.027"] = {
+		"begins to name a price, stops, and begins to name a larger one.",
+		"tries out a modest expression, the kind that raises a fee, and holds it long enough to be noticed.",
+	},
+	["cls.rogue.quest_complete.w34.price.028"] = {
+		"Small jobs get the same care as big ones. It's ruining me.",
+		"I don't do cheap work. I do good work cheaply, which is worse.",
+	},
+	["cls.rogue.quest_complete.w34.price.029"] = {
+		"One day I'd like to be the one who asks. Point at a thing, name a sum, go and sit in the shade.",
+		"I wonder what I'd pay somebody to do my jobs for me. Less than I'd accept, I suspect. So that's how it starts.",
+		"If I ever hire someone, I'll tell them everything. All of it. They'll run before I get to the pay.",
+	},
+	["cls.rogue.quest_complete.w34.price.030"] = {
+		"looks about for a clerk, a stamp, a receipt, any proof that work leaves a mark on paper.",
+		"licks a thumb and leafs through an account book that is not there, to a page that seems to please {g:him|her}.",
+	},
+	["cls.rogue.quest_complete.w34.price.031"] = {
+		"On paper I've made a loss. Luckily I don't keep paper.",
+		"Profit's a strong word. Let's say I'm still interested in the subject.",
+	},
+	["cls.rogue.quest_complete.w34.price.032"] = {
+		"inspects the sole of one boot, then the other, and mutters something about expenses.",
+		"prods a worn place on {g:his|her} gear with the expression of someone adding a line to a bill.",
+	},
+	["cls.rogue.quest_complete.w34.price.033"] = {
+		"Work wears a person the way feet wear a step: in the middle, where no one looks until it's hollow.",
+		"Each job takes a shaving off me, too thin to notice. I'd like to see the pile someday. Or perhaps I wouldn't.",
+	},
+	["cls.rogue.quest_complete.w34.price.034"] = {
+		"I charge the same for doing it right as for doing it wrong. It's a terrible system.",
+		"Doing it properly takes longer. That's the sort of mistake I keep making.",
+		"Care comes free with me. That's the flaw in the business.",
+	},
+	["cls.rogue.quest_complete.w34.price.035"] = {
+		"If it was worth nothing, then I've just done a great deal of nothing, very carefully.",
+		"It may be worth a fortune. It may be worth a button. I'd have done the same for a good button.",
+	},
+	["cls.rogue.quest_complete.w34.price.036"] = {
+		"I accept tips, advice and apologies, in that order.",
+		"Payment in full is traditional. Payment in excess is charming.",
+	},
+	["cls.rogue.quest_complete.w34.price.037"] = {
+		"turns one hand over and back, as if the cost of the job might be written on either side.",
+		"goes still for a moment with the look of someone closing a drawer full of unpaid bills.",
+	},
+	["cls.rogue.quest_complete.w34.price.038"] = {
+		"Praise as well as pay, I'll gladly take. Praise instead of pay, I'll need to sit down.",
+		"I'm told a job well done is its own reward. I'm always told it by people holding the purse.",
+	},
+	["cls.rogue.quest_complete.w34.price.039"] = {
+		"Whoever decides what an errand is worth has never had to do one. I'd like them to start with a small one, uphill.",
+		"There must be a table somewhere: so much for a letter, so much for a rat, so much for keeping quiet about both.",
+	},
+	["cls.rogue.quest_complete.w34.reason.001"] = {
+		"Polished requests make me nervous. Give me one with a spelling mistake in it, and I'm half hired already.",
+		"I trust a badly worded request. Nobody rehearsed it.",
+		"A request without one loose word has been written three times. I'd want to read the first two.",
+	},
+	["cls.rogue.quest_complete.w34.reason.002"] = {
+		"Reasons for taking it, in order: habit, curiosity, nothing better to do. When I tell it, I'll start with the second.",
+		"I had three reasons for saying yes. The best one turned up afterward.",
+		"The reason I had and the reason I gave have never met. A pity; they'd have got along.",
+	},
+	["cls.rogue.quest_complete.w34.reason.003"] = {
+		"I said yes before I'd heard the end of it. It's a fault, and I'm keeping it.",
+		"My yes gets out ahead of me sometimes. I just run after it and do the work.",
+		"'Yes' is a very short word for what it gets me into.",
+	},
+	["cls.rogue.quest_complete.w34.reason.004"] = {
+		"Being useful is a strange itch. Scratch it once and it moves somewhere else.",
+		"Useful. I keep trying the word on, and it keeps almost fitting.",
+		"Nobody warns you that usefulness is habit-forming.",
+	},
+	["cls.rogue.quest_complete.w34.reason.005"] = {
+		"There was a question to ask before starting. I know exactly which one: the one I saw and stepped around.",
+		"I didn't ask what it was for. I noticed myself not asking, which is worse.",
+	},
+	["cls.rogue.quest_complete.w34.reason.006"] = {
+		"starts to leave, stops, and gives the finished business one more look, the way one makes sure a candle is out.",
+		"checks the closed matter for sparks, once, with a glance, and finds it cold.",
+	},
+	["cls.rogue.quest_complete.w34.reason.007"] = {
+		"goes quiet over some small question the work has left behind, the way a tongue keeps finding a chipped tooth.",
+		"frowns at nothing in particular. Something in the finished job has been added up, and it came out odd.",
+	},
+	["cls.rogue.quest_complete.w34.reason.008"] = {
+		"It's finished, and I still don't know what it was really about. That'll nag at me.",
+		"I'd give up a slice of whatever it was worth to hear the rest of the story.",
+		"All settled, except the part I want to know.",
+	},
+	["cls.rogue.quest_complete.w34.reason.009"] = {
+		"Every errand shows you one corner of something larger, and then somebody draws the curtain.",
+		"I was given the middle chapter. Who keeps the first one? And who's writing the last?",
+		"What I know about this would fit on a thumbnail. What I suspect would need a wall.",
+	},
+	["cls.rogue.quest_complete.w34.reason.010"] = {
+		"Don't hunt for a noble reason. I was bored, and this was the nearest thing that wasn't a wall.",
+		"Why did I do it? The alternative was staring at my boots.",
+		"My motives? Small, bored, and none too clean.",
+	},
+	["cls.rogue.quest_complete.w34.reason.011"] = {
+		"After each job I look in on my conscience. It's sitting there with its arms folded, but it hasn't said anything.",
+		"The conscience has no objections. It has a remark, which it's saving.",
+		"No complaint from my conscience so far. It likes to let me get comfortable first.",
+	},
+	["cls.rogue.quest_complete.w34.reason.012"] = {
+		"If it turns out I helped the wrong side of something, I'd like to hear it early, and from someone who isn't enjoying it.",
+		"Suppose I've been a very good tool for a very bad idea. I'd want to know. I think I'd want to know.",
+		"I'd hate to learn I was the clever part of something cruel.",
+	},
+	["cls.rogue.quest_complete.w34.reason.013"] = {
+		"That one sat right with me. I'm as surprised as anybody.",
+		"I enjoyed that. There, it's out.",
+		"No regrets so far. I'll look in later, in case they're only late.",
+	},
+	["cls.rogue.quest_complete.w34.reason.014"] = {
+		"Perhaps someone worries a little less now. I'll never see it, and I find I'd have liked to.",
+		"Maybe it mattered to somebody. I catch myself hoping so, and check that it didn't show.",
+		"Who knows, a pair of shoulders may just have come down an inch. I'd like to think they needed to.",
+	},
+	["cls.rogue.quest_complete.w34.reason.015"] = {
+		"taps {g:his|her} belt with two fingers, once for the starting of it and once for the end.",
+		"presses a thumb to the buckle of {g:his|her} belt: a small full stop that nobody else would know how to read.",
+	},
+	["cls.rogue.quest_complete.w34.reason.016"] = {
+		"One knot in the cord for this one. The cord talks to nobody but me.",
+		"I tie a knot for every finished job and never explain the knots. A person needs at least one harmless secret.",
+	},
+	["cls.rogue.quest_complete.w34.reason.017"] = {
+		"Give me a moment. I say the job's name once, in my head, and then it's allowed to leave.",
+		"Hold on. I like to say goodbye to one job before I start grumbling about the next.",
+		"Hush. I'm busy being finished.",
+	},
+	["cls.rogue.quest_complete.w34.reason.018"] = {
+		"I could have said no. I like to take that no out afterward and look at it.",
+		"The best part of a yes is the no I might have used instead.",
+		"Nobody made me. It's a short sentence, and I'd fight for every word of it.",
+	},
+	["cls.rogue.quest_complete.w34.reason.019"] = {
+		"After so many years I've stopped asking whether I'm good. I ask whether I'm careful with people. It's easier to check.",
+		"All those years of other people's errands. I could draw the world by its worries, and it would be a crowded map.",
+	},
+	["cls.rogue.quest_complete.w34.reason.020"] = {
+		"There was one small part of that I did beautifully. Nobody will ever know which. I'm almost sorry.",
+		"Ninety parts plain effort, and one part I'd boast about, if boasting weren't bad for my health.",
+		"One bit of that I'd like to do over, slowly, just to watch myself.",
+	},
+	["cls.rogue.quest_complete.w34.reason.021"] = {
+		"Ask me nicely and I'll do it. Ask me mysteriously and I'll do it faster.",
+		"The words 'it's probably nothing' have never once failed to hire me.",
+		"Tell me not to look into something. Then stand back.",
+	},
+	["cls.rogue.quest_complete.w34.reason.022"] = {
+		"I told myself it was for the pay. I'm not a very demanding audience.",
+		"For the record, I did it for gain. Everything else stays off the page.",
+	},
+	["cls.rogue.quest_complete.w34.reason.023"] = {
+		"looks pleased, notices, and puts the expression away like something borrowed.",
+		"lets out a short, bright laugh, and looks around for whoever did it.",
+		"takes three steps with a definite bounce in them, and has it corrected by the next.",
+	},
+	["cls.rogue.quest_complete.w34.reason.024"] = {
+		"Somebody had to do it. I know, I know: that line gets me every time.",
+		"Everyone else was looking the other way, I suppose. I was slow about it.",
+	},
+	["cls.rogue.quest_complete.w34.reason.025"] = {
+		"A small round satisfaction, about the size of a button. I've no idea what coat it belongs to.",
+		"Contentment, then. It came in without knocking, and I haven't anywhere to seat it.",
+		"Is this what content feels like? It's lighter than I expected. I could drop it.",
+	},
+	["cls.rogue.quest_complete.w34.reason.026"] = {
+		"I did it well. Whether I did well is the longer question, and it has better legs than mine.",
+		"Well done and rightly done aren't even cousins. They've been introduced, that's all.",
+		"The work holds up. The worker is still under review.",
+	},
+	["cls.rogue.quest_complete.w34.reason.027"] = {
+		"If that was a good deed, it might have introduced itself.",
+		"Put it down as a kindness, if there's room on the page. I was only passing.",
+		"A good deed? Mind your sleeves. Those leave stains.",
+	},
+	["cls.rogue.quest_complete.w34.reason.028"] = {
+		"Why me? I wonder every time, and I never ask, in case the answer is that I was closest.",
+		"Something about me must look dependable. I ought to see to that.",
+	},
+	["cls.rogue.quest_complete.w34.reason.029"] = {
+		"rubs one palm with a thumb, though there is nothing on it to rub away.",
+		"shifts from one foot to the other, giving a fair hearing to two opinions.",
+		"chews on a thought for a while, and by the look of it the thought is mostly gristle.",
+	},
+	["cls.rogue.quest_complete.w34.reason.030"] = {
+		"I didn't care about the errand. I cared about the knot in it.",
+		"It's never the task that catches me. It's the odd detail: one word too many, and there go my plans.",
+		"Something about it didn't fit. That's all it takes: one wrong button, and I've accepted.",
+	},
+	["cls.rogue.quest_complete.w34.reason.031"] = {
+		"I don't take orders. I take suggestions, slowly, and for a fee.",
+		"Nobody sent me. I was asked, and I agreed. There's a whole life in that difference.",
+	},
+	["cls.rogue.quest_complete.w34.reason.032"] = {
+		"The work kept something in my head quiet. Now it's over, and I can hear a chair being pulled up.",
+		"While there's a job, I'm only the job. Then it ends, and I'm handed back to myself, slightly creased.",
+	},
+	["cls.rogue.quest_complete.w34.reason.033"] = {
+		"What if I'm decent? It would explain my earnings.",
+		"Some jobs leave me fonder of the world than I was. It's an awkward thing to carry around.",
+		"There's a danger I'm turning into someone people can count on. I'll keep watch on that.",
+	},
+	["cls.rogue.quest_complete.w34.reason.034"] = {
+		"mouths one word of the finished business in silence, and does not look convinced by it.",
+		"repeats some detail of the job in an undertone, twice, leaning on a different word each time.",
+	},
+	["cls.rogue.quest_complete.w34.reason.035"] = {
+		"stands a touch straighter, notices it, and slouches back to the usual height.",
+		"looks almost respectable for a moment, and then recovers.",
+		"wears the satisfaction for a few steps like a new coat, checking how it hangs.",
+	},
+	["cls.rogue.quest_complete.w34.reason.036"] = {
+		"eyes the finished job like a bell that rang a shade flat.",
+		"gives the whole business a sidelong look, the kind kept for a horse sold too cheaply.",
+	},
+	["cls.rogue.quest_complete.w34.reason.037"] = {
+		"Humans are short of time, so they ask quickly and agree quickly. I've just proved the second half.",
+		"A human life is brief enough to make any errand look urgent. I'd said yes before I'd done the sum.",
+	},
+	["cls.rogue.quest_complete.w34.reason.038"] = {
+		"Dwarves dig to see what's down there. I do the same, only with other people's business.",
+		"No dwarf can leave a sealed thing sealed. With some it's stone. With me it's stories.",
+	},
+	["cls.rogue.quest_complete.w34.reason.039"] = {
+		"The kaldorei once had time without end. Now each small thing I agree to costs a real piece of it. I still agree.",
+		"Since the World Tree gave up its gift, an elf pays for every errand in time that counts. I don't grudge this one.",
+	},
+	["cls.rogue.quest_complete.w34.reason.040"] = {
+		"Why? To see whether it could be done. It's reason enough for any gnome, and it explains most craters.",
+		"Other folk ask why. A gnome asks why not, and then writes down what happened.",
+	},
+	["cls.rogue.quest_complete.w34.reason.041"] = {
+		"Gnomes lost a city to advice they trusted. So I finish the work, and then I wonder about whoever wanted it.",
+		"Before Gnomeregan fell, somebody must have swallowed an awkward question. I ask mine, even after the job is closed.",
+	},
+	["cls.rogue.quest_complete.w34.reason.042"] = {
+		"Orcs once did as they were told, and look what they were told to do. I like to know who's asking.",
+		"The world has seen enough orcs who obey without a question. I ask mine late, but I ask.",
+	},
+	["cls.rogue.quest_complete.w34.reason.043"] = {
+		"settles low on {g:his|her} heels, long arms over the knees, and thinks the finished business through from there.",
+		"scratches slowly at the root of one tusk, where the job seems to have left a crumb of thought.",
+	},
+	["cls.rogue.quest_complete.w34.reason.044"] = {
+		"The plague took away my no. I got it back, and I still say yes now and then, to hear how it sounds.",
+		"When one of the Forsaken says yes, it was chosen. I remember how it was with only the one word to use.",
+	},
+	["cls.rogue.quest_complete.w34.terms.001"] = {
+		"What was asked is done. What was only hinted at costs extra.",
+		"I went as far as the wording went. Past that, it gets expensive.",
+		"The whole request, and not a crumb more. Crumbs are billed separately.",
+	},
+	["cls.rogue.quest_complete.w34.terms.002"] = {
+		"My test for finished: if a stranger had done it, would I pay them? Grudgingly, yes.",
+		"There's nearly, there's near enough, and there's finished. I went past the first two without stopping to admire them.",
+		"Finished means I could be asked about any part of it and not have to change the subject.",
+	},
+	["cls.rogue.quest_complete.w34.terms.003"] = {
+		"runs through the wording of the job once more, lips barely moving, stops at one word, and lets it pass.",
+		"repeats the request in a mutter, word for word, like someone checking a rope for frayed strands.",
+		"mutters the terms, all of them, including the ones that were plainly meant to be missed.",
+	},
+	["cls.rogue.quest_complete.w34.terms.004"] = {
+		"Done as asked. If the asking was wrong, that's a separate job.",
+		"I followed the request to the letter. Any spelling mistakes were in it when I got here.",
+		"Exactly what was ordered. Taste is a matter for whoever ordered it.",
+	},
+	["cls.rogue.quest_complete.w34.terms.005"] = {
+		"'It'll be obvious when the time comes.' I've never met a more dangerous clause.",
+		"Vague terms get paid for twice: once in guessing, once in doing it the other way.",
+		"The shorter the request, the more corners it has, and I find them all with my shins.",
+	},
+	["cls.rogue.quest_complete.w34.terms.006"] = {
+		"Objections are welcome until the end of this sentence.",
+		"All complaints will be considered. Considered is the word I'm promising.",
+		"It comes with a guarantee: it was right when I last looked at it.",
+	},
+	["cls.rogue.quest_complete.w34.terms.007"] = {
+		"Next time I ask what it's for before I say yes. I believe I promised myself the same thing before this one.",
+		"New rule: think first, agree second. An excellent rule. It has never once been in the room when I needed it.",
+	},
+	["cls.rogue.quest_complete.w34.terms.008"] = {
+		"Somewhere in the middle I offered myself a rest if I'd only see it through. I mean to collect.",
+		"I'm the worst employer I know. The rest I promise myself is always waiting after the next job.",
+		"Half of me did the work while the other half supervised. Naturally both expect to be paid.",
+	},
+	["cls.rogue.quest_complete.w34.terms.009"] = {
+		"I agreed to do it. I never agreed to do it gracefully.",
+		"Grace wasn't in the agreement. I did check.",
+	},
+	["cls.rogue.quest_complete.w34.terms.010"] = {
+		"draws a short line in the air with one finger, crossing out something only {g:he|she} can read.",
+		"presses a thumb firmly into the other palm, the way a seal is pressed into warm wax.",
+	},
+	["cls.rogue.quest_complete.w34.terms.011"] = {
+		"Of all the conditions on a job, the only one that ever binds me is the moment I decide to turn up.",
+		"No ink in the world could have made me do this. Saying 'all right' did. Odd little words, for the work they do.",
+		"I can wriggle out of nearly anything on paper. It's the things I've merely said that hold.",
+	},
+	["cls.rogue.quest_complete.w34.terms.012"] = {
+		"A bargain's a bargain, even a poor one. Anybody can keep a good one.",
+		"I keep my deals. It saves remembering which ones I didn't.",
+		"Struck and kept. A deal needs no embroidery.",
+	},
+	["cls.rogue.quest_complete.w34.terms.013"] = {
+		"I look for the small print first. That's where the asker keeps the embarrassing part.",
+		"Read any agreement from the bottom up. The truth in it is heavy, and it sinks.",
+	},
+	["cls.rogue.quest_complete.w34.terms.014"] = {
+		"Questions weren't part of the deal, so I've kept mine. It's becoming quite a collection.",
+		"I have several questions. I also have enough sense to leave them unasked.",
+	},
+	["cls.rogue.quest_complete.w34.terms.015"] = {
+		"A favor is a debt with the figure left blank. Given the choice, I like to see the figure.",
+		"Perhaps somebody owes me for this. Perhaps nobody noticed. I could be comfortable with either.",
+		"If this leaves a favor behind, let it be a small one. The large ones arrive with somebody still holding the other end.",
+	},
+	["cls.rogue.quest_complete.w34.terms.016"] = {
+		"That squares it on my side. I can't speak for the other.",
+		"Nothing outstanding here.",
+		"My half of this is closed, swept and locked up. The other half can look after itself.",
+	},
+	["cls.rogue.quest_complete.w34.terms.017"] = {
+		"rubs thumb against forefinger, the market sign for money, catches the hand at it, and puts it firmly away.",
+		"smooths the front of {g:his|her} clothes, all business, like a merchant about to discuss figures.",
+		"leans in as if to add a condition, weighs the moment, and leans back without having added it.",
+	},
+	["cls.rogue.quest_complete.w34.terms.018"] = {
+		"Jobs swell in the doing. Agree to carry a cup of water, and by the end there's a river involved.",
+		"The job I accepted and the job I did are cousins at best. There's a likeness about the jaw.",
+	},
+	["cls.rogue.quest_complete.w34.terms.019"] = {
+		"There ought to be a tax on the word 'just'. Just go and, just fetch, just have a look.",
+		"Whoever calls a job 'a trifle' should be made to carry the trifle.",
+		"'Quick favor.' Two words, two lies.",
+	},
+	["cls.rogue.quest_complete.w34.terms.020"] = {
+		"While a job lasts, some part of me is on loan. It's pleasant to have it back, and only a little scuffed.",
+		"Hired, I keep a stranger's worry for a while, like a parcel I mustn't shake. I've put it down now. My arms feel odd.",
+	},
+	["cls.rogue.quest_complete.w34.terms.021"] = {
+		"I looked for someone cheaper to hand this to. There wasn't anyone cheaper. I'm still thinking about that.",
+		"I'd have sent my assistant, but that's also me, and I was busy.",
+		"Next time I'm hiring some fool to do it for me. Again, that'll be me, at the same wage.",
+	},
+	["cls.rogue.quest_complete.w34.terms.022"] = {
+		"I needn't like whoever's asking. I need the asking to hold still.",
+		"My one condition for a job: that it's the same job at the end as at the start.",
+		"Tell me what, tell me where, and spare me how simple it'll be. That's how I like to be hired.",
+	},
+	["cls.rogue.quest_complete.w34.terms.023"] = {
+		"Let it be recorded: on the terms agreed, by the one who agreed to them.",
+		"Whoever keeps the list may strike this line from it. Firmly, please.",
+		"To be filed under 'kept'.",
+	},
+	["cls.rogue.quest_complete.w34.terms.024"] = {
+		"goes over the finished business with pursed lips, like a hard buyer at a stall where the goods happen to be {g:his|her} own.",
+		"narrows {g:his|her} eyes at some detail of the job, finds it in order, and looks faintly cheated of a complaint.",
+	},
+	["cls.rogue.quest_complete.w34.terms.025"] = {
+		"I start looking for the way out of a deal the moment I'm in it. Habit. This one had two, and I used neither.",
+		"There was a loophole in this one. I admired it for a while, as one admires a fine view, and went on working.",
+	},
+	["cls.rogue.quest_complete.w34.terms.026"] = {
+		"A sensible contract says who to shout at. I've yet to be offered a sensible contract.",
+		"Every job should come with a list of what they forgot to mention. It'd be longer than the job.",
+		"Here's a clause I'd like to see one day: 'and the dull part does itself.'",
+	},
+	["cls.rogue.quest_complete.w34.terms.027"] = {
+		"That covers what I promised. What I'm capable of is a longer list, and it's priced accordingly.",
+		"This was the ordinary service. There's a better one, and it costs a smile more.",
+		"The agreed amount of effort has been spent. Any more and I'd be showing off.",
+	},
+	["cls.rogue.quest_complete.w34.terms.028"] = {
+		"signs the air with a small flourish, dots something, and tilts back to study the penmanship.",
+		"unrolls an imaginary parchment, finds the last line of it, and gives a short, official grunt.",
+	},
+	["cls.rogue.quest_complete.w34.terms.029"] = {
+		"Brokers hold it unlucky to praise a job before the ink is dry. I've no ink about me. I'll risk a little praise.",
+		"There's a belief among scribes that an agreement with no blot on it will go wrong. Mine was mostly blot, so I had hopes.",
+	},
+	["cls.rogue.quest_complete.w34.terms.030"] = {
+		"Asked, agreed, done. Only the last one takes any effort.",
+		"It was a request once, and now it's behind me. The middle part is my own affair.",
+	},
+	["cls.rogue.quest_complete.w34.terms.031"] = {
+		"Whoever asked took a chance as well. They might have got somebody reliable-looking.",
+		"I sometimes wonder if they read me as carefully as I read them. I hope not. I'd never be hired.",
+		"Handing a job to whoever turns up is a gamble. This time what turned up was me, and it came off.",
+	},
+	["cls.rogue.quest_complete.w34.terms.032"] = {
+		"Half a job is half the trouble and twice the explaining.",
+		"I could have left the last bit undone. Then I pictured the conversation.",
+	},
+	["cls.rogue.quest_complete.w34.terms.033"] = {
+		"I could have said no. It's a short word, and it's free.",
+		"One of these days I'll try refusing, just to hear what my voice does with it.",
+		"No, thank you. See? I can say it. Only a little late.",
+	},
+	["cls.rogue.quest_complete.w34.terms.034"] = {
+		"If there was a deadline, I choose to believe this is before it.",
+		"It takes as long as it takes, and look: that's how long it took.",
+		"I call that prompt. Opinions may differ; they usually arrive late.",
+	},
+	["cls.rogue.quest_complete.w34.terms.035"] = {
+		"recites the conditions of the job in a low mutter and marks the last of them with a tap of the heel.",
+		"ties a small knot in a loose cord, tugs it, and undoes it: one promise, made and let go.",
+	},
+	["cls.rogue.quest_complete.w34.terms.036"] = {
+		"An agreement is two parties, each hoping the other has misread it. I read it fine. I think.",
+		"Everyone knows what was said. What was understood is a different country, with its own roads.",
+	},
+	["cls.rogue.quest_complete.w34.terms.037"] = {
+		"If that counts as a favor, I'd like it remembered. If it counts as work, I'd like it forgotten at the proper rate.",
+		"Work or favor? I ask because one of them I'll mention later, at an awkward moment.",
+		"I'd call it a favor, but then I'd have to be nice about it.",
+	},
+	["cls.rogue.quest_complete.w34.terms.038"] = {
+		"Hundreds of jobs, and the wording still finds fresh ways to leave out the one thing that matters.",
+		"After this many jobs I can hear a missing clause the way a cook hears a pot about to boil over.",
+	},
+	["cls.rogue.quest_complete.w34.terms.039"] = {
+		"Before anybody says 'and one more thing': that would be a new job.",
+		"Extras are possible. So is regret. I'd ask about the price of both.",
+		"This one is closed. Kindly knock at the next.",
+	},
+	["cls.rogue.quest_complete.w34.terms.040"] = {
+		"I kept inside the edges of the job. Step past them and a small errand turns into a cause, with a banner and early mornings.",
+		"Caring was never in the terms. I noticed a little had got in anyway, around the corners, like damp.",
+	},
+	["cls.rogue.quest_complete.w34.terms.041"] = {
+		"puts on the grave face of a notary, reads out nothing at all, and puts the face away.",
+		"lifts a finger to object, finds no objection ready, and scratches an ear with it instead.",
+		"mouths one last condition, well past the point of adding any.",
+	},
+	["cls.rogue.quest_progress.w34.half.001"] = {
+		"The part I was going to enjoy is finished. Typical. Now for the rest.",
+		"One piece down. Naturally, it was the nice one.",
+	},
+	["cls.rogue.quest_progress.w34.half.002"] = {
+		"That bit's done. Hold the applause, there's more.",
+		"One thing finished, and the rest is staring at me.",
+		"Part of it's settled. The part I'd have put off is left.",
+	},
+	["cls.rogue.quest_progress.w34.half.003"] = {
+		"draws a line through something in the air with one finger, then studies all the air that's left.",
+		"folds one worry away and unfolds the next.",
+	},
+	["cls.rogue.quest_progress.w34.half.004"] = {
+		"That's all of it. I've gone through it twice looking for the catch. Perhaps the catch is me.",
+		"Nothing left but to say so to whoever asked.",
+		"The whole job, end to end. Odd, to have no loose thread to pull.",
+	},
+	["cls.rogue.quest_progress.w34.half.005"] = {
+		"Complete, to the letter. If they wanted more than they said, they ought to have said more.",
+		"Every item on the list. I'm not looking for a second list.",
+	},
+	["cls.rogue.quest_progress.w34.half.006"] = {
+		"stops mid-step, goes over the whole job from the top, finds it finished, and changes direction.",
+		"looks about for the next thing to do, and is slow to believe there isn't one.",
+		"ties off the last of the job and turns to go and report it.",
+	},
+	["cls.rogue.threat.w34.hint.001"] = {
+		"It'd be a nuisance. Chiefly for you.",
+		"I expect some unpleasantness. On your side of it, mostly.",
+	},
+	["cls.rogue.threat.w34.hint.002"] = {
+		"clears a little space with one foot, the way one clears a table.",
+		"makes some room with one foot. Just in case.",
+	},
+	["cls.rogue.threat.w34.hint.003"] = {
+		"I notice small things. Which leg you favor, for one.",
+		"You shift your weight before you move. Thank you for that.",
+		"You favor one leg. I won't say which.",
+	},
+	["cls.rogue.threat.w34.hint.004"] = {
+		"The gnat thought it was winning, too. A very happy gnat, briefly.",
+		"Ever seen a gnat choose the wrong arm?",
+	},
+	["cls.rogue.threat.w34.hint.005"] = {
+		"smiles with the half of the face that isn't in charge.",
+		"smiles, and the eyes decline to take part.",
+	},
+	["cls.rogue.threat.w34.hint.006"] = {
+		"A wasp weighs next to nothing, and it can still empty a room.",
+		"Nobody pats a wasp. Think about why.",
+		"You know wasps? Same rules.",
+	},
+	["cls.rogue.threat.w34.hint.007"] = {
+		"Do you prefer lilies, or something plainer? No reason.",
+		"What flowers do you like? Just asking.",
+	},
+	["cls.rogue.threat.w34.hint.008"] = {
+		"says one word, very low, and lets it find its own way across.",
+		"speaks so softly that listening becomes a matter of prudence.",
+		"murmurs a single word. It does the work of ten.",
+	},
+	["cls.rogue.threat.w34.hint.009"] = {
+		"You're stirring a pot you haven't smelled.",
+		"Easy with that ladle. The pot's mine, and it's hot.",
+		"Stir less.",
+	},
+	["cls.rogue.threat.w34.hint.010"] = {
+		"Thieves say the quiet dog is the one to feed. Got anything on you?",
+		"The dog that doesn't bark would like a word.",
+	},
+	["cls.rogue.threat.w34.hint.011"] = {
+		"takes a slow, measuring look, like a tailor with bad news.",
+		"measures with a glance, and seems to round down.",
+	},
+	["cls.rogue.threat.w34.hint.012"] = {
+		"You're on thin ice, and I'm the one with the saw.",
+		"The ice under you is thin. I measured.",
+		"Hear that creak? That's your side of the ice.",
+	},
+	["cls.rogue.threat.w34.hint.013"] = {
+		"Accidents are shy. They always wait until I've left.",
+		"Clumsy world, this. Things fall, people trip. I'd be careful.",
+	},
+	["cls.rogue.threat.w34.hint.014"] = {
+		"shakes {g:his|her} head, gently, the way one refuses a second helping.",
+		"lifts one finger. As greetings go, it isn't one.",
+		"holds up one finger. One is plenty.",
+	},
+	["cls.rogue.threat.w34.hint.015"] = {
+		"I'm fond of endings. You're fond of talking. See the trouble?",
+		"You like beginnings. I'm better at the other part.",
+		"I do endings.",
+	},
+	["cls.rogue.threat.w34.hint.016"] = {
+		"Fold up that courage and put it somewhere safe. You'll want it whole.",
+		"Save that courage. It's wasted on me.",
+	},
+	["cls.rogue.threat.w34.hint.017"] = {
+		"moves half a step sideways, and the easy way past is gone.",
+		"steps sideways, just enough to be in the way.",
+	},
+	["cls.rogue.threat.w34.hint.018"] = {
+		"Do you bruise easily? I'm only curious.",
+		"How are you with stairs? On the way down, I mean.",
+		"Quick question: do you float?",
+	},
+	["cls.rogue.threat.w34.hint.019"] = {
+		"I'd count your teeth, but the number may change.",
+		"Smile now, while it's a full set.",
+		"Lovely teeth. Keep them.",
+	},
+	["cls.rogue.threat.w34.hint.020"] = {
+		"waits. It is an unusually detailed kind of waiting.",
+		"goes on looking, politely, well after the politeness has left.",
+		"says nothing, and says it carefully.",
+	},
+	["cls.rogue.threat.w34.hint.021"] = {
+		"Carpenters adore people like you. Steady orders.",
+		"Don't give the carpenter work.",
+		"Some gravedigger has only just sat down. Don't make him get up.",
+	},
+	["cls.rogue.threat.w34.hint.022"] = {
+		"I can vanish. You, sadly, would have to be carried.",
+		"Of you and me, only one can vanish. Unfair, I know.",
+	},
+	["cls.rogue.threat.w34.hint.023"] = {
+		"points into the far distance, helpfully, as one does for the lost.",
+		"indicates the way out with a host's best manners.",
+	},
+	["cls.rogue.threat.w34.hint.024"] = {
+		"I have a drawer for people like you. It sticks, but it shuts.",
+		"There's room left in the drawer. Don't make me open it.",
+	},
+	["cls.rogue.threat.w34.hint.025"] = {
+		"My bad side is roomy, and you're already in the doorway.",
+		"My bad side gives no second viewing.",
+		"You're near my bad side. Mind the drop.",
+	},
+	["cls.rogue.threat.w34.hint.026"] = {
+		"I'd call this a misunderstanding. I'd be lying, but kindly.",
+		"Make it a misunderstanding. Those heal.",
+	},
+	["cls.rogue.threat.w34.hint.027"] = {
+		"picks a speck of dust off {g:his|her} shoulder and sends it ahead as a warning.",
+		"flicks away a speck of dust. The flick is very clear.",
+		"dusts off one shoulder without looking away.",
+	},
+	["cls.rogue.threat.w34.hint.028"] = {
+		"What a lovely quarrel this could be! Shall I start?",
+		"Oh, splendid. I was afraid everyone would be sensible.",
+		"Trouble? For me? You shouldn't have.",
+	},
+	["cls.rogue.threat.w34.warn.001"] = {
+		"There's a cheap way out of this. The price goes up shortly.",
+		"Leaving costs nothing. That offer won't last.",
+		"Go. It's still free.",
+	},
+	["cls.rogue.threat.w34.warn.002"] = {
+		"My patience is down to the wick, and you keep blowing on it.",
+		"My patience had a wick. You're looking at smoke.",
+	},
+	["cls.rogue.threat.w34.warn.003"] = {
+		"Please. You get one of those.",
+		"I've said please. I haven't got another word that soft.",
+		"One please each. That was yours.",
+	},
+	["cls.rogue.threat.w34.warn.004"] = {
+		"Whatever it is, no. Ask twice and I'll answer with my elbow.",
+		"That's a no. I also do it without words.",
+	},
+	["cls.rogue.threat.w34.warn.005"] = {
+		"That's near enough. Any nearer and it gets complicated.",
+		"Stay over there. You look better from a distance.",
+		"I can see you fine from here. Keep it so.",
+	},
+	["cls.rogue.threat.w34.warn.006"] = {
+		"One of two people will regret this, and I've made other arrangements.",
+		"Someone's going to regret this. I checked. It isn't me.",
+	},
+	["cls.rogue.threat.w34.warn.007"] = {
+		"Start on your apology now. It'll need some work.",
+		"I'd begin with sorry and see where it takes you.",
+		"Sorry is a short word. Try it on.",
+	},
+	["cls.rogue.threat.w34.warn.008"] = {
+		"I'm warning you out of laziness. Don't mistake it for kindness.",
+		"Warnings are less work. Do me the favor.",
+	},
+	["cls.rogue.threat.w34.warn.009"] = {
+		"Don't. I'm asking nicely, and I'm out of practice.",
+		"No. Put that idea down.",
+		"Bad idea. Leave it where it is.",
+	},
+	["cls.rogue.threat.w34.warn.010"] = {
+		"Leave now and I'll tell everyone you were winning.",
+		"Go, and in the story you won.",
+	},
+	["cls.rogue.threat.w34.warn.011"] = {
+		"By the time you've decided, I'll have finished.",
+		"You're thinking. I stopped doing that a while ago.",
+		"Decide faster. I already have.",
+	},
+	["cls.rogue.threat.w34.warn.012"] = {
+		"I'll look elsewhere for a moment. When I look back, be a smaller problem.",
+		"I'm going to blink, slowly. Use it.",
+	},
+	["cls.rogue.threat.w34.warn.013"] = {
+		"I was having such a dull time. Don't improve it.",
+		"I'm bored. You don't want to be the cure.",
+		"Please don't become interesting.",
+	},
+	["cls.rogue.threat.w34.warn.014"] = {
+		"I forget names easily. Don't give me a reason to learn yours.",
+		"Strangers do well around me. Stay one.",
+	},
+	["cls.rogue.threat.w34.warn.015"] = {
+		"I come in small trouble and large. You're being offered the small.",
+		"This is the small trouble. Take it.",
+		"There's a worse version of me. Don't call it over.",
+	},
+	["cls.rogue.threat.w34.warn.016"] = {
+		"I won't move, I won't pay, and I won't be charming about it.",
+		"Not moving. Not paying. Not sorry.",
+	},
+	["cls.rogue.threat.w34.warn.017"] = {
+		"You don't know what I can do. Treasure that.",
+		"You haven't met me properly. Keep it that way.",
+		"Stay curious about me. Finding out is the unhealthy part.",
+	},
+	["cls.rogue.threat.w34.warn.018"] = {
+		"I don't want to do this. I'll be very good at it all the same.",
+		"I'd hate every moment. It wouldn't slow me down.",
+	},
+	["cls.rogue.threat.w34.warn.019"] = {
+		"Was that courage, or didn't you hear me?",
+		"Either you're brave or you've stopped listening. Fix the second.",
+		"I'll repeat it if it was your hearing. Only then.",
+	},
+	["cls.rogue.threat.w34.warn.020"] = {
+		"Here's what you can still do: sit down, go home, change the subject.",
+		"Sit, go, or pick a milder topic. Three fine choices.",
+	},
+	["cls.rogue.threat.w34.warn.021"] = {
+		"If my manners looked like permission, look closer.",
+		"Polite, yes. Available, no.",
+		"Courtesy is the lid. Leave it on.",
+	},
+	["cls.rogue.threat.w34.warn.022"] = {
+		"Come closer, and bring every excuse you own.",
+		"Closer, then. I've run out of reasons to advise against it.",
+	},
+	["cls.rogue.threat.w34.warn.023"] = {
+		"Go. I'd like to think well of you later, and of myself.",
+		"Let me be kind. I'll need your help with it.",
+		"Help me not to do this.",
+	},
+	["cls.rogue.threat.w34.warn.024"] = {
+		"I know eleven poisons, and only one of them is quick.",
+		"Ask me about poisons. I'll answer slowly.",
+	},
+	["cls.rogue.threat.w34.warn.025"] = {
+		"You're standing on my good mood. Step off.",
+		"That's my good mood under your foot.",
+		"Lift your foot, gently. I only had the one good mood.",
+	},
+	["cls.rogue.threat.w34.warn.026"] = {
+		"In all my years, I've met the loud ones once each.",
+		"Loud ones? I've met plenty. Never the same one twice.",
+	},
+	["cls.rogue.threat.w34.warn.027"] = {
+		"I could be bluffing. What a costly way to find out.",
+		"Maybe it's all show. Do you want to be the one who checks?",
+		"Say I'm bluffing. Out loud. Go on.",
+	},
+	["cls.rogue.threat.w34.warn.028"] = {
+		"If you're carrying anything fragile, now's the time to set it down.",
+		"Set down anything you're fond of.",
+		"Anything fragile on you? Pity.",
+	},
+	["cls.rogue.threat.w34.warn.029"] = {
+		"Keep your hands where they can bore me.",
+		"Hands still, please. Mine are the restless ones.",
+		"Show me two idle hands.",
+	},
+	["cls.rogue.threat.w34.warn.030"] = {
+		"I'm in a foul mood, and you're the nearest thing.",
+		"Bad moment to be standing near me.",
+	},
+	["cls.rogue.threat.w34.warn.031"] = {
+		"Step back. Gently.",
+		"Away from me. Take the long way round.",
+		"Move along. I only point once.",
+	},
+	["cls.rogue.victory.w34.after.001"] = {
+		"unbends one arm by degrees, the elbow last to be told.",
+		"straightens an arm in installments.",
+		"coaxes a locked elbow open.",
+	},
+	["cls.rogue.victory.w34.after.002"] = {
+		"Give me a moment. I'm putting my bones back in order, tallest to smallest.",
+		"Patience. There are bones to sort.",
+	},
+	["cls.rogue.victory.w34.after.003"] = {
+		"bends both knees a little, twice, the way one tests a borrowed chair.",
+		"tries one knee, then the other. Both hold, with remarks.",
+		"gives a suspect knee a trial bend.",
+	},
+	["cls.rogue.victory.w34.after.004"] = {
+		"pushes the tip of {g:his|her} tongue along each row of teeth, and finds the number satisfactory.",
+		"unclenches {g:his|her} teeth, which have evidently been clenched for some time.",
+		"pushes {g:his|her} jaw sideways with one palm.",
+	},
+	["cls.rogue.victory.w34.after.005"] = {
+		"My knees bent when I told them to and straightened when they felt like it.",
+		"Both knees turned up. The left is sulking.",
+		"The right knee wants a word. It can wait in line.",
+	},
+	["cls.rogue.victory.w34.after.006"] = {
+		"curls and uncurls {g:his|her} toes; the leather of the boots creaks along.",
+		"stirs the toes of one foot, waits, and stirs the other set.",
+	},
+	["cls.rogue.victory.w34.after.007"] = {
+		"Thank you, elbow. I know it wasn't in the agreement.",
+		"Good elbow. Best elbow.",
+		"That was mostly elbow. I'm as surprised as anyone.",
+	},
+	["cls.rogue.victory.w34.after.008"] = {
+		"peels {g:his|her} fingers off the grip, little finger first.",
+		"lets go of the grip finger by finger; the thumb holds out longest.",
+		"persuades the last finger to let go.",
+	},
+	["cls.rogue.victory.w34.after.009"] = {
+		"takes {g:himself|herself} by the scruff of the neck, as one lifts a pup, and squeezes.",
+		"presses two fingers to the base of the skull and stays so, eyes shut.",
+	},
+	["cls.rogue.victory.w34.after.010"] = {
+		"Odd, how the hand wants to hold on longer than I do.",
+		"Nobody's told the hand. I'll break it gently.",
+		"Let go, hand. You'll get it back.",
+	},
+	["cls.rogue.victory.w34.after.011"] = {
+		"starts to sit, reconsiders halfway, and finishes it as a stretch.",
+		"gets halfway to sitting and makes it a curtsy.",
+	},
+	["cls.rogue.victory.w34.after.012"] = {
+		"comes down off the balls of {g:his|her} feet, one heel and then its fellow.",
+		"lets both heels touch the ground at last.",
+		"is still on tiptoe. Stops.",
+	},
+	["cls.rogue.victory.w34.after.013"] = {
+		"presses a palm over one ear, takes it away, listens, and tries the other side.",
+		"tugs one earlobe until the world sounds even on both sides.",
+		"knocks on the side of {g:his|her} own head, twice, politely.",
+	},
+	["cls.rogue.victory.w34.after.014"] = {
+		"discovers {g:his|her} shoulders up by {g:his|her} ears and takes them down like washing off a line.",
+		"lowers {g:his|her} shoulders a notch, then a notch more, then the last.",
+	},
+	["cls.rogue.victory.w34.after.015"] = {
+		"scratches {g:his|her} nose at great length. It has clearly been waiting its turn.",
+		"attends, finally, to an itchy nose.",
+	},
+	["cls.rogue.victory.w34.after.016"] = {
+		"Ouch. All fine. Ouch, though.",
+		"It only hurts in the places where I am.",
+	},
+	["cls.rogue.victory.w34.after.017"] = {
+		"lays one palm flat on the ground, as if asking it to keep still.",
+		"crouches and balances on three fingertips until the swaying stops.",
+	},
+	["cls.rogue.victory.w34.after.018"] = {
+		"There's a spot under my shoulder blade I can't reach. That's the one itching, naturally.",
+		"It itches exactly where no arm of mine will go.",
+		"Can't reach the itch. Of course I can't.",
+	},
+	["cls.rogue.victory.w34.after.019"] = {
+		"walks four paces, finds a limp in the third, and places the fourth with more care.",
+		"adjusts {g:his|her} walk until the limp barely shows.",
+	},
+	["cls.rogue.victory.w34.after.020"] = {
+		"Did I have this many ribs before? They're all introducing themselves.",
+		"So many ribs. I can count them by ear.",
+	},
+	["cls.rogue.victory.w34.after.021"] = {
+		"leans back, fists in the small of {g:his|her} back, and sends a short groan upward.",
+		"arches backward until something clicks.",
+	},
+	["cls.rogue.victory.w34.after.022"] = {
+		"When did I bend that finger? It doesn't usually do that.",
+		"That finger is pointing somewhere new.",
+	},
+	["cls.rogue.victory.w34.after.023"] = {
+		"blinks hard, several times, like someone who forgot to for a while.",
+		"shuts {g:his|her} eyes tight, opens them, and checks that the view has not moved.",
+		"digs a speck out of one eye and examines it with the other.",
+	},
+	["cls.rogue.victory.w34.after.024"] = {
+		"swings one leg back and forth like a gate on a stiff hinge.",
+		"leans sideways, a hand sliding down one leg, until the hip stops arguing.",
+	},
+	["cls.rogue.victory.w34.after.025"] = {
+		"sucks at a grazed knuckle, makes a face, and spits.",
+		"tastes a scraped knuckle and regrets it.",
+	},
+	["cls.rogue.victory.w34.after.026"] = {
+		"My back just made a noise I'd only ever heard from doors.",
+		"Was that a door? No, that was me.",
+	},
+	["cls.rogue.victory.w34.after.027"] = {
+		"watches one thumb twitch on its own, then lays the other hand over it.",
+		"sits on a restless hand until it behaves.",
+	},
+	["cls.rogue.victory.w34.after.028"] = {
+		"First the small things. If I start with the small things, the large one waits outside.",
+		"Do up a buckle. Then the next. Thinking begins after the last one.",
+		"One more buckle. Then I'll think.",
+	},
+	["cls.rogue.victory.w34.after.029"] = {
+		"stands on one heel, toes pulled up, bargaining with a cramp in the calf.",
+		"kneads a calf with both thumbs until the knot in it gives.",
+		"waits out a cramp, one foot in the air.",
+	},
+	["cls.rogue.victory.w34.after.030"] = {
+		"holds both arms out and compares them, in case one has come out longer.",
+		"lines up {g:his|her} wrists to see whether the arms still match.",
+	},
+	["cls.rogue.victory.w34.after.031"] = {
+		"I'm up, I'm up. This is me being up.",
+		"This is as upright as it gets for now.",
+	},
+	["cls.rogue.victory.w34.after.032"] = {
+		"My mouth's as dry as old rope. Where did I put the water?",
+		"Water first. Opinions after.",
+	},
+	["cls.rogue.victory.w34.after.033"] = {
+		"scratches a dark smudge off one forearm and uncovers a bruise.",
+		"rubs at a mark on {g:his|her} arm. It is a bruise, and it stays.",
+		"tries to wipe off a bruise.",
+	},
+	["cls.rogue.victory.w34.after.034"] = {
+		"I've been holding my left arm close without knowing it. Do I want to know why?",
+		"Why am I carrying that arm like an egg?",
+	},
+	["cls.rogue.victory.w34.after.035"] = {
+		"My foot's gone to sleep. In the middle of all that! I envy it.",
+		"One foot asleep. The nerve of it.",
+	},
+	["cls.rogue.victory.w34.after.036"] = {
+		"After enough years, the back gets looked over before the weapon does.",
+		"The years have put my back at the top of the list.",
+	},
+	["cls.rogue.victory.w34.after.037"] = {
+		"Cold fingers, hot face. The fight put everything back in the wrong place.",
+		"Cold hands, hot ears. Somebody shared me out badly.",
+	},
+	["cls.rogue.victory.w34.after.038"] = {
+		"Stretch before the fight, that's the proper way. Who ever gets the time for the proper way?",
+		"I really ought to stretch before, not after.",
+	},
+	["cls.rogue.victory.w34.after.039"] = {
+		"My fingertips feel everything now: the grain of the leather, the dent in a buckle. It won't last.",
+		"For a minute, afterward, my fingers can read.",
+	},
+	["cls.rogue.victory.w34.after.040"] = {
+		"The grip's fine, the arm's fine. It's the shoulder that wants another owner.",
+		"One shoulder, going cheap. Lightly used.",
+		"This shoulder and I aren't speaking.",
+	},
+	["cls.rogue.victory.w34.after.041"] = {
+		"Which foot do I start with? Silly question. It wasn't silly a moment ago.",
+		"Left foot. No, the other left.",
+	},
+	["cls.rogue.victory.w34.alibi.001"] = {
+		"I was buying onions. Everybody believes onions.",
+		"Onions. I was out for onions.",
+		"A whole sack of onions. Red ones.",
+	},
+	["cls.rogue.victory.w34.alibi.002"] = {
+		"An alibi wants one dull detail and no more. A sore tooth. A lost button.",
+		"Put a lost button in it. People stop listening at the button.",
+		"One dull detail. Not two.",
+	},
+	["cls.rogue.victory.w34.alibi.003"] = {
+		"practices a look of mild surprise, adjusts it, and keeps the second version.",
+		"tries on a puzzled frown, finds it a size too large, and takes it in a little.",
+	},
+	["cls.rogue.victory.w34.alibi.004"] = {
+		"A tall stranger did it. With a limp. He went that way.",
+		"It was a stranger, I'd say. Tall. Limping. Hat like a pudding.",
+		"Blame the tall one with the limp.",
+	},
+	["cls.rogue.victory.w34.alibi.005"] = {
+		"Somebody did what? Where? Always ask where. The guilty forget to ask.",
+		"When I'm told of this, I'll ask where it happened. That's the part people forget.",
+		"'Goodness. Whereabouts?' Like that.",
+	},
+	["cls.rogue.victory.w34.alibi.006"] = {
+		"Already like that.",
+		"I found it in this condition, and I'm very upset about it.",
+		"Shocking. Who'd do such a thing?",
+	},
+	["cls.rogue.victory.w34.alibi.007"] = {
+		"Sorry I'm late. I was delayed.",
+		"Something held me up. It has stopped.",
+		"A small delay on the way. That's the whole account.",
+	},
+	["cls.rogue.victory.w34.alibi.008"] = {
+		"limps for four careful steps, judges the performance, and walks on normally.",
+		"invents a limp, loses track of which leg it was, and gives it up.",
+	},
+	["cls.rogue.victory.w34.alibi.009"] = {
+		"Answer at once and it sounds rehearsed. Wait, and it sounds invented. Two blinks, then speak.",
+		"Two blinks before answering. Never three.",
+		"Not quick. Not slow. Blink.",
+	},
+	["cls.rogue.victory.w34.alibi.010"] = {
+		"Did I see anything? A very fine bird. Where? Up.",
+		"I saw a bird, officer. Lovely thing. Ask me about the bird.",
+		"Big. Blue. It took all my attention.",
+	},
+	["cls.rogue.victory.w34.alibi.011"] = {
+		"The witness I fear is the honest one with bad eyesight. He'd swear to anything he nearly saw.",
+		"Honest and nearsighted: the worst witness there is.",
+	},
+	["cls.rogue.victory.w34.alibi.012"] = {
+		"There is one witness I can't talk round, and I have to live with that one.",
+		"I could fool a whole court. Then I'd still have me.",
+	},
+	["cls.rogue.victory.w34.alibi.013"] = {
+		"If somebody saw that, I'd like to discuss what they think they saw.",
+		"Whoever was watching: how's your memory? Poor, I hope.",
+		"Any spectators? I'm buying.",
+	},
+	["cls.rogue.victory.w34.alibi.014"] = {
+		"Two people watch the same fight and bring home three of them. That's a comfort to my sort of trade.",
+		"Let five people describe me. I'd like five answers.",
+	},
+	["cls.rogue.victory.w34.alibi.015"] = {
+		"Self-defense. Broadly.",
+		"I was defending myself. Vigorously. In its direction.",
+		"Call that self-defense, and don't ask me to draw it.",
+	},
+	["cls.rogue.victory.w34.alibi.016"] = {
+		"Who moved first? Say 'both at once'. Nobody can argue with a tie.",
+		"Who started it? Hard to say. I'll keep saying so.",
+	},
+	["cls.rogue.victory.w34.alibi.017"] = {
+		"says the word 'nothing', barely aloud, in three different tones, and picks the flattest.",
+		"murmurs 'who, me?' a few times, until it stops sounding like a question.",
+	},
+	["cls.rogue.victory.w34.alibi.018"] = {
+		"I was indoors. Ask the kettle.",
+		"Me? In bed with a cold.",
+		"I've been flat on my back with a cold since the last time anyone asked.",
+	},
+	["cls.rogue.victory.w34.alibi.019"] = {
+		"The guilty are so helpful. They hold doors, they point. I'll be a little rude, like anybody.",
+		"Don't be too helpful. Innocent people are in a hurry.",
+		"The innocent grumble. So, grumble.",
+	},
+	["cls.rogue.victory.w34.alibi.020"] = {
+		"And the lock, they'll ask? What lock? I know doors. Doors are either open or other people's.",
+		"Lockpicks? For my teeth.",
+	},
+	["cls.rogue.victory.w34.alibi.021"] = {
+		"They'll say it was poison. They always say poison. It was mostly footwork.",
+		"No, it wasn't poison. People have no imagination.",
+	},
+	["cls.rogue.victory.w34.alibi.022"] = {
+		"Vanishing from a fight is a knack. Vanishing from the gossip afterward, that's the real skill.",
+		"I can vanish. My name, sadly, can't.",
+	},
+	["cls.rogue.victory.w34.alibi.023"] = {
+		"yawns, hugely and on purpose, the yawn of a person who has done nothing at all.",
+		"arranges a bored face, polishes it, and wears it away from the scene.",
+		"looks about for something to be bored by.",
+	},
+	["cls.rogue.victory.w34.alibi.024"] = {
+		"Hang it on something true. The boots, the hour, the bad road. Then bend only the middle.",
+		"Keep both ends true. Bend the middle.",
+	},
+	["cls.rogue.victory.w34.alibi.025"] = {
+		"Fences say a proper alibi should be dull enough to interrupt.",
+		"Smugglers have a saying: the second question is the one that hangs you.",
+	},
+	["cls.rogue.victory.w34.alibi.026"] = {
+		"A scuffle? A disagreement? A delay. Yes, 'delay' has no teeth in it.",
+		"Find me a small word for it. 'Scuffle' is too big.",
+		"'Handled.' No. 'Seen to.' Softer.",
+	},
+	["cls.rogue.victory.w34.alibi.027"] = {
+		"I tripped. It tripped. A great deal of tripping.",
+		"Accident. Several, close together.",
+		"A terrible accident, and I was nowhere near most of it.",
+	},
+	["cls.rogue.victory.w34.alibi.028"] = {
+		"studies the fallen foe with the polite concern of a person passing by.",
+		"stands at a distance that could belong to anyone.",
+		"takes up the pose of somebody lost.",
+	},
+	["cls.rogue.victory.w34.alibi.029"] = {
+		"I'm tired of having something ready to say. Once, I'd like to be asked and simply answer.",
+		"Always an answer ready. It wears on a person.",
+		"And if I simply said it?",
+	},
+	["cls.rogue.victory.w34.alibi.030"] = {
+		"You'd like my name for the record? Which record?",
+		"Put down 'a passerby'. Spell it how you like.",
+		"No name, please. It only encourages people.",
+	},
+	["cls.rogue.victory.w34.alibi.031"] = {
+		"A lie needs a good memory and mine is ordinary. So: short ones, few of them, and mostly true.",
+		"Lie small. I have to remember it all.",
+	},
+	["cls.rogue.victory.w34.alibi.032"] = {
+		"Duty made me do it. How does that sound? Expensive?",
+		"I could say it was for the common good. Would anyone laugh?",
+	},
+	["cls.rogue.victory.w34.alibi.033"] = {
+		"stares at the fallen foe, lips moving slightly, until the order of events is settled.",
+		"goes over it in silence, start to finish, then finish to start.",
+	},
+	["cls.rogue.victory.w34.alibi.034"] = {
+		"Witnesses are like tavern stew: cheap, and best not looked at closely.",
+		"A drink buys a witness. Two buy the truth. Stop at one.",
+	},
+	["cls.rogue.victory.w34.alibi.035"] = {
+		"And if I'm asked by someone I like? I haven't a version for that.",
+		"Strangers are simple. It's a friend's question I can't dodge.",
+		"Let it not be a friend who asks.",
+	},
+	["cls.rogue.victory.w34.alibi.036"] = {
+		"I admit nothing. I'm quite proud of it, but I admit nothing.",
+		"No comment. But did you see the last part?",
+		"I deny it all, especially the good bits.",
+	},
+	["cls.rogue.victory.w34.alibi.037"] = {
+		"loosens one lace and leaves it trailing: every excuse needs a prop.",
+		"musses a collar that had come through perfectly tidy.",
+	},
+	["cls.rogue.victory.w34.alibi.038"] = {
+		"If somebody saw how I won that, I'd sooner they'd seen a crime.",
+		"That was ugly. Let the witness be blind, or kind.",
+		"Please, let nobody have seen that.",
+	},
+	["cls.rogue.victory.w34.alibi.039"] = {
+		"waves pleasantly at the surroundings, in case someone is taking notes.",
+		"puts a finger to {g:his|her} lips, for the benefit of the fallen foe.",
+	},
+	["cls.rogue.victory.w34.angle.001"] = {
+		"Two good openings, and I browsed like a customer.",
+		"How long did I spend choosing? It felt like market day.",
+		"Pick one. Any one. That's the lesson.",
+	},
+	["cls.rogue.victory.w34.angle.002"] = {
+		"For the next one: fewer ideas, sooner.",
+		"Watch longer, start smaller, say less. Somebody hold me to that.",
+	},
+	["cls.rogue.victory.w34.angle.003"] = {
+		"Whoever's next gets the improved version.",
+		"I'm keeping the good parts for the next one.",
+		"Next one's shorter. I'll see to that.",
+	},
+	["cls.rogue.victory.w34.angle.004"] = {
+		"taps out the fight's rhythm with two fingers and frowns at one of the gaps.",
+		"taps one toe until the beat comes back, then puts a heel on it.",
+	},
+	["cls.rogue.victory.w34.angle.005"] = {
+		"Neat work. I don't look at the neatness for long.",
+		"There's a neatness in it that I'm careful not to enjoy.",
+		"It fitted so well. That bothers me.",
+	},
+	["cls.rogue.victory.w34.angle.006"] = {
+		"Did that look deliberate? It was meant to look deliberate.",
+		"I'd pay to have seen that from over there.",
+	},
+	["cls.rogue.victory.w34.angle.007"] = {
+		"Give fear a small job and it does it well.",
+		"Afraid, mostly, and precise because of it. Fear is careful work.",
+		"Fear kept watch. It never dozed.",
+	},
+	["cls.rogue.victory.w34.angle.008"] = {
+		"Too near to think, too far to finish.",
+		"There's a distance where nobody can do anything. I know it well now.",
+	},
+	["cls.rogue.victory.w34.angle.009"] = {
+		"shows the empty air a gap between two fingers: that much, no more.",
+		"holds two fingers apart to show how near it was, looks, and halves the gap.",
+	},
+	["cls.rogue.victory.w34.angle.010"] = {
+		"Elegance costs extra.",
+		"Plenty of effort, very little elegance. I was short on time.",
+		"Ugly? Only where it showed.",
+	},
+	["cls.rogue.victory.w34.angle.011"] = {
+		"I lean in too early. There, that's the one to fix.",
+		"What did I learn? That I lean. Fine: I lean.",
+	},
+	["cls.rogue.victory.w34.angle.012"] = {
+		"Everything has a habit. I was slow to find that one's.",
+		"Finding its habit took ages. Using it took no time at all.",
+		"One habit. One was plenty.",
+	},
+	["cls.rogue.victory.w34.angle.013"] = {
+		"Poison is patience you prepare beforehand. I could use more of both.",
+		"Let poison do the waiting and I'll do the dodging. A fair split.",
+	},
+	["cls.rogue.victory.w34.angle.014"] = {
+		"It's easier to stay when I know I could vanish.",
+		"Vanishing does its best work as a thought at the back of the head.",
+	},
+	["cls.rogue.victory.w34.angle.015"] = {
+		"Years in, and at least the mistakes are new.",
+		"Years of practice, and I've found a fresh way to get it wrong.",
+	},
+	["cls.rogue.victory.w34.angle.016"] = {
+		"After years of this I can say with confidence: it depends.",
+		"Years at it. You'd think I'd have a system.",
+	},
+	["cls.rogue.victory.w34.angle.017"] = {
+		"scratches a tiny mark inside a strap, considers it, and makes it a question mark.",
+		"scratches a mark inside a strap, where others might keep a charm.",
+	},
+	["cls.rogue.victory.w34.angle.018"] = {
+		"Could I do that a second time? Let nobody ask me to.",
+		"I couldn't teach that to anyone. I'd be first in line for the lesson.",
+	},
+	["cls.rogue.victory.w34.angle.019"] = {
+		"I meant to spend a little and spent the lot. Markets and fights.",
+		"So much for thrift.",
+	},
+	["cls.rogue.victory.w34.angle.020"] = {
+		"No grand stroke anywhere in it. A heap of small ones.",
+		"Small things did it: where I stood, when I kept still, what I let it believe.",
+		"It was won in crumbs.",
+	},
+	["cls.rogue.victory.w34.angle.021"] = {
+		"Looking slow is a skill. Being slow is free.",
+		"I let it think I was slower than I am. For part of that I wasn't pretending.",
+	},
+	["cls.rogue.victory.w34.angle.022"] = {
+		"argues under {g:his|her} voice, taking both sides, and loses.",
+		"mutters an objection, then an answer, then a better objection.",
+	},
+	["cls.rogue.victory.w34.angle.023"] = {
+		"Breathe while you work. How hard can that be to remember?",
+		"I held my breath at the wrong time. Breathing: add it to the list.",
+	},
+	["cls.rogue.victory.w34.angle.024"] = {
+		"My heart wanted to go first. I let it shout and kept my own pace.",
+		"The heart ran ahead, as usual. Good thing I didn't follow.",
+	},
+	["cls.rogue.victory.w34.angle.025"] = {
+		"All that sweat, for a job I'd priced as dry.",
+		"I'm sweating like a cook, and the dish still came out burned.",
+	},
+	["cls.rogue.victory.w34.angle.026"] = {
+		"Like a stew. I kept lifting the lid.",
+		"I kept checking whether it was done. That's why it took so long.",
+		"Next time, the lid stays on.",
+	},
+	["cls.rogue.victory.w34.angle.027"] = {
+		"My timing was perfect. Once.",
+		"Right idea, wrong moment. Then the right moment, and no ideas.",
+	},
+	["cls.rogue.victory.w34.angle.028"] = {
+		"There was a good moment to leave. I noticed it, politely.",
+		"At one point leaving was the better deal, and I stayed. I should look into that.",
+		"Why didn't I go? Pride? Curiosity?",
+	},
+	["cls.rogue.victory.w34.angle.029"] = {
+		"starts to look pleased and is interrupted by a thought.",
+		"looks pleased, until some detail catches up with {g:him|her}.",
+	},
+	["cls.rogue.victory.w34.angle.030"] = {
+		"Leave it rough. Fights that look perfect afterward have been tidied.",
+		"Don't polish it. Remember the splinters too.",
+	},
+	["cls.rogue.victory.w34.angle.031"] = {
+		"I was generous with the openings. Mine, I mean.",
+		"I gave it one chance more than I should have. Bad bookkeeping.",
+	},
+	["cls.rogue.victory.w34.angle.032"] = {
+		"lifts an invisible hat to blind luck.",
+		"salutes blind luck, who does not appear to be listening.",
+	},
+	["cls.rogue.victory.w34.angle.033"] = {
+		"The secret? One good trick and a lot of walking.",
+		"It's mostly walking, this trade. People never believe me.",
+	},
+	["cls.rogue.victory.w34.angle.034"] = {
+		"One trick left unspent. Prudence, or did I forget it?",
+		"I kept something back. Good. Or a waste. I can't decide.",
+	},
+	["cls.rogue.victory.w34.angle.035"] = {
+		"adjusts a guard nobody is testing.",
+		"holds one hand at guard height, raises it an inch, and frowns at the inch.",
+	},
+	["cls.rogue.victory.w34.angle.036"] = {
+		"looks for a while at the spot where {g:he|she} ought to have been standing.",
+		"turns slowly on one heel, to see what stood open on that side the whole time.",
+	},
+	["cls.rogue.victory.w34.angle.037"] = {
+		"winds up an invisible thread, from the end of the fight back to its start, and picks at a knot.",
+		"picks at a knot in the air, somewhere near the middle.",
+	},
+	["cls.rogue.victory.w34.angle.038"] = {
+		"says: too soon. Then, after some thought: too late.",
+		"murmurs: now. Waits. Murmurs: no, now.",
+	},
+	["cls.rogue.victory.w34.angle.039"] = {
+		"gives one elbow a reproachful look.",
+		"frowns at one elbow as at a clerk who has mislaid something.",
+	},
+	["cls.rogue.victory.w34.angle.040"] = {
+		"looks at one foot, then the other, like a judge with two bad witnesses.",
+		"consults both feet about what happened. Their accounts differ.",
+	},
+	["cls.rogue.victory.w34.angle.041"] = {
+		"goes through it once with closed eyes, and winces in only one place.",
+		"shuts {g:his|her} eyes, replays something, and shifts one shoulder to suit.",
+	},
+	["cls.rogue.victory.w34.angle.042"] = {
+		"starts to explain it to nobody, with gestures, and gets stuck at the middle part.",
+		"explains it all with both hands, to nobody, up to the confusing part.",
+	},
+	["cls.rogue.victory.w34.craft.001"] = {
+		"Half a step. The whole fight was about half a step.",
+		"So much noise over half a step of distance, and who got to keep it.",
+		"All that, over half a step.",
+	},
+	["cls.rogue.victory.w34.craft.002"] = {
+		"The stupid idea worked. I'd like that kept quiet.",
+		"Three clever ideas, and the stupid one did the job.",
+		"Remarkable. The stupid one.",
+	},
+	["cls.rogue.victory.w34.craft.003"] = {
+		"I've just had a much better idea. Thank you, head. Very prompt.",
+		"The right move has arrived. Late, and very pleased with itself.",
+		"Where was that idea when I needed it?",
+	},
+	["cls.rogue.victory.w34.craft.004"] = {
+		"Ten fights like that one, I win seven. This was one of the seven.",
+		"Best not to repeat it. I'd lose three in ten.",
+		"Seven in ten. Don't show me the three.",
+	},
+	["cls.rogue.victory.w34.craft.005"] = {
+		"I was ready for two kinds of trouble. That was a third.",
+		"Excellent guesses, all of them. Wrong fight.",
+		"I'd prepared for anything but that.",
+	},
+	["cls.rogue.victory.w34.craft.006"] = {
+		"Keep the sidestep. Drop the flourish. Have a word with the left foot.",
+		"Sidestep, yes. Flourish, no. Left foot, see me later.",
+		"More sidestep. Less theater.",
+	},
+	["cls.rogue.victory.w34.craft.007"] = {
+		"My best move in there was doing nothing, at just the right moment.",
+		"The pause did more than I did.",
+		"I waited. That was the work.",
+	},
+	["cls.rogue.victory.w34.craft.008"] = {
+		"Hurry is expensive. I bought some anyway.",
+		"I rushed once, and it cost me as much as three patient moments.",
+	},
+	["cls.rogue.victory.w34.craft.009"] = {
+		"sets three buttons out on one palm and moves the smallest a little to the left.",
+		"slides a button across {g:his|her} palm, then back.",
+		"lays out the fight in buttons on one palm, studies it, and takes one button away.",
+	},
+	["cls.rogue.victory.w34.craft.010"] = {
+		"Some of that was luck. I'm not saying which part.",
+		"I owe luck for that one. A small sum, let's not exaggerate.",
+		"Luck wants its share? Let it ask.",
+	},
+	["cls.rogue.victory.w34.craft.011"] = {
+		"And if it had gone left? Honestly?",
+		"Suppose it had gone left. I had nothing at all for left.",
+		"Left. I never once thought of left.",
+	},
+	["cls.rogue.victory.w34.craft.012"] = {
+		"Slow start, muddled middle, decent end. I've heard worse songs.",
+		"The middle sagged. I'd cut the middle.",
+		"A good tune, badly begun.",
+	},
+	["cls.rogue.victory.w34.craft.013"] = {
+		"paces out a distance heel to toe, stops one boot short, and looks at the gap.",
+		"measures something in boot lengths and comes out one short.",
+		"counts boot lengths, and frowns.",
+	},
+	["cls.rogue.victory.w34.craft.014"] = {
+		"Four moves did the work. The rest was decoration.",
+		"Take out everything I didn't need, and that was a very small fight.",
+		"So many moves. Who were they all for?",
+	},
+	["cls.rogue.victory.w34.craft.015"] = {
+		"I stopped to admire my own move. In the middle. While it was still going on.",
+		"New rule: admire nothing until it's over.",
+		"Applause can wait for the end.",
+	},
+	["cls.rogue.victory.w34.craft.016"] = {
+		"That trick needs a rest. It's starting to show its age.",
+		"That move goes back in the drawer for a while.",
+		"Retire that trick. With honors.",
+	},
+	["cls.rogue.victory.w34.craft.017"] = {
+		"I had it down as slow. Who told me slow?",
+		"Slow, I'd thought. I'll want a better word for whatever that was.",
+		"Slow! And I said it twice.",
+	},
+	["cls.rogue.victory.w34.craft.018"] = {
+		"Anyone can sprint. Knowing when is the trade.",
+		"Speed was made for leaving. I keep spending it on staying.",
+		"Quick is easy. When is hard.",
+	},
+	["cls.rogue.victory.w34.craft.019"] = {
+		"snaps {g:his|her} fingers, as at an answer nobody is waiting for any longer.",
+		"snaps two fingers: found it. Too late.",
+	},
+	["cls.rogue.victory.w34.craft.020"] = {
+		"Small, then big: that was the idea. It came out big, then whatever was left.",
+		"I'd meant to save the best for last. I spent it on the middle.",
+		"Wrong order. Right pieces.",
+	},
+	["cls.rogue.victory.w34.craft.021"] = {
+		"Pricey, for what it was.",
+		"What did that cost? More than it was worth, less than it might have.",
+		"I've made worse bargains. Not many.",
+	},
+	["cls.rogue.victory.w34.craft.022"] = {
+		"Quote me that price beforehand and I'd have haggled.",
+		"Had I known the price, I'd have taken the long way round.",
+		"Nobody mentioned the price.",
+	},
+	["cls.rogue.victory.w34.craft.023"] = {
+		"Measure twice, carpenters say. I measured on the way.",
+		"I measured once and sanded a great deal. Carpenters would weep.",
+		"I cut first. I measured after.",
+	},
+	["cls.rogue.victory.w34.craft.024"] = {
+		"ducks under a blow that is no longer coming, a little lower this time.",
+		"practices one small sidestep, now that nothing depends on it.",
+		"dodges nothing at all, rather well.",
+	},
+	["cls.rogue.victory.w34.craft.025"] = {
+		"Close, out, close. Somewhere I lost the count and kept the rhythm.",
+		"In, out, in. Then I stopped counting, and it went better.",
+		"It had a beat, once I quit trying to hear it.",
+	},
+	["cls.rogue.victory.w34.craft.026"] = {
+		"There was a plan. I waved to it as I went past.",
+		"I changed the plan halfway. It hasn't forgiven me.",
+		"Part two? Let's not discuss part two.",
+	},
+	["cls.rogue.victory.w34.craft.027"] = {
+		"I watched the wrong thing for far too long.",
+		"My attention went to whatever moved most. The trouble was in what hardly moved.",
+		"Watched the loud part. Missed the quiet.",
+	},
+	["cls.rogue.victory.w34.craft.028"] = {
+		"I'm out of clever. Ask me for something simple.",
+		"That took all the cleverness I had in stock. Expect blunt answers for a while.",
+		"Clever's all gone. Blunt is left.",
+	},
+	["cls.rogue.victory.w34.craft.029"] = {
+		"mutters a number, thinks about it, and lowers it by two.",
+		"gives the fight a mark out of ten, under {g:his|her} voice, then argues it up by one.",
+		"awards a mark, then takes half back.",
+	},
+	["cls.rogue.victory.w34.craft.030"] = {
+		"I could have crossed a province with the steps I wasted.",
+		"Too many steps. My boots want an explanation.",
+	},
+	["cls.rogue.victory.w34.craft.031"] = {
+		"Habit did the hard part. I only signed for it.",
+		"At the worst moment, habit stepped in. I was elsewhere, being frightened.",
+	},
+	["cls.rogue.victory.w34.craft.032"] = {
+		"Good angle. I'd love to know how I got there.",
+		"I found the right spot by running out of wrong ones.",
+		"A bit there, a bit here. Here was good.",
+	},
+	["cls.rogue.victory.w34.craft.033"] = {
+		"Everything has an awkward side. The trick is to go and live there.",
+		"Find the awkward side, then be a nuisance.",
+		"Stand where you're least convenient.",
+	},
+	["cls.rogue.victory.w34.craft.034"] = {
+		"traces a wide path in the air with one finger, then the short one that would have done.",
+		"draws a circle in the air, a smaller one inside it, and taps the smaller.",
+	},
+	["cls.rogue.victory.w34.craft.035"] = {
+		"One good moment came by. I'd like to say I was waiting for it.",
+		"It all hung on one moment, and I very nearly spent it blinking.",
+		"And if I'd missed it?",
+	},
+	["cls.rogue.victory.w34.craft.036"] = {
+		"One thing to fix. All right, four. I'll start with one.",
+		"It's a short list of faults, in small handwriting.",
+	},
+	["cls.rogue.victory.w34.craft.037"] = {
+		"Half of that was bluff. I'd rather not know which half held.",
+		"Bluffing bought me a moment, and the moment paid for the rest.",
+		"I looked so sure. I nearly fell for it.",
+	},
+	["cls.rogue.victory.w34.craft.038"] = {
+		"Twice is a habit, and habits can be read.",
+		"I used the same trick twice. The second time I could feel it wearing thin.",
+		"Getting away with it is the worst thing that can happen to a trick.",
+	},
+	["cls.rogue.victory.w34.craft.039"] = {
+		"corrects the set of one foot, much too late for it to matter.",
+		"repeats a step, moves the foot out by a hand's width, and leaves it there a while.",
+	},
+	["cls.rogue.victory.w34.craft.040"] = {
+		"Burglars have a saying: the smooth job is only late with its bill.",
+		"When nothing goes wrong, burglars say, go back over it and find what did.",
+	},
+	["cls.rogue.victory.w34.craft.041"] = {
+		"I'd set aside half that time.",
+		"Who decided it should take that long? I wasn't asked.",
+	},
+	["cls.rogue.victory.w34.exit.001"] = {
+		"backs off along {g:his|her} own steps, setting each foot where it has already been.",
+		"retreats the way {g:he|she} came, heel first.",
+	},
+	["cls.rogue.victory.w34.exit.002"] = {
+		"Three ways to go from here: the obvious one, the awkward one and the stupid one. Nobody ever watches the stupid one.",
+		"The stupid way out, then. It's always free.",
+	},
+	["cls.rogue.victory.w34.exit.003"] = {
+		"Walk like someone sent out for bread. Not late, not early, slightly annoyed.",
+		"Pace of an errand. Face of an errand.",
+		"Bored people get waved through. Be bored, all the way out.",
+	},
+	["cls.rogue.victory.w34.exit.004"] = {
+		"Don't see me off. You look settled.",
+		"One of the two is leaving, and it's me.",
+		"You stay. I'll go.",
+	},
+	["cls.rogue.victory.w34.exit.005"] = {
+		"Any more questions about the racket? Last call.",
+		"Yes, that was me. No, there's nothing to see.",
+	},
+	["cls.rogue.victory.w34.exit.006"] = {
+		"The quickest way out is the first one they'd look at. I'd look there, and I'm lazy.",
+		"Not the short way. They all think of the short way.",
+	},
+	["cls.rogue.victory.w34.exit.007"] = {
+		"Sometimes the way to leave is to stay put and turn into scenery.",
+		"Run, and something chases. Sit down, and you're furniture.",
+		"Wait. Be a post. Nobody questions a post.",
+	},
+	["cls.rogue.victory.w34.exit.008"] = {
+		"Move on borrowed noise. A cough, a creak, a dropped pail will do.",
+		"Wait for a sound, then leave inside it.",
+	},
+	["cls.rogue.victory.w34.exit.009"] = {
+		"Thirty paces from here I'm a passer-by. At a hundred I've never heard of the place.",
+		"Just thirty steps. After that I'm anybody.",
+		"Distance is the cheapest disguise there is.",
+	},
+	["cls.rogue.victory.w34.exit.010"] = {
+		"Time to be elsewhere.",
+		"I suddenly have an appointment far away.",
+		"Lovely place. I'm leaving it.",
+	},
+	["cls.rogue.victory.w34.exit.011"] = {
+		"Leave too early and I meet them on the way in. Too late, and they meet me still here.",
+		"Now, or in a while. The middle is how people get caught.",
+		"Go now? Count to thirty. Then go.",
+	},
+	["cls.rogue.victory.w34.exit.012"] = {
+		"sets off one way, stops, and leaves by the other.",
+		"takes four confident steps, frowns, and takes four less confident ones back.",
+	},
+	["cls.rogue.victory.w34.exit.013"] = {
+		"The way out I'd picked is on the far side of all this. Naturally.",
+		"I had a perfect retreat planned. Something fell on it.",
+	},
+	["cls.rogue.victory.w34.exit.014"] = {
+		"The first step away is the careful one. After that, I've left.",
+		"One clean step, and this belongs to the place and not to me.",
+	},
+	["cls.rogue.victory.w34.exit.015"] = {
+		"Slowly. Nobody chases a stroll.",
+		"Don't run. Running needs explaining.",
+		"Gently. I'm only out for a walk.",
+	},
+	["cls.rogue.victory.w34.exit.016"] = {
+		"I could sprint. And then everyone for a mile would wonder what from.",
+		"Sprinting off now would be a confession with legs.",
+		"Fast feet, wait. Slow ones first.",
+	},
+	["cls.rogue.victory.w34.exit.017"] = {
+		"I could vanish. Walking is cheaper.",
+		"Vanishing is for when someone's looking. For the rest there's walking.",
+	},
+	["cls.rogue.victory.w34.exit.018"] = {
+		"Years of leaving places in a hurry. I know the world mostly by its back ways.",
+		"After all this time I could draw a map made only of ways out.",
+	},
+	["cls.rogue.victory.w34.exit.019"] = {
+		"Enough admiring. Off.",
+		"Feet. Both of you. Move.",
+		"Standing here won't make it prettier.",
+	},
+	["cls.rogue.victory.w34.exit.020"] = {
+		"Smugglers say the last hundred steps are the cargo. They lose a lot of it there.",
+		"Nobody sings about the walk afterward. It's where most plans die.",
+		"The fight was half of it. This is the half I'm bad at.",
+	},
+	["cls.rogue.victory.w34.exit.021"] = {
+		"Never go back to check. Half the people ever caught went back for a glove.",
+		"Did I drop something? I always think I dropped something. Keep walking.",
+		"No going back for it. Whatever it is.",
+	},
+	["cls.rogue.victory.w34.exit.022"] = {
+		"Give it a moment. If that carried, I'll soon know.",
+		"Let it go quiet first. Then I'll move.",
+		"Wait. Just wait.",
+	},
+	["cls.rogue.victory.w34.exit.023"] = {
+		"goes the first few paces on the outer edges of {g:his|her} feet, then lets them fall as they like.",
+		"walks off at the pace of someone with nowhere to be.",
+		"drifts sideways, a little at every step, until the spot is simply elsewhere.",
+	},
+	["cls.rogue.victory.w34.exit.024"] = {
+		"strolls away so innocently that it would alarm any guard alive.",
+		"adopts a casual walk. It has too many knees in it.",
+	},
+	["cls.rogue.victory.w34.exit.025"] = {
+		"I'd better remember this place, if only to walk around it next time.",
+		"That's one more spot on the map I'll pass with my chin down.",
+	},
+	["cls.rogue.victory.w34.exit.026"] = {
+		"This way. No. That way.",
+		"Left or right? Left looks like trouble. Right looks like questions.",
+		"Any direction will do. Not that one.",
+	},
+	["cls.rogue.victory.w34.exit.027"] = {
+		"Thanks for having me. Sorry about that corner.",
+		"I'd stay and help clear up, but I won't.",
+	},
+	["cls.rogue.victory.w34.exit.028"] = {
+		"Eyes up, hands low, walk.",
+		"Straight out, at an even pace. Anyone in the way gets a good day.",
+		"Out the front. Nobody expects the front.",
+	},
+	["cls.rogue.victory.w34.exit.029"] = {
+		"A row like that, and any sane person would be gone by now. Excellent point.",
+		"Why am I still here? Good question. Bye.",
+		"Leaving. Left. Nearly.",
+	},
+	["cls.rogue.victory.w34.exit.030"] = {
+		"stops at the edge of it all for one last look, like someone who may have left a stove lit.",
+		"turns back for one look. Then one more.",
+	},
+	["cls.rogue.victory.w34.exit.031"] = {
+		"walks backward for a while, watching nothing follow.",
+		"leaves at a walk, and every few paces the walk is a little quicker.",
+		"goes a short way, stops dead, and lets any follower make the mistake of one step more.",
+	},
+	["cls.rogue.victory.w34.exit.032"] = {
+		"gives the fallen foe a wide berth, placing each foot like a guest on a scrubbed floor.",
+		"goes around, not over.",
+		"passes the fallen foe on tiptoe, for no practical reason.",
+	},
+	["cls.rogue.victory.w34.exit.033"] = {
+		"points one way, then the other, and at last follows {g:his|her} own thumb.",
+		"licks a finger, holds it up, and sets off regardless of the result.",
+	},
+	["cls.rogue.victory.w34.fallen.001"] = {
+		"I wonder what it had meant to do next. Something small, probably. Most plans are.",
+		"It had a next thing in mind. So had I.",
+		"What were you going to do next?",
+	},
+	["cls.rogue.victory.w34.fallen.002"] = {
+		"If it had a name, I didn't catch it. Odd, to know how a thing fights and not what it's called.",
+		"Whatever it was called, it can keep that.",
+		"No name to go with it, only a way of moving.",
+	},
+	["cls.rogue.victory.w34.fallen.003"] = {
+		"It made the same mistake twice. The first time, I was only taking notes.",
+		"Same mistake, twice. I'd been waiting for the second.",
+	},
+	["cls.rogue.victory.w34.fallen.004"] = {
+		"I'm looking for a reason to have disliked it. It would help. So far I've found nothing.",
+		"Simpler, if I'd hated it. I never got around to it.",
+		"Hating it would have been so convenient.",
+	},
+	["cls.rogue.victory.w34.fallen.005"] = {
+		"I have a magnificent remark ready, and the one it was meant for is past offending.",
+		"The perfect insult, and it comes to me now.",
+		"Say something clever? No. Leave it.",
+	},
+	["cls.rogue.victory.w34.fallen.006"] = {
+		"Perfect strangers, and for a while nothing in the world mattered more to me than its next move.",
+		"I paid it closer attention than I pay to people I like.",
+		"Few friends ever get that much of me.",
+	},
+	["cls.rogue.victory.w34.fallen.007"] = {
+		"Two of the same wish, and only one granted. That's the whole of what happened.",
+		"It wanted what I wanted. Awkward.",
+		"Both sides wanted to win. Somebody had to be disappointed.",
+	},
+	["cls.rogue.victory.w34.fallen.008"] = {
+		"If it could complain about me now, I'd have to agree with most of it.",
+		"Let it think the worst of me. Half will be true.",
+		"I can all but hear the complaints. Fair ones, too.",
+	},
+	["cls.rogue.victory.w34.fallen.009"] = {
+		"Somebody, or something, was a long while making that. Undoing it took me about as long as lacing a boot.",
+		"Slow to make, quick to end. Like nearly everything.",
+	},
+	["cls.rogue.victory.w34.fallen.010"] = {
+		"Brave, or only unable to stop? From where I stood, the two looked alike.",
+		"Was that courage? It might have been habit.",
+		"Say it was brave. It costs me nothing now.",
+	},
+	["cls.rogue.victory.w34.fallen.011"] = {
+		"I catch myself about to apologize. To whom, exactly? And for winning?",
+		"Sorry is on the tip of my tongue. It can stay there.",
+		"Don't apologize. It would only confuse things.",
+	},
+	["cls.rogue.victory.w34.fallen.012"] = {
+		"It deserved a grander enemy. A champion, a siege, a verse or two. It got me.",
+		"Of all the ends to meet: me. Poor thing.",
+		"Sorry I wasn't a dragon.",
+	},
+	["cls.rogue.victory.w34.fallen.013"] = {
+		"What I know of it: quick to commit, slow to recover, finished.",
+		"I'd just learned how it moves. Wasted study.",
+	},
+	["cls.rogue.victory.w34.fallen.014"] = {
+		"I'm trying to stay angry at it. It's like sulking at a chair.",
+		"My temper came looking for a quarrel and found the place shut.",
+		"Who am I angry at, now? Awkward.",
+	},
+	["cls.rogue.victory.w34.fallen.015"] = {
+		"A moment ago it was the most dangerous thing I knew. Now it's an anecdote.",
+		"From peril to footnote, quick as that.",
+		"How fast dread goes stale.",
+	},
+	["cls.rogue.victory.w34.fallen.016"] = {
+		"Something will notice it's missing. A rival, most likely. Rivals notice first.",
+		"Who'll miss it? Whatever used to run from it, perhaps, out of habit.",
+		"Someone will be relieved. Someone always is.",
+	},
+	["cls.rogue.victory.w34.fallen.017"] = {
+		"Was it guarding something, or just in a foul mood? I'll never know, and it nags like a pebble in a boot.",
+		"I'd have liked to know what the trouble was.",
+		"What was that about? Ask the loser. Ah.",
+	},
+	["cls.rogue.victory.w34.fallen.018"] = {
+		"I'm not gloating. I'm standing near it in a pleased sort of way.",
+		"A victory parade, then. A very small one, inside the head.",
+		"Gloating is ugly. I'll be quick about it.",
+	},
+	["cls.rogue.victory.w34.fallen.019"] = {
+		"All that strength, and nothing better to spend it on than me.",
+		"So much force behind so poor an idea.",
+		"Strong, yes. And then what?",
+	},
+	["cls.rogue.victory.w34.fallen.020"] = {
+		"In its place I'd have quit much sooner. I'm not sure that flatters me.",
+		"I'd have slipped off long before that. To each their own bad habits.",
+		"In its place? Gone, ages ago.",
+	},
+	["cls.rogue.victory.w34.fallen.021"] = {
+		"Somewhere in the middle of that I almost liked it. Best not to look at the thought too closely.",
+		"I could have liked it, from farther off.",
+		"Fond of it? Don't start.",
+	},
+	["cls.rogue.victory.w34.fallen.022"] = {
+		"An epitaph, should anyone want one: it misjudged the mood.",
+		"For the stone: went forward, mostly.",
+		"For the stone: it had its reasons and kept them.",
+	},
+	["cls.rogue.victory.w34.fallen.023"] = {
+		"Was it worse than I am? I'd want that put to someone neutral.",
+		"Which side was right? I only checked which one I was on.",
+		"Did it have it coming? Who's asking?",
+	},
+	["cls.rogue.victory.w34.fallen.024"] = {
+		"Too proud to leave, at a guess. I know the complaint; I have a touch of it myself.",
+		"Pride did that, I'd guess. It's catching.",
+	},
+	["cls.rogue.victory.w34.fallen.025"] = {
+		"If it's lucky, that was the last dying it will ever have to do. Nobody asked me about my second turn.",
+		"Stay dead, if they let you. It's underrated.",
+	},
+	["cls.rogue.victory.w34.fallen.026"] = {
+		"Cause of failure: me. I'd want that on the diagram, with an arrow.",
+		"Cause of failure: underestimated the small one.",
+		"Design flaw: no defense against gnomes.",
+	},
+	["cls.rogue.victory.w34.fallen.027"] = {
+		"Hundreds of foes, and the ones I remember are the irritating ones. That one's memorable.",
+		"After so many years, only the nuisances stay with me. Welcome.",
+	},
+	["cls.rogue.victory.w34.fallen.028"] = {
+		"You had a bad plan and you stuck to it. I respect the second half.",
+		"A terrible idea, beautifully carried through.",
+		"What was the plan, exactly?",
+	},
+	["cls.rogue.victory.w34.fallen.029"] = {
+		"I'd tell you it was quick, but you were there.",
+		"Quick? No. But you'd know that.",
+	},
+	["cls.rogue.victory.w34.fallen.030"] = {
+		"I promised myself I wouldn't gloat. Ha! So much for promises.",
+		"Ha! Sorry. That slipped out.",
+		"One laugh, a small one. Ha.",
+	},
+	["cls.rogue.victory.w34.fallen.031"] = {
+		"Did you enjoy any of that, at least?",
+		"For a moment there it could have been yours. Keep that moment.",
+	},
+	["cls.rogue.victory.w34.fallen.032"] = {
+		"Such a hurry. To get where?",
+		"All that rushing, and this is where it was going.",
+		"What was the rush?",
+	},
+	["cls.rogue.victory.w34.fallen.033"] = {
+		"I did consider losing, out of politeness. Very briefly.",
+		"I'd have let you win, but my manners have limits.",
+	},
+	["cls.rogue.victory.w34.fallen.034"] = {
+		"Here ends whatever that was.",
+		"Here ends a remarkably bad temper.",
+		"Epitaph: tried it.",
+	},
+	["cls.rogue.victory.w34.fallen.035"] = {
+		"The force was yours. The fury was yours. The ending was mine.",
+		"You can have most of that fight. I'm keeping the end.",
+	},
+	["cls.rogue.victory.w34.fallen.036"] = {
+		"I've had worse trouble from a bootlace. That's a lie, but you can't prove it.",
+		"No trouble at all. I'm lying, out of spite.",
+	},
+	["cls.rogue.victory.w34.fallen.037"] = {
+		"You had courage. I wanted that said aloud, once.",
+		"Bravely done. The rest was foolish, but bravely done.",
+		"Brave. I'd tell anyone.",
+	},
+	["cls.rogue.victory.w34.fallen.038"] = {
+		"You've ruined a perfectly good mood. Lie there and think about it.",
+		"Down. And don't expect forgiveness.",
+		"I had a good mood, before you.",
+	},
+	["cls.rogue.victory.w34.fallen.039"] = {
+		"You lasted to the end. Among orcs, that's a eulogy already.",
+		"From an orc, in full: you were hard work.",
+		"An orc remembers the stubborn ones. You'll do.",
+	},
+	["cls.rogue.victory.w34.fallen.040"] = {
+		"sits on {g:his|her} heels beside the fallen foe, the way one sits beside a sickbed.",
+		"gets down low beside the loser, and stays there a little.",
+	},
+	["cls.rogue.victory.w34.fallen.041"] = {
+		"reaches down as if to wake the fallen foe, and stops a finger's width short.",
+		"holds a palm above the fallen foe, touching nothing.",
+	},
+	["cls.rogue.victory.w34.fallen.042"] = {
+		"gives the loser a round of applause, three claps long and barely audible.",
+		"claps twice, softly, for the other side.",
+	},
+	["cls.rogue.victory.w34.fallen.043"] = {
+		"mutters a eulogy, short and unflattering.",
+		"delivers a eulogy one word long, and it is not a kind word.",
+		"sums up the loser with a click of the tongue.",
+	},
+	["cls.rogue.victory.w34.fallen.044"] = {
+		"makes a rude face at the fallen foe, then hastily takes it back.",
+		"sticks out {g:his|her} tongue at the loser, very fast.",
+	},
+	["cls.rogue.victory.w34.fallen.045"] = {
+		"waits beside the fallen foe until the waiting begins to look like company.",
+		"keeps the loser company a while, without a word.",
+	},
+	["cls.rogue.victory.w34.fallen.046"] = {
+		"keeps an arm's length from the fallen foe. Then two.",
+		"studies the fallen foe sidelong, from well outside its reach.",
+		"keeps a polite distance from the loser.",
+	},
+	["cls.rogue.victory.w34.fallen.047"] = {
+		"tries on a solemn expression for the fallen foe. The fit is poor.",
+		"attempts solemnity. It nearly holds.",
+	},
+	["cls.rogue.victory.w34.fallen.048"] = {
+		"wags a finger at the fallen foe: the right lesson, a little late.",
+		"scolds the loser with one raised finger.",
+	},
+	["cls.rogue.victory.w34.fallen.049"] = {
+		"spits, but well to one side, and without much conviction.",
+		"turns aside to spit, which may be a form of courtesy.",
+	},
+	["cls.rogue.victory.w34.fallen.050"] = {
+		"repeats the foe's last move in the air, slowly, trying to see what it was for.",
+		"copies the foe's last move with one hand, frowning.",
+	},
+	["cls.rogue.victory.w34.kit.001"] = {
+		"peels off one glove and turns the hand over, palm, back, palm, like a fish at market.",
+		"inspects the contents of one glove.",
+	},
+	["cls.rogue.victory.w34.kit.002"] = {
+		"finds the hood twisted round under one ear and turns it back to the front.",
+		"finds the hood bunched under the chin.",
+		"sets a crooked hood straight by feel.",
+	},
+	["cls.rogue.victory.w34.kit.003"] = {
+		"Everything I own is held up by string, and the string is doing splendidly.",
+		"String. Never travel without string.",
+		"Good string. Loyal string.",
+	},
+	["cls.rogue.victory.w34.kit.004"] = {
+		"closes a pouch that has been hanging open like a surprised mouth.",
+		"pinches a gaping pouch shut.",
+	},
+	["cls.rogue.victory.w34.kit.005"] = {
+		"What was that snap in the middle of it? Not a bone. A strap, then. Which strap?",
+		"Something snapped. Please be leather.",
+	},
+	["cls.rogue.victory.w34.kit.006"] = {
+		"Hold on. My boot's trying to leave without me.",
+		"One moment. Boot trouble.",
+		"This boot fought for the other side.",
+	},
+	["cls.rogue.victory.w34.kit.007"] = {
+		"pulls down a sleeve that rode up to the elbow, then the cuff, then the other sleeve for company.",
+		"turns a rumpled cuff down to the wrist.",
+	},
+	["cls.rogue.victory.w34.kit.008"] = {
+		"shifts a belt that has wandered half a turn around the hips.",
+		"walks the belt buckle back from the hip to the front.",
+		"calls a wandering belt back to its post.",
+	},
+	["cls.rogue.victory.w34.kit.009"] = {
+		"Has anyone seen a glove? Looks like this one, but the other way round.",
+		"One glove. I arrived with two.",
+		"Glove! Here, glove! No, it never answers.",
+	},
+	["cls.rogue.victory.w34.kit.010"] = {
+		"tucks a stray lace down inside the boot with one fingertip, quick as hiding a note.",
+		"tucks in a loose lace, knot and all.",
+		"pokes a dangling lace down where it can trip no one.",
+	},
+	["cls.rogue.victory.w34.kit.011"] = {
+		"goes down on one knee to gather what fell: a cork, a bit of chalk, a button that matches nothing.",
+		"picks up a button, compares it with {g:his|her} own, and keeps it anyway.",
+		"collects three small fallen things and puts away four.",
+	},
+	["cls.rogue.victory.w34.kit.012"] = {
+		"plucks a splinter of who knows what from {g:his|her} shoulder, considers it, and flicks it away.",
+		"finds a scrap of the fight stuck to one sleeve and removes it at arm's length.",
+		"picks a bit of the fight off one sleeve.",
+	},
+	["cls.rogue.victory.w34.kit.013"] = {
+		"puts the weapon away, misses by an inch, and puts it away properly.",
+		"gets the weapon stowed at the second try and stands a little straighter for it.",
+		"misses the loop on {g:his|her} belt. Finds it.",
+	},
+	["cls.rogue.victory.w34.kit.014"] = {
+		"uncorks a waterskin, rinses one hand, and corks it without drinking.",
+		"lets a little water run over {g:his|her} knuckles, and no more than that.",
+		"spends two drops of water on one dirty thumb.",
+	},
+	["cls.rogue.victory.w34.kit.015"] = {
+		"I tied down everything on me except the one thing I needed.",
+		"Everything tied tight, bar the one that mattered.",
+	},
+	["cls.rogue.victory.w34.kit.016"] = {
+		"That's the spare button gone. I was already using the spare.",
+		"A button down. I liked that button.",
+		"Lost a button, won the fight. The button stings more.",
+	},
+	["cls.rogue.victory.w34.kit.017"] = {
+		"reaches under one arm for a slipped strap, going by touch and a good deal of squinting.",
+		"fishes under one arm for a lost strap and lands it.",
+	},
+	["cls.rogue.victory.w34.kit.018"] = {
+		"This pouch was shut. I shut it. Pouch, explain yourself.",
+		"I shut that pouch. It says otherwise.",
+	},
+	["cls.rogue.victory.w34.kit.019"] = {
+		"reties a pouch cord one-handed, and badly, since the other hand will not leave the weapon.",
+		"knots a cord with one hand and dares it to slip.",
+		"pulls a knot tight with thumb and teeth.",
+	},
+	["cls.rogue.victory.w34.kit.020"] = {
+		"tugs off one boot, tips out a pebble, and gives the pebble a hard stare.",
+		"empties a boot of one very small, very persistent stone.",
+		"hops on one foot, hunting a pebble in the other boot.",
+	},
+	["cls.rogue.victory.w34.kit.021"] = {
+		"I reached for the wrong pouch in there. Put the important one where my hand goes looking.",
+		"The hand went left, the pouch was right. One of them has to move.",
+		"Wrong pouch. Twice. Swap them.",
+	},
+	["cls.rogue.victory.w34.kit.022"] = {
+		"puts a whole finger through a new hole in {g:his|her} sleeve and waggles it.",
+		"follows a rip in the cloth with one fingernail, down to where it ends.",
+		"tries a new hole in the sleeve for size.",
+	},
+	["cls.rogue.victory.w34.kit.023"] = {
+		"moves a small packet from the left side to the right, pats it there, and moves it back.",
+		"swaps two pouches around, then swaps them back.",
+		"rearranges {g:his|her} belt and ends where {g:he|she} began.",
+	},
+	["cls.rogue.victory.w34.kit.024"] = {
+		"winds a loose end of cord back around the grip and leans on it with a thumb until it stays.",
+		"gives the cord on the grip three tight new turns.",
+		"presses a peeling bit of leather back onto the grip.",
+	},
+	["cls.rogue.victory.w34.kit.025"] = {
+		"laces gloved fingers together and pushes until the leather sits right.",
+		"tugs {g:his|her} gloves up by the cuffs: left, right, left.",
+		"works a glove down between the fingers, crease by crease.",
+	},
+	["cls.rogue.victory.w34.kit.026"] = {
+		"Good boots, these. They went where I should have gone, a little before me.",
+		"Sensible boots. They moved first.",
+		"Buy good boots. Skimp on the hat.",
+	},
+	["cls.rogue.victory.w34.kit.027"] = {
+		"gives every pouch a small shake beside one ear, and finds the one that clinks.",
+		"stuffs a rag into the pouch that would not keep quiet.",
+		"shakes a pouch, listens, and gives it a stern look.",
+	},
+	["cls.rogue.victory.w34.kit.028"] = {
+		"tucks {g:his|her} shirt back in with the flat of the hand, all the way round.",
+		"stuffs a shirttail into {g:his|her} belt in four quick jabs.",
+	},
+	["cls.rogue.victory.w34.kit.029"] = {
+		"These gloves are more darning than glove by now, and I'd still sooner lose the boots.",
+		"More darning than glove, the pair of them. They stay.",
+	},
+	["cls.rogue.victory.w34.kit.030"] = {
+		"unrolls a strip of cloth, touches each little tool tucked inside, and rolls it up tight.",
+		"opens a cloth roll, finds every loop full, and ties it shut.",
+		"goes along a row of small tools with one fingertip.",
+	},
+	["cls.rogue.victory.w34.kit.031"] = {
+		"wipes the grip with a rag, the rag on {g:his|her} trousers, and the trousers with the rag.",
+		"wipes down the grip, then looks for something to wipe the rag on.",
+		"finds the last clean corner of a rag and uses it up.",
+	},
+	["cls.rogue.victory.w34.kit.032"] = {
+		"Needle, thread, patience. I have two of the three.",
+		"Bent needle. That explains the mending.",
+		"That rip wants a needle. So does the one beside it.",
+	},
+	["cls.rogue.victory.w34.kit.033"] = {
+		"draws {g:his|her} hood up, finds one ear left out, and starts over.",
+		"moves the hood forward, back, then forward by a finger's width.",
+	},
+	["cls.rogue.victory.w34.kit.034"] = {
+		"Laces, belt, gloves, the good pouch, the bad pouch. And the thing in the lining. All present.",
+		"Everything's here, the lint included.",
+	},
+	["cls.rogue.victory.w34.kit.035"] = {
+		"finds a heel of bread squashed in a pouch and tries to plump it up.",
+		"unwraps a flattened crust, reshapes it, and wraps it up with dignity.",
+		"holds up a slice of bread gone flat as a shingle.",
+	},
+	["cls.rogue.victory.w34.kit.036"] = {
+		"shrugs {g:his|her} pack higher, hears the contents slide, and shrugs it the other way.",
+		"nudges {g:his|her} pack about until whatever is in it stops sliding.",
+		"levels a lopsided pack with one shove of the hip.",
+	},
+	["cls.rogue.victory.w34.kit.037"] = {
+		"Something's dripping. The flask. Oh good, only the flask.",
+		"That wet patch is my flask. I checked.",
+		"Dripping? It's the flask. I hope it's the flask.",
+	},
+	["cls.rogue.victory.w34.kit.038"] = {
+		"The boots are pinching. Never during, always after, once they have my attention.",
+		"My boots save their complaints for an audience.",
+	},
+	["cls.rogue.victory.w34.kit.039"] = {
+		"If anything's rolling, it's mine. Round, brass, sentimental.",
+		"Something of mine just rolled off. Mind your feet.",
+		"Nobody move. I've dropped something.",
+	},
+	["cls.rogue.victory.w34.kit.040"] = {
+		"Buckle by buckle. Don't rush me, this is the part I'm good at.",
+		"Buckles first. The world can wait.",
+	},
+	["cls.rogue.victory.w34.kit.041"] = {
+		"Cutpurses say a lace undone in a fight must be tied with the wrong hand. I do it badly, to be safe.",
+		"Wrong-handed knot, for luck. Cutpurses swear by it.",
+	},
+	["cls.rogue.victory.w34.parting.001"] = {
+		"In a week I'll have forgotten it. That may be the rudest thing I do to it.",
+		"How long will I remember? Less than I should.",
+		"Remember this one. Try, at least.",
+	},
+	["cls.rogue.victory.w34.parting.002"] = {
+		"If I owed it anything, that's paid. If it owed me, I'll let it go.",
+		"Even. I won't quibble over the change.",
+		"A debt closed. Whose, I couldn't say.",
+	},
+	["cls.rogue.victory.w34.parting.003"] = {
+		"Smugglers say you should pay a beaten enemy one compliment, or it follows you home. Fine: lovely stubbornness.",
+		"One compliment for the loser, as smugglers do: nice nerve.",
+	},
+	["cls.rogue.victory.w34.parting.004"] = {
+		"Part of me is still keeping track of it. That part will have to be told.",
+		"One corner of my mind is still on watch. Relieve it, someone.",
+		"I can stop guessing its next move. Any moment now.",
+	},
+	["cls.rogue.victory.w34.parting.005"] = {
+		"One quarrel fewer in the world. The world won't notice; it makes them by the cartload.",
+		"The world is short one quarrel. It has spares.",
+	},
+	["cls.rogue.victory.w34.parting.006"] = {
+		"What does one say? Farewell sounds false, and good riddance sounds like me.",
+		"Farewell is too grand, good riddance too honest.",
+		"Goodbye, then. Plain goodbye.",
+	},
+	["cls.rogue.victory.w34.parting.007"] = {
+		"I'll think about it for ten steps. After that I have other things to think about.",
+		"Ten steps of thinking about it. That's generous.",
+		"Change the subject. Go on, any subject.",
+	},
+	["cls.rogue.victory.w34.parting.008"] = {
+		"If there's a place for things like that, I hope it's roomy, and nowhere near me.",
+		"Wherever such things go, let there be space.",
+		"May it land somewhere dull and quiet.",
+	},
+	["cls.rogue.victory.w34.parting.009"] = {
+		"Elune's light falls on the beaten as well. The least I can do is step out of its way.",
+		"Elune minds the losers too. I leave her to it.",
+	},
+	["cls.rogue.victory.w34.parting.010"] = {
+		"Any human village would toll the bell once, even for a stranger. I offer a polite cough.",
+		"No bell for that one. I leave a silence where the stroke would go.",
+	},
+	["cls.rogue.victory.w34.parting.011"] = {
+		"A speech? No. That would be piling on.",
+		"You've been through enough. I'll skip the speech.",
+		"Speech canceled.",
+	},
+	["cls.rogue.victory.w34.parting.012"] = {
+		"If you're pretending, you're very good at it. Carry on.",
+		"Is this an act? Then play it to the end.",
+		"Convincing. Stay that way.",
+	},
+	["cls.rogue.victory.w34.parting.013"] = {
+		"Whatever that argument was, have the last word. I'll wait.",
+		"The last word's yours. Go ahead. No?",
+	},
+	["cls.rogue.victory.w34.parting.014"] = {
+		"I'm not sorry, and I'm not glad. Do what you like with that.",
+		"Neither sorry nor glad. You deserve the truth.",
+	},
+	["cls.rogue.victory.w34.parting.015"] = {
+		"Hush. The hard part's over.",
+		"It's finished. You can stop trying.",
+		"Let go now. That's all of it.",
+	},
+	["cls.rogue.victory.w34.parting.016"] = {
+		"You and I are square. Don't send anyone to argue about it.",
+		"Square. Send no cousins.",
+	},
+	["cls.rogue.victory.w34.parting.017"] = {
+		"Safe travels, wherever your sort of trouble goes.",
+		"Good journey. Straight on, I imagine.",
+		"Go gently, over there.",
+	},
+	["cls.rogue.victory.w34.parting.018"] = {
+		"I'd offer to shake on it, but the moment seems to have passed.",
+		"Too late to make friends, I suppose.",
+	},
+	["cls.rogue.victory.w34.parting.019"] = {
+		"If you run into anyone I've annoyed, put in a good word for me.",
+		"Should they ask about me over there, be vague.",
+	},
+	["cls.rogue.victory.w34.parting.020"] = {
+		"What you were, you were entirely. Few manage it.",
+		"You did nothing by halves. Farewell.",
+	},
+	["cls.rogue.victory.w34.parting.021"] = {
+		"I still have a way to go. You, I'm afraid, have arrived.",
+		"Your road is done. Mine, alas, is not.",
+		"Lucky you. No more walking.",
+	},
+	["cls.rogue.victory.w34.parting.022"] = {
+		"A pint to you, if I remember. And I do remember pints.",
+		"First ale's for you. I'll drink it on your behalf.",
+	},
+	["cls.rogue.victory.w34.parting.023"] = {
+		"No hard feelings, mon. If the loa ask, I'll say you were stubborn.",
+		"Tell the loa I said you were trouble.",
+	},
+	["cls.rogue.victory.w34.parting.024"] = {
+		"composes a farewell, trims it, trims it further, and is left with a grunt.",
+		"fits an entire farewell into one grunt.",
+		"grunts a goodbye.",
+	},
+	["cls.rogue.victory.w34.parting.025"] = {
+		"leaves, comes back for one more look, and leaves properly this time.",
+		"goes a few steps, stops, and returns to the fallen foe for something {g:he|she} never picks up.",
+	},
+	["cls.rogue.victory.w34.parting.026"] = {
+		"leans toward the fallen foe by the smallest amount that still counts as respect.",
+		"bends politely to the loser. About an inch.",
+	},
+	["cls.rogue.victory.w34.parting.027"] = {
+		"draws a small door in the air above the fallen foe, and shuts it.",
+		"mimes closing a door, gently, so as not to wake anything.",
+	},
+	["cls.rogue.victory.w34.parting.028"] = {
+		"murmurs something to the fallen foe that might be thanks, or might be a bill.",
+		"says thank you, very low, to one who can no longer hear it.",
+	},
+	["cls.rogue.victory.w34.parting.029"] = {
+		"looks away first, and seems surprised that this is allowed.",
+		"is the first to look away.",
+	},
+	["cls.rogue.victory.w34.parting.030"] = {
+		"touches {g:his|her} brow toward the fallen foe: a salute, or possibly an itch.",
+		"salutes the loser, or scratches {g:his|her} brow.",
+	},
+	["cls.rogue.victory.w34.parting.031"] = {
+		"walks the first few steps backward, and only then trusts the fallen foe with a turned back.",
+		"backs off, stops, and only then turns around.",
+	},
+	["cls.rogue.victory.w34.parting.032"] = {
+		"goes the long way around the fallen foe, as around wet paint.",
+		"makes room for the loser, as one does for somebody asleep on a bench.",
+	},
+	["cls.rogue.victory.w34.tale.001"] = {
+		"A moment's work, I'll say. It was rather more than a moment.",
+		"'One blow', I'll tell them. One, and then some others.",
+		"Over in a wink. A long wink.",
+	},
+	["cls.rogue.victory.w34.tale.002"] = {
+		"holds both palms apart to show how big it was, considers, and moves them a little farther.",
+		"shapes the size of the thing in the air, generously.",
+	},
+	["cls.rogue.victory.w34.tale.003"] = {
+		"Everyone knows the names of the rogues who got caught. The good ones are a gap in the conversation.",
+		"Famous rogues are mostly the ones who got caught.",
+		"Nobody sings of the careful ones.",
+	},
+	["cls.rogue.victory.w34.tale.004"] = {
+		"Somebody will claim this one. Let them. They can have the enemies, too.",
+		"Want the credit? Take it. It comes with grudges.",
+		"The credit's free to a good home.",
+	},
+	["cls.rogue.victory.w34.tale.005"] = {
+		"Just once I'd like the credit without the questions that come after it.",
+		"I want it known. Only not by whom, or where, or how.",
+		"Praise me, by all means. Anonymously.",
+	},
+	["cls.rogue.victory.w34.tale.006"] = {
+		"Me? I mostly stood about and got lucky.",
+		"Oh, I hardly did a thing. It did most of the falling.",
+		"Luck. Pure luck. Write that down.",
+	},
+	["cls.rogue.victory.w34.tale.007"] = {
+		"Let them think I'm lucky. Nobody makes careful plans against a lucky fool.",
+		"Modesty costs me a little pride and saves me a lot of rivals.",
+		"Underrated again. How restful.",
+	},
+	["cls.rogue.victory.w34.tale.008"] = {
+		"bends modestly at the waist and turns it, halfway down, into looking for something dropped.",
+		"accepts a compliment nobody has paid, with a small wave of refusal.",
+	},
+	["cls.rogue.victory.w34.tale.009"] = {
+		"By the time this reaches a tavern there'll be six of them, and one will spit fire.",
+		"Give it three tellings. It'll have wings.",
+		"Huge, they'll say. With horns.",
+	},
+	["cls.rogue.victory.w34.tale.010"] = {
+		"I wasn't frightened. I was briefly very attentive.",
+		"That wasn't a yelp. It was tactics, said loudly.",
+		"I did not panic. I hurried in several directions.",
+	},
+	["cls.rogue.victory.w34.tale.011"] = {
+		"I had it in hand from the very start. Nearly the start. From somewhere in the middle.",
+		"It was all planned. Two more tellings and I'll believe it.",
+		"Of course I meant to do that.",
+	},
+	["cls.rogue.victory.w34.tale.012"] = {
+		"I should have said something clever at the end. In the telling, I will have.",
+		"Nothing clever. I'll add it later.",
+		"Insert something witty here.",
+	},
+	["cls.rogue.victory.w34.tale.013"] = {
+		"Its side of this would have been worth hearing. The one who falls always knows a different fight.",
+		"I got to keep the telling. It seems a lot to win.",
+	},
+	["cls.rogue.victory.w34.tale.014"] = {
+		"I said 'sorry' somewhere in the middle of that. It won't be in the telling.",
+		"Leave out the 'sorry'. I did say it, though.",
+	},
+	["cls.rogue.victory.w34.tale.015"] = {
+		"hums two bars of something heroic and cuts it off before the chorus.",
+		"starts up a marching tune, hears it, and turns it into a cough.",
+	},
+	["cls.rogue.victory.w34.tale.016"] = {
+		"No ballad, please. Nothing rhymes with how I did that.",
+		"If there's a song in this, change the hero.",
+		"Spare me the lute.",
+	},
+	["cls.rogue.victory.w34.tale.017"] = {
+		"Call a person a hero once, and forever after they're asked to do it for free.",
+		"Heroes get thanked. Rogues get paid. I know my place.",
+		"Hero? How much less does that pay?",
+	},
+	["cls.rogue.victory.w34.tale.018"] = {
+		"A bit of dread going ahead of me would spare everyone some work.",
+		"A rumor is a cheap guard dog: you feed it once and it barks for a year.",
+		"Let the gossip do my next fight for me.",
+	},
+	["cls.rogue.victory.w34.tale.019"] = {
+		"Be feared, they advise. Then you walk in and the talk stops, and you sit alone.",
+		"Fear clears a table nicely. All the chairs, too.",
+	},
+	["cls.rogue.victory.w34.tale.020"] = {
+		"If I must be on a notice, I hope they spell me wrong.",
+		"'Wanted', fine. 'Short-tempered', I'd contest.",
+		"They can have my description. It's nothing special.",
+	},
+	["cls.rogue.victory.w34.tale.021"] = {
+		"The middle of it is already gone. I have a start, an end, and a hole I could fill with anything.",
+		"What did I do, after the second step? Honestly?",
+		"Then what? No, truly: then what?",
+	},
+	["cls.rogue.victory.w34.tale.022"] = {
+		"Tell a thing often enough and the telling is all you remember. I'd better keep this one untold.",
+		"This one I won't tell. I'd like to keep it true.",
+	},
+	["cls.rogue.victory.w34.tale.023"] = {
+		"I've told so many of these, over the years, that a few of them may have happened to other people.",
+		"Years of telling them. Which ones happened?",
+	},
+	["cls.rogue.victory.w34.tale.024"] = {
+		"replays the fight with two fingers on a forearm, skipping the bit where one finger stumbled.",
+		"makes two fingers duel on a sleeve, then pulls them apart.",
+	},
+	["cls.rogue.victory.w34.tale.025"] = {
+		"Moral of it? Mind where you stand.",
+		"For the young ones I'd say: share your toys. It doesn't fit, but it's nicer.",
+	},
+	["cls.rogue.victory.w34.tale.026"] = {
+		"For the drinkers: a duel. For the tax collector: a loss. For me: the truth, with the lamp turned low.",
+		"One telling for the bar, one for the law. Mind the order.",
+	},
+	["cls.rogue.victory.w34.tale.027"] = {
+		"Ask me about it later. I'll have something better by then.",
+		"It's not ready to be told. It needs a bit of salt.",
+		"Patience. It's still improving.",
+	},
+	["cls.rogue.victory.w34.tale.028"] = {
+		"says a single solemn sentence, barely aloud, winces at it, and cuts it by half.",
+		"tries a proud pose for about as long as it takes to feel silly.",
+		"tries out a heroic chin, and regrets it.",
+	},
+	["cls.rogue.victory.w34.tale.029"] = {
+		"For the record, that was me. There's no record? Even better.",
+		"I did that! Forget I said so.",
+		"Mine. My work. Keep your voice down.",
+	},
+	["cls.rogue.victory.w34.tale.030"] = {
+		"If anybody lent a hand, it was all their doing. Put that down.",
+		"Any praise going? Pass it to whoever helped.",
+	},
+	["cls.rogue.victory.w34.tale.031"] = {
+		"Trim it. The swearing goes. The slip goes. What's left? A neat little lie, about four words long.",
+		"Cut, cut, cut. There: four words, all clean.",
+	},
+	["cls.rogue.victory.w34.tale.032"] = {
+		"I'd explain how I did that, but I'd need a diagram and a better excuse.",
+		"How? Don't ask me how. I was busy.",
+	},
+	["cls.rogue.victory.w34.tale.033"] = {
+		"How that went, nobody will hear from me. It's the only burial I can offer: a shut mouth.",
+		"I'll say nothing of how it ended. It's owed that much.",
+	},
+	["cls.rogue.victory.w34.tale.034"] = {
+		"Let it be said that I won. Let it not be said by me.",
+		"Here ends the matter. The details are retired.",
+		"The official version is: it's over.",
+	},
+	["cls.rogue.victory.w34.tale.035"] = {
+		"I'd trust one person with the true version. I'm still making up my mind who.",
+		"The true one goes to one listener. Or none.",
+	},
+	["cls.rogue.victory.w34.tale.036"] = {
+		"explains the whole business quietly to {g:his|her} own boots, which take it well.",
+		"confides something to the toe of one boot, then laces it up tight.",
+	},
+	["cls.rogue.victory.w34.tale.037"] = {
+		"Let them hear of this, and let them wonder what I was holding back.",
+		"Go on, spread the word. I'll want the quiet that follows.",
+		"Tell it loud, and tell it worse than it was.",
+	},
+	["cls.rogue.victory.w34.tale.038"] = {
+		"No name on it, no mark, no boast. The work is real all the same, and I know whose it is.",
+		"Unsigned. Still mine.",
+	},
+	["cls.rogue.victory.w34.tale.039"] = {
+		"How many were there? Say 'several'. It's always several.",
+		"'Several.' A lovely word. Nobody ever counts it.",
+	},
+	["cls.rogue.victory.w34.tale.040"] = {
+		"starts telling it aloud from the beginning, frowns, and starts again from much later on.",
+		"gets as far as 'picture the scene' and wisely goes no further.",
+		"opens with 'so', and leaves it there.",
+	},
+	["cls.rogue.victory.w34.tale.041"] = {
+		"I'll tell it as a lesson. Lessons can hide any amount of blundering.",
+		"A blunder, told slowly enough, passes for a method.",
+		"Was that skill? In the retelling, yes.",
+	},
+	["cls.rogue.victory.w34.tale.042"] = {
+		"signs the air with a flourish, then carefully rubs it out.",
+		"starts to scratch a tally mark on the weapon's grip, and leaves it half done.",
+	},
+	["cls.rogue.victory.w34.tale.043"] = {
+		"In a letter I'd put: 'A little trouble, now over.' Then I'd ask after the hens.",
+		"Dear all: I am well. The other party is not.",
+	},
+	["cls.rogue.victory.w34.trace.001"] = {
+		"What would a stranger make of all this? Money, probably. It's always put down to money.",
+		"Anyone finding this will blame an old debt.",
+	},
+	["cls.rogue.victory.w34.trace.002"] = {
+		"On a scale from a dropped spoon to a dropped anvil, that was a wardrobe.",
+		"How loud was I? Louder than a sneeze. Quieter than a wedding.",
+	},
+	["cls.rogue.victory.w34.trace.003"] = {
+		"That was supposed to be quieter.",
+		"I had a much softer version of that in mind.",
+		"Subtle. They'll only have heard it in the next kingdom.",
+	},
+	["cls.rogue.victory.w34.trace.004"] = {
+		"stands motionless until the small sounds return, one by one.",
+		"holds perfectly still, listening to what the fight had been drowning out.",
+	},
+	["cls.rogue.victory.w34.trace.005"] = {
+		"I could make it look like an accident. What sort of accident, though?",
+		"An accident, they'd say. A long, stubborn accident with several parts.",
+		"Fell badly? Nobody falls this badly.",
+	},
+	["cls.rogue.victory.w34.trace.006"] = {
+		"Mind where you step, everyone. And no one.",
+		"Whoever finds this: sorry about the state of it.",
+	},
+	["cls.rogue.victory.w34.trace.007"] = {
+		"picks up some small broken thing, studies it, and puts it back exactly as it lay.",
+		"turns a splinter of something over with one toe, then carefully turns it back.",
+	},
+	["cls.rogue.victory.w34.trace.008"] = {
+		"Whoever heard that is making up their mind. The sensible ones have already chosen the other direction.",
+		"It's the curious who worry me. Sensible folk heard that and left.",
+	},
+	["cls.rogue.victory.w34.trace.009"] = {
+		"Did I shout? I have a nasty feeling I shouted.",
+		"Someone yelled in the middle of that, and I'm running short of suspects.",
+	},
+	["cls.rogue.victory.w34.trace.010"] = {
+		"The marks say I hesitated. Here, by the turn. I don't remember hesitating.",
+		"Reading my own marks is like reading my own letters. I wince a lot.",
+	},
+	["cls.rogue.victory.w34.trace.011"] = {
+		"Scuffs in a ring, twice around. A tracker would think two drunks fought over a barrel.",
+		"By the look of it, at least five of me were here.",
+	},
+	["cls.rogue.victory.w34.trace.012"] = {
+		"Tidy up too well and the tidiness itself starts talking. Leave a little mess.",
+		"A spotless place makes people wonder who did the scrubbing.",
+		"Leave some of it crooked. Crooked looks natural.",
+	},
+	["cls.rogue.victory.w34.trace.013"] = {
+		"rubs out a mark with one heel, inspects the result, and has now made two marks.",
+		"scuffs at one mark until somebody far larger might have made it.",
+	},
+	["cls.rogue.victory.w34.trace.014"] = {
+		"crouches low and looks along the ground, the way a tracker would.",
+		"sinks onto {g:his|her} heels and reads the scuffs from left to right, like a page.",
+	},
+	["cls.rogue.victory.w34.trace.015"] = {
+		"What was already broken before I got involved? I should have looked first.",
+		"Half of this mess may not even be mine.",
+		"Was that one bent already?",
+	},
+	["cls.rogue.victory.w34.trace.016"] = {
+		"I can fool an eye. I can fool an ear. Any hound would sigh and point at me.",
+		"Noses are the trouble. Nobody tiptoes past a nose.",
+	},
+	["cls.rogue.victory.w34.trace.017"] = {
+		"There are two kinds of quiet. One is empty. One is listening back.",
+		"It went quiet when I did. I don't care for that.",
+		"Which quiet is this, the empty one or the other?",
+	},
+	["cls.rogue.victory.w34.trace.018"] = {
+		"That was furniture. If somebody heard: furniture.",
+		"A cupboard fell. A large one. Several times.",
+	},
+	["cls.rogue.victory.w34.trace.019"] = {
+		"takes great interest in everything around the fallen foe, and none in the foe.",
+		"studies the scene from one side, then the other, like a picture hung slightly crooked.",
+	},
+	["cls.rogue.victory.w34.trace.020"] = {
+		"Hush. Was that me?",
+		"Wait. Listen. No, it's gone.",
+		"What was that? Tell me that was an echo.",
+	},
+	["cls.rogue.victory.w34.trace.021"] = {
+		"An echo, surely. Echoes don't usually have feet.",
+		"Echoes come back. They don't come closer.",
+	},
+	["cls.rogue.victory.w34.trace.022"] = {
+		"If nobody has come by the count of twenty, nobody's coming. Twenty-one. Twenty-two, to be polite.",
+		"Eighteen. Nineteen. Nobody. How rude.",
+	},
+	["cls.rogue.victory.w34.trace.023"] = {
+		"Such small marks for such a large thing. A few feet passing and they'll be gone.",
+		"Some scuffs. That's all an ending leaves.",
+	},
+	["cls.rogue.victory.w34.trace.024"] = {
+		"I hope it's found by someone who has seen worse.",
+		"Let it not be a child who comes by first. Somebody gruff, with a strong stomach.",
+		"Whoever comes by, let them be hard to upset.",
+	},
+	["cls.rogue.victory.w34.trace.025"] = {
+		"Leave it. Let it be read.",
+		"Let them find this and wonder how many I was.",
+		"No tidying. This one's a notice.",
+	},
+	["cls.rogue.victory.w34.trace.026"] = {
+		"Something small rolled off in the middle of that. I heard it stop. Where?",
+		"What was it that rolled? It'll bother me for a week.",
+		"Something rolled. Nothing of mine, I hope.",
+	},
+	["cls.rogue.victory.w34.trace.027"] = {
+		"What did I knock over? No, don't tell me.",
+		"If that was valuable, it was like that already.",
+	},
+	["cls.rogue.victory.w34.trace.028"] = {
+		"freezes with one foot lifted, listening, and only then sets it down.",
+		"holds up a finger for silence, though it is hard to say from whom.",
+		"stops mid-step and listens.",
+	},
+	["cls.rogue.victory.w34.trace.029"] = {
+		"Hard to listen for trouble over my own panting.",
+		"Quiet, lungs. I'm trying to hear.",
+		"If I could stop puffing, I might learn something.",
+	},
+	["cls.rogue.victory.w34.trace.030"] = {
+		"Footsteps. No. That's my own heart, being dramatic.",
+		"Is that somebody running? Ah. It's my pulse.",
+	},
+	["cls.rogue.victory.w34.trace.031"] = {
+		"turns in a slow, full circle, and then once more the other way.",
+		"looks over the edges first, the middle last.",
+	},
+	["cls.rogue.victory.w34.trace.032"] = {
+		"Guards look at the middle of a thing. Edges, then. Stay on the edges.",
+		"People stare at what fell. Hardly ever at who's walking off.",
+	},
+	["cls.rogue.victory.w34.trace.033"] = {
+		"I went round to the left. I always go round to the left. One day someone will write that down.",
+		"My habits are all over this place.",
+		"Same turn as ever. I'm getting readable.",
+	},
+	["cls.rogue.victory.w34.trace.034"] = {
+		"Dignified, that yell. Very dignified.",
+		"If you heard a squeal, that was the other one.",
+	},
+	["cls.rogue.victory.w34.trace.035"] = {
+		"straightens one small thing in all the wreckage, and seems content with the improvement.",
+		"sets one fallen thing upright. It falls over.",
+	},
+	["cls.rogue.victory.w34.trace.036"] = {
+		"Anyone listening? Stop it.",
+		"If somebody's crouching out there, keep crouching. It suits everyone.",
+		"I can hear you not making a sound.",
+	},
+	["cls.rogue.victory.w34.trace.037"] = {
+		"Too tired to cover anything. Let it stay as it fell.",
+		"I ought to smooth this over. My back votes no.",
+		"Tidy it? With these knees?",
+	},
+	["cls.rogue.victory.w34.trace.038"] = {
+		"If I were paid to find out who did this, I'd start with me. Then I'd ask for half in advance.",
+		"Suspects: one. Alas.",
+	},
+	["cls.rogue.victory.w34.trace.039"] = {
+		"It fell. That's the whole report.",
+		"The lazy answer is that it tripped. Bless the lazy.",
+		"Natural causes. I'm fairly natural.",
+	},
+	["cls.rogue.victory.w34.trace.040"] = {
+		"The place will forget this sooner than I will.",
+		"Give it a week and only I'll know where to look.",
+	},
+	["cls.rogue.victory.w34.trace.041"] = {
+		"That's not a trail I've left, that's a signpost.",
+		"Lovely clear marks. Shame they all point at me.",
+	},
+	["cls.rogue.victory.w34.trace.042"] = {
+		"Keep your voice down. Yes, I mean me.",
+		"Sh. I'm being quiet now.",
+		"From here on, whispering only.",
+	},
+	["cls.rogue.victory.w34.trace.043"] = {
+		"No footsteps? None? Lovely.",
+		"Three, two, one... and nobody. I'm almost hurt.",
+		"All that din, and not one complaint.",
+	},
+	["cls.rogue.victory.w34.trace.044"] = {
+		"Bad luck to be the first to find a thing like this, innkeepers say. I do seem to be first.",
+		"Who finds it, explains it. Innkeepers swear by that. Bye.",
+	},
+	["cls.rogue.victory.w34.trace.045"] = {
+		"I'd cover you, if I had anything to spare.",
+		"I'll straighten that, at least. It looked uncomfortable.",
+	},
+	["cls.rogue.victory.w34.trace.046"] = {
+		"Who moves like that? Look at these marks. Ducks move like that.",
+		"Sloppy feet. Two marks where one would do.",
+		"My feet write terribly.",
+	},
+	["cls.rogue.victory.w34.trace.047"] = {
+		"cups a hand to one ear, then to the other, and seems to get two different answers.",
+		"listens hard to the left, then harder to the right.",
+	},
+	["cls.rogue.victory.w34.trace.048"] = {
+		"holds one foot over a mark to compare, then hurriedly takes the foot away.",
+		"finds a scuff, measures it by eye, and puts the matching foot behind the other.",
+		"stands squarely on the clearest mark.",
+	},
+	["cls.rogue.victory.w34.trace.049"] = {
+		"gathers a few scattered bits, finds nowhere to put them, and scatters them more neatly.",
+		"rearranges the mess into a slightly different mess.",
+	},
+	["cls.rogue.victory.w34.trace.050"] = {
+		"pats the air downward, as though the noise could be told to sit.",
+		"makes a small, belated gesture for silence.",
+		"winces, late, at how loud it was.",
+	},
+	["cls.rogue.victory.w34.trace.051"] = {
+		"looks from mark to mark, lips moving, as if learning the place by heart.",
+		"steps from scuff to scuff in the order they were made, and stops at the last.",
+		"walks through it all once more, slowly, with nobody in it.",
+	},
 ]==])
