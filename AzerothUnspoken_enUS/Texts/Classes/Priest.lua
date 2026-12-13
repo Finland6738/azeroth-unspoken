@@ -7598,4 +7598,5638 @@ NS:RegisterContextTexts("class:priest", "enUS", "base_classes", [==[
 		"My needle case is the most used thing I own after the cup. It closes robes, books and, now and then, a satchel.",
 		"Every priest I know carries a needle. Few of them sew well. The cloth forgives them.",
 	},
+	["cls.priest.heal.w33.askself.001"] = {
+		"Who gives permission for this? Me, it seems. Granted.",
+		"Might I ask? I put it to myself. A long meeting.",
+		"May I? I may.",
+	},
+	["cls.priest.heal.w33.askself.002"] = {
+		"When it's for me, the sentence goes up at the end, as if I weren't sure.",
+		"For me it always comes out with a question mark.",
+	},
+	["cls.priest.heal.w33.askself.003"] = {
+		"If it's no trouble, I always add. It's always some trouble.",
+		"One shoulder, please. Whenever convenient.",
+		"Sorry to ask. Not very sorry.",
+	},
+	["cls.priest.heal.w33.askself.004"] = {
+		"Pride held its tongue from start to finish. A fine effort, for pride.",
+		"My pride looked away. Decent of it.",
+	},
+	["cls.priest.heal.w33.askself.005"] = {
+		"Thank you. I mean it more than it sounded.",
+		"Kindly given. Kindly taken.",
+		"For the shoulder, and for not asking how: thank you.",
+	},
+	["cls.priest.heal.w33.askself.006"] = {
+		"The silence afterward has good manners. It doesn't ask whether I deserved it.",
+		"Nothing to say now. How restful.",
+	},
+	["cls.priest.heal.w33.askself.007"] = {
+		"waits with head tilted, as if the answer might have a second part.",
+		"stays quiet a moment longer than is strictly needed, listening.",
+	},
+	["cls.priest.heal.w33.askself.008"] = {
+		"Did I believe it just then? I was too busy saying it.",
+		"Belief later. First the elbow.",
+		"Doubt all the way through, and an arm that bends.",
+	},
+	["cls.priest.heal.w33.askself.009"] = {
+		"If nobody's listening, nobody has told my knee.",
+		"Talking to the empty air, am I? The air fixed my thumb.",
+	},
+	["cls.priest.heal.w33.askself.010"] = {
+		"I gave three reasons why I should be mended. None had been requested.",
+		"Why explain? This is no toll gate.",
+	},
+	["cls.priest.heal.w33.askself.011"] = {
+		"glances up a little sheepishly, like someone caught talking to the furniture.",
+		"is done asking, and at once finds something to adjust on {g:his|her} belt.",
+	},
+	["cls.priest.heal.w33.askself.012"] = {
+		"For myself I use the small voice, the one for shops where I can't afford anything.",
+		"Why do I whisper? I'm not stealing it.",
+	},
+	["cls.priest.heal.w33.askself.013"] = {
+		"For this one here, I said. I meant me.",
+		"I know someone who needed that. Rather closely.",
+	},
+	["cls.priest.heal.w33.askself.014"] = {
+		"I could have asked for courage while I was at it. I always think of it afterward.",
+		"I had its full attention, and all I said was elbow.",
+	},
+	["cls.priest.heal.w33.askself.015"] = {
+		"Bother. I forgot to mention the hip.",
+		"And the thumb! I meant to say the thumb.",
+	},
+	["cls.priest.heal.w33.askself.016"] = {
+		"I never know where to look while I'm asking for myself. My boots, mostly.",
+		"Eyes up, eyes down, eyes shut. None of them feels right when it's me.",
+	},
+	["cls.priest.heal.w33.askself.017"] = {
+		"Asking I can do. It's the taking that makes me shy.",
+		"Somebody should teach healers how to receive. It's a craft too.",
+	},
+	["cls.priest.heal.w33.askself.018"] = {
+		"I was ready to be told no. I had the face prepared.",
+		"Every time, I brace for a refusal. What a waste of bracing.",
+	},
+	["cls.priest.heal.w33.askself.019"] = {
+		"No lecture came with it. Suspicious.",
+		"Not one remark about how I got hurt. I'd have made several.",
+	},
+	["cls.priest.heal.w33.askself.020"] = {
+		"Suppose it was my own fault. I asked anyway. The matter wasn't raised.",
+		"Does it count if I had it coming? It seems it counts.",
+	},
+	["cls.priest.heal.w33.askself.021"] = {
+		"When I'm whole my prayers are long and handsome. That one had its boots on the wrong feet.",
+		"No eloquence. Just ow, and kindly.",
+	},
+	["cls.priest.heal.w33.askself.022"] = {
+		"nods a brief thanks at nothing, as one nods to a stranger who has made room on a bench.",
+		"gives a small awkward bow, to no one, and straightens quickly.",
+	},
+	["cls.priest.heal.w33.askself.023"] = {
+		"I'll take it. Look, I'm taking it.",
+		"Yes. For me. Yes.",
+	},
+	["cls.priest.heal.w33.askself.024"] = {
+		"I've asked for other people for years. My own name is still the hardest to pronounce.",
+		"After so many years, I still lower my voice at that one spot.",
+	},
+	["cls.priest.heal.w33.askself.025"] = {
+		"I'd like to know how that sounds from the other end. A small cough, and then: me, please.",
+		"What do I look like, from where the answers come? Short, I expect.",
+	},
+	["cls.priest.heal.w33.askself.026"] = {
+		"shapes one last word without any sound, and keeps it to {g:himself|herself}.",
+		"adds something at the end that belongs to no prayer, too low to catch.",
+	},
+	["cls.priest.heal.w33.askself.027"] = {
+		"I meant all of that. Let me mean it as much when the shoulder isn't mine.",
+		"My own skin makes me very sincere.",
+	},
+	["cls.priest.heal.w33.askself.028"] = {
+		"hurries over one small word, the one that stands for {g:himself|herself}.",
+		"goes quieter just where the asking begins.",
+	},
+	["cls.priest.heal.w33.askself.029"] = {
+		"Something listens to me, at least.",
+		"Asked once, answered once. If only people worked like that.",
+	},
+	["cls.priest.heal.w33.askself.030"] = {
+		"Was that gratitude, that odd tightness? Yes. Let it stay a moment.",
+		"Say thanks before it turns ordinary.",
+	},
+	["cls.priest.heal.w33.askself.031"] = {
+		"Strip off the fine phrases and it's two words long: help me.",
+		"Help me. The rest is only the wrapping.",
+	},
+	["cls.priest.heal.w33.askself.032"] = {
+		"Hush now. It's been said.",
+		"Let me be quiet a moment. I've used up my talking.",
+	},
+	["cls.priest.heal.w33.askself.033"] = {
+		"seems about to add something, and doesn't.",
+		"begins a second request, and swallows it.",
+	},
+	["cls.priest.heal.w33.askself.034"] = {
+		"says please.",
+		"says thank you, twice.",
+	},
+	["cls.priest.heal.w33.askself.035"] = {
+		"I told the Light the plain truth: that it hurt. It has never needed more than that.",
+		"No speeches for the Light. It hurt, and I said so.",
+	},
+	["cls.priest.heal.w33.askself.036"] = {
+		"Bow, or just say thanks? The Light has seen me do both badly.",
+		"I bowed to the Light and my back clicked. I hope that counts as a hymn.",
+	},
+	["cls.priest.heal.w33.askself.037"] = {
+		"It hurts to ask the Light, and it hurts to be answered. I ask.",
+		"The Light burns all the way in. That's how I know it heard.",
+	},
+	["cls.priest.heal.w33.askself.038"] = {
+		"The Light could stop answering the dead. I keep asking, partly to see if it will.",
+		"The Light is stubborn. So are the dead.",
+	},
+	["cls.priest.heal.w33.askself.039"] = {
+		"I kept it short, Elune. You looked busy.",
+		"Elune, I'd have written, but my wrist was the trouble.",
+	},
+	["cls.priest.heal.w33.askself.040"] = {
+		"Thank you, Elune. I'll be quieter about it next time.",
+		"Elune, I felt that. Thank you.",
+	},
+	["cls.priest.heal.w33.askself.041"] = {
+		"I asked Elune for patience as well. She saw to the wrist and left the patience to me.",
+		"Elune gives me what I need and lets me sulk about the rest.",
+	},
+	["cls.priest.heal.w33.askself.042"] = {
+		"Does Elune mind when I ask for myself? My shoulder says she doesn't.",
+		"I was shy of bringing Elune so small a thing. She took it as she takes the large ones.",
+	},
+	["cls.priest.heal.w33.askself.043"] = {
+		"Elune, I ask in my own name. Elune, I thank you in the same.",
+		"For me, Elune. And the praise for you.",
+	},
+	["cls.priest.heal.w33.askself.044"] = {
+		"Loa, I owe you. Put it on the pile.",
+		"Small shoulder, big thanks, loa.",
+	},
+	["cls.priest.heal.w33.askself.045"] = {
+		"I called on the loa and didn't say which. Somebody up front raised a hand.",
+		"Which of the loa was that? Never mind. Good work.",
+	},
+	["cls.priest.heal.w33.askself.046"] = {
+		"The loa give nothing for nothing. I wonder what they'll want for a shoulder.",
+		"A free mending from the loa? I'd better count my fingers.",
+	},
+	["cls.priest.heal.w33.askself.047"] = {
+		"Ask the loa straight. They can smell a speech.",
+		"One thing at most, with the loa. At two, they start laughing.",
+	},
+	["cls.priest.heal.w33.banter.001"] = {
+		"Whatever did that, do less of it.",
+		"Whatever you were doing, try the opposite.",
+		"Less of that, please.",
+	},
+	["cls.priest.heal.w33.banter.002"] = {
+		"You had a little something there. I got it.",
+		"A bit untidy round the edges. I've had a word with the edges.",
+	},
+	["cls.priest.heal.w33.banter.003"] = {
+		"If there's a piece left over, don't ask.",
+		"All the parts went back in. I think. Walk a little and listen for rattling.",
+		"If it squeaks, that wasn't me.",
+	},
+	["cls.priest.heal.w33.banter.004"] = {
+		"If anyone asks, you were like this when I found you.",
+		"You never saw me, and I never saw how you got that.",
+	},
+	["cls.priest.heal.w33.banter.005"] = {
+		"You may thank me now. Or now. Now would also do.",
+		"I hear people say thank you at this point. Just a rumor.",
+		"You're welcome. There, I've done both halves.",
+	},
+	["cls.priest.heal.w33.banter.006"] = {
+		"If that was nothing, I've just mended nothing beautifully.",
+		"Only a scratch? Then it's the best-kept scratch for miles.",
+	},
+	["cls.priest.heal.w33.banter.007"] = {
+		"You didn't need it? Keep it for later.",
+		"Too much? I don't take them back.",
+	},
+	["cls.priest.heal.w33.banter.008"] = {
+		"No biting the healer. I say it to everyone.",
+		"If you're somebody's wolf, don't lick me. If you're not, the same applies.",
+		"Lick it and I'll know.",
+	},
+	["cls.priest.heal.w33.banter.009"] = {
+		"Don't poke it. That's my best work.",
+		"Admire it from a distance, please. Yes, even you.",
+	},
+	["cls.priest.heal.w33.banter.010"] = {
+		"What a gift you have for being exactly where things land.",
+		"Anyone can get hurt. You do it with style.",
+	},
+	["cls.priest.heal.w33.banter.011"] = {
+		"Not a word, or everyone will want one.",
+		"I work hard at being unbearable. Don't you dare tell anyone.",
+	},
+	["cls.priest.heal.w33.banter.012"] = {
+		"I was gentle. A lapse, I promise you.",
+		"That was my soft voice. You should hear the other one.",
+	},
+	["cls.priest.heal.w33.banter.013"] = {
+		"I'd call you a mess, but messes stay where they are.",
+		"Fence posts complain less. I'm only saying.",
+	},
+	["cls.priest.heal.w33.banter.014"] = {
+		"Tell people a dragon did it. I won't contradict you.",
+		"For the story: there were ten of them, and I was never here.",
+	},
+	["cls.priest.heal.w33.banter.015"] = {
+		"You look less like an accident now.",
+		"Less disaster, more anecdote.",
+		"Better. I could almost introduce you to people.",
+	},
+	["cls.priest.heal.w33.banter.016"] = {
+		"Have you considered being somewhere else?",
+		"Next time something comes flying at you, let it pass. It's only manners.",
+	},
+	["cls.priest.heal.w33.banter.017"] = {
+		"Careful. The paint's still wet.",
+		"Fragile. Handle with care. That means you, too.",
+	},
+	["cls.priest.heal.w33.banter.018"] = {
+		"My hands aren't shaking. I'm laughing.",
+		"I'm not laughing at you. I'm laughing near you.",
+	},
+	["cls.priest.heal.w33.banter.019"] = {
+		"Where doesn't it hurt? Start there, it's quicker.",
+		"Show me where it hurts, not where it looks impressive.",
+	},
+	["cls.priest.heal.w33.banter.020"] = {
+		"I could teach you to duck. It's a short lesson.",
+		"Ducking is free, I hear.",
+	},
+	["cls.priest.heal.w33.banter.021"] = {
+		"You're my favorite. I tell everyone that.",
+		"Of all my patients, you're certainly one.",
+		"You're in my top two. The other one listens.",
+	},
+	["cls.priest.heal.w33.banter.022"] = {
+		"By the authority of nobody in particular: feel better.",
+		"I hereby declare you presentable.",
+	},
+	["cls.priest.heal.w33.banter.023"] = {
+		"I'd sign it, but you'd only brag.",
+		"Look for my signature. It's the part that's done well.",
+	},
+	["cls.priest.heal.w33.banter.024"] = {
+		"It could be worse. You could be singing.",
+		"The good news: your looks are unchanged. The bad news: the same.",
+	},
+	["cls.priest.heal.w33.banter.025"] = {
+		"Cheese sits still while it's being cured. Just an observation.",
+		"Hams get cured too, and you never hear a word from them.",
+		"No turnip ever gave me this trouble.",
+	},
+	["cls.priest.heal.w33.banter.026"] = {
+		"There's a trick to not getting hurt. When I find it, I'll tell you.",
+		"Advice? I only do repairs.",
+	},
+	["cls.priest.heal.w33.banter.027"] = {
+		"Let me guess: it seemed like a good idea.",
+		"No, don't explain. I'd rather imagine it.",
+		"Was it at least funny?",
+	},
+	["cls.priest.heal.w33.banter.028"] = {
+		"My prayers have seen things because of you.",
+		"The prayer went. It had questions.",
+		"Even the prayer raised an eyebrow.",
+	},
+	["cls.priest.heal.w33.banter.029"] = {
+		"Stay. It works on dogs, and I have high hopes for you.",
+		"What a good patient. I'd offer you a biscuit, but I ate it.",
+		"Good. Now shake.",
+	},
+	["cls.priest.heal.w33.banter.030"] = {
+		"Complaints in writing, please. I lose them faster that way.",
+		"Grumble all you like. I count it as thanks.",
+	},
+	["cls.priest.heal.w33.banter.031"] = {
+		"Looking after you is easy. It's looking away that's dangerous.",
+		"It's like minding a cat on a shelf full of cups.",
+	},
+	["cls.priest.heal.w33.banter.032"] = {
+		"I'm not worried. This is just my face.",
+		"Worried? Me? I always mend with my teeth clenched.",
+	},
+	["cls.priest.heal.w33.banter.033"] = {
+		"If you must break something, try a habit.",
+		"Break a plate next time. Nobody asks me to mend plates.",
+	},
+	["cls.priest.heal.w33.banter.034"] = {
+		"I asked for patience. I got patients.",
+		"My patience is like you: every so often it needs repairs.",
+	},
+	["cls.priest.heal.w33.banter.035"] = {
+		"All these years, and I still can't cure enthusiasm.",
+		"Years of practice, and no prayer against bright ideas.",
+	},
+	["cls.priest.heal.w33.banter.036"] = {
+		"When I say you look terrible, consider the source.",
+		"I know what past mending looks like. I own a mirror. You're fine.",
+		"You look worse than I do. Almost.",
+	},
+	["cls.priest.heal.w33.banter.037"] = {
+		"If you find a loose finger, it's mine. I'd like it back.",
+		"Something fell off. Don't worry, it was one of mine.",
+	},
+	["cls.priest.heal.w33.banter.038"] = {
+		"I've tried the alternative. I don't recommend it.",
+		"Being dead is mostly upkeep. Don't rush into it.",
+	},
+	["cls.priest.heal.w33.banter.039"] = {
+		"Stop collecting them! Give a few back!",
+		"You're supposed to hand those out, not keep them all!",
+	},
+	["cls.priest.heal.w33.banter.040"] = {
+		"I said hit it, not hug it!",
+		"Block with something that isn't you!",
+		"It's the other one that's supposed to look like that!",
+	},
+	["cls.priest.heal.w33.banter.041"] = {
+		"Lovely. Now do the part where it falls down.",
+		"Fine show! I'd skip to the ending!",
+	},
+	["cls.priest.heal.w33.banter.042"] = {
+		"That's my work it's hitting. Take offense!",
+		"I just fixed that! Tell it from me!",
+	},
+	["cls.priest.heal.w33.banter.043"] = {
+		"I saw that! Even your foe looked surprised!",
+		"Very brave! Next time, try very quick!",
+	},
+	["cls.priest.heal.w33.banter.044"] = {
+		"I'm behind you! Well behind! It's called wisdom!",
+		"You take the front, I'll take the credit!",
+	},
+	["cls.priest.heal.w33.banter.045"] = {
+		"Leave a little of yourself for later!",
+		"Don't spend it all at once! I only just gave it to you!",
+	},
+	["cls.priest.heal.w33.banter.046"] = {
+		"You're winning! Probably! Don't stop to check!",
+		"It's going well! Don't ask me for whom!",
+	},
+	["cls.priest.heal.w33.banter.047"] = {
+		"I'm running out of polite ways to say move!",
+		"Left! Or right! Anywhere but there!",
+	},
+	["cls.priest.heal.w33.banter.048"] = {
+		"Nod gravely. It makes people think it was difficult.",
+		"Frown a little before saying it's fine. It adds value.",
+	},
+	["cls.priest.heal.w33.banter.049"] = {
+		"The craft, in full: say something holy, then bite your tongue.",
+		"The hard half is not saying I told you so.",
+	},
+	["cls.priest.heal.w33.banter.050"] = {
+		"I could have kept snails. Snails know when to go indoors.",
+		"Nobody who keeps snails ever has to shout: come back here.",
+		"Snails. I could have had snails.",
+	},
+	["cls.priest.heal.w33.banter.051"] = {
+		"I had a better joke ready. It'll keep until the next bruise.",
+		"I'll put the lecture away. It ages well.",
+		"Say nothing clever. Too late, I've thought of something.",
+	},
+	["cls.priest.heal.w33.banter.052"] = {
+		"I smiled while I did it. With luck it passed for a twitch.",
+		"If that smile gets mistaken for sweetness, I'm ruined.",
+	},
+	["cls.priest.heal.w33.banter.053"] = {
+		"Teasing is the second half of the cure. The cheaper half.",
+		"First the prayer, then the joke. The other way round, nobody forgives you.",
+	},
+	["cls.priest.heal.w33.banter.054"] = {
+		"Some people collect spoons. Some collect this.",
+		"As pastimes go, I'd have suggested fishing.",
+		"Everyone needs a hobby. Not this one.",
+	},
+	["cls.priest.heal.w33.banter.055"] = {
+		"Once I admit I care, the teasing is over. So I won't.",
+		"Grumbling is just concern with its boots on.",
+	},
+	["cls.priest.heal.w33.banter.056"] = {
+		"My prayers deserve a quieter audience.",
+		"All that eloquence, and look what I spend it on.",
+	},
+	["cls.priest.heal.w33.banter.057"] = {
+		"Every time I finish, something starts unfinishing.",
+		"I put it right, that thing puts it wrong. It's almost a conversation.",
+	},
+	["cls.priest.heal.w33.banter.058"] = {
+		"If that thing knew how I sulk over spoiled work, it would run.",
+		"Such neat work, and that thing just leans on it. No manners.",
+	},
+	["cls.priest.heal.w33.banter.059"] = {
+		"Shout something encouraging. No, not that.",
+		"I could shout advice, but all that comes to mind is ouch.",
+	},
+	["cls.priest.heal.w33.banter.060"] = {
+		"Some healers are soothing. I settle for punctual.",
+		"There's a bedside manner, and then there's mine.",
+	},
+	["cls.priest.heal.w33.banter.061"] = {
+		"Gratitude or indigestion? Hard to tell from here.",
+		"I'll assume that's gratitude. It saves time.",
+		"That was a thank-you. I've decided.",
+	},
+	["cls.priest.heal.w33.banter.062"] = {
+		"Wolves never ask for a second opinion. I respect that in a wolf.",
+		"The four-legged ones never explain my own craft to me.",
+	},
+	["cls.priest.heal.w33.banter.063"] = {
+		"steps back, head tilted, like a painter deciding whether to sign.",
+		"squints at the result and clicks {g:his|her} tongue at one corner of it.",
+	},
+	["cls.priest.heal.w33.banter.064"] = {
+		"gives a small bow, as if a crowd had demanded it.",
+		"lifts {g:his|her} chin and waits for a compliment, with patience.",
+		"bows to the left, then to the right, in case of applause.",
+	},
+	["cls.priest.heal.w33.banter.065"] = {
+		"wags a finger, thinks better of it, and wags it anyway.",
+		"raises one eyebrow, and leaves the scolding to it.",
+	},
+	["cls.priest.heal.w33.banter.066"] = {
+		"inspects the result with the air of someone buying a used cart.",
+		"studies the work as a cook studies a stew, and seems to decide against more salt.",
+	},
+	["cls.priest.heal.w33.banter.067"] = {
+		"dusts off {g:his|her} palms as if {g:he|she} had just moved a mountain.",
+		"shakes out {g:his|her} fingers, as though the prayer had been terribly heavy.",
+	},
+	["cls.priest.heal.w33.banter.068"] = {
+		"gives the work a satisfied nod, and its new owner a far less satisfied one.",
+		"looks at the mending with approval, and at the one wearing it with much less.",
+	},
+	["cls.priest.heal.w33.banter.069"] = {
+		"draws {g:himself|herself} up to deliver a lecture, and delivers a look.",
+		"begins a sermon with one raised finger, and loses interest halfway.",
+	},
+	["cls.priest.heal.w33.banter.070"] = {
+		"hums two notes, both of them smug.",
+		"mutters something that sounds very much like a price.",
+		"tuts twice, with feeling.",
+	},
+	["cls.priest.heal.w33.banter.071"] = {
+		"makes a face at whatever did the damage, then a worse one at whoever allowed it.",
+		"scowls toward the din, as if someone had walked across a clean floor.",
+	},
+	["cls.priest.heal.w33.banter.072"] = {
+		"hides a grin behind {g:his|her} sleeve, not very quickly.",
+		"keeps a perfectly straight face, with visible effort.",
+	},
+	["cls.priest.heal.w33.banter.073"] = {
+		"puts on a healer's stern look, and wears it a little crooked.",
+		"frowns for the sake of form, then forgets to go on frowning.",
+		"tries to look stern, and nearly manages.",
+	},
+	["cls.priest.heal.w33.bedside.001"] = {
+		"Off you go. I've run out of reasons to keep you.",
+		"You can go. Try not to look so relieved.",
+		"Go on, shoo. I'm finished fussing.",
+	},
+	["cls.priest.heal.w33.bedside.002"] = {
+		"Did I say you could get up?",
+		"I'll tell you when. This isn't when.",
+	},
+	["cls.priest.heal.w33.bedside.003"] = {
+		"Does it feel strange? That's only the mending.",
+		"Odd, isn't it? Odd is how it starts.",
+	},
+	["cls.priest.heal.w33.bedside.004"] = {
+		"How many of me do you see? One's the right answer.",
+		"If you see two of me, listen to the crosser one.",
+	},
+	["cls.priest.heal.w33.bedside.005"] = {
+		"Stop bracing. The bad part already happened.",
+		"You can unclench now. All of you.",
+	},
+	["cls.priest.heal.w33.bedside.006"] = {
+		"You're allowed to say it hurt.",
+		"There's no prize for not wincing. I'd have heard of it.",
+		"Be brave some other time. With me, just say ouch.",
+	},
+	["cls.priest.heal.w33.bedside.007"] = {
+		"If I go quiet, worry. Until then, don't.",
+		"I'm behind you. Stop checking.",
+	},
+	["cls.priest.heal.w33.bedside.008"] = {
+		"I've seen worse. It walked away.",
+		"This? I like how this one ends.",
+	},
+	["cls.priest.heal.w33.bedside.009"] = {
+		"What happened? The short version.",
+		"So, what was the plan? I'm asking out of interest, not kindness.",
+		"There was a plan, I suppose?",
+	},
+	["cls.priest.heal.w33.bedside.010"] = {
+		"Trust me. Or pretend to, it works the same.",
+		"You needn't believe in me. Only keep quiet and mend.",
+	},
+	["cls.priest.heal.w33.bedside.011"] = {
+		"Whatever you're holding on to, you can let go now.",
+		"Let go. I've got this end.",
+	},
+	["cls.priest.heal.w33.bedside.012"] = {
+		"Go, before I find something else wrong.",
+		"Quick, leave. I'm starting to look closer.",
+	},
+	["cls.priest.heal.w33.bedside.013"] = {
+		"You have my leave to go, and my doubts to take along.",
+		"Go where you must. I disapprove, for the record.",
+	},
+	["cls.priest.heal.w33.bedside.014"] = {
+		"If it troubles you, come find me. If it doesn't, come anyway.",
+		"Come and show me how it's healing. Bring gossip.",
+	},
+	["cls.priest.heal.w33.bedside.015"] = {
+		"No need to explain. I heal, I don't pry.",
+		"I won't ask how. You can keep that one.",
+	},
+	["cls.priest.heal.w33.bedside.016"] = {
+		"Scowl all you want. It's working.",
+		"Hate me later. It's doing you good now.",
+	},
+	["cls.priest.heal.w33.bedside.017"] = {
+		"You wanted it gentle? You got it done.",
+		"Poor manners, sound work. You can't have everything.",
+	},
+	["cls.priest.heal.w33.bedside.018"] = {
+		"Limp if you need to. This is no parade.",
+		"Nobody's watching how you walk. I am, but I'm nobody.",
+	},
+	["cls.priest.heal.w33.bedside.019"] = {
+		"I saw that. So did everyone.",
+		"Yes, I noticed. Do it differently, would you?",
+	},
+	["cls.priest.heal.w33.bedside.020"] = {
+		"That's the last of what I'll ask of you. Go well.",
+		"I've nothing more to tell you. Mend.",
+	},
+	["cls.priest.heal.w33.bedside.021"] = {
+		"You've done your part. Now be bored for a bit.",
+		"Waiting is the rest of the cure. I know. Dreadful.",
+	},
+	["cls.priest.heal.w33.bedside.022"] = {
+		"Questions? No? That never happens.",
+		"Ask me anything, except whether it was necessary.",
+	},
+	["cls.priest.heal.w33.bedside.023"] = {
+		"Thank me by not needing me.",
+		"Skip the thanks. Follow the instructions.",
+	},
+	["cls.priest.heal.w33.bedside.024"] = {
+		"I'm not going anywhere until you say so.",
+		"Want me to stay a little? You don't have to ask twice.",
+	},
+	["cls.priest.heal.w33.bedside.025"] = {
+		"You may look now. I'd still rather you didn't.",
+		"Have a look, if you must. No touching.",
+	},
+	["cls.priest.heal.w33.bedside.026"] = {
+		"It's fine to be frightened afterward. Most people are.",
+		"If you start shaking in a while, let it shake.",
+	},
+	["cls.priest.heal.w33.bedside.027"] = {
+		"Complain. It tells me you're recovering.",
+		"Grumbling already? Good sign.",
+		"Louder. A quiet patient worries me.",
+	},
+	["cls.priest.heal.w33.bedside.028"] = {
+		"I said it was nothing. I always say it's nothing.",
+		"Nothing serious, I say, with a face I keep just for that.",
+	},
+	["cls.priest.heal.w33.bedside.029"] = {
+		"Three instructions, and two will be forgotten. Put the one that matters last.",
+		"Keep it to one order. Nobody remembers two.",
+	},
+	["cls.priest.heal.w33.bedside.030"] = {
+		"Not one word of my advice will be followed. It was good advice, too.",
+		"I gave orders. The air heard them, at least.",
+		"Who listens to a healer once it stops hurting?",
+	},
+	["cls.priest.heal.w33.bedside.031"] = {
+		"That came out harsh. Harsh gets remembered, though.",
+		"Was I too sharp? Possibly. I'll be kind to the next one.",
+	},
+	["cls.priest.heal.w33.bedside.032"] = {
+		"Never ask if they're all right. Everybody says yes.",
+		"I'm fine, people say. It's the least useful sentence there is.",
+	},
+	["cls.priest.heal.w33.bedside.033"] = {
+		"Don't lie about the pain. One lie, and nothing I say afterward will count.",
+		"I'll say it stings if it stings. They can forgive a sting.",
+	},
+	["cls.priest.heal.w33.bedside.034"] = {
+		"Look bored. Nobody panics at a bored healer.",
+		"My face first, then the cure. If I look worried, I've two things to fix.",
+	},
+	["cls.priest.heal.w33.bedside.035"] = {
+		"Should I have mentioned the stiffness? Let it be a surprise.",
+		"I forgot to say it'll ache later. Well. It'll say so itself.",
+	},
+	["cls.priest.heal.w33.bedside.036"] = {
+		"Soft with the loud ones, firm with the quiet ones. That's the whole of my manners.",
+		"The one who jokes is the one to check twice.",
+	},
+	["cls.priest.heal.w33.bedside.037"] = {
+		"I tried for soothing. It came out like a quartermaster's inventory.",
+		"My soothing voice needs work. It sounds like a threat.",
+	},
+	["cls.priest.heal.w33.bedside.038"] = {
+		"I say there, there. I mean what were you thinking.",
+		"Out loud: well done. Inside: never do that to me twice.",
+	},
+	["cls.priest.heal.w33.bedside.039"] = {
+		"Let go now. Hovering never healed anyone.",
+		"That's all the advice I'm entitled to. The rest isn't mine to run.",
+	},
+	["cls.priest.heal.w33.bedside.040"] = {
+		"I sounded so certain. Where do I get that voice?",
+		"It'll be all right, I said. I'd like someone to say it to me in that tone.",
+	},
+	["cls.priest.heal.w33.bedside.041"] = {
+		"starts on a long warning and trims it down to three words.",
+		"opens {g:his|her} mouth for a lecture and shuts it after the first word.",
+	},
+	["cls.priest.heal.w33.bedside.042"] = {
+		"crouches before speaking, so as not to give orders from above.",
+		"bends closer and speaks low, for one listener only.",
+	},
+	["cls.priest.heal.w33.bedside.043"] = {
+		"steps aside and waves an arm, as if opening a gate: free to go.",
+		"makes a small shooing motion with both hands, and not an unkind one.",
+	},
+	["cls.priest.heal.w33.bedside.044"] = {
+		"wags a finger, notices it, and puts the finger away.",
+		"catches {g:himself|herself} scolding and turns it, badly, into a cough.",
+	},
+	["cls.priest.heal.w33.bedside.045"] = {
+		"tilts {g:his|her} head: well? And waits, with plenty of patience to spare.",
+		"asks a question with {g:his|her} eyebrows alone and waits for any sort of answer.",
+	},
+	["cls.priest.heal.w33.bedside.046"] = {
+		"clicks {g:his|her} tongue, looks it over once more, and grudgingly nods.",
+		"grunts. As bedside manner goes, it's one of the warmer grunts.",
+	},
+	["cls.priest.heal.w33.bedside.047"] = {
+		"murmurs something that is half advice and half lullaby.",
+		"keeps up a low, steady murmur of no importance, and that is the point of it.",
+	},
+	["cls.priest.heal.w33.bedside.048"] = {
+		"asks three questions in a row and waits for none of the answers.",
+		"asks if it hurts, presses, and asks a second time. The answers are compared.",
+	},
+	["cls.priest.heal.w33.bedside.049"] = {
+		"puts on a stern look. It holds for nearly the whole sentence.",
+		"gives the good news and the bad with the same straight face.",
+		"says that will do, in the tone others save for high praise.",
+	},
+	["cls.priest.heal.w33.bid.001"] = {
+		"Put some weight on it. More. There, it holds.",
+		"Lean on it and tell me if it argues.",
+	},
+	["cls.priest.heal.w33.bid.002"] = {
+		"It's going to itch. Leave it alone.",
+		"Scratch that and I'll know.",
+		"No picking at it. I mean it.",
+	},
+	["cls.priest.heal.w33.bid.003"] = {
+		"Where does it still hurt? Point, don't be polite.",
+		"Tell me what's left. The truth, not the brave version.",
+	},
+	["cls.priest.heal.w33.bid.004"] = {
+		"Swear if it helps. I'm not listening.",
+		"Curse as loud as you please. I collect the good ones.",
+	},
+	["cls.priest.heal.w33.bid.005"] = {
+		"Walk first. Run when walking bores you.",
+		"Small steps. The big ones aren't going anywhere.",
+	},
+	["cls.priest.heal.w33.bid.006"] = {
+		"Stop apologizing. Getting hurt isn't rude.",
+		"You owe me no excuses. Just an answer: does it pull?",
+	},
+	["cls.priest.heal.w33.bid.007"] = {
+		"Don't help me. You're terrible at it.",
+		"Let me do my half. Yours is doing nothing.",
+		"Less helping, please. More lying there.",
+	},
+	["cls.priest.heal.w33.bid.008"] = {
+		"Next time, call me sooner.",
+		"Shout early. Shout while it still feels silly to shout.",
+	},
+	["cls.priest.heal.w33.bid.009"] = {
+		"Don't wander off! My prayers have short legs.",
+		"If I can't see you, I can't mend you. Simple as that.",
+	},
+	["cls.priest.heal.w33.bid.010"] = {
+		"Tingling is fine. Numb, you call me.",
+		"If it aches, let it ache. If it goes quiet all at once, come and find me.",
+	},
+	["cls.priest.heal.w33.bid.011"] = {
+		"Loosen whatever's tight.",
+		"Anything that pinches comes off or comes undone. Now, please.",
+	},
+	["cls.priest.heal.w33.bid.012"] = {
+		"Somebody will tell you to put mud on it. Don't.",
+		"No mud, no lard, no cousin's secret ointment. Are we clear?",
+		"Everyone will have a remedy. Nod, and ignore them.",
+	},
+	["cls.priest.heal.w33.bid.013"] = {
+		"Whoever told you to walk it off was wrong.",
+		"Walking it off is how it gets worse. Who invented that?",
+	},
+	["cls.priest.heal.w33.bid.014"] = {
+		"Back two paces. Count three. Then in.",
+		"Give ground a little! It costs nothing.",
+	},
+	["cls.priest.heal.w33.bid.015"] = {
+		"Don't chase it. Let it come to you.",
+		"Let it do the walking!",
+	},
+	["cls.priest.heal.w33.bid.016"] = {
+		"If it opens, press hard and call me. In that order.",
+		"Press first, panic second.",
+	},
+	["cls.priest.heal.w33.bid.017"] = {
+		"Do everything the lazy way for a while.",
+		"Be useless for a bit. You have my permission.",
+		"Let somebody else lift things.",
+	},
+	["cls.priest.heal.w33.bid.018"] = {
+		"Keep talking to me. Anything. Soup, if you like.",
+		"Tell me something dull. I'm in no hurry.",
+	},
+	["cls.priest.heal.w33.bid.019"] = {
+		"Never argue with your healer. Healers remember.",
+		"Save the objections. I work better without them.",
+	},
+	["cls.priest.heal.w33.bid.020"] = {
+		"Think of what you did just before that. Now don't.",
+		"Remember how it happened. Remember it next time, too.",
+	},
+	["cls.priest.heal.w33.bid.021"] = {
+		"Does it pull when you turn? Turn, then.",
+		"Twist a little. Other way. Any complaints?",
+	},
+	["cls.priest.heal.w33.bid.022"] = {
+		"Hotter or colder? Either will do. Nothing at all won't.",
+		"Do you feel that? Say yes or pull a face.",
+	},
+	["cls.priest.heal.w33.bid.023"] = {
+		"Now say it back to me. What did I tell you?",
+		"Repeat after me: slowly. Go on. Slowly.",
+	},
+	["cls.priest.heal.w33.bid.024"] = {
+		"Slower. No, slower than that.",
+		"That's fast. I asked for slow.",
+	},
+	["cls.priest.heal.w33.bid.025"] = {
+		"One trouble, then the next. Which is the worst?",
+		"Worst first. The rest can queue.",
+	},
+	["cls.priest.heal.w33.bid.026"] = {
+		"Don't decide anything important for a while.",
+		"Sign nothing, swear nothing, marry nobody until that settles.",
+	},
+	["cls.priest.heal.w33.bid.027"] = {
+		"I'm asking nicely. I have another way of asking.",
+		"That was the gentle voice. You'd not enjoy the other.",
+	},
+	["cls.priest.heal.w33.bid.028"] = {
+		"When you start feeling invincible, sit down.",
+		"In a while you'll feel splendid. Don't believe it.",
+	},
+	["cls.priest.heal.w33.bid.029"] = {
+		"Hide a hurt from me and I'll only find it later, and crosser.",
+		"Anything else? Think before you say no.",
+		"Out with it. What aren't you telling me?",
+	},
+	["cls.priest.heal.w33.bid.030"] = {
+		"Learn to fall. It'll save me a lot of prayers.",
+		"Falling is a skill. Yours could use practice.",
+	},
+	["cls.priest.heal.w33.bid.031"] = {
+		"Duck first. Courage after.",
+		"Use your head for moving out of the way!",
+	},
+	["cls.priest.heal.w33.bid.032"] = {
+		"Listen to me, not to that racket.",
+		"My voice. Only my voice. Good, now push.",
+		"Never mind the noise. Noise can't cut.",
+	},
+	["cls.priest.heal.w33.bid.033"] = {
+		"You hold, I mend. No swapping.",
+		"Stick to your half of this. Mine's going well.",
+	},
+	["cls.priest.heal.w33.bid.034"] = {
+		"That buys you a little time. Spend it well.",
+		"There, some room for mistakes. Don't use it all.",
+	},
+	["cls.priest.heal.w33.bid.035"] = {
+		"Slow down. It's loud, but it isn't a race.",
+		"Steady. Nobody wins this by hurrying.",
+	},
+	["cls.priest.heal.w33.bid.036"] = {
+		"Guard up! Up. Thank you.",
+		"Cover yourself! I've only so many words.",
+	},
+	["cls.priest.heal.w33.bid.037"] = {
+		"If I say back, you come back. Agreed?",
+		"When I shout, move. Ask why afterward.",
+	},
+	["cls.priest.heal.w33.bid.038"] = {
+		"Find the position that hurts least, and stay in it.",
+		"Lie however you like. There's no proper way.",
+	},
+	["cls.priest.heal.w33.bid.039"] = {
+		"Keep it clean, keep it covered, keep it out of trouble.",
+		"Watch out for dirt now. More than for blades.",
+	},
+	["cls.priest.heal.w33.bid.040"] = {
+		"Eat something. Something that was once a vegetable.",
+		"When did you last have a proper meal? That long?",
+	},
+	["cls.priest.heal.w33.bid.041"] = {
+		"Let the words sink in. Don't push them.",
+		"Don't fight it. It's on your side.",
+	},
+	["cls.priest.heal.w33.bid.042"] = {
+		"Make a new mistake next time. I'm tired of this one.",
+		"Vary it a little. I'd like to learn something too.",
+	},
+	["cls.priest.heal.w33.bid.043"] = {
+		"Finish one thing before you start the next. This is the one thing.",
+		"First you mend. Then the rest of the world.",
+	},
+	["cls.priest.heal.w33.bid.044"] = {
+		"Pretend you're a rock. Rocks are excellent patients.",
+		"Think like furniture for a moment.",
+	},
+	["cls.priest.heal.w33.bid.045"] = {
+		"Say less. It's the tone that gets through.",
+		"Half of it is in the voice. The other half I could say in any language.",
+		"Low and slow, as if there were no hurry anywhere.",
+	},
+	["cls.priest.heal.w33.bid.046"] = {
+		"How do you say be careful so that someone hears it?",
+		"Be careful. The two most useless words I own, and I keep handing them out.",
+	},
+	["cls.priest.heal.w33.bid.047"] = {
+		"Ask something silly. It gives the fright something to do.",
+		"A foolish question is half a remedy. I've a whole stock of them.",
+	},
+	["cls.priest.heal.w33.bid.048"] = {
+		"Give the order as if disobeying were impossible. Now and then it works.",
+		"I have no authority whatsoever. The trick is never to mention it.",
+	},
+	["cls.priest.heal.w33.bid.049"] = {
+		"The hardest thing to prescribe is nothing at all.",
+		"Do nothing, I say, and you'd think I'd asked for a kingdom.",
+		"Rest: free, harmless, and refused by everyone.",
+	},
+	["cls.priest.heal.w33.bid.050"] = {
+		"Two legs or four, they all pretend not to hear the part about resting.",
+		"I talk to everything I mend. Not everything answers. Some of it ought to.",
+	},
+	["cls.priest.heal.w33.bid.051"] = {
+		"raises one finger: wait. The finger stays up for a good while.",
+		"holds up a flat palm, as if stopping a cart, and only slowly lowers it.",
+	},
+	["cls.priest.heal.w33.bid.052"] = {
+		"points at the ground, twice. It means sit, and it isn't a suggestion.",
+		"says one word, down, and folds {g:his|her} arms to wait for it.",
+	},
+	["cls.priest.heal.w33.bid.053"] = {
+		"counts off the instructions on {g:his|her} fingers, runs out of fingers, and starts over.",
+		"lists what not to do. It's a long list, and getting longer.",
+	},
+	["cls.priest.heal.w33.bid.054"] = {
+		"repeats the same instruction, word for word, a little slower.",
+		"says it a third time, in exactly the same tone as the first.",
+	},
+	["cls.priest.heal.w33.bid.055"] = {
+		"mimes sitting, then resting, then, very sternly, not running.",
+		"acts out with two fingers how to walk for a while: slowly.",
+	},
+	["cls.priest.heal.w33.bid.056"] = {
+		"shows with both hands how big a fuss is allowed: about so big.",
+		"demonstrates the proper way to rest, with great conviction, for two whole seconds.",
+		"beckons, stops, and beckons slower: like this, no faster.",
+	},
+	["cls.priest.heal.w33.bill.001"] = {
+		"Bill later! Duck now!",
+		"I charge by the bump, and business is good!",
+	},
+	["cls.priest.heal.w33.bill.002"] = {
+		"My fee: hearing that I was right.",
+		"Pay me in silence. A good long one.",
+	},
+	["cls.priest.heal.w33.bill.003"] = {
+		"A bill? No. I was only going to mention it forever.",
+		"You owe me nothing. I'll remind you of that at every meal.",
+		"It's a gift. The kind one never stops mentioning.",
+	},
+	["cls.priest.heal.w33.bill.004"] = {
+		"That's one ale, and I choose the ale.",
+		"You owe me a drink. Something with a cork in it.",
+		"One drink. Bring the good cups.",
+	},
+	["cls.priest.heal.w33.bill.005"] = {
+		"Itemized: one prayer, two sighs, and a dirty look for free.",
+		"One mending, one lecture. They're sold as a pair.",
+	},
+	["cls.priest.heal.w33.bill.006"] = {
+		"I charge double for excuses.",
+		"Excuses cost extra. Good ones, a little less.",
+	},
+	["cls.priest.heal.w33.bill.007"] = {
+		"Two coppers say you'll be back. Please, ruin me.",
+		"I'll bet you're back before I finish this sent... see?",
+	},
+	["cls.priest.heal.w33.bill.008"] = {
+		"I'd bet on you. Not much. A button.",
+		"I'd put good money on you. Somebody else's.",
+		"The odds on you are poor. I'm in anyway.",
+	},
+	["cls.priest.heal.w33.bill.009"] = {
+		"Promise me ten quiet minutes. Five? Two?",
+		"Give me time to sit down. It's all I ask.",
+		"Could you stay in one piece until I say otherwise?",
+	},
+	["cls.priest.heal.w33.bill.010"] = {
+		"Treat it well for a week and it's yours to keep.",
+		"It's on loan. I want it back without a scratch.",
+	},
+	["cls.priest.heal.w33.bill.011"] = {
+		"I won't say how it happened if you won't say how long I laughed.",
+		"Your secret's safe. Unless the audience is good.",
+	},
+	["cls.priest.heal.w33.bill.012"] = {
+		"A trade: my prayer for your luck. Actually, keep your luck.",
+		"I'd swap places with you, but I've seen your places.",
+	},
+	["cls.priest.heal.w33.bill.013"] = {
+		"Half price if you smile.",
+		"A smile gets a discount. A grunt gets a lecture.",
+	},
+	["cls.priest.heal.w33.bill.014"] = {
+		"I accept apples, cheese, and sincere regret.",
+		"You can pay in cheese. In songs, I'd rather you didn't.",
+		"Pears, if you're out of apples.",
+	},
+	["cls.priest.heal.w33.bill.015"] = {
+		"Deal: you get hurt less, I complain less. I know, I know.",
+		"Cut down on trouble, and I'll cut down on lectures.",
+	},
+	["cls.priest.heal.w33.bill.016"] = {
+		"I'd put it on your account, but I ran out of page.",
+		"Your account? I use it to prop the door open.",
+	},
+	["cls.priest.heal.w33.bill.017"] = {
+		"One day I'll ask you a favor. It will involve carrying things.",
+		"I collect when you least expect it. Usually there's a wardrobe.",
+	},
+	["cls.priest.heal.w33.bill.018"] = {
+		"Flattery is accepted. Start with my voice.",
+		"Compliments go in this ear. The other one's closed.",
+	},
+	["cls.priest.heal.w33.bill.019"] = {
+		"Hundreds of patients, and you're the one I'll complain about.",
+		"After all these years, I can still be surprised. Thank you, I suppose.",
+	},
+	["cls.priest.heal.w33.bill.020"] = {
+		"A count of twenty before the next mishap. Nineteen.",
+		"How long will that last? I'd sooner bet on it than hope.",
+	},
+	["cls.priest.heal.w33.bill.021"] = {
+		"What do I write on the bill? Assorted.",
+		"If I sent bills, I'd need a mule to deliver them.",
+		"Bill: see previous bill.",
+	},
+	["cls.priest.heal.w33.bill.022"] = {
+		"One egg per mending, that's all I'd ask. Hens would fear me.",
+		"Paid in eggs, I'd be rich, and very tired of eggs.",
+	},
+	["cls.priest.heal.w33.bill.023"] = {
+		"I bet myself that wouldn't be needed. I owe me a copper.",
+		"Betting on peace and quiet is how healers go broke.",
+	},
+	["cls.priest.heal.w33.bill.024"] = {
+		"holds out an open palm as if for a coin, then waves the debt away.",
+		"rubs thumb and forefinger together, hopefully, and leaves it there.",
+	},
+	["cls.priest.heal.w33.bill.025"] = {
+		"holds up a finger for each item, and is soon short of fingers.",
+		"writes a long sum on the air with one finger and underlines it twice.",
+	},
+	["cls.priest.heal.w33.bill.026"] = {
+		"calls out a price that nobody can hear over the din.",
+		"shouts something, half advice and half insult, and waves it on its way.",
+	},
+	["cls.priest.heal.w33.bill.027"] = {
+		"draws a small tick in the air, as on a list, and then a question mark.",
+		"pats an imaginary purse, and shakes {g:his|her} head at the weight of it.",
+	},
+	["cls.priest.heal.w33.enough.001"] = {
+		"It'll do. I save the fine work for those who'd notice.",
+		"Passable. Nobody's going to frame it.",
+	},
+	["cls.priest.heal.w33.enough.002"] = {
+		"I can walk and I can complain. That's plenty.",
+		"Good enough to walk on, good enough to argue with.",
+	},
+	["cls.priest.heal.w33.enough.003"] = {
+		"presses two fingers where it hurt, considers, and lets the sleeve fall back over it.",
+		"prods the place, weighs the answer, and pulls the sleeve down.",
+	},
+	["cls.priest.heal.w33.enough.004"] = {
+		"That limp had nearly become my walk.",
+		"I was starting to call that limp a walk.",
+		"One more mile and that limp had a name.",
+	},
+	["cls.priest.heal.w33.enough.005"] = {
+		"I put up with it for as long as I could pretend not to count.",
+		"How long had I put up with that? Long enough to stop noticing the noise I made.",
+	},
+	["cls.priest.heal.w33.enough.006"] = {
+		"Nobody asks a bridge to be handsome. They ask it to take the cart.",
+		"If it takes the cart, it's a good bridge. Same with me.",
+	},
+	["cls.priest.heal.w33.enough.007"] = {
+		"That'll hold until something better comes along.",
+		"Good for now, and now is when I need it.",
+	},
+	["cls.priest.heal.w33.enough.008"] = {
+		"I don't need to be pretty. I need to be here when it's over.",
+		"Handsome later. Upright now.",
+	},
+	["cls.priest.heal.w33.enough.009"] = {
+		"Whatever's left of it, I can carry.",
+		"If any of it stayed behind, it can ride along.",
+		"I'll keep the change.",
+	},
+	["cls.priest.heal.w33.enough.010"] = {
+		"Some aches earn their keep. They tell me which side to lead with.",
+		"I'd leave one ache in, given the choice. As a reminder.",
+	},
+	["cls.priest.heal.w33.enough.011"] = {
+		"Nobody burns the whole woodpile to dry one sock.",
+		"One wet sock, one log. Leave the woodpile be.",
+	},
+	["cls.priest.heal.w33.enough.012"] = {
+		"Stop there. More would be vanity.",
+		"Any further and it's decoration.",
+		"No trimmings.",
+	},
+	["cls.priest.heal.w33.enough.013"] = {
+		"straightens by degrees, like someone testing how much a shelf will take.",
+		"adds {g:his|her} weight little by little, as one loads a doubtful shelf.",
+	},
+	["cls.priest.heal.w33.enough.014"] = {
+		"When is it enough? When I can finish my own sentences.",
+		"Enough is when I can think about something else.",
+	},
+	["cls.priest.heal.w33.enough.015"] = {
+		"If there's a bruise, it can stay. Purple suits me.",
+		"Bruises can stay. They match the belt.",
+	},
+	["cls.priest.heal.w33.enough.016"] = {
+		"Some aches I can step over, like a dog in a doorway. Not that one.",
+		"There are pains I can plan around. That one was doing the planning.",
+	},
+	["cls.priest.heal.w33.enough.017"] = {
+		"nods once, as a cook nods at a sauce that won't get any better.",
+		"gives it the nod a cook gives a passable sauce.",
+	},
+	["cls.priest.heal.w33.enough.018"] = {
+		"That'll do! Now, where was I?",
+		"Enough of that. You were saying?",
+	},
+	["cls.priest.heal.w33.enough.019"] = {
+		"Part of me wants everything back as it was. The rest will take a working arm.",
+		"As it was? Perhaps. Working? Yes.",
+	},
+	["cls.priest.heal.w33.enough.020"] = {
+		"Half a bucket thrown now beats a full one thrown late.",
+		"A bucket doesn't have to be full. It has to reach the fire.",
+	},
+	["cls.priest.heal.w33.enough.021"] = {
+		"lets go of {g:his|her} own elbow finger by finger, as if the arm might change its mind.",
+		"lets go of the arm slowly, and keeps an eye on it.",
+	},
+	["cls.priest.heal.w33.enough.022"] = {
+		"A fence with one crooked post still keeps the goats in.",
+		"One crooked post, and the goats stay put. Good fence.",
+		"Straight enough for goats.",
+	},
+	["cls.priest.heal.w33.enough.023"] = {
+		"Crooked, but it's mine and it moves.",
+		"It moves. I'm not asking it to dance.",
+		"No dancing. Walking, perhaps.",
+	},
+	["cls.priest.heal.w33.enough.024"] = {
+		"Cut around the soft part and keep the apple. It works on people too.",
+		"Nobody throws out an apple for one bruise.",
+	},
+	["cls.priest.heal.w33.enough.025"] = {
+		"For more than this I'd have to lie flat.",
+		"Better than this takes sitting still. So, no.",
+	},
+	["cls.priest.heal.w33.enough.026"] = {
+		"I wanted it perfect, quick and free. I got a shoulder that turns.",
+		"Perfect, quick, free: nobody gets all three.",
+		"The shoulder turns. I withdraw my other demands.",
+	},
+	["cls.priest.heal.w33.enough.027"] = {
+		"rolls one shoulder, then the other, compares the two, and accepts the difference.",
+		"compares left shoulder with right and lets the matter drop.",
+	},
+	["cls.priest.heal.w33.enough.028"] = {
+		"Can it do the next thing? Then I've no more questions for it.",
+		"This body is fit for the next thing. I won't ask about the one after.",
+	},
+	["cls.priest.heal.w33.enough.029"] = {
+		"Creaks, therefore works.",
+		"It creaks. Creaking things last.",
+	},
+	["cls.priest.heal.w33.enough.030"] = {
+		"Two good legs. Some have worn crowns with less.",
+		"Legs, two. Arms, two. I'm rich.",
+	},
+	["cls.priest.heal.w33.enough.031"] = {
+		"tries one step, then a second, and doesn't bother with a third.",
+		"takes two trial steps and seems to need no further proof.",
+	},
+	["cls.priest.heal.w33.enough.032"] = {
+		"Don't polish it. It works.",
+		"It works. Hands off, and I mean mine.",
+	},
+	["cls.priest.heal.w33.enough.033"] = {
+		"Give it a mile, like new boots.",
+		"A mended shoulder sits like a new boot: give it a mile before you curse it.",
+	},
+	["cls.priest.heal.w33.enough.034"] = {
+		"tugs {g:his|her} belt straight, tests it with a thumb, and leaves the rest as it is.",
+		"puts the belt straight and lets the rest stay crooked.",
+	},
+	["cls.priest.heal.w33.enough.035"] = {
+		"squints like a mason judging whether the wall wants one more row.",
+		"eyes the result with a mason's squint.",
+	},
+	["cls.priest.heal.w33.enough.036"] = {
+		"reaches for the sore place a second time, stops halfway, and finds the hand something better to do.",
+		"starts to check it twice, and lets once be enough.",
+	},
+	["cls.priest.heal.w33.enough.037"] = {
+		"wiggles every finger in turn and arrives at the expected number.",
+		"shakes out one hand, then the other: a matching pair, near enough.",
+	},
+	["cls.priest.heal.w33.enough.038"] = {
+		"pats {g:his|her} own shoulder twice, the way one pats a mule that has agreed to go on.",
+		"thanks the shoulder with a pat fit for a mule.",
+	},
+	["cls.priest.heal.w33.flesh.001"] = {
+		"It itches. I have never been so pleased to itch.",
+		"The itch has started. Something is moving, then.",
+		"Itching already. Don't scratch.",
+	},
+	["cls.priest.heal.w33.flesh.002"] = {
+		"scratches all around the mended spot, never quite on it.",
+		"lifts a fingernail toward the itch, and hides that hand behind {g:his|her} back.",
+	},
+	["cls.priest.heal.w33.flesh.003"] = {
+		"Ow. Ow. Oh. That's better.",
+		"Ow! No, carry on. That's it working.",
+		"Ow. Fine. Ow. Fine.",
+	},
+	["cls.priest.heal.w33.flesh.004"] = {
+		"It pulls, like a shirt buttoned one hole wrong.",
+		"Everything under the skin has moved a finger to the left.",
+	},
+	["cls.priest.heal.w33.flesh.005"] = {
+		"It was in the ribs a moment ago. Now it's in the hip. Where is it going?",
+		"The ache has packed up and moved two ribs down.",
+	},
+	["cls.priest.heal.w33.flesh.006"] = {
+		"All this time I was nursing the wrong spot. It's a palm's width lower.",
+		"Wrong spot. Lower. That one.",
+	},
+	["cls.priest.heal.w33.flesh.007"] = {
+		"A tooth aches, now that the rest has gone quiet. It was waiting its turn.",
+		"And now the tooth. Of course, the tooth.",
+	},
+	["cls.priest.heal.w33.flesh.008"] = {
+		"runs {g:his|her} tongue along {g:his|her} teeth, counting, and seems content with the total.",
+		"pushes at a loose tooth with the tongue. It pushes back.",
+	},
+	["cls.priest.heal.w33.flesh.009"] = {
+		"Teeth: all present. One of them is offended.",
+		"No hard crusts for a while, thank you.",
+	},
+	["cls.priest.heal.w33.flesh.010"] = {
+		"First it goes numb. Then it remembers whose it is.",
+		"Numb, then prickling, then far too awake.",
+	},
+	["cls.priest.heal.w33.flesh.011"] = {
+		"Pins and needles, all the way down to the heel. Ugh.",
+		"My foot's asleep. Of all the times.",
+	},
+	["cls.priest.heal.w33.flesh.012"] = {
+		"Two ribs are having words with each other, and I'm between them.",
+		"Something in my ribs just clicked. Was that good?",
+		"Click. A good click or a bad click?",
+	},
+	["cls.priest.heal.w33.flesh.013"] = {
+		"Did anyone else hear that? That was my shoulder.",
+		"That crack was me. It's fine. I think.",
+	},
+	["cls.priest.heal.w33.flesh.014"] = {
+		"It leaves a small dent. I'll know where to find it.",
+		"The hurt goes, and leaves its outline behind.",
+		"Gone, except for the edges.",
+	},
+	["cls.priest.heal.w33.flesh.015"] = {
+		"presses the mended place with a thumb, winces, and presses once more to be sure.",
+		"pokes at the sore spot. Then pokes it harder.",
+	},
+	["cls.priest.heal.w33.flesh.016"] = {
+		"New skin. It feels every fold of the sleeve.",
+		"This skin knows nothing of the world. It minds even the cloth.",
+		"New skin. Everything is news to it.",
+	},
+	["cls.priest.heal.w33.flesh.017"] = {
+		"lifts the sleeve away from the tender place and lets it hang loose.",
+		"rolls one sleeve up past the elbow, clear of the skin that smarts.",
+	},
+	["cls.priest.heal.w33.flesh.018"] = {
+		"Why does my knee tingle, when it's the arm I mended?",
+		"I mend the arm and the knee answers. Who drew this map?",
+	},
+	["cls.priest.heal.w33.flesh.019"] = {
+		"I have a muscle there? I have a muscle there.",
+		"There's a muscle under the shoulder blade I'd never been introduced to.",
+		"So that's what a shoulder blade is for.",
+	},
+	["cls.priest.heal.w33.flesh.020"] = {
+		"Found it. That's the spot. Nobody touch it.",
+		"That's the place. With some chalk I'd draw a circle round it.",
+	},
+	["cls.priest.heal.w33.flesh.021"] = {
+		"That will go purple, then green, then the yellow of old paper.",
+		"Purple soon, then green. I'm a painter's rag.",
+	},
+	["cls.priest.heal.w33.flesh.022"] = {
+		"The swelling leaves like a crowd after a speech: grumbling.",
+		"Less swollen. I have knuckles after all.",
+	},
+	["cls.priest.heal.w33.flesh.023"] = {
+		"Ha! I can feel my fingers!",
+		"My arm's back! Did you miss it?",
+	},
+	["cls.priest.heal.w33.flesh.024"] = {
+		"That leg was useful. I've taken it back.",
+		"Hands off! That rib was in use!",
+	},
+	["cls.priest.heal.w33.flesh.025"] = {
+		"It burns going in. I count the bones it passes.",
+		"Every wound hurts me twice: when it opens, and when it heals.",
+		"So that's where a nerve still lives.",
+	},
+	["cls.priest.heal.w33.flesh.026"] = {
+		"The cure stings more than the cut did. As ever.",
+		"Smoke? That's only me, mending.",
+	},
+	["cls.priest.heal.w33.flesh.027"] = {
+		"goes rigid, jaw locked, as the mending burns its way in.",
+		"holds the cloth away from {g:his|her} smoking skin, and waits.",
+	},
+	["cls.priest.heal.w33.flesh.028"] = {
+		"The flesh closes over places I thought I had finished with.",
+		"Dead flesh, and it still learns. Stubborn thing.",
+	},
+	["cls.priest.heal.w33.flesh.029"] = {
+		"Is that finger mine? It is now.",
+		"Look down, would you? Am I missing a finger?",
+	},
+	["cls.priest.heal.w33.flesh.030"] = {
+		"A deep breath goes to the bottom and finds nothing sharp there.",
+		"I can breathe in past the count of four.",
+	},
+	["cls.priest.heal.w33.flesh.031"] = {
+		"Breathing in: fine. Breathing out: fine. Laughing: don't.",
+		"Nobody be funny. My ribs can't take it.",
+	},
+	["cls.priest.heal.w33.flesh.032"] = {
+		"takes a careful breath, stops halfway, and dares the other half.",
+		"breathes in by inches, like someone entering cold water.",
+	},
+	["cls.priest.heal.w33.flesh.033"] = {
+		"My pulse has moved into the wound and is knocking from inside.",
+		"The wound has its own heartbeat. It's slowing.",
+	},
+	["cls.priest.heal.w33.flesh.034"] = {
+		"Give me a moment. My heart's in my ear.",
+		"That's my own pulse, and it's off the beat.",
+	},
+	["cls.priest.heal.w33.flesh.035"] = {
+		"Why does mending make me hungry?",
+		"The flesh closes and the stomach opens. Every time.",
+	},
+	["cls.priest.heal.w33.flesh.036"] = {
+		"shivers once, from the neck down, as the mending settles.",
+		"rubs the gooseflesh from both arms.",
+	},
+	["cls.priest.heal.w33.flesh.037"] = {
+		"This scar will pucker, like a mouth about to object.",
+		"A scar shaped like a comma. To be continued, then.",
+	},
+	["cls.priest.heal.w33.flesh.038"] = {
+		"compares two scars on the same forearm, and seems to prefer the older.",
+		"runs a thumb along the fresh scar, as if to smooth it flat.",
+	},
+	["cls.priest.heal.w33.flesh.039"] = {
+		"My hand went to the place before I knew it hurt.",
+		"The hand knew first. The head is only now catching up.",
+		"How long has my hand been there?",
+	},
+	["cls.priest.heal.w33.flesh.040"] = {
+		"Mending tastes of iron. Why does it always taste of iron?",
+		"Copper on the tongue. It took, then.",
+	},
+	["cls.priest.heal.w33.flesh.041"] = {
+		"The ringing thins out, and behind it there's the world.",
+		"One ear is back. The other is thinking it over.",
+	},
+	["cls.priest.heal.w33.flesh.042"] = {
+		"What? Say it on this side.",
+		"Louder, please. That ear's still mending.",
+	},
+	["cls.priest.heal.w33.flesh.043"] = {
+		"Two of everything. One of everything. Good, one.",
+		"The edges of things have stopped wandering about.",
+	},
+	["cls.priest.heal.w33.flesh.044"] = {
+		"covers one eye, then the other, and compares.",
+		"blinks hard, counts {g:his|her} own fingers, and nods.",
+	},
+	["cls.priest.heal.w33.flesh.045"] = {
+		"It hurts less when I stop asking it.",
+		"Leave it alone and it forgets.",
+		"Don't think about the knee. The knee. Blast.",
+	},
+	["cls.priest.heal.w33.flesh.046"] = {
+		"How, exactly? Not sharp, not deep. A nail coming up through a boot.",
+		"Where? Here. How? Like a pebble in a shoe, only in the hip.",
+	},
+	["cls.priest.heal.w33.flesh.047"] = {
+		"Pain is a poor witness. All it ever says is here, here, here.",
+		"Here, it says. Here. Yes, I heard you.",
+	},
+	["cls.priest.heal.w33.flesh.048"] = {
+		"The edges are looking for each other.",
+		"The two sides of the cut are shaking hands.",
+		"It's closing from one end, like a purse.",
+	},
+	["cls.priest.heal.w33.flesh.049"] = {
+		"watches the skin draw together with the interest of someone watching ants.",
+		"leans in to see it close, face almost touching.",
+	},
+	["cls.priest.heal.w33.flesh.050"] = {
+		"That is disgusting. And fascinating. Mostly disgusting.",
+		"Don't watch it closing. I just did.",
+	},
+	["cls.priest.heal.w33.flesh.051"] = {
+		"Whose elbow is this bony? Mine, it turns out.",
+		"What a sharp elbow. I've been going about armed.",
+	},
+	["cls.priest.heal.w33.flesh.052"] = {
+		"The body had already begun by itself. I only hurried it along.",
+		"It was closing anyway. I gave it a push.",
+	},
+	["cls.priest.heal.w33.flesh.053"] = {
+		"I hold my ribs like a cracked cup, and never notice doing it.",
+		"Hands off the ribs. You're no cracked cup.",
+	},
+	["cls.priest.heal.w33.flesh.054"] = {
+		"discovers one arm still wrapped around {g:his|her} middle, and lets it go.",
+		"unfolds an arm from {g:his|her} own side, with the air of not knowing who put it there.",
+	},
+	["cls.priest.heal.w33.flesh.055"] = {
+		"I can unclench now. Teeth. Hands. Toes, even.",
+		"When did I clench all that?",
+	},
+	["cls.priest.heal.w33.flesh.056"] = {
+		"Not that side! I've only just done that side!",
+		"Try the left. The right is still wet paint.",
+	},
+	["cls.priest.heal.w33.flesh.057"] = {
+		"keeps the mended side turned away from the enemy.",
+		"tucks one arm tight against {g:his|her} side and faces the foe at a slant.",
+	},
+	["cls.priest.heal.w33.flesh.058"] = {
+		"It hardly hurts. It's waiting for me to stop.",
+		"I'll feel this when I stand still. So, keep moving.",
+	},
+	["cls.priest.heal.w33.flesh.059"] = {
+		"A body is mostly parts you haven't noticed.",
+		"I'd forgotten my left heel existed. It has reminded me.",
+	},
+	["cls.priest.heal.w33.flesh.060"] = {
+		"The small toe. All that fuss, and it's the small toe.",
+		"Of all the places. The toe.",
+	},
+	["cls.priest.heal.w33.flesh.061"] = {
+		"The mended part is stiff with me, like a guest at table.",
+		"Hello, skin. You're new.",
+	},
+	["cls.priest.heal.w33.flesh.062"] = {
+		"flinches from {g:his|her} own fingertips, and glares at them.",
+		"reaches for the sore place, stops short, and goes around it.",
+	},
+	["cls.priest.heal.w33.flesh.063"] = {
+		"What cold fingers. I do apologize to myself.",
+		"Cold hands! Whose are... oh.",
+	},
+	["cls.priest.heal.w33.flesh.064"] = {
+		"It's the skin that complains. The bone says nothing, and I trust the bone.",
+		"The bone is quiet. Good. Bones don't exaggerate.",
+	},
+	["cls.priest.heal.w33.flesh.065"] = {
+		"The loud one has gone quiet. Now I hear the small ones behind it.",
+		"The big ache's gone silent. Hello, little ones.",
+	},
+	["cls.priest.heal.w33.flesh.066"] = {
+		"The body forgives faster than I do.",
+		"The leg has forgiven already. I haven't.",
+	},
+	["cls.priest.heal.w33.giving.001"] = {
+		"It isn't goodness. I just can't stand to watch.",
+		"Some people can see a hurt and walk by. I'd love to know how.",
+		"Looking away? I've tried. Didn't take.",
+	},
+	["cls.priest.heal.w33.giving.002"] = {
+		"I'm not waiting for a thank-you. I'm just standing here.",
+		"If no thanks come I'll notice, and then be cross with myself for noticing.",
+	},
+	["cls.priest.heal.w33.giving.003"] = {
+		"Thanks make me study my boots.",
+		"When somebody thanks me, I never know what to do with my arms.",
+		"Thank me and I turn into a plank.",
+	},
+	["cls.priest.heal.w33.giving.004"] = {
+		"How many does that make? Don't. Leave it.",
+		"No tally. The moment I keep one, I'll start expecting something.",
+		"Numbers are for tax collectors.",
+	},
+	["cls.priest.heal.w33.giving.005"] = {
+		"Being needed is pleasant. That's how they catch you.",
+		"Someone's in trouble and off I trot, like a dog to a whistle.",
+	},
+	["cls.priest.heal.w33.giving.006"] = {
+		"One of these days I'll learn to say no.",
+		"I should set a limit. Then I should find someone to enforce it.",
+		"I'll practice refusing on something small. A biscuit, perhaps.",
+	},
+	["cls.priest.heal.w33.giving.007"] = {
+		"Great feelings? I was wondering where I'd left my bag.",
+		"Halfway through the good deed I remembered an unlaced boot.",
+	},
+	["cls.priest.heal.w33.giving.008"] = {
+		"Neat job. I'm allowed to think so, quietly.",
+		"Good work, that. I'd love one person who knew enough to say it.",
+		"Tidy. Very tidy. Enough of that.",
+	},
+	["cls.priest.heal.w33.giving.009"] = {
+		"Careful. That was almost smugness.",
+		"I can feel myself looking pleased. Put it away.",
+	},
+	["cls.priest.heal.w33.giving.010"] = {
+		"Nobody asks my name. I rather like that.",
+		"Half the people I've helped couldn't pick me out of a crowd. Good.",
+	},
+	["cls.priest.heal.w33.giving.011"] = {
+		"Given in a bad mood. It worked anyway.",
+		"A grudging prayer does as well as a sweet one. Don't tell the sweet ones.",
+		"I grumbled the whole way through.",
+	},
+	["cls.priest.heal.w33.giving.012"] = {
+		"No time for reasons. Give.",
+		"Why am I doing this? Ask me when it's over.",
+		"Doubts later. Form a line.",
+	},
+	["cls.priest.heal.w33.giving.013"] = {
+		"First thought: me. Second thought: oh, very well.",
+		"It could have gone to me. I did think of it, which isn't pretty.",
+	},
+	["cls.priest.heal.w33.giving.014"] = {
+		"Off goes my good work, on somebody else's legs.",
+		"I'd like to hang a little sign on it: careful, that took effort.",
+	},
+	["cls.priest.heal.w33.giving.015"] = {
+		"Given is given. I don't choose how it's spent.",
+		"They may go and do something foolish with it. I can't hold the reins as well.",
+	},
+	["cls.priest.heal.w33.giving.016"] = {
+		"Like lending a good cloak. I know I won't see it come home.",
+		"A loan with no date. A gift, I suppose.",
+	},
+	["cls.priest.heal.w33.giving.017"] = {
+		"Years ago I wanted thanks. Then pay. Now a chair would do.",
+		"With the years the wish list gets short. A chair. A door that shuts.",
+	},
+	["cls.priest.heal.w33.giving.018"] = {
+		"Charity makes me hungry. No creed warns you.",
+		"After that I could eat a whole wheel of cheese. With the rind.",
+	},
+	["cls.priest.heal.w33.giving.019"] = {
+		"Dead, and still looking after people. So much for retiring.",
+		"The dead are supposed to lie quiet. Look at me, fussing.",
+	},
+	["cls.priest.heal.w33.giving.020"] = {
+		"Cheap? Let them think it was cheap.",
+		"Nobody asks the healer how it's going. I'd only say fine.",
+	},
+	["cls.priest.heal.w33.giving.021"] = {
+		"waves away thanks that nobody has offered yet.",
+		"lifts a palm to stop a thank-you, whether or not one was coming.",
+	},
+	["cls.priest.heal.w33.giving.022"] = {
+		"starts counting on {g:his|her} fingers, then folds them shut.",
+		"opens a hand to keep count of something, and makes a fist of it.",
+	},
+	["cls.priest.heal.w33.giving.023"] = {
+		"looks into an empty palm as though the change were short.",
+		"turns up a palm, finds nothing in it, and seems to have expected that.",
+	},
+	["cls.priest.heal.w33.giving.024"] = {
+		"gives the nod a mason gives a finished wall.",
+		"looks over the work like a mason in front of a wall, and adds nothing.",
+	},
+	["cls.priest.heal.w33.giving.025"] = {
+		"steps back, so as not to be thanked at close range.",
+		"finds something to study in the distance until any danger of thanks has passed.",
+	},
+	["cls.priest.heal.w33.giving.026"] = {
+		"gives without looking, already turning toward the next trouble.",
+		"hands out the prayer like bread in a siege: no time to see who's eating.",
+	},
+	["cls.priest.heal.w33.giving.027"] = {
+		"smiles at nobody, notices, and stops.",
+		"allows {g:himself|herself} half a smile and puts the other half away.",
+	},
+	["cls.priest.heal.w33.giving.028"] = {
+		"pushes both sleeves back up. There is always somebody.",
+		"rolls up a sleeve that had slipped, as if there were more of the job to come.",
+	},
+	["cls.priest.heal.w33.giving.029"] = {
+		"hums two notes, no more, like someone back from an errand.",
+		"goes quiet, in the manner of someone who has put down a full tray.",
+	},
+	["cls.priest.heal.w33.giving.030"] = {
+		"looks away first, as if caught giving.",
+		"glances across, then elsewhere, as one does when a present is being opened.",
+	},
+	["cls.priest.heal.w33.giving.031"] = {
+		"shrugs, as though it had only been lying about.",
+		"makes a small gesture: have it, it was in the way.",
+		"flaps a hand: it was nothing much.",
+	},
+	["cls.priest.heal.w33.giving.032"] = {
+		"shares it out like the last loaf, with the crowd looking on.",
+		"keeps one arm tucked close, saving a little for whoever calls next.",
+	},
+	["cls.priest.heal.w33.giving.033"] = {
+		"bows very slightly, to the work rather than to anyone.",
+		"dips {g:his|her} chin once, like a clerk closing a small account.",
+	},
+	["cls.priest.heal.w33.giving.034"] = {
+		"You owe me nothing. Don't go inventing a debt.",
+		"No debt. I'd only lose the paper.",
+	},
+	["cls.priest.heal.w33.giving.035"] = {
+		"Save your thanks. I never know what to say back.",
+		"Thank me later. Or don't. I'll manage.",
+	},
+	["cls.priest.heal.w33.giving.036"] = {
+		"Keep it. I wasn't using it.",
+		"That was mine, and now it's yours. Funny arrangement.",
+		"Have it. I've no shelf for it.",
+	},
+	["cls.priest.heal.w33.giving.037"] = {
+		"Tell them it was a tall stranger. I've always wanted to be tall.",
+		"No need to mention me. If you must, get the name right.",
+	},
+	["cls.priest.heal.w33.giving.038"] = {
+		"Nothing personal. I do this to everyone.",
+		"I'd have done it for anybody. Try not to be offended.",
+	},
+	["cls.priest.heal.w33.giving.039"] = {
+		"Don't pay me back. Surprise somebody else with it.",
+		"Even? Who wants to be even? Help the next one you find.",
+	},
+	["cls.priest.heal.w33.giving.040"] = {
+		"Kind, me? Don't spread it. There'll be a line.",
+		"I'm not kind. I'm nearby.",
+	},
+	["cls.priest.heal.w33.giving.041"] = {
+		"How many is that? I refuse to know.",
+		"I'm not counting. These fingers are up for another reason.",
+	},
+	["cls.priest.heal.w33.giving.042"] = {
+		"Don't apologize. This is what I'm for.",
+		"Keep your sorry. I've nowhere to put it.",
+	},
+	["cls.priest.heal.w33.giving.043"] = {
+		"Next time, ask. I don't mind being asked.",
+		"You're allowed to call me, you know. I do come.",
+	},
+	["cls.priest.heal.w33.giving.044"] = {
+		"Yours! Don't thank me, use it!",
+		"Take it! I'll worry about me later!",
+	},
+	["cls.priest.heal.w33.giving.045"] = {
+		"Somebody has to like this work. I'm told it's me.",
+		"Yes, I chose this. Yes, with a clear head.",
+	},
+	["cls.priest.heal.w33.giving.046"] = {
+		"No applause. Well. A little.",
+		"I'll be over here, being modest.",
+	},
+	["cls.priest.heal.w33.giving.047"] = {
+		"No use keeping it in a jar.",
+		"That's what it's for. It doesn't improve in a cupboard.",
+	},
+	["cls.priest.heal.w33.grumble.001"] = {
+		"Ow. No, go on. Ow. I said go on.",
+		"I'm not complaining. I'm narrating.",
+		"Ouch. That's my whole report.",
+	},
+	["cls.priest.heal.w33.grumble.002"] = {
+		"The skin closes. The sleeve, of course, doesn't.",
+		"A prayer for elbows, and nothing at all for sleeves. Who planned this?",
+		"This sleeve is past praying for.",
+	},
+	["cls.priest.heal.w33.grumble.003"] = {
+		"I'd never let anyone else get away with this much whining.",
+		"So much fuss for one rib. Anyone else, I'd have told to stop by now.",
+	},
+	["cls.priest.heal.w33.grumble.004"] = {
+		"That noise was the boots.",
+		"Nobody heard a squeak. Nobody. Thank you.",
+		"I did not yelp. I prayed, suddenly and very high.",
+	},
+	["cls.priest.heal.w33.grumble.005"] = {
+		"And a button gone. That I can't pray back.",
+		"The rib will forgive me. The button is lost for good.",
+	},
+	["cls.priest.heal.w33.grumble.006"] = {
+		"If I'd paid for this, I'd ask for a chair at least.",
+		"No chair, no soup, no kind word. What sort of care is this?",
+	},
+	["cls.priest.heal.w33.grumble.007"] = {
+		"Stupid elbow. Not you, the other one.",
+		"Two knees and one head. Somebody was cutting corners.",
+	},
+	["cls.priest.heal.w33.grumble.008"] = {
+		"Do you mind? I'm being difficult with my healer.",
+		"One complaint at a time! The shoulder was first.",
+	},
+	["cls.priest.heal.w33.grumble.009"] = {
+		"That was my good sleeve!",
+		"Aim for the old boots next time, would you?",
+	},
+	["cls.priest.heal.w33.grumble.010"] = {
+		"This bruise is bigger than my whole plan was.",
+		"That one deserves a name. Something pompous.",
+		"As bruises go, I'm almost proud.",
+	},
+	["cls.priest.heal.w33.grumble.011"] = {
+		"Oh good, the toe as well. The toe always wants to join in.",
+		"No one asked the toe.",
+	},
+	["cls.priest.heal.w33.grumble.012"] = {
+		"tugs a torn sleeve over {g:his|her} elbow, as if nobody would notice the sleeve.",
+		"holds up a ruined cuff and gives it a short, respectful silence.",
+	},
+	["cls.priest.heal.w33.grumble.013"] = {
+		"waves away advice that nobody has offered.",
+		"opens {g:his|her} mouth to complain, finds no one to blame but {g:himself|herself}, and closes it.",
+	},
+	["cls.priest.heal.w33.grumble.014"] = {
+		"My back has opinions. Long ones.",
+		"The knee blames the hip, and the hip blames me.",
+	},
+	["cls.priest.heal.w33.grumble.015"] = {
+		"Whoever invented ribs made far too many.",
+		"Ribs. So many of them, and not one with any sense.",
+	},
+	["cls.priest.heal.w33.grumble.016"] = {
+		"pretends to be examining a boot until the sting passes.",
+		"hums loudly over the sore part, as though that ever fooled anyone.",
+	},
+	["cls.priest.heal.w33.grumble.017"] = {
+		"Left foot, I'm very disappointed in you.",
+		"To whichever leg started this: I know it was you.",
+	},
+	["cls.priest.heal.w33.grumble.018"] = {
+		"I'll be insufferable about this for a while.",
+		"I intend to mention this shoulder at every opportunity.",
+	},
+	["cls.priest.heal.w33.grumble.019"] = {
+		"I'm sulking. I'm allowed; I checked with the healer.",
+		"Now for a long, well-deserved sulk.",
+	},
+	["cls.priest.heal.w33.grumble.020"] = {
+		"I heard that rib. I'm choosing to ignore that rib.",
+		"Rib, you've had your say.",
+	},
+	["cls.priest.heal.w33.grumble.021"] = {
+		"I'd like it known that I objected.",
+		"That was uncalled for! Effective, but uncalled for.",
+	},
+	["cls.priest.heal.w33.grumble.022"] = {
+		"finds time, in the middle of everything, to look deeply offended.",
+		"shakes a limp cuff at the foe like a piece of evidence.",
+	},
+	["cls.priest.heal.w33.grumble.023"] = {
+		"Itchy, crooked and ungrateful. The arm, I mean.",
+		"The arm works. It's only being spiteful.",
+	},
+	["cls.priest.heal.w33.grumble.024"] = {
+		"Cold fingers! Whose are these? Ah. Mine.",
+		"Could the healer warm those fingers first? No? Charming.",
+	},
+	["cls.priest.heal.w33.grumble.025"] = {
+		"I've had gentler treatment from a flight of stairs.",
+		"Careful! That's me you're working on.",
+	},
+	["cls.priest.heal.w33.grumble.026"] = {
+		"The boots are fine. Naturally. I hate these boots.",
+		"Everything I like gets torn. The ugly belt will last forever.",
+	},
+	["cls.priest.heal.w33.grumble.027"] = {
+		"It's fine. It's fine. Is it supposed to click?",
+		"That click is new.",
+		"Nobody told me shoulders came with sound.",
+	},
+	["cls.priest.heal.w33.grumble.028"] = {
+		"Was that so hard? Yes, thank you for asking.",
+		"Was it worth all that fuss? I stand by the fuss.",
+	},
+	["cls.priest.heal.w33.grumble.029"] = {
+		"Not that shoulder! I'd only just talked it round.",
+		"I just fixed that! Have you no respect for work?",
+	},
+	["cls.priest.heal.w33.grumble.030"] = {
+		"Make a note: complain later, at length.",
+		"Whine later. Duck now.",
+	},
+	["cls.priest.heal.w33.grumble.031"] = {
+		"A hole in the sleeve, and of course it's the side that shows.",
+		"Call it a summer sleeve.",
+		"This tear adds character. To the sleeve, I mean.",
+	},
+	["cls.priest.heal.w33.grumble.032"] = {
+		"I'd complain to whoever looks after this body, but I fear it's me.",
+		"Who's been looking after this body? Nobody, clearly.",
+	},
+	["cls.priest.heal.w33.grumble.033"] = {
+		"That's better. Now the stomach has questions.",
+		"Sore and hungry. I've only got a prayer for one of them.",
+	},
+	["cls.priest.heal.w33.grumble.034"] = {
+		"Dead, and the thing still stings. Typical.",
+		"I died once already. You'd think that would settle the aches.",
+	},
+	["cls.priest.heal.w33.grumble.035"] = {
+		"The mending stings worse than the damage. Someone must have found that funny.",
+		"Spare parts. I keep asking for spare parts.",
+	},
+	["cls.priest.heal.w33.grumble.036"] = {
+		"Sorry, ribs. That was my idea.",
+		"I owe this shoulder an apology and a quiet week.",
+	},
+	["cls.priest.heal.w33.grumble.037"] = {
+		"keeps up a low, steady grumbling, like a kettle with a grievance.",
+		"holds a brief argument with {g:his|her} ankle and appears to lose.",
+	},
+	["cls.priest.heal.w33.grumble.038"] = {
+		"Did I ask for comments? Body, be quiet.",
+		"Quiet, down there. Yes, the ankle.",
+	},
+	["cls.priest.heal.w33.grumble.039"] = {
+		"I dressed for prayer. I should have dressed for accidents.",
+		"Cloth. Who looks at a dangerous world and says: cloth?",
+	},
+	["cls.priest.heal.w33.grumble.040"] = {
+		"Why is it always the good arm?",
+		"I had one elbow I was happy with. One.",
+	},
+	["cls.priest.heal.w33.joint.001"] = {
+		"Later it can hurt. Now it only has to bend.",
+		"Does it bend? It bends. That will do.",
+	},
+	["cls.priest.heal.w33.joint.002"] = {
+		"shakes the numbness out of one arm without taking {g:his|her} eyes off the foe.",
+		"shifts {g:his|her} weight off the bad leg, then, carefully, back onto it.",
+	},
+	["cls.priest.heal.w33.joint.003"] = {
+		"The legs wanted to leave. Now they've agreed to stay.",
+		"My knees have stopped voting to sit down.",
+	},
+	["cls.priest.heal.w33.joint.004"] = {
+		"bends one knee, listens to it, and bends it once more.",
+		"tries the knee. The knee has an opinion.",
+	},
+	["cls.priest.heal.w33.joint.005"] = {
+		"The shoulder goes round, with a grain of sand in it.",
+		"Sand in the shoulder. It turns, though.",
+	},
+	["cls.priest.heal.w33.joint.006"] = {
+		"Up, down, round. It squeaks, but it goes.",
+		"Arm up. Arm down. Arm accepted.",
+	},
+	["cls.priest.heal.w33.joint.007"] = {
+		"I never gave the thumb much thought. I do now.",
+		"Everything needs a thumb. Everything.",
+		"Forgive me, thumb. I took you for granted.",
+	},
+	["cls.priest.heal.w33.joint.008"] = {
+		"touches thumb to each fingertip, out and back, lips moving.",
+		"folds the thumb in, folds it out, frowns, and folds it in.",
+	},
+	["cls.priest.heal.w33.joint.009"] = {
+		"All the fingers answer. The little one takes its time.",
+		"Little finger? Little finger! Ah, found you.",
+	},
+	["cls.priest.heal.w33.joint.010"] = {
+		"Old aches always speak first. New hurts wait behind them.",
+		"That old place in the hip. It never misses a mending.",
+	},
+	["cls.priest.heal.w33.joint.011"] = {
+		"After years of mending it, this shoulder and I are old neighbors.",
+		"I know this shoulder's moods. Years of them.",
+	},
+	["cls.priest.heal.w33.joint.012"] = {
+		"Over the years that knee has been mended more often than my boots.",
+		"That knee and I haven't spoken in years.",
+	},
+	["cls.priest.heal.w33.joint.013"] = {
+		"spares one leg out of years of habit, tries it, and stops sparing it.",
+		"rubs, from long habit, the wrong shoulder.",
+	},
+	["cls.priest.heal.w33.joint.014"] = {
+		"I'm still limping. Nobody told the leg.",
+		"The limp stays on after its reason has left.",
+		"Stop limping. It's over.",
+	},
+	["cls.priest.heal.w33.joint.015"] = {
+		"That's no limp. I'm walking thoughtfully.",
+		"Call it a limp, if you must.",
+	},
+	["cls.priest.heal.w33.joint.016"] = {
+		"I've been standing like a question mark. Straighten up.",
+		"Shoulders back. Chin up. Ow. Chin down.",
+		"Stop hunching. The back works. Use it.",
+	},
+	["cls.priest.heal.w33.joint.017"] = {
+		"straightens up bone by bone, like someone stacking plates.",
+		"unbends with care, one hand at the small of the back.",
+	},
+	["cls.priest.heal.w33.joint.018"] = {
+		"My neck turns left like a gate, and right like a wall.",
+		"Neck: left yes, right no. Left it is.",
+	},
+	["cls.priest.heal.w33.joint.019"] = {
+		"The elbow bends one way only. I checked. That's correct.",
+		"Elbow: forward yes, backward no. Perfect.",
+	},
+	["cls.priest.heal.w33.joint.020"] = {
+		"The ankle holds, so long as I don't tell it I'm leaning.",
+		"Lean gently. Don't let the ankle notice.",
+	},
+	["cls.priest.heal.w33.joint.021"] = {
+		"sets one foot down as if the ground were hot, then sets it down properly.",
+		"stands on one leg, heron-fashion, before trusting the other.",
+		"tries the heel first, then the toes.",
+	},
+	["cls.priest.heal.w33.joint.022"] = {
+		"The hip settled with a thump I felt in my teeth.",
+		"Something in the hip has gone back where it lives.",
+	},
+	["cls.priest.heal.w33.joint.023"] = {
+		"Ba. Be. Bo. Good, the jaw works.",
+		"Shovel. Basket. Marmalade. The jaw's fine.",
+	},
+	["cls.priest.heal.w33.joint.024"] = {
+		"works {g:his|her} jaw from side to side, like someone chewing on a hard word.",
+		"opens and shuts {g:his|her} mouth, silent as a fish.",
+	},
+	["cls.priest.heal.w33.joint.025"] = {
+		"Toes? I can't see them, but they've sent word.",
+		"Big toe, move. Good toe.",
+		"All toes accounted for.",
+	},
+	["cls.priest.heal.w33.joint.026"] = {
+		"I can make a fist. I won't. But I can.",
+		"Look: a fist. It even shakes a little.",
+	},
+	["cls.priest.heal.w33.joint.027"] = {
+		"There's a plank where my back should be.",
+		"My back bends like a door.",
+		"Bend? Don't be absurd, says my back.",
+	},
+	["cls.priest.heal.w33.joint.028"] = {
+		"If I drop something, it stays dropped.",
+		"Whatever falls now belongs to the ground.",
+	},
+	["cls.priest.heal.w33.joint.029"] = {
+		"reaches for {g:his|her} boot, gets as far as the knee, and pretends that was the plan.",
+		"tries to touch {g:his|her} toes, and settles for the knees.",
+	},
+	["cls.priest.heal.w33.joint.030"] = {
+		"One shoulder sits higher than the other. Or did it always?",
+		"Was I always this crooked?",
+		"Uneven. Perhaps I always was.",
+	},
+	["cls.priest.heal.w33.joint.031"] = {
+		"Weight on the good side. It will pass for a stance.",
+		"Lean left. Call it a stance.",
+	},
+	["cls.priest.heal.w33.joint.032"] = {
+		"Look at that, two working arms! Your turn.",
+		"Count my arms. Two. Bad luck.",
+	},
+	["cls.priest.heal.w33.joint.033"] = {
+		"stamps once on the mended leg, hard, and it holds.",
+		"plants the sore foot, grimaces, and leaves it planted.",
+	},
+	["cls.priest.heal.w33.joint.034"] = {
+		"Knee, yes. Elbow, yes. Neck, ask me later.",
+		"Left side, fine. Right side, let's not discuss it.",
+	},
+	["cls.priest.heal.w33.joint.035"] = {
+		"From the top: neck, shoulders, ribs. Stop at the ribs.",
+		"Check downward. Fine, fine, fine, ah.",
+		"Head to heel. Halfway there, trouble.",
+	},
+	["cls.priest.heal.w33.joint.036"] = {
+		"pats {g:himself|herself} down from collar to belt, like someone hunting for a lost key.",
+		"checks one elbow, then the other, then the first, out of fairness.",
+	},
+	["cls.priest.heal.w33.joint.037"] = {
+		"A moment. The leg likes to be asked nicely.",
+		"Patience, leg. I only carry you about. Or is it the reverse?",
+	},
+	["cls.priest.heal.w33.joint.038"] = {
+		"Nobody offer me a chair. I'd never get out of it.",
+		"If I sit down now, you'll need a lever.",
+	},
+	["cls.priest.heal.w33.joint.039"] = {
+		"loosens {g:his|her} collar with one finger and turns {g:his|her} head, an inch each way.",
+		"frees {g:his|her} neck from the collar, and the neck creaks its thanks.",
+	},
+	["cls.priest.heal.w33.joint.040"] = {
+		"I don't dare move it. Move it. Oh. It moves.",
+		"Move it before you think about it.",
+		"Go on, then. A finger's width.",
+	},
+	["cls.priest.heal.w33.nerve.001"] = {
+		"I had a thought before all that. It was a good one, too.",
+		"What was I busy with? Right: not falling over.",
+	},
+	["cls.priest.heal.w33.nerve.002"] = {
+		"The pain is on its way out. The fright is still looking for its hat.",
+		"Fright always travels with more luggage than pain.",
+	},
+	["cls.priest.heal.w33.nerve.003"] = {
+		"Did I pack the spoon? Why am I thinking about the spoon?",
+		"The mind, at moments like these: spoons.",
+		"Of all the things to wonder about now, whether the pack is latched.",
+	},
+	["cls.priest.heal.w33.nerve.004"] = {
+		"Let it make all the noise it likes. I only need to hear myself.",
+		"One clear word in all this racket. Found it.",
+	},
+	["cls.priest.heal.w33.nerve.005"] = {
+		"So I was frightened. Write it down and turn the page.",
+		"Frightened, yes. Noted. Moving along.",
+		"A fright. I've had worse company.",
+	},
+	["cls.priest.heal.w33.nerve.006"] = {
+		"Shook, and finished the word anyway. That will do.",
+		"Trembling is allowed. Stopping halfway isn't.",
+	},
+	["cls.priest.heal.w33.nerve.007"] = {
+		"Calm is something I put on, like a belt. It's a notch loose just now.",
+		"My calm slipped. I've hitched it back up.",
+	},
+	["cls.priest.heal.w33.nerve.008"] = {
+		"Here comes my courage, now that the hard part's done. Typical.",
+		"My courage arrived late, and full of excuses.",
+		"Courage! There you are. Sit anywhere.",
+	},
+	["cls.priest.heal.w33.nerve.009"] = {
+		"Panic knocked. I was busy.",
+		"I kept panic waiting in the corridor until it got bored.",
+		"Nobody's home to panic. Try next door.",
+	},
+	["cls.priest.heal.w33.nerve.010"] = {
+		"Unclench. The teeth had nothing to do with it.",
+		"How long has my jaw been locked like that? Let go, you fool.",
+		"Shoulders down. Tongue off the teeth. Yes, like that.",
+	},
+	["cls.priest.heal.w33.nerve.011"] = {
+		"Odd, what the eye keeps. In the middle of all that, I was counting buttons.",
+		"Seven buttons. I counted them while it hurt. Why buttons?",
+	},
+	["cls.priest.heal.w33.nerve.012"] = {
+		"Scared and working, both at once. Nobody checks.",
+		"Fear doesn't spoil the work. It only makes it noisier inside.",
+	},
+	["cls.priest.heal.w33.nerve.013"] = {
+		"Stop measuring it. It won't get any smaller.",
+		"Don't stare at the danger. It enjoys an audience.",
+	},
+	["cls.priest.heal.w33.nerve.014"] = {
+		"The trick is to be a little bored. Say it, mean it, carry on.",
+		"Dull and steady. Excitement is for spectators.",
+		"A yawn would be perfect just now.",
+	},
+	["cls.priest.heal.w33.nerve.015"] = {
+		"Some part of me said I deserved that. It was overruled.",
+		"There's a small mean voice that says: leave it, let it hurt. I mend louder.",
+	},
+	["cls.priest.heal.w33.nerve.016"] = {
+		"Some part of me is still ducking. The news will reach it eventually.",
+		"I keep flinching after the fact, like an echo that took the wrong road.",
+		"Body, you may stop dodging.",
+	},
+	["cls.priest.heal.w33.nerve.017"] = {
+		"All these years, and the fright still gets here first. At least it wipes its feet now.",
+		"After so many years I know my fear by its footstep.",
+	},
+	["cls.priest.heal.w33.nerve.018"] = {
+		"My wits are coming back, one by one, looking embarrassed.",
+		"Pain makes me stupid. Thinking may now resume.",
+		"Think. Good. Now think something useful.",
+	},
+	["cls.priest.heal.w33.nerve.019"] = {
+		"What did my face do just then? No. Don't tell me.",
+		"Nobody saw that grimace. I choose to believe it.",
+	},
+	["cls.priest.heal.w33.nerve.020"] = {
+		"From a distance this may pass for courage. Let it.",
+		"Up close, bravery is mostly gritted teeth.",
+	},
+	["cls.priest.heal.w33.nerve.021"] = {
+		"Name three things. Boot. Belt. Me.",
+		"Count something steady. Fingers will do. All present, more or less.",
+		"What is my left boot doing? Standing. Good boot.",
+	},
+	["cls.priest.heal.w33.nerve.022"] = {
+		"A silly tune got into the prayer halfway. It worked anyway.",
+		"That tune, right in the middle of praying. Of all the moments.",
+	},
+	["cls.priest.heal.w33.nerve.023"] = {
+		"Fear may ride along. It doesn't get the reins.",
+		"Put the fear in the back, with the baggage.",
+	},
+	["cls.priest.heal.w33.nerve.024"] = {
+		"Anyone else in this state, I'd have told to sit down. Me, I tell to hurry.",
+		"Why am I so short with myself? I only got hurt.",
+	},
+	["cls.priest.heal.w33.nerve.025"] = {
+		"My pulse is still galloping. Let it run itself tired.",
+		"Heart, enough drumming. I heard you.",
+	},
+	["cls.priest.heal.w33.nerve.026"] = {
+		"Breath first, then words. Dignity whenever it turns up.",
+		"I forgot to breathe. Of all the things to forget.",
+	},
+	["cls.priest.heal.w33.nerve.027"] = {
+		"There was one quiet spot in me, no bigger than a coin. I spoke from there.",
+		"A coin's worth of calm. It was enough to stand on.",
+	},
+	["cls.priest.heal.w33.nerve.028"] = {
+		"Brave? Busy. It looks the same from outside.",
+		"No room for terror. There's a list.",
+		"Bravery can have whatever time is left over.",
+	},
+	["cls.priest.heal.w33.nerve.029"] = {
+		"Did I yelp? I yelped.",
+		"Which do I mind more, the hurt or the yelp?",
+	},
+	["cls.priest.heal.w33.nerve.030"] = {
+		"What if it hadn't worked? No. Back in the drawer.",
+		"Some thoughts belong in a drawer. I've shut that one and I'm leaning on it.",
+	},
+	["cls.priest.heal.w33.nerve.031"] = {
+		"When it gets loud out there, someone very tidy wakes up in here.",
+		"Good, the cold part of my head is awake. It can have the next few words.",
+	},
+	["cls.priest.heal.w33.nerve.032"] = {
+		"Some people never notice pain. I take notes.",
+		"It hurt on the left, mostly, and it was dull company. End of report.",
+		"Note to self: that was unpleasant.",
+	},
+	["cls.priest.heal.w33.nerve.033"] = {
+		"You're very frightening. It changes nothing.",
+		"Go on, frighten me. I'm paying attention.",
+	},
+	["cls.priest.heal.w33.nerve.034"] = {
+		"I'm fine. My voice isn't, give it a moment.",
+		"That wobble was only my voice. Pay it no mind.",
+		"Squeaky, but on the right words.",
+	},
+	["cls.priest.heal.w33.nerve.035"] = {
+		"Nobody talk. I'm being calm.",
+		"I'm holding my calm with two fingers. Don't bump me.",
+	},
+	["cls.priest.heal.w33.nerve.036"] = {
+		"Frightened? Yes. Next question.",
+		"Of course I was scared. I was paying attention.",
+	},
+	["cls.priest.heal.w33.nerve.037"] = {
+		"Now, what was I saying?",
+		"As I was saying, before my knee interrupted.",
+	},
+	["cls.priest.heal.w33.nerve.038"] = {
+		"Ow. I'm only saying it once.",
+		"Ow. And that's the last you'll hear of it.",
+	},
+	["cls.priest.heal.w33.nerve.039"] = {
+		"I'm not sitting down. If I sit, I'll think.",
+		"No chair, thank you. Chairs are where the thoughts catch up.",
+	},
+	["cls.priest.heal.w33.nerve.040"] = {
+		"Hands, behave.",
+		"Enough shaking, you two. You did well.",
+		"Steady, fingers. Nobody's cross with you.",
+	},
+	["cls.priest.heal.w33.nerve.041"] = {
+		"Forget that word. My shoulder said it.",
+		"That was the pain swearing. I'd never.",
+	},
+	["cls.priest.heal.w33.nerve.042"] = {
+		"I'll fret later, and thoroughly.",
+		"The worrying is postponed. Not canceled.",
+		"Remind me to panic. Not soon.",
+	},
+	["cls.priest.heal.w33.nerve.043"] = {
+		"I take back the shouting. Not the words.",
+		"Whatever I said just then, I meant half of it.",
+	},
+	["cls.priest.heal.w33.nerve.044"] = {
+		"presses {g:his|her} hands together until they stop trembling.",
+		"tucks one shaking hand under the other arm, as if it were cold.",
+		"hides a tremble in a fold of cloth.",
+	},
+	["cls.priest.heal.w33.nerve.045"] = {
+		"hums three notes of nothing in particular, all slightly off.",
+		"hums, stops, and frowns at the choice of tune.",
+	},
+	["cls.priest.heal.w33.nerve.046"] = {
+		"laughs once, short and out of place.",
+		"lets out a small laugh with no joke behind it.",
+	},
+	["cls.priest.heal.w33.nerve.047"] = {
+		"opens a clenched fist finger by finger, like a purse that hates to pay.",
+		"finds one fist still closed, and opens it.",
+	},
+	["cls.priest.heal.w33.nerve.048"] = {
+		"goes away behind the eyes for a moment, and returns.",
+		"stares at nothing, then seems to remember where {g:his|her} face is kept.",
+	},
+	["cls.priest.heal.w33.nerve.049"] = {
+		"lets go of a sleeve wrung half to death.",
+		"wrings the edge of a sleeve, then smooths it flat as if nothing had happened.",
+	},
+	["cls.priest.heal.w33.nerve.050"] = {
+		"shakes {g:his|her} head once, hard, to dislodge some thought.",
+		"brushes something from {g:his|her} brow: a worry, by the look of it.",
+	},
+	["cls.priest.heal.w33.nerve.051"] = {
+		"lets {g:his|her} breath out by inches.",
+		"holds {g:his|her} breath too long, then remembers what it is for.",
+	},
+	["cls.priest.heal.w33.nerve.052"] = {
+		"counts to ten and stops at six.",
+		"counts under {g:his|her} voice to ten, skips seven, and seems satisfied.",
+	},
+	["cls.priest.heal.w33.nerve.053"] = {
+		"pats {g:his|her} own arm twice, as one settles a nervous horse.",
+		"talks to the hurt in the voice people keep for skittish animals.",
+	},
+	["cls.priest.heal.w33.nerve.054"] = {
+		"jumps at nothing, then straightens a cuff to explain it.",
+		"starts at a small sound and pretends to have been turning anyway.",
+	},
+	["cls.priest.heal.w33.nerve.055"] = {
+		"wears the look of someone doing sums in a burning kitchen.",
+		"frowns with {g:his|her} whole face, like a child at a long word.",
+	},
+	["cls.priest.heal.w33.nerve.056"] = {
+		"drums on {g:his|her} belt, slower and slower.",
+		"taps two fingers against {g:his|her} leg until the tapping finds a rhythm.",
+	},
+	["cls.priest.heal.w33.nerve.057"] = {
+		"lets {g:his|her} eyelids fall while the noise inside settles.",
+		"shuts {g:his|her} eyes, opens them, and checks that everything is where it was.",
+		"goes very still, and stays so for a word or two.",
+	},
+	["cls.priest.heal.w33.nerve.058"] = {
+		"leaves a sentence unfinished and doesn't go back for it.",
+		"starts to say something, loses it, and waves the words away.",
+	},
+	["cls.priest.heal.w33.patient.001"] = {
+		"Worst patient I know. Follows me everywhere, too.",
+		"Of all the patients in the world, I had to get me.",
+		"I'd refuse me, if I weren't so persistent.",
+	},
+	["cls.priest.heal.w33.patient.002"] = {
+		"What did I tell you about ducking? Exactly.",
+		"Duck, I said. Duck, I always say. And who was listening?",
+	},
+	["cls.priest.heal.w33.patient.003"] = {
+		"I asked myself where it hurt, and I lied.",
+		"How bad is it? Fine, I said. I didn't believe me for a moment.",
+	},
+	["cls.priest.heal.w33.patient.004"] = {
+		"scolds {g:his|her} own knee in a low voice, and the knee, by the look of it, has no excuse.",
+		"wags a finger at {g:his|her} own elbow.",
+	},
+	["cls.priest.heal.w33.patient.005"] = {
+		"Not the face. Everything else is negotiable.",
+		"How's my nose? Lie to me.",
+		"Tell me it won't show. Say it with conviction.",
+	},
+	["cls.priest.heal.w33.patient.006"] = {
+		"It was like that when I found it.",
+		"I was testing whether it still hurts. It does.",
+	},
+	["cls.priest.heal.w33.patient.007"] = {
+		"My advice: lie down, keep warm, ignore priests.",
+		"Prescription: rest. Patient: refuses. Healer: not surprised.",
+		"Two days of rest, to be ignored at once.",
+	},
+	["cls.priest.heal.w33.patient.008"] = {
+		"One groan. You may have one. Make it count.",
+		"Behave, and you can sit down later. That's my final offer.",
+		"Stop whimpering and I'll tell everyone you were brave.",
+	},
+	["cls.priest.heal.w33.patient.009"] = {
+		"tries to look over {g:his|her} own shoulder at the damage, turns half a circle, and gives up.",
+		"pokes the sore place to see if it is still sore, and has {g:his|her} answer.",
+	},
+	["cls.priest.heal.w33.patient.010"] = {
+		"I know this grimace. I've told people off for it.",
+		"So this is the face they make. I owe a few apologies.",
+	},
+	["cls.priest.heal.w33.patient.011"] = {
+		"A second opinion? No, I'd only argue with that too.",
+		"I disagree with the healer. I also disagree with the patient.",
+	},
+	["cls.priest.heal.w33.patient.012"] = {
+		"Terrible bedside manner. I'd complain, but I know me.",
+		"Would it hurt me to be a bit nicer to me? Apparently.",
+	},
+	["cls.priest.heal.w33.patient.013"] = {
+		"Skin first. Dignity when it can be found.",
+		"The body mends on request. Dignity wants an apology in writing.",
+		"My dignity rolled off somewhere. Leave it.",
+	},
+	["cls.priest.heal.w33.patient.014"] = {
+		"Do that once more and I'm letting you limp.",
+		"Next time I leave it crooked. As a lesson.",
+		"I'm warning me. Nicely. For now.",
+	},
+	["cls.priest.heal.w33.patient.015"] = {
+		"gives {g:himself|herself} the look {g:he|she} keeps for difficult patients.",
+		"mutters a full scolding, pauses, and mutters a weak defense.",
+	},
+	["cls.priest.heal.w33.patient.016"] = {
+		"Would I listen to me? I would not.",
+		"Excellent advice, that. Somebody ought to take it.",
+	},
+	["cls.priest.heal.w33.patient.017"] = {
+		"I'll keep the limp a while. It suits me.",
+		"Yes, I can walk. I'd still like it admired.",
+		"A small limp. For the look of the thing.",
+	},
+	["cls.priest.heal.w33.patient.018"] = {
+		"Cause of injury: me.",
+		"Diagnosis: stubborn. Outlook: also stubborn.",
+		"What's wrong with me? How long have you got?",
+	},
+	["cls.priest.heal.w33.patient.019"] = {
+		"What a sight I must be. Upright, though. Mostly.",
+		"I was hoping to look graceful in all this. I'll settle for lively.",
+	},
+	["cls.priest.heal.w33.patient.020"] = {
+		"Be brave and there's a pie in it for you. There's no pie.",
+		"I promised me cake for this. I won't forget it, either.",
+	},
+	["cls.priest.heal.w33.patient.021"] = {
+		"It only hurts when I'm being sensible.",
+		"Does it hurt? Only when I'm asked.",
+		"No, no, it tickles. Horribly.",
+	},
+	["cls.priest.heal.w33.patient.022"] = {
+		"What a brave patient. A shocking liar, but brave.",
+		"Such good behavior. I hardly swore at all.",
+	},
+	["cls.priest.heal.w33.patient.023"] = {
+		"I noticed it a while ago. I was hoping it would leave on its own.",
+		"My usual treatment is to ignore it. It took that badly.",
+	},
+	["cls.priest.heal.w33.patient.024"] = {
+		"Hands off, I told me. Did I listen? No.",
+		"Stop picking at it. Yes, I'm talking to me.",
+	},
+	["cls.priest.heal.w33.patient.025"] = {
+		"attempts a dignified straightening of the back, and gets most of the way.",
+		"straightens {g:his|her} collar with great care, as if the collar had been the problem.",
+	},
+	["cls.priest.heal.w33.patient.026"] = {
+		"If anyone asks, I was magnificent.",
+		"If this gets told, make whatever did it bigger.",
+		"I meant to do that. Write it down.",
+	},
+	["cls.priest.heal.w33.patient.027"] = {
+		"Years of telling people to rest. I really must try it.",
+		"All these years, and I flinch before it even touches me.",
+	},
+	["cls.priest.heal.w33.patient.028"] = {
+		"Thousands mended, and nobody whines like me.",
+		"Years in this trade, and I can't sit still for it.",
+	},
+	["cls.priest.heal.w33.patient.029"] = {
+		"Where does it hurt? Don't be vague. Don't be dramatic either.",
+		"Point to it. No, that's the shoulder. That's also the shoulder.",
+	},
+	["cls.priest.heal.w33.patient.030"] = {
+		"I said this wouldn't hurt. I say a lot of things.",
+		"You won't feel a thing, I always say. What rubbish I talk.",
+	},
+	["cls.priest.heal.w33.patient.031"] = {
+		"Now I know why nobody believes me when I say almost finished.",
+		"So that's how long almost takes.",
+	},
+	["cls.priest.heal.w33.patient.032"] = {
+		"My good profile is on the other side, if anyone's looking.",
+		"Kindly admire my left side for a while.",
+	},
+	["cls.priest.heal.w33.patient.033"] = {
+		"Pride came through without a scratch, sadly.",
+		"It's the pride that's swollen. That was there before.",
+	},
+	["cls.priest.heal.w33.patient.034"] = {
+		"I could have asked for help. I'd sooner eat the sleeve.",
+		"Asking for help: a thing I recommend to everybody but me.",
+	},
+	["cls.priest.heal.w33.patient.035"] = {
+		"Quit squirming. That's an order from both ends.",
+		"Sit still, me.",
+		"Elbows in, chin up, mouth shut. Mine, that is.",
+	},
+	["cls.priest.heal.w33.patient.036"] = {
+		"Mules are easier. Mules at least bite somebody else.",
+		"A mule would have been more grateful.",
+		"Goats make less fuss than I do.",
+	},
+	["cls.priest.heal.w33.patient.037"] = {
+		"Lie down? I'd like to see me make me.",
+		"Bed rest, I said. Nonsense, I said. The argument continues.",
+	},
+	["cls.priest.heal.w33.patient.038"] = {
+		"A sensible priest would have done this sooner. None was available.",
+		"Sensible people see a priest early. Priests never do.",
+	},
+	["cls.priest.heal.w33.patient.039"] = {
+		"Take a good look: this is what not to do.",
+		"Learn from me. I certainly don't.",
+		"As a bad example, I'm doing splendid work.",
+	},
+	["cls.priest.heal.w33.patient.040"] = {
+		"I gave myself the speech about carelessness. Fine speech. I stopped listening halfway.",
+		"A lecture is coming. I can feel me warming up to it.",
+	},
+	["cls.priest.heal.w33.patient.041"] = {
+		"Spare me the lecture. I wrote it.",
+		"Yes, yes, I know. I was there.",
+		"I know what I'm going to say, and I'm right.",
+	},
+	["cls.priest.heal.w33.patient.042"] = {
+		"A scar there would look distinguished. A small one. Tasteful.",
+		"If it must leave a mark, let it have a story I can improve.",
+	},
+	["cls.priest.heal.w33.patient.043"] = {
+		"That stays between me and this knee.",
+		"You saw nothing. Neither did I; that was the trouble.",
+	},
+	["cls.priest.heal.w33.patient.044"] = {
+		"counts {g:his|her} fingers, frowns, and counts them over, slower.",
+		"checks for missing pieces, starting with the ones {g:he|she} is vain about.",
+	},
+	["cls.priest.heal.w33.patient.045"] = {
+		"Ugh. Who put this elbow together? Oh.",
+		"Shabby work. I recognize the hand.",
+	},
+	["cls.priest.heal.w33.patient.046"] = {
+		"Patience is a thing I hand out and never keep any of.",
+		"Be patient, I tell people. What an irritating thing to say.",
+	},
+	["cls.priest.heal.w33.patient.047"] = {
+		"If I faint, it's for attention.",
+		"I'd have fainted, but somebody has to do the work.",
+		"Catch me if I fall. Or at least look sorry.",
+	},
+	["cls.priest.heal.w33.patient.048"] = {
+		"Someone should keep an eye on me. I've seen how I behave.",
+		"I shouldn't be let out without a priest. Oh, wait.",
+	},
+	["cls.priest.heal.w33.patient.049"] = {
+		"I've decided it doesn't hurt. The knee was not consulted.",
+		"Officially, I'm fine. Don't ask the knee.",
+	},
+	["cls.priest.heal.w33.patient.050"] = {
+		"winces, and hastily turns it into a thoughtful nod.",
+		"puts on a brave face, somewhat crooked, and leaves it there.",
+	},
+	["cls.priest.heal.w33.patient.051"] = {
+		"I was worth every word. Well, most of them.",
+		"All those fine words, wasted on this sack of aches.",
+	},
+	["cls.priest.heal.w33.patient.052"] = {
+		"I've asked for a different healer. No luck.",
+		"May I change healers? Fine, then a different patient.",
+		"This patient is impossible. Everyone says so.",
+	},
+	["cls.priest.heal.w33.patient.053"] = {
+		"Breathe in, I tell people. As if it were that simple from this side.",
+		"I hold my breath every time. I tell everyone not to.",
+	},
+	["cls.priest.heal.w33.patient.054"] = {
+		"Nobody clap.",
+		"No flowers, please. Coins are fine.",
+		"Admire me from over there.",
+	},
+	["cls.priest.heal.w33.patient.055"] = {
+		"I'd scold me harder, but I'm delicate.",
+		"Go easy on me. I already have me to deal with.",
+	},
+	["cls.priest.heal.w33.patient.056"] = {
+		"I keep looking for someone to blame, and I keep turning up.",
+		"Whose fault? Let me think. Let me think longer.",
+	},
+	["cls.priest.heal.w33.patient.057"] = {
+		"begins to say something sharp to {g:himself|herself}, pauses out of politeness, and says it.",
+		"rolls {g:his|her} eyes at {g:his|her} own shoulder.",
+	},
+	["cls.priest.heal.w33.patient.058"] = {
+		"Stay out of trouble? I live there.",
+		"Trouble knows me by name. Rude, really.",
+		"Trouble started it.",
+	},
+	["cls.priest.heal.w33.patient.059"] = {
+		"I'd say I've learned my lesson, but lying is rude.",
+		"Lesson learned. Ask me in an hour.",
+		"It won't happen twice. That's what I said the last time.",
+	},
+	["cls.priest.heal.w33.patient.060"] = {
+		"inspects the mending from two sides and offers no compliments.",
+		"nods at {g:his|her} own handiwork as one nods at a rival.",
+	},
+	["cls.priest.heal.w33.patient.061"] = {
+		"I had me worried for a moment.",
+		"Don't scare me like that. Me.",
+	},
+	["cls.priest.heal.w33.patient.062"] = {
+		"lifts {g:his|her} chin to look unhurt, and nearly succeeds.",
+		"flexes a stiff arm with the pride of someone who has fixed a gate badly.",
+	},
+	["cls.priest.heal.w33.patient.063"] = {
+		"Fix the shoulder, and I'll say nothing about the hip.",
+		"One more favor for this body, and then it owes me.",
+	},
+	["cls.priest.heal.w33.stubborn.001"] = {
+		"Anger, sit. You'll be wanted, only not for this.",
+		"Angry or accurate, pick one. Accurate.",
+	},
+	["cls.priest.heal.w33.stubborn.002"] = {
+		"I've decided to remain. There was no vote.",
+		"Staying was my idea, and I don't take my ideas back.",
+	},
+	["cls.priest.heal.w33.stubborn.003"] = {
+		"Some part of me keeps volunteering for this. I'd like a word with it.",
+		"Who in here keeps saying yes? Own up.",
+	},
+	["cls.priest.heal.w33.stubborn.004"] = {
+		"It wants me hurried. I decline.",
+		"Push me and I go slower. It's a flaw, and I'm keeping it.",
+	},
+	["cls.priest.heal.w33.stubborn.005"] = {
+		"Pain I can put up with. It's the interruption I can't forgive.",
+		"Hurting is one thing. Hurting in the middle of a thought!",
+		"I'd nearly finished that thought.",
+	},
+	["cls.priest.heal.w33.stubborn.006"] = {
+		"Half prayer, half spite. I won't say which half worked.",
+		"Spite mends too, it turns out.",
+		"Mostly I did that to be difficult.",
+	},
+	["cls.priest.heal.w33.stubborn.007"] = {
+		"Give up? And do what with the time?",
+		"Giving up has such a soft voice. I've never trusted it.",
+		"I'd quit, but then I'd have to explain it to me.",
+	},
+	["cls.priest.heal.w33.stubborn.008"] = {
+		"Look worse than I am. That part comes easily.",
+		"Let it think I'm finished. I could use an advantage.",
+	},
+	["cls.priest.heal.w33.stubborn.009"] = {
+		"I was furious with my boots, my sleeve, the ground. Now I'm running out of culprits.",
+		"Who was I angry at? The pain knew. I've forgotten.",
+	},
+	["cls.priest.heal.w33.stubborn.010"] = {
+		"Hate would be quicker. It aims badly, though.",
+		"Put the hate down. I need a free hand.",
+		"No hating yet. It makes me skip words.",
+	},
+	["cls.priest.heal.w33.stubborn.011"] = {
+		"Lying down: noted, considered, refused.",
+		"I wanted to lie down. I let myself want it, and stayed up.",
+	},
+	["cls.priest.heal.w33.stubborn.012"] = {
+		"They call it patience. It's stubbornness with its hair combed.",
+		"Patience? Mine has its fists clenched.",
+		"Slow down, says sense. Make me, says the rest.",
+	},
+	["cls.priest.heal.w33.stubborn.013"] = {
+		"It nearly made me drop a word. I picked it up on principle.",
+		"I know where I left off. I always know where I left off.",
+	},
+	["cls.priest.heal.w33.stubborn.014"] = {
+		"The mending burns. Good: something to be cross with, instead of afraid.",
+		"It stings like an insult. I answer well to insults.",
+	},
+	["cls.priest.heal.w33.stubborn.015"] = {
+		"I'm owed a sulk. I'll collect it when there's time.",
+		"What I'd like is a long sulk, with a blanket.",
+	},
+	["cls.priest.heal.w33.stubborn.016"] = {
+		"Is that all the trouble you brought?",
+		"I've had splinters with more ambition.",
+		"Was that the angry part, or is there more?",
+	},
+	["cls.priest.heal.w33.stubborn.017"] = {
+		"Whatever you're asking, no.",
+		"The answer's no. Ask harder, it stays no.",
+	},
+	["cls.priest.heal.w33.stubborn.018"] = {
+		"Rude. I was talking.",
+		"I was in the middle of something. You'll wait.",
+		"Don't interrupt. I only start over, and louder.",
+	},
+	["cls.priest.heal.w33.stubborn.019"] = {
+		"You want me down? Bring a chair, this may take a while.",
+		"Down? But I like the view from here.",
+		"The ground and I aren't on speaking terms.",
+	},
+	["cls.priest.heal.w33.stubborn.020"] = {
+		"Push all you like. Walls give up sooner.",
+		"I'm worse than a wall. Walls don't hold grudges.",
+	},
+	["cls.priest.heal.w33.stubborn.021"] = {
+		"Yes, I felt it. No, I'm not leaving.",
+		"That hurt. I mention it so you won't think I'm bored.",
+	},
+	["cls.priest.heal.w33.stubborn.022"] = {
+		"You broke my concentration. Look, it grew back.",
+		"Nearly lost my place. Nearly.",
+	},
+	["cls.priest.heal.w33.stubborn.023"] = {
+		"I'm staying because you'd rather I didn't.",
+		"Call it courage if you like. It's pure contrariness.",
+	},
+	["cls.priest.heal.w33.stubborn.024"] = {
+		"Louder! I can still hear myself think.",
+		"All that din, and I didn't skip a word.",
+		"Shout all you want. I've got the last word.",
+	},
+	["cls.priest.heal.w33.stubborn.025"] = {
+		"This is me being patient. You'll miss it.",
+		"I've got a whole temper I haven't touched yet.",
+	},
+	["cls.priest.heal.w33.stubborn.026"] = {
+		"I said no!",
+		"From this spot? Never!",
+		"You'll get nothing from me but trouble!",
+	},
+	["cls.priest.heal.w33.stubborn.027"] = {
+		"Hurt me and I get petty. Consider that a warning.",
+		"Pain only makes me difficult.",
+	},
+	["cls.priest.heal.w33.stubborn.028"] = {
+		"Don't rush me. I bite.",
+		"I'll be pleasant in a minute. This isn't the minute.",
+	},
+	["cls.priest.heal.w33.stubborn.029"] = {
+		"I'm not angry. This is my mending face.",
+		"Angry? Ask me when I've stopped smiling.",
+		"This eyebrow? It does that by itself.",
+	},
+	["cls.priest.heal.w33.stubborn.030"] = {
+		"Where's my temper? I put it down somewhere.",
+		"I had a good rage going, and the mending took that too.",
+	},
+	["cls.priest.heal.w33.stubborn.031"] = {
+		"Sure? No. Decided? Yes.",
+		"Don't ask whether I'm certain. I'd have to check.",
+	},
+	["cls.priest.heal.w33.stubborn.032"] = {
+		"I've spent years being told to fall. I've a poor memory for orders.",
+		"Years of practice at not falling. Shall I show you?",
+	},
+	["cls.priest.heal.w33.stubborn.033"] = {
+		"I've died already. Try something original.",
+		"You're late. Dying was the first thing I got over with.",
+	},
+	["cls.priest.heal.w33.stubborn.034"] = {
+		"In your way, am I? Good.",
+		"Go around, if you can. I'm not moving over.",
+	},
+	["cls.priest.heal.w33.stubborn.035"] = {
+		"has a complaint ready on {g:his|her} tongue, and stands up straighter instead.",
+		"swallows a complaint whole.",
+	},
+	["cls.priest.heal.w33.stubborn.036"] = {
+		"lifts one finger, as if asking the din to wait, and finishes the word.",
+		"doesn't turn toward the noise until the last word is out.",
+	},
+	["cls.priest.heal.w33.stubborn.037"] = {
+		"sets {g:his|her} feet a little wider and lifts {g:his|her} chin.",
+		"plants both heels, like someone who has just been told to move.",
+	},
+	["cls.priest.heal.w33.stubborn.038"] = {
+		"says one short word that is in no prayer.",
+		"mutters something impolite about the whole affair.",
+	},
+	["cls.priest.heal.w33.stubborn.039"] = {
+		"looks more annoyed than hurt.",
+		"glares at the danger as one glares at a guest who talks through supper.",
+		"clicks {g:his|her} tongue at the danger, once.",
+	},
+	["cls.priest.heal.w33.stubborn.040"] = {
+		"answers the uproar with a flat, unhurried look.",
+		"tilts {g:his|her} head at the din, like someone who didn't quite catch the question.",
+	},
+	["cls.priest.heal.w33.stubborn.041"] = {
+		"mends without a glance down, jaw set.",
+		"bares {g:his|her} teeth in something that is no smile.",
+	},
+	["cls.priest.heal.w33.stubborn.042"] = {
+		"looks straight at the danger and slowly shakes {g:his|her} head.",
+		"mouths one word at the danger. It looks like: no.",
+	},
+	["cls.priest.heal.w33.stubborn.043"] = {
+		"gives not an inch, and looks rather bored about it.",
+		"stands there with the tired air of a door that gets knocked on too often.",
+	},
+	["cls.priest.heal.w33.sum.001"] = {
+		"Spent: one mend. Received: one priest, slightly used.",
+		"A mend gone, some of me back. I'll sign for that.",
+	},
+	["cls.priest.heal.w33.sum.002"] = {
+		"counts something off on {g:his|her} fingers, loses the place, and settles for a nod.",
+		"starts a sum on one hand, needs the other, and shrugs.",
+	},
+	["cls.priest.heal.w33.sum.003"] = {
+		"A splinter is nothing, taken early. I know that. I always know that.",
+		"Small troubles are cheap while they're small. I keep forgetting the second half.",
+		"Early is cheap. I know. I know.",
+	},
+	["cls.priest.heal.w33.sum.004"] = {
+		"That blow cost you more than it cost me.",
+		"Hit me, by all means. I'd allowed for it.",
+	},
+	["cls.priest.heal.w33.sum.005"] = {
+		"One mend now, or three later. That one was easy to work out.",
+		"Mend now, while one is enough.",
+		"Now. Later charges triple.",
+	},
+	["cls.priest.heal.w33.sum.006"] = {
+		"I'd stake an apple that this holds until I've forgotten about it.",
+		"A small wager: it holds. The stake: one apple.",
+		"One apple says it holds.",
+	},
+	["cls.priest.heal.w33.sum.007"] = {
+		"Worst first. The rest can wait its turn.",
+		"Worst first, ugliest second.",
+		"In order of ugliness, please.",
+	},
+	["cls.priest.heal.w33.sum.008"] = {
+		"Mending is like picking pears. Early, it's wood; late, it's mush.",
+		"Too soon is wood, too late is mush. Pears teach it better than books do.",
+		"Picked in time. Just.",
+	},
+	["cls.priest.heal.w33.sum.009"] = {
+		"Shoulder, yes. Elbow, yes. Dignity, later.",
+		"Arm, working. Knee, working. Temper, no promises.",
+	},
+	["cls.priest.heal.w33.sum.010"] = {
+		"Next minute's plan: straighten up, look around, pretend that was the idea.",
+		"The plan: up, look, go. In that order, for once.",
+		"Up. Look. Go. A modest plan.",
+	},
+	["cls.priest.heal.w33.sum.011"] = {
+		"Watch the pot or eat the ashes, as camp cooks put it. I'd begun to smell the ashes.",
+		"Camp cooks say: mind the pot, or dine on soot.",
+	},
+	["cls.priest.heal.w33.sum.012"] = {
+		"looks at the mended place the way one looks at change before leaving a market stall.",
+		"checks the mended place like change from a stall.",
+		"pockets the result without counting it twice.",
+	},
+	["cls.priest.heal.w33.sum.013"] = {
+		"I let it ride two throws too many. The dice were kinder than they had to be.",
+		"Never wait on a third throw. The second was already luck.",
+		"Kind dice. I won't ask them twice.",
+	},
+	["cls.priest.heal.w33.sum.014"] = {
+		"Paid. Was it worth it? Ask my ribs.",
+		"All settled, whatever the ribs say.",
+		"Dear, but delivered.",
+	},
+	["cls.priest.heal.w33.sum.015"] = {
+		"What did that buy me? Room for a better mistake.",
+		"It buys time. What I do with time is another matter.",
+		"Time, then. Small pieces will do.",
+	},
+	["cls.priest.heal.w33.sum.016"] = {
+		"measures the distance, then the damage, and nods as if the sum came out even.",
+		"takes half a step back, looks at the foe, looks at {g:his|her} own arm, and nods.",
+	},
+	["cls.priest.heal.w33.sum.017"] = {
+		"Find the gap, mend in it, don't stop to admire the work.",
+		"Every fight leaves gaps. I just put a mend in one.",
+		"A gap, a mend. Find the next gap.",
+	},
+	["cls.priest.heal.w33.sum.018"] = {
+		"Let's see. Two arms, one head, no new holes.",
+		"Two legs, one head. The count's right.",
+		"Nothing missing. Nothing extra, either.",
+	},
+	["cls.priest.heal.w33.sum.019"] = {
+		"I waited to be sure. Being sure was the dear part.",
+		"Certainty is expensive. I should mend on suspicion.",
+	},
+	["cls.priest.heal.w33.sum.020"] = {
+		"weighs a complaint, finds it too heavy to carry, and leaves it for later.",
+		"is visibly saving a complaint for later.",
+	},
+	["cls.priest.heal.w33.sum.021"] = {
+		"Dear now, dearer later.",
+		"Later would have cost more.",
+	},
+	["cls.priest.heal.w33.sum.022"] = {
+		"Ford the river at knee height. I remembered that with the water at my belt.",
+		"Best to cross at the ankles. I set out at the waist.",
+		"Wet to the belt. Lesson noted.",
+	},
+	["cls.priest.heal.w33.sum.023"] = {
+		"Worst first is the rule. Loudest first is the temptation.",
+		"The hurt that shouts isn't always the big one. I look under it.",
+	},
+	["cls.priest.heal.w33.sum.024"] = {
+		"I've got time. Have you?",
+		"That bought me a while. What have you got?",
+	},
+	["cls.priest.heal.w33.sum.025"] = {
+		"Three things to do, two hands. One's done. That leaves a thing per hand.",
+		"First, mend: done. Second: don't need the first one twice.",
+		"Mending, done. Now the long part of the list.",
+	},
+	["cls.priest.heal.w33.sum.026"] = {
+		"watches the foe as one watches a merchant's thumb near the scales.",
+		"finishes the words with an eye on the foe, like a buyer who distrusts the scales.",
+	},
+	["cls.priest.heal.w33.sum.027"] = {
+		"A few words for the use of a knee. I've made worse trades.",
+		"Some words out, one knee back. Cheap.",
+	},
+	["cls.priest.heal.w33.sum.028"] = {
+		"Note to self: sooner.",
+		"Sooner, next time. Somebody write that down.",
+		"Earlier. Earlier is the word.",
+	},
+	["cls.priest.heal.w33.sum.029"] = {
+		"If it holds, I walk. If it half holds, I walk slower. Either way, there's a plan.",
+		"If it holds, good. If not, I know the words.",
+	},
+	["cls.priest.heal.w33.sum.030"] = {
+		"Waiting adds interest. Nobody ever says who collects it.",
+		"Does a hurt grow the longer I glare at it? It feels that way.",
+	},
+	["cls.priest.heal.w33.sum.031"] = {
+		"Pain keeps its own clock, and it runs fast.",
+		"Wait for a good moment, and it gets picked for you.",
+		"The good moment was a while ago. This one did.",
+	},
+	["cls.priest.heal.w33.sum.032"] = {
+		"Cheaper than a surgeon, and fewer saws.",
+		"No saw, no surgeon. I call that a bargain.",
+		"And I keep the leg. Surgeons can be greedy.",
+	},
+	["cls.priest.heal.w33.sum.033"] = {
+		"Mend first, eat second. Soup can be warmed up.",
+		"The other way round, I'd have wasted the supper.",
+		"Mend, then supper. Never the reverse.",
+	},
+	["cls.priest.heal.w33.sum.034"] = {
+		"moves {g:his|her} lips as if counting, stops at seven, and looks satisfied.",
+		"murmurs a number after the prayer. It seems to have been the right one.",
+	},
+	["cls.priest.heal.w33.sum.035"] = {
+		"I held that card too long, saving it for worse trouble.",
+		"Some cards are only worth playing early.",
+		"A card kept in the sleeve mends nothing.",
+	},
+	["cls.priest.heal.w33.sum.036"] = {
+		"That's your ration, knee. Make it last.",
+		"Your share, shoulder. Don't come asking for more.",
+		"That's all for you, elbow.",
+	},
+	["cls.priest.heal.w33.sum.037"] = {
+		"Walk first, think after. Thinking costs extra.",
+		"Next: straighten, walk, think. Thinking last, it's the dearest.",
+	},
+	["cls.priest.heal.w33.sum.038"] = {
+		"If that was its best, I can afford it. If it wasn't, I should hurry.",
+		"Was that its best? My plans depend on the answer.",
+	},
+	["cls.priest.heal.w33.sum.039"] = {
+		"I was busy. You should have used it.",
+		"You had your chance while I was mending.",
+		"Too slow. I've finished.",
+	},
+	["cls.priest.heal.w33.sum.040"] = {
+		"Pay the hurt at the door, or it comes in and sits down.",
+		"Sooner or later every hurt comes around to collect. Best to have it ready.",
+	},
+	["cls.priest.heal.w33.sum.041"] = {
+		"draws a short line in the air with one finger, as if striking an item off a list.",
+		"strikes something off a list only {g:he|she} can see.",
+	},
+	["cls.priest.heal.w33.sum.042"] = {
+		"Nothing shortens a list like mending whatever was slowing it down.",
+		"Everything else on the list just got quicker.",
+		"Struck off. Next.",
+	},
+	["cls.priest.heal.w33.sum.043"] = {
+		"Years of this, and I still misjudge it by one blow. Always the same one.",
+		"After all these years my guess is good to within a bruise.",
+	},
+	["cls.priest.heal.w33.sum.044"] = {
+		"One prayer, one grimace. Fair price.",
+		"A few words and a grimace. I've paid more for less.",
+	},
+	["cls.priest.heal.w33.sum.045"] = {
+		"When to mend? Before I start choosing my steps. After that I'm late.",
+		"The sign is when I start choosing where to put my feet. Then, and no later.",
+	},
+	["cls.priest.heal.w33.sum.046"] = {
+		"Late. It worked, but late.",
+		"Don't praise me. I cut it fine.",
+	},
+	["cls.priest.heal.w33.sum.047"] = {
+		"A door I'd have oiled long before this. I'm worse kept than a door.",
+		"Quicker to oil a hinge than to hang a new door. With doors, I know it.",
+	},
+	["cls.priest.heal.w33.sum.048"] = {
+		"stops for exactly as long as the words need, and not a blink more.",
+		"gives one instant to the words and the next to the foe.",
+	},
+	["cls.priest.heal.w33.sum.049"] = {
+		"It cost me my footing. Footing next.",
+		"I gave up a good position to mend. Now I want it back.",
+	},
+	["cls.priest.heal.w33.sum.050"] = {
+		"Shut the gate first. Count the sheep after.",
+		"No use counting sheep with the gate open. It's shut now. Count.",
+	},
+	["cls.priest.heal.w33.sum.051"] = {
+		"Well spent. Ask me later if I still think so.",
+		"Sound purchase. Ask no questions.",
+	},
+	["cls.priest.heal.w33.sum.052"] = {
+		"An expensive lesson, and I suspect I've bought it before.",
+		"What did I learn? One thing. What did I pay? Rather more.",
+	},
+	["cls.priest.heal.w33.sum.053"] = {
+		"How much rope do you let out before you pull? Less than I did.",
+		"Too much rope. Next time I pull at the first tug.",
+	},
+	["cls.priest.heal.w33.sum.054"] = {
+		"A minute bought. Spend it looking.",
+		"The next minute is mine to waste. I'd rather not.",
+		"A whole minute, unspoken for.",
+	},
+	["cls.priest.heal.w33.sum.055"] = {
+		"Carry a hurt far enough and it starts choosing the road.",
+		"The longer I carry a hurt, the more it steers.",
+		"I'd like to do my own steering now.",
+	},
+	["cls.priest.heal.w33.sum.056"] = {
+		"First this. Then everything else.",
+		"This first. The world can form a line.",
+	},
+	["cls.priest.heal.w33.sum.057"] = {
+		"Call it even.",
+		"Ribs, I'd say that makes it even.",
+		"A draw. I'll take a draw.",
+	},
+	["cls.priest.heal.w33.sum.058"] = {
+		"looks up like someone who has found the total and dislikes it.",
+		"wears the face of someone who added it twice and got the same number.",
+	},
+	["cls.priest.heal.w33.sum.059"] = {
+		"lowers the hand that was asking for a moment, with some of the moment left over.",
+		"lowers one raised finger: the moment {g:he|she} asked for is up.",
+	},
+	["cls.priest.heal.w33.sum.060"] = {
+		"tilts {g:his|her} head one way, then the other, like a pan settling on a scale.",
+		"rocks from foot to foot until both agree on the weight.",
+	},
+	["cls.priest.heal.w33.sum.061"] = {
+		"looks at the foe, then at the space between, like someone pacing out a field.",
+		"measures with a look how much room is left before the foe.",
+	},
+	["cls.priest.heal.w33.sum.062"] = {
+		"does the next small thing a little faster, as if winning back time.",
+		"turns up a sleeve and hurries, like someone late for an appointment.",
+	},
+	["cls.priest.heal.w33.timing.001"] = {
+		"taps the beat of the fight with one heel and speaks only on the gap.",
+		"nods along to the blows, then slips a word in between two of them.",
+	},
+	["cls.priest.heal.w33.timing.002"] = {
+		"holds the next word ready behind {g:his|her} teeth and waits for a reason.",
+		"keeps one word back, unspoken.",
+	},
+	["cls.priest.heal.w33.timing.003"] = {
+		"opens {g:his|her} mouth to add something, sees that it's working, and closes it.",
+		"leaves a sentence half built and steps away from it.",
+	},
+	["cls.priest.heal.w33.timing.004"] = {
+		"props the tired arm up with the other one and keeps it pointed where it's needed.",
+		"changes arms.",
+	},
+	["cls.priest.heal.w33.timing.005"] = {
+		"takes a step for every step of the one out front, like a partner in a dance nobody asked for.",
+		"moves when the patient moves. Stops when the patient stops.",
+	},
+	["cls.priest.heal.w33.timing.006"] = {
+		"One more blow, I thought, and then didn't wait for it.",
+		"I could have waited. I didn't like how that felt.",
+	},
+	["cls.priest.heal.w33.timing.007"] = {
+		"Two counts late, by my reckoning. Nobody else was counting.",
+		"A little late. I noticed, even if no one else did.",
+	},
+	["cls.priest.heal.w33.timing.008"] = {
+		"Was that a stagger or a dodge? I mended first and wondered after.",
+		"Stumble or cunning? From back here they look the same.",
+	},
+	["cls.priest.heal.w33.timing.009"] = {
+		"Like stepping into a turning rope: watch it, watch it, jump.",
+		"Wait for the swing to pass. Then the word. It went through.",
+	},
+	["cls.priest.heal.w33.timing.010"] = {
+		"Aim for where they're going to be. Prayers have to lead a little, too.",
+		"They moved. So did the mending. Good, it's learning.",
+	},
+	["cls.priest.heal.w33.timing.011"] = {
+		"lifts one finger at the enemy, as one asks a shopkeeper to wait.",
+		"makes the foe wait for the end of the sentence.",
+		"gestures: one moment.",
+	},
+	["cls.priest.heal.w33.timing.012"] = {
+		"counts the blows along {g:his|her} knuckles, and speaks when {g:he|she} runs out.",
+		"reaches the fourth knuckle, and speaks.",
+		"counts, lips moving.",
+	},
+	["cls.priest.heal.w33.timing.013"] = {
+		"flinches ahead of a blow meant for someone else.",
+		"ducks, although nobody was aiming this way.",
+	},
+	["cls.priest.heal.w33.timing.014"] = {
+		"snaps {g:his|her} fingers softly: there it is.",
+		"clicks {g:his|her} tongue, pleased with the timing.",
+		"looks smug for exactly one blink.",
+	},
+	["cls.priest.heal.w33.timing.015"] = {
+		"rocks on the balls of {g:his|her} feet, ready to go either way.",
+		"keeps {g:his|her} knees loose.",
+		"stands like someone about to be thrown a ball.",
+	},
+	["cls.priest.heal.w33.timing.016"] = {
+		"says the words out of the corner of {g:his|her} mouth, too busy watching to turn round.",
+		"prays sideways.",
+	},
+	["cls.priest.heal.w33.timing.017"] = {
+		"lets one hand rest, and leaves the other out, fingers spread, for whatever comes next.",
+		"stays half turned, half ready.",
+	},
+	["cls.priest.heal.w33.timing.018"] = {
+		"waits out the space of a slow count before turning away.",
+		"lingers. Three, four, five. Then goes.",
+	},
+	["cls.priest.heal.w33.timing.019"] = {
+		"One, two, and the heavy one comes on three. So I speak on two.",
+		"It hits like a bad drummer: hard, and always late.",
+		"Count it. Learn it. Get in first.",
+	},
+	["cls.priest.heal.w33.timing.020"] = {
+		"My hand went before I'd made up my mind. One of the two is clever.",
+		"Was that a decision? It felt more like catching a cup.",
+	},
+	["cls.priest.heal.w33.timing.021"] = {
+		"The body hears good news last. Give it a moment.",
+		"It's on the mend and doesn't know it.",
+	},
+	["cls.priest.heal.w33.timing.022"] = {
+		"My fear says now. My fear always says now. I count to two.",
+		"Don't cast at a fright. Cast at a need.",
+		"Was that a need, or just my nerves? A need.",
+	},
+	["cls.priest.heal.w33.timing.023"] = {
+		"Look in three, two... I looked at two.",
+		"I promised to give it a moment. That was the moment, surely.",
+		"Did it take? It took. Did it?",
+	},
+	["cls.priest.heal.w33.timing.024"] = {
+		"Behind every heavy blow stands an open door. I went in by that one.",
+		"It overreached. I was waiting for that.",
+		"The gap was small. So was the sentence.",
+	},
+	["cls.priest.heal.w33.timing.025"] = {
+		"I let things settle before I spoke. You don't pour into a moving cup.",
+		"Wait for the stillness, then put the words in it.",
+	},
+	["cls.priest.heal.w33.timing.026"] = {
+		"That was the moment. It had no bell on it. They never do.",
+		"I nearly let it go by. It looked like any other.",
+		"Caught it. By the tail, but caught it.",
+	},
+	["cls.priest.heal.w33.timing.027"] = {
+		"I aimed left and you went right! It found you anyway!",
+		"Warn me before you jump about like that!",
+	},
+	["cls.priest.heal.w33.timing.028"] = {
+		"Ha! Right on the beat.",
+		"Did anyone see that timing? No? Of course not.",
+	},
+	["cls.priest.heal.w33.vow.001"] = {
+		"moves {g:his|her} lips a little longer than the prayer needs, slipping in a wish nobody asked for.",
+		"adds one word at the end, too low to catch.",
+	},
+	["cls.priest.heal.w33.vow.002"] = {
+		"If you call, I'll turn around. That much I can swear to.",
+		"Shout and I'll turn. Promise.",
+	},
+	["cls.priest.heal.w33.vow.003"] = {
+		"I promised nothing aloud. It counts all the same.",
+		"A vow nobody heard. I'm stuck with it anyway.",
+	},
+	["cls.priest.heal.w33.vow.004"] = {
+		"You owe me nothing. Owe it to the next one you find on the ground.",
+		"Pass it on to someone. That settles it.",
+	},
+	["cls.priest.heal.w33.vow.005"] = {
+		"That's my part finished. The rest is yours to see to.",
+		"I give you back to yourself.",
+		"Yours again. Take it.",
+	},
+	["cls.priest.heal.w33.vow.006"] = {
+		"signs the air with one finger, as if putting {g:his|her} name to a promise.",
+		"writes something short on the air and lets it stand.",
+	},
+	["cls.priest.heal.w33.vow.007"] = {
+		"turns one palm up, as if letting a bird go, and leaves it at that.",
+		"opens {g:his|her} fingers, letting go of something nobody else can see.",
+	},
+	["cls.priest.heal.w33.vow.008"] = {
+		"nods once, the way two farmers close a sale without paper.",
+		"gives a single nod, and something seems to have been promised.",
+		"puts a thumb to {g:his|her} own chest, like someone standing surety for a debt.",
+	},
+	["cls.priest.heal.w33.vow.009"] = {
+		"One charge I lay on you: a kindness, soon, before you forget.",
+		"One kindness, to anyone at all. I won't ask more.",
+	},
+	["cls.priest.heal.w33.vow.010"] = {
+		"lingers after the last word, as if waiting for a wish to catch up.",
+		"stays a moment longer than the work requires, then lets it be.",
+	},
+	["cls.priest.heal.w33.vow.011"] = {
+		"draws a finger across {g:his|her} own lips, sealing whatever was promised there.",
+		"closes {g:his|her} mouth on a promise and keeps it shut.",
+	},
+	["cls.priest.heal.w33.vow.012"] = {
+		"You'll have the next one too. My word on it.",
+		"More is coming, and it's coming to you. I swear.",
+	},
+	["cls.priest.heal.w33.vow.013"] = {
+		"Come out of this on the far side. That's an order and a wish.",
+		"Come through it. I insist.",
+	},
+	["cls.priest.heal.w33.vow.014"] = {
+		"finishes the prayer, then sends something shorter and fiercer after it, like a hand on a collar.",
+		"mutters a promise under the din and plants both feet.",
+	},
+	["cls.priest.heal.w33.vow.015"] = {
+		"I've given my word now. Careless of me. Now I have to be good at this.",
+		"Nobody I've vouched for goes down. New rule, starting here.",
+		"My word's given. No slacking.",
+	},
+	["cls.priest.heal.w33.vow.016"] = {
+		"mumbles the wish into {g:his|her} own sleeve, where it can't embarrass anyone.",
+		"hides a kind word inside a cough.",
+	},
+	["cls.priest.heal.w33.vow.017"] = {
+		"opens {g:his|her} mouth for a proper farewell and settles for a nod.",
+		"starts to say more, then lets a wave of the hand say it.",
+	},
+	["cls.priest.heal.w33.vow.018"] = {
+		"When you tell this story, leave me out and put in a dragon.",
+		"Make me taller when you tell it.",
+		"Call me mysterious. People like that.",
+	},
+	["cls.priest.heal.w33.vow.019"] = {
+		"What was open, close. What is closed, hold.",
+		"By word and by will: hold.",
+		"Hold, and go on holding.",
+	},
+	["cls.priest.heal.w33.vow.020"] = {
+		"Pain, you've had your say. Now leave.",
+		"Hurt, you're dismissed.",
+	},
+	["cls.priest.heal.w33.vow.021"] = {
+		"gives the last word a small push, like a ferryman shoving off a boat.",
+		"sends the final word off and watches where it drifts.",
+	},
+	["cls.priest.heal.w33.vow.022"] = {
+		"Go where you were going. And get there.",
+		"Wherever you're bound, I want you to arrive.",
+	},
+	["cls.priest.heal.w33.vow.023"] = {
+		"Next time you call, I'll be rude about it. And I'll come.",
+		"I'll grumble. I'll come anyway.",
+	},
+	["cls.priest.heal.w33.vow.024"] = {
+		"I can't promise that things will go well. I can promise to pay attention.",
+		"My one vow: to be looking.",
+		"I make few promises. Watching is one of them.",
+	},
+	["cls.priest.heal.w33.vow.025"] = {
+		"says the last words slowly, like someone giving directions to a stranger.",
+		"ends on a low note and leaves it there to finish the job.",
+	},
+	["cls.priest.heal.w33.vow.026"] = {
+		"Promise me one thing: run sooner.",
+		"Repeat after me: I will duck.",
+		"Swear you'll duck.",
+	},
+	["cls.priest.heal.w33.vow.027"] = {
+		"draws a small circle in the air and leaves it open at one end.",
+		"sketches a ring with one finger, then steps back from it.",
+	},
+	["cls.priest.heal.w33.vow.028"] = {
+		"I swore I wouldn't turn round to check. I'm turning round.",
+		"I'm checking. So much for that vow.",
+		"One look. One. Then I trust it.",
+	},
+	["cls.priest.heal.w33.vow.029"] = {
+		"I'm not letting go of you. Don't you let go either.",
+		"I hold, you hold. Agreed?",
+		"Hold. I'm holding too.",
+	},
+	["cls.priest.heal.w33.vow.030"] = {
+		"throws a wish after the prayer, like a second stone after the first.",
+		"sends the prayer, then a glare to make sure it arrives.",
+	},
+	["cls.priest.heal.w33.vow.031"] = {
+		"Find me when this is over. I'll want to see you walking.",
+		"After this, come and show me nothing's missing. I'll wait.",
+		"Afterward, you come to me. Walking.",
+	},
+	["cls.priest.heal.w33.vow.032"] = {
+		"You're under my word now. It's not much of a roof, but stay there.",
+		"My word's over you. Small roof, good beams.",
+	},
+	["cls.priest.heal.w33.vow.033"] = {
+		"The Light knows where you are now. I told it.",
+		"I've mentioned you to the Light. Behave.",
+	},
+	["cls.priest.heal.w33.vow.034"] = {
+		"speaks the Light's name last, like a seal pressed into wax.",
+		"names the Light once, and leaves it in charge.",
+		"mentions the Light in passing, as one might a trusted neighbor.",
+	},
+	["cls.priest.heal.w33.vow.035"] = {
+		"The Light went through me to reach you. Kindly be worth the scorching.",
+		"It burned on the way out. Make something of it.",
+	},
+	["cls.priest.heal.w33.vow.036"] = {
+		"I never promised the Light to be wise. Only to turn up.",
+		"Turn up, and ask. The Light never had a bigger vow from me.",
+	},
+	["cls.priest.heal.w33.vow.037"] = {
+		"says Elune's name so softly that it is mostly a shape of the lips.",
+		"lifts an open palm to Elune, then gets on with things.",
+	},
+	["cls.priest.heal.w33.vow.038"] = {
+		"I leave you in Elune's keeping. She's better at it than I am.",
+		"Elune has you now. I only made the introductions.",
+	},
+	["cls.priest.heal.w33.vow.039"] = {
+		"Gentleness is what I promised Elune. She never said it would be convenient.",
+		"Gently, Elune. I'm keeping my word.",
+	},
+	["cls.priest.heal.w33.vow.040"] = {
+		"Elune sees you, and so do I. Hold!",
+		"Under her eyes and mine: hold fast!",
+	},
+	["cls.priest.heal.w33.vow.041"] = {
+		"That's one gift I owe the loa. I'd better remember; they always do.",
+		"A gift owed to the loa. What do I have on me?",
+	},
+	["cls.priest.heal.w33.vow.042"] = {
+		"mutters a promise to the loa and pats {g:his|her} belt for something to offer.",
+		"clicks {g:his|her} tongue twice to get the loa's attention, then asks nicely.",
+	},
+	["cls.priest.heal.w33.vow.043"] = {
+		"I asked the loa to look your way. Stand up straight.",
+		"The loa are watching you now. Do something worth it.",
+		"Smile. The loa are looking.",
+	},
+	["cls.priest.heal.w33.vow.044"] = {
+		"Loa, I'm promising you plenty. Keep that one up and you'll have it.",
+		"Hold them up, loa. Name your price later.",
+	},
+	["cls.priest.heal.w33.watch.001"] = {
+		"walks half a circle around the one just tended, to see the side that was hidden.",
+		"goes round to inspect the far side.",
+	},
+	["cls.priest.heal.w33.watch.002"] = {
+		"shuts one eye and checks the result for level, the way a carpenter checks a shelf.",
+		"squints. Tilts {g:his|her} head. Lets it pass.",
+	},
+	["cls.priest.heal.w33.watch.003"] = {
+		"finds something very uninteresting to look at while the mending does its work.",
+		"looks elsewhere, politely.",
+		"turns {g:his|her} face aside, as one does when somebody is getting dressed.",
+	},
+	["cls.priest.heal.w33.watch.004"] = {
+		"pushes a sleeve up, loses it, pushes it up once more, and never takes {g:his|her} eyes off the work.",
+		"fights a losing battle with one sleeve.",
+	},
+	["cls.priest.heal.w33.watch.005"] = {
+		"moves three steps to the left, and has a clear view.",
+		"sidesteps until nothing large stands in the way.",
+		"leans out sideways, a little too far, to keep one shape in sight.",
+	},
+	["cls.priest.heal.w33.watch.006"] = {
+		"notices one arm is still raised, and takes it down like washing.",
+		"lowers the arm a good while after it stopped being needed.",
+	},
+	["cls.priest.heal.w33.watch.007"] = {
+		"crouches, to judge the matter from lower down.",
+		"drops to one knee for a better look, and gets up with an opinion.",
+	},
+	["cls.priest.heal.w33.watch.008"] = {
+		"follows one figure left, right, left, like a cat watching a moth.",
+		"has eyes for one shape in the whole tangle.",
+	},
+	["cls.priest.heal.w33.watch.009"] = {
+		"gives one small nod, to nobody.",
+		"nods once at a point in the air, as if it had asked.",
+	},
+	["cls.priest.heal.w33.watch.010"] = {
+		"clasps both hands behind {g:his|her} back, where they can't meddle any further.",
+		"puts {g:his|her} hands away before they think of something else to do.",
+	},
+	["cls.priest.heal.w33.watch.011"] = {
+		"turns to go, then comes back for a second look.",
+		"gets four paces away before doubt turns {g:him|her} round.",
+	},
+	["cls.priest.heal.w33.watch.012"] = {
+		"feels behind with one heel for clear space, without turning {g:his|her} head.",
+		"backs up by touch, eyes front.",
+	},
+	["cls.priest.heal.w33.watch.013"] = {
+		"copies the patient's stance for a moment, to learn where it pulls.",
+		"leans as the patient leans, and winces in the right place.",
+	},
+	["cls.priest.heal.w33.watch.014"] = {
+		"turns one shoulder to the din and listens for a single voice, or growl, or rattle.",
+		"sorts through the noise for the one sound that matters.",
+	},
+	["cls.priest.heal.w33.watch.015"] = {
+		"leaves two fingers raised, as if keeping a place in a book.",
+		"keeps a finger in the air until the thing has taken.",
+	},
+	["cls.priest.heal.w33.watch.016"] = {
+		"folds {g:his|her} arms, finds it's no way to work, and unfolds them.",
+		"tries standing like someone who isn't worried.",
+	},
+	["cls.priest.heal.w33.watch.017"] = {
+		"goes up on tiptoe, then says something short about tall people.",
+		"stretches {g:his|her} neck to see over the commotion.",
+	},
+	["cls.priest.heal.w33.watch.018"] = {
+		"stares without blinking, which is easy for the dead and hard on the patient.",
+		"forgets to blink. Nobody mentions it.",
+	},
+	["cls.priest.heal.w33.watch.019"] = {
+		"takes three steps back, as one does from a painting, to see the whole.",
+		"looks again from farther off.",
+	},
+	["cls.priest.heal.w33.watch.020"] = {
+		"dusts one palm against the other, like a baker who has finished with the flour.",
+		"brushes off {g:his|her} palms. Next matter.",
+	},
+	["cls.priest.heal.w33.watch.021"] = {
+		"cocks an ear, like a miller who has heard the wheel run true.",
+		"listens for a creak, and hears none worth mentioning.",
+	},
+	["cls.priest.heal.w33.watch.022"] = {
+		"Look at how they stand. The rest is talk.",
+		"Hurt things lean. I look for the lean.",
+		"Whoever is in pain keeps one side for themselves. Find the side.",
+	},
+	["cls.priest.heal.w33.watch.023"] = {
+		"The quiet ones worry me more than the loud ones.",
+		"Groaning I can work with. It's silence I have to go and check.",
+	},
+	["cls.priest.heal.w33.watch.024"] = {
+		"If I can look away, it's holding. Let's see. Looking away.",
+		"The test is simple: do I still want to stare?",
+	},
+	["cls.priest.heal.w33.watch.025"] = {
+		"I know this fight well, but only from behind.",
+		"Backs. I could recognize anyone by the back.",
+		"Someday I'd like to see a battle from the front. No. No, I wouldn't.",
+	},
+	["cls.priest.heal.w33.watch.026"] = {
+		"Near enough to reach, far enough to be boring. That's my spot.",
+		"Let the thing think I'm scenery.",
+	},
+	["cls.priest.heal.w33.watch.027"] = {
+		"Never mind the hurt. What do they do next? That tells me.",
+		"The first move afterward says more than any answer.",
+	},
+	["cls.priest.heal.w33.watch.028"] = {
+		"I blinked. Anything could have happened. What happened?",
+		"Blinking: the most dangerous part of my trade.",
+	},
+	["cls.priest.heal.w33.watch.029"] = {
+		"Pain hurries. When someone moves too fast for no reason, I go and look.",
+		"Too brisk. Nobody healthy is that brisk.",
+	},
+	["cls.priest.heal.w33.watch.030"] = {
+		"The big ones sway late, the small ones sway early. I watch for both.",
+		"Large or small, they all tip before they drop. I look for the tip.",
+	},
+	["cls.priest.heal.w33.watch.031"] = {
+		"Dust, noise, elbows, and somewhere in there my patient.",
+		"Over there. No, that's the foe. Left a bit.",
+	},
+	["cls.priest.heal.w33.watch.032"] = {
+		"Stop staring. It's working. Stare at your thumbs instead.",
+		"Enough looking. They'll start to think something's wrong.",
+	},
+	["cls.priest.heal.w33.watch.033"] = {
+		"It went quiet. Good quiet or bad quiet? Good, I think. Good.",
+		"That's the right sort of silence. I know the other sort.",
+	},
+	["cls.priest.heal.w33.watch.034"] = {
+		"How did this one stand before? That's what I'm mending toward.",
+		"Remember them whole. Then compare.",
+	},
+	["cls.priest.heal.w33.watch.035"] = {
+		"All these years, and I still look twice.",
+		"Years of looking, and the best tool I own is still a second glance.",
+	},
+	["cls.priest.heal.w33.watch.036"] = {
+		"I was holding my breath. I always find out afterward.",
+		"Breathe out, you. It's working.",
+	},
+	["cls.priest.heal.w33.watch.037"] = {
+		"Walk a little. Let me look.",
+		"Take a few steps for me. No, the natural way.",
+		"Off you go, to there and back. Humor me.",
+	},
+	["cls.priest.heal.w33.watch.038"] = {
+		"Keep to the open! I need a clear view!",
+		"Come out from there! I'm mending by guesswork!",
+	},
+	["cls.priest.heal.w33.watch.039"] = {
+		"Don't mind me. I'm only staring.",
+		"Ignore the look. I give it to doors, too.",
+	},
+	["cls.priest.heal.w33.watch.040"] = {
+		"Don't tell me you're fine. I'll tell you if you're fine.",
+		"Fine, you say. Say it standing on one leg.",
+	},
+	["cls.priest.heal.w33.watch.041"] = {
+		"scratches {g:his|her} nose without looking away for an instant.",
+		"has an itch, plainly, and no time for it.",
+	},
+	["cls.priest.heal.w33.watch.042"] = {
+		"looks from {g:his|her} own palm to the patient and back, like someone checking an address.",
+		"inspects {g:his|her} palm, as though it might have kept some.",
+	},
+	["cls.priest.heal.w33.watch.043"] = {
+		"looks the patient over from top to bottom, then from bottom to top, in case the answer changes.",
+		"checks everything twice, in both directions.",
+	},
+	["cls.priest.heal.w33.watch.044"] = {
+		"stops {g:his|her} palm an inch short. Not everyone likes to be touched.",
+		"hovers, and does not touch.",
+		"offers the back of one hand first, as one does with strange dogs and proud people.",
+	},
+	["cls.priest.heal.w33.watch.045"] = {
+		"drifts with the fight, always the same distance off, like a boat swinging on its mooring.",
+		"gives ground, takes it back, and never loses the range.",
+	},
+	["cls.priest.heal.w33.watch.046"] = {
+		"rubs {g:his|her} eyes with two knuckles and goes straight back to looking.",
+		"squeezes {g:his|her} eyes shut, hard, then opens them on the same sight.",
+		"shuts {g:his|her} eyes. Opens one.",
+	},
+	["cls.priest.heal.w33.watch.047"] = {
+		"smooths the air, palm down, as one settles a nervous horse.",
+		"makes a small lowering gesture: gently, gently.",
+	},
+	["cls.priest.heal.w33.watch.048"] = {
+		"tugs at one ear, thinking it over.",
+		"considers the result, chin in hand, like a move on a game board.",
+		"hums a doubtful note, then a better one.",
+	},
+	["cls.priest.heal.w33.watch.049"] = {
+		"glances at the foe, then at the patient, and the patient gets the longer look.",
+		"spares the enemy a glance, no more than that.",
+	},
+	["cls.priest.heal.w33.watch.050"] = {
+		"does it without looking, then looks, out of good manners.",
+		"glances over a shoulder, finds it working, and seems to have expected nothing else.",
+	},
+	["cls.priest.heal.w33.watch.051"] = {
+		"puts {g:his|her} head on one side, then on the other, like a hen with a riddle.",
+		"leans in. Leans back. Nods.",
+	},
+	["cls.priest.heal.w33.watch.052"] = {
+		"Nobody looks at the back row. I'd like to keep it that way.",
+		"So far it hasn't noticed me. I'm told I have a forgettable outline.",
+		"Nothing to see back here.",
+	},
+	["cls.priest.heal.w33.watch.053"] = {
+		"Stare at anyone and they straighten up. So I look sideways.",
+		"The honest posture is the one they use when I'm looking at my boots.",
+		"Sideways. Always look sideways.",
+	},
+	["cls.priest.heal.w33.watch.054"] = {
+		"Ask me later what the foe looked like. No idea. I was busy with its target.",
+		"Was it large? Was it green? I only saw where it was aiming.",
+	},
+	["cls.priest.heal.w33.watch.055"] = {
+		"Too close, and I see only the hurt. One pace back, and I see who's carrying it.",
+		"Step back. The whole picture. Yes, that'll do.",
+	},
+	["cls.priest.heal.w33.watch.056"] = {
+		"Some shake it off, some go very still, some pretend nothing happened. I watch the pretenders.",
+		"Nobody ever just says ouch. I have to work it out.",
+	},
+	["cls.priest.heal.w33.watch.057"] = {
+		"What I'd give for eyes in the back of my head. And one on each elbow.",
+		"Two eyes. Whoever decided on two never stood at the back of a fight.",
+		"Too much to watch. Watch the one.",
+	},
+	["cls.priest.heal.w33.watch.058"] = {
+		"I've seen fence posts with a more natural stance. It'll come back.",
+		"Stiff as a signpost, for now. At least it points up.",
+	},
+	["cls.priest.heal.w33.watch.059"] = {
+		"Steady noise is good noise. I look up when the beat breaks.",
+		"As long as it clatters evenly, all's well. It stopped clattering evenly.",
+		"The rhythm limped. I heard it.",
+	},
+	["cls.priest.heal.w33.watch.060"] = {
+		"Something's changed. I couldn't say what, only that it's for the better.",
+		"A shade less crooked? I think so. A shade.",
+	},
+	["cls.priest.heal.w33.watch.061"] = {
+		"My heart keeps time with somebody else's trouble.",
+		"Every blow over there, a thump in here. Silly arrangement.",
+	},
+	["cls.priest.heal.w33.watch.062"] = {
+		"Names slip away from me. How somebody stands, I keep.",
+		"I'd know that outline across a crowded market, and couldn't tell you the name.",
+	},
+	["cls.priest.heal.w33.watch.063"] = {
+		"I've looked so long I've forgotten what I was looking for. That's a good sign.",
+		"I've stopped frowning. It must be working.",
+		"My eyebrows have no complaints. Suspicious.",
+	},
+	["cls.priest.heal.w33.watch.064"] = {
+		"Turn round. Now the other way. That'll do.",
+		"And the far side? Present it. Thank you.",
+		"Let's see you from the back.",
+	},
+	["cls.priest.heal.w33.watch.065"] = {
+		"I've got my eyes on you! Both of them!",
+		"Keep going! I haven't looked away once!",
+	},
+	["cls.priest.heal.w33.watch.066"] = {
+		"Nobody jog my elbow.",
+		"A little room, please. Elbows need room.",
+	},
+	["cls.priest.heal.w33.watch.067"] = {
+		"Out of my line! I need to see!",
+		"Whoever's in front of me, duck!",
+	},
+	["cls.priest.heal.w33.watch.068"] = {
+		"You move better when you think I'm not looking.",
+		"I turn my back for a moment and you're much healthier. Interesting.",
+		"I saw that. Do it properly.",
+	},
+	["cls.priest.heal.w33.watch.069"] = {
+		"Stand the way you stood before. No, before that.",
+		"Straighter. Slower. That's the one. Keep that one.",
+	},
+	["cls.priest.heal.w33.watch.070"] = {
+		"How many fingers? Never mind the number, I'm checking you're looking.",
+		"Follow my finger. With your eyes, not with your whole head.",
+		"Look left. Your other left.",
+	},
+	["cls.priest.heal.w33.watch.071"] = {
+		"Make a noise if you need me! Any noise!",
+		"Shout, growl, rattle! I'll know what it means!",
+	},
+	["cls.priest.heal.w33.watch.072"] = {
+		"I'm turning my back now. Don't make me regret it.",
+		"I'm going to look the other way. Behave.",
+	},
+	["cls.priest.heal.w33.weight.001"] = {
+		"Nobody ordered me to do that. I checked.",
+		"Not an order, not a debt. Odd, how often it's neither.",
+	},
+	["cls.priest.heal.w33.weight.002"] = {
+		"Part of me wanted to be seen doing it. A small part, looking around.",
+		"Was that kindness, or did I want an audience?",
+	},
+	["cls.priest.heal.w33.weight.003"] = {
+		"I envy coopers.",
+		"A cooper finishes a barrel and it stays finished. Imagine that.",
+		"Barrels don't turn up later with a new hole and an excuse.",
+	},
+	["cls.priest.heal.w33.weight.004"] = {
+		"Should have gone in for baking.",
+		"A baker takes a bite and knows how it came out. I have to guess.",
+	},
+	["cls.priest.heal.w33.weight.005"] = {
+		"Would I have done it for anyone? I'd like to say yes faster.",
+		"And if that was a scoundrel? Then a scoundrel feels better.",
+		"A villain? Possibly. Helped, anyway.",
+	},
+	["cls.priest.heal.w33.weight.006"] = {
+		"I could ask what they've done, before helping. It would take all day.",
+		"No questions about character. Someone might ask me some.",
+	},
+	["cls.priest.heal.w33.weight.007"] = {
+		"I'll have forgotten this one soon. That bothers me.",
+		"The face always goes first. What stays is some nonsense: a button, a limp.",
+	},
+	["cls.priest.heal.w33.weight.008"] = {
+		"And if nobody needed it, who would I be?",
+		"Give me a week with no one hurt and I'd start inspecting elbows.",
+	},
+	["cls.priest.heal.w33.weight.009"] = {
+		"That cost me something. I'd rather not know what.",
+		"Something's gone missing and I can't think what it was. A name, maybe. A tune.",
+		"What did I just pay with?",
+	},
+	["cls.priest.heal.w33.weight.010"] = {
+		"Arms like wet rope.",
+		"Afterward I always seem to be carrying the arms of someone bigger.",
+		"Who filled my sleeves with sand?",
+	},
+	["cls.priest.heal.w33.weight.011"] = {
+		"Somebody further on gets less because of this. I know. I know.",
+		"What went here can't go to the next one. Let the next one be lucky.",
+		"Who goes short, because of this?",
+	},
+	["cls.priest.heal.w33.weight.012"] = {
+		"Deserving? I'd have to hire a judge.",
+		"If only the deserving got it, I'd have a very quiet life.",
+		"Worthy? I'd barely pass myself.",
+	},
+	["cls.priest.heal.w33.weight.013"] = {
+		"I don't have to like everyone I help. What a relief.",
+		"You can heal someone and find them tiresome. I've done both at once.",
+	},
+	["cls.priest.heal.w33.weight.014"] = {
+		"Ferrymen get paid before anyone steps off. Clever people.",
+		"One bank, the other bank, a coin, goodbye. There's a trade for you.",
+		"Fare first, then the river. Sensible.",
+	},
+	["cls.priest.heal.w33.weight.015"] = {
+		"A shepherd shuts the gate and is finished. Where's my gate?",
+		"I'd make a poor shepherd. I'd be fretting over every flock in the valley.",
+	},
+	["cls.priest.heal.w33.weight.016"] = {
+		"If I give it all here, what do I say to the next shout?",
+		"How many more have I got in me? Don't look down.",
+	},
+	["cls.priest.heal.w33.weight.017"] = {
+		"This was meant to be the quiet job. Who said that?",
+		"Every blow somebody else takes is at my door a moment later.",
+	},
+	["cls.priest.heal.w33.weight.018"] = {
+		"Breaking things looks so much quicker.",
+		"People who work with an axe know when they've finished.",
+		"Nobody asks an axe to be patient.",
+	},
+	["cls.priest.heal.w33.weight.019"] = {
+		"People look round, and find me. I'd have liked some warning.",
+		"When did I become the one they turn to?",
+		"Do I mind? Now and then. I'd mind more if they stopped.",
+	},
+	["cls.priest.heal.w33.weight.020"] = {
+		"A small sour thought, right in the middle of the good deed.",
+		"I resented that a little. There, admitted.",
+		"Generous, yes. Gracious, no.",
+	},
+	["cls.priest.heal.w33.weight.021"] = {
+		"I hesitated. Let's keep that between me and me.",
+		"For about a blink, I didn't want to. Nobody saw. I saw.",
+		"My yes arrived a little late.",
+	},
+	["cls.priest.heal.w33.weight.022"] = {
+		"Years of this, and I couldn't name ten of them. Ten!",
+		"All these years of giving. You'd expect a groove worn somewhere.",
+	},
+	["cls.priest.heal.w33.weight.023"] = {
+		"It's the ones who argued I remember, after all these years.",
+		"What stays, after so many years? Voices. Never what they said.",
+	},
+	["cls.priest.heal.w33.weight.024"] = {
+		"Sleep, then supper, then other people's troubles. I keep getting the order wrong.",
+		"I'd give all this up for one long sleep. Then I'd come back.",
+	},
+	["cls.priest.heal.w33.weight.025"] = {
+		"My heart's pounding, and all I did was stand here and ask.",
+		"Who knew that asking could leave you short of breath?",
+	},
+	["cls.priest.heal.w33.weight.026"] = {
+		"Burned on the way out. Call it a toll.",
+		"Somebody gets the good of it, and I get the sting. Fair division.",
+	},
+	["cls.priest.heal.w33.weight.027"] = {
+		"My pockets are full of worries that aren't mine.",
+		"How much of other people's trouble fits in one head? I'm finding out.",
+		"Whose worry is this? Not mine.",
+	},
+	["cls.priest.heal.w33.weight.028"] = {
+		"sets {g:his|her} feet a little wider, like someone who has just handed over a crate.",
+		"stands differently now, as a porter does without the load.",
+	},
+	["cls.priest.heal.w33.weight.029"] = {
+		"shakes out both arms, as if they had been carrying buckets.",
+		"lets {g:his|her} arms hang a while and gives them time.",
+	},
+	["cls.priest.heal.w33.weight.030"] = {
+		"presses a thumb between {g:his|her} brows and keeps it there.",
+		"rubs {g:his|her} forehead with two fingers, slowly, and offers no explanation.",
+	},
+	["cls.priest.heal.w33.weight.031"] = {
+		"sways half a step, catches it, and stays at the work.",
+		"squares {g:his|her} shoulders, like someone picking the whole load up once more.",
+	},
+	["cls.priest.heal.w33.weight.032"] = {
+		"opens {g:his|her} mouth to say what that cost, and shuts it.",
+		"begins a remark, weighs it, and leaves it unsaid.",
+	},
+	["cls.priest.heal.w33.weight.033"] = {
+		"has the look of someone who has paid and forgotten what for.",
+		"wears a faint frown, like a traveler sure of having left something behind.",
+	},
+	["cls.priest.heal.w33.weight.034"] = {
+		"pats {g:his|her} sleeves, absently, as if something were missing.",
+		"checks {g:his|her} belt, then a sleeve, for whatever it is that feels lighter.",
+	},
+	["cls.priest.heal.w33.weight.035"] = {
+		"leans on something, as if by chance.",
+		"finds something to lean on and pretends to have chosen it for the view.",
+	},
+	["cls.priest.heal.w33.weight.036"] = {
+		"lets out a long breath, and some of the day goes with it.",
+		"breathes out through {g:his|her} teeth, like someone lowering a trunk.",
+	},
+	["cls.priest.heal.w33.weight.037"] = {
+		"blinks like someone woken too early.",
+		"wipes the sweat from {g:his|her} lip and behaves as if it were nothing.",
+	},
+	["cls.priest.heal.w33.weight.038"] = {
+		"hides an unsteady hand in the opposite sleeve.",
+		"watches {g:his|her} own fingers tremble, with some interest, until they give it up.",
+	},
+	["cls.priest.heal.w33.weight.039"] = {
+		"draws back {g:his|her} fingers as if from a stove, and says nothing.",
+		"winces at the giving and folds the stung hand out of sight.",
+	},
+	["cls.priest.heal.w33.weight.040"] = {
+		"Don't ask me why. I'd have to invent something noble.",
+		"Why you? You were there, and you were hurt.",
+	},
+	["cls.priest.heal.w33.weight.041"] = {
+		"Don't tell me your name. I'd only start worrying.",
+		"What do they call you? No, wait. Better if I don't know.",
+	},
+	["cls.priest.heal.w33.weight.042"] = {
+		"Fishing. I could have gone in for fishing.",
+		"There are people who sit by a pond for a living. Sit! By a pond!",
+	},
+	["cls.priest.heal.w33.weight.043"] = {
+		"No one ever ran after a weaver shouting for help.",
+		"Next time, a trade with a door I can close.",
+	},
+	["cls.priest.heal.w33.weight.044"] = {
+		"Would you do it for me? Think it over. No hurry.",
+		"You'd do the same. Don't answer too quickly.",
+	},
+	["cls.priest.heal.w33.weight.045"] = {
+		"I'm fine. It only looks expensive.",
+		"Never mind my face. It does this afterward.",
+	},
+	["cls.priest.heal.w33.weight.046"] = {
+		"I can do that a few more times. Don't ask how few.",
+		"There's more where that came from. Some.",
+	},
+	["cls.priest.heal.w33.weight.047"] = {
+		"I've got two arms. Plan accordingly.",
+		"There's one of me. I'm only mentioning it.",
+	},
+	["cls.priest.heal.w33.weight.048"] = {
+		"If you turn out a villain, I'll be very cross.",
+		"Don't make me regret it. I'm bad at regret.",
+	},
+	["cls.priest.heal.w33.weight.049"] = {
+		"That was the last one. So was the one before.",
+		"I said I'd rest. I say a lot of things.",
+	},
+	["cls.priest.heal.w33.weight.050"] = {
+		"You won't feel the weight of it. I will. That's the arrangement.",
+		"Feels like nothing? It was heavier on my side.",
+	},
+	["cls.priest.heal.w33.weight.051"] = {
+		"If it weighs on you, carry my bag a while.",
+		"Want to be even? You can do the talking for a bit.",
+	},
+	["cls.priest.heal.w33.weight.052"] = {
+		"I could sleep for a week. Two, if nobody shouts.",
+		"Give me a chair and I'll be asleep before it creaks.",
+	},
+	["cls.priest.heal.w33.weight.053"] = {
+		"The years were meant to make it cheaper. They don't.",
+		"After all these years I still can't walk past. Believe me, I've tried.",
+	},
+	["cls.priest.heal.w33.weight.054"] = {
+		"You look better. I look like this.",
+		"You got the good end of that. Enjoy it.",
+	},
+	["cls.priest.heal.w33.weight.055"] = {
+		"Are you worth it? Don't answer. It's done.",
+		"If I've helped the wrong person, tell me now. Quietly.",
+	},
+	["cls.priest.heal.w33.wish.001"] = {
+		"I wish you a long, dull stretch of nothing at all.",
+		"Boredom. That's what I wish you.",
+	},
+	["cls.priest.heal.w33.wish.002"] = {
+		"Let the hurt be forgotten faster than it was got.",
+		"With any luck, none of this gets remembered.",
+	},
+	["cls.priest.heal.w33.wish.003"] = {
+		"Whatever you land on next time, may it be soft.",
+		"Straw. Next time, fall on straw.",
+	},
+	["cls.priest.heal.w33.wish.004"] = {
+		"Small luck, often. I'd choose that over great luck once, for anyone.",
+		"A dry path, an early supper, a slow enemy. Wishes should be practical.",
+		"Small luck, and plenty of it.",
+	},
+	["cls.priest.heal.w33.wish.005"] = {
+		"Outlive me, if you'd be so kind.",
+		"Do me a favor and outlast everyone, me included.",
+	},
+	["cls.priest.heal.w33.wish.006"] = {
+		"I'd like it spent on something silly. A dance, say. Solemn things get too much of everyone's health.",
+		"Let it be spent on something pleasant.",
+	},
+	["cls.priest.heal.w33.wish.007"] = {
+		"Let trouble mislay your name.",
+		"If bad luck comes knocking, I hope it gets the wrong door.",
+		"Trouble, take the other fork.",
+	},
+	["cls.priest.heal.w33.wish.008"] = {
+		"My best hope for anyone I mend: no second meeting of this sort.",
+		"From here on, let me be no use at all.",
+	},
+	["cls.priest.heal.w33.wish.009"] = {
+		"If wishes had weight, that one would need a mule.",
+		"I packed too much hope into that. The words nearly burst.",
+		"Too much hope for so few words.",
+	},
+	["cls.priest.heal.w33.wish.010"] = {
+		"Be hard to catch.",
+		"Be quick, be lucky, be elsewhere when it lands.",
+		"Luck to you, and a fast pair of heels.",
+	},
+	["cls.priest.heal.w33.wish.011"] = {
+		"Years of wishing people well. Some of it must have landed.",
+		"How many have I wished well, over the years? I'd need a bigger head.",
+	},
+	["cls.priest.heal.w33.wish.012"] = {
+		"What do you wish someone who already has the healing? A little sense, maybe.",
+		"Healing, given. Good sense, wished for.",
+	},
+	["cls.priest.heal.w33.wish.013"] = {
+		"Keep it. I don't want it back.",
+		"It was given, not lent. Use it up.",
+	},
+	["cls.priest.heal.w33.wish.014"] = {
+		"I can't follow everyone I mend, so I send a wish along in my place.",
+		"The wish goes along. I can't.",
+		"How does it turn out, I wonder, once I'm not looking?",
+	},
+	["cls.priest.heal.w33.wish.015"] = {
+		"Let the road be kind. If it can't be kind, let it be short.",
+		"A kind road, or at least a short one.",
+	},
+	["cls.priest.heal.w33.wish.016"] = {
+		"Let this hold until the noise stops. After that I'll ask for more.",
+		"Till the quiet. Only till the quiet.",
+	},
+	["cls.priest.heal.w33.wish.017"] = {
+		"Please. It's a small word. I've leaned my whole weight on it.",
+		"Please. Let it do the job.",
+	},
+	["cls.priest.heal.w33.wish.018"] = {
+		"A blessing with no name on it. It travels lighter.",
+		"I left the name off that blessing. It seems to have found its way.",
+		"To whoever receives this: good health.",
+	},
+	["cls.priest.heal.w33.wish.019"] = {
+		"Be well, be loud, be a nuisance to somebody.",
+		"Go on being trouble for a long, long while.",
+		"Last for ages and be insufferable.",
+	},
+	["cls.priest.heal.w33.wish.020"] = {
+		"There's a belief that a wish said aloud goes sour. Mouth shut, then.",
+		"Wishes keep better with the lid on. Cooks say that of stews, but still.",
+	},
+	["cls.priest.heal.w33.wish.021"] = {
+		"Small teeth, short claws, poor eyesight: that's what I wish the next trouble.",
+		"Whatever comes next, let it have small teeth.",
+	},
+	["cls.priest.heal.w33.wish.022"] = {
+		"Bad aim to everyone who dislikes you.",
+		"Let them throw what they like at you, and miss.",
+		"Crooked arrows to your enemies.",
+	},
+	["cls.priest.heal.w33.wish.023"] = {
+		"Was that a prayer or a wish? I've never found the fence between them.",
+		"Prayer, wish, stubborn hope. I only have the one voice for all three.",
+		"Half prayer, half wish. Let both halves hold.",
+	},
+	["cls.priest.heal.w33.wish.024"] = {
+		"bends {g:his|her} head a finger's width, which seems to serve as a blessing.",
+		"gives the smallest of bows and calls the blessing done.",
+	},
+	["cls.priest.heal.w33.wish.025"] = {
+		"Asked for in return: nothing. Hoped for in secret: a great deal.",
+		"I ask nothing back. I do hope, though, shamelessly.",
+	},
+	["cls.priest.heal.w33.wish.026"] = {
+		"says a plain word of luck in the tone of someone asking for the salt.",
+		"wishes well, briefly, and without any ceremony.",
+	},
+	["cls.priest.heal.w33.wish.027"] = {
+		"mouths three short words and closes {g:his|her} fist on them.",
+		"counts three wishes off in silence, and seems to think better of the third.",
+	},
+	["cls.priest.heal.w33.wish.028"] = {
+		"Whatever good comes of it, I'll never hear. Let it come.",
+		"Something decent may grow out of this, well out of my sight. I'd like to think so.",
+	},
+	["cls.priest.heal.w33.wish.029"] = {
+		"Let the next hand held out be a friendly one.",
+		"After this, some gentleness from somebody else, I hope. I can't be the only supplier.",
+	},
+	["cls.priest.heal.w33.wish.030"] = {
+		"Deep sleep afterward, with no dreams in it. I'd wish that on anyone, myself included.",
+		"Sleep. The real kind. That's my wish.",
+	},
+	["cls.priest.heal.w33.wish.031"] = {
+		"Hot food and someone patient to complain to. I wish you both.",
+		"Good soup and a good listener. My whole blessing.",
+		"Eat. Grumble. Be listened to.",
+	},
+	["cls.priest.heal.w33.wish.032"] = {
+		"raps {g:his|her} knuckles twice on {g:his|her} own skull, for want of wood.",
+		"crosses two fingers behind {g:his|her} back and looks innocent.",
+	},
+	["cls.priest.heal.w33.wish.033"] = {
+		"A wish for whoever gets hurt and never gets a song.",
+		"Heroes have their toasts. I'd like one raised for everybody else who got knocked about.",
+	},
+	["cls.priest.heal.w33.wish.034"] = {
+		"Let it last longer than my doubts do.",
+		"It only has to outlast my doubts. That's asking a lot.",
+	},
+	["cls.priest.heal.w33.wish.035"] = {
+		"Itch first, forget later. I wish you a quick later.",
+		"First the itch, then nothing. Then not even the memory.",
+	},
+	["cls.priest.heal.w33.wish.036"] = {
+		"I ask that it last. For how long? I never have the nerve to say.",
+		"How long should I ask for? Long. Just long.",
+	},
+	["cls.priest.heal.w33.wish.037"] = {
+		"Let that be the worst of it.",
+		"If there's worse in store for you, I hope it gets lost on the way.",
+	},
+	["cls.priest.heal.w33.wish.038"] = {
+		"My real wish? To be out of work.",
+		"Imagine it: nobody hurt, nothing to mend, and me learning to bake.",
+	},
+	["cls.priest.heal.w33.wish.039"] = {
+		"Everything bad, later. Much later. That's my hope for you.",
+		"Later. Let all the rest come later.",
+	},
+	["cls.priest.heal.w33.wish.040"] = {
+		"shapes a wish without sound, then tilts {g:his|her} head as though it might answer.",
+		"whispers a short goodbye, to the hurt rather than to its owner.",
+	},
+	["cls.priest.heal.w33.wish.041"] = {
+		"I hope some of my stubbornness went along with it. I have plenty.",
+		"Let my stubbornness go too, the whole load.",
+	},
+	["cls.priest.heal.w33.wish.042"] = {
+		"I wish for small things. Small things get granted.",
+		"Ask small, and ask often. It wears them down, whoever they are.",
+	},
+	["cls.priest.heal.w33.wish.043"] = {
+		"Let me be quick enough for everything I've promised.",
+		"Quick enough. Make me quick enough.",
+	},
+	["cls.priest.heal.w33.wish.044"] = {
+		"says the closing words twice: once for the wound, once for the road.",
+		"repeats the last word, in case it wasn't heard.",
+	},
+	["cls.priest.heal.w33.wish.045"] = {
+		"Light, look after this one when I'm looking elsewhere.",
+		"Light, keep an eye open there. I only have the two.",
+	},
+	["cls.priest.heal.w33.wish.046"] = {
+		"May the Light go ahead of you and move the stones.",
+		"Light on your road, and fewer stones.",
+	},
+	["cls.priest.heal.w33.wish.047"] = {
+		"I ask the Light to be kinder there than it is with me. Sometimes I think it listens.",
+		"Be gentle there, Light. Save the sting for me.",
+		"Spare that one, Light. Me you may burn.",
+	},
+	["cls.priest.heal.w33.wish.048"] = {
+		"The preachers of the Forgotten Shadow would laugh at this wish. I made it anyway.",
+		"Look to yourself, says the Shadow's creed. And here I go, wishing others well.",
+	},
+	["cls.priest.heal.w33.wish.049"] = {
+		"Elune walk beside you, on the side you can't see.",
+		"Elune on your blind side, always.",
+		"Elune behind you, where you forget to look.",
+	},
+	["cls.priest.heal.w33.wish.050"] = {
+		"Elune, I'm not asking for much: let that one see many moons.",
+		"Many moons there, Elune. Many.",
+	},
+	["cls.priest.heal.w33.wish.051"] = {
+		"Elune is patient with wild things and with fools. That covers nearly everyone I mend.",
+		"Goddess, be patient there. I'm trying to be.",
+	},
+	["cls.priest.heal.w33.wish.052"] = {
+		"You may lose the path. Elune won't lose you.",
+		"Elune light even the path you take by mistake.",
+	},
+	["cls.priest.heal.w33.wish.053"] = {
+		"The loa like them stubborn. So be stubborn.",
+		"Give the loa a good show, and they'll want to see more of you.",
+	},
+	["cls.priest.heal.w33.wish.054"] = {
+		"Whichever way you're pulling, loa, pull gently.",
+		"Gently, loa. That one is spoken for.",
+	},
+	["cls.priest.heal.w33.wish.055"] = {
+		"I hope the loa are in a good mood when your name comes up.",
+		"Luck of the loa to you. The good kind.",
+	},
+	["cls.priest.heal.w33.wish.056"] = {
+		"Not that one, loa. Ask me for something else.",
+		"Some spirits collect the hurt. Look in another pot, loa; this one has a lid on.",
+	},
+	["cls.priest.heal.w33.word.001"] = {
+		"There's one long word in the middle. I slow down for it, as for a bad stair.",
+		"That long one nearly tripped me.",
+	},
+	["cls.priest.heal.w33.word.002"] = {
+		"I swallowed half a syllable. It took anyway.",
+		"One syllable went missing. No complaints so far.",
+		"Was that the right vowel? My shoulder thinks so.",
+	},
+	["cls.priest.heal.w33.word.003"] = {
+		"goes on moving {g:his|her} lips a little after the voice has stopped.",
+		"finishes aloud, then says the last line over once more in silence.",
+	},
+	["cls.priest.heal.w33.word.004"] = {
+		"I meant to whisper that.",
+		"Too loud? It was a loud sort of hurt.",
+		"Sorry. My quiet voice is the part that got hit.",
+	},
+	["cls.priest.heal.w33.word.005"] = {
+		"taps out the meter on one knee: long, short, short, long.",
+		"keeps time with a fingertip until the last beat, then lets the finger rest.",
+	},
+	["cls.priest.heal.w33.word.006"] = {
+		"One word in there does all the work. I'd love to know which, and let the rest go home.",
+		"Which bit does the mending? I daren't leave any out to check.",
+	},
+	["cls.priest.heal.w33.word.007"] = {
+		"I put a please in. It isn't in the text.",
+		"The text has no please in it. Mine does.",
+	},
+	["cls.priest.heal.w33.word.008"] = {
+		"The ending was mostly mumbling. Confident mumbling.",
+		"I hummed the part that escaped me. It's a nice tune, at least.",
+	},
+	["cls.priest.heal.w33.word.009"] = {
+		"Pain gives me an accent. I couldn't say from where.",
+		"When it hurts, all my vowels move abroad.",
+	},
+	["cls.priest.heal.w33.word.010"] = {
+		"It's written for somebody else: him, her, that one. For me, I have to mend the grammar first.",
+		"First person singular. The hardest form of that verb.",
+	},
+	["cls.priest.heal.w33.word.011"] = {
+		"Said through my teeth. It still counts.",
+		"That was a prayer. The growling was extra.",
+		"Clenched jaw, clear meaning.",
+	},
+	["cls.priest.heal.w33.word.012"] = {
+		"hums the tail of the prayer instead of speaking it, slightly off the note.",
+		"lets the closing verse turn into a tune, and the tune into nothing.",
+	},
+	["cls.priest.heal.w33.word.013"] = {
+		"There's a pause halfway through. I think the pause is the best line in it.",
+		"The gap between the halves says the most.",
+	},
+	["cls.priest.heal.w33.word.014"] = {
+		"There was a curse in the middle of that. It seems to have helped.",
+		"Ignore the fourth word. That was the pain talking.",
+	},
+	["cls.priest.heal.w33.word.015"] = {
+		"Said that flat, it could be a recipe for soup.",
+		"I recited that like a list of turnips. And yet.",
+	},
+	["cls.priest.heal.w33.word.016"] = {
+		"Halfway through, I noticed what the line actually says. I nearly stopped to listen.",
+		"Oh. So that's what that line means.",
+	},
+	["cls.priest.heal.w33.word.017"] = {
+		"The open vowels pull. The hard letters pinch. I could draw the hurt by ear.",
+		"I felt that one at every consonant.",
+	},
+	["cls.priest.heal.w33.word.018"] = {
+		"repeats the last word very low, as one bites a coin to see if it's good.",
+		"says the final word twice, the second time with a small shrug.",
+	},
+	["cls.priest.heal.w33.word.019"] = {
+		"clears {g:his|her} throat afterward, as if the solemn part had left crumbs.",
+		"coughs politely once the last line is out, like a guest about to leave the table.",
+	},
+	["cls.priest.heal.w33.word.020"] = {
+		"I couldn't spell half of what I just said.",
+		"Don't ask me to write that down.",
+	},
+	["cls.priest.heal.w33.word.021"] = {
+		"I ran out of air one word short. It met me halfway.",
+		"No breath left. I thought the ending.",
+	},
+	["cls.priest.heal.w33.word.022"] = {
+		"A hiccup, right on the solemn bit.",
+		"Prayer, hiccup, prayer. All one piece.",
+	},
+	["cls.priest.heal.w33.word.023"] = {
+		"I left out the part about being worthy. It didn't seem the moment to raise it.",
+		"Skipped the verse on merit. Nothing noticed, or something was kind.",
+	},
+	["cls.priest.heal.w33.word.024"] = {
+		"I promised I'd be careful. It was granted before I'd finished lying.",
+		"I said never more. It let that pass.",
+	},
+	["cls.priest.heal.w33.word.025"] = {
+		"So that's what I sound like when it hurts. I'd wondered.",
+		"My own voice, with the varnish off.",
+		"Was that me? I sounded like someone I'd help.",
+	},
+	["cls.priest.heal.w33.word.026"] = {
+		"starts in a voice that shakes and ends in one that doesn't.",
+		"begins hoarse, and by the last line has found {g:his|her} own pitch.",
+	},
+	["cls.priest.heal.w33.word.027"] = {
+		"After all these years, the text has worn a groove in my tongue. It runs downhill by itself.",
+		"Years of this. I could say it in a landslide.",
+	},
+	["cls.priest.heal.w33.word.028"] = {
+		"Don't mind me. Talking to myself, and it's working.",
+		"I talk to my elbow, and it listens. Who else can say that?",
+	},
+	["cls.priest.heal.w33.word.029"] = {
+		"Whoever wrote this never met me, and it fits me like an old boot.",
+		"Who said this first, I wonder, and where did it hurt?",
+	},
+	["cls.priest.heal.w33.word.030"] = {
+		"Said. Heard. Enough.",
+		"Asked in full, and answered.",
+		"So it was asked. So let it hold.",
+	},
+	["cls.priest.heal.w33.word.031"] = {
+		"Bone, remember your place. Skin, remember your edges.",
+		"Flesh, be reminded.",
+		"Come back to the shape you had.",
+	},
+	["cls.priest.heal.w33.word.032"] = {
+		"Strictly speaking, that was a request. It had the manners of an order.",
+		"I may have snapped at it. It came anyway, which is more than I would.",
+	},
+	["cls.priest.heal.w33.word.033"] = {
+		"My mind wandered during the third verse. The mending didn't.",
+		"I was thinking about boots by the end. It didn't take offense.",
+	},
+	["cls.priest.heal.w33.word.034"] = {
+		"sets the phrases down evenly, like someone laying paving stones.",
+		"gives every syllable the same weight, and hurries none of them.",
+	},
+	["cls.priest.heal.w33.word.035"] = {
+		"Field healers say a plea for yourself should be short, or it turns into a speech.",
+		"Any longer, and it's a court case.",
+	},
+	["cls.priest.heal.w33.word.036"] = {
+		"Some hold that thanking too early stops the mending halfway. So I waited. Now: thank you.",
+		"There's a belief that you mustn't say your own name in it. I coughed over mine.",
+	},
+	["cls.priest.heal.w33.word.037"] = {
+		"speaks the opening like a complaint and the ending like an apology.",
+		"mutters the whole of it sideways, out of one corner of the mouth.",
+	},
+	["cls.priest.heal.w33.word.038"] = {
+		"Habit got me to the second line. Somewhere after that I began to mean it.",
+		"My mouth started without me. I caught up by the end.",
+	},
+	["cls.priest.heal.w33.word.039"] = {
+		"Ow. That word there, the one with the corners.",
+		"One verb in there bites.",
+	},
+	["cls.priest.heal.w33.word.040"] = {
+		"That sentence was for me. The next one's yours.",
+		"I wasn't talking to you!",
+		"Do you mind? I was in the middle of a line.",
+	},
+	["cls.priest.heal.w33.word.041"] = {
+		"Only the verbs. The fine adjectives can wait for peace.",
+		"Cut the preamble, kept the plea.",
+	},
+	["cls.priest.heal.w33.word.042"] = {
+		"Keep the phrases in a row. Everything else here can be a mess.",
+		"First word, second word, third. Let the noise do as it likes.",
+		"My tongue stayed calm. Some part of me had to.",
+	},
+	["cls.priest.heal.w33.word.043"] = {
+		"prays in step with {g:his|her} own feet, one word to each pace.",
+		"fits the last line in between two blows, and not a letter falls out.",
+	},
+	["cls.priest.heal.w33.word.044"] = {
+		"I couldn't hear myself in this din. Something else could.",
+		"All this racket, and a mutter got through.",
+	},
+	["cls.priest.heal.w33.word.045"] = {
+		"Make all the noise you want. I've already said my part.",
+		"You bring the noise. I'll bring the sense.",
+	},
+	["cls.priest.heal.w33.word.046"] = {
+		"It nearly got me on the comma. Rude.",
+		"Who attacks a person in the middle of a vowel?",
+	},
+	["cls.priest.heal.w33.word.047"] = {
+		"spits out the holy phrase like an insult, glaring at the foe the whole way through.",
+		"prays at the top of {g:his|her} voice, straight at the enemy.",
+	},
+	["cls.priest.heal.w33.word.048"] = {
+		"You talk with blows. I answer in verse.",
+		"Hit me between lines, if you can.",
+	},
+	["cls.priest.heal.w33.word.049"] = {
+		"tries out a different ending, frowns, and keeps the old one.",
+		"gives the last gesture a flourish, then seems to think better of it.",
+	},
+	["cls.priest.heal.w33.word.050"] = {
+		"counts the verses off on {g:his|her} fingers, and has one finger left over.",
+		"stops at the end and looks back, like someone who may have dropped a line.",
+	},
+	["cls.priest.heal.w33.word.051"] = {
+		"snaps the last syllable shut like a lid.",
+		"answers the din with three short words.",
+	},
+	["cls.priest.heal.w33.word.052"] = {
+		"says the Light's name once and plainly, like someone calling a neighbor over a fence.",
+		"calls on the Light without raising {g:his|her} voice.",
+	},
+	["cls.priest.heal.w33.word.053"] = {
+		"Much obliged, Light. I'll keep it short; you've work to do.",
+		"Light, thank you. That's the whole speech.",
+	},
+	["cls.priest.heal.w33.word.054"] = {
+		"Ow. Yes. Thank you. Ow.",
+		"Light. Ouch. Light. Ouch. A short hymn.",
+		"That verse reads much kinder than it feels.",
+	},
+	["cls.priest.heal.w33.word.055"] = {
+		"grits {g:his|her} teeth at the Light's name, the part that stings, and finishes the sentence.",
+		"speaks the holy words slowly, like someone eating nettles on purpose.",
+	},
+	["cls.priest.heal.w33.word.056"] = {
+		"keeps Elune's name for the very end, and sets it down like something breakable.",
+		"speaks to Elune in the tone one uses near a sleeping animal.",
+	},
+	["cls.priest.heal.w33.word.057"] = {
+		"leaves a silence after Elune's name, long enough to be answered in.",
+		"says Elune, and then for a while says nothing at all.",
+	},
+	["cls.priest.heal.w33.word.058"] = {
+		"Elune heard me over all this noise. Did you?",
+		"Lower your voice. I'm speaking with Elune.",
+	},
+	["cls.priest.heal.w33.word.059"] = {
+		"clicks {g:his|her} tongue twice when all is said, a small courtesy to the loa.",
+		"bows to the loa, once for asking and once for being heard.",
+	},
+	["cls.priest.heal.w33.word.060"] = {
+		"mutters to the loa from the side of {g:his|her} mouth, like someone settling a wager.",
+		"winks at nothing in particular once the loa have been thanked.",
+	},
+	["cls.priest.heal.w33.word.061"] = {
+		"I'm talking with the loa. Wait your turn.",
+		"The loa like a loud prayer. Keep up the racket!",
+	},
+	["cls.priest.heal.w33.word.062"] = {
+		"Flatter the loa, then ask, then thank. I did it backward, and it still went through.",
+		"I forgot to flatter the loa first. They must be in a good mood.",
+	},
+	["cls.priest.victory.w33.after.001"] = {
+		"works {g:his|her} jaw from side to side until it remembers how to hang loose.",
+		"unclenches {g:his|her} teeth.",
+		"yawns once, purely for the jaw.",
+	},
+	["cls.priest.victory.w33.after.002"] = {
+		"finds one fist still closed and opens it, finger after finger, as if there might be something inside.",
+		"looks down at a clenched fist and waits for it to notice.",
+		"tells one fist it may open now.",
+	},
+	["cls.priest.victory.w33.after.003"] = {
+		"crouches to retie a bootlace, with far more care than a bootlace needs.",
+		"ties a lace, unties it, ties it properly.",
+	},
+	["cls.priest.victory.w33.after.004"] = {
+		"notices one sleeve rolled up to the elbow, frowns at it, and rolls it down.",
+		"tugs down a sleeve that climbed to the elbow on business of its own.",
+		"studies {g:his|her} two sleeves: one up, one down.",
+	},
+	["cls.priest.victory.w33.after.005"] = {
+		"turns {g:his|her} head slowly to the left, then to the right, and something in the neck clicks into agreement.",
+		"tips {g:his|her} head until the neck cracks.",
+	},
+	["cls.priest.victory.w33.after.006"] = {
+		"brushes {g:his|her} shoulder clean, though there was nothing on it.",
+		"flicks an invisible speck off one sleeve, with great authority.",
+		"dusts off one perfectly clean knee.",
+	},
+	["cls.priest.victory.w33.after.007"] = {
+		"straightens by degrees: knees first, then back, and the chin last of all.",
+		"unbends slowly, like a letter that has been folded too long.",
+		"stands up straight, in installments.",
+	},
+	["cls.priest.victory.w33.after.008"] = {
+		"changes grip, shakes out the freed wrist, and changes back.",
+		"circles one tired wrist, then the other, so as not to play favorites.",
+	},
+	["cls.priest.victory.w33.after.009"] = {
+		"hauls {g:his|her} belt around until the buckle faces front.",
+		"discovers the buckle has traveled to one hip, and walks it home with two thumbs.",
+		"straightens a buckle with one knuckle.",
+	},
+	["cls.priest.victory.w33.after.010"] = {
+		"lifts one boot to look at the sole, then the other, balancing badly.",
+		"inspects the sole of a boot while hopping on its twin.",
+		"scrapes one boot clean with the other.",
+	},
+	["cls.priest.victory.w33.after.011"] = {
+		"holds one hand out flat and watches it until it has nothing more to say.",
+		"stretches out {g:his|her} fingers and waits for them to settle, like birds on a fence.",
+	},
+	["cls.priest.victory.w33.after.012"] = {
+		"folds a scrap of cloth in half, in half once more, and puts it away as if it were a document.",
+		"smooths a rag flat and folds it into a very exact square.",
+	},
+	["cls.priest.victory.w33.after.013"] = {
+		"turns {g:his|her} collar the right way out and dares anyone to have seen it.",
+		"feels along a twisted collar and sets it straight by touch.",
+		"tames the collar, left side first.",
+	},
+	["cls.priest.victory.w33.after.014"] = {
+		"lowers both shoulders. One stays up, and has to be told a second time.",
+		"rolls {g:his|her} shoulders back, down, and into their usual place.",
+		"lets one shoulder drop, then its neighbor.",
+	},
+	["cls.priest.victory.w33.after.015"] = {
+		"slides a thumb under a strap and eases it off the place where it has been biting.",
+		"loosens a strap by one hole. The relief is visible.",
+		"gives a tight strap some slack.",
+	},
+	["cls.priest.victory.w33.after.016"] = {
+		"moves the satchel to the other shoulder, considers, and moves it back.",
+		"shrugs the satchel into place; the satchel has other ideas.",
+		"hoists the satchel. It sags. So be it.",
+	},
+	["cls.priest.victory.w33.after.017"] = {
+		"brings {g:his|her} feet back together, slowly, as if that wider stance had only been on loan.",
+		"realizes both feet are still planted wide, and steps out of it.",
+	},
+	["cls.priest.victory.w33.after.018"] = {
+		"wipes one palm down {g:his|her} side, examines it, and wipes it a second time.",
+		"rubs {g:his|her} palms together and wrinkles {g:his|her} nose at the result.",
+		"looks at one palm, then looks elsewhere.",
+	},
+	["cls.priest.victory.w33.after.019"] = {
+		"taps each fingertip against the thumb, counting under {g:his|her} voice, and arrives at the proper number.",
+		"counts {g:his|her} fingers. Counts them over.",
+	},
+	["cls.priest.victory.w33.after.020"] = {
+		"prods two ribs, an elbow and a knee, like a carter checking the wheels after a bad road.",
+		"goes over {g:himself|herself} joint by joint with one skeptical finger.",
+	},
+	["cls.priest.victory.w33.after.021"] = {
+		"stamps one heel, then the other, until both boots agree to fit.",
+		"wiggles a foot back down into its boot.",
+	},
+	["cls.priest.victory.w33.after.022"] = {
+		"lets the belt out one notch, considers the matter, and pulls it back in.",
+		"hitches up {g:his|her} belt like someone closing a shop.",
+	},
+	["cls.priest.victory.w33.after.023"] = {
+		"stretches one arm, stops at the sound of a seam, and lowers it with respect.",
+		"lifts both arms and listens to what the cloth thinks of it.",
+	},
+	["cls.priest.victory.w33.after.024"] = {
+		"draws circles with one ankle, first one way, then the other, listening to it.",
+		"tries the ankle. It grumbles, and obeys.",
+		"puts one foot down as if asking.",
+	},
+	["cls.priest.victory.w33.after.025"] = {
+		"presses a thumb into {g:his|her} palm, as though to wake whoever is in there.",
+		"kneads one numb thumb awake.",
+	},
+	["cls.priest.victory.w33.after.026"] = {
+		"runs {g:his|her} tongue along {g:his|her} teeth, taking attendance.",
+		"checks a tooth with {g:his|her} tongue. It holds.",
+		"clicks two teeth together, as a test.",
+	},
+	["cls.priest.victory.w33.after.027"] = {
+		"feels for a button that is no longer there, and keeps feeling for a while.",
+		"shuts a clasp, which agrees to it on the third try.",
+	},
+	["cls.priest.victory.w33.after.028"] = {
+		"plucks a splinter out of {g:his|her} cuff and turns it over, as if it might be signed.",
+		"picks three burrs off the cloth and lines them up on one palm.",
+	},
+	["cls.priest.victory.w33.after.029"] = {
+		"My knees got the news late. They're still braced.",
+		"Somebody tell my legs it's over.",
+	},
+	["cls.priest.victory.w33.after.030"] = {
+		"Fingers, ten. Elbows, two. Toes I'll take on trust.",
+		"Head: on. Arms: one each side. The rest I'll inspect at leisure.",
+		"All parts present, I think. I'll know at the first staircase.",
+	},
+	["cls.priest.victory.w33.after.031"] = {
+		"My head is still drafting the next move. Put the pen down.",
+		"Thank you, instincts. That will be all.",
+	},
+	["cls.priest.victory.w33.after.032"] = {
+		"Everything has gone back to its proper speed. I'm the only thing still hurrying.",
+		"Slow down. Nothing here is running but me.",
+	},
+	["cls.priest.victory.w33.after.033"] = {
+		"Grit between my teeth. When did I have my mouth open?",
+		"I've been chewing dust, it seems. It needs salt.",
+	},
+	["cls.priest.victory.w33.after.034"] = {
+		"Was I shouting? My throat says I was.",
+		"My voice has gone to gravel. I must have had plenty to say.",
+	},
+	["cls.priest.victory.w33.after.035"] = {
+		"Strap. Satchel. Laces. Then thinking, if there's room.",
+		"Small things first: what's loose, what's lost, what's on backward.",
+	},
+	["cls.priest.victory.w33.after.036"] = {
+		"Don't sit. If I sit, I'll become furniture.",
+		"I know this tiredness. Give it a seat and it moves in.",
+	},
+	["cls.priest.victory.w33.after.037"] = {
+		"My breath will be back when it pleases, like a cat.",
+		"Breathe in. Fine. Now the other way.",
+	},
+	["cls.priest.victory.w33.after.038"] = {
+		"My heart is still running. Nobody's chasing you, dear.",
+		"Listen to it hammer. It'll tire before I do.",
+	},
+	["cls.priest.victory.w33.after.039"] = {
+		"I stopped to catch my breath. Old habits. There hasn't been any for a good while.",
+		"I nearly sat down to pant. The body forgets it's excused.",
+	},
+	["cls.priest.victory.w33.after.040"] = {
+		"Nothing fell off. One learns to check.",
+		"Let me see: did I leave anything behind? Of myself, I mean.",
+	},
+	["cls.priest.victory.w33.after.041"] = {
+		"The shaking comes afterward, with good manners. Let it have its turn.",
+		"Now I tremble? Now? Fine. Be quick about it.",
+	},
+	["cls.priest.victory.w33.after.042"] = {
+		"After all these years my back has earned an opinion. I only wish it were shorter.",
+		"Years ago, my back used to send a warning first.",
+	},
+	["cls.priest.victory.w33.after.043"] = {
+		"I know this minute by now, as one knows a staircase in the dark.",
+		"Years of these, and the first minute after is always the same: too sharp, too slow.",
+	},
+	["cls.priest.victory.w33.after.044"] = {
+		"Decide nothing in the first minute. Nothing thought of now is any good.",
+		"Wait. This is the minute for laces, not for choices.",
+	},
+	["cls.priest.victory.w33.after.045"] = {
+		"I'm hungry. It seems indecent, and I'm hungry all the same.",
+		"First clear thought: cheese.",
+	},
+	["cls.priest.victory.w33.after.046"] = {
+		"A moment. My knees are putting it to a vote.",
+		"Patience. I'm here; my legs are still on their way.",
+		"Walking? In a moment. Perhaps.",
+	},
+	["cls.priest.victory.w33.after.047"] = {
+		"Boots, both. Pouch, shut. Dignity, pending.",
+		"Arms, legs, temper. Two out of three in good order.",
+		"Nothing missing but my patience.",
+	},
+	["cls.priest.victory.w33.after.048"] = {
+		"I'm going to straighten up now. In stages.",
+		"Up, back. I've seen you do it before.",
+	},
+	["cls.priest.victory.w33.after.049"] = {
+		"My lace was undone the whole time. The whole time!",
+		"All of that with one boot untied. Let's call it confidence.",
+	},
+	["cls.priest.victory.w33.after.050"] = {
+		"I shall now do nothing, and do it thoroughly.",
+		"I'll stand here and be a post.",
+	},
+	["cls.priest.victory.w33.after.051"] = {
+		"Breathe first. Talk later.",
+		"In through the nose. That's it. I give good advice, when I listen.",
+	},
+	["cls.priest.victory.w33.after.052"] = {
+		"If I'm talking quickly, don't worry, it wears off.",
+		"I chatter, afterward. Pay it no mind. Did I say that already?",
+	},
+	["cls.priest.victory.w33.after.053"] = {
+		"Let me look myself over, and then I'm of use to people.",
+		"One look at what's loose, then onward.",
+	},
+	["cls.priest.victory.w33.after.054"] = {
+		"I'm sure that shoulder used to turn the other way too.",
+		"Everything bends. Some of it on purpose.",
+	},
+	["cls.priest.victory.w33.fallen.001"] = {
+		"Were you guarding something? It never crossed my mind to ask.",
+		"What were you hiding from me? Keep it.",
+	},
+	["cls.priest.victory.w33.fallen.002"] = {
+		"No cheering over this one. A nod will do.",
+		"No trophies. I mean it.",
+	},
+	["cls.priest.victory.w33.fallen.003"] = {
+		"I find the fallen guilty of poor timing. Sentence already served.",
+		"The charge was bad temper. Call it paid.",
+	},
+	["cls.priest.victory.w33.fallen.004"] = {
+		"If a bard asks, it was twice that size and three times as angry.",
+		"When I tell this one, it will be bigger.",
+	},
+	["cls.priest.victory.w33.fallen.005"] = {
+		"Seen from over there, I was the monster. I keep forgetting there are two sides to look from.",
+		"What did it take me for? Nothing good.",
+	},
+	["cls.priest.victory.w33.fallen.006"] = {
+		"What did it do when it wasn't fighting? I'll never know, and it bothers me.",
+		"It must have had dull hours too.",
+		"I only ever saw it at its worst.",
+	},
+	["cls.priest.victory.w33.fallen.007"] = {
+		"None of the prayers I know fits a thing like that. I'll have to take one in at the waist.",
+		"Which prayer goes with that? I try three.",
+		"The prayer is too big for it. I say half.",
+	},
+	["cls.priest.victory.w33.fallen.008"] = {
+		"Hating it would take longer than the fight did.",
+		"I look for the hatred and find only some leftover noise.",
+		"Hate? Too much upkeep.",
+	},
+	["cls.priest.victory.w33.fallen.009"] = {
+		"Pity is a step, and I'd be the one standing on it. I'll stay on the level.",
+		"No pity. It only makes me feel taller.",
+	},
+	["cls.priest.victory.w33.fallen.010"] = {
+		"Something it was in the middle of will stay half done.",
+		"It was on its way somewhere, perhaps. It's late for good now.",
+	},
+	["cls.priest.victory.w33.fallen.011"] = {
+		"However it saw the world, nothing sees it quite that way now.",
+		"A whole way of seeing has gone out. I never asked what it was like.",
+	},
+	["cls.priest.victory.w33.fallen.012"] = {
+		"In all that fury it looked larger. So do I, I expect.",
+		"It takes up less room, now it's quiet.",
+	},
+	["cls.priest.victory.w33.fallen.013"] = {
+		"A little earlier, a little to the left, and it would never have known about me.",
+		"Ten paces further off, and it would still be going about its business.",
+		"So little had to go differently.",
+	},
+	["cls.priest.victory.w33.fallen.014"] = {
+		"If it was afraid, it hid it better than I did.",
+		"Was it afraid? I was too busy to notice.",
+		"I hope the fury left no room for fear.",
+	},
+	["cls.priest.victory.w33.fallen.015"] = {
+		"Passing judgment isn't for me. I was half of the quarrel.",
+		"Judge it? I'm hardly neutral.",
+		"Guilty or not, the case is closed.",
+	},
+	["cls.priest.victory.w33.fallen.016"] = {
+		"No, I won't soften it. It was dangerous, and now it isn't. I'll stand by that.",
+		"Dangerous, and now not. Good work.",
+	},
+	["cls.priest.victory.w33.fallen.017"] = {
+		"Somebody, somewhere, will have an easier time of it and never know why.",
+		"Something smaller can stop hiding now.",
+	},
+	["cls.priest.victory.w33.fallen.018"] = {
+		"I'll have forgotten this one before long. That ought to bother me more than it does.",
+		"I'll forget you. Apologies in advance.",
+	},
+	["cls.priest.victory.w33.fallen.019"] = {
+		"It had no last words, or none that I understood.",
+		"Perhaps it said something at the end. I was talking over it.",
+		"No last words that I caught.",
+	},
+	["cls.priest.victory.w33.fallen.020"] = {
+		"My fault, its fault, bad luck. I shuffle the three and none of them stays on top.",
+		"Whose fault? I have three answers and no favorite.",
+	},
+	["cls.priest.victory.w33.fallen.021"] = {
+		"I catch myself waiting for it to get up.",
+		"It isn't getting up. I've looked twice.",
+		"Down. Really down? Yes, down.",
+	},
+	["cls.priest.victory.w33.fallen.022"] = {
+		"I'm sorry for it, and I'm relieved it's down. There's room for both.",
+		"Relieved, then sorry. In that order.",
+	},
+	["cls.priest.victory.w33.fallen.023"] = {
+		"I keep feeling for the regret, as one does for a loose tooth. Nothing wobbles.",
+		"No regret so far. I'll look in on it later.",
+	},
+	["cls.priest.victory.w33.fallen.024"] = {
+		"All that obstinacy. Pointed elsewhere, it could have held up a bridge.",
+		"All that effort, and nowhere left to put it.",
+	},
+	["cls.priest.victory.w33.fallen.025"] = {
+		"Nothing starts out like that. Something went wrong with it long before I came along.",
+		"Something did the damage. I only met the result.",
+	},
+	["cls.priest.victory.w33.fallen.026"] = {
+		"Perhaps talking would have settled it. In what language, though?",
+		"A few words might have done it. Which ones?",
+	},
+	["cls.priest.victory.w33.fallen.027"] = {
+		"Its troubles are all over. Mine are down by one.",
+		"That settles every one of its problems, and one of mine.",
+	},
+	["cls.priest.victory.w33.fallen.028"] = {
+		"I make myself look. A loser is owed that much.",
+		"Look at it properly, once. Then go.",
+		"Looking away would be easier. I look.",
+	},
+	["cls.priest.victory.w33.fallen.029"] = {
+		"Nothing personal, as far as I can tell. That almost makes it worse.",
+		"I have several reasons to dislike it. All practical.",
+	},
+	["cls.priest.victory.w33.fallen.030"] = {
+		"Among the last things it met in this world: me. Not much of a send-off.",
+		"Of all the company to end its days in: mine.",
+	},
+	["cls.priest.victory.w33.fallen.031"] = {
+		"Endings are untidy. Nobody sweeps the floor first.",
+		"So that's an ending, from this side: untidy, and no explanation given.",
+	},
+	["cls.priest.victory.w33.fallen.032"] = {
+		"I don't need to think it wicked. It was in the way, and so was I.",
+		"Wicked? No idea. In the way, certainly.",
+	},
+	["cls.priest.victory.w33.fallen.033"] = {
+		"I'd rather not hear what it was called.",
+		"Its name? No, thank you. It's lighter this way.",
+	},
+	["cls.priest.victory.w33.fallen.034"] = {
+		"What would it have said over me? Something shorter, probably.",
+		"Had I lost, would it have stopped to think? I doubt it.",
+	},
+	["cls.priest.victory.w33.fallen.035"] = {
+		"Years of foes, and I could describe perhaps ten of them.",
+		"So many by now. I ought to be able to tell them apart.",
+	},
+	["cls.priest.victory.w33.fallen.036"] = {
+		"counts to ten with both eyes on what lies there, and only then turns {g:his|her} back.",
+		"counts to ten before trusting it to stay down.",
+	},
+	["cls.priest.victory.w33.fallen.037"] = {
+		"sets a copper down beside the loser, considers it, and pockets it after all.",
+		"leaves a copper by what's left, then comes back for it.",
+		"studies a copper, studies the fallen, keeps the copper.",
+	},
+	["cls.priest.victory.w33.fallen.038"] = {
+		"goes around the fallen, never over, though it costs a few more steps.",
+		"takes the long way around what's left.",
+		"will not step over the fallen.",
+	},
+	["cls.priest.victory.w33.fallen.039"] = {
+		"spreads a scrap of cloth over what's left. It covers very little.",
+		"covers what one scrap of cloth can cover.",
+	},
+	["cls.priest.victory.w33.fallen.040"] = {
+		"bows to the fallen, a little lower than the fight deserved.",
+		"gives the loser a nod, as to an equal.",
+		"salutes the fallen with two fingers.",
+	},
+	["cls.priest.victory.w33.fallen.041"] = {
+		"walks once around the fallen without a word, and stops where {g:he|she} began.",
+		"walks one slow circle around the loser.",
+	},
+	["cls.priest.victory.w33.fallen.042"] = {
+		"counts on {g:his|her} fingers the good things to be said of the fallen, and stops at two.",
+		"looks for something kind to say. It takes a while.",
+	},
+	["cls.priest.victory.w33.fallen.043"] = {
+		"tilts {g:his|her} head, as if the other side might have something to add.",
+		"waits for an answer, gets none, and nods at it.",
+		"allows some time for a reply.",
+	},
+	["cls.priest.victory.w33.fallen.044"] = {
+		"sets one small stone upon another where the fight ended, and waits to see if they hold.",
+		"leaves a small stone there, flat side up.",
+	},
+	["cls.priest.victory.w33.fallen.045"] = {
+		"nudges the fallen with the toe of one boot, then begs its pardon.",
+		"prods what's left, and apologizes for prodding.",
+	},
+	["cls.priest.victory.w33.fallen.046"] = {
+		"raises a hand for silence, although nobody is arguing any more.",
+		"lays a finger to {g:his|her} lips, as one does after telling a secret.",
+		"motions the quarrel to be quiet.",
+	},
+	["cls.priest.victory.w33.fallen.047"] = {
+		"looks at the fallen as one looks at a letter that arrived too late.",
+		"looks for a while, as at a shut door.",
+	},
+	["cls.priest.victory.w33.fallen.048"] = {
+		"draws one heel across the ground between {g:himself|herself} and what lies there: the quarrel stays on that side.",
+		"marks a short line with one heel. It ends there.",
+	},
+	["cls.priest.victory.w33.fallen.049"] = {
+		"breaks a crust in two, leaves half beside the fallen, and pockets the rest.",
+		"leaves half a crust there, as some travelers do.",
+	},
+	["cls.priest.victory.w33.fallen.050"] = {
+		"turns down {g:his|her} cuffs before the last word, as one tidies up for a visit.",
+		"straightens up, as for company.",
+	},
+	["cls.priest.victory.w33.fallen.051"] = {
+		"Does the Light reach as far as that one? It reaches me, so it isn't choosy.",
+		"Would the Light have taken it in? I never thought to wonder sooner.",
+	},
+	["cls.priest.victory.w33.fallen.052"] = {
+		"There it is, the quiet that was promised to me too. Mine got interrupted.",
+		"It gets to stay down. Some have all the luck.",
+		"No one will wake it. I nearly say: good.",
+	},
+	["cls.priest.victory.w33.fallen.053"] = {
+		"Does Elune grieve for both sides of a fight? It must leave her very little time.",
+		"Elune doesn't take sides, I think. I did.",
+	},
+	["cls.priest.victory.w33.fallen.054"] = {
+		"Some loa may have been fond of that one. I'd better be polite, just in case.",
+		"Was it a favorite of some loa? Manners, then.",
+		"No offense to any loa. None at all.",
+	},
+	["cls.priest.victory.w33.lastword.001"] = {
+		"I had a speech ready. You might have waited.",
+		"There was a speech. Never mind.",
+		"I'll skip to the end: farewell.",
+	},
+	["cls.priest.victory.w33.lastword.002"] = {
+		"Nobody told me your name, so I'm lending you one. Keep it.",
+		"I'll call you Trouble. Better than nothing.",
+		"You get a name from me: Hardhead.",
+	},
+	["cls.priest.victory.w33.lastword.003"] = {
+		"I won't say sorry. You'd know I didn't mean it.",
+		"No apologies. Only good manners: farewell.",
+	},
+	["cls.priest.victory.w33.lastword.004"] = {
+		"I am sorry. It changes nothing, so take it for what it is.",
+		"Sorry. I mean it, for what that's worth.",
+		"This is the part where I'm sorry.",
+	},
+	["cls.priest.victory.w33.lastword.005"] = {
+		"It would not be told. Put that on the stone, if there's ever a stone.",
+		"Short epitaph: wouldn't listen.",
+		"Here ended a great deal of obstinacy.",
+	},
+	["cls.priest.victory.w33.lastword.006"] = {
+		"You did that rather well, except for the end.",
+		"Well fought. I won't say it twice.",
+	},
+	["cls.priest.victory.w33.lastword.007"] = {
+		"Whatever was between you and me stops here. I'm letting go of my half.",
+		"No grudge. I've nowhere to keep one.",
+	},
+	["cls.priest.victory.w33.lastword.008"] = {
+		"I won't pity you. After a fight like that it would be rude.",
+		"No tears from me. You'd have wasted none.",
+	},
+	["cls.priest.victory.w33.lastword.009"] = {
+		"One shouldn't speak ill of the fallen. So: silence.",
+		"I'll say something nice about you. Give me a moment.",
+		"In your favor: you were punctual.",
+	},
+	["cls.priest.victory.w33.lastword.010"] = {
+		"If anyone asks, you made a dreadful fuss.",
+		"I'll tell it in your favor. Slightly.",
+	},
+	["cls.priest.victory.w33.lastword.011"] = {
+		"Was it worth it? No, don't get up.",
+		"So what was all that about? Nothing? Keep it, then.",
+	},
+	["cls.priest.victory.w33.lastword.012"] = {
+		"Any objections? None. Then it's settled.",
+		"Nothing to add? Then the matter is closed.",
+		"Silence counts as agreement.",
+	},
+	["cls.priest.victory.w33.lastword.013"] = {
+		"Take my anger with you. I've no further use for it.",
+		"The anger was mine. You can have it.",
+	},
+	["cls.priest.victory.w33.lastword.014"] = {
+		"Field healers say a fallen foe is owed three words. Here they are: that will do.",
+		"Three words, as custom has it: enough, enough, enough.",
+	},
+	["cls.priest.victory.w33.lastword.015"] = {
+		"I don't hate you. I checked.",
+		"Hate you? I'd barely met you.",
+		"You and I could have skipped all this.",
+	},
+	["cls.priest.victory.w33.lastword.016"] = {
+		"You could have had a duel, a crowd, horns. You got a priest.",
+		"You deserved trumpets. You got me.",
+		"No trumpets. I could hum something.",
+	},
+	["cls.priest.victory.w33.lastword.017"] = {
+		"If there's another side, try starting with hello.",
+		"Wherever you're headed, knock first.",
+		"Next time, say hello. It saves trouble.",
+	},
+	["cls.priest.victory.w33.lastword.018"] = {
+		"If you had debts, I declare them paid.",
+		"Nothing owed either way. Off you go.",
+	},
+	["cls.priest.victory.w33.lastword.019"] = {
+		"Let what was cruel in it stop here, and the rest go free.",
+		"May the worst of you end here.",
+	},
+	["cls.priest.victory.w33.lastword.020"] = {
+		"I'll keep my voice down. You've had your share of noise.",
+		"I'll whisper it. The din is over.",
+	},
+	["cls.priest.victory.w33.lastword.021"] = {
+		"Epitaph, in short: it meant it.",
+		"Whatever it was doing, it was doing it in earnest. That deserves a line somewhere.",
+	},
+	["cls.priest.victory.w33.lastword.022"] = {
+		"In some villages, I've heard, they turn a cup over for a fallen enemy. I have only a thought to turn over.",
+		"No cup to turn over for it, as some do. A thought, then.",
+	},
+	["cls.priest.victory.w33.lastword.023"] = {
+		"There's a belief that a foe forgiven at once can't follow you. I'm forgiving as fast as I can.",
+		"Forgive it quickly, the saying goes, or it follows you. Fine. Forgiven.",
+	},
+	["cls.priest.victory.w33.lastword.024"] = {
+		"If it has to come back, let it be as something slow and far away.",
+		"Next time, try being a shrub.",
+		"Come back as moss. Moss is peaceful.",
+	},
+	["cls.priest.victory.w33.lastword.025"] = {
+		"After all these years I still look for something to say to them. The words keep getting shorter.",
+		"Years of this, and I still stop for each one.",
+	},
+	["cls.priest.victory.w33.lastword.026"] = {
+		"I keep one good word aside for every foe. This time the word is perseverance.",
+		"One good word for it: thorough.",
+		"One good word. Give me time.",
+	},
+	["cls.priest.victory.w33.lastword.027"] = {
+		"starts one prayer, looks at what is lying there, and starts a different one.",
+		"changes prayers halfway, with a small frown.",
+	},
+	["cls.priest.victory.w33.lastword.028"] = {
+		"walks off, stops, comes back, adds one more word, and goes for good.",
+		"comes back for one last word.",
+	},
+	["cls.priest.victory.w33.lastword.029"] = {
+		"crouches to say {g:his|her} few words from close by and not from above.",
+		"gets down low before saying it.",
+	},
+	["cls.priest.victory.w33.lastword.030"] = {
+		"wags a finger at the late nuisance, then looks at the finger as if it had no manners.",
+		"has a few sharp words for the loser, then a softer one.",
+	},
+	["cls.priest.victory.w33.lastword.031"] = {
+		"traces a word on the ground, and tells nobody which.",
+		"traces one word with a fingertip, then wipes it away.",
+	},
+	["cls.priest.victory.w33.lastword.032"] = {
+		"begins a solemn phrase, loses the end of it, and lets the beginning do.",
+		"opens {g:his|her} mouth for an epitaph and settles for a shrug.",
+		"coughs politely. That was the epitaph.",
+	},
+	["cls.priest.victory.w33.lastword.033"] = {
+		"Light, look this one over yourself. You're fairer than I am after a fight.",
+		"Light, this one is yours to sort out.",
+		"Light, use better scales than mine.",
+	},
+	["cls.priest.victory.w33.lastword.034"] = {
+		"Light, let it stay down. I can tell you how the other thing goes.",
+		"Stay down. Getting up is overrated; I've tried it.",
+	},
+	["cls.priest.victory.w33.lastword.035"] = {
+		"asks the Light to be patient with the fallen and then, lower, with {g:him|her} as well.",
+		"gives the fallen's case to the Light, briefly.",
+	},
+	["cls.priest.victory.w33.lastword.036"] = {
+		"I've put in a word with the Light for you. Don't make me look foolish.",
+		"The Light has heard about you. From me, politely.",
+	},
+	["cls.priest.victory.w33.lastword.037"] = {
+		"Elune, lead it somewhere kinder than the path that crossed mine.",
+		"Elune, it's yours. Go gently with it.",
+		"Be good to it, Elune. I wasn't.",
+	},
+	["cls.priest.victory.w33.lastword.038"] = {
+		"says Elune's name over the fallen, as softly as one pulls a door to.",
+		"whispers to Elune, and nods toward the fallen.",
+	},
+	["cls.priest.victory.w33.lastword.039"] = {
+		"Elune saw how it ended. I wish I'd had something better to show her.",
+		"Elune, I'm not proud of this one.",
+	},
+	["cls.priest.victory.w33.lastword.040"] = {
+		"Elune, if it left a prayer unsaid, take one of mine in its place.",
+		"One of my prayers goes to it, Elune. I have spares.",
+	},
+	["cls.priest.victory.w33.lastword.041"] = {
+		"Go softly now. Elune is listening.",
+		"Make your complaint to Elune. She has more patience than I do.",
+		"Elune hears the losers too.",
+	},
+	["cls.priest.victory.w33.lastword.042"] = {
+		"Loa, somebody's on the way to you. Be civil.",
+		"Loa, company's coming. I'd move the breakables.",
+		"Loa, this one bites. Maybe.",
+	},
+	["cls.priest.victory.w33.lastword.043"] = {
+		"The loa will want to know what it was like. I'll say: pigheaded. They enjoy that.",
+		"What do I tell the loa? That it tried.",
+	},
+	["cls.priest.victory.w33.lastword.044"] = {
+		"mutters to the loa which way the fallen went, and points, to be helpful.",
+		"tells the loa, in two words, who is coming.",
+	},
+	["cls.priest.victory.w33.lastword.045"] = {
+		"Take it up with the loa. There's a line, and I'm in it too.",
+		"Complain to the loa. Everybody does.",
+	},
+	["cls.priest.victory.w33.lastword.046"] = {
+		"The loa like to hear things from whoever did them. So: I was there, I helped, it's over.",
+		"Better the loa hear it from me. It's over.",
+	},
+	["cls.priest.victory.w33.quiet.001"] = {
+		"pats {g:his|her} pouches one after another and gives each a small nod.",
+		"checks every pocket, and the first one twice.",
+		"counts the pockets. All still pockets.",
+	},
+	["cls.priest.victory.w33.quiet.002"] = {
+		"says something far too loud, stops, and says it over in an ordinary voice.",
+		"clears {g:his|her} throat and tries out a quieter voice.",
+		"coughs, and starts over more softly.",
+	},
+	["cls.priest.victory.w33.quiet.003"] = {
+		"tilts {g:his|her} head and listens for one more sound. It does not come.",
+		"holds still, waiting for a noise that has already finished.",
+		"listens. Nothing. Nods.",
+	},
+	["cls.priest.victory.w33.quiet.004"] = {
+		"traces the path {g:his|her} feet took, from there to here, and raises an eyebrow at the distance.",
+		"looks back at where {g:he|she} started. It is farther than it felt.",
+	},
+	["cls.priest.victory.w33.quiet.005"] = {
+		"goes on moving {g:his|her} lips for a while after the words have run out, then closes {g:his|her} mouth.",
+		"mouths the tail of a finished prayer.",
+	},
+	["cls.priest.victory.w33.quiet.006"] = {
+		"turns one slow full circle, the way people look over a room before leaving it.",
+		"looks left, behind, right, and only then down at {g:himself|herself}.",
+	},
+	["cls.priest.victory.w33.quiet.007"] = {
+		"laughs once, very short, and seems surprised by the sound.",
+		"lets out half a laugh and leaves it there.",
+	},
+	["cls.priest.victory.w33.quiet.008"] = {
+		"turns out a pocket. Crumbs, lint, one small pebble. Keeps the pebble.",
+		"empties a cuff of grit, a surprising amount of it.",
+		"finds a crumb, and eats it.",
+	},
+	["cls.priest.victory.w33.quiet.009"] = {
+		"hums one flat note, stops, and tries it lower.",
+		"hums two bars of nothing in particular, to see if the voice still goes there.",
+		"whistles two notes, both of them wrong.",
+	},
+	["cls.priest.victory.w33.quiet.010"] = {
+		"walks three steps, stops, pats the satchel, and walks on.",
+		"sets off, halts, checks for something, sets off once more.",
+		"turns to go, then turns to check.",
+	},
+	["cls.priest.victory.w33.quiet.011"] = {
+		"says {g:his|her} own name under {g:his|her} voice, like someone trying a key in a lock.",
+		"tries {g:his|her} own name. It fits.",
+	},
+	["cls.priest.victory.w33.quiet.012"] = {
+		"opens {g:his|her} mouth for something solemn, and scratches {g:his|her} chin instead.",
+		"raises a finger to make a remark. The remark has gone.",
+		"begins a sentence and lets it go.",
+	},
+	["cls.priest.victory.w33.quiet.013"] = {
+		"bends over the open satchel and stands upright whatever has fallen on its side.",
+		"sets the inside of the satchel in order, small things first.",
+	},
+	["cls.priest.victory.w33.quiet.014"] = {
+		"stares at one spot for a long moment, then returns from it, blinking.",
+		"looks at nothing, steadily, until nothing looks away.",
+	},
+	["cls.priest.victory.w33.quiet.015"] = {
+		"scratches {g:his|her} nose at last, with the air of someone who has been waiting since the first blow.",
+		"attends, finally, to an itch between the shoulders.",
+		"scratches one elbow with real devotion.",
+	},
+	["cls.priest.victory.w33.quiet.016"] = {
+		"draws both sleeves down to the wrists in one motion, like a curtain.",
+		"squares {g:his|her} cuffs, left, then right, and the matter is closed.",
+	},
+	["cls.priest.victory.w33.quiet.017"] = {
+		"sniffs at {g:his|her} own sleeve and regrets the curiosity.",
+		"looks for the source of a scorched smell, beginning with {g:his|her} own hem.",
+	},
+	["cls.priest.victory.w33.quiet.018"] = {
+		"leans forward, hands on knees, and studies {g:his|her} boots for a while.",
+		"bends double, stays there, and comes up in {g:his|her} own good time.",
+	},
+	["cls.priest.victory.w33.quiet.019"] = {
+		"shifts {g:his|her} weight from foot to foot, as if choosing which to trust.",
+		"stands on one leg, then the other, and settles for both.",
+		"rocks on both heels, back and forth.",
+	},
+	["cls.priest.victory.w33.quiet.020"] = {
+		"catches {g:himself|herself} still glaring, and puts the face away.",
+		"lets the scowl go, one eyebrow after the other.",
+		"practices a milder face.",
+	},
+	["cls.priest.victory.w33.quiet.021"] = {
+		"folds {g:his|her} arms, finds it too stern, and unfolds them.",
+		"tries standing at ease. It needs work.",
+	},
+	["cls.priest.victory.w33.quiet.022"] = {
+		"steps around one spot with care, as people do where a floor has just been washed.",
+		"goes the long way round, and quietly.",
+	},
+	["cls.priest.victory.w33.quiet.023"] = {
+		"The small sounds come back first. A buckle. A boot. Me.",
+		"So that's what my sleeves sound like. I'd lost them under all that noise.",
+	},
+	["cls.priest.victory.w33.quiet.024"] = {
+		"I had a thought in hand before all that. Where did I set it down?",
+		"What was I doing, before? Something dull. I'd like it back.",
+		"Where was I? No, truly, where?",
+	},
+	["cls.priest.victory.w33.quiet.025"] = {
+		"This quiet is larger than the one before. Or I'm standing in it differently.",
+		"Was it always this quiet? I must have stopped noticing.",
+	},
+	["cls.priest.victory.w33.quiet.026"] = {
+		"All through it I kept noticing one loose button. Of all things to keep.",
+		"I couldn't describe that fight. I could draw you every crease in my left sleeve.",
+	},
+	["cls.priest.victory.w33.quiet.027"] = {
+		"How long was that? A verse, or a whole supper?",
+		"It felt long. They always feel long, and then they fit in a sentence.",
+	},
+	["cls.priest.victory.w33.quiet.028"] = {
+		"Something in the satchel rattles that didn't rattle before. I'd rather not open it.",
+		"That was the sound of one thing becoming two. In my bag, naturally.",
+		"New rattle in the bag. Wonderful.",
+	},
+	["cls.priest.victory.w33.quiet.029"] = {
+		"This boot squeaks. Did it always?",
+		"One squeaking boot. How stealthy I must have been.",
+		"Squeak. Yes, thank you, I heard.",
+	},
+	["cls.priest.victory.w33.quiet.030"] = {
+		"Color comes back from the edges inward. I hadn't noticed it leave.",
+		"I can see sideways now. For a while there was only straight ahead.",
+	},
+	["cls.priest.victory.w33.quiet.031"] = {
+		"Did I start all the way over there? I don't remember any of the walking.",
+		"My feet moved me without asking.",
+	},
+	["cls.priest.victory.w33.quiet.032"] = {
+		"Nobody ever says what to do with your face afterward.",
+		"What expression am I wearing? Better change it, to be safe.",
+		"I can stop scowling now. Slowly.",
+	},
+	["cls.priest.victory.w33.quiet.033"] = {
+		"I was counting something. I got as far as fourteen. Fourteen what?",
+		"I've kept a careful count, and I have no idea of what.",
+	},
+	["cls.priest.victory.w33.quiet.034"] = {
+		"Leave the silence be. It doesn't need filling.",
+		"No words for a minute. I've used a great many.",
+		"Let it stay quiet. I'd only spoil it.",
+	},
+	["cls.priest.victory.w33.quiet.035"] = {
+		"I want to tidy something. Anything. A shelf would be ideal.",
+		"An odd wish to fold cloth. It must be over, then.",
+	},
+	["cls.priest.victory.w33.quiet.036"] = {
+		"Why am I shouting? There. This is how I normally talk.",
+		"Was that loud? It felt loud. I'll whisper for a bit.",
+	},
+	["cls.priest.victory.w33.quiet.037"] = {
+		"Is that it? That's it.",
+		"Over? Over. I'd like that in writing.",
+	},
+	["cls.priest.victory.w33.quiet.038"] = {
+		"Nobody say anything clever for a minute. That includes me.",
+		"One minute of no remarks, please.",
+	},
+	["cls.priest.victory.w33.quiet.039"] = {
+		"Listen. Nothing. What a lovely lot of nothing.",
+		"Hear that? No. Exactly.",
+	},
+	["cls.priest.victory.w33.quiet.040"] = {
+		"How does a sleeve end up inside out? While I'm wearing it?",
+		"This buckle was on the other side.",
+	},
+	["cls.priest.victory.w33.quiet.041"] = {
+		"Ask me later. Nothing with numbers.",
+		"I can answer yes or no. Whole sentences, later.",
+	},
+	["cls.priest.victory.w33.quiet.042"] = {
+		"Who moved my satchel? Oh. I'm wearing it.",
+		"I had a button here. I was fond of that button.",
+	},
+	["cls.priest.victory.w33.quiet.043"] = {
+		"Something smells singed. Let it not be me.",
+		"Is that scorched cloth? Please let it be someone else's.",
+	},
+	["cls.priest.victory.w33.quiet.044"] = {
+		"Let me look at something boring for a while.",
+		"I need a wall to stare at. Any wall.",
+	},
+	["cls.priest.victory.w33.quiet.045"] = {
+		"I bit my tongue. Literally, for once.",
+		"Ow. My own elbow. The only thing I didn't see coming.",
+	},
+	["cls.priest.victory.w33.quiet.046"] = {
+		"Softly now. There's been enough noise.",
+		"Quiet voices for a while. Mine first.",
+	},
+	["cls.priest.victory.w33.twohands.001"] = {
+		"The gardener prunes too, I tell myself. The gardener never had a hedge argue back.",
+		"Call it pruning. The hedge may disagree.",
+	},
+	["cls.priest.victory.w33.twohands.002"] = {
+		"Gentle by trade. I never said by nature.",
+		"I have a very kind voice. People stop listening there.",
+	},
+	["cls.priest.victory.w33.twohands.003"] = {
+		"A door lets people in and keeps things out, and nobody calls it two-faced.",
+		"Let in, shut out. A door does both before breakfast.",
+	},
+	["cls.priest.victory.w33.twohands.004"] = {
+		"Those I've tended: would they still let me near, if they had watched that?",
+		"I'd want this seen by no one I mean to comfort later.",
+	},
+	["cls.priest.victory.w33.twohands.005"] = {
+		"After this I want to do one harmless thing. Fold a cloth. Straighten a chair.",
+		"Give me something to fold. Anything.",
+	},
+	["cls.priest.victory.w33.twohands.006"] = {
+		"puts {g:his|her} gentle face back on, piece by piece: first the brow, then the mouth, the eyes last.",
+		"folds both arms into the sleeves: the very picture of harmlessness.",
+	},
+	["cls.priest.victory.w33.twohands.007"] = {
+		"It worries me how quiet I go inside. The same quiet I bring to a sickbed.",
+		"So calm, all through it. Where did I learn to be that calm?",
+	},
+	["cls.priest.victory.w33.twohands.008"] = {
+		"Kindness needs guarding, I say. How handy that I'm the guard, and also the judge.",
+		"I guard what I love. A useful sentence. I should watch how often I use it.",
+	},
+	["cls.priest.victory.w33.twohands.009"] = {
+		"Salt keeps, and salt stings. Nobody asks the salt to choose.",
+		"I must be a kind of salt.",
+	},
+	["cls.priest.victory.w33.twohands.010"] = {
+		"Comfort on one page, ruin on the next, and I never lose my place. Who bound this book?",
+		"Same book, both chapters. I read aloud rather well.",
+	},
+	["cls.priest.victory.w33.twohands.011"] = {
+		"Patient, yes. Never mistake it for harmless.",
+		"I'm slow to anger. Slow things arrive too.",
+		"I ask nicely. Once.",
+	},
+	["cls.priest.victory.w33.twohands.012"] = {
+		"clears {g:his|her} throat and tries {g:his|her} soothing voice, softly, as if to check it still works.",
+		"tries out a kindly smile, approves of it, and packs it away.",
+	},
+	["cls.priest.victory.w33.twohands.013"] = {
+		"I talk of lives as precious, and I do mean it. I meant it all the way through that, too.",
+		"Every life is dear, I say. I'll say it more quietly for a while.",
+	},
+	["cls.priest.victory.w33.twohands.014"] = {
+		"Is this a talent or a warning? I'd ask somebody, if I were sure of wanting the answer.",
+		"A gift, they'd call it. Which kind?",
+	},
+	["cls.priest.victory.w33.twohands.015"] = {
+		"Two trades, one apron. I'd only like to know which one's customers are talking about me.",
+		"Two trades, and I'm only asked about one. I let people choose which.",
+	},
+	["cls.priest.victory.w33.twohands.016"] = {
+		"There was a time this left me shaking. I'm not sure I like what replaced it.",
+		"It costs me less than it used to. I'd like to know who's paying.",
+	},
+	["cls.priest.victory.w33.twohands.017"] = {
+		"The living expect a healer or a horror. I save them the trouble of guessing.",
+		"Dead, devout and dangerous. I should have it embroidered.",
+	},
+	["cls.priest.victory.w33.twohands.018"] = {
+		"I also do weddings.",
+		"And now, back to being lovely.",
+		"Right after this, I'm nice again. Watch.",
+	},
+	["cls.priest.victory.w33.twohands.019"] = {
+		"Tender-hearted, people say. Tender things grow a rind.",
+		"A soft heart needs a hard crust. Mine has come out rather crisp.",
+	},
+	["cls.priest.victory.w33.twohands.020"] = {
+		"I keep saying I only defend. My defense has a long reach.",
+		"Defense, I call it. It walked a fair way to meet trouble.",
+	},
+	["cls.priest.victory.w33.twohands.021"] = {
+		"lets the stern look drain from {g:his|her} face, and seems in no hurry to choose the next one.",
+		"rubs at the hard line of {g:his|her} mouth with a thumb until it softens.",
+	},
+	["cls.priest.victory.w33.twohands.022"] = {
+		"What frightens me isn't the anger. It's how good its manners are.",
+		"I do have a temper. I keep it folded, with the good linen.",
+	},
+	["cls.priest.victory.w33.twohands.023"] = {
+		"Bring me something broken. I've had my fill of the other thing.",
+		"Now I'd like to fix something. Anything. A bucket.",
+	},
+	["cls.priest.victory.w33.twohands.024"] = {
+		"I ask for strength and never mention what it's for. It must have been noticed by now.",
+		"The words never ask what I want them for. I wish they would, once.",
+	},
+	["cls.priest.victory.w33.twohands.025"] = {
+		"sighs like someone interrupted halfway through a kindness, and looks for where it was left.",
+		"puts on an innocent look. It's a good one.",
+	},
+	["cls.priest.victory.w33.twohands.026"] = {
+		"I'll make it up to the world. Two good turns, small ones, and no witnesses.",
+		"I owe somebody a kindness now. Whoever comes first.",
+	},
+	["cls.priest.victory.w33.twohands.027"] = {
+		"Now, where was I? Ah, yes. Peace to all.",
+		"And that concludes the sermon.",
+		"Any questions on the reading?",
+	},
+	["cls.priest.victory.w33.twohands.028"] = {
+		"That was the other half of the job.",
+		"Unpleasant. Necessary. Next.",
+		"I prefer visiting the sick.",
+	},
+	["cls.priest.victory.w33.twohands.029"] = {
+		"loosens {g:his|her} jaw and unmakes a fist.",
+		"blinks twice, and is a healer once more.",
+		"puts the hard voice away.",
+	},
+	["cls.priest.victory.w33.twohands.030"] = {
+		"I was made for mending. And yet.",
+		"Good at this as well. Oh dear.",
+	},
+	["cls.priest.victory.w33.winner.001"] = {
+		"I caught myself smiling. Nobody had told me a joke.",
+		"A grin, of all things. Fold it up.",
+	},
+	["cls.priest.victory.w33.winner.002"] = {
+		"Let the record show I was brilliant. Briefly. Toward the end.",
+		"I had one excellent moment in there. I hope it was visible.",
+		"Brilliant. Parts of it.",
+	},
+	["cls.priest.victory.w33.winner.003"] = {
+		"begins a gesture of triumph and turns it, halfway up, into scratching {g:his|her} neck.",
+		"raises a victorious fist to about the height of the belt, and leaves it there.",
+	},
+	["cls.priest.victory.w33.winner.004"] = {
+		"Speak sooner. Stand wider. Panic later.",
+		"Three corrections for next time: less hurry, more room, and shut up while I'm working.",
+	},
+	["cls.priest.victory.w33.winner.005"] = {
+		"It went exactly as planned. The plan was to think of something.",
+		"If anybody asks, all of that was on purpose.",
+		"I meant to do that. Most of it.",
+	},
+	["cls.priest.victory.w33.winner.006"] = {
+		"I keep feeling around for the guilt, like a tongue after a lost tooth.",
+		"Shouldn't I feel worse than this?",
+	},
+	["cls.priest.victory.w33.winner.007"] = {
+		"goes through the fight backward, lips moving, and stops twice at the same place.",
+		"walks three paces, turns, and frowns at the spot where {g:he|she} should have been standing.",
+	},
+	["cls.priest.victory.w33.winner.008"] = {
+		"Half of that was luck. I'd like to know which half.",
+		"Luck did its share. I only hope it isn't keeping accounts.",
+		"Skill is what I'll call it if it happens twice.",
+	},
+	["cls.priest.victory.w33.winner.009"] = {
+		"Pride got here first. Shame walks slower, but it knows the address.",
+		"Here's the pride. The other one will be along.",
+	},
+	["cls.priest.victory.w33.winner.010"] = {
+		"I'm not strong. I'm only very bad at leaving.",
+		"Call it stubbornness. It answers to that.",
+	},
+	["cls.priest.victory.w33.winner.011"] = {
+		"lifts {g:his|her} chin, considers it, and brings it down a notch.",
+		"stands very tall for a moment, then lets the extra inch go.",
+	},
+	["cls.priest.victory.w33.winner.012"] = {
+		"How will I tell this one? Fairly, I hope. The other side can't correct me.",
+		"Only one version left, and it's mine. Careful with it.",
+	},
+	["cls.priest.victory.w33.winner.013"] = {
+		"Modesty forbids me to say how good that was. Very.",
+		"I won't boast. Somebody else could, though.",
+	},
+	["cls.priest.victory.w33.winner.014"] = {
+		"I'd planned on being terrified. There wasn't time.",
+		"Fear was right twice in there. I should thank it, and not tell it so.",
+	},
+	["cls.priest.victory.w33.winner.015"] = {
+		"tilts {g:his|her} head like a cook tasting the pot, and seems to find it a little oversalted.",
+		"weighs the whole affair with one open palm, and the palm tips: fair, only fair.",
+	},
+	["cls.priest.victory.w33.winner.016"] = {
+		"That's settled. Now let me go and be useful to somebody.",
+		"Enough of winning. I have work.",
+	},
+	["cls.priest.victory.w33.winner.017"] = {
+		"My best idea has just arrived. It apologizes for the delay.",
+		"Ah. That's what I should have done.",
+	},
+	["cls.priest.victory.w33.winner.018"] = {
+		"Let that go into a song. Leave out the middle.",
+		"When this is told, I was taller.",
+		"In the story there'll be no shrieking. Agreed?",
+	},
+	["cls.priest.victory.w33.winner.019"] = {
+		"I kept one good word back in case. I never needed it. That pleases me most.",
+		"One word left over. Good housekeeping.",
+	},
+	["cls.priest.victory.w33.winner.020"] = {
+		"How long did that last? It felt like an argument about money.",
+		"It seemed long. Bad fights do, and so do good sermons.",
+	},
+	["cls.priest.victory.w33.winner.021"] = {
+		"Robes. Everybody sees the robes and relaxes.",
+		"Nobody worries about the one who prays. Keep it that way.",
+	},
+	["cls.priest.victory.w33.winner.022"] = {
+		"pats {g:his|her} own shoulder, once, and then looks severely at the hand that did it.",
+		"bows, very slightly, in the direction of no one in particular.",
+		"wags a finger at {g:himself|herself}. It doesn't look entirely serious.",
+	},
+	["cls.priest.victory.w33.winner.023"] = {
+		"I'm not proud of it. I'm proud of how tidy it was. That's a thin wall between two rooms.",
+		"Proud, then. Let me at least be embarrassed about it.",
+	},
+	["cls.priest.victory.w33.winner.024"] = {
+		"No applause, please. It goes straight to my head.",
+		"Thank you, thank you. I'll be insufferable about this.",
+	},
+	["cls.priest.victory.w33.winner.025"] = {
+		"What would I tell somebody else who had just done this? Something kinder than I'm telling me.",
+		"I'd forgive this in anyone who asked me. I haven't asked.",
+	},
+	["cls.priest.victory.w33.winner.026"] = {
+		"I had a speech ready for the end. It sounds thin now.",
+		"There was going to be a fine closing remark. Never mind.",
+	},
+	["cls.priest.victory.w33.winner.027"] = {
+		"opens {g:his|her} mouth to boast, appears to hear how it would sound, and closes it.",
+		"hums two cheerful notes and stops, as if caught singing in a library.",
+	},
+	["cls.priest.victory.w33.winner.028"] = {
+		"I'll say I had no choice. There was a small one. I stepped over it.",
+		"No choice, I said. I said it rather fast.",
+	},
+	["cls.priest.victory.w33.winner.029"] = {
+		"Next time, less flourish.",
+		"Less talking next time. I nearly lost my place.",
+		"Note to myself: the dramatic pause was too long.",
+	},
+	["cls.priest.victory.w33.winner.030"] = {
+		"The quiet one looks like the safe one. I've never corrected anybody about that.",
+		"Quiet is a good place to aim from.",
+	},
+	["cls.priest.victory.w33.winner.031"] = {
+		"seems about to look pleased, then about to look sorry, and settles on tying a loose cord.",
+		"wears two expressions at once, and neither of them quite fits.",
+	},
+	["cls.priest.victory.w33.winner.032"] = {
+		"Winner. The word sits on me like somebody else's hat.",
+		"So I'm the winner. Is there something one does?",
+	},
+	["cls.priest.victory.w33.winner.033"] = {
+		"It worked, which is the worst way to learn. Nobody studies a thing that worked.",
+		"Won it badly. A win hides that. So look now, before it's hidden.",
+	},
+	["cls.priest.victory.w33.winner.034"] = {
+		"I'll accept half the credit. The larger half.",
+		"Credit where it's due. Over here, mostly.",
+	},
+	["cls.priest.victory.w33.winner.035"] = {
+		"Glad. There, I've thought it. Nothing fell on my head.",
+		"I'm allowed one minute of being glad. I'll take all of it.",
+	},
+	["cls.priest.victory.w33.winner.036"] = {
+		"I wonder what my face was doing all that time. Nothing holy, I expect.",
+		"I must have looked dreadful. Good.",
+	},
+	["cls.priest.victory.w33.winner.037"] = {
+		"Don't congratulate me. Hand me something to do.",
+		"Praise makes me itch. Save it.",
+	},
+	["cls.priest.victory.w33.winner.038"] = {
+		"counts something off in silence, stops, and starts over with less indulgence.",
+		"draws a small line in the air, as if striking an item from a list.",
+	},
+	["cls.priest.victory.w33.winner.039"] = {
+		"Nobody will sing about this. I was much too careful.",
+		"No ballad for caution. A pity; I'd have hummed it.",
+	},
+	["cls.priest.victory.w33.winner.040"] = {
+		"I was calm the whole time. The shouting was technique.",
+		"That wasn't a scream. That was punctuation.",
+		"Nerves of iron. Slightly bent.",
+	},
+	["cls.priest.victory.w33.winner.041"] = {
+		"How generous I feel, now that it's over. I might have tried that earlier.",
+		"All my mercy turns up at the end, well rested.",
+	},
+	["cls.priest.victory.w33.winner.042"] = {
+		"flicks a speck of glory off one sleeve. It may only have been dust.",
+		"straightens up as if for a portrait, and seems to wait a little too long for the painter.",
+	},
+	["cls.priest.victory.w33.winner.043"] = {
+		"Good. What's next?",
+		"Done here. Where am I wanted?",
+		"That makes one trouble less. Show me the next.",
+	},
+	["cls.priest.victory.w33.winner.044"] = {
+		"Not hating it made it easier. Is that better, or a good deal worse?",
+		"I did all that without once being angry. Somebody ought to worry. Probably me.",
+	},
+	["cls.priest.victory.w33.winner.045"] = {
+		"Bold, I'll call it, where I stood. Stupid was also free.",
+		"Wrong spot, right result. Don't let the second excuse the first.",
+	},
+	["cls.priest.victory.w33.winner.046"] = {
+		"looks severe, like a judge with one name on the list: {g:his|her} own.",
+		"looks long at {g:his|her} own boots, as though it were their turn to speak.",
+	},
+	["cls.priest.victory.w33.winner.047"] = {
+		"Years of this, and I still rehearse the apology. I have yet to find who it's for.",
+		"Winning stopped surprising me long ago. Being glad of it still does.",
+	},
+	["cls.priest.victory.w33.winner.048"] = {
+		"I'd hoped to be too old for this by now. Apparently I'm just getting good.",
+		"All these years, and I'm still improving. Alarming.",
+	},
+	["cls.priest.victory.w33.winner.049"] = {
+		"Dead, and still getting better at things.",
+		"Not bad, for somebody who's been buried.",
+	},
+	["cls.priest.victory.w33.winner.050"] = {
+		"mouths the words: not bad.",
+		"nods, like a buyer who won't admit the goods are fine.",
+		"shrugs at {g:his|her} own success.",
+	},
+	["cls.priest.victory.w33.winner.051"] = {
+		"Was that me? The whole thing?",
+		"I keep looking round for whoever did that.",
+		"Who was that just now? We should be introduced.",
+	},
+	["cls.priest.victory.w33.winner.052"] = {
+		"And if it had gone the other way? I'd be very wise and very late.",
+		"What was it that tipped it? A hair. I'd like to keep that hair.",
+	},
+	["cls.priest.victory.w33.winner.053"] = {
+		"Victory. Smaller than advertised.",
+		"I expected trumpets.",
+		"So that's triumph. Is there a chair with it?",
+	},
+	["cls.priest.victory.w33.winner.054"] = {
+		"allows {g:himself|herself} one small smile, and spends it quickly.",
+		"smiles, remembers {g:himself|herself}, stops.",
+	},
+	["cls.priest.victory.w33.winner.055"] = {
+		"No cheering inside. Only somebody sweeping up.",
+		"I looked for triumph and found relief sitting in its chair.",
+	},
+	["cls.priest.victory.w33.winner.056"] = {
+		"Better than last time. Worse than I'll admit.",
+		"Good enough to keep. Not good enough to teach.",
+		"I've done worse. I've been prouder of it, too.",
+	},
+	["cls.priest.victory.w33.winner.057"] = {
+		"counts the mistakes as far as the thumb, and decides the rest were style.",
+		"winces at some small memory of the fight, then shrugs it off.",
+	},
+	["cls.priest.victory.w33.winner.058"] = {
+		"Nobody ever asks a healer about fights won. I have an answer ready, too.",
+		"Ask me how it went. Somebody. Anybody.",
+	},
+	["cls.priest.victory.w33.winner.059"] = {
+		"I bend. Ask that one about the rest.",
+		"Push a quiet person far enough. Go on. See.",
+	},
+	["cls.priest.victory.w33.winner.060"] = {
+		"Gamblers say never praise the dice while they're warm. I'll praise them very softly.",
+		"Lucky. Don't say it aloud; luck is vain.",
+	},
+	["cls.priest.victory.w33.winner.061"] = {
+		"Prayer, patience, and a little kicking.",
+		"My method? Hope, loudly.",
+		"The secret is good posture.",
+	},
+	["cls.priest.victory.w33.winner.062"] = {
+		"stands between two directions for a while, like someone deciding whether to celebrate.",
+		"looks about for the next thing to worry over, and seems almost cheered.",
+	},
+	["cls.priest.victory.w33.winner.063"] = {
+		"Next: be of use. Then eat my pride. In that order.",
+		"Now for the ordinary things. They're harder, and there's no winning them.",
+	},
+	["cls.priest.victory.w33.winner.064"] = {
+		"gives the air a tiny bow, and the air takes it well.",
+		"squares {g:his|her} shoulders as if to receive a medal. None comes.",
+		"dusts off {g:his|her} palms, rather theatrically.",
+	},
+	["cls.priest.victory.w33.winner.065"] = {
+		"Humble. Humble. Humble. No, it's no use.",
+		"I'll be modest in a minute.",
+	},
+	["cls.priest.victory.w33.winner.066"] = {
+		"Oh, that was good. May I say that? That was good.",
+		"Ha! No, sorry. Ha!",
+		"I liked that bit. The bit where it stopped.",
+	},
+	["cls.priest.victory.w33.winner.067"] = {
+		"My knees were in favor of leaving. They were outvoted.",
+		"Fear came along. It didn't get to steer.",
+	},
+	["cls.priest.victory.w33.winner.068"] = {
+		"For the record, it started it.",
+		"I was provoked. Put that first.",
+	},
+	["cls.priest.victory.w33.winner.069"] = {
+		"repeats the last gesture slowly, finds the flaw in it, and repeats it without the flaw.",
+		"murmurs one word three ways until the third satisfies {g:him|her}.",
+	},
+	["cls.priest.victory.w33.winner.070"] = {
+		"I should practice losing gracefully. Some other time.",
+		"Not one graceful moment from start to finish. It still counts.",
+	},
+	["cls.priest.victory.w33.winner.071"] = {
+		"coughs modestly.",
+		"tries to look as if this were usual.",
+		"examines {g:his|her} nails with great unconcern.",
+	},
+	["cls.priest.victory.w33.winner.072"] = {
+		"I did well. Say it plainly, just once.",
+		"A clean piece of work. May I say that?",
+		"Well done, me. Nobody heard.",
+	},
+	["cls.priest.victory.w33.winner.073"] = {
+		"Clumsy. Effective. Clumsy.",
+		"Nobody saw the stumble, I trust.",
+		"I give myself a pass. Barely.",
+	},
+	["cls.priest.victory.w33.winner.074"] = {
+		"tries on the victory, and it hangs loose at the shoulders.",
+		"seems proud. Then seems to check.",
+		"looks at what was won, and for where to put it.",
+	},
 ]==])
