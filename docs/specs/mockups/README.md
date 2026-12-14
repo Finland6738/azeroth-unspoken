@@ -21,8 +21,8 @@ logo and the NEBULA community logo (used with its owner's permission). No Blizza
 - [`tools/mockup_lib.py`](../../../tools/mockup_lib.py) holds the tokens (the same values as `Theme.lua`), the fonts the
   addon ships (Orbitron, Outfit, JetBrains Mono, loaded from `AzerothUnspoken/Media/Fonts/`), the widgets as HTML and CSS
   and `L(lang, key)`, which reads the locale files with the addon's own registration call.
-- **Since UI-AC2 the windows are not drawn by hand**: [`tools/ui_render.py`](../../../tools/ui_render.py) runs the addon's own Lua in the mock client of the
-  tests, with the real fonts measured, and draws the frames it makes. So the journal, Relationships, the soul window, the guide, Settings,
+- **Since UI-AC2 the windows, and since UI-AC3 the pages of the main window, are not drawn by hand**: [`tools/ui_render.py`](../../../tools/ui_render.py) runs the addon's own Lua in the mock client of the
+  tests, with the real fonts measured, and draws the frames it makes. So the journal, Relationships, the soul, the settings, Info, the guide,
   the NPC dialogue and the widgets of the design system are what the code makes.
 - The narrator, the Bard, the emote wheel, the voice marks and the colour-vision page are still the windows of [`docs/design/mockups/tools/components.py`](../../design/mockups/tools/components.py), the
   same code that draws the wiki's pictures and the `assets/` gallery, until UI-AC4 and UI-AC5.
@@ -50,16 +50,35 @@ written in capitals only. Italian: [Nebula](au-design-system-nebula-it.webp), [A
 | Narrator box, proposal and speak button | ![Illustrative mockup: the narrator box in Nebula](au-narrator-nebula-en.webp) | ![Illustrative mockup: the narrator box in Aurora](au-narrator-aurora-en.webp) |
 | Journal | ![Illustrative mockup: the journal in Nebula](au-journal-nebula-en.webp) | ![Illustrative mockup: the journal in Aurora](au-journal-aurora-en.webp) |
 | Relationships | ![Illustrative mockup: the relationships list in Nebula](au-relationships-nebula-en.webp) | ![Illustrative mockup: the relationships list in Aurora](au-relationships-aurora-en.webp) |
-| A person, with a menu open | ![Illustrative mockup: a person's page in Nebula, with the menu of the temperament open](au-relationship-person-nebula-en.webp) | ![Illustrative mockup: the same page in Aurora](au-relationship-person-aurora-en.webp) |
-| A section of the journal with nothing in it | ![Illustrative mockup: the empty Flags section in Nebula](au-journal-empty-nebula-en.webp) | ![Illustrative mockup: the empty Flags section in Aurora](au-journal-empty-aurora-en.webp) |
+| A person beside the list | ![Illustrative mockup: a person in the side sheet, in Nebula](au-relationship-person-nebula-en.webp) | ![Illustrative mockup: the same page in Aurora](au-relationship-person-aurora-en.webp) |
+| A section of the journal with nothing in it | ![Illustrative mockup: the empty Facts page in Nebula](au-journal-empty-nebula-en.webp) | ![Illustrative mockup: the empty Facts page in Aurora](au-journal-empty-aurora-en.webp) |
 | A question before something is lost | ![Illustrative mockup: the dialog in Nebula](au-dialog-nebula-en.webp) | ![Illustrative mockup: the dialog in Aurora](au-dialog-aurora-en.webp) |
-| Character soul | ![Illustrative mockup: the character soul in Nebula](au-soul-nebula-en.webp) | ![Illustrative mockup: the character soul in Aurora](au-soul-aurora-en.webp) |
+| Soul | ![Illustrative mockup: the character soul in Nebula](au-soul-nebula-en.webp) | ![Illustrative mockup: the character soul in Aurora](au-soul-aurora-en.webp) |
 | First-run guide | ![Illustrative mockup: the first-run guide in Nebula](au-wizard-nebula-en.webp) | ![Illustrative mockup: the first-run guide in Aurora](au-wizard-aurora-en.webp) |
-| Settings > Info | ![Illustrative mockup: the Info section in Nebula, with the dark NEBULA logo](au-settings-info-nebula-en.webp) | ![Illustrative mockup: the Info section in Aurora, with the light NEBULA logo](au-settings-info-aurora-en.webp) |
+| Info | ![Illustrative mockup: the Info section in Nebula, with the dark NEBULA logo](au-settings-info-nebula-en.webp) | ![Illustrative mockup: the Info section in Aurora, with the light NEBULA logo](au-settings-info-aurora-en.webp) |
 | NPC dialogue | ![Illustrative mockup: the NPC dialogue in Nebula](au-dialogue-nebula-en.webp) | ![Illustrative mockup: the NPC dialogue in Aurora](au-dialogue-aurora-en.webp) |
 | The Bard's box and a share (ADR 0060) | ![Illustrative mockup: the Bard's box in Nebula](au-bard-nebula-en.webp) | ![Illustrative mockup: the Bard's box in Aurora](au-bard-aurora-en.webp) |
 
 Every scene also exists in Italian: replace `-en` with `-it` in the file name.
+
+## The main window (UI-AC3)
+
+Each scene is in the three themes and in two languages: change `nebula` and `en` in the name of the file.
+
+| Scene | English | Italian |
+|---|---|---|
+| Settings > General | ![Illustrative mockup: Settings > General, in English](au-settings-general-nebula-en.webp) | ![Illustrative mockup: Settings > General, in Italian](au-settings-general-aurora-it.webp) |
+| Settings > Appearance | ![Illustrative mockup: Settings > Appearance, in English](au-settings-look-accord-en.webp) | ![Illustrative mockup: Settings > Appearance, in Italian](au-settings-look-accord-it.webp) |
+| Settings > Narrator | ![Illustrative mockup: Settings > Narrator, in English](au-settings-narrator-accord-en.webp) | ![Illustrative mockup: Settings > Narrator, in Italian](au-settings-narrator-accord-it.webp) |
+| Settings > Chat | ![Illustrative mockup: Settings > Chat, in English](au-settings-chat-nebula-en.webp) | ![Illustrative mockup: Settings > Chat, in Italian](au-settings-chat-aurora-it.webp) |
+| Settings > NPCs | ![Illustrative mockup: Settings > NPCs, in English](au-settings-npcs-nebula-en.webp) | ![Illustrative mockup: Settings > NPCs, in Italian](au-settings-npcs-aurora-it.webp) |
+| Settings > Emote wheel | ![Illustrative mockup: Settings > Emote wheel, in English](au-settings-wheel-nebula-en.webp) | ![Illustrative mockup: Settings > Emote wheel, in Italian](au-settings-wheel-aurora-it.webp) |
+| Relationships > Options | ![Illustrative mockup: Relationships > Options, in English](au-relationship-options-nebula-en.webp) | ![Illustrative mockup: Relationships > Options, in Italian](au-relationship-options-aurora-it.webp) |
+| A text to copy, over its page | ![Illustrative mockup: A text to copy, over its page, in English](au-export-nebula-en.webp) | ![Illustrative mockup: A text to copy, over its page, in Italian](au-export-aurora-it.webp) |
+| The smallest window, with the largest text and the names on the side bar | ![Illustrative mockup: The smallest window, with the largest text and the names on the side bar, in English](au-window-small-accord-en.webp) | ![Illustrative mockup: The smallest window, with the largest text and the names on the side bar, in Italian](au-window-small-accord-it.webp) |
+| The narrator beside the window: with no room around it, a strip of its own | ![Illustrative mockup: The narrator beside the window: with no room around it, a strip of its own, in English](au-window-narrator-nebula-en.webp) | ![Illustrative mockup: The narrator beside the window: with no room around it, a strip of its own, in Italian](au-window-narrator-aurora-it.webp) |
+| The menu of the Speak button | ![Illustrative mockup: The menu of the Speak button, in English](au-speak-menu-nebula-en.webp) | ![Illustrative mockup: The menu of the Speak button, in Italian](au-speak-menu-aurora-it.webp) |
+| The game's own Settings: the same pages in one column | ![Illustrative mockup: The game's own Settings: the same pages in one column, in English](au-settings-client-accord-en.webp) | ![Illustrative mockup: The game's own Settings: the same pages in one column, in Italian](au-settings-client-accord-it.webp) |
 
 ## UI-AC1: the Accord theme, colour vision and the voice mark
 

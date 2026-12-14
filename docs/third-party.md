@@ -29,7 +29,7 @@ Every icon of the interface, the voices of the narrator and the emote wheel incl
 ([google/material-design-icons](https://github.com/google/material-design-icons), commit `10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7`, file
 `variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf`), under the **Apache License 2.0**, whose text is in `Media/symbols-LICENSE.txt`
 (owner's permission: 2026-11-24). `tools/make_icons.py` (adapted from Azeroth Accord's) downloads the font at that commit, checks its SHA-256 and draws
-68 glyphs outlined and 28 filled, weight 400, grade 0, optical size 24, as white pictures of 48 px in one sheet; the theme tints them at run time. The font
+72 glyphs outlined and 28 filled, weight 400, grade 0, optical size 24, as white pictures of 48 px in one sheet; the theme tints them at run time. The font
 itself is not shipped. The glyphs are not changed in any other way. `docs/design/mockups/symbols.png` is the same picture, for the mockups.
 
 [docs/specs/ui-icons.md](specs/ui-icons.md) lists every icon and what it means here; the names and their order are in `UI/Assets.lua` and in the tool, and
