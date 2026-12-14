@@ -197,7 +197,7 @@ T.run("#183: the journal's row actions are short words, as wide as their word", 
 	LM:Record({ kind = "first_visit", zone = "Elwynn Forest" })
 	NS.JournalFrame:Open("memories")
 	-- the mock has no layout engine: the table is given the width its two anchors give it in the client (728)
-	local tbl = _G.AzerothUnspokenJournal.table
+	local tbl = NS.JournalFrame.frame.table
 	tbl:SetWidth(728)
 	tbl:Layout()
 	NS.JournalFrame:Refresh()
@@ -265,7 +265,7 @@ T.run("#185: /au combat shows and sets the In combat setting; the settings row t
 	T.ok(row ~= nil and row.select ~= nil, "a row in the settings")
 	row.select:Choose("show")
 	T.eq(NS.db.pacing.inCombat, "show", "the menu sets it")
-	NS.SettingsFrame.panel:Refresh()
+	NS.SettingsFrame:View()
 	T.eq(row.select:GetText(), "show", "the row says the value")
 	NS.db.pacing.inCombat = "hold"
 	Reset()

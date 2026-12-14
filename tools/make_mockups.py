@@ -101,8 +101,11 @@ def ui(lang, theme, code, roots):
         _clients[lang] = U.Client(lang, W, H)
         _clients[lang].run(DATA)
     c = _clients[lang]
-    c.run("for _, w in ipairs(NS.Widgets.windows) do w:Hide() w:ClearAllPoints() w:SetPoint('CENTER') end "
-          "NS.SettingsFrame.panel:Hide() NS.DialogueFrame:Hide() NS.Widgets.HideTip() if KIT then KIT:Hide() end")
+    c.run("""NS.Shell:Close() NS.Narrator:Clear() if NS.Narrator:GetFrame() then NS.Narrator:GetFrame():Hide() end
+for _, w in ipairs(NS.Widgets.windows) do if not w.auRect then w:Hide() w:ClearAllPoints() w:SetPoint('CENTER') end end
+NS.Widgets.Menu.Hide() NS.db.ui.textSize, NS.db.ui.railLabels = "normal", false NS.Theme.SetupFonts() NS.MainWindow:ResetPosition()
+if NS.Shell.snackbar then NS.Shell.snackbar:Dismiss() end
+NS.SettingsFrame.panel:Hide() NS.DialogueFrame:Hide() NS.Widgets.HideTip() if KIT then KIT:Hide() end""")
     c.look(theme)
     c.run(code)
     return f'<div class="ui" style="position:absolute;left:0;top:0;width:{W}px;height:{H}px">{c.body(roots)}</div>'
@@ -183,56 +186,83 @@ def narrator_scene(lang, theme):
             + C.speak_button(waiting=True, left=840, top=H - 110 - 36, theme=theme))
 
 
-JOURNAL = "AzerothUnspokenJournal"
-RELATIONS = "AzerothUnspokenRelations"
+WINDOW = "AzerothUnspokenWindow"
+JOURNAL = "NS.JournalFrame.frame"
+RELATIONS = "NS.RelationsFrame.frame"
 TIP = "VISIBLE(UIParent, function(x) return x._s.strata == 'TOOLTIP' end)[1]"
+
+
+def page(lang, theme, key, code="", more=""):
+    """A page of the main window, as the addon opens it; `code` after it, `more`: other frames to draw."""
+    return ui(lang, theme, f'NS.Shell:Open("{key}") {code}', WINDOW + more)
 
 
 def journal_scene(lang, theme):
     """Many rows, the scroll bar, a snackbar, the tooltip of a row's action."""
-    return ui(lang, theme, f'NS.JournalFrame:Open("memories") {JOURNAL}.snackbar:Say(NS:L("mem_toast_deleted")) '
-              f'local b = VISIBLE_BUTTONS({JOURNAL}.table:VisibleRows()[6])[1] b.scripts.OnEnter(b)', f"{JOURNAL}, {TIP}")
+    return page(lang, theme, "journal:memories", f'NS.Shell.snackbar:Say(NS:L("mem_toast_deleted")) '
+                f'local b = VISIBLE_BUTTONS({JOURNAL}.table:VisibleRows()[6])[1] b.scripts.OnEnter(b)', ", " + TIP)
 
 
 def journal_empty_scene(lang, theme):
-    return ui(lang, theme, f'{JOURNAL_OFF} NS.JournalFrame:Open("flags")', JOURNAL)
-
-
-JOURNAL_OFF = f"if {JOURNAL} then {JOURNAL}.snackbar:Dismiss() end"
+    return page(lang, theme, "journal:flags")
 
 
 def dialog_scene(lang, theme):
-    return ui(lang, theme, f'{JOURNAL_OFF} NS.JournalFrame:Open("memories") {JOURNAL}.reset:Click()', JOURNAL)
+    return page(lang, theme, "journal:memories", f"{JOURNAL}.reset:Click()")
+
+
+def export_scene(lang, theme):
+    return page(lang, theme, "journal:memories", "NS.JournalFrame:ShowExport()")
 
 
 def relations_scene(lang, theme):
-    return ui(lang, theme, f'NS.RelationsFrame:Open("list") local r = {RELATIONS}.listTable:VisibleRows()[2] r.scripts.OnEnter(r) NS.Widgets.HideTip()', RELATIONS)
+    return page(lang, theme, "relations:list", f"local r = {RELATIONS}.listTable:VisibleRows()[2] r.scripts.OnEnter(r) NS.Widgets.HideTip()")
 
 
 def person_scene(lang, theme):
-    """A person's page with a menu open."""
-    return ui(lang, theme, 'NS.RelationsFrame:Open({ kind = "player", key = NS.Relationships.PlayerKey("Torvan") }) '
-              f'{RELATIONS}.dTraits.temperament:Click()', f"{RELATIONS}, AzerothUnspokenMenu")
+    """A person in the side sheet, beside the list."""
+    return ui(lang, theme, 'NS.RelationsFrame:Open({ kind = "player", key = NS.Relationships.PlayerKey("Torvan") })', WINDOW)
+
+
+def options_scene(lang, theme):
+    return page(lang, theme, "relations:options")
 
 
 def soul_scene(lang, theme):
-    return ui(lang, theme, "NS.ProfileFrame:Open()", "AzerothUnspokenProfile")
+    return page(lang, theme, "soul")
 
 
 def wizard_scene(lang, theme):
     return ui(lang, theme, "NS.Wizard:Open() NS.Wizard:GoTo(6)", "AzerothUnspokenWizard")
 
 
-PANEL = ("local p = NS.SettingsFrame.panel p:ClearAllPoints() p:SetPoint('TOP', UIParent, 'TOP', 0, -16) p:SetSize(680, 768) p:Show() "
-         "p:Refresh() p.scroll:SetOffset(%s)")
+def settings_scene(key, code="", more=""):
+    return lambda lang, theme: page(lang, theme, key, code, more)
 
 
-def settings_scene(lang, theme):
-    return ui(lang, theme, PANEL % "p.infoTop - 4", "NS.SettingsFrame.panel")
+def canvas_scene(lang, theme):
+    """The client's own Settings: the same page in one column."""
+    return ui(lang, theme, "local p = NS.SettingsFrame.panel p:ClearAllPoints() p:SetPoint('TOP', UIParent, 'TOP', 0, -16) p:SetSize(640, 768) "
+              "p:Show() p.page = 'chat' p:Refresh()", "NS.SettingsFrame.panel")
 
 
-def look_scene(lang, theme):
-    return ui(lang, theme, PANEL % "0", "NS.SettingsFrame.panel")
+def docked_scene(lang, theme):
+    """No room around the window: the line has a strip of its own at the bottom of it."""
+    return ui(lang, theme, 'NS.Shell:Open("journal:places") NS.Gateway:Propose({ text = "%s", form = "say", event = "muse", speaker = "inner" }, '
+              '{ player = "Elyra" }, {})' % INNER[lang], WINDOW + ", NS.Narrator:GetFrame()")
+
+
+def small_scene(lang, theme):
+    """The smallest window, the largest text and the names on the rail."""
+    return ui(lang, theme, 'NS.db.ui.textSize, NS.db.ui.railLabels = "larger", true NS.Theme.SetupFonts() '
+              'NS.cdb.windows.AzerothUnspokenWindow = { "CENTER", "CENTER", 0, 0, w = 760, h = 520 } NS.MainWindow:Follow() '
+              'NS.Shell:Open("settings:appearance")', WINDOW)
+
+
+def menu_scene(lang, theme):
+    """The right click of the Speak button."""
+    return ui(lang, theme, "local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('CENTER', UIParent, 'CENTER', -60, 80) b:Show() "
+              "NS.SpeakButton:ShowMenu()", "AzerothUnspokenButton, AzerothUnspokenMenu")
 
 
 def marks_scene(lang, theme):
@@ -315,11 +345,30 @@ SCENES = [
               "Anima del personaggio: schede, cursori, menu, argomenti da evitare"), soul_scene, "neutral"),
     ("wizard", ("First-run guide: the numbered steps and the cards", "Guida al primo avvio: i passi numerati e le schede"),
      wizard_scene, "neutral"),
-    ("settings-info", ("Settings > Info: who made it, the NEBULA community and its logo, the Ko-fi link to copy",
-                       "Impostazioni > Info: chi l'ha fatto, la community NEBULA e il suo logo, i link da copiare"),
-     settings_scene, "neutral"),
-    ("settings-look", ("Settings: General and Appearance, with the three themes and the colour vision", "Impostazioni: Generale e Aspetto, con i tre temi e la visione dei colori"),
-     look_scene, "neutral"),
+    ("export", ("A text to copy, over the page it comes from", "Un testo da copiare, sopra la pagina da cui viene"), export_scene, "neutral"),
+    ("relationship-options", ("Relationships > Options: the switches by subject, what asks first", "Relazioni > Opzioni: gli interruttori per argomento, cosa chiede prima"),
+     options_scene, "neutral"),
+    ("settings-general", ("Settings > General", "Impostazioni > Generale"), settings_scene("settings:general"), "neutral"),
+    ("settings-look", ("Settings > Appearance: the three themes, colour vision, the size of the text and of the window",
+                       "Impostazioni > Aspetto: i tre temi, la visione dei colori, la dimensione del testo e della finestra"),
+     settings_scene("settings:appearance"), "neutral"),
+    ("settings-narrator", ("Settings > Narrator: how much it speaks, its box, the Bard, what it comments on",
+                           "Impostazioni > Narratore: quanto parla, il riquadro, il Bardo, cosa commenta"), settings_scene("settings:narrator"), "neutral"),
+    ("settings-chat", ("Settings > Chat: what may reach it, the Speak button, the limits", "Impostazioni > Chat: cosa può arrivarci, il pulsante, i limiti"),
+     settings_scene("settings:chat"), "neutral"),
+    ("settings-npcs", ("Settings > NPCs: the dialogue and romance", "Impostazioni > NPC: il dialogo e il romanticismo"), settings_scene("settings:npcs"), "neutral"),
+    ("settings-wheel", ("Settings > Emote wheel", "Impostazioni > Ruota delle emote"), settings_scene("settings:wheel"), "neutral"),
+    ("settings-info", ("Info: who made it, the NEBULA community and its logo, the Ko-fi link to copy",
+                       "Informazioni: chi l'ha fatto, la community NEBULA e il suo logo, il link da copiare"),
+     settings_scene("info"), "neutral"),
+    ("settings-client", ("The client's own Settings: the same pages in one column", "Le impostazioni del client: le stesse pagine in una colonna"),
+     canvas_scene, "neutral"),
+    ("window-small", ("The smallest window, with the largest text and the names on the side bar",
+                      "La finestra più piccola, con il testo più grande e i nomi nella barra laterale"), small_scene, "neutral"),
+    ("window-narrator", ("The narrator beside the window: with no room around it, the line has its own strip",
+                         "Il narratore accanto alla finestra: se non c'è posto intorno, la frase ha una striscia sua"), docked_scene, "dusk"),
+    ("speak-menu", ("The right click of the Speak button: the pages and the pause", "Il clic destro sul pulsante «pronuncia»: le pagine e la pausa"),
+     menu_scene, "dusk"),
     ("voice-marks", ("The narrator box: the four marks of the voice to choose from (Settings > Narrator > Voice mark)",
                      "Il riquadro del narratore: i quattro segni della voce tra cui scegliere (Impostazioni > Narratore > Segno della voce)"),
      marks_scene, "dusk"),
@@ -337,13 +386,12 @@ SCENES = [
 
 
 # the scenes that run the addon's Lua (tools/ui_render.py)
-FRAMES = (design_system, journal_scene, journal_empty_scene, dialog_scene, relations_scene, person_scene, soul_scene, wizard_scene, settings_scene,
-          look_scene, dialogue_scene)
+DRAWN = (narrator_scene, marks_scene, vision_scene, bard_scene, wheel_scene)   # by hand, until UI-AC4 and UI-AC5
+FRAMES = tuple(s[2] for s in SCENES if s[2] not in DRAWN)
 
 # The looks of a scene: (theme, vision). The default is Nebula and Aurora; the windows of UI-AC2 and the narrator are in the Accord theme too.
 BOTH = tuple((t, None) for t in THEMES)
-LOOKS = {**{n: BOTH + (("accord", None),) for n in ("design-system", "narrator", "journal", "journal-empty", "dialog", "relationships",
-                                                    "relationship-person", "soul", "settings-look")},
+LOOKS = {**{s[0]: BOTH + (("accord", None),) for s in SCENES if s[0] not in ("wizard", "dialogue", "bard", "emote-wheel")},
          "voice-marks": BOTH + (("accord", None),),
          "colour-vision": (("accord", "normal"), ("accord", "rg"), ("accord", "by"))}
 

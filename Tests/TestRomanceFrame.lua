@@ -16,7 +16,7 @@ NS.db.disabledPacks.base_romance = true
 local MALE, FEMALE = 2, 3
 local DAY = 86400
 local MARA, LYRA = 70002, 70001
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 
 local function Guid(id) return ("Creature-0-3134-0-6-%d-0000A2E9A1"):format(id) end
 
@@ -316,17 +316,15 @@ end)
 T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent, the pack", function()
 	Fresh()
 	local S = NS.SettingsFrame
-	local panel = S.panel
+	local panel = { Refresh = function() S:View() end }   -- every row again, from the settings
 	T.ok(S:Row("opt_romance_active") and S:Row("opt_romance_active").switch, "the Active romance switch")
 	T.ok(S:Row("opt_romance_tone") and S:Row("opt_romance_tone").seg, "the tone")
 	T.ok(S:Row("opt_romance_adult") and S:Row("opt_romance_adult").switch, "the 18+ consent")
 	T.ok(S:Row("opt_romance_pack") and S:Row("opt_romance_pack").status, "the pack's state")
-	local found
-	for _, h in ipairs(panel.headers) do if h.key == "opt_section_romance" then found = h end end
-	T.ok(found ~= nil, "a section Romance")
-	local order = {}
-	for i, h in ipairs(panel.headers) do order[h.key] = i end
-	T.ok(order.opt_section_romance == order.opt_section_privacy + 1, "right after Privacy")
+	-- UI-AC3 (#492): a card of the NPCs page, with the axis it needs as its first row
+	local cards = S:View().pages.npcs.cards
+	T.eq(cards[#cards].titleKey, "opt_section_romance", "a card Romance")
+	T.eq(cards[#cards].form.rows[1].control, S:Row("opt_attraction").switch, "the Attraction axis is its first row")
 	panel:Refresh()
 	local row = S:Row("opt_romance_active")
 	T.eq(row.text:GetText(), NS:L("on"), "on by default")
@@ -341,7 +339,7 @@ T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent
 	local tone = S:Row("opt_romance_tone")
 	T.eq(tone.seg:Active(), 1, "Courteous")
 	T.ok(not tone.seg.buttons[3]:IsEnabled() and tone.seg.buttons[3].label:GetAlpha() < 1, "Explicit disabled without the consent")
-	tone.seg:Select(2)
+	tone.seg.buttons[2]:Click()
 	T.eq(NS.db.relations.romanceTone, 2, "Intimate chosen")
 	-- the consent: two steps
 	local adult = S:Row("opt_romance_adult")
@@ -356,7 +354,7 @@ T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent
 	T.eq(Ro:AdultOn(), true, "the second step turns it on")
 	panel:Refresh()
 	T.eq(tone.seg.buttons[3]:GetAlpha(), 1, "Explicit can be chosen")
-	tone.seg:Select(3)
+	tone.seg.buttons[3]:Click()
 	T.eq(NS.db.relations.romanceTone, 3, "Explicit chosen")
 	T.eq(S:Row("opt_romance_pack").text:GetText(), NS:L("rom_pack_missing"), "the pack: not installed")
 	local note = S:Row("opt_romance_pack_note").text:GetText()
@@ -382,7 +380,7 @@ T.run("romance R2: the Relationships detail shows the stage, and End the romance
 	other.romance = { st = "interest" }
 	local RFr = NS.RelationsFrame
 	RFr:Open({ kind = "npc", key = LYRA })
-	local frame = _G[ROOT]
+	local frame = NS.RelationsFrame.frame
 	T.ok(frame.dSeenFacts:GetText():find(NS:L("rel_rom_stage", NS:L("rom_stage_interest")), 1, true), "the stage of another")
 	T.ok(not frame.dEndRomance:IsShown(), "no End the romance for another")
 	RFr:Open({ kind = "npc", key = MARA })

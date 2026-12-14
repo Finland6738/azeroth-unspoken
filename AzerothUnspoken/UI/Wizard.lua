@@ -428,6 +428,7 @@ function Wizard:Render()
 	-- #179: the window is as tall as the page needs, never less than HEIGHT
 	local needed = (type(bottom) == "number" and bottom or 0) + BOTTOM_MARGIN + CONTENT_TOP + CONTENT_BOTTOM
 	frame:SetHeight(math.max(HEIGHT, math.ceil(needed)))
+	W.ApplyScale(frame)   -- a taller page: still whole on the screen (#383)
 	local total, number = self:NumberOfPages(), 0
 	for i = 1, step do if Visible(i) then number = number + 1 end end
 	frame.title:SetText(NS:L("wiz_title"))

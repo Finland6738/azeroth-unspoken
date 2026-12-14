@@ -1,21 +1,29 @@
 # Interface Tour
 
-Every window of Azeroth Unspoken, one picture each, with a line on what it is for and the page that explains it.
+Every part of Azeroth Unspoken, one picture each, with a line on what it is for and the page that explains it.
 
 > **These pictures are illustrative mockups, not in-game screenshots.** They are drawn from the addon's own code: the
 > sizes, colours, buttons, fonts and texts of each window, with invented characters and real lines from the phrase
 > database. The addon has not been tried in the real game client yet, so what you see in game may differ in small ways.
 > The backgrounds are simple drawings; no game art is used.
 
-Every window has the same look: a title bar with the addon's round logo and the window's name in capitals, rounded
-panels, the same buttons and fonts. Three themes: **Nebula**, dark, the default, **Aurora**, light, and
+The journal, Relationships, the soul, the settings and Info are parts of **one window**: a title bar with the version, a
+pause button and the close button, a side bar with an icon for each part, and a row with the name of the part and the tabs
+of its pages. You move it by the title bar and resize it from its bottom right corner; it remembers its place, its size
+and its last page for each character. The narrator box, the NPC dialogue, the romance window, the emote wheel and the
+setup guide are on their own.
+
+> The pictures of the journal, Relationships, the soul and the settings still show them as they were before, in windows of
+> their own (they are redrawn in step UI-AC5).
+
+Everything has the same look: rounded panels, the same buttons, icons and fonts. Three themes: **Nebula**, dark, the default, **Aurora**, light, and
 **Accord**, dark teal and gold (Settings > Appearance > Theme). The pictures show Nebula unless they say otherwise.
 
 ![Illustrative mockup: an animated tour of every window of the addon](../design/mockups/interface-tour.gif)
 
 *Illustrative mockup: the whole tour as one animation, a few seconds per window.*
 
-Want every case, not one picture per window? The [assets folder](https://github.com/Finland6738/azeroth-unspoken/tree/main/assets) of the repository has one image for each: the narrator box in every voice and prose depth, every step of the first-run guide, each section of the settings, the output of `/au place`, `/au who` and `/au packs`, and the Italian interface.
+Want every case, not one picture per window? The [assets folder](https://github.com/Finland6738/azeroth-unspoken/tree/main/assets) of the repository has one image for each: the narrator box in every voice and prose depth, every step of the first-run guide, each part of the settings, the output of `/au place`, `/au who` and `/au packs`, and the Italian interface.
 
 ## The narrator box
 
@@ -68,54 +76,56 @@ In game they come one at a time.* See [[Relationships]].
 
 ## NPC dialogue
 
-![Illustrative mockup: the ambient dialogue window with an innkeeper](../design/mockups/png/dialogue-line.png)
+![Illustrative mockup: the NPC dialogue window with an innkeeper](../design/mockups/png/dialogue-line.png)
 
-*Illustrative mockup: a short ambient dialogue with an innkeeper, answered with a click or the keys 1 to 3.* See
+*Illustrative mockup: a short dialogue with an innkeeper, answered with a click or the keys 1 to 3.* See
 [[NPC Dialogues|NPC-Dialogues]].
 
 ## The journal
 
-![Illustrative mockup: the journal, Memories tab](../design/mockups/png/journal-memories.png)
+![Illustrative mockup: the journal, Memories page](../design/mockups/png/journal-memories.png)
 
-*Illustrative mockup: the Memories tab, with a letter, a bond that grew, a companion and a grief among the memories.*
+*Illustrative mockup: the Memories page, with a letter, a bond that grew, a companion and a grief among the memories.*
 See [[Memory and Journal|Memory-and-Journal]].
 
-![Illustrative mockup: the journal, Stories tab with the nemeses](../design/mockups/png/journal-stories.png)
+![Illustrative mockup: the journal, Stories page with the nemeses](../design/mockups/png/journal-stories.png)
 
-*Illustrative mockup: the Stories tab, with the stories of two nemeses under their own heading.* See
+*Illustrative mockup: the Stories page, with the stories of two nemeses under their own heading.* See
 [[Story Arcs|Story-Arcs]].
 
-![Illustrative mockup: the journal, Songbook tab](../design/mockups/png/journal-songbook.png)
+![Illustrative mockup: the journal, Songbook page](../design/mockups/png/journal-songbook.png)
 
 *Illustrative mockup: the Songbook, the verses and songs your character heard, with their marks.* See
 [[Literary Forms|Literary-Forms]].
 
 ## Relationships
 
-![Illustrative mockup: the Relationships window, list of people](../design/mockups/png/relations-list.png)
+![Illustrative mockup: Relationships, the list of people](../design/mockups/png/relations-list.png)
 
-*Illustrative mockup: the list of NPCs and players, from the closest bond to a Hated foe.* See [[Relationships]].
+*Illustrative mockup: the page List, with NPCs and players, from the closest bond to a Hated foe. A click on a person opens
+a panel beside the list.* See [[Relationships]].
 
 ![Illustrative mockup: the detail of an NPC](../design/mockups/png/relations-detail-npc.png)
 
-*Illustrative mockup: an NPC's detail, with what the addon knows: level, temperament, first meeting, nickname, a favor,
+*Illustrative mockup: the panel of an NPC, with what the addon knows: level, temperament, first meeting, nickname, a favor,
 the town and your title there.*
 
 ![Illustrative mockup: the detail of a hated NPC](../design/mockups/png/relations-detail-foe.png)
 
 *Illustrative mockup: a Hated NPC, with a grudge for ever, the mark of a broken oath and a title the town withholds.*
 
-![Illustrative mockup: the People met tab with identity questions](../design/mockups/png/relations-people.png)
+![Illustrative mockup: the page People met with identity questions](../design/mockups/png/relations-people.png)
 
 *Illustrative mockup: People met, with two questions about a person's identity and three suggestions.*
 
-![Illustrative mockup: the options of the Relationships window](../design/mockups/png/relations-options.png)
+![Illustrative mockup: the options of Relationships](../design/mockups/png/relations-options.png)
 
-*Illustrative mockup: the seventeen options of relationships, each on or off with a click.*
+*Illustrative mockup: the seventeen options of relationships, each on or off with a click; in the window they are grouped in
+four cards.*
 
 ## Your character
 
-![Illustrative mockup: the Character soul window](../design/mockups/png/profile.png)
+![Illustrative mockup: the Soul](../design/mockups/png/profile.png)
 
 *Illustrative mockup: personality traits, the inner voice, the culture of origin and the topics to avoid.* See
 [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]].
@@ -129,15 +139,15 @@ the town and your title there.*
 
 ## Settings and first run
 
-![Illustrative mockup: the top of the settings panel](../design/mockups/png/settings-top.png)
+![Illustrative mockup: the top of the settings](../design/mockups/png/settings-top.png)
 
-*Illustrative mockup: the settings page in the game's options window, in eight sections: General, Appearance, Emote
-wheel, Chat, Narrator, Modules, Privacy and Info.* See [[Settings Reference|Settings]].
+*Illustrative mockup: the settings. In the window they have eight pages: General, Appearance, Narrator, Chat, NPCs, Emote
+wheel, Modules and Privacy; the game's own Options > AddOns > Azeroth Unspoken has the same pages in one column.* See [[Settings Reference|Settings]].
 
-![Illustrative mockup: the Info section of the settings, with the NEBULA community logo](../design/mockups/png/settings-info.png)
+![Illustrative mockup: the Info part, with the NEBULA community logo](../design/mockups/png/settings-info.png)
 
-*Illustrative mockup: the Info section, the last one: who made the addon, the thanks to the NEBULA community with its
-logo (dark art on Nebula, light art on Aurora), the licence, and the Ko-fi link to copy with Ctrl+C. `/au about` opens it.*
+*Illustrative mockup: Info, the last icon of the side bar: who made the addon, the thanks to the NEBULA community with its
+logo (dark art on the dark themes, light art on Aurora), the licence, and the Ko-fi link to copy with Ctrl+C. `/au about` opens it.*
 See [[About and Credits|About]].
 
 ![Illustrative mockup: the journal in the light theme Aurora](../design/mockups/png/journal-memories-aurora.png)

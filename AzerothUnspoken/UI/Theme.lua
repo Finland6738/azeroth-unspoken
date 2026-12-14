@@ -550,6 +550,11 @@ function Theme.FontId(idOrRole) return Theme.TYPE_ROLES[idOrRole] or idOrRole en
 Theme.fontStatus = {}   -- id -> "addon" | "game"
 Theme.fontObjects = {}  -- id -> font object
 
+-- UI-AC3 (#503): the text of the main window has a size of its own (ui.textSize): a second set of font objects, made as they are
+-- needed, for every text under a frame marked `auTextScope = true`. The narrator box and the NPC dialogue have theirs in points.
+Theme.TEXT_SIZES = { normal = 1, large = 1.15, larger = 1.3 }
+Theme.windowFonts = {}  -- id -> font object of the main window
+
 local function setFont(obj, path, size)
 	local ok, result = pcall(obj.SetFont, obj, path, size, "")
 	return ok and result ~= false
@@ -568,6 +573,8 @@ function Theme.SetupFonts(source)
 			Theme.fontObjects[id] = obj or nil
 		end
 		if obj then
+			local window = Theme.windowFonts[id]
+			if window then Theme.SizeWindowFont(id, window, source) end
 			local addon = false
 			if source ~= "game" and Compat:FontLoads(asset.path, spec[2]) ~= false then
 				addon = setFont(obj, asset.path, spec[2])
@@ -585,6 +592,44 @@ function Theme.SetupFonts(source)
 end
 
 function Theme.Font(id) return Theme.fontObjects[Theme.FontId(id)] or Theme.fontObjects.Body end
+
+-- How much larger than usual the text of the main window is (1, 1.15 or 1.3).
+function Theme.TextScale() return Theme.TEXT_SIZES[setting("ui.textSize", "normal")] or 1 end
+
+-- Whether `frame` is in the main window, whose text follows ui.textSize: the nearest frame around it that says so decides.
+function Theme.InTextScope(frame)
+	local guard = 0
+	while type(frame) == "table" and guard < 40 do
+		if frame.auTextScope ~= nil then return frame.auTextScope == true end
+		frame = frame.GetParent and frame:GetParent() or nil
+		guard = guard + 1
+	end
+	return false
+end
+
+-- The factor of the text of `frame`: 1 outside the main window.
+function Theme.TextScaleOf(frame) return Theme.InTextScope(frame) and Theme.TextScale() or 1 end
+
+function Theme.SizeWindowFont(id, obj, source)
+	local spec = Theme.fontSpecs[id]
+	local asset, size = Assets.fonts[spec[1]], math.floor(spec[2] * Theme.TextScale() + 0.5)
+	if (source or Theme.FontSource()) ~= "game" and Compat:FontLoads(asset.path, spec[2]) ~= false and setFont(obj, asset.path, size) then return end
+	setFont(obj, Compat:GameFontPath(asset.fallback), size)
+end
+
+-- The font object of `id` for a text of `frame`: the main window's own set, or the common one.
+function Theme.FontFor(frame, id)
+	id = Theme.FontId(id)
+	if not Theme.fontObjects[id] or not Theme.InTextScope(frame) then return Theme.Font(id) end
+	local obj = Theme.windowFonts[id]
+	if not obj then
+		obj = Compat:CreateFont("AzerothUnspokenWindowFont" .. id)
+		if not obj then return Theme.Font(id) end
+		Theme.windowFonts[id] = obj
+		Theme.SizeWindowFont(id, obj)
+	end
+	return obj
+end
 -- The typeface file a font object uses now (the addon's, or the game's after a fallback or by choice): for a text that has a
 -- size of its own (the narrator's) and must still follow the font setting (#470). nil before the fonts are built.
 function Theme.FontPath(id)
@@ -599,7 +644,7 @@ function Theme.NewText(parent, id, token, layer)
 	local fs = parent:CreateFontString(nil, layer or "OVERLAY")
 	-- UI-3: a client without CreateFont still gets a font on every text (a FontString with no font cannot show one)
 	id = Theme.FontId(id)
-	if Theme.fontObjects[id] then fs:SetFontObject(Theme.fontObjects[id]) else fs:SetFontObject("GameFontHighlight") end
+	if Theme.fontObjects[id] then fs:SetFontObject(Theme.FontFor(parent, id)) else fs:SetFontObject("GameFontHighlight") end
 	Theme.Text(fs, token or "text-1")
 	return fs
 end
@@ -771,7 +816,7 @@ end
 if NS.Config and NS.Config.OnChange then
 	NS.Config:OnChange(function(path)
 		if path == nil or path == "ui.theme" or path == "ui.vision" or path == "ui.neon" then Theme.Load() end
-		if path == nil or path == "ui.fontSource" then Theme.SetupFonts() end
+		if path == nil or path == "ui.fontSource" or path == "ui.textSize" then Theme.SetupFonts() end
 	end)
 end
 

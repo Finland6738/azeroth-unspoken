@@ -562,7 +562,7 @@ T.run("ADR 0060: the settings have defaults and rules; the Settings window has t
 	T.eq(merged.bard.enabled, true, "an older save gets the Bard's defaults")
 	T.eq(merged.bard.channel, "SAY", "and its channel")
 	local S = NS.SettingsFrame
-	T.ok(S:Row("opt_bard") and S:Row("opt_bard").switch, "Settings: the Bard switch")
+	T.ok(S:Row("opt_bard_box") and S:Row("opt_bard_box").switch, "Settings: the Bard switch")
 	T.ok(S:Row("opt_bard_share") and S:Row("opt_bard_share").switch, "Settings: the Share switch")
 	T.ok(S:Row("opt_bard_channel") and S:Row("opt_bard_channel").seg, "Settings: the channel")
 end)

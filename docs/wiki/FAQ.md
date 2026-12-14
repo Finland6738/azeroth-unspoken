@@ -54,7 +54,7 @@ Change the intensity: `/au intensity 30` for less, `/au intensity 70` for more. 
 Fights may take at most about four of every ten lines you hear, so places and thoughts get their turn too; death, resurrection and a new level always speak. See [[how it keeps things varied|The-Narrator#how-it-keeps-things-varied]].
 
 **How do I silence it right now?**
-`/au pause`, the **||** button on the box, or the pause key. Again to resume: the line on screen is frozen, not thrown away, and goes on where it stopped.
+`/au pause`, the **||** button on the box or in the title bar of the addon's window, Shift and a left click on the speak button, or the pause key. Again to resume: the line on screen is frozen, not thrown away, and goes on where it stopped.
 
 **How do I make my character say a line?**
 Turn on chat proposals with `/au mode confirm`, bind the speak key, and press it when a line you like is proposed. See [[Chat Gateway]].
@@ -75,7 +75,7 @@ No. They are simulated by the addon and clearly labelled. They change nothing in
 No. They are personal tellings, not quests. See [[Story Arcs|Story-Arcs]].
 
 **Can I turn off a feature I do not like?**
-Yes. Every big feature is a module you can turn off in the [[settings panel|Settings]]: NPC dialogues, Memory, Relationships, Stories, Chat proposals.
+Yes. Every big feature is a module you can turn off in **Settings > [[Modules|Settings#modules]]**: NPC dialogues, Memory, Relationships, Stories, Chat proposals.
 
 ## Data
 

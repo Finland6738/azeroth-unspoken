@@ -1,42 +1,31 @@
--- Azeroth Unspoken: the "Relationships" window (S6b, GDD §7.4, §12.2).
--- Three tabs and a detail: the list (a sortable table, filtered by NPCs / players, by label and by name), the people met
--- (suggestions of the system: they join the list only with a click of the user), the options (automatic NPCs,
--- attraction, register by itself, suggestions, recognition, shared list) and the detail of one relationship, with
--- sliders for the axes, label, note, tags and the pickers of the traits and role of the other person (#37). At the
--- bottom, the text export. It opens with /au relationships or from the journal.
--- No chat or whisper content is shown or saved: only names, axes, notes and tags chosen by the user.
--- The detail of a player has two sections (#107): "What you chose" (axes, label, feelings, note, tags, traits: only the
--- user changes them) and "What the addon observed" (encounters by kind, last facts, no texts), with two distinct
--- actions: "Forget observations" and "Remove person".
--- The label, note and tags boxes save when they lose focus, to the person they were opened for (#184).
--- UI-AC2: the widgets of Azeroth Accord's kit. Every view is a frame of its own under the tabs: the list (chips for the kind, a menu
--- for the label, a search field, a sortable W.DataTable), the people met (a name field that says on the page why a name cannot be
--- added, #507, and their table), the detail and the options (cards in a W.ScrollArea, so nothing is cut whatever the language). A
--- choice of one among many is a W.Select (#491), an on/off setting a W.Switch with its state in words (#493), a consent the same
--- switch, which asks first. The actions that cannot be undone ask through the W.Dialog and their result is said by the W.Snackbar.
--- UI-AC3 puts the detail in a side sheet beside the list.
+-- Azeroth Unspoken: Relationships, a destination of the main window (S6b, GDD §7.4, §12.2; UI-AC3): three pages and a side sheet.
+-- * List: a sortable table, filtered by NPCs or players (chips), by label (a menu) and by name (a search field). A click on a row
+--   opens the person in a W.SideSheet beside the list (over it on a narrow page): sliders for the axes, label, feelings, the traits
+--   and role of the other person (#37), note, tags, then what the addon observed, never editable (#107).
+-- * People met: the suggestions of the system and its questions about a changed identity (#112). Nobody joins the list without a click
+--   of the player; a name that cannot be added says why on the page, under the field (#507).
+-- * Options: the switches of the module in cards and the two consents, each with what it does. A consent asks first.
+-- The sheet has two distinct actions: "Forget observations" and "Remove person". What cannot be undone asks through the window's
+-- W.Dialog, and its result is said by the W.Snackbar. The label, note and tags boxes save when they lose focus, to the person they
+-- were opened for (#184). No chat or whisper content is shown or saved: only names, axes, notes and tags chosen by the user.
 local ADDON, NS = ...
 local W = NS.Widgets
 local R = NS.Relationships
-local Theme = NS.Theme
+local Theme, Shell = NS.Theme, NS.Shell
 
 ---@class AURelationsFrame
 local RelationsFrame = NS:RegisterModule("relationsframe")
 NS.RelationsFrame = RelationsFrame
 
-local WIDTH, HEIGHT = 860, 640   -- every view; at most 680 units, so it fits a 768-unit screen (#172)
-local INNER = WIDTH - 32         -- usable width between the 16-unit margins
-local FOOT = 88                  -- the lists end this high above the bottom: the summary and the buttons are under them
 -- the person's traits and role in the detail (source 1 of the profile, Systems/Interlocutor.lua)
 local TRAITS = { "role", "temperament", "morality", "goals", "speech" }
-local PAGE_W = INNER - W.SCROLL_LANE - 4          -- the cards of the detail and of the options
-local COL_W = (PAGE_W - 12) / 2                   -- two columns of them
-local ROW, CAPTION_W = 36, 120                    -- a line of a card: a control 32 high; its caption
-local FIELD_W = COL_W - 2 * W.CARD_PAD - CAPTION_W
+local SHEET_W = 400       -- the side sheet of a person
+local BESIDE = 840        -- from this width of the page the sheet stays beside the list
+local FIELD_W = 220       -- what a menu or a text field of the sheet starts with
 
-local frame
+local frame               -- its frame in the main window, once it was opened
 local axisRows = {}
-local view = { name = "list", subject = nil }
+local subject             -- the person whose sheet is open: { kind, key }
 local filter = { text = "" }     -- kind, label, text: what the list shows (the table keeps the order)
 
 -- UI-3: a token of the current theme (W.Hex); a theme change redraws the window
@@ -50,23 +39,16 @@ end
 ---------------------------------------------------------------------------
 -- Building
 ---------------------------------------------------------------------------
-local function Place(widget, parent, x, y)
+local function Put(widget, parent, x, y)
+	widget:ClearAllPoints()
 	widget:SetPoint("TOPLEFT", parent, "TOPLEFT", x, -y)
 	return widget
 end
 
--- the caption of a control 32 high at `y`, on one line
-local function Caption(parent, x, y, width)
-	local fs = Place(W.Text(parent, "BodyMedium", "text-1"), parent, x, y + 8)
-	fs:SetWidth(width)
-	if fs.SetWordWrap then fs:SetWordWrap(false) end
-	return fs
-end
+-- the name of a control (W.Form places it)
+local function Caption(parent) return W.Text(parent, "BodyMedium", "text-1") end
 
--- a short result in the window's snackbar (nothing if the window is not built)
-local function Say(key, ...)
-	if frame then frame.snackbar:Say(NS:L(key, ...)) end
-end
+local function Say(key, ...) Shell:Say(NS:L(key, ...)) end
 
 -- #184: the label, note and tags boxes. Each one remembers the person it was focused for and saves to that person when
 -- it loses focus (Enter, a click on another box, a change of view, closing the window). Esc puts the saved text back.
@@ -86,7 +68,7 @@ end
 
 -- saves the box to its person if the text changed; the box forgets the person
 local function Commit(box, edit)
-	local s = box.owner or view.subject
+	local s = box.owner or subject
 	box.owner = nil
 	if not s then return end
 	local saved = SavedText(edit, s)
@@ -99,19 +81,19 @@ local function SavedField(parent, edit, width, letters, tip)
 	local box
 	box = W.EditBox(parent, { width = width, letters = letters, tip = function() return NS:L(tip) end,
 		onFocus = function()
-			local s = view.subject
+			local s = subject
 			box.owner = s and { kind = s.kind, key = s.key } or nil
 		end,
 		onBlur = function() if box.owner then Commit(box, edit) end end,
 		onEscape = function()
-			local saved = SavedText(edit, box.owner or view.subject)
+			local saved = SavedText(edit, box.owner or subject)
 			box.owner = nil
 			if saved then box:SetText(saved) end
 		end })
 	return box
 end
 
----Saves the drafts of the detail and takes the keyboard from every box (before any change of view).
+---Saves the drafts of the detail and takes the keyboard from every box (before another person, another page, the closing of the window).
 local function CommitEdits()
 	if not frame then return end
 	for _, edit in ipairs(EDITS) do
@@ -138,72 +120,83 @@ local function RowTip(item)
 	return lines
 end
 
--- the table of the list: name, type, label, disposition, last seen, number of encounters. The order of a column is
--- the one of its value (a name without case, the disposition's number, the date, the count); the sorted column is
--- in accent-text with an arrow.
+-- the table of the list: name, type, label, disposition, last seen, number of encounters. The order of a column is the one of its value
+-- (a name without case, the disposition's number, the date, the count). Beside an open sheet, or in a small window, the columns with
+-- `drop` go first (the tooltip of the row says everything).
 local function ListColumns()
 	return {
 		{ id = "name", flex = 1, text = function(d) return d.name end },
-		{ id = "kind", width = 84, text = function(d) return NS:L("rel_kind_" .. d.kind) end, value = function(d) return d.kind end },
+		{ id = "kind", width = 84, drop = 2, text = function(d) return NS:L("rel_kind_" .. d.kind) end, value = function(d) return d.kind end },
 		{ id = "label", width = 130, text = function(d) return d.info.text end },
-		{ id = "disposition", width = 150,
+		{ id = "disposition", width = 150, drop = 1,
 			text = function(d) return ("%s (%d)"):format(d.info.dispositionText, math.floor(d.info.dispositionValue + 0.5)) end,
 			value = function(d) return d.info.dispositionValue end },
-		{ id = "last", width = 112, mono = true, text = function(d) return Stamp(R.SeenOf(d.rec).last) end,
+		{ id = "last", width = 112, mono = true, drop = 3, text = function(d) return Stamp(R.SeenOf(d.rec).last) end,
 			value = function(d) return R.SeenOf(d.rec).last end },
-		{ id = "count", width = 124, mono = true, align = "RIGHT", text = function(d) return tostring(R.SeenOf(d.rec).count or 0) end,
+		{ id = "count", width = 124, mono = true, align = "RIGHT", drop = 4, text = function(d) return tostring(R.SeenOf(d.rec).count or 0) end,
 			value = function(d) return R.SeenOf(d.rec).count or 0 end },
 	}
 end
 
--- the list: the kind (chips, one chosen), the label (a menu), the name (a search field), the table
+-- the list: what it keeps and never does, the kind (chips, one chosen), the label (a menu), the name (a search field), the table
 local function BuildList(v)
-	frame.kindRow = Place(W.ChipRow(v, function(id)
+	frame.intro = W.Text(v, "body-small", "text-2")
+	frame.kindRow = W.ChipRow(v, function(id)
 		filter.kind = id ~= "all" and id or nil
 		RelationsFrame:Refresh()
-	end), v, 0, 0)
+	end)
 	frame.labelSelect = W.Select(v, { width = 200, onSelect = function(id)
 		filter.label = id ~= "any" and id or nil
 		RelationsFrame:Refresh()
 	end })
-	frame.labelSelect:SetPoint("LEFT", frame.kindRow, "RIGHT", 12, 0)
 	frame.search = W.EditBox(v, { search = true, letters = 32, clearTip = function() return NS:L("field_clear_tip") end,
 		onChange = function(text, byUser)
 			if not byUser then return end
 			filter.text = text
 			RelationsFrame:Refresh()
 		end })
-	frame.search:SetPoint("TOPRIGHT", v, "TOPRIGHT", 0, 0)
 	-- a click on a row opens the person; a cut cell ends with dots and the tooltip has the whole row (#180)
 	frame.listTable = W.DataTable(v, ListColumns(), { rowHeight = 32, memory = "relations.list", sort = { "last", true },
 		emptyIcon = "handshake", emptyAction = { text = function() return NS:L("rel_add_player") end,
-			onClick = function() RelationsFrame:ShowView("people") end },
+			onClick = function() Shell:Open("relations", "people") end },
+		selected = function(d) return subject ~= nil and d.kind == subject.kind and d.key == subject.key end,
 		onRowClick = function(d) RelationsFrame:SelectSubject(d.kind, d.key) end, tip = RowTip })
-	frame.listTable:SetPoint("TOPLEFT", v, "TOPLEFT", 0, -40)
-	frame.listTable:SetPoint("BOTTOMRIGHT", v, "BOTTOMRIGHT", 0, 0)
+	frame.listFoot = CreateFrame("Frame", nil, v)   -- as wide as the list: the summary and the buttons under it
+	frame.listFoot:SetPoint("BOTTOMLEFT", v, "BOTTOMLEFT", 0, 0)
+	frame.stats = W.Text(v, "body-small", "text-2")
+	frame.export = W.Button(v, { icon = "file_export", onClick = function() RelationsFrame:ShowExport() end })
+	-- Forget everything asks through the Dialog; a destructive action, so the danger style
+	frame.reset = W.Button(v, { kind = "danger", icon = "delete_sweep", onClick = function()
+		frame.dialog:Ask({ title = NS:L("rel_reset_dlg"), text = NS:L("rel_reset_dlg_text"), confirm = NS:L("rel_reset"),
+			cancel = NS:L("dlg_cancel"), danger = true, onConfirm = function()
+				subject = nil
+				R:Reset("all")
+				Say("rel_toast_reset")
+				RelationsFrame:Refresh()
+			end })
+	end })
 end
 
 -- the people met: a person to add by name, then the table of the suggestions (and the questions about a changed identity)
 local function BuildPeople(v)
-	frame.addLabel = Caption(v, 0, 0, 130)
+	frame.addLabel = Caption(v)
+	if frame.addLabel.SetWordWrap then frame.addLabel:SetWordWrap(false) end
 	local function AddTyped()
 		local name = frame.addBox:GetText()
 		if name ~= "" then RelationsFrame:AddPlayer(name) end
 	end
-	frame.addBox = Place(W.EditBox(v, { width = 260, letters = 48, onEnter = AddTyped,
-		onChange = function(_, byUser) if byUser then frame.addSaid:SetText("") end end }), v, 138, 0)
+	frame.addBox = W.EditBox(v, { width = 260, letters = 48, onEnter = AddTyped,
+		onChange = function(_, byUser) if byUser then frame.addSaid:SetText("") end end })
 	frame.addBtn = W.Button(v, { height = W.HEIGHT.small, icon = "person_add", onClick = AddTyped })
 	frame.addBtn:SetPoint("LEFT", frame.addBox, "RIGHT", 8, 0)
 	-- #507: why a name was not added, on the page under the field and not only in chat
-	frame.addSaid = Place(W.Text(v, "Small", "text-2"), v, 138, 38)
-	frame.addSaid:SetWidth(INNER - 138)
-	frame.peopleNote = Place(W.Text(v, "Small", "text-2"), v, 0, 60)
-	frame.peopleNote:SetWidth(INNER)
+	frame.addSaid = W.Text(v, "body-small", "text-2")
+	frame.peopleNote = W.Text(v, "body-small", "text-2")
 	-- a row is a suggested person, or (#112) a question about a listed person's identity: the first button says yes, the other no
 	frame.peopleTable = W.DataTable(v, {
 		{ id = "name", flex = 1, text = function(d) return d.text end },
 		{ id = "source", width = 230, text = function(d) return d.source end },
-		{ id = "acts", width = 76, sortable = false, text = function() return "" end },
+		{ id = "acts", width = 76, natural = true, sortable = false, text = function() return "" end },
 	}, { memory = "relations.people", emptyIcon = "person_search",
 		rowSetup = function(r)
 			r.dismiss = W.IconButton(r, { icon = "close", onClick = function()
@@ -228,105 +221,127 @@ local function BuildPeople(v)
 		rowUpdate = function(r, d) r.add:SetIcon(d.cand.kind and "check" or "person_add") end })
 end
 
--- a person: what the user chose on the left, how the user sees them on the right, what the addon observed under both
+-- the sheet of a person: what the user chose, how the user sees them, the note and the tags, what the addon observed; under them the
+-- actions on the person
 local function BuildDetail(v)
-	frame.dTitle = Place(W.Text(v, "title-large", "text-1"), v, 0, 2)
-	frame.dTitle:SetWidth(INNER - 260)
-	if frame.dTitle.SetWordWrap then frame.dTitle:SetWordWrap(false) end
-	frame.dSummary = Place(W.Text(v, "Body", "text-2"), v, 0, 26)
-	frame.dSummary:SetWidth(INNER - 260)
-	if frame.dSummary.SetWordWrap then frame.dSummary:SetWordWrap(false) end
+	local sheet = W.SideSheet(v, { width = SHEET_W, onClose = function() RelationsFrame:CloseSubject() end,
+		closeTip = function() return NS:L("rel_back") end })
+	sheet:Hide()
+	sheet:EnableMouse(true)
+	frame.sheet = sheet
+	frame.dTitle, frame.dSummary = sheet.title, sheet.subtitle
+	if frame.dTitle.SetWordWrap then frame.dTitle:SetWordWrap(true) end   -- a long name with its realm takes two lines
+	frame.page = W.ScrollArea(sheet)
+	local body = frame.page.body
+	frame.cards = {}
+	local function Section(icon)
+		local card = W.Card(body, { icon = icon, flat = true })
+		frame.cards[#frame.cards + 1] = card
+		return card, W.Form(card)
+	end
+
+	-- the axes, the label and the feelings
+	local card, form = Section("tune")
+	frame.dUser = card
 	-- #114: with the shared list on, whose choices count for this person (one list for the account, or this character's own)
-	frame.dScope = W.Select(v, { width = 250, tip = function() return NS:L("rel_scope_tip") end, onSelect = function(scope)
-		local s = view.subject
+	frame.dScope = W.Select(card, { width = FIELD_W, tip = function() return NS:L("rel_scope_tip") end, onSelect = function(scope)
+		local s = subject
 		if s and s.kind == "player" then
 			local ok, why = R:SetScope(s.key, scope)
 			if not ok and why == "limit" then Say("rel_scope_limit", R.MAX_PLAYERS) end
 		end
 		RelationsFrame:Refresh()   -- here and below: a choice that was refused is drawn back
 	end })
-	frame.dScope:SetPoint("TOPRIGHT", v, "TOPRIGHT", 0, -6)
-	frame.page = W.ScrollArea(v)
-	frame.page:SetPoint("TOPLEFT", v, "TOPLEFT", 0, -52)
-	frame.page:SetPoint("BOTTOMRIGHT", v, "BOTTOMRIGHT", 0, 0)
-	local body, x = frame.page.body, W.CARD_PAD
-
-	-- the axes, the label and the feelings
-	local card = W.Card(body, { width = COL_W, icon = "tune" })
-	frame.dUser = card
+	form:Add({ control = frame.dScope, want = 280, least = 160, resize = function(w) frame.dScope:SetWidth(w) end,
+		shown = function() return subject ~= nil and subject.kind == "player" and R:Sharing() end })
 	for i, axis in ipairs(R.axes) do
 		local row = { axis = axis.id }
-		row.label = Caption(card, x, 0, CAPTION_W - 4)
-		row.slider = W.Slider(card, FIELD_W - 44, axis.min, axis.max, function(value, final)
+		row.label = Caption(card)
+		row.slider = W.Slider(card, 200, axis.min, axis.max, function(value, final)
 			row.value:SetText(tostring(value))
-			if final and view.subject then R:SetAxis(view.subject.kind, view.subject.key, axis.id, value) end
+			if final and subject then R:SetAxis(subject.kind, subject.key, axis.id, value) end
 		end, { step = R.SLIDER_STEP, buttons = true })
 		row.slider:EnableMouseWheel(false)   -- the wheel scrolls the page: it must never change a person by accident
 		row.minus, row.plus = row.slider.minus, row.slider.plus
 		row.value = W.Text(card, "Mono", "accent-text", "RIGHT")
-		row.value:SetWidth(40)
 		W.Tooltip(row.slider, function() return { R:AxisName(axis.id), axis.help and (axis.help[NS:Lang()] or axis.help.en) or nil } end)
+		form:Add({ label = row.label, control = row.slider, want = 260, least = 170, tail = row.value, tailWidth = 40,
+			resize = function(w) row.slider:Resize(w) end, shown = function() return row.active end })
 		axisRows[i] = row
 	end
-	frame.dLabelTitle = Caption(card, x, 0, CAPTION_W - 4)
+	local function Field(title, control, gap)
+		form:Add({ label = title, control = control, under = title == nil, want = 280, least = 150, gap = gap, resize = function(w) control:SetWidth(w) end })
+	end
+	frame.dLabelTitle = Caption(card)
 	frame.dLabel = W.Select(card, { width = FIELD_W, tip = function() return NS:L("rel_label_tip") end, onSelect = function(id)
-		local s = view.subject
+		local s = subject
 		if s then R:SetLabel(s.kind, s.key, id ~= "auto" and id or nil) end
 		RelationsFrame:Refresh()
 	end })
+	Field(frame.dLabelTitle, frame.dLabel, 10)
 	frame.dCustom = SavedField(card, EDITS[1], FIELD_W, R.LABEL_LEN, "rel_custom_tip")
+	Field(nil, frame.dCustom)
 	-- feelings in words (#109): two slots and the typical axes of the first, all chosen by the user
-	frame.dFeelingTitle = Caption(card, x, 0, CAPTION_W - 4)
+	frame.dFeelingTitle = Caption(card)
 	frame.dFeelings = {}
 	for slot = 1, 2 do
 		frame.dFeelings[slot] = W.Select(card, { width = FIELD_W, tip = function() return NS:L("rel_feeling_tip") end, onSelect = function(id)
-			local s = view.subject
+			local s = subject
 			local rec = s and R:Get(s.kind, s.key)
 			if not rec then return end
 			local now = R.UserOf(rec).feeling or {}
-			local list = { now[1], now[2] }
-			list[slot] = id ~= "none" and id or nil
-			R:SetFeelings(s.kind, s.key, list[1] and list or {})   -- without a first feeling there is no second
+			local chosen = { now[1], now[2] }
+			chosen[slot] = id ~= "none" and id or nil
+			R:SetFeelings(s.kind, s.key, chosen[1] and chosen or {})   -- without a first feeling there is no second
 			RelationsFrame:Refresh()
 		end })
+		Field(slot == 1 and frame.dFeelingTitle or nil, frame.dFeelings[slot], slot == 1 and 10 or nil)
 	end
 	frame.dPreset = W.Button(card, { kind = "outlined", height = W.HEIGHT.small, tip = function() return NS:L("rel_feeling_preset_tip") end,
-		onClick = function() if view.subject then R:ApplyFeelingPreset(view.subject.kind, view.subject.key) end end })
+		onClick = function() if subject then R:ApplyFeelingPreset(subject.kind, subject.key) end end })
+	form:Add({ items = { frame.dPreset } })
 
 	-- how the user sees them (traits and role), then the note and the tags
-	local right = W.Card(body, { width = COL_W, icon = "psychology" })
-	frame.dSees, frame.dTraits, frame.dTraitTitles = right, {}, {}
-	local y = W.CARD_TOP
+	card, form = Section("psychology")
+	frame.dSees, frame.dTraits, frame.dTraitTitles = card, {}, {}
 	for _, trait in ipairs(TRAITS) do
-		frame.dTraitTitles[trait] = Caption(right, x, y, CAPTION_W - 4)
-		frame.dTraits[trait] = Place(W.Select(right, { width = FIELD_W, tip = function() return NS:L("rel_trait_tip") end,
+		frame.dTraitTitles[trait] = Caption(card)
+		frame.dTraits[trait] = W.Select(card, { width = FIELD_W, tip = function() return NS:L("rel_trait_tip") end,
 			onSelect = function(value)
-				local s = view.subject
+				local s = subject
 				if s then NS.Interlocutor:SetTrait(s.kind, s.key, trait, value ~= "unknown" and value or nil) end
 				RelationsFrame:Refresh()
-			end }), right, x + CAPTION_W, y)
-		y = y + ROW
+			end })
+		Field(frame.dTraitTitles[trait], frame.dTraits[trait])
 	end
-	y = y + 4
-	frame.dNoteTitle = Caption(right, x, y, COL_W - 32)
-	frame.dNote = Place(SavedField(right, EDITS[2], COL_W - 32, R.NOTE_LEN, "rel_edit_tip"), right, x, y + 28)
-	y = y + 68
-	frame.dTagsTitle = Caption(right, x, y, COL_W - 32)
-	frame.dTags = Place(SavedField(right, EDITS[3], COL_W - 32, 160, "rel_edit_tip"), right, x, y + 28)
-	right:Fit(y + 60)
+	local function Wide(title, box)
+		form:Add({ text = title, gap = 8 })
+		form:Add({ control = box, want = 2000, least = 100, resize = function(w) box:SetWidth(w) end })
+	end
+	frame.dNoteTitle = Caption(card)
+	frame.dNote = SavedField(card, EDITS[2], FIELD_W, R.NOTE_LEN, "rel_edit_tip")
+	Wide(frame.dNoteTitle, frame.dNote)
+	frame.dTagsTitle = Caption(card)
+	frame.dTags = SavedField(card, EDITS[3], FIELD_W, 160, "rel_edit_tip")
+	Wide(frame.dTagsTitle, frame.dTags)
 	W.FormKeys({ frame.dCustom, frame.dNote, frame.dTags })   -- #502: Tab goes round them
 
 	-- what the addon observed (players) or knows (NPCs: level, temperament, first meeting), never editable
-	frame.dSeen = W.Card(body, { width = PAGE_W, icon = "visibility", outlined = true })
-	frame.dSeenLine = Place(W.Text(frame.dSeen, "Body", "text-1"), frame.dSeen, x, W.CARD_TOP)
-	frame.dSeenLine:SetWidth(COL_W - 2 * x)
-	frame.dSeenFacts = Place(W.Text(frame.dSeen, "Body", "text-2"), frame.dSeen, COL_W + 12 + x, W.CARD_TOP)
-	frame.dSeenFacts:SetWidth(COL_W - 2 * x)
+	card, form = Section("visibility")
+	frame.dSeen = card
+	frame.dSeenLine = W.Text(card, "Body", "text-1")
+	frame.dSeenFacts = W.Text(card, "Body", "text-2")
+	form:Add({ text = frame.dSeenLine })
+	form:Add({ text = frame.dSeenFacts })
 
-	-- the actions on the person, in the footer (the window's own Export and Forget everything are for the list)
-	frame.dBack = W.Button(frame, { kind = "text", icon = "arrow_back", onClick = function() RelationsFrame:ShowView("list") end })
-	frame.dForget = W.Button(frame, { kind = "danger", tip = function() return NS:L("rel_forget_tip") end, onClick = function()
-		local s = view.subject
+	-- the actions on the person
+	frame.sheetFoot = CreateFrame("Frame", nil, sheet)
+	frame.sheetFoot:SetPoint("BOTTOMLEFT", sheet, "BOTTOMLEFT", sheet.pad, 16)
+	local function Action(tip, onClick, opts)
+		return W.Button(sheet, { kind = "danger", height = W.HEIGHT.small, icon = opts and opts.icon, tip = tip, onClick = onClick })
+	end
+	frame.dForget = Action(function() return NS:L("rel_forget_tip") end, function()
+		local s = subject
 		if not s or s.kind ~= "player" then return end
 		local key = s.key
 		frame.dialog:Ask({ title = NS:L("rel_forget_dlg"), text = NS:L("rel_forget_tip"), confirm = NS:L("rel_forget"),
@@ -335,10 +350,10 @@ local function BuildDetail(v)
 				Say("rel_toast_forgot")
 				RelationsFrame:Refresh()
 			end })
-	end })
+	end)
 	-- ADR 0061: the beloved's detail has End the romance (a danger button and a Dialog that says what happens)
-	frame.dEndRomance = W.Button(frame, { kind = "danger", tip = function() return NS:L("rel_rom_end_tip") end, onClick = function()
-		local s = view.subject
+	frame.dEndRomance = Action(function() return NS:L("rel_rom_end_tip") end, function()
+		local s = subject
 		local Ro = NS.Romance
 		if not (s and s.kind == "npc" and Ro and Ro:Beloved() == s.key) then return end
 		frame.dialog:Ask({ title = NS:L("rel_rom_end_dlg"), text = NS:L("rel_rom_end_text", R:DisplayName("npc", s.key), Ro.config.breakup.restDays),
@@ -346,9 +361,11 @@ local function BuildDetail(v)
 				if Ro:BreakUp() then Say("rel_toast_romance_ended") end
 				RelationsFrame:Refresh()
 			end })
-	end })
-	frame.dDelete = W.Button(frame, { kind = "danger", icon = "person_off", onClick = function()
-		local s = view.subject
+	end)
+	frame.dDelete = Action(function()
+		return R:Sharing() and subject and subject.kind == "player" and NS:L("rel_delete_shared_tip") or nil
+	end, function()
+		local s = subject
 		if not s then return end
 		local shared = R:Sharing() and s.kind == "player"
 		frame.dialog:Ask({ title = NS:L("rel_delete_dlg"), text = NS:L(shared and "rel_delete_shared_tip" or "rel_delete_dlg_text"),
@@ -356,9 +373,7 @@ local function BuildDetail(v)
 				RelationsFrame:RemoveSubject()
 				Say("rel_toast_removed")
 			end })
-	end, tip = function()
-		return R:Sharing() and view.subject and view.subject.kind == "player" and NS:L("rel_delete_shared_tip") or nil
-	end })
+	end, { icon = "person_off" })
 end
 
 local OPTIONS = {
@@ -371,109 +386,74 @@ local OPTIONS = {
 -- the consents of this window and the question each one keeps open (#178)
 local CONSENTS = { { "sharePlayers", "rel_opt_share", "share" }, { "proximity", "rel_opt_proximity", "proximity" } }
 
--- the options: a card of switches in two columns, then the two consents with what they do and the privacy note. A consent asks first
--- (the warning, then the confirmation after a moment): its switch stays off until the answer, and the words next to it say so.
+-- the cards of the switches, by what they are about (#492)
+local GROUPS = {
+	{ title = "rel_opts_npcs", icon = "forum", "npcAuto", "favours", "nicknames", "attraction", "eternalGrudge" },
+	{ title = "rel_opts_players", icon = "person_search", "proposePlayers", "autoRegisterPlayers", "recognizeTarget", "guidAid" },
+	{ title = "rel_opts_notices", icon = "record_voice_over", "levelNotices", "promiseNotices", "localNotices", "hostilityNotices", "companion", "letters" },
+}
+
+-- the options: the cards of switches, then the two consents with what they do and the privacy note. A consent asks first (the
+-- warning, then the confirmation after a moment): its switch stays off until the answer, and the words next to it say so.
 local function BuildOptions(v)
 	frame.optionsPage = W.ScrollArea(v)
 	frame.optionsPage:SetAllPoints(v)
-	local body, x = frame.optionsPage.body, W.CARD_PAD
-	frame.options = {}
-	local function Row(card, opt, cx, y, labelW, wordW, ask)
+	local body = frame.optionsPage.body
+	frame.options, frame.optionCards = {}, {}
+	local function Row(card, form, opt, ask)
 		local o = { key = opt[1], text = opt[2] }
-		o.label = Caption(card, cx, y, labelW)
-		o.switch = Place(W.Switch(card, { ask = ask, tip = function() return NS:L(opt[2] .. "_tip") end, words = function(on)
+		o.label = Caption(card)
+		o.switch = W.Switch(card, { ask = ask, tip = function() return NS:L(opt[2] .. "_tip") end, words = function(on)
 			local state = not on and opt[3] and NS.Consent:State(opt[3])
 			if state == "reading" or state == "ready" then return NS:L("consent_off_" .. state) end
 			return NS:L(on and "on" or "off")
-		end }), card, cx + labelW + 8, y)
-		o.switch.word:SetWidth(wordW)
+		end })
+		form:Add({ label = o.label, control = o.switch, want = function() return 50 + math.ceil(o.switch.word:GetStringWidth() or 0) end })
 		frame.options[#frame.options + 1] = o
 	end
-	frame.optionsCard = W.Card(body, { width = PAGE_W, icon = "handshake" })
-	local half = (PAGE_W - 2 * x - 24) / 2
-	for i, opt in ipairs(OPTIONS) do
-		Row(frame.optionsCard, opt, x + ((i - 1) % 2) * (half + 24), W.CARD_TOP + math.floor((i - 1) / 2) * ROW, half - 8 - 40 - 10 - 56, 56, function()
-			R:ChangeSetting(opt[1])
-			RelationsFrame:Refresh()
-		end)
+	local byKey = {}
+	for _, opt in ipairs(OPTIONS) do byKey[opt[1]] = opt end
+	for i, group in ipairs(GROUPS) do
+		local card = W.Card(body, { icon = group.icon })
+		local form = W.Form(card)
+		for _, key in ipairs(group) do
+			Row(card, form, byKey[key], function()
+				R:ChangeSetting(key)
+				RelationsFrame:Refresh()
+			end)
+		end
+		frame.optionCards[i] = card
 	end
-	frame.optionsCard:Fit(W.CARD_TOP + math.ceil(#OPTIONS / 2) * ROW)
-
-	frame.askCard = W.Card(body, { width = PAGE_W, icon = "privacy_tip" })
-	for i, opt in ipairs(CONSENTS) do
-		Row(frame.askCard, opt, x, W.CARD_TOP + (i - 1) * ROW, 240, PAGE_W - 2 * x - 240 - 8 - 40 - 10, function()
+	local card = W.Card(body, { icon = "privacy_tip" })
+	local form = W.Form(card)
+	frame.askCard = card
+	for _, opt in ipairs(CONSENTS) do
+		Row(card, form, opt, function()
 			-- #178: on in two steps, off in one
 			if opt[1] ~= "sharePlayers" then R:ChangeSetting(opt[1])
 			elseif R:Setting("sharePlayers") then R:StopSharing() else R:StartSharing() end
 			RelationsFrame:Refresh()
 		end)
 	end
-	local function Note(font, token)
-		local fs = W.Text(frame.askCard, font, token)
-		fs:SetWidth(PAGE_W - 2 * x)
-		return fs
-	end
-	frame.warning = Note("Body", "text-1")        -- the warning of the consent being asked, under its switch
-	frame.optionsHint = Note("Small", "text-2")   -- what the two consents do, then the privacy note
-	frame.privacy = Note("Small", "text-2")
+	frame.warning = W.Text(card, "Body", "text-1")               -- the warning of the consent being asked, under its switch
+	frame.optionsHint = W.Text(card, "body-small", "text-2")     -- what the two consents do, then the privacy note
+	frame.privacy = W.Text(card, "body-small", "text-2")
+	for _, fs in ipairs({ frame.warning, frame.optionsHint, frame.privacy }) do form:Add({ text = fs, gap = 8 }) end
+	frame.optionCards[#frame.optionCards + 1] = card
 end
 
-local function Build()
-	-- the shell (#187): hidden at once (#192), title bar, close box, Esc (#174), scale (#182)
-	frame = W.Window(UIParent, WIDTH, HEIGHT, "rel_title", { name = "AzerothUnspokenRelations", point = { "CENTER", 0, 10 },
-		refresh = function() RelationsFrame:Refresh() end })
-	-- closing the window (button, Esc, command, journal) keeps what was typed (#184); a question that was open is
-	-- cancelled (#190) and the message goes
-	frame:SetScript("OnHide", function()
-		CommitEdits()
-		if frame.dialog:IsShown() then frame.dialog:Hide() end
-		frame.snackbar:Dismiss()
-	end)
-
-	-- what the window keeps and what it never does: a privacy note, 12 units (#182)
-	frame.intro = W.Text(frame, "Small", "text-2")
-	frame.intro:SetPoint("TOPLEFT", 16, -W.TOP)
-	frame.intro:SetWidth(INNER)
-	-- the three views; the detail of a person belongs to the list
-	frame.tabBar = W.Tabs(frame, {}, function(id)
-		if not frame.syncing then RelationsFrame:ShowView(id) end
-	end)
-	frame.tabBar:SetWidth(INNER)
-	for _, t in ipairs({ { "list", "list" }, { "people", "person_search" }, { "options", "tune" } }) do frame.tabBar:AddTab(t[1], "", t[2]) end
-
+local function Build(host)
+	frame = host
+	RelationsFrame.frame = host
 	frame.views = {}
-	for _, v in ipairs({ { "list", BuildList }, { "people", BuildPeople }, { "detail", BuildDetail }, { "options", BuildOptions } }) do
+	for _, v in ipairs({ { "list", BuildList }, { "people", BuildPeople }, { "options", BuildOptions } }) do
 		local f = CreateFrame("Frame", nil, frame)
-		f:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -W.TOP)
-		f:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -16, FOOT)
+		f:SetAllPoints(frame)
 		f:Hide()
 		frame.views[v[1]] = f
 		v[2](f)
 	end
-
-	frame.stats = W.Text(frame, "Small", "text-2")
-	frame.stats:SetPoint("BOTTOMLEFT", 16, 62)
-	frame.stats:SetWidth(INNER)
-	if frame.stats.SetWordWrap then frame.stats:SetWordWrap(false) end
-
-	frame.export = W.Button(frame, { icon = "file_export", onClick = function() RelationsFrame:ShowExport() end })
-	frame.export:SetPoint("BOTTOMLEFT", 16, 14)
-	-- Forget everything asks through the Dialog; a destructive action, so the danger style
-	frame.reset = W.Button(frame, { kind = "danger", icon = "delete_sweep", onClick = function()
-		frame.dialog:Ask({ title = NS:L("rel_reset_dlg"), text = NS:L("rel_reset_dlg_text"), confirm = NS:L("rel_reset"),
-			cancel = NS:L("dlg_cancel"), danger = true, onConfirm = function()
-				R:Reset("all")
-				Say("rel_toast_reset")
-				RelationsFrame:Refresh()
-			end })
-	end })
-	frame.reset:SetPoint("LEFT", frame.export, "RIGHT", 8, 0)
-	frame.close = W.Button(frame, { kind = "outlined", onClick = function() RelationsFrame:Close() end })
-	frame.close:SetPoint("BOTTOMRIGHT", -16, 14)
-
-	frame.dialog = W.Dialog(frame, "AzerothUnspokenRelationsDialog", { width = 460 })
-	frame.snackbar = W.Snackbar(frame)
-	NS.Windows:Register(frame)   -- #181
+	BuildDetail(frame.views.list)
 	-- a question that opens (after the pause for reading) or expires changes the words without a click (#178)
 	NS.Consent:OnChange(function() RelationsFrame:Refresh() end)
 end
@@ -483,7 +463,26 @@ end
 ---------------------------------------------------------------------------
 local shownFilter   -- what the list showed: another filter starts from the top, the same one keeps its place (#371)
 
-local function RefreshList()
+-- the filters over a list `room` wide: the chips and the menu, the search field after them, or on another line
+local function PlaceFilters(v, room, top)
+	Put(frame.kindRow, v, 0, top)
+	local x, y = frame.kindRow:GetWidth() + 12, top
+	if x + 160 > room then x, y = 0, y + W.HEIGHT.small + 8 end
+	frame.labelSelect:SetWidth(math.min(200, room - x))
+	Put(frame.labelSelect, v, x, y)
+	x = x + frame.labelSelect:GetWidth() + 12
+	if x + 140 > room then x, y = 0, y + W.HEIGHT.small + 8 end
+	local w = math.min(240, room - x)
+	frame.search:SetWidth(w)
+	Put(frame.search, v, x == 0 and 0 or room - w, y)
+	return y + W.HEIGHT.small + 8
+end
+
+local function DrawTable(room)
+	local v, st = frame.views.list, R:Stats()
+	frame.intro:SetText(NS:L("rel_intro"))
+	Put(frame.intro, v, 0, 0)
+	local top = W.TextHeight(frame.intro, room) + 10
 	frame.kindRow:SetItems({ { id = "all", text = NS:L("rel_filter_all") }, { id = "npc", text = NS:L("rel_filter_npcs") },
 		{ id = "player", text = NS:L("rel_filter_players") } }, filter.kind or "all")
 	local labels = { { id = "any", text = NS:L("rel_filter_label_any") } }
@@ -491,8 +490,16 @@ local function RefreshList()
 	frame.labelSelect:SetChoices(labels)
 	frame.labelSelect:Select(filter.label or "any")
 	frame.search:SetHint(NS:L("rel_search"))
-	frame.search:SetWidth(math.min(240, INNER - frame.kindRow:GetWidth() - 12 - frame.labelSelect:GetWidth() - 12))
+	top = PlaceFilters(v, room, top)
+	frame.stats:SetText(NS:L("rel_summary", st.npcs, st.players, st.candidates))
+	frame.export:SetText(NS:L("rel_export"))
+	frame.reset:SetText(NS:L("rel_reset"))
+	frame.listFoot:SetSize(room, 1)
+	local foot = W.Foot(frame.listFoot, frame.stats, { frame.reset, frame.export }, room)
 	local t = frame.listTable
+	t:ClearAllPoints()
+	t:SetPoint("TOPLEFT", v, "TOPLEFT", 0, -top)
+	t:SetPoint("BOTTOMRIGHT", v, "BOTTOMLEFT", room, foot)
 	local titles = {}
 	for _, col in ipairs(t.columns) do titles[col.id] = NS:L("rel_col_" .. col.id) end
 	t:SetTitles(titles)
@@ -502,11 +509,24 @@ local function RefreshList()
 	shownFilter = now
 end
 
-local function RefreshPeople()
+local function DrawPeople(width)
+	local v = frame.views.people
 	frame.addLabel:SetText(NS:L("rel_add_player"))
 	frame.addBox:SetHint(NS:L("rel_add_hint"))
 	frame.addBtn:SetText(NS:L("rel_add_btn"))
 	frame.peopleNote:SetText(NS:L("rel_people_note"))
+	frame.addLabel:SetWidth(0)
+	local x = math.ceil(frame.addLabel:GetStringWidth() or 0) + 12
+	Put(frame.addLabel, v, 0, 8)
+	local top = 0
+	if x + 200 + 8 + frame.addBtn:GetWidth() > width then x, top = 0, 28 end
+	Put(frame.addBox, v, x, top)
+	frame.addBox:SetWidth(math.min(300, width - x - 8 - frame.addBtn:GetWidth()))
+	top = top + W.HEIGHT.small + 6
+	Put(frame.addSaid, v, x, top)
+	top = top + math.max((frame.addSaid:GetText() or "") ~= "" and W.TextHeight(frame.addSaid, width - x) or 0, 16) + 6
+	Put(frame.peopleNote, v, 0, top)
+	top = top + W.TextHeight(frame.peopleNote, width) + 10
 	-- the questions about identity (#112) come first: the user is asked, and nothing changes until they answer
 	local data = {}
 	for _, c in ipairs(R:IdentityList()) do
@@ -518,42 +538,28 @@ local function RefreshPeople()
 	end
 	local t = frame.peopleTable
 	t:ClearAllPoints()
-	t:SetPoint("TOPLEFT", frame.views.people, "TOPLEFT", 0, -(60 + math.ceil(frame.peopleNote:GetStringHeight() or 14) + 8))
-	t:SetPoint("BOTTOMRIGHT", frame.views.people, "BOTTOMRIGHT", 0, 0)
+	t:SetPoint("TOPLEFT", v, "TOPLEFT", 0, -top)
+	t:SetPoint("BOTTOMRIGHT", v, "BOTTOMRIGHT", 0, 0)
 	t:SetTitles({ name = NS:L("rel_col_name"), source = NS:L("rel_col_source") })
 	t:SetEmptyText(NS:L("rel_no_candidates"))
 	t:SetData(data)
 end
 
-local function RefreshOptions()
+local function DrawOptions(width)
 	for _, o in ipairs(frame.options) do
 		o.label:SetText(NS:L(o.text))
 		o.switch:SetOn(R:Setting(o.key), true)
 	end
-	frame.optionsCard:SetTitle(NS:L("rel_opts_card"))
+	for i, group in ipairs(GROUPS) do frame.optionCards[i]:SetTitle(NS:L(group.title)) end
 	frame.askCard:SetTitle(NS:L("rel_opts_ask"))
 	local text
 	for _, c in ipairs(CONSENTS) do
 		if NS.Consent:IsOpen(c[3]) then text = NS:L("consent_" .. c[3] .. "_text") end
 	end
 	frame.warning:SetText(text or "")
-	frame.warning:SetShown(text ~= nil)
 	frame.optionsHint:SetText(NS:L("rel_options_hint"))
 	frame.privacy:SetText(NS:L("rel_privacy"))
-	local y = W.CARD_TOP + #CONSENTS * ROW + 4
-	for _, fs in ipairs({ frame.warning, frame.optionsHint, frame.privacy }) do
-		if fs:IsShown() then
-			fs:ClearAllPoints()
-			Place(fs, frame.askCard, W.CARD_PAD, y)
-			y = y + math.ceil(fs:GetStringHeight() or 14) + 10
-		end
-	end
-	frame.askCard:Fit(y - 10)
-	local body = frame.optionsPage.body
-	Place(frame.optionsCard, body, 0, 0)
-	frame.askCard:ClearAllPoints()
-	Place(frame.askCard, body, 0, frame.optionsCard:GetHeight() + 12)
-	frame.optionsPage:SetContentHeight(frame.optionsCard:GetHeight() + 12 + frame.askCard:GetHeight())
+	frame.optionsPage:SetContentHeight(W.Grid(frame.optionsPage.body, frame.optionCards, width - W.SCROLL_LANE) + 4)
 end
 
 -- what the addon observed of a player, or knows of an NPC: the key of the title, a line, the facts
@@ -580,35 +586,20 @@ local function SeenTexts(s, rec, info)
 		#facts > 0 and (NS:L("rel_seen_facts") .. "\n" .. table.concat(facts, "\n")) or ""
 end
 
--- the card of what the user chose: the axes in use, the label, the feelings, one under the other
-local function RefreshUser(user, info)
-	local card, x, y = frame.dUser, W.CARD_PAD, W.CARD_TOP
-	card:SetTitle(NS:L("rel_section_user"))
-	local function Line(title, control)
-		if title then
-			title:ClearAllPoints()
-			Place(title, card, x, y + 8)
-		end
-		control:ClearAllPoints()
-		Place(control, card, x + CAPTION_W, y)
-		y = y + ROW
-	end
+-- the part of what the user chose: the axes in use, the label, the feelings
+local function FillUser(user, info)
+	frame.dUser:SetTitle(NS:L("rel_section_user"))
 	local active = {}
 	for _, a in ipairs(R:ActiveAxes()) do active[a.id] = true end
 	for _, row in ipairs(axisRows) do
-		local on = active[row.axis] == true
-		for _, w in ipairs({ row.label, row.slider, row.value }) do w:SetShown(on) end
-		if on then
+		row.active = active[row.axis] == true
+		if row.active then
 			local value = info.axes[row.axis] or 0
 			row.label:SetText(R:AxisName(row.axis))
 			row.slider:SetQuiet(value)
 			row.value:SetText(tostring(math.floor(value + 0.5)))
-			row.value:ClearAllPoints()
-			row.value:SetPoint("TOPRIGHT", card, "TOPRIGHT", -x, -(y + 8))
-			Line(row.label, row.slider)
 		end
 	end
-	y = y + 4
 	frame.dLabelTitle:SetText(NS:L("rel_label"))
 	local labels = { { id = "auto", text = NS:L("rel_label_auto", info.derived and R:LabelName(info.derived) or "?") } }
 	for i, id in ipairs(R:LabelIds()) do labels[i + 1] = { id = id, text = R:LabelName(id) } end
@@ -617,10 +608,8 @@ local function RefreshUser(user, info)
 	frame.dLabel:SetHint(own)
 	frame.dLabel:SetChoices(labels)
 	frame.dLabel:Select(not own and (user.label or "auto") or nil)
-	Line(frame.dLabelTitle, frame.dLabel)
 	frame.dCustom:SetHint(NS:L("rel_custom_hint"))
 	if not frame.dCustom:HasFocus() then frame.dCustom:SetText(own or "") end   -- a box being typed in keeps its draft (#184)
-	Line(nil, frame.dCustom)
 
 	-- the second feeling and the typical axes need a first one: the field says so (#458)
 	local first = info.feelings[1] ~= nil
@@ -634,30 +623,25 @@ local function RefreshUser(user, info)
 		sel:SetChoices(list)
 		sel:Select((slot == 1 or first) and (info.feelings[slot] or "none") or nil)
 		sel:SetEnabled(slot == 1 or first)
-		Line(slot == 1 and frame.dFeelingTitle or nil, sel)
 	end
 	frame.dPreset:SetText(NS:L("rel_feeling_preset"))
 	frame.dPreset:SetEnabled(first)
-	Line(nil, frame.dPreset)
-	card:Fit(y - 4)
 end
 
-local function RefreshDetail()
-	local s = view.subject
-	local rec = s and R:Get(s.kind, s.key)
-	if not rec then
-		RelationsFrame:ShowView("list")
-		return
-	end
+local function DrawSheet(rec, width)
+	local s, sheet = subject, frame.sheet
 	local user, info = R.UserOf(rec), R:Resolve(s.kind, rec)
-	local shared = s.kind == "player" and R:Sharing()
+	sheet:ClearAllPoints()
+	sheet:SetPoint("TOPRIGHT", frame.views.list, "TOPRIGHT", 0, 0)
+	sheet:SetPoint("BOTTOMRIGHT", frame.views.list, "BOTTOMRIGHT", 0, 0)
+	sheet:SetWidth(width)
+	local inner = width - 2 * sheet.pad
 	frame.dTitle:SetText(("%s  %s"):format(R:DisplayName(s.kind, s.key), Muted("(" .. NS:L("rel_kind_" .. s.kind) .. ")")))
 	frame.dSummary:SetText(("%s: %s   %s: %s (%d)"):format(NS:L("rel_col_label"), info.text, NS:L("rel_col_disposition"),
 		info.dispositionText, math.floor(info.dispositionValue + 0.5)))
-	frame.dScope:SetShown(shared)
 	frame.dScope:SetChoices({ { id = "shared", text = NS:L("rel_scope_btn_shared") }, { id = "character", text = NS:L("rel_scope_btn_character") } })
-	if shared then frame.dScope:Select(R:ScopeOf(s.key) == "shared" and "shared" or "character") end
-	RefreshUser(user, info)
+	if s.kind == "player" and R:Sharing() then frame.dScope:Select(R:ScopeOf(s.key) == "shared" and "shared" or "character") end
+	FillUser(user, info)
 
 	frame.dSees:SetTitle(NS:L("rel_traits_title"))
 	for trait, sel in pairs(frame.dTraits) do
@@ -681,108 +665,90 @@ local function RefreshDetail()
 	frame.dSeen:SetTitle(NS:L(title))
 	frame.dSeenLine:SetText(line)
 	frame.dSeenFacts:SetText(facts)
-	frame.dSeen:Fit(W.CARD_TOP + math.max(math.ceil(frame.dSeenLine:GetStringHeight() or 14),
-		facts ~= "" and math.ceil(frame.dSeenFacts:GetStringHeight() or 0) or 0))
 
-	-- the cards: two beside each other, the third under the taller one
-	local body, tall = frame.page.body, math.max(frame.dUser:GetHeight(), frame.dSees:GetHeight())
-	Place(frame.dUser, body, 0, 0)
-	Place(frame.dSees, body, COL_W + 12, 0)
-	frame.dSeen:ClearAllPoints()
-	Place(frame.dSeen, body, 0, tall + 12)
-	frame.page:SetContentHeight(tall + 12 + frame.dSeen:GetHeight())
-end
-
--- the footer: Export and Forget everything for the lists; for a person Back, Forget observations (players), End the romance (the
--- beloved), Remove person; Close always
-local function Footer(detail)
-	local s = view.subject
-	local isPlayer = detail and s and s.kind == "player"
-	local beloved = detail and s and s.kind == "npc" and NS.Romance ~= nil and NS.Romance:Beloved() == s.key
-	frame.export:SetText(NS:L("rel_export"))
-	frame.reset:SetText(NS:L("rel_reset"))
-	frame.close:SetText(NS:L("rel_close"))
-	frame.dBack:SetText(NS:L("rel_back"))
+	-- the actions: Forget observations (players), End the romance (the beloved), Remove person
 	frame.dForget:SetText(NS:L("rel_forget"))
 	frame.dEndRomance:SetText(NS:L("rel_rom_end"))
 	frame.dDelete:SetText(NS:L("rel_delete"))
-	frame.export:SetShown(not detail)
-	frame.reset:SetShown(not detail)
-	local x = 8
-	for _, b in ipairs({ { frame.dBack, detail }, { frame.dForget, isPlayer }, { frame.dEndRomance, beloved }, { frame.dDelete, detail } }) do
-		b[1]:SetShown(b[2] and true or false)
-		if b[2] then
-			b[1]:ClearAllPoints()
-			b[1]:SetPoint("BOTTOMLEFT", x, 14)
-			x = x + b[1]:GetWidth() + 8
-		end
-	end
+	frame.dForget:SetShown(s.kind == "player")
+	frame.dEndRomance:SetShown(s.kind == "npc" and NS.Romance ~= nil and NS.Romance:Beloved() == s.key)
+	local acts = {}
+	for _, b in ipairs({ frame.dForget, frame.dEndRomance, frame.dDelete }) do if b:IsShown() then acts[#acts + 1] = b end end
+	local foot = W.Flow(frame.sheetFoot, acts, inner, 0, 0)
+	frame.sheetFoot:SetSize(inner, foot)
+
+	local header = 16 + W.TextHeight(frame.dTitle, inner - 40) + 4 + W.TextHeight(frame.dSummary, inner) + 12
+	frame.page:ClearAllPoints()
+	frame.page:SetPoint("TOPLEFT", sheet, "TOPLEFT", sheet.pad, -header)
+	frame.page:SetPoint("BOTTOMRIGHT", sheet, "BOTTOMRIGHT", -sheet.pad + W.SCROLL_LANE, 16 + foot + 12)
+	frame.page:SetContentHeight(W.Grid(frame.page.body, frame.cards, inner) + 4)
 end
 
----Redraws the window (if it is open).
-function RelationsFrame:Refresh()
-	if not frame or not frame:IsShown() then return end
-	frame.title:SetText(NS:L("rel_title"))
-	frame.intro:SetText(NS:L("rel_intro"))
-	-- #182: the tabs sit under the intro, whatever its number of lines, and the views under the tabs
-	local top = W.TOP + math.ceil(frame.intro:GetStringHeight() or 28) + 4
-	local bar, st = frame.tabBar, R:Stats()
-	bar:ClearAllPoints()
-	bar:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
-	top = top + W.TAB_HEIGHT + 12
-	bar:SetMoreText(NS:L("tab_more"))
-	bar:SetTabText("list", NS:L("rel_tab"))
-	bar:SetTabText("people", NS:L("rel_tab_people"))
-	bar:SetTabText("options", NS:L("rel_tab_options"))
-	bar:SetBadge("people", st.candidates + st.identity)   -- the suggestions and the questions that wait
-	frame.syncing = true
-	bar:Select(view.name == "detail" and "list" or view.name)
-	frame.syncing = false
-	local listed = view.name == "list" or view.name == "people"
-	for name, v in pairs(frame.views) do
-		v:ClearAllPoints()
-		v:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
-		v:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -16, listed and FOOT or 62)
-		v:SetShown(name == view.name)
-	end
-	frame.stats:SetShown(listed)
-	frame.stats:SetText(NS:L("rel_summary", st.npcs, st.players, st.candidates))
-	Footer(view.name == "detail")
-	if view.name == "list" then RefreshList()
-	elseif view.name == "people" then RefreshPeople()
-	elseif view.name == "options" then RefreshOptions()
-	else RefreshDetail() end
+local LIST_PARTS = { "intro", "kindRow", "labelSelect", "search", "listTable", "stats", "export", "reset" }
+
+local function DrawList(width)
+	local rec = subject and R:Get(subject.kind, subject.key)
+	if not rec then subject = nil end   -- the person is gone: the list alone
+	local beside = width >= BESIDE
+	local list = not rec or beside
+	for _, key in ipairs(LIST_PARTS) do frame[key]:SetShown(list) end
+	if list then DrawTable(rec and width - SHEET_W - 16 or width) end
+	frame.sheet:SetShown(rec ~= nil)
+	if rec then DrawSheet(rec, beside and SHEET_W or width) end
 end
+
+local function Draw(page, width)
+	for name, v in pairs(frame.views) do v:SetShown(name == page) end
+	if page == "people" then DrawPeople(width) elseif page == "options" then DrawOptions(width) else DrawList(width) end
+end
+
+Shell:Register({ id = "relations", label = "nav_relations", icon = "handshake", build = Build, draw = Draw,
+	pages = function()
+		local st = R:Stats()
+		return {
+			{ id = "list", label = NS:L("rel_tab_list"), icon = "list" },
+			{ id = "people", label = NS:L("rel_tab_people"), icon = "person_search", badge = st.candidates + st.identity },   -- what waits
+			{ id = "options", label = NS:L("rel_tab_options"), icon = "tune" },
+		}
+	end,
+	leave = function()   -- what was typed is kept (#184), the person is closed
+		CommitEdits()
+		subject = nil
+	end })
+
+---Draws the page again, when it is on screen.
+function RelationsFrame:Refresh() Shell:Redraw("relations") end
 
 ---------------------------------------------------------------------------
 -- Actions (the same as the buttons: the tests and the commands call them directly)
 ---------------------------------------------------------------------------
----@param name "list"|"people"|"options"|"detail"
-function RelationsFrame:ShowView(name)
-	CommitEdits()
-	view.name = name
-	if frame and frame.dialog:IsShown() then frame.dialog:Hide() end
-	if name ~= "detail" then view.subject = nil end
-	self:Refresh()
-end
-
----Apre il dettaglio di una relazione.
+---Opens the sheet of a person beside the list.
 ---@param kind AURelationKind
 ---@param key integer|string
+---@return boolean
 function RelationsFrame:SelectSubject(kind, key)
 	if not R:Get(kind, key) then return false end
+	if not self:IsOpen() or Shell:PageOf("relations") ~= "list" then
+		if not Shell:Open("relations", "list") then return false end
+	end
 	-- a draft typed for the person on screen stays with that person, never with the next one (#184)
 	CommitEdits()
-	local s = view.subject
-	if frame and not (s and s.kind == kind and s.key == key) then frame.page:SetOffset(0) end   -- another person: from the top
-	view.subject = { kind = kind, key = key }
-	view.name = "detail"
-	if frame and frame.dialog:IsShown() then frame.dialog:Hide() end
+	local s = subject
+	if not (s and s.kind == kind and s.key == key) then frame.page:SetOffset(0) end   -- another person: from the top
+	subject = { kind = kind, key = key }
+	if frame.dialog:IsShown() then frame.dialog:Hide() end
 	self:Refresh()
 	return true
 end
 
----L'utente sceglie di aggiungere un giocatore (un candidato o un nome scritto): l'unico modo per entrarci.
+---Back to the list alone.
+function RelationsFrame:CloseSubject()
+	CommitEdits()
+	subject = nil
+	self:Refresh()
+end
+
+---The user chooses to add a player (a candidate or a name that was typed): the only way in.
 ---@param name string
 ---@return boolean ok
 function RelationsFrame:AddPlayer(name)
@@ -800,7 +766,10 @@ function RelationsFrame:AddPlayer(name)
 	local said = NS:L(why == "exists" and "rel_exists" or "rel_add_failed", name, NS:L("rel_why_" .. tostring(why)))
 	NS:Print(said)
 	-- #507: the reason stays on the page, under the field, until the name changes
-	if frame then W.Say(frame.addSaid, said, why == "exists" and "warn" or "err") end
+	if frame then
+		W.Say(frame.addSaid, said, why == "exists" and "warn" or "err")
+		self:Refresh()
+	end
 	return false
 end
 
@@ -817,109 +786,41 @@ function RelationsFrame:AnswerIdentity(key, yes)
 end
 
 function RelationsFrame:RemoveSubject()
-	local s = view.subject
+	local s = subject
+	subject = nil
 	if s then R:Remove(s.kind, s.key) end
-	view.subject = nil
-	self:ShowView("list")
+	self:Refresh()
 end
 
 ---@return boolean
-function RelationsFrame:IsOpen()
-	return frame ~= nil and frame:IsShown()
-end
+function RelationsFrame:IsOpen() return Shell:IsOn("relations") end
 
----@return string? view list | people | options | detail
+---@return string? view list | people | options | detail (the list with a person open)
 function RelationsFrame:CurrentView()
-	return frame and view.name or nil
+	if not frame then return nil end
+	return subject and "detail" or Shell:PageOf("relations")
 end
 
 ---@param where? "list"|"people"|"options"|{kind: string, key: any}
 ---@return boolean opened
 function RelationsFrame:Open(where)
-	if not frame then
-		local ok, err = pcall(Build)
-		if not ok then
-			frame = nil
-			NS.Diagnostics:Error("relations:ui", tostring(err))
-			return false
-		end
-	end
-	if frame.dialog:IsShown() then frame.dialog:Hide() end   -- a question left over from before is cancelled (#190)
-	frame:Show()
 	if type(where) == "table" then
-		if not self:SelectSubject(where.kind, where.key) then self:ShowView("list") end
-	elseif where == "people" or where == "list" or where == "options" then
-		self:ShowView(where)
-	else
-		self:Refresh()
+		if not Shell:Open("relations", "list") then return false end
+		if not self:SelectSubject(where.kind, where.key) then self:CloseSubject() end
+		return true
 	end
-	return true
+	if where and self:IsOpen() and subject then self:CloseSubject() end
+	return Shell:Open("relations", where)
 end
 
 function RelationsFrame:Close()
-	if frame then frame:Hide() end
+	if self:IsOpen() then Shell:Close() end
 end
 
----Opens or closes the window. false if it cannot be built (the commands fall back to text).
+---Opens the window on Relationships, or closes it. false if it cannot be built (the commands fall back to text).
 ---@return boolean handled
-function RelationsFrame:Toggle()
-	if self:IsOpen() then
-		self:Close()
-		return true
-	end
-	return self:Open()
-end
+function RelationsFrame:Toggle() return Shell:Toggle("relations") end
 
----The text to copy (in the journal's export window).
+---The relationships as a text to select and copy.
 ---@return boolean opened
-function RelationsFrame:ShowExport()
-	if not NS.JournalFrame then return false end
-	return NS.JournalFrame:ShowExport(R:ExportText(), "rel_export")
-end
-
----------------------------------------------------------------------------
--- The journal hosts two tabs: the relationships and the people met
----------------------------------------------------------------------------
-if NS.JournalFrame then
-	NS.JournalFrame:RegisterTab("relations", { label = "rel_tab", icon = "handshake", empty = "rel_empty", note = "rel_journal_note",
-		rows = function()
-		local out = {}
-		for i, row in ipairs(R:Rows({ sort = "last" })) do
-			if i > 200 then break end
-			local kind, key = row.kind, row.key
-			table.insert(out, {
-				text = ("%s  %s  %s"):format(row.name, row.info.text, Muted(("%s (%d)"):format(row.info.dispositionText,
-					math.floor(row.info.dispositionValue + 0.5)))),
-				actions = { { label = NS:L("act_open"), tip = NS:L("rel_open_tip"), fn = function()
-					RelationsFrame:Open({ kind = kind, key = key })
-				end } },
-			})
-		end
-		return out
-	end })
-	NS.JournalFrame:RegisterTab("people", { label = "rel_tab_people", icon = "person_search", empty = "rel_no_candidates", note = "rel_people_note",
-		rows = function()
-		local out = {}
-		for _, it in ipairs(R:IdentityList()) do
-			local key = it.key
-			table.insert(out, {
-				text = it.kind == "renamed" and NS:L("rel_id_renamed", key, it.newKey) or NS:L("rel_id_guid", key),
-				actions = {
-					{ label = NS:L("act_add"), tip = NS:L("rel_id_accept_" .. it.kind .. "_tip"), fn = function() RelationsFrame:AnswerIdentity(key, true) end },
-					{ label = NS:L("act_dismiss"), tip = NS:L("rel_id_keep_tip"), fn = function() RelationsFrame:AnswerIdentity(key, false) end },
-				},
-			})
-		end
-		for _, c in ipairs(R:Candidates()) do
-			local key = c.key
-			table.insert(out, {
-				text = ("%s  %s"):format(key, Muted(NS:L("rel_src_" .. c.source))),
-				actions = {
-					{ label = NS:L("act_add"), tip = NS:L("rel_cand_add_tip"), fn = function() RelationsFrame:AddPlayer(key) end },
-					{ label = NS:L("act_dismiss"), tip = NS:L("rel_cand_dismiss_tip"), fn = function() R:Dismiss(key) end },
-				},
-			})
-		end
-		return out
-	end })
-end
+function RelationsFrame:ShowExport() return Shell:ShowExport(R:ExportText(), "rel_export") end

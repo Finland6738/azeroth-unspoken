@@ -10,7 +10,7 @@ local Engine, Config, R, LM = NS.Engine, NS.Config, NS.Relationships, NS.LivingM
 local Director, Narrator, RelationsFrame = NS.Director, NS.Narrator, NS.RelationsFrame
 
 local DAY = 86400
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 
 local function Guid(id) return ("Creature-0-3134-0-6-%d-0000A2E9A1"):format(id) end
 local function Near(a, b, eps) return type(a) == "number" and math.abs(a - b) <= (eps or 0.01) end
@@ -398,7 +398,7 @@ T.run("the Relationships window shows the level, the temperament and the first m
 		P.zone, P.level = "Elwynn Forest", 7
 		Talk(295, "Innkeeper Farley")
 		RelationsFrame:Open({ kind = "npc", key = 295 })
-		local frame = _G[ROOT]
+		local frame = NS.RelationsFrame.frame
 		T.ok(frame.dSeen:IsShown() and frame.dSeen.title:GetText() == NS:L("rel_section_npc"), lang .. ": the NPC block")
 		local line = frame.dSeenLine:GetText()
 		T.ok(line:find(NS:L("rel_level_line", 5, 9, R:DispositionName("neutral"), R:DispositionName("acquaintance"), 0):sub(1, 12), 1, true) ~= nil,

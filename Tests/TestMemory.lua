@@ -958,7 +958,8 @@ local function Run(cmd)
 	return table.concat(out, " | ")
 end
 
-local function JFrame() return _G.AzerothUnspokenJournal end
+local function JFrame() return NS.JournalFrame.frame end
+local function Tabs() return NS.Shell.parts.tabs.journal end   -- the row of the window (UI-AC3)
 
 -- UI-5: what is seen in the window: the title bar, the tabs, the rows of the table (they are descendants), the dialog and
 -- the toast when they are open (Tests/MockWoWAPI.lua: VISIBLE_TEXTS, VISIBLE_BUTTONS walk the shown frames only)
@@ -988,7 +989,8 @@ T.run("/au journal: finestra, schede, elenco", function()
 	T.ok(f ~= nil and f:IsShown(), "la finestra si apre")
 	T.ok(NS.JournalFrame:IsOpen(), "IsOpen")
 	local text = AllText(f)
-	T.ok(text:find("DIARIO DEL PERSONAGGIO", 1, true), "titolo in italiano")
+	T.eq(NS.Shell.parts.name:GetText(), "Diario", "il nome della destinazione, in italiano")
+	T.eq(_G.AzerothUnspokenWindow.title:GetText(), "AZEROTH UNSPOKEN", "la barra del titolo dice l'addon")
 	T.ok(text:find("Prima visita: Elwynn Forest", 1, true), "il ricordo di prima visita")
 	T.ok(text:find("Morte: Elwynn Forest", 1, true), "il ricordo di morte")
 	T.ok(text:find("Livello raggiunto 10", 1, true), "il livello")
@@ -996,13 +998,13 @@ T.run("/au journal: finestra, schede, elenco", function()
 	T.ok(text:find("%d%d%d%d%-%d%d%-%d%d"), "la data")
 	-- the tabs (W.Tabs: one button per section, its label is the button's own text)
 	local byText = {}
-	for _, b in pairs(f.tabBar.buttons) do byText[b.label:GetText()] = b end
-	T.ok(byText["Ricordi"] and byText["Luoghi"] and byText["Flag"] and byText["Sessione"], "quattro schede")
+	for _, b in pairs(Tabs().buttons) do byText[b.label:GetText()] = b end
+	T.ok(byText["Ricordi"] and byText["Luoghi"] and byText["Fatti"] and byText["Sessione"], "quattro schede")
 	byText["Luoghi"]:Click()
 	text = AllText(f)
 	T.ok(text:find("Elwynn Forest", 1, true) and text:find("Westfall", 1, true), "i luoghi visitati")
 	T.ok(text:find("2 visite", 1, true), "il numero di visite")
-	byText["Flag"]:Click()
+	byText["Fatti"]:Click()
 	text = AllText(f)
 	T.ok(text:find("first_death", 1, true) and text:find("level_10", 1, true), "i flag")
 	byText["Sessione"]:Click()
@@ -1012,11 +1014,11 @@ T.run("/au journal: finestra, schede, elenco", function()
 	T.eq(#Buttons(f, "Elimina"), 0, "la sessione non ha pulsanti di cancellazione")
 	-- si richiude con lo stesso comando
 	Run("journal")
-	T.ok(not f:IsShown(), "lo stesso comando la chiude")
+	T.ok(not f:IsVisible() and not NS.MainWindow:IsOpen(), "lo stesso comando la chiude")
 	Run("journal")
-	T.ok(f:IsShown(), "di nuovo aperta")
+	T.ok(f:IsVisible(), "di nuovo aperta")
 	Run("diary")
-	T.ok(f:IsShown(), "diary non è un comando: la finestra resta com'è")
+	T.ok(f:IsVisible(), "diary non è un comando: la finestra resta com'è")
 	Run("journal")
 	NS.JournalFrame:Close()
 end)
@@ -1064,7 +1066,7 @@ T.run("diario: cancellazione e permanenza dai pulsanti", function()
 	NS.JournalFrame:Open("flags")
 	local flags = Count(Data().flags)
 	Buttons(f, "Togli")[1]:Click()
-	T.ok(Count(Data().flags) == flags and f.dialog.title:GetText() == "Togliere questo flag?", "flag: chiede conferma")
+	T.ok(Count(Data().flags) == flags and f.dialog.title:GetText() == "Togliere questo fatto?", "fatto: chiede conferma")
 	DialogConfirm(f)
 	T.eq(Count(Data().flags), flags - 1, "il flag è tolto")
 	NS.JournalFrame:Close()
@@ -1092,9 +1094,9 @@ T.run("diario: molte righe, scorrimento e ordine (UI-5)", function()
 	T.ok(tbl:VisibleRows()[1].data.t ~= firstT, "un secondo clic inverte")
 	-- la scelta resta alla scheda: un'altra scheda parte senza ordine, tornando si ritrova
 	local id, desc = tbl:GetSort()
-	f.tabBar.buttons.places:Click()
+	Tabs().buttons.places:Click()
 	T.eq(tbl:GetSort(), nil, "un'altra scheda parte senza ordine")
-	f.tabBar.buttons.memories:Click()
+	Tabs().buttons.memories:Click()
 	local id2, desc2 = tbl:GetSort()
 	T.ok(id2 == id and desc2 == desc, "tornando alla scheda l'ordine scelto è quello di prima")
 	-- ordinare per voce: alfabetico senza i codici del colore
@@ -1137,28 +1139,29 @@ end)
 T.run("diario: esportazione testuale manuale", function()
 	Populate()
 	T.ok(NS.JournalFrame:ShowExport(), "la finestra di esportazione si apre")
-	local ex = _G.AzerothUnspokenJournalExport
-	T.ok(ex ~= nil and ex:IsShown() and NS.JournalFrame:IsExportOpen(), "visibile")
+	local ex = _G.AzerothUnspokenExport
+	T.ok(ex ~= nil and ex:IsShown() and NS.Shell:IsExportOpen(), "visibile")
 	local text = ex.box:GetText()
 	T.ok(text:find("diario di Garrosh", 1, true), "intestazione con il nome: " .. text:sub(1, 80))
-	T.ok(text:find("== Ricordi (", 1, true) and text:find("== Luoghi (", 1, true) and text:find("== Flag (", 1, true), "le tre sezioni")
+	T.ok(text:find("== Ricordi (", 1, true) and text:find("== Luoghi (", 1, true) and text:find("== Fatti (", 1, true), "le tre sezioni")
 	T.ok(text:find("Prima visita: Elwynn Forest", 1, true) and text:find("Morte: Elwynn Forest", 1, true), "i ricordi")
 	T.ok(text:find("first_death", 1, true), "i flag")
 	T.ok(text:find("2 visite", 1, true), "i luoghi")
 	T.ok(not text:find("\r", 1, true), "fine riga LF")
 	T.ok(ex.box:HasFocus() and ex.area:GetText() == text, "il testo è pronto da copiare")
-	T.ok(ex.snackbar:IsShown() and ex.snackbar:GetFrameStrata() == ex:GetFrameStrata(), "l'avviso sta sopra la finestra, non dietro")
+	T.eq(ex.said:GetText(), "Testo selezionato: premi Ctrl+C per copiarlo.", "e la finestra lo dice")
 	-- sola lettura: ciò che si scrive viene rimesso com'era
 	ex.box._s.text = "cancellato"
 	ex.box.scripts.OnTextChanged(ex.box, true)
 	T.eq(ex.box:GetText(), text, "il testo digitato dall'utente viene ripristinato")
 	ex.box.scripts.OnEscapePressed(ex.box)
-	T.ok(not ex:IsShown(), "Esc chiude")
+	T.ok(not ex:IsShown() and not NS.MainWindow:IsOpen(), "Esc chiude, e con il testo se ne va la finestra aperta solo per lui")
 	-- anche dal diario e dal comando
 	NS.JournalFrame:Open("memories")
 	Buttons(JFrame(), "Esporta")[1]:Click()
 	T.ok(ex:IsShown(), "dal pulsante Esporta")
 	ex:Hide()
+	T.ok(NS.JournalFrame:IsOpen(), "chiuso il testo, il diario resta")
 	Run("journal export")
 	T.ok(ex:IsShown(), "da /au journal export")
 	ex:Hide()
@@ -1184,10 +1187,10 @@ T.run("/au journal: sottocomandi", function()
 	out = Run("journal flag")
 	T.ok(out:find("first_death", 1, true), "elenco dei flag")
 	out = Run("journal flag scena_9")
-	T.ok(out:find("flag impostato: scena_9", 1, true) and LM:HasFlag("scena_9"), "imposta un flag")
+	T.ok(out:find("fatto annotato: scena_9", 1, true) and LM:HasFlag("scena_9"), "imposta un flag")
 	T.eq(Data().flags.scena_9.source, "user", "origine: utente")
 	out = Run("journal flag scena_9")
-	T.ok(out:find("flag tolto: scena_9", 1, true) and not LM:HasFlag("scena_9"), "lo toglie")
+	T.ok(out:find("fatto tolto: scena_9", 1, true) and not LM:HasFlag("scena_9"), "lo toglie")
 	out = Run("journal flag non@valido")
 	T.ok(out:find("non valido", 1, true) and not LM:HasFlag("non@valido"), "nome non valido")
 	-- permanente ed elimina
@@ -1266,9 +1269,9 @@ T.run("diario: pulsante Dimentica tutto con conferma (Dialog)", function()
 	reset:Click()
 	T.eq(#Data().entries, n, "il clic non cancella: chiede")
 	T.ok(f.dialog:IsShown() and f.dialog.title:GetText() == "Dimenticare tutto?", "il dialogo")
-	T.ok(AllText(f):find("Non si può annullare", 1, true), "e dice che non si annulla")
-	PRESS_ESCAPE()
-	T.ok(not f.dialog:IsShown() and #Data().entries == n, "Esc annulla")
+	T.ok(f.dialog.text:GetText():find("Non si può annullare", 1, true), "e dice che non si annulla")
+	PRESS_KEY(f.dialog, "ESCAPE")
+	T.ok(not f.dialog:IsShown() and #Data().entries == n and NS.JournalFrame:IsOpen(), "Esc annulla, e la finestra resta")
 	reset:Click()
 	f.dialog.cancel:Click()
 	T.eq(#Data().entries, n, "Annulla non cancella nulla")
@@ -1309,15 +1312,14 @@ end)
 
 T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerimento (#179, #180)", function()
 	Populate()
-	local function Y(w) return -(select(5, w:GetPoint())) end
-	local function X(w) return (select(4, w:GetPoint())) end
 	for _, lang in ipairs({ "it", "en" }) do
 		NS.db.locale = lang
 		for _, t in ipairs(JournalFrame.tabs) do
 			NS.JournalFrame:Open(t.id)
 			FINISH_ANIMATIONS()   -- the bar slid under the tab: it rests there at the end
 			local f = JFrame()
-			local bar = f.tabBar
+			local bar = Tabs()
+			local window = _G.AzerothUnspokenWindow
 			-- ogni scheda è larga quanto il suo testo e sta nella finestra; la scelta non è solo un colore: la barra
 			-- di 3 unità sta sotto la scheda scelta, e solo lì
 			T.eq(bar:Active(), t.id, lang .. ": la scheda scelta è " .. t.id)
@@ -1327,23 +1329,23 @@ T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerime
 				if b then
 					T.eq(b.label:GetText(), NS:L(u.label), lang .. ": " .. u.id .. " con il suo testo, senza segni aggiunti")
 					T.ok(b:GetWidth() >= #NS:L(u.label) * 6 + 20, lang .. ": " .. u.id .. " larga quanto il testo")
-					T.ok(X(b) + b:GetWidth() <= f:GetWidth() - 32, lang .. ": " .. u.id .. " dentro la finestra")
+					T.ok(b:GetRight() <= window:GetRight() - 16, lang .. ": " .. u.id .. " dentro la finestra")
 				end
 			end
 			T.ok(bar.indicator:IsShown() and bar.indicator:GetLeft() >= bar.buttons[t.id]:GetLeft() and bar.indicator:GetRight() <= bar.buttons[t.id]:GetRight(), lang .. ": " .. t.id .. ": la barra sta sotto la scheda scelta")
-			T.ok(bar:Width() <= f:GetWidth() - 32, lang .. ": le schede stanno in una riga (" .. bar:Width() .. ")")
-			local tabsBottom = Y(bar) + bar:GetHeight()
+			T.ok(bar:Width() <= bar:GetWidth(), lang .. ": le schede stanno in una riga (" .. bar:Width() .. ")")
+			local tabsBottom = bar:GetBottom()
 			-- la nota sta su una riga propria, tra le schede e la tabella
 			local list = f.table:IsShown() and f.table or f.sheet   -- a page read in order is a Sheet
 			T.ok(f.table:IsShown() ~= f.sheet:IsShown(), lang .. ": " .. t.id .. ": una tabella o una pagina, mai tutte e due")
-			local tblTop = -(list._s.points[1][5])   -- its first anchor is the top left corner
+			local tblTop = list:GetTop()
 			if t.note then
-				T.ok(f.note:IsShown() and Y(f.note) >= tabsBottom, lang .. ": " .. t.id .. ": la nota sotto le schede (" .. Y(f.note) .. ", " .. tabsBottom .. ")")
-				T.ok(tblTop >= Y(f.note) + f.note:GetStringHeight(), lang .. ": " .. t.id .. ": la tabella sotto la nota")
+				T.ok(f.note:IsShown() and f.note:GetTop() <= tabsBottom, lang .. ": " .. t.id .. ": la nota sotto le schede")
+				T.ok(tblTop <= f.note:GetTop() - f.note:GetStringHeight(), lang .. ": " .. t.id .. ": la tabella sotto la nota")
 			else
 				T.ok(not f.note:IsShown(), lang .. ": " .. t.id .. ": nessuna nota")
 			end
-			T.ok(tblTop >= tabsBottom, lang .. ": " .. t.id .. ": la tabella sotto le schede (" .. tblTop .. ", " .. tabsBottom .. ")")
+			T.ok(tblTop <= tabsBottom, lang .. ": " .. t.id .. ": la tabella sotto le schede (" .. tblTop .. ", " .. tabsBottom .. ")")
 			NS.JournalFrame:Close()
 		end
 	end
@@ -1368,7 +1370,7 @@ T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerime
 	rows[1].cells[1].GetStringWidth = nil
 	JournalFrame.tabs[#JournalFrame.tabs] = nil
 	NS.JournalFrame:Open("memories")
-	T.ok(f.tabBar.hidden.lunga, "una scheda tolta sparisce dalla barra")
+	T.ok(Tabs().hidden.lunga, "una scheda tolta sparisce dalla barra")
 	NS.JournalFrame:Close()
 end)
 
@@ -1415,13 +1417,18 @@ T.run("diario in inglese e con la memoria spenta", function()
 	NS.JournalFrame:Open("memories")
 	local f = JFrame()
 	local text = AllText(f)
-	T.ok(text:find("CHARACTER JOURNAL", 1, true) and text:find("First visit: Elwynn Forest", 1, true), "diario in inglese")
+	T.ok(NS.Shell.parts.name:GetText() == "Journal" and text:find("First visit: Elwynn Forest", 1, true), "diario in inglese")
 	T.ok(#Buttons(f, "Export") == 1 and #Buttons(f, "Forget everything") == 1, "pulsanti in inglese")
 	NS.JournalFrame:Close()
 	NS.db.locale = "it"
 	NS.db.modules.memory = false
-	local out = Run("journal")
-	T.ok(out:find("la memoria è spenta", 1, true), "con la memoria spenta lo dice: " .. out)
+	-- #460: with the memory off the window opens all the same: it is read only, and the stories are there too
+	Run("journal")
+	T.ok(NS.JournalFrame:IsOpen(), "con la memoria spenta il diario si apre lo stesso")
+	T.ok(JFrame().stats:GetText():find("Memoria spenta", 1, true) ~= nil, "e la pagina lo dice")
+	NS.JournalFrame:Close()
+	local out = Run("journal list")
+	T.ok(out:find("la memoria è spenta", 1, true), "i sottocomandi lo dicono in chat: " .. out)
 	NS.db.modules.memory = true
 end)
 
@@ -1473,23 +1480,19 @@ T.run("/au debug e impostazioni", function()
 	T.ok(Run("help all"):find("/au journal", 1, true), "l'aiuto inglese elenca /au journal")
 	NS.db.locale = "it"
 	-- il modulo memoria è ormai attivo nelle impostazioni
-	for _, w in ipairs(FindWidgets(function(x) return rawget(x, "Refresh") ~= nil end)) do w:Refresh() end
-	local found = FindWidgets(function(x) return x.kind == "Button" and x:GetText() == NS:L("opt_journal") end)
-	T.ok(#found >= 1, "il pannello delle impostazioni apre il diario")
-	if found[1] then
-		found[1]:Click()
-		T.ok(NS.JournalFrame:IsOpen(), "dal pannello si apre il diario")
-		NS.JournalFrame:Close()
-	end
+	NS.OpenSettings()
+	NS.Shell.parts.items.journal:Click()
+	T.ok(NS.JournalFrame:IsOpen(), "dalle impostazioni al diario con un clic sulla barra")
+	NS.JournalFrame:Close()
 end)
 
 T.run("chiavi d'interfaccia: stesse in italiano e in inglese", function()
 	local it, en = NS.languages.it.ui, NS.languages.en.ui
 	for k in pairs(it) do
-		if k:find("^mem_") or k == "opt_journal" then T.ok(en[k] ~= nil, "manca in inglese: " .. k) end
+		if k:find("^mem_") then T.ok(en[k] ~= nil, "manca in inglese: " .. k) end
 	end
 	for k in pairs(en) do
-		if k:find("^mem_") or k == "opt_journal" then T.ok(it[k] ~= nil, "manca in italiano: " .. k) end
+		if k:find("^mem_") then T.ok(it[k] ~= nil, "manca in italiano: " .. k) end
 	end
 	for kind in pairs(LM.KINDS) do
 		if kind ~= "story" then T.ok(it["mem_kind_" .. kind] ~= nil, "etichetta del tipo " .. kind) end

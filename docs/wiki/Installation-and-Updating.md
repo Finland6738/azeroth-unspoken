@@ -101,6 +101,6 @@ From 0.3.5 each language is one folder. Follow the steps above: delete every `Az
 
 - The first time: the setup wizard, in English unless you pick Italiano on its first page. If you already used Italian, an update keeps it.
 - The narrator box, near the bottom centre of the screen, when a line appears. You can move it by dragging.
-- The speak button, which you can drag with the right mouse button.
+- The speak button, which you can drag with the right mouse button; a right click without moving opens a menu with the parts of the addon's window (Journal, Relationships, Soul, Settings) and the pause.
 
 Next: [[First-Run Wizard|First-Run-Wizard]].

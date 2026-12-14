@@ -1195,8 +1195,8 @@ T.run("#191: /au trp3 sets the hold and the markup and explains them", function(
 	local lang = NS.db.locale
 	NS.db.locale = "en"
 	SlashCmdList.AZEROTHUNSPOKEN("trp3")
-	T.ok(T.sentContains("hold: on"), "without arguments: the hold")
-	T.ok(T.sentContains("markup: off"), "and the markup")
+	T.ok(T.sentContains("Silent while out of character: on"), "without arguments: the hold")
+	T.ok(T.sentContains("Emotes between asterisks: off"), "and the markup")
 	SlashCmdList.AZEROTHUNSPOKEN("trp3 markup on")
 	T.eq(NS.db.chat.emoteMarkup, true, "markup on")
 	SlashCmdList.AZEROTHUNSPOKEN("trp3 markup")
@@ -1262,7 +1262,7 @@ T.run("#185: a blocked automatic send turns the session to confirm to send, and 
 	Press()
 	T.eq(#Public(), 1, "the speak key sends it")
 	-- the settings row says it
-	NS.SettingsFrame.panel:Refresh()
+	NS.SettingsFrame:View()
 	T.eq(NS.SettingsFrame:Row("opt_auto").text:GetText(), NS:L("consent_auto_fallback"), "the settings row")
 	-- choosing automatic sending again ends the fallback
 	ADVANCE(10)

@@ -10,7 +10,7 @@ The first time you enter the world with Azeroth Unspoken installed, a short guid
 - A row of numbered segments under the title shows where you are: the step you are on is the raised, bright one, and the chip in the title bar says it in words too (*step 3 of 7*). A click on a number jumps to that step; the answers are independent, so you can go in any order. You can drag the window to move it. It has the same frame as every other window of the addon, and its size follows the **Window scale** setting.
 - The texts you read before giving a consent (what may reach chat, reading others' Total RP 3, the social note) are in the normal text size, not the small one.
 - It never covers the narrator box: when the narrator needs room (for the test line, for a proposal) the box steps aside for as long as the guide is open.
-- Reopen it at any time with `/au wizard`, or with the **Reopen the setup guide** button in the [[settings panel|Settings]].
+- Reopen it at any time with `/au wizard`, or with the **Reopen the setup guide** button in **[[Settings]] > General**.
 
 The guide opens only once per account. After you finish or skip it, it does not come back by itself.
 
@@ -46,13 +46,13 @@ How often the narrator speaks up, from 0 to 100, in steps of 10 with the **-** a
 
 How elevated the language is: **Natural**, **Literary** (default) or **Elevated**. Each choice shows an example line. The other styles stay possible, just less likely.
 
-The guide does not ask about **literary forms** (verses, songs, inscriptions, tales in the private narrator): they are on and **rare** by default, about one every 20-30 minutes at intensity 50, never in combat. Change it any time in the settings (**Literary forms**: never, rare, normal) or with `/au literary`. See [[Literary Forms|Literary-Forms]].
+The guide does not ask about **literary forms** (verses, songs, inscriptions, tales in the private narrator): they are on and **rare** by default, about one every 20-30 minutes at intensity 50, never in combat. Change it any time in **Settings > Narrator** (**Literary forms**: never, rare, normal) or with `/au literary`. See [[Literary Forms|Literary-Forms]].
 
 ### 5. Modules
 
 Turn single modules on or off: Personal, World, NPC dialogues, Memory, Relationships, Stories. Each card says **On** or **Off** in words. Changing a module here makes your preset "Custom".
 
-Earlier versions also offered a *Social RP* preset and the modules *Social* and *Audio*, which did nothing yet: they are gone until they do something. If you had picked *Social RP*, your preset is now "Custom" with the modules it had set: the world, NPC dialogues and stories are off. To turn them on again, run `/au wizard` and choose **Complete**, or switch them on one by one in the settings.
+Earlier versions also offered a *Social RP* preset and the modules *Social* and *Audio*, which did nothing yet: they are gone until they do something. If you had picked *Social RP*, your preset is now "Custom" with the modules it had set: the world, NPC dialogues and stories are off. To turn them on again, run `/au wizard` and choose **Complete**, or switch them on one by one in **Settings > Modules**.
 
 ### 6. Total RP 3 (only if installed)
 
@@ -82,10 +82,10 @@ The **Try the narrator** button shows a sample line in the narrator box. The box
 
 The last page tells you where everything is:
 
-- **The four keys** (none is bound until you choose): **Speak** (asks for a line, and sends the proposal when there is one; never in private mode), **Pause** (silences the narrator at once), **Another line** (swaps the proposal) and **NPC** (opens or closes the ambient dialogue). Bind them under *Options > Keybindings > AddOns*; the **Open key bindings** button takes you there when the client allows it.
-- **The speak button** sits beside the narrator box (shown by default). Drag it with the right mouse button; `/au button` shows or hides it.
+- **The four keys** (none is bound until you choose): **Speak** (asks for a line, and sends the proposal when there is one; never in private mode), **Pause** (silences the narrator at once), **Another line** (swaps the proposal) and **NPC** (opens or closes the dialogue with the NPC in front of you). Bind them under *Options > Keybindings > AddOns*; the **Open key bindings** button takes you there when the client allows it.
+- **The speak button** sits beside the narrator box (shown by default). Drag it with the right mouse button; a right click without moving opens its menu (Journal, Relationships, Soul, Settings, Pause), Shift and a left click pause the narrator at once; `/au button` shows or hides it.
 - **The settings:** `/au options` (the **Open settings** button does the same). All commands: `/au help`. This guide again: `/au wizard`.
-- A line with **the defaults**, read from the addon's own configuration: intensity, the pause between lines, how long a proposal waits, the chat mode, the speak button, reading others' Total RP 3, proximity and the shared list.
+- A line with **the defaults**, read from the addon's own configuration: intensity, the time between lines, how long a proposal waits, the chat mode, the speak button, reading others' Total RP 3, proximity and the shared list.
 
 ## What you will see
 

@@ -6,7 +6,7 @@ NS:RegisterLanguage("en", {
 	ui = {
 		npc_badge = "addon ambient dialogue",
 		npc_badge_tip = "This conversation is made up by the addon: it is not the real NPC speaking, it never appears in chat and it changes no quests, vendors or other game windows. Close it whenever you like.",
-		npc_btn_open = "Listen (ambient dialogue)",
+		npc_btn_open = "Listen (NPC dialogue)",
 		npc_btn_close = "Close",
 		npc_tip_close = "Close the dialogue now",
 		npc_test_name = "Test innkeeper",
@@ -15,7 +15,7 @@ NS:RegisterLanguage("en", {
 		-- why there is no dialogue (identity)
 		npc_no_no_target = "No NPC in front of you: select one, or open their vendor, flight or training window.",
 		npc_no_secret = "The game hides this NPC's identity: no dialogue.",
-		npc_no_player = "Ambient dialogues are only with NPCs, never with other players.",
+		npc_no_player = "The dialogues are only with NPCs, never with other players.",
 		npc_no_hostile = "There is no dialogue with a hostile creature.",
 		npc_no_dead = "There is no dialogue with someone who cannot answer.",
 		npc_no_uncertain = "I am not sure who this is, and I will not guess: no dialogue. Open their vendor, flight or training window, or tell me yourself with /au talk role <role>.",
@@ -41,8 +41,8 @@ NS:RegisterLanguage("en", {
 		-- /au talk command
 		npc_none_open = "No dialogue is open.",
 		npc_already_open = "A dialogue is already open: /au talk close closes it.",
-		npc_offer_on = "When you open a vendor, flight or training window or talk to a known NPC, the ambient dialogue button appears.",
-		npc_offer_off = "The ambient dialogue button no longer appears by itself: open it with /au talk or the key binding.",
+		npc_offer_on = "When you open a vendor, flight or training window or talk to a known NPC, the dialogue button appears.",
+		npc_offer_off = "The dialogue button no longer appears by itself: open it with /au talk or the key binding.",
 		npc_role_bad = "Roles: innkeeper, merchant, guard, flightmaster, trainer, banker.",
 		npc_role_set = "Understood: for the addon this is \"%s\". It counts as your classification; change it with /au who trait role <role>.",
 		npc_not_listed = "This NPC is not in the relations list yet: talk to them once with the Blizzard dialogue and try again.",

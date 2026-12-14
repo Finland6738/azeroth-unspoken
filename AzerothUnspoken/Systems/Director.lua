@@ -295,6 +295,7 @@ function Director:SetPaused(on)
 	if was and not on and NS.Gateway and not NS.Gateway:InCombat() then NS.Gateway:ReleaseCombat() end
 	if NS.Narrator then NS.Narrator:Refresh() end
 	if NS.UpdateButton then NS.UpdateButton() end
+	if NS.MainWindow then NS.MainWindow:PaintPause() end   -- #490: the button and the badge of its title bar
 	-- #363: the settings panel's Pause button says what a click does now
 	if NS.Config and NS.db then NS.Config:Changed("paused") end
 	return on

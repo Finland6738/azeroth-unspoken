@@ -23,8 +23,8 @@
 
 [Material Symbols Rounded](https://fonts.google.com/icons) di Google, licenza Apache 2.0 (`Media/symbols-LICENSE.txt`,
 [third-party.md](../third-party.md)), disegnate da `tools/make_icons.py` dal font ufficiale a un commit fissato: peso 400, grado 0,
-dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48 pixel, dieci per riga: 68 glifi al tratto, poi
-28 pieni (96 celle su 100). Dimensioni nell'interfaccia: 20 nei pulsanti e nelle schede, 18 nei chip e nei pulsanti piccoli,
+dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48 pixel, dieci per riga: 72 glifi al tratto, poi
+28 pieni: le 100 celle sono piene, quindi un glifo in più vuole un foglio più grande. Dimensioni nell'interfaccia: 20 nei pulsanti e nelle schede, 18 nei chip e nei pulsanti piccoli,
 14 dentro una riga di testo, 32 sopra una tabella vuota, 24 sulla ruota delle emote.
 
 | Tabella nel codice | Che cosa sceglie |
@@ -43,37 +43,37 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 | `chevron_right` |  | "Qui si apre una scelta": girata in giù su un menu chiuso, in su su uno aperto | Select, chip del canale |
 | `check` |  | Scelto; fatto; sì | caselle, chip, pulsante segmentato, menu, una domanda su un'identità, il segno di `ok` |
 | `close` |  | Chiudi, annulla, togli una scelta, svuota un campo, scarta | fascia del titolo, avviso, campo di ricerca, tratti, persone incontrate, il segno di `err` |
-| `south_east` |  | La presa che ridimensiona una finestra (UI-AC3) | — |
+| `south_east` |  | La presa che ridimensiona una finestra | finestra principale |
 | `arrow_upward` |  | Ordine crescente | intestazioni delle tabelle, "Ordina per" |
 | `arrow_downward` |  | Ordine decrescente | intestazioni delle tabelle, "Ordina per" |
-| `arrow_back` |  | Torna all'elenco | diario (una storia, una canzone), dettaglio di una persona |
+| `arrow_back` |  | Torna all'elenco | diario (una storia, una canzone) |
 | `add` |  | Un passo in più | cursori, intensità della guida |
 | `remove` |  | Un passo in meno | cursori, intensità della guida |
 | `search` |  | Cerca | campo di ricerca |
-| `info` | sì | Info: chi ha fatto l'addon, la licenza; anche ciò che appare per un nome che l'atlante non ha | Impostazioni > Info |
+| `info` | sì | Info: chi ha fatto l'addon, la licenza; anche ciò che appare per un nome che l'atlante non ha | barra della finestra, Informazioni, Impostazioni > Privacy |
 | `warning` |  | Attenzione: una cosa da sapere prima di proseguire | righe di esito, tooltip, il segno di `warn` |
 | `error` |  | Non è riuscito | righe di esito, tooltip |
 | `check_circle` |  | È riuscito | righe di esito, tooltip |
-| `help` |  | Aiuto su una pagina (UI-AC3) | — |
-| `lock` |  | Una cosa bloccata (UI-AC3: il diario mentre la memoria è spenta) | — |
-| `history_edu` | sì | Il Diario | Impostazioni > Generale |
-| `handshake` | sì | Le Relazioni, chi conosci | scheda del diario, relazioni (elenco vuoto, opzioni), Impostazioni > Generale |
-| `psychology` | sì | L'Anima: i tratti, tuoi o di un'altra persona | finestra dell'anima, dettaglio di una persona, Impostazioni > Generale |
-| `settings` | sì | Le impostazioni | ultima pagina della guida |
-| `history` | sì | Ciò che è successo: i ricordi, la cronologia del narratore | scheda del diario, riquadro del narratore, Impostazioni > Narratore |
-| `location_on` | sì | Luoghi | scheda del diario |
-| `flag` | sì | Flag | scheda del diario |
-| `schedule` | sì | Questa sessione | scheda del diario |
-| `auto_stories` | sì | Storie | scheda del diario |
-| `queue_music` | sì | Il canzoniere | scheda del diario |
-| `list` | sì | L'elenco di tutti | scheda delle relazioni |
-| `person_search` | sì | Persone incontrate, in attesa di una scelta | scheda delle relazioni, scheda del diario, la sua tabella vuota |
-| `tune` | sì | Opzioni; ciò che regoli tu | scheda delle relazioni, dettaglio di una persona, Impostazioni > Generale |
+| `help` |  | Aiuto su una pagina (un passo ancora da fare) | — |
+| `lock` |  | Una cosa bloccata (un passo ancora da fare) | — |
+| `history_edu` | sì | Il Diario | barra della finestra |
+| `handshake` | sì | Le Relazioni, chi conosci | barra della finestra, relazioni (elenco vuoto) |
+| `psychology` | sì | L'Anima: i tratti, tuoi o di un'altra persona | barra della finestra, pagina dell'anima, pannello di una persona |
+| `settings` | sì | Le impostazioni | barra della finestra, ultima pagina della guida, impostazioni del client |
+| `history` | sì | Ciò che è successo: i ricordi, la cronologia del narratore | pagina del diario, riquadro del narratore, Impostazioni > Narratore |
+| `location_on` | sì | Luoghi | pagina del diario |
+| `flag` | sì | Fatti: ciò che le frasi ricordano di te | pagina del diario |
+| `schedule` | sì | Questa sessione | pagina del diario |
+| `auto_stories` | sì | Storie | pagina del diario, Impostazioni > Generale |
+| `queue_music` | sì | Il canzoniere | pagina del diario |
+| `list` | sì | L'elenco di tutti | pagina delle relazioni, i preset della ruota delle emote |
+| `person_search` | sì | Persone incontrate, i giocatori che incontri | pagina delle relazioni, la sua tabella vuota, relazioni (opzioni) |
+| `tune` | sì | Opzioni; ciò che regoli tu | pagina delle relazioni, pannello di una persona, Impostazioni > Generale, Impostazioni > Narratore |
 | `palette` | sì | Aspetto | Impostazioni > Aspetto |
 | `chat` | sì | Chat: ciò che gli altri possono leggere; un'emote senza un disegno suo | Impostazioni > Chat, ruota delle emote |
-| `record_voice_over` | sì | Una voce: le impostazioni del narratore, la voce interiore del personaggio | Impostazioni > Narratore, finestra dell'anima |
+| `record_voice_over` | sì | La voce del narratore: le sue impostazioni, cosa racconta | Impostazioni > Narratore, relazioni (opzioni) |
 | `mood` | sì | Emote | Impostazioni > Ruota delle emote |
-| `favorite` | sì | Romanticismo | finestrella del romanticismo, una risposta di corteggiamento, la voce del romanticismo, Impostazioni > Romanticismo |
+| `favorite` | sì | Romanticismo; Ko-fi, il sostegno all'addon | finestrella del romanticismo, una risposta di corteggiamento, la voce del romanticismo, Impostazioni > NPC, Informazioni |
 | `extension` | sì | Moduli | Impostazioni > Moduli |
 | `privacy_tip` | sì | Privacy e consensi: ciò che prima chiede | Impostazioni > Privacy, relazioni (opzioni) |
 | `school` |  | La guida iniziale | Impostazioni > Generale |
@@ -83,22 +83,22 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 | `file_export` |  | Esporta come testo da copiare | diario, relazioni |
 | `edit` |  | Modifica un testo (UI-AC4: la proposta) | — |
 | `person_add` |  | Aggiungi una persona | persone incontrate |
-| `person_off` |  | Rimuovi una persona | dettaglio di una persona |
-| `restart_alt` |  | Ricomincia da neutro | finestra dell'anima |
-| `refresh` |  | Di nuovo al posto o ai valori iniziali | Impostazioni (posizioni delle finestre e del narratore, fette della ruota) |
+| `person_off` |  | Rimuovi una persona | pannello di una persona |
+| `restart_alt` |  | Ricomincia da neutro | pagina dell'anima |
+| `refresh` |  | Di nuovo al posto o ai valori iniziali; ricarica l'interfaccia | Impostazioni (posizioni delle finestre e del narratore, fette della ruota, dopo un cambio di lingua) |
 | `keyboard` |  | Tasti | Impostazioni > Ruota delle emote, ultima pagina della guida |
-| `content_copy` |  | Copia (UI-AC3: la casella di Ko-fi) | — |
+| `content_copy` |  | Copia (un passo ancora da fare: il gioco non lascia copiare un testo a un addon) | — |
 | `share` |  | Condividi un pezzo del Bardo | riquadro del narratore |
 | `star` | sì | Un preferito | canzoniere |
-| `ink_pen` |  | Il pulsante per parlare: una frase del tuo personaggio | pulsante per parlare |
-| `pause` |  | Metti in pausa il narratore | riquadro del narratore |
-| `play_arrow` |  | Riprendi il narratore | riquadro del narratore |
-| `visibility_off` |  | Fuori dalla vista: nascondi il riquadro; un argomento da evitare | riquadro del narratore, finestra dell'anima |
+| `ink_pen` |  | Il pulsante per parlare: una frase del tuo personaggio | pulsante per parlare, Impostazioni > Chat |
+| `pause` |  | Metti in pausa il narratore | riquadro del narratore, barra del titolo della finestra, Impostazioni > Narratore |
+| `play_arrow` |  | Riprendi il narratore | riquadro del narratore, barra del titolo della finestra |
+| `visibility_off` |  | Fuori dalla vista: nascondi il riquadro; un argomento da evitare | riquadro del narratore, pagina dell'anima |
 | `menu_book` | sì | La voce del narratore | riquadro del narratore |
-| `visibility` | sì | La voce interiore; ciò che l'addon ha osservato | riquadro del narratore, dettaglio di una persona |
+| `visibility` | sì | La voce interiore; ciò che l'addon ha osservato | riquadro del narratore, pannello di una persona |
 | `person` | sì | La voce del personaggio | riquadro del narratore |
-| `forum` | sì | La voce di un PNG, un dialogo | riquadro del narratore |
-| `music_note` | sì | La voce del Bardo | riquadro del narratore |
+| `forum` | sì | La voce di un NPC, un dialogo, gli NPC | riquadro del narratore, Impostazioni > NPC, relazioni (opzioni) |
+| `music_note` | sì | La voce del Bardo | riquadro del narratore, Impostazioni > Narratore |
 | `waving_hand` |  | Solo sulla ruota delle emote: saluti | ruota delle emote |
 | `train` |  | Solo sulla ruota delle emote: il treno | ruota delle emote |
 | `swords` |  | Solo sulla ruota delle emote: una provocazione | ruota delle emote |
@@ -108,6 +108,10 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 | `notifications` |  | Solo sulla ruota delle emote: la mucca | ruota delle emote |
 | `shopping_bag` |  | Solo sulla ruota delle emote: mangiare e bere | ruota delle emote |
 | `fiber_manual_record` |  | Solo sulla ruota delle emote: lacrime e lutto | ruota delle emote |
+| `format_size` |  | La dimensione del testo e della finestra | Impostazioni > Aspetto |
+| `speed` |  | Quanto e quanto spesso: le frasi, i messaggi | Impostazioni > Narratore, Impostazioni > Chat |
+| `badge` |  | Chi è il tuo personaggio: il nome, lo stato di Total RP 3 | Impostazioni > Generale, Impostazioni > Chat |
+| `library_books` |  | I pacchetti di frasi | Impostazioni > Generale, Impostazioni > Moduli |
 
 ## 4. Eccezioni volute
 

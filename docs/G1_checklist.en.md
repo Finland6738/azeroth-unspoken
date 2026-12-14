@@ -66,7 +66,7 @@ Same steps as the section **R1** of [G1_checklist.md](G1_checklist.md) (R1.1 to 
 - **R1.2 · Memory at login.** After a minute type `/au prof copy`.
     - **Expect:** the memory (it now adds up the addon and the loaded folders).
     - **Report:** the text.
-- **R1.3 · Changing language without reloading (ADR 0063, LANG-3).** In the settings click **Phrase language** until **Italiano**.
+- **R1.3 · Changing language without reloading (ADR 0063, LANG-3).** In **Settings > General** choose **Italiano** in **Language**.
     - **Expect:** a short pause, then the windows switch to Italian; a chat line says the addon is now in Italian and English stays in memory until `/reload`; `/au muse` gives an **Italian** line at once; the panel shows a **Reload now** button (no box opens by itself). `/au packs` shows `AzerothUnspoken_itIT ... caricata (N ms)` and a line on the last change of language; `/au prof copy` has "Last change of language: en to it, N ms in one call". Open *Options → Keybindings → AddOns*: the names of the Azeroth Unspoken keys are Italian. Click **Reload now**: after the reload only the Italian folder is loaded.
     - **Report:** how long the pause felt, the "Last change of language" line of `/au prof copy`, the key binding names before and after (with the key bindings window open during the change, if you can), the lines of `/au packs`.
 - **R1.3b · A language folder unticked.** At the character selection screen untick `Azeroth Unspoken: Italian` with Italian chosen, then enter.
@@ -130,7 +130,7 @@ Same steps as the section **R4b2** of [G1_checklist.md](G1_checklist.md) (R4b2.1
 - **R4b2.2 · Nameplates.** Add a friend (or your second character) to the list, then turn on **Recognise nearby** (the window, or `/au relationships proximity on`) and `/au chance relation_player 100`. Let them see you with player nameplates on, also at a distance. **Expect:** one recognition line in the **private** narrator (never in chat), **once per person per session**, at most one proposal a minute; in the person's detail the **encounters do not go up** and no new fact appears. **Report:** whether the line appeared, after how long, and whether `/au debug` shows **proximity true (1 proposed, ...)**.
 - **R4b2.3 · Mouseover.** With the option on, mouse over another person **in your list** (a 3D model in the world, not only the nameplate). **Expect:** the same behaviour. **Report:** whether `UPDATE_MOUSEOVER_UNIT` fails to arrive in some cases (interface frames, group).
 - **R4b2.4 · Strangers.** With the option on, walk past people **not** in your list. **Expect:** nothing at all: nobody added, no suggestion (except step 5), no text. Turn on **Register by itself**: even so nobody joins the list. **Report:** anyone who appeared by themselves.
-- **R4b2.5 · Total RP 3 profiles.** With Total RP 3, the consent to other players' profiles on (`/au who trp3 on` or the settings panel), and the profile of someone **not in your list** in its registry, walk close to them with the option on. **Expect:** they appear in **People met** as a suggestion ("near you (Total RP 3 profile)"); they are **not** added; gone next session. Without the consent, nothing. **Report:** whether they appear, and whether `UnitFullName` works on a nameplate unit.
+- **R4b2.5 · Total RP 3 profiles.** With Total RP 3, the consent to other players' profiles on (`/au who trp3 on` or the settings), and the profile of someone **not in your list** in its registry, walk close to them with the option on. **Expect:** they appear in **People met** as a suggestion ("near you (Total RP 3 profile)"); they are **not** added; gone next session. Without the consent, nothing. **Report:** whether they appear, and whether `UnitFullName` works on a nameplate unit.
 - **R4b2.6 · Secret identities.** Where the game hides names (a restricted instance, if you find one), with the option on. **Expect:** no line, no Lua error; `/au debug` counts the secret identities (**secret**) with no names. **Report:** any error and where.
 - **R4b2.7 · The limit.** Walk among several people **in your list** (if you have more than one). **Expect:** at most one proposal a minute and ten per session; someone already recognised costs nothing; `/reload` starts over. **Report:** whether 60 seconds feels too short or too long.
 - **R4b2.8 · Shared list: turning it on.** In the window press **Share with the account** (or `/au relationships share on`). **Expect:** a **warning** (privacy and role play) in a confirmation dialog and in the window; the button says "off, read first" and then "off, confirm"; only the second click, after a couple of seconds and within 30 (issue #178), turns it on. The window fits on screen with three rows of options. **Report:** the warning text if it is cut off or overlaps.
@@ -263,11 +263,13 @@ English counterpart of the section **U-wizard** of [G1_checklist.md](G1_checklis
 
 English counterpart of the section **U-windows** of [G1_checklist.md](G1_checklist.md). Same steps, same numbers. Only looks and clicks; the one new API is `UISpecialFrames` (the table of the frames Esc closes). Tried only with the mock client.
 
+*Since UI-AC3 the journal, Relationships, the soul and the settings are pages of one window: where W1, W2 and W4 differ from AC3.1, AC3.7, AC3.10 and AC3.11, those count.*
+
 - **W1 · Esc and the X.** Open, one at a time, the journal (`/au journal`), the export (**Export** in the journal), relationships (`/au relationships`), the soul (`/au soul`) and the guide (`/au wizard`). Close each with **Esc**, then open it again and close it with the **X** at the top right. **Expect:** Esc closes the window and does **not** open the game menu; on the guide Esc does what Skip does (the end message in chat, and it does not come back at the next login). With an ambient dialogue open (`/au talk`) Esc does **not** close it. **Report:** a window Esc does not close, or the game menu opening over it.
 - **W2 · The shell.** Look at the five windows. **Expect:** a warm dark surface, a thin bronze edge, a darker title band with the title in gold, the X at the top right; no Blizzard art. The chosen tab has a full gold edge and a bar under its name; Forget everything, Remove person, Forget observations and Neutral profile have a red outline. **Report:** missing or thick edges, text outside its button (screenshot).
-- **W3 · Window scale.** `/au options`, section **General**, **Window scale** at 80% and 150%, with the journal open and with an ambient dialogue open. **Expect:** the open windows change size at once and stay on screen; the narrator box does not change. **Report:** a window that leaves the screen at 150% on a 768-high screen, or jumps after a drag.
+- **W3 · Window scale.** `/au options`, page **Appearance**, **Window scale** at 80% and 150%, with the journal open and with an ambient dialogue open. **Expect:** the open windows change size at once and stay on screen; the narrator box does not change. **Report:** a window that leaves the screen at 150% on a 768-high screen, or jumps after a drag.
 - **W4 · The settings panel.** `/au options` in the classic panel and, if present, in the newer one. **Expect:** it opens on the addon's page at the first command; five sections with their headers (General, Chat, Narrator, Modules, Privacy) that scroll; each row has its name on the left and its control on the right; the wheel and the bar scroll down to the help text at the end. **Report:** whether the page opens empty or on another addon; whether it does not scroll; screenshots of the top and the end.
-- **W5 · A large ambient dialogue.** In **Narrator**, **NPC dialogue text size** at 24 and **NPC dialogue opacity** at 50%, then `/au talk` near an innkeeper. **Expect:** the name, the line and the answers one under the other, never overlapping; a more transparent background.
+- **W5 · A large ambient dialogue.** In **Settings > NPCs**, **Text size** at 24 and **Background opacity** at 50%, then `/au talk` near an innkeeper. **Expect:** the name, the line and the answers one under the other, never overlapping; a more transparent background.
 - **W6 · Neutral profile.** In `/au soul` choose an archetype, then press **Neutral profile** once and wait 10 seconds; press it twice; press it once and close the window. **Expect:** the first click fills it red and says "Click again: neutral profile", changing nothing; after a few seconds it goes back; two clicks remove every choice; closing the window cancels.
 - **W7 · A long export.** With many memories, **Export** in the journal. **Expect:** the text scrolls to its last line; Ctrl+C copies all of it; a short text leaves no empty space to scroll.
 
@@ -684,7 +686,7 @@ an issue with `/au debug` and a screenshot.
       the share starts.
 - **BD.5 · Never by itself.** With `/au mode auto` (and its consent), play for a while.
     - **Expect:** no song or verse ever reaches chat without your click. A fight during a share stops it.
-- **BD.6 · The settings.** *Settings > General*: **Bard** off, **Share button** off, **Share on**; `/au bard`.
+- **BD.6 · The settings.** *Settings > Narrator*, card *Bard*: **The Bard's box** off, **Share button** off, **Share on**; `/au bard`.
     - **Expect:** Bard off: songs in the inner voice; Share off: no bar under the piece and no row in the songbook.
 
 ## RA: active romance, step R1, the engine (ADR 0061)
@@ -711,7 +713,7 @@ Built and tested outside the game only. Turn the attraction axis on first (`/au 
 lines come with step R3, so for now no flirt answer appears in the dialogues; the window uses a few plain lines of its own.
 If something goes wrong, open an issue with `/au debug` and a screenshot.
 
-- **RB.1 · Settings > Romance.** Open the settings and scroll past Privacy.
+- **RB.1 · Settings > NPCs.** Open the page and look at the card *Romance*.
     - **Expect:** *Active romance* on, *Tone* Courteous, *Explicit texts (18+)* off, *18+ pack* not installed; with the
       attraction axis off, the switch greyed out and *needs the Attraction axis*.
     - **Report:** a screenshot per theme; a row cut or overlapping.
@@ -762,7 +764,7 @@ graphic, or as anything but two consenting adults, report its words at once.
     - **Expect:** the pack *installed*, not *loaded*; `/au packs` does not list it as loaded; no 18+ answer or line ever.
     - **Report:** the pack loaded at login (it must not be: `C_AddOns.LoadAddOn` is called only with the consent and the
       tone *Explicit*).
-- **RD.2 · On.** Settings > Romance: *Explicit texts (18+)* twice (the warning, then the confirmation), then the tone
+- **RD.2 · On.** Settings > NPCs: *Explicit texts (18+)* twice (the warning, then the confirmation), then the tone
   *Explicit*.
     - **Expect:** the pack *loaded* at once (no `/reload`), out of combat; after a `/reload` it loads again by itself when
       you enter the world (or at the end of the fight you logged in during).
@@ -921,7 +923,7 @@ Only looks and clicks; tried with the mock client only. **Close the game fully b
 - **AC2.2 · A question.** In the journal press *Forget everything*. **Expect:** *Cancel* has a ring around it. Press Tab, then Esc. Open it
   again and press Enter. **Expect:** Tab moves the ring, Esc and Enter on *Cancel* close only the question. **Report:** whether Enter
   also opened the chat line, and whether W, A, S, D still move you while the question is open.
-- **AC2.3 · Menus.** In **Settings > General** open *Phrase language* and *Pause between lines*; in the wheel section open *Its emote* and
+- **AC2.3 · Menus.** In **Settings > General** open *Language*, in **Settings > Narrator** *Time between lines*; in **Settings > Emote wheel** open *Its emote* and
   type a few letters. **Expect:** the list opens over the page, whole, scrolls, and closes with Esc or a click outside. **Report:** a
   menu under the page or cut by it.
 - **AC2.4 · Scroll bars.** With many memories, drag the bar of the journal, click under it, use the wheel; do the same in Settings.
@@ -935,8 +937,34 @@ Only looks and clicks; tried with the mock client only. **Close the game fully b
 - **AC2.8 · Notices.** Delete a memory and keep the mouse on the notice at the bottom. **Expect:** it stays while the mouse is on it, then goes.
 - **AC2.9 · A fight.** Open the journal and a question, then start a fight. **Expect:** the question closes, the journal stays, no
   "action blocked" message.
-- **AC2.10 · Sizes.** Try **Window scale** at 80%, 100% and 150%, in the three themes. **Expect:** thin edges stay whole. At 150% a window may be
-  taller than the screen: it can be dragged. **Report:** text that runs over something.
+- **AC2.10 · Sizes.** Try **Window scale** at 80%, 100% and 150%, in the three themes. **Expect:** thin edges stay whole. The window is always
+  whole on the screen (AC3.3). **Report:** text that runs over something.
+
+## UI-AC3: one main window (issue #532)
+
+Only looks and clicks; tried with the mock client only. **Close the game fully before installing**: the icon sheet has changed and there are new files.
+
+- **AC3.1 · The window.** Type `/au journal`. **Expect:** one window with a bar of icons on the left and tabs at the top; the first time, where your
+  journal used to be. Click every icon and every tab. **Report:** a page that stays empty, a text over another, a red error.
+- **AC3.2 · Move and resize.** Drag it by its title against each edge of the screen and back, then drag the arrow in its bottom right corner to the
+  smallest and the largest size. **Expect:** it never leaves the screen, it comes away from an edge at once, the page follows. `/reload`: same
+  place, same size, same page.
+- **AC3.3 · Scale and text.** In **Settings > Appearance** try *Window scale* 80%, 100%, 150% and *Text size* Normal, Large, Largest, in English and in
+  Italian. **Expect:** the title bar is always on the screen, no words cut. At 150% a line may say how far your screen allows.
+- **AC3.4 · The narrator beside it.** With the window open, use *Try the narrator* (Settings > Narrator), then wait for a line. **Expect:** the box goes beside the
+  window; with no room around it, at the bottom of the window, and the page above gets shorter until the line goes. **Report:** a line under the
+  window or over what you are clicking.
+- **AC3.5 · The Speak button.** Right-click it: a menu. Right-drag it: it moves and no menu opens. Shift + click: the narrator pauses, the button and the
+  window's title bar say so. **Report:** a menu that opens at the end of a drag, or no menu at all.
+- **AC3.6 · A person.** In **Relationships** click a name. **Expect:** the person opens at the right of the list; write a note, click another name: the note is
+  saved to the first one. Make the window small: the person covers the list, and the cross goes back.
+- **AC3.7 · Esc.** Open the journal, press *Forget everything*, press Esc twice. **Expect:** the question closes first, then the window.
+- **AC3.8 · A fight.** During a fight open and close the window with a key, move it, change page. **Expect:** no "action blocked" message.
+- **AC3.9 · Keys.** In the game's key bindings bind *Relationships*, *Soul* and *Settings* of Azeroth Unspoken. **Expect:** each key opens its page and
+  closes it when pressed again.
+- **AC3.10 · The game's Options.** Game menu > Options > AddOns > Azeroth Unspoken. **Expect:** the same pages in one column, the menu that changes page
+  opens over them, *Open the window* works.
+- **AC3.11 · Export.** `/au journal export` with the window closed. **Expect:** a box with the text selected; Ctrl+C copies it; closing it closes the window.
 
 ## Summary form (copy and fill in)
 

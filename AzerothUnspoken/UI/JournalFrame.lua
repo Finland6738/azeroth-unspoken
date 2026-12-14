@@ -1,16 +1,15 @@
--- Azeroth Unspoken: the character's journal (GDD §12.2): memories, visited places, flags and the moments of the session,
--- with selective deletion, permanent memories and a manual text export in a copyable window (the addon cannot write
--- files). It opens with /au journal or from the settings panel.
--- The tabs are data: JournalFrame:RegisterTab(id, def) adds one (S6b puts the relationships here, S9 the arcs).
--- UI-AC2: the widgets of Azeroth Accord's kit. A section is a sortable W.DataTable (a column of text, one of dates in the mono font, one of
--- at most two actions); a page that is read in its own order (the stories, an open song) is a W.Sheet with whole, wrapped
--- paragraphs. An action that cannot be undone asks through the W.Dialog, a result is said by the W.Snackbar, and the reason why the
--- memory cannot be changed is written on the page, not only in a tooltip (#458). Every text is a Theme font: the window
--- needs no W.Adopt. It is drawn again on a theme change (W.Window's `refresh`).
+-- Azeroth Unspoken: the character's journal (GDD §12.2), the first destination of the main window (UI-AC3): memories, visited places,
+-- facts, the moments of the session, stories and the songbook, with selective deletion, permanent memories and a text to copy (the
+-- addon cannot write files). It opens with /au journal, from the rail or from the Speak button's menu.
+-- The pages are data: JournalFrame:RegisterTab(id, def) adds one. A page is a sortable W.DataTable (a column of text, one of dates in
+-- the mono font, one of at most two actions), or a W.Sheet with whole, wrapped paragraphs when it is read in its own order (the
+-- stories, an open song). An action that cannot be undone asks through the window's W.Dialog, a result is said by its W.Snackbar,
+-- and the reason why the memory cannot be changed is written on the page, not only in a tooltip (#458).
 local ADDON, NS = ...
 local W = NS.Widgets
 local LM = NS.LivingMemory
 local Theme = NS.Theme
+local Shell = NS.Shell
 
 ---@class AUJournalAction
 ---@field label string short text of the button
@@ -42,16 +41,12 @@ local Theme = NS.Theme
 local JournalFrame = NS:RegisterModule("journal")
 NS.JournalFrame = JournalFrame
 
-local WIDTH, HEIGHT = 860, 640
-local INNER = WIDTH - 32            -- usable width of the window
 local ROW_H = 36                    -- 32-unit buttons with room around them
 local ACT_GAP = 8                   -- between the two actions of a row
-local FOOT = 88                     -- the list ends this high above the bottom: the summary and the buttons are under it
 
 ---@type AUJournalTab[]
 JournalFrame.tabs = {}
-local frame, exportFrame
-local state = { tab = "memories" }
+local frame                         -- its frame in the main window, once it was opened
 local shownPage                     -- what the window shows now: the section, and the page open inside it
 
 ---Adds or replaces a tab.
@@ -80,8 +75,9 @@ function JournalFrame:MemoryLock()
 end
 
 local function CurrentTab()
+	local id = Shell:PageOf("journal")
 	for _, t in ipairs(JournalFrame.tabs) do
-		if t.id == state.tab then return t end
+		if t.id == id then return t end
 	end
 	return JournalFrame.tabs[1]
 end
@@ -111,7 +107,7 @@ local function KeepAction(e, drops)
 	end }
 end
 
-JournalFrame:RegisterTab("memories", { label = "mem_tab_memories", icon = "history", empty = "mem_empty_memories", memory = true, rows = function()
+JournalFrame:RegisterTab("memories", { label = "mem_tab_memories", icon = "history", empty = "mem_empty_memories", note = "mem_intro", memory = true, rows = function()
 	local out = {}
 	local drops = LM:CompactionOnRelease()
 	for _, e in ipairs(LM:List()) do
@@ -392,17 +388,13 @@ function JournalFrame:OpenPiece(id)
 end
 
 ---------------------------------------------------------------------------
--- The window
+-- The pages
 ---------------------------------------------------------------------------
-local function Say(key, ...)
-	if frame then frame.snackbar:Say(NS:L(key, ...)) end
-end
-
 -- an action of a row or of a line: one that cannot be undone asks through the Dialog (its Confirm button carries the action's own
 -- word), then says what happened; the others just run
 local function Do(a)
 	a.fn()
-	if a.done then Say(a.done) end
+	if a.done then Shell:Say(NS:L(a.done)) end
 	JournalFrame:Refresh()
 end
 
@@ -449,37 +441,21 @@ local function RowUpdate(r, data)
 	end
 end
 
+-- `natural`: these widths are measured in the font of the window, so they do not grow again with its text
 local COLUMNS = {
 	{ id = "text", title = "", flex = 1, text = function(d) return d.text end, value = function(d) return d.sortText end },
-	{ id = "when", title = "", width = 10, mono = true, text = function(d) return d.when end, value = function(d) return d.t end },
-	{ id = "acts", title = "", width = 10, sortable = false, text = function() return "" end },
+	{ id = "when", title = "", width = 10, natural = true, mono = true, text = function(d) return d.when end, value = function(d) return d.t end },
+	{ id = "acts", title = "", width = 10, natural = true, sortable = false, text = function() return "" end },
 }
 
-local function Build()
-	-- the shell (#187): hidden at once (#192), title bar, close box, Esc (#174), scale (#182)
-	frame = W.Window(UIParent, WIDTH, HEIGHT, "mem_title", { name = "AzerothUnspokenJournal", point = { "CENTER", 0, 10 },
-		refresh = function() JournalFrame:Refresh() end })
-	-- the window closes (button, Esc, command): a question that was open is cancelled, the message goes
-	frame:SetScript("OnHide", function()
-		if frame.dialog:IsShown() then frame.dialog:Hide() end
-		frame.snackbar:Dismiss()
-	end)
-
-	-- the introduction says what is kept and what never is: 12 units (#182)
-	frame.intro = W.Text(frame, "Small", "text-2")
-	frame.intro:SetPoint("TOPLEFT", 16, -W.TOP)
-	frame.intro:SetWidth(INNER)
+local function Build(host)
+	frame = host
+	JournalFrame.frame = host
+	-- the note of the page: what it keeps and what it never does, or why the memory cannot be changed (#458), 12 units (#182)
+	frame.note = W.Text(frame, "body-small", "text-2")
 	-- measures the buttons and the dates of a section, never shown
 	frame.measure = Theme.NewText(frame, "Button", "text-1")
 	frame.measure:Hide()
-
-	frame.tabBar = W.Tabs(frame, {}, function(id)
-		if frame.syncing then return end
-		state.tab = id
-		JournalFrame:Refresh()
-	end)
-	frame.tabBar:SetWidth(INNER)
-
 	-- what takes back to the list from a story or a song
 	frame.back = W.Button(frame, { kind = "text", height = W.HEIGHT.small, icon = "arrow_back", onClick = function()
 		local tab = CurrentTab()
@@ -487,56 +463,19 @@ local function Build()
 		if back then back() end
 		JournalFrame:Refresh()
 	end })
-
-	-- the note of the section, or why the memory cannot be changed (#458): a line of its own above the list
-	frame.note = W.Text(frame, "Small", "text-2")
-	frame.note:SetWidth(INNER)
-
 	frame.table = W.DataTable(frame, COLUMNS, { rowHeight = ROW_H, rowSetup = RowSetup, rowUpdate = RowUpdate, emptyIcon = "history" })
 	frame.sheet = W.Sheet(frame, { onAction = RunAction })
-
-	frame.stats = W.Text(frame, "Small", "text-2")
-	frame.stats:SetPoint("BOTTOMLEFT", 16, 62)
-	frame.stats:SetWidth(INNER)
-	if frame.stats.SetWordWrap then frame.stats:SetWordWrap(false) end
-
+	frame.stats = W.Text(frame, "body-small", "text-2")
 	frame.export = W.Button(frame, { icon = "file_export", onClick = function() JournalFrame:ShowExport() end })
-	frame.export:SetPoint("BOTTOMLEFT", 16, 14)
 	-- "Forget everything" asks through the Dialog; a destructive action, so the danger style (#187)
 	frame.reset = W.Button(frame, { kind = "danger", icon = "delete_sweep", onClick = function()
 		frame.dialog:Ask({ title = NS:L("mem_reset_dlg_title"), text = NS:L("mem_reset_dlg_text"), confirm = NS:L("mem_reset"),
 			cancel = NS:L("dlg_cancel"), danger = true, onConfirm = function()
 				LM:Reset("all")
-				Say("mem_toast_reset")
+				Shell:Say(NS:L("mem_toast_reset"))
 				JournalFrame:Refresh()
 			end })
 	end, tip = function() return NS:L(JournalFrame:MemoryLock() or "mem_reset_tip") end })
-	frame.reset:SetPoint("LEFT", frame.export, "RIGHT", 8, 0)
-	frame.close = W.Button(frame, { kind = "outlined", onClick = function() JournalFrame:Close() end })
-	frame.close:SetPoint("BOTTOMRIGHT", -16, 14)
-
-	frame.dialog = W.Dialog(frame, "AzerothUnspokenJournalDialog", { width = 440 })
-	frame.snackbar = W.Snackbar(frame)
-	NS.Windows:Register(frame)   -- #181: raised on a click, cascaded, the narrator steps aside
-end
-
--- the tabs of the window follow JournalFrame.tabs: a tab another module registered later is added, one removed is hidden
-local function SyncTabs()
-	local bar = frame.tabBar
-	frame.syncing = true
-	bar:SetMoreText(NS:L("tab_more"))
-	local seen = {}
-	for _, t in ipairs(JournalFrame.tabs) do
-		seen[t.id] = true
-		bar:AddTab(t.id, NS:L(t.label), t.icon)
-		bar:SetTabText(t.id, NS:L(t.label))
-		bar:SetTabShown(t.id, true)
-	end
-	for id in pairs(bar.buttons) do
-		if not seen[id] then bar:SetTabShown(id, false) end
-	end
-	bar:Select(CurrentTab().id)
-	frame.syncing = false
 end
 
 local function Plain(tab)
@@ -545,9 +484,9 @@ local function Plain(tab)
 	return p == true
 end
 
--- the width a text takes in a font, and a section's column of actions: its widest row
+-- the width a text takes in a font of the window, and a section's column of actions: its widest row
 local function Width(font, text)
-	frame.measure:SetFontObject(Theme.Font(font))
+	frame.measure:SetFontObject(Theme.FontFor(frame.measure, font))
 	frame.measure:SetText(text)
 	return math.ceil(frame.measure:GetStringWidth() or 0)
 end
@@ -603,154 +542,76 @@ local function FillSheet(tab, list, locked, fresh)
 	frame.sheet:SetLines(lines, fresh)
 end
 
----Redraws the window (if it is open).
-function JournalFrame:Refresh()
-	if not frame or not frame:IsShown() then return end
-	frame.title:SetText(NS:L("mem_title"))
-	frame.intro:SetText(NS:L("mem_intro"))
-	SyncTabs()
+local function Draw(_, width)
 	local tab = CurrentTab()
-	local lock = self:MemoryLock()
+	local lock = JournalFrame:MemoryLock()
 	local locked = tab.memory and lock or nil
 	local list = tab.rows()
 	local plain, back = Plain(tab), tab.back and tab.back()
 
-	-- from the top: the introduction, the tabs under it (#182), the way back, the note, the list
-	local top = W.TOP + math.ceil(frame.intro:GetStringHeight() or 14) + 4
-	frame.tabBar:ClearAllPoints()
-	frame.tabBar:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
-	top = top + W.TAB_HEIGHT + 8
-	frame.back:SetShown(back ~= nil)
-	if back then
-		frame.back:SetText(NS:L("arc_tip_back"))
-		frame.back:ClearAllPoints()
-		frame.back:SetPoint("TOPLEFT", frame, "TOPLEFT", 8, -top)
-		top = top + W.HEIGHT.small + 4
-	end
-	local note = locked and NS:L(locked) or tab.note and not back and NS:L(tab.note) or ""
-	frame.note:SetShown(note ~= "")
-	if note ~= "" then
-		W.Say(frame.note, note, locked and "warn" or "text-2")
-		frame.note:ClearAllPoints()
-		frame.note:SetPoint("TOPLEFT", 16, -top)
-		top = top + math.ceil(frame.note:GetStringHeight() or 0) + 8
-	end
-	local shown, other = plain and frame.sheet or frame.table, plain and frame.table or frame.sheet
-	other:Hide()
-	shown:ClearAllPoints()
-	shown:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
-	shown:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -16, FOOT)
-	shown:Show()
-	-- another section or another page starts from its top; the same one stays where the player left it (#371)
-	local page = tab.id .. (back and "/" .. (selectedArc or selectedPiece or "") or "")
-	local fresh = page ~= shownPage
-	shownPage = page
-	if plain then FillSheet(tab, list, locked, fresh) else FillTable(tab, list, locked, fresh) end
-
-	-- #458: why "Forget everything" cannot be pressed, in the footer, whatever section is open
+	-- the foot: what the journal holds (or why it cannot be changed, #458), the export, Forget everything
 	local st = LM:Stats()
 	if lock then W.Say(frame.stats, NS:L(lock), "warn")
 	else W.Say(frame.stats, NS:L("mem_summary", st.memories, st.permanent, st.places, st.flags), "text-2") end
 	frame.export:SetText(NS:L("mem_export"))
 	frame.reset:SetText(NS:L("mem_reset"))
 	frame.reset:SetEnabled(lock == nil)
-	frame.close:SetText(NS:L("mem_close"))
+	local foot = W.Foot(frame, frame.stats, { frame.reset, frame.export }, width)
+
+	-- from the top: the way back, the note, the list
+	local top = 0
+	frame.back:SetShown(back ~= nil)
+	if back then
+		frame.back:SetText(NS:L("arc_tip_back"))
+		frame.back:ClearAllPoints()
+		frame.back:SetPoint("TOPLEFT", frame, "TOPLEFT", -8, 0)
+		top = W.HEIGHT.small + 4
+	end
+	local note = tab.note and not back and not locked and NS:L(tab.note) or ""
+	frame.note:SetText(note)
+	frame.note:SetShown(note ~= "")
+	if note ~= "" then
+		frame.note:ClearAllPoints()
+		frame.note:SetPoint("TOPLEFT", frame, "TOPLEFT", 0, -top)
+		top = top + W.TextHeight(frame.note, width) + 10
+	end
+	local shown, other = plain and frame.sheet or frame.table, plain and frame.table or frame.sheet
+	other:Hide()
+	shown:ClearAllPoints()
+	shown:SetPoint("TOPLEFT", frame, "TOPLEFT", 0, -top)
+	shown:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", 0, foot)
+	shown:Show()
+	-- another section or another page starts from its top; the same one stays where the player left it (#371)
+	local page = tab.id .. (back and "/" .. (selectedArc or selectedPiece or "") or "")
+	local fresh = page ~= shownPage
+	shownPage = page
+	if plain then FillSheet(tab, list, locked, fresh) else FillTable(tab, list, locked, fresh) end
 end
+
+Shell:Register({ id = "journal", label = "nav_journal", icon = "history_edu", build = Build, draw = Draw, pages = function()
+	local out = {}
+	for i, t in ipairs(JournalFrame.tabs) do out[i] = { id = t.id, label = NS:L(t.label), icon = t.icon } end
+	return out
+end })
+
+---Draws the page again, when it is on screen.
+function JournalFrame:Refresh() Shell:Redraw("journal") end
 
 ---@return boolean
-function JournalFrame:IsOpen()
-	return frame ~= nil and frame:IsShown()
-end
+function JournalFrame:IsOpen() return Shell:IsOn("journal") end
 
----@param tab? string id of a tab
+---@param tab? string id of a section
 ---@return boolean opened
-function JournalFrame:Open(tab)
-	if not frame then
-		local ok, err = pcall(Build)
-		if not ok then
-			frame = nil
-			NS.Diagnostics:Error("journal", tostring(err))
-			return false
-		end
-	end
-	if tab then state.tab = tab end
-	if frame.dialog:IsShown() then frame.dialog:Hide() end   -- a question left over from before is cancelled
-	frame:Show()
-	self:Refresh()
-	return true
-end
+function JournalFrame:Open(tab) return Shell:Open("journal", tab) end
 
 function JournalFrame:Close()
-	if frame then frame:Hide() end
-	if exportFrame then exportFrame:Hide() end
+	if self:IsOpen() then Shell:Close() end
 end
 
----Opens or closes the window. false if it cannot be built (the commands fall back to text).
+---Opens the window on the journal, or closes it. false if it cannot be built (the commands fall back to text).
 ---@return boolean handled
-function JournalFrame:Toggle()
-	if self:IsOpen() then
-		self:Close()
-		return true
-	end
-	return self:Open()
-end
+function JournalFrame:Toggle() return Shell:Toggle("journal") end
 
--- key binding (#183): open or close the journal
-function AzerothUnspoken_Journal()
-	if NS.db then JournalFrame:Toggle() end
-end
-
----------------------------------------------------------------------------
--- Export: a text to select and copy
----------------------------------------------------------------------------
-local EXPORT_W, EXPORT_H = 600, 440
-
-local function BuildExport()
-	exportFrame = W.Window(UIParent, EXPORT_W, EXPORT_H, "mem_export", { name = "AzerothUnspokenJournalExport" })
-	exportFrame:SetFrameStrata("FULLSCREEN_DIALOG")
-	exportFrame.help = W.Text(exportFrame, "Small", "text-2")
-	exportFrame.help:SetPoint("TOPLEFT", 16, -W.TOP)
-	exportFrame.help:SetWidth(EXPORT_W - 32)
-	-- read only: what is typed is put back as it was, so it can only be selected and copied
-	exportFrame.area = W.TextArea(exportFrame, { width = EXPORT_W - 32, height = EXPORT_H - 84 - 64, readOnly = true,
-		onEscape = function() exportFrame:Hide() end })
-	exportFrame.area:SetPoint("TOPLEFT", 16, -84)
-	exportFrame.box = exportFrame.area.edit
-	exportFrame.close = W.Button(exportFrame, { kind = "outlined", onClick = function() exportFrame:Hide() end })
-	exportFrame.close:SetPoint("BOTTOMRIGHT", -16, 14)
-	-- the message that the text is ready sits at the left of the footer: it never covers the text to copy
-	exportFrame.snackbar = W.Snackbar(exportFrame)
-	exportFrame.snackbar:ClearAllPoints()
-	exportFrame.snackbar:SetPoint("BOTTOMLEFT", exportFrame, "BOTTOMLEFT", 16, 8)
-	exportFrame:HookScript("OnHide", function() exportFrame.snackbar:Dismiss() end)
-end
-
----Opens the window with a text, already selected, ready for Ctrl+C: the journal, or what other modules pass (the
----relationships of S6b).
----@param text? string the text (default: the journal's export)
----@param titleKey? string key of the title (default: mem_export)
----@return boolean opened false if the window cannot be built
-function JournalFrame:ShowExport(text, titleKey)
-	if not exportFrame then
-		local ok, err = pcall(BuildExport)
-		if not ok then
-			exportFrame = nil
-			NS.Diagnostics:Error("journal:export", tostring(err))
-			return false
-		end
-	end
-	exportFrame.titleKey = titleKey or "mem_export"
-	exportFrame.title:SetText(NS:L(exportFrame.titleKey))
-	exportFrame.help:SetText(NS:L("mem_export_help"))
-	exportFrame.close:SetText(NS:L("mem_close"))
-	exportFrame:Show()
-	exportFrame.area:SetText(text or LM:ExportText())
-	exportFrame.area:SelectAll()
-	exportFrame.snackbar:Say(NS:L("mem_toast_export"))
-	return true
-end
-
----@return boolean
-function JournalFrame:IsExportOpen()
-	return exportFrame ~= nil and exportFrame:IsShown()
-end
+---The journal as a text to select and copy (Shell:ShowExport).
+---@return boolean opened
+function JournalFrame:ShowExport() return Shell:ShowExport(LM:ExportText(), "mem_export") end

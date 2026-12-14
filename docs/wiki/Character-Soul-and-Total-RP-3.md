@@ -25,19 +25,19 @@ Personality is saved **per character**. If you chose a personality before this v
 
 ## How to use it
 
-### The personality window
+### The Soul page
 
-Open it with `/au soul` or the **Character soul...** button in the [[settings panel|Settings]]. Close it with **Esc**, the **X** at the top right of its title band or **Close**. The window has three cards, **Archetype and traits**, **Voice and origin** and **Topics to avoid**, drawn in the look you chose. There you can:
+The soul is a part of the addon's window. Open it with `/au soul`, with the **Soul** icon in the side bar, from the right-click menu of the speak button, or with a key you bind. **Esc**, the **X** of the title bar, or `/au soul` again closes the window. It is one page with two cards, **Archetype and traits** and **Topics to avoid**; they are side by side in a wide window, one under the other in a narrow one. There you can:
 
 - pick an **archetype** from the menu; a thin bar under it counts how many of the traits you have chosen yourself (*3 of 11 traits chosen*);
-- drag the **slider** of each trait (the value is saved when you let go), click its **-** and **+** (steps of 5) or turn the mouse wheel over it, or click **x** to clear it;
+- drag the **slider** of each trait (the value is saved when you let go), click its **-** and **+** (steps of 5), or click **x** to clear it. The mouse wheel scrolls the page and never moves a slider;
 - set the **inner voice** (*not set* in the menu takes the choice back);
 - choose the **culture of origin** from the menu (*not set* to clear it): the people your character grew up among. Only your choice counts, never race or class. It changes which [[verses and songs|Literary-Forms]] come: those of your culture more often, those of another only from someone else's mouth; with none chosen, only the pieces that belong to no culture;
 - tick the topics to avoid;
-- reset to a **neutral profile**: it removes every choice of the character (archetype, traits, inner voice, topics to avoid, culture of origin), so it asks first. The button has the red outline of the actions that lose data; a click opens a **question** ("Clear the whole profile?") with a red **Neutral profile** button and **Cancel**. **Esc** cancels the question and leaves the window open; a fight cancels it too, and during a fight **Esc** closes the question together with the window; confirming clears the profile and a short message at the top of the window says so. Closing the window cancels the question;
-- turn on **Traits from Total RP 3** (only if Total RP 3 is installed).
+- at the bottom, reset to a **neutral profile**: it removes every choice of the character (archetype, traits, inner voice, topics to avoid, culture of origin), so it asks first. The button has the red outline of the actions that lose data; a click opens a **question** ("Clear the whole profile?") with a red **Neutral profile** button and **Cancel**. **Esc** cancels the question and leaves the window open; a fight cancels it too, and during a fight **Esc** closes the question together with the window; confirming clears the profile and a short message at the bottom right says so. Closing the window cancels the question;
+- at the bottom, turn on **Traits from Total RP 3** (only if Total RP 3 is installed).
 
-Next to each trait, the window shows its value in the mono font (for the two-sided traits, which side: *cynical*, *balanced*, *idealist*...) and a small badge that says where it comes from: *chosen* (by you), *Total RP 3*, *game* (a hint from game data) or *neutral*. The source is always written in words; the badge's colour only helps.
+Next to each trait, the page shows its value in the mono font (for the two-sided traits, which side: *cynical*, *balanced*, *idealist*...) and a small badge that says where it comes from: *chosen* (by you), *Total RP 3*, *game* (a hint from game data) or *neutral*. The source is always written in words; the badge's colour only helps.
 
 ### Archetypes
 
@@ -93,7 +93,7 @@ Your **personality shapes the mood**: a stoic character is shaken less and more 
 
 The narrator lets the mood **colour the lines**, without naming it: after a death you will not hear a cheerful "hello again!" when you come back to the place, and a worried character may notice the bushes that look like an ambush. Most lines stay as they are.
 
-**Switching it off.** Untick **Emotions** in the modules of the [[settings panel|Settings]], or type `/au emotion off`. With emotions off the narrator behaves exactly as it did before they existed, and the saved mood is cleared. `/au emotion on` turns them back on.
+**Switching it off.** Turn **Emotions** off in **[[Settings|Settings#modules]] > Modules**, or type `/au emotion off`. With emotions off the narrator behaves exactly as it did before they existed, and the saved mood is cleared. `/au emotion on` turns them back on.
 
 **What is saved.** Only the slow emotions (resolve, serenity, nostalgia, melancholy), only when they are strong, as a number and the time it was recorded, so they can carry over to your next session and keep fading while you are away. Never what caused them, never any text. See [[Privacy and Data|Privacy-and-Data]].
 
@@ -109,7 +109,7 @@ The narrator lets the mood **colour the lines**, without naming it: after a deat
 
 | Command | What it does |
 |---|---|
-| `/au soul` | opens the personality window |
+| `/au soul` | opens the Soul page, or closes it when it is on screen |
 | `/au soul list` (`lista`, `show`, `mostra`) | prints the current personality |
 | `/au soul archetype` (`archetipo`, `arch`) | lists the archetypes |
 | `/au soul archetype <id>` | picks an archetype, for example `/au soul archetype scholar` |
@@ -142,16 +142,16 @@ Total RP 3 is a popular roleplay profile addon. **Azeroth Unspoken works fully w
 
 | What | Default | How to turn it on or off | Reads |
 |---|---|---|---|
-| **Name from Total RP 3** | on | panel, wizard | the first name and last name of **your own** profile, used in lines |
-| **Traits from Total RP 3** | off | `/au soul trp3 on\|off`, personality window | the public personality traits of **your own** profile |
-| **Read others' Total RP 3** | off | panel, wizard, `/au who trp3 on\|off` | race, class and personality traits of **other players'** public profiles |
-| **Stay private when out of character** | on | `/au trp3 ooc on\|off` | whether **your own** status is *in character* or *out of character* |
+| **Name from Total RP 3** | on | Settings > General, wizard | the first name and last name of **your own** profile, used in lines |
+| **Traits from Total RP 3** | off | `/au soul trp3 on\|off`, the Soul page | the public personality traits of **your own** profile |
+| **Read others' Total RP 3** | off | Settings > Privacy, wizard, `/au who trp3 on\|off` | race, class and personality traits of **other players'** public profiles |
+| **Silent out of character** | on | Settings > Chat, `/au trp3 ooc on\|off` | whether **your own** status is *in character* or *out of character* |
 
 ### Your name: first, last or both
 
 With *Name from Total RP 3* on and a first name in your profile, the addon names your character from the profile: by
-default the first name and the last name together ("Uther Lightbringer"). The **Character's name** row of the
-[[settings panel|Settings]], or `/au name first|last|both`, picks the first name only, the last name only, or both. A
+default the first name and the last name together ("Uther Lightbringer"). The **First or last name** row of
+**[[Settings|Settings#general]] > General**, or `/au name first|last|both`, picks the first name only, the last name only, or both. A
 profile with no last name is always named by its first name; a profile with no first name falls back to your character's
 name. The name is used before an emote: in the narrator box, in an emote proposed for `/say` or a group channel, and in
 the `/au test` preview. On the real `/emote` channel the game itself writes your character's WoW name before the emote, and no addon can change it (Total RP 3 users see your RP name there, through Total RP 3).
@@ -176,7 +176,7 @@ Reading other players' profiles is a separate consent, **off by default**. When 
 - nothing it reads is saved;
 - *Name from Total RP 3* must be on too.
 
-Turn it on with `/au who trp3 on`, the **Read others' Total RP 3** row of the [[settings panel|Settings]], or the wizard. Turning it **on** takes two steps: a confirmation dialog shows the warning, and **Turn on** (or the same click or command again, after a couple of seconds) confirms. Turning it **off** is one step. While *Name from Total RP 3* is off, the row says *on, needs name*: it is on but does nothing yet. See also [[Interlocutor and Place|Interlocutor-and-Place]].
+Turn it on with `/au who trp3 on`, the **Read others' Total RP 3** row of **[[Settings|Settings#privacy]] > Privacy**, or the wizard. Turning it **on** takes two steps: a confirmation dialog shows the warning, and **Turn on** (or the same click or command again, after a couple of seconds) confirms. Turning it **off** is one step. While *Name from Total RP 3* is off, the row says *on, needs name*: it is on but does nothing yet. See also [[Interlocutor and Place|Interlocutor-and-Place]].
 
 ### Out of character: the narrator stays private
 
@@ -190,9 +190,9 @@ propose in-character lines for chat:
 - the first time a line stays private for this reason, a message in the chat frame tells you.
 
 Switch back to *in character* in Total RP 3 and proposals come back. This is **on by default**. Turn it off with
-`/au trp3 ooc off` if you want proposals whatever Total RP 3 says; `/au trp3` shows how it is set and what Total RP 3
+**Silent out of character** in **Settings > Chat**, or `/au trp3 ooc off`, if you want proposals whatever Total RP 3 says; `/au trp3` shows how it is set and what Total RP 3
 says right now. It only ever keeps lines private, so it works even when *Name from Total RP 3* is off. Without Total
-RP 3, or when Total RP 3 gives no clear status, nothing is held. A row in the settings panel will follow.
+RP 3, or when Total RP 3 gives no clear status, nothing is held.
 
 ### How the addon talks to Total RP 3
 
@@ -207,17 +207,17 @@ If Total RP 3 is missing, or changes in a way the addon does not understand, the
 
 ## What you will see
 
-- In the window: each trait with its value and source.
+- In the Soul page: each trait with its value and source.
 - In chat, after a command, a short confirmation such as *"Stoicism: 75 (high). Takes effect now."*
 - In play: lines that sound more like your character over time. The effect is gentle by design.
 
-![Illustrative mockup: the Character soul window](../design/mockups/png/profile.png)
+![Illustrative mockup: the Soul](../design/mockups/png/profile.png)
 
-*Illustrative mockup, not an in-game screenshot: traits from 0 to 100, the inner voice, the culture of origin and the topics to avoid.*
+*Illustrative mockup, not an in-game screenshot: traits from 0 to 100, the inner voice, the culture of origin and the topics to avoid. The pictures on this page still show the windows as they were before they became one window (they are redrawn in step UI-AC5).*
 
 ![Illustrative mockup: Neutral profile waiting for a second click](../design/mockups/png/profile-reset-armed.png)
 
-*Illustrative mockup, not an in-game screenshot: Neutral profile clears every choice, after a second click.*
+*Illustrative mockup, not an in-game screenshot: Neutral profile clears every choice; the picture shows the old way of asking, a second click, now a dialog.*
 
 ![Illustrative mockup: the consent to read other players' Total RP 3](../design/mockups/png/consent-trp3-others.png)
 

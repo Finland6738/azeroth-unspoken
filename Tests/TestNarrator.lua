@@ -820,10 +820,12 @@ T.run("#8: l'invio automatico richiede due gesti, da comando, pannello e wizard"
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	autoRow:Click()
 	T.ok(not NS.db.output.autoPublicSay and Gateway:IsAutoArmed(), "primo clic: avviso e attesa")
+	NS.SettingsFrame:View()
 	T.ok(autoRow.word:GetText():find(NS:L("consent_off_reading"), 1, true), "la riga dice, a parole: spento, leggi prima")
 	autoRow:Click()
 	T.ok(not NS.db.output.autoPublicSay, "un doppio clic non supera la conferma (#178)")
 	ADVANCE(NS.Consent.MIN_DELAY + 0.5)
+	NS.SettingsFrame:View()
 	T.ok(autoRow.word:GetText():find(NS:L("consent_off_ready"), 1, true), "dopo la pausa la riga dice: spento, conferma")
 	autoRow:Click()
 	T.ok(NS.db.output.autoPublicSay and Gateway:IsAutoActive(), "secondo clic, dopo la pausa: attivo")
@@ -1060,15 +1062,10 @@ T.run("#177: tempo di lettura per carattere UTF-8, velocità e 'riduci il movime
 	NS.db.ui.animations = true
 end)
 
-T.run("#177, #179, #187: the settings rows, their sections and the help under the last row", function()
+T.run("#177, #187, UI-AC3: the settings rows, their cards and their pages", function()
 	Reset()
 	NS.db.locale = "en"
-	-- the panel rewrites its labels when it is shown
-	local panels = FindWidgets(function(w) return w.name == NS.name and w.scripts.OnShow ~= nil end)
-	local panel = panels[#panels]   -- the panel built last is the one in use
-	T.ok(panel ~= nil, "pannello trovato")
-	panel.scripts.OnShow(panel)
-	local function Row(key) return panel.rows[key] end
+	local function Row(key) return NS.SettingsFrame:Row(key) end
 	-- #187: a plain label next to its control; the control shows the value only
 	local waits = Row("opt_waits")
 	T.ok(waits ~= nil and waits.label:GetText() == "Proposal waits", "riga 'Proposal waits', with its label as text")
@@ -1113,48 +1110,36 @@ T.run("#177, #179, #187: the settings rows, their sections and the help under th
 	Row("opt_fontsize").minus:Click()
 	T.eq(#NS.Config:Validate(NS.db), 0, "valori validi")
 
-	-- #187: eight sections with their headers, in this order (UI-3 adds Appearance, UI-7 Info, ADR 0059 the emote wheel)
-	local heads = {}
-	for _, h in ipairs(panel.headers) do
-		T.eq(h.fs:GetText(), NS:L(h.key), h.key .. ": the header says its name")
-		table.insert(heads, { key = h.key, y = select(5, h.section:GetPoint()) })   -- UI-6: the section carries the place
-	end
-	table.sort(heads, function(a, b) return a.y > b.y end)
-	local order = {}
-	for _, h in ipairs(heads) do table.insert(order, h.key:sub(13)) end
-	T.eq(table.concat(order, ","), "general,look,wheel,chat,narrator,modules,privacy,romance,info", "the nine sections, top to bottom (romance: ADR 0061)")
-
-	-- no control over another, every label left of its control (UI-AC2: in the page's own points, whatever they are anchored to)
-	panel:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 0, 0)   -- the canvas the client gives it
-	panel:SetSize(680, 560)
-	for key, r in pairs(panel.rows) do
-		local c = r.button or r.select or r.switch or r.seg or r.slider or r.box
-		if c and r.label then
-			T.ok(r.label:GetLeft() < c:GetLeft() and math.abs((r.label:GetTop() + r.label:GetBottom()) / 2 - (c:GetTop() + c:GetBottom()) / 2) < 10,
-				key .. ": the label is left of its control, on the same line")
+	-- UI-AC3 (#492): eight pages of cards, in this order; every card says its name and holds its rows, whole
+	local view, order = NS.SettingsFrame:View(), {}
+	for _, p in ipairs(NS.SettingsFrame.PAGES) do
+		order[#order + 1] = p.id
+		T.ok(NS.OpenSettings(p.id), p.id .. ": opens")
+		local page = view.pages[p.id]
+		T.ok(page.area:IsVisible() and #page.cards >= 1, p.id .. ": its cards are on screen")
+		for _, card in ipairs(page.cards) do
+			T.eq(card.title:GetText(), NS:L(card.titleKey), p.id .. ": the card says its name")
+			T.ok(NS:L(card.titleKey) ~= card.titleKey, card.titleKey .. " has its words")
 		end
-	end
-	T.eq(table.concat(LAYOUT(panel), "; "), "", "no control over another, none out of the page")
-
-	-- #179: the help text is under the last row, whatever the number of rows
-	-- UI-6: the rows are inside their sections, so the help is under the last section, and every row is inside its section
-	local lowest = 0
-	for _, s in ipairs(panel.sections) do
-		lowest = math.min(lowest, select(5, s:GetPoint()) - s:GetHeight())
-		for _, r in pairs(panel.rows) do
-			local c = r.button or r.select or r.switch or r.seg or r.slider or r.box   -- ADR 0061: a status row has no control
-			if c and c.parent == s then
-				T.ok(c:GetBottom() >= s:GetBottom() and c:GetTop() <= s:GetTop(), r.key .. ": the row is inside its section")
+		for _, r in ipairs(page.rows) do
+			local c = r.button or r.select or r.switch or r.options or r.slider or r.box
+			if r.label then T.ok(r.label:GetText() == NS:L(r.key) and r.label:GetText() ~= r.key, r.key .. ": the label has its words") end
+			if c and c:IsShown() then
+				local card = c.parent
+				T.ok(c:GetLeft() >= card:GetLeft() and c:GetRight() <= card:GetRight(), r.key .. ": the control is inside its card")
+				T.ok(c:GetTop() <= card:GetTop() and c:GetBottom() >= card:GetBottom(), r.key .. ": and the card is tall enough")
+				if r.label then T.ok(r.label:GetTop() >= c:GetBottom(), r.key .. ": the label is beside the control or over it, never under") end
 			end
 		end
 	end
-	T.ok(select(5, panel.help:GetPoint()) <= lowest, "the help is under the last section")
-	T.ok(panel.help:GetText():find(NS:L("chatmode_" .. NS.db.chat.mode .. "_help"), 1, true) ~= nil, "and explains the chat mode")
+	T.eq(table.concat(order, ","), "general,appearance,narrator,chat,npcs,wheel,modules,privacy", "the pages")
+	T.ok(Row("opt_chatmode_note").text:GetText():find(NS:L("chatmode_" .. NS.db.chat.mode .. "_help"), 1, true) ~= nil, "the chat mode is explained under it")
+	NS.Shell:Close()
 	-- #182: the window scale is a setting, and the open windows follow it at once
 	NS.JournalFrame:Open()
 	Row("opt_scale").plus:Click()
 	T.eq(NS.db.ui.windowScale, 1.1, "window scale +10%")
-	T.eq(_G.AzerothUnspokenJournal:GetScale(), 1.1, "#192: the open journal follows the settings at once")
+	T.eq(_G.AzerothUnspokenWindow:GetScale(), 1.1, "#192: the open journal follows the settings at once")
 	for _ = 1, 10 do Row("opt_scale").plus:Click() end
 	T.eq(NS.db.ui.windowScale, 1.5, "at most 150%")
 	for _ = 1, 20 do Row("opt_scale").minus:Click() end
@@ -1530,16 +1515,16 @@ T.run("UI-4: the editor's byte counter counts what chat will receive, over the c
 	T.ok(Narrator:OpenEditor(), "the editor opens")
 	local p = Gateway:GetPending()
 	T.ok(frame.editor:IsShown() and frame.counter:IsShown(), "with its counter")
-	T.eq(frame.counter:GetText(), "8/255 bytes", "the proposal's own text: " .. tostring(frame.counter:GetText()))
+	T.eq(frame.counter:GetText(), "length 8 of 255", "the proposal's own text: " .. tostring(frame.counter:GetText()))
 	T.ok(frame.counter._s.textColor ~= nil, "the counter has a colour")
 	-- two bytes for a letter with an accent: bytes, not letters
 	frame.editor:SetText("è")
 	frame.editor.scripts.OnTextChanged(frame.editor)
-	T.eq(frame.counter:GetText(), "2/255 bytes", "bytes: " .. tostring(frame.counter:GetText()))
+	T.eq(frame.counter:GetText(), "length 2 of 255", "bytes: " .. tostring(frame.counter:GetText()))
 	-- over the limit: a different text and the err colour; the editor's own limit is in letters (240)
 	frame.editor:SetText(string.rep("è", 130))
 	frame.editor.scripts.OnTextChanged(frame.editor)
-	T.eq(frame.counter:GetText(), "260/255 bytes (cut)", "over the limit it says so in words: " .. tostring(frame.counter:GetText()))
+	T.eq(frame.counter:GetText(), "length 260 of 255 (cut)", "over the limit it says so in words: " .. tostring(frame.counter:GetText()))
 	local r, g, b = NS.Theme.Color("err")
 	local c = frame.counter._s.textColor
 	T.ok(c and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6, "and in the err colour")
@@ -1560,7 +1545,7 @@ T.run("UI-4: the editor's byte counter counts what chat will receive, over the c
 	Gateway:Propose(Rec("emote", "narrator", "guarda lontano"), CTX, {})
 	Narrator:OpenEditor()
 	local used = Gateway:TextFor(Gateway:GetPending().form, Gateway:GetPending().edited or Gateway:GetPending().text, Gateway:GetPending().channel, Gateway:GetPending().player)
-	T.eq(frame.counter:GetText(), ("%d/255 bytes"):format(#used), "an emote: the name counts too: " .. tostring(frame.counter:GetText()))
+	T.eq(frame.counter:GetText(), ("length %d of 255"):format(#used), "an emote: the name counts too: " .. tostring(frame.counter:GetText()))
 	-- Esc still closes it, and Esc is unchanged
 	frame.editor.scripts.OnEscapePressed(frame.editor)
 	T.ok(not frame.editor:IsShown(), "Esc closes the editor")

@@ -10,7 +10,7 @@ local Engine, Config, R, LM, World = NS.Engine, NS.Config, NS.Relationships, NS.
 local Director, Narrator, RelationsFrame = NS.Director, NS.Narrator, NS.RelationsFrame
 
 local DAY = 86400
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local ELWYNN = 1429
 
 local function Guid(id) return ("Creature-0-3134-0-6-%d-0000A2E9A1"):format(id) end
@@ -576,12 +576,12 @@ T.run("the Relationships window and the detail command show the word given", fun
 		Promises()[55].oath = nil
 		Age(54, 12)
 		RelationsFrame:Open({ kind = "npc", key = 7001 })
-		local facts = _G[ROOT].dSeenFacts:GetText()
+		local facts = NS.RelationsFrame.frame.dSeenFacts:GetText()
 		T.ok(facts:find(NS:L("rel_promises_oaths", 2, 12, 1), 1, true) ~= nil, lang .. ": two open, one sworn: " .. facts)
 		-- the option
 		RelationsFrame:Open("options")
 		local opt
-		for _, o in ipairs(_G[ROOT].options) do if o.key == "promiseNotices" then opt = o end end
+		for _, o in ipairs(NS.RelationsFrame.frame.options) do if o.key == "promiseNotices" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the promise notices")
 		opt.switch:Click()
 		T.eq(NS.db.relations.promiseNotices, false, lang .. ": off with a click")

@@ -9,11 +9,13 @@
 --   opts.memory the choice is remembered for this character (AzerothUnspokenCharacterDB.ui.tableSort[memory]).
 -- columns: { { id, title (translated), width? (fixed, the gap included), flex? (its share of what is left), align? "LEFT" | "RIGHT",
 --   sortable? (default true), mono? (a number: the mono font in accent-text), text = function(data) -> string,
---   token? = function(data) -> token, value? = function(data) -> sort key (default: the text), hidden? } }
+--   token? = function(data) -> token, value? = function(data) -> sort key (default: the text), hidden?, drop? (a number: in a table
+--   too narrow for every column the one with the highest goes first, and the row's tooltip still says it) } }
 -- opts: rowHeight (36; 32 for a table without buttons), memory (the name its sort is remembered under), sort = { id, descending }
 --   (the first order), emptyIcon, emptyAction = { text(), onClick() } (the next step of an empty table), onRowClick(data, row),
 --   rowSetup(row) (a row is made), rowUpdate(row, data) (a row is filled), tip(data, cut) -> tooltip content (`cut`: the whole texts
---   of the cells that do not fit; by default those), selected(data) -> bool (the chosen row).
+--   of the cells that do not fit; by default those), selected(data) -> bool (the chosen row), flexLeast (the least width of a flexible
+--   column before a column with `drop` goes; 160). A fixed width grows with the text of the main window (ui.textSize).
 -- Methods: :SetData(list, fromTop), :SortBy(id, descending), :GetSort(), :SetOffset(n), :Refresh(), :Layout() (a column changed),
 --   :SetTitles({ [id] = text }), :SetMemory(key, sort) (another list in the same table), :SetEmptyText(text), :VisibleRows(), :GetData(), :Capacity().
 -- Lua 5.1; ordinary frames. Not tried in the game client.
@@ -134,15 +136,27 @@ function W.DataTable(parent, columns, opts)
 	-- the place of every column: the fixed ones keep their width, the flexible ones share what is left
 	local function Places()
 		local room = max((t:GetWidth() or 0) - W.SCROLL_LANE - W.TABLE_EDGE, 100)
-		local fixed, flex = 0, 0
-		for _, c in ipairs(columns) do
-			if not c.hidden then
-				if c.width then fixed = fixed + c.width else flex = flex + (c.flex or 1) end
+		local grow = Theme.TextScaleOf(t)
+		local fixed, flex
+		for _, c in ipairs(columns) do c.dropped = nil end
+		while true do
+			fixed, flex = 0, 0
+			local least, last = 0, nil
+			for _, c in ipairs(columns) do
+				if not c.hidden and not c.dropped then
+					if c.width then fixed = fixed + (c.natural and c.width or floor(c.width * grow)) else
+						flex = flex + (c.flex or 1)
+						least = least + floor((opts.flexLeast or 160) * grow)
+					end
+					if c.drop and (not last or c.drop > last.drop) then last = c end
+				end
 			end
+			if not last or fixed + least <= room then break end
+			last.dropped = true
 		end
 		local free, x, pos = max(room - fixed, 0), W.TABLE_EDGE, {}
 		for i, c in ipairs(columns) do
-			local w = c.hidden and 0 or c.width or floor(free * (c.flex or 1) / flex)
+			local w = (c.hidden or c.dropped) and 0 or c.width and (c.natural and c.width or floor(c.width * grow)) or floor(free * (c.flex or 1) / flex)
 			pos[i] = { x = x, w = w }
 			x = x + w
 		end
@@ -155,7 +169,7 @@ function W.DataTable(parent, columns, opts)
 			fs:ClearAllPoints()
 			fs:SetWidth(max(p.w - gap, 1))
 			fs:SetPoint("LEFT", r, "LEFT", p.x, 0)
-			fs:SetShown(not c.hidden)
+			fs:SetShown(not (c.hidden or c.dropped))
 		end
 	end
 
@@ -163,7 +177,7 @@ function W.DataTable(parent, columns, opts)
 	local function Cut(r)
 		local out = {}
 		for i, c in ipairs(columns) do
-			if not c.hidden and W.IsCut(r.cells[i]) then out[#out + 1] = r.cells[i]:GetText() end
+			if not c.hidden and not c.dropped and W.IsCut(r.cells[i]) then out[#out + 1] = r.cells[i]:GetText() end
 		end
 		return out
 	end
@@ -230,7 +244,7 @@ function W.DataTable(parent, columns, opts)
 	end
 	local function PlaceHead(b, p)
 		local right = b.col.align == "RIGHT"
-		b:SetShown(not b.col.hidden)
+		b:SetShown(not (b.col.hidden or b.col.dropped))
 		b:ClearAllPoints()
 		b:SetPoint("LEFT", t.head, "LEFT", p.x - 6, 0)
 		b:SetWidth(max(p.w - gap + 12, 1))
@@ -256,8 +270,8 @@ function W.DataTable(parent, columns, opts)
 		for _, r in ipairs(self.rows) do PlaceCells(r) end
 	end
 
-	---How many rows the list shows at once.
-	function t:Capacity() return #self.rows end
+	---How many rows the list shows at once: a table that got shorter (a smaller window) keeps its other rows hidden.
+	function t:Capacity() return min(#self.rows, max(floor((self.list:GetHeight() or 0) / rowH), 0)) end
 
 	local function ColumnOf(id)
 		for _, c in ipairs(columns) do if c.id == id then return c end end
@@ -311,7 +325,7 @@ function W.DataTable(parent, columns, opts)
 		local cap = self:Capacity()
 		self.offset = min(max(self.offset, 0), max(#self.sorted - cap, 0))
 		for i, r in ipairs(self.rows) do
-			local data = self.sorted[self.offset + i]
+			local data = i <= cap and self.sorted[self.offset + i] or nil
 			r.data = data
 			if data then
 				local on = opts.selected ~= nil and opts.selected(data) == true
@@ -319,7 +333,7 @@ function W.DataTable(parent, columns, opts)
 				W.SetStateColor(r.hover, on and "on-secondary-container" or "text-1")
 				for ci, c in ipairs(columns) do
 					local fs = r.cells[ci]
-					if not c.hidden then
+					if not c.hidden and not c.dropped then
 						fs:SetText(TextOf(c, data))
 						Theme.Text(fs, c.token and c.token(data) or (c.mono and "accent-text" or "text-1"))
 					end

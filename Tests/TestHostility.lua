@@ -13,7 +13,7 @@ local Director, Narrator, RelationsFrame = NS.Director, NS.Narrator, NS.Relation
 local H = R.Watch
 
 local DAY = 86400
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local PLAYER_GUID = "Player-1-00000001"
 local HUMANOID = 7
 
@@ -643,25 +643,25 @@ T.run("hostility: the window, the detail and the option", function()
 		Talk(6928, "Innkeeper Grosk", "CONFIRM_BINDER")
 		Fight(Unit(70501, { name = "Vex", cls = "elite" }), { kill = "me" })
 		RelationsFrame:Open({ kind = "npc", key = 70501 })
-		local facts = _G[ROOT].dSeenFacts:GetText()
+		local facts = NS.RelationsFrame.frame.dSeenFacts:GetText()
 		T.ok(facts:find(NS:L("rel_foe_line_killed", 0, 1), 1, true) ~= nil, lang .. ": the grudge line: " .. facts)
 		T.ok(facts:find(NS:L("rel_grudge_eternal"), 1, true) ~= nil, lang .. ": eternal")
 		RelationsFrame:Open({ kind = "npc", key = 6928 })
-		T.ok(_G[ROOT].dSeenFacts:GetText():find(NS:L("rel_home_line"), 1, true) ~= nil, lang .. ": the keeper of the hearth")
+		T.ok(NS.RelationsFrame.frame.dSeenFacts:GetText():find(NS:L("rel_home_line"), 1, true) ~= nil, lang .. ": the keeper of the hearth")
 		RelationsFrame:Open("options")
 		local opt
-		for _, o in ipairs(_G[ROOT].options) do if o.key == "eternalGrudge" then opt = o end end
+		for _, o in ipairs(NS.RelationsFrame.frame.options) do if o.key == "eternalGrudge" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the eternal grudge")
 		opt.switch:Click()
 		T.eq(NS.db.relations.eternalGrudge, false, lang .. ": off with a click")
 		RelationsFrame:Open({ kind = "npc", key = 70501 })
-		T.ok(_G[ROOT].dSeenFacts:GetText():find(NS:L("rel_grudge_grace", R.config.hostility.grudge.graceDays), 1, true) ~= nil,
+		T.ok(NS.RelationsFrame.frame.dSeenFacts:GetText():find(NS:L("rel_grudge_grace", R.config.hostility.grudge.graceDays), 1, true) ~= nil,
 			lang .. ": the grace days")
 		RelationsFrame:Open("options")
 		opt.switch:Click()
 		T.eq(NS.db.relations.eternalGrudge, true, lang .. ": on again")
 		local found
-		for _, o in ipairs(_G[ROOT].options) do if o.key == "hostilityNotices" then found = o end end
+		for _, o in ipairs(NS.RelationsFrame.frame.options) do if o.key == "hostilityNotices" then found = o end end
 		T.ok(found ~= nil, lang .. ": an option for the notices")
 		RelationsFrame:Close()
 	end

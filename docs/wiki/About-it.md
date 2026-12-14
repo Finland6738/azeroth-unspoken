@@ -6,7 +6,7 @@
   <img src="../../assets/nebula/nebula-logo-light.png" alt="Logo della community NEBULA" width="160">
 </picture>
 
-Azeroth Unspoken è un compagno di gioco di ruolo per World of Warcraft: un narratore che vedi solo tu, la voce interiore del tuo personaggio, piccole storie e un diario. Questa pagina dice chi l'ha fatto, di chi è il lavoro che condivide, con quale licenza è distribuito e dove trovarlo. Gli stessi crediti sono nel gioco: **Impostazioni → Informazioni**, oppure `/au about` (`/au about chat` li stampa in chat). Questa pagina è la traduzione italiana di [[About and Credits|About]]; il resto del wiki è in inglese.
+Azeroth Unspoken è un compagno di gioco di ruolo per World of Warcraft: un narratore che vedi solo tu, la voce interiore del tuo personaggio, piccole storie e un diario. Questa pagina dice chi l'ha fatto, di chi è il lavoro che condivide, con quale licenza è distribuito e dove trovarlo. Gli stessi crediti sono nel gioco: la parte **Informazioni** della finestra dell'addon (l'ultima icona della barra laterale), oppure `/au about` (`/au about chat` li stampa in chat). Questa pagina è la traduzione italiana di [[About and Credits|About]]; il resto del wiki è in inglese.
 
 ## Chi l'ha fatto
 
@@ -35,4 +35,4 @@ Azeroth Unspoken è un addon fatto dai fan. Non è affiliato a Blizzard Entertai
 | Bug e idee | https://github.com/Finland6738/azeroth-unspoken/issues |
 | Sostieni l'autore (facoltativo) | https://ko-fi.com/finland6738 |
 
-Nel gioco compare solo il link di Ko-fi, in una casella di sola lettura: il gioco non può aprire una pagina web, quindi clicca la casella e premi Ctrl+C per copiare il link. L'addon non contiene altri link. Ko-fi è facoltativo e non sblocca nulla; l'addon non lo chiede mai e il suo link sta solo in questa pagina delle impostazioni.
+Nel gioco compare solo il link di Ko-fi, in una casella di sola lettura: il gioco non può aprire una pagina web, quindi clicca la casella e premi Ctrl+C per copiare il link. L'addon non contiene altri link. Ko-fi è facoltativo e non sblocca nulla; l'addon non lo chiede mai e il suo link sta solo in quella pagina.

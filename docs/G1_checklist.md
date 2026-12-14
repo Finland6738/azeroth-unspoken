@@ -469,7 +469,7 @@ Corrette fuori dal gioco le issue #45, #46, #47, #48, #49, #50, #51, #52, #53, #
 97. **Il rapporto è di chi ti saluta (issue #48).** Con un bersaglio che hai in lista come nemico, fatti salutare con `/wave` da un amico che hai in lista (`/au relationships`); `/au who`.
     - **Cosa aspettarti:** `/au who` mostra l'amico (non il nemico) come interlocutore, con il suo rapporto.
     - **Cosa riportare:** se mostra il rapporto del bersaglio.
-98. **Pannello delle impostazioni, descrizioni, finestre (issue #54, FrameXML).** `/au options`, passa il mouse sul pulsante «libro» e sui pulsanti delle finestre, apri il diario con la casella di esportazione.
+98. **Pannello delle impostazioni, descrizioni, finestre (issue #54, FrameXML).** `/au options`, passa il mouse sulle icone della barra e sui controlli, apri il diario con la casella di esportazione.
     - **Cosa aspettarti:** il pannello compare tra le opzioni dei componenti aggiuntivi; i suggerimenti (tooltip) mostrano il titolo e le righe; i pulsanti hanno l'aspetto standard.
     - **Cosa riportare:** `/au debug full` (righe `api:`), errori rossi in `GameTooltip:SetOwner`/`AddLine`, `UIPanelButtonTemplate`, `InputBoxTemplate`, `UIPanelScrollFrameTemplate`, `ScrollToBottom`.
 
@@ -577,7 +577,7 @@ Il testo dei rapporti è sempre in **inglese**, qualunque lingua scelga: serve p
 - **R1.2 · Memoria all'accesso.** Dopo un minuto scrivi `/au prof copy`.
     - **Cosa aspettarti:** la memoria (ora somma l'addon e le cartelle caricate).
     - **Cosa riportare:** il testo.
-- **R1.3 · Cambio di lingua senza ricaricare (ADR 0063, LANG-3).** Nelle impostazioni clicca **Lingua delle frasi** fino a **Italiano**.
+- **R1.3 · Cambio di lingua senza ricaricare (ADR 0063, LANG-3).** In **Impostazioni > Generale** scegli **Italiano** in **Lingua**.
     - **Cosa aspettarti:** una breve pausa, poi le finestre passano all'italiano; in chat una riga dice che l'addon ora è in italiano e che l'inglese resta in memoria fino a `/reload`; `/au muse` dà subito una frase **italiana**; nel pannello c'è un pulsante **Ricarica adesso** (nessuna finestra si apre da sola). `/au packs` mostra `AzerothUnspoken_itIT ... caricata (N ms)` e una riga sull'ultimo cambio di lingua; `/au prof copy` ha "Last change of language: en to it, N ms in one call". Apri *Opzioni → Comandi → AddOn*: i nomi dei tasti di Azeroth Unspoken sono in italiano. Clicca **Ricarica adesso**: dopo il ricaricamento è caricata solo la cartella italiana.
     - **Cosa riportare:** quanto è sembrata lunga la pausa, la riga "Last change of language" di `/au prof copy`, i nomi dei tasti prima e dopo (se puoi, con la finestra dei comandi aperta durante il cambio), le righe di `/au packs`.
 - **R1.3b · Una cartella di lingua senza spunta.** Alla selezione del personaggio togli la spunta a `Azeroth Unspoken: Italian` con l'italiano scelto, poi entra.
@@ -874,6 +874,8 @@ Solo aspetto e clic, nessuna API nuova; provato solo con il client finto. Serve 
 Solo aspetto e clic; l'unica API nuova è `UISpecialFrames` (la tabella delle finestre che Esc chiude). Provato solo con il
 client finto.
 
+*Da UI-AC3 il diario, Relazioni, l'anima e le impostazioni sono pagine di una sola finestra: dove W1, W2 e W4 dicono altro, valgono AC3.1, AC3.7, AC3.10 e AC3.11.*
+
 - **W1 · Esc e la x.** Apri, una per volta, il diario (`/au journal`), l'esportazione (**Esporta** nel diario), le
   relazioni (`/au relationships`), l'anima (`/au soul`) e la guida (`/au wizard`). Chiudi ciascuna con **Esc**, poi
   riaprila e chiudila con la **X** in alto a destra.
@@ -887,7 +889,7 @@ client finto.
       il nome; «Dimentica tutto», «Rimuovi la persona», «Dimentica le osservazioni» e «Profilo neutro» hanno il bordo
       rosso.
     - **Cosa riportare:** bordi mancanti o spessi, testi che escono dai pulsanti (screenshot).
-- **W3 · Scala delle finestre.** `/au options`, sezione **Generale**, **Scala delle finestre** a 80% e a 150%, con il
+- **W3 · Scala delle finestre.** `/au options`, pagina **Aspetto**, **Scala delle finestre** a 80% e a 150%, con il
   diario aperto e con un dialogo ambientale aperto.
     - **Cosa aspettarti:** le finestre aperte cambiano dimensione subito; restano dentro lo schermo; il riquadro del
       narratore non cambia.
@@ -897,7 +899,7 @@ client finto.
       Narratore, Moduli, Privacy) che scorrono; ogni riga ha il nome a sinistra e il controllo a destra; la rotella e la
       barra fanno scorrere fino al testo d'aiuto in fondo.
     - **Cosa riportare:** se la pagina si apre vuota o su un altro addon; se non scorre; screenshot in alto e in fondo.
-- **W5 · Dialogo ambientale grande.** In **Narratore**, **Testo dei dialoghi NPC** a 24 e **Opacità dei dialoghi NPC**
+- **W5 · Dialogo ambientale grande.** In **Impostazioni > NPC**, **Dimensione del testo** a 24 e **Opacità dello sfondo**
   al 50%, poi `/au talk` vicino a un locandiere.
     - **Cosa aspettarti:** il nome, la battuta e le risposte uno sotto l'altro, senza sovrapporsi; lo sfondo più
       trasparente.
@@ -1561,7 +1563,7 @@ apri una issue con `/au debug` e una schermata.
       condivisione parte.
 - **BD.5 · Mai da solo.** Con `/au mode auto` (e il suo consenso), gioca per un po'.
     - **Atteso:** nessuna canzone o verso arriva in chat senza un tuo clic. Un combattimento durante una condivisione la ferma.
-- **BD.6 · Le impostazioni.** *Impostazioni > Generale*: **Bardo** spento, **Pulsante Condividi** spento, **Condividi in**;
+- **BD.6 · Le impostazioni.** *Impostazioni > Narratore*, card *Bardo*: **Riquadro del Bardo** spento, **Pulsante Condividi** spento, **Condividi in**;
   `/au bard`.
     - **Atteso:** Bardo spento: le canzoni nella voce interiore; Condividi spento: nessuna barra sotto il brano e nessuna
       riga nel canzoniere.
@@ -1591,7 +1593,7 @@ Costruito e provato solo fuori dal gioco. Prima accendi l'asse dell'attrazione (
 frasi romantiche arrivano con lo step R3, quindi per ora nei dialoghi non compare nessuna risposta romantica; la finestra
 usa alcune righe semplici sue. Se qualcosa non va, apri una issue con `/au debug` e una schermata.
 
-- **RB.1 · Impostazioni > Romanticismo.** Apri le impostazioni e scorri oltre Privacy.
+- **RB.1 · Impostazioni > NPC.** Apri la pagina e guarda la card *Romanticismo*.
     - **Atteso:** *Romanticismo attivo* acceso, *Tono* Cortese, *Testi espliciti (18+)* spento, *Pacchetto 18+* non
       installato; con l'asse dell'attrazione spento, l'interruttore grigio e *serve l'asse dell'Attrazione*.
     - **Segnala:** una schermata per tema; una riga tagliata o sovrapposta.
@@ -1650,7 +1652,7 @@ dettagli: se uno ti sembra esplicito, o qualcosa di diverso da due adulti consen
       frase 18+.
     - **Segnala:** il pacchetto caricato all'accesso (non deve: `C_AddOns.LoadAddOn` si chiama solo con il consenso e il
       tono *Esplicito*).
-- **RD.2 · Acceso.** Impostazioni > Romance: *Testi espliciti (18+)* due volte (l'avviso, poi la conferma), poi il tono
+- **RD.2 · Acceso.** Impostazioni > NPC: *Testi espliciti (18+)* due volte (l'avviso, poi la conferma), poi il tono
   *Esplicito*.
     - **Atteso:** il pacchetto *caricato* subito (senza `/reload`), fuori dal combattimento; dopo un `/reload` si carica di
       nuovo da solo quando entri nel mondo (o alla fine del combattimento in cui sei entrato).
@@ -2011,7 +2013,7 @@ Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gio
 - **AC2.2 · Una domanda.** Nel diario premi *Dimentica tutto*. **Atteso:** *Annulla* ha un anello intorno. Premi Tab, poi Esc. Riaprila e
   premi Invio. **Atteso:** Tab sposta l'anello, Esc e Invio su *Annulla* chiudono solo la domanda. **Segnala:** se Invio ha aperto anche
   la riga della chat, e se con la domanda aperta W, A, S, D ti muovono ancora.
-- **AC2.3 · Menu.** In **Impostazioni > Generale** apri *Lingua delle frasi* e *Pausa tra le frasi*; nella sezione della ruota apri *La sua
+- **AC2.3 · Menu.** In **Impostazioni > Generale** apri *Lingua*, in **Impostazioni > Narratore** *Tempo tra le frasi*; in **Impostazioni > Ruota delle emote** apri *La sua
   emote* e scrivi qualche lettera. **Atteso:** l'elenco si apre sopra la pagina, intero, scorre, e si chiude con Esc o con un clic fuori.
   **Segnala:** un menu sotto la pagina o tagliato.
 - **AC2.4 · Barre di scorrimento.** Con molti ricordi, trascina la barra del diario, cliccaci sotto, usa la rotella; fai lo stesso nelle
@@ -2026,7 +2028,34 @@ Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gio
 - **AC2.9 · Un combattimento.** Apri il diario e una domanda, poi inizia un combattimento. **Atteso:** la domanda si chiude, il diario
   resta, nessun messaggio di "azione bloccata".
 - **AC2.10 · Misure.** Prova la **Scala delle finestre** all'80%, al 100% e al 150%, nei tre temi. **Atteso:** i bordi sottili restano interi.
-  Al 150% una finestra può essere più alta dello schermo: si può trascinare. **Segnala:** testi che finiscono sopra qualcos'altro.
+  La finestra è sempre tutta sullo schermo (AC3.3). **Segnala:** testi che finiscono sopra qualcos'altro.
+
+## UI-AC3: una sola finestra principale (issue #532)
+
+Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gioco prima di installare**: il foglio delle icone è cambiato e ci sono file nuovi.
+
+- **AC3.1 · La finestra.** Scrivi `/au journal`. **Atteso:** una sola finestra con una barra di icone a sinistra e le schede in alto; la prima volta, dov'era il tuo
+  diario. Clicca ogni icona e ogni scheda. **Segnala:** una pagina che resta vuota, un testo sopra un altro, un errore rosso.
+- **AC3.2 · Spostare e ridimensionare.** Trascinala per il titolo contro ogni bordo dello schermo e indietro, poi trascina la freccia in basso a destra fino alla
+  misura più piccola e alla più grande. **Atteso:** non esce mai dallo schermo, si stacca subito da un bordo, la pagina la segue. `/reload`: stesso
+  posto, stessa misura, stessa pagina.
+- **AC3.3 · Scala e testo.** In **Impostazioni > Aspetto** prova *Scala delle finestre* 80%, 100%, 150% e *Dimensione del testo* Normale, Grande, Massima, in inglese e
+  in italiano. **Atteso:** la barra del titolo è sempre sullo schermo, nessuna parola tagliata. Al 150% una riga può dire fin dove arriva il tuo schermo.
+- **AC3.4 · Il narratore accanto.** Con la finestra aperta usa *Prova il narratore* (Impostazioni > Narratore), poi aspetta una frase. **Atteso:** il riquadro va accanto
+  alla finestra; se non c'è posto intorno, in fondo alla finestra, e la pagina sopra si accorcia finché la frase se ne va. **Segnala:** una frase
+  sotto la finestra o sopra ciò che stai cliccando.
+- **AC3.5 · Il pulsante «pronuncia».** Clic destro: un menu. Trascinalo col destro: si sposta e nessun menu si apre. Maiusc + clic: il narratore va in pausa, e
+  lo dicono il pulsante e la barra del titolo della finestra. **Segnala:** un menu che si apre alla fine di un trascinamento, o nessun menu.
+- **AC3.6 · Una persona.** In **Relazioni** clicca un nome. **Atteso:** la persona si apre a destra dell'elenco; scrivi una nota, clicca un altro nome: la nota è
+  salvata sulla prima. Rimpicciolisci la finestra: la persona copre l'elenco, e la croce torna indietro.
+- **AC3.7 · Esc.** Apri il diario, premi *Dimentica tutto*, premi Esc due volte. **Atteso:** si chiude prima la domanda, poi la finestra.
+- **AC3.8 · Un combattimento.** Durante un combattimento apri e chiudi la finestra con un tasto, spostala, cambia pagina. **Atteso:** nessun messaggio di "azione
+  bloccata".
+- **AC3.9 · Tasti.** Nei tasti del gioco assegna *Relazioni*, *Anima* e *Impostazioni* di Azeroth Unspoken. **Atteso:** ogni tasto apre la sua pagina e la chiude se
+  lo premi di nuovo.
+- **AC3.10 · Le opzioni del gioco.** Menu di gioco > Opzioni > AddOn > Azeroth Unspoken. **Atteso:** le stesse pagine in una colonna, il menu che cambia pagina si apre
+  sopra, *Apri la finestra* funziona.
+- **AC3.11 · Esporta.** `/au journal export` a finestra chiusa. **Atteso:** un riquadro con il testo selezionato; Ctrl+C lo copia; chiudendolo si chiude la finestra.
 
 ## Modulo riassuntivo (copia e compila)
 

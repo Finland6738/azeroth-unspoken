@@ -113,7 +113,7 @@ T.run("validazione", function()
 	T.eq(c.autoMaxPerMinute, 10, "massimo di invii automatici")
 	T.eq(n.duration, 2, "durata minima")
 	T.eq(n.alpha, 1, "opacità massima")
-	T.eq(n.fontSize, 10, "testo minimo")
+	T.eq(n.fontSize, 12, "testo minimo (#503: nessun testo sotto i 12 punti)")
 	T.eq(n.historySize, 5, "cronologia minima")
 end)
 

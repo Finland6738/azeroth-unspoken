@@ -55,16 +55,16 @@ While a piece is being shared it stays in the box (other lines wait in the histo
 
 *Illustrative mockup, not an in-game screenshot: the emote and the first verse are in chat; Next verse sends the second, Stop ends the share.*
 
-You can also share a piece you heard before: open it in the **Songbook** tab of the journal, and click **/say** or **/emote** on the row *Share it in chat, line by line*. The piece appears again in the Bard's box and the share starts.
+You can also share a piece you heard before: open it in the **Songbook** page of the journal, and click **/say** or **/emote** on the row *Share it in chat, line by line*. The piece appears again in the Bard's box and the share starts.
 
 ### The Bard's settings and commands
 
 | Setting | Default | Where | Command |
 |---|---|---|---|
-| **Bard** | on | Settings > General | `/au bard on\|off` (off: songs and verses appear in the inner voice, as before) |
-| **Share button** | on | Settings > General | `/au bard share on\|off` (off: no Share bar, no Share row in the songbook) |
-| **Share on** | /say | Settings > General, or the chip of the Share bar | `/au bard channel say\|emote` |
-| How often pieces come | rare | Settings > General, **Literary forms** | `/au literary never\|rare\|normal` |
+| **The Bard's box** | on | Settings > Narrator | `/au bard on\|off` (off: songs and verses appear in the inner voice, as before) |
+| **Share button** | on | Settings > Narrator | `/au bard share on\|off` (off: no Share bar, no Share row in the songbook) |
+| **Share on** | /say | Settings > Narrator, or the chip of the Share bar | `/au bard channel say\|emote` |
+| How often pieces come | rare | Settings > Narrator, **Literary forms** | `/au literary never\|rare\|normal` |
 
 `/au bard` alone shows the three settings. `/au bard sing [say|emote]` shares the last Bard piece shown, `/au bard next` sends the next verse (a typed command counts as a click), `/au bard stop` ends a share.
 
@@ -80,7 +80,7 @@ Each time, the narrator shows one of the pieces, picked at random, in your langu
 
 ## How often: the setting "Literary forms"
 
-In the [[settings panel|Settings]] (General), the row **Literary forms** has three values, or type `/au literary`:
+In **[[Settings|Settings#narrator]] > Narrator**, the row **Literary forms** has three values, or type `/au literary`:
 
 | Value | What it means |
 |---|---|
@@ -92,11 +92,11 @@ They never come during a fight, whatever the setting.
 
 ## The songbook
 
-Every piece your character hears or reads goes in the **songbook**: the tab **Songbook** of the [[journal|Memory-and-Journal]], or `/au songbook`. It keeps **which** pieces and **when**, never their words: the words are read from the pack when you open a piece, so a piece whose pack you removed is listed by its name only, until you forget it. Open a piece to read it whole, and:
+Every piece your character hears or reads goes in the **songbook**: the page **Songbook** of the [[journal|Memory-and-Journal]], or `/au songbook`. It keeps **which** pieces and **when**, never their words: the words are read from the pack when you open a piece, so a piece whose pack you removed is listed by its name only, until you forget it. Open a piece to read it whole, and:
 
 - **Learn** it by heart, or mark it as a **Favourite**: it comes back to mind more often, and a favourite heads the list;
 - **Mute** it: it is never said again, anywhere, until you let it speak again;
-- **Forget** it (two clicks): it leaves the songbook and can be heard again.
+- **Forget** it (it asks first): it leaves the songbook and can be heard again.
 
 When a [[nemesis|Relationships]] falls by your hand, a **song of its fall** is added to the songbook (a victory song after one meeting, a feud song after a long feud, or an old saying that mourns a fallen foe), and a private notice gives its title. It needs the verses pack; with the literary forms set to *never* no song is added.
 

@@ -42,6 +42,7 @@ Config.NAME_STYLES = { "first", "last", "both" }
 Config.THEMES = { "nebula", "aurora", "accord" }
 Config.VISIONS = { "normal", "rg", "by" }
 Config.FONT_SOURCES = { "addon", "game" }
+Config.TEXT_SIZES = { "normal", "large", "larger" }   -- UI-AC3 (#503): the text of the main window
 -- UI-AC1 (owner, 2026-12-14): how the narrator box marks the voice (ui.narrator.voiceMark): the bar along the left edge, a
 -- small square beside the name, a large square beside the text, or a band as tall as the box
 Config.VOICE_MARKS = { "bar", "small", "large", "band" }
@@ -100,6 +101,8 @@ Config.CHAT_LIMITS = {
 ---@field buttonPos? table
 ---@field buttonOpensEditor boolean il clic sul pulsante "pronuncia" apre l'editor invece di inviare (#189)
 ---@field windowScale number scale of the addon's windows and of the NPC dialogue window, 0.8-1.5 (#182)
+---@field textSize string the text of the main window: normal | large | larger, Config.TEXT_SIZES (UI-AC3, #503)
+---@field railLabels boolean the names under the icons of the main window's rail (UI-AC3)
 ---@field theme string nebula (dark, the default) | aurora (light) | accord (dark teal and gold), Config.THEMES
 ---@field vision string colour vision: normal (the default) | rg (red-green) | by (blue-yellow), Config.VISIONS (UI-AC1)
 ---@field neon boolean glows and shadows; off is flat (UI-ECO UI-2)
@@ -280,9 +283,11 @@ Config.defaults = {
 			alpha = 0.92,        -- opacità dello sfondo, 0.3-1
 			locked = false,      -- true: la finestra non si sposta
 		},
-		-- #182: the scale of the journal, export, relationships, character soul, setup guide and NPC dialogue windows
-		-- (SetScale); the narrator box has its own text size
+		-- #182: the scale of the main window, of the setup guide and of the NPC dialogue (SetScale); the narrator box has its own
+		-- text size
 		windowScale = 1,
+		textSize = "normal",   -- UI-AC3 (#503): the text of the main window
+		railLabels = false,    -- UI-AC3: the rail shows its icons alone
 		-- UI-ECO UI-2 (ADR 0058): the personal look, kept in the account like windowScale. A first run starts in the
 		-- dark theme Nebula with the effects on. `animations` is filled from the old narrator.reduceMotion in Config:Load.
 		theme = "nebula",
@@ -328,10 +333,13 @@ Config.characterDefaults = {
 	-- shape, bounds and migrations in Systems/Songbook.lua
 	songbook = { version = 1, heard = {}, learned = {}, muted = {}, favourite = {} },
 	-- UI-ECO UI-3: where this character left each window, by its global name: { point, relativePoint, x, y } on UIParent
-	-- (UI/Widgets.lua W.Window). A window never moved has no entry and opens at its first place.
+	-- (UI/Widgets.lua W.Window). A window never moved has no entry and opens at its first place. UI-AC3: the main window's is its
+	-- centre, with its size ({ "CENTER", "CENTER", x, y, w =, h = }, UI/MainWindow.lua); the entries of the windows it replaced are
+	-- moved to it, or dropped, when it is first opened.
 	windows = {},
 	-- UI-AC2: the order this character gave each table: { [table] = { id = column, desc = boolean } } (UI/Widgets/DataTable.lua)
-	ui = { tableSort = {} },
+	-- UI-AC3: the page of the main window seen last, "destination:page" ("": none yet; UI/Shell.lua checks that it still exists)
+	ui = { tableSort = {}, page = "" },
 }
 
 -- regole oltre al tipo, per percorso
@@ -350,12 +358,13 @@ Config.rules = {
 	["ui.narrator.duration"] = { min = 2, max = 30 },
 	["ui.narrator.readingSpeed"] = { min = 5, max = 40 },
 	["ui.narrator.alpha"] = { min = 0.55, max = 1 },
-	["ui.narrator.fontSize"] = { min = 10, max = 28, integer = true },
+	["ui.narrator.fontSize"] = { min = 12, max = 28, integer = true },   -- no text of the addon is under 12 points (#503)
 	["ui.narrator.voiceMark"] = { enum = Config.VOICE_MARKS },
 	["ui.narrator.historySize"] = { min = 5, max = 100, integer = true },
-	["ui.dialogue.fontSize"] = { min = 10, max = 24, integer = true },
+	["ui.dialogue.fontSize"] = { min = 12, max = 24, integer = true },
 	["ui.dialogue.alpha"] = { min = 0.3, max = 1 },
 	["ui.windowScale"] = { min = 0.8, max = 1.5 },
+	["ui.textSize"] = { enum = Config.TEXT_SIZES },
 	["ui.theme"] = { enum = Config.THEMES },
 	["ui.vision"] = { enum = Config.VISIONS },
 	["ui.fontSource"] = { enum = Config.FONT_SOURCES },
@@ -374,8 +383,10 @@ Config.rules = {
 -- a saved window position (UI-ECO UI-3): two anchor names and two finite offsets
 local function WindowPosition(v)
 	if type(v) ~= "table" or type(v[1]) ~= "string" or type(v[2]) ~= "string" then return false end
-	local x, y = v[3], v[4]
-	return type(x) == "number" and type(y) == "number" and x == x and y == y and math.abs(x) < 100000 and math.abs(y) < 100000
+	local function Finite(n) return type(n) == "number" and n == n and math.abs(n) < 100000 end
+	-- the size of the main window: both or neither
+	local sized = (v.w == nil and v.h == nil) or (Finite(v.w) and Finite(v.h) and v.w > 0 and v.h > 0)
+	return Finite(v[3]) and Finite(v[4]) and sized
 end
 
 Config.maps = {

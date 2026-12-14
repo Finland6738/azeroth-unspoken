@@ -24,12 +24,12 @@ The game saves addon data in its own saved-data folder (see [below](#where-the-f
 **For each character** (`AzerothUnspokenCharacterDB.lua`):
 
 - the list of lines recently used, so the narrator does not repeat itself;
-- where you put the windows and the narrator box (their positions, as numbers);
+- where you put the windows and the narrator box and the size of the main window (as numbers), and which of its pages you saw last;
 - your character's [[personality|Character-Soul-and-Total-RP-3]]: the intensity of each trait you set (a number from 0 to 100), the culture of origin you chose (a word such as `dwarf`), the archetype it started from and, if you had chosen a personality in an earlier version, those old choices as plain words ("stoic", "devout");
 - **only if emotions are on**: the slow, strong part of your character's [[mood|Character-Soul-and-Total-RP-3#emotions]] (resolve, serenity, nostalgia, melancholy), each as **a number and the time** it was recorded. Never what caused it, never any text. Fast emotions (tension, anger, worry...) are never saved. Turning emotions off clears it;
-- the [[journal|Memory-and-Journal]]: significant moments, places visited, flags;
+- the [[journal|Memory-and-Journal]]: significant moments, places visited, facts (small named markers);
 - the **songbook** of the [[literary forms|Literary-Forms]]: which verses and songs your character heard and when, and which ones you marked (learned, favourite, muted), as **names of pieces and times only**, never their words; at most about 300, under 10 KB;
-- the [[relationships|Relationships]]: the NPCs you dealt with (and the circumstances of the first meeting with each: the time of day, the weather, the zone and your level then; and the quests you promised them, by number only; the favor one of them asked and the nickname one gave, by their number in the list; the towns where you met them, with what the word of you there adds up to and any honorary title, as numbers and place names; the grudge of an NPC you attacked, as times and counts; the innkeeper of your hearth, by number, with their town and inn; what a town remembers of a betrayal or a foe, as times; your hunter's or warlock's pets, by their name and family, with the hours together and their bond; when you last mourned an NPC and when one last wrote you a letter, as times; the stage of a romance with an NPC and which one is your beloved, as a word, times and small counters; never anything of a group member) and, **only for players you chose**, their name (with, if the game gave it, the identity code of that player, never shown, never sent and never in the account file) with the notes, tags, labels and feelings you wrote, kept apart from what the addon observed about them (how many times you met, of which kind, where and when: never what was said);
+- the [[relationships|Relationships]]: the NPCs you dealt with (and the circumstances of the first meeting with each: the time of day, the weather, the zone and your level then; and the quests you promised them, by number only; the favor one of them asked and the nickname one gave, by their number in the list; the towns where you met them, with what the word of you there adds up to and any honorary title, as numbers and place names; the grudge of an NPC you attacked, as times and counts; the innkeeper of your hearth, by number, with their town and inn; what a town remembers of a betrayal or a foe, as times; your hunter's or warlock's pets, by their name and family, with the hours together and their bond; when you last mourned an NPC and when one last wrote you a letter, as times; the stage of a romance with an NPC and which one is your beloved, as a word, times and small counters; never anything of a group member) and, **only for players you chose**, their name (with, if the game gave it, the code the game gives that character, never shown, never sent and never in the account file) with the notes, tags, labels and feelings you wrote, kept apart from what the addon observed about them (how many times you met, of which kind, where and when: never what was said);
 - the state of your [[personal stories|Story-Arcs]] (a nemesis keeps only its NPC number and name, the state of its story and the times).
 
 When the game loads these files the addon checks them. Numbers out of range, times in the future and lists longer than their limit (300 players, 1,000 NPCs, and so on) are brought back to what is allowed, and `/au debug` lists what was cleaned (never a name). Data written by a newer version of the addon is read but never changed.
@@ -37,7 +37,7 @@ When the game loads these files the addon checks them. Numbers out of range, tim
 ## What is never stored
 
 - The text of chat messages, whispers or emotes.
-- The lines of NPC ambient dialogues.
+- The lines of the NPC dialogues.
 - Anything about a player you did not add yourself.
 - Anything read from other players' Total RP 3 profiles.
 - The narrator history: it lives in memory and is gone when you log out.
@@ -55,7 +55,7 @@ Some information helps the narrator in the moment and is forgotten when you log 
 
 ## Consent switches
 
-Five of them are **consents that cannot be given by mistake**: automatic sending, reading others' Total RP 3 profiles, recognising people by nameplate or mouseover, the shared list, and the 18+ tier of the romance. Turning one on takes two steps: a confirmation dialog shows the whole warning, and its **Turn on** button (or a second click, or the same command again) counts only after a couple of seconds, so a double-click never passes. Turning one off is always one step.
+Five of them are **consents that cannot be given by mistake**: automatic sending, reading others' Total RP 3 profiles, recognising people who are nearby, the shared list, and the 18+ tier of the romance. The first two are in **Settings > Privacy**, the next two in **Relationships > Options** (the card *Asked first*), the last in **Settings > NPCs**. Turning one on takes two steps: a confirmation dialog shows the whole warning, and its **Turn on** button (or a second click, or the same command again) counts only after a couple of seconds, so a double-click never passes. Turning one off is always one step.
 
 | What | Default | Where |
 |---|---|---|
@@ -63,18 +63,18 @@ Five of them are **consents that cannot be given by mistake**: automatic sending
 | Automatic sending | off; a warning dialog and a confirmation | [[Chat Gateway]] |
 | Registering players by themselves | off | [[Relationships]] |
 | Recognising a known player when you target them | off | [[Relationships]] |
-| Recognising a known player by nameplate or mouseover | off; a warning dialog and a confirmation | [[Relationships]] |
+| Recognising a known player who is nearby (by nameplate or mouseover) | off; a warning dialog and a confirmation | [[Relationships]] |
 | Sharing your choices about players between your characters (in the account file) | off; a warning dialog and a confirmation | [[Relationships]] |
-| Keeping the game's identity code of players in your list, to ask you about a new character with a known name or a known person with a new name | on; turn it off with `/au relationships guid off` | [[Relationships]] |
+| **Tell namesakes apart**: keeping the code the game gives each character, for players in your list, to ask you about a new character with a known name or a known person with a new name | on; turn it off in **Relationships > Options** or with `/au relationships guid off` | [[Relationships]] |
 | Your own Total RP 3 name | on | [[Settings]] |
 | Your own Total RP 3 traits | off | [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]] |
 | Reading other players' Total RP 3 | off; a warning dialog and a confirmation | [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]] |
 | Explicit romance texts (18+), in the account file | off; a warning dialog and a confirmation | [[Settings|Settings#romance]] |
-| Staying private while your Total RP 3 status is out of character | on | [[Chat Gateway]] |
+| **Silent out of character**: staying private while your Total RP 3 status is out of character | on | [[Chat Gateway]] |
 
 The addon never writes anything to Total RP 3.
 
-With *Stay private when out of character* on, the addon asks Total RP 3 only whether **your own** status is in or out
+With *Silent out of character* on, the addon asks Total RP 3 only whether **your own** status is in or out
 of character, when a line is about to be proposed or sent. The answer is never saved and never shown to anyone: it can
 only keep a line private. Other players' profiles are read through Total RP 3's public player functions, never its
 internal ones, with the same consent and the same limits as before: race, class and personality traits only.
@@ -102,13 +102,13 @@ The commands that delete [[ask first|Commands#commands-that-delete]]: type the s
 
 | What to erase | How |
 |---|---|
-| Journal (memories, places, flags) | `/au journal reset` (or `memories`, `ordinary`, `places`, `flags`), then the same command again within 30 seconds; or **Forget everything** in the journal |
-| Relationships | `/au relationships reset` (or `npcs`, `players`), then again within 30 seconds; or **Forget everything** in the relationships window |
+| Journal (memories, places, facts) | `/au journal reset` (or `memories`, `ordinary`, `places`, `flags`), then the same command again within 30 seconds; or **Forget everything** in the journal |
+| Relationships | `/au relationships reset` (or `npcs`, `players`), then again within 30 seconds; or **Forget everything** in **Relationships > List** |
 | The shared list of the account | `/au relationships reset shared`, then again within 30 seconds (turning the option off keeps it, unused; your other characters drop the records they made only because someone was on it) |
-| The identity codes of players | `/au relationships guid clear` (names and choices stay); removing a person, **Forget the observations** and `/au relationships reset players` drop them too |
-| One memory, place or relationship | the delete buttons in the journal or relationships window, or `/au journal delete <n>`, `/au relationships remove <name>` |
-| What the addon observed about one player | **Forget observations** in the relationships window, or `/au relationships forget <name>` (the person and your choices stay) |
-| Personality | `/au soul neutral` |
+| The character codes of players | `/au relationships guid clear` (names and choices stay); removing a person, **Forget observations** and `/au relationships reset players` drop them too |
+| One memory, place or relationship | the buttons **Delete** and **Forget** in the journal, **Remove person** in Relationships, or `/au journal delete <n>`, `/au relationships remove <name>` |
+| What the addon observed about one player | **Forget observations** in the panel of that person, in Relationships, or `/au relationships forget <name>` (the person and your choices stay) |
+| Personality | `/au soul neutral`, then again within 30 seconds; or **Neutral profile** in Soul |
 | Mood (emotions) | `/au emotion reset`, or `/au emotion off` to stop it altogether |
 | Stories | `/au stories skip all`, or turn them off with `/au stories off` |
 | Lines recently used | `/au memory` |

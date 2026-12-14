@@ -68,7 +68,7 @@ You do not need to uninstall a pack to stop using it.
 |---|---|
 | `/au packs` | lists every pack, with its id and whether it is on or off |
 | `/au pack <id> on` | turns a pack on |
-| `/au pack <id> off` | turns a pack off |
+| `/au pack <id> off` | turns a pack off (also **Settings > Modules**, *Packs of lines*) |
 | `/au stats` | how many lines are available in your language, per event |
 | `/au validate` | checks all packs for mistakes and prints a summary |
 | `/au validate full` | prints every problem found |

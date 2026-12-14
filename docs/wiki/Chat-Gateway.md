@@ -6,13 +6,13 @@ The Chat Gateway decides whether a line stays private or may become something yo
 
 By default every line stays in the private [[narrator box|The-Narrator]]. If you want, you can let your character's lines become **proposals**: ready-made lines that wait for you to read, edit, change channel and send, or ignore. The addon never posts on your behalf unless you deliberately choose the *automatic* mode, which asks for a confirmation.
 
-Only two [[voices|The-Narrator]] can ever become chat: the **character** voice (as spoken words) and the **narrator** voice (as an emote). The inner voice and NPC voices never go to chat. Neither do [[NPC ambient dialogues|NPC-Dialogues]] and [[personal stories|Story-Arcs]].
+Only two [[voices|The-Narrator]] can ever become chat: the **character** voice (as spoken words) and the **narrator** voice (as an emote). The inner voice and NPC voices never go to chat. Neither do [[NPC dialogues|NPC-Dialogues]] and [[personal stories|Story-Arcs]].
 
 Some lines are private whatever their voice, in every mode (also in automatic mode, and when you press "Another" or "To chat"): the narrator's **monologues**, **literary forms** (verses, songs, inscriptions, tales: lines tagged `lore` or `genre_*`, or in the literary category), and every line of **romance** (an NPC's reply to a romantic answer, a scene of the romance window, a private thought after it, any line of the 18+ pack), whatever voice a phrase pack gives it. They appear in the narrator box and nowhere else, with one exception you start yourself: the **Share** button of the [[Bard|Literary-Forms#the-bard]], which sings a song, verse or tale in chat line by line when you click it.
 
 ### Sharing a Bard piece
 
-A share is not a proposal and never comes by itself, in any mode (also in automatic mode): it starts only from your click on **Share** (or the songbook's Share row, or `/au bard sing`). It works even in the private mode, because you asked for it; it is refused while the module **Public chat** is off, while the narrator is paused, in combat, while Total RP 3 says you are out of character, while a proposal waits, and while another share runs. The first message is an emote on `/emote` (*sings an old song:*), then one verse per message on the channel you chose (`/say` or `/emote`). Every message goes through the gateway's own send: one line, at most 255 bytes, never within the pause between two sends (`floodSeconds`; a share goes at an even pace through the minute, at least 4 seconds apart), never past the messages per minute (the share waits), never while the narrator is paused, never while the game holds chat. On `/say` in the open world each verse needs a click (**Next verse**); on `/emote`, and on `/say` inside an instance, the share goes on by itself. **Stop** ends it.
+A share is not a proposal and never comes by itself, in any mode (also in automatic mode): it starts only from your click on **Share** (or the songbook's Share row, or `/au bard sing`). It works even in the private mode, because you asked for it; it is refused while the module **Chat proposals** is off, while the narrator is paused, in combat, while Total RP 3 says you are out of character, while a proposal waits, and while another share runs. The first message is an emote on `/emote` (*sings an old song:*), then one verse per message on the channel you chose (`/say` or `/emote`). Every message goes through the gateway's own send: one line, at most 255 bytes, never within the time between two messages (**Settings > Chat**, *Limits*; a share goes at an even pace through the minute, at least 4 seconds apart), never past the messages per minute (the share waits), never while the narrator is paused, never while the game holds chat. On `/say` in the open world each verse needs a click (**Next verse**); on `/emote`, and on `/say` inside an instance, the share goes on by itself. **Stop** ends it.
 
 A chat message is always **one line**. If a line written with a line break ever becomes a proposal, the break is shown and sent as " / ", and the proposal box shows exactly that.
 
@@ -27,15 +27,15 @@ A chat message is always **one line**. If a line written with a line break ever 
 
 The command is `/au mode`. Mode names: `private`, `preview`, `confirm`, `auto`, in every interface language.
 
-You can also change the mode in the [[wizard|First-Run-Wizard]] (last step) or in the [[settings panel|Settings]] (**Chat** row).
+You can also change the mode in the [[wizard|First-Run-Wizard]] (last step) or in **[[Settings|Settings#chat]] > Chat** (**Mode**).
 
 ### Turning on automatic mode
 
 Automatic mode means lines go out in your character's name, seen by everyone nearby, **without you doing anything**. So it never turns on with one click, and never with a double-click:
 
-1. Type `/au mode auto` (or click **Automatic sending** in the panel, or the automatic card in the wizard).
+1. Type `/au mode auto` (or click **Automatic sending** in **Settings > Privacy**, or the automatic card in the wizard).
 2. A **confirmation dialog** shows the whole warning: emotes, and `/say` inside instances, would be posted by themselves, in your character's name, visible to everyone nearby, without you pressing anything. Its **Turn on** button is disabled for the first two seconds. Without a dialog (some clients), the same warning goes to the chat box.
-3. Press **Turn on**, or repeat the same command or click again **after the short pause and within 30 seconds**. A second click that comes too soon is ignored, and the button says *off, read first* and then *off, confirm*. If you do nothing, nothing changes.
+3. Press **Turn on**, or repeat the same command or click again **after the short pause and within 30 seconds**. A second click that comes too soon is ignored, and the words beside the switch say *off, read first* and then *off, confirm*. If you do nothing, nothing changes.
 
 To leave automatic mode, choose any other mode, for example `/au mode confirm` or `/au mode private`. Clicking **Automatic sending** while it is on switches you to *Confirm to send*.
 
@@ -59,19 +59,23 @@ When a proposal is waiting:
 | Action | Button on the box | Key or command |
 |---|---|---|
 | Send it | **Send** | speak key, speak button, `/au speak` |
-| Edit it | **Edit** (opens the editor, with a **byte counter** on its right: the bytes the line will take in chat over the channel's limit, 255; over it the counter turns red and says *(cut)*, and the end is cut when sent; Enter sends, Esc closes) | in preview mode, the speak key opens the editor |
+| Edit it | **Edit** (opens the editor, with a **length counter** on its right, for example *length 12 of 255*: the bytes the line will take in chat and the channel's limit; over it the counter turns red and says *(cut)*, and the end is cut when sent; Enter sends, Esc closes) | in preview mode, the speak key opens the editor |
 | Get a different line | **Another** | `/au another` or its key |
-| Copy into the chat box | **To chat** | `/au copy` (`/au copy`) |
-| Change the channel | the channel chip | `/au channel <channel>` sets the default |
+| Copy into the chat box | **To chat** | `/au copy` |
+| Change the channel | the channel chip | `/au channel next`; `/au channel <channel>` sets the default |
 | Throw it away | **Discard** (the **x** only hides the box: the proposal keeps waiting) | `/au cancel` |
 
 **No proposal waiting?** The speak key, button and `/au speak` ask for a new line that fits the moment (a battle cry in combat, a thought otherwise). It comes as a proposal: press again to send it. In private mode it is shown only to you, in the narrator box.
 
 ### The speak button
 
-The speak button is a small round button with a quill icon, in the colours of the current theme. It starts **beside the narrator box**, to its right. While a proposal waits it lights up; while the narrator is paused it is dimmed and **Paused** is written under it. Drag it with the right mouse button to move it; `/au button reset` puts it back. `/au button` shows or hides it.
+The speak button is a small round button with a quill icon, in the colours of the current theme. It starts **beside the narrator box**, to its right. While a proposal waits it lights up; while the narrator is paused it is dimmed and **Paused** is written under it. Drag it with the right mouse button to move it; `/au button reset` puts it back. `/au button` shows or hides it (also **Show the button** in **Settings > Chat**).
 
-Its tooltip (the addon's own, dark on the light theme and light on the dark one) says what a left click will do now:
+- **Left click:** what the tooltip says, below.
+- **Shift and a left click:** pauses or resumes the narrator.
+- **Right click** (without moving): a menu with **Journal**, **Relationships**, **Soul**, **Settings** and **Pause the narrator**. The first four open that part of the addon's window.
+
+Its tooltip (the addon's own, dark on the light theme and light on the dark one) says what a left click will do now, and reminds you of the right click and of Shift:
 
 | Situation | The tooltip says |
 |---|---|
@@ -81,7 +85,7 @@ Its tooltip (the addon's own, dark on the light theme and light on the dark one)
 | A proposal is waiting, preview mode | "open it in the editor, then send it from there" |
 | A proposal is waiting, `/au button editor on` | "open it in the editor" |
 
-**The button opens the editor instead of sending.** If you prefer to read every line in the editor before it goes out, type `/au button editor on`. A click on the button then opens the waiting proposal in the editor, and you send it with Enter or **Send**. The speak key and `/au speak` still send at once. `/au button editor off` turns it back off (the default).
+**The button opens the editor instead of sending.** If you prefer to read every line in the editor before it goes out, turn on **A click opens the editor** in **Settings > Chat**, or type `/au button editor on`. A click on the button then opens the waiting proposal in the editor, and you send it with Enter or **Send**. The speak key and `/au speak` still send at once. `/au button editor off` turns it back off (the default).
 
 **Copy to chat box** puts the line into the game's own chat box, already on the right channel. You read it there and press Enter yourself, or edit it with the normal chat tools. This is the most hands-on way to send.
 
@@ -89,7 +93,7 @@ Its tooltip (the addon's own, dark on the light theme and light on the dark one)
 
 ### How long a proposal waits
 
-A proposal waits **25 seconds** by default; the label of the narrator box counts the seconds down. You can choose 25, 60 or 120 seconds, or **until dismissed**, with **Proposal waits** in the [[settings panel|Settings]].
+A proposal waits **25 seconds** by default; the label of the narrator box counts the seconds down. You can choose 25, 60 or 120 seconds, or **until dismissed**, with **Proposal waits** in **[[Settings|Settings#chat]] > Chat**.
 
 - While the mouse is over the narrator box, the time stops; it resumes where it was when you move the mouse away.
 - While you are editing the proposal it does not expire, and after you close the editor the wait starts again.
@@ -113,23 +117,23 @@ The default channel is **automatic**: your character's words go to `/say` and th
 | guild | `guild` | `g` |
 | instance | `instance` | `i` |
 
-Command: `/au channel <value>`. Panel: **Default channel**. If the chosen default is not available when a line is born (no party, no guild...), that line is proposed on the **automatic** channel instead, so it can still be sent. If you cycle a proposal to a channel that is not available, or the group goes away while it waits, the addon tells you and nothing is sent.
+Command: `/au channel <value>`. Settings: **Chat**, **Default channel**. If the chosen default is not available when a line is born (no party, no guild...), that line is proposed on the **automatic** channel instead, so it can still be sent. If you cycle a proposal to a channel that is not available, or the group goes away while it waits, the addon tells you and nothing is sent.
 
 When a spoken line is sent as an emote, it is written as *says, "..."* so it still reads naturally.
 
 When a narrator emote is sent on `/say` or a group channel instead of `/emote`, it starts with your character's name
-(*Thalia sighs.*), since the game shows the name only in front of real emotes. With **emote markup** on, it is
+(*Thalia sighs.*), since the game shows the name only in front of real emotes. With **Emotes between asterisks** on, it is
 written between asterisks instead (`*sighs.*`), the usual roleplay way to write an action in `/say`, which Total RP 3
 colours as an emote (its *emote detection*, on by default in Total RP 3). The game already shows who is speaking, so
-the name is not repeated. Emote markup is **off by default**: `/au trp3 markup on` turns it on. Lines sent with
+the name is not repeated. This is **off by default**: turn it on in **Settings > Chat** or with `/au trp3 markup on`. Lines sent with
 `/emote` never change.
 
 ## Out of character (Total RP 3)
 
 If Total RP 3 is installed and your status there is **out of character**, nothing is proposed for chat and nothing is
 sent by itself: the narrator stays private, whatever the mode. A proposal already waiting is dropped, not sent.
-`/au debug` shows *effective PRIVATE* and *held by Total RP 3 OOC true*. This is on by default; `/au trp3 ooc off`
-turns it off. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3#out-of-character-the-narrator-stays-private]].
+`/au debug` shows *effective PRIVATE* and *held by Total RP 3 OOC true*. This is on by default; **Silent out of character**
+in **Settings > Chat**, or `/au trp3 ooc off`, turns it off. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3#out-of-character-the-narrator-stays-private]].
 
 ## In combat
 
@@ -143,14 +147,16 @@ The game client decides what an addon may send without a key press. If it blocks
 
 ## Flood protection
 
-To keep chat pleasant for everyone, these limits always apply:
+To keep chat pleasant for everyone, these limits always apply. The first three can be changed in **[[Settings|Settings#limits]] > Chat**, card *Limits*:
 
-| Limit | Value |
-|---|---|
-| Minimum time between two sends | 4 seconds |
-| Sends per minute, any channel | 6 |
-| Automatic sends per minute | 2 |
-| Longest message | 255 bytes (longer lines are cut with "..."); with **To chat** the channel's prefix (`/s `) counts too, so the line in the chat box is also 255 bytes at most |
+| Limit | Default | Range |
+|---|---|---|
+| **Between two messages**: the least time between two sends | 4 seconds | 1–60 |
+| **Messages a minute**, any channel | 6 | 1–30 |
+| **Automatic messages a minute** | 2 | 1–10 |
+| Longest message | 255 bytes (longer lines are cut with "..."); with **To chat** the channel's prefix (`/s `) counts too, so the line in the chat box is also 255 bytes at most | fixed |
+
+The game silences anyone who writes too fast. With the default values the addon never gets near that.
 
 If you try to send too fast, you see *"too fast: wait a few seconds before sending again."* Nothing is sent while the game's chat lockdown is active, and empty messages are never sent.
 
@@ -166,13 +172,16 @@ If you try to send too fast, you see *"too fast: wait a few seconds before sendi
 
 | Setting | Default | Where |
 |---|---|---|
-| Chat mode | Private narrator only | wizard, panel **Chat**, `/au mode` |
-| Automatic sending | off | panel **Automatic sending**, `/au mode auto` twice |
-| Default channel | automatic | panel **Default channel**, `/au channel` |
-| Chat proposals module | on | panel modules; off works like private mode |
-| Speak button opens the editor | off | `/au button editor on` |
-| Stay private when Total RP 3 says out of character | on | `/au trp3 ooc on\|off` |
-| Emote markup outside `/emote` (`*action*`) | off | `/au trp3 markup on\|off` |
+| Mode | Private narrator only | wizard, **[[Settings|Settings#chat]] > Chat**, `/au mode` |
+| Automatic sending | off | **[[Settings|Settings#privacy]] > Privacy**, `/au mode auto` twice |
+| Default channel | automatic | Settings > Chat, `/au channel` |
+| Proposal waits | 25 s | Settings > Chat |
+| Chat proposals module | on | **[[Settings|Settings#modules]] > Modules**; off works like private mode |
+| Show the button | on | Settings > Chat, `/au button on\|off` |
+| A click opens the editor | off | Settings > Chat, `/au button editor on\|off` |
+| Silent out of character (Total RP 3) | on | Settings > Chat, `/au trp3 ooc on\|off` |
+| Emotes between asterisks, outside `/emote` (`*action*`) | off | Settings > Chat, `/au trp3 markup on\|off` |
+| The limits | see [Flood protection](#flood-protection) | Settings > Chat |
 
 ## What you will see
 

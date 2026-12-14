@@ -37,11 +37,11 @@ The narrator is quiet by design, so first check that it is really silent, not ju
 - **Intensity:** at 0 there are no spontaneous lines. `/au intensity` shows the value; try `/au intensity 50`.
 - **Paused:** `/au pause` resumes it.
 - **Addon off:** `/au on`.
-- **Modules:** in the [[settings panel|Settings]], check that **Personal** and **World** are on.
-- **Narrator box off:** if **Narrator box** is off in the settings, lines go to your chat window instead. Look there, or turn the box back on.
+- **Modules:** in **[[Settings|Settings#modules]] > Modules**, check that **Personal** and **World** are on.
+- **Narrator box off:** if **Show the box** is off in **Settings > Narrator**, lines go to your chat window instead. Look there, or turn the box back on.
 - **Box off screen:** `/au narrator reset` brings it back to the bottom centre.
 - **Wrong moment:** during boss fights, raids and cinematics the narrator holds back on purpose. Try entering a new zone in the open world.
-- **Just unlucky:** lines are chances, not certainties, and there is a pause between them (45 seconds by default). Give it a few minutes, or ask for one: `/au muse`.
+- **Just unlucky:** lines are chances, not certainties, and there is some time between them (45 seconds by default). Give it a few minutes, or ask for one: `/au muse`.
 - **Packs off:** `/au packs` shows whether built-in packs are on. `/au stats` shows how many lines you have.
 
 ## The lines are in the wrong language
@@ -92,7 +92,8 @@ First: **this is the default.** In *private* mode nothing ever goes to chat. Che
 
 Also check:
 
-- the **Chat proposals** module is on in the settings;
+- the **Chat proposals** module is on in **Settings > Modules**;
+- your Total RP 3 status is not *out of character* (or turn off **Silent out of character** in **Settings > Chat**);
 - the line is from the **character** or **narrator** voice: inner voice and NPC lines never go to chat.
 
 See [[Chat Gateway]].
@@ -110,22 +111,24 @@ A line in the chat names the step that failed (`config`, `compat` or `events`). 
 
 ## No NPC dialogue
 
-`/au talk` says why. The most common reasons: no NPC selected, a hostile or unknown NPC, combat, the narrator paused, intensity 0 (the button does not appear by itself), the **NPC dialogues** module off, or the automatic offer off (`/au talk offer on`). Try `/au talk test` to see the window without a real NPC. See [[NPC Dialogues|NPC-Dialogues]].
+`/au talk` says why. The most common reasons: no NPC selected, a hostile or unknown NPC, combat, the narrator paused, intensity 0 (the button does not appear by itself), the **NPC dialogues** module off, or the automatic offer off (**Offer it by itself** in **Settings > NPCs**, or `/au talk offer on`). Try `/au talk test` to see the window without a real NPC. See [[NPC Dialogues|NPC-Dialogues]].
 
 ## The journal or relationships are empty or will not change
 
-- *memory is off* or *relationships are off*: turn the **Memory** or **Relationships** module back on in the settings. In the journal window the memory tabs say *"Memory is off"* under the tabs and their buttons are greyed out.
-- *Read-only: saved by a newer version of the addon* in the journal window: see the next point.
-- *the data comes from a newer version of the addon: it can be read, not changed*, or at login *your saved data comes from a newer version of Azeroth Unspoken*: you went back to an older version of the addon after using a newer one. The login line (once per session, also at the bottom of the settings panel) names what is read only: what you change there is lost at logout or `/reload`. Install the newer version again. This also applies to your personality and mood: from a newer version they are read, never rewritten, and `/au soul` and `/au emotion` tell you they cannot change them. Nothing is lost.
+- *memory is off* or *relationships are off*: turn the **Memory** or **Relationships** module back on in **Settings > Modules**. The journal still opens with the memory off: a line at the bottom says *"Memory is off"*, and the buttons that change the memory are greyed out.
+- *Read-only: saved by a newer version of the addon* at the bottom of the journal: see the next point.
+- *the data comes from a newer version of the addon: it can be read, not changed*, or at login *your saved data comes from a newer version of Azeroth Unspoken*: you went back to an older version of the addon after using a newer one. The login line (once per session, also in **Settings > General**) names what is read only: what you change there is lost at logout or `/reload`. Install the newer version again. This also applies to your personality and mood: from a newer version they are read, never rewritten, and `/au soul` and `/au emotion` tell you they cannot change them. Nothing is lost.
 - The journal fills slowly by design: only significant moments are kept.
-- Clicking **x** on a row opens a small dialog that says the memory cannot be brought back: click **Confirm** to delete it, or **Cancel** (or close the window) to keep it.
+- **Delete** on a memory opens a small dialog that says it cannot be undone: click **Delete** there to delete it, or **Cancel** (or close the window) to keep it.
 
 ## A window or the box is in the wrong place
 
-- Narrator box: `/au narrator reset`, or **Move the box back to the middle** in the settings.
-- The box will not move: **Position locked** is on in the settings.
-- Speak button: drag it with the **right** mouse button.
-- Wizard, dialogue, journal and other windows: drag them by their title area.
+- Narrator box: `/au narrator reset`, or **Move the box back to the middle** in **Settings > Narrator**.
+- The box will not move: **Position locked** is on in **Settings > Narrator**.
+- The box moves while the addon's window is open: it steps out from under the window, or into a strip at the bottom of it, and goes back to its place afterwards.
+- Speak button: drag it with the **right** mouse button (a right click without moving opens its menu). `/au button reset` puts it back.
+- The addon's window (journal, Relationships, soul, settings): drag it by its title bar, resize it from its bottom right corner. The setup guide and the NPC dialogue: drag them by their title area.
+- Every window at once: **Reset window positions** in **Settings > Appearance**.
 
 ## Reset settings
 
@@ -143,7 +146,7 @@ Type `/au prof`. It shows how long the addon takes to pick a line and to read th
 `/au debug` prints a short report in your chat window. In order, it shows:
 
 1. the addon version and your client (version, build, language);
-2. your main settings: language, intensity, style depth, whether the narrator is paused;
+2. your main settings: language, intensity, style, whether the narrator is paused;
 3. the state of the Chat Gateway (mode, channel, sends, the last refusal), the narrator's rhythm, memory, relationships, NPC dialogues and stories;
 4. **Capabilities**: what the client allows the addon to do, marked *AVAILABLE*, *RESTRICTED* or *MISSING*;
 5. **Events**: the game events seen so far and the last few recognized;

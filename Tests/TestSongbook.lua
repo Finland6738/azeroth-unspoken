@@ -487,7 +487,7 @@ end)
 T.run("#124: the culture of origin in the soul window: a menu with every culture and \"not set\" (#491)", function()
 	Fresh()
 	T.ok(ProfileFrame:Open(), "the window opens")
-	local culture = _G.AzerothUnspokenProfile and _G.AzerothUnspokenProfile.culture
+	local culture = NS.ProfileFrame.frame and NS.ProfileFrame.frame.culture
 	T.ok(culture and culture.value, "the culture row exists")
 	T.eq(culture.value:GetText(), "not set", "not set at first")
 	for _, id in ipairs(Engine.CULTURE_ORDER) do

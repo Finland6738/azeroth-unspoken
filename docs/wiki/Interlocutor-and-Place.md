@@ -16,7 +16,7 @@ The interlocutor is the person you are dealing with: your target, or the NPC who
 
 The addon uses sources in a fixed order. The first one that says something wins:
 
-1. **Your choice.** What you set with `/au who trait`, `/au talk role` or in the relationship's detail.
+1. **Your choice.** What you set with `/au who trait`, `/au talk role` or in the panel of that person, in Relationships.
 2. **Total RP 3**, for other players, only if you gave consent (see below).
 3. **The addon's own data** about well-known NPCs.
 4. **A light tendency** from class or race. It is only a weak hint, never a rule.
@@ -28,7 +28,7 @@ binding your hearthstone, ends it; moving from an NPC's gossip to their shop doe
 
 ### Other players' Total RP 3 profiles
 
-With your consent (**off** by default), the addon can read the **public** race, class and personality traits of other players' Total RP 3 profiles. It never reads notes, history or free text, and it saves nothing. Turn it on (two steps: a warning, then a confirmation after a couple of seconds) with `/au who trp3 on`, or **Read others' Total RP 3** in the [[settings panel|Settings]]. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]].
+With your consent (**off** by default), the addon can read the **public** race, class and personality traits of other players' Total RP 3 profiles. It never reads notes, history or free text, and it saves nothing. Turn it on (two steps: a warning, then a confirmation after a couple of seconds) with `/au who trp3 on`, or **Read others' Total RP 3** in **[[Settings|Settings#privacy]] > Privacy**. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]].
 
 ### Emotes aimed at you
 

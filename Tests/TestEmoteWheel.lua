@@ -507,25 +507,23 @@ end)
 
 T.run("the Settings section: the key in two clicks, the slices, and the emote of each slice", function()
 	Reset()
-	local panel = NS.SettingsFrame.panel
-	panel:Refresh()
-	local found = false
-	for _, h in ipairs(panel.headers) do if h.key == "opt_section_wheel" then found = true end end
-	T.ok(found, "a section of its own")
-	local key = NS.SettingsFrame:Row("opt_wheel_key")
-	T.eq(key.button:GetText(), NS:L("wheel_key_none"), "not bound")
+	T.ok(NS.OpenSettings("wheel"), "a page of its own")
+	local state, key = NS.SettingsFrame:Row("opt_wheel_key"), NS.SettingsFrame:Row("opt_wheel_bind")
+	T.eq(state.text:GetText(), NS:L("wheel_key_none"), "not bound")
 	BINDINGS.BUTTON3 = "CAMERAORSELECTORMOVE"
 	key.button:Click()
 	T.eq(BINDINGS.BUTTON3, "CAMERAORSELECTORMOVE", "the first click binds nothing")
 	T.eq(key.button:GetText(), NS:L("wheel_key_arm", "CAMERAORSELECTORMOVE"), "it says what the button does now")
 	key.button:Click()
 	T.eq(BINDINGS.BUTTON3, "AZEROTHUNSPOKEN_WHEEL", "the second click binds it")
-	T.eq(key.button:GetText(), NS:L("wheel_key_middle"), "and the row says so")
+	T.eq(state.text:GetText(), NS:L("wheel_key_middle"), "and the row says so")
 	NS.SettingsFrame:Row("opt_wheel_unbind").button:Click()
 	T.eq(BINDINGS.BUTTON3, nil, "the unbind button gives it back")
 	-- the first click expires: a click much later starts again
 	key.button:Click()
+	T.ok(key.button:GetText() ~= NS:L("opt_wheel_bind"), "it asks for the second click")
 	ADVANCE(11)
+	T.eq(key.button:GetText(), NS:L("opt_wheel_bind"), "#464: the words go back by themselves when the wait ends")
 	key.button:Click()
 	T.eq(BINDINGS.BUTTON3, nil, "a second click after 10 s is a first click again")
 	P.combat = true
@@ -649,8 +647,7 @@ end)
 
 T.run("presets in the Settings: shown, the next, a new one by name, deleted in two clicks", function()
 	Reset()
-	local panel = NS.SettingsFrame.panel
-	panel:Refresh()
+	NS.OpenSettings("wheel")
 	local row = NS.SettingsFrame:Row("opt_wheel_preset")
 	T.eq(row.select:GetText(), NS:L("wheel_preset_default"), "the preset shown")
 	NS.SettingsFrame:Row("opt_wheel_preset_new").box:TypeEnter("Taverna")

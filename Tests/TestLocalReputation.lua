@@ -12,7 +12,7 @@ local Engine, Config, R, LM = NS.Engine, NS.Config, NS.Relationships, NS.LivingM
 local Director, Narrator, RelationsFrame = NS.Director, NS.Narrator, NS.RelationsFrame
 
 local DAY = 86400
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local ELWYNN, STORMWIND = 1429, 1453
 
 local function Guid(id) return ("Creature-0-3134-0-6-%d-0000A2E9A1"):format(id) end
@@ -528,12 +528,12 @@ T.run("the window, the detail, the export and the option", function()
 		Friend(514, "Smith Argus")
 		Towns().Goldshire.word = { trust = 12, affection = 12 }
 		RelationsFrame:Open({ kind = "npc", key = 514 })
-		local facts = _G[ROOT].dSeenFacts:GetText()
+		local facts = NS.RelationsFrame.frame.dSeenFacts:GetText()
 		T.ok(facts:find(NS:L("rel_town_line", "Goldshire", NS:L("rel_word_good"), 12), 1, true) ~= nil, lang .. ": the town line: " .. facts)
 		T.ok(facts:find(NS:L("rel_rival_line", "Corina Steele"), 1, true) ~= nil, lang .. ": the rival line")
 		RelationsFrame:Open("options")
 		local opt
-		for _, o in ipairs(_G[ROOT].options) do if o.key == "localNotices" then opt = o end end
+		for _, o in ipairs(NS.RelationsFrame.frame.options) do if o.key == "localNotices" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the town notices")
 		opt.switch:Click()
 		T.eq(NS.db.relations.localNotices, false, lang .. ": off with a click")

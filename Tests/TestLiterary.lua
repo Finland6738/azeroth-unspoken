@@ -437,7 +437,7 @@ T.run("#118: the setting \"Literary forms\" in the panel, the command and the sa
 	T.eq(NS.Config.defaults.literary.frequency, "rare", "rare by default (D15)")
 	local row = NS.SettingsFrame:Row("opt_literary")
 	T.ok(row ~= nil, "a row in the panel")
-	NS.SettingsFrame.panel:Refresh()
+	NS.SettingsFrame:View()
 	T.eq(row.label:GetText(), "Forme letterarie", "Italian label")
 	-- UI-6: three short words are a Segmented control, one segment each
 	T.eq(row.seg:Active(), "rare", "the value")
@@ -452,7 +452,7 @@ T.run("#118: the setting \"Literary forms\" in the panel, the command and the sa
 	T.eq(NS.db.literary.frequency, "rare", "and rare again")
 	T.eq(row.seg:Active(), "rare", "the segment follows")
 	NS.db.locale = "en"
-	NS.SettingsFrame.panel:Refresh()
+	NS.SettingsFrame:View()
 	T.eq(row.label:GetText(), "Literary forms", "English label")
 	SENT = {}
 	SlashCmdList.AZEROTHUNSPOKEN("literary never")

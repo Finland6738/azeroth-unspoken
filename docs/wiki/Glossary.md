@@ -22,13 +22,13 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **Character voice.** Words your character could say out loud. One of the [[four voices|The-Narrator]]; it can become a chat proposal.
 
-**Character Soul.** Your character's personality as the addon understands it: traits from 0 to 100, irony, inner voice and topics to avoid.
+**Character Soul.** Your character's personality as the addon understands it: traits from 0 to 100, irony, inner voice and topics to avoid. In the addon's window it is the **Soul** part.
 
 **Chat Gateway.** The part of the addon that decides what may reach chat, and how. See [[Chat Gateway]].
 
 **Consent.** A switch you turn on yourself before the addon does something that touches other people or public chat, such as reading other players' Total RP 3 profiles or automatic sending. All consents are off by default.
 
-**Cooldown.** The minimum pause between two spontaneous lines (45 seconds by default).
+**Cooldown.** The least time between two spontaneous lines (45 seconds by default), in the settings **Time between lines**.
 
 **Depth (prose depth).** The style of the lines: Natural, Literary or Elevated. See [[Intensity and Prose Depth|Intensity-and-Depth]].
 
@@ -38,7 +38,7 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **Event.** A moment the addon reacts to, such as `zone`, `battle`, `levelup` or `death`.
 
-**Flag.** A small named marker in the journal, set by stories, dialogues or by you with `/au journal flag`.
+**Fact.** A small named marker in the journal (its **Facts** page), set by stories, dialogues or by you with `/au journal flag`. In the commands it is called a *flag*.
 
 **Inner voice.** Your character's private thoughts. One of the four voices; it never goes to chat.
 
@@ -46,7 +46,7 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **Interlocutor.** The person in front of you: your target, or the NPC whose window you opened. See [[Interlocutor and Place|Interlocutor-and-Place]].
 
-**Journal.** The window with your character's memories, places, flags, stories and relationships. See [[Memory and Journal|Memory-and-Journal]].
+**Journal.** The part of the addon's window with your character's memories, places, facts, stories and songbook. See [[Memory and Journal|Memory-and-Journal]].
 
 **Label.** What a person is to you in a relationship: stranger, acquaintance, friend, comrade in arms, enemy...
 
@@ -54,11 +54,11 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **Living Memory.** The feature that remembers significant moments and recalls them honestly.
 
-**Module.** A big switch for a whole feature, in the settings panel. See [[Settings Reference|Settings]].
+**Module.** A big switch for a whole feature, in **Settings > Modules**. See [[Settings Reference|Settings#modules]].
 
 **Narrator.** The private box where lines appear, and also the storyteller voice among the four voices. See [[The Narrator and the Four Voices|The-Narrator]].
 
-**NPC Alive.** The feature that offers simulated ambient dialogues with NPCs. See [[NPC Dialogues|NPC-Dialogues]].
+**NPC Alive.** The feature that offers simulated dialogues with NPCs. See [[NPC Dialogues|NPC-Dialogues]].
 
 **NPC voice.** Something said by a person around you. One of the four voices; it never goes to chat.
 

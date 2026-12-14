@@ -7,7 +7,7 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 - The addon answers to **`/au`** and to **`/unspoken`**. They are the same: `/unspoken journal` equals `/au journal`.
 - **Command names and their arguments are always in English, whatever language you chose.** The interface language (see [[Languages]]) changes the descriptions and messages, never the words you type. In Italian, for example, you still type `/au journal`; the addon answers in Italian.
 - Commands are not case-sensitive.
-- Each command has one name. The only extra spellings are a few short forms, listed in the tables (`/au lang` for `/au language`, `/au rel` for `/au relationships`, and `s`, `e`, `p`, `g`, `i` as channel names), and a few spare words for a value: `yes` and `1` for *on*, `no` and `0` for *off*, `off` for *never* in `/au literary`, `chat` for *chatframe* in `/au combat`, `full` for *both* in `/au name`.
+- Each command has one name. The only extra spellings are a few short forms, listed in the tables (`/au lang` for `/au language`, `/au rel` and `/au relations` for `/au relationships`, `/au settings` for `/au options`, and `s`, `e`, `p`, `g`, `i` as channel names), and a few spare words for a value: `yes` and `1` for *on*, `no` and `0` for *off*, `off` for *never* in `/au literary`, `chat` for *chatframe* in `/au combat`, `full` for *both* in `/au name`.
 - Typing `/au` alone or `/au help` prints the **groups of commands**: Start, Narrator, Chat, Character, Bard, Emotes and Diagnostics. `/au help <group>` prints one group (for example `/au help chat`), `/au help <command>` one command (`/au help journal`) and `/au help all` every command. Each fits in a default chat window, except `all`: scroll the chat up to read it. Group names are typed in English, like the commands.
 - A word the addon does not know gets a short answer with the closest command, for example "Did you mean `/au journal`?" if you type `/au diario`.
 - Commands do not send anything to chat by themselves. A command that produces a line shows it in the narrator box, or as a proposal if you turned chat proposals on (see [[Chat Gateway]]).
@@ -28,9 +28,9 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | `/au help [group]` | shows the groups of commands (also `/au` alone), or one group |
 | `/au on` · `/au off` | turns the addon on or off |
 | `/au pause` | pauses the narrator at once |
-| `/au options` | opens the settings panel |
+| `/au options` | opens the settings (also `/au settings`) |
 | `/au wizard` | reopens the setup wizard |
-| `/au about` | opens the settings on the Info section (credits, licence, links) |
+| `/au about` | opens Info (credits, licence, the Ko-fi link) |
 | `/au language it` | switches to Italian |
 | `/au intensity <0-100>` | how often the narrator speaks |
 | `/au depth <style>` | how elevated the language is |
@@ -38,7 +38,7 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | `/au name <value>` | how your character is named before an emote: first, last, both |
 | `/au mode <mode>` | what may reach chat |
 | `/au speak` | sends the waiting proposal, or makes a new one |
-| `/au soul` | your character's personality |
+| `/au soul` | your character's soul: personality, inner voice, topics to avoid |
 | `/au emotion` | your character's mood |
 | `/au journal` | your character's journal |
 | `/au songbook` | the verses and songs your character heard |
@@ -46,12 +46,16 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | `/au relationships` | your relationships |
 | `/au romance` | active romance: the stage with your target, its moment, the tone, the end |
 | `/au stories` | your personal stories |
-| `/au talk` | the ambient dialogue with an NPC |
+| `/au talk` | the dialogue with an NPC |
 | `/au wheel` | the emote wheel: its slices, its presets and its key |
 | `/au emotes` | every emote the game lists, with its command |
 | `/au debug` | the diagnostic report |
 | `/au prof` | measures the addon: timings, memory, how often the narrator spoke |
 | `/au probe` | tries the client functions the next features need |
+
+## The main window
+
+`/au journal`, `/au relationships`, `/au soul`, `/au options` and `/au about` all open **the same window**, on a different part of it. Typed again while their part is on screen, `/au journal`, `/au relationships` and `/au soul` close it; with another part on screen they go to theirs. See [[Settings Reference|Settings#the-main-window]].
 
 ## General
 
@@ -65,9 +69,9 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | `/au off` | Turns the addon off: no spontaneous lines, no NPC dialogues, and stories stop moving. Lines you ask for with a command, and the windows, still work. |
 | `/au pause` | Pauses the narrator immediately, for this session only: the line on screen, its time, a waiting proposal and a Bard share are frozen and nothing goes to chat. Type it again to resume the same line. Also available as a key binding. |
 | `/au language [code]` (short form `/au lang`) | Sets the language of lines and interface: `en` (English, the default) or `it` (Italian). With no code, lists the available languages: those whose folder is installed and ticked in the AddOns list (a code outside the list is refused). The change takes effect at once (in combat, after the fight). See [[Languages]]. |
-| `/au options` | Opens the [[settings panel|Settings]]. |
+| `/au options` (short form `/au settings`) | Opens the window on the [[settings|Settings]], on the page you saw last. |
 | `/au wizard` | Reopens the [[setup wizard|First-Run-Wizard]]. |
-| `/au about` | Opens the [[settings panel|Settings]] on its **Info** section: the credits, the licence, the fan-made notice and a read-only box with the Ko-fi link, the only link the addon carries. See [[About and Credits|About]]. |
+| `/au about` | Opens the window on **Info**: the credits, the licence, the fan-made notice and a read-only box with the Ko-fi link, the only link the addon carries. See [[About and Credits|About]]. |
 | `/au about chat` | Prints the same credits and the links in the chat, where you can select and copy them. |
 
 ## Narrator style and rhythm
@@ -75,14 +79,14 @@ Every command of Azeroth Unspoken. Type them in the chat box, like any other sla
 | Command | What it does |
 |---|---|
 | `/au intensity [0-100]` | Sets how often the narrator speaks. 0 = silent for spontaneous events, 50 = balanced (default), 100 = intense. With no number, shows the current value; a word that is not a number gets an error and changes nothing. |
-| `/au depth [natural\|literary\|elevated]` | Sets the style depth (default: literary). With no value, shows the current one. |
-| `/au name [first\|last\|both]` | How the addon names your character before an emote (narrator box, emotes proposed outside `/emote`, the `/au test` preview): the first name, the last name, or both (the default). The name comes from Total RP 3 (first and last name) when *Name from Total RP 3* is on and your profile has a first name, else from your character's name, split at the first space. Without a surname every value gives the first name. With no value, shows the current choice and the name it gives. The game always writes your WoW name before an emote sent on `/emote`. See [[Settings|Settings#privacy-and-total-rp-3]]. |
+| `/au depth [natural\|literary\|elevated]` | Sets the style of the lines, **Style** in the settings (default: literary). With no value, shows the current one. |
+| `/au name [first\|last\|both]` | How the addon names your character before an emote (narrator box, emotes proposed outside `/emote`, the `/au test` preview): the first name, the last name, or both (the default). The name comes from Total RP 3 (first and last name) when *Name from Total RP 3* is on and your profile has a first name, else from your character's name, split at the first space. Without a surname every value gives the first name. With no value, shows the current choice and the name it gives. The game always writes your WoW name before an emote sent on `/emote`. See [[Settings|Settings#your-characters-name]]. |
 | `/au literary [never\|rare\|normal]` | How often [[literary forms|Literary-Forms]] (verses, songs, inscriptions, tales) come in the private narrator: rare (the default, about one every 20-30 minutes at intensity 50), normal (about twice as often) or never (none, not even with `/au event lore_test`). Never in combat. With no value, shows the current one. |
-| `/au cooldown <seconds>` | The minimum pause between two spontaneous lines, 0 to 3600 seconds (default 45). A value that is not a number gets an error and changes nothing. |
+| `/au cooldown <seconds>` | The least time between two spontaneous lines, 0 to 3600 seconds (default 45). A value that is not a number gets an error and changes nothing. |
 | `/au chance [<event> <0-100>]` | The probability, in percent, that an event produces a line. With no values, lists every event and its probability. Example: `/au chance zone 60`. An event the addon does not know, or a value that is not a number, gets an error and saves nothing. |
 | `/au ignore [<spell>]` | A spell no longer produces lines. Type it again to undo. With no spell name, lists the ignored spells. Example: `/au ignore Hearthstone`. |
 
-See [[Intensity and Prose Depth|Intensity-and-Depth]] for what these mean in play.
+All of these are also in **[[Settings|Settings#narrator]] > Narrator** (the name in General). See [[Intensity and Prose Depth|Intensity-and-Depth]] for what they mean in play.
 
 ## The narrator box
 
@@ -127,9 +131,9 @@ or the same one for another memory or person, asks again. A word the command doe
 
 This covers `/au journal delete`, `forget`, `reset` and a `pin` that releases a memory while the journal is full;
 `/au songbook reset`; `/au soul neutral`; `/au relationships remove`, `forget`, `reset` and `guid clear`;
-`/au wheel reset` and `delete`; `/au romance end`. The windows ask the same question with a dialog or a second click.
+`/au wheel reset` and `delete`; `/au romance end`. The window asks the same question with a dialog or a second click.
 What passes by itself is not asked about: the mood (`/au emotion reset`), the lines already used (`/au memory`), the
-narrator's history, window positions, and a flag, which the same command sets again.
+narrator's history, window positions, and a fact of the journal set with `/au journal flag`, which the same command sets again.
 
 ## Asking for a line
 
@@ -160,7 +164,7 @@ Anything you write after the command is used as the target, for example `/au gre
 
 | Command | What it does |
 |---|---|
-| `/au soul` | Opens the personality window. |
+| `/au soul` | Opens the window on the **Soul**; again, closes it. |
 | `/au soul list` | Prints the current personality. |
 | `/au soul neutral` | Clears every choice: neutral profile (also `/au soul archetype neutral`). [Asks first](#commands-that-delete). |
 | `/au soul archetype [id]` | Picks an archetype, a starting point for the sliders: `neutral`, `veteran`, `traveler`, `guardian`, `rogue`, `scholar`, `avenger`, `penitent`, `patriot`, `dreamer`. With no id, lists them. |
@@ -212,16 +216,16 @@ The emote wheel opens on its own key (see [Key bindings](#key-bindings)); these 
 
 | Command | What it does |
 |---|---|
-| `/au journal` | Opens the journal window. |
+| `/au journal` | Opens the window on the **Journal**, on the page you saw last; again, closes it. It opens also when the Memory module is off. |
 | `/au journal list` | Prints a summary and the latest 8 memories, with their numbers. |
 | `/au journal places` | Prints the places you remember. |
-| `/au journal flag [name]` | With a name, sets the flag, or clears it if already set. With no name, lists the flags. Names use letters, digits and `_`. |
+| `/au journal flag [name]` | The **facts** of the journal. With a name, notes the fact, or clears it if already there. With no name, lists the facts. Names use letters, digits and `_`. |
 | `/au journal export` | Shows the journal as text you can copy. |
 | `/au journal pin <n>` | Keeps memory number `n` for good (also a permanent one the addon recorded); on a memory you keep already, releases it. A release that would make the full journal remove other memories [asks first](#commands-that-delete). |
 | `/au journal delete <n>` | Deletes memory number `n`. [Asks first](#commands-that-delete). |
 | `/au journal forget <place>` | Forgets a place: next time it is a first visit again. [Asks first](#commands-that-delete). |
-| `/au journal reset [what]` | Erases memory. `what` is `all` (default), `memories`, `ordinary`, `places` or `flags`; any other word erases nothing. [Asks first](#commands-that-delete). |
-| `/au songbook` | Opens the journal on the **Songbook** tab: the verses, songs and inscriptions your character heard or read. |
+| `/au journal reset [what]` | Erases memory. `what` is `all` (default), `memories`, `ordinary`, `places` or `flags` (the facts); any other word erases nothing. [Asks first](#commands-that-delete). |
+| `/au songbook` | Opens the journal on its **Songbook** page: the verses, songs and inscriptions your character heard or read. |
 | `/au songbook list` | Prints the songbook. |
 | `/au songbook reset` | Empties the songbook. [Asks first](#commands-that-delete). |
 | `/au memory` | Clears the list of **lines already used**, so they can come up again soon. It does **not** touch the journal. No confirmation. |
@@ -232,7 +236,7 @@ See [[Memory and Journal|Memory-and-Journal]].
 
 | Command | What it does |
 |---|---|
-| `/au relationships` (short form `/au rel`) | Opens the relationships window. |
+| `/au relationships` (short forms `/au rel`, `/au relations`) | Opens the window on **Relationships**; again, closes it. |
 | `/au relationships list` | Prints a summary and the 10 most recent relationships. |
 | `/au relationships people` | Lists the people the addon suggests this session. |
 | `/au relationships add <name>` | Adds a player to your list. |
@@ -240,8 +244,8 @@ See [[Memory and Journal|Memory-and-Journal]].
 | `/au relationships remove <name\|npc:ID>` | Deletes a relationship. [Asks first](#commands-that-delete). |
 | `/au relationships detail <name>` | Prints one relationship: label, disposition and axes. |
 | `/au relationships proximity on\|off` | Recognise known players by nameplate and mouseover (this session only; off by default). `on` shows a warning; repeat after a couple of seconds, within 30 s, to confirm. `off` is immediate. |
-| `/au relationships identity [accept <name>\|keep <name>]` | Lists the questions the identity code raised (a known name that looks like a new character, a known person who may have a new name) and answers one: `accept` remembers the new code or moves the record to the new name, `keep` leaves it. Nothing changes until you answer. |
-| `/au relationships guid on\|off\|clear` | Turns the identity code on or off (on by default); `clear` forgets every stored code ([asks first](#commands-that-delete)). Names and choices stay. |
+| `/au relationships identity [accept <name>\|keep <name>]` | Lists the questions about identity (a known name that looks like a new character, a known person who may have a new name) and answers one: `accept` remembers the new character or moves the record to the new name, `keep` leaves it. Nothing changes until you answer. |
+| `/au relationships guid on\|off\|clear` | Turns **Tell namesakes apart** on or off (on by default); `clear` forgets every stored character code ([asks first](#commands-that-delete)). Names and choices stay. |
 | `/au relationships share [on\|off\|all\|copy]` | The list of people shared by your characters (off by default). `on` shows the warning; repeat after a couple of seconds, within 30 s, to confirm. `all` moves this character's choices into it, `copy` copies the shared choices into this character. |
 | `/au relationships scope <name> shared\|character` | Whose choices count for one player. |
 | `/au relationships note <name> <text>` | Writes your private note. |
@@ -285,7 +289,7 @@ See [[Interlocutor and Place|Interlocutor-and-Place]].
 
 | Command | What it does |
 |---|---|
-| `/au talk` | Opens the ambient dialogue with the NPC in front of you. |
+| `/au talk` | Opens the dialogue with the NPC in front of you. |
 | `/au talk test [style]` | Opens a dialogue with a test innkeeper, with no real NPC. It leaves no trace. Optional style: `gruff`, `jovial`, `warm`, `formal`, `terse`, `neutral`. |
 | `/au talk close` | Closes the open dialogue. |
 | `/au talk role <role>` | Tells the addon what role the NPC in front of you has: `innkeeper`, `merchant`, `guard`, `flightmaster`, `trainer`, `banker`. |
@@ -299,7 +303,7 @@ See [[NPC Dialogues|NPC-Dialogues]].
 | Command | What it does |
 |---|---|
 | `/au stories` | Lists your stories. Same as `/au stories list`. |
-| `/au stories journal` | Opens the Stories tab of the journal. |
+| `/au stories journal` | Opens the Stories page of the journal. |
 | `/au stories choose <story> [option]` | Makes a choice in a story waiting for you, or moves it on. |
 | `/au stories start <story>` | Begins a story that is available. |
 | `/au stories suspend <story\|all>` | Suspends a story: it stays as it is and frees a slot. |
@@ -307,7 +311,7 @@ See [[NPC Dialogues|NPC-Dialogues]].
 | `/au stories skip <story\|all>` | Skips a story. |
 | `/au stories disable <story\|all>` | Disables a story (with `all`: turns all stories off). |
 | `/au stories enable <story\|all>` | Enables a story again (with `all`: turns stories on). |
-| `/au stories max <1\|2>` | How many stories can be under way together (default 2). |
+| `/au stories max <1\|2>` | How many stories can be under way together (default 2); **Stories at once** in the settings. |
 | `/au stories on` · `/au stories off` | Turns all stories on or off. |
 | `/au stories status` | Prints the stories' state, for troubleshooting. |
 
@@ -352,11 +356,11 @@ Nothing is kept after you log out. `/au debug` also shows one line with the late
 
 ## If you used an older build
 
-Earlier development builds also accepted Italian command names and a few English synonyms (`/au chat`, `/au relations`, `/au npc`, `/au welcome`...). They were removed before the first release: each command now has one English name. Type the old word and the addon tells you the new one.
+Earlier development builds also accepted Italian command names and a few English synonyms (`/au chat`, `/au npc`, `/au welcome`...). They were removed before the first release: each command now has one English name. Type the old word and the addon tells you the new one.
 
 ## Key bindings
 
-Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspoken**. Sixteen actions can be bound, so everything the proposal bar, the history, the journal and the NPC dialogue offer can be done without the mouse, and the emote wheel has its key. None has a key by default.
+Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspoken**. Nineteen actions can be bound, so everything the proposal bar, the history and the NPC dialogue offer can be done without the mouse, each part of the addon's window opens with a key, and the emote wheel has its own. None has a key by default.
 
 | Action | What it does |
 |---|---|
@@ -368,8 +372,11 @@ Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspok
 | **Pause the narrator immediately (toggle)** | the same as `/au pause` |
 | **Narrator history (open/close)** | the same as `/au narrator history` |
 | **Journal (open/close)** | the same as `/au journal` |
-| **Ambient dialogue with the NPC (open/close)** | opens or closes the NPC dialogue |
-| **Emote wheel (hold, release to choose)** | hold to open the [[emote wheel|Emote-Wheel]] at the cursor, release to play the emote towards which the mouse points; release in the centre to cancel. Bind the middle mouse button here, or with a second click in the settings (*Emote wheel > Key*) |
+| **Relationships (open/close)** | the same as `/au relationships` |
+| **Soul (open/close)** | the same as `/au soul` |
+| **Settings (open/close)** | opens the settings, or closes the window when they are on screen |
+| **NPC dialogue (open/close)** | opens or closes the NPC dialogue |
+| **Emote wheel (hold, release to choose)** | hold to open the [[emote wheel|Emote-Wheel]] at the cursor, release to play the emote towards which the mouse points; release in the centre to cancel. Bind the middle mouse button here, or with *Use the middle mouse button* in **Settings > Emote wheel** |
 | **Emote wheel: next preset** | shows the next preset of the emote wheel, even while you hold the wheel open; the same as `/au wheel next` |
 | **NPC dialogue: answer 1** to **5** | presses the first to fifth button of the NPC dialogue window: an answer (they are numbered, three neutral ones and up to two flirt answers), **Talk** on an offer, **Close** at the end |
 

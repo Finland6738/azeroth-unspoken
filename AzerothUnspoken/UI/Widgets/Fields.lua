@@ -68,7 +68,7 @@ function W.EditBox(parent, opts)
 	box:SetSize(opts.width or 120, opts.height or W.HEIGHT.small)
 	box:SetAutoFocus(false)
 	Box(box)
-	box:SetFontObject(Theme.Font("Body") or ChatFontNormal)
+	box:SetFontObject(Theme.FontFor(box, "Body") or ChatFontNormal)
 	Theme.Text(box, "text-1")
 	Theme.Highlight(box)
 	if opts.letters then box:SetMaxLetters(opts.letters) end
@@ -352,6 +352,14 @@ function W.TextArea(parent, opts)
 		self.area:SetOffset(0)
 	end
 	function f:GetText() return edit:GetText() or "" end
+	---Another size: the text wraps again to the new width.
+	function f:Resize(w, h)
+		self:SetSize(w, h)
+		width = max(w - 14 - W.SCROLL_LANE, 40)
+		edit:SetWidth(width)
+		f.measure:SetWidth(width)
+		Fit()
+	end
 	function f:SelectAll()
 		edit:SetFocus()
 		edit:HighlightText()

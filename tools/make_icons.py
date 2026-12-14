@@ -64,6 +64,8 @@ GLYPHS = [
     "ink_pen", "pause", "play_arrow", "visibility_off", "menu_book", "visibility", "person", "forum", "music_note",
     # the emote wheel only (Emotes.ICONS)
     "waving_hand", "train", "swords", "shield", "skull", "crown", "notifications", "shopping_bag", "fiber_manual_record",
+    # the cards of the Settings (UI-AC3)
+    "format_size", "speed", "badge", "library_books",
 ]
 # Also drawn filled: what marks an active state (the chosen tab or destination, the voice on screen, a favourite, a pinned memory).
 FILLED = [

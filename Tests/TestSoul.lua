@@ -925,10 +925,10 @@ end)
 -- Finestra del profilo
 ---------------------------------------------------------------------------
 local function ProfileButtons()
-	local f = _G.AzerothUnspokenProfile
-	local out = { f.closeBox }   -- UI-3: the close box is in the title bar
-	-- UI-AC2: the window's own buttons sit in three cards and in the footer
-	for _, parent in ipairs({ f.traits, f.origin, f.avoid, f }) do
+	local f = NS.ProfileFrame.frame
+	local out = {}
+	-- UI-AC3: the page has two cards and a foot; the close box is the window's
+	for _, parent in ipairs({ f.traits, f.avoid, f }) do
 		for _, c in ipairs(parent.children) do
 			if c.kind == "Button" then table.insert(out, c) end
 		end
@@ -942,9 +942,8 @@ T.run("finestra del profilo", function()
 	Cmd("soul")
 	T.ok(NS.ProfileFrame:IsOpen(), "/au anima la apre")
 	local f, b = ProfileButtons()
-	T.eq(#b, 1 + 1 + 11 + 2 + 8 + 2, "pulsanti: chiusura in alto, archetipo, una x per scala, voce interiore e cultura d'origine (#124), argomenti, neutro, chiudi")
-	T.ok(b[1] == f.closeBox, "#174: the close box at the top right comes first")
-	T.ok(f.title:GetText():find("ANIMA DEL PERSONAGGIO", 1, true), "titolo")
+	T.eq(#b, 1 + 11 + 2 + 8 + 1, "pulsanti: archetipo, una x per scala, voce interiore e cultura d'origine (#124), argomenti, neutro")
+	T.eq(NS.Shell.parts.name:GetText(), "Anima", "il nome della destinazione")
 	-- archetipo: un menu, e la scelta vale subito (#491)
 	for _, a in ipairs(Personality.archetypes) do
 		T.ok(f.arch:Choose(a.id) and NS.cdb.personality.archetype == a.id, "l'archetipo " .. a.id)
@@ -1018,7 +1017,7 @@ T.run("finestra del profilo", function()
 	Personality:SetTrait("irony", 70)
 	f.reset:Click()
 	T.ok(dlg:IsShown(), "asks again")
-	f.close:Click()
+	_G.AzerothUnspokenWindow.closeBox:Click()
 	T.ok(not dlg:IsShown() and not f.snackbar:IsShown(), "#190: closing the window cancels the question and drops the toast")
 	T.ok(not Personality:IsNeutral(), "and nothing was cleared")
 	Cmd("soul")
@@ -1026,7 +1025,7 @@ T.run("finestra del profilo", function()
 	Cmd("soul")
 	Personality:Reset()
 	Cmd("soul")
-	f.close:Click()
+	_G.AzerothUnspokenWindow.closeBox:Click()
 	T.ok(not NS.ProfileFrame:IsOpen(), "chiusa")
 	Cmd("soul")
 	Cmd("soul")
@@ -1034,21 +1033,15 @@ T.run("finestra del profilo", function()
 	-- inglese
 	NS.db.locale = "en"
 	Cmd("soul")
-	T.ok(f.title:GetText():find("CHARACTER SOUL", 1, true), "titolo in inglese")
-	f.close:Click()
+	T.eq(NS.Shell.parts.name:GetText(), "Soul", "in inglese")
+	NS.ProfileFrame:Close()
 	NS.db.locale = "it"
 	T.eq(#NS.Diagnostics.errors, 0, "nessun errore")
 	for _, s in ipairs(SENT) do T.ok(s:find("^PRINT:"), "nessun invio in chat") end
-	-- dal pannello delle impostazioni
-	local opened = false
-	for _, w in ipairs(FindWidgets(function(x) return rawget(x, "Refresh") ~= nil end)) do w:Refresh() end
-	local found = FindWidgets(function(x) return x.kind == "Button" and x:GetText() == NS:L("opt_soul") end)
-	T.ok(#found >= 1, "il pulsante c'è")
-	if found[1] then
-		found[1]:Click()
-		opened = NS.ProfileFrame:IsOpen()
-	end
-	T.ok(opened, "il pulsante del pannello delle impostazioni la apre")
+	-- dalle impostazioni, con la barra
+	NS.OpenSettings()
+	NS.Shell.parts.items.soul:Click()
+	T.ok(NS.ProfileFrame:IsOpen(), "la barra la apre")
 	NS.ProfileFrame:Close()
 end)
 

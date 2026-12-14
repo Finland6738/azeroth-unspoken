@@ -709,14 +709,8 @@ T.run("ADR 0063: the notice of the retired folders, once per version", function(
 	NS.version = version
 	SlashCmdList.AZEROTHUNSPOKEN("packs")
 	T.ok(Printed(Packs.RETIRED[2] .. ": " .. NS:L("packs_retired_short")), "/au packs lists them")
-	-- the settings show it as long as the folders are there (the help text under the sections)
-	local panel = NS.SettingsFrame and NS.SettingsFrame.panel
-	if panel and panel.help then
-		panel:Refresh()
-		T.ok((panel.help:GetText() or ""):find(NS:L("packs_retired", list), 1, true) ~= nil, "the settings say it too")
-	else
-		T.ok(false, "the settings panel was not found")
-	end
+	-- the settings show it as long as the folders are there (Settings > General)
+	T.ok(NS.SettingsFrame:Row("opt_folders").text:GetText():find(NS:L("packs_retired", list), 1, true) ~= nil, "the settings say it too")
 	-- a client without DoesAddOnExist: no notice, no error, the folders still skipped
 	local exists, disable = C_AddOns.DoesAddOnExist, C_AddOns.DisableAddOn
 	local disabled = 0

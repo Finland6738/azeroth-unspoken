@@ -8,6 +8,40 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### UI-AC3: one main window (issue #532, ADR 0064)
+
+The third step of milestone M7: the journal, Relationships, the soul, the settings and Info are pages of **one window**, like Azeroth Accord's.
+
+- **Added: the main window.** A bar of icons on the left chooses the part of the addon, the tabs at the top its pages. It remembers the page,
+  the place and the size for each character, and it can be resized from its corner. The old windows are gone: every command, button and
+  key that opened one opens the right page; the window takes the place you had given the journal.
+- **Added: a person beside the list.** In Relationships a click on a name opens the person at the right of the list, not in its place.
+- **Added: settings grouped by what they are about**, in eight pages: General, Appearance, Narrator, Chat, NPCs, Emote wheel, Modules, Privacy.
+  Romance is with the NPCs, and the Attraction axis it needs is its first row (#492).
+- **Added: a control for what only a command could do, or nothing at all** (#494): how many stories at once, the offer of the NPC dialogue,
+  silence out of character, emotes between asterisks, a click that opens the editor, the chance of each moment, the spells to leave out, the
+  packs of lines, the limits of the chat, how many lines pass before one comes back, the length of the history.
+- **Added: the size of the text** of the window (Settings > Appearance): Normal, Large, Largest. No text of the addon is smaller than 12 points
+  any more, the narrator's and the NPC dialogue's included (#503).
+- **Added: a menu on the Speak button.** A right click opens it: Journal, Relationships, Soul, Settings, Pause. Dragging with the right button still
+  moves the button (#488). **Shift + click** pauses and resumes the narrator, and so does the new button in the title bar of the window (#490).
+- **Added: three key bindings**, with no key until you choose one: Relationships, Soul, Settings. `/au settings` and `/au relations` are new short forms.
+- **Fixed: the narrator and the window no longer cover each other.** The box goes to the free side of the window; when there is none, the window makes
+  room for it at its bottom while a line is on screen (#377).
+- **Fixed: a window larger than the screen.** At every scale the window, its title bar included, is whole on the screen, also after a change of
+  resolution; the same holds for the setup guide (#383).
+- **Fixed:** `/au options` and `/au about` did nothing on a client without its own Settings (#365); `/au journal` did not open with the memory off
+  (#460); the journal showed at most 200 relationships (#466: that tab is gone, the list has everyone); "click again" stayed on the emote wheel's
+  buttons after the time had passed (#464).
+- **Changed: one name for one thing** (#496): *Language*, *Style*, *Soul*, *NPC dialogue*, *Time between lines* (*Pause* is only the narrator's).
+- **Changed: plain words** (#497): *Facts* for the journal's flags, "never removed to make room", "Tell namesakes apart", "length 12 of 255".
+- **Changed:** the game's own Options > AddOns page has the same pages in one column and a button that opens the window. It is made when you open
+  it, and the settings no longer take memory at login.
+- Saved data keeps its version. New: the window's place and size, its last page, `ui.textSize`, `ui.railLabels`. The places of the old windows are
+  read once and dropped. Phrases, ids and the pack format are untouched.
+- For those who work on the addon: `UI/MainWindow.lua`, `UI/Shell.lua`, `UI/Widgets/Form.lua`, and `Tests/TestMainWindow.lua`.
+- **Not tried in the game client:** the checks are in `docs/G1_checklist.en.md`, section UI-AC3.
+
 ### UI-AC2: Azeroth Accord's widgets and the Material Symbols icons (issue #532, ADR 0064)
 
 The second step of milestone M7: every window of the addon is built with the same controls as Azeroth Accord. The windows are still the
