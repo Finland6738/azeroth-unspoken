@@ -32,9 +32,9 @@ Stories run by themselves. When something needs you, a discreet notice appears i
 
 > A story waits for your choice: "The Three Gates" (/au stories journal).
 
-### The Stories tab
+### The Stories page
 
-Open the [[journal|Memory-and-Journal]] and choose the **Stories** tab, or type `/au stories journal`. You see the stories **under way**, your **Nemeses** (with how many of the three slots are taken), those that **can begin**, those **concluded**, and those **skipped or disabled**. Click a story to see its state, what you chose so far and what it is waiting for. From there you can:
+Open the [[journal|Memory-and-Journal]] and choose the **Stories** page, or type `/au stories journal`. You see the stories **under way**, your **Nemeses** (with how many of the three slots are taken), those that **can begin**, those **concluded**, and those **skipped or disabled**. Click **Open** on a story to see its state, what you chose so far and what it is waiting for (**Back to the list** goes back). From there you can:
 
 - **Begin the story**, if it can begin;
 - **Choose** an answer, when it waits for your choice, or **Go on with the story**;
@@ -49,7 +49,7 @@ You can also **Suspend all stories** or **Skip all stories**.
 | Command | What it does |
 |---|---|
 | `/au stories` | lists your stories (also `list`, `lista`, `elenco`) |
-| `/au stories journal` | opens the Stories tab |
+| `/au stories journal` | opens the Stories page of the journal |
 | `/au stories choose <story> [option]` | answers a story's question, or moves it on |
 | `/au stories start <story>` | begins a story that can begin |
 | `/au stories suspend <story\|all>` | suspends one story, or all |
@@ -71,9 +71,9 @@ A story can be named by its id (`path`, `knownface`, `fallen`, `capitals`) or by
 
 | Setting | Default | Where |
 |---|---|---|
-| Stories module | on | [[settings panel|Settings]], modules; `/au stories on\|off` |
-| Stories at the same time | 2 | `/au stories max <1\|2>` |
-| Single stories | all enabled | Stories tab, `/au stories enable\|disable` |
+| Stories module | on | **[[Settings|Settings#modules]] > Modules**; `/au stories on\|off` |
+| Stories at once | 2 | **[[Settings|Settings#stories]] > General**; `/au stories max <1\|2>` |
+| Single stories | all enabled | the Stories page, `/au stories enable\|disable` |
 
 Story progress is saved **per character**.
 
@@ -85,11 +85,11 @@ Stories are private. Their lines stay in the narrator box and never go to chat, 
 
 - Rarely, a notice that a story can begin or waits for you.
 - Story lines in the narrator box at the key moments.
-- In the journal, the Stories tab, and a permanent memory when a story ends.
+- In the journal, the Stories page, and a permanent memory when a story ends.
 
 ![Illustrative mockup: the journal, Stories tab with the nemeses](../design/mockups/png/journal-stories.png)
 
-*Illustrative mockup, not an in-game screenshot: the Stories tab: a story under way, the stories of two nemeses, a story that can begin.*
+*Illustrative mockup, not an in-game screenshot: a story under way, the stories of two nemeses, a story that can begin. The pictures on this page still show the windows as they were before they became one window (they are redrawn in step UI-AC5).*
 
 ![Illustrative mockup: a story waiting for a choice](../design/mockups/png/journal-story-detail.png)
 

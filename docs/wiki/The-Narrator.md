@@ -70,10 +70,10 @@ These pieces are private: they are never offered for chat. A song, verse or tale
 ## How to use it
 
 - **Just play.** Lines come by themselves. Their frequency depends on [[intensity|Intensity-and-Depth]].
-- **Move the box.** Drag it with the mouse. Lock it in place from the [[settings panel|Settings]] (**Position locked**). Put it back with `/au narrator reset`.
-- **Windows never hide it.** When the guide, the journal, the relationships or the character window open on top of the box, the box steps out from under them (below, or above) and goes back to your own place when they close; the place you chose is never changed. While it shows a chat proposal or the guide's test line it is above every window. A window too big for the screen to leave room (relationships on a 768-unit-high screen) cannot be avoided, so the box stays above it. Windows you click come to the front, and a window that opens over another one is shifted a little.
-- **Pause at once.** Click the pause button (two bars) on the box, use the pause key, or type `/au pause`. Again to resume. A pause **freezes** what is on screen, like the pause of a player: the line stays, its time stops, the verses of a song stop where they were, a waiting proposal stops counting down, the lines held behind it wait, and **nothing is sent to chat** (the Send button and the speak key say the narrator is paused). **Resume continues the same line** with the time it had left, then the held lines follow. The pause lasts until you resume it or log out; after **ten minutes** the frozen line belongs to another moment, so Resume clears it instead (a text you had written in the proposal is said in the chat frame, never lost silently). While paused, the pause button shows a triangle (*Resume*), the speak button is dimmed and shows **Paused** under it, and the box's label says *paused*. A line you ask for while paused (the speak key with nothing waiting) shows at once, whole, and stays until you resume. A Bard share in chat stops when you pause, and does not start again by itself.
-- **Use the keyboard.** Every action has a key you can bind (none by default): speak, another line, discard, edit, next channel, pause, history, journal and the NPC answers. See [[Commands Reference|Commands#key-bindings]].
+- **Move the box.** Drag it with the mouse. Lock it in place in **[[Settings|Settings#narrator]] > Narrator** (**Position locked**). Put it back with `/au narrator reset`.
+- **Windows never hide it, and it never hides them.** While the addon's window (the journal, Relationships, the soul, the settings), the setup guide or the NPC dialogue covers the place of the box, the box steps out beside it: below, above, or at one side. When there is no room on any side, the main window gives it a **strip at its own bottom edge** for as long as a line is on screen, and the page above gets a little shorter. The box goes back to your own place afterwards; the place you chose is never changed. While it shows a chat proposal or the guide's test line it is above every window.
+- **Pause at once.** Click the pause button (two bars) on the box or in the title bar of the addon's window, hold Shift and click the speak button, use the pause key, or type `/au pause`. Again to resume. A pause **freezes** what is on screen, like the pause of a player: the line stays, its time stops, the verses of a song stop where they were, a waiting proposal stops counting down, the lines held behind it wait, and **nothing is sent to chat** (the Send button and the speak key say the narrator is paused). **Resume continues the same line** with the time it had left, then the held lines follow. The pause lasts until you resume it or log out; after **ten minutes** the frozen line belongs to another moment, so Resume clears it instead (a text you had written in the proposal is said in the chat frame, never lost silently). While paused, the pause button shows a triangle (*Resume*), the speak button is dimmed and shows **Paused** under it, and the box's label says *paused*. A line you ask for while paused (the speak key with nothing waiting) shows at once, whole, and stays until you resume. A Bard share in chat stops when you pause, and does not start again by itself.
+- **Use the keyboard.** Every action has a key you can bind (none by default): speak, another line, discard, edit, next channel, pause, history, the parts of the addon's window (journal, Relationships, soul, settings) and the NPC answers. See [[Commands Reference|Commands#key-bindings]].
 - **Keep a line on screen.** Put the mouse over the box: the line stays as long as the mouse is there (the time line stops just before its end), and a waiting chat proposal stops counting down.
 - **Read again.** Click the history button (three lines) on the box, or type `/au narrator history`, to see recent lines. The history has the same dark surface as the box and follows its text size. Close it with its **x** or with **Esc**. Drag it by its top strip (the dots) to put it somewhere else: from then on it keeps that place and stays open when the box hides; until you drag it, it sits above the box and hides with it. `/au narrator reset` puts both back.
 - **Hide a line.** Click the **x** button. It only hides the box: a waiting chat proposal is **not** discarded. It comes back with the next line, and the speak key first shows it again (a second press sends it), so nothing is ever sent that is not on screen. To throw a proposal away, use **Discard** in its bar.
@@ -95,18 +95,18 @@ These pieces are private: they are never offered for chat. A song, verse or tale
 
 | Setting | Default |
 |---|---|
-| Narrator box | on (off: lines appear in your chat window, visible only to you) |
+| Show the box | on (off: lines appear in your chat window, visible only to you) |
 | Text duration | 8 seconds, plus the time to read the line (2–30) |
 | Reading speed | 14 characters a second (8, 11, 14, 18 or 24): a 140-character line stays 8 + 10 = 18 seconds. A piece with several lines adds a short pause (0.8 s) after each line |
 | Background opacity | 80% (55–100%); the text itself is always fully opaque. The box is never thinner than 55%, and not thinner than about 60% in the dark themes, where its light text needs a darker box to stay readable over a bright scene |
 | Animations (Settings > Appearance; was Reduce motion) | on (the box fades in for a moment, a thin time line runs down; off: the box appears at once, no time line, verses appear all at once) |
-| Text size | 14 (10–28) |
+| Text size | 14 (12–28) |
 | Voice mark | bar (or a small square, a large square, a band) |
 | Position locked | no |
 | In combat | hold until combat ends (show, chat frame only, hold, silent) |
-| History | the last 30 lines, this session only |
+| Lines in the history | the last 30 lines (5–100), this session only |
 
-See the [[Settings Reference|Settings]].
+They are in **Settings > Narrator**, with the [[intensity|Intensity-and-Depth]], the style, the time between lines, the Bard and the moments it comments on. See the [[Settings Reference|Settings#narrator]].
 
 ## What you will see
 
@@ -167,7 +167,7 @@ about the time of day is said (it is never taken for "day").
 
 ## In combat
 
-An ordinary fight is not the moment to read. The **In combat** setting (in the Narrator section of the [[settings panel|Settings]], or `/au combat`) says what a spontaneous line does during any fight:
+An ordinary fight is not the moment to read. The **In combat** setting (in **[[Settings|Settings#narrator]] > Narrator**, or `/au combat`) says what a spontaneous line does during any fight:
 
 | Setting | During the fight | After it |
 |---|---|---|
@@ -192,7 +192,7 @@ The narrator does not speak, by design:
 - when it is paused, the addon is off, or intensity is 0;
 - during cinematics and similar full-screen moments;
 - during demanding fights (boss fights, raids, elite enemies in instances), except for important moments such as a death; and during every fight with **In combat: silent** (see [In combat](#in-combat));
-- when a line was shown very recently: there is a pause between lines (45 seconds by default) and a limit per kind of moment;
+- when a line was shown very recently: there is some time between lines (45 seconds by default) and a limit per kind of moment;
 - when no line fits. A line is never forced.
 
 ## Tips

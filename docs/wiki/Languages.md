@@ -20,7 +20,7 @@ Azeroth Unspoken speaks **English** and **Italian**. Every line exists in both l
 | Where | How |
 |---|---|
 | Wizard | step 1, click **English** or **Italiano** |
-| Settings panel | **Phrase language** (a menu) |
+| Settings | **Settings > General**, **Language** (a menu) |
 | Command | `/au language it` or `/au language en` |
 
 Short form: `/au lang`. With no code, `/au language` lists the available languages:
@@ -43,7 +43,7 @@ There is no need to reload. The addon loads the folder of the new language, and 
 The previous language stays in memory until you reload the interface, because the game cannot unload a folder. Reloading only frees that memory, and nothing ever reloads without your click:
 
 - at the end of the [[setup wizard|First-Run-Wizard]], a box offers **Reload now** or **Later**;
-- the settings panel shows a **Reload now** button while two languages are in memory;
+- **Settings > General** shows a **Reload now** button while two languages are in memory;
 - after `/au language` or a change in the settings, a chat line says so.
 
 If you switch back to a language you used earlier in the same session, its interface and general lines are there at once, but the lines of the places come back only after a reload.

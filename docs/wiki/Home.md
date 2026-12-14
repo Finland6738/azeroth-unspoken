@@ -12,8 +12,9 @@ Azeroth Unspoken is a quiet narrator that walks beside your character. It notice
 
 ![Illustrative mockup: an animated tour of the windows of Azeroth Unspoken](../design/mockups/interface-tour.gif)
 
-*Illustrative mockup built from the addon code, not an in-game screenshot. Every window, one by one, in the
-[[Interface Tour|Interface-Tour]].*
+*Illustrative mockup built from the addon code, not an in-game screenshot; it still shows the journal, Relationships,
+the soul and the settings as separate windows, before they became one (it is redrawn in step UI-AC5). Every window, one
+by one, in the [[Interface Tour|Interface-Tour]].*
 
 ## What it does
 
@@ -24,7 +25,7 @@ Azeroth Unspoken is a quiet narrator that walks beside your character. It notice
 - **Memory and a journal.** It remembers the moments that matter (your first time in a zone, a return, a death, a level) and recalls them only when they really happened.
 - **Relationships.** It keeps track of how you stand with the NPCs you deal with, and with the players you choose to add.
 - **Who you meet and where you are.** Lines change with the person in front of you and the place: a capital, a dungeon, a raid, a battleground.
-- **NPC ambient dialogues.** A small, clearly labelled, simulated chat with innkeepers, merchants, guards, flight masters and trainers.
+- **NPC dialogues.** A small, clearly labelled, simulated chat with innkeepers, merchants, guards, flight masters and trainers.
 - **Personal stories.** Small story arcs for your character that grow from real events, with choices that are yours.
 - **An emote wheel.** Hold a key, point at an emote, let go: wave, dance, bow or moo without typing. See [[Emote Wheel|Emote-Wheel]].
 - **Optional chat lines.** If you want, your character's lines can become proposals that you edit and send to chat with one key.
@@ -41,7 +42,7 @@ Azeroth Unspoken is a quiet narrator that walks beside your character. It notice
 1. **Install it.** Copy every folder whose name starts with `AzerothUnspoken` into `<WoW>\_forever_\Interface\AddOns`. See [[Installation and Updating|Installation-and-Updating]].
 2. **Log in.** A few seconds after you enter the world, the [[setup wizard|First-Run-Wizard]] opens. Pick your language first (English or Italiano): the addon starts in English. Then pick a style and an intensity. You can skip any step.
 3. **Play.** Walk into a new zone, start a fight, level up. Lines appear in the narrator box near the bottom of the screen.
-4. **Try a few commands.** Type `/au` for the list, `/au pause` to silence the narrator at once, and `/au options` for the settings. See the [[Commands Reference|Commands]].
+4. **Try a few commands.** Type `/au` for the list, `/au pause` to silence the narrator at once, and `/au options` for the settings. You can also right-click the speak button: its menu opens the journal, Relationships, the soul and the settings, all in one window. See the [[Commands Reference|Commands]].
 5. **Make it yours.** Give your character a personality with `/au soul`, and read your journal with `/au journal`.
 
 ## Find your way

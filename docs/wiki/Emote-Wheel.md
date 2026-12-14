@@ -35,9 +35,9 @@ text and never speaks for you.
 
 The wheel has **no key until you choose one**. The addon never takes a key by itself.
 
-- **The middle mouse button (the wheel button).** In the settings, *Emote wheel > Key* says *none: click to use the middle
-  button*. Click it once: it tells you what the middle button does now, if anything. Click it again within ten seconds to
-  give the middle button to the wheel. The same in the chat: `/au wheel bind`. To give the button back: *Free the middle
+- **The middle mouse button (the wheel button).** In **Settings > Emote wheel**, the row *Key* says *none yet*. Click
+  *Use the middle mouse button* once: it tells you what the middle button does now, if anything. Click it again within ten
+  seconds to give the middle button to the wheel. The same in the chat: `/au wheel bind`. To give the button back: *Free the middle
   mouse button*, or `/au wheel unbind`; the button then does nothing until you bind it again.
 - **Any other key or button.** Open the game menu, **Options → Keybindings → AddOns → Azeroth Unspoken**, and bind
   **Emote wheel (hold, release to choose)**.
@@ -70,7 +70,7 @@ and switch between them.
 - **A new preset**: in the settings, type a name in *New preset* and press Enter (or `/au wheel save Tavern`). It starts as
   a copy of the preset shown, and the wheel shows it at once; then change its slices as above. Up to 10 presets, names of
   up to 24 characters.
-- **Switching**: click *Preset* in the settings to show the next one, type `/au wheel use Tavern`, or bind the key
+- **Switching**: choose one in the *Preset* menu of the settings, type `/au wheel use Tavern`, or bind the key
   **Emote wheel: next preset**. That key also works while you hold the wheel open: it changes under the cursor.
 - **Deleting**: *Delete this preset* in the settings (a second click confirms it), or `/au wheel delete Tavern` typed twice within 30 seconds. The wheel
   goes back to the default preset.
@@ -86,18 +86,18 @@ command, without the slash.
 
 ## Settings
 
-All of them are in the settings panel, section **Emote wheel**, and are shared by the characters of your account.
+All of them are in **Settings > Emote wheel**, in three cards (*Key and opening*, *Slices*, *Presets*), and are shared by the characters of your account.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Key | none | the middle mouse button, after a second click (see above) |
-| Slices | 8 | from 4 to 12 emotes on the wheel; a wheel with more slices is a little wider |
-| Emote names | on | the name under each icon; off, only the icons |
-| Cancel zone | 30 | the size of the centre circle where letting go cancels, from 16 to 80 |
+| Key, Use the middle mouse button, Free the middle mouse button | none | which key opens the wheel now; the middle mouse button, after a second click (see above) |
 | Hold before opening | 0 ms | 0 opens the wheel the moment you press the key. Up to 500 ms: a short click then does nothing, and only a held key opens the wheel |
+| Cancel zone | 30 | the size of the centre circle where letting go cancels, from 16 to 80 |
+| Emote names | on | the name under each icon; off, only the icons |
 | Sounds | on | the tick when the lit slice changes and the confirmation sound |
-| Preset, New preset, Delete this preset | Default | the preset shown, a new one by name, deleting one (see [Presets](#presets)) |
+| Number of slices | 8 | from 4 to 12 emotes on the wheel; a wheel with more slices is a little wider |
 | Slice to change, Its emote, Or type one | | which emote each slice of the preset shown holds (see above) |
+| Preset, New preset, Delete this preset | Default | the preset shown, a new one by name, deleting one (see [Presets](#presets)) |
 
 The wheel also follows the general settings: the **theme** (Nebula, Aurora or Accord), **Neon effects** (the glow behind the lit
 slice), **Animations** (off: the wheel appears and goes at once, without its 0.15-second opening and 0.1-second fade) and the
@@ -105,7 +105,7 @@ slice), **Animations** (off: the wheel appears and goes at once, without its 0.1
 
 ![Illustrative mockup: the Emote wheel section of the settings](../design/mockups/png/settings-wheel.png)
 
-*Illustrative mockup, not an in-game screenshot: the settings section of the wheel.*
+*Illustrative mockup, not an in-game screenshot: the settings of the wheel. The picture still shows them as a section of one long panel, before they became a page of the main window (it is redrawn in step UI-AC5).*
 
 ## It never stays on screen
 

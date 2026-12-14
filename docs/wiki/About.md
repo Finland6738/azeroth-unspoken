@@ -6,7 +6,7 @@
   <img src="../../assets/nebula/nebula-logo-light.png" alt="NEBULA community logo" width="160">
 </picture>
 
-Azeroth Unspoken is an immersive roleplay companion for World of Warcraft: a narrator only you see, your character's inner voice, small stories and a journal. This page says who made it, whose work it shares, how it is licensed and where to find it. The same credits are in the game: **Settings → Info**, or type `/au about` (`/au about chat` prints them in the chat).
+Azeroth Unspoken is an immersive roleplay companion for World of Warcraft: a narrator only you see, your character's inner voice, small stories and a journal. This page says who made it, whose work it shares, how it is licensed and where to find it. The same credits are in the game: the **Info** part of the addon's window (the last icon of its side bar), or type `/au about` (`/au about chat` prints them in the chat).
 
 ## Who made it
 
@@ -35,6 +35,6 @@ Azeroth Unspoken is a fan-made addon. It is not affiliated with or endorsed by B
 | Bugs and ideas | https://github.com/Finland6738/azeroth-unspoken/issues |
 | Support the author (optional) | https://ko-fi.com/finland6738 |
 
-In the game only the Ko-fi link is shown, in a read-only box: the game cannot open a web page, so click the box and press Ctrl+C to copy the link. The addon carries no other link. Ko-fi is optional and unlocks nothing; the addon never asks for it, and its link is only on this page of the settings.
+In the game only the Ko-fi link is shown, in a read-only box: the game cannot open a web page, so click the box and press Ctrl+C to copy the link. The addon carries no other link. Ko-fi is optional and unlocks nothing; the addon never asks for it, and its link is only on that page.
 
 Italian version of this page: [[Informazioni (italiano)|About-it]].

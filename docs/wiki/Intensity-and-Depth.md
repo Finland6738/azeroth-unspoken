@@ -25,7 +25,7 @@ Intensity changes **how often**, not how long or in what style:
 ### How to change it
 
 - Wizard, step 3 (- and + by 10).
-- Settings panel, **Intensity** (- and + by 10).
+- **Settings > Narrator**, **Intensity** (- and + by 10).
 - `/au intensity <0-100>`, for example `/au intensity 30`. With no number, it shows the current value.
 
 ## Prose depth
@@ -43,16 +43,17 @@ Depth is a preference, not a filter: lines written for your depth become more li
 ### How to change it
 
 - Wizard, step 4.
-- Settings panel, **Style depth**.
+- **Settings > Narrator**, **Style**.
 - `/au depth natural|literary|elevated`.
 
 ## Fine tuning
 
 | Tool | Default | Command | What it does |
 |---|---|---|---|
-| Pause between lines | 45 s | `/au cooldown <seconds>` (0–3600), or the panel (15–180) | Minimum pause between two spontaneous lines. Important moments ignore it. |
-| Event probability | per event | `/au chance <event> <0-100>` | The chance for one kind of moment. `/au chance` lists them all. |
-| Ignored spells | none | `/au ignore <spell>` | Stops one spell from producing lines. |
+| Time between lines | 45 s | `/au cooldown <seconds>` (0–3600), or **Settings > Narrator** (15–180) | The least time between two spontaneous lines. Important moments ignore it. |
+| Event probability | per event | `/au chance <event> <0-100>` | The chance for one kind of moment. `/au chance` lists them all. Also **Settings > Narrator**, *What it comments on*: **Moment** and **Its chance**. |
+| Ignored spells | none | `/au ignore <spell>` | Stops one spell from producing lines. Also **Spell to leave out** in the same card. |
+| Lines before a repeat | 30 | — (**Settings > Narrator**, 5–200) | How many other lines for the same moment pass before one may come back. |
 | Pause | — | `/au pause` or the pause key | Silence now, for this session. |
 
 The default chances are listed in the [[Settings Reference|Settings]].
