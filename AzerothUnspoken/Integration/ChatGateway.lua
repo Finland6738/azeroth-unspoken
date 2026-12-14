@@ -220,18 +220,6 @@ function Gateway:SetMode(value, opts)
 	return true, mode
 end
 
--- Scorre PRIVATE, PREVIEW, CONFIRM_TO_SEND. L'invio automatico non è nel giro: da lì si torna a PRIVATE.
----@return boolean ok
----@return string? mode
-function Gateway:CycleMode()
-	local cur = self:GetMode()
-	local cycle = { "PRIVATE", "PREVIEW", "CONFIRM_TO_SEND" }
-	for i, m in ipairs(cycle) do
-		if m == cur then return self:SetMode(cycle[(i % #cycle) + 1]) end
-	end
-	return self:SetMode("PRIVATE")
-end
-
 -- L'invio automatico (emote sempre, /say nelle istanze, a nome del personaggio, visto da chi è vicino) si sceglie con due
 -- passi (#178, Core/Consent.lua): il primo mostra l'avviso intero in una finestra di conferma e non cambia nulla; il
 -- secondo conta solo dopo Consent.MIN_DELAY secondi (un doppio clic non lo supera) ed entro Consent.WINDOW. Vale per il

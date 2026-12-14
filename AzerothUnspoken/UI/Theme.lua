@@ -224,6 +224,11 @@ function Theme.ClassColor(classFile)
 	return Compat:ClassColor(classFile)
 end
 
+-- The texts on a selected row (secondary-container): the colours of a state and the metadata would not read there, so they
+-- give way to on-secondary-container until the row is no longer selected (Accord, its issue #495).
+local onSelection = setmetatable({}, { __mode = "k" })
+local GIVES_WAY = { ["text-1"] = true, ["text-2"] = true, ["text-3"] = true, ["accent-text"] = true, ok = true, warn = true, err = true }
+
 local function applyOne(region, entry)
 	local kind = entry.kind
 	if kind == "vertex" then
@@ -236,7 +241,7 @@ local function applyOne(region, entry)
 		local r, g, b, a = Theme.Color(entry.token)
 		region:SetColorTexture(r, g, b, (a or 1) * (entry.alpha or 1))
 	elseif kind == "text" then
-		local r, g, b, a = Theme.Color(entry.token)
+		local r, g, b, a = Theme.Color(onSelection[region] and GIVES_WAY[entry.token] and "on-secondary-container" or entry.token)
 		region:SetTextColor(r, g, b, a or 1)
 	elseif kind == "rgb" then
 		region:SetTextColor(entry.r, entry.g, entry.b, 1)   -- a colour of the game (item quality), not of a theme
@@ -295,6 +300,20 @@ function Theme.TextRGB(region, r, g, b) region.auThemed = true; return add(regio
 -- A player's name: the class colour (read from the client, never written here) on the dark theme when it stays legible,
 -- `text-1` otherwise.
 function Theme.ClassText(region, classFile) region.auThemed = true; return add(region, { kind = "class", class = classFile }) end
+-- Tells the texts of `frame` and of its children that they lie on a selected row, or no longer do. A text keeps its token:
+-- Theme.Text while the row is selected still shows the selection's colour, and the token comes back with the row.
+function Theme.OnSelection(frame, selected)
+	selected = selected and true or nil
+	for _, region in ipairs({ frame:GetRegions() }) do
+		if onSelection[region] ~= selected then
+			onSelection[region] = selected
+			for _, entry in ipairs(registry[region] or {}) do
+				if entry.kind == "text" then applySafely(region, entry) end
+			end
+		end
+	end
+	for _, child in ipairs({ frame:GetChildren() }) do Theme.OnSelection(child, selected) end
+end
 -- A free function fn(region, themeId) that sets whatever a token cannot (a gradient, a blend mode); runs now and on Apply.
 function Theme.Call(region, fn) return add(region, { kind = "fn", fn = fn }) end
 
@@ -327,7 +346,8 @@ function Theme.FontSource()
 end
 
 -- A soft glow of Media/glow_s or glow_l behind `parent`, white and tinted with `token`. The dark theme adds it to the picture
--- (blend mode ADD, the site's neon); the light theme draws it as an ordinary soft shadow at half strength. It is hidden with
+-- (blend mode ADD, the site's neon); the light theme draws it as an ordinary soft shadow. Its strength is `alpha` alone: in the
+-- game SetAlpha and the alpha of SetVertexColor are one value, so a SetAlpha here would undo it (Accord). It is hidden with
 -- "neon: off". opts: layer, alpha. Returns the texture; the caller anchors it. One neon element per view (spec §3).
 function Theme.Glow(parent, key, token, opts)
 	opts = opts or {}
@@ -336,7 +356,6 @@ function Theme.Glow(parent, key, token, opts)
 	Theme.Call(tex, function(region, id)
 		local dark = Theme.themes[id].dark
 		if region.SetBlendMode then region:SetBlendMode(dark and "ADD" or "BLEND") end
-		region:SetAlpha(dark and 1 or 0.5)
 		region:SetShown(Theme.NeonOn() and region._want ~= false)
 		region._additive = dark
 	end)
@@ -424,7 +443,7 @@ end
 -- --- the second cue: never colour alone (spec section 8) -------------------------------------------------------------------
 
 -- The shape of a state: a check, a triangle, a cross.
-Theme.CUE_ICONS = { ok = "check", warn = "warn", err = "cross" }
+Theme.CUE_ICONS = { ok = "check", warn = "warning", err = "close" }
 
 -- The second cue of a colour that carries a meaning, as a text to put before it: "" in the normal mode and for a token
 -- without a meaning; in a deficiency mode the state's icon in its colour. `size` in points (default 12).
@@ -481,9 +500,17 @@ function Theme.Line(texture)
 	return texture
 end
 
--- A new UI scale, window scale or resolution: every line measures its pixel again. Never called per frame.
+-- `points` as a whole number of physical pixels (at least one) at the effective scale of `frame`, in its units.
+function Theme.LineWidth(points, frame)
+	local pixel = Theme.PixelSize(frame)
+	return math.max(1, math.floor((points or 1) / pixel + 0.5)) * pixel
+end
+
+local outlines = setmetatable({}, { __mode = "k" })
+-- A new UI scale, window scale or resolution: every line and outline measures its pixels again. Never called per frame.
 function Theme.RefreshLines()
 	for line in pairs(lines) do measure(line) end
+	for o in pairs(outlines) do o:Layout() end
 end
 
 -- Turns off the engine's pixel snapping for a texture (thin lines at fractional scales); each call is guarded.
@@ -594,6 +621,98 @@ function Theme.Slice(parent, key, token, layer, alpha)
 	tex._asset = key
 	if token then Theme.Tint(tex, token, alpha) end
 	return tex
+end
+
+-- --- flat boxes and outlines (spec section 6.3) -------------------------------------------------------------------------
+
+-- A form control (a field, a Select, a menu, a check) is a flat box: a plain square fill and four solid edges of whole
+-- physical pixels, never a 9-slice ring: a soft ring of 1 point falls between two pixels at a fractional scale, one side sharp
+-- and another half gone. Accord found it on the real client (its issue #436, 2026-12-02).
+local WHITE = "Interface\\Buttons\\WHITE8X8"   -- a white square of the game, tinted like the addon's own textures
+
+-- The opacities of control-active as a wash under a text: the chosen row of a menu, the selected text of a field.
+Theme.CONTROL_ROW_ALPHA, Theme.CONTROL_SELECTION_ALPHA = 0.24, 0.40
+
+-- A plain square texture in `token`.
+function Theme.Flat(parent, token, layer, alpha, sub)
+	local tex = parent:CreateTexture(nil, layer or "BACKGROUND", nil, sub)
+	tex:SetTexture(WHITE)
+	tex._asset = "flat"
+	if token then Theme.Tint(tex, token, alpha) end
+	return tex
+end
+
+local EDGES = { "top", "bottom", "left", "right" }
+-- The methods of an outline: it is placed and shown like the one texture it replaces.
+local Outline = {}
+function Outline:Layout()
+	local t = Theme.LineWidth(self.points, self.box)
+	if t == self.thickness then return end
+	self.thickness = t
+	local box, top, bottom, left, right = self.box, self.top, self.bottom, self.left, self.right
+	for _, name in ipairs(EDGES) do self[name]:ClearAllPoints() end
+	top:SetPoint("TOPLEFT", box, "TOPLEFT", 0, 0)
+	top:SetPoint("TOPRIGHT", box, "TOPRIGHT", 0, 0)
+	top:SetHeight(t)
+	bottom:SetPoint("BOTTOMLEFT", box, "BOTTOMLEFT", 0, 0)
+	bottom:SetPoint("BOTTOMRIGHT", box, "BOTTOMRIGHT", 0, 0)
+	bottom:SetHeight(t)
+	-- the sides stop short of the two lines: a translucent token is never drawn twice at a corner
+	left:SetPoint("TOPLEFT", box, "TOPLEFT", 0, -t)
+	left:SetPoint("BOTTOMLEFT", box, "BOTTOMLEFT", 0, t)
+	left:SetWidth(t)
+	right:SetPoint("TOPRIGHT", box, "TOPRIGHT", 0, -t)
+	right:SetPoint("BOTTOMRIGHT", box, "BOTTOMRIGHT", 0, t)
+	right:SetWidth(t)
+end
+function Outline:SetVertexColor(r, g, b, a)
+	self.vertex = { r, g, b, a or 1 }
+	for _, name in ipairs(EDGES) do self[name]:SetVertexColor(r, g, b, a or 1) end
+end
+function Outline:GetVertexColor()
+	local v = self.vertex or { 1, 1, 1, 1 }
+	return v[1], v[2], v[3], v[4]
+end
+function Outline:SetShown(shown)
+	self.shown = shown and true or false
+	for _, name in ipairs(EDGES) do self[name]:SetShown(self.shown) end
+end
+function Outline:Show() self:SetShown(true) end
+function Outline:Hide() self:SetShown(false) end
+function Outline:IsShown() return self.shown end
+function Outline:SetAllPoints(region) self.box:SetAllPoints(region) end
+function Outline:SetPoint(...) self.box:SetPoint(...) end
+function Outline:ClearAllPoints() self.box:ClearAllPoints() end
+function Outline:SetSize(w, h) self.box:SetSize(w, h) end
+
+-- A flat outline of `points` (1 by default) in `token` on `parent`: four solid textures on `layer` ("BORDER"), each a whole
+-- number of physical pixels, so that the four sides are the same at any scale. The caller places it like a texture. It
+-- measures again when it is shown, resized, or Theme.RefreshLines runs. opts: points, layer, alpha, sub.
+function Theme.Outline(parent, token, opts)
+	opts = opts or {}
+	local o = { points = opts.points or 1, shown = true, _asset = "outline" }
+	for name, fn in pairs(Outline) do o[name] = fn end
+	o.box = CreateFrame("Frame", nil, parent)   -- carries the geometry and tells when to measure; it draws nothing
+	for _, name in ipairs(EDGES) do
+		local tex = parent:CreateTexture(nil, opts.layer or "BORDER", nil, opts.sub)
+		tex:SetTexture(WHITE)
+		o[name] = Theme.Crisp(tex)
+	end
+	o.box:SetScript("OnShow", function() o:Layout() end)
+	o.box:SetScript("OnSizeChanged", function() o:Layout() end)
+	o:Layout()
+	outlines[o] = true
+	if token then Theme.Tint(o, token, opts.alpha) end
+	return o
+end
+
+-- The selected text of an edit box in control-active; a client without SetHighlightColor keeps its own.
+function Theme.Highlight(edit)
+	if not edit.SetHighlightColor then return end
+	Theme.Call(edit, function(region, id)
+		local r, g, b = Theme.Color("control-active", id)
+		region:SetHighlightColor(r, g, b, Theme.CONTROL_SELECTION_ALPHA)
+	end)
 end
 
 local RADII = { [4] = true, [8] = true, [12] = true, [16] = true, [18] = true, [20] = true, [28] = true }

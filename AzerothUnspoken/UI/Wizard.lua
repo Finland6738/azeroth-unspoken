@@ -5,10 +5,10 @@
 --   6 Total RP 3 (only when it is installed) · 7 what may reach chat and a test of the narrator
 --   8 keys, the speak button and where the settings are
 -- The pages are built once, the first time they are shown, and every text is set again on each render, so a change of
--- language is followed everywhere. UI-6: every text is a Theme font with a token (no W.Adopt), the step indicator is a
--- W.Segmented under the title bar (a step is a numbered segment: the chosen one is raised and bright, and the status chip
--- says "step n of N" in words), the language is a W.ChoiceList, the other answers are single-choice W.Cards (a marker,
--- a ring and a raised fill: never colour alone). The defaults the guide states are read from Config.defaults, never written twice.
+-- language is followed everywhere. UI-AC2: the widgets of Azeroth Accord's kit: the step indicator is a row of numbered W.Tabs
+-- under the title bar (it navigates; the status badge says "step n of N" in words), the language a W.ChoiceList, the other
+-- answers W.ChoiceCards: a radio mark for a choice of one, a switch for what is on or off (#493). Every text is a Theme font
+-- with a token (no W.Adopt). The defaults the guide states are read from Config.defaults, never written twice.
 -- It opens after PLAYER_ENTERING_WORLD, outside combat. A consent (automatic sending, reading others' Total RP 3)
 -- is asked in a confirmation dialog, never by a second click (Core/Consent.lua). The shell is W.Window (#187), like
 -- every other window; Esc does what Skip does (#174). The text of a consent is in the 12-unit font (#182).
@@ -25,9 +25,9 @@ local syncing = false   -- the step indicator follows the page: its own change m
 local MODULE_ORDER = { "personal", "world", "npc", "memory", "relations", "storyArcs" }
 local Theme = NS.Theme
 local WIDTH, HEIGHT = 520, 500
-local CONTENT_TOP, CONTENT_BOTTOM = 88, 56    -- the title band with the step indicator under it, and the footer around the page
+local CONTENT_TOP, CONTENT_BOTTOM = 100, 64    -- the title band with the step indicator under it, and the footer around the page
 local INNER = WIDTH - 40                    -- 20 units of margin on each side
-local MAX_STEPS = 8                         -- the segments of the step indicator (one per page)
+local MAX_STEPS = 8                         -- the tabs of the step indicator (one per page)
 local OPEN_DELAY = 3                        -- seconds after PLAYER_ENTERING_WORLD
 local RETRY = 5                             -- seconds before asking again while in combat
 
@@ -133,7 +133,7 @@ pages[1] = { title = "wiz_step_language", build = function(p)
 	local label = Text(p, -134, "label")
 	-- the language: one row for each, the chosen one with a dot and a raised background (a ChoiceList)
 	local listSync = false
-	local list = W.ChoiceList(p, { rows = math.max(2, math.min(#NS.Packs:Languages(), 5)), rowHeight = 28, width = INNER,
+	local list = W.ChoiceList(p, { rows = math.max(2, math.min(#NS.Packs:Languages(), 5)), width = INNER,
 		onSelect = function(code)
 			if listSync then return end
 			NS.db.locale = code
@@ -171,10 +171,10 @@ pages[2] = { title = "wiz_step_preset", build = function(p)
 	local intro = Text(p, -30, "small")
 	local cards = {}
 	for _, name in ipairs(NS.Config.PRESET_ORDER) do
-		local c = W.Card(p, INNER, 52, function()
+		local c = W.ChoiceCard(p, { width = INNER, height = 52, onClick = function()
 			NS.Config:ApplyPreset(name)
 			Wizard:Render()
-		end)
+		end })
 		c.minHeight = 52
 		cards[name] = c
 	end
@@ -200,10 +200,10 @@ pages[3] = { title = "wiz_step_intensity", build = function(p)
 		NS.db.intensity = math.max(0, math.min(100, NS.db.intensity + delta))
 		Wizard:Render()
 	end
-	local minus = W.FlatButton(p, "-", 30, 26, function() Step(-10) end)
+	local minus = W.IconButton(p, { icon = "remove", onClick = function() Step(-10) end })
 	local value = Text(p, -88, "number", 60)
 	value:SetJustifyH("CENTER")
-	local plus = W.FlatButton(p, "+", 30, 26, function() Step(10) end)
+	local plus = W.IconButton(p, { icon = "add", onClick = function() Step(10) end })
 	local example = Text(p, -130)
 	return function()
 		head()
@@ -213,7 +213,7 @@ pages[3] = { title = "wiz_step_intensity", build = function(p)
 		local band = (i == 0 and 0) or (i <= 20 and 1) or (i <= 40 and 2) or (i <= 60 and 3) or (i <= 80 and 4) or 5
 		example:SetText(NS:L("intensity_band_" .. band)
 			.. (i == Defaults().intensity and ("\n\n" .. NS:L("wiz_suggested")) or ""))
-		return Flow({ { intro, gap = 14 }, { minus, value, plus, x = { 20, 62, 126 }, dy = { 0, 4, 0 }, gap = 16 },
+		return Flow({ { intro, gap = 14 }, { minus, value, plus, x = { 20, 56, 120 }, dy = { 0, 8, 0 }, gap = 16 },
 			{ example } })
 	end
 end }
@@ -224,10 +224,10 @@ pages[4] = { title = "wiz_step_depth", build = function(p)
 	local intro = Text(p, -30, "small")
 	local cards = {}
 	for _, depth in ipairs({ "natural", "literary", "elevated" }) do
-		local c = W.Card(p, INNER, 70, function()
+		local c = W.ChoiceCard(p, { width = INNER, height = 70, onClick = function()
 			NS.db.proseDepth = depth
 			Wizard:Render()
-		end)
+		end })
 		c.minHeight = 70
 		cards[depth] = c
 	end
@@ -250,11 +250,11 @@ pages[5] = { title = "wiz_step_modules", build = function(p)
 	local intro = Text(p, -30, "small")
 	local cards, byRow = {}, {}
 	for i, module in ipairs(MODULE_ORDER) do
-		local c = W.Card(p, (INNER - 8) / 2, 44, function()
+		local c = W.ChoiceCard(p, { width = (INNER - 8) / 2, height = 44, onClick = function()
 			NS.db.modules[module] = not NS.db.modules[module]
 			NS.db.preset = "custom"
 			Wizard:Render()
-		end)
+		end, toggle = true })
 		c.minHeight = 44
 		cards[module] = c
 		local r = math.floor((i - 1) / 2) + 1
@@ -282,17 +282,17 @@ pages[6] = { title = "wiz_step_trp3", skip = function()
 end, build = function(p)
 	local head = Head(p, "wiz_step_trp3")
 	local intro = Text(p, -30)
-	local name = W.Card(p, INNER, 62, function()
+	local name = W.ChoiceCard(p, { width = INNER, height = 62, onClick = function()
 		NS.db.modules.totalRP3 = not NS.db.modules.totalRP3
 		Wizard:Render()
-	end)
+	end, toggle = true })
 	name.minHeight = 62
 	-- reading the profiles of OTHERS is a consent: off by default, on only through the confirmation dialog (#178)
-	local others = W.Card(p, INNER, 112, function()
+	local others = W.ChoiceCard(p, { width = INNER, height = 112, onClick = function()
 		local r = NS.Interlocutor:ChangeTRP3Consent()
 		if r == "wait" then NS:Print(NS:L("consent_wait")) end
 		Wizard:Render()
-	end, "Body")
+	end, font = "Body", toggle = true })
 	others.minHeight = 112
 	NS.Consent:OnChange(function() if Wizard:IsOpen() then Wizard:Render() end end)
 	return function()
@@ -319,7 +319,7 @@ pages[7] = { title = "wiz_step_chat", build = function(p)
 	local cards = {}
 	for _, mode in ipairs(NS.Gateway.MODES) do
 		-- what reaches chat is read in the 12-unit font; automatic sending has the longest text (#182)
-		local c = W.Card(p, INNER, mode == "AUTO_ONLY_IF_ALLOWED" and 74 or 50, function()
+		local c = W.ChoiceCard(p, { width = INNER, height = mode == "AUTO_ONLY_IF_ALLOWED" and 74 or 50, onClick = function()
 			-- automatic sending is not chosen with one click: a dialog shows the whole warning first
 			if mode == "AUTO_ONLY_IF_ALLOWED" then
 				if NS.Gateway:SelectAuto() == "wait" then NS:Print(NS:L("consent_wait")) end
@@ -327,12 +327,12 @@ pages[7] = { title = "wiz_step_chat", build = function(p)
 				NS.Gateway:SetMode(mode)
 			end
 			Wizard:Render()
-		end, "Body")
+		end, font = "Body" })
 		c.minHeight = mode == "AUTO_ONLY_IF_ALLOWED" and 74 or 50
 		cards[mode] = c
 	end
 	NS.Consent:OnChange(function() if Wizard:IsOpen() then Wizard:Render() end end)
-	local test = W.FlatButton(p, "", 200, 26, function() NS.Narrator:ShowTest() end)
+	local test = W.Button(p, { height = W.HEIGHT.small, onClick = function() NS.Narrator:ShowTest() end })
 	local hint = Text(p, 0, "small", 240)
 	return function()
 		head()
@@ -352,7 +352,6 @@ pages[7] = { title = "wiz_step_chat", build = function(p)
 			table.insert(rows, { c, gap = 4 })
 		end
 		test:SetText(NS:L("wiz_test"))
-		W.FitButton(test, 140, 232)
 		hint:SetWidth(INNER - test:GetWidth() - 12)
 		hint:SetText(NS:L("wiz_test_hint"))
 		rows[#rows].gap = 10
@@ -368,8 +367,8 @@ pages[8] = { title = "wiz_step_keys", build = function(p)
 	local keys = Text(p, -30)
 	local where = Text(p, -140)
 	local defaults = Text(p, -214, "small")
-	local bind = W.FlatButton(p, "", 200, 26, function() Wizard:OpenKeyBindings() end)
-	local options = W.FlatButton(p, "", 200, 26, function() if NS.OpenSettings then NS.OpenSettings() end end)
+	local bind = W.Button(p, { height = W.HEIGHT.small, compact = true, icon = "keyboard", onClick = function() Wizard:OpenKeyBindings() end })
+	local options = W.Button(p, { height = W.HEIGHT.small, compact = true, icon = "settings", onClick = function() if NS.OpenSettings then NS.OpenSettings() end end })
 	return function()
 		head()
 		local lines = { NS:L("wiz_keys_intro") }
@@ -379,11 +378,7 @@ pages[8] = { title = "wiz_step_keys", build = function(p)
 		defaults:SetText(Wizard:DefaultsLine())
 		bind:SetText(NS:L("wiz_open_bindings"))
 		options:SetText(NS:L("wiz_open_settings"))
-		-- two buttons side by side, each as wide as its label, up to half the line
-		local half = (INNER - 12) / 2
-		W.FitButton(bind, 140, half)
-		W.FitButton(options, 140, half)
-		return Flow({ { keys, gap = 12 }, { where, gap = 10 }, { defaults, gap = 12 }, { bind, options, sep = 12 } })
+		return Flow({ { keys, gap = 12 }, { where, gap = 10 }, { defaults, gap = 12 }, { bind, options, sep = 8 } })
 	end
 end }
 
@@ -437,28 +432,24 @@ function Wizard:Render()
 	for i = 1, step do if Visible(i) then number = number + 1 end end
 	frame.title:SetText(NS:L("wiz_title"))
 	frame:SetStatus(NS:L("wiz_step", number, total), "accent")
-	-- the step indicator: one numbered segment for each page the guide shows, the current one raised; "step n of N" in the
-	-- status chip says it in words too. A click on a segment goes to that page (the answers are all independent).
+	-- the step indicator: one numbered tab for each page the guide shows; "step n of N" in the status badge says it in words too. A
+	-- click on a tab goes to that page (the answers are all independent).
 	local n = 0
+	syncing = true
 	for i = 1, MAX_STEPS do
 		local shown = Visible(i)
 		if shown then
 			n = n + 1
-			frame.steps:SetItemText(i, tostring(n))
+			frame.steps:SetTabText(i, tostring(n))
 		end
-		frame.steps:SetItemShown(i, shown)
+		frame.steps:SetTabShown(i, shown)
 	end
-	syncing = true
 	frame.steps:Select(step)
 	syncing = false
 	frame.skip:SetText(NS:L("wiz_skip"))
 	frame.back:SetText(NS:L("wiz_back"))
 	frame.back:SetShown(Neighbour(step, -1) ~= nil)
 	frame.next:SetText(Neighbour(step, 1) and NS:L("wiz_next") or NS:L("wiz_finish"))
-	-- #180: the footer buttons are as wide as their labels; "Skip" is the one that can be long, and gets what the others leave
-	W.FitButton(frame.next, 90, 120)
-	W.FitButton(frame.back, 80, 100)
-	W.FitButton(frame.skip, 120, WIDTH - 32 - 16 - 120 - 100, 14)
 end
 
 function Wizard:Next()
@@ -471,7 +462,7 @@ function Wizard:Back()
 	if n then step = n; self:Render() end
 end
 
----Goes to a page of the guide (a click on a segment of the step indicator); a page the guide skips is not a destination.
+---Goes to a page of the guide (a click on a tab of the step indicator); a page the guide skips is not a destination.
 ---@param page number
 ---@return boolean moved
 function Wizard:GoTo(page)
@@ -503,33 +494,30 @@ local function Build()
 	frame = W.Window(UIParent, WIDTH, HEIGHT, "wiz_title", { name = "AzerothUnspokenWizard", point = { "CENTER", 0, 40 },
 		onClose = function() Wizard:Finish() end, refresh = function() Wizard:Render() end })
 
-	-- title bar: the name, "step n of N" in its status chip (UI-3), the close box; the step indicator under it (UI-6)
+	-- title bar: the name, "step n of N" in its status badge, the close box; the step indicator under it
 	frame.count = frame.titleBar.status.label
 	frame.close = frame.closeBox
 	W.Tooltip(frame.close, function() return NS:L("wiz_skip_tip") end)
-	local items = {}
-	for i = 1, MAX_STEPS do items[i] = { id = i, text = tostring(i) } end
-	frame.steps = W.Segmented(frame, items, function(i) if not syncing then Wizard:GoTo(i) end end)
-	frame.steps:SetPoint("TOP", frame, "TOP", 0, -44)
+	frame.steps = W.Tabs(frame, {}, function(i) if not syncing then Wizard:GoTo(i) end end)
+	frame.steps:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -(W.TOP - 4))
+	frame.steps:SetWidth(INNER)
 	for i = 1, MAX_STEPS do
+		frame.steps:AddTab(i, tostring(i))
 		W.Tooltip(frame.steps.buttons[i], function() return pages[i] and NS:L(pages[i].title) or "" end)
 	end
-	local rule = frame:CreateTexture(nil, "ARTWORK")
-	rule:SetPoint("BOTTOMLEFT", 1, 52)
-	rule:SetPoint("BOTTOMRIGHT", -1, 52)
-	NS.Theme.Line(rule)
-	NS.Theme.Fill(rule, "border")
+	local rule = W.Divider(frame, "border")
+	rule:SetPoint("BOTTOMLEFT", 1, 60)
+	rule:SetPoint("BOTTOMRIGHT", -1, 60)
 
 	frame.content = CreateFrame("Frame", nil, frame)
 	frame.content:SetPoint("TOPLEFT", 0, -CONTENT_TOP)
 	frame.content:SetPoint("BOTTOMRIGHT", 0, CONTENT_BOTTOM)
 
-	frame.skip = W.FlatButton(frame, "", 200, 24, function() Wizard:Finish() end, "text")
-	frame.skip:SetPoint("BOTTOMLEFT", 16, 14)
-	W.Tooltip(frame.skip, function() return NS:L("wiz_skip_tip") end)   -- the tip says the whole label too
-	frame.next = W.FlatButton(frame, "", 110, 24, function() Wizard:Next() end, "primary")
-	frame.next:SetPoint("BOTTOMRIGHT", -16, 14)
-	frame.back = W.FlatButton(frame, "", 90, 24, function() Wizard:Back() end)
+	frame.skip = W.Button(frame, { kind = "text", onClick = function() Wizard:Finish() end, tip = function() return NS:L("wiz_skip_tip") end })
+	frame.skip:SetPoint("BOTTOMLEFT", 8, 12)
+	frame.next = W.Button(frame, { kind = "filled", width = 96, onClick = function() Wizard:Next() end })
+	frame.next:SetPoint("BOTTOMRIGHT", -16, 12)
+	frame.back = W.Button(frame, { kind = "outlined", onClick = function() Wizard:Back() end })
 	frame.back:SetPoint("RIGHT", frame.next, "LEFT", -8, 0)
 
 	-- the keyboard: Esc is Skip (the defaults stay); every other key goes on to the game. Enter too (#367): it opens

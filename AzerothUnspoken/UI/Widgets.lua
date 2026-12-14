@@ -1,19 +1,22 @@
--- Azeroth Unspoken: the widgets of the NEBULA look (UI-ECO step UI-3, ADR 0058, docs/specs/ui-style.md; adapted from the
--- sister addon's UI/Widgets.lua). Every widget is made of ordinary frames and the white textures of Media/, tinted with a
--- token of UI/Theme.lua, so a change of theme recolours it without /reload; motion comes from UI/Motion.lua.
--- This file holds the shell of every window (W.Window: the 52-unit title bar with the round logo, the window's name in
--- Orbitron, a mono subtitle, a status chip, the close box, Esc, the scale, the position kept per character), the
--- buttons (W.FlatButton: primary, secondary, ghost, neon, and AU's danger and text kinds), the selectable Card, the
--- addon's own tooltip and the helpers the windows already use. Tabs, Segmented, Badge, Chip, TitleBar, Dialog, Toast,
--- EditBox, ChoiceList, Select, Switch and Slider are in UI/Widgets/Controls.lua, the DataTable and the ThinBar in their
--- own files. Text comes in already translated (NS:L): a widget never holds a sentence. Unprotected frames only.
--- Nothing here has run in the game client: the look, the fonts, the 9-slice shapes, the glows and the motion are
--- predictions until the owner tries them.
+-- Azeroth Unspoken: the widget kit, first part (UI-AC2, docs/specs/ui-style.md sections 6 and 9.1): the helpers of the windows,
+-- the state layers, the buttons (W.Button, W.IconButton), the cards (W.Card, W.ChoiceCard) and the shell of every window
+-- (W.Window: the 52-unit title bar, Esc, the scale, the position kept per character). The rest of the kit: Tooltip.lua,
+-- Controls.lua (badge, title bar, chips, tabs, segmented button, switch, slider, snackbar, dialog, side sheet), Fields.lua
+-- (text fields, scroll bars, lists, Select, Menu), DataTable.lua, Sheet.lua, ThinBar.lua and Gloss.lua in UI/Widgets/.
+-- Adapted from Azeroth Accord (`AzerothAccord/UI/Widgets/`), same owner, GPL-3.0 (ADR 0064), which adapted it from Finland
+-- Dragon Credit Points: the measures, colour roles, states and shapes are Accord's (Material 3), with this addon's 12-point
+-- text, its disabled content at 55 % and its `danger` and `romance` buttons.
+-- * Every widget is made of ordinary, unprotected frames and white textures tinted with a token of UI/Theme.lua: a change of
+--   theme recolours it without /reload; motion comes from UI/Motion.lua.
+-- * Text comes in already translated (NS:L): a widget never holds a sentence.
+-- * Nothing here has run in the game client: the look, the fonts, the shapes and the motion are predictions until the owner
+--   tries them.
 local ADDON, NS = ...
 local W = {}
 NS.Widgets = W
 
 local Theme, Motion, Assets = NS.Theme, NS.Motion, NS.Assets
+local max, min, ceil, floor = math.max, math.min, math.ceil, math.floor
 
 ---------------------------------------------------------------------------
 -- Helpers
@@ -67,361 +70,515 @@ function W.RestorePosition(frame, pos, default)
 end
 
 ---------------------------------------------------------------------------
--- Tooltip: the addon's own (docs/specs/ui-style.md: FDCP §3), inverted (text-1 surface, bg text). GameTooltip is
--- kept for the game's items only, and the addon shows none today.
+-- Icons and texts
 ---------------------------------------------------------------------------
-W.TIP_WIDTH = 280   -- the widest line of the tooltip before it wraps
-
-local tip
-local function TipFrame()
-	if tip then return tip end
-	tip = CreateFrame("Frame", nil, UIParent)
-	tip:Hide()
-	tip:SetFrameStrata("TOOLTIP")
-	tip:SetClampedToScreen(true)
-	tip.parts = Theme.Panel(tip, { radius = 8, fill = "text-1", border = "border-strong", shadow = true, shadowAlpha = 0.4 })
-	tip.text = Theme.NewText(tip, "Body", "bg")
-	tip.text:SetPoint("TOPLEFT", tip, "TOPLEFT", 10, -8)
-	tip.text:SetJustifyH("LEFT")
-	if tip.text.SetWordWrap then tip.text:SetWordWrap(true) end
-	return tip
+---A square icon of the atlas (UI/Assets.lua), `size` points, tinted with `token`. `t:SetIcon(name, filled)` changes it.
+---@param parent table
+---@param name string a Material Symbols name
+---@param size number
+---@param token? string
+---@param layer? string
+---@param filled? boolean
+---@return table texture
+function W.Icon(parent, name, size, token, layer, filled)
+	local t = parent:CreateTexture(nil, layer or "OVERLAY")
+	function t:SetIcon(icon, full)
+		self.iconName, self.iconFilled = icon, full == true
+		Assets.SetIcon(self, icon, full)
+	end
+	t:SetIcon(name, filled)
+	t:SetSize(size, size)
+	if token then Theme.Tint(t, token) end
+	return t
 end
 
----Shows the addon's tooltip over `owner` with `text` (nothing for an empty text).
----@param owner table
+---A text in a font (a Theme font id or a type role) and a colour token, justified left unless told otherwise.
+---@param parent table
+---@param font string
+---@param token? string
+---@param justify? string
+---@return table fontString
+function W.Text(parent, font, token, justify)
+	local fs = Theme.NewText(parent, font, token or "text-1")
+	fs:SetJustifyH(justify or "LEFT")
+	return fs
+end
+
+---Whether the client cuts the words of a one-line text with dots: its tooltip must say them whole.
+---@param fs table
+---@return boolean
+function W.IsCut(fs)
+	if type(fs.IsTruncated) ~= "function" then return false end
+	return fs:IsTruncated() == true
+end
+
+-- The picture of a result line, by its tone: done, careful and wrong are not told by the colour alone.
+W.TONE_ICONS = { ok = "check_circle", warn = "warning", err = "error" }
+
+---A result line: `text` (nil or "": nothing) in the colour `token`; a done, a warning and an error start with their picture.
+---@param fs table
 ---@param text? string
-function W.ShowTip(owner, text)
-	if type(text) ~= "string" or text == "" then W.HideTip(); return end
-	local t = TipFrame()
-	t.owner = owner
-	t.text:SetWidth(W.TIP_WIDTH)
-	t.text:SetText(text)
-	local w = math.min(W.TIP_WIDTH, math.ceil(t.text:GetStringWidth() or W.TIP_WIDTH))
-	t.text:SetWidth(math.max(w, 24))
-	t:SetSize(math.max(w, 24) + 20, math.ceil(t.text:GetStringHeight() or 14) + 16)
-	t:ClearAllPoints()
-	t:SetPoint("BOTTOM", owner, "TOP", 0, 6)
-	t:Show()
-	Motion.FadeIn(t, Motion.FAST)
+---@param token string
+function W.Say(fs, text, token)
+	text = text or ""
+	local icon = text ~= "" and W.TONE_ICONS[token]
+	if icon then text = Assets.IconText(icon, 14, Theme.Color(token)) .. " " .. text end
+	fs:SetText(text)
+	Theme.Text(fs, token)
 end
 
-function W.HideTip()
-	if tip and tip:IsShown() then tip:Hide() end
+---A line of one pixel in border-subtle between rows and sections; the caller anchors its two ends.
+---@param parent table
+---@param token? string
+---@param layer? string
+---@return table texture
+function W.Divider(parent, token, layer)
+	local t = parent:CreateTexture(nil, layer or "ARTWORK")
+	Theme.Fill(t, token or "border-subtle")
+	return Theme.Line(t)
 end
 
----The text the addon's tooltip shows now, "" when it is hidden (for the tests).
----@return string
-function W.TipText()
-	if not tip or not tip:IsShown() then return "" end
-	return tip.text:GetText() or ""
-end
+---------------------------------------------------------------------------
+-- State layers (docs/specs/ui-style.md section 6.2)
+---------------------------------------------------------------------------
+-- A layer lies between the container and the content, in the colour of the content, at the opacity of the state (Theme.STATE):
+-- hover 8 %, focus 10 %, pressed 10 %; one at a time. A disabled control shows none: its content is at 55 % and its
+-- container text-1 at 12 %, never the whole control faded (#501).
+W.HOVER, W.PRESSED = Theme.STATE.hover, Theme.STATE.pressed
+W.DISABLED_ALPHA = Theme.STATE.disabledContent
 
----A tooltip on `frame`: a text or a function that returns one (empty: no tooltip). Calling it again changes the text;
----the frame's own OnEnter and OnLeave are kept (hooks).
+---A state layer of `frame`, invisible until a state shows it. opts: shape (a name of Theme.SHAPES or a radius; "circle";
+---without it a plain square: the rows of a list), layer ("ARTWORK"), fade (false: the opacity changes at once), anchor (a
+---region to cover instead of the whole frame).
 ---@param frame table
----@param text string|fun(): string
-function W.Tooltip(frame, text)
-	frame.auTip = text
-	if frame.auTipHooked then return end
-	frame.auTipHooked = true
-	frame:HookScript("OnEnter", function(self)
-		local t = self.auTip
-		if type(t) == "function" then t = t() end
-		W.ShowTip(self, t)
+---@param token string the colour of the content
+---@param opts? { shape?: string|number, layer?: string, fade?: boolean, anchor?: table }
+---@return table texture
+function W.StateLayer(frame, token, opts)
+	opts = opts or {}
+	local key = opts.shape ~= nil and opts.shape ~= "circle" and Theme.ShapeSlice(opts.shape) or nil
+	local tex
+	if key then
+		tex = Theme.Slice(frame, key, nil, opts.layer or "ARTWORK")
+	else
+		tex = frame:CreateTexture(nil, opts.layer or "ARTWORK")
+		tex:SetTexture(opts.shape == "circle" and Assets.textures.circle.path or "Interface\\Buttons\\WHITE8X8")
+	end
+	tex:SetAllPoints(opts.anchor or frame)
+	tex:SetAlpha(0)
+	Theme.Ink(tex, token)
+	tex.auToken, tex.auFade = token, opts.fade ~= false
+	return tex
+end
+
+---Shows a state on a layer: nil (none), "hover", "focus", "pressed".
+---@param tex table
+---@param state? string
+function W.SetState(tex, state)
+	local a = state and Theme.STATE[state] or 0
+	if tex.auAlpha == a then return end
+	tex.auState, tex.auAlpha = state, a
+	if tex.auFade then Motion.Fade(tex, a, Motion.FAST) else tex:SetAlpha(a) end
+end
+
+---The content changed colour (a chip that is chosen): its layer follows it.
+---@param tex table
+---@param token string
+function W.SetStateColor(tex, token)
+	if tex.auToken == token then return end
+	tex.auToken = token
+	Theme.Ink(tex, token)
+end
+
+---The state of a frame with `.hot` (the mouse is on it), `.pressed` and `.focused`: pressed wins over focus, focus over hover.
+---@param frame table
+---@return string?
+function W.StateOf(frame)
+	if frame.IsEnabled and not frame:IsEnabled() then return nil end
+	if frame.pressed then return "pressed" end
+	if frame.focused then return "focus" end
+	return frame.hot and "hover" or nil
+end
+
+---Hover and press call `paint(frame)`. Hooks: the frame keeps its own scripts, and a tooltip set later keeps these. A frame that
+---is hidden under the mouse forgets both, so no veil is left on it when it comes back (#381).
+---@param frame table
+---@param paint fun(frame: table)
+function W.TrackState(frame, paint)
+	frame:HookScript("OnEnter", function(self) self.hot = true; paint(self) end)
+	frame:HookScript("OnLeave", function(self) self.hot, self.pressed = false, false; paint(self) end)
+	frame:HookScript("OnMouseDown", function(self) self.pressed = true; paint(self) end)
+	frame:HookScript("OnMouseUp", function(self) self.pressed = false; paint(self) end)
+	frame:HookScript("OnHide", function(self)
+		if self.hot or self.pressed or self.focused then
+			self.hot, self.pressed, self.focused = false, false, false
+			paint(self)
+		end
 	end)
-	frame:HookScript("OnLeave", function() W.HideTip() end)
-	frame:HookScript("OnHide", function(self) if tip and tip.owner == self then W.HideTip() end end)
+end
+
+---The hover of a row of a list: a layer of text-1 under its texts, at once (no fade on forty rows).
+---@param row table
+---@return table texture also `row.hover`
+function W.RowHover(row)
+	row.hover = W.StateLayer(row, "text-1", { layer = "BACKGROUND", fade = false })
+	W.TrackState(row, function(self) W.SetState(self.hover, W.StateOf(self)) end)
+	return row.hover
+end
+
+---The fill of the chosen row of a list: secondary-container, radius 4, under everything else; hidden until it is shown.
+---@param row table
+---@return table texture
+function W.Selection(row)
+	local t = Theme.Slice(row, "rr_fill_4", "secondary-container", "BACKGROUND")
+	t:SetDrawLayer("BACKGROUND", -1)
+	t:SetAllPoints(row)
+	t:Hide()
+	return t
 end
 
 ---------------------------------------------------------------------------
 -- Buttons
 ---------------------------------------------------------------------------
--- The kinds (docs/specs/ui-style.md §2.2-§2.3): fill token, label token, ring token, gradient, glow. "danger" is an action
--- that loses data: the `err` token on the ring and the label, never a fill until it waits for its confirmation (armed).
--- "text" is a link-like button with no box. The default kind is "secondary" (a boxed button).
-W.BUTTON_KINDS = {
-	primary   = { fill = "accent",    ink = "on-accent",   gradient = true, glow = "accent", glowAlpha = 0.3 },
-	secondary = { fill = "surface-3", ink = "text-1",      ring = "outline" },
-	ghost     = { ink = "text-2" },
-	neon      = { fill = "surface-1", ink = "text-1",      ring = "neon", glow = "neon", glowAlpha = 0.5 },
-	danger    = { ink = "err",        ring = "err" },
-	text      = { ink = "accent-text" },
-	-- ADR 0061: a flirt answer of the ambient dialogue, and a date option of the romance popup: the secondary surface, the
-	-- romance voice on the ring and the label (5.7:1 or more on surface-3 in both themes); the heart is drawn by the caller
-	romance   = { fill = "surface-3", ink = "voice-romance", ring = "voice-romance" },
-}
--- UI-AC1 (spec section 6.2): the layers of the states, in the colour of the label; the opacity of the content of a disabled
--- control (its container is text-1 at Theme.STATE.disabledContainer: never the whole control faded, #501)
-W.HOVER, W.PRESSED = Theme.STATE.hover, Theme.STATE.pressed
-W.DISABLED_ALPHA = Theme.STATE.disabledContent
+-- The control heights: a button of a dialog, a control of a toolbar or of a line of a form, and the least click area.
+W.HEIGHT = { button = 40, dense = 36, small = 32 }
 
-local function GradientOf(region)
-	local b = region.auButton
-	if b and b.style == "primary" and not b.disabled and region.SetGradient then
-		local create = NS.Compat.Resolve("CreateColor")
-		local function col(token)
-			local r, g, bl, a = Theme.Color(token)
-			if type(create) == "function" then return create(r, g, bl, a) end
-			return { r = r, g = g, b = bl, a = a }
-		end
-		region:SetGradient("HORIZONTAL", col("accent"), col("accent-2"))
-	end
+---The radius of the full shape (half the height) among the slices of the media, for a control `height` points high.
+---@param height number
+---@return number
+function W.FullRadius(height)
+	if height >= 40 then return 20 end
+	if height >= 36 then return 18 end
+	if height >= 32 then return 16 end
+	if height >= 24 then return 12 end
+	return 8
 end
 
----A button of the theme. kind: "primary" | "secondary" (default) | "ghost" | "neon" | "danger" | "text".
----`:SetSelected(on)` marks the chosen tab or option with the accent ring and a bar under the label, never by colour
----alone (#187). `:SetArmed(on)` fills a danger button while it waits for its confirmation. `:SetStyle(kind)` changes the
----kind. `:SetText`, `:GetText` and `:SetEnabled` work as on any button. Hover lays 8 % of the label's colour over the
----shape, pressed 10 %, a press shrinks it to 0.97 (Motion.Press). Disabled: no layer, the shape in text-1 at 12 % and the
----label at 55 % (3:1 or more in every theme, #501).
----`b.inkOn(token)`, if the caller sets it, gives the token really used for the ink of a button without a fill: the narrator's
----translucent box replaces a colour that would not read over the world behind it (#499).
+-- The kinds (docs/specs/ui-style.md section 6.6): fill, label (`ink`) and edge (`ring`) tokens, the padding at each side, the
+-- glow. A page or a dialog has at most one filled button; tonal is the default. This addon's own: `danger`, an action that
+-- loses data (edge and label `err`, never a fill); `quiet`, a label in text-2 without a box (the narrator's bar); `romance`
+-- (ADR 0061), a flirt answer and a date option.
+W.BUTTON_KINDS = {
+	filled   = { fill = "accent",              ink = "on-accent",              pad = 24, glow = "accent" },
+	tonal    = { fill = "secondary-container", ink = "on-secondary-container", pad = 24 },
+	outlined = { ring = "outline",             ink = "text-2",                 pad = 24 },
+	text     = { ink = "accent-text",                                          pad = 12 },
+	danger   = { ring = "err",                 ink = "err",                    pad = 24 },
+	quiet    = { ink = "text-2",                                               pad = 12 },
+	romance  = { fill = "surface-3", ring = "voice-romance", ink = "voice-romance", pad = 24 },
+}
+
+local function width_(b)
+	local text = b.label:GetText() or ""
+	local w = b.label:GetStringWidth()
+	if type(w) ~= "number" or (w <= 0 and text ~= "") then w = #text * 7 end   -- a client that does not measure a hidden text
+	return ceil(w)
+end
+
+---A button. opts: text, kind (W.BUTTON_KINDS, "tonal"), icon (an icon of the atlas before the label), width (without it the
+---button fits its text; with it the button is at least that wide), height (36; 40 in a dialog, 32 in a row), compact (12 at
+---each side, for a button in a row), tip (a text or a function), onClick(self, button).
+---`:SetText`, `:GetText`, `:SetKind(kind)`, `:SetEnabled(on)`, `:SetFocused(on)` (the keyboard's button of a dialog: a ring
+---around it, not a colour only), `:Fit()`. A longer label always makes the button wider: it is never cut.
+---`b.inkOn(token, minimum)`, when the caller sets it, gives the colour really used by a button without a fill: the narrator's
+---translucent box replaces one that would not read over the world behind it (#499).
+---@param parent table
+---@param opts? table
+---@return table button
+function W.Button(parent, opts)
+	opts = opts or {}
+	local height = opts.height or W.HEIGHT.dense
+	local radius = W.FullRadius(height)
+	local b = CreateFrame("Button", nil, parent)
+	b:SetSize(opts.width or 64, height)
+	b.variant = W.BUTTON_KINDS[opts.kind] and opts.kind or "tonal"
+	b.fill = Theme.Slice(b, "rr_fill_" .. radius, "surface-3", "BACKGROUND")
+	b.fill:SetAllPoints(b)
+	b.ring = Theme.Slice(b, "rr_ring_" .. radius, "outline", "BORDER")
+	b.ring:SetAllPoints(b)
+	b.over = W.StateLayer(b, "text-1", { shape = radius })
+	b.label = Theme.NewText(b, "Button", "text-1")
+	if b.label.SetWordWrap then b.label:SetWordWrap(false) end
+	local iconSize, iconGap = height >= 36 and 20 or 18, height >= 36 and 8 or 6
+	if opts.icon then b.icon = W.Icon(b, opts.icon, iconSize) end
+
+	local function pads(self)
+		if opts.compact then return 12, 12 end
+		local pad = W.BUTTON_KINDS[self.variant].pad
+		return self.icon and min(pad, 16) or pad, pad
+	end
+	---The width the button needs for its label (and icon), at least the one it was given.
+	function b:Fit()
+		local lead, trail = pads(self)
+		local extra = self.icon and iconSize + iconGap or 0
+		self.label:ClearAllPoints()
+		self.label:SetPoint("CENTER", self, "CENTER", (extra + lead - trail) / 2, 0)
+		if self.icon then
+			self.icon:ClearAllPoints()
+			self.icon:SetPoint("RIGHT", self.label, "LEFT", -iconGap, 0)
+		end
+		self:SetWidth(max(opts.width or (opts.compact and 32 or 64), lead + extra + width_(self) + trail))
+	end
+	function b:Paint()
+		local k = W.BUTTON_KINDS[self.variant]
+		local fill, ring, ink, faded = k.fill, k.ring, k.ink, nil
+		local off = not self:IsEnabled()
+		if off then
+			ink, faded = "text-1", Theme.STATE.disabledContainer
+			fill, ring = fill and ink, ring and not fill and ink or nil
+		elseif not fill and self.inkOn then
+			ink, ring = self.inkOn(ink), ring and self.inkOn(ring, 3)
+		end
+		if fill then Theme.Tint(self.fill, fill, faded) end
+		self.fill:SetShown(fill ~= nil)
+		if ring then Theme.Tint(self.ring, ring, faded) end
+		self.ring:SetShown(ring ~= nil)
+		Theme.Text(self.label, ink)
+		self.label:SetAlpha(off and W.DISABLED_ALPHA or 1)
+		if self.icon then
+			Theme.Tint(self.icon, ink, off and W.DISABLED_ALPHA or nil)
+		end
+		if k.glow and not self.glow then
+			self.glow = Theme.Glow(self, "glow_s", k.glow, { alpha = 0.3 })
+			self.glow:SetPoint("TOPLEFT", self, "TOPLEFT", -18, 18)
+			self.glow:SetPoint("BOTTOMRIGHT", self, "BOTTOMRIGHT", 18, -18)
+			self.glow:SetDrawLayer("BACKGROUND", -1)   -- under the fill, never over it
+		end
+		if self.glow then Theme.GlowShow(self.glow, k.glow ~= nil and not off) end
+		W.SetStateColor(self.over, ink)
+		W.SetState(self.over, W.StateOf(self))
+		if self.focusRing then self.focusRing:SetShown(self.focused == true) end
+	end
+	function b:SetText(text)
+		self.label:SetText(text or "")
+		self:Fit()
+	end
+	function b:GetText() return self.label:GetText() end
+	function b:SetKind(kind)
+		if not W.BUTTON_KINDS[kind] or self.variant == kind then return end
+		self.variant = kind
+		self:Paint()
+		self:Fit()
+	end
+	function b:SetFocused(on)
+		self.focused = on == true
+		if on and not self.focusRing then
+			self.focusRing = Theme.Slice(self, "rr_ring_20", "text-1", "OVERLAY")
+			self.focusRing:SetPoint("TOPLEFT", self, "TOPLEFT", -3, 3)
+			self.focusRing:SetPoint("BOTTOMRIGHT", self, "BOTTOMRIGHT", 3, -3)
+		end
+		self:Paint()
+	end
+	local enable = b.SetEnabled
+	function b:SetEnabled(on)
+		enable(self, on and true or false)
+		if not on then self.hot, self.pressed = false, false end
+		self:Paint()
+	end
+	W.TrackState(b, b.Paint)
+	Motion.Press(b)
+	if opts.onClick then b:SetScript("OnClick", opts.onClick) end
+	if opts.tip then W.Tooltip(b, opts.tip) end
+	b:SetText(opts.text)
+	b:Paint()
+	return b
+end
+
+-- The names of the first kit, for the pieces that UI-AC4 rebuilds (the narrator's bar, the NPC dialogue, the romance popup).
+local OLD_KINDS = { primary = "filled", secondary = "tonal", ghost = "quiet" }
+
+---The old call of W.Button, with a width the caller sets (`W.FitButton`, or its own layout).
 ---@param parent table
 ---@param text? string
 ---@param width number
 ---@param height? number
 ---@param onClick? fun(self: table, button: string)
----@param kind? "primary"|"secondary"|"ghost"|"neon"|"danger"|"text"|"romance"
+---@param kind? string
 ---@return table button
 function W.FlatButton(parent, text, width, height, onClick, kind)
-	kind = W.BUTTON_KINDS[kind or "secondary"] and (kind or "secondary") or "secondary"
+	local b = W.Button(parent, { height = height or 24, kind = OLD_KINDS[kind or "secondary"] or kind, onClick = onClick, compact = true })
+	function b:Fit() end   -- as wide as the caller says
+	function b:SetStyle(k) self:SetKind(OLD_KINDS[k] or k) end
+	b.label:SetText(text or "")
+	b:SetWidth(width)
+	return b
+end
+
+---An icon alone: 32 points, the icon 20 in text-2, a round state layer. opts: icon, filled, size, iconSize, ink, tip (its
+---name: an icon without a word always has one), onClick. `:SetIcon(name, filled)`, `:SetEnabled(on)`, `.inkOn` as W.Button.
+---@param parent table
+---@param opts table
+---@return table button
+function W.IconButton(parent, opts)
+	local ink, size = opts.ink or "text-2", opts.size or W.HEIGHT.small
 	local b = CreateFrame("Button", nil, parent)
-	b:SetSize(width, height or 24)
-	b.style = kind
-	b.fill = Theme.Slice(b, "rr_fill_8", "surface-3", "BACKGROUND")
-	b.fill:SetAllPoints(b)
-	b.fill.auButton = b
-	Theme.Call(b.fill, GradientOf)
-	b.ring = Theme.Slice(b, "rr_ring_8", "border", "BORDER")
-	b.ring:SetAllPoints(b)
-	b.over = Theme.Slice(b, "rr_fill_8", nil, "ARTWORK")
-	b.over:SetAllPoints(b)
-	b.over:SetAlpha(0)
-	Theme.Ink(b.over, "text-1")
-	b.overTo = 0
-	b.bar = b:CreateTexture(nil, "ARTWORK", nil, 2)   -- the bar under the label of a selected tab or option
-	b.bar:SetPoint("BOTTOMLEFT", 6, 2)
-	b.bar:SetPoint("BOTTOMRIGHT", -6, 2)
-	b.bar:SetHeight(2)
-	Theme.Fill(b.bar, "accent")
-	b.bar:Hide()
-	b.label = Theme.NewText(b, "Button", "text-1")
-
-	local function Layer(self)
-		if self.disabled then return 0 end
-		if self.pressed then return W.PRESSED end
-		return self.hover and W.HOVER or 0
-	end
-
+	b:SetSize(size, size)
+	b.over = W.StateLayer(b, ink, { shape = "circle", layer = "BACKGROUND" })
+	b.icon = W.Icon(b, opts.icon, opts.iconSize or 20, ink, "ARTWORK", opts.filled)
+	b.icon:SetPoint("CENTER", b, "CENTER", 0, 0)
 	function b:Paint()
-		local k = W.BUTTON_KINDS[self.style] or W.BUTTON_KINDS.secondary
-		local boxed = self.style ~= "text"
-		self.label:ClearAllPoints()
-		if boxed then self.label:SetPoint("CENTER", self, "CENTER", 0, 0) else self.label:SetPoint("LEFT", self, "LEFT", 2, 0) end
-		local fill, ring, ink = k.fill, k.ring, k.ink
-		if self.style == "danger" and self.armed then fill, ink = "err", "on-error" end
-		if self.selected then ring = "accent" end
-		if self.style == "ghost" and (self.hover or self.selected) and not self.disabled then fill = "surface-3" end
-		if self.style == "text" and self.hover and not self.disabled then ink = "accent-hover" end
-		if self.selected and (self.style == "ghost" or self.style == "secondary") then ink = "text-1" end
-		if not fill and self.inkOn then ink = self.inkOn(ink) end
-		local faded = self.disabled and Theme.STATE.disabledContainer or nil
-		if self.disabled then
-			ink = "text-1"
-			fill, ring = fill and ink, ring and ink
-		end
-		if fill then Theme.Tint(self.fill, fill, faded); self.fill:Show() else self.fill:Hide() end
-		GradientOf(self.fill)
-		if ring then Theme.Tint(self.ring, ring, faded); self.ring:Show() else self.ring:Hide() end
-		Theme.Text(self.label, ink)
-		self.label:SetAlpha(self.disabled and W.DISABLED_ALPHA or 1)
-		Theme.Ink(self.over, ink)
-		self.over:SetShown(boxed)
-		if k.glow and not self.glow then
-			self.glow = Theme.Glow(self, "glow_s", k.glow, { alpha = k.glowAlpha or 0.5 })
-			self.glow:SetPoint("TOPLEFT", self, "TOPLEFT", -18, 18)
-			self.glow:SetPoint("BOTTOMRIGHT", self, "BOTTOMRIGHT", 18, -18)
-		end
-		if self.glow then
-			if k.glow then Theme.Tint(self.glow, k.glow, k.glowAlpha or 0.5) end
-			Theme.GlowShow(self.glow, k.glow ~= nil and not self.disabled)
-		end
-		self.bar:SetShown(self.selected == true)
-		local to = Layer(self)
-		if self.overTo ~= to then
-			self.overTo = to
-			Motion.Fade(self.over, to, Motion.FAST)
-		end
+		local token = self.inkOn and self.inkOn(ink, 3) or ink
+		Theme.Tint(self.icon, token, not self:IsEnabled() and W.DISABLED_ALPHA or nil)
+		W.SetStateColor(self.over, token)
+		W.SetState(self.over, W.StateOf(self))
 	end
-	function b:SetText(t) self.label:SetText(t or "") end
-	function b:GetText() return self.label:GetText() end
-	function b:SetSelected(on)
-		self.selected = on == true
-		self:Paint()
-	end
-	function b:SetArmed(on)
-		self.armed = on == true
-		self:Paint()
-	end
-	function b:SetStyle(k)
-		if not W.BUTTON_KINDS[k] or self.style == "text" or k == "text" then return end
-		self.style = k
-		self:Paint()
-	end
+	function b:SetIcon(name, filled) self.icon:SetIcon(name, filled) end
 	local enable = b.SetEnabled
 	function b:SetEnabled(on)
-		if enable then enable(self, on) end
-		self.disabled = not on
-		if self.disabled then self.hover, self.pressed = false, false end
+		enable(self, on and true or false)
+		if not on then self.hot, self.pressed = false, false end
 		self:Paint()
 	end
-	b:SetText(text)
-	if onClick then b:SetScript("OnClick", onClick) end
-	-- hooks, so a tooltip set later with W.Tooltip keeps the hover state
-	b:HookScript("OnEnter", function(self) self.hover = true; self:Paint() end)
-	b:HookScript("OnLeave", function(self) self.hover, self.pressed = false, false; self:Paint() end)
-	b:HookScript("OnMouseDown", function(self) self.pressed = true; self:Paint() end)
-	b:HookScript("OnMouseUp", function(self) self.pressed = false; self:Paint() end)
-	Motion.Press(b)
+	W.TrackState(b, b.Paint)
+	if opts.onClick then b:SetScript("OnClick", opts.onClick) end
+	if opts.tip then W.Tooltip(b, opts.tip) end
 	b:Paint()
 	return b
 end
 
+---A button as wide as its label (#180), between `least` and `most` units, with `pad` around it (24 by default). A label wider than
+---`most` is cut and the tooltip has it whole: only for the buttons of the romance popup (UI-AC4 rebuilds
+---it). A W.Button fits itself and is never cut.
+---@param b table a button made by W.FlatButton
+---@param least number
+---@param most number
+---@param pad? number
+---@return number width
+function W.FitButton(b, least, most, pad)
+	local want = width_(b) + (pad or 24)
+	local width = max(least, min(most, want))
+	b:SetWidth(width)
+	b.auClipped = want > most
+	b.label:SetWidth(b.auClipped and width - 8 or 0)
+	if b.auClipped and not b.auTipSet then
+		b.auTipSet = true
+		b:HookScript("OnEnter", function(self)
+			if self.auClipped and not self.auTip then W.ShowTip(self, self.label:GetText() or "") end
+		end)
+		b:HookScript("OnLeave", function(self) if self.auClipped and not self.auTip then W.HideTip() end end)
+	end
+	return width
+end
+
+---Places `items` (frames that have a width) left to right inside `width`, a new line when the next one does not fit. Lines are
+---`rowHeight` high (32) and `gap` apart (8) both ways; x, y: where the first one starts, from the top left of `host`.
+---@return number height the lines take
+function W.Flow(host, items, width, x, y, rowHeight, gap)
+	x, y, rowHeight, gap = x or 0, y or 0, rowHeight or W.HEIGHT.small, gap or 8
+	local at, line = 0, 0
+	for _, item in ipairs(items) do
+		local w = item:GetWidth() or 0
+		if at > 0 and at + w > width then at, line = 0, line + 1 end
+		item:ClearAllPoints()
+		item:SetPoint("TOPLEFT", host, "TOPLEFT", x + at, -(y + line * (rowHeight + gap)))
+		at = at + w + gap
+	end
+	return #items > 0 and (line + 1) * (rowHeight + gap) - gap or 0
+end
+
 ---------------------------------------------------------------------------
--- Card (#188): a clickable panel with a title, a description inside it and a marker; the choice is a filled marker (a
--- hollow ring otherwise), the ring in control-active and the raised surface, never colour alone. `:SetCard(title, sub, on, tag)`
--- redraws; `:GetText()` is the title. `font` asks for the description at body size (the text of a consent, #182).
+-- Cards
 ---------------------------------------------------------------------------
+W.CARD_PAD = 16
+W.CARD_TOP = 48   -- where the first row of a card with a title starts, from its top
+
+---A card: surface-1, radius 12, the light line of the dark themes along its top, padding 16; the group of a page. opts: width,
+---height, title (already translated), icon (before the title, in accent-text), outlined (`bg` with an edge).
+---`:SetTitle(text)`, `:Fit(bottom)` sets the height from where the lowest row ends, plus the padding.
 ---@param parent table
----@param width number
----@param height number
----@param onClick? fun(self: table, button: string)
----@param font? string
+---@param opts? table
+---@return table card with .parts, .title, .icon
+function W.Card(parent, opts)
+	opts = opts or {}
+	local c = CreateFrame("Frame", nil, parent)
+	c:SetSize(opts.width or 200, opts.height or 100)
+	c.auCardFrame = true
+	c.parts = Theme.Panel(c, { radius = "medium", fill = opts.outlined and "bg" or "surface-1",
+		border = opts.outlined and "border" or false, highlight = true })
+	local left = W.CARD_PAD
+	if opts.icon then
+		c.icon = W.Icon(c, opts.icon, 20, "accent-text", "ARTWORK")
+		c.icon:SetPoint("TOPLEFT", c, "TOPLEFT", left, -14)
+		left = left + 28
+	end
+	c.title = W.Text(c, "title-medium", "text-1")
+	c.title:SetPoint("TOPLEFT", c, "TOPLEFT", left, -15)
+	c.title:SetPoint("TOPRIGHT", c, "TOPRIGHT", -W.CARD_PAD, -15)
+	if c.title.SetWordWrap then c.title:SetWordWrap(false) end
+	function c:SetTitle(text) self.title:SetText(text or "") end
+	---@param bottom number where the lowest row ends, from the top
+	---@return number height
+	function c:Fit(bottom)
+		self:SetHeight(ceil(bottom) + W.CARD_PAD)
+		return self:GetHeight()
+	end
+	c:SetTitle(opts.title)
+	return c
+end
+
+---A card that is clicked (#188): a title, a description and, at the top right, what it is: a radio mark for a choice of one (a
+---filled dot in a ring), or a switch when it turns something on and off (`toggle`, #493). Chosen, its edge is control-active and
+---its surface raised: never colour alone. `:SetCard(title, sub, on, tag)` redraws; `:GetText()` is the title; `:Fit(least)` gives
+---it the height of what it says now (#179).
+---opts: width, height, onClick, font (the description at body size: the text of a consent, #182), toggle.
+---@param parent table
+---@param opts table
 ---@return table card
-function W.Card(parent, width, height, onClick, font)
+function W.ChoiceCard(parent, opts)
+	local width = opts.width
 	local b = CreateFrame("Button", nil, parent)
-	b:SetSize(width, height)
+	b:SetSize(width, opts.height or 52)
 	b.auCard = true
-	b.parts = Theme.Panel(b, { radius = 12, fill = "surface-1", border = "border-subtle", highlight = true })
-	b.bg = b.parts.fill
-	b.markOff = Theme.Slice(b, "rr_ring_8", "text-3", "ARTWORK")
-	b.markOff:SetSize(12, 12)
-	b.markOff:SetPoint("TOPRIGHT", -12, -12)
-	b.mark = b:CreateTexture(nil, "ARTWORK")
-	b.mark:SetTexture(Assets.textures.circle.path)
-	b.mark:SetSize(12, 12)
-	b.mark:SetPoint("TOPRIGHT", -12, -12)
-	Theme.Tint(b.mark, "control-active")
-	b.title = Theme.NewText(b, "BodyMedium", "text-1")
-	b.title:SetPoint("TOPLEFT", 12, -8)
-	b.title:SetWidth(width - 42)   -- up to the marker; a width of its own, so that GetStringHeight() is what is drawn
-	b.title:SetJustifyH("LEFT")
-	b.sub = Theme.NewText(b, font and "Body" or "Small", "text-2")
+	b.parts = Theme.Panel(b, { radius = "medium", fill = "surface-1", border = "border", highlight = true })
+	b.over = W.StateLayer(b, "text-1", { shape = "medium" })
+	local room
+	if opts.toggle then
+		b.switch = W.Switch(b, {})
+		b.switch:SetPoint("TOPRIGHT", b, "TOPRIGHT", -12, -2)
+		b.switch:EnableMouse(false)   -- the whole card is the control
+		room = 12 + 40 + 8
+	else
+		b.markOff = b:CreateTexture(nil, "ARTWORK")
+		b.markOff:SetTexture(Assets.textures.circle_ring_32.path)
+		b.markOff:SetSize(16, 16)
+		b.markOff:SetPoint("TOPRIGHT", b, "TOPRIGHT", -12, -10)
+		b.mark = b:CreateTexture(nil, "ARTWORK", nil, 1)
+		b.mark:SetTexture(Assets.textures.circle.path)
+		b.mark:SetSize(8, 8)
+		b.mark:SetPoint("CENTER", b.markOff, "CENTER", 0, 0)
+		Theme.Tint(b.mark, "control-active")
+		room = 12 + 16 + 8
+	end
+	b.title = W.Text(b, "BodyMedium", "text-1")
+	b.title:SetPoint("TOPLEFT", 12, -10)
+	b.title:SetWidth(width - 12 - room)   -- a width of its own, so that GetStringHeight() is what is drawn
+	b.sub = W.Text(b, opts.font or "Small", "text-2")
 	b.sub:SetPoint("TOPLEFT", b.title, "BOTTOMLEFT", 0, -4)
-	b.sub:SetWidth(width - 24)
-	b.sub:SetJustifyH("LEFT")
+	b.sub:SetWidth(width - (opts.toggle and 12 + room or 24))
 	b.sub:SetJustifyV("TOP")
-	if onClick then b:SetScript("OnClick", onClick) end
-	b:HookScript("OnEnter", function(self) self.hover = true; self:SetCard(nil, nil, self.on) end)
-	b:HookScript("OnLeave", function(self) self.hover = false; self:SetCard(nil, nil, self.on) end)
-	function b:SetText(text) self.title:SetText(text or "") end
+	if opts.onClick then b:SetScript("OnClick", opts.onClick) end
 	function b:GetText() return self.title:GetText() end
 	function b:SetCard(title, sub, on, tag)
 		if title then self.title:SetText(tag and (title .. "  " .. W.Hex("accent-text") .. "(" .. tag .. ")|r") or title) end
 		if sub then self.sub:SetText(sub) end
 		self.on = on == true
-		Theme.Tint(self.parts.ring, self.on and "control-active" or (self.hover and "border-strong" or "border-subtle"))
+		Theme.Tint(self.parts.ring, self.on and "control-active" or "outline")
 		Theme.Tint(self.parts.fill, self.on and "raised" or "surface-1")
-		self.mark:SetShown(self.on)
-		self.markOff:SetShown(not self.on)
-	end
-	---#179: the height the card needs for what it says now: the title, the description measured with GetStringHeight(),
-	---and the margins; never under `min`. Call it after SetCard; the page lays the next block under the new height.
-	---@param min? number
-	---@return number height
-	function b:Fit(min)
-		local h = 8 + math.ceil(self.title:GetStringHeight() or 14) + 4 + math.ceil(self.sub:GetStringHeight() or 0) + 10
-		self:SetHeight(math.max(min or 0, h))
-		return self:GetHeight()
-	end
-	b:SetCard(nil, nil, false)
-	return b
-end
-
----------------------------------------------------------------------------
--- Section (UI-6): a quiet surface that groups the rows of one window or page: the Card of FDCP §3 as a container, not
--- clickable (a W.Card is the selectable one). A surface-1 Panel (radius 12, subtle ring) with a title in the H2 font
--- and a 1-unit rule under it; the rows go inside, from SECTION_TOP down. :SetTitle(text), :Fit(bottom) sets the height
--- from where the lowest row ends.
----------------------------------------------------------------------------
-W.SECTION_TOP = 44   -- where the first row of a section starts, from its top
-
----@param parent table
----@param width number
----@param height? number
----@param title? string already translated
----@return table section with .parts, .title, .rule
-function W.Section(parent, width, height, title)
-	local s = CreateFrame("Frame", nil, parent)
-	s:SetSize(width, height or 80)
-	s.auSection = true
-	s.parts = Theme.Panel(s, { radius = 12, fill = "surface-1", border = "border-subtle", highlight = true })
-	s.title = Theme.NewText(s, "H2", "text-1")
-	s.title:SetPoint("TOPLEFT", s, "TOPLEFT", 16, -14)
-	s.title:SetPoint("TOPRIGHT", s, "TOPRIGHT", -16, -14)
-	s.title:SetJustifyH("LEFT")
-	if s.title.SetWordWrap then s.title:SetWordWrap(false) end
-	s.rule = s:CreateTexture(nil, "ARTWORK")
-	s.rule:SetPoint("TOPLEFT", s, "TOPLEFT", 16, -(W.SECTION_TOP - 8))
-	s.rule:SetPoint("TOPRIGHT", s, "TOPRIGHT", -16, -(W.SECTION_TOP - 8))
-	Theme.Line(s.rule)
-	Theme.Fill(s.rule, "border-subtle")
-	function s:SetTitle(text)
-		self.title:SetText(text or "")
-		self.title:SetShown(text ~= nil and text ~= "")
-		self.rule:SetShown(text ~= nil and text ~= "")
-	end
-	---The height of the section: `bottom` is where its lowest row ends, from the top (a margin of 16 is added).
-	---@param bottom number
-	---@return number height
-	function s:Fit(bottom)
-		self:SetHeight(math.ceil(bottom) + 16)
-		return self:GetHeight()
-	end
-	s:SetTitle(title)
-	return s
-end
-
----A button as wide as its label (#180): the label measured with GetStringWidth() in the font of the button, plus `pad`
----(24 by default), between `min` and `max` units. A label wider than `max` is cut (the width of the label is `max`
----minus the margins) and the whole text shows in the tooltip, which the caller can still replace with W.Tooltip.
----@param b table a button made by W.FlatButton
----@param min number
----@param max number
----@param pad? number
----@return number width
-function W.FitButton(b, min, max, pad)
-	local text = b.label:GetText() or ""
-	local w = b.label:GetStringWidth()
-	-- a client that does not measure a hidden text: about 7 units a character
-	if type(w) ~= "number" or (w <= 0 and text ~= "") then w = #text * 7 end
-	pad = pad or 24
-	local want = math.ceil(w) + pad
-	local width = math.max(min, math.min(max, want))
-	b:SetWidth(width)
-	b.auClipped = want > max
-	if b.auClipped then
-		b.label:SetWidth(width - 8)
-		if b.label.SetWordWrap then b.label:SetWordWrap(false) end
-		if not b.auTipSet then
-			b.auTipSet = true
-			b:HookScript("OnEnter", function(self)
-				if self.auClipped and not self.auTip then W.ShowTip(self, self.label:GetText() or "") end
-			end)
-			b:HookScript("OnLeave", function(self) if self.auClipped and not self.auTip then W.HideTip() end end)
+		if self.switch then
+			self.switch:SetOn(self.on, true)
+		else
+			self.mark:SetShown(self.on)
+			Theme.Tint(self.markOff, self.on and "control-active" or "outline")
 		end
 	end
-	return width
+	function b:Fit(least)
+		local h = 10 + ceil(self.title:GetStringHeight() or 14) + 4 + ceil(self.sub:GetStringHeight() or 0) + 10
+		self:SetHeight(max(least or 0, h))
+		return self:GetHeight()
+	end
+	W.TrackState(b, function(self) W.SetState(self.over, W.StateOf(self)) end)
+	b:SetCard(nil, nil, false)
+	return b
 end
 
 ---------------------------------------------------------------------------
@@ -536,21 +693,21 @@ function W.CloseOnEscape(name)
 	table.insert(list, name)
 end
 
----The keyboard of a frame that wants Esc for itself (the Dialog, the first-run guide): Esc runs `onEscape` and stays with
----the frame, every other key goes on to the game. The client protects SetPropagateKeyboardInput in combat (#379), so:
+---The keyboard of a frame that wants some keys for itself (a Dialog, an open menu, the first-run guide): `keys[key](frame)` runs and the
+---key stays with the frame, every other key goes on to the game. The client protects SetPropagateKeyboardInput in combat (#379):
 --- * it is never called while InCombatLockdown() is true;
---- * at rest every key goes on. Esc turns that off for its own key press only: it is put back on the next frame (the
+--- * at rest every key goes on. A key of `keys` turns that off for its own press only: it is put back on the next frame (the
 ---   client reads it after the handler returns), or when a fight starts (PLAYER_REGEN_DISABLED, before the lockdown);
 --- * where it cannot be put back (a frame first built in combat, where the client's default keeps every key; an event
 ---   that comes after the lockdown) the frame lets go of the keyboard until the fight ends: no key is ever swallowed;
 --- * EnableKeyboard is given to the client only when its value changes, as it may be protected too: in a fight a frame at
 ---   rest makes neither call. The two cases above that take the keyboard away are the only calls made in combat;
---- * Esc in combat cannot be kept from the game, so this handler does nothing with it: the client's Esc hides every frame
+--- * a key in combat cannot be kept from the game, so this handler does nothing with it: the client's Esc hides every frame
 ---   of UISpecialFrames (the frame and the window under it), and their OnHide does the closing, once.
 ---@param frame table an unprotected frame
----@param onEscape fun()
+---@param keys table<string, fun(frame: table)> by the client's key name: ESCAPE, ENTER, TAB, UP...
 ---@param onCombat? fun() a fight has started
-function W.EscapeKey(frame, onEscape, onCombat)
+function W.CatchKeys(frame, keys, onCombat)
 	local goesOn   -- the value last given to the client; nil: none yet
 	local function InCombat() return NS.Compat.SafeCall("InCombatLockdown") == true end
 	local function Pass(value)
@@ -570,11 +727,11 @@ function W.EscapeKey(frame, onEscape, onCombat)
 	end
 	frame:SetScript("OnKeyDown", function(_, key)
 		if InCombat() then Rest() return end
-		local escape = key == "ESCAPE"
-		Pass(not escape)
-		if escape then
+		local mine = keys[key]
+		Pass(mine == nil)
+		if mine then
 			NS.Compat.After(0, Rest)
-			onEscape()
+			mine(frame)
 		end
 	end)
 	local events = CreateFrame("Frame")
@@ -585,6 +742,14 @@ function W.EscapeKey(frame, onEscape, onCombat)
 		if event == "PLAYER_REGEN_DISABLED" and onCombat then onCombat() end
 	end)
 	Rest()
+end
+
+---Only Esc (the first-run guide): see W.CatchKeys.
+---@param frame table
+---@param onEscape fun()
+---@param onCombat? fun()
+function W.EscapeKey(frame, onEscape, onCombat)
+	W.CatchKeys(frame, { ESCAPE = function() onEscape() end }, onCombat)
 end
 
 -- Positions per character (AzerothUnspokenCharacterDB.windows[global name]); nil before the saved data is loaded.

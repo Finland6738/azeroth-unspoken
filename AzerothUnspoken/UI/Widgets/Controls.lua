@@ -1,59 +1,67 @@
--- Azeroth Unspoken: the controls of the NEBULA look (UI-ECO step UI-3; adapted from the sister addon's UI/Widgets.lua and
--- UI/Widgets/Controls.lua): TitleBar, Badge, Chip, Tabs (underline), Segmented (pill selector), Dialog, Toast, EditBox,
--- ChoiceList, Select (a list of its own: no UIDropDownMenu, which taints), Switch and Slider. Ordinary unprotected frames;
--- every colour is a theme token and every text comes in already translated. Lua 5.1. Not tried in the game client.
+-- Azeroth Unspoken: the widget kit, second part (UI-AC2, docs/specs/ui-style.md sections 6.6 and 9.1): Badge, TitleBar, Chip,
+-- ChipRow, Tabs, Segmented, Switch, Slider, Skeleton, Snackbar, Dialog and SideSheet.
+-- Adapted from Azeroth Accord (`AzerothAccord/UI/Widgets/Core.lua` and `Controls.lua`), same owner, GPL-3.0 (ADR 0064). This
+-- addon's own: the cues and the opaque base of the badges, tabs that other modules add, a switch that says its state in words
+-- and one that asks first (a consent), the two-sided slider with its track in `outline`, a snackbar that waits under the
+-- mouse, a dialog that asks one question and answers to the keyboard.
+-- Ordinary unprotected frames; every colour is a theme token and every text comes in already translated. Lua 5.1. Not tried in
+-- the game client.
 local ADDON, NS = ...
 local W, Theme, Motion, Assets = NS.Widgets, NS.Theme, NS.Motion, NS.Assets
+local max, min, ceil, floor = math.max, math.min, math.ceil, math.floor
 
-local function Icon(parent, name, size, token, layer)
-	local t = parent:CreateTexture(nil, layer or "OVERLAY")
-	t:SetTexture(Assets.textures.icons.path)
-	t:SetTexCoord(Assets.IconCoords(name))
-	t:SetSize(size, size)
-	if token then Theme.Tint(t, token) end
+local function Circle(parent, layer, sub)
+	local t = parent:CreateTexture(nil, layer, nil, sub)
+	t:SetTexture(Assets.textures.circle.path)
 	return t
 end
-W.Icon = Icon
 
 -- --- Badge -----------------------------------------------------------------------------------------------------------
 
 W.BADGE_TONES = { accent = "accent-text", ok = "ok", warn = "warn", err = "err", neutral = "text-2" }
-
 W.BADGE_ALPHA = 0.16   -- the tone of a badge's pill over its opaque base, in every theme (Accord; Tests/TestLayout.lua)
 
 -- the words of a badge with the cue of its tone in a colour-vision mode, and the width they take (a theme entry of the
 -- label: it runs again when the mode changes)
 local function BadgeWords(label)
+	local f = label:GetParent()
+	if f.tone == "count" then
+		label:SetText(label.auWords or "")
+		f:SetSize(min(34, max(16, ceil(label:GetStringWidth() or 0) + 8)), 16)
+		return
+	end
 	label:SetText(Theme.WithCue(label.auToken, label.auWords or ""))
-	label:GetParent():SetSize(math.max(24, math.ceil(label:GetStringWidth() or 0) + 20), 24)
+	f:SetSize(max(24, ceil(label:GetStringWidth() or 0) + 16), 20)
 end
 
----A pill (24 high) whose width follows its text: an opaque base in surface-1 with the tone's colour at 16 % over it, the text
----in the tone's. The base keeps the text legible on anything (the world, a translucent box: #385). `:SetRing(true)` adds an
----edge in the tone, for a badge that floats on the world. In a colour-vision mode the words of a state (ok, warn, err) have
----its icon before them. :SetBadge(text, tone); :GetText() is the text without the cue.
+---A status label (20 high) whose width follows its words: an opaque base in surface-1 with the tone's colour at 16 % over it, the
+---words in the tone's. The base keeps them legible on anything (the world, a translucent box: #385). Tone "count" is the badge
+---of Material 3, the number of things to do: 16 high, on-error on a full err. `:SetRing(true)` adds an edge in the tone, for a
+---badge that floats on the world. In a colour-vision mode the words of a state (ok, warn, err) have its icon before them.
+---`:SetBadge(words, tone)`; `:GetText()` is the words without the cue.
 ---@param parent table
 ---@param text? string
----@param tone? string accent | ok | warn | err | neutral
+---@param tone? string accent | ok | warn | err | neutral | count
 ---@return table badge
 function W.Badge(parent, text, tone)
 	local f = CreateFrame("Frame", nil, parent)
-	f.base = Theme.Slice(f, "rr_fill_12", "surface-1", "BACKGROUND")
+	f.base = Theme.Slice(f, "rr_fill_8", "surface-1", "BACKGROUND")
 	f.base:SetAllPoints(f)
-	f.fill = Theme.Slice(f, "rr_fill_12", "text-2", "BORDER", W.BADGE_ALPHA)
+	f.fill = Theme.Slice(f, "rr_fill_8", "text-2", "BORDER", W.BADGE_ALPHA)
 	f.fill:SetAllPoints(f)
-	f.ring = Theme.Slice(f, "rr_ring_12", "text-2", "ARTWORK")
+	f.ring = Theme.Slice(f, "rr_ring_8", "text-2", "ARTWORK")
 	f.ring:SetAllPoints(f)
 	f.ring:Hide()
 	f.label = Theme.NewText(f, "Th", "text-2")
 	f.label:SetPoint("CENTER", f, "CENTER", 0, 0)
-	function f:SetBadge(newText, newTone)
-		self.tone = W.BADGE_TONES[newTone or ""] and newTone or self.tone or "neutral"
-		local t = W.BADGE_TONES[self.tone]
-		Theme.Tint(self.fill, t, W.BADGE_ALPHA)
+	function f:SetBadge(words, newTone)
+		self.tone = (W.BADGE_TONES[newTone or ""] or newTone == "count") and newTone or self.tone or "neutral"
+		local count = self.tone == "count"
+		local t = count and "err" or W.BADGE_TONES[self.tone]
+		Theme.Tint(self.fill, t, not count and W.BADGE_ALPHA or nil)
 		Theme.Tint(self.ring, t)
-		Theme.Text(self.label, t)
-		self.label.auToken, self.label.auWords = t, newText or ""
+		Theme.Text(self.label, count and "on-error" or t)
+		self.label.auToken, self.label.auWords = t, words or ""
 		BadgeWords(self.label)
 	end
 	function f:SetRing(shown) self.ring:SetShown(shown == true) end
@@ -66,7 +74,7 @@ end
 -- --- TitleBar ----------------------------------------------------------------------------------------------------------
 
 ---The title bar of a window: 52 units, surface-1, the addon's round logo with a small accent glow, the title in the display
----font (capitals: Orbitron has no middle dot nor arrows), a mono subtitle, a status chip and the close box (28 units).
+---font (capitals: Orbitron has no middle dot nor arrows), a mono subtitle, a status badge and the close icon button.
 ---opts: title, subtitle, onClose. :SetStatus(text, tone).
 ---@param parent table
 ---@param opts? { title?: string, subtitle?: string, onClose?: fun() }
@@ -77,11 +85,14 @@ function W.TitleBar(parent, opts)
 	bar:SetHeight(W.TITLEBAR)
 	bar.fill = Theme.Slice(bar, "rr_fill_12", "surface-1", "BACKGROUND")
 	bar.fill:SetAllPoints(bar)
-	bar.line = bar:CreateTexture(nil, "BORDER")
-	Theme.Fill(bar.line, "border-subtle")
-	bar.line:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 12, 0)
-	bar.line:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", -12, 0)
-	Theme.Line(bar.line)
+	-- only the corners of the window are round: the two under the bar are filled
+	bar.foot = Theme.Flat(bar, "surface-1")
+	bar.foot:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 0, 0)
+	bar.foot:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", 0, 0)
+	bar.foot:SetHeight(12)
+	bar.line = W.Divider(bar, "border", "BORDER")
+	bar.line:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 0, 0)
+	bar.line:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", 0, 0)
 
 	bar.logoGlow = Theme.Glow(bar, "glow_s", "accent", { layer = "ARTWORK", alpha = 0.35 })
 	bar.logoGlow:SetSize(64, 64)
@@ -91,35 +102,24 @@ function W.TitleBar(parent, opts)
 	bar.logo:SetSize(32, 32)
 	bar.logo:SetPoint("LEFT", bar, "LEFT", 14, 0)
 
-	bar.title = Theme.NewText(bar, "DisplaySmall", "text-1")
+	bar.title = W.Text(bar, "DisplaySmall", "text-1")
 	bar.title:SetPoint("TOPLEFT", bar, "TOPLEFT", 58, -10)
-	bar.title:SetJustifyH("LEFT")
 	if bar.title.SetWordWrap then bar.title:SetWordWrap(false) end
 	-- Orbitron is written in capitals only, accented letters too (NS.Upper: string.upper works on bytes, #470)
 	local setTitle = bar.title.SetText
 	bar.title.SetText = function(self, text) setTitle(self, type(text) == "string" and NS.Upper(text) or text) end
 	Theme.TextGlow(bar.title, "accent")
-	bar.subtitle = Theme.NewText(bar, "MonoSmall", "text-3")
+	bar.subtitle = W.Text(bar, "MonoSmall", "text-3")
 	bar.subtitle:SetPoint("TOPLEFT", bar.title, "BOTTOMLEFT", 0, -4)
-	bar.subtitle:SetJustifyH("LEFT")
 	if bar.subtitle.SetWordWrap then bar.subtitle:SetWordWrap(false) end
 
-	bar.close = CreateFrame("Button", nil, bar)
-	bar.close:SetSize(28, 28)
-	bar.close:SetPoint("TOPRIGHT", bar, "TOPRIGHT", -12, -12)
-	bar.close.bg = Theme.Slice(bar.close, "rr_fill_8", "surface-3", "BACKGROUND", 0)
-	bar.close.bg:SetAllPoints(bar.close)
-	bar.close.icon = Icon(bar.close, "cross", 16, "text-2")
-	bar.close.icon:SetPoint("CENTER")
-	bar.close:HookScript("OnEnter", function(self) Theme.Tint(self.bg, "surface-3", 1); Theme.Tint(self.icon, "text-1") end)
-	bar.close:HookScript("OnLeave", function(self) Theme.Tint(self.bg, "surface-3", 0); Theme.Tint(self.icon, "text-2") end)
-	if opts.onClose then bar.close:SetScript("OnClick", function() opts.onClose() end) end
-
+	bar.close = W.IconButton(bar, { icon = "close", onClick = opts.onClose and function() opts.onClose() end })
+	bar.close:SetPoint("RIGHT", bar, "RIGHT", -10, 0)
 	bar.status = W.Badge(bar, "", "neutral")
 	bar.status:SetPoint("RIGHT", bar.close, "LEFT", -10, 0)
 	bar.status:Hide()
 	function bar:SetStatus(text, tone)
-		if type(text) ~= "string" or text == "" then self.status:Hide(); return end
+		if type(text) ~= "string" or text == "" then self.status:Hide() return end
 		self.status:SetBadge(text, tone)
 		self.status:Show()
 	end
@@ -130,353 +130,895 @@ end
 
 -- --- Chip --------------------------------------------------------------------------------------------------------------
 
----A pill with an edge in `outline` (28 high), filled with control-active when selected (the selection is the fill and the ring,
----not a colour of the text only). `c.inkOn(token)`, if set, gives the token really used for the label and the edge of a chip
----that is not selected, as in W.FlatButton. opts: text, onClick(chip), height, font (a Theme font id, default BodyMedium), pad (28).
----:SetSelected(bool), :IsSelected(), :SetLabel(text), :SetEnabled(bool).
+W.CHECK = { box = 18, edge = 6, gap = 8, after = 10, tick = 16 }   -- a check: its box, and what is around it and its words
+
+---A choice that turns on and off. `style = "check"` (the default): a square box, empty or filled in control-active with a tick,
+---before the words; its width never changes. `style = "chip"`, for a choice of one (W.ChipRow) and a tag that is clicked: a flat
+---box with an edge in `outline`, filled in control-active with a check before the words when it is chosen; it keeps the room of
+---the check, so nothing moves. opts: text, icon, style, height (32), onClick(chip), tip, font, noCheck (a chip that only opens a
+---choice: no check, less room), trail (the room after the words). `:SetSelected(on)`, `:IsSelected()`, `:SetLabel(text)`,
+---`:SetEnabled(on)`, `.inkOn` as W.Button.
+---@param parent table
+---@param opts? table
+---@return table chip
 function W.Chip(parent, opts)
 	opts = opts or {}
+	local boxed = opts.style ~= "chip"
+	local height = opts.height or W.HEIGHT.small
+	local K = W.CHECK
 	local c = CreateFrame("Button", nil, parent)
-	c:SetHeight(opts.height or 28)
-	c.fill = Theme.Slice(c, "rr_fill_12", "surface-2", "BACKGROUND", 0)
-	c.fill:SetAllPoints(c)
-	c.ring = Theme.Slice(c, "rr_ring_12", "outline", "BORDER")
-	c.ring:SetAllPoints(c)
-	c.label = Theme.NewText(c, opts.font or "BodyMedium", "text-2")
-	c.label:SetPoint("CENTER", c, "CENTER", 0, 0)
+	c:SetHeight(height)
+	c.style = boxed and "check" or "chip"
+	c.over = W.StateLayer(c, "text-2", { fade = false, layer = "BORDER" })
+	if boxed then
+		c.ring = Theme.Outline(c, "outline", { points = 2, layer = "ARTWORK" })
+		c.ring:SetSize(K.box, K.box)
+		c.ring:SetPoint("LEFT", c, "LEFT", K.edge, 0)
+		c.fill = Theme.Flat(c, "control-active", "ARTWORK")
+		c.fill:SetSize(K.box, K.box)
+		c.fill:SetPoint("LEFT", c, "LEFT", K.edge, 0)
+	else
+		c.fill = Theme.Flat(c, "control-active", "BACKGROUND")
+		c.fill:SetAllPoints(c)
+		c.ring = Theme.Outline(c, "outline")
+		c.ring:SetAllPoints(c)
+	end
+	c.check = W.Icon(c, "check", K.tick, "surface-1", "OVERLAY")
+	if boxed then c.check:SetPoint("CENTER", c.fill, "CENTER", 0, 0) else c.check:SetPoint("LEFT", c, "LEFT", 8, 0) end
+	if opts.icon then c.icon = W.Icon(c, opts.icon, 18, "text-2", "OVERLAY") end
+	c.label = Theme.NewText(c, opts.font or "Button", "text-2")
+	if c.label.SetWordWrap then c.label:SetWordWrap(false) end
+
 	function c:Paint()
-		local off = not self:IsEnabled()
-		if off then
-			Theme.Tint(self.fill, "text-1", self.selected and Theme.STATE.disabledContainer or 0)
-			Theme.Tint(self.ring, "text-1", Theme.STATE.disabledContainer)
-			Theme.Text(self.label, "text-1")
-		elseif self.selected then
-			Theme.Tint(self.fill, "control-active", 1)
-			Theme.Tint(self.ring, "control-active")
-			Theme.Text(self.label, "surface-1")
-		else
-			local on = self.inkOn or function(token) return token end
-			Theme.Tint(self.fill, "surface-2", self.hot and 1 or 0)
-			Theme.Tint(self.ring, on(self.hot and "text-2" or "outline", 3))
-			Theme.Text(self.label, on("text-2"))
+		local off, on = not self:IsEnabled(), self.selected == true
+		local faint = off and Theme.STATE.disabledContainer or nil
+		local ink = on and (boxed and "text-1" or "surface-1") or "text-2"
+		if off then ink = "text-1" elseif not on and self.inkOn then ink = self.inkOn(ink) end
+		local edge = self.hot and "text-2" or "outline"
+		if self.inkOn then edge = self.inkOn(edge, 3) end
+		Theme.Tint(self.ring, off and "text-1" or edge, off and (boxed and W.DISABLED_ALPHA or faint) or nil)
+		self.ring:SetShown(not on)
+		Theme.Tint(self.fill, off and "text-1" or "control-active", off and (boxed and W.DISABLED_ALPHA or faint) or nil)
+		self.fill:SetShown(on)
+		self.check:SetShown(on and not opts.noCheck)
+		Theme.Tint(self.check, (off and not boxed) and "text-1" or "surface-1", (off and not boxed) and W.DISABLED_ALPHA or nil)
+		if self.icon then
+			self.icon:SetIcon(opts.icon, on)
+			Theme.Tint(self.icon, ink, off and W.DISABLED_ALPHA or nil)
 		end
+		Theme.Text(self.label, ink)
 		self.label:SetAlpha(off and W.DISABLED_ALPHA or 1)
+		-- the room of the check is always there, so nothing around the chip moves; without the check the word is in its middle
+		if not boxed and not self.icon and not opts.noCheck and self.labelX then
+			self.label:ClearAllPoints()
+			if on then self.label:SetPoint("LEFT", self, "LEFT", self.labelX, 0) else self.label:SetPoint("CENTER", self, "CENTER", 0, 0) end
+		end
+		W.SetStateColor(self.over, ink)
+		W.SetState(self.over, W.StateOf(self))
 	end
 	function c:SetLabel(text)
 		self.label:SetText(text or "")
-		self:SetWidth(math.max(32, math.ceil(self.label:GetStringWidth() or 0) + (opts.pad or 28)))
-	end
-	function c:SetSelected(selected) self.selected = selected and true or false; self:Paint() end
-	function c:IsSelected() return self.selected == true end
-	local setEnabled = c.SetEnabled
-	function c:SetEnabled(enabled)
-		setEnabled(self, enabled and true or false)
-		if not enabled then self.hot = false end
+		local x = boxed and (K.edge + K.box + K.gap) or (opts.noCheck and 10 or 8 + K.tick + 6)
+		if self.icon then
+			self.icon:ClearAllPoints()
+			self.icon:SetPoint("LEFT", self, "LEFT", x, 0)
+			x = x + 18 + 6
+		end
+		self.label:ClearAllPoints()
+		self.label:SetPoint("LEFT", self, "LEFT", x, 0)
+		self:SetWidth(max(height, x + ceil(self.label:GetStringWidth() or 0) + (opts.trail or (boxed and K.after or 16))))
+		self.labelX = x
 		self:Paint()
 	end
-	c:HookScript("OnEnter", function(self) if self:IsEnabled() then self.hot = true; self:Paint() end end)
-	c:HookScript("OnLeave", function(self) self.hot = false; self:Paint() end)
+	function c:GetText() return self.label:GetText() end
+	function c:SetSelected(on)
+		self.selected = on and true or false
+		self:Paint()
+	end
+	function c:IsSelected() return self.selected == true end
+	local enable = c.SetEnabled
+	function c:SetEnabled(on)
+		enable(self, on and true or false)
+		if not on then self.hot, self.pressed = false, false end
+		self:Paint()
+	end
+	W.TrackState(c, c.Paint)
 	if opts.onClick then c:SetScript("OnClick", function(self) if self:IsEnabled() then opts.onClick(self) end end) end
+	if opts.tip then W.Tooltip(c, opts.tip) end
 	c:SetLabel(opts.text)
 	c:Paint()
 	return c
 end
 
--- --- Tabs (underline) --------------------------------------------------------------------------------------------------
+---A row of chips of which one is chosen (a filter). `:SetItems({ { id, text, icon } }, activeId)` makes, names and places them;
+---`:Select(id)` chooses one without telling; `.chips[id]`, `:Active()`. onSelect(id) after a click on another one.
+---@param parent table
+---@param onSelect fun(id: any)
+---@return table row
+function W.ChipRow(parent, onSelect)
+	local row = CreateFrame("Frame", nil, parent)
+	row:SetSize(10, W.HEIGHT.small)
+	row.chips = {}
+	function row:Select(id)
+		self.active = id
+		for other, c in pairs(self.chips) do c:SetSelected(other == id) end
+	end
+	function row:Active() return self.active end
+	function row:SetItems(items, active)
+		local x = 0
+		for _, item in ipairs(items) do
+			local c = self.chips[item.id]
+			if not c then
+				c = W.Chip(self, { style = "chip", icon = item.icon, onClick = function()
+					if self.active == item.id then return end
+					self:Select(item.id)
+					onSelect(item.id)
+				end })
+				self.chips[item.id] = c
+			end
+			c:SetLabel(item.text)
+			c:ClearAllPoints()
+			c:SetPoint("LEFT", self, "LEFT", x, 0)
+			x = x + c:GetWidth() + 8
+		end
+		self:SetWidth(max(x - 8, 1))
+		self:Select(active)
+	end
+	return row
+end
 
----tabs: { { id = "people", text = "People" }, ... }. The active tab is text-1 with a 2-unit accent bar under it (the bar
----marks the choice, not the colour only); the others text-3 (text-2 on hover). The bar fades in over 200 ms.
----The 2-unit bar slides from the old tab to the new one in 200 ms (Motion.Slide; at once with animations off).
----:Select(id), :SetTabShown(id, bool), :SetTabText(id, text), :AddTab(id, text), :Fit(maxWidth), :Active(), :Layout(), :Width() (what
----the shown tabs take). onSelect(id) runs after a change.
-function W.Tabs(parent, tabs, onSelect)
+-- --- Tabs --------------------------------------------------------------------------------------------------------------
+
+W.TAB_HEIGHT = 48
+local TAB_PAD, TAB_TIGHT, TAB_ICON, TAB_ICON_GAP = 16, 8, 20, 8
+
+---The primary tabs of Material 3: 48 high, the chosen one's words and icon in accent-text (the icon filled), the others text-2, a
+---state layer on the whole tab; under the chosen one an indicator in `accent`, 3 high, rounded on top, as wide as its content,
+---that slides to the next tab in 200 ms. A line runs under the row.
+---tabs: { { id, text, icon? }, ... }. When they ask for more room than the bar has, the space around them shrinks first, then
+---the icons go, then the last tabs go behind a tab `opts.more` (its words) that opens a menu; the chosen one always stays.
+---`:Select(id)`, `:Active()`, `:AddTab(id, text, icon)` (a tab another module registers later), `:SetTabShown(id, on)`,
+---`:SetTabText(id, text)`, `:SetBadge(id, count)` (a number of things to do; nil or 0 takes it away), `:SetMoreText(text)`, `:Layout()`.
+---onSelect(id) runs after a change. Accord's, with the fix it needed in the game: the indicator slides only from a place
+---measured in the same layout (found there on 2026-11-27: after a resize it came from outside the window).
+---@param parent table
+---@param tabs table[]
+---@param onSelect? fun(id: any)
+---@param opts? { more?: string }
+---@return table bar
+function W.Tabs(parent, tabs, onSelect, opts)
+	opts = opts or {}
 	local bar = CreateFrame("Frame", nil, parent)
-	bar:SetHeight(44)
-	bar.buttons, bar.order, bar.hidden = {}, {}, {}
-	bar.pad, bar.minW = 32, 64   -- a tab is its text and `pad` units (16 each side), at least `minW` wide; :Fit squeezes them
-	bar.line = bar:CreateTexture(nil, "BORDER")
-	Theme.Fill(bar.line, "border-subtle")
+	bar:SetHeight(W.TAB_HEIGHT)
+	bar.buttons, bar.order, bar.hidden, bar.overflow = {}, {}, {}, {}
+	bar.line = W.Divider(bar, "border", "BORDER")
 	bar.line:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 0, 0)
 	bar.line:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", 0, 0)
-	Theme.Line(bar.line)
-	bar.indicator = bar:CreateTexture(nil, "ARTWORK")
-	Theme.Fill(bar.indicator, "accent")
-	bar.indicator:SetHeight(2)
-	bar.indicator:Hide()
 
-	-- the bar rests under the active tab, held by two anchors (so it follows the tab's width)
-	local function rest(active)
-		bar.indicator:ClearAllPoints()
-		bar.indicator:SetPoint("BOTTOMLEFT", active, "BOTTOMLEFT", 8, 0)
-		bar.indicator:SetPoint("BOTTOMRIGHT", active, "BOTTOMRIGHT", -8, 0)
-		bar.indicator:Show()
+	-- the indicator: a frame over the tabs, a bar with two quarter circles as its top corners
+	local ind = CreateFrame("Frame", nil, bar)
+	ind:SetHeight(3)
+	ind:SetFrameLevel((bar:GetFrameLevel() or 1) + 4)
+	ind.middle = ind:CreateTexture(nil, "ARTWORK")
+	Theme.Fill(ind.middle, "accent")
+	ind.middle:SetPoint("TOPLEFT", ind, "TOPLEFT", 3, 0)
+	ind.middle:SetPoint("BOTTOMRIGHT", ind, "BOTTOMRIGHT", -3, 0)
+	for _, side in ipairs({ "LEFT", "RIGHT" }) do
+		local t = Circle(ind, "ARTWORK")
+		t:SetTexCoord(side == "LEFT" and 0 or 0.5, side == "LEFT" and 0.5 or 1, 0, 0.5)
+		t:SetSize(3, 3)
+		t:SetPoint("TOP" .. side, ind, "TOP" .. side, 0, 0)
+		Theme.Tint(t, "accent")
+	end
+	ind:Hide()
+	bar.indicator = ind
+
+	local function NewTab(text, icon)
+		local b = CreateFrame("Button", nil, bar)
+		b:SetHeight(W.TAB_HEIGHT)
+		b.label = Theme.NewText(b, "Tab", "text-2")
+		b.label:SetText(text or "")
+		if icon then b.icon = W.Icon(b, icon, TAB_ICON, "text-2", "ARTWORK") end
+		b.over = W.StateLayer(b, "text-2", { layer = "BACKGROUND" })
+		W.TrackState(b, function(self) W.SetState(self.over, W.StateOf(self)) end)
+		function b:GetText() return self.label:GetText() end
+		return b
 	end
 
-	-- slideFrom: the x of the tab the bar leaves (a change of tab), nil when only the layout changed
-	local function layout(slideFrom)
-		local x = 0
+	-- the width of a tab (its content and `pad` at each side) and of its content
+	local function Wanted(b, pad)
+		local content = ceil(b.label:GetStringWidth() or 0)
+		if b.icon and not bar.bare then content = content + TAB_ICON + TAB_ICON_GAP end
+		if b.count then content = content + b.badge:GetWidth() + 6 end
+		return max(48, content + 2 * pad), content
+	end
+	local function Put(b, x, pad)
+		local w, content = Wanted(b, pad)
+		b:SetWidth(w)
+		b:ClearAllPoints()
+		b:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", x, 0)
+		b:Show()
+		b.auX, b.auW, b.auContent = x, w, content
+		local left = (w - content) / 2
+		if b.icon then
+			b.icon:SetShown(not bar.bare)
+			b.icon:ClearAllPoints()
+			b.icon:SetPoint("LEFT", b, "LEFT", left, 0)
+			if not bar.bare then left = left + TAB_ICON + TAB_ICON_GAP end
+		end
+		b.label:ClearAllPoints()
+		b.label:SetPoint("LEFT", b, "LEFT", left, 0)
+		if b.badge then
+			b.badge:ClearAllPoints()
+			b.badge:SetPoint("LEFT", b.label, "RIGHT", 6, 0)
+		end
+		return x + w
+	end
+	local function MoreTab()
+		if bar.more then return bar.more end
+		local more = NewTab(opts.more or "...")
+		more:SetScript("OnClick", function(self)
+			local items = {}
+			for i, id in ipairs(bar.overflow) do
+				local b = bar.buttons[id]
+				items[i] = { text = b:GetText() .. (b.count and (" (" .. b.count .. ")") or ""),
+					onClick = function() bar:Select(id) end }
+			end
+			W.Menu.Show(self, items)
+		end)
+		bar.more = more
+		return more
+	end
+
+	local function Layout()
+		local ids = {}
 		for _, id in ipairs(bar.order) do
-			local b = bar.buttons[id]
-			if bar.hidden[id] then
-				b:Hide()
-			else
-				b:Show()
-				b:ClearAllPoints()
-				b:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", x, 0)
-				b.auX = x
-				x = x + b:GetWidth() + 4
+			if bar.hidden[id] then bar.buttons[id]:Hide() else ids[#ids + 1] = id end
+		end
+		local room = bar:GetWidth() or 0
+		local function Total(pad)
+			local sum = 0
+			for _, id in ipairs(ids) do sum = sum + Wanted(bar.buttons[id], pad) end
+			return sum
+		end
+		bar.bare = false
+		local pad = Total(TAB_PAD) > room and TAB_TIGHT or TAB_PAD
+		if Total(pad) > room then
+			bar.bare = true
+			pad = Total(TAB_PAD) > room and TAB_TIGHT or TAB_PAD
+		end
+		local shown = ids
+		bar.overflow = {}
+		if Total(pad) > room then
+			local left = room - Wanted(MoreTab(), pad)
+			local active = bar.active and not bar.hidden[bar.active] and bar.buttons[bar.active]
+			if active then left = left - Wanted(active, pad) end
+			local full = false
+			shown = {}
+			for _, id in ipairs(ids) do
+				local need = Wanted(bar.buttons[id], pad)
+				if id == bar.active then
+					shown[#shown + 1] = id
+				elseif not full and need <= left then
+					shown[#shown + 1] = id
+					left = left - need
+				else
+					full = true
+					bar.overflow[#bar.overflow + 1] = id
+					bar.buttons[id]:Hide()
+				end
 			end
 		end
-		bar.used = math.max(x - 4, 0)
-		local active = bar.active and bar.buttons[bar.active]
-		if active and not bar.hidden[bar.active] then
-			if slideFrom and slideFrom ~= active.auX and bar.indicator:IsShown() then
-				-- from the old tab's place to the new one: the animation moves it, the end re-anchors it
-				bar.indicator:ClearAllPoints()
-				bar.indicator:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", slideFrom + 8, 0)
-				bar.indicator:SetWidth(math.max(active:GetWidth() - 16, 8))
-				Motion.Slide(bar.indicator, active.auX - slideFrom, 0, Motion.BASE, function() rest(active) end)
-			else
-				rest(active)
-			end
+		local x = 0
+		for _, id in ipairs(shown) do x = Put(bar.buttons[id], x, pad) end
+		if #bar.overflow > 0 then x = Put(bar.more, x, pad) elseif bar.more then bar.more:Hide() end
+		bar.used = x
+	end
+
+	-- the indicator under the chosen tab: from its old place it slides, when that place belongs to the same layout
+	local function Place(slide)
+		local b = bar.active and bar.buttons[bar.active]
+		if not b or bar.hidden[bar.active] or not b.auX then
+			ind:Hide()
+			bar.ix = nil
+			return
+		end
+		local w = max(24, b.auContent)
+		local x, barW = b.auX + (b.auW - w) / 2, bar:GetWidth() or 0
+		local from = slide and ind:IsShown() and bar.ixW == barW and bar.ix or nil
+		local function Rest()
+			ind:ClearAllPoints()
+			ind:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", x, 0)
+			ind:SetWidth(w)
+			ind:Show()
+		end
+		bar.ix, bar.ixW = x, barW
+		if from and from ~= x then
+			Motion.Slide(ind, x - from, 0, Motion.BASE, Rest)
 		else
-			bar.indicator:Hide()
+			Motion.Stop(ind)
+			Rest()
 		end
 	end
 
-	local function paint()
-		for id, b in pairs(bar.buttons) do Theme.Text(b.label, id == bar.active and "text-1" or "text-3") end
+	local function Paint()
+		for id, b in pairs(bar.buttons) do
+			local on = id == bar.active
+			local ink = on and "accent-text" or "text-2"
+			Theme.Text(b.label, ink)
+			W.SetStateColor(b.over, ink)
+			if b.icon then
+				b.icon:SetIcon(b.icon.iconName, on)
+				Theme.Tint(b.icon, ink)
+			end
+		end
 	end
 
 	function bar:Select(id)
 		if not self.buttons[id] or self.hidden[id] then return false end
 		local changed = self.active ~= id
-		local old = changed and self.active and self.buttons[self.active]
 		self.active = id
-		paint()
-		layout(old and not self.hidden[old.id] and old.auX or nil)
+		Paint()
+		Layout()
+		Place(changed)
 		if changed and onSelect then onSelect(id) end
 		return true
 	end
 	function bar:Active() return self.active end
+	function bar:Layout()
+		Layout()
+		Place(false)
+	end
+	---The width the tabs take.
+	function bar:Width() return self.used or 0 end
 	function bar:SetTabShown(id, shown)
+		if not self.buttons[id] or (self.hidden[id] == nil) == (shown and true or false) then return end
 		self.hidden[id] = not shown or nil
 		if not shown and self.active == id then
 			for _, other in ipairs(self.order) do
 				if not self.hidden[other] then self:Select(other) break end
 			end
 		end
-		layout()
+		self:Layout()
 	end
 	function bar:SetTabText(id, text)
 		local b = self.buttons[id]
+		if not b or b.label:GetText() == text then return end
+		b.label:SetText(text or "")
+		self:Layout()
+	end
+	function bar:SetMoreText(text)
+		opts.more = text
+		if self.more then
+			self.more.label:SetText(text)
+			self:Layout()
+		end
+	end
+	function bar:SetBadge(id, count)
+		local b = self.buttons[id]
 		if not b then return end
-		b.label:SetText(text or "")
-		b:SetWidth(math.max(self.minW, math.ceil(b.label:GetStringWidth() or 0) + self.pad))
-		layout()
-	end
-	function bar:Layout() layout() end
-
-	---Makes the shown tabs fit in `maxWidth` units when their texts take more: the room around each text goes from 32 down
-	---to 16 units (and the least width from 64 to 48), no further; back to the roomy look when they fit. Call it after the
-	---texts are set.
-	function bar:Fit(maxWidth)
-		local n, text = 0, 0
-		for _, id in ipairs(self.order) do
-			if not self.hidden[id] then
-				n = n + 1
-				text = text + math.ceil(self.buttons[id].label:GetStringWidth() or 0)
-			end
+		count = (tonumber(count) or 0) > 0 and (count > 99 and "99+" or tostring(count)) or nil
+		if b.count == count then return end
+		b.count = count
+		if count then
+			b.badge = b.badge or W.Badge(b, count, "count")
+			b.badge:SetBadge(count, "count")
 		end
-		if n == 0 then return end
-		local room = math.floor((maxWidth - 4 * (n - 1) - text) / n)
-		self.pad = math.max(16, math.min(32, room))
-		self.minW = self.pad < 32 and 48 or 64
-		for _, id in ipairs(self.order) do
-			local b = self.buttons[id]
-			b:SetWidth(math.max(self.minW, math.ceil(b.label:GetStringWidth() or 0) + self.pad))
-		end
-		layout()
+		if b.badge then b.badge:SetShown(count ~= nil) end
+		self:Layout()
 	end
-	---The width the shown tabs take (a window checks that they fit).
-	function bar:Width() return self.used or 0 end
-
-	---A tab made after the bar (a window whose tabs are registered by other modules); nothing happens if it exists.
-	function bar:AddTab(id, text)
+	function bar:AddTab(id, text, icon)
 		if self.buttons[id] then return false end
-		local b = CreateFrame("Button", nil, bar)
+		local b = NewTab(text, icon)
 		b.id = id
-		b.label = Theme.NewText(b, "Tab", "text-3")
-		b.label:SetPoint("CENTER", b, "CENTER", 0, 1)
-		b.label:SetText(text or "")
-		b:SetSize(math.max(self.minW, math.ceil(b.label:GetStringWidth() or 0) + self.pad), 44)
 		b:SetScript("OnClick", function() bar:Select(id) end)
-		b:HookScript("OnEnter", function(self) if bar.active ~= self.id then Theme.Text(self.label, "text-2") end end)
-		b:HookScript("OnLeave", function(self) if bar.active ~= self.id then Theme.Text(self.label, "text-3") end end)
 		self.buttons[id] = b
 		self.order[#self.order + 1] = id
-		layout()
+		self:Layout()
 		return true
 	end
-
-	for _, t in ipairs(tabs) do bar:AddTab(t.id, t.text) end
-	layout()
+	bar:SetScript("OnSizeChanged", function(self) self:Layout() end)
+	for _, t in ipairs(tabs) do bar:AddTab(t.id, t.text, t.icon) end
 	return bar
 end
 
--- --- Segmented (pill selector) -----------------------------------------------------------------------------------------
+-- --- Segmented button ----------------------------------------------------------------------------------------------------
 
----items: { { id, text } }. A surface-2 pill with an edge in `outline`; the selected segment is raised inside a ring in
----control-active (a shape of its own, not a colour only). A disabled segment has its text at 55 % of text-1.
----:Select(id), :Active(), :Clear(), :SetEnabled(bool), :SetItemEnabled(id, bool), :SetItemText(id, text), :SetItemShown(id, bool), :Layout().
+---A choice of one among 2 to 5 short words (never navigation): segments side by side in one outline with the full shape, 32 high;
+---the chosen one filled in control-active with a check before its word, both in surface-1. Every segment keeps the room of the
+---check, so nothing moves. The two ends are half circles and the half rings of circle_ring_32, never a 9-slice, whose corners the
+---client draws squarer (Accord, its issue #440).
+---items: { { id, text } }. `:Select(id)`, `:Active()`, `:Clear()`, `:SetEnabled(on)`, `:SetItemEnabled(id, on)`, `:SetItemText(id, text)`.
 ---onSelect(id) after a change.
+---@param parent table
+---@param items { id: any, text: string }[]
+---@param onSelect? fun(id: any)
+---@return table seg
 function W.Segmented(parent, items, onSelect)
+	local HEIGHT, HALF, CHECK, GAP, PAD = 32, 16, 16, 6, 12
 	local seg = CreateFrame("Frame", nil, parent)
-	seg:SetHeight(32)
-	seg.fill = Theme.Slice(seg, "rr_fill_12", "surface-2", "BACKGROUND")
-	seg.fill:SetAllPoints(seg)
-	seg.ring = Theme.Slice(seg, "rr_ring_12", "outline", "BORDER")
-	seg.ring:SetAllPoints(seg)
-	seg.thumb = Theme.Slice(seg, "rr_fill_12", "raised", "ARTWORK")
-	seg.thumbRing = Theme.Slice(seg, "rr_ring_12", "control-active", "ARTWORK", 1)
-	seg.thumb:Hide()
-	seg.thumbRing:Hide()
+	seg:SetHeight(HEIGHT)
 	seg.buttons, seg.order = {}, {}
+	local function Half(owner, key, side, layer)
+		local t = owner:CreateTexture(nil, layer)
+		t:SetTexture(Assets.textures[key].path)
+		t:SetTexCoord(side == "LEFT" and 0 or 0.5, side == "LEFT" and 0.5 or 1, 0, 1)
+		t:SetSize(HALF, HEIGHT)
+		t:SetPoint(side, owner, side, 0, 0)
+		return t
+	end
+	-- the outline lies over the segments, so their fills never cover it: a half ring at each end, a line above and below
+	local edge = CreateFrame("Frame", nil, seg)
+	edge:SetAllPoints(seg)
+	edge:SetFrameLevel((seg:GetFrameLevel() or 1) + 5)
+	seg.ring = { Half(edge, "circle_ring_32", "LEFT", "BORDER"), Half(edge, "circle_ring_32", "RIGHT", "BORDER") }
+	for _, side in ipairs({ "TOP", "BOTTOM" }) do
+		local line = Theme.Crisp(Theme.Flat(edge, nil, "BORDER"))
+		line:SetPoint(side .. "LEFT", edge, side .. "LEFT", HALF, 0)
+		line:SetPoint(side .. "RIGHT", edge, side .. "RIGHT", -HALF, 0)
+		line:SetHeight(1)   -- as wide as the half rings
+		seg.ring[#seg.ring + 1] = line
+	end
 
-	-- the texts of the segments and the ring of the chosen one, from the choice and from what is enabled
-	local function paint()
+	local function Paint()
 		for id, b in pairs(seg.buttons) do
-			local off = not b:IsEnabled()
-			Theme.Text(b.label, (off or id == seg.active) and "text-1" or "text-3")
+			local on, off = id == seg.active, not b:IsEnabled()
+			local ink = (on and not off) and "surface-1" or "text-1"
+			for _, part in ipairs(b.fills) do
+				Theme.Tint(part, off and "text-1" or "control-active", off and Theme.STATE.disabledContainer or nil)
+				part:SetShown(on)
+			end
+			for _, part in ipairs(b.overs) do
+				W.SetStateColor(part, ink)
+				W.SetState(part, W.StateOf(b))
+			end
+			Theme.Text(b.label, ink)
 			b.label:SetAlpha(off and W.DISABLED_ALPHA or 1)
+			b.label:ClearAllPoints()
+			b.label:SetPoint("CENTER", b, "CENTER", on and (CHECK + GAP) / 2 or 0, 0)
+			Theme.Tint(b.check, ink, off and W.DISABLED_ALPHA or nil)
+			b.check:SetShown(on)
 		end
 		local off = seg.enabled == false
-		Theme.Tint(seg.ring, off and "text-1" or "outline", off and Theme.STATE.disabledContainer or nil)
-		Theme.Tint(seg.thumbRing, off and "text-1" or "control-active", off and Theme.STATE.disabledContainer or nil)
+		for _, part in ipairs(seg.ring) do Theme.Tint(part, off and "text-1" or "outline", off and Theme.STATE.disabledContainer or nil) end
 	end
 
 	function seg:Select(id)
-		local b = self.buttons[id]
-		if not b then return false end
+		if not self.buttons[id] then return false end
 		local changed = self.active ~= id
 		self.active = id
-		for _, t in ipairs({ self.thumb, self.thumbRing }) do
-			t:ClearAllPoints()
-			t:SetPoint("TOPLEFT", b, "TOPLEFT", 0, 0)
-			t:SetPoint("BOTTOMRIGHT", b, "BOTTOMRIGHT", 0, 0)
-			t:Show()
-		end
-		paint()
+		Paint()
 		if changed and onSelect then onSelect(id) end
 		return true
 	end
 	function seg:Active() return self.active end
 	function seg:Clear()
 		self.active = nil
-		self.thumb:Hide()
-		self.thumbRing:Hide()
-		paint()
+		Paint()
 	end
-	function seg:SetEnabled(enabled)
-		self.enabled = enabled ~= false
-		for _, ob in pairs(self.buttons) do ob:SetEnabled(self.enabled) end
-		paint()
+	function seg:SetEnabled(on)
+		self.enabled = on ~= false
+		for _, b in pairs(self.buttons) do b:SetEnabled(self.enabled) end
+		Paint()
 	end
 	---One segment that cannot be chosen now (the others can).
-	function seg:SetItemEnabled(id, enabled)
+	function seg:SetItemEnabled(id, on)
 		local b = self.buttons[id]
-		if not b then return end
-		b:SetEnabled(enabled and true or false)
-		paint()
+		if not b or b:IsEnabled() == (on and true or false) then return end
+		b:SetEnabled(on and true or false)
+		Paint()
 	end
-
-	seg.hidden = {}
-	-- the segments are laid out from the left, each as wide as its text; a hidden one takes no room
 	function seg:Layout()
-		local x = 4
+		local x = 0
 		for _, id in ipairs(self.order) do
 			local b = self.buttons[id]
-			if self.hidden[id] then
-				b:Hide()
-			else
-				b:Show()
-				b:SetWidth(math.max(48, math.ceil(b.label:GetStringWidth() or 0) + 24))
-				b:ClearAllPoints()
-				b:SetPoint("LEFT", self, "LEFT", x, 0)
-				x = x + b:GetWidth() + 2
-			end
+			b:SetWidth(max(48, ceil(b.label:GetStringWidth() or 0) + 2 * PAD + CHECK + GAP))
+			b:ClearAllPoints()
+			b:SetPoint("LEFT", self, "LEFT", x, 0)
+			x = x + b:GetWidth()
 		end
-		self:SetWidth(x + 2)
+		self:SetWidth(x)
 	end
-	---Changes the text of one segment (a language change) and lays the control out again.
 	function seg:SetItemText(id, text)
 		local b = self.buttons[id]
-		if not b then return end
+		if not b or b.label:GetText() == text then return end
 		b.label:SetText(text or "")
 		self:Layout()
 	end
-	---Shows or hides a segment (a step the guide skips); the chosen one is never hidden.
-	function seg:SetItemShown(id, shown)
-		if not self.buttons[id] then return end
-		self.hidden[id] = (not shown and self.active ~= id) or nil
-		self:Layout()
-	end
 
-	for _, item in ipairs(items) do
+	for i, item in ipairs(items) do
+		local first, last = i == 1, i == #items
 		local b = CreateFrame("Button", nil, seg)
-		b.label = Theme.NewText(b, "BodyMedium", "text-3")
-		b.label:SetPoint("CENTER", b, "CENTER", 0, 0)
+		b:SetHeight(HEIGHT)
+		-- a fill and a state layer in the same pieces: a flat middle, closed by a half circle at an end of the row
+		local function Shape(layer)
+			local flat = Theme.Flat(b, nil, layer)
+			flat:SetPoint("TOPLEFT", b, "TOPLEFT", first and HALF or 0, 0)
+			flat:SetPoint("BOTTOMRIGHT", b, "BOTTOMRIGHT", last and -HALF or 0, 0)
+			local parts = { flat }
+			if first then parts[#parts + 1] = Half(b, "circle", "LEFT", layer) end
+			if last then parts[#parts + 1] = Half(b, "circle", "RIGHT", layer) end
+			return parts
+		end
+		b.fills, b.overs = Shape("BACKGROUND"), Shape("ARTWORK")
+		for _, part in ipairs(b.overs) do
+			part:SetAlpha(0)
+			Theme.Ink(part, "text-1")
+			part.auToken, part.auFade = "text-1", true
+		end
+		if not first then
+			b.divider = b:CreateTexture(nil, "OVERLAY")
+			Theme.Fill(b.divider, "outline")
+			b.divider:SetPoint("TOPLEFT", b, "TOPLEFT", 0, 0)
+			b.divider:SetPoint("BOTTOMLEFT", b, "BOTTOMLEFT", 0, 0)
+			b.divider:SetWidth(Theme.Px(1))
+		end
+		b.label = Theme.NewText(b, "Button", "text-1")
 		b.label:SetText(item.text or "")
-		b:SetSize(48, 24)
+		b.check = W.Icon(b, "check", CHECK, "surface-1")
+		b.check:SetPoint("RIGHT", b.label, "LEFT", -GAP, 0)
+		function b:GetText() return self.label:GetText() end
+		W.TrackState(b, Paint)
 		b:SetScript("OnClick", function() seg:Select(item.id) end)
 		seg.buttons[item.id] = b
-		seg.order[#seg.order + 1] = item.id
+		seg.order[i] = item.id
 	end
 	seg:Layout()
+	Paint()
 	return seg
+end
+
+-- --- Switch ---------------------------------------------------------------------------------------------------------------
+
+-- the track is the `pill` drawn whole, never 9-sliced, so that its ends stay round at every scale (Accord)
+local SWITCH = { w = 40, h = 20, edge = 2, off = { size = 12, at = 10 }, on = { size = 14, at = 30 } }
+
+---The one way this addon shows something that is on or off (#493): a track of 40 by 20 in a click area 32 high, the handle on the right
+---and the track in control-active when it is on, and the word next to it when `words` is given. opts: on, onChange(on) after a
+---click, words(on) -> text ("on", "off, read the warning"), ask(wanted) (a setting that asks first, a consent: the click calls it and
+---changes nothing; the caller shows the real state with :SetOn), tip.
+---`:IsOn()`, `:SetOn(on, silent)`, `:SetEnabled(on)`, `:Say()` writes the word again (a change of language), `.word`.
+---@param parent table
+---@param opts? table
+---@return table switch
+function W.Switch(parent, opts)
+	opts = opts or {}
+	local b = CreateFrame("CheckButton", nil, parent)
+	b:SetSize(SWITCH.w, W.HEIGHT.small)
+	local function Pill(layer)
+		local t = b:CreateTexture(nil, layer)
+		t:SetTexture(Assets.textures.pill.path)
+		t:SetSize(SWITCH.w, SWITCH.h)
+		t:SetPoint("CENTER", b, "CENTER", 0, 0)
+		return Theme.Crisp(t)
+	end
+	b.ring = Pill("BACKGROUND")   -- the edge of a switch that is off: what the smaller track leaves around itself
+	b.track = Pill("BORDER")
+	b.thumb = Circle(b, "ARTWORK", 1)
+	b.over = W.StateLayer(b, "text-1", { shape = "circle" })
+	b.over:ClearAllPoints()
+	b.over:SetSize(28, 28)
+	b.over:SetPoint("CENTER", b.thumb, "CENTER", 0, 0)
+	b.on = opts.on and true or false
+	local function Rest()
+		local look = b.on and SWITCH.on or SWITCH.off
+		b.thumb:SetSize(look.size, look.size)
+		b.thumb:ClearAllPoints()
+		b.thumb:SetPoint("CENTER", b, "LEFT", look.at, 0)
+	end
+	local function Paint()
+		local off = not b:IsEnabled()
+		local edged = not b.on and not off
+		b.track:SetSize(SWITCH.w - (edged and 2 * SWITCH.edge or 0), SWITCH.h - (edged and 2 * SWITCH.edge or 0))
+		Theme.Tint(b.track, off and "text-1" or (b.on and "control-active" or "raised"), off and Theme.STATE.disabledContainer or nil)
+		b.ring:SetShown(edged)
+		Theme.Tint(b.ring, "outline")
+		Theme.Tint(b.thumb, off and "text-1" or (b.on and "surface-1" or "text-2"), off and W.DISABLED_ALPHA or nil)
+		W.SetStateColor(b.over, b.on and "control-active" or "text-1")
+		W.SetState(b.over, W.StateOf(b))
+	end
+	if opts.words then
+		b.word = W.Text(b, "Body", "text-2")
+		b.word:SetPoint("LEFT", b, "RIGHT", 10, 0)
+	end
+	function b:Say() if self.word then self.word:SetText(opts.words(self.on) or "") end end
+	function b:IsOn() return self.on end
+	function b:SetOn(on, silent)
+		on = on and true or false
+		if on ~= self.on then
+			local from = (self.on and SWITCH.on or SWITCH.off).at
+			self.on = on
+			Paint()
+			Motion.Slide(self.thumb, (on and SWITCH.on or SWITCH.off).at - from, 0, Motion.BASE, Rest)
+			if not silent and opts.onChange then opts.onChange(on) end
+		end
+		self:Say()
+	end
+	local enable = b.SetEnabled
+	function b:SetEnabled(on)
+		enable(self, on and true or false)
+		if not on then self.hot, self.pressed = false, false end
+		Paint()
+	end
+	W.TrackState(b, Paint)
+	b:SetScript("OnClick", function(self)
+		if not self:IsEnabled() then return end
+		if opts.ask then opts.ask(not self.on) else self:SetOn(not self.on) end
+	end)
+	if opts.tip then W.Tooltip(b, opts.tip) end
+	Paint()
+	Rest()
+	b:Say()
+	return b
+end
+
+-- --- Slider ---------------------------------------------------------------------------------------------------------------
+
+-- The track is a thin line in `outline` (#183: 3:1 against the window in every theme, Tests/TestKeyboard.lua); the part up to
+-- the handle is a bar three times as thick in control-active: no pair of colours is 3:1 from each other and from the window
+-- in the light theme, so the thickness tells the filled part from the track (#501; Accord's track does not reach 3:1). The
+-- handle is a text-1 circle; a scale with negative values has a mark on zero.
+W.SLIDER_TRACK, W.SLIDER_FILL = "outline", "control-active"
+W.SLIDER_TRACK_H, W.SLIDER_FILL_H = 2, 6
+W.SLIDER_STEP_BUTTON, W.SLIDER_GAP = 32, 4   -- the "-" and "+" of a slider
+
+---A slider. `onChange(value, final)` runs at every move (final = false) and when the mouse is released (final = true): who saves the
+---data does it then. The wheel moves it by one step (#183); with `opts.buttons` it carries its own "-" and "+" at the ends of
+---`width`, and the track is the space between them. The frame follows the cursor (OnUpdate) only while the button is down.
+---`:Set(v, final)`, `:SetQuiet(v)` (a redraw), `:SetUnset(on)` (no value chosen), `:Step(n)` (saved at once).
+---@param parent table
+---@param width number the whole width, buttons included
+---@param least number
+---@param most number
+---@param onChange? fun(value: number, final: boolean)
+---@param opts? { step?: number, buttons?: boolean }
+---@return table slider
+function W.Slider(parent, width, least, most, onChange, opts)
+	opts = opts or {}
+	local s = CreateFrame("Frame", nil, parent)
+	s:SetSize(width, W.HEIGHT.small)
+	s:EnableMouse(true)
+	local inset = opts.buttons and (W.SLIDER_STEP_BUTTON + W.SLIDER_GAP + 8) or 10
+	s.min, s.max, s.value, s.width, s.inset = least, most, least, width - 2 * inset, inset
+	s.step = opts.step or max(1, floor((most - least) / 20 + 0.5))
+	s.bar = s:CreateTexture(nil, "BACKGROUND")
+	s.bar:SetPoint("LEFT", s, "LEFT", inset, 0)
+	s.bar:SetSize(s.width, W.SLIDER_TRACK_H)
+	Theme.Fill(s.bar, W.SLIDER_TRACK)
+	local origin = (least < 0 and most > 0) and (-least) / (most - least) or 0
+	s.fillBar = s:CreateTexture(nil, "BORDER")
+	s.fillBar:SetHeight(W.SLIDER_FILL_H)
+	Theme.Fill(s.fillBar, W.SLIDER_FILL)
+	if least < 0 and most > 0 then
+		s.zero = s:CreateTexture(nil, "ARTWORK")
+		s.zero:SetPoint("CENTER", s, "LEFT", inset + s.width * origin, 0)
+		s.zero:SetSize(2, 12)
+		Theme.Fill(s.zero, "text-1")
+	end
+	s.thumb = Circle(s, "OVERLAY")
+	s.thumb:SetSize(16, 16)
+	Theme.Tint(s.thumb, "text-1")
+	s.over = W.StateLayer(s, "text-1", { shape = "circle" })
+	s.over:ClearAllPoints()
+	s.over:SetSize(28, 28)
+	s.over:SetPoint("CENTER", s.thumb, "CENTER", 0, 0)
+	W.TrackState(s, function(self) W.SetState(self.over, W.StateOf(self)) end)
+
+	local function Place()
+		local f = (s.value - s.min) / (s.max - s.min)
+		s.thumb:ClearAllPoints()
+		s.thumb:SetPoint("CENTER", s, "LEFT", s.inset + s.width * f, 0)
+		local a, b = min(origin, f), max(origin, f)
+		s.fillBar:ClearAllPoints()
+		s.fillBar:SetPoint("LEFT", s, "LEFT", s.inset + s.width * a, 0)
+		s.fillBar:SetWidth(max(s.width * (b - a), 1))
+		s.fillBar:SetShown(b - a > 0 and not s.unset)
+		Theme.Tint(s.thumb, s.unset and "text-3" or "text-1")
+	end
+	---A value nobody has chosen yet: the handle rests in text-3 and nothing is filled.
+	function s:SetUnset(on)
+		self.unset = on == true
+		Place()
+	end
+	---@param v number
+	---@param final? boolean
+	function s:Set(v, final)
+		v = max(self.min, min(self.max, floor((tonumber(v) or self.min) + 0.5)))
+		self.value = v
+		Place()
+		if onChange then onChange(v, final == true) end
+	end
+	---Sets the value without onChange (a redraw of the window).
+	---@param v number
+	function s:SetQuiet(v)
+		self.value = max(self.min, min(self.max, tonumber(v) or self.min))
+		Place()
+	end
+	---Moves by `n` steps (the "-" and "+", the wheel) and saves at once.
+	---@param n number
+	function s:Step(n) self:Set(self.value + n * self.step, true) end
+	local function FromCursor()
+		local x = NS.Compat.SafeCall("GetCursorPosition")
+		local scale, left = s:GetEffectiveScale(), s:GetLeft()
+		if type(x) ~= "number" or type(scale) ~= "number" or type(left) ~= "number" or scale == 0 then return nil end
+		local f = max(0, min(1, (x / scale - left - s.inset) / s.width))
+		return s.min + f * (s.max - s.min)
+	end
+	-- #183: follows the cursor only while dragging; idle, the slider costs nothing per frame
+	local function Follow()
+		local v = FromCursor()
+		if v then s:Set(v, false) end
+	end
+	local function StopFollowing()
+		s.dragging = false
+		s:SetScript("OnUpdate", nil)
+	end
+	s:HookScript("OnMouseDown", function()
+		s.dragging = true
+		s:SetScript("OnUpdate", Follow)
+		Follow()
+	end)
+	s:HookScript("OnMouseUp", function()
+		if not s.dragging then return end
+		StopFollowing()
+		s:Set(FromCursor() or s.value, true)
+	end)
+	-- a window closed while the button is down ends the drag where it is
+	s:HookScript("OnHide", function()
+		if s.dragging then
+			StopFollowing()
+			s:Set(s.value, true)
+		end
+	end)
+	s:EnableMouseWheel(true)
+	s:SetScript("OnMouseWheel", function(_, delta) s:Step(delta > 0 and 1 or -1) end)
+	if opts.buttons then
+		s.minus = W.IconButton(s, { icon = "remove", onClick = function() s:Step(-1) end })
+		s.minus:SetPoint("LEFT", s, "LEFT", 0, 0)
+		s.plus = W.IconButton(s, { icon = "add", onClick = function() s:Step(1) end })
+		s.plus:SetPoint("RIGHT", s, "RIGHT", 0, 0)
+	end
+	Place()
+	return s
+end
+
+-- --- Skeleton ---------------------------------------------------------------------------------------------------------------
+
+---A placeholder while something is made ready: a rounded surface-3 rectangle whose alpha pulses while it is shown (still with
+---animations off). No page of this addon waits for anything today.
+---@param parent table
+---@param width number
+---@param height? number
+---@return table frame
+function W.Skeleton(parent, width, height)
+	local f = CreateFrame("Frame", nil, parent)
+	f:SetSize(width, height or 14)
+	f.fill = Theme.Slice(f, "rr_fill_4", "surface-3", "BACKGROUND")
+	f.fill:SetAllPoints(f)
+	f.pulse = Motion.Pulse(f, 0.35, 1, 0.9)
+	f:SetScript("OnShow", function() f.pulse.Start() end)
+	f:SetScript("OnHide", function() f.pulse.Stop() end)
+	return f
+end
+
+-- --- Snackbar ----------------------------------------------------------------------------------------------------------------
+
+W.SNACK_SHORT, W.SNACK_LONG, W.SNACK_CHARS = 4, 6, 60   -- seconds for a short line and from 60 characters (#507)
+
+---The result of an action, at the bottom right of `host`, over its row of buttons: 380 wide, radius 4, inverse-surface, no coloured mark (its words say what
+---happened). It stays 4 seconds, 6 for a long line, waits while the mouse is on it (#507: the time starts again when the mouse
+---leaves) and has a close button. `:Say(text, seconds)`, `:Dismiss()`, `:Message()`.
+---@param host table
+---@return table snackbar
+function W.Snackbar(host)
+	local sb = CreateFrame("Frame", nil, host)
+	sb:Hide()
+	sb:SetSize(380, 48)
+	sb:SetFrameStrata("DIALOG")
+	sb:SetPoint("BOTTOMRIGHT", host, "BOTTOMRIGHT", -16, 60)
+	sb:EnableMouse(true)
+	sb.parts = Theme.Panel(sb, { radius = "extra-small", fill = "inverse-surface", border = false, shadow = true })
+	sb.text = W.Text(sb, "Body", "inverse-on-surface")
+	sb.text:SetPoint("LEFT", sb, "LEFT", 16, 0)
+	sb.text:SetWidth(380 - 16 - 48)
+	sb.close = W.IconButton(sb, { icon = "close", ink = "inverse-on-surface", iconSize = 18, onClick = function() sb:Dismiss() end })
+	sb.close:SetPoint("RIGHT", sb, "RIGHT", -8, 0)
+	W.Tooltip(sb.close, function() return NS:L("win_close_tip") end)
+	local ticket, seconds = 0, W.SNACK_SHORT
+	local function Hold() ticket = ticket + 1 end   -- a timer that runs finds another ticket and does nothing
+	local function Wait()
+		Hold()
+		local mine = ticket
+		-- without a timer in the client it stays until it is closed
+		NS.Compat.After(seconds, function()
+			if ticket == mine and sb:IsShown() then Motion.FadeOut(sb, Motion.BASE) end
+		end)
+	end
+	for _, f in ipairs({ sb, sb.close }) do
+		f:HookScript("OnEnter", Hold)
+		f:HookScript("OnLeave", function()
+			if sb:IsShown() and not NS.Compat:IsMouseOver(sb) then Wait() end
+		end)
+	end
+	function sb:Say(text, time)
+		self.message = text or ""
+		self.text:SetText(self.message)
+		local _, chars = self.message:gsub("[^\128-\191]", "")
+		seconds = time or (chars >= W.SNACK_CHARS and W.SNACK_LONG or W.SNACK_SHORT)
+		self:SetHeight(max(48, ceil(self.text:GetStringHeight() or 14) + 28))
+		-- over its window, also one that is higher than the others (the export)
+		local strata = host.GetFrameStrata and host:GetFrameStrata()
+		self:SetFrameStrata((strata == "FULLSCREEN" or strata == "FULLSCREEN_DIALOG") and strata or "DIALOG")
+		self:SetFrameLevel((host.GetFrameLevel and host:GetFrameLevel() or 1) + 20)
+		Motion.FadeIn(self, Motion.BASE)
+		if NS.Compat:IsMouseOver(self) then Hold() else Wait() end
+	end
+	function sb:Dismiss()
+		Hold()
+		self:Hide()
+		self:SetAlpha(1)
+	end
+	function sb:Message() return self.message or "" end
+	return sb
 end
 
 -- --- Dialog --------------------------------------------------------------------------------------------------------------
 
----A modal base: a dark veil (no blur: the engine has none) over `parent` with a centred card on the DIALOG strata; it
----enters with Motion.Rise (alpha and a 16-unit rise, 320 ms). Esc cancels it (its own key handler, so the window under it stays; its name is also in UISpecialFrames).
----:Ask{ title, text, confirm, cancel, danger, onConfirm, onCancel } fills it with a question and two buttons (the
----labels are locale texts given by the caller) and opens it; :Open(), :Close(), .card.
+W.DIALOG = { pad = 24, gap = 8, guard = 0.4 }
+
+---A question over `parent` (a window): a dark veil with a card in the middle, surface-3, radius 28, that rises while it fades in.
+---`:Ask{ title, text, confirm, cancel, danger, onConfirm, onCancel }` (texts already translated) fills it and opens it.
+---The keyboard (#502): Tab moves between the two buttons, a ring shows which one has it, Enter presses it, Esc
+---cancels. The keyboard starts on Confirm, and on Cancel when the answer loses data (`danger`): an Enter meant for the chat never
+---deletes anything. Enter counts after 0.4 s, so the press that opened the question does not answer it. A fight cancels the
+---question as Cancel does (#379; W.CatchKeys says what the keys do during one). `:Open()`, `:Close()`, `.card`.
 ---@param parent? table
----@param name? string the global name (Esc)
----@param opts? { width?: number, height?: number }
+---@param name? string the global name (the client's Esc, in a fight)
+---@param opts? { width?: number }
 ---@return table dialog
 function W.Dialog(parent, name, opts)
 	opts = opts or {}
-	local host = parent or UIParent
+	local D = W.DIALOG
+	local host, width = parent or UIParent, max(280, opts.width or 420)
 	local d = CreateFrame("Frame", name, host)
 	d:Hide()
 	d:SetAllPoints(host)
 	d:SetFrameStrata("DIALOG")
-	d:EnableMouse(true)   -- the veil swallows clicks
-	d.veil = d:CreateTexture(nil, "BACKGROUND")
-	Theme.Fill(d.veil, "scrim")
+	d:EnableMouse(true)   -- the veil swallows the clicks, and the wheel: the list under it does not scroll
+	d:EnableMouseWheel(true)
+	d:SetScript("OnMouseWheel", function() end)
+	-- the veil has the shape of the window, its title bar included; a frame of its own fades it in (the opacity of the scrim and a
+	-- SetAlpha on the same texture would be one value in the client)
+	d.veil = CreateFrame("Frame", nil, d)
 	d.veil:SetAllPoints(d)
+	d.veil.fill = Theme.Slice(d.veil, "rr_fill_12", "scrim", "BACKGROUND")
+	d.veil.fill:SetAllPoints(host.chrome and host.chrome.fill or d)
 	d.card = CreateFrame("Frame", nil, d)
-	d.card:SetSize(opts.width or 420, opts.height or 200)
+	d.card:SetFrameLevel((d:GetFrameLevel() or 1) + 2)
+	d.card:SetSize(width, 200)
 	d.card:SetPoint("CENTER", d, "CENTER", 0, 0)
-	d.card.parts = Theme.Panel(d.card, { radius = 18, fill = "surface-1", border = "border", shadow = true, highlight = true })
-	d.content = d.card
-	d.title = Theme.NewText(d.card, "H1", "text-1")
-	d.title:SetPoint("TOPLEFT", d.card, "TOPLEFT", 20, -18)
-	d.title:SetPoint("TOPRIGHT", d.card, "TOPRIGHT", -20, -18)
-	d.title:SetJustifyH("LEFT")
-	d.text = Theme.NewText(d.card, "Body", "text-2")
-	d.text:SetPoint("TOPLEFT", d.title, "BOTTOMLEFT", 0, -10)
-	d.text:SetWidth((opts.width or 420) - 40)
-	d.text:SetJustifyH("LEFT")
+	d.card:EnableMouse(true)
+	d.card.parts = Theme.Panel(d.card, { radius = "extra-large", fill = "surface-3", border = false, shadow = true })
+	d.title = W.Text(d.card, "title-large", "text-1")
+	d.title:SetPoint("TOPLEFT", d.card, "TOPLEFT", D.pad, -D.pad)
+	d.title:SetWidth(width - 2 * D.pad)
+	d.text = W.Text(d.card, "BodyLarge", "text-2")
+	d.text:SetPoint("TOPLEFT", d.title, "BOTTOMLEFT", 0, -16)
+	d.text:SetWidth(width - 2 * D.pad)
 	d.text:SetJustifyV("TOP")
-	d.confirm = W.FlatButton(d.card, "", 140, 28, function() d:Answer(true) end, "primary")
-	d.confirm:SetPoint("BOTTOMRIGHT", d.card, "BOTTOMRIGHT", -20, 18)
-	d.cancel = W.FlatButton(d.card, "", 120, 28, function() d:Answer(false) end, "secondary")
-	d.cancel:SetPoint("RIGHT", d.confirm, "LEFT", -10, 0)
+	d.confirm = W.Button(d.card, { kind = "filled", height = W.HEIGHT.button, onClick = function() d:Answer(true) end })
+	d.confirm:SetPoint("BOTTOMRIGHT", d.card, "BOTTOMRIGHT", -D.pad, D.pad)
+	d.cancel = W.Button(d.card, { kind = "outlined", height = W.HEIGHT.button, onClick = function() d:Answer(false) end })
+	d.cancel:SetPoint("RIGHT", d.confirm, "LEFT", -D.gap, 0)
 	if name then W.CloseOnEscape(name) end
+
+	local function Focus(onConfirm)
+		d.onConfirm = onConfirm
+		d.confirm:SetFocused(onConfirm)
+		d.cancel:SetFocused(not onConfirm)
+	end
 	function d:Open()
+		self.openedAt = GetTime()
 		self:Show()
 		self:Raise()
 		Motion.FadeIn(self.veil, Motion.BASE)
@@ -484,18 +1026,21 @@ function W.Dialog(parent, name, opts)
 	end
 	function d:Close() self:Hide() end
 	function d:Ask(q)
-		q = q or {}
+		W.StopTyping()
 		self.question = q
 		self.title:SetText(q.title or "")
 		self.text:SetText(q.text or "")
 		self.confirm:SetText(q.confirm or "")
 		self.cancel:SetText(q.cancel or "")
-		self.confirm:SetStyle(q.danger and "danger" or "primary")
-		self.confirm:SetArmed(q.danger == true)
-		W.FitButton(self.confirm, 100, 220)
-		W.FitButton(self.cancel, 90, 200)
-		local h = 18 + math.ceil(self.title:GetStringHeight() or 16) + 10 + math.ceil(self.text:GetStringHeight() or 0) + 24 + 28 + 18
-		self.card:SetHeight(math.max(opts.height or 160, h))
+		self.confirm:SetKind(q.danger and "danger" or "filled")
+		Focus(not q.danger)
+		-- two long answers (an Italian one) make the card wider, never go out of it
+		local room = max(width, 2 * D.pad + self.confirm:GetWidth() + D.gap + self.cancel:GetWidth())
+		self.card:SetWidth(room)
+		self.title:SetWidth(room - 2 * D.pad)
+		self.text:SetWidth(room - 2 * D.pad)
+		self.card:SetHeight(2 * D.pad + ceil(self.title:GetStringHeight() or 18) + 16 + ceil(self.text:GetStringHeight() or 0) + 24
+			+ W.HEIGHT.button)
 		self:Open()
 	end
 	-- the answer: Confirm, Cancel, or Esc and any other way the dialog closes (cancel)
@@ -513,444 +1058,40 @@ function W.Dialog(parent, name, opts)
 		self.question = nil
 		if q and q.onCancel then q.onCancel() end
 	end)
-	-- Esc while it asks cancels the question and nothing else: the key does not go on to the game, so the window under the
-	-- dialog stays open (the client's own Esc closes every window in UISpecialFrames at once). Any other key goes on.
-	-- A fight cancels the question as Cancel does (#379; W.EscapeKey says what Esc does during it).
-	W.EscapeKey(d, function() d:Answer(false) end, function()
+	local function Move() Focus(not d.onConfirm) end
+	W.CatchKeys(d, {
+		ESCAPE = function() d:Answer(false) end,
+		ENTER = function()
+			if d.question and GetTime() - (d.openedAt or 0) >= D.guard then d:Answer(d.onConfirm) end
+		end,
+		TAB = Move,
+	}, function()
 		if d.question then d:Answer(false) end
 	end)
 	return d
 end
 
--- --- Toast ----------------------------------------------------------------------------------------------------------------
+-- --- Side sheet ------------------------------------------------------------------------------------------------------------
 
-local TONES = { accent = "accent", ok = "ok", warn = "warn", err = "err" }
-
----A message at the bottom right of `host` (380 wide, raised, a coloured dot and the tone in its words), shown for 4 s and
----faded. :Say(text, tone, seconds), :Dismiss(), :Message().
-function W.Toast(host)
-	local sb = CreateFrame("Frame", nil, host)
-	sb:Hide()
-	sb:SetSize(380, 44)
-	sb:SetFrameStrata("DIALOG")
-	sb:SetPoint("BOTTOMRIGHT", host, "BOTTOMRIGHT", -20, 20)
-	sb.parts = Theme.Panel(sb, { radius = 12, fill = "raised", border = "border-strong", shadow = true, highlight = true })
-	sb.dot = sb:CreateTexture(nil, "ARTWORK")
-	sb.dot:SetTexture(Assets.textures.circle.path)
-	sb.dot:SetSize(10, 10)
-	sb.dot:SetPoint("LEFT", sb, "LEFT", 16, 0)
-	sb.text = Theme.NewText(sb, "Body", "text-1")
-	sb.text:SetPoint("LEFT", sb, "LEFT", 36, 0)
-	sb.text:SetPoint("RIGHT", sb, "RIGHT", -16, 0)
-	sb.text:SetJustifyH("LEFT")
-	sb.ticket = 0
-	function sb:Say(text, tone, seconds)
-		self.ticket = self.ticket + 1
-		local mine = self.ticket
-		self.message = text or ""
-		local token = TONES[tone or "accent"] or "accent"
-		self.text:SetText(Theme.WithCue(token, self.message))   -- a colour-vision mode: the state's shape too
-		Theme.Tint(self.dot, token)
-		self:SetHeight(math.max(44, math.ceil(self.text:GetStringHeight() or 14) + 24))
-		self:SetFrameLevel((host.GetFrameLevel and host:GetFrameLevel() or 1) + 20)
-		Motion.FadeIn(self, Motion.BASE)
-		-- without a timer in the client it stays until :Dismiss()
-		NS.Compat.After(seconds or 4, function()
-			if self.ticket == mine and self:IsShown() then Motion.FadeOut(self, Motion.BASE) end
-		end)
-	end
-	function sb:Dismiss()
-		self.ticket = self.ticket + 1
-		Motion.Fade(self, 0, 0)
-		self:Hide()
-		self:SetAlpha(1)
-	end
-	function sb:Message() return self.message or "" end
-	return sb
-end
-
--- --- EditBox ------------------------------------------------------------------------------------------------------------
-
----A one-line field: surface-2 fill, 1-unit ring in `outline` (control-active while it has the keyboard), the body font in text-1. Returns the
----EditBox itself, as before UI-3 (W.EditBox(parent, width, height)); Esc and Enter take the keyboard away unless the
----caller sets its own scripts.
+---The detail of one thing beside a list: surface-1, radius 16, a shadow, at most 400 wide, a header of 72 with a title, a subtitle
+---and a close button; padding 24. UI-AC3 puts a person's detail in it, beside the list, when there is one window wide enough.
+---opts: width, height, onClose, closeTip. `.title`, `.subtitle`, `.close`, `.pad`, `.header` (where its contents start).
 ---@param parent table
----@param width number
----@param height? number
----@return table editBox
-function W.EditBox(parent, width, height)
-	local box = CreateFrame("EditBox", nil, parent)
-	box:SetSize(width, math.max(height or 24, 22))
-	box:SetAutoFocus(false)
-	box.fill = Theme.Slice(box, "rr_fill_8", "surface-2", "BACKGROUND")
-	box.fill:SetAllPoints(box)
-	box.ring = Theme.Slice(box, "rr_ring_8", "outline", "BORDER")
-	box.ring:SetAllPoints(box)
-	box:SetFontObject(Theme.Font("Body") or ChatFontNormal)
-	box:SetTextInsets(8, 8, 0, 0)
-	Theme.Text(box, "text-1")
-	box.auThemed = true
-	box:SetScript("OnEscapePressed", function(self) self:ClearFocus() end)
-	box:HookScript("OnEditFocusGained", function(self) Theme.Tint(self.ring, "control-active") end)
-	box:HookScript("OnEditFocusLost", function(self) Theme.Tint(self.ring, "outline") end)
-	return box
-end
-
--- --- ChoiceList ---------------------------------------------------------------------------------------------------------
-
----A list of single-choice rows (a radio list) inside a surface-2 field. choices = { { id, text, token? } }; `rows` rows show
----at once and the mouse wheel scrolls the rest. The chosen row has a raised background and a dot (a shape, not a colour
----only). opts: rows (6), rowHeight (24), width, onSelect(id). :SetChoices(list), :Select(id), :Selected(), :Clear(),
----:Count(), :Scroll(delta).
-function W.ChoiceList(parent, opts)
+---@param opts? table
+---@return table sheet
+function W.SideSheet(parent, opts)
 	opts = opts or {}
-	local rows, rowH = opts.rows or 6, math.max(opts.rowHeight or 24, 24)
 	local f = CreateFrame("Frame", nil, parent)
-	f:SetSize(opts.width or 240, rows * rowH + 8)
-	f.fill = Theme.Slice(f, "rr_fill_8", "surface-2", "BACKGROUND")
-	f.fill:SetAllPoints(f)
-	f.ring = Theme.Slice(f, "rr_ring_8", "outline", "BORDER")
-	f.ring:SetAllPoints(f)
-	f.choices, f.offset, f.rowH, f.rowsShown = {}, 0, rowH, rows
-	f:EnableMouseWheel(true)
-	f.rows = {}
-	for i = 1, rows do
-		local b = CreateFrame("Button", nil, f)
-		b:SetHeight(rowH)
-		b:SetPoint("TOPLEFT", f, "TOPLEFT", 4, -4 - (i - 1) * rowH)
-		b:SetPoint("TOPRIGHT", f, "TOPRIGHT", -4, -4 - (i - 1) * rowH)
-		b.mark = b:CreateTexture(nil, "BACKGROUND")
-		Theme.Fill(b.mark, "raised", 0)
-		b.mark:SetAllPoints(b)
-		b.dot = b:CreateTexture(nil, "ARTWORK")
-		b.dot:SetTexture(Assets.textures.circle.path)
-		Theme.Tint(b.dot, "control-active", 0)
-		b.dot:SetSize(8, 8)
-		b.dot:SetPoint("LEFT", b, "LEFT", 8, 0)
-		b.label = Theme.NewText(b, "Body", "text-2")
-		b.label:SetPoint("LEFT", b, "LEFT", 24, 0)
-		b.label:SetPoint("RIGHT", b, "RIGHT", -6, 0)
-		b.label:SetJustifyH("LEFT")
-		function b:GetText() return self.label:GetText() end   -- a row says its words (the tests and a screen reader read them)
-		b:SetScript("OnClick", function(self) if self.choice then f:Select(self.choice.id) end end)
-		b:Hide()
-		f.rows[i] = b
-	end
-	local function paint()
-		for i, b in ipairs(f.rows) do
-			local c = f.choices[f.offset + i]
-			b.choice = c
-			if c then
-				local on = f.selected ~= nil and c.id == f.selected
-				b.label:SetText(c.text or "")
-				Theme.Text(b.label, on and "text-1" or c.token or "text-2")
-				Theme.Fill(b.mark, "raised", on and 1 or 0)
-				Theme.Tint(b.dot, "control-active", on and 1 or 0)
-				b:Show()
-			else
-				b:Hide()
-			end
-		end
-	end
-	function f:SetChoices(list)
-		self.choices = list or {}
-		self.offset = 0
-		if self.selected ~= nil then
-			local found = false
-			for _, c in ipairs(self.choices) do if c.id == self.selected then found = true end end
-			if not found then self.selected = nil end
-		end
-		paint()
-	end
-	function f:Select(id)
-		local found = false
-		for _, c in ipairs(self.choices) do if c.id == id then found = true end end
-		if not found then return false end
-		local changed = self.selected ~= id
-		self.selected = id
-		paint()
-		if changed and opts.onSelect then opts.onSelect(id) end
-		return true
-	end
-	function f:Selected() return self.selected end
-	function f:Clear() self.selected = nil; paint() end
-	function f:Count() return #self.choices end
-	function f:Scroll(delta)
-		self.offset = math.min(math.max(self.offset + delta, 0), math.max(#self.choices - rows, 0))
-		paint()
-	end
-	f:SetScript("OnMouseWheel", function(self, delta) self:Scroll(-delta * 2) end)
+	f:SetSize(min(opts.width or 400, 400), opts.height or 200)
+	f.parts = Theme.Panel(f, { radius = "large", fill = "surface-1", border = false, shadow = true })
+	f.pad, f.header = 24, 72
+	f.title = W.Text(f, "title-large", "text-1")
+	f.title:SetPoint("TOPLEFT", f, "TOPLEFT", f.pad, -16)
+	f.title:SetPoint("RIGHT", f, "RIGHT", -(f.pad + 32), 0)
+	if f.title.SetWordWrap then f.title:SetWordWrap(false) end
+	f.subtitle = W.Text(f, "body-small", "text-2")
+	f.subtitle:SetPoint("TOPLEFT", f.title, "BOTTOMLEFT", 0, -4)
+	f.close = W.IconButton(f, { icon = "close", onClick = opts.onClose, tip = opts.closeTip })
+	f.close:SetPoint("TOPRIGHT", f, "TOPRIGHT", -16, -20)
 	return f
-end
-
--- --- Select ---------------------------------------------------------------------------------------------------------------
-
----A field that shows the chosen text; a click opens a ChoiceList under it on the DIALOG strata and a click outside closes
----it. choices = { { id, text, token? } }. opts: width, rows (6), choices, value, onSelect(id), placeholder.
----:SetChoices(list), :Select(id, silent), :Selected(), :Open(), :Close(), :IsOpen().
-function W.Select(parent, opts)
-	opts = opts or {}
-	local sel = CreateFrame("Button", nil, parent)
-	sel:SetSize(opts.width or 200, 28)
-	sel.fill = Theme.Slice(sel, "rr_fill_8", "surface-2", "BACKGROUND")
-	sel.fill:SetAllPoints(sel)
-	sel.ring = Theme.Slice(sel, "rr_ring_8", "outline", "BORDER")
-	sel.ring:SetAllPoints(sel)
-	sel.label = Theme.NewText(sel, "Body", "text-1")
-	sel.label:SetPoint("LEFT", sel, "LEFT", 10, 0)
-	sel.label:SetPoint("RIGHT", sel, "RIGHT", -26, 0)
-	sel.label:SetJustifyH("LEFT")
-	sel.arrow = Icon(sel, "chevron", 14, "text-3")
-	sel.arrow:SetPoint("RIGHT", sel, "RIGHT", -8, 0)
-	Motion.Rotate(sel.arrow, -math.pi / 2, 0)   -- the chevron points right in the sheet: down while closed
-	sel.choices = opts.choices or {}
-
-	sel.popup = CreateFrame("Frame", nil, sel)
-	sel.popup:SetFrameStrata("DIALOG")
-	sel.popup:SetToplevel(true)
-	sel.popup:SetPoint("TOPLEFT", sel, "BOTTOMLEFT", 0, -4)
-	sel.popup:Hide()
-	sel.catcher = CreateFrame("Button", nil, sel.popup)
-	sel.catcher:SetFrameStrata("DIALOG")
-	sel.catcher:SetAllPoints(UIParent)
-	sel.catcher:SetFrameLevel(math.max((sel.popup:GetFrameLevel() or 1) - 1, 0))
-	sel.catcher:SetScript("OnClick", function() sel:Close() end)
-	sel.list = W.ChoiceList(sel.popup, { rows = opts.rows or 6, rowHeight = 24, width = opts.width or 200,
-		onSelect = function(id) sel:Select(id) end })
-	sel.list:SetPoint("TOPLEFT", sel.popup, "TOPLEFT", 0, 0)
-	sel.popup:SetSize(opts.width or 200, (opts.rows or 6) * 24 + 8)
-
-	local function paint()
-		local text
-		for _, c in ipairs(sel.choices) do if c.id == sel.value then text = c.text end end
-		sel.label:SetText(text or opts.placeholder or "")
-		Theme.Text(sel.label, text and "text-1" or "text-3")
-	end
-	function sel:SetChoices(list)
-		self.choices = list or {}
-		self.list:SetChoices(self.choices)
-		local found = false
-		for _, c in ipairs(self.choices) do if c.id == self.value then found = true end end
-		if not found then self.value = nil end
-		paint()
-	end
-	function sel:Select(id, silent)
-		local found = false
-		for _, c in ipairs(self.choices) do if c.id == id then found = true end end
-		if not found then return false end
-		local changed = self.value ~= id
-		self.value = id
-		self.list:Select(id)
-		paint()
-		self:Close()
-		if changed and not silent and opts.onSelect then opts.onSelect(id) end
-		return true
-	end
-	function sel:Selected() return self.value end
-	function sel:IsOpen() return self.popup:IsShown() end
-	function sel:Open()
-		if not self:IsEnabled() or #self.choices == 0 then return end
-		self.popup:Show()
-		Motion.FadeIn(self.popup, Motion.BASE)
-		Motion.Rotate(self.arrow, math.pi / 2, Motion.BASE)   -- up while open
-		Theme.Tint(self.ring, "control-active")
-	end
-	function sel:Close()
-		if not self.popup:IsShown() then return end
-		self.popup:Hide()
-		Motion.Rotate(self.arrow, -math.pi / 2, Motion.BASE)
-		Theme.Tint(self.ring, "outline")
-	end
-	sel:SetScript("OnClick", function(self) if self:IsOpen() then self:Close() else self:Open() end end)
-	sel:HookScript("OnHide", function(self) self:Close() end)
-	sel:SetChoices(sel.choices)
-	if opts.value ~= nil then sel:Select(opts.value, true) end
-	return sel
-end
-
--- --- Switch ---------------------------------------------------------------------------------------------------------------
-
----A 44 x 26 pill: the track is surface-3 in an edge of `outline` (control-active when on), the thumb a circle that slides in 200 ms; on, the thumb sits on
----the right and the track is filled, so the state is a position as well as a colour. opts: on (bool), onChange(on, user)
----after a click or :SetOn(v) without `silent`. :IsOn(), :SetOn(v, silent), :SetEnabled(bool).
-function W.Switch(parent, opts)
-	opts = opts or {}
-	local b = CreateFrame("CheckButton", nil, parent)
-	b:SetSize(44, 26)
-	b.track = Theme.Slice(b, "rr_fill_12", "surface-3", "BACKGROUND")
-	b.track:SetAllPoints(b)
-	b.ring = Theme.Slice(b, "rr_ring_12", "outline", "BORDER")
-	b.ring:SetAllPoints(b)
-	b.thumb = b:CreateTexture(nil, "ARTWORK")
-	b.thumb:SetTexture(Assets.textures.circle.path)
-	b.thumb:SetSize(18, 18)
-	Theme.Tint(b.thumb, "text-2")
-	b.on = false
-	local function thumbAt(x)
-		b.thumb:ClearAllPoints()
-		b.thumb:SetPoint("LEFT", b, "LEFT", x, 0)
-	end
-	thumbAt(4)
-	local function paint()
-		if not b:IsEnabled() then
-			-- disabled: the position of the thumb still says on or off
-			Theme.Tint(b.track, "text-1", Theme.STATE.disabledContainer)
-			Theme.Tint(b.ring, "text-1", Theme.STATE.disabledContainer)
-			Theme.Tint(b.thumb, "text-1", W.DISABLED_ALPHA)
-		elseif b.on then
-			Theme.Tint(b.track, "control-active"); Theme.Tint(b.ring, "control-active"); Theme.Tint(b.thumb, "surface-1")
-		else
-			Theme.Tint(b.track, "surface-3"); Theme.Tint(b.ring, "outline"); Theme.Tint(b.thumb, "text-2")
-		end
-	end
-	function b:IsOn() return self.on end
-	function b:SetOn(v, silent)
-		v = v and true or false
-		if v == self.on then return end
-		self.on = v
-		paint()
-		local to, from = v and 22 or 4, v and 4 or 22
-		Motion.Slide(self.thumb, to - from, 0, Motion.BASE, function() thumbAt(to) end)
-		if not silent and opts.onChange then opts.onChange(v, true) end
-	end
-	local setEnabled = b.SetEnabled
-	function b:SetEnabled(enabled)
-		setEnabled(self, enabled and true or false)
-		paint()
-	end
-	b:SetScript("OnClick", function(self)
-		if self:IsEnabled() then self:SetOn(not self.on) end
-	end)
-	if opts.on then b.on = true; paint(); thumbAt(22) else paint() end
-	return b
-end
-
--- --- Slider ---------------------------------------------------------------------------------------------------------------
-
--- The track is a thin line in `outline` (#183: 3:1 against the window in every theme, Tests/TestKeyboard.lua); the part up to
--- the thumb is a bar three times as thick in control-active (4.5:1 against the window): no pair of colours is 3:1 from each
--- other and from the window in the light theme, so the thickness tells the filled part from the track (#501). The thumb is a
--- text-1 circle; a scale with negative values has a mark on zero.
-W.SLIDER_TRACK, W.SLIDER_FILL = "outline", "control-active"
-W.SLIDER_TRACK_H, W.SLIDER_FILL_H = 2, 6
-W.SLIDER_STEP_BUTTON, W.SLIDER_GAP = 24, 4   -- the "-" and "+" of a slider: 24x24 targets (#183)
-
--- Cursore a trascinamento, solo con texture (nessun modello): una barra, un indicatore e, per le scale con valori negativi,
--- un segno sullo zero. `onChange(valore, finale)` parte a ogni movimento (finale = false) e al rilascio del mouse
--- (finale = true): chi salva i dati lo fa nel secondo caso. Anche i test e la tastiera usano :Set(v, final).
--- #183: the mouse wheel moves it by one step; with `opts.buttons` it carries its own "-" and "+" (24x24) at the ends of
--- `width`, and the track is the space between them; `:Step(n)` moves by n steps, saved at once (final). The frame
--- follows the cursor (OnUpdate) only while the mouse button is down.
----@param parent table
----@param width number the whole width, buttons included
----@param min number
----@param max number
----@param onChange? fun(value: number, final: boolean)
----@param opts? { step?: number, buttons?: boolean }
----@return table slider
-function W.Slider(parent, width, min, max, onChange, opts)
-	opts = opts or {}
-	local s = CreateFrame("Frame", nil, parent)
-	s:SetSize(width, opts.buttons and W.SLIDER_STEP_BUTTON or 16)
-	s:EnableMouse(true)
-	local inset = opts.buttons and (W.SLIDER_STEP_BUTTON + W.SLIDER_GAP + 4) or 0
-	s.min, s.max, s.value, s.width, s.inset = min, max, min, width - 2 * inset, inset
-	s.step = opts.step or math.max(1, math.floor((max - min) / 20 + 0.5))
-	local bar = s:CreateTexture(nil, "BACKGROUND")
-	bar:SetPoint("LEFT", s, "LEFT", inset, 0)
-	bar:SetSize(s.width, W.SLIDER_TRACK_H)
-	Theme.Fill(bar, W.SLIDER_TRACK)
-	s.bar = bar
-	local origin = (min < 0 and max > 0) and (-min) / (max - min) or 0
-	s.fillBar = s:CreateTexture(nil, "BORDER")
-	s.fillBar:SetHeight(W.SLIDER_FILL_H)
-	Theme.Fill(s.fillBar, W.SLIDER_FILL)
-	if min < 0 and max > 0 then
-		local zero = s:CreateTexture(nil, "ARTWORK")
-		zero:SetPoint("CENTER", s, "LEFT", inset + s.width * origin, 0)
-		zero:SetSize(2, 12)
-		Theme.Fill(zero, "text-1")
-		s.zero = zero
-	end
-	local thumb = s:CreateTexture(nil, "OVERLAY")
-	thumb:SetTexture(Assets.textures.circle.path)
-	thumb:SetSize(14, 14)
-	Theme.Tint(thumb, "text-1")
-	s.thumb = thumb
-
-	local function Place()
-		local f = (s.value - s.min) / (s.max - s.min)
-		thumb:ClearAllPoints()
-		thumb:SetPoint("CENTER", s, "LEFT", s.inset + s.width * f, 0)
-		local a, b = math.min(origin, f), math.max(origin, f)
-		s.fillBar:ClearAllPoints()
-		s.fillBar:SetPoint("LEFT", s, "LEFT", s.inset + s.width * a, 0)
-		s.fillBar:SetWidth(math.max(s.width * (b - a), 1))
-		s.fillBar:SetShown(b - a > 0)
-	end
-
-	---@param v number
-	---@param final? boolean
-	function s:Set(v, final)
-		v = math.max(self.min, math.min(self.max, math.floor((tonumber(v) or self.min) + 0.5)))
-		self.value = v
-		Place()
-		if onChange then onChange(v, final == true) end
-	end
-	---Imposta il valore senza chiamare onChange (per ridisegnare la finestra).
-	---@param v number
-	function s:SetQuiet(v)
-		self.value = math.max(self.min, math.min(self.max, tonumber(v) or self.min))
-		Place()
-	end
-	---Moves by `n` steps (the "-" and "+", the wheel) and saves at once.
-	---@param n number
-	function s:Step(n)
-		self:Set(self.value + n * self.step, true)
-	end
-	local function FromCursor()
-		local x = NS.Compat.SafeCall("GetCursorPosition")
-		local scale = s:GetEffectiveScale()
-		local left = s:GetLeft()
-		if type(x) ~= "number" or type(scale) ~= "number" or type(left) ~= "number" or scale == 0 then return nil end
-		local f = math.max(0, math.min(1, (x / scale - left - s.inset) / s.width))
-		return s.min + f * (s.max - s.min)
-	end
-	-- #183: follows the cursor only while dragging; idle, the slider costs nothing per frame
-	local function Follow()
-		local v = FromCursor()
-		if v then s:Set(v, false) end
-	end
-	local function StopFollowing()
-		s.dragging = false
-		s:SetScript("OnUpdate", nil)
-	end
-	s:SetScript("OnMouseDown", function()
-		s.dragging = true
-		s:SetScript("OnUpdate", Follow)
-		Follow()
-	end)
-	s:SetScript("OnMouseUp", function()
-		if not s.dragging then return end
-		StopFollowing()
-		local v = FromCursor()
-		s:Set(v or s.value, true)
-	end)
-	-- a window closed while the button is down ends the drag where it is
-	s:SetScript("OnHide", function()
-		if s.dragging then
-			StopFollowing()
-			s:Set(s.value, true)
-		end
-	end)
-	if s.EnableMouseWheel then s:EnableMouseWheel(true) end
-	s:SetScript("OnMouseWheel", function(_, delta) s:Step(delta > 0 and 1 or -1) end)
-	if opts.buttons then
-		s.minus = W.FlatButton(s, "-", W.SLIDER_STEP_BUTTON, W.SLIDER_STEP_BUTTON, function() s:Step(-1) end)
-		s.minus:SetPoint("LEFT", s, "LEFT", 0, 0)
-		s.plus = W.FlatButton(s, "+", W.SLIDER_STEP_BUTTON, W.SLIDER_STEP_BUTTON, function() s:Step(1) end)
-		s.plus:SetPoint("RIGHT", s, "RIGHT", 0, 0)
-	end
-	Place()
-	return s
 end

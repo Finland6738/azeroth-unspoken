@@ -111,7 +111,7 @@ local function CreateButton()
 	button:RegisterForClicks("LeftButtonUp")
 	button:RegisterForDrag("RightButton")
 
-	-- a ring and a disc (the sheet's `circle`, white, tinted by Paint), the quill of the icon sheet, a glow
+	-- a ring and a disc (the sheet's `circle`, white, tinted by Paint), the pen of the atlas, a glow
 	button.ring = button:CreateTexture(nil, "BACKGROUND")
 	button.ring:SetTexture(Assets.textures.circle.path)
 	button.ring:SetAllPoints(button)
@@ -120,7 +120,7 @@ local function CreateButton()
 	button.disc:SetPoint("TOPLEFT", button, "TOPLEFT", 2, -2)
 	button.disc:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", -2, 2)
 	Theme.Tint(button.disc, "surface-1")
-	button.icon = W.Icon(button, "quill", 20, "text-3", "ARTWORK")
+	button.icon = W.Icon(button, "ink_pen", 20, "text-3", "ARTWORK")
 	button.icon:SetPoint("CENTER", 0, 0)
 	button.glow = Theme.Glow(button, "glow_s", "accent", { layer = "BACKGROUND", alpha = 0.5 })
 	button.glow:SetPoint("TOPLEFT", button, "TOPLEFT", -14, 14)

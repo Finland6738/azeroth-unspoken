@@ -2,10 +2,11 @@
 -- with selective deletion, permanent memories and a manual text export in a copyable window (the addon cannot write
 -- files). It opens with /au journal or from the settings panel.
 -- The tabs are data: JournalFrame:RegisterTab(id, def) adds one (S6b puts the relationships here, S9 the arcs).
--- UI-5 (UI-ECO): the shell is W.Window; the sections are W.Tabs (a 2-unit bar that slides under the chosen one) and the
--- rows of a section are a sortable W.DataTable (a column of text, a column of dates in the mono font, a column of at
--- most two actions). An action that cannot be undone asks through W.Dialog, a result is said by W.Toast, every text is a
--- Theme font: the window needs no W.Adopt. The window is redrawn on a theme change (W.Window's `refresh`).
+-- UI-AC2: the widgets of Azeroth Accord's kit. A section is a sortable W.DataTable (a column of text, one of dates in the mono font, one of
+-- at most two actions); a page that is read in its own order (the stories, an open song) is a W.Sheet with whole, wrapped
+-- paragraphs. An action that cannot be undone asks through the W.Dialog, a result is said by the W.Snackbar, and the reason why the
+-- memory cannot be changed is written on the page, not only in a tooltip (#458). Every text is a Theme font: the window
+-- needs no W.Adopt. It is drawn again on a theme change (W.Window's `refresh`).
 local ADDON, NS = ...
 local W = NS.Widgets
 local LM = NS.LivingMemory
@@ -16,14 +17,15 @@ local Theme = NS.Theme
 ---@field tip? string tooltip
 ---@field confirm? string key of the question: the action cannot be undone, so it asks through a Dialog first
 ---@field warn? string what the Dialog says under the question (default: that it cannot be undone)
----@field done? string key of the toast that says the action was done (after the confirmation)
----@field key? string unused since UI-5 (the old armed-button identity); kept so older tabs still register
+---@field done? string key of the message that says the action was done (after the confirmation)
 ---@field fn fun() what to do; the list redraws by itself
 
 ---@class AUJournalRow
 ---@field text string
 ---@field t? number time of the entry: shown in the date column and used to sort by date
 ---@field actions? AUJournalAction[] at most two
+---@field kind? string a line of a page read in order: title, heading, body, note or row (W.SHEET_LINES)
+---@field indent? number units before the text of such a line
 
 ---@class AUJournalTab
 ---@field id string
@@ -31,32 +33,34 @@ local Theme = NS.Theme
 ---@field rows fun(): AUJournalRow[]
 ---@field note? string key of a note under the tabs
 ---@field memory? boolean a tab of the memory: off or read-only, it can only be read
----@field plain? boolean|fun(): boolean rows to read in their order (headings, a story, a song): no sorting, no header
+---@field plain? boolean|fun(): boolean a page to read in its order (headings, a story, a song): a sheet, not a table
+---@field icon? string its icon (docs/specs/ui-icons.md)
+---@field empty? string key of what an empty section says: what will be here, and how it gets here
+---@field back? fun(): fun()? on a page inside the section (a story, a song): what goes back to the list, nil on the list
 
 ---@class AUJournalFrame
 local JournalFrame = NS:RegisterModule("journal")
 NS.JournalFrame = JournalFrame
 
-local WIDTH, HEIGHT = 760, 540
+local WIDTH, HEIGHT = 860, 640
 local INNER = WIDTH - 32            -- usable width of the window
-local ROW_H = 28                    -- 24-unit buttons with room around them
-local WHEN_W, ACT_W = 132, 196      -- the date column (a 16-character mono stamp, #296) and the column of actions, when a section has them
-local FOOT = 100                    -- the table ends this high above the bottom: the summary and the toast live under it
-local WRAP = 76                     -- characters per line of a story or a song
+local ROW_H = 36                    -- 32-unit buttons with room around them
+local ACT_GAP = 8                   -- between the two actions of a row
+local FOOT = 88                     -- the list ends this high above the bottom: the summary and the buttons are under it
 
 ---@type AUJournalTab[]
 JournalFrame.tabs = {}
 local frame, exportFrame
 local state = { tab = "memories" }
-local sorts = {}                    -- per section: { column id, descending } the player chose
-local shownTab                      -- the section the table shows now
+local shownPage                     -- what the window shows now: the section, and the page open inside it
 
 ---Adds or replaces a tab.
 ---@param id string
----@param def { label: string, rows: fun(): AUJournalRow[], note?: string, memory?: boolean, plain?: boolean|fun(): boolean }
+---@param def table the fields of AUJournalTab without the id
 function JournalFrame:RegisterTab(id, def)
 	if type(id) ~= "string" or type(def) ~= "table" or type(def.rows) ~= "function" then return false end
-	local tab = { id = id, label = def.label, rows = def.rows, note = def.note, memory = def.memory == true, plain = def.plain }
+	local tab = { id = id, label = def.label, rows = def.rows, note = def.note, memory = def.memory == true, plain = def.plain,
+		icon = def.icon, empty = def.empty, back = def.back }
 	for i, t in ipairs(self.tabs) do
 		if t.id == id then
 			self.tabs[i] = tab
@@ -87,6 +91,11 @@ end
 ---------------------------------------------------------------------------
 -- UI-3: the colours of words inside a line are tokens of the current theme (W.Hex); a theme change redraws the window
 local function Muted(text) return W.Hex("text-3") .. text .. "|r" end
+-- a mark before the words of a row: a kept memory, a favourite piece
+local function Mark(icon, filled)
+	local r, g, b = Theme.Color("accent-text")
+	return NS.Assets.IconText(icon, 14, r, g, b, filled) .. " "
+end
 
 -- #361: the button says what a click does. "Keep" pins the memory (also a permanent one the addon recorded) and never
 -- removes anything; "Release" makes one the player keeps ordinary, and asks first when that would compact the journal
@@ -102,13 +111,13 @@ local function KeepAction(e, drops)
 	end }
 end
 
-JournalFrame:RegisterTab("memories", { label = "mem_tab_memories", memory = true, rows = function()
+JournalFrame:RegisterTab("memories", { label = "mem_tab_memories", icon = "history", empty = "mem_empty_memories", memory = true, rows = function()
 	local out = {}
 	local drops = LM:CompactionOnRelease()
 	for _, e in ipairs(LM:List()) do
 		local id = e.id
 		table.insert(out, {
-			text = ("%s%s"):format(e.perm and W.Hex("accent-text") .. "[P]|r " or "", LM:Describe(e)), t = e.t,
+			text = (e.perm and Mark("push_pin") or "") .. LM:Describe(e), t = e.t,
 			actions = {
 				KeepAction(e, drops),
 				{ label = NS:L("act_delete"), tip = NS:L("mem_delete_tip"), confirm = "mem_confirm_delete", done = "mem_toast_deleted",
@@ -119,7 +128,7 @@ JournalFrame:RegisterTab("memories", { label = "mem_tab_memories", memory = true
 	return out
 end })
 
-JournalFrame:RegisterTab("places", { label = "mem_tab_places", memory = true, rows = function()
+JournalFrame:RegisterTab("places", { label = "mem_tab_places", icon = "location_on", empty = "mem_empty_places", memory = true, rows = function()
 	local out = {}
 	for _, p in ipairs(LM:Places()) do
 		local name = p.key or p.name
@@ -132,7 +141,7 @@ JournalFrame:RegisterTab("places", { label = "mem_tab_places", memory = true, ro
 	return out
 end })
 
-JournalFrame:RegisterTab("flags", { label = "mem_tab_flags", memory = true, rows = function()
+JournalFrame:RegisterTab("flags", { label = "mem_tab_flags", icon = "flag", empty = "mem_empty_flags", memory = true, rows = function()
 	local out = {}
 	local data = LM:Data()
 	for _, name in ipairs(LM:FlagNames()) do
@@ -145,7 +154,7 @@ JournalFrame:RegisterTab("flags", { label = "mem_tab_flags", memory = true, rows
 	return out
 end })
 
-JournalFrame:RegisterTab("session", { label = "mem_tab_session", note = "mem_session_note", memory = true, rows = function()
+JournalFrame:RegisterTab("session", { label = "mem_tab_session", icon = "schedule", empty = "mem_empty_session", note = "mem_session_note", memory = true, rows = function()
 	local out = {}
 	for _, e in ipairs(LM:SessionList()) do
 		table.insert(out, { text = LM:Describe(e), t = e.t })
@@ -159,26 +168,9 @@ end })
 local SA = NS.StoryArcs
 local selectedArc            -- id dell'arco aperto nel dettaglio (solo sessione)
 
-local function Chars(s)
-	return #s - #(s:gsub("[\128-\191]", ""))
-end
-
--- spezza un testo in righe di al massimo WRAP caratteri, solo sugli spazi ASCII (l'UTF-8 resta intero)
-local function Wrap(text, indent)
-	local out, line = {}, ""
-	for word in tostring(text or ""):gmatch("[^ ]+") do
-		if line ~= "" and Chars(line) + 1 + Chars(word) > WRAP then
-			table.insert(out, indent .. line)
-			line = word
-		else
-			line = line == "" and word or (line .. " " .. word)
-		end
-	end
-	if line ~= "" then table.insert(out, indent .. line) end
-	return out
-end
-
-local function Heading(text) return { text = W.Hex("accent-text") .. text .. "|r" } end
+local function Heading(text) return { text = text, kind = "heading" } end
+local function Note(text) return { text = text, kind = "note" } end
+local function Body(text, indent) return { text = text, kind = "body", indent = indent } end
 
 -- #183: an action is a short word ("Open", "Pause"), not a symbol explained only by its tooltip
 local function ArcAction(labelKey, tipKey, fn) return { label = NS:L(labelKey), tip = NS:L(tipKey), fn = fn } end
@@ -189,25 +181,22 @@ local function ArcRows()
 	if selectedArc then
 		local rec = SA:Record(selectedArc, nil)
 		if rec then
-			table.insert(out, { text = NS:L("arc_back"), actions = { ArcAction("<", "arc_tip_back", function() selectedArc = nil end) } })
-			table.insert(out, Heading(rec.title))
-			for _, l in ipairs(Wrap(rec.summary, "")) do table.insert(out, { text = l }) end
-			table.insert(out, { text = Muted(NS:L("arc_detail_state", rec.stateLabel, NS:L("arc_mode_" .. rec.mode))) })
-			if rec.subject then table.insert(out, { text = Muted(NS:L("arc_detail_about", rec.subject)) }) end
+			table.insert(out, { text = rec.title, kind = "title" })
+			table.insert(out, Body(rec.summary))
+			table.insert(out, Note(NS:L("arc_detail_state", rec.stateLabel, NS:L("arc_mode_" .. rec.mode))))
+			if rec.subject then table.insert(out, Note(NS:L("arc_detail_about", rec.subject))) end
 			-- il racconto: gli stati attraversati, in ordine, con la scelta fatta in ciascuno
 			for _, h in ipairs(rec.history) do
-				table.insert(out, { text = W.Hex("text-2") .. h.label .. "|r  " .. Muted(LM.Stamp(h.t)) })
-				for _, l in ipairs(Wrap(h.line, "   ")) do table.insert(out, { text = l }) end
+				table.insert(out, Heading(h.label .. "  " .. Muted(LM.Stamp(h.t))))
+				table.insert(out, Body(h.line, 16))
 			end
 			for _, c in ipairs(rec.choices) do
-				table.insert(out, { text = W.Hex("ok") .. Theme.WithCue("ok", NS:L("arc_detail_chosen", c.prompt)) .. "|r" })
-				for _, l in ipairs(Wrap(c.label .. (c.note and (" – " .. c.note) or ""), "   ")) do table.insert(out, { text = l }) end
+				table.insert(out, Note(W.Hex("ok") .. Theme.WithCue("ok", NS:L("arc_detail_chosen", c.prompt)) .. "|r"))
+				table.insert(out, Body(c.label .. (c.note and (" – " .. c.note) or ""), 16))
 			end
 			local id = rec.id
 			if rec.offer then
-				if rec.offer.prompt and #rec.offer.options > 0 then
-					for _, l in ipairs(Wrap(rec.offer.prompt, "")) do table.insert(out, { text = W.Hex("accent-text") .. l .. "|r" }) end
-				end
+				if rec.offer.prompt and #rec.offer.options > 0 then table.insert(out, Heading(rec.offer.prompt)) end
 				if #rec.offer.options == 0 then
 					table.insert(out, { text = NS:L("arc_detail_go"),
 						actions = { ArcAction("act_go", "arc_tip_go", function() SA:Choose(id) end) } })
@@ -242,7 +231,7 @@ local function ArcRows()
 					table.insert(out, { text = NS:L("arc_action_disable"), actions = { ArcAction("act_disable", "arc_tip_disable", function() SA:Disable(id) end) } })
 				end
 			elseif rec.ended or rec.state == "RESOLVED" then
-				table.insert(out, { text = Muted(NS:L("arc_detail_memory")) })
+				table.insert(out, Note(NS:L("arc_detail_memory")))
 			end
 			return out
 		end
@@ -291,9 +280,6 @@ local function ArcRows()
 			table.insert(out, { text = rec.title .. " [" .. NS:L("arc_mode_" .. rec.mode) .. "]", actions = { Open(rec.id) } })
 		end
 	end
-	if #out == 0 then
-		for _, l in ipairs(Wrap(NS:L("arc_empty"), "")) do table.insert(out, { text = Muted(l) }) end
-	end
 	if #list.active > 0 or #list.many > 0 or #list.available > 0 then
 		table.insert(out, { text = Muted(NS:L("arc_all_suspend")), actions = { ArcAction("act_pause", "arc_tip_suspend", function() SA:ForAll("suspend") end) } })
 		table.insert(out, { text = Muted(NS:L("arc_all_skip")), actions = { ArcAction("act_skip", "arc_tip_skip", function() SA:ForAll("skip") end) } })
@@ -302,7 +288,8 @@ local function ArcRows()
 end
 
 -- headings, a story told in lines: read in their order, never sorted
-JournalFrame:RegisterTab("stories", { label = "arc_tab", note = "arc_note", plain = true, rows = ArcRows })
+JournalFrame:RegisterTab("stories", { label = "arc_tab", icon = "auto_stories", empty = "arc_empty", note = "arc_note", plain = true,
+	rows = ArcRows, back = function() return selectedArc and function() selectedArc = nil end end })
 
 ---------------------------------------------------------------------------
 -- Songbook (#122, ADR 0044): the pieces heard or read, the whole text read from the loaded pack (the songbook keeps
@@ -330,22 +317,15 @@ local function SongRows()
 		end
 		if e then
 			local id = e.id
-			table.insert(out, { text = NS:L("arc_back"), actions = { ArcAction("<", "song_tip_back", function() selectedPiece = nil end) } })
-			table.insert(out, Heading(e.present and e.title or NS:L("song_missing", id)))
+			table.insert(out, { text = e.present and e.title or NS:L("song_missing", id), kind = "title" })
 			local text = e.present and SB:FullText(id)
 			if text then
-				-- one row a verse (a long one wraps); an empty line between stanzas stays empty
-				for line in (text .. "\n"):gmatch("([^\n]*)\n") do
-					if line == "" then
-						table.insert(out, { text = "" })
-					else
-						for _, l in ipairs(Wrap(line, "   ")) do table.insert(out, { text = l }) end
-					end
-				end
+				-- one line a verse (a long one wraps); an empty line between stanzas stays empty
+				for line in (text .. "\n"):gmatch("([^\n]*)\n") do table.insert(out, Body(line, 16)) end
 			else
-				for _, l in ipairs(Wrap(NS:L("song_detail_missing"), "")) do table.insert(out, { text = Muted(l) }) end
+				table.insert(out, Note(NS:L("song_detail_missing")))
 			end
-			if e.t > 0 then table.insert(out, { text = Muted(NS:L("song_detail_heard", LM.Stamp(e.t))) }) end
+			if e.t > 0 then table.insert(out, Note(NS:L("song_detail_heard", LM.Stamp(e.t)))) end
 			table.insert(out, { text = NS:L(e.learned and "song_state_learned" or "song_state_heard"), actions = {
 				ArcAction(e.learned and "act_unlearn" or "act_learn", e.learned and "song_tip_unlearn" or "song_tip_learn",
 					SongMark(SB.SetLearned, id, not e.learned)) } })
@@ -387,7 +367,7 @@ local function SongRows()
 		if e.muted then table.insert(marks, NS:L("song_mark_muted")) end
 		local title = e.present and e.title or NS:L("song_missing", id)
 		if e.muted or not e.present then title = Muted(title) end
-		local text = ("%s%s"):format(e.favourite and (W.Hex("accent-text") .. "*|r ") or "", title)
+		local text = (e.favourite and Mark("star", true) or "") .. title
 		if #marks > 0 then text = text .. "  " .. Muted("[" .. table.concat(marks, ", ") .. "]") end
 		table.insert(out, { text = text, t = e.t > 0 and e.t or nil, actions = {
 			ArcAction("act_open", "song_tip_open", function() selectedPiece = id end),
@@ -395,15 +375,13 @@ local function SongRows()
 				fn = function() SB:Forget(id) end },
 		} })
 	end
-	if #out == 0 then
-		for _, l in ipairs(Wrap(NS:L("song_empty"), "")) do table.insert(out, { text = Muted(l) }) end
-	end
 	return out
 end
 
 -- the list of pieces sorts; one piece open (its verses) is read in order
-JournalFrame:RegisterTab("songbook", { label = "song_tab", note = "song_note", memory = true, rows = SongRows,
-	plain = function() return selectedPiece ~= nil end })
+JournalFrame:RegisterTab("songbook", { label = "song_tab", icon = "queue_music", empty = "song_empty", note = "song_note", memory = true,
+	rows = SongRows, plain = function() return selectedPiece ~= nil end,
+	back = function() return selectedPiece and function() selectedPiece = nil end end })
 
 ---Opens the journal on a piece of the songbook (its whole text and marks).
 ---@param id string
@@ -416,34 +394,20 @@ end
 ---------------------------------------------------------------------------
 -- The window
 ---------------------------------------------------------------------------
-local tbl         -- the DataTable of the sections (frame.table)
-
----Width of a text in the font of the rows (hidden measure, never seen).
----@param text string
----@return number
-local function TextWidth(text)
-	frame.measure:SetText(text)
-	local w = frame.measure:GetStringWidth() or 0
-	-- a client that does not measure hidden texts: an estimate of 7 units a character
-	if w <= 0 and text ~= "" then w = Chars(text) * 7 end
-	return w
+local function Say(key, ...)
+	if frame then frame.snackbar:Say(NS:L(key, ...)) end
 end
 
-local function Say(key, tone, ...)
-	if frame and frame.toast then frame.toast:Say(NS:L(key, ...), tone or "ok") end
-end
-
--- an action of a row: one that cannot be undone asks through the Dialog (its Confirm button carries the action's own
--- word), then says what happened in a Toast; the others just run
+-- an action of a row or of a line: one that cannot be undone asks through the Dialog (its Confirm button carries the action's own
+-- word), then says what happened; the others just run
 local function Do(a)
 	a.fn()
 	if a.done then Say(a.done) end
 	JournalFrame:Refresh()
 end
 
-local function RunAction(data, k)
-	local a = data and data.item.actions and data.item.actions[k]
-	if not a or data.locked then return end
+local function RunAction(a)
+	if not a then return end
 	if a.confirm then
 		frame.dialog:Ask({ title = NS:L(a.confirm), text = a.warn or NS:L("dlg_undone"), confirm = a.label, cancel = NS:L("dlg_cancel"),
 			danger = true, onConfirm = function() Do(a) end })
@@ -456,64 +420,59 @@ end
 local function RowSetup(r)
 	r.acts = {}
 	for k = 1, 2 do
-		local b = W.FlatButton(r, "", 24, 24, function() RunAction(r.data, k) end)
-		W.Tooltip(b, function() return r.tips and r.tips[k] or "" end)
+		local b = W.Button(r, { height = W.HEIGHT.small, compact = true, onClick = function()
+			if r.data and not r.data.locked then RunAction(r.data.actions[k]) end
+		end })
+		W.Tooltip(b, function()
+			local a = r.data and r.data.actions[k]
+			return a and (r.data.locked and NS:L(r.data.locked) or a.tip)
+		end)
 		r.acts[k] = b
 	end
-	-- the row's text is cut at the column: the tooltip has it whole
-	W.Tooltip(r, function() return r.full or "" end)
 end
 
--- #183: the buttons are short words ("Open", "Keep"), each as wide as its word (24 at least), from the right margin
+-- #183: the buttons are short words ("Open", "Keep"), each as wide as its word, from the right margin
 local function RowUpdate(r, data)
-	r.tips = {}
-	local x = -8
+	local x = 4
 	for k = 2, 1, -1 do
-		local a = data.item.actions and data.item.actions[k]
-		local b = r.acts[k]
+		local a, b = data.actions[k], r.acts[k]
 		b:SetShown(a ~= nil)
 		if a then
 			-- an action that cannot be undone has the style of the destructive actions (#187)
-			b:SetStyle(a.confirm and "danger" or "secondary")
+			b:SetKind(a.confirm and "danger" or "tonal")
 			b:SetText(a.label)
-			W.FitButton(b, 24, 110)
 			b:SetEnabled(not data.locked)
-			r.tips[k] = data.locked and NS:L(data.locked) or a.tip
 			b:ClearAllPoints()
-			b:SetPoint("RIGHT", r, "RIGHT", x, 0)
-			x = x - b:GetWidth() - 4
+			b:SetPoint("RIGHT", r, "RIGHT", -x, 0)
+			x = x + b:GetWidth() + ACT_GAP
 		end
 	end
-	local room = tbl.pos and tbl.pos[1] and tbl.pos[1].w - 8 or INNER
-	r.full = data.text ~= "" and TextWidth(data.text) > room and data.text or nil
 end
 
 local COLUMNS = {
 	{ id = "text", title = "", flex = 1, text = function(d) return d.text end, value = function(d) return d.sortText end },
-	{ id = "when", title = "", width = WHEN_W, mono = true, text = function(d) return d.when end, value = function(d) return d.t or 0 end },
-	{ id = "acts", title = "", width = ACT_W, sortable = false, text = function() return "" end },
+	{ id = "when", title = "", width = 10, mono = true, text = function(d) return d.when end, value = function(d) return d.t end },
+	{ id = "acts", title = "", width = 10, sortable = false, text = function() return "" end },
 }
 
 local function Build()
 	-- the shell (#187): hidden at once (#192), title bar, close box, Esc (#174), scale (#182)
 	frame = W.Window(UIParent, WIDTH, HEIGHT, "mem_title", { name = "AzerothUnspokenJournal", point = { "CENTER", 0, 10 },
 		refresh = function() JournalFrame:Refresh() end })
-	-- the window closes (button, Esc, command): a question that was open is cancelled, the toast goes
+	-- the window closes (button, Esc, command): a question that was open is cancelled, the message goes
 	frame:SetScript("OnHide", function()
 		if frame.dialog:IsShown() then frame.dialog:Hide() end
-		frame.toast:Dismiss()
+		frame.snackbar:Dismiss()
 	end)
 
 	-- the introduction says what is kept and what never is: 12 units (#182)
-	frame.intro = Theme.NewText(frame, "Small", "text-2")
+	frame.intro = W.Text(frame, "Small", "text-2")
 	frame.intro:SetPoint("TOPLEFT", 16, -W.TOP)
 	frame.intro:SetWidth(INNER)
-	frame.intro:SetJustifyH("LEFT")
-	-- measures the texts of the rows and is never seen
-	frame.measure = Theme.NewText(frame, "Body", "text-1")
+	-- measures the buttons and the dates of a section, never shown
+	frame.measure = Theme.NewText(frame, "Button", "text-1")
 	frame.measure:Hide()
 
-	-- the sections: a 2-unit bar slides under the chosen one (UI-5); a click changes the section
 	frame.tabBar = W.Tabs(frame, {}, function(id)
 		if frame.syncing then return end
 		state.tab = id
@@ -521,42 +480,43 @@ local function Build()
 	end)
 	frame.tabBar:SetWidth(INNER)
 
-	-- the note of the section and the state of the memory: a line of its own under the tabs, above the table
-	frame.note = Theme.NewText(frame, "Small", "text-2")
+	-- what takes back to the list from a story or a song
+	frame.back = W.Button(frame, { kind = "text", height = W.HEIGHT.small, icon = "arrow_back", onClick = function()
+		local tab = CurrentTab()
+		local back = tab and tab.back and tab.back()
+		if back then back() end
+		JournalFrame:Refresh()
+	end })
+
+	-- the note of the section, or why the memory cannot be changed (#458): a line of its own above the list
+	frame.note = W.Text(frame, "Small", "text-2")
 	frame.note:SetWidth(INNER)
-	frame.note:SetJustifyH("LEFT")
 
-	frame.table = W.DataTable(frame, COLUMNS, { rowHeight = ROW_H, pool = 24, rowSetup = RowSetup, rowUpdate = RowUpdate })
-	tbl = frame.table
+	frame.table = W.DataTable(frame, COLUMNS, { rowHeight = ROW_H, rowSetup = RowSetup, rowUpdate = RowUpdate, emptyIcon = "history" })
+	frame.sheet = W.Sheet(frame, { onAction = RunAction })
 
-	frame.stats = Theme.NewText(frame, "Small", "text-2")
-	frame.stats:SetPoint("BOTTOMLEFT", 16, 56)
-	frame.stats:SetWidth(340)
-	frame.stats:SetJustifyH("LEFT")
+	frame.stats = W.Text(frame, "Small", "text-2")
+	frame.stats:SetPoint("BOTTOMLEFT", 16, 62)
+	frame.stats:SetWidth(INNER)
 	if frame.stats.SetWordWrap then frame.stats:SetWordWrap(false) end
 
-	frame.export = W.FlatButton(frame, "", 110, 24, function()
-		JournalFrame:ShowExport()
-	end)
-	frame.export:SetPoint("BOTTOMLEFT", 16, 16)
+	frame.export = W.Button(frame, { icon = "file_export", onClick = function() JournalFrame:ShowExport() end })
+	frame.export:SetPoint("BOTTOMLEFT", 16, 14)
 	-- "Forget everything" asks through the Dialog; a destructive action, so the danger style (#187)
-	frame.reset = W.FlatButton(frame, "", 170, 24, function()
+	frame.reset = W.Button(frame, { kind = "danger", icon = "delete_sweep", onClick = function()
 		frame.dialog:Ask({ title = NS:L("mem_reset_dlg_title"), text = NS:L("mem_reset_dlg_text"), confirm = NS:L("mem_reset"),
 			cancel = NS:L("dlg_cancel"), danger = true, onConfirm = function()
 				LM:Reset("all")
 				Say("mem_toast_reset")
 				JournalFrame:Refresh()
 			end })
-	end, "danger")
-	frame.reset:SetPoint("BOTTOMLEFT", 136, 16)
-	W.Tooltip(frame.reset, function() return NS:L(JournalFrame:MemoryLock() or "mem_reset_tip") end)
-	frame.close = W.FlatButton(frame, "", 110, 24, function() JournalFrame:Close() end)
-	frame.close:SetPoint("BOTTOMRIGHT", -16, 16)
+	end, tip = function() return NS:L(JournalFrame:MemoryLock() or "mem_reset_tip") end })
+	frame.reset:SetPoint("LEFT", frame.export, "RIGHT", 8, 0)
+	frame.close = W.Button(frame, { kind = "outlined", onClick = function() JournalFrame:Close() end })
+	frame.close:SetPoint("BOTTOMRIGHT", -16, 14)
 
 	frame.dialog = W.Dialog(frame, "AzerothUnspokenJournalDialog", { width = 440 })
-	frame.toast = W.Toast(frame)
-	frame.toast:ClearAllPoints()
-	frame.toast:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -16, 48)
+	frame.snackbar = W.Snackbar(frame)
 	NS.Windows:Register(frame)   -- #181: raised on a click, cascaded, the narrator steps aside
 end
 
@@ -564,20 +524,18 @@ end
 local function SyncTabs()
 	local bar = frame.tabBar
 	frame.syncing = true
+	bar:SetMoreText(NS:L("tab_more"))
 	local seen = {}
 	for _, t in ipairs(JournalFrame.tabs) do
 		seen[t.id] = true
-		bar:AddTab(t.id, NS:L(t.label))
+		bar:AddTab(t.id, NS:L(t.label), t.icon)
 		bar:SetTabText(t.id, NS:L(t.label))
 		bar:SetTabShown(t.id, true)
 	end
 	for id in pairs(bar.buttons) do
 		if not seen[id] then bar:SetTabShown(id, false) end
 	end
-	-- eight or more tabs with the names of a larger font take the room around their texts, never the window's width
-	bar:Fit(INNER)
-	local tab = CurrentTab()
-	if tab then bar:Select(tab.id) end
+	bar:Select(CurrentTab().id)
 	frame.syncing = false
 end
 
@@ -585,6 +543,64 @@ local function Plain(tab)
 	local p = tab.plain
 	if type(p) == "function" then p = p() end
 	return p == true
+end
+
+-- the width a text takes in a font, and a section's column of actions: its widest row
+local function Width(font, text)
+	frame.measure:SetFontObject(Theme.Font(font))
+	frame.measure:SetText(text)
+	return math.ceil(frame.measure:GetStringWidth() or 0)
+end
+local function ActionsWidth(list)
+	local widest, known = 0, {}
+	for _, item in ipairs(list) do
+		local w = 0
+		for _, a in ipairs(item.actions or {}) do
+			known[a.label] = known[a.label] or math.max(32, Width("Button", a.label) + 24)
+			w = w + known[a.label] + ACT_GAP
+		end
+		widest = math.max(widest, w)
+	end
+	return widest
+end
+
+-- the rows of a section in the table: the columns it has, the order this character gave it
+local function FillTable(tab, list, locked, fresh)
+	local t = frame.table
+	local data, hasWhen = {}, false
+	for i, item in ipairs(list) do
+		local words = tostring(item.text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""):gsub("|T.-|t *", "")
+		local when = item.t and item.t > 0 and item.t or nil
+		hasWhen = hasWhen or when ~= nil
+		data[i] = { text = item.text or "", sortText = words, t = when, when = when and LM.Stamp(when) or "", actions = item.actions or {},
+			locked = locked }
+	end
+	local acts = ActionsWidth(list)
+	COLUMNS[2].hidden, COLUMNS[2].width = not hasWhen, Width("Mono", "0000-00-00 00:00") + W.TABLE_GAP
+	COLUMNS[3].hidden, COLUMNS[3].width = acts == 0, acts
+	if fresh then
+		t:SetMemory("journal." .. tab.id)
+		t.emptyIcon:SetIcon(tab.icon or "history")
+	end
+	t:SetTitles({ text = NS:L("mem_col_text"), when = NS:L("mem_col_when") })
+	t:SetEmptyText(NS:L(tab.empty or "mem_empty"))
+	t:SetData(data, fresh)
+end
+
+-- a page read in its order: its lines as they are; the actions keep their words, and the ones that lose data their style
+local function FillSheet(tab, list, locked, fresh)
+	local lines = {}
+	for i, item in ipairs(list) do
+		local actions
+		for k, a in ipairs(item.actions or {}) do
+			actions = actions or {}
+			actions[k] = { label = a.label, tip = locked and NS:L(locked) or a.tip, disabled = locked ~= nil, kind = a.confirm and "danger" or "tonal",
+				fn = a.fn, confirm = a.confirm, warn = a.warn, done = a.done }
+		end
+		lines[i] = { text = item.text, kind = item.kind, indent = item.indent, actions = actions }
+	end
+	if #lines == 0 then lines[1] = { text = NS:L(tab.empty or "mem_empty"), kind = "body" } end
+	frame.sheet:SetLines(lines, fresh)
 end
 
 ---Redraws the window (if it is open).
@@ -595,59 +611,46 @@ function JournalFrame:Refresh()
 	SyncTabs()
 	local tab = CurrentTab()
 	local lock = self:MemoryLock()
-	local tabLock = tab and tab.memory and lock or nil
+	local locked = tab.memory and lock or nil
+	local list = tab.rows()
+	local plain, back = Plain(tab), tab.back and tab.back()
 
-	-- from the top: the introduction, the tabs under it (#182), the note (with the state of the memory), the table
-	local top = W.TOP + math.ceil(frame.intro:GetStringHeight() or 14) + 8
+	-- from the top: the introduction, the tabs under it (#182), the way back, the note, the list
+	local top = W.TOP + math.ceil(frame.intro:GetStringHeight() or 14) + 4
 	frame.tabBar:ClearAllPoints()
 	frame.tabBar:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
-	top = top + frame.tabBar:GetHeight() + 6
-	local note = tab and tab.note and NS:L(tab.note) or ""
-	if tabLock then note = W.Hex("warn") .. Theme.WithCue("warn", NS:L(tabLock)) .. "|r" .. (note ~= "" and ("\n" .. note) or "") end
-	frame.note:ClearAllPoints()
-	frame.note:SetPoint("TOPLEFT", 16, -top)
-	frame.note:SetText(note)
+	top = top + W.TAB_HEIGHT + 8
+	frame.back:SetShown(back ~= nil)
+	if back then
+		frame.back:SetText(NS:L("arc_tip_back"))
+		frame.back:ClearAllPoints()
+		frame.back:SetPoint("TOPLEFT", frame, "TOPLEFT", 8, -top)
+		top = top + W.HEIGHT.small + 4
+	end
+	local note = locked and NS:L(locked) or tab.note and not back and NS:L(tab.note) or ""
 	frame.note:SetShown(note ~= "")
-	if note ~= "" then top = top + math.ceil(frame.note:GetStringHeight() or 0) + 6 end
-	tbl:ClearAllPoints()
-	tbl:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
-	tbl:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -16, FOOT)
-
-	-- the rows of the section as the table's data
-	local list, data = tab and tab.rows() or {}, {}
-	local hasWhen, hasActions = false, false
-	for i, item in ipairs(list) do
-		local plainText = tostring(item.text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
-		local when = item.t and item.t > 0 and LM.Stamp(item.t) or ""
-		hasWhen = hasWhen or when ~= ""
-		hasActions = hasActions or (item.actions ~= nil and #item.actions > 0)
-		data[i] = { item = item, text = item.text or "", sortText = plainText:lower(), t = item.t, when = when, locked = tabLock }
+	if note ~= "" then
+		W.Say(frame.note, note, locked and "warn" or "text-2")
+		frame.note:ClearAllPoints()
+		frame.note:SetPoint("TOPLEFT", 16, -top)
+		top = top + math.ceil(frame.note:GetStringHeight() or 0) + 8
 	end
-	-- the columns the section has: the others give their room to the text
-	COLUMNS[2].width, COLUMNS[3].width = hasWhen and WHEN_W or 0, hasActions and ACT_W or 0
-	tbl:SetTitles({ text = NS:L("mem_col_text"), when = NS:L("mem_col_when") })
-	local plain = Plain(tab)
-	tbl:SetHeaderShown(not plain)
-	tbl:SetSortable(not plain)
-	tbl.heads[2]:SetShown(hasWhen and not plain)
-	tbl.heads[3]:Hide()
-	tbl:Layout()
-	tbl:SetEmptyText(NS:L("mem_empty"))
-	-- each section keeps the order the player chose; a view that is read in order has none
-	local same = shownTab == tab.id
-	if not same then
-		if shownTab then sorts[shownTab] = { tbl:GetSort() } end
-		tbl:ClearSort()
-	end
-	local keep = same and tbl:Backend() ~= "scrollbox" and tbl.offset or 0
-	tbl:SetData(data)
-	local saved = sorts[tab.id]
-	if not same and not plain and saved and saved[1] then tbl:SortBy(saved[1], saved[2]) end
-	if keep > 0 then tbl:SetOffset(keep) end
-	shownTab = tab.id
+	local shown, other = plain and frame.sheet or frame.table, plain and frame.table or frame.sheet
+	other:Hide()
+	shown:ClearAllPoints()
+	shown:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
+	shown:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -16, FOOT)
+	shown:Show()
+	-- another section or another page starts from its top; the same one stays where the player left it (#371)
+	local page = tab.id .. (back and "/" .. (selectedArc or selectedPiece or "") or "")
+	local fresh = page ~= shownPage
+	shownPage = page
+	if plain then FillSheet(tab, list, locked, fresh) else FillTable(tab, list, locked, fresh) end
 
+	-- #458: why "Forget everything" cannot be pressed, in the footer, whatever section is open
 	local st = LM:Stats()
-	frame.stats:SetText(NS:L("mem_summary", st.memories, st.permanent, st.places, st.flags))
+	if lock then W.Say(frame.stats, NS:L(lock), "warn")
+	else W.Say(frame.stats, NS:L("mem_summary", st.memories, st.permanent, st.places, st.flags), "text-2") end
 	frame.export:SetText(NS:L("mem_export"))
 	frame.reset:SetText(NS:L("mem_reset"))
 	frame.reset:SetEnabled(lock == nil)
@@ -701,84 +704,25 @@ end
 -- Export: a text to select and copy
 ---------------------------------------------------------------------------
 local EXPORT_W, EXPORT_H = 600, 440
-local BOX_W = EXPORT_W - 32 - 28   -- the scroll bar of the template sits right of the box
-local BOX_TOP, BOX_BOTTOM = 72, 52
-
--- The scrolling edit pattern (#192): the box is as tall as its text (measured, at least the visible area), so the
--- scroll frame scrolls exactly over the whole text, and the cursor stays in view while it moves.
-local function FitBox()
-	local f = exportFrame
-	f.measure:SetText(f.box:GetText() or "")
-	local h = math.ceil(f.measure:GetStringHeight() or 0) + 16
-	local view = f.scroll and f.scroll:GetHeight() or (EXPORT_H - BOX_TOP - BOX_BOTTOM)
-	if type(view) ~= "number" or view <= 0 then view = EXPORT_H - BOX_TOP - BOX_BOTTOM end
-	f.box:SetHeight(math.max(view, h))
-	if f.scroll and f.scroll.UpdateScrollChildRect then f.scroll:UpdateScrollChildRect() end
-end
 
 local function BuildExport()
 	exportFrame = W.Window(UIParent, EXPORT_W, EXPORT_H, "mem_export", { name = "AzerothUnspokenJournalExport" })
 	exportFrame:SetFrameStrata("FULLSCREEN_DIALOG")
-	exportFrame.help = Theme.NewText(exportFrame, "Small", "text-2")
+	exportFrame.help = W.Text(exportFrame, "Small", "text-2")
 	exportFrame.help:SetPoint("TOPLEFT", 16, -W.TOP)
 	exportFrame.help:SetWidth(EXPORT_W - 32)
-	exportFrame.help:SetJustifyH("LEFT")
-
-	-- the field the text sits in: a raised surface under the scroll frame
-	exportFrame.field = Theme.Slice(exportFrame, "rr_fill_8", "surface-2", "BACKGROUND")
-	exportFrame.field:SetPoint("TOPLEFT", exportFrame, "TOPLEFT", 12, -(BOX_TOP - 4))
-	exportFrame.field:SetPoint("BOTTOMRIGHT", exportFrame, "BOTTOMRIGHT", -12, BOX_BOTTOM - 4)
-	-- a multi-line box inside a scroll frame; without the standard template, the box alone
-	local scroll
-	pcall(function()
-		scroll = CreateFrame("ScrollFrame", "AzerothUnspokenJournalExportScroll", exportFrame, "UIPanelScrollFrameTemplate")
-	end)
-	exportFrame.scroll = scroll
-	local box = CreateFrame("EditBox", nil, scroll or exportFrame)
-	box:SetMultiLine(true)
-	box:SetAutoFocus(false)
-	-- the chat font covers every glyph a name can have; the theme gives it its colour
-	box:SetFontObject(ChatFontNormal or GameFontHighlight)
-	Theme.Text(box, "text-1")
-	box.auThemed = true
-	box:SetWidth(BOX_W)
-	-- measures the text in the font and width of the box, never shown
-	exportFrame.measure = exportFrame:CreateFontString(nil, "ARTWORK", "ChatFontNormal")
-	exportFrame.measure.auThemed = true   -- hidden, in the box's own font: it only measures
-	exportFrame.measure:SetWidth(BOX_W)
-	exportFrame.measure:Hide()
-	if scroll then
-		scroll:SetPoint("TOPLEFT", 16, -BOX_TOP)
-		scroll:SetPoint("BOTTOMRIGHT", -36, BOX_BOTTOM)
-		scroll:SetScrollChild(box)
-		box:SetScript("OnCursorChanged", function(_, _, y, _, h)
-			-- keeps the line of the cursor inside the visible area
-			local top, view = -(tonumber(y) or 0), scroll:GetHeight()
-			local cur = tonumber(scroll:GetVerticalScroll()) or 0
-			h = tonumber(h) or 14
-			if type(view) ~= "number" then return end
-			if top < cur then scroll:SetVerticalScroll(top)
-			elseif top + h > cur + view then scroll:SetVerticalScroll(top + h - view) end
-		end)
-	else
-		box:SetPoint("TOPLEFT", 16, -BOX_TOP)
-	end
 	-- read only: what is typed is put back as it was, so it can only be selected and copied
-	box:SetScript("OnTextChanged", function(self, byUser)
-		if byUser and exportFrame.text then
-			self:SetText(exportFrame.text)
-			self:HighlightText()
-		end
-	end)
-	box:SetScript("OnEscapePressed", function() exportFrame:Hide() end)
-	exportFrame.box = box
-	exportFrame.close = W.FlatButton(exportFrame, "", 110, 24, function() exportFrame:Hide() end)
-	exportFrame.close:SetPoint("BOTTOMRIGHT", -16, 16)
-	-- the toast says the text is ready (UI-5); it sits at the left of the footer, the Close button is at the right
-	exportFrame.toast = W.Toast(exportFrame)
-	exportFrame.toast:ClearAllPoints()
-	exportFrame.toast:SetPoint("BOTTOMLEFT", exportFrame, "BOTTOMLEFT", 16, 6)
-	exportFrame:HookScript("OnHide", function() exportFrame.toast:Dismiss() end)
+	exportFrame.area = W.TextArea(exportFrame, { width = EXPORT_W - 32, height = EXPORT_H - 84 - 64, readOnly = true,
+		onEscape = function() exportFrame:Hide() end })
+	exportFrame.area:SetPoint("TOPLEFT", 16, -84)
+	exportFrame.box = exportFrame.area.edit
+	exportFrame.close = W.Button(exportFrame, { kind = "outlined", onClick = function() exportFrame:Hide() end })
+	exportFrame.close:SetPoint("BOTTOMRIGHT", -16, 14)
+	-- the message that the text is ready sits at the left of the footer: it never covers the text to copy
+	exportFrame.snackbar = W.Snackbar(exportFrame)
+	exportFrame.snackbar:ClearAllPoints()
+	exportFrame.snackbar:SetPoint("BOTTOMLEFT", exportFrame, "BOTTOMLEFT", 16, 8)
+	exportFrame:HookScript("OnHide", function() exportFrame.snackbar:Dismiss() end)
 end
 
 ---Opens the window with a text, already selected, ready for Ctrl+C: the journal, or what other modules pass (the
@@ -795,19 +739,14 @@ function JournalFrame:ShowExport(text, titleKey)
 			return false
 		end
 	end
-	text = text or LM:ExportText()
-	exportFrame.text = text
 	exportFrame.titleKey = titleKey or "mem_export"
 	exportFrame.title:SetText(NS:L(exportFrame.titleKey))
 	exportFrame.help:SetText(NS:L("mem_export_help"))
 	exportFrame.close:SetText(NS:L("mem_close"))
-	exportFrame.box:SetText(text)
 	exportFrame:Show()
-	FitBox()
-	if exportFrame.scroll and exportFrame.scroll.SetVerticalScroll then exportFrame.scroll:SetVerticalScroll(0) end
-	exportFrame.box:HighlightText()
-	exportFrame.box:SetFocus()
-	exportFrame.toast:Say(NS:L("mem_toast_export"), "ok")
+	exportFrame.area:SetText(text or LM:ExportText())
+	exportFrame.area:SelectAll()
+	exportFrame.snackbar:Say(NS:L("mem_toast_export"))
 	return true
 end
 
