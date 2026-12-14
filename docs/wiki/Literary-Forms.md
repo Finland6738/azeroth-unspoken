@@ -63,7 +63,7 @@ You can also share a piece you heard before: open it in the **Songbook** page of
 |---|---|---|---|
 | **The Bard's box** | on | Settings > Narrator | `/au bard on\|off` (off: songs and verses appear in the inner voice, as before) |
 | **Share button** | on | Settings > Narrator | `/au bard share on\|off` (off: no Share bar, no Share row in the songbook) |
-| **Share on** | /say | Settings > Narrator, or the chip of the Share bar | `/au bard channel say\|emote` |
+| **Share on** | /say | Settings > Narrator, or the menu of the Share bar | `/au bard channel say\|emote` |
 | How often pieces come | rare | Settings > Narrator, **Literary forms** | `/au literary never\|rare\|normal` |
 
 `/au bard` alone shows the three settings. `/au bard sing [say|emote]` shares the last Bard piece shown, `/au bard next` sends the next verse (a typed command counts as a click), `/au bard stop` ends a share.

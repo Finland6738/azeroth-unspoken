@@ -53,7 +53,7 @@ local function Fresh()
 	for k in pairs(NS.db.modules) do NS.db.modules[k] = (k ~= "audio") end
 	NS.db.literary.frequency = "rare"
 	NS.db.output.privateNarrator = true
-	NS.db.output.npcDialogues = false
+	NS.db.npcAlive.autoOffer = false
 	P.target, P.npc, P.party, P.group, P.raid, P.pet, P.nameplates = nil, nil, nil, false, false, nil, nil
 	P.zone, P.subzone, P.combat, P.dead, P.hp, P.hpMax, P.mapID = "Elwynn Forest", "", false, false, 100, 100, 1429
 	P.instance, P.instanceType = false, nil

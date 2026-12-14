@@ -8,24 +8,43 @@ pretends to be a train or moos, without typing `/dance` in the chat box.
 *Illustrative mockup, not an in-game screenshot: the wheel held, the cursor towards Dance.*
 
 > **Not yet tried in the game.** The wheel is built and tested offline only. How the game reports the key, which emotes it
-> lists, the sounds, the size of the wheel at your interface scale, its look and its animations are all still to be checked
+> lists, the sounds, the size of the wheel at your interface scale, its look, its animations, the way with one press, the controller and free look are all still to be checked
 > in the game client. If something does not work, see [[Reporting Bugs and Feedback|Reporting-Bugs-and-Feedback]].
 
 ## How it works
 
 1. **Hold** the wheel's key. A round, semi-transparent wheel appears **at the mouse cursor**, with eight emotes around it.
-2. **Move the mouse** towards an emote. Only the direction counts, not the distance: the slice in that direction lights up,
+2. **Move the mouse** towards an emote. Only the direction counts, not the distance: the whole slice in that direction is coloured,
    with a soft tick, and its name and command are written under the wheel (for example *Dance /dance*).
-3. **Let go** of the key. Your character plays the lit emote, with a short confirmation sound, and the wheel fades away.
+3. **Let go** of the key. Your character plays the lit emote, with a short confirmation sound. A round mark shows what you chose for a moment, then the wheel
+   fades away. The next time you open it, until you log out, the mark is still on that emote.
 
 To **cancel**, move back to the centre (the circle with a cross; the text under the wheel says *Cancel*) and let go there.
 Nothing is played.
 
-Nothing is lit until you have moved the mouse. Near a screen edge the wheel is kept on the screen, so it may open a little away from the cursor: a quick tap of the key there plays nothing, and once you move, the lit slice is the one under the cursor on the wheel you see.
+If you open it **while you turn the camera** with the right button, the wheel ends that, so the mouse is free to point.
+
+Nothing is lit until you have moved the mouse. Near a screen edge the wheel is kept on the screen, with the name written under it, so it may open a little away from the cursor: a quick tap of the key there plays nothing, and once you move, the lit slice is the one under the cursor on the wheel you see.
 
 ![Illustrative mockup: the cursor in the centre, nothing lit](../design/mockups/png/emote-wheel-cancel.png)
 
 *Illustrative mockup, not an in-game screenshot: released here, the wheel closes and plays nothing.*
+
+## Press, then choose
+
+If holding a key is uncomfortable, set **How it works** to **Press, then choose** in **Settings > Emote wheel**. One press of the key opens the
+wheel and it stays open:
+
+- **click** an emote to play it, or press its **number**: 1 is the emote at the top, then clockwise up to 9, and 0 is the tenth;
+- the **centre**, **Esc**, the **right button** of the mouse or the key again close it and play nothing.
+
+Only in this way the wheel takes the mouse, and only over its own circle. During a fight the game lets no addon keep a key, so the
+numbers stay your action bar's: use the mouse.
+
+**With a controller** the right stick points at an emote, in both ways of use; then let go of the wheel's key (or press it again, with *Press,
+then choose*). The addon only reads the stick, so the camera turns with it: the game gives no safe way to stop that.
+
+## What the others see
 
 The emote is the game's own: the same as typing its command. Like `/dance`, it is seen by the players around you, and some
 emotes say something different when you have a target (`/bow` to your target, for example). The wheel never sends chat
@@ -91,9 +110,10 @@ All of them are in **Settings > Emote wheel**, in three cards (*Key and opening*
 | Setting | Default | What it does |
 |---|---|---|
 | Key, Use the middle mouse button, Free the middle mouse button | none | which key opens the wheel now; the middle mouse button, after a second click (see above) |
+| How it works | Hold and release | hold the key and let go to play, or one press and then a click or a number (see [above](#press-then-choose)) |
 | Hold before opening | 0 ms | 0 opens the wheel the moment you press the key. Up to 500 ms: a short click then does nothing, and only a held key opens the wheel |
 | Cancel zone | 30 | the size of the centre circle where letting go cancels, from 16 to 80 |
-| Emote names | on | the name under each icon; off, only the icons |
+| Emote names | on | the name under each icon; off, only the icons. The wheel grows a little for long names; one that still does not fit is whole under the wheel |
 | Sounds | on | the tick when the lit slice changes and the confirmation sound |
 | Number of slices | 8 | from 4 to 12 emotes on the wheel; a wheel with more slices is a little wider |
 | Slice to change, Its emote, Or type one | | which emote each slice of the preset shown holds (see above) |

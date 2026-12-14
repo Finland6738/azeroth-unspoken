@@ -287,7 +287,7 @@ livello non è mai candidata.
 ### 11.1 Le risposte di corteggiamento nella finestra del dialogo
 
 Mockup: `romance-dialogue-flirt` (e `romance-refusal`). La finestra del dialogo (`UI/DialogueFrame.lua`, larga 380)
-guadagna un tipo di FlatButton **romance**: la superficie del pulsante secondario, un bordo di 1 unità in
+guadagna un tipo di pulsante **romance** (da UI-AC4 un `W.WideButton`, con le parole che iniziano da sinistra): la superficie del pulsante secondario, un bordo di 1 unità in
 `voice-romance`, il cuore del foglio di icone (14 unità, `voice-romance`) 6 unità prima dell'etichetta centrata,
 l'etichetta in inchiostro `voice-romance` (o `text-1` quando la prova di contrasto non passa, come per le voci). Il suggerimento:
 *Una risposta romantica: %s può accoglierla, restare freddo o rifiutare.*; con un amato: *... L'amato potrebbe venirlo a
@@ -327,7 +327,7 @@ modulo):
 | Testi espliciti (18+) | pulsante che mostra *No*, *Leggi l'avviso...*, *Clicca di nuovo per confermare*, *Sì* (gli stati del consenso) | No |
 | Pacchetto 18+ | testo di stato: *non installato* / *installato, non caricato* / *caricato* | — |
 
-La conferma è la finestra di dialogo del client (StaticPopup), come per gli altri consensi.
+La conferma è il dialogo dell'addon sopra la finestra, come per gli altri consensi (`Core/Consent.lua`; fino a UI-AC4 lo StaticPopup del client).
 
 ### 11.4 Finestra Relazioni e diario
 

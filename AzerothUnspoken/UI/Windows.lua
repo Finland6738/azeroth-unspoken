@@ -59,6 +59,16 @@ function Windows:Raise(frame)
 	seq = seq + 1
 	frame.auRaised = seq
 	if frame.Raise then frame:Raise() end
+	if NS.Narrator and NS.Narrator.UpdateLayer then NS.Narrator:UpdateLayer() end   -- the box that must stay on top stays there
+end
+
+---Whether a click anywhere in a window raises it (the client does it for a toplevel frame): not while the narrator's box has to stay on
+---top of one (Narrator:UpdateLayer). A window that opens is raised all the same.
+---@param on boolean
+function Windows:SetRaising(on)
+	for _, w in ipairs(self.list) do
+		if w.SetToplevel then w:SetToplevel(on) end
+	end
 end
 
 ---@return table? frame the window raised last among the open ones
@@ -110,7 +120,8 @@ function Windows:Register(frame)
 	for _, w in ipairs(self.list) do if w == frame then return end end
 	table.insert(self.list, frame)
 	frame:SetFrameStrata(self.STRATA)
-	if frame.SetToplevel then frame:SetToplevel(true) end   -- the client raises a clicked toplevel frame by itself
+	-- the client raises a clicked toplevel frame by itself
+	if frame.SetToplevel then frame:SetToplevel(not (NS.Narrator and NS.Narrator.holdsTop)) end
 	local point, _, relPoint, x, y = frame:GetPoint()
 	if type(x) == "number" and type(y) == "number" then frame.auHome = { point, relPoint, x, y } end
 	frame:HookScript("OnShow", function() Windows:Opened(frame) end)

@@ -71,12 +71,12 @@ These pieces are private: they are never offered for chat. A song, verse or tale
 
 - **Just play.** Lines come by themselves. Their frequency depends on [[intensity|Intensity-and-Depth]].
 - **Move the box.** Drag it with the mouse. Lock it in place in **[[Settings|Settings#narrator]] > Narrator** (**Position locked**). Put it back with `/au narrator reset`.
-- **Windows never hide it, and it never hides them.** While the addon's window (the journal, Relationships, the soul, the settings), the setup guide or the NPC dialogue covers the place of the box, the box steps out beside it: below, above, or at one side. When there is no room on any side, the main window gives it a **strip at its own bottom edge** for as long as a line is on screen, and the page above gets a little shorter. The box goes back to your own place afterwards; the place you chose is never changed. While it shows a chat proposal or the guide's test line it is above every window.
+- **Windows never hide it, and it never hides them.** While the addon's window (the journal, Relationships, the soul, the settings), the setup guide or the NPC dialogue covers the place of the box, the box steps out beside it: below, above, or at one side. When there is no room on any side, the main window gives it a **strip at its own bottom edge** for as long as a line is on screen, and the page above gets a little shorter. The box goes back to your own place afterwards; the place you chose is never changed. When even that is not possible, a chat proposal and the guide's test line stay on top of the addon's own window. The box is **never over the game's own menu, its confirmation boxes or the map**, also while a proposal waits.
 - **Pause at once.** Click the pause button (two bars) on the box or in the title bar of the addon's window, hold Shift and click the speak button, use the pause key, or type `/au pause`. Again to resume. A pause **freezes** what is on screen, like the pause of a player: the line stays, its time stops, the verses of a song stop where they were, a waiting proposal stops counting down, the lines held behind it wait, and **nothing is sent to chat** (the Send button and the speak key say the narrator is paused). **Resume continues the same line** with the time it had left, then the held lines follow. The pause lasts until you resume it or log out; after **ten minutes** the frozen line belongs to another moment, so Resume clears it instead (a text you had written in the proposal is said in the chat frame, never lost silently). While paused, the pause button shows a triangle (*Resume*), the speak button is dimmed and shows **Paused** under it, and the box's label says *paused*. A line you ask for while paused (the speak key with nothing waiting) shows at once, whole, and stays until you resume. A Bard share in chat stops when you pause, and does not start again by itself.
 - **Use the keyboard.** Every action has a key you can bind (none by default): speak, another line, discard, edit, next channel, pause, history, the parts of the addon's window (journal, Relationships, soul, settings) and the NPC answers. See [[Commands Reference|Commands#key-bindings]].
 - **Keep a line on screen.** Put the mouse over the box: the line stays as long as the mouse is there (the time line stops just before its end), and a waiting chat proposal stops counting down.
-- **Read again.** Click the history button (three lines) on the box, or type `/au narrator history`, to see recent lines. The history has the same dark surface as the box and follows its text size. Close it with its **x** or with **Esc**. Drag it by its top strip (the dots) to put it somewhere else: from then on it keeps that place and stays open when the box hides; until you drag it, it sits above the box and hides with it. `/au narrator reset` puts both back.
-- **Hide a line.** Click the **x** button. It only hides the box: a waiting chat proposal is **not** discarded. It comes back with the next line, and the speak key first shows it again (a second press sends it), so nothing is ever sent that is not on screen. To throw a proposal away, use **Discard** in its bar.
+- **Read again.** Click the history button (the clock) on the box, or type `/au narrator history`, to see recent lines. The history has the same dark surface as the box and follows its text size. Close it with its **x** or with **Esc**. Drag it by its top strip (the dots) to put it somewhere else: from then on it keeps that place and stays open when the box hides; until you drag it, it sits above the box and hides with it. `/au narrator reset` puts both back.
+- **Hide a line.** Click the crossed eye. It only hides the box: a waiting chat proposal is **not** discarded. It comes back with the next line, and the speak key first shows it again (a second press sends it), so nothing is ever sent that is not on screen. To throw a proposal away, use **Discard** in its bar.
 - **Ask for a line.** Use the speak key, the speak button or a command such as `/au muse`. See the [[Commands Reference|Commands]].
 
 ## Commands
@@ -112,17 +112,17 @@ They are in **Settings > Narrator**, with the [[intensity|Intensity-and-Depth]],
 
 - A semi-transparent box with rounded corners near the bottom centre of the screen (dark in Nebula and Accord, light in Aurora),
   with a thin bar in the voice's colour on its left edge (or the mark you chose). It fades in for a moment (not with **Animations** off).
-- At the top of the box, the voice: *Narrator*, *Inner voice*, *Character* or *NPC*. The top strip grows with the text
-  size, so a large label never runs under the buttons or into the line.
+- At the top of the box, the voice: *Narrator*, *Inner voice*, *Character* or *NPC*. The name, the icons, the
+  buttons and the editor grow with the text size you choose, so nothing runs over anything else.
 - The line, in the voice's colour (in the ordinary text colour where the voice's colour would be harder to read over
   the scene behind a thin box). It stays long enough to be read; a **thin time line** in the voice's colour along the
   bottom edge shows how long it has left, and when it runs out the box goes at once. The darkness of the box is a
   setting, applied once, and the text is never faded by it.
-- Three quiet icon buttons at the top right, light grey until you point at them: **pause** (two bars; a triangle while
-  paused), **history** (three lines) and **x** (hide). Each is a 24-unit square, with a little space between them.
-- When a chat proposal is waiting, a bar appears under the line: on the left a **chip** with the channel (click it to
-  change channel), then a quiet **Discard**, **Another**, **Edit**, **To chat** and **Send**, the one coloured button
-  (the theme's accent), which also shows the speak key when you have bound one. The label says *proposal* and counts down the seconds it
+- Three quiet icon buttons at the top right: **pause** (two bars; a triangle while paused), **history** (a clock) and **hide**
+  (a crossed eye). Each has its name in a tooltip.
+- When a chat proposal is waiting, a bar appears under the line: on the left a **menu** with the channels you can use now,
+  then **Discard**, **Another**, **Edit**, **To chat** and **Send**, the one coloured button
+  (the theme's accent), which also shows the speak key when you have bound one and there is room for it. With a large text the buttons take two rows. The label says *proposal* and counts down the seconds it
   still waits. See [[Chat Gateway]].
 - While a proposal waits, it stays in the box: other lines (a thought, a story notice) go to the history at once, the label says how many (for example *+1 in history*), and they come to the box after you send or discard the proposal, or when it expires. A line kept waiting more than two minutes stays only in the history.
 - Now and then a discreet notice, for example when a [[personal story|Story-Arcs]] can begin. It stays as long as any other line and is kept in the history.

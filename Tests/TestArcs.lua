@@ -45,7 +45,7 @@ local function Fresh()
 	for k in pairs(NS.db.modules) do NS.db.modules[k] = (k ~= "audio") end
 	NS.db.arcs.maxActive = 2
 	NS.db.output.privateNarrator = true
-	NS.db.output.npcDialogues = false     -- il dialogo ambientale non deve offrirsi sopra le prove degli archi
+	NS.db.npcAlive.autoOffer = false     -- il dialogo ambientale non deve offrirsi sopra le prove degli archi
 	TRP3_API, AddOn_TotalRP3 = nil, nil
 	P.target, P.npc, P.party, P.group, P.raid, P.cinematic = nil, nil, nil, false, false, false
 	P.zone, P.subzone, P.combat, P.dead, P.hp, P.hpMax, P.resting, P.mapID = "Durotar", "", false, false, 100, 100, false, nil

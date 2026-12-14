@@ -2,6 +2,9 @@
 
 - Status: Accepted (built in one pull request; nothing of it has been tried in the game client)
 - Date: 2026-11-24 (the owner's request of the same day, after the UI-ECO migration and release 0.3.0)
+- Update of 2026-12-14 (step UI-AC4, issue #504): hold and release stays the default. A setting of the player, *Press, then choose*
+  (`ui.wheel.mode`), keeps the wheel open after one press: only then does it take the mouse, over its own disc, and, outside a fight, the keys
+  1 to 9 and 0. The right stick of a controller is read, never taken. See the [spec](../specs/ui-style.md), section 7.5.
 
 ## Context
 

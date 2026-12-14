@@ -3,11 +3,10 @@ the two first themes and every window of the addon in Nebula and in Aurora, each
 a small set in the Accord theme and the colour-vision modes (LOOKS below; the whole set in three themes is step UI-AC5).
 
 Adapted from the sister addon's tools/make_mockups.py (same owner, GPL-3.0-or-later): an HTML page per scene, built on
-tools/mockup_lib.py (the tokens of UI/Theme.lua, the widgets of UI/Widgets.lua, the texts of the locale files) and on the
-windows of docs/design/mockups/tools/components.py, rendered by headless Chrome or Edge and saved as WebP with Pillow.
-Since UI-AC2 the windows that are on the new widget kit (journal, relationships, character soul, guide, settings, NPC dialogue)
-and the kit itself are not drawn by hand: tools/ui_render.py runs the addon's own Lua in the mock client and draws the frames it
-makes. The narrator, the Bard, the emote wheel and the colour-vision page are still the drawn ones, until UI-AC4 and UI-AC5.
+tools/mockup_lib.py (the tokens of UI/Theme.lua, the texts of the locale files), rendered by headless Chrome or Edge and saved as WebP with Pillow.
+Since UI-AC2 the windows, and since UI-AC4 the narrator, the Bard, the romance popup, the emote wheel, the voice marks and the
+colour-vision page too, are not drawn by hand: tools/ui_render.py runs the addon's own Lua in the mock client and draws the frames it
+makes. Only the swatches of the design system are HTML.
 Nothing has run in the WoW client yet, so every image carries a strip that says "mockup, not an in-game screenshot".
 Invented characters; original shapes and icons; the only pictures are the addon's own logo and the NEBULA community logo
 of assets/ (used with its owner's permission). Never Blizzard art.
@@ -38,13 +37,12 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, KIT)
 
 import mockup_lib as M  # noqa: E402
-import components as C  # noqa: E402
 import ui_render as U  # noqa: E402
 from mockkit import scene_svg  # noqa: E402
 
 W, H, STRIP = 1200, 800, 34
 LANGS = ("en", "it")
-THEMES = ("nebula", "aurora")
+THEMES = ("nebula", "aurora", "accord")
 PLAYER = "Elyra"   # invented
 LINE = {"en": "stands still a moment as the light drains from between the trunks and the wood fills with crickets.",
         "it": "resta un momento immobile mentre la luce si ritira tra i tronchi e il bosco si riempie di grilli."}
@@ -66,6 +64,8 @@ _clients = {}
 DATA = """
 local LM, R = NS.LivingMemory, NS.Relationships
 FAKE_EPOCH = 1794000000
+NS.db.intensity = 0   -- no line of its own gets in a picture
+ChatFrame_OpenChat = function() end
 NS.db.ui.animations = true
 GetRealmName = function() return "Moonwake" end
 GetNormalizedRealmName = GetRealmName
@@ -95,7 +95,7 @@ NS.Personality:ToggleTopic("blood")
 """
 
 
-def ui(lang, theme, code, roots):
+def ui(lang, theme, code, roots, vision="normal"):
     """The frames `roots` as the addon's own Lua makes them, after `code`; every other window is closed first."""
     if lang not in _clients:
         _clients[lang] = U.Client(lang, W, H)
@@ -105,8 +105,10 @@ def ui(lang, theme, code, roots):
 for _, w in ipairs(NS.Widgets.windows) do if not w.auRect then w:Hide() w:ClearAllPoints() w:SetPoint('CENTER') end end
 NS.Widgets.Menu.Hide() NS.db.ui.textSize, NS.db.ui.railLabels = "normal", false NS.Theme.SetupFonts() NS.MainWindow:ResetPosition()
 if NS.Shell.snackbar then NS.Shell.snackbar:Dismiss() end
-NS.SettingsFrame.panel:Hide() NS.DialogueFrame:Hide() NS.Widgets.HideTip() if KIT then KIT:Hide() end""")
-    c.look(theme)
+NS.SettingsFrame.panel:Hide() NS.DialogueFrame:Hide() NS.Widgets.HideTip() if KIT then KIT:Hide() end if STATES then STATES:Hide() end
+NS.Consent:Reset() NS.RomanceFrame.state = nil NS.RomanceFrame:GetFrame():Hide() NS.EmoteWheel:Cancel(true) NS.Narrator.historyFrame:Hide() NS.Gateway:Discard() NS.Bard:Stop("stop")
+NS.db.ui.narrator.fontSize, NS.db.ui.dialogue.fontSize, NS.db.ui.narrator.voiceMark, NS.db.ui.narrator.pos = 14, 13, "bar", nil NS.Narrator:ApplySettings() NS.Narrator:Clear()""")
+    c.look(theme, vision)
     c.run(code)
     return f'<div class="ui" style="position:absolute;left:0;top:0;width:{W}px;height:{H}px">{c.body(roots)}</div>'
 
@@ -179,11 +181,51 @@ def design_system(lang, theme):
     return f'<div class="abs" style="left:0;top:0;width:{W}px;height:{H}px;background:var(--bg)"></div>' + board + ui(lang, theme, KIT, "KIT")
 
 
+def lua(text):
+    """A text as a Lua string."""
+    return '"' + text.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
+
+
+def box(lang, theme, x, y, speaker, text, proposal=False, code="", mark="bar", size=14, vision="normal", more=""):
+    """The narrator box at x, y (from the bottom left) with a line, or a proposal of the character for /say; `code` after it."""
+    say = (f'NS.db.chat.mode, NS.db.chat.pendingSeconds = "CONFIRM_TO_SEND", 30 NS.Gateway:Propose({{ text = {lua(text)}, form = "say", event = "muse", speaker = "{speaker}" }}, {{ player = "{PLAYER}" }}, {{}})'
+           if proposal else f'NS.Narrator:Present({{ speaker = "{speaker}", display = {lua(text)} }})')
+    return ui(lang, theme, f"""NS.db.ui.narrator.voiceMark, NS.db.ui.narrator.fontSize, NS.db.ui.narrator.alpha = "{mark}", {size}, 0.85
+NS.db.ui.narrator.pos = {{ "BOTTOMLEFT", "BOTTOMLEFT", {x}, {y} }} NS.Narrator:ApplySettings() {say}
+NS.Narrator.elapsed = 2 NS.Narrator:UpdateTimeLine() {code}""", "NS.Narrator:GetFrame()" + more, vision)
+
+
+# the Speak button beside the box
+BUTTON = ("local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('BOTTOMLEFT', UIParent, 'BOTTOMLEFT', %d, %d) NS.UpdateButton() ")
+
+
 def narrator_scene(lang, theme):
-    return (C.narrator(380, 420, "narrator", f"{PLAYER} {LINE[lang]}", lang=lang, theme=theme)
-            + C.narrator(380, 300, "inner", INNER[lang], lang=lang, theme=theme)
-            + C.narrator(380, 110, "character", f"«{GREET[lang]}»", lang=lang, proposal="SAY", left_s=18, theme=theme)
-            + C.speak_button(waiting=True, left=840, top=H - 110 - 36, theme=theme))
+    """Three voices, the proposal with its bar, the same with its editor open, the menu of the channel, the Speak button."""
+    edit = "NS.Narrator:OpenEditor()"
+    menu = "NS.Narrator:GetFrame().channelBtn:Open()"
+    return (box(lang, theme, 120, 620, "narrator", f"{PLAYER} {LINE[lang]}")
+            + box(lang, theme, 120, 490, "inner", INNER[lang])
+            + box(lang, theme, 120, 360, "npc", NPC[lang])
+            + box(lang, theme, 120, 180, "character", GREET[lang], True, BUTTON % (572, 180), more=", AzerothUnspokenButton")
+            + box(lang, theme, 660, 560, "character", GREET[lang], True, edit)
+            + box(lang, theme, 660, 330, "character", GREET[lang], True, "IsInGroup = function() return true end IsInGuild = IsInGroup NS.Narrator:Refresh() " + menu
+                  + " IsInGroup, IsInGuild = nil, nil", more=", AzerothUnspokenMenu"))
+
+
+def large_scene(lang, theme):
+    """#503: the largest text of the narrator and of the NPC dialogue: the buttons, the header and the icons follow it."""
+    return (box(lang, theme, 80, 420, "character", GREET[lang], True, size=28)
+            + box(lang, theme, 80, 60, "inner", INNER[lang], size=28)
+            + dialogue(lang, theme, 660, 60, size=24))
+
+
+def history_scene(lang, theme):
+    """The narrator's history over the box, and the tooltip of the Speak button."""
+    lines = ", ".join(f'{{ "{who}", {lua(text)} }}' for who, text in (("narrator", f"{PLAYER} {LINE[lang]}"), ("inner", INNER[lang]), ("npc", NPC[lang]), ("character", GREET[lang])))
+    return box(lang, theme, 200, 200, "inner", INNER[lang], code=f"""NS.Narrator.history = {{}} for i, l in ipairs({{ {lines} }}) do
+table.insert(NS.Narrator.history, {{ time = "21:4" .. i, speaker = l[1], text = l[2], sentTo = l[1] == "character" and "SAY" or nil }}) end
+NS.db.ui.narrator.historyPos = nil NS.Narrator:ToggleHistory() """ + BUTTON % (760, 330)
+               + "b.scripts.OnEnter(b)", more=", NS.Narrator.historyFrame, AzerothUnspokenButton, " + TIP)
 
 
 WINDOW = "AzerothUnspokenWindow"
@@ -266,46 +308,93 @@ def menu_scene(lang, theme):
 
 
 def marks_scene(lang, theme):
-    """The four marks of the voice (ui.narrator.voiceMark), each on three voices; the character proposes a line."""
-    say = {"narrator": f"{PLAYER} {LINE[lang]}", "inner": INNER[lang], "character": f"«{GREET[lang]}»"}
+    """The four marks of the voice (ui.narrator.voiceMark), each on a line and on a proposal of the character."""
     out = ""
-    for i, mark in enumerate(C.MARKS):
-        x, y = (120, 640)[i % 2], (420, 24)[i // 2]
-        out += M.text(T(lang, "voicemark_" + mark), "H1", None, extra=";color:#fff;text-shadow:0 1px 3px #000", left=x, top=H - y - 340)
-        for k, who in enumerate(("narrator", "inner")):
-            out += C.narrator(x, y + 218 - k * 100, who, say[who], lang=lang, theme=theme, mark=mark)
-        out += C.narrator(x, y, "character", say["character"], lang=lang, proposal="SAY", left_s=18, theme=theme, mark=mark)
+    for i, mark in enumerate(("bar", "small", "large", "band")):
+        x, y = (120, 640)[i % 2], (430, 60)[i // 2]
+        out += M.text(T(lang, "voicemark_" + mark), "H1", None, extra=";color:#fff;text-shadow:0 1px 3px #000", left=x, top=H - y - 310)
+        out += box(lang, theme, x, y + 170, "inner", INNER[lang], mark=mark)
+        out += box(lang, theme, x, y, "character", GREET[lang], True, mark=mark)
     return out
 
 
+# the states of the widgets, on a card of their own
+STATES = """
+if not STATES then
+	local W = NS.Widgets
+	STATES = CreateFrame("Frame", nil, UIParent)
+	STATES:SetSize(440, 300) STATES:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 90, -60)
+	local card = W.Card(STATES, { width = 440, height = 300, title = NS:L("opt_vision"), icon = "palette" }) card:SetPoint("TOPLEFT")
+	local function At(w, x, y) w:SetPoint("TOPLEFT", card, "TOPLEFT", x, -y) return w end
+	STATES.seg = At(W.Segmented(card, { { id = "normal", text = NS:L("vision_normal") }, { id = "rg", text = NS:L("vision_rg") }, { id = "by", text = NS:L("vision_by") } }), 16, 56)
+	local x = 16
+	STATES.badges = {}
+	for i, b in ipairs({ { "soul_src_trp3", "ok" }, { "paused_badge", "warn" }, { "mem_reset", "err" } }) do
+		STATES.badges[i] = At(W.Badge(card, NS:L(b[1]), b[2]), x, 108)
+		x = x + 130
+	end
+	W.Say(At(W.Text(card, "Body", "text-2"), 16, 148), NS:L("rel_toast_added", "Mirelle"), "ok")
+	W.Say(At(W.Text(card, "Body", "text-2"), 16, 174), NS:L("narrator_paused"), "warn")
+	W.Say(At(W.Text(card, "Body", "text-2"), 16, 200), NS:L("gw_bytes_over", 301, 255), "err")
+end
+STATES.seg:Select("%s") STATES:Show()
+"""
+
+
 def vision_scene(lang, theme, vision):
-    """Colour vision (spec section 8): the places where a state has a colour, in one mode: the Paused badge on the world,
-    the byte counter over the limit, the badges, a toast; and the chooser in Settings."""
-    long_ = (GREET[lang] + " ") * 7
-    def b(key, tone):
-        return M.badge(T(lang, key), tone, vision=vision)
-    def words(tone, key, *a):
-        return f'<div class="f-Body" style="color:var(--{tone});margin-top:10px">{M.cue(tone, vision)}{M.esc(T(lang, key, *a))}</div>'
-    card = M.section(420, 250, T(lang, "opt_vision"), '<div class="abs" style="left:16px;top:50px">'
-                     + M.segmented([(v, T(lang, "vision_" + v)) for v in ("normal", "rg", "by")], vision, inline=True).replace('style="', 'style="width:max-content;', 1)
-                     + f'<div style="display:flex;gap:8px;margin-top:16px">{b("soul_src_trp3", "ok")}{b("paused_badge", "warn")}{b("mem_reset", "err")}</div>'
-                     + words("ok", "arc_detail_chosen", "I will help you." if lang == "en" else "Ti aiuterò.")
-                     + words("warn", "narrator_paused") + words("err", "gw_bytes_over", 301, 255) + "</div>", left=90, top=60)
-    toast = M.toast(T(lang, "mem_toast_deleted"), "ok", vision=vision, left=700, top=80)
-    return (card + toast
-            + C.narrator(380, 250, "inner", INNER[lang], lang=lang, theme=theme, paused=True, vision=vision)
-            + C.narrator(380, 70, "character", f"«{GREET[lang]}»", lang=lang, proposal="SAY", left_s=None, editor=long_, theme=theme,
-                         vision=vision)
-            + C.speak_button(paused=True, lang=lang, vision=vision, left=870, top=H - 200, theme=theme))
+    """Colour vision (spec section 8): the places where a state has a colour, in one mode: the badges, the result lines, the byte counter
+    over the limit, the Paused badge on the world; and the chooser in Settings."""
+    over = f"NS.Narrator:OpenEditor() local e = NS.Narrator:GetFrame().editor e:SetText({lua((GREET[lang] + ' ') * 7)}) NS.Narrator:UpdateCounter()"
+    return (ui(lang, theme, STATES % vision, "STATES", vision)
+            + box(lang, theme, 660, 560, "inner", INNER[lang], vision=vision)
+            + box(lang, theme, 660, 300, "character", GREET[lang], True, over, vision=vision)
+            + ui(lang, theme, "NS.paused = true " + BUTTON % (880, 180) + "NS.paused = false", "AzerothUnspokenButton", vision))
+
+
+ANSWERS = {"en": ["What news is going round?", "I am looking for a place to rest, somewhere dry and far from the road, if there is one left at this hour.", "Farewell."],
+           "it": ["Che notizie girano?", "Cerco un posto dove riposare, all'asciutto e lontano dalla strada, se a quest'ora ne resta ancora uno.", "Addio."]}
+FLIRT = {"en": "The road was worth it, if it ends with your smile.", "it": "La strada valeva la pena, se finisce con il tuo sorriso."}
+
+
+def dialogue(lang, theme, x, y, size=13, state="opened", keys=False):
+    role = {"en": "Innkeeper", "it": "Locandiere"}[lang]
+    choices = ", ".join(f"{{ text = {lua(a)} }}" for a in ANSWERS[lang]) + f", {{ text = {lua(FLIRT[lang])}, romance = true }}"
+    bound = 'GetBindingKey = function(n) return n:match("ANSWER(%d)$") and "ALT-" .. n:match("%d$") or nil end' if keys else ""
+    return ui(lang, theme, f"""{bound} NS.db.ui.dialogue.fontSize = {size} NS.DialogueFrame:Render({{ state = "{state}", roleLabel = "{role}", name = "Bram Ashcombe",
+line = {lua(NPC[lang])}, choices = {{ {choices} }} }}) GetBindingKey = nil
+local f = NS.DialogueFrame:GetFrame() f:ClearAllPoints() f:SetPoint("BOTTOMLEFT", UIParent, "BOTTOMLEFT", {x}, {y})""", "AzerothUnspokenDialogue")
 
 
 def dialogue_scene(lang, theme):
-    answers = {"en": ["What news is going round?", "I am looking for a place to rest, somewhere dry and far from the road, if there is one left at this hour.", "Farewell."],
-               "it": ["Che notizie girano?", "Cerco un posto dove riposare, all'asciutto e lontano dalla strada, se a quest'ora ne resta ancora uno.", "Addio."]}[lang]
-    role = {"en": "Innkeeper", "it": "Locandiere"}[lang]
-    choices = ", ".join('{ text = "%s" }' % a for a in answers)
-    return ui(lang, theme, f'NS.DialogueFrame:Render({{ state = "opened", roleLabel = "{role}", name = "Bram Ashcombe", line = "{NPC[lang]}", '
-              f'choices = {{ {choices} }} }}) local f = NS.DialogueFrame:GetFrame() f:ClearAllPoints() f:SetPoint("CENTER")', "AzerothUnspokenDialogue")
+    """The offer, and the line with its answers: a long one, the keys bound to them, a flirt answer."""
+    return dialogue(lang, theme, 120, 520, state="offered") + dialogue(lang, theme, 600, 260, keys=True)
+
+
+def romance_scene(lang, theme):
+    """The romance popup (ADR 0061): a declaration, and a date with its options."""
+    text = {"en": "The inn has emptied. Bram wipes the same glass for the third time and does not look up. \"You are still here,\" he says, and it is not a question.",
+            "it": "La locanda si è svuotata. Bram asciuga lo stesso bicchiere per la terza volta e non alza gli occhi. «Sei ancora qui», dice, e non è una domanda."}[lang]
+    def popup(x, moment, options=""):
+        return ui(lang, theme, f"""local RF = NS.RomanceFrame RF.state = {{ id = 1, npcID = 1, name = "Bram Ashcombe", moment = "{moment}", phase = "open",
+text = {lua(text)}, tier = 1 {options} }} RF:GetFrame():Show() RF:Render() local f = RF:GetFrame() f:ClearAllPoints() f:SetPoint("CENTER", UIParent, "LEFT", {x}, 0)""", "AzerothUnspokenRomance")
+    dates = ", options = (function() local o = {} for _, d in ipairs(NS.Romance.config.dates) do if #o < 4 then o[#o + 1] = d end end return o end)()"
+    return popup(320, "declaration") + popup(860, "date", dates)
+
+
+def consent_scene(lang, theme):
+    """A consent asked from the settings: the question over the window, after the time to read it."""
+    return page(lang, theme, "settings:privacy", 'NS.Consent:Reset() NS.Consent:Ask("auto") ADVANCE(NS.Consent.MIN_DELAY + 0.1)', )
+
+
+def guide_consent_scene(lang, theme):
+    """A consent asked in the guide, while it is read: Turn on cannot be pressed yet."""
+    return ui(lang, theme, 'NS.Wizard:Open() NS.Wizard:GoTo(7) NS.Consent:Reset() NS.Consent:Ask("auto")', "AzerothUnspokenWizard")
+
+
+def guide_keys_scene(lang, theme):
+    """The last page of the guide: every key and what it opens."""
+    return ui(lang, theme, 'local keys = { AZEROTHUNSPOKEN_SPEAK = "F6", AZEROTHUNSPOKEN_WHEEL = "BUTTON3", AZEROTHUNSPOKEN_JOURNAL = "ALT-J" } '
+              'GetBindingKey = function(n) return keys[n] end NS.Wizard:Open() NS.Wizard:GoTo(8) GetBindingKey = nil', "AzerothUnspokenWizard")
 
 
 def bard_piece(lang):
@@ -320,20 +409,33 @@ def bard_piece(lang):
 
 def bard_scene(lang, theme):
     """ADR 0060: the Bard's box with its Share bar, and the same piece being shared (the second verse next)."""
-    s = bard_piece(lang)
-    return (C.narrator(380, 420, "bard", s, lang=lang, theme=theme, reveal=4, share={"channel": "SAY", "progress": None})
-            + C.narrator(380, 110, "bard", s, lang=lang, theme=theme, share={"channel": "EMOTE", "progress": (2, 5)}))
+    piece = bard_piece(lang)
+    show = "NS.Narrator:Clear() NS.db.bard.share = true NS.Narrator:Present({ speaker = \"narrator\", display = %s, voice = \"bard\" }) NS.Narrator.verses = nil NS.Narrator:Refresh() " % lua(piece)
+    share = show + "NS.Gateway:PlayerAction(function() NS.Bard:Share(%s, \"song\", \"EMOTE\") end) NS.Narrator:Refresh() " % lua(piece)
+    return (box(lang, theme, 120, 260, "narrator", piece, code=show)
+            + box(lang, theme, 640, 260, "narrator", piece, code=share))
 
 
 def wheel_scene(lang, theme):
-    return C.emote_wheel(W // 2, 120 + 140, lang=lang, theme=theme, slices=8, lit=2, cursor=(36, 48))
+    """The wheel held on its key with a slice coloured under the mouse, and the same in the press mode, with a second preset and
+    the round mark of the emote chosen last."""
+    def wheel(x, mode, slices, code=""):
+        return ui(lang, theme, f"""NS.db.ui.wheel.mode, NS.db.ui.wheel.slices = "{mode}", {slices} {code}
+GetCursorPosition = function() return {x}, 400 end NS.EmoteWheel:Open() NS.EmoteWheel.state.armed = true NS.EmoteWheel:Point(60, 70, true)""", "AzerothUnspokenEmoteWheel")
+    one = wheel(340, "hold", 8, 'NS.Emotes:DeletePreset("RP") NS.EmoteWheel.state.chosen = nil')
+    two = wheel(860, "press", 12, 'NS.Emotes:SavePreset("RP") NS.EmoteWheel.state.chosen = "CHEER"')
+    return one + two
 
 
 # name, caption (en, it), function, scenery of the world behind
 SCENES = [
     ("design-system", ("Tokens, widgets and fonts of the theme", "Token, widget e font del tema"), design_system, None),
-    ("narrator", ("The narrator box: three voices, a proposal for /say, the speak button",
-                  "Il riquadro del narratore: tre voci, una proposta per /say, il pulsante per parlare"), narrator_scene, "dusk"),
+    ("narrator", ("The narrator box: the voices, a proposal, its editor, the menu of the channel, the Speak button",
+                  "Il riquadro del narratore: le voci, una proposta, il suo editor, il menu del canale, il pulsante «pronuncia»"), narrator_scene, "dusk"),
+    ("narrator-history", ("The narrator's history over its box, and what a click on the Speak button does",
+                          "La cronologia del narratore sopra il riquadro, e che cosa fa un clic sul pulsante «pronuncia»"), history_scene, "dusk"),
+    ("text-large", ("The largest text of the narrator and of the NPC dialogue: buttons, icons and header follow it",
+                    "Il testo più grande del narratore e del dialogo con gli NPC: pulsanti, icone e intestazione lo seguono"), large_scene, "dusk"),
     ("journal", ("The journal: tabs with icons, a table with its scroll bar, a tooltip, a snackbar",
                  "Il diario: schede con le icone, una tabella con la barra, un suggerimento, un avviso"), journal_scene, "neutral"),
     ("journal-empty", ("The journal: a section with nothing in it yet", "Il diario: una sezione ancora vuota"), journal_empty_scene, "neutral"),
@@ -345,6 +447,11 @@ SCENES = [
               "Anima del personaggio: schede, cursori, menu, argomenti da evitare"), soul_scene, "neutral"),
     ("wizard", ("First-run guide: the numbered steps and the cards", "Guida al primo avvio: i passi numerati e le schede"),
      wizard_scene, "neutral"),
+    ("wizard-keys", ("First-run guide, the last page: every key and what it opens", "Guida al primo avvio, ultima pagina: ogni tasto e ciò che apre"),
+     guide_keys_scene, "neutral"),
+    ("wizard-consent", ("First-run guide: a consent while it is read; Esc cancels only the question",
+                        "Guida al primo avvio: un consenso mentre lo leggi; Esc annulla solo la domanda"), guide_consent_scene, "neutral"),
+    ("consent", ("A consent: the second step, over the settings", "Un consenso: il secondo passo, sopra le impostazioni"), consent_scene, "neutral"),
     ("export", ("A text to copy, over the page it comes from", "Un testo da copiare, sopra la pagina da cui viene"), export_scene, "neutral"),
     ("relationship-options", ("Relationships > Options: the switches by subject, what asks first", "Relazioni > Opzioni: gli interruttori per argomento, cosa chiede prima"),
      options_scene, "neutral"),
@@ -375,29 +482,28 @@ SCENES = [
     ("colour-vision", ("Colour vision: where a state has a colour, it also has a shape in the two deficiency modes",
                        "Visione dei colori: dove uno stato ha un colore, nelle due modalità ha anche una forma"), vision_scene, "dusk"),
     ("dialogue", ("Ambient NPC dialogue: the badge, the NPC voice, numbered answers",
-                  "Dialogo ambientale con un PNG: il badge, la voce del PNG, risposte numerate"), dialogue_scene, "warm"),
+                  "Dialogo ambientale con un NPC: il badge, la voce dell'NPC, risposte numerate"), dialogue_scene, "warm"),
+    ("romance", ("The romance popup (ADR 0061): a declaration, and a date with its options", "La finestra del romanticismo (ADR 0061): una dichiarazione e un appuntamento con le sue scelte"),
+     romance_scene, "warm"),
     ("bard", ("The Bard's box (ADR 0060): a song in its own colour, Share, and a share under way",
               "Il riquadro del Bardo (ADR 0060): una canzone nel suo colore, Condividi, e una condivisione in corso"),
      bard_scene, "dusk"),
-    ("emote-wheel", ("The emote wheel (ADR 0059): held at the cursor, a slice lit, its emote said below",
-                     "La ruota delle emote (ADR 0059): tenuta sul cursore, una fetta accesa, la sua emote scritta sotto"),
+    ("emote-wheel", ("The emote wheel (ADR 0059): held on its key, and opened with one press, with the emote chosen last",
+                     "La ruota delle emote (ADR 0059): tenuta sul suo tasto, e aperta con una pressione, con l'ultima emote scelta"),
      wheel_scene, "dusk"),
 ]
 
 
 # the scenes that run the addon's Lua (tools/ui_render.py)
-DRAWN = (narrator_scene, marks_scene, vision_scene, bard_scene, wheel_scene)   # by hand, until UI-AC4 and UI-AC5
-FRAMES = tuple(s[2] for s in SCENES if s[2] not in DRAWN)
+FRAMES = tuple(s[2] for s in SCENES)
 
-# The looks of a scene: (theme, vision). The default is Nebula and Aurora; the windows of UI-AC2 and the narrator are in the Accord theme too.
-BOTH = tuple((t, None) for t in THEMES)
-LOOKS = {**{s[0]: BOTH + (("accord", None),) for s in SCENES if s[0] not in ("wizard", "dialogue", "bard", "emote-wheel")},
-         "voice-marks": BOTH + (("accord", None),),
-         "colour-vision": (("accord", "normal"), ("accord", "rg"), ("accord", "by"))}
+# The looks of a scene: (theme, vision). Every scene is in the three themes; colour vision in its three modes, in one.
+ALL = tuple((t, None) for t in THEMES)
+LOOKS = {"colour-vision": (("accord", "normal"), ("accord", "rg"), ("accord", "by"))}
 
 
 def looks(name):
-    return LOOKS.get(name, BOTH)
+    return LOOKS.get(name, ALL)
 
 
 def filename(name, theme, lang, vision=None):

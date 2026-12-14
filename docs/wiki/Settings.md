@@ -88,7 +88,7 @@ The look of the addon. Each change shows at once, without `/reload`.
 | Text size | Normal | **Text size** (Normal, Large, Largest) | The text of the main window: *Large* is 15% bigger, *Largest* 30%. The narrator box and the NPC dialogue have a text size of their own, in [Narrator](#narrator) and [NPCs](#npcs). |
 | Window scale | 100% | **Window scale** (- / + by 10%) | 80–150%. Text and controls together, in the main window, the setup guide, the NPC dialogue, the romance window and the emote wheel. Open windows follow at once. A window is never larger than the screen: if yours has no room for the scale you chose, a line under the slider says how far it goes. |
 | Names on the side bar | off | **Names on the side bar** | Writes the name of each part of the addon under its icon, at the left of the main window. |
-| Window positions | first place | **Reset window positions** | The windows remember where you left them, per character. This button puts them all back, the main window with its first size. |
+| Window positions | first place | **Reset window positions** | The windows remember where you left them, per character. This button puts them all back, the NPC dialogue included, and the main window with its first size. |
 
 ## Narrator
 
@@ -115,7 +115,7 @@ See [[Intensity and Prose Depth|Intensity-and-Depth]] for how intensity, style a
 | Text duration | 8 s | **Text duration** (- / + by 1) | 2–30 s. The base time; the reading time of the line is added to it. |
 | Reading speed | 14 characters/s | **Reading speed** | 8, 11, 14, 18 or 24 characters a second. Each line stays the text duration plus its length divided by this speed: slower = longer on screen. |
 | Background opacity | 80% | **Background opacity** (- / + by 5%) | 55–100%. Only the box's background: the text always stays fully opaque, so it stays readable over bright scenes. |
-| Text size | 14 | **Text size** (- / + by 1) | 12–28. |
+| Text size | 14 | **Text size** (- / + by 1) | 12–28. The name of the voice, the buttons, the editor and the history follow it. |
 | Voice mark | Bar | **Voice mark** (four segments) | How the box shows who is speaking. **Bar**: a line along the left edge. **Small**: a small square beside the name. **Large**: a large square beside the text. **Band**: a band as tall as the box. Each one is in the colour of the voice, with its icon. With Large and Band the text is a little narrower. |
 | Position locked | no | **Position locked** | Locked: the box cannot be dragged. |
 | Lines in the history | 30 | **Lines in the history** (- / + by 5) | 5–100. How many of the last lines the history keeps, in this session only. |
@@ -180,7 +180,7 @@ Events added by phrase packs have their own default (30% if the pack sets none).
 | Setting | Default | Row | Command | What it does |
 |---|---|---|---|---|
 | Chat mode | Private narrator only | **Mode** (private, preview, confirm; automatic is listed but is turned on only in [Privacy](#privacy)) | `/au mode private\|preview\|confirm` | What may reach chat. Under the menu the page explains the mode you chose. |
-| Default channel | automatic | **Default channel** | `/au channel <channel>` | Where proposals go. Automatic = `/say` for your character's words, `/emote` for the narrator's. To change the channel of the proposal that is waiting, click its channel chip, use the **Next channel** key or type `/au channel next`. |
+| Default channel | automatic | **Default channel** | `/au channel <channel>` | Where proposals go. Automatic = `/say` for your character's words, `/emote` for the narrator's. To change the channel of the proposal that is waiting, choose it in the menu at the left of its bar, use the **Next channel** key or type `/au channel next`. |
 | Proposal waits | 25 s | **Proposal waits** (25, 60, 120 s, until dismissed) | — | How long a proposal waits before it expires. The time stops while the mouse is over the narrator box and while you edit the proposal. *Until dismissed*: it waits until you send or discard it. |
 
 The **Chat proposals** module is in [Modules](#modules): off, it is the same as private mode.
@@ -218,8 +218,9 @@ See [[Chat Gateway]].
 | Setting | Default | Row | Command | What it does |
 |---|---|---|---|---|
 | Automatic offer | on | **Offer it by itself** | `/au talk offer on\|off` | The dialogue button appears by itself when you open a vendor, flight or training window, or talk to a known innkeeper. Off: the dialogue opens with its key or `/au talk`. |
-| Text size | 13 | **Text size** (- / + by 1) | — | 12–24. The text of the [[NPC dialogue window|NPC-Dialogues]]: its title, line and answers are laid out again for the new size. |
+| Text size | 13 | **Text size** (- / + by 1) | — | 12–24. The text of the [[NPC dialogue window|NPC-Dialogues]], its answers and buttons included, and of the romance window. |
 | Background opacity | 92% | **Background opacity** (- / + by 5%) | — | 30–100%. The background of the NPC dialogue window. |
+| Position locked | off | **Position locked** | — | The NPC dialogue cannot be dragged. **Reset window positions** in [Appearance](#appearance) puts it back in its first place. |
 
 The dialogue window can be dragged, and follows the **Window scale** of [Appearance](#appearance). See [[NPC Dialogues|NPC-Dialogues]]. How NPCs see you, the favors and the nicknames are in [Relationships > Options](#relationships).
 
@@ -247,6 +248,7 @@ change counts the next time the wheel opens.
 | Key | none | **Key** | Says which key opens the wheel now. The wheel has no key until you choose one. Any key but the middle mouse button: the game's Key Bindings, *Emote wheel (hold, release to choose)*. |
 | | | **Use the middle mouse button** | The first click says what the middle mouse button does now; a second click within ten seconds gives it to the wheel (never in combat). Also `/au wheel bind`. |
 | | | **Free the middle mouse button** | The middle button no longer opens the wheel. Also `/au wheel unbind`. |
+| How it works | Hold and release | **How it works** (Hold and release, Press, then choose) | *Hold and release*: keep the key down, point, let go. *Press, then choose*: one press opens the wheel and it stays; click an emote or press its number. See [[Emote Wheel|Emote-Wheel#press-then-choose]]. |
 | Hold delay | 0 ms | **Hold before opening** (0 to 500 ms) | 0: the wheel opens on the press. Longer: a short click does nothing, only a held key opens it. |
 | Cancel zone | 30 | **Cancel zone** (16 to 80) | The size of the circle in the centre where letting go plays nothing. |
 | Emote names | on | **Emote names** | The name under each icon. |

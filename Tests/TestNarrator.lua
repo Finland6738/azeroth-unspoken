@@ -786,7 +786,7 @@ T.run("#8: l'invio automatico richiede due gesti, da comando, pannello e wizard"
 	cmd("mode auto")
 	T.eq(NS.db.chat.mode, "CONFIRM_TO_SEND", "il primo comando non cambia nulla")
 	T.ok(not NS.db.output.autoPublicSay, "nessun consenso")
-	T.ok(T.sentContains("NOME DEL TUO PERSONAGGIO"), "mostra l'avviso intero")
+	T.ok(NS.Consent:Dialog().text:GetText():find("NOME DEL TUO PERSONAGGIO", 1, true), "mostra l'avviso intero, nella sua finestra")
 	cmd("mode auto")
 	T.eq(NS.db.chat.mode, "CONFIRM_TO_SEND", "il secondo comando subito dopo non passa (#178)")
 	ADVANCE(NS.Consent.MIN_DELAY + 0.5)
@@ -910,7 +910,7 @@ T.run("#14: 'Nella chat' copia la proposta nella casella della chat senza inviar
 
 	-- emote e canale scelto
 	Gateway:Propose(Rec("emote", nil, "alza lo sguardo."), CTX, {})
-	frame.channelBtn:Click()   -- /e -> /p (con il gruppo)
+	frame.channelBtn:Choose("PARTY")   -- dal menu, con il gruppo
 	T.eq(Gateway:GetPending().channel, "PARTY", "canale cambiato")
 	frame.copyBtn:Click()
 	T.eq(opened[2], "/p Garrosh alza lo sguardo.", "l'emote in /p porta il nome, come nell'invio diretto")
@@ -1283,7 +1283,7 @@ T.run("UI-AC1: the mark of the voice: a bar, a small or a large square, or a ban
 	T.ok(frame.accent:IsShown() and not frame.band[1]:IsShown(), "and back to the bar")
 end)
 
-T.run("#499: Discard, the quiet buttons, the chip and the icons follow the opacity of the box", function()
+T.run("#499: Discard, the outlined buttons and the icons follow the opacity of the box", function()
 	Reset()
 	local Th = NS.Theme
 	local function Is(c, token)
@@ -1298,8 +1298,9 @@ T.run("#499: Discard, the quiet buttons, the chip and the icons follow the opaci
 			local where = id .. " at " .. alpha
 			T.ok(Is(frame.discardBtn.label._s.textColor, Narrator:Ink("accent-text")), where .. ": Discard")
 			T.ok(Is(frame.editBtn.label._s.textColor, Narrator:Ink("text-2")), where .. ": Edit")
-			T.ok(Is(frame.channelBtn.label._s.textColor, Narrator:Ink("text-2")), where .. ": the channel")
-			T.ok(Is(frame.channelBtn.ring.top._s.vertex, Narrator:Ink("outline", nil, 3)), where .. ": its edge")
+			T.ok(Is(frame.editBtn.ring._s.vertex, Narrator:Ink("outline", nil, 3)), where .. ": its edge")
+			-- the channel is a field with a surface of its own: its words do not depend on the world
+			T.ok(Is(frame.channelBtn.label._s.textColor, "text-1") and Is(frame.channelBtn.fill._s.vertex, "surface-2"), where .. ": the channel")
 			T.ok(Is(frame.closeBtn.icon._s.vertex, Narrator:Ink("text-2", nil, 3)), where .. ": the close icon")
 			T.ok(Is(frame.pauseBtn.icon._s.vertex, Narrator:Ink("text-2", nil, 3)), where .. ": the pause icon")
 		end
@@ -1380,25 +1381,23 @@ T.run("UI-4: il riquadro entra con una breve dissolvenza di Motion e senza anima
 	NS.db.ui.animations = true
 end)
 
-T.run("#186, #183: pulsanti a icona 24x24 a 6 di distanza; l'intestazione cresce con l'etichetta (#182)", function()
+T.run("#186, #183: pulsanti a icona 24 in 32; l'intestazione cresce con l'etichetta (#182)", function()
 	Reset()
 	local xs = {}
 	for _, b in ipairs({ frame.pauseBtn, frame.historyBtn, frame.closeBtn }) do
-		T.eq(b:GetWidth(), 24, "larghezza 24")
-		T.eq(b:GetHeight(), 24, "altezza 24")
+		T.ok(b:GetWidth() == 32 and b:GetHeight() == 32, "un bersaglio di 32")
+		T.eq(b.icon:GetWidth(), 24, "l'icona di 24")
 		T.eq(b.parent, frame.header, "nell'intestazione")
 		table.insert(xs, b._s.points[1][2])
 	end
-	T.eq(xs[2] - xs[1], 30, "6 unità tra pausa e cronologia")
-	T.eq(xs[3] - xs[2], 30, "6 unità tra cronologia e chiusura")
+	T.ok(xs[2] - xs[1] >= 32 and xs[3] - xs[2] >= 32, "uno accanto all'altro, mai sopra")
 	-- no letter on the buttons: an icon of the atlas
 	for name, b in pairs({ pause = frame.pauseBtn, history = frame.historyBtn, visibility_off = frame.closeBtn }) do
 		T.ok(b.icon.iconName == name and NS.Assets.IconCoords(name) ~= nil, "un'icona dell'atlante: " .. name)
 		T.ok(b.auTip ~= nil, "che dice a parole cosa fa: " .. name)
 	end
 	-- the label stops before the three buttons
-	local right = frame.label._s.points[2]
-	T.ok(right[1] == "RIGHT" and right[2] <= -(4 + 3 * 24 + 2 * 6), "l'etichetta finisce prima dei pulsanti")
+	T.ok(frame.label:GetRight() <= frame.pauseBtn:GetLeft(), "l'etichetta finisce prima dei pulsanti")
 	-- at every text size the header is taller than its label, and the text starts under the header
 	for _, fontSize in ipairs({ 10, 14, 20, 28 }) do
 		NS.db.ui.narrator.fontSize = fontSize
@@ -1417,26 +1416,25 @@ T.run("#186, #183: pulsanti a icona 24x24 a 6 di distanza; l'intestazione cresce
 	Narrator:ApplySettings()
 end)
 
-T.run("#186: la barra della proposta: un chip del canale, Invia primario, Scarta discreto", function()
+T.run("#186: la barra della proposta: il menu del canale, Invia primario, Scarta discreto", function()
 	Reset()
 	NS.db.locale = "en"
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	Gateway:Propose(Rec("say", "character", "Andiamo."), CTX, {})
 	T.ok(frame.bar:IsShown(), "barra visibile")
-	T.eq(frame.channelBtn:GetText(), "/s", "il chip dice il canale")
+	T.eq(frame.channelBtn:GetText(), "/s", "il menu dice il canale")
 	T.ok(not frame.label:GetText():find("/s", 1, true), "che l'etichetta non ripete: " .. frame.label:GetText())
 	T.ok(frame.label:GetText():find("proposal", 1, true), "l'etichetta dice che è una proposta")
-	frame.channelBtn:Click()
-	T.eq(Gateway:GetPending().channel, "EMOTE", "il chip cambia il canale")
+	frame.channelBtn:Choose("EMOTE")
+	T.eq(Gateway:GetPending().channel, "EMOTE", "il menu cambia il canale")
 	T.eq(frame.channelBtn:GetText(), "/e", "e lo mostra")
 	-- every button fits the bar, Send is the rightmost
-	local function Right(b) return b._s.points[#b._s.points][2] end
-	T.eq(Right(frame.sendBtn), 0, "Invia è l'ultimo a destra")
+	T.eq(frame.sendBtn:GetRight(), frame.bar:GetRight(), "Invia è l'ultimo a destra")
 	local used = frame.channelBtn:GetWidth()
 	for _, b in ipairs({ frame.sendBtn, frame.copyBtn, frame.editBtn, frame.anotherBtn, frame.discardBtn }) do
 		if b:IsShown() then used = used + b:GetWidth() + 6 end
 	end
-	T.ok(used <= 440 - 12 - 8, "tutto sta nella barra: " .. used)
+	T.ok(used <= 440 - 14 - 8 or frame.bar:GetHeight() > 32, "tutto sta nella barra, o su due righe: " .. used)
 	-- Send shows the speak key when one is bound and there is room
 	GetBindingKey = function(name) return name == "AZEROTHUNSPOKEN_SPEAK" and "F6" or nil end
 	Narrator:Refresh()
@@ -1525,20 +1523,12 @@ T.run("UI-4: the editor's byte counter counts what chat will receive, over the c
 	frame.editor:SetText(string.rep("è", 130))
 	frame.editor.scripts.OnTextChanged(frame.editor)
 	T.eq(frame.counter:GetText(), "length 260 of 255 (cut)", "over the limit it says so in words: " .. tostring(frame.counter:GetText()))
-	local r, g, b = NS.Theme.Color("err")
+	local r, g, b = NS.Theme.Color(Narrator:Ink("err"))
 	local c = frame.counter._s.textColor
 	T.ok(c and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6, "and in the err colour")
-	-- UI-AC1: the typed text never runs under the counter, with the cue of a colour-vision mode too
-	local right
-	local insets = frame.editor.SetTextInsets
-	function frame.editor:SetTextInsets(_, r) right = r end
-	for _, mode in ipairs(NS.Theme.VISIONS) do
-		NS.Config:Set("ui.vision", mode)
-		Narrator:UpdateCounter()
-		T.ok(right ~= nil and right >= 8 + frame.counter:GetStringWidth(), mode .. ": the text stops before the counter")
-	end
-	frame.editor.SetTextInsets = insets
-	NS.Config:Set("ui.vision", "normal")
+	-- #468: the counter is under the field, so no typed text can run under it
+	T.ok(frame.counter:GetTop() <= frame.editor:GetBottom(), "the counter is under the editor")
+	T.ok(frame.counter:GetBottom() >= frame.bar:GetTop(), "and over the buttons")
 	-- an emote takes the name or asterisks as well: the counter counts the line as the Gateway makes it
 	Narrator:CloseEditor()
 	Gateway:Discard()
@@ -1555,19 +1545,19 @@ T.run("UI-4: the editor's byte counter counts what chat will receive, over the c
 	NS.db.locale = "it"
 end)
 
-T.run("UI-4: the narrator's buttons are the theme's: icons, a Chip for the channel, a filled Send, 24 units", function()
+T.run("UI-4: the narrator's buttons are the theme's: icons, a menu for the channel, a filled Send, 32 units", function()
 	Reset()
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	Gateway:Propose(Rec("say", "character", "Andiamo."), CTX, {})
 	T.eq(frame.sendBtn.variant, "filled", "Send is the filled button")
-	T.eq(frame.copyBtn.variant, "quiet", "To chat is a quiet button")
-	T.eq(frame.editBtn.variant, "quiet", "Edit")
-	T.eq(frame.anotherBtn.variant, "quiet", "Another")
+	T.eq(frame.copyBtn.variant, "outlined", "To chat is an outlined button")
+	T.eq(frame.editBtn.variant, "outlined", "Edit")
+	T.eq(frame.anotherBtn.variant, "outlined", "Another")
 	T.eq(frame.discardBtn.variant, "text", "Discard is quiet: a text button")
 	for _, b in ipairs({ frame.sendBtn, frame.copyBtn, frame.editBtn, frame.anotherBtn, frame.discardBtn, frame.channelBtn }) do
-		T.ok(b:GetHeight() >= 24 and b:GetWidth() >= 24, "a target of 24 units or more")
+		T.ok(b:GetHeight() >= 32 and b:GetWidth() >= 32, "a target of 32 units or more")
 	end
-	T.ok(frame.channelBtn.arrow ~= nil and frame.channelBtn.label:GetText() == "/s", "the chip: the channel and an arrow")
+	T.ok(frame.channelBtn.arrow ~= nil and frame.channelBtn:GetText() == "/s", "the menu: the channel and an arrow")
 	for _, b in ipairs({ frame.pauseBtn, frame.historyBtn, frame.closeBtn }) do T.ok(b.icon.iconName ~= nil and b.label == nil, "the icon buttons have an icon and no words") end
 	-- they follow the theme
 	NS.Theme.Set("aurora")

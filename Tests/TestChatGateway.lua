@@ -144,9 +144,12 @@ T.run("il pulsante del narratore invia, scarta e cambia canale", function()
 	T.ok(not f.bar:IsShown(), "barra nascosta")
 	Gateway:Propose(Rec("say"), CTX, { auto = true })
 	f.channelBtn:Click()
-	T.eq(Gateway:GetPending().channel, "EMOTE", "il canale cambia (gruppo e gilda non disponibili)")
+	T.eq(#f.channelBtn.choices, 2, "gruppo e gilda non disponibili")
+	T.ok(f.channelBtn:Choose("EMOTE"), "dal menu")
+	T.eq(Gateway:GetPending().channel, "EMOTE", "il canale cambia")
 	P.group = true
-	f.channelBtn:Click()
+	f.channelBtn:Click()   -- il menu chiede di nuovo, quando si apre, quali canali ci sono
+	T.ok(f.channelBtn:Choose("PARTY"), "anche /p")
 	T.eq(Gateway:GetPending().channel, "PARTY", "con un gruppo compare /p")
 	HW = true
 	f.sendBtn:Click()
@@ -688,7 +691,7 @@ T.run("#8: SelectAuto è l'unico accesso al secondo consenso", function()
 	SENT = {}
 	T.eq(Gateway:SelectAuto(), "warned", "primo gesto: avviso")
 	T.ok(Gateway:IsAutoArmed() and not Gateway:IsAutoActive(), "in attesa di conferma")
-	T.ok(T.sentContains("NOME DEL TUO PERSONAGGIO"), "con il testo intero dell'avviso (in chat senza finestra di conferma)")
+	T.ok(NS.Consent:Dialog().text:GetText():find("NOME DEL TUO PERSONAGGIO", 1, true), "con il testo intero dell'avviso")
 	T.eq(Gateway:GetMode(), "CONFIRM_TO_SEND", "nulla è cambiato")
 	-- #178: un doppio clic non supera la conferma
 	T.eq(Gateway:SelectAuto(), "wait", "secondo gesto subito dopo: ignorato")

@@ -966,6 +966,30 @@ Only looks and clicks; tried with the mock client only. **Close the game fully b
   opens over them, *Open the window* works.
 - **AC3.11 · Export.** `/au journal export` with the window closed. **Expect:** a box with the text selected; Ctrl+C copies it; closing it closes the window.
 
+## UI-AC4: the popups (issue #532)
+
+Only looks, clicks and keys; tried with the mock client only.
+
+- **AC4.1 · The box and the game's windows.** `/au mode confirm`, `/au greet`: a proposal waits. Press **Esc** for the game menu, then open the map. **Expect:** both are over the
+  box and take the clicks. With `/au journal` open and a proposal waiting the box is beside the window or in its strip, and a click in the window never covers it. **Report:** the box over the menu.
+- **AC4.2 · The bar of a proposal.** Open the menu of the channel (in a group too) and choose another one. **Expect:** nothing is sent; the menu shows the new channel; the countdown
+  waits while the menu is open. Press **Edit**: the count is under the field.
+- **AC4.3 · A large text.** In **Settings > Narrator** set *Text size* to 28, then 12, in English and Italian, with the four voice marks. **Expect:** name, icons and buttons follow; no word over another.
+  The same in **Settings > NPCs** at 24 with `/au talk test`.
+- **AC4.4 · A consent.** `/au wizard`, the chat page, *Automatic*. **Expect:** the question over the guide; *Turn on* does nothing for two seconds. Press **Esc**: only the question closes. Again **Esc**:
+  the guide closes. Then `/au mode auto` with no window open: the question in the middle of the screen; a fight closes it. **Report:** Esc that closes both, or the game menu opening.
+- **AC4.5 · The last page of the guide.** **Expect:** eleven parts with their icon; the keys you bound are written beside the names.
+- **AC4.6 · The NPC dialogue.** `/au talk test` with a key bound to *NPC dialogue: answer 1*. **Expect:** the key at the right of the answer; long answers on two lines; Esc does not close it. Drag it away, then
+  **Settings > Appearance > Reset window positions**: it goes back. *Position locked* in **Settings > NPCs** stops the drag.
+- **AC4.7 · Alt+Z on the romance window.** With the romance window open press **Alt+Z** twice. **Expect:** it comes back and its buttons work; **Esc** closes it.
+- **AC4.8 · The wheel at an edge and in free look.** Hold the wheel's key with the pointer at the bottom edge of the screen. **Expect:** the name under the wheel is visible. Then hold the right button to turn
+  the camera and open the wheel. **Expect:** the camera stops and the mouse points. **Report:** the pointer lost, or the camera stuck after it.
+- **AC4.9 · Press, then choose.** **Settings > Emote wheel > How it works**. **Expect:** one press opens it; a click plays; 1 to 9 and 0 play; the centre, Esc, the right button and the key close it; other keys (walking)
+  still work while it is open. In a fight the number keys are your action bar's, no "action blocked" message.
+- **AC4.10 · A controller, if you have one.** Bind the wheel to a button, hold it, push the right stick. **Expect:** the emote in that direction lights up. **Report:** if up and down are swapped, or the left stick does it.
+- **AC4.11 · The slices of the wheel.** **Expect:** thin lines from the centre to the edge between the emotes; the whole slice under the mouse is coloured, exactly between its two lines, with 4, 8 and 12 slices; the emote
+  you play has a round mark for a moment and the next time too. **Report:** lines all horizontal, a coloured slice that is turned the wrong way or cut.
+
 ## Summary form (copy and fill in)
 
 ```

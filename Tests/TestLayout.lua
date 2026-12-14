@@ -148,21 +148,6 @@ T.run("#179: a longer text pushes the next block down and grows the window", fun
 	Restore()
 end)
 
-T.run("#180: a button wider than its maximum is cut and shows the whole text in its tooltip", function()
-	local b = W.FlatButton(UIParent, "", 100, 24, nil)
-	b:SetText("a label that is much too long for such a button")
-	local width = W.FitButton(b, 60, 140)
-	T.eq(width, 140, "it stops at the maximum")
-	T.ok(b.auClipped, "and knows it is cut")
-	T.ok(b.label._s.w == 132 and b.label._s.wrap == false, "the label does not wrap and stays inside")
-	b:SetText("ok")
-	T.eq(W.FitButton(b, 60, 140), 60, "a short label takes the minimum")
-	T.ok(not b.auClipped, "and is not cut")
-	b:SetText("medium label")
-	local medium = W.FitButton(b, 60, 140)
-	T.ok(medium > 60 and medium < 140 and not b.auClipped, "a medium one is as wide as its label: " .. medium)
-end)
-
 ---------------------------------------------------------------------------
 -- #180: the settings panel
 ---------------------------------------------------------------------------
@@ -592,8 +577,8 @@ T.run("#502: the NPC dialogue: a long line and long answers are whole, in Englis
 		T.eq(table.concat(LAYOUT(f), "; "), "", lang .. ": nothing over another, nothing cut")
 		local b = f.choiceButtons
 		T.ok(b[2]:GetText() == "2. " .. long and not b[2].label:IsTruncated(), lang .. ": the whole answer")
-		T.ok(b[1]:GetHeight() == 24 and b[2]:GetHeight() > 24 and b[2]:GetHeight() >= b[2].label:GetStringHeight() + 8, lang .. ": its button is as tall as its lines")
-		T.ok(b[3].heart:GetLeft() >= b[3]:GetLeft() + 4, lang .. ": the heart of a flirt answer stays inside")
+		T.ok(b[1]:GetHeight() == 32 and b[2]:GetHeight() > 32 and b[2]:GetHeight() >= b[2].label:GetStringHeight() + 8, lang .. ": its button is as tall as its lines")
+		T.ok(b[3].lead:GetLeft() >= b[3]:GetLeft() + 4, lang .. ": the heart of a flirt answer stays inside")
 		F:Hide()
 	end
 	NS.db.locale = "en"

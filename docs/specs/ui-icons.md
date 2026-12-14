@@ -40,7 +40,7 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 
 | Icon | Filled too | Meaning | Where |
 |---|---|---|---|
-| `chevron_right` |  | "This opens a choice": turned down on a menu that is closed, up on one that is open | Select, channel chip |
+| `chevron_right` |  | "This opens a choice": turned down on a menu that is closed, up on one that is open | Select |
 | `check` |  | Chosen; done; yes | checks, chips, segmented button, menus, a question about an identity, the cue of `ok` |
 | `close` |  | Close, cancel, take away a choice, empty a field, dismiss | title bar, snackbar, search field, traits, people met, the cue of `err` |
 | `south_east` |  | The grip that resizes a window | main window |
@@ -75,13 +75,13 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 | `mood` | yes | Emotes | Settings > Emote wheel |
 | `favorite` | yes | Romance; Ko-fi, the support to the addon | romance popup, a flirt answer, the voice of romance, Settings > NPCs, Info |
 | `extension` | yes | Modules | Settings > Modules |
-| `privacy_tip` | yes | Privacy and consents: what asks first | Settings > Privacy, relationships (options) |
+| `privacy_tip` | yes | Privacy and consents: what asks first | Settings > Privacy, relationships (options), the question of a consent |
 | `school` |  | The setup guide | Settings > General |
 | `push_pin` | yes | Kept for good | a permanent memory |
 | `delete` |  | Delete one thing | Settings > Emote wheel (a preset) |
 | `delete_sweep` |  | Forget everything | journal, relationships |
 | `file_export` |  | Export as a text to copy | journal, relationships |
-| `edit` |  | Edit a text (UI-AC4: the proposal) | — |
+| `edit` |  | Edit a text: the proposed line | the guide's last page |
 | `person_add` |  | Add a person | people met |
 | `person_off` |  | Remove a person | a person's sheet |
 | `restart_alt` |  | Start again from neutral | soul page |
@@ -118,5 +118,7 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 - **The emote wheel** tells groups of emotes apart, in a circle where each slice has its name under it: there an icon stands for a
   gesture, not for a part of the addon. It may use an icon of the table above (`favorite` for a kiss, `flag` for a salute, `menu_book` for a
   prayer, `schedule` for resting, `warning` for anger, `star` for a cheer, `check` and `close` for yes and no, `arrow_upward` for
-  pointing, `music_note` for a dance, `mood` for a laugh). UI-AC4 may choose closer glyphs.
+  pointing, `music_note` for a dance, `mood` for a laugh).
+- **The last page of the guide** (UI-AC4) shows each part of the addon with the icon it has everywhere else: `ink_pen`, `edit`, `pause`, `history`, `forum`, `mood`,
+  `history_edu`, `handshake`, `psychology`, `settings`, `music_note`.
 - **`visibility`** is the inner voice and also what the addon observed of a person: both are a look, and they are never on the same page.

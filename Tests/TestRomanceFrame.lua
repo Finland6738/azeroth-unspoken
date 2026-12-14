@@ -60,7 +60,7 @@ local function Fresh()
 	NS.db.relations.attraction = true
 	for k in pairs(NS.db.modules) do NS.db.modules[k] = (k ~= "audio") end
 	NS.db.npcAlive.autoOffer = true
-	NS.db.output.npcDialogues, NS.db.output.privateNarrator = true, true
+	NS.db.output.privateNarrator = true
 	NS.db.ui.animations = true
 	P.target, P.npc, P.combat, P.dead, P.resting, P.hour, P.sex = nil, nil, false, false, false, 14, MALE
 	P.zone, P.subzone = "Durotar", ""
@@ -157,14 +157,14 @@ T.run("romance R2: a flirt answer in the dialogue window: its kind, the heart, n
 	end
 	T.ok(flirt ~= nil, "a flirt button is shown")
 	T.eq(flirt.variant, "romance", "of the kind romance")
-	T.ok(flirt.heart:IsShown(), "with the heart")
-	T.ok(not neutral.heart:IsShown() and neutral.variant == "tonal", "a neutral answer stays plain")
+	T.ok(flirt.lead:IsShown() and flirt.lead.iconName == "favorite" and flirt.lead.iconFilled, "with the filled heart")
+	T.ok(not neutral.lead:IsShown() and neutral.variant == "tonal", "a neutral answer stays plain")
 	T.eq(flirt:GetText():sub(1, 3), flirt.choiceIndex .. ". ", "numbered after the neutral answers")
 	T.ok(flirt.choiceIndex > neutral.choiceIndex, "after them")
 	T.ok(flirt.auTip and flirt.auTip():find("Mara", 1, true) and flirt.auTip():find("welcome", 1, true), "the tooltip says what it is")
 	T.eq(neutral.auTip, nil, "a neutral answer has no tooltip of its own")
 	-- #337, #502: an answer is never cut, so its tooltip is the explanation only
-	T.ok(not flirt.auClipped and not flirt.label:IsTruncated(), "the whole answer is on its button")
+	T.ok(not flirt.label:IsTruncated(), "the whole answer is on its button")
 	-- the key of its number answers it
 	Ro.config.affinity.base = 90
 	T.ok(DF:Press(flirt.choiceIndex), "its key presses it")

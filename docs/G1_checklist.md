@@ -2057,6 +2057,30 @@ Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gio
   sopra, *Apri la finestra* funziona.
 - **AC3.11 · Esporta.** `/au journal export` a finestra chiusa. **Atteso:** un riquadro con il testo selezionato; Ctrl+C lo copia; chiudendolo si chiude la finestra.
 
+## UI-AC4: le finestre separate (issue #532)
+
+Solo aspetto, clic e tasti; provato solo con il client finto.
+
+- **AC4.1 · Il riquadro e le finestre del gioco.** `/au mode confirm`, `/au greet`: una proposta aspetta. Premi **Esc** per il menu del gioco, poi apri la mappa. **Atteso:** stanno sopra il
+  riquadro e prendono loro i clic. Con `/au journal` aperto e una proposta in attesa il riquadro è accanto alla finestra o nella sua striscia, e un clic nella finestra non lo copre. **Segnala:** il riquadro sopra il menu.
+- **AC4.2 · La barra di una proposta.** Apri il menu del canale (anche in gruppo) e scegline un altro. **Atteso:** non parte nulla; il menu mostra il canale nuovo; il conto alla rovescia
+  aspetta finché il menu è aperto. Premi **Modifica**: il conteggio è sotto il campo.
+- **AC4.3 · Un testo grande.** In **Impostazioni > Narratore** porta *Dimensione del testo* a 28, poi a 12, in inglese e in italiano, con i quattro segni della voce. **Atteso:** nome, icone e pulsanti la seguono; nessuna parola sopra un'altra.
+  Lo stesso in **Impostazioni > NPC** a 24 con `/au talk test`.
+- **AC4.4 · Un consenso.** `/au wizard`, la pagina della chat, *Automatica*. **Atteso:** la domanda sopra la guida; *Attiva* non fa nulla per due secondi. Premi **Esc**: si chiude solo la domanda. Ancora **Esc**:
+  si chiude la guida. Poi `/au mode auto` senza finestre aperte: la domanda in mezzo allo schermo; un combattimento la chiude. **Segnala:** Esc che chiude tutte e due, o il menu del gioco che si apre.
+- **AC4.5 · L'ultima pagina della guida.** **Atteso:** undici parti con la loro icona; i tasti che hai assegnato sono scritti accanto ai nomi.
+- **AC4.6 · Il dialogo con l'NPC.** `/au talk test` con un tasto assegnato a *Dialogo con l'NPC: risposta 1*. **Atteso:** il tasto a destra della risposta; le risposte lunghe su due righe; Esc non lo chiude. Trascinalo via, poi
+  **Impostazioni > Aspetto > Riposiziona le finestre**: torna al suo posto. *Posizione bloccata* in **Impostazioni > NPC** ferma il trascinamento.
+- **AC4.7 · Alt+Z sulla finestra del romanticismo.** Con la finestra aperta premi **Alt+Z** due volte. **Atteso:** torna e i suoi pulsanti funzionano; **Esc** la chiude.
+- **AC4.8 · La ruota a un bordo e nella visuale libera.** Tieni il tasto della ruota con il puntatore al bordo basso dello schermo. **Atteso:** il nome sotto la ruota si vede. Poi tieni il tasto destro per girare
+  la visuale e apri la ruota. **Atteso:** la visuale si ferma e il mouse punta. **Segnala:** il puntatore perso, o la visuale bloccata dopo.
+- **AC4.9 · Premi e scegli.** **Impostazioni > Ruota delle emote > Come funziona**. **Atteso:** una pressione la apre; un clic esegue; i tasti da 1 a 9 e 0 eseguono; il centro, Esc, il tasto destro e il suo tasto la chiudono; gli altri tasti (camminare)
+  funzionano mentre è aperta. In combattimento i tasti numerici sono della barra delle azioni, nessun messaggio "azione bloccata".
+- **AC4.10 · Un controller, se ce l'hai.** Assegna la ruota a un pulsante, tienilo, spingi la levetta destra. **Atteso:** si accende l'emote in quella direzione. **Segnala:** se su e giù sono scambiati, o se lo fa la levetta sinistra.
+- **AC4.11 · Gli spicchi della ruota.** **Atteso:** righe sottili dal centro al bordo tra le emote; lo spicchio sotto il mouse è colorato per intero, proprio tra le sue due righe, con 4, 8 e 12 fette; l'emote
+  che esegui ha un segno tondo per un momento e anche la volta dopo. **Segnala:** righe tutte orizzontali, uno spicchio girato male o tagliato.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

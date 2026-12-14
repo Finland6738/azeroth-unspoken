@@ -167,8 +167,9 @@ return function(rootsCode)
 					e.a = s.alpha or v[4] or 1
 					e.slice = s.slice and s.slice[1]
 					if s.texCoord then e.u1, e.u2, e.v1, e.v2 = s.texCoord[1], s.texCoord[2], s.texCoord[3], s.texCoord[4] end
-					e.rot, e.add = s.rotation, s.blend == "ADD"
+					e.add = s.blend == "ADD"
 				end
+				e.rot = s.rotation
 			else
 				e.text = w:GetText()
 				e.font, e.size = UI_FONT(w)
@@ -192,6 +193,20 @@ return function(rootsCode)
 				out[#out + 1] = { kind = "FontString", l = l + ins[1], b = b, w = width - ins[1] - ins[2], h = h, strata = strata, level = level, layer = 4, sub = 1, seq = seq, clip = clip,
 					parent = alpha, text = w:GetText(), font = path, size = size, r = c[1], g = c[2], bl = c[3], a = 1, justify = "LEFT", valign = s.multi and "TOP" or "MIDDLE",
 					nowrap = not s.multi, bounded = true }
+			end
+		end
+		if kind == "ScrollingMessageFrame" and s.messages then
+			-- the last messages, from the bottom up, each on the lines it needs
+			local l, b, width, h = rect(w)
+			local path, size = UI_FONT(w)
+			local c, y = s.textColor or { 1, 1, 1, 1 }, b or 0
+			for i = #s.messages, 1, -1 do
+				local tall = UI_HEIGHT(s.messages[i], path, size, width)
+				if not l or y + tall > b + h then break end
+				seq = seq + 1
+				out[#out + 1] = { kind = "FontString", l = l, b = y, w = width, h = tall, strata = strata, level = level, layer = 4, sub = 1, seq = seq, parent = alpha,
+					text = s.messages[i], font = path, size = size, r = c[1], g = c[2], bl = c[3], a = 1, justify = "LEFT", valign = "TOP", bounded = true }
+				y = y + tall
 			end
 		end
 		if kind == "ScrollFrame" then
@@ -297,10 +312,10 @@ end""")
                     du, dv = max(abs(u2 - u1), 1e-4), max(abs(v2 - v1), 1e-4)
                     sw, sh = e.w / du, e.h / dv
                     style += "-webkit-mask:url('%s') %.2fpx %.2fpx/%.2fpx %.2fpx no-repeat;" % (url, -min(u1, u2) * sw, -min(v1, v2) * sh, sw, sh)
-                if e.rot:
-                    style += "transform:rotate(%.3frad);" % -e.rot
                 if e["add"]:
                     style += "mix-blend-mode:plus-lighter;"
+            if e.rot:
+                style += "transform:rotate(%.3frad);" % -e.rot
             out.append('<i style="%s"></i>' % style)
         return "\n".join(out)
 

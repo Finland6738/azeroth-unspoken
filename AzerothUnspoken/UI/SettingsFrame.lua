@@ -573,6 +573,8 @@ BUILD.npcs = function(b)
 		function(v) NS.Config:Set("ui.dialogue.fontSize", v) end, Plain)
 	b.Slide("opt_dialogue_alpha", 30, 100, 5, function() return Round(NS.db.ui.dialogue.alpha) end,
 		function(v) NS.Config:Set("ui.dialogue.alpha", v / 100) end, Percent)
+	b.Switch("opt_dialogue_locked", function() return NS.db.ui.dialogue.locked == true end,
+		function() NS.Config:Set("ui.dialogue.locked", NS.db.ui.dialogue.locked ~= true) end, "opt_dialogue_locked_tip")
 	b.Note("opt_npcs_note", function() return NS:L("opt_npcs_note") end)
 
 	-- Active romance (it needs the attraction axis, which is here too), the allowed tone, the 18+ consent (two steps on, one off; in
@@ -656,6 +658,8 @@ BUILD.wheel = function(b)
 				or (r == "none" and "wheel_unbind_none" or "wheel_bind_failed"))))
 		end, nil, "opt_wheel_unbind_tip", kind = "outlined" },
 	})
+	b.Segment("opt_wheel_mode", b.Words(NS.Config.WHEEL_MODES, "wheelmode_"), function() return wheel().mode end,
+		function(id) NS.Config:Set("ui.wheel.mode", id) end, "opt_wheel_mode_tip")
 	b.Slide("opt_wheel_delay", 0, 500, 50, function() return math.floor((tonumber(wheel().holdDelay) or 0) * 1000 + 0.5) end,
 		function(v) NS.Config:Set("ui.wheel.holdDelay", v / 1000) end, function(v) return v .. " ms" end)   -- nolocale: a unit
 	b.Slide("opt_wheel_deadzone", 16, 80, 2, function() return wheel().deadZone end,

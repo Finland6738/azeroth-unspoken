@@ -1,11 +1,11 @@
 -- Azeroth Unspoken: the romance popup (ADR 0061, docs/specs/romance.md point 11.2; step R2).
--- The big moments of active romance (a declaration, a date, the vow) are told in a box of their own, built like the
--- narrator box: a translucent Panel (never under the narrator's floor), the 3-unit accent bar in the romance voice, a
--- header with the heart before "Romance" and the NPC's name, a tone chip and a close box; under it the badge "addon
--- ambient dialogue"; the scene in the narrator's face; a date's options stacked as romance buttons with their tier chip;
--- the choices at the bottom, from the right (the first primary, "Not yet" a text button). After the choice the same box
--- shows the outcome's scene and a single Close; a welcomed scene of tier 2 or more fades to black (the text, then
--- "Later."), at once with Animations off.
+-- The big moments of active romance (a declaration, a date, the vow) are told in a box of their own, in the shape of a dialog
+-- (UI-AC4): surface-3, radius 28, opaque, with no veil because it is over the game world; the 3-unit accent bar, the heart and the word
+-- "Romance" in the romance voice, a tone badge and a close button; the NPC's name as its title; the badge "addon ambient dialogue"; the
+-- scene; a date's options stacked as romance buttons with their tier badge; the choices at the bottom, from the right (one filled
+-- button, "Not yet" in words alone). The words follow the size of the NPC dialogue's text (#503). After the choice the same box shows
+-- the outcome's scene and a single Close; a welcomed scene of tier 2 or more fades to black (the text, then "Later."), at once with
+-- Animations off.
 -- It never opens by itself: only a moment answer of the dialogue (NPCAlive) or /au romance with the NPC targeted. Esc,
 -- the close box, a fight, death and a loading screen close it as "Not now", at no cost. Narration only: nothing goes to
 -- chat, nothing changes in the game. Not tried in the game client.
@@ -18,9 +18,8 @@ NS.RomanceFrame = RF
 
 RF.NAME = "AzerothUnspokenRomance"
 RF.WIDTH = 440
-RF.PAD = 16
-RF.HEADER_H = 36
-RF.BUTTON_H = 24
+RF.PAD = 24
+RF.FILL = "surface-3"
 RF.FADE = 1.5          -- seconds of the fade to black
 RF.FADE_AFTER = 4      -- seconds the welcomed scene stays before it fades
 RF.DEFAULT_POINT = { "CENTER", "CENTER", 0, 120 }
@@ -48,14 +47,12 @@ local function Positions()
 	return c.windows
 end
 
-local function Alpha()
-	local cfg = NS.db and NS.db.ui and NS.db.ui.narrator or {}
-	local floor = NS.Narrator and NS.Narrator:Floor() or 0.6
-	return math.max(floor, tonumber(cfg.alpha) or 0.85)
-end
+-- the size of the words: the NPC dialogue's, which this popup comes from
+local function Size() return NS.db.ui.dialogue.fontSize end
 
+-- a voice's colour where it reads on the popup's surface, text-1 where it would not
 local function Ink(token)
-	return NS.Narrator and NS.Narrator:Ink(token, Alpha()) or "text-1"
+	return Theme.Contrast({ Theme.Color(token) }, { Theme.Color(RF.FILL) }) >= 4.5 and token or "text-1"
 end
 
 -- the NPC's words inside a scene, in quotes ("..." in English, «...» in Italian), take the NPC's voice (spec 11.2); the
@@ -97,13 +94,16 @@ local function HideAll()
 	frame.later:Hide()
 end
 
--- lays the box out from its top: header, badge, scene, options, rule, bar
+-- lays the box out from its top: header, name, badge, scene, options, bar
 local function Layout()
 	local p = RF.PAD
-	local y = RF.HEADER_H + 4
+	local y = 16 + frame.header:GetHeight() + 4
+	frame.name:ClearAllPoints()
+	frame.name:SetPoint("TOPLEFT", frame, "TOPLEFT", p, -y)
+	y = y + math.ceil(frame.name:GetStringHeight() or 18) + 8
 	frame.badge:ClearAllPoints()
 	frame.badge:SetPoint("TOPLEFT", frame, "TOPLEFT", p, -y)
-	y = y + 22 + 8
+	y = y + frame.badge:GetHeight() + 12
 	frame.text:ClearAllPoints()
 	frame.text:SetPoint("TOPLEFT", frame, "TOPLEFT", p, -y)
 	frame.text:SetWidth(RF.WIDTH - 2 * p)
@@ -111,29 +111,18 @@ local function Layout()
 	if textH <= 0 then textH = 16 * math.ceil(#(frame.text:GetText() or "") * 7 / (RF.WIDTH - 2 * p)) end
 	frame.later:ClearAllPoints()
 	frame.later:SetPoint("TOPLEFT", frame, "TOPLEFT", p, -y)
-	y = y + textH + 12
+	y = y + textH + 16
 	for _, b in ipairs(frame.options) do
 		if b:IsShown() then
 			b:ClearAllPoints()
 			b:SetPoint("TOPLEFT", frame, "TOPLEFT", p, -y)
-			b:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -p, -y)
-			y = y + RF.BUTTON_H + 6
+			y = y + b:GetHeight() + 8
 		end
 	end
-	frame.rule:ClearAllPoints()
-	frame.rule:SetPoint("TOPLEFT", frame, "TOPLEFT", p, -y)
-	frame.rule:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -p, -y)
-	y = y + 8
 	-- the bar, from the right: the first choice is the rightmost
-	local x = -p
-	for _, b in ipairs({ frame.doneBtn, frame.goBtn, frame.waitBtn }) do
-		if b:IsShown() then
-			b:ClearAllPoints()
-			b:SetPoint("TOPRIGHT", frame, "TOPRIGHT", x, -y)
-			x = x - b:GetWidth() - 8
-		end
-	end
-	frame:SetHeight(y + RF.BUTTON_H + p)
+	y = y + 8 + W.FlowEnd(frame.bar, RF.WIDTH - 2 * p, { frame.doneBtn, frame.goBtn, frame.waitBtn })
+	frame:SetHeight(y + p)
+	W.ApplyScale(frame)   -- whole on the screen, whatever the size of its words (#383)
 end
 
 ---Draws the state of the popup.
@@ -142,11 +131,17 @@ function RF:Render()
 	local s = self.state
 	if not s then frame:Hide(); return end
 	HideAll()
-	local alpha = Alpha()
-	Theme.Tint(frame.bg, "bg", alpha)
+	local size = Size()
+	W.SetFontSize(frame.label, "BodyMedium", size)
+	W.SetFontSize(frame.name, "TitleLarge", size + 5)
+	W.SetFontSize(frame.text, "Body", size)
+	W.SetFontSize(frame.later, "Body", size)
+	for _, b in ipairs(frame.options) do b:SetTextSize(size) end
+	for _, b in ipairs({ frame.goBtn, frame.waitBtn, frame.doneBtn }) do b:SetTextSize(size) end
+	frame.header:SetHeight(math.max(32, math.ceil(size * 1.25)))
 	Theme.Text(frame.label, Ink(TOKEN))
 	frame.label:SetText(NS:L("rom_label"))
-	frame.name:SetText(" · " .. (s.name or ""))
+	frame.name:SetText(s.name or "")
 	frame.badge:SetBadge(NS:L("npc_badge"), "accent")
 	local tier = s.tier or NS.Romance:AllowedTier()
 	frame.chip:SetBadge(NS:L("rom_tone_" .. TONE_WORDS[math.max(1, math.min(3, tier))]), "neutral")
@@ -163,23 +158,20 @@ function RF:Render()
 				b.dateId = d.id
 				b:SetText(NS:L("rom_date_" .. d.id))
 				b.chip:SetBadge(NS:L("rom_tone_" .. TONE_WORDS[d.tier]), "neutral")
+				b:SetTrail(b.chip, b.chip:GetWidth() + 8)
 				b:Show()
 			end
 		end
 		if c.go then
 			frame.goBtn:SetText(NS:L(c.go))
-			W.FitButton(frame.goBtn, 120, 240)
 			frame.goBtn:Show()
 		end
 		frame.waitBtn:SetText(NS:L(c.wait or "rom_btn_not_yet"))
-		W.FitButton(frame.waitBtn, 80, 200)
 		frame.waitBtn:Show()
 	else
 		frame.doneBtn:SetText(NS:L("rom_btn_close"))
-		W.FitButton(frame.doneBtn, 90, 200)
 		frame.doneBtn:Show()
 	end
-	W.ApplyScale(frame)
 	Layout()
 end
 
@@ -316,19 +308,18 @@ local function Build()
 	frame:SetMovable(true)
 	frame:SetClampedToScreen(true)
 	frame:EnableMouse(true)
-	frame.parts = Theme.Panel(frame, { radius = 12, fill = "bg", border = "border", shadow = true, shadowAlpha = 0.5 })
-	frame.bg = frame.parts.fill
+	frame.parts = Theme.Panel(frame, { radius = "extra-large", fill = RF.FILL, border = "border", shadow = true, shadowAlpha = 0.5 })
 	-- the romance voice's accent bar along the left edge, inside the corners
 	frame.accent = frame:CreateTexture(nil, "ARTWORK")
-	frame.accent:SetPoint("TOPLEFT", 0, -12)
-	frame.accent:SetPoint("BOTTOMLEFT", 0, 12)
+	frame.accent:SetPoint("TOPLEFT", 0, -28)
+	frame.accent:SetPoint("BOTTOMLEFT", 0, 28)
 	frame.accent:SetWidth(3)
 	Theme.Fill(frame.accent, TOKEN)
 
 	local header = CreateFrame("Frame", nil, frame)
-	header:SetPoint("TOPLEFT", 0, 0)
-	header:SetPoint("TOPRIGHT", 0, 0)
-	header:SetHeight(RF.HEADER_H)
+	header:SetPoint("TOPLEFT", 0, -16)
+	header:SetPoint("TOPRIGHT", 0, -16)
+	header:SetHeight(32)
 	header:EnableMouse(true)
 	header:RegisterForDrag("LeftButton")
 	header:SetScript("OnDragStart", function() frame:StartMoving() end)
@@ -339,15 +330,15 @@ local function Build()
 	end)
 	frame.header = header
 	frame.heart = W.Icon(header, "favorite", 16, TOKEN, "ARTWORK", true)
-	frame.heart:SetPoint("LEFT", header, "LEFT", 14, 0)
+	frame.heart:SetPoint("LEFT", header, "LEFT", RF.PAD, 0)
 	frame.label = Theme.NewText(header, "BodyMedium", TOKEN)
 	frame.label:SetPoint("LEFT", frame.heart, "RIGHT", 6, 0)
-	frame.name = Theme.NewText(header, "BodyMedium", "text-2")
-	frame.name:SetPoint("LEFT", frame.label, "RIGHT", 0, 0)
-	-- the close box (Not now), then the tone chip to its left
-	local close = W.IconButton(header, { icon = "close", size = 24, iconSize = 18, onClick = function() RF:Close("close") end,
+	frame.name = W.Text(frame, "title-large", "text-1")
+	frame.name:SetWidth(RF.WIDTH - 2 * RF.PAD)
+	-- the close button (Not now), then the tone badge to its left
+	local close = W.IconButton(header, { icon = "close", onClick = function() RF:Close("close") end,
 		tip = function() return NS:L("rom_tip_close") end })
-	close:SetPoint("RIGHT", header, "RIGHT", -10, 0)
+	close:SetPoint("RIGHT", header, "RIGHT", -16, 0)
 	frame.closeBox = close
 	frame.chip = W.Badge(header, "", "neutral")
 	frame.chip:SetPoint("RIGHT", close, "LEFT", -8, 0)
@@ -365,26 +356,26 @@ local function Build()
 
 	frame.options = {}
 	for i = 1, RF.MAX_OPTIONS do
-		local b = W.FlatButton(frame, "", RF.WIDTH - 2 * RF.PAD, RF.BUTTON_H, function(self) RF:Choose(self.dateId) end, "romance")
-		b.heart = W.Icon(b, "favorite", 14, TOKEN, "OVERLAY", true)
-		b.heart:SetPoint("RIGHT", b.label, "LEFT", -6, 0)
+		local b = W.WideButton(frame, { kind = "romance", width = RF.WIDTH - 2 * RF.PAD, onClick = function(self) RF:Choose(self.dateId) end })
+		b:SetLead("favorite", true)
 		b.chip = W.Badge(b, "", "neutral")
-		b.chip:SetPoint("RIGHT", b, "RIGHT", -6, 0)
 		b:Hide()
 		frame.options[i] = b
 	end
-	frame.rule = frame:CreateTexture(nil, "BORDER")
-	Theme.Line(frame.rule)
-	Theme.Fill(frame.rule, "border-subtle")
-	frame.goBtn = W.FlatButton(frame, "", 140, RF.BUTTON_H, function() RF:Choose() end, "primary")
-	frame.waitBtn = W.FlatButton(frame, "", 100, RF.BUTTON_H, function() RF:Close("later") end, "text")
-	frame.doneBtn = W.FlatButton(frame, "", 100, RF.BUTTON_H, function() RF:Close("close") end, "primary")
+	frame.bar = CreateFrame("Frame", nil, frame)
+	frame.bar:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", RF.PAD, RF.PAD)
+	frame.bar:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -RF.PAD, RF.PAD)
+	local function Btn(kind, onClick) return W.Button(frame.bar, { kind = kind, height = W.HEIGHT.button, onClick = onClick }) end
+	frame.goBtn = Btn("filled", function() RF:Choose() end)
+	frame.waitBtn = Btn("text", function() RF:Close("later") end)
+	frame.doneBtn = Btn("filled", function() RF:Close("close") end)
 	for _, b in ipairs({ frame.goBtn, frame.waitBtn, frame.doneBtn }) do b:Hide() end
 
 	-- Esc hides it (UISpecialFrames): before a choice, that is "Not now"
 	W.CloseOnEscape(RF.NAME)
-	frame:SetScript("OnHide", function()
-		if frame.closing then return end
+	frame:SetScript("OnHide", function(self)
+		-- hidden with the whole interface (Alt+Z, a cinematic) it is still open, and comes back as it was (#450)
+		if frame.closing or self:IsShown() then return end
 		if RF.state then RF.state, RF.last = nil, "escape" end
 	end)
 end

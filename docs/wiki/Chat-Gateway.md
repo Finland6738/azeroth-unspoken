@@ -53,16 +53,16 @@ World of Warcraft only lets an addon post to `/say` and `/yell` in the open worl
 
 When a proposal is waiting:
 
-- the narrator box shows the line, the label says *proposal* and counts down, and a bar of buttons appears under it: the channel on a chip at the left, then a quiet **Discard**, **Another**, **Edit**, **To chat** and **Send**, the one coloured button (the theme's accent);
+- the narrator box shows the line, the label says *proposal* and counts down, and a bar of buttons appears under it: the channel in a menu at the left, then **Discard**, **Another**, **Edit**, **To chat** and **Send**, the one coloured button (the theme's accent);
 - the speak button lights up (an accent ring and a soft glow), and its tooltip shows the text and the channel.
 
 | Action | Button on the box | Key or command |
 |---|---|---|
 | Send it | **Send** | speak key, speak button, `/au speak` |
-| Edit it | **Edit** (opens the editor, with a **length counter** on its right, for example *length 12 of 255*: the bytes the line will take in chat and the channel's limit; over it the counter turns red and says *(cut)*, and the end is cut when sent; Enter sends, Esc closes) | in preview mode, the speak key opens the editor |
+| Edit it | **Edit** (opens the editor, with a **length counter** under it, for example *length 12 of 255*: the bytes the line will take in chat and the channel's limit; over it the counter turns red and says *(cut)*, and the end is cut when sent; Enter sends, Esc closes) | in preview mode, the speak key opens the editor |
 | Get a different line | **Another** | `/au another` or its key |
 | Copy into the chat box | **To chat** | `/au copy` |
-| Change the channel | the channel chip | `/au channel next`; `/au channel <channel>` sets the default |
+| Change the channel | the channel menu at the left of the bar (choosing one sends nothing) | `/au channel next`; `/au channel <channel>` sets the default |
 | Throw it away | **Discard** (the **x** only hides the box: the proposal keeps waiting) | `/au cancel` |
 
 **No proposal waiting?** The speak key, button and `/au speak` ask for a new line that fits the moment (a battle cry in combat, a thought otherwise). It comes as a proposal: press again to send it. In private mode it is shown only to you, in the narrator box.
@@ -192,7 +192,7 @@ If you try to send too fast, you see *"too fast: wait a few seconds before sendi
 
 ![Illustrative mockup: a line proposed for chat](../design/mockups/png/proposal.png)
 
-*Illustrative mockup, not an in-game screenshot: a line proposed for /say: the channel chip, then Discard, Another, Edit, To chat and Send.*
+*Illustrative mockup, not an in-game screenshot: a line proposed for /say: the channel, then Discard, Another, Edit, To chat and Send.*
 
 ![Illustrative mockup: the proposal in the editor](../design/mockups/png/proposal-editor.png)
 
