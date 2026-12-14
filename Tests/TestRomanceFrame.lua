@@ -346,7 +346,7 @@ T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent
 	-- the tone: Courteous; Explicit disabled without the consent
 	local tone = S:Row("opt_romance_tone")
 	T.eq(tone.seg:Active(), 1, "Courteous")
-	T.ok(tone.seg.buttons[3]:GetAlpha() < 1, "Explicit disabled without the consent")
+	T.ok(not tone.seg.buttons[3]:IsEnabled() and tone.seg.buttons[3].label:GetAlpha() < 1, "Explicit disabled without the consent")
 	tone.seg:Select(2)
 	T.eq(NS.db.relations.romanceTone, 2, "Intimate chosen")
 	-- the consent: two steps

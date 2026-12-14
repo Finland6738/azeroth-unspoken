@@ -101,7 +101,7 @@ def main():
     for rel in sorted(listed):
         check(rel in on_disk, f"listed in Assets.lua and present: Media/{rel}")
     for rel in sorted(on_disk):
-        if rel.startswith("Fonts/") and rel.endswith("-OFL.txt"):
+        if (rel.startswith("Fonts/") and rel.endswith("-OFL.txt")) or rel == "voices-LICENSE.txt":
             continue   # licence texts are not assets
         check(rel in listed, f"present and listed in Assets.lua: Media/{rel}")
         check(rel.endswith((".tga", ".ttf", "-OFL.txt")), f"Media/{rel} has a known kind (tga, ttf, OFL text)")
@@ -136,7 +136,14 @@ def main():
         check((hd["w"], hd["h"]) == (w, h), f"{name}: {hd['w']}x{hd['h']} equals the table ({w}x{h})")
         check(pow2(hd["w"]) and pow2(hd["h"]), f"{name}: power-of-two sides")
         check(hd["size"] >= 18 + hd["id_len"] + hd["w"] * hd["h"] * 4, f"{name}: the pixel data is complete")
-        if cell:
+        if cell and name == "voices":
+            src = read(os.path.join(ROOT, "tools", "make_voice_icons.py"))
+            made = re.findall(r'\("(\w+)", "\w+"\)', re.search(r"^VOICES = \[(.*?)\]", src, re.M | re.S).group(1))
+            mine = re.findall(r'"(\w+)"', re.search(r"Assets\.voices\s*=\s*\{(.*?)\}", text, re.S).group(1))
+            check(made == mine, f"Assets.voices equals VOICES of tools/make_voice_icons.py ({len(mine)})")
+            check(len(mine) <= (w // cell) * (h // cell), "the voices fit in their sheet")
+            check("Apache License" in read(os.path.join(MEDIA, "voices-LICENSE.txt")), "the licence of the voice icons ships with them")
+        elif cell:
             check(w % cell == 0 and h % cell == 0, f"{name}: the sheet is a whole number of {cell}-pixel cells")
 
     # icons: the names of the table are the cells drawn by tools/make_media.py, in the same order

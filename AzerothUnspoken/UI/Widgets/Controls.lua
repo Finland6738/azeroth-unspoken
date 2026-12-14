@@ -19,44 +19,47 @@ W.Icon = Icon
 
 W.BADGE_TONES = { accent = "accent-text", ok = "ok", warn = "warn", err = "err", neutral = "text-2" }
 
----The alpha of a badge's pill: 16 % on a dark theme (FDCP), 12 % on a light one, where the green text keeps 4.5:1 only
----on a paler pill (Tests/TestLayout.lua).
----@param themeId? string
----@return number
-function W.BadgeAlpha(themeId)
-	local t = Theme.themes[themeId or Theme.Current()]
-	return (t and t.dark) and 0.16 or 0.12
+W.BADGE_ALPHA = 0.16   -- the tone of a badge's pill over its opaque base, in every theme (Accord; Tests/TestLayout.lua)
+
+-- the words of a badge with the cue of its tone in a colour-vision mode, and the width they take (a theme entry of the
+-- label: it runs again when the mode changes)
+local function BadgeWords(label)
+	label:SetText(Theme.WithCue(label.auToken, label.auWords or ""))
+	label:GetParent():SetSize(math.max(24, math.ceil(label:GetStringWidth() or 0) + 20), 24)
 end
 
-local function BadgeFill(region, themeId)
-	local r, g, b = Theme.Color(region.auToken or "text-2", themeId)
-	region:SetVertexColor(r, g, b, W.BadgeAlpha(themeId))
-end
-
----A pill (24 high) whose width follows its text: the fill is the tone's colour at low alpha, the text the tone's.
----:SetBadge(text, tone).
+---A pill (24 high) whose width follows its text: an opaque base in surface-1 with the tone's colour at 16 % over it, the text
+---in the tone's. The base keeps the text legible on anything (the world, a translucent box: #385). `:SetRing(true)` adds an
+---edge in the tone, for a badge that floats on the world. In a colour-vision mode the words of a state (ok, warn, err) have
+---its icon before them. :SetBadge(text, tone); :GetText() is the text without the cue.
 ---@param parent table
 ---@param text? string
 ---@param tone? string accent | ok | warn | err | neutral
 ---@return table badge
 function W.Badge(parent, text, tone)
 	local f = CreateFrame("Frame", nil, parent)
-	f.fill = Theme.Slice(f, "rr_fill_12", nil, "BACKGROUND")
+	f.base = Theme.Slice(f, "rr_fill_12", "surface-1", "BACKGROUND")
+	f.base:SetAllPoints(f)
+	f.fill = Theme.Slice(f, "rr_fill_12", "text-2", "BORDER", W.BADGE_ALPHA)
 	f.fill:SetAllPoints(f)
-	Theme.Call(f.fill, BadgeFill)
+	f.ring = Theme.Slice(f, "rr_ring_12", "text-2", "ARTWORK")
+	f.ring:SetAllPoints(f)
+	f.ring:Hide()
 	f.label = Theme.NewText(f, "Th", "text-2")
 	f.label:SetPoint("CENTER", f, "CENTER", 0, 0)
 	function f:SetBadge(newText, newTone)
 		self.tone = W.BADGE_TONES[newTone or ""] and newTone or self.tone or "neutral"
 		local t = W.BADGE_TONES[self.tone]
-		self.fill.auToken = t
-		BadgeFill(self.fill, Theme.Current())
+		Theme.Tint(self.fill, t, W.BADGE_ALPHA)
+		Theme.Tint(self.ring, t)
 		Theme.Text(self.label, t)
-		self.label:SetText(newText or "")
-		self:SetSize(math.max(24, math.ceil(self.label:GetStringWidth() or 0) + 20), 24)
+		self.label.auToken, self.label.auWords = t, newText or ""
+		BadgeWords(self.label)
 	end
+	function f:SetRing(shown) self.ring:SetShown(shown == true) end
 	f:SetBadge(text, tone or "neutral")
-	function f:GetText() return self.label:GetText() end
+	Theme.Call(f.label, BadgeWords)
+	function f:GetText() return self.label.auWords end
 	return f
 end
 
@@ -78,7 +81,7 @@ function W.TitleBar(parent, opts)
 	Theme.Fill(bar.line, "border-subtle")
 	bar.line:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 12, 0)
 	bar.line:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", -12, 0)
-	bar.line:SetHeight(Theme.Px(1))
+	Theme.Line(bar.line)
 
 	bar.logoGlow = Theme.Glow(bar, "glow_s", "accent", { layer = "ARTWORK", alpha = 0.35 })
 	bar.logoGlow:SetSize(64, 64)
@@ -92,9 +95,9 @@ function W.TitleBar(parent, opts)
 	bar.title:SetPoint("TOPLEFT", bar, "TOPLEFT", 58, -10)
 	bar.title:SetJustifyH("LEFT")
 	if bar.title.SetWordWrap then bar.title:SetWordWrap(false) end
-	-- Orbitron is written in capitals only; string.upper leaves the accented letters as they are (Orbitron has them)
+	-- Orbitron is written in capitals only, accented letters too (NS.Upper: string.upper works on bytes, #470)
 	local setTitle = bar.title.SetText
-	bar.title.SetText = function(self, text) setTitle(self, type(text) == "string" and text:upper() or text) end
+	bar.title.SetText = function(self, text) setTitle(self, type(text) == "string" and NS.Upper(text) or text) end
 	Theme.TextGlow(bar.title, "accent")
 	bar.subtitle = Theme.NewText(bar, "MonoSmall", "text-3")
 	bar.subtitle:SetPoint("TOPLEFT", bar.title, "BOTTOMLEFT", 0, -4)
@@ -127,8 +130,9 @@ end
 
 -- --- Chip --------------------------------------------------------------------------------------------------------------
 
----A pill with a border (28 high), filled with the accent when selected (the selection is the fill and the ring, not a
----colour of the text only). opts: text, onClick(chip), height, font (a Theme font id, default BodyMedium), pad (28).
+---A pill with an edge in `outline` (28 high), filled with control-active when selected (the selection is the fill and the ring,
+---not a colour of the text only). `c.inkOn(token)`, if set, gives the token really used for the label and the edge of a chip
+---that is not selected, as in W.FlatButton. opts: text, onClick(chip), height, font (a Theme font id, default BodyMedium), pad (28).
 ---:SetSelected(bool), :IsSelected(), :SetLabel(text), :SetEnabled(bool).
 function W.Chip(parent, opts)
 	opts = opts or {}
@@ -136,20 +140,27 @@ function W.Chip(parent, opts)
 	c:SetHeight(opts.height or 28)
 	c.fill = Theme.Slice(c, "rr_fill_12", "surface-2", "BACKGROUND", 0)
 	c.fill:SetAllPoints(c)
-	c.ring = Theme.Slice(c, "rr_ring_12", "border", "BORDER")
+	c.ring = Theme.Slice(c, "rr_ring_12", "outline", "BORDER")
 	c.ring:SetAllPoints(c)
 	c.label = Theme.NewText(c, opts.font or "BodyMedium", "text-2")
 	c.label:SetPoint("CENTER", c, "CENTER", 0, 0)
 	function c:Paint()
-		if self.selected then
-			Theme.Tint(self.fill, "accent", 1)
-			Theme.Tint(self.ring, "accent")
-			Theme.Text(self.label, "on-accent")
+		local off = not self:IsEnabled()
+		if off then
+			Theme.Tint(self.fill, "text-1", self.selected and Theme.STATE.disabledContainer or 0)
+			Theme.Tint(self.ring, "text-1", Theme.STATE.disabledContainer)
+			Theme.Text(self.label, "text-1")
+		elseif self.selected then
+			Theme.Tint(self.fill, "control-active", 1)
+			Theme.Tint(self.ring, "control-active")
+			Theme.Text(self.label, "surface-1")
 		else
+			local on = self.inkOn or function(token) return token end
 			Theme.Tint(self.fill, "surface-2", self.hot and 1 or 0)
-			Theme.Tint(self.ring, self.hot and "border-strong" or "border")
-			Theme.Text(self.label, "text-2")
+			Theme.Tint(self.ring, on(self.hot and "text-2" or "outline", 3))
+			Theme.Text(self.label, on("text-2"))
 		end
+		self.label:SetAlpha(off and W.DISABLED_ALPHA or 1)
 	end
 	function c:SetLabel(text)
 		self.label:SetText(text or "")
@@ -160,7 +171,8 @@ function W.Chip(parent, opts)
 	local setEnabled = c.SetEnabled
 	function c:SetEnabled(enabled)
 		setEnabled(self, enabled and true or false)
-		self:SetAlpha(enabled and 1 or W.DISABLED_ALPHA)
+		if not enabled then self.hot = false end
+		self:Paint()
 	end
 	c:HookScript("OnEnter", function(self) if self:IsEnabled() then self.hot = true; self:Paint() end end)
 	c:HookScript("OnLeave", function(self) self.hot = false; self:Paint() end)
@@ -186,7 +198,7 @@ function W.Tabs(parent, tabs, onSelect)
 	Theme.Fill(bar.line, "border-subtle")
 	bar.line:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 0, 0)
 	bar.line:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", 0, 0)
-	bar.line:SetHeight(Theme.Px(1))
+	Theme.Line(bar.line)
 	bar.indicator = bar:CreateTexture(nil, "ARTWORK")
 	Theme.Fill(bar.indicator, "accent")
 	bar.indicator:SetHeight(2)
@@ -314,21 +326,34 @@ end
 
 -- --- Segmented (pill selector) -----------------------------------------------------------------------------------------
 
----items: { { id, text } }. A surface-2 pill with the selected segment raised (a shape of its own, not a colour only).
----:Select(id), :Active(), :Clear(), :SetEnabled(bool), :SetItemText(id, text), :SetItemShown(id, bool), :Layout().
+---items: { { id, text } }. A surface-2 pill with an edge in `outline`; the selected segment is raised inside a ring in
+---control-active (a shape of its own, not a colour only). A disabled segment has its text at 55 % of text-1.
+---:Select(id), :Active(), :Clear(), :SetEnabled(bool), :SetItemEnabled(id, bool), :SetItemText(id, text), :SetItemShown(id, bool), :Layout().
 ---onSelect(id) after a change.
 function W.Segmented(parent, items, onSelect)
 	local seg = CreateFrame("Frame", nil, parent)
 	seg:SetHeight(32)
 	seg.fill = Theme.Slice(seg, "rr_fill_12", "surface-2", "BACKGROUND")
 	seg.fill:SetAllPoints(seg)
-	seg.ring = Theme.Slice(seg, "rr_ring_12", "border", "BORDER")
+	seg.ring = Theme.Slice(seg, "rr_ring_12", "outline", "BORDER")
 	seg.ring:SetAllPoints(seg)
 	seg.thumb = Theme.Slice(seg, "rr_fill_12", "raised", "ARTWORK")
-	seg.thumbRing = Theme.Slice(seg, "rr_ring_12", "border-strong", "ARTWORK", 1)
+	seg.thumbRing = Theme.Slice(seg, "rr_ring_12", "control-active", "ARTWORK", 1)
 	seg.thumb:Hide()
 	seg.thumbRing:Hide()
 	seg.buttons, seg.order = {}, {}
+
+	-- the texts of the segments and the ring of the chosen one, from the choice and from what is enabled
+	local function paint()
+		for id, b in pairs(seg.buttons) do
+			local off = not b:IsEnabled()
+			Theme.Text(b.label, (off or id == seg.active) and "text-1" or "text-3")
+			b.label:SetAlpha(off and W.DISABLED_ALPHA or 1)
+		end
+		local off = seg.enabled == false
+		Theme.Tint(seg.ring, off and "text-1" or "outline", off and Theme.STATE.disabledContainer or nil)
+		Theme.Tint(seg.thumbRing, off and "text-1" or "control-active", off and Theme.STATE.disabledContainer or nil)
+	end
 
 	function seg:Select(id)
 		local b = self.buttons[id]
@@ -341,7 +366,7 @@ function W.Segmented(parent, items, onSelect)
 			t:SetPoint("BOTTOMRIGHT", b, "BOTTOMRIGHT", 0, 0)
 			t:Show()
 		end
-		for other, ob in pairs(self.buttons) do Theme.Text(ob.label, other == id and "text-1" or "text-3") end
+		paint()
 		if changed and onSelect then onSelect(id) end
 		return true
 	end
@@ -350,12 +375,19 @@ function W.Segmented(parent, items, onSelect)
 		self.active = nil
 		self.thumb:Hide()
 		self.thumbRing:Hide()
-		for _, ob in pairs(self.buttons) do Theme.Text(ob.label, "text-3") end
+		paint()
 	end
 	function seg:SetEnabled(enabled)
 		self.enabled = enabled ~= false
-		self:SetAlpha(self.enabled and 1 or 0.55)
 		for _, ob in pairs(self.buttons) do ob:SetEnabled(self.enabled) end
+		paint()
+	end
+	---One segment that cannot be chosen now (the others can).
+	function seg:SetItemEnabled(id, enabled)
+		local b = self.buttons[id]
+		if not b then return end
+		b:SetEnabled(enabled and true or false)
+		paint()
 	end
 
 	seg.hidden = {}
@@ -515,8 +547,10 @@ function W.Toast(host)
 	function sb:Say(text, tone, seconds)
 		self.ticket = self.ticket + 1
 		local mine = self.ticket
-		self.text:SetText(text or "")
-		Theme.Tint(self.dot, TONES[tone or "accent"] or "accent")
+		self.message = text or ""
+		local token = TONES[tone or "accent"] or "accent"
+		self.text:SetText(Theme.WithCue(token, self.message))   -- a colour-vision mode: the state's shape too
+		Theme.Tint(self.dot, token)
 		self:SetHeight(math.max(44, math.ceil(self.text:GetStringHeight() or 14) + 24))
 		self:SetFrameLevel((host.GetFrameLevel and host:GetFrameLevel() or 1) + 20)
 		Motion.FadeIn(self, Motion.BASE)
@@ -531,13 +565,13 @@ function W.Toast(host)
 		self:Hide()
 		self:SetAlpha(1)
 	end
-	function sb:Message() return self.text:GetText() end
+	function sb:Message() return self.message or "" end
 	return sb
 end
 
 -- --- EditBox ------------------------------------------------------------------------------------------------------------
 
----A one-line field: surface-2 fill, 1-unit ring (accent while it has the keyboard), the body font in text-1. Returns the
+---A one-line field: surface-2 fill, 1-unit ring in `outline` (control-active while it has the keyboard), the body font in text-1. Returns the
 ---EditBox itself, as before UI-3 (W.EditBox(parent, width, height)); Esc and Enter take the keyboard away unless the
 ---caller sets its own scripts.
 ---@param parent table
@@ -550,15 +584,15 @@ function W.EditBox(parent, width, height)
 	box:SetAutoFocus(false)
 	box.fill = Theme.Slice(box, "rr_fill_8", "surface-2", "BACKGROUND")
 	box.fill:SetAllPoints(box)
-	box.ring = Theme.Slice(box, "rr_ring_8", "border", "BORDER")
+	box.ring = Theme.Slice(box, "rr_ring_8", "outline", "BORDER")
 	box.ring:SetAllPoints(box)
 	box:SetFontObject(Theme.Font("Body") or ChatFontNormal)
 	box:SetTextInsets(8, 8, 0, 0)
 	Theme.Text(box, "text-1")
 	box.auThemed = true
 	box:SetScript("OnEscapePressed", function(self) self:ClearFocus() end)
-	box:HookScript("OnEditFocusGained", function(self) Theme.Tint(self.ring, "accent") end)
-	box:HookScript("OnEditFocusLost", function(self) Theme.Tint(self.ring, "border") end)
+	box:HookScript("OnEditFocusGained", function(self) Theme.Tint(self.ring, "control-active") end)
+	box:HookScript("OnEditFocusLost", function(self) Theme.Tint(self.ring, "outline") end)
 	return box
 end
 
@@ -575,7 +609,7 @@ function W.ChoiceList(parent, opts)
 	f:SetSize(opts.width or 240, rows * rowH + 8)
 	f.fill = Theme.Slice(f, "rr_fill_8", "surface-2", "BACKGROUND")
 	f.fill:SetAllPoints(f)
-	f.ring = Theme.Slice(f, "rr_ring_8", "border", "BORDER")
+	f.ring = Theme.Slice(f, "rr_ring_8", "outline", "BORDER")
 	f.ring:SetAllPoints(f)
 	f.choices, f.offset, f.rowH, f.rowsShown = {}, 0, rowH, rows
 	f:EnableMouseWheel(true)
@@ -590,7 +624,7 @@ function W.ChoiceList(parent, opts)
 		b.mark:SetAllPoints(b)
 		b.dot = b:CreateTexture(nil, "ARTWORK")
 		b.dot:SetTexture(Assets.textures.circle.path)
-		Theme.Tint(b.dot, "accent", 0)
+		Theme.Tint(b.dot, "control-active", 0)
 		b.dot:SetSize(8, 8)
 		b.dot:SetPoint("LEFT", b, "LEFT", 8, 0)
 		b.label = Theme.NewText(b, "Body", "text-2")
@@ -611,7 +645,7 @@ function W.ChoiceList(parent, opts)
 				b.label:SetText(c.text or "")
 				Theme.Text(b.label, on and "text-1" or c.token or "text-2")
 				Theme.Fill(b.mark, "raised", on and 1 or 0)
-				Theme.Tint(b.dot, "accent", on and 1 or 0)
+				Theme.Tint(b.dot, "control-active", on and 1 or 0)
 				b:Show()
 			else
 				b:Hide()
@@ -660,7 +694,7 @@ function W.Select(parent, opts)
 	sel:SetSize(opts.width or 200, 28)
 	sel.fill = Theme.Slice(sel, "rr_fill_8", "surface-2", "BACKGROUND")
 	sel.fill:SetAllPoints(sel)
-	sel.ring = Theme.Slice(sel, "rr_ring_8", "border", "BORDER")
+	sel.ring = Theme.Slice(sel, "rr_ring_8", "outline", "BORDER")
 	sel.ring:SetAllPoints(sel)
 	sel.label = Theme.NewText(sel, "Body", "text-1")
 	sel.label:SetPoint("LEFT", sel, "LEFT", 10, 0)
@@ -685,7 +719,6 @@ function W.Select(parent, opts)
 		onSelect = function(id) sel:Select(id) end })
 	sel.list:SetPoint("TOPLEFT", sel.popup, "TOPLEFT", 0, 0)
 	sel.popup:SetSize(opts.width or 200, (opts.rows or 6) * 24 + 8)
-	Theme.Tint(sel.list.ring, "border-strong")
 
 	local function paint()
 		local text
@@ -720,13 +753,13 @@ function W.Select(parent, opts)
 		self.popup:Show()
 		Motion.FadeIn(self.popup, Motion.BASE)
 		Motion.Rotate(self.arrow, math.pi / 2, Motion.BASE)   -- up while open
-		Theme.Tint(self.ring, "accent")
+		Theme.Tint(self.ring, "control-active")
 	end
 	function sel:Close()
 		if not self.popup:IsShown() then return end
 		self.popup:Hide()
 		Motion.Rotate(self.arrow, -math.pi / 2, Motion.BASE)
-		Theme.Tint(self.ring, "border")
+		Theme.Tint(self.ring, "outline")
 	end
 	sel:SetScript("OnClick", function(self) if self:IsOpen() then self:Close() else self:Open() end end)
 	sel:HookScript("OnHide", function(self) self:Close() end)
@@ -737,7 +770,7 @@ end
 
 -- --- Switch ---------------------------------------------------------------------------------------------------------------
 
----A 44 x 26 pill: the track is surface-3 (accent when on), the thumb a circle that slides in 200 ms; on, the thumb sits on
+---A 44 x 26 pill: the track is surface-3 in an edge of `outline` (control-active when on), the thumb a circle that slides in 200 ms; on, the thumb sits on
 ---the right and the track is filled, so the state is a position as well as a colour. opts: on (bool), onChange(on, user)
 ---after a click or :SetOn(v) without `silent`. :IsOn(), :SetOn(v, silent), :SetEnabled(bool).
 function W.Switch(parent, opts)
@@ -746,7 +779,7 @@ function W.Switch(parent, opts)
 	b:SetSize(44, 26)
 	b.track = Theme.Slice(b, "rr_fill_12", "surface-3", "BACKGROUND")
 	b.track:SetAllPoints(b)
-	b.ring = Theme.Slice(b, "rr_ring_12", "text-3", "BORDER")
+	b.ring = Theme.Slice(b, "rr_ring_12", "outline", "BORDER")
 	b.ring:SetAllPoints(b)
 	b.thumb = b:CreateTexture(nil, "ARTWORK")
 	b.thumb:SetTexture(Assets.textures.circle.path)
@@ -759,10 +792,15 @@ function W.Switch(parent, opts)
 	end
 	thumbAt(4)
 	local function paint()
-		if b.on then
-			Theme.Tint(b.track, "accent"); Theme.Tint(b.ring, "accent"); Theme.Tint(b.thumb, "on-accent")
+		if not b:IsEnabled() then
+			-- disabled: the position of the thumb still says on or off
+			Theme.Tint(b.track, "text-1", Theme.STATE.disabledContainer)
+			Theme.Tint(b.ring, "text-1", Theme.STATE.disabledContainer)
+			Theme.Tint(b.thumb, "text-1", W.DISABLED_ALPHA)
+		elseif b.on then
+			Theme.Tint(b.track, "control-active"); Theme.Tint(b.ring, "control-active"); Theme.Tint(b.thumb, "surface-1")
 		else
-			Theme.Tint(b.track, "surface-3"); Theme.Tint(b.ring, "text-3"); Theme.Tint(b.thumb, "text-2")
+			Theme.Tint(b.track, "surface-3"); Theme.Tint(b.ring, "outline"); Theme.Tint(b.thumb, "text-2")
 		end
 	end
 	function b:IsOn() return self.on end
@@ -778,7 +816,7 @@ function W.Switch(parent, opts)
 	local setEnabled = b.SetEnabled
 	function b:SetEnabled(enabled)
 		setEnabled(self, enabled and true or false)
-		self:SetAlpha(enabled and 1 or W.DISABLED_ALPHA)
+		paint()
 	end
 	b:SetScript("OnClick", function(self)
 		if self:IsEnabled() then self:SetOn(not self.on) end
@@ -789,9 +827,12 @@ end
 
 -- --- Slider ---------------------------------------------------------------------------------------------------------------
 
--- The track is text-3 (#183: a control is 3:1 against the window in both themes, Tests/TestKeyboard.lua), the part up to
--- the thumb the accent, the thumb a text-1 circle; a scale with negative values has a mark on zero.
-W.SLIDER_TRACK = "text-3"
+-- The track is a thin line in `outline` (#183: 3:1 against the window in every theme, Tests/TestKeyboard.lua); the part up to
+-- the thumb is a bar three times as thick in control-active (4.5:1 against the window): no pair of colours is 3:1 from each
+-- other and from the window in the light theme, so the thickness tells the filled part from the track (#501). The thumb is a
+-- text-1 circle; a scale with negative values has a mark on zero.
+W.SLIDER_TRACK, W.SLIDER_FILL = "outline", "control-active"
+W.SLIDER_TRACK_H, W.SLIDER_FILL_H = 2, 6
 W.SLIDER_STEP_BUTTON, W.SLIDER_GAP = 24, 4   -- the "-" and "+" of a slider: 24x24 targets (#183)
 
 -- Cursore a trascinamento, solo con texture (nessun modello): una barra, un indicatore e, per le scale con valori negativi,
@@ -817,13 +858,13 @@ function W.Slider(parent, width, min, max, onChange, opts)
 	s.step = opts.step or math.max(1, math.floor((max - min) / 20 + 0.5))
 	local bar = s:CreateTexture(nil, "BACKGROUND")
 	bar:SetPoint("LEFT", s, "LEFT", inset, 0)
-	bar:SetSize(s.width, 4)
+	bar:SetSize(s.width, W.SLIDER_TRACK_H)
 	Theme.Fill(bar, W.SLIDER_TRACK)
 	s.bar = bar
 	local origin = (min < 0 and max > 0) and (-min) / (max - min) or 0
 	s.fillBar = s:CreateTexture(nil, "BORDER")
-	s.fillBar:SetHeight(4)
-	Theme.Fill(s.fillBar, "accent")
+	s.fillBar:SetHeight(W.SLIDER_FILL_H)
+	Theme.Fill(s.fillBar, W.SLIDER_FILL)
 	if min < 0 and max > 0 then
 		local zero = s:CreateTexture(nil, "ARTWORK")
 		zero:SetPoint("CENTER", s, "LEFT", inset + s.width * origin, 0)

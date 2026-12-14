@@ -1979,6 +1979,28 @@ Costruito e provato solo fuori dal gioco. Non si sa se il client dica davvero ch
   applicalo all'arma fuori dal combattimento. **Atteso:** la frase di preparazione arriva. **Segnala:** se la creazione
   parla ancora (il client non segna i veleni come creazione) o se l'applicazione resta muta.
 
+## UI-AC1: tema Accord, visione dei colori e segno della voce (issue #532)
+
+Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gioco prima di installare**: le immagini sono file nuovi.
+
+- **AC1.1 · I tre temi.** Apri il diario, poi **Impostazioni > Aspetto**, e scegli Nebula, Aurora e Accord. **Atteso:** la pagina, il
+  diario e il riquadro del narratore cambiano subito, senza `/reload`. **Segnala:** i testi poco leggibili in Accord.
+- **AC1.2 · Visione dei colori.** Metti in pausa l'addon, poi scegli *Rosso-verde* e *Blu-giallo*. **Atteso:** il badge *In pausa*
+  cambia colore e prende un triangolo prima della parola; *Normale* toglie entrambi. **Segnala:** se l'iconcina è allineata alla parola.
+- **AC1.3 · Il segno della voce.** In **Impostazioni > Narratore** premi *Prova il narratore*, poi prova *Barra*, *Piccolo*, *Grande* e
+  *Fascia*. **Atteso:** un segno alla volta, nel colore della voce, con un'icona nitida; il testo non ci finisce mai sotto. Prova
+  anche con il testo a 28, una proposta con i suoi pulsanti, l'editor e una canzone lunga. **Segnala:** icone sfocate, o un angolo
+  della fascia fuori dal riquadro.
+- **AC1.4 · Riquadro molto trasparente.** Porta *Opacità dello sfondo* al 55% e guarda il riquadro sulla neve o sul cielo chiaro, e in
+  una grotta buia. **Atteso:** Scarta, Un'altra, Modifica, il canale e le tre icone si leggono.
+- **AC1.5 · In pausa su uno sfondo chiaro.** Metti in pausa e guarda il pulsante "pronuncia" sulla neve o sul cielo. **Atteso:** il
+  badge e il pulsante si vedono.
+- **AC1.6 · Controlli.** Guarda interruttori, cursori, segmenti e caselle di testo nei tre temi. **Atteso:** bordi netti, verde acqua
+  quando sono in uso; la parte piena di un cursore è più spessa del resto.
+- **AC1.7 · Caratteri e scala.** Cambia **Caratteri** in *Gioco* e ritorno con il narratore e la sua cronologia aperti. **Atteso:**
+  l'etichetta e la cronologia cambiano subito. Poi cambia la scala delle finestre e quella dell'interfaccia del gioco. **Atteso:** le
+  linee sottili restano sottili e intere.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

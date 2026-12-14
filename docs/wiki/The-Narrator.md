@@ -17,7 +17,7 @@ For each moment it decides whether to speak. Most of the time it stays silent: s
 
 ## The four voices
 
-Every line belongs to one of four voices. The box tells them apart in more than one way, so that colour is never the only cue: a thin **bar in the voice's colour** along the left edge, the **text and the voice's name in that colour**, and the **inner voice in a different typeface** (narrower, like handwriting in the margin). The four colours also differ in **lightness**, so Character (gold) and NPC (green) stay apart for players who do not see red and green well. Each of the two themes (**Nebula**, dark, and **Aurora**, light: Settings > Appearance) has its own four colours, light ones on the dark box and dark ones on the light box, and the box follows a change of theme at once.
+Every line belongs to one of four voices. The box tells them apart in more than one way, so that colour is never the only cue: a **mark in the voice's colour** (a thin bar along the left edge, or a square or a band: your choice in Settings > Narrator > **Voice mark**), an **icon for each voice** (a book for the Narrator, an eye for the inner voice, a person for your character, two balloons for an NPC), the **text and the voice's name in that colour**, and the **inner voice in a different typeface** (narrower, like handwriting in the margin). The four colours also differ in **lightness**, so Character (gold) and NPC (green) stay apart for players who do not see red and green well. The dark themes (**Nebula** and **Accord**: Settings > Appearance) have light colours and the light one (**Aurora**) has dark ones, and the box follows a change of theme at once.
 
 | Voice | What it is | Example | Can it go to chat? |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Every line belongs to one of four voices. The box tells them apart in more than 
 | **Character** | words your character could say out loud | *"Well met, friend. The road was kind today."* | yes, as `/say` or on a channel you choose, if you send it |
 | **NPC** | something said by a person around you | *"Mind the step, traveller."* | **never** |
 
-A fifth look, the **Bard** (rose on Nebula, wine red on Aurora, with a note before its name), shows the songs, verses and tales your character remembers: it is the inner voice's piece in another box, and only its **Share** button can send it to chat, on your click (see [[Literary Forms|Literary-Forms]]).
+A fifth look, the **Bard** (rose on the dark themes, wine red on Aurora, with a note before its name), shows the songs, verses and tales your character remembers: it is the inner voice's piece in another box, and only its **Share** button can send it to chat, on your click (see [[Literary Forms|Literary-Forms]]).
 
 The inner voice and the NPC voice always stay private, whatever you choose in the [[Chat Gateway]]. You can turn the inner voice down or off in your [[character's personality|Character-Soul-and-Total-RP-3]].
 
@@ -98,9 +98,10 @@ These pieces are private: they are never offered for chat. A song, verse or tale
 | Narrator box | on (off: lines appear in your chat window, visible only to you) |
 | Text duration | 8 seconds, plus the time to read the line (2–30) |
 | Reading speed | 14 characters a second (8, 11, 14, 18 or 24): a 140-character line stays 8 + 10 = 18 seconds. A piece with several lines adds a short pause (0.8 s) after each line |
-| Background opacity | 80% (55–100%); the text itself is always fully opaque. The box is never thinner than 55%, and not thinner than 60% in the dark theme, where its light text needs a darker box to stay readable over a bright scene |
+| Background opacity | 80% (55–100%); the text itself is always fully opaque. The box is never thinner than 55%, and not thinner than about 60% in the dark themes, where its light text needs a darker box to stay readable over a bright scene |
 | Animations (Settings > Appearance; was Reduce motion) | on (the box fades in for a moment, a thin time line runs down; off: the box appears at once, no time line, verses appear all at once) |
 | Text size | 14 (10–28) |
+| Voice mark | bar (or a small square, a large square, a band) |
 | Position locked | no |
 | In combat | hold until combat ends (show, chat frame only, hold, silent) |
 | History | the last 30 lines, this session only |
@@ -109,8 +110,8 @@ See the [[Settings Reference|Settings]].
 
 ## What you will see
 
-- A semi-transparent box with rounded corners near the bottom centre of the screen (dark in Nebula, light in Aurora),
-  with a thin bar in the voice's colour on its left edge. It fades in for a moment (not with **Animations** off).
+- A semi-transparent box with rounded corners near the bottom centre of the screen (dark in Nebula and Accord, light in Aurora),
+  with a thin bar in the voice's colour on its left edge (or the mark you chose). It fades in for a moment (not with **Animations** off).
 - At the top of the box, the voice: *Narrator*, *Inner voice*, *Character* or *NPC*. The top strip grows with the text
   size, so a large label never runs under the buttons or into the line.
 - The line, in the voice's colour (in the ordinary text colour where the voice's colour would be harder to read over

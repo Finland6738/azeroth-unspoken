@@ -41,6 +41,27 @@ Its published SVG path is kept in `MATERIAL` of `tools/make_media.py`, which fil
 the 16 px cell, like the drawn icons. The mockups draw the same path (`tools/mockup_lib.py`). The names and the order of the cells are in `UI/Assets.lua` (`Assets.icons`) and in `ICON_NAMES` of the
 tool, and a test keeps the two equal.
 
+## Icons of the voices (`Media/voices.tga`)
+
+Six icons of the narrator's voices, from **Google's Material Symbols Rounded** ([google/material-design-icons](https://github.com/google/material-design-icons),
+commit `10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7`, file `variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf`), under the **Apache License 2.0**, whose text is
+in `Media/voices-LICENSE.txt`: `menu_book` (narrator), `visibility` (inner voice), `person` (character), `forum` (NPC), `music_note`
+(Bard), `favorite` (romance). `tools/make_voice_icons.py` (adapted from Azeroth Accord's `tools/make_icons.py`) draws each glyph filled, weight 400, as a white
+picture of 48 px; the theme tints it at run time. The font is not shipped. `docs/design/mockups/voices.png` is the same picture, for the mockups.
+
+## From Azeroth Accord (GPL-3.0, same owner)
+
+Step UI-AC1 ([ADR 0064](adr/0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md)) adapted these from Azeroth Accord
+(`Finland6738/azeroth-accord`, commit `be42a07a`):
+
+| Here | From Accord | What |
+|---|---|---|
+| `AzerothUnspoken/UI/Theme.lua` | `AzerothAccord/UI/Theme.lua` | the values of the three themes, the colour-vision palettes and cues, state opacities, shapes, type roles |
+| `tools/check_colour_vision.py` | `tools/check_colour_vision.py` | the colour-vision check, for the three states |
+| `tools/make_voice_icons.py` | `tools/make_icons.py` | the drawing of the voice icons |
+| `Media/rr_*.tga` of radius 4, 16, 20 and 28, `rr_ring2_4.tga`, `rr_ring2_16.tga` | `tools/make_media.py` | drawn by this repository's `tools/make_media.py`, equal byte for byte to Accord's |
+| `Media/pill_fill.tga`, `pill_gloss.tga`, `pill_rim.tga` | the same files | the glossy pill, **copied byte for byte**; Accord had copied them from **Azeroth Guild Finder** (same owner, GPL-3.0, made by its `tools/make_media.py`). Not used by any widget yet |
+
 ## Textures (`Media/*.tga`)
 
 The rounded rectangles and rings, the shadow, the two glows, the pill, the circle, the radial fall-off and the large disc
@@ -57,7 +78,7 @@ not part of the code: the GPL-3.0 of the code does not by itself grant a right t
 ## The NEBULA community logo (`Media/nebula_dark_256.tga`, `Media/nebula_light_256.tga`)
 
 The logo of the NEBULA community, in two variants supplied by the repository owner: the dark-theme art (an orange, pink and
-purple swirl with white stars and the word NEBULA in white, shown with the Nebula theme) and the light-theme art (a blue and
+purple swirl with white stars and the word NEBULA in white, shown with the Nebula and Accord themes) and the light-theme art (a blue and
 green swirl with black stars and word, shown with the Aurora theme). The sources are `assets/nebula/nebula-logo-dark.png` and
 `assets/nebula/nebula-logo-light.png` (the owner's 1024 by 1024 files, cropped to their content, 512 by 492); `tools/make_media.py`
 centres each on a transparent square and scales it to 256 by 256. They are full colour and are never tinted. The Settings > Info

@@ -128,7 +128,7 @@ T.run("ADR 0060: a Bard piece is shown in the Bard's look; the record keeps its 
 	T.eq(rec.speaker, "inner", "and keeps its speaker (the Gateway reads it)")
 	T.ok(Gateway:PrivateReason(rec) == "literary", "the Gateway still keeps it private")
 	T.ok(frame:IsShown(), "the box is on screen")
-	T.ok(frame.bardIcon:IsShown(), "the note icon is shown")
+	T.ok(frame.voiceIcon:IsShown() and frame.voiceIcon.auVoice == "bard", "the note icon is shown")
 	T.ok(frame.label:GetText():find(NS:L("voice_bard"), 1, true), "the label says Bard")
 	T.eq(NS:L("voice_bard"), "Bard", "in English: Bard")
 	T.ok(frame.accent._s.colorTex ~= nil, "the accent bar is painted")
@@ -147,7 +147,7 @@ T.run("ADR 0060: a Bard piece is shown in the Bard's look; the record keeps its 
 	Narrator:Clear()
 	rec = Show(STONE)
 	T.eq(rec.voice, nil, "an inscription is not the Bard's")
-	T.ok(not frame.bardIcon:IsShown(), "no note icon")
+	T.ok(frame.voiceIcon.auVoice ~= "bard", "no note icon")
 	T.ok(frame.label:GetText():find(NS:L("voice_inner"), 1, true), "the inner voice's label")
 	T.ok(not frame.shareBar:IsShown(), "no Share bar")
 
@@ -163,7 +163,7 @@ T.run("ADR 0060: a Bard piece is shown in the Bard's look; the record keeps its 
 	Narrator:Clear()
 	NS.db.bard.share = false
 	Show(VERSE)
-	T.ok(frame.bardIcon:IsShown() and not frame.shareBar:IsShown(), "Share off: the Bard's box without the Share bar")
+	T.ok(frame.voiceIcon.auVoice == "bard" and not frame.shareBar:IsShown(), "Share off: the Bard's box without the Share bar")
 	NS.db.bard.share = true
 
 	-- a one-line piece: nothing to sing line by line, no Share bar

@@ -49,8 +49,22 @@ def floor(theme):
     return pct / 100
 
 
-def ink(theme, token, alpha):
-    return token if worst_contrast(theme, token, alpha) >= 4.5 else "text-1"
+FALLBACK = {"accent-text": ("text-2",), "accent-hover": ("text-2",), "outline": ("text-3", "text-2")}
+
+
+def ink(theme, token, alpha, minimum=4.5):
+    """Narrator:Ink: the token where it reads over any world, else its first fallback that does, at last text-1."""
+    for t in (token,) + FALLBACK.get(token, ()):
+        if worst_contrast(theme, t, alpha) >= minimum:
+            return t
+    return "text-1"
+
+
+# NarratorFrame.lua MARKS: where the name and the text start, the icon, the square or the band, the least height
+MARKS = {"bar": {"label": 34, "text": 14, "icon": 16, "least": 0},
+         "small": {"label": 44, "text": 14, "icon": 16, "tile": 24, "x": 10, "header": 36, "least": 0},
+         "large": {"label": 64, "text": 64, "icon": 24, "tile": 40, "x": 12, "y": 10, "least": 60},
+         "band": {"label": 66, "text": 66, "icon": 28, "band": 52, "least": 60}}
 
 
 def surface(theme, alpha, token="bg"):
@@ -66,10 +80,10 @@ def surface(theme, alpha, token="bg"):
 WIDTH, PAD, ICON, ICON_GAP, MAX_LINES = 440, 14, 24, 6, 12
 
 
-def _icon_button(kind, right, top, hover=False):
+def _icon_button(kind, right, top, hover=False, token="text-2"):
     glyph = {"II": "pause", ">": "play", "H": "history", "x": "cross"}[kind]
     bg = "background:var(--surface-3);" if hover else ""
-    color = "var(--text-1)" if hover else "var(--text-2)"
+    color = "var(--text-1)" if hover else f"var(--{token})"
     return (f'<div class="abs" style="right:{right}px;top:{top}px;width:24px;height:24px;border-radius:8px;{bg}'
             f'display:grid;place-items:center;color:{color}">{icon(glyph, 16)}</div>')
 
@@ -107,12 +121,14 @@ def _share_button(label, hover=False):
 
 def narrator(left, bottom, speaker, s, lang="en", proposal=None, sent=None, editor=None, editor_sel=False,
              paused=False, alpha=0.8, font=14, remaining=0.7, history=None, hover_btn=None, left_s=25, held=0,
-             key=None, reveal=None, scroll=None, theme="nebula", channel_hover=False, share=None):
-    """share (ADR 0060, the Bard's box): None, or {"channel": "SAY" | "EMOTE", "progress": None | (sent, total)}: the Share
+             key=None, reveal=None, scroll=None, theme="nebula", channel_hover=False, share=None, vision="normal", mark="bar"):
+    """mark (ui.narrator.voiceMark): bar | small | large | band. share (ADR 0060, the Bard's box): None, or {"channel": "SAY" | "EMOTE", "progress": None | (sent, total)}: the Share
     bar (the channel chip; Share, or "Next verse n/m" and Stop while the piece is being shared)."""
     a = max(floor(theme), alpha)
-    accent = M.VOICE_TOKENS[speaker]
-    voice_ink = ink(theme, accent, a)
+    voice_ink = ink(theme, M.VOICE_TOKENS[speaker], a)
+    accent = ink(theme, M.VOICE_TOKENS[speaker], a, 3)
+    on_box = {"ghost": f"var(--{ink(theme, 'text-2', a)})", "text": f"var(--{ink(theme, 'accent-text', a)})", "primary": None}
+    chip_look = f"color:var(--{ink(theme, 'text-2', a)});border-color:var(--{ink(theme, 'outline', a, 3)});"
     muted = ink(theme, "text-2", a)
     meta = []
     if proposal:
@@ -130,39 +146,51 @@ def narrator(left, bottom, speaker, s, lang="en", proposal=None, sent=None, edit
         meta.append(L(lang, "bard_sharing", CHANNEL.get(share["channel"], share["channel"])))
     label = hexed(voice_ink, L(lang, VOICE_KEY[speaker])) + (hexed(muted, " · " + " · ".join(meta)) if meta else "")
     label_size = max(12, font - 2)
-    head = max(ICON + 4, label_size + 12)
+    mk = MARKS[mark]
+    head = max(ICON + 4, mk.get("header", 0), label_size + 12)
     extra_h = 12 + (30 if editor is not None else 0) + (34 if (proposal or share) else 0)
     icon_top = (head - ICON) // 2
     header = (f'<div style="position:relative;height:{head}px">'
-              + (f'<div class="abs" style="left:{PAD}px;top:{(head - 16) // 2}px">{icon("note", 16, accent)}</div>'
-                 if speaker == "bard" else "")
-              + text(label, "BodyMedium", None, mode="trunc", left=PAD + (20 if speaker == "bard" else 0),
+              + (f'<div class="abs" style="left:{PAD}px;top:{(head - 16) // 2}px">{M.voice_icon(speaker, 16, accent)}</div>'
+                 if mark == "bar" else "")
+              + text(label, "BodyMedium", None, mode="trunc", left=mk["label"],
                      top=round((head - label_size * 1.25) / 2),
-                     width=WIDTH - PAD - 98 - (20 if speaker == "bard" else 0), extra=f";font-size:{label_size}px")
-              + _icon_button(">" if paused else "II", 8 + 2 * (ICON + ICON_GAP), icon_top, hover_btn == "pause")
-              + _icon_button("H", 8 + ICON + ICON_GAP, icon_top, hover_btn == "history")
-              + _icon_button("x", 8, icon_top, hover_btn == "close") + "</div>")
+                     width=WIDTH - mk["label"] - 98, extra=f";font-size:{label_size}px")
+              + _icon_button(">" if paused else "II", 8 + 2 * (ICON + ICON_GAP), icon_top, hover_btn == "pause", ink(theme, "text-2", a))
+              + _icon_button("H", 8 + ICON + ICON_GAP, icon_top, hover_btn == "history", ink(theme, "text-2", a))
+              + _icon_button("x", 8, icon_top, hover_btn == "close", ink(theme, "text-2", a)) + "</div>")
     face = f"font-family:{M.FAMILY['inner']};font-size:{font + 1}px;" if speaker == "inner" else f"font-size:{font}px;"
-    body = (f'<div style="position:relative;margin:2px {PAD}px {extra_h}px {PAD}px;line-height:1.25;{face}'
+    body = (f'<div style="position:relative;margin:2px {PAD}px {extra_h}px {mk["text"]}px;'
+            f'min-height:{max(0, mk["least"] - head - 14)}px;line-height:1.25;{face}'
             f'color:var(--{voice_ink});white-space:pre-wrap">{_text_block(s, font, reveal, scroll)}</div>')
-    parts = [f'<div class="abs" style="left:0;top:12px;bottom:12px;width:3px;background:var(--{accent})"></div>']
+    voice, below = M.VOICE_TOKENS[speaker], extra_h - 12
+    if mark == "bar":
+        parts = [f'<div class="abs" style="left:0;top:12px;bottom:12px;width:3px;background:var(--{accent})"></div>']
+    else:
+        place = (f'left:0;top:0;bottom:{below}px;width:{mk["band"]}px;border-radius:11px 0 0 {0 if below else 11}px' if mark == "band" else
+                 f'left:{mk["x"]}px;top:{mk.get("y", (head - mk["tile"]) // 2)}px;width:{mk["tile"]}px;height:{mk["tile"]}px;border-radius:8px')
+        parts = [f'<div class="abs" style="{place};background:var(--{voice});display:grid;place-items:center">'
+                 f'{M.voice_icon(speaker, mk["icon"], "bg")}</div>']
     if editor is not None:
         n = len(editor.encode("utf-8"))
+        over = n > 255
         parts.append(editbox(editor, WIDTH - 2 * PAD, 24, focus=True, selected=editor_sel, caret=not editor_sel,
                              left=PAD, bottom=40)
-                     + text(L(lang, "gw_bytes", n, 255), "MonoSmall", "text-3", right=PAD + 8, bottom=44))
+                     + f'<div class="fs nowrap f-MonoSmall" style="right:{PAD - 1}px;bottom:44px;background:var(--surface-2);padding:0 8px;'
+                       f'color:var(--{"err" if over else "text-3"})">{M.cue("err", vision) if over else ""}'
+                       f'{esc(L(lang, "gw_bytes_over" if over else "gw_bytes", n, 255))}</div>')
     if proposal:
         chan = CHANNEL.get(proposal, proposal)
         w_chip = int(len(chan) * 7) + 40
-        chip_html = (f'<div class="chip{" hot" if channel_hover else ""}" style="position:relative;height:24px;'
-                     f'width:{w_chip}px;justify-content:space-between;padding:0 8px 0 10px">{esc(chan)}{icon("chevron", 12, "text-2")}</div>')
+        chip_html = (f'<div class="chip{" hot" if channel_hover else ""}" style="{chip_look}position:relative;height:24px;'
+                     f'width:{w_chip}px;justify-content:space-between;padding:0 8px 0 10px">{esc(chan)}{icon("chevron", 12)}</div>')
         send = L(lang, "btn_send")
         btns = []
         for k, lbl, kind, pad in (("discard", L(lang, "btn_discard"), "text", 8), ("another", L(lang, "btn_another"), "ghost", 20),
                                   ("edit", L(lang, "btn_edit"), "ghost", 20), ("copy", L(lang, "btn_copy"), "ghost", 20),
                                   ("send", send, "primary", 20)):
             extra = 0 if not (k == "send" and key) else len(key) * 7 + 8
-            btns.append(button(lbl, M.fit_width(lbl, 0, 999, pad) + extra, 24, kind, hover=hover_btn == k, inline=True,
+            btns.append(button(lbl, M.fit_width(lbl, 0, 999, pad) + extra, 24, kind, hover=hover_btn == k, inline=True, color=on_box[kind],
                                key=key if k == "send" else None))
         parts.append(f'<div class="abs" style="left:3px;right:0;bottom:35px;height:1px;background:var(--border-subtle)"></div>'
                      f'<div class="abs" style="left:{PAD}px;right:8px;bottom:6px;height:24px;display:flex;gap:6px">'
@@ -171,13 +199,13 @@ def narrator(left, bottom, speaker, s, lang="en", proposal=None, sent=None, edit
         # ADR 0060: the Share bar of a Bard piece, where the proposal bar would be
         chan = CHANNEL.get(share["channel"], share["channel"])
         w_chip = int(len(chan) * 7) + 40
-        chip_html = (f'<div class="chip{" hot" if channel_hover else ""}" style="position:relative;height:24px;'
-                     f'width:{w_chip}px;justify-content:space-between;padding:0 8px 0 10px">{esc(chan)}{icon("chevron", 12, "text-2")}</div>')
+        chip_html = (f'<div class="chip{" hot" if channel_hover else ""}" style="{chip_look}position:relative;height:24px;'
+                     f'width:{w_chip}px;justify-content:space-between;padding:0 8px 0 10px">{esc(chan)}{icon("chevron", 12)}</div>')
         btns = []
         if progress:
             stop = L(lang, "btn_share_stop")
             nxt = L(lang, "btn_share_next", progress[0], progress[1] - 1)
-            btns.append(button(stop, M.fit_width(stop, 0, 999, 8), 24, "text", hover=hover_btn == "stop", inline=True))
+            btns.append(button(stop, M.fit_width(stop, 0, 999, 8), 24, "text", hover=hover_btn == "stop", inline=True, color=on_box["text"]))
             btns.append(_share_button(nxt, hover_btn == "share"))
         else:
             btns.append(_share_button(L(lang, "btn_share"), hover_btn == "share"))
@@ -185,7 +213,7 @@ def narrator(left, bottom, speaker, s, lang="en", proposal=None, sent=None, edit
                      f'<div class="abs" style="left:{PAD}px;right:8px;bottom:6px;height:24px;display:flex;gap:6px">'
                      f'{chip_html}<div style="flex:1"></div>{"".join(btns)}</div>')
     elif remaining:
-        parts.append(thinbar(remaining, WIDTH - 2 * PAD, 2, accent, left=PAD, bottom=3))
+        parts.append(thinbar(remaining, WIDTH - mk["text"] - PAD, 2, accent, left=mk["text"], bottom=3))
     shadow = "box-shadow:var(--shadow);"
     box = (f'<div style="position:relative;width:{WIDTH}px;border-radius:12px;border:1px solid var(--border);'
            f'background:{surface(theme, a)};{shadow}">{header}{body}{"".join(parts)}</div>')
@@ -207,15 +235,15 @@ def narrator(left, bottom, speaker, s, lang="en", proposal=None, sent=None, edit
 
 
 # ---------------------------------------------------------------------------------------------------------------
-# Speak button (UI/SpeakButton.lua): 36 units, a ring (border-strong, accent while lit), a surface-1 disc, the quill;
+# Speak button (UI/SpeakButton.lua): 36 units, a ring (outline, accent while lit, warn while paused), a surface-1 disc, the quill;
 # a glow while a proposal waits; "Paused" as a warn badge under it, not dimmed with it
 # ---------------------------------------------------------------------------------------------------------------
-def speak_button(waiting=False, hover=False, paused=False, theme=None, **pos):
-    ring = "accent" if (waiting or hover) else "border-strong"
+def speak_button(waiting=False, hover=False, paused=False, theme=None, lang="en", vision="normal", **pos):
+    ring = "accent" if (waiting or hover) else ("warn" if paused else "outline")
     ink_ = "accent-text" if waiting else ("text-1" if hover else "text-3")
-    glow = ("box-shadow:0 0 22px rgba(252,126,70,calc(var(--glow-a) * 1.4));" if waiting else "")
+    glow = ("box-shadow:0 0 22px color-mix(in srgb, var(--accent) calc(var(--glow-a) * 140%), transparent);" if waiting else "")
     th = f' data-theme="{theme}"' if theme else ""
-    out = (f'<div class="abs"{th} style="{style(width=36, height=36, **pos)};{"opacity:.5;" if paused else ""}">'
+    out = (f'<div class="abs"{th} style="{style(width=36, height=36, **pos)};{"opacity:.9;" if paused else ""}">'
            f'<div class="abs" style="inset:0;border-radius:50%;background:var(--{ring});{glow}"></div>'
            f'<div class="abs" style="inset:2px;border-radius:50%;background:var(--surface-1);display:grid;place-items:center">'
            f'{icon("quill", 20, ink_)}</div></div>')
@@ -223,7 +251,7 @@ def speak_button(waiting=False, hover=False, paused=False, theme=None, **pos):
         x = pos.get("left", 0) + 18
         y = pos.get("top", 0) + 40
         out += (f'<div class="abs"{th} style="left:{x}px;top:{y}px;transform:translateX(-50%)">'
-                f'{badge(L("en", "paused_badge"), "warn")}</div>')
+                f'{badge(L(lang, "paused_badge"), "warn", ringed=True, vision=vision)}</div>')
     return out
 
 
@@ -701,7 +729,7 @@ def _lines(s, width, size=13):
     return sum(max(1, math.ceil(len(part) * size * 0.5 / width)) for part in s.split("\n"))
 
 
-def settings_content(lang="en", theme="nebula", reload_needed=False, others_state=None, auto_state=None, rpname=True,
+def settings_content(lang="en", theme="nebula", vision="normal", reload_needed=False, others_state=None, auto_state=None, rpname=True,
                      wheel_key=None):
     T = lambda key, *a: L(lang, key, *a)  # noqa: E731
     out, cy = [], 4
@@ -768,7 +796,9 @@ def settings_content(lang="en", theme="nebula", reload_needed=False, others_stat
         return p + a, sy
 
     def look(sy):
-        p = seg("opt_theme", [("nebula", T("theme_nebula")), ("aurora", T("theme_aurora"))], theme, sy)
+        p = seg("opt_theme", [(t, T("theme_" + t)) for t in ("nebula", "aurora", "accord")], theme, sy)
+        sy += 36
+        p += seg("opt_vision", [(v, T("vision_" + v)) for v in ("normal", "rg", "by")], vision, sy)
         sy += 36
         p += sw("opt_neon", True, sy)
         sy += 28
@@ -828,6 +858,8 @@ def settings_content(lang="en", theme="nebula", reload_needed=False, others_stat
         sy += 28
         p += slide("opt_fontsize", 14, 10, 28, "14", sy)
         sy += 28
+        p += seg("opt_voicemark", [(m, T("voicemark_" + m)) for m in MARKS], "bar", sy)
+        sy += 36
         p += sw("opt_locked", False, sy)
         sy += 28
         p += toggle("opt_combat", T("combat_hold"), sy)

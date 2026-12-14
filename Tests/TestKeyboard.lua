@@ -235,7 +235,7 @@ T.run("#183: the paused state in words: the speak button's badge and the narrato
 	Director:SetPaused(true)
 	T.ok(button.badge:IsShown(), "paused: the badge")
 	T.eq(button.badgeText:GetText(), "Paused", "in words")
-	T.eq(button:GetAlpha(), 0.5, "the button is still dimmed")
+	T.eq(button:GetAlpha(), NS.SpeakButton.PAUSED_ALPHA, "the button is a little dimmer, never under 0.8 (#385)")
 	-- a line asked for while paused says so in its label
 	NS:Trigger("muse")
 	local f = Narrator:GetFrame()

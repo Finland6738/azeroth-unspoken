@@ -75,7 +75,8 @@ The look of every window of the addon, shared by the characters of your account.
 
 | Setting | Default | Panel row | What it does |
 |---|---|---|---|
-| Theme | Nebula | **Theme** (two segments) | **Nebula** is dark, **Aurora** is light. Both keep the text readable (4.5:1 contrast). |
+| Theme | Nebula | **Theme** (three segments) | **Nebula** is dark, **Aurora** is light, **Accord** is dark teal and gold, as in the addon Azeroth Accord. All three keep the text readable (4.5:1 contrast). |
+| Colour vision | Normal | **Colour vision** (three segments) | **Red-green** (deuteranopia, protanopia) and **Blue-yellow** (tritanopia) give success, warning and error other colours, in every theme, and put a shape before the words: a check, a triangle, a cross. The other colours stay. **Normal** changes nothing. |
 | Neon effects | on | **Neon effects** | The glows and soft shadows of the windows and buttons. Off: a flat look. |
 | Animations | on | **Animations** | Fades and short movements of the windows, the buttons and the narrator box. Off: everything changes at once. It replaces the narrator's older **Reduce motion** (that setting is no longer used; if you had it on, Animations started off). With Animations off the narrator box appears at once, with no time line. |
 | Fonts | Addon | **Fonts** (two segments) | **Addon**: the addon's own fonts (Outfit, JetBrains Mono, Orbitron for the window titles). **Game**: the game's fonts. If a font file cannot be read, the game's font is used for it anyway. |
@@ -129,6 +130,7 @@ See [[Chat Gateway]].
 | Reading speed | 14 characters/s | **Reading speed** (click to cycle) | 8, 11, 14, 18 or 24 characters a second. Each line stays the text duration plus its length divided by this speed: slower = longer on screen. |
 | Background opacity | 80% | **Background opacity** (- / + by 5%) | 55–100%. Only the box's background: the text always stays fully opaque, so it stays readable over bright scenes. |
 | Text size | 14 | **Text size** (- / + by 1) | 10–28. The voice label is 12 or more. |
+| Voice mark | Bar | **Voice mark** (four segments) | How the box shows who is speaking. **Bar**: a line along the left edge. **Small**: a small square beside the name. **Large**: a large square beside the text. **Band**: a band as tall as the box. Each one is in the colour of the voice, with its icon. With Large and Band the text is a little narrower. |
 | Position locked | no | **Position locked** | Locked: the box cannot be dragged. |
 | In combat | hold until combat ends | **In combat** (click to cycle) | `/au combat show\|chat\|hold\|silent`. What a spontaneous line does during a fight. **Show**: as before, in the box. **Chat frame only**: written in your chat window (visible only to you) and in the history, not in the box. **Hold until combat ends** (default): nothing on screen during the fight; the last three lines come after it, one after the other. **Silent**: no spontaneous line during any fight. In every setting a chat proposal waits for the end of the fight, the editor never opens in combat, and lines you ask for yourself (a command) are never held. See [[The Narrator and the Four Voices\|The-Narrator#in-combat]]. |
 | Position | near the bottom centre | **Move the box back to the middle** | Drag the box to move it. `/au narrator reset` also resets it. The place is saved by the box's bottom-left corner, so a longer line makes the box grow upwards, never down over the action bars. |

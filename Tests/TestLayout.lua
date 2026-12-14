@@ -278,10 +278,10 @@ T.run("#180 #182: journal tabs, the songbook and the soul window, in English and
 	Restore()
 end)
 
--- UI-ECO UI-3: the contrast of the widgets in both themes (the rules of the UI review, ADR 0058 "Invariants"): every text
+-- UI-ECO UI-3: the contrast of the widgets in every theme (the rules of the UI review, ADR 0058 "Invariants"): every text
 -- of a widget 4.5:1 on the surface it sits on, every control's edge or track 3:1 against the window. The pairs are the
 -- ones UI/Widgets.lua and UI/Widgets/*.lua draw; a token with alpha is laid over its surface first.
-T.run("UI-3: the widgets keep their contrast in Nebula and in Aurora", function()
+T.run("UI-3: the widgets keep their contrast in the three themes", function()
 	local Th = NS.Theme
 	local function C(token, id, over)
 		local c = { Th.Color(token, id) }
@@ -292,11 +292,11 @@ T.run("UI-3: the widgets keep their contrast in Nebula and in Aurora", function(
 		-- label, on (surface)
 		{ "on-accent", "accent", "primary button" }, { "text-1", "surface-3", "secondary button" },
 		{ "text-2", "bg", "ghost button" }, { "text-1", "surface-1", "neon button" }, { "err", "bg", "danger button" },
-		{ "on-accent", "err", "danger button, armed" }, { "accent-text", "bg", "text button" },
+		{ "on-error", "err", "danger button, armed" }, { "accent-text", "bg", "text button" },
 		{ "text-1", "surface-1", "title bar" }, { "text-3", "surface-1", "subtitle" }, { "bg", "text-1", "tooltip" },
 		{ "text-1", "surface-1", "card title" }, { "text-2", "surface-1", "card text" }, { "text-1", "raised", "chosen card" },
 		{ "text-1", "bg", "active tab" }, { "text-3", "bg", "other tabs" }, { "text-1", "raised", "chosen segment" },
-		{ "text-3", "surface-2", "other segments" }, { "on-accent", "accent", "chosen chip" }, { "text-2", "bg", "chip" },
+		{ "text-3", "surface-2", "other segments" }, { "surface-1", "control-active", "chosen chip, the thumb of a switch that is on" }, { "text-2", "bg", "chip" },
 		{ "text-1", "surface-2", "edit box" }, { "text-1", "raised", "chosen row of a list" }, { "text-2", "surface-2", "row of a list" },
 		{ "text-1", "raised", "toast" }, { "text-1", "surface-1", "dialog title" }, { "text-2", "surface-1", "dialog text" },
 		{ "text-3", "surface-2", "table header" }, { "accent-text", "surface-2", "sorted header" }, { "accent-text", "bg", "table numbers" },
@@ -309,17 +309,17 @@ T.run("UI-3: the widgets keep their contrast in Nebula and in Aurora", function(
 			local ratio = Th.Contrast(C(pair[1], id, bg), bg)
 			T.ok(ratio >= 4.5, ("%s, %s: %s on %s %.2f"):format(id, pair[3], pair[1], pair[2], ratio))
 		end
-		-- the badge: the tone's text on its own pill (16 % dark, 12 % light) over a card
+		-- the badge: the tone's text on its own pill (16 %) over a card
 		for tone, token in pairs(W.BADGE_TONES) do
 			local card = C("surface-1", id)
 			local pill = Th.Over({ Th.Color(token, id) }, card)
-			pill = Th.Over({ pill[1], pill[2], pill[3], W.BadgeAlpha(id) }, card)
+			pill = Th.Over({ pill[1], pill[2], pill[3], W.BADGE_ALPHA }, card)
 			local ratio = Th.Contrast(C(token, id), pill)
 			T.ok(ratio >= 4.5, ("%s, badge %s: %.2f"):format(id, tone, ratio))
 		end
 		-- controls: 3:1 against the window
 		for _, pair in ipairs({ { W.SLIDER_TRACK, "bg", "slider track" }, { "text-1", "bg", "slider thumb" },
-			{ "text-3", "surface-3", "switch ring, off" }, { "accent", "bg", "switch, on" }, { "err", "bg", "danger ring" },
+			{ "outline", "surface-3", "switch ring, off" }, { "control-active", "bg", "switch, on" }, { "err", "bg", "danger ring" },
 			{ "accent", "bg", "selected ring and bar" }, { "accent", "bg", "tab indicator" } }) do
 			local bg = C(pair[2], id)
 			local ratio = Th.Contrast(C(pair[1], id, bg), bg)
@@ -329,8 +329,8 @@ T.run("UI-3: the widgets keep their contrast in Nebula and in Aurora", function(
 end)
 
 -- UI-ECO UI-5: the texts of the journal and of the relationships window, on the window and on the row under the mouse (a row
--- of a table is surface-2 while hovered), in both themes. Every pair is 4.5:1; a bar or an edge is 3:1.
-T.run("UI-5: the journal's and the relationships' texts keep their contrast in Nebula and in Aurora", function()
+-- of a table is surface-2 while hovered), in every theme. Every pair is 4.5:1; a bar or an edge is 3:1.
+T.run("UI-5: the journal's and the relationships' texts keep their contrast in the three themes", function()
 	local Th = NS.Theme
 	local function C(token, id) return { Th.Color(token, id) } end
 	local PAIRS = {
@@ -361,10 +361,10 @@ end)
 
 -- UI-ECO UI-4: the voices of the narrator keep their contrast (spec section 2.3). A voice colour is a token (voice-*); the box
 -- is the `bg` surface, opaque or translucent over the world. Body text and the label are 4.5:1 on the opaque surface in
--- both themes; over a translucent box the contrast is worked out over a white world (the rule of docs/design/UI_REVIEW.md)
+-- every theme; over a translucent box the contrast is worked out over a white world (the rule of docs/design/UI_REVIEW.md)
 -- and over a black one (the worst for the light theme); where a voice colour would not reach 4.5:1 the narrator writes the
 -- text in text-1, which the floor of the box keeps at 4.5:1 (Narrator:Floor).
-T.run("UI-4: the voice colours and the narrator's texts keep their contrast in Nebula and in Aurora", function()
+T.run("UI-4: the voice colours and the narrator's texts keep their contrast in the three themes", function()
 	local Th, Narrator = NS.Theme, NS.Narrator
 	local voices = { "narrator", "inner", "character", "npc", "bard", "romance" }   -- the Bard: ADR 0060; romance: ADR 0061
 	local function C(token, id) return { Th.Color(token, id) } end
@@ -421,8 +421,8 @@ T.run("UI-4: the voice colours and the narrator's texts keep their contrast in N
 end)
 
 -- UI-ECO UI-6: the Section surface of the soul window and of the settings page (surface-1): the texts on it and its controls.
--- Every text pair is 4.5:1, a control's edge or track 3:1 against the section, in both themes.
-T.run("UI-6: the texts and controls on the sections keep their contrast in Nebula and in Aurora", function()
+-- Every text pair is 4.5:1, a control's edge or track 3:1 against the section, in every theme.
+T.run("UI-6: the texts and controls on the sections keep their contrast in the three themes", function()
 	local Th = NS.Theme
 	local function C(token, id) return { Th.Color(token, id) } end
 	local TEXT = {
@@ -442,14 +442,95 @@ T.run("UI-6: the texts and controls on the sections keep their contrast in Nebul
 		end
 		-- a source badge on a section: every tone is 4.5:1 on its own pill (the same rule as the Journal's badges)
 		for _, pair in ipairs({ { W.SLIDER_TRACK, "surface-1", "slider track" }, { "text-1", "surface-1", "slider thumb" },
-			{ "text-3", "surface-1", "switch ring, off" }, { "accent", "surface-1", "switch, on" }, { "accent", "surface-1", "the thin bar's fill" },
-			{ "border-strong", "surface-1", "the segmented pill's edge" } }) do
+			{ "outline", "surface-1", "switch ring, off" }, { "control-active", "surface-1", "switch, on" }, { "accent", "surface-1", "the thin bar's fill" },
+			{ "outline", "surface-1", "the segmented pill's edge" }, { "control-active", "surface-2", "the chosen segment's edge" } }) do
 			local bg = Th.Over(C(pair[2], id), C("bg", id))
 			local ratio = Th.Contrast(Th.Over(C(pair[1], id), bg), bg)
-			-- the pill's edge is only a boundary (the chosen segment has a shape and bright text): 1.5:1 is enough there
-			T.ok(ratio >= (pair[3]:find("edge") and 1.4 or 3), ("%s, %s: %.2f"):format(id, pair[3], ratio))
+			T.ok(ratio >= 3, ("%s, %s: %.2f"):format(id, pair[3], ratio))
 		end
 	end
+end)
+
+-- UI-AC1 (#499, #385, #501): the pairs of the issues, in the three themes and the three colour-vision modes; the narrator at
+-- its least, default and full opacity, over a white and a black world. fn("theme/mode") runs with that look applied.
+local function EachLook(fn)
+	local Th = NS.Theme
+	local theme, mode = Th.Current(), Th.Vision()
+	for _, id in ipairs(Th.ORDER) do
+		for _, vision in ipairs(Th.VISIONS) do
+			Th.Apply(id); Th.ApplyVision(vision)
+			fn(id .. "/" .. vision)
+		end
+	end
+	Th.Apply(theme); Th.ApplyVision(mode)
+end
+
+T.run("#499: everything drawn straight on the narrator's box reads over any world, at every opacity", function()
+	local Th, Narrator = NS.Theme, NS.Narrator
+	EachLook(function(look)
+		for _, alpha in ipairs({ Narrator:Floor(), 0.8, 1 }) do
+			for _, token in ipairs({ "text-1", "text-2", "accent-text", "accent-hover" }) do
+				local ink = Narrator:Ink(token, alpha)
+				local ratio = Narrator.WorstContrast(ink, alpha)
+				T.ok(ratio >= 4.5, ("%s: a %s text at %.2f is %s, %.2f:1"):format(look, token, alpha, ink, ratio))
+			end
+			for _, token in ipairs({ "outline", "text-2" }) do
+				local ink = Narrator:Ink(token, alpha, 3)
+				T.ok(Narrator.WorstContrast(ink, alpha) >= 3, ("%s: a %s edge or icon at %.2f is %s"):format(look, token, alpha, ink))
+			end
+			for speaker in pairs(Th.VOICE_TOKENS) do
+				local accent, ink = Narrator:VoiceColors(speaker, alpha)
+				T.ok(Narrator.WorstContrast(accent, alpha) >= 3 and Narrator.WorstContrast(ink, alpha) >= 4.5,
+					("%s: the voice %s at %.2f"):format(look, speaker, alpha))
+				if alpha == 1 then T.eq(ink, "voice-" .. speaker, look .. ": opaque, the voice's own colour") end
+				if alpha >= 0.8 then T.eq(accent, "voice-" .. speaker, look .. ": from the default opacity the bar and the icon keep the voice's colour") end
+			end
+		end
+	end)
+end)
+
+T.run("#385: the speak button and its Paused badge read over a white, a grey and a black world", function()
+	local Th = NS.Theme
+	local function Over(token, alpha, under)
+		local r, g, b = Th.Color(token)
+		return Th.Over({ r, g, b, alpha }, under)
+	end
+	EachLook(function(look)
+		-- the badge: its pill is opaque, so the world does not count for its words nor for its edge
+		local pill = Over("warn", W.BADGE_ALPHA, { Th.Color("surface-1") })
+		T.ok(Th.Contrast({ Th.Color("warn") }, pill) >= 4.5, ("%s: Paused on its pill %.2f"):format(look, Th.Contrast({ Th.Color("warn") }, pill)))
+		for name, world in pairs({ white = { 1, 1, 1, 1 }, grey = { 0.5, 0.5, 0.5, 1 }, black = { 0, 0, 0, 1 } }) do
+			for _, paused in ipairs({ false, true }) do
+				local alpha = paused and NS.SpeakButton.PAUSED_ALPHA or 1
+				local ring = Over(paused and "warn" or "outline", alpha, world)
+				local disc = Over("surface-1", alpha, ring)
+				local icon = Th.Contrast(Over("text-3", alpha, disc), disc)
+				T.ok(icon >= 3, ("%s: the icon over %s, paused %s: %.2f"):format(look, name, tostring(paused), icon))
+				T.ok(Th.Contrast(ring, disc) >= 3 or Th.Contrast(ring, world) >= 3 or Th.Contrast(disc, world) >= 3,
+					("%s: the button stands out from %s, paused %s"):format(look, name, tostring(paused)))
+			end
+		end
+	end)
+end)
+
+T.run("#501: a disabled control, the edge of a control and an active control against every surface", function()
+	local Th = NS.Theme
+	local function Over(token, alpha, under)
+		local r, g, b = Th.Color(token)
+		return Th.Over({ r, g, b, alpha }, under)
+	end
+	EachLook(function(look)
+		for _, surface in ipairs({ "bg", "surface-1", "surface-2", "surface-3" }) do
+			local under = { Th.Color(surface) }
+			local container = Over("text-1", Th.STATE.disabledContainer, under)
+			for what, back in pairs({ ["filled"] = container, ["ghost"] = under }) do
+				local ratio = Th.Contrast(Over("text-1", Th.STATE.disabledContent, back), back)
+				T.ok(ratio >= 3, ("%s: a disabled %s button on %s %.2f"):format(look, what, surface, ratio))
+			end
+			T.ok(Th.Contrast({ Th.Color("outline") }, under) >= 3, ("%s: the edge of a control on %s"):format(look, surface))
+			T.ok(Th.Contrast({ Th.Color("control-active") }, under) >= 4.5, ("%s: an active control on %s"):format(look, surface))
+		end
+	end)
 end)
 
 -- the segmented controls of the settings page fit their room (section width minus the label column and the margin), in both

@@ -101,7 +101,7 @@ function W.DataTable(parent, columns, opts)
 		t.heads[i] = b
 	end
 	local function titles()
-		for _, b in ipairs(t.heads) do b.label:SetText((b.col.title or ""):upper()) end
+		for _, b in ipairs(t.heads) do b.label:SetText(NS.Upper(b.col.title or "")) end
 	end
 	titles()
 
@@ -136,7 +136,7 @@ function W.DataTable(parent, columns, opts)
 		Theme.Fill(r.line, "border-subtle")
 		r.line:SetPoint("BOTTOMLEFT", r, "BOTTOMLEFT", 0, 0)
 		r.line:SetPoint("BOTTOMRIGHT", r, "BOTTOMRIGHT", 0, 0)
-		r.line:SetHeight(Theme.Px(1))
+		Theme.Line(r.line)
 		r.cells = {}
 		for ci, c in ipairs(columns) do
 			r.cells[ci] = Theme.NewText(r, c.mono and "Mono" or "Body", c.mono and "accent-text" or "text-1")

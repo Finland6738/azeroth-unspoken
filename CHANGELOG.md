@@ -8,6 +8,30 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### UI-AC1: the Accord theme, colour vision and the mark of the voice (issue #532, ADR 0064)
+
+The first step of milestone M7: the colours and rules of Azeroth Accord. No window has moved or changed its contents yet.
+
+- **Added: the Accord theme** (Settings > Appearance > Theme), dark teal and gold, beside Nebula and Aurora. The three themes have
+  Azeroth Accord's values; the voices in Accord are Nebula's.
+- **Added: colour vision** (Settings > Appearance): *Red-green* (deuteranopia, protanopia) and *Blue-yellow* (tritanopia) change the
+  colours of success, warning and error, in every theme, and put a shape before the words: a check, a triangle, a cross. *Normal*
+  changes nothing.
+- **Added: the mark of the voice** (Settings > Narrator > Voice mark): the bar as before, a small square beside the name, a large
+  square beside the text, or a band as tall as the box, in the colour of the voice.
+- **Added: an icon for every voice** in the narrator box (book, eye, person, two balloons, note, heart), so that a voice is never told
+  by its colour alone (#500).
+- **Fixed: the narrator's buttons, *Discard*, the channel chip and the icons** were hard to read when the box is very transparent;
+  each now takes a colour that reads over any background (#499).
+- **Fixed: disabled buttons, borders and sliders** were too faint (#501). Switches, chips, sliders and the field you type in are now
+  teal when in use, as in Azeroth Accord.
+- **Fixed: the *Paused* badge and the paused speak button** could not be seen over snow or a bright sky (#385).
+- **Fixed: a change of font** now reaches the narrator's label and history at once; thin lines stay one pixel at any scale; titles in
+  capitals keep their accents, as in *ATTIVITÀ* (#470).
+- **Fixed:** the text typed in the proposal editor no longer runs under a long byte counter.
+- Both choices are saved per account and apply at once, without `/reload`. Saved data keeps its version.
+- **Not tried in the game client:** the checks are in `docs/G1_checklist.en.md`, section UI-AC1.
+
 ## [0.3.5] - 2026-12-14
 
 A development preview on top of 0.3.4. **The install changed:** see *Upgrading from 0.3.4* below. Each language is now

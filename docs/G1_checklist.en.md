@@ -892,6 +892,26 @@ Built and tested outside the game only. It is not known whether the client reall
   weapon outside combat. **Expect:** the preparation line comes. **Report:** whether making it still speaks (the client
   does not mark poisons as a craft) or whether applying it stays silent.
 
+## UI-AC1: the Accord theme, colour vision and the mark of the voice (issue #532)
+
+Only looks and clicks; tried with the mock client only. **Close the game fully before installing**: the pictures are new files.
+
+- **AC1.1 · The three themes.** Open the journal, then **Settings > Appearance**, and choose Nebula, Aurora and Accord. **Expect:** the
+  page, the journal and the narrator box change at once, without `/reload`. **Report:** any text that is hard to read in Accord.
+- **AC1.2 · Colour vision.** Pause the addon, then choose *Red-green* and *Blue-yellow*. **Expect:** the *Paused* badge changes colour
+  and gets a triangle before the word; *Normal* takes both away. **Report:** whether the little icon is level with the word.
+- **AC1.3 · The voice mark.** In **Settings > Narrator** press *Try the narrator*, then try *Bar*, *Small*, *Large* and *Band*. **Expect:**
+  one mark at a time, in the colour of the voice, with a sharp icon; the text never runs under it. Try also text size 28, a proposal
+  with its buttons, the editor and a long song. **Report:** blurred icons, or a corner of the band outside the box.
+- **AC1.4 · A very transparent box.** Set *Background opacity* to 55% and look at the box over snow or a bright sky, and in a dark
+  cave. **Expect:** Discard, Another, Edit, the channel and the three icons can be read.
+- **AC1.5 · Paused on a bright background.** Pause and look at the speak button over snow or sky. **Expect:** the badge and the
+  button can be seen.
+- **AC1.6 · Controls.** Look at switches, sliders, segments and text boxes in the three themes. **Expect:** clear edges, teal when in
+  use; the filled part of a slider is thicker than the rest.
+- **AC1.7 · Fonts and scale.** Change **Fonts** to *Game* and back with the narrator and its history open. **Expect:** the label and
+  the history change at once. Then change the window scale and the game's UI scale. **Expect:** thin lines stay thin and whole.
+
 ## Summary form (copy and fill in)
 
 ```

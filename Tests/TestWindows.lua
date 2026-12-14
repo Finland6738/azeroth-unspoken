@@ -3,6 +3,7 @@
 -- confirmations that disarm by token (#190). Only the mock client: nothing here has run in game.
 local NS = ...
 local W, Config, Windows, Wizard, Narrator = NS.Widgets, NS.Config, NS.Windows, NS.Wizard, NS.Narrator
+local Theme = NS.Theme
 
 local WINDOWS = {
 	journal = { name = "AzerothUnspokenJournal", open = function() NS.JournalFrame:Open() end },
@@ -17,6 +18,8 @@ local function Reset()
 	NS.db.locale = "en"
 	NS.db.ui.windowScale = 1
 	NS.db.ui.wizardDone = true
+	if NS.db.ui.theme ~= "nebula" then Config:Set("ui.theme", "nebula") end
+	if NS.db.ui.vision ~= "normal" then Config:Set("ui.vision", "normal") end
 	for _, def in pairs(WINDOWS) do
 		local f = _G[def.name]
 		if f and f:IsShown() then f:Hide() end
@@ -420,6 +423,46 @@ T.run("UI-6: the guide, the soul window and the settings page need no W.Adopt, a
 	T.eq(Colour(title), before, "and back")
 	-- the segment that says the theme is the chosen one
 	T.eq(panel.rows.opt_theme.seg:Active(), "nebula", "the theme row shows the theme")
+	-- UI-AC1: the three themes and the three colour-vision modes are chosen here, at once, and the rows show them
+	panel.rows.opt_theme.seg.buttons.accord:Click()
+	T.ok(Theme.Current() == "accord" and NS.db.ui.theme == "accord" and panel.rows.opt_theme.seg:Active() == "accord", "Accord, with a click")
+	for _, id in ipairs({ "rg", "by", "normal" }) do
+		panel.rows.opt_vision.seg.buttons[id]:Click()
+		T.ok(Theme.Vision() == id and NS.db.ui.vision == id and panel.rows.opt_vision.seg:Active() == id, "colour vision " .. id)
+	end
+	Config:Set("ui.theme", "nebula")
+	Reset()
+end)
+
+T.run("UI-AC1: every window opens whole in the three themes and the three colour-vision modes, and is redrawn live", function()
+	Reset()
+	NS.Relationships:AddPlayer("Dara-Stormrage", "user")
+	local failures = #NS.Diagnostics.errors
+	local windows = {
+		journal = function() NS.JournalFrame:Open("memories"); return _G.AzerothUnspokenJournal end,
+		relations = function() NS.RelationsFrame:Open("list"); return _G.AzerothUnspokenRelations end,
+		detail = function() NS.RelationsFrame:Open({ kind = "player", key = "Dara-Stormrage" }); return _G.AzerothUnspokenRelations end,
+		soul = function() NS.ProfileFrame:Open(); return _G.AzerothUnspokenProfile end,
+		guide = function() NS.db.ui.wizardDone = false; Wizard:Open(); return Wizard:GetFrame() end,
+		settings = function() NS.SettingsFrame.panel:Show(); return NS.SettingsFrame.panel end,
+	}
+	for name, open in pairs(windows) do
+		local f = open()
+		T.ok(f:IsShown(), name .. ": opens")
+		for _, theme in ipairs(Config.THEMES) do
+			for _, mode in ipairs(Config.VISIONS) do
+				Config:Set("ui.theme", theme); Config:Set("ui.vision", mode)
+				local where = name .. " " .. theme .. "/" .. mode
+				T.ok(f:IsShown(), where .. ": still open")
+				T.eq(W.Adopt(f), 0, where .. ": every text has a token")
+				local r, g, b = Theme.Color("bg", theme)
+				local c = f.chrome and f.chrome.fill._s.vertex or f.bg and f.bg._s.colorTex
+				T.ok(c and c[1] == r and c[2] == g and c[3] == b, where .. ": its surface is the theme's")
+			end
+		end
+		f:Hide()
+	end
+	T.eq(#NS.Diagnostics.errors, failures, "no failure was reported")
 	Reset()
 end)
 

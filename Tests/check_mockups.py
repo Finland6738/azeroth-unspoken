@@ -1,5 +1,6 @@
 """The mockups follow the addon (UI-ECO step UI-8): the tokens of tools/mockup_lib.py are the tokens of
-AzerothUnspoken/UI/Theme.lua, name by name and value by value, in both themes; the stylesheet of docs/design/mockups is
+AzerothUnspoken/UI/Theme.lua, name by name and value by value, in the three themes, and so are the
+colour-vision palettes; the stylesheet of docs/design/mockups is
 the one the library writes; every scene of tools/make_mockups.py builds and has its images in docs/specs/mockups.
 
 Theme.lua is read as text (its Theme.TOKENS list and the hex()/rgba() values of each theme), so the check needs no
@@ -26,7 +27,7 @@ def check(cond, msg):
 def lua_tokens(src):
     """Theme.TOKENS (in order) and { theme id: { token: (r, g, b, a) } } of Theme.lua."""
     names = re.findall(r'"([a-z0-9-]+)"', re.search(r"Theme\.TOKENS\s*=\s*\{(.*?)\}", src, re.S).group(1))
-    body = re.search(r"Theme\.themes\s*=\s*\{(.*)\n\}\n", src, re.S).group(1)
+    body = re.search(r"Theme\.themes\s*=\s*\{(.*?)\n\}\n", src, re.S).group(1)
     themes = {}
     for tid, block in re.findall(r"\n\t([a-z]+)\s*=\s*\{(.*?)\n\t\},", body, re.S):
         vals = {}
@@ -40,6 +41,15 @@ def lua_tokens(src):
                 vals[name] = (int(r), int(g), int(b), float(a))
         themes[tid] = vals
     return names, themes
+
+
+def lua_vision(src):
+    """{ theme: { mode: (ok, warn, err) } } of Theme.vision, read by tools/check_colour_vision.py."""
+    import check_colour_vision
+    out = {}
+    for (theme, mode), colours in check_colour_vision.read_overrides(src).items():
+        out.setdefault(theme, {})[mode] = tuple(colours)
+    return out
 
 
 def compare(lib_tokens, lib_themes, names, themes):
@@ -71,12 +81,13 @@ def main():
     import mockup_lib as M
     src = open(THEME, encoding="utf-8").read()
     names, themes = lua_tokens(src)
-    check(len(names) == 33, f"Theme.TOKENS has {len(names)} names (33: the 27 of the sister addon and 6 voices, ADR 0060 and 0061)")
-    check(sorted(themes) == ["aurora", "nebula"] and all(len(themes[t]) == len(names) for t in themes),
-          "Theme.lua defines every token in Nebula and Aurora")
+    check(len(names) == 40, f"Theme.TOKENS has {len(names)} names (40: the 34 of the sister addon and 6 voices, spec section 5.1)")
+    check(sorted(themes) == ["accord", "aurora", "nebula"] and all(len(themes[t]) == len(names) for t in themes),
+          "Theme.lua defines every token in Nebula, Aurora and Accord")
     diff = compare(M.TOKENS, M.THEMES, names, themes)
-    check(not diff, "tools/mockup_lib.py has the same 33 tokens and values as Theme.lua, in both themes"
+    check(not diff, "tools/mockup_lib.py has the same 40 tokens and values as Theme.lua, in the three themes"
           + ("" if not diff else ":\n    " + "\n    ".join(diff)))
+    check(M.VISION == lua_vision(src), "tools/mockup_lib.py has the colour-vision palettes of Theme.lua")
     # self-test: a changed value, a missing token and a renamed one are caught
     bad = {t: dict(v) for t, v in M.THEMES.items()}
     bad["nebula"]["accent"] = "#FC7E47"
@@ -96,7 +107,7 @@ def main():
         import make_mockups
         problems = []
         make_mockups.check(problems)
-        check(not problems, f"{len(make_mockups.SCENES)} scenes x 2 themes x 2 languages build, every image is there"
+        check(not problems, f"{len(make_mockups.SCENES)} scenes build in their looks and 2 languages, every image is there"
               + ("" if not problems else ":\n    " + "\n    ".join(problems)))
     except ImportError as e:   # lupa is missing outside the test environment
         print(f"  lupa or Pillow is missing ({e}): the scenes were not built")

@@ -107,7 +107,7 @@ Each step also closes the UI findings its new parts fix:
 | Step | What, and the issues it closes | Model / effort |
 |---|---|---|
 | **UI-AC0** | ADR 0064, `docs/specs/ui-style.md` and `.it.md`, the destination map (docs only) | done on 2026-12-08 (#534) |
-| **UI-AC1 Theme** | The Accord theme, M3 roles, state layers, shapes, colour vision. #500 U-13, #501 U-14, #499 U-12, #385 B-33, #470 B-77 | Opus · medium |
+| **UI-AC1 Theme** | The Accord theme, M3 roles, state layers, shapes, colour vision, the choice of the voice's mark. #500 U-13, #501 U-14, #499 U-12, #385 B-33, #470 B-77 | done on 2026-12-14 (#561) |
 | **UI-AC2 Widgets and icons** | Accord's widget kit and the Material Symbols atlas. #493 U-06, #498 U-11, #507 U-20, #502 U-15, #491 U-04, #371 B-26, #381 B-31, #458 B-70 | Opus · high |
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | Opus · high |
 | **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75 | Opus · medium |

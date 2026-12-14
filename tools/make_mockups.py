@@ -1,5 +1,6 @@
 """Generates the mockups of docs/specs/ui-style.md into docs/specs/mockups/ (UI-ECO step UI-8): the design system of
-the two themes and every window of the addon in Nebula and in Aurora, each in English and in Italian.
+the two first themes and every window of the addon in Nebula and in Aurora, each in English and in Italian; since UI-AC1 also
+a small set in the Accord theme and the colour-vision modes (LOOKS below; the whole set in three themes is step UI-AC5).
 
 Adapted from the sister addon's tools/make_mockups.py (same owner, GPL-3.0-or-later): an HTML page per scene, built on
 tools/mockup_lib.py (the tokens of UI/Theme.lua, the widgets of UI/Widgets.lua, the texts of the locale files) and on the
@@ -8,7 +9,7 @@ Nothing has run in the WoW client yet, so every image carries a strip that says 
 Invented characters; original shapes and icons; the only pictures are the addon's own logo and the NEBULA community logo
 of assets/ (used with its owner's permission). Never Blizzard art.
 
-The files are docs/specs/mockups/au-<scene>-<theme>-<lang>.webp (unique names: the wiki publishes every image in one
+The files are docs/specs/mockups/au-<scene>-<theme>[-<vision>]-<lang>.webp (unique names: the wiki publishes every image in one
 flat folder). docs/specs/mockups/README.md (the index, with the side-by-side comparison with the sister addon) is
 written by hand; check() below is what Tests/check_mockups.py calls.
 
@@ -57,7 +58,7 @@ def T(lang, key, *a):
 # ---- the scenes -----------------------------------------------------------------------------------------------------
 def design_system(lang, theme):
     th = M.THEMES[theme]
-    sw = "".join(f'<div class="swatch"><div style="background:{th[k]}"></div><p>{k}<br>{th[k]}</p></div>' for k in M.TOKENS)
+    sw = "".join(f'<div class="swatch"><div style="height:20px;background:{th[k]}"></div><p>{k}<br>{th[k]}</p></div>' for k in M.TOKENS)
     kinds = [("primary", T(lang, "btn_send")), ("secondary", T(lang, "mem_export")), ("ghost", T(lang, "btn_edit")),
              ("neon", "Neon"), ("danger", T(lang, "mem_reset")), ("text", T(lang, "btn_discard"))]
     buttons = "".join(M.button(lbl, M.fit_width(lbl, 64, 200, 28), 28, k, inline=True) for k, lbl in kinds)
@@ -132,6 +133,46 @@ def settings_scene(lang, theme):
     return html_
 
 
+def look_scene(lang, theme):
+    C.settings(0, 0, lang=lang, theme=theme)
+    html_, _h = C.settings(80, 40, lang=lang, theme=theme, view=H - 120, scroll=C.SECTION_TOP["look"] - 4)
+    return html_
+
+
+def marks_scene(lang, theme):
+    """The four marks of the voice (ui.narrator.voiceMark), each on three voices; the character proposes a line."""
+    say = {"narrator": f"{PLAYER} {LINE[lang]}", "inner": INNER[lang], "character": f"«{GREET[lang]}»"}
+    out = ""
+    for i, mark in enumerate(C.MARKS):
+        x, y = (120, 640)[i % 2], (420, 24)[i // 2]
+        out += M.text(T(lang, "voicemark_" + mark), "H1", None, extra=";color:#fff;text-shadow:0 1px 3px #000", left=x, top=H - y - 340)
+        for k, who in enumerate(("narrator", "inner")):
+            out += C.narrator(x, y + 218 - k * 100, who, say[who], lang=lang, theme=theme, mark=mark)
+        out += C.narrator(x, y, "character", say["character"], lang=lang, proposal="SAY", left_s=18, theme=theme, mark=mark)
+    return out
+
+
+def vision_scene(lang, theme, vision):
+    """Colour vision (spec section 8): the places where a state has a colour, in one mode: the Paused badge on the world,
+    the byte counter over the limit, the badges, a toast; and the chooser in Settings."""
+    long_ = (GREET[lang] + " ") * 7
+    def b(key, tone):
+        return M.badge(T(lang, key), tone, vision=vision)
+    def words(tone, key, *a):
+        return f'<div class="f-Body" style="color:var(--{tone});margin-top:10px">{M.cue(tone, vision)}{M.esc(T(lang, key, *a))}</div>'
+    card = M.section(420, 250, T(lang, "opt_vision"), '<div class="abs" style="left:16px;top:50px">'
+                     + M.segmented([(v, T(lang, "vision_" + v)) for v in ("normal", "rg", "by")], vision, inline=True).replace('style="', 'style="width:max-content;', 1)
+                     + f'<div style="display:flex;gap:8px;margin-top:16px">{b("soul_src_trp3", "ok")}{b("paused_badge", "warn")}{b("mem_reset", "err")}</div>'
+                     + words("ok", "arc_detail_chosen", "I will help you." if lang == "en" else "Ti aiuterò.")
+                     + words("warn", "narrator_paused") + words("err", "gw_bytes_over", 301, 255) + "</div>", left=90, top=60)
+    toast = M.toast(T(lang, "mem_toast_deleted"), "ok", vision=vision, left=700, top=80)
+    return (card + toast
+            + C.narrator(380, 250, "inner", INNER[lang], lang=lang, theme=theme, paused=True, vision=vision)
+            + C.narrator(380, 70, "character", f"«{GREET[lang]}»", lang=lang, proposal="SAY", left_s=None, editor=long_, theme=theme,
+                         vision=vision)
+            + C.speak_button(paused=True, lang=lang, vision=vision, left=870, top=H - 200, theme=theme))
+
+
 def dialogue_scene(lang, theme):
     answers = {"en": ["What news is going round?", "I am looking for a place to rest.", "Farewell."],
                "it": ["Che notizie girano?", "Cerco un posto dove riposare.", "Addio."]}[lang]
@@ -176,6 +217,13 @@ SCENES = [
     ("settings-info", ("Settings > Info: who made it, the NEBULA community and its logo, the Ko-fi link to copy",
                        "Impostazioni > Info: chi l'ha fatto, la community NEBULA e il suo logo, i link da copiare"),
      settings_scene, "neutral"),
+    ("settings-look", ("Settings > Appearance: the three themes and the colour vision", "Impostazioni > Aspetto: i tre temi e la visione dei colori"),
+     look_scene, "neutral"),
+    ("voice-marks", ("The narrator box: the four marks of the voice to choose from (Settings > Narrator > Voice mark)",
+                     "Il riquadro del narratore: i quattro segni della voce tra cui scegliere (Impostazioni > Narratore > Segno della voce)"),
+     marks_scene, "dusk"),
+    ("colour-vision", ("Colour vision: where a state has a colour, it also has a shape in the two deficiency modes",
+                       "Visione dei colori: dove uno stato ha un colore, nelle due modalità ha anche una forma"), vision_scene, "dusk"),
     ("dialogue", ("Ambient NPC dialogue: the badge, the NPC voice, numbered answers",
                   "Dialogo ambientale con un PNG: il badge, la voce del PNG, risposte numerate"), dialogue_scene, "warm"),
     ("bard", ("The Bard's box (ADR 0060): a song in its own colour, Share, and a share under way",
@@ -187,24 +235,38 @@ SCENES = [
 ]
 
 
-def filename(name, theme, lang):
-    return f"au-{name}-{theme}-{lang}.webp"
+# The looks of a scene: (theme, vision). The default is Nebula and Aurora; UI-AC1 adds a small set in the Accord theme.
+BOTH = tuple((t, None) for t in THEMES)
+LOOKS = {"narrator": BOTH + (("accord", None),), "journal": BOTH + (("accord", None),), "settings-look": BOTH + (("accord", None),),
+         "voice-marks": BOTH + (("accord", None),),
+         "colour-vision": (("accord", "normal"), ("accord", "rg"), ("accord", "by"))}
 
 
-def build(name, caption, fn, scenery, theme, lang):
-    """The HTML page of one scene in one theme and language."""
-    body = fn(lang, theme)
+def looks(name):
+    return LOOKS.get(name, BOTH)
+
+
+def filename(name, theme, lang, vision=None):
+    return f"au-{name}-{theme}-{vision + '-' if vision else ''}{lang}.webp"
+
+
+def build(name, caption, fn, scenery, theme, lang, vision=None):
+    """The HTML page of one scene in one theme, colour-vision mode (None: the scene does not show one) and language."""
+    body = fn(lang, theme, vision) if vision else fn(lang, theme)
+    states = M.vision_vars(theme, vision) if vision else ""
+    if states:   # every element that sets its theme gets the states of the mode
+        body = body.replace(f'data-theme="{theme}" style="', f'data-theme="{theme}" style="{states}')
     cap = caption[0] if lang == "en" else caption[1]
     strip = ("MOCKUP · NOT A GAME SCREENSHOT", "Nothing verified in the game yet") if lang == "en" else \
             ("MOCKUP · NON È UNO SCREENSHOT", "Nulla ancora verificato in gioco")
     world = scene_svg(scenery, W, H, seed=sum(map(ord, name))) if scenery else ""
-    bg = "#05030A" if theme == "nebula" else "#C9D3DB"
+    bg = {"nebula": "#05030A", "aurora": "#C9D3DB", "accord": "#020C0E"}[theme]
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{name}</title><style>{M.css()}
 .dp {{ height: {STRIP}px; display: flex; align-items: center; gap: 14px; padding: 0 16px; background: #000; color: #bbb;
   font: 12px/1 'Segoe UI', sans-serif; }} .dp b {{ color: #fff; letter-spacing: .12em; white-space: nowrap; }} .dp .r {{ margin-left: auto; color: #888; }}
 .dp span {{ white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
-</style></head><body style="margin:0;background:{bg}"><div class="stage" data-theme="{theme}" style="width:{W}px;height:{H}px;background:{bg}">
-{world}{body}</div><div class="dp"><b>{strip[0]}</b><span>{M.esc(cap)} · {M.THEME_NAMES[theme]}</span><span class="r">{strip[1]}</span></div></body></html>"""
+</style></head><body style="margin:0;background:{bg}"><div class="stage" data-theme="{theme}" style="{states}width:{W}px;height:{H}px;background:{bg}">
+{world}{body}</div><div class="dp"><b>{strip[0]}</b><span>{M.esc(cap)} · {M.THEME_NAMES[theme]}{" · " + M.esc(T(lang, "vision_" + vision)) if vision else ""}</span><span class="r">{strip[1]}</span></div></body></html>"""
 
 
 def find_browser():
@@ -222,7 +284,7 @@ def find_browser():
 
 
 def check(problems):
-    """Called by Tests/check_mockups.py (no browser): every scene builds in both themes and languages, every image is
+    """Called by Tests/check_mockups.py (no browser): every scene builds in its looks and languages, every image is
     there, and no image is left that the generator does not make."""
     try:
         M.set_base(M.file_url(ROOT))
@@ -230,13 +292,13 @@ def check(problems):
         if len(names) != len(set(names)):
             problems.append("tools/make_mockups.py: two scenes have the same name")
         for name, caption, fn, scenery in SCENES:
-            for theme in THEMES:
+            for theme, vision in looks(name):
                 for lang in LANGS:
-                    if len(build(name, caption, fn, scenery, theme, lang)) < 4000:
+                    if len(build(name, caption, fn, scenery, theme, lang, vision)) < 4000:
                         problems.append(f"tools/make_mockups.py: the scene {name} ({theme}, {lang}) is almost empty")
-                    if not os.path.isfile(os.path.join(OUT, filename(name, theme, lang))):
-                        problems.append(f"docs/specs/mockups/{filename(name, theme, lang)} is missing: run tools/make_mockups.py")
-        known = {filename(s[0], t, lang) for s in SCENES for t in THEMES for lang in LANGS}
+                    if not os.path.isfile(os.path.join(OUT, filename(name, theme, lang, vision))):
+                        problems.append(f"docs/specs/mockups/{filename(name, theme, lang, vision)} is missing: run tools/make_mockups.py")
+        known = {filename(s[0], t, lang, v) for s in SCENES for t, v in looks(s[0]) for lang in LANGS}
         for f in sorted(os.listdir(OUT)) if os.path.isdir(OUT) else []:
             if f.endswith(".webp") and f not in known:
                 problems.append(f"docs/specs/mockups/{f} is not made by tools/make_mockups.py (an obsolete image: delete it)")
@@ -261,12 +323,12 @@ def main():
         for name, caption, fn, scenery in SCENES:
             if only and only not in name:
                 continue
-            for theme in THEMES:
+            for theme, vision in looks(name):
                 for lang in langs:
-                    base = filename(name, theme, lang)[:-5]
+                    base = filename(name, theme, lang, vision)[:-5]
                     src = os.path.join(tmp, base + ".html")
                     with open(src, "w", encoding="utf-8", newline="\n") as f:
-                        f.write(build(name, caption, fn, scenery, theme, lang))
+                        f.write(build(name, caption, fn, scenery, theme, lang, vision))
                     if chrome is None:
                         print(src)
                         continue

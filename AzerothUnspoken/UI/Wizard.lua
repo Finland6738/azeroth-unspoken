@@ -517,7 +517,7 @@ local function Build()
 	local rule = frame:CreateTexture(nil, "ARTWORK")
 	rule:SetPoint("BOTTOMLEFT", 1, 52)
 	rule:SetPoint("BOTTOMRIGHT", -1, 52)
-	rule:SetHeight(1)
+	NS.Theme.Line(rule)
 	NS.Theme.Fill(rule, "border")
 
 	frame.content = CreateFrame("Frame", nil, frame)

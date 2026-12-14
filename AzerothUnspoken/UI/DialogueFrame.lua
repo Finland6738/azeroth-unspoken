@@ -150,10 +150,10 @@ function F:GetPlacement() return self.placed end
 ---------------------------------------------------------------------------
 -- Disegno
 ---------------------------------------------------------------------------
--- the size of a text the player chose (#182), the typeface kept
-local function SetSize(fs, size)
+-- the size of a text the player chose (#182), in the typeface of its font object now: it follows the font setting (#470)
+local function SetSize(fs, size, fontId)
 	local path, _, flags = fs:GetFont()
-	fs:SetFont(path or STANDARD_TEXT_FONT, size, flags or "")
+	fs:SetFont(Theme.FontPath(fontId) or path or STANDARD_TEXT_FONT, size, flags or "")
 end
 
 local function Title(view)
@@ -239,8 +239,8 @@ end
 function F:ApplySettings(skipLayout)
 	if not frame then return end
 	local cfg = Cfg()
-	SetSize(frame.text, cfg.fontSize)
-	SetSize(frame.title, cfg.fontSize)
+	SetSize(frame.text, cfg.fontSize, "Body")
+	SetSize(frame.title, cfg.fontSize, "BodyMedium")
 	-- the surface is as opaque as the setting says, never under the narrator's floor (text-1 keeps 4.5:1); the text is not faded
 	local alpha = math.max(NS.Narrator and NS.Narrator:Floor() or 0.6, 0.85 * cfg.alpha)
 	Theme.Tint(frame.bg, "bg", alpha)
@@ -331,7 +331,7 @@ local function Build()
 	local rule = header:CreateTexture(nil, "BORDER")
 	rule:SetPoint("BOTTOMLEFT", header, "BOTTOMLEFT", MARGIN + 4, 0)
 	rule:SetPoint("BOTTOMRIGHT", header, "BOTTOMRIGHT", -(MARGIN + 4), 0)
-	rule:SetHeight(Theme.Px(1))
+	Theme.Line(rule)
 	Theme.Fill(rule, "border")
 	header:SetScript("OnDragStart", function()
 		if not Cfg().locked then frame:StartMoving() end

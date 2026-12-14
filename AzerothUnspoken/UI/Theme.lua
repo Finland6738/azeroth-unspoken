@@ -1,11 +1,13 @@
--- Theme: the tokens of docs/specs/ui-style.md (FDCP §2) in two themes, the registry of tinted regions, font objects, the
--- Px() helper and the 9-slice shapes (UI-ECO step UI-2, ADR 0058). Lua 5.1; UI only, no game data. Adapted from the
--- sister addon's UI/Theme.lua: the token names and values are the same; there is no third theme.
+-- Theme: the tokens of docs/specs/ui-style.md in three themes (Nebula, Aurora, Accord), the colour-vision palettes, the
+-- registry of tinted regions, font objects and type roles, the Px() and Line() helpers and the 9-slice shapes (UI-ECO step
+-- UI-2, ADR 0058; UI-AC1, ADR 0064). Lua 5.1; UI only, no game data.
+-- Adapted from Azeroth Accord (`AzerothAccord/UI/Theme.lua`), same owner, GPL-3.0 (ADR 0064), which adapted it from Finland
+-- Dragon Credit Points: the token names and values are Accord's, plus this addon's six voices.
 -- * Every texture is white; a region that shows a token registers itself (Theme.Tint / Fill / Text / Call ...) and
 --   Theme.Apply recolours all of them without /reload. The registry has weak keys: a region that is gone costs nothing
 --   (the functions given to Theme.Call must not capture the region they are registered for: they receive it as argument).
 -- * A font that fails to load falls back to the game's font; the setting "font: game" forces the fallback.
--- * The four personal settings (Core/Config.lua, account): ui.theme, ui.neon, ui.animations, ui.fontSource.
+-- * The five personal settings (Core/Config.lua, account): ui.theme, ui.vision, ui.neon, ui.animations, ui.fontSource.
 -- Nothing here has run in the game client: SetFont with the bundled fonts, the 9-slice shapes, the ADD glows and the
 -- gradients are predictions until the owner tries them.
 local ADDON_NAME, NS = ...
@@ -24,14 +26,21 @@ local function hex(s)
 end
 local function rgba(r, g, b, a) return { r / 255, g / 255, b / 255, a } end
 
--- Token names, in the order of the spec's table. Every theme defines every one of them (the tests check the parity).
--- The first 27 are the sister addon's, identical on purpose. The last six are this addon's only addition (UI-4, spec
--- section 2.3; the Bard since ADR 0060, romance since ADR 0061): one colour per voice of the narrator (narrator, inner voice, character, NPC, Bard, romance), chosen to differ in lightness as
--- well as in hue and to keep 4.5:1 on the narrator's surface (Tests/TestLayout.lua). UI-8 compares the mockup tokens with
--- these, so a change here is a deliberate one.
+-- Token names, in the order of the spec's table (section 5.1). Every theme defines every one of them (the tests check the
+-- parity). They are Azeroth Accord's, without the tokens of the views this addon does not have (quests, recipes, notices,
+-- graph). The last six are this addon's only addition (UI-4, spec section 2.3; the Bard since ADR 0060, romance since ADR
+-- 0061): one colour per voice of the narrator, chosen to differ in lightness as well as in hue and to keep 4.5:1 on the
+-- narrator's surface (Tests/TestLayout.lua). tools/mockup_lib.py has the same list (Tests/check_mockups.py).
 Theme.TOKENS = { "bg", "surface-1", "surface-2", "surface-3", "raised", "border-subtle", "border", "border-strong",
+	-- the outline of a control (a field, a chip, a button, a switch that is off): 3:1 on bg and surface-1..3, WCAG 1.4.11
+	"outline",
+	-- an active form control (a switch that is on, a selected chip or segment, a slider, the focused field): a teal that is
+	-- no class colour of the game, 4.5:1 on every surface; what lies on it is surface-1
+	"control-active",
 	"text-1", "text-2", "text-3", "on-accent", "accent", "accent-hover", "accent-text", "accent-2", "neon", "neon-core",
 	"ok", "warn", "err", "highlight", "scrim", "grad-1", "grad-2", "grad-3", "grad-4",
+	-- the colour roles of Material 3 (spec section 6.1)
+	"secondary-container", "on-secondary-container", "inverse-surface", "inverse-on-surface", "on-error",
 	"voice-narrator", "voice-inner", "voice-character", "voice-npc", "voice-bard", "voice-romance" }
 Theme.VOICE_TOKENS = { narrator = "voice-narrator", inner = "voice-inner", character = "voice-character", npc = "voice-npc",
 	bard = "voice-bard", romance = "voice-romance" }
@@ -41,6 +50,7 @@ Theme.themes = {
 		name = "Nebula", dark = true,
 		bg = hex("#0B0612"), ["surface-1"] = hex("#110A1A"), ["surface-2"] = hex("#170F22"), ["surface-3"] = hex("#1E142C"),
 		raised = hex("#2A1D3B"),
+		outline = hex("#6D637D"), ["control-active"] = hex("#2EC4A6"),
 		["border-subtle"] = rgba(243, 238, 247, .08), border = rgba(243, 238, 247, .14), ["border-strong"] = rgba(243, 238, 247, .26),
 		["text-1"] = hex("#F3EEF7"), ["text-2"] = hex("#C3B8D1"), ["text-3"] = hex("#9A8FAB"),
 		["on-accent"] = hex("#1A0710"), accent = hex("#FC7E46"), ["accent-hover"] = hex("#FDA877"), ["accent-text"] = hex("#FC8C46"),
@@ -48,6 +58,8 @@ Theme.themes = {
 		ok = hex("#46C28F"), warn = hex("#F2B33D"), err = hex("#FF6369"),
 		highlight = rgba(255, 255, 255, .06), scrim = rgba(5, 2, 10, .72),
 		["grad-1"] = hex("#FC8C46"), ["grad-2"] = hex("#EE4662"), ["grad-3"] = hex("#9A2A9A"), ["grad-4"] = hex("#702AA8"),
+		["secondary-container"] = hex("#3B2A52"), ["on-secondary-container"] = hex("#EBDDF8"),
+		["inverse-surface"] = hex("#E9E2F0"), ["inverse-on-surface"] = hex("#251B30"), ["on-error"] = hex("#3D0509"),
 			-- the voices (light on the dark surface; Character and NPC differ in lightness 1.9:1, for a protanope)
 			["voice-narrator"] = hex("#C4B0FF"), ["voice-inner"] = hex("#7FD4FF"), ["voice-character"] = hex("#FFE08A"), ["voice-npc"] = hex("#5BBF66"),
 			-- ADR 0060: the Bard, a rose apart from the narrator's violet and the inner voice's cyan
@@ -59,13 +71,16 @@ Theme.themes = {
 		name = "Aurora", dark = false,
 		bg = hex("#F5F8FA"), ["surface-1"] = hex("#FFFFFF"), ["surface-2"] = hex("#EAF0F4"), ["surface-3"] = hex("#E1E9EF"),
 		raised = hex("#FFFFFF"),
+		outline = hex("#748493"), ["control-active"] = hex("#00695F"),
 		["border-subtle"] = rgba(11, 27, 43, .07), border = rgba(11, 27, 43, .13), ["border-strong"] = rgba(11, 27, 43, .24),
 		["text-1"] = hex("#0B1B2B"), ["text-2"] = hex("#3C4E60"), ["text-3"] = hex("#526476"),
 		["on-accent"] = hex("#FFFFFF"), accent = hex("#0054B6"), ["accent-hover"] = hex("#003F8A"), ["accent-text"] = hex("#0054B6"),
 		["accent-2"] = hex("#00766C"), neon = hex("#008F84"), ["neon-core"] = hex("#009A9A"),   -- the site's #00A89A darkened to 3:1 on the light surface
-		ok = hex("#1B7A50"), warn = hex("#8F5B00"), err = hex("#C0262D"),
+		ok = hex("#176A46"), warn = hex("#835300"), err = hex("#B02329"),   -- darker than FDCP's: 4.5:1 as a badge (Accord)
 		highlight = rgba(255, 255, 255, .6), scrim = rgba(11, 27, 43, .45),
 		["grad-1"] = hex("#0054B6"), ["grad-2"] = hex("#007EA8"), ["grad-3"] = hex("#00A89A"), ["grad-4"] = hex("#70C446"),
+		["secondary-container"] = hex("#C8DAF0"), ["on-secondary-container"] = hex("#0A2A4F"),
+		["inverse-surface"] = hex("#24303D"), ["inverse-on-surface"] = hex("#EEF3F7"), ["on-error"] = hex("#FFFFFF"),
 			-- the voices (dark on the light surface; Character and NPC differ in lightness 1.9:1, for a protanope)
 			["voice-narrator"] = hex("#4B2BB3"), ["voice-inner"] = hex("#005F8F"), ["voice-character"] = hex("#935E00"), ["voice-npc"] = hex("#0E5A28"),
 			-- ADR 0060: the Bard, a wine red apart from the narrator's indigo and the inner voice's blue
@@ -73,9 +88,56 @@ Theme.themes = {
 			-- ADR 0061: active romance, a brick red apart from the Bard's wine red
 			["voice-romance"] = hex("#A3301F"),
 	},
+	-- the palette of Accord's logo: dark teal, gold and mint (ADR 0064)
+	accord = {
+		name = "Accord", dark = true,
+		bg = hex("#04171A"), ["surface-1"] = hex("#0A2327"), ["surface-2"] = hex("#102E31"), ["surface-3"] = hex("#16393B"),
+		raised = hex("#1D4546"),
+		outline = hex("#65867F"), ["control-active"] = hex("#3DD9BA"),
+		["border-subtle"] = rgba(232, 243, 236, .08), border = rgba(232, 243, 236, .14), ["border-strong"] = rgba(232, 243, 236, .26),
+		["text-1"] = hex("#E8F3EC"), ["text-2"] = hex("#BFD6CB"), ["text-3"] = hex("#8FB0A3"),
+		["on-accent"] = hex("#261C00"), accent = hex("#D9B54E"), ["accent-hover"] = hex("#E8CB72"), ["accent-text"] = hex("#D9B54E"),
+		["accent-2"] = hex("#4FBF8E"), neon = hex("#7DE8B5"), ["neon-core"] = hex("#3FB07F"),
+		ok = hex("#5CCB8D"), warn = hex("#F2B33D"), err = hex("#FF877C"),
+		highlight = rgba(255, 255, 255, .06), scrim = rgba(1, 10, 12, .72),
+		["grad-1"] = hex("#D9B54E"), ["grad-2"] = hex("#9FE3A8"), ["grad-3"] = hex("#4FBF8E"), ["grad-4"] = hex("#1F7A64"),
+		["secondary-container"] = hex("#3D4426"), ["on-secondary-container"] = hex("#F1E7BE"),
+		["inverse-surface"] = hex("#DDEBE3"), ["inverse-on-surface"] = hex("#10292A"), ["on-error"] = hex("#3D0702"),
+			-- the voices: Nebula's values, both themes being dark (spec section 5.1)
+			["voice-narrator"] = hex("#C4B0FF"), ["voice-inner"] = hex("#7FD4FF"), ["voice-character"] = hex("#FFE08A"), ["voice-npc"] = hex("#5BBF66"),
+			["voice-bard"] = hex("#FF8FB8"), ["voice-romance"] = hex("#FF7F6E"),
+	},
 }
 
-Theme.ORDER = { "nebula", "aurora" }   -- the same ids as Config.THEMES (a test compares them)
+-- --- colour vision (docs/specs/ui-style.md section 8) ---------------------------------------------------------------------
+
+-- A setting apart from the theme, saved per account (ui.vision): "normal" leaves every colour as the theme has it; "rg"
+-- (red-green: deuteranopia, protanopia) and "by" (blue-yellow: tritanopia) replace only the tokens that carry a meaning, in
+-- every theme. Accord's palettes, chosen there with a Machado 2009 simulation; tools/check_colour_vision.py keeps them
+-- apart for the deficiency, Tests/TestTheme.lua keeps their WCAG contrast.
+Theme.VISIONS = { "normal", "rg", "by" }   -- the same ids as Config.VISIONS (a test compares them)
+Theme.VISION_DEFAULT = "normal"
+Theme.VISION_TOKENS = { "ok", "warn", "err" }   -- the tokens a mode may replace; nothing else ever changes
+
+local function visionSet(ok, warn, err) return { ok = hex(ok), warn = hex(warn), err = hex(err) } end
+
+-- theme -> mode -> token -> colour. tools/check_colour_vision.py reads these lines: keep one visionSet per line.
+Theme.vision = {
+	nebula = {
+		rg = visionSet("#268AF5", "#FBC837", "#CA765F"),
+		by = visionSet("#19EBBF", "#FAA7DE", "#FE431E"),
+	},
+	aurora = {
+		rg = visionSet("#065BB5", "#7D4D05", "#845144"),
+		by = visionSet("#146350", "#9F0F80", "#B12307"),
+	},
+	accord = {
+		rg = visionSet("#6DACFE", "#FBC837", "#DF9885"),
+		by = visionSet("#19EBBF", "#F77FD9", "#FF8773"),
+	},
+}
+
+Theme.ORDER = { "nebula", "aurora", "accord" }   -- the same ids as Config.THEMES (a test compares them)
 Theme.DEFAULT = "nebula"
 
 function Theme.Has(id) return Theme.themes[id] ~= nil end
@@ -86,12 +148,27 @@ local current = Theme.DEFAULT
 function Theme.Current() return current end
 function Theme.IsDark() return Theme.themes[current].dark end
 
--- The colour of a token in the current theme (or of `themeId`): r, g, b, a. An unknown token is magenta, so a typo shows.
-function Theme.Color(token, themeId)
-	local c = (Theme.themes[themeId or current] or Theme.themes[Theme.DEFAULT])[token]
+local vision = Theme.VISION_DEFAULT
+function Theme.HasVision(id) return id == "normal" or (id ~= nil and Theme.vision[Theme.DEFAULT][id] ~= nil) end
+-- The colour-vision mode in use; VisionOn() is true for a deficiency mode (red-green or blue-yellow), never for normal.
+function Theme.Vision() return vision end
+function Theme.VisionOn() return vision ~= Theme.VISION_DEFAULT end
+
+-- The colour of a token in the current theme (or `themeId`) and colour-vision mode (or `visionId`): r, g, b, a. An unknown
+-- token is magenta, so a typo shows.
+function Theme.Color(token, themeId, visionId)
+	local id = Theme.themes[themeId or current] and (themeId or current) or Theme.DEFAULT
+	local override = Theme.vision[id] and Theme.vision[id][visionId or vision]
+	local c = (override and override[token]) or Theme.themes[id][token]
 	if not c then return 1, 0, 1, 1 end
 	return c[1], c[2], c[3], c[4]
 end
+
+-- The opacities of the state layers (spec section 6.2): a layer in the colour of the element's content over the container,
+-- one at a time. Disabled shows no layer: the container at 12 % of text-1 and the content at 55 % of its opacity. Material
+-- 3 and Accord have 38 % there, which falls to 2.2:1 in Aurora; 55 % keeps 3:1 in the three themes (#501, ADR 0058: the
+-- stricter rule wins).
+Theme.STATE = { hover = 0.08, focus = 0.10, pressed = 0.10, dragged = 0.16, disabledContent = 0.55, disabledContainer = 0.12 }
 
 -- --- contrast (WCAG 2.1) -----------------------------------------------------------------------------------------------
 
@@ -152,6 +229,9 @@ local function applyOne(region, entry)
 	if kind == "vertex" then
 		local r, g, b, a = Theme.Color(entry.token)
 		region:SetVertexColor(r, g, b, (a or 1) * (entry.alpha or 1))
+	elseif kind == "ink" then
+		local r, g, b = Theme.Color(entry.token)
+		region:SetVertexColor(r, g, b, region:GetAlpha() or 1)   -- the opacity stays the one of the state shown
 	elseif kind == "color" then
 		local r, g, b, a = Theme.Color(entry.token)
 		region:SetColorTexture(r, g, b, (a or 1) * (entry.alpha or 1))
@@ -176,6 +256,8 @@ end
 -- The colour of a text is one thing: a token ("text"), a class colour ("class") or a game colour ("rgb"); setting one
 -- replaces the others, so a pooled row that is filled again never keeps the colour of its previous data.
 local TEXT_COLOUR = { text = true, class = true, rgb = true }
+-- A texture shows one vertex colour: "vertex" (Tint) and "ink" (Ink) replace each other.
+local VERTEX_COLOUR = { vertex = true, ink = true }
 
 -- applies one entry; a failing one is reported to the diagnostics and never stops the caller
 local function applySafely(region, entry)
@@ -188,7 +270,8 @@ local function add(region, entry)
 	if not list then list = {}; registry[region] = list end
 	-- one entry per kind: registering again replaces the token (a button that changes style)
 	for i, e in ipairs(list) do
-		if e.kind ~= "fn" and (e.kind == entry.kind or (TEXT_COLOUR[e.kind] and TEXT_COLOUR[entry.kind])) then
+		if e.kind ~= "fn" and (e.kind == entry.kind or (TEXT_COLOUR[e.kind] and TEXT_COLOUR[entry.kind])
+			or (VERTEX_COLOUR[e.kind] and VERTEX_COLOUR[entry.kind])) then
 			list[i] = entry; applySafely(region, entry); return region
 		end
 	end
@@ -199,6 +282,9 @@ end
 
 -- A white texture shows `token` through SetVertexColor; `alpha` multiplies the token's own alpha.
 function Theme.Tint(region, token, alpha) return add(region, { kind = "vertex", token = token, alpha = alpha }) end
+-- A white texture whose opacity somebody else sets (a state layer) shows `token` and keeps that opacity, here and on Apply:
+-- in the game SetVertexColor's alpha and SetAlpha are one value, so Tint would make an invisible layer opaque.
+function Theme.Ink(region, token) return add(region, { kind = "ink", token = token }) end
 -- A solid-colour texture (SetColorTexture) in `token`.
 function Theme.Fill(region, token, alpha) return add(region, { kind = "color", token = token, alpha = alpha }) end
 -- A FontString (or font object) coloured with `token`.
@@ -318,11 +404,42 @@ function Theme.Apply(id)
 	return true
 end
 
--- Reads the saved theme (account settings) and applies it; called at start and when the settings change.
+-- Reads the saved theme and colour vision (account settings) and applies them; called at start and when the settings change.
 function Theme.Load()
 	local id = setting("ui.theme", Theme.DEFAULT)
 	if not Theme.themes[id] then id = Theme.DEFAULT end
+	local v = setting("ui.vision", Theme.VISION_DEFAULT)
+	vision = Theme.HasVision(v) and v or Theme.VISION_DEFAULT
 	return Theme.Apply(id)
+end
+
+-- Switches the colour-vision mode and repaints at once (no /reload): the listeners of OnChange redraw the cues written in
+-- their texts. It only applies; Config:Set("ui.vision", id) saves it and comes here. Returns true when the mode exists.
+function Theme.ApplyVision(id)
+	if not Theme.HasVision(id) then return false end
+	vision = id
+	return Theme.Apply()
+end
+
+-- --- the second cue: never colour alone (spec section 8) -------------------------------------------------------------------
+
+-- The shape of a state: a check, a triangle, a cross.
+Theme.CUE_ICONS = { ok = "check", warn = "warn", err = "cross" }
+
+-- The second cue of a colour that carries a meaning, as a text to put before it: "" in the normal mode and for a token
+-- without a meaning; in a deficiency mode the state's icon in its colour. `size` in points (default 12).
+function Theme.Cue(token, size)
+	local icon = Theme.VisionOn() and Theme.CUE_ICONS[token]
+	if not icon then return "" end
+	local r, g, b = Theme.Color(token)
+	return Assets.IconText(icon, size or 12, r, g, b)
+end
+
+-- `text` with its cue before it; with no cue (the normal mode) `text` exactly as it was.
+function Theme.WithCue(token, text, size)
+	local cue = Theme.Cue(token, size)
+	if cue == "" then return text end
+	return cue .. " " .. tostring(text)
 end
 
 -- Saves and applies a theme. Returns ok, and false when the theme does not exist or the setting cannot be written.
@@ -349,6 +466,26 @@ end
 
 function Theme.Px(n, frame) return (n or 1) * Theme.PixelSize(frame) end
 
+-- The horizontal lines (texture -> true, weak keys). A line is one physical pixel high at any scale: it is measured when it
+-- is made and again by RefreshLines (#470).
+local lines = setmetatable({}, { __mode = "k" })
+local function measure(line)
+	line:SetHeight(Theme.Px(1, line.GetParent and line:GetParent() or nil))
+end
+
+-- Makes `texture` a horizontal line one physical pixel high and keeps it so. The caller anchors it left and right.
+function Theme.Line(texture)
+	lines[texture] = true
+	Theme.Crisp(texture)
+	measure(texture)
+	return texture
+end
+
+-- A new UI scale, window scale or resolution: every line measures its pixel again. Never called per frame.
+function Theme.RefreshLines()
+	for line in pairs(lines) do measure(line) end
+end
+
 -- Turns off the engine's pixel snapping for a texture (thin lines at fractional scales); each call is guarded.
 function Theme.Crisp(texture)
 	if texture.SetSnapToPixelGrid then texture:SetSnapToPixelGrid(false) end
@@ -361,11 +498,28 @@ end
 -- Font objects: id -> { key of Assets.fonts, size }. Names are AzerothUnspokenFont<Id>. No text under 12 units (the UI review, #182).
 Theme.fontSpecs = {
 	Display = { "display", 22 }, DisplaySmall = { "display", 15 },
-	H1 = { "textSemiBold", 16 }, H2 = { "textSemiBold", 14 },
-	Body = { "text", 13 }, BodyMedium = { "textMedium", 13 }, Small = { "text", 12 },
+	TitleLarge = { "textSemiBold", 18 }, H1 = { "textSemiBold", 16 }, H2 = { "textSemiBold", 14 },
+	BodyLarge = { "text", 14 }, Body = { "text", 13 }, BodyMedium = { "textMedium", 13 }, Small = { "text", 12 },
 	Eyebrow = { "textMedium", 12 }, Th = { "textSemiBold", 12 }, Tab = { "textMedium", 14 }, Button = { "textMedium", 13 },
 	Mono = { "mono", 13 }, MonoMedium = { "monoMedium", 13 }, MonoSmall = { "mono", 12 },
 }
+
+-- The Material 3 type roles (spec section 6.4) and the font object each one uses. Accord's, with this addon's floor of 12
+-- points (ADR 0058) where Accord has 10 or 11. Theme.Font and Theme.NewText take a role name as well as a font id.
+Theme.TYPE_ROLES = {
+	["headline-small"] = "Display",   -- 22: the title of the main window
+	["title-large"] = "TitleLarge",   -- 18: dialogs, the name of a destination
+	["title-medium"] = "H1",          -- 16: card titles
+	["title-small"] = "H2",           -- 14: section titles (a tab's label uses Tab, the same size)
+	["body-large"] = "BodyLarge",     -- 14: long text (a story, a song, the guide)
+	["body-medium"] = "Body",         -- 13: text and table cells
+	["body-small"] = "Small",         -- 12: help, notes, tooltips
+	["label-large"] = "Button",       -- 13: buttons, chips
+	["label-medium"] = "Eyebrow",     -- 12: column headers, eyebrows
+	["label-small"] = "Th",           -- 12: badges, small labels
+}
+-- The font id of a role or of an id ("title-large" -> "TitleLarge", "Body" -> "Body").
+function Theme.FontId(idOrRole) return Theme.TYPE_ROLES[idOrRole] or idOrRole end
 Theme.fontStatus = {}   -- id -> "addon" | "game"
 Theme.fontObjects = {}  -- id -> font object
 
@@ -403,13 +557,21 @@ function Theme.SetupFonts(source)
 	return fallbacks
 end
 
-function Theme.Font(id) return Theme.fontObjects[id] or Theme.fontObjects.Body end
+function Theme.Font(id) return Theme.fontObjects[Theme.FontId(id)] or Theme.fontObjects.Body end
+-- The typeface file a font object uses now (the addon's, or the game's after a fallback or by choice): for a text that has a
+-- size of its own (the narrator's) and must still follow the font setting (#470). nil before the fonts are built.
+function Theme.FontPath(id)
+	local obj = Theme.Font(id)
+	local path = obj and obj.GetFont and obj:GetFont()
+	return type(path) == "string" and path or nil
+end
 function Theme.FontName(id) return "AzerothUnspokenFont" .. id end
 
--- A FontString of `parent` in font `id` and colour `token` (registered).
+-- A FontString of `parent` in font `id` (or a type role) and colour `token` (registered).
 function Theme.NewText(parent, id, token, layer)
 	local fs = parent:CreateFontString(nil, layer or "OVERLAY")
 	-- UI-3: a client without CreateFont still gets a font on every text (a FontString with no font cannot show one)
+	id = Theme.FontId(id)
 	if Theme.fontObjects[id] then fs:SetFontObject(Theme.fontObjects[id]) else fs:SetFontObject("GameFontHighlight") end
 	Theme.Text(fs, token or "text-1")
 	return fs
@@ -434,13 +596,29 @@ function Theme.Slice(parent, key, token, layer, alpha)
 	return tex
 end
 
-local RADII = { [8] = true, [12] = true, [18] = true }
+local RADII = { [4] = true, [8] = true, [12] = true, [16] = true, [18] = true, [20] = true, [28] = true }
+
+-- The Material 3 shape scale (spec section 6.3): shape name -> radius in points. "none" is a plain square texture, "full"
+-- the pill. 18 and 20 are not in the scale: they draw the full shape of a control 36 and 40 points high.
+Theme.SHAPES = { none = 0, ["extra-small"] = 4, small = 8, medium = 12, large = 16, ["extra-large"] = 28, full = "full" }
+
+-- The Media key of a shape: Theme.ShapeSlice("large") -> "rr_fill_16", Theme.ShapeSlice("small", "ring") -> "rr_ring_8".
+-- `shape` is a name of Theme.SHAPES or a radius; kind is "fill" (default) or "ring". "full" is the pill for a fill and has
+-- no ring (nil); "none" and an unknown shape have no slice (nil: the caller uses a plain texture).
+function Theme.ShapeSlice(shape, kind)
+	local r = Theme.SHAPES[shape] or shape
+	kind = kind == "ring" and "ring" or "fill"
+	if r == "full" then return kind == "fill" and "pill" or nil end
+	if not RADII[r] then return nil end
+	return "rr_" .. kind .. "_" .. r
+end
 
 -- Fill + 1 px ring (+ optional shadow and highlight line) behind `frame`: returns the table of the regions. opts: radius
--- (8|12|18), fill token, border token, shadow (bool), shadowAlpha, highlight (bool).
+-- (4|8|12|16|18|20|28, or the name of a shape), fill token, border token, shadow (bool), shadowAlpha, highlight (bool).
 function Theme.Panel(frame, opts)
 	opts = opts or {}
-	local r = RADII[opts.radius] and opts.radius or 12
+	local r = Theme.SHAPES[opts.radius] or opts.radius
+	r = RADII[r] and r or 12
 	local p = {}
 	if opts.shadow then
 		p.shadow = Theme.Slice(frame, "shadow", "scrim", "BACKGROUND", opts.shadowAlpha or 0.6)
@@ -460,21 +638,20 @@ function Theme.Panel(frame, opts)
 		-- "on the dark the depth comes from the light": a 1 px line of `highlight` along the top edge, inside the corners
 		p.highlight = frame:CreateTexture(nil, "BORDER", nil, 1)
 		Theme.Fill(p.highlight, "highlight")
-		Theme.Crisp(p.highlight)
 		p.highlight:SetPoint("TOPLEFT", frame, "TOPLEFT", r, -1)
 		p.highlight:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -r, -1)
-		p.highlight:SetHeight(Theme.Px(1, frame))
+		Theme.Line(p.highlight)
 	end
 	return p
 end
 
 -- --- start and follow the settings ---------------------------------------------------------------------------------
 
--- Config:Set("ui.theme" | "ui.neon" | "ui.fontSource", ...) and Config:Changed() (a profile reset) reach here: the theme is
+-- Config:Set("ui.theme" | "ui.vision" | "ui.neon" | "ui.fontSource", ...) and Config:Changed() (a profile reset) reach here: the theme is
 -- applied again (this also redraws the glows, shadows and text glows, which read the neon setting) and the fonts are rebuilt.
 if NS.Config and NS.Config.OnChange then
 	NS.Config:OnChange(function(path)
-		if path == nil or path == "ui.theme" or path == "ui.neon" then Theme.Load() end
+		if path == nil or path == "ui.theme" or path == "ui.vision" or path == "ui.neon" then Theme.Load() end
 		if path == nil or path == "ui.fontSource" then Theme.SetupFonts() end
 	end)
 end
@@ -483,6 +660,13 @@ end
 function Theme:OnInit()
 	Theme.SetupFonts()
 	Theme.Load()
+	if CreateFrame and not Theme.scaleWatch then
+		local watch = CreateFrame("Frame")
+		Compat:RegisterEvent(watch, "UI_SCALE_CHANGED")
+		Compat:RegisterEvent(watch, "DISPLAY_SIZE_CHANGED")
+		watch:SetScript("OnEvent", function() Theme.RefreshLines() end)
+		Theme.scaleWatch = watch
+	end
 end
 
 -- What the client answered about the things the look depends on (a probe for /au debug later, spec §7). Nothing here is a verdict:

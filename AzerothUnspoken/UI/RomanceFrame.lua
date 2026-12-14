@@ -378,7 +378,7 @@ local function Build()
 		frame.options[i] = b
 	end
 	frame.rule = frame:CreateTexture(nil, "BORDER")
-	frame.rule:SetHeight(Theme.Px(1))
+	Theme.Line(frame.rule)
 	Theme.Fill(frame.rule, "border-subtle")
 	frame.goBtn = W.FlatButton(frame, "", 140, RF.BUTTON_H, function() RF:Choose() end, "primary")
 	frame.waitBtn = W.FlatButton(frame, "", 100, RF.BUTTON_H, function() RF:Close("later") end, "text")

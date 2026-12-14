@@ -1,4 +1,4 @@
--- Tests of UI/Theme.lua and UI/Motion.lua (UI-ECO step UI-2): the tokens of both themes, the switch of theme that recolours
+-- Tests of UI/Theme.lua and UI/Motion.lua (UI-ECO step UI-2, UI-AC1): the tokens of the three themes, the switch of theme that recolours
 -- every registered region without a reload, the contrast rules of the UI review in Nebula and in Aurora, the fonts and their
 -- fallback to the game's, the neon and animation settings, the class colours and the four personal settings of Core/Config.lua.
 -- Only the mock client: nothing here has run in the game, so SetFont with the bundled fonts, the 9-slice shapes, the ADD glows,
@@ -16,6 +16,8 @@ local function Rgba(t) return { t[1], t[2], t[3], t[4] } end
 local function Reset()
 	NS.db.ui.theme, NS.db.ui.neon, NS.db.ui.animations, NS.db.ui.fontSource = "nebula", true, true, "addon"
 	NS.db.ui.narrator.reduceMotion = false
+	NS.db.ui.vision = "normal"
+	Theme.ApplyVision("normal")
 	Theme.Apply("nebula")
 	Theme.SetupFonts("addon")
 end
@@ -23,15 +25,16 @@ end
 ---------------------------------------------------------------------------
 -- tokens and settings
 ---------------------------------------------------------------------------
-T.run("both themes define every token, with the names of the sister addon plus the six voices, and nothing else", function()
-	-- the sister addon's 27 tokens, then this addon's only addition (UI-4, spec section 2.3): one colour per voice
-	T.eq(#Theme.TOKENS, 33, "27 tokens of the sister addon and 6 voices (the Bard: ADR 0060; romance: ADR 0061)")
+T.run("the three themes define every token, with the names of the sister addon plus the six voices, and nothing else", function()
+	-- the sister addon's 34 tokens (spec section 5.1), then this addon's only addition (UI-4, section 2.3): one colour per voice
+	T.eq(#Theme.TOKENS, 40, "34 tokens of the sister addon and 6 voices (the Bard: ADR 0060; romance: ADR 0061)")
 	for i, speaker in ipairs({ "narrator", "inner", "character", "npc", "bard", "romance" }) do
-		T.eq(Theme.TOKENS[27 + i], "voice-" .. speaker, "token " .. 27 + i .. " is the voice of the " .. speaker)
+		T.eq(Theme.TOKENS[34 + i], "voice-" .. speaker, "token " .. 34 + i .. " is the voice of the " .. speaker)
 		T.eq(Theme.VOICE_TOKENS[speaker], "voice-" .. speaker, "Theme.VOICE_TOKENS maps " .. speaker)
 	end
-	T.eq(table.concat(Theme.ORDER, ","), "nebula,aurora", "two themes, Nebula first")
+	T.eq(table.concat(Theme.ORDER, ","), "nebula,aurora,accord", "three themes, Nebula first")
 	T.eq(table.concat(Config.THEMES, ","), table.concat(Theme.ORDER, ","), "Config.THEMES lists the same ids")
+	T.eq(table.concat(Config.VISIONS, ","), table.concat(Theme.VISIONS, ","), "Config.VISIONS lists the same modes")
 	T.eq(Theme.DEFAULT, "nebula", "the dark theme is the default")
 	for _, id in ipairs(Theme.ORDER) do
 		local theme, known = Theme.themes[id], {}
@@ -53,26 +56,35 @@ T.run("both themes define every token, with the names of the sister addon plus t
 	T.ok(Near(a.neon[2], 0x8F / 255), "Aurora neon is the darkened #008F84")
 	T.ok(Near(a["border-strong"][4], 0.24) and Near(n["border-strong"][4], 0.26), "the strong borders")
 	T.ok(Theme.IsDark() and Theme.themes.nebula.dark and not Theme.themes.aurora.dark, "Nebula is dark, Aurora is light")
+	T.ok(Theme.themes.accord.dark, "Accord is dark")
+	for speaker, token in pairs(Theme.VOICE_TOKENS) do
+		local v, w = n[token], Theme.themes.accord[token]
+		T.ok(Near(v[1], w[1]) and Near(v[2], w[2]) and Near(v[3], w[3]), "Accord has Nebula's voice: " .. speaker)
+	end
 end)
 
-T.run("the four personal settings have defaults, rules and a place in the account", function()
+T.run("the five personal settings have defaults, rules and a place in the account", function()
 	Reset()
 	local ui = Config.defaults.ui
 	T.eq(ui.theme, "nebula", "default theme")
+	T.eq(ui.vision, "normal", "normal colour vision")
 	T.eq(ui.neon, true, "neon on")
 	T.eq(ui.animations, true, "animations on")
 	T.eq(ui.fontSource, "addon", "the addon's fonts")
 	T.eq(NS.db.ui.theme, "nebula", "and they are in the loaded settings")
 	-- a value outside the list goes back to the default, a good one is kept
-	T.ok(not Config:Set("ui.theme", "drago"), "a third theme is refused")
+	T.ok(not Config:Set("ui.theme", "drago"), "an unknown theme is refused")
+	T.ok(not Config:Set("ui.vision", "xray"), "an unknown colour vision is refused")
+	T.ok(Config:Set("ui.vision", "by") and NS.db.ui.vision == "by", "blue-yellow is saved")
 	T.ok(not Config:Set("ui.fontSource", "comic"), "an unknown font source is refused")
 	T.ok(Config:Set("ui.theme", "aurora") and NS.db.ui.theme == "aurora", "Aurora is saved")
 	local issues = Config:Validate({ ui = { theme = "drago", fontSource = "x", neon = "yes", animations = 3 } })
 	T.ok(#issues >= 0, "Validate runs on a partial table")
-	NS.db.ui.theme, NS.db.ui.fontSource = "x", "y"
+	NS.db.ui.theme, NS.db.ui.fontSource, NS.db.ui.vision = "x", "y", 7
 	Config:Validate(NS.db)
 	T.eq(NS.db.ui.theme, "nebula", "a wrong theme in the file becomes Nebula")
 	T.eq(NS.db.ui.fontSource, "addon", "a wrong font source becomes addon")
+	T.eq(NS.db.ui.vision, "normal", "a wrong colour vision becomes normal")
 	Reset()
 end)
 
@@ -89,8 +101,14 @@ T.run("a player who turned the narrator fades off starts with animations off (mi
 	Config:Load()
 	T.eq(NS.db.ui.animations, true, "a choice already made is not overwritten")
 	T.ok(Theme.AnimationsOn(), "the old narrator setting is not read any more (UI-4): ui.animations alone decides")
+	AzerothUnspokenDB = { schemaVersion = 7, settings = { ui = { theme = "accord", vision = "rg" } } }
+	Config:Load()
+	T.ok(NS.db.ui.theme == "accord" and NS.db.ui.vision == "rg", "the new values are kept")
+	T.ok(Theme.Load() and Theme.Current() == "accord" and Theme.Vision() == "rg", "and the theme reads both")
+	T.eq(AzerothUnspokenDB.schemaVersion, 7, "the schema version does not change")
 	AzerothUnspokenDB = { schemaVersion = 7, settings = { ui = { theme = "aurora", neon = false, fontSource = "game" } } }
 	Config:Load()
+	T.eq(NS.db.ui.vision, "normal", "an account saved before this step gets the default")
 	T.ok(NS.db.ui.theme == "aurora" and NS.db.ui.neon == false and NS.db.ui.fontSource == "game", "saved values are kept")
 	AzerothUnspokenDB, AzerothUnspokenCharacterDB = saved_db, saved_cdb
 	Config:Load()
@@ -175,36 +193,146 @@ T.run("a failing listener or region does not stop the others, and the registry k
 end)
 
 ---------------------------------------------------------------------------
--- contrast of the UI review (#171-#194): text 4.5:1, controls 3:1, in both themes
+-- contrast of the UI review (#171-#194): text 4.5:1, controls 3:1, in every theme
 ---------------------------------------------------------------------------
-T.run("text reaches 4.5:1 on every surface of both themes", function()
-	local surfaces = { "bg", "surface-1", "surface-2", "surface-3", "raised" }
+-- every theme in every colour-vision mode: fn(colour(token), "theme/mode")
+local function EachLook(fn)
 	for _, id in ipairs(Theme.ORDER) do
-		local t = Theme.themes[id]
-		for _, s in ipairs(surfaces) do
-			for _, text in ipairs({ "text-1", "text-2", "text-3", "accent-text" }) do
-				local ratio = Theme.Contrast(t[text], t[s])
-				T.ok(ratio >= 4.5, ("%s: %s on %s is %.2f:1"):format(id, text, s, ratio))
+		for _, mode in ipairs(Theme.VISIONS) do
+			fn(function(token) return { Theme.Color(token, id, mode) } end, id .. "/" .. mode)
+		end
+	end
+end
+
+T.run("UI-AC1: the pairs of the spec's contrast table (section 5.2), in the three themes and the three colour-vision modes", function()
+	EachLook(function(c, look)
+		local function Pair(fg, bg, least)
+			local ratio = Theme.Contrast(c(fg), c(bg))
+			T.ok(ratio >= least, ("%s: %s on %s is %.2f:1 (%.1f)"):format(look, fg, bg, ratio, least))
+		end
+		for _, s in ipairs({ "bg", "surface-1", "surface-2", "surface-3", "raised" }) do
+			for _, text in ipairs({ "text-1", "text-2", "accent-text", "ok", "warn", "err", "control-active" }) do Pair(text, s, 4.5) end
+			if s ~= "raised" then Pair("text-3", s, 4.5); Pair("outline", s, 3) else Pair("text-3", s, 3) end
+		end
+		Pair("on-accent", "accent", 4.5); Pair("on-accent", "accent-2", 4.5)   -- both ends of the filled button
+		Pair("accent", "bg", 3)
+		Pair("surface-1", "control-active", 4.5)
+		Pair("on-secondary-container", "secondary-container", 4.5)
+		Pair("inverse-on-surface", "inverse-surface", 4.5)
+		Pair("on-error", "err", 4.5)
+		Pair("secondary-container", "surface-1", 1.3)
+		Pair("inverse-surface", "bg", 3)
+		for _, token in ipairs({ "ok", "warn", "err", "accent-text", "text-2" }) do
+			local t = c(token)
+			for _, s in ipairs({ "bg", "surface-1" }) do
+				local ratio = Theme.Contrast(t, Theme.Over({ t[1], t[2], t[3], 0.16 }, c(s)))
+				T.ok(ratio >= 4.5, ("%s: the %s badge on %s is %.2f:1"):format(look, token, s, ratio))
 			end
 		end
-		for _, s in ipairs({ "bg", "surface-1", "surface-2" }) do
-			for _, token in ipairs({ "ok", "warn", "err" }) do
-				local ratio = Theme.Contrast(t[token], t[s])
-				T.ok(ratio >= 4.5, ("%s: %s on %s is %.2f:1"):format(id, token, s, ratio))
+		for _, voice in pairs(Theme.VOICE_TOKENS) do Pair(voice, "bg", 4.5); Pair(voice, "surface-1", 4.5); Pair(voice, "surface-2", 4.5) end
+		Pair("voice-romance", "surface-3", 4.5)   -- a flirt answer (W.BUTTON_KINDS.romance), the only voice written on it
+	end)
+end)
+
+T.run("UI-AC1: Normal is exactly the theme; a deficiency mode changes ok, warn and err only", function()
+	local allowed = {}
+	for _, token in ipairs(Theme.VISION_TOKENS) do allowed[token] = true end
+	for _, id in ipairs(Theme.ORDER) do
+		for _, token in ipairs(Theme.TOKENS) do
+			local own = Theme.themes[id][token]
+			for _, mode in ipairs(Theme.VISIONS) do
+				local r, g, b, a = Theme.Color(token, id, mode)
+				local same = r == own[1] and g == own[2] and b == own[3] and a == own[4]
+				T.ok(same == (mode == "normal" or not allowed[token]), ("%s/%s: %s"):format(id, mode, token))
 			end
 		end
-		for _, s in ipairs({ "surface-3", "raised" }) do
-			for _, token in ipairs({ "ok", "warn", "err" }) do
-				local ratio = Theme.Contrast(t[token], t[s])
-				T.ok(ratio >= 3, ("%s: %s on %s is %.2f:1 (a badge text on its tint: 3:1)"):format(id, token, s, ratio))
-			end
+		for _, mode in ipairs({ "rg", "by" }) do
+			for token in pairs(Theme.vision[id][mode]) do T.ok(allowed[token], id .. "/" .. mode .. ": only a token with a meaning: " .. token) end
 		end
-		local on = Theme.Contrast(t["on-accent"], t.accent)
-		T.ok(on >= 4.5, ("%s: the primary button text is %.2f:1"):format(id, on))
 	end
 end)
 
-T.run("the controls reach 3:1 and the strong border is an edge, in both themes", function()
+T.run("UI-AC1: theme and colour vision switch live, each without touching the other, and a listener hears both", function()
+	Reset()
+	local text = CreateFrame("Frame", nil, UIParent):CreateFontString()
+	Theme.Text(text, "ok")
+	local heard = 0
+	Theme.OnChange(function() heard = heard + 1 end)
+	local function Shows(id, mode)
+		local r, g, b = Theme.Color("ok", id, mode)
+		local x, y, z = text:GetTextColor()
+		return Near(x, r) and Near(y, g) and Near(z, b)
+	end
+	T.ok(Shows("nebula", "normal") and not Theme.VisionOn(), "Nebula, normal")
+	T.ok(Config:Set("ui.vision", "rg") and Shows("nebula", "rg") and Theme.VisionOn(), "red-green at once")
+	T.ok(Config:Set("ui.theme", "accord") and Shows("accord", "rg"), "the theme changes, the mode stays")
+	T.ok(Config:Set("ui.vision", "by") and Shows("accord", "by"), "blue-yellow")
+	T.ok(Config:Set("ui.vision", "normal") and Shows("accord", "normal"), "normal again")
+	T.eq(heard, 4, "a listener runs once at each change")
+	T.ok(not Theme.ApplyVision("xray") and Theme.Vision() == "normal", "an unknown mode changes nothing")
+	T.ok(not Theme.HasVision(nil) and not Theme.HasVision(3), "nor is nothing a mode")
+	Reset()
+end)
+
+T.run("UI-AC1: the cue of a state is its icon in a deficiency mode and nothing in Normal", function()
+	Reset()
+	T.eq(Theme.Cue("ok"), "", "Normal: no cue")
+	T.eq(Theme.WithCue("err", "Lost"), "Lost", "and the text as it was")
+	Theme.ApplyVision("rg")
+	local seen = {}
+	for _, token in ipairs(Theme.VISION_TOKENS) do
+		local cue = Theme.Cue(token)
+		T.ok(cue:find("^|T.+icons%.tga:12:12:0:0:256:256:%d+:%d+:%d+:%d+:%d+:%d+:%d+|t$") ~= nil, token .. ": a tinted icon of the sheet")
+		local shape = cue:match("256:256:(%d+:%d+:%d+:%d+)")
+		T.ok(not seen[shape], token .. ": a shape of its own")
+		seen[shape] = true
+	end
+	T.eq(Theme.Cue("accent"), "", "a colour without a meaning has none")
+	T.ok(Theme.WithCue("err", "Lost"):find("|t Lost$") ~= nil, "before the words")
+	Reset()
+end)
+
+T.run("UI-AC1: the states, the shapes and the type roles of Material 3", function()
+	Reset()
+	T.ok(Near(Theme.STATE.hover, 0.08) and Near(Theme.STATE.focus, 0.10) and Near(Theme.STATE.pressed, 0.10) and Near(Theme.STATE.dragged, 0.16), "the state layers")
+	for shape, radius in pairs({ ["extra-small"] = 4, small = 8, medium = 12, large = 16, ["extra-large"] = 28 }) do
+		T.eq(Theme.SHAPES[shape], radius, shape)
+		T.eq(Theme.ShapeSlice(shape), "rr_fill_" .. radius, shape .. ": the fill")
+		T.eq(Theme.ShapeSlice(shape, "ring"), "rr_ring_" .. radius, shape .. ": the ring")
+	end
+	for _, radius in ipairs({ 4, 8, 12, 16, 18, 20, 28 }) do
+		for _, kind in ipairs({ "fill", "ring" }) do
+			local a = Assets.textures[Theme.ShapeSlice(radius, kind)]
+			T.ok(a and a.slice == radius, radius .. ": a file with its slice, " .. kind)
+		end
+	end
+	T.eq(Theme.ShapeSlice("full"), "pill", "full: the pill")
+	T.eq(Theme.ShapeSlice("full", "ring"), nil, "which has no ring")
+	T.eq(Theme.ShapeSlice("none"), nil, "none: a plain texture")
+	T.eq(Theme.Panel(CreateFrame("Frame", nil, UIParent), { radius = "large" }).fill._s.texture, Assets.textures.rr_fill_16.path, "a Panel takes a shape name")
+	local n = 0
+	for role, id in pairs(Theme.TYPE_ROLES) do
+		n = n + 1
+		T.ok(Theme.fontSpecs[id] ~= nil and Theme.fontSpecs[id][2] >= 12, role .. ": a font of 12 or more")
+		T.ok(Theme.Font(role) == Theme.fontObjects[id], role .. ": Theme.Font takes the role")
+	end
+	T.eq(n, 10, "ten roles")
+	local fs = Theme.NewText(CreateFrame("Frame", nil, UIParent), "title-large", "text-1")
+	T.ok(fs:GetFontObject() == Theme.fontObjects.TitleLarge, "and so does NewText")
+end)
+
+T.run("UI-AC1: a state layer keeps its opacity when the theme changes", function()
+	Reset()
+	local layer = CreateFrame("Frame", nil, UIParent):CreateTexture()
+	layer:SetAlpha(0)
+	Theme.Ink(layer, "text-1")
+	T.eq(layer._s.vertex[4], 0, "invisible stays invisible")
+	Theme.Apply("aurora")
+	T.ok(Near(layer._s.vertex[1], (Theme.Color("text-1", "aurora"))) and layer._s.vertex[4] == 0, "in the new colour too")
+	Reset()
+end)
+
+T.run("the controls reach 3:1 and the strong border is an edge, in every theme", function()
 	for _, id in ipairs(Theme.ORDER) do
 		local t = Theme.themes[id]
 		for _, s in ipairs({ "bg", "surface-1" }) do
@@ -247,7 +375,7 @@ T.run("Theme.Panel builds a 9-slice fill, ring, shadow and highlight that follow
 	T.ok(Same(Rgba(p.fill._s.vertex), "surface-1", "aurora"), "the fill follows the theme")
 	T.ok(Same(Rgba(p.highlight._s.colorTex), "highlight", "aurora"), "so does the highlight line")
 	T.eq(Theme.Panel(CreateFrame("Frame", nil, UIParent), { radius = 7 }).fill._s.texture, Assets.textures.rr_fill_12.path,
-		"a radius outside 8, 12, 18 becomes 12")
+		"a radius without a file becomes 12")
 	local none = Theme.Panel(CreateFrame("Frame", nil, UIParent), { fill = false, border = false })
 	T.ok(none.fill == nil and none.ring == nil, "fill and ring can be left out")
 	Reset()
@@ -329,7 +457,7 @@ T.run("the font objects use the addon's files, at 12 units or more", function()
 		T.eq(path, Assets.fonts[spec[1]].path, id .. ": the file of Assets.fonts." .. spec[1])
 		T.ok(size >= 12, id .. ": at least 12 units (" .. size .. ")")
 	end
-	T.eq(n, 14, "fourteen font objects")
+	T.eq(n, 16, "sixteen font objects")
 	T.eq(Theme.Font("Nope"), Theme.fontObjects.Body, "an unknown id gives the body font")
 	local fs = Theme.NewText(CreateFrame("Frame", nil, UIParent), "H1", "text-1")
 	T.ok(fs:GetFontObject() == Theme.fontObjects.H1, "NewText sets the font object")
