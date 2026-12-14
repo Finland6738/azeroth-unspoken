@@ -219,7 +219,7 @@ def structures_content():
           "a node is found by its event")
     path = store.get_arc(con, "path")
     check(path["steps"][0]["when"]["any"][0] == {"race": "Dwarf", "place": {"any": [{"mapID": 1426}, {"zone": "Dun Morogh"}]}} and
-          len(path["steps"][1]["when"]["any"]) == 8, "a local constant of data (STARTER_ZONE) is read as the data it holds")
+          len(path["steps"][1]["when"]["any"]) == len(packfiles.RACE_FILES), "a local constant of data (STARTER_ZONE) is read as the data it holds")
     inn = store.get_script(con, "innkeeper")
     check(inn["choices"]["news"]["label"] == {"it": "Che notizie corrono?", "en": "What news is going round?"} and
           inn["choices"]["news"]["flag"] == "asked_news", "the replies keep their labels per language, flag and relation")
