@@ -10,17 +10,17 @@ This page explains how to install Azeroth Unspoken, how to check that it loaded,
 
 ## Download
 
-The latest release is **0.3.4**, a development preview like the first ones (0.1.0 to 0.3.3): it completes active romance with NPCs (flirt answers in the dialogue, a romance window for the declaration, the dates and the vow, one beloved, the tones Courteous and Intimate) with the optional 18+ pack, a separate download, every feature is in, the lines are still growing wave by wave, and it has not been played through in game yet. To get it:
+The latest release is **0.3.5**, a development preview like the ones before it: each language is one folder, the content waves W23 to W35 are in, the findings of the review of 2026-12-06 are fixed in part, and the lines are still growing wave by wave. It has not been played through in game yet. To get it:
 
 1. Open the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases).
-2. Under the latest release, download **`AzerothUnspoken-<version>.zip`** (for example `AzerothUnspoken-0.3.4.zip`). It holds only the addon folders.
+2. Under the latest release, download **`AzerothUnspoken-<version>.zip`** (for example `AzerothUnspoken-0.3.5.zip`). It holds only the addon folders.
 3. Unzip the file somewhere on your computer, for example on your desktop.
 
 To try the newest lines before the next release, download the repository itself instead: open the [GitHub repository](https://github.com/Finland6738/azeroth-unspoken), click the green **Code** button, then **Download ZIP**. Only the `AzerothUnspoken` folders inside it go into the game.
 
 ## Install
 
-> **Note.** The folders listed here are those of the version after 0.3.4 (0.3.5, not released yet), which the repository already has. The 0.3.4 zip also has four folders of regional lines, one for each continent and language: with 0.3.4, copy them all.
+> **Note.** These are the folders of 0.3.5 and later. To update from 0.3.4 or earlier, read [Upgrading from 0.3.4 or earlier](#upgrading-from-034-or-earlier) first.
 
 1. Close the game, or stay on the character selection screen.
 2. Open your game folder and go to `<WoW>\_forever_\Interface\AddOns`. Here `<WoW>` stands for the folder where World of Warcraft is installed on your computer. If the `AddOns` folder does not exist, create it.
@@ -84,9 +84,9 @@ Your settings, journal, relationships and stories are **not** stored in the addo
 
 > **Tip.** Delete the old folders before copying the new ones, instead of copying over them. That way no file from an old version is left behind.
 
-### Upgrading from 0.3.x
+### Upgrading from 0.3.4 or earlier
 
-From the version after 0.3.4 each language is one folder. Follow the steps above: delete every `AzerothUnspoken*` folder, then extract the new zip. If you copy over the old folders instead:
+From 0.3.5 each language is one folder. Follow the steps above: delete every `AzerothUnspoken*` folder, then extract the new zip (and, if you use it, the new 18+ pack zip). If you copy over the old folders instead:
 
 - `AzerothUnspoken_Kalimdor_enUS`, `AzerothUnspoken_Kalimdor_itIT`, `AzerothUnspoken_EasternKingdoms_enUS` and `AzerothUnspoken_EasternKingdoms_itIT` are no longer part of the download. Left on disk they do no harm: the addon never loads them, names them once (in the chat and in the settings), and you can delete them.
 - The old Italian interface files inside `AzerothUnspoken\Data\itIT` stay on disk too, and are never loaded.
