@@ -288,7 +288,7 @@ NS:RegisterLanguage("en", {
 		opt_wheel_labels = "Emote names",
 		opt_wheel_deadzone = "Cancel zone",
 		opt_wheel_mode = "How it works", wheelmode_hold = "Hold and release", wheelmode_press = "Press, then choose",
-		opt_wheel_mode_tip = "Hold and release: keep the key down, point at an emote, let go. Press, then choose: one press opens the wheel and it stays; click an emote or press its number (1-9, 0). The centre, Esc, the right button or the key again close it. In a fight the number keys stay the game's: use the mouse.",
+		opt_wheel_mode_tip = "Hold and release: keep the key down, point at an emote, let go. Press, then choose: one press opens the wheel and it stays; click an emote or press its number (1 is the top one, then clockwise: 1-9, 0). The centre, Esc, the right button or the key again close it. In a fight the number keys stay the game's: use the mouse.",
 		opt_wheel_delay = "Hold before opening",
 		opt_wheel_sounds = "Sounds",
 		opt_wheel_preset = "Preset",

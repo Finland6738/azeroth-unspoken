@@ -293,7 +293,7 @@ NS:RegisterLanguage("it", {
 		opt_wheel_labels = "Nomi delle emote",
 		opt_wheel_deadzone = "Zona per annullare",
 		opt_wheel_mode = "Come funziona", wheelmode_hold = "Tieni e rilascia", wheelmode_press = "Premi e scegli",
-		opt_wheel_mode_tip = "Tieni e rilascia: tieni premuto il tasto, punta un'emote, lascialo. Premi e scegli: una pressione apre la ruota, che resta aperta; fai clic su un'emote o premi il suo numero (1-9, 0). Il centro, Esc, il tasto destro del mouse o di nuovo il tasto la chiudono. In combattimento i tasti numerici restano del gioco: usa il mouse.",
+		opt_wheel_mode_tip = "Tieni e rilascia: tieni premuto il tasto, punta un'emote, lascialo. Premi e scegli: una pressione apre la ruota, che resta aperta; fai clic su un'emote o premi il suo numero (1 è quella in alto, poi in senso orario: 1-9, 0). Il centro, Esc, il tasto destro del mouse o di nuovo il tasto la chiudono. In combattimento i tasti numerici restano del gioco: usa il mouse.",
 		opt_wheel_delay = "Attesa prima di aprire",
 		opt_wheel_sounds = "Suoni",
 		opt_wheel_preset = "Preset",

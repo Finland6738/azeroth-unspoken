@@ -5,12 +5,14 @@
 --   clockwise), the slice (centred on its angle, the 0/360 boundary), the dead zone and the place on the screen.
 -- * The look is the NEBULA look (ADR 0058): every colour a token of UI/Theme.lua, the shapes of Media/ (disc_256, ring_256,
 --   the icon atlas), the motion of UI/Motion.lua (0.15 s scale-in and fade-in, 0.1 s fade-out; nothing with Animations off).
---   The lit slice is a filled shape with its name written under the wheel, never a colour alone.
+--   The slice under the mouse is coloured whole, from the centre to the edge, with its name written under the wheel, never a colour
+--   alone. The emote chosen keeps a round mark behind its icon (owner, 2026-12-14): the wheel shows it for a moment before it goes, and
+--   it is there the next time the wheel opens, until the end of the session.
 -- * It never stays on screen: the release, Esc, any hide (Alt+Z, a loading screen), combat, leaving the world, a
 --   cinematic, 15 seconds, and a watchdog that cancels when the client says the bound key is no longer held.
 -- * The frame never takes the mouse, so the release of the key reaches the binding; it is not protected.
 -- * UI-AC4 (#504): with `ui.wheel.mode = "press"`, which the player chooses in the settings, one press opens the wheel and it stays: a
---   click on a slice or its number key plays it; the centre, Esc, another mouse button or the key again cancel. Only then does the wheel
+--   click on a slice or its number key (1 at the top, then clockwise; the wheel does not write it: owner, 2026-12-14) plays it; the centre, Esc, another mouse button or the key again cancel. Only then does the wheel
 --   take the mouse (over its own disc) and, outside a fight, the keys 1-9 and 0 (W.CatchKeys: every other key goes on to the game).
 -- * A controller: the right stick points, read through C_GamePad.GetDeviceMappedState. Nothing is taken from it, so the camera turns too.
 -- * In free look the cursor is still (#469): the wheel asks the client to end it (MouselookStop) so that the mouse points again.
@@ -29,7 +31,8 @@ Wheel.OPEN_TIME, Wheel.CLOSE_TIME, Wheel.FROM_SCALE = 0.15, 0.10, 0.85   -- the 
 Wheel.TIMEOUT = 15        -- seconds open at most: a release that never came
 Wheel.WATCH_GRACE = 0.1   -- seconds the bound key may read "not held" before the watchdog cancels
 Wheel.ICON = 24           -- the icon of a slice
-Wheel.LIT_H, Wheel.LINE = 56, 15   -- the lit shape behind a slice's icon and label, and what a second line of the label adds
+Wheel.ROUND, Wheel.LINE = 38, 15   -- the round mark of the emote chosen last; what a second line of a name adds
+Wheel.CHOSEN_TIME = 0.35           -- seconds the wheel stays to show what was chosen (at once with Animations off)
 Wheel.CAPTION = 8 + 32    -- the caption under the wheel and the gap before it; the preset's name above it takes the same
 Wheel.MAX_RADIUS = 200    -- the wheel never grows past this for its words
 Wheel.STICK = 0.5         -- how far the right stick of a controller must be pushed to point
@@ -161,20 +164,24 @@ local function Build()
 	frame.deadRing:SetPoint("CENTER", frame, "CENTER", 0, 0)
 	frame.cancel = W.Icon(frame, "close", 20, "text-3")
 	frame.cancel:SetPoint("CENTER", frame, "CENTER", 0, 0)
-	-- the one neon element of the view: a soft glow behind the lit slice (off with "neon: off")
-	frame.glow = Theme.Glow(frame, "glow_s", "accent", { layer = "BACKGROUND", alpha = 0.45 })
+	-- the slice under the mouse: over the disc, under the dead zone, the ring and the icons
+	frame.wedge = frame:CreateTexture(nil, "BACKGROUND", nil, 1)
+	Theme.Crisp(frame.wedge)
+	Theme.Tint(frame.wedge, "accent")
+	frame.wedge:SetAllPoints(frame)
+	frame.wedge:Hide()
 	for i = 1, Emotes.MAX_SLICES do
 		local line = frame:CreateTexture(nil, "BORDER", nil, 1)
 		Theme.Fill(line, "border-subtle")
 		Theme.Crisp(line)
 		lines[i] = line
 		local it = {}
-		it.lit = Theme.Slice(frame, "rr_fill_12", "accent", "ARTWORK")
+		it.round = Texture("circle", "accent", "ARTWORK")
+		it.round:SetSize(Wheel.ROUND, Wheel.ROUND)
+		it.round:Hide()
 		it.icon = W.Icon(frame, "chat", Wheel.ICON, "text-2")
 		it.label = Theme.NewText(frame, "Small", "text-2")
 		it.label:SetJustifyH("CENTER")
-		it.number = W.Text(frame, "MonoSmall", "text-2", "RIGHT")
-		it.number:SetPoint("RIGHT", it.icon, "LEFT", -3, 0)
 		items[i] = it
 	end
 	-- the name of the lit emote, or "Cancel", written under the wheel: the choice is said in words
@@ -244,13 +251,11 @@ local function Layout(n, dead, labels)
 	local itemR = M.ItemRadius(r, dead)
 	local arc = TAU * itemR / n
 	local labelW = math.max(40, math.min(96, math.floor(arc - 6)))
-	local numbers = st.press and not Compat.SafeCall("InCombatLockdown")   -- the keys are the game's in a fight
 	for i = 1, Emotes.MAX_SLICES do
 		local it, line = items[i], lines[i]
 		local shown = i <= n
 		it.icon:SetShown(shown)
 		it.label:SetShown(shown and labels)
-		it.lit:Hide()
 		line:SetShown(shown)
 		if shown then
 			local token = Emotes:SliceToken(i)
@@ -267,13 +272,11 @@ local function Layout(n, dead, labels)
 			it.label:SetText(name)
 			two = two and (it.label:GetStringHeight() or 0) > 20
 			local more = two and Wheel.LINE or 0
-			it.icon:SetPoint("CENTER", frame, "CENTER", x, y + (labels and 8 + more / 2 or 0))
+			it.icon:SetPoint("CENTER", frame, "CENTER", x, y + (labels and 10 + more / 2 or 0))
+			it.round:ClearAllPoints()
+			it.round:SetPoint("CENTER", it.icon, "CENTER", 0, 0)
 			it.label:ClearAllPoints()
-			it.label:SetPoint("TOP", it.icon, "BOTTOM", 0, -3)
-			it.number:SetText(numbers and i <= 10 and tostring(i % 10) or "")
-			it.lit:ClearAllPoints()
-			it.lit:SetSize(labels and (labelW + 8) or 44, labels and Wheel.LIT_H + more or 40)
-			it.lit:SetPoint("CENTER", frame, "CENTER", x, y)
+			it.label:SetPoint("TOP", it.round, "BOTTOM", 0, -1)
 			-- the separator after this slice: from the dead zone to the edge, along the boundary of the two slices
 			local a = M.SliceAngle(i, n) + math.pi / n
 			local len = r - dead - 12
@@ -284,11 +287,18 @@ local function Layout(n, dead, labels)
 			if line.SetRotation then line:SetRotation(math.pi / 2 - a) end
 		end
 	end
-	for i = 1, Emotes.MAX_SLICES do items[i].number:SetShown(i <= n) end
+	frame.wedge:SetTexture(Assets.textures["wedge_" .. n].path)
 	st.r, st.itemR = r, itemR
 	frame.presetText:SetText(#presets > 1 and Emotes:PresetLabel(Emotes:Active()) or "")
 	frame.preset:SetShown(#presets > 1)
 	frame.preset:SetWidth(math.max(60, math.ceil(tonumber(frame.presetText:GetStringWidth()) or 0) + 24))
+end
+
+-- The words under the wheel, on a surface as wide as they need.
+local function Caption(text)
+	frame.captionText:SetText(text)
+	local w = (frame.captionText.GetStringWidth and tonumber(frame.captionText:GetStringWidth())) or 120
+	frame.caption:SetWidth(math.max(120, math.min(320, w + 32)))
 end
 
 -- Lights slice `i` (nil: none) and says it under the wheel.
@@ -296,27 +306,25 @@ local function Light(i)
 	for k = 1, Emotes.MAX_SLICES do
 		local it = items[k]
 		local on = (k == i)
-		it.lit:SetShown(on)
-		Theme.Tint(it.icon, on and "on-accent" or "text-2")
+		-- the round mark is turned inside out on the coloured slice, so it stands out there too
+		local chosen = k <= (st.n or 0) and it.token ~= nil and it.token == st.chosen
+		it.round:SetShown(chosen)
+		Theme.Tint(it.round, on and "on-accent" or "accent")
+		Theme.Tint(it.icon, chosen == on and (on and "accent" or "text-2") or "on-accent")
 		Theme.Text(it.label, on and "on-accent" or "text-2")
-		Theme.Text(it.number, on and "on-accent" or "text-2")
 	end
 	if i then
 		local it = items[i]
-		frame.glow:ClearAllPoints()
-		frame.glow:SetPoint("TOPLEFT", it.lit, "TOPLEFT", -18, 18)
-		frame.glow:SetPoint("BOTTOMRIGHT", it.lit, "BOTTOMRIGHT", 18, -18)
-		Theme.GlowShow(frame.glow, true)
+		if frame.wedge.SetRotation then frame.wedge:SetRotation(-M.SliceAngle(i, st.n)) end   -- the client turns against the clock
+		frame.wedge:Show()
 		local cmd = Emotes:Command(it.token)
-		frame.captionText:SetText(cmd and (Emotes:Label(it.token) .. "  " .. cmd) or Emotes:Label(it.token))
+		Caption(cmd and (Emotes:Label(it.token) .. "  " .. cmd) or Emotes:Label(it.token))
 		Theme.Tint(frame.cancel, "text-3")
 	else
-		Theme.GlowShow(frame.glow, false)
-		frame.captionText:SetText(NS:L("wheel_cancel"))
+		frame.wedge:Hide()
+		Caption(NS:L("wheel_cancel"))
 		Theme.Tint(frame.cancel, "text-1")
 	end
-	local w = (frame.captionText.GetStringWidth and tonumber(frame.captionText:GetStringWidth())) or 120
-	frame.caption:SetWidth(math.max(120, math.min(320, w + 32)))
 	st.lit = i
 end
 
@@ -482,9 +490,23 @@ local function Close(now)
 	end
 end
 
--- plays an emote of the wheel and closes it
+-- plays an emote of the wheel and closes it; the wheel stays a moment with the round mark on it, no more than a picture
 local function Play(token)
-	Close(false)
+	st.chosen = token
+	if Motion.On() and frame:IsShown() then
+		Light(nil)
+		Caption(Emotes:Label(token))
+		st.open = false
+		frame:EnableMouse(false)
+		frame.keys:Hide()
+		st.serial = st.serial + 1
+		local serial = st.serial
+		if not Compat.After(Wheel.CHOSEN_TIME, function()
+			if not st.open and st.serial == serial then Close(false) end
+		end) then Close(false) end
+	else
+		Close(false)
+	end
 	Emotes:Perform(token)
 	Emotes:Sound("confirm")
 	return token

@@ -2076,9 +2076,10 @@ Solo aspetto, clic e tasti; provato solo con il client finto.
 - **AC4.8 · La ruota a un bordo e nella visuale libera.** Tieni il tasto della ruota con il puntatore al bordo basso dello schermo. **Atteso:** il nome sotto la ruota si vede. Poi tieni il tasto destro per girare
   la visuale e apri la ruota. **Atteso:** la visuale si ferma e il mouse punta. **Segnala:** il puntatore perso, o la visuale bloccata dopo.
 - **AC4.9 · Premi e scegli.** **Impostazioni > Ruota delle emote > Come funziona**. **Atteso:** una pressione la apre; un clic esegue; i tasti da 1 a 9 e 0 eseguono; il centro, Esc, il tasto destro e il suo tasto la chiudono; gli altri tasti (camminare)
-  funzionano mentre è aperta. In combattimento: nessun numero, i tasti numerici sono della barra delle azioni, nessun messaggio "azione bloccata".
+  funzionano mentre è aperta. In combattimento i tasti numerici sono della barra delle azioni, nessun messaggio "azione bloccata".
 - **AC4.10 · Un controller, se ce l'hai.** Assegna la ruota a un pulsante, tienilo, spingi la levetta destra. **Atteso:** si accende l'emote in quella direzione. **Segnala:** se su e giù sono scambiati, o se lo fa la levetta sinistra.
-- **AC4.11 · Le righe della ruota.** **Atteso:** righe sottili dal centro al bordo tra le emote. **Segnala:** righe tutte orizzontali.
+- **AC4.11 · Gli spicchi della ruota.** **Atteso:** righe sottili dal centro al bordo tra le emote; lo spicchio sotto il mouse è colorato per intero, proprio tra le sue due righe, con 4, 8 e 12 fette; l'emote
+  che esegui ha un segno tondo per un momento e anche la volta dopo. **Segnala:** righe tutte orizzontali, uno spicchio girato male o tagliato.
 
 ## Modulo riassuntivo (copia e compila)
 

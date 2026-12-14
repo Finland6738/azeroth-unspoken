@@ -46,6 +46,16 @@ Assets.textures = {
 	-- the emote wheel (ADR 0059): a large disc and its 2 px ring, so the edge stays sharp at the wheel's size
 	disc_256   = { path = MEDIA .. "disc_256.tga",   w = 256, h = 256 },
 	ring_256   = { path = MEDIA .. "ring_256.tga",   w = 256, h = 256 },
+	-- one slice of a wheel of that many, centred at the top: the wheel turns the one it needs (the others are never loaded)
+	wedge_4    = { path = MEDIA .. "wedge_4.tga", w = 256, h = 256 },
+	wedge_5    = { path = MEDIA .. "wedge_5.tga", w = 256, h = 256 },
+	wedge_6    = { path = MEDIA .. "wedge_6.tga", w = 256, h = 256 },
+	wedge_7    = { path = MEDIA .. "wedge_7.tga", w = 256, h = 256 },
+	wedge_8    = { path = MEDIA .. "wedge_8.tga", w = 256, h = 256 },
+	wedge_9    = { path = MEDIA .. "wedge_9.tga", w = 256, h = 256 },
+	wedge_10   = { path = MEDIA .. "wedge_10.tga", w = 256, h = 256 },
+	wedge_11   = { path = MEDIA .. "wedge_11.tga", w = 256, h = 256 },
+	wedge_12   = { path = MEDIA .. "wedge_12.tga", w = 256, h = 256 },
 	-- every icon of the interface: Google's Material Symbols Rounded, Apache License 2.0 (tools/make_icons.py;
 	-- docs/specs/ui-icons.md says what each one means). 48-pixel cells, 10 per row, the outlined ones first
 	symbols    = { path = MEDIA .. "symbols.tga",    w = 512, h = 512, cell = 48 },

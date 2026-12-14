@@ -26,6 +26,8 @@ The fourth step of milestone M7: what lives outside the main window has the same
 - **Changed: the romance window** has the shape of a dialog. **Fixed:** hidden with the interface (Alt+Z) it came back without working buttons (#450).
 - **Added: the emote wheel with one press**: *Settings > Emote wheel > How it works > Press, then choose*. The wheel stays open and you click an emote or press its number. Holding the
   key is still the default. The right stick of a controller points too (#504).
+- **Changed: the emote wheel shows the choice as a slice.** The whole slice under the mouse is coloured, from the centre to the edge, not a square behind its icon. The emote you
+  choose keeps a round mark behind its icon: for a moment before the wheel goes, and the next time you open it.
 - **Fixed: the emote wheel** near an edge kept itself on the screen but not the name under it; opened while the camera turns, it could not be pointed at (#469). Long names fit, or are whole
   under the wheel.
 - Saved data keeps its version. New: `ui.wheel.mode`. `output.npcDialogues` is no longer read. Phrases, ids and the pack format are untouched.

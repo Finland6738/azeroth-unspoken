@@ -17,6 +17,7 @@ file belongs to a theme. All files are 32-bit uncompressed TGA with power-of-two
   circle_ring_32    64x64    ring of that circle, 1 point wide at 32 high: the two ends of a segmented button (Accord's)
   blob_radial       128x128  radial fall-off for generated covers and soft spots
   disc_256          256x256  filled circle, large: the emote wheel's disc and dead zone keep a sharp edge (ADR 0059)
+  wedge_4..wedge_12 256x256  one slice of a wheel of 4 to 12, centred at the top: the slice under the mouse, turned to its place
   ring_256          256x256  2 px ring of the same circle: the edge of the emote wheel and of its dead zone
   logo_256, logo_64          the addon's own logo from assets/logo-source.webp, with a round mask (full colour, never tinted)
   nebula_dark_256, nebula_light_256   the NEBULA community logo with its word, from assets/nebula/nebula-logo-dark.png (Nebula,
@@ -69,6 +70,14 @@ def circle(size):
     big = Image.new("L", (size * SS, size * SS), 0)
     ImageDraw.Draw(big).ellipse([0, 0, size * SS - 1, size * SS - 1], fill=255)
     return big.resize((size, size), Image.LANCZOS)
+
+
+def wedge(n, size=256):
+    """A slice of a circle cut in n, centred at the top, from the centre to the edge."""
+    big = size * SS
+    m = Image.new("L", (big, big), 0)
+    ImageDraw.Draw(m).pieslice((0, 0, big - 1, big - 1), -90 - 180 / n, -90 + 180 / n, fill=255)
+    return m.resize((size, size), Image.LANCZOS)
 
 
 def radial(size):
@@ -125,6 +134,8 @@ def main():
     made.append(save(white(rounded((64, 64), 32, ring=2.0)), "circle_ring_32"))   # 1 point wide when it is drawn 32 high
     made.append(save(white(radial(128)), "blob_radial"))
     made.append(save(white(circle(256)), "disc_256"))
+    for n in range(4, 13):
+        made.append(save(white(wedge(n)), f"wedge_{n}"))
     made.append(save(white(rounded((256, 256), 128, ring=2.0)), "ring_256"))
     for size in (256, 64):
         made.append(save(logo_round(size), f"logo_{size}"))

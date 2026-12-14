@@ -702,6 +702,10 @@ differs from the sections above, and why:
   name that still does not fit is whole in the caption. The preset's name has a surface of its own. *Press, then choose* (`ui.wheel.mode`, off by default) is the one way in which it
   takes the mouse, over its disc, and, outside a fight, the keys 1 to 9 and 0. The right stick of a controller is read, never taken. In free look the wheel asks
   the client to end it.
+- **The slice under the mouse** (owner, 2026-12-14) is coloured whole, `accent` from the centre to the edge (`wedge_4` to `wedge_12`, turned to its place), in place of the square behind
+  its icon and its glow. The emote chosen keeps a round mark of 38 behind its icon (`accent` with `on-accent`, the other way round on the coloured slice): for 0.35 s before the wheel goes (not with
+  animations off) and the next times it opens, until the end of the session. Nothing of it is saved. The slices carry no number
+  (owner, 2026-12-14): the keys 1 to 9 and 0 count from the top, clockwise.
 - The icons of the wheel are the ones UI-AC2 gave it: no closer glyph was needed, so the atlas did not change.
 - `W.FlatButton` and `W.FitButton` are gone. The kit gained `W.WideButton`, `W.FlowEnd`, `W.ControlHeight`, `W.SetFontSize`, `:SetTextSize` on the button, the Select and the badge,
   and a Dialog with `icon`, `note`, `ready`, `delay`, `expires` and `free`.
@@ -847,7 +851,7 @@ widgets. Where the kit differs from the table, and why:
 | `circle_ring_32` | 64 × 64 | the half rings at the ends of the segmented button (a 9-slice corner is drawn squarer by the client, Accord #440) | UI-AC2 |
 | `icons.tga`, `voices.tga` | | **removed** in UI-AC2: 384 KB of sheets replaced by the 1 MB atlas, in memory only once an icon shows | UI-AC2 |
 
-The existing `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256`, the logos
+The existing `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256` (and, since UI-AC4, `wedge_4` to `wedge_12`, 256 × 256: one slice of the emote wheel), the logos
 and the fonts stay.
 
 UI-AC1 made them: the rounded shapes and rings come out of `tools/make_media.py` byte for byte equal to Accord's, and the pill is copied. No widget

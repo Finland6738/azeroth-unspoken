@@ -709,6 +709,10 @@ diverso dalle sezioni qui sopra, e perché:
   nome che ancora non ci sta è intero nella didascalia. Il nome del preset ha una superficie sua. *Premi e scegli* (`ui.wheel.mode`, spento di base) è il solo modo in cui
   prende il mouse, sopra il suo disco, e, fuori dal combattimento, i tasti da 1 a 9 e 0. La levetta destra di un controller è letta, mai presa. Nella visuale libera la ruota chiede
   al client di terminarla.
+- **Lo spicchio sotto il mouse** (proprietario, 2026-12-14) è colorato per intero, in `accent` dal centro al bordo (da `wedge_4` a `wedge_12`, girato al suo posto), al posto del riquadro dietro
+  l'icona e del suo bagliore. L'emote scelta tiene un segno tondo di 38 dietro l'icona (`accent` con `on-accent`, al contrario sullo spicchio colorato): per 0,35 s prima che la ruota se ne vada (non con le
+  animazioni spente) e le volte dopo che si apre, fino alla fine della sessione. Non si salva nulla. Le fette non portano un numero
+  (proprietario, 2026-12-14): i tasti da 1 a 9 e 0 contano dall'alto, in senso orario.
 - Le icone della ruota sono quelle di UI-AC2: non serviva un glifo più vicino, quindi l'atlante non è cambiato.
 - `W.FlatButton` e `W.FitButton` non ci sono più. Il kit ha in più `W.WideButton`, `W.FlowEnd`, `W.ControlHeight`, `W.SetFontSize`, `:SetTextSize` su pulsante, Select e badge,
   e un Dialog con `icon`, `note`, `ready`, `delay`, `expires` e `free`.
@@ -856,7 +860,7 @@ questi widget. Dove il kit è diverso dalla tabella, e perché:
 | `circle_ring_32` | 64 × 64 | i mezzi anelli alle estremità del pulsante segmentato (il client disegna più squadrato l'angolo di una 9 sezioni, Accord #440) | UI-AC2 |
 | `icons.tga`, `voices.tga` | | **tolti** in UI-AC2: 384 KB di fogli sostituiti dall'atlante da 1 MB, in memoria solo quando si vede un'icona | UI-AC2 |
 
-Restano gli attuali `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256`, i loghi
+Restano gli attuali `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256` (e, da UI-AC4, da `wedge_4` a `wedge_12`, 256 × 256: uno spicchio della ruota delle emote), i loghi
 e i font.
 
 Li ha fatti UI-AC1: le forme arrotondate e gli anelli escono da `tools/make_media.py` uguali byte per byte a quelli di Accord, e la pillola è copiata.

@@ -14,9 +14,10 @@ pretends to be a train or moos, without typing `/dance` in the chat box.
 ## How it works
 
 1. **Hold** the wheel's key. A round, semi-transparent wheel appears **at the mouse cursor**, with eight emotes around it.
-2. **Move the mouse** towards an emote. Only the direction counts, not the distance: the slice in that direction lights up,
+2. **Move the mouse** towards an emote. Only the direction counts, not the distance: the whole slice in that direction is coloured,
    with a soft tick, and its name and command are written under the wheel (for example *Dance /dance*).
-3. **Let go** of the key. Your character plays the lit emote, with a short confirmation sound, and the wheel fades away.
+3. **Let go** of the key. Your character plays the lit emote, with a short confirmation sound. A round mark shows what you chose for a moment, then the wheel
+   fades away. The next time you open it, until you log out, the mark is still on that emote.
 
 To **cancel**, move back to the centre (the circle with a cross; the text under the wheel says *Cancel*) and let go there.
 Nothing is played.
@@ -34,11 +35,11 @@ Nothing is lit until you have moved the mouse. Near a screen edge the wheel is k
 If holding a key is uncomfortable, set **How it works** to **Press, then choose** in **Settings > Emote wheel**. One press of the key opens the
 wheel and it stays open:
 
-- **click** an emote to play it, or press its **number** (1 to 9, and 0 for the tenth), written beside its icon;
+- **click** an emote to play it, or press its **number**: 1 is the emote at the top, then clockwise up to 9, and 0 is the tenth;
 - the **centre**, **Esc**, the **right button** of the mouse or the key again close it and play nothing.
 
 Only in this way the wheel takes the mouse, and only over its own circle. During a fight the game lets no addon keep a key, so the
-numbers stay your action bar's and are not shown: use the mouse.
+numbers stay your action bar's: use the mouse.
 
 **With a controller** the right stick points at an emote, in both ways of use; then let go of the wheel's key (or press it again, with *Press,
 then choose*). The addon only reads the stick, so the camera turns with it: the game gives no safe way to stop that.

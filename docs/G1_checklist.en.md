@@ -985,9 +985,10 @@ Only looks, clicks and keys; tried with the mock client only.
 - **AC4.8 · The wheel at an edge and in free look.** Hold the wheel's key with the pointer at the bottom edge of the screen. **Expect:** the name under the wheel is visible. Then hold the right button to turn
   the camera and open the wheel. **Expect:** the camera stops and the mouse points. **Report:** the pointer lost, or the camera stuck after it.
 - **AC4.9 · Press, then choose.** **Settings > Emote wheel > How it works**. **Expect:** one press opens it; a click plays; 1 to 9 and 0 play; the centre, Esc, the right button and the key close it; other keys (walking)
-  still work while it is open. In a fight: no numbers, the number keys are your action bar's, no "action blocked" message.
+  still work while it is open. In a fight the number keys are your action bar's, no "action blocked" message.
 - **AC4.10 · A controller, if you have one.** Bind the wheel to a button, hold it, push the right stick. **Expect:** the emote in that direction lights up. **Report:** if up and down are swapped, or the left stick does it.
-- **AC4.11 · The lines of the wheel.** **Expect:** thin lines go from the centre to the edge between the emotes. **Report:** lines all horizontal.
+- **AC4.11 · The slices of the wheel.** **Expect:** thin lines from the centre to the edge between the emotes; the whole slice under the mouse is coloured, exactly between its two lines, with 4, 8 and 12 slices; the emote
+  you play has a round mark for a moment and the next time too. **Report:** lines all horizontal, a coloured slice that is turned the wrong way or cut.
 
 ## Summary form (copy and fill in)
 

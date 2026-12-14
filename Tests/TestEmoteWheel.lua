@@ -249,6 +249,7 @@ T.run("hold to open at the cursor, move to light a slice, release to play it", f
 	T.eq(EMOTES_DONE[1], "BOW", "released on slice 3: its emote")
 	T.eq(SOUNDS_PLAYED[#SOUNDS_PLAYED], 856, "the confirm sound")
 	T.ok(not Wheel:IsOpen(), "no longer choosing")
+	ADVANCE(Wheel.CHOSEN_TIME + 0.05)   -- what was chosen is shown for a moment first
 	FINISH_ANIMATIONS()
 	T.ok(not f:IsShown(), "gone after its fade-out")
 	T.eq(f:GetAlpha(), 1, "and ready to be shown again")

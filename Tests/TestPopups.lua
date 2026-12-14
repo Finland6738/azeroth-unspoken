@@ -561,15 +561,12 @@ T.run("#504: press, then choose: a click, a number key, and every way to close i
 	T.ok(PRESS_KEY(Wheel.frame.keys, "W"), "every other key goes on to the game")
 	local numbers = 0
 	for _, text in ipairs(VISIBLE_TEXTS(Wheel.frame)) do if text:match("^%d$") then numbers = numbers + 1 end end
-	T.eq(numbers, 8, "each slice shows its number")
+	T.eq(numbers, 0, "the slices carry no number (owner, 2026-12-14)")
 	-- a fight: the keys are the game's (the client lets no addon keep one), the mouse still works
 	Wheel:Cancel(true)
 	P.combat = true
 	Wheel:Key("down")
 	T.ok(PRESS_KEY(Wheel.frame.keys, "4"), "in a fight 4 goes to the game")
-	numbers = 0
-	for _, text in ipairs(VISIBLE_TEXTS(Wheel.frame)) do if text:match("^%d$") then numbers = numbers + 1 end end
-	T.eq(numbers, 0, "and no number is shown")
 	Clean(EMOTES_DONE)
 	At(80, 0)
 	Wheel.frame.scripts.OnMouseUp(Wheel.frame, "LeftButton")
@@ -684,6 +681,54 @@ T.run("UI-AC4: the wheel of the press mode: nothing lit, nothing played; Alt+Z d
 	Wheel:Open()
 	Wheel.frame.scripts.OnHide(Wheel.frame)
 	T.ok(not Wheel:IsOpen() and not Wheel.frame:IsShown() and not Wheel.frame:IsMouseEnabled() and not Wheel.frame.keys:IsShown(), "hidden with the interface: gone, with its mouse and its keys")
+	Reset()
+end)
+
+T.run("the wheel (owner, 2026-12-14): the whole slice is coloured under the mouse, the emote chosen keeps a round mark", function()
+	Reset()
+	local f = nil
+	local function Round()
+		local out = {}
+		for _, t in ipairs(VISIBLE(Wheel.frame, function(x) return x.kind == "Texture" and x._s.texture == NS.Assets.textures.circle.path end)) do out[#out + 1] = t end
+		return out
+	end
+	for n = 4, 12 do
+		NS.db.ui.wheel.slices = n
+		Wheel.state.chosen = nil
+		Wheel:Open()
+		f = Wheel.frame
+		T.ok(not f.wedge:IsShown() and #Round() == 0, n .. " slices: nothing is marked at the start")
+		Wheel.state.armed = true
+		Wheel:Point(Wheel.Math.Polar(Wheel.Math.SliceAngle(3, n), 80))
+		T.ok(f.wedge:IsShown() and f.wedge._s.texture == NS.Assets.textures["wedge_" .. n].path, n .. " slices: a slice of that size")
+		T.ok(math.abs(f.wedge._s.rotation + Wheel.Math.SliceAngle(3, n)) < 1e-6 and f.wedge:GetWidth() == f:GetWidth(), "turned to its place, as large as the wheel")
+		Wheel:Cancel(true)
+	end
+	NS.db.ui.wheel.slices = 8
+	NS.db.ui.animations = true
+	Wheel:Open()
+	FINISH_ANIMATIONS()
+	Wheel.state.armed = true
+	Wheel:Point(80, 0)
+	Wheel:Choose(3)
+	T.ok(not Wheel:IsOpen() and f:IsShown() and not f.wedge:IsShown() and #Round() == 1, "chosen: the round mark, for a moment")
+	T.ok(not f:IsMouseEnabled() and not f.keys:IsShown(), "with neither the mouse nor the keys")
+	ADVANCE(Wheel.CHOSEN_TIME + 0.05)
+	FINISH_ANIMATIONS()
+	T.ok(not f:IsShown(), "then it goes")
+	Wheel:Open()
+	FINISH_ANIMATIONS()
+	T.eq(#Round(), 1, "the next time the mark is still there")
+	local r, g, b = Theme.Color("accent")
+	local c = Round()[1]._s.vertex
+	T.ok(math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6 and math.abs(c[3] - b) < 1e-6, "in the accent")
+	-- opened again while the last choice was still on screen: the old timer does not close it
+	Wheel:Choose(1)
+	Wheel:Open()
+	ADVANCE(Wheel.CHOSEN_TIME + 0.05)
+	FINISH_ANIMATIONS()
+	T.ok(Wheel:IsOpen() and f:IsShown(), "opened again at once, it stays")
+	Wheel.state.chosen = nil
 	Reset()
 end)
 

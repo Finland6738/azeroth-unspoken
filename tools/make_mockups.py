@@ -417,12 +417,13 @@ def bard_scene(lang, theme):
 
 
 def wheel_scene(lang, theme):
-    """The wheel held on its key with a slice lit, and the same in the press mode, with its number keys and a second preset."""
+    """The wheel held on its key with a slice coloured under the mouse, and the same in the press mode, with a second preset and
+    the round mark of the emote chosen last."""
     def wheel(x, mode, slices, code=""):
         return ui(lang, theme, f"""NS.db.ui.wheel.mode, NS.db.ui.wheel.slices = "{mode}", {slices} {code}
 GetCursorPosition = function() return {x}, 400 end NS.EmoteWheel:Open() NS.EmoteWheel.state.armed = true NS.EmoteWheel:Point(60, 70, true)""", "AzerothUnspokenEmoteWheel")
-    one = wheel(340, "hold", 8, 'NS.Emotes:DeletePreset("RP")')
-    two = wheel(860, "press", 12, 'NS.Emotes:SavePreset("RP")')
+    one = wheel(340, "hold", 8, 'NS.Emotes:DeletePreset("RP") NS.EmoteWheel.state.chosen = nil')
+    two = wheel(860, "press", 12, 'NS.Emotes:SavePreset("RP") NS.EmoteWheel.state.chosen = "CHEER"')
     return one + two
 
 
@@ -487,8 +488,8 @@ SCENES = [
     ("bard", ("The Bard's box (ADR 0060): a song in its own colour, Share, and a share under way",
               "Il riquadro del Bardo (ADR 0060): una canzone nel suo colore, Condividi, e una condivisione in corso"),
      bard_scene, "dusk"),
-    ("emote-wheel", ("The emote wheel (ADR 0059): held on its key, and opened with one press, with the number keys",
-                     "La ruota delle emote (ADR 0059): tenuta sul suo tasto, e aperta con una pressione, con i tasti numerici"),
+    ("emote-wheel", ("The emote wheel (ADR 0059): held on its key, and opened with one press, with the emote chosen last",
+                     "La ruota delle emote (ADR 0059): tenuta sul suo tasto, e aperta con una pressione, con l'ultima emote scelta"),
      wheel_scene, "dusk"),
 ]
 
