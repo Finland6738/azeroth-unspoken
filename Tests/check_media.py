@@ -1,7 +1,7 @@
 """Offline check of the media of the addon (UI-ECO step UI-1): every file of AzerothUnspoken/Media/ is listed in
 AzerothUnspoken/UI/Assets.lua and every path listed there exists; every font family has its OFL text; the textures are
 uncompressed 32-bit TGA files of the size the table says, with power-of-two sides; the icon names of the table are those of
-tools/make_media.py; the files are binary for git, tracked by git (not ignored) and shipped by the packagers.
+tools/make_icons.py and have their row in docs/specs/ui-icons.md; the files are binary for git, tracked by git (not ignored) and shipped by the packagers.
 
 Needs nothing but the Python standard library (no Pillow), so it runs in CI.
 
@@ -54,17 +54,35 @@ def texture_rows(text):
     return rows
 
 
-def lua_icons(text):
-    m = re.search(r"Assets\.icons\s*=\s*\{(.*?)\}", text, re.S)
+def lua_icons(text, name):
+    m = re.search(r"Assets\." + name + r"\s*=\s*\{(.*?)\}", text, re.S)
     return re.findall(r'"(\w+)"', m.group(1)) if m else []
 
 
-def py_icons():
-    tree = ast.parse(read(os.path.join(ROOT, "tools", "make_media.py")))
+def py_icons(name):
+    tree = ast.parse(read(os.path.join(ROOT, "tools", "make_icons.py")))
     for node in tree.body:
-        if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == "ICON_NAMES" for t in node.targets):
+        if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == name for t in node.targets):
             return list(ast.literal_eval(node.value))
     return []
+
+
+def used_icons(glyphs):
+    """The icons the code names: `icon = "x"`, W.Icon(parent, "x"), SetIcon("x"), the tables of docs/specs/ui-icons.md, and the pairs
+    of words of a list of tabs ({ "people", "person_search" }), which count only when they are in the atlas."""
+    out = set()
+    folder = os.path.join(ADDON, "UI")
+    files = [os.path.join(d, f) for d, _, names in os.walk(folder) for f in names if f.endswith(".lua") and f != "Assets.lua"]
+    for path in files + [os.path.join(ADDON, "Core", "Emotes.lua")]:
+        code = re.sub(r"--[^\n]*", "", read(path))
+        out |= set(re.findall(r'(?:\b(?:icon|emptyIcon) = |\bIcon\((?:[\w.]+, )?|IconButton\(h, |Header\("\w+", |SetIcon\(|Mark\()"(\w+)"', code))
+        for pair in re.findall(r'SetIcon\([^()"]*(?:and|or) "(\w+)" or "(\w+)"', code):
+            out |= set(pair)
+        for table in re.findall(r"(?:TONE_ICONS|CUE_ICONS|Emotes\.ICONS) = \{(.*?)\}", code, re.S):
+            out |= set(re.findall(r'"(\w+)"', table))
+        out |= {b for _, b in re.findall(r'\{ "(\w+)", "(\w+)" \}', code) if b in glyphs}
+    voices = re.search(r"VOICE_ICONS = \{(.*?)\}", read(ASSETS), re.S).group(1)
+    return out | set(re.findall(r'"(\w+)"', voices))
 
 
 def tga_header(path):
@@ -101,7 +119,7 @@ def main():
     for rel in sorted(listed):
         check(rel in on_disk, f"listed in Assets.lua and present: Media/{rel}")
     for rel in sorted(on_disk):
-        if (rel.startswith("Fonts/") and rel.endswith("-OFL.txt")) or rel == "voices-LICENSE.txt":
+        if (rel.startswith("Fonts/") and rel.endswith("-OFL.txt")) or rel == "symbols-LICENSE.txt":
             continue   # licence texts are not assets
         check(rel in listed, f"present and listed in Assets.lua: Media/{rel}")
         check(rel.endswith((".tga", ".ttf", "-OFL.txt")), f"Media/{rel} has a known kind (tga, ttf, OFL text)")
@@ -136,23 +154,29 @@ def main():
         check((hd["w"], hd["h"]) == (w, h), f"{name}: {hd['w']}x{hd['h']} equals the table ({w}x{h})")
         check(pow2(hd["w"]) and pow2(hd["h"]), f"{name}: power-of-two sides")
         check(hd["size"] >= 18 + hd["id_len"] + hd["w"] * hd["h"] * 4, f"{name}: the pixel data is complete")
-        if cell and name == "voices":
-            src = read(os.path.join(ROOT, "tools", "make_voice_icons.py"))
-            made = re.findall(r'\("(\w+)", "\w+"\)', re.search(r"^VOICES = \[(.*?)\]", src, re.M | re.S).group(1))
-            mine = re.findall(r'"(\w+)"', re.search(r"Assets\.voices\s*=\s*\{(.*?)\}", text, re.S).group(1))
-            check(made == mine, f"Assets.voices equals VOICES of tools/make_voice_icons.py ({len(mine)})")
-            check(len(mine) <= (w // cell) * (h // cell), "the voices fit in their sheet")
-            check("Apache License" in read(os.path.join(MEDIA, "voices-LICENSE.txt")), "the licence of the voice icons ships with them")
-        elif cell:
+        if cell and name != "symbols":
             check(w % cell == 0 and h % cell == 0, f"{name}: the sheet is a whole number of {cell}-pixel cells")
 
-    # icons: the names of the table are the cells drawn by tools/make_media.py, in the same order
-    icons = lua_icons(text)
-    check(icons == py_icons() and len(icons) > 0, f"Assets.icons ({len(icons)}) equals ICON_NAMES of tools/make_media.py")
-    check(len(set(icons)) == len(icons), "icon names are unique")
-    sheet = rows.get("icons")
-    if sheet and sheet[3]:
-        check(len(icons) <= (sheet[1] // sheet[3]) * (sheet[2] // sheet[3]), "the icons fit in the sheet")
+    # icons: the lists of the table are the cells drawn by tools/make_icons.py, in the same order; every icon has its meaning in
+    # docs/specs/ui-icons.md (Tests/TestAssets.lua checks the names the code asks for)
+    glyphs, filled = lua_icons(text, "glyphs"), lua_icons(text, "filled")
+    check(glyphs == py_icons("GLYPHS") and len(glyphs) > 0, f"Assets.glyphs ({len(glyphs)}) equals GLYPHS of tools/make_icons.py")
+    check(filled == py_icons("FILLED") and len(filled) > 0, f"Assets.filled ({len(filled)}) equals FILLED of tools/make_icons.py")
+    check(len(set(glyphs)) == len(glyphs) and len(set(filled)) == len(filled), "icon names are unique")
+    check(set(filled) <= set(glyphs), "every filled icon has its outlined one")
+    sheet = rows.get("symbols")
+    check(sheet is not None and len(glyphs) + len(filled) <= (sheet[1] // sheet[3]) * (sheet[2] // sheet[3]), "the icons fit in the atlas")
+    check("Apache License" in read(os.path.join(MEDIA, "symbols-LICENSE.txt")), "the licence of the icons ships with them")
+    for doc in ("ui-icons.md", "ui-icons.it.md"):
+        path = os.path.join(ROOT, "docs", "specs", doc)
+        told = re.findall(r"^\| `(\w+)` \|", read(path).split("## 3.")[1].split("## 4.")[0], re.M) if os.path.isfile(path) else []
+        check(sorted(told) == sorted(glyphs), f"docs/specs/{doc} has one row for every icon of the atlas, and no other: "
+              + ", ".join(sorted(set(told) ^ set(glyphs))))
+        later = re.findall(r"^\| `(\w+)` .*\| — \|$", read(path), re.M) if os.path.isfile(path) else []
+        used = used_icons(glyphs)
+        check(not used - set(glyphs), f"every icon the code names is in the atlas ({len(used)}): " + ", ".join(sorted(used - set(glyphs))))
+        check(set(later) == set(glyphs) - used, f"docs/specs/{doc}: the icons marked as not used yet are those: "
+              + ", ".join(sorted(set(later) ^ (set(glyphs) - used))))
 
     # the table is loaded before the widgets
     toc = [l.strip() for l in read(os.path.join(ADDON, "AzerothUnspoken.toc")).splitlines()
@@ -165,7 +189,7 @@ def main():
     for ext in ("tga", "ttf"):
         check(re.search(rf"^\*\.{ext}\s+binary\b", attrs, re.M) is not None, f".gitattributes marks *.{ext} as binary")
     check("export-ignore" not in attrs, ".gitattributes does not leave Media/ out of `git archive` (export-ignore)")
-    probe = git("check-ignore", "-q", "AzerothUnspoken/Media/icons.tga")
+    probe = git("check-ignore", "-q", "AzerothUnspoken/Media/symbols.tga")
     check(probe.returncode == 1, ".gitignore does not ignore Media/")
     package = read(os.path.join(ROOT, "tools", "package_release.py"))
     check(re.search(r'git\((?:root, )?"archive"', package) is not None, "the release package is built with `git archive` of the addon folders (Media/ comes with them)")
