@@ -195,19 +195,17 @@ T.run("the settings row and /au name", function()
 	Reset()
 	P.name = "Arthas Menethil"
 	local row = NS.SettingsFrame:Row("opt_namestyle")
-	T.ok(row and row.button, "the row is in the settings")
+	T.ok(row and row.select, "the row is in the settings")
 	T.ok(NS.languages.en.ui.opt_namestyle and NS.languages.it.ui.opt_namestyle, "its label in English and Italian")
 	T.ok(NS.languages.en.ui.opt_namestyle_tip and NS.languages.it.ui.opt_namestyle_tip, "its tip in English and Italian")
 	for _, style in ipairs(Config.NAME_STYLES) do
 		T.ok(NS.languages.en.ui["namestyle_" .. style] and NS.languages.it.ui["namestyle_" .. style],
 			style .. ": the value in English and Italian")
 	end
-	row.button:Click()
-	T.eq(NS.db.names.player, "first", "both -> first")
-	row.button:Click()
-	T.eq(NS.db.names.player, "last", "first -> last")
-	row.button:Click()
-	T.eq(NS.db.names.player, "both", "last -> both")
+	for _, style in ipairs({ "first", "both", "last", "both" }) do
+		T.ok(row.select:Choose(style), "#491: any value in one click, forwards and backwards")
+		T.eq(NS.db.names.player, style, "now " .. style)
+	end
 
 	SENT = {}
 	NS.Commands.Run("name first")

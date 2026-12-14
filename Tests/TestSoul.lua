@@ -927,8 +927,8 @@ end)
 local function ProfileButtons()
 	local f = _G.AzerothUnspokenProfile
 	local out = { f.closeBox }   -- UI-3: the close box is in the title bar
-	-- UI-6: the window's own buttons sit in two Sections (archetype and traits, topics to avoid) and in the footer
-	for _, parent in ipairs({ f.traits, f.avoid, f }) do
+	-- UI-AC2: the window's own buttons sit in three cards and in the footer
+	for _, parent in ipairs({ f.traits, f.origin, f.avoid, f }) do
 		for _, c in ipairs(parent.children) do
 			if c.kind == "Button" then table.insert(out, c) end
 		end
@@ -942,19 +942,17 @@ T.run("finestra del profilo", function()
 	Cmd("soul")
 	T.ok(NS.ProfileFrame:IsOpen(), "/au anima la apre")
 	local f, b = ProfileButtons()
-	T.eq(#b, 28, "pulsanti: chiusura in alto, archetipo, una x per scala, voce interiore, cultura d'origine e la sua x (#124), argomenti, consenso, neutro, chiudi")
+	T.eq(#b, 1 + 1 + 11 + 2 + 8 + 2, "pulsanti: chiusura in alto, archetipo, una x per scala, voce interiore e cultura d'origine (#124), argomenti, neutro, chiudi")
 	T.ok(b[1] == f.closeBox, "#174: the close box at the top right comes first")
 	T.ok(f.title:GetText():find("ANIMA DEL PERSONAGGIO", 1, true), "titolo")
-	-- archetipo: ogni clic passa al successivo e vale subito
-	local seen = { [NS.cdb.personality.archetype] = true }
-	for i = 1, #Personality.archetypes do
-		f.arch:Click()
-		seen[NS.cdb.personality.archetype] = true
+	-- archetipo: un menu, e la scelta vale subito (#491)
+	for _, a in ipairs(Personality.archetypes) do
+		T.ok(f.arch:Choose(a.id) and NS.cdb.personality.archetype == a.id, "l'archetipo " .. a.id)
 	end
-	T.eq(NS.cdb.personality.archetype, "neutral", "dopo un giro si torna al neutro")
-	T.ok(seen.veteran and seen.penitent and seen.dreamer, "ha visitato gli archetipi")
-	f.arch:Click()
-	T.eq(NS.cdb.personality.archetype, "veteran", "primo archetipo")
+	f.arch:Choose("neutral")
+	T.eq(NS.cdb.personality.archetype, "neutral", "e di nuovo il neutro")
+	f.arch:Choose("veteran")
+	T.eq(NS.cdb.personality.archetype, "veteran", "il veterano")
 	T.ok(f.arch:GetText():find("Veterano", 1, true) and f.archHelp:GetText():find("Stoico", 1, true), "nome e descrizione")
 	T.ok(HasV(NS:BuildContext().soul, "temperament", "stoic"), "cambio immediato nel contesto")
 	-- i cursori (R4): il valore si salva al rilascio, il testo cambia mentre si trascina
@@ -972,17 +970,20 @@ T.run("finestra del profilo", function()
 	rows.stoicism.clear:Click()
 	T.eq(NS.cdb.personality.traits.stoicism, nil, "x toglie la scelta")
 	T.ok(rows.stoicism.text:GetText():find("non impostato", 1, true), "senza valore: non impostato")
-	-- voce interiore: il valore successivo, fino a togliere la scelta
-	local voiceValue = b[14]
-	voiceValue:Click()
-	T.eq(NS.cdb.personality.traits.innerVoice, "off", "il clic cambia il valore")
-	-- argomenti da evitare
-	local topicButtons = { unpack(b, 18, 25) }
+	-- voce interiore: un menu con "non impostato" fra le scelte
+	local voice = rows.innerVoice.value
+	T.ok(voice:Choose("off"), "una scelta")
+	T.eq(NS.cdb.personality.traits.innerVoice, "off", "vale subito")
+	T.ok(voice:Choose("none"), "non impostato")
+	T.eq(NS.cdb.personality.traits.innerVoice, nil, "toglie la scelta")
+	-- argomenti da evitare: una casella per ognuno
+	local topicButtons = {}
+	for _, c in ipairs(f.avoid.children) do if c.kind == "Button" then table.insert(topicButtons, c) end end
 	T.eq(#topicButtons, 8, "otto argomenti")
 	topicButtons[1]:Click()
 	T.ok(NS.cdb.personality.traits.avoid.death, "argomento acceso")
-	T.ok(topicButtons[1]:GetText():find("morte", 1, true) and topicButtons[1].selected and topicButtons[1].bar:IsShown(),
-		"evidenziato con il bordo e la barra, non solo con un colore (#187)")
+	T.ok(topicButtons[1]:GetText():find("morte", 1, true) and topicButtons[1]:IsSelected() and topicButtons[1].check:IsShown(),
+		"evidenziato con il segno di spunta, non solo con un colore (#187)")
 	topicButtons[1]:Click()
 	T.eq(NS.cdb.personality.traits.avoid, nil, "argomento spento")
 	-- Total RP 3: il consenso si vede solo se c'è Total RP 3
@@ -1002,7 +1003,7 @@ T.run("finestra del profilo", function()
 	f.reset:Click()
 	T.ok(dlg:IsShown() and not Personality:IsNeutral(), "#190: the click only asks")
 	T.eq(dlg.title:GetText(), NS:L("soul_reset_dlg"), "the question is in the dialog")
-	T.ok(dlg.confirm:GetText() == NS:L("soul_reset") and dlg.confirm.style == "danger" and dlg.confirm.armed,
+	T.ok(dlg.confirm:GetText() == NS:L("soul_reset") and dlg.confirm.variant == "danger",
 		"the confirm button is the action's own word, in the style of the destructive actions")
 	T.eq(dlg.cancel:GetText(), NS:L("dlg_cancel"), "and there is a way out")
 	dlg.cancel:Click()
@@ -1013,12 +1014,12 @@ T.run("finestra del profilo", function()
 	f.reset:Click()
 	dlg.confirm:Click()
 	T.ok(Personality:IsNeutral(), "profilo neutro dalla finestra")
-	T.ok(f.toast:IsShown() and f.toast:Message() == NS:L("soul_toast_reset"), "and a toast says it")
+	T.ok(f.snackbar:IsShown() and f.snackbar:Message() == NS:L("soul_toast_reset"), "and a toast says it")
 	Personality:SetTrait("irony", 70)
 	f.reset:Click()
 	T.ok(dlg:IsShown(), "asks again")
 	f.close:Click()
-	T.ok(not dlg:IsShown() and not f.toast:IsShown(), "#190: closing the window cancels the question and drops the toast")
+	T.ok(not dlg:IsShown() and not f.snackbar:IsShown(), "#190: closing the window cancels the question and drops the toast")
 	T.ok(not Personality:IsNeutral(), "and nothing was cleared")
 	Cmd("soul")
 	T.ok(not dlg:IsShown(), "it reopens without a question")

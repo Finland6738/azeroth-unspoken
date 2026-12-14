@@ -399,7 +399,7 @@ T.run("the Relationships window shows the level, the temperament and the first m
 		Talk(295, "Innkeeper Farley")
 		RelationsFrame:Open({ kind = "npc", key = 295 })
 		local frame = _G[ROOT]
-		T.ok(frame.dSeenTitle:IsShown() and frame.dSeenTitle:GetText() == NS:L("rel_section_npc"), lang .. ": the NPC block")
+		T.ok(frame.dSeen:IsShown() and frame.dSeen.title:GetText() == NS:L("rel_section_npc"), lang .. ": the NPC block")
 		local line = frame.dSeenLine:GetText()
 		T.ok(line:find(NS:L("rel_level_line", 5, 9, R:DispositionName("neutral"), R:DispositionName("acquaintance"), 0):sub(1, 12), 1, true) ~= nil,
 			lang .. ": the level: " .. line)
@@ -413,9 +413,9 @@ T.run("the Relationships window shows the level, the temperament and the first m
 		local opt
 		for _, o in ipairs(frame.options) do if o.key == "levelNotices" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the notices")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.levelNotices, false, lang .. ": off with a click")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.levelNotices, true, lang .. ": on again")
 		RelationsFrame:Close()
 	end

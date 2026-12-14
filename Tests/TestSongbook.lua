@@ -447,7 +447,7 @@ T.run("#122: the Songbook tab lists the pieces, reads their text from the pack, 
 	Fresh()
 	local tab = Tab("songbook")
 	T.ok(tab ~= nil, "the tab exists")
-	T.ok(RowsText(tab.rows()):find("No piece yet", 1, true), "empty: a word on what it will hold")
+	T.ok(#tab.rows() == 0 and NS:L(tab.empty):find("No piece yet", 1, true), "empty: a word on what it will hold")
 	Songbook:Add("sb.song")
 	Songbook:Add("sb.stone")
 	NS.cdb.songbook.heard["gone.piece.01"] = time() - 50
@@ -484,22 +484,19 @@ T.run("#122: the Songbook tab lists the pieces, reads their text from the pack, 
 	NS.db.locale = "en"
 end)
 
-T.run("#124: the culture picker in the soul window, as wide as its longest name", function()
+T.run("#124: the culture of origin in the soul window: a menu with every culture and \"not set\" (#491)", function()
 	Fresh()
 	T.ok(ProfileFrame:Open(), "the window opens")
-	local w = ProfileFrame:CultureWidth()
-	T.ok(w >= 170 and w <= 556 - 190, "the width of the button stays in its column (" .. w .. ")")
 	local culture = _G.AzerothUnspokenProfile and _G.AzerothUnspokenProfile.culture
 	T.ok(culture and culture.value, "the culture row exists")
 	T.eq(culture.value:GetText(), "not set", "not set at first")
-	T.ok(not culture.clear:IsShown(), "nothing to clear")
-	culture.value:Click()
-	T.eq(Personality:Culture(), Engine.CULTURE_ORDER[1], "a click chooses the first culture")
-	T.eq(culture.value:GetText(), Personality:CultureName(Engine.CULTURE_ORDER[1]), "and shows it")
-	T.ok(culture.clear:IsShown(), "it can be cleared")
-	culture.value:Click()
-	T.eq(Personality:Culture(), Engine.CULTURE_ORDER[2], "the next one")
-	culture.clear:Click()
+	for _, id in ipairs(Engine.CULTURE_ORDER) do
+		T.ok(culture.value:Choose(id), "in the menu: " .. id)
+		T.eq(Personality:Culture(), id, "one click chooses it")
+		T.eq(culture.value:GetText(), Personality:CultureName(id), "and the field shows it")
+		T.ok(not culture.value.label:IsTruncated(), "whole: " .. culture.value:GetText())
+	end
+	T.ok(culture.value:Choose("none"), "not set is a choice too")
 	T.eq(Personality:Culture(), nil, "cleared")
 	ProfileFrame:Close()
 end)

@@ -156,21 +156,15 @@ T.run("romance R2: a flirt answer in the dialogue window: its kind, the heart, n
 		if b.romance then flirt = b elseif b.choiceIndex then neutral = b end
 	end
 	T.ok(flirt ~= nil, "a flirt button is shown")
-	T.eq(flirt.style, "romance", "of the kind romance")
+	T.eq(flirt.variant, "romance", "of the kind romance")
 	T.ok(flirt.heart:IsShown(), "with the heart")
-	T.ok(not neutral.heart:IsShown() and neutral.style == "secondary", "a neutral answer stays plain")
+	T.ok(not neutral.heart:IsShown() and neutral.variant == "tonal", "a neutral answer stays plain")
 	T.eq(flirt:GetText():sub(1, 3), flirt.choiceIndex .. ". ", "numbered after the neutral answers")
 	T.ok(flirt.choiceIndex > neutral.choiceIndex, "after them")
 	T.ok(flirt.auTip and flirt.auTip():find("Mara", 1, true) and flirt.auTip():find("welcome", 1, true), "the tooltip says what it is")
 	T.eq(neutral.auTip, nil, "a neutral answer has no tooltip of its own")
-	-- #337: a flirt answer cut by the button shows its whole text in the tooltip, then the explanation
-	T.ok(flirt.fullText ~= nil and flirt.fullText ~= "", "the button keeps the whole answer")
-	T.ok(not flirt.auClipped and not flirt.auTip():find(flirt.fullText, 1, true), "not cut: the tooltip is the explanation only")
-	flirt.auClipped = true
-	local tip = flirt.auTip()
-	T.eq(tip:sub(1, #flirt.fullText), flirt.fullText, "cut: the whole answer comes first")
-	T.ok(tip:find("Mara", 1, true) and tip:find("welcome", 1, true), "and the explanation follows")
-	flirt.auClipped = false
+	-- #337, #502: an answer is never cut, so its tooltip is the explanation only
+	T.ok(not flirt.auClipped and not flirt.label:IsTruncated(), "the whole answer is on its button")
 	-- the key of its number answers it
 	Ro.config.affinity.base = 90
 	T.ok(DF:Press(flirt.choiceIndex), "its key presses it")
@@ -216,8 +210,8 @@ T.run("romance R2: the declaration in the popup, from the moment answer to the o
 	T.ok(f.name:GetText():find("Mara", 1, true), "and the NPC's name")
 	T.eq(f.badge:GetText(), NS:L("npc_badge"), "the badge: addon ambient dialogue")
 	T.ok(f.heart:IsShown(), "the heart in the header")
-	T.eq(f.goBtn.style, "primary", "the first choice is primary")
-	T.eq(f.waitBtn.style, "text", "Not yet is a text button")
+	T.eq(f.goBtn.variant, "filled", "the first choice is the filled button")
+	T.eq(f.waitBtn.variant, "text", "Not yet is a text button")
 	T.ok(f.goBtn:GetLeft() > f.waitBtn:GetLeft(), "the choices from the right")
 	-- the choice
 	Ro.config.affinity.base = 90
@@ -281,7 +275,7 @@ T.run("romance R2: a date: the options with their tier chips, the fade to black"
 	local f = RF:GetFrame()
 	local night
 	for _, b in ipairs(f.options) do if b:IsShown() and b.dateId == "night" then night = b end end
-	T.eq(night.style, "romance", "a date option is a romance button")
+	T.eq(night.variant, "romance", "a date option is a romance button")
 	T.eq(night.chip:GetText(), NS:L("rom_tone_intimate"), "with its tier chip")
 	T.eq(night:GetText(), NS:L("rom_date_night"), "and its label")
 	-- welcomed, tier 2: the scene, then it fades to black
@@ -325,7 +319,7 @@ T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent
 	local panel = S.panel
 	T.ok(S:Row("opt_romance_active") and S:Row("opt_romance_active").switch, "the Active romance switch")
 	T.ok(S:Row("opt_romance_tone") and S:Row("opt_romance_tone").seg, "the tone")
-	T.ok(S:Row("opt_romance_adult") and S:Row("opt_romance_adult").button, "the 18+ consent")
+	T.ok(S:Row("opt_romance_adult") and S:Row("opt_romance_adult").switch, "the 18+ consent")
 	T.ok(S:Row("opt_romance_pack") and S:Row("opt_romance_pack").status, "the pack's state")
 	local found
 	for _, h in ipairs(panel.headers) do if h.key == "opt_section_romance" then found = h end end
@@ -351,14 +345,14 @@ T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent
 	T.eq(NS.db.relations.romanceTone, 2, "Intimate chosen")
 	-- the consent: two steps
 	local adult = S:Row("opt_romance_adult")
-	T.eq(adult.button:GetText(), NS:L("off"), "the consent off")
-	adult.button:Click()
+	T.eq(adult.text:GetText(), NS:L("off"), "the consent off")
+	adult.switch:Click()
 	panel:Refresh()
-	T.eq(adult.button:GetText(), NS:L("consent_off_reading"), "the warning is up")
-	adult.button:Click()
+	T.eq(adult.text:GetText(), NS:L("consent_off_reading"), "the warning is up")
+	adult.switch:Click()
 	T.eq(Ro:AdultOn(), false, "a double click does nothing")
 	ADVANCE(NS.Consent.MIN_DELAY + 0.1)
-	adult.button:Click()
+	adult.switch:Click()
 	T.eq(Ro:AdultOn(), true, "the second step turns it on")
 	panel:Refresh()
 	T.eq(tone.seg.buttons[3]:GetAlpha(), 1, "Explicit can be chosen")
@@ -368,7 +362,7 @@ T.run("romance R2: Settings > Romance: Active romance, the tone, the 18+ consent
 	local note = S:Row("opt_romance_pack_note").text:GetText()
 	T.eq(note, NS:L("opt_romance_pack_note"), "the note on where the pack comes from")
 	T.ok(not note:find("http", 1, true) and not note:find("www.", 1, true), "the note has no link")
-	adult.button:Click()
+	adult.switch:Click()
 	T.eq(Ro:AdultOn(), false, "off in one click")
 	T.eq(NS.db.relations.romanceTone, 2, "the tone back to Intimate")
 	for _, k in ipairs({ "opt_section_romance", "opt_romance_active", "opt_romance_tone", "opt_romance_adult", "opt_romance_pack", "opt_romance_pack_note" }) do
@@ -394,7 +388,7 @@ T.run("romance R2: the Relationships detail shows the stage, and End the romance
 	RFr:Open({ kind = "npc", key = MARA })
 	T.ok(frame.dSeenFacts:GetText():find(NS:L("rel_rom_beloved"), 1, true), "the beloved is said")
 	T.ok(frame.dEndRomance:IsShown(), "End the romance for the beloved")
-	T.eq(frame.dEndRomance.style, "danger", "a danger button")
+	T.eq(frame.dEndRomance.variant, "danger", "a danger button")
 	frame.dEndRomance:Click()
 	T.ok(frame.dialog:IsShown(), "a Dialog asks first")
 	frame.dialog.cancel:Click()

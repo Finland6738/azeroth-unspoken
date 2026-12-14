@@ -343,21 +343,46 @@ local widgetMeta = { __index = function(t, k)
 	return nil
 end }
 function Widget:Show() self.shown = true; if self.scripts.OnShow then self.scripts.OnShow(self) end end
-function Widget:Hide() self.shown = false; if self.scripts.OnHide then self.scripts.OnHide(self) end end
+-- as in the client, a frame that hides takes with it the ones on it: each one that could be seen hears its OnHide (UI-AC2)
+local function Hidden(w)
+	for _, c in ipairs(w.children) do
+		if c.shown then
+			if c.scripts.OnHide then c.scripts.OnHide(c) end
+			Hidden(c)
+		end
+	end
+end
+function Widget:Hide()
+	local seen = self:IsVisible()
+	self.shown = false
+	if self.scripts.OnHide then self.scripts.OnHide(self) end
+	if seen then Hidden(self) end
+end
 function Widget:IsShown() return self.shown == true end
 -- il mouse è sopra il widget? Lo decide il test con widget._s.mouseOver = true
 function Widget:IsMouseOver() return self._s.mouseOver == true end
-function Widget:IsVisible() return self.shown == true end
+function Widget:IsVisible()
+	local w = self
+	while w do
+		if not w.shown then return false end
+		w = w.parent
+	end
+	return true
+end
 function Widget:SetShown(v) if v then self:Show() else self:Hide() end end
-function Widget:SetText(t) self._s.text = t end
+function Widget:SetText(t)
+	self._s.text = t
+	if self.kind == "EditBox" and self.scripts.OnTextChanged then self.scripts.OnTextChanged(self, false) end
+end
 function Widget:GetText() return self._s.text or "" end
 function Widget:SetAlpha(a) self._s.alpha = a end
 function Widget:GetAlpha() return self._s.alpha or 1 end
 function Widget:SetSize(w, h) self._s.w, self._s.h = w, h end
 function Widget:SetWidth(w) self._s.w = w end
 function Widget:SetHeight(h) self._s.h = h end
-function Widget:GetWidth() return self._s.w or 100 end
-function Widget:GetHeight() return self._s.h or 20 end
+-- UI-AC2: as in the client, two opposite anchors give a region its size; without them the size set, or 100 by 20
+function Widget:GetWidth() return ANCHORED_SIZE(self, "w") or self._s.w or 100 end
+function Widget:GetHeight() return ANCHORED_SIZE(self, "h") or self._s.h or 20 end
 -- 60 bytes a line, and (#117) every line break starts a new line
 function Widget:GetStringHeight()
 	if REALISTIC_TEXT then return self:RealisticHeight() end
@@ -407,7 +432,7 @@ function Widget:SetWordWrap(v) self._s.wrap = v and true or false end
 -- #126: scroll frames and the history's message frame keep what the addon gave them
 function Widget:SetVerticalScroll(v) self._s.scroll = v end
 function Widget:GetVerticalScroll() return self._s.scroll or 0 end
-function Widget:SetScrollChild(c) self._s.scrollChild = c end
+function Widget:SetScrollChild(c) self._s.scrollChild = c; c._s.scrollParent = self end
 function Widget:EnableMouseWheel(v) self._s.wheel = v and true or false end
 function Widget:IsMouseWheelEnabled() return self._s.wheel == true end
 function Widget:EnableMouse(v) self._s.mouse = v and true or false end
@@ -420,6 +445,25 @@ function Widget:GetStringWidth()
 end
 function Widget:SetPoint(...) self._s.points = self._s.points or {}; table.insert(self._s.points, { ... }) end
 function Widget:ClearAllPoints() self._s.points = nil end
+-- the region covers another one (its parent without an argument)
+function Widget:SetAllPoints(rel)
+	self._s.points = nil
+	rel = type(rel) == "table" and rel or nil
+	self:SetPoint("TOPLEFT", rel or self.parent, "TOPLEFT", 0, 0)
+	self:SetPoint("BOTTOMRIGHT", rel or self.parent, "BOTTOMRIGHT", 0, 0)
+end
+function Widget:GetUnboundedStringWidth() return self:GetStringWidth() end
+-- a text of one line that is wider than its region ends with dots
+function Widget:IsTruncated()
+	local room = ANCHORED_SIZE(self, "w") or self._s.w or 0   -- a width of 0 is "as wide as the words"
+	return self._s.wrap == false and room > 0 and room < self:GetStringWidth()
+end
+function Widget:SetJustifyH(v) self._s.justifyH = v end
+function Widget:SetJustifyV(v) self._s.justifyV = v end
+function Widget:SetTextInsets(l, r) self._s.insets = { l, r } end
+function Widget:SetMultiLine(v) self._s.multi = v end
+function Widget:SetTexCoord(...) self._s.texCoord = { ... } end
+function Widget:SetDrawLayer(layer, sub) self._s.layer, self._s.sub = layer, sub end
 -- come il client: sempre (punto, frame relativo, punto relativo, x, y), qualunque forma abbia avuto SetPoint
 function Widget:GetPoint()
 	local p = self._s.points and self._s.points[#self._s.points]
@@ -460,8 +504,20 @@ function Widget:SetChecked(v) self._s.checked = v end
 function Widget:GetChecked() return self._s.checked end
 function Widget:SetValue(v) self._s.value = v end
 function Widget:GetValue() return self._s.value end
-function Widget:SetFocus() self._s.focused = true end
-function Widget:ClearFocus() self._s.focused = false end
+-- one edit box has the keyboard at a time, and each one hears when it takes it and when it loses it
+local focus
+function Widget:SetFocus()
+	if focus == self and self._s.focused then return end
+	if focus and focus ~= self then focus:ClearFocus() end
+	focus, self._s.focused = self, true
+	if self.scripts.OnEditFocusGained then self.scripts.OnEditFocusGained(self) end
+end
+function Widget:ClearFocus()
+	if not self._s.focused then return end
+	self._s.focused = false
+	if focus == self then focus = nil end
+	if self.scripts.OnEditFocusLost then self.scripts.OnEditFocusLost(self) end
+end
 function Widget:HasFocus() return self._s.focused == true end
 function Widget:GetParent() return self.parent end
 function Widget:CreateFontString(_, _, template)
@@ -469,7 +525,11 @@ function Widget:CreateFontString(_, _, template)
 	f._s.fontObject = template
 	return f
 end
-function Widget:CreateTexture() return CreateWidget("Texture", self) end
+function Widget:CreateTexture(_, layer, _, sub)
+	local t = CreateWidget("Texture", self)
+	t._s.layer, t._s.sub = layer, sub
+	return t
+end
 -- UI-ECO UI-2: what the theme sets on a region is kept, so a test can read the colour a theme gave it
 function Widget:SetVertexColor(r, g, b, a) self._s.vertex = { r, g, b, a or 1 } end
 function Widget:GetVertexColor() local c = self._s.vertex or { 1, 1, 1, 1 }; return c[1], c[2], c[3], c[4] end
@@ -560,47 +620,87 @@ function Widget:UnregisterAllEvents() self.events = {} end
 -- simula il clic del giocatore su un pulsante
 function Widget:Click() if self.scripts.OnClick then self.scripts.OnClick(self, "LeftButton") end end
 -- digita e conferma in una casella di testo
-function Widget:TypeEnter(text) self._s.text = text; if self.scripts.OnEnterPressed then self.scripts.OnEnterPressed(self) end end
+-- the player clicks the box, types and presses Enter
+function Widget:TypeEnter(text) if self.kind == "EditBox" then self:SetFocus() end self._s.text = text; if self.scripts.OnEnterPressed then self.scripts.OnEnterPressed(self) end end
 
 -- Livelli e strati (#181): Raise() porta il widget sopra gli altri; RAISES conta i rialzi in ordine
 RAISES = 0
 function Widget:SetFrameStrata(v) self._s.strata = v end
 function Widget:GetFrameStrata() return self._s.strata or "MEDIUM" end
 function Widget:SetFrameLevel(v) self._s.level = v end
-function Widget:GetFrameLevel() return self._s.level or 1 end
+-- as in the client: a level over its parent, unless one was set
+function Widget:GetFrameLevel() return self._s.level or (self.parent and self.parent:GetFrameLevel() + 1 or 0) end
 function Widget:SetToplevel(v) self._s.toplevel = v end
 function Widget:IsToplevel() return self._s.toplevel == true end
 function Widget:Raise() RAISES = RAISES + 1; self._s.raised = RAISES end
-function Widget:GetEffectiveScale() return 1 end
+-- the scale of the widget and of the frames around it, as in the client
+function Widget:GetEffectiveScale()
+	local k, w = 1, self
+	while w do k = k * ((w._s and w._s.scale) or 1); w = w.parent end
+	return k
+end
 -- #182: the window scale is recorded, not applied to the geometry
 function Widget:SetScale(v) self._s.scale = v end
 function Widget:GetScale() return self._s.scale or 1 end
--- Geometria minima: un solo punto di ancoraggio e una dimensione (UIParent 1024x768). Altrimenti nil, come un frame
--- non ancora disposto. Serve a provare che le finestre non coprono il narratore.
+-- The geometry of the client (UI-AC2): every anchor of a region fixes one of its edges or its centre; two opposite ones give
+-- the size, one alone the place, with the size set (a text without one has the size of its words). A region that nothing
+-- places answers nil, like a frame not laid out yet. UIParent is 1024x768.
 SCREEN_W, SCREEN_H = 1024, 768
 local function PointXY(l, b, r, t, point)
 	local x = (point:find("LEFT") and l) or (point:find("RIGHT") and r) or (l + r) / 2
 	local y = (point:find("BOTTOM") and b) or (point:find("TOP") and t) or (b + t) / 2
 	return x, y
 end
-local function RectOf(w)
+RectOf = nil
+-- the edges the anchors of `w` fix: left, right, centre x, bottom, top, centre y (nil: not fixed)
+local function Edges(w, memo)
+	local e = {}
+	for _, p in ipairs(w._s.points or {}) do
+		local point, rel, relPoint, x, y = p[1], nil, nil, 0, 0
+		if type(p[2]) == "table" then rel, relPoint, x, y = p[2], p[3] or point, p[4] or 0, p[5] or 0
+		else x, y = p[2] or 0, p[3] or 0 end
+		local rl, rb, rr, rt = RectOf(rel or w.parent or UIParent, memo)
+		if rl then
+			local ax, ay = PointXY(rl, rb, rr, rt, relPoint or point)
+			ax, ay = ax + x, ay + y
+			if point:find("LEFT") then e.l = ax elseif point:find("RIGHT") then e.r = ax else e.cx = ax end
+			if point:find("BOTTOM") then e.b = ay elseif point:find("TOP") then e.t = ay else e.cy = ay end
+		end
+	end
+	return e
+end
+RectOf = function(w, memo)
 	if w == UIParent then return 0, 0, SCREEN_W, SCREEN_H end
-	local pts = w._s.points
-	if not pts or #pts ~= 1 or not w._s.w or not w._s.h then return nil end
-	local p = pts[1]
-	local point, rel, relPoint, x, y = p[1], nil, nil, 0, 0
-	if type(p[2]) == "table" then rel, relPoint, x, y = p[2], p[3] or point, p[4] or 0, p[5] or 0
-	else x, y = p[2] or 0, p[3] or 0 end
-	rel = rel or w.parent or UIParent
-	relPoint = relPoint or point
-	local rl, rb, rr, rt = RectOf(rel)
-	if not rl then return nil end
-	local ax, ay = PointXY(rl, rb, rr, rt, relPoint)
-	ax, ay = ax + x, ay + y
-	local fw, fh = w._s.w, w._s.h
-	local left = (point:find("LEFT") and ax) or (point:find("RIGHT") and ax - fw) or ax - fw / 2
-	local bottom = (point:find("BOTTOM") and ay) or (point:find("TOP") and ay - fh) or ay - fh / 2
-	return left, bottom, left + fw, bottom + fh
+	memo = memo or {}
+	local known = memo[w]
+	if known then return known[1], known[2], known[3], known[4] end
+	memo[w] = {}   -- a region anchored to itself through others has no place
+	local s = w._s
+	if s.scrollParent then
+		local l, _, _, t = RectOf(s.scrollParent, memo)
+		if not l then return nil end
+		t = t + (s.scrollParent._s.scroll or 0)
+		memo[w] = { l, t - (s.h or 20), l + (s.w or 100), t }
+		return l, t - (s.h or 20), l + (s.w or 100), t
+	end
+	if not s.points then return nil end
+	local e = Edges(w, memo)
+	local text = w.kind == "FontString"
+	local width = (e.l and e.r and e.r - e.l) or (s.w and s.w > 0 and s.w) or (text and w:GetStringWidth())
+	local height = (e.b and e.t and e.t - e.b) or s.h or (text and w:GetStringHeight())
+	if not width or not height then return nil end
+	local l = e.l or (e.r and e.r - width) or (e.cx and e.cx - width / 2)
+	local b = e.b or (e.t and e.t - height) or (e.cy and e.cy - height / 2)
+	if not l or not b then return nil end
+	memo[w] = { l, b, l + width, b + height }
+	return l, b, l + width, b + height
+end
+function ANCHORED_SIZE(w, which)
+	local points = w._s.points
+	if not points or #points < 2 then return nil end
+	local e = Edges(w, { [w] = {} })
+	if which == "w" then return e.l and e.r and e.r - e.l or nil end
+	return e.b and e.t and e.t - e.b or nil
 end
 function Widget:GetRect() local l, b, r, t = RectOf(self); if l then return l, b, r - l, t - b end end
 function Widget:GetLeft() local l = RectOf(self); return l end
@@ -682,6 +782,73 @@ function VISIBLE_TEXTS(root)
 end
 function VISIBLE_BUTTONS(root, label)
 	return VISIBLE(root, function(x) return x.kind == "Button" and (label == nil or x:GetText() == label) end)
+end
+-- UI-AC2: what is wrong with the layout of what is on screen under `root`, as a list of words: a text or a control that goes out of the
+-- root (or of the scroll frame it is in, sideways), two texts or two controls over each other, a text cut with dots that no
+-- tooltip says whole (a button's words are never cut; the row of a table and a menu say theirs). `allow(w)` leaves out one that is so
+-- on purpose. Needs REALISTIC_TEXT for widths that follow the words.
+function LAYOUT(root, allow)
+	if type(root) == "string" then root = _G[root] end
+	local bad, texts, controls = {}, {}, {}
+	local rl, rb, rr, rt = RectOf(root)
+	rt = rt + (root.auTopExtra or 0)
+	local CONTROL = { Button = true, CheckButton = true, EditBox = true }
+	local function Name(w) return ("%s '%s'"):format(w.kind, tostring(w.kind == "FontString" and w:GetText() or (w.label and w.label:GetText()) or ""):sub(1, 40)) end
+	local function walk(w, clip, tipped, control)
+		for _, c in ipairs(w.children) do
+			if c.shown and not (allow and allow(c)) then
+				local inner, says, owner = clip, tipped or c.auTip ~= nil, control
+				if c.kind == "FontString" or CONTROL[c.kind] then
+					local l, b, r, t = RectOf(c)
+					if c.kind == "FontString" and l then
+						-- the words themselves, not the room they were given
+						local wide = math.min(c:GetStringWidth(), r - l)
+						if c._s.justifyH == "RIGHT" then l = r - wide elseif c._s.justifyH == "LEFT" then r = l + wide
+						else local m = (l + r) / 2 l, r = m - wide / 2, m + wide / 2 end
+						local tall = c:GetStringHeight()
+						if not (c._s.points and #c._s.points > 2) and t - b > tall then
+							if c._s.justifyV == "TOP" then b = t - tall end
+						end
+					end
+					if l and (c.kind ~= "FontString" or (c:GetText() ~= "" and (c._s.alpha or 1) > 0)) then
+						local x1, x2 = clip and clip[1] or rl, clip and clip[3] or rr
+						if l < x1 - 0.5 or r > x2 + 0.5 then table.insert(bad, ("out of its side: %s [%d..%d] in [%d..%d]"):format(Name(c), l, r, x1, x2)) end
+						if not clip and (b < rb - 0.5 or t > rt + 0.5) then table.insert(bad, ("out of its window: %s"):format(Name(c))) end
+						if c.kind == "FontString" and c:IsTruncated() and not says then table.insert(bad, ("cut: %s (%d in %d)"):format(Name(c), c:GetStringWidth(), c:GetWidth())) end
+						local e = { l = l, b = b, r = r, t = t, w = c, clip = clip, control = control }
+						if c.kind == "FontString" then table.insert(texts, e)
+						elseif not (control and c.kind == "Button" and control.auNests) then table.insert(controls, e) end
+					end
+					if CONTROL[c.kind] then owner = c end
+				elseif c.kind == "ScrollFrame" then
+					inner = { RectOf(c) }
+				end
+				walk(c, inner, says, owner)
+			end
+		end
+	end
+	walk(root, nil, false, nil)
+	local function Inside(a, b)   -- one is on the other: a cell of a row, a button of a row, the cross of a field
+		local w = a.w
+		while w do
+			if w == b.w then return true end
+			w = w.parent
+		end
+		return false
+	end
+	local function Compare(list)
+		for i, a in ipairs(list) do
+			for j = i + 1, #list do
+				local b = list[j]
+				if a.clip == b.clip and a.l + 0.5 < b.r and b.l + 0.5 < a.r and a.b + 0.5 < b.t and b.b + 0.5 < a.t and not Inside(a, b) and not Inside(b, a) then
+					table.insert(bad, ("%s over %s"):format(Name(a.w), Name(b.w)))
+				end
+			end
+		end
+	end
+	Compare(texts)
+	Compare(controls)
+	return bad
 end
 -- avanza gli OnUpdate dei widget visibili di dt secondi
 function UPDATE(dt)

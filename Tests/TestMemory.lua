@@ -1033,7 +1033,7 @@ T.run("diario: cancellazione e permanenza dai pulsanti", function()
 	del[1]:Click()
 	T.eq(#Data().entries, n0, "il pulsante non cancella: chiede")
 	T.ok(f.dialog:IsShown() and f.dialog.title:GetText() == "Cancellare questo ricordo?", "la domanda è nel dialogo")
-	T.ok(f.dialog.confirm:GetText() == "Elimina" and f.dialog.confirm.style == "danger", "il bottone di conferma ha la parola dell'azione, in stile pericolo")
+	T.ok(f.dialog.confirm:GetText() == "Elimina" and f.dialog.confirm.variant == "danger", "il bottone di conferma ha la parola dell'azione, in stile pericolo")
 	f.dialog.cancel:Click()
 	T.eq(#Data().entries, n0, "Annulla non cancella nulla")
 	T.ok(not f.dialog:IsShown(), "e chiude il dialogo")
@@ -1041,14 +1041,15 @@ T.run("diario: cancellazione e permanenza dai pulsanti", function()
 	DialogConfirm(f)
 	T.eq(#Data().entries, n0 - 1, "il ricordo è cancellato")
 	T.ok(not LM:Find(first.id), "proprio quello")
-	T.ok(f.toast:IsShown() and f.toast:Message() == "Ricordo cancellato.", "il risultato lo dice un Toast")
+	T.ok(f.snackbar:IsShown() and f.snackbar:Message() == "Ricordo cancellato.", "il risultato lo dice un Toast")
 	T.ok(not f.dialog:IsShown(), "il dialogo si è chiuso")
 	local pin = Buttons(f, "Tieni")
 	local second = LM:List()[1]
 	pin[1]:Click()
 	T.ok(LM:Find(second.id).perm, "il ricordo è permanente (senza domanda: si può annullare)")
 	T.ok(not f.dialog:IsShown(), "nessun dialogo")
-	T.ok(AllText(f):find("[P]", 1, true), "segnato con [P]")
+	local r, g, b = NS.Theme.Color("accent-text")
+	T.ok(AllText(f):find(NS.Assets.IconText("push_pin", 14, r, g, b), 1, true), "segnato con la puntina")
 	Buttons(f, "Lascia")[1]:Click()
 	T.ok(not LM:Find(second.id).perm, "si toglie dallo stesso pulsante, che ora dice Lascia (#361)")
 	-- luoghi: dimenticare
@@ -1058,7 +1059,7 @@ T.run("diario: cancellazione e permanenza dai pulsanti", function()
 	T.ok(Count(Data().places) == places and f.dialog.title:GetText() == "Dimenticare questo luogo?", "luogo: chiede conferma")
 	DialogConfirm(f)
 	T.eq(Count(Data().places), places - 1, "il luogo è dimenticato")
-	T.eq(f.toast:Message(), "Luogo dimenticato.", "e un Toast lo dice")
+	T.eq(f.snackbar:Message(), "Luogo dimenticato.", "e un Toast lo dice")
 	-- flag: toglierlo
 	NS.JournalFrame:Open("flags")
 	local flags = Count(Data().flags)
@@ -1099,13 +1100,17 @@ T.run("diario: molte righe, scorrimento e ordine (UI-5)", function()
 	-- ordinare per voce: alfabetico senza i codici del colore
 	tbl.heads[1]:Click()
 	T.eq(tbl:GetSort(), "text", "ordinata per voce")
+	-- #371: the order is remembered for this character, section by section
+	T.eq(NS.cdb.ui.tableSort["journal.memories"].id, "text", "salvata per il personaggio")
+	tbl.heads[2]:Click(); tbl.heads[2]:Click()
+	T.ok(tbl:GetSort() == "when" and select(2, tbl:GetSort()) == true, "di nuovo dal più recente")
 	-- cancellando fino a poche righe, la tabella le mostra tutte
 	for _, e in ipairs(LM:List()) do if e.level <= 20 then LM:Delete(e.id) end end
 	NS.JournalFrame:Refresh()
 	T.eq(#tbl:GetData(), 10, "dieci righe rimaste")
 	LM:Reset("all")
 	NS.JournalFrame:Refresh()
-	T.ok(tbl.empty:IsShown() and tbl.empty:GetText() == "Niente da mostrare.", "elenco vuoto: lo dice la tabella")
+	T.ok(tbl.empty:IsShown() and tbl.empty:GetText() == NS:L("mem_empty_memories") and tbl.emptyIcon:IsShown(), "elenco vuoto: lo dice la tabella, con che cosa ci sarà e come ci arriva")
 	NS.JournalFrame:Close()
 end)
 
@@ -1141,7 +1146,8 @@ T.run("diario: esportazione testuale manuale", function()
 	T.ok(text:find("first_death", 1, true), "i flag")
 	T.ok(text:find("2 visite", 1, true), "i luoghi")
 	T.ok(not text:find("\r", 1, true), "fine riga LF")
-	T.ok(ex.box._s.focused and ex.text == text, "il testo è pronto da copiare")
+	T.ok(ex.box:HasFocus() and ex.area:GetText() == text, "il testo è pronto da copiare")
+	T.ok(ex.snackbar:IsShown() and ex.snackbar:GetFrameStrata() == ex:GetFrameStrata(), "l'avviso sta sopra la finestra, non dietro")
 	-- sola lettura: ciò che si scrive viene rimesso com'era
 	ex.box._s.text = "cancellato"
 	ex.box.scripts.OnTextChanged(ex.box, true)
@@ -1256,7 +1262,7 @@ T.run("diario: pulsante Dimentica tutto con conferma (Dialog)", function()
 	local f = JFrame()
 	local n = #Data().entries
 	local reset = Buttons(f, "Dimentica tutto")[1]
-	T.ok(reset ~= nil and reset.style == "danger", "il pulsante c'è, in stile pericolo")
+	T.ok(reset ~= nil and reset.variant == "danger", "il pulsante c'è, in stile pericolo")
 	reset:Click()
 	T.eq(#Data().entries, n, "il clic non cancella: chiede")
 	T.ok(f.dialog:IsShown() and f.dialog.title:GetText() == "Dimenticare tutto?", "il dialogo")
@@ -1269,7 +1275,7 @@ T.run("diario: pulsante Dimentica tutto con conferma (Dialog)", function()
 	reset:Click()
 	f.dialog.confirm:Click()
 	T.eq(#Data().entries, 0, "Conferma azzera")
-	T.eq(f.toast:Message(), "Memoria azzerata.", "e un Toast lo dice")
+	T.eq(f.snackbar:Message(), "Memoria azzerata.", "e un Toast lo dice")
 	NS.JournalFrame:Close()
 end)
 
@@ -1294,10 +1300,10 @@ T.run("diario: il dialogo non resta aperto se la finestra si chiude, e le domand
 	-- un toast non resta oltre il suo tempo
 	Buttons(f, "Elimina")[1]:Click()
 	DialogConfirm(f)
-	T.ok(f.toast:IsShown(), "il toast")
+	T.ok(f.snackbar:IsShown(), "il toast")
 	ADVANCE(5)
 	FINISH_ANIMATIONS()
-	T.ok(not f.toast:IsShown(), "sparisce da solo")
+	T.ok(not f.snackbar:IsShown(), "sparisce da solo")
 	NS.JournalFrame:Close()
 end)
 
@@ -1313,7 +1319,7 @@ T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerime
 			local f = JFrame()
 			local bar = f.tabBar
 			-- ogni scheda è larga quanto il suo testo e sta nella finestra; la scelta non è solo un colore: la barra
-			-- di 2 unità sta sotto la scheda scelta, e solo lì
+			-- di 3 unità sta sotto la scheda scelta, e solo lì
 			T.eq(bar:Active(), t.id, lang .. ": la scheda scelta è " .. t.id)
 			for _, u in ipairs(JournalFrame.tabs) do
 				local b = bar.buttons[u.id]
@@ -1324,11 +1330,13 @@ T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerime
 					T.ok(X(b) + b:GetWidth() <= f:GetWidth() - 32, lang .. ": " .. u.id .. " dentro la finestra")
 				end
 			end
-			T.ok(bar.indicator:IsShown() and bar.indicator._s.points[1][2] == bar.buttons[t.id], lang .. ": " .. t.id .. ": la barra sta sotto la scheda scelta")
+			T.ok(bar.indicator:IsShown() and bar.indicator:GetLeft() >= bar.buttons[t.id]:GetLeft() and bar.indicator:GetRight() <= bar.buttons[t.id]:GetRight(), lang .. ": " .. t.id .. ": la barra sta sotto la scheda scelta")
 			T.ok(bar:Width() <= f:GetWidth() - 32, lang .. ": le schede stanno in una riga (" .. bar:Width() .. ")")
 			local tabsBottom = Y(bar) + bar:GetHeight()
 			-- la nota sta su una riga propria, tra le schede e la tabella
-			local tblTop = -(f.table._s.points[1][5])   -- its first anchor is the top left corner
+			local list = f.table:IsShown() and f.table or f.sheet   -- a page read in order is a Sheet
+			T.ok(f.table:IsShown() ~= f.sheet:IsShown(), lang .. ": " .. t.id .. ": una tabella o una pagina, mai tutte e due")
+			local tblTop = -(list._s.points[1][5])   -- its first anchor is the top left corner
 			if t.note then
 				T.ok(f.note:IsShown() and Y(f.note) >= tabsBottom, lang .. ": " .. t.id .. ": la nota sotto le schede (" .. Y(f.note) .. ", " .. tabsBottom .. ")")
 				T.ok(tblTop >= Y(f.note) + f.note:GetStringHeight(), lang .. ": " .. t.id .. ": la tabella sotto la nota")
@@ -1345,11 +1353,10 @@ T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerime
 	JournalFrame:RegisterTab("lunga", { label = "mem_tab_flags", rows = function() return { { text = long }, { text = "corta" } } end })
 	NS.JournalFrame:Open("lunga")
 	local f = JFrame()
-	-- il finto client limita GetStringWidth a 400: qui serve la misura vera di una riga lunga
-	f.measure.GetStringWidth = function(self) return #self:GetText() * 6 end
-	NS.JournalFrame:Refresh()
 	local rows = f.table:VisibleRows()
 	T.ok(#rows >= 2, "una riga per voce")
+	-- il finto client limita GetStringWidth a 400: qui serve la misura vera di una riga lunga
+	rows[1].cells[1].GetStringWidth = function(self) return #self:GetText() * 6 end
 	-- UI-3: the addon's own tooltip (W.TipText: what it shows, "" when hidden)
 	local W_ = NS.Widgets
 	rows[1].scripts.OnEnter(rows[1])
@@ -1358,7 +1365,7 @@ T.run("diario: schede misurate, nota sotto le schede, righe intere nel suggerime
 	rows[2].scripts.OnEnter(rows[2])
 	T.eq(W_.TipText(), "", "la riga corta no")
 	rows[2].scripts.OnLeave(rows[2])
-	f.measure.GetStringWidth = nil
+	rows[1].cells[1].GetStringWidth = nil
 	JournalFrame.tabs[#JournalFrame.tabs] = nil
 	NS.JournalFrame:Open("memories")
 	T.ok(f.tabBar.hidden.lunga, "una scheda tolta sparisce dalla barra")
@@ -1388,7 +1395,8 @@ T.run("diario con la memoria spenta o in sola lettura: lo dice e le azioni si fe
 		T.ok(not Buttons(f, "Dimentica tutto")[1]:IsEnabled(), case[1] .. ": Dimentica tutto è disattivato")
 		-- le schede che non sono della memoria restano come sono
 		NS.JournalFrame:Open("stories")
-		T.ok(not AllText(f):find(case[2], 1, true), case[1] .. ": le storie non mostrano lo stato della memoria")
+		T.ok(not (f.note:GetText() or ""):find(case[2], 1, true), case[1] .. ": le storie non mostrano lo stato della memoria")
+		T.ok(f.stats:GetText():find(case[2], 1, true) and not f.reset:IsEnabled(), case[1] .. ": in fondo resta il motivo per cui Dimentica tutto non si può premere (#458)")
 		NS.JournalFrame:Close()
 		NS.db.modules.memory, LM.readOnly = true, false
 	end
@@ -1749,7 +1757,7 @@ T.run("FX-4 #361: Keep and Release follow the state, and a release that compacts
 	-- now the same row says Release, in the danger style, and asks first
 	local release = Buttons(f, "Lascia")
 	T.eq(#release, 1, "the kept memory says Release")
-	T.eq(release[1].style, "danger", "it loses data here")
+	T.eq(release[1].variant, "danger", "it loses data here")
 	release[1]:Click()
 	T.ok(f.dialog:IsShown() and f.dialog.title:GetText() == "Lasciare questo ricordo?", "it asks")
 	T.ok(AllText(f.dialog):find("3", 1, true), "and says how many memories go")

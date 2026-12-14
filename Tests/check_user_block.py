@@ -23,12 +23,10 @@ ROOT = os.path.dirname(HERE)
 ALLOWED = {
     ("Systems/Relationships.lua", "Edit"): "the way to a record the user is changing (every user setter goes through it)",
     ("Systems/Relationships.lua", "R:SetAxis"): "user action: slider, buttons, /au relationships set",
-    ("Systems/Relationships.lua", "R:SetLabel"): "user action: label box, /au relationships label",
-    ("Systems/Relationships.lua", "R:CycleLabel"): "user action: the label button",
+    ("Systems/Relationships.lua", "R:SetLabel"): "user action: label menu and box, /au relationships label",
     ("Systems/Relationships.lua", "R:SetNote"): "user action: note box, /au relationships note",
     ("Systems/Relationships.lua", "R:SetTags"): "user action: tags box, /au relationships tags",
-    ("Systems/Relationships.lua", "R:SetFeelings"): "user action: /au relationships feeling",
-    ("Systems/Relationships.lua", "R:CycleFeeling"): "user action: the feeling buttons",
+    ("Systems/Relationships.lua", "R:SetFeelings"): "user action: feeling menus, /au relationships feeling",
     ("Systems/Relationships.lua", "R:ApplyFeelingPreset"): "user action: the typical-axes button, feeling ... preset",
     ("Systems/Relationships.lua", "R:AddPlayer"): "user action (or the explicit auto option): creates the empty block",
     ("Systems/Relationships.lua", "R:SetScope"): "user action: the scope button of the detail, /au relationships scope (moves or copies the user block between the character and the shared list)",
@@ -36,7 +34,7 @@ ALLOWED = {
     ("Systems/Relationships.lua", "R.MigrateV1"): "one-time move of version 1 data into the new shape",
     ("Systems/Relationships.lua", "CleanRecord"): "shapes loaded data: copies what the user chose, adds nothing",
     ("Systems/Relationships.lua", "CleanChoicesInto"): "shapes loaded data: copies what the user chose, adds nothing",
-    ("Systems/Interlocutor.lua", "I:SetTrait"): "user action: the trait buttons, /au who trait",
+    ("Systems/Interlocutor.lua", "I:SetTrait"): "user action: the trait menus, /au who trait",
 }
 
 # a write through `.user`: `x.user.field = v`, `x.user[...] = v`, `x.user = v`

@@ -585,10 +585,10 @@ T.run("identity: the People tab and the commands answer the questions", function
 	JoinGroup({ name = "Aldric", realm = "Stormrage", player = true, guid = A2 })
 	RelationsFrame:Open("people")
 	T.ok(Texts():find("Aldric-Stormrage", 1, true), "the question names the person")
-	local plus
-	for _, b in ipairs(Buttons()) do if b:GetText() == "+" then plus = plus or b end end
-	T.ok(plus ~= nil, "a + to say yes")
-	plus:Click()
+	local people = _G.AzerothUnspokenRelations.peopleTable
+	local row = people:VisibleRows()[1]
+	T.ok(row ~= nil and row.add:IsShown() and row.add.icon.iconName == "check", "a check to say yes")
+	row.add:Click()
 	T.eq(Guid(key), A2, "the click accepts: the new GUID is kept")
 	T.eq(#R:IdentityList(), 0, "the question is closed")
 	-- a rename through the window
@@ -598,10 +598,9 @@ T.run("identity: the People tab and the commands answer the questions", function
 	JoinGroup({ name = "Aldrik", realm = "Stormrage", player = true, guid = A1 })
 	RelationsFrame:Open("people")
 	T.ok(Texts():find("Aldrik-Stormrage", 1, true), "the proposal names both")
-	local xs = {}
-	for _, b in ipairs(Buttons()) do if b:GetText() == "x" then table.insert(xs, b) end end
-	T.ok(#xs >= 1, "an x to say no")
-	xs[1]:Click()
+	row = people:VisibleRows()[1]
+	T.ok(row ~= nil and row.dismiss:IsShown() and row.dismiss.icon.iconName == "close", "an x to say no")
+	row.dismiss:Click()
 	T.ok(R:IsListed(key) and #R:IdentityList() == 0, "the x keeps things as they are")
 	-- commands
 	Fresh()

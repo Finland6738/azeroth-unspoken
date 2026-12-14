@@ -1151,8 +1151,8 @@ T.run("LANG-3: choosing Italiano in the wizard loads its folder at once, and the
 	local w = NS.Wizard:GetFrame()
 	local list = w.content.children[1].languages
 	local row
-	for _, r in ipairs(list.rows) do if r.choice and r.choice.id == "it" then row = r end end
-	T.ok(row ~= nil and row:GetText() == "Italiano", "a row for Italiano, named from the .toc")
+	for _, r in ipairs(list.rows) do if r:IsShown() and r:GetText() == "Italiano" then row = r end end
+	T.ok(row ~= nil, "a row for Italiano, named from the .toc")
 	local before = Calls("AzerothUnspoken_itIT")
 	row:Click()
 	T.ok(Loaded("AzerothUnspoken_itIT"), "its folder is loaded at once")

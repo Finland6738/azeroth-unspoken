@@ -162,7 +162,8 @@ T.run("#379: outside combat Esc cancels the dialog only, and other keys make no 
 	local win, d = Window()
 	local said = Ask(d)
 	local calls = PROPAGATE_CALLS
-	KeysReachTheGame(d, "dialog")
+	-- UI-AC2: Tab and Enter are the dialog's, as Esc is; every other key goes on
+	for _, key in ipairs({ "W", "SPACE", "1" }) do T.ok(PRESS_KEY(d, key), "dialog: " .. key .. " reaches the game") end
 	T.eq(PROPAGATE_CALLS, calls, "the value is already right")
 	T.ok(not PRESS_KEY(d, "ESCAPE"), "Esc stays with the dialog")
 	T.ok(not d:IsShown() and win:IsShown(), "the dialog closes, the window stays")
