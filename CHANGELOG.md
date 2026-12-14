@@ -4255,7 +4255,7 @@ every window, made from the code only: nothing has been tested in the real clien
 - **Added: [`docs/design/UI_REVIEW.md`](docs/design/UI_REVIEW.md).** 23 findings merged from 94 (1 Critical, 9 High,
   11 Medium, 2 Low), each with file and line and a recommendation, a contrast table computed from the code's colours
   and an English/Italian string-length table. Each finding is a GitHub issue (#171-#193); the outcome is #194.
-- **Added: [`docs/design/mockups/`](docs/design/mockups/index.html).** 64 HTML mockups on one shared stylesheet (the
+- **Added: `docs/design/mockups/`.** 64 HTML mockups on one shared stylesheet (the
   narrator in each voice, history and pause, the chat proposal and its editor, the speak button, each wizard step in
   English and two in Italian, the settings panel, every journal tab, the relationships window and its details, the
   character soul, the NPC dialogue, the consent screens, `/au help` and `/au debug`), their PNG renders, 6 PROPOSED

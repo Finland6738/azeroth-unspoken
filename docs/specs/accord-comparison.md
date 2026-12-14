@@ -1,6 +1,6 @@
 # Azeroth Unspoken beside Azeroth Accord
 
-> The two addons are meant to look like one family ([ADR 0064](../adr/0064-the-same-interface-as-azeroth-accord.md),
+> The two addons are meant to look like one family ([ADR 0064](../adr/0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md),
 > [ui-style.md](ui-style.md)). This page puts the matching elements side by side, so that a difference can be seen.
 
 **Every picture is an illustrative mockup, not an in-game screenshot**, on both sides: neither addon's interface has been
