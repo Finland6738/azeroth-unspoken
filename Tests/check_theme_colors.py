@@ -8,7 +8,8 @@ Gradient, W.Hex(token), Theme.Color(token). This check fails on a colour written
     CreateColor called with a number;
   - a table of three or more numbers between 0 and 1 ({ 0.1, 0.2, 0.3 }).
 A justified exception carries the reason on its line: `-- colour-ok: <reason>` (no reason = fail). Comments are not
-scanned. Usage: python -I -X utf8 Tests/check_theme_colors.py
+scanned. It also runs tools/check_colour_vision.py: the three states of every colour-vision palette stay apart for the
+deficiency they are made for (spec section 8). Usage: python -I -X utf8 Tests/check_theme_colors.py
 """
 import os
 import re
@@ -100,6 +101,15 @@ def main():
             found += problems_of(open(path, encoding="utf-8").read(), label)
     check(files > 10, f"{files} files of UI/ read (Theme.lua excluded)")
     check(not found, "no colour written outside Theme.lua" + ("" if not found else ":\n    " + "\n    ".join(found)))
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), "tools"))
+    import check_colour_vision as vision
+    text = open(os.path.join(UI, THEME), encoding="utf-8").read()
+    problems, bad = [], []
+    vision.check(problems, text)
+    check(not problems, "the colour-vision palettes keep ok, warning and error apart (tools/check_colour_vision.py)"
+          + ("" if not problems else ":\n    " + "\n    ".join(problems)))
+    vision.check(bad, text.replace('rg = visionSet("#268AF5"', 'rg = visionSet("#FBC837"'))
+    check(len(bad) == 1, "self-test: a palette with two states of one colour is reported")
     print("\n" + ("TUTTI I CONTROLLI SUPERATI" if not FAILURES else f"{len(FAILURES)} CONTROLLI FALLITI"))
     return 1 if FAILURES else 0
 

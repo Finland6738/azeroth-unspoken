@@ -36,10 +36,15 @@ Config.BARD_CHANNELS = { "SAY", "EMOTE" }
 -- default). The name comes from Total RP 3 (first and last name) or from the WoW name, whose first word is the first name
 -- and the rest the surname (Core/ContextResolver.lua, NS:PlayerName)
 Config.NAME_STYLES = { "first", "last", "both" }
--- UI-ECO UI-2 (ADR 0058): the look. Two themes with the token names of the sister addon (UI/Theme.lua checks that its table
--- has the same ids), and the font the windows use: the addon's own files (Media/Fonts) or the game's
-Config.THEMES = { "nebula", "aurora" }
+-- UI-ECO UI-2 (ADR 0058), UI-AC1 (ADR 0064): the look. Azeroth Accord's three themes and its three colour-vision modes
+-- (Tests/TestTheme.lua checks that UI/Theme.lua has the same ids), and the font the windows use: the addon's own files
+-- (Media/Fonts) or the game's
+Config.THEMES = { "nebula", "aurora", "accord" }
+Config.VISIONS = { "normal", "rg", "by" }
 Config.FONT_SOURCES = { "addon", "game" }
+-- UI-AC1 (owner, 2026-12-14): how the narrator box marks the voice (ui.narrator.voiceMark): the bar along the left edge, a
+-- small square beside the name, a large square beside the text, or a band as tall as the box
+Config.VOICE_MARKS = { "bar", "small", "large", "band" }
 
 -- Byte massimi di un messaggio, per canale: la fonte unica del Chat Gateway (che taglia) e del validatore
 -- (che segnala le frasi troppo lunghe). SendChatMessage accetta 255 byte. PRIVATE non è un canale: è il
@@ -71,6 +76,7 @@ Config.CHAT_LIMITS = {
 ---@field fontSize integer
 ---@field historySize integer
 ---@field locked boolean il riquadro non si sposta
+---@field voiceMark string how the box marks the voice: bar | small | large | band, Config.VOICE_MARKS (UI-AC1)
 ---@field pos? table posizione salvata { punto, punto relativo, x, y }
 ---@field historyPos? table the history's own saved place once dragged (#174); nil: above the box, hiding with it
 
@@ -94,7 +100,8 @@ Config.CHAT_LIMITS = {
 ---@field buttonPos? table
 ---@field buttonOpensEditor boolean il clic sul pulsante "pronuncia" apre l'editor invece di inviare (#189)
 ---@field windowScale number scale of the addon's windows and of the NPC dialogue window, 0.8-1.5 (#182)
----@field theme string nebula (dark, the default) | aurora (light), Config.THEMES (UI-ECO UI-2)
+---@field theme string nebula (dark, the default) | aurora (light) | accord (dark teal and gold), Config.THEMES
+---@field vision string colour vision: normal (the default) | rg (red-green) | by (blue-yellow), Config.VISIONS (UI-AC1)
 ---@field neon boolean glows and shadows; off is flat (UI-ECO UI-2)
 ---@field animations boolean transitions of 120-320 ms; off: every change is immediate (UI-ECO UI-2)
 ---@field fontSource string addon (the files of Media/Fonts) | game (the game's fonts), Config.FONT_SOURCES (UI-ECO UI-2)
@@ -266,6 +273,7 @@ Config.defaults = {
 			fontSize = 14,
 			historySize = 30,
 			locked = false,      -- true: il riquadro non si sposta
+			voiceMark = "bar",   -- UI-AC1: a bar, a small square, a large square or a band in the voice's colour
 		},
 		dialogue = {
 			fontSize = 13,
@@ -278,6 +286,7 @@ Config.defaults = {
 		-- UI-ECO UI-2 (ADR 0058): the personal look, kept in the account like windowScale. A first run starts in the
 		-- dark theme Nebula with the effects on. `animations` is filled from the old narrator.reduceMotion in Config:Load.
 		theme = "nebula",
+		vision = "normal",   -- UI-AC1 (ADR 0064): the colours of ok, warning and error for a colour-vision deficiency
 		neon = true,
 		animations = true,
 		fontSource = "addon",
@@ -340,11 +349,13 @@ Config.rules = {
 	["ui.narrator.readingSpeed"] = { min = 5, max = 40 },
 	["ui.narrator.alpha"] = { min = 0.55, max = 1 },
 	["ui.narrator.fontSize"] = { min = 10, max = 28, integer = true },
+	["ui.narrator.voiceMark"] = { enum = Config.VOICE_MARKS },
 	["ui.narrator.historySize"] = { min = 5, max = 100, integer = true },
 	["ui.dialogue.fontSize"] = { min = 10, max = 24, integer = true },
 	["ui.dialogue.alpha"] = { min = 0.3, max = 1 },
 	["ui.windowScale"] = { min = 0.8, max = 1.5 },
 	["ui.theme"] = { enum = Config.THEMES },
+	["ui.vision"] = { enum = Config.VISIONS },
 	["ui.fontSource"] = { enum = Config.FONT_SOURCES },
 	["ui.wheel.slices"] = { min = 4, max = 12, integer = true },
 	["ui.wheel.deadZone"] = { min = 16, max = 80, integer = true },

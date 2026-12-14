@@ -166,7 +166,8 @@ The panel opens with `/au options` (it is also registered among the game's addon
 - **Intensity** (0–100) and **style depth** (Natural, Literary, Elevated).
 - **Pause between lines** for automatic lines (45 seconds by default).
 - **Chat**: the mode and the default channel.
-- **Narrator box**: text duration, opacity, size, locked position, history, test.
+- **Appearance**: the theme (Nebula, Aurora or Accord), colour vision (normal, red-green, blue-yellow), neon effects, animations, fonts, window positions.
+- **Narrator box**: text duration, opacity, size, the mark of the voice (a bar, a small or a large square, a band), locked position, history, test.
 - **Modules**: Personal, World, NPC dialogues, Memory, Emotions, Relationships, Stories, Chat proposals (plus the presets *Complete*, *Personal RPG* and *Narrative world*).
 - **Emote wheel**: its key (the middle mouse button after a second click), the number of slices (4-12), the emote names, the cancel zone, the hold delay, the sounds, the presets (shown, new, deleted) and the emote of each slice, stepped through the game's list or typed.
 - **Info**: who made the addon, the NEBULA community with its logo, the licence, the fan-made notice and one read-only box with the only link the addon carries, Ko-fi: click it and press Ctrl+C. Also `/au about`.

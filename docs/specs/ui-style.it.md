@@ -13,8 +13,8 @@
 > issue di tracciamento [#532](https://github.com/Finland6738/azeroth-unspoken/issues/532), sezione "UI-AC" della ROADMAP). Le sezioni da 4 a 11 sono la
 > specifica del passo **UI-AC0**: le regole di Material 3, i tre temi, la visione dei colori, la mappa delle destinazioni, i widget e i media da aggiungere.
 > Dove le sezioni da 4 a 11 e le sezioni da 1 a 3 dicono cose diverse, **valgono le sezioni da 4 a 11**; le sezioni da 1 a 3 descrivono il codice come
-> l'ha lasciato UI-ECO, finché i passi da UI-AC1 a UI-AC5 non lo cambiano. **Stato delle sezioni da 4 a 11: un piano** (solo documenti, nulla di
-> costruito, nulla visto nel client).
+> l'ha lasciato UI-ECO, finché i passi da UI-AC1 a UI-AC5 non lo cambiano. **Stato delle sezioni da 4 a 11: UI-AC1 (il tema) è costruito, il resto è un piano**; nulla è stato
+> visto nel client (i passi sono nella sezione 10).
 
 ## 1. La fonte, e cos'è questo file
 
@@ -298,12 +298,17 @@ logo di AU è una pergamena con un filo verde su un fondo verde-petrolio scuro. 
 
 ### 5.1 I token
 
-Dopo UI-AC1 l'elenco dei token ha **39 nomi**: i 27 di FDCP, `outline` di Accord, i cinque ruoli M3 di Accord e le sei voci di AU. I token di Accord
-per missioni, ricette, avvisi e grafo non si prendono (AU non ha quelle viste).
+L'elenco dei token ha **40 nomi**: i 27 di FDCP, `outline` e `control-active` di Accord, i cinque ruoli M3 di Accord e le sei voci di AU. I token di
+Accord per missioni, ricette, avvisi e grafo non si prendono (AU non ha quelle viste).
+
+I valori sono quelli del `main` di Accord al commit `be42a07a` (2026-12-13), letti in UI-AC1. **Che cosa era cambiato in Accord dalla prima stesura di
+questa specifica**, e qui si segue: il token nuovo `control-active` (issue #437 di Accord, 2026-12-02); `err` in Aurora (`#C0262D` → `#B02329`) e in
+Accord (`#FF6B5E` → `#FF877C`), perché i tre stati tengano 4,5:1 su ogni superficie; nove colori delle palette della visione dei colori (sezione 8); e i
+contorni piatti dei controlli (sezione 6.3), che sono di UI-AC2.
 
 - **Nebula**: i valori di FDCP, invariati (come oggi), più `outline` e i ruoli M3 qui sotto.
-- **Aurora**: i valori di FDCP con **le due correzioni di Accord**: `ok` `#176A46` (oggi `#1B7A50`) e `warn` `#835300` (oggi `#8F5B00`), perché un
-  badge di stato tenga 4,5:1 sulla sua tinta al 16 %; più `outline` e i ruoli M3.
+- **Aurora**: i valori di FDCP con **le tre correzioni di Accord**: `ok` `#176A46` (era `#1B7A50`), `warn` `#835300` (era `#8F5B00`) ed `err`
+  `#B02329` (era `#C0262D`), perché un badge di stato tenga 4,5:1 sulla sua tinta al 16 %; più `outline` e i ruoli M3.
 - **Accord**: tutto Accord §4.1:
 
 | Token | Accord | Uso (come in FDCP) |
@@ -317,7 +322,7 @@ per missioni, ricette, avvisi e grafo non si prendono (AU non ha quelle viste).
 | `accent` / `accent-hover` / `accent-text` | `#D9B54E` / `#E8CB72` / `#D9B54E` | l'oro dello stendardo: selezione, indicatore della scheda, pulsante pieno / il suo passaggio del mouse / numeri, colonna ordinata, scheda attiva |
 | `accent-2` | `#4FBF8E` | menta, il secondo colore di un gradiente |
 | `neon` / `neon-core` | `#7DE8B5` / `#3FB07F` | l'unico elemento neon di una vista |
-| `ok` / `warn` / `err` | `#5CCB8D` / `#F2B33D` / `#FF6B5E` | stati |
+| `ok` / `warn` / `err` | `#5CCB8D` / `#F2B33D` / `#FF877C` | stati |
 | `highlight` | `rgba(255,255,255,.06)` | la riga di luce di 1 pixel in cima a una card |
 | `scrim` | `rgba(1,10,12,.72)` | dietro un dialog |
 | `grad-1` ... `grad-4` | `#D9B54E` → `#9FE3A8` → `#4FBF8E` → `#1F7A64` | barre sottili (oro → menta → verde) |
@@ -327,13 +332,14 @@ per missioni, ricette, avvisi e grafo non si prendono (AU non ha quelle viste).
 | Token | Nebula | Aurora | Accord | Ruolo M3 e uso |
 |---|---|---|---|---|
 | `outline` | `#6D637D` | `#748493` | `#65867F` | outline: il bordo di un campo, di un chip, di un pulsante contornato o segmentato, di un interruttore spento; 3:1 su `bg` e `surface-1..3` (WCAG 1.4.11) |
-| `secondary-container` | `#3B2A52` | `#C8DAF0` | `#3D4426` | il riempimento tonale: chip filtro scelto, segmento scelto, pulsante tonale, riga scelta |
+| `control-active` | `#2EC4A6` | `#00695F` | `#3DD9BA` | *(Accord)* un controllo in uso: un interruttore acceso, un chip, un segmento o una card scelti, la parte piena di un cursore, il campo con il focus, un Select aperto; un verde acqua che non è il colore di nessuna classe, 4,5:1 su ogni superficie. Ciò che sta sopra è `surface-1`. `accent` resta alle schede e al pulsante pieno |
+| `secondary-container` | `#3B2A52` | `#C8DAF0` | `#3D4426` | il riempimento tonale: pulsante tonale, riga scelta |
 | `on-secondary-container` | `#EBDDF8` | `#0A2A4F` | `#F1E7BE` | testo e icone sopra |
 | `inverse-surface` | `#E9E2F0` | `#24303D` | `#DDEBE3` | il tooltip semplice, la snackbar |
 | `inverse-on-surface` | `#251B30` | `#EEF3F7` | `#10292A` | il testo sopra |
 | `on-error` | `#3D0509` | `#FFFFFF` | `#3D0702` | il testo su `err` (il badge delle cose da fare) |
 
-**Le voci di AU nel tema Accord.** I sei token delle voci (sezione 2.3) vogliono un valore nel tema nuovo. Proposta per UI-AC1: il tema Accord
+**Le voci di AU nel tema Accord.** I sei token delle voci (sezione 2.3) vogliono un valore nel tema nuovo. In UI-AC1 il tema Accord
 prende **i valori delle voci di Nebula**, perché sono due temi scuri. Calcolati per questa specifica con la formula WCAG:
 
 | Voce | Valore | Su `bg` | Peggiore su `bg`, `surface-1..3`, `raised` | Nel suo colore sul riquadro da |
@@ -347,33 +353,45 @@ prende **i valori delle voci di Nebula**, perché sono due temi scuri. Calcolati
 
 Ogni voce rispetta la regola della sezione 2.3 (4,5:1 sul `bg` opaco); `voice-romance` scende sotto 4,5:1 solo su `raised` e su
 `secondary-container`, dove AU non scrive testo di una voce (un test di UI-AC1 lo dice). Personaggio e NPC tengono il loro rapporto di luminosità
-(1,79, lo stesso di Nebula). Il pavimento del narratore (`Narrator:Floor()`) nel tema Accord è **0,62** (Nebula 0,6, Aurora 0,55): `text-1` tiene
+(1,79, lo stesso di Nebula). Il pavimento del narratore (`Narrator:Floor()`) nel tema Accord è **0,62** (Nebula 0,59, Aurora 0,55): `text-1` tiene
 4,5:1 su un mondo bianco e su uno nero. L'ultima colonna è l'opacità da cui `Narrator:Ink` scrive la voce nel suo colore; sotto, il testo è
-`text-1`. UI-AC1 ricalcola tutti questi numeri in `Tests/TestLayout.lua` e `Tests/TestNarrator.lua`; se il proprietario vuole voci proprie per il
+`text-1`. I test ricalcolano tutti questi numeri in `Tests/TestLayout.lua` e `Tests/TestNarrator.lua`; se il proprietario vuole voci proprie per il
 tema Accord, sono una colonna di `Theme.lua`.
 
 ### 5.2 Contrasto
 
-Le regole di Accord §4.2 e §9.1, controllate da `Tests/TestTheme.lua` e `Tests/TestLayout.lua` per **tutti e tre i temi** (UI-AC1):
+Le regole di Accord §4.2 e §9.1, controllate da `Tests/TestTheme.lua` e `Tests/TestLayout.lua` nei **tre temi e nelle tre modalità della visione dei
+colori** (nove aspetti). Il caso peggiore è quello calcolato per AU in UI-AC1:
 
-| Regola | Minimo | Caso peggiore nella specifica di Accord |
+| Regola | Minimo | Caso peggiore |
 |---|---|---|
-| `text-1`, `text-2` su `bg`, `surface-1..3`, `raised` | 4,5:1 | tema Accord: `text-2` su `raised` 6,88 |
-| `text-3` su `bg`, `surface-1`, `surface-2` | 3:1 | tema Accord: 6,11 |
-| `accent-text` su `bg`, `surface-1`, `surface-2` | 4,5:1 | tema Accord: 7,32 |
-| `on-accent` su `accent` | 4,5:1 | tema Accord: 8,55 |
-| `ok`, `warn`, `err` su `surface-1` / su `surface-3` e `raised` | 4,5:1 / 3:1 | tema Accord: `err` 5,86 / 3,77 |
-| `accent` su `bg` (non testo) | 3:1 | tema Accord: 9,34 |
-| `outline` su `bg`, `surface-1..3` | 3:1 | (il test di Accord) |
-| `on-secondary-container` su `secondary-container` | 4,5:1 | tema Accord 8,24 |
-| `inverse-on-surface` su `inverse-surface` | 4,5:1 | Aurora 12,01 |
-| `on-error` su `err` | 4,5:1 | Aurora 5,90 |
-| `secondary-container` su `surface-1` (un riempimento, non un bordo) | 1,3:1 | Aurora 1,42 |
-| `inverse-surface` su `bg` (il tooltip si stacca) | 3:1 | Aurora 12,58 |
-| una voce su `bg` (sezione 2.3) | 4,5:1 | tema Accord: `voice-romance` 7,45 |
+| `text-1`, `text-2` su `bg`, `surface-1..3`, `raised` | 4,5:1 | `text-2` su `raised`, Accord: 6,88 |
+| `text-3` su `bg`, `surface-1..3` / su `raised` | 4,5:1 / 3:1 | Aurora su `surface-3`: 4,97 / Accord 4,47 (lì non si scrive nulla così) |
+| `accent-text` su ogni superficie | 4,5:1 | Accord su `raised`: 5,36 |
+| `on-accent` su `accent` e su `accent-2` (i due capi del pulsante pieno) | 4,5:1 | Nebula su `accent-2`: 5,26 |
+| `ok`, `warn`, `err` su ogni superficie | 4,5:1 | 4,50 (Accord, `err` su `raised`, le due modalità per il daltonismo) |
+| un badge: il suo tono sul proprio 16 % sopra `bg` o `surface-1` | 4,5:1 | Nebula, rosso-verde, `ok`: 4,68 |
+| `control-active` su ogni superficie; `surface-1` sopra | 4,5:1 | Aurora su `surface-3`: 5,37; 6,59 |
+| `outline` su `bg`, `surface-1..3` | 3:1 | 3,13 su `surface-3`, ogni tema |
+| un controllo disattivato: il contenuto sul contenitore (sezione 6.2) | 3:1 | Aurora: 3,42 |
+| `accent` su `bg` (non testo) | 3:1 | Aurora: 6,69 |
+| `on-secondary-container` su `secondary-container` | 4,5:1 | Accord: 8,24 |
+| `inverse-on-surface` su `inverse-surface` | 4,5:1 | Aurora: 12,01 |
+| `on-error` su `err` | 4,5:1 | Nebula, blu-giallo: 4,93 |
+| `secondary-container` su `surface-1` (un riempimento, non un bordo) | 1,3:1 | Aurora: 1,42 |
+| `inverse-surface` su `bg` (il tooltip si stacca) | 3:1 | Aurora: 12,58 |
+| una voce su `bg`, `surface-1`, `surface-2` | 4,5:1 | Aurora, Personaggio su `surface-2`: sopra 4,5 |
 
-I test di UI-ECO (le voci, il pavimento e l'inchiostro del narratore, il contrasto di ogni widget) girano nei tre temi. Un test confronta i nomi dei
-token dei tre temi (parità) e `Theme.TOKENS` con `tools/mockup_lib.py` (UI-AC5).
+**Sul riquadro del narratore** (#499), al suo pavimento, a 0,8 e opaco, sopra un mondo bianco e uno nero: tutto ciò che è disegnato direttamente sulla
+superficie traslucida prende il colore da `Narrator:Ink(token, alfa, minimo)`: 4,5:1 per un testo (l'etichetta, Scarta, i pulsanti discreti, il canale),
+3:1 per un segno (la barra e l'icona della voce, la linea del tempo, il bordo del chip). Un token che non ci arriva lascia il posto a un ripiego
+(`accent-text` → `text-2` → `text-1`; `outline` → `text-3` → `text-2` → `text-1`; una voce → `text-1`), e `text-1` lo garantisce il pavimento.
+Dall'opacità predefinita in su, la barra e l'icona di ogni voce tengono il loro colore nei tre temi.
+
+**Sul mondo** (#385): il badge In pausa ha una base opaca e un bordo nel suo tono; l'anello del pulsante Parla è `outline` (`warn` in pausa), e in pausa
+il pulsante sta al 90 %, mai sotto l'80: icona e bordo restano a 3:1 sopra un mondo bianco, grigio e nero.
+
+Un test confronta i nomi dei token dei tre temi (parità), e `Tests/check_mockups.py` li confronta con `tools/mockup_lib.py`.
 
 ## 6. Le regole di Material 3, adattate ad AU
 
@@ -393,9 +411,10 @@ Ogni parte di un widget usa un **ruolo**, mai un token scelto a occhio. Un color
 | on surface / on surface variant | `text-1` / `text-2` | testo e icone principali / testo secondario, etichette delle schede inattive, icone |
 | *(AU e Accord)* | `text-3` | metadati (ore, conteggi), mai testo che si deve leggere per agire |
 | outline / outline variant | `outline` / `border` (divisori `border-subtle`) | bordi dei controlli / divisori, card contornate, la finestra |
-| primary / on primary | `accent` / `on-accent` | pulsante pieno, indicatore della scheda, interruttore acceso, focus dei campi |
+| primary / on primary | `accent` / `on-accent` | pulsante pieno, indicatore della scheda |
+| *(Accord)* controllo attivo | `control-active`, con `surface-1` sopra | interruttore acceso, chip, segmento e card scelti, cursore, campo con il focus, Select aperto |
 | primary come testo | `accent-text` | etichetta e icona della scheda attiva, colonna ordinata, pulsanti di testo, l'icona attiva della barra |
-| secondary container / on secondary container | `secondary-container` / `on-secondary-container` | chip filtro scelto, segmento scelto, pulsante tonale, riga scelta |
+| secondary container / on secondary container | `secondary-container` / `on-secondary-container` | pulsante tonale, riga scelta |
 | tertiary | `accent-2` | il secondo colore del gradiente del titolo con gli effetti |
 | error / on error | `err` / `on-error` | errori, il badge delle cose da fare |
 | inverse surface / inverse on surface | `inverse-surface` / `inverse-on-surface` | tooltip semplice, snackbar |
@@ -405,11 +424,14 @@ Ogni parte di un widget usa un **ruolo**, mai un token scelto a occhio. Un color
 ### 6.2 Strati di stato
 
 Uno **strato di stato** sta tra il contenitore e il contenuto, nel **colore del contenuto**, con un'opacità fissa: passaggio del mouse 8 %, focus 10 %,
-pressione 10 %, trascinamento 16 %. Il disattivato non ha strato: il contenuto al 38 % e il contenitore al 12 % di `text-1`. Uno strato alla volta. La
+pressione 10 %, trascinamento 16 %. Il disattivato non ha strato: il contenuto al **55 %** e il contenitore al 12 % di `text-1`, mai
+tutto il controllo sbiadito. (Material 3 e Accord hanno il 38 % per il contenuto, che in Aurora scende a 2,2:1; AU tiene 3:1,
+[#501](https://github.com/Finland6738/azeroth-unspoken/issues/501).) Uno strato alla volta. La
 pressione rimpicciolisce anche il controllo a 0,97 (`Motion.Press`) se le animazioni sono accese. Nel codice (Accord §9.2): `Theme.STATE`,
 `W.StateLayer(frame, token, opts)`, `W.SetState(strato, stato)`, `W.TrackState(frame, strato)`; lo strato di una texture la cui opacità la decide lo
 stato si registra con `Theme.Ink` (nel gioco l'alfa di `SetVertexColor` e `SetAlpha` sono un solo valore). Sostituisce il passaggio del mouse bianco
-di UI-ECO, che in Aurora non si vede, e dà uno stato al passaggio del mouse a ogni controllo che non l'ha ([#507](https://github.com/Finland6738/azeroth-unspoken/issues/507)).
+di UI-ECO, che in Aurora non si vede, e dà uno stato al passaggio del mouse a ogni controllo che non l'ha (UI-AC1 ha `Theme.STATE`, `Theme.Ink` e lo strato di `W.FlatButton`; il resto è
+di UI-AC2: [#507](https://github.com/Finland6738/azeroth-unspoken/issues/507)).
 
 ### 6.3 Forme
 
@@ -425,6 +447,11 @@ La scala di M3 **0, 4, 8, 12, 16, 28, piena** (`Theme.SHAPES`: `none`, `extra-sm
 | 16 | il side sheet (il dettaglio di una persona) |
 | 28 | dialog, il popup del romanticismo, i consensi |
 | piena | pulsanti, pulsanti segmentati, badge, interruttori, lo strato di stato della barra, il disco del pulsante Parla |
+
+**Controlli piatti: per UI-AC2.** Dal 2026-12-02 Accord disegna campi, Select, menu e chip di scelta come **riquadri piatti di raggio 0** con quattro lati
+pieni di pixel fisici interi (Accord §9.3, la sua issue #436), perché un anello morbido di 1 punto cade tra due pixel a una scala frazionaria. La tabella
+qui sopra è la regola più vecchia. UI-AC2 prende quella nuova di Accord con i suoi widget, se il proprietario non dice altro (sezione 11, domanda 10).
+UI-AC1 ha cambiato solo i colori di questi bordi, non la forma.
 
 ### 6.4 Ruoli tipografici
 
@@ -455,7 +482,7 @@ che conosce la lingua, mai `string.upper` su un testo con gli accenti ([#470](ht
   aveva 24); le icone da 24 del narratore stanno in pulsanti icona da 32.
 - **Elevazione tonale**: i livelli sono contenitori di superficie, non ombre. Un'**ombra** solo per ciò che galleggia: la finestra principale, il
   riquadro del narratore e la sua cronologia, i menu, i dialog, i tooltip ricchi, il side sheet, i popup.
-- Le **linee** sono di un pixel fisico (`Theme.Px`), mai una texture scalata a una frazione ([#470](https://github.com/Finland6738/azeroth-unspoken/issues/470)).
+- Le **linee** sono di un pixel fisico (`Theme.Line`, rimisurate quando cambia la scala della finestra o dello schermo), mai una texture scalata a una frazione ([#470](https://github.com/Finland6738/azeroth-unspoken/issues/470)).
 
 ### 6.6 Componenti
 
@@ -468,10 +495,10 @@ che conosce la lingua, mai `string.upper` su un testo con gli accenti ([#470](ht
 | **Pulsante di testo** | 40, padding 12 | etichetta `accent-text`, nessun contenitore | azioni minori: Scarta, Salta, Chiudi accanto a un'azione |
 | **Pericolo** *(AU, tenuto da UI-ECO)* | come il contornato | bordo ed etichetta `err`, mai un riempimento | un'azione che perde dati, e la conferma del suo Dialog |
 | **Pulsante icona** | 40 (32 denso), icona 20 (24 nel narratore) | icona `text-2`, strato di stato rotondo, un tooltip con il suo nome | chiudi, pausa, cronologia, nascondi, aiuto |
-| **Chip filtro** | 32, padding 16 (8 con un'icona), icona 18 | spento: bordo `outline`, etichetta `text-2`; acceso: `secondary-container`, senza bordo, **spunta** a sinistra, etichetta `on-secondary-container`; raggio 8 | i filtri delle Relazioni (tipo, etichetta) |
-| **Pulsanti segmentati** | 32 (40 fuori dalle barre), bordo 1 | il segmento scelto `secondary-container` con la spunta; forma piena; ogni segmento tiene il posto della spunta | **scelte** esclusive da 2 a 5 parole brevi: tema, font, visione dei colori, profondità, forme letterarie; mai per navigare |
+| **Chip filtro** | 32, padding 16 (8 con un'icona), icona 18 | spento: bordo `outline`, etichetta `text-2`; acceso: `control-active`, senza bordo, **spunta** a sinistra, etichetta `surface-1`; raggio 8 (oggi in Accord: piatto) | i filtri delle Relazioni (tipo, etichetta) |
+| **Pulsanti segmentati** | 32 (40 fuori dalle barre), bordo 1 | il segmento scelto `control-active` con la spunta, scritta in `surface-1`; forma piena; ogni segmento tiene il posto della spunta | **scelte** esclusive da 2 a 5 parole brevi: tema, font, visione dei colori, profondità, forme letterarie; mai per navigare |
 | **Select** (menu) | campo 32, menu largo da 112 a 280 (quanto il suo campo), righe 32, al massimo 5 righe poi una barra di scorrimento | `surface-2`, raggio 4, ombra; la voce scelta con la spunta | una scelta di più di cinque voci o di parole lunghe: lingua, modalità della chat, canale, pausa, velocità di lettura, combattimento, nome; sostituisce i pulsanti che girano solo in avanti ([#491](https://github.com/Finland6738/azeroth-unspoken/issues/491)) |
-| **Campo di testo** | 40 (36 denso), raggio 4 | bordo `outline`, al focus 2 punti `accent` (`rr_ring2_4`) | ricerca, una nota, un nome, l'editor della proposta (con il contatore dei byte) |
+| **Campo di testo** | 40 (36 denso), raggio 4 | bordo `outline`, al focus 2 punti `control-active` (`rr_ring2_4`) | ricerca, una nota, un nome, l'editor della proposta (con il contatore dei byte) |
 | **Area di testo** | come il campo, più righe | la stessa | una nota più lunga; la casella di esportazione di sola lettura con Ctrl+C |
 | **Card** | padding 16, raggio 12; un titolo in title medium con la sua icona in `accent-text` | piena `surface-1`, contornata `bg` + `border`; la riga di luce in cima nei temi scuri | i gruppi di una pagina (Impostazioni, Anima, Informazioni) |
 | **Tabella** (DataTable) | righe 32 (36 con un pulsante, 44 con due righe), intestazione 32 | intestazione `surface-2` raggio 8, label medium `text-3`, colonna ordinata `accent-text` con la freccia; strato al passaggio 8 % di `text-1`; riga scelta `secondary-container` | ogni elenco a colonne (sezione 6.7) |
@@ -480,8 +507,8 @@ che conosce la lingua, mai `string.upper` su un testo con gli accenti ([#470](ht
 | **Tooltip semplice** | alto almeno 24, padding 8 | `inverse-surface` / `inverse-on-surface`, raggio 4, body small | una riga breve: il nome di un'icona, un suggerimento |
 | **Tooltip ricco** | padding 16 | `surface-3`, raggio 12, ombra; titolo `accent-text` | più righe: il pulsante Parla, una riga del diario |
 | **Badge** | piccolo: un punto di 6; grande: alto 16, padding 4, largo al massimo 34 | `err` / `on-error`, forma piena | cose da fare (persone in attesa); un'etichetta di stato (In pausa, una fonte) è lo stesso widget nel suo tono al 16 % con la parola |
-| **Interruttore** | binario 40 × 20 in un'area di clic 40 × 32; maniglia 12 spento, 14 acceso | acceso: binario `accent`, maniglia `on-accent`; spento: binario `raised`, bordo 2 `outline`; la `pill` intera, mai a 9 sezioni; accanto la parola *sì* o *no* | ogni impostazione sì/no, in un solo modo ([#493](https://github.com/Finland6738/azeroth-unspoken/issues/493)) |
-| **Cursore** | binario 4, maniglia 20, valore in mono `accent-text`, "-" e "+" | binario `outline`, parte piena `accent` | intensità, opacità, i tratti dell'anima |
+| **Interruttore** | binario 40 × 20 in un'area di clic 40 × 32; maniglia 12 spento, 14 acceso | acceso: binario `control-active`, maniglia `surface-1`; spento: binario `raised`, bordo 2 `outline`; la `pill` intera, mai a 9 sezioni; accanto la parola *sì* o *no* | ogni impostazione sì/no, in un solo modo ([#493](https://github.com/Finland6738/azeroth-unspoken/issues/493)) |
+| **Cursore** | binario 4, maniglia 20, valore in mono `accent-text`, "-" e "+" | binario una linea sottile in `outline`, parte piena spessa il triplo in `control-active`: in Aurora nessuna coppia di colori è a 3:1 fra loro e dalla finestra, quindi li distingue lo spessore (#501) | intensità, opacità, i tratti dell'anima |
 | **Barra di avanzamento** (ThinBar) | binario 4 | `accent` (o una voce) su `surface-3` | la linea del tempo del narratore, il numero di tratti scelti |
 | **Snackbar** | 380 × 48, raggio 4 | `inverse-surface` / `inverse-on-surface`; nessun segno colorato del tono | l'esito di un'azione (sezione 6.9) |
 | **Skeleton** | come il contenuto | `surface-3`, raggio 4, una pulsazione lenta (anche con le animazioni spente) | una pagina mentre le sue righe si costruiscono (il diario di un personaggio di lunga data) |
@@ -659,7 +686,7 @@ azione restano in Relazioni > Elenco e Persone incontrate). La sezione 11 lo chi
 
 Decisione 3 del proprietario del 2026-12-08: **esattamente come Accord** (Accord §10). Un'impostazione a parte dal tema, *Impostazioni → Aspetto →
 Visione dei colori*, salvata per account (`ui.vision`), applicata subito senza `/reload`: `Theme.ApplyVision` ridipinge ogni regione registrata e le
-pagine ridisegnano i segni nei loro testi (un evento `VISION_CHANGED`, su `Config:OnChange` e `Theme.OnChange` di AU).
+pagine ridisegnano i segni nei loro testi (AU non ha un evento apposta: lo fanno gli ascoltatori di `Config:OnChange` e `Theme.OnChange`).
 
 | Modalità | Per chi | Successo | Attenzione | Errore |
 |---|---|---|---|---|
@@ -670,28 +697,30 @@ pagine ridisegnano i segni nei loro testi (un evento `VISION_CHANGED`, su `Confi
 - **Cambiano solo i token che portano un significato** (`Theme.VISION_TOKENS`). In AU sono **`ok`, `warn` ed `err`**: gli stati dei badge, di un
   esito, del contatore dei byte, di una scheda bloccata. AU non ha livelli delle missioni, colori delle ricette né grafo, quindi gli altri token di
   visione di Accord qui non esistono. Sfondi, testi, accento, bordi e **le voci** restano come li ha il tema: una voce si riconosce dalla sua etichetta
-  scritta, dalla barra d'accento e, la voce interiore, dal suo carattere (#186), come in Accord un colore di classe si riconosce dal nome della classe;
-  Personaggio e NPC differiscono già in luminosità per un protanope (sezione 2.3).
+  scritta, da **un'icona piena tutta sua** (sezione 9.3) nel segno scelto dal giocatore (sezione 10) e, la voce interiore, dal suo carattere (#186), come
+  in Accord un colore di classe si riconosce dal nome della classe. Il colore da solo non basta: nella simulazione Narratore e voce interiore distano 2,8
+  (CIEDE2000) per un deuteranope in Nebula e Accord, NPC e romanticismo 2,9 per un protanope in Aurora (`tools/check_colour_vision.py --voices`).
 - **Normale è il tema, esattamente**: nessun colore e nessun segno cambia. Un test lo verifica token per token.
 - **Le palette di Accord**, `Theme.vision[tema][modalità]`, lette da `Theme.Color(token, tema, modalità)` prima del tema:
 
 | Tema | Rosso-verde: `ok` / `warn` / `err` | Blu-giallo: `ok` / `warn` / `err` |
 |---|---|---|
-| Nebula | `#0C7CF4` / `#FBC837` / `#C66D54` | `#19EBBF` / `#FAA7DE` / `#FE330B` |
-| Aurora | `#065BB5` / `#7D4D05` / `#975D4E` | `#146350` / `#9F0F80` / `#C82708` |
-| Accord | `#3C91FD` / `#FBC837` / `#D67A62` | `#19EBBF` / `#F44BC9` / `#FF5F43` |
+| Nebula | `#268AF5` / `#FBC837` / `#CA765F` | `#19EBBF` / `#FAA7DE` / `#FE431E` |
+| Aurora | `#065BB5` / `#7D4D05` / `#845144` | `#146350` / `#9F0F80` / `#B12307` |
+| Accord | `#6DACFE` / `#FBC837` / `#DF9885` | `#19EBBF` / `#F77FD9` / `#FF8773` |
 
 - **Come sono stati scelti** (Accord §10.2): dalle tinte del proprietario, con una ricerca su una griglia OKLCH, tenendo il contrasto WCAG (testo 4,5:1
   sulle superfici e su `secondary-container`, `on-error` 4,5:1 su `err`, in Aurora anche il badge al 16 %) e una distanza CIEDE2000 di almeno 10 fra i
-  tre stati, con la vista normale e con la deficienza simulata (Machado, Oliveira e Fernandes 2009, gravità 1, RGB lineare). UI-AC1 porta
-  `tools/check_colour_vision.py` (per i tre stati) nei controlli di AU, e `Tests/TestTheme.lua` controlla il contrasto in ogni tema × modalità.
+  tre stati, con la vista normale e con la deficienza simulata (Machado, Oliveira e Fernandes 2009, gravità 1, RGB lineare). `tools/check_colour_vision.py`
+  (quello di Accord, per i tre stati; lo lancia `Tests/check_theme_colors.py`) rifà la simulazione: la coppia più vicina dista 10,9 (Aurora, rosso-verde).
+  `Tests/TestTheme.lua` controlla il contrasto in ogni tema × modalità.
 - **Mai solo il colore** (Accord §10.3). In una modalità per il daltonismo (`Theme.VisionOn()`) uno stato ha un secondo segno, una forma nel suo colore
   davanti al testo: una spunta (`check`) per `ok`, un triangolo (`warning`) per `warn`, una croce (`close`) per `err` (`Theme.Cue(token)`,
   `Theme.WithCue(token, testo)`; vuoto in Normale). I posti di AU dove uno stato è colorato hanno tutti già delle parole (i badge, il "(tagliato)" del
   contatore dei byte, la frase della scheda bloccata, l'opzione scelta di una storia): il segno si aggiunge davanti; nessuno si legge dal solo colore.
-- Una riga di esito (`W.Say`) comincia con l'icona del suo tono in ogni modalità (`check_circle`, `warning`, `error`), come in Accord.
+- *(UI-AC2)* Una riga di esito (`W.Say`) comincia con l'icona del suo tono in ogni modalità (`check_circle`, `warning`, `error`), come in Accord.
 
-Risolve [#500](https://github.com/Finland6738/azeroth-unspoken/issues/500).
+Con l'icona di ogni voce, risolve [#500](https://github.com/Finland6738/azeroth-unspoken/issues/500).
 
 ## 9. Widget e media da aggiungere o cambiare
 
@@ -747,6 +776,9 @@ Non si portano: `LineChart`, `Provenance`, `ClassMark`, `PaintName`, i pulsanti 
 Restano gli attuali `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256`, i loghi
 e i font.
 
+Li ha fatti UI-AC1: le forme arrotondate e gli anelli escono da `tools/make_media.py` uguali byte per byte a quelli di Accord, e la pillola è copiata.
+Nessun widget usa ancora quelli nuovi, quindi all'accesso non si carica nulla di più; sul disco sono 213 KB.
+
 ### 9.3 Le icone: i vecchi nomi di AU e i loro Material Symbols
 
 L'atlante contiene ogni icona della sezione 7 e queste, per il codice che nomina il vecchio foglio (`Assets.icons`) e per la ruota delle emote
@@ -778,6 +810,11 @@ L'atlante contiene ogni icona della sezione 7 e queste, per il codice che nomina
 | `edit` | `edit` | | `calendar` | `calendar_month` |
 | `clock` | `schedule` | | `user` / `users` | `person` / `group` |
 
+**Le voci del narratore** (UI-AC1, richiesta del proprietario del 2026-12-14) hanno già i Material Symbols **pieni**: narratore `menu_book`, voce
+interiore `visibility`, personaggio `person`, NPC `forum`, Bardo `music_note`, romanticismo `favorite`. Sono sei celle da 48 pixel in un piccolo foglio a
+parte, `Media/voices.tga` (256 × 128, 131 KB in memoria, fatto da `tools/make_voice_icons.py` dallo stesso font fissato dell'atlante di Accord,
+`Assets.VoiceCoords`), perché il vecchio foglio ha celle da 16 pixel. UI-AC2 le sposta nell'atlante e toglie questo foglio.
+
 Nuove per le pagine e le azioni di AU (sezione 7): `handshake`, `psychology`, `auto_stories`, `queue_music`, `push_pin`, `delete_sweep`,
 `person_add`, `person_off`, `person_search`, `list`, `tune`, `palette`, `record_voice_over`, `extension`, `privacy_tip`, `restart_alt`,
 `keyboard`, `forum`, `school`, `pause`, `play_arrow`, `visibility_off`, `file_export`, `location_on`, `history`, `south_east`, `help`,
@@ -788,7 +825,10 @@ tabella; UI-AC4 può scegliere glifi più vicini per un gruppo (per esempio `bed
 
 **Impostazioni** (account, `AzerothUnspokenDB.settings.ui`, come quelle di UI-ECO): `ui.theme` acquista `accord` (`nebula` | `aurora` | `accord`,
 predefinito `nebula`); `ui.vision` (`normal` | `rg` | `by`, predefinito `normal`); `ui.railLabels` (predefinito `false`). `ui.neon`, `ui.animations`,
-`ui.fontSource` e `ui.windowScale` restano. **Per personaggio** (`AzerothUnspokenCharacterDB`): il centro e la misura della finestra principale (in
+`ui.fontSource` e `ui.windowScale` restano. `ui.narrator.voiceMark` (`bar` | `small` | `large` | `band`, predefinito `bar`; proprietario, 2026-12-14) è il
+modo in cui il riquadro del narratore segna la voce: la barra lungo il bordo sinistro con l'icona prima del nome; un quadrato di 24 punti accanto al nome;
+un quadrato di 40 accanto al testo; una fascia di 52 alta quanto il riquadro, sopra i suoi pulsanti. Il quadrato e la fascia hanno il colore della voce,
+opaco, con l'icona in `bg` sopra (almeno 4,5:1 in ogni tema, qualunque sia il mondo dietro). **Per personaggio** (`AzerothUnspokenCharacterDB`): il centro e la misura della finestra principale (in
 `windows`, sotto il suo nome globale), la sua ultima pagina e l'ordine delle tabelle. `Config:Merge` aggiunge le chiavi nuove e `Config:Validate` riporta
 un valore sbagliato al predefinito; la versione dello schema non cambia, come in UI-2. Nient'altro dei dati salvati, nessun dato delle frasi, nessun id
 di frase e nessun formato dei pacchetti cambia (issue #532, regole).
@@ -796,7 +836,7 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 | Passo | Che cosa | Pull request | Stato |
 |---|---|---|---|
 | UI-AC0 | ADR 0064, le sezioni da 4 a 11 di questa specifica e del suo gemello inglese (la sezione "UI-AC" della ROADMAP la scrive la sessione madre da questa pull request). Solo documenti | questa | fatto (solo documenti; nulla da verificare in gioco) |
-| UI-AC1 | Tema: il tema Accord e i valori di Accord, `outline` e i ruoli M3 nei tre temi, le voci in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (pavimento di 12 punti), i media della sezione 9.2 (non l'atlante), la visione dei colori (`ui.vision`, `Theme.vision`, i segni, lo strumento di controllo), il cambio senza `/reload`; test di parità dei token, contrasto e palette della visione | | |
+| UI-AC1 | Tema: il tema Accord e i valori di Accord, `outline` e i ruoli M3 nei tre temi, le voci in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (pavimento di 12 punti), i media della sezione 9.2 (non l'atlante), la visione dei colori (`ui.vision`, `Theme.vision`, i segni, lo strumento di controllo), il cambio senza `/reload`; test di parità dei token, contrasto e palette della visione | [#561](https://github.com/Finland6738/azeroth-unspoken/pull/561) | fatto: tutto, più `control-active`, un'icona per ogni voce, la scelta del segno della voce con icone piene, `Narrator:Ink` per tutto ciò che sta sul riquadro traslucido, i controlli disattivati, i bordi in `outline`, il cursore, il badge opaco, `Theme.Line`, le maiuscole con gli accenti, i caratteri che seguono l'impostazione; issue #385, #470, #499, #500 e #501. **Non provato nel client** (sezione 11) |
 | UI-AC2 | Widget sul kit di Accord (sezione 9.1) e l'atlante `symbols.tga` con il suo strumento, la licenza e i crediti, `docs/specs/ui-icons.md`; ogni vista esistente si apre ancora; test offline aggiornati | | |
 | UI-AC3 | Guscio: `AzerothUnspokenWindow`, la barra di navigazione e la riga delle schede, le destinazioni della sezione 7.4, pagine delle Impostazioni a tutta larghezza, il pannello del client in una colonna, comandi e tasti della sezione 7.6, le posizioni spostate | | |
 | UI-AC4 | I pezzi separati della sezione 7.5 sul kit nuovo: narratore e cronologia, pulsante Parla, dialogo con l'NPC, procedura guidata e consensi, popup del romanticismo, ruota delle emote | | |
@@ -804,7 +844,7 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 
 ## 11. Cosa non è verificato nel client, e domande aperte
 
-Questa parte della specifica è solo documentazione: **nulla è stato provato nel client di gioco.** Da provare in gioco prima di fidarsi dei dettagli
+**Nulla di questa parte è stato provato nel client di gioco**, UI-AC1 compreso. Da provare in gioco prima di fidarsi dei dettagli
 (ogni passo ripete il suo elenco):
 
 - il **tema Accord** sullo schermo (i suoi colori sono stati scelti dal logo di Accord, mai visti nelle viste di AU), e i tre temi che cambiano senza
@@ -818,11 +858,13 @@ Questa parte della specifica è solo documentazione: **nulla è stato provato ne
 - la **snackbar** che si ferma sotto il mouse; il **side sheet**; i **fogli** di una storia e di una canzone;
 - la **visione dei colori**: le palette sullo schermo vero, le icone dei segni dentro una riga di testo (`|T...|t`, misura e allineamento);
 - lo spostamento delle **posizioni salvate delle finestre** nella finestra principale;
-- i colori delle voci del tema Accord sulle scene vere, e il suo pavimento del narratore di 0,62.
+- i colori delle voci del tema Accord sulle scene vere, e il suo pavimento del narratore di 0,62;
+- i **quattro segni della voce** (UI-AC1): le icone piene di `voices.tga` a 16, 24 e 28 punti, gli angoli della fascia, un testo lungo accanto al quadrato
+  grande.
 
 **Domande aperte per il proprietario** (ogni passo può andare avanti con la proposta scritta qui):
 
-1. **Le voci nel tema Accord**: i valori di Nebula (proposta, sezione 5.1), o voci proprie per il tema verde-petrolio e oro?
+1. **Le voci nel tema Accord**: UI-AC1 le ha costruite con i valori di Nebula (sezione 5.1). Voci proprie per il tema verde-petrolio e oro?
 2. **Le schede Relazioni e Persone incontrate del Diario**: toglierle, perché la destinazione Relazioni è a un clic (proposta, sezione 7.4), o tenerle
    come pagine del Diario?
 3. **Anima**: una pagina con due card (proposta), o due schede (*Tratti*, *Argomenti da evitare*)?
@@ -835,3 +877,5 @@ Questa parte della specifica è solo documentazione: **nulla è stato provato ne
 7. **La misura predefinita della finestra principale** (1040 × 700, minimo 760 × 520): va bene accanto al narratore sullo schermo del proprietario?
 8. **Tasti nuovi** per Relazioni, Anima e Impostazioni (sezione 7.6): servono, o bastano i comandi e la barra?
 9. **La linea del tempo del narratore**: 2 punti come oggi, o i 4 di Accord?
+10. **Controlli piatti** (sezione 6.3): campi, Select e chip di Accord sono ora quadrati, con i lati pieni. Seguirlo in UI-AC2 (proposta), o tenere quelli
+    arrotondati?

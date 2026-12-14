@@ -141,7 +141,7 @@ end
 -- "text" is a link-like button with no box. The default kind is "secondary" (a boxed button).
 W.BUTTON_KINDS = {
 	primary   = { fill = "accent",    ink = "on-accent",   gradient = true, glow = "accent", glowAlpha = 0.3 },
-	secondary = { fill = "surface-3", ink = "text-1",      ring = "border" },
+	secondary = { fill = "surface-3", ink = "text-1",      ring = "outline" },
 	ghost     = { ink = "text-2" },
 	neon      = { fill = "surface-1", ink = "text-1",      ring = "neon", glow = "neon", glowAlpha = 0.5 },
 	danger    = { ink = "err",        ring = "err" },
@@ -150,12 +150,14 @@ W.BUTTON_KINDS = {
 	-- romance voice on the ring and the label (5.7:1 or more on surface-3 in both themes); the heart is drawn by the caller
 	romance   = { fill = "surface-3", ink = "voice-romance", ring = "voice-romance" },
 }
-W.HOVER, W.PRESSED = 0.08, 0.12   -- the white layers of the states (FDCP §3)
-W.DISABLED_ALPHA = 0.45
+-- UI-AC1 (spec section 6.2): the layers of the states, in the colour of the label; the opacity of the content of a disabled
+-- control (its container is text-1 at Theme.STATE.disabledContainer: never the whole control faded, #501)
+W.HOVER, W.PRESSED = Theme.STATE.hover, Theme.STATE.pressed
+W.DISABLED_ALPHA = Theme.STATE.disabledContent
 
 local function GradientOf(region)
 	local b = region.auButton
-	if b and b.style == "primary" and region.SetGradient then
+	if b and b.style == "primary" and not b.disabled and region.SetGradient then
 		local create = NS.Compat.Resolve("CreateColor")
 		local function col(token)
 			local r, g, bl, a = Theme.Color(token)
@@ -169,8 +171,11 @@ end
 ---A button of the theme. kind: "primary" | "secondary" (default) | "ghost" | "neon" | "danger" | "text".
 ---`:SetSelected(on)` marks the chosen tab or option with the accent ring and a bar under the label, never by colour
 ---alone (#187). `:SetArmed(on)` fills a danger button while it waits for its confirmation. `:SetStyle(kind)` changes the
----kind. `:SetText`, `:GetText` and `:SetEnabled` work as on any button. Hover lays 8 % white over the shape, pressed 12 %,
----a press shrinks it to 0.97 (Motion.Press).
+---kind. `:SetText`, `:GetText` and `:SetEnabled` work as on any button. Hover lays 8 % of the label's colour over the
+---shape, pressed 10 %, a press shrinks it to 0.97 (Motion.Press). Disabled: no layer, the shape in text-1 at 12 % and the
+---label at 55 % (3:1 or more in every theme, #501).
+---`b.inkOn(token)`, if the caller sets it, gives the token really used for the ink of a button without a fill: the narrator's
+---translucent box replaces a colour that would not read over the world behind it (#499).
 ---@param parent table
 ---@param text? string
 ---@param width number
@@ -191,8 +196,8 @@ function W.FlatButton(parent, text, width, height, onClick, kind)
 	b.ring:SetAllPoints(b)
 	b.over = Theme.Slice(b, "rr_fill_8", nil, "ARTWORK")
 	b.over:SetAllPoints(b)
-	b.over:SetVertexColor(1, 1, 1, 1)   -- colour-ok: the white of the hover and pressed layers, the same in every theme
 	b.over:SetAlpha(0)
+	Theme.Ink(b.over, "text-1")
 	b.overTo = 0
 	b.bar = b:CreateTexture(nil, "ARTWORK", nil, 2)   -- the bar under the label of a selected tab or option
 	b.bar:SetPoint("BOTTOMLEFT", 6, 2)
@@ -214,15 +219,23 @@ function W.FlatButton(parent, text, width, height, onClick, kind)
 		self.label:ClearAllPoints()
 		if boxed then self.label:SetPoint("CENTER", self, "CENTER", 0, 0) else self.label:SetPoint("LEFT", self, "LEFT", 2, 0) end
 		local fill, ring, ink = k.fill, k.ring, k.ink
-		if self.style == "danger" and self.armed then fill, ink = "err", "on-accent" end
+		if self.style == "danger" and self.armed then fill, ink = "err", "on-error" end
 		if self.selected then ring = "accent" end
 		if self.style == "ghost" and (self.hover or self.selected) and not self.disabled then fill = "surface-3" end
-		if fill then Theme.Tint(self.fill, fill); self.fill:Show() else self.fill:Hide() end
-		GradientOf(self.fill)
-		if ring then Theme.Tint(self.ring, ring); self.ring:Show() else self.ring:Hide() end
 		if self.style == "text" and self.hover and not self.disabled then ink = "accent-hover" end
 		if self.selected and (self.style == "ghost" or self.style == "secondary") then ink = "text-1" end
+		if not fill and self.inkOn then ink = self.inkOn(ink) end
+		local faded = self.disabled and Theme.STATE.disabledContainer or nil
+		if self.disabled then
+			ink = "text-1"
+			fill, ring = fill and ink, ring and ink
+		end
+		if fill then Theme.Tint(self.fill, fill, faded); self.fill:Show() else self.fill:Hide() end
+		GradientOf(self.fill)
+		if ring then Theme.Tint(self.ring, ring, faded); self.ring:Show() else self.ring:Hide() end
 		Theme.Text(self.label, ink)
+		self.label:SetAlpha(self.disabled and W.DISABLED_ALPHA or 1)
+		Theme.Ink(self.over, ink)
 		self.over:SetShown(boxed)
 		if k.glow and not self.glow then
 			self.glow = Theme.Glow(self, "glow_s", k.glow, { alpha = k.glowAlpha or 0.5 })
@@ -234,7 +247,6 @@ function W.FlatButton(parent, text, width, height, onClick, kind)
 			Theme.GlowShow(self.glow, k.glow ~= nil and not self.disabled)
 		end
 		self.bar:SetShown(self.selected == true)
-		self:SetAlpha(self.disabled and W.DISABLED_ALPHA or 1)
 		local to = Layer(self)
 		if self.overTo ~= to then
 			self.overTo = to
@@ -277,7 +289,7 @@ end
 
 ---------------------------------------------------------------------------
 -- Card (#188): a clickable panel with a title, a description inside it and a marker; the choice is a filled marker (a
--- hollow ring otherwise), the accent ring and the raised surface, never colour alone. `:SetCard(title, sub, on, tag)`
+-- hollow ring otherwise), the ring in control-active and the raised surface, never colour alone. `:SetCard(title, sub, on, tag)`
 -- redraws; `:GetText()` is the title. `font` asks for the description at body size (the text of a consent, #182).
 ---------------------------------------------------------------------------
 ---@param parent table
@@ -299,7 +311,7 @@ function W.Card(parent, width, height, onClick, font)
 	b.mark:SetTexture(Assets.textures.circle.path)
 	b.mark:SetSize(12, 12)
 	b.mark:SetPoint("TOPRIGHT", -12, -12)
-	Theme.Tint(b.mark, "accent")
+	Theme.Tint(b.mark, "control-active")
 	b.title = Theme.NewText(b, "BodyMedium", "text-1")
 	b.title:SetPoint("TOPLEFT", 12, -8)
 	b.title:SetWidth(width - 42)   -- up to the marker; a width of its own, so that GetStringHeight() is what is drawn
@@ -318,7 +330,7 @@ function W.Card(parent, width, height, onClick, font)
 		if title then self.title:SetText(tag and (title .. "  " .. W.Hex("accent-text") .. "(" .. tag .. ")|r") or title) end
 		if sub then self.sub:SetText(sub) end
 		self.on = on == true
-		Theme.Tint(self.parts.ring, self.on and "accent" or (self.hover and "border-strong" or "border-subtle"))
+		Theme.Tint(self.parts.ring, self.on and "control-active" or (self.hover and "border-strong" or "border-subtle"))
 		Theme.Tint(self.parts.fill, self.on and "raised" or "surface-1")
 		self.mark:SetShown(self.on)
 		self.markOff:SetShown(not self.on)
@@ -362,7 +374,7 @@ function W.Section(parent, width, height, title)
 	s.rule = s:CreateTexture(nil, "ARTWORK")
 	s.rule:SetPoint("TOPLEFT", s, "TOPLEFT", 16, -(W.SECTION_TOP - 8))
 	s.rule:SetPoint("TOPRIGHT", s, "TOPRIGHT", -16, -(W.SECTION_TOP - 8))
-	s.rule:SetHeight(1)
+	Theme.Line(s.rule)
 	Theme.Fill(s.rule, "border-subtle")
 	function s:SetTitle(text)
 		self.title:SetText(text or "")
@@ -488,7 +500,14 @@ end
 
 ---@param frame table
 function W.ApplyScale(frame)
-	if frame and frame.SetScale then frame:SetScale(W.WindowScale()) end
+	if not (frame and frame.SetScale) then return end
+	frame:SetScale(W.WindowScale())
+	-- the 1-pixel lines are measured again when a pixel of this window is no longer what it was (#470)
+	local pixel = Theme.PixelSize(frame)
+	if frame.auPixel ~= pixel then
+		frame.auPixel = pixel
+		Theme.RefreshLines()
+	end
 end
 
 -- the open windows follow a change of the settings (#192): scale, title, then their own redraw and the text colours

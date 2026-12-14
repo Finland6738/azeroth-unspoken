@@ -8,8 +8,8 @@ Every window of Azeroth Unspoken, one picture each, with a line on what it is fo
 > The backgrounds are simple drawings; no game art is used.
 
 Every window has the same look: a title bar with the addon's round logo and the window's name in capitals, rounded
-panels, the same buttons and fonts. Two themes: **Nebula**, dark, the default, and **Aurora**, light (Settings >
-Appearance > Theme). The pictures show Nebula unless they say otherwise.
+panels, the same buttons and fonts. Three themes: **Nebula**, dark, the default, **Aurora**, light, and
+**Accord**, dark teal and gold (Settings > Appearance > Theme). The pictures show Nebula unless they say otherwise.
 
 ![Illustrative mockup: an animated tour of every window of the addon](../design/mockups/interface-tour.gif)
 

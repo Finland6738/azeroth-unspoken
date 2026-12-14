@@ -99,7 +99,7 @@ All of them are in the settings panel, section **Emote wheel**, and are shared b
 | Preset, New preset, Delete this preset | Default | the preset shown, a new one by name, deleting one (see [Presets](#presets)) |
 | Slice to change, Its emote, Or type one | | which emote each slice of the preset shown holds (see above) |
 
-The wheel also follows the general settings: the **theme** (Nebula or Aurora), **Neon effects** (the glow behind the lit
+The wheel also follows the general settings: the **theme** (Nebula, Aurora or Accord), **Neon effects** (the glow behind the lit
 slice), **Animations** (off: the wheel appears and goes at once, without its 0.15-second opening and 0.1-second fade) and the
 **window scale**.
 

@@ -200,7 +200,7 @@ local function ArcRows()
 				for _, l in ipairs(Wrap(h.line, "   ")) do table.insert(out, { text = l }) end
 			end
 			for _, c in ipairs(rec.choices) do
-				table.insert(out, { text = W.Hex("ok") .. NS:L("arc_detail_chosen", c.prompt) .. "|r" })
+				table.insert(out, { text = W.Hex("ok") .. Theme.WithCue("ok", NS:L("arc_detail_chosen", c.prompt)) .. "|r" })
 				for _, l in ipairs(Wrap(c.label .. (c.note and (" – " .. c.note) or ""), "   ")) do table.insert(out, { text = l }) end
 			end
 			local id = rec.id
@@ -603,7 +603,7 @@ function JournalFrame:Refresh()
 	frame.tabBar:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -top)
 	top = top + frame.tabBar:GetHeight() + 6
 	local note = tab and tab.note and NS:L(tab.note) or ""
-	if tabLock then note = W.Hex("warn") .. NS:L(tabLock) .. "|r" .. (note ~= "" and ("\n" .. note) or "") end
+	if tabLock then note = W.Hex("warn") .. Theme.WithCue("warn", NS:L(tabLock)) .. "|r" .. (note ~= "" and ("\n" .. note) or "") end
 	frame.note:ClearAllPoints()
 	frame.note:SetPoint("TOPLEFT", 16, -top)
 	frame.note:SetText(note)

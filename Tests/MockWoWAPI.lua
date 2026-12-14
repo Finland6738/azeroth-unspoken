@@ -99,7 +99,7 @@ end }
 
 -- eventi esistenti: registrarne uno sconosciuto solleva un errore, come in alcuni client
 VALID_EVENTS = {}
-for _, e in ipairs({ "ADDON_LOADED", "PLAYER_LOGIN", "PLAYER_ENTERING_WORLD", "ZONE_CHANGED_NEW_AREA",
+for _, e in ipairs({ "UI_SCALE_CHANGED", "DISPLAY_SIZE_CHANGED", "ADDON_LOADED", "PLAYER_LOGIN", "PLAYER_ENTERING_WORLD", "ZONE_CHANGED_NEW_AREA",
 	"PLAYER_REGEN_DISABLED", "PLAYER_REGEN_ENABLED", "UNIT_HEALTH", "PLAYER_DEAD", "PLAYER_ALIVE",
 	"PLAYER_UNGHOST", "PLAYER_LEVEL_UP", "PLAYER_TARGET_CHANGED", "UNIT_SPELLCAST_SENT",
 	"UNIT_SPELLCAST_START", "UNIT_SPELLCAST_SUCCEEDED", "ADDON_RESTRICTION_STATE_CHANGED",
@@ -379,7 +379,7 @@ function Widget:FontSize()
 	return FONT_SIZES[self._s.fontObject or ""] or 12
 end
 function Widget:CharUnits() return 6.3 * self:FontSize() / 12 end
-local function Plain(text) return (text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "") end
+local function Plain(text) return (text or ""):gsub("|T.-|t", "xx"):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "") end
 local function Utf8Length(text)
 	local _, n = text:gsub("[^\128-\191]", "")
 	return n

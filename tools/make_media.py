@@ -1,15 +1,18 @@
-"""Generates the textures of AzerothUnspoken/Media/ (UI-ECO step UI-1; FDCP docs/specs/ui-style.md sections 3 and 7).
+"""Generates the textures of AzerothUnspoken/Media/ (UI-ECO step UI-1, UI-AC1; docs/specs/ui-style.md section 9.2).
 
-Adapted from Finland Dragon Credit Points (tools/make_media.py), same owner, GPL-3.0.
+Adapted from Finland Dragon Credit Points and Azeroth Accord (tools/make_media.py of both), same owner, GPL-3.0.
 
 Every shape is WHITE with an alpha channel: the addon tints it with the colour of a theme token (SetVertexColor), so no
 file belongs to a theme. All files are 32-bit uncompressed TGA with power-of-two sizes.
 
-  rr_fill_8/12/18   64x64    filled rounded rectangle, 9-slice (margin = radius)
-  rr_ring_8/12/18   64x64    1 px ring of the same shape, 9-slice
+  rr_fill_<r>       64x64    filled rounded rectangle, 9-slice (margin = radius): r = 4, 8, 12, 16, 18, 20, 28
+  rr_ring_<r>       64x64    1 px ring of the same shape, 9-slice
+  rr_ring2_4/16     64x64    2 px ring of the same shape, 9-slice (the focus of a field, a highlight)
   shadow            128x128  blurred rounded rectangle for the soft shadow under windows and cards, 9-slice
   glow_s, glow_l    128x128  blurred rounded rectangle for the neon / amber glow (ADD blend), 9-slice
   pill              64x32    pill (half-circle ends), 9-slice on the left and right
+  pill_fill, pill_gloss, pill_rim   64x64   NOT drawn here: the glossy pill, copied byte for byte from Azeroth Accord, which
+                             copied it from Azeroth Guild Finder (same owner, GPL-3.0); see COPIED and docs/third-party.md
   circle            64x64    filled circle
   blob_radial       128x128  radial fall-off for generated covers and soft spots
   disc_256          256x256  filled circle, large: the emote wheel's disc and dead zone keep a sharp edge (ADR 0059)
@@ -36,6 +39,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "AzerothUnspoken", "Media")
 SS = 4   # supersampling
+# Files of Media/ this tool does not make (the glossy pill of Azeroth Guild Finder, through Azeroth Accord)
+COPIED = ("pill_fill", "pill_gloss", "pill_rim")
 
 
 def white(mask):
@@ -441,9 +446,11 @@ def save(img, name):
 def main():
     os.makedirs(OUT, exist_ok=True)
     made = []
-    for r in (8, 12, 18):
+    for r in (4, 8, 12, 16, 18, 20, 28):
         made.append(save(white(rounded((64, 64), r)), f"rr_fill_{r}"))
         made.append(save(white(rounded((64, 64), r, ring=1.0)), f"rr_ring_{r}"))
+    for r in (4, 16):
+        made.append(save(white(rounded((64, 64), r, ring=2.0)), f"rr_ring2_{r}"))
     made.append(save(white(blurred((128, 128), 18, 40, 9)), "shadow"))
     made.append(save(white(blurred((128, 128), 14, 46, 5)), "glow_s"))
     made.append(save(white(blurred((128, 128), 20, 34, 12)), "glow_l"))

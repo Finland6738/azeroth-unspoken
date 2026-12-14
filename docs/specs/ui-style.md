@@ -13,7 +13,8 @@
 > tracking issue [#532](https://github.com/Finland6738/azeroth-unspoken/issues/532), ROADMAP section "UI-AC"). Sections 4 to 11 are the
 > specification of step **UI-AC0**: the Material 3 rules, the three themes, colour vision, the destination map, the widgets and media to add.
 > Where sections 4 to 11 and sections 1 to 3 disagree, **sections 4 to 11 win**; sections 1 to 3 describe the code as UI-ECO left it, until
-> the steps UI-AC1 to UI-AC5 change it. **Status of sections 4 to 11: a plan** (docs only, nothing built, nothing seen in the client).
+> the steps UI-AC1 to UI-AC5 change it. **Status of sections 4 to 11: UI-AC1 (the theme) is built, the rest is a plan**; nothing has been
+> seen in the client (section 10 has the steps).
 
 ## 1. The source, and what this file is
 
@@ -297,12 +298,17 @@ green wisp on dark teal. The theme ids are `nebula`, `aurora`, `accord` (`Theme.
 
 ### 5.1 The tokens
 
-The token list after UI-AC1 has **39 names**: FDCP's 27, Accord's `outline`, Accord's five M3 roles and AU's six voices. Accord's quest,
-recipe, notice and graph tokens are not taken (AU has none of those views).
+The token list has **40 names**: FDCP's 27, Accord's `outline` and `control-active`, Accord's five M3 roles and AU's six voices. Accord's
+quest, recipe, notice and graph tokens are not taken (AU has none of those views).
+
+The values are those of Accord's `main` at commit `be42a07a` (2026-12-13), read in UI-AC1. **What had changed in Accord since this spec was first
+written**, followed here: the new token `control-active` (Accord issue #437, 2026-12-02); `err` in Aurora (`#C0262D` → `#B02329`) and in Accord
+(`#FF6B5E` → `#FF877C`), so that the three states are 4.5:1 on every surface; nine colours of the colour-vision palettes (section 8); and the flat
+outlines of form controls (section 6.3), which are UI-AC2's.
 
 - **Nebula**: FDCP's values, unchanged (as today), plus `outline` and the M3 roles below.
-- **Aurora**: FDCP's values with **Accord's two corrections**: `ok` `#176A46` (today `#1B7A50`) and `warn` `#835300` (today `#8F5B00`), so a
-  status badge keeps 4.5:1 on its 16 % tint; plus `outline` and the M3 roles.
+- **Aurora**: FDCP's values with **Accord's three corrections**: `ok` `#176A46` (was `#1B7A50`), `warn` `#835300` (was `#8F5B00`) and `err`
+  `#B02329` (was `#C0262D`), so a status badge keeps 4.5:1 on its 16 % tint; plus `outline` and the M3 roles.
 - **Accord**: Accord §4.1, all of it:
 
 | Token | Accord | Use (as in FDCP) |
@@ -316,7 +322,7 @@ recipe, notice and graph tokens are not taken (AU has none of those views).
 | `accent` / `accent-hover` / `accent-text` | `#D9B54E` / `#E8CB72` / `#D9B54E` | the banner's gold: selection, tab indicator, filled button / its hover / numbers, sorted column, active tab |
 | `accent-2` | `#4FBF8E` | mint, the second colour of a gradient |
 | `neon` / `neon-core` | `#7DE8B5` / `#3FB07F` | the one neon element of a view |
-| `ok` / `warn` / `err` | `#5CCB8D` / `#F2B33D` / `#FF6B5E` | states |
+| `ok` / `warn` / `err` | `#5CCB8D` / `#F2B33D` / `#FF877C` | states |
 | `highlight` | `rgba(255,255,255,.06)` | the 1-pixel light line on top of a card |
 | `scrim` | `rgba(1,10,12,.72)` | behind a dialog |
 | `grad-1` ... `grad-4` | `#D9B54E` → `#9FE3A8` → `#4FBF8E` → `#1F7A64` | thin bars (gold → mint → green) |
@@ -326,14 +332,15 @@ recipe, notice and graph tokens are not taken (AU has none of those views).
 | Token | Nebula | Aurora | Accord | M3 role and use |
 |---|---|---|---|---|
 | `outline` | `#6D637D` | `#748493` | `#65867F` | outline: the edge of a field, a chip, an outlined or segmented button, a switch that is off; 3:1 on `bg` and `surface-1..3` (WCAG 1.4.11) |
-| `secondary-container` | `#3B2A52` | `#C8DAF0` | `#3D4426` | the tonal fill: a selected filter chip, the chosen segment, the tonal button, the chosen row |
+| `control-active` | `#2EC4A6` | `#00695F` | `#3DD9BA` | *(Accord)* a form control in use: a switch that is on, a chosen chip, segment or card, the filled part of a slider, the focused field, an open Select; a teal that is no class colour of the game, 4.5:1 on every surface. What lies on it is `surface-1`. `accent` stays for the tabs and the filled button |
+| `secondary-container` | `#3B2A52` | `#C8DAF0` | `#3D4426` | the tonal fill: the tonal button, the chosen row |
 | `on-secondary-container` | `#EBDDF8` | `#0A2A4F` | `#F1E7BE` | text and icons on it |
 | `inverse-surface` | `#E9E2F0` | `#24303D` | `#DDEBE3` | the plain tooltip, the snackbar |
 | `inverse-on-surface` | `#251B30` | `#EEF3F7` | `#10292A` | text on it |
 | `on-error` | `#3D0509` | `#FFFFFF` | `#3D0702` | text on `err` (the badge of things to do) |
 
-**AU's voices in the Accord theme.** The six voice tokens (section 2.3) need a value in the new theme. Proposal for UI-AC1: the Accord theme
-takes **Nebula's voice values**, both being dark themes. Computed for this spec with the WCAG formula:
+**AU's voices in the Accord theme.** The six voice tokens (section 2.3) need a value in the new theme. UI-AC1 gave the Accord theme
+ **Nebula's voice values**, both being dark themes. Computed for this spec with the WCAG formula:
 
 | Voice | Value | On `bg` | Worst on `bg`, `surface-1..3`, `raised` | Own colour over the box from |
 |---|---|---|---|---|
@@ -346,33 +353,45 @@ takes **Nebula's voice values**, both being dark themes. Computed for this spec 
 
 Every voice passes the rule of section 2.3 (4.5:1 on the opaque `bg`); `voice-romance` is under 4.5:1 only on `raised` and on
 `secondary-container`, where AU draws no voice text (a test of UI-AC1 says so). Character and NPC keep their lightness ratio (1.79, the same as
-Nebula). The narrator's floor (`Narrator:Floor()`) in the Accord theme is **0.62** (Nebula 0.6, Aurora 0.55): `text-1` keeps 4.5:1 over a white
+Nebula). The narrator's floor (`Narrator:Floor()`) in the Accord theme is **0.62** (Nebula 0.59, Aurora 0.55): `text-1` keeps 4.5:1 over a white
 and a black world. The last column is the opacity from which `Narrator:Ink` draws the voice in its own colour; under it the text is `text-1`.
-UI-AC1 recomputes all of these in `Tests/TestLayout.lua` and `Tests/TestNarrator.lua`; if the owner wants voices of their own for the Accord
+The tests recompute all of these in `Tests/TestLayout.lua` and `Tests/TestNarrator.lua`; if the owner wants voices of their own for the Accord
 theme, they are one column of `Theme.lua`.
 
 ### 5.2 Contrast
 
-The rules of Accord §4.2 and §9.1, checked by `Tests/TestTheme.lua` and `Tests/TestLayout.lua` for **all three themes** (UI-AC1):
+The rules of Accord §4.2 and §9.1, checked by `Tests/TestTheme.lua` and `Tests/TestLayout.lua` in **the three themes and the three colour-vision
+modes** (nine looks). The worst case is the one computed for AU in UI-AC1:
 
-| Rule | Minimum | Worst case in Accord's spec |
+| Rule | Minimum | Worst case |
 |---|---|---|
-| `text-1`, `text-2` on `bg`, `surface-1..3`, `raised` | 4.5:1 | Accord theme: `text-2` on `raised` 6.88 |
-| `text-3` on `bg`, `surface-1`, `surface-2` | 3:1 | Accord theme: 6.11 |
-| `accent-text` on `bg`, `surface-1`, `surface-2` | 4.5:1 | Accord theme: 7.32 |
-| `on-accent` on `accent` | 4.5:1 | Accord theme: 8.55 |
-| `ok`, `warn`, `err` on `surface-1` / on `surface-3` and `raised` | 4.5:1 / 3:1 | Accord theme: `err` 5.86 / 3.77 |
-| `accent` on `bg` (not text) | 3:1 | Accord theme: 9.34 |
-| `outline` on `bg`, `surface-1..3` | 3:1 | (Accord's test) |
-| `on-secondary-container` on `secondary-container` | 4.5:1 | Accord theme 8.24 |
-| `inverse-on-surface` on `inverse-surface` | 4.5:1 | Aurora 12.01 |
-| `on-error` on `err` | 4.5:1 | Aurora 5.90 |
-| `secondary-container` on `surface-1` (a fill, not an edge) | 1.3:1 | Aurora 1.42 |
-| `inverse-surface` on `bg` (the tooltip stands out) | 3:1 | Aurora 12.58 |
-| a voice on `bg` (section 2.3) | 4.5:1 | Accord theme: `voice-romance` 7.45 |
+| `text-1`, `text-2` on `bg`, `surface-1..3`, `raised` | 4.5:1 | `text-2` on `raised`, Accord: 6.88 |
+| `text-3` on `bg`, `surface-1..3` / on `raised` | 4.5:1 / 3:1 | Aurora on `surface-3`: 4.97 / Accord 4.47 (nothing is written with it there) |
+| `accent-text` on every surface | 4.5:1 | Accord on `raised`: 5.36 |
+| `on-accent` on `accent` and on `accent-2` (the two ends of the filled button) | 4.5:1 | Nebula on `accent-2`: 5.26 |
+| `ok`, `warn`, `err` on every surface | 4.5:1 | 4.50 (Accord, `err` on `raised`, both deficiency modes) |
+| a badge: its tone on 16 % of it over `bg` or `surface-1` | 4.5:1 | Nebula, red-green `ok`: 4.68 |
+| `control-active` on every surface; `surface-1` on it | 4.5:1 | Aurora on `surface-3`: 5.37; 6.59 |
+| `outline` on `bg`, `surface-1..3` | 3:1 | 3.13 on `surface-3`, every theme |
+| a disabled control: its content on its container (section 6.2) | 3:1 | Aurora: 3.42 |
+| `accent` on `bg` (not text) | 3:1 | Aurora: 6.69 |
+| `on-secondary-container` on `secondary-container` | 4.5:1 | Accord: 8.24 |
+| `inverse-on-surface` on `inverse-surface` | 4.5:1 | Aurora: 12.01 |
+| `on-error` on `err` | 4.5:1 | Nebula, blue-yellow: 4.93 |
+| `secondary-container` on `surface-1` (a fill, not an edge) | 1.3:1 | Aurora: 1.42 |
+| `inverse-surface` on `bg` (the tooltip stands out) | 3:1 | Aurora: 12.58 |
+| a voice on `bg`, `surface-1`, `surface-2` | 4.5:1 | Aurora, Character on `surface-2`: above 4.5 |
 
-The UI-ECO tests (the voices, the narrator's floor and ink, the contrast of every widget) run in the three themes. A test compares the token
-names of the three themes (parity) and `Theme.TOKENS` with `tools/mockup_lib.py` (UI-AC5).
+**On the narrator's box** (#499), at its floor, at 0.8 and opaque, over a white and a black world: everything drawn straight on the translucent surface
+takes its colour through `Narrator:Ink(token, alpha, minimum)`: 4.5:1 for a text (the label, Discard, the quiet buttons, the channel), 3:1 for a mark
+(the voice's bar and icon, the time line, the edge of the chip). A token that does not reach it gives way to a fallback (`accent-text` → `text-2` →
+`text-1`; `outline` → `text-3` → `text-2` → `text-1`; a voice → `text-1`), and `text-1` is guaranteed by the floor. From the default opacity up,
+the bar and the icon of every voice keep their own colour in the three themes.
+
+**Over the world** (#385): the Paused badge has an opaque base and an edge in its tone; the Speak button's ring is `outline` (`warn` while paused), and
+paused it is at 90 %, never under 80: icon and edge stay at 3:1 over a white, a grey and a black world.
+
+A test compares the token names of the three themes (parity), and `Tests/check_mockups.py` compares them with `tools/mockup_lib.py`.
 
 ## 6. The Material 3 rules, adapted to AU
 
@@ -392,9 +411,10 @@ Every part of a widget uses a **role**, never a token picked by eye. An *on-...*
 | on surface / on surface variant | `text-1` / `text-2` | main text and icons / secondary text, inactive tab labels, icons |
 | *(AU and Accord)* | `text-3` | metadata (times, counts), never text one must read to act |
 | outline / outline variant | `outline` / `border` (dividers `border-subtle`) | edges of controls / dividers, outlined cards, the window |
-| primary / on primary | `accent` / `on-accent` | filled button, tab indicator, switch on, field focus |
+| primary / on primary | `accent` / `on-accent` | filled button, tab indicator |
+| *(Accord)* active control | `control-active`, with `surface-1` on it | switch on, chosen chip, segment and card, slider, focused field, open Select |
 | primary as text | `accent-text` | active tab label and icon, sorted column, text buttons, the active rail icon |
-| secondary container / on secondary container | `secondary-container` / `on-secondary-container` | selected filter chip, chosen segment, tonal button, chosen row |
+| secondary container / on secondary container | `secondary-container` / `on-secondary-container` | tonal button, chosen row |
 | tertiary | `accent-2` | the second colour of the title's gradient with effects on |
 | error / on error | `err` / `on-error` | errors, the badge of things to do |
 | inverse surface / inverse on surface | `inverse-surface` / `inverse-on-surface` | plain tooltip, snackbar |
@@ -404,11 +424,12 @@ Every part of a widget uses a **role**, never a token picked by eye. An *on-...*
 ### 6.2 State layers
 
 A **state layer** lies between the container and the content, in the **colour of the content**, at a fixed opacity: hover 8 %, focus 10 %,
-pressed 10 %, dragged 16 %. Disabled shows no layer: the content at 38 % and the container at 12 % of `text-1`. One layer at a time. A press
+pressed 10 %, dragged 16 %. Disabled shows no layer: the content at **55 %** and the container at 12 % of `text-1`, never the whole control faded.
+(Material 3 and Accord have 38 % for the content, which falls to 2.2:1 in Aurora; AU keeps 3:1, [#501](https://github.com/Finland6738/azeroth-unspoken/issues/501).) One layer at a time. A press
 also shrinks the control to 0.97 (`Motion.Press`) when animations are on. In code (Accord §9.2): `Theme.STATE`, `W.StateLayer(frame, token,
 opts)`, `W.SetState(layer, state)`, `W.TrackState(frame, layer)`; the layer of a texture whose opacity the state sets is registered with
 `Theme.Ink` (in the game `SetVertexColor`'s alpha and `SetAlpha` are one value). This replaces AU's white hover of UI-ECO, which does not show in
-Aurora, and gives a hover to every control that lacks one ([#507](https://github.com/Finland6738/azeroth-unspoken/issues/507)).
+Aurora, and gives a hover to every control that lacks one (UI-AC1 has `Theme.STATE`, `Theme.Ink` and the layer of `W.FlatButton`; the rest is UI-AC2: [#507](https://github.com/Finland6738/azeroth-unspoken/issues/507))).
 
 ### 6.3 Shapes
 
@@ -424,6 +445,11 @@ The M3 scale **0, 4, 8, 12, 16, 28, full** (`Theme.SHAPES`: `none`, `extra-small
 | 16 | the side sheet (the detail of a person) |
 | 28 | dialogs, the romance popup, the consents |
 | full | buttons, segmented buttons, badges, switches, the rail's state layer, the Speak button's disc |
+
+**Flat form controls: for UI-AC2.** Since 2026-12-02 Accord draws its fields, Selects, menus and choice chips as **flat boxes of radius 0** with four
+solid edges of whole physical pixels (Accord §9.3, its issue #436), because a soft 1-point ring falls between two pixels at a fractional scale. The table
+above is the older rule. UI-AC2 takes Accord's new one with its widgets unless the owner says otherwise (section 11, question 10). UI-AC1 changed
+only the colours of these edges, not their shape.
 
 ### 6.4 Type roles
 
@@ -453,7 +479,7 @@ Titles in capitals use the locale-aware `NS.Upper`, never `string.upper` on acce
   the narrator's 24-point icons sit in 32-point icon buttons.
 - **Tonal elevation**: levels are surface containers, not shadows. A **shadow** only for what floats: the main window, the narrator box and its
   history, menus, dialogs, rich tooltips, the side sheet, the popups.
-- **Lines** are one physical pixel (`Theme.Px`), never a texture scaled to a fraction ([#470](https://github.com/Finland6738/azeroth-unspoken/issues/470)).
+- **Lines** are one physical pixel (`Theme.Line`, measured again when the scale of the window or of the screen changes), never a texture scaled to a fraction ([#470](https://github.com/Finland6738/azeroth-unspoken/issues/470)).
 
 ### 6.6 Components
 
@@ -466,10 +492,10 @@ Titles in capitals use the locale-aware `NS.Upper`, never `string.upper` on acce
 | **Text button** | 40, padding 12 | label `accent-text`, no container | minor actions: Discard, Skip, Close next to an action |
 | **Danger** *(AU, kept from UI-ECO)* | as outlined | edge and label `err`, never a fill | an action that loses data, and the confirm of its Dialog |
 | **Icon button** | 40 (32 dense), icon 20 (24 in the narrator) | icon `text-2`, round state layer, a tooltip with its name | close, pause, history, hide, help |
-| **Filter chip** | 32, padding 16 (8 with an icon), icon 18 | off: edge `outline`, label `text-2`; on: `secondary-container`, no edge, **check mark** on the left, label `on-secondary-container`; radius 8 | the filters of Relationships (kind, label) |
-| **Segmented buttons** | 32 (40 outside toolbars), 1-point edge | the chosen segment `secondary-container` with a check; full shape; every segment keeps room for the check | exclusive **choices** of 2 to 5 short words: theme, fonts, colour vision, depth, literary forms; never navigation |
+| **Filter chip** | 32, padding 16 (8 with an icon), icon 18 | off: edge `outline`, label `text-2`; on: `control-active`, no edge, **check mark** on the left, label `surface-1`; radius 8 (Accord now: flat) | the filters of Relationships (kind, label) |
+| **Segmented buttons** | 32 (40 outside toolbars), 1-point edge | the chosen segment `control-active` with a check, both words in `surface-1`; full shape; every segment keeps room for the check | exclusive **choices** of 2 to 5 short words: theme, fonts, colour vision, depth, literary forms; never navigation |
 | **Select** (menu) | field 32, menu 112 to 280 wide (as wide as its field), rows 32, at most 5 rows then a scroll bar | `surface-2`, radius 4, shadow; the chosen item checked | a choice of more than five or of long words: language, chat mode, channel, pause, reading speed, combat, name; replaces the buttons that cycle forward ([#491](https://github.com/Finland6738/azeroth-unspoken/issues/491)) |
-| **Text field** | 40 (36 dense), radius 4 | edge `outline`, at focus 2 points `accent` (`rr_ring2_4`) | search, a note, a name, the proposal editor (with its byte counter) |
+| **Text field** | 40 (36 dense), radius 4 | edge `outline`, at focus 2 points `control-active` (`rr_ring2_4`) | search, a note, a name, the proposal editor (with its byte counter) |
 | **Text area** | as the text field, several lines | the same | a longer note; the read-only export box with Ctrl+C |
 | **Card** | padding 16, radius 12; a title in title medium with its icon in `accent-text` | filled `surface-1`, outlined `bg` + `border`; the light line on top in dark themes | the groups of a page (Settings, Soul, Info) |
 | **Table** (DataTable) | rows 32 (36 with a button, 44 with two lines), header 32 | header `surface-2` radius 8, label medium `text-3`, sorted column `accent-text` with an arrow; hover layer 8 % of `text-1`; chosen row `secondary-container` | every list with columns (section 6.7) |
@@ -478,8 +504,8 @@ Titles in capitals use the locale-aware `NS.Upper`, never `string.upper` on acce
 | **Plain tooltip** | at least 24 high, padding 8 | `inverse-surface` / `inverse-on-surface`, radius 4, body small | one short line: an icon's name, a hint |
 | **Rich tooltip** | padding 16 | `surface-3`, radius 12, shadow; title `accent-text` | several lines: the Speak button, a row of the journal |
 | **Badge** | small: a 6-point dot; large: 16 high, padding 4, at most 34 wide | `err` / `on-error`, full shape | things to do (people waiting); a status label (Paused, a source) is the same widget in its tone at 16 % with the word |
-| **Switch** | track 40 × 20 in a 40 × 32 click area; handle 12 off, 14 on | on: track `accent`, handle `on-accent`; off: track `raised`, edge 2 `outline`; the whole `pill`, never 9-sliced; the word *on* or *off* next to it | every on/off setting, one way only ([#493](https://github.com/Finland6738/azeroth-unspoken/issues/493)) |
-| **Slider** | track 4, handle 20, value in mono `accent-text`, "-" and "+" | track `outline`, filled part `accent` | intensity, opacity, the soul's traits |
+| **Switch** | track 40 × 20 in a 40 × 32 click area; handle 12 off, 14 on | on: track `control-active`, handle `surface-1`; off: track `raised`, edge 2 `outline`; the whole `pill`, never 9-sliced; the word *on* or *off* next to it | every on/off setting, one way only ([#493](https://github.com/Finland6738/azeroth-unspoken/issues/493)) |
+| **Slider** | track 4, handle 20, value in mono `accent-text`, "-" and "+" | track a thin line in `outline`, filled part three times as thick in `control-active`: no two colours are 3:1 from each other and from the window in Aurora, so the thickness tells them apart (#501) | intensity, opacity, the soul's traits |
 | **Progress bar** (ThinBar) | track 4 | `accent` (or a voice) on `surface-3` | the narrator's time line, the number of traits chosen |
 | **Snackbar** | 380 × 48, radius 4 | `inverse-surface` / `inverse-on-surface`; no coloured tone mark | the result of an action (section 6.9) |
 | **Skeleton** | as the content | `surface-3`, radius 4, a slow pulse (still with animations off) | a page while its rows are built (the journal of a long-lived character) |
@@ -653,7 +679,7 @@ data and every action stay in Relationships > List and People met). Section 11 a
 
 Owner decision 3 of 2026-12-08: **exactly as Accord** (Accord §10). A setting apart from the theme, *Settings → Appearance → Colour vision*,
 saved per account (`ui.vision`), applied at once without `/reload`: `Theme.ApplyVision` repaints every registered region and the pages redraw
-the cues in their texts (an event `VISION_CHANGED`, on AU's `Config:OnChange` and `Theme.OnChange`).
+the cues in their texts (AU has no event for it: the listeners of `Config:OnChange` and `Theme.OnChange` do it).
 
 | Mode | For | Success | Warning | Error |
 |---|---|---|---|---|
@@ -663,30 +689,31 @@ the cues in their texts (an event `VISION_CHANGED`, on AU's `Config:OnChange` an
 
 - **Only the tokens that carry a meaning** change (`Theme.VISION_TOKENS`). In AU these are **`ok`, `warn` and `err`**: the states of badges,
   of a result, of the byte counter, of a locked tab. AU has no quest levels, recipe colours or graph, so Accord's other vision tokens do not
-  exist here. Backgrounds, texts, accent, borders and **the voices** stay as the theme has them: a voice is told by its written label, its
-  accent bar and, for the inner voice, its typeface (#186), as a class colour in Accord is told by the class name; Character and NPC already
-  differ in lightness for a protanope (section 2.3).
+  exist here. Backgrounds, texts, accent, borders and **the voices** stay as the theme has them: a voice is told by its written label, by
+  **a filled icon of its own** (section 9.3) in the mark the player chose (section 10) and, for the inner voice, by its typeface (#186), as a class colour in
+  Accord is told by the class name. The colour alone is not enough: simulated, Narrator and inner voice are 2.8 apart (CIEDE2000) for a deuteranope in
+  Nebula and Accord, and NPC and romance 2.9 for a protanope in Aurora (`tools/check_colour_vision.py --voices`).
 - **Normal is the theme, exactly**: no colour and no cue changes. A test checks it token by token.
 - **Accord's palettes**, `Theme.vision[theme][mode]`, read by `Theme.Color(token, theme, mode)` before the theme:
 
 | Theme | Red-green: `ok` / `warn` / `err` | Blue-yellow: `ok` / `warn` / `err` |
 |---|---|---|
-| Nebula | `#0C7CF4` / `#FBC837` / `#C66D54` | `#19EBBF` / `#FAA7DE` / `#FE330B` |
-| Aurora | `#065BB5` / `#7D4D05` / `#975D4E` | `#146350` / `#9F0F80` / `#C82708` |
-| Accord | `#3C91FD` / `#FBC837` / `#D67A62` | `#19EBBF` / `#F44BC9` / `#FF5F43` |
+| Nebula | `#268AF5` / `#FBC837` / `#CA765F` | `#19EBBF` / `#FAA7DE` / `#FE431E` |
+| Aurora | `#065BB5` / `#7D4D05` / `#845144` | `#146350` / `#9F0F80` / `#B12307` |
+| Accord | `#6DACFE` / `#FBC837` / `#DF9885` | `#19EBBF` / `#F77FD9` / `#FF8773` |
 
 - **How they were chosen** (Accord §10.2): from the owner's hues, by a search on an OKLCH grid, keeping WCAG contrast (text 4.5:1 on the
   surfaces and on `secondary-container`, `on-error` 4.5:1 on `err`, in Aurora also the 16 % badge) and a CIEDE2000 distance of at least 10
   between the three states, with normal vision and with the deficiency simulated (Machado, Oliveira and Fernandes 2009, severity 1, linear RGB).
-  UI-AC1 ports `tools/check_colour_vision.py` (for the three states) into AU's checks, and `Tests/TestTheme.lua` checks contrast in every
-  theme × mode.
+  `tools/check_colour_vision.py` (Accord's, for the three states; `Tests/check_theme_colors.py` runs it) repeats the simulation: the closest pair is
+  10.9 apart (Aurora, red-green). `Tests/TestTheme.lua` checks contrast in every theme × mode.
 - **Never colour alone** (Accord §10.3). In a deficiency mode (`Theme.VisionOn()`) a state has a second cue, a shape in its colour before the
   text: a check (`check`) for `ok`, a triangle (`warning`) for `warn`, a cross (`close`) for `err` (`Theme.Cue(token)`, `Theme.WithCue(token,
   text)`; empty in Normal). AU's places where a state is coloured all carry words already (the badges, the byte counter's "(cut)", the locked tab's
   sentence, the chosen option of a story): the cue is added in front of them; none read by colour alone.
-- A result line (`W.Say`) begins with its tone's icon in every mode (`check_circle`, `warning`, `error`), as in Accord.
+- *(UI-AC2)* A result line (`W.Say`) begins with its tone's icon in every mode (`check_circle`, `warning`, `error`), as in Accord.
 
-This fixes [#500](https://github.com/Finland6738/azeroth-unspoken/issues/500).
+With the icon of each voice, this fixes [#500](https://github.com/Finland6738/azeroth-unspoken/issues/500).
 
 ## 9. Widgets and media to add or change
 
@@ -742,6 +769,9 @@ Not ported: `LineChart`, `Provenance`, `ClassMark`, `PaintName`, the notice butt
 The existing `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256`, the logos
 and the fonts stay.
 
+UI-AC1 made them: the rounded shapes and rings come out of `tools/make_media.py` byte for byte equal to Accord's, and the pill is copied. No widget
+uses the new ones yet, so nothing more is loaded at login; they are 213 KB on disk.
+
 ### 9.3 The icons: AU's old names and their Material Symbols
 
 The atlas holds every icon of section 7 and these, for the code that names the old sheet (`Assets.icons`) and the emote wheel
@@ -773,6 +803,11 @@ The atlas holds every icon of section 7 and these, for the code that names the o
 | `edit` | `edit` | | `calendar` | `calendar_month` |
 | `clock` | `schedule` | | `user` / `users` | `person` / `group` |
 
+**The voices of the narrator** (UI-AC1, owner's request of 2026-12-14) have **filled** Material Symbols already: narrator `menu_book`, inner voice
+`visibility`, character `person`, NPC `forum`, Bard `music_note`, romance `favorite`. They are six cells of 48 pixels in a small sheet of their own,
+`Media/voices.tga` (256 × 128, 131 KB in memory, made by `tools/make_voice_icons.py` from the same pinned font as Accord's atlas, `Assets.VoiceCoords`),
+because the old sheet has 16-pixel cells. UI-AC2 moves them into the atlas and removes this sheet.
+
 New for AU's pages and actions (section 7): `handshake`, `psychology`, `auto_stories`, `queue_music`, `push_pin`, `delete_sweep`,
 `person_add`, `person_off`, `person_search`, `list`, `tune`, `palette`, `record_voice_over`, `extension`, `privacy_tip`, `restart_alt`,
 `keyboard`, `forum`, `school`, `pause`, `play_arrow`, `visibility_off`, `file_export`, `location_on`, `history`, `south_east`, `help`,
@@ -783,7 +818,10 @@ this table; UI-AC4 may choose closer glyphs for a group (for example `bedtime` f
 
 **Settings** (account, `AzerothUnspokenDB.settings.ui`, as UI-ECO's): `ui.theme` gains `accord` (`nebula` | `aurora` | `accord`, default
 `nebula`); `ui.vision` (`normal` | `rg` | `by`, default `normal`); `ui.railLabels` (default `false`). `ui.neon`, `ui.animations`,
-`ui.fontSource` and `ui.windowScale` stay. **Per character** (`AzerothUnspokenCharacterDB`): the main window's centre and size (in `windows`,
+`ui.fontSource` and `ui.windowScale` stay. `ui.narrator.voiceMark` (`bar` | `small` | `large` | `band`, default `bar`; owner, 2026-12-14) is
+how the narrator box marks the voice: the bar along the left edge with the icon before the name; a 24-point square beside the name; a 40-point
+square beside the text; a band of 52 as tall as the box, above its buttons. The square and the band have the voice's colour, opaque, with the icon in
+`bg` on it (4.5:1 or more in every theme, whatever the world behind). **Per character** (`AzerothUnspokenCharacterDB`): the main window's centre and size (in `windows`,
 under its global name), its last page and the tables' sort order. `Config:Merge` adds the new keys and `Config:Validate` brings a wrong value back
 to its default; the schema version does not change, as in UI-2. Nothing else of the saved data, no phrase data, no phrase id and no pack format
 changes (issue #532, rules).
@@ -791,7 +829,7 @@ changes (issue #532, rules).
 | Step | What | Pull request | Status |
 |---|---|---|---|
 | UI-AC0 | ADR 0064, sections 4 to 11 of this spec and its Italian twin (the ROADMAP section "UI-AC" is written by the parent session from this pull request). Docs only | this one | done (docs only; nothing to verify in game) |
-| UI-AC1 | Theme: the Accord theme and Accord's values, `outline` and the M3 roles in the three themes, the voices in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (12-point floor), the media of section 9.2 (not the atlas), colour vision (`ui.vision`, `Theme.vision`, cues, the check tool), switching without `/reload`; tests of token parity, contrast and the vision palettes | | |
+| UI-AC1 | Theme: the Accord theme and Accord's values, `outline` and the M3 roles in the three themes, the voices in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (12-point floor), the media of section 9.2 (not the atlas), colour vision (`ui.vision`, `Theme.vision`, cues, the check tool), switching without `/reload`; tests of token parity, contrast and the vision palettes | [#561](https://github.com/Finland6738/azeroth-unspoken/pull/561) | done: all of it, plus `control-active`, an icon per voice, `Narrator:Ink` for everything on the translucent box, disabled controls, the choice of the voice's mark with filled icons, edges in `outline`, the slider, the opaque badge, `Theme.Line`, capitals with accents, fonts that follow the setting; issues #385, #470, #499, #500 and #501. **Not tried in the client** (section 11) |
 | UI-AC2 | Widgets on Accord's kit (section 9.1) and the `symbols.tga` atlas with its tool, licence and credits, `docs/specs/ui-icons.md`; every existing view still opens; offline tests updated | | |
 | UI-AC3 | Shell: `AzerothUnspokenWindow`, the rail and the tab row, the destinations of section 7.4, full-width Settings pages, the client's canvas in one column, commands and key bindings of section 7.6, positions moved | | |
 | UI-AC4 | The separate pieces of section 7.5 on the new kit: narrator and history, Speak button, NPC dialogue, wizard and consents, romance popup, emote wheel | | |
@@ -799,7 +837,7 @@ changes (issue #532, rules).
 
 ## 11. Not verified in the client, and open questions
 
-This part of the spec is documentation only: **nothing of it has been tried in the game client.** To try in game before trusting the details
+**Nothing of this part has been tried in the game client**, UI-AC1 included. To try in game before trusting the details
 (each step repeats its own list):
 
 - the **Accord theme** on screen (its colours were chosen from Accord's logo, never seen in AU's views), and the three themes switching without
@@ -813,11 +851,13 @@ This part of the spec is documentation only: **nothing of it has been tried in t
 - the **snackbar** pausing under the mouse; the **side sheet**; the **sheet** pages of a story and a song;
 - **colour vision**: the palettes on the real screen, the cue icons inside a line of text (`|T...|t`, size and alignment);
 - the move of the saved **window positions** to the main window;
-- the voice colours of the Accord theme over real scenes, and its narrator floor of 0.62.
+- the voice colours of the Accord theme over real scenes, and its narrator floor of 0.62;
+- the **four marks of the voice** (UI-AC1): the filled icons of `voices.tga` at 16, 24 and 28 points, the corners of the band, a long text beside the large
+  square.
 
 **Open questions for the owner** (each step may proceed with the proposal written here):
 
-1. **The voices in the Accord theme**: Nebula's values (proposal, section 5.1), or voices of its own for the teal and gold theme?
+1. **The voices in the Accord theme**: built with Nebula's values in UI-AC1 (section 5.1). Voices of its own for the teal and gold theme?
 2. **The journal's tabs Relationships and People met**: drop them, since the Relationships destination is one click away (proposal, section
    7.4), or keep them as pages of Journal?
 3. **Soul**: one page with two cards (proposal), or two tabs (*Traits*, *Topics to avoid*)?
@@ -829,3 +869,5 @@ This part of the spec is documentation only: **nothing of it has been tried in t
 7. **The main window's default size** (1040 × 700, minimum 760 × 520): fine beside the narrator on the owner's screen?
 8. **New key bindings** for Relationships, Soul and Settings (section 7.6): wanted, or the commands and the rail are enough?
 9. **The narrator's time line**: 2 points as today, or Accord's 4?
+10. **Flat form controls** (section 6.3): Accord's fields, Selects and chips are now square, with solid edges. Follow it in UI-AC2 (proposal), or keep the
+    rounded ones?

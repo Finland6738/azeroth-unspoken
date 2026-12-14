@@ -8,7 +8,7 @@ widgets and windows. Pure Python: the generators are docs/design/mockups/tools/b
 tools/build_assets.py (assets/) and tools/make_mockups.py (docs/specs/mockups/).
 
 Rules of every picture:
-- THEMES below must equal Theme.lua token by token, in both themes (Tests/check_mockups.py proves it).
+- THEMES below must equal Theme.lua token by token, in the three themes, and VISION its Theme.vision (Tests/check_mockups.py proves it).
 - 1 CSS pixel = 1 unit of UIParent; positions follow the SetPoint/SetSize calls of AzerothUnspoken/UI/.
 - Every visible text of the interface comes from the locale files (L()), never typed here; sample data (names, memories)
   is invented and marked as such by the generators.
@@ -28,8 +28,9 @@ ADDON = os.path.join(ROOT, "AzerothUnspoken")
 
 # ---- tokens: UI/Theme.lua Theme.TOKENS and Theme.themes, the same values ---------------------------------------------
 TOKENS = ["bg", "surface-1", "surface-2", "surface-3", "raised", "border-subtle", "border", "border-strong",
-          "text-1", "text-2", "text-3", "on-accent", "accent", "accent-hover", "accent-text", "accent-2", "neon", "neon-core",
+          "outline", "control-active", "text-1", "text-2", "text-3", "on-accent", "accent", "accent-hover", "accent-text", "accent-2", "neon", "neon-core",
           "ok", "warn", "err", "highlight", "scrim", "grad-1", "grad-2", "grad-3", "grad-4",
+          "secondary-container", "on-secondary-container", "inverse-surface", "inverse-on-surface", "on-error",
           "voice-narrator", "voice-inner", "voice-character", "voice-npc", "voice-bard", "voice-romance"]
 
 THEMES = {
@@ -41,6 +42,9 @@ THEMES = {
         "neon": "#C45BC4", "neon-core": "#9A2A9A", "ok": "#46C28F", "warn": "#F2B33D", "err": "#FF6369",
         "highlight": "rgba(255,255,255,0.06)", "scrim": "rgba(5,2,10,0.72)",
         "grad-1": "#FC8C46", "grad-2": "#EE4662", "grad-3": "#9A2A9A", "grad-4": "#702AA8",
+        "outline": "#6D637D", "control-active": "#2EC4A6",
+        "secondary-container": "#3B2A52", "on-secondary-container": "#EBDDF8", "inverse-surface": "#E9E2F0",
+        "inverse-on-surface": "#251B30", "on-error": "#3D0509",
         "voice-narrator": "#C4B0FF", "voice-inner": "#7FD4FF", "voice-character": "#FFE08A", "voice-npc": "#5BBF66",
         "voice-bard": "#FF8FB8", "voice-romance": "#FF7F6E",
     },
@@ -49,15 +53,38 @@ THEMES = {
         "border-subtle": "rgba(11,27,43,0.07)", "border": "rgba(11,27,43,0.13)", "border-strong": "rgba(11,27,43,0.24)",
         "text-1": "#0B1B2B", "text-2": "#3C4E60", "text-3": "#526476", "on-accent": "#FFFFFF",
         "accent": "#0054B6", "accent-hover": "#003F8A", "accent-text": "#0054B6", "accent-2": "#00766C",
-        "neon": "#008F84", "neon-core": "#009A9A", "ok": "#1B7A50", "warn": "#8F5B00", "err": "#C0262D",
+        "neon": "#008F84", "neon-core": "#009A9A", "ok": "#176A46", "warn": "#835300", "err": "#B02329",
         "highlight": "rgba(255,255,255,0.6)", "scrim": "rgba(11,27,43,0.45)",
         "grad-1": "#0054B6", "grad-2": "#007EA8", "grad-3": "#00A89A", "grad-4": "#70C446",
+        "outline": "#748493", "control-active": "#00695F",
+        "secondary-container": "#C8DAF0", "on-secondary-container": "#0A2A4F", "inverse-surface": "#24303D",
+        "inverse-on-surface": "#EEF3F7", "on-error": "#FFFFFF",
         "voice-narrator": "#4B2BB3", "voice-inner": "#005F8F", "voice-character": "#935E00", "voice-npc": "#0E5A28",
         "voice-bard": "#9C1F5E", "voice-romance": "#A3301F",
     },
+    "accord": {
+        "bg": "#04171A", "surface-1": "#0A2327", "surface-2": "#102E31", "surface-3": "#16393B", "raised": "#1D4546",
+        "border-subtle": "rgba(232,243,236,0.08)", "border": "rgba(232,243,236,0.14)", "border-strong": "rgba(232,243,236,0.26)",
+        "text-1": "#E8F3EC", "text-2": "#BFD6CB", "text-3": "#8FB0A3", "on-accent": "#261C00",
+        "accent": "#D9B54E", "accent-hover": "#E8CB72", "accent-text": "#D9B54E", "accent-2": "#4FBF8E",
+        "neon": "#7DE8B5", "neon-core": "#3FB07F", "ok": "#5CCB8D", "warn": "#F2B33D", "err": "#FF877C",
+        "highlight": "rgba(255,255,255,0.06)", "scrim": "rgba(1,10,12,0.72)",
+        "grad-1": "#D9B54E", "grad-2": "#9FE3A8", "grad-3": "#4FBF8E", "grad-4": "#1F7A64",
+        "outline": "#65867F", "control-active": "#3DD9BA",
+        "secondary-container": "#3D4426", "on-secondary-container": "#F1E7BE", "inverse-surface": "#DDEBE3",
+        "inverse-on-surface": "#10292A", "on-error": "#3D0702",
+        "voice-narrator": "#C4B0FF", "voice-inner": "#7FD4FF", "voice-character": "#FFE08A", "voice-npc": "#5BBF66",
+        "voice-bard": "#FF8FB8", "voice-romance": "#FF7F6E",
+    },
 }
-THEME_NAMES = {"nebula": "Nebula", "aurora": "Aurora"}
-DARK = {"nebula": True, "aurora": False}
+# Theme.vision: theme -> mode -> (ok, warn, err)
+VISION = {
+    "nebula": {"rg": ("#268AF5", "#FBC837", "#CA765F"), "by": ("#19EBBF", "#FAA7DE", "#FE431E")},
+    "aurora": {"rg": ("#065BB5", "#7D4D05", "#845144"), "by": ("#146350", "#9F0F80", "#B12307")},
+    "accord": {"rg": ("#6DACFE", "#FBC837", "#DF9885"), "by": ("#19EBBF", "#F77FD9", "#FF8773")},
+}
+THEME_NAMES = {"nebula": "Nebula", "aurora": "Aurora", "accord": "Accord"}
+DARK = {"nebula": True, "aurora": False, "accord": True}
 VOICE_TOKENS = {"narrator": "voice-narrator", "inner": "voice-inner", "character": "voice-character", "npc": "voice-npc", "bard": "voice-bard", "romance": "voice-romance"}
 
 
@@ -92,8 +119,9 @@ FAMILY = {"display": "'AU Orbitron', 'Bahnschrift', sans-serif", "text": "'AU Ou
           # the inner voice: the client's Arial Narrow (Fonts\\ARIALN.TTF, #186), not shipped by the addon
           "inner": "'Arial Narrow', 'Roboto Condensed', Arial, sans-serif"}
 # id -> (family, weight, size)
-FONTS = {"Display": ("display", 700, 22), "DisplaySmall": ("display", 700, 15), "H1": ("text", 600, 16),
-         "H2": ("text", 600, 14), "Body": ("text", 400, 13), "BodyMedium": ("text", 500, 13), "Small": ("text", 400, 12),
+FONTS = {"Display": ("display", 700, 22), "DisplaySmall": ("display", 700, 15), "TitleLarge": ("text", 600, 18),
+         "H1": ("text", 600, 16),
+         "H2": ("text", 600, 14), "BodyLarge": ("text", 400, 14), "Body": ("text", 400, 13), "BodyMedium": ("text", 500, 13), "Small": ("text", 400, 12),
          "Eyebrow": ("text", 500, 12), "Th": ("text", 600, 12), "Tab": ("text", 500, 14), "Button": ("text", 500, 13),
          "Mono": ("mono", 400, 13), "MonoMedium": ("mono", 500, 13), "MonoSmall": ("mono", 400, 12)}
 
@@ -118,7 +146,8 @@ def asset(rel):
 
 
 LOGO = "assets/logo-source.webp"
-NEBULA_LOGO = {"nebula": "assets/nebula/nebula-logo-dark.png", "aurora": "assets/nebula/nebula-logo-light.png"}
+NEBULA_LOGO = {"nebula": "assets/nebula/nebula-logo-dark.png", "accord": "assets/nebula/nebula-logo-dark.png",
+               "aurora": "assets/nebula/nebula-logo-light.png"}
 
 # ---- the interface texts: Interface.lua and *UI.lua (English in AzerothUnspoken/Data/enUS, every other language in
 # AzerothUnspoken_<lang>/Interface, ADR 0063), read with the real NS:RegisterLanguage ---------------------------------------
@@ -221,8 +250,23 @@ def token_vars(theme):
     return "".join(f"--{k}:{v};" for k, v in THEMES[theme].items())
 
 
+def vision_vars(theme, mode):
+    """The states of a colour-vision mode, as a style to put on the element that has the theme ("" for normal)."""
+    return "".join(f"--{k}:{v};" for k, v in zip(("ok", "warn", "err"), VISION[theme][mode])) if mode != "normal" else ""
+
+
+CUES = {"ok": "check", "warn": "warn", "err": "cross"}
+
+
+def cue(tone, mode="normal", size=12):
+    """Theme.Cue: the icon of a state before its words, in a colour-vision mode only."""
+    if mode == "normal" or tone not in CUES:
+        return ""
+    return f'<span style="display:inline-flex;vertical-align:-2px;margin-right:4px">{icon(CUES[tone], size, tone, 2.6)}</span>'
+
+
 def css():
-    """The stylesheet of every page: the two themes (a page or a window picks one with data-theme), the fonts, the
+    """The stylesheet of every page: the three themes (a page or a window picks one with data-theme), the fonts, the
     widgets. Written once into the folder of the pages (docs/design/mockups/mockups.css)."""
     faces = "\n".join(f"@font-face {{ font-family: {fam!r}; src: url('{asset('AzerothUnspoken/Media/Fonts/' + f)}'); "
                       f"font-weight: {w}; }}".replace('"', "'") for fam, f, w in FONT_FILES)
@@ -231,6 +275,7 @@ def css():
 {faces}
 :root, [data-theme="nebula"] {{ {token_vars("nebula")} --glow-a: .35; --shadow: 0 24px 60px -20px rgba(0,0,0,.75); }}
 [data-theme="aurora"] {{ {token_vars("aurora")} --glow-a: 0; --shadow: 0 18px 40px -18px rgba(11,27,43,.35); }}
+[data-theme="accord"] {{ {token_vars("accord")} --glow-a: .35; --shadow: 0 24px 60px -20px rgba(0,0,0,.75); }}
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 body {{ background: #0d0a12; font: 400 13px/1.25 {FAMILY['text']}; color: var(--text-1); }}
 .stage {{ position: relative; overflow: hidden; color: var(--text-1); font: 400 13px/1.25 {FAMILY['text']}; }}
@@ -262,10 +307,10 @@ body {{ background: #0d0a12; font: 400 13px/1.25 {FAMILY['text']}; color: var(--
 .tbar {{ position: absolute; left: 0; right: 0; top: -16px; height: 52px; border-radius: 12px; background: var(--surface-1); z-index: 2; }}
 .tbar::after {{ content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 1px; background: var(--border-subtle); }}
 .tbar .logo {{ position: absolute; left: 14px; top: 10px; width: 32px; height: 32px; border-radius: 50%;
-  box-shadow: 0 0 16px rgba(252,126,70,var(--glow-a)); }}
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) calc(var(--glow-a) * 100%), transparent); }}
 .tbar .ttl {{ position: absolute; left: 58px; top: 10px; white-space: pre; overflow: hidden; color: var(--text-1);
   text-transform: uppercase; }}
-[data-theme="nebula"] .tbar .ttl, .tbar .ttl.glow {{ text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 45%, transparent); }}
+[data-theme="nebula"] .tbar .ttl, [data-theme="accord"] .tbar .ttl, .tbar .ttl.glow {{ text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 45%, transparent); }}
 [data-theme="aurora"] .tbar .ttl {{ text-shadow: none; }}
 .tbar .sub {{ position: absolute; left: 58px; top: 33px; white-space: pre; color: var(--text-3); }}
 .tbar .x {{ position: absolute; right: 12px; top: 12px; width: 28px; height: 28px; border-radius: 8px; display: grid;
@@ -273,40 +318,42 @@ body {{ background: #0d0a12; font: 400 13px/1.25 {FAMILY['text']}; color: var(--
 .tbar .x.hover {{ background: var(--surface-3); color: var(--text-1); }}
 .tbar .status {{ position: absolute; right: 50px; top: 14px; }}
 .win > .body {{ position: absolute; inset: 0; }}
-/* ---- W.FlatButton: primary | secondary | ghost | neon | danger | text (radius 8; hover 8 % white, pressed 12 %) ---- */
+/* ---- W.FlatButton: primary | secondary | ghost | neon | danger | text (radius 8; hover 8 % of the label's colour, pressed 10 %) ---- */
 .fb {{ position: absolute; display: flex; align-items: center; justify-content: center; border-radius: 8px; white-space: pre;
   font: 500 13px/1 {FAMILY['text']}; color: var(--text-1); border: 1px solid transparent; }}
 .fb.inline {{ position: relative; }}
-.fb.secondary {{ background: var(--surface-3); border-color: var(--border); }}
+.fb.secondary {{ background: var(--surface-3); border-color: var(--outline); }}
 .fb.primary {{ background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: var(--on-accent);
-  box-shadow: 0 0 18px rgba(252,126,70,calc(var(--glow-a) * .85)); }}
+  box-shadow: 0 0 18px color-mix(in srgb, var(--accent) calc(var(--glow-a) * 85%), transparent); }}
 .fb.ghost {{ color: var(--text-2); }}
 .fb.ghost.hover, .fb.ghost.sel {{ background: var(--surface-3); }}
 .fb.neon {{ background: var(--surface-1); border-color: var(--neon); box-shadow: 0 0 16px color-mix(in srgb, var(--neon) calc(var(--glow-a) * 140%), transparent); }}
 .fb.danger {{ color: var(--err); border-color: var(--err); }}
-.fb.danger.armed {{ background: var(--err); color: var(--on-accent); }}
+.fb.danger.armed {{ background: var(--err); color: var(--on-error); }}
 .fb.text {{ justify-content: flex-start; padding-left: 2px; color: var(--accent-text); }}
 .fb.text.hover {{ color: var(--accent-hover); }}
 .fb.sel {{ border-color: var(--accent); }}
 .fb.sel.ghost, .fb.sel.secondary {{ color: var(--text-1); }}
 .fb.sel::after {{ content: ""; position: absolute; left: 6px; right: 6px; bottom: 2px; height: 2px; background: var(--accent); }}
-.fb.hover:not(.text)::before {{ content: ""; position: absolute; inset: -1px; border-radius: 8px; background: rgba(255,255,255,.08); }}
-.fb.disabled {{ opacity: .45; }}
+.fb.hover:not(.text)::before {{ content: ""; position: absolute; inset: -1px; border-radius: 8px; background: currentColor; opacity: .08; }}
+.fb.disabled {{ color: color-mix(in srgb, var(--text-1) 55%, transparent); }}
+.fb.disabled:not(.ghost):not(.text) {{ background: color-mix(in srgb, var(--text-1) 12%, transparent); box-shadow: none;
+  border-color: color-mix(in srgb, var(--text-1) 12%, transparent); }}
 .fb .key {{ color: inherit; opacity: .8; margin-left: 6px; font: 400 12px/1 {FAMILY['mono']}; }}
 .fb.clipped .lbl {{ overflow: hidden; text-overflow: clip; max-width: calc(100% - 8px); }}
-/* ---- W.Badge (24 high, a pill of the tone at 16 % dark / 12 % light), W.Chip (28, a ring; filled when chosen) ---- */
+/* ---- W.Badge (24 high, a pill of the tone at 16 % on an opaque surface-1), W.Chip (28, an edge in outline; filled in control-active when chosen) ---- */
 .badge {{ display: inline-flex; align-items: center; justify-content: center; height: 24px; min-width: 24px; padding: 0 10px;
   border-radius: 12px; font: 600 12px/1 {FAMILY['text']}; white-space: pre; --tone: var(--text-2); color: var(--tone);
-  background: color-mix(in srgb, var(--tone) 16%, transparent); }}
-[data-theme="aurora"] .badge {{ background: color-mix(in srgb, var(--tone) 12%, transparent); }}
+  background: color-mix(in srgb, var(--tone) 16%, var(--surface-1)); }}
+.badge.ringed {{ box-shadow: inset 0 0 0 1px var(--tone); }}
 .badge.accent {{ --tone: var(--accent-text); }} .badge.ok {{ --tone: var(--ok); }} .badge.warn {{ --tone: var(--warn); }}
 .badge.err {{ --tone: var(--err); }}
 .badge.abs {{ position: absolute; }}
 .chip {{ position: absolute; display: flex; align-items: center; justify-content: center; gap: 8px; height: 28px; padding: 0 14px;
-  border-radius: 14px; border: 1px solid var(--border); color: var(--text-2); font: 500 13px/1 {FAMILY['text']}; white-space: pre; }}
+  border-radius: 14px; border: 1px solid var(--outline); color: var(--text-2); font: 500 13px/1 {FAMILY['text']}; white-space: pre; }}
 .chip.inline {{ position: relative; }}
-.chip.hot {{ background: var(--surface-2); border-color: var(--border-strong); }}
-.chip.on {{ background: var(--accent); border-color: var(--accent); color: var(--on-accent); }}
+.chip.hot {{ background: var(--surface-2); border-color: var(--text-2); }}
+.chip.on {{ background: var(--control-active); border-color: var(--control-active); color: var(--surface-1); }}
 /* ---- W.Tabs (44 high, label Tab text-3, the chosen one text-1 with a 2 unit accent bar inset 8) ---- */
 .tabs {{ position: absolute; height: 44px; display: flex; gap: 4px; align-items: stretch; }}
 .tabs::after {{ content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--border-subtle); }}
@@ -314,48 +361,48 @@ body {{ background: #0d0a12; font: 400 13px/1.25 {FAMILY['text']}; color: var(--
   min-width: var(--tab-min, 64px); font: 500 14px/1 {FAMILY['text']}; color: var(--text-3); white-space: pre; }}
 .tab.on {{ color: var(--text-1); }}
 .tab.on::after {{ content: ""; position: absolute; left: 8px; right: 8px; bottom: 0; height: 2px; background: var(--accent); z-index: 1; }}
-/* ---- W.Segmented (32 high, surface-2 radius 12, the chosen item raised with a border-strong ring) ---- */
+/* ---- W.Segmented (32 high, surface-2 radius 12, the chosen item raised with a ring in control-active) ---- */
 .seg {{ position: absolute; height: 32px; display: flex; gap: 0; padding: 4px; border-radius: 12px; background: var(--surface-2);
-  border: 1px solid var(--border); }}
+  border: 1px solid var(--outline); }}
 .seg.inline {{ position: relative; }}
 .seg span {{ display: flex; align-items: center; justify-content: center; min-width: 48px; height: 22px; padding: 0 12px;
   border-radius: 9px; font: 500 13px/1 {FAMILY['text']}; color: var(--text-3); white-space: pre; border: 1px solid transparent; }}
-.seg span.on {{ background: var(--raised); border-color: var(--border-strong); color: var(--text-1); }}
-/* ---- W.Switch (44 x 26), W.Slider (track 4, thumb 14, zero mark), W.ThinBar, W.EditBox, W.ChoiceList ---- */
-.sw {{ position: absolute; width: 44px; height: 26px; border-radius: 13px; background: var(--surface-3); border: 1px solid var(--text-3); }}
+.seg span.on {{ background: var(--raised); border-color: var(--control-active); color: var(--text-1); }}
+/* ---- W.Switch (44 x 26), W.Slider (a track of 2 in outline, a fill of 6 in control-active, thumb 14, zero mark), W.ThinBar, W.EditBox, W.ChoiceList ---- */
+.sw {{ position: absolute; width: 44px; height: 26px; border-radius: 13px; background: var(--surface-3); border: 1px solid var(--outline); }}
 .sw::after {{ content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--text-2); }}
-.sw.on {{ background: var(--accent); border-color: var(--accent); }} .sw.on::after {{ left: 21px; background: var(--on-accent); }}
+.sw.on {{ background: var(--control-active); border-color: var(--control-active); }} .sw.on::after {{ left: 21px; background: var(--surface-1); }}
 .slider {{ position: absolute; height: 16px; }}
-.slider .track {{ position: absolute; top: 6px; height: 4px; border-radius: 2px; background: var(--text-3); }}
-.slider .fill {{ position: absolute; top: 6px; height: 4px; border-radius: 2px; background: var(--accent); }}
+.slider .track {{ position: absolute; top: 7px; height: 2px; background: var(--outline); }}
+.slider .fill {{ position: absolute; top: 5px; height: 6px; background: var(--control-active); }}
 .slider .zero {{ position: absolute; top: 2px; width: 2px; height: 12px; background: var(--text-1); }}
 .slider .thumb {{ position: absolute; top: 1px; width: 14px; height: 14px; border-radius: 50%; background: var(--text-1);
   box-shadow: 0 0 0 1px rgba(0,0,0,.25); }}
 .thin {{ position: absolute; background: var(--border); overflow: hidden; }}
 .thin i {{ position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }}
 .edit {{ position: absolute; display: flex; align-items: center; padding: 0 8px; border-radius: 8px; background: var(--surface-2);
-  border: 1px solid var(--border); font: 400 13px/1.25 {FAMILY['text']}; color: var(--text-1); white-space: pre; overflow: hidden; }}
-.edit.focus {{ border-color: var(--accent); }}
+  border: 1px solid var(--outline); font: 400 13px/1.25 {FAMILY['text']}; color: var(--text-1); white-space: pre; overflow: hidden; }}
+.edit.focus {{ border-color: var(--control-active); }}
 .edit.multi {{ align-items: flex-start; padding: 8px; white-space: pre-wrap; }}
 .edit .ph {{ color: var(--text-3); }}
 .edit .sel {{ background: color-mix(in srgb, var(--accent) 35%, transparent); }}
 .edit .caret {{ display: inline-block; width: 1px; height: 15px; margin-left: 1px; background: var(--text-1); vertical-align: -3px; }}
-.choices {{ position: absolute; padding: 4px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }}
+.choices {{ position: absolute; padding: 4px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--outline); }}
 .choices .row {{ position: relative; height: 24px; display: flex; align-items: center; padding-left: 24px; border-radius: 8px;
   color: var(--text-2); font: 400 13px/1 {FAMILY['text']}; white-space: pre; }}
 .choices .row.on {{ background: var(--raised); color: var(--text-1); }}
-.choices .row.on::before {{ content: ""; position: absolute; left: 8px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }}
-/* ---- W.Section (surface-1 radius 12, title H2 at 16,14, a rule at 36), W.Card (selectable: raised + accent ring + marker) ---- */
+.choices .row.on::before {{ content: ""; position: absolute; left: 8px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--control-active); }}
+/* ---- W.Section (surface-1 radius 12, title H2 at 16,14, a rule at 36), W.Card (selectable: raised + a ring in control-active + marker) ---- */
 .section {{ position: absolute; border-radius: 12px; background: var(--surface-1); border: 1px solid var(--border-subtle);
   box-shadow: inset 0 1px 0 var(--highlight); }}
 .section > .st {{ position: absolute; left: 16px; right: 16px; top: 14px; white-space: pre; overflow: hidden; }}
 .section > .rule {{ position: absolute; left: 16px; right: 16px; top: 36px; height: 1px; background: var(--border-subtle); }}
 .card {{ position: absolute; border-radius: 12px; background: var(--surface-1); border: 1px solid var(--border-subtle);
   box-shadow: inset 0 1px 0 var(--highlight); }}
-.card.on {{ background: var(--raised); border-color: var(--accent); }}
+.card.on {{ background: var(--raised); border-color: var(--control-active); }}
 .card.hover {{ border-color: var(--border-strong); }}
 .card .mk {{ position: absolute; right: 12px; top: 12px; width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--text-3); }}
-.card.on .mk {{ border: 0; background: var(--accent); }}
+.card.on .mk {{ border: 0; background: var(--control-active); }}
 /* ---- W.DataTable (header 28 on surface-2 outside the list; rows 32 with a subtle rule; mono cells in accent-text) ---- */
 .dt {{ position: absolute; }}
 .dt .head {{ position: absolute; left: 0; right: 0; top: 0; height: 28px; border-radius: 8px; background: var(--surface-2); }}
@@ -395,10 +442,10 @@ body {{ background: #0d0a12; font: 400 13px/1.25 {FAMILY['text']}; color: var(--
 .client .scrollbar {{ position: absolute; width: 8px; border-radius: 4px; background: #2a2a2a; }}
 .client .scrollbar i {{ position: absolute; left: 0; right: 0; border-radius: 4px; background: #6a6a6a; }}
 .speak {{ position: absolute; width: 40px; height: 40px; }}
-.speak .disc {{ position: absolute; inset: 0; border-radius: 50%; background: var(--surface-1); border: 1px solid var(--border-strong);
+.speak .disc {{ position: absolute; inset: 0; border-radius: 50%; background: var(--surface-1); border: 1px solid var(--outline);
   display: grid; place-items: center; color: var(--text-1); }}
-.speak.on .disc {{ border: 2px solid var(--accent); box-shadow: 0 0 18px rgba(252,126,70,calc(var(--glow-a) * 1.4)); }}
-.speak.dim {{ opacity: .45; }}
+.speak.on .disc {{ border: 2px solid var(--accent); box-shadow: 0 0 18px color-mix(in srgb, var(--accent) calc(var(--glow-a) * 140%), transparent); }}
+.speak.dim {{ opacity: .9; }}
 /* ---- the design-system and comparison boards (docs/specs/mockups) ---- */
 .swatch {{ border-radius: 10px; border: 1px solid var(--border-subtle); overflow: hidden; font: 400 11px/1.3 {FAMILY['mono']}; }}
 .swatch > div {{ height: 30px; }}
@@ -462,6 +509,18 @@ def icon(name, size=16, token="currentColor", stroke=2):
             f'stroke-linecap="round" stroke-linejoin="round" style="flex:none;color:{color}">{ICONS[name]}</svg>')
 
 
+VOICES = ["narrator", "inner", "character", "npc", "bard", "romance"]   # the cells of voices.png (tools/make_voice_icons.py)
+
+
+def voice_icon(voice, size, token):
+    """The filled icon of a voice (Media/voices.tga: 256 x 128, cells of 48, 5 per row), tinted with `token`."""
+    i = VOICES.index(voice)
+    mask = (f"url('{asset('docs/design/mockups/voices.png')}') {-(i % 5) * size}px {-(i // 5) * size}px / "
+            f"{256 / 48 * size:.2f}px {128 / 48 * size:.2f}px no-repeat")
+    return (f'<span style="display:block;width:{size}px;height:{size}px;background:var(--{token});-webkit-mask:{mask};'
+            f'mask:{mask}"></span>')
+
+
 # ---- widgets ------------------------------------------------------------------------------------------------------------
 def text(s, font="Body", token="text-1", mode=None, upper=False, extra="", **pos):
     """A FontString made with Theme.NewText(parent, font, token). Without a width it stays on one line; mode='trunc' is
@@ -488,9 +547,9 @@ def button(label, w, h=24, kind="secondary", selected=False, armed=False, disabl
     return f'<div class="{" ".join(klass)}" style="{style(width=w, height=h, **pos)}"><span class="lbl">{wow(label)}</span>{k}</div>'
 
 
-def badge(label, tone="neutral", **pos):
-    klass = "badge" + ("" if tone == "neutral" else " " + tone) + (" abs" if pos else "")
-    return f'<span class="{klass}" style="{style(**pos)}">{wow(label)}</span>'
+def badge(label, tone="neutral", ringed=False, vision="normal", **pos):
+    klass = "badge" + ("" if tone == "neutral" else " " + tone) + (" abs" if pos else "") + (" ringed" if ringed else "")
+    return f'<span class="{klass}" style="{style(**pos)}">{cue(tone, vision)}{wow(label)}</span>'
 
 
 def chip(label, selected=False, hot=False, h=28, arrow=False, inline=False, font=None, **pos):
@@ -517,7 +576,7 @@ def switch(on, **pos):
 
 
 def slider(value, lo, hi, width, inset=7, **pos):
-    """W.Slider: a 4-unit track (text-3), the fill from zero (or from the low end) in accent, a 14-unit thumb."""
+    """W.Slider: a 2-unit track (outline), the fill of 6 from zero (or from the low end) in control-active, a 14-unit thumb."""
     span = width - 2 * inset
     f = (value - lo) / (hi - lo)
     origin = (-lo / (hi - lo)) if lo < 0 < hi else 0
@@ -619,9 +678,9 @@ def dialog(host_w, host_h, title, body, confirm, cancel, danger=True, width=420,
 TONE_TOKEN = {"accent": "accent", "ok": "ok", "warn": "warn", "err": "err", "neutral": "text-2"}
 
 
-def toast(message, tone="ok", width=380, **pos):
+def toast(message, tone="ok", width=380, vision="normal", **pos):
     return (f'<div class="toast" style="--tone:var(--{TONE_TOKEN.get(tone, "accent")});{style(width=width, **pos)}">'
-            f'{wow(message)}</div>')
+            f'<span>{cue(tone, vision)}{wow(message)}</span></div>')
 
 
 def tooltip(s, **pos):

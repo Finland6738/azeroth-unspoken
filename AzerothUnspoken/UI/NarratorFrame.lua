@@ -9,7 +9,9 @@
 -- the `bg` token whose opacity is the player's setting (the text is never faded), a voice accent bar, a voice label and
 -- text in the voice's colour token, another typeface for the inner voice, ghost icon buttons, a Chip for the channel,
 -- FlatButtons in the proposal bar and a ThinBar for the time. Colours are tokens (Theme.TOKENS, voice-*): a change of
--- theme recolours the box at once. Motion comes from NS.Motion and stops with the setting "Animations".
+-- theme or of colour vision recolours the box at once. Everything drawn straight on the translucent surface (texts, buttons,
+-- the chip, icons, the voice's bar and time line) takes its colour through Narrator:Ink, which replaces one that would not
+-- read over the world (#499), and every voice has its own icon before its name (#500). Motion comes from NS.Motion and stops with the setting "Animations".
 -- Long private reading (#126, D20): a text with line breaks (a verse, a song, a tale) keeps them (#117), appears one line
 -- at a time (the time to read the line before, and a short pause) and scrolls with the mouse wheel inside a box of at
 -- most MAX_LINES lines. The history keeps the line breaks too.
@@ -39,13 +41,22 @@ local ACCENT = 3              -- #186: the bar in the voice colour along the lef
 local PAD = 14                -- text margin from the left edge (after the accent bar) and from the right edge
 local RADIUS = 12             -- the Panel's corner (FDCP: the window shape is 12)
 local MIN_CONTRAST = 4.5      -- UI review and ADR 0058: body text over the box
+local MARK_CONTRAST = 3       -- a mark that is not text: the voice's bar, its icon, the time line, the edge of the chip
 local ICON, ICON_GAP = 24, 6  -- #183: header buttons are 24x24 targets, 6 units apart
 local BAR_GAP = 6             -- between the buttons of the proposal bar
 local HISTORY_LINES = 8       -- the history is as tall as eight lines of the narrator text (#182)
 local MAX_LINES = 12          -- #126: the text box grows up to this many lines, then the text scrolls
 local VERSE_PAUSE = 0.8       -- #126: seconds between a line read and the next one appearing
 local HISTORY_INDENT = "    " -- #117: the lines after the first of an entry in the history
-local BARD_ICON = 16          -- ADR 0060: the Bard's note before the label
+-- UI-AC1: the mark of the voice (ui.narrator.voiceMark). Every one has the voice's icon (#500); `label` and `text` are where the
+-- name and the text start, `icon` the size of the icon, `tile` the side of the square, `band` the width of the band, `least`
+-- the least height of the header and the text together, so that the text box is never shorter than the mark
+local MARKS = {
+	bar = { label = PAD + 20, text = PAD, icon = 16, least = 0 },
+	small = { label = 44, text = PAD, icon = 16, tile = 24, x = 10, header = 36, least = 0 },
+	large = { label = 64, text = 64, icon = 24, tile = 40, x = 12, y = 10, least = 60 },
+	band = { label = 66, text = 66, icon = 28, band = 52, least = 60 },
+}
 local INNER_FONT = "Fonts\\ARIALN.TTF"   -- #186: the inner voice in another typeface, a cue that needs no colour
 
 -- the colour of each voice (GDD §5.3) is a theme token: Theme.VOICE_TOKENS (voice-narrator, voice-inner, voice-character,
@@ -53,6 +64,8 @@ local INNER_FONT = "Fonts\\ARIALN.TTF"   -- #186: the inner voice in another typ
 -- of the header label and the times in the history are text-2.
 local VOICE_TOKEN = NS.Theme.VOICE_TOKENS
 local MUTED = "text-2"
+-- the colours to try, in order, where a token does not read over the box; text-1 comes last (the floor guarantees it)
+local FALLBACK = { ["accent-text"] = { "text-2" }, ["accent-hover"] = { "text-2" }, outline = { "text-3", "text-2" } }
 -- a translucent box lets the world through: the contrast is worked out over the brightest and the darkest world there is
 local SCENES = { { 1, 1, 1, 1 }, { 0, 0, 0, 1 } }   -- colour-ok: the brightest and the darkest world, for the contrast only
 local CHANNEL_NAME = {
@@ -71,6 +84,11 @@ Narrator.held = {}
 local frame
 
 local function Cfg() return NS.db.ui.narrator end
+
+-- the geometry of the voice's mark chosen in the settings
+local function Mark() return MARKS[Cfg().voiceMark] or MARKS.bar end
+-- the width of the text (and of the time line under it)
+local function TextWidth() return WIDTH - Mark().text - PAD end
 
 ---@param speaker string narrator | inner | character | npc | bard
 ---@return string
@@ -92,10 +110,11 @@ local function Colored(token, text)
 	return W.Hex(token) .. text .. "|r"
 end
 
--- the size of a text the player chose (narrator text size, #182), the typeface kept
-local function SetSize(fs, size, flags)
-	local path, _, f = fs:GetFont()
-	fs:SetFont(path or STANDARD_TEXT_FONT, size, flags or f or "")
+-- the size of a text the player chose (narrator text size, #182), in the typeface its font object has now: a change of the
+-- font setting reaches the label and the history at once (#470)
+local function SetSize(fs, size, fontId)
+	local path, _, flags = fs:GetFont()
+	fs:SetFont(Theme.FontPath(fontId) or path or STANDARD_TEXT_FONT, size, flags or "")
 end
 
 -- caratteri UTF-8, non byte: "è" conta uno
@@ -194,24 +213,47 @@ function Narrator:HistoryAlpha()
 	return math.max(self:Floor(), 0.8, Cfg().alpha)
 end
 
----A text colour over the box: `token` where it keeps 4.5:1 at this opacity, text-1 (which the floor guarantees) where not.
+-- the answers of Narrator:Ink for the current theme: minimum -> opacity -> token -> token. The label's countdown asks every
+-- frame, so the contrast is worked out once per opacity
+local inks, inksTheme = {}, nil
+
+---A colour over the box: `token` where it keeps `minimum` (4.5:1, a text) at this opacity over any world, else the first of
+---its fallbacks that does, at last text-1 (which the floor guarantees).
 ---@param token string
 ---@param alpha? number the surface's opacity (the box's, by default)
+---@param minimum? number 3 for a mark that is not text
 ---@return string token
-function Narrator:Ink(token, alpha)
-	if Narrator.WorstContrast(token, alpha or self:BackgroundAlpha()) >= MIN_CONTRAST then return token end
-	return "text-1"
+function Narrator:Ink(token, alpha, minimum)
+	alpha, minimum = alpha or self:BackgroundAlpha(), minimum or MIN_CONTRAST
+	if inksTheme ~= Theme.Current() then inks, inksTheme = {}, Theme.Current() end
+	local byMin = inks[minimum]
+	if not byMin then byMin = {}; inks[minimum] = byMin end
+	local known = byMin[alpha]
+	if not known then known = {}; byMin[alpha] = known end
+	local ink = known[token]
+	if not ink then
+		ink = "text-1"
+		if Narrator.WorstContrast(token, alpha) >= minimum then
+			ink = token
+		else
+			for _, other in ipairs(FALLBACK[token] or {}) do
+				if Narrator.WorstContrast(other, alpha) >= minimum then ink = other break end
+			end
+		end
+		known[token] = ink
+	end
+	return ink
 end
 
----The colours of a voice (#186, spec section 2.3): the token of its accent (bar, time line) and the token of its text and label,
----which is the voice's own where it reads over the box and text-1 where not.
+---The colours of a voice (#186, spec section 2.3): the token of its accent (bar, icon, time line) and the token of its text
+---and label, each the voice's own where it reads over the box (3:1 for a mark, 4.5:1 for a text) and text-1 where not (#499).
 ---@param speaker string
 ---@param alpha? number the surface's opacity (the box's, by default)
 ---@return string accent token
 ---@return string ink token
 function Narrator:VoiceColors(speaker, alpha)
-	local accent = VOICE_TOKEN[speaker] or "text-1"
-	return accent, self:Ink(accent, alpha)
+	local token = VOICE_TOKEN[speaker] or "text-1"
+	return self:Ink(token, alpha, MARK_CONTRAST), self:Ink(token, alpha)
 end
 
 ---The font of a voice's text (#186): the inner voice in another typeface, a unit larger (its letters are narrower).
@@ -230,7 +272,17 @@ end
 -- A ghost icon button (#186): no box until hovered, an icon drawn with textures. Its text names the icon: "II" pause, ">"
 -- resume, "H" history, "x" close. 24x24, the target size of #183. Built on W.FlatButton (ghost): hover and press come with it.
 local ICON_REST, ICON_HOVER = "text-2", "text-1"
-local function IconButton(parent, icon, tip, onClick)
+-- the buttons and chips drawn straight on the translucent surfaces: painted again when the opacity changes (#499)
+local onBox = {}
+local function BoxInk(token, minimum) return Narrator:Ink(token, nil, minimum) end
+local function HistoryInk(token, minimum) return Narrator:Ink(token, Narrator:HistoryAlpha(), minimum) end
+local function OnBox(control, ink)
+	control.inkOn = ink or BoxInk
+	table.insert(onBox, control)
+	control:Paint()
+	return control
+end
+local function IconButton(parent, icon, tip, onClick, ink)
 	local b = W.FlatButton(parent, "", ICON, ICON, onClick, "ghost")
 	b.parts = {}
 	local function Bar(w, h, x, y)
@@ -253,11 +305,14 @@ local function IconButton(parent, icon, tip, onClick)
 	b.cross:SetPoint("CENTER", 0, 0)
 	b.glyph = Theme.NewText(b, "Button", ICON_REST)
 	b.glyph:SetPoint("CENTER", 0, 1)
-	local function Paint(hover)
-		local token = hover and ICON_HOVER or ICON_REST
-		for _, t in ipairs(b.parts) do Theme.Fill(t, token) end
-		Theme.Tint(b.cross, token)
-		Theme.Text(b.glyph, token)
+	-- the icon follows the button's own Paint (hover, opacity of the box)
+	local paint = b.Paint
+	function b:Paint()
+		paint(self)
+		local token = self.hover and ICON_HOVER or (self.inkOn and self.inkOn(ICON_REST) or ICON_REST)
+		for _, t in ipairs(self.parts) do Theme.Fill(t, token) end
+		Theme.Tint(self.cross, token)
+		Theme.Text(self.glyph, token)
 	end
 	function b:SetText(name)
 		self.icon = name
@@ -272,10 +327,7 @@ local function IconButton(parent, icon, tip, onClick)
 	function b:GetText() return self.icon end
 	b:SetText(icon)
 	W.Tooltip(b, tip)
-	b:HookScript("OnEnter", function() Paint(true) end)
-	b:HookScript("OnLeave", function() Paint(false) end)
-	Paint(false)
-	return b
+	return OnBox(b, ink)
 end
 
 -- a button resized to its text (the proposal bar fits its buttons side by side)
@@ -292,10 +344,15 @@ local function ChannelChip(parent, onClick)
 	c.label:SetPoint("LEFT", c, "LEFT", 10, 0)
 	c.arrow = W.Icon(c, "chevron", 12, "text-2")
 	c.arrow:SetPoint("RIGHT", c, "RIGHT", -8, 0)
+	local paint = c.Paint
+	function c:Paint()
+		paint(self)
+		Theme.Tint(self.arrow, self.inkOn and self.inkOn("text-2", MARK_CONTRAST) or "text-2")
+	end
 	Motion.Rotate(c.arrow, -math.pi / 2, 0)   -- the chevron points right in the sheet: down, "this opens a choice"
 	function c:SetText(text) self:SetLabel(text) end
 	function c:GetText() return self.label:GetText() end
-	return c
+	return OnBox(c)
 end
 
 -- the key bound to "speak", shown on Send (#186)
@@ -396,24 +453,72 @@ end
 -- #182: the header grows with its label, so a large label never runs under the buttons or into the text
 local function HeaderHeight()
 	local _, size = frame.label:GetFont()
-	return math.max(ICON + 4, math.ceil(tonumber(size) or 12) + 12)
+	return math.max(ICON + 4, Mark().header or 0, math.ceil(tonumber(size) or 12) + 12)
+end
+
+-- the mark of the voice in its colour, with the icon of the voice: the bar (the icon before the name, in the accent that reads
+-- over the box), or a square or a band, opaque, with the icon in `bg` on it: it reads whatever the world behind (#499)
+local function PaintMark(speaker, accent)
+	local m, voice = Mark(), VOICE_TOKEN[speaker] or "text-1"
+	local bar = not (m.tile or m.band)
+	frame.accent:SetShown(bar)
+	if bar then Theme.Fill(frame.accent, accent) end
+	local icon = frame.voiceIcon
+	icon:SetTexCoord(NS.Assets.VoiceCoords(speaker))
+	icon.auVoice = speaker
+	icon:SetSize(m.icon, m.icon)
+	icon:ClearAllPoints()
+	frame.tile:SetShown(m.tile ~= nil)
+	for _, part in ipairs(frame.band) do part:SetShown(m.band ~= nil) end
+	if m.tile then
+		frame.tile:SetSize(m.tile, m.tile)
+		frame.tile:ClearAllPoints()
+		if m.y then
+			frame.tile:SetPoint("TOPLEFT", frame, "TOPLEFT", m.x, -m.y)
+		else
+			frame.tile:SetPoint("LEFT", frame.header, "LEFT", m.x, 0)
+		end
+		Theme.Tint(frame.tile, voice)
+		icon:SetPoint("CENTER", frame.tile, "CENTER", 0, 0)
+	elseif m.band then
+		for _, part in ipairs(frame.band) do Theme.Tint(part, voice) end
+		icon:SetPoint("CENTER", frame.band[1], "CENTER", 0, 0)
+	else
+		icon:SetPoint("LEFT", frame.header, "LEFT", PAD, 0)
+	end
+	Theme.Tint(icon, bar and accent or "bg")
+	if frame.marked ~= m then   -- another mark: the name, the text and the time line move
+		frame.marked = m
+		frame.label:SetPoint("LEFT", m.label, 0)
+		frame.scroll:SetPoint("TOPLEFT", frame.header, "BOTTOMLEFT", m.text, -2)
+		frame.body:SetWidth(TextWidth())
+		frame.text:SetWidth(TextWidth())
+		frame.timeline:ClearAllPoints()
+		frame.timeline:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", m.text, 3)
+		frame.timeline:SetWidth(TextWidth())
+	end
+end
+
+-- the band ends above the editor and the buttons (`below` units from the bottom), with square corners there
+local function PlaceBand(below)
+	local fill, side, corner = frame.band[1], frame.band[2], frame.band[3]
+	fill:ClearAllPoints()
+	fill:SetPoint("TOPLEFT", frame, "TOPLEFT", 0, 0)
+	fill:SetPoint("BOTTOMRIGHT", frame, "BOTTOMLEFT", MARKS.band.band, below)
+	corner:SetShown(Mark().band ~= nil and below > 0)
+	side:ClearAllPoints()
+	side:SetPoint("TOPLEFT", fill, "TOPLEFT", RADIUS, 0)
+	side:SetPoint("BOTTOMRIGHT", fill, "BOTTOMRIGHT", 0, 0)
 end
 
 -- the accent bar, the time line, the text colour and the typeface of the voice on screen (#186)
 local function PaintVoice(speaker)
 	local accent, ink = Narrator:VoiceColors(speaker)
-	Theme.Fill(frame.accent, accent)
-	-- ADR 0060: the Bard's note before the label, in its accent; the label moves over to make room
-	local bard = speaker == "bard"
-	frame.bardIcon:SetShown(bard)
-	Theme.Tint(frame.bardIcon, accent)
-	frame.label:SetPoint("LEFT", bard and (PAD + BARD_ICON + 4) or PAD, 0)
+	PaintMark(speaker, accent)
 	frame.timeline:SetToken(accent)
 	Theme.Text(frame.text, ink)
 	-- the typeface follows the font setting (Theme.SetupFonts changes the font object, not the texts that had a size set)
-	local fontObject = Theme.Font("Body")
-	local bodyPath = fontObject and fontObject.GetFont and fontObject:GetFont()
-	frame.bodyFont = bodyPath or frame.bodyFont or STANDARD_TEXT_FONT
+	frame.bodyFont = Theme.FontPath("Body") or frame.bodyFont or STANDARD_TEXT_FONT
 	local path, size = Narrator:BodyFont(speaker)
 	local _, _, flags = frame.text:GetFont()
 	-- a client without the typeface keeps the standard one
@@ -425,17 +530,18 @@ end
 function Narrator:ApplySettings()
 	if not frame then return end
 	local cfg = Cfg()
-	SetSize(frame.label, math.max(12, cfg.fontSize - 2))
+	SetSize(frame.label, math.max(12, cfg.fontSize - 2), "BodyMedium")
 	PaintVoice(self.current and VoiceOf(self.current) or "narrator")
 	-- #173: the setting is the background's opacity only, applied once; the frame alpha is never changed
 	Theme.Tint(frame.bg, "bg", self:BackgroundAlpha())
+	for _, control in ipairs(onBox) do control:Paint() end   -- #499: their inks follow the opacity
 	frame.labelText = nil
 	self:UpdateLabel()
 	local h = self.historyFrame
 	if h then
 		-- #182: the history follows the narrator's text size, and its height follows the lines
 		Theme.Tint(frame.historyBg, "bg", self:HistoryAlpha())
-		SetSize(h.messages, cfg.fontSize)
+		SetSize(h.messages, cfg.fontSize, "Body")
 		h:SetHeight(ICON + 4 + HISTORY_LINES * math.ceil(cfg.fontSize * 1.25) + 12)
 		self:RefreshHistory()
 	end
@@ -472,7 +578,7 @@ function Narrator:UpdateTimeLine()
 	local remaining = self.remaining or 0
 	local waiting = self.proposal ~= nil and NS.Gateway:GetPending() ~= nil
 	local left = remaining > 0 and math.max(0, math.min(1, 1 - (self.elapsed or 0) / remaining)) or 0
-	local w = math.floor((WIDTH - 2 * PAD) * left)
+	local w = math.floor(TextWidth() * left)
 	if waiting or not Motion.On() or w < 1 then
 		t:Hide()
 	else
@@ -622,11 +728,11 @@ function Narrator:Layout()
 		frame.scroll:SetVerticalScroll(0)
 	end
 	self:FollowText(shown)
-	local h = head + 2 + view + 12
-	if frame.editor:IsShown() then h = h + 30 end
+	local below = frame.editor:IsShown() and 30 or 0
 	local share = not p and self:ShowsShare()
-	if p or share then h = h + 34 end
-	frame:SetHeight(h)
+	if p or share then below = below + 34 end
+	frame:SetHeight(math.max(head + 2 + view + 12, Mark().least) + below)
+	PlaceBand(below)
 	frame.bar:SetShown(p ~= nil)
 	if p then LayoutBar(p) end
 	frame.shareBar:SetShown(share)
@@ -1029,8 +1135,11 @@ function Narrator:UpdateCounter()
 	local typed = frame.editor:GetText() or ""
 	local used = #(p and NS.Gateway:TextFor(p.form, typed, p.channel, p.player) or typed)
 	local over = used > limit
-	frame.counter:SetText(NS:L(over and "gw_bytes_over" or "gw_bytes", used, limit))
+	local words = NS:L(over and "gw_bytes_over" or "gw_bytes", used, limit)
+	frame.counter:SetText(over and Theme.WithCue("err", words) or words)
 	Theme.Text(frame.counter, over and "err" or "text-3")
+	-- the typed text stops before the counter, however long it is (the excess in words, the cue of a colour-vision mode)
+	frame.editor:SetTextInsets(8, math.max(130, math.ceil(frame.counter:GetStringWidth() or 0) + 16), 0, 0)
 	return used, limit
 end
 
@@ -1076,7 +1185,7 @@ local function BuildHistory()
 	h.title:SetPoint("LEFT", 26, 0)
 	h.title:SetText(NS:L("tip_history"))
 	h.handle = handle
-	h.close = IconButton(h, "x", function() return NS:L("tip_history_close") end, function() h:Hide() end)
+	h.close = IconButton(h, "x", function() return NS:L("tip_history_close") end, function() h:Hide() end, HistoryInk)
 	h.close:SetPoint("TOPRIGHT", -6, -6)
 
 	local m = CreateFrame("ScrollingMessageFrame", nil, h)
@@ -1118,6 +1227,20 @@ local function Build()
 	frame.accent:SetPoint("BOTTOMLEFT", 0, RADIUS)
 	frame.accent:SetWidth(ACCENT)
 	Theme.Fill(frame.accent, VOICE_TOKEN.narrator)
+	-- the other marks (PaintMark): a square, and a band of three parts: rounded on the left, straight on the right and, over the
+	-- buttons, at its bottom corner
+	frame.tile = Theme.Slice(frame, "rr_fill_8", VOICE_TOKEN.narrator, "ARTWORK")
+	frame.tile:Hide()
+	frame.band = { Theme.Slice(frame, "rr_fill_12", VOICE_TOKEN.narrator, "ARTWORK") }
+	for i = 2, 3 do
+		local part = frame:CreateTexture(nil, "ARTWORK")
+		part:SetTexture("Interface\\Buttons\\WHITE8X8")
+		Theme.Tint(part, VOICE_TOKEN.narrator)
+		frame.band[i] = part
+	end
+	frame.band[3]:SetSize(RADIUS, RADIUS)
+	frame.band[3]:SetPoint("BOTTOMLEFT", frame.band[1], "BOTTOMLEFT", 0, 0)
+	for _, part in ipairs(frame.band) do part:Hide() end
 	frame.timeline = W.ThinBar(frame, { height = 2, width = WIDTH - 2 * PAD, token = VOICE_TOKEN.narrator })
 	frame.timeline:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", PAD, 3)
 
@@ -1138,12 +1261,11 @@ local function Build()
 	end)
 	frame.header = header
 
-	-- ADR 0060: the Bard's note, shown before the label of a Bard piece
-	frame.bardIcon = W.Icon(header, "note", BARD_ICON, VOICE_TOKEN.bard, "ARTWORK")
-	frame.bardIcon:SetPoint("LEFT", PAD, 0)
-	frame.bardIcon:Hide()
+	-- #500: the icon of the voice, before its name (PaintVoice)
+	frame.voiceIcon = header:CreateTexture(nil, "ARTWORK")
+	frame.voiceIcon:SetTexture(NS.Assets.textures.voices.path)
 	frame.label = Theme.NewText(header, "BodyMedium", "text-2")
-	frame.label:SetPoint("LEFT", PAD, 0)
+	frame.label:SetPoint("LEFT", MARKS.bar.label, 0)
 	-- stops before the three buttons; a longer label is cut, not drawn under them
 	frame.label:SetPoint("RIGHT", -(8 + 3 * ICON + 2 * ICON_GAP + 6), 0)
 	frame.label:SetJustifyH("LEFT")
@@ -1212,13 +1334,13 @@ local function Build()
 	local rule = bar:CreateTexture(nil, "BORDER")
 	rule:SetPoint("TOPLEFT", ACCENT - PAD, 5)
 	rule:SetPoint("TOPRIGHT", 8, 5)
-	rule:SetHeight(Theme.Px(1))
+	Theme.Line(rule)
 	Theme.Fill(rule, "border")
 	frame.channelBtn = ChannelChip(bar, function() NS.Gateway:CycleChannel() end)
 	frame.channelBtn:SetPoint("LEFT", 0, 0)
 	W.Tooltip(frame.channelBtn, function() return NS:L("tip_channel") end)
 	local function Btn(text, kind, onClick)
-		return W.FlatButton(bar, text, 60, 24, onClick, kind)
+		return OnBox(W.FlatButton(bar, text, 60, 24, onClick, kind))
 	end
 	frame.sendBtn = Btn(NS:L("btn_send"), "primary", function()
 		NS.Gateway:PlayerAction(function() NS.Gateway:SendPending() end)
@@ -1240,7 +1362,7 @@ local function Build()
 	local srule = sb:CreateTexture(nil, "BORDER")
 	srule:SetPoint("TOPLEFT", ACCENT - PAD, 5)
 	srule:SetPoint("TOPRIGHT", 8, 5)
-	srule:SetHeight(Theme.Px(1))
+	Theme.Line(srule)
 	Theme.Fill(srule, "border")
 	sb.chip = ChannelChip(sb, function() Narrator:CycleShareChannel() end)
 	sb.chip:SetPoint("LEFT", 0, 0)
@@ -1264,6 +1386,7 @@ local function Build()
 		NS.Bard:Stop("stop")
 		Narrator:Refresh()
 	end, "text")
+	OnBox(sb.stopBtn)
 	W.Tooltip(sb.stopBtn, function() return NS:L("tip_share_stop") end)
 
 	frame:SetScript("OnUpdate", function(self, dt)

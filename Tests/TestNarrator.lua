@@ -19,7 +19,11 @@ local function Reset()
 	NS.db.ui.narrator.historySize = 30
 	NS.db.ui.narrator.duration, NS.db.ui.narrator.readingSpeed = 8, 14
 	NS.db.ui.animations = true   -- UI-4: the one switch (the narrator's older reduceMotion is no longer read)
-	NS.Theme.Apply("nebula")
+	-- the look of a new account (a test below clicks every choice of the Settings page)
+	NS.db.ui.theme, NS.db.ui.vision, NS.db.ui.fontSource = "nebula", "normal", "addon"
+	NS.db.ui.narrator.voiceMark = "bar"
+	NS.Theme.SetupFonts()
+	NS.Theme.Load()
 	FINISH_ANIMATIONS()
 	NS.db.chat.pendingSeconds = 25
 	frame._s.mouseOver = false
@@ -1236,6 +1240,110 @@ T.run("#186, UI-4: le voci si distinguono per barra, colore del testo, carattere
 	NS.db.locale = "it"
 end)
 
+T.run("#500: every voice has an icon of its own, whatever the mark", function()
+	Reset()
+	local A, seen = NS.Assets, {}
+	for speaker in pairs(NS.Theme.VOICE_TOKENS) do
+		local l, r, t, b = A.VoiceCoords(speaker)
+		local cell = l .. "," .. t
+		T.ok(r > l and b > t and r <= 1 and b <= 1, speaker .. ": a cell of the sheet")
+		T.ok(not seen[cell], speaker .. ": no other voice has it")
+		seen[cell] = true
+	end
+	Gateway:Propose(Rec("say", "inner", "Un pensiero."), CTX, {})
+	T.ok(frame.voiceIcon:IsShown() and frame.voiceIcon.auVoice == "inner", "the inner voice on screen")
+	Gateway:Propose(Rec("say", "npc", "Benvenuto."), CTX, {})
+	T.eq(frame.voiceIcon.auVoice, "npc", "then a character of the world")
+end)
+
+T.run("UI-AC1: the mark of the voice: a bar, a small or a large square, or a band, chosen in the settings, live", function()
+	Reset()
+	local Th = NS.Theme
+	local function Is(c, token)
+		local r, g, b = Th.Color(token)
+		return c ~= nil and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6 and math.abs(c[3] - b) < 1e-6
+	end
+	T.eq(NS.Config.defaults.ui.narrator.voiceMark, "bar", "the default is the bar")
+	T.ok(not NS.Config:Set("ui.narrator.voiceMark", "circle"), "another word is refused")
+	NS.db.ui.narrator.voiceMark = 4
+	NS.Config:Validate(NS.db)
+	T.eq(NS.db.ui.narrator.voiceMark, "bar", "a wrong saved value goes back to the bar")
+	Gateway:SetMode("PREVIEW")
+	Gateway:Propose(Rec("say", "character", "Andiamo."), CTX, {})
+	local row = NS.SettingsFrame:Row("opt_voicemark")
+	for _, id in ipairs(NS.Config.VOICE_MARKS) do
+		row.seg.buttons[id]:Click()
+		T.eq(NS.db.ui.narrator.voiceMark, id, id .. ": chosen with a click")
+		T.ok(frame.accent:IsShown() == (id == "bar") and frame.tile:IsShown() == (id == "small" or id == "large")
+			and frame.band[1]:IsShown() == (id == "band"), id .. ": only its own shape")
+		T.ok(frame.voiceIcon:IsShown() and frame.voiceIcon:GetWidth() >= 16, id .. ": with the icon")
+		if id ~= "bar" then
+			local shape = id == "band" and frame.band[1] or frame.tile
+			T.ok(Is(shape._s.vertex, "voice-character") and Is(frame.voiceIcon._s.vertex, "bg"), id .. ": the voice's colour, the icon in bg on it")
+		end
+		local left = frame.scroll._s.points[#frame.scroll._s.points][4]
+		T.eq(left + frame.text:GetWidth() + 14, 440, id .. ": the text keeps inside the box")
+		T.eq(frame.timeline:GetWidth(), frame.text:GetWidth(), id .. ": and the time line with it")
+		if id == "large" or id == "band" then T.ok(frame:GetHeight() >= 94, id .. ": the mark fits above the buttons: " .. frame:GetHeight()) end
+	end
+	-- the icon on its colour reads whatever the world: 4.5:1 in every theme
+	for _, theme in ipairs(Th.ORDER) do
+		for _, token in pairs(Th.VOICE_TOKENS) do
+			local ratio = Th.Contrast({ Th.Color("bg", theme) }, { Th.Color(token, theme) })
+			T.ok(ratio >= 4.5, ("%s: the icon on %s %.2f"):format(theme, token, ratio))
+		end
+	end
+	-- the band ends above the buttons, with a square corner there, and reaches the bottom without them
+	T.ok(frame.band[3]:IsShown(), "square over the buttons")
+	Gateway:Discard()
+	Narrator:Present(Rec("say", "narrator", "guarda lontano"))
+	row.seg.buttons.band:Click()
+	T.ok(frame.band[1]:IsShown() and not frame.band[3]:IsShown(), "rounded at the bottom of the box")
+	NS.Config:Set("ui.narrator.voiceMark", "bar")
+	T.ok(frame.accent:IsShown() and not frame.band[1]:IsShown(), "and back to the bar")
+end)
+
+T.run("#499: Discard, the quiet buttons, the chip and the icons follow the opacity of the box", function()
+	Reset()
+	local Th = NS.Theme
+	local function Is(c, token)
+		local r, g, b = Th.Color(token)
+		return c ~= nil and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6 and math.abs(c[3] - b) < 1e-6
+	end
+	Gateway:Propose(Rec("say", "narrator", "guarda lontano"), CTX, {})
+	for _, id in ipairs(Th.ORDER) do
+		NS.Config:Set("ui.theme", id)
+		for _, alpha in ipairs({ 0.55, 0.8, 1 }) do
+			NS.Config:Set("ui.narrator.alpha", alpha)
+			local where = id .. " at " .. alpha
+			T.ok(Is(frame.discardBtn.label._s.textColor, Narrator:Ink("accent-text")), where .. ": Discard")
+			T.ok(Is(frame.editBtn.label._s.textColor, Narrator:Ink("text-2")), where .. ": Edit")
+			T.ok(Is(frame.channelBtn.label._s.textColor, Narrator:Ink("text-2")), where .. ": the channel")
+			T.ok(Is(frame.channelBtn.ring._s.vertex, Narrator:Ink("outline", nil, 3)), where .. ": its edge")
+			T.ok(Is(frame.closeBtn.cross._s.vertex, Narrator:Ink("text-2")), where .. ": the close icon")
+			T.ok(Is(frame.pauseBtn.parts[1]._s.colorTex, Narrator:Ink("text-2")), where .. ": the pause icon")
+		end
+	end
+	NS.Config:Set("ui.theme", "nebula")
+	NS.Config:Set("ui.narrator.alpha", 0.8)
+	T.eq(Narrator:Ink("accent-text", 1), "accent-text", "opaque: Discard keeps the accent")
+end)
+
+T.run("#470: the label and the history follow the font setting without a reload", function()
+	Reset()
+	Gateway:Propose(Rec("say", "narrator", "guarda lontano"), CTX, {})
+	local messages = Narrator.historyFrame.messages
+	local fonts = NS.Assets.fonts
+	T.eq((frame.label:GetFont()), fonts.textMedium.path, "the label in the addon's font")
+	T.ok(NS.Config:Set("ui.fontSource", "game"), "the game's fonts")
+	T.eq((frame.label:GetFont()), NS.Compat:GameFontPath("STANDARD"), "the label")
+	T.eq((messages:GetFont()), NS.Compat:GameFontPath("STANDARD"), "the history")
+	T.eq((frame.text:GetFont()), NS.Compat:GameFontPath("STANDARD"), "the text")
+	T.ok(NS.Config:Set("ui.fontSource", "addon"), "and back")
+	T.eq((frame.label:GetFont()), fonts.textMedium.path, "the label again in the addon's font")
+	T.eq((messages:GetFont()), fonts.text.path, "and the history")
+end)
+
 T.run("UI-4: il cambio di tema ricolora il riquadro, l'etichetta e la cronologia senza /reload", function()
 	Reset()
 	local Th = NS.Theme
@@ -1438,6 +1546,17 @@ T.run("UI-4: the editor's byte counter counts what chat will receive, over the c
 	local r, g, b = NS.Theme.Color("err")
 	local c = frame.counter._s.textColor
 	T.ok(c and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6, "and in the err colour")
+	-- UI-AC1: the typed text never runs under the counter, with the cue of a colour-vision mode too
+	local right
+	local insets = frame.editor.SetTextInsets
+	function frame.editor:SetTextInsets(_, r) right = r end
+	for _, mode in ipairs(NS.Theme.VISIONS) do
+		NS.Config:Set("ui.vision", mode)
+		Narrator:UpdateCounter()
+		T.ok(right ~= nil and right >= 8 + frame.counter:GetStringWidth(), mode .. ": the text stops before the counter")
+	end
+	frame.editor.SetTextInsets = insets
+	NS.Config:Set("ui.vision", "normal")
 	-- an emote takes the name or asterisks as well: the counter counts the line as the Gateway makes it
 	Narrator:CloseEditor()
 	Gateway:Discard()

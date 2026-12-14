@@ -4,7 +4,7 @@
 > [`tools/make_mockups.py`](../../../tools/make_mockups.py) in UI-ECO step UI-8.
 
 **Every image here is an illustrative mockup, not an in-game screenshot.** Each one is drawn from the addon's code: the
-sizes and anchors of `AzerothUnspoken/UI/`, the 31 tokens of `UI/Theme.lua` (both themes), the widgets of
+sizes and anchors of `AzerothUnspoken/UI/`, the 40 tokens of `UI/Theme.lua` (the three themes), the widgets of
 `UI/Widgets.lua` and the texts of the locale files (English and Italian). Nothing has been tried in the game client yet:
 the fonts, the 9-slice shapes, the glows and the animations may look different there. The characters are invented, the
 icons are original drawings, the only pictures are the addon's own logo and the NEBULA community logo (used with its
@@ -13,7 +13,7 @@ owner's permission). No Blizzard art.
 ## How they are made
 
 ```
-.venv/Scripts/python -I -X utf8 tools/make_mockups.py              every image (8 scenes x 2 themes x 2 languages)
+.venv/Scripts/python -I -X utf8 tools/make_mockups.py              every image (each scene in its looks, in 2 languages)
 .venv/Scripts/python -I -X utf8 tools/make_mockups.py journal      only the scenes whose name contains the word
 .venv/Scripts/python -I -X utf8 tools/make_mockups.py --lang it    only one language
 ```
@@ -27,7 +27,7 @@ owner's permission). No Blizzard art.
   when `docs/design/mockups/mockups.css` is not the one the library writes, when a scene does not build, or when an image
   is missing or left over. `Tests/check_theme_colors.py` fails when a colour is written in `UI/` outside `Theme.lua`.
 
-The files are named `au-<scene>-<theme>-<lang>.webp`: unique names, because the wiki publishes every image in one folder.
+The files are named `au-<scene>-<theme>-<lang>.webp` (`au-colour-vision-accord-<mode>-<lang>.webp` for the colour-vision modes): unique names, because the wiki publishes every image in one folder.
 
 ## The design system
 
@@ -35,8 +35,8 @@ The files are named `au-<scene>-<theme>-<lang>.webp`: unique names, because the 
 |---|---|
 | ![Illustrative mockup: the tokens, widgets and fonts of the Nebula theme](au-design-system-nebula-en.webp) | ![Illustrative mockup: the tokens, widgets and fonts of the Aurora theme](au-design-system-aurora-en.webp) |
 
-The 32 tokens: the 27 of the sister addon, with the same names and values, and the five voices of the narrator
-(`voice-narrator`, `voice-inner`, `voice-character`, `voice-npc`, `voice-bard`, spec section 2.3). The buttons are the six kinds of
+The 40 tokens: the 34 of Azeroth Accord, with the same names and values, and the six voices of the narrator
+(`voice-narrator`, `voice-inner`, `voice-character`, `voice-npc`, `voice-bard`, `voice-romance`, spec section 2.3). The buttons are the six kinds of
 `W.FlatButton` (primary, secondary, ghost, neon, danger, text); the badges are the five tones of `W.Badge`; Orbitron is
 written in capitals only. Italian: [Nebula](au-design-system-nebula-it.webp), [Aurora](au-design-system-aurora-it.webp).
 
@@ -54,6 +54,19 @@ written in capitals only. Italian: [Nebula](au-design-system-nebula-it.webp), [A
 | The Bard's box and a share (ADR 0060) | ![Illustrative mockup: the Bard's box in Nebula](au-bard-nebula-en.webp) | ![Illustrative mockup: the Bard's box in Aurora](au-bard-aurora-en.webp) |
 
 Every scene also exists in Italian: replace `-en` with `-it` in the file name.
+
+## UI-AC1: the Accord theme, colour vision and the voice mark
+
+A small set; every window in the three themes is step UI-AC5.
+
+| Scene | Pictures |
+|---|---|
+| The Accord theme | ![Illustrative mockup: the narrator box in the Accord theme](au-narrator-accord-en.webp) ![Illustrative mockup: the journal in the Accord theme](au-journal-accord-en.webp) |
+| Settings > Appearance, with the two choices | ![Illustrative mockup: the Appearance section in Accord](au-settings-look-accord-en.webp) ![Illustrative mockup: the Appearance section in Aurora](au-settings-look-aurora-en.webp) |
+| The four marks of the voice | ![Illustrative mockup: bar, small square, large square and band in Accord](au-voice-marks-accord-en.webp) ![Illustrative mockup: the four marks in Aurora](au-voice-marks-aurora-en.webp) |
+| Colour vision: normal, red-green, blue-yellow | ![Illustrative mockup: the states in normal colour vision](au-colour-vision-accord-normal-en.webp) ![Illustrative mockup: the states in the red-green mode](au-colour-vision-accord-rg-en.webp) ![Illustrative mockup: the states in the blue-yellow mode](au-colour-vision-accord-by-en.webp) |
+
+Nebula: [Appearance](au-settings-look-nebula-en.webp), [voice marks](au-voice-marks-nebula-en.webp).
 
 ## Side by side with the sister addon
 

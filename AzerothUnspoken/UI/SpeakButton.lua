@@ -16,6 +16,7 @@ local button
 
 -- accanto al riquadro del narratore (BOTTOM, 0, 240, largo 440), non più in mezzo allo schermo sopra il
 -- personaggio (UI-19, #189): chi ha già spostato il pulsante tiene la sua posizione
+SpeakButton.PAUSED_ALPHA = 0.9   -- #385: its icon and its edge keep 3:1 over any world (Tests/TestLayout.lua)
 SpeakButton.DEFAULT_POS = { "BOTTOMLEFT", "BOTTOM", 236, 240 }
 
 -- the ring, the icon and the glow follow the state: a proposal waits (accent ring, lit icon, glow) or not (quiet), and the
@@ -23,7 +24,8 @@ SpeakButton.DEFAULT_POS = { "BOTTOMLEFT", "BOTTOM", 236, 240 }
 local function Paint()
 	local waiting = button.waiting == true
 	local lit = waiting or button.hover == true
-	Theme.Tint(button.ring, lit and "accent" or "border-strong")
+	-- #385: `outline` is 3:1 or more over a white and over a black world; paused, the ring has the badge's colour
+	Theme.Tint(button.ring, lit and "accent" or (NS.paused and "warn" or "outline"))
 	Theme.Tint(button.icon, waiting and "accent-text" or (button.hover and "text-1" or "text-3"))
 	Theme.GlowShow(button.glow, waiting)
 end
@@ -34,8 +36,8 @@ local function UpdateButton()
 	button:Show()
 	button.waiting = NS.Gateway:GetPending() ~= nil
 	Paint()
-	-- in pausa il pulsante resta, ma più spento, e lo dice in parole (#183): the badge is not dimmed with it
-	button:SetAlpha(NS.paused and 0.5 or 1)
+	-- paused, the button stays, a little dimmer, and says it in words (#183): the badge is not dimmed with it
+	button:SetAlpha(NS.paused and SpeakButton.PAUSED_ALPHA or 1)
 	button.badge:SetBadge(NS:L("paused_badge"), "warn")
 	button.badge:SetShown(NS.paused == true)
 end
@@ -129,6 +131,7 @@ local function CreateButton()
 	local badge = W.Badge(button, NS:L("paused_badge"), "warn")
 	badge:SetPoint("TOP", button, "BOTTOM", 0, -4)
 	if badge.SetIgnoreParentAlpha then badge:SetIgnoreParentAlpha(true) end
+	badge:SetRing(true)   -- #385: it floats on the world: an opaque pill with an edge
 	badge:Hide()
 	button.badge, button.badgeText = badge, badge.label
 

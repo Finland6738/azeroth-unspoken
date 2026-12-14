@@ -58,6 +58,7 @@ local COMBAT = NS.Config.COMBAT_SETTINGS   -- #185: show, chat frame only, hold 
 local LITERARY = NS.Config.LITERARY_FREQUENCIES   -- #118: literary forms never, rare, normal
 local NAME_STYLES = NS.Config.NAME_STYLES   -- #281: the character's name: first, last, both
 local THEMES, FONT_SOURCES = NS.Config.THEMES, NS.Config.FONT_SOURCES   -- UI-ECO UI-3: the Appearance rows
+local VISIONS = NS.Config.VISIONS   -- UI-AC1 (ADR 0064): colour vision
 local CONTENT_W = 640                  -- width of the scrolling content
 local SECTION_W = CONTENT_W - 32       -- a section: 16 units from each edge
 local LABEL_X, CONTROL_X, CONTROL_W = 16, 240, 220   -- inside a section
@@ -348,7 +349,7 @@ local function CreatePanel()
 		{ "opt_wizard", function() NS.Wizard:Open() end },
 	})
 
-	-- Appearance (UI-ECO UI-3, ADR 0058): theme, neon effects, animations, fonts; each one changes the open windows at once,
+	-- Appearance (UI-ECO UI-3, ADR 0058): theme, colour vision, neon effects, animations, fonts; each one changes the open windows at once,
 	-- without /reload (Config:Set tells UI/Theme.lua). "Animations" is the one switch for every motion of the addon, the
 	-- narrator's fades included (UI-4): the narrator's older "reduce motion" (ui.narrator.reduceMotion, #177) is no longer
 	-- written nor read; Config:Load moved a player who had it on to ui.animations = false once.
@@ -357,6 +358,11 @@ local function CreatePanel()
 	for i, id in ipairs(THEMES) do themeItems[i] = { id = id, text = function() return NS:L("theme_" .. id) end } end
 	Segment("opt_theme", themeItems, function() return Theme.Current() end,
 		function(id) NS.Config:Set("ui.theme", id) end, "opt_theme_tip")
+	-- UI-AC1 (ADR 0064): the colours of success, warning and error for a colour-vision deficiency, in every theme
+	local visionItems = {}
+	for i, id in ipairs(VISIONS) do visionItems[i] = { id = id, text = function() return NS:L("vision_" .. id) end } end
+	Segment("opt_vision", visionItems, function() return Theme.Vision() end,
+		function(id) NS.Config:Set("ui.vision", id) end, "opt_vision_tip")
 	Switch("opt_neon", function() return NS.db.ui.neon end,
 		function() NS.Config:Set("ui.neon", not NS.db.ui.neon) end, "opt_neon_tip")
 	Switch("opt_motion", function() return Theme.AnimationsOn() end,
@@ -515,6 +521,11 @@ local function CreatePanel()
 		function(v) NS.Config:Set("ui.narrator.alpha", v / 100) end, Percent)
 	Slide("opt_fontsize", 10, 28, 1, function() return NS.db.ui.narrator.fontSize end,
 		function(v) NS.Config:Set("ui.narrator.fontSize", v) end, Plain)
+	-- UI-AC1: the bar or one of the three coloured marks with the icon of the voice; a change shows at once
+	local markItems = {}
+	for i, id in ipairs(NS.Config.VOICE_MARKS) do markItems[i] = { id = id, text = function() return NS:L("voicemark_" .. id) end } end
+	Segment("opt_voicemark", markItems, function() return NS.db.ui.narrator.voiceMark end,
+		function(id) NS.Config:Set("ui.narrator.voiceMark", id) end, "opt_voicemark_tip")
 	Switch("opt_locked", function() return NS.db.ui.narrator.locked end,
 		function() NS.db.ui.narrator.locked = not NS.db.ui.narrator.locked end)
 	-- #185: what a spontaneous line does during a fight; proposals for chat always wait for its end
@@ -600,7 +611,7 @@ local function CreatePanel()
 		panel:Refresh()
 	end, "opt_romance_tone_tip")
 	-- Explicit can be chosen only with the consent on (it reads as Intimate until the pack is loaded)
-	tone.after = function(r) r.seg.buttons[3]:SetEnabled(Ro:AdultOn()); r.seg.buttons[3]:SetAlpha(Ro:AdultOn() and 1 or 0.55) end
+	tone.after = function(r) r.seg:SetItemEnabled(3, Ro:AdultOn()) end
 	Toggle("opt_romance_adult", function() return ConsentState("romance_adult", Ro:AdultOn()) end, function()
 		local r = Ro:SetAdult(not Ro:AdultOn())
 		if r == "wait" then NS:Print(NS:L("consent_wait"))
