@@ -356,7 +356,7 @@ end
 
 local function Stats()
 	local total, byEvent = NS.Engine:Stats(NS:TextLang())
-	NS:Print(NS:L("stats", total, NS.Packs:LanguageName(NS:TextLang())))
+	NS:Print(NS:N("stats", total, NS.Packs:LanguageName(NS:TextLang())))
 	local keys = {}
 	for ev in pairs(byEvent) do table.insert(keys, ev) end
 	table.sort(keys)

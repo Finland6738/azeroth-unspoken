@@ -277,6 +277,7 @@ NS:RegisterLanguage("en", {
 		rel_foe_line_host = "Holds a grudge: you broke guest-right under their roof (%d days ago, %d times).",
 		rel_grudge_eternal = "The grudge is for ever.",
 		rel_grudge_grace = "The grudge holds for another %d days, then may soften very slowly.",
+		rel_grudge_grace_one = "The grudge holds for another %d day, then may soften very slowly.",
 		rel_grudge_slow = "The grudge may soften, very slowly.",
 		rel_town_betrayed = "%s remembers a betrayal.",
 		-- N8 (#220, #125): the companion pet, grief and letters (Systems/Companion.lua). The journal lines read the pet's

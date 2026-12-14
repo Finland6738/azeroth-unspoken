@@ -30,7 +30,7 @@ Every icon of the interface, the voices of the narrator and the emote wheel incl
 `variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf`), under the **Apache License 2.0**, whose text is in `Media/symbols-LICENSE.txt`
 (owner's permission: 2026-11-24). `tools/make_icons.py` (adapted from Azeroth Accord's) downloads the font at that commit, checks its SHA-256 and draws
 72 glyphs outlined and 28 filled, weight 400, grade 0, optical size 24, as white pictures of 48 px in one sheet; the theme tints them at run time. The font
-itself is not shipped. The glyphs are not changed in any other way. `docs/design/mockups/symbols.png` is the same picture, for the mockups.
+itself is not shipped. The glyphs are not changed in any other way.
 
 [docs/specs/ui-icons.md](specs/ui-icons.md) lists every icon and what it means here; the names and their order are in `UI/Assets.lua` and in the tool, and
 `Tests/check_media.py` keeps them, the document and the code equal. The sheet drawn by hand (`icons.tga`, until 0.3.5) and the small sheet of the voices
@@ -90,12 +90,12 @@ under a licence that allows bundling.
 
 ## Mockups
 
-The mockups of `docs/design/mockups/`, `docs/specs/mockups/` and `assets/` are made by `tools/mockup_lib.py` and
-`tools/make_mockups.py`, adapted from FDCP's tools of the same name (same owner, GPL-3.0-or-later). They load the fonts
-above from `AzerothUnspoken/Media/Fonts/` and show the addon's own logo and the NEBULA community logo (under the terms
-just above); the landscapes are SVG drawings of `docs/design/mockups/tools/mockkit.py`, the icons line drawings of
-`mockup_lib.py`. The side-by-side page of `docs/specs/mockups/` links FDCP's own pictures from its repository; none is
-copied here.
+The mockups of `docs/specs/mockups/`, and what `assets/` makes of them, are made by `tools/make_mockups.py` and
+`tools/mockup_lib.py`, adapted from FDCP's tools of the same name (same owner, GPL-3.0-or-later). The windows in them are
+drawn by the addon's own code (`tools/ui_render.py`), with the fonts and icons above and the addon's own logo and the
+NEBULA community logo (under the terms just above); the landscapes are SVG drawings of `tools/scenery.py`. The pages that
+compare the interface with its sister addons ([accord-comparison.md](specs/accord-comparison.md),
+[mockups/README.md](specs/mockups/README.md)) link their pictures from their own repositories; none is copied here.
 
 ## Game art
 

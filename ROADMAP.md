@@ -65,7 +65,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 | Milestone | Release | What | Steps |
 |---|---|---|---|
 | **M6 Fixes, languages and waves to W35** | **0.3.5** | The LANG revamp (done), the review's bugs and quick wins (FX-1 … FX-9 done), then waves W32–W35 | FX-1 … FX-9, W32–W35 |
-| **M7 Accord interface** | with W36, in 0.3.6 | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5 |
+| **M7 Accord interface** | with W36, in 0.3.6 | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5, all done on 2026-12-14; the release is what is left |
 | **M8 Content 1** | one per wave, 0.3.6 to 0.4.5 | Waves W36–W45 | waves |
 | **M9 New ideas and content 2** | one per wave, 0.4.6 to 0.5.9 | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
 | **M10 Voices together** | with the next wave | Songs and poems review, resonance between addons, Social RP (old S10) | SR-1 … SR-3 |
@@ -111,7 +111,7 @@ Each step also closes the UI findings its new parts fix:
 | **UI-AC2 Widgets and icons** | Accord's widget kit and the Material Symbols atlas. #493 U-06, #498 U-11, #507 U-20, #502 U-15, #491 U-04, #371 B-26, #381 B-31, #458 B-70 | done on 2026-12-14 (#563) |
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | done on 2026-12-14 (#564); of #503 the buttons of the narrator box are left to UI-AC4 |
 | **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75, the rest of #503 | done on 2026-12-14 (#565); of #504 the controller is read, never taken |
-| **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue. #505 U-18, #506 U-19 | Sonnet · medium |
+| **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue (#566). #505 U-18, #506 U-19 | done on 2026-12-14: M7 is complete apart from the release, and nothing of it has been tried in the client (#566) |
 | **Release** | None of its own: it comes out with wave W36, in 0.3.6. Smoke test recommended before it (every window changed). | |
 
 Risks of M7:
@@ -152,7 +152,7 @@ The owner asked for these after the last wave. Each starts with a plan the owner
 
 | Step | What | Model / effort |
 |---|---|---|
-| **V-1 In-game pass** (owner) | G1–G4, `docs/G1_checklist.md`, #530, the `in-game` issue of UI-AC5 and every issue still labelled `in-game`. What fails becomes issues | owner |
+| **V-1 In-game pass** (owner) | G1–G4, `docs/G1_checklist.md`, #530, the `in-game` issue of UI-AC5 (#566) and every issue still labelled `in-game`. What fails becomes issues | owner |
 | **V-2 Fixes from the pass** | One or more FX steps, grouped by file as above | per step |
 | **V-3 Polish** (old S12) | Profiling, manual, privacy, troubleshooting, Definition of Done. The last ideas, done or moved past 1.0 with the owner: #516 N-10, #517 N-11, #519 N-13, #523 N-17. `Tests` becomes required again on `main` | Sonnet · medium |
 | **V-4 Release 1.0.0** | As above, with the smoke test | Sonnet · medium |

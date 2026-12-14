@@ -71,27 +71,27 @@ Traits.foreign = {}
 ---@param def AUTraitDef
 ---@return AUTraitDef
 function Traits.Define(def)
-	assert(type(def) == "table" and type(def.id) == "string" and def.id ~= "", "Traits.Define: serve un id")
-	assert(def.kind == "choice" or def.kind == "scale" or def.kind == "set", "Traits.Define: tipo sconosciuto")
+	assert(type(def) == "table" and type(def.id) == "string" and def.id ~= "", "Traits.Define: an id is needed")
+	assert(def.kind == "choice" or def.kind == "scale" or def.kind == "set", "Traits.Define: unknown kind")
 	def.tag = def.tag or def.id
 	def.valid = {}
 	if def.kind == "scale" then
-		assert(type(def.min) == "number" and type(def.max) == "number" and def.min < def.max, "Traits.Define: intervallo")
+		assert(type(def.min) == "number" and type(def.max) == "number" and def.min < def.max, "Traits.Define: range")
 		local last = def.min - 1
 		def.ranges = {}
 		for _, band in ipairs(def.bands or {}) do
-			assert(type(band[1]) == "string" and type(band[2]) == "number" and band[2] > last, "Traits.Define: fasce crescenti")
+			assert(type(band[1]) == "string" and type(band[2]) == "number" and band[2] > last, "Traits.Define: increasing bands")
 			def.valid[band[1]] = true
 			def.ranges[band[1]] = { math.max(def.min, last + 1), band[2] }
 			last = band[2]
 		end
 	else
-		assert(type(def.values) == "table" and #def.values > 0, "Traits.Define: servono i valori")
+		assert(type(def.values) == "table" and #def.values > 0, "Traits.Define: values are needed")
 		for _, v in ipairs(def.values) do def.valid[v] = true end
 		for value, rule in pairs(def.derive or {}) do
 			assert(def.valid[value] and type(rule) == "table" and type(rule[1]) == "string"
 				and (rule[2] == ">=" or rule[2] == "<=" or rule[2] == "in") and type(rule[3]) == "number",
-				"Traits.Define: derive non valido per " .. tostring(value))
+				"Traits.Define: invalid derive for " .. tostring(value))
 		end
 	end
 	if Traits.defs[def.id] then
@@ -379,34 +379,34 @@ end
 ---@param tag string
 ---@return string? problem
 function Traits.CheckTag(tag)
-	if type(tag) ~= "string" then return "il tag non è una stringa" end
+	if type(tag) ~= "string" then return "the tag is not a string" end
 	if not (tag:find(":", 1, true) or tag:find("[<>]=")) then return nil end
 	local t = Traits.ParseTag(tag)
-	if not t then return ("tag di affinità '%s' malformato"):format(tag) end
-	if not Traits.scopes[t.scope] then return ("tag '%s': ambito '%s' sconosciuto"):format(tag, t.scope) end
+	if not t then return ("malformed affinity tag '%s'"):format(tag) end
+	if not Traits.scopes[t.scope] then return ("tag '%s': unknown scope '%s'"):format(tag, t.scope) end
 	local foreign = t.scope == "" and t.mode == "affinity" and not t.op and Traits.foreign[t.name]
 	if foreign then
 		local problem = foreign(t.value)
 		return problem and ("tag '%s': %s"):format(tag, problem) or nil
 	end
 	local def = Traits.tagIndex[t.name]
-	if not def then return ("tag '%s': tratto '%s' sconosciuto"):format(tag, t.name) end
+	if not def then return ("tag '%s': unknown trait '%s'"):format(tag, t.name) end
 	if t.op then
-		if def.kind ~= "scale" then return ("tag '%s': una soglia vale solo per una scala"):format(tag) end
+		if def.kind ~= "scale" then return ("tag '%s': a threshold applies to a scale only"):format(tag) end
 		if t.n < def.min or t.n > def.max then
-			return ("tag '%s': soglia fuori da %d-%d"):format(tag, def.min, def.max)
+			return ("tag '%s': threshold outside %d-%d"):format(tag, def.min, def.max)
 		end
 		if def.scope ~= nil and def.scope ~= t.scope then
-			return ("tag '%s': il tratto '%s' vale nell'ambito '%s'"):format(tag, t.name, def.scope)
+			return ("tag '%s': the trait '%s' applies in the scope '%s'"):format(tag, t.name, def.scope)
 		end
 		return nil
 	end
 	if def.scope ~= nil and def.scope ~= t.scope then
-		return ("tag '%s': il tratto '%s' si scrive %s.%s:%s"):format(tag, t.name, def.scope, t.name, t.value)
+		return ("tag '%s': the trait '%s' is written %s.%s:%s"):format(tag, t.name, def.scope, t.name, t.value)
 	end
-	if not def.valid[t.value] then return ("tag '%s': valore '%s' non ammesso per '%s'"):format(tag, t.value, def.id) end
+	if not def.valid[t.value] then return ("tag '%s': value '%s' not allowed for '%s'"):format(tag, t.value, def.id) end
 	if t.mode ~= "affinity" and def.exclusive then
-		return ("tag '%s': '%s' è già esclusivo, si scrive %s:%s"):format(tag, def.id, def.tag, t.value)
+		return ("tag '%s': '%s' is already exclusive, it is written %s:%s"):format(tag, def.id, def.tag, t.value)
 	end
 	return nil
 end

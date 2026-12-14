@@ -126,7 +126,7 @@ end
 
 -- `emo:<emotion>` is a tag of a line the trait model does not know: the validator accepts it if the emotion exists
 Traits.foreign.emo = function(value)
-	return not Engine.EMOTION_SET[value] and ("emozione '" .. tostring(value) .. "' sconosciuta") or nil
+	return not Engine.EMOTION_SET[value] and ("unknown emotion '" .. tostring(value) .. "'") or nil
 end
 
 ---------------------------------------------------------------------------

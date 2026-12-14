@@ -294,7 +294,7 @@ Each is a number or a word in data or in a setting, and can change without a new
 
 ## References
 
-- Spec: [`docs/specs/romance.md`](../specs/romance.md); mockups: `docs/design/mockups/romance-*.html` and their PNGs.
+- Spec: [`docs/specs/romance.md`](../specs/romance.md); mockups: now `au-romance-*` in [`docs/specs/mockups/`](../specs/mockups/README.md) (the first ones, in `docs/design/mockups/`, were removed in UI-AC5).
 - [ADR 0037](0037-romance-with-npcs-opposite-sex-and-the-vow.md) (passive romance, the vow), [ADR 0036](0036-npc-temperament-visible-levels-and-the-first-meeting.md)
   (temperament), [ADR 0020](0020-simulated-dialogue-and-real-dialogue-npc-alive.md) (ambient dialogue),
   [ADR 0031](0031-intensity-traits-emotional-state-and-the-tone-of-a-return.md) (soul traits and mood),

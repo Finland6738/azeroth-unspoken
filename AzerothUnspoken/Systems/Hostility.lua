@@ -491,7 +491,7 @@ function R:FoeText(npcID, rec)
 			table.insert(parts, NS:L("rel_grudge_eternal"))
 		else
 			local left = self.config.hostility.grudge.graceDays - DaysSince(foe.t)
-			table.insert(parts, left > 0 and NS:L("rel_grudge_grace", left) or NS:L("rel_grudge_slow"))
+			table.insert(parts, left > 0 and NS:N("rel_grudge_grace", left) or NS:L("rel_grudge_slow"))
 		end
 	end
 	local town = rec.town and self:Town(rec.town)

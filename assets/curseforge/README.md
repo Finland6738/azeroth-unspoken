@@ -1,6 +1,6 @@
 # CurseForge gallery
 
-A short tour of Azeroth Unspoken for the project's gallery on CurseForge, in the order to upload it. For each image: the title and the description to paste, in English and in Italian (each description is at most 256 characters, CurseForge's limit: the build stops on a longer one). The images are the mockups of [the assets folder](../README.md) without the "CURRENT" badge; each still says it is a mockup.
+A short tour of Azeroth Unspoken for the project's gallery on CurseForge, in the order to upload it. For each image: the title and the description to paste, in English and in Italian (each description is at most 256 characters, CurseForge's limit: the build stops on a longer one). The images are the mockups of [the gallery](../README.md), saved as PNG; each still says it is a mockup.
 
 A line for the project description, so that nobody takes the gallery for screenshots:
 
@@ -80,10 +80,10 @@ Il narratore, la voce interiore, il personaggio e gli NPC hanno ciascuno il prop
 Your pace, your style
 ```
 
-**Description** (212 characters)
+**Description** (189 characters)
 
 ```text
-Intensity (0-100) sets how often the narrator speaks; the prose depth (Natural, Literary, Elevated) sets its tone. Here, the Elevated line for arriving in a forest. Silence is fine too: never a flood of messages.
+Intensity (0-100) sets how often the narrator speaks; the prose depth (Natural, Literary, Elevated) sets its tone. Here, Settings > Narrator. Silence is fine too: never a flood of messages.
 ```
 
 **Titolo**
@@ -92,10 +92,10 @@ Intensity (0-100) sets how often the narrator speaks; the prose depth (Natural, 
 Il tuo ritmo, il tuo stile
 ```
 
-**Descrizione** (229 caratteri)
+**Descrizione** (212 caratteri)
 
 ```text
-L'intensità (0-100) decide quanto spesso parla il narratore; la profondità (Naturale, Letteraria, Elevata) ne decide il tono. Qui, la frase Elevata per l'arrivo in un bosco. Anche il silenzio va bene: mai una pioggia di messaggi.
+L'intensità (0-100) decide quanto spesso parla il narratore; la profondità (Naturale, Letteraria, Elevata) ne decide il tono. Qui, Impostazioni > Narratore. Anche il silenzio va bene: mai una pioggia di messaggi.
 ```
 
 ## 04-say-it-aloud-if-you-want.png
@@ -363,7 +363,7 @@ Every part on or off
 **Description** (202 characters)
 
 ```text
-Each module has its own switch in the settings panel: personal lines, the world, NPC dialogues, memory, emotions, relationships, stories, chat proposals. Every option is also a slash command (/au help).
+Each module has its own switch in Settings > Modules: personal lines, the world, NPC dialogues, memory, emotions, relationships, stories, chat proposals. Every option is also a slash command (/au help).
 ```
 
 **Titolo**
@@ -372,10 +372,10 @@ Each module has its own switch in the settings panel: personal lines, the world,
 Ogni parte, accesa o spenta
 ```
 
-**Descrizione** (220 caratteri)
+**Descrizione** (213 caratteri)
 
 ```text
-Ogni modulo ha il suo interruttore nel pannello delle impostazioni: frasi personali, il mondo, dialoghi con gli NPC, memoria, emozioni, relazioni, storie, proposte per la chat. Ogni opzione è anche un comando (/au help).
+Ogni modulo ha il suo interruttore in Impostazioni > Moduli: frasi personali, il mondo, dialoghi con gli NPC, memoria, emozioni, relazioni, storie, proposte per la chat. Ogni opzione è anche un comando (/au help).
 ```
 
 ## 14-english-and-italian.png

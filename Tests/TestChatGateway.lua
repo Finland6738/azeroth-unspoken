@@ -1309,7 +1309,7 @@ T.run("#185: a proposal waits for the end of the fight; the speak key adds no ba
 	Press()
 	T.eq(Gateway:GetPending(), nil, "the speak key with nothing waiting: still nothing")
 	T.eq(#Narrator.history, lines, "no battle line made up")
-	T.ok(T.sentContains("aspettano la fine dello scontro"), "it says a line waits")
+	T.ok(T.sentContains("1 frase aspetta la fine dello scontro"), "it says a line waits, in the singular (#505)")
 	local held = Gateway.combatHeld
 	Gateway.combatHeld = { lines = {} }
 	SENT = {}

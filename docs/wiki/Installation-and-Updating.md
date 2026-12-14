@@ -32,7 +32,7 @@ To try the newest lines before the next release, download the repository itself 
    - **`AzerothUnspoken_Example`**, a small sample phrase pack (a few lines for fishing and for some places), and **`AzerothUnspoken_Versi`**, the verses pack (inscriptions, songs and rhymes, see [[Literary Forms|Literary-Forms]]). These two are optional. See [[Phrase Packs|Phrase-Packs]].
 4. Start the game. On the character selection screen click **AddOns** and make sure every **Azeroth Unspoken** entry is ticked (you may leave out a language you do not want). Several are marked *Load on demand*: that is expected (see below).
 
-![Illustrative mockup: the AddOns list with one entry per language](../design/mockups/png/addons-list.png)
+![Illustrative mockup: the AddOns list with one entry per language](../specs/mockups/au-addons-list-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the AddOns list. Each language is one entry; unticking it removes that language.*
 

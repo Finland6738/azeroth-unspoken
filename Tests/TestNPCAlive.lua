@@ -150,9 +150,9 @@ T.run("un copione sbagliato apposta viene segnalato", function()
 	local text = {}
 	for _, p in ipairs(N:Check()) do if p.key == "broken" then table.insert(text, p.msg) end end
 	local all = table.concat(text, "\n")
-	for _, expect in ipairs({ "risposta 'missing' non definita", "nodo 'nowhere' non esiste", "evento 'no_such_event' non dichiarato",
-		"flag 'this_flag_name_is_far_too_long_for_memory' non valido", "manca il testo 'en'", "fonte di relazione 'no_such_source'",
-		"nodo 'dead_end' non raggiungibile" }) do
+	for _, expect in ipairs({ "answer 'missing' not defined", "node 'nowhere' does not exist", "event 'no_such_event' not declared",
+		"invalid flag 'this_flag_name_is_far_too_long_for_memory'", "missing the text 'en'", "unknown relation source 'no_such_source'",
+		"node 'dead_end' cannot be reached" }) do
 		T.ok(all:find(expect, 1, true) ~= nil, "segnalato: " .. expect)
 	end
 	local r = Validator:Run()
@@ -210,9 +210,9 @@ T.run("una risposta che mette parole in bocca al giocatore è un errore, salvo d
 	local text = {}
 	for _, p in ipairs(N:Check()) do if p.key == "voiced" then table.insert(text, p.level .. " " .. p.msg) end end
 	local all = table.concat(text, "\n")
-	T.ok(all:find("risposta 'sad' (it)", 1, true) ~= nil and all:find("risposta 'sad' (en)", 1, true) ~= nil,
+	T.ok(all:find("answer 'sad' (it)", 1, true) ~= nil and all:find("answer 'sad' (en)", 1, true) ~= nil,
 		"la risposta che dice un sentimento è un errore in entrambe le lingue")
-	T.ok(all:find("risposta 'own'", 1, true) == nil, "la risposta `editable` è lasciata stare")
+	T.ok(all:find("answer 'own'", 1, true) == nil, "la risposta `editable` è lasciata stare")
 	N.scripts.voiced, N.scriptPack.voiced, N.resolved = nil, nil, {}
 end)
 

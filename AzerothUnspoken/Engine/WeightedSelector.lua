@@ -371,7 +371,7 @@ Engine.weightHookPure = { C = {}, P = {}, R = {}, E = {} }
 ---@param fn? fun(entry: AUPhrase, ctx: table): number
 ---@param pure? boolean|fun(ctx: table): boolean the hook is pure (always, or in the contexts where this says so)
 function Engine:SetWeightHook(factor, name, fn, pure)
-	assert(self.weightHooks[factor], "fattore del peso sconosciuto: " .. tostring(factor))
+	assert(self.weightHooks[factor], "unknown weight factor: " .. tostring(factor))
 	self.weightHooks[factor][name] = fn
 	self.weightHookPure[factor][name] = fn and (pure == true or type(pure) == "function") and pure or nil
 end
@@ -383,7 +383,7 @@ local function Hooks(factor, entry, ctx)
 		if ok and type(v) == "number" and v >= 0 and v == v and v < math.huge then
 			f = f * v
 		elseif NS.Diagnostics then
-			NS.Diagnostics:Error("weight:" .. factor .. ":" .. name, ok and ("valore non valido: " .. tostring(v)) or v)
+			NS.Diagnostics:Error("weight:" .. factor .. ":" .. name, ok and ("invalid value: " .. tostring(v)) or v)
 		end
 	end
 	return f

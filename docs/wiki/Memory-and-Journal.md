@@ -134,19 +134,19 @@ The journal itself still opens, with `/au journal` or from the side bar. A line 
 - Now and then, a line that recalls a real memory, in the narrator box.
 - After a command, a short confirmation in your chat window, such as *"memory #12 is now permanent."*
 
-![Illustrative mockup: the journal, Memories page](../design/mockups/png/journal-memories.png)
+![Illustrative mockup: the journal, Memories page](../specs/mockups/au-journal-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the Memories page, with a letter, a bond that grew, a companion and a grief. The pictures on this page still show the windows as they were before they became one window (they are redrawn in step UI-AC5).*
+*Illustrative mockup, not an in-game screenshot: the Memories page, with a letter, a bond that grew, a companion and a grief.*
 
-![Illustrative mockup: a letter in the journal](../design/mockups/png/journal-letter.png)
+![Illustrative mockup: a letter in the journal](../specs/mockups/au-journal-accord-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a letter from an NPC you are close to; a row too long for the window shows its whole text when you point at it.*
 
-![Illustrative mockup: deleting a memory asks for a second click](../design/mockups/png/journal-delete-armed.png)
+![Illustrative mockup: deleting a memory asks first](../specs/mockups/au-journal-delete-aurora-en.webp)
 
-*Illustrative mockup of the earlier look, not an in-game screenshot: the old way of asking, a second click that turned the button into OK. Now the window asks in a dialog instead (see above).*
+*Illustrative mockup, not an in-game screenshot: deleting a memory asks first; Cancel has the focus.*
 
-![Illustrative mockup: the export of the journal](../design/mockups/png/journal-export.png)
+![Illustrative mockup: the export of the journal](../specs/mockups/au-export-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: Export opens the journal as text, selected and ready to copy.*
 

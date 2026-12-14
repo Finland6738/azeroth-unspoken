@@ -173,7 +173,7 @@ The report does **not** print other players' names: where a name could appear, i
 
 To copy text from the chat window, you can use an addon that copies chat, or take a screenshot (check it for names too).
 
-![Illustrative mockup: /au debug in the chat frame](../design/mockups/png/chat-debug.png)
+![Illustrative mockup: /au debug in the chat frame](../specs/mockups/au-chat-debug-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the report of /au debug; the values shown are those of a test environment, not of a real client.*
 

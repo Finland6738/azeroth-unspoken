@@ -703,7 +703,7 @@ function Wheel:Command(rest)
 		local l, fromClient = Emotes:List()
 		local names = {}
 		for i, e in ipairs(l) do names[i] = e.command or e.token end
-		Say(fromClient and "wheel_list_client" or "wheel_list_builtin", #l)
+		NS:Print(NS:N(fromClient and "wheel_list_client" or "wheel_list_builtin", #l))
 		return NS:Print(table.concat(names, ", "))
 	end
 	-- the state: the key, then the slices in order

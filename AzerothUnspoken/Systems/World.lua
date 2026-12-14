@@ -201,26 +201,26 @@ function NS:RegisterLandmarks(list)
 		local id = type(e) == "table" and e.id
 		local problem
 		if type(e) ~= "table" then
-			problem = "voce non valida"
+			problem = "invalid entry"
 		elseif type(id) ~= "string" or not id:match("^[A-Za-z0-9_.%-]+$") then
-			problem = "id mancante o non valido"
+			problem = "missing or invalid id"
 		elseif World.landmarks[id] then
-			problem = "id doppio"
+			problem = "duplicate id"
 		elseif type(e.subzone) ~= "string" or e.subzone == "" then
-			problem = "manca la sottozona"
+			problem = "missing the subzone"
 		elseif e.zone ~= nil and type(e.zone) ~= "string" then
-			problem = "zone deve essere un testo"
+			problem = "zone must be a text"
 		elseif (e.x ~= nil or e.y ~= nil) and not (type(e.x) == "number" and type(e.y) == "number"
 			and e.x >= 0 and e.x <= 1 and e.y >= 0 and e.y <= 1) then
-			problem = "x e y devono essere due numeri da 0 a 1"
+			problem = "x and y must be two numbers from 0 to 1"
 		elseif e.radius ~= nil and not (type(e.radius) == "number" and e.radius > 0 and e.radius <= 0.5) then
-			problem = "radius deve essere un numero maggiore di 0 e al massimo 0,5"
+			problem = "radius must be a number greater than 0 and at most 0.5"
 		elseif e.radius ~= nil and e.x == nil then
-			problem = "radius senza coordinate"
+			problem = "radius without coordinates"
 		elseif e.x ~= nil and e.mapID ~= nil and type(e.mapID) ~= "number" then
-			problem = "mapID deve essere un numero"
+			problem = "mapID must be a number"
 		elseif e.tags ~= nil and type(e.tags) ~= "table" then
-			problem = "tags deve essere un elenco"
+			problem = "tags must be a list"
 		end
 		if problem then
 			table.insert(World.landmarkIssues, { id = tostring(id or ("#" .. i)), message = problem })

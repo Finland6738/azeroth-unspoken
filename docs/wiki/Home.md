@@ -10,11 +10,10 @@ Azeroth Unspoken is a quiet narrator that walks beside your character. It notice
 
 > **Before you start.** Azeroth Unspoken is young (version 0.3.5). So far it has only been tested outside the game, against a simulated client, and not yet in the real WoW Forever client. Most things should just work, but some details may look or behave a little differently in game. If you find something odd, please [[tell us|Reporting-Bugs-and-Feedback]].
 
-![Illustrative mockup: an animated tour of the windows of Azeroth Unspoken](../design/mockups/interface-tour.gif)
+![Illustrative mockup: an animated tour of the windows of Azeroth Unspoken](../../assets/interface-tour.gif)
 
-*Illustrative mockup built from the addon code, not an in-game screenshot; it still shows the journal, Relationships,
-the soul and the settings as separate windows, before they became one (it is redrawn in step UI-AC5). Every window, one
-by one, in the [[Interface Tour|Interface-Tour]].*
+*Illustrative mockup drawn from the addon's own code, not an in-game screenshot. Every window, one by one, in the
+[[Interface Tour|Interface-Tour]].*
 
 ## What it does
 

@@ -295,7 +295,7 @@ Engine.Finite = Finite
 -- validator and replaced by the default, so the selection never meets a string, NaN or infinity.
 local function CheckWeight(pack, id, weight)
 	if weight ~= nil and not (Finite(weight) and weight > 0) then
-		Issue(pack, "badWeight", id, ("peso '%s' non valido"):format(tostring(weight)))
+		Issue(pack, "badWeight", id, ("invalid weight '%s'"):format(tostring(weight)))
 		weight = nil
 	end
 	return weight or 1
@@ -303,7 +303,7 @@ end
 
 local function CheckCooldown(pack, id, cooldown)
 	if cooldown ~= nil and not (Finite(cooldown) and cooldown >= 0) then
-		Issue(pack, "badCooldown", id, ("cooldown '%s' non valido"):format(tostring(cooldown)))
+		Issue(pack, "badCooldown", id, ("invalid cooldown '%s'"):format(tostring(cooldown)))
 		cooldown = nil
 	end
 	return cooldown
@@ -1434,12 +1434,12 @@ end
 ---@param legacy? boolean
 function Engine:AddEntry(pack, id, e, legacy)
 	if type(id) ~= "string" or id == "" then
-		Issue(pack, "badId", tostring(id), "id mancante o non è una stringa")
+		Issue(pack, "badId", tostring(id), "id missing or not a string")
 		return
 	end
 	if ordOf[id] then
-		Issue(pack, "dupId", id, ("id duplicato (già nel pacchetto '%s')"):format(SHAPE[ordOf[id]].pack))
-		NS:Print(("id duplicato '%s' nel pacchetto '%s'"):format(id, pack.id))
+		Issue(pack, "dupId", id, ("duplicate id (already in the pack '%s')"):format(SHAPE[ordOf[id]].pack))
+		NS:Print(("duplicate id '%s' in the pack '%s'"):format(id, pack.id))
 		return
 	end
 	-- C0f (ADR 0053): a line of another class or race is not registered
@@ -1459,16 +1459,16 @@ function Engine:AddEntry(pack, id, e, legacy)
 		if type(ev) == "string" and ev ~= "" then table.insert(events, ev) end
 	end
 	p.events = SharedList(events)
-	if #p.events == 0 then Issue(pack, "noEvent", id, "nessun evento") end
+	if #p.events == 0 then Issue(pack, "noEvent", id, "no event") end
 
 	-- voce e forma: il formato vecchio parte dalla forma, il nuovo dalla voce
 	local speaker, form = e.speaker, e.form
 	if form ~= nil and form ~= "say" and form ~= "emote" then
-		Issue(pack, "badForm", id, ("form '%s' non valido"):format(tostring(form)))
+		Issue(pack, "badForm", id, ("invalid form '%s'"):format(tostring(form)))
 		form = nil
 	end
 	if speaker ~= nil and not Engine.SPEAKERS[speaker] then
-		Issue(pack, "badSpeaker", id, ("speaker '%s' non ammesso"):format(tostring(speaker)))
+		Issue(pack, "badSpeaker", id, ("speaker '%s' not allowed"):format(tostring(speaker)))
 		speaker = nil
 	end
 	if legacy then
@@ -1476,7 +1476,7 @@ function Engine:AddEntry(pack, id, e, legacy)
 		speaker = speaker or Engine.DefaultSpeaker(form)
 	else
 		if not speaker then
-			Issue(pack, "noSpeaker", id, "speaker assente: dedotto dalla forma")
+			Issue(pack, "noSpeaker", id, "no speaker: deduced from the form")
 			speaker = Engine.DefaultSpeaker(form)
 		end
 		form = form or DefaultForm(speaker)
@@ -1509,7 +1509,7 @@ function Engine:AddEntry(pack, id, e, legacy)
 
 	local when = e.conditions or e.when
 	if when ~= nil and type(when) ~= "table" then
-		Issue(pack, "badConditions", id, "le condizioni devono essere una tabella")
+		Issue(pack, "badConditions", id, "the conditions must be a table")
 		when = nil
 	end
 	p.spec = Specificity(when)
@@ -1517,7 +1517,7 @@ function Engine:AddEntry(pack, id, e, legacy)
 	-- conditions, which many rules share (ADR 0024)
 	if e.tier ~= nil then
 		p.tier = ExplicitTier(e.tier)
-		if not p.tier then Issue(pack, "badTier", id, ("tier '%s' non valido"):format(tostring(e.tier))) end
+		if not p.tier then Issue(pack, "badTier", id, ("invalid tier '%s'"):format(tostring(e.tier))) end
 	end
 	-- theme and motifs (#90): kept as written, the validator checks them against the vocabularies
 	if e.theme ~= nil then p.theme = e.theme end
@@ -1914,9 +1914,9 @@ end
 ---@param order? string[] C0b: the ids of the registry already in the order of SortedKeys (Core/Packs.lua sorts a large
 ---regional pack over several frames)
 function NS:RegisterPack(pack, order)
-	assert(type(pack) == "table" and pack.id, "RegisterPack: serve un id")
+	assert(type(pack) == "table" and pack.id, "RegisterPack: an id is needed")
 	if Engine.packs[pack.id] then
-		NS:Print(("pacchetto '%s' già registrato"):format(pack.id))
+		NS:Print(("pack '%s' already registered"):format(pack.id))
 		return
 	end
 	Engine.packs[pack.id] = pack

@@ -8,6 +8,21 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### UI-AC5: the pictures and texts of the new interface (issue #532, ADR 0064)
+
+The last step of milestone M7: everything that shows or describes the addon shows the new interface. Nothing of it has been tried in the game client ([#566](https://github.com/Finland6738/azeroth-unspoken/issues/566)).
+
+- **Changed: every picture is drawn by the addon's own code.** `tools/make_mockups.py` draws each window, page, popup and state into `docs/specs/mockups/`, the main ones in the three themes and both
+  languages; the wiki, the READMEs and the manual show these. The hand-drawn set (`docs/design/mockups/`, with its HTML pages, PNGs and generators) is removed.
+- **Changed: the gallery and the GIFs.** `tools/build_assets.py` now builds `assets/` from those pictures: the gallery (`assets/README.md` links them instead of holding 111 copies), the fourteen
+  CurseForge images, the interface tour and the narrator animation.
+- **Added:** a design-system sheet for each theme (colours, type, buttons, fields, chips, cards, a dialog, icons) and
+  [a page that puts Unspoken beside Azeroth Accord](docs/specs/accord-comparison.md).
+- **Fixed: Italian words that did not agree** (#505): a switch and a state now read *ON* / *OFF*, a count of one has its own text ("1 visita", "1 frase", "1 pezzo"), and other counts are worded so
+  that they need no agreement. The key bindings are named by one path everywhere, *Options > Keybindings > AddOns > Azeroth Unspoken*. English has the same forms for a count of one.
+- **Fixed: the checks of packs, stories, dialogues, conditions and the register speak English** (#506), as `/au validate` does for the rest.
+- **Changed: docs.** The wiki, the READMEs and the UI specification describe the interface as it is; "Privacy and chat" no longer speaks of a Social module that does not exist.
+
 ### UI-AC4: the popups in the Accord style (issue #532, ADR 0064)
 
 The fourth step of milestone M7: what lives outside the main window has the same controls, shapes and themes as the rest, and its open bugs are fixed.
@@ -4240,7 +4255,7 @@ every window, made from the code only: nothing has been tested in the real clien
 - **Added: [`docs/design/UI_REVIEW.md`](docs/design/UI_REVIEW.md).** 23 findings merged from 94 (1 Critical, 9 High,
   11 Medium, 2 Low), each with file and line and a recommendation, a contrast table computed from the code's colours
   and an English/Italian string-length table. Each finding is a GitHub issue (#171-#193); the outcome is #194.
-- **Added: [`docs/design/mockups/`](docs/design/mockups/index.html).** 64 HTML mockups on one shared stylesheet (the
+- **Added: `docs/design/mockups/`.** 64 HTML mockups on one shared stylesheet (the
   narrator in each voice, history and pause, the chat proposal and its editor, the speak button, each wizard step in
   English and two in Italian, the settings panel, every journal tab, the relationships window and its details, the
   character soul, the NPC dialogue, the consent screens, `/au help` and `/au debug`), their PNG renders, 6 PROPOSED

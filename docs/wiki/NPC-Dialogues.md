@@ -100,14 +100,10 @@ Nothing else changes, in the game or in the addon. If the Memory or Relationship
 - A separate dialogue window with the NPC's name, the label **addon ambient dialogue**, the NPC's line and your answers.
 - Nothing in chat.
 
-![Illustrative mockup: the NPC dialogue offered](../design/mockups/png/dialogue-offered.png)
+![Illustrative mockup: the NPC dialogue, offered and with its answers](../specs/mockups/au-dialogue-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the dialogue offered when you talk to an innkeeper.*
+*Illustrative mockup, not an in-game screenshot: at the top, the dialogue offered when you talk to an innkeeper; below, a line and its answers, chosen with a click or with the keys you bind to them.*
 
-![Illustrative mockup: an NPC dialogue with its answers](../design/mockups/png/dialogue-line.png)
-
-*Illustrative mockup, not an in-game screenshot: a line and its answers, chosen with a click or the keys 1 to 5.*
-
-![Illustrative mockup: the last line of an NPC dialogue](../design/mockups/png/dialogue-last.png)
+![Illustrative mockup: the last line of an NPC dialogue](../specs/mockups/au-dialogue-last-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the last line of the dialogue, with Close.*

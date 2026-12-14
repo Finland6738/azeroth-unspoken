@@ -3,9 +3,9 @@
 A round menu of the game's emotes: hold a key, move the mouse towards an emote, let go. Your character waves, dances, bows,
 pretends to be a train or moos, without typing `/dance` in the chat box.
 
-![Illustrative mockup: the emote wheel held at the cursor, Dance lit](../design/mockups/png/emote-wheel.png)
+![Illustrative mockup: the emote wheel held at the cursor, Dance lit](../specs/mockups/au-emote-wheel-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the wheel held, the cursor towards Dance.*
+*Illustrative mockup, not an in-game screenshot: on the left the wheel held on its key, the cursor towards Dance; on the right the same opened with one press, with a second preset and a round mark on the emote chosen last.*
 
 > **Not yet tried in the game.** The wheel is built and tested offline only. How the game reports the key, which emotes it
 > lists, the sounds, the size of the wheel at your interface scale, its look, its animations, the way with one press, the controller and free look are all still to be checked
@@ -26,7 +26,7 @@ If you open it **while you turn the camera** with the right button, the wheel en
 
 Nothing is lit until you have moved the mouse. Near a screen edge the wheel is kept on the screen, with the name written under it, so it may open a little away from the cursor: a quick tap of the key there plays nothing, and once you move, the lit slice is the one under the cursor on the wheel you see.
 
-![Illustrative mockup: the cursor in the centre, nothing lit](../design/mockups/png/emote-wheel-cancel.png)
+![Illustrative mockup: the cursor in the centre, nothing lit](../specs/mockups/au-wheel-cancel-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: released here, the wheel closes and plays nothing.*
 
@@ -96,9 +96,9 @@ and switch between them.
 - `/au wheel presets` lists them; the one shown is marked with `>`. When you have more than one, the wheel writes the name
   of the preset shown above itself.
 
-![Illustrative mockup: a preset of the player's, Tavern, its name above the wheel](../design/mockups/png/emote-wheel-preset.png)
+![Illustrative mockup: a second preset of the player's, its name above the wheel](../specs/mockups/au-emote-wheel-accord-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: a preset called Tavern, with its own emotes.*
+*Illustrative mockup, not an in-game screenshot: on the right, a second preset, its name above the wheel.*
 
 Emotes the addon has a name for are shown in your interface language (English or Italian); any other shows the game's own
 command, without the slash.
@@ -123,9 +123,9 @@ The wheel also follows the general settings: the **theme** (Nebula, Aurora or Ac
 slice), **Animations** (off: the wheel appears and goes at once, without its 0.15-second opening and 0.1-second fade) and the
 **window scale**.
 
-![Illustrative mockup: the Emote wheel section of the settings](../design/mockups/png/settings-wheel.png)
+![Illustrative mockup: the Emote wheel section of the settings](../specs/mockups/au-settings-wheel-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: the settings of the wheel. The picture still shows them as a section of one long panel, before they became a page of the main window (it is redrawn in step UI-AC5).*
+*Illustrative mockup, not an in-game screenshot: the settings of the wheel.*
 
 ## It never stays on screen
 
@@ -136,7 +136,7 @@ another window took the mouse), the wheel notices the key is no longer held and 
 
 Inside a fight you can still open it: emotes are allowed there.
 
-![Illustrative mockup: the emote wheel in the light theme Aurora](../design/mockups/png/emote-wheel-aurora.png)
+![Illustrative mockup: the emote wheel in the light theme Aurora](../specs/mockups/au-emote-wheel-aurora-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the wheel in the light theme Aurora.*
 
