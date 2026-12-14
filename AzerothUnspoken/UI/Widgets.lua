@@ -483,7 +483,8 @@ W.CARD_PAD = 16
 W.CARD_TOP = 48   -- where the first row of a card with a title starts, from its top
 
 ---A card: surface-1, radius 12, the light line of the dark themes along its top, padding 16; the group of a page. opts: width,
----height, title (already translated), icon (before the title, in accent-text), outlined (`bg` with an edge).
+---height, title (already translated), icon (before the title, in accent-text), outlined (`bg` with an edge), flat (no box and no
+---padding: a part of a side sheet, which is a surface already).
 ---`:SetTitle(text)`, `:Fit(bottom)` sets the height from where the lowest row ends, plus the padding.
 ---@param parent table
 ---@param opts? table
@@ -493,9 +494,10 @@ function W.Card(parent, opts)
 	local c = CreateFrame("Frame", nil, parent)
 	c:SetSize(opts.width or 200, opts.height or 100)
 	c.auCardFrame = true
-	c.parts = Theme.Panel(c, { radius = "medium", fill = opts.outlined and "bg" or "surface-1",
-		border = opts.outlined and "border" or false, highlight = true })
-	local left = W.CARD_PAD
+	c.pad, c.top = opts.flat and 0 or W.CARD_PAD, opts.flat and W.CARD_TOP - 8 or W.CARD_TOP
+	c.parts = not opts.flat and Theme.Panel(c, { radius = "medium", fill = opts.outlined and "bg" or "surface-1",
+		border = opts.outlined and "border" or false, highlight = true }) or {}
+	local left = c.pad
 	if opts.icon then
 		c.icon = W.Icon(c, opts.icon, 20, "accent-text", "ARTWORK")
 		c.icon:SetPoint("TOPLEFT", c, "TOPLEFT", left, -14)
@@ -503,13 +505,13 @@ function W.Card(parent, opts)
 	end
 	c.title = W.Text(c, "title-medium", "text-1")
 	c.title:SetPoint("TOPLEFT", c, "TOPLEFT", left, -15)
-	c.title:SetPoint("TOPRIGHT", c, "TOPRIGHT", -W.CARD_PAD, -15)
+	c.title:SetPoint("TOPRIGHT", c, "TOPRIGHT", -c.pad, -15)
 	if c.title.SetWordWrap then c.title:SetWordWrap(false) end
 	function c:SetTitle(text) self.title:SetText(text or "") end
 	---@param bottom number where the lowest row ends, from the top
 	---@return number height
 	function c:Fit(bottom)
-		self:SetHeight(ceil(bottom) + W.CARD_PAD)
+		self:SetHeight(ceil(bottom) + self.pad)
 		return self:GetHeight()
 	end
 	c:SetTitle(opts.title)
@@ -655,10 +657,22 @@ function W.WindowScale()
 	return math.max(0.8, math.min(1.5, s))
 end
 
+---The largest scale up to `scale` at which something `width` by `height` still fits the screen (#383): a window is never larger
+---than what shows it, so its title bar can always be reached.
+---@param scale number
+---@param width number
+---@param height number
+---@return number
+function W.FitScale(scale, width, height)
+	local sw, sh = UIParent:GetWidth(), UIParent:GetHeight()
+	if type(sw) ~= "number" or type(sh) ~= "number" or sw <= 0 or sh <= 0 or width <= 0 or height <= 0 then return scale end
+	return min(scale, sw / width, sh / height)
+end
+
 ---@param frame table
 function W.ApplyScale(frame)
 	if not (frame and frame.SetScale) then return end
-	frame:SetScale(W.WindowScale())
+	frame:SetScale(W.FitScale(W.WindowScale(), frame:GetWidth() or 0, (frame:GetHeight() or 0) + (frame.auTopExtra or 0)))
 	-- the 1-pixel lines are measured again when a pixel of this window is no longer what it was (#470)
 	local pixel = Theme.PixelSize(frame)
 	if frame.auPixel ~= pixel then
@@ -670,7 +684,8 @@ end
 -- the open windows follow a change of the settings (#192): scale, title, then their own redraw and the text colours
 local function FollowSettings()
 	for _, f in ipairs(W.windows) do
-		if f:IsShown() then
+		if f.auFollow then f.auFollow()   -- the main window follows by itself (UI/MainWindow.lua), open or not
+		elseif f:IsShown() then
 			W.ApplyScale(f)
 			if f.titleKey then f.title:SetText(NS:L(f.titleKey)) end
 			if f.auRefresh then
@@ -682,6 +697,13 @@ local function FollowSettings()
 	end
 end
 W.FollowSettings = FollowSettings
+
+---The windows follow the settings from the first one that is made.
+function W.ListenToSettings()
+	if W.following or not (NS.Config and NS.Config.OnChange) then return end
+	W.following = true
+	NS.Config:OnChange(FollowSettings)
+end
 
 ---Lets Esc close a named window (#174): the client hides every frame named in UISpecialFrames when Esc is pressed,
 ---before it opens the game menu. Never for the NPC dialogue window (ADR 0020).
@@ -773,7 +795,8 @@ function W.ResetPositions()
 	if list then for k in pairs(list) do list[k] = nil end end
 	for _, f in ipairs(W.windows) do
 		local h = f.auHomePoint
-		if h then
+		if f.auReset then f.auReset()
+		elseif h then
 			f:ClearAllPoints()
 			f:SetPoint(h[1], UIParent, h[1], h[2], h[3])
 		end
@@ -809,6 +832,7 @@ function W.Window(parent, width, height, title, opts)
 	f:SetMovable(true)
 	f:EnableMouse(true)
 	f:SetClampedToScreen(true)
+	if f.SetClampRectInsets then f:SetClampRectInsets(0, 0, W.BAR_ABOVE, 0) end   -- the title bar too stays on the screen (#383)
 	f:RegisterForDrag("LeftButton")
 
 	-- the window's shape: fill, ring and shadow from the top of the title bar to the frame's bottom
@@ -875,9 +899,6 @@ function W.Window(parent, width, height, title, opts)
 	end)
 	f:HookScript("OnHide", function() W.HideTip() end)
 	table.insert(W.windows, f)
-	if not W.following and NS.Config and NS.Config.OnChange then
-		W.following = true
-		NS.Config:OnChange(FollowSettings)
-	end
+	W.ListenToSettings()
 	return f
 end

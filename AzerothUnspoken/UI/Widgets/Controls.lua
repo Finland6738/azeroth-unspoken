@@ -25,13 +25,14 @@ W.BADGE_ALPHA = 0.16   -- the tone of a badge's pill over its opaque base, in ev
 -- label: it runs again when the mode changes)
 local function BadgeWords(label)
 	local f = label:GetParent()
+	local more = floor((Theme.TextScaleOf(f) - 1) * 12 + 0.5)   -- the larger text of the main window (#503)
 	if f.tone == "count" then
 		label:SetText(label.auWords or "")
-		f:SetSize(min(34, max(16, ceil(label:GetStringWidth() or 0) + 8)), 16)
+		f:SetSize(min(34 + 2 * more, max(16 + more, ceil(label:GetStringWidth() or 0) + 8)), 16 + more)
 		return
 	end
 	label:SetText(Theme.WithCue(label.auToken, label.auWords or ""))
-	f:SetSize(max(24, ceil(label:GetStringWidth() or 0) + 16), 20)
+	f:SetSize(max(24, ceil(label:GetStringWidth() or 0) + 16), 20 + more)
 end
 
 ---A status label (20 high) whose width follows its words: an opaque base in surface-1 with the tone's colour at 16 % over it, the
@@ -82,6 +83,7 @@ end
 function W.TitleBar(parent, opts)
 	opts = opts or {}
 	local bar = CreateFrame("Frame", nil, parent)
+	bar.auTextScope = false   -- its height is fixed: its texts keep their size whatever ui.textSize says (#503)
 	bar:SetHeight(W.TITLEBAR)
 	bar.fill = Theme.Slice(bar, "rr_fill_12", "surface-1", "BACKGROUND")
 	bar.fill:SetAllPoints(bar)
@@ -834,6 +836,19 @@ function W.Slider(parent, width, least, most, onChange, opts)
 		self.value = max(self.min, min(self.max, tonumber(v) or self.min))
 		Place()
 	end
+	---Another width, buttons included (a form that follows its window).
+	function s:Resize(w)
+		w = max(w, 2 * self.inset + 24)
+		if self.width == w - 2 * self.inset then return end
+		self:SetWidth(w)
+		self.width = w - 2 * self.inset
+		self.bar:SetWidth(self.width)
+		if self.zero then
+			self.zero:ClearAllPoints()
+			self.zero:SetPoint("CENTER", self, "LEFT", self.inset + self.width * origin, 0)
+		end
+		Place()
+	end
 	---Moves by `n` steps (the "-" and "+", the wheel) and saves at once.
 	---@param n number
 	function s:Step(n) self:Set(self.value + n * self.step, true) end
@@ -971,10 +986,11 @@ W.DIALOG = { pad = 24, gap = 8, guard = 0.4 }
 ---The keyboard (#502): Tab moves between the two buttons, a ring shows which one has it, Enter presses it, Esc
 ---cancels. The keyboard starts on Confirm, and on Cancel when the answer loses data (`danger`): an Enter meant for the chat never
 ---deletes anything. Enter counts after 0.4 s, so the press that opened the question does not answer it. A fight cancels the
----question as Cancel does (#379; W.CatchKeys says what the keys do during one). `:Open()`, `:Close()`, `.card`.
+---question as Cancel does (#379; W.CatchKeys says what the keys do during one). `:Open()`, `:Close()`, `.card`. opts: width, area (the
+---region the card is in the middle of, when it is not the whole window).
 ---@param parent? table
 ---@param name? string the global name (the client's Esc, in a fight)
----@param opts? { width?: number }
+---@param opts? { width?: number, area?: table }
 ---@return table dialog
 function W.Dialog(parent, name, opts)
 	opts = opts or {}
@@ -996,7 +1012,7 @@ function W.Dialog(parent, name, opts)
 	d.card = CreateFrame("Frame", nil, d)
 	d.card:SetFrameLevel((d:GetFrameLevel() or 1) + 2)
 	d.card:SetSize(width, 200)
-	d.card:SetPoint("CENTER", d, "CENTER", 0, 0)
+	d.card:SetPoint("CENTER", opts.area or d, "CENTER", 0, 0)
 	d.card:EnableMouse(true)
 	d.card.parts = Theme.Panel(d.card, { radius = "extra-large", fill = "surface-3", border = false, shadow = true })
 	d.title = W.Text(d.card, "title-large", "text-1")

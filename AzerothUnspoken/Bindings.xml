@@ -23,6 +23,15 @@
 	<Binding name="AZEROTHUNSPOKEN_JOURNAL" category="ADDONS">
 		AzerothUnspoken_Journal()
 	</Binding>
+	<Binding name="AZEROTHUNSPOKEN_RELATIONS" category="ADDONS">
+		AzerothUnspoken_Relations()
+	</Binding>
+	<Binding name="AZEROTHUNSPOKEN_SOUL" category="ADDONS">
+		AzerothUnspoken_Soul()
+	</Binding>
+	<Binding name="AZEROTHUNSPOKEN_SETTINGS" category="ADDONS">
+		AzerothUnspoken_Settings()
+	</Binding>
 	<Binding name="AZEROTHUNSPOKEN_NPC" category="ADDONS">
 		AzerothUnspoken_NPCDialogue()
 	</Binding>

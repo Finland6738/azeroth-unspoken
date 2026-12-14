@@ -167,24 +167,21 @@ end)
 -- #180: the settings panel
 ---------------------------------------------------------------------------
 T.run("#180: settings labels and value buttons fit, in English and Italian", function()
-	local panel = NS.SettingsFrame.panel
-	T.ok(panel ~= nil, "the panel exists")
-	panel:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 0, 0)   -- the canvas the client gives it
-	panel:SetSize(680, 560)
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
-		panel:Refresh()
+		local panel = NS.SettingsFrame:View()
+		for _, p in ipairs(NS.SettingsFrame.PAGES) do NS.OpenSettings(p.id) end   -- every page laid out in this language
 		local bad = {}
 		for key, row in pairs(panel.rows) do
 			if row.label and row.label:GetText() ~= "" then
-				-- the label does not wrap (a cut label shows "..."): it fits its width
-				Fits(bad, row.label:GetText(), row.label._s.w or 226, "label")
+				-- UI-AC3: the label is as wide as its words, or wraps: never cut
+				if row.label:IsTruncated() then table.insert(bad, "label " .. row.label:GetText()) end
 			end
 			if row.button then Fits(bad, row.button:GetText(), row.button:GetWidth(), "button " .. key) end
 			-- a menu's field: every value it can show, up to its arrow
 			if row.select then
 				for _, c in ipairs(row.select.choices) do
-					if Units(c.text) + 12 + 32 > row.select:GetWidth() and not (key == "opt_wheel_preset" or key == "opt_wheel_emote") then
+					if Units(c.text) + 12 + 32 > row.select:GetWidth() and not (key == "opt_wheel_preset" or key == "opt_wheel_emote" or key == "opt_pack") then
 						table.insert(bad, ("value %s '%s' in %d"):format(key, c.text, row.select:GetWidth()))
 					end
 				end
@@ -194,8 +191,9 @@ T.run("#180: settings labels and value buttons fit, in English and Italian", fun
 				local words = { "on", "off" }
 				if key == "opt_auto" then words = { "consent_off_reading", "consent_off_ready", "consent_auto_fallback", "on", "off" }
 				elseif key == "opt_trp3_others" or key == "opt_romance_adult" then words = { "consent_off_reading", "consent_off_ready", "on", "off" } end
+				-- UI-AC3: when they ask for more room the switch goes under its label, at the left of the card
 				for _, k in ipairs(words) do
-					if row.text:GetLeft() + Units(NS:L(k)) > row.switch.parent:GetRight() - 8 then table.insert(bad, ("switch %s '%s'"):format(key, NS:L(k))) end
+					if W.CARD_PAD + 50 + Units(NS:L(k)) > row.switch.parent:GetWidth() - W.CARD_PAD then table.insert(bad, ("switch %s '%s'"):format(key, NS:L(k))) end
 				end
 			end
 		end
@@ -230,19 +228,19 @@ T.run("#180 #182: journal tabs, the songbook and the soul window, in English and
 		Restore()
 		NS.db.locale = lang
 		NS.db.ui.wizardDone = true
-		for _, id in ipairs({ "memories", "places", "flags", "session", "stories", "relations", "people", "songbook" }) do
+		for _, id in ipairs({ "memories", "places", "flags", "session", "stories", "songbook" }) do
 			NS.JournalFrame:Open(id)
-			local f = _G.AzerothUnspokenJournal
-			CheckWindow(f, ("%s journal %s"):format(lang, id), 680)
+			local f = _G.AzerothUnspokenWindow
+			CheckWindow(f, ("%s journal %s"):format(lang, id), 768)
 			T.eq(table.concat(LAYOUT(f), "; "), "", ("%s journal %s: nothing over another, nothing outside, no words cut"):format(lang, id))
 			NS.JournalFrame:Close()
 		end
 		NS.ProfileFrame:Open()
-		local p = _G.AzerothUnspokenProfile
-		CheckWindow(p, lang .. " soul window", 720)
+		local p = _G.AzerothUnspokenWindow
+		CheckWindow(p, lang .. " soul window", 768)
 		AddOn_TotalRP3 = {}
 		NS.ProfileFrame:Refresh()
-		CheckWindow(p, lang .. " soul window with Total RP 3", 720)
+		CheckWindow(p, lang .. " soul window with Total RP 3", 768)
 		T.eq(table.concat(LAYOUT(p), "; "), "", lang .. " soul window: nothing overlaps")
 		NS.ProfileFrame:Close()
 		AddOn_TotalRP3 = nil
@@ -505,37 +503,33 @@ T.run("#501: a disabled control, the edge of a control and an active control aga
 	end)
 end)
 
--- the segmented controls of the settings page fit their room (section width minus the label column and the margin), in both
--- languages: a long word would push the pill past the section's edge
-T.run("UI-6: the settings page's controls fit their sections, in English and Italian", function()
-	local panel = NS.SettingsFrame.panel
-	for _, lang in ipairs({ "en", "it" }) do
-		NS.db.locale = lang
-		panel:Refresh()
-		for key, row in pairs(panel.rows) do
-			local control = row.seg or row.slider or row.box or row.select or row.switch   -- UI-7: a copy box ends inside its section too
-			if control then
-				local section = control.parent
-				T.ok(control:GetRight() <= section:GetRight() - 8, ("%s %s: ends at %d of %d"):format(lang, key, control:GetRight(), section:GetRight()))
+-- the controls of the settings end inside their cards, in both languages, whatever the width of the page: a choice of words that is too
+-- long for a narrow card becomes a menu (W.Options)
+T.run("UI-6, UI-AC3: the controls of the settings fit their cards, in English and Italian, on every width", function()
+	local saved = NS.cdb.windows.AzerothUnspokenWindow
+	for _, width in ipairs({ 760, 900, 984 }) do
+		NS.cdb.windows.AzerothUnspokenWindow = { "CENTER", "CENTER", 0, 0, w = width, h = 600 }
+		NS.OpenSettings()
+		NS.MainWindow:Follow()
+		for _, lang in ipairs({ "en", "it" }) do
+			NS.db.locale = lang
+			local view = NS.SettingsFrame:View()
+			for _, p in ipairs(NS.SettingsFrame.PAGES) do
+				NS.OpenSettings(p.id)
+				for _, row in ipairs(view.pages[p.id].rows) do
+					local control = row.options or row.slider or row.box or row.select or row.switch or row.button
+					if control and control:IsShown() then
+						T.ok(control:GetRight() <= control.parent:GetRight() - W.CARD_PAD + 0.5,
+							("%s %s at %d: ends at %d of %d"):format(lang, row.key, width, control:GetRight(), control.parent:GetRight()))
+					end
+				end
 			end
 		end
-		-- UI-7: the Info section's texts are one under the other, never over each other, and the section holds the boxes
-		local info, order, prevBottom = panel.info, { "info_made_by", "info_nebula", "info_licence", "info_fanmade", "info_copy_hint" }, 0
-		local logoBottom = -select(5, info.logo:GetPoint()) + info.logo:GetHeight()
-		for _, id in ipairs(order) do
-			local fs = info.texts[id]
-			local top = -select(5, fs:GetPoint())
-			T.ok(top >= prevBottom, ("%s %s: starts under the text before it (%d >= %d)"):format(lang, id, top, prevBottom))
-			if id == "info_licence" then T.ok(top >= logoBottom, lang .. ": the wide texts start under the logo") end
-			prevBottom = top + fs:GetStringHeight()
-		end
-		local section = info.links[1].box.parent
-		for _, row in ipairs(info.links) do
-			T.ok(-row.box._s.points[1][3] >= prevBottom, lang .. ": " .. row.key .. " is under the texts")
-			T.ok(-row.box._s.points[1][3] + 24 <= section:GetHeight(), lang .. ": " .. row.key .. " is inside the section")
-		end
 	end
+	NS.cdb.windows.AzerothUnspokenWindow = saved
 	NS.db.locale = "en"
+	NS.Shell:Close()
+	NS.MainWindow:Follow()
 end)
 
 -- #296: the date column of the journal holds the whole stamp "%Y-%m-%d %H:%M" (16 mono characters, 0.6 em each in the 13-unit
@@ -548,13 +542,13 @@ T.run("#296: the journal's date column fits the 16-character stamp, and every ta
 	local need = math.ceil(#stamp * 0.6 * 13)   -- 124.8 units of Mono 13; the gap between two columns is the table's (W.TABLE_GAP)
 	for _, tab in ipairs(NS.JournalFrame.tabs) do
 		NS.JournalFrame:Open(tab.id)
-		local j = _G.AzerothUnspokenJournal
+		local j = NS.JournalFrame.frame
 		local tbl = j.table
-		tbl:SetWidth(j:GetWidth() - 32); tbl:Layout()
+		tbl:Layout()
 		local pos = tbl.pos
 		local total = 0
 		for i = 1, #pos do total = total + pos[i].w end
-		T.ok(total <= j:GetWidth() - 32 + 1, tab.id .. ": the columns fit the window (" .. total .. ")")
+		T.ok(total <= tbl:GetWidth() + 1, tab.id .. ": the columns fit the window (" .. total .. ")")
 		if pos[2] and pos[2].w > 0 then
 			T.ok(pos[2].w >= need, tab.id .. ": the date column (" .. pos[2].w .. ") holds the stamp (" .. need .. ")")
 		end
@@ -571,7 +565,7 @@ T.run("#297: the traits title is one line and the menus are below it", function(
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
 		NS.RelationsFrame:Open({ kind = "player", key = "Dara-Stormrage" })
-		local f = _G.AzerothUnspokenRelations
+		local f = NS.RelationsFrame.frame
 		local title = f.dSees.title
 		T.ok(title:GetStringHeight() <= title:FontSize() + 2 and not title:IsTruncated(), lang .. ": the title is one line, whole")
 		for trait, b in pairs(f.dTraits) do
@@ -650,27 +644,22 @@ T.run("UI-AC2: every view opens whole, in English and Italian, at scale 0.8, 1 a
 	R:Propose("Brenna-Argentdawnkeep", "group")
 	Pers:SetArchetype("veteran")
 	local J, RF = NS.JournalFrame, NS.RelationsFrame
+	local function Main() return _G.AzerothUnspokenWindow end
 	local views = {
-		soul = function() NS.ProfileFrame:Open() return _G.AzerothUnspokenProfile end,
-		export = function() J:ShowExport(("a line of the journal "):rep(300)) return _G.AzerothUnspokenJournalExport end,
-		["relations list"] = function() RF:Open("list") return _G.AzerothUnspokenRelations end,
-		["relations people"] = function() RF:Open("people") return _G.AzerothUnspokenRelations end,
-		["relations options"] = function() RF:Open("options") return _G.AzerothUnspokenRelations end,
-		["relations detail"] = function() RF:Open({ kind = "player", key = key }) return _G.AzerothUnspokenRelations end,
+		soul = function() NS.ProfileFrame:Open() return Main() end,
+		export = function() NS.Shell:ShowExport(("a line of the journal "):rep(300), "mem_export") return _G.AzerothUnspokenExport end,
+		["relations list"] = function() RF:Open("list") return Main() end,
+		["relations people"] = function() RF:Open("people") return Main() end,
+		["relations options"] = function() RF:Open("options") return Main() end,
+		["relations detail"] = function() RF:Open({ kind = "player", key = key }) return Main() end,
 		["relations question"] = function()
 			RF:Open("list")
-			_G.AzerothUnspokenRelations.reset:Click()
-			return _G.AzerothUnspokenRelations.dialog
+			NS.RelationsFrame.frame.reset:Click()
+			return NS.RelationsFrame.frame.dialog
 		end,
-		settings = function()
-			local p = NS.SettingsFrame.panel
-			p:ClearAllPoints()
-			p:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 0, 0)
-			p:SetSize(680, 560)
-			p:Show(); p:Refresh()
-			return p
-		end,
+		info = function() NS.Shell:Open("info") return Main() end,
 	}
+	for _, p in ipairs(NS.SettingsFrame.PAGES) do views["settings " .. p.id] = function() NS.OpenSettings(p.id) return Main() end end
 	for page = 1, Wizard:NumberOfPages() do
 		views["guide " .. page] = function()
 			NS.db.ui.wizardDone = false
@@ -680,7 +669,7 @@ T.run("UI-AC2: every view opens whole, in English and Italian, at scale 0.8, 1 a
 		end
 	end
 	for _, tab in ipairs(J.tabs) do
-		views["journal " .. tab.id] = function() J:Open(tab.id) return _G.AzerothUnspokenJournal end
+		views["journal " .. tab.id] = function() J:Open(tab.id) return Main() end
 	end
 	for _, lang in ipairs({ "en", "it" }) do
 		for _, scale in ipairs({ 0.8, 1, 1.5 }) do

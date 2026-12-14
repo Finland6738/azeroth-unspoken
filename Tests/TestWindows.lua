@@ -5,11 +5,9 @@ local NS = ...
 local W, Config, Windows, Wizard, Narrator = NS.Widgets, NS.Config, NS.Windows, NS.Wizard, NS.Narrator
 local Theme = NS.Theme
 
+-- UI-AC3: the journal, Relationships, the soul and the settings are pages of one window (Tests/TestMainWindow.lua has its own tests)
 local WINDOWS = {
-	journal = { name = "AzerothUnspokenJournal", open = function() NS.JournalFrame:Open() end },
-	export = { name = "AzerothUnspokenJournalExport", open = function() NS.JournalFrame:ShowExport("text") end },
-	relations = { name = "AzerothUnspokenRelations", open = function() NS.RelationsFrame:Open() end },
-	profile = { name = "AzerothUnspokenProfile", open = function() NS.ProfileFrame:Open() end },
+	main = { name = "AzerothUnspokenWindow", open = function() NS.JournalFrame:Open() end },
 	wizard = { name = "AzerothUnspokenWizard", open = function() NS.db.ui.wizardDone = false; Wizard:Open() end },
 }
 
@@ -94,10 +92,10 @@ T.run("#187 UI-3: no palette of its own, what loses data has the danger button",
 	T.eq(W.PALETTE, nil, "the flat bronze palette is gone (UI-3)")
 	T.eq(W.BRAND, nil, "and the brand violet")
 	NS.JournalFrame:Open()
-	local journal = _G.AzerothUnspokenJournal
+	local journal = NS.JournalFrame.frame
 	T.eq(journal.reset.variant, "danger", "Forget everything has the destructive style")
 	NS.RelationsFrame:Open()
-	T.eq(_G.AzerothUnspokenRelations.reset.variant, "danger", "and so has the relationships' Forget everything")
+	T.eq(NS.RelationsFrame.frame.reset.variant, "danger", "and so has the relationships' Forget everything")
 	Reset()
 end)
 
@@ -109,12 +107,13 @@ T.run("#182: the window scale applies to every window and to the dialogue window
 	end
 	Config:Set("ui.windowScale", 1.3)
 	for id, def in pairs(WINDOWS) do
+		def.open()
 		T.eq(_G[def.name]:GetScale(), 1.3, id .. ": follows the setting while open")
 	end
 	T.eq(_G.AzerothUnspokenDialogue:GetScale(), 1.3, "the NPC dialogue window too")
 	Reset()
 	NS.JournalFrame:Open()
-	T.eq(_G.AzerothUnspokenJournal:GetScale(), 1, "a window opened later has the current scale")
+	T.eq(_G.AzerothUnspokenWindow:GetScale(), 1, "a window opened later has the current scale")
 	T.ok(not Config:Set("ui.windowScale", "big"), "not a number: refused")
 	Config:Set("ui.windowScale", 3)
 	T.eq(NS.db.ui.windowScale, 1.5, "at most 1.5")
@@ -203,7 +202,7 @@ end)
 T.run("#182: consent and privacy text is 12 units or more", function()
 	Reset()
 	NS.RelationsFrame:Open("options")
-	local rel = _G.AzerothUnspokenRelations
+	local rel = NS.RelationsFrame.frame
 	-- UI-6: the texts are Theme fonts (every one is 12 units or more: Tests/TestTheme.lua) with a token
 	for _, fs in ipairs({ rel.intro, rel.privacy, rel.warning, rel.optionsHint }) do
 		T.ok(fs ~= nil and fs.auThemed == true, "a privacy or consent text of the relationships, in a theme font")
@@ -243,32 +242,31 @@ end)
 T.run("#192: the export box is as tall as its text, and scrolls", function()
 	Reset()
 	local short = "one line"
-	NS.JournalFrame:ShowExport(short)
-	local f = _G.AzerothUnspokenJournalExport
+	NS.Shell:ShowExport(short, "mem_export")
+	local f = _G.AzerothUnspokenExport
 	local h1 = f.box:GetHeight()
 	local long = string.rep("A memory of the road, with a place and a date. ", 400)
-	NS.JournalFrame:ShowExport(long)
+	NS.Shell:ShowExport(long, "mem_export")
 	local h2 = f.box:GetHeight()
 	T.ok(h2 > h1 and h2 > 1000, "a long text gives a taller box: " .. h1 .. " -> " .. h2)
 	T.eq(f.box:GetText(), long, "the whole text")
 	T.ok(f.box.scripts.OnCursorChanged ~= nil, "the cursor is kept in view")
-	T.eq(f.title:GetText(), NS:L("mem_export"):upper(), "the title of the journal's export")
+	T.eq(f.title:GetText(), NS:L("mem_export"), "the title of the journal's export")
 	NS.RelationsFrame:ShowExport()
-	T.eq(f.title:GetText(), NS:L("rel_export"):upper(), "or of the relationships'")
+	T.eq(f.title:GetText(), NS:L("rel_export"), "or of the relationships'")
 	f:Hide()
 end)
 
 T.run("#192: one 'settings changed' notice, followed by the open windows; a language change re-labels them", function()
 	Reset()
-	NS.JournalFrame:Open()
-	NS.ProfileFrame:Open()
-	T.eq(_G.AzerothUnspokenJournal.title:GetText(), "CHARACTER JOURNAL", "English, in capitals")
+	local items = NS.Shell:Open("settings:general") and NS.Shell.parts.items
+	T.eq(NS.Shell.parts.name:GetText(), "Settings", "English")
 	local heard = {}
 	Config:OnChange(function(path) table.insert(heard, tostring(path)) end)
 	T.ok(NS.SettingsFrame:Row("opt_language").select:Choose("it"), "Italiano, in the menu")
 	T.ok(#heard >= 1 and heard[#heard] == "opt_language", "the panel sends the notice")
-	T.ok(_G.AzerothUnspokenJournal.title:GetText() ~= "CHARACTER JOURNAL", "the open journal follows the language")
-	T.ok(_G.AzerothUnspokenProfile.title:GetText() == NS:L("soul_title"):upper(), "and the character soul")
+	T.eq(NS.Shell.parts.name:GetText(), "Impostazioni", "the open window follows the language")
+	T.ok(items.journal:GetText() == "Diario" and NS.Shell.parts.tabs.settings.buttons.general:GetText() == NS:L("opt_section_general"), "and so do the rail and the tabs")
 	NS.db.locale = "en"
 	Config:Set("intensity", 40)
 	T.eq(heard[#heard], "intensity", "Config:Set sends it too")
@@ -282,15 +280,24 @@ T.run("#192: one 'settings changed' notice, followed by the open windows; a lang
 	Reset()
 end)
 
-T.run("#192: the classic Interface Options are opened with two calls", function()
-	local calls = 0
-	local savedSettings = Settings
-	Settings = nil
-	InterfaceOptionsFrame_OpenToCategory = function() calls = calls + 1 end
-	NS.OpenSettings()
-	T.eq(calls, 2, "two calls")
-	InterfaceOptionsFrame_OpenToCategory = nil
-	Settings = savedSettings
+T.run("#365: the settings and Info open without the client's Settings, with the commands too", function()
+	Reset()
+	local savedSettings, savedClassic = Settings, InterfaceOptionsFrame_OpenToCategory
+	Settings, InterfaceOptionsFrame_OpenToCategory = nil, nil
+	for command, dest in pairs({ options = "settings", settings = "settings", about = "info" }) do
+		Reset()
+		SlashCmdList.AZEROTHUNSPOKEN(command)
+		T.ok(NS.Shell:IsOn(dest), "/au " .. command .. " opens the window")
+	end
+	-- a window that cannot be built: the credits go to the chat
+	local open = NS.Shell.Open
+	NS.Shell.Open = function() return false end
+	SENT = {}
+	SlashCmdList.AZEROTHUNSPOKEN("about")
+	T.ok(T.sentContains(NS:L("info_made_by")), "no window: the credits in the chat")
+	NS.Shell.Open = open
+	Settings, InterfaceOptionsFrame_OpenToCategory = savedSettings, savedClassic
+	Reset()
 end)
 
 T.run("#190: the windows' Dialogs end when the window closes (UI-5; W.Confirm is gone since UI-6)", function()
@@ -298,10 +305,10 @@ T.run("#190: the windows' Dialogs end when the window closes (UI-5; W.Confirm is
 	T.eq(W.Confirm, nil, "no two-click confirmation any more: every irreversible action asks through a Dialog")
 	-- UI-5: the relationships window asks through a Dialog; closing the window cancels the question, and it never comes back
 	NS.RelationsFrame:Open("list")
-	local rel = _G.AzerothUnspokenRelations
+	local rel = NS.RelationsFrame.frame
 	rel.reset:Click()
 	T.ok(rel.dialog:IsShown() and rel.dialog.confirm.variant == "danger", "asks")
-	rel:Hide()
+	NS.Shell:Close()
 	T.ok(not rel.dialog:IsShown(), "closing the window cancelled the question")
 	NS.RelationsFrame:Open("list")
 	T.ok(not rel.dialog:IsShown(), "and it is not there when the window opens again")
@@ -314,7 +321,7 @@ T.run("#190: the windows' Dialogs end when the window closes (UI-5; W.Confirm is
 	rel.dialog.confirm:Click()
 	T.ok(R:Get("player", "Dara-Stormrage") == nil, "Confirm forgets everything")
 	T.ok(rel.snackbar:IsShown() and rel.snackbar:Message() == NS:L("rel_toast_reset"), "and a Toast says so")
-	rel:Hide()
+	NS.Shell:Close()
 	T.ok(not rel.snackbar:IsShown(), "closing the window takes the toast away")
 	Reset()
 end)
@@ -331,22 +338,22 @@ T.run("UI-5: the journal and the relationships window need no W.Adopt, and follo
 	local function Clean(f, where) T.eq(W.Adopt(f), 0, where .. ": no text is left for W.Adopt") end
 	for _, tab in ipairs(NS.JournalFrame.tabs) do
 		NS.JournalFrame:Open(tab.id)
-		Clean(_G.AzerothUnspokenJournal, "journal " .. tab.id)
+		Clean(NS.JournalFrame.frame, "journal " .. tab.id)
 	end
-	NS.JournalFrame:ShowExport("text")
-	Clean(_G.AzerothUnspokenJournalExport, "the export window")
+	NS.Shell:ShowExport("text", "mem_export")
+	Clean(_G.AzerothUnspokenExport, "the export window")
 	for _, where in ipairs({ "list", "people", "options", { kind = "player", key = "Dara-Stormrage" } }) do
 		NS.RelationsFrame:Open(where)
-		Clean(_G.AzerothUnspokenRelations, "relationships " .. (type(where) == "table" and "detail" or where))
+		Clean(NS.RelationsFrame.frame, "relationships " .. (type(where) == "table" and "detail" or where))
 	end
 	-- the dialog and the toast are made of themed texts too
-	local rel = _G.AzerothUnspokenRelations
+	local rel = NS.RelationsFrame.frame
 	rel.dialog:Ask({ title = "a", text = "b", confirm = "c", cancel = "d" })
 	rel.dialog:Hide()
 	Clean(rel, "relationships with a dialog")
 	-- a theme change redraws the words coloured by W.Hex without a /reload (the window's refresh)
 	NS.JournalFrame:Open("memories")
-	local journal = _G.AzerothUnspokenJournal
+	local journal = NS.JournalFrame.frame
 	local function FirstRowText() return journal.table:VisibleRows()[1].cells[1]:GetText() end
 	-- the pin of a permanent memory: an icon of the atlas written in the text, in the theme's accent-text
 	local function Pin()
@@ -388,25 +395,28 @@ T.run("UI-6: the guide, the soul window and the settings page need no W.Adopt, a
 	NS.db.locale = "it"
 	-- the soul window, with its question open
 	NS.ProfileFrame:Open()
-	local soul = _G.AzerothUnspokenProfile
+	local soul = NS.ProfileFrame.frame
 	Clean(soul, "soul window")
 	soul.reset:Click()
 	Clean(soul, "soul window with its question")
 	soul.dialog:Hide()
 	NS.ProfileFrame:Close()
-	-- the settings page, in both languages
-	local panel = NS.SettingsFrame.panel
+	-- the settings, every page in both languages
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
-		panel:Refresh()
-		Clean(panel, "settings page " .. lang)
+		for _, p in ipairs(NS.SettingsFrame.PAGES) do
+			NS.OpenSettings(p.id)
+			Clean(_G.AzerothUnspokenWindow, "settings page " .. p.id .. " " .. lang)
+		end
 	end
 	NS.db.locale = "it"
+	local view = NS.SettingsFrame:View()
+	NS.OpenSettings("appearance")
 	-- a theme change recolours the page without /reload: a title of a section, a switch and a number in Aurora
 	local function Colour(fs) return table.concat({ fs._s.textColor and fs._s.textColor[1] or -1, fs._s.textColor and fs._s.textColor[2] or -1 }, ",") end
-	local title = panel.headers[1].fs
+	local title = view.pages.appearance.cards[1].title
 	local before = Colour(title)
-	local number = panel.rows.opt_scale.text
+	local number = view.rows.opt_scale.text
 	local numberBefore = Colour(number)
 	Config:Set("ui.theme", "aurora")
 	T.ok(Colour(title) ~= before, "the section title follows the theme")
@@ -414,13 +424,13 @@ T.run("UI-6: the guide, the soul window and the settings page need no W.Adopt, a
 	Config:Set("ui.theme", "nebula")
 	T.eq(Colour(title), before, "and back")
 	-- the segment that says the theme is the chosen one
-	T.eq(panel.rows.opt_theme.seg:Active(), "nebula", "the theme row shows the theme")
+	T.eq(view.rows.opt_theme.seg:Active(), "nebula", "the theme row shows the theme")
 	-- UI-AC1: the three themes and the three colour-vision modes are chosen here, at once, and the rows show them
-	panel.rows.opt_theme.seg.buttons.accord:Click()
-	T.ok(Theme.Current() == "accord" and NS.db.ui.theme == "accord" and panel.rows.opt_theme.seg:Active() == "accord", "Accord, with a click")
+	view.rows.opt_theme.seg.buttons.accord:Click()
+	T.ok(Theme.Current() == "accord" and NS.db.ui.theme == "accord" and view.rows.opt_theme.seg:Active() == "accord", "Accord, with a click")
 	for _, id in ipairs({ "rg", "by", "normal" }) do
-		panel.rows.opt_vision.seg.buttons[id]:Click()
-		T.ok(Theme.Vision() == id and NS.db.ui.vision == id and panel.rows.opt_vision.seg:Active() == id, "colour vision " .. id)
+		view.rows.opt_vision.seg.buttons[id]:Click()
+		T.ok(Theme.Vision() == id and NS.db.ui.vision == id and view.rows.opt_vision.seg:Active() == id, "colour vision " .. id)
 	end
 	Config:Set("ui.theme", "nebula")
 	Reset()
@@ -431,28 +441,28 @@ T.run("UI-AC1: every window opens whole in the three themes and the three colour
 	NS.Relationships:AddPlayer("Dara-Stormrage", "user")
 	local failures = #NS.Diagnostics.errors
 	local windows = {
-		journal = function() NS.JournalFrame:Open("memories"); return _G.AzerothUnspokenJournal end,
-		relations = function() NS.RelationsFrame:Open("list"); return _G.AzerothUnspokenRelations end,
-		detail = function() NS.RelationsFrame:Open({ kind = "player", key = "Dara-Stormrage" }); return _G.AzerothUnspokenRelations end,
-		soul = function() NS.ProfileFrame:Open(); return _G.AzerothUnspokenProfile end,
+		journal = function() NS.JournalFrame:Open("memories"); return NS.JournalFrame.frame end,
+		relations = function() NS.RelationsFrame:Open("list"); return NS.RelationsFrame.frame end,
+		detail = function() NS.RelationsFrame:Open({ kind = "player", key = "Dara-Stormrage" }); return NS.RelationsFrame.frame end,
+		soul = function() NS.ProfileFrame:Open(); return NS.ProfileFrame.frame end,
 		guide = function() NS.db.ui.wizardDone = false; Wizard:Open(); return Wizard:GetFrame() end,
-		settings = function() NS.SettingsFrame.panel:Show(); return NS.SettingsFrame.panel end,
+		settings = function() NS.OpenSettings(); return NS.SettingsFrame:View().parent end,
 	}
 	for name, open in pairs(windows) do
 		local f = open()
-		T.ok(f:IsShown(), name .. ": opens")
+		T.ok(f:IsVisible(), name .. ": opens")
 		for _, theme in ipairs(Config.THEMES) do
 			for _, mode in ipairs(Config.VISIONS) do
 				Config:Set("ui.theme", theme); Config:Set("ui.vision", mode)
 				local where = name .. " " .. theme .. "/" .. mode
-				T.ok(f:IsShown(), where .. ": still open")
+				T.ok(f:IsVisible(), where .. ": still open")
 				T.eq(W.Adopt(f), 0, where .. ": every text has a token")
 				local r, g, b = Theme.Color("bg", theme)
-				local c = f.chrome and f.chrome.fill._s.vertex or f.bg and f.bg._s.colorTex
+				local c = (f.chrome or _G.AzerothUnspokenWindow.chrome).fill._s.vertex
 				T.ok(c and c[1] == r and c[2] == g and c[3] == b, where .. ": its surface is the theme's")
 			end
 		end
-		f:Hide()
+		if f.chrome then f:Hide() else NS.Shell:Close() end
 	end
 	T.eq(#NS.Diagnostics.errors, failures, "no failure was reported")
 	Reset()
@@ -460,9 +470,10 @@ end)
 
 -- UI-ECO UI-7: Settings > Info: the credits, the licence, the fan-made notice, four read-only copy boxes and the NEBULA logo of
 -- the active theme, swapped at once by the theme registry. Only the mock client: the look, the Ctrl+C and the TGA are not tried.
-T.run("UI-7: the Info section: credits, licence, notice, copy boxes and the NEBULA logo of the theme", function()
-	local S, panel = NS.SettingsFrame, NS.SettingsFrame.panel
-	local info = panel.info
+T.run("UI-7, UI-AC3: the Info page: credits, licence, notice, the copy box and the NEBULA logo of the theme", function()
+	Reset()
+	local S = NS.SettingsFrame
+	local info = S:InfoView().info
 	local urls = {
 		kofi = "https://ko-fi.com/finland6738",
 	}
@@ -470,33 +481,29 @@ T.run("UI-7: the Info section: credits, licence, notice, copy boxes and the NEBU
 	for _, link in ipairs(S.LINKS) do T.eq(link.url, urls[link.id], link.id .. ": the address") end
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
-		panel:Refresh()
-		local last = panel.headers[#panel.headers]
-		T.eq(last.key, "opt_section_info", lang .. ": Info is the last section")
-		T.eq(last.fs:GetText(), NS:L("opt_section_info"), lang .. ": its title")
-		T.ok(last.section == panel.sections[#panel.sections], lang .. ": the last of the sections")
+		SlashCmdList.AZEROTHUNSPOKEN("about")
+		T.ok(NS.Shell:IsOn("info"), lang .. ": /au about opens Info")
 		-- the texts, in the language, one under the other
-		local y = 0
-		for _, id in ipairs({ "info_made_by", "info_nebula", "info_licence", "info_fanmade", "info_copy_hint" }) do
+		local y = math.huge
+		for _, id in ipairs({ "info_made_by", "info_nebula", "info_licence", "info_fanmade" }) do
 			local fs = info.texts[id]
 			T.eq(fs:GetText(), NS:L(id), lang .. ": " .. id)
-			local py = -select(5, fs:GetPoint())
-			T.ok(py > y, lang .. ": " .. id .. " is under the one before it")
-			y = py
+			T.ok(fs:GetTop() < y, lang .. ": " .. id .. " is under the one before it")
+			y = fs:GetTop()
 		end
 		T.ok(NS:L("info_made_by"):find("Finland", 1, true), lang .. ": credits to Finland")
 		T.ok(NS:L("info_nebula"):find("NEBULA", 1, true), lang .. ": and to the NEBULA community")
 		T.ok(NS:L("info_licence"):find("GPL-3.0-or-later", 1, true) and NS:L("info_licence"):find("CC BY 4.0", 1, true),
 			lang .. ": the mixed licence")
 		T.ok(NS:L("info_fanmade"):find("Blizzard Entertainment", 1, true), lang .. ": the fan-made notice")
+		T.ok(info.texts.info_copy_hint:GetText() == NS:L("info_copy_hint"), lang .. ": how to copy the link")
 		-- the copy boxes
 		for _, link in ipairs(S.LINKS) do
-			local row = panel.rows["opt_link_" .. link.id]
-			T.ok(row ~= nil and row.box ~= nil, lang .. ": a copy box for " .. link.id)
+			local row = S:Row("opt_link_" .. link.id)
+			T.ok(row ~= nil and row.box ~= nil and row.box:IsVisible(), lang .. ": a copy box for " .. link.id)
 			T.eq(row.label:GetText(), NS:L("opt_link_" .. link.id), lang .. ": its label")
 			T.eq(row.box:GetText(), link.url, lang .. ": it holds the address")
-			T.ok(-row.box._s.points[1][3] > y, lang .. ": " .. link.id .. " is under the texts")
-			T.ok(-row.box._s.points[1][3] + 24 <= last.section:GetHeight(), lang .. ": " .. link.id .. " is inside the section")
+			T.ok(row.box:GetBottom() >= row.box.parent:GetBottom() and row.box:GetRight() <= row.box.parent:GetRight(), lang .. ": " .. link.id .. " is inside its card")
 			-- read-only: a typed change is put back, a click selects it all
 			row.box:SetText(link.url .. "x")
 			row.box.scripts.OnTextChanged(row.box, true)
@@ -507,10 +514,7 @@ T.run("UI-7: the Info section: credits, licence, notice, copy boxes and the NEBU
 			T.eq(selected, 1, lang .. ": " .. link.id .. ": the text is selected when the box takes the keyboard")
 			row.box.HighlightText = nil
 		end
-		-- the help text is under the Info section
-		T.ok(select(5, panel.help:GetPoint()) <= select(5, last.section:GetPoint()) - last.section:GetHeight(),
-			lang .. ": the help is under the Info section")
-		T.eq(W.Adopt(panel), 0, lang .. ": the page, Info included, needs no W.Adopt")
+		T.eq(W.Adopt(_G.AzerothUnspokenWindow), 0, lang .. ": the page needs no W.Adopt")
 	end
 	-- Ko-fi is only a link here: no other text of the interface says it
 	for _, lang in ipairs({ "en", "it" }) do
@@ -543,23 +547,7 @@ T.run("UI-7: the Info section: credits, licence, notice, copy boxes and the NEBU
 	Reset()
 end)
 
-T.run("UI-7: /au about opens the settings on the Info section, /au about chat prints the credits", function()
-	local calls, scrolled = 0, nil
-	local savedSettings, savedOpen = Settings, InterfaceOptionsFrame_OpenToCategory
-	Settings = nil
-	InterfaceOptionsFrame_OpenToCategory = function() calls = calls + 1 end
-	local panel = NS.SettingsFrame.panel
-	panel:SetSize(680, 560)
-	local scroll = panel.scroll.scroll
-	T.ok(scroll ~= nil and scroll.kind == "ScrollFrame", "the settings scroll in the kit's own area (#498)")
-	local savedScroll = scroll.SetVerticalScroll
-	scroll.SetVerticalScroll = function(_, y) scrolled = y end
-	T.ok(panel.infoTop and panel.infoTop > 0, "the Info section has a place in the content")
-	SlashCmdList.AZEROTHUNSPOKEN("about")
-	T.eq(calls, 2, "/au about opens the settings (two calls, as /au options)")
-	T.ok(scrolled ~= nil and scrolled > 0 and scrolled <= panel.infoTop, "and scrolls down to the Info section")
-	scroll.SetVerticalScroll = savedScroll
-	Settings, InterfaceOptionsFrame_OpenToCategory = savedSettings, savedOpen
+T.run("UI-7: /au about chat prints the credits", function()
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
 		SENT = {}

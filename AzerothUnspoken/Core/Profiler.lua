@@ -321,7 +321,7 @@ function Profiler:Command(rest)
 		return
 	end
 	local lines = self:Report(true)
-	if word == "copy" and NS.JournalFrame and NS.JournalFrame:ShowExport(table.concat(lines, "\n"), "prof_export_title") then
+	if word == "copy" and NS.Shell and NS.Shell:ShowExport(table.concat(lines, "\n"), "prof_export_title") then
 		return
 	end
 	for _, line in ipairs(lines) do NS:Print(line) end

@@ -1281,14 +1281,13 @@ function LM:Command(rest)
 	rest = rest or ""
 	local word, arg = rest:match("^([^ ]*) *(.-) *$")
 	word = NS.Lower(word or "")
+	-- #460: the journal opens with the memory off too: it can be read, and the stories and the songbook are there
+	if word == "" and NS.JournalFrame and NS.JournalFrame:Toggle() then return end
 	if not self:Enabled() then
 		Say(self.readOnly and "mem_readonly" or "mem_off")
 		return
 	end
-	if word == "" then
-		if NS.JournalFrame and NS.JournalFrame:Toggle() then return end
-		word = "list"
-	end
+	if word == "" then word = "list" end
 	word = WORDS[word]
 	if word == "list" then
 		local st = self:Stats()

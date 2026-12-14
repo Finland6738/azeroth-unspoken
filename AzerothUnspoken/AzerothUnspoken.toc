@@ -72,7 +72,10 @@ UI\Widgets\DataTable.lua
 UI\Widgets\Sheet.lua
 UI\Widgets\ThinBar.lua
 UI\Widgets\Gloss.lua
+UI\Widgets\Form.lua
 UI\Windows.lua
+UI\MainWindow.lua
+UI\Shell.lua
 UI\NarratorFrame.lua
 UI\SpeakButton.lua
 UI\Wizard.lua

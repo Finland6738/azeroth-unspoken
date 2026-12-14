@@ -376,6 +376,7 @@ function Narrator:ToggleHistory()
 	else
 		self:PlaceHistory()
 		h:Show()
+		h:Raise()   -- over the main window, when the two overlap
 		self:RefreshHistory()
 	end
 end
@@ -500,26 +501,37 @@ function Narrator:ApplySettings()
 	self:Layout()
 end
 
----The box never sits under a window (#181): it goes to the player's own place, and, while a window covers that place,
----below the window (else above it) until they no longer overlap. The saved place is not touched.
+---The box never sits under a window, nor over what the player does in one (#181, #377): it goes to the player's own place, and,
+---while a window covers that place, beside the window. When no side has room for it, the main window gives it a strip of its own
+---at its bottom edge for as long as it is on screen. The saved place is not touched.
 function Narrator:Avoid()
 	if not frame or not NS.Windows or self.dragging then return end
+	local Main = NS.MainWindow
 	W.RestorePosition(frame, Cfg().pos, DEFAULT_POS)
 	local left, bottom, crowded = NS.Windows:SpotFor(frame)
-	self.crowded = crowded == true
+	local docked = false
+	if crowded and Main and Main:IsOpen() and frame:IsShown() then
+		local l, b = Main:Dock(frame:GetWidth(), frame:GetHeight(), left)
+		if l then left, bottom, docked, crowded = l, b, true, false end
+	elseif Main then
+		Main:Dock()
+	end
+	self.crowded, self.docked = crowded == true, docked
 	if left then
 		frame:ClearAllPoints()
 		frame:SetPoint("BOTTOMLEFT", UIParent, "BOTTOMLEFT", left, bottom)
 	end
 	self.avoiding = left ~= nil
+	self:UpdateLayer()
 end
 
----While the box carries a proposal or the wizard's test line it is above every window; otherwise it is an ordinary
----HUD element (#181).
+---While the box carries a proposal or the wizard's test line it is above every window, and in the strip the main window gives it
+---it is above that window (a click on the window would raise it over the box); otherwise it is an ordinary HUD element (#181).
 function Narrator:UpdateLayer()
 	if not frame then return end
 	local up = (self.proposal ~= nil) or (self.current ~= nil and self.current.test == true)
-	frame:SetFrameStrata(up and "FULLSCREEN_DIALOG" or "MEDIUM")
+	local strata = up and "FULLSCREEN_DIALOG" or self.docked and "DIALOG" or "MEDIUM"
+	if frame:GetFrameStrata() ~= strata then frame:SetFrameStrata(strata) end
 end
 
 ---The thin time line along the bottom edge (#186): it shrinks as the line's time runs out and stops while the box is
@@ -692,7 +704,6 @@ function Narrator:Layout()
 	frame.shareBar:SetShown(share)
 	if share then self:LayoutShare() end
 	self:UpdateTimeLine()
-	self:UpdateLayer()
 	self:Avoid()
 end
 
@@ -1103,7 +1114,8 @@ end
 local function BuildHistory()
 	local h = CreateFrame("Frame", "AzerothUnspokenNarratorHistory", UIParent)
 	h:SetSize(WIDTH, 190)
-	h:SetFrameStrata("MEDIUM")
+	h:SetFrameStrata("HIGH")   -- the player opened it: never hidden under the main window; the one clicked last is on top
+	if h.SetToplevel then h:SetToplevel(true) end
 	h:SetClampedToScreen(true)
 	h:SetMovable(true)
 	h.parts = Theme.Panel(h, { radius = RADIUS, fill = "bg", border = "border", shadow = true, shadowAlpha = 0.5 })
@@ -1405,7 +1417,13 @@ local function Build()
 		-- #174: the history that sits above the box hides with it; one dragged to its own place stays
 		local h = Narrator.historyFrame
 		if h and not OwnPlace() then h:Hide() end
+		-- the strip in the main window goes with the box (#377)
+		if NS.MainWindow and not frame:IsShown() then
+			Narrator.docked = false
+			NS.MainWindow:Dock()
+		end
 	end)
+	frame:HookScript("OnShow", function() Narrator:Avoid() end)
 
 	BuildHistory()
 end

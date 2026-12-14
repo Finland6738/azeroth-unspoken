@@ -1,11 +1,11 @@
 -- Azeroth Unspoken: layering of the windows (#181).
--- Wizard, journal, relationships, character soul and the dialogue window never hide the narrator box:
+-- The main window and the setup guide never hide the narrator box, and it never covers them (#377):
 --  * every window is registered here: HIGH strata (above the HUD, below the client's own dialogs, so a raised window
 --    never covers a confirmation dialog), `SetToplevel`, and a click or an opening raises it above the others;
---  * a window that opens on top of another one is shifted (cascade), so the journal's "..." no longer opens
---    Relationships exactly over the journal;
+--  * a window that opens on top of another one is shifted (cascade);
 --  * whenever a window opens, closes or is dragged, the narrator moves out from under it for as long as they overlap
---    (below the window, else above it) and returns to the player's own place afterwards; the saved place never changes.
+--    (below the window, above it, at its left or at its right) and returns to the player's own place afterwards; the saved
+--    place never changes. With no room on any side the main window makes some at its bottom edge (MainWindow:Dock, UI-AC3).
 local ADDON, NS = ...
 ---@class AUWindows
 ---@field list table[] registered windows, in the order they were registered
@@ -26,6 +26,7 @@ local seq = 0
 ---@return number? top
 local function Rect(f)
 	if type(f) ~= "table" or not f.GetLeft then return nil end
+	if f.auRect then return f.auRect() end   -- the main window knows its own place (UI/MainWindow.lua)
 	local l, b, r, t = f:GetLeft(), f:GetBottom(), f:GetRight(), f:GetTop()
 	if type(l) ~= "number" or type(b) ~= "number" or type(r) ~= "number" or type(t) ~= "number" then return nil end
 	-- UI-3: the title bar of W.Window rises above the frame; the window is that much taller on screen
@@ -132,8 +133,10 @@ function Windows:SpotFor(box)
 	local l, b, r, t = Rect(box)
 	if not l then return nil end
 	local width, height = r - l, t - b
-	local screen = select(4, Rect(UIParent)) or 0
+	local _, _, side, screen = Rect(UIParent)
+	side, screen = side or 0, screen or 0
 	local rects = self:OpenRects()
+	local home = { l, b }
 	local moved = false
 	for _ = 1, #rects + 1 do
 		local hit
@@ -141,18 +144,25 @@ function Windows:SpotFor(box)
 			if Overlap({ l, b, r, t }, w) then hit = w; break end
 		end
 		if not hit then break end
-		-- under the window with a gap, above it with a gap, then touching it on either side
+		-- under the window with a gap, above it with a gap, at its left, at its right, then touching it
 		local below, above = hit[2] - self.GAP - height, hit[4] + self.GAP
+		local left, right = hit[1] - self.GAP - width, hit[3] + self.GAP
 		local touchBelow, touchAbove = hit[2] - height, hit[4]
 		if below >= 0 then b = below
 		elseif screen > 0 and above + height <= screen then b = above
+		elseif left >= 0 then l = left
+		elseif side > 0 and right + width <= side then l = right
 		elseif touchBelow >= 0 then b = touchBelow
 		elseif screen > 0 and touchAbove + height <= screen then b = touchAbove
-		else return l, b, true end
+		else return home[1], home[2], true end
 		t = b + height
 		r = l + width
 		moved = true
 	end
 	if not moved then return nil end
+	-- out from under one window and into another one: no place is free
+	for _, w in ipairs(rects) do
+		if Overlap({ l, b, r, t }, w) then return home[1], home[2], true end
+	end
 	return l, b, false
 end

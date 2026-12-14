@@ -9,7 +9,7 @@ local NS = ...
 local Engine, Config, R, LM = NS.Engine, NS.Config, NS.Relationships, NS.LivingMemory
 local Director, Narrator, RelationsFrame = NS.Director, NS.Narrator, NS.RelationsFrame
 
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local MALE, FEMALE = 2, 3
 
 local function Guid(id) return ("Creature-0-3134-0-6-%d-0000A2E9A1"):format(id) end
@@ -320,7 +320,7 @@ T.run("romance: the window and the command say the vow was made", function()
 		NS.db.locale = lang
 		local rec = Friend(5060, "Lyra")
 		RelationsFrame:Open({ kind = "npc", key = 5060 })
-		local frame = _G[ROOT]
+		local frame = NS.RelationsFrame.frame
 		T.ok(not frame.dSeenFacts:GetText():find(NS:L("rel_vow_made"), 1, true), lang .. ": no vow yet")
 		rec.noted = { vow = true }
 		RelationsFrame:Open({ kind = "npc", key = 5060 })

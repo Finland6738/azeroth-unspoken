@@ -135,8 +135,7 @@ local function PrintHelp(rest)
 	end
 end
 
--- /au about: opens the Settings on the Info section (credits, licence, links); `/au about chat` prints them in the chat
--- instead (UI-ECO UI-7)
+-- /au about: opens the window on Info (credits, licence, links); `/au about chat` prints them in the chat instead (UI-ECO UI-7)
 local ABOUT_WORDS = K.Register("about", { chat = "chat" })
 
 local function About(rest)
@@ -423,7 +422,7 @@ Commands.list = {
 	{ name = "stories", fn = function(rest) NS.StoryArcs:Command(rest) end,
 		usage = "stories [list / journal / choose <arc> <option> / start / suspend / resume / skip / disable / enable <arc/all> / max <1/2> / on / off / status]",
 		desc = "help_stories", group = "character" },
-	{ name = "relationships", short = { "rel" }, fn = function(rest) NS.Relationships:Command(rest) end,
+	{ name = "relationships", short = { "rel", "relations" }, fn = function(rest) NS.Relationships:Command(rest) end,
 		usage = "relationships [list / people / add <name> / note <name> <text> / export / ...]", desc = "help_relationships",
 		group = "character" },
 	{ name = "place", fn = function() NS.Place:Command() end, usage = "place", desc = "help_place", group = "character" },
@@ -470,7 +469,7 @@ Commands.list = {
 		NS.cdb.memory = { uses = {}, last = {}, recent = {}, lastTone = {}, variant = {} }
 		NS:Print(NS:L("memory_reset"))
 	end, usage = "memory", desc = "help_memory", group = "diagnostics" },
-	{ name = "options", fn = function() NS.OpenSettings() end, usage = "options", desc = "help_options", group = "start" },
+	{ name = "options", short = { "settings" }, fn = function() NS.OpenSettings() end, usage = "options", desc = "help_options", group = "start" },
 	{ name = "wizard", fn = function() NS.Wizard:Open() end, usage = "wizard", desc = "help_wizard", group = "start" },
 	{ name = "about", fn = function(rest) About(rest) end, usage = "about [chat]", desc = "help_about", group = "start" },
 }
@@ -540,7 +539,7 @@ Commands.HINTS = {
 	pausa = "pause", narratore = "narrator", anima = "soul", profilo = "soul", saluto = "greet", addio = "farewell",
 	brindisi = "toast", pensiero = "muse", minaccia = "threat", grido = "battlecry", preghiera = "pray",
 	vittoria = "victory", ringrazia = "thanks", grazie = "thanks", scherzo = "jest", prob = "chance",
-	diary = "journal", relations = "relationships", bonds = "relationships", where = "place", other = "who",
+	diary = "journal", bonds = "relationships", where = "place", other = "who",
 	dialogue = "talk", story = "stories", arcs = "stories", welcome = "wizard", discard = "cancel", reroll = "another",
 	send = "speak", say = "speak", config = "options", hello = "greet", bye = "farewell", battle = "battlecry",
 }

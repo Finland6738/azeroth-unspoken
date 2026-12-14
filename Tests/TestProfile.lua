@@ -216,7 +216,7 @@ T.run("prof copy opens the box with the same text", function()
 	Reset()
 	NS:BuildContext()
 	Cmd("prof copy")
-	local ex = _G.AzerothUnspokenJournalExport
+	local ex = _G.AzerothUnspokenExport
 	T.ok(ex ~= nil and ex:IsShown(), "the copy box opens")
 	local text = ex.box:GetText()
 	T.ok(text:find("profile, session", 1, true) and text:find("BuildContext: n=", 1, true), "the report is in the box")
@@ -479,7 +479,7 @@ end)
 T.run("probe copy opens the box with the same text; both commands are in /au help", function()
 	Fresh()
 	Cmd("probe copy")
-	local ex = _G.AzerothUnspokenJournalExport
+	local ex = _G.AzerothUnspokenExport
 	T.ok(ex ~= nil and ex:IsShown(), "the copy box opens")
 	local text = ex.box:GetText()
 	T.ok(text:find("probe, session", 1, true) and text:find("Summary:", 1, true), "the report is in the box")

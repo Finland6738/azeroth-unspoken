@@ -128,7 +128,7 @@ local function Subject(key)
 end
 
 -- the widgets of the relationships window
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local function Under(pred)
 	local out = {}
 	local function Walk(w)
@@ -137,7 +137,7 @@ local function Under(pred)
 			if c:IsShown() then Walk(c) end   -- UI-5: a hidden row, dialog or toast hides what is inside it
 		end
 	end
-	if _G[ROOT] then Walk(_G[ROOT]) end
+	if NS.RelationsFrame.frame then Walk(NS.RelationsFrame.frame) end
 	return out
 end
 local function Texts()
@@ -303,10 +303,10 @@ T.run("the window: two sections, and 'Forget observations' is not 'Remove person
 	-- forget: asks through the Dialog, clears only the observations
 	ButtonWithText("Dimentica le osservazioni"):Click()
 	T.eq(Rec(key).seen.count, 2, "the click only asks")
-	T.ok(_G[ROOT].dialog:IsShown() and _G[ROOT].dialog.title:GetText() == "Dimenticare le osservazioni?", "the question")
-	_G[ROOT].dialog.confirm:Click()
+	T.ok(NS.RelationsFrame.frame.dialog:IsShown() and NS.RelationsFrame.frame.dialog.title:GetText() == "Dimenticare le osservazioni?", "the question")
+	NS.RelationsFrame.frame.dialog.confirm:Click()
 	T.eq(Rec(key).seen.count, 0, "Confirm forgets the observations")
-	T.eq(_G[ROOT].snackbar:Message(), "Osservazioni dimenticate.", "and a Toast says so")
+	T.eq(NS.RelationsFrame.frame.snackbar:Message(), "Osservazioni dimenticate.", "and a Toast says so")
 	T.ok(Count(Rec(key).seen.kinds) == 0 and #Rec(key).seen.facts == 0, "kinds and facts too")
 	T.ok(Rec(key).user.note == "My note" and Rec(key).user.axes.trust == 55 and Rec(key).user.feeling[1] == "liking", "everything the user chose is still there")
 	T.ok(Texts():find("Ancora nulla di osservato", 1, true), "the window says nothing was observed yet")
@@ -314,7 +314,7 @@ T.run("the window: two sections, and 'Forget observations' is not 'Remove person
 	-- remove: the person goes away
 	ButtonWithText("Rimuovi la persona"):Click()
 	T.ok(Rec(key) ~= nil, "the click only asks")
-	_G[ROOT].dialog.confirm:Click()
+	NS.RelationsFrame.frame.dialog.confirm:Click()
 	T.eq(Rec(key), nil, "Confirm removes the person")
 	-- an NPC has no observed block
 	NS.db.relations.npcAuto = true
@@ -435,7 +435,7 @@ T.run("the list shows an Encounters column and the export has the counts", funct
 	local key = Person("Aldric-Stormrage", { trust = 50 })
 	R:Observe(key, "group"); R:Observe(key, "trade"); R:Observe(key, "duel")
 	RelationsFrame:Open("list")
-	T.eq(_G[ROOT].listTable.heads[6].label:GetText(), "INCONTRI", "the column header: Incontri")
+	T.eq(NS.RelationsFrame.frame.listTable.heads[6].label:GetText(), "INCONTRI", "the column header: Incontri")
 	local found = false
 	for _, w in ipairs(Under(function(x) return x.kind == "FontString" and x:IsShown() end)) do
 		if w:GetText() == "3" then found = true end
@@ -515,7 +515,7 @@ T.run("feelings in words and the ally label", function()
 	-- the menu of the labels has ally
 	R:SetLabel("player", key, nil)
 	RelationsFrame:Open({ kind = "player", key = key })
-	T.ok(_G[ROOT].dLabel:Choose("ally") and Rec(key).user.label == "ally", "the label menu reaches ally in one click (#491)")
+	T.ok(NS.RelationsFrame.frame.dLabel:Choose("ally") and Rec(key).user.label == "ally", "the label menu reaches ally in one click (#491)")
 	RelationsFrame:Close()
 end)
 
@@ -552,7 +552,7 @@ T.run("the preset of the axes is offered, never applied by itself", function()
 	-- the two menus of the detail
 	local k3 = Person("Chooser-Stormrage")
 	RelationsFrame:Open({ kind = "player", key = k3 })
-	local slots = _G[ROOT].dFeelings
+	local slots = NS.RelationsFrame.frame.dFeelings
 	T.ok(not slots[2]:IsEnabled(), "the second slot needs the first")
 	for _, f in ipairs(R.feelings) do T.ok(slots[1]:Choose(f.id), "slot 1: " .. f.id) end
 	for _, f in ipairs(R.feelings) do T.eq(slots[2]:Choose(f.id), f.id ~= Rec(k3).user.feeling[1], "slot 2: " .. f.id) end

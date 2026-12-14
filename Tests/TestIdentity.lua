@@ -113,7 +113,7 @@ local function Texts()
 			Walk(c)
 		end
 	end
-	if _G.AzerothUnspokenRelations then Walk(_G.AzerothUnspokenRelations) end
+	if NS.RelationsFrame.frame then Walk(NS.RelationsFrame.frame) end
 	return table.concat(out, "\n")
 end
 local function Buttons()
@@ -124,7 +124,7 @@ local function Buttons()
 			Walk(c)
 		end
 	end
-	if _G.AzerothUnspokenRelations then Walk(_G.AzerothUnspokenRelations) end
+	if NS.RelationsFrame.frame then Walk(NS.RelationsFrame.frame) end
 	return out
 end
 
@@ -585,7 +585,7 @@ T.run("identity: the People tab and the commands answer the questions", function
 	JoinGroup({ name = "Aldric", realm = "Stormrage", player = true, guid = A2 })
 	RelationsFrame:Open("people")
 	T.ok(Texts():find("Aldric-Stormrage", 1, true), "the question names the person")
-	local people = _G.AzerothUnspokenRelations.peopleTable
+	local people = NS.RelationsFrame.frame.peopleTable
 	local row = people:VisibleRows()[1]
 	T.ok(row ~= nil and row.add:IsShown() and row.add.icon.iconName == "check", "a check to say yes")
 	row.add:Click()
@@ -620,10 +620,10 @@ T.run("identity: the People tab and the commands answer the questions", function
 	T.ok(R:IsListed("Aldrik-Stormrage") and not R:IsListed(key), "accept moves the record")
 	-- the option is in the options view, in both languages
 	RelationsFrame:Open("options")
-	T.ok(Texts():find("Codice d'identit", 1, true), "the option is shown (Italian)")
+	T.ok(Texts():find("Distingui gli omonimi", 1, true), "the option is shown (Italian)")
 	NS.db.locale = "en"
 	RelationsFrame:Open("options")
-	T.ok(Texts():find("Identity code", 1, true), "the option is shown (English)")
+	T.ok(Texts():find("Tell namesakes apart", 1, true), "the option is shown (English)")
 	NS.db.locale = "it"
 end)
 

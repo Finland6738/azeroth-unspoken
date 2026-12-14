@@ -173,7 +173,7 @@ end)
 T.run("#178: state in words, with the dependency, on every consent", function()
 	Reset()
 	-- the settings panel
-	for _, w in ipairs(FindWidgets(function(w) return w.name == NS.name and w.scripts.OnShow end)) do w.scripts.OnShow() end
+	NS.OpenSettings("privacy")
 	-- #187: a label next to its control; the control says the state
 	-- #493: a consent is a switch like every other setting, which asks first
 	local function Row(key) return NS.SettingsFrame:Row(key).switch end
@@ -194,7 +194,7 @@ T.run("#178: state in words, with the dependency, on every consent", function()
 	others.scripts.OnClick(others)   -- turns it off (one step) ...
 	T.ok(not NS.db.interlocutor.trp3Others, "one step turns it off")
 	NS.db.interlocutor.trp3Others = true
-	for _, w in ipairs(FindWidgets(function(w) return w.name == NS.name and w.scripts.OnShow end)) do w.scripts.OnShow() end
+	NS.OpenSettings("privacy")
 	T.ok(others.word:GetText():find(NS:L("consent_on_needs", NS:L("consent_needs_name_short")), 1, true), "on, but it says it needs the name option: " .. others.word:GetText())
 	NS.db.interlocutor.trp3Others = false
 end)
@@ -424,10 +424,10 @@ end)
 ---------------------------------------------------------------------------
 -- #181: windows never cover the narrator, and are raised
 ---------------------------------------------------------------------------
-T.run("#181: every window is registered: strata, toplevel, raised when opened", function()
+T.run("#181, UI-AC3: the main window and the guide are registered: strata, toplevel, raised when opened", function()
 	Reset()
-	NS.JournalFrame:Open(); NS.RelationsFrame:Open(); NS.ProfileFrame:Open(); Open()
-	for _, name in ipairs({ "AzerothUnspokenJournal", "AzerothUnspokenRelations", "AzerothUnspokenProfile", "AzerothUnspokenWizard" }) do
+	NS.JournalFrame:Open(); Open()
+	for _, name in ipairs({ "AzerothUnspokenWindow", "AzerothUnspokenWizard" }) do
 		local f = _G[name]
 		local known = false
 		for _, w in ipairs(Windows.list) do if w == f then known = true end end
@@ -435,73 +435,48 @@ T.run("#181: every window is registered: strata, toplevel, raised when opened", 
 		T.eq(f:GetFrameStrata(), Windows.STRATA, name .. ": strata")
 		T.ok(f:IsToplevel(), name .. ": toplevel")
 	end
+	T.eq(#Windows.list, 2, "no other window is left: the journal, Relationships, the soul and the settings are pages of one")
 	T.ok(Windows.STRATA ~= "DIALOG", "below the client's dialogs: a raised window never covers a confirmation")
 end)
 
 T.run("#181: a clicked window is raised above the others", function()
 	Reset()
 	NS.JournalFrame:Open()
-	NS.RelationsFrame:Open()
-	local journal, relations = _G.AzerothUnspokenJournal, _G.AzerothUnspokenRelations
-	T.eq(Windows:Top(), relations, "the window opened last is on top")
+	local guide, main = Open(), _G.AzerothUnspokenWindow
+	T.eq(Windows:Top(), guide, "the window opened last is on top")
 	local before = RAISES
-	journal.scripts.OnMouseDown(journal)
+	main.scripts.OnMouseDown(main)
 	T.ok(RAISES > before, "a click calls Raise")
-	T.eq(Windows:Top(), journal, "the clicked window is on top")
-	local profile = NS.ProfileFrame
-	profile:Open()
-	T.eq(Windows:Top(), _G.AzerothUnspokenProfile, "a window opened later is above again")
-end)
-
-T.run("#181: a window that opens over another is cascaded, not stacked", function()
-	Reset()
-	NS.JournalFrame:Open()
-	local journal = _G.AzerothUnspokenJournal
-	local jl, _, _, jt = Windows.Rect(journal)
+	T.eq(Windows:Top(), main, "the clicked window is on top")
+	guide.scripts.OnMouseDown(guide)
 	NS.RelationsFrame:Open()
-	local relations = _G.AzerothUnspokenRelations
-	local rl, _, _, rt = Windows.Rect(relations)
-	T.ok(math.abs(rl - jl) >= Windows.CASCADE - 1 or math.abs(rt - jt) >= Windows.CASCADE - 1, "Relationships does not open exactly over the journal")
-	NS.ProfileFrame:Open()
-	local profile = _G.AzerothUnspokenProfile
-	local pl, _, _, pt = Windows.Rect(profile)
-	T.ok(not (math.abs(pl - rl) < 2 and math.abs(pt - rt) < 2), "nor the profile over Relationships")
-	-- closing and reopening does not drift
-	NS.RelationsFrame:Close(); NS.RelationsFrame:Open()
-	local rl2, _, _, rt2 = Windows.Rect(relations)
-	T.ok(math.abs(rl2 - rl) < 2 and math.abs(rt2 - rt) < 2, "reopening gives the same place")
-	-- a window the player has moved keeps its place
-	relations.scripts.OnDragStop(relations)
-	T.ok(relations.auMoved, "a dragged window is marked as moved")
+	T.eq(Windows:Top(), main, "a page opened in the main window brings it above again")
 end)
 
-T.run("#181: a window never covers a proposal: the narrator steps aside, and comes back", function()
-	Reset()
-	Gateway:SetMode("CONFIRM_TO_SEND")
-	Gateway:Propose({ text = "Let us go.", form = "say", event = "muse", speaker = "character" }, { player = "Garrosh" }, {})
-	T.ok(frame:IsShown() and Gateway:GetPending() ~= nil, "a proposal waits in the box")
-	T.eq(frame:GetFrameStrata(), "FULLSCREEN_DIALOG", "the box is above every window while it carries a proposal")
-	local resting = { Windows.Rect(frame) }
+T.run("#181, #377: no window covers a proposal nor is covered by it: the narrator steps aside, and comes back", function()
+	local resting
 	for name, open in pairs({ journal = function() NS.JournalFrame:Open() end, relations = function() NS.RelationsFrame:Open() end,
-		profile = function() NS.ProfileFrame:Open() end, wizard = function() Open() end }) do
+		soul = function() NS.ProfileFrame:Open() end, settings = function() NS.OpenSettings() end, wizard = function() Open() end }) do
 		Reset()
 		Gateway:SetMode("CONFIRM_TO_SEND")
 		Gateway:Propose({ text = "Let us go.", form = "say", event = "muse", speaker = "character" }, { player = "Garrosh" }, {})
+		T.ok(frame:IsShown() and Gateway:GetPending() ~= nil, "a proposal waits in the box")
+		T.eq(frame:GetFrameStrata(), "FULLSCREEN_DIALOG", "the box is above every window while it carries a proposal")
+		resting = resting or { Windows.Rect(frame) }
 		open()
-		-- a window too big for the screen to leave room for the box (a 660-unit window on 768) cannot be avoided: the box
-		-- is then above it, never under it
-		for _, w in ipairs(Windows.list) do
-			if w:IsShown() then
-				T.ok(not Overlap(frame, w) or (Narrator.crowded and frame:GetFrameStrata() == "FULLSCREEN_DIALOG"),
-					name .. ": the box and the window do not overlap, or the box is above it")
-			end
-		end
-		if name == "wizard" then   -- the journal is as tall as Relationships since UI-AC2: the box is above it
-			T.ok(not Narrator.crowded and Narrator.avoiding, name .. ": there is room, so the box moved aside")
+		T.ok(not Narrator.crowded and Narrator.avoiding, name .. ": the box moved")
+		if name == "wizard" then
+			T.ok(not Overlap(frame, _G.AzerothUnspokenWizard), name .. ": they do not overlap")
+		else
+			-- the main window is as large as a 1024 by 768 screen allows: the box is in the strip the window gives it
+			T.ok(Narrator.docked and NS.MainWindow:IsDocked(), name .. ": docked")
+			local _, _, _, top = Windows.Rect(frame)
+			local page = NS.Shell.parts.page
+			T.ok(top <= page:GetBottom(), ("%s: the page ends over the box (%d, %d)"):format(name, page:GetBottom(), top))
 		end
 		T.eq(NS.db.ui.narrator.pos, nil, name .. ": the saved place is untouched")
 		for _, w in ipairs(Windows.list) do w:Hide() end
-		T.ok(not Narrator.avoiding, name .. ": the window closed, the box is back")
+		T.ok(not Narrator.avoiding and not Narrator.docked, name .. ": the window closed, the box is back")
 		local l, b = Windows.Rect(frame)
 		T.ok(math.abs(l - resting[1]) < 1 and math.abs(b - resting[2]) < 1, name .. ": at the player's own place")
 	end
@@ -531,18 +506,17 @@ T.run("#181: the wizard's test line is visible, above the wizard", function()
 	w.skip:Click()
 end)
 
-T.run("#181: where nothing is free the box still goes on top, and a dragged box is not pulled back", function()
+T.run("#181: where nothing is free around the guide the box still goes on top, and a dragged box is not pulled back", function()
 	Reset()
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	Gateway:Propose({ text = "Let us go.", form = "say", event = "muse", speaker = "character" }, { player = "Garrosh" }, {})
-	-- a window as tall as the screen and as wide as the box: no room above or below
-	NS.JournalFrame:Open()
-	local big = _G.AzerothUnspokenJournal
+	local big = Open()
+	local w, h = big:GetWidth(), big:GetHeight()
 	big:SetSize(900, 768)
 	Windows:Avoid()
-	T.ok(Narrator.crowded, "no free place is reported")
+	T.ok(Narrator.crowded and not Narrator.docked, "no free place is reported: only the main window has a strip for the box")
 	T.eq(frame:GetFrameStrata(), "FULLSCREEN_DIALOG", "the box is above the window")
-	big:SetSize(600, 500)
+	big:SetSize(w, h)
 	big:Hide()
 	Gateway:Discard()
 	-- the player drags the box: it is not pulled back while dragging

@@ -10,7 +10,7 @@ local Engine, Config, R, LM = NS.Engine, NS.Config, NS.Relationships, NS.LivingM
 local Director, Narrator, RelationsFrame = NS.Director, NS.Narrator, NS.RelationsFrame
 
 local DAY, HOUR = 86400, 3600
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local ELWYNN = 1429
 
 local function Guid(id) return ("Creature-0-3134-0-6-%d-0000A2E9A1"):format(id) end
@@ -576,14 +576,14 @@ T.run("the Relationships window and the detail command show the nickname and the
 		rec.nick, rec.favourN = "anvil", 2
 		Give(rec, "visit", { zone = "Duskwood" })
 		RelationsFrame:Open({ kind = "npc", key = 8300 })
-		local facts = _G[ROOT].dSeenFacts:GetText()
+		local facts = NS.RelationsFrame.frame.dSeenFacts:GetText()
 		T.ok(facts:find(NS:L("rel_nick_line", R:NickName("anvil")), 1, true) ~= nil, lang .. ": the nickname: " .. facts)
 		T.ok(facts:find("Duskwood", 1, true) ~= nil, lang .. ": the open favour")
 		T.ok(facts:find(NS:L("rel_favours_done", 2), 1, true) ~= nil, lang .. ": the favours done")
 		RelationsFrame:Open("options")
 		for _, key in ipairs({ "favours", "nicknames" }) do
 			local opt
-			for _, o in ipairs(_G[ROOT].options) do if o.key == key then opt = o end end
+			for _, o in ipairs(NS.RelationsFrame.frame.options) do if o.key == key then opt = o end end
 			T.ok(opt ~= nil, lang .. ": an option for " .. key)
 			opt.switch:Click()
 			T.eq(NS.db.relations[key], false, lang .. ": " .. key .. " off with a click")

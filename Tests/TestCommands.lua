@@ -1099,15 +1099,13 @@ T.run("FX-4 #363: a command that changes a setting tells the open windows", func
 	end
 	-- the case of the issue: the panel is open, a command turns the addon off, the next click turns it on again
 	Config:Set("enabled", true)
-	local panel = NS.SettingsFrame.panel
-	panel:Show()
-	panel:Refresh()
+	NS.OpenSettings("general")
 	local row = NS.SettingsFrame:Row("opt_enabled")
 	local on = row.text:GetText()
 	Cmd("off")
 	T.ok(row.text:GetText() ~= on, "the open panel shows the switch off")
 	row.switch:Click()
 	T.eq(NS.db.enabled, true, "and its next click does what it shows")
-	panel:Hide()
+	NS.Shell:Close()
 end)
 

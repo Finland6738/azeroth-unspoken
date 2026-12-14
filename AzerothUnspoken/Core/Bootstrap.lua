@@ -29,13 +29,16 @@ NS.BINDING_NAMES = {
 	SPEAK = "Confirm and speak the proposed line (or improvise)",
 	PAUSE = "Pause the narrator immediately (toggle)",
 	REROLL = "Swap the proposed line for another one",
-	NPC = "Ambient dialogue with the NPC (open/close)",
+	NPC = "NPC dialogue (open/close)",
 	-- #183: every action of the proposal bar, the history, the journal and the NPC answers have a key
 	DISCARD = "Discard the proposed line",
 	EDIT = "Edit the proposed line (never in combat)",
 	CHANNEL = "Next channel for the proposed line",
 	HISTORY = "Narrator history (open/close)",
 	JOURNAL = "Journal (open/close)",
+	RELATIONS = "Relationships (open/close)",   -- UI-AC3: the other destinations of the main window
+	SOUL = "Soul (open/close)",
+	SETTINGS = "Settings (open/close)",
 	ANSWER1 = "NPC dialogue: answer 1",
 	ANSWER2 = "NPC dialogue: answer 2",
 	ANSWER3 = "NPC dialogue: answer 3",

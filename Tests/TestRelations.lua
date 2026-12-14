@@ -82,7 +82,7 @@ local function Cmd(text)
 end
 
 -- i widget di una finestra (un suo discendente), nell'ordine di creazione, senza doppioni
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local function Under(rootName, pred)
 	local out = {}
 	local function Walk(w)
@@ -1054,7 +1054,7 @@ end)
 ---------------------------------------------------------------------------
 -- the row of an option of the window: { label, switch }
 local function Option(key)
-	for _, o in ipairs(_G[ROOT].options) do if o.key == key then return o end end
+	for _, o in ipairs(NS.RelationsFrame.frame.options) do if o.key == key then return o end end
 end
 
 T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
@@ -1068,7 +1068,7 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	T.eq(#names, 3, "tre righe nell'elenco")
 	T.ok(#Texts(function(t) return t:find("amico", 1, true) end) >= 1, "l'etichetta è nella tabella")
 	-- UI-5: the table starts with the newest seen first (its "Vista" column marked), and sorts from its header
-	local tbl = _G[ROOT].listTable
+	local tbl = NS.RelationsFrame.frame.listTable
 	T.eq(tbl:GetSort(), "last", "all'inizio: per ultimo incontro")
 	T.eq(#tbl.heads, 6, "sei colonne")
 	T.eq(tbl.heads[1].label:GetText(), "NOME", "intestazione Nome (in maiuscolo)")
@@ -1079,7 +1079,7 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	names = Texts(function(t) return t == "Aldo-Stormrage" or t == "Zeno-Stormrage" or t == "Pip" end)
 	T.eq(table.concat(names, ","), "Zeno-Stormrage,Pip,Aldo-Stormrage", "un secondo clic inverte")
 	-- filtro per tipo: una riga di chip, quello scelto ha il segno di spunta (non solo il colore)
-	local kind = _G[ROOT].kindRow
+	local kind = NS.RelationsFrame.frame.kindRow
 	T.eq(kind:Active(), "all", "all'inizio: tutti")
 	kind.chips.npc:Click()
 	names = Texts(function(t) return t == "Aldo-Stormrage" or t == "Zeno-Stormrage" or t == "Pip" end)
@@ -1090,7 +1090,7 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 		"Zeno-Stormrage,Aldo-Stormrage", "solo giocatori (l'ordine scelto resta)")
 	kind.chips.all:Click()   -- torna a tutti
 	-- il filtro per etichetta: un menu, avanti e indietro (#491)
-	local label = _G[ROOT].labelSelect
+	local label = NS.RelationsFrame.frame.labelSelect
 	T.ok(label:Choose("friend") or label:Choose(R:LabelIds()[1]), "una etichetta")
 	T.ok(#tbl:GetData() < 3, "restano solo quelli con l'etichetta")
 	T.ok(label:Choose("any"), "e di nuovo tutte")
@@ -1120,7 +1120,7 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	sliders[2].minus:Click()
 	T.eq(R:Get("player", zeno).user.axes.trust, 65, "pulsante meno: fiducia -10")
 	-- nota, tag, etichetta personalizzata
-	local rf = _G[ROOT]
+	local rf = NS.RelationsFrame.frame
 	rf.dNote:TypeEnter("Mi deve un favore")
 	T.eq(R:Get("player", zeno).user.note, "Mi deve un favore", "nota")
 	rf.dTags:TypeEnter("gilda, fiera")
@@ -1155,7 +1155,7 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	ButtonWithText("Rimuovi la persona"):Click()
 	rf.dialog.scripts.OnKeyDown(rf.dialog, "ESCAPE")
 	T.ok(R:Get("player", zeno) ~= nil and not rf.dialog:IsShown(), "Esc annulla (e non toglie nessuno)")
-	T.ok(rf:IsShown() and rf.dialog._s.propagate == false, "e la finestra resta aperta: il tasto non va oltre")
+	T.ok(rf:IsVisible() and rf.dialog._s.propagate == false, "e la finestra resta aperta: il tasto non va oltre")
 	rf.dialog.scripts.OnKeyDown(rf.dialog, "A")
 	T.eq(rf.dialog._s.propagate, true, "un altro tasto va avanti")
 	ButtonWithText("Rimuovi la persona"):Click()
@@ -1182,8 +1182,8 @@ T.run("finestra: persone incontrate e opzioni", function()
 	T.eq(RelationsFrame:CurrentView(), "people", "vista persone")
 	T.eq(#Texts(function(t) return t:find("Aldric-Stormrage", 1, true) end), 1, "il candidato è elencato")
 	T.eq(Count(NS.cdb.relationships.players), 0, "ma non è in lista")
-	local rf = _G[ROOT]
-	T.ok(rf.tabBar.buttons.people.badge:IsShown() and rf.tabBar.buttons.people.badge:GetText() == "2", "la scheda dice quante ne aspettano")
+	local rf = NS.RelationsFrame.frame
+	T.ok(NS.Shell.parts.tabs.relations.buttons.people.badge:IsShown() and NS.Shell.parts.tabs.relations.buttons.people.badge:GetText() == "2", "la scheda dice quante ne aspettano")
 	T.eq(#rf.peopleTable:VisibleRows(), 2, "una riga per candidato")
 	rf.peopleTable:VisibleRows()[1].add:Click()
 	T.eq(Count(NS.cdb.relationships.players), 1, "il clic dell'utente lo aggiunge")
@@ -1204,7 +1204,7 @@ T.run("finestra: persone incontrate e opzioni", function()
 	rf.addBox.scripts.OnTextChanged(rf.addBox, true)
 	T.eq(rf.addSaid:GetText(), "", "mentre lo si corregge il motivo se ne va")
 	-- opzioni
-	RelationsFrame:ShowView("options")   -- U1 (#172): le opzioni hanno una scheda loro
+	RelationsFrame:Open("options")   -- U1 (#172): le opzioni hanno una scheda loro
 	T.eq(RelationsFrame:CurrentView(), "options", "vista opzioni")
 	local auto = Option("autoRegisterPlayers")
 	T.ok(auto.label:GetText() == "Registra da solo" and auto.switch.word:GetText() == NS:L("off") and not auto.switch:IsOn(), "opzione spenta di base")
@@ -1224,7 +1224,7 @@ T.run("#371: the list stays where it was through a refresh and after a person's 
 	Fresh()
 	for i = 1, 40 do Person(("Amico%02d-Stormrage"):format(i), { familiarity = i }) end
 	RelationsFrame:Open("list")
-	local f = _G[ROOT]
+	local f = NS.RelationsFrame.frame
 	local tbl = f.listTable
 	local function Top() return tbl:VisibleRows()[1].data.key end
 	T.ok(#tbl:VisibleRows() < 40 and tbl.bar:IsShown(), "more rows than it shows: a bar says so (#498)")
@@ -1236,7 +1236,7 @@ T.run("#371: the list stays where it was through a refresh and after a person's 
 	T.eq(Top(), top, "a change leaves the list where it is")
 	tbl:VisibleRows()[3]:Click()
 	T.eq(RelationsFrame:CurrentView(), "detail", "a person's page")
-	f.dBack:Click()
+	f.sheet.close:Click()
 	T.ok(RelationsFrame:CurrentView() == "list" and Top() == top, "and back: the same rows")
 	f.kindRow.chips.player:Click()
 	T.eq(tbl.offset, 0, "another filter: from the top")
@@ -1248,7 +1248,7 @@ T.run("UI-AC2: the wheel scrolls a person's page, a refused choice is drawn back
 	Fresh()
 	local key = Person("Zeno-Stormrage", { trust = 20 })
 	RelationsFrame:Open({ kind = "player", key = key })
-	local f = _G[ROOT]
+	local f = NS.RelationsFrame.frame
 	for _, s in ipairs(Under(ROOT, function(w) return rawget(w, "fillBar") ~= nil end)) do
 		T.ok(s._s.wheel == false, "a slider lets the wheel go on to the page")
 	end
@@ -1274,38 +1274,15 @@ T.run("UI-AC2: the wheel scrolls a person's page, a refused choice is drawn back
 	T.ok(not f.dTraits.role:IsOpen(), "and it closes with its window")
 end)
 
-T.run("accesso dal diario", function()
+T.run("UI-AC3: the journal no longer repeats the relationships; every person is in the list (#466)", function()
 	Fresh()
-	local ids = {}
-	for _, t in ipairs(JournalFrame.tabs) do ids[t.id] = true end
-	T.ok(ids.relations and ids.people, "schede Relazioni e Persone incontrate nel diario")
-	local key = Person("Aldric-Stormrage", { familiarity = 40, trust = 40, affection = 40 })
-	R:Propose("Brenna-Stormrage", "group")
-	JournalFrame:Open("relations")
-	T.ok(#Texts(function(t) return t:find("Aldric-Stormrage", 1, true) end, "AzerothUnspokenJournal") >= 1, "la relazione è nella scheda")
-	local tab
-	for _, t in ipairs(JournalFrame.tabs) do if t.id == "relations" then tab = t end end
-	local rows = tab.rows()
-	T.eq(#rows, 1, "una riga")
-	rows[1].actions[1].fn()
-	T.ok(RelationsFrame:IsOpen() and RelationsFrame:CurrentView() == "detail", "il pulsante apre il dettaglio")
+	for _, t in ipairs(JournalFrame.tabs) do T.ok(t.id ~= "relations" and t.id ~= "people", "no tab of the journal shows people: " .. t.id) end
+	for i = 1, 230 do Person(("Amico%03d-Stormrage"):format(i), { familiarity = 10 }) end
+	local stored = Count(NS.cdb.relationships.players)
+	RelationsFrame:Open("list")
+	T.eq(#NS.RelationsFrame.frame.listTable:GetData(), stored, "the list has every person, past the 200 of the old tab (" .. stored .. ")")
+	T.ok(stored > 200, "more than 200 of them")
 	RelationsFrame:Close()
-	for _, t in ipairs(JournalFrame.tabs) do if t.id == "people" then tab = t end end
-	rows = tab.rows()
-	T.eq(#rows, 1, "una proposta")
-	rows[1].actions[1].fn()
-	T.ok(R:Get("player", "Brenna-Stormrage") ~= nil, "aggiungere dal diario è un'azione dell'utente")
-	T.eq(#tab.rows(), 0, "la proposta sparisce")
-	JournalFrame:Close()
-	-- tutte le schede hanno un pulsante dentro la finestra
-	JournalFrame:Open("memories")
-	local tabsShown = 0
-	for _, t in ipairs(JournalFrame.tabs) do
-		local b = _G.AzerothUnspokenJournal.tabBar.buttons[t.id]
-		if b and b:IsShown() and b.label:GetText() == NS:L(t.label) then tabsShown = tabsShown + 1 end
-	end
-	T.ok(tabsShown == #JournalFrame.tabs, "ogni scheda ha il suo pulsante")
-	JournalFrame:Close()
 end)
 
 T.run("comandi /au relationships", function()
@@ -1315,7 +1292,7 @@ T.run("comandi /au relationships", function()
 		Cmd(name)
 		T.ok(RelationsFrame:IsOpen(), "/au " .. name .. " apre la finestra")
 	end
-	for _, word in ipairs({ "relazioni", "relazione", "relations" }) do
+	for _, word in ipairs({ "relazioni", "relazione" }) do
 		RelationsFrame:Close()
 		T.ok(Cmd(word):find("/au relationships", 1, true) and not RelationsFrame:IsOpen(), "/au " .. word .. ": suggerisce relationships")
 	end
@@ -1359,7 +1336,7 @@ T.run("comandi /au relationships", function()
 	local text = R:ExportText()
 	T.ok(text:find("Aldric-Stormrage", 1, true) and text:find("Amico di vecchia data", 1, true), "il testo contiene le note dell'utente")
 	Cmd("relationships export")
-	T.ok(JournalFrame:IsExportOpen(), "esporta: finestra copiabile")
+	T.ok(NS.Shell:IsExportOpen(), "esporta: finestra copiabile")
 	-- azzeramento con conferma
 	T.ok(Cmd("relationships reset"):find("ripeti", 1, true) and R:Get("player", "Aldric-Stormrage"), "il primo reset chiede conferma")
 	T.ok(Cmd("relationships reset"):find("azzerate", 1, true) and not R:Get("player", "Aldric-Stormrage"), "il secondo azzera")
@@ -1426,9 +1403,8 @@ local function Describe(r)
 end
 
 local function CheckLayout(where)
-	local frame = _G[ROOT]
+	local frame = NS.RelationsFrame.frame
 	T.eq(table.concat(LAYOUT(frame), "; "), "", where .. ": nothing outside, nothing over another, no words cut")
-	T.ok(frame:GetHeight() <= 680, where .. ": at most 680 units tall")
 end
 
 T.run("U1 #171, UI-5: the list rows are the table's rows, which own their cells", function()
@@ -1440,7 +1416,7 @@ T.run("U1 #171, UI-5: the list rows are the table's rows, which own their cells"
 	T.eq(#cells, 1, "the name is in one cell")
 	local row = cells[1]:GetParent()
 	T.ok(row.kind == "Button" and row:IsShown(), "the cell belongs to its row button, drawn with it and not under it")
-	T.ok(row:GetParent() == _G[ROOT].listTable.list, "and the row belongs to the table's list, under the window's header")
+	T.ok(row:GetParent() == NS.RelationsFrame.frame.listTable.list, "and the row belongs to the table's list, under the window's header")
 	T.eq(#row.cells, 6, "the six cells of the row")
 	local n = 0
 	for _, c in ipairs(row.children) do if c.kind == "FontString" and c:GetText() ~= "" then n = n + 1 end end
@@ -1452,10 +1428,10 @@ T.run("U1 #171, UI-5: the list rows are the table's rows, which own their cells"
 	row.scripts.OnLeave(row)
 	-- the numbers are in the mono font, in accent-text (UI-5)
 	local last, count = row.cells[5], row.cells[6]
-	T.ok(last._s.fontObj == NS.Theme.Font("Mono") and count._s.fontObj == NS.Theme.Font("Mono"), "dates and counts are mono")
+	T.ok(last._s.fontObj == NS.Theme.FontFor(row, "Mono") and count._s.fontObj == NS.Theme.FontFor(row, "Mono"), "dates and counts are mono")
 	row:Click()
 	T.eq(RelationsFrame:CurrentView(), "detail", "a click opens the person")
-	T.eq(#Texts(function(t) return t:find(zeno, 1, true) == 1 end), 1, "the right one")
+	T.ok(NS.RelationsFrame.frame.dTitle:GetText():find(zeno, 1, true) == 1, "the right one")
 	-- the empty state still shows its message
 	R:Reset("all")
 	RelationsFrame:Open("list")
@@ -1463,7 +1439,7 @@ T.run("U1 #171, UI-5: the list rows are the table's rows, which own their cells"
 	RelationsFrame:Close()
 end)
 
-T.run("U1 #172 #179 #180: every view fits 680 units, nothing overlaps, labels fit, in Italian and English", function()
+T.run("U1 #172 #179 #180: nothing overlaps in any view, labels fit, in Italian and English", function()
 	for _, lang in ipairs({ "it", "en" }) do
 		Fresh()
 		NS.db.locale = lang
@@ -1489,7 +1465,7 @@ T.run("U1 #172 #179 #180: every view fits 680 units, nothing overlaps, labels fi
 		share:Click()
 		T.ok(R:ShareArmed() and not share:IsOn(), lang .. ": the shared list waits for a second click, the switch is off")
 		T.eq(share.word:GetText(), NS:L("consent_off_reading"), lang .. ": and its words say what it waits for")
-		local frame = _G[ROOT]
+		local frame = NS.RelationsFrame.frame
 		T.ok(frame.warning:IsShown() and frame.warning:GetText():find(NS:L("consent_share_text"):sub(1, 30), 1, true) ~= nil, lang .. ": the warning is on screen")
 		CheckLayout(lang .. " options, share armed")
 		share:Click()
@@ -1513,34 +1489,30 @@ T.run("U1 #172 #179 #180: every view fits 680 units, nothing overlaps, labels fi
 	NS.db.locale = "it"
 end)
 
--- #182: the views lie under the tabs and the tabs under the intro, measured with GetStringHeight(): an intro of more
--- lines pushes everything down, instead of running into the tabs; a list is shorter, a page scrolls
-T.run("U1 #182: a longer intro pushes the tabs and the views down", function()
+-- #182: the list lies under the filters and the filters under the intro, measured with GetStringHeight(): an intro of more lines pushes
+-- everything down; the list is shorter
+T.run("U1 #182: a longer intro pushes the filters and the list down", function()
 	Fresh()
 	NS.db.locale = "en"
-	local key = Person("Aldric-Stormrage", { trust = 55, affection = 45, familiarity = 50 })
-	Person("Zeno-Stormrage", { familiarity = 30 })
+	Person("Aldric-Stormrage", { trust = 55, affection = 45, familiarity = 50 })
 	RelationsFrame:Open("list")
-	local frame = _G[ROOT]
-	local function Order(view)
-		T.ok(frame.tabBar:GetTop() <= frame.intro:GetBottom(), view .. ": the tabs are under the intro")
-		T.ok(frame.views[view]:GetTop() <= frame.tabBar:GetBottom(), view .. ": the view is under the tabs")
-		CheckLayout(view)
+	local frame = NS.RelationsFrame.frame
+	local function Order()
+		T.ok(frame.intro:GetTop() <= NS.Shell.parts.row:GetBottom(), "the intro is under the row of the tabs")
+		T.ok(frame.kindRow:GetTop() <= frame.intro:GetTop() - frame.intro:GetStringHeight(), "the filters under the intro")
+		T.ok(frame.listTable:GetTop() <= frame.kindRow:GetBottom(), "the list under the filters")
+		CheckLayout("list")
 	end
-	Order("list")
-	local top = frame.views.list:GetTop()
+	Order()
+	local top = frame.listTable:GetTop()
 	local saved = NS.languages.en.ui.rel_intro
 	NS.languages.en.ui.rel_intro = saved .. " " .. saved
-	for _, view in ipairs({ "list", "people", "options" }) do
-		RelationsFrame:Open(view)
-		Order(view)
-	end
-	T.ok(frame.views.list:GetTop() < top, "a longer intro moved them down")
-	RelationsFrame:Open({ kind = "player", key = key })
-	Order("detail")
+	RelationsFrame:Open("list")
+	Order()
+	T.ok(frame.listTable:GetTop() < top, "a longer intro moved them down")
 	NS.languages.en.ui.rel_intro = saved
 	RelationsFrame:Open("list")
-	T.eq(frame.views.list:GetTop(), top, "and back")
+	T.eq(frame.listTable:GetTop(), top, "and back")
 	RelationsFrame:Close()
 	NS.db.locale = "it"
 end)
@@ -1551,7 +1523,7 @@ T.run("U1 #180: the longest values fit the menus of the detail, in Italian and E
 	for _, lang in ipairs({ "it", "en" }) do
 		NS.db.locale = lang
 		RelationsFrame:Open({ kind = "player", key = key })
-		local frame = _G[ROOT]
+		local frame = NS.RelationsFrame.frame
 		local bad = {}
 		local menus = { frame.dLabel, frame.dFeelings[1], frame.dFeelings[2] }
 		for _, sel in pairs(frame.dTraits) do table.insert(menus, sel) end
@@ -1578,7 +1550,7 @@ T.run("U1 #184: the boxes save when they lose focus, to the person they were ope
 	end
 	local function Lose(box) box:ClearFocus() end
 	RelationsFrame:Open({ kind = "player", key = zeno })
-	local rf = _G[ROOT]
+	local rf = NS.RelationsFrame.frame
 	local search, custom, note, tags = rf.search, rf.dCustom, rf.dNote, rf.dTags
 	-- a draft survives a redraw and goes to its person when another one is opened (the journal's "...")
 	Focus(note, "Draft for Zeno")
@@ -1613,7 +1585,7 @@ T.run("U1 #184: the boxes save when they lose focus, to the person they were ope
 	T.eq(R:Get("player", aldo).user.label, chosen, "leaving the empty box keeps the chosen label")
 	-- Back and Close keep the draft
 	Focus(note, "Back draft")
-	ButtonWithText(NS:L("rel_back")):Click()
+	rf.sheet.close:Click()
 	T.eq(RelationsFrame:CurrentView(), "list", "back to the list")
 	T.eq(R:Get("player", aldo).user.note, "Back draft", "Back saves the note")
 	RelationsFrame:Open({ kind = "player", key = aldo })
@@ -1644,9 +1616,9 @@ T.run("#37: tratti e ruolo dell'interlocutore dal dettaglio, consenso TRP3 nelle
 	RelationsFrame:Open()
 	T.ok(RelationsFrame:SelectSubject("player", zeno), "dettaglio")
 	T.eq(#Texts(function(t) return t:find("Come lo vedi", 1, true) end), 1, "titolo della sezione")
-	local sees = _G[ROOT].dTraits
+	local sees = NS.RelationsFrame.frame.dTraits
 	for _, trait in ipairs({ "role", "temperament", "morality", "goals", "speech" }) do
-		T.ok(sees[trait] ~= nil and _G[ROOT].dTraitTitles[trait]:GetText() == NS.Traits.Name(trait), "un menu per " .. trait)
+		T.ok(sees[trait] ~= nil and NS.RelationsFrame.frame.dTraitTitles[trait]:GetText() == NS.Traits.Name(trait), "un menu per " .. trait)
 	end
 	T.eq(sees.role:GetText(), "non so", "all'inizio: non so")
 	T.ok(sees.role:Choose("innkeeper"), "un ruolo")

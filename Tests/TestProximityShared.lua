@@ -157,7 +157,7 @@ local function AsOtherCharacter(fn) AsCharacter(NewCharacter(), fn) end
 
 local function Shared() return NS.gdb.sharedPlayers end
 
-local ROOT = "AzerothUnspokenRelations"
+local ROOT = "AzerothUnspokenWindow"
 local function Under(pred)
 	local out = {}
 	local function Walk(w)
@@ -166,7 +166,7 @@ local function Under(pred)
 			Walk(c)
 		end
 	end
-	if _G[ROOT] then Walk(_G[ROOT]) end
+	if NS.RelationsFrame.frame then Walk(NS.RelationsFrame.frame) end
 	return out
 end
 local function ButtonWithText(text)
@@ -804,7 +804,7 @@ T.run("the window: the options and the scope button", function()
 	local key = Person("Aldric-Stormrage", { trust = 55 })
 	RelationsFrame:Open("options")   -- U1 (#172): the options have a tab of their own
 	local proximity, share
-	for _, o in ipairs(_G.AzerothUnspokenRelations.options) do
+	for _, o in ipairs(NS.RelationsFrame.frame.options) do
 		if o.key == "proximity" then proximity = o.switch elseif o.key == "sharePlayers" then share = o.switch end
 	end
 	T.ok(proximity ~= nil and share ~= nil, "both options are in the window")
@@ -832,7 +832,7 @@ T.run("the window: the options and the scope button", function()
 	T.eq(R:Sharing(), true, "the second click, after a pause, turns it on")
 	-- the detail of a person: the scope button
 	RelationsFrame:Open({ kind = "player", key = key })
-	local scope = _G.AzerothUnspokenRelations.dScope
+	local scope = NS.RelationsFrame.frame.dScope
 	T.eq(scope:GetText(), NS:L("rel_scope_btn_character"), "a person the character keeps for itself shows 'this character'")
 	T.ok(scope:Choose("shared"), "all the characters, in the menu")
 	T.eq(R:ScopeOf(key), "shared", "the choice shares their choices")

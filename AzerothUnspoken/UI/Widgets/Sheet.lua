@@ -81,7 +81,7 @@ function W.Sheet(parent, opts)
 			line.right:SetPoint("RIGHT", line, "RIGHT", -x, 0)
 			if item.right then x = x + ceil(line.right:GetStringWidth() or 0) + W.TABLE_GAP end
 			local left = item.indent or 0
-			line.text:SetFontObject(Theme.Font(look[1]))
+			line.text:SetFontObject(Theme.FontFor(line, look[1]))
 			Theme.Text(line.text, look[2])
 			line.text:SetWidth(max(width - left - x - (n > 0 and W.TABLE_GAP or 0), 80))
 			line.text:SetText(item.text or "")

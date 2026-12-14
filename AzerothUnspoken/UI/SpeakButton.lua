@@ -2,6 +2,8 @@
 -- UI-ECO UI-4: the NEBULA look: a round button (a disc in `surface-1` inside a ring, the addon's own quill icon from the
 -- icon sheet, never the game's art), an accent ring and glow while a proposal waits, the addon's own tooltip
 -- (W.Tooltip) and a Badge that says "Paused" in words. 36 units: a target well over the 24 minimum. Not tried in the client.
+-- UI-AC3: a right click opens a menu with the pages of the main window and the pause (#488), Shift and a left click pause at once
+-- (#490). A drag with the right button still moves the button: the client calls it a click only when the mouse did not move.
 local ADDON, NS = ...
 local SpeakButton = NS:RegisterModule("speakButton")
 NS.SpeakButton = SpeakButton
@@ -62,8 +64,20 @@ end
 ---Il clic: con `ui.buttonOpensEditor` una proposta in attesa si apre nell'editor invece di partire (#189).
 ---Il tasto e /au speak inviano come sempre.
 function SpeakButton:Click()
+	if NS.Compat.SafeCall("IsShiftKeyDown") then NS.Director:TogglePause() return end
 	if NS.db.ui.buttonOpensEditor and NS.Gateway:GetPending() and NS.Narrator and NS.Narrator:OpenEditor() then return end
 	NS.Gateway:Confirm()
+end
+
+---#488: the menu of the right click: where the pages are, for who does not know a command, and the pause.
+function SpeakButton:ShowMenu()
+	if not button then return end
+	local items = {}
+	for _, id in ipairs({ "journal", "relations", "soul", "settings" }) do
+		items[#items + 1] = { text = NS:L("nav_" .. id), onClick = function() NS.Shell:Open(id) end }
+	end
+	items[#items + 1] = { text = NS:L(NS.paused and "opt_resume" or "opt_pause"), onClick = function() NS.Director:TogglePause() end }
+	W.Menu.Show(button, items)
 end
 
 ---Le righe del suggerimento, fedeli a ciò che farà il clic nella modalità attuale (UI-19, #189): in modalità
@@ -91,6 +105,7 @@ function SpeakButton:TooltipLines()
 		hint = "button_hint_new"
 	end
 	table.insert(lines, { NS:L(hint) })
+	table.insert(lines, { NS:L("button_hint_more") })
 	return lines
 end
 
@@ -108,7 +123,7 @@ local function CreateButton()
 	button:SetFrameStrata("MEDIUM")
 	button:SetMovable(true)
 	button:SetClampedToScreen(true)
-	button:RegisterForClicks("LeftButtonUp")
+	button:RegisterForClicks("LeftButtonUp", "RightButtonUp")
 	button:RegisterForDrag("RightButton")
 
 	-- a ring and a disc (the sheet's `circle`, white, tinted by Paint), the pen of the atlas, a glow
@@ -137,10 +152,20 @@ local function CreateButton()
 
 	Place()
 
-	button:SetScript("OnClick", function() SpeakButton:Click() end)
-	button:SetScript("OnDragStart", function(self) self:StartMoving() end)
+	local dragged = false   -- a drag that a client also reports as a click does not open the menu
+	button:SetScript("OnClick", function(_, which)
+		if which ~= "RightButton" then SpeakButton:Click()
+		elseif not dragged then SpeakButton:ShowMenu() end
+	end)
+	button:SetScript("OnDragStart", function(self)
+		dragged = true
+		W.HideTip()
+		W.Menu.Hide()
+		self:StartMoving()
+	end)
 	button:SetScript("OnDragStop", function(self)
 		self:StopMovingOrSizing()
+		NS.Compat.After(0, function() dragged = false end)
 		local p, _, rp, x, y = self:GetPoint()
 		NS.db.ui.buttonPos = { p, rp, x, y }
 	end)
