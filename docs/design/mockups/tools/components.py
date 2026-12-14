@@ -833,7 +833,7 @@ def settings_content(lang="en", theme="nebula", vision="normal", reload_needed=F
         sy += 28
         p += label("opt_wheel_type", sy) + editbox("", 220, 24, left=CONTROL_X, top=sy, font="Body")
         sy += 28
-        a, sy = actions(["opt_wheel_prev", "opt_wheel_reset", "opt_wheel_preset_delete", "opt_wheel_unbind"], sy)
+        a, sy = actions(["opt_wheel_reset", "opt_wheel_preset_delete", "opt_wheel_unbind"], sy)
         return p + a, sy
 
     def chat(sy):

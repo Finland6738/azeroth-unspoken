@@ -13,6 +13,9 @@ community logo (with its owner's permission). The client's own frames (chat fram
 are plain grey stand-ins. The `proposed-*` pages are the UI review's proposals of 2026-10, kept as history with their own
 `review.css`: they show the old look, never the addon as it is, and the player's manual never uses them.
 
+**These pages show the interface before step UI-AC2.** The windows as they are today, drawn from the addon's own frames, are in
+[docs/specs/mockups](../../specs/mockups/README.md); step UI-AC5 rebuilds this set and the pictures of the manual.
+
 ## What is here
 
 - `*.html`: one page per window or state, on [`mockups.css`](mockups.css) (written by `tools/mockup_lib.py`, never by
