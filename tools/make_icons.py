@@ -2,7 +2,7 @@
 section 6.8; docs/specs/ui-icons.md says what each icon means).
 
 Adapted from Azeroth Accord (tools/make_icons.py), same owner, GPL-3.0 (ADR 0064): no glyphs of our own, a smaller atlas, the
-voices of the narrator, a PNG copy for the mockups.
+voices of the narrator.
 
 Source: the official repository github.com/google/material-design-icons, Apache License 2.0, at the one commit named below
 (COMMIT). The variable font, its list of code points and the licence text are read from tools/.cache/material-symbols/<commit>/
@@ -14,7 +14,6 @@ Output, all committed:
                                              transparent ground, tinted by the theme. The outlined cells first (FILL 0), then
                                              the filled ones (FILL 1) of the icons that show an active state
   AzerothUnspoken/Media/symbols-LICENSE.txt  the Apache 2.0 text of the source, which travels with the pictures
-  docs/design/mockups/symbols.png            the same picture for the mockups (a CSS mask)
 
 To add an icon: its Material Symbols name in GLYPHS (and in FILLED when it shows an active state), run the tool, mirror the
 lists in UI/Assets.lua and add its row to docs/specs/ui-icons.md (both languages). Tests/check_media.py compares the lists; it
@@ -31,7 +30,6 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MEDIA = os.path.join(ROOT, "AzerothUnspoken", "Media")
-MOCKUP = os.path.join(ROOT, "docs", "design", "mockups", "symbols.png")
 REPOSITORY = "google/material-design-icons"
 COMMIT = "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7"   # 2026-10-23, the commit of Accord's atlas too
 CACHE = os.path.join(ROOT, "tools", ".cache", "material-symbols", COMMIT)
@@ -165,7 +163,6 @@ def main():
     licence = fetch("LICENSE").decode("utf-8").replace("\r\n", "\n")
     atlas = build(os.path.join(CACHE, FONT), points)
     atlas.save(os.path.join(MEDIA, "symbols.tga"), compression=None)
-    atlas.save(MOCKUP, optimize=True)
     with open(os.path.join(MEDIA, "symbols-LICENSE.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write(licence)
     print(f"symbols.tga: {len(GLYPHS)} outlined and {len(FILLED)} filled glyphs, {len(cells())} of {PER_ROW * ROWS} cells")

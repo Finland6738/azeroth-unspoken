@@ -814,26 +814,26 @@ end
 local TypeError
 TypeError = function(kind, v)
 	local t = type(v)
-	if kind == "bool" then return t ~= "boolean" and "serve true o false" end
-	if kind == "num" then return t ~= "number" and "serve un numero" end
-	if kind == "frac" then return (t ~= "number" or v < 0 or v > 1) and "serve un numero da 0 a 1" end
-	if kind == "pct" then return (t ~= "number" or v < 0 or v > 100) and "serve un numero da 0 a 100" end
+	if kind == "bool" then return t ~= "boolean" and "true or false is needed" end
+	if kind == "num" then return t ~= "number" and "a number is needed" end
+	if kind == "frac" then return (t ~= "number" or v < 0 or v > 1) and "a number from 0 to 1 is needed" end
+	if kind == "pct" then return (t ~= "number" or v < 0 or v > 100) and "a number from 0 to 100 is needed" end
 	if kind == "hour" then
-		return (t ~= "table" or type(v[1]) ~= "number" or type(v[2]) ~= "number") and "serve { dalle, alle }"
+		return (t ~= "table" or type(v[1]) ~= "number" or type(v[2]) ~= "number") and "{ from, to } is needed"
 	end
-	if kind == "func" then return t ~= "function" and "serve una funzione" end
+	if kind == "func" then return t ~= "function" and "a function is needed" end
 	-- { emozione = 0..1 } e { asse della personalità = 0..100 } (R4)
 	if kind == "fracmap" or kind == "pctmap" then
-		if t ~= "table" or next(v) == nil then return "serve una tabella { nome = soglia }" end
+		if t ~= "table" or next(v) == nil then return "a table { name = threshold } is needed" end
 		for name, n in pairs(v) do
 			if kind == "fracmap" then
-				if not Engine.EMOTION_SET[name] then return ("emozione '%s' sconosciuta"):format(tostring(name)) end
-				if type(n) ~= "number" or n < 0 or n > 1 then return ("'%s': serve un numero da 0 a 1"):format(name) end
+				if not Engine.EMOTION_SET[name] then return ("unknown emotion '%s'"):format(tostring(name)) end
+				if type(n) ~= "number" or n < 0 or n > 1 then return ("'%s': a number from 0 to 1 is needed"):format(name) end
 			else
 				local def = NS.Traits and NS.Traits.defs[name]
-				if not (def and def.kind == "scale") then return ("'%s' non è un asse della personalità"):format(tostring(name)) end
+				if not (def and def.kind == "scale") then return ("'%s' is not an axis of the personality"):format(tostring(name)) end
 				if type(n) ~= "number" or n < def.min or n > def.max then
-					return ("'%s': serve un numero da %d a %d"):format(name, def.min, def.max)
+					return ("'%s': a number from %d to %d is needed"):format(name, def.min, def.max)
 				end
 			end
 		end
@@ -841,48 +841,48 @@ TypeError = function(kind, v)
 	end
 	if kind == "boolstr" then
 		if t == "boolean" then return false end
-		return TypeError("str", v) and "serve true, false, una stringa o un elenco"
+		return TypeError("str", v) and "true, false, a string or a list is needed"
 	end
 	if kind == "boolnum" then
 		if t == "boolean" or t == "number" then return false end
 		if t == "table" and #v > 0 then
 			for _, x in ipairs(v) do
-				if type(x) ~= "number" then return "l'elenco deve contenere solo numeri" end
+				if type(x) ~= "number" then return "the list must hold numbers only" end
 			end
 			return false
 		end
-		return "serve true, false, un numero o un elenco di numeri"
+		return "true, false, a number or a list of numbers is needed"
 	end
 	if kind == "numrange" then
-		if t == "number" then return v < 0 and "serve un numero non negativo" end
+		if t == "number" then return v < 0 and "a number that is not negative is needed" end
 		if t == "table" and type(v[1]) == "number" and type(v[2]) == "number" and v[1] <= v[2] then return false end
-		return "serve un numero o { da, a }"
+		return "a number or { from, to } is needed"
 	end
 	if kind == "actions" then
 		if t == "table" and v.within ~= nil and (type(v.within) ~= "number" or v.within <= 0) then
-			return "'within' deve essere un numero di secondi"
+			return "'within' must be a number of seconds"
 		end
 		if t == "table" then
-			if #v == 0 then return "serve almeno un'azione" end
+			if #v == 0 then return "at least one action is needed" end
 			for _, x in ipairs(v) do
-				if type(x) ~= "string" then return "l'elenco deve contenere solo stringhe" end
+				if type(x) ~= "string" then return "the list must hold strings only" end
 			end
 			for k in pairs(v) do
-				if type(k) ~= "number" and k ~= "within" then return ("chiave '%s' sconosciuta"):format(tostring(k)) end
+				if type(k) ~= "number" and k ~= "within" then return ("unknown key '%s'"):format(tostring(k)) end
 			end
 			return false
 		end
-		return t ~= "string" and "serve un'azione, un elenco o { ..., within = secondi }"
+		return t ~= "string" and "an action, a list or { ..., within = seconds } is needed"
 	end
 	if kind == "str" then
 		if t == "string" then return false end
 		if t == "table" then
 			for _, x in ipairs(v) do
-				if type(x) ~= "string" then return "l'elenco deve contenere solo stringhe" end
+				if type(x) ~= "string" then return "the list must hold strings only" end
 			end
-			return #v == 0 and "elenco vuoto"
+			return #v == 0 and "empty list"
 		end
-		return "serve una stringa o un elenco"
+		return "a string or a list is needed"
 	end
 	return false
 end
@@ -890,7 +890,7 @@ end
 -- Controlla una sotto-tabella `other` o `place`: campi noti, tipi, valori ammessi; `not` e `any` restano nell'ambito.
 local function CheckSub(when, path, scope, Add)
 	if type(when) ~= "table" then
-		Add(("'%s': serve una tabella di condizioni"):format(path))
+		Add(("'%s': a table of conditions is needed"):format(path))
 		return
 	end
 	local fields, domains = Engine.SUB_FIELDS[scope], Engine.SUB_VALUES[scope]
@@ -899,12 +899,12 @@ local function CheckSub(when, path, scope, Add)
 		local kind = type(k) == "string" and fields[k]
 		local name = path .. "." .. tostring(k)
 		if not kind then
-			Add(("campo sconosciuto '%s'"):format(name))
+			Add(("unknown field '%s'"):format(name))
 		elseif kind == "group" then
 			CheckSub(v, name, scope, Add)
 		elseif kind == "subs" then
 			if type(v) ~= "table" or #v == 0 then
-				Add(("'%s': serve un elenco di gruppi di condizioni"):format(name))
+				Add(("'%s': a list of condition groups is needed"):format(name))
 			else
 				for i, sub in ipairs(v) do CheckSub(sub, name .. "[" .. i .. "]", scope, Add) end
 			end
@@ -918,7 +918,7 @@ local function CheckSub(when, path, scope, Add)
 				if domain and next(domain) ~= nil and type(v) ~= "boolean" then
 					for _, x in ipairs(AsList(v)) do
 						if type(x) == "string" and not domain[x] and not domain[NS.Lower(x)] then
-							Add(("'%s': valore '%s' sconosciuto"):format(name, x))
+							Add(("'%s': unknown value '%s'"):format(name, x))
 						end
 					end
 				end
@@ -933,21 +933,21 @@ end
 function Engine.CheckConditions(when, path)
 	local problems = {}
 	path = path or ""
-	if type(when) ~= "table" then return { "le condizioni devono essere una tabella" } end
+	if type(when) ~= "table" then return { "the conditions must be a table" } end
 	local function Add(msg) table.insert(problems, msg) end
 	for _, k in ipairs(Engine.SortedKeys(when)) do
 		local v = when[k]
 		local kind = Engine.CONDITIONS[k]
 		local name = path .. tostring(k)
 		if type(k) ~= "string" or not kind then
-			Add(("condizione sconosciuta '%s'"):format(name))
+			Add(("unknown condition '%s'"):format(name))
 		elseif kind == "sub" then
 			CheckSub(v, name, k, Add)
 		elseif kind == "group" then
 			for _, m in ipairs(Engine.CheckConditions(v, name .. ".")) do Add(m) end
 		elseif kind == "subs" then
 			if type(v) ~= "table" or #v == 0 then
-				Add(("'%s': serve un elenco di gruppi di condizioni"):format(name))
+				Add(("'%s': a list of condition groups is needed"):format(name))
 			else
 				for i, sub in ipairs(v) do
 					for _, m in ipairs(Engine.CheckConditions(sub, name .. "[" .. i .. "].")) do Add(m) end
@@ -964,7 +964,7 @@ function Engine.CheckConditions(when, path)
 				if domain then
 					for _, x in ipairs(AsList(v)) do
 						if type(x) == "string" and not domain[x] and not domain[NS.Lower(x)] then
-							Add(("'%s': valore '%s' sconosciuto"):format(name, x))
+							Add(("'%s': unknown value '%s'"):format(name, x))
 						end
 					end
 				end
@@ -974,7 +974,7 @@ function Engine.CheckConditions(when, path)
 					known.town = true
 					for _, x in ipairs(AsList(v)) do
 						if type(x) == "string" and not known[x] then
-							Add(("'%s': atmosfera '%s' non registrata"):format(name, x))
+							Add(("'%s': mood '%s' not registered"):format(name, x))
 						end
 					end
 				end

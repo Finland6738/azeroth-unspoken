@@ -1,7 +1,6 @@
 """The mockups follow the addon (UI-ECO step UI-8): the tokens of tools/mockup_lib.py are the tokens of
 AzerothUnspoken/UI/Theme.lua, name by name and value by value, in the three themes, and so are the
-colour-vision palettes; the stylesheet of docs/design/mockups is
-the one the library writes; every scene of tools/make_mockups.py builds and has its images in docs/specs/mockups.
+colour-vision palettes; every scene of tools/make_mockups.py builds and has its images in docs/specs/mockups.
 
 Theme.lua is read as text (its Theme.TOKENS list and the hex()/rgba() values of each theme), so the check needs no
 client. Usage: python -I -X utf8 Tests/check_mockups.py
@@ -13,7 +12,6 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-sys.path.insert(0, os.path.join(ROOT, "docs", "design", "mockups", "tools"))
 THEME = os.path.join(ROOT, "AzerothUnspoken", "UI", "Theme.lua")
 FAILURES = []
 
@@ -94,13 +92,6 @@ def main():
     del bad["aurora"]["voice-npc"]
     check(len(compare(M.TOKENS, bad, names, themes)) == 2, "self-test: a changed value and a missing token are reported")
     check(compare(M.TOKENS[:-1] + ["voice-pc"], M.THEMES, names, themes) != [], "self-test: a renamed token is reported")
-
-    print("\nTHE STYLESHEET OF docs/design/mockups")
-    M.set_base("../../../")
-    css = open(os.path.join(ROOT, "docs", "design", "mockups", "mockups.css"), encoding="utf-8").read()
-    check(css == M.css(), "docs/design/mockups/mockups.css is the one tools/mockup_lib.py writes "
-                          "(run docs/design/mockups/tools/build_mockups.py)")
-    check(re.search(r"[A-Za-z]:[\\/]|file:///", css) is None, "the stylesheet has no absolute path")
 
     print("\nTHE MOCKUPS OF docs/specs/mockups")
     try:

@@ -1165,7 +1165,7 @@ end
 function LM:DescribePlace(p)
 	local state = ""
 	if p.lastOutcome == "bad" then state = " - " .. NS:L("mem_place_bad") end
-	return ("%s%s - %s"):format(p.name, p.capital and " *" or "", NS:L("mem_place_visits", p.visits)) .. state
+	return ("%s%s - %s"):format(p.name, p.capital and " *" or "", NS:N("mem_place_visits", p.visits)) .. state
 end
 
 ---I ricordi persistenti, dal più recente.

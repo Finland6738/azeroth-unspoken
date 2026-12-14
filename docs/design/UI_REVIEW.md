@@ -431,65 +431,7 @@ the client with `GetStringWidth()`.
 
 ## Mockups
 
-All mockups are in [`docs/design/mockups/`](mockups/index.html): one HTML file per screen, one shared stylesheet
-([`mockups.css`](mockups/mockups.css)), and the PNG renders in `mockups/png/`. They are built by
-`mockups/tools/build_mockups.py` from the sizes, anchors, colours and English texts of the code (Italian for the narrator
-and the wizard), rendered by `mockups/tools/render.py` with a headless browser, and the GIF is assembled by
-`mockups/tools/make_gif.py` (Pillow). The sample data (names, memories, relationships) is invented; the lines are real
-lines of the database.
-
-How they are drawn:
-- 1 CSS pixel = 1 unit of UIParent. Backgrounds are original SVG landscapes (dusk forest, battle, night, warm interior,
-  neutral). **No Blizzard texture, icon, font or screenshot is used.** The client's standard widgets (panel buttons,
-  input boxes, tooltips, the chat frame, the reload popup) are plain original stand-ins of the same size. The speak
-  button's icon is an original book glyph: the addon itself uses a client icon texture, which is not reproduced.
-- Fonts: a system serif (Georgia) stands in for the game font, Arial for the chat font. Widths are therefore close but
-  not exact.
-- Every image carries a corner caption "Illustrative mockup built from the addon code - not an in-game screenshot" and a
-  badge: **CURRENT (from the code)** or **PROPOSED - not implemented**. Each HTML page repeats this in its alt text.
-- Predicted defects are drawn as the code would produce them: hidden list texts (UI-01), overlaps (UI-09), the
-  single-bar pause button and the broken `/au help` lines (UI-05). A dashed red outline marks a button label wider than
-  its button (UI-10).
-
-### Images and the page each one is meant for
-
-The follow-up session U2 embeds them in the README and the wiki. "Comparison" means the image is useful next to the
-current one, in the review or an issue, more than in the player's manual.
-
-| Image (`docs/design/mockups/png/`) | Shows | Meant for |
-|---|---|---|
-| `../narrator-demo.gif` | the narrator in action: dusk arrival, battle line, return after a defeat, inner thought, a proposal edited and sent | README (top), Home |
-| `narrator-narrator.png`, `narrator-inner.png`, `narrator-character.png`, `narrator-npc.png` | one line in each voice | The-Narrator |
-| `narrator-voices.png` | the four voices together | The-Narrator |
-| `narrator-history.png` | the history panel open | The-Narrator |
-| `narrator-paused.png` | paused: the header, the chat note, the dimmed speak button | The-Narrator |
-| `narrator-in-context.png` | the default position on a 1366×768 screen | Home, The-Narrator |
-| `narrator-it.png`, `narrator-inner-it.png` | the narrator in Italian | Languages, README.it |
-| `proposal.png`, `proposal-held.png`, `proposal-editor.png`, `proposal-sent.png`, `proposal-emote.png` | a chat proposal (with its countdown), a proposal with a private line held in the history (#176), its editor, after sending, an emote proposal | Chat-Gateway |
-| `speak-button.png` | the speak button idle, waiting and paused, with tooltips | Chat-Gateway, Commands |
-| `wizard-1.png` … `wizard-8.png` | each step of the first-run guide as rebuilt for UI-18 (step 6 only with Total RP 3) | First-Run-Wizard |
-| `wizard-1-it.png`, `wizard-7-it.png`, `wizard-8-it.png` | guide steps in Italian | First-Run-Wizard, Languages |
-| `wizard-test-line.png` | "Try the narrator" after the fix of UI-11: the box steps aside, below the guide | First-Run-Wizard (UI-11, fixed) |
-| `settings.png`, `settings-reload.png` | the settings panel, and after a change of language | Settings, Languages |
-| `journal-memories.png`, `journal-places.png`, `journal-flags.png`, `journal-session.png` | the journal tabs | Memory-and-Journal |
-| `journal-stories.png`, `journal-story-detail.png` | the stories tab and a story with its choice | Story-Arcs |
-| `journal-relationships.png`, `journal-people.png` | the relationships and people tabs of the journal | Relationships |
-| `journal-empty.png`, `journal-reset-armed.png`, `journal-export.png` | empty state, "Forget everything" armed, the export window | Memory-and-Journal, Privacy-and-Data |
-| `relations-list.png`, `relations-people.png`, `relations-empty.png`, `relations-options.png` | the relationships list (fixed, UI-01), people met, empty, the options tab | Relationships |
-| `relations-detail-player.png`, `relations-detail-npc.png`, `relations-detail-shared.png` | a player's detail in two columns, 660 units tall (UI-02 fixed), an NPC's, with the shared list | Relationships |
-| `consent-auto.png`, `consent-shared-list.png`, `consent-trp3-others.png`, `consent-proximity.png` | the consent screens | Privacy-and-Data, Chat-Gateway, Relationships, Character-Soul-and-Total-RP-3 |
-| `consent-reload.png` | the reload dialog after a change of language | Languages |
-| `profile.png`, `profile-neutral.png` | character soul with choices, and neutral | Character-Soul-and-Total-RP-3 |
-| `dialogue-offered.png`, `dialogue-line.png`, `dialogue-last.png`, `dialogue-test.png` | the NPC dialogue: offered, a line with answers, the last line, `/au talk test` | NPC-Dialogues |
-| `chat-help.png`, `chat-help-window.png` | `/au help` in full and as the client reads the escapes | Commands |
-| `chat-debug.png` | `/au debug` | Troubleshooting, Reporting-Bugs-and-Feedback |
-| `proposed-narrator.png`, `proposed-narrator-bright.png` | PROPOSED narrator: voice accent, hierarchy, editor, bright scene | comparison (UI-03, UI-16) |
-| `proposed-journal.png` | PROPOSED window style on the journal | comparison (UI-04, UI-10, UI-17) |
-| `proposed-relations-detail.png` | PROPOSED relationship detail that fits 768 units | comparison (UI-02) |
-
-Notes for U2:
-- Use the PNG files and the GIF as they are; the alt text should repeat "illustrative mockup, not an in-game
-  screenshot".
-- The proposed images are not the addon's current look: keep them out of the player's manual until implemented.
-- Regenerate after a UI change: `python -I -X utf8 docs/design/mockups/tools/build_mockups.py`, then
-  `python -I -X utf8 docs/design/mockups/tools/render.py` and, with Pillow, `python -X utf8 docs/design/mockups/tools/make_gif.py`.
+The pictures this review cites (`docs/design/mockups/`: one page per window of the interface of 2026-10, the `proposed-*`
+proposals, `narrator-demo.gif`) were removed in step UI-AC5 (2026-12-14): they showed windows that no longer exist. They
+stay in the history of the repository, last at commit `c23033c`. The pictures of the interface as it is now are in
+[docs/specs/mockups](../specs/mockups/README.md).

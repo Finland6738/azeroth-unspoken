@@ -225,58 +225,58 @@ T.run("una definizione sbagliata apposta viene segnalata", function()
 		return d
 	end
 	T.eq(#Problems(Def()), 0, "la definizione di partenza è valida")
-	T.ok(HasProblem(Def({ id = "Troppo Lungo Per Essere Un Id" }), "id non valido"), "id non valido")
-	T.ok(HasProblem(Def({ id = "UPPER" }), "id non valido"), "id in maiuscole")
-	T.ok(HasProblem(Def({ reward = { gold = 10 } }), "campo sconosciuto 'reward'"), "nessuna ricompensa: il campo non esiste")
-	T.ok(HasProblem(Def({ quest = 12 }), "campo sconosciuto 'quest'"), "nessuna quest: il campo non esiste")
-	T.ok(HasProblem(Def({ states = { "DISCOVERED", "RESOLVED" } }), "almeno tre stati"), "pochi stati")
-	T.ok(HasProblem(Def({ states = { "OPEN", "X", "RESOLVED" } }), "primo stato deve essere LOCKED"), "primo stato")
-	T.ok(HasProblem(Def({ states = { "LOCKED", "X", "END" } }), "ultimo stato deve essere RESOLVED"), "ultimo stato")
-	T.ok(HasProblem(Def({ states = { "LOCKED", "x", "RESOLVED" } }), "stato non valido"), "stato in minuscole")
-	T.ok(HasProblem(Def({ states = { "LOCKED", "X", "X", "RESOLVED" } }), "ripetuto"), "stato ripetuto")
-	T.ok(HasProblem(Def({ subject = "player" }), "subject può essere solo 'npc'"), "subject")
+	T.ok(HasProblem(Def({ id = "Troppo Lungo Per Essere Un Id" }), "invalid id"), "id non valido")
+	T.ok(HasProblem(Def({ id = "UPPER" }), "invalid id"), "id in maiuscole")
+	T.ok(HasProblem(Def({ reward = { gold = 10 } }), "unknown field 'reward'"), "nessuna ricompensa: il campo non esiste")
+	T.ok(HasProblem(Def({ quest = 12 }), "unknown field 'quest'"), "nessuna quest: il campo non esiste")
+	T.ok(HasProblem(Def({ states = { "DISCOVERED", "RESOLVED" } }), "at least three states"), "pochi stati")
+	T.ok(HasProblem(Def({ states = { "OPEN", "X", "RESOLVED" } }), "first state must be LOCKED"), "primo stato")
+	T.ok(HasProblem(Def({ states = { "LOCKED", "X", "END" } }), "last state must be RESOLVED"), "ultimo stato")
+	T.ok(HasProblem(Def({ states = { "LOCKED", "x", "RESOLVED" } }), "invalid state"), "stato in minuscole")
+	T.ok(HasProblem(Def({ states = { "LOCKED", "X", "X", "RESOLVED" } }), "repeated"), "stato ripetuto")
+	T.ok(HasProblem(Def({ subject = "player" }), "subject can only be 'npc'"), "subject")
 	local d = Def()
 	d.steps[2] = { from = "DISCOVERED", to = "RESOLVED", on = { "zone" } }
-	T.ok(HasProblem(d, "si va solo allo stato successivo"), "niente salti di stato")
+	T.ok(HasProblem(d, "only go to the next state"), "niente salti di stato")
 	d = Def()
 	d.steps[2] = { from = "REFLECTED", to = "DISCOVERED", on = { "zone" } }
-	T.ok(HasProblem(d, "si va solo allo stato successivo"), "niente passi indietro")
+	T.ok(HasProblem(d, "only go to the next state"), "niente passi indietro")
 	d = Def()
 	d.steps[2].on = { "magia" }
-	T.ok(HasProblem(d, "evento 'magia' sconosciuto"), "evento sconosciuto")
+	T.ok(HasProblem(d, "unknown event 'magia'"), "evento sconosciuto")
 	d = Def()
 	d.steps[2].on = {}
-	T.ok(HasProblem(d, "serve almeno un evento"), "nessun evento")
+	T.ok(HasProblem(d, "at least one event"), "nessun evento")
 	d = Def()
 	d.steps[1].on = { "player" }
-	T.ok(HasProblem(d, "non si apre da solo con una scelta"), "l'apertura non può essere del solo giocatore")
+	T.ok(HasProblem(d, "does not open with a choice alone"), "l'apertura non può essere del solo giocatore")
 	d = Def()
 	d.steps[1].choose = "c"
-	T.ok(HasProblem(d, "non può chiedere una scelta"), "l'apertura non può chiedere una scelta")
+	T.ok(HasProblem(d, "cannot ask for a choice"), "l'apertura non può chiedere una scelta")
 	d = Def({ subject = "npc" })
-	T.ok(HasProblem(d, "evento `npc`"), "un arco con soggetto si apre da un evento npc")
+	T.ok(HasProblem(d, "with an `npc` event"), "un arco con soggetto si apre da un evento npc")
 	d = Def()
 	d.steps[2].choose = "mai"
-	T.ok(HasProblem(d, "scelta 'mai' non definita"), "scelta non definita")
+	T.ok(HasProblem(d, "choice 'mai' not defined"), "scelta non definita")
 	d = Def()
 	d.steps[2].when = { bogus = 1 }
-	T.ok(HasProblem(d, "condizione sconosciuta"), "condizione sconosciuta in `when`")
+	T.ok(HasProblem(d, "unknown condition"), "condizione sconosciuta in `when`")
 	d = Def()
 	d.steps[2].when = { arc = { bogus = 1 } }
-	T.ok(HasProblem(d, "campo sconosciuto"), "campo sconosciuto in `arc`")
+	T.ok(HasProblem(d, "unknown field"), "campo sconosciuto in `arc`")
 	d = Def()
 	d.steps[2].wait = -3
 	T.ok(HasProblem(d, "`wait`"), "attesa negativa")
 	d = Def()
 	d.steps[2].magic = true
-	T.ok(HasProblem(d, "campo sconosciuto 'magic'"), "campo sconosciuto in un passo")
+	T.ok(HasProblem(d, "unknown field 'magic'"), "campo sconosciuto in un passo")
 	d = Def()
 	d.steps[3] = nil
-	T.ok(HasProblem(d, "nessun passo parte dallo stato REFLECTED"), "uno stato senza uscita")
-	T.ok(HasProblem(Def({ choices = { c = { options = { "a" } } } }), "da 2 a 3 opzioni"), "una sola opzione")
-	T.ok(HasProblem(Def({ choices = { c = { options = { "a", "b", "c", "d" } } } }), "da 2 a 3 opzioni"), "quattro opzioni")
-	T.ok(HasProblem(Def({ choices = { c = { options = { "a", "a" } } } }), "ripetuta"), "opzione ripetuta")
-	T.ok(HasProblem(Def({ choices = { c = { options = { "A b", "c" } } } }), "opzione non valida"), "opzione non valida")
+	T.ok(HasProblem(d, "no step starts from the state REFLECTED"), "uno stato senza uscita")
+	T.ok(HasProblem(Def({ choices = { c = { options = { "a" } } } }), "2 to 3 options"), "una sola opzione")
+	T.ok(HasProblem(Def({ choices = { c = { options = { "a", "b", "c", "d" } } } }), "2 to 3 options"), "quattro opzioni")
+	T.ok(HasProblem(Def({ choices = { c = { options = { "a", "a" } } } }), "repeated"), "opzione ripetuta")
+	T.ok(HasProblem(Def({ choices = { c = { options = { "A b", "c" } } } }), "invalid option"), "opzione non valida")
 	T.ok(#Problems("x") > 0 and #Problems(nil) > 0, "una definizione che non è una tabella")
 	-- un arco sbagliato resta registrato ma non parte mai
 	NS:RegisterArcs({ arcs = { zbad = { id = "zbad", reward = 1, steps = { { from = "LOCKED", to = "DISCOVERED", on = { "zone" } } } } } })
@@ -299,14 +299,14 @@ T.run("il controllo dei testi segnala le lingue e le scelte mancanti", function(
 	local msgs = {}
 	for _, p in ipairs(SA:Check()) do if p.key == "tx1" then table.insert(msgs, p.level .. ": " .. p.msg) end end
 	local text = table.concat(msgs, "\n")
-	T.ok(text:find("mancano i testi 'it'", 1, true) and text:find("mancano i testi 'en'", 1, true), "mancano i testi nelle due lingue")
+	T.ok(text:find("missing the texts 'it'", 1, true) and text:find("missing the texts 'en'", 1, true), "mancano i testi nelle due lingue")
 	NS:AddArcTexts("itIT", { tx1 = { title = "T", summary = "S", states = { DISCOVERED = "a", REFLECTED = "b" },
 		choices = { pick = { prompt = "p", options = { a = { label = "A", note = "n" }, b = { label = "{x}", note = "n" } } } } } })
 	msgs = {}
 	for _, p in ipairs(SA:Check()) do if p.key == "tx1" and p.msg:find("(it)", 1, true) then table.insert(msgs, p.msg) end end
 	text = table.concat(msgs, "\n")
 	T.ok(text:find("states.RESOLVED", 1, true), "manca il racconto di RESOLVED")
-	T.ok(text:find("niente segnaposto nelle opzioni", 1, true), "segnaposto in un'opzione")
+	T.ok(text:find("no placeholders in options", 1, true), "segnaposto in un'opzione")
 	T.ok(text:find("choices.pick.b.label", 1, true) == nil, "l'etichetta c'è (con il segnaposto da segnalare a parte)")
 	SA.texts.tx1 = nil
 	Forget("tx1")
@@ -327,8 +327,8 @@ T.run("le regole degli eventi arc_* dichiarano l'arco: il validatore lo esige", 
 	local msgs = {}
 	for _, p in ipairs(SA:Check()) do table.insert(msgs, p.key .. ": " .. p.msg) end
 	local text = table.concat(msgs, "\n")
-	T.ok(text:find("t.bad.arc.1: evento 'arc_open' senza una condizione arc", 1, true), "senza condizione arc")
-	T.ok(text:find("t.bad.arc.2: stato 'VOLATILE' sconosciuto nell'arco 'path'", 1, true), "stato sconosciuto")
+	T.ok(text:find("t.bad.arc.1: event 'arc_open' without a condition arc", 1, true), "senza condizione arc")
+	T.ok(text:find("t.bad.arc.2: unknown state 'VOLATILE' in the arc 'path'", 1, true), "stato sconosciuto")
 	local r = Validator:Run({ packs = { "t_bad_arc" } })
 	local conditions = {}
 	for _, e in ipairs(r.errors) do if e.id == "t.bad.arc.3" then table.insert(conditions, e.msg) end end

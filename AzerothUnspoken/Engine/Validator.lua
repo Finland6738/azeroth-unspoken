@@ -973,7 +973,7 @@ function Engine.IsValidUTF8(s)
 		local need, lo, hi = 0, 0x80, 0xBF
 		if c < 0x80 then
 			if (c < 0x20 and c ~= 9 and c ~= 10 and c ~= 13) or c == 0x7F then
-				return false, "carattere di controllo"
+				return false, "control character"
 			end
 		elseif c >= 0xC2 and c <= 0xDF then
 			need = 1
@@ -984,17 +984,17 @@ function Engine.IsValidUTF8(s)
 			need = 3
 			if c == 0xF0 then lo = 0x90 elseif c == 0xF4 then hi = 0x8F end
 		else
-			return false, "byte non valido"
+			return false, "invalid byte"
 		end
 		for k = 1, need do
 			local d = s:byte(i + k)
-			if not d then return false, "sequenza troncata" end
+			if not d then return false, "truncated sequence" end
 			local l, h = 0x80, 0xBF
 			if k == 1 then l, h = lo, hi end
-			if d < l or d > h then return false, "sequenza non valida" end
+			if d < l or d > h then return false, "invalid sequence" end
 		end
 		if need == 2 and c == 0xEF and s:byte(i + 1) == 0xBF and s:byte(i + 2) == 0xBD then
-			return false, "carattere di sostituzione U+FFFD (testo corrotto)"
+			return false, "replacement character U+FFFD (corrupted text)"
 		end
 		i = i + 1 + need
 	end
@@ -1023,30 +1023,30 @@ local function Analyze(text, lang, opts)
 			return ""
 		end
 		if tag:sub(1, 2) == "g:" or tag:sub(1, 3) == "og:" then
-			table.insert(info.problems, ("forma di genere malformata '{%s}'"):format(tag))
+			table.insert(info.problems, ("malformed gender form '{%s}'"):format(tag))
 		elseif tag == "line" then
 			if opts.frame then
 				bytes = bytes + (opts.lineBytes or 0)
 				info.tags["line"] = true
 			else
-				table.insert(info.problems, "{line} è ammesso solo nelle cornici")
+				table.insert(info.problems, "{line} is allowed in frames only")
 			end
 		elseif Engine.PLACEHOLDERS[tag] then
 			info.tags[tag] = true
 			bytes = bytes + (Validator.WORST[tag] or 20)
 		elseif Engine.vocab[tag] then
 			if opts.nested then
-				table.insert(info.problems, ("vocabolario '{%s}' dentro il vocabolario"):format(tag))
+				table.insert(info.problems, ("vocabulary '{%s}' inside the vocabulary"):format(tag))
 			else
 				info.tags[tag] = true
 				bytes = bytes + (opts.vocabBytes and opts.vocabBytes(tag) or 40)
 			end
 		else
-			table.insert(info.problems, ("segnaposto sconosciuto '{%s}'"):format(tag))
+			table.insert(info.problems, ("unknown placeholder '{%s}'"):format(tag))
 		end
 		return ""
 	end)
-	if rest:find("[{}]") then table.insert(info.problems, "graffe non bilanciate") end
+	if rest:find("[{}]") then table.insert(info.problems, "unbalanced braces") end
 	info.bytes = bytes + #rest
 	return info
 end
@@ -1065,7 +1065,7 @@ local function CompareSignatures(sigs, langs)
 				for sg in pairs(sigs[lang]) do table.insert(b, "[" .. sg .. "]") end
 				table.sort(a); table.sort(b)
 				if table.concat(a, " ") ~= table.concat(b, " ") then
-					table.insert(out, { lang, ("segnaposto diversi: %s ha %s, %s ha %s"):format(ref,
+					table.insert(out, { lang, ("different placeholders: %s has %s, %s has %s"):format(ref,
 						table.concat(a, " "), lang, table.concat(b, " ")) })
 				end
 			end
@@ -1219,23 +1219,23 @@ function Validator:Run(opts)
 			for _, ev in ipairs(p.events) do
 				if not Engine.events[ev] and not (NS.spellKeywords and NS.spellKeywords.kind[ev]) then
 					Add("warning", "unknownEvent", p.pack, id, nil,
-						("evento '%s' non dichiarato (usa NS:RegisterEvent o events = {} nel pacchetto)"):format(ev))
+						("event '%s' not declared (use NS:RegisterEvent or events = {} in the pack)"):format(ev))
 				end
 			end
 			if not Engine.CATEGORIES[p.category] then
-				Add("warning", "unknownCategory", p.pack, id, nil, ("categoria '%s' sconosciuta"):format(p.category))
+				Add("warning", "unknownCategory", p.pack, id, nil, ("unknown category '%s'"):format(p.category))
 			end
 			if #p.styles == 0 and not p.legacy then
-				Add("warning", "noStyle", p.pack, id, nil, "nessun registro (styles)")
+				Add("warning", "noStyle", p.pack, id, nil, "no register (styles)")
 			end
 			for _, s in ipairs(p.styles) do
 				if not Engine.STYLES[s] then
-					Add("warning", "unknownStyle", p.pack, id, nil, ("registro '%s' sconosciuto"):format(s))
+					Add("warning", "unknownStyle", p.pack, id, nil, ("unknown register '%s'"):format(s))
 				end
 			end
 			for _, d in ipairs(depthList or {}) do
 				if not Engine.DEPTHS[d] then
-					Add("error", "badDepth", p.pack, id, nil, ("profondità '%s' sconosciuta"):format(tostring(d)))
+					Add("error", "badDepth", p.pack, id, nil, ("unknown depth '%s'"):format(tostring(d)))
 				end
 			end
 			-- themes and motifs (#90): closed vocabularies
@@ -1329,7 +1329,7 @@ function Validator:Run(opts)
 				for _, ev in ipairs(p.events) do
 					if NS.LivingMemory.recalls[ev] and not Engine.UsesMemory(p.when) then
 						Add("error", "recallWithoutMemory", p.pack, id, nil,
-							("evento di richiamo '%s' senza una condizione di memoria"):format(ev))
+							("recall event '%s' without a memory condition"):format(ev))
 						break
 					end
 				end
@@ -1380,7 +1380,7 @@ function Validator:Run(opts)
 				for _, ev in ipairs(p.events) do
 					if NS.Relationships.recalls[ev] and not Engine.UsesRelation(p.when) then
 						Add("error", "relationWithoutRelation", p.pack, id, nil,
-							("evento '%s' senza una condizione di relazione (relation, isKnown, disposition...)"):format(ev))
+							("event '%s' without a relationship condition (relation, isKnown, disposition...)"):format(ev))
 						break
 					end
 				end
@@ -1391,7 +1391,7 @@ function Validator:Run(opts)
 				for _, ev in ipairs(p.events) do
 					if WARM_GUARDED[ev] and not Engine.ExcludesNegativeRelation(p.when, p.tags) then
 						Add("error", "warmWithoutRelation", p.pack, id, nil,
-							("frase calda dell'evento '%s' senza esclusione di nemico, inviso, diffidente e temuto (usa relation, not = { relation = ... } o il tag ironic)"):format(ev))
+							("warm line of the event '%s' without excluding enemy, disliked, wary and feared (use relation, not = { relation = ... } or the ironic tag)"):format(ev))
 						break
 					end
 				end
@@ -1404,7 +1404,7 @@ function Validator:Run(opts)
 				end
 			end
 			if p.speaker == "inner" and p.form == "emote" then
-				Add("warning", "innerEmote", p.pack, id, nil, "una voce interiore non si dice in emote")
+				Add("warning", "innerEmote", p.pack, id, nil, "an inner voice is not said as an emote")
 			end
 
 			-- testi (a monologue has none: its parts are checked above, #99)
@@ -1452,20 +1452,20 @@ function Validator:Run(opts)
 						st.byLang[lang] = (st.byLang[lang] or 0) + 1
 						if not var.ok then
 							Add("error", "emptyVariant", p.pack, id, lang,
-								var.raw and ("variante %d non è una stringa (%s)"):format(i, var.raw)
-								or ("variante %d vuota"):format(i))
+								var.raw and ("variant %d is not a string (%s)"):format(i, var.raw)
+								or ("variant %d is empty"):format(i))
 						else
 							okCount = okCount + 1
 							hasAny = true
 							local valid, why = Engine.IsValidUTF8(var.t)
 							if not valid then
-								Add("error", "badUTF8", p.pack, id, lang, ("variante %d: %s"):format(i, why))
+								Add("error", "badUTF8", p.pack, id, lang, ("variant %d: %s"):format(i, why))
 							end
 							-- #127: the mark of a song's frame is where its stanzas go, not a placeholder
 							local info = Analyze(p.kind == "stanzas" and i == 1 and var.t:gsub("{stanzas}", "") or var.t, lang,
 								{ vocabBytes = VocabBytes(lang) })
 							for _, prob in ipairs(info.problems) do
-								Add("error", "badPlaceholder", p.pack, id, lang, ("variante %d: %s"):format(i, prob))
+								Add("error", "badPlaceholder", p.pack, id, lang, ("variant %d: %s"):format(i, prob))
 							end
 							sigs[lang][Signature(info.tags)] = true
 							-- il meteo nominato senza la condizione che lo garantisce (#92): un avviso per regola e lingua
@@ -1474,7 +1474,7 @@ function Validator:Run(opts)
 								if word then
 									weatherWarned = true
 									Add("warning", "weatherWord", p.pack, id, lang,
-										("variante %d nomina il meteo ('%s') senza la condizione weather: con il meteo illeggibile uscirebbe lo stesso"):format(i, word))
+										("variant %d names the weather ('%s') without the weather condition: it would be said even with the weather unreadable"):format(i, word))
 								end
 							end
 							-- un accordo al maschile fuori da {g:} e {og:} (#70, #71): un avviso per regola e lingua
@@ -1483,7 +1483,7 @@ function Validator:Run(opts)
 								if found then
 									agreementWarned = true
 									Add("warning", "itAgreement", p.pack, id, lang,
-										("variante %d: '%s' si accorda al maschile senza {g:} né {og:}: usa il segnaposto o una forma neutra"):format(i, found))
+										("variant %d: '%s' agrees in the masculine without {g:} or {og:}: use the placeholder or a neutral form"):format(i, found))
 								end
 							end
 							-- #162: the speaker and the other together in the masculine plural
@@ -1532,13 +1532,13 @@ function Validator:Run(opts)
 								for tag in pairs(info.tags) do
 									if Engine.USER_TEXT[tag] then
 										Add("error", "userTextPublic", p.pack, id, lang,
-											("variante %d: {%s} può contenere un testo scritto dall'utente, ammesso solo nelle voci private (inner, npc), non in '%s'"):format(i, tag, p.speaker))
+											("variant %d: {%s} can hold a text written by the user, allowed only in private voices (inner, npc), not in '%s'"):format(i, tag, p.speaker))
 									end
 								end
 							end
 							for d in pairs(var.depth or {}) do
 								if not Engine.DEPTHS[d] then
-									Add("error", "badDepth", p.pack, id, lang, ("variante %d: profondità '%s' sconosciuta"):format(i, d))
+									Add("error", "badDepth", p.pack, id, lang, ("variant %d: unknown depth '%s'"):format(i, d))
 								end
 							end
 							-- lunghezza: il peggiore dei canali possibili
@@ -1558,14 +1558,14 @@ function Validator:Run(opts)
 							end
 							if worst > limit then
 								local private = p.speaker == "inner" or p.speaker == "npc"
-								Add(private and "warning" or "error", "tooLong", p.pack, id, lang, ("variante %d: fino a %d byte, il limite di %s è %d"):format(i, worst, limitCh, limit))
+								Add(private and "warning" or "error", "tooLong", p.pack, id, lang, ("variant %d: up to %d bytes, the %s limit is %d"):format(i, worst, limitCh, limit))
 							end
 							-- parlata raccontata in una cornice: cornice più frase nel limite di /e
 							if p.speaker == "character" and p.form == "say" then
 								local over = FrameOverhead(lang, p.events)
 								if over > 0 and worst + over > Validator.LIMITS.EMOTE then
 									Add("warning", "tooLongFramed", p.pack, id, lang,
-										("variante %d: dentro la cornice più lunga arriva a %d byte (limite %d)"):format(
+										("variant %d: inside the longest frame it reaches %d bytes (limit %d)"):format(
 											i, worst + over, Validator.LIMITS.EMOTE))
 								end
 							end
@@ -1576,23 +1576,23 @@ function Validator:Run(opts)
 							end
 							if p.form == "emote" and (var.t:match("^[A-Z\"]") or var.t:sub(1, 2) == "«") then
 								Add("error", "emoteCase", p.pack, id, lang,
-									("variante %d: l'emote inizia in maiuscolo o con le virgolette (il gioco antepone il nome)"):format(i))
+									("variant %d: the emote starts with a capital or a quotation mark (the game puts the name first)"):format(i))
 							end
 						end
 					end
 					if okCount == 0 and #list > 0 then
-						Add("error", "emptyLang", p.pack, id, lang, "tutte le varianti sono vuote")
+						Add("error", "emptyLang", p.pack, id, lang, "all the variants are empty")
 					end
 				end
 				if not hasAny then
-					Add("error", "noText", p.pack, id, nil, "nessun testo in nessuna lingua")
+					Add("error", "noText", p.pack, id, nil, "no text in any language")
 				end
 				for _, lang in ipairs(langs) do
 					local list = p.text[lang]
 					local usable = false
 					for _, var in ipairs(list or {}) do if Engine.VariantOk(var) then usable = true; break end end
 					if not usable then
-						Add("error", "missingLang", p.pack, id, lang, ("manca il testo in '%s'"):format(lang))
+						Add("error", "missingLang", p.pack, id, lang, ("missing the text in '%s'"):format(lang))
 					end
 				end
 				-- segnaposto: stesse firme in tutte le lingue dichiarate
@@ -1615,7 +1615,7 @@ function Validator:Run(opts)
 					local usable = false
 					for _, var in ipairs(list or {}) do if Engine.VariantOk(var) then usable = true; break end end
 					if not usable then
-						Add("error", "missingLang", packId, label, lang, ("manca il testo in '%s'"):format(lang))
+						Add("error", "missingLang", packId, label, lang, ("missing the text in '%s'"):format(lang))
 					end
 				end
 				if e.when then
@@ -1636,25 +1636,25 @@ function Validator:Run(opts)
 					for i, var in ipairs(list) do
 						var = View(var, e.pack)
 						if not var.ok then
-							Add("error", "emptyVariant", packId, label, lang, ("variante %d vuota"):format(i))
+							Add("error", "emptyVariant", packId, label, lang, ("variant %d is empty"):format(i))
 						else
 							local valid, why = Engine.IsValidUTF8(var.t)
-							if not valid then Add("error", "badUTF8", packId, label, lang, ("variante %d: %s"):format(i, why)) end
+							if not valid then Add("error", "badUTF8", packId, label, lang, ("variant %d: %s"):format(i, why)) end
 							local info = Analyze(var.t, lang, { frame = kind == "frame", nested = kind == "vocab",
 								vocabBytes = VocabBytes(lang) })
 							for _, prob in ipairs(info.problems) do
-								Add("error", "badPlaceholder", packId, label, lang, ("variante %d: %s"):format(i, prob))
+								Add("error", "badPlaceholder", packId, label, lang, ("variant %d: %s"):format(i, prob))
 							end
 							-- una cornice o una voce di vocabolario entra anche nelle frasi pubbliche
 							for tag in pairs(info.tags) do
 								if Engine.USER_TEXT[tag] then
 									Add("error", "userTextPublic", packId, label, lang,
-										("variante %d: {%s} può contenere un testo scritto dall'utente, non ammesso in %s (finirebbe in frasi pubbliche)"):format(
-											i, tag, kind == "frame" and "una cornice" or "il vocabolario"))
+										("variant %d: {%s} can hold a text written by the user, not allowed in %s (it would end up in public lines)"):format(
+											i, tag, kind == "frame" and "a frame" or "the vocabulary"))
 								end
 							end
 							if kind == "frame" and not info.tags.line then
-								Add("error", "frameNoLine", packId, label, lang, ("variante %d: manca {line}"):format(i))
+								Add("error", "frameNoLine", packId, label, lang, ("variant %d: {line} is missing"):format(i))
 							end
 							sigs[lang][Signature(info.tags)] = true
 						end
@@ -1667,14 +1667,14 @@ function Validator:Run(opts)
 			for i, f in ipairs(pack.frameList or {}) do
 				for _, ev in ipairs(Engine.AsList(f.event or "*")) do
 					if ev ~= "*" and not Engine.events[ev] and not (NS.spellKeywords and NS.spellKeywords.kind[ev]) then
-						Add("warning", "unknownEvent", packId, f.id, nil, ("evento '%s' non dichiarato"):format(ev))
+						Add("warning", "unknownEvent", packId, f.id, nil, ("event '%s' not declared"):format(ev))
 					end
 				end
 				CheckEntry("frame", f, f.id)
 				for _, st in ipairs(f.styles or {}) do
 					if not Engine.STYLES[st] then
 						Add("warning", "unknownStyle", packId, f.id, nil,
-							("la cornice dichiara il registro '%s', sconosciuto: non si unirà a nessuna frase"):format(tostring(st)))
+							("the frame declares the register '%s', unknown: it will join no line"):format(tostring(st)))
 					end
 				end
 				for _, th in ipairs(f.themes or {}) do
@@ -1692,7 +1692,7 @@ function Validator:Run(opts)
 			for _, lang in ipairs(langs) do
 				if not NS.languages[lang] then
 					Add("warning", "unregisteredLanguage", packId, nil, lang,
-						("lingua '%s' non registrata con RegisterLanguage: le frasi non saranno selezionabili"):format(lang))
+						("language '%s' not registered with RegisterLanguage: its lines cannot be selected"):format(lang))
 				end
 			end
 		end
@@ -1728,7 +1728,7 @@ function Validator:Run(opts)
 				or (q.span ~= nil and not (type(q.span) == "number" and q.span > 0)) then
 				Add("error", "badQuota", nil, "quota:" .. cat, nil, "a quota needs share 0-1, window >= 1 and span > 0")
 			elseif not Engine.CATEGORIES[cat] then
-				Add("warning", "unknownCategory", nil, "quota:" .. cat, nil, ("categoria '%s' sconosciuta"):format(cat))
+				Add("warning", "unknownCategory", nil, "quota:" .. cat, nil, ("unknown category '%s'"):format(cat))
 			end
 		end
 		-- #118: the categories with their own pacing
@@ -1747,7 +1747,7 @@ function Validator:Run(opts)
 				or (h.after ~= nil and not (type(h.after) == "number" and h.after > 0)) then
 				Add("error", "badHunger", nil, "hunger:" .. cat, nil, "hunger needs a factor 1-5 and after > 0")
 			elseif not Engine.CATEGORIES[cat] then
-				Add("warning", "unknownCategory", nil, "hunger:" .. cat, nil, ("categoria '%s' sconosciuta"):format(cat))
+				Add("warning", "unknownCategory", nil, "hunger:" .. cat, nil, ("unknown category '%s'"):format(cat))
 			end
 		end
 	end
@@ -1799,7 +1799,7 @@ function Validator:Run(opts)
 				for _, st in ipairs(map[key]) do
 					if not Engine.STYLES[st] then
 						Add("warning", "unknownStyle", nil, kind .. ":" .. tostring(key), nil,
-							("registro '%s' sconosciuto in RegisterEventStyles/RegisterMoodStyles (%s)"):format(tostring(st), kind))
+							("unknown register '%s' in RegisterEventStyles/RegisterMoodStyles (%s)"):format(tostring(st), kind))
 					end
 				end
 			end
@@ -1842,7 +1842,7 @@ function Validator:Run(opts)
 		for _, id in ipairs(Engine.SortedKeys(Engine.pendingTexts)) do
 			local langs = Engine.SortedKeys(Engine.pendingTexts[id])
 			Add("error", "orphanText", nil, id, nil,
-				("testi (%s) per una frase senza regola"):format(table.concat(langs, ", ")))
+				("texts (%s) for a line without a rule"):format(table.concat(langs, ", ")))
 		end
 	end
 

@@ -7,7 +7,7 @@
 > section "Active romance".
 >
 > **Status: R1-R4 built (the engine, the interface, the lines of tiers 1-2, the optional 18+ pack).** What each step
-> settled is listed in points 21 (R1), 22 (R2), 23 (R3) and 24 (R4). The mockups are in [`docs/design/mockups/`](../design/mockups/README.md)
+> settled is listed in points 21 (R1), 22 (R2), 23 (R3) and 24 (R4). The mockups are in [`mockups/`](mockups/README.md)
 > (`romance-*.html`, PNGs in `png/`); they are proposals drawn on the addon's real widgets and tokens, marked *PROPOSED*.
 
 ## 1. What this adds, in one paragraph

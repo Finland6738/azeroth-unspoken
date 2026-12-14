@@ -7,7 +7,7 @@
 > sezione "Active romance".
 >
 > **Stato: R1-R4 costruiti (il motore, l'interfaccia, le frasi dei livelli 1-2, il pacchetto 18+ facoltativo).**
-> Che cosa ha fissato ogni step è nei punti 21 (R1), 22 (R2), 23 (R3) e 24 (R4). I mockup sono in [`docs/design/mockups/`](../design/mockups/README.md)
+> Che cosa ha fissato ogni step è nei punti 21 (R1), 22 (R2), 23 (R3) e 24 (R4). I mockup sono in [`mockups/`](mockups/README.md)
 > (`romance-*.html`, i PNG in `png/`): sono proposte disegnate sui widget e sui token veri dell'addon, segnate *PROPOSED*.
 
 ## 1. Che cosa aggiunge, in un paragrafo

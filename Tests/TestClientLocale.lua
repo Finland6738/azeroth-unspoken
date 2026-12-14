@@ -29,7 +29,19 @@ T.run("the addon's language is the player's choice, never the client's", functio
 	-- the language can still be changed to Italian and back
 	NS.db.locale = "it"
 	NS.Config:Changed("locale")
-	T.eq(NS:L("on"), "attivo", "Italian by choice")
+	T.eq(NS:L("on"), "ON", "Italian by choice")
+	NS.db.locale = "en"
+	NS.Config:Changed("locale")
+end)
+
+T.run("a count of one has its own text, in both languages (#505)", function()
+	for lang, want in pairs({ en = { "1 visit", "2 visits" }, it = { "1 visita", "2 visite" } }) do
+		NS.db.locale = lang
+		NS.Config:Changed("locale")
+		T.eq(NS:N("mem_place_visits", 1), want[1], lang .. ": one")
+		T.eq(NS:N("mem_place_visits", 2), want[2], lang .. ": more than one")
+		T.eq(NS:N("mem_summary", 1, 0, 1, 1), NS:L("mem_summary", 1, 0, 1, 1), lang .. ": a key without the form is unchanged")
+	end
 	NS.db.locale = "en"
 	NS.Config:Changed("locale")
 end)

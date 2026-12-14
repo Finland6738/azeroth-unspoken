@@ -608,7 +608,7 @@ function Songbook:Command(rest)
 		end
 	elseif action == "list" or action == "open" then
 		local list = self:Entries()
-		NS:Print(NS:L("song_count", #list))
+		NS:Print(NS:N("song_count", #list))
 		for _, e in ipairs(list) do NS:Print("  " .. self:Describe(e)) end
 	else
 		NS:Print(NS:L("song_help"))

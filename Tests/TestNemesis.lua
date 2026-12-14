@@ -227,24 +227,24 @@ T.run("arcs told for many NPCs: what the validator refuses", function()
 		return false
 	end
 	T.eq(#SA:Validate(Def()), 0, "a good arc: it may close from any opened state")
-	T.ok(Has(Def({ instances = 9 }), "instances deve essere"), "too many")
-	T.ok(Has(Def({ instances = 1.5 }), "instances deve essere"), "not a whole number")
+	T.ok(Has(Def({ instances = 9 }), "instances must be"), "too many")
+	T.ok(Has(Def({ instances = 1.5 }), "instances must be"), "not a whole number")
 	local loose = Def()
 	loose.subject = nil
 	T.ok(Has(loose, "subject = 'npc'"), "tied to an NPC")
 	local d = Def()
 	d.steps[1] = { from = "LOCKED", to = "RESOLVED", on = { "fall" } }
-	T.ok(Has(d, "solo allo stato successivo"), "never from LOCKED straight to RESOLVED")
+	T.ok(Has(d, "only go to the next state"), "never from LOCKED straight to RESOLVED")
 	d = Def()
 	d.steps[2].on = { "zone" }
-	T.ok(Has(d, "solo con gli eventi del suo NPC"), "only its NPC's events")
+	T.ok(Has(d, "only with the events of its NPC"), "only its NPC's events")
 	d = Def()
 	d.steps[1].on = { "death" }
-	T.ok(Has(d, "si apre da un evento"), "opens on an event with an NPC")
+	T.ok(Has(d, "opens with an `npc` event"), "opens on an event with an NPC")
 	-- an ordinary arc still goes one state at a time
 	local plain = Def({ instances = false })
 	plain.instances = nil
-	T.ok(Has(plain, "solo allo stato successivo"), "an ordinary arc: no jumps")
+	T.ok(Has(plain, "only go to the next state"), "an ordinary arc: no jumps")
 end)
 
 ---------------------------------------------------------------------------

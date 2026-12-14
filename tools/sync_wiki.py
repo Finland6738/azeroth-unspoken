@@ -3,7 +3,7 @@
 docs/wiki/*.md is the only source of the wiki (ADR 0013). This script:
   1. clones the wiki repository into a temporary folder (or uses --wiki-dir, an existing clone);
   2. copies every docs/wiki/*.md page, with a "generated, do not edit here" note at the top;
-  3. copies every image a page shows (a relative link such as ../design/mockups/png/<name>.png, or the src or srcset of an
+  3. copies every image a page shows (a relative link such as ../specs/mockups/<name>.webp, or the src or srcset of an
      <img> or <picture> tag, which also display in the repository) into the wiki's images/ folder, and points the link of the
      published page there;
   4. removes the wiki pages, and the images, that are no longer used;

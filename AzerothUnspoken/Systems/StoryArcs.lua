@@ -226,57 +226,57 @@ local CleanItem   -- definita con i dati salvati, più sotto: RegisterArcs ricon
 function SA:Validate(def)
 	local out = {}
 	local function Add(msg) table.insert(out, msg) end
-	if type(def) ~= "table" then return { "l'arco deve essere una tabella" } end
+	if type(def) ~= "table" then return { "the arc must be a table" } end
 	for k in pairs(def) do
-		if not DEF_FIELDS[k] then Add(("campo sconosciuto '%s' (gli archi non hanno ricompense né effetti sul gioco)"):format(tostring(k))) end
+		if not DEF_FIELDS[k] then Add(("unknown field '%s' (arcs have no rewards and no effects on the game)"):format(tostring(k))) end
 	end
 	if type(def.id) ~= "string" or not def.id:match("^[a-z][a-z0-9_]*$") or #def.id > self.ID_LEN then
-		Add(("id non valido '%s' (minuscole, cifre e _, al massimo %d)"):format(tostring(def.id), self.ID_LEN))
+		Add(("invalid id '%s' (lower case, digits and _, at most %d)"):format(tostring(def.id), self.ID_LEN))
 	end
 	local states = def.states or self.BASE_STATES
 	if type(states) ~= "table" or #states < 3 then
-		Add("servono almeno tre stati: LOCKED, uno o più intermedi, RESOLVED")
+		Add("at least three states are needed: LOCKED, one or more in between, RESOLVED")
 		return out
 	end
 	local seen = {}
 	for i, s in ipairs(states) do
 		if type(s) ~= "string" or not s:match("^[A-Z]+$") or #s > self.STATE_LEN then
-			Add(("stato non valido '%s' (maiuscole, al massimo %d lettere)"):format(tostring(s), self.STATE_LEN))
+			Add(("invalid state '%s' (upper case, at most %d letters)"):format(tostring(s), self.STATE_LEN))
 		elseif seen[s] then
-			Add(("stato '%s' ripetuto"):format(s))
+			Add(("state '%s' repeated"):format(s))
 		end
 		seen[tostring(s)] = true
 	end
-	if states[1] ~= "LOCKED" then Add("il primo stato deve essere LOCKED") end
-	if states[#states] ~= "RESOLVED" then Add("l'ultimo stato deve essere RESOLVED") end
-	if def.subject ~= nil and def.subject ~= "npc" then Add("subject può essere solo 'npc'") end
-	if def.topic ~= nil and (type(def.topic) ~= "string" or not def.topic:match("^[a-z]+$")) then Add("topic non valido") end
+	if states[1] ~= "LOCKED" then Add("the first state must be LOCKED") end
+	if states[#states] ~= "RESOLVED" then Add("the last state must be RESOLVED") end
+	if def.subject ~= nil and def.subject ~= "npc" then Add("subject can only be 'npc'") end
+	if def.topic ~= nil and (type(def.topic) ~= "string" or not def.topic:match("^[a-z]+$")) then Add("invalid topic") end
 	local many = def.instances ~= nil
 	if many then
 		if not IsNumber(def.instances) or def.instances % 1 ~= 0 or def.instances < 1 or def.instances > self.MAX_INSTANCES then
-			Add(("instances deve essere un intero da 1 a %d"):format(self.MAX_INSTANCES))
+			Add(("instances must be a whole number from 1 to %d"):format(self.MAX_INSTANCES))
 		end
-		if def.subject ~= "npc" then Add("un arco per più soggetti (instances) è legato a un NPC: subject = 'npc'") end
+		if def.subject ~= "npc" then Add("an arc for several subjects (instances) is bound to an NPC: subject = 'npc'") end
 	end
 
 	-- scelte
 	local choices = def.choices
 	if choices ~= nil and type(choices) ~= "table" then
-		Add("choices deve essere una tabella")
+		Add("choices must be a table")
 		choices = nil
 	end
 	for key, c in pairs(choices or EMPTY) do
 		if type(key) ~= "string" or not key:match("^[a-z][a-z0-9_]*$") or #key > 24 then
-			Add(("scelta '%s': chiave non valida"):format(tostring(key)))
+			Add(("choice '%s': invalid key"):format(tostring(key)))
 		elseif type(c) ~= "table" or type(c.options) ~= "table" or #c.options < 2 or #c.options > self.MAX_OPTIONS then
-			Add(("scelta '%s': servono da 2 a %d opzioni"):format(key, self.MAX_OPTIONS))
+			Add(("choice '%s': 2 to %d options are needed"):format(key, self.MAX_OPTIONS))
 		else
 			local opts = {}
 			for _, o in ipairs(c.options) do
 				if type(o) ~= "string" or not o:match("^[a-z][a-z0-9_]*$") or #o > 24 then
-					Add(("scelta '%s': opzione non valida '%s'"):format(key, tostring(o)))
+					Add(("choice '%s': invalid option '%s'"):format(key, tostring(o)))
 				elseif opts[o] then
-					Add(("scelta '%s': opzione '%s' ripetuta"):format(key, o))
+					Add(("choice '%s': option '%s' repeated"):format(key, o))
 				end
 				opts[tostring(o)] = true
 			end
@@ -285,60 +285,60 @@ function SA:Validate(def)
 
 	-- passi
 	if type(def.steps) ~= "table" or #def.steps == 0 then
-		Add("nessun passo")
+		Add("no steps")
 		return out
 	end
 	local outgoing = {}
 	for i, step in ipairs(def.steps) do
-		local name = ("passo %d"):format(i)
+		local name = ("step %d"):format(i)
 		if type(step) ~= "table" then
-			Add(name .. ": deve essere una tabella")
+			Add(name .. ": must be a table")
 		else
 			for k in pairs(step) do
-				if not STEP_FIELDS[k] then Add(("%s: campo sconosciuto '%s'"):format(name, tostring(k))) end
+				if not STEP_FIELDS[k] then Add(("%s: unknown field '%s'"):format(name, tostring(k))) end
 			end
 			local fi, ti = IndexOf(states, step.from), IndexOf(states, step.to)
 			if not fi or not ti then
-				Add(("%s: stato '%s' -> '%s' non dichiarato"):format(name, tostring(step.from), tostring(step.to)))
+				Add(("%s: state '%s' -> '%s' not declared"):format(name, tostring(step.from), tostring(step.to)))
 			elseif ti ~= fi + 1 and not (many and ti == #states and fi > 1) then
 				-- un arco per più soggetti può chiudersi da ogni stato aperto: il suo NPC può cadere in ogni momento
-				Add(("%s: da %s si va solo allo stato successivo (%s), non a %s"):format(name, step.from, tostring(states[fi + 1]), step.to))
+				Add(("%s: from %s you only go to the next state (%s), not to %s"):format(name, step.from, tostring(states[fi + 1]), step.to))
 			else
 				outgoing[step.from] = true
 			end
 			if type(step.on) ~= "table" or #step.on == 0 then
-				Add(name .. ": serve almeno un evento in `on`")
+				Add(name .. ": at least one event in `on` is needed")
 			else
 				for _, trig in ipairs(step.on) do
 					if not self.TRIGGERS[trig] then
-						Add(("%s: evento '%s' sconosciuto"):format(name, tostring(trig)))
+						Add(("%s: unknown event '%s'"):format(name, tostring(trig)))
 					elseif many and trig ~= "player" and not self.NPC_TRIGGERS[trig] then
-						Add(("%s: un arco per più soggetti si muove solo con gli eventi del suo NPC (npc, slain, fall), non '%s'"):format(name, trig))
+						Add(("%s: an arc for several subjects moves only with the events of its NPC (npc, slain, fall), not '%s'"):format(name, trig))
 					end
 				end
 				if step.from == "LOCKED" then
-					if Has(step.on, "player") then Add(name .. ": un arco non si apre da solo con una scelta: serve un evento vero") end
-					if step.choose then Add(name .. ": il passo d'apertura non può chiedere una scelta") end
+					if Has(step.on, "player") then Add(name .. ": an arc does not open with a choice alone: a real event is needed") end
+					if step.choose then Add(name .. ": the opening step cannot ask for a choice") end
 					if def.subject == "npc" and not HasAny(step.on, self.NPC_TRIGGERS) then
-						Add(name .. ": un arco legato a un NPC si apre da un evento `npc` (o slain, fall)")
+						Add(name .. ": an arc bound to an NPC opens with an `npc` event (or slain, fall)")
 					end
 				end
 			end
 			if step.when ~= nil then
 				if type(step.when) ~= "table" then
-					Add(name .. ": `when` deve essere una tabella di condizioni")
+					Add(name .. ": `when` must be a table of conditions")
 				else
 					for _, msg in ipairs(Engine.CheckConditions(step.when)) do Add(("%s: %s"):format(name, msg)) end
 				end
 			end
-			if step.wait ~= nil and (not IsNumber(step.wait) or step.wait < 0) then Add(name .. ": `wait` deve essere un numero di secondi") end
+			if step.wait ~= nil and (not IsNumber(step.wait) or step.wait < 0) then Add(name .. ": `wait` must be a number of seconds") end
 			if step.choose ~= nil and not (choices and choices[step.choose]) then
-				Add(("%s: scelta '%s' non definita"):format(name, tostring(step.choose)))
+				Add(("%s: choice '%s' not defined"):format(name, tostring(step.choose)))
 			end
 		end
 	end
 	for i = 1, #states - 1 do
-		if not outgoing[states[i]] then Add(("nessun passo parte dallo stato %s"):format(tostring(states[i]))) end
+		if not outgoing[states[i]] then Add(("no step starts from the state %s"):format(tostring(states[i]))) end
 	end
 	return out
 end
@@ -366,12 +366,12 @@ function NS:RegisterArcs(spec)
 			def.override = nil
 			def.id = def.id or id
 			def.pack = def.pack or spec.pack
-			if def.id ~= id then def.bad = { ("la chiave '%s' e l'id '%s' sono diversi"):format(id, tostring(def.id)) } end
+			if def.id ~= id then def.bad = { ("the key '%s' and the id '%s' differ"):format(id, tostring(def.id)) } end
 			def.states = def.states or SA.BASE_STATES
 			local problems = SA:Validate(def)
 			if #problems > 0 or def.bad then
 				def.bad = def.bad or problems
-				NS.Diagnostics:Error("arcs", ("arco '%s' non valido: %s"):format(id, tostring(def.bad[1])))
+				NS.Diagnostics:Error("arcs", ("arc '%s' not valid: %s"):format(id, tostring(def.bad[1])))
 			end
 			if not SA.defs[id] then table.insert(SA.order, id) end
 			SA.defs[id] = def
@@ -1514,15 +1514,15 @@ function SA:Check()
 		for _, lang in ipairs(languages) do
 			local t = self.texts[id] and self.texts[id][lang]
 			if not t then
-				Add("error", id, ("mancano i testi '%s'"):format(lang))
+				Add("error", id, ("missing the texts '%s'"):format(lang))
 			else
 				local function Need(value, what, max)
 					if type(value) ~= "string" or value == "" then
-						Add("error", id, ("testo '%s' (%s) mancante"):format(what, lang))
+						Add("error", id, ("missing the text '%s' (%s)"):format(what, lang))
 					else
 						local ok, why = Engine.IsValidUTF8(value)
-						if not ok then Add("error", id, ("testo '%s' (%s): %s"):format(what, lang, why)) end
-						if max and #value > max then Add("error", id, ("testo '%s' (%s): più di %d byte"):format(what, lang, max)) end
+						if not ok then Add("error", id, ("text '%s' (%s): %s"):format(what, lang, why)) end
+						if max and #value > max then Add("error", id, ("text '%s' (%s): more than %d bytes"):format(what, lang, max)) end
 					end
 				end
 				Need(t.title, "title", self.LABEL_BYTES)
@@ -1531,7 +1531,7 @@ function SA:Check()
 				if def.instances then
 					Need(t.subjectTitle, "subjectTitle", self.LABEL_BYTES)
 					if type(t.subjectTitle) == "string" and not t.subjectTitle:find("{name}", 1, true) then
-						Add("error", id, ("testo 'subjectTitle' (%s): manca {name}"):format(lang))
+						Add("error", id, ("text 'subjectTitle' (%s): {name} is missing"):format(lang))
 					end
 				end
 				for _, s in ipairs(states) do
@@ -1545,7 +1545,7 @@ function SA:Check()
 						Need(to and to.label, ("choices.%s.%s.label"):format(key, o), self.LABEL_BYTES)
 						Need(to and to.note, ("choices.%s.%s.note"):format(key, o))
 						if to and type(to.label) == "string" and to.label:find("[{}]") then
-							Add("error", id, ("opzione '%s' (%s): niente segnaposto nelle opzioni"):format(o, lang))
+							Add("error", id, ("option '%s' (%s): no placeholders in options"):format(o, lang))
 						end
 					end
 				end
@@ -1559,7 +1559,7 @@ function SA:Check()
 				local a = p.when and p.when.arc
 				if type(a) == "table" and a.id == id and (a.state == nil or Has(Engine.AsList(a.state), step.to)) then found = true; break end
 			end
-			if not found then Add("warning", id, ("passo %d (%s): nessuna battuta per l'evento %s, l'arco avanza in silenzio"):format(i, step.to, event)) end
+			if not found then Add("warning", id, ("step %d (%s): no line for the event %s, the arc moves on in silence"):format(i, step.to, event)) end
 		end
 	end
 	-- le regole degli eventi arc_*: dichiarano l'arco, e lo stato che citano esiste
@@ -1567,13 +1567,13 @@ function SA:Check()
 		for _, p in ipairs(Engine:EventRules(event)) do
 			local a = p.when and p.when.arc
 			if type(a) ~= "table" or type(a.id) ~= "string" then
-				Add("error", p.id, ("evento '%s' senza una condizione arc = { id = ... }"):format(event))
+				Add("error", p.id, ("event '%s' without a condition arc = { id = ... }"):format(event))
 			else
 				local def = self.defs[a.id]
 				if def then
 					for _, s in ipairs(a.state and Engine.AsList(a.state) or EMPTY) do
 						if not Has(def.states or self.BASE_STATES, s) then
-							Add("error", p.id, ("stato '%s' sconosciuto nell'arco '%s'"):format(tostring(s), a.id))
+							Add("error", p.id, ("unknown state '%s' in the arc '%s'"):format(tostring(s), a.id))
 						end
 					end
 				end

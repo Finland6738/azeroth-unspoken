@@ -8,7 +8,8 @@ on:
     branches: [main]
     paths:
       - "docs/wiki/**"
-      - "docs/design/mockups/png/**"   # the images the wiki pages show, copied to the wiki by the script
+      - "docs/specs/mockups/**"   # the images the wiki pages show, copied to the wiki by the script
+      - "assets/interface-tour.gif"
       - "tools/sync_wiki.py"
       - ".github/workflows/wiki-sync.yml"
   workflow_dispatch:

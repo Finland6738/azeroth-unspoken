@@ -228,13 +228,13 @@ function N:Check()
 	for _, key in ipairs(keys) do
 		local s = self:Script(key)
 		local raw = self.scripts[key]
-		if raw.extends and not self.scripts[raw.extends] then Add("error", key, "extends '" .. raw.extends .. "' non esiste") end
-		if not raw.role and not raw.npcID then Add("error", key, "né role né npcID") end
+		if raw.extends and not self.scripts[raw.extends] then Add("error", key, "extends '" .. raw.extends .. "' does not exist") end
+		if not raw.role and not raw.npcID then Add("error", key, "neither role nor npcID") end
 		if raw.role and not (NS.Traits.defs.role and NS.Traits.defs.role.valid[raw.role]) then
-			Add("error", key, "ruolo sconosciuto '" .. tostring(raw.role) .. "'")
+			Add("error", key, "unknown role '" .. tostring(raw.role) .. "'")
 		end
 		if not s.start or not s.nodes[s.start] then
-			Add("error", key, "nodo d'apertura mancante")
+			Add("error", key, "missing the opening node")
 		else
 			-- raggiungibili dall'apertura
 			local seen, stack = {}, { s.start }
@@ -250,66 +250,66 @@ function N:Check()
 				end
 			end
 			for id in pairs(s.nodes) do
-				if not seen[id] then Add("warning", key, "nodo '" .. id .. "' non raggiungibile") end
+				if not seen[id] then Add("warning", key, "node '" .. id .. "' cannot be reached") end
 			end
 		end
 		for id, node in pairs(s.nodes) do
 			if type(node.event) ~= "string" or not Engine.events[node.event] then
-				Add("error", key, ("nodo '%s': evento '%s' non dichiarato"):format(id, tostring(node.event)))
+				Add("error", key, ("node '%s': event '%s' not declared"):format(id, tostring(node.event)))
 			elseif not Engine.byEvent[node.event] or #Engine.byEvent[node.event] == 0 then
-				Add("error", key, ("nodo '%s': nessuna battuta per '%s'"):format(id, node.event))
+				Add("error", key, ("node '%s': no line for '%s'"):format(id, node.event))
 			else
 				for _, p in ipairs(Engine:EventRules(node.event)) do
 					if p.speaker ~= "npc" then
-						Add("error", key, ("battuta '%s' dell'evento '%s' non è della voce npc"):format(p.id, node.event))
+						Add("error", key, ("line '%s' of the event '%s' is not of the npc voice"):format(p.id, node.event))
 					end
 				end
 			end
 			local list = node.choices or EMPTY
-			if #list > 6 then Add("warning", key, ("nodo '%s': più di %d risposte, ne compaiono solo le prime"):format(id, self.MAX_CHOICES)) end
+			if #list > 6 then Add("warning", key, ("node '%s': more than %d answers, only the first ones show"):format(id, self.MAX_CHOICES)) end
 			local closes = #list == 0
 			for _, cid in ipairs(list) do
 				local c = s.choices[cid]
 				if not c then
-					Add("error", key, ("nodo '%s': risposta '%s' non definita"):format(id, tostring(cid)))
+					Add("error", key, ("node '%s': answer '%s' not defined"):format(id, tostring(cid)))
 				else
 					local target = c.go and s.nodes[c.go]
-					if c.go and not target then Add("error", key, ("risposta '%s': nodo '%s' non esiste"):format(cid, c.go)) end
+					if c.go and not target then Add("error", key, ("answer '%s': node '%s' does not exist"):format(cid, c.go)) end
 					if not c.go or (target and #(target.choices or EMPTY) == 0) then closes = true end
 				end
 			end
-			if not closes then Add("warning", key, ("nodo '%s': nessuna risposta lo chiude"):format(id)) end
+			if not closes then Add("warning", key, ("node '%s': no answer closes it"):format(id)) end
 		end
 		for cid, c in pairs(s.choices) do
 			for _, lang in ipairs(languages) do
 				local label = type(c.label) == "table" and c.label[lang]
 				if type(label) ~= "string" or label == "" then
-					Add("error", key, ("risposta '%s': manca il testo '%s'"):format(cid, lang))
+					Add("error", key, ("answer '%s': missing the text '%s'"):format(cid, lang))
 				else
-					if #label > self.LABEL_BYTES then Add("error", key, ("risposta '%s' (%s): più di %d byte"):format(cid, lang, self.LABEL_BYTES)) end
-					if label:find("[{}]") then Add("error", key, ("risposta '%s' (%s): niente segnaposto nelle risposte"):format(cid, lang)) end
+					if #label > self.LABEL_BYTES then Add("error", key, ("answer '%s' (%s): more than %d bytes"):format(cid, lang, self.LABEL_BYTES)) end
+					if label:find("[{}]") then Add("error", key, ("answer '%s' (%s): no placeholders in answers"):format(cid, lang)) end
 					if not c.editable and N.PutsWords(label, lang) then
-						Add("error", key, ("risposta '%s' (%s): mette parole in bocca al giocatore (un sentimento, un tratto, una decisione o una promessa): renderla una domanda o un'azione, o `editable = true`"):format(cid, lang))
+						Add("error", key, ("answer '%s' (%s): puts words in the player's mouth (a feeling, a trait, a decision or a promise): make it a question or an action, or `editable = true`"):format(cid, lang))
 					end
 					local ok, why = Engine.IsValidUTF8(label)
-					if not ok then Add("error", key, ("risposta '%s' (%s): %s"):format(cid, lang, why)) end
+					if not ok then Add("error", key, ("answer '%s' (%s): %s"):format(cid, lang, why)) end
 				end
 			end
 			if c.flag then
 				local name = self.FlagName(key, c.flag)
 				if not c.flag:match("^[a-z0-9_]+$") or #name > (NS.LivingMemory and NS.LivingMemory.FLAG_LEN or 32) then
-					Add("error", key, ("risposta '%s': flag '%s' non valido (nome '%s')"):format(cid, c.flag, name))
+					Add("error", key, ("answer '%s': invalid flag '%s' (name '%s')"):format(cid, c.flag, name))
 				end
 			end
 			if c.relation and not (R and R.config.increments[c.relation]) then
-				Add("error", key, ("risposta '%s': fonte di relazione '%s' sconosciuta"):format(cid, c.relation))
+				Add("error", key, ("answer '%s': unknown relation source '%s'"):format(cid, c.relation))
 			end
 			if c.when then
-				for _, msg in ipairs(Engine.CheckConditions(c.when)) do Add("error", key, ("risposta '%s': %s"):format(cid, msg)) end
+				for _, msg in ipairs(Engine.CheckConditions(c.when)) do Add("error", key, ("answer '%s': %s"):format(cid, msg)) end
 			end
 			-- ADR 0061: the exception for romance is the flirts' only; a script's answer can never claim it
 			if c.romance ~= nil then
-				Add("error", key, ("risposta '%s': `romance` non vale nei copioni (le risposte romantiche sono i `flirts`, ADR 0061)"):format(cid))
+				Add("error", key, ("answer '%s': `romance` does not apply in scripts (romantic answers are the `flirts`, ADR 0061)"):format(cid))
 			end
 		end
 	end

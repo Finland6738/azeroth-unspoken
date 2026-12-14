@@ -513,7 +513,7 @@ function Config:Validate(settings, defaults, prefix, issues)
 			for key, x in pairs(v) do
 				if not self.maps[path](x) then
 					v[key] = nil
-					table.insert(issues, ("%s.%s: %s rimosso"):format(path, tostring(key), tostring(x)))
+					table.insert(issues, ("%s.%s: %s removed"):format(path, tostring(key), tostring(x)))
 				end
 			end
 		elseif type(def) == "table" then

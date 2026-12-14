@@ -1083,7 +1083,7 @@ end
 function Gateway:Improvise()
 	if self:InCombat() then
 		local held = self:HeldForCombat()
-		NS:Print(held > 0 and NS:L("gw_combat_held", held) or NS:L("gw_combat_improvise"))
+		NS:Print(held > 0 and NS:N("gw_combat_held", held) or NS:L("gw_combat_improvise"))
 		return false
 	end
 	local ctx = NS:BuildContext()

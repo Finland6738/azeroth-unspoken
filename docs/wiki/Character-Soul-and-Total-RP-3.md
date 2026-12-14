@@ -211,15 +211,15 @@ If Total RP 3 is missing, or changes in a way the addon does not understand, the
 - In chat, after a command, a short confirmation such as *"Stoicism: 75 (high). Takes effect now."*
 - In play: lines that sound more like your character over time. The effect is gentle by design.
 
-![Illustrative mockup: the Soul](../design/mockups/png/profile.png)
+![Illustrative mockup: the Soul](../specs/mockups/au-soul-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: traits from 0 to 100, the inner voice, the culture of origin and the topics to avoid. The pictures on this page still show the windows as they were before they became one window (they are redrawn in step UI-AC5).*
+*Illustrative mockup, not an in-game screenshot: traits from 0 to 100, the inner voice, the culture of origin and the topics to avoid.*
 
-![Illustrative mockup: Neutral profile waiting for a second click](../design/mockups/png/profile-reset-armed.png)
+![Illustrative mockup: Neutral profile asks before it clears the choices](../specs/mockups/au-soul-reset-nebula-en.webp)
 
-*Illustrative mockup, not an in-game screenshot: Neutral profile clears every choice; the picture shows the old way of asking, a second click, now a dialog.*
+*Illustrative mockup, not an in-game screenshot: Neutral profile clears every choice, after a question.*
 
-![Illustrative mockup: the consent to read other players' Total RP 3](../design/mockups/png/consent-trp3-others.png)
+![Illustrative mockup: the consent to read other players' Total RP 3](../specs/mockups/au-consent-trp3-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: reading other players' Total RP 3 profiles is a consent of its own.*
 

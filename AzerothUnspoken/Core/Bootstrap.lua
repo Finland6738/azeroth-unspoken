@@ -167,6 +167,16 @@ function NS:TextLang()
 	return self:Lang()
 end
 
+-- A text that counts `n` (#505): the key with "_one" when the count is one and there is such a text, else the key. `n` is the
+-- first argument of the text's format.
+function NS:N(key, n, ...)
+	if n == 1 then
+		local one = key .. "_one"
+		if self:L(one) ~= one then key = one end
+	end
+	return self:L(key, n, ...)
+end
+
 -- interface texts in the language in use, with English (the core's) as the fallback
 function NS:L(key, ...)
 	local lang = self.languages[self:Lang()]

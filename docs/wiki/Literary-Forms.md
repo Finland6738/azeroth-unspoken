@@ -18,11 +18,11 @@ For now these pieces come from an optional pack, **Azeroth Unspoken - Verses** (
 - **Your prose depth counts.** At the *natural* depth the road songs come out as one short sentence, and the other pieces are rarer. See [[Intensity and Prose Depth|Intensity-and-Depth]].
 - **Your topics count.** The hymn touches religion and the lament touches death: if you chose to avoid those topics in your character's profile, they do not appear. See [[Character Soul and Total RP 3|Character-Soul-and-Total-RP-3]].
 
-![Illustrative mockup: a long private reading appearing line by line](../design/mockups/png/narrator-reading.png)
+![Illustrative mockup: a long private reading appearing line by line](../specs/mockups/au-narrator-reading-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a verse appears one line at a time; the box is as tall as the whole text from the start.*
 
-![Illustrative mockup: a reading longer than twelve lines](../design/mockups/png/narrator-reading-scroll.png)
+![Illustrative mockup: a reading longer than twelve lines](../specs/mockups/au-narrator-reading-scroll-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: past twelve lines the text scrolls with the mouse wheel, and the box follows the line just revealed.*
 
@@ -32,11 +32,11 @@ The songs, rhymes, hymns, laments, verses and tales your character remembers app
 
 Not every literary piece is the Bard's. **Inscriptions** and solemn **formulas** are read, not sung: they stay in the inner voice. A song an **NPC** sings (the innkeeper's rhyme, for example) stays in that NPC's voice. A piece that comes back to mind later follows the same rule.
 
-![Illustrative mockup: the Bard's box with a song and its Share bar](../design/mockups/png/narrator-bard.png)
+![Illustrative mockup: the Bard's box with a song and its Share bar](../specs/mockups/au-bard-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a song in the Bard's colour, three of its lines shown so far; under it the Share bar.*
 
-![Illustrative mockup: the Bard's box on the Aurora theme](../design/mockups/png/narrator-bard-aurora.png)
+![Illustrative mockup: the Bard's box on the Aurora theme](../specs/mockups/au-bard-aurora-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the same box on the light theme (Aurora), with /emote chosen.*
 
@@ -51,7 +51,7 @@ Under a Bard piece the box has a **Share** bar: on the left the channel, **/s** 
 
 While a piece is being shared it stays in the box (other lines wait in the history), the label says *sharing on /s*, and **Stop** ends the share; so does the box's close button. A share also stops when a fight begins, when Total RP 3 says you are out of character, when you **pause** the narrator or switch off the addon, public chat or sharing (at once, with a word in chat), and after two minutes without a click. A piece on screen under a pause stays frozen like any other line, and you share it again after you resume. A piece with more than 30 messages is too long to send line by line and has no Share bar to start it from. Each message obeys the Chat Gateway's rules: at most 255 bytes, never two within its pause, never more than its messages per minute (the share waits), nothing while the game holds chat. The Bard **never** shares by itself, in any mode, also in automatic mode. A piece of a single line has no Share bar: there is nothing to sing line by line.
 
-![Illustrative mockup: the Bard sharing a song on /say](../design/mockups/png/narrator-bard-sharing.png)
+![Illustrative mockup: the Bard sharing a song on /say](../specs/mockups/au-bard-accord-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the emote and the first verse are in chat; Next verse sends the second, Stop ends the share.*
 
@@ -104,11 +104,11 @@ With a **grief** (your pet falls, an NPC you were close to is found dead, a comp
 
 The songbook keeps at most about 300 pieces (well under 10 KB); when it is full the oldest pieces you only heard make room. `/au songbook list` prints it, `/au songbook reset` empties it (type it twice within 30 seconds). With the memory turned off nothing is noted.
 
-![Illustrative mockup: the journal, Songbook tab](../design/mockups/png/journal-songbook.png)
+![Illustrative mockup: the journal, Songbook tab](../specs/mockups/au-songbook-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: the Songbook: the pieces your character heard, a favourite first, with their marks.*
 
-![Illustrative mockup: a piece of the songbook](../design/mockups/png/journal-songbook-piece.png)
+![Illustrative mockup: a piece of the songbook](../specs/mockups/au-songbook-piece-nebula-en.webp)
 
 *Illustrative mockup, not an in-game screenshot: a piece open in the Songbook, with its marks: learned by heart, favourite, muted.*
 
