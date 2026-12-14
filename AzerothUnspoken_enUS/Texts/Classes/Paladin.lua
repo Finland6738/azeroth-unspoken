@@ -2078,7 +2078,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 		"Surprised? So were the priests.",
 	},
 	["cls.paladin.battle.sky1.forsaken.005"] = {
-		"raises the shield with grey fingers, and the Light climbs into it hissing.",
+		"raises the shield with gray fingers, and the Light climbs into it hissing.",
 		"sets {g:his|her} jaw where it ought to be, and {g:his|her} shield where it needs to be.",
 	},
 	["cls.paladin.heal.sky1.forsaken.001"] = {
@@ -2110,7 +2110,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 		"Something is loose, and the shield is still up. The shield is what matters.",
 	},
 	["cls.paladin.lowhp.sky1.forsaken.005"] = {
-		"leans on the hammer, grey and silent, and does not fall.",
+		"leans on the hammer, gray and silent, and does not fall.",
 		"looks down at the damage as {g:he|she} might at a broken gate, and steps back into it.",
 	},
 	["cls.paladin.lowhp.sky1.forsaken.006"] = {
@@ -2139,7 +2139,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	},
 	["cls.paladin.muse.sky1.forsaken.006"] = {
 		"bows {g:his|her} head for a short prayer, and waits for the sting to pass before lifting it.",
-		"turns a dented libram over in grey hands, and reads the same page again.",
+		"turns a dented libram over in gray hands, and reads the same page again.",
 	},
 	["cls.paladin.muse.sky1.forsaken.007"] = {
 		"Other paladins promise to serve until death. I've had to ask for new wording.",

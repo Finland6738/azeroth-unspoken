@@ -60,7 +60,7 @@ itIT:
 - verdict: [ ] ok  [ ] fix  [ ] reject
 
 enUS:
-> raises the shield with grey fingers, and the Light climbs into it hissing.
+> raises the shield with gray fingers, and the Light climbs into it hissing.
 > sets {g:his|her} jaw where it ought to be, and {g:his|her} shield where it needs to be.
 
 itIT:
@@ -164,7 +164,7 @@ itIT:
 - verdict: [ ] ok  [ ] fix  [ ] reject
 
 enUS:
-> leans on the hammer, grey and silent, and does not fall.
+> leans on the hammer, gray and silent, and does not fall.
 > looks down at the damage as {g:he|she} might at a broken gate, and steps back into it.
 
 itIT:
@@ -256,7 +256,7 @@ itIT:
 
 enUS:
 > bows {g:his|her} head for a short prayer, and waits for the sting to pass before lifting it.
-> turns a dented libram over in grey hands, and reads the same page again.
+> turns a dented libram over in gray hands, and reads the same page again.
 
 itIT:
 > china il capo per una breve preghiera, e aspetta che il bruciore passi prima di rialzarlo.
