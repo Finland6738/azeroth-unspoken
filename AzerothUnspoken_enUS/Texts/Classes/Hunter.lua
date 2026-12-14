@@ -7221,4 +7221,5312 @@ NS:RegisterContextTexts("class:hunter", "enUS", "base_classes", [==[
 		"unpicks a length of braided cord, strand by strand, and lays the strands side by side.",
 		"twists three threads into one against {g:his|her} thigh, tugs the result, and seems to approve of it.",
 	},
+	["cls.hunter.buff.w36.aspect.001"] = {
+		"A monkey eats the ripe half and throws the rest at somebody. I do see the appeal.",
+		"Eat the fruit, throw the peel.",
+	},
+	["cls.hunter.buff.w36.aspect.002"] = {
+		"reaches up for a branch nobody put there, and ends up scratching {g:his|her} neck.",
+		"lets one arm dangle, loose as a wet sleeve on a line.",
+	},
+	["cls.hunter.buff.w36.aspect.003"] = {
+		"Yes, I know how this looks. An axe in the hip looks worse.",
+		"Laugh. Laughing doesn't leave bruises.",
+	},
+	["cls.hunter.buff.w36.aspect.004"] = {
+		"Monkeys steal hats, spoons and lunches. All I get from them is the getaway.",
+		"No stealing, just the getaway.",
+		"Thief's hands, and not one pocket.",
+	},
+	["cls.hunter.buff.w36.aspect.005"] = {
+		"Does a monkey get frightened, or only louder?",
+		"What scares a monkey? A quiet one.",
+	},
+	["cls.hunter.buff.w36.aspect.006"] = {
+		"If I start throwing things, that's technique.",
+		"Nobody hand me anything I could throw.",
+	},
+	["cls.hunter.buff.w36.aspect.007"] = {
+		"Monkeys quarrel over a fig with their whole faces, then pick each other's fleas.",
+		"All that shrieking, and five minutes later they're asleep in a heap.",
+		"Half of any quarrel is theater.",
+	},
+	["cls.hunter.buff.w36.aspect.008"] = {
+		"Monkeys shout insults at leopards. They climb first. People forget that part.",
+		"Climb, then insult. In that order.",
+		"Rudeness needs a good high branch under it, or it's only a short speech.",
+	},
+	["cls.hunter.buff.w36.aspect.009"] = {
+		"A hawk regards whatever is close by the way a duchess regards soup on her sleeve.",
+		"All that disdain in so little bird.",
+	},
+	["cls.hunter.buff.w36.aspect.010"] = {
+		"Mostly, hawks sit. No banner shows it.",
+		"Whole hours on a fence post, doing nothing with enormous care.",
+		"They paint it diving. They should paint it sitting on a post in the drizzle, thinking about voles.",
+	},
+	["cls.hunter.buff.w36.aspect.011"] = {
+		"There's an instant when the bird has already decided and only the air hasn't been told.",
+		"First it is still. Then it's elsewhere.",
+	},
+	["cls.hunter.buff.w36.aspect.012"] = {
+		"Hawks miss far more often than they catch. They simply never bring it up.",
+		"Miss, land, look bored. Hawk's wisdom.",
+		"It misses too, you know. The trick is all in how it preens afterward.",
+	},
+	["cls.hunter.buff.w36.aspect.013"] = {
+		"Proudest thing in the air, and two angry sparrows can move it along.",
+		"Swallows bully hawks. Cheers me up.",
+	},
+	["cls.hunter.buff.w36.aspect.014"] = {
+		"What does a hawk make of hands? Feet that never learned a trade, probably.",
+		"I wonder what it'd say of my sitting still. Six out of ten?",
+		"Would a hawk have any use for me at all? As a post, maybe.",
+	},
+	["cls.hunter.buff.w36.aspect.015"] = {
+		"holds a hand out at arm's length, frowns at it, and looks past it.",
+		"finds {g:his|her} own sleeve with some difficulty, having aimed the look much too far.",
+	},
+	["cls.hunter.buff.w36.aspect.016"] = {
+		"A cheetah sprints, then lies on its side and pants. I only get the first half.",
+		"Nothing's faster. Nothing's sooner tired.",
+		"It's over before an onion's peeled.",
+	},
+	["cls.hunter.buff.w36.aspect.017"] = {
+		"looks down at {g:his|her} knees, which seem to have had an idea.",
+		"bounces on {g:his|her} heels.",
+		"cannot find one way to stand that the feet will agree to.",
+	},
+	["cls.hunter.buff.w36.aspect.018"] = {
+		"Even the flies give up.",
+		"A fly will follow a tired ox for miles. It won't follow this.",
+		"My regards to the mosquitoes. They'll want someone slower.",
+	},
+	["cls.hunter.buff.w36.aspect.019"] = {
+		"It can't roar, you know. Fastest thing on four legs, and it chirps like a chick.",
+		"A cheetah chirps. Nobody believes me.",
+		"All that cat, and the voice of a sparrow with a cold.",
+	},
+	["cls.hunter.buff.w36.aspect.020"] = {
+		"Look closely and it's mostly ribs and worry. It gave up everything else to be quick.",
+		"Speed is what stays when you put down all the armor.",
+		"A thin animal, and one good knock from disaster. So am I, now.",
+	},
+	["cls.hunter.buff.w36.aspect.021"] = {
+		"leans forward over one knee, like a racer watching for the cloth to drop.",
+		"draws one foot back.",
+	},
+	["cls.hunter.buff.w36.aspect.022"] = {
+		"takes the breath of someone about to dive, and dives into nothing yet.",
+		"fidgets like a colt at a gate.",
+	},
+	["cls.hunter.buff.w36.aspect.023"] = {
+		"looks at the ground behind {g:him|her}, which has very little to say.",
+		"lifts one boot, inspects the place where it was, and sets it down there.",
+		"sweeps a heel over nothing.",
+	},
+	["cls.hunter.buff.w36.aspect.024"] = {
+		"Monkey, hawk: those have names. But which beast is this one? Nobody ever says.",
+		"Which beast, though?",
+		"Ask what animal it is and people change the subject. I've stopped asking.",
+	},
+	["cls.hunter.buff.w36.aspect.025"] = {
+		"Every village has a thing nobody's quite seen, big as a barn. I suspect it's only careful.",
+		"Big as a barn, they swear. Seen it? Well, no.",
+		"What does the unseen thing behind the sheepfold do all day? Keeps tidy, I expect.",
+	},
+	["cls.hunter.buff.w36.aspect.026"] = {
+		"Trackers, tax collectors, people with questions: good day to you all.",
+		"Tell the tax collector I'm a rumor.",
+	},
+	["cls.hunter.buff.w36.aspect.027"] = {
+		"sets each foot down on its outer edge, quietly, and then the rest of it.",
+		"stands like a stone that has always been there.",
+		"goes unremarkable.",
+	},
+	["cls.hunter.buff.w36.aspect.028"] = {
+		"Foxes double back to lose you. I can skip the trouble.",
+		"No streams to wade. Lazy, but dry.",
+	},
+	["cls.hunter.buff.w36.aspect.029"] = {
+		"Herders say the lame one sets the pace for all the rest. Now the lame one is quick.",
+		"The slowest decides. Quicken that one.",
+		"Any pack is as fast as its sorest foot. Happily, that foot just got a helping hand.",
+	},
+	["cls.hunter.buff.w36.aspect.030"] = {
+		"steps a little to one side, leaving room for whoever might want it.",
+		"beats time on {g:his|her} thigh, two fingers, short and even.",
+		"sets a rhythm with one heel.",
+	},
+	["cls.hunter.buff.w36.aspect.031"] = {
+		"Wolves cross deep snow in one another's prints. Six of them pass, and it reads as one.",
+		"Many feet, one line of prints.",
+		"The second wolf has it easier than the first. That's most of what a pack is for.",
+	},
+	["cls.hunter.buff.w36.aspect.032"] = {
+		"Running alone, in company. My favorite kind.",
+		"Run beside me if you like. Just don't talk.",
+	},
+	["cls.hunter.buff.w36.aspect.033"] = {
+		"Geese do this too, only with more complaining.",
+		"Same as geese, minus the honking.",
+		"If anybody honks, I'm leaving.",
+	},
+	["cls.hunter.buff.w36.aspect.034"] = {
+		"A pack never stands in a doorway arguing who goes first.",
+		"There's always one who stops to tie a boot. With a pack of one, I know who it is.",
+		"No animal ever said: go on, I'll catch up.",
+	},
+	["cls.hunter.buff.w36.aspect.035"] = {
+		"checks left, then right, as if a line were forming up.",
+		"looks round for stragglers.",
+	},
+	["cls.hunter.buff.w36.aspect.036"] = {
+		"Nature's the relative who picks fights at table. You don't win. You sit further down.",
+		"Dear old nature. Always somebody crying.",
+		"It loves you, it stings you, it wants to know why you never visit.",
+	},
+	["cls.hunter.buff.w36.aspect.037"] = {
+		"Pulled, burned, trodden on, and back by the next rain. I could learn from a weed.",
+		"Ask a dandelion how it's done.",
+		"Nobody waters the thistle. Nobody needs to.",
+	},
+	["cls.hunter.buff.w36.aspect.038"] = {
+		"A mushroom's whole argument is a puff of dust. For once, I've an answer ready.",
+		"Mushrooms are polite until stepped on.",
+	},
+	["cls.hunter.buff.w36.aspect.039"] = {
+		"Scorpions, bees, anything with a grudge at one end: not so close, thank you.",
+		"Sting somebody who's frightened of you.",
+	},
+	["cls.hunter.buff.w36.aspect.040"] = {
+		"wrinkles {g:his|her} nose, as if warning the air to mind its manners.",
+		"gives an invisible thunderhead a long, unimpressed look.",
+	},
+	["cls.hunter.buff.w36.aspect.041"] = {
+		"The rest are animals. This one's the entire household: thorn, toadstool and thunder.",
+		"No single creature in it. Roots, mostly.",
+	},
+	["cls.hunter.buff.w36.aspect.042"] = {
+		"hunches down, blinks, and looks as settled as a toad in bad weather.",
+		"squats like a toad, and looks as bored as one.",
+	},
+	["cls.hunter.buff.w36.borrow.001"] = {
+		"Mind my elbows. They've stopped asking permission.",
+		"Elbows! Sorry. Elbows.",
+		"Give me an arm's width all round, unless you like being poked in the ribs.",
+	},
+	["cls.hunter.buff.w36.borrow.002"] = {
+		"Every blow has to land somewhere. It's welcome to the somewhere.",
+		"Let the blow have the spot.",
+		"All this comes down to one habit: leaving a place slightly before it gets hit.",
+	},
+	["cls.hunter.buff.w36.borrow.003"] = {
+		"scratches {g:his|her} ribs, gravely.",
+		"bobs on bent knees, leaning left, then right, then both at once, which nearly works.",
+		"hops sideways. There was nothing there. Now there's even less.",
+	},
+	["cls.hunter.buff.w36.borrow.004"] = {
+		"Up close I'm usually furniture. Today I'm furniture that moves.",
+		"I was a stool at close range. Was.",
+	},
+	["cls.hunter.buff.w36.borrow.005"] = {
+		"Good iron stops a blow. Being elsewhere weighs less and needs no oiling.",
+		"Cheapest armor: one step to the left.",
+	},
+	["cls.hunter.buff.w36.borrow.006"] = {
+		"shows every tooth to nothing at all, then puts them away.",
+		"pulls a face that would get {g:him|her} thrown out of any decent supper.",
+	},
+	["cls.hunter.buff.w36.borrow.007"] = {
+		"Ask me about the far end of things. Don't ask me where I put my knife.",
+		"My knife? Not on that hill, anyway.",
+		"Far things, gladly. For near ones, ask at the next stall.",
+	},
+	["cls.hunter.buff.w36.borrow.008"] = {
+		"Distance is written small: an open gate, a gap in a wall, one stone too pale.",
+		"Read the edges. Something moves there.",
+		"The horizon has its footnotes too.",
+	},
+	["cls.hunter.buff.w36.borrow.009"] = {
+		"keeps {g:his|her} head perfectly level while the rest of the body settles underneath it.",
+		"turns the whole head where a glance would do.",
+	},
+	["cls.hunter.buff.w36.borrow.010"] = {
+		"Kindly stay out of the middle distance. I'm using it.",
+		"Anything under ten paces bores me now.",
+	},
+	["cls.hunter.buff.w36.borrow.011"] = {
+		"blinks, slowly, and goes on looking.",
+		"stares at something very far off, or else at nothing, with the same attention.",
+		"stops blinking for longer than is comfortable to watch.",
+	},
+	["cls.hunter.buff.w36.borrow.012"] = {
+		"A liking for distance, yes. The flying it keeps for itself.",
+		"No wings included. I did check.",
+		"I'd trade the long aim for one good glide down to supper. Nobody's offering.",
+	},
+	["cls.hunter.buff.w36.borrow.013"] = {
+		"I'm at my best from a long way off. People keep telling me so.",
+		"Stand further back. No, further. Lovely.",
+	},
+	["cls.hunter.buff.w36.borrow.014"] = {
+		"Nobody bump into me. I'd go over like a broom.",
+		"One slap and I walk like a new calf.",
+	},
+	["cls.hunter.buff.w36.borrow.015"] = {
+		"The trouble with arriving early is having to stand about and talk to people.",
+		"Too early, as usual. Now what?",
+		"I'll get wherever it is before I've thought what to say there.",
+	},
+	["cls.hunter.buff.w36.borrow.016"] = {
+		"Somewhere below the knee there's more leg than I packed.",
+		"Whose legs are these, and where are they going?",
+	},
+	["cls.hunter.buff.w36.borrow.017"] = {
+		"If I can't stop, I'll wave.",
+		"Doors open, please, wherever I'm headed!",
+	},
+	["cls.hunter.buff.w36.borrow.018"] = {
+		"At a run you miss the mushrooms. I always mind that a little.",
+		"Fast feet, and half the world unread.",
+	},
+	["cls.hunter.buff.w36.borrow.019"] = {
+		"ties down everything that dangles, then jumps once to hear what's left.",
+		"pulls the straps tight, one hole further than usual.",
+	},
+	["cls.hunter.buff.w36.borrow.020"] = {
+		"Sorry, boots. You signed on for walking.",
+		"My supper's going to hate this.",
+		"Whatever I've forgotten, I'll be too far off to fetch it by the time I remember.",
+	},
+	["cls.hunter.buff.w36.borrow.021"] = {
+		"Quick, while nothing's hitting me!",
+		"Fast is easy. Upright is the craft.",
+		"First sign of trouble, this comes off. I run badly with stars round my head.",
+	},
+	["cls.hunter.buff.w36.borrow.022"] = {
+		"For a while I'm nobody in particular. It's more restful than it sounds.",
+		"No name, no errand, no hurry.",
+	},
+	["cls.hunter.buff.w36.borrow.023"] = {
+		"If somebody's after me, my apologies. Your work just got dull.",
+		"Find me, then. Bring lunch.",
+		"Whoever's behind me is now behind nobody.",
+	},
+	["cls.hunter.buff.w36.borrow.024"] = {
+		"A decent tracker could lose a good afternoon to this. I'd owe that stranger a drink.",
+		"Sorry, colleague, whoever you are.",
+		"I know that curse, the one you mutter at bare ground. Someone may be muttering it at me.",
+	},
+	["cls.hunter.buff.w36.borrow.025"] = {
+		"Not a print, not a crumb. I'd make a fine guest.",
+		"Was I here? Prove it.",
+	},
+	["cls.hunter.buff.w36.borrow.026"] = {
+		"Soap and onions give away more people than footprints. Neither will give me away now.",
+		"Not even my laundry will talk.",
+		"Broken stems, bent grass, warm ash, chatter: I know the whole list. I'm leaving none of it.",
+	},
+	["cls.hunter.buff.w36.borrow.027"] = {
+		"draws {g:his|her} elbows in and becomes, somehow, harder to describe.",
+		"wears the face of a person one forgets to mention.",
+	},
+	["cls.hunter.buff.w36.borrow.028"] = {
+		"The drawback: should I get lost, I can't even follow my own steps home.",
+		"Lost, I'd be thoroughly lost.",
+		"Hard to find suits me, up to about suppertime.",
+	},
+	["cls.hunter.buff.w36.borrow.029"] = {
+		"Anyone near me: longer strides. It's allowed.",
+		"Keep close, if you're there. It only works close.",
+		"Stay within a shout of me and your feet will thank you.",
+	},
+	["cls.hunter.buff.w36.borrow.030"] = {
+		"A pace fit for a whole pack. If it's only me, I'll be very well organized.",
+		"A pack of one still counts. I counted.",
+		"I'll take the front, the rear, and both flanks. Somebody has to.",
+	},
+	["cls.hunter.buff.w36.borrow.031"] = {
+		"Nobody get hit. That's an order, mostly for me.",
+		"One kick and the whole line trips.",
+	},
+	["cls.hunter.buff.w36.borrow.032"] = {
+		"It's the one way I know of hurrying people without raising my voice.",
+		"Hurry up, said politely, through the feet.",
+	},
+	["cls.hunter.buff.w36.borrow.033"] = {
+		"shortens the stride, then lengthens it, trying for one that would suit anybody.",
+		"listens for other footsteps, and leaves them their place whether they come or not.",
+	},
+	["cls.hunter.buff.w36.borrow.034"] = {
+		"Is anybody there? You're faster now. You're welcome.",
+		"Free legs, for whoever's near!",
+		"You needn't know me. You need only be close by.",
+	},
+	["cls.hunter.buff.w36.borrow.035"] = {
+		"Lightning, be reasonable. Pick someone taller.",
+		"If it must strike, let it strike like it's sorry.",
+	},
+	["cls.hunter.buff.w36.borrow.036"] = {
+		"rubs both forearms slowly, as though working in a salve that isn't there.",
+		"knocks on {g:his|her} own arm, like wood.",
+		"pats {g:his|her} sleeves down against a storm nobody's announced.",
+	},
+	["cls.hunter.buff.w36.borrow.037"] = {
+		"Swamp, keep your vapors to yourself.",
+		"Bad air, stand over there. Further.",
+		"I've nothing against swamps. I'd just like them not to come in.",
+	},
+	["cls.hunter.buff.w36.borrow.038"] = {
+		"It helps with nettles. It's no reason to go and sit in them.",
+		"Helps, mind. Not forbids.",
+		"It turns some of the harm aside. The rest still arrives, so I'll stay polite to wasps.",
+	},
+	["cls.hunter.buff.w36.borrow.039"] = {
+		"My skin's gone to bark. Nobody carve anything.",
+		"If I sprout, water me.",
+	},
+	["cls.hunter.buff.w36.borrow.040"] = {
+		"plants both heels and stands like an oak that has been struck before and kept the acorns coming.",
+		"sinks a little lower on {g:his|her} feet, as if they'd found something to hold.",
+		"stands rooted.",
+	},
+	["cls.hunter.buff.w36.poise.001"] = {
+		"If something copied me this closely, I'd want a word with it.",
+		"How would I like it, a stranger going around doing me?",
+		"Do they know? I'd rather they didn't.",
+	},
+	["cls.hunter.buff.w36.poise.002"] = {
+		"My apologies to the original.",
+		"If the original can see: I mean well.",
+		"It's meant as praise. Clumsy praise.",
+	},
+	["cls.hunter.buff.w36.poise.003"] = {
+		"Some creature does this far better than I do, and no one has ever told it so.",
+		"The real one does it thinking of food.",
+		"The real one has no idea it's good.",
+	},
+	["cls.hunter.buff.w36.poise.004"] = {
+		"dips {g:his|her} head to some creature that isn't there.",
+		"mouths an apology, and not to anything that walks on two legs.",
+		"begs pardon of something absent.",
+	},
+	["cls.hunter.buff.w36.poise.005"] = {
+		"A crow would dine out on this for days.",
+		"Best not to ask a crow about it.",
+		"Do animals find people funny? Some must.",
+	},
+	["cls.hunter.buff.w36.poise.006"] = {
+		"From outside, it must look like a cramp.",
+		"A person stops, twitches and looks pleased. I'd cross the street too.",
+		"Odd to do. Odder to watch, I imagine.",
+	},
+	["cls.hunter.buff.w36.poise.007"] = {
+		"does something with neck and shoulders that would empty a bench at any inn.",
+		"twitches all over, in a way that makes parents call their children in.",
+		"moves in a way that would worry a horse.",
+	},
+	["cls.hunter.buff.w36.poise.008"] = {
+		"Look all you like. Just don't throw me anything to eat.",
+		"Yes, it's supposed to look like this.",
+		"This is how it looks when it goes well.",
+	},
+	["cls.hunter.buff.w36.poise.009"] = {
+		"has changed by very little, and any chicken would know it.",
+		"looks much the same, though a horse would want to think it over.",
+	},
+	["cls.hunter.buff.w36.poise.010"] = {
+		"Let no one be looking. Only for this bit.",
+		"I'd sooner sing in front of a full tavern than do this with people watching.",
+		"Look elsewhere, world. Just a moment.",
+	},
+	["cls.hunter.buff.w36.poise.011"] = {
+		"takes one step, finds it was the wrong sort, and does it over.",
+		"walks as though legs were a recent idea.",
+		"tries one elbow, then the other, with some distrust.",
+	},
+	["cls.hunter.buff.w36.poise.012"] = {
+		"Give me a moment. I'm all corners.",
+		"Nobody talk to me until my knees agree with each other.",
+		"Wait. Almost. One shoulder's late.",
+	},
+	["cls.hunter.buff.w36.poise.013"] = {
+		"For the first few breaths I'm an animal drawn by a child.",
+		"It starts like standing up in a stranger's attic: mind the beams.",
+	},
+	["cls.hunter.buff.w36.poise.014"] = {
+		"No rushing this part. This is when people walk into doors.",
+		"Slowly. Doorposts love a hurry.",
+		"The door first. Dignity after.",
+	},
+	["cls.hunter.buff.w36.poise.015"] = {
+		"puts down one foot, then the other, as if they had just been introduced.",
+		"stands with toes turned in, corrects it, and corrects it too far.",
+	},
+	["cls.hunter.buff.w36.poise.016"] = {
+		"A clerk puts on a hat and turns important. I skip the hat.",
+		"Give a timid fellow a helmet and watch his neck grow. It's the same thing.",
+		"Other people manage it with hats.",
+	},
+	["cls.hunter.buff.w36.poise.017"] = {
+		"Some keep a good coat for occasions. I keep this.",
+		"Dressed. You just can't see the buttons.",
+		"This is me in my good coat.",
+	},
+	["cls.hunter.buff.w36.poise.018"] = {
+		"draws {g:himself|herself} up like a doorman newly buttoned into his coat.",
+		"puts on a whole new bearing, with not a stitch to show for it.",
+	},
+	["cls.hunter.buff.w36.poise.019"] = {
+		"People change shape for their landlords. I only go a bit further.",
+		"Everyone has a face for market day. Some of mine don't have chins.",
+	},
+	["cls.hunter.buff.w36.poise.020"] = {
+		"straightens a collar nobody can see.",
+		"gets into it like an actor behind a curtain, lips moving.",
+		"composes {g:himself|herself} like a crier about to be very loud.",
+	},
+	["cls.hunter.buff.w36.poise.021"] = {
+		"Alone, I do it with all the faces. In company, I blame my stomach.",
+		"Alone, I make the noise as well.",
+	},
+	["cls.hunter.buff.w36.poise.022"] = {
+		"Anyone watching? No? What a waste, that was a fine one.",
+		"With an audience I do it faster, and worse.",
+	},
+	["cls.hunter.buff.w36.poise.023"] = {
+		"looks left, looks right, and only then makes the face that goes with it.",
+		"does it quickly and sideways, like someone scratching during a speech.",
+		"turns half away, as people do to count coins.",
+	},
+	["cls.hunter.buff.w36.poise.024"] = {
+		"hunches around it, as people do around the last of the soup.",
+		"makes a corner out of {g:his|her} own shoulder and changes in there.",
+	},
+	["cls.hunter.buff.w36.poise.025"] = {
+		"sways forward, sways back, and picks a spot somewhere between.",
+		"finds a new middle for {g:his|her} weight, a hand lower than the last.",
+		"leans unwisely far, and stays up.",
+	},
+	["cls.hunter.buff.w36.poise.026"] = {
+		"My middle has moved. It was behind the belt buckle, I'd swear.",
+		"Where's my weight gone? Ah. Down there.",
+	},
+	["cls.hunter.buff.w36.poise.027"] = {
+		"If I tip over, that's part of it.",
+		"Who put the floor at that angle?",
+	},
+	["cls.hunter.buff.w36.poise.028"] = {
+		"Two feet is a daring number, when you think about it.",
+		"To anything on four legs, just standing here must look like a circus trick.",
+		"People keep the heaviest part at the very top. Whose idea was that?",
+	},
+	["cls.hunter.buff.w36.poise.029"] = {
+		"seems to have a longer back than before, and stronger views on chairs.",
+		"straightens from the bottom up, bone by bone, like a chain being lifted.",
+		"lets {g:his|her} neck disappear for a while.",
+	},
+	["cls.hunter.buff.w36.poise.030"] = {
+		"The spine acts as if it still had a bit left over at the end.",
+		"My back likes this. It never cared for chairs.",
+		"Backs came first. Chairs came much later.",
+	},
+	["cls.hunter.buff.w36.poise.031"] = {
+		"Stand up straight, people say. Straight like what?",
+		"Ah. There's a bone I'd forgotten.",
+	},
+	["cls.hunter.buff.w36.poise.032"] = {
+		"carries {g:his|her} head level, as if there were a full bowl on it.",
+		"lets the arms hang heavier, and the hands forget their business.",
+	},
+	["cls.hunter.buff.w36.poise.033"] = {
+		"Nothing slouches like a person. Animals lie down or they don't.",
+		"Slouching came in with benches.",
+	},
+	["cls.hunter.buff.w36.poise.034"] = {
+		"Children do this under the table, and more honestly: they bite.",
+		"Any child can do it with an old sack and a roar.",
+	},
+	["cls.hunter.buff.w36.poise.035"] = {
+		"Yes, children play at this. Then they get called in to wash.",
+		"Too old for this? Show me where it's written.",
+		"Grr. No? Fine, no noises.",
+	},
+	["cls.hunter.buff.w36.poise.036"] = {
+		"crooks {g:his|her} fingers like a child playing at bears, then straightens them.",
+		"looks, for a blink, about six and very fierce.",
+	},
+	["cls.hunter.buff.w36.poise.037"] = {
+		"How do I look? Don't answer that.",
+		"I do this rather well, if I say so myself. And I do.",
+	},
+	["cls.hunter.buff.w36.poise.038"] = {
+		"It suits me. No one's holding up a mirror, so who's to argue?",
+		"Is it vain to hope that it shows?",
+		"I'd pay to see myself from the back just now.",
+	},
+	["cls.hunter.buff.w36.poise.039"] = {
+		"turns a little, offering the better side to whoever may care.",
+		"keeps the pose long after it's needed.",
+		"looks {g:himself|herself} over for improvements.",
+	},
+	["cls.hunter.buff.w36.poise.040"] = {
+		"Some grunt and strain over it. I have style. A little style.",
+		"No one gives prizes for doing this gracefully. Pity. I'd come third.",
+	},
+	["cls.hunter.buff.w36.shift.001"] = {
+		"An aspect comes off like a wet shirt: one arm free, the other arguing.",
+		"They never leave in one piece.",
+		"Sleeves. It's always the sleeves.",
+	},
+	["cls.hunter.buff.w36.shift.002"] = {
+		"gives a small shudder from neck to heels, like someone climbing out of a sack.",
+		"wriggles, as if persuading a pair of sleeves to leave.",
+		"shrugs off something only {g:he|she} can feel.",
+	},
+	["cls.hunter.buff.w36.shift.003"] = {
+		"One goes on, one comes off. Two would fight.",
+		"I only wear the one. I'm not a coat stand.",
+		"No, they don't go on in layers.",
+	},
+	["cls.hunter.buff.w36.shift.004"] = {
+		"Where do they go when I drop them? There must be a heap of them somewhere.",
+		"Once it's off, where does it go?",
+		"I picture a cupboard full of shed shapes. Badly folded.",
+	},
+	["cls.hunter.buff.w36.shift.005"] = {
+		"Was I wearing one already? Never mind. Now I'm wearing this.",
+		"Did I have one on? Too late to ask.",
+		"Did that one go on, or come off?",
+	},
+	["cls.hunter.buff.w36.shift.006"] = {
+		"Let me make sure that the one I took is the one I meant.",
+		"This is the one I wanted. I'm nearly certain.",
+		"Which one is this? Give it a moment, it'll introduce itself.",
+	},
+	["cls.hunter.buff.w36.shift.007"] = {
+		"studies both hands, front and back, like guests whose names have slipped away.",
+		"pats {g:himself|herself} down from shoulders to knees, looking for an answer.",
+	},
+	["cls.hunter.buff.w36.shift.008"] = {
+		"Don't ask me which one. I'm finding out.",
+		"Ask me in a minute which one this is. It'll have told me by then.",
+		"Which one? Good question.",
+	},
+	["cls.hunter.buff.w36.shift.009"] = {
+		"mutters one word twice, the second time with better manners.",
+		"says something short to {g:his|her} own collarbone and waits for it to work.",
+		"has a quiet word with the ribs.",
+	},
+	["cls.hunter.buff.w36.shift.010"] = {
+		"There's no proper word for it, so I say hup. Hup has never failed me.",
+		"Hup does nothing at all. I won't do it without.",
+		"Was that out loud? I fear it was.",
+	},
+	["cls.hunter.buff.w36.shift.011"] = {
+		"In you go. Mind the ribs.",
+		"Settle down. You've room enough.",
+		"Hup. Like that. Now stay.",
+	},
+	["cls.hunter.buff.w36.shift.012"] = {
+		"clicks {g:his|her} tongue, the way one talks a mule through a gate.",
+		"hums low in the chest until something in the stance gives way.",
+		"whispers something with no vowels in it.",
+	},
+	["cls.hunter.buff.w36.shift.013"] = {
+		"Afterwards I catch myself circling a chair before I sit in it.",
+		"It comes off, and I still wake up curled in a ring.",
+	},
+	["cls.hunter.buff.w36.shift.014"] = {
+		"If I stare at your plate later on, say something.",
+		"Stop me if I start burying the bread.",
+		"No, I wasn't going to lick it.",
+	},
+	["cls.hunter.buff.w36.shift.015"] = {
+		"yawns far wider than a person needs to, and shuts it quickly.",
+		"shows {g:his|her} teeth for no reason, notices, and puts them away.",
+	},
+	["cls.hunter.buff.w36.shift.016"] = {
+		"The stance goes at once. The wish to sit under tables takes longer.",
+		"It goes, and I'm still cross with brooms for an hour.",
+		"The useful part never stays behind.",
+	},
+	["cls.hunter.buff.w36.shift.017"] = {
+		"turns all the way round on the spot before coming to rest.",
+		"eyes the floor as if it might do for curling up.",
+	},
+	["cls.hunter.buff.w36.shift.018"] = {
+		"May I? Silence. That usually means yes.",
+		"By leave of whoever's in charge.",
+		"Does anyone mind? No one minds.",
+	},
+	["cls.hunter.buff.w36.shift.019"] = {
+		"I always ask. I've never worked out whom.",
+		"Ask first, even if nobody's at the counter. It's only manners.",
+		"To whom does one apply for this sort of thing?",
+	},
+	["cls.hunter.buff.w36.shift.020"] = {
+		"pauses as if at a stranger's door, then goes in without moving.",
+		"knocks softly on {g:his|her} own breastbone and waits.",
+		"asks leave of nobody, politely.",
+	},
+	["cls.hunter.buff.w36.shift.021"] = {
+		"It goes back as I found it. Perhaps a little creased.",
+		"I'll give it back clean. Cleaner, if anything.",
+	},
+	["cls.hunter.buff.w36.shift.022"] = {
+		"It itches between the shoulder blades, right where I stop.",
+		"It starts where no hand can scratch.",
+	},
+	["cls.hunter.buff.w36.shift.023"] = {
+		"squirms like someone in new wool on a feast day.",
+		"twitches skin that most people can't.",
+		"scratches one arm, then the other, then stops being discreet about it.",
+	},
+	["cls.hunter.buff.w36.shift.024"] = {
+		"It's not fleas. I'd know.",
+		"Don't scratch. Don't scratch. Oh, hang it.",
+		"It only itches until it fits.",
+	},
+	["cls.hunter.buff.w36.shift.025"] = {
+		"stands like washing on a line until the prickling stops.",
+		"holds both arms away from {g:his|her} body while the skin makes up its mind.",
+	},
+	["cls.hunter.buff.w36.shift.026"] = {
+		"Half of me wants to sit quietly. The other half wants to sit quietly and stare.",
+		"Two of me, and only one pair of knees.",
+	},
+	["cls.hunter.buff.w36.shift.027"] = {
+		"A table for one and a half, please.",
+		"There's a bit more of me than you can see. Leave room.",
+	},
+	["cls.hunter.buff.w36.shift.028"] = {
+		"Which of the two is thinking this?",
+		"It gets the body for a while, I keep the worries. A poor bargain, mine.",
+		"Whose idea was that? Mine, I think.",
+	},
+	["cls.hunter.buff.w36.shift.029"] = {
+		"wears two expressions at once, and the older one isn't {g:his|hers}.",
+		"wavers between two ways of standing and keeps some of each.",
+	},
+	["cls.hunter.buff.w36.shift.030"] = {
+		"already pays it no more mind than a pair of old slippers.",
+		"has already stopped noticing it.",
+	},
+	["cls.hunter.buff.w36.shift.031"] = {
+		"If I'm still like this at supper, tell me.",
+		"I'll forget it's on. I always do. Say something if I get strange.",
+	},
+	["cls.hunter.buff.w36.shift.032"] = {
+		"Like spectacles: lost, and on the nose.",
+		"Soon I'll be wondering why I feel odd. It'll be this.",
+	},
+	["cls.hunter.buff.w36.shift.033"] = {
+		"stops, frowning, like someone who went to fetch a thing and is now in the pantry.",
+		"checks {g:his|her} chest for buttons.",
+	},
+	["cls.hunter.buff.w36.shift.034"] = {
+		"It's like knives on a wall: the hand reaches and already knows which.",
+		"The wrong one works too, only badly.",
+	},
+	["cls.hunter.buff.w36.shift.035"] = {
+		"The rest can stay on the hook. This is the one I need.",
+		"This one. It'll do until it doesn't.",
+		"Pick one, put it on, stop dithering.",
+	},
+	["cls.hunter.buff.w36.shift.036"] = {
+		"What if I've picked wrong? Then I change. Try doing that with boots.",
+		"Wrong one? I'm allowed to swap.",
+	},
+	["cls.hunter.buff.w36.shift.037"] = {
+		"closes one hand, the way one picks a key off a ring.",
+		"looks like someone who has found the right key before the neighbors woke.",
+	},
+	["cls.hunter.buff.w36.shift.038"] = {
+		"What would a creature borrow from me? Thumbs, I suppose.",
+		"Thumbs. They'd all come for the thumbs.",
+	},
+	["cls.hunter.buff.w36.shift.039"] = {
+		"Maybe some animal is in a field now, doing me: sighing, patting its pockets.",
+		"I picture a badger wearing my worries. They don't suit him.",
+	},
+	["cls.hunter.buff.w36.shift.040"] = {
+		"It can have my bad knee in exchange. Fair's fair.",
+		"Take what you like. It's mostly buckles.",
+	},
+	["cls.hunter.buff.w36.shift.041"] = {
+		"Fretting about next week: no creature would take that off my hands.",
+		"Who'd want my habit of getting up to check the door?",
+		"Nothing sensible would borrow worrying.",
+	},
+	["cls.hunter.buff.w36.shift.042"] = {
+		"looks {g:himself|herself} over for something worth lending, and stops at the thumbs.",
+		"holds out an empty hand, the way one shows a horse there's no trick.",
+	},
+	["cls.hunter.heal.w36.salve.001"] = {
+		"Easy. Easy now. It's only me.",
+		"No sudden moves. I startle.",
+		"Shh. It's a small thing. Shh.",
+	},
+	["cls.hunter.heal.w36.salve.002"] = {
+		"talks to {g:his|her} own arm in the low voice one keeps for skittish horses.",
+		"murmurs nonsense to the sore place while the first turn goes on.",
+		"starts winding, slowly, hands where the patient can see them.",
+	},
+	["cls.hunter.heal.w36.salve.003"] = {
+		"A hurt fox sleeps, drinks, and sees nobody. Sounds lovely.",
+		"What does a lame fox do all day? Lies up, licks it, and puts off the rest.",
+		"No fox limps to work to make a point.",
+	},
+	["cls.hunter.heal.w36.salve.004"] = {
+		"pins the loose end under {g:his|her} chin and glares at it down {g:his|her} nose.",
+		"winds one-handed, steering by chin.",
+	},
+	["cls.hunter.heal.w36.salve.005"] = {
+		"I'm pressing. I'm not looking.",
+		"Looks fine from over here.",
+		"Think of ducks. Ducks, ducks, ducks.",
+	},
+	["cls.hunter.heal.w36.salve.006"] = {
+		"I can mend a harness in the dark. Skin has no buckle holes.",
+		"Leather is simpler. Leather doesn't flinch.",
+	},
+	["cls.hunter.heal.w36.salve.007"] = {
+		"Stop wriggling. Who's wriggling? I am.",
+		"What a dreadful patient. Bites, too.",
+		"If I were a ram, I'd have kicked me by now.",
+	},
+	["cls.hunter.heal.w36.salve.008"] = {
+		"Cobwebs and spit, the woodcutters say. I have a bandage and no regrets.",
+		"Some trappers trust birch bark and a stern look. I'm starting with the bandage.",
+	},
+	["cls.hunter.heal.w36.salve.009"] = {
+		"winds slowly, pausing whenever the rustle of the cloth covers some other sound.",
+		"trusts the hands with the bandage and sends the ears out for a stroll.",
+		"wraps by feel, listening elsewhere.",
+	},
+	["cls.hunter.heal.w36.salve.010"] = {
+		"Each turn covers half the last one, the way thatch is laid.",
+		"Half over half, like roof shingles.",
+		"Feathers do it best: every one hides the root of its neighbor.",
+	},
+	["cls.hunter.heal.w36.salve.011"] = {
+		"Who packed this next to the dried fish?",
+		"This has been living with the jerky.",
+	},
+	["cls.hunter.heal.w36.salve.012"] = {
+		"First thing any dog does is chew it off. I understand the dog.",
+		"One turn on, and I want it gone. Dogs are right about bandages.",
+		"Do not chew the bandage. That means me.",
+	},
+	["cls.hunter.heal.w36.salve.013"] = {
+		"I'm winding an arm, not building a nest.",
+		"Neater. A wren would be ashamed.",
+	},
+	["cls.hunter.heal.w36.salve.014"] = {
+		"winces, and doesn't bother hiding it.",
+		"pulls a face at the first turn that would curdle milk.",
+		"hisses like a goose, and goes on winding.",
+	},
+	["cls.hunter.heal.w36.salve.015"] = {
+		"Two turns in, and my head's already left without me. Come back, head.",
+		"Skin keeps its own time. So do oaks, and nobody scolds an oak.",
+	},
+	["cls.hunter.heal.w36.salve.016"] = {
+		"I could ask for help. I could also take up the harp.",
+		"I can manage. I can. Nearly.",
+	},
+	["cls.hunter.heal.w36.salve.017"] = {
+		"Which knot, when I get there? One that cold fingers can undo.",
+		"Snug, I said. It's a bandage, not a snare.",
+		"A finger should fit under it, as with a saddle girth.",
+	},
+	["cls.hunter.heal.w36.salve.018"] = {
+		"This will leave a note in the margin. Probably: duck.",
+		"If it scars, I know what it says: stand farther back.",
+		"My skin takes notes. I never reread them.",
+	},
+	["cls.hunter.heal.w36.salve.019"] = {
+		"I told you to keep your distance. And you said yes, yes.",
+		"I've had words with myself. Short ones.",
+		"What was the plan? And what did I do instead?",
+	},
+	["cls.hunter.heal.w36.salve.020"] = {
+		"tries one deep breath and listens to it for rattles.",
+		"keeps very still, so as not to frighten the relief away.",
+	},
+	["cls.hunter.heal.w36.salve.021"] = {
+		"A lame horse gets a blanket and a week off. I get a scolding.",
+		"I'd never drive an animal this hard. Only me.",
+	},
+	["cls.hunter.heal.w36.salve.022"] = {
+		"I didn't yelp. That was a bird call.",
+		"You heard a heron. They sound like that.",
+		"Ow: the common call of my species.",
+	},
+	["cls.hunter.heal.w36.salve.023"] = {
+		"The hurt is leaving by inches, like a cat that hasn't decided anything.",
+		"It's backing off. Don't follow it.",
+		"The ache has found the way out. Hush. Let it go.",
+	},
+	["cls.hunter.heal.w36.salve.024"] = {
+		"scratches {g:his|her} back on the nearest solid thing, the way bears do.",
+		"stretches like a cat, gets halfway, and settles for half.",
+	},
+	["cls.hunter.heal.w36.salve.025"] = {
+		"Animals mend without making plans. I'd like to learn that.",
+		"Hurt creatures don't ask why. They lie down and wait to find out.",
+	},
+	["cls.hunter.heal.w36.salve.026"] = {
+		"It's slow. So is a tortoise, and look, it owns a house.",
+		"Slow. But snails do arrive.",
+		"Working. At a pace I'd call mossy.",
+	},
+	["cls.hunter.heal.w36.salve.027"] = {
+		"looks the sore place over like a farrier with a doubtful hoof.",
+		"inspects the damage with a farrier's sigh.",
+		"squints at the sore place and haggles with it in a mutter.",
+	},
+	["cls.hunter.heal.w36.salve.028"] = {
+		"I need nothing. A kind word, maybe. Not too loud.",
+		"No fuss. A small one, if it's quick.",
+	},
+	["cls.hunter.heal.w36.salve.029"] = {
+		"Smells are coming back. I'd have liked the knees first.",
+		"I can smell again. Mostly me.",
+		"My nose is working. It says: bath.",
+	},
+	["cls.hunter.heal.w36.salve.030"] = {
+		"holds one hand out flat and waits for it to stop being interesting.",
+		"holds out a hand and watches the tremble thin.",
+	},
+	["cls.hunter.heal.w36.swig.001"] = {
+		"So much for moving quietly.",
+		"That burp could be heard in the next valley.",
+		"Pardon me. A bullfrog got in.",
+	},
+	["cls.hunter.heal.w36.swig.002"] = {
+		"corks the empty bottle with great care, so that nothing can spill.",
+		"pushes the stopper home in an empty bottle, firmly, out of habit.",
+	},
+	["cls.hunter.heal.w36.swig.003"] = {
+		"Empties are useful. This one will hold lamp oil, or beetles.",
+		"Rinse it well and it'll do for pine tar.",
+		"Keep the glass. Glass is hard to whittle.",
+	},
+	["cls.hunter.heal.w36.swig.004"] = {
+		"Put that in a dish and the rats would move out.",
+		"A boar would leave that in the trough.",
+	},
+	["cls.hunter.heal.w36.swig.005"] = {
+		"Nothing. Nothing. Is it asleep in there?",
+		"Down, and nothing. Like knocking at a den and waiting to see who's in.",
+		"Give it a moment. It's never been in there before.",
+	},
+	["cls.hunter.heal.w36.swig.006"] = {
+		"drinks the way deer do: a swallow, a look around, a swallow.",
+		"stops halfway down the bottle to listen, cheeks full.",
+		"drinks, and listens between swallows.",
+	},
+	["cls.hunter.heal.w36.swig.007"] = {
+		"Trappers swear by badger fat and raw onion. I went with the bottle.",
+		"There are trappers who'd have handed me a toad to hold. I prefer this, narrowly.",
+	},
+	["cls.hunter.heal.w36.swig.008"] = {
+		"Open wide. Good. Nobody bit anybody.",
+		"Head up, swallow, no spitting. Same as dosing a horse.",
+		"All of it. No hiding it in your cheek.",
+	},
+	["cls.hunter.heal.w36.swig.009"] = {
+		"It's reached the left hand. The right is still waiting for news.",
+		"Warm knees, cold elbows. It isn't going in order.",
+		"Warmth, but down one side only, like sitting crooked by a campfire.",
+	},
+	["cls.hunter.heal.w36.swig.010"] = {
+		"That cork squeaks like a stepped-on mouse.",
+		"Whoever corked this never had to open one quietly.",
+	},
+	["cls.hunter.heal.w36.swig.011"] = {
+		"Now my breath will arrive an hour before I do.",
+		"Sage. I now smell like a feast-day roast.",
+		"Herbs on my breath. I could be found from a mile off.",
+	},
+	["cls.hunter.heal.w36.swig.012"] = {
+		"I barely needed that. I drank it so it wouldn't spoil.",
+		"It was drink it or carry it.",
+		"Just making the pack lighter.",
+	},
+	["cls.hunter.heal.w36.swig.013"] = {
+		"shudders so hard that every buckle has something to say.",
+		"takes the last swallow and gives one enormous shudder.",
+	},
+	["cls.hunter.heal.w36.swig.014"] = {
+		"Sorrel? No. Something that grows on the wrong side of a log.",
+		"I know half the plants in this. The other half I'd have walked around.",
+		"Roots, mostly. Unwashed.",
+	},
+	["cls.hunter.heal.w36.swig.015"] = {
+		"To whoever drank the very first one, not knowing.",
+		"Some brave fool had to taste these before me. My respects.",
+	},
+	["cls.hunter.heal.w36.swig.016"] = {
+		"I always pack it at the bottom. Under the rope, the socks, and the other socks.",
+		"From now on it rides on top of the pack.",
+		"It had crawled into a spare sock. Naturally.",
+	},
+	["cls.hunter.heal.w36.swig.017"] = {
+		"I know how that sounded. I gulp.",
+		"Forgive the noise. I drink like a bear at a bucket.",
+	},
+	["cls.hunter.heal.w36.swig.018"] = {
+		"All the stones I've ever sat on, and not one did this.",
+		"Stones usually end up under my back, not on my side.",
+	},
+	["cls.hunter.heal.w36.swig.019"] = {
+		"I don't like it. I like it working.",
+		"The hair on my arms is standing up. So am I.",
+		"Warlock work. My skin's crawling, but in the right direction.",
+	},
+	["cls.hunter.heal.w36.swig.020"] = {
+		"keeps the hand that held the stone well away from the rest of {g:him|her}.",
+		"uses the stone, then wipes {g:his|her} palm clean. Then wipes it once more.",
+	},
+	["cls.hunter.lowhp.w36.brink.001"] = {
+		"takes aim, and the aim goes for a little walk.",
+		"aims at one thing and visits three others on the way.",
+		"lets the aim swing past once, twice, and catches it on the way back.",
+	},
+	["cls.hunter.lowhp.w36.brink.002"] = {
+		"My aim is drawing circles. Smaller ones, please.",
+		"Circles. All right: put the foe in the middle and stop complaining.",
+		"Round and round. Pick a moment.",
+	},
+	["cls.hunter.lowhp.w36.brink.003"] = {
+		"A kestrel hangs in the air and its head never stirs. Do the kestrel.",
+		"Head still. Let the rest flap, kestrel style.",
+		"Only the head has to be steady. Any kestrel knows that.",
+	},
+	["cls.hunter.lowhp.w36.brink.004"] = {
+		"picks the gap between two tremors and uses it.",
+		"waits for the still spot in the middle of the shaking. There is one. It is small.",
+		"shakes, stops, acts, shakes.",
+	},
+	["cls.hunter.lowhp.w36.brink.005"] = {
+		"The good eye's tired. Wake the lazy one.",
+		"So far the right eye has done all the work. Up you get, left.",
+		"Lazy eye, your turn.",
+	},
+	["cls.hunter.lowhp.w36.brink.006"] = {
+		"ignores everything that stays put and follows only what moves.",
+		"lets {g:his|her} gaze jump from movement to movement, the way hares do.",
+		"looks for the moving thing.",
+	},
+	["cls.hunter.lowhp.w36.brink.007"] = {
+		"opens {g:his|her} eyes very wide, owl fashion, and lets in whatever light there is.",
+		"stares, round-eyed as an owl on a beam.",
+	},
+	["cls.hunter.lowhp.w36.brink.008"] = {
+		"Eyelids like barn doors, and the hinges want oiling.",
+		"Blink later. Things always happen during a blink.",
+		"Don't blink. Don't. Blinked.",
+	},
+	["cls.hunter.lowhp.w36.brink.009"] = {
+		"Count breaths and leave the clock to others. In, one. Out, still one.",
+		"How many breaths does this take? Say four. Find four.",
+		"That was one. Where's two?",
+	},
+	["cls.hunter.lowhp.w36.brink.010"] = {
+		"Breath going like a bellows with a hole in it. Pinch the hole.",
+		"Short breaths, all high up. Send them lower.",
+		"In by the nose. Down to the belt. Out.",
+	},
+	["cls.hunter.lowhp.w36.brink.011"] = {
+		"This hand's gone cold as a trout.",
+		"My left hand! It's like carrying a fish about!",
+		"Cold fingers. They'll have to work cold.",
+	},
+	["cls.hunter.lowhp.w36.brink.012"] = {
+		"shivers all over, just once, like a horse ridding itself of a fly.",
+		"shivers from the scalp down.",
+		"has a shiver that starts at the neck and takes its time.",
+	},
+	["cls.hunter.lowhp.w36.brink.013"] = {
+		"The sweat's gone cold. So that's how far along this is.",
+		"Cold sweat. It doesn't even smell like the honest kind.",
+		"Cold, down the back. One drop.",
+	},
+	["cls.hunter.lowhp.w36.brink.014"] = {
+		"lifts the weapon as far as the shoulder allows, which is not far.",
+		"brings an arm up by stages, with a rest at every landing.",
+		"raises an elbow and lets the arm follow when it can.",
+	},
+	["cls.hunter.lowhp.w36.brink.015"] = {
+		"The shoulder stops about here. Very well, the aim has moved house.",
+		"If the arm won't come up, go down to it. Bend until they meet.",
+		"Low, then. Everything low.",
+	},
+	["cls.hunter.lowhp.w36.brink.016"] = {
+		"My mouth tastes as if I'd been keeping nails in it.",
+		"Nails. I'm tasting nails.",
+	},
+	["cls.hunter.lowhp.w36.brink.017"] = {
+		"Every noise reaches me from across a lake.",
+		"I can hear it all, only from the wrong bank.",
+		"Such a din, over there beyond the water. Row back.",
+	},
+	["cls.hunter.lowhp.w36.brink.018"] = {
+		"cups a hand behind one ear, in the very thick of it.",
+		"turns {g:his|her} whole face toward a sound, the way deer do.",
+		"listens. Frowns. Listens harder.",
+	},
+	["cls.hunter.lowhp.w36.brink.019"] = {
+		"I can hear my own buckles and nothing else.",
+		"Only the small sounds are left: leather, a buckle, me.",
+	},
+	["cls.hunter.lowhp.w36.brink.020"] = {
+		"One rib objects. On every breath, too. You can't say it lacks character.",
+		"The third rib down has complaints. The rest only murmur.",
+		"Objection noted, rib.",
+	},
+	["cls.hunter.lowhp.w36.brink.021"] = {
+		"hauls {g:his|her} belt one hole tighter, to keep the ribs in agreement.",
+		"pulls in the belt the way a cooper pulls in a hoop.",
+		"tightens the belt. It helps a little.",
+	},
+	["cls.hunter.lowhp.w36.brink.022"] = {
+		"puts a heel down, and the heel has other plans.",
+		"slides, windmills, recovers, and is very dignified about it.",
+		"skids half a pace and keeps the weapon level throughout.",
+	},
+	["cls.hunter.lowhp.w36.brink.023"] = {
+		"Heels slide, toes grip. Ask any cat.",
+		"Weight on the toes. The heels can't be trusted just now.",
+		"Toes. Toes!",
+	},
+	["cls.hunter.lowhp.w36.brink.024"] = {
+		"Who's been feeding this weapon? It weighed half as much before!",
+		"The weapon has put on weight. Or I've lost some.",
+		"Heavy. When did you get heavy?",
+	},
+	["cls.hunter.lowhp.w36.brink.025"] = {
+		"holds the weapon up as one holds up a gate that has lost a hinge.",
+		"lets the weapon dip, and goes down to fetch it back.",
+		"props an elbow on a hip, and the weapon on the elbow.",
+	},
+	["cls.hunter.lowhp.w36.brink.026"] = {
+		"Salt in the good eye. Naturally, the good one.",
+		"Sweat has a whole face to run down, and it chooses the eye.",
+	},
+	["cls.hunter.lowhp.w36.brink.027"] = {
+		"I'm holding on so tight that I can feel the stitching.",
+		"Loosen the grip a little. Nothing works well half strangled.",
+		"Grip: too tight. Good. Too tight still counts.",
+	},
+	["cls.hunter.lowhp.w36.brink.028"] = {
+		"Move along, mule. I know. You've said.",
+		"This body's a mule, and shouting never moved a mule. Push.",
+		"Hup, mule.",
+	},
+	["cls.hunter.lowhp.w36.brink.029"] = {
+		"An old dog gets up in three parts: front, back, sigh.",
+		"Front end first, then the back. Dogs have it worked out.",
+		"Front. Back. Sigh.",
+	},
+	["cls.hunter.lowhp.w36.brink.030"] = {
+		"The spine's a tent pole. Everything else may flap.",
+		"Keep the pole up. Without it a tent is a blanket.",
+		"Pole up. Flap away, the rest of you.",
+	},
+	["cls.hunter.lowhp.w36.brink.031"] = {
+		"leans into it, as one leans on a door that somebody is pushing from the far side.",
+		"leans forward until falling and advancing are much the same thing.",
+		"leans in.",
+	},
+	["cls.hunter.lowhp.w36.brink.032"] = {
+		"My stomach wants to leave. It may. I need the rest.",
+		"Bad moment to recall the last meal!",
+	},
+	["cls.hunter.lowhp.w36.brink.033"] = {
+		"Sideways. There's half as much of me from the side.",
+		"Edge on, like a plank. Flat on, you catch everything.",
+		"Be a plank.",
+	},
+	["cls.hunter.lowhp.w36.brink.034"] = {
+		"Feet, breath, eye, hand. In line, please. No pushing.",
+		"Feet to begin. Then breath. The eye is third, and the hand comes when it's called.",
+		"Feet. Breath. Eye. Hand.",
+	},
+	["cls.hunter.lowhp.w36.brink.035"] = {
+		"finds that a strap has slipped, and shrugs it back with the wrong shoulder.",
+		"pins a loose strap down with {g:his|her} chin.",
+	},
+	["cls.hunter.lowhp.w36.brink.036"] = {
+		"Heart like hooves on a wooden bridge. Let them cross.",
+		"That drumming? Only the heart, running for the rest of me.",
+		"Fewer hooves, heart.",
+	},
+	["cls.hunter.lowhp.w36.brink.037"] = {
+		"has gooseflesh to the elbows, every hair up to see what is going on.",
+		"stands like a cat on a wet roof.",
+	},
+	["cls.hunter.lowhp.w36.brink.038"] = {
+		"If I found an animal in this state, I'd speak softly to it. Softly, then.",
+		"This body is a frightened animal, and it's listening. Mind the tone.",
+		"Easy, body. I'm not the one hurting you.",
+	},
+	["cls.hunter.lowhp.w36.corner.001"] = {
+		"Ever tried to pull a badger out of its hole? It's like that, only I also swear.",
+		"Think of me as a badger woken up early.",
+		"Go on, reach in. Meet the badger.",
+	},
+	["cls.hunter.lowhp.w36.corner.002"] = {
+		"A lizard would leave you its tail and be gone. The best I can do is a sleeve.",
+		"Here, have a sleeve! It works for lizards.",
+		"Would you settle for a sleeve?",
+	},
+	["cls.hunter.lowhp.w36.corner.003"] = {
+		"A wren weighs less than a coin and shouts down a whole wood. I'm taking lessons.",
+		"Wrens see off cats with nothing but language. My turn.",
+		"Small, loud, staying.",
+	},
+	["cls.hunter.lowhp.w36.corner.004"] = {
+		"I've something terrible ready. It's behind my back. Don't look.",
+		"Wait until you see what I do next. I can't wait either.",
+		"Fear my left hand.",
+	},
+	["cls.hunter.lowhp.w36.corner.005"] = {
+		"looks past the foe and smiles, as though help had just walked up.",
+		"smiles at something behind the foe. There may be nothing behind the foe.",
+		"waves to someone back there. Possibly.",
+	},
+	["cls.hunter.lowhp.w36.corner.006"] = {
+		"There's a trap right there. Or one pace over. I forget.",
+		"Mind the trap! Which trap? Exactly.",
+		"Trap! Somewhere!",
+	},
+	["cls.hunter.lowhp.w36.corner.007"] = {
+		"Here's a trade: you go away, and I tell you where the fish are biting.",
+		"Leave, and my best fishing spot is yours. That isn't nothing!",
+		"Do you like fish?",
+	},
+	["cls.hunter.lowhp.w36.corner.008"] = {
+		"Has no foe ever taken a biscuit and gone home? It'd be the cheapest peace going.",
+		"Biscuit? No? They're only a bit hard.",
+	},
+	["cls.hunter.lowhp.w36.corner.009"] = {
+		"holds out an open hand, as one offers crumbs to a crow, and takes it back unpecked.",
+		"offers a truce with one raised palm. It lasts as long as the palm does.",
+	},
+	["cls.hunter.lowhp.w36.corner.010"] = {
+		"Half my supper! All right, all of it! Don't you even want to know what it is?",
+		"My supper for your absence. Final price. Nearly final.",
+		"Go, and supper's yours.",
+	},
+	["cls.hunter.lowhp.w36.corner.011"] = {
+		"mutters a list of what is left. It fits between two blows.",
+		"takes stock: one item, a swear word.",
+	},
+	["cls.hunter.lowhp.w36.corner.012"] = {
+		"Things I can't stand: damp socks, town bells, and now you.",
+		"You've just moved ahead of wet socks. Nobody ever has.",
+		"You rank below mildew.",
+	},
+	["cls.hunter.lowhp.w36.corner.013"] = {
+		"That was a mule driver's word. Ask one what it means, and stand well back.",
+		"You don't know that word? Mules do.",
+		"And that goes for your mule!",
+	},
+	["cls.hunter.lowhp.w36.corner.014"] = {
+		"says a word that would curdle milk at forty paces.",
+		"uses language fit only for mules and wet knots.",
+		"swears, briefly and from the heart.",
+	},
+	["cls.hunter.lowhp.w36.corner.015"] = {
+		"Egg thief! Puddle drinker! And I'm only warming up!",
+		"You... you turnip rooter! No, that was weak.",
+		"Crow's leftovers! Better.",
+	},
+	["cls.hunter.lowhp.w36.corner.016"] = {
+		"How far off would I like you? Twice that. And then a river.",
+		"Farther! How much? Just keep going!",
+	},
+	["cls.hunter.lowhp.w36.corner.017"] = {
+		"I make it six to two for you. Care to stop there?",
+		"By my count you're winning. I count badly, so make the most of it and leave.",
+		"You're ahead. Go and celebrate.",
+	},
+	["cls.hunter.lowhp.w36.corner.018"] = {
+		"Nobody falls before supper. It's a rule. I made it just now.",
+		"Lie down? For someone who never even introduced themselves?",
+		"No. Matter of principle.",
+	},
+	["cls.hunter.lowhp.w36.corner.019"] = {
+		"I walk softly, I bury my ashes, I shut gates. And this is what I get!",
+		"Me, who shuts every gate! Treated like this!",
+		"I call that an insult.",
+	},
+	["cls.hunter.lowhp.w36.corner.020"] = {
+		"looks as insulted as a heron that has slipped.",
+		"takes it personally, and visibly so.",
+	},
+	["cls.hunter.lowhp.w36.corner.021"] = {
+		"Bees hum before they sting. They were properly brought up.",
+		"A viper would at least have hissed first.",
+		"Manners! Heard of them?",
+	},
+	["cls.hunter.lowhp.w36.corner.022"] = {
+		"frowns at something that has nothing to do with the fight, and hurries back to it.",
+		"recalls an errand, of all things.",
+	},
+	["cls.hunter.lowhp.w36.corner.023"] = {
+		"Funny, I've stopped being in a rush. You carry on.",
+		"I've gone calm. Any old forester would tell you that's the time to leave.",
+		"Shh. The fright's worn off.",
+	},
+	["cls.hunter.lowhp.w36.corner.024"] = {
+		"I could dry two pairs of socks on this temper. Come and feel!",
+		"You could fry an egg on my temper. Bring an egg.",
+		"Feel that heat? I'm cross.",
+	},
+	["cls.hunter.lowhp.w36.corner.025"] = {
+		"Steady, steady... not you. I'm talking to the part of me that's bolting.",
+		"Whoa! No, you carry on. That was for my nerves.",
+	},
+	["cls.hunter.lowhp.w36.corner.026"] = {
+		"Here's the plan! It's short and you won't like it. I don't either.",
+		"I do have a plan. It starts with you looking over there.",
+		"The plan! Where did I put the plan?",
+	},
+	["cls.hunter.lowhp.w36.corner.027"] = {
+		"I'm luring you somewhere. I'll tell you where as soon as I know.",
+		"That's bait you're hitting. Yes, the bait is me. Yes, on purpose.",
+		"It's called luring!",
+	},
+	["cls.hunter.lowhp.w36.corner.028"] = {
+		"reels, then strolls the last half step to make it look chosen.",
+		"tidies the stagger into something like a decision.",
+		"limps on purpose, or wants it thought.",
+	},
+	["cls.hunter.lowhp.w36.corner.029"] = {
+		"If you're doing this for the boots, they leak!",
+		"These boots? They pinch. You'd hate them. Stop it.",
+		"Not the boots!",
+	},
+	["cls.hunter.lowhp.w36.corner.030"] = {
+		"My knife to whoever's hungry, my blanket to whoever's cold, my debts to whoever's slow!",
+		"I've promised my whetstone to nobody. So I can't go.",
+	},
+	["cls.hunter.lowhp.w36.corner.031"] = {
+		"Bury me with my spoon! No, wait. I need the spoon.",
+		"I haven't settled who gets the tent. You'll have to wait.",
+	},
+	["cls.hunter.lowhp.w36.corner.032"] = {
+		"Ever seen anybody beat a tortoise by knocking on it?",
+		"Slow, ugly, hard to open. I'd bet on the tortoise.",
+		"All my money on the tortoise!",
+	},
+	["cls.hunter.lowhp.w36.corner.033"] = {
+		"Luck! You're late! I've been holding your place, and they hit people in this line!",
+		"Luck, if you're coming, come at a run!",
+		"Luck! This way! No, THIS way!",
+	},
+	["cls.hunter.lowhp.w36.corner.034"] = {
+		"gives the empty air a sour look, as if luck were standing there with folded arms.",
+		"touches a pocket for luck, unconvinced.",
+	},
+	["cls.hunter.lowhp.w36.corner.035"] = {
+		"I AM VERY DANGEROUS! There. How did that sound?",
+		"I can get louder than this! It's most of what I've got!",
+		"RAAH! Anything? No?",
+	},
+	["cls.hunter.lowhp.w36.corner.036"] = {
+		"shouts as one shouts at a bear in the larder: arms wide, no facts.",
+		"makes plenty of noise for one person.",
+	},
+	["cls.hunter.lowhp.w36.corner.037"] = {
+		"I'll... I'll do something! Something awful! With consequences!",
+		"You'll be sorry! I can't say when!",
+	},
+	["cls.hunter.lowhp.w36.corner.038"] = {
+		"If you've got an idea, beast, this time I'll listen!",
+		"You think of something, beast! I did the last one!",
+		"Any ideas, beast? I'm out!",
+	},
+	["cls.hunter.lowhp.w36.corner.039"] = {
+		"says two rough words to the beast: an order, perhaps, or an apology.",
+		"speaks to the beast, and the voice is steadier than the hands.",
+	},
+	["cls.hunter.lowhp.w36.corner.040"] = {
+		"I'm half of a pair, and I got all the manners!",
+		"If I were you, I'd think less about me and more about my beast.",
+		"I'm the gentle one of the two!",
+	},
+	["cls.hunter.lowhp.w36.corner.041"] = {
+		"If this goes badly, beast, you never met me!",
+		"When I say go, beast, you go! I haven't said it!",
+		"If I drop, beast, you go!",
+	},
+	["cls.hunter.lowhp.w36.corner.042"] = {
+		"grins like a fox with a hen and no idea where the door went.",
+		"grins, and it isn't clear at what.",
+	},
+	["cls.hunter.lowhp.w36.corner.043"] = {
+		"scolds the foe as one scolds crows in the barley, and about as usefully.",
+		"shakes a fist, like a farmer at crows.",
+	},
+	["cls.hunter.lowhp.w36.stagger.001"] = {
+		"Hold still, will you? I clearly can't.",
+		"I'm not missing. I'm going around.",
+	},
+	["cls.hunter.lowhp.w36.stagger.002"] = {
+		"If it sways left every time, call it a habit. A habit can be allowed for.",
+		"Always to the left. Then aim right.",
+		"It drifts the same way each time. How thoughtful of it.",
+	},
+	["cls.hunter.lowhp.w36.stagger.003"] = {
+		"shuts one eye, then the other, and keeps the one that argues less.",
+		"closes the wrong eye first.",
+	},
+	["cls.hunter.lowhp.w36.stagger.004"] = {
+		"My left eye's the lazy one, and even that one has had enough of you.",
+		"Don't flatter yourself. I squint at everybody.",
+		"Yes, I'm squinting. At you.",
+	},
+	["cls.hunter.lowhp.w36.stagger.005"] = {
+		"breathes out, finds the little pause at the bottom, and works inside it.",
+		"works on the out-breath only.",
+	},
+	["cls.hunter.lowhp.w36.stagger.006"] = {
+		"A breath! A whole one, with both ends!",
+		"Who's been using my breath? There was plenty.",
+		"Wait. Breathing.",
+	},
+	["cls.hunter.lowhp.w36.stagger.007"] = {
+		"pants like a dog at haymaking, and aims between pants.",
+		"breathes through an open mouth, quick and shallow, like a small bird held in the hand.",
+		"gulps, holds it, gulps.",
+	},
+	["cls.hunter.lowhp.w36.stagger.008"] = {
+		"breathes on {g:his|her} fingers between one move and the next.",
+		"tucks two cold fingers into a cuff and hauls them out at once.",
+	},
+	["cls.hunter.lowhp.w36.stagger.009"] = {
+		"It's only a shiver. Dogs get them by a warm fire.",
+		"Shivering? I'm shaking you off.",
+		"Brr. Don't read anything into it.",
+	},
+	["cls.hunter.lowhp.w36.stagger.010"] = {
+		"Fingers, you can tie knots in the dark. This is only closing.",
+		"Just close, fingers. It's the easy half of the trade.",
+	},
+	["cls.hunter.lowhp.w36.stagger.011"] = {
+		"Shoulder, you've had your say. Up!",
+		"Up, arm! A pigeon could lift this!",
+	},
+	["cls.hunter.lowhp.w36.stagger.012"] = {
+		"moves the weight to the other shoulder, as porters do with a trunk.",
+		"changes sides, and finds the second shoulder no keener than the first.",
+		"shrugs. Regrets it.",
+	},
+	["cls.hunter.lowhp.w36.stagger.013"] = {
+		"moves a shoulder that grinds like a millstone with a nail in it.",
+		"lowers one arm slowly, so that the shoulder makes no fuss about it.",
+	},
+	["cls.hunter.lowhp.w36.stagger.014"] = {
+		"spits to be rid of a taste of horseshoe. It stays.",
+		"swallows, and pulls the face of a child given medicine.",
+		"spits. Horseshoe.",
+	},
+	["cls.hunter.lowhp.w36.stagger.015"] = {
+		"Who put a spoon in my mouth? No? Then that's me I'm tasting.",
+		"Ugh. Pewter.",
+		"Dry mouth. My spit has changed sides.",
+	},
+	["cls.hunter.lowhp.w36.stagger.016"] = {
+		"Louder! I stopped hearing you around the second thump.",
+		"If you said something, I was listening to my heart.",
+		"What? No, the other ear.",
+	},
+	["cls.hunter.lowhp.w36.stagger.017"] = {
+		"The ears are gone. Listen with the soles, then. Moles do all right.",
+		"Soles down. Listen the way moles do.",
+	},
+	["cls.hunter.lowhp.w36.stagger.018"] = {
+		"moves around one rib as one moves around a sleeping cat.",
+		"breathes on one side only.",
+	},
+	["cls.hunter.lowhp.w36.stagger.019"] = {
+		"Mind the rib! It's one of my favorites!",
+		"All those ribs to choose from, and you pick that one.",
+		"Ow! Rib!",
+	},
+	["cls.hunter.lowhp.w36.stagger.020"] = {
+		"Small steps. A heron never rushes its feet, and it eats well.",
+		"Smaller steps. Beetle steps.",
+		"Walk like a heron: lift, think, put down.",
+	},
+	["cls.hunter.lowhp.w36.stagger.021"] = {
+		"shuffles, the soles barely lifting, as people cross a frozen pond.",
+		"tests every step before trusting it.",
+	},
+	["cls.hunter.lowhp.w36.stagger.022"] = {
+		"Don't mind my feet. They're having a separate fight.",
+		"Feet! One of you left, one right. It was simple!",
+		"Whose foot was that? Mine? Sorry, foot.",
+	},
+	["cls.hunter.lowhp.w36.stagger.023"] = {
+		"drifts off {g:his|her} own line and corrects it, like a ferryman in a current.",
+		"crosses {g:his|her} feet, uncrosses them, and scowls at the pair.",
+	},
+	["cls.hunter.lowhp.w36.stagger.024"] = {
+		"Let the bones hold it. Muscle tires, bone only waits.",
+		"Stop carrying the weapon. Balance it, like a pail on a yoke.",
+		"Balance. Don't clutch.",
+	},
+	["cls.hunter.lowhp.w36.stagger.025"] = {
+		"Nobody told me this thing would get heavier!",
+		"It's heavy. Come and find out how heavy.",
+	},
+	["cls.hunter.lowhp.w36.stagger.026"] = {
+		"blows upward at a drop hanging from {g:his|her} brow.",
+		"wipes {g:his|her} forehead on a shoulder without lowering the weapon.",
+		"blinks out the salt and goes on looking.",
+	},
+	["cls.hunter.lowhp.w36.stagger.027"] = {
+		"That's sweat! I never cry until later.",
+		"It's only salt water. I'm full of it.",
+	},
+	["cls.hunter.lowhp.w36.stagger.028"] = {
+		"Roll on, you rickety cart! Both wheels!",
+		"The axle's cracked and the wheels turn. Good enough for a cart!",
+	},
+	["cls.hunter.lowhp.w36.stagger.029"] = {
+		"clicks {g:his|her} tongue at {g:his|her} own legs, as one does with a mule.",
+		"mutters a quiet hup, and the legs obey.",
+	},
+	["cls.hunter.lowhp.w36.stagger.030"] = {
+		"Lame horses still find the stable. Something in the bones knows the way.",
+		"Stop steering. The legs know more than I do.",
+		"Loose reins. Let the legs pick.",
+	},
+	["cls.hunter.lowhp.w36.stagger.031"] = {
+		"goes on like a moth with a torn wing: crookedly, and with great conviction.",
+		"moves like a beetle that has just missed being stepped on.",
+	},
+	["cls.hunter.lowhp.w36.stagger.032"] = {
+		"Lean into it. Fence posts last longer when they lean a little.",
+		"Straight things snap. Bent ones, less.",
+	},
+	["cls.hunter.lowhp.w36.stagger.033"] = {
+		"straightens {g:his|her} back bone after bone, and mislays two on the way.",
+		"sags like a tent with a peg gone.",
+	},
+	["cls.hunter.lowhp.w36.stagger.034"] = {
+		"Falling? I'm leaning at you.",
+		"It's called leaning. Looks like falling, hurts less.",
+		"I meant to tilt.",
+	},
+	["cls.hunter.lowhp.w36.stagger.035"] = {
+		"presses a fist under {g:his|her} ribs and tells the stomach to wait.",
+		"hiccups. The aim hiccups too.",
+	},
+	["cls.hunter.lowhp.w36.stagger.036"] = {
+		"That noise was my stomach. It doesn't like you either.",
+		"Down, stew! Stay down!",
+	},
+	["cls.hunter.lowhp.w36.stagger.037"] = {
+		"holds {g:his|her} breath until the stomach has finished its remarks.",
+		"swallows, and the stomach is told no.",
+	},
+	["cls.hunter.lowhp.w36.stagger.038"] = {
+		"turns side-on, chin behind a shoulder, and becomes a much narrower problem.",
+		"stands sideways, taking up as little of the world as {g:he|she} can.",
+		"folds in behind one shoulder.",
+	},
+	["cls.hunter.lowhp.w36.stagger.039"] = {
+		"curls around everything soft, hedgehog fashion, and presents the rest.",
+		"tucks in whatever is soft and shows whatever is hard.",
+	},
+	["cls.hunter.lowhp.w36.stagger.040"] = {
+		"From the side I'm hardly worth the trouble. Look.",
+		"A poor target, me. Crooked, and never in the same place.",
+	},
+	["cls.hunter.lowhp.w36.stagger.041"] = {
+		"starts over from the feet: one, the other, then a breath, then the eyes.",
+		"puts {g:himself|herself} back in order from the ground up.",
+	},
+	["cls.hunter.lowhp.w36.stagger.042"] = {
+		"The hand went before the eye. That's how one hits walls.",
+		"Hand too early, eye too late. Swap.",
+	},
+	["cls.hunter.lowhp.w36.stagger.043"] = {
+		"mutters a short list: feet, breath, eye. The hand is not mentioned.",
+		"whispers feet, breath, eye, like someone counting stairs in the dark.",
+	},
+	["cls.hunter.lowhp.w36.stagger.044"] = {
+		"Wait your turn, hand! The eye's not finished!",
+		"They're all shouting at once in here. Feet, you speak.",
+	},
+	["cls.hunter.lowhp.w36.stagger.045"] = {
+		"Every buckle I own has found a bruise to sit on!",
+		"Whoever put a buckle there was never hit there.",
+	},
+	["cls.hunter.lowhp.w36.stagger.046"] = {
+		"Look at that sleeve! The arm too, yes, but the sleeve!",
+		"That seam was sound before you came along!",
+	},
+	["cls.hunter.lowhp.w36.stagger.047"] = {
+		"fits every move between two heartbeats, where there is hardly space for it.",
+		"waits, moves, waits, to a private beat.",
+	},
+	["cls.hunter.lowhp.w36.stagger.048"] = {
+		"Even my hair hurts! How did you manage the hair?",
+		"My eyebrows ache. Eyebrows!",
+		"Ow. My hair.",
+	},
+	["cls.hunter.lowhp.w36.stagger.049"] = {
+		"tries to shout, and produces something a crow would disown.",
+		"says something fierce in a very small voice.",
+	},
+	["cls.hunter.lowhp.w36.stagger.050"] = {
+		"Thank you, left hip! The only one still turning up for work!",
+		"No one ever thanks the hips, and the hips are doing everything!",
+		"Fine work, hips!",
+	},
+	["cls.hunter.lowhp.w36.wits.001"] = {
+		"A hare never runs straight. It can't afford courage, so it takes corners.",
+		"Be a hare about this: crooked, sudden and rude.",
+		"Zig. Then the other one.",
+	},
+	["cls.hunter.lowhp.w36.wits.002"] = {
+		"What does an old boar do when it's losing? The same as before. It hasn't been told.",
+		"Nobody ever explained losing to a boar.",
+		"Be a boar that nobody told.",
+	},
+	["cls.hunter.lowhp.w36.wits.003"] = {
+		"swells like a toad in front of a snake: all air, and plenty of it.",
+		"puffs up to twice {g:his|her} real courage.",
+		"puffs up. Air is cheap.",
+	},
+	["cls.hunter.lowhp.w36.wits.004"] = {
+		"A plover drags one wing to look helpless. I'm limping already. I may as well limp with cunning.",
+		"Limping, then? Let it be half a lie, like the plover's.",
+		"Limp, but slyly.",
+	},
+	["cls.hunter.lowhp.w36.wits.005"] = {
+		"Half of what a bear does is theater. I only need that half.",
+		"Bears charge, stop short and go home with their pride. Which of the two stops short here?",
+		"Bluff like a bear.",
+	},
+	["cls.hunter.lowhp.w36.wits.006"] = {
+		"Cats stand sideways to look bigger. Sideways, then.",
+		"Back up, side on: as big as two cats, free of charge.",
+		"Look bigger. Somehow.",
+	},
+	["cls.hunter.lowhp.w36.wits.007"] = {
+		"I promise that after this I'll sleep indoors. With neighbors. No, let's not be reckless.",
+		"Get me out of this and I'll go to a wedding. A whole one, dancing included.",
+		"I'll even talk to people. A few.",
+	},
+	["cls.hunter.lowhp.w36.wits.008"] = {
+		"Things going well: the left boot is laced. End of list.",
+		"The good news first. That was quick.",
+	},
+	["cls.hunter.lowhp.w36.wits.009"] = {
+		"I've been saving one word for a great occasion. Is this it? I'd hate to waste it.",
+		"One swear word left. For whom?",
+	},
+	["cls.hunter.lowhp.w36.wits.010"] = {
+		"Say ten breaths. Two for moving, one for swearing, seven for you.",
+		"How many breaths go on aiming, and how many on being scared? Cut the second lot.",
+		"Few breaths. Waste none.",
+	},
+	["cls.hunter.lowhp.w36.wits.011"] = {
+		"measures the gap by eye, dislikes it, and measures again in hope.",
+		"walks through the fight in {g:his|her} head and comes out two paces short.",
+	},
+	["cls.hunter.lowhp.w36.wits.012"] = {
+		"I'm fussy about where I lie down. Dry, level, and nobody hitting me.",
+		"I wouldn't camp here, never mind fall.",
+	},
+	["cls.hunter.lowhp.w36.wits.013"] = {
+		"declines to fall, the way a cat declines a bath.",
+		"leans, eyes the ground, turns it down.",
+	},
+	["cls.hunter.lowhp.w36.wits.014"] = {
+		"Everything is nudging me toward lying down. That's how a snare works. No.",
+		"Dropping would be the obvious thing. I don't trust obvious; people hang snares there.",
+	},
+	["cls.hunter.lowhp.w36.wits.015"] = {
+		"I always supposed it would be a lynx. Something with a bit of style.",
+		"What stings is who's doing it. I'd hoped for a lynx, at the very least.",
+		"This? Really? This?",
+	},
+	["cls.hunter.lowhp.w36.wits.016"] = {
+		"I owe the cobbler for two heels. If I drop, the whole market will hear of it.",
+		"Two heels and a patch, unpaid. The cobbler will dance on my grave, and in good shoes.",
+		"The cobbler! I never paid him.",
+	},
+	["cls.hunter.lowhp.w36.wits.017"] = {
+		"There's half a stew in my head that only I know how to finish. It wanted thyme.",
+		"Thyme! Of course. Why now, though?",
+	},
+	["cls.hunter.lowhp.w36.wits.018"] = {
+		"Did I shut the door? What door? I sleep under a blanket and a hat.",
+		"A door left open. Whose door?",
+	},
+	["cls.hunter.lowhp.w36.wits.019"] = {
+		"If a snare of mine is still lying out somewhere, I have to live long enough to lift it.",
+		"That last snare. Please let me have taken it up.",
+		"The snare. Did I lift the snare?",
+	},
+	["cls.hunter.lowhp.w36.wits.020"] = {
+		"Why do cows all face the same way? No. Later. But why?",
+		"What do moths see in candles? Later!",
+	},
+	["cls.hunter.lowhp.w36.wits.021"] = {
+		"Oh. It's gone quiet in me, like a pond once the ducks have left.",
+		"Somebody has put a lid on the noise. I can hear myself aim.",
+		"How calm. How odd.",
+	},
+	["cls.hunter.lowhp.w36.wits.022"] = {
+		"stops hurrying all at once, as water does when it reaches the lake.",
+		"grows calm in the thick of it, as a deer will sometimes simply stand and look.",
+		"goes calm, which is rather alarming.",
+	},
+	["cls.hunter.lowhp.w36.wits.023"] = {
+		"I was cold. Now I'm furious, and it's like sitting down by a stove.",
+		"My temper's lit. Put the kettle on it.",
+		"Angry. Warm. Nice.",
+	},
+	["cls.hunter.lowhp.w36.wits.024"] = {
+		"heats up by degrees, like a stone set beside a campfire.",
+		"feeds the fire one more grudge.",
+	},
+	["cls.hunter.lowhp.w36.wits.025"] = {
+		"Whoa, fear. It's only a sack on a fence. A large, angry sack.",
+		"There now. Nobody's selling you. Stand.",
+		"Whoa. Whoa, I said.",
+	},
+	["cls.hunter.lowhp.w36.wits.026"] = {
+		"mutters low and even, as one talks to a colt with a bad idea.",
+		"clicks {g:his|her} tongue softly, and something inside seems to stop kicking.",
+		"says whoa, and not to the foe.",
+	},
+	["cls.hunter.lowhp.w36.wits.027"] = {
+		"You can't outpull a frightened horse. You give it a small job. So, fear: watch the left.",
+		"Fear needs a job. Here, mind the left side.",
+	},
+	["cls.hunter.lowhp.w36.wits.028"] = {
+		"There's one plan left. It's the one I threw out first.",
+		"The last plan in the sack is the one with the hole. Use it before it empties.",
+		"Bad plan. Only plan. Go.",
+	},
+	["cls.hunter.lowhp.w36.wits.029"] = {
+		"has the face of someone about to cross a river on the worse of two logs.",
+		"settles on a plan and plainly wishes it were somebody else's.",
+	},
+	["cls.hunter.lowhp.w36.wits.030"] = {
+		"I'll say I was studying how it fights. Findings so far: it does.",
+		"This is study. I'm learning a lot.",
+	},
+	["cls.hunter.lowhp.w36.wits.031"] = {
+		"Who gets my boots? Nobody I know has feet this stubborn.",
+		"Whoever gets the boots, beware of the left one. It likes to lead.",
+		"Nobody's having my boots.",
+	},
+	["cls.hunter.lowhp.w36.wits.032"] = {
+		"I bet myself the crusty end of the loaf that I can take one more hit. I want that crust.",
+		"Loser scrubs the pot. I loathe that pot.",
+	},
+	["cls.hunter.lowhp.w36.wits.033"] = {
+		"Luck is a stray cat. Call it, and it sits down one pace out of reach. So I'm not calling.",
+		"Never stare at luck, it shies. Put down a saucer and look away.",
+	},
+	["cls.hunter.lowhp.w36.wits.034"] = {
+		"If I drop, who'll put up with the beast? It has habits. I never wrote them down.",
+		"Only I know the beast's bad habits. Stay and explain them.",
+	},
+	["cls.hunter.lowhp.w36.wits.035"] = {
+		"I'd hate the beast to get a low opinion of me. Lower.",
+		"The beast must have views on all this. I'd like to live to learn them.",
+	},
+	["cls.hunter.lowhp.w36.wits.036"] = {
+		"The beast has never heard of bad odds. I'd like a spoonful of that.",
+		"No beast ever did sums in a fight. Copy the beast.",
+	},
+	["cls.hunter.lowhp.w36.wits.037"] = {
+		"I still owe the beast a supper. A proper one. I can't go leaving debts like that.",
+		"Whose turn is it to eat first? I say mine. Stay up and argue it.",
+	},
+	["cls.hunter.lowhp.w36.wits.038"] = {
+		"looks for the beast first, and for the way out second.",
+		"worries about the beast first, and about {g:his|her} own ribs second.",
+	},
+	["cls.hunter.lowhp.w36.wits.039"] = {
+		"Two heads and one plan. I hope the beast has it.",
+		"One of the pair has to be sensible. I'd counted on the beast.",
+		"Beast, you be the clever one.",
+	},
+	["cls.hunter.lowhp.w36.wits.040"] = {
+		"blinks at the foe like an owl woken up to be asked a favor.",
+		"stares the way a woken owl stares: no threat in it, only blame.",
+		"gives the foe an owl's look.",
+	},
+	["cls.hunter.lowhp.w36.wits.041"] = {
+		"argues in whispers, loses, and stays all the same.",
+		"quarrels with {g:himself|herself}, both sides short of breath.",
+	},
+	["cls.hunter.lowhp.w36.wits.042"] = {
+		"looks left, looks right, and picks a third thing.",
+		"darts looks about, like a mouse while the barn is being emptied.",
+		"feels for a gap, as water does.",
+	},
+	["cls.hunter.lowhp.w36.wits.043"] = {
+		"gives a hoarse laugh that startles nobody but {g:himself|herself}.",
+		"laughs, hears it, and stops.",
+	},
+	["cls.hunter.lowhp.w36.wits.044"] = {
+		"holds on like a limpet that has felt the knife.",
+		"hangs on like a tick, and looks about as charming.",
+		"stays. It seems to annoy everyone.",
+	},
+	["cls.hunter.lowhp.w36.wits.045"] = {
+		"recites the names of knots, one after another, until the breath falls into step.",
+		"whispers reef, bowline, clove, as others whisper prayers.",
+	},
+	["cls.hunter.pet_call.w36.come.001"] = {
+		"We look at each other. I blink first, which settles a good deal.",
+		"First one to look away carries the pack. Ah. Me, then.",
+		"A staring match, apparently. It won.",
+	},
+	["cls.hunter.pet_call.w36.come.002"] = {
+		"Half the dirt of the region came with it, and the better half is now on me.",
+		"Dirt on it. Dirt on me. We match.",
+		"Its dust is my dust now.",
+	},
+	["cls.hunter.pet_call.w36.come.003"] = {
+		"I had just cleaned this sleeve. One lean, and it lists every place that animal has been.",
+		"Clean clothes: a short story.",
+	},
+	["cls.hunter.pet_call.w36.come.004"] = {
+		"There's a seed stuck to it. Some plant has just hired my beast as a carter.",
+		"It carries seeds about for free. I charge for that sort of thing.",
+		"One seed aboard. No fare paid.",
+	},
+	["cls.hunter.pet_call.w36.come.005"] = {
+		"Fish. It smells of fish. I have questions; it has nothing to say.",
+		"Old fish, wet rope, something sweet. I was happier before I made the list.",
+		"That smell. No, explain it from there.",
+	},
+	["cls.hunter.pet_call.w36.come.006"] = {
+		"With that smell beside me, anyone with a nose knows I'm coming. So much for surprises.",
+		"Anyone with a nose has been warned.",
+	},
+	["cls.hunter.pet_call.w36.come.007"] = {
+		"Bad moment. It's always a bad moment. That's how I know the beast is mine.",
+		"Was there no worse moment? Don't answer.",
+		"What timing. Dreadful, but what timing.",
+	},
+	["cls.hunter.pet_call.w36.come.008"] = {
+		"{pet} has a gift for turning up exactly when I'm scratching myself.",
+		"Mid-scratch, {pet}. You saw nothing.",
+	},
+	["cls.hunter.pet_call.w36.come.009"] = {
+		"A pause, a slow turn, one long look at nothing. It has studied with actors.",
+		"All that was missing was a curtain.",
+	},
+	["cls.hunter.pet_call.w36.come.010"] = {
+		"I hear it before I see it, and I know that noise: something being knocked over.",
+		"Noise first, beast second, bill third.",
+		"Something fell over. So it's here.",
+	},
+	["cls.hunter.pet_call.w36.come.011"] = {
+		"A scrape, a thump, then a very sly silence. I can hear you being sly.",
+		"Nothing is as loud as that animal trying to be quiet.",
+		"Stop creeping. I can hear it.",
+	},
+	["cls.hunter.pet_call.w36.come.012"] = {
+		"It has a sound for arriving. I've tried making it myself, with nobody about. Just as well.",
+		"I'd know that noise in a full market.",
+	},
+	["cls.hunter.pet_call.w36.come.013"] = {
+		"One look around, and not a kind verdict.",
+		"You don't like it here? Neither do I. I'm just not allowed to show it the way you do.",
+		"Don't make that noise. Somebody may be fond of this place.",
+	},
+	["cls.hunter.pet_call.w36.come.014"] = {
+		"{pet} studies the spot I picked and moves two steps off. It's better there. That's what stings.",
+		"Two steps over, says {pet}. It's right.",
+	},
+	["cls.hunter.pet_call.w36.come.015"] = {
+		"It goes round the edges first, slowly, the way I'd check a rented room.",
+		"First the place. Then, maybe, me.",
+	},
+	["cls.hunter.pet_call.w36.come.016"] = {
+		"You're chewing. What are you chewing? I haven't given you anything.",
+		"It arrived chewing. I've counted my straps, and I'm one short.",
+		"Swallow it or drop it. Not in my hand.",
+	},
+	["cls.hunter.pet_call.w36.come.017"] = {
+		"It has put something in front of me. A present, I think. It used to be alive, or a hat.",
+		"For me? How kind. What is it?",
+		"It's a gift. Best not ask of what.",
+	},
+	["cls.hunter.pet_call.w36.come.018"] = {
+		"That was a buckle. I know, because I know whose.",
+		"There goes the good strap. A short life, but a useful one.",
+		"It ate the buckle. Of course it did.",
+	},
+	["cls.hunter.pet_call.w36.come.019"] = {
+		"All according to plan. I'd only like to have been told the plan.",
+		"Of course it was meant to come out right there. Once a thing has happened, I always wanted it.",
+		"My idea. All of it. Even the crash.",
+	},
+	["cls.hunter.pet_call.w36.come.020"] = {
+		"I raise one hand like a great commander, and the beast appears. I was only swatting a fly.",
+		"Such a gesture. It was only for a fly.",
+	},
+	["cls.hunter.pet_call.w36.come.021"] = {
+		"There was space here a moment ago. I distinctly remember space.",
+		"How can one animal be on every side of me?",
+		"Move over. Further. I need somewhere too.",
+	},
+	["cls.hunter.pet_call.w36.come.022"] = {
+		"Somehow I've ended up on the outer edge of my own spot.",
+		"I was here first. You wouldn't guess it.",
+	},
+	["cls.hunter.pet_call.w36.come.023"] = {
+		"People see something that might eat them. I see something that's afraid of buckets.",
+		"Travelers make way for it. If they only knew about the bucket.",
+		"Terror of all roads. Fears buckets.",
+	},
+	["cls.hunter.pet_call.w36.come.024"] = {
+		"Does it bite? people always ask. Everything bites. Ask whether it wants to.",
+		"They'll ask me if it bites. I'll say that depends on their manners.",
+		"Does it bite? No. It considers.",
+	},
+	["cls.hunter.pet_call.w36.come.025"] = {
+		"A mother would pull her child away. The child would want to come closer. I'm with the child.",
+		"Children understand it at once. Grown folk measure the mouth.",
+	},
+	["cls.hunter.pet_call.w36.come.026"] = {
+		"So much for the short way. The short way has a ladder in it.",
+		"New plan: no ladders, no very small boats, no inns that value their quiet.",
+		"Strike the ladder from the plan.",
+	},
+	["cls.hunter.pet_call.w36.come.027"] = {
+		"Two suppers to find. Mine comes second.",
+		"Everything I'd planned must now be done with something leaning on me.",
+	},
+	["cls.hunter.pet_call.w36.come.028"] = {
+		"I had a route. Now it has stops in it.",
+		"We'll stop wherever something smells interesting. Everywhere, in other words.",
+	},
+	["cls.hunter.pet_call.w36.come.029"] = {
+		"Strange how straight I stand now. Nothing about me has changed except who's watching.",
+		"I'd walk up to a giant just now. That's exactly the trouble.",
+		"Careful. Brave lives next door to stupid.",
+	},
+	["cls.hunter.pet_call.w36.come.030"] = {
+		"A minute ago I'd have tried the bad ledge. Now there's somebody who would follow me onto it.",
+		"It copies me. Worst ideas first.",
+	},
+	["cls.hunter.pet_call.w36.come.031"] = {
+		"{pet}! Oh, good. I was down to the last of my bad ideas.",
+		"Whatever was worrying me, {pet}, can start worrying about you.",
+		"{pet}. And my stomach unknots, the coward.",
+	},
+	["cls.hunter.pet_call.w36.come.032"] = {
+		"{pet} comes slowly, looking at the satchel, then at me, so I'll see the connection.",
+		"I know, {pet}. Food, then apologies.",
+	},
+	["cls.hunter.pet_call.w36.come.033"] = {
+		"{pet} arrives as if there were music.",
+		"Whatever you're so pleased about, {pet}, save some for later.",
+		"Mind the enthusiasm, {pet}. I've only the one pair of knees.",
+	},
+	["cls.hunter.pet_call.w36.come.034"] = {
+		"An animal decides to stand next to me. I still find that odd, and I keep quiet about it.",
+		"It could be anywhere at all. It's here.",
+		"I never worked out why it stays. I never ask, either.",
+	},
+	["cls.hunter.pet_call.w36.come.035"] = {
+		"Trappers say a beast greets you with the face of the last thing it saw. This one saw a rock.",
+		"Going by its face, the last thing it looked at was a rock.",
+	},
+	["cls.hunter.pet_call.w36.come.036"] = {
+		"I had its attention for a whole instant. Then a moth went by.",
+		"It greeted me, then a moth, then the spot where the moth had been.",
+		"Hello. Oh. You've seen a moth.",
+	},
+	["cls.hunter.pet_call.w36.greet.001"] = {
+		"What does it see when it looks at me? The one who brings dinner, I hope, and not dinner.",
+		"I'd give a silver piece to know what I am in that head.",
+		"Leader, larder, or thing with a bag?",
+	},
+	["cls.hunter.pet_call.w36.greet.002"] = {
+		"Never stare straight at a beast. Look a little to one side, like a polite guest. So. Now we've met.",
+		"A sidelong look each. Manners observed.",
+	},
+	["cls.hunter.pet_call.w36.greet.003"] = {
+		"{pet} keeps looking from my hands to my face, checking that they agree.",
+		"Hands open, {pet}. Nothing in them. Look as long as you like.",
+		"My hands are empty. You may check.",
+	},
+	["cls.hunter.pet_call.w36.greet.004"] = {
+		"I smell of it already. In any tavern they'll leave me a whole bench.",
+		"We smell the same. One worry fewer: I've stopped noticing.",
+		"Which of us is it? Hard to say.",
+	},
+	["cls.hunter.pet_call.w36.greet.005"] = {
+		"It leans on me the way one leans on a fence.",
+		"To my beast I'm a post: useful, upright, good for leaning on.",
+		"It needed a wall. I got the job.",
+	},
+	["cls.hunter.pet_call.w36.greet.006"] = {
+		"No greeting. It looks past me as it would past a coat on a peg.",
+		"I've been greeted more warmly by doors.",
+	},
+	["cls.hunter.pet_call.w36.greet.007"] = {
+		"It has settled on my foot. Not beside it. On it. The foot is a cushion now, it seems.",
+		"That's my foot. No, stay. I have two.",
+	},
+	["cls.hunter.pet_call.w36.greet.008"] = {
+		"First order: stay. And it stays, in the sense that it's still in the world.",
+		"I said stay. It heard a suggestion.",
+		"Stay. No. Stay. That's following. Stay.",
+	},
+	["cls.hunter.pet_call.w36.greet.009"] = {
+		"I point. It looks at my finger with great interest. To be fair, it's a good finger.",
+		"Over there. No, not the finger. Where the finger goes.",
+		"The finger isn't the order.",
+	},
+	["cls.hunter.pet_call.w36.greet.010"] = {
+		"I was going to start with: sit. Then I took a good look at who I was asking, and said: wait.",
+		"Can it sit? Does it bend that way?",
+	},
+	["cls.hunter.pet_call.w36.greet.011"] = {
+		"I give an order; it does what it was about to do anyway. Both sides are satisfied.",
+		"The trick is to order what it's already doing. Breathe! Perfect.",
+		"Do exactly that. See? Obedience.",
+	},
+	["cls.hunter.pet_call.w36.greet.012"] = {
+		"Front, back, sides, underneath if it lets me. It doesn't let me.",
+		"Hold still. This isn't petting. I'm looking for holes.",
+		"Turn round. All the way. Is that new?",
+	},
+	["cls.hunter.pet_call.w36.greet.013"] = {
+		"I check it over for scrapes and find two. On my own knuckles.",
+		"Beast: whole. Me: splinters.",
+	},
+	["cls.hunter.pet_call.w36.greet.014"] = {
+		"I count the parts. The sum comes out right, though one of them objected to being counted.",
+		"All parts present. One of them swatted me.",
+	},
+	["cls.hunter.pet_call.w36.greet.015"] = {
+		"Stop smiling. You're supposed to look dangerous.",
+		"I can feel my face doing something. Serious, now. Serious.",
+		"My stern face. It lasted until just now.",
+	},
+	["cls.hunter.pet_call.w36.greet.016"] = {
+		"I didn't know I was frowning until that animal came along and the frown had nowhere to sit.",
+		"So that was a frown. It's gone now.",
+	},
+	["cls.hunter.pet_call.w36.greet.017"] = {
+		"There's a word I only use for {pet}. It isn't a real word. I'd deny it under oath.",
+		"What I just called {pet} stays between the two of us.",
+		"Hello, you horrible dumpling.",
+	},
+	["cls.hunter.pet_call.w36.greet.018"] = {
+		"My voice climbs when I talk to it. I hear it happen and can't find the way down.",
+		"Who's talking like a nursemaid? Oh. Me.",
+	},
+	["cls.hunter.pet_call.w36.greet.019"] = {
+		"With people I say three words and regret two. With it I can't seem to stop.",
+		"Listen to me chatter. Put a person there and I'd be studying my boots.",
+	},
+	["cls.hunter.pet_call.w36.greet.020"] = {
+		"Not a handsome animal, I'm told. I look and look, and I can't see what they mean.",
+		"Handsome thing. I won't hear otherwise.",
+	},
+	["cls.hunter.pet_call.w36.greet.021"] = {
+		"Rules. No eating my customers. No eating my lunch. No eating anything that can still argue.",
+		"Rule one: don't chase what's faster. Rule two: don't chase what's bigger. Rule three I forget, but obey it.",
+		"Those were the rules. You saw a beetle.",
+	},
+	["cls.hunter.pet_call.w36.greet.022"] = {
+		"If I say run, run. Don't stop to see whether I'm running. I'll be running.",
+		"Whoever runs first, runs. No manners.",
+	},
+	["cls.hunter.pet_call.w36.greet.023"] = {
+		"{pet}, to begin with: I feed you, and you don't feed on me. The rest we'll work out.",
+		"Don't eat me, {pet}. Don't get eaten.",
+	},
+	["cls.hunter.pet_call.w36.greet.024"] = {
+		"My hands slow down when it's near. Sudden moves are for other people.",
+		"Slow hands, low voice. A better me.",
+	},
+	["cls.hunter.pet_call.w36.greet.025"] = {
+		"If there's trouble about, {pet}, go and introduce yourself.",
+		"Should anything come at me, {pet}, be rude to it.",
+		"{pet}, be large.",
+	},
+	["cls.hunter.pet_call.w36.greet.026"] = {
+		"{pet} looks well. Good weight, slow breath, nothing to ask me for. I feel dismissed.",
+		"{pet} needs nothing. I offer anyway.",
+	},
+	["cls.hunter.pet_call.w36.greet.027"] = {
+		"Allow me. {pet}, who has the good sense. And I, who have the weapon.",
+		"Introductions, in order of importance. {pet}. Then me.",
+	},
+	["cls.hunter.pet_call.w36.greet.028"] = {
+		"I say {pet} out loud once, just to see what turns.",
+		"{pet}. Good name. One of these days it may even answer to it.",
+		"It knows its name. It also knows when not to.",
+	},
+	["cls.hunter.pet_call.w36.greet.029"] = {
+		"No greetings between {pet} and me. One greets guests.",
+		"I don't look up, and {pet} doesn't hurry.",
+		"{pet}? Mm. Yes. Just stand there.",
+	},
+	["cls.hunter.pet_call.w36.greet.030"] = {
+		"Some would look at it and reckon what the parts would fetch. I can do that sum. I'd rather not.",
+		"It's breathing. So it isn't for sale.",
+	},
+	["cls.hunter.pet_call.w36.greet.031"] = {
+		"Now I have an audience, and it always looks very hard at the place I missed.",
+		"Please don't watch me aim. Then I have to explain myself.",
+		"An audience. Good. I will miss by less.",
+	},
+	["cls.hunter.pet_call.w36.habit.001"] = {
+		"Try explaining a door to a beast: a wall that changes its mind if you own the key.",
+		"People shut doors, then stand there knocking on them. To a beast we must seem unwell.",
+		"Doors, {pet}. They baffle me too.",
+	},
+	["cls.hunter.pet_call.w36.habit.002"] = {
+		"I hand over little metal disks and people give me food. To a beast that must be the best trick I know.",
+		"Coins can't be eaten. Any beast works that out before we do.",
+	},
+	["cls.hunter.pet_call.w36.habit.003"] = {
+		"Thirty people, one counter, and nobody bites anybody. To a beast, a queue must be pure mystery.",
+		"How do I explain queues to you, {pet}?",
+		"To a beast, whoever waits in line simply isn't hungry enough.",
+	},
+	["cls.hunter.pet_call.w36.habit.004"] = {
+		"Who goes in front? Whoever knows the way. Which settles nothing.",
+		"After you. No, please, after you. We'll grow roots here.",
+		"You first, then. You'd only insist.",
+	},
+	["cls.hunter.pet_call.w36.habit.005"] = {
+		"You can tell a beast anything at all, and the beauty of it is that no advice comes back.",
+		"I'm not talking to myself. I'm talking to you. There's a difference.",
+		"The best listener there is. Or not listening.",
+	},
+	["cls.hunter.pet_call.w36.habit.006"] = {
+		"I cook, I mend, I carry, I pay. The beast turns up, and gets all the admiration.",
+		"The chores are shared out. I do them.",
+	},
+	["cls.hunter.pet_call.w36.habit.007"] = {
+		"Two opinions and a single road. Somebody is going to have to pretend.",
+		"You want that way. I wanted the other. Wanted, you'll notice.",
+	},
+	["cls.hunter.pet_call.w36.habit.008"] = {
+		"Start scolding a beast and before long you're the one apologizing. Surely it isn't only me.",
+		"I had a whole scolding ready. Then you looked at me.",
+		"Stern. I'm being stern. It's no use.",
+	},
+	["cls.hunter.pet_call.w36.habit.009"] = {
+		"What must it make of boots? I shut my feet in two boxes and then complain about my feet.",
+		"Buckles, laces, buttons. It was born dressed.",
+	},
+	["cls.hunter.pet_call.w36.habit.010"] = {
+		"I did raise the matter of who carries the pack. One look, and I put it back on my own shoulders.",
+		"Don't trouble yourself about the pack.",
+	},
+	["cls.hunter.pet_call.w36.habit.011"] = {
+		"House rules: no begging, no stealing, no staring. The last one goes for me as well.",
+		"One rule: what I drop is yours. Even if I drop it on purpose.",
+	},
+	["cls.hunter.pet_call.w36.habit.012"] = {
+		"I don't have your words down. That sound means yes, or hungry, or keep off my things.",
+		"Was that a yes? I'll say it was.",
+		"One sound means hungry. I know that one.",
+	},
+	["cls.hunter.pet_call.w36.habit.013"] = {
+		"I put the food down and move away. The beast pretends to have seen neither the food nor me.",
+		"Eat. I'm looking somewhere else.",
+		"I won't stare. I'd hate it too.",
+	},
+	["cls.hunter.pet_call.w36.habit.014"] = {
+		"Sleeping arrangements, for now: you over there, me over here, and neither really asleep.",
+		"Sleep over there. I'll lie here and listen to you not sleeping.",
+		"For now, nobody turns a back to sleep.",
+	},
+	["cls.hunter.pet_call.w36.habit.015"] = {
+		"For sleeping, the system is simple: the beast gets the warm side, I get what's left.",
+		"My blanket. Our blanket. Your blanket.",
+	},
+	["cls.hunter.pet_call.w36.habit.016"] = {
+		"It knows come, stay and leave that alone. It regards them as three opinions.",
+		"It knows all my orders, and which ones I'll forget.",
+		"You heard, {pet}. I know you heard.",
+	},
+	["cls.hunter.pet_call.w36.habit.017"] = {
+		"It eats things I wouldn't step over, then gets to my cooking and hesitates.",
+		"When the beast turns down my stew, I take the hint and eat bread.",
+		"Not even you want my stew?",
+	},
+	["cls.hunter.pet_call.w36.habit.018"] = {
+		"I point. {pet} looks where I'm pointing, then at me, with some pity. I point somewhere else.",
+		"It corrects me. Politely, so far.",
+		"When the beast won't budge, the first thing I check is my own idea.",
+	},
+	["cls.hunter.pet_call.w36.habit.019"] = {
+		"We never agree on where to stop. I like a view. What the beast likes, I couldn't tell you.",
+		"Same argument, same ending: we stop where you say.",
+		"Fine, we rest where you like. As ever.",
+	},
+	["cls.hunter.pet_call.w36.habit.020"] = {
+		"I used to explain the whole plan to the beast. Now I just say the part with food in it.",
+		"The whole plan, {pet}, or only the food?",
+	},
+	["cls.hunter.pet_call.w36.habit.021"] = {
+		"I go stock-still to listen, right in the middle of a sentence. I know exactly who I got that from.",
+		"I eat faster than I used to. Guess why.",
+		"I stare at people who talk now. That's you.",
+	},
+	["cls.hunter.pet_call.w36.habit.022"] = {
+		"It learned to wait for my shot. I learned to look where it was standing. One of those was urgent.",
+		"We used to get in each other's way. Now it's a technique.",
+		"Still underfoot, you and I. But skillfully.",
+	},
+	["cls.hunter.pet_call.w36.habit.023"] = {
+		"I know its sulks by name: the dinner one, the bath one, the one where I was wrong.",
+		"I could tell your sulks apart in the dark.",
+		"{pet} has three silences. I've earned them all.",
+	},
+	["cls.hunter.pet_call.w36.habit.024"] = {
+		"I know what I'm like after one missed meal. And I'm the one who's meant to remember.",
+		"I had exactly one duty: dinner.",
+	},
+	["cls.hunter.pet_call.w36.habit.025"] = {
+		"I'd give an order, but on that stomach I wouldn't listen to me either.",
+		"Sulk all you like. You have a case.",
+		"I won't ask for a thing until that bowl is empty.",
+	},
+	["cls.hunter.pet_call.w36.habit.026"] = {
+		"No quarrels, no begging, no grudges. We're like two neighbors with a good hedge between them.",
+		"Peace, {pet}. Let's see how long I can keep it.",
+	},
+	["cls.hunter.pet_call.w36.habit.027"] = {
+		"It eats until it's had enough, and then it stops. I've never managed that at any table.",
+		"Full, and it stops. I'd have had seconds.",
+	},
+	["cls.hunter.pet_call.w36.habit.028"] = {
+		"This beast is doing better than I am, and on my money.",
+		"One of us lives well, {pet}, and one of us pays.",
+		"Your good mood ate my dinner. Worth it.",
+	},
+	["cls.hunter.pet_call.w36.habit.029"] = {
+		"Cheerful and well behaved. I'll bring this up when I have to explain the other times.",
+		"Do exactly this when people are watching.",
+		"Perfect manners. It won't last. I'll enjoy it.",
+	},
+	["cls.hunter.pet_call.w36.tie.001"] = {
+		"On paper I'm the one in charge. It can't read, so it hasn't heard.",
+		"I give orders. It gives them thought.",
+		"Which of us is in charge? Don't answer.",
+	},
+	["cls.hunter.pet_call.w36.tie.002"] = {
+		"I bring the food, I clean up, and I never see a tip. That's not a master. That's an innkeeper.",
+		"Its master? I'm the kitchen.",
+	},
+	["cls.hunter.pet_call.w36.tie.003"] = {
+		"Fair shares: half for you, half for me, and then whatever I'm too slow to finish.",
+		"Equal shares, {pet}. Pick the bigger.",
+	},
+	["cls.hunter.pet_call.w36.tie.004"] = {
+		"Buy food for a beast and every grocer asks how many you are at home.",
+		"It costs more to feed than I do. It's also more use.",
+		"Saves on clothes. Eats the savings.",
+	},
+	["cls.hunter.pet_call.w36.tie.005"] = {
+		"How do you say sorry to a beast? Slowly, a little sideways, and with something to eat.",
+		"Sorry. It'd sound better with food.",
+		"An apology it can't eat is no apology.",
+	},
+	["cls.hunter.pet_call.w36.tie.006"] = {
+		"I owe a beast three things: food, fair warning, and never being the first to run.",
+		"My word on it, {pet}: I won't run first.",
+		"It never asks for a promise. Have one.",
+	},
+	["cls.hunter.pet_call.w36.tie.007"] = {
+		"People bring up its manners. It has never once brought up theirs.",
+		"Of the two of us, I'm the rude one.",
+	},
+	["cls.hunter.pet_call.w36.tie.008"] = {
+		"A mule carries the bags. A hen pays in eggs. I had to go and make my life interesting.",
+		"Some people keep a canary. It sings, it eats seeds, it fits on a shelf. I try not to think about it.",
+		"Hen keepers don't know their luck.",
+	},
+	["cls.hunter.pet_call.w36.tie.009"] = {
+		"A beast can't open a jar. I can't feel trouble coming. Put together, we make one capable creature.",
+		"Buttons are mine. The dark is yours.",
+		"What I do badly, you do half asleep.",
+	},
+	["cls.hunter.pet_call.w36.tie.010"] = {
+		"How this could end is a thing I don't think about. I did it once, and once was plenty.",
+		"Don't you dare go before I do. There, I've thought it. Enough.",
+		"I won't finish that thought. Come here.",
+	},
+	["cls.hunter.pet_call.w36.tie.011"] = {
+		"When it behaves, it's with me. When it doesn't, I'm only passing through.",
+		"Good? I trained it. Bad? Whose is that?",
+	},
+	["cls.hunter.pet_call.w36.tie.012"] = {
+		"To a beast I'm probably a smell with a voice attached. I've been called worse.",
+		"What do I smell of, to you? No, keep it.",
+	},
+	["cls.hunter.pet_call.w36.tie.013"] = {
+		"It has a name from me. I must have one from it, and I doubt it's flattering.",
+		"And what do you call me, {pet}?",
+	},
+	["cls.hunter.pet_call.w36.tie.014"] = {
+		"If trouble wants one of us, let it be me. I only hope the beast isn't thinking the same.",
+		"No heroics. Foolishness is my half of the work.",
+	},
+	["cls.hunter.pet_call.w36.tie.015"] = {
+		"There's no rope between me and the beast. Sometimes I look at it, the nothing that holds us together.",
+		"No rope, no chain. And look who's here.",
+	},
+	["cls.hunter.pet_call.w36.tie.016"] = {
+		"There are people who'd pay to watch a beast fight for show. They can keep the money and the show.",
+		"No wagers, no tricks, no dancing. You have my word.",
+	},
+	["cls.hunter.pet_call.w36.tie.017"] = {
+		"With a beast you never lie awake wondering what it meant by that.",
+		"No hints, no gossip, no small talk. Bliss.",
+	},
+	["cls.hunter.pet_call.w36.tie.018"] = {
+		"If I take a wrong turn now, two of us are lost, and one of the two was trusting the other.",
+		"With you, my wrong turns count double.",
+	},
+	["cls.hunter.pet_call.w36.tie.019"] = {
+		"What's that look for? Have I done something, or am I about to?",
+		"The truth, {pet}. Is it my face?",
+	},
+	["cls.hunter.pet_call.w36.tie.020"] = {
+		"It frightens me a little. About the right amount, I think, and I think it knows the dose.",
+		"A little fear keeps us both polite.",
+	},
+	["cls.hunter.pet_call.w36.tie.021"] = {
+		"I own a weapon, a pack and a spoon. The beast I'm merely allowed to stand beside.",
+		"I own one spoon. I don't own you.",
+	},
+	["cls.hunter.pet_call.w36.tie.022"] = {
+		"My bad ideas go better when there's somebody to disapprove of them.",
+		"If it fails, {pet}, it was your idea.",
+	},
+	["cls.hunter.pet_call.w36.tie.023"] = {
+		"We're still being careful with each other. It can't last, and I hope it doesn't.",
+		"You're polite, I'm polite. Exhausting.",
+		"{pet} and I still mind our manners.",
+	},
+	["cls.hunter.pet_call.w36.tie.024"] = {
+		"There must be a lot of things that worry a beast. I'm trying to find out which of them are me.",
+		"What is it, {pet}? The boots, the voice, the hands?",
+	},
+	["cls.hunter.pet_call.w36.tie.025"] = {
+		"I've told it what sort of person I am. It's waiting to see.",
+		"Never mind what I say. Watch what I do. It's usually better.",
+	},
+	["cls.hunter.pet_call.w36.tie.026"] = {
+		"It remembers when I was so sure of the way. It doesn't reproach me. It just slows down a little.",
+		"You still think about that shortcut of mine. It shows.",
+		"One bad shortcut, {pet}. One. Let it go.",
+	},
+	["cls.hunter.pet_call.w36.tie.027"] = {
+		"Neither of us keeps score. Just as well, I'd be a long way behind.",
+		"I owe you one. Several. Never mind.",
+		"We're even, {pet}. No? No, I thought not.",
+	},
+	["cls.hunter.pet_call.w36.tie.028"] = {
+		"It knows where I keep the good food, which pocket is a lie, and how I sound when I'm scared.",
+		"You know too much, {pet}. Lucky you don't talk.",
+	},
+	["cls.hunter.pet_call.w36.tie.029"] = {
+		"I catch myself wondering how long beasts live. Then I quickly find something that needs mending.",
+		"Sooner or later. No. That can stay outside.",
+		"How long do we have? Enough. Eat.",
+	},
+	["cls.hunter.pet_call.w36.tie.030"] = {
+		"If I vanished, the beast would manage. If it did, I'd be left standing there with two dinners.",
+		"I cook for two now without noticing.",
+		"Without you, who would I complain to?",
+	},
+	["cls.hunter.pet_call.w36.tie.031"] = {
+		"What has this beast cost me? I start the sum now and then, and lose interest at the good part.",
+		"Sell you? I'd sell my own knees first.",
+	},
+	["cls.hunter.pet_call.w36.tie.032"] = {
+		"They say keeper and beast grow alike. I had a good look at {pet}. I've had worse news.",
+		"If we're growing alike, {pet}, I'm the one gaining.",
+		"Told we look alike, I say thank you.",
+	},
+	["cls.hunter.pet_call.w36.tie.033"] = {
+		"That's hunger looking at me, and I know exactly who it's blaming.",
+		"You're hungry and I'm ashamed. Yours first.",
+		"I know. Food. I know.",
+	},
+	["cls.hunter.pet_call.w36.tie.034"] = {
+		"It could leave. All that keeps it here is a good opinion of me, and that's wearing thin.",
+		"If you left, {pet}, I'd have to agree with you.",
+		"It stays. Lately I haven't earned that.",
+	},
+	["cls.hunter.pet_call.w36.tie.035"] = {
+		"The beast is fed, calm, and wants nothing from me. I hardly know where to put my hands.",
+		"No complaints? None whatever?",
+		"You're at peace. I'll try not to spoil it.",
+	},
+	["cls.hunter.pet_call.w36.tie.036"] = {
+		"Some people need to be adored. I'm happy with a beast that puts up with me.",
+		"You can stand me, {pet}. High praise.",
+		"It tolerates me. That's plenty.",
+	},
+	["cls.hunter.pet_call.w36.tie.037"] = {
+		"In a mood like that, I could ask the beast for anything. I'd better make it something sensible.",
+		"You'd follow me anywhere. Go easy on that.",
+		"All that trust, {pet}. I'd better deserve it.",
+	},
+	["cls.hunter.pet_call.w36.tie.038"] = {
+		"I'd like to be glad the way a beast is glad: all over, and never mind who's looking.",
+		"Teach me that. Being so pleased, I mean.",
+	},
+	["cls.hunter.quest_complete.w36.fee.001"] = {
+		"I've nothing against eggs as wages. It's the change that worries me. What does one give back from a duck egg?",
+		"Eggs are honest wages. Nobody spends them twice, and if you've been cheated the smell will tell you.",
+		"The trouble with eggs as pay is that sooner or later you have to walk past a fox.",
+	},
+	["cls.hunter.quest_complete.w36.fee.002"] = {
+		"I take coin, candles, dried meat and decent socks.",
+		"No coin? Smoked fish will do. Everyone understands smoked fish.",
+		"Pay me in soup, by all means. But I choose the bowl.",
+	},
+	["cls.hunter.quest_complete.w36.fee.003"] = {
+		"shakes a purse that isn't there close to one ear, and seems to hear mostly onions.",
+		"holds an invisible egg up to the light, turns it once, and finds it acceptable.",
+	},
+	["cls.hunter.quest_complete.w36.fee.004"] = {
+		"A farmer's favor is worth a dry hayloft. A rich man's favor is worth a fine story about a favor.",
+		"I'd sooner be owed a hayloft than a purse. No one can rob me of a hayloft on the way home.",
+	},
+	["cls.hunter.quest_complete.w36.fee.005"] = {
+		"Free once is kindness. Free twice, and it's the going rate.",
+		"Feed one gull and you've opened an inn. Free work goes the same way.",
+		"Do a thing for nothing and you find out how many cousins people have.",
+	},
+	["cls.hunter.quest_complete.w36.fee.006"] = {
+		"pats each pocket in turn, like someone going round a henhouse counting hens.",
+		"cups both hands carefully around nothing at all, as if wages might still hatch.",
+	},
+	["cls.hunter.quest_complete.w36.fee.007"] = {
+		"My fee? What you'd give to have a fence mended, and a bit more, because fences don't bite.",
+		"I charge like a fence-mender, plus whatever the thing has in the way of teeth.",
+		"There's one price for finding it, and another if it's cross when found.",
+	},
+	["cls.hunter.quest_complete.w36.fee.008"] = {
+		"I haggle the way a deer crosses a road: I stop halfway and stare.",
+		"Silence works for me everywhere except over money. There, the first thing to give way is my tongue.",
+		"I can keep still for half a day. I can't keep a straight face over two coppers.",
+	},
+	["cls.hunter.quest_complete.w36.fee.009"] = {
+		"Five. No? Three, then, and my apologies.",
+		"I always ask for less than they were about to offer. I can see it on their faces, afterward.",
+		"My final offer? Why, what was yours?",
+	},
+	["cls.hunter.quest_complete.w36.fee.010"] = {
+		"A good haggler pretends to leave. I pretend to leave and then, out of habit, I've left.",
+		"The trick is to walk off and be called back. I walk off too well. By the time they call, I'm over the hill.",
+	},
+	["cls.hunter.quest_complete.w36.fee.011"] = {
+		"tries out a hard face for some future bargain, and keeps it up until a fly lands on it.",
+		"names a price to the empty air, and lowers it when the air says nothing.",
+		"lifts {g:his|her} chin like a person about to ask for more, and asks for nothing.",
+	},
+	["cls.hunter.quest_complete.w36.fee.012"] = {
+		"A lame ewe at the bottom of a ravine, I can find. A customer who owes me three silver, in a room with one door, no.",
+		"Nothing alive hides as well as someone who'll pay you next week.",
+		"'Next market day,' they say. There's a whole species that lives only on next market day.",
+	},
+	["cls.hunter.quest_complete.w36.fee.013"] = {
+		"Late payers forget one detail: finding people is part of my trade.",
+		"Owe me, if you like. I'm very good at sitting outside a door.",
+	},
+	["cls.hunter.quest_complete.w36.fee.014"] = {
+		"Those with little pay on the spot, in small coins, already counted. It's the big houses that have to look for the key.",
+		"The bigger the gate, the longer you stand at it with your hand out.",
+	},
+	["cls.hunter.quest_complete.w36.fee.015"] = {
+		"spreads {g:his|her} weight evenly over both feet, like someone who could outwait the slowest purse in the world.",
+		"looks down at one open palm, allows it a reasonable amount of time, and closes it.",
+	},
+	["cls.hunter.quest_complete.w36.fee.016"] = {
+		"Hits are charged. Misses I throw in for nothing.",
+		"The price includes one miss. Two, if there's an audience.",
+	},
+	["cls.hunter.quest_complete.w36.hire.001"] = {
+		"Half the trade is cats. Nobody warns you about the cats.",
+		"People picture me facing lions. Mostly they ask about something tabby that didn't come in for supper.",
+		"A cat never gets lost. It knows exactly where it is, and it heard you calling.",
+	},
+	["cls.hunter.quest_complete.w36.hire.002"] = {
+		"crouches, says 'puss, puss' to nothing at all, and gets up with great professional dignity.",
+		"holds two fingers low, as one does for a cat that is making up its mind, and waits.",
+	},
+	["cls.hunter.quest_complete.w36.hire.003"] = {
+		"A noise in the wall? Mice. A noise that stops when you knock? Clever mice.",
+		"If it scratches, it's alive. If it drips, call for a different trade.",
+		"Nine strange noises in ten are a shutter. The tenth is worth getting up for.",
+	},
+	["cls.hunter.quest_complete.w36.hire.004"] = {
+		"They want a shortcut. I show them one. Nobody has ever asked me for a second.",
+		"Everybody believes I know a secret way through. I know the way they know. I just complain less about the thorns.",
+		"Everyone is after the short way. The short way is after their ankles.",
+	},
+	["cls.hunter.quest_complete.w36.hire.005"] = {
+		"mutters 'strange noises' in an undertone, the way a baker might say 'burnt, all of it'.",
+		"murmurs a short list of animals that might fit some old complaint, and crosses out 'bear'.",
+	},
+	["cls.hunter.quest_complete.w36.hire.006"] = {
+		"People bring me droppings in a handkerchief and ask what it was. Then they want the handkerchief back.",
+		"What other trade gets handed dung in a napkin and asked for an opinion?",
+	},
+	["cls.hunter.quest_complete.w36.hire.007"] = {
+		"My mouth says yes while the ears are still on their way to hear the rest.",
+		"Say 'there's an animal in it' and I've agreed. Best if that doesn't get about.",
+		"At the first word I'm off like a hare, only toward the trouble.",
+	},
+	["cls.hunter.quest_complete.w36.hire.008"] = {
+		"'Oh, and I nearly forgot.' There it is, that's the job. The rest was wrapping.",
+		"I tend to say yes at 'could you'. It's early, I know.",
+		"Next time I'll wait for the 'but' before I agree. It always turns up.",
+	},
+	["cls.hunter.quest_complete.w36.hire.009"] = {
+		"practices saying 'let me think about it' in a low voice, and does not sound convincing.",
+		"chews on the words 'I'll have to see', like a mule given a suspicious carrot.",
+	},
+	["cls.hunter.quest_complete.w36.hire.010"] = {
+		"I say yes quickly because a long conversation frightens me more than a bear does.",
+		"A quick yes gets me out of the door. That's all the reasoning there is, and it costs me a great deal of walking.",
+		"Agreeing is the shortest way out of a room full of people.",
+	},
+	["cls.hunter.quest_complete.w36.hire.011"] = {
+		"Jobs are like puppies. Before you say how sweet, look at the size of the feet.",
+		"Every small errand has a mother somewhere. You meet her later.",
+		"It's the cub they tell you about. Nobody mentions how big the den is.",
+	},
+	["cls.hunter.quest_complete.w36.hire.012"] = {
+		"'While you're out there.' Four words, and the hair stands up on my neck.",
+		"A small errand? How many teeth has it got?",
+		"A little job is like a little bear. Ask how many months old it is.",
+	},
+	["cls.hunter.quest_complete.w36.hire.013"] = {
+		"'Quick' means eat before you leave. 'Little' means take a blanket. 'Nothing, really' means tell someone where you've gone.",
+		"When a task is described with a wave of the hand, I pack for three days.",
+	},
+	["cls.hunter.quest_complete.w36.hire.014"] = {
+		"measures something small between finger and thumb, then lets the two drift a good deal farther apart.",
+		"shows with both hands the size of a thing as told, and then the size such things have when found.",
+	},
+	["cls.hunter.quest_complete.w36.hire.015"] = {
+		"Never trust directions from someone with clean boots.",
+		"They point with great confidence. What they point at is generally a wall.",
+		"Ask the way of whoever keeps geese. They've had to go and fetch them back from everywhere.",
+	},
+	["cls.hunter.quest_complete.w36.hire.016"] = {
+		"'You can't miss it.' Oh, but I can. It only takes someone saying so.",
+		"Left at the big rock, they say. Have you any idea how many big rocks there are?",
+		"Follow the stream, they say. Which way? A stream has two ends.",
+	},
+	["cls.hunter.quest_complete.w36.hire.017"] = {
+		"The best directions go by smell: past the tanner, left at the bakery, stop when you start to miss the bakery.",
+		"Half the directions I'm given depend on an ox. 'Turn where the ox stands.' And if the ox has plans of its own?",
+	},
+	["cls.hunter.quest_complete.w36.hire.018"] = {
+		"nods along to some remembered directions as far as the third 'and then', where the nodding stops.",
+		"turns an imaginary map the other way up, and it seems to make a good deal more sense.",
+		"mouths 'left, left, left at the well', and frowns, having apparently come back to the well.",
+	},
+	["cls.hunter.quest_complete.w36.hire.019"] = {
+		"Maps drawn from hearsay always have a river on them. Nobody can tell me who put the river there.",
+		"On some maps the gravy stain is the only honest mark. Somebody was really there for the gravy.",
+		"Homemade map: three landmarks, and one of them is a cow.",
+	},
+	["cls.hunter.quest_complete.w36.hire.020"] = {
+		"'Nearby' is a word for people sitting down.",
+		"An old man calls it far, his grandson calls it close. I pack according to the old man.",
+		"A stone's throw, they say. Whose arm?",
+	},
+	["cls.hunter.quest_complete.w36.hire.021"] = {
+		"Over there, just over there, and just over there past the hill. Those are three different prices.",
+		"It's close as the crow flies. Fine. Send a crow, and pay the crow.",
+		"'A little way' is what people say when they aren't coming.",
+	},
+	["cls.hunter.quest_complete.w36.hire.022"] = {
+		"measures a stretch of empty air at arm's length, as though somebody had dared to call it 'close'.",
+		"holds up a thumb, shuts one eye, and appears to disagree with someone about a distance.",
+	},
+	["cls.hunter.quest_complete.w36.hire.023"] = {
+		"The good customer is shy and seldom seen. It says what, it says where, and it doesn't follow you.",
+		"Field notes on the good customer: short call, keeps its distance, pays on sight.",
+		"You know a good customer by this: it tells you the bad part first.",
+	},
+	["cls.hunter.quest_complete.w36.hire.024"] = {
+		"The bad customer turns round the subject three times before lying down on it, and underneath it is the price.",
+		"Bad customers move in pairs: one to explain, one to correct.",
+		"Beware of the customer that puffs itself up. In animals it means fear. In customers it means there's no money.",
+	},
+	["cls.hunter.quest_complete.w36.hire.025"] = {
+		"There's a kind that hovers. I bend down to look at a footprint, and it bends down too.",
+		"Customers who come along pay double. Customers who help pay triple.",
+	},
+	["cls.hunter.quest_complete.w36.hire.026"] = {
+		"The worried ones come up sideways, hat in hand, asking on behalf of a neighbor. There's never a neighbor.",
+		"Some people ask the way a hungry dog comes near. Keep still. Let them get there.",
+	},
+	["cls.hunter.quest_complete.w36.hire.027"] = {
+		"describes some rare creature in an undertone: solitary, soft-voiced, pays on time.",
+		"imitates, very softly, the call of a person in need of a favor. It is a good imitation.",
+	},
+	["cls.hunter.quest_complete.w36.hire.028"] = {
+		"Someone always knows my work better than I do, and can't tell a goose from a gate.",
+		"The expert customer once saw a wolf. From a cart. It was a dog.",
+		"Advice comes free with the job. Pity. I'd pay to have it left off.",
+	},
+	["cls.hunter.quest_complete.w36.hire.029"] = {
+		"I'll get you there. I never said dry.",
+		"A guide promises the way. Not lunch, not the view, and not a whole bridge.",
+		"I take people there and back. Happy is extra.",
+	},
+	["cls.hunter.quest_complete.w36.hire.030"] = {
+		"Never promise anyone an animal. Promise a place where one has been, and a stiff back.",
+		"'Will there be bears?' If I say yes, there won't be. If I say no, there will, and it'll be my fault.",
+	},
+	["cls.hunter.quest_complete.w36.hire.031"] = {
+		"Guides have a rule: never say 'almost there'. Whoever you're leading will sit down.",
+		"Among guides, 'nearly' is a swear word.",
+		"Ask a seasoned guide how much farther it is, and you'll be asked how your knee is.",
+	},
+	["cls.hunter.quest_complete.w36.hire.032"] = {
+		"When I'm guiding: if I stop, you stop. You can ask me why afterward.",
+		"Behind me, quietly, and eat when I say. The rest is scenery.",
+		"When I'm guiding, nobody strokes anything. Not even if it's small. Above all if it's small.",
+	},
+	["cls.hunter.quest_complete.w36.hire.033"] = {
+		"Nobody pays a guide for the wrong turnings left out. The one left in gets talked about until everyone is sick of it.",
+		"A well-guided traveler goes home sure it was easy, and that I was hardly needed. That's the craft, and it's terrible for trade.",
+	},
+	["cls.hunter.quest_complete.w36.hire.034"] = {
+		"raises a flat palm, the guides' sign for 'stop', then waves the finished job past like a slow wagon.",
+		"murmurs 'mind your heads' to the air, as guides do, and ducks a little to be on the safe side.",
+	},
+	["cls.hunter.quest_complete.w36.hire.035"] = {
+		"My reputation walks faster than I do, and never looks where it puts its feet.",
+		"Rumor gets there before me. In the rumor I'm a head taller, foul-tempered, and I own a bear.",
+		"I'd like to meet the person they talk about. I'd hire that one myself.",
+	},
+	["cls.hunter.quest_complete.w36.hire.036"] = {
+		"If you heard it was two bears, it was one. If you heard one, it was a badger.",
+		"Don't believe what they say about me. Except the business with the goose.",
+		"Stories about me shrink in the wash.",
+	},
+	["cls.hunter.quest_complete.w36.hire.037"] = {
+		"In this trade a good name is made of what didn't happen. No one lost, no one bitten, nothing to tell.",
+		"They remember whoever lost the cow. Whoever brought it back is 'oh, what was the name'.",
+	},
+	["cls.hunter.quest_complete.w36.hire.038"] = {
+		"straightens up to match the stories that may be going round, and after two breaths returns to the usual size.",
+		"tries on a fearsome look, for the sake of the stories, and it comes out as a toothache.",
+	},
+	["cls.hunter.quest_complete.w36.hire.039"] = {
+		"These days nobody asks whether I can do it. They ask how soon. I miss the doubt. It was quieter.",
+		"Strangers know my name. All those years learning not to be noticed, and look how that went.",
+	},
+	["cls.hunter.quest_complete.w36.hire.040"] = {
+		"There's work I won't take. If it's only a head for the wall you want, buy a painting.",
+		"For sport? No. Go and throw stones at a pond.",
+		"I'll look for what's lost and stop what bites. I don't do trophies.",
+	},
+	["cls.hunter.quest_complete.w36.hire.041"] = {
+		"'No' is the shortest call there is, and I can't do it. I do a very good owl.",
+		"Cuckoo, yes. Owl, yes. A plain refusal, never once.",
+	},
+	["cls.hunter.quest_complete.w36.hire.042"] = {
+		"If they want someone found and won't say why, my knee starts troubling me at once.",
+		"Some go missing on purpose. For those, one comes back with empty hands and a serious face.",
+		"Running off and being lost are two things. I ask who's afraid of whom, and then decide how good my eyes are.",
+	},
+	["cls.hunter.quest_complete.w36.hire.043"] = {
+		"A den with young in it? The answer's no. And I don't draw maps for whoever says yes.",
+		"Some jobs I turn down twice: once when I'm asked, and once when the price goes up.",
+	},
+	["cls.hunter.quest_complete.w36.hire.044"] = {
+		"shakes {g:his|her} head at some job nobody has offered yet, so as to be in good time.",
+		"says 'no' to the empty air, very politely, and spoils it by adding 'unless'.",
+	},
+	["cls.hunter.quest_complete.w36.hire.045"] = {
+		"Finding is my half. Fetching costs more, and depends on how much it wants to come.",
+		"'Can you find it?' Yes. 'Can you bring it back?' That's between me and it.",
+		"'I've found your bull' is only the first half of good news.",
+	},
+	["cls.hunter.quest_complete.w36.hire.046"] = {
+		"Found means I know where it is. It doesn't mean it's under my arm.",
+		"I find and I point. Carrying is for people who've never lifted a boar.",
+	},
+	["cls.hunter.quest_complete.w36.hire.047"] = {
+		"A lost thing is quiet about it. A found one has opinions the whole way home.",
+		"Bringing back a calf takes one halter and every word you shouldn't say in front of a calf.",
+		"Sheep follow. Pigs negotiate. Geese file a complaint.",
+	},
+	["cls.hunter.quest_complete.w36.hire.048"] = {
+		"leans back with both fists round a rope that isn't there, as though the far end had no wish to go home.",
+		"clicks {g:his|her} tongue at the empty air, coaxing along some stubborn calf of a thought.",
+	},
+	["cls.hunter.quest_complete.w36.hire.049"] = {
+		"Three questions before a yes: has it got teeth, does it know I'm coming, and who tried before me?",
+		"Is it alive? Is it angry? Is it yours? Everyone stumbles on the third.",
+		"First, what is it. Second, where. Third, why the last one who went never came to collect the pay.",
+	},
+	["cls.hunter.quest_complete.w36.hire.050"] = {
+		"I ask three questions before I take a job. Mostly I remember them afterward.",
+		"Where is it, how big is it, and who's been feeding it? Start with the last one.",
+		"Which way did it go, and why were you running the other way?",
+	},
+	["cls.hunter.quest_complete.w36.hire.051"] = {
+		"'Where did you see it' is a poor question. 'What were you doing there' gets the truth out.",
+		"Ask what it looked like and you get a monster. Ask what it ate and you get a marten.",
+		"If three witnesses agree, they've been talking. If they quarrel, there was an animal.",
+	},
+	["cls.hunter.quest_complete.w36.hire.052"] = {
+		"asks the empty air 'and how big would that be?', and leans back a little from the answer.",
+		"murmurs a question, then the same question backward, like someone walking right round a den before going near.",
+	},
+	["cls.hunter.quest_complete.w36.hire.053"] = {
+		"I'm seldom chosen. I'm just standing there, looking like a person who'd fit through a hedge.",
+		"The best one for the job is never picked. They pick the one who isn't sitting down.",
+		"How to get hired: lean on something, carry a weapon, fail to look busy.",
+	},
+	["cls.hunter.quest_complete.w36.hire.054"] = {
+		"The right person for a job is whoever's nearest the door. Ask me how I know.",
+		"Always stand at the back. That advice is free.",
+		"Lean on a fence long enough and someone will hire you to mend it.",
+	},
+	["cls.hunter.quest_complete.w36.hire.055"] = {
+		"moves a little to one side, off the exact spot where people get asked to do things.",
+		"looks about for something wide to stand behind before the next favor comes along.",
+	},
+	["cls.hunter.quest_complete.w36.hire.056"] = {
+		"If I'm taken for the ratcatcher, I ask what the ratcatcher earns before I correct anyone.",
+		"A ratcatcher gets a hot meal and a dry cellar. Which of the two trades is the clever one?",
+	},
+	["cls.hunter.quest_complete.w36.hire.057"] = {
+		"No, I don't do rats. All right, how many rats?",
+		"Rats are beneath me. Usually under the floorboards.",
+		"I'm not the ratcatcher. The ratcatcher has a better hat.",
+	},
+	["cls.hunter.quest_complete.w36.hire.058"] = {
+		"There's another name on the list in my head. It's written smaller than the rest, and that worries me.",
+		"Next on the list: someone with a fence, or something that went through one.",
+		"I keep the list short by forgetting. It grows back from the root, like nettles.",
+	},
+	["cls.hunter.quest_complete.w36.hire.059"] = {
+		"Who's next? Something that lives outdoors, please.",
+		"Next! If it's about a cat, I'm having lunch.",
+		"One off the list. The list hasn't noticed.",
+	},
+	["cls.hunter.quest_complete.w36.hire.060"] = {
+		"marks the edge of {g:his|her} belt with a thumbnail, keeping plenty of room free beside the mark.",
+		"recites three or four names in a low voice, as one calls ducks, and waits to see which comes first.",
+	},
+	["cls.hunter.quest_complete.w36.hire.061"] = {
+		"'Brown, four legs, very quiet.' That's any cow, any dog, and most tables.",
+		"Every missing animal is gentle as a lamb. Every missing animal has also bitten a cousin.",
+		"They spend an hour on its character. All I wanted to know was which foot it limps on.",
+	},
+	["cls.hunter.quest_complete.w36.hire.062"] = {
+		"'It comes when it's called.' If it did, nobody would need me.",
+		"If it wears a bell, start with the bell. Everyone mentions the bell last.",
+	},
+	["cls.hunter.quest_complete.w36.hire.063"] = {
+		"Manners of the trade: if a job is already someone's, you don't undercut them. You share your bread and ask about the dogs.",
+		"When two of the trade meet, they eye each other's boots, lie about distances, and split the salt.",
+	},
+	["cls.hunter.quest_complete.w36.manner.001"] = {
+		"tucks {g:his|her} thumbs in the belt, takes them out, and returns them to the pack straps, where they were happy.",
+		"finds {g:his|her} own hands hanging there like something left out to dry.",
+		"keeps both hands busy with a buckle that was already shut.",
+	},
+	["cls.hunter.quest_complete.w36.manner.002"] = {
+		"I'd shake hands, but there's resin on this one and I don't trust the other.",
+		"The scratches? Brambles. Mostly brambles.",
+		"Clean hands, more or less. I checked the one that shows.",
+	},
+	["cls.hunter.quest_complete.w36.manner.003"] = {
+		"keeps a good six paces off, the distance at which a deer would still consent to be introduced.",
+		"comes a little too near, notices, and withdraws a little too far.",
+		"looks for something solid to put behind {g:his|her} back, and only then attends to the courtesies.",
+	},
+	["cls.hunter.quest_complete.w36.manner.004"] = {
+		"How near does one stand? With an elk I'd know to the inch.",
+		"Every creature has a distance where it starts to mind. People have one too, and go on smiling after you've crossed it.",
+		"Too far is cold, too near is strange. I'd be grateful for a line on the floor.",
+	},
+	["cls.hunter.quest_complete.w36.manner.005"] = {
+		"looks without blinking for as long as an owl would think polite.",
+		"remembers to blink, and does several in a row to make up the arrears.",
+		"looks everything over from top to bottom, twice, before recalling that people find this alarming.",
+	},
+	["cls.hunter.quest_complete.w36.manner.006"] = {
+		"I was only looking. It's what eyes are for, until there are people about.",
+		"Where do people put their eyes while they wait? On their boots? I know my boots.",
+		"A cat stares at anyone it likes, and gets a cushion for it.",
+	},
+	["cls.hunter.quest_complete.w36.manner.007"] = {
+		"If I'm staring, say so. I won't notice on my own.",
+		"I wasn't glaring, I was measuring. It's a habit. Eleven paces, by the way.",
+	},
+	["cls.hunter.quest_complete.w36.manner.008"] = {
+		"brings along a strong suggestion of woodsmoke, damp leather and something best not asked about.",
+		"sniffs discreetly at {g:his|her} own sleeve, then takes one step back from the world in general.",
+		"smells of the outdoors as a whole, and of one damp corner of it in particular.",
+	},
+	["cls.hunter.quest_complete.w36.manner.009"] = {
+		"Can I smell myself? No. That's how I know it's bad.",
+		"Soap, polish, boiled cabbage: people smell of so many things at once, and I'm the one who gets looks.",
+		"Sheep grease keeps the wet out of leather. It keeps company out too, I've noticed.",
+	},
+	["cls.hunter.quest_complete.w36.manner.010"] = {
+		"It's the boots. It's mostly the boots.",
+		"Yes, that's me. It fades, or people get used to it.",
+		"If it's the smell, I can stand further off. I'd like to, in fact.",
+	},
+	["cls.hunter.quest_complete.w36.manner.011"] = {
+		"regards every seat as something that might close.",
+		"would sit, if sitting did not mean turning {g:his|her} back on half the world.",
+		"perches on the corner of whatever offers, heels already under {g:him|her}, prepared to be elsewhere.",
+	},
+	["cls.hunter.quest_complete.w36.manner.012"] = {
+		"Please let nobody offer me a chair. I'd have to be a guest in it.",
+		"A cushion. What would I do with a cushion? Guard it, probably.",
+		"A chair is offered with the best intentions. Then it takes an excuse to get out of it.",
+	},
+	["cls.hunter.quest_complete.w36.manner.013"] = {
+		"Weight forward, chin low, breath held: a ram would be about to charge. A person, nearly always, is about to sneeze.",
+		"Shifting feet, eyes on the way out. In a deer that's fear. In people, quite often, it's the beer.",
+		"On a dog, that many teeth mean step back. On people they mean hello, and I step back anyway.",
+	},
+	["cls.hunter.quest_complete.w36.manner.014"] = {
+		"People can be furious and sit perfectly still. A goose at least tells the whole yard.",
+		"People hide the bad leg and complain about the good one. How is that meant to be read?",
+	},
+	["cls.hunter.quest_complete.w36.manner.015"] = {
+		"searches faces and signposts alike for a twitch of the ears, and gets no help from either.",
+		"weighs up the occasion as {g:he|she} would a strange dog, and offers it the back of one hand.",
+	},
+	["cls.hunter.quest_complete.w36.manner.016"] = {
+		"I took that for a threat. It was a hat.",
+		"People would be easier with tails. I've said it before and I'll stand by it.",
+		"A sulking mule I can spot at half a mile. A sulking person I have to be told about.",
+	},
+	["cls.hunter.quest_complete.w36.manner.017"] = {
+		"I'm fond of people. I'm fond of them as I am of bees: in good health, and over there.",
+		"A bee dances to say where the food is. People say 'come to dinner some time' and leave out the direction.",
+	},
+	["cls.hunter.quest_complete.w36.manner.018"] = {
+		"says a polite word, hears how it sounded, and adds a second one to hold it up.",
+		"produces a smile in two halves, the left one late.",
+		"is courteous with great force.",
+	},
+	["cls.hunter.quest_complete.w36.manner.019"] = {
+		"It was a... pleasure? Is that the word? One of those.",
+		"Good health, good roads, good... fences. I've run out of good things.",
+		"Thanks. Or is it welcome? I never know whose turn it is.",
+	},
+	["cls.hunter.quest_complete.w36.manner.020"] = {
+		"I had three courteous sentences ready. I used them all at once.",
+		"Somebody could have told me 'how are you' isn't a question. I always answer it, knee included.",
+		"Manners are like stilts. I can't cross a yard on them, and there are people who dance.",
+	},
+	["cls.hunter.quest_complete.w36.manner.021"] = {
+		"thanks everything within reach, down to what may well be a bucket.",
+		"takes such care not to be rude that {g:he|she} forgets to be anything else.",
+	},
+	["cls.hunter.quest_complete.w36.manner.022"] = {
+		"bends at the waist to a depth suited to an emperor, or to looking under a bed.",
+		"offers a courtesy so slight that only a lynx could swear to it.",
+		"leans forward, straightens, doubts the angle, and issues a corrected version.",
+	},
+	["cls.hunter.quest_complete.w36.manner.023"] = {
+		"turns sharply toward a pair of eyes that prove to be two nail heads.",
+		"goes as still as a hare that has just found out how wide the field is.",
+		"keeps shifting half a step sideways, out of a line no one else can see.",
+	},
+	["cls.hunter.quest_complete.w36.manner.024"] = {
+		"Being looked at, I itch in places I didn't know I had.",
+		"I can sit so still that a wren would try my knee for a perch. Then one person looks my way and I forget how standing works.",
+		"Watching, I could do for a week. Being watched, about as long as it takes to boil an egg.",
+	},
+	["cls.hunter.quest_complete.w36.manner.025"] = {
+		"Something on my face? A leaf? It's usually a leaf.",
+		"That's enough looking. I'm not for sale, and neither is the weapon.",
+	},
+	["cls.hunter.quest_complete.w36.manner.026"] = {
+		"arrives without a sound, then coughs, a courtesy learned from other people's dropped plates.",
+		"scuffs {g:his|her} boots on purpose, to give the world some warning.",
+		"moves so quietly that introductions are needed twice, once for the fright and once for the name.",
+	},
+	["cls.hunter.quest_complete.w36.manner.027"] = {
+		"My apologies. Next time I'll step on something noisy.",
+		"I did cough. Quietly. It may not have counted.",
+		"I've been standing here a while. I ought to have mentioned it.",
+	},
+	["cls.hunter.quest_complete.w36.manner.028"] = {
+		"I ought to wear a bell among people. Cows do, and nobody jumps at a cow.",
+		"Heel first, heel first. That's how people walk, so that everyone knows.",
+	},
+	["cls.hunter.quest_complete.w36.manner.029"] = {
+		"has already measured the way out, and now measures how long to pretend otherwise.",
+		"stands sideways to the whole business, offering the world as little target as good manners allow.",
+	},
+	["cls.hunter.quest_complete.w36.manner.030"] = {
+		"Small talk is like rabbits: let one go and soon there's no counting them.",
+		"My conversation covers two things: the price of salt, and the price of salt last year.",
+		"Apes pick through each other's coats, people chat. I've come without a comb.",
+	},
+	["cls.hunter.quest_complete.w36.manner.031"] = {
+		"escapes from a conversation that had not yet begun.",
+		"contributes to the general chat the word 'salt' and then, after some thought, 'yes'.",
+		"offers a fact about otters to a silence that had not asked for one.",
+	},
+	["cls.hunter.quest_complete.w36.manner.032"] = {
+		"Otters hold hands when they sleep. That's all I have by way of conversation.",
+		"So. Salt. Dear, isn't it, these days?",
+		"I have one story for company. It's about a badger, and it isn't fit for company.",
+	},
+	["cls.hunter.quest_complete.w36.manner.033"] = {
+		"I know forty birds by their call, and I've already lost the name of whoever sent me.",
+		"Faces slip, names slip. Gaits I keep: I could pick half the world out of a crowd by its hips.",
+	},
+	["cls.hunter.quest_complete.w36.manner.034"] = {
+		"tries to carry the weapon so that it looks like luggage.",
+		"turns with care, weapon and all, like someone steering a ladder past a potter's stall.",
+		"takes pains to point the weapon at no one, which among people is work in itself.",
+	},
+	["cls.hunter.quest_complete.w36.manner.035"] = {
+		"picks a burr from {g:his|her} sleeve, looks for somewhere proper to put it, and puts it back.",
+		"finds a small feather in {g:his|her} collar and hides it like evidence.",
+		"leaves behind a finished errand, two footprints and a beetle that seems to like it there.",
+	},
+	["cls.hunter.quest_complete.w36.manner.036"] = {
+		"listens to six things at once and answers the seventh.",
+		"sorts the noises into those that matter and those that are only people.",
+	},
+	["cls.hunter.quest_complete.w36.manner.037"] = {
+		"I said the whole of it without once looking at the ground. I looked everywhere else, mind.",
+		"My face is hot. It always catches up with me once the talking's over.",
+	},
+	["cls.hunter.quest_complete.w36.manner.038"] = {
+		"rehearses a farewell in a whisper and then uses a different one.",
+		"very nearly says something friendly, and attends to the lacing of one boot instead.",
+	},
+	["cls.hunter.quest_complete.w36.manner.039"] = {
+		"gives directions to someone, possibly {g:himself|herself}, for a place no one had asked about.",
+		"explains, quite unprompted, which berries to leave alone.",
+	},
+	["cls.hunter.quest_complete.w36.manner.040"] = {
+		"And never eat roots that smell of mice. That's free, whoever's listening.",
+		"Left at the split rock, never right. Nobody asked, I know. They ask later, and by then I've gone.",
+	},
+	["cls.hunter.quest_complete.w36.manner.041"] = {
+		"stands very straight, like a scarecrow with ambitions.",
+		"combs {g:his|her} sleeves with {g:his|her} fingers until they are presentable from a distance.",
+		"crouches out of habit, remembers how high up people keep their faces, and rises.",
+	},
+	["cls.hunter.quest_complete.w36.manner.042"] = {
+		"steps aside to let someone by. There is no one.",
+		"makes way for everybody, drafts included.",
+	},
+	["cls.hunter.quest_complete.w36.manner.043"] = {
+		"has a kind word for the nearest animal, even if it is a fly, and a short one for everything else.",
+		"bends to greet the smallest creature about, and only then sees to the occasion.",
+	},
+	["cls.hunter.quest_complete.w36.manner.044"] = {
+		"looks modest, or possibly seasick.",
+		"greets the idea of having done well as a mule greets a hat.",
+	},
+	["cls.hunter.quest_complete.w36.manner.045"] = {
+		"laughs a moment after the right one, and alone.",
+		"smiles at the wrong part, notices, and lets the smile find its own way home.",
+	},
+	["cls.hunter.quest_complete.w36.manner.046"] = {
+		"goes softly round the whole occasion, in case it is asleep.",
+		"lowers {g:his|her} voice for no reason, then raises it for no better one.",
+	},
+	["cls.hunter.quest_complete.w36.onward.001"] = {
+		"What do people do with a free hour? Sit? On purpose?",
+		"An empty hour. What's the trick to it?",
+	},
+	["cls.hunter.quest_complete.w36.onward.002"] = {
+		"tries idleness carefully, one foot first, like a cow at a strange ford.",
+		"settles down to do nothing, and is soon unpicking a perfectly good seam.",
+		"leans on the nearest thing to hand, gives it up, and looks for a strap to oil.",
+	},
+	["cls.hunter.quest_complete.w36.onward.003"] = {
+		"Cats are the ones to study for a free hour. As far as I can see, the secret is having no shame.",
+		"A lizard can do nothing for half a day and look busy. I'd pay for lessons.",
+		"Ten breaths of idleness, and already I'm checking buckles. Any cat would be ashamed of me.",
+	},
+	["cls.hunter.quest_complete.w36.onward.004"] = {
+		"To do: oil the straps, air the blanket, stare at nothing. I know myself. The straps will be beautiful.",
+		"I could mend the blanket. I could lie under it as it is. Hard choice; the hole's only big enough for one knee.",
+	},
+	["cls.hunter.quest_complete.w36.onward.005"] = {
+		"moves a horn button from one pocket to the other and pats it: all closed.",
+		"fishes out a horn button, gives it one polite look, and puts it away on the other side.",
+	},
+	["cls.hunter.quest_complete.w36.onward.006"] = {
+		"lets one strap out by a single hole, the way other folk take off a hat.",
+		"undoes a bit of knotted thong, pulls it smooth, and looks easier without the knot.",
+	},
+	["cls.hunter.quest_complete.w36.onward.007"] = {
+		"That's it, boots. Well done. You too, left one.",
+		"Stand easy, boots. I'll do the thinking for a bit.",
+		"Boots, that's the lot. Nobody squeaked, nobody leaked. Very proud.",
+	},
+	["cls.hunter.quest_complete.w36.onward.008"] = {
+		"I say the job's name once, in my head, and then no more. Otherwise it follows me about like a duckling.",
+		"Tell it plainly it's over, then walk. Never look round at a duckling or a finished job.",
+	},
+	["cls.hunter.quest_complete.w36.onward.009"] = {
+		"I always keep one crust back for when the job's done. It's the same as any other crust. It tastes promoted.",
+		"Job closed, crust allowed. My laws are few and mostly concern bread.",
+		"Time for the last-crust ceremony. No music, no guests. Some chewing.",
+	},
+	["cls.hunter.quest_complete.w36.onward.010"] = {
+		"murmurs a few words to {g:his|her} own boots, and appears to wait for the left one to answer.",
+		"knocks one heel against the other, twice, like a clerk stamping a page.",
+		"wipes a thumb across {g:his|her} belt buckle until it shines, and only then looks finished.",
+	},
+	["cls.hunter.quest_complete.w36.onward.011"] = {
+		"I owe myself a bath, an apology and a decent blanket. The blanket is the urgent part.",
+		"Of everybody I've kept waiting, I'm the one who grumbles least. That's how I fell so far behind with me.",
+	},
+	["cls.hunter.quest_complete.w36.onward.012"] = {
+		"'After this one,' I told myself, about a good many things. Now I can hear them all getting to their feet.",
+		"Everything I put off until this was done has formed an orderly line. The torn hood is first.",
+	},
+	["cls.hunter.quest_complete.w36.onward.013"] = {
+		"I promised myself a rest after this. I'm known to be bad at collecting.",
+		"I owe myself a favor now. I'll try to catch me in a good mood.",
+		"One bath, hot, owed to the bearer. The bearer's me.",
+	},
+	["cls.hunter.quest_complete.w36.onward.014"] = {
+		"Pay me in sleep, the dormouse kind, curled up with the door stopped. I'd sign for that.",
+		"A bear sleeps for months and people call it wise. I oversleep once and hear about it.",
+		"Sleep, now. Wages that nobody has ever managed to pay me short, except the fleas.",
+	},
+	["cls.hunter.quest_complete.w36.onward.015"] = {
+		"Whatever it pays, I'll take mine lying down.",
+		"A flat bit of floor, please. That's all.",
+		"I can sleep in a ditch, a hayloft or a saddle. Beds I have to practice.",
+	},
+	["cls.hunter.quest_complete.w36.onward.016"] = {
+		"blinks slowly, one lid after the other, like an owl kept up past its hour.",
+		"considers a corner with deep professional interest: dry, out of the draft, room for one.",
+		"yawns so wide that something in {g:his|her} hood comes loose.",
+	},
+	["cls.hunter.quest_complete.w36.onward.017"] = {
+		"Nothing holds me now. It's grand. There's also a draft.",
+		"Let a horse out and it runs to the far rail, then comes back to look at the stable. I'm at the rail.",
+		"Free to go anywhere. I do notice that nobody tells you which way.",
+	},
+	["cls.hunter.quest_complete.w36.onward.018"] = {
+		"Free as a stray, and fed about as often.",
+		"No orders, no list. Whom do I complain to?",
+		"Off the leash, then. Any advice?",
+	},
+	["cls.hunter.quest_complete.w36.onward.019"] = {
+		"has the lost look of a sled dog out of harness.",
+		"faces one way, then the other, politely, as if two roads had both spoken first.",
+		"stands very straight for a moment, the way a sapling does once the stake is gone.",
+	},
+	["cls.hunter.quest_complete.w36.onward.020"] = {
+		"Next time I ask first: where, how heavy, does it bite.",
+		"'What exactly do you mean by nearby?' I'm having that stitched on my hood.",
+		"New rule: questions, then yes. I give it until supper.",
+	},
+	["cls.hunter.quest_complete.w36.onward.021"] = {
+		"mouths the question that should have come at the start, and winces at how short it is.",
+		"rehearses a firm refusal, very softly, and gets the ending wrong.",
+	},
+	["cls.hunter.quest_complete.w36.onward.022"] = {
+		"Which way now? Wherever there's more sky than chimney.",
+		"Belt off first. Then the great decisions.",
+		"Somewhere with ducks. I haven't a reason.",
+	},
+	["cls.hunter.quest_complete.w36.onward.023"] = {
+		"puts the pack on, takes it off, moves one thing from top to bottom, and is satisfied.",
+		"stares at the pack. The pack, on this occasion, does not give in either.",
+		"presses every strap of the pack with one finger, left to right, like a roll call.",
+	},
+	["cls.hunter.quest_complete.w36.onward.024"] = {
+		"A poacher does the same work and has to hide it. I get to do it badly in full view.",
+		"Honest work. You can tell; my back aches and my conscience doesn't.",
+		"Nothing here I need to hide. Restful, that.",
+	},
+	["cls.hunter.quest_complete.w36.onward.025"] = {
+		"bends low, lays one broad palm to the ground, and says a short thanks to the Earth Mother.",
+		"hums two deep notes, the kind that carry a long way over the plains, and lets them go.",
+	},
+	["cls.hunter.quest_complete.w36.onward.026"] = {
+		"On the plains you stop when the kodo stops. I think the kodo has stopped.",
+		"A crumb for the ground before my own supper. It's only manners.",
+		"Walls make me bump into things. I'd like a horizon now.",
+	},
+	["cls.hunter.quest_complete.w36.onward.027"] = {
+		"says Elune's name so quietly that it might have been a yawn.",
+		"grows so still that a moth might settle, and seems to be putting something back in balance.",
+		"turns one long ear a little and listens, for the plain pleasure of it.",
+	},
+	["cls.hunter.quest_complete.w36.onward.028"] = {
+		"Nobody ever hurried an oak. I'll be along when I've finished sitting.",
+		"I'll think it over. It may take a tree or two.",
+		"The forest I'd like to see next is a very old one. They ask so little.",
+	},
+	["cls.hunter.quest_complete.w36.onward.029"] = {
+		"I said yes. Orcs keep that word short so it's easy to carry.",
+		"Honor's satisfied. My stomach has questions.",
+		"Hard country teaches you to sit when there's shade. So, I sit.",
+	},
+	["cls.hunter.quest_complete.w36.onward.030"] = {
+		"gives a grunt that, among orcs, would pass for a closing speech.",
+		"knocks some red dust out of a seam that has plainly been saving it.",
+	},
+	["cls.hunter.quest_complete.w36.onward.031"] = {
+		"flicks a crumb aside for whichever loa happened to be watching.",
+		"bargains under {g:his|her} breath with someone not visible, and by the look of it wins a little.",
+		"sways a moment to some slow island rhythm, knees loose, going nowhere at all.",
+	},
+	["cls.hunter.quest_complete.w36.onward.032"] = {
+		"Island folk say a favor floats. It be coming back one day, with barnacles.",
+		"Work's over, mon. Now the serious part: a nap.",
+		"A jungle never gave me a quiet hour. I don't know what to feed one.",
+	},
+	["cls.hunter.quest_complete.w36.onward.033"] = {
+		"That's one ale I owe myself, and I'm a terror for collecting.",
+		"A ram stops when it's had enough. A dwarf stops when there's ale.",
+		"Stubborn? I prefer thorough. Now, about that ale.",
+	},
+	["cls.hunter.quest_complete.w36.report.001"] = {
+		"reports in four words, considers them, and takes one back.",
+		"gives the whole account in the time it takes to buckle a strap.",
+		"boils the whole affair down to a sentence, and the sentence down to a verb.",
+	},
+	["cls.hunter.quest_complete.w36.report.002"] = {
+		"Asked for, done, handed in. If that's too long I can drop the middle.",
+		"Job's over. That's two words, and one of them is decoration.",
+	},
+	["cls.hunter.quest_complete.w36.report.003"] = {
+		"The heron reports to no one and eats regularly. I had to use whole sentences.",
+		"Two geese can settle a quarrel with one honk. I needed a beginning, a middle and an apology.",
+	},
+	["cls.hunter.quest_complete.w36.report.004"] = {
+		"People like a bit of color in a report. Mine comes out the shade of a wet sparrow.",
+		"A proper report has adjectives. I had one, 'heavy', and I was saving it.",
+		"How much detail is enough? A dog tells it all with one look at the cupboard.",
+	},
+	["cls.hunter.quest_complete.w36.report.005"] = {
+		"starts to speak and gets a croak any toad would be proud of; the second try comes out as words.",
+		"has to go and fetch {g:his|her} voice from wherever it was last put down.",
+		"coughs the rust off {g:his|her} voice, one word after the next.",
+	},
+	["cls.hunter.quest_complete.w36.report.006"] = {
+		"Was that my voice? It sounded like a gate nobody's oiled.",
+		"How loud is a talking voice meant to be? Mine is set for the far side of a gorge.",
+		"I'd swear my voice was deeper when I last used it.",
+	},
+	["cls.hunter.quest_complete.w36.report.007"] = {
+		"Too loud? My apologies. Usually there's a valley in between.",
+		"That was me whispering. The other voice is for calling across a lake.",
+	},
+	["cls.hunter.quest_complete.w36.report.008"] = {
+		"speaks so low that the words have to be leaned toward.",
+		"mutters the last part to {g:his|her} own collar, which takes it well.",
+	},
+	["cls.hunter.quest_complete.w36.report.009"] = {
+		"I slipped into the tone I keep for nervous mules. It calmed somebody down: me.",
+		"Low, slow, no sudden words. It works on mules, and I've yet to hear a mayor complain of it.",
+		"Halfway through I clicked my tongue. One doesn't, with people. I should write that somewhere.",
+	},
+	["cls.hunter.quest_complete.w36.report.010"] = {
+		"tells everything in good order, walks off, stops, comes back and adds the one thing that mattered.",
+		"is four steps away when the important part catches up with {g:him|her}.",
+		"gets to the end of the account and finds the beginning still in {g:his|her} pocket.",
+	},
+	["cls.hunter.quest_complete.w36.report.011"] = {
+		"Oh, and one more thing. It was the main thing, actually.",
+		"I've said it all, except the bit I told myself not to forget.",
+		"I told that from the tail forward. It's all there, it just needs turning round.",
+	},
+	["cls.hunter.quest_complete.w36.report.012"] = {
+		"Why did I mention the beetle? Nobody had asked about a beetle.",
+		"Of everything there was to say, I chose the snail.",
+		"I skipped how it was done and described a mushroom at length. A fine mushroom, mind.",
+	},
+	["cls.hunter.quest_complete.w36.report.013"] = {
+		"lingers fondly over a detail no one could need: which of two crows was the elder.",
+		"skips the work itself and describes a gatepost with great exactness.",
+	},
+	["cls.hunter.quest_complete.w36.report.014"] = {
+		"Seven. Nobody asked, I know. But if the question comes, it's seven.",
+		"Not poisonous. People generally get round to asking.",
+		"The answer's no. I like to have it ready before the question turns up.",
+	},
+	["cls.hunter.quest_complete.w36.report.015"] = {
+		"has ink on one thumb, and soon on an eyebrow as well.",
+		"looks at the smudge on {g:his|her} fingers, trying to work out what animal left it.",
+		"wipes an inky finger on {g:his|her} sleeve and now owns an inky sleeve.",
+	},
+	["cls.hunter.quest_complete.w36.report.016"] = {
+		"Ink. It gets on me even when I stand well back from it.",
+		"Pine pitch comes off my hands with butter and ash. What gets off ink?",
+		"A cuttlefish only uses ink when it's frightened. I begin to understand clerks.",
+	},
+	["cls.hunter.quest_complete.w36.report.017"] = {
+		"That's my signature. The smudge is the other one.",
+		"Where does my name go? If there's no line for it, all the better.",
+	},
+	["cls.hunter.quest_complete.w36.report.018"] = {
+		"Sealing wax: bees work themselves ragged so that a letter can look important.",
+		"A badger marks its border and walks off. People need wax, a ribbon and someone to hold the candle.",
+	},
+	["cls.hunter.quest_complete.w36.report.019"] = {
+		"eases {g:his|her} weight onto one leg, like a horse that has stopped expecting trouble.",
+		"unfolds by about an inch, now that the matter is closed.",
+		"stops counting the ways out, or at least stops moving {g:his|her} lips while doing it.",
+	},
+	["cls.hunter.quest_complete.w36.report.020"] = {
+		"leaves, returns, picks up what was left behind, and leaves a second time with less dignity.",
+		"turns round after a dozen steps, having gone off with everything except {g:his|her} own pack.",
+		"comes back for something, can't recall what, and makes a show of having wanted a look around.",
+	},
+	["cls.hunter.quest_complete.w36.report.021"] = {
+		"Leaving now would be rude, and staying could turn into supper. Rude it is.",
+		"A fox is out of the henhouse before the hen finishes her sentence. There's a lesson there, in timing or in shame.",
+		"Was that the end, or just a silence? I'm never sure, so my hand's already on the strap.",
+	},
+	["cls.hunter.quest_complete.w36.report.022"] = {
+		"Forgot my... no, it's here. Carry on.",
+		"I was leaving, I know. Pretend I've left.",
+		"Just the pack, and then I'm really going.",
+	},
+	["cls.hunter.quest_complete.w36.report.023"] = {
+		"starts a sentence with 'so', ends it with 'anyway', and leaves the middle to the imagination.",
+		"loses a sentence halfway, waits for it a little, and goes on without.",
+	},
+	["cls.hunter.quest_complete.w36.report.024"] = {
+		"signs with something that could be a name or the footprint of a finch.",
+		"makes {g:his|her} mark, blows on it, and seems alarmed at how permanent it looks.",
+	},
+	["cls.hunter.quest_complete.w36.report.025"] = {
+		"holds anything with writing on it by one corner, the way one holds a crab.",
+		"reads every written word within reach, lips moving, and appears to believe about half.",
+	},
+	["cls.hunter.quest_complete.w36.report.026"] = {
+		"takes one step, then a better one, then several quick ones in a row: the business is over.",
+		"walks off at a pace carefully chosen not to look like running.",
+	},
+	["cls.hunter.quest_complete.w36.report.027"] = {
+		"checks the report against what really took place, and finds the two at least on nodding terms.",
+		"repeats the last word of the account, to hear whether it will bear weight.",
+	},
+	["cls.hunter.quest_complete.w36.report.028"] = {
+		"hands the matter in but is slow to let go, like a dog with a stick it had agreed to give up.",
+		"gives up the errand with both hands, to make certain it has been given.",
+	},
+	["cls.hunter.quest_complete.w36.report.029"] = {
+		"I'd give it nine out of ten. I've taken off a point for modesty.",
+		"Flawless. I'll stop there, because the next bit has flaws in it.",
+	},
+	["cls.hunter.quest_complete.w36.report.030"] = {
+		"Odd, to stand in plain view and say what I've done. There are trades where you'd be running by now.",
+		"Among poachers there's a rule: never explain, never go back. I've just done both.",
+	},
+	["cls.hunter.quest_complete.w36.report.031"] = {
+		"gives the answer in paces, then tries to work out what that comes to in words.",
+		"explains the matter with a pebble, a strap and a crust. The crust comes out of it best.",
+	},
+	["cls.hunter.quest_complete.w36.report.032"] = {
+		"Wolves queue for their dinner too. There's just more biting.",
+		"I can outwait a lizard on a warm stone. A clerk beats me every time.",
+	},
+	["cls.hunter.quest_complete.w36.report.033"] = {
+		"waits for some sign that it is all right to go, and settles for the lack of one.",
+		"stays a moment longer, in case there is a part that people do here and nobody mentioned.",
+		"looks around for whatever is done next in such cases, finds nothing, and brightens.",
+	},
+	["cls.hunter.quest_complete.w36.why.001"] = {
+		"I said yes before I'd got to the end of it. A trout has more restraint with a fly.",
+		"Halfway through the asking, my head was already going up and down.",
+		"Trout look a feather over before they bite. I could learn something from trout.",
+	},
+	["cls.hunter.quest_complete.w36.why.002"] = {
+		"I took it hoping for a bit of fresh air. Results vary.",
+		"My reasons? There might have been a walk in it.",
+	},
+	["cls.hunter.quest_complete.w36.why.003"] = {
+		"No one pushed me. I looked at the job the way a crow looks at a buckle, and that was that.",
+		"It had something shiny about it, I think. I'm no better than a crow.",
+		"Crows don't need buckles either. They still go home with one.",
+	},
+	["cls.hunter.quest_complete.w36.why.004"] = {
+		"I can give three sensible reasons for taking it. The true one is that I can't hear a rustle and leave it alone.",
+		"Something rustled and I went to look. Put a better word on it if you like: duty, kindness, work.",
+	},
+	["cls.hunter.quest_complete.w36.why.005"] = {
+		"Between four walls I'll agree to anything that has a door at the end of it.",
+		"Keep me indoors long enough and I'll volunteer. For what? Doesn't matter.",
+		"I'd said yes before I noticed. It's roofs. They press on the judgment.",
+	},
+	["cls.hunter.quest_complete.w36.why.006"] = {
+		"Some people have dice. I have 'leave it with me'.",
+		"It starts with one favor. Before long you're walking past other people's fences, hoping for a loose rail.",
+		"I could stop being useful whenever I liked. I've simply never liked.",
+	},
+	["cls.hunter.quest_complete.w36.why.007"] = {
+		"Leave a sheepdog without sheep and it'll herd the hens. I've started looking at hens.",
+		"I know that sort of dog: no flock, so it rounds up the children. Same trouble, fewer fleas.",
+	},
+	["cls.hunter.quest_complete.w36.why.008"] = {
+		"Nobody mention a broken fence to me. I mean it. Which way is it leaning?",
+		"I'm not taking any more on. How big a hole, exactly?",
+		"I've finished with other people's leaks. Unless it's a small one.",
+	},
+	["cls.hunter.quest_complete.w36.why.009"] = {
+		"Being needed is honey, and I know what a bear will put up with for honey. The stings come later.",
+		"Give me one 'could you', warm from the comb, and I forget every bee there ever was.",
+	},
+	["cls.hunter.quest_complete.w36.why.010"] = {
+		"looks around for something else that needs mending, with both hands half out already.",
+		"tightens a buckle that was tight, and has to be stern with {g:his|her} own hands.",
+		"tucks both thumbs in {g:his|her} belt, where they can't volunteer for anything.",
+	},
+	["cls.hunter.quest_complete.w36.why.011"] = {
+		"There's a piece of this nobody gave me. It's going to sit in my head like a burr in a sleeve.",
+		"One small thing didn't fit, and it's walking along with me now. I can feel it at every step.",
+	},
+	["cls.hunter.quest_complete.w36.why.012"] = {
+		"I've one question left over. It'll keep. It'll have to.",
+		"There was something I meant to ask. Too late, so I'll make up an answer I like.",
+	},
+	["cls.hunter.quest_complete.w36.why.013"] = {
+		"Feathers, a scuffle, a gap in the hedge: I find the middles of stories all the time. I ought to be used to missing the end.",
+		"What becomes of it now, on the other side? A fox never sends word either.",
+		"I'll never hear how this one turned out. Put it with the fox, the two crows and the single boot.",
+	},
+	["cls.hunter.quest_complete.w36.why.014"] = {
+		"goes on chewing at some question the way a cow works on her second dinner.",
+		"begins a question, finds nobody it belongs to, and swallows it.",
+	},
+	["cls.hunter.quest_complete.w36.why.015"] = {
+		"Why that, why then, why me. Three questions, and nobody home at any of them.",
+		"Theories so far: a wager, an inheritance, a very stubborn pig. I'm leaning toward the pig.",
+		"Someone knows what it was all for. I hope they're enjoying it.",
+	},
+	["cls.hunter.quest_complete.w36.why.016"] = {
+		"It looked right from where I stood. I know better than most how much a few paces to the left can change.",
+		"I'd like to walk round to the far side of it and see whether it's still a good deed from there.",
+	},
+	["cls.hunter.quest_complete.w36.why.017"] = {
+		"Ask a shepherd, ask a wolf: two fine answers about what's right. Nobody ever brings me the sheep's.",
+		"Was it right? The shepherd says yes. I wonder who else I ought to have asked.",
+		"Every fence does somebody good and spoils somebody's supper. I only hear from the one side.",
+	},
+	["cls.hunter.quest_complete.w36.why.018"] = {
+		"If that was a mistake, I'd like to hear soon, while I can still undo it.",
+		"I did what was asked. Whether it should've been asked is above my wages.",
+	},
+	["cls.hunter.quest_complete.w36.why.019"] = {
+		"stands with the weight kept back on one heel, like somebody on a pond that has not made its mind up.",
+		"looks down at {g:his|her} hands, front and then back, like a trader shown a coin from far away.",
+	},
+	["cls.hunter.quest_complete.w36.why.020"] = {
+		"Moving one stone lets the light in on a whole town of beetles. I hope I put everybody back.",
+		"I try to leave things so that a wren could come back to them. I can't swear I did.",
+		"Who was living quite happily in that trouble before I cleared it up? Something always is.",
+	},
+	["cls.hunter.quest_complete.w36.why.021"] = {
+		"Unload a mule and it goes on walking wide for a while, out of respect for the baskets. I'm doing it now.",
+		"My back hasn't been told yet. It's still leaning into something.",
+	},
+	["cls.hunter.quest_complete.w36.why.022"] = {
+		"I keep feeling for the thing I had to remember. It's gone, and my head goes on patting its pockets.",
+		"What was I minding? Nothing. How odd.",
+		"Some corner of me is still on watch. I'd relieve it if I knew which corner.",
+	},
+	["cls.hunter.quest_complete.w36.why.023"] = {
+		"walks in a small circle, finds there is no reason for it, and looks rather taken with that.",
+		"puts a foot down harder than needed, like a person who expected one more step.",
+		"has a spring in {g:his|her} heel for two paces, then remembers {g:his|her} reputation.",
+	},
+	["cls.hunter.quest_complete.w36.why.024"] = {
+		"I've a feeling I left something behind. It may have been the worry. Don't run after me with it.",
+		"If you find a worry lying about, about so big, it isn't mine anymore.",
+	},
+	["cls.hunter.quest_complete.w36.why.025"] = {
+		"Take the bell off a cow and she'll stand there a while, listening for herself.",
+		"Something's stopped clanking at my neck. I keep turning round to see who left.",
+		"It's quiet where the job used to be. Like the pasture once the bells have gone down the hill.",
+	},
+	["cls.hunter.quest_complete.w36.why.026"] = {
+		"Learned this time: which of my buckles clicks. It's been telling on me to every deer in the world.",
+		"I came out of it knowing one more thing about door hinges than I did. Where do I hand that in?",
+	},
+	["cls.hunter.quest_complete.w36.why.027"] = {
+		"Ask me what I learned. No? It's about geese. Still no?",
+		"I've learned something useless and I'd like to tell somebody.",
+	},
+	["cls.hunter.quest_complete.w36.why.028"] = {
+		"Every job leaves me one scrap of knowledge nobody ordered. The packrat in me finds room.",
+		"What folk mean by 'nearby': anything from a stone's throw to a change of boots. I'm keeping a list.",
+		"The less folk know the way, the farther they stick the arm out. That one I got for free.",
+	},
+	["cls.hunter.quest_complete.w36.why.029"] = {
+		"repeats something new under {g:his|her} breath, so as not to lose it before the next stop.",
+		"measures something small between two fingers, compares it with a memory, and is pleased.",
+	},
+	["cls.hunter.quest_complete.w36.why.030"] = {
+		"I never want thanks. I just like to see it go by, like a deer I wasn't going to shoot anyway.",
+		"Not wanting thanks takes more attention than I expected. I keep checking how much I don't want it.",
+	},
+	["cls.hunter.quest_complete.w36.why.031"] = {
+		"No thanks, please. I'd only have to find a face to put behind it.",
+		"Thanks? No, no. I'd have refused beautifully, mind you.",
+	},
+	["cls.hunter.quest_complete.w36.why.032"] = {
+		"waits a little, for nothing in particular, and then picks up the pack rather briskly.",
+		"grows visibly shy at a kindness nobody has yet offered.",
+	},
+	["cls.hunter.quest_complete.w36.why.033"] = {
+		"The cuckoo gets announced by everybody. Ask when they last heard a treecreeper. I know which I am.",
+		"I'd hate a fuss. A very small fuss, though, held at a distance, with a door nearby?",
+		"I slip off before the kind words, and then wonder all the way what they'd have been.",
+	},
+	["cls.hunter.quest_complete.w36.why.034"] = {
+		"A hole in a fence tells you where it is. Most of what ails people, you have to walk all round them to find.",
+		"I like work with edges: this much rope, that much wall, home.",
+		"Give me a blocked stream over a sulking cousin, any time. You can see what's in a stream.",
+	},
+	["cls.hunter.quest_complete.w36.why.035"] = {
+		"Give me trouble with a front end and a back end. It's the round sort I can't get hold of.",
+		"Leaks, gaps, things up trees: gladly. Feelings: ask next door.",
+	},
+	["cls.hunter.quest_complete.w36.why.036"] = {
+		"Turn up in an odd spot for no reason and folk stare. Say you're on a job and they hold the ladder.",
+		"A badger has to dig to get its nose into things. I just say someone sent me.",
+		"Half of why I take these: a job is a pass to go and look behind things.",
+	},
+	["cls.hunter.quest_complete.w36.why.037"] = {
+		"I'd have poked my nose in anyway. The job was just better manners.",
+		"Was it work? I'd have called it snooping with permission.",
+		"I'll say it softly: I only wanted a look.",
+	},
+	["cls.hunter.quest_complete.w36.why.038"] = {
+		"Without errands I'd be a person on a stump with opinions. I've met a few. They wave.",
+		"If nobody ever asked, where would I go? I'd like to think far. I suspect as far as breakfast.",
+		"Take away the errands and what's left? Good boots, some knots, a fair imitation of a duck.",
+	},
+	["cls.hunter.quest_complete.w36.why.039"] = {
+		"There's someone I'd like to be mistaken for. That one wouldn't have grumbled. I did get the rest right.",
+		"A stick insect pretends so well that the bush believes it. I'm trying that with kindness.",
+		"I did it the way a decent sort would. If I keep that up, who could tell the difference?",
+	},
+	["cls.hunter.quest_complete.w36.why.040"] = {
+		"I'm not kind. I'm bad at walking off. Folk may mix the two up.",
+		"Don't go telling people I'm nice. They'll bring me kittens.",
+	},
+	["cls.hunter.quest_complete.w36.why.041"] = {
+		"The Earth Mother gives, and I've never heard her ask what it's for. I ask too much, I think, for somebody this size.",
+		"Nothing should go to waste, and that goes for work. There must be a use for the tired part too.",
+	},
+	["cls.hunter.quest_complete.w36.why.042"] = {
+		"A long memory keeps every favor I ever did. The reasons, somehow, it lets fall.",
+		"I have watched acorns become shade. One would think I could wait to hear how an errand turns out.",
+		"Was it right? I'll ask myself once more when the saplings are tall. I can afford slow answers.",
+	},
+	["cls.hunter.quest_complete.w36.why.043"] = {
+		"Orcs crossed a sea and started over with what they could carry. I can start over after one errand.",
+		"A people that had to build from bare red ground doesn't laugh at small jobs. Somebody fetched the first bucket, too.",
+	},
+	["cls.hunter.quest_complete.w36.why.044"] = {
+		"The loa want something up front. For this job nobody asked me a thing. I keep feeling for what's missing.",
+		"Maybe some spirit liked what I did. Maybe it's only being polite till it names its price.",
+	},
+	["cls.hunter.quest_complete.w36.why.045"] = {
+		"A chisel rings different when the stone's ready. Errands never ring. I just have to stop and hope.",
+		"I'd have done it over until it sat level, asked or not. That's the dwarf in me, and the dwarf in me is most of me.",
+	},
+	["cls.hunter.victory.w36.aim.001"] = {
+		"I'd planned for something that goes left. I'd love to meet it someday.",
+		"My plan needed everything to stand exactly where I'd put it.",
+		"Everything went right except the left.",
+	},
+	["cls.hunter.victory.w36.aim.002"] = {
+		"goes looking for the spot where the plan gave out. It isn't far.",
+		"finds the place where the plan stopped working, and walks respectfully round it.",
+	},
+	["cls.hunter.victory.w36.aim.003"] = {
+		"Mayflies get a whole day. My plan would have envied them.",
+		"That plan died very young.",
+		"Poor plan. It had its whole life ahead of it.",
+	},
+	["cls.hunter.victory.w36.aim.004"] = {
+		"The second idea was better. It always is, and I never start with it.",
+		"Why does the bad idea always get here first?",
+		"Second idea first. Must try that.",
+	},
+	["cls.hunter.victory.w36.aim.005"] = {
+		"A lovely plan, if you're fighting a fence post.",
+		"Which part was the plan? The part before anything moved.",
+		"It worked beautifully in my head.",
+	},
+	["cls.hunter.victory.w36.aim.006"] = {
+		"Never where it is. Where it's about to be. Which means I guess for a living.",
+		"Where will it be next? Ask me that all day long and call it a trade.",
+		"I'm paid to guess where things will go.",
+	},
+	["cls.hunter.victory.w36.aim.007"] = {
+		"A frog puts its tongue where the fly is going to be. No schooling, no sums, and it eats.",
+		"Frogs never do the sums. I do them, and get them wrong.",
+		"Just be the frog.",
+	},
+	["cls.hunter.victory.w36.aim.008"] = {
+		"Be at the door before they open it. That's aiming.",
+		"Mind the next step, never this one.",
+		"It's like catching a plate. You don't reach for the shelf.",
+	},
+	["cls.hunter.victory.w36.aim.009"] = {
+		"studies a bit of empty air where something ought to have been, a moment later.",
+		"follows an imagined line with the eyes, well past the place where it ended.",
+		"stares hard at nothing, slightly to the left of it.",
+	},
+	["cls.hunter.victory.w36.aim.010"] = {
+		"I blinked, and I have the feeling it was the good part.",
+		"A blink is short. I'm told a great deal happens in there.",
+		"What did I miss while I was blinking?",
+	},
+	["cls.hunter.victory.w36.aim.011"] = {
+		"Owls have one lid for blinking and another for sleeping. I was issued the cheap pair.",
+		"An owl would have kept its eyes open for that. An owl has better lids.",
+	},
+	["cls.hunter.victory.w36.aim.012"] = {
+		"blinks a dozen times in a row, having saved them all up.",
+		"catches up on the blinking.",
+		"blinks like someone paying off a debt in small coins.",
+	},
+	["cls.hunter.victory.w36.aim.013"] = {
+		"Those aren't tears. That's what staring costs.",
+		"I'm not moved. I forgot to blink.",
+		"Something in my eye. The whole fight.",
+	},
+	["cls.hunter.victory.w36.aim.014"] = {
+		"The best thing I did in there was an accident. How does one practice an accident?",
+		"I'd like to do that again, if I ever find out what it was.",
+		"Happy accidents: I seem to be getting better at them.",
+	},
+	["cls.hunter.victory.w36.aim.015"] = {
+		"A lucky bounce only helps whoever's standing near it. I was standing near it.",
+		"Skill? A bounce. But what a bounce.",
+		"Bless that bounce.",
+	},
+	["cls.hunter.victory.w36.aim.016"] = {
+		"A gull drops a shell on a rock until something gives. There are finer methods. I don't own any.",
+		"Drop it till it cracks. Gulls call that a method, and so do I.",
+		"The gull's way: repeat until it breaks.",
+	},
+	["cls.hunter.victory.w36.aim.017"] = {
+		"goes over the lucky part twice and still can't see how it was done.",
+		"tries to work out the lucky part, gives up, and looks pleased anyway.",
+	},
+	["cls.hunter.victory.w36.aim.018"] = {
+		"My hands had it settled while my head was still reading the question.",
+		"The hands knew. Nobody told me.",
+		"Hands first. The head turned up later, with opinions.",
+	},
+	["cls.hunter.victory.w36.aim.019"] = {
+		"How did I do that? Ask the hands. I only carry them about.",
+		"Talk to my thumbs. They were there.",
+		"My hands won't say a word about it.",
+	},
+	["cls.hunter.victory.w36.aim.020"] = {
+		"looks at {g:his|her} own hands as one looks at hired help that turned out well.",
+		"regards both thumbs with new respect.",
+		"gives each hand a small, private salute.",
+	},
+	["cls.hunter.victory.w36.aim.021"] = {
+		"Think about how you go down stairs and you'll fall down them. Same with fingers.",
+		"Thumbs do their best work unwatched.",
+		"Don't watch the thumbs.",
+	},
+	["cls.hunter.victory.w36.aim.022"] = {
+		"One foot comes off the ground when I concentrate. I don't know where it thinks it's going.",
+		"When I concentrate I stand like a stork. One day someone will tell me.",
+		"Foot down. Down, I said.",
+	},
+	["cls.hunter.victory.w36.aim.023"] = {
+		"Left foot, behave.",
+		"Feet first, I always say. Mine never listen.",
+		"Bad habits fit better than boots.",
+	},
+	["cls.hunter.victory.w36.aim.024"] = {
+		"looks down, finds both feet pointing different ways, and corrects one.",
+		"moves the back foot a hand's width, to where it should have been all along.",
+	},
+	["cls.hunter.victory.w36.aim.025"] = {
+		"The tip of my tongue comes out when I aim. I've known for a while. I tell no one.",
+		"Tongue out, again. I hope it looked fierce.",
+		"Tongue in. It doesn't help the aim.",
+	},
+	["cls.hunter.victory.w36.aim.026"] = {
+		"No marks are given for this. I'd still like to know mine.",
+		"Thank goodness nobody grades this.",
+		"Six out of ten. Seven, from a distance.",
+	},
+	["cls.hunter.victory.w36.aim.027"] = {
+		"The flourish cost me. Next time, a smaller flourish.",
+		"Less flourish. Some, but less.",
+	},
+	["cls.hunter.victory.w36.aim.028"] = {
+		"A peacock can't run in its good clothes. Worth recalling, next time I feel like a flourish.",
+		"Showing off is a long tail: splendid, until you have to turn round in a hurry.",
+	},
+	["cls.hunter.victory.w36.aim.029"] = {
+		"Seen from the right, that was magnificent. Don't stand on the left.",
+		"But did it look good?",
+		"Admire the ending. The rest is under repair.",
+	},
+	["cls.hunter.victory.w36.aim.030"] = {
+		"poses for a portrait nobody is painting.",
+		"strikes the stance that would have suited the best moment of it, somewhat late.",
+		"holds a very fine pose until one knee objects.",
+	},
+	["cls.hunter.victory.w36.aim.031"] = {
+		"Threshers swing in turn, and whoever loses the beat gets a flail in the ear. Somewhere in there I lost it, and ducked.",
+		"Like threshing: keep the beat, or keep your head low.",
+	},
+	["cls.hunter.victory.w36.aim.032"] = {
+		"Pull, breathe, pull. It's like rowing, on a lake that argues.",
+		"Like rowing, with a ruder lake.",
+	},
+	["cls.hunter.victory.w36.aim.033"] = {
+		"With a long saw you only ever pull. Push, and it buckles. I keep pushing.",
+		"Don't push the saw. How many times? Don't push the saw.",
+	},
+	["cls.hunter.victory.w36.aim.034"] = {
+		"goes on swaying to a beat that has already stopped.",
+		"keeps time a little longer with something that is over.",
+	},
+	["cls.hunter.victory.w36.aim.035"] = {
+		"This weapon leans a little to the right. So do I. It's a good marriage.",
+		"I had a word with the weapon. It blames me.",
+	},
+	["cls.hunter.victory.w36.aim.036"] = {
+		"I checked the weapon. It isn't the weapon.",
+		"The weapon is perfectly sound. I'd hoped for better news.",
+	},
+	["cls.hunter.victory.w36.aim.037"] = {
+		"A swallow corrects itself all the way to the nest. From below it looks like one clean line.",
+		"From far enough off, a row of corrections passes for grace.",
+	},
+	["cls.hunter.victory.w36.aim.038"] = {
+		"My hand was true when it counted. The rest is sawdust.",
+		"True, when it had to be.",
+	},
+	["cls.hunter.victory.w36.aim.039"] = {
+		"looks pleased about something very small and very technical.",
+		"allows one corner of {g:his|her} mouth a moment of professional pride.",
+	},
+	["cls.hunter.victory.w36.aim.040"] = {
+		"All these fights, and my left elbow is still a stranger.",
+		"Years of practice, and the elbow still does as it pleases.",
+	},
+	["cls.hunter.victory.w36.aim.041"] = {
+		"does the whole movement over in miniature, using only the wrist.",
+		"repeats one gesture, smaller and better.",
+		"corrects one wrist, for the record.",
+	},
+	["cls.hunter.victory.w36.fallen.001"] = {
+		"A plover fakes a broken wing to lead you off her eggs. A wren just shouts. What did you have behind you, to be worth all this?",
+		"What were you standing in front of?",
+		"Was there a nest in it somewhere? Not a real one. The thing one would fight for.",
+	},
+	["cls.hunter.victory.w36.fallen.002"] = {
+		"Keep your patch. I'm leaving it as I found it, or nearly.",
+		"If this was your spot, you can have it. I was never going to stay.",
+		"Your spot? All yours. I'm off.",
+	},
+	["cls.hunter.victory.w36.fallen.003"] = {
+		"backs away from the spot the other held so dearly, as one backs out of somebody's vegetable patch.",
+		"gives the fallen its own ground back.",
+	},
+	["cls.hunter.victory.w36.fallen.004"] = {
+		"Jays have one shriek for a fox and another for a cat. I wonder which noise meant me.",
+		"It must have had a sound for me. I'd like to know how rude it was.",
+		"What was its word for me?",
+	},
+	["cls.hunter.victory.w36.fallen.005"] = {
+		"Seen from its side I was a smell of leather that turned up and wouldn't leave.",
+		"To that one, I was bad weather with boots on.",
+	},
+	["cls.hunter.victory.w36.fallen.006"] = {
+		"Wherever you end up, tell it your way. All I ask is that you make me taller.",
+		"In your version, make me taller.",
+		"Go on and exaggerate. I certainly will.",
+	},
+	["cls.hunter.victory.w36.fallen.007"] = {
+		"A name would have been handy. I had to make do with 'oi'.",
+		"And you are? Were, I mean.",
+		"No introductions, then. A bit late to start, I suppose.",
+	},
+	["cls.hunter.victory.w36.fallen.008"] = {
+		"It's down and I'm still angry, like a dog that goes on barking at the gate after the cart has passed.",
+		"The cart has gone by. Stop barking at the gate.",
+		"Still angry. At what, exactly? The gate?",
+	},
+	["cls.hunter.victory.w36.fallen.009"] = {
+		"kicks at nothing in particular, misses, and is now angry about two things.",
+		"glares at the air, for want of a face.",
+	},
+	["cls.hunter.victory.w36.fallen.010"] = {
+		"I'm no good at this part. Animals don't expect it of me.",
+		"This is where people say something, isn't it?",
+		"Words. No. I haven't got any.",
+	},
+	["cls.hunter.victory.w36.fallen.011"] = {
+		"A fox doesn't make speeches over it. A magpie does, and who ever thought better of a magpie?",
+		"Do as the fox does: one look, and off.",
+	},
+	["cls.hunter.victory.w36.fallen.012"] = {
+		"looks for a word the way one pats every pocket for a key.",
+		"starts to say something, finds nobody home, and scratches {g:his|her} chin instead.",
+		"says nothing, twice.",
+	},
+	["cls.hunter.victory.w36.fallen.013"] = {
+		"A heron at least gives you a look before it stabs. Learn from herons.",
+		"Herons have better manners than you, and herons are dreadful.",
+		"Herons spoiled me.",
+	},
+	["cls.hunter.victory.w36.fallen.014"] = {
+		"I've shared a ferry with worse company than you. Not often.",
+		"As company goes, I'd put you a little above wet socks.",
+		"Frankly? There are politer nettles.",
+	},
+	["cls.hunter.victory.w36.fallen.015"] = {
+		"There was a lean to it, always the same way. I was just getting fond of that lean.",
+		"It leaned a little. So do I, tired.",
+		"I'd know that stance anywhere, and it's no use to me now.",
+	},
+	["cls.hunter.victory.w36.fallen.016"] = {
+		"stands for a moment just as the other stood, to learn what it had been looking at.",
+		"tries on the other's stance. It pinches.",
+	},
+	["cls.hunter.victory.w36.fallen.017"] = {
+		"A good spot never stays empty. Before long something else will be standing where it stood, just as sure of itself.",
+		"I hope the next one is friendlier.",
+		"The place will have a new owner soon. Places do.",
+	},
+	["cls.hunter.victory.w36.fallen.018"] = {
+		"Its fleas will miss it, supposing it was the kind of thing that has fleas.",
+		"Who'd miss a wasp? Another wasp, I suppose.",
+		"Even a wasp must have somebody.",
+	},
+	["cls.hunter.victory.w36.fallen.019"] = {
+		"waits a little, in case someone comes to ask after the fallen.",
+		"listens for a step that might belong to a friend of the fallen, and seems half ready to explain.",
+	},
+	["cls.hunter.victory.w36.fallen.020"] = {
+		"I'd give a good pair of boots for half that stubbornness, on a long climb.",
+		"With half that stubbornness I'd never turn back on a hill.",
+		"It had more stubborn in it than I have. Annoying, really.",
+	},
+	["cls.hunter.victory.w36.fallen.021"] = {
+		"I've pulled up thistles that argued less.",
+		"You'd have made a splendid thistle.",
+		"Nettles and you. Same school.",
+	},
+	["cls.hunter.victory.w36.fallen.022"] = {
+		"Like a bramble: small thorns, no sense, and it won't let go of your sleeve. I've a soft spot for brambles.",
+		"All thorns, no sense. I like brambles.",
+	},
+	["cls.hunter.victory.w36.fallen.023"] = {
+		"Stags bellow, lock horns, shove each other about, and one of them goes home sulking. Why couldn't this go like that?",
+		"Stags know how to lose and leave. I wish it were catching.",
+		"One of the two could have gone home sulking.",
+	},
+	["cls.hunter.victory.w36.fallen.024"] = {
+		"Bears back off when I clap my hands. Bears!",
+		"You were meant to back off. Everything with any sense backs off.",
+	},
+	["cls.hunter.victory.w36.fallen.025"] = {
+		"stands near the fallen like a guest at a wake who knew nobody.",
+		"hovers, as shy people do at funerals.",
+	},
+	["cls.hunter.victory.w36.fallen.026"] = {
+		"clicks {g:his|her} tongue softly, as to a nervous horse, at something past being nervous.",
+		"makes a low, soothing noise, rather late to soothe anyone.",
+		"speaks gently. It's a little late for that.",
+	},
+	["cls.hunter.victory.w36.fallen.027"] = {
+		"moves {g:his|her} pack a little further off, to give the fallen some room.",
+		"shifts a strap that was lying across the fallen, gently, as off a sleeper.",
+	},
+	["cls.hunter.victory.w36.fallen.028"] = {
+		"looks at what fell like a cook at a burned pot: no use being angry, and a little angry.",
+		"frowns as at a knot that had to be cut.",
+	},
+	["cls.hunter.victory.w36.fallen.029"] = {
+		"Given the choice, I'd have watched it from a hill with an apple in my hand, and gone away with something to tell.",
+		"I'd sooner have watched it from a hill, with an apple.",
+		"Better seen from far off. Most things are.",
+	},
+	["cls.hunter.victory.w36.fallen.030"] = {
+		"Anything that cross usually has a thorn in it somewhere. I'd have liked to find the thorn.",
+		"I'd bet on a thorn. It often is.",
+		"A thorn, a tooth, a hard bed. Tempers start small.",
+	},
+	["cls.hunter.victory.w36.fallen.031"] = {
+		"Every animal has a favorite stone, or a branch, or a puddle. One of those has lost its owner.",
+		"Whose favorite stone is it now?",
+	},
+	["cls.hunter.victory.w36.fallen.032"] = {
+		"Its kind will manage. This one won't, and this one is what I'm looking at.",
+		"There'll be others like it. Not with that particular temper.",
+		"Plenty more like it? Like it, yes. It, no.",
+	},
+	["cls.hunter.victory.w36.fallen.033"] = {
+		"With animals I can guess: hunger, young ones, a sore tooth. People go and have opinions.",
+		"Hunger I'd have understood. I suspect an opinion.",
+		"People. Give me a badger with a toothache.",
+	},
+	["cls.hunter.victory.w36.fallen.034"] = {
+		"You had words, I suppose. One would have been plenty.",
+		"A word would have done. Even a rude one.",
+		"Badgers can't explain themselves. What was your excuse?",
+	},
+	["cls.hunter.victory.w36.fallen.035"] = {
+		"shuffles from one foot to the other, as near any stranger, fallen or not.",
+		"is shy even of a stranger lying down.",
+	},
+	["cls.hunter.victory.w36.fallen.036"] = {
+		"Maybe there's a pot on a fire somewhere, and someone will put the lid back on, first annoyed, then not annoyed at all.",
+		"Who puts the lid back on your pot now?",
+	},
+	["cls.hunter.victory.w36.fallen.037"] = {
+		"A piece of the world stood up, lost its temper and lay down. Whom do I thank for that?",
+		"Does one thank a landslide?",
+	},
+	["cls.hunter.victory.w36.fallen.038"] = {
+		"Nothing to bury, nothing to salt. You're the tidiest of the lot.",
+		"Go back to being scenery. You were good at it.",
+		"No grave for you. Whatever you were made of is home already.",
+	},
+	["cls.hunter.victory.w36.fallen.039"] = {
+		"A long memory is a crowded house. I'll find it a place by the window.",
+		"Move over, whoever is in there already. There's one more to remember.",
+	},
+	["cls.hunter.victory.w36.fallen.040"] = {
+		"Orcs got to start over, with red dust for a floor. This one won't. It sits badly with me.",
+		"Starting over is a gift, red dust and all. I had no such gift to give.",
+	},
+	["cls.hunter.victory.w36.fallen.041"] = {
+		"A ram on a ledge gives way sooner than you did. Where rams come from, that's praise.",
+		"Worse than a ram on a ledge. I mean it kindly.",
+		"You'd have made a fine ram.",
+	},
+	["cls.hunter.victory.w36.gauge.001"] = {
+		"Blaming the wind works best outdoors.",
+		"For a miss, I recommend the light, the wind, the strap and breakfast, in that order.",
+		"My elbow got nudged. By me, as it turns out.",
+	},
+	["cls.hunter.victory.w36.gauge.002"] = {
+		"The best excuse for a miss has a bee in it. Short, believable, and no bee has ever denied it.",
+		"When all else fails, there was a bee.",
+		"The bee did it.",
+	},
+	["cls.hunter.victory.w36.gauge.003"] = {
+		"I never miss. I sometimes frighten the scenery.",
+		"When I miss, call it a warning. I'm generous with warnings.",
+		"My misses are purely decorative.",
+	},
+	["cls.hunter.victory.w36.gauge.004"] = {
+		"gives the weapon a reproachful look, then has the decency to share the blame.",
+		"starts muttering about a strap, looks at the strap, and drops the charge.",
+		"frowns at the weapon. It offers no defense.",
+	},
+	["cls.hunter.victory.w36.gauge.005"] = {
+		"Hurry makes me late. Don't ask me how it works.",
+		"I rush, then I mend what I rushed. There goes the time I saved.",
+		"Hurry has never once been on time.",
+	},
+	["cls.hunter.victory.w36.gauge.006"] = {
+		"Porridge done in a hurry sticks to the pot. So does this sort of work.",
+		"I stirred too fast. Everything catches when I stir too fast.",
+	},
+	["cls.hunter.victory.w36.gauge.007"] = {
+		"does up one buckle very slowly, by way of apology for the rest.",
+		"does one small thing slowly, on purpose, and looks the better for it.",
+	},
+	["cls.hunter.victory.w36.gauge.008"] = {
+		"What was the rush? There's no supper getting cold.",
+		"Slower. Easy to say now.",
+		"Nobody said it was a race.",
+	},
+	["cls.hunter.victory.w36.gauge.009"] = {
+		"Breathe first, then do the hard part. I keep swapping the two.",
+		"Did I breathe at all during that?",
+		"In, out. Who keeps changing the order?",
+	},
+	["cls.hunter.victory.w36.gauge.010"] = {
+		"holds one long breath, far too late for it to be of any use.",
+		"remembers to breathe, and makes up for lost time.",
+	},
+	["cls.hunter.victory.w36.gauge.011"] = {
+		"Pearl divers make one lungful last and last. I spend mine like wages on a feast day.",
+		"One breath, and I squandered it at the start.",
+		"I spend breath like a fool at a fair.",
+	},
+	["cls.hunter.victory.w36.gauge.012"] = {
+		"Half a second of doubt. I could have laced a boot in it.",
+		"That half second was the longest part of the whole business.",
+		"Doubt has no manners. It walks in exactly when I've got my hands full.",
+	},
+	["cls.hunter.victory.w36.gauge.013"] = {
+		"Choose. Then stop choosing.",
+		"Change your mind before or after. During is the expensive one.",
+		"Pick one. Any one. Now.",
+	},
+	["cls.hunter.victory.w36.gauge.014"] = {
+		"On, back, on, back. I know that dance. Squirrels do it in front of carts.",
+		"Never be the squirrel in the middle of the cart road.",
+		"A squirrel can't decide either, and it's a far better climber than me.",
+	},
+	["cls.hunter.victory.w36.gauge.015"] = {
+		"mutters left, then right, then left, and waves the whole matter off.",
+		"argues something out in a whisper, and appears to lose.",
+	},
+	["cls.hunter.victory.w36.gauge.016"] = {
+		"Twenty paces, I'd have said. Depends who's doing the pacing.",
+		"Call it twenty paces, for a very small person.",
+		"I'm good with distances. It's the numbers I get wrong.",
+	},
+	["cls.hunter.victory.w36.gauge.017"] = {
+		"Everything is nearer when it's annoyed.",
+		"Anger shortens the ground. I ought to allow for it when I measure.",
+		"Angry things arrive early.",
+	},
+	["cls.hunter.victory.w36.gauge.018"] = {
+		"A cat stares at the shelf, wriggles, stares some more, jumps, and misses the shelf. I feel for that cat.",
+		"I measure the way a cat does: at great length, and wrong.",
+		"All that wriggling, and still short.",
+	},
+	["cls.hunter.victory.w36.gauge.019"] = {
+		"squints from here to there and quietly takes off five paces.",
+		"measures the gap by eye, measures it once more, and gets a different answer.",
+		"guesses a distance, walks it, and keeps the result private.",
+	},
+	["cls.hunter.victory.w36.gauge.020"] = {
+		"Measure twice, carpenters say. Planks hold still for it.",
+		"I'd measure twice too, if things would only lie on a bench.",
+		"Measure twice? When, exactly?",
+	},
+	["cls.hunter.victory.w36.gauge.021"] = {
+		"For any student watching: do the opposite of the middle.",
+		"Watch me closely, then do something else.",
+		"Lesson over. Learn elsewhere.",
+	},
+	["cls.hunter.victory.w36.gauge.022"] = {
+		"What would I tell a pupil? Knees soft, shoulder quiet, and look away when I show you.",
+		"I could teach this beautifully. Doing it is a separate trade.",
+	},
+	["cls.hunter.victory.w36.gauge.023"] = {
+		"Lesson one: don't. Lesson two: if you must, sooner.",
+		"Here's the lesson: earlier, lower, and with less talking.",
+	},
+	["cls.hunter.victory.w36.gauge.024"] = {
+		"explains it all under {g:his|her} breath to a pupil who isn't there, skipping one part.",
+		"wags a finger at an imaginary pupil, then at {g:himself|herself}.",
+	},
+	["cls.hunter.victory.w36.gauge.025"] = {
+		"At the worst moment of it I was thinking about spoons.",
+		"Why spoons? In the middle of all that, why spoons?",
+		"My head picks its moments. Did I close the pack, it asks, with everything on the move.",
+	},
+	["cls.hunter.victory.w36.gauge.026"] = {
+		"There's a voice in my head that says careful. It says it afterward.",
+		"Somebody in here comments on everything. Never useful, always prompt.",
+	},
+	["cls.hunter.victory.w36.gauge.027"] = {
+		"Quiet! In here, I mean. In my head.",
+		"Thank you, head, that will do. I'll call when I need you.",
+	},
+	["cls.hunter.victory.w36.gauge.028"] = {
+		"raps on {g:his|her} own temple, the way one knocks on the wall of a noisy neighbor.",
+		"presses a palm to one temple until the talk inside dies down.",
+	},
+	["cls.hunter.victory.w36.gauge.029"] = {
+		"Feet. Breath. The other one.",
+		"Three things to remember, and I remembered that there were three.",
+		"Feet, breath, shoulder. I managed two, and I won't say which.",
+	},
+	["cls.hunter.victory.w36.gauge.030"] = {
+		"Keep one thing, drop one, mend one. Any more than that and I'll mend none.",
+		"To keep: the start. To drop: the grunting. To mend: the stretch in between.",
+	},
+	["cls.hunter.victory.w36.gauge.031"] = {
+		"recites a short list of faults, with a pause for air halfway.",
+		"mouths three words, sticks at the second, and goes back to the beginning.",
+	},
+	["cls.hunter.victory.w36.gauge.032"] = {
+		"A spider mends the one thread that broke. I tear down the web and sulk.",
+		"One thread at fault, so mend one thread. Leave the web alone.",
+	},
+	["cls.hunter.victory.w36.gauge.033"] = {
+		"I watered the whole field to wet one turnip.",
+		"Far too much effort, and most of it went past the thing.",
+	},
+	["cls.hunter.victory.w36.gauge.034"] = {
+		"Like a tale told by an uncle: good start, good end, and a swamp in between.",
+		"That could have been shorter. Most things could.",
+	},
+	["cls.hunter.victory.w36.gauge.035"] = {
+		"works backward through the fight and gets off at the first mistake.",
+		"goes through it all from the end to the start, as one unpicks a seam.",
+	},
+	["cls.hunter.victory.w36.gauge.036"] = {
+		"Too early looks like a mistake, too late looks like a mistake, and on time looks easy.",
+		"On time, once. I felt it in my teeth.",
+		"Too soon, too late, too soon. Roosters keep better hours.",
+	},
+	["cls.hunter.victory.w36.gauge.037"] = {
+		"Better work is shorter work. That's the one vanity I'd like to keep.",
+		"If I practice, let it be for this: that it's over sooner, for everything involved.",
+		"Sooner over. That's what the practice is for.",
+	},
+	["cls.hunter.victory.w36.gauge.038"] = {
+		"winces at something that went by some time ago.",
+		"shuts both eyes, sees it all over, and opens them sooner than intended.",
+	},
+	["cls.hunter.victory.w36.gauge.039"] = {
+		"If there's ever a song about this, skip the second verse.",
+		"Sing about the ending. Hum through the rest.",
+	},
+	["cls.hunter.victory.w36.gauge.040"] = {
+		"Could it start over? I've just understood how it goes.",
+		"Now I understand it. Typical.",
+	},
+	["cls.hunter.victory.w36.honor.001"] = {
+		"Thank you is an odd thing to say now. I say it the way one pats a horse: quickly, and looking elsewhere.",
+		"Said my thanks. Fast, before it could turn into a speech.",
+		"Thanked it. There.",
+	},
+	["cls.hunter.victory.w36.honor.002"] = {
+		"Trappers say a thank-you goes stale if you keep it in your mouth. So: thank you.",
+		"Thanks. Out loud, as trappers do it.",
+	},
+	["cls.hunter.victory.w36.honor.003"] = {
+		"says thank you toward what fell, then scowls, like a farmer caught feeding a stray.",
+		"mutters a thank-you and frowns at it.",
+		"thanks the fallen, gruffly and only once.",
+	},
+	["cls.hunter.victory.w36.honor.004"] = {
+		"As a rule I say thank you. You were a nuisance from one end to the other, so I'm skipping it.",
+		"Thanks? For that? No.",
+		"You're the one I don't thank. Every rule needs one.",
+	},
+	["cls.hunter.victory.w36.honor.005"] = {
+		"If there's nothing else to take from it, I'll take the lesson. A lesson weighs little and keeps without salt.",
+		"Take the lesson. It won't spoil.",
+	},
+	["cls.hunter.victory.w36.honor.006"] = {
+		"No, I won't hang a piece of you over a hearth to frighten the guests.",
+		"I'm not taking a souvenir. I'd have to dust it.",
+		"If I collected anything, it would be spoons.",
+	},
+	["cls.hunter.victory.w36.honor.007"] = {
+		"I'd like to keep the way it moved, and there's no nail that will hold that.",
+		"What's worth keeping doesn't hang on a wall: the turn, the swerve, that strange little halt.",
+		"Keep how it moved. Leave the rest.",
+	},
+	["cls.hunter.victory.w36.honor.008"] = {
+		"finds a hand already reaching for some keepsake, and calls it back empty.",
+		"looks for a token to take along, then at the pack, and gives up the idea.",
+		"takes nothing for the wall.",
+	},
+	["cls.hunter.victory.w36.honor.009"] = {
+		"Heads on walls! Has anybody ever slept well under one?",
+		"Walls are for hats.",
+		"A stuffed head over the table, staring into the soup. No, thank you.",
+	},
+	["cls.hunter.victory.w36.honor.010"] = {
+		"Some people do this for sport, with a servant along to carry the lunch. I hope the lunch falls in a river.",
+		"For sport, with a cushion to sit on. The thought of it spoils my temper more than the fight did.",
+		"With a picnic. A picnic!",
+	},
+	["cls.hunter.victory.w36.honor.011"] = {
+		"People do this for fun, you know. I've nothing polite to say about them.",
+		"For sport? Buy a ball.",
+		"It's only a game if both sides have agreed to play.",
+	},
+	["cls.hunter.victory.w36.honor.012"] = {
+		"It's the ones who set a snare and never go back to look. Those I could stay angry with for a whole winter.",
+		"A snare left unchecked: that's my idea of wickedness. This was only a fight.",
+		"Check your snares. That's all I ask.",
+	},
+	["cls.hunter.victory.w36.honor.013"] = {
+		"I don't leave gates open behind me. This one's shut.",
+		"Gate shut. Latch down.",
+	},
+	["cls.hunter.victory.w36.honor.014"] = {
+		"It ought to end the way you take up a snare: look the place over, look once more, and leave no wire behind.",
+		"Nothing left open. No wire left behind.",
+	},
+	["cls.hunter.victory.w36.honor.015"] = {
+		"I'd dig you a hole, but I own one spoon, and I eat with it.",
+		"No shovel. I could offer you a spoon.",
+		"Forgive the lack of a hole. I packed light.",
+	},
+	["cls.hunter.victory.w36.honor.016"] = {
+		"An awl, waxed thread, spare buckles, a tin of grease. And no shovel. I don't care for what that says about me.",
+		"Kit for everything. Nothing for this.",
+	},
+	["cls.hunter.victory.w36.honor.017"] = {
+		"tries the ground with a heel, the way one tries a door, and finds it locked.",
+		"looks about for something to dig with, and comes up with two hands and a comb.",
+	},
+	["cls.hunter.victory.w36.honor.018"] = {
+		"Shepherds swear that a badger walls up its dead in a side room and never uses that room again. I've known people do less.",
+		"Badgers bury their own, if you believe the shepherds. Good for badgers.",
+	},
+	["cls.hunter.victory.w36.honor.019"] = {
+		"No notches. My belt has enough holes in it.",
+		"I don't keep count. The leather never did me any harm.",
+	},
+	["cls.hunter.victory.w36.honor.020"] = {
+		"pays the loser a compliment out of the corner of {g:his|her} mouth, and looks around to see who heard.",
+		"pays the fallen a compliment. It seems to cost {g:him|her} something.",
+		"says 'not bad', very low, to the ground.",
+	},
+	["cls.hunter.victory.w36.honor.021"] = {
+		"What do I owe it? A straight look, and not making a joke of it over supper.",
+		"No supper jokes about this one.",
+	},
+	["cls.hunter.victory.w36.honor.022"] = {
+		"When I tell this, I won't do your noises. It'll cost me the best part.",
+		"I won't do the noises. You have my word.",
+	},
+	["cls.hunter.victory.w36.honor.023"] = {
+		"I used to say 'mine' when something fell. Somewhere along the years I went off the word.",
+		"'Mine.' I can't say when I stopped.",
+	},
+	["cls.hunter.victory.w36.honor.024"] = {
+		"Between the crows, the ants and me, you won't be wasted.",
+		"The crows get a share. It's only fair.",
+		"Waste you? The ants would never forgive me.",
+	},
+	["cls.hunter.victory.w36.honor.025"] = {
+		"talks to the fallen creature in the low voice {g:he|she} never uses with people.",
+		"says the quiet word one says to a cow after milking, and stays until it is said properly.",
+		"tells the creature it did well.",
+	},
+	["cls.hunter.victory.w36.honor.026"] = {
+		"There's always some fellow at an inn who'd want you stuffed. He can stuff a cushion.",
+		"Nobody is going to stuff you with straw. I'll see to that.",
+	},
+	["cls.hunter.victory.w36.honor.027"] = {
+		"Somebody dug you a decent hole once and patted it flat. I'm sorry for all that wasted work.",
+		"It must have been a good hole. They had no business opening it.",
+	},
+	["cls.hunter.victory.w36.honor.028"] = {
+		"I came for the second ending. The first was the one that mattered, and I can't say who stood by for it.",
+		"It had its real ending without me. This was only the mending.",
+		"The proper goodbye was said long ago, I hope.",
+	},
+	["cls.hunter.victory.w36.honor.029"] = {
+		"speaks a little louder than usual, as to the very old, and wishes the dead a good long sleep.",
+		"wishes the dead good sleep, once more.",
+	},
+	["cls.hunter.victory.w36.honor.030"] = {
+		"Good words I save for things that eat grass.",
+		"A toad would get a word from me. You won't.",
+		"Not one word. Not for you.",
+	},
+	["cls.hunter.victory.w36.honor.031"] = {
+		"gives the demon no thanks, no word, and a good deal of room.",
+		"steps back, as from meat gone bad.",
+	},
+	["cls.hunter.victory.w36.honor.032"] = {
+		"Thank you. And thanks to the Earth Mother, who lent you.",
+		"Earth Mother, this one was yours. I say so before I say anything else.",
+		"You were lent, and so am I. Thank you.",
+	},
+	["cls.hunter.victory.w36.honor.033"] = {
+		"On the plains a thanks that isn't said has to be carried, and it gets heavier. I say it now. I have enough to carry.",
+		"Say the thanks before the first step. That's how it's done on the plains.",
+		"Thank you. There, that's lighter.",
+	},
+	["cls.hunter.victory.w36.honor.034"] = {
+		"gives the thanks in full, to the Earth Mother and to the fallen, and leaves out nothing for haste.",
+		"thanks the Earth Mother, then the fallen, in a voice that hurries neither.",
+	},
+	["cls.hunter.victory.w36.honor.035"] = {
+		"In the old forests even the thorns are given their due. Here is yours.",
+		"You had more thorns than most. The old forests would have liked you.",
+		"Thorns have their place in the balance. So had you.",
+	},
+	["cls.hunter.victory.w36.honor.036"] = {
+		"begins a farewell in Elune's name, and leaves the last of it for the silence to say.",
+		"says half a farewell. The silence knows the other half.",
+	},
+	["cls.hunter.victory.w36.honor.037"] = {
+		"There was honor in that. I don't say it to be pleasant.",
+		"Honor to you. I'd say the same if you had won, only lying down.",
+		"Honor to you. That's all, and it's plenty.",
+	},
+	["cls.hunter.victory.w36.honor.038"] = {
+		"No bargain this time, loa. I ask nothing, so don't send me a price.",
+		"Loa, this one is free. Don't get used to it.",
+	},
+	["cls.hunter.victory.w36.honor.039"] = {
+		"On the islands they say to leave a spirit laughing, or it trails after you and sulks. I only know the one about the crab.",
+		"Tell it a joke, so it won't follow me. Very well: a crab walks into a drum...",
+	},
+	["cls.hunter.victory.w36.honor.040"] = {
+		"The first mouthful of the next ale is yours. I'll be the one drinking it, mind. Respectful, not daft.",
+		"First sip of the next ale goes to you, by way of my mouth.",
+		"A sip for you, next ale. The rest of the mug is mine.",
+	},
+	["cls.hunter.victory.w36.leave.001"] = {
+		"goes round the whole place bent double, after something the size of a fingernail.",
+		"picks up a thing so small that only its owner would have missed it.",
+		"pockets something tiny, looking hugely relieved.",
+	},
+	["cls.hunter.victory.w36.leave.002"] = {
+		"I've left something behind. What, I'll find out when I need it.",
+		"It's always the thing I need next that stays on the ground.",
+		"Pat, pat, pat. Something's missing.",
+	},
+	["cls.hunter.victory.w36.leave.003"] = {
+		"If you find a thimble here, it's mine. Yes, I sew.",
+		"Mine. Mine. Not mine. Mine, sadly.",
+	},
+	["cls.hunter.victory.w36.leave.004"] = {
+		"Never out by the way in. If someone's waiting there, let them grow old.",
+		"Somebody may be sitting on the way I came. Let them sit.",
+		"If there's another way out, I'm for it.",
+	},
+	["cls.hunter.victory.w36.leave.005"] = {
+		"Out by the other side. Assuming there is an other side.",
+		"Which way did I come? Good. Any way but that.",
+	},
+	["cls.hunter.victory.w36.leave.006"] = {
+		"A badger digs a second door before it bothers with a bed. I think of that badger whenever I see only one way out.",
+		"Second door first. Wise badger.",
+	},
+	["cls.hunter.victory.w36.leave.007"] = {
+		"starts off one way, for the benefit of anyone watching, then bears off another.",
+		"sets out to the left with great conviction, and a few steps on is heading right.",
+		"picks a direction, distrusts it, picks the next.",
+	},
+	["cls.hunter.victory.w36.leave.008"] = {
+		"I'd watch the short way out. So I'm taking the long one, and no grumbling.",
+		"The long way round. Feet, you can complain later.",
+	},
+	["cls.hunter.victory.w36.leave.009"] = {
+		"Poachers walk backward to fool the wardens. The toe digs in where the heel should, and it's as good as a confession.",
+		"A backward step has a heavy toe.",
+	},
+	["cls.hunter.victory.w36.leave.010"] = {
+		"walks backward over {g:his|her} own marks for six steps, and on the seventh sits down.",
+		"tries a few steps in reverse, very pleased, until one heel finds the other.",
+	},
+	["cls.hunter.victory.w36.leave.011"] = {
+		"Walk backward, they said. Fools everyone, they said. Ow.",
+		"I went backward to confuse people. So far it's only me.",
+		"Backward it is. What could I hit? Ah. That.",
+	},
+	["cls.hunter.victory.w36.leave.012"] = {
+		"fits a foot back into the place it came from, like trying a lid on a pot.",
+		"steps back into {g:his|her} own marks and finds that the stride was longer on the way in.",
+	},
+	["cls.hunter.victory.w36.leave.013"] = {
+		"If something out there is keeping still too, then this is a contest. One breath longer. And one more.",
+		"Keep still a little longer than whoever else is keeping still.",
+		"One of two has to fidget first. Not me.",
+	},
+	["cls.hunter.victory.w36.leave.014"] = {
+		"I'll give it the length of a slow song. Without the song.",
+		"One more minute. I said so a minute ago, and I was right then as well.",
+		"Two minutes. Then I'll see.",
+	},
+	["cls.hunter.victory.w36.leave.015"] = {
+		"If I stay, I might hear them. If I go, they might hear me. I hate a fair choice.",
+		"Go or stay? My feet say go, but it isn't the feet that do the listening.",
+		"Stay. Go. Stay. I'd make a poor gate.",
+	},
+	["cls.hunter.victory.w36.leave.016"] = {
+		"lets {g:his|her} jaw hang, because one hears better that way, and looks a little like a carp.",
+		"listens with both ears and both elbows.",
+	},
+	["cls.hunter.victory.w36.leave.017"] = {
+		"How do statues put up with it? No wonder they look cross.",
+		"I've been a rock for ages now. Nearly a minute.",
+		"Rocks have it easy. No itches.",
+	},
+	["cls.hunter.victory.w36.leave.018"] = {
+		"Shh. What? Nothing. Carry on, nothing.",
+		"Let me listen. Yes, I know nobody was talking.",
+		"Ssh, boots.",
+	},
+	["cls.hunter.victory.w36.leave.019"] = {
+		"Did that one come alone? It never said.",
+		"Plenty of things go about in pairs. I'm not worrying, I'm only looking.",
+		"Was it waiting for anyone? I should like to know before they arrive.",
+	},
+	["cls.hunter.victory.w36.leave.020"] = {
+		"If there's a second one, this would be the worst possible moment. So: now, probably.",
+		"Second one? No? Take a moment to think about it.",
+		"And the friend? There's often a friend.",
+	},
+	["cls.hunter.victory.w36.leave.021"] = {
+		"The sly one lets the other go first and takes notes. I know, because that's the one I'd be.",
+		"If there was a clever one, it stayed out of it. So I look for the clever one.",
+	},
+	["cls.hunter.victory.w36.leave.022"] = {
+		"keeps the weapon up for somebody who, so far, hasn't come.",
+		"wishes a quiet good day to the empty side, in case it isn't.",
+	},
+	["cls.hunter.victory.w36.leave.023"] = {
+		"I've invented a second one. Now I have to go and check on it.",
+		"Perhaps there was no second one at all. I'll believe it in a week or so.",
+		"My second one doesn't exist. It's very quiet about it.",
+	},
+	["cls.hunter.victory.w36.leave.024"] = {
+		"Trouble would come from wherever I'm not looking. So I look there, and now there's a new there.",
+		"Turn. Now my back is the other way. Turn.",
+	},
+	["cls.hunter.victory.w36.leave.025"] = {
+		"In your place I'd come from the left. Are you on the left?",
+		"Now, if I were trouble, where would I stand? Oh. Here.",
+		"Left? Right? Give me a hint.",
+	},
+	["cls.hunter.victory.w36.leave.026"] = {
+		"I found the spot where I'd lie in wait for me. It's empty. I'm nearly offended.",
+		"A perfect place to hide, and nobody in it. Some people have no eye.",
+	},
+	["cls.hunter.victory.w36.leave.027"] = {
+		"looks high before looking low, since most people only remember the second.",
+		"picks out the one place {g:he|she} would have chosen to hide, and gives it a long, unfriendly look.",
+	},
+	["cls.hunter.victory.w36.leave.028"] = {
+		"Cats come from above, boars from straight ahead, and cousins from the side.",
+		"Look up. Everyone forgets up.",
+		"Up there? No. Down there? No. Behind? Hm.",
+	},
+	["cls.hunter.victory.w36.leave.029"] = {
+		"A guest tidies up. Was I a guest? I wasn't exactly asked in.",
+		"I walk in uninvited, make a mess, and leave. Were I a wasp, I'd be swatted.",
+	},
+	["cls.hunter.victory.w36.leave.030"] = {
+		"I'm not sweeping. There are limits.",
+		"Clean this up? With what, my sleeve?",
+		"It was untidy when I got here. Mostly.",
+	},
+	["cls.hunter.victory.w36.leave.031"] = {
+		"What's mine goes back in the bag; what isn't stays as it lies. That's all the housekeeping I do.",
+		"Take what's mine. Leave the rest be.",
+	},
+	["cls.hunter.victory.w36.leave.032"] = {
+		"starts to rub out a footprint, finds it belongs to someone else, and leaves it with an apology.",
+		"looks about, in vain, for a broom.",
+	},
+	["cls.hunter.victory.w36.leave.033"] = {
+		"Cover it up, and someone strolls right in. No, leave it ugly.",
+		"Let it look bad. Bad is easy to read.",
+		"Ugly, but plain. It stays.",
+	},
+	["cls.hunter.victory.w36.leave.034"] = {
+		"blows once on the ground, as if dusting a shelf, and leaves the rest to time.",
+		"rubs at one mark, only the one, and lets the rest wear away on its own.",
+	},
+	["cls.hunter.victory.w36.leave.035"] = {
+		"I'll remember this spot by the wrong thing. I always do: a smell, an itch, how hungry I was.",
+		"My shoulder will remember. I won't.",
+	},
+	["cls.hunter.victory.w36.leave.036"] = {
+		"Ten pairs of boots and you'd never know I was here.",
+		"Go on, forget me. I'm told it's easily done.",
+		"One good sweeping and I'm gone.",
+	},
+	["cls.hunter.victory.w36.leave.037"] = {
+		"looks back once, and already has to search for the spot.",
+		"takes a last look round, the way one does in a rented room.",
+	},
+	["cls.hunter.victory.w36.leave.038"] = {
+		"On tiptoe now. Quietly. Oh, now they squeak.",
+		"Softly, softly. Creak. Thank you, boots.",
+	},
+	["cls.hunter.victory.w36.leave.039"] = {
+		"Off I go, slower than I'd like. Anything in a hurry gets looked at.",
+		"Walk like someone with a dull errand. Nobody remembers a dull errand.",
+		"Slowly. Dull people are invisible.",
+	},
+	["cls.hunter.victory.w36.leave.040"] = {
+		"leaves in short stretches, a few steps and a stop, like someone crossing a room full of sleepers.",
+		"goes off without a sound, except for one.",
+		"is halfway gone before the place seems to notice.",
+	},
+	["cls.hunter.victory.w36.leave.041"] = {
+		"Some guides scratch a message for whoever comes next. Mine would say 'sorry'.",
+		"I'd leave a warning, but how do you spell 'ouch'?",
+	},
+	["cls.hunter.victory.w36.leave.042"] = {
+		"Guides say a rag on a nail means: it went badly here. I've looked twice at every rag since I heard.",
+		"Some guides warn with rags. I check rags.",
+	},
+	["cls.hunter.victory.w36.limb.001"] = {
+		"opens the aiming eye all the way only at the third blink.",
+		"goes on squinting at nothing; half the face hasn't been told.",
+		"has one eye stuck at half shut.",
+	},
+	["cls.hunter.victory.w36.limb.002"] = {
+		"The eye I keep shut has been resting this whole time. You'd think it would be the first to wake up.",
+		"Open up, you. You slept through the worst of it.",
+		"Both eyes. I asked for both eyes.",
+	},
+	["cls.hunter.victory.w36.limb.003"] = {
+		"looks at something near, something far, something near, until both come out sharp.",
+		"frowns at one hand until it's sharp.",
+	},
+	["cls.hunter.victory.w36.limb.004"] = {
+		"Everything close looks enormous. Give me a moment, my eyes are still over there.",
+		"Wait, I can't see near things yet. What's this? Oh. My hand.",
+	},
+	["cls.hunter.victory.w36.limb.005"] = {
+		"A thread off the hood, right across one eye, and it's been there since the start. I took it for a crack in the world.",
+		"Beaten by an eyelash. After all that.",
+	},
+	["cls.hunter.victory.w36.limb.006"] = {
+		"wipes a watering eye with the one knuckle that looks clean.",
+		"blinks until the tears from all that staring give up and go.",
+		"dabs at one wet eye, and only the one.",
+	},
+	["cls.hunter.victory.w36.limb.007"] = {
+		"rubs at a line pressed into one cheek, where something has leaned too long.",
+		"wears the print of a seam on one cheek, clear as a stamp.",
+		"feels along one cheek for the dent.",
+	},
+	["cls.hunter.victory.w36.limb.008"] = {
+		"Is there a mark on my cheek? I press too hard. The cheek keeps telling me.",
+		"One side of my face has gone flat. Don't say which.",
+	},
+	["cls.hunter.victory.w36.limb.009"] = {
+		"Half my face is asleep. The aiming half, naturally. The other half did nothing and feels wonderful.",
+		"My cheek's gone numb. If I smile now, only one side will hear about it.",
+	},
+	["cls.hunter.victory.w36.limb.010"] = {
+		"still has the frown on, long after the need for it.",
+		"smooths {g:his|her} forehead with a thumb, the way one flattens a map.",
+		"unfolds a deep frown, crease by crease.",
+	},
+	["cls.hunter.victory.w36.limb.011"] = {
+		"presses a palm to one ear, lets go, and listens to see if the ringing has left.",
+		"tugs at one ear, swallows hard, and listens for the difference.",
+		"yawns on purpose, to make both ears pop.",
+	},
+	["cls.hunter.victory.w36.limb.012"] = {
+		"What? No, nothing, that was my ears.",
+		"Speak up, whoever you are. I've a cricket living in my left ear.",
+		"Is something singing, or is it me?",
+	},
+	["cls.hunter.victory.w36.limb.013"] = {
+		"The ringing has a note of its own: high and thin, a gnat with a grievance.",
+		"I hear a gnat that isn't there. A real one would at least have the decency to bite.",
+	},
+	["cls.hunter.victory.w36.limb.014"] = {
+		"cups a hand behind one ear, then behind the other, and stays with the one that works.",
+		"turns the better ear outward and covers the other, which is still ringing.",
+	},
+	["cls.hunter.victory.w36.limb.015"] = {
+		"turns the whole body to look left, since the neck isn't offering.",
+		"turns to look, shoulders and all, like an owl put together wrong.",
+		"looks behind by walking half a circle, neck stiff as a gatepost.",
+	},
+	["cls.hunter.victory.w36.limb.016"] = {
+		"An owl can look straight behind itself. I can look at my own shoulder, if it meets me halfway. Who decided that?",
+		"What I'd give for an owl's neck. Mine goes left, complains, and that's the lot.",
+	},
+	["cls.hunter.victory.w36.limb.017"] = {
+		"My neck's locked. If you want me, stand in front.",
+		"Come round this side, please. I only turn to the right.",
+		"Left? There is no left.",
+	},
+	["cls.hunter.victory.w36.limb.018"] = {
+		"straightens one leg, and a cramp folds it up for {g:him|her}.",
+		"stamps twice at a cramp, as at a mouse.",
+		"stands like a heron until the calf lets go.",
+	},
+	["cls.hunter.victory.w36.limb.019"] = {
+		"Herons stand on one leg for hours. I managed three breaths, and only because of a cramp. My respects to herons.",
+		"Take your time, leg. I'm not going far.",
+	},
+	["cls.hunter.victory.w36.limb.020"] = {
+		"Ow. Calf. Ow. Carry on, don't mind me.",
+		"This leg thinks the fight's still on.",
+	},
+	["cls.hunter.victory.w36.limb.021"] = {
+		"opens and shuts {g:his|her} mouth, a fish on a plank, until the jaw comes loose.",
+		"unlocks a stiff jaw with one thumb.",
+	},
+	["cls.hunter.victory.w36.limb.022"] = {
+		"I've been biting my lip. It has asked me to stop.",
+		"Why does my lip hurt? Oh. Teeth. Mine.",
+	},
+	["cls.hunter.victory.w36.limb.023"] = {
+		"sniffs the flask, then drinks anyway.",
+		"holds one mouthful of water in both cheeks before letting it go down.",
+		"tips the flask right up and waits for the last drop to make up its mind.",
+	},
+	["cls.hunter.victory.w36.limb.024"] = {
+		"rinses {g:his|her} mouth, spits, and looks better pleased with the second mouthful.",
+		"pours a little water into one palm and puts {g:his|her} whole face in it.",
+		"wets a corner of cloth and cleans one eyelid, then the other.",
+	},
+	["cls.hunter.victory.w36.limb.025"] = {
+		"examines a blister on one thumb, a guest who has come to the wrong house.",
+		"blows on a blistered thumb.",
+		"sucks at a blister, then hides the hand in a pocket.",
+	},
+	["cls.hunter.victory.w36.limb.026"] = {
+		"A blister, in the one spot that was still soft. They're good scouts, blisters. They always find the gap.",
+		"New blister, right beside the callus. It couldn't have moved over by a hair?",
+		"Hello, blister. You're new.",
+	},
+	["cls.hunter.victory.w36.limb.027"] = {
+		"peels a damp shirt off {g:his|her} back with two fingers and lets some air in.",
+		"shivers a little as the sweat dries.",
+		"mops the back of {g:his|her} neck with a cuff that is no drier.",
+	},
+	["cls.hunter.victory.w36.limb.028"] = {
+		"My shirt could stand up without me. It may have been the one doing the fighting.",
+		"Sweat, leather and fright. A deer could read my whole life in that.",
+	},
+	["cls.hunter.victory.w36.limb.029"] = {
+		"Keep a little distance. It's for your own sake; I've smelled me.",
+		"That smell is me. I'm sorry. Some of it is the coat.",
+	},
+	["cls.hunter.victory.w36.limb.030"] = {
+		"sits down, and the face shows what the hips think of it.",
+		"starts to sit, meets a buckle halfway, and rises much faster.",
+		"gets up from sitting in three parts, with a word for each.",
+	},
+	["cls.hunter.victory.w36.limb.031"] = {
+		"Sitting was a mistake. Leave me here. Come back with a wheelbarrow.",
+		"I sat down. I shouldn't have sat down.",
+		"Help me up. No, slower.",
+	},
+	["cls.hunter.victory.w36.limb.032"] = {
+		"I can crouch half a day behind a rock and get up fresh. One moment sitting after a fight, and I need a winch.",
+		"A short sit, and everything has rusted.",
+	},
+	["cls.hunter.victory.w36.limb.033"] = {
+		"I've sat on something. It was the bread. It's still bread, only wider.",
+		"What did I sit on? Please let it be the blanket.",
+		"So this is flatbread now.",
+	},
+	["cls.hunter.victory.w36.limb.034"] = {
+		"reaches for the weapon at a low growl, then looks down at {g:his|her} own stomach.",
+		"lays a hand on a growling belly, as on a dog by a door.",
+		"waits for that growl to come back. It does. It's the stomach.",
+	},
+	["cls.hunter.victory.w36.limb.035"] = {
+		"Hold on. That growl was me.",
+		"Ignore the growling. It's only my stomach, and it hardly ever bites.",
+		"Not a bear. My belly.",
+	},
+	["cls.hunter.victory.w36.limb.036"] = {
+		"Hunger's here. It must have waited outside till the noise was over, like a sensible guest.",
+		"Not hungry, not hungry, not hungry, starving. There's no slope to it.",
+	},
+	["cls.hunter.victory.w36.limb.037"] = {
+		"Something with a crust. Something that went into an oven on purpose. I'm tired of food off a stick.",
+		"An onion, a bit of salt, and somewhere to put my back. I ask for nothing else.",
+	},
+	["cls.hunter.victory.w36.limb.038"] = {
+		"finds a strip of dried meat up one sleeve, blows on it, and starts chewing.",
+		"chews something dry, as calm as a cow at a fence.",
+		"eats standing up, one hand kept free.",
+	},
+	["cls.hunter.victory.w36.limb.039"] = {
+		"breaks a heel of bread on the third try and starts with the harder half.",
+		"puts half an apple away for later. Later comes quickly.",
+	},
+	["cls.hunter.victory.w36.limb.040"] = {
+		"sneezes at last, enormously, with the whole body.",
+		"sneezes, now that it's allowed.",
+		"holds up one hand for silence, and sneezes.",
+	},
+	["cls.hunter.victory.w36.limb.041"] = {
+		"That sneeze has been there since the beginning, a frog under a bucket. Off you go, frog.",
+		"Very polite of you, sneeze, to wait.",
+	},
+	["cls.hunter.victory.w36.limb.042"] = {
+		"hiccups, frowns, and holds very still in case it was a mistake.",
+		"hiccups, with great dignity.",
+		"gets the hiccups, and glares down at where they come from.",
+	},
+	["cls.hunter.victory.w36.limb.043"] = {
+		"finds a thorn in one sleeve, then the rest of its family.",
+		"draws a thorn out of one palm and looks at it with some respect.",
+		"flicks a splinter away. It's on the other thumb now.",
+	},
+	["cls.hunter.victory.w36.limb.044"] = {
+		"consults one knee about bending, and waits for the answer.",
+		"leans on a trembling knee until it stops.",
+		"speaks sharply to one knee.",
+	},
+	["cls.hunter.victory.w36.limb.045"] = {
+		"finds the sore place with one finger, then makes sure of it with the same finger.",
+		"follows the edge of a bruise with a fingertip, like a coast on a map.",
+		"prods a bruise, winces, prods it.",
+	},
+	["cls.hunter.victory.w36.limb.046"] = {
+		"straightens up by stages, a folding stool with rust in it.",
+		"puts both fists in the small of {g:his|her} back and leans on them.",
+		"stands up straight, finds it too early, and stays a little bent.",
+	},
+	["cls.hunter.victory.w36.limb.047"] = {
+		"is still half crouched, and walks that way for several steps.",
+		"goes off bent low, stops, and remembers about standing up.",
+		"stays crouched for no reason anyone could name.",
+	},
+	["cls.hunter.victory.w36.limb.048"] = {
+		"moves the weapon to the other hand, for a change of ache.",
+		"lowers an arm held up too long, as gently as if it were asleep.",
+	},
+	["cls.hunter.victory.w36.mood.001"] = {
+		"Ah. There you are, fear. You've missed everything.",
+		"Fear has just arrived, out of breath, asking what happened.",
+		"Late, as ever. Deer get frightened beforehand. It's far more useful.",
+	},
+	["cls.hunter.victory.w36.mood.002"] = {
+		"Give me a moment. I'm about to be scared.",
+		"Afraid? Me? Ask in five minutes.",
+		"Wait. Here comes the fright.",
+	},
+	["cls.hunter.victory.w36.mood.003"] = {
+		"goes weak at the thought of it, long after the thought was any use.",
+		"jumps, a good minute after there was anything to jump at.",
+		"shudders, late but thoroughly.",
+	},
+	["cls.hunter.victory.w36.mood.004"] = {
+		"A rabbit freezes and then runs. I fight, and then I freeze. Who gave me the pages out of order?",
+		"First the fight, then the fright. Any rabbit would tell me I've got it backward.",
+	},
+	["cls.hunter.victory.w36.mood.005"] = {
+		"giggles. It isn't a dignified sound, and there is more of it coming.",
+		"presses a sleeve to {g:his|her} mouth, and the laugh gets out through the nose.",
+		"giggles, stops, frowns, giggles.",
+	},
+	["cls.hunter.victory.w36.mood.006"] = {
+		"No. No laughing. That was a serious fight.",
+		"Sorry. It's the silence. It tickles.",
+		"Ha! Sorry. Ha! Sorry.",
+	},
+	["cls.hunter.victory.w36.mood.007"] = {
+		"I can sit beside a fox's den without a sound, and now I can't stop giggling.",
+		"What's so funny? Nothing. That's exactly what's so funny.",
+		"Hyenas laugh like this. I've always suspected it was nerves.",
+	},
+	["cls.hunter.victory.w36.mood.008"] = {
+		"That was a quail. What you heard was a quail.",
+		"Giggling? Must have been a marmot. They do that.",
+		"Quail. Definitely quail.",
+	},
+	["cls.hunter.victory.w36.mood.009"] = {
+		"Did I really shout 'take that, turnip'? I did. Loudly.",
+		"Of all the things there were to shout, I shouted my own name. Why?",
+		"What I yelled wasn't even a word.",
+	},
+	["cls.hunter.victory.w36.mood.010"] = {
+		"Whatever I shouted in there, I was quoting somebody.",
+		"The battle cry needs work. I know.",
+		"Forget the battle cry. Please.",
+	},
+	["cls.hunter.victory.w36.mood.011"] = {
+		"remembers the battle cry, and covers {g:his|her} face with both hands.",
+		"whispers the battle cry over once more, and winces at the second half.",
+		"remembers shouting 'turnip', and winces.",
+	},
+	["cls.hunter.victory.w36.mood.012"] = {
+		"A soft voice is half my trade, and I bellowed like a cow at a gate.",
+		"Every duck within a mile now knows my opinion.",
+		"So much for the soft voice.",
+	},
+	["cls.hunter.victory.w36.mood.013"] = {
+		"Is it over? I stopped following around the middle.",
+		"The middle part dragged.",
+		"Fights can be dull, it turns out. Nobody puts that in the ballads.",
+	},
+	["cls.hunter.victory.w36.mood.014"] = {
+		"Could the next one bring a surprise? Any surprise. A hat.",
+		"I yawned in there. Twice. I hope it wasn't taken badly.",
+		"Wake me at the exciting part.",
+	},
+	["cls.hunter.victory.w36.mood.015"] = {
+		"yawns like a cellar door.",
+		"scratches an elbow and gazes about, waiting for something better to be announced.",
+	},
+	["cls.hunter.victory.w36.mood.016"] = {
+		"I can watch an empty burrow for half a day. Fights bore me by the second minute.",
+		"Give me an anthill. An anthill has a plot.",
+	},
+	["cls.hunter.victory.w36.mood.017"] = {
+		"Leeks. That's what the soup was missing. Leeks.",
+		"It came to me in the middle of the fight: the soup wanted leeks.",
+		"Leeks!",
+	},
+	["cls.hunter.victory.w36.mood.018"] = {
+		"I fight better when there's soup at the end of it. Is there soup?",
+		"If I'm owed anything for this, I'm owed soup.",
+		"Soup. Anyone? Soup?",
+	},
+	["cls.hunter.victory.w36.mood.019"] = {
+		"sniffs hopefully, in case victory comes with a kitchen attached.",
+		"stares at nothing with the tenderness most people keep for dumplings.",
+		"looks about for a spoon.",
+	},
+	["cls.hunter.victory.w36.mood.020"] = {
+		"I'm not hungry. I'm a hole with a belt around it.",
+		"Bread first, glory after. Or only bread.",
+		"I could eat the strap.",
+	},
+	["cls.hunter.victory.w36.mood.021"] = {
+		"Some people slam doors, shout across rooms and sleep soundly. I'd like a word with them. A quiet one.",
+		"That needed less shouting. Most things do.",
+		"Owls settle all their business without a sound. Why can't everybody?",
+	},
+	["cls.hunter.victory.w36.mood.022"] = {
+		"Could everyone fight a little more softly? My ears have opinions.",
+		"What a racket! A pan falling downstairs has better manners.",
+		"Quieter next time. Please.",
+	},
+	["cls.hunter.victory.w36.mood.023"] = {
+		"I want to tell somebody, and I want them not to ask any questions.",
+		"Who would I tell? The sort who'd understand never sit still for stories.",
+		"I'll tell a horse. Horses don't interrupt.",
+	},
+	["cls.hunter.victory.w36.mood.024"] = {
+		"Did you... no. Never mind. It was good, though.",
+		"Ask me how it went. Go on. Anybody.",
+		"Would anyone care to be impressed?",
+	},
+	["cls.hunter.victory.w36.mood.025"] = {
+		"starts telling the whole thing to {g:his|her} own water flask, with gestures.",
+		"turns to say something, picks the wrong direction, and says it anyway.",
+	},
+	["cls.hunter.victory.w36.mood.026"] = {
+		"I hope nobody says well done. I never know what to do with my face.",
+		"Please, no congratulations. I'd have to stand there.",
+		"Best praise there is: being left alone.",
+	},
+	["cls.hunter.victory.w36.mood.027"] = {
+		"No crowd, please. Crowds make me forget how arms work.",
+		"If you must clap, clap from further off.",
+		"Applause makes me trip.",
+	},
+	["cls.hunter.victory.w36.mood.028"] = {
+		"edges away from the whole affair like a cat from a bath it never ordered.",
+		"looks for a corner to be pleased in.",
+	},
+	["cls.hunter.victory.w36.mood.029"] = {
+		"I told me so.",
+		"Half of me wanted to run. That half owes the other half a drink.",
+		"The cautious one in my head has gone very quiet. Let me enjoy it.",
+	},
+	["cls.hunter.victory.w36.mood.030"] = {
+		"argues something out under {g:his|her} breath, wins, and looks a little sorry for the loser.",
+		"mutters a question, mutters the answer, and disputes it.",
+	},
+	["cls.hunter.victory.w36.mood.031"] = {
+		"Don't think 'that was easy'. Don't. Oh, splendid. I've thought it.",
+		"There's a word for how that went, and I'm not thinking it. It starts with an E.",
+	},
+	["cls.hunter.victory.w36.mood.032"] = {
+		"Don't say it! Trouble comes when called.",
+		"I won't say how it went. I'm touching wood, and that's all I'll say.",
+		"Shh. Luck is a light sleeper.",
+	},
+	["cls.hunter.victory.w36.mood.033"] = {
+		"goes looking for some wood to tap, settles for leather, and doesn't seem convinced.",
+		"crosses two fingers behind {g:his|her} back, rather late.",
+	},
+	["cls.hunter.victory.w36.mood.034"] = {
+		"Fishermen won't praise a catch until it's in the pan. I'm with the fishermen.",
+		"Praise the egg once it's boiled. Praise the fight next week.",
+	},
+	["cls.hunter.victory.w36.mood.035"] = {
+		"Thank you, luck. I won't ask how you found me.",
+		"Much obliged, luck. Mind the step on your way out. Or stay. Do stay.",
+		"Luck, after you.",
+	},
+	["cls.hunter.victory.w36.mood.036"] = {
+		"Some of that was luck. It came in without knocking, and I gave it the good chair.",
+		"Luck is like a robin. Never grab.",
+	},
+	["cls.hunter.victory.w36.mood.037"] = {
+		"bends low, very formally, before nothing visible, in case it was luck.",
+		"mouths a thank-you upward, then one downward, to be on the safe side.",
+	},
+	["cls.hunter.victory.w36.mood.038"] = {
+		"I owe luck something. What does one bring? Not carrots.",
+		"What does luck eat? I'd like to leave a dish out for it.",
+	},
+	["cls.hunter.victory.w36.mood.039"] = {
+		"Somewhere a mother is saying: and you went out like that, with no scarf?",
+		"A mother would skip the fight and ask about the socks.",
+		"Any mother would take one look at me and reach for a wet cloth.",
+	},
+	["cls.hunter.victory.w36.mood.040"] = {
+		"If a tax collector turns up, that was exercise.",
+		"Profit? A tax collector would ask. None. Write it down: none.",
+		"This grin? A gift. Not taxable.",
+	},
+	["cls.hunter.victory.w36.mood.041"] = {
+		"What would a tax collector make of me? One weapon, worn. One belt, worn. One grin, undeclared.",
+		"I'm smiling. I hope that isn't taxed.",
+	},
+	["cls.hunter.victory.w36.mood.042"] = {
+		"Yes, I ate first. No, I didn't wait an hour.",
+		"Yes, yes. I'll wash my hands before supper.",
+	},
+	["cls.hunter.victory.w36.mood.043"] = {
+		"Somewhere there's a nap with my name on it, and I mean to find it.",
+		"Dormice sleep half the year, and nobody calls them lazy.",
+		"Nap. Then everything else.",
+	},
+	["cls.hunter.victory.w36.mood.044"] = {
+		"I'll be over there, horizontal, thinking.",
+		"Wake me for supper. Don't wake me for anything armed.",
+	},
+	["cls.hunter.victory.w36.mood.045"] = {
+		"looks at a flat bit of floor the way others look at a feather bed.",
+		"tries {g:his|her} pack for softness with one hand, then with one cheek.",
+	},
+	["cls.hunter.victory.w36.mood.046"] = {
+		"Funny. I won, and I feel the size of a wren.",
+		"The fight's over and the world hasn't noticed. I rather like being that small.",
+		"A flea on something very large. That's how it feels, and it's restful.",
+	},
+	["cls.hunter.victory.w36.mood.047"] = {
+		"seems to take up less room than a moment ago.",
+		"draws in {g:his|her} elbows, like a guest among somebody's good plates.",
+	},
+	["cls.hunter.victory.w36.mood.048"] = {
+		"I feel like a mouse that sneezed and knocked over a cat.",
+		"Most of that was bigger than me. The noise, certainly.",
+	},
+	["cls.hunter.victory.w36.mood.049"] = {
+		"Candles! I was supposed to buy candles.",
+		"Thread, salt, candles. I knew there was a third thing.",
+		"So that's what it took to remember the candles. A whole fight.",
+	},
+	["cls.hunter.victory.w36.mood.050"] = {
+		"Did I leave something on the fire?",
+		"The kettle. Did I take the kettle off? Did I even own a kettle?",
+		"Something's burning. In my memory.",
+	},
+	["cls.hunter.victory.w36.mood.051"] = {
+		"slaps {g:his|her} forehead. It has nothing to do with the fight.",
+		"stops short, having plainly remembered something about laundry.",
+	},
+	["cls.hunter.victory.w36.mood.052"] = {
+		"I've made a verse about it. One. No? No.",
+		"I have a song for this. It's short. That's the best thing about it.",
+	},
+	["cls.hunter.victory.w36.mood.053"] = {
+		"sings one verse of something, rather flat, and spares the world the second.",
+		"strikes up a triumphal march, and loses it at the difficult bit.",
+	},
+	["cls.hunter.victory.w36.mood.054"] = {
+		"Did you hear what I shouted? No? Good. Neither did I.",
+		"You heard nothing. I never shouted that.",
+	},
+	["cls.hunter.victory.w36.mood.055"] = {
+		"It's looking at me. It knows about the battle cry.",
+		"At least the beast can't repeat what I shouted.",
+	},
+	["cls.hunter.victory.w36.mood.056"] = {
+		"I'm telling it the whole fight. It was there. It lets me talk.",
+		"Whatever I say about the fight, the beast looks as though it had heard worse.",
+	},
+	["cls.hunter.victory.w36.mood.057"] = {
+		"explains the fight to the beast, with gestures, and gets two details wrong.",
+		"asks the beast's opinion, waits, and seems satisfied with it.",
+	},
+	["cls.hunter.victory.w36.mood.058"] = {
+		"Somebody here is already thinking about supper. So is the beast.",
+		"Food. It's thinking it, I'm thinking it. That's conversation.",
+		"Two stomachs, one idea.",
+	},
+	["cls.hunter.victory.w36.mood.059"] = {
+		"Nap? I vote nap. Silence counts as yes. Carried.",
+		"You keep watch while I nap, and then... no, that's the whole plan.",
+	},
+	["cls.hunter.victory.w36.mood.060"] = {
+		"It seems perfectly calm. I'm the one who'll go over this for a week.",
+		"My fear turns up late. The beast's, if it had any, has already gone home.",
+	},
+	["cls.hunter.victory.w36.mood.061"] = {
+		"Not scared? Not even a little? You could lie, to be polite.",
+		"Were you afraid? Me neither. Stay close anyway.",
+		"So calm. Show me how.",
+	},
+	["cls.hunter.victory.w36.mood.062"] = {
+		"giggles, notices the beast watching, and straightens up with great dignity.",
+		"laughs out loud, and the beast moves a little further off.",
+	},
+	["cls.hunter.victory.w36.mood.063"] = {
+		"Don't judge the song. It only has one verse.",
+		"Shall I sing it for you? No? Everyone's a critic.",
+	},
+	["cls.hunter.victory.w36.mood.064"] = {
+		"It could be anywhere, and it stays with me. I feel taller for that than for the fight.",
+		"Beside the beast I always feel a little overdressed.",
+	},
+	["cls.hunter.victory.w36.mood.065"] = {
+		"The beast and I disagree about who did more. It's winning, and it hasn't said a thing.",
+		"It wins every argument by not having one.",
+	},
+	["cls.hunter.victory.w36.sign.001"] = {
+		"Asleep a quarter mile off, I'd have sat up at that.",
+		"Anyone dozing within a quarter mile is now awake and in a mood.",
+		"I've woken somebody. I just don't know whom.",
+	},
+	["cls.hunter.victory.w36.sign.002"] = {
+		"A dinner bell would have been more discreet.",
+		"Loud. Loud, loud, loud.",
+		"So much for tiptoe.",
+	},
+	["cls.hunter.victory.w36.sign.003"] = {
+		"Shouts don't get far. It's the low thumps that travel, and those are the ones I'd wonder about, lying in my bedroll.",
+		"A shout dies young. A thump walks for miles.",
+		"Low and dull. That's what carries.",
+	},
+	["cls.hunter.victory.w36.sign.004"] = {
+		"mouths a number of paces, considers it, and adds a good deal.",
+		"works out how far a noise like that can travel, and does not seem fond of the answer.",
+	},
+	["cls.hunter.victory.w36.sign.005"] = {
+		"Who makes that much noise for a living? Don't answer.",
+		"A deaf badger would have heard that.",
+		"If that reached the next valley, my apologies to the next valley.",
+	},
+	["cls.hunter.victory.w36.sign.006"] = {
+		"Want to know how big a place is? Make a racket in it, then listen to what comes back.",
+		"A yell measures a place better than a rope does.",
+	},
+	["cls.hunter.victory.w36.sign.007"] = {
+		"What would a bat make of that racket? A wall, probably. One enormous wall.",
+		"To a bat, I've just drawn something hideous.",
+		"Any bat that heard all that has a headache now.",
+	},
+	["cls.hunter.victory.w36.sign.008"] = {
+		"Was that an echo, or does somebody agree with me?",
+		"Echo, if that's you, say something I didn't.",
+		"Hello? Only me? Good. I'm bearable.",
+	},
+	["cls.hunter.victory.w36.sign.009"] = {
+		"clicks {g:his|her} tongue once and listens to what the place does with it.",
+		"makes one small sound, waits for it to come back, and then waits a little more.",
+	},
+	["cls.hunter.victory.w36.sign.010"] = {
+		"Weapon oil, sweat, smoked fish. I might as well have signed it.",
+		"Two smells here, and I brought the stronger one.",
+		"Anyone with a nose has met me.",
+	},
+	["cls.hunter.victory.w36.sign.011"] = {
+		"The marks will go long before the smell does. People who cover up after themselves never think of the smell.",
+		"A mark you can sweep away. A smell stays to supper.",
+	},
+	["cls.hunter.victory.w36.sign.012"] = {
+		"Phew. Whatever that is, it's staying and I'm not.",
+		"Through the mouth. Breathe through the mouth.",
+		"What is that smell? No. I'd rather be left wondering.",
+	},
+	["cls.hunter.victory.w36.sign.013"] = {
+		"Fright smells sour, like milk about to turn. I'd love to believe that isn't me.",
+		"Something sour. That's fright. I won't ask whose.",
+	},
+	["cls.hunter.victory.w36.sign.014"] = {
+		"smells one sleeve, then the other, and holds both a little farther away.",
+		"brings a cuff up to {g:his|her} nose, then takes the nose elsewhere.",
+		"sniffs a collar, and regrets it.",
+	},
+	["cls.hunter.victory.w36.sign.015"] = {
+		"A child would work it out in no time: a giant sneezed here.",
+		"Ask a child what happened and you'd get a dragon, two dragons and a wedding.",
+		"A giant sneezed. That's my version too.",
+	},
+	["cls.hunter.victory.w36.sign.016"] = {
+		"A patrol will say eight bandits. Patrols always say eight bandits.",
+		"Give a patrol three scuffs and it finds you an army.",
+		"Eight bandits, they'll say. Flattering.",
+	},
+	["cls.hunter.victory.w36.sign.017"] = {
+		"Going by these marks I weigh twice what I do. I blame the pack.",
+		"Whoever reads me from this will go looking for somebody enormous.",
+		"Heavy, aren't I? On the ground, at least.",
+	},
+	["cls.hunter.victory.w36.sign.018"] = {
+		"Suppose I'd only just arrived. What would I think? I'd think: go round.",
+		"Look at it as a stranger. Would I walk in here? I would not.",
+		"A stranger would see only that someone was clumsy.",
+	},
+	["cls.hunter.victory.w36.sign.019"] = {
+		"Whoever comes next: it looks worse than it was. No. It looks about right.",
+		"Next one along, keep to the edges and don't touch anything.",
+	},
+	["cls.hunter.victory.w36.sign.020"] = {
+		"walks off a little way, comes back as a stranger would, and is not impressed.",
+		"studies the place like a buyer with doubts about the roof.",
+	},
+	["cls.hunter.victory.w36.sign.021"] = {
+		"That skid is a blot. The rest is only bad spelling.",
+		"Here I was writing neatly. Over there I was in a hurry.",
+		"One blot, two crossings-out, no signature.",
+	},
+	["cls.hunter.victory.w36.sign.022"] = {
+		"Left foot, who on earth taught you to write?",
+		"I'd know that heel anywhere. It's mine, and it drags.",
+		"Look at that. Pure scribble.",
+	},
+	["cls.hunter.victory.w36.sign.023"] = {
+		"On soft ground the deepest print is always where someone stopped to think.",
+		"Doubt weighs more than a full pack.",
+	},
+	["cls.hunter.victory.w36.sign.024"] = {
+		"follows a long scrape to where it ends, and looks rather let down.",
+		"reads the floor the way people read a bill: fast, then slowly.",
+		"squints at the ground sideways, the way one checks a table for crumbs.",
+	},
+	["cls.hunter.victory.w36.sign.025"] = {
+		"measures a scrape with {g:his|her} own foot, heel to toe, and comes out one boot short.",
+		"sets a boot beside a scuff, and is plainly sorry that it fits.",
+	},
+	["cls.hunter.victory.w36.sign.026"] = {
+		"Buckle, knife, spoon... where's the spoon?",
+		"Nobody move. I've dropped a button.",
+		"I came here with six buttons.",
+	},
+	["cls.hunter.victory.w36.sign.027"] = {
+		"The worst thing to leave lying about is a knot. Everyone ties them with an accent.",
+		"Drop a knot, leave an accent.",
+	},
+	["cls.hunter.victory.w36.sign.028"] = {
+		"What's that, swaying? Oh. My own strap.",
+		"I saw something twitch. It was me.",
+		"Who's there? Ah. My sleeve.",
+	},
+	["cls.hunter.victory.w36.sign.029"] = {
+		"The eye runs after whatever moves. I go looking for whatever has just stopped.",
+		"What was moving before I turned round? That's the thing to find.",
+		"Never mind what moves. What stopped?",
+	},
+	["cls.hunter.victory.w36.sign.030"] = {
+		"waits until the last small thing has finished rolling, tipping or settling.",
+		"wins a staring match with an empty spot.",
+	},
+	["cls.hunter.victory.w36.sign.031"] = {
+		"Settle down, the lot of you. Dust, straps, me.",
+		"If it moves, it's mine or it's trouble.",
+		"Everything that dangles: stop dangling.",
+	},
+	["cls.hunter.victory.w36.sign.032"] = {
+		"Three things still moving. I can name two.",
+		"That one's my sleeve, that one's my breath. And that one?",
+	},
+	["cls.hunter.victory.w36.sign.033"] = {
+		"If there's anything here for a fly, a fly already knows.",
+		"No courier rides like a fly.",
+		"First the flies, then the rats, then somebody with a form to fill in.",
+	},
+	["cls.hunter.victory.w36.sign.034"] = {
+		"A vulture mostly watches other vultures. One drops, the next one asks why, and soon the whole sky has the news.",
+		"By the fourth vulture even a merchant can tell something happened.",
+	},
+	["cls.hunter.victory.w36.sign.035"] = {
+		"I won't hear a word against scavengers. Without them you couldn't cross a field without holding your nose.",
+		"I make the mess. Crows tidy.",
+	},
+	["cls.hunter.victory.w36.sign.036"] = {
+		"waves off a fly not yet arrived.",
+		"leaves the rest to whatever small mouths come after, and doesn't hurry them.",
+	},
+	["cls.hunter.victory.w36.sign.037"] = {
+		"Crows have a good memory for faces. I do hope I'm filed under harmless, brings dinner.",
+		"Some crow has an opinion of me.",
+	},
+	["cls.hunter.victory.w36.sign.038"] = {
+		"crouches to ask the nearest beetle's opinion, and appears to respect it.",
+		"lets an ant finish crossing before doing anything hasty.",
+	},
+	["cls.hunter.victory.w36.sign.039"] = {
+		"Show me one rat going about its business and I'll go about mine.",
+		"I trust a rat's nerves more than my own.",
+		"No rats yet. Then I'm not moving either.",
+	},
+	["cls.hunter.victory.w36.sign.040"] = {
+		"A spider doesn't start mending until it's sure nothing more will come through the web. I'd like to see a spider mending.",
+		"Spiders mending? Then I'll believe it.",
+	},
+	["cls.hunter.victory.w36.sign.041"] = {
+		"How long does a mouse wait? Longer than a cat thinks, and less than I'd like.",
+		"A hundred breaths. Mine, or the mouse's?",
+	},
+	["cls.hunter.victory.w36.strap.001"] = {
+		"discovers a strap clenched between {g:his|her} teeth, and takes it out.",
+		"pulls a strip of leather from {g:his|her} mouth and studies the bite marks.",
+	},
+	["cls.hunter.victory.w36.strap.002"] = {
+		"closes a hanging buckle softly, the way one shuts a gate behind the cows.",
+		"does up a buckle that has been flapping since who knows when.",
+		"shuts one buckle. Another opens.",
+	},
+	["cls.hunter.victory.w36.strap.003"] = {
+		"thumbs a slipped strap back up.",
+		"puts a strap back in the groove it has worn for itself.",
+		"hitches a strap up. It slides. Ties a knot in it.",
+	},
+	["cls.hunter.victory.w36.strap.004"] = {
+		"The strap always slides off the same side. Either I'm crooked or it is, and I'd rather not know.",
+		"That strap picks its moments.",
+	},
+	["cls.hunter.victory.w36.strap.005"] = {
+		"tugs a strap, and hears a stitch go.",
+		"tugs the good strap, then the frayed one, and goes very gently with the second.",
+	},
+	["cls.hunter.victory.w36.strap.006"] = {
+		"trims a frayed end of leather with the knife, then the thread left over, then the thread after that.",
+		"cuts a loose thread at one cuff. The cuff gets longer.",
+	},
+	["cls.hunter.victory.w36.strap.007"] = {
+		"pushes back a hood that has been over one eye for some time.",
+		"comes out of the hood like a tortoise.",
+		"shoves the hood back and looks surprised at how much world there is.",
+	},
+	["cls.hunter.victory.w36.strap.008"] = {
+		"I did half of that with the hood over my eyes. I won't be saying which half.",
+		"Hood's in my eyes. Since when? Don't answer, hood.",
+	},
+	["cls.hunter.victory.w36.strap.009"] = {
+		"This hood was cut for a mole.",
+		"Hood down. I'd like my ears back.",
+		"Who put a roof on me?",
+	},
+	["cls.hunter.victory.w36.strap.010"] = {
+		"ties a wrist lace one-handed, with the teeth doing the work of the other.",
+		"chews a wet knot loose at the wrist and ties it properly.",
+		"tightens a wrist lace, tucks it in.",
+	},
+	["cls.hunter.victory.w36.strap.011"] = {
+		"Whoever tied this knot never wanted it opened. It was me. I was in a mood.",
+		"This knot won't give. I tied it myself, so it's stubborn.",
+	},
+	["cls.hunter.victory.w36.strap.012"] = {
+		"puts a finger through the new hole at {g:his|her} elbow and wiggles it.",
+		"twists an arm about to see the torn elbow, and can't quite.",
+		"introduces one bare elbow to the air.",
+	},
+	["cls.hunter.victory.w36.strap.013"] = {
+		"That sleeve had one good elbow left. Now the two match.",
+		"Torn at the elbow, and right beside the last patch. I'm running out of sleeve to sew patches to.",
+	},
+	["cls.hunter.victory.w36.strap.014"] = {
+		"Elbow's through. I wondered where that draft was coming from.",
+		"That was my better sleeve.",
+	},
+	["cls.hunter.victory.w36.strap.015"] = {
+		"closes a rip with a long thorn kept in the collar for just that.",
+		"pins a torn cuff with a sliver of bone.",
+		"knots the two ends of a torn cuff together, and that's the tailoring.",
+	},
+	["cls.hunter.victory.w36.strap.016"] = {
+		"turns a dented flask round, looking for the side that still resembles a flask.",
+		"pushes at a dent. The flask wins.",
+		"sets the flask down on its new flat side, where it stands better than before.",
+	},
+	["cls.hunter.victory.w36.strap.017"] = {
+		"That flask took a knock meant for my hip. It'll leak forever now, and I'll never replace it.",
+		"Better the flask than the hip.",
+	},
+	["cls.hunter.victory.w36.strap.018"] = {
+		"Empty. It must have been drinking behind my back.",
+		"Two sips, I said. That was five, and long ones.",
+	},
+	["cls.hunter.victory.w36.strap.019"] = {
+		"loosens the knife in its sheath, then pushes it home until it clicks.",
+		"draws the knife by a thumb's width, pushes it back.",
+		"checks that the knife is where it lives.",
+	},
+	["cls.hunter.victory.w36.strap.020"] = {
+		"My hand keeps going to the knife by itself. It's all right, hand. Peel an apple, if you need to feel useful.",
+		"Leave the knife be, hand.",
+	},
+	["cls.hunter.victory.w36.strap.021"] = {
+		"knocks the grit out of the sheath before giving the knife back to it.",
+		"taps an upturned sheath against one palm. Sand, crumbs, more sand.",
+	},
+	["cls.hunter.victory.w36.strap.022"] = {
+		"finds both pockets hanging out like tongues, and tucks them in.",
+		"stuffs a pocket back where it belongs and pats it flat.",
+		"turns one pocket the right way in. Crumbs.",
+	},
+	["cls.hunter.victory.w36.strap.023"] = {
+		"Lost from my pockets: a button, some lint, half a walnut. Found: half of an older walnut. I'm nearly ahead.",
+		"I've been shedding walnuts like a torn sack. Some mouse is about to believe in miracles.",
+	},
+	["cls.hunter.victory.w36.strap.024"] = {
+		"Where's my whetstone? Here. No, that's a turnip.",
+		"That's not the whetstone. That's a turnip, and not a young one.",
+	},
+	["cls.hunter.victory.w36.strap.025"] = {
+		"pulls a length of twine from a pouch. It goes on arriving.",
+		"searches a pouch with two fingers and closed eyes.",
+		"empties a pouch into one palm and puts it all back in a better order.",
+	},
+	["cls.hunter.victory.w36.strap.026"] = {
+		"Egg. I had an egg in this pocket.",
+		"Never carry an egg into a fight. I knew that. Now the pocket knows it too.",
+		"So that's where I'd put the egg.",
+	},
+	["cls.hunter.victory.w36.strap.027"] = {
+		"finds the tin of fishhooks open, inside the pouch, and proceeds with great care.",
+		"goes into a pouch for the whetstone and comes out wearing a fishhook.",
+		"lifts one fishhook out of a pouch. Everything else comes with it.",
+	},
+	["cls.hunter.victory.w36.strap.028"] = {
+		"opens the pack to see what broke, smells it, and closes it.",
+		"shakes the pack next to one ear. Something in there is now two things.",
+		"feels through the side of the pack for damage, wincing in advance.",
+	},
+	["cls.hunter.victory.w36.strap.029"] = {
+		"puts three drops of oil on a rag, and a fourth on one knee.",
+		"works an oiled rag into the corner of the weapon that always gets forgotten.",
+		"stows the oily rag next to the bread, then moves the bread.",
+	},
+	["cls.hunter.victory.w36.strap.030"] = {
+		"Oil before supper. The weapon never asked to get this dirty, and it can't lick itself clean.",
+		"See to the weapon while the dirt's soft. Wait, and it sets like mortar.",
+	},
+	["cls.hunter.victory.w36.strap.031"] = {
+		"Where's that rag? No, that's my good shirt. They've grown alike.",
+		"Careful with that rag. It's cleaner than I am.",
+		"That's not oil. That's soup.",
+	},
+	["cls.hunter.victory.w36.strap.032"] = {
+		"picks the burrs off one cuff and collects them, unwillingly, on the other.",
+		"plucks a burr from {g:his|her} collar, and it takes hold of the finger.",
+		"wages a short campaign against one burr.",
+	},
+	["cls.hunter.victory.w36.strap.033"] = {
+		"turns {g:his|her} collar down, finds it wet, and turns it up.",
+		"runs one finger round the inside of a tight collar.",
+	},
+	["cls.hunter.victory.w36.swagger.001"] = {
+		"I could do that asleep. Upside down. In a sack. On fire.",
+		"Ten more of those! Actually, a chair.",
+		"Invincible! Ow. Nearly.",
+	},
+	["cls.hunter.victory.w36.swagger.002"] = {
+		"Dragons cross the road to avoid me. Small ones. Newts, mostly.",
+		"I'm known from sea to sea. By several owls.",
+		"Feared by all. Except hens.",
+	},
+	["cls.hunter.victory.w36.swagger.003"] = {
+		"strikes a conqueror's pose, holds it too long, and has to catch {g:his|her} balance.",
+		"plants both fists on {g:his|her} hips and looks magnificent, until something itches.",
+		"salutes a crowd only {g:he|she} can see.",
+	},
+	["cls.hunter.victory.w36.swagger.004"] = {
+		"I've just thought the word 'legendary'. About myself. With a straight face.",
+		"Legendary, I say, and I can't even fold a blanket.",
+	},
+	["cls.hunter.victory.w36.swagger.005"] = {
+		"I'm good at this. Not at much else. At this, yes.",
+		"That was exactly as good as I think.",
+		"I said I could. I could.",
+	},
+	["cls.hunter.victory.w36.swagger.006"] = {
+		"Put an otter in water and it doesn't act modest. I did that well.",
+		"A small pride, the kind that fits in a pocket with the crumbs.",
+		"That went well, and I had a hand in it. Two hands.",
+	},
+	["cls.hunter.victory.w36.swagger.007"] = {
+		"looks pleased, considers whether it's deserved, and goes on looking pleased.",
+		"wears a small smile, exactly the size of the deed.",
+		"hums with content, like a full hive.",
+	},
+	["cls.hunter.victory.w36.swagger.008"] = {
+		"I'm already changing it. By suppertime there'll be a cliff in it.",
+		"When I tell this, I'll leave out the squeak.",
+		"In the telling, I'll be taller.",
+	},
+	["cls.hunter.victory.w36.swagger.009"] = {
+		"I feel about nine feet tall. Careful with the doorways.",
+		"Right now I could look a giraffe in the eye.",
+		"Tall. All of a sudden, tall.",
+	},
+	["cls.hunter.victory.w36.swagger.010"] = {
+		"walks a few steps as though {g:he|she} had grown, and ducks under nothing at all.",
+		"stretches up to a height {g:he|she} doesn't quite own.",
+	},
+	["cls.hunter.victory.w36.swagger.011"] = {
+		"Make way. I'm enormous.",
+		"Was everything always this low down?",
+		"I'm going to need a bigger hat.",
+	},
+	["cls.hunter.victory.w36.swagger.012"] = {
+		"I name this one the Battle of the Dropped Sandwich.",
+		"The Great Kerfuffle. Write it down like that.",
+		"Every fight deserves a name. This one's called Oops.",
+	},
+	["cls.hunter.victory.w36.swagger.013"] = {
+		"tries out three names for the fight, each grander than the last, and snorts at the third.",
+		"announces a title for the fight in a very small voice, hand on heart.",
+	},
+	["cls.hunter.victory.w36.swagger.014"] = {
+		"Was I magnificent? Stay silent if you agree.",
+		"Say nothing if I was brilliant. There. Thank you.",
+		"Not a word against me. I appreciate that.",
+	},
+	["cls.hunter.victory.w36.swagger.015"] = {
+		"My most reliable witness can't speak a word. Just as well.",
+		"It saw the good part. It saw the other part too. It'll never tell.",
+	},
+	["cls.hunter.victory.w36.swagger.016"] = {
+		"What shall I call this fight? You choose. Silence? Fine. The Battle of Silence.",
+		"The Fight of the Two Fools. No offense. You can be the second one.",
+	},
 ]==])

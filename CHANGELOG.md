@@ -8,6 +8,31 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W36: the hunter (issue #138)
+
+The thirty-sixth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Hunter** (2,974 texts), condition `class`: `victory` 1,037, `quest_complete` 602, `lowhp` 452, `buff` 415,
+`pet_call` 340 and `heal` 128. **1,167 intentions, 2,974 texts per language**, fifteen parallel writer subagents (authors `ai-w36-<unit>`, Opus at medium effort), written to the exact need of every pool, through the
+archive (drafts, `cli dups --state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). Ids `cls.hunter.<event>.w36.<family>.NNN`, families new to the hunter. The addon goes
+from 45,161 to **46,328 intentions** and from 107,464 to **110,438 texts per language**. [Review sheet](docs/content/reviews/W36.md).
+
+- **Added: the hunter** (`base_classes`, 1,167 intentions): victories in five angles (the place read by a professional; the fight reviewed as work; whoever fell; the first minute in the body and the kit; what it leaves
+  in the head), quests turned in in three (the job as a job; handing it in among people; why one took it and what comes next), low health in two (the body; the wits), the aspects in two (the change of posture, no aspect
+  named; the Monkey, the Hawk, the Cheetah, the Beast, the Pack and the Wild one by one), the beast's arrival in two (the moment it is there; the two of them) and looking after oneself (potion, bandage, healthstone).
+- **No line claims more than the event.** A victory does not say who struck the last blow, how many foes there were or that the fight was won alone; a quest turned in does not say what it was, who took it back or what it
+  paid; a bandage has only just begun. No line says which ranged weapon is carried, and outside `pet_call` no bare line has a beast at the side. In `pet_call` the beast's kind is never told: it may be an owl, a spider or a turtle.
+- **Who hears them.** 2,394 of the texts ask nothing but the class or, in `pet_call`, the beast; 207 ask a named aspect with its trainer level, 95 how the hurt is treated, 109 the bond or the mood of the beast, 57 a beast that
+  is out, 66 a race, 40 the type of the fallen foe, 6 a level. A hunter loads about 2,920 of the 2,974, whatever the race (orc, troll, tauren, dwarf, night elf). The need model counts every line.
+- **Short lines.** Every rule of `lowhp`, `buff` and `heal` has a variant of at most 80 bytes in both languages (`victory` and `pet_call` 90); 466 of those three pools' and `pet_call`'s 1,335 English texts are 40 bytes or less.
+- **Where they went:** all 1,167 in the `base_classes` source of `Texts/Classes/Hunter.lua` in both languages. Loaded offline as the client does, a mage gets none.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): the pools cannot fire (the need model still asks for both).
+- **Gap after W36:** soft and strict 0; random gap **169,345** (was 172,319). **59 waves** left. The next row is the mage (2,974); the hunter's last 1,339 texts moved to row W14.
+- **Measured.** M2 pick 35.3 kinstr, as on `main` (its two characters are a warrior and a paladin; the same session with hunters: 38.2 -> 34.8). `bench_pool` 1x 35.9 / 4x 36.9 / 16x 34.7 (0.97 times; gate 1.25).
+  `bench_scale`, main -> W36: memory 82.8 -> 83.4 MB, pick 25.0 -> 25.0 kinstr, B/rule at 10k 1,322 -> 1,338 and at 50k 1,179 -> 1,170. Twenty simulated hours with hunter characters, seeds 1-5 (a wrapper outside the
+  repository adds potions, bandages, aspects, quests and the beast, which the bench does not play for a hunter), first exact repetition and repeated share: orc 10.5 -> 9.4 h (1.0% -> 1.3%), troll 11.0 -> 9.5 h (0.9% -> 1.2%),
+  tauren 9.9 -> 11.2 h (1.2% -> 0.8%), dwarf 13.0 -> 10.5 h (1.0% -> 1.4%), night elf 11.7 -> 10.9 h (1.2% -> 1.2%); all five 11.2 -> 10.3 h, 1.1% -> 1.2%. Among the hunter's own lines: 2,746 -> 3,427 spoken in the 25 runs
+  (1,144 of them new), repeats 12 (0.44%) -> 6 (0.18%). What repeats first is still mostly the `muse` of the starting zones.
+- **Tests:** counts: base intentions 46328, lines loaded 46335, `base_classes` 14821, lines of the companion module 476; README totals. `TestCompanion` no longer expects the first call line to name the pet: not every line does.
+
 ### UI-AC5: the pictures and texts of the new interface (issue #532, ADR 0064)
 
 The last step of milestone M7: everything that shows or describes the addon shows the new interface. Nothing of it has been tried in the game client ([#566](https://github.com/Finland6738/azeroth-unspoken/issues/566)).
