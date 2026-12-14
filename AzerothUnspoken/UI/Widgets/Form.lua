@@ -218,7 +218,10 @@ function W.Options(parent, items, onSelect, opts)
 		self.seg:SetItemEnabled(id, on)
 		FillMenu()
 	end
-	function o:Want() return self.seg:GetWidth() end
+	function o:Want()
+		self.seg:Layout()   -- the same words take another width at another size of the text
+		return self.seg:GetWidth()
+	end
 	function o:Resize(room)
 		local want = self:Want()
 		local asMenu = want > room

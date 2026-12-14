@@ -1114,7 +1114,7 @@ end
 local function BuildHistory()
 	local h = CreateFrame("Frame", "AzerothUnspokenNarratorHistory", UIParent)
 	h:SetSize(WIDTH, 190)
-	h:SetFrameStrata("HIGH")   -- the player opened it: never hidden under the main window; the one clicked last is on top
+	h:SetFrameStrata("HIGH")   -- with the windows, not under them: the one opened or clicked last is on top
 	if h.SetToplevel then h:SetToplevel(true) end
 	h:SetClampedToScreen(true)
 	h:SetMovable(true)
@@ -1243,6 +1243,7 @@ local function Build()
 		frame:StopMovingOrSizing()
 		Narrator.dragging = false
 		Cfg().pos = W.SavePosition(frame)
+		Narrator:Avoid()   -- dropped on a window: beside it, or in its strip (#377)
 	end)
 	frame.header = header
 
@@ -1433,6 +1434,7 @@ function Narrator:ResetPosition()
 	Cfg().historyPos = nil
 	if frame then W.RestorePosition(frame, nil, DEFAULT_POS) end
 	self:PlaceHistory()
+	self:Avoid()
 end
 
 ---@return table? frame

@@ -19,7 +19,7 @@ local frame            -- its frame in the main window, once it was opened
 local rows = {}        -- [trait] = { label, slider + text + clear + source | value + source }
 local topics = {}      -- [topic] = chip
 ProfileFrame.rows = rows   -- for the tests
-local SLIDER_STEP = 5       -- #183: the "-", "+" and mouse wheel of a trait slider (0-100)
+local SLIDER_STEP = 5       -- #183: the "-" and "+" of a trait slider (0-100)
 local SIDE = 300            -- the card of the topics beside a wide card of the traits, and the gap
 local WIDE = 880            -- from this width of the page the two cards are side by side
 local ONE_LINE = 560        -- from this width inside a card a trait is one line: name, slider, value, source
@@ -46,8 +46,8 @@ local function Put(widget, card, x, y)
 	widget:SetPoint("TOPLEFT", card, "TOPLEFT", x, -y)
 end
 
--- a trait with a scale: the value changes while the handle moves and is saved at the release. #183: "-" and "+" at its ends and the
--- mouse wheel move it by SLIDER_STEP, saved at once. On a wide card one line (name, slider, value, where it comes from, the cross),
+-- a trait with a scale: the value changes while the handle moves and is saved at the release. #183: "-" and "+" at its ends
+-- move it by SLIDER_STEP, saved at once. On a wide card one line (name, slider, value, where it comes from, the cross),
 -- on a narrow one two: the name and its source over the slider and its value.
 local function BuildScale(card, form, id)
 	local def, row = Traits.defs[id], {}

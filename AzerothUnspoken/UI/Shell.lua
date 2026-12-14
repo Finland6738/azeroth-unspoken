@@ -340,7 +340,10 @@ function Shell:Left()
 	if not parts then return end
 	if current and self.views[current].leave then self.views[current].leave() end
 	if self.dialog:IsShown() then self.dialog:Hide() end
-	if self.export and self.export:IsShown() then self.export:Hide() end
+	if self.export then
+		self.export.alone = nil   -- the window is already going
+		if self.export:IsShown() then self.export:Hide() end
+	end
 	self.snackbar:Dismiss()
 end
 

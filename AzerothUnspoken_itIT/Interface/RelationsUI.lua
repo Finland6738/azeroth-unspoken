@@ -66,7 +66,7 @@ NS:RegisterLanguage("it", {
 		rel_opt_target = "Riconosci al bersaglio", rel_opt_target_tip = "Fa riconoscere al narratore una persona della tua lista anche quando la prendi come bersaglio. Entrare nel gruppo o un'interazione bastano già. Spento di base.",
 		-- #113 prossimità, #114 lista condivisa nell'account
 		rel_src_proximity = "vicino a te (profilo Total RP 3)",
-		rel_opt_proximity = "Riconosci chi è vicino", rel_opt_proximity_tip = "Quando il suo nome compare vicino a te, o ci passi sopra il mouse, il narratore può riconoscere una persona della tua lista, e può proporre chi ha un profilo Total RP 3 se hai consentito di leggerli. Solo per questa sessione: nulla viene salvato, nessuno viene aggiunto. Spento di base.",
+		rel_opt_proximity = "Riconosci chi è vicino", rel_opt_proximity_tip = "Quando il suo nome compare vicino a te, o ci passi sopra il mouse, il narratore può riconoscere una persona della tua lista, e può proporre chi ha un profilo Total RP 3 se hai consentito di leggerlo. Solo per questa sessione: nulla viene salvato, nessuno viene aggiunto. Spento di base.",
 		rel_proximity_now = "riconosci le persone vicine: %s.",
 		rel_opt_share = "Condividi con l'account", rel_opt_share_tip = "Tiene le tue scelte sulle persone nell'account e le condivide tra i tuoi personaggi. Spento di base: ogni personaggio ha la sua lista. Per accenderlo serve una conferma; spegnerlo non cancella nulla.",
 		rel_share_now = "lista condivisa nell'account: %s.",

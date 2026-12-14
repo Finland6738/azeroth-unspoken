@@ -319,6 +319,8 @@ T.run("UI-AC3: the grip: between the least and the largest size, never past the 
 		CURSOR = { -5000, 5000 }
 		UPDATE(0.02)
 		T.ok(math.abs(f:GetWidth() - Main.MIN_WIDTH) < 0.01 and math.abs(f:GetHeight() - Main.MIN_HEIGHT) < 0.01, "and as small as it goes")
+		ADVANCE(0.1)
+		UPDATE(0.02)   -- the page follows at most twenty times a second, also when the pointer rests
 		T.eq(#NS.SettingsFrame.views[1].pages.appearance.cards, 2, "two cards")
 		local cards = NS.SettingsFrame.views[1].pages.appearance.cards
 		T.ok(cards[2]:GetTop() < cards[1]:GetBottom(), "in one column in the smallest window")
@@ -459,6 +461,35 @@ T.run("#379: in a fight the window opens, closes, moves, changes size and page w
 	Reset()
 end)
 
+T.run("UI-AC3: hidden with the whole interface (Alt+Z, a cinematic) the page stays as it is", function()
+	Reset()
+	local key = "Dara-Stormrage"
+	NS.Relationships:AddPlayer(key, "user")
+	NS.RelationsFrame:Open({ kind = "player", key = key })
+	local f = _G[NAME]
+	f.scripts.OnHide(f)   -- the client runs it for a frame whose parent is hidden: the frame itself is still shown
+	T.eq(NS.RelationsFrame:CurrentView(), "detail", "the person is still open")
+	Shell:Close()
+	T.eq(NS.RelationsFrame:CurrentView(), "list", "and goes only when the window closes")
+	NS.Relationships:Remove("player", key)
+	Reset()
+end)
+
+T.run("UI-AC3: a text to copy survives Alt+Z, and never takes a window that was open before it", function()
+	Reset()
+	local f = _G[NAME]
+	Shell:ShowExport("text", "mem_export")   -- with the window closed: it opens for the text alone
+	f.scripts.OnHide(f)
+	T.ok(Shell:IsExportOpen(), "still there when the interface comes back")
+	Shell:Close()   -- the window goes by itself, not from the text's own button
+	T.ok(not Shell.export:IsShown(), "gone with the window")
+	Shell:Open("journal")
+	Shell:ShowExport("text", "mem_export")
+	Shell.export.close:Click()
+	T.ok(not Shell.export:IsShown() and Main:IsOpen(), "opened from a page, closing it leaves the page")
+	Reset()
+end)
+
 T.run("UI-AC3: Esc: the question first, then the window", function()
 	Reset()
 	Shell:Open("journal")
@@ -516,6 +547,30 @@ T.run("#377: without room the window gives the line a strip, for as long as it i
 		T.eq(page:GetHeight(), free, scale .. ": the line is gone, and so is the strip")
 		T.ok(not Main:IsDocked() and not Narrator.docked, scale .. ": nothing is left of it")
 	end
+	Reset()
+end)
+
+T.run("#377: a box dragged out of its strip and dropped on the window goes back to a free place", function()
+	Reset()
+	NS.cdb.windows[NAME] = { "CENTER", "CENTER", 0, 0, w = 1600, h = 1000 }
+	Shell:Open("journal")
+	Gateway:Propose(LINE, { player = "Garrosh" }, {})
+	local f = Narrator:GetFrame()
+	T.ok(Narrator.docked, "in its strip")
+	f.header.scripts.OnDragStart(f.header)
+	f:ClearAllPoints()
+	f:SetPoint("CENTER", UIParent, "CENTER", 0, 0)
+	f.header.scripts.OnDragStop(f.header)
+	local _, b, _, t = NS.Windows.Rect(f)
+	local _, wb = Main:Rect()
+	T.ok(Narrator.docked and b >= wb and t <= wb + _G[NAME].dockRoom * Main.Scale() + 0.01, "and in it again")
+	-- the line over the strip starts at the right of the rail, whatever its width
+	NS.Config:Set("ui.railLabels", true)
+	T.eq(_G[NAME].dockLine:GetLeft(), _G[NAME]:GetLeft() + _G[NAME].rail, "the line keeps off the rail")
+	NS.Config:Set("ui.railLabels", false)
+	Narrator:Clear()
+	f:Hide()
+	NS.db.ui.narrator.pos = nil
 	Reset()
 end)
 
@@ -601,6 +656,9 @@ T.run("#503: the text of the window has its own size: the window's and no other"
 	local outside = elsewhere:FontSize()
 	row.seg.buttons.larger:Click()
 	T.eq(NS.db.ui.textSize, "larger", "chosen")
+	for id, b in pairs(row.seg.buttons) do
+		T.ok(b:GetWidth() >= b.label:GetStringWidth() + 40, id .. ": a choice grows with its word: " .. b:GetWidth())
+	end
 	T.eq(tip:FontSize(), math.floor(before * 1.3 + 0.5), "the texts of the window grow at once")
 	T.eq(elsewhere:FontSize(), outside, "a text of another window does not")
 	T.eq(_G[NAME].title:FontSize(), NS.Theme.fontSpecs.DisplaySmall[2], "nor the title bar")

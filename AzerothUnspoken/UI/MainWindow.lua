@@ -191,11 +191,18 @@ local function FollowSize()
 	local k = MainWindow.Scale()
 	local w = max(MainWindow.MIN_WIDTH, min(MainWindow.MAX_WIDTH, d.w + (cx - d.x) / k, (sw / 2 - d.left) / k))
 	local h = max(MainWindow.MIN_HEIGHT, min(MainWindow.MAX_HEIGHT, d.h - (cy - d.y) / k, (d.top + sh / 2) / k))
-	if abs(w - frame.w) < 0.5 and abs(h - frame.h) < 0.5 then return end
-	frame.w, frame.h = w, h
-	frame.x, frame.y = d.left + w * k / 2, d.top - h * k / 2
-	Put()
-	Moved(true)
+	if abs(w - frame.w) >= 0.5 or abs(h - frame.h) >= 0.5 then
+		frame.w, frame.h = w, h
+		frame.x, frame.y = d.left + w * k / 2, d.top - h * k / 2
+		Put()
+		d.stale = true
+	end
+	-- the page is laid out at most twenty times a second while the corner moves, and once more when it is let go
+	local now = GetTime()
+	if d.stale and now - (d.drawn or 0) >= 0.05 then
+		d.drawn, d.stale = now, nil
+		Moved(true)
+	end
 end
 
 local function Follow(fn) frame.mover:SetScript("OnUpdate", fn) end
@@ -235,8 +242,7 @@ function MainWindow:EndResize()
 	FollowSize()
 	frame.sizing = nil
 	Follow(nil)
-	if abs(frame.w - d.w) < 0.5 and abs(frame.h - d.h) < 0.5 then return end   -- clicked and let go where it was
-	Save(true)
+	if abs(frame.w - d.w) >= 0.5 or abs(frame.h - d.h) >= 0.5 then Save(true) end   -- else clicked and let go where it was
 	Moved(true)
 end
 
@@ -269,8 +275,7 @@ function MainWindow:Dock(width, height, left)
 		frame.body:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", 0, room)
 		frame.dockLine:SetShown(room > 0)
 		frame.dockLine:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", 0, room)
-		frame.dockLine:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", frame.rail, room)
-		if NS.Shell then NS.Shell:Layout() end
+		if NS.Shell then NS.Shell:Layout() end   -- which sets the rail, and the line's left end with it
 	end
 	if not height then return nil end
 	local l, b, r = self:Rect()
@@ -280,7 +285,10 @@ end
 
 ---The width of the rail: the strip is at its right.
 ---@param width number
-function MainWindow:SetRail(width) frame.rail = width end
+function MainWindow:SetRail(width)
+	frame.rail = width
+	frame.dockLine:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", width, frame.dockRoom)
+end
 
 ---@return boolean docked the narrator's box is inside the window now
 function MainWindow:IsDocked() return frame ~= nil and frame.dockRoom > 0 end
@@ -354,11 +362,13 @@ local function Build()
 	f.dockLine:Hide()
 	BuildGrip(f)
 	-- hidden while it is dragged (Esc, a command): it stops where it is
-	f:SetScript("OnHide", function()
+	f:SetScript("OnHide", function(self)
 		MainWindow:EndMove()
 		MainWindow:EndResize()
 		W.HideTip()
-		if NS.Shell then NS.Shell:Left() end
+		W.StopTyping()   -- what was being written is saved, whatever hides the window
+		-- hidden with the whole interface (Alt+Z, a cinematic) it is still open: the page stays as it is
+		if NS.Shell and not self:IsShown() then NS.Shell:Left() end
 	end)
 	f.auMoved = true   -- it has a place of its own: never shifted over another window (UI/Windows.lua)
 	f.auRect = function() return MainWindow:Rect() end

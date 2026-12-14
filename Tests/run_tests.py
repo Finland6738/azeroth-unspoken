@@ -424,17 +424,21 @@ print("\nTEST LUA")
 # that fails half-way never leaves a frame on screen that blocks the clicks. The windows' files only: the narrator box
 # and the speak button are shown on purpose.
 win_frames_ = 0
-for f_ in ("Widgets.lua", "JournalFrame.lua", "RelationsFrame.lua", "ProfileFrame.lua", "Wizard.lua", "DialogueFrame.lua"):
+for f_ in ("Widgets.lua", "MainWindow.lua", "Shell.lua", "Wizard.lua", "DialogueFrame.lua"):
     src_ = open(os.path.join(ADDON, "UI", f_), encoding="utf-8").read().split("\n")
     for i_, line_ in enumerate(src_):
-        m_ = re.match(r'\s*(?:local\s+)?(\w+) = CreateFrame\("\w+", ("AzerothUnspoken\w+"|opts\.name), (UIParent|parent or UIParent)\)', line_)
+        m_ = re.match(r'\s*(?:local\s+)?(\w+) = CreateFrame\("\w+", ("AzerothUnspoken\w+"|opts\.name|MainWindow\.NAME), (UIParent|parent or UIParent|f)\)', line_)
         if m_:
             win_frames_ += 1
             check(i_ + 1 < len(src_) and src_[i_ + 1].strip().startswith(m_.group(1) + ":Hide()"),
                   f"{f_}:{i_ + 1}: hidden right after CreateFrame (#192)")
-    if f_ != "Widgets.lua" and f_ != "DialogueFrame.lua":
+    if f_ == "Wizard.lua":
         check("W.Window(" in "\n".join(src_), f"{f_}: the window is made by W.Window (#187)")
-check(win_frames_ == 2, f"the named frames of the windows: W.Window and the dialogue window ({win_frames_})")
+check(win_frames_ == 4, f"the named frames of the windows: W.Window, the main window, its text to copy and the dialogue window ({win_frames_})")
+# UI-AC3: the journal, Relationships, the soul and the settings are pages of the main window: none makes a window of its own
+for f_ in ("JournalFrame.lua", "RelationsFrame.lua", "ProfileFrame.lua", "SettingsFrame.lua"):
+    src_ = open(os.path.join(ADDON, "UI", f_), encoding="utf-8").read()
+    check("Shell:Register(" in src_ and "W.Window(" not in src_ and '"AzerothUnspoken' not in src_, f"{f_}: a page of the main window")
 for name in LUA_TESTS:
     run_lua_test(name)
 

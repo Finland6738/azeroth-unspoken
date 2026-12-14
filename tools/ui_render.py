@@ -357,7 +357,7 @@ def main():
     a.add_argument("--theme", default="nebula")
     a.add_argument("--vision", default="normal")
     a.add_argument("--open", default="NS.JournalFrame:Open()")
-    a.add_argument("--roots", default="AzerothUnspokenJournal")
+    a.add_argument("--roots", default="AzerothUnspokenWindow")
     a.add_argument("--out", default="page.html")
     o = a.parse_args()
     c = Client(o.lang)

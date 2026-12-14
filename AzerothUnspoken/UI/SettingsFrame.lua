@@ -942,9 +942,9 @@ local function FillPanel()
 end
 
 local function CreatePanel()
-	panel = CreateFrame("Frame")
-	panel.name = NS.name
+	panel = CreateFrame("Frame", nil, UIParent)
 	panel:Hide()
+	panel.name = NS.name
 	SettingsFrame.panel = panel
 	function panel:Refresh()
 		if not self:IsShown() then return end
