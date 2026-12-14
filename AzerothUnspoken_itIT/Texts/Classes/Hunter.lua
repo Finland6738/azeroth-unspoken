@@ -7221,4 +7221,5312 @@ NS:RegisterContextTexts("class:hunter", "itIT", "base_classes", [==[
 		"disfa un pezzo di cordino intrecciato, capo per capo, e ne allinea i fili.",
 		"attorciglia tre fili in uno solo strofinandoli sulla coscia, dà uno strappo e sembra approvare il risultato.",
 	},
+	["cls.hunter.buff.w36.aspect.001"] = {
+		"La scimmia mangia la metà matura e il resto lo tira a qualcuno. Ne capisco il fascino.",
+		"Mangiare il frutto, lanciare la buccia.",
+	},
+	["cls.hunter.buff.w36.aspect.002"] = {
+		"allunga una mano verso un ramo che nessuno ha messo lì, e finisce per grattarsi la nuca.",
+		"lascia penzolare un braccio, molle come una manica stesa ad asciugare.",
+	},
+	["cls.hunter.buff.w36.aspect.003"] = {
+		"Lo so, che figura ci faccio. Con un'ascia nel fianco ne farei una peggiore.",
+		"Ridete pure. Le risate non lasciano lividi.",
+	},
+	["cls.hunter.buff.w36.aspect.004"] = {
+		"Le scimmie rubano cappelli, cucchiai e pranzi. A me danno soltanto la fuga.",
+		"Niente furti, solo la fuga.",
+		"Mani da ladro, e nemmeno una tasca.",
+	},
+	["cls.hunter.buff.w36.aspect.005"] = {
+		"Ma la scimmia si spaventa, o alza soltanto la voce?",
+		"Cosa fa paura a una scimmia? Un'altra, ma zitta.",
+	},
+	["cls.hunter.buff.w36.aspect.006"] = {
+		"Se comincio a tirare oggetti, è tecnica.",
+		"Non passatemi niente che si possa lanciare.",
+	},
+	["cls.hunter.buff.w36.aspect.007"] = {
+		"Le scimmie litigano per un fico con tutta la faccia, e poi si spulciano a vicenda.",
+		"Tanto strepito, e dopo cinque minuti dormono in un mucchio.",
+		"Mezza lite, sempre, è teatro.",
+	},
+	["cls.hunter.buff.w36.aspect.008"] = {
+		"Le scimmie insultano i leopardi. Prima però si arrampicano, e questo lo dimenticano tutti.",
+		"Prima si sale, poi si insulta. In quest'ordine.",
+		"La maleducazione vuole sotto un bel ramo alto, se no resta un discorso breve.",
+	},
+	["cls.hunter.buff.w36.aspect.009"] = {
+		"Il falco guarda quel che ha vicino come una duchessa guarda la minestra sulla manica.",
+		"Tanto disprezzo in così pochi etti di uccello.",
+	},
+	["cls.hunter.buff.w36.aspect.010"] = {
+		"Per lo più il falco sta seduto. Sugli stendardi non lo mettono mai.",
+		"Ore e ore su un palo, a non far niente con una cura immensa.",
+		"Lo dipingono in picchiata. Andrebbe dipinto su un palo, sotto la pioggerella, che pensa ai topi.",
+	},
+	["cls.hunter.buff.w36.aspect.011"] = {
+		"C'è un istante in cui l'uccello ha già deciso, e solo l'aria non l'ha ancora saputo.",
+		"Prima è immobile. Poi è altrove.",
+	},
+	["cls.hunter.buff.w36.aspect.012"] = {
+		"Il falco sbaglia molto più spesso di quanto prenda. Solo che non ne parla.",
+		"Sbagliare, posarsi, fare la faccia annoiata. Scuola del falco.",
+		"Guarda che sbaglia anche lui. L'arte sta tutta nel lisciarsi le penne dopo.",
+	},
+	["cls.hunter.buff.w36.aspect.013"] = {
+		"La creatura più superba dell'aria, e bastano due passeri inviperiti a farla sloggiare.",
+		"Le rondini strapazzano i falchi. Mi consola.",
+	},
+	["cls.hunter.buff.w36.aspect.014"] = {
+		"Che ne penserà il falco, delle mani? Zampe senza un mestiere, probabilmente.",
+		"Chissà che direbbe di come sto immobile. Sei su dieci?",
+		"A un falco potrei servire a qualcosa? Da palo, forse.",
+	},
+	["cls.hunter.buff.w36.aspect.015"] = {
+		"stende una mano davanti a sé, la guarda male e poi guarda oltre.",
+		"ritrova a fatica la propria manica, dopo averla cercata con gli occhi molto più in là.",
+	},
+	["cls.hunter.buff.w36.aspect.016"] = {
+		"Il ghepardo scatta, poi si butta su un fianco ad ansimare. A me tocca solo la prima metà.",
+		"Niente corre di più. Niente si stanca prima.",
+		"Finisce prima che si sbucci una cipolla.",
+	},
+	["cls.hunter.buff.w36.aspect.017"] = {
+		"si guarda le ginocchia, a cui pare sia venuta un'idea.",
+		"saltella sui talloni.",
+		"non trova una posizione che ai piedi vada bene.",
+	},
+	["cls.hunter.buff.w36.aspect.018"] = {
+		"Perfino le mosche rinunciano.",
+		"Una mosca segue un bue stanco per miglia. Dietro a me, no.",
+		"Tanti saluti alle zanzare. Si trovino qualcuno più lento.",
+	},
+	["cls.hunter.buff.w36.aspect.019"] = {
+		"Non sa ruggire, lo sapevi? La cosa più veloce su quattro zampe, e pigola come un pulcino.",
+		"Il ghepardo pigola. Non mi crede mai nessuno.",
+		"Un gatto così, e la voce di un passero raffreddato.",
+	},
+	["cls.hunter.buff.w36.aspect.020"] = {
+		"A guardarlo bene è tutto costole e apprensione. Per essere svelto ha rinunciato al resto.",
+		"La velocità è quel che resta a chi posa ogni difesa.",
+		"Una bestia magra, a una botta dal disastro. Adesso anch'io.",
+	},
+	["cls.hunter.buff.w36.aspect.021"] = {
+		"si piega in avanti su un ginocchio, come chi in gara aspetta che cada il fazzoletto.",
+		"porta indietro un piede.",
+	},
+	["cls.hunter.buff.w36.aspect.022"] = {
+		"prende il fiato di chi sta per tuffarsi, e per ora non si tuffa in niente.",
+		"scalpita come un puledro davanti al cancello.",
+	},
+	["cls.hunter.buff.w36.aspect.023"] = {
+		"guarda il suolo alle proprie spalle, che ha ben poco da raccontare.",
+		"solleva uno stivale, esamina il punto dov'era e ce lo rimette.",
+		"strofina il tacco sul nulla.",
+	},
+	["cls.hunter.buff.w36.aspect.024"] = {
+		"Scimmia, falco: quelli un nome ce l'hanno. Ma questa, che bestia è? Nessuno lo dice mai.",
+		"Sì, ma quale bestia?",
+		"Chiedi che animale sia e tutti cambiano discorso. Io non chiedo più.",
+	},
+	["cls.hunter.buff.w36.aspect.025"] = {
+		"Ogni villaggio ha una cosa che nessuno ha visto bene, grossa come un fienile. Per me è solo prudente.",
+		"Grossa come un fienile, giurano. Vista? Vista no.",
+		"Cosa farà tutto il giorno, quella cosa mai vista dietro l'ovile? Riordina, immagino.",
+	},
+	["cls.hunter.buff.w36.aspect.026"] = {
+		"Segugi, esattori, gente con domande: buona giornata a tutti.",
+		"All'esattore dite che sono una diceria.",
+	},
+	["cls.hunter.buff.w36.aspect.027"] = {
+		"posa ogni piede prima di taglio, piano, e poi tutto il resto.",
+		"sta come un sasso che è lì da sempre.",
+		"si fa qualunque.",
+	},
+	["cls.hunter.buff.w36.aspect.028"] = {
+		"La volpe torna sui suoi passi per seminarti. Io mi risparmio la fatica.",
+		"Niente ruscelli da guadare. Da pigri, ma all'asciutto.",
+	},
+	["cls.hunter.buff.w36.aspect.029"] = {
+		"Dicono i pastori che il passo di tutti lo fa lo zoppo. Adesso lo zoppo è svelto.",
+		"Decide il più lento. Si aiuti quello.",
+		"Un branco corre quanto il suo piede più malconcio. Per fortuna, quel piede oggi ha un aiuto.",
+	},
+	["cls.hunter.buff.w36.aspect.030"] = {
+		"si fa un po' da parte e lascia spazio a chi lo volesse.",
+		"batte il tempo sulla coscia con due dita, breve e regolare.",
+		"segna il ritmo con un tacco.",
+	},
+	["cls.hunter.buff.w36.aspect.031"] = {
+		"Nella neve alta i lupi camminano uno nelle orme dell'altro. Ne passano sei, e sembra uno.",
+		"Tante zampe, una sola fila di orme.",
+		"Il secondo lupo fatica meno del primo. Il branco, in gran parte, serve a questo.",
+	},
+	["cls.hunter.buff.w36.aspect.032"] = {
+		"Correre per conto proprio, ma in compagnia. Come piace a me.",
+		"Corri pure qui di fianco. Basta non parlare.",
+	},
+	["cls.hunter.buff.w36.aspect.033"] = {
+		"Lo fanno anche le oche, solo che si lamentano di più.",
+		"Come le oche, ma senza starnazzare.",
+		"Al primo che starnazza, me ne vado.",
+	},
+	["cls.hunter.buff.w36.aspect.034"] = {
+		"Un branco non si ferma sulla porta a discutere chi passa prima.",
+		"C'è sempre chi si ferma ad allacciarsi lo stivale. Se il branco sono io, so anche chi è.",
+		"Nessun animale ha mai detto: andate pure, vi raggiungo.",
+	},
+	["cls.hunter.buff.w36.aspect.035"] = {
+		"guarda a sinistra, poi a destra, come se si stesse formando una fila.",
+		"cerca con gli occhi i ritardatari.",
+	},
+	["cls.hunter.buff.w36.aspect.036"] = {
+		"La natura è la parente che litiga a tavola. Non si vince: ci si siede più in là.",
+		"Cara vecchia natura. Con lei piange sempre qualcuno.",
+		"Ti vuole bene, ti punge, e poi chiede perché non ti fai mai vedere.",
+	},
+	["cls.hunter.buff.w36.aspect.037"] = {
+		"Strappate, bruciate, calpestate, e rispuntano alla prima pioggia. Le erbacce avrebbero da insegnarmi.",
+		"Chiedere al dente di leone come si fa.",
+		"Il cardo non lo annaffia nessuno. Non occorre.",
+	},
+	["cls.hunter.buff.w36.aspect.038"] = {
+		"Tutti gli argomenti di un fungo stanno in uno sbuffo di polvere. Per una volta ho la risposta pronta.",
+		"I funghi sono educati, finché non li pesti.",
+	},
+	["cls.hunter.buff.w36.aspect.039"] = {
+		"Scorpioni, api, chiunque porti rancore in fondo alla schiena: non così vicino, grazie.",
+		"Pungete chi ha paura di voi.",
+	},
+	["cls.hunter.buff.w36.aspect.040"] = {
+		"arriccia il naso, come per avvertire l'aria di comportarsi bene.",
+		"rivolge a un nuvolone invisibile uno sguardo lungo e per nulla colpito.",
+	},
+	["cls.hunter.buff.w36.aspect.041"] = {
+		"Altrove c'è un animale. Qui c'è la casa al completo: spine, funghi e tuoni.",
+		"Dentro non c'è una bestia sola. Radici, più che altro.",
+	},
+	["cls.hunter.buff.w36.aspect.042"] = {
+		"si accuccia, sbatte gli occhi e pare a suo agio come un rospo nel brutto tempo.",
+		"si accovaccia come un rospo, e si annoia altrettanto.",
+	},
+	["cls.hunter.buff.w36.borrow.001"] = {
+		"Occhio ai miei gomiti: hanno smesso di chiedere il permesso.",
+		"Gomiti! Scusate. Gomiti.",
+		"Lasciatemi un braccio di spazio tutt'intorno, a meno che le costole non vi prudano.",
+	},
+	["cls.hunter.buff.w36.borrow.002"] = {
+		"Ogni colpo deve pur cadere in un posto. Quel posto glielo cedo volentieri.",
+		"Il posto se lo tenga pure il colpo.",
+		"In fondo è un'abitudine sola: andarsene da un posto un attimo prima che lo colpiscano.",
+	},
+	["cls.hunter.buff.w36.borrow.003"] = {
+		"si gratta le costole con estrema serietà.",
+		"molleggia sulle ginocchia, pende a sinistra, poi a destra, poi da tutte e due le parti, e quasi ci riesce.",
+		"salta di lato. Non c'era niente, e adesso ce n'è ancora meno.",
+	},
+	["cls.hunter.buff.w36.borrow.004"] = {
+		"Da vicino, di solito, sono un mobile. Oggi sono un mobile che si sposta.",
+		"A distanza di braccio ero uno sgabello. Ero.",
+	},
+	["cls.hunter.buff.w36.borrow.005"] = {
+		"Il buon ferro ferma un colpo. Essere altrove pesa meno e non va oliato.",
+		"L'armatura più economica: un passo a sinistra.",
+	},
+	["cls.hunter.buff.w36.borrow.006"] = {
+		"mostra tutti i denti al nulla, poi li mette via.",
+		"fa una smorfia che basterebbe a farsi cacciare da qualunque cena perbene.",
+	},
+	["cls.hunter.buff.w36.borrow.007"] = {
+		"Chiedetemi cosa c'è laggiù in fondo. Non chiedetemi dove ho messo il coltello.",
+		"Il coltello? Su quella collina no di certo.",
+		"Le cose lontane, volentieri. Per quelle vicine, rivolgersi al banco accanto.",
+	},
+	["cls.hunter.buff.w36.borrow.008"] = {
+		"La lontananza scrive in piccolo: un cancello aperto, un muro sbrecciato, un sasso troppo chiaro.",
+		"Guardare gli orli: lì qualcosa si muove.",
+		"Anche l'orizzonte ha le sue note a margine.",
+	},
+	["cls.hunter.buff.w36.borrow.009"] = {
+		"tiene la testa perfettamente ferma mentre il resto del corpo le si sistema sotto.",
+		"gira tutta la testa dove sarebbe bastata un'occhiata.",
+	},
+	["cls.hunter.buff.w36.borrow.010"] = {
+		"State fuori dalla media distanza, per cortesia. La sto usando.",
+		"Sotto i dieci passi, ormai, mi annoio.",
+	},
+	["cls.hunter.buff.w36.borrow.011"] = {
+		"sbatte le palpebre, piano, e continua a guardare.",
+		"fissa qualcosa di lontanissimo, o forse nulla, con la stessa attenzione.",
+		"smette di sbattere le palpebre per un tempo che mette a disagio.",
+	},
+	["cls.hunter.buff.w36.borrow.012"] = {
+		"Il gusto delle distanze, sì. Il volo se lo tiene stretto.",
+		"Ali non comprese. Ho controllato.",
+		"Darei tutta la mira lunga per una bella planata fino a cena. Nessuno me la propone.",
+	},
+	["cls.hunter.buff.w36.borrow.013"] = {
+		"Do il meglio di me da molto lontano. Me lo dicono in parecchi.",
+		"Più indietro. No, di più. Così, perfetto.",
+	},
+	["cls.hunter.buff.w36.borrow.014"] = {
+		"Nessuno mi urti. Vado giù come una scopa.",
+		"Uno schiaffo e cammino come un vitello appena nato.",
+	},
+	["cls.hunter.buff.w36.borrow.015"] = {
+		"Il guaio di arrivare presto è che poi tocca stare lì a parlare con la gente.",
+		"In anticipo, al solito. E adesso?",
+		"Arriverò, dovunque sia, prima di aver pensato cosa dire.",
+	},
+	["cls.hunter.buff.w36.borrow.016"] = {
+		"Dal ginocchio in giù c'è più gamba di quanta ne avessi portata.",
+		"Di chi sono queste gambe, e dove vanno?",
+	},
+	["cls.hunter.buff.w36.borrow.017"] = {
+		"Se non riesco a fermarmi, saluto con la mano.",
+		"Porte aperte, per favore, ovunque stia andando!",
+	},
+	["cls.hunter.buff.w36.borrow.018"] = {
+		"Di corsa non si vedono i funghi. Un po' mi dispiace sempre.",
+		"Piedi svelti, e mezzo mondo non letto.",
+	},
+	["cls.hunter.buff.w36.borrow.019"] = {
+		"lega tutto quello che penzola, poi fa un salto per sentire cosa manca.",
+		"stringe le cinghie di un buco più del solito.",
+	},
+	["cls.hunter.buff.w36.borrow.020"] = {
+		"Scusate, stivali. Voi eravate qui per camminare.",
+		"La cena non me lo perdonerà.",
+		"Se ho scordato qualcosa, quando mi verrà in mente sarà già rimasto miglia indietro.",
+	},
+	["cls.hunter.buff.w36.borrow.021"] = {
+		"Svelti, finché niente mi colpisce!",
+		"Correre è facile. Il mestiere è restare in piedi.",
+		"Al primo guaio lo tolgo. Con le stelline intorno alla testa corro male.",
+	},
+	["cls.hunter.buff.w36.borrow.022"] = {
+		"Per un po' non sono nessuno in particolare. È più riposante di quanto sembri.",
+		"Né nome, né commissioni, né fretta.",
+	},
+	["cls.hunter.buff.w36.borrow.023"] = {
+		"Se qualcuno mi sta cercando, chiedo scusa: il lavoro gli è appena diventato noioso.",
+		"E allora trovatemi. Portatevi il pranzo.",
+		"Chi mi stava dietro, adesso non sta dietro a nessuno.",
+	},
+	["cls.hunter.buff.w36.borrow.024"] = {
+		"Un bravo segugio di mestiere ci perderebbe un pomeriggio. Gli dovrei da bere.",
+		"Scusa, collega, chiunque tu sia.",
+		"Conosco quell'imprecazione, quella che si borbotta al terreno vuoto. Magari ora tocca a me.",
+	},
+	["cls.hunter.buff.w36.borrow.025"] = {
+		"Né un'impronta né una briciola. Che ospite sarei.",
+		"Io, qui? Da provare.",
+	},
+	["cls.hunter.buff.w36.borrow.026"] = {
+		"Sapone e cipolle tradiscono più gente delle impronte. Per un po', non tradiscono me.",
+		"Nemmeno il bucato parlerà.",
+		"Steli rotti, erba piegata, cenere tiepida, chiacchiere: l'elenco lo so. Non lascio niente di tutto ciò.",
+	},
+	["cls.hunter.buff.w36.borrow.027"] = {
+		"stringe i gomiti ai fianchi e diventa, chissà come, più difficile da descrivere.",
+		"ha la faccia di chi ci si dimentica di nominare.",
+	},
+	["cls.hunter.buff.w36.borrow.028"] = {
+		"Il rovescio: se mi perdo, non posso nemmeno tornare sui miei passi.",
+		"Perdermi, adesso, sarebbe un lavoro fatto bene.",
+		"Essere introvabile mi va a genio. Fino all'ora di cena, più o meno.",
+	},
+	["cls.hunter.buff.w36.borrow.029"] = {
+		"Chi mi sta vicino allunghi il passo. Si può.",
+		"Stammi vicino, se ci sei. Da lontano non funziona.",
+		"Restate a portata di voce, e i piedi ringrazieranno.",
+	},
+	["cls.hunter.buff.w36.borrow.030"] = {
+		"Un'andatura per un branco intero. Se ci sono solo io, sarò un branco molto disciplinato.",
+		"Anche uno solo fa branco. Ho contato.",
+		"Prendo la testa, la coda e tutti e due i fianchi. A qualcuno tocca.",
+	},
+	["cls.hunter.buff.w36.borrow.031"] = {
+		"Nessuno si faccia colpire. È un ordine, soprattutto per me.",
+		"Un calcio solo e inciampa tutta la fila.",
+	},
+	["cls.hunter.buff.w36.borrow.032"] = {
+		"È l'unico modo che conosco per mettere fretta alla gente senza alzare la voce.",
+		"Mettere fretta con garbo, dai piedi in giù.",
+	},
+	["cls.hunter.buff.w36.borrow.033"] = {
+		"accorcia il passo, poi lo allunga, in cerca di uno che vada bene a chiunque.",
+		"ascolta se arrivano altri passi, e intanto gli tiene il posto.",
+	},
+	["cls.hunter.buff.w36.borrow.034"] = {
+		"C'è qualcuno? Adesso corri di più. Non c'è di che.",
+		"Gambe gratis, per chi è nei paraggi!",
+		"Conoscermi non serve. Basta starmi vicino.",
+	},
+	["cls.hunter.buff.w36.borrow.035"] = {
+		"Fulmine, sii ragionevole. Scegli qualcosa di più alto.",
+		"Se proprio deve cadere, che cada chiedendo scusa.",
+	},
+	["cls.hunter.buff.w36.borrow.036"] = {
+		"si strofina piano gli avambracci, come a spalmarci un unguento che non c'è.",
+		"si bussa sul braccio, come sul legno.",
+		"si liscia le maniche in vista di un temporale che nessuno ha annunciato.",
+	},
+	["cls.hunter.buff.w36.borrow.037"] = {
+		"Palude, i tuoi vapori tieniteli.",
+		"Aria cattiva, mettiti laggiù. Più in là.",
+		"Con le paludi non ce l'ho. Vorrei solo che non mi entrassero dentro.",
+	},
+	["cls.hunter.buff.w36.borrow.038"] = {
+		"Con le ortiche aiuta. Non è un buon motivo per sedercisi.",
+		"Aiuta, badiamo bene. Non vieta.",
+		"Una parte del male la scansa. Il resto arriva lo stesso, quindi con le vespe resto gentile.",
+	},
+	["cls.hunter.buff.w36.borrow.039"] = {
+		"Mi sento la pelle di corteccia. Che nessuno ci incida niente.",
+		"Se metto i germogli, annaffiatemi.",
+	},
+	["cls.hunter.buff.w36.borrow.040"] = {
+		"pianta i talloni e sta come una quercia già colpita dal fulmine, che le ghiande le fa lo stesso.",
+		"si abbassa appena sulle gambe, come se i piedi avessero trovato dove aggrapparsi.",
+		"mette radici.",
+	},
+	["cls.hunter.buff.w36.poise.001"] = {
+		"Se qualcosa mi copiasse così da vicino, vorrei scambiarci due parole.",
+		"E a me piacerebbe, uno sconosciuto in giro a fare me?",
+		"Lo sapranno? Spero di no.",
+	},
+	["cls.hunter.buff.w36.poise.002"] = {
+		"Le mie scuse all'originale.",
+		"Se l'originale mi vede: le intenzioni sono buone.",
+		"Vuol essere un complimento. Riuscito male.",
+	},
+	["cls.hunter.buff.w36.poise.003"] = {
+		"Una bestia lo fa molto meglio di me, e nessuno gliel'ha mai detto.",
+		"La bestia vera lo fa pensando a mangiare.",
+		"La bestia vera non sa nemmeno d'essere brava.",
+	},
+	["cls.hunter.buff.w36.poise.004"] = {
+		"china il capo verso una creatura che non c'è.",
+		"muove le labbra in una scusa, e non è per qualcuno che cammina su due gambe.",
+		"chiede scusa a qualche assente.",
+	},
+	["cls.hunter.buff.w36.poise.005"] = {
+		"Una cornacchia ci camperebbe una settimana, su una scena così.",
+		"Meglio non chiedere un parere a un corvo.",
+		"La gente farà ridere le bestie? Qualcuna di sicuro.",
+	},
+	["cls.hunter.buff.w36.poise.006"] = {
+		"Visto da fuori sembrerà un crampo.",
+		"Uno si ferma, ha un fremito e fa la faccia contenta. Cambierei strada anch'io.",
+		"Strano da fare. Da vedere, immagino, di più.",
+	},
+	["cls.hunter.buff.w36.poise.007"] = {
+		"fa una cosa, col collo e le spalle, che in qualsiasi osteria svuoterebbe una panca.",
+		"ha un fremito dappertutto, di quelli per cui i genitori richiamano i figli in casa.",
+		"fa un movimento che darebbe pensiero a un cavallo.",
+	},
+	["cls.hunter.buff.w36.poise.008"] = {
+		"Guardate pure. Basta che non mi lanciate da mangiare.",
+		"Sì, deve proprio sembrare così.",
+		"Quando va bene, l'effetto è questo.",
+	},
+	["cls.hunter.buff.w36.poise.009"] = {
+		"è {g:cambiato|cambiata} di pochissimo, e qualunque gallina se ne accorgerebbe.",
+		"sembra quasi {g:lo stesso|la stessa}, ma un cavallo vorrebbe rifletterci.",
+	},
+	["cls.hunter.buff.w36.poise.010"] = {
+		"Che nessuno guardi. Solo per questo pezzetto.",
+		"Preferirei cantare in un'osteria piena che farlo davanti alla gente.",
+		"Mondo, girati un momento.",
+	},
+	["cls.hunter.buff.w36.poise.011"] = {
+		"fa un passo, scopre che era del tipo sbagliato e lo rifà.",
+		"cammina come se le gambe fossero un'idea recente.",
+		"prova un gomito, poi l'altro, con una certa diffidenza.",
+	},
+	["cls.hunter.buff.w36.poise.012"] = {
+		"Un momento. Sono {g:tutto|tutta} spigoli.",
+		"Non parlatemi finché le ginocchia non si mettono d'accordo.",
+		"Un attimo. Quasi. Manca una spalla.",
+	},
+	["cls.hunter.buff.w36.poise.013"] = {
+		"Nei primi respiri sono una bestia disegnata da un bambino.",
+		"All'inizio è come alzarsi nella soffitta di un altro: occhio alle travi.",
+	},
+	["cls.hunter.buff.w36.poise.014"] = {
+		"Questa parte non va fatta in fretta. È qui che si va a sbattere contro le porte.",
+		"Piano. Gli stipiti adorano chi ha fretta.",
+		"Prima la porta. La dignità dopo.",
+	},
+	["cls.hunter.buff.w36.poise.015"] = {
+		"posa un piede, poi l'altro, come se si fossero appena presentati.",
+		"sta coi piedi in dentro, si corregge, e si corregge troppo.",
+	},
+	["cls.hunter.buff.w36.poise.016"] = {
+		"Uno scrivano si mette il cappello e diventa importante. Io salto il cappello.",
+		"Metti un elmo in testa a un timido e guarda come gli cresce il collo. È la stessa cosa.",
+		"C'è chi ci riesce con un cappello.",
+	},
+	["cls.hunter.buff.w36.poise.017"] = {
+		"C'è chi tiene da parte la giacca buona. Io tengo questo.",
+		"Eccomi in ghingheri. I bottoni non si vedono, tutto qui.",
+		"Questa è la mia giacca della festa.",
+	},
+	["cls.hunter.buff.w36.poise.018"] = {
+		"si raddrizza come un portiere appena abbottonato nella livrea.",
+		"indossa un portamento tutto nuovo, e nemmeno una cucitura da mostrare.",
+	},
+	["cls.hunter.buff.w36.poise.019"] = {
+		"La gente cambia forma davanti al padrone di casa. Io vado solo un po' più in là.",
+		"Tutti hanno una faccia per il mercato. Certe mie sono senza mento.",
+	},
+	["cls.hunter.buff.w36.poise.020"] = {
+		"si aggiusta un colletto che nessuno vede.",
+		"entra nella parte come un attore dietro il sipario, muovendo le labbra.",
+		"si ricompone come un banditore che sta per fare molto rumore.",
+	},
+	["cls.hunter.buff.w36.poise.021"] = {
+		"Da {g:solo|sola}, lo faccio con tutte le smorfie. In compagnia, do la colpa allo stomaco.",
+		"Quando non c'è nessuno faccio anche il verso.",
+	},
+	["cls.hunter.buff.w36.poise.022"] = {
+		"Qualcuno ha visto? No? Che spreco, questo mi è venuto bene.",
+		"Col pubblico lo faccio più in fretta, e peggio.",
+	},
+	["cls.hunter.buff.w36.poise.023"] = {
+		"guarda a sinistra, guarda a destra, e solo allora fa la smorfia che ci vuole.",
+		"lo fa in fretta e di sbieco, come chi si gratta durante un discorso.",
+		"si gira un po' di lato, come chi conta i soldi.",
+	},
+	["cls.hunter.buff.w36.poise.024"] = {
+		"ci si curva sopra, come si fa con l'ultima minestra nella scodella.",
+		"si fa un angolino con la propria spalla, e si cambia là dietro.",
+	},
+	["cls.hunter.buff.w36.poise.025"] = {
+		"oscilla in avanti, oscilla all'indietro e sceglie un punto nel mezzo.",
+		"trova al proprio peso un centro nuovo, un palmo più giù dell'altro.",
+		"si sporge più di quanto convenga, e non cade.",
+	},
+	["cls.hunter.buff.w36.poise.026"] = {
+		"Mi si è spostato il centro. Stava dietro la fibbia, ci giurerei.",
+		"Dov'è finito il mio peso? Ah. Laggiù.",
+	},
+	["cls.hunter.buff.w36.poise.027"] = {
+		"Se casco, fa parte della cosa.",
+		"Chi l'ha messo storto, il pavimento?",
+	},
+	["cls.hunter.buff.w36.poise.028"] = {
+		"Due piedi: un numero temerario, a pensarci.",
+		"Per chi ha quattro zampe, già stare {g:ritto|ritta} così dev'essere roba da saltimbanchi.",
+		"La gente tiene il pezzo più pesante in cima. Ma chi l'ha deciso?",
+	},
+	["cls.hunter.buff.w36.poise.029"] = {
+		"sembra avere la schiena più lunga di prima, e idee più severe sulle sedie.",
+		"si raddrizza dal basso in alto, un osso dopo l'altro, come una catena che viene sollevata.",
+		"fa sparire il collo per un po'.",
+	},
+	["cls.hunter.buff.w36.poise.030"] = {
+		"La spina dorsale fa come se le avanzasse un pezzo, in fondo.",
+		"Alla mia schiena va bene così. Le sedie non le sono mai piaciute.",
+		"Prima c'erano le schiene. Le sedie, molto dopo.",
+	},
+	["cls.hunter.buff.w36.poise.031"] = {
+		"Su con la schiena, dice la gente. Su fin dove?",
+		"Ah. Ecco un osso che avevo scordato.",
+	},
+	["cls.hunter.buff.w36.poise.032"] = {
+		"porta la testa in piano, come se ci fosse sopra una scodella colma.",
+		"lascia pendere le braccia più pesanti, e le mani si scordano i loro affari.",
+	},
+	["cls.hunter.buff.w36.poise.033"] = {
+		"Nessuno sta gobbo come la gente. Le bestie o si sdraiano o no.",
+		"La gobba è arrivata insieme alle panche.",
+	},
+	["cls.hunter.buff.w36.poise.034"] = {
+		"I bambini lo fanno sotto la tavola, e con più onestà: loro mordono.",
+		"A qualsiasi bambino bastano un sacco vecchio e un ruggito.",
+	},
+	["cls.hunter.buff.w36.poise.035"] = {
+		"Sì, ci giocano i bambini. Poi li chiamano a lavarsi.",
+		"Non ho più l'età? Fatemi vedere dove sta scritto.",
+		"Grr. No? Va bene, niente versi.",
+	},
+	["cls.hunter.buff.w36.poise.036"] = {
+		"piega le dita ad artiglio come un bambino che fa l'orso, poi le raddrizza.",
+		"per un battito di ciglia ha la ferocia di chi non arriva ancora al tavolo.",
+	},
+	["cls.hunter.buff.w36.poise.037"] = {
+		"Come sto? No, non rispondete.",
+		"Lo faccio piuttosto bene, modestia a parte. Molto a parte.",
+	},
+	["cls.hunter.buff.w36.poise.038"] = {
+		"Mi dona. Nessuno mi porge uno specchio, quindi chi può smentirmi?",
+		"È da vanitosi sperare che si noti?",
+		"Pagherei per vedermi di schiena, adesso.",
+	},
+	["cls.hunter.buff.w36.poise.039"] = {
+		"si volta un poco, offrendo il profilo migliore a chi fosse interessato.",
+		"mantiene la posa anche quando non ce n'è più alcun bisogno.",
+		"si esamina in cerca di migliorie.",
+	},
+	["cls.hunter.buff.w36.poise.040"] = {
+		"C'è chi si sforza e grugnisce. Io ho stile. Un po' di stile.",
+		"Nessuno dà premi a chi lo fa con grazia. Un vero torto. Arriverei {g:terzo|terza}.",
+	},
+	["cls.hunter.buff.w36.shift.001"] = {
+		"Un aspetto si leva come una camicia bagnata: un braccio fuori, l'altro che discute.",
+		"Quando se ne vanno, non se ne vanno mai tutti interi.",
+		"Le maniche. Sono sempre le maniche.",
+	},
+	["cls.hunter.buff.w36.shift.002"] = {
+		"si scuote dal collo ai calcagni, come chi esce a fatica da un sacco.",
+		"si divincola, come per convincere un paio di maniche a mollare la presa.",
+		"si scrolla di dosso qualcosa che sente solo {g:lui|lei}.",
+	},
+	["cls.hunter.buff.w36.shift.003"] = {
+		"Su uno, giù l'altro. Due insieme litigherebbero.",
+		"Ne porto uno solo. Mica sono un attaccapanni.",
+		"No, a strati non si portano.",
+	},
+	["cls.hunter.buff.w36.shift.004"] = {
+		"Dove finiscono, quando me li tolgo? Ce ne sarà un mucchio, in qualche posto.",
+		"E una volta tolto, dove va?",
+		"M'immagino un armadio pieno di forme smesse. Piegate male.",
+	},
+	["cls.hunter.buff.w36.shift.005"] = {
+		"Ne avevo già uno addosso? Fa lo stesso. Adesso ho questo.",
+		"Ne portavo uno? Tardi per chiederselo.",
+		"Questo l'ho messo o l'ho tolto?",
+	},
+	["cls.hunter.buff.w36.shift.006"] = {
+		"Controlliamo che quello che ho preso sia quello che volevo.",
+		"È quello che volevo. Ne ho quasi la certezza.",
+		"Questo qual è? Un attimo, e si presenta da solo.",
+	},
+	["cls.hunter.buff.w36.shift.007"] = {
+		"si studia le mani, dorso e palmo, come due ospiti di cui ha scordato il nome.",
+		"si tasta dalle spalle alle ginocchia, in cerca di una risposta.",
+	},
+	["cls.hunter.buff.w36.shift.008"] = {
+		"Non chiedetemi quale. Lo sto scoprendo.",
+		"Quale sia, domandatemelo fra un minuto. Per allora me l'avrà detto.",
+		"Quale? Bella domanda.",
+	},
+	["cls.hunter.buff.w36.shift.009"] = {
+		"borbotta due volte la stessa parola, la seconda con più educazione.",
+		"dice qualcosa di breve alla propria clavicola e aspetta che faccia effetto.",
+		"scambia due parole sottovoce con le costole.",
+	},
+	["cls.hunter.buff.w36.shift.010"] = {
+		"Una parola apposta non c'è, perciò dico oplà. Con oplà non si sbaglia.",
+		"Oplà non serve a niente. Senza, però, non lo faccio.",
+		"Mi è scappato a voce alta, vero? Temo di sì.",
+	},
+	["cls.hunter.buff.w36.shift.011"] = {
+		"Entra pure. Occhio alle costole.",
+		"A cuccia, là dentro. Lo spazio basta.",
+		"Oplà. Così. E adesso resta.",
+	},
+	["cls.hunter.buff.w36.shift.012"] = {
+		"schiocca la lingua, come si fa col mulo che non vuol passare il cancello.",
+		"mugola piano a bocca chiusa, finché qualcosa nella postura cede.",
+		"sussurra qualcosa senza nemmeno una vocale.",
+	},
+	["cls.hunter.buff.w36.shift.013"] = {
+		"Dopo, mi sorprendo a girare intorno alla sedia prima di sedermi.",
+		"Me lo tolgo, e mi sveglio lo stesso {g:acciambellato|acciambellata}.",
+	},
+	["cls.hunter.buff.w36.shift.014"] = {
+		"Se più tardi ti fisso il piatto, dimmi qualcosa.",
+		"Fermatemi, se comincio a sotterrare il pane.",
+		"No, non stavo per leccarlo.",
+	},
+	["cls.hunter.buff.w36.shift.015"] = {
+		"sbadiglia molto più del necessario, e richiude in fretta.",
+		"scopre i denti senza motivo, se ne accorge e li rimette via.",
+	},
+	["cls.hunter.buff.w36.shift.016"] = {
+		"La postura se ne va subito. La voglia di stare sotto i tavoli ci mette di più.",
+		"Sparisce, e per un'ora continuo ad avercela con le scope.",
+		"Quello che resta non è mai la parte utile.",
+	},
+	["cls.hunter.buff.w36.shift.017"] = {
+		"fa un giro completo su se {g:stesso|stessa} prima di mettersi {g:quieto|quieta}.",
+		"guarda il pavimento come se fosse buono per acciambellarsi.",
+	},
+	["cls.hunter.buff.w36.shift.018"] = {
+		"Permesso? Silenzio. Di solito vuol dire sì.",
+		"Con licenza di chi di dovere, chiunque sia.",
+		"Disturbo? Non disturbo.",
+	},
+	["cls.hunter.buff.w36.shift.019"] = {
+		"Io chiedo sempre. A chi, non l'ho mai capito.",
+		"Prima si chiede, anche se al banco non c'è nessuno. È buona creanza.",
+		"Ma per queste cose a chi ci si rivolge?",
+	},
+	["cls.hunter.buff.w36.shift.020"] = {
+		"si ferma come davanti alla porta di uno sconosciuto, poi entra senza muoversi.",
+		"bussa piano sul proprio petto e aspetta.",
+		"chiede permesso a nessuno, con molto garbo.",
+	},
+	["cls.hunter.buff.w36.shift.021"] = {
+		"Lo restituisco come l'ho trovato. Al massimo un po' sgualcito.",
+		"Lo renderò pulito. Anzi, più pulito di prima.",
+	},
+	["cls.hunter.buff.w36.shift.022"] = {
+		"Prude in mezzo alle scapole, proprio dove finisco io.",
+		"Comincia sempre dove le mani non arrivano.",
+	},
+	["cls.hunter.buff.w36.shift.023"] = {
+		"si dimena come chi ha addosso la lana nuova in un giorno di festa.",
+		"fa fremere un pezzetto di pelle che alla gente di solito non obbedisce.",
+		"si gratta un braccio, poi l'altro, poi rinuncia alla discrezione.",
+	},
+	["cls.hunter.buff.w36.shift.024"] = {
+		"Non sono pulci. Le riconoscerei.",
+		"Non grattarti. Non grattarti. E va bene, mi arrendo.",
+		"Prude finché non calza.",
+	},
+	["cls.hunter.buff.w36.shift.025"] = {
+		"sta lì come un panno steso finché il pizzicore non passa.",
+		"tiene le braccia staccate dal corpo, mentre la pelle prende una decisione.",
+	},
+	["cls.hunter.buff.w36.shift.026"] = {
+		"Metà di me vuole starsene in pace. L'altra metà vuole starsene in pace e fissare.",
+		"Due di me, e un solo paio di ginocchia.",
+	},
+	["cls.hunter.buff.w36.shift.027"] = {
+		"Un tavolo per una persona e mezza, grazie.",
+		"Di me ce n'è un po' più di quanto si vede. Fate spazio.",
+	},
+	["cls.hunter.buff.w36.shift.028"] = {
+		"Chi dei due lo sta pensando?",
+		"Il corpo lo presto per un po', i pensieri restano a me. Non ci ho guadagnato.",
+		"Di chi era quest'idea? Mia, credo.",
+	},
+	["cls.hunter.buff.w36.shift.029"] = {
+		"porta in viso due espressioni insieme, e la più antica non è la sua.",
+		"esita fra due modi di stare in piedi e prende un po' dell'uno e un po' dell'altro.",
+	},
+	["cls.hunter.buff.w36.shift.030"] = {
+		"già non ci bada più che a un paio di vecchie ciabatte.",
+		"ha già smesso di farci caso.",
+	},
+	["cls.hunter.buff.w36.shift.031"] = {
+		"Se a cena sono ancora così, ditemelo.",
+		"Mi scorderò di averlo addosso, come sempre. Se comincio a fare cose strane, parlate.",
+	},
+	["cls.hunter.buff.w36.shift.032"] = {
+		"Come gli occhiali: li cerchi per casa e li hai sul naso.",
+		"Tra poco mi chiederò che cosa c'è di diverso. Sarà questo.",
+	},
+	["cls.hunter.buff.w36.shift.033"] = {
+		"si ferma, la fronte aggrottata, come chi è andato a prendere qualcosa e si ritrova in dispensa.",
+		"si controlla il petto in cerca di bottoni.",
+	},
+	["cls.hunter.buff.w36.shift.034"] = {
+		"È come coi coltelli appesi al muro: la mano va su, e sa già quale.",
+		"Funziona anche quello sbagliato, ma male.",
+	},
+	["cls.hunter.buff.w36.shift.035"] = {
+		"Il resto può restare appeso al gancio. Quello che mi serve è questo.",
+		"Questo. Va bene finché va bene.",
+		"Se ne sceglie uno, si mette, e basta tentennare.",
+	},
+	["cls.hunter.buff.w36.shift.036"] = {
+		"E se ho scelto male? Cambio. Provateci voi, con gli stivali.",
+		"Sbagliato? Posso sempre cambiarlo.",
+	},
+	["cls.hunter.buff.w36.shift.037"] = {
+		"chiude una mano, come chi sceglie una chiave dal mazzo.",
+		"ha la faccia di chi ha trovato la chiave giusta prima di svegliare i vicini.",
+	},
+	["cls.hunter.buff.w36.shift.038"] = {
+		"Una bestia che cosa prenderebbe in prestito da me? I pollici, immagino.",
+		"I pollici. Le bestie verrebbero tutte per quelli.",
+	},
+	["cls.hunter.buff.w36.shift.039"] = {
+		"Magari c'è una bestia, in un prato, che sta facendo me: sospira e si tasta le tasche.",
+		"M'immagino un tasso coi miei pensieri addosso. Non gli donano.",
+	},
+	["cls.hunter.buff.w36.shift.040"] = {
+		"In cambio gli lascio il mio ginocchio matto. Patti chiari.",
+		"Prendete quel che vi pare. Più che altro sono fibbie.",
+	},
+	["cls.hunter.buff.w36.shift.041"] = {
+		"L'ansia per la settimana prossima: quella non me la prenderebbe nessuna bestia.",
+		"Chi la vorrebbe, la mia mania di alzarmi a controllare la porta?",
+		"Chi ha un po' di senno non prende in prestito i pensieri.",
+	},
+	["cls.hunter.buff.w36.shift.042"] = {
+		"si passa in rassegna in cerca di qualcosa da prestare, e si ferma ai pollici.",
+		"porge una mano vuota, come si fa col cavallo per mostrargli che non c'è inganno.",
+	},
+	["cls.hunter.heal.w36.salve.001"] = {
+		"Calma, calma. Sono solo io.",
+		"Niente gesti bruschi, che mi spavento.",
+		"Sst. È una cosa da poco. Sst.",
+	},
+	["cls.hunter.heal.w36.salve.002"] = {
+		"parla al braccio con la voce bassa che si usa coi cavalli ombrosi.",
+		"mormora sciocchezze al punto che duole mentre passa il primo giro.",
+		"comincia a fasciare piano, con le mani bene in vista del paziente.",
+	},
+	["cls.hunter.heal.w36.salve.003"] = {
+		"Una volpe ferita dorme, beve e non riceve visite. Mica male.",
+		"Cosa fa tutto il giorno una volpe zoppa? Si accuccia, si lecca e rimanda il resto.",
+		"Mai vista una volpe zoppicare al lavoro per principio.",
+	},
+	["cls.hunter.heal.w36.salve.004"] = {
+		"blocca il capo della benda col mento e lo sorveglia dall'alto del naso.",
+		"avvolge con una mano, e col mento tiene la rotta.",
+	},
+	["cls.hunter.heal.w36.salve.005"] = {
+		"Premere, premo. Guardare, no.",
+		"Vista da qui sembra una sciocchezza.",
+		"Pensa alle anatre. Anatre, anatre, anatre.",
+	},
+	["cls.hunter.heal.w36.salve.006"] = {
+		"Un finimento rotto lo aggiusto al buio. La pelle viva non ha i buchi per la fibbia.",
+		"Col cuoio è più semplice. Il cuoio non si scansa.",
+	},
+	["cls.hunter.heal.w36.salve.007"] = {
+		"Smettila di agitarti. Cioè, smetto io.",
+		"Che paziente impossibile. E morde.",
+		"Fossi un montone, una testata me la sarei già data.",
+	},
+	["cls.hunter.heal.w36.salve.008"] = {
+		"Ragnatele e saliva, dicono i boscaioli. Io ho una benda e nessun rimpianto.",
+		"Corteccia di betulla e sguardo severo, consiglia certa gente di bosco. Io parto dalla benda.",
+	},
+	["cls.hunter.heal.w36.salve.009"] = {
+		"avvolge piano, e si ferma ogni volta che il fruscio della benda copre un altro rumore.",
+		"lascia le mani alla benda e manda le orecchie a fare un giro.",
+		"fascia a tastoni, con l'orecchio altrove.",
+	},
+	["cls.hunter.heal.w36.salve.010"] = {
+		"Ogni giro copre metà di quello prima, come la paglia sui tetti.",
+		"Metà su metà, come le tegole.",
+		"Le penne lo fanno meglio di tutti: ognuna nasconde l'attacco della vicina.",
+	},
+	["cls.hunter.heal.w36.salve.011"] = {
+		"Chi ha messo le bende col pesce secco?",
+		"Questa benda ha fatto vita comune con la carne affumicata.",
+	},
+	["cls.hunter.heal.w36.salve.012"] = {
+		"Un cane, per prima cosa, se la strappa coi denti. Lo capisco, il cane.",
+		"È appena il primo giro e già vorrei levarmela. I cani hanno ragione.",
+		"Le bende non si mordono. Nemmeno le mie.",
+	},
+	["cls.hunter.heal.w36.salve.013"] = {
+		"Devo fasciare un braccio, mica fare il nido.",
+		"Più ordine. Uno scricciolo si vergognerebbe.",
+	},
+	["cls.hunter.heal.w36.salve.014"] = {
+		"fa una smorfia e non si dà la minima pena di nasconderla.",
+		"al primo giro fa una faccia da far cagliare il latte.",
+		"soffia come un'oca e continua a fasciare.",
+	},
+	["cls.hunter.heal.w36.salve.015"] = {
+		"Sono al secondo giro e la testa è già partita. Torna qui, testa.",
+		"La pelle ha i suoi tempi. Anche le querce, e nessuno le sgrida.",
+	},
+	["cls.hunter.heal.w36.salve.016"] = {
+		"Potrei chiedere aiuto. Potrei anche darmi all'arpa.",
+		"Faccio da me. Faccio da me. Quasi.",
+	},
+	["cls.hunter.heal.w36.salve.017"] = {
+		"Che nodo ci faccio, quando ci arrivo? Uno che si sciolga anche con le dita fredde.",
+		"Stretta il giusto. È una benda, mica un laccio.",
+		"Deve passarci sotto un dito, come nel sottopancia dei cavalli.",
+	},
+	["cls.hunter.heal.w36.salve.018"] = {
+		"Resterà un appunto a margine. Probabilmente: abbassati.",
+		"Se lascia il segno, so già cosa c'è scritto: più lontano, la prossima volta.",
+		"La pelle prende appunti. Io non li rileggo mai.",
+	},
+	["cls.hunter.heal.w36.salve.019"] = {
+		"Te l'avevo detto, di tenere le distanze. E tu: sì, sì.",
+		"Due parole me le sono dette. Brevi.",
+		"Qual era il piano? E io, invece, cos'ho fatto?",
+	},
+	["cls.hunter.heal.w36.salve.020"] = {
+		"prova un respiro profondo e lo ascolta, casomai scricchiolasse.",
+		"resta immobile, per non spaventare il sollievo e farlo scappare.",
+	},
+	["cls.hunter.heal.w36.salve.021"] = {
+		"A un cavallo zoppo si danno una coperta e una settimana di riposo. A me, una ramanzina.",
+		"Un animale non lo tratterei mai così. Me, sì.",
+	},
+	["cls.hunter.heal.w36.salve.022"] = {
+		"Non ho strillato. Era un richiamo per uccelli.",
+		"Era un airone. Fanno così, gli aironi.",
+		"Ahi: verso tipico della mia specie.",
+	},
+	["cls.hunter.heal.w36.salve.023"] = {
+		"Il dolore se ne va a passettini, come un gatto che non ha deciso niente.",
+		"Si allontana. Non andargli dietro.",
+		"Il male ha trovato l'uscita. Silenzio, lasciatelo passare.",
+	},
+	["cls.hunter.heal.w36.salve.024"] = {
+		"si gratta la schiena al primo appoggio che trova, come fanno gli orsi.",
+		"si stira come un gatto, arriva a metà e si accontenta.",
+	},
+	["cls.hunter.heal.w36.salve.025"] = {
+		"Gli animali guariscono senza fare progetti. Vorrei imparare.",
+		"Una bestia ferita non chiede perché. Si sdraia e aspetta di vedere come va.",
+	},
+	["cls.hunter.heal.w36.salve.026"] = {
+		"È lenta, la cosa. Anche la tartaruga, e guarda: ha la casa.",
+		"Piano. Ma le lumache arrivano.",
+		"Funziona. Con la fretta di un ghiro appena sveglio.",
+	},
+	["cls.hunter.heal.w36.salve.027"] = {
+		"esamina il punto dolente come un maniscalco davanti a uno zoccolo dubbio.",
+		"guarda il danno e sospira, da maniscalco.",
+		"strizza gli occhi sul punto che duole e ci tratta sottovoce, come sul prezzo.",
+	},
+	["cls.hunter.heal.w36.salve.028"] = {
+		"Non mi serve niente. Una parola gentile, magari. A voce bassa.",
+		"Niente storie. Una piccola, se è breve.",
+	},
+	["cls.hunter.heal.w36.salve.029"] = {
+		"Tornano gli odori. Avrei preferito le ginocchia.",
+		"L'olfatto c'è. Sento soprattutto me.",
+		"Il naso funziona. E dice: bagno.",
+	},
+	["cls.hunter.heal.w36.salve.030"] = {
+		"stende una mano e aspetta che smetta di essere interessante.",
+		"guarda le proprie dita finché il tremito si fa sottile.",
+	},
+	["cls.hunter.heal.w36.swig.001"] = {
+		"E addio passo felpato.",
+		"Questo rutto l'avranno sentito fino in fondo alla valle.",
+		"Chiedo scusa. Dev'essere entrata una rana.",
+	},
+	["cls.hunter.heal.w36.swig.002"] = {
+		"ritappa con ogni cura la bottiglia vuota, che non si versi niente.",
+		"rimette il tappo alla bottiglia finita e lo preme bene, per pura abitudine.",
+	},
+	["cls.hunter.heal.w36.swig.003"] = {
+		"I vuoti tornano utili. Questo terrà l'olio per la lampada, o gli scarabei.",
+		"Una bella sciacquata e ci metto la pece.",
+		"Il vetro si tiene. Prova tu a intagliarne dell'altro.",
+	},
+	["cls.hunter.heal.w36.swig.004"] = {
+		"Mettila in una ciotola e i topi traslocano.",
+		"Questa roba un cinghiale la lascia nel trogolo.",
+	},
+	["cls.hunter.heal.w36.swig.005"] = {
+		"Niente. Niente. Si sarà addormentata, là dentro?",
+		"Bevuta, e tutto tace. Come bussare a una tana e restare a vedere chi esce.",
+		"Un po' di pazienza. Là dentro non c'è mai stata, deve orientarsi.",
+	},
+	["cls.hunter.heal.w36.swig.006"] = {
+		"beve come i cervi alla pozza: un sorso, un'occhiata intorno, un altro sorso.",
+		"a metà bottiglia si ferma a sentire i rumori, con le guance piene.",
+		"beve, e tra una sorsata e l'altra sta in ascolto.",
+	},
+	["cls.hunter.heal.w36.swig.007"] = {
+		"C'è chi vive di trappole e giura sul grasso di tasso e la cipolla cruda. Io ho scelto la bottiglia.",
+		"Certi trappolatori mi avrebbero messo in mano un rospo. Meglio bere, ma di poco.",
+	},
+	["cls.hunter.heal.w36.swig.008"] = {
+		"Bocca aperta. Così. Nessuno ha morso nessuno.",
+		"Testa alta, manda giù e non sputare. Come coi cavalli.",
+		"Tutta. E non tenerla nella guancia, che ti vedo.",
+	},
+	["cls.hunter.heal.w36.swig.009"] = {
+		"Alla mano sinistra è arrivata. La destra aspetta ancora notizie.",
+		"Ginocchia calde, gomiti freddi. Un ordine suo non ce l'ha.",
+		"Mi scalda da un lato solo, come a sedersi storti accanto al fuoco.",
+	},
+	["cls.hunter.heal.w36.swig.010"] = {
+		"Il tappo ha strillato come un topo pestato.",
+		"Chi l'ha tappata non ha mai dovuto aprirne una in silenzio.",
+	},
+	["cls.hunter.heal.w36.swig.011"] = {
+		"Adesso il mio fiato arriva sul posto un'ora prima di me.",
+		"Salvia. Adesso so di arrosto della festa.",
+		"Con questo alito alle erbe mi si trova a un miglio di distanza.",
+	},
+	["cls.hunter.heal.w36.swig.012"] = {
+		"Non che mi servisse. L'ho bevuta perché non andasse a male.",
+		"O la bevevo, o mi toccava portarla.",
+		"Così la sacca pesa meno, tutto qui.",
+	},
+	["cls.hunter.heal.w36.swig.013"] = {
+		"ha un brivido così forte che ogni fibbia dice la sua.",
+		"manda giù l'ultimo sorso e ha un brivido enorme, uno solo.",
+	},
+	["cls.hunter.heal.w36.swig.014"] = {
+		"Acetosa? No. Roba che cresce sotto un tronco, dal lato sbagliato.",
+		"Metà di queste erbe le conosco. Dall'altra metà, di solito, giro al largo.",
+		"Radici, più che altro. E non le ha lavate nessuno.",
+	},
+	["cls.hunter.heal.w36.swig.015"] = {
+		"A chi ha bevuto la prima di tutte, senza sapere.",
+		"Qualche matto coraggioso le avrà pur assaggiate per primo. Tanto di cappello.",
+	},
+	["cls.hunter.heal.w36.swig.016"] = {
+		"La metto sempre in fondo. Sotto la fune, sotto le calze, sotto le altre calze.",
+		"D'ora in poi viaggia in cima alla sacca.",
+		"Si era infilata in una calza di riserva. Ovvio.",
+	},
+	["cls.hunter.heal.w36.swig.017"] = {
+		"Lo so, il rumore. Bevo a garganella.",
+		"Perdonate il baccano: bevo come un orso dal secchio.",
+	},
+	["cls.hunter.heal.w36.swig.018"] = {
+		"Con tutti i sassi che mi sono toccati per sedile, mai uno che facesse questo.",
+		"Di solito le pietre me le trovo sotto la schiena. Questa sta dalla mia parte.",
+	},
+	["cls.hunter.heal.w36.swig.019"] = {
+		"Non mi piace. Mi piace che funzioni.",
+		"Mi si rizzano i peli sulle braccia. E mi raddrizzo anch'io.",
+		"Roba da stregoni. La pelle mi si accappona, ma per il verso giusto.",
+	},
+	["cls.hunter.heal.w36.swig.020"] = {
+		"tiene la mano che ha stretto la pietra un po' in disparte, lontana dal resto.",
+		"usa la pietra, poi si pulisce il palmo. Poi se lo pulisce un'altra volta.",
+	},
+	["cls.hunter.lowhp.w36.brink.001"] = {
+		"prende la mira, e la mira va a farsi un giro.",
+		"mira a una cosa e strada facendo ne saluta altre tre.",
+		"lascia passare la mira una volta, due, e la acchiappa al ritorno.",
+	},
+	["cls.hunter.lowhp.w36.brink.002"] = {
+		"La mira disegna cerchi. Più piccoli, per cortesia.",
+		"Cerchi. E va bene: il nemico in mezzo, e poche storie.",
+		"Gira, gira. Scegli il momento.",
+	},
+	["cls.hunter.lowhp.w36.brink.003"] = {
+		"Il gheppio sta appeso in aria e la testa non la muove di un pelo. Fai il gheppio.",
+		"Testa ferma. Il resto sbatta pure, come al gheppio.",
+		"Di fermo basta la testa. Il gheppio ci campa.",
+	},
+	["cls.hunter.lowhp.w36.brink.004"] = {
+		"cerca un varco fra due tremiti e lo usa.",
+		"aspetta il posto quieto in mezzo al tremore. C'è. È piccolo.",
+		"trema, smette, agisce, trema.",
+	},
+	["cls.hunter.lowhp.w36.brink.005"] = {
+		"L'occhio buono è stanco. Sveglia quello pigro.",
+		"Finora ha lavorato solo il destro. Sinistro, giù dal letto.",
+		"Occhio pigro, tocca a te.",
+	},
+	["cls.hunter.lowhp.w36.brink.006"] = {
+		"trascura tutto quello che non si sposta e segue soltanto il resto.",
+		"salta con gli occhi da un movimento all'altro, come fanno le lepri.",
+		"cerca la cosa che si muove.",
+	},
+	["cls.hunter.lowhp.w36.brink.007"] = {
+		"sgrana gli occhi come fanno i gufi e fa entrare tutta la luce che trova.",
+		"fissa, a occhi tondi, come un gufo sulla trave.",
+	},
+	["cls.hunter.lowhp.w36.brink.008"] = {
+		"Palpebre come portoni di fienile, e i cardini da ungere.",
+		"Le palpebre dopo. È sempre lì sotto che succede qualcosa.",
+		"Non battere gli occhi. Non farlo. Battuti.",
+	},
+	["cls.hunter.lowhp.w36.brink.009"] = {
+		"Conta i respiri e lascia perdere il tempo. Dentro, uno. Fuori, sempre uno.",
+		"Quanti respiri ci vogliono? Facciamo quattro. Trovane quattro.",
+		"Questo era uno. E il due?",
+	},
+	["cls.hunter.lowhp.w36.brink.010"] = {
+		"Il fiato va come un mantice bucato. Tappa il buco.",
+		"Respiri corti, tutti in cima. Mandali più giù.",
+		"Dentro dal naso. Giù fino alla cintura. Fuori.",
+	},
+	["cls.hunter.lowhp.w36.brink.011"] = {
+		"Questa mano è fredda come una trota.",
+		"La sinistra! Mi sembra di portare in giro un pesce!",
+		"Dita fredde. Lavoreranno da fredde.",
+	},
+	["cls.hunter.lowhp.w36.brink.012"] = {
+		"rabbrividisce da capo a piedi, una volta sola, come i cavalli con le mosche.",
+		"trema dalla cima dei capelli in giù.",
+		"ha un brivido che parte dal collo e scende con comodo.",
+	},
+	["cls.hunter.lowhp.w36.brink.013"] = {
+		"Il sudore s'è fatto freddo. Ah. A questo punto, dunque.",
+		"Sudore freddo. Non ha neanche l'odore di quello onesto.",
+		"Fredda, lungo la schiena. Una goccia.",
+	},
+	["cls.hunter.lowhp.w36.brink.014"] = {
+		"alza l'arma fin dove la spalla permette, cioè poco.",
+		"tira su il braccio a tappe, con una sosta a ogni pianerottolo.",
+		"solleva il gomito, e il braccio segue quando può.",
+	},
+	["cls.hunter.lowhp.w36.brink.015"] = {
+		"La spalla si ferma più o meno qui. E allora la mira ha cambiato casa.",
+		"Se il braccio non sale, scendi tu. Piegati finché si incontrano.",
+		"Basso, allora. Tutto basso.",
+	},
+	["cls.hunter.lowhp.w36.brink.016"] = {
+		"In bocca ho un sapore come se ci tenessi i chiodi.",
+		"Chiodi. Sento sapore di chiodi.",
+	},
+	["cls.hunter.lowhp.w36.brink.017"] = {
+		"I rumori mi arrivano tutti dall'altra sponda di un lago.",
+		"Sento ogni cosa, ma dalla riva sbagliata.",
+		"Che baccano, laggiù oltre l'acqua. Rema, torna indietro.",
+	},
+	["cls.hunter.lowhp.w36.brink.018"] = {
+		"si porta una mano dietro l'orecchio, nel bel mezzo della mischia.",
+		"volta tutta la faccia verso un rumore, alla maniera dei cervi.",
+		"ascolta. Si acciglia. Ascolta meglio.",
+	},
+	["cls.hunter.lowhp.w36.brink.019"] = {
+		"Sento le mie fibbie e nient'altro.",
+		"Sono rimasti solo i rumori piccoli: il cuoio, una fibbia, io.",
+	},
+	["cls.hunter.lowhp.w36.brink.020"] = {
+		"C'è una costola contraria. A ogni respiro. Il carattere non le manca.",
+		"La terza costola ha da ridire. Le altre, per ora, mormorano.",
+		"Obiezione accolta, costola.",
+	},
+	["cls.hunter.lowhp.w36.brink.021"] = {
+		"stringe la cintura di un buco, per mettere d'accordo le costole.",
+		"tira la cintura come il bottaio tira il cerchio.",
+		"stringe la cintura. Un poco aiuta.",
+	},
+	["cls.hunter.lowhp.w36.brink.022"] = {
+		"posa il tallone, e il tallone ha altri progetti.",
+		"scivola, mulina le braccia, si riprende con gran contegno.",
+		"slitta di mezzo passo, e l'arma resta dritta per tutto il tempo.",
+	},
+	["cls.hunter.lowhp.w36.brink.023"] = {
+		"I talloni scivolano, le punte tengono. Chiedi ai gatti.",
+		"Peso sulle punte. Dei talloni, adesso, non mi fido.",
+		"Punte. Punte!",
+	},
+	["cls.hunter.lowhp.w36.brink.024"] = {
+		"Ma chi l'ha nutrita, quest'arma? Prima pesava la metà!",
+		"L'arma è ingrassata. O mi sto assottigliando io.",
+		"Pesi. Da quando pesi?",
+	},
+	["cls.hunter.lowhp.w36.brink.025"] = {
+		"regge l'arma come si regge un cancello che ha perso un cardine.",
+		"lascia calare l'arma, poi la va a riprendere.",
+		"punta il gomito sul fianco, e l'arma sul gomito.",
+	},
+	["cls.hunter.lowhp.w36.brink.026"] = {
+		"Sale nell'occhio buono. In quello buono, si capisce.",
+		"Con tutta la faccia a disposizione, il sudore sceglie l'occhio.",
+	},
+	["cls.hunter.lowhp.w36.brink.027"] = {
+		"Stringo così forte che sento le cuciture.",
+		"Allenta un poco la presa. Mezzo strozzato non funziona bene niente.",
+		"Presa: troppo stretta. Bene. Vale lo stesso.",
+	},
+	["cls.hunter.lowhp.w36.brink.028"] = {
+		"Cammina, mulo. Sì, lo so. L'hai già detto.",
+		"Questo corpo è un mulo, e coi muli gridare non serve. Spingi.",
+		"Op, mulo.",
+	},
+	["cls.hunter.lowhp.w36.brink.029"] = {
+		"Il cane vecchio si alza in tre tempi: davanti, dietro, sospiro.",
+		"Prima il davanti, poi il didietro. I cani l'hanno studiata bene.",
+		"Davanti. Dietro. Sospiro.",
+	},
+	["cls.hunter.lowhp.w36.brink.030"] = {
+		"La schiena è il palo della tenda. Il resto sventoli pure.",
+		"Tieni su il palo. Senza, la tenda è una coperta.",
+		"Su il palo. E il resto sventoli.",
+	},
+	["cls.hunter.lowhp.w36.brink.031"] = {
+		"ci si appoggia contro, come a una porta che qualcuno spinge dall'altro lato.",
+		"si piega in avanti finché cadere e avanzare sono quasi la stessa cosa.",
+		"ci mette tutto il peso.",
+	},
+	["cls.hunter.lowhp.w36.brink.032"] = {
+		"Lo stomaco vuole andarsene. Vada pure. Il resto mi serve.",
+		"Che momento per ripensare all'ultimo pasto!",
+	},
+	["cls.hunter.lowhp.w36.brink.033"] = {
+		"Di fianco. Di fianco, di me, ce n'è la metà.",
+		"Di taglio, come un'asse. Di piatto si prende tutto.",
+		"Fai l'asse.",
+	},
+	["cls.hunter.lowhp.w36.brink.034"] = {
+		"Piedi, fiato, occhio, mano. In fila, e senza spingere.",
+		"Si parte dai piedi. Poi il fiato. Terzo l'occhio, e la mano quando la chiamo.",
+		"Piedi. Fiato. Occhio. Mano.",
+	},
+	["cls.hunter.lowhp.w36.brink.035"] = {
+		"scopre che una cinghia è scivolata e la rimette su con la spalla sbagliata.",
+		"tiene giù col mento una cinghia che si è allentata.",
+	},
+	["cls.hunter.lowhp.w36.brink.036"] = {
+		"Il cuore fa come i cavalli su un ponte di legno. Lasciali passare.",
+		"Questo tamburo? È il cuore, che corre anche per il resto.",
+		"Meno zoccoli, cuore.",
+	},
+	["cls.hunter.lowhp.w36.brink.037"] = {
+		"ha la pelle d'oca fino ai gomiti, ogni pelo ritto a vedere che succede.",
+		"pare un gatto su un tetto bagnato.",
+	},
+	["cls.hunter.lowhp.w36.brink.038"] = {
+		"Se trovassi una bestia conciata così, le parlerei piano. Parla piano, allora.",
+		"Questo corpo è una bestia spaventata, e ascolta. Attenzione al tono.",
+		"Calma, corpo. A farti male non sono io.",
+	},
+	["cls.hunter.lowhp.w36.corner.001"] = {
+		"Mai provato a tirar fuori un tasso dalla tana? Uguale. Io però dico anche le parolacce.",
+		"Fai conto di avere svegliato un tasso.",
+		"Prego, allunga la mano. Dentro c'è il tasso.",
+	},
+	["cls.hunter.lowhp.w36.corner.002"] = {
+		"La lucertola ti lascerebbe la coda e via. Io arrivo al massimo a una manica.",
+		"Tieni, una manica! Con le lucertole funziona.",
+		"Ti accontenti di una manica?",
+	},
+	["cls.hunter.lowhp.w36.corner.003"] = {
+		"Lo scricciolo pesa meno di una moneta e zittisce un bosco intero. Io prendo lezioni.",
+		"Gli scriccioli mettono in fuga i gatti a forza di insulti. Tocca a me.",
+		"Poco peso, gran baccano.",
+	},
+	["cls.hunter.lowhp.w36.corner.004"] = {
+		"Ho pronta una cosa terribile. La tengo dietro la schiena. Non guardare.",
+		"Vedrai cosa sto per fare. Non vedo l'ora di saperlo anch'io.",
+		"Temi la mia mano sinistra.",
+	},
+	["cls.hunter.lowhp.w36.corner.005"] = {
+		"guarda oltre il nemico e sorride, come a un amico arrivato in tempo.",
+		"sorride a qualcosa dietro il nemico. Può darsi che dietro il nemico non ci sia nulla.",
+		"saluta qualcuno là dietro. Forse.",
+	},
+	["cls.hunter.lowhp.w36.corner.006"] = {
+		"C'è una trappola proprio lì. O un passo più in là. Non ricordo.",
+		"Occhio alla trappola! Quale? Appunto.",
+		"Trappola! Da qualche parte!",
+	},
+	["cls.hunter.lowhp.w36.corner.007"] = {
+		"Facciamo uno scambio: tu te ne vai e io ti dico dove abboccano.",
+		"Se te ne vai, ti cedo il mio posto migliore per pescare. Non è poco!",
+		"Ti piace il pesce?",
+	},
+	["cls.hunter.lowhp.w36.corner.008"] = {
+		"Possibile che nessun nemico accetti un biscotto e torni a casa? Sarebbe la pace più economica.",
+		"Biscotto? No? Sono solo un po' duri.",
+	},
+	["cls.hunter.lowhp.w36.corner.009"] = {
+		"porge la mano aperta, come si offrono briciole a una cornacchia, e la ritira intera.",
+		"propone una tregua alzando il palmo. Dura quanto il palmo.",
+	},
+	["cls.hunter.lowhp.w36.corner.010"] = {
+		"Metà della mia cena! Va bene, tutta! Non vuoi nemmeno sapere cos'è?",
+		"La mia cena in cambio della tua assenza. Ultimo prezzo. Quasi ultimo.",
+		"Se te ne vai, la cena è tua.",
+	},
+	["cls.hunter.lowhp.w36.corner.011"] = {
+		"borbotta l'elenco di quel che resta. Ci sta tutto fra un colpo e l'altro.",
+		"fa l'inventario: un solo articolo, una parolaccia.",
+	},
+	["cls.hunter.lowhp.w36.corner.012"] = {
+		"Cose che non sopporto: calze umide, campane di città e, da adesso, tu.",
+		"Hai appena superato le calze bagnate. Non c'era mai riuscito nessuno.",
+		"Vieni dopo la muffa.",
+	},
+	["cls.hunter.lowhp.w36.corner.013"] = {
+		"Era una parola da mulattieri. Chiedi a uno di loro cosa vuol dire, ma da lontano.",
+		"Non la conosci, quella parola? I muli sì.",
+		"E vale anche per il tuo mulo!",
+	},
+	["cls.hunter.lowhp.w36.corner.014"] = {
+		"dice una parola da far cagliare il latte a quaranta passi.",
+		"sfodera un linguaggio buono solo per i muli e i nodi bagnati.",
+		"impreca, poco ma di cuore.",
+	},
+	["cls.hunter.lowhp.w36.corner.015"] = {
+		"Rubauova! Bevipozzanghere! E mi sto appena scaldando!",
+		"Razza di... di scavarape! No, questa era fiacca.",
+		"Avanzo di cornacchia! Già meglio.",
+	},
+	["cls.hunter.lowhp.w36.corner.016"] = {
+		"Quanto lontano ti vorrei? Il doppio di così. E poi un fiume.",
+		"Più in là! Quanto? Tu intanto vai!",
+	},
+	["cls.hunter.lowhp.w36.corner.017"] = {
+		"Sei a due per te, direi. Non ti basta?",
+		"Secondo i miei conti vinci tu. Conto male: approfittane e vattene.",
+		"Sei in vantaggio. Vai a festeggiare.",
+	},
+	["cls.hunter.lowhp.w36.corner.018"] = {
+		"Prima di cena non si cade. È una regola. L'ho appena fatta.",
+		"Sdraiarmi? Per chi non si è nemmeno presentato?",
+		"No. È questione di principio.",
+	},
+	["cls.hunter.lowhp.w36.corner.019"] = {
+		"Cammino piano, sotterro la cenere, richiudo i cancelli. E questo è il ringraziamento!",
+		"Io, che richiudo tutti i cancelli! Trattarmi così!",
+		"Questa è un'offesa bella e buona.",
+	},
+	["cls.hunter.lowhp.w36.corner.020"] = {
+		"pare un airone che è scivolato: il dolore è poco, l'offesa tanta.",
+		"la prende sul personale, e si vede.",
+	},
+	["cls.hunter.lowhp.w36.corner.021"] = {
+		"Le api ronzano, prima di pungere. Quella sì che è educazione.",
+		"La vipera, almeno, prima soffia.",
+		"Le buone maniere! Mai sentite?",
+	},
+	["cls.hunter.lowhp.w36.corner.022"] = {
+		"aggrotta la fronte per qualcosa che con lo scontro non c'entra niente, poi ci torna di corsa.",
+		"si ricorda di una commissione. Proprio adesso.",
+	},
+	["cls.hunter.lowhp.w36.corner.023"] = {
+		"Buffo, la fretta mi è passata. Tu continua pure.",
+		"Mi è venuta la calma. Un vecchio guardaboschi ti direbbe che è ora di andartene.",
+		"Sst. Mi è passata la paura.",
+	},
+	["cls.hunter.lowhp.w36.corner.024"] = {
+		"Su questa rabbia ci asciugo due paia di calze. Senti che caldo!",
+		"Col nervoso che ho ci friggi un uovo. Tu porta l'uovo.",
+		"Senti che vampa? È il mio nervoso.",
+	},
+	["cls.hunter.lowhp.w36.corner.025"] = {
+		"Buona, buona... non tu. Parlo con la parte di me che scalpita.",
+		"Ferma lì! No, tu fai pure. Dicevo alla mia fifa.",
+	},
+	["cls.hunter.lowhp.w36.corner.026"] = {
+		"Ecco il piano! È corto e non ti piacerà. Non piace neanche a me.",
+		"Un piano ce l'ho. Comincia con te che guardi da quella parte.",
+		"Il piano! Dove l'ho messo, il piano?",
+	},
+	["cls.hunter.lowhp.w36.corner.027"] = {
+		"Ti sto attirando in un certo posto. Appena so quale, te lo dico.",
+		"Stai picchiando un'esca. Sì, l'esca sono io. Sì, apposta.",
+		"Si chiama fare da esca!",
+	},
+	["cls.hunter.lowhp.w36.corner.028"] = {
+		"barcolla, poi l'ultimo mezzo passo lo fa passeggiando, perché sembri voluto.",
+		"sistema la sbandata finché somiglia a una decisione.",
+		"zoppica apposta, o così vuol far credere.",
+	},
+	["cls.hunter.lowhp.w36.corner.029"] = {
+		"Se lo fai per gli stivali, sappi che ci entra l'acqua!",
+		"Questi stivali? Stringono. Li odieresti. Smettila.",
+		"Gli stivali no!",
+	},
+	["cls.hunter.lowhp.w36.corner.030"] = {
+		"Il coltello a chi ha fame, la coperta a chi ha freddo, i debiti a chi scappa piano!",
+		"La cote buona non l'ho promessa a nessuno. Non posso andarmene.",
+	},
+	["cls.hunter.lowhp.w36.corner.031"] = {
+		"Seppellitemi col mio cucchiaio! Anzi, no. Il cucchiaio mi serve.",
+		"Non ho ancora deciso a chi va la tenda. Ti toccherà aspettare.",
+	},
+	["cls.hunter.lowhp.w36.corner.032"] = {
+		"Hai mai visto qualcuno vincere contro una tartaruga a forza di bussare?",
+		"Lenta, brutta, dura da aprire. Io punto sulla tartaruga.",
+		"Tutto sulla tartaruga!",
+	},
+	["cls.hunter.lowhp.w36.corner.033"] = {
+		"Fortuna! Sei in ritardo! Ti tengo il posto da un pezzo, e in questa fila si prendono botte!",
+		"Fortuna, se vieni, vieni di corsa!",
+		"Fortuna! Di qua! No, di QUA!",
+	},
+	["cls.hunter.lowhp.w36.corner.034"] = {
+		"guarda storto il vuoto, come se la fortuna stesse lì a braccia conserte.",
+		"tocca qualcosa in tasca, per scaramanzia, e non ci crede troppo.",
+	},
+	["cls.hunter.lowhp.w36.corner.035"] = {
+		"SONO UN PERICOLO! Ecco. Come suonava?",
+		"So fare anche più chiasso! È quasi tutto quel che mi resta!",
+		"GRAAAH! Niente? Neanche un po'?",
+	},
+	["cls.hunter.lowhp.w36.corner.036"] = {
+		"strilla come si strilla all'orso in dispensa: braccia larghe e nessun argomento.",
+		"fa un gran chiasso, per una persona sola.",
+	},
+	["cls.hunter.lowhp.w36.corner.037"] = {
+		"Io ti... ti faccio una cosa! Una cosa brutta! Con delle conseguenze!",
+		"Te ne pentirai! Non so dirti quando!",
+	},
+	["cls.hunter.lowhp.w36.corner.038"] = {
+		"Bestia mia, se hai un'idea, stavolta ti do retta!",
+		"Pensaci tu, bestia! L'ultima idea è stata mia!",
+		"Idee, bestia? Io le ho finite!",
+	},
+	["cls.hunter.lowhp.w36.corner.039"] = {
+		"dice alla bestia due parole ruvide: forse un ordine, forse delle scuse.",
+		"parla alla bestia, e la voce è più ferma delle mani.",
+	},
+	["cls.hunter.lowhp.w36.corner.040"] = {
+		"Siamo in due, e le buone maniere le ho prese tutte io!",
+		"Fossi in te, penserei meno a me e più alla mia bestia.",
+		"Dei due, la parte gentile sono io!",
+	},
+	["cls.hunter.lowhp.w36.corner.041"] = {
+		"Se finisce male, bestia, tu non mi conosci!",
+		"Quando dico via, bestia, tu vai! Non l'ho detto!",
+		"Se cado, bestia, tu vai!",
+	},
+	["cls.hunter.lowhp.w36.corner.042"] = {
+		"sogghigna come una volpe con la gallina in bocca e nessuna idea di dove sia finita la porta.",
+		"sorride, e non si capisce a cosa.",
+	},
+	["cls.hunter.lowhp.w36.corner.043"] = {
+		"sgrida il nemico come si sgridano le cornacchie nell'orzo, e con lo stesso successo.",
+		"agita il pugno, come un contadino alle cornacchie.",
+	},
+	["cls.hunter.lowhp.w36.stagger.001"] = {
+		"Un po' di quiete, da quella parte! Io non ci riesco.",
+		"Mica sbaglio. Ci giro intorno.",
+	},
+	["cls.hunter.lowhp.w36.stagger.002"] = {
+		"Se scappa sempre a sinistra, è un vizio. E dei vizi si tiene conto.",
+		"Sempre a sinistra. Allora mira a destra.",
+		"Sbanda ogni volta dallo stesso lato. Che premura.",
+	},
+	["cls.hunter.lowhp.w36.stagger.003"] = {
+		"chiude un occhio, poi l'altro, e si tiene quello che protesta meno.",
+		"chiude per primo l'occhio sbagliato.",
+	},
+	["cls.hunter.lowhp.w36.stagger.004"] = {
+		"Il mio occhio pigro è il sinistro, e perfino lui di te ne ha abbastanza.",
+		"Non ti montare la testa. Strizzo gli occhi con chiunque.",
+		"Sì, ti guardo di traverso.",
+	},
+	["cls.hunter.lowhp.w36.stagger.005"] = {
+		"butta fuori l'aria, trova la piccola sosta in fondo e lavora lì dentro.",
+		"lavora solo quando espira.",
+	},
+	["cls.hunter.lowhp.w36.stagger.006"] = {
+		"Un respiro! Intero, con un capo e una coda!",
+		"Chi mi ha consumato il fiato? Ce n'era tanto.",
+		"Un attimo. Respiro.",
+	},
+	["cls.hunter.lowhp.w36.stagger.007"] = {
+		"ansima come un cane alla mietitura, e fra un ansito e l'altro prende la mira.",
+		"respira a bocca aperta, a sorsi corti, come un uccellino tenuto in mano.",
+		"ingoia aria, la tiene, ne ingoia altra.",
+	},
+	["cls.hunter.lowhp.w36.stagger.008"] = {
+		"si soffia sulle dita fra una mossa e l'altra.",
+		"infila due dita fredde nel polsino e le ritira fuori subito.",
+	},
+	["cls.hunter.lowhp.w36.stagger.009"] = {
+		"È solo un brivido. Ai cani viene pure accanto al fuoco.",
+		"Io, tremare? Ti sto scrollando via.",
+		"Brr. Non farci caso.",
+	},
+	["cls.hunter.lowhp.w36.stagger.010"] = {
+		"Dita, voi i nodi li fate al buio. Qui basta chiudersi.",
+		"Chiudetevi e basta, dita. È la metà facile del mestiere.",
+	},
+	["cls.hunter.lowhp.w36.stagger.011"] = {
+		"Spalla, hai detto la tua. Adesso su!",
+		"Su, braccio! Questa l'alzerebbe un piccione!",
+	},
+	["cls.hunter.lowhp.w36.stagger.012"] = {
+		"passa il peso sull'altra spalla, come i facchini con un baule.",
+		"cambia lato, e scopre che la seconda spalla ne ha voglia quanto la prima.",
+		"scrolla le spalle. Se ne pente.",
+	},
+	["cls.hunter.lowhp.w36.stagger.013"] = {
+		"muove una spalla che macina come una mola con un chiodo in mezzo.",
+		"abbassa il braccio adagio, perché la spalla non faccia chiasso.",
+	},
+	["cls.hunter.lowhp.w36.stagger.014"] = {
+		"sputa per levarsi di bocca un sapore di ferro di cavallo. Resta.",
+		"manda giù, con la smorfia dei bambini davanti alla medicina.",
+		"sputa. Ferro di cavallo.",
+	},
+	["cls.hunter.lowhp.w36.stagger.015"] = {
+		"Chi mi ha messo un cucchiaio in bocca? No? Allora è roba mia.",
+		"Puah. Peltro.",
+		"Bocca secca. La saliva è passata al nemico.",
+	},
+	["cls.hunter.lowhp.w36.stagger.016"] = {
+		"Più forte! Non ti sento più dal secondo tonfo.",
+		"Se hai detto qualcosa, stavo ascoltando il cuore.",
+		"Come? No, dall'altro orecchio.",
+	},
+	["cls.hunter.lowhp.w36.stagger.017"] = {
+		"Le orecchie sono andate. Ascolta con le piante dei piedi: le talpe campano così.",
+		"Piante a terra. Si ascolta da talpe.",
+	},
+	["cls.hunter.lowhp.w36.stagger.018"] = {
+		"si muove intorno a una costola come intorno a un gatto che dorme.",
+		"respira da un lato solo.",
+	},
+	["cls.hunter.lowhp.w36.stagger.019"] = {
+		"Piano con la costola! È fra le mie preferite!",
+		"Con tutte le costole che ho, proprio quella.",
+		"Ahi! La costola!",
+	},
+	["cls.hunter.lowhp.w36.stagger.020"] = {
+		"Passi piccoli. L'airone ai piedi non mette fretta, e mangia bene.",
+		"Passi più corti. Da scarabeo.",
+		"Fai come l'airone: alza, pensa, posa.",
+	},
+	["cls.hunter.lowhp.w36.stagger.021"] = {
+		"striscia i piedi, quasi senza alzarli, come si attraversa uno stagno ghiacciato.",
+		"saggia ogni passo prima di fidarsi.",
+	},
+	["cls.hunter.lowhp.w36.stagger.022"] = {
+		"Ai piedi non badare. Stanno facendo una battaglia per conto loro.",
+		"Piedi! Uno a destra, uno a sinistra. Era semplice!",
+		"Di chi era quel piede? Mio? Scusa, piede.",
+	},
+	["cls.hunter.lowhp.w36.stagger.023"] = {
+		"va un po' alla deriva e si corregge, come il traghettatore con la corrente.",
+		"incrocia i piedi, li disincrocia e li guarda male entrambi.",
+	},
+	["cls.hunter.lowhp.w36.stagger.024"] = {
+		"Falla reggere alle ossa. I muscoli si stancano, le ossa aspettano e basta.",
+		"Smetti di portarla, l'arma. Bilanciala, come i secchi sul giogo.",
+		"In equilibrio. Senza stringere.",
+	},
+	["cls.hunter.lowhp.w36.stagger.025"] = {
+		"Che quest'affare aumentasse di peso, potevano dirmelo!",
+		"Pesa, eccome. Vieni a sentire quanto.",
+	},
+	["cls.hunter.lowhp.w36.stagger.026"] = {
+		"soffia in su contro una goccia che pende dalla fronte.",
+		"si asciuga la fronte sulla spalla senza abbassare l'arma.",
+		"sbatte via il sale dagli occhi e continua a guardare.",
+	},
+	["cls.hunter.lowhp.w36.stagger.027"] = {
+		"È sudore! Per piangere c'è tempo.",
+		"È acqua salata e basta. Ne ho da vendere.",
+	},
+	["cls.hunter.lowhp.w36.stagger.028"] = {
+		"Cammina, carretta sgangherata! Con tutte le ruote!",
+		"L'asse è crepato, ma le ruote girano. Per una carretta basta!",
+	},
+	["cls.hunter.lowhp.w36.stagger.029"] = {
+		"schiocca la lingua alle proprie gambe, come si fa col mulo.",
+		"borbotta un oplà, e le gambe obbediscono.",
+	},
+	["cls.hunter.lowhp.w36.stagger.030"] = {
+		"Il cavallo zoppo, la stalla, la trova lo stesso. Qualcosa nelle ossa sa la strada.",
+		"Smetti di guidare. Le gambe ne sanno più di me.",
+		"Briglie lente. Scelgano le gambe.",
+	},
+	["cls.hunter.lowhp.w36.stagger.031"] = {
+		"va avanti come una falena con l'ala strappata: di sghembo, ma con gran convinzione.",
+		"si muove come uno scarabeo scampato per poco a una suola.",
+	},
+	["cls.hunter.lowhp.w36.stagger.032"] = {
+		"Appoggiati. I pali un po' storti durano più di quelli dritti.",
+		"Le cose dritte si spezzano. Le storte, meno.",
+	},
+	["cls.hunter.lowhp.w36.stagger.033"] = {
+		"raddrizza la schiena un osso dopo l'altro, e per strada ne smarrisce un paio.",
+		"si affloscia come una tenda senza un picchetto.",
+	},
+	["cls.hunter.lowhp.w36.stagger.034"] = {
+		"Cadere, io? Mi sto sporgendo verso di te.",
+		"Si chiama pendere. Somiglia a cadere, ma fa meno male.",
+		"Pendo apposta.",
+	},
+	["cls.hunter.lowhp.w36.stagger.035"] = {
+		"si preme un pugno sotto le costole e dice allo stomaco di aspettare.",
+		"ha un singhiozzo. Ce l'ha anche la mira.",
+	},
+	["cls.hunter.lowhp.w36.stagger.036"] = {
+		"Quel verso l'ha fatto lo stomaco. Non piaci neanche a lui.",
+		"Giù, stufato! Resta giù!",
+	},
+	["cls.hunter.lowhp.w36.stagger.037"] = {
+		"trattiene il fiato finché lo stomaco non ha finito le sue osservazioni.",
+		"manda giù, e allo stomaco dice di no.",
+	},
+	["cls.hunter.lowhp.w36.stagger.038"] = {
+		"si mette di fianco, il mento dietro la spalla, e diventa un problema assai più stretto.",
+		"sta di profilo e occupa meno mondo che può.",
+		"si ripiega dietro una spalla.",
+	},
+	["cls.hunter.lowhp.w36.stagger.039"] = {
+		"si chiude intorno al morbido, come fanno i ricci, e offre il resto.",
+		"mette dentro il morbido e fuori il duro.",
+	},
+	["cls.hunter.lowhp.w36.stagger.040"] = {
+		"Di profilo non valgo la fatica. Guarda.",
+		"Come bersaglio valgo poco: di traverso, e mai nello stesso punto.",
+	},
+	["cls.hunter.lowhp.w36.stagger.041"] = {
+		"ricomincia dai piedi: uno, l'altro, poi il fiato, poi gli occhi.",
+		"si rimette in ordine dal basso verso l'alto.",
+	},
+	["cls.hunter.lowhp.w36.stagger.042"] = {
+		"La mano è partita prima dell'occhio. Così si colpiscono i muri.",
+		"Mano in anticipo, occhio in ritardo. Scambiatevi.",
+	},
+	["cls.hunter.lowhp.w36.stagger.043"] = {
+		"borbotta un elenco corto: piedi, fiato, occhio. Della mano non fa parola.",
+		"sussurra piedi, fiato, occhio, come chi conta gli scalini al buio.",
+	},
+	["cls.hunter.lowhp.w36.stagger.044"] = {
+		"Aspetta il tuo turno, mano! L'occhio non ha finito!",
+		"Qua dentro parlano tutti insieme. Piedi, dite voi.",
+	},
+	["cls.hunter.lowhp.w36.stagger.045"] = {
+		"Ogni mia fibbia s'è trovata un livido su cui sedersi!",
+		"Chi ha messo lì una fibbia, lì non ha mai preso una botta.",
+	},
+	["cls.hunter.lowhp.w36.stagger.046"] = {
+		"Guarda la manica! Anche il braccio, sì, ma la manica!",
+		"Quella cucitura, prima di te, teneva!",
+	},
+	["cls.hunter.lowhp.w36.stagger.047"] = {
+		"infila ogni mossa fra due battiti, dove ci sta appena.",
+		"aspetta, si muove, aspetta, su un ritmo tutto suo.",
+	},
+	["cls.hunter.lowhp.w36.stagger.048"] = {
+		"Mi fanno male pure i capelli! Ma come hai fatto, coi capelli?",
+		"Mi dolgono le sopracciglia. Le sopracciglia!",
+		"Ahi. I capelli.",
+	},
+	["cls.hunter.lowhp.w36.stagger.049"] = {
+		"prova a gridare, e ne esce un verso che un corvo rinnegherebbe.",
+		"dice qualcosa di feroce con un filo di voce.",
+	},
+	["cls.hunter.lowhp.w36.stagger.050"] = {
+		"Grazie, anca sinistra! Al lavoro ci vieni solo tu!",
+		"Le anche non le ringrazia mai nessuno, e stanno facendo tutto loro!",
+		"Gran lavoro, anche!",
+	},
+	["cls.hunter.lowhp.w36.wits.001"] = {
+		"La lepre non corre mai dritta. Il coraggio non se lo può permettere, allora fa le curve.",
+		"Fai come la lepre: storta, improvvisa, maleducata.",
+		"Zig. E poi quell'altro.",
+	},
+	["cls.hunter.lowhp.w36.wits.002"] = {
+		"Cosa fa un vecchio cinghiale quando perde? Quello che faceva prima: nessuno l'ha avvisato.",
+		"Al cinghiale, di perdere, non l'ha mai spiegato nessuno.",
+		"Fai il cinghiale che nessuno ha avvisato.",
+	},
+	["cls.hunter.lowhp.w36.wits.003"] = {
+		"si gonfia come un rospo davanti alla biscia: tutta aria, ma parecchia.",
+		"si gonfia fino al doppio del proprio coraggio.",
+		"si gonfia. L'aria costa poco.",
+	},
+	["cls.hunter.lowhp.w36.wits.004"] = {
+		"La pavoncella trascina l'ala per sembrare spacciata. Io zoppico già: tanto vale farlo con furbizia.",
+		"Se devo zoppicare, che sia come la pavoncella: per finta, almeno a metà.",
+		"Zoppica, ma con malizia.",
+	},
+	["cls.hunter.lowhp.w36.wits.005"] = {
+		"Metà di quel che fa l'orso è teatro. A me basta quella metà.",
+		"Gli orsi partono di corsa, si bloccano a un passo e tornano a casa a testa alta. E qui chi si blocca?",
+		"Bluffa come un orso.",
+	},
+	["cls.hunter.lowhp.w36.wits.006"] = {
+		"I gatti si mettono di traverso per sembrare più grossi. Di traverso, allora.",
+		"Di fianco, schiena inarcata: il doppio del gatto, gratis.",
+		"Sembrare il doppio. In qualche modo.",
+	},
+	["cls.hunter.lowhp.w36.wits.007"] = {
+		"Prometto: dopo, dormo al chiuso. Con dei vicini. No, adesso non esageriamo.",
+		"Se ne esco, vado a un matrimonio. Tutto intero, balli compresi.",
+		"Parlerò perfino con la gente. Con qualcuno.",
+	},
+	["cls.hunter.lowhp.w36.wits.008"] = {
+		"Cose che vanno bene: lo stivale sinistro è allacciato. Fine dell'elenco.",
+		"Prima le buone notizie. Già finite.",
+	},
+	["cls.hunter.lowhp.w36.wits.009"] = {
+		"Tengo da parte una parola per le grandi occasioni. Sarà questa? Mi spiacerebbe sprecarla.",
+		"Mi resta una parolaccia mai usata. Per chi la conservo?",
+	},
+	["cls.hunter.lowhp.w36.wits.010"] = {
+		"Mettiamo dieci respiri. Due per spostarmi, uno per imprecare, sette per te.",
+		"Quanti respiri vanno a mirare, e quanti ad avere paura? Tagliamo sulla paura.",
+		"Respiri pochi. Niente sprechi.",
+	},
+	["cls.hunter.lowhp.w36.wits.011"] = {
+		"misura la distanza a occhio, non la gradisce e rimisura, sperando.",
+		"ripassa lo scontro a mente, e alla fine mancano due passi.",
+	},
+	["cls.hunter.lowhp.w36.wits.012"] = {
+		"Dove sdraiarmi lo scelgo io. Voglio l'asciutto, il piano e nessuno che mi picchi.",
+		"Qui non ci pianterei la tenda, figurarsi cadere.",
+	},
+	["cls.hunter.lowhp.w36.wits.013"] = {
+		"declina l'invito a cadere, come un gatto declina il bagno.",
+		"pende, valuta il terreno e lo rifiuta.",
+	},
+	["cls.hunter.lowhp.w36.wits.014"] = {
+		"Tutto mi spinge a buttarmi giù. È così che funziona un laccio. No.",
+		"Crollare sarebbe la cosa ovvia. Diffido dell'ovvio: è lì che si mettono i lacci.",
+	},
+	["cls.hunter.lowhp.w36.wits.015"] = {
+		"Ho sempre pensato a una lince. A qualcosa con un po' di stile.",
+		"Quel che brucia è da dove arriva. Speravo come minimo in una lince.",
+		"Questo? Sul serio? Questo?",
+	},
+	["cls.hunter.lowhp.w36.wits.016"] = {
+		"Devo due tacchi al calzolaio. Se cado, lo saprà tutto il mercato.",
+		"Due tacchi e una toppa, mai pagati. Il calzolaio ballerà sulla mia tomba, e con scarpe buone.",
+		"Il calzolaio! Non l'ho pagato.",
+	},
+	["cls.hunter.lowhp.w36.wits.017"] = {
+		"Ho in mente mezzo stufato che so finire solo io. Gli mancava il timo.",
+		"Il timo! Ecco cosa ci voleva. E mi viene in mente adesso?",
+	},
+	["cls.hunter.lowhp.w36.wits.018"] = {
+		"Avrò chiuso la porta? Quale porta? Io dormo sotto una coperta e un cappello.",
+		"Una porta lasciata aperta. Ma la porta di chi?",
+	},
+	["cls.hunter.lowhp.w36.wits.019"] = {
+		"Se un mio laccio è rimasto fuori da qualche parte, mi tocca campare abbastanza per andarlo a togliere.",
+		"Quell'ultimo laccio. Fa' che l'abbia tolto.",
+		"Il laccio. Ma l'ho tolto, il laccio?",
+	},
+	["cls.hunter.lowhp.w36.wits.020"] = {
+		"Perché le mucche guardano tutte dalla stessa parte? No. Dopo. Però, perché?",
+		"Cosa ci trovano le falene, nelle candele? Dopo!",
+	},
+	["cls.hunter.lowhp.w36.wits.021"] = {
+		"Toh. Dentro è sceso il silenzio, come allo stagno quando se ne vanno le anatre.",
+		"Qualcuno ha messo il coperchio al baccano. Quasi mi sento mirare.",
+		"Che calma. Che strano.",
+	},
+	["cls.hunter.lowhp.w36.wits.022"] = {
+		"smette di avere fretta tutto d'un tratto, come l'acqua quando arriva al lago.",
+		"si calma nel bel mezzo, come fa a volte il cervo, che si ferma e guarda.",
+		"si calma, e la cosa mette in allarme.",
+	},
+	["cls.hunter.lowhp.w36.wits.023"] = {
+		"Avevo freddo. Adesso ho la rabbia, ed è come sedersi accanto alla stufa.",
+		"La rabbia si è accesa. Mettici su l'acqua.",
+		"Rabbia. Calduccio. Ci voleva.",
+	},
+	["cls.hunter.lowhp.w36.wits.024"] = {
+		"si scalda a poco a poco, come una pietra messa accanto al bivacco.",
+		"butta sul fuoco un altro rancore.",
+	},
+	["cls.hunter.lowhp.w36.wits.025"] = {
+		"Buona, paura. È solo un sacco su una staccionata. Un sacco grosso e cattivo.",
+		"Su, su. Nessuno ti vende. Ferma lì.",
+		"Oooh. Buona, buona.",
+	},
+	["cls.hunter.lowhp.w36.wits.026"] = {
+		"borbotta basso, sempre uguale, come si parla a un puledro con una brutta idea.",
+		"schiocca piano la lingua, e dentro qualcosa pare smettere di scalciare.",
+		"dice oooh, e non al nemico.",
+	},
+	["cls.hunter.lowhp.w36.wits.027"] = {
+		"Con un cavallo spaventato non si tira: gli si dà un compito. Paura, guarda a sinistra.",
+		"La paura va tenuta occupata. Tieni, badami al lato sinistro.",
+	},
+	["cls.hunter.lowhp.w36.wits.028"] = {
+		"Mi resta un piano solo. È il primo che avevo scartato.",
+		"In fondo al sacco c'è l'ultimo piano, quello bucato. Meglio usarlo in fretta.",
+		"Piano pessimo. Piano unico. Via.",
+	},
+	["cls.hunter.lowhp.w36.wits.029"] = {
+		"ha la faccia di chi sta per passare il fiume sul tronco peggiore dei due.",
+		"si decide per un piano, e si vede che lo preferirebbe di qualcun altro.",
+	},
+	["cls.hunter.lowhp.w36.wits.030"] = {
+		"Dirò che ne studiavo le abitudini. Finora ho scoperto che picchia.",
+		"Questo è studio. Sto imparando molto.",
+	},
+	["cls.hunter.lowhp.w36.wits.031"] = {
+		"A chi vanno i miei stivali? Non conosco nessuno con piedi così testardi.",
+		"Chi si prende gli stivali sappia del sinistro: la strada la vuole decidere lui.",
+		"I miei stivali non si toccano.",
+	},
+	["cls.hunter.lowhp.w36.wits.032"] = {
+		"Mi gioco il culetto della pagnotta che reggo un altro colpo. E io quel culetto lo voglio.",
+		"Chi perde lava la pentola. Io quella pentola la detesto.",
+	},
+	["cls.hunter.lowhp.w36.wits.033"] = {
+		"La fortuna è una gatta randagia: la chiami e si siede un passo più in là. E io non la chiamo.",
+		"Mai fissare la fortuna, che scappa. Mettile giù un piattino e voltati.",
+	},
+	["cls.hunter.lowhp.w36.wits.034"] = {
+		"Se cado, chi la sopporta, la bestia? Ha le sue abitudini, e non le ho mai scritte.",
+		"I vizi della bestia li so solo io. Mi tocca restare a spiegarli.",
+	},
+	["cls.hunter.lowhp.w36.wits.035"] = {
+		"Non vorrei che la bestia pensasse male di me. Peggio di così, intendo.",
+		"Su tutto questo la bestia avrà un parere. Vorrei campare abbastanza da scoprirlo.",
+	},
+	["cls.hunter.lowhp.w36.wits.036"] = {
+		"La bestia non ha mai sentito parlare di svantaggio. Ne vorrei un cucchiaio anch'io.",
+		"Nessuna bestia fa i conti mentre si batte. Copia dalla bestia.",
+	},
+	["cls.hunter.lowhp.w36.wits.037"] = {
+		"Alla bestia devo una cena come si deve. Non si lasciano debiti così.",
+		"A chi tocca mangiare prima, a me o alla bestia? A me, dico io. Resto su e ne discuto.",
+	},
+	["cls.hunter.lowhp.w36.wits.038"] = {
+		"cerca con gli occhi prima la bestia, poi la via d'uscita.",
+		"si preoccupa prima della bestia, poi delle proprie costole.",
+	},
+	["cls.hunter.lowhp.w36.wits.039"] = {
+		"Due teste e un piano solo. Spero che ce l'abbia la bestia.",
+		"Uno dei due dovrebbe avere giudizio. Io contavo sulla bestia.",
+		"Bestia, il cervello mettilo tu.",
+	},
+	["cls.hunter.lowhp.w36.wits.040"] = {
+		"sbatte le palpebre verso il nemico, come un gufo svegliato per chiedergli un favore.",
+		"fissa come fissa un gufo a cui hanno rotto il sonno: nessuna minaccia, solo rimprovero.",
+		"guarda il nemico con occhi da gufo.",
+	},
+	["cls.hunter.lowhp.w36.wits.041"] = {
+		"litiga sottovoce, perde, e resta lo stesso.",
+		"bisticcia da sé, e il fiato manca a tutt'e due le parti.",
+	},
+	["cls.hunter.lowhp.w36.wits.042"] = {
+		"guarda a sinistra, guarda a destra, e sceglie una terza cosa.",
+		"getta occhiate qua e là, come un topo mentre vuotano il granaio.",
+		"cerca una fessura, come fa l'acqua.",
+	},
+	["cls.hunter.lowhp.w36.wits.043"] = {
+		"fa una risata rauca, e a spaventarsi è solo chi l'ha fatta.",
+		"ride, si sente ridere, e smette.",
+	},
+	["cls.hunter.lowhp.w36.wits.044"] = {
+		"non si stacca, come la patella quando sente il coltello.",
+		"non molla, come una zecca, e più o meno con la stessa grazia.",
+		"resta. Pare che dia fastidio a tutti.",
+	},
+	["cls.hunter.lowhp.w36.wits.045"] = {
+		"ripete sottovoce i nomi dei nodi, uno dopo l'altro, finché il fiato non si mette al passo.",
+		"mormora gassa, parlato, nodo piano, come altri mormorano preghiere.",
+	},
+	["cls.hunter.pet_call.w36.come.001"] = {
+		"Ci guardiamo. Abbasso gli occhi prima io, e molte cose sono già decise.",
+		"Chi distoglie lo sguardo per primo porta lo zaino. Ecco, appunto: io.",
+		"Gara di sguardi. Ha vinto. Io nemmeno sapevo che si giocasse.",
+	},
+	["cls.hunter.pet_call.w36.come.002"] = {
+		"Insieme alla bestia è arrivata mezza terra dei dintorni, e la metà migliore ora ce l'ho addosso io.",
+		"Terra di là, terra di qua. Siamo in tinta.",
+		"La sua polvere adesso è la mia.",
+	},
+	["cls.hunter.pet_call.w36.come.003"] = {
+		"Questa manica l'avevo appena pulita. Una strusciata, e ci leggo sopra tutti i posti dov'è stata la bestia.",
+		"Vestiti puliti: una storia breve.",
+	},
+	["cls.hunter.pet_call.w36.come.004"] = {
+		"Ha un seme attaccato addosso. Qualche pianta ha appena assunto la mia bestia come carrettiere.",
+		"Porta in giro semi gratis. Io per certi trasporti mi faccio pagare.",
+		"Un seme a bordo. Viaggia a scrocco.",
+	},
+	["cls.hunter.pet_call.w36.come.005"] = {
+		"Pesce. Sa di pesce. Io ho delle domande, la bestia nessuna intenzione di rispondere.",
+		"Pesce vecchio, stoppa bagnata, un che di dolce. Stavo meglio prima di fare l'elenco.",
+		"Quell'odore. No, spiegamelo da lì.",
+	},
+	["cls.hunter.pet_call.w36.come.006"] = {
+		"Con un odore così accanto, chiunque abbia un naso sa già che arrivo. Addio sorprese.",
+		"Chi ha un naso è avvisato.",
+	},
+	["cls.hunter.pet_call.w36.come.007"] = {
+		"Momento pessimo. È sempre un momento pessimo: così so che la bestia è la mia.",
+		"Un momento peggiore non c'era? Non rispondere.",
+		"Che tempismo. Orrendo, ma che tempismo.",
+	},
+	["cls.hunter.pet_call.w36.come.008"] = {
+		"{pet} ha il dono di comparire proprio mentre mi sto grattando.",
+		"Era solo una grattata, {pet}. Non hai visto niente.",
+	},
+	["cls.hunter.pet_call.w36.come.009"] = {
+		"Una pausa, un mezzo giro, uno sguardo lungo al nulla. Ha studiato con gli attori.",
+		"Mancava solo il sipario.",
+	},
+	["cls.hunter.pet_call.w36.come.010"] = {
+		"Prima di vederla l'ho sentita, la bestia, e quel rumore lo conosco: è roba che cade.",
+		"Prima il rumore, poi la bestia, poi il conto.",
+		"Qualcosa è caduto. Allora è qui.",
+	},
+	["cls.hunter.pet_call.w36.come.011"] = {
+		"Uno struscio, un tonfo, poi un silenzio furbo. Guarda che il silenzio furbo si sente.",
+		"Niente fa più rumore di quell'animale quando cerca di non farne.",
+		"Smettila di far piano. Si sente.",
+	},
+	["cls.hunter.pet_call.w36.come.012"] = {
+		"Ha un verso apposta per quando arriva. Ho provato a rifarlo, lontano da tutti. Meglio così.",
+		"Quel verso lo riconoscerei in mezzo a un mercato.",
+	},
+	["cls.hunter.pet_call.w36.come.013"] = {
+		"Un'occhiata in giro. La sentenza non è tenera.",
+		"Non ti piace, qui? Nemmeno a me. Solo che io non posso farlo vedere come fai tu.",
+		"Non fare quel verso. Magari qualcuno ci è affezionato, a questo posto.",
+	},
+	["cls.hunter.pet_call.w36.come.014"] = {
+		"{pet} esamina il punto che ho scelto e si sposta due passi più in là. Si sta meglio, ed è questo che brucia.",
+		"Due passi più in là, dice {pet}. E ha ragione.",
+	},
+	["cls.hunter.pet_call.w36.come.015"] = {
+		"Prima fa il giro dei bordi, piano, come faccio io con una camera d'affitto.",
+		"Prima il posto. Poi, forse, io.",
+	},
+	["cls.hunter.pet_call.w36.come.016"] = {
+		"Stai masticando. Che cosa mastichi? Io non ti ho dato niente.",
+		"Arriva masticando. Ho contato le mie cinghie: ne manca una.",
+		"O inghiotti o sputi. Non in mano a me.",
+	},
+	["cls.hunter.pet_call.w36.come.017"] = {
+		"Mi ha messo qualcosa davanti. Un regalo, credo. Prima era vivo, oppure era un cappello.",
+		"Per me? Che pensiero gentile. Che cos'è?",
+		"È un regalo. Di che cosa, meglio non chiedere.",
+	},
+	["cls.hunter.pet_call.w36.come.018"] = {
+		"Quella era una fibbia. Lo so perché so di chi era.",
+		"Addio alla cinghia buona. Vita breve, ma utile.",
+		"Si è mangiata la fibbia. Figurarsi.",
+	},
+	["cls.hunter.pet_call.w36.come.019"] = {
+		"Tutto come previsto. Avrei solo gradito che lo dicessero anche a me.",
+		"Certo che doveva spuntare proprio da lì. A cose fatte, l'ho sempre voluto io.",
+		"Idea mia. Tutta. Anche lo schianto.",
+	},
+	["cls.hunter.pet_call.w36.come.020"] = {
+		"Alzo una mano, da gran comandante, e la bestia compare. Stavo solo scacciando una mosca.",
+		"Che gesto. Era solo per una mosca.",
+	},
+	["cls.hunter.pet_call.w36.come.021"] = {
+		"Un attimo fa qui c'era spazio. Me lo ricordo bene, lo spazio.",
+		"Come fa un animale solo a stare da tutte le parti?",
+		"Fatti più in là. Di più. Ci devo stare anch'io.",
+	},
+	["cls.hunter.pet_call.w36.come.022"] = {
+		"Non so come, ma sono {g:finito|finita} sul bordo del posto che era mio.",
+		"C'ero prima io. Non si direbbe.",
+	},
+	["cls.hunter.pet_call.w36.come.023"] = {
+		"La gente vede qualcosa che potrebbe mangiarsela. Io vedo qualcosa che ha paura dei secchi.",
+		"I viandanti si fanno da parte. Se sapessero la storia del secchio.",
+		"Terrore dei viandanti. Teme i secchi.",
+	},
+	["cls.hunter.pet_call.w36.come.024"] = {
+		"Morde? chiedono sempre. Tutto morde. Chiedete se ne ha voglia.",
+		"Mi chiederanno se morde. Risponderò che dipende dalle loro maniere.",
+		"Morde? No. Ci riflette.",
+	},
+	["cls.hunter.pet_call.w36.come.025"] = {
+		"Una madre tirerebbe indietro il figlio. Il figlio vorrebbe avvicinarsi. Io sto col figlio.",
+		"I bambini capiscono subito. I grandi misurano la bocca.",
+	},
+	["cls.hunter.pet_call.w36.come.026"] = {
+		"Addio alla via breve. La via breve ha una scala a pioli.",
+		"Piano nuovo: niente scale a pioli, niente barchette, niente locande che tengono alla quiete.",
+		"Dal piano togliamo la scala a pioli.",
+	},
+	["cls.hunter.pet_call.w36.come.027"] = {
+		"Due cene da trovare, e la mia viene dopo.",
+		"Tutto quello che avevo in mente adesso va fatto con qualcosa che mi si appoggia addosso.",
+	},
+	["cls.hunter.pet_call.w36.come.028"] = {
+		"Avevo un percorso. Adesso ha le soste.",
+		"Ci fermeremo dove c'è un odore interessante. Cioè dappertutto.",
+	},
+	["cls.hunter.pet_call.w36.come.029"] = {
+		"Curioso come sto {g:dritto|dritta}, adesso. Di mio non è cambiato niente, solo chi mi guarda.",
+		"In questo momento andrei incontro a un gigante. Ed è proprio questo il guaio.",
+		"Attenzione. Coraggio e stupidità abitano porta a porta.",
+	},
+	["cls.hunter.pet_call.w36.come.030"] = {
+		"Un minuto fa sulla cengia marcia ci sarei {g:salito|salita}. Adesso c'è chi mi verrebbe dietro.",
+		"Mi imita. Comincia dalle idee peggiori.",
+	},
+	["cls.hunter.pet_call.w36.come.031"] = {
+		"{pet}! Meno male. Ero all'ultima delle mie cattive idee.",
+		"Quello che mi preoccupava, {pet}, adesso può preoccuparsi di te.",
+		"{pet}. E lo stomaco si snoda, quel vigliacco.",
+	},
+	["cls.hunter.pet_call.w36.come.032"] = {
+		"{pet} arriva piano, guarda la bisaccia e poi me, perché io colga il nesso.",
+		"Lo so, {pet}. Prima il cibo, poi le scuse.",
+	},
+	["cls.hunter.pet_call.w36.come.033"] = {
+		"{pet} arriva come se ci fosse la musica.",
+		"Qualunque cosa ti metta tanta allegria, {pet}, tienine un po' per dopo.",
+		"Piano con l'entusiasmo, {pet}. Di ginocchia ne ho un paio solo.",
+	},
+	["cls.hunter.pet_call.w36.come.034"] = {
+		"Un animale decide di starmi vicino. Lo trovo ancora strano, e me lo tengo per me.",
+		"Potrebbe stare dovunque. Sta qui.",
+		"Perché resti non l'ho mai capito. E mi guardo bene dal chiederlo.",
+	},
+	["cls.hunter.pet_call.w36.come.035"] = {
+		"Dicono i battitori che una bestia ti saluta con la faccia dell'ultima cosa che ha visto. Questa ha visto un sasso.",
+		"A giudicare dalla faccia, l'ultima cosa che ha guardato era un sasso.",
+	},
+	["cls.hunter.pet_call.w36.come.036"] = {
+		"Ho avuto la sua attenzione per un istante intero. Poi è passata una falena.",
+		"Ha salutato me, poi una falena, poi il posto dov'era la falena.",
+		"Ciao. Ah. Hai visto una falena.",
+	},
+	["cls.hunter.pet_call.w36.greet.001"] = {
+		"Che cosa vede, quando mi guarda? Chi porta la cena, spero, e non la cena.",
+		"Darei una moneta d'argento per sapere che cosa sono, in quella testa.",
+		"Capo, dispensa, o quella cosa con la borsa?",
+	},
+	["cls.hunter.pet_call.w36.greet.002"] = {
+		"Mai fissare dritto una bestia. Si guarda un po' di lato, come un ospite educato. Presentazioni fatte.",
+		"Un'occhiata di sbieco per uno. Le buone maniere sono salve.",
+	},
+	["cls.hunter.pet_call.w36.greet.003"] = {
+		"{pet} mi guarda le mani, poi la faccia, poi le mani. Controlla che dicano la stessa cosa.",
+		"Mani aperte, {pet}. Dentro non c'è niente. Guarda quanto vuoi.",
+		"Ho le mani vuote. Controlla pure.",
+	},
+	["cls.hunter.pet_call.w36.greet.004"] = {
+		"Ormai ho addosso lo stesso odore. In qualunque taverna mi lasceranno una panca intera.",
+		"Abbiamo lo stesso odore. Un pensiero in meno: non lo sento più.",
+		"Chi dei due puzza? Difficile dirlo.",
+	},
+	["cls.hunter.pet_call.w36.greet.005"] = {
+		"Mi si appoggia come ci si appoggia a uno steccato.",
+		"Per la mia bestia sono un palo: utile, piantato bene, buono per appoggiarsi.",
+		"Serviva un muro. Ho avuto il posto.",
+	},
+	["cls.hunter.pet_call.w36.greet.006"] = {
+		"Nessun saluto. Mi guarda come guarderebbe un mantello appeso a un chiodo.",
+		"Ci sono porte che mi hanno accolto con più calore.",
+	},
+	["cls.hunter.pet_call.w36.greet.007"] = {
+		"Mi si è messa sul piede, la bestia. Non accanto: sopra. A quanto pare è un cuscino.",
+		"Quello è il mio piede. No, no, resta. Ne ho due.",
+	},
+	["cls.hunter.pet_call.w36.greet.008"] = {
+		"Primo ordine: resta. E resta, sì, nel senso che è sempre a questo mondo.",
+		"Ho detto resta. Deve aver capito: se ti va.",
+		"Resta. No. Resta. Quello è seguirmi. Resta.",
+	},
+	["cls.hunter.pet_call.w36.greet.009"] = {
+		"Indico. Guarda il dito con grande interesse. È un bel dito, in effetti.",
+		"Là. No, non il dito. Dove va il dito.",
+		"L'ordine non è il dito.",
+	},
+	["cls.hunter.pet_call.w36.greet.010"] = {
+		"Volevo cominciare con: a cuccia. Poi ho guardato bene chi avevo davanti e ho detto: aspetta.",
+		"Ma può sedersi? Si piega, da quella parte?",
+	},
+	["cls.hunter.pet_call.w36.greet.011"] = {
+		"Io do un ordine, la bestia fa quello che stava già per fare. Soddisfazione generale.",
+		"Il trucco è ordinare quello che sta già facendo. Respira! Perfetto.",
+		"Fa' esattamente così. Visto? Ubbidienza.",
+	},
+	["cls.hunter.pet_call.w36.greet.012"] = {
+		"Davanti, dietro, i fianchi, sotto se me lo lascia fare. Non me lo lascia fare.",
+		"Resta lì. Non sono carezze, cerco i buchi.",
+		"Girati. Tutto il giro. Questo è nuovo?",
+	},
+	["cls.hunter.pet_call.w36.greet.013"] = {
+		"Cerco graffi da cima a fondo e ne trovo due. Sulle mie nocche.",
+		"La bestia: intera. Io: schegge.",
+	},
+	["cls.hunter.pet_call.w36.greet.014"] = {
+		"Conto i pezzi. La somma torna, anche se uno dei pezzi ha avuto da ridire.",
+		"I pezzi ci sono tutti. Uno mi ha dato uno schiaffo.",
+	},
+	["cls.hunter.pet_call.w36.greet.015"] = {
+		"Smettila di sorridere. Dovresti incutere timore.",
+		"Sento che la faccia sta facendo qualcosa. Su, contegno. Contegno.",
+		"La mia faccia severa. È durata fino a poco fa.",
+	},
+	["cls.hunter.pet_call.w36.greet.016"] = {
+		"Non sapevo di avere la fronte aggrottata, finché non è arrivata la bestia a stirarmela.",
+		"Ah, era un broncio. Adesso non c'è più.",
+	},
+	["cls.hunter.pet_call.w36.greet.017"] = {
+		"C'è una parola che uso solo con {pet}. Non è una parola vera. Negherei sotto giuramento.",
+		"Come ho appena chiamato {pet} resta fra noi due.",
+		"Ciao, orribile fagottino mio.",
+	},
+	["cls.hunter.pet_call.w36.greet.018"] = {
+		"Quando parlo alla bestia la voce mi sale, sottile sottile. Me ne accorgo e non trovo la discesa.",
+		"Chi è che parla come una balia? Ah. Io.",
+	},
+	["cls.hunter.pet_call.w36.greet.019"] = {
+		"Con la gente dico tre parole e mi pento di due. Con la bestia non la finisco più.",
+		"Senti quanto chiacchiero. Ci fosse una persona, starei a guardarmi gli stivali.",
+	},
+	["cls.hunter.pet_call.w36.greet.020"] = {
+		"Dicono che non sia una gran bellezza. Io guardo e riguardo, e non capisco di che parlano.",
+		"Che meraviglia di bestia. Non accetto obiezioni.",
+	},
+	["cls.hunter.pet_call.w36.greet.021"] = {
+		"Regole. Non si mangiano i clienti. Non si mangia il mio pranzo. Non si mangia chi può ancora protestare.",
+		"Regola uno: non rincorrere chi è più veloce. Due: non rincorrere chi è più grosso. La tre non la ricordo, ma vale.",
+		"Queste erano le regole. Tu guardavi uno scarabeo.",
+	},
+	["cls.hunter.pet_call.w36.greet.022"] = {
+		"Se dico scappa, scappa. Non voltarti a vedere se corro anch'io. Corro anch'io.",
+		"Chi scappa per primo scappa. Niente complimenti.",
+	},
+	["cls.hunter.pet_call.w36.greet.023"] = {
+		"{pet}, per cominciare: io do da mangiare a te, tu non mangi me. Il resto si vedrà.",
+		"Non mangiarmi, {pet}. E non farti mangiare.",
+	},
+	["cls.hunter.pet_call.w36.greet.024"] = {
+		"Con la bestia vicina le mani mi si fanno lente. I gesti bruschi li lascio ad altri.",
+		"Mani lente, voce bassa. La versione migliore di me.",
+	},
+	["cls.hunter.pet_call.w36.greet.025"] = {
+		"Se c'è un guaio nei paraggi, {pet}, va' a presentarti.",
+		"Se qualcosa mi viene addosso, {pet}, sii scortese.",
+		"{pet}, fatti grande.",
+	},
+	["cls.hunter.pet_call.w36.greet.026"] = {
+		"{pet} sta bene. Peso giusto, respiro lento, niente da chiedermi. Mi sento in congedo.",
+		"A {pet} non serve niente. Io offro lo stesso.",
+	},
+	["cls.hunter.pet_call.w36.greet.027"] = {
+		"Permettete. {pet}, che ha il buonsenso. E io, che ho l'arma.",
+		"Presentazioni, in ordine d'importanza. {pet}. Poi io.",
+	},
+	["cls.hunter.pet_call.w36.greet.028"] = {
+		"Dico {pet} a voce alta una volta, giusto per vedere chi si gira.",
+		"{pet}. Bel nome. Un giorno o l'altro magari risponde pure.",
+		"Sa il suo nome. Sa anche quando conviene non saperlo.",
+	},
+	["cls.hunter.pet_call.w36.greet.029"] = {
+		"Fra {pet} e me niente saluti. Si salutano gli ospiti.",
+		"Io non alzo gli occhi, {pet} non si affretta.",
+		"{pet}? Mm. Sì. Stai lì e basta.",
+	},
+	["cls.hunter.pet_call.w36.greet.030"] = {
+		"C'è chi guarderebbe questa bestia facendo il conto dei pezzi. So farlo anch'io, quel conto. Preferisco di no.",
+		"Respira. Allora non è in vendita.",
+	},
+	["cls.hunter.pet_call.w36.greet.031"] = {
+		"Adesso ho un pubblico, e guarda sempre con molta attenzione il punto dove ho sbagliato.",
+		"Non guardarmi mentre miro, per favore. Poi mi tocca dare spiegazioni.",
+		"Un pubblico. Splendido. Sbaglierò di meno.",
+	},
+	["cls.hunter.pet_call.w36.habit.001"] = {
+		"Prova a spiegare una porta a una bestia: un muro che cambia idea se hai la chiave.",
+		"La gente chiude le porte e poi si mette a bussare. Una bestia penserà che stiamo poco bene.",
+		"Le porte, {pet}. Non le capisco neanch'io.",
+	},
+	["cls.hunter.pet_call.w36.habit.002"] = {
+		"Do via dei dischetti di metallo e mi danno da mangiare. Per una bestia dev'essere il mio trucco migliore.",
+		"Le monete non si mangiano. Una bestia ci arriva prima di noi.",
+	},
+	["cls.hunter.pet_call.w36.habit.003"] = {
+		"Trenta persone, un bancone, e nessuno morde nessuno. La fila, vista da una bestia, dev'essere un mistero.",
+		"La fila, {pet}, come te la spiego?",
+		"Per una bestia, chi sta in fila semplicemente non ha abbastanza fame.",
+	},
+	["cls.hunter.pet_call.w36.habit.004"] = {
+		"Chi va davanti? Chi sa la strada. Il che non risolve niente.",
+		"Prima tu. No, figurati, prima tu. Qui mettiamo radici.",
+		"Vai, passa tu. Tanto la spunti comunque.",
+	},
+	["cls.hunter.pet_call.w36.habit.005"] = {
+		"A una bestia puoi dire tutto, e il bello è che non ti torna indietro neanche un consiglio.",
+		"Non parlo da {g:solo|sola}. Parlo con te. C'è differenza.",
+		"Nessuno ascolta meglio. O forse non ascolta affatto.",
+	},
+	["cls.hunter.pet_call.w36.habit.006"] = {
+		"Cucino, rammendo, porto, pago. La bestia si presenta, e tutti ammirano la bestia.",
+		"Le faccende sono divise: le faccio io.",
+	},
+	["cls.hunter.pet_call.w36.habit.007"] = {
+		"Due opinioni e una strada sola. Qualcuno dovrà fare finta.",
+		"Tu vuoi andare di là. Io volevo andare di qua. Volevo, appunto.",
+	},
+	["cls.hunter.pet_call.w36.habit.008"] = {
+		"Cominci a sgridare una bestia e dopo un po' sei tu che chiedi scusa. Non capiterà solo a me.",
+		"Avevo pronta una ramanzina intera. Poi ho incrociato il tuo sguardo.",
+		"Severità, ci vuole. Severità. Ecco, già finita.",
+	},
+	["cls.hunter.pet_call.w36.habit.009"] = {
+		"Chissà che cosa pensa degli stivali. Chiudo i piedi in due scatole e poi mi lamento dei piedi.",
+		"Io fibbie, lacci, bottoni. La bestia è nata già vestita.",
+	},
+	["cls.hunter.pet_call.w36.habit.010"] = {
+		"Ho provato a discutere di chi porta la sacca. Uno sguardo, e me la sono rimessa in spalla io.",
+		"Per carità, non disturbarti per la sacca.",
+	},
+	["cls.hunter.pet_call.w36.habit.011"] = {
+		"Le regole: non si elemosina, non si ruba, non si fissa. L'ultima vale anche per me.",
+		"Una regola sola: quello che mi cade è tuo. Anche se lo faccio cadere apposta.",
+	},
+	["cls.hunter.pet_call.w36.habit.012"] = {
+		"Le tue parole non le so. Quel verso vuol dire sì, o fame, o giù le mani dalla mia roba.",
+		"Era un sì? Facciamo che era un sì.",
+		"Un verso vuol dire fame. Quello l'ho imparato.",
+	},
+	["cls.hunter.pet_call.w36.habit.013"] = {
+		"Poso il cibo e mi allontano. La bestia finge di non aver visto né il cibo né me.",
+		"Mangia. Io guardo da un'altra parte.",
+		"Mentre mangi non ti fisso. Darebbe fastidio anche a me.",
+	},
+	["cls.hunter.pet_call.w36.habit.014"] = {
+		"Per dormire, al momento: tu di là, io di qua, e nessuno che dorma davvero.",
+		"Dormi pure laggiù. Io di qua ti ascolto mentre non dormi.",
+		"Per ora si dorme senza darsi le spalle.",
+	},
+	["cls.hunter.pet_call.w36.habit.015"] = {
+		"Per dormire il sistema è semplice: alla bestia il lato caldo, a me quello che avanza.",
+		"La mia coperta. La nostra coperta. La tua coperta.",
+	},
+	["cls.hunter.pet_call.w36.habit.016"] = {
+		"Conosce vieni, resta e lascia stare. Per la bestia sono tre pareri.",
+		"I miei ordini li sa tutti. Sa anche quali dimentico.",
+		"Hai sentito, {pet}. So benissimo che hai sentito.",
+	},
+	["cls.hunter.pet_call.w36.habit.017"] = {
+		"Mangia cose che io non scavalcherei nemmeno, e poi davanti alla mia cucina esita.",
+		"Se la bestia rifiuta il mio stufato, capisco l'antifona e mangio pane.",
+		"Nemmeno tu lo vuoi, il mio stufato?",
+	},
+	["cls.hunter.pet_call.w36.habit.018"] = {
+		"Indico una direzione. {pet} guarda di là, poi guarda me, con una certa pietà. Ne indico un'altra.",
+		"La bestia mi corregge. Con garbo, finora.",
+		"Se la bestia non si muove, per prima cosa riesamino la mia idea.",
+	},
+	["cls.hunter.pet_call.w36.habit.019"] = {
+		"Sul posto dove fermarci non andiamo mai d'accordo. A me piace la vista, alla bestia va' a sapere.",
+		"Solita discussione, solita fine: ci si ferma dove dici tu.",
+		"E va bene, si riposa dove vuoi tu. Come sempre.",
+	},
+	["cls.hunter.pet_call.w36.habit.020"] = {
+		"Una volta spiegavo alla bestia tutto il piano. Adesso dico solo la parte in cui si mangia.",
+		"Ti dico tutto il piano, {pet}, o solo la parte del cibo?",
+	},
+	["cls.hunter.pet_call.w36.habit.021"] = {
+		"Mi blocco ad ascoltare nel bel mezzo di una frase. So benissimo da chi l'ho preso.",
+		"Mangio più in fretta di prima. Indovina perché.",
+		"Adesso fisso la gente che parla. L'ho preso da te.",
+	},
+	["cls.hunter.pet_call.w36.habit.022"] = {
+		"La bestia ha imparato ad aspettare il mio tiro, io a guardare prima dov'è. Una delle due cose era urgente.",
+		"Una volta ci intralciavamo. Adesso è una tecnica.",
+		"Ci stiamo sempre fra i piedi. Ma con mestiere.",
+	},
+	["cls.hunter.pet_call.w36.habit.023"] = {
+		"I suoi bronci li conosco per nome: quello della cena, quello del bagno, quello in cui avevo torto io.",
+		"I tuoi bronci li distinguo anche al buio.",
+		"{pet} ha tre silenzi diversi. Me li sono meritati tutti.",
+	},
+	["cls.hunter.pet_call.w36.habit.024"] = {
+		"So come divento io a saltare un pasto solo. E a ricordarsene toccherebbe a me.",
+		"Avevo un compito solo: la cena.",
+	},
+	["cls.hunter.pet_call.w36.habit.025"] = {
+		"Darei un ordine, ma con quella fame non mi ascolterei neanch'io.",
+		"Tieni pure il broncio. Hai ragione tu.",
+		"Non chiedo niente finché quella ciotola non è vuota.",
+	},
+	["cls.hunter.pet_call.w36.habit.026"] = {
+		"Niente liti, niente suppliche, niente rancori. Sembriamo due vicini con una buona siepe in mezzo.",
+		"Pace, {pet}. Vediamo quanto riesco a farla durare.",
+	},
+	["cls.hunter.pet_call.w36.habit.027"] = {
+		"Mangia finché ne ha abbastanza, e poi smette. A me, a tavola, non è mai riuscito.",
+		"È sazia e si ferma. Io avrei fatto il bis.",
+	},
+	["cls.hunter.pet_call.w36.habit.028"] = {
+		"Questa bestia se la passa meglio di me, e con i miei soldi.",
+		"Qui c'è chi fa la bella vita, {pet}, e c'è chi paga.",
+		"Il tuo buonumore mi è costato la cena. Ne valeva la pena.",
+	},
+	["cls.hunter.pet_call.w36.habit.029"] = {
+		"Allegra, e si comporta pure bene, questa bestia. Lo racconterò quando dovrò giustificare le altre volte.",
+		"Fai proprio così quando ci guardano.",
+		"Maniere perfette. Non dura: me le godo.",
+	},
+	["cls.hunter.pet_call.w36.tie.001"] = {
+		"Sulla carta comando io. La bestia non sa leggere, e quindi non è al corrente.",
+		"Io do gli ordini, la bestia ci riflette su.",
+		"Chi comanda fra noi due? No, non rispondere.",
+	},
+	["cls.hunter.pet_call.w36.tie.002"] = {
+		"Porto da mangiare, pulisco e non vedo una mancia. Altro che comandare: tengo locanda.",
+		"Comandare, io? Io sono la cucina.",
+	},
+	["cls.hunter.pet_call.w36.tie.003"] = {
+		"Parti giuste: metà a te, metà a me, e poi quello che non faccio in tempo a finire.",
+		"Parti uguali, {pet}. La più uguale sceglila tu.",
+	},
+	["cls.hunter.pet_call.w36.tie.004"] = {
+		"Compri da mangiare per una bestia e il bottegaio ti chiede quanti siete in casa.",
+		"A tavola la bestia costa più di me. Però rende anche di più.",
+		"A vestirsi non spende niente. A mangiare si rifà.",
+	},
+	["cls.hunter.pet_call.w36.tie.005"] = {
+		"Come si chiede scusa a una bestia? Piano, un po' di sbieco, e con qualcosa da mangiare.",
+		"Scusami. Con del cibo in mano mi verrebbe meglio.",
+		"Se non si mangiano, per una bestia non sono scuse.",
+	},
+	["cls.hunter.pet_call.w36.tie.006"] = {
+		"A una bestia devo tre cose: il cibo, un avviso per tempo, e non scappare per {g:primo|prima}.",
+		"Parola mia, {pet}: non sarò io a scappare per {g:primo|prima}.",
+		"Promesse non ne chiedi mai. Eccotene una.",
+	},
+	["cls.hunter.pet_call.w36.tie.007"] = {
+		"La gente ha da ridire sulle sue maniere. La bestia, sulle loro, non ha mai detto niente.",
+		"Fra noi due, chi ha meno garbo sono io.",
+	},
+	["cls.hunter.pet_call.w36.tie.008"] = {
+		"Un mulo porta i bagagli. Una gallina paga in uova. Io ho voluto complicarmi la vita.",
+		"C'è chi tiene un canarino: canta, mangia semi, sta su una mensola. Cerco di non pensarci.",
+		"Chi ha soltanto galline non sa la fortuna che ha.",
+	},
+	["cls.hunter.pet_call.w36.tie.009"] = {
+		"Una bestia non apre i barattoli, io non sento arrivare i guai. Messi insieme, facciamo una creatura capace.",
+		"I bottoni sono affar mio. Il buio è affar tuo.",
+		"Quello che a me riesce male, tu lo fai quasi dormendo.",
+	},
+	["cls.hunter.pet_call.w36.tie.010"] = {
+		"A come potrebbe finire non penso. L'ho fatto una volta, e mi è bastata.",
+		"Non azzardarti ad andartene prima di me. Ecco, l'ho pensato. Ora basta.",
+		"Questo pensiero non lo finisco. Vieni qui.",
+	},
+	["cls.hunter.pet_call.w36.tie.011"] = {
+		"Quando la bestia si comporta bene, sta con me. Quando no, io sono qui di passaggio.",
+		"Se riga dritto è merito mio. Se no, mai vista quella bestia.",
+	},
+	["cls.hunter.pet_call.w36.tie.012"] = {
+		"Per una bestia sarò un odore con una voce attaccata. Mi hanno detto di peggio.",
+		"Di che cosa so, per te? Anzi, lasciamo stare.",
+	},
+	["cls.hunter.pet_call.w36.tie.013"] = {
+		"Alla bestia un nome l'ho dato io. Lei ne avrà dato uno a me, e non credo che mi lusinghi.",
+		"E tu, {pet}, dentro la testa, come mi chiami?",
+	},
+	["cls.hunter.pet_call.w36.tie.014"] = {
+		"Se i guai vogliono uno di noi, meglio me. Spero solo che la bestia non la pensi allo stesso modo.",
+		"Niente imprese. Le sciocchezze, qui, sono compito mio.",
+	},
+	["cls.hunter.pet_call.w36.tie.015"] = {
+		"Fra me e la bestia non c'è fune. Ogni tanto lo guardo, quel niente che ci tiene insieme.",
+		"Né fune né catena. Eppure guarda chi c'è.",
+	},
+	["cls.hunter.pet_call.w36.tie.016"] = {
+		"C'è chi pagherebbe per vedere una bestia battersi per gioco. Si tenga i soldi, e anche il gioco.",
+		"Niente scommesse, niente numeri, niente balli. Hai la mia parola.",
+	},
+	["cls.hunter.pet_call.w36.tie.017"] = {
+		"Con una bestia non passi ore a chiederti che cosa intendesse dire.",
+		"Niente allusioni, niente pettegolezzi, niente convenevoli. Una meraviglia.",
+	},
+	["cls.hunter.pet_call.w36.tie.018"] = {
+		"Se adesso sbaglio strada ci perdiamo in due, e uno dei due si era fidato.",
+		"Con te accanto i miei sbagli valgono doppio.",
+	},
+	["cls.hunter.pet_call.w36.tie.019"] = {
+		"E quello sguardo? Ho fatto qualcosa, o sto per farla?",
+		"Dimmi la verità, {pet}. È la mia faccia?",
+	},
+	["cls.hunter.pet_call.w36.tie.020"] = {
+		"Un po' di paura me la fa. Credo sia la dose giusta, e credo che la bestia la conosca.",
+		"Un filo di paura ci mantiene educati. A me come a te.",
+	},
+	["cls.hunter.pet_call.w36.tie.021"] = {
+		"Di mio ho un'arma, una sacca e un cucchiaio. Alla bestia, al massimo, sto accanto.",
+		"Roba mia: un cucchiaio. Tu nell'elenco non ci sei.",
+	},
+	["cls.hunter.pet_call.w36.tie.022"] = {
+		"Le mie cattive idee riescono meglio se c'è qualcuno a disapprovarle.",
+		"Se va storta, {pet}, l'idea era tua.",
+	},
+	["cls.hunter.pet_call.w36.tie.023"] = {
+		"Ci trattiamo ancora con i guanti. Non può durare, e spero che non duri.",
+		"Tanti riguardi tu, tanti riguardi io. Che fatica.",
+		"Con {pet} siamo fermi alle buone maniere.",
+	},
+	["cls.hunter.pet_call.w36.tie.024"] = {
+		"Chissà quante cose mettono in allarme una bestia. Cerco di capire quali di quelle sono io.",
+		"Che cosa non ti va, {pet}? Gli stivali, la voce, le mani?",
+	},
+	["cls.hunter.pet_call.w36.tie.025"] = {
+		"Che tipo di persona sono, gliel'ho detto. La bestia aspetta di vedere.",
+		"Non badare a quello che dico. Guarda quello che faccio. Di solito è meglio.",
+	},
+	["cls.hunter.pet_call.w36.tie.026"] = {
+		"Si ricorda di quella volta che ero {g:sicuro|sicura} della strada. Non me lo rinfaccia. Rallenta e basta.",
+		"Quella mia scorciatoia te la ricordi. Si vede.",
+		"Una scorciatoia sbagliata, {pet}. Una. Passiamoci sopra.",
+	},
+	["cls.hunter.pet_call.w36.tie.027"] = {
+		"Fra noi nessuno tiene il conto. Meglio così: sarei parecchio indietro.",
+		"Te ne devo una. Diverse. Lasciamo perdere.",
+		"Siamo pari, {pet}. No? Ecco, mi pareva.",
+	},
+	["cls.hunter.pet_call.w36.tie.028"] = {
+		"Sa dove tengo il cibo buono, quale tasca è finta e che voce faccio quando ho paura.",
+		"Sai troppe cose, {pet}. Per fortuna non parli.",
+	},
+	["cls.hunter.pet_call.w36.tie.029"] = {
+		"Mi sorprendo a chiedermi quanto campano le bestie. Poi trovo subito qualcosa da riparare.",
+		"Prima o poi. No. Questo pensiero resta fuori.",
+		"Quanto tempo abbiamo? Abbastanza. Mangia.",
+	},
+	["cls.hunter.pet_call.w36.tie.030"] = {
+		"Se sparissi io, la bestia se la caverebbe. Se sparisse lei, resterei lì con due cene in mano.",
+		"Ormai cucino per due senza accorgermene.",
+		"Senza di te, con chi mi lamenterei?",
+	},
+	["cls.hunter.pet_call.w36.tie.031"] = {
+		"Quanto mi è costata, questa bestia? Ogni tanto comincio la somma, e mi fermo sempre sul più bello.",
+		"Venderti? Piuttosto mi vendo le ginocchia.",
+	},
+	["cls.hunter.pet_call.w36.tie.032"] = {
+		"Dicono che a stare insieme ci si somiglia. Ho guardato bene {pet}. Ho avuto notizie peggiori.",
+		"Se ci stiamo somigliando, {pet}, ci guadagno io.",
+		"A chi dice che ci somigliamo, rispondo grazie.",
+	},
+	["cls.hunter.pet_call.w36.tie.033"] = {
+		"Quella che mi guarda è fame, e so benissimo con chi ce l'ha.",
+		"Tu hai fame e io vergogna. Cominciamo dalla tua.",
+		"Lo so. Mangiare. Lo so.",
+	},
+	["cls.hunter.pet_call.w36.tie.034"] = {
+		"La bestia potrebbe andarsene. A trattenerla c'è solo la stima che ha di me, e sta calando.",
+		"Se te ne andassi, {pet}, dovrei darti ragione.",
+		"Resta. Ultimamente non me lo merito.",
+	},
+	["cls.hunter.pet_call.w36.tie.035"] = {
+		"Ha mangiato, la bestia, è tranquilla e non vuole niente. Non so dove mettere le mani.",
+		"Nessuna lamentela? Proprio nessuna?",
+		"Sei in pace. Cercherò di non rovinare tutto.",
+	},
+	["cls.hunter.pet_call.w36.tie.036"] = {
+		"C'è chi vuole farsi adorare. A me basta una bestia che mi sopporti.",
+		"Mi sopporti, {pet}. Detto da te è un complimento.",
+		"Mi tollera. È già tanto.",
+	},
+	["cls.hunter.pet_call.w36.tie.037"] = {
+		"Con un umore così, alla bestia potrei chiedere qualunque cosa. Meglio che sia una cosa sensata.",
+		"Mi seguiresti dappertutto. Vacci piano.",
+		"Quanta fiducia, {pet}. Vedrò di meritarla.",
+	},
+	["cls.hunter.pet_call.w36.tie.038"] = {
+		"Vorrei essere {g:contento|contenta} come lo è una bestia: dappertutto, e chi guarda guardi.",
+		"Me lo insegni? A stare così bene, dico.",
+	},
+	["cls.hunter.quest_complete.w36.fee.001"] = {
+		"Contro la paga in uova non ho niente. È il resto che mi preoccupa: quanto si rende, su un uovo d'anatra?",
+		"L'uovo è una paga onesta. Non si spende due volte, e se ti hanno fregato lo senti dall'odore.",
+		"Il guaio delle uova come salario è che prima o poi bisogna passare davanti a una volpe.",
+	},
+	["cls.hunter.quest_complete.w36.fee.002"] = {
+		"Accetto monete, candele, carne secca e calze decenti.",
+		"Niente monete? Va bene il pesce affumicato. Lo capiscono tutti, il pesce affumicato.",
+		"Pagatemi pure in minestra. La scodella, però, la scelgo io.",
+	},
+	["cls.hunter.quest_complete.w36.fee.003"] = {
+		"scuote vicino all'orecchio una borsa che non c'è, e a giudicare dalla faccia dentro sono quasi tutte cipolle.",
+		"alza controluce un uovo invisibile, lo gira una volta e lo trova accettabile.",
+	},
+	["cls.hunter.quest_complete.w36.fee.004"] = {
+		"Il favore di un contadino vale un fienile asciutto. Il favore di un ricco vale una bella storia su un favore.",
+		"Meglio un fienile in credito che una borsa piena. Il fienile, per strada, non te lo porta via nessuno.",
+	},
+	["cls.hunter.quest_complete.w36.fee.005"] = {
+		"Gratis una volta è gentilezza. Gratis due volte è la tariffa.",
+		"Dai da mangiare a un gabbiano, e hai aperto una locanda. Col lavoro gratis è uguale.",
+		"Fai una cosa per niente, e scopri quanti cugini ha la gente.",
+	},
+	["cls.hunter.quest_complete.w36.fee.006"] = {
+		"si tasta le tasche una dopo l'altra, come chi fa il giro del pollaio a contare le galline.",
+		"chiude le mani a coppa intorno al niente, con molta cura, come se la paga potesse schiudersi da un momento all'altro.",
+	},
+	["cls.hunter.quest_complete.w36.fee.007"] = {
+		"La mia tariffa? Quanto dareste per far riparare uno steccato, più qualcosina, perché gli steccati non mordono.",
+		"Mi faccio pagare come chi aggiusta gli steccati. I denti si contano a parte.",
+		"C'è un prezzo per trovarlo, e un altro se, una volta trovato, è di cattivo umore.",
+	},
+	["cls.hunter.quest_complete.w36.fee.008"] = {
+		"Contratto come un cervo attraversa la strada: mi fermo a metà e resto a guardare.",
+		"Il silenzio lavora per me dappertutto, tranne quando si parla di soldi. Lì la prima a cedere è la mia lingua.",
+		"So non muovermi per mezza giornata. Ma fare la faccia seria davanti a due monete di rame, quello no.",
+	},
+	["cls.hunter.quest_complete.w36.fee.009"] = {
+		"Cinque. No? Allora tre, e vi chiedo anche scusa.",
+		"Chiedo sempre meno di quanto stavano per offrirmi. Glielo leggo in faccia, dopo.",
+		"La mia ultima offerta? Perché, la vostra qual era?",
+	},
+	["cls.hunter.quest_complete.w36.fee.010"] = {
+		"Chi sa contrattare fa finta di andarsene. Io faccio finta, e poi, per abitudine, me ne vado davvero.",
+		"Il trucco è allontanarsi e farsi richiamare. Io mi allontano troppo bene: quando chiamano, sono già oltre la collina.",
+	},
+	["cls.hunter.quest_complete.w36.fee.011"] = {
+		"prova una faccia dura per qualche trattativa futura, e la tiene finché non ci si posa sopra una mosca.",
+		"dice un prezzo all'aria, e lo abbassa perché l'aria non risponde.",
+		"alza il mento come chi sta per chiedere di più, e non chiede niente.",
+	},
+	["cls.hunter.quest_complete.w36.fee.012"] = {
+		"Una pecora zoppa in fondo a un burrone la trovo. Un cliente che mi deve tre monete d'argento, in una stanza con una porta sola, no.",
+		"Nessun essere vivente si nasconde bene come chi ti paga la settimana prossima.",
+		"'Al prossimo mercato', dicono. Esiste un'intera specie che vive soltanto al prossimo mercato.",
+	},
+	["cls.hunter.quest_complete.w36.fee.013"] = {
+		"Chi paga in ritardo dimentica un dettaglio: trovare la gente fa parte del mestiere.",
+		"Restate pure in debito. Stare davanti a una porta chiusa mi riesce benissimo.",
+	},
+	["cls.hunter.quest_complete.w36.fee.014"] = {
+		"Chi ha poco paga subito, in spiccioli già contati. Sono le case grandi a dover cercare la chiave.",
+		"Più grande è il cancello, più a lungo si resta lì davanti con la mano aperta.",
+	},
+	["cls.hunter.quest_complete.w36.fee.015"] = {
+		"distribuisce bene il peso sui due piedi, come chi saprebbe aspettare la borsa più lenta del mondo.",
+		"guarda il palmo aperto, gli concede un tempo ragionevole e lo richiude.",
+	},
+	["cls.hunter.quest_complete.w36.fee.016"] = {
+		"I centri si pagano. Gli sbagli li offro io.",
+		"Nel prezzo è compreso uno sbaglio. Due, se c'è pubblico.",
+	},
+	["cls.hunter.quest_complete.w36.hire.001"] = {
+		"Metà del mestiere sono gatti. Nessuno ti avverte, dei gatti.",
+		"Mi immaginano faccia a faccia coi leoni. Poi mi chiedono di un tigrato che non è rientrato per cena.",
+		"Un gatto non si perde mai. Sa benissimo dov'è, e ti ha anche sentito chiamare.",
+	},
+	["cls.hunter.quest_complete.w36.hire.002"] = {
+		"si accovaccia, fa 'micio, micio' al vuoto, e si rialza con grande dignità professionale.",
+		"allunga due dita verso il basso, come si fa con un gatto indeciso, e aspetta.",
+	},
+	["cls.hunter.quest_complete.w36.hire.003"] = {
+		"Un rumore nel muro? Topi. Un rumore che smette quando bussi? Topi furbi.",
+		"Se gratta, è vivo. Se gocciola, il mestiere che vi serve è un altro.",
+		"Nove rumori strani su dieci sono un'imposta che sbatte. Per il decimo vale la pena alzarsi.",
+	},
+	["cls.hunter.quest_complete.w36.hire.004"] = {
+		"Vogliono una scorciatoia. Gliela mostro. La seconda non me l'ha mai chiesta nessuno.",
+		"Sono tutti convinti che io conosca un passaggio segreto. Conosco la strada che conoscono loro. Mi lagno meno dei rovi, tutto qui.",
+		"Tutti cercano la via più breve. La via più breve cerca le loro caviglie.",
+	},
+	["cls.hunter.quest_complete.w36.hire.005"] = {
+		"borbotta 'rumori strani' a mezza voce, come un fornaio direbbe 'bruciato, tutto quanto'.",
+		"elenca sottovoce le bestie che potrebbero corrispondere a qualche vecchia lamentela, e scarta l'orso.",
+	},
+	["cls.hunter.quest_complete.w36.hire.006"] = {
+		"C'è chi mi porta gli escrementi in un fazzoletto e chiede che bestia fosse. Poi rivuole il fazzoletto.",
+		"A quale altro mestiere porgono dello sterco in un tovagliolo, chiedendo un parere?",
+	},
+	["cls.hunter.quest_complete.w36.hire.007"] = {
+		"La bocca dice di sì mentre le orecchie stanno ancora arrivando a sentire il resto.",
+		"Basta dire 'c'è di mezzo un animale' e ho già accettato. Meglio che non si sappia in giro.",
+		"Alla prima parola scatto come una lepre, solo che corro verso il guaio.",
+	},
+	["cls.hunter.quest_complete.w36.hire.008"] = {
+		"'Ah, dimenticavo.' Eccolo, il lavoro vero. Il resto era l'incarto.",
+		"Io dico di sì già al 'potresti'. È presto, lo so.",
+		"La prossima volta aspetto il 'però', prima di accettare. Arriva sempre.",
+	},
+	["cls.hunter.quest_complete.w36.hire.009"] = {
+		"prova a mezza voce un 'ci devo pensare', e non suona convincente.",
+		"rigira in bocca le parole 'poi vediamo', come un mulo con una carota sospetta.",
+	},
+	["cls.hunter.quest_complete.w36.hire.010"] = {
+		"Dico di sì in fretta perché una lunga chiacchierata mi spaventa più di un orso.",
+		"Un sì svelto mi fa uscire dalla porta. Il ragionamento è tutto qui, e mi costa un bel po' di strada.",
+		"Accettare è la via più breve per uscire da una stanza piena di gente.",
+	},
+	["cls.hunter.quest_complete.w36.hire.011"] = {
+		"I lavori sono come i cuccioli: prima di intenerirti, guarda quanto sono grosse le zampe.",
+		"Ogni lavoretto ha una madre, da qualche parte. La conosci dopo.",
+		"Ti parlano del cucciolo. Di quanto è grande la tana non dicono niente.",
+	},
+	["cls.hunter.quest_complete.w36.hire.012"] = {
+		"'Già che sei fuori.' Quattro parole, e mi si rizzano i peli sul collo.",
+		"Un lavoretto? E quanti denti ha?",
+		"Un piccolo incarico è come un piccolo orso: conviene chiedere quanti mesi ha.",
+	},
+	["cls.hunter.quest_complete.w36.hire.013"] = {
+		"'Veloce' vuol dire mangia prima di partire. 'Piccolo' vuol dire portati una coperta. 'Una sciocchezza' vuol dire lascia detto dove vai.",
+		"Se un incarico me lo descrivono con un gesto vago, preparo lo zaino per tre giorni.",
+	},
+	["cls.hunter.quest_complete.w36.hire.014"] = {
+		"misura qualcosa di piccolo tra pollice e indice, poi lascia che le due dita si allontanino parecchio.",
+		"mostra con le mani quanto è grossa una cosa a sentirla raccontare, e poi quanto lo è quando la si trova.",
+	},
+	["cls.hunter.quest_complete.w36.hire.015"] = {
+		"Mai fidarsi delle indicazioni di chi ha gli stivali puliti.",
+		"Puntano il dito con grande sicurezza. In genere, contro un muro.",
+		"La strada chiedila a chi tiene le oche. Gli è toccato andare a riprenderle dappertutto.",
+	},
+	["cls.hunter.quest_complete.w36.hire.016"] = {
+		"'Non puoi sbagliare.' E invece posso, basta che qualcuno me lo dica.",
+		"A sinistra dopo il sasso grosso, dicono. Ma lo sapete quanti sassi grossi ci sono al mondo?",
+		"Segui il ruscello, dicono. Da che parte? I ruscelli hanno due capi.",
+	},
+	["cls.hunter.quest_complete.w36.hire.017"] = {
+		"Le indicazioni migliori vanno a naso: oltre il conciatore, a sinistra al forno, e fermati quando il forno comincia a mancarti.",
+		"Metà delle indicazioni si regge su un bue. 'Gira dove sta il bue.' E se il bue ha altri programmi?",
+	},
+	["cls.hunter.quest_complete.w36.hire.018"] = {
+		"ripassa a mente delle indicazioni e annuisce, fino al terzo 'e poi'. Lì smette di annuire.",
+		"capovolge una mappa che non c'è, e a quanto pare così ha molto più senso.",
+		"mormora 'sinistra, sinistra, a sinistra del pozzo', e aggrotta la fronte: a quanto pare è lo stesso pozzo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.019"] = {
+		"Sulle mappe fatte per sentito dire c'è sempre un fiume. Nessuno sa dirmi chi ce l'abbia messo.",
+		"Il segno più onesto, su certe mappe, è la macchia di sugo. Lì almeno qualcuno c'è stato davvero.",
+		"Mappa fatta in casa: tre punti di riferimento, e uno è una mucca.",
+	},
+	["cls.hunter.quest_complete.w36.hire.020"] = {
+		"'Vicino' è una parola da gente seduta.",
+		"Per il vecchio è lontano, per suo nipote è lì dietro. Io lo zaino lo preparo secondo il vecchio.",
+		"A un tiro di sasso, dicono. Sì, ma col braccio di chi?",
+	},
+	["cls.hunter.quest_complete.w36.hire.021"] = {
+		"Laggiù, appena laggiù, e appena laggiù oltre il colle. Sono tre tariffe diverse.",
+		"In linea d'aria è vicino. Benissimo: mandateci un corvo, e pagate il corvo.",
+		"'È qui a due passi' lo dice sempre chi non viene.",
+	},
+	["cls.hunter.quest_complete.w36.hire.022"] = {
+		"misura un pezzo d'aria a braccio disteso, come se qualcuno avesse osato chiamarlo 'vicino'.",
+		"alza il pollice davanti a sé, chiude un occhio e pare in disaccordo con qualcuno su una distanza.",
+	},
+	["cls.hunter.quest_complete.w36.hire.023"] = {
+		"Il buon cliente è una bestia schiva e si avvista di rado. Dice cosa, dice dove, e non ti viene dietro.",
+		"Appunti sul buon cliente: verso breve, si tiene a distanza, paga a vista.",
+		"Il buon cliente si riconosce da questo: la parte brutta te la dice per prima.",
+	},
+	["cls.hunter.quest_complete.w36.hire.024"] = {
+		"Il cattivo cliente gira tre volte intorno all'argomento prima di accucciarcisi sopra, e sotto c'è il prezzo.",
+		"I cattivi clienti si muovono in coppia: uno spiega, l'altro corregge.",
+		"Occhio al cliente che si gonfia. Negli animali è paura. Nei clienti vuol dire che i soldi non ci sono.",
+	},
+	["cls.hunter.quest_complete.w36.hire.025"] = {
+		"C'è la specie che ti sta addosso. Mi chino a guardare un'impronta, e si china anche lei.",
+		"I clienti che vengono con me pagano doppio. Quelli che mi aiutano, triplo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.026"] = {
+		"Quelli preoccupati arrivano di lato, col cappello in mano, e chiedono per conto di un vicino. Il vicino non esiste mai.",
+		"Certi chiedono come si avvicina un cane affamato. Non muoverti. Lascia che arrivino.",
+	},
+	["cls.hunter.quest_complete.w36.hire.027"] = {
+		"descrive sottovoce una creatura rarissima: solitaria, voce bassa, paga puntuale.",
+		"imita, pianissimo, il verso di chi ha bisogno di un favore. È una buona imitazione.",
+	},
+	["cls.hunter.quest_complete.w36.hire.028"] = {
+		"C'è sempre chi conosce il mio lavoro meglio di me, e non distingue un'oca da un cancello.",
+		"Il cliente esperto una volta ha visto un lupo. Da un carro. Era un cane.",
+		"I consigli sono compresi nel lavoro. Che spreco: pagherei per farli togliere.",
+	},
+	["cls.hunter.quest_complete.w36.hire.029"] = {
+		"A destinazione ti ci porto. All'asciutto, non l'ho mai detto.",
+		"Una guida promette la strada. Non il pranzo, non il panorama, e neanche un ponte intero.",
+		"Io porto la gente là e indietro. Il buonumore si paga a parte.",
+	},
+	["cls.hunter.quest_complete.w36.hire.030"] = {
+		"Mai promettere un animale. Prometti un posto dov'è passato, e un gran mal di schiena.",
+		"'Ci saranno gli orsi?' Se dico di sì, non ce n'è uno. Se dico di no, arrivano, ed è colpa mia.",
+	},
+	["cls.hunter.quest_complete.w36.hire.031"] = {
+		"Le guide hanno una regola: mai dire 'ci siamo quasi'. Chi ti segue si mette a sedere.",
+		"Tra le guide, 'quasi' è una parolaccia.",
+		"Chiedi a una guida di mestiere quanto manca, e ti chiederà come va il ginocchio.",
+	},
+	["cls.hunter.quest_complete.w36.hire.032"] = {
+		"Quando faccio da guida: se mi fermo, ti fermi. Il perché me lo chiedi dopo.",
+		"Dietro di me, in silenzio, e si mangia quando lo dico io. Il resto è panorama.",
+		"Se faccio da guida, non si accarezza niente. Neanche se è piccolo. Soprattutto se è piccolo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.033"] = {
+		"Le strade sbagliate che una guida ti risparmia non le paga nessuno. Di quella che ha preso si parla fino alla nausea.",
+		"Chi ha una buona guida torna a casa con la certezza che fosse facile, e che di me si potesse fare a meno. È l'arte del mestiere, e rovina gli affari.",
+	},
+	["cls.hunter.quest_complete.w36.hire.034"] = {
+		"alza il palmo aperto, il segno con cui le guide dicono 'fermi', poi fa passare il lavoro finito come un carro lento.",
+		"mormora 'attenti alla testa' all'aria, come fanno le guide, e per sicurezza si abbassa un po'.",
+	},
+	["cls.hunter.quest_complete.w36.hire.035"] = {
+		"La mia fama cammina più svelta di me, e non guarda mai dove mette i piedi.",
+		"Prima di me arrivano le voci. Nelle voci ho una spanna di altezza in più, un pessimo carattere e un orso.",
+		"Vorrei conoscerla, la persona di cui parlano. Le darei subito un lavoro.",
+	},
+	["cls.hunter.quest_complete.w36.hire.036"] = {
+		"Se ti hanno detto due orsi, era uno. Se ti hanno detto uno, era un tasso.",
+		"Non credere a quello che si racconta di me. Tranne la faccenda dell'oca.",
+		"Le storie su di me, a lavarle, si restringono.",
+	},
+	["cls.hunter.quest_complete.w36.hire.037"] = {
+		"In questo mestiere il buon nome è fatto di quello che non succede. Nessun disperso, nessun morso, niente da raccontare.",
+		"Si ricordano di chi ha perso la mucca. Chi l'ha riportata è 'aspetta, come si chiamava'.",
+	},
+	["cls.hunter.quest_complete.w36.hire.038"] = {
+		"si raddrizza per somigliare alle storie che forse circolano, e dopo due respiri torna alla misura solita.",
+		"prova uno sguardo terribile, per non deludere le storie, e ne viene fuori un mal di denti.",
+	},
+	["cls.hunter.quest_complete.w36.hire.039"] = {
+		"Ormai non mi chiedono più se ne sono capace. Mi chiedono per quando. Rimpiango il dubbio: faceva meno rumore.",
+		"Gente mai vista sa come mi chiamo. Anni a imparare a non farmi notare, e guarda il risultato.",
+	},
+	["cls.hunter.quest_complete.w36.hire.040"] = {
+		"Certi lavori non li prendo. Se vi serve solo una testa da appendere, comprate un quadro.",
+		"Per divertimento? No. Andate a tirare sassi in uno stagno.",
+		"Cerco chi si è perso e fermo chi morde. Trofei, niente.",
+	},
+	["cls.hunter.quest_complete.w36.hire.041"] = {
+		"'No' è il verso più corto che ci sia, e non mi viene. Il gufo, invece, mi viene benissimo.",
+		"Il cuculo, sì. Il gufo, anche. Un rifiuto come si deve, mai una volta.",
+	},
+	["cls.hunter.quest_complete.w36.hire.042"] = {
+		"Se vogliono che trovi qualcuno e non dicono perché, mi viene subito male a un ginocchio.",
+		"C'è chi sparisce di proposito. In quei casi si torna a mani vuote e con la faccia seria.",
+		"Chi scappa non sempre si è perso. Chiedo chi ha paura di chi, e poi decido quanto ci vedo bene.",
+	},
+	["cls.hunter.quest_complete.w36.hire.043"] = {
+		"Una tana coi piccoli dentro? La risposta è no. E non disegno mappe per chi dice di sì.",
+		"Certi lavori li rifiuto due volte: quando me li chiedono, e quando alzano il prezzo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.044"] = {
+		"scuote la testa davanti a un lavoro che nessuno ha ancora proposto, tanto per portarsi avanti.",
+		"dice 'no' all'aria, con molto garbo, e rovina tutto aggiungendo 'a meno che'.",
+	},
+	["cls.hunter.quest_complete.w36.hire.045"] = {
+		"Trovare è la mia metà. Riportare costa di più, e dipende da quanta voglia ha di venire.",
+		"'Lo puoi trovare?' Sì. 'Lo puoi riportare?' Quella è una faccenda tra me e lui.",
+		"'Ho trovato il vostro toro' è una buona notizia soltanto a metà.",
+	},
+	["cls.hunter.quest_complete.w36.hire.046"] = {
+		"Trovato vuol dire che so dov'è. Mica che ce l'ho sottobraccio.",
+		"Io trovo e indico. Trasportare è per chi non ha mai sollevato un cinghiale.",
+	},
+	["cls.hunter.quest_complete.w36.hire.047"] = {
+		"Quello che si è perso non fiata. Quello che si è ritrovato protesta per tutta la strada.",
+		"Per riportare un vitello ci vogliono una cavezza e tutte le parole che davanti a un vitello non si dicono.",
+		"Le pecore ti seguono. I maiali trattano. Le oche sporgono reclamo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.048"] = {
+		"si piega all'indietro, i pugni stretti su una fune che non c'è, come se dall'altro capo nessuno volesse tornare a casa.",
+		"schiocca piano la lingua nel vuoto, per convincere a muoversi chissà quale vitello di pensiero.",
+	},
+	["cls.hunter.quest_complete.w36.hire.049"] = {
+		"Tre domande prima di un sì: ha i denti, sa che sto arrivando, e chi ci ha provato prima di me?",
+		"È vivo? È arrabbiato? È vostro? Sulla terza inciampano tutti.",
+		"Primo: cos'è. Secondo: dov'è. Terzo: perché chi c'è andato prima non è mai passato a ritirare la paga.",
+	},
+	["cls.hunter.quest_complete.w36.hire.050"] = {
+		"Prima di accettare faccio tre domande. Di solito me ne ricordo dopo.",
+		"Dov'è, quanto è grosso, e chi gli dà da mangiare? Cominciate dall'ultima.",
+		"Da che parte è andato, e voi perché correvate dall'altra?",
+	},
+	["cls.hunter.quest_complete.w36.hire.051"] = {
+		"'Dove l'hai visto' è una domanda fiacca. 'Tu che ci facevi lì' fa uscire la verità.",
+		"Chiedi com'era fatto, e ti descrivono un mostro. Chiedi cosa ha mangiato, e salta fuori una faina.",
+		"Se tre testimoni sono d'accordo, si sono parlati. Se litigano, un animale c'era davvero.",
+	},
+	["cls.hunter.quest_complete.w36.hire.052"] = {
+		"chiede al vuoto 'e quanto sarebbe grosso?', e davanti alla risposta si tira un po' indietro.",
+		"mormora una domanda, poi la stessa alla rovescia, come chi fa il giro completo di una tana prima di avvicinarsi.",
+	},
+	["cls.hunter.quest_complete.w36.hire.053"] = {
+		"Di rado mi scelgono. È che me ne sto lì, con la faccia di chi passa attraverso le siepi.",
+		"Chi è più adatto al lavoro non lo scelgono mai. Scelgono chi non è seduto.",
+		"Come trovare lavoro: appoggiarsi a qualcosa, portare un'arma, non sembrare abbastanza occupati.",
+	},
+	["cls.hunter.quest_complete.w36.hire.054"] = {
+		"La persona giusta per un lavoro è quella più vicina alla porta. Chiedetemi come lo so.",
+		"Mettetevi sempre in fondo. Questo consiglio è gratis.",
+		"Appoggiati a uno steccato abbastanza a lungo, e qualcuno ti paga per ripararlo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.055"] = {
+		"si sposta un poco di lato, via dal punto preciso in cui alla gente vengono chiesti i favori.",
+		"cerca con gli occhi qualcosa di largo dietro cui mettersi, prima che passi il prossimo favore.",
+	},
+	["cls.hunter.quest_complete.w36.hire.056"] = {
+		"Se mi prendono per l'acchiappatopi, prima di smentire chiedo quanto guadagna l'acchiappatopi.",
+		"All'acchiappatopi spettano un pasto caldo e una cantina asciutta. Quale dei due mestieri è quello furbo?",
+	},
+	["cls.hunter.quest_complete.w36.hire.057"] = {
+		"No, i topi non li faccio. Va bene, quanti topi?",
+		"I topi sono molto al di sotto di me. Di solito, sotto il pavimento.",
+		"L'acchiappatopi è un altro. Si riconosce dal cappello, più bello del mio.",
+	},
+	["cls.hunter.quest_complete.w36.hire.058"] = {
+		"Nella lista che ho in testa c'è già un altro nome. È scritto più piccolo del resto, e la cosa mi preoccupa.",
+		"Il prossimo della lista: qualcuno con uno steccato, o qualcosa che lo ha attraversato.",
+		"La lista la tengo corta dimenticando. Ma ricresce dalla radice, come l'ortica.",
+	},
+	["cls.hunter.quest_complete.w36.hire.059"] = {
+		"A chi tocca? Qualcosa che viva all'aperto, per favore.",
+		"Il prossimo! Se è per un gatto, sto pranzando.",
+		"Uno in meno sulla lista. La lista non se n'è accorta.",
+	},
+	["cls.hunter.quest_complete.w36.hire.060"] = {
+		"incide una tacca con l'unghia sul bordo della cintura, e accanto lascia parecchio spazio.",
+		"recita sottovoce tre o quattro nomi, come si chiamano le anatre, e aspetta di vedere quale arriva prima.",
+	},
+	["cls.hunter.quest_complete.w36.hire.061"] = {
+		"'Marrone, quattro zampe, tranquillo.' Cioè qualunque bue, qualunque cane e quasi tutti i tavoli.",
+		"L'animale smarrito è sempre buono come il pane. E ha sempre già morso un cugino.",
+		"Per un'ora mi spiegano il carattere. A me bastava sapere da che zampa zoppica.",
+	},
+	["cls.hunter.quest_complete.w36.hire.062"] = {
+		"'Quando lo chiami, viene.' Se fosse vero, non servirei io.",
+		"Se porta un campanaccio, cominciate da quello. Il campanaccio lo dicono sempre per ultimo.",
+	},
+	["cls.hunter.quest_complete.w36.hire.063"] = {
+		"Buone maniere del mestiere: se un lavoro è già di qualcuno, non gli rovini il prezzo. Dividi il pane e chiedi dei cani.",
+		"Quando due del mestiere si incontrano, si guardano gli stivali, mentono sulle distanze e si spartiscono il sale.",
+	},
+	["cls.hunter.quest_complete.w36.manner.001"] = {
+		"infila i pollici nella cintura, li sfila, e alla fine li restituisce agli spallacci, dove stavano bene.",
+		"si ritrova le mani che penzolano come roba stesa ad asciugare.",
+		"tiene le mani occupate con una fibbia che era già chiusa.",
+	},
+	["cls.hunter.quest_complete.w36.manner.002"] = {
+		"Darei la mano, ma una è piena di resina e dell'altra non mi fido.",
+		"I graffi? Rovi. Quasi tutti rovi.",
+		"Mani pulite, più o meno. Ho controllato quella che si vede.",
+	},
+	["cls.hunter.quest_complete.w36.manner.003"] = {
+		"si tiene a sei passi buoni, la distanza a cui un cervo accetterebbe ancora le presentazioni.",
+		"si avvicina un po' troppo, se ne accorge e si ritira un po' troppo.",
+		"cerca qualcosa di solido da mettersi dietro la schiena, e solo dopo si occupa dei convenevoli.",
+	},
+	["cls.hunter.quest_complete.w36.manner.004"] = {
+		"A che distanza ci si mette? Con un alce lo saprei al palmo.",
+		"Ogni bestia ha una distanza oltre la quale si secca. Le persone pure, solo che sorridono anche quando l'hai passata.",
+		"Troppo lontano è freddezza, troppo vicino mette a disagio. Una riga per terra mi farebbe comodo.",
+	},
+	["cls.hunter.quest_complete.w36.manner.005"] = {
+		"guarda senza battere le palpebre per tutto il tempo che un gufo riterrebbe educato.",
+		"si ricorda di battere le palpebre, e lo fa parecchie volte di fila per mettersi in pari.",
+		"squadra ogni cosa da cima a fondo, due volte, prima di ricordare che alla gente fa impressione.",
+	},
+	["cls.hunter.quest_complete.w36.manner.006"] = {
+		"Stavo solo guardando. Gli occhi servono a quello, finché non c'è gente.",
+		"Dove li mette gli occhi, la gente, quando aspetta? Sugli stivali? I miei li so a memoria.",
+		"Il gatto fissa chi vuole, e in cambio gli danno un cuscino.",
+	},
+	["cls.hunter.quest_complete.w36.manner.007"] = {
+		"Se fisso, basta dirmelo. Per conto mio non me ne accorgo.",
+		"Macché occhiataccia, prendevo le misure. È un'abitudine. Undici passi, comunque.",
+	},
+	["cls.hunter.quest_complete.w36.manner.008"] = {
+		"si porta dietro un forte odore di legna bruciata, cuoio umido e qualcosa su cui è meglio non indagare.",
+		"si annusa la manica senza dare nell'occhio, poi fa un passo indietro dal mondo intero.",
+		"sa di aria aperta in generale, e di un suo angolo umido in particolare.",
+	},
+	["cls.hunter.quest_complete.w36.manner.009"] = {
+		"Sento il mio odore? No. Ed è così che capisco che è grave.",
+		"Sapone, cera, cavolo bollito: la gente odora di mille cose insieme, eppure guardano male me.",
+		"Il grasso di pecora tiene l'acqua lontana dal cuoio. Anche la compagnia, a quanto vedo.",
+	},
+	["cls.hunter.quest_complete.w36.manner.010"] = {
+		"Sono gli stivali. Cioè, soprattutto gli stivali.",
+		"Sì, sono io. Poi passa, oppure ci si abitua.",
+		"Se è per l'odore, mi metto più in là. Anzi, volentieri.",
+	},
+	["cls.hunter.quest_complete.w36.manner.011"] = {
+		"guarda ogni sedia come una cosa che potrebbe richiudersi.",
+		"si siederebbe, se sedersi non volesse dire dare le spalle a mezzo mondo.",
+		"si appollaia sul bordo della prima cosa che capita, con i talloni già sotto, {g:pronto|pronta} a essere altrove.",
+	},
+	["cls.hunter.quest_complete.w36.manner.012"] = {
+		"Speriamo che non mi offrano una sedia. Poi mi toccherebbe fare l'ospite.",
+		"Un cuscino. E che me ne faccio, di un cuscino? Gli farei la guardia, magari.",
+		"Una sedia si offre con le migliori intenzioni. Però per alzarsi ci vuole una scusa.",
+	},
+	["cls.hunter.quest_complete.w36.manner.013"] = {
+		"Peso in avanti, mento basso, fiato trattenuto: un ariete partirebbe a testa bassa. Una persona, quasi sempre, starnutisce.",
+		"Piedi irrequieti, sguardo all'uscita. In un cervo è paura. Nella gente, spesso, è la birra.",
+		"Tutti quei denti, in un cane, vogliono dire stai alla larga. Nelle persone, buongiorno. Io sto alla larga lo stesso.",
+	},
+	["cls.hunter.quest_complete.w36.manner.014"] = {
+		"La gente sa infuriarsi restando immobile. L'oca, almeno, lo dice a tutto il cortile.",
+		"Le persone nascondono la gamba zoppa e si lamentano di quella sana. Come si fa a capirci qualcosa?",
+	},
+	["cls.hunter.quest_complete.w36.manner.015"] = {
+		"cerca un guizzo d'orecchie nelle facce come nei cartelli, e non ne ricava niente.",
+		"valuta la situazione come farebbe con un cane mai visto, e le porge il dorso della mano.",
+	},
+	["cls.hunter.quest_complete.w36.manner.016"] = {
+		"L'avevo presa per una minaccia. Era un cappello.",
+		"Con la coda, la gente sarebbe più facile da capire. L'ho sempre detto e lo ripeto.",
+		"Un mulo offeso lo riconosco da mezzo miglio. Se è offesa una persona, me lo devono dire.",
+	},
+	["cls.hunter.quest_complete.w36.manner.017"] = {
+		"La gente mi piace. Come mi piacciono le api: in buona salute, e laggiù.",
+		"L'ape balla per dire dove si mangia. La gente dice 'una volta vieni a cena' e si scorda di dire dove.",
+	},
+	["cls.hunter.quest_complete.w36.manner.018"] = {
+		"dice una parola gentile, sente com'è venuta e ne aggiunge una seconda per puntellarla.",
+		"fa un sorriso in due metà, la sinistra in ritardo.",
+		"è cortese con tutte le sue forze.",
+	},
+	["cls.hunter.quest_complete.w36.manner.019"] = {
+		"È stato un... piacere? Si dice così? Uno di quelli, insomma.",
+		"Buona salute, buona strada, buone... staccionate. Ho finito le cose buone.",
+		"Grazie. O era prego? Non so mai a chi tocca.",
+	},
+	["cls.hunter.quest_complete.w36.manner.020"] = {
+		"Avevo pronte tre frasi cortesi. Le ho dette tutte insieme.",
+		"Potevano avvisarmi che 'come va' non è una domanda. Io rispondo sempre, ginocchio compreso.",
+		"Le buone maniere sono come i trampoli. Io ci attraverso a stento un cortile, e c'è chi ci balla.",
+	},
+	["cls.hunter.quest_complete.w36.manner.021"] = {
+		"ringrazia tutto quello che ha a tiro, compreso quello che forse è un secchio.",
+		"bada talmente a non sembrare scortese che si dimentica di sembrare qualcos'altro.",
+	},
+	["cls.hunter.quest_complete.w36.manner.022"] = {
+		"si inchina quanto basterebbe per un imperatore, o per guardare sotto un letto.",
+		"accenna un inchino così lieve che solo una lince potrebbe testimoniarlo.",
+		"si inchina, si raddrizza, dubita dell'angolo e ne presenta una versione corretta.",
+	},
+	["cls.hunter.quest_complete.w36.manner.023"] = {
+		"si volta di scatto verso due occhi che risultano essere due teste di chiodo.",
+		"si immobilizza come una lepre che ha appena scoperto quanto è largo il campo.",
+		"continua a spostarsi di mezzo passo, per togliersi da una linea che nessun altro vede.",
+	},
+	["cls.hunter.quest_complete.w36.manner.024"] = {
+		"Quando mi guardano, mi prude in punti che non sapevo di avere.",
+		"So stare così {g:fermo|ferma} che uno scricciolo mi si poserebbe sul ginocchio. Poi mi guarda una persona e non so più stare in piedi.",
+		"A guardare reggerei una settimana. A farmi guardare, il tempo di cuocere un uovo.",
+	},
+	["cls.hunter.quest_complete.w36.manner.025"] = {
+		"Ho qualcosa in faccia? Una foglia? Di solito è una foglia.",
+		"Basta guardare. Non siamo in vendita, né io né l'arma.",
+	},
+	["cls.hunter.quest_complete.w36.manner.026"] = {
+		"arriva senza un rumore, poi tossisce: cortesia imparata a forza di piatti rotti altrui.",
+		"struscia apposta gli stivali, per dare al mondo un po' di preavviso.",
+		"si muove così piano che deve presentarsi due volte, una per lo spavento e una per il nome.",
+	},
+	["cls.hunter.quest_complete.w36.manner.027"] = {
+		"Chiedo scusa. La prossima volta pesto qualcosa di rumoroso.",
+		"Ho tossito, giuro. Piano. Forse non vale.",
+		"Ero già qui da un po'. Avrei dovuto dirlo.",
+	},
+	["cls.hunter.quest_complete.w36.manner.028"] = {
+		"In mezzo alla gente dovrei portare un campanaccio. Le mucche ce l'hanno, e per una mucca non sobbalza nessuno.",
+		"Prima il tacco, prima il tacco. La gente cammina così, per farsi sentire.",
+	},
+	["cls.hunter.quest_complete.w36.manner.029"] = {
+		"ha già misurato la via d'uscita, e ora misura per quanto deve fingere di non averlo fatto.",
+		"si mette di profilo rispetto a tutta la faccenda, offrendo al mondo il minimo bersaglio che l'educazione consente.",
+	},
+	["cls.hunter.quest_complete.w36.manner.030"] = {
+		"Le chiacchiere sono come i conigli: ne lasci andare una e dopo un po' non le conti più.",
+		"So parlare di due cose: il prezzo del sale, e il prezzo del sale l'anno scorso.",
+		"Le scimmie si spulciano, la gente chiacchiera. Io non ho portato il pettine.",
+	},
+	["cls.hunter.quest_complete.w36.manner.031"] = {
+		"si sottrae a una conversazione che doveva ancora cominciare.",
+		"porta il proprio contributo alle chiacchiere: 'sale', e poi, dopo averci pensato, 'già'.",
+		"a un silenzio che non aveva chiesto nulla offre una notizia sulle lontre.",
+	},
+	["cls.hunter.quest_complete.w36.manner.032"] = {
+		"Le lontre dormono tenendosi per mano. Come conversazione, ho finito.",
+		"Dunque. Il sale. Caro, eh, di questi tempi?",
+		"Ho una sola storia da raccontare in compagnia. Parla di un tasso, e in compagnia non si può raccontare.",
+	},
+	["cls.hunter.quest_complete.w36.manner.033"] = {
+		"Riconosco quaranta uccelli dal verso, e ho già perso il nome di chi mi ha mandato.",
+		"Le facce mi scappano, i nomi pure. Le andature no: riconoscerei mezzo mondo da come muove le anche.",
+	},
+	["cls.hunter.quest_complete.w36.manner.034"] = {
+		"cerca di portare l'arma in modo che sembri bagaglio.",
+		"si gira con cautela, arma compresa, come chi passa con una scala fra i banchi dei vasai.",
+		"bada a non puntare l'arma verso nessuno, e in mezzo alla gente è già un lavoro.",
+	},
+	["cls.hunter.quest_complete.w36.manner.035"] = {
+		"si toglie una lappola dalla manica, cerca un posto adatto dove metterla e la rimette dov'era.",
+		"si trova una piumetta nel colletto e la fa sparire come una prova.",
+		"lascia dietro di sé un incarico finito, due impronte e un coleottero che pare trovarsi bene dov'è.",
+	},
+	["cls.hunter.quest_complete.w36.manner.036"] = {
+		"ascolta sei cose insieme e risponde alla settima.",
+		"divide i rumori fra quelli che contano e quelli che sono soltanto gente.",
+	},
+	["cls.hunter.quest_complete.w36.manner.037"] = {
+		"Ho detto tutto senza guardare per terra nemmeno una volta. Altrove, dappertutto.",
+		"Mi scotta la faccia. Mi succede sempre dopo, a discorso finito.",
+	},
+	["cls.hunter.quest_complete.w36.manner.038"] = {
+		"prova sottovoce un saluto e poi ne usa un altro.",
+		"sta quasi per dire una cosa affettuosa, e invece si dedica ai lacci di uno stivale.",
+	},
+	["cls.hunter.quest_complete.w36.manner.039"] = {
+		"dà indicazioni a qualcuno, forse a se {g:stesso|stessa}, per un posto di cui nessuno aveva chiesto.",
+		"spiega, senza che nessuno l'abbia domandato, quali bacche lasciar stare.",
+	},
+	["cls.hunter.quest_complete.w36.manner.040"] = {
+		"E mai mangiare radici che sanno di topo. Questo è gratis, per chi ascolta.",
+		"Alla roccia spaccata si va a sinistra. Lo so, nessuno l'ha chiesto. Poi lo chiedono, e io sono già via.",
+	},
+	["cls.hunter.quest_complete.w36.manner.041"] = {
+		"tiene la schiena dritta, come uno spaventapasseri con delle ambizioni.",
+		"si pettina le maniche con le dita finché non sono presentabili, almeno da lontano.",
+		"si accovaccia per abitudine, ricorda a che altezza la gente tiene la faccia e si rialza.",
+	},
+	["cls.hunter.quest_complete.w36.manner.042"] = {
+		"si scosta per far passare qualcuno. Non c'è nessuno.",
+		"cede il passo a tutti, correnti d'aria comprese.",
+	},
+	["cls.hunter.quest_complete.w36.manner.043"] = {
+		"ha una parola buona per l'animale più vicino, fosse pure una mosca, e una breve per tutto il resto.",
+		"si china a salutare la creatura più piccola nei dintorni, e solo dopo si occupa dell'occasione.",
+	},
+	["cls.hunter.quest_complete.w36.manner.044"] = {
+		"assume un'aria modesta, o forse ha il mal di mare.",
+		"accoglie l'idea di aver fatto bene come un mulo accoglie un cappello.",
+	},
+	["cls.hunter.quest_complete.w36.manner.045"] = {
+		"ride un attimo dopo il momento giusto, e per conto proprio.",
+		"sorride nel punto sbagliato, se ne accorge e lascia che il sorriso trovi da sé la via di casa.",
+	},
+	["cls.hunter.quest_complete.w36.manner.046"] = {
+		"gira attorno a tutta la faccenda in punta di piedi, casomai dormisse.",
+		"abbassa la voce senza motivo, poi la alza con un motivo non migliore.",
+	},
+	["cls.hunter.quest_complete.w36.onward.001"] = {
+		"Cosa fa la gente con un'ora libera? Si siede? Apposta?",
+		"Un'ora vuota. E questa come si usa?",
+	},
+	["cls.hunter.quest_complete.w36.onward.002"] = {
+		"prova l'ozio con cautela, prima un piede, come una mucca davanti a un guado sconosciuto.",
+		"si mette {g:comodo|comoda} a non fare niente, e poco dopo sta scucendo una cucitura che teneva benissimo.",
+		"si appoggia alla prima cosa che trova, rinuncia, e cerca una cinghia da ingrassare.",
+	},
+	["cls.hunter.quest_complete.w36.onward.003"] = {
+		"Per un'ora libera bisogna studiare i gatti. Da quel che ho capito, il segreto è non vergognarsi.",
+		"Una lucertola sa non far niente per mezza giornata e sembrare occupatissima. Pagherei per qualche lezione.",
+		"Dieci respiri di ozio e sto già controllando le fibbie. Un gatto si vergognerebbe di me.",
+	},
+	["cls.hunter.quest_complete.w36.onward.004"] = {
+		"Da fare: ingrassare le cinghie, arieggiare la coperta, fissare il vuoto. Mi conosco: avrò delle cinghie splendide.",
+		"Potrei rammendare la coperta. Potrei anche starci sotto così com'è: dal buco passa solo un ginocchio.",
+	},
+	["cls.hunter.quest_complete.w36.onward.005"] = {
+		"sposta un bottone di corno da una tasca all'altra e ci dà sopra un colpetto: anche questa è chiusa.",
+		"pesca un bottone di corno, gli rivolge uno sguardo cortese e lo ripone dall'altra parte.",
+	},
+	["cls.hunter.quest_complete.w36.onward.006"] = {
+		"allenta una cinghia di un solo buco, come altri si toglierebbero il cappello.",
+		"scioglie il nodo di una strisciolina di cuoio, la liscia tra le dita, e sembra respirare meglio.",
+	},
+	["cls.hunter.quest_complete.w36.onward.007"] = {
+		"È finita, stivali. Bravi. Anche tu, sinistro.",
+		"Riposo, stivali. Per un po' ci penso io.",
+		"Stivali, basta così. Niente scricchiolii, niente acqua. Mi avete fatto fare bella figura.",
+	},
+	["cls.hunter.quest_complete.w36.onward.008"] = {
+		"Dico il nome del lavoro una volta, dentro di me, e poi basta. Se no mi viene dietro come un anatroccolo.",
+		"Gli si dice chiaro che è finita, poi si cammina. Mai voltarsi verso un anatroccolo, né verso un lavoro chiuso.",
+	},
+	["cls.hunter.quest_complete.w36.onward.009"] = {
+		"Tengo sempre da parte una crosta per quando il lavoro è finito. È una crosta come le altre, ma ha un sapore più importante.",
+		"Lavoro chiuso, crosta permessa. Ho poche leggi, e riguardano quasi tutte il pane.",
+		"È l'ora della cerimonia dell'ultima crosta. Niente musica, niente invitati. Si mastica e basta.",
+	},
+	["cls.hunter.quest_complete.w36.onward.010"] = {
+		"mormora due parole ai propri stivali, e sembra aspettare che il sinistro risponda.",
+		"batte un tacco contro l'altro, due volte, come un impiegato che timbra un foglio.",
+		"passa il pollice sulla fibbia della cintura finché brilla, e solo allora ha finito davvero.",
+	},
+	["cls.hunter.quest_complete.w36.onward.011"] = {
+		"Mi devo un bagno, delle scuse e una coperta decente. La coperta è la parte urgente.",
+		"Di tutti quelli che faccio aspettare, chi brontola meno sono io. Per questo con me {g:stesso|stessa} sono così indietro.",
+	},
+	["cls.hunter.quest_complete.w36.onward.012"] = {
+		"'Dopo questo', mi sono {g:detto|detta}, a proposito di parecchie cose. Adesso le sento alzarsi tutte in piedi.",
+		"Tutto ciò che rimandavo a lavoro finito si è messo in fila, con ordine. Per primo c'è il cappuccio strappato.",
+	},
+	["cls.hunter.quest_complete.w36.onward.013"] = {
+		"Dopo questo mi ero {g:promesso|promessa} un riposo. Ma a riscuotere da me non sono un granché.",
+		"Adesso un favore lo devo a me. Cercherò di prendermi nel momento giusto.",
+		"Vale un bagno caldo, da pagarsi al portatore. Il portatore sono io.",
+	},
+	["cls.hunter.quest_complete.w36.onward.014"] = {
+		"Pagatemi in sonno, quello dei ghiri, acciambellati e con la porta tappata. Firmerei subito.",
+		"Un orso dorme per mesi e lo chiamano saggio. Io tiro lungo una volta e se ne parla ancora adesso.",
+		"E ora dormire. È una paga su cui nessuno ha mai potuto farmi la cresta, pulci a parte.",
+	},
+	["cls.hunter.quest_complete.w36.onward.015"] = {
+		"Qualunque sia la paga, la mia la prendo da {g:sdraiato|sdraiata}.",
+		"Un pezzo di pavimento piano. Tutto qui.",
+		"So dormire in un fosso, in un fienile e in sella. È con i letti che mi manca la pratica.",
+	},
+	["cls.hunter.quest_complete.w36.onward.016"] = {
+		"sbatte le palpebre piano, una dopo l'altra, come un gufo rimasto alzato oltre il suo orario.",
+		"studia un angolo con grande interesse professionale: asciutto, riparato dagli spifferi, posto per uno.",
+		"fa uno sbadiglio così largo che qualcosa, nel cappuccio, si scuce.",
+	},
+	["cls.hunter.quest_complete.w36.onward.017"] = {
+		"Niente mi trattiene più. È splendido. C'è anche un po' di corrente.",
+		"Apri a un cavallo e corre fino allo steccato in fondo, poi torna a guardare la stalla. Io sono allo steccato.",
+		"Posso andare dove voglio. Noto però che nessuno ti dice mai da che parte.",
+	},
+	["cls.hunter.quest_complete.w36.onward.018"] = {
+		"Libertà da randagi. E pasti da randagi.",
+		"Niente ordini, niente elenco. Con chi mi lamento?",
+		"Via il guinzaglio, allora. Consigli?",
+	},
+	["cls.hunter.quest_complete.w36.onward.019"] = {
+		"ha lo sguardo smarrito di un cane da slitta senza finimenti.",
+		"si volta da una parte, poi dall'altra, con educazione, come se due strade avessero parlato insieme.",
+		"resta un momento ben {g:dritto|dritta}, come un alberello a cui hanno tolto il tutore.",
+	},
+	["cls.hunter.quest_complete.w36.onward.020"] = {
+		"La prossima volta chiedo prima: dove, quanto pesa, se morde.",
+		"'Cosa intendi, di preciso, per qui vicino?' Me lo faccio ricamare sul cappuccio.",
+		"Regola nuova: prima le domande, poi il sì. Le do tempo fino a cena.",
+	},
+	["cls.hunter.quest_complete.w36.onward.021"] = {
+		"ripete senza voce la domanda che andava fatta all'inizio, e fa una smorfia: era così corta.",
+		"prova sottovoce un bel rifiuto deciso, e sbaglia il finale.",
+	},
+	["cls.hunter.quest_complete.w36.onward.022"] = {
+		"E adesso da che parte? Dove c'è più cielo che camini.",
+		"Prima via la cintura. Poi le grandi decisioni.",
+		"Un posto con le anatre. Motivi non ne ho.",
+	},
+	["cls.hunter.quest_complete.w36.onward.023"] = {
+		"si mette lo zaino, se lo toglie, sposta una cosa da sopra a sotto, e ora va bene.",
+		"fissa lo zaino. Lo zaino, questa volta, non cede nemmeno lui.",
+		"tocca con un dito ogni cinghia dello zaino, da sinistra a destra, come per un appello.",
+	},
+	["cls.hunter.quest_complete.w36.onward.024"] = {
+		"Un bracconiere fa la stessa fatica e deve nasconderla. Io posso farla male davanti a tutti.",
+		"Lavoro onesto. Si capisce da cosa fa male: la schiena sì, la coscienza no.",
+		"Niente da nascondere. Riposante, devo dire.",
+	},
+	["cls.hunter.quest_complete.w36.onward.025"] = {
+		"si china, posa a terra una mano larga e rivolge un breve grazie alla Madre Terra.",
+		"canticchia due note profonde, di quelle che sulle pianure vanno lontano, e le lascia andare.",
+	},
+	["cls.hunter.quest_complete.w36.onward.026"] = {
+		"Nelle pianure ci si ferma quando si ferma il kodo. Mi sa che il kodo si è fermato.",
+		"Una briciola alla terra, prima della mia cena. È solo educazione.",
+		"Tra i muri urto dappertutto. Adesso vorrei un orizzonte.",
+	},
+	["cls.hunter.quest_complete.w36.onward.027"] = {
+		"pronuncia il nome di Elune così piano che potrebbe essere uno sbadiglio.",
+		"si fa così immobile che una falena potrebbe posarsi, e pare che rimetta qualcosa in equilibrio.",
+		"volta appena un lungo orecchio e ascolta, per il semplice gusto di farlo.",
+	},
+	["cls.hunter.quest_complete.w36.onward.028"] = {
+		"Nessuno ha mai messo fretta a una quercia. Arrivo quando ho finito di stare {g:seduto|seduta}.",
+		"Ci penserò su. Può volerci un albero o due.",
+		"Il prossimo bosco lo vorrei molto vecchio. Chiedono così poco.",
+	},
+	["cls.hunter.quest_complete.w36.onward.029"] = {
+		"Ho detto sì. Tra orchi è una parola corta, così pesa meno.",
+		"L'onore è a posto. Lo stomaco ha delle domande.",
+		"Le terre dure insegnano a sedersi quando c'è ombra. Perciò mi siedo.",
+	},
+	["cls.hunter.quest_complete.w36.onward.030"] = {
+		"fa un grugnito che, tra orchi, passerebbe per un discorso di chiusura.",
+		"scuote da una cucitura un po' di polvere rossa, conservata lì chissà da quando.",
+	},
+	["cls.hunter.quest_complete.w36.onward.031"] = {
+		"lancia una briciola da parte, per il loa che per caso stava guardando.",
+		"contratta sottovoce con qualcuno che non si vede, e a giudicare dalla faccia qualcosa ottiene.",
+		"dondola un momento su un ritmo lento delle isole, le ginocchia molli, senza andare da nessuna parte.",
+	},
+	["cls.hunter.quest_complete.w36.onward.032"] = {
+		"Sulle isole dicono che un favore galleggia. Un giorno torna indietro, coi cirripedi.",
+		"Il lavoro è finito. Ora viene la parte seria: un pisolino.",
+		"Nella giungla un'ora tranquilla non esiste. Non so nemmeno cosa mangi.",
+	},
+	["cls.hunter.quest_complete.w36.onward.033"] = {
+		"Mi devo una birra, e con i debitori sono {g:tremendo|tremenda}.",
+		"L'ariete si ferma quando è stanco. Il nano, quando c'è la birra.",
+		"Testardaggine? Io la chiamo precisione. Allora, quella birra?",
+	},
+	["cls.hunter.quest_complete.w36.report.001"] = {
+		"riferisce in quattro parole, ci riflette e ne ritira una.",
+		"espone l'intera faccenda nel tempo che serve ad allacciare una cinghia.",
+		"riduce tutta la storia a una frase, poi la frase a un verbo.",
+	},
+	["cls.hunter.quest_complete.w36.report.002"] = {
+		"Chiesto, fatto, consegnato. Se è troppo lungo, tolgo quello in mezzo.",
+		"Lavoro finito. Sono due parole, e una è già di troppo.",
+	},
+	["cls.hunter.quest_complete.w36.report.003"] = {
+		"L'airone non fa rapporto a nessuno e mangia tutti i giorni. A me sono toccate frasi intere.",
+		"Due oche chiudono una lite con un verso solo. A me sono serviti un inizio, un seguito e delle scuse.",
+	},
+	["cls.hunter.quest_complete.w36.report.004"] = {
+		"Alla gente piace un rapporto con un po' di colore. Il mio esce sempre color passero bagnato.",
+		"In un rapporto come si deve ci vogliono gli aggettivi. Io ne avevo uno, 'pesante', e lo tenevo da parte.",
+		"Quanti particolari bastano? Un cane racconta tutto con una sola occhiata alla dispensa.",
+	},
+	["cls.hunter.quest_complete.w36.report.005"] = {
+		"comincia a parlare e ne esce un gracidio degno di un rospo; al secondo tentativo sono parole.",
+		"deve andare a riprendersi la voce, dovunque l'avesse lasciata l'ultima volta.",
+		"si toglie la ruggine dalla voce a colpi di tosse, una parola dopo l'altra.",
+	},
+	["cls.hunter.quest_complete.w36.report.006"] = {
+		"Era la mia voce? Pareva un cancello che nessuno ha mai unto.",
+		"Quanto forte si parla, di solito, tra persone? La mia voce è regolata per l'altro lato di un burrone.",
+		"Giurerei che l'ultima volta che l'ho usata la mia voce era più bassa.",
+	},
+	["cls.hunter.quest_complete.w36.report.007"] = {
+		"Troppo forte? Chiedo scusa. Di solito c'è una valle di mezzo.",
+		"Questo era un sussurro. L'altra voce mi serve per chiamare da una riva all'altra.",
+	},
+	["cls.hunter.quest_complete.w36.report.008"] = {
+		"parla così piano che alle parole bisogna andare incontro.",
+		"borbotta l'ultima parte al proprio colletto, che la prende bene.",
+	},
+	["cls.hunter.quest_complete.w36.report.009"] = {
+		"Mi è scappato il tono che uso con i muli nervosi. Qualcuno l'ha calmato: me.",
+		"Voce bassa, lenta, niente parole brusche. Coi muli funziona, e finora nemmeno un borgomastro si è lamentato.",
+		"A metà discorso ho schioccato la lingua. Con le persone non si fa. Dovrei scrivermelo.",
+	},
+	["cls.hunter.quest_complete.w36.report.010"] = {
+		"racconta tutto per filo e per segno, si allontana, si ferma, torna e aggiunge l'unica cosa che contava.",
+		"ha già fatto quattro passi quando la parte importante {g:lo|la} raggiunge.",
+		"arriva in fondo al resoconto e si ritrova l'inizio ancora in tasca.",
+	},
+	["cls.hunter.quest_complete.w36.report.011"] = {
+		"Ah, e poi una cosa. Era la principale, a pensarci.",
+		"Ho detto tutto, tranne quello che mi ero {g:raccomandato|raccomandata} di non scordare.",
+		"L'ho raccontata dalla coda in su. C'è tutto, basta girarla.",
+	},
+	["cls.hunter.quest_complete.w36.report.012"] = {
+		"Perché ho parlato dello scarabeo? Nessuno aveva chiesto di uno scarabeo.",
+		"Di tutto quel che c'era da dire, ho scelto la lumaca.",
+		"Ho saltato il come e mi sono {g:dilungato|dilungata} su un fungo. Bel fungo, però.",
+	},
+	["cls.hunter.quest_complete.w36.report.013"] = {
+		"si sofferma con affetto su un particolare che non serve a nessuno: quale di due corvi fosse il più anziano.",
+		"sorvola sul lavoro vero e proprio e descrive con estrema precisione il palo di un cancello.",
+	},
+	["cls.hunter.quest_complete.w36.report.014"] = {
+		"Sette. Lo so, non l'ha chiesto nessuno. Ma se arriva la domanda, la risposta è sette.",
+		"Velenoso non è. Prima o poi me lo chiedono tutti.",
+		"La risposta è no. Preferisco averla pronta prima che arrivi la domanda.",
+	},
+	["cls.hunter.quest_complete.w36.report.015"] = {
+		"ha dell'inchiostro sul pollice, e poco dopo anche su un sopracciglio.",
+		"studia la macchia che ha sulle dita, per capire che bestia l'abbia lasciata.",
+		"si pulisce un dito sporco d'inchiostro sulla manica, e adesso sono sporchi in due.",
+	},
+	["cls.hunter.quest_complete.w36.report.016"] = {
+		"L'inchiostro mi finisce addosso anche quando gli sto alla larga.",
+		"La resina dalle mani la tolgo con burro e cenere. E l'inchiostro?",
+		"La seppia usa l'inchiostro solo quando ha paura. Comincio a capire gli scrivani.",
+	},
+	["cls.hunter.quest_complete.w36.report.017"] = {
+		"Quella è la mia firma. La macchia è l'altra.",
+		"Il nome dove lo metto? Se non c'è la riga, tanto meglio.",
+	},
+	["cls.hunter.quest_complete.w36.report.018"] = {
+		"La cera dei sigilli: le api si ammazzano di lavoro perché una lettera possa darsi delle arie.",
+		"Il tasso segna il confine e se ne va. Alla gente servono cera, nastro e uno che regga la candela.",
+	},
+	["cls.hunter.quest_complete.w36.report.019"] = {
+		"sposta il peso su una gamba sola, come un cavallo che ha smesso di aspettarsi guai.",
+		"adesso che la faccenda è chiusa, si distende di un dito buono.",
+		"smette di contare le vie d'uscita, o almeno smette di farlo muovendo le labbra.",
+	},
+	["cls.hunter.quest_complete.w36.report.020"] = {
+		"se ne va, torna, riprende quel che aveva dimenticato e se ne va una seconda volta, con meno dignità.",
+		"torna indietro dopo una dozzina di passi: aveva preso tutto, meno il proprio zaino.",
+		"torna per qualcosa, non ricorda cosa, e finge di aver voluto dare un'occhiata in giro.",
+	},
+	["cls.hunter.quest_complete.w36.report.021"] = {
+		"Andarsene adesso è da maleducati, e a restare si rischia una cena. Vada per la maleducazione.",
+		"La volpe è già fuori dal pollaio prima che la gallina finisca la frase. C'è da imparare, sui tempi o sulla vergogna.",
+		"Era la fine o solo un silenzio? Nel dubbio ho già la mano sulla cinghia.",
+	},
+	["cls.hunter.quest_complete.w36.report.022"] = {
+		"Ho dimenticato... no, è qui. Come non detto.",
+		"Lo so, me ne stavo andando. Fate conto che sia già via.",
+		"Riprendo lo zaino, e poi vado sul serio.",
+	},
+	["cls.hunter.quest_complete.w36.report.023"] = {
+		"comincia la frase con 'dunque', la chiude con 'insomma' e lascia il mezzo all'immaginazione.",
+		"a metà perde la frase, l'aspetta un poco e prosegue senza.",
+	},
+	["cls.hunter.quest_complete.w36.report.024"] = {
+		"firma con qualcosa che può essere un nome o l'impronta di un fringuello.",
+		"lascia la propria firma, ci soffia sopra e pare allarmarsi all'idea che resterà.",
+	},
+	["cls.hunter.quest_complete.w36.report.025"] = {
+		"tiene qualunque cosa scritta per un angolo, come si tiene un granchio.",
+		"legge muovendo le labbra ogni parola scritta che trova, e a occhio crede a una su due.",
+	},
+	["cls.hunter.quest_complete.w36.report.026"] = {
+		"fa un passo, poi uno più deciso, poi parecchi in fretta: la faccenda è chiusa.",
+		"si allontana a un'andatura studiata per non sembrare una corsa.",
+	},
+	["cls.hunter.quest_complete.w36.report.027"] = {
+		"confronta il rapporto con quello che è successo davvero: si conoscono, almeno di vista.",
+		"ripete l'ultima parola del resoconto, per sentire se regge il peso.",
+	},
+	["cls.hunter.quest_complete.w36.report.028"] = {
+		"consegna la faccenda ma tarda a mollare la presa, come un cane col bastone che aveva promesso di cedere.",
+		"consegna a due mani, per essere {g:sicuro|sicura} che sia consegnato davvero.",
+	},
+	["cls.hunter.quest_complete.w36.report.029"] = {
+		"Darei nove su dieci. Un punto me lo tolgo per modestia.",
+		"Impeccabile. Mi fermo qui, perché dopo viene il pezzo con le pecche.",
+	},
+	["cls.hunter.quest_complete.w36.report.030"] = {
+		"Che strano, starsene in piena vista a dire che cosa si è fatto. Ci sono mestieri in cui a questo punto si corre.",
+		"Tra i bracconieri vige una regola: mai spiegare, mai ripresentarsi. Io ho appena fatto tutt'e due le cose.",
+	},
+	["cls.hunter.quest_complete.w36.report.031"] = {
+		"dà la risposta in passi, poi prova a convertirla in parole.",
+		"spiega la faccenda con un sasso, una cinghia e una crosta di pane. Chi ne esce meglio è la crosta.",
+	},
+	["cls.hunter.quest_complete.w36.report.032"] = {
+		"Anche i lupi fanno la fila per mangiare. Solo che si mordono di più.",
+		"Una lucertola su un sasso caldo, ad aspettare, la batto. Con gli scrivani perdo sempre io.",
+	},
+	["cls.hunter.quest_complete.w36.report.033"] = {
+		"aspetta un segno che si possa andare, e si accontenta del fatto che non arrivi.",
+		"si trattiene un momento, nel caso ci fosse una parte che la gente fa e che nessuno ha spiegato.",
+		"si guarda intorno per capire cosa si fa in questi casi, non trova niente e si rasserena.",
+	},
+	["cls.hunter.quest_complete.w36.why.001"] = {
+		"Ho detto di sì prima di arrivare in fondo. Una trota, davanti a un moscerino, ci pensa di più.",
+		"A metà della richiesta la testa mi faceva già su e giù.",
+		"Le trote un'occhiata all'esca la danno, prima di abboccare. Dovrei prendere lezioni.",
+	},
+	["cls.hunter.quest_complete.w36.why.002"] = {
+		"L'ho preso sperando in un po' d'aria buona. Non sempre va come si spera.",
+		"I miei motivi? Poteva scapparci una passeggiata.",
+	},
+	["cls.hunter.quest_complete.w36.why.003"] = {
+		"Nessuno mi ha spinto a farlo. Ho guardato il lavoro come una cornacchia guarda una fibbia, e addio.",
+		"Aveva qualcosa che luccicava, credo. Non valgo più di una cornacchia.",
+		"Nemmeno alle cornacchie servono le fibbie. Eppure una se la portano sempre a casa.",
+	},
+	["cls.hunter.quest_complete.w36.why.004"] = {
+		"Di motivi sensati ne ho tre. Quello vero è che non so sentire un fruscio e lasciarlo stare.",
+		"Qualcosa frusciava e volevo vedere cos'era. Poi uno può chiamarlo dovere, bontà, mestiere.",
+	},
+	["cls.hunter.quest_complete.w36.why.005"] = {
+		"Tra quattro mura accetto qualsiasi cosa, purché in fondo ci sia una porta.",
+		"Tenetemi al chiuso abbastanza a lungo e mi offro io. Per cosa? È uguale.",
+		"Ho detto di sì senza accorgermene. Sono i tetti: schiacciano il giudizio.",
+	},
+	["cls.hunter.quest_complete.w36.why.006"] = {
+		"C'è chi ha i dadi. Io ho il 'ci penso io'.",
+		"Si comincia con un favore. Poi ti ritrovi a passare davanti agli steccati altrui sperando in un'asse schiodata.",
+		"Di rendermi utile posso smettere quando voglio. È che non ho mai voluto.",
+	},
+	["cls.hunter.quest_complete.w36.why.007"] = {
+		"Lascia un cane da pastore senza pecore e radunerà le galline. Io ho già cominciato a guardare le galline.",
+		"Li conosco, quei cani: niente gregge, e allora radunano i bambini. Ho lo stesso guaio, con meno pulci.",
+	},
+	["cls.hunter.quest_complete.w36.why.008"] = {
+		"Che nessuno mi parli di steccati rotti. Dico sul serio. Da che parte pende?",
+		"Io non prendo più niente. Un buco grande quanto, di preciso?",
+		"Con le perdite degli altri ho chiuso. A meno che non sia piccola.",
+	},
+	["cls.hunter.quest_complete.w36.why.009"] = {
+		"Sentirsi necessari è miele, e so cosa sopporta un orso per il miele. Le punture si sentono dopo.",
+		"Basta un 'potresti', appena colato dal favo, e mi dimentico che al mondo esistono le api.",
+	},
+	["cls.hunter.quest_complete.w36.why.010"] = {
+		"cerca con gli occhi qualcos'altro da aggiustare, e le mani sono già mezze tese.",
+		"stringe una fibbia già stretta, e deve fare la faccia severa alle proprie mani.",
+		"si infila i pollici nella cintura, dove non possono offrirsi per nient'altro.",
+	},
+	["cls.hunter.quest_complete.w36.why.011"] = {
+		"Di questa faccenda mi manca un pezzo. Mi resterà in testa come una lappola nella manica.",
+		"Una cosetta non tornava, e adesso me la porto dietro. La sento a ogni passo.",
+	},
+	["cls.hunter.quest_complete.w36.why.012"] = {
+		"Mi avanza una domanda. Si conserverà. Per forza.",
+		"Volevo chiedere una cosa. Ormai è tardi: mi inventerò una risposta che mi piace.",
+	},
+	["cls.hunter.quest_complete.w36.why.013"] = {
+		"Piume, una zuffa, un varco nella siepe: di storie trovo sempre la metà. Dovrei averci fatto l'abitudine, a non sapere come finiscono.",
+		"E adesso, dall'altra parte, che ne sarà? Nemmeno le volpi mandano notizie.",
+		"Come andrà a finire non lo saprò mai. La metto insieme alla volpe, alle due cornacchie e allo stivale spaiato.",
+	},
+	["cls.hunter.quest_complete.w36.why.014"] = {
+		"continua a masticare qualche domanda, come una mucca alle prese con la seconda cena.",
+		"comincia una domanda, non trova nessuno a cui spetti, e la manda giù.",
+	},
+	["cls.hunter.quest_complete.w36.why.015"] = {
+		"Perché quello, perché allora, perché proprio io. Ho bussato a tre domande e non ha aperto nessuno.",
+		"Ipotesi finora: una scommessa, un'eredità, un maiale molto testardo. Propendo per il maiale.",
+		"C'è chi sa a cosa è servito tutto questo. Spero se lo goda.",
+	},
+	["cls.hunter.quest_complete.w36.why.016"] = {
+		"Da dove stavo io sembrava giusto. E so bene quanto può cambiare una cosa, vista da pochi passi più a sinistra.",
+		"Vorrei girarci intorno e vedere se anche dall'altro lato è una buona azione.",
+	},
+	["cls.hunter.quest_complete.w36.why.017"] = {
+		"Chiedi al pastore, chiedi al lupo: avrai due belle risposte su cosa è giusto. Quella della pecora non me la porta mai nessuno.",
+		"Era giusto? Il pastore dice di sì. Mi domando a chi altro avrei dovuto chiedere.",
+		"Ogni recinto fa bene a uno e rovina la cena a un altro. Io sento sempre una campana sola.",
+	},
+	["cls.hunter.quest_complete.w36.why.018"] = {
+		"Se è stato uno sbaglio, vorrei saperlo presto, finché posso rimediare.",
+		"Ho fatto quel che mi era chiesto. Se andasse chiesto, è roba fuori dalla mia paga.",
+	},
+	["cls.hunter.quest_complete.w36.why.019"] = {
+		"resta col peso indietro su un tallone, come su uno stagno ghiacciato che non ha ancora deciso.",
+		"si guarda le mani, prima il palmo e poi il dorso, come un mercante a cui mostrano una moneta straniera.",
+	},
+	["cls.hunter.quest_complete.w36.why.020"] = {
+		"Sposti un sasso e scoperchi una città intera di bestioline. Spero di aver rimesso tutti al loro posto.",
+		"Cerco di lasciare le cose in modo che uno scricciolo possa tornarci. Giurarci, però, non posso.",
+		"Chi ci viveva beato, in quel guaio, prima che lo sistemassi io? Qualcuno c'è sempre.",
+	},
+	["cls.hunter.quest_complete.w36.why.021"] = {
+		"Scarica un mulo e per un po' camminerà ancora largo, per rispetto delle ceste. Io sto facendo lo stesso.",
+		"Alla schiena non l'ha ancora detto nessuno. Continua a tirare qualcosa.",
+	},
+	["cls.hunter.quest_complete.w36.why.022"] = {
+		"Continuo a cercare la cosa che dovevo ricordarmi. Non c'è più, e la testa seguita a tastarsi le tasche.",
+		"Cosa tenevo d'occhio? Niente. Che strano.",
+		"C'è un angolo di me che fa ancora la guardia. Gli darei il cambio, sapendo qual è.",
+	},
+	["cls.hunter.quest_complete.w36.why.023"] = {
+		"fa un piccolo giro su sé {g:stesso|stessa}, non ne trova il motivo, e la scoperta pare piacevole.",
+		"appoggia il piede con troppa forza, come chi si aspettava un altro gradino.",
+		"per due passi ha le molle sotto i talloni, poi si ricorda della propria reputazione.",
+	},
+	["cls.hunter.quest_complete.w36.why.024"] = {
+		"Ho l'impressione di aver lasciato qui qualcosa. Forse era la preoccupazione. Non correte a riportarmela.",
+		"Se trovate in giro una preoccupazione, grande così, non è più mia.",
+	},
+	["cls.hunter.quest_complete.w36.why.025"] = {
+		"Togli il campanaccio a una mucca e resterà lì un pezzo, in ascolto, a cercare se stessa.",
+		"Ho smesso di avere qualcosa che mi suona al collo. Mi volto di continuo a vedere chi se n'è andato.",
+		"C'è silenzio, dove prima c'era il lavoro. Come al pascolo, quando i campanacci sono scesi a valle.",
+	},
+	["cls.hunter.quest_complete.w36.why.026"] = {
+		"Imparato stavolta: quale delle mie fibbie tintinna. Chissà da quanto fa la spia con tutti i cervi del mondo.",
+		"Ne esco sapendo sui cardini delle porte una cosa in più. Questa, dove si consegna?",
+	},
+	["cls.hunter.quest_complete.w36.why.027"] = {
+		"Chiedetemi cos'ho imparato. No? Riguarda le oche. Nemmeno adesso?",
+		"Ho imparato una cosa inutile e vorrei tanto raccontarla.",
+	},
+	["cls.hunter.quest_complete.w36.why.028"] = {
+		"Ogni lavoro mi lascia una briciola di sapere che nessuno aveva ordinato. Lo scoiattolo che è in me trova posto.",
+		"Cosa intende la gente per 'qui vicino': da un tiro di sasso a un cambio di stivali. Sto facendo l'elenco.",
+		"Meno la gente sa la strada, più allunga il braccio per indicartela. Questa l'ho imparata gratis.",
+	},
+	["cls.hunter.quest_complete.w36.why.029"] = {
+		"ripete sottovoce una cosa nuova, per non perderla prima della prossima sosta.",
+		"misura con due dita una cosa piccolissima, la confronta con un ricordo, e ne è {g:contento|contenta}.",
+	},
+	["cls.hunter.quest_complete.w36.why.030"] = {
+		"Ringraziamenti non ne voglio mai. Mi piace solo vederli passare, come un cervo a cui non avrei tirato comunque.",
+		"Non volere un grazie richiede più attenzione del previsto. Continuo a controllare quanto non lo voglio.",
+	},
+	["cls.hunter.quest_complete.w36.why.031"] = {
+		"Niente grazie, per carità. Poi dovrei anche trovare una faccia adatta.",
+		"Un grazie? No, no. Però l'avrei rifiutato benissimo, sia chiaro.",
+	},
+	["cls.hunter.quest_complete.w36.why.032"] = {
+		"aspetta un po', niente di preciso, poi raccoglie lo zaino con una certa fretta.",
+		"si imbarazza per una gentilezza che nessuno ha ancora fatto.",
+	},
+	["cls.hunter.quest_complete.w36.why.033"] = {
+		"Del cuculo parlano tutti. Nessuno sa dirti quando ha sentito l'ultimo rampichino. So bene chi dei due sono io.",
+		"Odio le cerimonie. Una piccola, però, piccolissima, tenuta a distanza, vicino a una porta?",
+		"Me la svigno prima delle belle parole, e poi per tutta la strada mi domando quali sarebbero state.",
+	},
+	["cls.hunter.quest_complete.w36.why.034"] = {
+		"Un buco nello steccato te lo dice da sé, dov'è. Quel che rode la gente, devi girarle intorno per un pezzo.",
+		"Mi piace il lavoro con i bordi: tanto così di spago, tanto così di muro, e a casa.",
+		"Meglio un ruscello intasato che un cugino col broncio. Nel ruscello almeno vedi cosa c'è.",
+	},
+	["cls.hunter.quest_complete.w36.why.035"] = {
+		"Datemi guai con una testa e una coda. Sono quelli tondi che non so da che parte prendere.",
+		"Perdite, buchi, roba finita sugli alberi: volentieri. Sentimenti: provate alla porta accanto.",
+	},
+	["cls.hunter.quest_complete.w36.why.036"] = {
+		"Fatti trovare in un posto strano senza motivo e ti guardano storto. Di' che è per lavoro e ti reggono la scala.",
+		"Il tasso, per ficcare il naso, deve scavare. A me basta dire che mi manda qualcuno.",
+		"Metà del motivo per cui accetto: un lavoro è un lasciapassare per andare a vedere dietro le cose.",
+	},
+	["cls.hunter.quest_complete.w36.why.037"] = {
+		"Il naso ce l'avrei ficcato comunque. Col lavoro, almeno, sembra educazione.",
+		"Lavoro, questo? Io lo chiamavo curiosare col permesso.",
+		"Lo dico piano: volevo solo dare un'occhiata.",
+	},
+	["cls.hunter.quest_complete.w36.why.038"] = {
+		"Senza commissioni sarei una di quelle persone sedute su un ceppo, piene di opinioni. Ne conosco. Salutano con la mano.",
+		"Se nessuno mi chiedesse mai niente, dove andrei? Vorrei dire lontano. Temo fino alla colazione.",
+		"Togli le commissioni e cosa resta? Buoni stivali, qualche nodo, un'imitazione discreta dell'anatra.",
+	},
+	["cls.hunter.quest_complete.w36.why.039"] = {
+		"C'è una persona per cui vorrei essere {g:scambiato|scambiata}. Quella non avrebbe brontolato. Il resto mi è venuto giusto.",
+		"L'insetto stecco finge così bene che ci casca anche il cespuglio. Io ci provo con la gentilezza.",
+		"L'ho fatto come l'avrebbe fatto una brava persona. Se vado avanti così, chi si accorge della differenza?",
+	},
+	["cls.hunter.quest_complete.w36.why.040"] = {
+		"Macché buon cuore. È che non so tirare dritto. Se poi la gente confonde, confonda.",
+		"Non dite in giro che ho il cuore tenero. Finisce che mi portano gattini.",
+	},
+	["cls.hunter.quest_complete.w36.why.041"] = {
+		"La Madre Terra dà, e non l'ho mai sentita chiedere a che scopo. Io forse chiedo troppo, con la mole che ho.",
+		"Non si butta niente, e vale anche per il lavoro. Ci sarà pure un uso per la stanchezza.",
+	},
+	["cls.hunter.quest_complete.w36.why.042"] = {
+		"Una memoria lunga conserva ogni favore che ho fatto. I motivi, chissà perché, li perde per strada.",
+		"Ho visto ghiande diventare ombra. Dovrei saper aspettare, per sapere come va a finire una commissione.",
+		"Era giusto? Me lo richiederò quando gli alberelli saranno alti. Posso permettermi risposte lente.",
+	},
+	["cls.hunter.quest_complete.w36.why.043"] = {
+		"Gli orchi hanno passato un mare e ricominciato con quel che avevano in mano. Io posso ricominciare dopo una commissione.",
+		"Chi ha costruito partendo dalla terra rossa e nuda non ride dei lavori piccoli. Qualcuno avrà pur portato il primo secchio.",
+	},
+	["cls.hunter.quest_complete.w36.why.044"] = {
+		"I loa vogliono sempre qualcosa in anticipo. Per questo lavoro, niente. Continuo a tastarmi addosso per capire cosa manca.",
+		"Forse a qualche spirito è piaciuto quel che ho fatto. O forse fa il gentile finché non mi dice il prezzo.",
+	},
+	["cls.hunter.quest_complete.w36.why.045"] = {
+		"Lo scalpello suona diverso quando la pietra è pronta. Le commissioni non suonano mai. Uno si ferma e spera.",
+		"L'avrei rifatto finché non stava in bolla, richiesto o no. È la parte nanica di me, cioè quasi tutta.",
+	},
+	["cls.hunter.victory.w36.aim.001"] = {
+		"Avevo previsto qualcosa che andasse a sinistra. Un giorno mi piacerebbe conoscerlo.",
+		"Il mio piano funzionava, a patto che ogni cosa restasse dove l'avevo messa io.",
+		"È filato tutto dritto, tranne la sinistra.",
+	},
+	["cls.hunter.victory.w36.aim.002"] = {
+		"cerca il punto in cui il piano ha ceduto. Non deve andare lontano.",
+		"ritrova il posto dove il piano ha smesso di funzionare, e ci gira intorno con rispetto.",
+	},
+	["cls.hunter.victory.w36.aim.003"] = {
+		"Le effimere campano un giorno intero. Il mio piano le avrebbe invidiate.",
+		"Se n'è andato giovane, quel piano.",
+		"Povero piano. Aveva tutta la vita davanti.",
+	},
+	["cls.hunter.victory.w36.aim.004"] = {
+		"Era meglio la seconda idea. Lo è sempre, e io non parto mai da quella.",
+		"Perché l'idea brutta arriva sempre per prima?",
+		"Prima la seconda idea. Da provare.",
+	},
+	["cls.hunter.victory.w36.aim.005"] = {
+		"Un piano magnifico, contro un palo della staccionata.",
+		"Qual era il piano? La parte prima che si muovesse qualcosa.",
+		"Nella mia testa funzionava benissimo.",
+	},
+	["cls.hunter.victory.w36.aim.006"] = {
+		"Mai dov'è: dove sta per essere. Insomma, campo tirando a indovinare.",
+		"Dove sarà fra un attimo? Passo la vita su questa domanda e lo chiamo mestiere.",
+		"Mi guadagno il pane indovinando dove andrà la roba.",
+	},
+	["cls.hunter.victory.w36.aim.007"] = {
+		"La rana mette la lingua dove la mosca sta per passare. Niente scuola, niente conti, e mangia.",
+		"Le rane i conti non li fanno. Io li faccio, e non mi tornano.",
+		"Basta essere rana.",
+	},
+	["cls.hunter.victory.w36.aim.008"] = {
+		"Farsi trovare alla porta prima che si apra: mirare è questo.",
+		"Conta il passo che viene, mai quello di adesso.",
+		"È come prendere un piatto al volo: la mano non va alla mensola.",
+	},
+	["cls.hunter.victory.w36.aim.009"] = {
+		"studia un pezzo d'aria vuota dove qualcosa, un attimo dopo, avrebbe dovuto trovarsi.",
+		"segue con gli occhi una linea immaginaria, ben oltre il punto in cui è finita.",
+		"fissa con impegno il nulla, anzi un po' più a sinistra.",
+	},
+	["cls.hunter.victory.w36.aim.010"] = {
+		"Ho battuto le ciglia, e ho il sospetto che fosse il pezzo bello.",
+		"Un battito di ciglia è breve. Pare che là dentro succeda di tutto.",
+		"Che cosa è successo mentre battevo le ciglia?",
+	},
+	["cls.hunter.victory.w36.aim.011"] = {
+		"I gufi hanno una palpebra per battere le ciglia e una per dormire. A me è toccato il modello povero.",
+		"Un gufo gli occhi li avrebbe tenuti aperti. Ma un gufo ha palpebre migliori.",
+	},
+	["cls.hunter.victory.w36.aim.012"] = {
+		"batte le palpebre una dozzina di volte di fila: le aveva messe da parte.",
+		"si rimette in pari con i battiti di ciglia.",
+		"sbatte gli occhi come chi salda un debito in monetine.",
+	},
+	["cls.hunter.victory.w36.aim.013"] = {
+		"Macché lacrime. È il prezzo di guardare fisso.",
+		"Nessuna commozione: avevo scordato le palpebre.",
+		"Ho qualcosa nell'occhio. Tutto lo scontro.",
+	},
+	["cls.hunter.victory.w36.aim.014"] = {
+		"La cosa migliore che ho fatto è stata un incidente. Come ci si allena, per un incidente?",
+		"Vorrei rifarlo uguale, se mai capirò che cos'era.",
+		"Negli sbagli fortunati, devo dire, sto migliorando.",
+	},
+	["cls.hunter.victory.w36.aim.015"] = {
+		"Un rimbalzo fortunato serve solo a chi ci sta vicino. Io ci stavo vicino.",
+		"Bravura? Un rimbalzo. Però che rimbalzo.",
+		"Benedetto rimbalzo.",
+	},
+	["cls.hunter.victory.w36.aim.016"] = {
+		"Il gabbiano lascia cadere la conchiglia sul sasso finché qualcosa cede. Ci sono metodi più fini, ma non sono i miei.",
+		"Buttala giù finché si rompe: per i gabbiani è un metodo, e pure per me.",
+		"Scuola dei gabbiani: insistere finché si spacca.",
+	},
+	["cls.hunter.victory.w36.aim.017"] = {
+		"ripassa due volte il pezzo fortunato e continua a non capire come sia andata.",
+		"prova a spiegarsi il colpo di fortuna, rinuncia, e ha comunque la faccia contenta.",
+	},
+	["cls.hunter.victory.w36.aim.018"] = {
+		"Le mani avevano già risolto mentre la testa stava ancora leggendo la domanda.",
+		"Le mani lo sapevano. A me, nessuno ha detto niente.",
+		"Prima le mani. La testa è arrivata dopo, piena di pareri.",
+	},
+	["cls.hunter.victory.w36.aim.019"] = {
+		"Come ho fatto? Chiedetelo alle mani, io le porto solo in giro.",
+		"Parlatene coi miei pollici, loro c'erano.",
+		"Le mie mani non dicono una parola.",
+	},
+	["cls.hunter.victory.w36.aim.020"] = {
+		"si guarda le mani come due garzoni presi a giornata che si sono rivelati in gamba.",
+		"osserva i propri pollici con un rispetto nuovo.",
+		"rivolge a ciascuna mano un piccolo saluto privato.",
+	},
+	["cls.hunter.victory.w36.aim.021"] = {
+		"Se pensi a come scendi le scale, le scendi ruzzolando. Con le dita è uguale.",
+		"I pollici rendono di più se non li guardi.",
+		"Non guardare i pollici.",
+	},
+	["cls.hunter.victory.w36.aim.022"] = {
+		"Quando mi concentro alzo un piede. Chissà dove crede di andare.",
+		"Se mi concentro sto come una cicogna. Prima o poi qualcuno me lo dirà.",
+		"Giù quel piede. Giù, ho detto.",
+	},
+	["cls.hunter.victory.w36.aim.023"] = {
+		"Piede sinistro, un po' di contegno.",
+		"Prima i piedi, lo dico sempre. I miei non ascoltano mai.",
+		"I vizi calzano meglio degli stivali.",
+	},
+	["cls.hunter.victory.w36.aim.024"] = {
+		"abbassa gli occhi, trova i piedi che puntano in due direzioni, e ne corregge uno.",
+		"sposta il piede dietro di un palmo, là dove doveva stare fin dall'inizio.",
+	},
+	["cls.hunter.victory.w36.aim.025"] = {
+		"Quando prendo la mira mi spunta la punta della lingua. Lo so da un pezzo, e non lo dico a nessuno.",
+		"Avevo la lingua fuori, al solito. Speriamo facesse paura.",
+		"Dentro la lingua. A mirare non serve.",
+	},
+	["cls.hunter.victory.w36.aim.026"] = {
+		"Per queste cose non danno voti. Il mio, però, vorrei saperlo.",
+		"Meno male che nessuno dà i voti.",
+		"Sei su dieci. Da lontano, sette.",
+	},
+	["cls.hunter.victory.w36.aim.027"] = {
+		"Lo svolazzo mi è costato. La prossima volta, uno svolazzo più piccolo.",
+		"Meno fronzoli. Qualcuno sì, ma meno.",
+	},
+	["cls.hunter.victory.w36.aim.028"] = {
+		"Il pavone, col vestito buono, non sa correre. Da ricordare, la prossima volta che mi viene voglia di strafare.",
+		"Mettersi in mostra è una coda lunga: splendida, finché non devi voltarti in fretta.",
+	},
+	["cls.hunter.victory.w36.aim.029"] = {
+		"Visto da destra è stato magnifico. Non mettetevi a sinistra.",
+		"Sì, ma faceva scena?",
+		"Ammirate il finale. Il resto è in riparazione.",
+	},
+	["cls.hunter.victory.w36.aim.030"] = {
+		"si mette in posa per un ritratto che nessuno sta dipingendo.",
+		"assume la posizione che avrebbe fatto figura nel momento migliore, con un certo ritardo.",
+		"tiene una posa bellissima finché un ginocchio non protesta.",
+	},
+	["cls.hunter.victory.w36.aim.031"] = {
+		"I battitori del grano picchiano a turno, e chi perde il tempo si prende il correggiato nell'orecchio. Io a un certo punto l'ho perso, e giù la testa.",
+		"È come battere il grano: o tieni il tempo, o tieni giù la testa.",
+	},
+	["cls.hunter.victory.w36.aim.032"] = {
+		"Tira, respira, tira. È come remare, ma il lago ribatte.",
+		"Uguale al remo, con un lago più maleducato.",
+	},
+	["cls.hunter.victory.w36.aim.033"] = {
+		"Col segone a due mani si tira e basta. Se spingi, si piega. E io spingo.",
+		"Non si spinge la sega. Quante volte lo devo dire? Non si spinge.",
+	},
+	["cls.hunter.victory.w36.aim.034"] = {
+		"continua a dondolare su un ritmo che si è già fermato.",
+		"tiene il tempo ancora un poco, per una cosa finita.",
+	},
+	["cls.hunter.victory.w36.aim.035"] = {
+		"Quest'arma tira un po' a destra. Anch'io. È un matrimonio riuscito.",
+		"Ho parlato con l'arma. Dice che sono io.",
+	},
+	["cls.hunter.victory.w36.aim.036"] = {
+		"Ho controllato l'arma. Non è colpa dell'arma.",
+		"L'arma è in perfetto ordine. Speravo in notizie migliori.",
+	},
+	["cls.hunter.victory.w36.aim.037"] = {
+		"La rondine si corregge fino al nido. Da sotto sembra una linea sola, pulita.",
+		"Da abbastanza lontano, una fila di correzioni passa per eleganza.",
+	},
+	["cls.hunter.victory.w36.aim.038"] = {
+		"La mano è stata sicura quando contava. Il resto è segatura.",
+		"Precisa, quando serviva.",
+	},
+	["cls.hunter.victory.w36.aim.039"] = {
+		"ha l'aria contenta per una cosa minuscola e molto tecnica.",
+		"concede a un angolo della bocca un momento d'orgoglio professionale.",
+	},
+	["cls.hunter.victory.w36.aim.040"] = {
+		"Con tutti gli scontri che ho visto, il mio gomito sinistro resta un estraneo.",
+		"Anni di esercizio, e il gomito fa ancora di testa sua.",
+	},
+	["cls.hunter.victory.w36.aim.041"] = {
+		"rifà tutto il movimento in miniatura, solo col polso.",
+		"ripete un gesto, più piccolo e fatto meglio.",
+		"corregge un polso, a futura memoria.",
+	},
+	["cls.hunter.victory.w36.fallen.001"] = {
+		"Il piviere finge l'ala rotta per portarti lontano dalle uova, lo scricciolo strilla e basta. Tu che cosa avevi alle spalle, per valere tanto?",
+		"Che cosa c'era, dietro di te?",
+		"C'era di mezzo un nido? Non uno vero. Quello che ognuno ha da difendere.",
+	},
+	["cls.hunter.victory.w36.fallen.002"] = {
+		"Tienitelo, il tuo pezzetto. Lo lascio come l'ho trovato, o quasi.",
+		"Se il posto era tuo, riprendilo pure. Io non avevo intenzione di fermarmi.",
+		"Era il tuo posto? Tutto tuo. Io vado.",
+	},
+	["cls.hunter.victory.w36.fallen.003"] = {
+		"arretra dal punto che l'altro teneva così caro, come si esce in punta di piedi dall'orto di un vicino.",
+		"restituisce a chi è caduto il suo pezzo di terreno.",
+	},
+	["cls.hunter.victory.w36.fallen.004"] = {
+		"La ghiandaia ha un grido per la volpe e un altro per il gatto. Chissà quale verso toccava a me.",
+		"Un verso per dire me doveva averlo. Vorrei sapere quant'era volgare.",
+		"Come mi chiamava, a modo suo?",
+	},
+	["cls.hunter.victory.w36.fallen.005"] = {
+		"Dalla parte sua io ero un odore di cuoio capitato lì, che non voleva saperne di andarsene.",
+		"Per quello là, io ero una brutta stagione con gli stivali.",
+	},
+	["cls.hunter.victory.w36.fallen.006"] = {
+		"Dovunque tu vada a finire, raccontala come ti pare. Chiedo solo qualche dito d'altezza in più.",
+		"Nella tua versione, fammi più imponente.",
+		"Esagera pure. Io lo farò di sicuro.",
+	},
+	["cls.hunter.victory.w36.fallen.007"] = {
+		"Un nome m'avrebbe fatto comodo. Ho dovuto arrangiarmi con «ehi, tu».",
+		"E tu saresti? Cioè, eri.",
+		"Le presentazioni sono saltate. Ormai è tardi, direi.",
+	},
+	["cls.hunter.victory.w36.fallen.008"] = {
+		"È a terra e io ho ancora rabbia, come il cane che abbaia al cancello quando il carro è già passato.",
+		"Il carro è passato. Smettila di abbaiare al cancello.",
+		"Ancora rabbia. Contro chi, poi? Il cancello?",
+	},
+	["cls.hunter.victory.w36.fallen.009"] = {
+		"tira un calcio a niente di preciso, lo manca, e adesso ha due motivi per arrabbiarsi.",
+		"guarda in cagnesco l'aria, in mancanza di una faccia.",
+	},
+	["cls.hunter.victory.w36.fallen.010"] = {
+		"In questa parte non valgo niente. Gli animali non se l'aspettano, da me.",
+		"È qui che la gente dice qualcosa, vero?",
+		"Parole. No. Non ne ho.",
+	},
+	["cls.hunter.victory.w36.fallen.011"] = {
+		"La volpe non ci fa sopra un discorso. La gazza sì, e chi ha mai stimato una gazza?",
+		"Fai come la volpe: un'occhiata, e via.",
+	},
+	["cls.hunter.victory.w36.fallen.012"] = {
+		"cerca una parola come si cerca una chiave, tastando tutte le tasche.",
+		"sta per dire qualcosa, trova la casa vuota, e ripiega su una grattata al mento.",
+		"non dice niente, per due volte.",
+	},
+	["cls.hunter.victory.w36.fallen.013"] = {
+		"L'airone almeno ti guarda, prima di infilzarti. Impara dagli aironi.",
+		"Perfino un airone ha più garbo di te, e gli aironi sono tremendi.",
+		"Gli aironi mi hanno abituato troppo bene.",
+	},
+	["cls.hunter.victory.w36.fallen.014"] = {
+		"Su un traghetto m'è toccata compagnia peggiore della tua. Di rado, però.",
+		"Come compagnia ti metto un gradino sopra i calzini bagnati.",
+		"Vuoi la verità? Ci sono ortiche più educate.",
+	},
+	["cls.hunter.victory.w36.fallen.015"] = {
+		"Pendeva un poco, e sempre dalla stessa parte. Cominciavo quasi ad affezionarmi.",
+		"Pendeva da un lato. Anch'io, quando la stanchezza è tanta.",
+		"Quel modo di stare lo riconoscerei dovunque, e adesso non mi serve più.",
+	},
+	["cls.hunter.victory.w36.fallen.016"] = {
+		"si mette per un momento come stava l'altro, per capire che cosa avesse davanti.",
+		"prova la posa dell'altro. Tira un po' dappertutto.",
+	},
+	["cls.hunter.victory.w36.fallen.017"] = {
+		"Un buon posto non resta mai vuoto. Fra poco ci starà qualcun altro, con la stessa sicurezza da padrone.",
+		"Spero che il prossimo abbia un carattere migliore.",
+		"Il posto troverà presto un nuovo padrone. Va sempre così.",
+	},
+	["cls.hunter.victory.w36.fallen.018"] = {
+		"Le pulci ne sentiranno la mancanza, ammesso che fosse il genere di cosa che ha le pulci.",
+		"A chi manca una vespa? A un'altra vespa, immagino.",
+		"Perfino una vespa avrà qualcuno.",
+	},
+	["cls.hunter.victory.w36.fallen.019"] = {
+		"aspetta un poco, caso mai venisse qualcuno a chiedere di chi è caduto.",
+		"ascolta se arriva il passo di un amico di chi è caduto, e pare quasi che prepari una spiegazione.",
+	},
+	["cls.hunter.victory.w36.fallen.020"] = {
+		"Darei un buon paio di stivali per metà di quella testardaggine, nelle salite lunghe.",
+		"Con metà di quella cocciutaggine non tornerei indietro su nessuna salita.",
+		"Aveva la testa più dura della mia. Mi secca ammetterlo.",
+	},
+	["cls.hunter.victory.w36.fallen.021"] = {
+		"Ho strappato cardi che discutevano meno.",
+		"Come cardo, saresti una meraviglia.",
+		"Tu e le ortiche: stessa scuola.",
+	},
+	["cls.hunter.victory.w36.fallen.022"] = {
+		"Come un rovo: spine piccole, giudizio niente, e non ti molla la manica. A me i rovi stanno simpatici.",
+		"Tutto spine, niente giudizio. Io ai rovi voglio bene.",
+	},
+	["cls.hunter.victory.w36.fallen.023"] = {
+		"I cervi bramiscono, si prendono a cornate, si spingono, e uno dei due se ne torna via col muso. Non poteva andare così?",
+		"Il cervo sa perdere e andarsene. Fosse contagioso!",
+		"Bastava che uno dei due se ne andasse col muso.",
+	},
+	["cls.hunter.victory.w36.fallen.024"] = {
+		"Gli orsi, se batto le mani, se ne vanno. Gli orsi!",
+		"Dovevi farti indietro. Chi ha un po' di sale in zucca si fa indietro.",
+	},
+	["cls.hunter.victory.w36.fallen.025"] = {
+		"sta accanto a chi è caduto come a una veglia dove non si conosce nessuno.",
+		"resta lì senza sapere dove mettere le mani, come i timidi ai funerali.",
+	},
+	["cls.hunter.victory.w36.fallen.026"] = {
+		"schiocca piano la lingua, come con un cavallo nervoso, a chi di nervi non ne ha più.",
+		"manda un verso basso, di quelli che calmano, un po' tardi per calmare qualcuno.",
+		"parla con dolcezza, anche se è un po' tardi.",
+	},
+	["cls.hunter.victory.w36.fallen.027"] = {
+		"sposta lo zaino un po' più in là, per lasciare spazio a chi è caduto.",
+		"scosta una cinghia finita addosso a chi è caduto, piano, come da uno che dorme.",
+	},
+	["cls.hunter.victory.w36.fallen.028"] = {
+		"guarda chi è caduto come un cuoco la pentola bruciata: arrabbiarsi è inutile, e un po' si arrabbia.",
+		"aggrotta la fronte, come per un nodo che alla fine è toccato tagliare.",
+	},
+	["cls.hunter.victory.w36.fallen.029"] = {
+		"Potendo scegliere, l'avrei guardato da un'altura con una mela in mano, e ne sarebbe uscito un bel racconto.",
+		"Avrei preferito guardarlo da un'altura, con una mela.",
+		"Meglio da lontano. Come quasi tutto.",
+	},
+	["cls.hunter.victory.w36.fallen.030"] = {
+		"Chi è così di malumore, di solito, ha una spina da qualche parte. Mi sarebbe piaciuto trovarla.",
+		"Scommetto su una spina. Spesso è quella.",
+		"Una spina, un dente, un letto scomodo. La rabbia comincia da poco.",
+	},
+	["cls.hunter.victory.w36.fallen.031"] = {
+		"Ogni animale ha un sasso preferito, o un ramo, o una pozza. Uno di quelli ha perso il padrone.",
+		"E adesso quel sasso preferito di chi è?",
+	},
+	["cls.hunter.victory.w36.fallen.032"] = {
+		"La sua specie se la caverà. Questo no, e io ho davanti questo.",
+		"Altri simili ce ne saranno. Con quel preciso caratteraccio, no.",
+		"Ce ne sono tanti uguali? Simili, forse. Uguali, nessuno.",
+	},
+	["cls.hunter.victory.w36.fallen.033"] = {
+		"Con gli animali ci arrivo: la fame, i piccoli, un dente che duole. La gente, invece, ha le sue idee.",
+		"La fame l'avrei capita. Qui sospetto un'idea.",
+		"La gente! Datemi un tasso col mal di denti.",
+	},
+	["cls.hunter.victory.w36.fallen.034"] = {
+		"Le parole le avevi, immagino. Ne bastava una.",
+		"Bastava una parola. Anche una parolaccia.",
+		"Il tasso non può spiegarsi. La tua scusa qual era?",
+	},
+	["cls.hunter.victory.w36.fallen.035"] = {
+		"si dondola da un piede all'altro, come accanto a qualunque estraneo, caduto o no.",
+		"ha soggezione perfino di un estraneo steso a terra.",
+	},
+	["cls.hunter.victory.w36.fallen.036"] = {
+		"Forse c'è una pentola sul fuoco, e qualcuno rimetterà il coperchio, prima con stizza, poi senza più stizza.",
+		"Chi rimette il coperchio sulla tua pentola, adesso?",
+	},
+	["cls.hunter.victory.w36.fallen.037"] = {
+		"Un pezzo di mondo si è alzato, ha perso le staffe e si è rimesso giù. Io chi ringrazio?",
+		"Si ringrazia, una frana?",
+	},
+	["cls.hunter.victory.w36.fallen.038"] = {
+		"Niente da seppellire, niente da salare. Più in ordine di te non c'è nessuno.",
+		"Torna a fare il paesaggio. Ti riusciva bene.",
+		"Niente fossa, per te. Quello di cui eri fatto è già a casa.",
+	},
+	["cls.hunter.victory.w36.fallen.039"] = {
+		"Una memoria lunga è una casa affollata. Gli troverò un posto vicino alla finestra.",
+		"Fate spazio, voi che siete già lì dentro. C'è qualcun altro da ricordare.",
+	},
+	["cls.hunter.victory.w36.fallen.040"] = {
+		"Agli orchi è toccato ricominciare, con la terra rossa per pavimento. A quello là non toccherà, e la cosa mi rode.",
+		"Ricominciare è un dono, polvere rossa compresa. Io, quel dono, non l'avevo da dare.",
+	},
+	["cls.hunter.victory.w36.fallen.041"] = {
+		"Un montone su una cengia cede il passo prima di te. Fra chi alleva montoni, è un complimento.",
+		"Peggio di un montone su una cengia. Lo dico con affetto.",
+		"Come montone avresti fatto carriera.",
+	},
+	["cls.hunter.victory.w36.gauge.001"] = {
+		"Dare la colpa al vento riesce meglio all'aperto.",
+		"Quando si sbaglia consiglio la luce, il vento, la cinghia e la colazione, in quest'ordine.",
+		"Mi hanno urtato il gomito. Ero io, a quanto pare.",
+	},
+	["cls.hunter.victory.w36.gauge.002"] = {
+		"La scusa migliore per un tiro sbagliato contiene un'ape. È breve, è credibile, e nessun'ape ha mai smentito.",
+		"Se proprio non trovo altro, c'era un'ape.",
+		"È stata l'ape.",
+	},
+	["cls.hunter.victory.w36.gauge.003"] = {
+		"Io non sbaglio mai. A volte spavento il paesaggio.",
+		"I miei tiri sbagliati sono avvertimenti. Ne regalo parecchi.",
+		"I miei errori sono puramente decorativi.",
+	},
+	["cls.hunter.victory.w36.gauge.004"] = {
+		"guarda l'arma con rimprovero, poi ha la decenza di prendersi metà della colpa.",
+		"comincia a borbottare contro una cinghia, la guarda meglio e ritira l'accusa.",
+		"fa il broncio all'arma, che non si difende.",
+	},
+	["cls.hunter.victory.w36.gauge.005"] = {
+		"La fretta mi fa arrivare tardi. Come ci riesca, non lo so.",
+		"Prima corro, poi aggiusto quello che ho fatto correndo. Addio tempo risparmiato.",
+		"La fretta non è mai stata puntuale in vita sua.",
+	},
+	["cls.hunter.victory.w36.gauge.006"] = {
+		"La polenta fatta in fretta si attacca al paiolo. Questo lavoro pure.",
+		"Ho girato troppo in fretta, e quando giro troppo in fretta si attacca tutto.",
+	},
+	["cls.hunter.victory.w36.gauge.007"] = {
+		"chiude una fibbia con grande lentezza, quasi a scusarsi di tutto il resto.",
+		"fa una cosa piccola, piano, apposta, e sembra già stare meglio.",
+	},
+	["cls.hunter.victory.w36.gauge.008"] = {
+		"Che fretta c'era? Non si raffredda mica la cena.",
+		"Più piano. Adesso è facile dirlo.",
+		"Nessuno aveva detto che era una gara.",
+	},
+	["cls.hunter.victory.w36.gauge.009"] = {
+		"Prima si respira, poi si fa la parte difficile. Io continuo a invertirle.",
+		"Ma ho respirato, in tutto questo?",
+		"Dentro, fuori. Chi è che mi cambia l'ordine?",
+	},
+	["cls.hunter.victory.w36.gauge.010"] = {
+		"trattiene il fiato a lungo, quando ormai non serve più a niente.",
+		"si ricorda di respirare, e recupera gli arretrati.",
+	},
+	["cls.hunter.victory.w36.gauge.011"] = {
+		"I pescatori di perle un fiato solo lo fanno durare un'eternità. Io lo spendo come la paga alla festa del paese.",
+		"Un respiro avevo, e l'ho sperperato all'inizio.",
+		"Col fiato ho le mani bucate.",
+	},
+	["cls.hunter.victory.w36.gauge.012"] = {
+		"Mezzo secondo di dubbio. Ci stava dentro una scarpa allacciata.",
+		"Quel mezzo secondo è stata la parte più lunga di tutta la faccenda.",
+		"Il dubbio non ha educazione: entra giusto quando ho le mani occupate.",
+	},
+	["cls.hunter.victory.w36.gauge.013"] = {
+		"Si sceglie. E poi si smette di scegliere.",
+		"L'idea si cambia prima, oppure dopo. Durante costa caro.",
+		"Una a caso. Ma subito.",
+	},
+	["cls.hunter.victory.w36.gauge.014"] = {
+		"Vado, torno, vado, torno. È il ballo che fanno gli scoiattoli davanti ai carri.",
+		"Mai fare lo scoiattolo a metà della carrareccia.",
+		"Neanche lo scoiattolo sa decidersi, e sì che si arrampica molto meglio di me.",
+	},
+	["cls.hunter.victory.w36.gauge.015"] = {
+		"borbotta sinistra, poi destra, poi sinistra, e manda a quel paese la faccenda.",
+		"discute a mezza voce per conto proprio, e a quanto pare ha torto.",
+	},
+	["cls.hunter.victory.w36.gauge.016"] = {
+		"Venti passi, avrei detto. Dipende da chi cammina.",
+		"Saranno venti passi, per gambe molto corte.",
+		"Con le distanze ci so fare. Sono i numeri che sbaglio.",
+	},
+	["cls.hunter.victory.w36.gauge.017"] = {
+		"Tutto è più vicino, quando è arrabbiato.",
+		"La rabbia accorcia il terreno. Dovrei tenerne conto, quando misuro.",
+		"Chi è in collera arriva in anticipo.",
+	},
+	["cls.hunter.victory.w36.gauge.018"] = {
+		"Il gatto fissa la mensola, si assesta, la fissa ancora, salta, e manca la mensola. Quanto lo capisco.",
+		"Misuro come i gatti: a lungo, e male.",
+		"Tutto quell'assestarsi, e manca sempre un palmo.",
+	},
+	["cls.hunter.victory.w36.gauge.019"] = {
+		"misura con l'occhio da qui a lì, e zitto zitto toglie cinque passi.",
+		"valuta la distanza, la rivaluta, e le due misure non vanno d'accordo.",
+		"stima una distanza, la percorre, e il risultato lo tiene per sé.",
+	},
+	["cls.hunter.victory.w36.gauge.020"] = {
+		"Misura due volte, dicono i falegnami. Le assi però stanno ferme.",
+		"Misurerei due volte anch'io, se la roba se ne stesse buona sul banco.",
+		"Misurare due volte? E quando?",
+	},
+	["cls.hunter.victory.w36.gauge.021"] = {
+		"Per chi volesse imparare: fate il contrario della parte centrale.",
+		"Guardatemi bene, e poi fate in un altro modo.",
+		"Lezione finita. Imparate altrove.",
+	},
+	["cls.hunter.victory.w36.gauge.022"] = {
+		"Che direi a un allievo? Ginocchia morbide, spalla tranquilla, e voltati quando ti faccio vedere.",
+		"Saprei insegnarlo benissimo. Farlo è tutto un altro mestiere.",
+	},
+	["cls.hunter.victory.w36.gauge.023"] = {
+		"Lezione numero uno: evitare. Numero due: se proprio tocca, prima.",
+		"La lezione è questa: prima, più in basso, e con meno chiacchiere.",
+	},
+	["cls.hunter.victory.w36.gauge.024"] = {
+		"spiega tutto sottovoce a un allievo che non c'è, saltando un passaggio.",
+		"ammonisce col dito un allievo immaginario, poi anche {g:se stesso|se stessa}.",
+	},
+	["cls.hunter.victory.w36.gauge.025"] = {
+		"Nel momento peggiore stavo pensando ai cucchiai.",
+		"Perché i cucchiai? In mezzo a quel finimondo, perché i cucchiai?",
+		"La testa sceglie bene i tempi. Lo zaino l'hai chiuso, mi chiede, mentre si muove tutto.",
+	},
+	["cls.hunter.victory.w36.gauge.026"] = {
+		"C'è una voce, nella mia testa, che dice attenzione. Lo dice dopo.",
+		"Qua dentro c'è uno che commenta tutto. Utile mai, puntuale sempre.",
+	},
+	["cls.hunter.victory.w36.gauge.027"] = {
+		"Silenzio! Là dentro, dico. Nella mia testa.",
+		"Grazie, testa, basta così. Chiamo io, se serve.",
+	},
+	["cls.hunter.victory.w36.gauge.028"] = {
+		"si bussa alla tempia, come si bussa al muro di un vicino chiassoso.",
+		"si preme un palmo sulla tempia finché là dentro smettono di parlare.",
+	},
+	["cls.hunter.victory.w36.gauge.029"] = {
+		"Piedi. Respiro. Quell'altra.",
+		"Tre cose da ricordare, e ricordavo che erano tre.",
+		"Piedi, respiro, spalla. Due su tre, e non dico quali.",
+	},
+	["cls.hunter.victory.w36.gauge.030"] = {
+		"Una cosa da tenere, una da buttare, una da aggiustare. Di più, e non aggiusto niente.",
+		"Da tenere: l'inizio. Da buttare: i grugniti. Da aggiustare: quel che c'è in mezzo.",
+	},
+	["cls.hunter.victory.w36.gauge.031"] = {
+		"recita un breve elenco di difetti, con una pausa a metà per prendere aria.",
+		"ripete tre parole a fior di labbra, si blocca sulla seconda e ricomincia.",
+	},
+	["cls.hunter.victory.w36.gauge.032"] = {
+		"Il ragno riaggiusta il filo che si è rotto. Io butto giù la ragnatela e metto il muso.",
+		"Si è rotto un filo? Si rifà un filo. La ragnatela lasciala stare.",
+	},
+	["cls.hunter.victory.w36.gauge.033"] = {
+		"Ho annaffiato tutto il campo per bagnare una rapa.",
+		"Troppa fatica, e quasi tutta è finita accanto.",
+	},
+	["cls.hunter.victory.w36.gauge.034"] = {
+		"Come i racconti degli zii: bell'inizio, bella fine, e in mezzo una palude.",
+		"Poteva durare meno. Come quasi tutto.",
+	},
+	["cls.hunter.victory.w36.gauge.035"] = {
+		"ripercorre lo scontro all'indietro e scende al primo errore.",
+		"rifà tutto dalla fine al principio, come si disfa una cucitura.",
+	},
+	["cls.hunter.victory.w36.gauge.036"] = {
+		"In anticipo pare uno sbaglio, in ritardo pare uno sbaglio, e in orario pare facile.",
+		"A tempo, una volta. L'ho sentito nei denti.",
+		"Troppo presto, troppo tardi, troppo presto. Il gallo è più puntuale.",
+	},
+	["cls.hunter.victory.w36.gauge.037"] = {
+		"Lavorare meglio vuol dire finire prima. È l'unica vanità che vorrei tenermi.",
+		"Se mi esercito, che sia per questo: che duri meno, per chiunque ci si trovi in mezzo.",
+		"Che finisca prima. Ci si esercita per quello.",
+	},
+	["cls.hunter.victory.w36.gauge.038"] = {
+		"fa una smorfia per una cosa passata da un po'.",
+		"chiude gli occhi, rivede tutto, e li riapre prima del previsto.",
+	},
+	["cls.hunter.victory.w36.gauge.039"] = {
+		"Se mai ne faranno una canzone, saltate la seconda strofa.",
+		"Cantate il finale. Il resto, a bocca chiusa.",
+	},
+	["cls.hunter.victory.w36.gauge.040"] = {
+		"Si può rifare dall'inizio? Ho appena capito come funziona.",
+		"Adesso ho capito. Tipico.",
+	},
+	["cls.hunter.victory.w36.honor.001"] = {
+		"Grazie è una parola strana, adesso. La dico come si dà una pacca a un cavallo: svelta, guardando altrove.",
+		"Ringraziato. In fretta, prima che ne venisse fuori un discorso.",
+		"Grazie, e basta così.",
+	},
+	["cls.hunter.victory.w36.honor.002"] = {
+		"Chi mette trappole dice che un grazie tenuto in bocca va a male. E allora: grazie.",
+		"Grazie. A voce alta, come usa chi mette trappole.",
+	},
+	["cls.hunter.victory.w36.honor.003"] = {
+		"ringrazia verso chi è caduto, poi fa la faccia scura, come un contadino sorpreso a sfamare un randagio.",
+		"borbotta un grazie e subito lo guarda storto.",
+		"ringrazia chi è caduto, in tono burbero, una volta sola.",
+	},
+	["cls.hunter.victory.w36.honor.004"] = {
+		"Di regola ringrazio. Tu però eri una seccatura da cima a fondo, e salto il passaggio.",
+		"Grazie? Di questo? No.",
+		"A te niente grazie. Una regola senza eccezioni s'annoia.",
+	},
+	["cls.hunter.victory.w36.honor.005"] = {
+		"Se non c'è altro da portar via, mi porto via la lezione. Pesa poco e si conserva senza sale.",
+		"Almeno la lezione. Quella non va a male.",
+	},
+	["cls.hunter.victory.w36.honor.006"] = {
+		"No, non appendo un pezzo di te sopra un camino per spaventare gli ospiti.",
+		"Niente ricordini. Poi tocca spolverarli.",
+		"Se facessi collezione di qualcosa, sarebbero cucchiai.",
+	},
+	["cls.hunter.victory.w36.honor.007"] = {
+		"Vorrei tenermi il modo in cui si muoveva, e non c'è chiodo che lo regga.",
+		"Quello che merita non si appende: la svolta, lo scarto, quella strana mezza fermata.",
+		"Tieni a mente come si muoveva. Il resto lascialo.",
+	},
+	["cls.hunter.victory.w36.honor.008"] = {
+		"si accorge che una mano già cercava un ricordo da prendere, e la richiama vuota.",
+		"cerca con gli occhi un ricordo da portar via, poi guarda lo zaino, e lascia perdere.",
+		"non prende niente da appendere.",
+	},
+	["cls.hunter.victory.w36.honor.009"] = {
+		"Le teste appese ai muri! C'è mai stato qualcuno che ci ha dormito bene, sotto?",
+		"I muri servono per i cappelli.",
+		"Una testa impagliata sopra la tavola, che ti fissa la minestra. No, grazie.",
+	},
+	["cls.hunter.victory.w36.honor.010"] = {
+		"C'è chi lo fa per divertimento, con un servo dietro che porta il pranzo. Mi auguro che il pranzo finisca nel fiume.",
+		"Per svago, e col cuscino per sedersi. A pensarci mi guasto l'umore più che a combattere.",
+		"Col cestino della merenda. La merenda!",
+	},
+	["cls.hunter.victory.w36.honor.011"] = {
+		"Lo sai che c'è chi lo fa per spasso? Di educato, su quelli, non ho niente da dire.",
+		"Per sport? Compratevi una palla.",
+		"È un gioco solo se hanno detto di sì tutte e due le parti.",
+	},
+	["cls.hunter.victory.w36.honor.012"] = {
+		"Quelli che mettono un laccio e poi non tornano a guardare, con quelli potrei tenere il broncio un inverno intero.",
+		"Un laccio abbandonato, per me, è la cattiveria vera. Questa era solo una lotta.",
+		"Controllateli, quei lacci. Non chiedo altro.",
+	},
+	["cls.hunter.victory.w36.honor.013"] = {
+		"I cancelli non li lascio aperti, quando passo. Questo è chiuso.",
+		"Cancello chiuso, e chiavistello giù.",
+	},
+	["cls.hunter.victory.w36.honor.014"] = {
+		"Dovrebbe finire come quando si toglie un laccio: guardi il posto, lo riguardi, e non lasci indietro il filo.",
+		"Niente in sospeso. Nessun filo lasciato in giro.",
+	},
+	["cls.hunter.victory.w36.honor.015"] = {
+		"Ti scaverei una fossa, ma ho un cucchiaio solo, e mi serve per la minestra.",
+		"Niente pala. Posso offrirti un cucchiaio.",
+		"Scusa se manca la fossa. Viaggio con poca roba.",
+	},
+	["cls.hunter.victory.w36.honor.016"] = {
+		"Un punteruolo, filo cerato, fibbie di scorta, una scatola di grasso. E nessuna pala. Non mi piace quello che dice di me.",
+		"Attrezzi per tutto. Per questo, niente.",
+	},
+	["cls.hunter.victory.w36.honor.017"] = {
+		"prova il terreno col tacco, come si prova una porta, e lo trova chiuso.",
+		"cerca intorno qualcosa per scavare, e trova in tutto due mani e un pettine.",
+	},
+	["cls.hunter.victory.w36.honor.018"] = {
+		"I pastori giurano che il tasso mura i suoi morti in una stanza della tana, e lì non ci entra più. C'è gente che fa meno.",
+		"Il tasso seppellisce i suoi, a dar retta ai pastori. Bravo il tasso.",
+	},
+	["cls.hunter.victory.w36.honor.019"] = {
+		"Niente tacche. La mia cintura ha già abbastanza buchi.",
+		"Il conto non lo incido. Quel cuoio non mi ha fatto niente di male.",
+	},
+	["cls.hunter.victory.w36.honor.020"] = {
+		"fa un complimento a chi ha perso, a mezza bocca, e controlla in giro chi ha sentito.",
+		"fa un complimento a chi è caduto, e si direbbe che gli costi caro.",
+		"dice «niente male», pianissimo, rivolto a terra.",
+	},
+	["cls.hunter.victory.w36.honor.021"] = {
+		"Che cosa devo a quello là? Uno sguardo dritto, e non farne una barzelletta a cena.",
+		"Su questo, a cena, niente spiritosaggini.",
+	},
+	["cls.hunter.victory.w36.honor.022"] = {
+		"Quando la racconterò non rifarò i tuoi versi. Ci rimetto il pezzo migliore.",
+		"I versi non li rifaccio. Parola mia.",
+	},
+	["cls.hunter.victory.w36.honor.023"] = {
+		"Un tempo, quando qualcosa cadeva, dicevo «mio». Poi, con gli anni, la parola mi è venuta a noia.",
+		"«Mio». Non saprei dire quando ho smesso.",
+	},
+	["cls.hunter.victory.w36.honor.024"] = {
+		"Fra i corvi, le formiche e me, di te non andrà sprecato niente.",
+		"Una parte va ai corvi. È giusto così.",
+		"Sprecarti? Le formiche non me la perdonerebbero.",
+	},
+	["cls.hunter.victory.w36.honor.025"] = {
+		"parla all'animale caduto con quella voce bassa che con la gente non usa mai.",
+		"dice la parola piana che si dice a una mucca dopo la mungitura, e resta finché non è detta bene.",
+		"dice all'animale che è stato in gamba.",
+	},
+	["cls.hunter.victory.w36.honor.026"] = {
+		"C'è sempre un tale, in locanda, che ti vorrebbe impagliare. Che si impagli una sedia.",
+		"Di paglia non ti riempirà nessuno. Ci penso io.",
+	},
+	["cls.hunter.victory.w36.honor.027"] = {
+		"Un giorno qualcuno ti scavò una buca come si deve e la spianò con cura. Mi spiace per quel lavoro buttato.",
+		"Doveva essere una buona buca. Non avevano alcun diritto di aprirla.",
+	},
+	["cls.hunter.victory.w36.honor.028"] = {
+		"Io c'ero per la seconda fine. Contava la prima, e chi ci fosse accanto non lo so.",
+		"La fine vera l'ha avuta senza di me. Questa era solo una rammendatura.",
+		"L'addio vero gliel'hanno già dato da un pezzo, spero.",
+	},
+	["cls.hunter.victory.w36.honor.029"] = {
+		"parla un po' più forte del solito, come con i molto vecchi, e augura al morto una bella dormita lunga.",
+		"augura ancora una volta buon sonno al morto.",
+	},
+	["cls.hunter.victory.w36.honor.030"] = {
+		"Le parole buone le tengo per chi bruca l'erba.",
+		"Un rospo, da me, una parola l'avrebbe. Tu no.",
+		"Nemmeno una parola. Per te no.",
+	},
+	["cls.hunter.victory.w36.honor.031"] = {
+		"al demone non concede né un grazie né una parola, solo parecchio spazio.",
+		"fa un passo indietro, come dalla carne andata a male.",
+	},
+	["cls.hunter.victory.w36.honor.032"] = {
+		"Grazie a te. E grazie alla Madre Terra, che ti aveva dato in prestito.",
+		"Madre Terra, era cosa tua. Lo dico prima di ogni altra cosa.",
+		"In prestito tu, in prestito io. Grazie.",
+	},
+	["cls.hunter.victory.w36.honor.033"] = {
+		"Sulle pianure un grazie non detto te lo porti dietro, e pesa sempre di più. Lo dico subito: di pesi ne ho già.",
+		"Il grazie va detto prima del primo passo. Sulle pianure si fa così.",
+		"Grazie. Ecco, pesa già meno.",
+	},
+	["cls.hunter.victory.w36.honor.034"] = {
+		"dice il ringraziamento per intero, alla Madre Terra e a chi è caduto, senza saltare niente per la fretta.",
+		"ringrazia la Madre Terra, poi chi è caduto, e non mette fretta a nessuno dei due.",
+	},
+	["cls.hunter.victory.w36.honor.035"] = {
+		"Nelle foreste antiche si rende il giusto anche alle spine. Questo è il tuo.",
+		"Avevi più spine di tanti. Le foreste antiche ti avrebbero voluto bene.",
+		"Anche le spine stanno nell'equilibrio. Ci stavi anche tu.",
+	},
+	["cls.hunter.victory.w36.honor.036"] = {
+		"comincia un addio nel nome di Elune, e l'ultima parte la lascia dire al silenzio.",
+		"dice mezzo addio. L'altra metà il silenzio la conosce.",
+	},
+	["cls.hunter.victory.w36.honor.037"] = {
+		"In questo c'era onore. Non lo dico per gentilezza.",
+		"Onore a te. L'avrei detto anche se vincevi tu, solo da terra.",
+		"Onore a te. È tutto, e non è poco.",
+	},
+	["cls.hunter.victory.w36.honor.038"] = {
+		"Stavolta niente baratto, loa. Non chiedo nulla, perciò non mandatemi il conto.",
+		"Loa, questo ve lo do gratis. Non fateci l'abitudine.",
+	},
+	["cls.hunter.victory.w36.honor.039"] = {
+		"Sulle isole dicono che uno spirito va lasciato ridendo, o ti viene dietro imbronciato. Io so solo quella del granchio.",
+		"Una battuta, così non mi segue. Va bene: c'è un granchio che entra in un tamburo...",
+	},
+	["cls.hunter.victory.w36.honor.040"] = {
+		"Il primo sorso della prossima birra è tuo. A berlo sarò io, s'intende: rispetto sì, stupidaggini no.",
+		"Il primo sorso della prossima birra va a te, passando per la mia bocca.",
+		"Un sorso a te, alla prossima birra. Il resto del boccale è mio.",
+	},
+	["cls.hunter.victory.w36.leave.001"] = {
+		"fa tutto il giro {g:piegato|piegata} in due, in cerca di qualcosa grande come un'unghia.",
+		"raccoglie una cosa così piccola che poteva mancare solo a chi l'aveva persa.",
+		"intasca una cosina minuscola con un sollievo enorme.",
+	},
+	["cls.hunter.victory.w36.leave.002"] = {
+		"Qualcosa l'ho perso. Che cosa, lo scoprirò quando mi serve.",
+		"Per terra resta sempre quello che mi servirà fra un'ora.",
+		"Tasta, tasta, tasta. Manca qualcosa.",
+	},
+	["cls.hunter.victory.w36.leave.003"] = {
+		"Se trovate un ditale è mio. Sì, so cucire.",
+		"Mio. Mio. Questo no. Questo sì, purtroppo.",
+	},
+	["cls.hunter.victory.w36.leave.004"] = {
+		"Mai uscire da dove sono {g:entrato|entrata}. Se là c'è chi mi aspetta, che invecchi.",
+		"Magari sulla via dell'andata c'è chi mi aspetta. Stia comodo.",
+		"Se c'è un'altra uscita, voto per quella.",
+	},
+	["cls.hunter.victory.w36.leave.005"] = {
+		"Si esce dall'altra parte. Ammesso che ci sia, l'altra parte.",
+		"Da che parte sono {g:venuto|venuta}? Bene. Tutte tranne quella.",
+	},
+	["cls.hunter.victory.w36.leave.006"] = {
+		"Il tasso scava la seconda porta prima di pensare al letto. Mi torna in mente ogni volta che di uscite ne vedo una sola.",
+		"Prima la seconda porta. Saggio, il tasso.",
+	},
+	["cls.hunter.victory.w36.leave.007"] = {
+		"parte da un lato, a beneficio di chi guarda, poi piega dall'altro.",
+		"si avvia a sinistra con grande convinzione, e pochi passi dopo sta andando a destra.",
+		"sceglie una direzione, non si fida, sceglie quella dopo.",
+	},
+	["cls.hunter.victory.w36.leave.008"] = {
+		"Io terrei d'occhio l'uscita più corta. Quindi prendo la lunga, e niente mugugni.",
+		"Giro lungo. Piedi, le lamentele dopo.",
+	},
+	["cls.hunter.victory.w36.leave.009"] = {
+		"I bracconieri camminano all'indietro per ingannare i guardaboschi. La punta affonda dove dovrebbe il tacco, e vale una confessione.",
+		"Chi va all'indietro calca la punta.",
+	},
+	["cls.hunter.victory.w36.leave.010"] = {
+		"ripercorre i propri segni a ritroso per sei passi, e al settimo finisce col sedere per terra.",
+		"prova ad andare all'indietro, con successo, finché i tacchi non si incontrano.",
+	},
+	["cls.hunter.victory.w36.leave.011"] = {
+		"Cammina all'indietro, dicevano. Li inganni tutti, dicevano. Ahi.",
+		"Andavo a ritroso per confondere la gente. Per ora confonde me.",
+		"All'indietro, allora. Contro cosa vuoi che sbatta? Ah. Quello.",
+	},
+	["cls.hunter.victory.w36.leave.012"] = {
+		"rimette un piede nel posto da cui era venuto, come si prova un coperchio su una pentola.",
+		"ricalca i propri segni e scopre che all'andata il passo era più lungo.",
+	},
+	["cls.hunter.victory.w36.leave.013"] = {
+		"Se là fuori c'è qualcosa che non si muove, come me, allora è una gara. Un respiro di più. E un altro.",
+		"Basta restare immobili un po' più di chi sta facendo lo stesso.",
+		"Il primo che si gratta perde. Io no.",
+	},
+	["cls.hunter.victory.w36.leave.014"] = {
+		"Gli do il tempo di una canzone lenta. Senza la canzone.",
+		"Un minuto ancora. L'ho detto anche un minuto fa, e avevo ragione.",
+		"Due minuti. Poi si vede.",
+	},
+	["cls.hunter.victory.w36.leave.015"] = {
+		"Se resto, forse li sento. Se vado, forse mi sentono. Odio le scelte alla pari.",
+		"Andare o restare? I piedi dicono andare, ma non sono loro che ascoltano.",
+		"Resto. Vado. Resto. Come cancello varrei poco.",
+	},
+	["cls.hunter.victory.w36.leave.016"] = {
+		"lascia pendere la mascella, perché così si sente meglio, e somiglia un poco a una carpa.",
+		"ascolta con le orecchie e anche con i gomiti.",
+	},
+	["cls.hunter.victory.w36.leave.017"] = {
+		"Ma le statue come fanno? Per forza hanno quelle facce.",
+		"Faccio il sasso da un'eternità. Quasi un minuto.",
+		"Beati i sassi: a loro non prude niente.",
+	},
+	["cls.hunter.victory.w36.leave.018"] = {
+		"Sst. Cosa? Niente. Continua pure, niente.",
+		"Lasciatemi ascoltare. Sì, lo so che non parlava nessuno.",
+		"Sst, stivali.",
+	},
+	["cls.hunter.victory.w36.leave.019"] = {
+		"Era per conto suo, quello? Non l'ha mica detto.",
+		"Tante creature girano in coppia. Non mi preoccupo, do solo un'occhiata.",
+		"Aspettava compagnia? Vorrei saperlo prima che arrivi.",
+	},
+	["cls.hunter.victory.w36.leave.020"] = {
+		"Se ce n'è un secondo, questo è il momento peggiore. Quindi adesso, immagino.",
+		"Il secondo? No? Pensaci con calma.",
+		"E il compare? Spesso c'è un compare.",
+	},
+	["cls.hunter.victory.w36.leave.021"] = {
+		"Il furbo manda avanti l'altro e prende appunti. Lo so perché al suo posto farei così.",
+		"Se ce n'era uno furbo, si è tenuto fuori. Io cerco il furbo.",
+	},
+	["cls.hunter.victory.w36.leave.022"] = {
+		"tiene l'arma alzata per qualcuno che, finora, non è venuto.",
+		"saluta sottovoce il lato vuoto, nel caso non lo fosse.",
+	},
+	["cls.hunter.victory.w36.leave.023"] = {
+		"Mi sono {g:inventato|inventata} il secondo. Adesso mi tocca andare a controllare.",
+		"Forse un secondo non c'è mai stato. Fra una settimana ci credo.",
+		"Il mio secondo non esiste. E lo fa in gran silenzio.",
+	},
+	["cls.hunter.victory.w36.leave.024"] = {
+		"I guai arrivano da dove non guardo. Allora guardo lì, e subito c'è un altro lì.",
+		"Mi giro. Ora ho la schiena dall'altra parte. Mi rigiro.",
+	},
+	["cls.hunter.victory.w36.leave.025"] = {
+		"Al posto vostro io verrei da sinistra. Siete a sinistra?",
+		"Dunque, se il guaio fossi io, dove mi metterei? Ah. Qui.",
+		"Destra? Sinistra? Un aiutino.",
+	},
+	["cls.hunter.victory.w36.leave.026"] = {
+		"Ho trovato il punto da cui mi tenderei un agguato. È vuoto. Quasi mi offendo.",
+		"Un nascondiglio perfetto, e dentro nessuno. C'è gente senza occhio.",
+	},
+	["cls.hunter.victory.w36.leave.027"] = {
+		"guarda in alto prima che in basso, dato che i più si ricordano solo del secondo.",
+		"trova il posto in cui avrebbe scelto di nascondersi, e lo squadra a lungo, senza simpatia.",
+	},
+	["cls.hunter.victory.w36.leave.028"] = {
+		"I felini arrivano dall'alto, i cinghiali di fronte, i cugini di lato.",
+		"Guarda su. Al su non pensa mai nessuno.",
+		"Lassù? No. Laggiù? No. Dietro? Mah.",
+	},
+	["cls.hunter.victory.w36.leave.029"] = {
+		"Un ospite rimette in ordine. Ma ero un ospite? L'invito non me lo ricordo.",
+		"Entro senza invito, faccio un disastro e me ne vado. Se fossi una vespa, mi schiaccerebbero.",
+	},
+	["cls.hunter.victory.w36.leave.030"] = {
+		"Io non spazzo. C'è un limite.",
+		"Pulire? E con che cosa, con la manica?",
+		"Era in disordine anche prima. Più o meno.",
+	},
+	["cls.hunter.victory.w36.leave.031"] = {
+		"Il mio torna nella sacca, il resto rimane come sta. Le mie faccende domestiche finiscono qui.",
+		"Prendo il mio. Il resto, dove sta.",
+	},
+	["cls.hunter.victory.w36.leave.032"] = {
+		"comincia a cancellare un'impronta, scopre che è di qualcun altro e la lascia lì, con tante scuse.",
+		"cerca in giro una scopa, invano.",
+	},
+	["cls.hunter.victory.w36.leave.033"] = {
+		"Se lo copro, poi qualcuno ci entra passeggiando. No, resti brutto.",
+		"Che faccia brutta impressione. Quella la capiscono tutti.",
+		"Brutto ma chiaro. Resta così.",
+	},
+	["cls.hunter.victory.w36.leave.034"] = {
+		"soffia una volta per terra, come su una mensola, e il resto lo lascia al tempo.",
+		"strofina un segno, uno solo, e lascia che il resto si consumi da sé.",
+	},
+	["cls.hunter.victory.w36.leave.035"] = {
+		"Questo punto me lo ricorderò per la cosa sbagliata. Va sempre così: un odore, un prurito, la fame che avevo.",
+		"Se ne ricorderà la spalla. Io no.",
+	},
+	["cls.hunter.victory.w36.leave.036"] = {
+		"Dieci paia di stivali e di me non resta niente.",
+		"Dimenticami pure. Mi dicono che è facile.",
+		"Una bella spazzata e sparisco.",
+	},
+	["cls.hunter.victory.w36.leave.037"] = {
+		"si volta una volta sola, e il punto deve già cercarlo.",
+		"dà un ultimo sguardo in giro, come si fa in una camera d'affitto.",
+	},
+	["cls.hunter.victory.w36.leave.038"] = {
+		"In punta di piedi. Zitti zitti. E certo, adesso cigolano.",
+		"Piano, pianissimo. Scric. Grazie, stivali.",
+	},
+	["cls.hunter.victory.w36.leave.039"] = {
+		"Me ne vado, più piano di quanto vorrei. Chi ha fretta si fa guardare.",
+		"Passo da commissione noiosa. Di una commissione noiosa non si ricorda nessuno.",
+		"Piano. La gente noiosa è invisibile.",
+	},
+	["cls.hunter.victory.w36.leave.040"] = {
+		"se ne va a tratti, qualche passo e una sosta, come chi attraversa una stanza piena di gente che dorme.",
+		"si allontana senza un rumore, tranne uno.",
+		"è già a metà strada quando il posto sembra accorgersene.",
+	},
+	["cls.hunter.victory.w36.leave.041"] = {
+		"C'è chi incide un messaggio per chi verrà dopo. Il mio direbbe 'scusate'.",
+		"Lascerei un avviso, ma 'ahia' come si scrive?",
+	},
+	["cls.hunter.victory.w36.leave.042"] = {
+		"Dicono le guide che uno straccio appeso a un chiodo significa: qui è finita male. Da quando lo so, guardo due volte ogni straccio.",
+		"Certe guide avvisano con gli stracci. Io, gli stracci, li guardo.",
+	},
+	["cls.hunter.victory.w36.limb.001"] = {
+		"riapre del tutto l'occhio della mira soltanto alla terza strizzata.",
+		"continua a strizzare l'occhio verso il nulla: mezza faccia non è stata avvisata.",
+		"ha un occhio rimasto a mezz'asta.",
+	},
+	["cls.hunter.victory.w36.limb.002"] = {
+		"L'occhio che tengo chiuso ha riposato fin dall'inizio. E adesso è lui che fatica a svegliarsi.",
+		"Su, apriti anche tu. Il peggio te lo sei dormito.",
+		"Aprirsi vale per entrambi, occhi miei.",
+	},
+	["cls.hunter.victory.w36.limb.003"] = {
+		"guarda una cosa vicina, una lontana, poi la vicina, finché non diventano nitide tutte e due.",
+		"fissa la propria mano finché non è nitida.",
+	},
+	["cls.hunter.victory.w36.limb.004"] = {
+		"Da vicino mi sembra tutto enorme. Un momento: i miei occhi sono rimasti laggiù.",
+		"Aspetta, da vicino non distinguo niente. Questa cos'è? Ah. La mia mano.",
+	},
+	["cls.hunter.victory.w36.limb.005"] = {
+		"Un filo del cappuccio, proprio davanti a un occhio, e c'era dall'inizio. L'avevo preso per una crepa nel mondo.",
+		"E alla fine mi ha sconfitto un ciglio.",
+	},
+	["cls.hunter.victory.w36.limb.006"] = {
+		"si asciuga un occhio che lacrima con l'unica nocca che sembra pulita.",
+		"batte le palpebre finché le lacrime di tutto quel fissare non si arrendono.",
+		"si tampona un occhio umido, uno solo.",
+	},
+	["cls.hunter.victory.w36.limb.007"] = {
+		"si strofina la riga che ha sulla guancia, dove qualcosa ha premuto troppo a lungo.",
+		"porta stampata su una guancia la forma di una cucitura, netta come un sigillo.",
+		"si cerca con due dita il solco sulla guancia.",
+	},
+	["cls.hunter.victory.w36.limb.008"] = {
+		"Ho il segno sulla guancia? Premo troppo. Me lo ripete sempre lei, la guancia.",
+		"Mi si è appiattita mezza faccia. Non dirmi quale.",
+	},
+	["cls.hunter.victory.w36.limb.009"] = {
+		"Mi si è addormentata mezza faccia. Quella che mira, si capisce: l'altra non ha lavorato e sta benone.",
+		"Non sento più la guancia. Se sorrido adesso, lo viene a sapere un lato solo.",
+	},
+	["cls.hunter.victory.w36.limb.010"] = {
+		"ha ancora la fronte aggrottata, e non serve più da un pezzo.",
+		"si spiana la fronte col pollice, come si stende una mappa.",
+		"distende la fronte una ruga per volta.",
+	},
+	["cls.hunter.victory.w36.limb.011"] = {
+		"si preme il palmo su un orecchio, lo stacca e ascolta se il ronzio se n'è andato.",
+		"si tira un lobo, deglutisce forte e sta a sentire se cambia qualcosa.",
+		"sbadiglia apposta, per stapparsi le orecchie.",
+	},
+	["cls.hunter.victory.w36.limb.012"] = {
+		"Eh? No, niente, erano le mie orecchie.",
+		"Più forte, chiunque parli. Nell'orecchio sinistro mi abita un grillo.",
+		"C'è qualcosa che canta, o sono io?",
+	},
+	["cls.hunter.victory.w36.limb.013"] = {
+		"Questo ronzio ha una nota tutta sua, alta e sottile: una zanzara che ha da ridire.",
+		"Sento una zanzara che non c'è. Una vera, almeno, avrebbe la buona creanza di pungere.",
+	},
+	["cls.hunter.victory.w36.limb.014"] = {
+		"si fa conca con la mano dietro un orecchio, poi dietro l'altro, e si tiene quello che funziona.",
+		"volge in fuori l'orecchio buono e copre con la mano quello che ronza.",
+	},
+	["cls.hunter.victory.w36.limb.015"] = {
+		"per guardare a sinistra gira tutto il corpo: il collo non collabora.",
+		"gira testa, spalle e busto in un blocco solo, come un gufo montato male.",
+		"per vedere cosa c'è dietro fa mezzo giro a passettini, col collo duro come un palo.",
+	},
+	["cls.hunter.victory.w36.limb.016"] = {
+		"Un gufo riesce a guardarsi la schiena. Io arrivo alla spalla, se lei mi viene incontro. Chi l'ha deciso?",
+		"Cosa darei per il collo di un gufo. Il mio va a sinistra, si lamenta, e lì finisce.",
+	},
+	["cls.hunter.victory.w36.limb.017"] = {
+		"Mi si è bloccato il collo. Se mi cerchi, mettiti davanti.",
+		"Da questa parte, per favore. A sinistra non giro più.",
+		"La sinistra? Mai sentita nominare.",
+	},
+	["cls.hunter.victory.w36.limb.018"] = {
+		"allunga una gamba, e un crampo gliela ripiega.",
+		"pesta due volte contro un crampo, come si fa con i topi.",
+		"resta su una gamba sola, da airone, finché il polpaccio non molla.",
+	},
+	["cls.hunter.victory.w36.limb.019"] = {
+		"Gli aironi stanno su una zampa per ore. Io ho retto tre respiri, e solo per via di un crampo. I miei rispetti agli aironi.",
+		"Con comodo, gamba. Tanto non scappo.",
+	},
+	["cls.hunter.victory.w36.limb.020"] = {
+		"Ahi. Il polpaccio. Ahi. Niente, niente, passa.",
+		"Questa gamba è convinta che la zuffa continui.",
+	},
+	["cls.hunter.victory.w36.limb.021"] = {
+		"apre e chiude la bocca, un pesce sull'assito, finché la mascella non si sblocca.",
+		"si sblocca la mascella col pollice.",
+	},
+	["cls.hunter.victory.w36.limb.022"] = {
+		"Mi sono {g:morso|morsa} il labbro per tutto il tempo. Mi ha chiesto di smettere.",
+		"Perché mi fa male il labbro? Ah. I denti. I miei.",
+	},
+	["cls.hunter.victory.w36.limb.023"] = {
+		"annusa la borraccia, poi beve lo stesso.",
+		"si tiene in bocca un sorso d'acqua, a guance gonfie, prima di mandarlo giù.",
+		"capovolge la borraccia e aspetta che l'ultima goccia si decida.",
+	},
+	["cls.hunter.victory.w36.limb.024"] = {
+		"si sciacqua la bocca, sputa, e il secondo sorso pare andare meglio.",
+		"si versa un po' d'acqua nel palmo e ci mette dentro la faccia.",
+		"bagna un angolo di stoffa e si pulisce una palpebra, poi l'altra.",
+	},
+	["cls.hunter.victory.w36.limb.025"] = {
+		"esamina una vescica sul pollice, ospite che ha sbagliato porta.",
+		"si soffia su un pollice con la vescica.",
+		"si succhia una vescica, poi nasconde la mano in tasca.",
+	},
+	["cls.hunter.victory.w36.limb.026"] = {
+		"Una vescica, nell'unico punto rimasto tenero. Sono brave esploratrici, le vesciche: il varco lo trovano sempre.",
+		"Vescica nuova, a fianco del callo. Non poteva spostarsi di un capello?",
+		"Salve, vescica. Non ci conosciamo.",
+	},
+	["cls.hunter.victory.w36.limb.027"] = {
+		"si stacca dalla schiena la camicia fradicia con due dita e ci fa passare l'aria.",
+		"ha un brivido, mentre il sudore si asciuga.",
+		"si asciuga la nuca con un polsino più bagnato della nuca.",
+	},
+	["cls.hunter.victory.w36.limb.028"] = {
+		"La mia camicia starebbe in piedi da sola. Forse a battersi è stata lei.",
+		"Sudore, cuoio e spavento. Un cervo ci leggerebbe tutta la mia vita.",
+	},
+	["cls.hunter.victory.w36.limb.029"] = {
+		"Meglio starmi un po' alla larga. È per il tuo bene: il mio odore lo sento anch'io.",
+		"Quest'odore sono io. Chiedo scusa. In parte è la giacca.",
+	},
+	["cls.hunter.victory.w36.limb.030"] = {
+		"si siede, e la faccia riferisce il parere delle anche.",
+		"si siede su una fibbia, e si rialza molto più in fretta.",
+		"si rialza in tre tempi, con una parolina per ciascuno.",
+	},
+	["cls.hunter.victory.w36.limb.031"] = {
+		"Sedermi è stato un errore. Lasciatemi qui. Tornate con una carriola.",
+		"Mi è venuto in mente di sedermi. Pessima idea.",
+		"Datemi una mano ad alzarmi. No, più piano.",
+	},
+	["cls.hunter.victory.w36.limb.032"] = {
+		"Posso stare mezza giornata dietro un sasso, e alzarmi come una rosa. Dopo una zuffa mi siedo un attimo, e ci vuole l'argano.",
+		"Un attimo a sedere, e si è arrugginito tutto.",
+	},
+	["cls.hunter.victory.w36.limb.033"] = {
+		"Qualcosa si è appiattito sotto di me. Era il pane. È sempre pane, solo più largo.",
+		"Su cosa mi trovo a sedere? Fa' che sia la coperta.",
+		"E così, adesso è una focaccia.",
+	},
+	["cls.hunter.victory.w36.limb.034"] = {
+		"a un brontolio sordo porta la mano all'arma, poi abbassa gli occhi sulla propria pancia.",
+		"posa una mano sulla pancia che brontola, come su un cane davanti alla porta.",
+		"aspetta che quel brontolio si ripeta. Si ripete. È lo stomaco.",
+	},
+	["cls.hunter.victory.w36.limb.035"] = {
+		"Un momento. Quel brontolio ero io.",
+		"Non badare al brontolio. È solo la mia pancia, e non morde quasi mai.",
+		"Macché orso. È la mia pancia.",
+	},
+	["cls.hunter.victory.w36.limb.036"] = {
+		"È arrivata la fame. Avrà aspettato fuori che finisse il baccano, da persona educata.",
+		"Niente fame, niente fame, niente fame, fame da lupi. Senza una via di mezzo.",
+	},
+	["cls.hunter.victory.w36.limb.037"] = {
+		"Qualcosa con la crosta. Qualcosa che sia finito in un forno, e non per sbaglio. Basta cibo infilato su uno stecco.",
+		"Una cipolla, un po' di sale e un posto dove appoggiare la schiena. Altro non chiedo.",
+	},
+	["cls.hunter.victory.w36.limb.038"] = {
+		"si trova in una manica una striscia di carne secca, ci soffia sopra e comincia a masticare.",
+		"mastica qualcosa di secco, con la calma di una mucca allo steccato.",
+		"mangia in piedi, con una mano sempre libera.",
+	},
+	["cls.hunter.victory.w36.limb.039"] = {
+		"spezza un tozzo di pane al terzo tentativo e comincia dalla metà più dura.",
+		"mette via mezza mela per dopo. Il dopo arriva subito.",
+	},
+	["cls.hunter.victory.w36.limb.040"] = {
+		"finalmente starnutisce, uno starnuto enorme, con tutto il corpo.",
+		"starnutisce, adesso che si può.",
+		"alza una mano per chiedere silenzio, e starnutisce.",
+	},
+	["cls.hunter.victory.w36.limb.041"] = {
+		"Questo starnuto era lì dall'inizio, una rana sotto un secchio. Vai, rana, sei libera.",
+		"Molto gentile da parte tua aspettare, starnuto.",
+	},
+	["cls.hunter.victory.w36.limb.042"] = {
+		"ha un singhiozzo, si acciglia e non si muove più, casomai fosse stato un errore.",
+		"singhiozza, con grande dignità.",
+		"si ritrova col singhiozzo, e guarda male il punto da cui proviene.",
+	},
+	["cls.hunter.victory.w36.limb.043"] = {
+		"trova una spina nella manica, poi il resto della famiglia.",
+		"si sfila una spina dal palmo e la guarda con un certo rispetto.",
+		"scaccia una scheggia dal pollice. Adesso sta sull'altro pollice.",
+	},
+	["cls.hunter.victory.w36.limb.044"] = {
+		"chiede a un ginocchio se intende piegarsi, e aspetta la risposta.",
+		"preme con le mani un ginocchio che trema, finché non smette.",
+		"dice due parole secche a un ginocchio.",
+	},
+	["cls.hunter.victory.w36.limb.045"] = {
+		"trova con un dito il punto che duole, poi con lo stesso dito se ne accerta.",
+		"segue con un polpastrello il bordo di un livido, come una costa su una carta.",
+		"tocca un livido, fa una smorfia, ritocca.",
+	},
+	["cls.hunter.victory.w36.limb.046"] = {
+		"si raddrizza per gradi, uno sgabello pieghevole con la ruggine.",
+		"si pianta i pugni sulle reni e ci si appoggia.",
+		"si drizza, lo trova prematuro e resta un po' a mezza altezza.",
+	},
+	["cls.hunter.victory.w36.limb.047"] = {
+		"ha ancora le ginocchia piegate, e fa così diversi passi.",
+		"si allontana a schiena bassa, si ferma, si ricorda che esiste la posizione eretta.",
+		"continua a stare giù, a ginocchia piegate, e non si capisce per cosa.",
+	},
+	["cls.hunter.victory.w36.limb.048"] = {
+		"passa l'arma nell'altra mano, per cambiare dolore.",
+		"abbassa un braccio rimasto alzato troppo a lungo, piano, come per non svegliarlo.",
+	},
+	["cls.hunter.victory.w36.mood.001"] = {
+		"Ah, eccoti, paura. Ti sei persa tutto.",
+		"Solo adesso arriva la paura, col fiatone, a chiedere che cosa è successo.",
+		"In ritardo, come al solito. I cervi si spaventano prima: molto più pratico.",
+	},
+	["cls.hunter.victory.w36.mood.002"] = {
+		"Un momento solo. Sto per spaventarmi.",
+		"Paura, io? Ne riparliamo fra cinque minuti.",
+		"Un attimo. Ecco lo spavento che arriva.",
+	},
+	["cls.hunter.victory.w36.mood.003"] = {
+		"si appoggia a qualcosa, colpa di un pensiero arrivato fuori tempo.",
+		"sobbalza, un minuto buono dopo che ce n'era motivo.",
+		"rabbrividisce, tardi ma con impegno.",
+	},
+	["cls.hunter.victory.w36.mood.004"] = {
+		"Il coniglio prima si blocca e poi scappa. Io prima combatto e poi mi blocco. Chi mi ha dato le istruzioni a rovescio?",
+		"Prima la lotta, poi lo spavento. Un coniglio riderebbe di me.",
+	},
+	["cls.hunter.victory.w36.mood.005"] = {
+		"ridacchia. Non è un suono dignitoso, e non è ancora finito.",
+		"si preme la manica sulla bocca, e la risata esce dal naso.",
+		"ride, smette, si acciglia, ride.",
+	},
+	["cls.hunter.victory.w36.mood.006"] = {
+		"No, niente risate. È stata una faccenda seria.",
+		"Chiedo scusa. È il silenzio: mi fa il solletico.",
+		"Ah! Scusate. Ah, ah! Scusate.",
+	},
+	["cls.hunter.victory.w36.mood.007"] = {
+		"Davanti alla tana di una volpe non mi scappa un fiato, e adesso non riesco a smettere di ridere.",
+		"Che c'è da ridere? Niente. È proprio questo il bello.",
+		"Anche le iene ridono così. Ho sempre sospettato che fossero i nervi.",
+	},
+	["cls.hunter.victory.w36.mood.008"] = {
+		"Era una quaglia. Quella che si è sentita era una quaglia.",
+		"Una risatina? Sarà stata una marmotta. Capita.",
+		"Quaglia. Senza alcun dubbio, quaglia.",
+	},
+	["cls.hunter.victory.w36.mood.009"] = {
+		"Ho davvero gridato 'prendi, rapa'? Sì. E forte.",
+		"Con tutto quello che c'era da gridare, ho gridato il mio nome. Perché?",
+		"Quello che ho strillato non era nemmeno una parola.",
+	},
+	["cls.hunter.victory.w36.mood.010"] = {
+		"Qualunque cosa abbia gridato, era una citazione.",
+		"Il grido di battaglia va rivisto, lo so.",
+		"Il grido di battaglia, dimentichiamolo. Per favore.",
+	},
+	["cls.hunter.victory.w36.mood.011"] = {
+		"ripensa al grido di battaglia, e si copre la faccia con tutte e due le mani.",
+		"ripete sottovoce il grido di battaglia, e alla seconda metà fa una smorfia.",
+		"ripensa a quel 'rapa' gridato a pieni polmoni, e strizza gli occhi.",
+	},
+	["cls.hunter.victory.w36.mood.012"] = {
+		"Vivo di sussurri, e ho muggito come una vacca al cancello.",
+		"Nel giro di un miglio non c'è anatra che non conosca la mia opinione.",
+		"Addio, voce vellutata.",
+	},
+	["cls.hunter.victory.w36.mood.013"] = {
+		"È finita? Verso la metà ho perso il filo.",
+		"La parte centrale era un po' lunga.",
+		"Si vede che anche un combattimento può annoiare. Le ballate non lo dicono mai.",
+	},
+	["cls.hunter.victory.w36.mood.014"] = {
+		"Il prossimo può portare una sorpresa? Una qualunque. Un cappello.",
+		"Lì in mezzo ho sbadigliato. Due volte. Spero non sia stata un'offesa.",
+		"Quando viene il bello, fatemi un cenno.",
+	},
+	["cls.hunter.victory.w36.mood.015"] = {
+		"fa uno sbadiglio largo come la porta di una cantina.",
+		"si gratta un gomito e si guarda attorno, in attesa che annuncino qualcosa di meglio.",
+	},
+	["cls.hunter.victory.w36.mood.016"] = {
+		"So guardare una tana vuota per mezza giornata. I combattimenti mi stancano al secondo minuto.",
+		"Datemi un formicaio, piuttosto. Lì almeno c'è una trama.",
+	},
+	["cls.hunter.victory.w36.mood.017"] = {
+		"I porri. Ecco che cosa mancava alla zuppa: i porri.",
+		"Mi è venuto in mente sul più bello: nella zuppa ci andavano i porri.",
+		"I porri!",
+	},
+	["cls.hunter.victory.w36.mood.018"] = {
+		"Combatto meglio, se alla fine c'è la zuppa. C'è la zuppa?",
+		"Se per questo mi spetta qualcosa, mi spetta una zuppa.",
+		"Zuppa? No? Proprio niente zuppa?",
+	},
+	["cls.hunter.victory.w36.mood.019"] = {
+		"annusa con speranza, casomai la vittoria avesse una cucina.",
+		"fissa il vuoto con la tenerezza che di solito si riserva agli gnocchi.",
+		"si guarda intorno in cerca di un cucchiaio.",
+	},
+	["cls.hunter.victory.w36.mood.020"] = {
+		"Io non ho fame. Io sono un buco con intorno una cintura.",
+		"Prima il pane, poi la gloria. O anche solo il pane.",
+		"Mi mangerei la cinghia.",
+	},
+	["cls.hunter.victory.w36.mood.021"] = {
+		"C'è chi sbatte le porte, chiama da una stanza all'altra e dorme beato. Vorrei dirgli due parole. Sottovoce.",
+		"Ci voleva meno chiasso. Ci vuole quasi sempre.",
+		"I gufi sbrigano tutto senza un rumore. Possibile che ci riescano solo loro?",
+	},
+	["cls.hunter.victory.w36.mood.022"] = {
+		"Si potrebbe combattere un po' più piano? Le mie orecchie hanno delle opinioni.",
+		"Che baccano! Una pentola giù per le scale ha più educazione.",
+		"La prossima volta, più piano. Grazie.",
+	},
+	["cls.hunter.victory.w36.mood.023"] = {
+		"Ho voglia di raccontarlo a qualcuno, purché non faccia domande.",
+		"E a chi lo racconto? Chi capirebbe non sta mai a sentire le storie.",
+		"Lo dirò a un cavallo. I cavalli non interrompono.",
+	},
+	["cls.hunter.victory.w36.mood.024"] = {
+		"Hai... no, lascia stare. Però è stato bello.",
+		"Chiedetemi com'è andata. Su. Uno qualunque.",
+		"C'è qualcuno che vorrebbe stupirsi?",
+	},
+	["cls.hunter.victory.w36.mood.025"] = {
+		"comincia a raccontare tutto alla borraccia, gesti compresi.",
+		"si volta per dire qualcosa, sbaglia direzione, e lo dice lo stesso.",
+	},
+	["cls.hunter.victory.w36.mood.026"] = {
+		"Speriamo che nessuno mi faccia i complimenti. Non so mai che faccia mettere.",
+		"Niente congratulazioni, per carità. Mi toccherebbe star lì.",
+		"Il complimento migliore? Lasciarmi in pace.",
+	},
+	["cls.hunter.victory.w36.mood.027"] = {
+		"Niente folla, per favore. Con la folla non so più dove mettere le braccia.",
+		"Se proprio volete applaudire, fatelo da più lontano.",
+		"Gli applausi mi fanno inciampare.",
+	},
+	["cls.hunter.victory.w36.mood.028"] = {
+		"si allontana di lato, come un gatto da un bagno che non ha chiesto.",
+		"cerca un angolo in cui rallegrarsi in pace.",
+	},
+	["cls.hunter.victory.w36.mood.029"] = {
+		"Me l'ero detto, io.",
+		"Metà di me voleva scappare. Adesso quella metà paga da bere all'altra.",
+		"La voce prudente, quella che ho in testa, si è fatta muta. Me la godo.",
+	},
+	["cls.hunter.victory.w36.mood.030"] = {
+		"discute a mezza voce, vince, e sembra un po' dispiacersi per chi ha perso.",
+		"borbotta una domanda, borbotta la risposta, e non è d'accordo.",
+	},
+	["cls.hunter.victory.w36.mood.031"] = {
+		"Non pensare 'è stato facile'. Non pensarlo. Ecco, perfetto: l'ho pensato.",
+		"C'è una parola per com'è andata, e io non la penso. Comincia per F.",
+	},
+	["cls.hunter.victory.w36.mood.032"] = {
+		"Non ad alta voce! I guai, se li chiami, rispondono.",
+		"Com'è andata non lo dico. Tocco ferro e basta.",
+		"Piano. La fortuna ha il sonno leggero.",
+	},
+	["cls.hunter.victory.w36.mood.033"] = {
+		"cerca del ferro da toccare, si accontenta del cuoio, e non sembra del tutto in pace.",
+		"incrocia le dita dietro la schiena, con un certo ritardo.",
+	},
+	["cls.hunter.victory.w36.mood.034"] = {
+		"I pescatori non lodano il pesce finché non è in padella. Io sto coi pescatori.",
+		"L'uovo si loda quando è sodo. Il combattimento, la settimana dopo.",
+	},
+	["cls.hunter.victory.w36.mood.035"] = {
+		"Grazie, fortuna. Non chiedo come hai fatto a trovarmi.",
+		"Troppo gentile, fortuna. Attenta al gradino, uscendo. Oppure resta. Resta pure.",
+		"Fortuna, prego, prima tu.",
+	},
+	["cls.hunter.victory.w36.mood.036"] = {
+		"Un po' è stata fortuna. È entrata senza bussare, e le ho dato la sedia buona.",
+		"La fortuna è come un pettirosso: guai ad allungare le mani.",
+	},
+	["cls.hunter.victory.w36.mood.037"] = {
+		"fa un piccolo inchino compito al nulla, nel caso fosse la fortuna.",
+		"muove le labbra in un grazie verso l'alto, poi uno verso il basso, per non sbagliare.",
+	},
+	["cls.hunter.victory.w36.mood.038"] = {
+		"Alla fortuna devo qualcosa. Che cosa si porta, in questi casi? Non le carote.",
+		"Che cosa mangia la fortuna? Vorrei lasciarle fuori una ciotola.",
+	},
+	["cls.hunter.victory.w36.mood.039"] = {
+		"Da qualche altra parte una madre sta dicendo: e tu esci così, senza sciarpa?",
+		"Una madre salterebbe la battaglia e chiederebbe delle calze.",
+		"Qualsiasi madre, a vedermi, andrebbe a prendere un panno bagnato.",
+	},
+	["cls.hunter.victory.w36.mood.040"] = {
+		"Se passa l'esattore, stavo facendo ginnastica.",
+		"L'esattore chiederebbe del guadagno. Nessuno. Lo scriva: nessuno.",
+		"Questo sorriso? Un regalo. Esentasse.",
+	},
+	["cls.hunter.victory.w36.mood.041"] = {
+		"Che cosa scriverebbe di me un esattore? Un'arma, usata. Una cintura, usata. Un sorriso, non dichiarato.",
+		"Sto sorridendo. Speriamo non ci sia la tassa.",
+	},
+	["cls.hunter.victory.w36.mood.042"] = {
+		"Sì, avevo mangiato. No, l'ora non l'ho aspettata.",
+		"Sì, sì, prima di cena mi lavo le mani.",
+	},
+	["cls.hunter.victory.w36.mood.043"] = {
+		"C'è un pisolino col mio nome sopra, e intendo trovarlo.",
+		"I ghiri dormono mezzo anno, e a nessuno viene da chiamarli pigri.",
+		"Prima un pisolino. Poi tutto il resto.",
+	},
+	["cls.hunter.victory.w36.mood.044"] = {
+		"Se mi cercate sto laggiù, in orizzontale, a riflettere.",
+		"Svegliatemi per la cena. Per la gente armata, lasciatemi dormire.",
+	},
+	["cls.hunter.victory.w36.mood.045"] = {
+		"guarda un pezzo di pavimento piano come altri guardano un letto di piume.",
+		"saggia lo zaino con una mano, per sentire se è morbido. Poi con una guancia.",
+	},
+	["cls.hunter.victory.w36.mood.046"] = {
+		"Che strano. Ho vinto, e mi sento grande come uno scricciolo.",
+		"È tutto finito e il mondo non se n'è accorto. In fondo mi piace, essere così poca cosa.",
+		"Una pulce addosso a qualcosa di immenso. Mi sento così, ed è riposante.",
+	},
+	["cls.hunter.victory.w36.mood.047"] = {
+		"sembra occupare meno posto di un momento fa.",
+		"stringe i gomiti, come un ospite in mezzo ai piatti buoni.",
+	},
+	["cls.hunter.victory.w36.mood.048"] = {
+		"Mi sento come il topo che starnutisce e vede cadere il gatto.",
+		"Era quasi tutto più grosso di me. Il rumore, di sicuro.",
+	},
+	["cls.hunter.victory.w36.mood.049"] = {
+		"Le candele! Dovevo comprare le candele.",
+		"Filo, sale, candele. Lo sapevo che c'era una terza cosa.",
+		"Guarda che cosa ci voleva per ricordarmi le candele. Una battaglia intera.",
+	},
+	["cls.hunter.victory.w36.mood.050"] = {
+		"Ho lasciato qualcosa sul fuoco?",
+		"Il paiolo. L'ho tolto, il paiolo? Ma ce l'ho, un paiolo?",
+		"Sento odore di bruciato. Nei ricordi.",
+	},
+	["cls.hunter.victory.w36.mood.051"] = {
+		"si dà una manata sulla fronte. Con la battaglia non c'entra niente.",
+		"si blocca di colpo: un pensiero improvviso, e a giudicare dalla faccia riguarda il bucato.",
+	},
+	["cls.hunter.victory.w36.mood.052"] = {
+		"Ci ho fatto sopra una strofa. Una sola. No? No.",
+		"Per queste occasioni ho una canzone. È corta. È il suo pregio maggiore.",
+	},
+	["cls.hunter.victory.w36.mood.053"] = {
+		"canta una strofa di qualcosa, stonando parecchio, e al mondo risparmia la seconda.",
+		"attacca una marcia trionfale, e si perde nel punto difficile.",
+	},
+	["cls.hunter.victory.w36.mood.054"] = {
+		"Hai sentito che cosa ho gridato? No? Bene. Nemmeno io.",
+		"Tu non hai sentito niente. Io quella cosa non l'ho mai gridata.",
+	},
+	["cls.hunter.victory.w36.mood.055"] = {
+		"Mi guarda. Sa del grido di battaglia.",
+		"La bestia, almeno, non può ripetere quello che ho gridato.",
+	},
+	["cls.hunter.victory.w36.mood.056"] = {
+		"Alla bestia racconto tutto il combattimento. C'era anche lei. Mi lascia parlare.",
+		"Qualunque cosa racconti, la bestia ha la faccia di chi ne ha sentite di peggio.",
+	},
+	["cls.hunter.victory.w36.mood.057"] = {
+		"spiega la battaglia alla bestia, gesti compresi, e sbaglia due particolari.",
+		"chiede un parere alla bestia, aspetta, e pare che la risposta vada bene.",
+	},
+	["cls.hunter.victory.w36.mood.058"] = {
+		"Qui c'è già qualcuno che pensa alla cena. E anche la bestia.",
+		"Mangiare. Lo pensa la bestia, lo penso io. Questa è conversazione.",
+		"Due stomaci, una sola idea.",
+	},
+	["cls.hunter.victory.w36.mood.059"] = {
+		"Pisolino? Io voto sì. Chi tace acconsente. Approvato.",
+		"Tu fai la guardia mentre io dormo, e poi... no, il piano è tutto qui.",
+	},
+	["cls.hunter.victory.w36.mood.060"] = {
+		"La bestia sembra calmissima. Sono io che ci ripenserò per una settimana.",
+		"La mia paura arriva in ritardo. La sua, se c'era, è già andata a casa.",
+	},
+	["cls.hunter.victory.w36.mood.061"] = {
+		"Niente paura? Nemmeno un po'? Potresti mentire, per cortesia.",
+		"Hai avuto paura? Nemmeno io. Però resta qui vicino.",
+		"Che calma. Insegnami come si fa.",
+	},
+	["cls.hunter.victory.w36.mood.062"] = {
+		"ridacchia, si accorge che la bestia guarda, e si ricompone con gran dignità.",
+		"scoppia a ridere, e la bestia si sposta un po' più in là.",
+	},
+	["cls.hunter.victory.w36.mood.063"] = {
+		"Non giudicare la canzone. Ha una strofa sola.",
+		"Te la canto? No? Tutti critici, qui.",
+	},
+	["cls.hunter.victory.w36.mood.064"] = {
+		"Potrebbe andare ovunque, e resta con me. Mi inorgoglisce più della vittoria.",
+		"Accanto alla bestia ho sempre l'impressione di avere addosso troppi vestiti.",
+	},
+	["cls.hunter.victory.w36.mood.065"] = {
+		"Io e la bestia non siamo d'accordo su chi ha fatto di più. Sta vincendo lei, e non ha detto niente.",
+		"Vince tutte le discussioni perché non ne comincia nessuna.",
+	},
+	["cls.hunter.victory.w36.sign.001"] = {
+		"A dormire a un quarto di miglio, mi sarei {g:alzato|alzata} a sedere.",
+		"Chi sonnecchiava a un quarto di miglio adesso è sveglio e di cattivo umore.",
+		"Una persona l'ho svegliata. Resta da sapere chi.",
+	},
+	["cls.hunter.victory.w36.sign.002"] = {
+		"Una campana per il pranzo dava meno nell'occhio.",
+		"Baccano. Baccano, baccano e baccano.",
+		"Altro che passo felpato.",
+	},
+	["cls.hunter.victory.w36.sign.003"] = {
+		"Le grida non vanno lontano. Sono i tonfi che viaggiano, e da sotto una coperta è su quelli che mi farei domande.",
+		"Un grido muore giovane. Un tonfo fa strada.",
+		"Sordo e basso: quello sì che viaggia.",
+	},
+	["cls.hunter.victory.w36.sign.004"] = {
+		"muove le labbra su un numero di passi, ci pensa e lo aumenta parecchio.",
+		"calcola fin dove può arrivare un rumore del genere, e la risposta non sembra gradita.",
+	},
+	["cls.hunter.victory.w36.sign.005"] = {
+		"Ma chi è che lavora facendo tutto questo chiasso? Non rispondete.",
+		"L'avrebbe sentito pure un tasso sordo.",
+		"Se è arrivato fino alla valle accanto, chiedo scusa alla valle accanto.",
+	},
+	["cls.hunter.victory.w36.sign.006"] = {
+		"Vuoi sapere quanto è grande un posto? Fai baccano e ascolta cosa torna indietro.",
+		"Uno strillo misura un posto meglio di uno spago.",
+	},
+	["cls.hunter.victory.w36.sign.007"] = {
+		"Un pipistrello, da tutto quel fracasso, che cosa capisce? Un muro. Un muro enorme.",
+		"Per un pipistrello ho appena fatto un disegno orrendo.",
+		"Il pipistrello che ha sentito tutto adesso ha mal di testa.",
+	},
+	["cls.hunter.victory.w36.sign.008"] = {
+		"Era l'eco, o c'è qualcuno che mi dà ragione?",
+		"Eco, se sei tu, di' qualcosa che non ho detto io.",
+		"C'è nessuno? Solo io? Meno male, mi sopporto.",
+	},
+	["cls.hunter.victory.w36.sign.009"] = {
+		"schiocca la lingua una volta sola e ascolta che cosa ne fa il posto.",
+		"fa un versetto, aspetta che torni indietro e poi aspetta un altro po'.",
+	},
+	["cls.hunter.victory.w36.sign.010"] = {
+		"Olio per le armi, sudore, pesce affumicato. Tanto valeva firmare.",
+		"Qui ci sono due odori, e il più forte l'ho portato io.",
+		"Chi ha naso ormai mi conosce.",
+	},
+	["cls.hunter.victory.w36.sign.011"] = {
+		"I segni se ne andranno molto prima dell'odore. Chi copre i propri passi all'odore non pensa mai.",
+		"Un segno lo spazzi via. L'odore si ferma a cena.",
+	},
+	["cls.hunter.victory.w36.sign.012"] = {
+		"Puah. Qualunque cosa sia, lei resta e io no.",
+		"Con la bocca. Si respira con la bocca.",
+		"Che cos'è quest'odore? No, preferisco il dubbio.",
+	},
+	["cls.hunter.victory.w36.sign.013"] = {
+		"Lo spavento sa di acido, come il latte che sta per andare a male. Vorrei tanto credere che non venga da me.",
+		"Odore acido: è spavento. Di chi, non lo chiedo.",
+	},
+	["cls.hunter.victory.w36.sign.014"] = {
+		"si annusa una manica, poi l'altra, e le tiene tutte e due un po' più lontane.",
+		"porta il polsino al naso, poi porta il naso altrove.",
+		"si annusa il colletto, e se ne pente.",
+	},
+	["cls.hunter.victory.w36.sign.015"] = {
+		"Un bambino la spiegherebbe subito: ha starnutito un gigante.",
+		"Chiedi a un bambino che cos'è successo: un drago, due draghi e un matrimonio.",
+		"È stato un gigante col raffreddore. Lo dico anch'io.",
+	},
+	["cls.hunter.victory.w36.sign.016"] = {
+		"Una pattuglia dirà otto banditi. Le pattuglie dicono sempre otto banditi.",
+		"Dai tre strisciate a una pattuglia e lei ti trova un esercito.",
+		"Otto banditi, diranno. Lusinghiero.",
+	},
+	["cls.hunter.victory.w36.sign.017"] = {
+		"A giudicare dai segni peso il doppio. La colpa è dello zaino.",
+		"Chi mi legge da qui andrà in cerca di qualcuno di enorme.",
+		"Quanto peso! Almeno per terra.",
+	},
+	["cls.hunter.victory.w36.sign.018"] = {
+		"Mettiamo che io arrivi adesso. Che penserei? Penserei: fai il giro largo.",
+		"Guardalo da fuori. Ci entrerei, io, qui dentro? Manco per idea.",
+		"A vederlo da fuori si capisce una cosa sola: qualcuno è maldestro.",
+	},
+	["cls.hunter.victory.w36.sign.019"] = {
+		"A chi passa dopo: sembra peggio di com'è stato. No, sembra giusto.",
+		"Chi viene dopo passi sui bordi e non tocchi niente.",
+	},
+	["cls.hunter.victory.w36.sign.020"] = {
+		"si allontana di poco, ritorna come farebbe un estraneo, e l'impressione non è buona.",
+		"esamina il posto come un compratore poco convinto del tetto.",
+	},
+	["cls.hunter.victory.w36.sign.021"] = {
+		"Quella strisciata è una macchia d'inchiostro. Il resto sono errori di ortografia.",
+		"Qui scrivevo in bella copia. Laggiù avevo fretta.",
+		"Una macchia, due cancellature, nessuna firma.",
+	},
+	["cls.hunter.victory.w36.sign.022"] = {
+		"Piede sinistro, ma chi ti ha insegnato a scrivere?",
+		"Quel tacco lo riconoscerei ovunque. È il mio, e striscia.",
+		"Guarda lì. Scarabocchi.",
+	},
+	["cls.hunter.victory.w36.sign.023"] = {
+		"Sul terreno molle l'impronta più profonda è sempre quella di chi si è fermato a pensare.",
+		"Il dubbio pesa più di uno zaino pieno.",
+	},
+	["cls.hunter.victory.w36.sign.024"] = {
+		"segue una lunga strisciata fin dove finisce, e ci resta un po' male.",
+		"legge per terra come si legge un conto: prima in fretta, poi piano.",
+		"guarda il suolo di sbieco, come si guarda una tavola in cerca di briciole.",
+	},
+	["cls.hunter.victory.w36.sign.025"] = {
+		"misura una strisciata con il proprio piede, tacco e punta, e alla fine manca uno stivale.",
+		"accosta lo stivale a uno striscio, e si vede che avrebbe preferito un'altra misura.",
+	},
+	["cls.hunter.victory.w36.sign.026"] = {
+		"Fibbia, coltello, cucchiaio... e il cucchiaio?",
+		"Che nessuno si muova: m'è caduto un bottone.",
+		"Di bottoni, prima, ne avevo sei.",
+	},
+	["cls.hunter.victory.w36.sign.027"] = {
+		"La cosa peggiore da perdere in giro è un nodo. Ognuno li fa con il proprio accento.",
+		"Perdi un nodo e ti riconoscono dalla parlata.",
+	},
+	["cls.hunter.victory.w36.sign.028"] = {
+		"Che cos'è che dondola? Ah. La mia cinghia.",
+		"Ho visto un guizzo. Ero io.",
+		"Chi va là? Ah. La mia manica.",
+	},
+	["cls.hunter.victory.w36.sign.029"] = {
+		"L'occhio corre dietro a quello che si muove. Io cerco quello che si è appena fermato.",
+		"Che cosa si muoveva, prima che mi girassi? È quello che va trovato.",
+		"Lascia stare chi si muove. Chi si è fermato?",
+	},
+	["cls.hunter.victory.w36.sign.030"] = {
+		"aspetta che l'ultima cosuccia abbia finito di rotolare, pendere o assestarsi.",
+		"sfida un punto vuoto a chi abbassa prima lo sguardo, e vince.",
+	},
+	["cls.hunter.victory.w36.sign.031"] = {
+		"Calma, tutti quanti. Polvere, cinghie, io.",
+		"Se si muove, o è roba mia o sono guai.",
+		"Tutto ciò che penzola smetta di penzolare.",
+	},
+	["cls.hunter.victory.w36.sign.032"] = {
+		"Si muovono ancora tre cose. A due so dare un nome.",
+		"Quella è la manica, quello è il mio fiato. E quello?",
+	},
+	["cls.hunter.victory.w36.sign.033"] = {
+		"Se qui c'è qualcosa per una mosca, la mosca lo sa già.",
+		"Nessun corriere viaggia come una mosca.",
+		"Prima le mosche, poi i topi, poi qualcuno con un modulo da riempire.",
+	},
+	["cls.hunter.victory.w36.sign.034"] = {
+		"Un avvoltoio guarda soprattutto altri avvoltoi. Uno scende, il vicino si chiede perché, e presto lo sa tutto il cielo.",
+		"Al quarto avvoltoio anche un mercante capisce che è successo qualcosa.",
+	},
+	["cls.hunter.victory.w36.sign.035"] = {
+		"Degli spazzini non voglio sentir parlare male. Senza di loro, un prato lo attraversi col naso tappato.",
+		"Io sporco. I corvi riordinano.",
+	},
+	["cls.hunter.victory.w36.sign.036"] = {
+		"scaccia una mosca che è ancora per strada.",
+		"lascia il resto alle piccole bocche che verranno, senza metter loro fretta.",
+	},
+	["cls.hunter.victory.w36.sign.037"] = {
+		"I corvi si ricordano le facce. Spero di figurare fra gli innocui che portano la cena.",
+		"Qualche corvo avrà un'opinione su di me.",
+	},
+	["cls.hunter.victory.w36.sign.038"] = {
+		"si accovaccia a chiedere il parere dello scarafaggio più vicino, e sembra tenerne conto.",
+		"lascia che una formica finisca di attraversare, prima di fare mosse avventate.",
+	},
+	["cls.hunter.victory.w36.sign.039"] = {
+		"Fatemi vedere un topo che torna ai fatti suoi e io torno ai miei.",
+		"Mi fido più dei nervi di un topo che dei miei.",
+		"Di topi, niente. Allora non mi muovo neanch'io.",
+	},
+	["cls.hunter.victory.w36.sign.040"] = {
+		"Il ragno non rammenda finché non è sicuro che dalla tela non passi più nessuno. Vorrei vedere un ragno che rammenda.",
+		"Se i ragni cuciono, allora ci credo.",
+	},
+	["cls.hunter.victory.w36.sign.041"] = {
+		"Quanto aspetta un topo? Più di quanto creda un gatto, e meno di quanto vorrei.",
+		"Cento respiri. I miei o quelli del topo?",
+	},
+	["cls.hunter.victory.w36.strap.001"] = {
+		"si accorge di avere una cinghia fra i denti, e se la toglie.",
+		"si leva di bocca una striscia di cuoio e studia i segni dei morsi.",
+	},
+	["cls.hunter.victory.w36.strap.002"] = {
+		"chiude piano una fibbia che penzolava, come il cancello dopo che sono passate le vacche.",
+		"riaggancia una fibbia che sbatteva da chissà quando.",
+		"chiude una fibbia. Se ne apre un'altra.",
+	},
+	["cls.hunter.victory.w36.strap.003"] = {
+		"ripesca col pollice una cinghia scivolata giù.",
+		"rimette la cinghia nel solco che si è scavata da sola.",
+		"tira su una cinghia. Quella scivola. Ci fa un nodo.",
+	},
+	["cls.hunter.victory.w36.strap.004"] = {
+		"La cinghia scivola sempre dalla stessa parte. O pendo io o pende lei, e preferisco non saperlo.",
+		"Quella cinghia sceglie bene i momenti.",
+	},
+	["cls.hunter.victory.w36.strap.005"] = {
+		"strattona una cinghia, e sente partire un punto.",
+		"tira la cinghia buona, poi quella sfilacciata, e con la seconda ci va pianissimo.",
+	},
+	["cls.hunter.victory.w36.strap.006"] = {
+		"pareggia col coltello un orlo di cuoio sfilacciato, poi il filo che avanza, poi il filo dopo.",
+		"taglia un filo che pendeva dal polsino. Il polsino si allunga.",
+	},
+	["cls.hunter.victory.w36.strap.007"] = {
+		"si tira indietro un cappuccio che da un pezzo copriva un occhio.",
+		"sbuca dal cappuccio come una tartaruga.",
+		"si toglie il cappuccio dalla faccia e sembra sorprendersi di quanto mondo c'è.",
+	},
+	["cls.hunter.victory.w36.strap.008"] = {
+		"Metà di questa faccenda l'ho fatta col cappuccio sugli occhi. Quale metà, lo tengo per me.",
+		"Ho il cappuccio sugli occhi. Da quando? Non rispondere, cappuccio.",
+	},
+	["cls.hunter.victory.w36.strap.009"] = {
+		"Questo cappuccio l'hanno cucito per una talpa.",
+		"Giù il cappuccio. Rivoglio le mie orecchie.",
+		"Chi mi ha messo un tetto in testa?",
+	},
+	["cls.hunter.victory.w36.strap.010"] = {
+		"si allaccia il polsino con una mano sola; l'altra metà del lavoro la fanno i denti.",
+		"scioglie coi denti un nodo bagnato al polso e lo rifà per bene.",
+		"stringe il laccio al polso e nasconde il capo.",
+	},
+	["cls.hunter.victory.w36.strap.011"] = {
+		"Chi ha fatto questo nodo lo voleva eterno. L'ho fatto io, ed ero di malumore.",
+		"Non si scioglie. L'ho stretto io, questo nodo: ha preso il mio carattere.",
+	},
+	["cls.hunter.victory.w36.strap.012"] = {
+		"infila un dito nel buco nuovo al gomito e lo fa ballare.",
+		"torce il braccio per vedersi lo strappo sul gomito, e non ci arriva.",
+		"presenta all'aria un gomito nudo.",
+	},
+	["cls.hunter.victory.w36.strap.013"] = {
+		"A quella giacca restava un gomito sano. Adesso fanno il paio.",
+		"Strappata al gomito, e proprio accanto all'ultima toppa. Fra poco non avrò più manica a cui cucire le toppe.",
+	},
+	["cls.hunter.victory.w36.strap.014"] = {
+		"È uscito il gomito. Ecco da dove entrava lo spiffero.",
+		"Ed era la manica migliore delle due.",
+	},
+	["cls.hunter.victory.w36.strap.015"] = {
+		"chiude uno strappo con una lunga spina che tiene nel bavero apposta per questo.",
+		"ferma un polsino strappato con una scheggia d'osso.",
+		"annoda i due lembi di un polsino strappato, e la sartoria finisce lì.",
+	},
+	["cls.hunter.victory.w36.strap.016"] = {
+		"rigira una borraccia ammaccata, in cerca del lato che somiglia ancora a una borraccia.",
+		"preme coi pollici un'ammaccatura. Vince la borraccia.",
+		"posa la borraccia sul suo nuovo lato piatto, e così sta su meglio di prima.",
+	},
+	["cls.hunter.victory.w36.strap.017"] = {
+		"La borraccia si è presa una botta destinata al mio fianco. Perderà acqua per sempre, e non la cambierò mai.",
+		"Meglio la borraccia che il fianco.",
+	},
+	["cls.hunter.victory.w36.strap.018"] = {
+		"Vuota. Avrà bevuto di nascosto, questa borraccia.",
+		"Due sorsi, avevo detto. Erano cinque, e belli lunghi.",
+	},
+	["cls.hunter.victory.w36.strap.019"] = {
+		"smuove il coltello nel fodero, poi lo spinge giù finché non fa clic.",
+		"sfila il coltello di un pollice, lo rimette dentro.",
+		"controlla che il coltello sia a casa sua.",
+	},
+	["cls.hunter.victory.w36.strap.020"] = {
+		"La mano torna sul coltello da sola. Va tutto bene, mano. Sbuccia una mela, se vuoi renderti utile.",
+		"Lascia stare il coltello, mano.",
+	},
+	["cls.hunter.victory.w36.strap.021"] = {
+		"batte il fodero per farne uscire la sabbia, e solo allora gli rende il coltello.",
+		"scuote il fodero capovolto sul palmo. Sabbia, briciole, altra sabbia.",
+	},
+	["cls.hunter.victory.w36.strap.022"] = {
+		"si trova le tasche di fuori, due lingue penzoloni, e le ricaccia dentro.",
+		"rimette una tasca al suo posto e la spiana con la mano.",
+		"raddrizza una tasca rovesciata. Briciole.",
+	},
+	["cls.hunter.victory.w36.strap.023"] = {
+		"Perduti dalle tasche: un bottone, un po' di lanugine, mezza noce. Ritrovata: mezza noce più vecchia. Quasi ci guadagno.",
+		"Ho seminato noci come un sacco bucato. Qualche topo sta per credere ai miracoli.",
+	},
+	["cls.hunter.victory.w36.strap.024"] = {
+		"Dov'è la mia cote? Eccola. No, è una rapa.",
+		"Questa non è la cote. È una rapa, e neanche giovane.",
+	},
+	["cls.hunter.victory.w36.strap.025"] = {
+		"sfila uno spago da una sacca. Lo spago non finisce più.",
+		"fruga in una sacca con due dita, a occhi chiusi.",
+		"si rovescia una sacca nel palmo e rimette dentro tutto in un ordine migliore.",
+	},
+	["cls.hunter.victory.w36.strap.026"] = {
+		"L'uovo. In questa tasca avevo un uovo.",
+		"Mai portarsi un uovo in battaglia. Io lo sapevo già. Adesso lo sa anche la tasca.",
+		"Ah, l'uovo l'avevo messo lì.",
+	},
+	["cls.hunter.victory.w36.strap.027"] = {
+		"trova aperta, dentro la sacca, la scatola degli ami, e procede con grande prudenza.",
+		"infila la mano nella sacca per la cote e la tira fuori con un amo addosso.",
+		"solleva un amo dalla sacca. Viene su anche tutto il resto.",
+	},
+	["cls.hunter.victory.w36.strap.028"] = {
+		"apre lo zaino per vedere cosa si è rotto, sente l'odore e lo richiude.",
+		"scuote lo zaino accanto all'orecchio. Là dentro qualcosa è diventato due cose.",
+		"tasta lo zaino da fuori in cerca di danni, con la smorfia già pronta.",
+	},
+	["cls.hunter.victory.w36.strap.029"] = {
+		"versa tre gocce d'olio sullo straccio, e la quarta su un ginocchio.",
+		"passa lo straccio unto nell'angolo dell'arma che si dimentica sempre.",
+		"ripone lo straccio unto accanto al pane, poi sposta il pane.",
+	},
+	["cls.hunter.victory.w36.strap.030"] = {
+		"Prima l'olio, poi la cena. L'arma non ha chiesto di sporcarsi così, e non può leccarsi da sola.",
+		"L'arma va pulita finché lo sporco è molle. Dopo diventa calcina.",
+	},
+	["cls.hunter.victory.w36.strap.031"] = {
+		"Dov'è lo straccio? No, questa è la camicia buona. A forza di stare insieme si somigliano.",
+		"Attenzione a quello straccio. È più pulito di me.",
+		"Questo non è olio. È brodo.",
+	},
+	["cls.hunter.victory.w36.strap.032"] = {
+		"stacca le lappole da un polsino e se le ritrova tutte sull'altro.",
+		"si toglie una lappola dal colletto, e quella si aggrappa al dito.",
+		"conduce una breve campagna contro una lappola.",
+	},
+	["cls.hunter.victory.w36.strap.033"] = {
+		"abbassa il colletto, lo trova bagnato, lo rialza.",
+		"si passa un dito sotto il colletto troppo stretto, tutt'intorno.",
+	},
+	["cls.hunter.victory.w36.swagger.001"] = {
+		"Potrei rifarlo dormendo. A testa in giù. In un sacco. In fiamme.",
+		"Altri dieci così! Anzi, una sedia.",
+		"Invincibile! Ahi. Quasi.",
+	},
+	["cls.hunter.victory.w36.swagger.002"] = {
+		"I draghi cambiano strada, se mi vedono. Quelli piccoli. Le lucertole.",
+		"Il mio nome corre da un mare all'altro. Lo conoscono parecchi gufi.",
+		"Mi temono tutti. Tranne le galline.",
+	},
+	["cls.hunter.victory.w36.swagger.003"] = {
+		"si mette in posa da conquistatore, esagera, e per poco non perde l'equilibrio.",
+		"pianta i pugni sui fianchi, uno spettacolo, finché qualcosa non comincia a prudere.",
+		"saluta una folla che non vede nessun altro.",
+	},
+	["cls.hunter.victory.w36.swagger.004"] = {
+		"Ho appena pensato la parola 'leggenda'. A proposito di me. Senza ridere.",
+		"Una leggenda, dico io, e poi non so piegare una coperta.",
+	},
+	["cls.hunter.victory.w36.swagger.005"] = {
+		"Questo lo so fare bene. Il resto, insomma. Ma questo sì.",
+		"È andata bene esattamente quanto credo io.",
+		"Avevo detto che ne ero capace. Appunto.",
+	},
+	["cls.hunter.victory.w36.swagger.006"] = {
+		"In acqua la lontra non fa la modesta. L'ho fatto bene e lo dico.",
+		"Un orgoglio piccolo, di quelli che stanno in tasca con le briciole.",
+		"È andata bene, e ci ho messo mano. Tutte e due.",
+	},
+	["cls.hunter.victory.w36.swagger.007"] = {
+		"è di buon umore, si domanda se sia meritato, e resta di buon umore.",
+		"ha un sorriso piccolo, della misura esatta dell'impresa.",
+		"ronza di contentezza, come un alveare pieno.",
+	},
+	["cls.hunter.victory.w36.swagger.008"] = {
+		"La sto già ritoccando. Per l'ora di cena ci sarà anche un precipizio.",
+		"Quando lo racconto, lo squittio lo salto.",
+		"Nel racconto avrò una spanna in più.",
+	},
+	["cls.hunter.victory.w36.swagger.009"] = {
+		"Mi sento di tre metri. Attenzione alle porte.",
+		"In questo momento guarderei una giraffa dritto negli occhi.",
+		"Che altezza, tutt'a un tratto!",
+	},
+	["cls.hunter.victory.w36.swagger.010"] = {
+		"fa due passi come se fosse {g:cresciuto|cresciuta}, e si china per non sbattere contro niente.",
+		"si allunga fino a una statura che non è proprio la sua.",
+	},
+	["cls.hunter.victory.w36.swagger.011"] = {
+		"Fate largo, che ingombro.",
+		"Ma è sempre stato tutto così in basso?",
+		"Mi servirà un cappello più grande.",
+	},
+	["cls.hunter.victory.w36.swagger.012"] = {
+		"La chiamerò la Battaglia del Panino Caduto.",
+		"Il Grande Parapiglia. Scrivetelo proprio così.",
+		"Ogni battaglia merita un nome. Questa si chiama Ops.",
+	},
+	["cls.hunter.victory.w36.swagger.013"] = {
+		"prova tre nomi per la battaglia, uno più solenne dell'altro, e al terzo sbuffa.",
+		"annuncia il titolo della battaglia con un filo di voce e la mano sul cuore.",
+	},
+	["cls.hunter.victory.w36.swagger.014"] = {
+		"È stato uno spettacolo, vero? Se la pensi così, taci.",
+		"Se è stato un capolavoro, non dire niente. Ecco. Grazie.",
+		"Nemmeno una critica. Lo apprezzo.",
+	},
+	["cls.hunter.victory.w36.swagger.015"] = {
+		"Il mio testimone più affidabile non sa parlare. Meglio così.",
+		"La bestia ha visto il pezzo bello. Ha visto anche l'altro. Non lo dirà mai.",
+	},
+	["cls.hunter.victory.w36.swagger.016"] = {
+		"Come la chiamo, questa battaglia? Scegli tu. Silenzio? E sia: la Battaglia del Silenzio.",
+		"La Battaglia dei Due Sciocchi. Senza offesa. Il secondo posso farlo fare a te.",
+	},
 ]==])

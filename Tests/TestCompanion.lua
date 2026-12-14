@@ -209,7 +209,7 @@ T.run("companion: every line is private, in the inner voice, and speaks only fro
 			end
 		end
 	end
-	T.eq(n, 342, "342 lines (23 of N8, 21 of N9, 7 of the hunter and the warlock in W01, 2 in W02, 10 generic in W04, 58 of the hunter and the warlock in W06, 105 generic griefs for an ally in W15, 114 generic pet lines and 2 griefs for an NPC in W16)")
+	T.eq(n, 476, "476 lines (23 of N8, 21 of N9, 7 of the hunter and the warlock in W01, 2 in W02, 10 generic in W04, 58 of the hunter and the warlock in W06, 105 generic griefs for an ally in W15, 114 generic pet lines, 2 griefs for an NPC in W16, and 134 of the hunter in W36)")
 	for _, ev in ipairs({ "pet_grief", "npc_grief", "ally_death" }) do
 		for _, p in ipairs(NS.Engine:EventRules(ev)) do
 			T.ok(p.tags["topic:death"] == true, p.id .. ": topic death (a character who avoids it has none)")
@@ -249,7 +249,6 @@ T.run("companion: a hunter's pet is kept, called and dismissed, at most once in 
 	T.eq(rec.guid, nil, "no GUID saved")
 	T.eq(C.pet and C.pet.id, id, "the pet out now")
 	T.eq(Offered("pet_call"), 1, "a call line offered")
-	if Spoken("pet_call") == 1 then T.ok(Said("Fang") ~= nil, "the line names the pet") end
 	Dismiss()
 	T.eq(C.pet, nil, "no pet out")
 	T.eq(Offered("pet_dismiss"), 1, "a dismissal line offered")
@@ -263,6 +262,18 @@ T.run("companion: a hunter's pet is kept, called and dismissed, at most once in 
 	ADVANCE(C.config.pet.callGap + 1)
 	Call()
 	T.eq(Offered("pet_call"), 2, "after the gap, a call line again")
+	-- not every call line names the pet (most do not since W36): among many calls one does, by its real name
+	local named, raw = Said("Fang"), Said("{pet}")
+	for _ = 1, 80 do
+		if named or raw then break end
+		Dismiss()
+		ADVANCE(C.config.pet.callGap + 1)
+		Narrator:ClearHistory()
+		Call()
+		named, raw = Said("Fang"), Said("{pet}")
+	end
+	T.eq(raw, nil, "never the placeholder itself")
+	T.ok(named ~= nil, "a line names the pet")
 	T.eq(ChatSent(), nil, "nothing to chat")
 end)
 

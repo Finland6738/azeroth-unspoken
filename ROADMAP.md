@@ -125,7 +125,7 @@ Risks of M7:
 
 | Step | What | Model / effort |
 |---|---|---|
-| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6) | as each wave says |
+| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter). Next: release 0.3.6 | as each wave says |
 
 #### M9 New ideas and content 2
 
