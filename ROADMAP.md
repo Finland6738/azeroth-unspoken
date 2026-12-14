@@ -37,39 +37,38 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 
 ### When to release
 
-- **Releases follow the content waves** (owner, 2026-12-09). The release number follows the last wave it holds: **0.3.5 comes after wave W35**. So the next release is 0.3.5, after FX-6 … FX-9 and the waves W32–W35, not a 0.4.0 at the end of the fixes. A release comes out once every step before it is merged and the last CI run on `main` is green, never with `main` red. The numbers after 0.3.5 are agreed with the owner when their waves are planned; 1.0.0 stays the end of the plan.
-- **A patch release (0.x.y)** comes out within a day, outside the milestones, for:
-  - a fix of a privacy leak, of lost saved data or of a Lua error at login or in combat;
-  - a block of content waves that waits more than three weeks for its release.
-- **No more than about four weeks between two releases.** When a milestone takes longer, the merged part is released as it is.
-- **The owner gives the go for each release**, because it is public. The Regista proposes it when the milestone is done.
+- **Every content wave is a release** (owner, 2026-12-14). Its number is the number of the wave: W35 was 0.3.5, **W36 is 0.3.6**, W37 is 0.3.7, and so on; read the same way, W40 is 0.4.0 and W95 is 0.9.5. What was merged before the wave comes out with it: the Accord interface (M7) comes out in 0.3.6, not in a release of its own. A release comes out once every step before it is merged and the last CI run on `main` is green, never with `main` red. 1.0.0 stays the end of the plan. (Until 0.3.5 a release held a block of waves: owner, 2026-12-09.)
+- **An urgent fix between two waves** takes a fourth number (0.3.6.1), because the third one belongs to the wave. It comes out within a day for:
+  - a fix of a privacy leak, of lost saved data or of a Lua error at login or in combat.
+- **No more than about four weeks between two releases.** When a milestone without waves takes longer, one wave is written in between and the merged part comes out with it.
+- **The owner gives the go for each release**, because it is public. The Regista proposes it when the wave is merged.
 
 ### How to release
 
-1. **A release PR** "Release 0.x.0" that:
+1. **A release PR** "Release 0.x.y" that:
    - sets `## Version:` in every `.toc`;
-   - moves `[Unreleased]` in the CHANGELOG to `[0.x.0] - <date>`, with "Upgrading from …" notes when the install changes;
+   - moves `[Unreleased]` in the CHANGELOG to `[0.x.y] - <date>`, with "Upgrading from …" notes when the install changes;
    - brings the status lines of `README.md` / `README.it.md` up to date;
    - runs `check_package`.
 
    Merge it like any PR.
-2. Tag `v0.x.0` on that merge commit, then run `python -I tools/package_release.py v0.x.0` (two zips in `build/`).
+2. Tag `v0.x.y` on that merge commit, then run `python -I tools/package_release.py v0.x.y` (two zips in `build/`).
 3. **The GitHub release** from the tag gets:
    - English notes taken from the CHANGELOG, with the upgrade notes first;
    - the main zip;
    - the 18+ zip (GitHub only, with its "optional, adults only" line).
 4. **CurseForge**: the owner uploads the main zip only, never the 18+ zip.
-5. **Optional but recommended before 0.3.5, the release after the Accord interface, and 1.0:** a ten-minute smoke test in the client, done by the owner if possible. Log in, open every window, change language, `/au packs`. The smoke test is not a gate (owner rule: no in-game gates before 1.0); what it finds becomes a patch release.
+5. **Optional but recommended before 0.3.5, 0.3.6 (the Accord interface) and 1.0:** a ten-minute smoke test in the client, done by the owner if possible. Log in, open every window, change language, `/au packs`. The smoke test is not a gate (owner rule: no in-game gates before 1.0); what it finds becomes an urgent fix or goes into the next wave's release.
 
 ### The milestones
 
 | Milestone | Release | What | Steps |
 |---|---|---|---|
 | **M6 Fixes, languages and waves to W35** | **0.3.5** | The LANG revamp (done), the review's bugs and quick wins (FX-1 … FX-9 done), then waves W32–W35 | FX-1 … FX-9, W32–W35 |
-| **M7 Accord interface** | with the owner | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5 |
-| **M8 Content 1** | with the owner | Waves W36–W45 | waves |
-| **M9 New ideas and content 2** | with the owner | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
-| **M10 Voices together** | with the owner | Songs and poems review, resonance between addons, Social RP (old S10) | SR-1 … SR-3 |
+| **M7 Accord interface** | with W36, in 0.3.6 | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5 |
+| **M8 Content 1** | one per wave, 0.3.6 to 0.4.5 | Waves W36–W45 | waves |
+| **M9 New ideas and content 2** | one per wave, 0.4.6 to 0.5.9 | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
+| **M10 Voices together** | with the next wave | Songs and poems review, resonance between addons, Social RP (old S10) | SR-1 … SR-3 |
 | **M11 Release 1.0** | **1.0.0** | In-game test pass, polish, the remaining ideas, `Tests` required again | V-1 … V-4 |
 
 The order is a choice. M6 comes first because:
@@ -113,7 +112,7 @@ Each step also closes the UI findings its new parts fix:
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | Opus · high |
 | **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75 | Opus · medium |
 | **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue. #505 U-18, #506 U-19 | Sonnet · medium |
-| **Release** | As above, number with the owner. Owner's go; smoke test recommended (every window changed). | Sonnet · medium |
+| **Release** | None of its own: it comes out with wave W36, in 0.3.6. Smoke test recommended before it (every window changed). | |
 
 Risks of M7:
 - UI-AC2 and UI-AC3 change the widget kit and the window model under every view, so many offline tests (`TestWidgets`, `TestWindows`, `TestLayout`) are rewritten with them.
@@ -126,7 +125,7 @@ Risks of M7:
 
 | Step | What | Model / effort |
 |---|---|---|
-| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; a release at the end of each block of waves agreed with the owner | as each wave says |
+| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Owner's go | as each wave says |
 
 #### M9 New ideas and content 2
 
@@ -136,7 +135,7 @@ Risks of M7:
 | **ID-2 New contexts** | #510 N-04 (physical context), #512 N-06 (intensity per context), #513 N-07 (idle lines), #514 N-08 (holidays), #515 N-09 (achievements) | Opus · medium |
 | **ID-3 NPCs and professions** | #518 N-12 (banker, mail, auction), #520 N-14 (professions) | Sonnet · high |
 | **Waves W46–W59** | As in M8 | as each wave says |
-| **Release** | As above, number with the owner | Sonnet · medium |
+| **Release** | One after each wave, as in M8 | Sonnet · medium |
 
 #### M10 Voices together
 
@@ -147,7 +146,7 @@ The owner asked for these after the last wave. Each starts with a plan the owner
 | **SR-1 Songs and poems review** | Expand the bard's repertoire | Opus · high |
 | **SR-2 Resonance between addons** | Nearby addons exchange voices, with the owner's design choices (ADR to write) | Opus · high |
 | **SR-3 Social RP** | Old step S10: protocol, consent, safety, scenes; release only where the transport is proven. #521 N-15 and #522 N-16 here. Needs the two-client test G4 | Opus · high |
-| **Release** | As above, number with the owner | Sonnet · medium |
+| **Release** | With the next wave, as above | Sonnet · medium |
 
 #### M11 Release 1.0 → 1.0.0
 
