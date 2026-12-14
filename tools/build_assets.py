@@ -17,13 +17,45 @@ ROOT = os.path.dirname(HERE)
 ASSETS = os.path.join(ROOT, "assets")
 sys.path.insert(0, HERE)
 
-from PIL import Image, ImageDraw, ImageFont  # noqa: E402
+from PIL import Image, ImageChops, ImageDraw, ImageFont  # noqa: E402
 
 import make_mockups as mm  # noqa: E402
 
 
 def picture(scene, theme, lang):
     return os.path.join(mm.OUT, mm.filename(scene, theme, lang))
+
+
+FAR = 10   # a pixel whose colour moved more than this (of 255, on any channel) is given a colour of its own
+
+
+def _cut(img, n):
+    """The `n` colours (or fewer) a median cut finds in the picture."""
+    q = img.quantize(colors=n, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    flat = q.getpalette()
+    return [tuple(flat[3 * i:3 * i + 3]) for _count, i in q.getcolors()]
+
+
+def _mapped(img, colours):
+    """The picture in these colours, each pixel the nearest one, no dithering."""
+    palette = Image.new("P", (1, 1))
+    palette.putpalette([v for c in colours + [colours[0]] * (256 - len(colours)) for v in c])
+    return img.quantize(palette=palette, dither=Image.Dither.NONE)
+
+
+def palettise(img, theme):
+    """The picture in 256 colours that keep what covers few pixels. A median cut alone gives its colours to the large areas, so
+    an accent, a badge or the logo turns grey: the theme's own colours go in first, then the picture's, and the room left goes
+    to the pixels that are still far from their colour."""
+    colours = list(dict.fromkeys(mm.M.rgba(v)[:3] for v in mm.M.THEMES[theme].values() if v.startswith("#")))
+    colours = list(dict.fromkeys(colours + _cut(img, 144)))
+    diff = ImageChops.difference(img, _mapped(img, colours).convert("RGB")).split()
+    far = ImageChops.lighter(ImageChops.lighter(diff[0], diff[1]), diff[2]).point(lambda v: 255 if v > FAR else 0)
+    data = img.tobytes()
+    pixels = b"".join(data[3 * i:3 * i + 3] for i, moved in enumerate(far.tobytes()) if moved)
+    if pixels and len(colours) < 256:
+        colours += _cut(Image.frombytes("RGB", (len(pixels) // 3, 1), pixels), 256 - len(colours))
+    return _mapped(img, colours[:256])
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -214,7 +246,7 @@ def build_gallery():
     keep = set()
     for name, source, *_ in GALLERY:
         # 256 colours: a third of the size, and a flat interface loses nothing to see
-        img = Image.open(picture(*source)).convert("RGB").quantize(colors=256, method=Image.Quantize.MEDIANCUT)
+        img = palettise(Image.open(picture(*source)).convert("RGB"), source[1])
         img.save(os.path.join(CURSEFORGE, name + ".png"), optimize=True)
         keep.add(name + ".png")
     for f in os.listdir(CURSEFORGE):
@@ -306,28 +338,32 @@ DEMO = (
 FRAME_W, FRAME_H, BAR = 960, 720, 40
 
 
+def compose(i, count, scene, theme, caption):
+    """Frame `i` of `count`: the picture under its bar."""
+    img = Image.open(picture(scene, theme, "en")).convert("RGB")
+    area = FRAME_H - BAR
+    f = min(FRAME_W / img.width, area / img.height, 1.0)
+    img = img.resize((round(img.width * f), round(img.height * f)), Image.Resampling.LANCZOS)
+    out = Image.new("RGB", (FRAME_W, FRAME_H), (14, 11, 20))
+    out.paste(img, ((FRAME_W - img.width) // 2, BAR + (area - img.height) // 2))
+    d = ImageDraw.Draw(out)
+    d.rectangle((0, 0, FRAME_W, BAR - 1), fill=(30, 22, 44))
+    d.line((0, BAR - 1, FRAME_W, BAR - 1), fill=(180, 140, 255))
+    d.text((14, BAR // 2), f"{i}/{count}  {caption}", font=ImageFont.load_default(size=19), fill=(255, 233, 168), anchor="lm")
+    d.text((FRAME_W - 14, BAR // 2), "Illustrative mockup, not a game screenshot", font=ImageFont.load_default(size=14),
+           fill=(200, 194, 208), anchor="rm")
+    return out
+
+
 def animation(name, frames):
     images, durations = [], []
     for i, (scene, theme, caption, seconds) in enumerate(frames, 1):
-        img = Image.open(picture(scene, theme, "en")).convert("RGB")
-        area = FRAME_H - BAR
-        f = min(FRAME_W / img.width, area / img.height, 1.0)
-        img = img.resize((round(img.width * f), round(img.height * f)), Image.Resampling.LANCZOS)
-        out = Image.new("RGB", (FRAME_W, FRAME_H), (14, 11, 20))
-        out.paste(img, ((FRAME_W - img.width) // 2, BAR + (area - img.height) // 2))
-        d = ImageDraw.Draw(out)
-        d.rectangle((0, 0, FRAME_W, BAR - 1), fill=(30, 22, 44))
-        d.line((0, BAR - 1, FRAME_W, BAR - 1), fill=(180, 140, 255))
-        d.text((14, BAR // 2), f"{i}/{len(frames)}  {caption}", font=ImageFont.load_default(size=19), fill=(255, 233, 168), anchor="lm")
-        d.text((FRAME_W - 14, BAR // 2), "Illustrative mockup, not a game screenshot", font=ImageFont.load_default(size=14),
-               fill=(200, 194, 208), anchor="rm")
-        images.append(out)
+        # a palette per frame, no dithering: flat windows stay sharp and the file small
+        images.append(palettise(compose(i, len(frames), scene, theme, caption), theme))
         durations.append(int(seconds * 1000))
-    # a palette per frame, no dithering: flat windows stay sharp and the file small
-    pal = [im.quantize(colors=128, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE) for im in images]
     path = os.path.join(ASSETS, name)
-    pal[0].save(path, save_all=True, append_images=pal[1:], duration=durations, loop=0, optimize=True, disposal=1)
-    print(f"{name}: {len(pal)} frames, {os.path.getsize(path) // 1024} KB")
+    images[0].save(path, save_all=True, append_images=images[1:], duration=durations, loop=0, optimize=True, disposal=1)
+    print(f"{name}: {len(images)} frames, {os.path.getsize(path) // 1024} KB")
 
 
 def main():
