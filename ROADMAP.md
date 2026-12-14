@@ -110,7 +110,7 @@ Each step also closes the UI findings its new parts fix:
 | **UI-AC1 Theme** | The Accord theme, M3 roles, state layers, shapes, colour vision, the choice of the voice's mark. #500 U-13, #501 U-14, #499 U-12, #385 B-33, #470 B-77 | done on 2026-12-14 (#561) |
 | **UI-AC2 Widgets and icons** | Accord's widget kit and the Material Symbols atlas. #493 U-06, #498 U-11, #507 U-20, #502 U-15, #491 U-04, #371 B-26, #381 B-31, #458 B-70 | done on 2026-12-14 (#563) |
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | done on 2026-12-14 (#564); of #503 the buttons of the narrator box are left to UI-AC4 |
-| **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75, the rest of #503 | done on 2026-12-14 (PRNUM); of #504 the controller is read, never taken |
+| **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75, the rest of #503 | done on 2026-12-14 (#565); of #504 the controller is read, never taken |
 | **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue. #505 U-18, #506 U-19 | Sonnet · medium |
 | **Release** | None of its own: it comes out with wave W36, in 0.3.6. Smoke test recommended before it (every window changed). | |
 
