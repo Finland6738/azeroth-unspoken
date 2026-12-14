@@ -227,9 +227,6 @@ T.run("l'etichetta scelta a mano ha la precedenza", function()
 	T.ok(#info.text <= R.LABEL_LEN and info.text:find("^Il mio vecchio"), "ma si mostra al suo posto, accorciato")
 	R:SetLabel("player", key, nil)
 	T.eq(R:Resolve("player", rec).manual, false, "tolta: di nuovo automatica")
-	local seen, ids = {}, R:LabelIds()
-	for _ = 1, #ids + 1 do seen[R:CycleLabel("player", key) or "auto"] = true end
-	T.ok(seen.auto and seen[ids[1]] and seen[ids[#ids]], "il giro passa per tutte le etichette e torna all'automatica")
 end)
 
 ---------------------------------------------------------------------------
@@ -1055,6 +1052,11 @@ end)
 ---------------------------------------------------------------------------
 -- Finestra e comandi
 ---------------------------------------------------------------------------
+-- the row of an option of the window: { label, switch }
+local function Option(key)
+	for _, o in ipairs(_G[ROOT].options) do if o.key == key then return o end end
+end
+
 T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	Fresh()
 	local zeno = Person("Zeno-Stormrage", { familiarity = 30, trust = 40, affection = 40 })
@@ -1076,17 +1078,23 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	tbl.heads[1]:Click()
 	names = Texts(function(t) return t == "Aldo-Stormrage" or t == "Zeno-Stormrage" or t == "Pip" end)
 	T.eq(table.concat(names, ","), "Zeno-Stormrage,Pip,Aldo-Stormrage", "un secondo clic inverte")
-	-- filtro per tipo: un Segmented, il segmento scelto è alzato (non solo colorato)
-	local seg = _G[ROOT].kindSeg
-	T.eq(seg:Active(), "all", "all'inizio: tutti")
-	seg.buttons.npc:Click()
+	-- filtro per tipo: una riga di chip, quello scelto ha il segno di spunta (non solo il colore)
+	local kind = _G[ROOT].kindRow
+	T.eq(kind:Active(), "all", "all'inizio: tutti")
+	kind.chips.npc:Click()
 	names = Texts(function(t) return t == "Aldo-Stormrage" or t == "Zeno-Stormrage" or t == "Pip" end)
 	T.eq(table.concat(names, ","), "Pip", "solo NPC")
-	T.ok(seg.thumb:IsShown() and seg:Active() == "npc", "il segmento scelto ha la sua forma")
-	seg.buttons.player:Click()
+	T.ok(kind.chips.npc.check:IsShown() and not kind.chips.all.check:IsShown() and kind:Active() == "npc", "il chip scelto ha il segno")
+	kind.chips.player:Click()
 	T.eq(table.concat(Texts(function(t) return t == "Aldo-Stormrage" or t == "Zeno-Stormrage" or t == "Pip" end), ","),
 		"Zeno-Stormrage,Aldo-Stormrage", "solo giocatori (l'ordine scelto resta)")
-	seg.buttons.all:Click()   -- torna a tutti
+	kind.chips.all:Click()   -- torna a tutti
+	-- il filtro per etichetta: un menu, avanti e indietro (#491)
+	local label = _G[ROOT].labelSelect
+	T.ok(label:Choose("friend") or label:Choose(R:LabelIds()[1]), "una etichetta")
+	T.ok(#tbl:GetData() < 3, "restano solo quelli con l'etichetta")
+	T.ok(label:Choose("any"), "e di nuovo tutte")
+	T.eq(#tbl:GetData(), 3, "tutti e tre")
 	-- ricerca nel nome
 	local boxes = Boxes()
 	boxes[1]:SetText("zen"); boxes[1].scripts.OnTextChanged(boxes[1], true)
@@ -1096,7 +1104,7 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	-- dettaglio
 	T.ok(RelationsFrame:SelectSubject("player", zeno), "dettaglio")
 	T.eq(RelationsFrame:CurrentView(), "detail", "vista dettaglio")
-	local sliders = Under(ROOT, function(w) return rawget(w, "thumb") ~= nil and w:IsShown() end)
+	local sliders = Under(ROOT, function(w) return rawget(w, "fillBar") ~= nil and w:IsShown() end)
 	T.eq(#sliders, 6, "sei cursori con l'attrazione spenta")
 	sliders[2]:Set(75, false)
 	T.eq(R:Get("player", zeno).user.axes.trust, 40, "durante il trascinamento non si salva")
@@ -1109,31 +1117,39 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	T.ok(#Texts(function(t) return t:find("nemico", 1, true) end) >= 1, "l'etichetta si aggiorna")
 	sliders[4]:Set(40, true)
 	-- pulsanti - e +
-	local minus = {}
-	for _, b in ipairs(Buttons()) do if b:GetText() == "-" then table.insert(minus, b) end end
-	minus[2]:Click()
+	sliders[2].minus:Click()
 	T.eq(R:Get("player", zeno).user.axes.trust, 65, "pulsante meno: fiducia -10")
 	-- nota, tag, etichetta personalizzata
-	boxes = Boxes()
-	boxes[4]:TypeEnter("Mi deve un favore")
+	local rf = _G[ROOT]
+	rf.dNote:TypeEnter("Mi deve un favore")
 	T.eq(R:Get("player", zeno).user.note, "Mi deve un favore", "nota")
-	boxes[5]:TypeEnter("gilda, fiera")
+	rf.dTags:TypeEnter("gilda, fiera")
 	T.eq(table.concat(R:Get("player", zeno).user.tags, "|"), "gilda|fiera", "tag")
-	boxes[3]:TypeEnter("fratello di spada")
+	rf.dCustom:TypeEnter("fratello di spada")
 	T.eq(R:Get("player", zeno).user.label, "fratello di spada", "etichetta personalizzata")
 	T.eq(R:Resolve("player", R:Get("player", zeno)).text, "fratello di spada", "mostrata")
-	local auto = ButtonWithText("Scelta:")
-	T.ok(auto ~= nil, "il pulsante dell'etichetta mostra la scelta")
-	auto:Click()
-	T.eq(R:Get("player", zeno).user.label, R:LabelIds()[1], "il pulsante passa alla prima etichetta")
-	for _ = 1, #R:LabelIds() do ButtonWithText("Scelta:"):Click() end
+	T.ok(rf.dLabel:GetText() == "fratello di spada" and rf.dLabel:Selected() == nil, "il menu mostra l'etichetta con parole proprie")
+	local ids = R:LabelIds()
+	T.ok(rf.dLabel:Choose(ids[3]) and rf.dLabel:Choose(ids[1]), "un'etichetta dell'elenco, avanti e indietro (#491)")
+	T.eq(R:Get("player", zeno).user.label, ids[1], "scelta")
+	T.eq(rf.dCustom:GetText(), "", "e la casella è vuota")
+	T.ok(rf.dLabel:Choose("auto"), "Automatica")
 	T.eq(R:Get("player", zeno).user.label, nil, "e torna all'automatica")
+	T.ok(rf.dLabel:GetText():find("Automatica: ", 1, true) == 1, "che dice quale è")
+	-- i sentimenti: il secondo aspetta il primo, e il campo lo dice (#458)
+	T.ok(not rf.dFeelings[2]:IsEnabled() and rf.dFeelings[2]:GetText() == NS:L("rel_feeling_first") and not rf.dPreset:IsEnabled(), "senza il primo")
+	rf.dFeelings[1]:Choose("trust")
+	T.ok(rf.dFeelings[2]:IsEnabled() and rf.dPreset:IsEnabled(), "con il primo")
+	rf.dFeelings[2]:Choose("gratitude")
+	T.eq(table.concat(R:Get("player", zeno).user.feeling, ","), "trust,gratitude", "due sentimenti")
+	T.ok(not rf.dFeelings[2]:Choose("trust"), "mai due volte lo stesso")
+	rf.dFeelings[1]:Choose("none")
+	T.eq(R:Get("player", zeno).user.feeling, nil, "senza il primo non c'è nemmeno il secondo")
 	-- UI-5: the removal asks through the Dialog, and a Toast says it was done
-	local rf = _G[ROOT]
 	ButtonWithText("Rimuovi la persona"):Click()
 	T.ok(R:Get("player", zeno) ~= nil, "il pulsante chiede soltanto")
 	T.ok(rf.dialog:IsShown() and rf.dialog.title:GetText() == "Rimuovere questa persona?", "la domanda")
-	T.ok(rf.dialog.confirm.style == "danger" and rf.dialog.confirm:GetText() == "Rimuovi la persona", "il bottone ha la parola dell'azione, in stile pericolo")
+	T.ok(rf.dialog.confirm.variant == "danger" and rf.dialog.confirm:GetText() == "Rimuovi la persona", "il bottone ha la parola dell'azione, in stile pericolo")
 	rf.dialog.cancel:Click()
 	T.ok(R:Get("player", zeno) ~= nil and not rf.dialog:IsShown(), "Annulla non toglie nessuno")
 	ButtonWithText("Rimuovi la persona"):Click()
@@ -1146,12 +1162,12 @@ T.run("finestra Relazioni: elenco, dettaglio, cursori, note", function()
 	rf.dialog.confirm:Click()
 	T.eq(R:Get("player", zeno), nil, "Conferma elimina")
 	T.eq(RelationsFrame:CurrentView(), "list", "si torna all'elenco")
-	T.eq(rf.toast:Message(), "Persona rimossa.", "e un Toast lo dice")
+	T.eq(rf.snackbar:Message(), "Persona rimossa.", "e un avviso lo dice")
 	-- l'attrazione, quando è accesa, ha il suo cursore
 	R:SetSetting("attraction", true)
 	local aldo = "Aldo-Stormrage"
 	RelationsFrame:SelectSubject("player", aldo)
-	T.eq(#Under(ROOT, function(w) return rawget(w, "thumb") ~= nil and w:IsShown() end), 7, "sette cursori con l'attrazione accesa")
+	T.eq(#Under(ROOT, function(w) return rawget(w, "fillBar") ~= nil and w:IsShown() end), 7, "sette cursori con l'attrazione accesa")
 	R:SetSetting("attraction", false)
 	RelationsFrame:Close()
 	T.ok(not RelationsFrame:IsOpen(), "si chiude")
@@ -1166,35 +1182,96 @@ T.run("finestra: persone incontrate e opzioni", function()
 	T.eq(RelationsFrame:CurrentView(), "people", "vista persone")
 	T.eq(#Texts(function(t) return t:find("Aldric-Stormrage", 1, true) end), 1, "il candidato è elencato")
 	T.eq(Count(NS.cdb.relationships.players), 0, "ma non è in lista")
-	local plus = {}
-	for _, b in ipairs(Buttons()) do if b:GetText() == "+" then table.insert(plus, b) end end
-	T.ok(#plus >= 2, "un + per candidato")
-	plus[1]:Click()
+	local rf = _G[ROOT]
+	T.ok(rf.tabBar.buttons.people.badge:IsShown() and rf.tabBar.buttons.people.badge:GetText() == "2", "la scheda dice quante ne aspettano")
+	T.eq(#rf.peopleTable:VisibleRows(), 2, "una riga per candidato")
+	rf.peopleTable:VisibleRows()[1].add:Click()
 	T.eq(Count(NS.cdb.relationships.players), 1, "il clic dell'utente lo aggiunge")
 	T.ok(R:Get("player", "Aldric-Stormrage") or R:Get("player", "Brenna-Stormrage"), "è proprio uno dei due")
-	local x = {}
-	for _, b in ipairs(Buttons()) do if b:GetText() == "x" then table.insert(x, b) end end
-	x[1]:Click()
+	rf.peopleTable:VisibleRows()[1].dismiss:Click()
 	T.eq(Count(R.candidates), 0, "x scarta la proposta")
+	T.ok(rf.peopleTable.empty:IsShown(), "nessuna proposta: la tabella lo dice")
 	-- aggiunta di un nome scritto
-	local boxes = Boxes()
-	boxes[2]:TypeEnter("Dara-Stormrage")
+	rf.addBox:TypeEnter("Dara-Stormrage")
 	T.ok(R:Get("player", "Dara-Stormrage") ~= nil, "un nome scritto dall'utente")
+	T.ok(rf.addBox:GetText() == "" and rf.addSaid:GetText() == "", "e il campo si svuota")
+	-- #507: un nome che non si può aggiungere: il motivo resta sulla pagina, non solo in chat
+	rf.addBox:TypeEnter("Dara-Stormrage")
+	T.ok(rf.addSaid:GetText():find(NS:L("rel_exists", "Dara-Stormrage"), 1, true) ~= nil, "già in lista: " .. rf.addSaid:GetText())
+	local me = UnitName("player")
+	rf.addBox:TypeEnter(me)
+	T.ok(rf.addSaid:GetText():find(NS:L("rel_why_self"), 1, true) ~= nil and rf.addBox:GetText() == me, "il proprio nome: il motivo, e il nome resta da correggere")
+	rf.addBox.scripts.OnTextChanged(rf.addBox, true)
+	T.eq(rf.addSaid:GetText(), "", "mentre lo si corregge il motivo se ne va")
 	-- opzioni
 	RelationsFrame:ShowView("options")   -- U1 (#172): le opzioni hanno una scheda loro
 	T.eq(RelationsFrame:CurrentView(), "options", "vista opzioni")
-	local b = ButtonWithText("Registra da solo")
-	T.ok(b ~= nil and b:GetText():find(NS:L("off"), 1, true), "opzione spenta di base")
-	b:Click()
-	T.eq(NS.db.relations.autoRegisterPlayers, true, "il pulsante la accende")
-	ButtonWithText("Registra da solo"):Click()
+	local auto = Option("autoRegisterPlayers")
+	T.ok(auto.label:GetText() == "Registra da solo" and auto.switch.word:GetText() == NS:L("off") and not auto.switch:IsOn(), "opzione spenta di base")
+	auto.switch:Click()
+	T.ok(NS.db.relations.autoRegisterPlayers == true and auto.switch:IsOn() and auto.switch.word:GetText() == NS:L("on"), "l'interruttore la accende, e lo dice a parole (#493)")
+	auto.switch:Click()
 	T.eq(NS.db.relations.autoRegisterPlayers, false, "e la spegne")
-	ButtonWithText("Asse attrazione"):Click()
+	Option("attraction").switch:Click()
 	T.eq(NS.db.relations.attraction, true, "asse attrazione")
-	ButtonWithText("Asse attrazione"):Click()
+	Option("attraction").switch:Click()
 	-- privacy dichiarata
 	T.ok(#Texts(function(t) return t:find("whisper", 1, true) end) >= 1, "la finestra dichiara che non legge chat né whisper")
 	RelationsFrame:Close()
+end)
+
+T.run("#371: the list stays where it was through a refresh and after a person's page, and goes to its top for another filter", function()
+	Fresh()
+	for i = 1, 40 do Person(("Amico%02d-Stormrage"):format(i), { familiarity = i }) end
+	RelationsFrame:Open("list")
+	local f = _G[ROOT]
+	local tbl = f.listTable
+	local function Top() return tbl:VisibleRows()[1].data.key end
+	T.ok(#tbl:VisibleRows() < 40 and tbl.bar:IsShown(), "more rows than it shows: a bar says so (#498)")
+	tbl:SetOffset(7)
+	local top = Top()
+	R:SetNote("player", "Amico01-Stormrage", "una nota")
+	R:Changed()
+	RelationsFrame:Refresh()
+	T.eq(Top(), top, "a change leaves the list where it is")
+	tbl:VisibleRows()[3]:Click()
+	T.eq(RelationsFrame:CurrentView(), "detail", "a person's page")
+	f.dBack:Click()
+	T.ok(RelationsFrame:CurrentView() == "list" and Top() == top, "and back: the same rows")
+	f.kindRow.chips.player:Click()
+	T.eq(tbl.offset, 0, "another filter: from the top")
+	f.kindRow.chips.all:Click()
+	RelationsFrame:Close()
+end)
+
+T.run("UI-AC2: the wheel scrolls a person's page, a refused choice is drawn back, a question and a menu take the keyboard", function()
+	Fresh()
+	local key = Person("Zeno-Stormrage", { trust = 20 })
+	RelationsFrame:Open({ kind = "player", key = key })
+	local f = _G[ROOT]
+	for _, s in ipairs(Under(ROOT, function(w) return rawget(w, "fillBar") ~= nil end)) do
+		T.ok(s._s.wheel == false, "a slider lets the wheel go on to the page")
+	end
+	-- a choice that cannot be saved does not stay on screen
+	NS.db.modules.relations = false
+	f.dLabel:Choose(R:LabelIds()[1])
+	T.eq(f.dLabel:Selected(), "auto", "the label refused: the saved one again")
+	f.dFeelings[1]:Choose("trust")
+	T.eq(f.dFeelings[1]:Selected(), "none", "and the feeling")
+	NS.db.modules.relations = true
+	-- a draft in the note is saved when the question opens, and the keys are the question's
+	RelationsFrame:Refresh()
+	f.dNote:SetFocus()
+	f.dNote:SetText("una bozza")
+	ButtonWithText("Rimuovi la persona"):Click()
+	T.ok(not f.dNote:HasFocus() and R:Get("player", key).user.note == "una bozza", "the question takes the keyboard, the draft is saved")
+	f.dialog.cancel:Click()
+	f.dTags:SetFocus()
+	f.dTags:SetText("gilda")
+	f.dTraits.role:Click()
+	T.ok(not f.dTags:HasFocus() and R:Get("player", key).user.tags[1] == "gilda" and f.dTraits.role:IsOpen(), "so does a menu")
+	RelationsFrame:Close()
+	T.ok(not f.dTraits.role:IsOpen(), "and it closes with its window")
 end)
 
 T.run("accesso dal diario", function()
@@ -1348,29 +1425,10 @@ local function Describe(r)
 	return ("%s '%s' [%d,%d %d,%d]"):format(r.w.kind, tostring(r.w:GetText()), r.l, r.t, r.r, r.b)
 end
 
--- every shown widget of the window lies inside it, no two overlap, and every button label fits its button
-local function CheckLayout(where, maxHeight)
+local function CheckLayout(where)
 	local frame = _G[ROOT]
-	T.ok(frame:GetHeight() <= (maxHeight or 680), where .. ": at most " .. (maxHeight or 680) .. " units tall (" .. frame:GetHeight() .. ")")
-	local rects = {}
-	for _, w in ipairs(frame.children) do
-		if w:IsShown() and w.kind ~= "Texture" then
-			local r = Rect(w, frame)
-			if r then table.insert(rects, r) end
-		end
-	end
-	local bad = {}
-	for i, a in ipairs(rects) do
-		if a.l < 0 or a.r > frame:GetWidth() or a.t > 0 or a.b < -frame:GetHeight() then table.insert(bad, "outside: " .. Describe(a)) end
-		for j = i + 1, #rects do
-			local b = rects[j]
-			if a.l < b.r and b.l < a.r and a.b < b.t and b.b < a.t then table.insert(bad, Describe(a) .. " over " .. Describe(b)) end
-		end
-		if a.w.kind == "Button" and a.w:GetText() ~= "" and LabelUnits(a.w:GetText()) + 12 > a.w:GetWidth() then
-			table.insert(bad, "label wider than its button: " .. Describe(a))
-		end
-	end
-	T.eq(table.concat(bad, "; "), "", where .. ": nothing outside, nothing overlapping, no label overflowing")
+	T.eq(table.concat(LAYOUT(frame), "; "), "", where .. ": nothing outside, nothing over another, no words cut")
+	T.ok(frame:GetHeight() <= 680, where .. ": at most 680 units tall")
 end
 
 T.run("U1 #171, UI-5: the list rows are the table's rows, which own their cells", function()
@@ -1426,25 +1484,27 @@ T.run("U1 #172 #179 #180: every view fits 680 units, nothing overlaps, labels fi
 		CheckLayout(lang .. " people")
 		RelationsFrame:Open("options")
 		CheckLayout(lang .. " options")
-		-- the shared list waiting for its confirmation: the warning comes after the privacy note, not over a button
-		ButtonWithText(NS:L("rel_opt_share")):Click()
-		T.ok(R:ShareArmed(), lang .. ": the shared list waits for a second click")
+		-- the shared list waiting for its confirmation: the warning is under its switch, over the notes
+		local share = Option("sharePlayers").switch
+		share:Click()
+		T.ok(R:ShareArmed() and not share:IsOn(), lang .. ": the shared list waits for a second click, the switch is off")
+		T.eq(share.word:GetText(), NS:L("consent_off_reading"), lang .. ": and its words say what it waits for")
 		local frame = _G[ROOT]
 		T.ok(frame.warning:IsShown() and frame.warning:GetText():find(NS:L("consent_share_text"):sub(1, 30), 1, true) ~= nil, lang .. ": the warning is on screen")
-		local p = frame.warning._s.points[1]
-		T.ok(p[2] == frame.privacy and p[3] == "BOTTOMLEFT", lang .. ": laid out under the privacy note, top-down")
 		CheckLayout(lang .. " options, share armed")
-		ButtonWithText(NS:L("rel_opt_share")):Click()
+		share:Click()
 		T.ok(not R:Sharing(), lang .. ": a second click right away does not pass")
 		ADVANCE(NS.Consent.MIN_DELAY + 0.5)
-		ButtonWithText(NS:L("rel_opt_share")):Click()
-		T.ok(R:Sharing(), lang .. ": on")
+		T.eq(share.word:GetText(), NS:L("consent_off_ready"), lang .. ": then they ask for the second click")
+		CheckLayout(lang .. " options, share to confirm")
+		share:Click()
+		T.ok(R:Sharing() and share:IsOn(), lang .. ": on")
 		T.ok(not frame.warning:IsShown(), lang .. ": the warning goes away")
 		RelationsFrame:Open({ kind = "player", key = key })
-		T.ok(ButtonWithText(NS:L("rel_scope_btn_character")) ~= nil, lang .. ": the scope button is there")
+		T.ok(frame.dScope:IsShown() and frame.dScope:GetText() == NS:L("rel_scope_btn_character"), lang .. ": whose choices count is there")
 		CheckLayout(lang .. " player detail")
-		ButtonWithText(NS:L("rel_forget")):Click(); ButtonWithText(NS:L("rel_delete")):Click()
-		CheckLayout(lang .. " player detail, both actions armed")
+		frame.page:SetOffset(9999)
+		CheckLayout(lang .. " player detail, its end")
 		RelationsFrame:Open({ kind = "npc", key = 1234 })
 		CheckLayout(lang .. " NPC detail")
 		R:StopSharing()
@@ -1454,88 +1514,53 @@ T.run("U1 #172 #179 #180: every view fits 680 units, nothing overlaps, labels fi
 end)
 
 -- #182: the views lie under the tabs and the tabs under the intro, measured with GetStringHeight(): an intro of more
--- lines pushes everything down and the window grows, instead of the intro running into the tabs
-T.run("U1 #182: a longer intro pushes the tabs and the views down and the window grows", function()
+-- lines pushes everything down, instead of running into the tabs; a list is shorter, a page scrolls
+T.run("U1 #182: a longer intro pushes the tabs and the views down", function()
 	Fresh()
 	NS.db.locale = "en"
 	local key = Person("Aldric-Stormrage", { trust = 55, affection = 45, familiarity = 50 })
 	Person("Zeno-Stormrage", { familiarity = 30 })
-	local function IntroBottomAndTabs()
-		local frame = _G[ROOT]
-		local intro = Rect(frame.intro, frame)
-		local tabY = frame.tabBar._s.points[#frame.tabBar._s.points][3]
-		return frame, intro, tabY
-	end
-	-- the usual intro: two lines, the tabs where they have always been
 	RelationsFrame:Open("list")
-	local frame, intro, tabY = IntroBottomAndTabs()
-	T.eq(tabY, -84, "two lines: the tabs at -84")
-	T.eq(frame:GetHeight(), 680, "and the window at 680")
-	local kindY = frame.kindSeg._s.points[#frame.kindSeg._s.points][3]
-	-- a longer one, from a translation or a larger font: five lines
+	local frame = _G[ROOT]
+	local function Order(view)
+		T.ok(frame.tabBar:GetTop() <= frame.intro:GetBottom(), view .. ": the tabs are under the intro")
+		T.ok(frame.views[view]:GetTop() <= frame.tabBar:GetBottom(), view .. ": the view is under the tabs")
+		CheckLayout(view)
+	end
+	Order("list")
+	local top = frame.views.list:GetTop()
 	local saved = NS.languages.en.ui.rel_intro
 	NS.languages.en.ui.rel_intro = saved .. " " .. saved
 	for _, view in ipairs({ "list", "people", "options" }) do
 		RelationsFrame:Open(view)
-		frame, intro, tabY = IntroBottomAndTabs()
-		local lines = math.ceil(intro.t - intro.b) / 14
-		T.ok(lines >= 3, view .. ": the intro takes " .. lines .. " lines")
-		T.ok(tabY <= intro.b, view .. (": the tabs (%d) start under the intro (%d)"):format(tabY, intro.b))
-		T.ok(frame:GetHeight() > 680, view .. ": the window grew to " .. frame:GetHeight())
-		CheckLayout("long intro, " .. view, 760)
+		Order(view)
 	end
-	T.ok(frame.kindSeg._s.points[#frame.kindSeg._s.points][3] < kindY, "the views moved down with the tabs")
+	T.ok(frame.views.list:GetTop() < top, "a longer intro moved them down")
 	RelationsFrame:Open({ kind = "player", key = key })
-	CheckLayout("long intro, detail", 760)
-	RelationsFrame:Close()
+	Order("detail")
 	NS.languages.en.ui.rel_intro = saved
 	RelationsFrame:Open("list")
-	T.eq(frame.tabBar._s.points[#frame.tabBar._s.points][3], -84, "back to a short intro: the tabs return")
-	T.eq(frame:GetHeight(), 680, "and the window")
+	T.eq(frame.views.list:GetTop(), top, "and back")
 	RelationsFrame:Close()
 	NS.db.locale = "it"
 end)
 
-T.run("U1 #180: the longest values fit the detail's buttons, in Italian and English", function()
+T.run("U1 #180: the longest values fit the menus of the detail, in Italian and English", function()
 	Fresh()
 	local key = Person("Zeno-Stormrage", { familiarity = 30 })
-	RelationsFrame:Open({ kind = "player", key = key })
-	local frame = _G[ROOT]
-	local traitW, labelW = frame.dTraitBtns.role:GetWidth(), frame.dLabelBtn:GetWidth()
-	local feel1W, feel2W, presetW = frame.dFeeling1:GetWidth(), frame.dFeeling2:GetWidth(), frame.dPreset:GetWidth()
-	local optionW = frame.options[1].button:GetWidth()
 	for _, lang in ipairs({ "it", "en" }) do
 		NS.db.locale = lang
+		RelationsFrame:Open({ kind = "player", key = key })
+		local frame = _G[ROOT]
 		local bad = {}
-		local function Fits(text, width)
-			if LabelUnits(text) + 12 > width then table.insert(bad, ("'%s' (%d) in %d"):format(text, LabelUnits(text), width)) end
-		end
-		for trait, def in pairs(NS.Traits.defs) do
-			if frame.dTraitBtns[trait] then
-				for _, v in ipairs(def.values) do
-					Fits(NS.Traits.Name(trait) .. ": " .. NS.Traits.ValueName(trait, v) .. " (" .. NS:L("rel_trait_auto") .. ")", traitW)
-				end
+		local menus = { frame.dLabel, frame.dFeelings[1], frame.dFeelings[2] }
+		for _, sel in pairs(frame.dTraits) do table.insert(menus, sel) end
+		for _, sel in ipairs(menus) do
+			for _, c in ipairs(sel.choices) do
+				if LabelUnits(c.text) + 12 + 32 > sel:GetWidth() then table.insert(bad, ("'%s' in %d"):format(c.text, sel:GetWidth())) end
 			end
 		end
-		for _, id in ipairs(R:LabelIds()) do
-			for _, sex in ipairs({ "male", "female" }) do
-				Fits(NS:L("rel_label_auto", R:LabelName(id, sex)), labelW)
-				Fits(NS:L("rel_label_set", R:LabelName(id, sex)), labelW)
-			end
-		end
-		for id in pairs(R.feelingById) do
-			Fits(NS:L("rel_feeling_btn", R:FeelingName(id)), feel1W)
-			Fits(NS:L("rel_feeling_btn2", R:FeelingName(id)), feel2W)
-		end
-		Fits(NS:L("rel_feeling_preset"), presetW)
-		for _, o in ipairs(frame.options) do
-			Fits(NS:L(o.text) .. ": " .. NS:L("off"), optionW)
-			Fits(NS:L(o.text) .. ": " .. NS:L("on"), optionW)
-		end
-		for _, state in ipairs({ "consent_off_reading", "consent_off_ready" }) do
-			Fits(NS:L("rel_opt_share") .. ": " .. NS:L(state), optionW)
-		end
-		T.eq(table.concat(bad, "; "), "", lang .. ": every value fits")
+		T.eq(table.concat(bad, "; "), "", lang .. ": every value fits its field")
 	end
 	NS.db.locale = "it"
 	RelationsFrame:Close()
@@ -1548,13 +1573,13 @@ T.run("U1 #184: the boxes save when they lose focus, to the person they were ope
 	local zeno = Person("Zeno-Stormrage", { familiarity = 30 })
 	local aldo = Person("Aldo-Stormrage", { familiarity = 10 })
 	local function Focus(box, text)
-		box:SetFocus(); box.scripts.OnEditFocusGained(box)
+		box:SetFocus()
 		box:SetText(text)
 	end
-	local function Lose(box) box:ClearFocus(); box.scripts.OnEditFocusLost(box) end
+	local function Lose(box) box:ClearFocus() end
 	RelationsFrame:Open({ kind = "player", key = zeno })
-	local boxes = Boxes()
-	local search, custom, note, tags = boxes[1], boxes[3], boxes[4], boxes[5]
+	local rf = _G[ROOT]
+	local search, custom, note, tags = rf.search, rf.dCustom, rf.dNote, rf.dTags
 	-- a draft survives a redraw and goes to its person when another one is opened (the journal's "...")
 	Focus(note, "Draft for Zeno")
 	R:SetAxis("player", zeno, "trust", 20)
@@ -1579,8 +1604,7 @@ T.run("U1 #184: the boxes save when they lose focus, to the person they were ope
 	T.eq(R:Get("player", aldo).user.label, "brother in arms", "Esc saves nothing")
 	T.eq(custom:GetText(), "brother in arms", "and shows the saved text")
 	-- an untouched box writes nothing: leaving the empty label box does not clear a label chosen from the list
-	R:SetLabel("player", aldo, nil)
-	R:CycleLabel("player", aldo)
+	R:SetLabel("player", aldo, R:LabelIds()[1])
 	local chosen = R:Get("player", aldo).user.label
 	T.ok(chosen ~= nil and R.labelById[chosen] ~= nil, "a label from the list")
 	T.eq(custom:GetText(), "", "the box is empty")
@@ -1620,33 +1644,32 @@ T.run("#37: tratti e ruolo dell'interlocutore dal dettaglio, consenso TRP3 nelle
 	RelationsFrame:Open()
 	T.ok(RelationsFrame:SelectSubject("player", zeno), "dettaglio")
 	T.eq(#Texts(function(t) return t:find("Come lo vedi", 1, true) end), 1, "titolo della sezione")
-	local role = ButtonWithText("Ruolo: ")
-	local temperament = ButtonWithText("Temperamento: ")
-	T.ok(role and temperament and ButtonWithText("Morale: ") and ButtonWithText("Obiettivi: ") and ButtonWithText("Modo di parlare: "),
-		"un selettore per ogni tratto e per il ruolo")
-	T.eq(role:GetText(), "Ruolo: non so", "all'inizio: non so")
-	role:Click()
-	T.eq(R:Get("player", zeno).user.role, "innkeeper", "primo clic: il primo ruolo")
+	local sees = _G[ROOT].dTraits
+	for _, trait in ipairs({ "role", "temperament", "morality", "goals", "speech" }) do
+		T.ok(sees[trait] ~= nil and _G[ROOT].dTraitTitles[trait]:GetText() == NS.Traits.Name(trait), "un menu per " .. trait)
+	end
+	T.eq(sees.role:GetText(), "non so", "all'inizio: non so")
+	T.ok(sees.role:Choose("innkeeper"), "un ruolo")
+	T.eq(R:Get("player", zeno).user.role, "innkeeper", "scritto")
 	T.eq(R:Get("player", zeno).user.roleSource, "user", "scelto dall'utente")
-	T.eq(ButtonWithText("Ruolo: "):GetText(), "Ruolo: Locandiere", "il pulsante mostra il valore")
-	for _ = 1, #I.ROLES - 1 do ButtonWithText("Ruolo: "):Click() end
-	T.eq(R:Get("player", zeno).user.role, I.ROLES[#I.ROLES], "gira fino all'ultimo ruolo")
-	ButtonWithText("Ruolo: "):Click()
+	T.eq(sees.role:GetText(), "Locandiere", "il campo mostra il valore")
+	for _, role in ipairs(I.ROLES) do T.ok(sees.role:Choose(role), "il ruolo " .. role .. " è nel menu") end
+	sees.role:Choose("unknown")
 	T.eq(R:Get("player", zeno).user.role, nil, "poi torna a non so")
-	temperament:Click()
 	local first = NS.Traits.defs.temperament.values[1]
+	sees.temperament:Choose(first)
 	T.eq(R:Get("player", zeno).user.traits.temperament, first, "temperamento")
 	T.eq(NS.Interlocutor:GetUserTrait("player", zeno, "temperament"), first, "GetUserTrait")
 	-- il valore scelto arriva nel profilo dell'interlocutore (fonte 1)
 	P.target = nil
-	for _ = 1, #NS.Traits.defs.temperament.values do ButtonWithText("Temperamento: "):Click() end
+	sees.temperament:Choose("unknown")
 	T.eq(R:Get("player", zeno).user.traits, nil, "tornato a non so: nessun tratto salvato")
 	-- dato scritto da una versione più nuova: non si cambia
 	R.readOnly = true
-	T.eq(I:CycleTrait("player", zeno, "speech"), false, "in sola lettura non si scrive")
+	T.eq(I:SetTrait("player", zeno, "speech", NS.Traits.defs.speech.values[1]), false, "in sola lettura non si scrive")
 	R.readOnly = false
-	T.eq(I:CycleTrait("player", "Nessuno-Stormrage", "speech"), false, "persona non in lista")
-	T.eq(I:CycleTrait("player", zeno, "inesistente"), false, "tratto sconosciuto")
+	T.eq(I:SetTrait("player", "Nessuno-Stormrage", "speech", NS.Traits.defs.speech.values[1]), false, "persona non in lista")
+	T.eq(I:SetTrait("player", zeno, "inesistente", "x"), false, "tratto sconosciuto")
 	RelationsFrame:Close()
 
 	-- consenso a leggere il Total RP 3 degli altri: spento di base, nelle impostazioni e con il comando
@@ -1654,9 +1677,9 @@ T.run("#37: tratti e ruolo dell'interlocutore dal dettaglio, consenso TRP3 nelle
 	for _, w in ipairs(FindWidgets(function(w) return w.name == NS.name and w.scripts.OnShow end)) do w.scripts.OnShow() end
 	-- #187: the control next to its label, under Privacy
 	T.eq(NS.SettingsFrame:Row("opt_trp3_others").label:GetText(), "Total RP 3 degli altri", "the label of the row")
-	local row = NS.SettingsFrame:Row("opt_trp3_others").button
+	local row = NS.SettingsFrame:Row("opt_trp3_others").switch
 	T.ok(row ~= nil, "la riga è nel pannello delle impostazioni")
-	T.ok(row:GetText():find(NS:L("off"), 1, true), "mostra lo stato: spento")
+	T.ok(row.word:GetText():find(NS:L("off"), 1, true), "mostra lo stato: spento")
 	SENT = {}
 	row:Click()
 	T.eq(NS.db.interlocutor.trp3Others, false, "il primo clic chiede soltanto (#178)")

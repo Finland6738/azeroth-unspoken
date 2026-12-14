@@ -35,11 +35,20 @@ local function Cell(name, l, r, t, b)
 		tostring(Tp) .. "," .. tostring(B))
 end
 
-T.run("IconCoords gives the cell of an icon of the 16-per-row sheet", function()
-	T.eq(#A.icons, 49, "49 icons (UI-1, the emote wheel of ADR 0059, the Share of ADR 0060)")
-	Cell("share", 0, 1 / 16, 3 / 16, 4 / 16)
-	Cell("chevron", 0, 1 / 16, 0, 1 / 16)
-	Cell("info", 0, 1 / 16, 1 / 16, 2 / 16)
-	Cell("scroll", 11 / 16, 12 / 16, 2 / 16, 3 / 16)
+T.run("UI-AC2: IconCoords gives the cell of a glyph of the atlas, filled and outlined", function()
+	T.eq(#A.glyphs, 68, "68 outlined glyphs")
+	T.eq(#A.filled, 28, "28 of them filled too")
+	local seen = {}
+	for _, name in ipairs(A.glyphs) do
+		T.ok(not seen[name], "once in the list: " .. name)
+		seen[name] = true
+		local l, r, t, b = A.IconCoords(name)
+		T.ok(l and l >= 0 and r <= 1 and l < r and t >= 0 and b <= 1 and t < b, "a cell inside the atlas: " .. name)
+	end
+	for _, name in ipairs(A.filled) do
+		T.ok(seen[name], "a filled glyph has its outline: " .. name)
+		T.ok(table.concat({ A.IconCoords(name, true) }, ",") ~= table.concat({ A.IconCoords(name) }, ","), "another cell: " .. name)
+	end
+	T.eq(table.concat({ A.IconCoords("close", true) }, ","), table.concat({ A.IconCoords("close") }, ","), "no filled glyph: the outlined one")
 	T.eq(A.IconCoords("no_such_icon"), nil, "an unknown icon has no cell")
 end)

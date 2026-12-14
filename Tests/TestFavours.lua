@@ -585,9 +585,9 @@ T.run("the Relationships window and the detail command show the nickname and the
 			local opt
 			for _, o in ipairs(_G[ROOT].options) do if o.key == key then opt = o end end
 			T.ok(opt ~= nil, lang .. ": an option for " .. key)
-			opt.button:Click()
+			opt.switch:Click()
 			T.eq(NS.db.relations[key], false, lang .. ": " .. key .. " off with a click")
-			opt.button:Click()
+			opt.switch:Click()
 			T.eq(NS.db.relations[key], true, lang .. ": on again")
 		end
 		RelationsFrame:Close()

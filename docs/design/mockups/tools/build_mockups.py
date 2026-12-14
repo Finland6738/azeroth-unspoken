@@ -292,7 +292,7 @@ def act(*keys):
 
 
 KD = ("act_keep", "act_delete")
-BACK = (L("en", "arc_back"), "", act("act_go"))   # the first row of a story or a piece: back to the list
+BACK = (L("en", "arc_tip_back"), "", act("act_go"))   # the first row of a story or a piece: back to the list
 SAMPLE_MEMORIES = [
     (LETTER, "2026-11-01 19:02", act(*KD)),
     (L("en", "rel_mem_level_up", "Bram Ashcombe"), "2026-10-31 21:40", act(*KD)),
@@ -421,15 +421,15 @@ REL_ROWS = [("Torvan", "player", "friend", "Friend (34)", "2026-10-30", 27, "ok"
 R_ = lambda key, *a: L("en", key, *a)  # noqa: E731
 PLAYER_DETAIL = {
     "name": "Torvan", "summary": R_("rel_kind_player") + " · friend · Friend (34)", "axes": [62, 40, 25, 45, 0, 20],
-    "label_btn": R_("rel_label_set", "friend"), "feeling1": R_("rel_feeling_btn", "trust"),
-    "feeling2": R_("rel_feeling_btn2", "gratitude"), "note": "Owes me a drink since the Westfall road.", "tags": "westfall, archer",
+    "label_btn": "Chosen: friend", "feeling1": "Feeling: trust",
+    "feeling2": "and: gratitude", "note": "Owes me a drink since the Westfall road.", "tags": "westfall, archer",
     "traits": ["Role: unknown", "Temperament: Cheerful", "Morality: unknown", "Goals: Freedom", "Way of speaking: Plain (automatic)"],
     "seen_line": "First recorded: 2026-09-14. Last seen: 2026-10-30. Fought together 12, group 9, trade 3.",
     "seen_facts": "2026-10-30  fought together  (Duskwood)\n2026-10-30  group  (Duskwood)\n2026-10-27  trade  (Darkshire)",
 }
 NPC_DETAIL = dict(PLAYER_DETAIL, name="Bram Ashcombe", summary=R_("rel_kind_npc") + " · friend · Friend (41)",
                   axes=[72, 45, 30, 50, 0, 20], label_btn=R_("rel_label_auto", "friend"),
-                  feeling1=R_("rel_feeling_btn", R_("rel_feeling_none")), feeling2=R_("rel_feeling_btn2", R_("rel_feeling_none")),
+                  feeling1="Feeling: none", feeling2="and: none",
                   note="", tags="",
                   traits=["Role: Innkeeper (automatic)", "Temperament: Cheerful", "Morality: unknown", "Goals: Profit",
                           "Way of speaking: Warm"],

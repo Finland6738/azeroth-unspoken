@@ -535,9 +535,9 @@ T.run("the window, the detail, the export and the option", function()
 		local opt
 		for _, o in ipairs(_G[ROOT].options) do if o.key == "localNotices" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the town notices")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.localNotices, false, lang .. ": off with a click")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.localNotices, true, lang .. ": on again")
 		RelationsFrame:Close()
 		local export = R:ExportText()

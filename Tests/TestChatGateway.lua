@@ -69,11 +69,8 @@ T.run("predefiniti e modalità", function()
 	T.ok(Gateway:SetMode("preview", { confirmAuto = true }) and not NS.db.output.autoPublicSay,
 		"confirmAuto vale solo per AUTO: le altre modalità lo spengono")
 	Gateway:SetMode("PRIVATE")
-	Gateway:CycleMode(); T.eq(Gateway:GetMode(), "PREVIEW", "ciclo 1")
-	Gateway:CycleMode(); T.eq(Gateway:GetMode(), "CONFIRM_TO_SEND", "ciclo 2")
-	Gateway:CycleMode(); T.eq(Gateway:GetMode(), "PRIVATE", "ciclo 3: l'invio automatico non è nel giro")
 	Gateway:SetMode("auto", { confirmAuto = true })
-	Gateway:CycleMode(); T.eq(Gateway:GetMode(), "PRIVATE", "da AUTO si torna a PRIVATE")
+	T.ok(Gateway:SetMode("PRIVATE") and Gateway:GetMode() == "PRIVATE", "da AUTO si torna a PRIVATE")
 	T.ok(not NS.db.output.autoPublicSay, "e il consenso si spegne")
 	NS.db.modules.publicChat = false
 	NS.db.chat.mode = "CONFIRM_TO_SEND"
@@ -1266,7 +1263,7 @@ T.run("#185: a blocked automatic send turns the session to confirm to send, and 
 	T.eq(#Public(), 1, "the speak key sends it")
 	-- the settings row says it
 	NS.SettingsFrame.panel:Refresh()
-	T.eq(NS.SettingsFrame:Row("opt_auto").button:GetText(), NS:L("consent_auto_fallback"), "the settings row")
+	T.eq(NS.SettingsFrame:Row("opt_auto").text:GetText(), NS:L("consent_auto_fallback"), "the settings row")
 	-- choosing automatic sending again ends the fallback
 	ADVANCE(10)
 	Auto()

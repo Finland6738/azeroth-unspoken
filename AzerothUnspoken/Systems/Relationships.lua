@@ -3819,28 +3819,6 @@ function R:SetLabel(kind, key, text)
 	return true
 end
 
----Passa all'etichetta successiva: automatica → una per una → automatica.
----@param kind AURelationKind
----@param key integer|string
----@return string? now l'etichetta scelta (nil = automatica)
-function R:CycleLabel(kind, key)
-	local rec, user = Edit(self, kind, key)
-	if not rec then return nil end
-	local ids = self:LabelIds()
-	local cur = user.label
-	local nextId
-	if cur == nil or not self.labelById[cur] then
-		nextId = ids[1]
-	else
-		for i, id in ipairs(ids) do
-			if id == cur then nextId = ids[i + 1]; break end
-		end
-	end
-	user.label = nextId
-	self:Changed()
-	return nextId
-end
-
 ---@param kind AURelationKind
 ---@param key integer|string
 ---@param text? string
@@ -3886,34 +3864,6 @@ function R:SetFeelings(kind, key, list)
 	user.feeling = clean
 	self:Changed()
 	return true
-end
-
----Cycles the feeling in one slot (1 or 2): none, then each feeling in turn, then none again. Slot 2 needs slot 1.
----@param kind AURelationKind
----@param key integer|string
----@param slot 1|2
----@return string? now the feeling of that slot (nil = none)
-function R:CycleFeeling(kind, key, slot)
-	local rec, user = Edit(self, kind, key)
-	if not rec then return nil end
-	local cur = {}
-	for _, id in ipairs(user.feeling or EMPTY) do table.insert(cur, id) end
-	slot = slot == 2 and 2 or 1
-	if slot == 2 and #cur == 0 then return nil end
-	local ids = {}
-	for _, f in ipairs(self.feelings) do
-		if f.id ~= cur[slot == 1 and 2 or 1] then table.insert(ids, f.id) end
-	end
-	local nextId
-	local at
-	for i, id in ipairs(ids) do if id == cur[slot] then at = i end end
-	nextId = ids[(at or 0) + 1]
-	cur[slot] = nextId
-	if slot == 1 and not nextId then cur = {} end
-	if slot == 2 and not nextId then cur[2] = nil end
-	user.feeling = CleanFeelings(cur)
-	self:Changed()
-	return nextId
 end
 
 ---The preset of the axes for the person's first feeling: the typical level of that feeling, raised only where the

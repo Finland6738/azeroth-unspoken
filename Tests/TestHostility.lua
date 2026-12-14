@@ -652,13 +652,13 @@ T.run("hostility: the window, the detail and the option", function()
 		local opt
 		for _, o in ipairs(_G[ROOT].options) do if o.key == "eternalGrudge" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the eternal grudge")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.eternalGrudge, false, lang .. ": off with a click")
 		RelationsFrame:Open({ kind = "npc", key = 70501 })
 		T.ok(_G[ROOT].dSeenFacts:GetText():find(NS:L("rel_grudge_grace", R.config.hostility.grudge.graceDays), 1, true) ~= nil,
 			lang .. ": the grace days")
 		RelationsFrame:Open("options")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.eternalGrudge, true, lang .. ": on again")
 		local found
 		for _, o in ipairs(_G[ROOT].options) do if o.key == "hostilityNotices" then found = o end end

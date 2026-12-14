@@ -306,7 +306,7 @@ T.run("the window: two sections, and 'Forget observations' is not 'Remove person
 	T.ok(_G[ROOT].dialog:IsShown() and _G[ROOT].dialog.title:GetText() == "Dimenticare le osservazioni?", "the question")
 	_G[ROOT].dialog.confirm:Click()
 	T.eq(Rec(key).seen.count, 0, "Confirm forgets the observations")
-	T.eq(_G[ROOT].toast:Message(), "Osservazioni dimenticate.", "and a Toast says so")
+	T.eq(_G[ROOT].snackbar:Message(), "Osservazioni dimenticate.", "and a Toast says so")
 	T.ok(Count(Rec(key).seen.kinds) == 0 and #Rec(key).seen.facts == 0, "kinds and facts too")
 	T.ok(Rec(key).user.note == "My note" and Rec(key).user.axes.trust == 55 and Rec(key).user.feeling[1] == "liking", "everything the user chose is still there")
 	T.ok(Texts():find("Ancora nulla di osservato", 1, true), "the window says nothing was observed yet")
@@ -512,11 +512,11 @@ T.run("feelings in words and the ally label", function()
 	T.eq(NS:BuildContext().relation, "ally", "the user chooses it")
 	T.eq(NS.Gateway:PickRecord("relation_player", NS:BuildContext(Subject(key))) ~= nil, true, "and the relation_player lines can use it")
 	T.ok(Engine.Match({ relation = "ally" }, NS:BuildContext()), "the relation condition accepts ally")
-	-- cycling the label reaches ally
+	-- the menu of the labels has ally
 	R:SetLabel("player", key, nil)
-	local reached = false
-	for _ = 1, #R:LabelIds() do if R:CycleLabel("player", key) == "ally" then reached = true end end
-	T.ok(reached, "the label button reaches ally")
+	RelationsFrame:Open({ kind = "player", key = key })
+	T.ok(_G[ROOT].dLabel:Choose("ally") and Rec(key).user.label == "ally", "the label menu reaches ally in one click (#491)")
+	RelationsFrame:Close()
 end)
 
 T.run("the preset of the axes is offered, never applied by itself", function()
@@ -549,12 +549,14 @@ T.run("the preset of the axes is offered, never applied by itself", function()
 		R:SetFeelings("player", k2, { id }); R:ApplyFeelingPreset("player", k2)
 		T.eq(R:Resolve("player", Rec(k2)).derived, label, id .. " preset gives the label " .. label)
 	end
-	-- cycling the feeling slots
-	local k3 = Person("Cycler-Stormrage")
-	T.eq(R:CycleFeeling("player", k3, 2), nil, "the second slot needs the first")
-	T.eq(R:CycleFeeling("player", k3, 1), "trust", "slot 1: trust")
-	T.eq(R:CycleFeeling("player", k3, 2), "liking", "slot 2: the next one that is not slot 1")
-	for _ = 1, 8 do R:CycleFeeling("player", k3, 1) end
+	-- the two menus of the detail
+	local k3 = Person("Chooser-Stormrage")
+	RelationsFrame:Open({ kind = "player", key = k3 })
+	local slots = _G[ROOT].dFeelings
+	T.ok(not slots[2]:IsEnabled(), "the second slot needs the first")
+	for _, f in ipairs(R.feelings) do T.ok(slots[1]:Choose(f.id), "slot 1: " .. f.id) end
+	for _, f in ipairs(R.feelings) do T.eq(slots[2]:Choose(f.id), f.id ~= Rec(k3).user.feeling[1], "slot 2: " .. f.id) end
+	RelationsFrame:Close()
 	T.ok(Rec(k3).user.feeling == nil or Rec(k3).user.feeling[1] ~= Rec(k3).user.feeling[2], "slots never repeat a feeling")
 end)
 

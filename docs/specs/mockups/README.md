@@ -7,8 +7,8 @@
 sizes and anchors of `AzerothUnspoken/UI/`, the 40 tokens of `UI/Theme.lua` (the three themes), the widgets of
 `UI/Widgets.lua` and the texts of the locale files (English and Italian). Nothing has been tried in the game client yet:
 the fonts, the 9-slice shapes, the glows and the animations may look different there. The characters are invented, the
-icons are original drawings, the only pictures are the addon's own logo and the NEBULA community logo (used with its
-owner's permission). No Blizzard art.
+icons are Google's Material Symbols (Apache 2.0, [third-party.md](../../third-party.md)), the only pictures are the addon's own
+logo and the NEBULA community logo (used with its owner's permission). No Blizzard art.
 
 ## How they are made
 
@@ -21,8 +21,11 @@ owner's permission). No Blizzard art.
 - [`tools/mockup_lib.py`](../../../tools/mockup_lib.py) holds the tokens (the same values as `Theme.lua`), the fonts the
   addon ships (Orbitron, Outfit, JetBrains Mono, loaded from `AzerothUnspoken/Media/Fonts/`), the widgets as HTML and CSS
   and `L(lang, key)`, which reads the locale files with the addon's own registration call.
-- The windows are the ones of [`docs/design/mockups/tools/components.py`](../../design/mockups/tools/components.py), the
-  same code that draws the wiki's pictures and the `assets/` gallery.
+- **Since UI-AC2 the windows are not drawn by hand**: [`tools/ui_render.py`](../../../tools/ui_render.py) runs the addon's own Lua in the mock client of the
+  tests, with the real fonts measured, and draws the frames it makes. So the journal, Relationships, the soul window, the guide, Settings,
+  the NPC dialogue and the widgets of the design system are what the code makes.
+- The narrator, the Bard, the emote wheel, the voice marks and the colour-vision page are still the windows of [`docs/design/mockups/tools/components.py`](../../design/mockups/tools/components.py), the
+  same code that draws the wiki's pictures and the `assets/` gallery, until UI-AC4 and UI-AC5.
 - `Tests/check_mockups.py` (part of `Tests/run_tests.py`) fails when a token of the library differs from `Theme.lua`,
   when `docs/design/mockups/mockups.css` is not the one the library writes, when a scene does not build, or when an image
   is missing or left over. `Tests/check_theme_colors.py` fails when a colour is written in `UI/` outside `Theme.lua`.
@@ -36,9 +39,9 @@ The files are named `au-<scene>-<theme>-<lang>.webp` (`au-colour-vision-accord-<
 | ![Illustrative mockup: the tokens, widgets and fonts of the Nebula theme](au-design-system-nebula-en.webp) | ![Illustrative mockup: the tokens, widgets and fonts of the Aurora theme](au-design-system-aurora-en.webp) |
 
 The 40 tokens: the 34 of Azeroth Accord, with the same names and values, and the six voices of the narrator
-(`voice-narrator`, `voice-inner`, `voice-character`, `voice-npc`, `voice-bard`, `voice-romance`, spec section 2.3). The buttons are the six kinds of
-`W.FlatButton` (primary, secondary, ghost, neon, danger, text); the badges are the five tones of `W.Badge`; Orbitron is
-written in capitals only. Italian: [Nebula](au-design-system-nebula-it.webp), [Aurora](au-design-system-aurora-it.webp).
+(`voice-narrator`, `voice-inner`, `voice-character`, `voice-npc`, `voice-bard`, `voice-romance`, spec section 2.3). The buttons are the seven kinds of
+`W.Button` (filled, tonal, outlined, text, quiet, danger, romance), on and not available; the badges are the five tones of `W.Badge`; Orbitron is
+written in capitals only. Italian: [Nebula](au-design-system-nebula-it.webp), [Aurora](au-design-system-aurora-it.webp). In the Accord theme: [English](au-design-system-accord-en.webp), [Italian](au-design-system-accord-it.webp).
 
 ## Every window in both themes
 
@@ -47,6 +50,9 @@ written in capitals only. Italian: [Nebula](au-design-system-nebula-it.webp), [A
 | Narrator box, proposal and speak button | ![Illustrative mockup: the narrator box in Nebula](au-narrator-nebula-en.webp) | ![Illustrative mockup: the narrator box in Aurora](au-narrator-aurora-en.webp) |
 | Journal | ![Illustrative mockup: the journal in Nebula](au-journal-nebula-en.webp) | ![Illustrative mockup: the journal in Aurora](au-journal-aurora-en.webp) |
 | Relationships | ![Illustrative mockup: the relationships list in Nebula](au-relationships-nebula-en.webp) | ![Illustrative mockup: the relationships list in Aurora](au-relationships-aurora-en.webp) |
+| A person, with a menu open | ![Illustrative mockup: a person's page in Nebula, with the menu of the temperament open](au-relationship-person-nebula-en.webp) | ![Illustrative mockup: the same page in Aurora](au-relationship-person-aurora-en.webp) |
+| A section of the journal with nothing in it | ![Illustrative mockup: the empty Flags section in Nebula](au-journal-empty-nebula-en.webp) | ![Illustrative mockup: the empty Flags section in Aurora](au-journal-empty-aurora-en.webp) |
+| A question before something is lost | ![Illustrative mockup: the dialog in Nebula](au-dialog-nebula-en.webp) | ![Illustrative mockup: the dialog in Aurora](au-dialog-aurora-en.webp) |
 | Character soul | ![Illustrative mockup: the character soul in Nebula](au-soul-nebula-en.webp) | ![Illustrative mockup: the character soul in Aurora](au-soul-aurora-en.webp) |
 | First-run guide | ![Illustrative mockup: the first-run guide in Nebula](au-wizard-nebula-en.webp) | ![Illustrative mockup: the first-run guide in Aurora](au-wizard-aurora-en.webp) |
 | Settings > Info | ![Illustrative mockup: the Info section in Nebula, with the dark NEBULA logo](au-settings-info-nebula-en.webp) | ![Illustrative mockup: the Info section in Aurora, with the light NEBULA logo](au-settings-info-aurora-en.webp) |
@@ -62,7 +68,8 @@ A small set; every window in the three themes is step UI-AC5.
 | Scene | Pictures |
 |---|---|
 | The Accord theme | ![Illustrative mockup: the narrator box in the Accord theme](au-narrator-accord-en.webp) ![Illustrative mockup: the journal in the Accord theme](au-journal-accord-en.webp) |
-| Settings > Appearance, with the two choices | ![Illustrative mockup: the Appearance section in Accord](au-settings-look-accord-en.webp) ![Illustrative mockup: the Appearance section in Aurora](au-settings-look-aurora-en.webp) |
+| More windows in Accord (UI-AC2) | ![Illustrative mockup: the Relationships list in Accord](au-relationships-accord-en.webp) ![Illustrative mockup: a person's page in Accord](au-relationship-person-accord-en.webp) ![Illustrative mockup: the soul window in Accord](au-soul-accord-en.webp) ![Illustrative mockup: the dialog in Accord](au-dialog-accord-en.webp) ![Illustrative mockup: an empty section in Accord](au-journal-empty-accord-en.webp) |
+| Settings, with the themes and the colour vision | ![Illustrative mockup: the Appearance section in Accord](au-settings-look-accord-en.webp) ![Illustrative mockup: the Appearance section in Aurora](au-settings-look-aurora-en.webp) |
 | The four marks of the voice | ![Illustrative mockup: bar, small square, large square and band in Accord](au-voice-marks-accord-en.webp) ![Illustrative mockup: the four marks in Aurora](au-voice-marks-aurora-en.webp) |
 | Colour vision: normal, red-green, blue-yellow | ![Illustrative mockup: the states in normal colour vision](au-colour-vision-accord-normal-en.webp) ![Illustrative mockup: the states in the red-green mode](au-colour-vision-accord-rg-en.webp) ![Illustrative mockup: the states in the blue-yellow mode](au-colour-vision-accord-by-en.webp) |
 

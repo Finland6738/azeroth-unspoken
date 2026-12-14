@@ -44,7 +44,7 @@ T.run("#174 #187 UI-3: every window has the shell: shape, 52-unit title bar, tit
 		T.ok(f.title ~= nil and f.title:GetText() ~= "", id .. ": a title in the band: " .. tostring(f.title and f.title:GetText()))
 		T.eq(f.title:GetText(), f.title:GetText():upper(), id .. ": the title in capitals (Orbitron)")
 		T.ok(f.subtitle:GetText():find(NS.version, 1, true) ~= nil, id .. ": the mono subtitle")
-		T.ok(f.closeBox ~= nil and f.closeBox:IsShown() and f.closeBox._s.points[1][1] == "TOPRIGHT", id .. ": a close box at the top right")
+		T.ok(f.closeBox ~= nil and f.closeBox:IsShown() and f.closeBox.icon.iconName == "close" and f:GetRight() - f.closeBox:GetRight() <= 16, id .. ": a close box at the top right")
 		T.ok(Named(def.name), id .. ": Esc closes it (UISpecialFrames)")
 		local found = false
 		for _, w in ipairs(W.windows) do if w == f then found = true end end
@@ -89,28 +89,15 @@ T.run("#174: Esc on the guide does what Skip does", function()
 	f:Hide()
 end)
 
-T.run("#187 UI-3: the theme's colours, destructive and selected states", function()
+T.run("#187 UI-3: no palette of its own, what loses data has the danger button", function()
 	Reset()
 	T.eq(W.PALETTE, nil, "the flat bronze palette is gone (UI-3)")
 	T.eq(W.BRAND, nil, "and the brand violet")
-	local b = W.FlatButton(UIParent, "Forget", 120, 24, nil, "danger")
-	T.eq(b.style, "danger", "a destructive style")
-	T.eq(b.ring._s.vertex[1], (NS.Theme.Color("err")), "its ring is the err token")
-	T.ok(not b.fill:IsShown(), "no fill while it waits")
-	b:SetArmed(true)
-	T.ok(b.armed and b.fill:IsShown(), "armed: filled, waiting for the confirmation")
-	local t = W.FlatButton(UIParent, "Tab", 80, 24)
-	t:SetSelected(true)
-	T.ok(t.selected and t.bar:IsShown(), "selected: a bar under the label, not a colour only")
-	t:SetSelected(false)
-	T.ok(not t.bar:IsShown(), "not selected: no bar")
-	t:SetEnabled(false)
-	T.ok(t.disabled and not t:IsEnabled(), "SetEnabled works as on any button")
 	NS.JournalFrame:Open()
 	local journal = _G.AzerothUnspokenJournal
-	T.eq(journal.reset.style, "danger", "Forget everything has the destructive style")
+	T.eq(journal.reset.variant, "danger", "Forget everything has the destructive style")
 	NS.RelationsFrame:Open()
-	T.eq(_G.AzerothUnspokenRelations.reset.style, "danger", "and so has the relationships' Forget everything")
+	T.eq(_G.AzerothUnspokenRelations.reset.variant, "danger", "and so has the relationships' Forget everything")
 	Reset()
 end)
 
@@ -171,7 +158,7 @@ T.run("UI-4: the NPC dialogue is on the theme: a Panel, the Badge that is always
 	F:Render({ state = "offered", roleLabel = "Guard", name = "Tom" })
 	T.ok(frame:IsShown() and frame.badge:IsShown(), "the label is on screen")
 	T.eq(frame.badge:GetText(), NS:L("npc_badge"), "it says: addon ambient dialogue")
-	T.eq(frame.openBtn.style, "primary", "Listen is the primary button")
+	T.eq(frame.openBtn.variant, "filled", "Listen is the filled button")
 	T.ok(frame.parts and frame.parts.fill and frame.parts.ring and frame.parts.shadow, "a Panel with a ring and a shadow")
 	T.ok(Is(frame.accent._s.colorTex, "voice-npc"), "the NPC's accent bar in the voice token")
 	-- a line with three answers: numbered FlatButtons of 24 units, never the game's button template
@@ -179,11 +166,11 @@ T.run("UI-4: the NPC dialogue is on the theme: a Panel, the Badge that is always
 		choices = { { text = "Why?" }, { text = "Where?" }, { text = "Who?" } } })
 	for i = 1, 3 do
 		local b = frame.choiceButtons[i]
-		T.eq(b.style, "secondary", "answer " .. i .. ": a secondary button")
+		T.eq(b.variant, "tonal", "answer " .. i .. ": a tonal button")
 		T.ok(b:IsShown() and b:GetHeight() >= 24, "shown, 24 units")
 		T.ok(b.fill ~= nil and b.ring ~= nil and b.label ~= nil, "built by W.FlatButton")
 	end
-	T.eq(frame.closeBtn.style, "secondary", "Close is a button with a word")
+	T.eq(frame.closeBtn.variant, "tonal", "Close is a button with a word")
 	T.ok(frame.closeBtn:GetHeight() >= 24 and frame.closeBtn:GetWidth() >= 24, "24 units")
 	-- the title is in the NPC voice's token (or text-1 where the voice would not read over a thin surface)
 	local title = frame.title._s.textColor
@@ -278,7 +265,7 @@ T.run("#192: one 'settings changed' notice, followed by the open windows; a lang
 	T.eq(_G.AzerothUnspokenJournal.title:GetText(), "CHARACTER JOURNAL", "English, in capitals")
 	local heard = {}
 	Config:OnChange(function(path) table.insert(heard, tostring(path)) end)
-	NS.SettingsFrame:Row("opt_language").button:Click()
+	T.ok(NS.SettingsFrame:Row("opt_language").select:Choose("it"), "Italiano, in the menu")
 	T.ok(#heard >= 1 and heard[#heard] == "opt_language", "the panel sends the notice")
 	T.ok(_G.AzerothUnspokenJournal.title:GetText() ~= "CHARACTER JOURNAL", "the open journal follows the language")
 	T.ok(_G.AzerothUnspokenProfile.title:GetText() == NS:L("soul_title"):upper(), "and the character soul")
@@ -313,7 +300,7 @@ T.run("#190: the windows' Dialogs end when the window closes (UI-5; W.Confirm is
 	NS.RelationsFrame:Open("list")
 	local rel = _G.AzerothUnspokenRelations
 	rel.reset:Click()
-	T.ok(rel.dialog:IsShown() and rel.dialog.confirm.style == "danger", "asks")
+	T.ok(rel.dialog:IsShown() and rel.dialog.confirm.variant == "danger", "asks")
 	rel:Hide()
 	T.ok(not rel.dialog:IsShown(), "closing the window cancelled the question")
 	NS.RelationsFrame:Open("list")
@@ -326,9 +313,9 @@ T.run("#190: the windows' Dialogs end when the window closes (UI-5; W.Confirm is
 	rel.reset:Click()
 	rel.dialog.confirm:Click()
 	T.ok(R:Get("player", "Dara-Stormrage") == nil, "Confirm forgets everything")
-	T.ok(rel.toast:IsShown() and rel.toast:Message() == NS:L("rel_toast_reset"), "and a Toast says so")
+	T.ok(rel.snackbar:IsShown() and rel.snackbar:Message() == NS:L("rel_toast_reset"), "and a Toast says so")
 	rel:Hide()
-	T.ok(not rel.toast:IsShown(), "closing the window takes the toast away")
+	T.ok(not rel.snackbar:IsShown(), "closing the window takes the toast away")
 	Reset()
 end)
 
@@ -361,11 +348,16 @@ T.run("UI-5: the journal and the relationships window need no W.Adopt, and follo
 	NS.JournalFrame:Open("memories")
 	local journal = _G.AzerothUnspokenJournal
 	local function FirstRowText() return journal.table:VisibleRows()[1].cells[1]:GetText() end
-	T.ok(FirstRowText():find(W.Hex("accent-text") .. "[P]", 1, true) ~= nil, "nebula: the [P] mark in nebula's accent-text")
+	-- the pin of a permanent memory: an icon of the atlas written in the text, in the theme's accent-text
+	local function Pin()
+		local r, g, b = Theme.Color("accent-text")
+		return NS.Assets.IconText("push_pin", 14, r, g, b)
+	end
+	T.ok(FirstRowText():find(Pin(), 1, true) ~= nil, "nebula: the pin in nebula's accent-text: " .. FirstRowText())
 	local nebula = W.Hex("accent-text")
 	Config:Set("ui.theme", "aurora")
 	T.ok(W.Hex("accent-text") ~= nebula, "the two themes have different accent-text")
-	T.ok(FirstRowText():find(W.Hex("accent-text") .. "[P]", 1, true) ~= nil, "aurora: the same row, redrawn in aurora's accent-text")
+	T.ok(FirstRowText():find(Pin(), 1, true) ~= nil, "aurora: the same row, redrawn in aurora's accent-text")
 	Config:Set("ui.theme", "nebula")
 	NS.JournalFrame:Close()
 	NS.RelationsFrame:Close()
@@ -556,11 +548,12 @@ T.run("UI-7: /au about opens the settings on the Info section, /au about chat pr
 	local savedSettings, savedOpen = Settings, InterfaceOptionsFrame_OpenToCategory
 	Settings = nil
 	InterfaceOptionsFrame_OpenToCategory = function() calls = calls + 1 end
-	local scroll = _G.AzerothUnspokenSettingsScroll
-	T.ok(scroll ~= nil, "the settings scroll exists")
+	local panel = NS.SettingsFrame.panel
+	panel:SetSize(680, 560)
+	local scroll = panel.scroll.scroll
+	T.ok(scroll ~= nil and scroll.kind == "ScrollFrame", "the settings scroll in the kit's own area (#498)")
 	local savedScroll = scroll.SetVerticalScroll
 	scroll.SetVerticalScroll = function(_, y) scrolled = y end
-	local panel = NS.SettingsFrame.panel
 	T.ok(panel.infoTop and panel.infoTop > 0, "the Info section has a place in the content")
 	SlashCmdList.AZEROTHUNSPOKEN("about")
 	T.eq(calls, 2, "/au about opens the settings (two calls, as /au options)")

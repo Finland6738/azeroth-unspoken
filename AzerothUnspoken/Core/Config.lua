@@ -2,7 +2,7 @@
 --   AzerothUnspokenDB          (account)       = { schemaVersion, settings = { ... }, sharedPlayers = { version, players } }
 --     sharedPlayers: the opt-in list of people shared by the account's characters (#114), created only when the user
 --     turns the option on; its own version, shape and rules are in Systems/Relationships.lua
---   AzerothUnspokenCharacterDB (personaggio)   = { schemaVersion, memory, personality, emotion, memories, relationships, arcs, songbook, windows }
+--   AzerothUnspokenCharacterDB (personaggio)   = { schemaVersion, memory, personality, emotion, memories, relationships, arcs, songbook, windows, ui }
 --     personality = { version, archetype, base, traits = { [tratto] = valore }, trp3, legacy }  (Systems/Personality.lua)
 --     emotion = { version, values = { [emozione] = { v, at } } }                   (Systems/Emotion.lua)
 --     memories = { version, nextId, entries, places, flags, stats }                (Systems/LivingMemory.lua)
@@ -330,6 +330,8 @@ Config.characterDefaults = {
 	-- UI-ECO UI-3: where this character left each window, by its global name: { point, relativePoint, x, y } on UIParent
 	-- (UI/Widgets.lua W.Window). A window never moved has no entry and opens at its first place.
 	windows = {},
+	-- UI-AC2: the order this character gave each table: { [table] = { id = column, desc = boolean } } (UI/Widgets/DataTable.lua)
+	ui = { tableSort = {} },
 }
 
 -- regole oltre al tipo, per percorso
@@ -378,6 +380,7 @@ end
 
 Config.maps = {
 	["character.windows"] = WindowPosition,
+	["character.ui.tableSort"] = function(v) return type(v) == "table" and type(v.id) == "string" and type(v.desc) == "boolean" end,
 	chance = function(v) return type(v) == "number" and v >= 0 and v <= 100 end,
 	ignored = function(v) return v == true end,
 	disabledPacks = function(v) return v == true end,

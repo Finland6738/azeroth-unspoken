@@ -453,7 +453,7 @@ body {{ background: #0d0a12; font: 400 13px/1.25 {FAMILY['text']}; color: var(--
 """
 
 
-# ---- icons: original line drawings (the in-game ones are Media/icons.tga, drawn by tools/make_media.py) --------------
+# ---- icons: original line drawings of the pages that are still drawn by hand (the addon's are Media/symbols.tga) --------------
 ICONS = {
     "cross": '<path d="M17 7 7 17"/><path d="m7 7 10 10"/>',
     "chevron": '<path d="m7 10 5 5 5-5"/>',
@@ -473,9 +473,6 @@ ICONS = {
     "hand": '<path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12"/><path d="M11 11.5V5a1.5 1.5 0 0 1 3 0v6.5"/>'
             '<path d="M14 11.5V6.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-.5a6 6 0 0 1-4.8-2.4L4 15a1.6 1.6 0 0 1 2.4-2.1L8 14.5"/>',
     "note": '<path d="M10 18V5l8-2v4l-8 2"/><circle cx="7" cy="18" r="3"/>',
-    # ADR 0060: the Share button, Google's Material Symbols `share` (Apache-2.0, docs/third-party.md), its 0 -960 960 960
-    # path scaled into this 24-unit box and filled
-    "share": None,   # filled in below from tools/make_media.py MATERIAL, the one copy of the path
     "smile": '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01"/><path d="M15 9.5h.01"/>',
     "train": '<rect x="3" y="10" width="11" height="6" rx="1"/><path d="M14 16V6h6v10z"/><path d="M5 10V7h3v3"/>'
              '<circle cx="6" cy="18" r="2"/><circle cx="11" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
@@ -487,38 +484,32 @@ ICONS = {
     "chat": '<path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-4 4v-4H6a2 2 0 0 1-2-2z"/>',
 }
 
-def _material(name):
-    """A Material Symbols path of tools/make_media.py (MATERIAL), as a filled glyph of the 24-unit icon box.
-
-    The literal is read with ast, not by importing make_media: that module needs Pillow, which the CI's test job does
-    not install (only lupa), and the mockup checks must run there."""
-    import ast
-    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "make_media.py"), encoding="utf-8").read()
-    material = next(ast.literal_eval(node.value) for node in ast.parse(src).body
-                    if isinstance(node, ast.Assign) and any(getattr(t, "id", None) == "MATERIAL" for t in node.targets))
-    return (f'<path transform="scale(0.025) translate(0 960)" fill="currentColor" stroke="none" fill-rule="evenodd" '
-            f'd="{material[name]}"/>')
-
-
-ICONS["share"] = _material("share")
-
-
 def icon(name, size=16, token="currentColor", stroke=2):
     color = token if token == "currentColor" else f"var(--{token})"
+    if name not in ICONS:
+        return symbol(name, size, color)
     return (f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="{stroke}" '
             f'stroke-linecap="round" stroke-linejoin="round" style="flex:none;color:{color}">{ICONS[name]}</svg>')
 
 
-VOICES = ["narrator", "inner", "character", "npc", "bard", "romance"]   # the cells of voices.png (tools/make_voice_icons.py)
+def symbol(name, size, color, filled=False):
+    """A glyph of the addon's atlas (Media/symbols.tga, tools/make_icons.py: Google's Material Symbols), in a CSS colour."""
+    import make_icons as A
+    i = A.cells().index((name, filled))
+    k = size / A.CELL
+    mask = (f"url('{asset('docs/design/mockups/symbols.png')}') {-(i % A.PER_ROW) * size:g}px {-(i // A.PER_ROW) * size:g}px / "
+            f"{A.ATLAS_WIDTH * k:.2f}px {A.ATLAS_HEIGHT * k:.2f}px no-repeat")
+    return (f'<span style="display:block;flex:none;width:{size}px;height:{size}px;background:{color};-webkit-mask:{mask};'
+            f'mask:{mask}"></span>')
+
+
+VOICE_ICONS = {"narrator": "menu_book", "inner": "visibility", "character": "person", "npc": "forum", "bard": "music_note",
+               "romance": "favorite"}   # UI/Assets.lua, VOICE_ICONS
 
 
 def voice_icon(voice, size, token):
-    """The filled icon of a voice (Media/voices.tga: 256 x 128, cells of 48, 5 per row), tinted with `token`."""
-    i = VOICES.index(voice)
-    mask = (f"url('{asset('docs/design/mockups/voices.png')}') {-(i % 5) * size}px {-(i // 5) * size}px / "
-            f"{256 / 48 * size:.2f}px {128 / 48 * size:.2f}px no-repeat")
-    return (f'<span style="display:block;width:{size}px;height:{size}px;background:var(--{token});-webkit-mask:{mask};'
-            f'mask:{mask}"></span>')
+    """The filled icon of a voice, tinted with `token`."""
+    return symbol(VOICE_ICONS[voice], size, f"var(--{token})", True)
 
 
 # ---- widgets ------------------------------------------------------------------------------------------------------------

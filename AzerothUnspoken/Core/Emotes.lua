@@ -33,18 +33,19 @@ Emotes.FALLBACK = { "AGREE", "AMAZE", "ANGRY", "APOLOGIZE", "APPLAUD", "BASHFUL"
 	"STARE", "SURPRISED", "SURRENDER", "TALK", "TAUNT", "THANK", "THREATEN", "TIRED", "TRAIN", "VICTORY", "VIOLIN", "WAVE",
 	"WELCOME", "WHISTLE", "WINK", "YAWN" }
 
--- The icon of an emote on the wheel: a cell of the addon's icon sheet (UI/Assets.lua). Any other emote shows `chat`.
+-- The icon of an emote on the wheel: a name of the addon's atlas (UI/Assets.lua; docs/specs/ui-icons.md, section 4). Any other emote
+-- shows `chat`.
 Emotes.ICONS = {
-	WAVE = "hand", HELLO = "hand", GREET = "hand", BYE = "hand", WELCOME = "hand", BECKON = "hand", HAIL = "hand",
-	DANCE = "note", VIOLIN = "note", WHISTLE = "note",
-	LAUGH = "smile", GIGGLE = "smile", CHUCKLE = "smile", GRIN = "smile", ROFL = "smile", GUFFAW = "smile", HAPPY = "smile",
+	WAVE = "waving_hand", HELLO = "waving_hand", GREET = "waving_hand", BYE = "waving_hand", WELCOME = "waving_hand", BECKON = "waving_hand", HAIL = "waving_hand",
+	DANCE = "music_note", VIOLIN = "music_note", WHISTLE = "music_note",
+	LAUGH = "mood", GIGGLE = "mood", CHUCKLE = "mood", GRIN = "mood", ROFL = "mood", GUFFAW = "mood", HAPPY = "mood",
 	CHEER = "star", VICTORY = "star", APPLAUD = "star", CLAP = "star", CONGRATULATE = "star",
 	BOW = "crown", CURTSEY = "crown", KNEEL = "crown",
-	TRAIN = "train", MOO = "bell", SALUTE = "flag", THANK = "check", AGREE = "check", NOD = "check", NO = "cross",
-	KISS = "heart", LOVE = "heart", HUG = "heart", BLUSH = "heart",
-	POINT = "arrow_up", ROAR = "warn", THREATEN = "warn", ANGRY = "warn", SNARL = "warn", TAUNT = "sword", FLEX = "shield",
-	PRAY = "book", SIT = "clock", SLEEP = "clock", TIRED = "clock", YAWN = "clock", EAT = "bag", DRINK = "bag",
-	TALK = "chat", CRY = "dot", MOURN = "dot", SURRENDER = "flag", CHICKEN = "skull",
+	TRAIN = "train", MOO = "notifications", SALUTE = "flag", THANK = "check", AGREE = "check", NOD = "check", NO = "close",
+	KISS = "favorite", LOVE = "favorite", HUG = "favorite", BLUSH = "favorite",
+	POINT = "arrow_upward", ROAR = "warning", THREATEN = "warning", ANGRY = "warning", SNARL = "warning", TAUNT = "swords", FLEX = "shield",
+	PRAY = "menu_book", SIT = "schedule", SLEEP = "schedule", TIRED = "schedule", YAWN = "schedule", EAT = "shopping_bag", DRINK = "shopping_bag",
+	TALK = "chat", CRY = "fiber_manual_record", MOURN = "fiber_manual_record", SURRENDER = "flag", CHICKEN = "skull",
 }
 
 -- The sounds of the wheel: a client sound kit by name (the SOUNDKIT table of the game), with its usual id as the fallback.
@@ -158,7 +159,7 @@ function Emotes:Command(token)
 	return e and e.command and ("/" .. e.command) or nil
 end
 
----The icon of an emote: the name of a cell of the icon sheet.
+---The icon of an emote: a name of the icon atlas.
 ---@param token string
 ---@return string
 function Emotes.Icon(token)

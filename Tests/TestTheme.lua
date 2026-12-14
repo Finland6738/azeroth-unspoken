@@ -282,8 +282,8 @@ T.run("UI-AC1: the cue of a state is its icon in a deficiency mode and nothing i
 	local seen = {}
 	for _, token in ipairs(Theme.VISION_TOKENS) do
 		local cue = Theme.Cue(token)
-		T.ok(cue:find("^|T.+icons%.tga:12:12:0:0:256:256:%d+:%d+:%d+:%d+:%d+:%d+:%d+|t$") ~= nil, token .. ": a tinted icon of the sheet")
-		local shape = cue:match("256:256:(%d+:%d+:%d+:%d+)")
+		T.ok(cue:find("^|T.+symbols%.tga:12:12:0:0:512:512:%d+:%d+:%d+:%d+:%d+:%d+:%d+|t$") ~= nil, token .. ": a tinted icon of the sheet")
+		local shape = cue:match("512:512:(%d+:%d+:%d+:%d+)")
 		T.ok(not seen[shape], token .. ": a shape of its own")
 		seen[shape] = true
 	end
@@ -393,7 +393,7 @@ T.run("a glow is ADD in the dark theme only, and the neon setting hides glows, s
 	T.ok(title._glowing and title._s.shadowColor[4] > 0, "the title has its coloured shadow")
 	Theme.Apply("aurora")
 	T.eq(glow._s.blend, "BLEND", "Aurora draws it as an ordinary soft shadow")
-	T.ok(glow:GetAlpha() < 1, "at half strength")
+	T.ok(Near(select(4, glow:GetVertexColor()), 0.4), "at its own strength, in the tint (the client has one alpha for a texture)")
 	T.ok(not title._glowing and title._s.shadowColor[4] == 0, "no text glow in the light theme")
 	Theme.Apply("nebula")
 	T.ok(Config:Set("ui.neon", false), "neon off")
@@ -604,24 +604,35 @@ T.run("Motion uses AnimationGroups with the three durations and the OUT curve", 
 	hidden:SetAlpha(0.7)
 	Motion.FadeOut(hidden)
 	FINISH_ANIMATIONS()
-	T.ok(not hidden:IsShown() and Near(hidden:GetAlpha(), 0.7), "FadeOut hides and keeps the alpha for the next Show")
+	T.ok(not hidden:IsShown() and Near(hidden:GetAlpha(), 1), "FadeOut hides and leaves the full alpha for the next Show")
 	Motion.FadeIn(hidden, Motion.BASE, 0.9)
-	T.ok(hidden:IsShown() and Near(hidden:GetAlpha(), 0), "FadeIn starts from 0")
+	T.ok(hidden:IsShown() and Near(hidden:GetAlpha(), 0.9), "#381: FadeIn is at the alpha asked at once, only the drawing starts from 0")
+	for group in pairs(PLAYING_GROUPS) do g = group end
+	T.ok(Near(g.animations[1]._s.fromAlpha, 0) and Near(g.animations[1]._s.toAlpha, 0.9), "from 0 to 0.9")
 	FINISH_ANIMATIONS()
-	T.ok(Near(hidden:GetAlpha(), 0.9), "and ends at the alpha asked")
+	T.ok(Near(hidden:GetAlpha(), 0.9), "and stays there")
+	-- a fade-out whose OnFinished never comes: a timer hides the region (#381)
+	Motion.FadeOut(hidden)
+	for group in pairs(PLAYING_GROUPS) do group:Stop() end
+	T.ok(hidden:IsShown(), "stopped by the client: not hidden yet")
+	ADVANCE(1)
+	T.ok(not hidden:IsShown(), "the timer hides it")
+	-- what cannot be seen is not animated
+	local inside = CreateFrame("Frame", nil, hidden)
+	T.ok(not Motion.FadeIn(inside) and Near(inside:GetAlpha(), 1), "a region under a hidden one: the final state, no group")
 
 	local panel = CreateFrame("Frame", nil, UIParent)
 	panel:SetPoint("CENTER", UIParent, "CENTER", 10, 20)
 	T.ok(Motion.Rise(panel, 12), "Rise animates")
 	local rise
 	for group in pairs(PLAYING_GROUPS) do rise = group end
-	T.ok(Near(rise.animations[1]:GetDuration(), 0.32) and Near(rise.animations[2]:GetDuration(), 0.32), "320 ms")
-	T.eq(rise.animations[2]._s.animKind, "Translation", "an Alpha and a Translation")
-	local _, _, _, _, y = panel:GetPoint()
-	T.ok(Near(y, 8), "it starts 12 units lower")
-	FINISH_ANIMATIONS()
+	local back, go, clear, fade = unpack(rise.animations)
+	T.ok(go._s.animKind == "Translation" and fade._s.animKind == "Alpha" and Near(go:GetDuration(), 0.32) and Near(fade:GetDuration(), 0.32), "320 ms")
+	T.ok(back:GetDuration() == 0 and back._s.offset[2] == -12 and go._s.offset[2] == 12, "the drawing starts 12 units lower and comes back")
+	T.ok(clear:GetDuration() == 0 and fade._s.fromAlpha == 0 and fade._s.toAlpha == 1, "and fades in")
 	local _, _, _, x2, y2 = panel:GetPoint()
-	T.ok(Near(x2, 10) and Near(y2, 20) and Near(panel:GetAlpha(), 1), "and ends where it was put")
+	T.ok(Near(x2, 10) and Near(y2, 20) and Near(panel:GetAlpha(), 1), "#381: the panel itself is where it was put, at full alpha, all the time")
+	FINISH_ANIMATIONS()
 
 	local tex = f:CreateTexture()
 	T.ok(Motion.Rotate(tex, math.pi / 2), "Rotate animates")
@@ -630,10 +641,11 @@ T.run("Motion uses AnimationGroups with the three durations and the OUT curve", 
 	T.ok(not Motion.Rotate(tex, math.pi / 2), "no animation when the angle does not change")
 
 	local placed
-	T.ok(Motion.Slide(tex, 30, 0, nil, function(dx, dy) placed = { dx, dy } end), "Slide animates")
-	T.ok(placed == nil, "the end position waits for the end")
+	T.ok(Motion.Slide(tex, 30, 0, nil, function() placed = true end), "Slide animates")
+	T.ok(placed, "#381: placed where it ends at once")
+	for group in pairs(PLAYING_GROUPS) do g = group end
+	T.ok(g.animations[1]._s.offset[1] == -30 and g.animations[2]._s.offset[1] == 30, "the group only draws the way there")
 	FINISH_ANIMATIONS()
-	T.ok(placed and placed[1] == 30, "and is placed when the group ends")
 
 	local button = CreateFrame("Button", nil, UIParent)
 	local press = Motion.Press(button)
@@ -677,7 +689,7 @@ T.run("with animations off every call finishes at once and no group is played", 
 	Motion.Rotate(tex, 1.5)
 	T.ok(Near(tex:GetRotation(), 1.5), "Rotate sets the angle")
 	local placed
-	T.ok(not Motion.Slide(tex, 4, 5, nil, function(dx, dy) placed = dx + dy end) and placed == 9, "Slide places it at once")
+	T.ok(not Motion.Slide(tex, 4, 5, nil, function() placed = true end) and placed, "Slide places it at once")
 	local button = CreateFrame("Button", nil, UIParent)
 	local press = Motion.Press(button)
 	button.scripts.OnMouseDown(button)

@@ -161,7 +161,7 @@ T.run("pausa immediata: il pulsante, il tasto e il simbolo", function()
 	-- FX-5 (#536): the pause freezes, it does not throw away
 	T.ok(Gateway:GetPending() ~= nil, "the proposal stays, frozen")
 	T.ok(frame:IsShown() and Narrator.current == rec, "the box and its line stay on screen")
-	T.eq(frame.pauseBtn:GetText(), ">", "il pulsante indica la ripresa")
+	T.eq(frame.pauseBtn.icon.iconName, "play_arrow", "il pulsante indica la ripresa")
 	T.ok(NS:L("tip_resume") ~= "tip_resume" and NS:L("tip_resume") ~= NS:L("tip_pause"), "the tooltip of the paused button says what a click does")
 	-- niente frasi spontanee in pausa
 	local n = #Narrator.history
@@ -171,7 +171,7 @@ T.run("pausa immediata: il pulsante, il tasto e il simbolo", function()
 	T.ok(NS:Trigger("greet"), "una richiesta esplicita funziona anche in pausa")
 	AzerothUnspoken_TogglePause()
 	T.ok(not NS.paused, "ripresa")
-	T.eq(frame.pauseBtn:GetText(), "II", "pulsante di pausa")
+	T.eq(frame.pauseBtn.icon.iconName, "pause", "pulsante di pausa")
 	-- #175: "|" is the client's escape character: "||" shows a single bar
 	T.ok(not frame.pauseBtn:GetText():find("|", 1, true), "il simbolo della pausa non contiene |")
 	-- il pulsante del riquadro
@@ -357,7 +357,7 @@ T.run("#536: the controls of the box under a pause", function()
 	Gateway:Propose(Rec("say"), CTX, {})
 	Director:SetPaused(true)
 	-- visible state: the pause icon is the resume one, the badge of the speak button and the label say it
-	T.eq(frame.pauseBtn:GetText(), ">", "the button shows Resume")
+	T.eq(frame.pauseBtn.icon.iconName, "play_arrow", "the button shows Resume")
 	T.ok(frame.label:GetText():find(NS:L("narrator_paused"), 1, true), "the label says paused")
 	-- Discard, Edit and the channel chip still work (they send nothing)
 	frame.channelBtn:Click()
@@ -387,7 +387,7 @@ T.run("proposta: non svanisce; la x nasconde il riquadro, non la scarta (#186)",
 	Gateway:Propose(Rec("say"), CTX, {})
 	local closeBtn
 	for _, c in ipairs(frame.header.children) do
-		if c:GetText() == "x" then closeBtn = c end
+		if c.icon and c.icon.iconName == "visibility_off" then closeBtn = c end
 	end
 	T.ok(closeBtn ~= nil, "pulsante di chiusura")
 	T.eq(closeBtn, frame.closeBtn, "il pulsante del riquadro")
@@ -588,12 +588,13 @@ T.run("wizard: le scelte arrivano alle impostazioni", function()
 	NS.db.chat.mode = "PRIVATE"
 	NS.Wizard:Open()
 	local w = _G.AzerothUnspokenWizard
-	local function Find(text)
+	local function Find(text, icon)
 		for _, p in ipairs(w.content.children) do
 			for _, x in ipairs(p.children) do
-				if x.kind == "Button" and x:GetText():find(text, 1, true) then return x end
+				if icon and x.icon and x.icon.iconName == icon then return x end
+				if text and x.kind == "Button" and x:GetText():find(text, 1, true) then return x end
 				-- UI-6: the language is a ChoiceList: its rows are one level down
-				for _, row in ipairs(x.rows or {}) do
+				for _, row in ipairs(text and x.rows or {}) do
 					if row:IsShown() and row:GetText():find(text, 1, true) then return row end
 				end
 			end
@@ -609,7 +610,7 @@ T.run("wizard: le scelte arrivano alle impostazioni", function()
 	T.ok(not NS.db.modules.world, "preset applicato ai moduli")
 	w.next:Click()
 	-- passo 3: intensità +10
-	Find("+"):Click()
+	Find(nil, "add"):Click()
 	T.eq(NS.db.intensity, 60, "intensità")
 	w.next:Click()
 	-- passo 4: profondità elevata
@@ -806,24 +807,24 @@ T.run("#8: l'invio automatico richiede due gesti, da comando, pannello e wizard"
 	-- pannello: scorrere le modalità non arriva mai all'automatica
 	Gateway:SetMode("PRIVATE")
 	-- #187: the control of a row, next to its label
-	local panelButton = NS.SettingsFrame:Row("opt_chatmode").button
-	T.ok(panelButton ~= nil, "riga della modalità chat nel pannello")
-	for _ = 1, 8 do
-		panelButton:Click()
-		T.ok(NS.db.chat.mode ~= "AUTO_ONLY_IF_ALLOWED", "il ciclo del pannello non passa dall'automatica")
+	local modes = NS.SettingsFrame:Row("opt_chatmode").select
+	T.ok(modes ~= nil, "riga della modalità chat nel pannello")
+	for _, m in ipairs(Gateway.MODES) do
+		T.eq(modes:Choose(m), m ~= "AUTO_ONLY_IF_ALLOWED", "il menu: " .. m)
+		T.ok(NS.db.chat.mode ~= "AUTO_ONLY_IF_ALLOWED", "il menu del pannello non dà l'automatica")
 		T.ok(not NS.db.output.autoPublicSay, "né accende il consenso")
 	end
 	-- riga dedicata: due clic
-	local autoRow = NS.SettingsFrame:Row("opt_auto").button
+	local autoRow = NS.SettingsFrame:Row("opt_auto").switch
 	T.ok(autoRow ~= nil, "riga 'Invio automatico'")
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	autoRow:Click()
 	T.ok(not NS.db.output.autoPublicSay and Gateway:IsAutoArmed(), "primo clic: avviso e attesa")
-	T.ok(autoRow:GetText():find(NS:L("consent_off_reading"), 1, true), "la riga dice, a parole: spento, leggi prima")
+	T.ok(autoRow.word:GetText():find(NS:L("consent_off_reading"), 1, true), "la riga dice, a parole: spento, leggi prima")
 	autoRow:Click()
 	T.ok(not NS.db.output.autoPublicSay, "un doppio clic non supera la conferma (#178)")
 	ADVANCE(NS.Consent.MIN_DELAY + 0.5)
-	T.ok(autoRow:GetText():find(NS:L("consent_off_ready"), 1, true), "dopo la pausa la riga dice: spento, conferma")
+	T.ok(autoRow.word:GetText():find(NS:L("consent_off_ready"), 1, true), "dopo la pausa la riga dice: spento, conferma")
 	autoRow:Click()
 	T.ok(NS.db.output.autoPublicSay and Gateway:IsAutoActive(), "secondo clic, dopo la pausa: attivo")
 	autoRow:Click()
@@ -1071,22 +1072,19 @@ T.run("#177, #179, #187: the settings rows, their sections and the help under th
 	-- #187: a plain label next to its control; the control shows the value only
 	local waits = Row("opt_waits")
 	T.ok(waits ~= nil and waits.label:GetText() == "Proposal waits", "riga 'Proposal waits', with its label as text")
-	-- UI-6: a choice of four short words is a Segmented control, the chosen one raised and bright
-	T.eq(waits.seg:Active(), 25, "the control shows the value")
-	T.eq(waits.seg.buttons[25].label:GetText(), "25 s", "in words")
+	T.eq(waits.select:GetText(), "25 s", "the control shows the value, in words")
 	local seen = {}
 	for _, v in ipairs({ 60, 120, 0, 25 }) do
-		waits.seg.buttons[v]:Click()
+		waits.select:Choose(v)
 		table.insert(seen, NS.db.chat.pendingSeconds)
 	end
 	T.eq(table.concat(seen, ","), "60,120,0,25", "25, 60, 120 s, fino alla chiusura")
-	waits.seg.buttons[0]:Click()
-	T.eq(waits.seg.buttons[0].label:GetText(), "until dismissed", "l'etichetta lo dice")
-	T.eq(waits.seg:Active(), 0, "and it is the chosen one")
+	waits.select:Choose(0)
+	T.eq(waits.select:GetText(), "until dismissed", "l'etichetta lo dice")
 	NS.db.chat.pendingSeconds = 25
 	local reading = Row("opt_reading")
-	T.ok(reading ~= nil and reading.button:GetText() == "14 characters/s", "riga della velocità di lettura")
-	reading.button:Click()
+	T.ok(reading ~= nil and reading.select:GetText() == "14 characters/s", "riga della velocità di lettura")
+	T.ok(reading.select:Choose(18), "un menu: ogni velocità con un clic (#491)")
 	T.eq(NS.db.ui.narrator.readingSpeed, 18, "più veloce")
 	-- UI-3: "Reduce motion" is folded into Appearance > Animations, which writes both settings
 	local motion = Row("opt_motion")
@@ -1126,20 +1124,17 @@ T.run("#177, #179, #187: the settings rows, their sections and the help under th
 	for _, h in ipairs(heads) do table.insert(order, h.key:sub(13)) end
 	T.eq(table.concat(order, ","), "general,look,wheel,chat,narrator,modules,privacy,romance,info", "the nine sections, top to bottom (romance: ADR 0061)")
 
-	-- no two controls on the same spot, every label left of its control
-	local spots, clash = {}, {}
+	-- no control over another, every label left of its control (UI-AC2: in the page's own points, whatever they are anchored to)
+	panel:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 0, 0)   -- the canvas the client gives it
+	panel:SetSize(680, 560)
 	for key, r in pairs(panel.rows) do
-		for _, c in ipairs({ r.button or r.switch or r.seg or r.slider or r.box or false }) do   -- UI-7: a copy box is a control too
-			if c then
-				local p = c._s.points[1]
-				local spot = tostring(c.parent) .. "," .. p[2] .. "," .. p[3]
-				if spots[spot] then table.insert(clash, key .. "/" .. spots[spot]) end
-				spots[spot] = key
-				if r.label then T.ok(r.label._s.points[1][2] < p[2], key .. ": the label is left of its control") end
-			end
+		local c = r.button or r.select or r.switch or r.seg or r.slider or r.box
+		if c and r.label then
+			T.ok(r.label:GetLeft() < c:GetLeft() and math.abs((r.label:GetTop() + r.label:GetBottom()) / 2 - (c:GetTop() + c:GetBottom()) / 2) < 10,
+				key .. ": the label is left of its control, on the same line")
 		end
 	end
-	T.eq(table.concat(clash, ";"), "", "no two controls on the same spot")
+	T.eq(table.concat(LAYOUT(panel), "; "), "", "no control over another, none out of the page")
 
 	-- #179: the help text is under the last row, whatever the number of rows
 	-- UI-6: the rows are inside their sections, so the help is under the last section, and every row is inside its section
@@ -1147,9 +1142,9 @@ T.run("#177, #179, #187: the settings rows, their sections and the help under th
 	for _, s in ipairs(panel.sections) do
 		lowest = math.min(lowest, select(5, s:GetPoint()) - s:GetHeight())
 		for _, r in pairs(panel.rows) do
-			local c = r.button or r.switch or r.seg or r.slider or r.box   -- ADR 0061: a status row has no control
-			if c and c.parent == s and c ~= panel.reload then
-				T.ok(-c._s.points[1][3] + 24 <= s:GetHeight(), r.key .. ": the row is inside its section")
+			local c = r.button or r.select or r.switch or r.seg or r.slider or r.box   -- ADR 0061: a status row has no control
+			if c and c.parent == s then
+				T.ok(c:GetBottom() >= s:GetBottom() and c:GetTop() <= s:GetTop(), r.key .. ": the row is inside its section")
 			end
 		end
 	end
@@ -1319,9 +1314,9 @@ T.run("#499: Discard, the quiet buttons, the chip and the icons follow the opaci
 			T.ok(Is(frame.discardBtn.label._s.textColor, Narrator:Ink("accent-text")), where .. ": Discard")
 			T.ok(Is(frame.editBtn.label._s.textColor, Narrator:Ink("text-2")), where .. ": Edit")
 			T.ok(Is(frame.channelBtn.label._s.textColor, Narrator:Ink("text-2")), where .. ": the channel")
-			T.ok(Is(frame.channelBtn.ring._s.vertex, Narrator:Ink("outline", nil, 3)), where .. ": its edge")
-			T.ok(Is(frame.closeBtn.cross._s.vertex, Narrator:Ink("text-2")), where .. ": the close icon")
-			T.ok(Is(frame.pauseBtn.parts[1]._s.colorTex, Narrator:Ink("text-2")), where .. ": the pause icon")
+			T.ok(Is(frame.channelBtn.ring.top._s.vertex, Narrator:Ink("outline", nil, 3)), where .. ": its edge")
+			T.ok(Is(frame.closeBtn.icon._s.vertex, Narrator:Ink("text-2", nil, 3)), where .. ": the close icon")
+			T.ok(Is(frame.pauseBtn.icon._s.vertex, Narrator:Ink("text-2", nil, 3)), where .. ": the pause icon")
 		end
 	end
 	NS.Config:Set("ui.theme", "nebula")
@@ -1380,7 +1375,7 @@ T.run("UI-4: il riquadro entra con una breve dissolvenza di Motion e senza anima
 	Reset()
 	NS.db.ui.animations = true
 	Gateway:Propose(Rec("say", "inner", "Un pensiero."), CTX, {})
-	T.eq(frame:GetAlpha(), 0, "con le animazioni: parte da 0")
+	T.eq(frame:GetAlpha(), 1, "#381: lo stato finale c'è già, l'animazione disegna solo la strada")
 	T.ok(FINISH_ANIMATIONS() >= 1, "e un gruppo di animazione gira")
 	T.eq(frame:GetAlpha(), 1, "arriva a 1")
 	T.ok(frame.timeline:IsShown() and Narrator.verses == nil, "linea del tempo visibile")
@@ -1411,9 +1406,11 @@ T.run("#186, #183: pulsanti a icona 24x24 a 6 di distanza; l'intestazione cresce
 	end
 	T.eq(xs[2] - xs[1], 30, "6 unità tra pausa e cronologia")
 	T.eq(xs[3] - xs[2], 30, "6 unità tra cronologia e chiusura")
-	-- no letter on the buttons: pause and history are drawn
-	T.eq(frame.pauseBtn.glyph:GetText(), "", "la pausa è disegnata, non scritta")
-	T.eq(frame.historyBtn.glyph:GetText(), "", "la cronologia pure")
+	-- no letter on the buttons: an icon of the atlas
+	for name, b in pairs({ pause = frame.pauseBtn, history = frame.historyBtn, visibility_off = frame.closeBtn }) do
+		T.ok(b.icon.iconName == name and NS.Assets.IconCoords(name) ~= nil, "un'icona dell'atlante: " .. name)
+		T.ok(b.auTip ~= nil, "che dice a parole cosa fa: " .. name)
+	end
 	-- the label stops before the three buttons
 	local right = frame.label._s.points[2]
 	T.ok(right[1] == "RIGHT" and right[2] <= -(4 + 3 * 24 + 2 * 6), "l'etichetta finisce prima dei pulsanti")
@@ -1472,7 +1469,7 @@ end)
 T.run("#174, #182: la cronologia: chiusura, Esc, maniglia, posto proprio, carattere del narratore", function()
 	Reset()
 	local h = Narrator.historyFrame
-	T.ok(h.close ~= nil and h.close:GetText() == "x", "ha una casella di chiusura")
+	T.ok(h.close ~= nil and h.close.icon.iconName == "close", "ha una casella di chiusura")
 	local listed = false
 	for _, name in ipairs(UISpecialFrames) do if name == "AzerothUnspokenNarratorHistory" then listed = true end end
 	T.ok(listed, "Esc la chiude (UISpecialFrames)")
@@ -1573,26 +1570,25 @@ T.run("UI-4: the editor's byte counter counts what chat will receive, over the c
 	NS.db.locale = "it"
 end)
 
-T.run("UI-4: the narrator's buttons are the theme's: ghost icons, a Chip for the channel, a primary Send, 24 units", function()
+T.run("UI-4: the narrator's buttons are the theme's: icons, a Chip for the channel, a filled Send, 24 units", function()
 	Reset()
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	Gateway:Propose(Rec("say", "character", "Andiamo."), CTX, {})
-	T.eq(frame.sendBtn.style, "primary", "Send is the primary button")
-	T.eq(frame.copyBtn.style, "ghost", "To chat is a ghost button")
-	T.eq(frame.editBtn.style, "ghost", "Edit")
-	T.eq(frame.anotherBtn.style, "ghost", "Another")
-	T.eq(frame.discardBtn.style, "text", "Discard is quiet: a text button")
+	T.eq(frame.sendBtn.variant, "filled", "Send is the filled button")
+	T.eq(frame.copyBtn.variant, "quiet", "To chat is a quiet button")
+	T.eq(frame.editBtn.variant, "quiet", "Edit")
+	T.eq(frame.anotherBtn.variant, "quiet", "Another")
+	T.eq(frame.discardBtn.variant, "text", "Discard is quiet: a text button")
 	for _, b in ipairs({ frame.sendBtn, frame.copyBtn, frame.editBtn, frame.anotherBtn, frame.discardBtn, frame.channelBtn }) do
 		T.ok(b:GetHeight() >= 24 and b:GetWidth() >= 24, "a target of 24 units or more")
 	end
 	T.ok(frame.channelBtn.arrow ~= nil and frame.channelBtn.label:GetText() == "/s", "the chip: the channel and an arrow")
-	for _, b in ipairs({ frame.pauseBtn, frame.historyBtn, frame.closeBtn }) do T.eq(b.style, "ghost", "the icon buttons are ghost buttons") end
-	T.ok(frame.closeBtn.cross:IsShown() and not frame.pauseBtn.cross:IsShown(), "the x is the sheet's cross, the others are drawn")
+	for _, b in ipairs({ frame.pauseBtn, frame.historyBtn, frame.closeBtn }) do T.ok(b.icon.iconName ~= nil and b.label == nil, "the icon buttons have an icon and no words") end
 	-- they follow the theme
 	NS.Theme.Set("aurora")
 	local r, g, b = NS.Theme.Color("text-2", "aurora")
-	local c = frame.pauseBtn.parts[1]._s.colorTex
-	T.ok(c and math.abs(c[1] - r) < 1e-6 and math.abs(c[3] - b) < 1e-6, "the drawn icons take the theme's text-2")
+	local c = frame.pauseBtn.icon._s.vertex
+	T.ok(c and math.abs(c[1] - r) < 1e-6 and math.abs(c[3] - b) < 1e-6, "the icons take the theme's text-2")
 	NS.Theme.Set("nebula")
 	-- every text the narrator box draws has a theme token: nothing keeps a colour of its own
 	for _, fs in ipairs({ frame.label, frame.text, frame.counter }) do T.ok(fs.auThemed == true, "a text with a token") end

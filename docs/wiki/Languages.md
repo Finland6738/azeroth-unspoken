@@ -20,7 +20,7 @@ Azeroth Unspoken speaks **English** and **Italian**. Every line exists in both l
 | Where | How |
 |---|---|
 | Wizard | step 1, click **English** or **Italiano** |
-| Settings panel | **Phrase language** (click to cycle) |
+| Settings panel | **Phrase language** (a menu) |
 | Command | `/au language it` or `/au language en` |
 
 Short form: `/au lang`. With no code, `/au language` lists the available languages:

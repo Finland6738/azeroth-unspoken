@@ -269,9 +269,6 @@ end
 ---------------------------------------------------------------------------
 -- Pezzi del riquadro (#186, UI-4): the buttons and the chip on the widgets of the theme
 ---------------------------------------------------------------------------
--- A ghost icon button (#186): no box until hovered, an icon drawn with textures. Its text names the icon: "II" pause, ">"
--- resume, "H" history, "x" close. 24x24, the target size of #183. Built on W.FlatButton (ghost): hover and press come with it.
-local ICON_REST, ICON_HOVER = "text-2", "text-1"
 -- the buttons and chips drawn straight on the translucent surfaces: painted again when the opacity changes (#499)
 local onBox = {}
 local function BoxInk(token, minimum) return Narrator:Ink(token, nil, minimum) end
@@ -282,52 +279,9 @@ local function OnBox(control, ink)
 	control:Paint()
 	return control
 end
+-- an icon button of the box's header: 24 units (#183; UI-AC4 gives it the 32 of the other ones), the icon of the atlas 20
 local function IconButton(parent, icon, tip, onClick, ink)
-	local b = W.FlatButton(parent, "", ICON, ICON, onClick, "ghost")
-	b.parts = {}
-	local function Bar(w, h, x, y)
-		local t = b:CreateTexture(nil, "ARTWORK", nil, 3)
-		t:SetSize(w, h)
-		t:SetPoint("CENTER", x, y)
-		Theme.Fill(t, ICON_REST)
-		table.insert(b.parts, t)
-		return t
-	end
-	b.shapes = {
-		["II"] = { Bar(3, 11, -3, 0), Bar(3, 11, 3, 0) },
-		["H"] = { Bar(12, 2, 0, 4), Bar(12, 2, 0, 0), Bar(12, 2, 0, -4) },
-		-- a triangle drawn as columns that get shorter
-		[">"] = { Bar(2, 12, -5, 0), Bar(2, 10, -3, 0), Bar(2, 8, -1, 0), Bar(2, 6, 1, 0), Bar(2, 4, 3, 0),
-			Bar(2, 2, 5, 0) },
-	}
-	-- "x" is the sheet's cross, tinted like the bars
-	b.cross = W.Icon(b, "cross", 16, ICON_REST, "ARTWORK")
-	b.cross:SetPoint("CENTER", 0, 0)
-	b.glyph = Theme.NewText(b, "Button", ICON_REST)
-	b.glyph:SetPoint("CENTER", 0, 1)
-	-- the icon follows the button's own Paint (hover, opacity of the box)
-	local paint = b.Paint
-	function b:Paint()
-		paint(self)
-		local token = self.hover and ICON_HOVER or (self.inkOn and self.inkOn(ICON_REST) or ICON_REST)
-		for _, t in ipairs(self.parts) do Theme.Fill(t, token) end
-		Theme.Tint(self.cross, token)
-		Theme.Text(self.glyph, token)
-	end
-	function b:SetText(name)
-		self.icon = name
-		for key, shape in pairs(self.shapes) do
-			for _, t in ipairs(shape) do
-				if key == name then t:Show() else t:Hide() end
-			end
-		end
-		self.cross:SetShown(name == "x")
-		self.glyph:SetText((self.shapes[name] or name == "x") and "" or name)
-	end
-	function b:GetText() return self.icon end
-	b:SetText(icon)
-	W.Tooltip(b, tip)
-	return OnBox(b, ink)
+	return OnBox(W.IconButton(parent, { icon = icon, size = ICON, onClick = onClick, tip = tip }), ink)
 end
 
 -- a button resized to its text (the proposal bar fits its buttons side by side)
@@ -337,21 +291,18 @@ local function FitButton(b, extra)
 	return w
 end
 
--- the channel chip (#186): a Chip of the theme with a small arrow that says it changes the channel
+-- the channel chip (#186): a chip of the theme with a small arrow that says it changes the channel
 local function ChannelChip(parent, onClick)
-	local c = W.Chip(parent, { text = "/s", onClick = onClick, height = 24, pad = 40 })
-	c.label:ClearAllPoints()
-	c.label:SetPoint("LEFT", c, "LEFT", 10, 0)
-	c.arrow = W.Icon(c, "chevron", 12, "text-2")
-	c.arrow:SetPoint("RIGHT", c, "RIGHT", -8, 0)
+	local c = W.Chip(parent, { style = "chip", noCheck = true, text = "/s", onClick = onClick, height = 24, trail = 28 })
+	c.arrow = W.Icon(c, "chevron_right", 16, "text-2")
+	c.arrow:SetPoint("RIGHT", c, "RIGHT", -6, 0)
 	local paint = c.Paint
 	function c:Paint()
 		paint(self)
 		Theme.Tint(self.arrow, self.inkOn and self.inkOn("text-2", MARK_CONTRAST) or "text-2")
 	end
-	Motion.Rotate(c.arrow, -math.pi / 2, 0)   -- the chevron points right in the sheet: down, "this opens a choice"
+	Motion.Rotate(c.arrow, -math.pi / 2, 0)   -- the chevron points right in the atlas: down, "this opens a choice"
 	function c:SetText(text) self:SetLabel(text) end
-	function c:GetText() return self.label:GetText() end
 	return OnBox(c)
 end
 
@@ -397,6 +348,7 @@ function Narrator:RefreshHistory()
 		end
 	end
 	h.messages:ScrollToBottom()
+	h.bar:Paint()
 end
 
 -- the history keeps its own saved place once dragged; until then it sits above the box and hides with it (#174)
@@ -638,6 +590,7 @@ function Narrator:FollowText(shown)
 		self.scrollOffset = offset
 		frame.scroll:SetVerticalScroll(offset)
 	end
+	frame.scrollBar:Paint()
 end
 
 ---The mouse wheel over a text taller than the box (#126): a step of two lines. The box keeps the place the player chose.
@@ -649,6 +602,7 @@ function Narrator:Scroll(delta)
 	self.userScrolled = true
 	self.scrollOffset = offset
 	frame.scroll:SetVerticalScroll(offset)
+	frame.scrollBar:Paint()
 	return true
 end
 
@@ -814,8 +768,7 @@ function Narrator:Refresh()
 		end
 		PaintVoice(VoiceOf(cur))
 	end
-	-- "|" is the client's escape character: the pause icon is drawn, its name is "II" (#175)
-	frame.pauseBtn:SetText(NS.paused and ">" or "II")
+	frame.pauseBtn:SetIcon(NS.paused and "play_arrow" or "pause")
 	-- i testi dei pulsanti seguono la lingua scelta
 	frame.sendBtn:SetText(NS:L("btn_send"))
 	frame.editBtn:SetText(NS:L("btn_edit"))
@@ -1179,18 +1132,18 @@ local function BuildHistory()
 		local dot = handle:CreateTexture(nil, "ARTWORK")
 		dot:SetSize(2, 2)
 		dot:SetPoint("LEFT", 12 + (i % 2) * 4, 4 - math.floor(i / 2) * 4)
-		Theme.Fill(dot, ICON_REST)
+		Theme.Fill(dot, "text-2")
 	end
 	h.title = Theme.NewText(handle, "BodyMedium", "text-1")
 	h.title:SetPoint("LEFT", 26, 0)
 	h.title:SetText(NS:L("tip_history"))
 	h.handle = handle
-	h.close = IconButton(h, "x", function() return NS:L("tip_history_close") end, function() h:Hide() end, HistoryInk)
+	h.close = IconButton(h, "close", function() return NS:L("tip_history_close") end, function() h:Hide() end, HistoryInk)
 	h.close:SetPoint("TOPRIGHT", -6, -6)
 
 	local m = CreateFrame("ScrollingMessageFrame", nil, h)
 	m:SetPoint("TOPLEFT", PAD, -(ICON + 10))
-	m:SetPoint("BOTTOMRIGHT", -10, 10)
+	m:SetPoint("BOTTOMRIGHT", -16, 10)
 	-- the narrator's own font, at its size (ApplySettings)
 	m:SetFontObject(Theme.Font("Body") or GameFontHighlight)
 	Theme.Text(m, "text-1")
@@ -1200,8 +1153,28 @@ local function BuildHistory()
 	m:EnableMouseWheel(true)
 	m:SetScript("OnMouseWheel", function(self, delta)
 		if delta > 0 then self:ScrollUp() else self:ScrollDown() end
+		h.bar:Paint()
 	end)
 	h.messages = m
+	-- #498: where the history is, in the lane at its right. How far it can scroll is known from the client's own methods
+	-- (FrameXML, not in the API dump): without them there is no bar, and the wheel works as before
+	local function Ask(method)
+		local ok, n = pcall(function() return m[method](m) end)
+		return ok and type(n) == "number" and n or nil
+	end
+	h.bar = W.ScrollBar(h, function()
+		local most, at = Ask("GetMaxScrollRange"), Ask("GetScrollOffset")
+		if not most or not at then return 0, 1, 0 end
+		local shown = math.max(1, math.floor((m:GetHeight() or 0) / LineHeight()))
+		return most + shown, shown, most - at
+	end, function(offset)
+		pcall(function() m:SetScrollOffset(Ask("GetMaxScrollRange") - offset) end)
+		h.bar:Paint()
+	end)
+	h.bar.inkOn = HistoryInk
+	h.bar:SetPoint("TOPRIGHT", h, "TOPRIGHT", -2, -(ICON + 10))
+	h.bar:SetPoint("BOTTOMRIGHT", h, "BOTTOMRIGHT", -2, 10)
+	h:HookScript("OnShow", function() h.bar:Paint() end)
 	-- Esc closes it (FrameXML hides the frames named in UISpecialFrames)
 	if type(UISpecialFrames) == "table" then table.insert(UISpecialFrames, "AzerothUnspokenNarratorHistory") end
 	Narrator.historyFrame = h
@@ -1263,7 +1236,7 @@ local function Build()
 
 	-- #500: the icon of the voice, before its name (PaintVoice)
 	frame.voiceIcon = header:CreateTexture(nil, "ARTWORK")
-	frame.voiceIcon:SetTexture(NS.Assets.textures.voices.path)
+	frame.voiceIcon:SetTexture(NS.Assets.textures.symbols.path)
 	frame.label = Theme.NewText(header, "BodyMedium", "text-2")
 	frame.label:SetPoint("LEFT", MARKS.bar.label, 0)
 	-- stops before the three buttons; a longer label is cut, not drawn under them
@@ -1276,9 +1249,9 @@ local function Build()
 		b:SetPoint("RIGHT", -8 - slot * (ICON + ICON_GAP), 0)
 		return b
 	end
-	frame.closeBtn = Icon("x", function() return NS:L("tip_close") end, function() Narrator:Dismiss() end, 0)
-	frame.historyBtn = Icon("H", function() return NS:L("tip_history") end, function() Narrator:ToggleHistory() end, 1)
-	frame.pauseBtn = Icon("II", function() return NS:L(NS.paused and "tip_resume" or "tip_pause") end, function() NS.Director:TogglePause() end, 2)
+	frame.closeBtn = Icon("visibility_off", function() return NS:L("tip_close") end, function() Narrator:Dismiss() end, 0)
+	frame.historyBtn = Icon("history", function() return NS:L("tip_history") end, function() Narrator:ToggleHistory() end, 1)
+	frame.pauseBtn = Icon("pause", function() return NS:L(NS.paused and "tip_resume" or "tip_pause") end, function() NS.Director:TogglePause() end, 2)
 
 	-- #182: the text starts under the header, whatever its height. #126: inside a scroll box, as tall as the text up to
 	-- MAX_LINES lines (Layout); it takes the mouse wheel only when the text does not fit, never a click
@@ -1298,12 +1271,18 @@ local function Build()
 	frame.text:SetJustifyH("LEFT")
 	frame.text:SetJustifyV("TOP")
 	frame.text:SetWordWrap(true)
+	-- #498: a text longer than the box says so at its right; the bar takes no click, as nothing in the text does
+	frame.scrollBar = W.ScrollBar(frame, function() return Narrator.viewHeight and Narrator.viewHeight + (Narrator.scrollMax or 0) or 0,
+		Narrator.viewHeight or 1, Narrator.scrollOffset or 0 end, function() end)
+	frame.scrollBar:EnableMouse(false)
+	frame.scrollBar.inkOn = BoxInk
+	frame.scrollBar:SetPoint("TOPRIGHT", frame.scroll, "TOPRIGHT", W.SCROLL_LANE, 0)
+	frame.scrollBar:SetPoint("BOTTOMRIGHT", frame.scroll, "BOTTOMRIGHT", W.SCROLL_LANE, 0)
 	frame.bodyFont = frame.text:GetFont() or STANDARD_TEXT_FONT   -- read again from the font object by PaintVoice
 
 	-- editor della proposta: the themed EditBox (UI-4), with the count of bytes the line will take in chat on its right
-	frame.editor = W.EditBox(frame, WIDTH - 2 * PAD, 24)
+	frame.editor = W.EditBox(frame, { width = WIDTH - 2 * PAD, height = 24, letters = 240 })
 	frame.editor:SetPoint("BOTTOMLEFT", PAD, 40)
-	frame.editor:SetMaxLetters(240)
 	frame.editor:SetTextInsets(8, 130, 0, 0)
 	frame.counter = Theme.NewText(frame.editor, "MonoSmall", "text-3")
 	frame.counter:SetPoint("RIGHT", frame.editor, "RIGHT", -8, 0)
@@ -1371,14 +1350,8 @@ local function Build()
 	-- the Material Symbols `share` icon (ADR 0060, docs/third-party.md) before the label, in the primary button's ink
 	sb.shareIcon = W.Icon(sb.shareBtn, "share", 14, "on-accent", "OVERLAY")
 	sb.shareIcon:SetPoint("LEFT", sb.shareBtn, "LEFT", 9, 0)
-	-- the label moves right of the icon; Paint centres it again, so it is moved after every Paint
-	local paint = sb.shareBtn.Paint
-	function sb.shareBtn:Paint(...)
-		paint(self, ...)
-		self.label:ClearAllPoints()
-		self.label:SetPoint("CENTER", self, "CENTER", 9, 0)
-	end
-	sb.shareBtn:Paint()
+	sb.shareBtn.label:ClearAllPoints()
+	sb.shareBtn.label:SetPoint("CENTER", sb.shareBtn, "CENTER", 9, 0)
 	W.Tooltip(sb.shareBtn, function()
 		return NS:L(NS.Bard and NS.Bard:IsSharing() and "tip_share_next" or "tip_share")
 	end)

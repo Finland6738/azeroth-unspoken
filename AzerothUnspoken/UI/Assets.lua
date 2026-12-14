@@ -40,13 +40,15 @@ Assets.textures = {
 	pill_gloss = { path = MEDIA .. "pill_gloss.tga", w = 64,  h = 64 },
 	pill_rim   = { path = MEDIA .. "pill_rim.tga",   w = 64,  h = 64 },
 	circle     = { path = MEDIA .. "circle.tga",     w = 64,  h = 64 },
+	-- the ends of a segmented button: half of this ring on each side (a 9-slice corner is drawn squarer by the client: Accord #440)
+	circle_ring_32 = { path = MEDIA .. "circle_ring_32.tga", w = 64, h = 64 },
 	blob_radial = { path = MEDIA .. "blob_radial.tga", w = 128, h = 128 },
 	-- the emote wheel (ADR 0059): a large disc and its 2 px ring, so the edge stays sharp at the wheel's size
 	disc_256   = { path = MEDIA .. "disc_256.tga",   w = 256, h = 256 },
 	ring_256   = { path = MEDIA .. "ring_256.tga",   w = 256, h = 256 },
-	icons      = { path = MEDIA .. "icons.tga",      w = 256, h = 256, cell = 16 },
-	-- the filled icons of the narrator's voices, Google's Material Symbols Rounded (tools/make_voice_icons.py, Apache 2.0)
-	voices     = { path = MEDIA .. "voices.tga",     w = 256, h = 128, cell = 48 },
+	-- every icon of the interface: Google's Material Symbols Rounded, Apache License 2.0 (tools/make_icons.py;
+	-- docs/specs/ui-icons.md says what each one means). 48-pixel cells, 10 per row, the outlined ones first
+	symbols    = { path = MEDIA .. "symbols.tga",    w = 512, h = 512, cell = 48 },
 	-- the addon's own logo (assets/logo-source.webp), cut round, full colour
 	logo_256   = { path = MEDIA .. "logo_256.tga",   w = 256, h = 256 },
 	logo_64    = { path = MEDIA .. "logo_64.tga",    w = 64,  h = 64 },
@@ -56,16 +58,21 @@ Assets.textures = {
 	nebula_light_256 = { path = MEDIA .. "nebula_light_256.tga", w = 256, h = 256 },
 }
 
--- Cells of the icon sheet, in the order of tools/make_media.py (16 per row).
--- 49 icons (docs/third-party.md): FDCP's 40, then heart, quill, chat, scroll (UI-1), then hand, note, smile, train (the
--- emote wheel, ADR 0059), drawn for this addon; then share (the Bard's Share button, ADR 0060), Google's Material Symbols.
-Assets.icons = { "chevron", "check", "cross", "dashed", "skull", "shield", "heal", "sword", "star", "gear", "arrow_up",
-	"arrow_down", "lock", "eye", "dot", "plus",
-	"info", "warn", "search", "filter", "copy", "trash", "edit", "calendar", "clock", "user", "users", "crown",
-	"coin", "refresh", "download", "upload",
-	"bell", "flag", "minus", "gem", "bag", "book", "link", "arrow_left",
-	"heart", "quill", "chat", "scroll", "hand", "note", "smile", "train",
-	"share" }
+-- The cells of symbols.tga, in the order of tools/make_icons.py (Tests/check_media.py compares the lists): the outlined
+-- glyphs, then the ones that are also drawn filled (what marks an active state: the chosen tab, the voice on screen).
+Assets.glyphs = {
+	"chevron_right", "check", "close", "south_east", "arrow_upward", "arrow_downward", "arrow_back", "add", "remove",
+	"search", "info", "warning", "error", "check_circle", "help", "lock", "history_edu", "handshake", "psychology",
+	"settings", "history", "location_on", "flag", "schedule", "auto_stories", "queue_music", "list", "person_search",
+	"tune", "palette", "chat", "record_voice_over", "mood", "favorite", "extension", "privacy_tip", "school", "push_pin",
+	"delete", "delete_sweep", "file_export", "edit", "person_add", "person_off", "restart_alt", "refresh", "keyboard",
+	"content_copy", "share", "star", "ink_pen", "pause", "play_arrow", "visibility_off", "menu_book", "visibility",
+	"person", "forum", "music_note", "waving_hand", "train", "swords", "shield", "skull", "crown", "notifications",
+	"shopping_bag", "fiber_manual_record" }
+Assets.filled = {
+	"history_edu", "handshake", "psychology", "settings", "info", "history", "location_on", "flag", "schedule",
+	"auto_stories", "queue_music", "list", "person_search", "tune", "palette", "chat", "record_voice_over", "mood",
+	"favorite", "extension", "privacy_tip", "push_pin", "star", "menu_book", "visibility", "person", "forum", "music_note" }
 
 -- Fonts. Orbitron ships whole (it declares a Reserved Font Name): it is used for the title only, in capitals, and has
 -- no middle dot or arrow. `fallback` is the game font used when SetFont fails or the user chose the game fonts.
@@ -88,39 +95,65 @@ function Assets.AllPaths()
 	return out
 end
 
--- Texture coordinates of an icon of the sheet: left, right, top, bottom.
-function Assets.IconCoords(name)
-	for i, n in ipairs(Assets.icons) do
-		if n == name then
-			local sheet = Assets.textures.icons
-			local per = sheet.w / sheet.cell
-			local col, row = (i - 1) % per, math.floor((i - 1) / per)
-			local s = sheet.cell / sheet.w
-			return col * s, (col + 1) * s, row * s, (row + 1) * s
-		end
-	end
+local cellOf, filledOf = {}, {}
+for i, name in ipairs(Assets.glyphs) do cellOf[name] = i end
+for i, name in ipairs(Assets.filled) do filledOf[name] = #Assets.glyphs + i end
+
+---Texture coordinates of an icon of the atlas: left, right, top, bottom; nil for a name it does not have. `filled` takes
+---the filled glyph when there is one, the outlined one otherwise.
+---@param name string a Material Symbols name
+---@param filled? boolean
+---@return number? left
+---@return number? right
+---@return number? top
+---@return number? bottom
+function Assets.IconCoords(name, filled)
+	local cell = (filled and filledOf[name]) or cellOf[name]
+	if not cell then return nil end
+	local sheet = Assets.textures.symbols
+	local per = math.floor(sheet.w / sheet.cell)
+	local col, row = (cell - 1) % per, math.floor((cell - 1) / per)
+	local sx, sy = sheet.cell / sheet.w, sheet.cell / sheet.h
+	return col * sx, (col + 1) * sx, row * sy, (row + 1) * sy
 end
 
--- An icon of the sheet inside a text (the client's |T...|t escape), `size` points high and tinted r, g, b (0-1).
-function Assets.IconText(name, size, r, g, b)
-	local left, right, top, bottom = Assets.IconCoords(name)
+---Puts an icon of the atlas on a texture (a name the atlas does not have: the `info` icon, so that the mistake shows).
+---@param texture table
+---@param name string
+---@param filled? boolean
+function Assets.SetIcon(texture, name, filled)
+	if not cellOf[name] then name = "info" end
+	texture:SetTexture(Assets.textures.symbols.path)
+	texture:SetTexCoord(Assets.IconCoords(name, filled))
+end
+
+---An icon of the atlas inside a text (the client's |T...|t escape), `size` points high and tinted r, g, b (0-1).
+---@param name string
+---@param size number
+---@param r number
+---@param g number
+---@param b number
+---@param filled? boolean
+---@return string
+function Assets.IconText(name, size, r, g, b, filled)
+	local left, right, top, bottom = Assets.IconCoords(name, filled)
 	if not left then return "" end
-	local sheet = Assets.textures.icons
+	local sheet = Assets.textures.symbols
 	local function byte(v) return math.floor(v * 255 + 0.5) end
 	return ("|T%s:%d:%d:0:0:%d:%d:%d:%d:%d:%d:%d:%d:%d|t"):format(sheet.path, size, size, sheet.w, sheet.h, left * sheet.w,
 		right * sheet.w, top * sheet.h, bottom * sheet.h, byte(r), byte(g), byte(b))
 end
 
--- The cells of voices.tga, 5 per row, in the order of tools/make_voice_icons.py.
-Assets.voices = { "narrator", "inner", "character", "npc", "bard", "romance" }
+-- The icon of each voice of the narrator, always filled (owner, 2026-12-14; ui-style section 9.3).
+Assets.VOICE_ICONS = { narrator = "menu_book", inner = "visibility", character = "person", npc = "forum",
+	bard = "music_note", romance = "favorite" }
 
--- Texture coordinates of the icon of a voice: left, right, top, bottom (the narrator's for an unknown voice).
+---Texture coordinates of the icon of a voice (the narrator's for an unknown voice).
+---@param voice string
+---@return number? left
+---@return number? right
+---@return number? top
+---@return number? bottom
 function Assets.VoiceCoords(voice)
-	local cell = 1
-	for i, v in ipairs(Assets.voices) do if v == voice then cell = i end end
-	local sheet = Assets.textures.voices
-	local per = math.floor(sheet.w / sheet.cell)
-	local col, row = (cell - 1) % per, math.floor((cell - 1) / per)
-	local sx, sy = sheet.cell / sheet.w, sheet.cell / sheet.h
-	return col * sx, (col + 1) * sx, row * sy, (row + 1) * sy
+	return Assets.IconCoords(Assets.VOICE_ICONS[voice] or Assets.VOICE_ICONS.narrator, true)
 end

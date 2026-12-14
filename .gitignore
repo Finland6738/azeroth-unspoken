@@ -19,3 +19,6 @@ tools/local.ini
 
 # generated authoring archive (tools/archive, ADR 0027)
 build/
+
+# the variable font of the icon atlas, downloaded by tools/make_icons.py and never shipped
+tools/.cache/

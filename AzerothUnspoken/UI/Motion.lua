@@ -4,6 +4,10 @@
 --   reused, so a window that is drawn again creates none (the spec's pool rule). No OnUpdate.
 -- * "Animations: off" (ui.animations, which also took over the narrator's older reduceMotion) makes every call finish at once: the end
 --   state is set directly and no group is played. A client without AnimationGroups behaves the same way.
+-- * The final state never depends on OnFinished (#381): a call first puts the region in its final state, and the group only
+--   draws the way there over it (from the old value to the one the region already has). A group that the client stops, a
+--   window closed in the middle, a region that is hidden: what is left is the final state. A region that is not visible is
+--   not animated at all. Only the hiding at the end of a fade-out has to wait: a timer does it if OnFinished does not.
 -- Not tried in the game client: the groups, the curves and the timings are predictions.
 local ADDON_NAME, NS = ...
 NS = NS or {}
@@ -19,9 +23,10 @@ Motion.SMOOTHING = "OUT"
 
 function Motion.On() return Theme.AnimationsOn() end
 
--- Animations are played only when the setting is on and the region can make a group.
+-- Animations are played only when the setting is on, the region can make a group and it can be seen.
 local function animates(region)
 	return Motion.On() and region ~= nil and region.CreateAnimationGroup ~= nil
+		and not (region.IsVisible and not region:IsVisible())
 end
 
 -- The state of a region's animations: one table per region, kept out of the region itself.
@@ -36,92 +41,93 @@ local function alphaOf(region)
 	return (region.GetAlpha and region:GetAlpha()) or 1
 end
 
--- Fades `region` to alpha `to` in `duration` seconds (BASE by default). `done` runs when it ends (at once when
--- animations are off). Returns true when an animation was started.
+-- Fades `region` to alpha `to` in `duration` seconds (BASE by default): the alpha is `to` at once, the group draws the
+-- way from the old one. `done` runs once, when it ends (at once when nothing is played, and by a timer when the client
+-- stops the group without saying so). Returns true when an animation was started.
 function Motion.Fade(region, to, duration, done)
 	duration = duration or Motion.BASE
 	local s = of(region)
-	if s.fade then s.fade.group:Stop() end
+	if s.fade then
+		s.fade.done = nil
+		s.fade.group:Stop()
+	end
+	local from = alphaOf(region)
+	region:SetAlpha(to)
 	if not animates(region) or duration <= 0 then
-		region:SetAlpha(to)
 		if done then done() end
 		return false
+	end
+	local function finish(f)
+		local cb = f.done
+		f.done = nil
+		if cb then cb() end
 	end
 	if not s.fade then
 		local group = region:CreateAnimationGroup()
 		local anim = group:CreateAnimation("Alpha")
 		anim:SetSmoothing(Motion.SMOOTHING)
 		s.fade = { group = group, anim = anim }
-		group:SetScript("OnFinished", function()
-			region:SetAlpha(s.fade.to)
-			local cb = s.fade.done
-			s.fade.done = nil
-			if cb then cb() end
-		end)
+		group:SetScript("OnFinished", function() finish(s.fade) end)
 	end
-	s.fade.to, s.fade.done = to, done
-	s.fade.anim:SetFromAlpha(alphaOf(region))
+	s.fade.done = done
+	s.fade.anim:SetFromAlpha(from)
 	s.fade.anim:SetToAlpha(to)
 	s.fade.anim:SetDuration(duration)
 	s.fade.group:Play()
+	if done then
+		NS.Compat.After(duration + 0.1, function()
+			if s.fade.done == done then finish(s.fade) end
+		end)
+	end
 	return true
 end
 
 -- Shows a hidden region with a fade from 0 to `to` (1 by default).
 function Motion.FadeIn(region, duration, to)
-	region:Show()
-	if not animates(region) then region:SetAlpha(to or 1); return false end
 	region:SetAlpha(0)
+	region:Show()
 	return Motion.Fade(region, to or 1, duration or Motion.BASE)
 end
 
--- Fades a region out and hides it (it keeps its alpha for the next Show).
+-- Fades a region out and hides it (it is at full alpha again for the next Show).
 function Motion.FadeOut(region, duration)
-	local keep = alphaOf(region)
 	return Motion.Fade(region, 0, duration or Motion.BASE, function()
 		region:Hide()
-		region:SetAlpha(keep > 0 and keep or 1)
+		region:SetAlpha(1)
 	end)
 end
 
--- A panel enters: it rises `rise` points while it fades in (the dialog and the popup card, 320 ms). The frame must have
--- a point; it is moved down for the animation and put back at the end. Returns true when it animates.
+-- A group that moves a region that is already where it ends: first, in no time, back to where it came from, then the way to
+-- the place it has. `kind` is "Translation" or "Rotation".
+local function wayBack(region, kind)
+	local group = region:CreateAnimationGroup()
+	local back, go = group:CreateAnimation(kind), group:CreateAnimation(kind)
+	back:SetOrder(1); back:SetDuration(0)
+	go:SetOrder(2); go:SetSmoothing(Motion.SMOOTHING)
+	return { group = group, back = back, go = go }
+end
+
+-- A panel enters: it rises `rise` points while it fades in (the dialog and the popup card, 320 ms). The frame keeps its
+-- anchors and its full alpha: only the drawing starts lower and transparent. Returns true when it animates.
 function Motion.Rise(frame, rise, duration)
 	duration = duration or Motion.SLOW
 	rise = rise or 12
-	frame:Show()
-	if not animates(frame) or not frame.GetPoint then return false end
-	local point, rel, relPoint, x, y = frame:GetPoint(1)
-	if not point then return false end
 	local s = of(frame)
-	if s.rise then
-		s.rise.group:Stop()
-		local o = s.rise.origin
-		frame:ClearAllPoints()
-		frame:SetPoint(o[1], o[2], o[3], o[4], o[5])
-		point, rel, relPoint, x, y = o[1], o[2], o[3], o[4], o[5]
-	end
+	if s.rise then s.rise.group:Stop() end
+	frame:SetAlpha(1)
+	frame:Show()
+	if not animates(frame) then return false end
 	if not s.rise then
-		local group = frame:CreateAnimationGroup()
-		local fade = group:CreateAnimation("Alpha")
-		fade:SetSmoothing(Motion.SMOOTHING)
-		fade:SetFromAlpha(0); fade:SetToAlpha(1)
-		local move = group:CreateAnimation("Translation")
-		move:SetSmoothing(Motion.SMOOTHING)
-		s.rise = { group = group, fade = fade, move = move }
-		group:SetScript("OnFinished", function()
-			local o = s.rise.origin
-			frame:ClearAllPoints()
-			frame:SetPoint(o[1], o[2], o[3], o[4], o[5])
-			frame:SetAlpha(1)
-		end)
+		local r = wayBack(frame, "Translation")
+		r.clear = r.group:CreateAnimation("Alpha")   -- transparent while it is put lower
+		r.clear:SetOrder(1); r.clear:SetDuration(0); r.clear:SetFromAlpha(0); r.clear:SetToAlpha(0)
+		r.fade = r.group:CreateAnimation("Alpha")
+		r.fade:SetOrder(2); r.fade:SetSmoothing(Motion.SMOOTHING); r.fade:SetFromAlpha(0); r.fade:SetToAlpha(1)
+		s.rise = r
 	end
-	s.rise.origin = { point, rel, relPoint, x or 0, y or 0 }
-	s.rise.fade:SetDuration(duration); s.rise.move:SetDuration(duration)
-	s.rise.move:SetOffset(0, rise)
-	frame:ClearAllPoints()
-	frame:SetPoint(point, rel, relPoint, x or 0, (y or 0) - rise)
-	frame:SetAlpha(0)
+	s.rise.back:SetOffset(0, -rise)
+	s.rise.go:SetOffset(0, rise)
+	s.rise.go:SetDuration(duration); s.rise.fade:SetDuration(duration)
 	s.rise.group:Play()
 	return true
 end
@@ -135,8 +141,9 @@ function Motion.PopIn(frame, duration, fromScale)
 	local s = of(frame)
 	if s.fade then s.fade.group:Stop() end
 	if s.pop then s.pop.group:Stop() end
+	frame:SetAlpha(1)   -- the end state; the Alpha animation starts from 0 itself
 	frame:Show()
-	if not animates(frame) or duration <= 0 then frame:SetAlpha(1); return false end
+	if not animates(frame) or duration <= 0 then return false end
 	if not s.pop then
 		local group = frame:CreateAnimationGroup()
 		local grow = group:CreateAnimation("Scale")
@@ -147,11 +154,9 @@ function Motion.PopIn(frame, duration, fromScale)
 		fade:SetSmoothing(Motion.SMOOTHING)
 		fade:SetFromAlpha(0); fade:SetToAlpha(1)
 		s.pop = { group = group, grow = grow, fade = fade }
-		group:SetScript("OnFinished", function() frame:SetAlpha(1) end)
 	end
 	s.pop.grow:SetScaleFrom(fromScale, fromScale)
 	s.pop.grow:SetDuration(duration); s.pop.fade:SetDuration(duration)
-	frame:SetAlpha(1)   -- the Alpha animation starts from 0 itself; the end state is the frame's own alpha
 	s.pop.group:Play()
 	return true
 end
@@ -169,55 +174,40 @@ function Motion.Stop(region)
 	end
 end
 
--- Turns a texture to `radians` in `duration` seconds (the accordion arrow, 320 ms); the end angle is set when it ends.
+-- Turns a texture to `radians` in `duration` seconds (the arrow of a menu): the angle is set at once, the group draws the
+-- turn from the old one.
 function Motion.Rotate(texture, radians, duration)
 	duration = duration or Motion.SLOW
 	local s = of(texture)
 	local from = s.angle or 0
 	if s.rotate then s.rotate.group:Stop() end
 	s.angle = radians
-	if not animates(texture) or duration <= 0 or from == radians then
-		texture:SetRotation(radians)
-		return false
-	end
+	texture:SetRotation(radians)
+	if not animates(texture) or duration <= 0 or from == radians then return false end
 	if not s.rotate then
-		local group = texture:CreateAnimationGroup()
-		local anim = group:CreateAnimation("Rotation")
-		anim:SetSmoothing(Motion.SMOOTHING)
-		anim:SetOrigin("CENTER", 0, 0)
-		s.rotate = { group = group, anim = anim }
-		group:SetScript("OnFinished", function() texture:SetRotation(s.angle) end)
+		s.rotate = wayBack(texture, "Rotation")
+		s.rotate.back:SetOrigin("CENTER", 0, 0)
+		s.rotate.go:SetOrigin("CENTER", 0, 0)
 	end
-	texture:SetRotation(from)
-	s.rotate.anim:SetRadians(radians - from)
-	s.rotate.anim:SetDuration(duration)
+	s.rotate.back:SetRadians(from - radians)
+	s.rotate.go:SetRadians(radians - from)
+	s.rotate.go:SetDuration(duration)
 	s.rotate.group:Play()
 	return true
 end
 
--- Slides a texture or frame by (dx, dy) in `duration` seconds and leaves it at its new anchor (the switch thumb, the
--- tab indicator). `place(dx, dy)` sets the end position (the caller knows the anchors); without animations it runs at once.
+-- Moves a region by (dx, dy) in `duration` seconds (the handle of a switch, the indicator of the tabs): `place()` anchors
+-- it where it ends, at once, and the group draws the way from where it was.
 function Motion.Slide(region, dx, dy, duration, place)
 	duration = duration or Motion.BASE
 	local s = of(region)
 	if s.slide then s.slide.group:Stop() end
-	if not animates(region) or duration <= 0 then
-		place(dx, dy)
-		return false
-	end
-	if not s.slide then
-		local group = region:CreateAnimationGroup()
-		local anim = group:CreateAnimation("Translation")
-		anim:SetSmoothing(Motion.SMOOTHING)
-		s.slide = { group = group, anim = anim }
-		group:SetScript("OnFinished", function()
-			local f = s.slide.place
-			if f then f(s.slide.dx, s.slide.dy) end
-		end)
-	end
-	s.slide.place, s.slide.dx, s.slide.dy = place, dx, dy
-	s.slide.anim:SetOffset(dx, dy)
-	s.slide.anim:SetDuration(duration)
+	place()
+	if not animates(region) or duration <= 0 then return false end
+	if not s.slide then s.slide = wayBack(region, "Translation") end
+	s.slide.back:SetOffset(-dx, -dy)
+	s.slide.go:SetOffset(dx, dy)
+	s.slide.go:SetDuration(duration)
 	s.slide.group:Play()
 	return true
 end

@@ -583,9 +583,9 @@ T.run("the Relationships window and the detail command show the word given", fun
 		local opt
 		for _, o in ipairs(_G[ROOT].options) do if o.key == "promiseNotices" then opt = o end end
 		T.ok(opt ~= nil, lang .. ": an option for the promise notices")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.promiseNotices, false, lang .. ": off with a click")
-		opt.button:Click()
+		opt.switch:Click()
 		T.eq(NS.db.relations.promiseNotices, true, lang .. ": on again")
 		RelationsFrame:Close()
 	end

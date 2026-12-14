@@ -2001,6 +2001,33 @@ Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gio
   l'etichetta e la cronologia cambiano subito. Poi cambia la scala delle finestre e quella dell'interfaccia del gioco. **Atteso:** le
   linee sottili restano sottili e intere.
 
+## UI-AC2: i controlli e le icone nuove (issue #532)
+
+Solo aspetto e clic; provato solo con il client finto. **Chiudi del tutto il gioco prima di installare**: il foglio delle icone è un file nuovo.
+
+- **AC2.1 · Icone.** Apri il diario, Relazioni, la finestra dell'anima, le Impostazioni e la ruota delle emote. **Atteso:** un'icona nitida su
+  ogni scheda, card e pulsante, nessuna mancante (un quadrato bianco vuol dire che il foglio non si è caricato). **Segnala:** icone
+  sfocate o tagliate.
+- **AC2.2 · Una domanda.** Nel diario premi *Dimentica tutto*. **Atteso:** *Annulla* ha un anello intorno. Premi Tab, poi Esc. Riaprila e
+  premi Invio. **Atteso:** Tab sposta l'anello, Esc e Invio su *Annulla* chiudono solo la domanda. **Segnala:** se Invio ha aperto anche
+  la riga della chat, e se con la domanda aperta W, A, S, D ti muovono ancora.
+- **AC2.3 · Menu.** In **Impostazioni > Generale** apri *Lingua delle frasi* e *Pausa tra le frasi*; nella sezione della ruota apri *La sua
+  emote* e scrivi qualche lettera. **Atteso:** l'elenco si apre sopra la pagina, intero, scorre, e si chiude con Esc o con un clic fuori.
+  **Segnala:** un menu sotto la pagina o tagliato.
+- **AC2.4 · Barre di scorrimento.** Con molti ricordi, trascina la barra del diario, cliccaci sotto, usa la rotella; fai lo stesso nelle
+  Impostazioni. **Atteso:** l'elenco segue il mouse e si ferma anche se lasci il tasto fuori dalla finestra.
+- **AC2.5 · Il posto resta.** Scorri l'elenco di Relazioni, apri una persona, torna indietro. Poi parla con un NPC con l'elenco aperto.
+  **Atteso:** l'elenco è dove l'hai lasciato. Ordina per una colonna e fai `/reload`: l'ordine è lo stesso.
+- **AC2.6 · Interruttori e consensi.** In **Relazioni > Opzioni** clicca una volta *Condividi con l'account*. **Atteso:** l'avviso compare
+  sotto e l'interruttore resta spento; un secondo clic, dopo una pausa, lo accende. Poi spegnilo.
+- **AC2.7 · Scrivere.** Nella pagina di una persona scrivi nella casella dell'etichetta, premi Tab due volte, poi Invio. **Atteso:** la tastiera
+  passa alla nota e ai tag, poi torna al gioco; tutto è salvato.
+- **AC2.8 · Avvisi.** Cancella un ricordo e tieni il mouse sull'avviso in basso. **Atteso:** resta finché il mouse è sopra, poi se ne va.
+- **AC2.9 · Un combattimento.** Apri il diario e una domanda, poi inizia un combattimento. **Atteso:** la domanda si chiude, il diario
+  resta, nessun messaggio di "azione bloccata".
+- **AC2.10 · Misure.** Prova la **Scala delle finestre** all'80%, al 100% e al 150%, nei tre temi. **Atteso:** i bordi sottili restano interi.
+  Al 150% una finestra può essere più alta dello schermo: si può trascinare. **Segnala:** testi che finiscono sopra qualcos'altro.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```

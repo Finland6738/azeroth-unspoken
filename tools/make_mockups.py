@@ -5,6 +5,9 @@ a small set in the Accord theme and the colour-vision modes (LOOKS below; the wh
 Adapted from the sister addon's tools/make_mockups.py (same owner, GPL-3.0-or-later): an HTML page per scene, built on
 tools/mockup_lib.py (the tokens of UI/Theme.lua, the widgets of UI/Widgets.lua, the texts of the locale files) and on the
 windows of docs/design/mockups/tools/components.py, rendered by headless Chrome or Edge and saved as WebP with Pillow.
+Since UI-AC2 the windows that are on the new widget kit (journal, relationships, character soul, guide, settings, NPC dialogue)
+and the kit itself are not drawn by hand: tools/ui_render.py runs the addon's own Lua in the mock client and draws the frames it
+makes. The narrator, the Bard, the emote wheel and the colour-vision page are still the drawn ones, until UI-AC4 and UI-AC5.
 Nothing has run in the WoW client yet, so every image carries a strip that says "mockup, not an in-game screenshot".
 Invented characters; original shapes and icons; the only pictures are the addon's own logo and the NEBULA community logo
 of assets/ (used with its owner's permission). Never Blizzard art.
@@ -36,6 +39,7 @@ sys.path.insert(0, KIT)
 
 import mockup_lib as M  # noqa: E402
 import components as C  # noqa: E402
+import ui_render as U  # noqa: E402
 from mockkit import scene_svg  # noqa: E402
 
 W, H, STRIP = 1200, 800, 34
@@ -56,35 +60,120 @@ def T(lang, key, *a):
 
 
 # ---- the scenes -----------------------------------------------------------------------------------------------------
+_clients = {}
+
+# what the invented character has lived, for the windows
+DATA = """
+local LM, R = NS.LivingMemory, NS.Relationships
+FAKE_EPOCH = 1794000000
+NS.db.ui.animations = true
+GetRealmName = function() return "Moonwake" end
+GetNormalizedRealmName = GetRealmName
+local kinds = { "level", "death", "first_visit", "return", "flight" }
+local zones = { "Duskwood", "Westfall", "Elwynn Forest", "Darkshire", "Stormwind City", "Stranglethorn Vale" }
+for i = 1, 26 do
+	local e = LM:Record({ kind = kinds[(i % 5) + 1], zone = zones[(i % 6) + 1], importance = 4, level = 10 + i })
+	if e then
+		e.t = 1793000000 + i * 40000
+		if i % 7 == 0 then e.perm, e.pin = true, true end
+	end
+end
+for i, z in ipairs(zones) do LM:Data().places[z] = { name = z, first = 1792000000, last = 1793000000 + i * 90000, visits = i * 3 } end
+for i, n in ipairs({ "Torvan", "Mirelle", "Sela", "Corwyn" }) do
+	local key = R.PlayerKey(n)
+	R:AddPlayer(n, "user")
+	R:SetAxis("player", key, "trust", 80 - i * 25)
+	R:SetAxis("player", key, "affection", 60 - i * 20)
+	R:SetAxis("player", key, "familiarity", 20 + i * 12)
+end
+R:SetNote("player", R.PlayerKey("Torvan"), "He knows every inn between here and the coast.")
+R:SetFeelings("player", R.PlayerKey("Torvan"), { "liking" })
+NS.Personality:SetArchetype("traveler")
+NS.Personality:SetTrait("curiosity", 85)
+NS.Personality:SetTrait("irony", 30)
+NS.Personality:ToggleTopic("blood")
+"""
+
+
+def ui(lang, theme, code, roots):
+    """The frames `roots` as the addon's own Lua makes them, after `code`; every other window is closed first."""
+    if lang not in _clients:
+        _clients[lang] = U.Client(lang, W, H)
+        _clients[lang].run(DATA)
+    c = _clients[lang]
+    c.run("for _, w in ipairs(NS.Widgets.windows) do w:Hide() w:ClearAllPoints() w:SetPoint('CENTER') end "
+          "NS.SettingsFrame.panel:Hide() NS.DialogueFrame:Hide() NS.Widgets.HideTip() if KIT then KIT:Hide() end")
+    c.look(theme)
+    c.run(code)
+    return f'<div class="ui" style="position:absolute;left:0;top:0;width:{W}px;height:{H}px">{c.body(roots)}</div>'
+
+
+# the widgets of the kit in their states, on a card: the same calls the windows make
+KIT = """
+local W = NS.Widgets
+if not KIT then
+	KIT = CreateFrame("Frame", nil, UIParent)
+	KIT:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 40, -330)
+	KIT:SetSize(1120, 450)
+	local card = W.Card(KIT, { width = 1120, height = 450, title = NS:L("opt_section_look"), icon = "palette" })
+	card:SetPoint("TOPLEFT")
+	local function At(w, x, y) w:SetPoint("TOPLEFT", card, "TOPLEFT", x, -y) return w end
+	local x = 16
+	for _, b in ipairs({ { "filled", "btn_send" }, { "tonal", "mem_export", "file_export" }, { "outlined", "mem_close" }, { "text", "btn_discard" },
+		{ "quiet", "btn_edit" }, { "danger", "mem_reset", "delete_sweep" }, { "romance", "opt_section_romance", "favorite" } }) do
+		for row = 1, 2 do
+			local w = At(W.Button(card, { kind = b[1], icon = b[3] }), x, 8 + row * 44)
+			w:SetText(NS:L(b[2]))
+			if row == 2 then w:SetEnabled(false) end
+			KIT.last = w
+		end
+		x = x + KIT.last:GetWidth() + 12
+	end
+	At(W.Switch(card, { words = function(on) return NS:L(on and "on" or "off") end }), 16, 150):SetOn(true)
+	At(W.Switch(card, { words = function(on) return NS:L(on and "on" or "off") end }), 130, 150):SetOn(false)
+	local seg = At(W.Segmented(card, { { id = "n", text = NS:L("depth_natural") }, { id = "l", text = NS:L("depth_literary") }, { id = "e", text = NS:L("depth_elevated") } }), 260, 146)
+	seg:Select("l")
+	local sel = At(W.Select(card, { width = 240 }), 620, 146)
+	sel:SetChoices({ { id = 1, text = NS:L("namestyle_both") } }) sel:Select(1)
+	local box = At(W.EditBox(card, { width = 220, search = true }), 876, 146) box:SetHint(NS:L("rel_search"))
+	At(W.Slider(card, 240, 0, 100, nil, { buttons = true }), 16, 196):SetQuiet(60)
+	local chips = W.ChipRow(card, function() end)
+	chips:SetItems({ { id = "all", text = NS:L("rel_filter_all") }, { id = "npc", text = NS:L("rel_filter_npcs") }, { id = "player", text = NS:L("rel_filter_players") } }, "all")
+	At(chips, 290, 196)
+	local check = At(W.Chip(card, {}), 620, 196) check:SetLabel(NS:L("trait_avoid_religion")) check:SetSelected(true)
+	local off = At(W.Chip(card, {}), 760, 196) off:SetLabel(NS:L("trait_avoid_undead"))
+	x = 16
+	for _, b in ipairs({ { "soul_src_explicit", "accent" }, { "soul_src_trp3", "ok" }, { "paused_badge", "warn" }, { "act_forget", "err" }, { "soul_src_neutral", "neutral" } }) do
+		local w = At(W.Badge(card, NS:L(b[1]), b[2]), x, 250)
+		x = x + w:GetWidth() + 8
+	end
+	x = 520
+	for _, n in ipairs({ "history_edu", "handshake", "psychology", "settings", "history", "location_on", "flag", "auto_stories", "queue_music", "record_voice_over", "privacy_tip", "menu_book", "visibility", "person", "forum", "music_note", "favorite" }) do
+		At(W.Icon(card, n, 24, "text-1"), x, 248)
+		At(W.Icon(card, n, 24, "accent-text", nil, true), x, 280)
+		x = x + 34
+	end
+	KIT.table = W.DataTable(card, { { id = "text", flex = 1, title = NS:L("mem_col_text"), text = function(d) return d[1] end },
+		{ id = "when", width = 150, title = NS:L("mem_col_when"), mono = true, text = function(d) return d[2] end } }, {})
+	At(KIT.table, 16, 318) KIT.table:SetSize(700, 116)
+	KIT.table:SetData({ { NS:L("rel_mem_level_up", "Bram Ashcombe"), "2026-10-31 21:40" }, { NS:L("rel_mem_grief_npc", "Old Fenwick"), "2026-10-30 23:02" } }, true)
+	KIT.bar = At(W.ThinBar(card, { height = 4, width = 360 }), 744, 350) KIT.bar:SetFraction(0.6)
+	local said = At(W.Text(card, "Body", "text-2"), 744, 372) W.Say(said, NS:L("rel_toast_added", "Mirelle"), "ok")
+	local warn = At(W.Text(card, "Body", "text-2"), 744, 394) warn:SetWidth(360) W.Say(warn, NS:L("mem_state_off"), "warn")
+end
+KIT:Show()
+"""
+
+
 def design_system(lang, theme):
     th = M.THEMES[theme]
     sw = "".join(f'<div class="swatch"><div style="height:20px;background:{th[k]}"></div><p>{k}<br>{th[k]}</p></div>' for k in M.TOKENS)
-    kinds = [("primary", T(lang, "btn_send")), ("secondary", T(lang, "mem_export")), ("ghost", T(lang, "btn_edit")),
-             ("neon", "Neon"), ("danger", T(lang, "mem_reset")), ("text", T(lang, "btn_discard"))]
-    buttons = "".join(M.button(lbl, M.fit_width(lbl, 64, 200, 28), 28, k, inline=True) for k, lbl in kinds)
-    badges = "".join((M.badge(T(lang, "soul_src_explicit"), "accent"), M.badge(T(lang, "soul_src_trp3"), "ok"),
-                      M.badge(T(lang, "paused_badge"), "warn"), M.badge(T(lang, "mem_reset"), "err"),
-                      M.badge(T(lang, "soul_src_neutral"))))
-    voices = "".join(f'<span class="f-BodyMedium" style="color:var(--{tok})">{M.esc(T(lang, C.VOICE_KEY[v]))}</span>'
-                     for v, tok in M.VOICE_TOKENS.items())
-    body = f"""
-<div class="abs" style="left:24px;top:62px;right:24px;display:flex;flex-direction:column;gap:14px">
+    board = f"""<div class="abs" data-theme="{theme}" style="left:40px;top:16px;width:{W - 80}px;display:flex;flex-direction:column;gap:12px">
 <div style="display:flex;align-items:flex-end;gap:16px"><div><div class="f-Eyebrow" style="color:var(--accent-text)">DESIGN SYSTEM</div>
 <div class="f-H1" style="font-size:22px;margin-top:4px">{M.esc(T(lang, "theme_" + theme))} · {len(M.TOKENS)} tokens</div></div><span style="flex:1"></span>
 <div class="f-Display" style="color:var(--accent-text);text-transform:uppercase">Azeroth Unspoken</div></div>
-<div style="display:grid;grid-template-columns:repeat(8,1fr);gap:7px">{sw}</div>
-<div class="thin" style="position:relative;width:100%;height:6px"><i style="width:100%"></i></div>
-<div style="display:flex;gap:10px;align-items:center">{buttons}<span style="position:relative;width:44px;height:26px">{M.switch(True, left=0, top=0)}</span></div>
-<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">{badges}{M.chip("/s", inline=True, arrow=True, h=24)}
-{M.segmented([("n", T(lang, "depth_natural")), ("l", T(lang, "depth_literary")), ("e", T(lang, "depth_elevated"))], "l", inline=True)}
-<span style="display:inline-flex;gap:18px;margin-left:10px">{voices}</span></div>
-<div style="display:flex;gap:28px;align-items:flex-end">
-<div><div class="f-Eyebrow" style="color:var(--accent-text)">DISPLAY · ORBITRON</div><div class="f-Display" style="text-transform:uppercase;margin-top:4px">{M.esc(T(lang, "mem_title"))}</div></div>
-<div><div class="f-Eyebrow" style="color:var(--accent-text)">TEXT · OUTFIT</div><div class="f-H1" style="margin-top:4px">{M.esc(T(lang, "soul_section_traits"))}</div></div>
-<div><div class="f-Eyebrow" style="color:var(--accent-text)">NUMBERS · JETBRAINS MONO</div><div class="f-Mono" style="color:var(--accent-text);font-size:18px;margin-top:4px">2026-11-24 · 64 · {M.VERSION}</div></div></div>
-</div>"""
-    return M.window(40, 56, W - 80, H - 120, "Azeroth Unspoken", body, status=T(lang, "theme_" + theme), tone="accent",
-                    theme=theme)
+<div style="display:grid;grid-template-columns:repeat(10,1fr);gap:6px">{sw}</div></div>"""
+    return f'<div class="abs" style="left:0;top:0;width:{W}px;height:{H}px;background:var(--bg)"></div>' + board + ui(lang, theme, KIT, "KIT")
 
 
 def narrator_scene(lang, theme):
@@ -94,49 +183,56 @@ def narrator_scene(lang, theme):
             + C.speak_button(waiting=True, left=840, top=H - 110 - 36, theme=theme))
 
 
+JOURNAL = "AzerothUnspokenJournal"
+RELATIONS = "AzerothUnspokenRelations"
+TIP = "VISIBLE(UIParent, function(x) return x._s.strata == 'TOOLTIP' end)[1]"
+
+
 def journal_scene(lang, theme):
-    def acts(*keys):
-        return [(T(lang, k), "danger" if k in ("act_delete", "act_forget") else "secondary") for k in keys]
-    rows = [(T(lang, "rel_letter_questgiver_2", "Sister Odile"), "2026-11-01 19:02", acts("act_keep", "act_delete")),
-            (T(lang, "rel_mem_level_up", "Bram Ashcombe"), "2026-10-31 21:40", acts("act_keep", "act_delete")),
-            (T(lang, "rel_mem_pet_bond", "Ember", T(lang, "rel_pet_stage_trusted")), "2026-10-31 20:15", acts("act_keep", "act_delete")),
-            (T(lang, "rel_mem_grief_npc", "Old Fenwick"), "2026-10-30 23:02", acts("act_keep", "act_delete")),
-            (M.hexed("accent-text", "[P]") + " " + T(lang, "rel_mem_title", "Friend of Darkshire"), "2026-10-30 22:50",
-             acts("act_keep", "act_delete"))]
-    return C.journal((W - 760) // 2, 100, "memories", rows, lang=lang, theme=theme, toast_=T(lang, "mem_toast_deleted"))
+    """Many rows, the scroll bar, a snackbar, the tooltip of a row's action."""
+    return ui(lang, theme, f'NS.JournalFrame:Open("memories") {JOURNAL}.snackbar:Say(NS:L("mem_toast_deleted")) '
+              f'local b = VISIBLE_BUTTONS({JOURNAL}.table:VisibleRows()[6])[1] b.scripts.OnEnter(b)', f"{JOURNAL}, {TIP}")
+
+
+def journal_empty_scene(lang, theme):
+    return ui(lang, theme, f'{JOURNAL_OFF} NS.JournalFrame:Open("flags")', JOURNAL)
+
+
+JOURNAL_OFF = f"if {JOURNAL} then {JOURNAL}.snackbar:Dismiss() end"
+
+
+def dialog_scene(lang, theme):
+    return ui(lang, theme, f'{JOURNAL_OFF} NS.JournalFrame:Open("memories") {JOURNAL}.reset:Click()', JOURNAL)
 
 
 def relations_scene(lang, theme):
-    rows = [("Torvan", "player", "friend", "Friend (34)", "2026-10-30", 27, "ok"),
-            ("Bram Ashcombe", "npc", "acquaintance", "Acquaintance (18)", "2026-10-30", 6, "text-1"),
-            ("Mirelle", "player", "rival", "Neutral (6)", "2026-10-29", 9, "text-2"),
-            ("Warden Kessick", "npc", "enemy", "Hated (-82)", "2026-10-18", 5, "err")]
-    return C.relations("list", lang=lang, rows=rows, hover=1, theme=theme, left=(W - 720) // 2, top=60)
+    return ui(lang, theme, f'NS.RelationsFrame:Open("list") local r = {RELATIONS}.listTable:VisibleRows()[2] r.scripts.OnEnter(r) NS.Widgets.HideTip()', RELATIONS)
+
+
+def person_scene(lang, theme):
+    """A person's page with a menu open."""
+    return ui(lang, theme, 'NS.RelationsFrame:Open({ kind = "player", key = NS.Relationships.PlayerKey("Torvan") }) '
+              f'{RELATIONS}.dTraits.temperament:Click()', f"{RELATIONS}, AzerothUnspokenMenu")
 
 
 def soul_scene(lang, theme):
-    rows = [("idealism", 64, "64", "explicit"), ("optimism", 78, "78", "explicit"), ("altruism", 70, "70", "explicit"),
-            ("stoicism", 50, T(lang, "soul_none"), None), ("curiosity", 85, "85", "explicit"), ("irony", 30, "30", "trp3"),
-            ("innerVoice", None, T(lang, "trait_innerVoice_present"), "explicit")]
-    html_, _h = C.profile(rows, {"blood"}, lang=lang, theme=theme, left=(W - 700) // 2, top=40,
-                          archetype=T(lang, "soul_arch_traveler"), chosen=6)
-    return html_
+    return ui(lang, theme, "NS.ProfileFrame:Open()", "AzerothUnspokenProfile")
 
 
 def wizard_scene(lang, theme):
-    return C.wizard(4, lang=lang, theme=theme, left=(W - 520) // 2, top=70)
+    return ui(lang, theme, "NS.Wizard:Open() NS.Wizard:GoTo(6)", "AzerothUnspokenWizard")
+
+
+PANEL = ("local p = NS.SettingsFrame.panel p:ClearAllPoints() p:SetPoint('TOP', UIParent, 'TOP', 0, -16) p:SetSize(680, 768) p:Show() "
+         "p:Refresh() p.scroll:SetOffset(%s)")
 
 
 def settings_scene(lang, theme):
-    C.settings(0, 0, lang=lang, theme=theme)
-    html_, _h = C.settings(80, 40, lang=lang, theme=theme, view=H - 120, scroll=C.SECTION_TOP["info"] - 4)
-    return html_
+    return ui(lang, theme, PANEL % "p.infoTop - 4", "NS.SettingsFrame.panel")
 
 
 def look_scene(lang, theme):
-    C.settings(0, 0, lang=lang, theme=theme)
-    html_, _h = C.settings(80, 40, lang=lang, theme=theme, view=H - 120, scroll=C.SECTION_TOP["look"] - 4)
-    return html_
+    return ui(lang, theme, PANEL % "0", "NS.SettingsFrame.panel")
 
 
 def marks_scene(lang, theme):
@@ -174,10 +270,12 @@ def vision_scene(lang, theme, vision):
 
 
 def dialogue_scene(lang, theme):
-    answers = {"en": ["What news is going round?", "I am looking for a place to rest.", "Farewell."],
-               "it": ["Che notizie girano?", "Cerco un posto dove riposare.", "Addio."]}[lang]
-    title = {"en": "Innkeeper · Bram Ashcombe", "it": "Locandiere · Bram Ashcombe"}[lang]
-    return C.dialogue((W - 380) // 2, 260, title, line=NPC[lang], choices=answers, lang=lang, hover=0, theme=theme)
+    answers = {"en": ["What news is going round?", "I am looking for a place to rest, somewhere dry and far from the road, if there is one left at this hour.", "Farewell."],
+               "it": ["Che notizie girano?", "Cerco un posto dove riposare, all'asciutto e lontano dalla strada, se a quest'ora ne resta ancora uno.", "Addio."]}[lang]
+    role = {"en": "Innkeeper", "it": "Locandiere"}[lang]
+    choices = ", ".join('{ text = "%s" }' % a for a in answers)
+    return ui(lang, theme, f'NS.DialogueFrame:Render({{ state = "opened", roleLabel = "{role}", name = "Bram Ashcombe", line = "{NPC[lang]}", '
+              f'choices = {{ {choices} }} }}) local f = NS.DialogueFrame:GetFrame() f:ClearAllPoints() f:SetPoint("CENTER")', "AzerothUnspokenDialogue")
 
 
 def bard_piece(lang):
@@ -206,18 +304,21 @@ SCENES = [
     ("design-system", ("Tokens, widgets and fonts of the theme", "Token, widget e font del tema"), design_system, None),
     ("narrator", ("The narrator box: three voices, a proposal for /say, the speak button",
                   "Il riquadro del narratore: tre voci, una proposta per /say, il pulsante per parlare"), narrator_scene, "dusk"),
-    ("journal", ("The journal: tabs, a sortable table, row actions, a toast",
-                 "Il diario: schede, una tabella ordinabile, azioni di riga, un avviso"), journal_scene, "neutral"),
+    ("journal", ("The journal: tabs with icons, a table with its scroll bar, a tooltip, a snackbar",
+                 "Il diario: schede con le icone, una tabella con la barra, un suggerimento, un avviso"), journal_scene, "neutral"),
+    ("journal-empty", ("The journal: a section with nothing in it yet", "Il diario: una sezione ancora vuota"), journal_empty_scene, "neutral"),
+    ("dialog", ("A question before something is lost: Cancel has the focus", "Una domanda prima di perdere qualcosa: il fuoco è su Annulla"), dialog_scene, "neutral"),
     ("relationships", ("Relationships: filters, search and the sortable list", "Relazioni: filtri, ricerca e l'elenco ordinabile"),
      relations_scene, "neutral"),
-    ("soul", ("Character soul: sections, sliders, source badges, topics to avoid",
-              "Anima del personaggio: sezioni, cursori, badge della fonte, argomenti da evitare"), soul_scene, "neutral"),
+    ("relationship-person", ("Relationships: a person, with a menu open", "Relazioni: una persona, con un menu aperto"), person_scene, "neutral"),
+    ("soul", ("Character soul: cards, sliders, menus, topics to avoid",
+              "Anima del personaggio: schede, cursori, menu, argomenti da evitare"), soul_scene, "neutral"),
     ("wizard", ("First-run guide: the numbered steps and the cards", "Guida al primo avvio: i passi numerati e le schede"),
      wizard_scene, "neutral"),
     ("settings-info", ("Settings > Info: who made it, the NEBULA community and its logo, the Ko-fi link to copy",
                        "Impostazioni > Info: chi l'ha fatto, la community NEBULA e il suo logo, i link da copiare"),
      settings_scene, "neutral"),
-    ("settings-look", ("Settings > Appearance: the three themes and the colour vision", "Impostazioni > Aspetto: i tre temi e la visione dei colori"),
+    ("settings-look", ("Settings: General and Appearance, with the three themes and the colour vision", "Impostazioni: Generale e Aspetto, con i tre temi e la visione dei colori"),
      look_scene, "neutral"),
     ("voice-marks", ("The narrator box: the four marks of the voice to choose from (Settings > Narrator > Voice mark)",
                      "Il riquadro del narratore: i quattro segni della voce tra cui scegliere (Impostazioni > Narratore > Segno della voce)"),
@@ -235,9 +336,14 @@ SCENES = [
 ]
 
 
-# The looks of a scene: (theme, vision). The default is Nebula and Aurora; UI-AC1 adds a small set in the Accord theme.
+# the scenes that run the addon's Lua (tools/ui_render.py)
+FRAMES = (design_system, journal_scene, journal_empty_scene, dialog_scene, relations_scene, person_scene, soul_scene, wizard_scene, settings_scene,
+          look_scene, dialogue_scene)
+
+# The looks of a scene: (theme, vision). The default is Nebula and Aurora; the windows of UI-AC2 and the narrator are in the Accord theme too.
 BOTH = tuple((t, None) for t in THEMES)
-LOOKS = {"narrator": BOTH + (("accord", None),), "journal": BOTH + (("accord", None),), "settings-look": BOTH + (("accord", None),),
+LOOKS = {**{n: BOTH + (("accord", None),) for n in ("design-system", "narrator", "journal", "journal-empty", "dialog", "relationships",
+                                                    "relationship-person", "soul", "settings-look")},
          "voice-marks": BOTH + (("accord", None),),
          "colour-vision": (("accord", "normal"), ("accord", "rg"), ("accord", "by"))}
 
@@ -261,7 +367,7 @@ def build(name, caption, fn, scenery, theme, lang, vision=None):
             ("MOCKUP · NON È UNO SCREENSHOT", "Nulla ancora verificato in gioco")
     world = scene_svg(scenery, W, H, seed=sum(map(ord, name))) if scenery else ""
     bg = {"nebula": "#05030A", "aurora": "#C9D3DB", "accord": "#020C0E"}[theme]
-    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{name}</title><style>{M.css()}
+    return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{name}</title><style>{M.css()}{U.Client.css()}
 .dp {{ height: {STRIP}px; display: flex; align-items: center; gap: 14px; padding: 0 16px; background: #000; color: #bbb;
   font: 12px/1 'Segoe UI', sans-serif; }} .dp b {{ color: #fff; letter-spacing: .12em; white-space: nowrap; }} .dp .r {{ margin-left: auto; color: #888; }}
 .dp span {{ white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
@@ -289,12 +395,18 @@ def check(problems):
     try:
         M.set_base(M.file_url(ROOT))
         names = [s[0] for s in SCENES]
+        try:
+            import PIL  # noqa: F401 - the CI's test job has only lupa: the scenes drawn from the addon's frames need the fonts measured
+            frames = True
+        except ImportError:
+            frames = False
+            print("  --  Pillow is not installed: the scenes made from the addon's own frames are not built here, only their images are looked for")
         if len(names) != len(set(names)):
             problems.append("tools/make_mockups.py: two scenes have the same name")
         for name, caption, fn, scenery in SCENES:
             for theme, vision in looks(name):
                 for lang in LANGS:
-                    if len(build(name, caption, fn, scenery, theme, lang, vision)) < 4000:
+                    if (frames or fn not in FRAMES) and len(build(name, caption, fn, scenery, theme, lang, vision)) < 4000:
                         problems.append(f"tools/make_mockups.py: the scene {name} ({theme}, {lang}) is almost empty")
                     if not os.path.isfile(os.path.join(OUT, filename(name, theme, lang, vision))):
                         problems.append(f"docs/specs/mockups/{filename(name, theme, lang, vision)} is missing: run tools/make_mockups.py")

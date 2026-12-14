@@ -175,16 +175,18 @@ T.run("#178: state in words, with the dependency, on every consent", function()
 	-- the settings panel
 	for _, w in ipairs(FindWidgets(function(w) return w.name == NS.name and w.scripts.OnShow end)) do w.scripts.OnShow() end
 	-- #187: a label next to its control; the control says the state
-	local function Row(key) return NS.SettingsFrame:Row(key).button end
+	-- #493: a consent is a switch like every other setting, which asks first
+	local function Row(key) return NS.SettingsFrame:Row(key).switch end
 	T.eq(NS.SettingsFrame:Row("opt_auto").label:GetText(), NS:L("opt_auto"), "the label of the row")
 	local auto = Row("opt_auto")
-	T.ok(auto:GetText():find(NS:L("off"), 1, true), "automatic sending: off, in words")
+	T.ok(auto.word:GetText():find(NS:L("off"), 1, true), "automatic sending: off, in words")
 	auto:Click()
-	T.ok(auto:GetText():find(NS:L("consent_off_reading"), 1, true), "after the question: off, read first")
+	T.ok(auto.word:GetText():find(NS:L("consent_off_reading"), 1, true), "after the question: off, read first")
+	T.ok(not auto:IsOn(), "and the switch is still off")
 	Pause()
-	T.ok(auto:GetText():find(NS:L("consent_off_ready"), 1, true), "the text follows the time without a click: off, confirm")
+	T.ok(auto.word:GetText():find(NS:L("consent_off_ready"), 1, true), "the text follows the time without a click: off, confirm")
 	ADVANCE(Consent.WINDOW)
-	T.ok(not auto:GetText():find(NS:L("consent_off_ready"), 1, true), "and goes back to 'off' when the question expires")
+	T.ok(not auto.word:GetText():find(NS:L("consent_off_ready"), 1, true), "and goes back to 'off' when the question expires")
 	-- Total RP 3 of others needs the name module
 	local others = Row("opt_trp3_others")
 	NS.db.interlocutor.trp3Others, NS.db.modules.totalRP3 = true, false
@@ -193,7 +195,7 @@ T.run("#178: state in words, with the dependency, on every consent", function()
 	T.ok(not NS.db.interlocutor.trp3Others, "one step turns it off")
 	NS.db.interlocutor.trp3Others = true
 	for _, w in ipairs(FindWidgets(function(w) return w.name == NS.name and w.scripts.OnShow end)) do w.scripts.OnShow() end
-	T.ok(others:GetText():find(NS:L("consent_on_needs", NS:L("consent_needs_name_short")), 1, true), "on, but it says it needs the name option: " .. others:GetText())
+	T.ok(others.word:GetText():find(NS:L("consent_on_needs", NS:L("consent_needs_name_short")), 1, true), "on, but it says it needs the name option: " .. others.word:GetText())
 	NS.db.interlocutor.trp3Others = false
 end)
 
@@ -494,7 +496,7 @@ T.run("#181: a window never covers a proposal: the narrator steps aside, and com
 					name .. ": the box and the window do not overlap, or the box is above it")
 			end
 		end
-		if name == "journal" or name == "wizard" then
+		if name == "wizard" then   -- the journal is as tall as Relationships since UI-AC2: the box is above it
 			T.ok(not Narrator.crowded and Narrator.avoiding, name .. ": there is room, so the box moved aside")
 		end
 		T.eq(NS.db.ui.narrator.pos, nil, name .. ": the saved place is untouched")
@@ -513,7 +515,7 @@ T.run("#181: the wizard's test line is visible, above the wizard", function()
 	local test
 	for _, p in ipairs(w.content.children) do
 		for _, x in ipairs(p.children) do
-			if x.kind == "Button" and x:GetText() == NS:L("wiz_test") then test = x end
+			if x.kind == "Button" and x.label and x:GetText() == NS:L("wiz_test") then test = x end
 		end
 	end
 	T.ok(test ~= nil, "'Try the narrator' is on the chat page")

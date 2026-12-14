@@ -802,27 +802,6 @@ function I:GetUserTrait(kind, id, trait)
 	return user.traits and user.traits[trait] or nil
 end
 
----Passa al valore successivo di un tratto (non so, poi i valori in ordine, poi di nuovo non so): per i selettori
----della finestra Relazioni. Ritorna il nuovo valore (nil = non lo so), oppure false se non si può scrivere.
----@param kind "npc"|"player"
----@param id integer|string
----@param trait string
----@return string|false|nil value
-function I:CycleTrait(kind, id, trait)
-	local def = Traits.defs[trait]
-	if not def or not def.values then return false end
-	local current, nextValue = self:GetUserTrait(kind, id, trait), nil
-	if current == nil then
-		nextValue = def.values[1]
-	else
-		for i, v in ipairs(def.values) do
-			if v == current then nextValue = def.values[i + 1] end
-		end
-	end
-	if not self:SetTrait(kind, id, trait, nextValue) then return false end
-	return nextValue
-end
-
 ---Consenso a leggere i profili pubblici Total RP 3 degli altri giocatori (spento di base). Vale anche con il
 ---modulo `totalRP3` acceso: senza il modulo il consenso resta registrato ma non ha effetto.
 ---@param on boolean

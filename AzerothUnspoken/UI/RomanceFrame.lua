@@ -338,20 +338,16 @@ local function Build()
 		if pos then pos[RF.NAME] = W.SavePosition(frame) end
 	end)
 	frame.header = header
-	frame.heart = W.Icon(header, "heart", 16, TOKEN, "ARTWORK")
+	frame.heart = W.Icon(header, "favorite", 16, TOKEN, "ARTWORK", true)
 	frame.heart:SetPoint("LEFT", header, "LEFT", 14, 0)
 	frame.label = Theme.NewText(header, "BodyMedium", TOKEN)
 	frame.label:SetPoint("LEFT", frame.heart, "RIGHT", 6, 0)
 	frame.name = Theme.NewText(header, "BodyMedium", "text-2")
 	frame.name:SetPoint("LEFT", frame.label, "RIGHT", 0, 0)
 	-- the close box (Not now), then the tone chip to its left
-	local close = CreateFrame("Button", nil, header)
-	close:SetSize(24, 24)
+	local close = W.IconButton(header, { icon = "close", size = 24, iconSize = 18, onClick = function() RF:Close("close") end,
+		tip = function() return NS:L("rom_tip_close") end })
 	close:SetPoint("RIGHT", header, "RIGHT", -10, 0)
-	close.cross = W.Icon(close, "cross", 14, "text-2", "ARTWORK")
-	close.cross:SetPoint("CENTER")
-	close:SetScript("OnClick", function() RF:Close("close") end)
-	W.Tooltip(close, function() return NS:L("rom_tip_close") end)
 	frame.closeBox = close
 	frame.chip = W.Badge(header, "", "neutral")
 	frame.chip:SetPoint("RIGHT", close, "LEFT", -8, 0)
@@ -370,7 +366,7 @@ local function Build()
 	frame.options = {}
 	for i = 1, RF.MAX_OPTIONS do
 		local b = W.FlatButton(frame, "", RF.WIDTH - 2 * RF.PAD, RF.BUTTON_H, function(self) RF:Choose(self.dateId) end, "romance")
-		b.heart = W.Icon(b, "heart", 14, TOKEN, "OVERLAY")
+		b.heart = W.Icon(b, "favorite", 14, TOKEN, "OVERLAY", true)
 		b.heart:SetPoint("RIGHT", b.label, "LEFT", -6, 0)
 		b.chip = W.Badge(b, "", "neutral")
 		b.chip:SetPoint("RIGHT", b, "RIGHT", -6, 0)

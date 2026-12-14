@@ -176,9 +176,20 @@ local function Layout(buttons)
 		b:SetPoint("TOPLEFT", frame, "TOPLEFT", MARGIN, -y)
 		b:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -MARGIN, -y)
 		b:Show()
-		y = y + BUTTON_H + 4
+		y = y + b:GetHeight() + 4
 	end
 	frame:SetHeight(y + MARGIN)
+end
+
+-- #502: an answer is never cut: a long one takes the lines it needs and its button grows with them, so the words are there without
+-- the mouse. The heart of a flirt answer keeps its room on the left, the same on the right.
+local function FitAnswer(b)
+	local room = WIDTH - 2 * MARGIN - 24 - (b.romance and 2 * (HEART + 6) or 0)
+	b.label:SetWidth(0)
+	local long = (b.label:GetStringWidth() or 0) > room
+	b.label:SetWordWrap(long)
+	if long then b.label:SetWidth(room) end
+	b:SetHeight(math.max(BUTTON_H, long and math.ceil(b.label:GetStringHeight() or 0) + 10 or 0))
 end
 
 local function HideAllButtons()
@@ -216,11 +227,11 @@ function F:Render(view)
 				-- #183: the number is the key that answers (NPC answer 1-5)
 				b:SetText(i .. ". " .. c.text)
 				-- ADR 0061: a flirt answer: its kind, the heart, a tooltip that says what it is; a neutral one is plain
-				b.romance, b.moment, b.fullText = c.romance == true, c.moment, c.text
+				b.romance, b.moment = c.romance == true, c.moment
 				b:SetStyle(b.romance and "romance" or "secondary")
 				b.heart:SetShown(b.romance)
 				b.auTip = b.romance and b.tipFn or nil
-				W.FitButton(b, WIDTH - 2 * MARGIN, WIDTH - 2 * MARGIN, b.romance and 24 + HEART + 6 or 24)   -- a long answer is cut, the tooltip says it whole
+				FitAnswer(b)
 				b.choiceIndex = i
 				table.insert(buttons, b)
 			end
@@ -363,7 +374,7 @@ local function Build()
 	-- the line under the title, whatever the size of the text (#182)
 	frame.text = Theme.NewText(frame, "Body", "text-1")
 	frame.text:SetPoint("TOPLEFT", frame.title, "BOTTOMLEFT", 0, -6)
-	frame.text:SetPoint("TOPRIGHT", frame.title, "BOTTOMRIGHT", 0, -6)
+	frame.text:SetWidth(WIDTH - 2 * MARGIN)   -- its own width: the height is asked before the window has a place
 	frame.text:SetJustifyH("LEFT")
 	frame.text:SetJustifyV("TOP")
 	frame.text:SetWordWrap(true)
@@ -376,18 +387,12 @@ local function Build()
 			if not ok and why then NS.NPCAlive:Explain("npc_refused_", why) end
 		end, "secondary")
 		-- ADR 0061: the heart of a flirt answer, 6 units before the centred label (hidden on a neutral answer)
-		b.heart = W.Icon(b, "heart", HEART, ROMANCE_TOKEN, "OVERLAY")
+		b.heart = W.Icon(b, "favorite", HEART, ROMANCE_TOKEN, "OVERLAY", true)
 		b.heart:SetPoint("RIGHT", b.label, "LEFT", -6, 0)
 		b.heart:Hide()
-		-- #337: the explanation takes the place of the "whole text" tooltip of a cut label, so a cut flirt answer shows its
-		-- whole text first, then the explanation
-		b.tipFn = function()
-			local tip = F.FlirtTip(b)
-			if b.auClipped and b.fullText then return b.fullText .. "\n" .. tip end
-			return tip
-		end
+		b.tipFn = function() return F.FlirtTip(b) end
 		W.Tooltip(b, b.tipFn)
-		b.auTip = nil   -- a neutral answer has no tooltip of its own (only the whole text when it is cut)
+		b.auTip = nil   -- a neutral answer has no tooltip
 		b:Hide()
 		frame.choiceButtons[i] = b
 	end

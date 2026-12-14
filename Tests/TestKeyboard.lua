@@ -248,7 +248,7 @@ T.run("#183: the paused state in words: the speak button's badge and the narrato
 	Reset()
 end)
 
-T.run("#185: /au combat shows and sets the In combat setting; the settings row cycles it", function()
+T.run("#185: /au combat shows and sets the In combat setting; the settings row too", function()
 	Reset()
 	SENT = {}
 	SlashCmdList.AZEROTHUNSPOKEN("combat")
@@ -262,11 +262,11 @@ T.run("#185: /au combat shows and sets the In combat setting; the settings row c
 	T.eq(NS.db.pacing.inCombat, "silent", "an unknown word changes nothing")
 	T.ok(T.sentContains("invalid value"), "and says so")
 	local row = NS.SettingsFrame:Row("opt_combat")
-	T.ok(row ~= nil and row.button ~= nil, "a row in the settings")
-	row.button:Click()
-	T.eq(NS.db.pacing.inCombat, "show", "the row cycles: silent -> show")
+	T.ok(row ~= nil and row.select ~= nil, "a row in the settings")
+	row.select:Choose("show")
+	T.eq(NS.db.pacing.inCombat, "show", "the menu sets it")
 	NS.SettingsFrame.panel:Refresh()
-	T.eq(row.button:GetText(), "show", "the row says the value")
+	T.eq(row.select:GetText(), "show", "the row says the value")
 	NS.db.pacing.inCombat = "hold"
 	Reset()
 end)

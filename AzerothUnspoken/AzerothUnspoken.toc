@@ -65,9 +65,13 @@ UI\Assets.lua
 UI\Theme.lua
 UI\Motion.lua
 UI\Widgets.lua
+UI\Widgets\Tooltip.lua
 UI\Widgets\Controls.lua
+UI\Widgets\Fields.lua
 UI\Widgets\DataTable.lua
+UI\Widgets\Sheet.lua
 UI\Widgets\ThinBar.lua
+UI\Widgets\Gloss.lua
 UI\Windows.lua
 UI\NarratorFrame.lua
 UI\SpeakButton.lua

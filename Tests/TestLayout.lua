@@ -169,15 +169,8 @@ end)
 T.run("#180: settings labels and value buttons fit, in English and Italian", function()
 	local panel = NS.SettingsFrame.panel
 	T.ok(panel ~= nil, "the panel exists")
-	local candidates = {
-		opt_chatmode = { "chatmode_PRIVATE_short", "chatmode_PREVIEW_short", "chatmode_CONFIRM_TO_SEND_short", "chatmode_AUTO_ONLY_IF_ALLOWED_short" },
-		opt_channel = { "channel_auto", "channel_SAY", "channel_EMOTE", "channel_PARTY", "channel_RAID", "channel_GUILD", "channel_INSTANCE_CHAT" },
-		opt_combat = { "combat_show", "combat_chatframe", "combat_hold", "combat_silent" },
-		opt_literary = { "literary_never", "literary_rare", "literary_normal" },
-		opt_depth = { "depth_natural", "depth_literary", "depth_elevated" },
-		opt_auto = { "consent_off_reading", "consent_off_ready", "consent_auto_fallback", "on", "off" },
-		opt_trp3_others = { "consent_off_reading", "consent_off_ready", "on", "off" },
-	}
+	panel:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 0, 0)   -- the canvas the client gives it
+	panel:SetSize(680, 560)
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
 		panel:Refresh()
@@ -187,20 +180,23 @@ T.run("#180: settings labels and value buttons fit, in English and Italian", fun
 				-- the label does not wrap (a cut label shows "..."): it fits its width
 				Fits(bad, row.label:GetText(), row.label._s.w or 226, "label")
 			end
-			if row.button and not row.action then
-				local values = {}
-				for _, k in ipairs(candidates[key] or {}) do table.insert(values, NS:L(k)) end
-				if key == "opt_auto" or key == "opt_trp3_others" then
-					table.insert(values, NS:L("consent_on_needs", NS:L("consent_needs_name_short")))
+			if row.button then Fits(bad, row.button:GetText(), row.button:GetWidth(), "button " .. key) end
+			-- a menu's field: every value it can show, up to its arrow
+			if row.select then
+				for _, c in ipairs(row.select.choices) do
+					if Units(c.text) + 12 + 32 > row.select:GetWidth() and not (key == "opt_wheel_preset" or key == "opt_wheel_emote") then
+						table.insert(bad, ("value %s '%s' in %d"):format(key, c.text, row.select:GetWidth()))
+					end
 				end
-				table.insert(values, row.button:GetText())
-				for _, v in ipairs(values) do
-					-- the button grows to its text up to the room it has (FitButton): the longest value must fit that room
-					local maxW = row.button.auMax or row.button:GetWidth()
-					Fits(bad, v, maxW, "button " .. key)
+			end
+			-- the words of a switch, whatever it says, up to the edge of its card
+			if row.switch and row.text then
+				local words = { "on", "off" }
+				if key == "opt_auto" then words = { "consent_off_reading", "consent_off_ready", "consent_auto_fallback", "on", "off" }
+				elseif key == "opt_trp3_others" or key == "opt_romance_adult" then words = { "consent_off_reading", "consent_off_ready", "on", "off" } end
+				for _, k in ipairs(words) do
+					if row.text:GetLeft() + Units(NS:L(k)) > row.switch.parent:GetRight() - 8 then table.insert(bad, ("switch %s '%s'"):format(key, NS:L(k))) end
 				end
-			elseif row.button then
-				Fits(bad, row.button:GetText(), row.button:GetWidth(), "action " .. key)
 			end
 		end
 		table.sort(bad)
@@ -238,18 +234,7 @@ T.run("#180 #182: journal tabs, the songbook and the soul window, in English and
 			NS.JournalFrame:Open(id)
 			local f = _G.AzerothUnspokenJournal
 			CheckWindow(f, ("%s journal %s"):format(lang, id), 680)
-			-- the tabs and the note do not overlap
-			local tabs = {}
-			for _, c in ipairs(f.children) do
-				if c.kind == "Button" and c:IsShown() and c._s.points and type(c._s.points[#c._s.points][2]) == "number"
-					and c:GetHeight() == 24 and c._s.points[#c._s.points][3] > -120 then table.insert(tabs, c) end
-			end
-			for i, a in ipairs(tabs) do
-				for j = i + 1, #tabs do
-					local ra, rb = Rect(a, f:GetWidth(), f:GetHeight()), Rect(tabs[j], f:GetWidth(), f:GetHeight())
-					if ra and rb then T.ok(not Overlaps(ra, rb), ("%s journal %s: two tabs do not overlap"):format(lang, id)) end
-				end
-			end
+			T.eq(table.concat(LAYOUT(f), "; "), "", ("%s journal %s: nothing over another, nothing outside, no words cut"):format(lang, id))
 			NS.JournalFrame:Close()
 		end
 		NS.ProfileFrame:Open()
@@ -258,20 +243,7 @@ T.run("#180 #182: journal tabs, the songbook and the soul window, in English and
 		AddOn_TotalRP3 = {}
 		NS.ProfileFrame:Refresh()
 		CheckWindow(p, lang .. " soul window with Total RP 3", 720)
-		local rects = {}
-		for _, c in ipairs(p.children) do
-			if c:IsShown() and c.kind ~= "Texture" then
-				local r = Rect(c, p:GetWidth(), p:GetHeight())
-				if r then table.insert(rects, r) end
-			end
-		end
-		local bad = {}
-		for i, a in ipairs(rects) do
-			for j = i + 1, #rects do
-				if Overlaps(a, rects[j]) then table.insert(bad, Describe(a) .. " over " .. Describe(rects[j])) end
-			end
-		end
-		T.eq(table.concat(bad, "; "), "", lang .. " soul window: nothing overlaps")
+		T.eq(table.concat(LAYOUT(p), "; "), "", lang .. " soul window: nothing overlaps")
 		NS.ProfileFrame:Close()
 		AddOn_TotalRP3 = nil
 	end
@@ -541,15 +513,10 @@ T.run("UI-6: the settings page's controls fit their sections, in English and Ita
 		NS.db.locale = lang
 		panel:Refresh()
 		for key, row in pairs(panel.rows) do
-			local control = row.seg or row.slider or row.box   -- UI-7: a copy box ends inside its section too
+			local control = row.seg or row.slider or row.box or row.select or row.switch   -- UI-7: a copy box ends inside its section too
 			if control then
-				local x = control._s.points[1][2]
 				local section = control.parent
-				T.ok(x + control:GetWidth() <= section:GetWidth() - 16, ("%s %s: ends at %d of %d"):format(lang, key, x + control:GetWidth(), section:GetWidth() - 16))
-			end
-			if row.switch and row.text then
-				local x = row.switch._s.points[1][2]
-				T.ok(x + 52 + Units(row.text:GetText()) <= row.switch.parent:GetWidth() - 8, ("%s %s: the state in words fits"):format(lang, key))
+				T.ok(control:GetRight() <= section:GetRight() - 8, ("%s %s: ends at %d of %d"):format(lang, key, control:GetRight(), section:GetRight()))
 			end
 		end
 		-- UI-7: the Info section's texts are one under the other, never over each other, and the section holds the boxes
@@ -578,7 +545,7 @@ T.run("#296: the journal's date column fits the 16-character stamp, and every ta
 	LM:Record({ kind = "first_visit", zone = "Elwynn Forest" })
 	local stamp = LM.Stamp(os.time())
 	T.eq(#stamp, 16, "the stamp has 16 characters")
-	local need = math.floor(#stamp * 0.6 * 13) + 8   -- 124.8 units of Mono 13 plus the cell's 8: 132
+	local need = math.ceil(#stamp * 0.6 * 13)   -- 124.8 units of Mono 13; the gap between two columns is the table's (W.TABLE_GAP)
 	for _, tab in ipairs(NS.JournalFrame.tabs) do
 		NS.JournalFrame:Open(tab.id)
 		local j = _G.AzerothUnspokenJournal
@@ -597,21 +564,18 @@ T.run("#296: the journal's date column fits the 16-character stamp, and every ta
 	NS.JournalFrame:Close()
 end)
 
--- #297: the traits title of a person's detail is one line, so the first trait button does not sit on a second line, in both
--- languages; the explanation moved to the buttons' tooltip
-T.run("#297: the traits title is one line and the buttons are below it", function()
+-- #297: "how you see them" is the title of a card, one line, and every menu is under it, in both languages; the explanation is in
+-- the menus' tooltip
+T.run("#297: the traits title is one line and the menus are below it", function()
 	NS.Relationships:AddPlayer("Dara-Stormrage", "user")
 	for _, lang in ipairs({ "en", "it" }) do
 		NS.db.locale = lang
 		NS.RelationsFrame:Open({ kind = "player", key = "Dara-Stormrage" })
 		local f = _G.AzerothUnspokenRelations
-		local title = f.dTraitsTitle
-		T.ok(title:GetStringHeight() <= title:FontSize() + 2, lang .. ": the title is one line")
-		T.ok(Units(title:GetText()) <= title:GetWidth(), lang .. ": the title fits its 332 units")
-		local ty = select(5, title:GetPoint())
-		for trait, b in pairs(f.dTraitBtns) do
-			local by = select(5, b:GetPoint())
-			T.ok(-by >= -ty + title:GetStringHeight(), lang .. ": " .. trait .. " starts under the title")
+		local title = f.dSees.title
+		T.ok(title:GetStringHeight() <= title:FontSize() + 2 and not title:IsTruncated(), lang .. ": the title is one line, whole")
+		for trait, b in pairs(f.dTraits) do
+			T.ok(b:GetTop() <= title:GetBottom(), lang .. ": " .. trait .. " starts under the title")
 		end
 		T.ok(NS:L("rel_trait_tip"):find(lang == "en" and "leaves it to the addon" or "lascia decidere all'addon", 1, true) ~= nil,
 			lang .. ": the tooltip carries the explanation")
@@ -619,6 +583,126 @@ T.run("#297: the traits title is one line and the buttons are below it", functio
 	end
 	NS.db.locale = "en"
 	NS.RelationsFrame:Close()
+end)
+
+-- #502: a long answer of the NPC dialogue wraps and its button grows: no words that only the mouse can show
+T.run("#502: the NPC dialogue: a long line and long answers are whole, in English and Italian", function()
+	local F = NS.DialogueFrame
+	local long = "Dove porta la strada, oltre il vecchio mulino e l'ansa del fiume dove aspettano i lupi, e chi la percorre ancora di notte?"
+	for _, lang in ipairs({ "en", "it" }) do
+		NS.db.locale = lang
+		F:Render({ state = "opened", roleLabel = "Guard", name = "Tom", line = ("Stay a while and listen, traveller. "):rep(5),
+			choices = { { text = "Why?" }, { text = long }, { text = long, romance = true }, { text = "Who?" } } })
+		FINISH_ANIMATIONS()
+		local f = F:GetFrame()
+		T.eq(table.concat(LAYOUT(f), "; "), "", lang .. ": nothing over another, nothing cut")
+		local b = f.choiceButtons
+		T.ok(b[2]:GetText() == "2. " .. long and not b[2].label:IsTruncated(), lang .. ": the whole answer")
+		T.ok(b[1]:GetHeight() == 24 and b[2]:GetHeight() > 24 and b[2]:GetHeight() >= b[2].label:GetStringHeight() + 8, lang .. ": its button is as tall as its lines")
+		T.ok(b[3].heart:GetLeft() >= b[3]:GetLeft() + 4, lang .. ": the heart of a flirt answer stays inside")
+		F:Hide()
+	end
+	NS.db.locale = "en"
+end)
+
+-- the measure itself (LAYOUT, MockWoWAPI.lua) finds what it is for
+T.run("UI-AC2: the layout check finds a text out of its window, two over each other and one cut", function()
+	local f = CreateFrame("Frame", nil, UIParent)
+	f:SetSize(200, 100)
+	f:SetPoint("CENTER", UIParent, "CENTER", 0, 0)
+	local function Text(words, x, y, width)
+		local fs = W.Text(f, "Body", "text-1")
+		fs:SetPoint("TOPLEFT", f, "TOPLEFT", x, -y)
+		fs:SetText(words)
+		if width then fs:SetWidth(width); fs:SetWordWrap(false) end
+		return fs
+	end
+	Text("one", 10, 10)
+	T.eq(#LAYOUT(f), 0, "one text: nothing to say")
+	local over = Text("two", 12, 12)
+	T.eq(#LAYOUT(f), 1, "one over another")
+	over:Hide()
+	local out = Text("a long line of words that leaves the frame", 10, 40)
+	T.ok(LAYOUT(f)[1]:find("out of its side", 1, true) ~= nil, "a text out of its window")
+	out:Hide()
+	Text("a long line of words", 10, 70, 60)
+	T.ok(LAYOUT(f)[1]:find("cut", 1, true) ~= nil, "a text with dots and no tooltip")
+	local b = W.Button(f, { height = 24 })
+	b:SetText("Go"); b:SetPoint("TOPLEFT", f, "TOPLEFT", 150, -10)
+	local c = W.Button(f, { height = 24 })
+	c:SetText("Stop"); c:SetPoint("TOPLEFT", f, "TOPLEFT", 160, -14)
+	T.ok(table.concat(LAYOUT(f), ";"):find("Button 'Go' over Button 'Stop'", 1, true) ~= nil, "two buttons over each other")
+	f:Hide()
+end)
+
+-- UI-AC2: every view of the kit, in both languages, in the three themes and at the smallest, the usual and the largest window scale:
+-- nothing over another, nothing outside, no words cut without a tooltip that says them whole. The longest real contents: long names,
+-- notes at their limit, a table with more rows than it shows.
+T.run("UI-AC2: every view opens whole, in English and Italian, at scale 0.8, 1 and 1.5", function()
+	local LM, R, Pers = NS.LivingMemory, NS.Relationships, NS.Personality
+	Restore()
+	for i = 1, 30 do LM:Record({ kind = "first_visit", zone = "Stranglethorn Vale, the long road to Booty Bay " .. i }) end
+	local key = "Maximilianus-Argentdawnkeep"
+	R:AddPlayer(key, "user")
+	R:SetNote("player", key, ("A note as long as the field allows, and then some more. "):rep(4):sub(1, R.NOTE_LEN))
+	R:SetTags("player", key, "guild, fair, old friend of the road, smith")
+	for i = 1, 20 do R:AddPlayer("Friend" .. i .. "-Argentdawnkeep", "user") end
+	R:Propose("Brenna-Argentdawnkeep", "group")
+	Pers:SetArchetype("veteran")
+	local J, RF = NS.JournalFrame, NS.RelationsFrame
+	local views = {
+		soul = function() NS.ProfileFrame:Open() return _G.AzerothUnspokenProfile end,
+		export = function() J:ShowExport(("a line of the journal "):rep(300)) return _G.AzerothUnspokenJournalExport end,
+		["relations list"] = function() RF:Open("list") return _G.AzerothUnspokenRelations end,
+		["relations people"] = function() RF:Open("people") return _G.AzerothUnspokenRelations end,
+		["relations options"] = function() RF:Open("options") return _G.AzerothUnspokenRelations end,
+		["relations detail"] = function() RF:Open({ kind = "player", key = key }) return _G.AzerothUnspokenRelations end,
+		["relations question"] = function()
+			RF:Open("list")
+			_G.AzerothUnspokenRelations.reset:Click()
+			return _G.AzerothUnspokenRelations.dialog
+		end,
+		settings = function()
+			local p = NS.SettingsFrame.panel
+			p:ClearAllPoints()
+			p:SetPoint("TOPLEFT", UIParent, "TOPLEFT", 0, 0)
+			p:SetSize(680, 560)
+			p:Show(); p:Refresh()
+			return p
+		end,
+	}
+	for page = 1, Wizard:NumberOfPages() do
+		views["guide " .. page] = function()
+			NS.db.ui.wizardDone = false
+			Wizard:Open()
+			for _ = 2, page do Wizard:GetFrame().next:Click() end
+			return Wizard:GetFrame()
+		end
+	end
+	for _, tab in ipairs(J.tabs) do
+		views["journal " .. tab.id] = function() J:Open(tab.id) return _G.AzerothUnspokenJournal end
+	end
+	for _, lang in ipairs({ "en", "it" }) do
+		for _, scale in ipairs({ 0.8, 1, 1.5 }) do
+			NS.db.locale = lang
+			Config:Set("ui.windowScale", scale)
+			Config:Set("ui.theme", ({ [0.8] = "accord", [1] = "nebula", [1.5] = "aurora" })[scale])
+			for name, open in pairs(views) do
+				local f = open()
+				FINISH_ANIMATIONS()
+				T.ok(f:IsVisible(), ("%s %s at %s: opens"):format(lang, name, scale))
+				T.eq(table.concat(LAYOUT(f), "; "), "", ("%s %s at %s: whole"):format(lang, name, scale))
+				local w = f
+				while w.parent and w.parent ~= UIParent do w = w.parent end
+				w:Hide()
+			end
+		end
+	end
+	Config:Set("ui.theme", "nebula")
+	for _, id in ipairs({ "Maximilianus-Argentdawnkeep" }) do R:Remove("player", id) end
+	for i = 1, 20 do R:Remove("player", "Friend" .. i .. "-Argentdawnkeep") end
+	Pers:Reset()
+	Restore()
 end)
 
 REALISTIC_TEXT = false
