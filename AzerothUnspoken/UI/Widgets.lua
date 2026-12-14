@@ -625,7 +625,8 @@ function W.ChoiceCard(parent, opts)
 	b.sub:SetPoint("TOPLEFT", b.title, "BOTTOMLEFT", 0, -4)
 	b.sub:SetWidth(width - (opts.toggle and 12 + room or 24))
 	b.sub:SetJustifyV("TOP")
-	if opts.onClick then b:SetScript("OnClick", opts.onClick) end
+	-- a card of the guide can ask for a consent: the question goes over the window the card is in
+	if opts.onClick then b:SetScript("OnClick", function(self, button) NS.Consent:AskedFrom(self, opts.onClick, self, button) end) end
 	function b:GetText() return self.title:GetText() end
 	function b:SetCard(title, sub, on, tag)
 		if title then self.title:SetText(tag and (title .. "  " .. W.Hex("accent-text") .. "(" .. tag .. ")|r") or title) end

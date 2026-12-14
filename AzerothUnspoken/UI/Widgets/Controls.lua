@@ -751,7 +751,7 @@ function W.Switch(parent, opts)
 	W.TrackState(b, Paint)
 	b:SetScript("OnClick", function(self)
 		if not self:IsEnabled() then return end
-		if opts.ask then opts.ask(not self.on) else self:SetOn(not self.on) end
+		if opts.ask then NS.Consent:AskedFrom(self, opts.ask, not self.on) else self:SetOn(not self.on) end
 	end)
 	if opts.tip then W.Tooltip(b, opts.tip) end
 	Paint()
@@ -1110,8 +1110,12 @@ function W.Dialog(parent, name, opts)
 		end
 	end
 	d:SetScript("OnHide", function(self)
+		-- hidden with the whole interface (Alt+Z, a cinematic) the question is still open, and comes back as it was; hidden because its
+		-- window closed it is cancelled, and does not wait there for the window to open again
+		if self:IsShown() and (host == UIParent or host:IsShown()) then return end
 		local q = self.question
 		self.question = nil
+		if self:IsShown() then self:Hide() end
 		if q and q.onCancel then q.onCancel() end
 	end)
 	local function Move() Focus(not d.onConfirm and d.confirm:IsEnabled()) end

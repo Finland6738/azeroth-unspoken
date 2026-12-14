@@ -1153,6 +1153,11 @@ function Narrator:UpdateCounter()
 	local words = NS:L(over and "gw_bytes_over" or "gw_bytes", used, limit)
 	frame.counter:SetText(over and Theme.WithCue("err", words) or words)
 	Theme.Text(frame.counter, BoxInk(over and "err" or "text-3"))
+	local lines = math.ceil(frame.counter:GetStringHeight() or 0)
+	if frame.counterLines ~= lines then   -- it takes another line (a large text): the box makes room
+		frame.counterLines = lines
+		self:Layout()
+	end
 	return used, limit
 end
 
@@ -1383,7 +1388,10 @@ local function Build()
 	-- barra della proposta (#186): the channel, Discard in words alone, the others outlined and one filled button, Send
 	local bar = Bar()
 	frame.bar = bar
-	frame.channelBtn = ChannelSelect(bar, "tip_channel", function(channel) NS.Gateway:SetChannel(channel) end, FillChannels)
+	frame.channelBtn = ChannelSelect(bar, "tip_channel", function(channel)
+		-- a group that ended while the menu was open: the menu goes back to the channel the proposal has
+		if not NS.Gateway:SetChannel(channel) then FillChannels() end
+	end, FillChannels)
 	frame.sendBtn = Btn(bar, "btn_send", "filled", nil, function()
 		NS.Gateway:PlayerAction(function() NS.Gateway:SendPending() end)
 	end)

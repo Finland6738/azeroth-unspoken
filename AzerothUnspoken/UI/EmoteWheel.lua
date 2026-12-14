@@ -208,6 +208,10 @@ local function Build()
 		if st.open then
 			st.open = false
 			st.lit = nil
+			-- the interface hides, not the wheel itself: it must not come back with it, nor keep the mouse and the keys
+			frame:EnableMouse(false)
+			frame.keys:Hide()
+			if frame:IsShown() then frame:Hide() end
 		end
 	end)
 	W.CloseOnEscape(Wheel.NAME)
@@ -494,13 +498,12 @@ function Wheel:Choose(i)
 	return Play(items[i].token)
 end
 
----A click on the wheel of the press mode: plays the slice under the cursor, or cancels in the centre.
+---A click on the wheel of the press mode: plays the slice that is lit, or cancels when none is (the centre, a corner outside the disc).
 ---@return string token or "cancel"
 function Wheel:Click()
 	if not st.open then return "cancel" end
-	local x, y = Cursor()
-	local i = x and M.Pick(x - st.cx, y - st.cy, st.n, st.dead) or not x and st.lit or nil
-	if i then return Play(items[i].token) end
+	self:Follow(true)
+	if st.lit then return Play(items[st.lit].token) end
 	Close(false)
 	return "cancel"
 end

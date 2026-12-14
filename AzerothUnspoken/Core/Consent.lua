@@ -60,12 +60,37 @@ end
 local open           -- { id, dialog } while a question is on screen
 local free, guides   -- the dialog with no window under it; the ones of other windows, by window
 
+local from           -- the window of the control that is asking: nil when nobody said it, false outside every window of the addon
+
+---Runs `fn` as the click of `control`: a question it asks goes over the window the control is in. The window raised last is not always
+---that one: the client raises a window also for a click on something in it, and tells nobody.
+---@param control table
+---@param fn fun(...)
+function Consent:AskedFrom(control, fn, ...)
+	local before, w = from, control
+	from = false
+	while type(w) == "table" and w ~= UIParent and not from do
+		for _, window in ipairs(NS.Windows.list) do if window == w then from = w end end
+		w = w:GetParent()
+	end
+	local ok, err = pcall(fn, ...)
+	from = before
+	if not ok then error(err, 0) end
+end
+
+---Cancels the question that is over `window` (it goes to another page).
+---@param window table
+function Consent:LeavePage(window)
+	if open and open.dialog:GetParent() == window then self:Cancel(open.id) end
+end
+
 ---The dialog for a question asked now, built the first time; nil when the client cannot build one (the warning goes to the chat).
 ---@return table? dialog
 function Consent:Dialog()
 	local W, Shell, Windows = NS.Widgets, NS.Shell, NS.Windows
 	if not W then return nil end
-	local top = Windows and Windows:Top()
+	local top = from
+	if from == nil then top = Windows and Windows:Top() end
 	local ok, d = pcall(function()
 		if top and Shell and Shell.dialog and Shell.dialog:GetParent() == top then return Shell.dialog end
 		if top then

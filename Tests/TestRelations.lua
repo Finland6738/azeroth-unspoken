@@ -1655,7 +1655,7 @@ T.run("#37: tratti e ruolo dell'interlocutore dal dettaglio, consenso TRP3 nelle
 	SENT = {}
 	row:Click()
 	T.eq(NS.db.interlocutor.trp3Others, false, "il primo clic chiede soltanto (#178)")
-	T.ok(T.sentContains("Total RP 3"), "e mostra l'avviso")
+	T.ok(NS.Consent:Dialog().title:GetText():find("Total RP 3", 1, true), "e mostra l'avviso, nella sua finestra")
 	row:Click()
 	T.eq(NS.db.interlocutor.trp3Others, false, "un doppio clic non lo accende")
 	ADVANCE(NS.Consent.MIN_DELAY + 0.5)

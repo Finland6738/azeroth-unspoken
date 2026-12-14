@@ -474,7 +474,7 @@ NS:RegisterLanguage("it", {
 		wiz_tour_pause = "Pausa", wiz_tour_pause_text = "Zittisce subito il narratore; di nuovo per riprendere.",
 		wiz_tour_history = "Cronologia del narratore", wiz_tour_history_text = "Le ultime frasi che hai letto.",
 		wiz_tour_npc = "Dialogo con gli NPC", wiz_tour_npc_text = "Parla con l'NPC che hai davanti; un tasto per ogni risposta, da 1 a 5.",
-		wiz_tour_wheel = "Ruota delle emote", wiz_tour_wheel_text = "Tieni premuto il tasto, punta un'emote, rilascia per eseguirla.",
+		wiz_tour_wheel = "Ruota delle emote", wiz_tour_wheel_text = "Aprila con il suo tasto, punta un'emote ed eseguila.",
 		wiz_tour_journal = "Diario", wiz_tour_journal_text = "Ricordi, luoghi, storie e canzoniere.",
 		wiz_tour_relations = "Relazioni", wiz_tour_relations_text = "Le persone e gli NPC che conosci, e come li vedi.",
 		wiz_tour_soul = "Anima", wiz_tour_soul_text = "Il carattere del tuo personaggio e gli argomenti da evitare.",

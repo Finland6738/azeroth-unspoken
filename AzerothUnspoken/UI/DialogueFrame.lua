@@ -184,7 +184,7 @@ local function ShowKey(b, n)
 	local key = NS.Compat.SafeCall("GetBindingKey", "AZEROTHUNSPOKEN_ANSWER" .. n)
 	local words = type(key) == "string" and key ~= "" and (NS.Compat.SafeCall("GetBindingText", key) or key) or ""
 	b.key:SetText(type(words) == "string" and words or "")
-	local room = b.key:GetText() ~= "" and math.ceil(b.key:GetStringWidth() or 0) + 12 or 0
+	local room = type(words) == "string" and words ~= "" and math.ceil(b.key:GetStringWidth() or 0) + 12 or 0
 	b:SetTrail(room > 0 and b.key or nil, room)
 	b.key:SetShown(room > 0)
 end

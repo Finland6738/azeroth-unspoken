@@ -469,7 +469,7 @@ NS:RegisterLanguage("en", {
 		wiz_tour_pause = "Pause", wiz_tour_pause_text = "Silences the narrator at once; again to resume.",
 		wiz_tour_history = "Narrator history", wiz_tour_history_text = "The last lines you have read.",
 		wiz_tour_npc = "NPC dialogue", wiz_tour_npc_text = "Talk with the NPC in front of you; keys for answers 1 to 5.",
-		wiz_tour_wheel = "Emote wheel", wiz_tour_wheel_text = "Hold its key, point at an emote, release to play it.",
+		wiz_tour_wheel = "Emote wheel", wiz_tour_wheel_text = "Open it with its key, point at an emote and play it.",
 		wiz_tour_journal = "Journal", wiz_tour_journal_text = "Memories, places, stories and the songbook.",
 		wiz_tour_relations = "Relationships", wiz_tour_relations_text = "The people and NPCs you know, and how you see them.",
 		wiz_tour_soul = "Soul", wiz_tour_soul_text = "Your character's temperament, and topics to avoid.",

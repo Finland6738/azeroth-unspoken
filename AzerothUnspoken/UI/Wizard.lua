@@ -525,6 +525,7 @@ end
 ---@return boolean moved
 function Wizard:GoTo(page)
 	if not frame or not Visible(page) or page == step then return false end
+	NS.Consent:LeavePage(frame)
 	step = page
 	self:Render()
 	return true
@@ -604,6 +605,7 @@ function Wizard:Open()
 			return false
 		end
 	end
+	NS.Consent:LeavePage(frame)
 	step = 1
 	frame:Show()
 	self:Render()

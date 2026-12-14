@@ -610,6 +610,83 @@ T.run("#504: the right stick of a controller points, without being taken; a clie
 	Reset()
 end)
 
+---------------------------------------------------------------------------
+-- What the review of the step found
+---------------------------------------------------------------------------
+T.run("UI-AC4: a question survives Alt+Z with the interface, and goes for good with its window", function()
+	Reset()
+	Wizard:Open(); Wizard:GoTo(7)
+	Gateway:SelectAuto()
+	local d, f = Consent:Dialog(), Wizard:GetFrame()
+	d.scripts.OnHide(d)   -- the whole interface is hidden: the dialog and the guide are still shown
+	T.ok(Consent:IsOpen("auto") and d.question ~= nil and d:IsShown(), "Alt+Z: still open")
+	ADVANCE(Consent.MIN_DELAY + 0.1)
+	T.ok(d.confirm:IsEnabled(), "and its button wakes up")
+	f.shown = false
+	d.scripts.OnHide(d)   -- the guide closes: the client tells its children
+	T.ok(not d:IsShown() and not Consent:IsOpen("auto"), "with the guide it goes, and is not there when the guide opens again")
+	f.shown = true
+	-- /au wizard with a question open: another page
+	Wizard:GoTo(7)
+	Gateway:SelectAuto()
+	Wizard:Open()
+	T.ok(not Consent:IsOpen("auto") and not d:IsShown(), "the guide from the start cancels it")
+	Reset()
+end)
+
+T.run("UI-AC4: the question goes over the window of the control that asks, whichever was raised last", function()
+	Reset()
+	Wizard:Open(); Wizard:GoTo(7)
+	local guide = Wizard:GetFrame()
+	NS.OpenSettings("privacy")
+	T.eq(Windows:Top(), _G.AzerothUnspokenWindow, "the main window was raised last")
+	for _, b in ipairs(VISIBLE_BUTTONS(guide)) do
+		if b.auCard and b:GetText():find(NS:L("chatmode_AUTO_ONLY_IF_ALLOWED_short"), 1, true) then b:Click() end
+	end
+	local over
+	for _, c in ipairs(guide.children) do if c.question and c.question.consent == "auto" then over = c end end
+	T.ok(over ~= nil and over:IsShown(), "over the guide, whose card was clicked")
+	Consent:Reset()
+	Wizard:GetFrame().scripts.OnMouseDown(guide)
+	NS.SettingsFrame:Row("opt_auto").switch:Click()
+	T.ok(NS.Shell.dialog.question ~= nil and NS.Shell.dialog:IsShown(), "over the main window, whose switch was clicked")
+	Reset()
+end)
+
+T.run("UI-AC4: the channel that is refused does not stay in the menu; the counter that grows gets its room", function()
+	Reset()
+	local p = Propose()
+	IsInGroup = function() return true end
+	box.channelBtn:Open()
+	IsInGroup = function() return false end
+	W.Menu.frame.rows[3]:Click()
+	T.ok(p.channel == "SAY" and box.channelBtn:GetText() == "/s", "the group ended: the menu says what the proposal has")
+	Config:Set("ui.narrator.fontSize", 28)
+	NS.db.locale = "it"
+	Narrator:OpenEditor()
+	box.editor:SetText(("x"):rep(400))
+	Narrator:UpdateCounter()
+	T.ok(box.counter:GetBottom() >= box.bar:GetTop(), "the counter on two lines is still over the buttons")
+	Reset()
+end)
+
+T.run("UI-AC4: the wheel of the press mode: nothing lit, nothing played; Alt+Z does not leave it there", function()
+	Reset()
+	Config:Set("ui.wheel.mode", "press")
+	Wheel:Open()
+	Clean(EMOTES_DONE)
+	local r = Wheel.state.r - 4
+	At(r, r)   -- a corner of its square, outside the disc
+	T.eq(Wheel.state.lit, nil, "nothing is lit")
+	Wheel.frame.scripts.OnMouseUp(Wheel.frame, "LeftButton")
+	T.ok(#EMOTES_DONE == 0 and not Wheel:IsOpen(), "and the click plays nothing")
+	Wheel:Cancel(true)
+	Wheel:Open()
+	Wheel.frame.scripts.OnHide(Wheel.frame)
+	T.ok(not Wheel:IsOpen() and not Wheel.frame:IsShown() and not Wheel.frame:IsMouseEnabled() and not Wheel.frame.keys:IsShown(), "hidden with the interface: gone, with its mouse and its keys")
+	Reset()
+end)
+
 T.run("UI-AC4: no error intercepted", function()
 	local said = {}
 	for _, e in ipairs(NS.Diagnostics.errors) do said[#said + 1] = tostring(type(e) == "table" and e.message or e) end
