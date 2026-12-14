@@ -75,7 +75,7 @@ def used_icons(glyphs):
     files = [os.path.join(d, f) for d, _, names in os.walk(folder) for f in names if f.endswith(".lua") and f != "Assets.lua"]
     for path in files + [os.path.join(ADDON, "Core", "Emotes.lua")]:
         code = re.sub(r"--[^\n]*", "", read(path))
-        out |= set(re.findall(r'(?:\b(?:icon|emptyIcon) = |\bIcon\((?:[\w.]+, )?|IconButton\(h, |Header\("\w+", |SetIcon\(|Mark\()"(\w+)"', code))
+        out |= set(re.findall(r'(?:\b(?:icon|emptyIcon) = |\bIcon\((?:[\w.]+, )?|IconButton\(h, |\bCard\("\w+", |SetIcon\(|Mark\()"(\w+)"', code))
         for pair in re.findall(r'SetIcon\([^()"]*(?:and|or) "(\w+)" or "(\w+)"', code):
             out |= set(pair)
         for table in re.findall(r"(?:TONE_ICONS|CUE_ICONS|Emotes\.ICONS) = \{(.*?)\}", code, re.S):

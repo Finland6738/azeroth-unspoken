@@ -185,7 +185,7 @@ NS:RegisterLanguage("en", {
 		values_literary = "never, rare, normal",
 		help_literary = "how often verses, songs and tales come (private; shared only with the Bard's Share)",
 		-- #281: how the character is named
-		opt_namestyle = "Character's name",
+		opt_namestyle = "First or last name",
 		opt_namestyle_tip = "How the addon names your character before an emote: in the narrator, in an emote proposed for a channel other than /e, in the /au test preview. The name comes from Total RP 3 (first and last name) when \"Name from Total RP 3\" is on and your profile has a first name, else from your character's name, whose first word is the first name and the rest the surname. Both (default), first name or last name; without a surname you are always named by the first name. On /e the game itself writes your character's name, whatever this setting says.",
 		namestyle_first = "first name", namestyle_last = "last name", namestyle_both = "both names",
 		namestyle_now = "character's name: %s (%s)",
@@ -812,6 +812,7 @@ NS:RegisterLanguage("en", {
 		opt_offer_tip = "A button appears when you speak with an NPC who can answer. Off: the dialogue opens with its key or /au talk.",
 		opt_npcs_note = "How NPCs see you, favours and nicknames: Relationships > Options.",
 		opt_attraction = "Attraction axis",
+		opt_romance_tone_wait = "Explicit needs the 18+ consent, here below.",
 		opt_card_key = "Key and opening",
 		opt_wheel_bind = "Use the middle mouse button",
 		opt_card_slices = "Slices",

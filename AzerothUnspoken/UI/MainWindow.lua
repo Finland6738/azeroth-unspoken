@@ -269,14 +269,18 @@ function MainWindow:Dock(width, height, left)
 		frame.body:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", 0, room)
 		frame.dockLine:SetShown(room > 0)
 		frame.dockLine:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", 0, room)
-		frame.dockLine:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", 0, room)
+		frame.dockLine:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", frame.rail, room)
 		if NS.Shell then NS.Shell:Layout() end
 	end
 	if not height then return nil end
 	local l, b, r = self:Rect()
-	local least, most = l + gap * k, r - width - 32 * k   -- the grip keeps its corner
+	local least, most = l + (frame.rail + gap) * k, r - width - 32 * k   -- the grip keeps its corner
 	return max(least, min(max(most, least), left or least)), b + gap * k
 end
+
+---The width of the rail: the strip is at its right.
+---@param width number
+function MainWindow:SetRail(width) frame.rail = width end
 
 ---@return boolean docked the narrator's box is inside the window now
 function MainWindow:IsDocked() return frame ~= nil and frame.dockRoom > 0 end
@@ -330,7 +334,7 @@ local function Build()
 	local f = CreateFrame("Frame", MainWindow.NAME, UIParent)
 	f:Hide()   -- #192: hidden before anything else can fail, so a broken build never leaves a frame that blocks clicks
 	frame = f
-	f.auName, f.auTextScope, f.dockRoom = MainWindow.NAME, true, 0
+	f.auName, f.auTextScope, f.dockRoom, f.rail = MainWindow.NAME, true, 0, 0
 	f:SetMovable(true)
 	f:SetClampedToScreen(true)
 	-- the client must not keep a place of its own for it: the addon saves it

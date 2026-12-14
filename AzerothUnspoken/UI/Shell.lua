@@ -254,7 +254,7 @@ local function Build()
 	Shell.dialog = W.Dialog(f, "AzerothUnspokenWindowDialog", { width = 440, area = f.body })
 	Shell.snackbar = W.Snackbar(f)
 	Shell.snackbar:ClearAllPoints()
-	Shell.snackbar:SetPoint("BOTTOMRIGHT", f.body, "BOTTOMRIGHT", -Shell.PAD, 60)
+	Shell.snackbar:SetPoint("BOTTOMRIGHT", f.body, "BOTTOMRIGHT", -Shell.PAD, Shell.BOTTOM + 44)   -- over the buttons of the page
 	parts = p
 	Shell.parts = p
 	return true
@@ -287,6 +287,7 @@ function Shell:PageWidth() return parts and max(parts.page:GetWidth() or 0, 1) o
 local function Arrange()
 	local f, rail = MainWindow:Frame(), RailWidth()
 	LayoutRail()
+	MainWindow:SetRail(rail)
 	parts.row:ClearAllPoints()
 	parts.row:SetPoint("TOPLEFT", f.body, "TOPLEFT", rail + Shell.PAD, 0)
 	parts.row:SetPoint("TOPRIGHT", f.body, "TOPRIGHT", -Shell.PAD, 0)

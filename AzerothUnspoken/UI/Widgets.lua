@@ -500,13 +500,13 @@ function W.Card(parent, opts)
 	local left = c.pad
 	if opts.icon then
 		c.icon = W.Icon(c, opts.icon, 20, "accent-text", "ARTWORK")
-		c.icon:SetPoint("TOPLEFT", c, "TOPLEFT", left, -14)
 		left = left + 28
 	end
 	c.title = W.Text(c, "title-medium", "text-1")
 	c.title:SetPoint("TOPLEFT", c, "TOPLEFT", left, -15)
 	c.title:SetPoint("TOPRIGHT", c, "TOPRIGHT", -c.pad, -15)
 	if c.title.SetWordWrap then c.title:SetWordWrap(false) end
+	if c.icon then c.icon:SetPoint("RIGHT", c.title, "LEFT", -8, 0) end   -- level with its words, whatever their size
 	function c:SetTitle(text) self.title:SetText(text or "") end
 	---@param bottom number where the lowest row ends, from the top
 	---@return number height

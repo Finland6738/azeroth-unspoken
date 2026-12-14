@@ -72,7 +72,7 @@ local function BuildScale(card, form, id)
 		local right = x + width - 32   -- the cross has its place also when there is nothing to take back
 		Put(row.clear, card, right + 4, y)
 		if width >= ONE_LINE * grow then
-			local name = math.ceil(168 * grow)
+			local name = form.names
 			local badge = math.ceil(84 * grow)
 			local room = width - 32 - name - value - badge - 16
 			row.label:SetWidth(name - 8)
@@ -129,12 +129,12 @@ local function Build(host)
 	-- the archetype, how many traits are chosen, a row for each trait with a scale, then the voice and the origin
 	local card = W.Card(body, { icon = "psychology" })
 	local form = W.Form(card)
-	frame.traits = card
+	frame.traits, frame.form = card, form
 	frame.archLabel = Caption(card)
 	frame.arch = W.Select(card, { width = 220, onSelect = function(id)
 		Change(function() Personality:SetArchetype(id) end)
 	end })
-	form:Add({ label = frame.archLabel, control = frame.arch, want = 260, least = 160, resize = function(w) frame.arch:SetWidth(w) end })
+	form:Add({ label = frame.archLabel, control = frame.arch, want = 340, least = 160, resize = function(w) frame.arch:SetWidth(w) end })
 	frame.archHelp = W.Text(card, "body-small", "text-2")
 	form:Add({ text = frame.archHelp })
 	-- how many of the traits the player chose: a number and a thin bar (the rest come from Total RP 3, the game or stay neutral)
@@ -203,6 +203,14 @@ local function Arrange(width)
 	local top = W.TextHeight(frame.intro, room) + 12
 	local body, gap = frame.area.body, W.GRID.gap
 	local beside = room >= WIDE
+	local widest = 0   -- the column of the names of the traits: the longest one
+	for _, row in pairs(rows) do
+		if row.slider then
+			row.label:SetWidth(0)
+			widest = math.max(widest, math.ceil(row.label:GetStringWidth() or 0))
+		end
+	end
+	frame.form.names = widest + 12
 	frame.traits:Layout(beside and room - SIDE - gap or room)
 	frame.avoid:Layout(beside and SIDE or room)
 	Put(frame.traits, body, 0, top)

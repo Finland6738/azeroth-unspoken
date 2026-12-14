@@ -23,8 +23,8 @@
 
 Google's [Material Symbols Rounded](https://fonts.google.com/icons), Apache License 2.0 (`Media/symbols-LICENSE.txt`,
 [third-party.md](../third-party.md)), drawn by `tools/make_icons.py` from the official font at a pinned commit: weight 400, grade 0,
-optical size 24. The atlas is `Media/symbols.tga`, 512 by 512, cells of 48 pixels, ten per row: 68 outlined glyphs, then
-28 filled ones (96 of 100 cells). Sizes in the interface: 20 in buttons and tabs, 18 in chips and small buttons, 14
+optical size 24. The atlas is `Media/symbols.tga`, 512 by 512, cells of 48 pixels, ten per row: 72 outlined glyphs, then
+28 filled ones: the 100 cells are full, so one more glyph needs a larger sheet. Sizes in the interface: 20 in buttons and tabs, 18 in chips and small buttons, 14
 inside a line of text, 32 over an empty table, 24 on the emote wheel.
 
 | Table in the code | What it picks |
@@ -43,37 +43,37 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 | `chevron_right` |  | "This opens a choice": turned down on a menu that is closed, up on one that is open | Select, channel chip |
 | `check` |  | Chosen; done; yes | checks, chips, segmented button, menus, a question about an identity, the cue of `ok` |
 | `close` |  | Close, cancel, take away a choice, empty a field, dismiss | title bar, snackbar, search field, traits, people met, the cue of `err` |
-| `south_east` |  | The grip that resizes a window (UI-AC3) | — |
+| `south_east` |  | The grip that resizes a window | main window |
 | `arrow_upward` |  | Ascending order | table headers, "Sort by" |
 | `arrow_downward` |  | Descending order | table headers, "Sort by" |
-| `arrow_back` |  | Back to the list | journal (a story, a song), a person's detail |
+| `arrow_back` |  | Back to the list | journal (a story, a song) |
 | `add` |  | One step more | sliders, the guide's intensity |
 | `remove` |  | One step less | sliders, the guide's intensity |
 | `search` |  | Search | search field |
-| `info` | yes | Info: who made the addon, its licence; also what shows for a name the atlas does not have | Settings > Info |
+| `info` | yes | Info: who made the addon, its licence; also what shows for a name the atlas does not have | rail of the window, Info, Settings > Privacy |
 | `warning` |  | Careful: something to know before going on | result lines, tooltips, the cue of `warn` |
 | `error` |  | It did not work | result lines, tooltips |
 | `check_circle` |  | It worked | result lines, tooltips |
-| `help` |  | Help for a page (UI-AC3) | — |
-| `lock` |  | Something locked (UI-AC3: the journal while the memory is off) | — |
-| `history_edu` | yes | The Journal | Settings > General |
-| `handshake` | yes | Relationships, the people you know | journal tab, relationships (empty list, options), Settings > General |
-| `psychology` | yes | The Soul: traits, yours or another person's | soul window, a person's detail, Settings > General |
-| `settings` | yes | The settings | the guide's last page |
-| `history` | yes | What happened: the memories, the narrator's history | journal tab, narrator box, Settings > Narrator |
-| `location_on` | yes | Places | journal tab |
-| `flag` | yes | Flags | journal tab |
-| `schedule` | yes | This session | journal tab |
-| `auto_stories` | yes | Stories | journal tab |
-| `queue_music` | yes | The songbook | journal tab |
-| `list` | yes | A list of everyone | relationships tab |
-| `person_search` | yes | People met, waiting for a choice | relationships tab, journal tab, its empty table |
-| `tune` | yes | Options; what you set yourself | relationships tab, a person's detail, Settings > General |
+| `help` |  | Help for a page (a step still to come) | — |
+| `lock` |  | Something locked (a step still to come) | — |
+| `history_edu` | yes | The Journal | rail of the window |
+| `handshake` | yes | Relationships, the people you know | rail of the window, relationships (empty list) |
+| `psychology` | yes | The Soul: traits, yours or another person's | rail of the window, soul page, a person's sheet |
+| `settings` | yes | The settings | rail of the window, the guide's last page, the client's Settings |
+| `history` | yes | What happened: the memories, the narrator's history | journal page, narrator box, Settings > Narrator |
+| `location_on` | yes | Places | journal page |
+| `flag` | yes | Facts: what the lines remember of you | journal page |
+| `schedule` | yes | This session | journal page |
+| `auto_stories` | yes | Stories | journal page, Settings > General |
+| `queue_music` | yes | The songbook | journal page |
+| `list` | yes | A list of everyone | relationships page, the presets of the emote wheel |
+| `person_search` | yes | People met, the players you meet | relationships page, its empty table, relationships (options) |
+| `tune` | yes | Options; what you set yourself | relationships page, a person's sheet, Settings > General, Settings > Narrator |
 | `palette` | yes | Appearance | Settings > Appearance |
 | `chat` | yes | Chat: what others may read; an emote without a picture of its own | Settings > Chat, emote wheel |
-| `record_voice_over` | yes | A voice: the narrator's settings, the character's inner voice | Settings > Narrator, soul window |
+| `record_voice_over` | yes | The voice of the narrator: its settings, what it tells | Settings > Narrator, relationships (options) |
 | `mood` | yes | Emotes | Settings > Emote wheel |
-| `favorite` | yes | Romance | romance popup, a flirt answer, the voice of romance, Settings > Romance |
+| `favorite` | yes | Romance; Ko-fi, the support to the addon | romance popup, a flirt answer, the voice of romance, Settings > NPCs, Info |
 | `extension` | yes | Modules | Settings > Modules |
 | `privacy_tip` | yes | Privacy and consents: what asks first | Settings > Privacy, relationships (options) |
 | `school` |  | The setup guide | Settings > General |
@@ -83,22 +83,22 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 | `file_export` |  | Export as a text to copy | journal, relationships |
 | `edit` |  | Edit a text (UI-AC4: the proposal) | — |
 | `person_add` |  | Add a person | people met |
-| `person_off` |  | Remove a person | a person's detail |
-| `restart_alt` |  | Start again from neutral | soul window |
-| `refresh` |  | Back to the place or the values of the start | Settings (window and narrator positions, the wheel's slices) |
+| `person_off` |  | Remove a person | a person's sheet |
+| `restart_alt` |  | Start again from neutral | soul page |
+| `refresh` |  | Back to the place or the values of the start; reload the interface | Settings (window and narrator positions, the wheel's slices, after a change of language) |
 | `keyboard` |  | Keys | Settings > Emote wheel, the guide's last page |
-| `content_copy` |  | Copy (UI-AC3: the Ko-fi box) | — |
+| `content_copy` |  | Copy (a step still to come: the game lets no addon copy a text by itself) | — |
 | `share` |  | Share a piece of the Bard | narrator box |
 | `star` | yes | A favourite | songbook |
-| `ink_pen` |  | The Speak button: a line of your character | Speak button |
-| `pause` |  | Pause the narrator | narrator box |
-| `play_arrow` |  | Resume the narrator | narrator box |
-| `visibility_off` |  | Out of sight: hide the box; a topic to avoid | narrator box, soul window |
+| `ink_pen` |  | The Speak button: a line of your character | Speak button, Settings > Chat |
+| `pause` |  | Pause the narrator | narrator box, title bar of the window, Settings > Narrator |
+| `play_arrow` |  | Resume the narrator | narrator box, title bar of the window |
+| `visibility_off` |  | Out of sight: hide the box; a topic to avoid | narrator box, soul page |
 | `menu_book` | yes | The voice of the narrator | narrator box |
-| `visibility` | yes | The inner voice; what the addon observed | narrator box, a person's detail |
+| `visibility` | yes | The inner voice; what the addon observed | narrator box, a person's sheet |
 | `person` | yes | The voice of the character | narrator box |
-| `forum` | yes | The voice of an NPC, a dialogue | narrator box |
-| `music_note` | yes | The voice of the Bard | narrator box |
+| `forum` | yes | The voice of an NPC, a dialogue, the NPCs | narrator box, Settings > NPCs, relationships (options) |
+| `music_note` | yes | The voice of the Bard | narrator box, Settings > Narrator |
 | `waving_hand` |  | On the emote wheel only: greetings | emote wheel |
 | `train` |  | On the emote wheel only: the train | emote wheel |
 | `swords` |  | On the emote wheel only: a taunt | emote wheel |
@@ -108,6 +108,10 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 | `notifications` |  | On the emote wheel only: the cow | emote wheel |
 | `shopping_bag` |  | On the emote wheel only: eating and drinking | emote wheel |
 | `fiber_manual_record` |  | On the emote wheel only: tears and mourning | emote wheel |
+| `format_size` |  | The size of the text and of the window | Settings > Appearance |
+| `speed` |  | How much and how often: the lines, the messages | Settings > Narrator, Settings > Chat |
+| `badge` |  | Who your character is: the name, the Total RP 3 status | Settings > General, Settings > Chat |
+| `library_books` |  | The packs of lines | Settings > General, Settings > Modules |
 
 ## 4. Wanted exceptions
 

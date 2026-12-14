@@ -145,6 +145,7 @@ FONTS = {
     "GameFontHighlightSmall": "FrameXML font object",
     "ChatFontNormal": "FrameXML font object, the fallback of the font",
     "AzerothUnspokenFont": "not a FrameXML object: the prefix of the font objects the addon makes itself with CreateFont (UI/Theme.lua)",
+    "AzerothUnspokenWindowFont": "not a FrameXML object: the prefix of the main window's own font objects, made with CreateFont (UI/Theme.lua, #503)",
 }
 
 # Modelli di CreateFrame che il dump non può elencare (XML di FrameXML)

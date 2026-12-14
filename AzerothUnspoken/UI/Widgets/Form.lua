@@ -78,6 +78,7 @@ end
 ---  { text = fs }: a paragraph as wide as the card, hidden while it is empty;
 ---  { items = { frames } }: buttons or chips, left to right and then on another line;
 ---  { layout = fn(x, y, width) -> height }: anything else.
+---A control without a label goes under the one before it when `under` is set, as far from the edge as that one.
 ---Every row may have `shown` (a function: no, and it takes no room) and `gap` (the room over it). `:Add(row)` returns the row.
 ---`card:Layout(width)` is made here: it places the rows and fits the card.
 ---@param card table
@@ -116,6 +117,7 @@ function W.Form(card)
 				end
 			end
 		end
+		local indent = 0   -- where the control before starts: 0, or the column of the labels
 		for i, row in ipairs(rows) do
 			y = y + (i > 1 and (row.gap or F.gap) or 0)
 			if row.control then
@@ -124,6 +126,7 @@ function W.Form(card)
 				local least = min(row.least or want, want)
 				local beside = row.label ~= nil and row.natural <= column and column + least + tail <= inner
 				local x, room = pad, inner
+				if row.under then x, room = pad + indent, inner - indent end
 				if row.label then
 					row.label:ClearAllPoints()
 					if beside then
@@ -137,6 +140,7 @@ function W.Form(card)
 						y = y + 4 + h + 4
 					end
 				end
+				indent = x - pad
 				if row.resize then row.resize(max(least, min(want, room - tail))) end
 				row.control:ClearAllPoints()
 				local drop = row.line and max(floor((F.row - (row.control:GetStringHeight() or 14)) / 2), 0) or 0

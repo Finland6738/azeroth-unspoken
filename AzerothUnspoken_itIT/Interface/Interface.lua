@@ -190,7 +190,7 @@ NS:RegisterLanguage("it", {
 		values_literary = "never, rare, normal",
 		help_literary = "quanto spesso arrivano versi, canzoni e racconti (privati; condivisi solo con Condividi del Bardo)",
 		-- #281: come si chiama il personaggio
-		opt_namestyle = "Nome del personaggio",
+		opt_namestyle = "Nome o cognome",
 		opt_namestyle_tip = "Come l'addon chiama il tuo personaggio davanti a un'emote: nel narratore, in un'emote proposta per un canale diverso da /e, nell'anteprima di /au test. Il nome viene da Total RP 3 (nome e cognome) quando \"Nome da Total RP 3\" è acceso e il tuo profilo ha un nome, altrimenti dal nome del personaggio, la cui prima parola è il nome e il resto il cognome. Entrambi (predefinito), solo il nome o solo il cognome; senza cognome resta sempre il nome. Su /e il nome del personaggio lo scrive il gioco, qualunque sia questa scelta.",
 		namestyle_first = "solo il nome", namestyle_last = "solo il cognome", namestyle_both = "nome e cognome",
 		namestyle_now = "nome del personaggio: %s (%s)",
@@ -817,6 +817,7 @@ NS:RegisterLanguage("it", {
 		opt_offer_tip = "Compare un pulsante quando parli con un NPC che può rispondere. Spento: il dialogo si apre con il suo tasto o con /au talk.",
 		opt_npcs_note = "Come ti vedono gli NPC, favori e soprannomi: Relazioni > Opzioni.",
 		opt_attraction = "Asse attrazione",
+		opt_romance_tone_wait = "Esplicito chiede prima il consenso 18+, qui sotto.",
 		opt_card_key = "Tasto e apertura",
 		opt_wheel_bind = "Usa il tasto centrale del mouse",
 		opt_card_slices = "Fette",

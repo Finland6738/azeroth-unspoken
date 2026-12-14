@@ -68,7 +68,7 @@ Assets.glyphs = {
 	"delete", "delete_sweep", "file_export", "edit", "person_add", "person_off", "restart_alt", "refresh", "keyboard",
 	"content_copy", "share", "star", "ink_pen", "pause", "play_arrow", "visibility_off", "menu_book", "visibility",
 	"person", "forum", "music_note", "waving_hand", "train", "swords", "shield", "skull", "crown", "notifications",
-	"shopping_bag", "fiber_manual_record" }
+	"shopping_bag", "fiber_manual_record", "format_size", "speed", "badge", "library_books" }
 Assets.filled = {
 	"history_edu", "handshake", "psychology", "settings", "info", "history", "location_on", "flag", "schedule",
 	"auto_stories", "queue_music", "list", "person_search", "tune", "palette", "chat", "record_voice_over", "mood",

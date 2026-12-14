@@ -36,7 +36,7 @@ local function Cell(name, l, r, t, b)
 end
 
 T.run("UI-AC2: IconCoords gives the cell of a glyph of the atlas, filled and outlined", function()
-	T.eq(#A.glyphs, 68, "68 outlined glyphs")
+	T.eq(#A.glyphs, 72, "72 outlined glyphs")
 	T.eq(#A.filled, 28, "28 of them filled too")
 	local seen = {}
 	for _, name in ipairs(A.glyphs) do

@@ -354,7 +354,7 @@ BUILD.general = function(b)
 	})
 	b.Note("opt_readonly", function() return NS.Config:ReadOnlyNotice() or "" end, "Body", "warn")   -- #389: data of a newer version is not saved
 
-	b.Card("opt_card_name", "person")
+	b.Card("opt_card_name", "badge")
 	b.Switch("opt_rpname", function() return NS.db.modules.totalRP3 == true end,
 		function() NS.db.modules.totalRP3 = not NS.db.modules.totalRP3 end, "opt_rpname_tip")
 	-- #281: how the character is named before an emote: first name, last name or both (the default)
@@ -367,7 +367,7 @@ BUILD.general = function(b)
 		function(n) NS.StoryArcs:SetMaxActive(n) end, "opt_stories_max_tip")
 	b.Note("opt_stories_note", function() return NS:L("opt_stories_note") end)
 
-	b.Card("opt_card_content", "menu_book")
+	b.Card("opt_card_content", "library_books")
 	b.Note("opt_content", function()
 		return NS:L("panel_content", NS.Engine:Stats(NS:TextLang()), #NS.Engine.packOrder)
 	end, "Body")
@@ -398,7 +398,7 @@ BUILD.appearance = function(b)
 	b.Switch("opt_motion", function() return Theme.AnimationsOn() end,
 		function() NS.Config:Set("ui.animations", not Theme.AnimationsOn()) end, "opt_motion_tip")
 
-	b.Card("opt_card_window", "visibility")
+	b.Card("opt_card_window", "format_size")
 	-- #503: the text of the main window; the narrator's and the NPC dialogue's are in their own pages
 	b.Segment("opt_textsize", b.Words(TEXT_SIZES, "textsize_"), function() return NS.db.ui.textSize end,
 		function(id) NS.Config:Set("ui.textSize", id) end, "opt_textsize_tip")
@@ -420,7 +420,7 @@ end
 -- Narrator: how much and how it speaks, its box, the Bard, what it comments on
 ---------------------------------------------------------------------------
 BUILD.narrator = function(b)
-	b.Card("opt_card_pace", "schedule")
+	b.Card("opt_card_pace", "speed")
 	b.Slide("opt_intensity", 0, 100, 10, function() return NS.db.intensity end,
 		function(v) NS.Config:Set("intensity", v) end, Plain, "wiz_intensity_help")
 	b.Segment("opt_depth", b.Words({ "natural", "literary", "elevated" }, "depth_"),
@@ -432,7 +432,7 @@ BUILD.narrator = function(b)
 		function(id) NS.Config:Set("pacing.inCombat", id) end, "opt_combat_tip")
 	b.Actions({
 		{ "opt_pause", function() NS.Director:TogglePause() end, function() return NS:L(NS.paused and "opt_resume" or "opt_pause") end, icon = "pause" },
-		{ "opt_test", function() NS.Narrator:ShowTest() end, icon = "play_arrow" },
+		{ "opt_test", function() NS.Narrator:ShowTest() end },
 	})
 
 	b.Card("opt_card_box", "record_voice_over")
@@ -474,7 +474,7 @@ BUILD.narrator = function(b)
 		function(id) NS.Config:Set("bard.channel", id) end, "opt_bard_channel_tip")
 
 	-- #494: the chance of each event, the spells it never comments on, how long a line rests before it may come back
-	b.Card("opt_card_events", "list")
+	b.Card("opt_card_events", "tune")
 	local event = SettingsFrame.EVENTS[1]
 	b.Choice("opt_event", function()
 		local out = {}
@@ -543,7 +543,7 @@ BUILD.chat = function(b)
 	b.Switch("opt_button_editor", function() return NS.db.ui.buttonOpensEditor end,
 		function() NS.Config:Set("ui.buttonOpensEditor", not NS.db.ui.buttonOpensEditor) end, "opt_button_editor_tip")
 
-	b.Card("opt_card_trp3", "person")
+	b.Card("opt_card_trp3", "badge")
 	b.Switch("opt_ooc", function() return NS.db.chat.respectOOC end, function()
 		NS.Config:Set("chat.respectOOC", not NS.db.chat.respectOOC)
 		NS.Gateway:Changed()
@@ -551,7 +551,7 @@ BUILD.chat = function(b)
 	b.Switch("opt_markup", function() return NS.db.chat.emoteMarkup end,
 		function() NS.Config:Set("chat.emoteMarkup", not NS.db.chat.emoteMarkup) end, "opt_markup_tip")
 
-	b.Card("opt_card_limits", "lock")
+	b.Card("opt_card_limits", "speed")
 	b.Slide("opt_flood", 1, 60, 1, function() return NS.db.chat.floodSeconds end,
 		function(v) NS.Config:Set("chat.floodSeconds", v) end, Seconds)
 	b.Slide("opt_perminute", 1, 30, 1, function() return NS.db.chat.maxPerMinute end,
@@ -598,7 +598,7 @@ BUILD.npcs = function(b)
 	-- Explicit can be chosen only with the consent on (it reads as Intimate until the pack is loaded)
 	tone.after = function(r) r.options:SetItemEnabled(3, Ro:AdultOn()) end
 	-- #458: and the page says what it waits for, not only the tooltip of a button that cannot be pressed
-	b.Note("opt_romance_tone_note", function() return Ro:AdultOn() and "" or NS:L("rom_tone_needs_adult") end)
+	b.Note("opt_romance_tone_note", function() return Ro:AdultOn() and "" or NS:L("opt_romance_tone_wait") end)
 	b.Switch("opt_romance_adult", function() return Ro:AdultOn() end, function()
 		local r = Ro:SetAdult(not Ro:AdultOn())
 		if r == "wait" then NS:Print(NS:L("consent_wait"))
@@ -689,7 +689,7 @@ BUILD.wheel = function(b)
 	end)
 	b.Actions({ { "opt_wheel_reset", function() Emotes:ResetSlices() end, icon = "refresh", kind = "outlined" } })
 
-	b.Card("opt_card_presets", "star")
+	b.Card("opt_card_presets", "list")
 	-- the presets: the one shown, a new one by name (a copy of the one shown)
 	b.Choice("opt_wheel_preset", function()
 		local out = {}
@@ -738,7 +738,7 @@ BUILD.modules = function(b)
 		end, "module_" .. module .. "_tip")
 	end
 	-- #494: the packs of lines, one at a time (there are more than twenty): which one, then on or off
-	b.Card("opt_card_packs", "menu_book")
+	b.Card("opt_card_packs", "library_books")
 	local pack
 	local function Pack()
 		pack = pack and NS.Engine.packs[pack] and pack or NS.Engine.packOrder[1]

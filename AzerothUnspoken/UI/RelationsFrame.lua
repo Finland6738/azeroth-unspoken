@@ -270,7 +270,7 @@ local function BuildDetail(v)
 		axisRows[i] = row
 	end
 	local function Field(title, control, gap)
-		form:Add({ label = title, control = control, want = 280, least = 150, gap = gap, resize = function(w) control:SetWidth(w) end })
+		form:Add({ label = title, control = control, under = title == nil, want = 280, least = 150, gap = gap, resize = function(w) control:SetWidth(w) end })
 	end
 	frame.dLabelTitle = Caption(card)
 	frame.dLabel = W.Select(card, { width = FIELD_W, tip = function() return NS:L("rel_label_tip") end, onSelect = function(id)
@@ -337,10 +337,10 @@ local function BuildDetail(v)
 	-- the actions on the person
 	frame.sheetFoot = CreateFrame("Frame", nil, sheet)
 	frame.sheetFoot:SetPoint("BOTTOMLEFT", sheet, "BOTTOMLEFT", sheet.pad, 16)
-	local function Action(icon, tip, onClick)
-		return W.Button(sheet, { kind = "danger", height = W.HEIGHT.small, icon = icon, tip = tip, onClick = onClick })
+	local function Action(tip, onClick, opts)
+		return W.Button(sheet, { kind = "danger", height = W.HEIGHT.small, icon = opts and opts.icon, tip = tip, onClick = onClick })
 	end
-	frame.dForget = Action(nil, function() return NS:L("rel_forget_tip") end, function()
+	frame.dForget = Action(function() return NS:L("rel_forget_tip") end, function()
 		local s = subject
 		if not s or s.kind ~= "player" then return end
 		local key = s.key
@@ -352,7 +352,7 @@ local function BuildDetail(v)
 			end })
 	end)
 	-- ADR 0061: the beloved's detail has End the romance (a danger button and a Dialog that says what happens)
-	frame.dEndRomance = Action(nil, function() return NS:L("rel_rom_end_tip") end, function()
+	frame.dEndRomance = Action(function() return NS:L("rel_rom_end_tip") end, function()
 		local s = subject
 		local Ro = NS.Romance
 		if not (s and s.kind == "npc" and Ro and Ro:Beloved() == s.key) then return end
@@ -362,7 +362,7 @@ local function BuildDetail(v)
 				RelationsFrame:Refresh()
 			end })
 	end)
-	frame.dDelete = Action("person_off", function()
+	frame.dDelete = Action(function()
 		return R:Sharing() and subject and subject.kind == "player" and NS:L("rel_delete_shared_tip") or nil
 	end, function()
 		local s = subject
@@ -373,7 +373,7 @@ local function BuildDetail(v)
 				RelationsFrame:RemoveSubject()
 				Say("rel_toast_removed")
 			end })
-	end)
+	end, { icon = "person_off" })
 end
 
 local OPTIONS = {
