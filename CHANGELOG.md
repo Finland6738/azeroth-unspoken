@@ -4,9 +4,35 @@ All notable changes to this project are recorded here.
 
 The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project intends to follow [semantic versioning](https://semver.org/) from version 1.0 onwards. Until then, 0.x versions may change in ways that are not backward compatible. The v2 data schema of the phrase packs (step S3) is now stable and described in [PACK_FORMAT.md](AzerothUnspoken/PACK_FORMAT.md), but it may still change before 1.0: any changes will be announced here.
 
-Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.5`, all development previews.
+Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.6`, all development previews.
 
 ## [Unreleased]
+
+## [0.3.6] - 2026-12-14
+
+A development preview on top of 0.3.5, with two things. **A new interface** (milestone M7, UI-AC1 to UI-AC5, ADR 0064),
+in the style of the sister addon Azeroth Accord: the journal, Relationships, the soul, the settings and Info are pages of
+one window with a bar of icons; three themes (Nebula, Aurora and the new Accord), colour vision modes, three text
+sizes, a choice of how the narrator box marks the voice, popups redrawn to match, and an emote wheel that can also be
+used with "press, then choose". It closes most of the interface findings of the review of 2026-12-06. **Content wave
+W36, the hunter**, takes the addon from 45,161 to **46,328 intentions** and from 107,464 to **110,438 texts per
+language**. Nothing of this has been played through in the game client yet: the checks are in
+[`docs/G1_checklist.md`](docs/G1_checklist.md) and issues #566 and #530.
+
+### Upgrading from 0.3.5
+
+1. Close the game completely: this version has new files, pictures among them, which the client finds only when it starts.
+2. Copy the new folders into `Interface\AddOns` over the old ones, or delete every `AzerothUnspoken*` folder first: both work.
+   The folders are the same eight as in 0.3.5. Those who use the optional 18+ pack install its 0.3.6 zip too.
+3. Those who come from **0.3.4 or earlier** must still delete every `AzerothUnspoken*` folder first: see *Upgrading from
+   0.3.4* under 0.3.5 below.
+
+- **Saved data is kept:** settings, journal and relationships are in the game's `WTF` folder, and their format version has
+  not changed. The theme, the scale, the narrator box and the speak button stay as you set them.
+- The main window opens where you had left the journal (or else Relationships, or the soul window), at its own new size.
+- A narrator or NPC dialogue text size of 10 or 11 becomes 12, now the smallest.
+- The new choices start as things were: the emote wheel is still held, the voice mark is the bar, text size is Normal.
+- Copying over leaves one unused picture on disk, `AzerothUnspoken\Media\icons.tga`. It does no harm.
 
 ### Content wave W36: the hunter (issue #138)
 
@@ -4829,7 +4855,8 @@ Tools for the owner to run in the real client, so that the decisions D3 (memory 
 - A pack that registers a key that already exists (script, NPC, place, arc) replaces the base one without a warning ([#69](https://github.com/Finland6738/azeroth-unspoken/issues/69)).
 - License to be defined ([issue #2](https://github.com/Finland6738/azeroth-unspoken/issues/2)).
 
-[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.5...main
+[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.6...main
+[0.3.6]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.2...v0.3.3
