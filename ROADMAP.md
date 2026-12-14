@@ -41,7 +41,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 - **An urgent fix between two waves** takes a fourth number (0.3.6.1), because the third one belongs to the wave. It comes out within a day for:
   - a fix of a privacy leak, of lost saved data or of a Lua error at login or in combat.
 - **No more than about four weeks between two releases.** When a milestone without waves takes longer, one wave is written in between and the merged part comes out with it.
-- **The owner gives the go for each release**, because it is public. The Regista proposes it when the wave is merged.
+- **The Regista publishes each wave's release on GitHub without asking** (owner, 2026-12-14), once the conditions above are met, and tells the owner. CurseForge stays with the owner, and 1.0.0 needs the owner's go.
 
 ### How to release
 
@@ -125,7 +125,7 @@ Risks of M7:
 
 | Step | What | Model / effort |
 |---|---|---|
-| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Owner's go | as each wave says |
+| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6) | as each wave says |
 
 #### M9 New ideas and content 2
 
