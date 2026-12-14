@@ -583,7 +583,7 @@ def own_errors(lua_rt):
 all_rules = own_scan(pa)   # the whole database, every region built (pa: load_addon above)
 classes_all = {r["class"] for r in all_rules.values() if r["class"]}
 races_all = {r["race"] for r in all_rules.values() if r["race"]}
-check(len(classes_all) == 9 and len(races_all) == 8, f"the database has lines of 9 classes and 8 races ({len(classes_all)}, {len(races_all)})")
+check(len(classes_all) == 9 and len(races_all) == 9, f"the database has lines of 9 classes and 9 races ({len(classes_all)}, {len(races_all)})")
 mem_own = {}
 for cls_, race_, zone_ in OWN_CHARS:
     who_ = f"{cls_.lower()} {race_.lower()}"
