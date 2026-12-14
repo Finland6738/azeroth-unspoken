@@ -4,9 +4,32 @@ All notable changes to this project are recorded here.
 
 The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project intends to follow [semantic versioning](https://semver.org/) from version 1.0 onwards. Until then, 0.x versions may change in ways that are not backward compatible. The v2 data schema of the phrase packs (step S3) is now stable and described in [PACK_FORMAT.md](AzerothUnspoken/PACK_FORMAT.md), but it may still change before 1.0: any changes will be announced here.
 
-Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.4`, all development previews.
+Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.5`, all development previews.
 
 ## [Unreleased]
+
+## [0.3.5] - 2026-12-14
+
+A development preview on top of 0.3.4. **The install changed:** see *Upgrading from 0.3.4* below. Each language is now
+one folder. Thirteen content waves (W23 to W35: the small pools of the capitals, and the class lines of the warrior,
+rogue, priest, hunter and warlock) take the addon from 28,543 to **45,161 intentions** and from 68,589 to **107,464
+texts per language**. The review of 2026-12-06 is answered in part by steps FX-1 to FX-9, privacy first: a romance line
+can never reach chat, events and quests close together are no longer lost, memory and places are more accurate, Pause
+freezes the narrator instead of dropping the line, deleting commands ask twice, and both zips carry the licences. Active
+romance gains same-sex flirts that the NPC always declines. Nothing of this has been played through in the game client
+yet: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md) and issue #530.
+
+### Upgrading from 0.3.4
+
+1. Close the game, or stay on the character selection screen.
+2. Delete **every** folder whose name starts with `AzerothUnspoken` from `Interface\AddOns`.
+3. Unzip the new download there. Those who use the optional 18+ pack install its 0.3.5 zip again.
+
+- **Saved data is kept:** settings, journal and relationships are in the game's `WTF` folder, not in the addon folders.
+- If you copy over the old folders instead, four folders of 0.3.4 stay on disk: `AzerothUnspoken_Kalimdor_enUS`,
+  `AzerothUnspoken_Kalimdor_itIT`, `AzerothUnspoken_EasternKingdoms_enUS` and
+  `AzerothUnspoken_EasternKingdoms_itIT`. They are never loaded; the addon says so once, and you can delete them.
+- Languages are folders now: a language whose folder is not ticked in the AddOns list is not offered.
 
 ### Content wave W35: the warlock (issue #138)
 
@@ -4648,7 +4671,8 @@ Tools for the owner to run in the real client, so that the decisions D3 (memory 
 - A pack that registers a key that already exists (script, NPC, place, arc) replaces the base one without a warning ([#69](https://github.com/Finland6738/azeroth-unspoken/issues/69)).
 - License to be defined ([issue #2](https://github.com/Finland6738/azeroth-unspoken/issues/2)).
 
-[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.4...main
+[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.5...main
+[0.3.5]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.1...v0.3.2
