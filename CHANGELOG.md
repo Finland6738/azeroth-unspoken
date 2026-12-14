@@ -8,6 +8,39 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### UI-AC2: Azeroth Accord's widgets and the Material Symbols icons (issue #532, ADR 0064)
+
+The second step of milestone M7: every window of the addon is built with the same controls as Azeroth Accord. The windows are still the
+same ones; the single main window is the next step.
+
+- **Changed: a menu for every choice.** The language, the chat mode, the channel, the pauses, the reading speed, the combat behaviour, the
+  labels and feelings of a person, how you see them, the archetype, the inner voice and the culture of origin, the wheel's preset and
+  emotes: one click opens the list, one click chooses. Nothing has to be clicked through any more (#491). *Previous emote* is gone.
+- **Changed: every on and off is a switch** with its word, in Relationships, in the soul window, in the guide and for the consents,
+  which still ask first and stay off until you confirm (#493).
+- **Added: scroll bars** on every list, menu, long page and on the narrator's long texts and history; they can be dragged (#498).
+- **Changed: tables keep their place and their order.** A list no longer jumps to the top when something changes or when you come back
+  from a person, and the column you sort by is remembered for each character (#371). There is room before the date, and a text that
+  does not fit is whole when you point at it.
+- **Changed: new icons** everywhere, from Google's Material Symbols (Apache 2.0), in one sheet; what each one means is in
+  `docs/specs/ui-icons.md`. The active tab has its icon filled.
+- **Changed: buttons, rows, tabs and fields answer to the mouse**; the short notices stay as long as their text needs, wait under the mouse
+  and can be closed; every empty section of the journal says what it will hold; when a person cannot be added, the reason is written
+  under the field (#507).
+- **Added: the keyboard.** In a question Enter presses the highlighted answer (Cancel, when something would be lost) and Tab changes it;
+  Tab goes round the fields of a person; a field shows its help while you type in it; a long answer to an NPC is written whole, on
+  as many lines as it needs, instead of being cut (#502).
+- **Fixed: a reason you could not read.** Why an action is not available was only in the tooltip of a button that cannot be pointed
+  at: it is now written on the page (#458).
+- **Fixed: animations** no longer leave a switch on the wrong side, a window half transparent or a panel out of place when they are
+  interrupted: the final state is set first (#381).
+- **Fixed:** the second line of an NPC could run under the answers the first time the dialogue opened.
+- The journal and Relationships are 860 by 640 and the soul window is wider, so Italian words fit. Saved data keeps its version: the
+  only new thing it holds is the order of the tables.
+- For those who work on the addon: `tools/make_icons.py` (the atlas), `tools/ui_render.py` (draws the addon's own frames outside the
+  game; the mockups of `docs/specs/mockups` are made with it). `icons.tga` and `voices.tga` are gone.
+- **Not tried in the game client:** the checks are in `docs/G1_checklist.en.md`, section UI-AC2.
+
 ### UI-AC1: the Accord theme, colour vision and the mark of the voice (issue #532, ADR 0064)
 
 The first step of milestone M7: the colours and rules of Azeroth Accord. No window has moved or changed its contents yet.

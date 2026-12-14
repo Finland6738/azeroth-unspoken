@@ -912,6 +912,32 @@ Only looks and clicks; tried with the mock client only. **Close the game fully b
 - **AC1.7 · Fonts and scale.** Change **Fonts** to *Game* and back with the narrator and its history open. **Expect:** the label and
   the history change at once. Then change the window scale and the game's UI scale. **Expect:** thin lines stay thin and whole.
 
+## UI-AC2: the new controls and icons (issue #532)
+
+Only looks and clicks; tried with the mock client only. **Close the game fully before installing**: the icon sheet is a new file.
+
+- **AC2.1 · Icons.** Open the journal, Relationships, the soul window, Settings and the emote wheel. **Expect:** a sharp icon on every tab,
+  card and button, none missing (a white square means the sheet did not load). **Report:** icons that look blurred or cut.
+- **AC2.2 · A question.** In the journal press *Forget everything*. **Expect:** *Cancel* has a ring around it. Press Tab, then Esc. Open it
+  again and press Enter. **Expect:** Tab moves the ring, Esc and Enter on *Cancel* close only the question. **Report:** whether Enter
+  also opened the chat line, and whether W, A, S, D still move you while the question is open.
+- **AC2.3 · Menus.** In **Settings > General** open *Phrase language* and *Pause between lines*; in the wheel section open *Its emote* and
+  type a few letters. **Expect:** the list opens over the page, whole, scrolls, and closes with Esc or a click outside. **Report:** a
+  menu under the page or cut by it.
+- **AC2.4 · Scroll bars.** With many memories, drag the bar of the journal, click under it, use the wheel; do the same in Settings.
+  **Expect:** the list follows the mouse and stops when you let go outside the window too.
+- **AC2.5 · The place is kept.** Scroll the Relationships list, open a person, go back. Then talk to an NPC with the list open. **Expect:**
+  the list is where you left it. Sort by a column, `/reload`: the order is the same.
+- **AC2.6 · Switches and consents.** In **Relationships > Options** click *Share with the account* once. **Expect:** the warning appears under
+  it and the switch stays off; a second click, after a pause, turns it on. Turn it off again.
+- **AC2.7 · Typing.** In a person's page write in the label box, press Tab twice, press Enter. **Expect:** the keyboard goes to the note and
+  the tags, then back to the game; everything is saved.
+- **AC2.8 · Notices.** Delete a memory and keep the mouse on the notice at the bottom. **Expect:** it stays while the mouse is on it, then goes.
+- **AC2.9 · A fight.** Open the journal and a question, then start a fight. **Expect:** the question closes, the journal stays, no
+  "action blocked" message.
+- **AC2.10 · Sizes.** Try **Window scale** at 80%, 100% and 150%, in the three themes. **Expect:** thin edges stay whole. At 150% a window may be
+  taller than the screen: it can be dragged. **Report:** text that runs over something.
+
 ## Summary form (copy and fill in)
 
 ```

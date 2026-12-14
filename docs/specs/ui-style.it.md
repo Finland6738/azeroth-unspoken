@@ -430,8 +430,8 @@ tutto il controllo sbiadito. (Material 3 e Accord hanno il 38 % per il contenuto
 pressione rimpicciolisce anche il controllo a 0,97 (`Motion.Press`) se le animazioni sono accese. Nel codice (Accord §9.2): `Theme.STATE`,
 `W.StateLayer(frame, token, opts)`, `W.SetState(strato, stato)`, `W.TrackState(frame, strato)`; lo strato di una texture la cui opacità la decide lo
 stato si registra con `Theme.Ink` (nel gioco l'alfa di `SetVertexColor` e `SetAlpha` sono un solo valore). Sostituisce il passaggio del mouse bianco
-di UI-ECO, che in Aurora non si vede, e dà uno stato al passaggio del mouse a ogni controllo che non l'ha (UI-AC1 ha `Theme.STATE`, `Theme.Ink` e lo strato di `W.FlatButton`; il resto è
-di UI-AC2: [#507](https://github.com/Finland6738/azeroth-unspoken/issues/507)).
+di UI-ECO, che in Aurora non si vede, e dà uno stato al passaggio del mouse a ogni controllo che non l'ha (UI-AC1 ha `Theme.STATE` e `Theme.Ink`; UI-AC2
+gli strati di ogni controllo e di ogni riga: [#507](https://github.com/Finland6738/azeroth-unspoken/issues/507)).
 
 ### 6.3 Forme
 
@@ -448,10 +448,10 @@ La scala di M3 **0, 4, 8, 12, 16, 28, piena** (`Theme.SHAPES`: `none`, `extra-sm
 | 28 | dialog, il popup del romanticismo, i consensi |
 | piena | pulsanti, pulsanti segmentati, badge, interruttori, lo strato di stato della barra, il disco del pulsante Parla |
 
-**Controlli piatti: per UI-AC2.** Dal 2026-12-02 Accord disegna campi, Select, menu e chip di scelta come **riquadri piatti di raggio 0** con quattro lati
+**Controlli piatti (UI-AC2).** Dal 2026-12-02 Accord disegna campi, Select, menu e chip di scelta come **riquadri piatti di raggio 0** con quattro lati
 pieni di pixel fisici interi (Accord §9.3, la sua issue #436), perché un anello morbido di 1 punto cade tra due pixel a una scala frazionaria. La tabella
-qui sopra è la regola più vecchia. UI-AC2 prende quella nuova di Accord con i suoi widget, se il proprietario non dice altro (sezione 11, domanda 10).
-UI-AC1 ha cambiato solo i colori di questi bordi, non la forma.
+qui sopra è la regola più vecchia: UI-AC2 ha preso quella nuova di Accord con i suoi widget (`Theme.Flat`, `Theme.Outline`, `Theme.LineWidth`; è la
+proposta della sezione 11, domanda 10). Pulsanti, badge, interruttori e pulsante segmentato tengono la forma piena.
 
 ### 6.4 Ruoli tipografici
 
@@ -539,8 +539,8 @@ Non si usano in AU: il FAB e il pulsante elevato (come in Accord), il segno di c
   attivo (la destinazione e la scheda attive, un chip acceso).
 - **Un solo atlante**, `Media/symbols.tga`, con i soli glifi che AU usa, costruito da uno strumento adattato da `tools/make_icons.py` di Accord a partire
   dal font variabile ufficiale (`google/material-design-icons`, un commit fissato e uno SHA-256, scaricato in `tools/.cache/`, mai distribuito), peso
-  400, grado 0, dimensione ottica 24, celle di 48 px. Il vecchio foglio disegnato a mano `Media/icons.tga` va via; `Assets.IconCoords(nome, piena)`
-  accetta i nomi di Material Symbols e, mentre il codice si sposta, i vecchi nomi di AU (tabella della sezione 9.3).
+  400, grado 0, dimensione ottica 24, celle di 48 px. Il vecchio foglio disegnato a mano `Media/icons.tga` non c'è più; `Assets.IconCoords(nome, piena)`
+  prende solo i nomi di Material Symbols (quelli vecchi, nella tabella della sezione 9.3, sono usciti dal codice).
 - **Misure**: 24 sulla barra di navigazione, 20 in schede e pulsanti, 18 in chip e menu, 14 dentro una riga di testo, 12 la freccia dell'ordinamento;
   i pulsanti icona del narratore e la ruota delle emote tengono 24.
 - **Le icone del gioco** restano dove dicono una cosa del gioco (gli incantesimi di `/au cast`, nessuna nell'interfaccia di oggi).
@@ -548,9 +548,9 @@ Non si usano in AU: il FAB e il pulsante elevato (come in Accord), il segno di c
 - **Un nome, un'icona** (`ui-icons.md` di Accord): la stessa parola ha la stessa icona ovunque in AU, e un'icona ha un solo significato. Dove AU ha un
   significato in comune con Accord prende l'icona di Accord (`history`, `location_on`, `flag`, `schedule`, `list`, `person_search`, `tune`, `info`,
   `settings`, `favorite`, `share`, `edit`, `delete`, `close`, `check`, `chat`, `content_copy`, `file_export`, `search`). La mappa della sezione 7 è
-  l'elenco dei nomi di AU; UI-AC2 la scrive come `docs/specs/ui-icons.md` (con il suo gemello italiano) e un test, come fa Accord.
-- Ogni nome lo controlla lo strumento dell'atlante in UI-AC2: un nome che il font non ha si sostituisce lì con il più vicino, e questa specifica si
-  corregge nella stessa pull request.
+  l'elenco dei nomi di AU; [ui-icons.it.md](ui-icons.it.md) (con il suo gemello inglese) è il riferimento, icona per icona, e `Tests/check_media.py` lo
+  confronta con l'atlante e con il codice, come fa Accord.
+- Lo strumento dell'atlante ha controllato ogni nome sul font (UI-AC2): il font li ha tutti, quindi nessun nome è stato sostituito.
 
 ### 6.9 Snackbar al posto dei toast fissi
 
@@ -757,6 +757,31 @@ Il kit di AU è `UI/Widgets.lua` e `UI/Widgets/{Controls,DataTable,ThinBar}.lua`
 
 Non si portano: `LineChart`, `Provenance`, `ClassMark`, `PaintName`, i pulsanti degli avvisi (`notice`, `noticeText`).
 
+**Costruito in UI-AC2** (file: `UI/Widgets.lua`, `UI/Widgets/{Tooltip,Controls,Fields,DataTable,Sheet,ThinBar,Gloss}.lua`). Ogni vista esistente è su
+questi widget. Dove il kit è diverso dalla tabella, e perché:
+
+- **Un solo tooltip**, non uno semplice e uno ricco: Accord li ha sostituiti con una forma sola dopo che questa sezione è stata scritta (la sua issue #391).
+- `W.Button` ha due tipi in più di Accord: *quiet* (solo parole in `text-2`, per *Un'altra*, *Modifica*, *In chat* del narratore) e *romance* (il colore del
+  cuore). `W.FlatButton` è l'involucro sottile per i pezzi che UI-AC4 rifà.
+- `W.EditBox` restituisce la casella stessa, non un riquadro intorno. Un campo mostra il suo tooltip mentre ha la tastiera, e `W.FormKeys` fa girare Tab
+  in un modulo ([#502](https://github.com/Finland6738/azeroth-unspoken/issues/502)).
+- **Un solo riquadro di menu** per ogni Select e menu dell'addon (Accord ne fa uno per campo), nella scala della finestra a cui appartiene.
+- **Il colore dei badge di stato** resta al 16 % con la parola (alti 20); il badge con il numero è quello di Accord.
+- Il dettaglio di una persona resta una **pagina** della finestra Relazioni: accanto a un elenco largo 860 il foglio laterale non ci sta. `W.SideSheet` è nel
+  kit per UI-AC3, come `W.Skeleton`, `W.SortMenu` e la pillola lucida: **nulla li usa ancora**.
+- `W.Sheet` (una storia, una canzone: una pagina letta nel suo ordine, con le sue azioni) è scritto per AU; quello di Accord è un elenco di righe.
+- *Non portati*: `ModeMenu` e `SideMenu` (nessuna pagina ne ha bisogno), `PERSON_IDS`, `NameWidth`, `SetMetrics`.
+- **Da Azeroth Threatwarden** (stesso proprietario, GPL-3.0): l'area di sola lettura da cui si copia un'esportazione, e una scelta che si vede ma non si
+  può prendere, con il motivo accanto (l'invio automatico fra le modalità della chat).
+- L'ordine di una tabella si ricorda per ogni personaggio (`AzerothUnspokenCharacterDB.ui.tableSort`); lo scorrimento resta dov'è dopo un
+  aggiornamento e quando si chiude la pagina di una persona ([#371](https://github.com/Finland6738/azeroth-unspoken/issues/371)).
+- Movimento ([#381](https://github.com/Finland6738/azeroth-unspoken/issues/381)): lo stato finale si imposta prima, l'animazione disegna solo la strada.
+- Il diario e Relazioni sono 860 × 640, la finestra dell'anima è larga 944: con i controlli più grandi le vecchie misure tagliavano le parole italiane. Alla
+  **scala 1,5** sono più alte di uno schermo di 768 unità (Relazioni e l'anima lo erano già): il limite allo schermo è di UI-AC3.
+- Il riquadro del narratore, il dialogo con gli NPC, la procedura guidata, il popup del romanticismo e la ruota usano i widget nuovi nella disposizione che
+  avevano. Una cosa è cambiata: una risposta lunga del dialogo con gli NPC prende le righe che le servono, invece di essere tagliata con il testo
+  intero in un tooltip.
+
 ### 9.2 Media (UI-AC1, e l'atlante in UI-AC2)
 
 `tools/make_media.py` li disegna come forme bianche (il tema le colora), `UI/Assets.lua` li elenca, `Tests/check_media.py` controlla entrambi,
@@ -770,8 +795,9 @@ Non si portano: `LineChart`, `Provenance`, `ClassMark`, `PaintName`, i pulsanti 
 | `rr_fill_28`, `rr_ring_28` | 64 × 64, fetta 28 | raggio 28: dialog, il popup del romanticismo, i consensi | UI-AC1 |
 | `rr_ring2_4`, `rr_ring2_16` | 64 × 64 | anelli di 2 punti: il focus di un campo di testo (4), un risalto di raggio 16 | UI-AC1 |
 | `pill_fill`, `pill_gloss`, `pill_rim` | 64 × 64 | la pillola lucida (riempimento sfumato, lucido sulla metà alta, bordo di 1 pixel): copiati da Accord, che li copiò byte per byte da Azeroth Guild Finder | UI-AC1 |
-| `symbols.tga` e `symbols-LICENSE.txt` | 512 × 512 (celle di 48, 10 per 10) all'inizio; 1024 × 512 se serve | l'atlante di Material Symbols, glifi vuoti poi pieni, solo quelli che AU usa | UI-AC2 |
-| `icons.tga` | | **tolto** quando nulla usa più i vecchi nomi | UI-AC2 |
+| `symbols.tga` e `symbols-LICENSE.txt` | 512 × 512, celle di 48, 10 per 10 | l'atlante di Material Symbols: 68 glifi vuoti e 28 pieni, 96 delle 100 celle | UI-AC2 |
+| `circle_ring_32` | 64 × 64 | i mezzi anelli alle estremità del pulsante segmentato (il client disegna più squadrato l'angolo di una 9 sezioni, Accord #440) | UI-AC2 |
+| `icons.tga`, `voices.tga` | | **tolti** in UI-AC2: 384 KB di fogli sostituiti dall'atlante da 1 MB, in memoria solo quando si vede un'icona | UI-AC2 |
 
 Restano gli attuali `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256`, i loghi
 e i font.
@@ -781,8 +807,8 @@ Nessun widget usa ancora quelli nuovi, quindi all'accesso non si carica nulla di
 
 ### 9.3 Le icone: i vecchi nomi di AU e i loro Material Symbols
 
-L'atlante contiene ogni icona della sezione 7 e queste, per il codice che nomina il vecchio foglio (`Assets.icons`) e per la ruota delle emote
-(`Core/Emotes.lua`, `Emotes.ICONS`). `Assets.IconCoords` risponde a un vecchio nome con il suo glifo nuovo finché il codice non dice il nome nuovo.
+Come sono passati i nomi del vecchio foglio (UI-AC2; il codice dice solo quelli nuovi, anche nella ruota delle emote di `Core/Emotes.lua`). **L'elenco di oggi è
+[ui-icons.it.md](ui-icons.it.md)**: un glifo di questa tabella che nulla usa non è nell'atlante.
 
 | Vecchio nome | Material Symbols | | Vecchio nome | Material Symbols |
 |---|---|---|---|---|
@@ -811,9 +837,8 @@ L'atlante contiene ogni icona della sezione 7 e queste, per il codice che nomina
 | `clock` | `schedule` | | `user` / `users` | `person` / `group` |
 
 **Le voci del narratore** (UI-AC1, richiesta del proprietario del 2026-12-14) hanno già i Material Symbols **pieni**: narratore `menu_book`, voce
-interiore `visibility`, personaggio `person`, NPC `forum`, Bardo `music_note`, romanticismo `favorite`. Sono sei celle da 48 pixel in un piccolo foglio a
-parte, `Media/voices.tga` (256 × 128, 131 KB in memoria, fatto da `tools/make_voice_icons.py` dallo stesso font fissato dell'atlante di Accord,
-`Assets.VoiceCoords`), perché il vecchio foglio ha celle da 16 pixel. UI-AC2 le sposta nell'atlante e toglie questo foglio.
+interiore `visibility`, personaggio `person`, NPC `forum`, Bardo `music_note`, romanticismo `favorite`. Sono celle piene dell'atlante
+(`Assets.VOICE_ICONS`, `Assets.VoiceCoords`); UI-AC1 le aveva in un piccolo foglio a parte, tolto da UI-AC2.
 
 Nuove per le pagine e le azioni di AU (sezione 7): `handshake`, `psychology`, `auto_stories`, `queue_music`, `push_pin`, `delete_sweep`,
 `person_add`, `person_off`, `person_search`, `list`, `tune`, `palette`, `record_voice_over`, `extension`, `privacy_tip`, `restart_alt`,
@@ -837,14 +862,14 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 |---|---|---|---|
 | UI-AC0 | ADR 0064, le sezioni da 4 a 11 di questa specifica e del suo gemello inglese (la sezione "UI-AC" della ROADMAP la scrive la sessione madre da questa pull request). Solo documenti | questa | fatto (solo documenti; nulla da verificare in gioco) |
 | UI-AC1 | Tema: il tema Accord e i valori di Accord, `outline` e i ruoli M3 nei tre temi, le voci in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (pavimento di 12 punti), i media della sezione 9.2 (non l'atlante), la visione dei colori (`ui.vision`, `Theme.vision`, i segni, lo strumento di controllo), il cambio senza `/reload`; test di parità dei token, contrasto e palette della visione | [#561](https://github.com/Finland6738/azeroth-unspoken/pull/561) | fatto: tutto, più `control-active`, un'icona per ogni voce, la scelta del segno della voce con icone piene, `Narrator:Ink` per tutto ciò che sta sul riquadro traslucido, i controlli disattivati, i bordi in `outline`, il cursore, il badge opaco, `Theme.Line`, le maiuscole con gli accenti, i caratteri che seguono l'impostazione; issue #385, #470, #499, #500 e #501. **Non provato nel client** (sezione 11) |
-| UI-AC2 | Widget sul kit di Accord (sezione 9.1) e l'atlante `symbols.tga` con il suo strumento, la licenza e i crediti, `docs/specs/ui-icons.md`; ogni vista esistente si apre ancora; test offline aggiornati | | |
+| UI-AC2 | Widget sul kit di Accord (sezione 9.1) e l'atlante `symbols.tga` con il suo strumento, la licenza e i crediti, [ui-icons.it.md](ui-icons.it.md); ogni vista esistente si apre ancora; test offline aggiornati | [#PRNUM](https://github.com/Finland6738/azeroth-unspoken/pull/PRNUM) | fatto: il kit, l'atlante (96 glifi, `icons.tga` e `voices.tga` tolti), ogni vista sui widget nuovi, Motion (#381), tabelle che tengono il posto e l'ordine (#371), barre di scorrimento (#498), interruttori per ogni acceso/spento (#493), menu per ogni scelta (#491), passaggio del mouse, snackbar e pagine vuote (#507), Tab, Invio e risposte che vanno a capo (#502), i motivi scritti sulla pagina (#458); anteprime disegnate dai riquadri veri dell'addon (`tools/ui_render.py`). Le differenze sono nella sezione 9.1. **Non provato nel client** (sezione 11) |
 | UI-AC3 | Guscio: `AzerothUnspokenWindow`, la barra di navigazione e la riga delle schede, le destinazioni della sezione 7.4, pagine delle Impostazioni a tutta larghezza, il pannello del client in una colonna, comandi e tasti della sezione 7.6, le posizioni spostate | | |
 | UI-AC4 | I pezzi separati della sezione 7.5 sul kit nuovo: narratore e cronologia, pulsante Parla, dialogo con l'NPC, procedura guidata e consensi, popup del romanticismo, ruota delle emote | | |
 | UI-AC5 | Anteprime nei tre temi, un foglio del design system, un confronto Accord-Unspoken, wiki, README e README.it, CHANGELOG, un'issue `in-game` | | |
 
 ## 11. Cosa non è verificato nel client, e domande aperte
 
-**Nulla di questa parte è stato provato nel client di gioco**, UI-AC1 compreso. Da provare in gioco prima di fidarsi dei dettagli
+**Nulla di questa parte è stato provato nel client di gioco**, UI-AC1 e UI-AC2 compresi. Da provare in gioco prima di fidarsi dei dettagli
 (ogni passo ripete il suo elenco):
 
 - il **tema Accord** sullo schermo (i suoi colori sono stati scelti dal logo di Accord, mai visti nelle viste di AU), e i tre temi che cambiano senza
@@ -855,11 +880,13 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 - la **finestra principale**: la sua misura predefinita su schermi piccoli, il limite allo schermo, la maniglia di ridimensionamento, la scala, la
   barra di navigazione con e senza nomi, la riga delle schede in italiano (le eccedenti dietro Altro), Esc con un Dialog aperto, il narratore che si sposta;
 - il **menu Select** sopra la finestra principale e sopra il pannello Impostazioni del client (strato, taglio), la barra di scorrimento di un menu lungo;
+- i **widget di UI-AC2**: i riquadri piatti e i loro bordi a scale frazionarie, i mezzi cerchi del pulsante segmentato, Tab e Invio nel dialogo (e che
+  Invio non apra anche la chat), le barre di scorrimento trascinate, i campi della pagina Impostazioni (fuoco, Tab), il menu sopra di essa;
 - la **snackbar** che si ferma sotto il mouse; il **side sheet**; i **fogli** di una storia e di una canzone;
 - la **visione dei colori**: le palette sullo schermo vero, le icone dei segni dentro una riga di testo (`|T...|t`, misura e allineamento);
 - lo spostamento delle **posizioni salvate delle finestre** nella finestra principale;
 - i colori delle voci del tema Accord sulle scene vere, e il suo pavimento del narratore di 0,62;
-- i **quattro segni della voce** (UI-AC1): le icone piene di `voices.tga` a 16, 24 e 28 punti, gli angoli della fascia, un testo lungo accanto al quadrato
+- i **quattro segni della voce** (UI-AC1): le icone piene a 16, 24 e 28 punti, gli angoli della fascia, un testo lungo accanto al quadrato
   grande.
 
 **Domande aperte per il proprietario** (ogni passo può andare avanti con la proposta scritta qui):
@@ -877,5 +904,5 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 7. **La misura predefinita della finestra principale** (1040 × 700, minimo 760 × 520): va bene accanto al narratore sullo schermo del proprietario?
 8. **Tasti nuovi** per Relazioni, Anima e Impostazioni (sezione 7.6): servono, o bastano i comandi e la barra?
 9. **La linea del tempo del narratore**: 2 punti come oggi, o i 4 di Accord?
-10. **Controlli piatti** (sezione 6.3): campi, Select e chip di Accord sono ora quadrati, con i lati pieni. Seguirlo in UI-AC2 (proposta), o tenere quelli
-    arrotondati?
+10. **Controlli piatti** (sezione 6.3): campi, Select e chip di Accord sono ora quadrati, con i lati pieni. UI-AC2 l'ha seguito (era la
+    proposta). Va bene, o si torna a quelli arrotondati?

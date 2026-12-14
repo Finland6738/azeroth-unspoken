@@ -43,7 +43,7 @@ Depth is a preference, not a filter: lines written for your depth become more li
 ### How to change it
 
 - Wizard, step 4.
-- Settings panel, **Style depth** (click to cycle).
+- Settings panel, **Style depth**.
 - `/au depth natural|literary|elevated`.
 
 ## Fine tuning

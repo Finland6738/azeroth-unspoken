@@ -429,7 +429,7 @@ pressed 10 %, dragged 16 %. Disabled shows no layer: the content at **55 %** and
 also shrinks the control to 0.97 (`Motion.Press`) when animations are on. In code (Accord §9.2): `Theme.STATE`, `W.StateLayer(frame, token,
 opts)`, `W.SetState(layer, state)`, `W.TrackState(frame, layer)`; the layer of a texture whose opacity the state sets is registered with
 `Theme.Ink` (in the game `SetVertexColor`'s alpha and `SetAlpha` are one value). This replaces AU's white hover of UI-ECO, which does not show in
-Aurora, and gives a hover to every control that lacks one (UI-AC1 has `Theme.STATE`, `Theme.Ink` and the layer of `W.FlatButton`; the rest is UI-AC2: [#507](https://github.com/Finland6738/azeroth-unspoken/issues/507))).
+Aurora, and gives a hover to every control that lacks one (UI-AC1 has `Theme.STATE` and `Theme.Ink`; UI-AC2 the layers of every control and row: [#507](https://github.com/Finland6738/azeroth-unspoken/issues/507))).
 
 ### 6.3 Shapes
 
@@ -446,10 +446,10 @@ The M3 scale **0, 4, 8, 12, 16, 28, full** (`Theme.SHAPES`: `none`, `extra-small
 | 28 | dialogs, the romance popup, the consents |
 | full | buttons, segmented buttons, badges, switches, the rail's state layer, the Speak button's disc |
 
-**Flat form controls: for UI-AC2.** Since 2026-12-02 Accord draws its fields, Selects, menus and choice chips as **flat boxes of radius 0** with four
+**Flat form controls (UI-AC2).** Since 2026-12-02 Accord draws its fields, Selects, menus and choice chips as **flat boxes of radius 0** with four
 solid edges of whole physical pixels (Accord §9.3, its issue #436), because a soft 1-point ring falls between two pixels at a fractional scale. The table
-above is the older rule. UI-AC2 takes Accord's new one with its widgets unless the owner says otherwise (section 11, question 10). UI-AC1 changed
-only the colours of these edges, not their shape.
+above is the older rule: UI-AC2 took Accord's new one with its widgets (`Theme.Flat`, `Theme.Outline`, `Theme.LineWidth`; the proposal of section 11,
+question 10). Buttons, badges, switches and the segmented button keep the full shape.
 
 ### 6.4 Type roles
 
@@ -536,8 +536,8 @@ Not used in AU: the FAB and the elevated button (as in Accord), the class mark, 
   (the active destination and tab, a chip that is on).
 - **One atlas**, `Media/symbols.tga`, holding only the glyphs AU uses, built by a tool adapted from Accord's `tools/make_icons.py` from the
   official variable font (`google/material-design-icons`, a pinned commit and SHA-256, downloaded into `tools/.cache/`, never shipped), weight
-  400, grade 0, optical size 24, cells of 48 px. The old hand-drawn sheet `Media/icons.tga` goes away; `Assets.IconCoords(name, filled)`
-  accepts the Material Symbols names and, while the code moves, AU's old names (table in section 9.3).
+  400, grade 0, optical size 24, cells of 48 px. The old hand-drawn sheet `Media/icons.tga` is gone; `Assets.IconCoords(name, filled)`
+  takes the Material Symbols names only (the old ones, in the table of section 9.3, have left the code).
 - **Sizes**: 24 on the rail, 20 in tabs and buttons, 18 in chips and menus, 14 inside a line of text, 12 the sort arrow; the narrator's icon
   buttons and the emote wheel keep 24.
 - **The game's own icons** stay where they say a thing of the game (spells in `/au cast`, none in today's UI).
@@ -545,9 +545,9 @@ Not used in AU: the FAB and the elevated button (as in Accord), the class mark, 
 - **One name, one icon** (Accord `ui-icons.md`): the same word has the same icon everywhere in AU, and an icon has one meaning. Where AU shares a
   meaning with Accord it takes Accord's icon (`history`, `location_on`, `flag`, `schedule`, `list`, `person_search`, `tune`, `info`,
   `settings`, `favorite`, `share`, `edit`, `delete`, `close`, `check`, `chat`, `content_copy`, `file_export`, `search`). The map of section 7
-  is the list of AU's names; UI-AC2 writes it as `docs/specs/ui-icons.md` (with its Italian twin) and a test, as Accord does.
-- Every name is checked by the atlas tool in UI-AC2: a name the font does not have is replaced there by the closest one, and this spec is fixed in
-  the same pull request.
+  is the list of AU's names; [ui-icons.md](ui-icons.md) (with its Italian twin) is the reference, icon by icon, and `Tests/check_media.py` checks it
+  against the atlas and the code, as Accord does.
+- Every name was checked against the font by the atlas tool (UI-AC2): the font has them all, so no name was replaced.
 
 ### 6.9 Snackbars instead of fixed toasts
 
@@ -750,6 +750,30 @@ AU's kit is `UI/Widgets.lua` and `UI/Widgets/{Controls,DataTable,ThinBar}.lua` (
 
 Not ported: `LineChart`, `Provenance`, `ClassMark`, `PaintName`, the notice buttons (`notice`, `noticeText`).
 
+**Built in UI-AC2** (files: `UI/Widgets.lua`, `UI/Widgets/{Tooltip,Controls,Fields,DataTable,Sheet,ThinBar,Gloss}.lua`). Every existing view is on these
+widgets. Where the kit differs from the table, and why:
+
+- **One tooltip**, not a plain and a rich one: Accord replaced both with a single form after this section was written (its issue #391).
+- `W.Button` has two more kinds than Accord: *quiet* (words alone in `text-2`, for the narrator's *Another*, *Edit*, *To chat*) and *romance* (the heart's
+  colour). `W.FlatButton` is the thin wrapper for the pieces UI-AC4 rebuilds.
+- `W.EditBox` returns the edit box itself, not a frame around it. A field shows its tooltip while it has the keyboard, and `W.FormKeys` sends Tab round a
+  form ([#502](https://github.com/Finland6738/azeroth-unspoken/issues/502)).
+- **One menu frame** for every Select and menu of the addon (Accord makes one per field), in the scale of the window it belongs to.
+- **Colour in the status badges** stays at 16 % with the word (20 high); the count badge is Accord's.
+- The detail of a person stays a **page** of the Relationships window: beside a list 860 wide there is no room for the sheet. `W.SideSheet` is in the kit
+  for UI-AC3, as are `W.Skeleton`, `W.SortMenu` and the glossy pill: **nothing uses them yet**.
+- `W.Sheet` (a story, a song: a page read in its order, with its actions) is written for AU; Accord's is a list of rows.
+- *Not ported*: `ModeMenu` and `SideMenu` (no page needs them), `PERSON_IDS`, `NameWidth`, `SetMetrics`.
+- **From Azeroth Threatwarden** (same owner, GPL-3.0): the read-only area an export is copied from, and a choice that is shown but cannot be taken, with
+  its reason beside it (automatic sending in the chat modes).
+- The order of a table is kept for each character (`AzerothUnspokenCharacterDB.ui.tableSort`); the scroll position stays through a refresh and
+  after a person's page is closed ([#371](https://github.com/Finland6738/azeroth-unspoken/issues/371)).
+- Motion ([#381](https://github.com/Finland6738/azeroth-unspoken/issues/381)): the final state is set first and the animation only draws the way there.
+- The journal and Relationships are 860 × 640, the soul window 944 wide: with the larger controls the old sizes cut Italian words. At **window scale 1.5**
+  they are taller than a 768-unit screen (Relationships and the soul window already were): the clamp is UI-AC3's.
+- The narrator box, the NPC dialogue, the guide, the romance popup and the wheel use the new widgets in the layout they had. One thing moved: a long
+  answer of the NPC dialogue takes the lines it needs, instead of being cut with the whole text in a tooltip.
+
 ### 9.2 Media (UI-AC1, and the atlas in UI-AC2)
 
 `tools/make_media.py` draws them as white shapes (the theme tints them), `UI/Assets.lua` lists them, `Tests/check_media.py` checks both,
@@ -763,8 +787,9 @@ Not ported: `LineChart`, `Provenance`, `ClassMark`, `PaintName`, the notice butt
 | `rr_fill_28`, `rr_ring_28` | 64 × 64, slice 28 | radius 28: dialogs, the romance popup, the consents | UI-AC1 |
 | `rr_ring2_4`, `rr_ring2_16` | 64 × 64 | 2-point rings: the focus of a text field (4), a 16-radius highlight | UI-AC1 |
 | `pill_fill`, `pill_gloss`, `pill_rim` | 64 × 64 | the glossy pill (shaded fill, gloss on the top half, 1-pixel edge): copied from Accord, which copied them byte for byte from Azeroth Guild Finder | UI-AC1 |
-| `symbols.tga` and `symbols-LICENSE.txt` | 512 × 512 (cells of 48, 10 by 10) to start; 1024 × 512 if needed | the Material Symbols atlas, outlined then filled glyphs, only those AU uses | UI-AC2 |
-| `icons.tga` | | **removed** once nothing uses the old names | UI-AC2 |
+| `symbols.tga` and `symbols-LICENSE.txt` | 512 × 512, cells of 48, 10 by 10 | the Material Symbols atlas: 68 outlined and 28 filled glyphs, 96 of the 100 cells | UI-AC2 |
+| `circle_ring_32` | 64 × 64 | the half rings at the ends of the segmented button (a 9-slice corner is drawn squarer by the client, Accord #440) | UI-AC2 |
+| `icons.tga`, `voices.tga` | | **removed** in UI-AC2: 384 KB of sheets replaced by the 1 MB atlas, in memory only once an icon shows | UI-AC2 |
 
 The existing `rr_fill_8/12/18`, `rr_ring_8/12/18`, `shadow`, `glow_s`, `glow_l`, `pill`, `circle`, `blob_radial`, `disc_256`, `ring_256`, the logos
 and the fonts stay.
@@ -774,8 +799,8 @@ uses the new ones yet, so nothing more is loaded at login; they are 213 KB on di
 
 ### 9.3 The icons: AU's old names and their Material Symbols
 
-The atlas holds every icon of section 7 and these, for the code that names the old sheet (`Assets.icons`) and the emote wheel
-(`Core/Emotes.lua`, `Emotes.ICONS`). `Assets.IconCoords` answers an old name with its new glyph until the code says the new name.
+How the names of the old sheet moved (UI-AC2; the code says only the new ones, the emote wheel of `Core/Emotes.lua` too). **The list of today is
+[ui-icons.md](ui-icons.md)**: a glyph of this table that nothing uses is not in the atlas.
 
 | Old name | Material Symbols | | Old name | Material Symbols |
 |---|---|---|---|---|
@@ -804,9 +829,8 @@ The atlas holds every icon of section 7 and these, for the code that names the o
 | `clock` | `schedule` | | `user` / `users` | `person` / `group` |
 
 **The voices of the narrator** (UI-AC1, owner's request of 2026-12-14) have **filled** Material Symbols already: narrator `menu_book`, inner voice
-`visibility`, character `person`, NPC `forum`, Bard `music_note`, romance `favorite`. They are six cells of 48 pixels in a small sheet of their own,
-`Media/voices.tga` (256 × 128, 131 KB in memory, made by `tools/make_voice_icons.py` from the same pinned font as Accord's atlas, `Assets.VoiceCoords`),
-because the old sheet has 16-pixel cells. UI-AC2 moves them into the atlas and removes this sheet.
+`visibility`, character `person`, NPC `forum`, Bard `music_note`, romance `favorite`. They are filled cells of the atlas (`Assets.VOICE_ICONS`,
+`Assets.VoiceCoords`); UI-AC1 had them in a small sheet of their own, removed by UI-AC2.
 
 New for AU's pages and actions (section 7): `handshake`, `psychology`, `auto_stories`, `queue_music`, `push_pin`, `delete_sweep`,
 `person_add`, `person_off`, `person_search`, `list`, `tune`, `palette`, `record_voice_over`, `extension`, `privacy_tip`, `restart_alt`,
@@ -830,14 +854,14 @@ changes (issue #532, rules).
 |---|---|---|---|
 | UI-AC0 | ADR 0064, sections 4 to 11 of this spec and its Italian twin (the ROADMAP section "UI-AC" is written by the parent session from this pull request). Docs only | this one | done (docs only; nothing to verify in game) |
 | UI-AC1 | Theme: the Accord theme and Accord's values, `outline` and the M3 roles in the three themes, the voices in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (12-point floor), the media of section 9.2 (not the atlas), colour vision (`ui.vision`, `Theme.vision`, cues, the check tool), switching without `/reload`; tests of token parity, contrast and the vision palettes | [#561](https://github.com/Finland6738/azeroth-unspoken/pull/561) | done: all of it, plus `control-active`, an icon per voice, `Narrator:Ink` for everything on the translucent box, disabled controls, the choice of the voice's mark with filled icons, edges in `outline`, the slider, the opaque badge, `Theme.Line`, capitals with accents, fonts that follow the setting; issues #385, #470, #499, #500 and #501. **Not tried in the client** (section 11) |
-| UI-AC2 | Widgets on Accord's kit (section 9.1) and the `symbols.tga` atlas with its tool, licence and credits, `docs/specs/ui-icons.md`; every existing view still opens; offline tests updated | | |
+| UI-AC2 | Widgets on Accord's kit (section 9.1) and the `symbols.tga` atlas with its tool, licence and credits, [ui-icons.md](ui-icons.md); every existing view still opens; offline tests updated | [#PRNUM](https://github.com/Finland6738/azeroth-unspoken/pull/PRNUM) | done: the kit, the atlas (96 glyphs, `icons.tga` and `voices.tga` removed), every view on the new widgets, Motion (#381), tables that keep their place and order (#371), scroll bars (#498), switches for every on/off (#493), menus for every choice (#491), hover, snackbars and empty pages (#507), Tab, Enter and answers that wrap (#502), reasons written on the page (#458); mockups drawn from the addon's own frames (`tools/ui_render.py`). Differences in section 9.1. **Not tried in the client** (section 11) |
 | UI-AC3 | Shell: `AzerothUnspokenWindow`, the rail and the tab row, the destinations of section 7.4, full-width Settings pages, the client's canvas in one column, commands and key bindings of section 7.6, positions moved | | |
 | UI-AC4 | The separate pieces of section 7.5 on the new kit: narrator and history, Speak button, NPC dialogue, wizard and consents, romance popup, emote wheel | | |
 | UI-AC5 | Mockups in the three themes, a design-system sheet, an Accord-vs-Unspoken comparison, wiki, README and README.it, CHANGELOG, an `in-game` issue | | |
 
 ## 11. Not verified in the client, and open questions
 
-**Nothing of this part has been tried in the game client**, UI-AC1 included. To try in game before trusting the details
+**Nothing of this part has been tried in the game client**, UI-AC1 and UI-AC2 included. To try in game before trusting the details
 (each step repeats its own list):
 
 - the **Accord theme** on screen (its colours were chosen from Accord's logo, never seen in AU's views), and the three themes switching without
@@ -848,11 +872,13 @@ changes (issue #532, rules).
 - the **main window**: its default size on small screens, the clamp to the screen, the resize grip, the scale, the rail with and without names,
   the tab row in Italian (the overflow into More), Esc with a Dialog open, the narrator stepping aside;
 - the **Select menu** over the main window and over the client's Settings canvas (strata, clipping), the scroll bar of a long menu;
+- the **widgets of UI-AC2**: the flat boxes and their edges at fractional scales, the segmented button's half circles, the dialog's Tab and Enter (and
+  that Enter does not also open the chat), the dragged scroll bars, the fields of the Settings canvas (focus, Tab), the menu over it;
 - the **snackbar** pausing under the mouse; the **side sheet**; the **sheet** pages of a story and a song;
 - **colour vision**: the palettes on the real screen, the cue icons inside a line of text (`|T...|t`, size and alignment);
 - the move of the saved **window positions** to the main window;
 - the voice colours of the Accord theme over real scenes, and its narrator floor of 0.62;
-- the **four marks of the voice** (UI-AC1): the filled icons of `voices.tga` at 16, 24 and 28 points, the corners of the band, a long text beside the large
+- the **four marks of the voice** (UI-AC1): the filled icons at 16, 24 and 28 points, the corners of the band, a long text beside the large
   square.
 
 **Open questions for the owner** (each step may proceed with the proposal written here):
@@ -869,5 +895,5 @@ changes (issue #532, rules).
 7. **The main window's default size** (1040 × 700, minimum 760 × 520): fine beside the narrator on the owner's screen?
 8. **New key bindings** for Relationships, Soul and Settings (section 7.6): wanted, or the commands and the rail are enough?
 9. **The narrator's time line**: 2 points as today, or Accord's 4?
-10. **Flat form controls** (section 6.3): Accord's fields, Selects and chips are now square, with solid edges. Follow it in UI-AC2 (proposal), or keep the
-    rounded ones?
+10. **Flat form controls** (section 6.3): Accord's fields, Selects and chips are now square, with solid edges. UI-AC2 followed it (the
+    proposal). Right, or back to the rounded ones?

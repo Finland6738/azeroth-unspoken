@@ -23,31 +23,18 @@ are (the copyright line of `Orbitron-OFL.txt` names its author's published conta
 included. The addon falls back to the game's own fonts when a file cannot be loaded, and a setting will let the player
 choose them (step UI-3). Nothing uses the fonts yet: the widgets that do arrive in steps UI-2 and UI-3.
 
-## Icons (`Media/icons.tga`)
+## Icons (`Media/symbols.tga`)
 
-The sheet has 49 icons. 48 are **drawn for this addon** by `tools/make_media.py` from simple Pillow shapes (lines, arcs,
-ellipses, polygons): the first 40 are those of FDCP (also drawn by its own tool), the next eight (heart, quill, chat,
-scroll, and hand, note, smile, train for the emote wheel) were drawn for this addon. No third-party artwork is copied or traced in them; they are covered by the addon's code licence,
-GPL-3.0-or-later.
+Every icon of the interface, the voices of the narrator and the emote wheel included, comes from **Google's Material Symbols Rounded**
+([google/material-design-icons](https://github.com/google/material-design-icons), commit `10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7`, file
+`variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf`), under the **Apache License 2.0**, whose text is in `Media/symbols-LICENSE.txt`
+(owner's permission: 2026-11-24). `tools/make_icons.py` (adapted from Azeroth Accord's) downloads the font at that commit, checks its SHA-256 and draws
+68 glyphs outlined and 28 filled, weight 400, grade 0, optical size 24, as white pictures of 48 px in one sheet; the theme tints them at run time. The font
+itself is not shipped. The glyphs are not changed in any other way. `docs/design/mockups/symbols.png` is the same picture, for the mockups.
 
-One icon comes from **Google's Material Symbols** (<https://fonts.google.com/icons>), under the **Apache License 2.0**
-(<https://www.apache.org/licenses/LICENSE-2.0>), with the owner's permission (2026-11-24):
-
-| Cell | Material Symbol | Style | Source | Licence | Used for |
-|---|---|---|---|---|---|
-| `share` | `share` | Outlined, weight 400, 24 px | `fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/share/default/24px.svg` | Apache-2.0 | the Bard's Share button ([ADR 0060](adr/0060-the-bard-voice-and-sharing-a-piece.md)) |
-
-Its published SVG path is kept in `MATERIAL` of `tools/make_media.py`, which fills it (even-odd, at 8x) and reduces it to
-the 16 px cell, like the drawn icons. The mockups draw the same path (`tools/mockup_lib.py`). The names and the order of the cells are in `UI/Assets.lua` (`Assets.icons`) and in `ICON_NAMES` of the
-tool, and a test keeps the two equal.
-
-## Icons of the voices (`Media/voices.tga`)
-
-Six icons of the narrator's voices, from **Google's Material Symbols Rounded** ([google/material-design-icons](https://github.com/google/material-design-icons),
-commit `10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7`, file `variablefont/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf`), under the **Apache License 2.0**, whose text is
-in `Media/voices-LICENSE.txt`: `menu_book` (narrator), `visibility` (inner voice), `person` (character), `forum` (NPC), `music_note`
-(Bard), `favorite` (romance). `tools/make_voice_icons.py` (adapted from Azeroth Accord's `tools/make_icons.py`) draws each glyph filled, weight 400, as a white
-picture of 48 px; the theme tints it at run time. The font is not shipped. `docs/design/mockups/voices.png` is the same picture, for the mockups.
+[docs/specs/ui-icons.md](specs/ui-icons.md) lists every icon and what it means here; the names and their order are in `UI/Assets.lua` and in the tool, and
+`Tests/check_media.py` keeps them, the document and the code equal. The sheet drawn by hand (`icons.tga`, until 0.3.5) and the small sheet of the voices
+(`voices.tga`) are gone.
 
 ## From Azeroth Accord (GPL-3.0, same owner)
 
@@ -58,9 +45,20 @@ Step UI-AC1 ([ADR 0064](adr/0064-the-interface-follows-azeroth-accord-material-3
 |---|---|---|
 | `AzerothUnspoken/UI/Theme.lua` | `AzerothAccord/UI/Theme.lua` | the values of the three themes, the colour-vision palettes and cues, state opacities, shapes, type roles |
 | `tools/check_colour_vision.py` | `tools/check_colour_vision.py` | the colour-vision check, for the three states |
-| `tools/make_voice_icons.py` | `tools/make_icons.py` | the drawing of the voice icons |
 | `Media/rr_*.tga` of radius 4, 16, 20 and 28, `rr_ring2_4.tga`, `rr_ring2_16.tga` | `tools/make_media.py` | drawn by this repository's `tools/make_media.py`, equal byte for byte to Accord's |
-| `Media/pill_fill.tga`, `pill_gloss.tga`, `pill_rim.tga` | the same files | the glossy pill, **copied byte for byte**; Accord had copied them from **Azeroth Guild Finder** (same owner, GPL-3.0, made by its `tools/make_media.py`). Not used by any widget yet |
+| `Media/pill_fill.tga`, `pill_gloss.tga`, `pill_rim.tga` | the same files | the glossy pill, **copied byte for byte**; Accord had copied them from **Azeroth Guild Finder** (same owner, GPL-3.0, made by its `tools/make_media.py`). Only `W.GlossButton` draws it, and no window uses that yet |
+
+Step UI-AC2 took the widgets, from the same commit:
+
+| Here | From Accord | What |
+|---|---|---|
+| `AzerothUnspoken/UI/Widgets.lua`, `UI/Widgets/Controls.lua`, `UI/Widgets/Fields.lua` | `AzerothAccord/UI/Widgets/Core.lua`, `Controls.lua` | state layers, buttons, chips, tabs, segmented button, switch, slider, dialog, snackbar, side sheet, skeleton, fields, menus, scroll bar |
+| `UI/Widgets/Tooltip.lua`, `UI/Widgets/DataTable.lua`, `UI/Widgets/Gloss.lua` | `UI/Widgets/Tooltip.lua`, `DataTable.lua`, `Gloss.lua` | the tooltip, the table, the glossy pill |
+| `UI/Motion.lua`, `UI/Theme.lua` (`Theme.Flat`, `Theme.Outline`) | the same files | animations that only draw the way to a state already set; flat boxes with edges of whole pixels |
+| `tools/make_icons.py`, `docs/specs/ui-icons.md` | the same files | the atlas and its reference |
+
+Two ideas come from **Azeroth Threatwarden** (`Finland6738/azeroth-threatwarden`, commit `55c272a`, same owner, GPL-3.0): the read-only area an export is copied from,
+and a choice that is shown but cannot be taken, with its reason beside it.
 
 ## Textures (`Media/*.tga`)
 

@@ -80,7 +80,7 @@ Each time, the narrator shows one of the pieces, picked at random, in your langu
 
 ## How often: the setting "Literary forms"
 
-In the [[settings panel|Settings]] (General), the row **Literary forms** cycles through three values, or type `/au literary`:
+In the [[settings panel|Settings]] (General), the row **Literary forms** has three values, or type `/au literary`:
 
 | Value | What it means |
 |---|---|

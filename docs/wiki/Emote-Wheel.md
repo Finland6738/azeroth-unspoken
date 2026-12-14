@@ -54,8 +54,8 @@ The wheel shows **8 slices** by default, clockwise from the top:
 
 With more slices (up to 12) it adds Thank, Kiss, Point and Roar. You can put **any emote the game knows** in any slice:
 
-- In the settings: choose the slice with *Slice to change*, then click *Its emote* to go to the next emote of the game's
-  list, or *Previous emote* to go back. Faster: type the emote's name or command in *Or type one* (for example `train`,
+- In the settings: choose the slice with *Slice to change*, then click *Its emote* and choose from the game's list (type a few
+  letters in the field at the top of the menu to shorten it). Or type the emote's name or command in *Or type one* (for example `train`,
   `moo` or `/lol`) and press Enter. *Default emotes in every slice* puts the table above back.
 - In the chat: `/au wheel set 3 dance` puts Dance in slice 3. The command of an emote works too: `/au wheel set 5 /lol`.
 - `/au emotes` prints every emote the game lists, with its command. The list comes from the game itself, so an emote that
