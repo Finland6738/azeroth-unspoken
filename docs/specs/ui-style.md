@@ -13,8 +13,8 @@
 > tracking issue [#532](https://github.com/Finland6738/azeroth-unspoken/issues/532), ROADMAP section "UI-AC"). Sections 4 to 11 are the
 > specification of step **UI-AC0**: the Material 3 rules, the three themes, colour vision, the destination map, the widgets and media to add.
 > Where sections 4 to 11 and sections 1 to 3 disagree, **sections 4 to 11 win**; sections 1 to 3 describe the code as UI-ECO left it, until
-> the steps UI-AC1 to UI-AC5 change it. **Status of sections 4 to 11: UI-AC1 (the theme), UI-AC2 (the widgets) and UI-AC3 (the main window)
-> are built, UI-AC4 and UI-AC5 are a plan**; nothing has been seen in the client (section 10 has the steps).
+> the steps UI-AC1 to UI-AC5 change it. **Status of sections 4 to 11: UI-AC1 (the theme), UI-AC2 (the widgets), UI-AC3 (the main window) and
+> UI-AC4 (the popups) are built, UI-AC5 is a plan**; nothing has been seen in the client (section 10 has the steps).
 
 ## 1. The source, and what this file is
 
@@ -680,6 +680,34 @@ differs from the sections above, and why:
 | Emote wheel (`AzerothUnspokenEmoteWheel`, ADR 0059) | a popup, `FULLSCREEN_DIALOG`, never takes the mouse | the icons from the atlas (section 9.3), the caption that names the lit emote ([#469](https://github.com/Finland6738/azeroth-unspoken/issues/469)); the lit slice keeps `accent` / `on-accent` | `Emotes.ICONS`, mapped | key AZEROTHUNSPOKEN_WHEEL (held) and _WHEEL_NEXT |
 | Journal export (`AzerothUnspokenJournalExport`) | **gone**: a wide Dialog of the main window (`AzerothUnspokenExport`) with a read-only text area and the Ctrl+C hint | done in UI-AC3 | `file_export` | `/au journal export`, `/au relationships export`, the Export buttons |
 
+**Built in UI-AC4**, every row of the table, in the three themes and the colour-vision modes. Where it differs from the table, and why:
+
+- **The size of the text** ([#503](https://github.com/Finland6738/azeroth-unspoken/issues/503)): the name of the voice, its icon, the three buttons, the proposal bar, the editor with its counter and the history
+  follow the size the player gave the narrator (12 to 28); the answers, the keys and the buttons of the NPC dialogue follow the dialogue's (12 to 24), and so does the
+  romance popup, which comes from it. The setup guide keeps its own size: the window scale is for it.
+- **The bar never overlaps** ([#468](https://github.com/Finland6738/azeroth-unspoken/issues/468)): what does not fit in a row goes on a row above it (`W.FlowEnd`), with words and not with icons alone. At the usual size one row is enough
+  in both languages. The counter of the editor is under the field, at its right, where Material 3 has it.
+- **The channel** is a menu of the channels that can be used now; closed, it shows the slash command. Choosing one sends nothing. While it is open the proposal waits.
+- **The layer of the box** ([#375](https://github.com/Finland6738/azeroth-unspoken/issues/375)): always `MEDIUM`, under the game's menu, popups and map, also with a proposal. Only while a window of the addon is open, and the box
+  has a proposal or the window's strip, it goes to the layer of those windows (`HIGH`) and stays on top of them.
+- **Consents** are the kit's Dialog over the window the player is in (the guide, the main window), or a card with no veil when they come from a command; the client's
+  shared `StaticPopup` is not used for them any more ([#448](https://github.com/Finland6738/azeroth-unspoken/issues/448), [#452](https://github.com/Finland6738/azeroth-unspoken/issues/452)). The first paragraph of the warning is the title; a line under it says in words that it is
+  off and why *Turn on* waits; one question at a time; Esc, Cancel, 30 seconds, another page or a fight cancel it.
+- **The NPC dialogue** is 420 wide (380 before) and its answers start at the left, so that a long one reads as text; the key bound to an answer is at its right end. *Close* is a text button.
+  *Position locked* is a setting, and *Reset window positions* includes it ([#454](https://github.com/Finland6738/azeroth-unspoken/issues/454)); `output.npcDialogues`, which nothing could change, is gone.
+- **The romance popup** has an opaque `surface-3`, not the narrator's opacity: it is a dialog. The name of the NPC is its title.
+- **The last page of the guide** ([#489](https://github.com/Finland6738/azeroth-unspoken/issues/489)) presents every key binding with its part of the addon, its icon and the key bound to it now, and the Bard.
+  The language needs no reload since LANG-3.
+- **The emote wheel** ([#504](https://github.com/Finland6738/azeroth-unspoken/issues/504), [#469](https://github.com/Finland6738/azeroth-unspoken/issues/469)): its caption stays on the screen with it; it grows up to a radius of 200 for long names and a name of two words takes two lines; a
+  name that still does not fit is whole in the caption. The preset's name has a surface of its own. *Press, then choose* (`ui.wheel.mode`, off by default) is the one way in which it
+  takes the mouse, over its disc, and, outside a fight, the keys 1 to 9 and 0. The right stick of a controller is read, never taken. In free look the wheel asks
+  the client to end it.
+- The icons of the wheel are the ones UI-AC2 gave it: no closer glyph was needed, so the atlas did not change.
+- `W.FlatButton` and `W.FitButton` are gone. The kit gained `W.WideButton`, `W.FlowEnd`, `W.ControlHeight`, `W.SetFontSize`, `:SetTextSize` on the button, the Select and the badge,
+  and a Dialog with `icon`, `note`, `ready`, `delay`, `expires` and `free`.
+- *Not done*: the question to reload after a change of language is still the client's own popup (it is not a consent); the wheel's slices 11 and 12 have no number key (there is no
+  key with the same name on every keyboard).
+
 ### 7.6 Commands, key bindings and the client's Settings canvas
 
 | Command or binding | Opens today | Opens after UI-AC3 |
@@ -783,7 +811,7 @@ widgets. Where the kit differs from the table, and why:
 
 - **One tooltip**, not a plain and a rich one: Accord replaced both with a single form after this section was written (its issue #391).
 - `W.Button` has two more kinds than Accord: *quiet* (words alone in `text-2`, for the narrator's *Another*, *Edit*, *To chat*) and *romance* (the heart's
-  colour). `W.FlatButton` is the thin wrapper for the pieces UI-AC4 rebuilds.
+  colour). `W.FlatButton` was the thin wrapper for the pieces UI-AC4 rebuilt; it is gone.
 - `W.EditBox` returns the edit box itself, not a frame around it. A field shows its tooltip while it has the keyboard, and `W.FormKeys` sends Tab round a
   form ([#502](https://github.com/Finland6738/azeroth-unspoken/issues/502)).
 - **One menu frame** for every Select and menu of the addon (Accord makes one per field), in the scale of the window it belongs to.
@@ -864,7 +892,7 @@ New for AU's pages and actions (section 7): `handshake`, `psychology`, `auto_sto
 `person_add`, `person_off`, `person_search`, `list`, `tune`, `palette`, `record_voice_over`, `extension`, `privacy_tip`, `restart_alt`,
 `keyboard`, `forum`, `school`, `pause`, `play_arrow`, `visibility_off`, `file_export`, `location_on`, `history`, `south_east`, `help`,
 `check_circle`, `error`. The emote wheel keeps its groups of `Emotes.ICONS` (greetings, music, laughter, cheers, bows...) with the glyphs of
-this table; UI-AC4 may choose closer glyphs for a group (for example `bedtime` for sleep), in `Emotes.ICONS` and in this table at once.
+this table; UI-AC4 kept them.
 
 ## 10. Look settings, saved data and steps
 
@@ -884,12 +912,12 @@ changes (issue #532, rules).
 | UI-AC1 | Theme: the Accord theme and Accord's values, `outline` and the M3 roles in the three themes, the voices in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (12-point floor), the media of section 9.2 (not the atlas), colour vision (`ui.vision`, `Theme.vision`, cues, the check tool), switching without `/reload`; tests of token parity, contrast and the vision palettes | [#561](https://github.com/Finland6738/azeroth-unspoken/pull/561) | done: all of it, plus `control-active`, an icon per voice, `Narrator:Ink` for everything on the translucent box, disabled controls, the choice of the voice's mark with filled icons, edges in `outline`, the slider, the opaque badge, `Theme.Line`, capitals with accents, fonts that follow the setting; issues #385, #470, #499, #500 and #501. **Not tried in the client** (section 11) |
 | UI-AC2 | Widgets on Accord's kit (section 9.1) and the `symbols.tga` atlas with its tool, licence and credits, [ui-icons.md](ui-icons.md); every existing view still opens; offline tests updated | [#563](https://github.com/Finland6738/azeroth-unspoken/pull/563) | done: the kit, the atlas (96 glyphs, `icons.tga` and `voices.tga` removed), every view on the new widgets, Motion (#381), tables that keep their place and order (#371), scroll bars (#498), switches for every on/off (#493), menus for every choice (#491), hover, snackbars and empty pages (#507), Tab, Enter and answers that wrap (#502), reasons written on the page (#458); mockups drawn from the addon's own frames (`tools/ui_render.py`). Differences in section 9.1. **Not tried in the client** (section 11) |
 | UI-AC3 | Shell: `AzerothUnspokenWindow`, the rail and the tab row, the destinations of section 7.4, full-width Settings pages, the client's canvas in one column, commands and key bindings of section 7.6, positions moved | [#564](https://github.com/Finland6738/azeroth-unspoken/pull/564) | done: all of it, plus the size of the text (#503), the options without a control (#494), their grouping (#492), one name for each thing (#496), plain words (#497), the Speak button's menu (#488), the pause on the screen (#490), the narrator's strip (#377), the window whole at every scale (#383). Differences in section 7.4. **Not tried in the client** (section 11) |
-| UI-AC4 | The separate pieces of section 7.5 on the new kit: narrator and history, Speak button, NPC dialogue, wizard and consents, romance popup, emote wheel | | |
+| UI-AC4 | The separate pieces of section 7.5 on the new kit: narrator and history, Speak button, NPC dialogue, wizard and consents, romance popup, emote wheel | PRLINK | done: all of it; issues [#503](https://github.com/Finland6738/azeroth-unspoken/issues/503), [#489](https://github.com/Finland6738/azeroth-unspoken/issues/489), [#495](https://github.com/Finland6738/azeroth-unspoken/issues/495), [#504](https://github.com/Finland6738/azeroth-unspoken/issues/504), [#469](https://github.com/Finland6738/azeroth-unspoken/issues/469), [#375](https://github.com/Finland6738/azeroth-unspoken/issues/375), [#452](https://github.com/Finland6738/azeroth-unspoken/issues/452), [#448](https://github.com/Finland6738/azeroth-unspoken/issues/448), [#450](https://github.com/Finland6738/azeroth-unspoken/issues/450), [#454](https://github.com/Finland6738/azeroth-unspoken/issues/454), [#468](https://github.com/Finland6738/azeroth-unspoken/issues/468) (of #504 the controller is read only). Differences in section 7.5. **Not tried in the client** (section 11) |
 | UI-AC5 | Mockups in the three themes, a design-system sheet, an Accord-vs-Unspoken comparison, wiki, README and README.it, CHANGELOG, an `in-game` issue | | |
 
 ## 11. Not verified in the client, and open questions
 
-**Nothing of this part has been tried in the game client**, UI-AC1, UI-AC2 and UI-AC3 included. To try in game before trusting the details
+**Nothing of this part has been tried in the game client**, UI-AC1 to UI-AC4 included. To try in game before trusting the details
 (each step repeats its own list):
 
 - the **Accord theme** on screen (its colours were chosen from Accord's logo, never seen in AU's views), and the three themes switching without
@@ -902,6 +930,9 @@ changes (issue #532, rules).
 - what UI-AC3 adds: dragging against the edges of the screen, the strip of the narrator while the page gets shorter, the text at 115 and 130 %, the
   right click of the Speak button next to its drag (the client says which of the two it was), the pages in the client's own Settings, the
   three new key bindings;
+- what UI-AC4 adds: the box under the game's menu, popups and map, and over the addon's window while a proposal waits (`SetToplevel`, `Raise`); the menu of the channel over the box;
+  a consent over the guide and Esc on it; the free consent over the client's Settings; the texts at 28 and 24 points; the press mode of the wheel (its
+  mouse, its number keys, the second press), the end of free look (`MouselookStop`), the right stick (its number and direction), the separators of the wheel (a turned texture);
 - the **Select menu** over the main window and over the client's Settings canvas (strata, clipping), the scroll bar of a long menu;
 - the **widgets of UI-AC2**: the flat boxes and their edges at fractional scales, the segmented button's half circles, the dialog's Tab and Enter (and
   that Enter does not also open the chat), the dragged scroll bars, the fields of the Settings canvas (focus, Tab), the menu over it;
@@ -921,15 +952,19 @@ changes (issue #532, rules).
 4. **The Speak button's quick menu** ([#488](https://github.com/Finland6738/azeroth-unspoken/issues/488)): which click opens it (the right button
    drags the button today), and which entries? UI-AC3: a right click that does not move opens it, a right drag still moves the button, the entries are
    the proposed ones (Journal, Relationships, Soul, Settings, Pause). Right?
-5. **The glossy pill**: where, if anywhere (the narrator's *Send*, the wizard's *Finish*, the romance popup)? Accord uses it only on its guild page.
+5. **The glossy pill**: where, if anywhere (the narrator's *Send*, the wizard's *Finish*, the romance popup)? Accord uses it only on its guild page. UI-AC4 uses it nowhere (the
+   proposal). Right?
 6. **Text size** outside the narrator and the dialogue ([#503](https://github.com/Finland6738/azeroth-unspoken/issues/503)): one setting that
-   scales the main window's text, or is the window scale enough? UI-AC3 built it: *Normal*, *Large*, *Largest* (100, 115, 130 %). The buttons of the narrator
-   box still have one size: they are UI-AC4's.
+   scales the main window's text, or is the window scale enough? UI-AC3 built it: *Normal*, *Large*, *Largest* (100, 115, 130 %). UI-AC4: the narrator
+   box and the NPC dialogue follow their own sizes, buttons included; the guide keeps one size.
 7. **The main window's default size** (1040 × 700, minimum 760 × 520): fine beside the narrator on the owner's screen?
 8. **New key bindings** for Relationships, Soul and Settings (section 7.6): added in UI-AC3, unbound. Wanted?
-9. **The narrator's time line**: 2 points as today, or Accord's 4?
+9. **The narrator's time line**: 2 points as today, or Accord's 4? UI-AC4 keeps 2 (the proposal). Right?
 10. **Flat form controls** (section 6.3): Accord's fields, Selects and chips are now square, with solid edges. UI-AC2 followed it (the
     proposal). Right, or back to the rounded ones?
 11. **The page *NPCs* of the Settings** (UI-AC3): the NPC dialogue and romance together, in place of the page *Romance* of section 7.4. Right?
 12. **The narrator's strip** (UI-AC3): with no room around the window the page gets shorter while a line is on screen. Right, or should the box cover a
     corner of the window?
+13. **A waiting proposal under the game's windows** (UI-AC4, #375): it can now be hidden by the map or a panel of the game until you close it. Right?
+14. **The consents from a command** (UI-AC4): a card in the middle of the screen with no veil. Right, or at the top like the game's popups?
+15. **The press mode of the wheel** (UI-AC4): off by default, as the ADR asks. Right?

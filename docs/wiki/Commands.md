@@ -105,7 +105,7 @@ See [[The Narrator and the Four Voices|The-Narrator]].
 |---|---|
 | `/au mode [mode]` | Sets what may reach chat. Modes: `private` (default), `preview`, `confirm`, `auto` (see the note below). With no mode, shows the current one and explains it. |
 | `/au channel [channel]` | The default channel for proposals: `auto` (default), `say` (short form `s`), `emote` (`e`), `party` (`p`), `raid`, `guild` (`g`), `instance` (`i`). |
-| `/au channel next` | Moves the **waiting proposal** to the next channel you can use now (the same as its channel chip or the **Next channel** key). The default channel does not change. |
+| `/au channel next` | Moves the **waiting proposal** to the next channel you can use now (the same as the **Next channel** key). The default channel does not change. |
 | `/au combat [show\|chat\|hold\|silent]` | What a spontaneous line does during a fight: shown as usual, written in your chat window only, held until the fight ends (the default) or not said. A chat proposal always waits for the end of the fight. With no value, shows the current setting. |
 | `/au speak` | The same as the speak key: sends the waiting proposal (or opens the editor in preview mode; never in combat, where the line is shown in chat and a second press sends it as it is). With no proposal, makes a new one that fits the moment; in combat it makes none (it says how many lines wait for the end of the fight): ask with `/au battlecry` if you want one. |
 | `/au another` | Swaps the waiting proposal for another line for the same moment. Sends nothing. |
@@ -368,7 +368,7 @@ Open the game menu, then **Options → Keybindings → AddOns → Azeroth Unspok
 | **Swap the proposed line for another one** | the same as `/au another` |
 | **Discard the proposed line** | the same as `/au cancel` (Discard in the proposal bar) |
 | **Edit the proposed line (never in combat)** | opens the proposal in the editor (Edit in the proposal bar); in combat it says the editor opens after the fight |
-| **Next channel for the proposed line** | the same as `/au channel next` (the channel chip) |
+| **Next channel for the proposed line** | the same as `/au channel next` |
 | **Pause the narrator immediately (toggle)** | the same as `/au pause` |
 | **Narrator history (open/close)** | the same as `/au narrator history` |
 | **Journal (open/close)** | the same as `/au journal` |

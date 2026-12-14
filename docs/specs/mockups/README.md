@@ -21,11 +21,9 @@ logo and the NEBULA community logo (used with its owner's permission). No Blizza
 - [`tools/mockup_lib.py`](../../../tools/mockup_lib.py) holds the tokens (the same values as `Theme.lua`), the fonts the
   addon ships (Orbitron, Outfit, JetBrains Mono, loaded from `AzerothUnspoken/Media/Fonts/`), the widgets as HTML and CSS
   and `L(lang, key)`, which reads the locale files with the addon's own registration call.
-- **Since UI-AC2 the windows, and since UI-AC3 the pages of the main window, are not drawn by hand**: [`tools/ui_render.py`](../../../tools/ui_render.py) runs the addon's own Lua in the mock client of the
-  tests, with the real fonts measured, and draws the frames it makes. So the journal, Relationships, the soul, the settings, Info, the guide,
-  the NPC dialogue and the widgets of the design system are what the code makes.
-- The narrator, the Bard, the emote wheel, the voice marks and the colour-vision page are still the windows of [`docs/design/mockups/tools/components.py`](../../design/mockups/tools/components.py), the
-  same code that draws the wiki's pictures and the `assets/` gallery, until UI-AC4 and UI-AC5.
+- **Nothing of the addon is drawn by hand** (the windows since UI-AC2, the main window since UI-AC3, the popups since UI-AC4): [`tools/ui_render.py`](../../../tools/ui_render.py) runs the addon's own Lua in the mock client of the
+  tests, with the real fonts measured, and draws the frames it makes. Only the swatches of the design system are HTML, and the landscape behind the popups is a simple drawing.
+- The wiki's pictures and the `assets/` gallery are still the ones of [`docs/design/mockups/tools/components.py`](../../design/mockups/tools/components.py), drawn by hand, until UI-AC5.
 - `Tests/check_mockups.py` (part of `Tests/run_tests.py`) fails when a token of the library differs from `Theme.lua`,
   when `docs/design/mockups/mockups.css` is not the one the library writes, when a scene does not build, or when an image
   is missing or left over. `Tests/check_theme_colors.py` fails when a colour is written in `UI/` outside `Theme.lua`.
@@ -79,6 +77,24 @@ Each scene is in the three themes and in two languages: change `nebula` and `en`
 | The narrator beside the window: with no room around it, a strip of its own | ![Illustrative mockup: The narrator beside the window: with no room around it, a strip of its own, in English](au-window-narrator-nebula-en.webp) | ![Illustrative mockup: The narrator beside the window: with no room around it, a strip of its own, in Italian](au-window-narrator-aurora-it.webp) |
 | The menu of the Speak button | ![Illustrative mockup: The menu of the Speak button, in English](au-speak-menu-nebula-en.webp) | ![Illustrative mockup: The menu of the Speak button, in Italian](au-speak-menu-aurora-it.webp) |
 | The game's own Settings: the same pages in one column | ![Illustrative mockup: The game's own Settings: the same pages in one column, in English](au-settings-client-accord-en.webp) | ![Illustrative mockup: The game's own Settings: the same pages in one column, in Italian](au-settings-client-accord-it.webp) |
+
+## The popups (UI-AC4)
+
+Each scene is in the three themes and in two languages: change `nebula` and `en` in the name of the file.
+
+| Scene | English | Italian |
+|---|---|---|
+| The narrator box: the voices, a proposal, its editor, the menu of the channel | ![Illustrative mockup: The narrator box: the voices, a proposal, its editor, the menu of the channel, in English](au-narrator-nebula-en.webp) | ![Illustrative mockup: the narrator box, in Italian](au-narrator-aurora-it.webp) |
+| The narrator's history, and the tooltip of the Speak button | ![Illustrative mockup: The narrator's history, and the tooltip of the Speak button, in English](au-narrator-history-aurora-en.webp) | ![Illustrative mockup: the history, in Italian](au-narrator-history-accord-it.webp) |
+| The largest text of the narrator and of the NPC dialogue | ![Illustrative mockup: The largest text of the narrator and of the NPC dialogue, in English](au-text-large-accord-en.webp) | ![Illustrative mockup: the largest text, in Italian](au-text-large-nebula-it.webp) |
+| The four marks of the voice | ![Illustrative mockup: The four marks of the voice, in English](au-voice-marks-nebula-en.webp) | ![Illustrative mockup: the four marks, in Italian](au-voice-marks-aurora-it.webp) |
+| The Bard's box and a share under way | ![Illustrative mockup: The Bard's box and a share under way, in English](au-bard-aurora-en.webp) | ![Illustrative mockup: the Bard, in Italian](au-bard-accord-it.webp) |
+| The NPC dialogue: the offer, long answers with their keys, a flirt | ![Illustrative mockup: The NPC dialogue: the offer, long answers with their keys, a flirt, in English](au-dialogue-accord-en.webp) | ![Illustrative mockup: the NPC dialogue, in Italian](au-dialogue-nebula-it.webp) |
+| The romance popup: a declaration and a date | ![Illustrative mockup: The romance popup: a declaration and a date, in English](au-romance-nebula-en.webp) | ![Illustrative mockup: the romance popup, in Italian](au-romance-aurora-it.webp) |
+| The last page of the guide | ![Illustrative mockup: The last page of the guide, in English](au-wizard-keys-aurora-en.webp) | ![Illustrative mockup: the last page of the guide, in Italian](au-wizard-keys-accord-it.webp) |
+| A consent in the guide, while it is read | ![Illustrative mockup: A consent in the guide, while it is read, in English](au-wizard-consent-accord-en.webp) | ![Illustrative mockup: a consent in the guide, in Italian](au-wizard-consent-nebula-it.webp) |
+| A consent over the settings, ready | ![Illustrative mockup: A consent over the settings, ready, in English](au-consent-nebula-en.webp) | ![Illustrative mockup: a consent, in Italian](au-consent-aurora-it.webp) |
+| The emote wheel: held, and with one press | ![Illustrative mockup: The emote wheel: held, and with one press, in English](au-emote-wheel-aurora-en.webp) | ![Illustrative mockup: the emote wheel, in Italian](au-emote-wheel-accord-it.webp) |
 
 ## UI-AC1: the Accord theme, colour vision and the voice mark
 

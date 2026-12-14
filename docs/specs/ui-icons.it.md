@@ -40,7 +40,7 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 
 | Icona | Anche piena | Significato | Dove |
 |---|---|---|---|
-| `chevron_right` |  | "Qui si apre una scelta": girata in giù su un menu chiuso, in su su uno aperto | Select, chip del canale |
+| `chevron_right` |  | "Qui si apre una scelta": girata in giù su un menu chiuso, in su su uno aperto | Select |
 | `check` |  | Scelto; fatto; sì | caselle, chip, pulsante segmentato, menu, una domanda su un'identità, il segno di `ok` |
 | `close` |  | Chiudi, annulla, togli una scelta, svuota un campo, scarta | fascia del titolo, avviso, campo di ricerca, tratti, persone incontrate, il segno di `err` |
 | `south_east` |  | La presa che ridimensiona una finestra | finestra principale |
@@ -75,13 +75,13 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 | `mood` | sì | Emote | Impostazioni > Ruota delle emote |
 | `favorite` | sì | Romanticismo; Ko-fi, il sostegno all'addon | finestrella del romanticismo, una risposta di corteggiamento, la voce del romanticismo, Impostazioni > NPC, Informazioni |
 | `extension` | sì | Moduli | Impostazioni > Moduli |
-| `privacy_tip` | sì | Privacy e consensi: ciò che prima chiede | Impostazioni > Privacy, relazioni (opzioni) |
+| `privacy_tip` | sì | Privacy e consensi: ciò che prima chiede | Impostazioni > Privacy, relazioni (opzioni), la domanda di un consenso |
 | `school` |  | La guida iniziale | Impostazioni > Generale |
 | `push_pin` | sì | Tenuto per sempre | un ricordo permanente |
 | `delete` |  | Elimina una cosa | Impostazioni > Ruota delle emote (un preset) |
 | `delete_sweep` |  | Dimentica tutto | diario, relazioni |
 | `file_export` |  | Esporta come testo da copiare | diario, relazioni |
-| `edit` |  | Modifica un testo (UI-AC4: la proposta) | — |
+| `edit` |  | Modifica un testo: la frase proposta | ultima pagina della guida |
 | `person_add` |  | Aggiungi una persona | persone incontrate |
 | `person_off` |  | Rimuovi una persona | pannello di una persona |
 | `restart_alt` |  | Ricomincia da neutro | pagina dell'anima |
@@ -118,6 +118,8 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 - **La ruota delle emote** distingue gruppi di emote, in un cerchio dove ogni fetta ha il nome sotto: lì un'icona sta per un gesto, non per
   una parte dell'addon. Può usare un'icona della tabella qui sopra (`favorite` per un bacio, `flag` per un saluto militare, `menu_book` per
   una preghiera, `schedule` per il riposo, `warning` per la rabbia, `star` per un'esultanza, `check` e `close` per sì e no, `arrow_upward` per
-  indicare, `music_note` per un ballo, `mood` per una risata). UI-AC4 può scegliere glifi più vicini.
+  indicare, `music_note` per un ballo, `mood` per una risata).
+- **L'ultima pagina della guida** (UI-AC4) mostra ogni parte dell'addon con l'icona che ha ovunque: `ink_pen`, `edit`, `pause`, `history`, `forum`, `mood`,
+  `history_edu`, `handshake`, `psychology`, `settings`, `music_note`.
 - **`visibility`** è la voce interiore e anche ciò che l'addon ha osservato di una persona: tutte e due sono uno sguardo, e non stanno mai
   nella stessa pagina.

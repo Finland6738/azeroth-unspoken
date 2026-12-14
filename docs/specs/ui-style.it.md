@@ -13,8 +13,8 @@
 > issue di tracciamento [#532](https://github.com/Finland6738/azeroth-unspoken/issues/532), sezione "UI-AC" della ROADMAP). Le sezioni da 4 a 11 sono la
 > specifica del passo **UI-AC0**: le regole di Material 3, i tre temi, la visione dei colori, la mappa delle destinazioni, i widget e i media da aggiungere.
 > Dove le sezioni da 4 a 11 e le sezioni da 1 a 3 dicono cose diverse, **valgono le sezioni da 4 a 11**; le sezioni da 1 a 3 descrivono il codice come
-> l'ha lasciato UI-ECO, finché i passi da UI-AC1 a UI-AC5 non lo cambiano. **Stato delle sezioni da 4 a 11: UI-AC1 (il tema), UI-AC2 (i widget) e UI-AC3 (la finestra
-> principale) sono costruiti, UI-AC4 e UI-AC5 sono un piano**; nulla è stato visto nel client (i passi sono nella sezione 10).
+> l'ha lasciato UI-ECO, finché i passi da UI-AC1 a UI-AC5 non lo cambiano. **Stato delle sezioni da 4 a 11: UI-AC1 (il tema), UI-AC2 (i widget), UI-AC3 (la finestra
+> principale) e UI-AC4 (i popup) sono costruiti, UI-AC5 è un piano**; nulla è stato visto nel client (i passi sono nella sezione 10).
 
 ## 1. La fonte, e cos'è questo file
 
@@ -687,6 +687,34 @@ diverso dalle sezioni qui sopra, e perché:
 | Ruota delle emote (`AzerothUnspokenEmoteWheel`, ADR 0059) | un popup, `FULLSCREEN_DIALOG`, non prende mai il mouse | le icone dall'atlante (sezione 9.3), la didascalia che nomina l'emote accesa ([#469](https://github.com/Finland6738/azeroth-unspoken/issues/469)); lo spicchio acceso tiene `accent` / `on-accent` | `Emotes.ICONS`, tradotte | tasto AZEROTHUNSPOKEN_WHEEL (tenuto) e _WHEEL_NEXT |
 | Esportazione del diario (`AzerothUnspokenJournalExport`) | **andata via**: un Dialog largo della finestra principale (`AzerothUnspokenExport`) con un'area di testo di sola lettura e il suggerimento Ctrl+C | fatto in UI-AC3 | `file_export` | `/au journal export`, `/au relationships export`, i pulsanti Esporta |
 
+**Costruito in UI-AC4**, ogni riga della tabella, nei tre temi e nelle modalità della visione dei colori. Dove è diverso dalla tabella, e perché:
+
+- **La dimensione del testo** ([#503](https://github.com/Finland6738/azeroth-unspoken/issues/503)): il nome della voce, la sua icona, i tre pulsanti, la barra della proposta, l'editor con il contatore e la cronologia
+  seguono la dimensione che il giocatore ha dato al narratore (da 12 a 28); le risposte, i tasti e i pulsanti del dialogo con l'NPC seguono quella del dialogo (da 12 a 24), e così la
+  finestra del romanticismo, che nasce da lì. La guida tiene la sua: per lei c'è la scala delle finestre.
+- **La barra non si sovrappone mai** ([#468](https://github.com/Finland6738/azeroth-unspoken/issues/468)): ciò che non sta in una riga va su una riga sopra (`W.FlowEnd`), con le parole e non con le sole icone. Alla dimensione solita basta una riga
+  in tutte e due le lingue. Il contatore dell'editor è sotto il campo, a destra, dove lo mette Material 3.
+- **Il canale** è un menu dei canali che si possono usare adesso; chiuso, mostra il comando. Sceglierne uno non invia nulla. Mentre è aperto la proposta aspetta.
+- **Lo strato del riquadro** ([#375](https://github.com/Finland6738/azeroth-unspoken/issues/375)): sempre `MEDIUM`, sotto il menu del gioco, le sue finestre di conferma e la mappa, anche con una proposta. Solo mentre una finestra dell'addon è aperta, e il riquadro
+  ha una proposta o la striscia della finestra, va nello strato di quelle finestre (`HIGH`) e resta sopra di loro.
+- **I consensi** sono il Dialog del kit sopra la finestra in cui è il giocatore (la guida, la finestra principale), o una card senza velo quando vengono da un comando; lo
+  `StaticPopup` del client, che è condiviso, non si usa più per loro ([#448](https://github.com/Finland6738/azeroth-unspoken/issues/448), [#452](https://github.com/Finland6738/azeroth-unspoken/issues/452)). Il primo paragrafo dell'avviso è il titolo; una riga sotto dice a parole che è
+  spento e perché *Attiva* aspetta; una domanda alla volta; Esc, Annulla, 30 secondi, un'altra pagina o un combattimento la annullano.
+- **Il dialogo con l'NPC** è largo 420 (prima 380) e le risposte iniziano da sinistra, così una lunga si legge come un testo; il tasto assegnato a una risposta è alla sua destra. *Chiudi* è un pulsante di solo testo.
+  *Posizione bloccata* è un'impostazione, e *Riposiziona le finestre* lo comprende ([#454](https://github.com/Finland6738/azeroth-unspoken/issues/454)); `output.npcDialogues`, che nulla poteva cambiare, non c'è più.
+- **La finestra del romanticismo** ha un `surface-3` opaco, non l'opacità del narratore: è un dialogo. Il nome dell'NPC è il suo titolo.
+- **L'ultima pagina della guida** ([#489](https://github.com/Finland6738/azeroth-unspoken/issues/489)) presenta ogni tasto con la sua parte dell'addon, la sua icona e il tasto assegnato adesso, e il Bardo.
+  La lingua non vuole un ricaricamento da LANG-3.
+- **La ruota delle emote** ([#504](https://github.com/Finland6738/azeroth-unspoken/issues/504), [#469](https://github.com/Finland6738/azeroth-unspoken/issues/469)): la didascalia resta sullo schermo con lei; cresce fino a un raggio di 200 per i nomi lunghi e un nome di due parole prende due righe; un
+  nome che ancora non ci sta è intero nella didascalia. Il nome del preset ha una superficie sua. *Premi e scegli* (`ui.wheel.mode`, spento di base) è il solo modo in cui
+  prende il mouse, sopra il suo disco, e, fuori dal combattimento, i tasti da 1 a 9 e 0. La levetta destra di un controller è letta, mai presa. Nella visuale libera la ruota chiede
+  al client di terminarla.
+- Le icone della ruota sono quelle di UI-AC2: non serviva un glifo più vicino, quindi l'atlante non è cambiato.
+- `W.FlatButton` e `W.FitButton` non ci sono più. Il kit ha in più `W.WideButton`, `W.FlowEnd`, `W.ControlHeight`, `W.SetFontSize`, `:SetTextSize` su pulsante, Select e badge,
+  e un Dialog con `icon`, `note`, `ready`, `delay`, `expires` e `free`.
+- *Non fatto*: la domanda di ricaricare dopo un cambio di lingua è ancora la finestra del client (non è un consenso); gli spicchi 11 e 12 della ruota non hanno un tasto numerico (nessun
+  tasto ha lo stesso nome su tutte le tastiere).
+
 ### 7.6 Comandi, tasti e il pannello Impostazioni del client
 
 | Comando o tasto | Oggi apre | Dopo UI-AC3 apre |
@@ -791,7 +819,7 @@ questi widget. Dove il kit è diverso dalla tabella, e perché:
 
 - **Un solo tooltip**, non uno semplice e uno ricco: Accord li ha sostituiti con una forma sola dopo che questa sezione è stata scritta (la sua issue #391).
 - `W.Button` ha due tipi in più di Accord: *quiet* (solo parole in `text-2`, per *Un'altra*, *Modifica*, *In chat* del narratore) e *romance* (il colore del
-  cuore). `W.FlatButton` è l'involucro sottile per i pezzi che UI-AC4 rifà.
+  cuore). `W.FlatButton` era l'involucro sottile per i pezzi che UI-AC4 ha rifatto; non c'è più.
 - `W.EditBox` restituisce la casella stessa, non un riquadro intorno. Un campo mostra il suo tooltip mentre ha la tastiera, e `W.FormKeys` fa girare Tab
   in un modulo ([#502](https://github.com/Finland6738/azeroth-unspoken/issues/502)).
 - **Un solo riquadro di menu** per ogni Select e menu dell'addon (Accord ne fa uno per campo), nella scala della finestra a cui appartiene.
@@ -873,7 +901,7 @@ Nuove per le pagine e le azioni di AU (sezione 7): `handshake`, `psychology`, `a
 `person_add`, `person_off`, `person_search`, `list`, `tune`, `palette`, `record_voice_over`, `extension`, `privacy_tip`, `restart_alt`,
 `keyboard`, `forum`, `school`, `pause`, `play_arrow`, `visibility_off`, `file_export`, `location_on`, `history`, `south_east`, `help`,
 `check_circle`, `error`. La ruota delle emote tiene i suoi gruppi di `Emotes.ICONS` (saluti, musica, risate, applausi, inchini...) con i glifi di questa
-tabella; UI-AC4 può scegliere glifi più vicini per un gruppo (per esempio `bedtime` per il sonno), in `Emotes.ICONS` e in questa tabella insieme.
+tabella; UI-AC4 li ha tenuti.
 
 ## 10. Impostazioni dell'aspetto, dati salvati e passi
 
@@ -893,12 +921,12 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 | UI-AC1 | Tema: il tema Accord e i valori di Accord, `outline` e i ruoli M3 nei tre temi, le voci in Accord, `Theme.STATE`, `Theme.SHAPES`, `Theme.TYPE_ROLES` (pavimento di 12 punti), i media della sezione 9.2 (non l'atlante), la visione dei colori (`ui.vision`, `Theme.vision`, i segni, lo strumento di controllo), il cambio senza `/reload`; test di parità dei token, contrasto e palette della visione | [#561](https://github.com/Finland6738/azeroth-unspoken/pull/561) | fatto: tutto, più `control-active`, un'icona per ogni voce, la scelta del segno della voce con icone piene, `Narrator:Ink` per tutto ciò che sta sul riquadro traslucido, i controlli disattivati, i bordi in `outline`, il cursore, il badge opaco, `Theme.Line`, le maiuscole con gli accenti, i caratteri che seguono l'impostazione; issue #385, #470, #499, #500 e #501. **Non provato nel client** (sezione 11) |
 | UI-AC2 | Widget sul kit di Accord (sezione 9.1) e l'atlante `symbols.tga` con il suo strumento, la licenza e i crediti, [ui-icons.it.md](ui-icons.it.md); ogni vista esistente si apre ancora; test offline aggiornati | [#563](https://github.com/Finland6738/azeroth-unspoken/pull/563) | fatto: il kit, l'atlante (96 glifi, `icons.tga` e `voices.tga` tolti), ogni vista sui widget nuovi, Motion (#381), tabelle che tengono il posto e l'ordine (#371), barre di scorrimento (#498), interruttori per ogni acceso/spento (#493), menu per ogni scelta (#491), passaggio del mouse, snackbar e pagine vuote (#507), Tab, Invio e risposte che vanno a capo (#502), i motivi scritti sulla pagina (#458); anteprime disegnate dai riquadri veri dell'addon (`tools/ui_render.py`). Le differenze sono nella sezione 9.1. **Non provato nel client** (sezione 11) |
 | UI-AC3 | Guscio: `AzerothUnspokenWindow`, la barra di navigazione e la riga delle schede, le destinazioni della sezione 7.4, pagine delle Impostazioni a tutta larghezza, il pannello del client in una colonna, comandi e tasti della sezione 7.6, le posizioni spostate | [#564](https://github.com/Finland6738/azeroth-unspoken/pull/564) | fatto: tutto, più la dimensione del testo (#503), le opzioni senza un controllo (#494), il loro raggruppamento (#492), un nome solo per ogni cosa (#496), parole semplici (#497), il menu del pulsante Parla (#488), la pausa sullo schermo (#490), la striscia del narratore (#377), la finestra intera a ogni scala (#383). Le differenze sono nella sezione 7.4. **Non provato nel client** (sezione 11) |
-| UI-AC4 | I pezzi separati della sezione 7.5 sul kit nuovo: narratore e cronologia, pulsante Parla, dialogo con l'NPC, procedura guidata e consensi, popup del romanticismo, ruota delle emote | | |
+| UI-AC4 | I pezzi separati della sezione 7.5 sul kit nuovo: narratore e cronologia, pulsante Parla, dialogo con l'NPC, procedura guidata e consensi, popup del romanticismo, ruota delle emote | PRLINK | fatto: tutto; issues [#503](https://github.com/Finland6738/azeroth-unspoken/issues/503), [#489](https://github.com/Finland6738/azeroth-unspoken/issues/489), [#495](https://github.com/Finland6738/azeroth-unspoken/issues/495), [#504](https://github.com/Finland6738/azeroth-unspoken/issues/504), [#469](https://github.com/Finland6738/azeroth-unspoken/issues/469), [#375](https://github.com/Finland6738/azeroth-unspoken/issues/375), [#452](https://github.com/Finland6738/azeroth-unspoken/issues/452), [#448](https://github.com/Finland6738/azeroth-unspoken/issues/448), [#450](https://github.com/Finland6738/azeroth-unspoken/issues/450), [#454](https://github.com/Finland6738/azeroth-unspoken/issues/454), [#468](https://github.com/Finland6738/azeroth-unspoken/issues/468) (di #504 il controller è solo letto). Differenze nella sezione 7.5. **Non provato nel client** (sezione 11) |
 | UI-AC5 | Anteprime nei tre temi, un foglio del design system, un confronto Accord-Unspoken, wiki, README e README.it, CHANGELOG, un'issue `in-game` | | |
 
 ## 11. Cosa non è verificato nel client, e domande aperte
 
-**Nulla di questa parte è stato provato nel client di gioco**, UI-AC1, UI-AC2 e UI-AC3 compresi. Da provare in gioco prima di fidarsi dei dettagli
+**Nulla di questa parte è stato provato nel client di gioco**, da UI-AC1 a UI-AC4 compresi. Da provare in gioco prima di fidarsi dei dettagli
 (ogni passo ripete il suo elenco):
 
 - il **tema Accord** sullo schermo (i suoi colori sono stati scelti dal logo di Accord, mai visti nelle viste di AU), e i tre temi che cambiano senza
@@ -911,6 +939,10 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
 - ciò che aggiunge UI-AC3: il trascinamento contro i bordi dello schermo, la striscia del narratore mentre la pagina si accorcia, il testo al 115 e al 130 %, il
   clic destro del pulsante Parla accanto al suo trascinamento (il client dice quale dei due è stato), le pagine nelle impostazioni del client, i
   tre tasti nuovi;
+- ciò che aggiunge UI-AC4: il riquadro sotto il menu, le finestre di conferma e la mappa del gioco, e sopra la finestra dell'addon mentre una proposta aspetta (`SetToplevel`, `Raise`); il menu del
+  canale sopra il riquadro; un consenso sopra la guida e il suo Esc; il consenso libero sopra le impostazioni del client; i testi a 28 e 24 punti; il modo «premi e
+  scegli» della ruota (il mouse, i tasti numerici, la seconda pressione), la fine della visuale libera (`MouselookStop`), la levetta destra (il suo numero e la sua direzione), i separatori
+  della ruota (una texture ruotata);
 - il **menu Select** sopra la finestra principale e sopra il pannello Impostazioni del client (strato, taglio), la barra di scorrimento di un menu lungo;
 - i **widget di UI-AC2**: i riquadri piatti e i loro bordi a scale frazionarie, i mezzi cerchi del pulsante segmentato, Tab e Invio nel dialogo (e che
   Invio non apra anche la chat), le barre di scorrimento trascinate, i campi della pagina Impostazioni (fuoco, Tab), il menu sopra di essa;
@@ -931,16 +963,19 @@ di frase e nessun formato dei pacchetti cambia (issue #532, regole).
    trascina il pulsante), e quali voci? UI-AC3: lo apre un clic destro senza movimento, il trascinamento col destro sposta ancora il pulsante, le voci sono
    quelle proposte (Diario, Relazioni, Anima, Impostazioni, Pausa). Va bene?
 5. **La pillola lucida**: dove, se da qualche parte (*Invia* del narratore, *Fine* della procedura guidata, il popup del romanticismo)? Accord la usa solo
-   nella sua pagina della gilda.
+   nella sua pagina della gilda. UI-AC4 non la usa da nessuna parte (era la proposta). Va bene?
 6. **La dimensione del testo** fuori dal narratore e dal dialogo ([#503](https://github.com/Finland6738/azeroth-unspoken/issues/503)): un'impostazione che
-   scala il testo della finestra principale, o basta la scala della finestra? UI-AC3 l'ha costruita: *Normale*, *Grande*, *Massima* (100, 115, 130 %). I
-   pulsanti del riquadro del narratore hanno ancora una sola dimensione: sono di UI-AC4.
+   scala il testo della finestra principale, o basta la scala della finestra? UI-AC3 l'ha costruita: *Normale*, *Grande*, *Massima* (100, 115, 130 %). UI-AC4:
+   il riquadro del narratore e il dialogo con l'NPC seguono le loro dimensioni, pulsanti compresi; la guida ne tiene una sola.
 7. **La misura predefinita della finestra principale** (1040 × 700, minimo 760 × 520): va bene accanto al narratore sullo schermo del proprietario?
 8. **Tasti nuovi** per Relazioni, Anima e Impostazioni (sezione 7.6): aggiunti in UI-AC3, senza un tasto assegnato. Servono?
-9. **La linea del tempo del narratore**: 2 punti come oggi, o i 4 di Accord?
+9. **La linea del tempo del narratore**: 2 punti come oggi, o i 4 di Accord? UI-AC4 tiene i 2 (era la proposta). Va bene?
 10. **Controlli piatti** (sezione 6.3): campi, Select e chip di Accord sono ora quadrati, con i lati pieni. UI-AC2 l'ha seguito (era la
     proposta). Va bene, o si torna a quelli arrotondati?
 11. **La pagina *NPC* delle Impostazioni** (UI-AC3): il dialogo con gli NPC e il romanticismo insieme, al posto della pagina *Romanticismo* della sezione 7.4. Va
     bene?
 12. **La striscia del narratore** (UI-AC3): senza posto intorno alla finestra la pagina si accorcia mentre c'è una frase sullo schermo. Va bene, o il riquadro
     deve coprire un angolo della finestra?
+13. **Una proposta in attesa sotto le finestre del gioco** (UI-AC4, #375): la mappa o un pannello del gioco possono nasconderla finché non li chiudi. Va bene?
+14. **I consensi chiesti da un comando** (UI-AC4): una card in mezzo allo schermo, senza velo. Va bene, o in alto come le finestre del gioco?
+15. **Il modo «premi e scegli» della ruota** (UI-AC4): spento di base, come chiede l'ADR. Va bene?

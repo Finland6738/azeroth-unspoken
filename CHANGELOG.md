@@ -8,6 +8,31 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### UI-AC4: the popups in the Accord style (issue #532, ADR 0064)
+
+The fourth step of milestone M7: what lives outside the main window has the same controls, shapes and themes as the rest, and its open bugs are fixed.
+
+- **Changed: the narrator box.** The channel of a proposal is a menu: every channel you can use is one click away (the key still goes to the next one). *Another*, *Edit* and *To chat*
+  are outlined buttons, *Send* is the one filled one. The length counter is under the editor.
+- **Added: everything in the box follows its text size**: the name of the voice, the icons, the buttons, the editor, the history (#503). In the NPC dialogue the answers and the buttons
+  follow its own, and so does the romance window.
+- **Fixed: buttons and words over each other** in the narrator's bar and editor, in Italian or with a large text: what does not fit takes another row (#468).
+- **Fixed: a waiting proposal covered the game's menu, its confirmation boxes and the map**, and took their clicks (#375). Now it is under them.
+- **Changed: consents are asked by the addon's own dialog**, over the window you are in: the warning, a line that says why *Turn on* waits, and *Cancel*. They still take
+  two steps and stay off until you confirm. **Fixed:** Esc cancels the question and the guide stays open (#452); the two seconds of one question could enable the button of another (#448).
+- **Added: the last page of the setup guide** presents every key and every part of the addon, the Bard included, with the key you bound (#489).
+- **Changed: the NPC dialogue**: the answers start at the left, take the lines they need (#495) and show the key bound to them. **Added:** *Position locked*, and *Reset window
+  positions* now includes it (#454). An old switch that nothing could change is gone.
+- **Changed: the romance window** has the shape of a dialog. **Fixed:** hidden with the interface (Alt+Z) it came back without working buttons (#450).
+- **Added: the emote wheel with one press**: *Settings > Emote wheel > How it works > Press, then choose*. The wheel stays open and you click an emote or press its number. Holding the
+  key is still the default. The right stick of a controller points too (#504).
+- **Fixed: the emote wheel** near an edge kept itself on the screen but not the name under it; opened while the camera turns, it could not be pointed at (#469). Long names fit, or are whole
+  under the wheel.
+- Saved data keeps its version. New: `ui.wheel.mode`. `output.npcDialogues` is no longer read. Phrases, ids and the pack format are untouched.
+- For those who work on the addon: `W.WideButton`, `W.FlowEnd`, `:SetTextSize`, a Dialog that can ask to be read first; `W.FlatButton` and `W.FitButton` are gone. `Tests/TestPopups.lua`
+  lays out every popup in both languages, at three scales and the smallest and largest text. The mockups of these pieces are drawn from the addon's own frames.
+- **Not tried in the game client:** the checks are in `docs/G1_checklist.en.md`, section UI-AC4.
+
 ### UI-AC3: one main window (issue #532, ADR 0064)
 
 The third step of milestone M7: the journal, Relationships, the soul, the settings and Info are pages of **one window**, like Azeroth Accord's.

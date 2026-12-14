@@ -6,8 +6,8 @@ The first time you enter the world with Azeroth Unspoken installed, a short guid
 
 - **Next** goes to the next step, **Back** to the previous one, and **Finish** (on the last step) closes the guide. **Enter** does nothing in the guide: it opens the chat, as usual.
 - **A fight does not close the guide**: it stays on its step, and every key goes to the game. During a fight **Esc** closes it through the game's own Esc, as *Skip* does.
-- **Every step can be skipped.** **Skip - keep the defaults** (and the **X** at the top right of the title band, and **Esc**) closes the guide at once and keeps what you have chosen so far; everything else stays at its default. The defaults are the safe ones: the narrator stays private and nothing goes to chat.
-- A row of numbered segments under the title shows where you are: the step you are on is the raised, bright one, and the chip in the title bar says it in words too (*step 3 of 7*). A click on a number jumps to that step; the answers are independent, so you can go in any order. You can drag the window to move it. It has the same frame as every other window of the addon, and its size follows the **Window scale** setting.
+- **Every step can be skipped.** **Skip - keep the defaults** (and the **X** at the top right of the title band, and **Esc**) closes the guide at once and keeps what you have chosen so far; everything else stays at its default. With a question open, **Esc** cancels the question and the guide stays. The defaults are the safe ones: the narrator stays private and nothing goes to chat.
+- A row of numbers under the title shows where you are: the step you are on is the coloured one with a line under it, and the title bar says it in words too (*step 3 of 7*). A click on a number jumps to that step; the answers are independent, so you can go in any order. You can drag the window to move it. It has the same frame as every other window of the addon, and its size follows the **Window scale** setting.
 - The texts you read before giving a consent (what may reach chat, reading others' Total RP 3, the social note) are in the normal text size, not the small one.
 - It never covers the narrator box: when the narrator needs room (for the test line, for a proposal) the box steps aside for as long as the guide is open.
 - Reopen it at any time with `/au wizard`, or with the **Reopen the setup guide** button in **[[Settings]] > General**.
@@ -74,15 +74,15 @@ One card per mode, with its description inside it:
 | **Confirm to send** | the speak key or button sends the proposed line in one gesture |
 | **Automatic (where allowed)** | emotes, and `/say` in instances, are posted by themselves **in your character's name, visible to everyone nearby**. It needs a separate confirmation |
 
-Choosing **Automatic** does not turn it on: a **confirmation dialog** shows the whole warning, with a **Turn on** button that stays disabled for the first two seconds, so a double-click cannot get through. See [[Chat Gateway]].
+Choosing **Automatic** does not turn it on: a **question** opens over the guide with the whole warning. **Turn on** cannot be pressed for the first two seconds, and the question says so, so a double-click cannot get through; **Cancel**, **Esc**, thirty seconds or a fight leave it off. See [[Chat Gateway]].
 
-The **Try the narrator** button shows a sample line in the narrator box. The box shows the line above every window and steps out from under the guide, so it is always visible.
+The **Try the narrator** button shows a sample line in the narrator box. The box steps out from under the guide, so the line is always visible.
 
 ### 8. Keys, button and settings
 
-The last page tells you where everything is:
+The last page presents every part of the addon with its icon and, when you have bound one, its **key**: speak, the proposed line (another, edit, discard, next channel), pause, the narrator's history, the NPC dialogue and its answers, the emote wheel, the journal, Relationships, the soul, the settings, and the Bard, who speaks by himself. Then:
 
-- **The four keys** (none is bound until you choose): **Speak** (asks for a line, and sends the proposal when there is one; never in private mode), **Pause** (silences the narrator at once), **Another line** (swaps the proposal) and **NPC** (opens or closes the dialogue with the NPC in front of you). Bind them under *Options > Keybindings > AddOns*; the **Open key bindings** button takes you there when the client allows it.
+- **The keys:** none is bound until you choose. Bind them under *Options > Keybindings > AddOns*; the **Open key bindings** button takes you there when the client allows it.
 - **The speak button** sits beside the narrator box (shown by default). Drag it with the right mouse button; a right click without moving opens its menu (Journal, Relationships, Soul, Settings, Pause), Shift and a left click pause the narrator at once; `/au button` shows or hides it.
 - **The settings:** `/au options` (the **Open settings** button does the same). All commands: `/au help`. This guide again: `/au wizard`.
 - A line with **the defaults**, read from the addon's own configuration: intensity, the time between lines, how long a proposal waits, the chat mode, the speak button, reading others' Total RP 3, proximity and the shared list.

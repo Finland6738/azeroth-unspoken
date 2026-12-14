@@ -275,7 +275,7 @@ a candidate.
 ### 11.1 Flirt answers in the dialogue window
 
 Mockup: `romance-dialogue-flirt` (and `romance-refusal`). The dialogue window (`UI/DialogueFrame.lua`, 380 wide) gains a
-FlatButton kind **romance**: the secondary button's surface, a 1-unit `voice-romance` border, the heart of the icon sheet
+button kind **romance** (since UI-AC4 a `W.WideButton`, whose words start at the left): the secondary button's surface, a 1-unit `voice-romance` border, the heart of the icon sheet
 (14 units, `voice-romance`) 6 units before the centred label, the label in `voice-romance` ink (or `text-1` when the
 contrast test fails, as for the voices). The tooltip: *A romantic answer: %s may welcome it, stay cold or refuse.*; with a
 beloved: *... Your beloved may hear of it.* The window grows by 28 units per extra button (at most 5 answers).
@@ -311,7 +311,7 @@ module):
 | Explicit texts (18+) | button showing *Off*, *Read the warning...*, *Click again to confirm*, *On* (the consent states) | Off |
 | 18+ pack | status text: *not installed* / *installed, not loaded* / *loaded* | — |
 
-The confirmation is the client's own dialog (StaticPopup), as for the other consents.
+The confirmation is the addon's dialog over the window, as for the other consents (`Core/Consent.lua`; the client's StaticPopup until UI-AC4).
 
 ### 11.4 Relationships window and journal
 

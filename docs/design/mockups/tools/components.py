@@ -689,8 +689,8 @@ def wizard(step, lang="en", trp3=False, left=0, top=0, mode=0, intensity=50, aut
         c.append(f'<div style="position:relative;height:30px;margin-top:4px">' + button(T("wiz_test"), 200, 26, "secondary", left=0, top=0)
                  + text(T("wiz_test_hint"), "Small", "text-2", left=212, top=4, width=268) + "</div>")
     elif step == 8:
-        c.append(ftext("\n".join([T("wiz_keys_intro")] + [T("wiz_key_" + k) for k in ("speak", "pause", "reroll", "npc")])))
-        c.append(ftext(T("wiz_where", T("on"))))
+        c.append(ftext("\n".join([T("wiz_keys_intro")] + [T("wiz_tour_" + k) + ": " + T("wiz_tour_" + k + "_text") for k in ("speak", "pause", "proposal", "npc")])))
+        c.append(ftext(T("wiz_where")))
         c.append(ftext(T("wiz_defaults", 50, 45, 25, T("chatmode_PRIVATE_short"), T("on"), T("off"), T("off"), T("off")), "small"))
         c.append(f'<div style="position:relative;height:28px">' + button(T("wiz_open_bindings"), 200, 26, "secondary", left=0, top=0)
                  + button(T("wiz_open_settings"), 200, 26, "secondary", left=208, top=0) + "</div>")

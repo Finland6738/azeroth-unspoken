@@ -13,8 +13,8 @@ of its pages. You move it by the title bar and resize it from its bottom right c
 and its last page for each character. The narrator box, the NPC dialogue, the romance window, the emote wheel and the
 setup guide are on their own.
 
-> The pictures of the journal, Relationships, the soul and the settings still show them as they were before, in windows of
-> their own (they are redrawn in step UI-AC5).
+> The pictures still show every part as it was before: the journal, Relationships, the soul and the settings in windows of
+> their own, the narrator, the guide and the others with their earlier buttons (they are redrawn in step UI-AC5).
 
 Everything has the same look: rounded panels, the same buttons, icons and fonts. Three themes: **Nebula**, dark, the default, **Aurora**, light, and
 **Accord**, dark teal and gold (Settings > Appearance > Theme). The pictures show Nebula unless they say otherwise.
