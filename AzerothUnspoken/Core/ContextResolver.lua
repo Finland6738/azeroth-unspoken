@@ -194,7 +194,7 @@ local function ReadTarget(ctx)
 	ctx.rare = cls == "rare" or cls == "rareelite"
 	if ctx.targetPlayer then
 		ctx.targetClass = select(2, SafeCall(UnitClass, "target"))
-		ctx.targetRace = select(2, SafeCall(UnitRace, "target"))
+		ctx.targetRace = select(2, Compat:UnitRace("target"))
 		ctx.targetFaction = SafeCall(UnitFactionGroup, "target")
 		ctx.enemyFaction = ctx.targetFaction ~= nil and ctx.faction ~= nil and ctx.targetFaction ~= ctx.faction
 	end
@@ -210,7 +210,7 @@ function NS:BuildContext(extra)
 	local ctx = {}
 	ctx.player = PlayerName()
 	local classLoc, class = SafeCall(UnitClass, "player")
-	local raceLoc, race = SafeCall(UnitRace, "player")
+	local raceLoc, race = Compat:UnitRace("player")
 	ctx.class, ctx.race = class, race
 	ctx.faction = SafeCall(UnitFactionGroup, "player")
 	ctx.sex = (SafeCall(UnitSex, "player") == 3) and "female" or "male"

@@ -517,7 +517,7 @@ Phrases with more conditions are more specific and receive a higher weight.
 | Key | Values |
 |---|---|
 | `class` | `WARRIOR`, `PALADIN`, `HUNTER`, `ROGUE`, `PRIEST`, `SHAMAN`, `MAGE`, `WARLOCK`, `DRUID` |
-| `race` | `Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`, `Scourge` (undead), `Tauren`, `Troll` |
+| `race` | `Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`, `Scourge` (undead), `Skyborne` (both orders: `faction` tells the High Order, Alliance, from the Windshapers, Horde), `Tauren`, `Troll` |
 | `faction` | `Alliance`, `Horde` |
 | `sex` | `male`, `female` |
 | `levelMin`, `levelMax` | number |
@@ -526,7 +526,7 @@ Phrases with more conditions are more specific and receive a higher weight.
 | `instanceType` | `none`, `party`, `raid`, `pvp`, `arena`, `scenario` |
 | `group` | `solo`, `party`, `raid` |
 | `zone`, `subzone` | name of the zone or subzone, as it appears in the client (e.g. `"Duskwood"`) |
-| `mood` | zone atmosphere: `forest`, `dark`, `plains`, `mountain`, `snow`, `jungle`, `swamp`, `desert`, `fire`, `plague`, `ruin`, `coast`, `sacred`, `deep`, `city`, `town` |
+| `mood` | zone atmosphere (none on Zephras Isle): `forest`, `dark`, `plains`, `mountain`, `snow`, `jungle`, `swamp`, `desert`, `fire`, `plague`, `ruin`, `coast`, `sacred`, `deep`, `city`, `town` |
 | `time` | `dawn`, `day`, `dusk`, `night`: night is what the client says is night, dawn and dusk are the transition hours of the day (server time; the old fixed hours are the fallback) |
 | `hour` | range `{ 22, 4 }` (also across midnight) |
 | `dayTime` | `true` / `false`: the client says it is day / night (`C_DateAndTime.IsDayTime`). False for both when the client does not say |
@@ -721,7 +721,7 @@ AzerothUnspoken:RegisterPack({
 - **Rhythm**: in a battleground, in an arena and against a boss, short phrases (a variant of up to 80 bytes) weigh more and keep 85% of the picks, and such a phrase says one of its short variants there (C0i, ADR 0056): a battle line may have a long variant for the open world beside a short one; in a raid the narrator speaks less.
 - **The NPC's voice** (C0i, ADR 0056): in an NPC dialogue the lines whose `other` asks `npcID`, `name`, `temperament`, `morality`, `goals` or `speech` keep 60% of the picks; lines of the role alone (`other = { role = "innkeeper" }`), of the character's race or class, or of the zone share the rest.
 - **Editorial rules** (GDD §5.3, §5.4): a merchant does not declaim like a king; race and class give a greeting tied to the homeland or the trade, never a moral judgment.
-- **Data** of the packs: `AzerothUnspoken:RegisterPlaces{ zones, subzones, instances, continents }` (tags and themes by client name; `map`/`id` with `verified = true` only if tested in game), `AzerothUnspoken:RegisterNPCs{ [npcID] = { role, temperament, … } }`, `AzerothUnspoken:RegisterTendencies{ class = { … } }` (never morality). Give each call your `pack` id (`pack = "nani"`, a plain text key next to the `npcID` keys for `RegisterNPCs`). A key that another pack already registered (a zone, an `npcID`) is **refused**, not merged and not silently replaced: see "Keys shared between packs".
+- **Data** of the packs: `AzerothUnspoken:RegisterPlaces{ zones, subzones, instances, continents }` (tags and themes by client name; `map`/`id` with `verified = true` only if tested in game; `region` when the packs of a zone are in the folder of another region than its continent, as Zephras Isle, continent `zephras`, region `kalimdor`, ADR 0066), `AzerothUnspoken:RegisterNPCs{ [npcID] = { role, temperament, … } }`, `AzerothUnspoken:RegisterTendencies{ class = { … } }` (never morality). Give each call your `pack` id (`pack = "nani"`, a plain text key next to the `npcID` keys for `RegisterNPCs`). A key that another pack already registered (a zone, an `npcID`) is **refused**, not merged and not silently replaced: see "Keys shared between packs".
 - **Rivalries** (N6, #218): `AzerothUnspoken:RegisterRivalries({ pack = "...", { npcA, npcB, kind = "trade" } })` adds curated pairs of NPC rivals (both ways; `kind` is `trade`, `craft` or `lore`). Growing close to one makes the other notice, with a private line only. `NS:RegisterRelationData({ towns = { aliases = {...}, titles = {...} } })` adds a building folded into its town or an honorary title.
   Complete example:
 

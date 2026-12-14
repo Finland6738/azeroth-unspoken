@@ -521,8 +521,8 @@ NS:AddTexts("enUS", {
 	},
 	["faction.alliance.npc_meet.w10.001"] = {
 		"The guest book on the counter: a dwarf's heavy scrawl, a gnome's tiny tidy print, an elf's long looping hand. The Alliance, signed in ink.",
-		"Read down any Alliance inn's ledger and you'll find four peoples sleeping under one roof and complaining about the same draft.",
-		"One inn, four kinds of snoring through the walls. Somebody once called it the Alliance's truest choir.",
+		"Read down any Alliance inn's ledger and you'll find five peoples sleeping under one roof and complaining about the same draft.",
+		"One inn, five kinds of snoring through the walls. Somebody once called it the Alliance's truest choir.",
 	},
 	["faction.alliance.npc_meet.w10.002"] = {
 		"A room, a hot meal and the news from the fronts, in whatever order they come.",
@@ -603,7 +603,7 @@ NS:AddTexts("enUS", {
 	},
 	["faction.alliance.npc_meet.w10.020"] = {
 		"Coin struck by dwarves, counted by gnomes, spent by humans, and watched by elves with polite amazement. The Alliance's whole economy in one vault.",
-		"Every bank of the Alliance holds treasure from four peoples, and each of those peoples thinks the others count wrong.",
+		"Every bank of the Alliance holds treasure from five peoples, and each of those peoples thinks the others count wrong.",
 		"Savings sealed behind dwarven locks, recorded in a gnomish hand. If the Alliance ever falls, the vault will be the last thing standing.",
 	},
 	["faction.alliance.npc_meet.w10.021"] = {
@@ -711,7 +711,7 @@ NS:AddTexts("enUS", {
 	["faction.horde.npc_meet.w10.018"] = {
 		"Thrall. A Warchief who grew up among his enemies and still chose peace wherever he could find it. The Horde stands differently in his presence; so do I.",
 		"The Warchief himself. Orcs, tauren, trolls and Forsaken all answer to this one voice. It must weigh more than any hammer.",
-		"Thrall, son of Durotan. He carries the Doomhammer, and all four peoples of the Horde with it. I keep my words few.",
+		"Thrall, son of Durotan. He carries the Doomhammer, and all the peoples of the Horde with it. I keep my words few.",
 	},
 	["faction.horde.npc_meet.w10.019"] = {
 		"Cairne Bloodhoof. The Horde's oldest friend in Kalimdor, and its calmest voice. Standing before him I find I have nothing urgent to say.",

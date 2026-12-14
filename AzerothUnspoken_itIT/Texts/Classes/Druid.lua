@@ -1315,7 +1315,7 @@ NS:RegisterContextTexts("class:druid", "itIT", "base_classes", [==[
 		"Prima o poi un ruscello vince ogni discussione con una roccia. Semplicemente non smette mai di ribadire il suo punto.",
 	},
 	["cls.druid.muse.w07.042"] = {
-		"Due popoli hanno imparato quest'arte dallo stesso maestro, raccontano le storie, e nessuno dei due ha capito male la lezione. Dovrebbe contare più di quanto conta.",
+		"Popoli diversi hanno imparato quest'arte dallo stesso maestro, raccontano le storie, e nessuno ha capito male la lezione. Dovrebbe contare più di quanto conta.",
 		"Zoccolo o piede nudo, lo stesso maestro ci ha mostrato la via, dicono gli anziani. Al bosco non è mai importato chi di noi stesse ascoltando.",
 	},
 	["cls.druid.muse.w07.043"] = {

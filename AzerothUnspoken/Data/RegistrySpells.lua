@@ -211,7 +211,7 @@ NS:RegisterPack({
 		["buff.paladin.01"] = { event = "buff", speaker = "character", styles = { "epic" },
 			tags = { "heroic", "faith", "topic:religion", "faith:devout" }, depth = { "literary", "elevated" },
 			theme = "faith", motifs = { "light", "stone" },
-			conditions = { class = "PALADIN" } },
+			conditions = { class = "PALADIN", faction = "Alliance" } },
 		["buff.druid.01"] = { event = "buff", speaker = "character", styles = { "ceremonial" },
 			tags = { "mystic", "faith:spiritual" }, depth = { "literary" },
 			theme = "nature",

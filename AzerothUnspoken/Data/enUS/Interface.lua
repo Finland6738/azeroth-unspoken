@@ -10,7 +10,7 @@ NS:RegisterLanguage("en", {
 		},
 		raceNames = {
 			Human = "human", Dwarf = "dwarf", NightElf = "night elf", Gnome = "gnome", Orc = "orc",
-			Scourge = "Forsaken", Tauren = "tauren", Troll = "troll", BloodElf = "blood elf",
+			Scourge = "Forsaken", Tauren = "tauren", Troll = "troll", Skyborne = "Skyborne", BloodElf = "blood elf",
 			Draenei = "draenei", Goblin = "goblin",
 		},
 		factionNames = { Alliance = "Alliance", Horde = "Horde" },

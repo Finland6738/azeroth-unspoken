@@ -1093,4 +1093,20 @@ NS:AddTexts("enUS", {
 		"Between lessons, then, a quick answer: I love women, not men. Now, show me that again, slower this time.",
 		"I've trained a hundred students and never mixed the two, and besides, it's women who win my heart. Practice hard; I'll be watching your progress.",
 	},
+	["rom.samesex.child.skyborne.f"] = {
+		"You speak kindly, but it is men my heart leans toward, and only men. I want a husband, and a daughter who runs with the wind in her hair.",
+		"No, my dear. I hope for a man to grow old beside, and a child to teach where the edge is.",
+	},
+	["rom.samesex.child.skyborne.m"] = {
+		"I'm touched, truly. But I have only ever loved women. I want a wife, and a son to fly his first kite with.",
+		"No, my friend. It is a woman I hope to share my roof with, and a little one asleep under it while the wind goes by.",
+	},
+	["rom.samesex.duty.skyborne.f"] = {
+		"My heart goes to men, not women. And we are one small people, newly come among so many. Someone must raise the children who will remember Zephras.",
+		"I love men, and I want children with one. The elders keep our old things for those who come after. Somebody has to come after.",
+	},
+	["rom.samesex.duty.skyborne.m"] = {
+		"It is women I love. And ours is a small people; every empty cradle on Zephras is noticed. I mean to fill one.",
+		"I was raised to hand things on: a tool, a song, a name. I love women, and I want sons and daughters to hand them to.",
+	},
 }, "base_romance")

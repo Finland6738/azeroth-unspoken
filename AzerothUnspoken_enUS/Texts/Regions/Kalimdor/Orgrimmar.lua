@@ -131,7 +131,7 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_orgrimmar", [==[
 		"Somebody keeps watch so the rest of us can haggle. I should thank a grunt one day.",
 	},
 	["org.muse.peoples.01"] = {
-		"Orcs, trolls, tauren, the Forsaken: all of us in one city, all of us raising our voices. It shouldn't work, and it does, mostly.",
+		"Orcs, trolls, tauren, the Forsaken, elves off the wind: all of us in one city, all of us raising our voices. It shouldn't work, and it does, mostly.",
 		"I hear four accents in one breath at the bank. The Horde is a noisy kind of household.",
 		"We don't agree on much here except the walls, and we say so in loud voices. Maybe that's enough.",
 	},
@@ -4725,7 +4725,7 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_orgrimmar", [==[
 	},
 	["org.muse.w18.hearth.013"] = {
 		"Bread, salt and a place by the fire: the inn gives the same to every people of the Horde, and charges each of us the same too. That's a fairness I can trust.",
-		"Orc, troll, tauren or Forsaken, we all get the same bowl at the inn and the same scowl with it. Equal before the ladle.",
+		"Tusks, horns, hoods or pointed ears, we all get the same bowl at the inn and the same scowl with it. Equal before the ladle.",
 	},
 	["org.muse.w18.hearth.014"] = {
 		"shakes a waterskin beside one ear, hears nothing, and sets off in search of the nearest barrel with a look of great purpose.",
@@ -6583,7 +6583,7 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_orgrimmar", [==[
 		"Three shamans of three peoples at one fire, each with his own words for the spirits, each hearing out the others with perfect patience. If the Horde has a council that never quarrels, it's that one.",
 	},
 	["org.muse.w18.truce.013"] = {
-		"Four peoples, one Warchief. Hard to believe, harder to break.",
+		"Five peoples, one Warchief. Hard to believe, harder to break.",
 		"Different tusks, different horns, one banner. That's the Horde for you.",
 		"Tusks, horns, hoods, one Warchief. Somehow it holds.",
 	},
@@ -11200,7 +11200,7 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_orgrimmar", [==[
 		"is left hanging in the middle of a sentence while the trainer answers someone else, then picked up again at the exact syllable.",
 	},
 	["org.npc_meet.w21.mentor.010"] = {
-		"A trainer of the Horde will teach anyone who stands still for it: orc, troll, tauren, Forsaken. The lesson doesn't ask whose hands it lands in.",
+		"A trainer of the Horde will teach anyone who stands still for it: orc, troll, tauren, Forsaken, Skyborne. The lesson doesn't ask whose hands it lands in.",
 		"In Orgrimmar the same teacher faces a troll, then a tauren, then one of the Forsaken, and changes nothing but the height of the gaze. That's the Horde, in small.",
 	},
 	["org.npc_meet.w21.mentor.011"] = {
@@ -13746,7 +13746,7 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_orgrimmar", [==[
 		"To bandages and patient hands, the busiest things in the city after the anvils!",
 	},
 	["org.toast.w21.toast.007"] = {
-		"To orc, troll, tauren and Forsaken: four ways to say it, one cup to say it with!",
+		"To every people of this Horde: five ways to say it, one cup to say it with!",
 		"Cups high for the Horde, all of it, from the tallest horns to the boniest elbows!",
 		"To every people that walks these streets under one banner. Drink, all of you!",
 	},

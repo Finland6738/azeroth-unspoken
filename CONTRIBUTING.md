@@ -131,6 +131,39 @@ Every phrase must follow them. They are the review checklist.
 
 Before opening the PR, reread aloud in both languages.
 
+### Peoples and classes
+
+WoW Forever has nine playable peoples and six combinations Classic never had (in bold). The one table is [`tools/archive/peoples.json`](tools/archive/peoples.json) ([ADR 0066](docs/adr/0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md)), and `Tests/check_peoples.py` fails when a list of the repository, this one included, misses one.
+
+| Race token | Faction | Classes |
+|---|---|---|
+| `Human` | Alliance | Warrior, Paladin, **Hunter**, Rogue, Priest, Mage, Warlock |
+| `Dwarf` | Alliance | Warrior, Paladin, Hunter, Rogue, Priest, **Shaman** |
+| `Gnome` | Alliance | Warrior, Rogue, **Priest**, Mage, Warlock |
+| `NightElf` | Alliance | Warrior, Hunter, Rogue, Priest, Druid |
+| `Skyborne` (High Order) | Alliance | Warrior, Hunter, Rogue, Mage, Druid |
+| `Orc` | Horde | Warrior, Hunter, Rogue, Shaman, **Mage**, Warlock |
+| `Scourge` (the Forsaken) | Horde | Warrior, **Paladin**, Rogue, Priest, Mage, Warlock |
+| `Tauren` | Horde | Warrior, Hunter, Shaman, Druid |
+| `Troll` | Horde | Warrior, Hunter, Rogue, Priest, Shaman, Mage, **Warlock** |
+| `Skyborne` (Windshapers) | Horde | Warrior, Hunter, Rogue, Shaman, Druid |
+
+A line with only `class` is spoken by **every** people of that class, so it must be true of all of them:
+
+- **Paladin:** it may be a Forsaken of the Horde. No breath, heartbeat, warm blood, hunger or sleep of one's own, no Light felt as a painless warmth, no undead damned as such, no Alliance or Stormwind as one's own banner: or write `["not"] = { race = "Scourge" }`, or `faction = "Alliance"`.
+- **Shaman:** it may be a dwarf of the Alliance or a Windshaper. The elements and the ancestors are everyone's; the Warchief, the Horde and the Earth Mother are not.
+- **Mage, hunter, priest, warlock:** it may be an orc, a human, a gnome, a troll (three fingers to a hand). **Druid, rogue, warrior:** it may be a Skyborne; druids are no longer only night elves and tauren.
+- **Both factions:** the Alliance has shamans and the Horde has paladins; each has **five** peoples. Never count or list "all" the peoples: the next one makes the line false. "The elves" is not a name for the kaldorei any more, unless the place makes it clear.
+
+**What a Skyborne may say** (`race = "Skyborne"`; every fact from the announcement, the wiki and the client's tables, none checked in game by us):
+
+- Elves, not kaldorei: exiles of Eldre'Thalas saved by the wind spirits ten thousand years ago. They grew up on Zephras Isle, in the sky, and came down only lately: no memory of the wars, no childhood on either continent, no Elune as their own by default. They speak Darnassian. They are alive: they breathe, eat and sleep.
+- `faction = "Alliance"`: the High Order, heirs of the magisters, arcane study, ley lines (Read Leyline). `faction = "Horde"`: the Windshapers, shamans of the wind, the skysight. The quarrel between the two is an old family matter, not hatred. Without `faction`, write only what both share.
+- Shared: the wind spirits went silent a few years ago, the pylons are failing, the other isles no longer answer; an elected council of elders; heirlooms kept in common and handed on; ashes given to the winds; stormapples, crab, hippogryph feathers. The cult of the Al'Aketh, who serve Al'Akir, is the enemy: never a word in its favour.
+- The greetings heard in the game ("Winds be with you") belong to a greeting, not to every line. Do not write wind into every sentence: at most one line in five.
+- Zephras Isle: `zone = "Zephras Isle"`, pack `kalimdor_zephras`, levels 1 to 12, both factions and every people may visit; no flight master (one leaves by skycutter), no weather known, no sea. Valanaar is a subzone. A visitor's line writes `["not"] = { race = "Skyborne" }`.
+- In Italian the name stays *Skyborne*, invariable, also as an adjective: "un elfo Skyborne", "gli Skyborne".
+
 ### Themes and motifs
 
 Every intention declares **one theme** and **zero to three motifs** (`theme = "loss", motifs = { "grave", "rain" }`), from the closed vocabularies of [`AzerothUnspoken/Data/Themes.lua`](AzerothUnspoken/Data/Themes.lua), where each theme has a one-line meaning. The engine uses them to keep the same idea and the same images from coming back too soon ([ADR 0029](docs/adr/0029-specificity-tiers-themes-motifs-and-category-quotas.md)); the validator rejects a name that is not in the lists. How to choose:

@@ -62,7 +62,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	},
 	["cls.paladin.attack.002"] = {
 		"Into the dark with you, and stay there!",
-		"The Light finds you, dead thing. It always will.",
+		"The Light finds you, wherever you crawl. It always will.",
 	},
 	["cls.paladin.attack.003"] = {
 		"Hammer down!",
@@ -730,7 +730,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 		"Greetings. Don't mind the glow; it's mostly harmless.",
 	},
 	["cls.paladin.heal.w07.001"] = {
-		"The Light works under the armor where I can't reach, warming the bruises one by one.",
+		"The Light works under the armor where I can't reach, mending the bruises one by one.",
 		"No buckle stops it. The Light slips under the armor and finds every bruise I hadn't counted.",
 		"I never have to undo a strap for this. The Light goes in under the armor as if it knew the way.",
 	},
@@ -785,7 +785,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	},
 	["cls.paladin.heal.w07.013"] = {
 		"Some days I wonder if the Light answers me or just the habit of asking. The cut closes either way.",
-		"Grace or only practice, I can't always tell. The bleeding stops, and I've stopped needing to know.",
+		"Grace or only practice, I can't always tell. The wound closes, and I've stopped needing to know.",
 	},
 	["cls.paladin.heal.w07.014"] = {
 		"The oath says to protect those who can't stand. Right now that's me, and the oath makes no exceptions.",
@@ -966,7 +966,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 		"Every wound I close is one more it has to open again. I can keep this up longer than it can.",
 	},
 	["cls.paladin.heal.w07.056"] = {
-		"I don't claim to understand the Light. I know it answers when I bleed, and for a soldier that's faith enough.",
+		"I don't claim to understand the Light. I know it answers when I'm hurt, and for a soldier that's faith enough.",
 		"Priests can argue over what the Light is. In the middle of a fight, it's what closes the cut.",
 	},
 	["cls.paladin.heal.w07.057"] = {
@@ -1237,7 +1237,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	["cls.paladin.lowhp.w07.006"] = {
 		"Light, I'm not finished. Neither are you.",
 		"Hold on to me, Light. I'm holding on to you.",
-		"Light, a little warmth, if you can spare it. I can't spare much more.",
+		"Light, a little strength, if you can spare it. I can't spare much more.",
 	},
 	["cls.paladin.lowhp.w07.007"] = {
 		"My heartbeat's in my ears and my mouth tastes of iron. Fine. The body complains; the oath doesn't.",
@@ -1259,7 +1259,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	},
 	["cls.paladin.lowhp.w07.011"] = {
 		"Quiet in there. Too quiet. Light? Light. There you are.",
-		"For a heartbeat I can't find it, the warmth. Then it's there, the way a hand finds a railing in the dark.",
+		"For a heartbeat I can't find it, the Light. Then it's there, the way a hand finds a railing in the dark.",
 	},
 	["cls.paladin.lowhp.w07.012"] = {
 		"You've drawn blood from a paladin. Now you get to see what that costs.",
@@ -1319,7 +1319,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 		"stops, touches two fingers to the center of {g:his|her} breastplate, and moves on as if a small account had been settled.",
 	},
 	["cls.paladin.muse.w07.006"] = {
-		"The Light never pushes. It waits like a banked forge, warm whenever I come back to it, and never once dragging me there.",
+		"The Light never pushes. It waits like a banked forge, ready whenever I come back to it, and never once dragging me there.",
 		"Nothing in the Light ever forces my hand. It only stays lit, and leaves the walking to me.",
 	},
 	["cls.paladin.muse.w07.007"] = {
@@ -1813,7 +1813,7 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	},
 	["cls.paladin.rezother.w07.004"] = {
 		"Up. Dying doesn't excuse you from the rest of the walk.",
-		"There you are. Death's poor company anyway; I hear it never talks.",
+		"There you are. Death's poor company anyway; it never talks.",
 	},
 	["cls.paladin.rezother.w07.005"] = {
 		"I never ask where they were. I'm not sure the Light would want me to know.",
@@ -2060,5 +2060,125 @@ NS:RegisterContextTexts("class:paladin", "enUS", "base_classes", [==[
 	["cls.paladin.victory.w07.044"] = {
 		"breathes out slowly through clenched teeth and rolls the stiffness out of {g:his|her} weapon arm.",
 		"shakes out {g:his|her} weapon arm, testing the shoulder with a careful circle.",
+	},
+	["cls.paladin.battle.sky1.forsaken.001"] = {
+		"The Light burns me too. The difference is that I'm used to it!",
+		"You first. I've already done my dying!",
+	},
+	["cls.paladin.battle.sky1.forsaken.002"] = {
+		"I swore an oath, and the grave did not release me from it!",
+		"Dead, yes. Excused, no!",
+	},
+	["cls.paladin.battle.sky1.forsaken.003"] = {
+		"It will hurt when I call it. It always does. I call it anyway.",
+		"The hammer is cold, my hands are cold, and the Light is neither.",
+	},
+	["cls.paladin.battle.sky1.forsaken.004"] = {
+		"Yes, a dead paladin. Get your laughing done now.",
+		"Surprised? So were the priests.",
+	},
+	["cls.paladin.battle.sky1.forsaken.005"] = {
+		"raises the shield with grey fingers, and the Light climbs into it hissing.",
+		"sets {g:his|her} jaw where it ought to be, and {g:his|her} shield where it needs to be.",
+	},
+	["cls.paladin.heal.sky1.forsaken.001"] = {
+		"It mends like a brand. I hold still and let it.",
+		"The wound closes and the rest of me complains. A fair trade, on the whole.",
+	},
+	["cls.paladin.heal.sky1.forsaken.002"] = {
+		"Ow. Thank you. Ow.",
+		"Stitches don't glow, and they don't sting like this either.",
+	},
+	["cls.paladin.heal.sky1.forsaken.003"] = {
+		"calls the Light down on {g:himself|herself} and stands very straight until it is over.",
+		"closes one hand over the torn place, and a thread of pale smoke goes up between the fingers.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.001"] = {
+		"I know this road. I've been to the end of it. It isn't my day to go back.",
+		"Not again. Once was thorough enough.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.002"] = {
+		"I've had worse. I've had a funeral.",
+		"Careful. Some of this is the original.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.003"] = {
+		"Light, you took your time with me once already. Spare me a little now.",
+		"Light, burn what you like, but keep me standing.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.004"] = {
+		"The oath said until death. Nobody wrote what came after. So I go on.",
+		"Something is loose, and the shield is still up. The shield is what matters.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.005"] = {
+		"leans on the hammer, grey and silent, and does not fall.",
+		"looks down at the damage as {g:he|she} might at a broken gate, and steps back into it.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.006"] = {
+		"One good prayer, or one good needle. Whichever comes first.",
+		"I can't feel my left side. I can't remember when I last could.",
+	},
+	["cls.paladin.muse.sky1.forsaken.001"] = {
+		"They said the Light would never answer something like me. It answers. It just isn't gentle about it.",
+		"Every prayer costs me a little smoke. I count it as proof that somebody is listening.",
+	},
+	["cls.paladin.muse.sky1.forsaken.002"] = {
+		"An oath is the one thing I had that didn't rot.",
+		"I kept very little from before. A name, a hammer grip, and a habit of standing in front of people.",
+	},
+	["cls.paladin.muse.sky1.forsaken.003"] = {
+		"I polish the armor every week. The face I've given up on.",
+		"People hear 'paladin' and look behind me for one.",
+	},
+	["cls.paladin.muse.sky1.forsaken.004"] = {
+		"Arthas carried this same Light once, and put it down. Some nights that's all the sermon I need.",
+		"We were made by a paladin who broke. I'd like one of us to be a paladin who didn't.",
+	},
+	["cls.paladin.muse.sky1.forsaken.005"] = {
+		"The apothecaries think it's a waste of good pain. The priests think it's a phase. I think it's today's duty, and then tomorrow's.",
+		"In the Undercity nobody asks why I kneel. They only step around me, which is almost courtesy.",
+	},
+	["cls.paladin.muse.sky1.forsaken.006"] = {
+		"bows {g:his|her} head for a short prayer, and waits for the sting to pass before lifting it.",
+		"turns a dented libram over in grey hands, and reads the same page again.",
+	},
+	["cls.paladin.muse.sky1.forsaken.007"] = {
+		"Other paladins promise to serve until death. I've had to ask for new wording.",
+		"I used to fear dying unworthy. Now I only have the unworthy part to worry about.",
+	},
+	["cls.paladin.muse.sky1.forsaken.008"] = {
+		"The living need guarding. So do the rest of us. I don't ask which before I raise the shield.",
+		"Mercy is harder with cold hands. I manage.",
+	},
+	["cls.paladin.quest_complete.sky1.forsaken.001"] = {
+		"Done. Tell them a dead paladin kept the promise. It'll confuse them for weeks.",
+		"Finished. No thanks needed; a step back from the smell will do.",
+	},
+	["cls.paladin.quest_complete.sky1.forsaken.002"] = {
+		"One more promise kept. They weigh the same as they did when I was alive.",
+		"A good deed still counts, whoever's bones did the walking.",
+	},
+	["cls.paladin.quest_complete.sky1.forsaken.003"] = {
+		"hears the work called done, nods once, and is already looking for the next wrong thing.",
+		"accepts the thanks with a stiff bow and a faint creak.",
+	},
+	["cls.paladin.rezother.sky1.forsaken.001"] = {
+		"Back you come. You'll like it better than I did.",
+		"Up, and warm too. You don't know how lucky you are.",
+	},
+	["cls.paladin.threat.sky1.forsaken.001"] = {
+		"Look at me! I'm uglier, and I'm closer!",
+		"Over here! You can't frighten me, I've met my own corpse!",
+	},
+	["cls.paladin.victory.sky1.forsaken.001"] = {
+		"Stay down. Take it from someone who didn't.",
+		"Rest. Really rest. I hear it's lovely.",
+	},
+	["cls.paladin.victory.sky1.forsaken.002"] = {
+		"The Light goes out of the hammer, and the ache goes with it. I miss the Light more.",
+		"It is quiet. My hands still smoke a little. I'll call that an amen.",
+	},
+	["cls.paladin.victory.sky1.forsaken.003"] = {
+		"stands over the fallen with bowed head, as one who knows something of the road ahead.",
+		"wipes the hammer clean, and shakes the last of the Light from {g:his|her} fingers like hot water.",
 	},
 ]==])

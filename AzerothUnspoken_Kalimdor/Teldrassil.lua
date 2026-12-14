@@ -666,7 +666,7 @@ AU:RegisterRegionalPack("teldrassil", {
 	["tel.muse.w17.folk.001"] = { event = "muse", speaker = "inner", styles = { "ironic", "intimate" },
 		tags = { "curiosity:high" }, depth = { "natural" },
 		theme = "fellowship", motifs = { "voice" },
-		conditions = { zone = "Teldrassil" } },
+		conditions = { zone = "Teldrassil", ["not"] = { race = { "NightElf", "Skyborne" } } } },
 	["tel.muse.w17.folk.002"] = { event = "muse", speaker = "narrator", styles = { "everyday", "ironic" },
 		tags = { "curiosity:high" }, depth = { "natural" },
 		theme = "nature", motifs = { "beast" },

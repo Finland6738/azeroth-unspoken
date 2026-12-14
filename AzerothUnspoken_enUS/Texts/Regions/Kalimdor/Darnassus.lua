@@ -371,7 +371,7 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 		"Laughed out loud on the terrace. An owl left.",
 	},
 	["dar.muse.w05.014"] = {
-		"The kaldorei: the newest members of the Alliance and by far the oldest people in it.",
+		"The kaldorei: latecomers to the Alliance, and by far the oldest people in it.",
 		"Stormwind signs treaties. Darnassus remembers the world before there was anything to sign.",
 	},
 	["dar.muse.w05.015"] = {
@@ -1073,7 +1073,7 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 	},
 	["dar.muse.w23.bench.008"] = {
 		"The kaldorei sit down as if they mean to stay a season. I sit down like someone who expects to be called away any moment.",
-		"When an elf sits, the sitting is the whole point. When I sit, it's only a pause between two other things.",
+		"When a kaldorei sits, the sitting is the whole point. When I sit, it's only a pause between two other things.",
 	},
 	["dar.muse.w23.bench.009"] = {
 		"sits on the grass to mend a fraying strap, needle in hand, and keeps glancing up as if expecting to be told off for it.",
@@ -2766,8 +2766,8 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 		"Darnassus: built for strolling, by people who have never once been late.",
 	},
 	["dar.muse.w23.quip.002"] = {
-		"Not far, to an elf, is a unit of distance I'm still learning to convert.",
-		"When a kaldorei says it's not far, add an hour and a bridge.",
+		"Not far, to a kaldorei, is a unit of distance I'm still learning to convert.",
+		"When anyone here says it's not far, add an hour and a bridge.",
 	},
 	["dar.muse.w23.quip.003"] = {
 		"Everything here is lovely. I'd trade a little lovely for a signpost.",
@@ -3959,7 +3959,7 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 	},
 	["dar.npc_meet.w23.asker.008"] = {
 		"I'm not sure why the kaldorei ask outsiders for help so readily these days. Too few of their own to spare, perhaps, with Ashenvale taking so many.",
-		"An elf asking someone like me for help. It says something about how thin their numbers are stretched, and they know I've noticed.",
+		"A kaldorei asking someone like me for help. It says something about how thin their numbers are stretched, and they know I've noticed.",
 	},
 	["dar.npc_meet.w23.asker.009"] = {
 		"Before you start: is this going to be a long story? I only ask so I can find somewhere to lean.",
@@ -4195,7 +4195,7 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 	},
 	["dar.npc_meet.w23.wares.007"] = {
 		"Show me whatever lasts longest. I'm hard on things.",
-		"What do you have for someone who wears through boots faster than an elf wears through years?",
+		"What do you have for someone who wears through boots faster than a kaldorei wears through years?",
 	},
 	["dar.npc_meet.w23.wares.008"] = {
 		"Among the wares, half hidden, a cup of old silver worked with patterns I've only seen on Darkshore's broken stones. Not for sale, I'm told gently, and it's covered again.",
@@ -4348,8 +4348,8 @@ AU:RegisterRegionalTexts("teldrassil", "enUS", "kalimdor_darnassus", [==[
 		"leaves the business behind at an unhurried walk, and only halfway along notices that the city has set the pace.",
 	},
 	["dar.quest_complete.w23.afterward.004"] = {
-		"The thanks are over and I'm still standing there nodding. Somebody should teach me how to leave a conversation with an elf.",
-		"Thanks given, coin taken, and I'm the one who can't end it. The kaldorei simply stop talking. It's a gift.",
+		"The thanks are over and I'm still standing there nodding. Somebody should teach me how to leave a conversation with a kaldorei.",
+		"Thanks given, coin taken, and I'm the one who can't end it. People here simply stop talking. It's a gift.",
 		"I said goodbye twice. The elf said nothing at all, and somehow won.",
 	},
 	["dar.quest_complete.w23.afterward.005"] = {

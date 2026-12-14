@@ -323,6 +323,18 @@ T.run("C0: only the area of the character is built; the continent pack stays on 
 	Travel("Durotar")
 end)
 
+T.run("SKY-1: Zephras Isle is on no continent, its pack is in the Kalimdor folder (ADR 0066)", function()
+	Travel("Zephras Isle")
+	T.eq(NS.Place:Read().continent, "zephras", "a continent of its own for the lines")
+	T.eq(Packs.region, "kalimdor", "the folder of Kalimdor holds its pack")
+	T.eq(Packs.area, "zephrasisle", "its own area")
+	T.ok(Engine.packs.kalimdor_zephras ~= nil, "the pack of the isle is built")
+	T.eq(Engine.packs.kalimdor_durotar, nil, "and not the others")
+	Travel("Durotar")
+	T.eq(Engine.packs.kalimdor_zephras, nil, "dropped on leaving")
+	T.eq(Packs.area, "durotar", "Durotar again")
+end)
+
 T.run("C0: a folder that holds only some areas is loaded only there", function()
 	ADD_ADDON("MyAreaPack", { meta = { ["X-AzerothUnspoken-Region"] = "kalimdor",
 		["X-AzerothUnspoken-Areas"] = "Mulgore, the barrens" }, load = function()
@@ -545,7 +557,7 @@ T.run("C0b: the regional sources are kept as compact pieces that decode exactly"
 			if all:find("[==[\n" .. text .. "]==]", 1, true) then found = found + 1 end
 		end
 	end
-	T.eq(sources, 98, "the forty-nine rules files and the forty-nine English regional texts files are sources")
+	T.eq(sources, 100, "the fifty rules files and the fifty English regional texts files are sources")
 	T.eq(found, sources, "each source decodes to the exact text of its file")
 	T.ok(kept < whole * 0.6, ("the pieces are far smaller than the source (%d of %d bytes)"):format(kept, whole))
 	-- a source with no dictionary, or holding a code byte, is kept as written
@@ -767,7 +779,7 @@ end)
 -- ADR 0063 (LANG-2): class and race sources built on demand, guard 2 (the idle sources encoded in the background)
 ---------------------------------------------------------------------------
 local CLASSES = { "druid", "hunter", "mage", "paladin", "priest", "rogue", "shaman", "warlock", "warrior" }
-local RACES = { "dwarf", "gnome", "human", "nightelf", "orc", "scourge", "tauren", "troll" }
+local RACES = { "dwarf", "gnome", "human", "nightelf", "orc", "scourge", "skyborne", "tauren", "troll" }
 
 T.run("LANG-2: without a character (a development install) every class and race is built, then its source let go", function()
 	T.eq(Engine.own, nil, "every line of every class and race in this runtime")
@@ -775,7 +787,7 @@ T.run("LANG-2: without a character (a development install) every class and race 
 	for _, c in ipairs(CLASSES) do table.insert(keys, "class:" .. c) end
 	for _, r in ipairs(RACES) do table.insert(keys, "race:" .. r) end
 	table.sort(keys)
-	T.eq(table.concat(Packs:BuiltContexts("en"), ","), table.concat(keys, ","), "the nine classes and eight races, in English")
+	T.eq(table.concat(Packs:BuiltContexts("en"), ","), table.concat(keys, ","), "the nine classes and nine races, in English")
 	T.eq(#Packs:BuiltContexts("it"), 0, "nothing in Italian: its folder is not loaded")
 	for _, key in ipairs(keys) do
 		local c = Packs.contexts[key]

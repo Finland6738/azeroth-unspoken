@@ -851,5 +851,13 @@ NS:RegisterPack({
 			tags = { "warm", "temperament:cheerful" }, depth = { "natural" },
 			theme = "fellowship", motifs = {},
 			conditions = {} },
+		["race.skyborne.farewell.sky1.001"] = { event = "farewell", speaker = "character", styles = { "everyday" },
+			tags = {}, depth = { "natural", "literary" },
+			theme = "fellowship",
+			conditions = { race = "Skyborne" } },
+		["race.skyborne.greet.sky1.001"] = { event = "greet", speaker = "character", styles = { "everyday" },
+			tags = {}, depth = { "natural", "literary" },
+			theme = "fellowship",
+			conditions = { race = "Skyborne" } },
 	},
 })

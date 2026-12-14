@@ -143,7 +143,7 @@ T.run("favours and nicknames: the numbers and the lists are data", function()
 	for _, c in ipairs({ "WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID" }) do
 		T.ok(#(cn.classes[c] or {}) >= 1, "nicknames for " .. c)
 	end
-	for _, r in ipairs({ "Human", "Dwarf", "NightElf", "Gnome", "Orc", "Scourge", "Tauren", "Troll" }) do
+	for _, r in ipairs({ "Human", "Dwarf", "NightElf", "Gnome", "Orc", "Scourge", "Skyborne", "Tauren", "Troll" }) do
 		T.ok(#(cn.races[r] or {}) >= 1, "nicknames for " .. r)
 	end
 	T.ok(#cn.deeds >= 2 and #cn.any >= 1, "nicknames for deeds and for anyone")

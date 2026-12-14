@@ -1280,14 +1280,15 @@ function Packs:Enter(key, region, area)
 end
 
 ---Region and area of the character now: the continent of ctx.place (map first, then the places data) and the area of
----its zone (C0, Data/Places.lua). nil if unknown (an instance outside the data, a client without map APIs).
+---its zone (C0, Data/Places.lua); a zone of no continent names the region whose folder holds its packs (`region`,
+---ADR 0066: Zephras Isle, in the Kalimdor folder). nil if unknown (an instance outside the data, a client without map APIs).
 ---@return string? region
 ---@return string? area
 function Packs:CurrentPlace()
 	if not NS.Place then return nil end
 	local ok, p = pcall(NS.Place.Read, NS.Place)
 	if not ok or type(p) ~= "table" then return nil end
-	return RegionKey(p.continent), RegionKey(p.area)
+	return RegionKey(p.region or p.continent), RegionKey(p.area)
 end
 
 ---Region of the character now (see CurrentPlace).

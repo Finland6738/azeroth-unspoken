@@ -4725,7 +4725,7 @@ AU:RegisterRegionalPack("durotar", {
 	["org.muse.w18.mingle.009"] = { event = "muse", speaker = "inner", styles = { "intimate", "ironic" },
 		tags = { "temperament:cheerful", "patriotism:high" }, depth = { "natural", "literary" },
 		theme = "fellowship", motifs = {},
-		conditions = { zone = "Orgrimmar", faction = "Horde" } },
+		conditions = { zone = "Orgrimmar", faction = "Horde", ["not"] = { race = "Skyborne" } } },
 	["org.muse.w18.mingle.010"] = { event = "muse", speaker = "narrator", styles = { "everyday", "ironic" },
 		tags = { "irony:high" }, depth = { "natural" },
 		theme = "humour", motifs = {},

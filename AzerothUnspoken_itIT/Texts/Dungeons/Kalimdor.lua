@@ -350,7 +350,7 @@ AU:RegisterRegionalTexts("kalimdor", "itIT", "kalimdor_dungeons", [==[
 	["drm.muse.w10.007"] = {
 		"Tutta Feralas attraversata per una rovina piena di ogre. Spero almeno che il panorama ne valga la pena.",
 		"Eldre'Thalas. Ne avevo sentito parlare nelle storie. Le storie non dicevano niente degli ogre.",
-		"Attenti agli scalini. Li hanno fatti per gli elfi, che avevano gambe più lunghe e più pazienza.",
+		"Attenti agli scalini. Chi li ha costruiti aveva gambe più lunghe e più pazienza.",
 	},
 	["drm.muse.w10.008"] = {
 		"Questa era un gioiello dell'impero di Azshara, una città di studiosi lontana dalla capitale. La distanza l'ha salvata quando il resto è finito sotto il mare.",

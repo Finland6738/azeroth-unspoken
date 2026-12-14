@@ -1287,7 +1287,7 @@ NS:RegisterContextTexts("class:shaman", "itIT", "base_classes", [==[
 	},
 	["cls.shaman.muse.w07.045"] = {
 		"Orchi, troll e tauren sono arrivati agli spiriti ciascuno per la propria strada. Nell'Orda ci scambiamo gli appunti. Agli elementi sembra piacere.",
-		"Nell'Orda tre popoli parlano con gli elementi, ognuno col suo accento. Quando ci incontriamo c'è sempre qualcuno che lo fa in un altro modo, e vale sempre la pena di guardare.",
+		"Nell'Orda ogni popolo che parla con gli elementi ha il suo accento. Quando ci incontriamo c'è sempre qualcuno che lo fa in un altro modo, e vale sempre la pena di guardare.",
 	},
 	["cls.shaman.muse.w07.046"] = {
 		"La gente mi porta i suoi guai come se potessi chiedere al cielo di aggiustarli. Quasi sempre ascolto. Sembra aiutarli più di quanto farebbe il cielo.",

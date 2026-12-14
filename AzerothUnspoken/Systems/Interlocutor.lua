@@ -289,7 +289,7 @@ function I:ReadUnit(unit)
 	o.name = Str(Compat.SafeCall("UnitName", unit))
 	local isPlayer = Compat.SafeCall("UnitIsPlayer", unit) == true
 	local classLoc, class = Compat.SafeCall("UnitClass", unit)
-	local raceLoc, race = Compat.SafeCall("UnitRace", unit)
+	local raceLoc, race = Compat:UnitRace(unit)
 	local sex = Compat.SafeCall("UnitSex", unit)
 	o.sex = sex == 3 and "female" or (sex == 2 and "male" or nil)
 	local level = Compat.SafeCall("UnitLevel", unit)

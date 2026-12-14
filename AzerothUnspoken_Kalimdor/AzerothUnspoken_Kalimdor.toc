@@ -32,3 +32,4 @@ Felwood.lua
 UnGoroCrater.lua
 Silithus.lua
 Winterspring.lua
+Zephras.lua

@@ -522,7 +522,7 @@ AU:RegisterRegionalTexts("winterspring", "itIT", "kalimdor_winterspring", [==[
 	},
 	["wsp.h.muse.w10.002"] = {
 		"Il freddo non tratta tutta l'Orda allo stesso modo. I Reietti quasi non se ne accorgono, i tauren hanno la loro pelliccia, e i troll delle coste della giungla sembrano offesi di persona.",
-		"Ogni popolo dell'Orda affronta questo gelo a modo suo: gli orchi con la testardaggine, i tauren con la pazienza, i troll con le lamentele, i Reietti con un'alzata di spalle. E tutti continuano a camminare.",
+		"L'Orda affronta questo gelo in tanti modi quanti sono i suoi popoli: gli orchi con la testardaggine, i tauren con la pazienza, i troll con le lamentele, i Reietti con un'alzata di spalle. E tutti continuano a camminare.",
 	},
 	["wsp.h.muse.w10.003"] = {
 		"Terreno neutrale vuol dire che a Everlook dormo di un sonno leggero, con l'Alleanza al di là di una parete.",

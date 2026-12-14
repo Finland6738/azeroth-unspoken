@@ -15,7 +15,7 @@ NS:RegisterLanguage("it", {
 			Human = { "umano", "umana" }, Dwarf = { "nano", "nana" },
 			NightElf = { "elfo della notte", "elfa della notte" }, Gnome = { "gnomo", "gnoma" },
 			Orc = { "orco", "orchessa" }, Scourge = { "non morto", "non morta" },
-			Tauren = "tauren", Troll = "troll",
+			Tauren = "tauren", Troll = "troll", Skyborne = { "elfo Skyborne", "elfa Skyborne" },
 			BloodElf = { "elfo del sangue", "elfa del sangue" }, Draenei = "draenei", Goblin = "goblin",
 		},
 		factionNames = { Alliance = "Alleanza", Horde = "Orda" },

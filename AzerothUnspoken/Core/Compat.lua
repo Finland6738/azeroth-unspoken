@@ -86,6 +86,28 @@ function Compat.SafeCall(fn, ...)
 	return a, b, c, d
 end
 
+---SKY-1 (ADR 0066): the race of a unit as the addon knows it. Forever has two Skyborne races, ID 95 (Alliance, "High
+---Order Skyborne") and 96 (Horde, "Windshaper Skyborne"), with one token, "Skyborne": the faction tells them apart.
+---The token is not checked in game yet, so the two IDs and the client's name give it too, whatever the client writes.
+---@param name any the localized name
+---@param token any the game token
+---@param id any the race ID
+---@return string? token nil when it is missing or secret
+function Compat.RaceToken(name, token, id)
+	if IsSecret(token) or IsSecret(name) or IsSecret(id) then return nil end
+	if id == 95 or id == 96 or (type(name) == "string" and name:lower():find("skyborne", 1, true)) then return "Skyborne" end
+	return type(token) == "string" and token or nil
+end
+
+---UnitRace with the token of Compat.RaceToken.
+---@param unit string
+---@return string? name the localized name
+---@return string? token
+function Compat:UnitRace(unit)
+	local name, token, id = Compat.SafeCall("UnitRace", unit)
+	return name, Compat.RaceToken(name, token, id)
+end
+
 ---Whether the character's cast in progress is a profession craft (the isTradeskill value of UnitCastingInfo, its
 ---sixth). nil = unknown: no UnitCastingInfo, an error, a secret value, or the cast in progress is another one.
 ---@param castGUID string

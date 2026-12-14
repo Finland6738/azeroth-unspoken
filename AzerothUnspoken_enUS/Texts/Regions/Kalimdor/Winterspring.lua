@@ -522,7 +522,7 @@ AU:RegisterRegionalTexts("winterspring", "enUS", "kalimdor_winterspring", [==[
 	},
 	["wsp.h.muse.w10.002"] = {
 		"The cold treats the Horde unevenly. The Forsaken barely notice it, the tauren have their fur, and trolls from the jungle coasts look personally offended.",
-		"Every people of the Horde meets this cold its own way: orcs with stubbornness, tauren with patience, trolls with complaints, the Forsaken with a shrug. All of them keep walking.",
+		"The Horde meets this cold in as many ways as it has peoples: the orcs with stubbornness, the tauren with patience, the trolls with complaints, the Forsaken with a shrug. All of them keep walking.",
 	},
 	["wsp.h.muse.w10.003"] = {
 		"Neutral ground means I sleep lightly in Everlook, with the Alliance one wall away.",

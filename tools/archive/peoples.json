@@ -1,0 +1,16 @@
+{
+ "_doc": "SKY-1 (ADR 0066): the playable peoples of WoW Forever, the one table every list of races in the repository follows. `token` is UnitRace's token, the one conditions write; a people on both sides has one entry per faction. Tests/check_peoples.py compares with it the need model, the language folders, the data of the addon, the tests and the guide for writers. When Blizzard changes a race or a class, change this table first and let the check say what is missing.",
+ "_sources": "Classes: the table of the Forever announcement (worldofwarcraft.blizzard.com/news/24304075). Race IDs and the Skyborne token: warcraft.wiki.gg/wiki/RaceID and two developers' in-game checks. Not yet checked by this project in the client.",
+ "peoples": [
+  {"name": "Human", "token": "Human", "faction": "Alliance", "start": "Elwynn Forest", "classes": ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "MAGE", "WARLOCK"], "new": ["HUNTER"]},
+  {"name": "Dwarf", "token": "Dwarf", "faction": "Alliance", "start": "Dun Morogh", "classes": ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN"], "new": ["SHAMAN"]},
+  {"name": "Gnome", "token": "Gnome", "faction": "Alliance", "start": "Dun Morogh", "classes": ["WARRIOR", "ROGUE", "PRIEST", "MAGE", "WARLOCK"], "new": ["PRIEST"]},
+  {"name": "NightElf", "token": "NightElf", "faction": "Alliance", "start": "Teldrassil", "classes": ["WARRIOR", "HUNTER", "ROGUE", "PRIEST", "DRUID"]},
+  {"name": "HighOrderSkyborne", "token": "Skyborne", "faction": "Alliance", "start": "Zephras Isle", "classes": ["WARRIOR", "HUNTER", "ROGUE", "MAGE", "DRUID"], "new": ["WARRIOR", "HUNTER", "ROGUE", "MAGE", "DRUID"], "race_id": 95},
+  {"name": "Orc", "token": "Orc", "faction": "Horde", "start": "Durotar", "classes": ["WARRIOR", "HUNTER", "ROGUE", "SHAMAN", "MAGE", "WARLOCK"], "new": ["MAGE"]},
+  {"name": "Undead", "token": "Scourge", "faction": "Horde", "start": "Tirisfal Glades", "classes": ["WARRIOR", "PALADIN", "ROGUE", "PRIEST", "MAGE", "WARLOCK"], "new": ["PALADIN"]},
+  {"name": "Tauren", "token": "Tauren", "faction": "Horde", "start": "Mulgore", "classes": ["WARRIOR", "HUNTER", "SHAMAN", "DRUID"]},
+  {"name": "Troll", "token": "Troll", "faction": "Horde", "start": "Durotar", "classes": ["WARRIOR", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK"], "new": ["WARLOCK"]},
+  {"name": "WindshaperSkyborne", "token": "Skyborne", "faction": "Horde", "start": "Zephras Isle", "classes": ["WARRIOR", "HUNTER", "ROGUE", "SHAMAN", "DRUID"], "new": ["WARRIOR", "HUNTER", "ROGUE", "SHAMAN", "DRUID"], "race_id": 96}
+ ]
+}

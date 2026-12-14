@@ -1226,7 +1226,7 @@ NS:AddTexts("itIT", {
 		"Ogni taverna dell'Alleanza ha la sua versione di dove sia finito il re. Ho smesso di collezionarle: nessuna ha un'ultima pagina felice.",
 	},
 	["faction.alliance.muse.w10.004"] = {
-		"Nella Stormwind Keep un ragazzo siede sotto una corona troppo grande per lui, e soldati di quattro popoli obbediscono in suo nome. Il peso lo porta Bolvar Fordragon; al ragazzo resta il nome.",
+		"Nella Stormwind Keep un ragazzo siede sotto una corona troppo grande per lui, e soldati di cinque popoli obbediscono in suo nome. Il peso lo porta Bolvar Fordragon; al ragazzo resta il nome.",
 		"Sulla carta l'Alleanza risponde a un re bambino e a un reggente stanco. Spero che Bolvar Fordragon riesca a dormire filato almeno una volta l'anno, e che il ragazzo possa fare il ragazzo, ogni tanto.",
 	},
 	["faction.alliance.muse.w10.005"] = {
@@ -1315,8 +1315,8 @@ NS:AddTexts("itIT", {
 		"Ogni tanto un regno sbatte la porta in faccia all'Alleanza e giura che è per sempre. La porta è ancora sui cardini: l'Alleanza è fatta soprattutto di porte così.",
 	},
 	["faction.alliance.muse.w10.026"] = {
-		"Un tempo l'Alleanza era fatta di corone umane, con nani ed elfi al seguito per la guerra. Questa è più strana: un re bambino, un re nano, un'alta sacerdotessa e un inventore in esilio, e una gran quantità di lettere.",
-		"L'Orda ha un solo Capoguerra. Noi abbiamo il reggente di Stormwind, il re di Ironforge, la sacerdotessa di Darnassus e l'inventore di Gnomeregan, e un corriere che non ha mai avuto un giorno libero.",
+		"Un tempo l'Alleanza era fatta di corone umane, con nani ed elfi al seguito per la guerra. Questa è più strana: un re bambino, un re nano, un'alta sacerdotessa, un inventore in esilio, degli studiosi venuti dal cielo, e una gran quantità di lettere.",
+		"L'Orda ha un solo Capoguerra. Noi abbiamo il reggente di Stormwind, il re di Ironforge, la sacerdotessa di Darnassus, l'inventore di Gnomeregan e gli studiosi di Zephras, e un corriere che non ha mai avuto un giorno libero.",
 	},
 	["faction.alliance.muse.w10.027"] = {
 		"Ogni popolo dell'Alleanza tiene un registro: chi è venuto quando cadevano i cancelli, chi ha mandato una lettera al suo posto. Nessun registro torna, e marciamo insieme lo stesso.",
@@ -1335,7 +1335,7 @@ NS:AddTexts("itIT", {
 		"Nelle canzoni le guerre le vincono gli eroi, nei registri gli scrivani. L'Alleanza ha più canzoni che scrivani, e si vede.",
 	},
 	["faction.alliance.muse.w10.031"] = {
-		"Gli umani si rivolgono alla Luce, gli elfi a Elune, i nani scavano in cerca dei loro creatori e gli gnomi ricontrollano i conti. A una sepoltura dell'Alleanza, però, chiniamo il capo tutti nello stesso istante.",
+		"Gli umani si rivolgono alla Luce, gli elfi della notte a Elune, i nani scavano in cerca dei loro creatori e gli gnomi ricontrollano i conti. A una sepoltura dell'Alleanza, però, chiniamo il capo tutti nello stesso istante.",
 		"L'Alleanza non ha un solo credo e non gliene serve uno. Un paladino, una sacerdotessa della luna e un nano con la lanterna possono stare davanti alla stessa tomba e voler dire la stessa cosa.",
 	},
 	["faction.alliance.muse.w10.032"] = {
@@ -1344,11 +1344,11 @@ NS:AddTexts("itIT", {
 	},
 	["faction.alliance.muse.w10.033"] = {
 		"L'Alleanza manda la sua gente lontano da dove è nata: nani nelle foreste degli elfi, elfi sulle strade degli umani, gnomi ovunque ci sia un banco da lavoro. La nostalgia è l'unica cosa che abbiamo tutti in comune.",
-		"In ogni guarnigione dell'Alleanza c'è qualcuno a cui manca una casa diversa: una montagna, una foresta, una città di ingranaggi, un campo di grano. Mettili insieme e hai tutta l'Alleanza, con il suo mal di casa.",
+		"In ogni guarnigione dell'Alleanza c'è qualcuno a cui manca casa: una montagna, una foresta, una città di ingranaggi, un campo di grano, un'isola nel cielo. Mettili insieme e hai tutta l'Alleanza, con il suo mal di casa.",
 	},
 	["faction.alliance.muse.w10.034"] = {
 		"Una cena dell'Alleanza: pane umano, formaggio dei nani, frutta degli elfi e un aggeggio gnomesco che scalda tutto un po' troppo.",
-		"Quattro popoli, una sola pentola. Lo stufato non piace a nessuno, tutti lo mangiano: ecco l'Alleanza in una scodella.",
+		"Cinque popoli, una sola pentola. Lo stufato non piace a nessuno, tutti lo mangiano: ecco l'Alleanza in una scodella.",
 	},
 	["faction.alliance.muse.w10.035"] = {
 		"Stormwind allinea davanti alla porta eroi di pietra che passarono il Dark Portal e restarono dall'altra parte. L'Alleanza scolpisce statue per chi non può andare a riprendersi.",
@@ -1399,7 +1399,7 @@ NS:AddTexts("itIT", {
 		"L'Alleanza non è mai stata un solo popolo. È una promessa di restare uniti, e io la mia parte intendo mantenerla.",
 	},
 	["faction.horde.muse.w10.001"] = {
-		"Quattro popoli, quattro modi di pregare, una sola lingua per dare ordini. L'orchesco è l'unica cosa che tutta l'Orda ha in comune, e anche quella ognuno la pronuncia a modo suo.",
+		"Cinque popoli, cinque modi di pregare, una sola lingua per dare ordini. L'orchesco è l'unica cosa che tutta l'Orda ha in comune, e anche quella ognuno la pronuncia a modo suo.",
 		"I tauren lo brontolano, i troll lo strascicano, i Reietti lo raschiano, gli orchi lo abbaiano. Eppure nell'Orda gli ordini li capiscono tutti.",
 		"Nell'Orda l'orchesco è la lingua comune, e la lingua madre soltanto degli orchi. Gli altri l'hanno imparato come si impara una strada: percorrendola in compagnia.",
 	},
@@ -1467,7 +1467,7 @@ NS:AddTexts("itIT", {
 	},
 	["faction.horde.muse.w10.016"] = {
 		"Il Flagello tiene il nord di Lordaeron, e la volontà del Re dei Lich muove ogni cadavere che ci si trova. L'Orda ha cento litigi con l'Alleanza, e uno solo con i morti che non può permettersi di perdere.",
-		"Quando attorno a un fuoco dell'Orda si nominano le Plaguelands, le voci si abbassano. Orco, troll, tauren o Reietto, nessuno vuole finire in quell'esercito.",
+		"Quando attorno a un fuoco dell'Orda si nominano le Plaguelands, le voci si abbassano. Di qualunque popolo si sia, in quell'esercito non vuole finirci nessuno.",
 		"L'Alleanza è una rivale. Il Flagello è una fine. L'Orda conosce la differenza, anche quando le sue voci più forti se ne dimenticano.",
 	},
 	["faction.horde.muse.w10.017"] = {
@@ -1517,9 +1517,9 @@ NS:AddTexts("itIT", {
 		"canticchia qualche battuta di un'aria di marcia sentita in un accampamento dell'Orda, poi smette di colpo, come {g:colto|colta} in fallo.",
 	},
 	["faction.horde.muse.w10.028"] = {
-		"Un orco, un troll, un tauren e un Reietto. Sembra l'inizio di una barzelletta. È l'inizio di un esercito.",
-		"Quattro popoli che non avrebbero mai diviso una strada, e adesso litigano su a chi tocca cucinare. Questa è l'Orda.",
-		"Una bandiera, quattro popoli, e nessuno d'accordo sul passo di marcia. Eppure l'esercito arriva.",
+		"Un orco, un troll, un tauren, un Reietto, e adesso uno Skyborne. Sembra l'inizio di una barzelletta. È l'inizio di un esercito.",
+		"Cinque popoli che non avrebbero mai diviso una strada, e adesso litigano su a chi tocca cucinare. Questa è l'Orda.",
+		"Una bandiera, cinque popoli, e nessuno d'accordo sul passo di marcia. Eppure l'esercito arriva.",
 	},
 	["faction.horde.muse.w10.029"] = {
 		"L'Orda chiede molto. D'altra parte, prima ha dato molto: una casa, un nome, un posto nella fila.",
@@ -1535,7 +1535,7 @@ NS:AddTexts("itIT", {
 	},
 	["faction.horde.muse.w10.032"] = {
 		"Viverne a Kalimdor, pipistrelli a Lordaeron. L'Orda viaggia sulle bestie che i suoi popoli hanno addomesticato, e alle bestie nessuno chiede un parere.",
-		"Ogni popolo ha portato al patto qualcosa di suo. Gli orchi i lupi, i troll i raptor, i tauren i kodo, i Reietti cavalli tutt'ossa e una lunga pazienza.",
+		"I primi popoli del patto hanno portato ognuno qualcosa di suo. Gli orchi i lupi, i troll i raptor, i tauren i kodo, i Reietti cavalli tutt'ossa e una lunga pazienza.",
 	},
 	["faction.horde.muse.w10.033"] = {
 		"Ogni popolo dell'Orda è stato braccato, ridotto in schiavitù o maledetto da qualcuno. Forse è questo a tenerla unita: qui tutti sanno cosa vuol dire essere messi all'angolo.",

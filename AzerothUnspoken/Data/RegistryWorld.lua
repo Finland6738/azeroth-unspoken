@@ -7482,5 +7482,9 @@ NS:RegisterPack({
 			tags = { "solemn", "motivation:duty" }, depth = { "literary", "elevated" },
 			theme = "duty", motifs = {},
 			conditions = { repDirection = "up", repStanding = "exalted" } },
+		["race.skyborne.quest_complete.sky1.001"] = { event = "quest_complete", speaker = "character", styles = { "ironic" },
+			tags = { "wry" }, depth = { "natural", "literary" },
+			theme = "duty",
+			conditions = { race = "Skyborne", questJustCompleted = true } },
 	},
 })

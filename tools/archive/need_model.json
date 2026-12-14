@@ -352,7 +352,8 @@
    "Durotar",
    "Mulgore",
    "Alterac Mountains",
-   "Deadwind Pass"
+   "Deadwind Pass",
+   "Zephras Isle"
   ],
   "none_for": {
    "alliance": [
@@ -679,6 +680,7 @@
    "classes": [
     "WARRIOR",
     "PALADIN",
+    "HUNTER",
     "ROGUE",
     "PRIEST",
     "MAGE",
@@ -700,7 +702,8 @@
     "PALADIN",
     "HUNTER",
     "ROGUE",
-    "PRIEST"
+    "PRIEST",
+    "SHAMAN"
    ],
    "next": {
     "Loch Modan": 0.6,
@@ -715,6 +718,7 @@
    "classes": [
     "WARRIOR",
     "ROGUE",
+    "PRIEST",
     "MAGE",
     "WARLOCK"
    ],
@@ -749,6 +753,7 @@
     "HUNTER",
     "ROGUE",
     "SHAMAN",
+    "MAGE",
     "WARLOCK"
    ],
    "next": {
@@ -766,7 +771,8 @@
     "ROGUE",
     "PRIEST",
     "SHAMAN",
-    "MAGE"
+    "MAGE",
+    "WARLOCK"
    ],
    "next": {
     "The Barrens": 1.0
@@ -794,6 +800,7 @@
    "capital": "Undercity",
    "classes": [
     "WARRIOR",
+    "PALADIN",
     "ROGUE",
     "PRIEST",
     "MAGE",
@@ -802,6 +809,40 @@
    "next": {
     "Silverpine Forest": 0.6,
     "The Barrens": 0.4
+   }
+  },
+  "HighOrderSkyborne": {
+   "token": "Skyborne",
+   "faction": "Alliance",
+   "start": "Zephras Isle",
+   "capital": "Stormwind City",
+   "classes": [
+    "WARRIOR",
+    "HUNTER",
+    "ROGUE",
+    "MAGE",
+    "DRUID"
+   ],
+   "next": {
+    "Westfall": 0.6,
+    "Redridge Mountains": 0.2,
+    "Loch Modan": 0.2
+   }
+  },
+  "WindshaperSkyborne": {
+   "token": "Skyborne",
+   "faction": "Horde",
+   "start": "Zephras Isle",
+   "capital": "Orgrimmar",
+   "classes": [
+    "WARRIOR",
+    "HUNTER",
+    "ROGUE",
+    "SHAMAN",
+    "DRUID"
+   ],
+   "next": {
+    "The Barrens": 1.0
    }
   }
  },
@@ -1106,5 +1147,5 @@
    }
   }
  },
- "_races": "token = the race as a condition writes it (UnitRace's token: the Undead are Scourge); next = the zones of the band 10-20."
+ "_races": "token = the race as a condition writes it (UnitRace's token: the Undead are Scourge); next = the zones of the band 10-20. The Skyborne (SKY-1, ADR 0066) are two entries with one token, because the faction changes their classes and their road: both level on Zephras Isle to 12; Valanaar is a subzone of the isle, so their capital is the city their road leads to (the Alliance side Stormwind, the Horde side Orgrimmar). An assumption, not checked in game."
 }

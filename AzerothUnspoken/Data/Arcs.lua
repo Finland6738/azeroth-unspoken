@@ -25,6 +25,7 @@ local STARTER_ZONE = {
 	{ race = "NightElf", place = { any = { { mapID = 1438 }, { zone = "Teldrassil" } } } },
 	{ race = "Orc", place = { any = { { mapID = 1411 }, { zone = "Durotar" } } } },
 	{ race = "Scourge", place = { any = { { mapID = 1420 }, { zone = "Tirisfal Glades" } } } },
+	{ race = "Skyborne", place = { any = { { mapID = 2521 }, { zone = "Zephras Isle" } } } },
 	{ race = "Tauren", place = { any = { { mapID = 1412 }, { zone = "Mulgore" } } } },
 	{ race = "Troll", place = { any = { { mapID = 1411 }, { zone = "Durotar" } } } },
 }

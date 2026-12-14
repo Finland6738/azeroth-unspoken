@@ -22,6 +22,9 @@ NS:RegisterNPCs({
 	[6929] = { name = "Innkeeper Gryshka", role = "innkeeper", temperament = "gruff", speech = "terse", goals = "profit", race = "Orc" },
 	[6746] = { name = "Innkeeper Pala", role = "innkeeper", temperament = "stoic", speech = "warm", race = "Tauren" },
 	[5688] = { name = "Innkeeper Renee", role = "innkeeper", temperament = "melancholic", speech = "plain", race = "Scourge" },
+	-- SKY-1: the innkeeper of Valanaar, on Zephras Isle (an ID of the Forever client, from warcraft.wiki.gg; not checked in
+	-- game): only the role
+	[255940] = { name = "Donaal Downbreeze", role = "innkeeper", race = "Skyborne" },
 	-- guardie e ufficiali di villaggio
 	[240] = { name = "Marshal Dughan", role = "guard", temperament = "resolute", speech = "formal", goals = "duty", race = "Human" },
 	-- the young deputy who greets every newcomer is quicker to warm than a guard on the walls
@@ -41,6 +44,11 @@ NS:RegisterNPCs({
 	[7999] = { name = "Tyrande Whisperwind", role = "leader", race = "NightElf" },
 	[4949] = { name = "Thrall", role = "leader", race = "Orc" },
 	[3057] = { name = "Cairne Bloodhoof", role = "leader", race = "Tauren" },
+	-- SKY-1: the Grand Skyseer of the Windshapers (three IDs in the sources). The Supreme Magister of the High Order,
+	-- Elaadrin Evengale, and the High Elder, Talaanis Shadowsong, have no known ID yet
+	[251968] = { name = "Ayessa Dawnsinger", role = "leader", race = "Skyborne" },
+	[253813] = { name = "Ayessa Dawnsinger", role = "leader", race = "Skyborne" },
+	[253849] = { name = "Ayessa Dawnsinger", role = "leader", race = "Skyborne" },
 	[10181] = { name = "Lady Sylvanas Windrunner", role = "leader" },
 })
 

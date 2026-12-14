@@ -460,7 +460,7 @@ AU:RegisterRegionalTexts("burningsteppes", "itIT", "eastern_burningsteppes", [==
 	},
 	["bst.a.muse.w10.009"] = {
 		"Un elfo della notte qui vedrebbe una foresta morta, un nano una forgia in rovina, uno gnomo una macchina rotta. L'Alleanza li manda tutti lo stesso.",
-		"Umani, nani, gnomi, elfi della notte: ogni popolo dell'Alleanza ha qualcuno in questa valle, lontanissimo da qualunque posto chiamerebbe casa.",
+		"Umani, nani, gnomi, elfi: ogni popolo dell'Alleanza ha qualcuno in questa valle, lontanissimo da qualunque posto chiamerebbe casa.",
 	},
 	["bst.a.npc_meet.w10.001"] = {
 		"Una sentinella con una sciarpa sul viso e gli occhi fissi a nord. Morgan's Vigil non tiene nessuno che guardi altrove.",
@@ -567,7 +567,7 @@ AU:RegisterRegionalTexts("burningsteppes", "itIT", "eastern_burningsteppes", [==
 		"Qui le distanze mentono. L'aria trema sopra il terreno rovente, e la montagna non sembra mai avvicinarsi, per quanto io cammini.",
 	},
 	["bst.h.muse.w10.008"] = {
-		"Orchi, troll, tauren, Reietti: così lontano da casa l'Orda smette di contare chi è chi e comincia a contare le teste.",
+		"Orco, troll, tauren, chiunque sia: così lontano da casa l'Orda smette di contare chi è chi e comincia a contare le teste.",
 		"Un campo così piccolo non può permettersi i vecchi litigi fra i popoli dell'Orda. Tutti reggono una lancia, o un mestolo, o entrambi.",
 	},
 	["bst.h.muse.w10.009"] = {

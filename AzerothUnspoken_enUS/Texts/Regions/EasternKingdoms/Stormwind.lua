@@ -4794,7 +4794,7 @@ AU:RegisterRegionalTexts("elwynnforest", "enUS", "eastern_stormwind", [==[
 	},
 	["sw.muse.w19.regent.016"] = {
 		"Whatever Ironforge and Darnassus say, the Alliance still turns toward this keep when it needs an answer, and right now the answer comes in Bolvar's voice.",
-		"Four peoples in our Alliance, and in hard times all of them look to a regent who never asked for the job. We could have done a lot worse.",
+		"Five peoples in our Alliance, and in hard times all of them look to a regent who never asked for the job. We could have done a lot worse.",
 	},
 	["sw.muse.w19.ripple.001"] = {
 		"catches a boy skipping a flat stone along the canal, three hops and a sink, and a passing boatman awarding him a grave nod of approval.",

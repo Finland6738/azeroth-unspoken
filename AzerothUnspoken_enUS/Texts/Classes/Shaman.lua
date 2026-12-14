@@ -1287,7 +1287,7 @@ NS:RegisterContextTexts("class:shaman", "enUS", "base_classes", [==[
 	},
 	["cls.shaman.muse.w07.045"] = {
 		"Orcs, trolls and tauren each came to the spirits by their own road. In the Horde we compare notes. The elements seem to approve.",
-		"Three peoples of the Horde speak with the elements, each in its own accent. When we meet there's always someone who does it differently, and it's always worth watching.",
+		"Every people of the Horde that speaks with the elements has its own accent. When we meet there's always someone who does it differently, and it's always worth watching.",
 	},
 	["cls.shaman.muse.w07.046"] = {
 		"People bring me their troubles as if I could ask the sky to fix them. Mostly I listen. That seems to help them more than the sky would.",

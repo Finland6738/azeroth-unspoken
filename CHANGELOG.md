@@ -8,6 +8,25 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### SKY-1: the Skyborne race and Forever's race and class combinations (issue #572, ADR 0066)
+
+The addon was written for Classic's eight races. WoW Forever has a ninth people, the Skyborne, on both sides, and six combinations Classic never had: human hunters, dwarf shamans, gnome priests, orc mages, Forsaken paladins, troll
+warlocks. The addon now knows them. Nothing of this has been checked in the game client: the facts come from the announcement, warcraft.wiki.gg and the client's tables, and the checks are in `docs/G1_checklist.md` (SKY1).
+
+- **Added: the Skyborne**, race token `Skyborne`, with the faction to tell the High Order (Alliance) from the Windshapers (Horde): names in both languages (in Italian *elfo Skyborne*, *elfa Skyborne*), nicknames, battle cries, faith, temperament of
+  the NPCs, start zone of the story arcs, refusals of the same-sex flirts, `Texts/Races/Skyborne.lua` in each language folder. The token is also read from the race IDs 95 and 96 and from the client's name (`Compat.RaceToken`).
+- **Added: Zephras Isle** (map 2521), with Valanaar and six more landmarks. It is on neither continent: `place.continent` is `zephras` there, and its pack (`kalimdor_zephras`) is in the Kalimdor folder by the new field `region` of a place.
+  Donaal Downbreeze, the innkeeper of Valanaar, and Ayessa Dawnsinger are known by ID.
+- **Changed: 124 written lines**, after a scan of all 46,328 intentions and the reading of about 4,600. 80 got a condition or a narrower one: what a Forsaken paladin cannot say (a heartbeat, warm blood, sleep, the Light as a painless warmth), what
+  only a paladin of the Alliance or a shaman of the Horde can, what a people who speak Darnassian cannot. 45 were rewritten in both languages, mostly lists that closed the Alliance or the Horde at four peoples.
+- **Added: 51 intentions, 102 texts per language**: a first voice of the Skyborne (11 of the race, 4 refusals), 6 of Zephras Isle, and 30 of the Forsaken paladin, whose pools had fallen a little under the strict need.
+  [Sheet](docs/content/reviews/SKY-1.md). The full voice is content wave W38. From 46,328 to **46,379 intentions** and from 110,438 to **110,540 texts per language** before wave W37.
+- **Changed: the need model** counts the two orders as two characters and the six combinations. The strict need goes from 29,498 to 30,533 texts, the random one from 276,109 to 285,832; the gaps are 241 (soft), 992 (strict) and 178,970 (random),
+  and the Skyborne are the first row of `docs/content/WAVES.md` by themselves.
+- **Added: one table of peoples**, `tools/archive/peoples.json`, and `Tests/check_peoples.py`, in both suites: it fails when a list of races misses a people or the need model gives one other classes. CONTRIBUTING has a guide for writers, *Peoples and classes*.
+- **Not done:** the culture of origin of the Skyborne, which needs a verse reviewed by the owner.
+- Saved data is unchanged.
+
 ## [0.3.6] - 2026-12-14
 
 A development preview on top of 0.3.5, with two things. **A new interface** (milestone M7, UI-AC1 to UI-AC5, ADR 0064),
