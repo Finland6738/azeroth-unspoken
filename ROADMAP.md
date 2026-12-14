@@ -65,7 +65,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 | Milestone | Release | What | Steps |
 |---|---|---|---|
 | **M6 Fixes, languages and waves to W35** | **0.3.5** | The LANG revamp (done), the review's bugs and quick wins (FX-1 … FX-9 done), then waves W32–W35 | FX-1 … FX-9, W32–W35 |
-| **M7 Accord interface** | with W36, in 0.3.6 | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5, all done on 2026-12-14; release PR open (0.3.6) |
+| **M7 Accord interface** | with W36, in 0.3.6 | The interface of Azeroth Accord (#532) and the UI, UX and accessibility findings | UI-AC0 … UI-AC5, all done on 2026-12-14; released in 0.3.6 the same day |
 | **M8 Content 1** | one per wave, 0.3.6 to 0.4.5 | Waves W36–W45 | waves |
 | **M9 New ideas and content 2** | one per wave, 0.4.6 to 0.5.9 | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
 | **M10 Voices together** | with the next wave | Songs and poems review, resonance between addons, Social RP (old S10) | SR-1 … SR-3 |
@@ -112,7 +112,7 @@ Each step also closes the UI findings its new parts fix:
 | **UI-AC3 One main window** | Icon bar and tabs for Journal, Relationships, Soul, Settings and Info. #488 U-01/N-02, #490 U-03, #492 U-05, #494 U-07, #496 U-09, #497 U-10, #503 U-16, #365 B-23, #383 B-32, #377 B-29, #460 B-71, #466 B-74, #464 B-73 | done on 2026-12-14 (#564); of #503 the buttons of the narrator box are left to UI-AC4 |
 | **UI-AC4 Popups** | Narrator, NPC dialogue, wizard and consents, romance, emote wheel. #489 U-02, #495 U-08, #504 U-17, #469 B-76, #375 B-28, #452 B-67, #448 B-65, #450 B-66, #454 B-68, #468 B-75, the rest of #503 | done on 2026-12-14 (#565); of #504 the controller is read, never taken |
 | **UI-AC5 Mockups, wiki, texts** | All mockups in three themes, design sheet, comparison with Accord, wiki, README, an `in-game` issue (#566). #505 U-18, #506 U-19 | done on 2026-12-14: M7 is complete apart from the release, and nothing of it has been tried in the client (#566) |
-| **Release** | None of its own: it comes out with wave W36, in 0.3.6 (release PR open). Smoke test recommended before it (every window changed). | |
+| **Release** | None of its own: it came out with wave W36, in 0.3.6, on 2026-12-14. The smoke test in the client is still to do (every window changed, #566). | |
 
 Risks of M7:
 - UI-AC2 and UI-AC3 change the widget kit and the window model under every view, so many offline tests (`TestWidgets`, `TestWindows`, `TestLayout`) are rewritten with them.
@@ -127,7 +127,7 @@ Risks of M7:
 |---|---|---|
 | **SKY-1 The Skyborne and the new combinations** | Race, names, Zephras Isle, need model, audit of the lines already written, one table of peoples with its check ([ADR 0066](docs/adr/0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md), #572). Done on 2026-12-14; it ships with W37 in 0.3.7. In-game checks: `docs/G1_checklist.md`, SKY1 | Opus, medium |
 | **SKY-2 The voice of the Skyborne (wave W38)** | The next wave after W37, first row of `docs/content/WAVES.md`: the race, Zephras Isle for both factions, in 0.3.8. Then the shaman. It may also bring the culture of origin `skyborne`, with a verse for the owner's review (#572) | as each wave |
-| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter), release PR 0.3.6 open. After the release: W37, the mage (the first row of `docs/content/WAVES.md`) | as each wave says |
+| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter), released in 0.3.6 on 2026-12-14, and W37 (the mage). Next: release 0.3.7, then W38, the Skyborne (SKY-2, the first row of `docs/content/WAVES.md`), then the shaman | as each wave says |
 
 #### M9 New ideas and content 2
 

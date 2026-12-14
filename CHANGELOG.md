@@ -17,15 +17,44 @@ warlocks. The addon now knows them. Nothing of this has been checked in the game
   the NPCs, start zone of the story arcs, refusals of the same-sex flirts, `Texts/Races/Skyborne.lua` in each language folder. The token is also read from the race IDs 95 and 96 and from the client's name (`Compat.RaceToken`).
 - **Added: Zephras Isle** (map 2521), with Valanaar and six more landmarks. It is on neither continent: `place.continent` is `zephras` there, and its pack (`kalimdor_zephras`) is in the Kalimdor folder by the new field `region` of a place.
   Donaal Downbreeze, the innkeeper of Valanaar, and Ayessa Dawnsinger are known by ID.
-- **Changed: 124 written lines**, after a scan of all 46,328 intentions and the reading of about 4,600. 80 got a condition or a narrower one: what a Forsaken paladin cannot say (a heartbeat, warm blood, sleep, the Light as a painless warmth), what
-  only a paladin of the Alliance or a shaman of the Horde can, what a people who speak Darnassian cannot. 45 were rewritten in both languages, mostly lists that closed the Alliance or the Horde at four peoples.
+- **Changed: 125 written lines**, after a scan of all 47,535 intentions, wave W37 included, and the reading of about 4,900. 80 got a condition or a narrower one: what a Forsaken paladin cannot say (a heartbeat, warm blood, sleep, the Light as a painless warmth), what
+  only a paladin of the Alliance or a shaman of the Horde can, what a people who speak Darnassian cannot. 46 were rewritten in both languages, mostly lists that closed the Alliance or the Horde at four peoples.
 - **Added: 51 intentions, 102 texts per language**: a first voice of the Skyborne (11 of the race, 4 refusals), 6 of Zephras Isle, and 30 of the Forsaken paladin, whose pools had fallen a little under the strict need.
-  [Sheet](docs/content/reviews/SKY-1.md). The full voice is content wave W38. From 46,328 to **46,379 intentions** and from 110,438 to **110,540 texts per language** before wave W37.
-- **Changed: the need model** counts the two orders as two characters and the six combinations. The strict need goes from 29,498 to 30,533 texts, the random one from 276,109 to 285,832; the gaps are 241 (soft), 992 (strict) and 178,970 (random),
+  [Sheet](docs/content/reviews/SKY-1.md). The full voice is content wave W38. From 47,535 to **47,586 intentions** and from 113,412 to **113,514 texts per language**, on top of wave W37.
+- **Changed: the need model** counts the two orders as two characters and the six combinations. The strict need goes from 29,498 to 30,533 texts, the random one from 276,109 to 285,832; the gaps are 241 (soft), 992 (strict) and 175,996 (random, 61 waves),
   and the Skyborne are the first row of `docs/content/WAVES.md` by themselves.
 - **Added: one table of peoples**, `tools/archive/peoples.json`, and `Tests/check_peoples.py`, in both suites: it fails when a list of races misses a people or the need model gives one other classes. CONTRIBUTING has a guide for writers, *Peoples and classes*.
 - **Not done:** the culture of origin of the Skyborne, which needs a verse reviewed by the owner.
 - Saved data is unchanged.
+
+### Content wave W37: the mage (issue #138)
+
+The thirty-seventh content wave of [docs/content/WAVES.md](docs/content/WAVES.md), random need: the **class Mage** (2,974 texts), condition `class`: `muse` 1,867 and `battle` 1,107. **1,207 intentions, 2,974 texts per
+language**, fifteen parallel writer subagents (authors `ai-w37-<unit>`, Opus at medium effort), written to the exact need of both pools, through the archive (drafts, `cli dups --state draft` with no exact or near
+duplicate, submit, sample, approve, export; round trip empty). Ids `cls.mage.<event>.w37.<family>.NNN`, families new to the mage. The addon goes from 46,328 to **47,535 intentions** and from 110,438 to **113,412 texts
+per language**. [Review sheet](docs/content/reviews/W37.md).
+
+- **Added: the mage's calm voice** (`muse`, 761 intentions) in ten angles: how a mage thinks (measuring, proving, being wrong); teaching, colleagues and other people's errors; small useful magic for others; heat, cold
+  and force in ordinary matter; the pull of the craft and the restraint it asks; distance and arriving (teleports, portals, slow falls, maps, walking); how people look at a mage and the other way round; the body, the
+  clothes and the hands; history and lore; the rest of a life.
+- **Added: the mage's first words of a fight** (`battle`, 446 intentions) in five: the plan of the first seconds, words said to the foe, the mind at the start, power gathering as a physical thing, and things going wrong.
+- **No line claims more than the event.** A thought may be asked for anywhere and at any moment, so none says where one is, at what hour or with whom. A battle line does not know the foe, how many there are, how far
+  they stand, who began or which spell was cast. No line says that the character is a fire, frost or arcane mage, which weapon is carried or what is in the bag; no talent and no later spell is assumed.
+- **Who hears them.** 2,695 of the texts ask nothing but the class; 195 ask a level, the trainer level of the spell they name (conjured water 4 to portals 40) or 30 for a veteran; 56 a race, 8 a faction, and 20 leave out
+  the Forsaken, who have no heartbeat or sleep. A mage loads 2,926 to 2,934 of the 2,974, whatever the race (human, gnome, troll, Forsaken, orc). The need model counts every line.
+- **Orc and Skyborne mages.** In WoW Forever both can be mages, so every line that asks only the class or the faction was read again for them: three texts about the Horde and the Alliance were rewritten, and eight texts now
+  belong to an orc mage, among a people wary of magic. No line asks for the race Skyborne, which the archive does not have yet, and the need model and the race tables are as before.
+- **More sober than W36:** at least one intention in four has no joke (more than half in the units on the pull of the craft and on power gathering), and animal comparisons are nearly absent.
+- **Short lines.** Every `battle` rule has a variant of at most 80 bytes in both languages; 410 of its 1,107 English texts are 40 bytes or less.
+- **Where they went:** all 1,207 in the `base_classes` source of `Texts/Classes/Mage.lua` in both languages. Loaded offline as the client does, a warlock gets none.
+- **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): the pools cannot fire (the need model still asks for both).
+- **Gap after W37:** soft and strict 0; random gap **166,371** (was 169,345). **58 waves** left. The next row is the shaman (2,974); the mage's last 3,720 texts (`class, castOnSelf`) are in rows W06 and W07.
+- **Measured.** M2 pick 35.3 kinstr, as on `main` (its two characters are a warrior and a paladin; the same session with mages: 33.4 -> 38.3). `bench_pool` 1x 35.9 / 4x 36.9 / 16x 34.7 (0.97 times; gate 1.25).
+  `bench_scale`, main -> W37: memory 83.4 -> 84.1 MB, pick 25.0 -> 25.0 kinstr, B/rule at 10k 1,338 -> 1,338 and at 50k 1,170 -> 1,183. Twenty simulated hours with mage characters, seeds 1-5 (a wrapper outside the
+  repository adds potions, bandages, Arcane Intellect and quests, which the bench does not play for them), first exact repetition and repeated share: orc 8.0 -> 11.7 h (1.1% -> 1.0%), troll 9.1 -> 11.2 h (1.4% -> 1.2%),
+  Forsaken 10.4 -> 11.3 h (1.3% -> 0.8%), human 10.5 -> 12.2 h (1.8% -> 1.2%), gnome 11.6 -> 11.0 h (1.2% -> 1.3%); all five 9.9 -> 11.5 h, 1.4% -> 1.1%. Among the mage's own lines: 1,573 -> 2,723 spoken in the 25 runs
+  (1,863 of them new), repeats 17 (1.08%) -> 9 (0.33%). What repeats first is still mostly the `muse` of the starting zones.
+- **Tests:** counts: base intentions 47535, lines loaded 47542, `base_classes` 16028; README totals.
 
 ## [0.3.6] - 2026-12-14
 
