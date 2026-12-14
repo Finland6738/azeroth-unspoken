@@ -40,7 +40,6 @@ local function Fresh()
 	for k in pairs(NS.db.modules) do NS.db.modules[k] = (k ~= "audio") end
 	NS.db.interlocutor.trp3Others = false
 	NS.db.npcAlive.autoOffer = true
-	NS.db.output.npcDialogues = true
 	NS.db.output.privateNarrator = true
 	TRP3_API, AddOn_TotalRP3 = nil, nil
 	P.target, P.npc, P.party, P.group, P.raid, P.cinematic = nil, nil, nil, false, false, false
@@ -648,11 +647,6 @@ T.run("impostazioni: modulo spento, intensità 0, pausa, filmati, combattimento"
 	Talk(9100, "Mara", "MERCHANT_SHOW")
 	T.eq(N.state, "idle", "modulo spento: nessuna offerta")
 	T.ok(Cmd("talk"):find(NS:L("npc_refused_module"), 1, true) ~= nil, "il comando lo dice")
-	Fresh()
-	NS.db.output.npcDialogues = false
-	Talk(9100, "Mara", "MERCHANT_SHOW")
-	T.eq(N.state, "idle", "dialoghi NPC spenti nell'uscita: nessuna offerta")
-	T.ok(not N:Start(N:TestWho()), "e nemmeno aperti a mano")
 	-- intensità 0: l'offerta automatica tace, i dialoghi aperti a mano restano (GDD §4.2)
 	Fresh()
 	NS.db.intensity = 0

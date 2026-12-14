@@ -7,16 +7,18 @@
 -- once and to the box after the proposal is sent, discarded or expired.
 -- The look (#186, UI-ECO UI-4): the NEBULA look of UI/Theme.lua and the widgets of UI/Widgets: a rounded Panel surface in
 -- the `bg` token whose opacity is the player's setting (the text is never faded), a voice accent bar, a voice label and
--- text in the voice's colour token, another typeface for the inner voice, ghost icon buttons, a Chip for the channel,
--- FlatButtons in the proposal bar and a ThinBar for the time. Colours are tokens (Theme.TOKENS, voice-*): a change of
+-- text in the voice's colour token, another typeface for the inner voice, icon buttons of 32 units, a menu for the channel,
+-- one filled button in the proposal bar and a ThinBar for the time. Colours are tokens (Theme.TOKENS, voice-*): a change of
 -- theme or of colour vision recolours the box at once. Everything drawn straight on the translucent surface (texts, buttons,
--- the chip, icons, the voice's bar and time line) takes its colour through Narrator:Ink, which replaces one that would not
+-- icons, the voice's bar and time line) takes its colour through Narrator:Ink, which replaces one that would not
 -- read over the world (#499), and every voice has its own icon before its name (#500). Motion comes from NS.Motion and stops with the setting "Animations".
+-- UI-AC4: the name of the voice, the icons, the buttons and the editor follow the size of the text (#503); the bar takes a second row when
+-- its words do not fit one (#468); the box is never over the game's own menu, popups or map (#375).
 -- Long private reading (#126, D20): a text with line breaks (a verse, a song, a tale) keeps them (#117), appears one line
 -- at a time (the time to read the line before, and a short pause) and scrolls with the mouse wheel inside a box of at
 -- most MAX_LINES lines. The history keeps the line breaks too.
 -- The Bard (ADR 0060): a song, a verse or a tale (NS.Bard:Claims) is shown in the Bard's look: rec.voice = "bard", the
--- label "Bard", the token voice-bard, the note icon before the label, and a Share bar (the channel chip, Share or "Next
+-- label "Bard", the token voice-bard, the note icon before the label, and a Share bar (the channel menu, Share or "Next
 -- verse", Stop). The record keeps its speaker: the Gateway's privacy guard reads it. While a share runs, the box stays
 -- and other lines wait in the history, as behind a proposal.
 local ADDON, NS = ...
@@ -41,9 +43,10 @@ local ACCENT = 3              -- #186: the bar in the voice colour along the lef
 local PAD = 14                -- text margin from the left edge (after the accent bar) and from the right edge
 local RADIUS = 12             -- the Panel's corner (FDCP: the window shape is 12)
 local MIN_CONTRAST = 4.5      -- UI review and ADR 0058: body text over the box
-local MARK_CONTRAST = 3       -- a mark that is not text: the voice's bar, its icon, the time line, the edge of the chip
-local ICON, ICON_GAP = 24, 6  -- #183: header buttons are 24x24 targets, 6 units apart
-local BAR_GAP = 6             -- between the buttons of the proposal bar
+local MARK_CONTRAST = 3       -- a mark that is not text: the voice's bar, its icon, the time line, the edge of a button
+local ICON_GAP = 2            -- between the icon buttons of the header: each has 4 units of its own around the icon
+local BAR_RIGHT, BAR_BOTTOM = 8, 8   -- the room at the right of the bar with the buttons and under it
+local BAR_ROOM = WIDTH - PAD - BAR_RIGHT
 local HISTORY_LINES = 8       -- the history is as tall as eight lines of the narrator text (#182)
 local MAX_LINES = 12          -- #126: the text box grows up to this many lines, then the text scrolls
 local VERSE_PAUSE = 0.8       -- #126: seconds between a line read and the next one appearing
@@ -51,11 +54,15 @@ local HISTORY_INDENT = "    " -- #117: the lines after the first of an entry in 
 -- UI-AC1: the mark of the voice (ui.narrator.voiceMark). Every one has the voice's icon (#500); `label` and `text` are where the
 -- name and the text start, `icon` the size of the icon, `tile` the side of the square, `band` the width of the band, `least`
 -- the least height of the header and the text together, so that the text box is never shorter than the mark
+-- (`k`: how much larger than usual the name is, so that the mark beside it grows with it, #503)
 local MARKS = {
-	bar = { label = PAD + 20, text = PAD, icon = 16, least = 0 },
-	small = { label = 44, text = PAD, icon = 16, tile = 24, x = 10, header = 36, least = 0 },
-	large = { label = 64, text = 64, icon = 24, tile = 40, x = 12, y = 10, least = 60 },
-	band = { label = 66, text = 66, icon = 28, band = 52, least = 60 },
+	bar = function(k) local icon = math.floor(16 * k) return { label = PAD + icon + 4, text = PAD, icon = icon, least = 0 } end,
+	small = function(k)
+		local tile = math.floor(24 * k)
+		return { label = 10 + tile + 10, text = PAD, icon = math.floor(16 * k), tile = tile, x = 10, header = tile + 12, least = 0 }
+	end,
+	large = function() return { label = 64, text = 64, icon = 24, tile = 40, x = 12, y = 10, least = 60 } end,
+	band = function() return { label = 66, text = 66, icon = 28, band = 52, least = 60 } end,
 }
 local INNER_FONT = "Fonts\\ARIALN.TTF"   -- #186: the inner voice in another typeface, a cue that needs no colour
 
@@ -65,7 +72,7 @@ local INNER_FONT = "Fonts\\ARIALN.TTF"   -- #186: the inner voice in another typ
 local VOICE_TOKEN = NS.Theme.VOICE_TOKENS
 local MUTED = "text-2"
 -- the colours to try, in order, where a token does not read over the box; text-1 comes last (the floor guarantees it)
-local FALLBACK = { ["accent-text"] = { "text-2" }, ["accent-hover"] = { "text-2" }, outline = { "text-3", "text-2" } }
+local FALLBACK = { ["text-3"] = { "text-2" }, ["accent-text"] = { "text-2" }, ["accent-hover"] = { "text-2" }, outline = { "text-3", "text-2" } }
 -- a translucent box lets the world through: the contrast is worked out over the brightest and the darkest world there is
 local SCENES = { { 1, 1, 1, 1 }, { 0, 0, 0, 1 } }   -- colour-ok: the brightest and the darkest world, for the contrast only
 local CHANNEL_NAME = {
@@ -85,8 +92,21 @@ local frame
 
 local function Cfg() return NS.db.ui.narrator end
 
--- the geometry of the voice's mark chosen in the settings
-local function Mark() return MARKS[Cfg().voiceMark] or MARKS.bar end
+-- #503: every size of the box comes from the size of its text: the name of the voice, the words of the buttons, the icons (24 in a button
+-- of 32 until the text is larger) and the height of a control
+local function LabelSize() return math.max(12, Cfg().fontSize - 2) end
+local function ControlSize() return math.max(12, Cfg().fontSize - 1) end
+local function IconSize() return math.max(24, Cfg().fontSize + 6) end
+local function ButtonSize() return IconSize() + 8 end
+
+-- the geometry of the voice's mark chosen in the settings, at the size of the name
+local marks = {}
+local function Mark()
+	local id, k = MARKS[Cfg().voiceMark] and Cfg().voiceMark or "bar", math.min(1.75, LabelSize() / 12)
+	local key = id .. k
+	marks[key] = marks[key] or MARKS[id](k)
+	return marks[key]
+end
 -- the width of the text (and of the time line under it)
 local function TextWidth() return WIDTH - Mark().text - PAD end
 
@@ -108,13 +128,6 @@ local VoiceOf = Narrator.VoiceOf
 -- label and the history are written again when the theme changes (Narrator:ApplySettings)
 local function Colored(token, text)
 	return W.Hex(token) .. text .. "|r"
-end
-
--- the size of a text the player chose (narrator text size, #182), in the typeface its font object has now: a change of the
--- font setting reaches the label and the history at once (#470)
-local function SetSize(fs, size, fontId)
-	local path, _, flags = fs:GetFont()
-	fs:SetFont(Theme.FontPath(fontId) or path or STANDARD_TEXT_FONT, size, flags or "")
 end
 
 -- caratteri UTF-8, non byte: "è" conta uno
@@ -269,7 +282,7 @@ end
 ---------------------------------------------------------------------------
 -- Pezzi del riquadro (#186, UI-4): the buttons and the chip on the widgets of the theme
 ---------------------------------------------------------------------------
--- the buttons and chips drawn straight on the translucent surfaces: painted again when the opacity changes (#499)
+-- the buttons drawn straight on the translucent surfaces: painted again when the opacity changes (#499)
 local onBox = {}
 local function BoxInk(token, minimum) return Narrator:Ink(token, nil, minimum) end
 local function HistoryInk(token, minimum) return Narrator:Ink(token, Narrator:HistoryAlpha(), minimum) end
@@ -279,31 +292,32 @@ local function OnBox(control, ink)
 	control:Paint()
 	return control
 end
--- an icon button of the box's header: 24 units (#183; UI-AC4 gives it the 32 of the other ones), the icon of the atlas 20
+-- an icon button of a header: the icon 24 in a button of 32, larger with the text (SizeIcons)
 local function IconButton(parent, icon, tip, onClick, ink)
-	return OnBox(W.IconButton(parent, { icon = icon, size = ICON, onClick = onClick, tip = tip }), ink)
+	return OnBox(W.IconButton(parent, { icon = icon, iconSize = 24, onClick = onClick, tip = tip }), ink)
 end
-
--- a button resized to its text (the proposal bar fits its buttons side by side)
-local function FitButton(b, extra)
-	local w = math.ceil(b.label:GetStringWidth()) + extra
-	b:SetWidth(w)
-	return w
-end
-
--- the channel chip (#186): a chip of the theme with a small arrow that says it changes the channel
-local function ChannelChip(parent, onClick)
-	local c = W.Chip(parent, { style = "chip", noCheck = true, text = "/s", onClick = onClick, height = 24, trail = 28 })
-	c.arrow = W.Icon(c, "chevron_right", 16, "text-2")
-	c.arrow:SetPoint("RIGHT", c, "RIGHT", -6, 0)
-	local paint = c.Paint
-	function c:Paint()
-		paint(self)
-		Theme.Tint(self.arrow, self.inkOn and self.inkOn("text-2", MARK_CONTRAST) or "text-2")
+local function SizeIcons(...)
+	for _, b in ipairs({ ... }) do
+		b:SetSize(ButtonSize(), ButtonSize())
+		b.icon:SetSize(IconSize(), IconSize())
 	end
-	Motion.Rotate(c.arrow, -math.pi / 2, 0)   -- the chevron points right in the atlas: down, "this opens a choice"
-	function c:SetText(text) self:SetLabel(text) end
-	return OnBox(c)
+end
+
+-- the channel (#491): a menu that shows the slash command while it is closed and the channel's name in its list; `fill` gives it its
+-- choices again when it opens (a group joined while the proposal waits)
+local function ChannelSelect(parent, tip, onSelect, fill)
+	local s = W.Select(parent, { fit = true, tip = function() return NS:L(tip) end, onSelect = onSelect })
+	local open = s.Open
+	function s:Open()
+		if fill then fill() end
+		open(self)
+	end
+	return s
+end
+local function ChannelChoices(list)
+	local out = {}
+	for i, c in ipairs(list) do out[i] = { id = c, text = NS:L("channel_" .. c), short = CHANNEL_NAME[c] or c } end
+	return out
 end
 
 -- the key bound to "speak", shown on Send (#186)
@@ -406,7 +420,8 @@ end
 -- #182: the header grows with its label, so a large label never runs under the buttons or into the text
 local function HeaderHeight()
 	local _, size = frame.label:GetFont()
-	return math.max(ICON + 4, Mark().header or 0, math.ceil(tonumber(size) or 12) + 12)
+	local words = frame.label:GetText() and math.ceil(frame.label:GetStringHeight() or 0) or 0
+	return math.max(ButtonSize() + 4, Mark().header or 0, math.max(math.ceil(tonumber(size) or 12), words) + 12)
 end
 
 -- the mark of the voice in its colour, with the icon of the voice: the bar (the icon before the name, in the accent that reads
@@ -443,6 +458,7 @@ local function PaintMark(speaker, accent)
 	if frame.marked ~= m then   -- another mark: the name, the text and the time line move
 		frame.marked = m
 		frame.label:SetPoint("LEFT", m.label, 0)
+		frame.label:SetWidth(WIDTH - m.label - (BAR_RIGHT + 3 * ButtonSize() + 2 * ICON_GAP + 6))   -- stops before the three buttons
 		frame.scroll:SetPoint("TOPLEFT", frame.header, "BOTTOMLEFT", m.text, -2)
 		frame.body:SetWidth(TextWidth())
 		frame.text:SetWidth(TextWidth())
@@ -457,7 +473,7 @@ local function PlaceBand(below)
 	local fill, side, corner = frame.band[1], frame.band[2], frame.band[3]
 	fill:ClearAllPoints()
 	fill:SetPoint("TOPLEFT", frame, "TOPLEFT", 0, 0)
-	fill:SetPoint("BOTTOMRIGHT", frame, "BOTTOMLEFT", MARKS.band.band, below)
+	fill:SetPoint("BOTTOMRIGHT", frame, "BOTTOMLEFT", Mark().band or 0, below)
 	corner:SetShown(Mark().band ~= nil and below > 0)
 	side:ClearAllPoints()
 	side:SetPoint("TOPLEFT", fill, "TOPLEFT", RADIUS, 0)
@@ -483,7 +499,18 @@ end
 function Narrator:ApplySettings()
 	if not frame then return end
 	local cfg = Cfg()
-	SetSize(frame.label, math.max(12, cfg.fontSize - 2), "BodyMedium")
+	W.SetFontSize(frame.label, "BodyMedium", LabelSize())
+	local size = ControlSize()
+	SizeIcons(frame.closeBtn, frame.historyBtn, frame.pauseBtn)
+	for i, b in ipairs({ frame.closeBtn, frame.historyBtn, frame.pauseBtn }) do
+		b:SetPoint("RIGHT", -BAR_RIGHT - (i - 1) * (ButtonSize() + ICON_GAP), 0)
+	end
+	for _, b in ipairs(frame.controls) do b:SetTextSize(size) end
+	W.SetFontSize(frame.editor, "Body", size)
+	frame.editor:SetHeight(W.ControlHeight(size))
+	W.SetFontSize(frame.counter, "MonoSmall", math.max(12, size - 1))
+	frame.marked = nil   -- the room of the name follows the buttons
+	self:UpdateCounter()
 	PaintVoice(self.current and VoiceOf(self.current) or "narrator")
 	-- #173: the setting is the background's opacity only, applied once; the frame alpha is never changed
 	Theme.Tint(frame.bg, "bg", self:BackgroundAlpha())
@@ -494,8 +521,15 @@ function Narrator:ApplySettings()
 	if h then
 		-- #182: the history follows the narrator's text size, and its height follows the lines
 		Theme.Tint(frame.historyBg, "bg", self:HistoryAlpha())
-		SetSize(h.messages, cfg.fontSize, "Body")
-		h:SetHeight(ICON + 4 + HISTORY_LINES * math.ceil(cfg.fontSize * 1.25) + 12)
+		W.SetFontSize(h.messages, "Body", cfg.fontSize)
+		W.SetFontSize(h.title, "BodyMedium", LabelSize())
+		SizeIcons(h.close)
+		local head = ButtonSize() + 8
+		h.handle:SetPoint("TOPRIGHT", -head, 0)
+		h.handle:SetHeight(head)
+		h.messages:SetPoint("TOPLEFT", PAD, -(head + 2))
+		h.bar:SetPoint("TOPRIGHT", h, "TOPRIGHT", -2, -(head + 2))
+		h:SetHeight(head + 2 + HISTORY_LINES * math.ceil(cfg.fontSize * 1.25) + 12)
 		self:RefreshHistory()
 	end
 	self:Layout()
@@ -525,13 +559,22 @@ function Narrator:Avoid()
 	self:UpdateLayer()
 end
 
----While the box carries a proposal or the wizard's test line it is above every window, and in the strip the main window gives it
----it is above that window (a click on the window would raise it over the box); otherwise it is an ordinary HUD element (#181).
+---The box is an ordinary HUD element, under the game's own menu, its popups and the map, also while a proposal waits: they must never
+---have its buttons over theirs (#375). Only while a window of the addon is open does it go to the layer of those windows, on top of them: in the
+---strip the main window gives it, and with a proposal or the guide's test line when no place around the window was free (#181).
 function Narrator:UpdateLayer()
 	if not frame then return end
+	local windows = NS.Windows
 	local up = (self.proposal ~= nil) or (self.current ~= nil and self.current.test == true)
-	local strata = up and "FULLSCREEN_DIALOG" or self.docked and "DIALOG" or "MEDIUM"
+	local high = frame:IsShown() and (self.docked == true or (up and windows ~= nil and windows:Top() ~= nil))
+	local strata = high and windows.STRATA or "MEDIUM"
 	if frame:GetFrameStrata() ~= strata then frame:SetFrameStrata(strata) end
+	if high then frame:Raise() end
+	-- the client raises a window when anything in it is clicked: not over the box
+	if windows and self.holdsTop ~= high then
+		self.holdsTop = high
+		windows:SetRaising(not high)
+	end
 end
 
 ---The thin time line along the bottom edge (#186): it shrinks as the line's time runs out and stops while the box is
@@ -551,30 +594,31 @@ function Narrator:UpdateTimeLine()
 	end
 end
 
--- the proposal bar (#186): the channel chip on the left; on the right Discard (quiet), Another, Edit, To chat and Send,
--- the one primary action, with its key when it fits
-local function LayoutBar(p)
-	local chip = frame.channelBtn
-	chip:SetText(CHANNEL_NAME[p.channel] or p.channel)
+-- the channels the waiting proposal can take, and the one it has
+local function FillChannels()
+	local p, list = NS.Gateway:GetPending(), frame.channelBtn
+	if not p then return end
+	local channels, known = NS.Gateway:Channels(), false
+	for _, c in ipairs(channels) do if c == p.channel then known = true end end
+	if not known then table.insert(channels, 1, p.channel) end
+	list:SetChoices(ChannelChoices(channels))
+	list:Select(p.channel)
+end
+
+-- the proposal bar (#186): the channel on the left; on the right Discard (words alone), Another, Edit, To chat and Send, the one filled
+-- button, with its key where the key does not cost another row. Returns its height
+local function LayoutBar()
+	FillChannels()
 	-- senza una casella della chat da riempire il pulsante non c'è (GDD §3.8)
 	frame.copyBtn:SetShown(NS.Compat:CanOpenChat())
-	local room = WIDTH - PAD - 8 - chip:GetWidth() - BAR_GAP
-	local key = SpeakKey()
-	local function Arrange(withKey)
-		local send = NS:L("btn_send")
-		frame.sendBtn:SetText(withKey and (send .. "  " .. withKey) or send)
-		local x = 0
-		for _, b in ipairs({ frame.sendBtn, frame.copyBtn, frame.editBtn, frame.anotherBtn, frame.discardBtn }) do
-			if b:IsShown() then
-				FitButton(b, b == frame.discardBtn and 8 or 20)
-				b:ClearAllPoints()
-				b:SetPoint("RIGHT", -x, 0)
-				x = x + b:GetWidth() + BAR_GAP
-			end
-		end
-		return x - BAR_GAP
+	local key, send = SpeakKey(), NS:L("btn_send")
+	local function Arrange(text)
+		frame.sendBtn:SetText(text)
+		return W.FlowEnd(frame.bar, BAR_ROOM, { frame.sendBtn, frame.copyBtn, frame.editBtn, frame.anotherBtn, frame.discardBtn }, frame.channelBtn)
 	end
-	if Arrange(key) > room and key then Arrange(nil) end
+	local height = Arrange(send)
+	if key and Arrange(send .. "  " .. key) > height then Arrange(send) end
+	return height
 end
 
 -- the height of the whole text and of the part on screen (#126: the lines revealed so far)
@@ -626,14 +670,17 @@ function Narrator:ShowsShare()
 		and NS.Bard ~= nil and NS.Bard.Parts(cur.display) ~= nil
 end
 
----ADR 0060: the Share bar: the channel chip on the left; on the right Share, or "Next verse" and Stop while this piece
----is being shared.
+---ADR 0060: the Share bar: the channel on the left; on the right Share, or "Next verse" and Stop while this piece is being
+---shared.
+---@return number height
 function Narrator:LayoutShare()
 	local cur, Bard = self.current, NS.Bard
 	local sb = frame.shareBar
 	local sharing = cur and Bard:IsSharing(cur.display)
 	local channel = sharing and Bard.share.channel or NS.db.bard.channel
-	sb.chip:SetText(CHANNEL_NAME[channel] or channel)
+	sb.channel:SetChoices(ChannelChoices(NS.Config.BARD_CHANNELS))
+	sb.channel:Select(channel)
+	sb.channel:SetEnabled(not Bard:IsSharing())   -- a share stays on the channel it began on
 	if sharing then
 		local n, total = Bard:Progress()
 		sb.shareBtn:SetText(NS:L("btn_share_next", n - 1, total - 1))
@@ -642,15 +689,7 @@ function Narrator:LayoutShare()
 	end
 	sb.stopBtn:SetText(NS:L("btn_share_stop"))
 	sb.stopBtn:SetShown(sharing and true or false)
-	local x = 0
-	for _, b in ipairs({ sb.shareBtn, sb.stopBtn }) do
-		if b:IsShown() then
-			FitButton(b, b == sb.stopBtn and 8 or 38)   -- Share: 18 more for its icon
-			b:ClearAllPoints()
-			b:SetPoint("RIGHT", -x, 0)
-			x = x + b:GetWidth() + BAR_GAP
-		end
-	end
+	return W.FlowEnd(sb, BAR_ROOM, { sb.shareBtn, sb.stopBtn }, sb.channel)
 end
 
 ---ADR 0060: Share (or "Next verse") clicked: the player's action, so the share may start or move on.
@@ -668,10 +707,11 @@ function Narrator:ShareClick()
 	return ok
 end
 
----ADR 0060: the channel chip of the Share bar: /say and /emote in turn (not while a share runs).
-function Narrator:CycleShareChannel()
+---ADR 0060: the channel of the Share bar, /say or /emote (not while a share runs).
+---@param channel string
+function Narrator:SetShareChannel(channel)
 	if NS.Bard:IsSharing() then return end
-	NS.Config:Set("bard.channel", NS.db.bard.channel == "SAY" and "EMOTE" or "SAY")
+	NS.Config:Set("bard.channel", channel)
 	self:Refresh()
 end
 
@@ -694,21 +734,25 @@ function Narrator:Layout()
 		frame.scroll:SetVerticalScroll(0)
 	end
 	self:FollowText(shown)
-	local below = frame.editor:IsShown() and 30 or 0
-	local share = not p and self:ShowsShare()
-	if p or share then below = below + 34 end
+	-- from the bottom: the bar, a rule, the editor's count of bytes, the editor
+	local share, below = not p and self:ShowsShare(), 0
+	if p then below = LayoutBar() elseif share then below = self:LayoutShare() end
+	if below > 0 then below = BAR_BOTTOM + below + 8 end
+	if frame.editor:IsShown() then
+		local words = math.ceil(frame.counter:GetStringHeight() or 12)
+		frame.editor:SetPoint("BOTTOMLEFT", PAD, below + 6 + words + 4)
+		below = below + 6 + words + 4 + frame.editor:GetHeight() + 4
+	end
 	frame:SetHeight(math.max(head + 2 + view + 12, Mark().least) + below)
 	PlaceBand(below)
 	frame.bar:SetShown(p ~= nil)
-	if p then LayoutBar(p) end
 	frame.shareBar:SetShown(share)
-	if share then self:LayoutShare() end
 	self:UpdateTimeLine()
 	self:Avoid()
 end
 
 -- the voice, then the proposal's countdown (#177) or the channel it was sent to, and the held lines; the channel of a
--- proposal is on its chip (#186)
+-- proposal is in its menu (#186)
 local function LabelText(cur)
 	local meta = {}
 	local p = Narrator.proposal or cur.proposal
@@ -742,6 +786,12 @@ function Narrator:UpdateLabel()
 	if text ~= frame.labelText then
 		frame.labelText = text
 		frame.label:SetText(text)
+		-- a label that takes another line (a large text): the header grows with it
+		local lines = math.ceil(frame.label:GetStringHeight() or 0)
+		if frame.labelLines ~= lines then
+			frame.labelLines = lines
+			self:Layout()
+		end
 	end
 end
 
@@ -1088,8 +1138,9 @@ function AzerothUnspoken_History()
 	if NS.db then Narrator:ToggleHistory() end
 end
 
----The count of bytes the editor's line will take in chat (what Gateway:TextFor makes of it) over the channel's limit, on the
----right of the editor; the colour of an excess is `err`, and the words say it as well (never colour alone).
+---The count of bytes the editor's line will take in chat (what Gateway:TextFor makes of it) over the channel's limit, under the right
+---end of the editor, where no text can run under it (#468); the colour of an excess is `err`, and the words say it as well (never
+---colour alone).
 ---@return number? used
 ---@return number? limit
 function Narrator:UpdateCounter()
@@ -1101,9 +1152,7 @@ function Narrator:UpdateCounter()
 	local over = used > limit
 	local words = NS:L(over and "gw_bytes_over" or "gw_bytes", used, limit)
 	frame.counter:SetText(over and Theme.WithCue("err", words) or words)
-	Theme.Text(frame.counter, over and "err" or "text-3")
-	-- the typed text stops before the counter, however long it is (the excess in words, the cue of a colour-vision mode)
-	frame.editor:SetTextInsets(8, math.max(130, math.ceil(frame.counter:GetStringWidth() or 0) + 16), 0, 0)
+	Theme.Text(frame.counter, BoxInk(over and "err" or "text-3"))
 	return used, limit
 end
 
@@ -1124,8 +1173,8 @@ local function BuildHistory()
 
 	local handle = CreateFrame("Frame", nil, h)
 	handle:SetPoint("TOPLEFT", 0, 0)
-	handle:SetPoint("TOPRIGHT", -(ICON + 8), 0)
-	handle:SetHeight(ICON + 8)
+	handle:SetPoint("TOPRIGHT", -40, 0)   -- its height, and the place of what is under it: ApplySettings
+	handle:SetHeight(40)
 	handle:EnableMouse(true)
 	handle:RegisterForDrag("LeftButton")
 	handle:SetScript("OnDragStart", function()
@@ -1151,10 +1200,10 @@ local function BuildHistory()
 	h.title:SetText(NS:L("tip_history"))
 	h.handle = handle
 	h.close = IconButton(h, "close", function() return NS:L("tip_history_close") end, function() h:Hide() end, HistoryInk)
-	h.close:SetPoint("TOPRIGHT", -6, -6)
+	h.close:SetPoint("TOPRIGHT", -4, -4)
 
 	local m = CreateFrame("ScrollingMessageFrame", nil, h)
-	m:SetPoint("TOPLEFT", PAD, -(ICON + 10))
+	m:SetPoint("TOPLEFT", PAD, -42)
 	m:SetPoint("BOTTOMRIGHT", -16, 10)
 	-- the narrator's own font, at its size (ApplySettings)
 	m:SetFontObject(Theme.Font("Body") or GameFontHighlight)
@@ -1184,7 +1233,7 @@ local function BuildHistory()
 		h.bar:Paint()
 	end)
 	h.bar.inkOn = HistoryInk
-	h.bar:SetPoint("TOPRIGHT", h, "TOPRIGHT", -2, -(ICON + 10))
+	h.bar:SetPoint("TOPRIGHT", h, "TOPRIGHT", -2, -42)
 	h.bar:SetPoint("BOTTOMRIGHT", h, "BOTTOMRIGHT", -2, 10)
 	h:HookScript("OnShow", function() h.bar:Paint() end)
 	-- Esc closes it (FrameXML hides the frames named in UISpecialFrames)
@@ -1233,7 +1282,7 @@ local function Build()
 	local header = CreateFrame("Frame", nil, frame)
 	header:SetPoint("TOPLEFT", 0, 0)
 	header:SetPoint("TOPRIGHT", 0, 0)
-	header:SetHeight(ICON + 4)
+	header:SetHeight(36)
 	header:EnableMouse(true)
 	header:RegisterForDrag("LeftButton")
 	header:SetScript("OnDragStart", function()
@@ -1251,20 +1300,14 @@ local function Build()
 	frame.voiceIcon = header:CreateTexture(nil, "ARTWORK")
 	frame.voiceIcon:SetTexture(NS.Assets.textures.symbols.path)
 	frame.label = Theme.NewText(header, "BodyMedium", "text-2")
-	frame.label:SetPoint("LEFT", MARKS.bar.label, 0)
-	-- stops before the three buttons; a longer label is cut, not drawn under them
-	frame.label:SetPoint("RIGHT", -(8 + 3 * ICON + 2 * ICON_GAP + 6), 0)
+	frame.label:SetPoint("LEFT", PAD + 20, 0)   -- its width stops before the three buttons (PaintMark); a longer one takes a second line
 	frame.label:SetJustifyH("LEFT")
-	frame.label:SetWordWrap(false)
+	frame.label:SetWordWrap(true)
 
-	local function Icon(icon, tip, onClick, slot)
-		local b = IconButton(header, icon, tip, onClick)
-		b:SetPoint("RIGHT", -8 - slot * (ICON + ICON_GAP), 0)
-		return b
-	end
-	frame.closeBtn = Icon("visibility_off", function() return NS:L("tip_close") end, function() Narrator:Dismiss() end, 0)
-	frame.historyBtn = Icon("history", function() return NS:L("tip_history") end, function() Narrator:ToggleHistory() end, 1)
-	frame.pauseBtn = Icon("pause", function() return NS:L(NS.paused and "tip_resume" or "tip_pause") end, function() NS.Director:TogglePause() end, 2)
+	-- their places from the right end: ApplySettings
+	frame.closeBtn = IconButton(header, "visibility_off", function() return NS:L("tip_close") end, function() Narrator:Dismiss() end)
+	frame.historyBtn = IconButton(header, "history", function() return NS:L("tip_history") end, function() Narrator:ToggleHistory() end)
+	frame.pauseBtn = IconButton(header, "pause", function() return NS:L(NS.paused and "tip_resume" or "tip_pause") end, function() NS.Director:TogglePause() end)
 
 	-- #182: the text starts under the header, whatever its height. #126: inside a scroll box, as tall as the text up to
 	-- MAX_LINES lines (Layout); it takes the mouse wheel only when the text does not fit, never a click
@@ -1293,12 +1336,12 @@ local function Build()
 	frame.scrollBar:SetPoint("BOTTOMRIGHT", frame.scroll, "BOTTOMRIGHT", W.SCROLL_LANE, 0)
 	frame.bodyFont = frame.text:GetFont() or STANDARD_TEXT_FONT   -- read again from the font object by PaintVoice
 
-	-- editor della proposta: the themed EditBox (UI-4), with the count of bytes the line will take in chat on its right
-	frame.editor = W.EditBox(frame, { width = WIDTH - 2 * PAD, height = 24, letters = 240 })
-	frame.editor:SetPoint("BOTTOMLEFT", PAD, 40)
-	frame.editor:SetTextInsets(8, 130, 0, 0)
+	-- editor della proposta: the themed EditBox (UI-4), with the count of bytes the line will take in chat under its right end
+	frame.editor = W.EditBox(frame, { width = WIDTH - 2 * PAD, letters = 240 })
+	frame.editor:SetPoint("BOTTOMLEFT", PAD, 60)
 	frame.counter = Theme.NewText(frame.editor, "MonoSmall", "text-3")
-	frame.counter:SetPoint("RIGHT", frame.editor, "RIGHT", -8, 0)
+	frame.counter:SetPoint("TOPRIGHT", frame.editor, "BOTTOMRIGHT", 0, -4)
+	frame.counter:SetWidth(WIDTH - 2 * PAD)   -- a large text takes a second line
 	frame.counter:SetJustifyH("RIGHT")
 	frame.editor:HookScript("OnTextChanged", function() Narrator:UpdateCounter() end)
 	frame.editor:Hide()
@@ -1316,67 +1359,57 @@ local function Build()
 	end)
 	frame.editor:SetScript("OnEscapePressed", function() Narrator:CloseEditor() end)
 
-	-- barra della proposta (#186): a rule above it, the channel chip, a quiet Discard and one primary Send
-	local bar = CreateFrame("Frame", nil, frame)
-	bar:SetPoint("BOTTOMLEFT", PAD, 6)
-	bar:SetPoint("BOTTOMRIGHT", -8, 6)
-	bar:SetHeight(24)
-	bar:Hide()
-	frame.bar = bar
-	local rule = bar:CreateTexture(nil, "BORDER")
-	rule:SetPoint("TOPLEFT", ACCENT - PAD, 5)
-	rule:SetPoint("TOPRIGHT", 8, 5)
-	Theme.Line(rule)
-	Theme.Fill(rule, "border")
-	frame.channelBtn = ChannelChip(bar, function() NS.Gateway:CycleChannel() end)
-	frame.channelBtn:SetPoint("LEFT", 0, 0)
-	W.Tooltip(frame.channelBtn, function() return NS:L("tip_channel") end)
-	local function Btn(text, kind, onClick)
-		return OnBox(W.FlatButton(bar, text, 60, 24, onClick, kind))
+	-- the bars of the box, in the same place at its bottom, with a rule above (W.FlowEnd places what is in them)
+	local function Bar()
+		local bar = CreateFrame("Frame", nil, frame)
+		bar:SetPoint("BOTTOMLEFT", PAD, BAR_BOTTOM)
+		bar:SetPoint("BOTTOMRIGHT", -BAR_RIGHT, BAR_BOTTOM)
+		bar:SetHeight(32)
+		bar:Hide()
+		local rule = bar:CreateTexture(nil, "BORDER")
+		rule:SetPoint("TOPLEFT", ACCENT - PAD, 8)
+		rule:SetPoint("TOPRIGHT", BAR_RIGHT, 8)
+		Theme.Line(rule)
+		Theme.Fill(rule, "border")
+		return bar
 	end
-	frame.sendBtn = Btn(NS:L("btn_send"), "primary", function()
+	local PADS = { filled = 12, outlined = 10, text = 8 }
+	local function Btn(bar, key, kind, tip, onClick, look)
+		return OnBox(W.Button(bar, { text = NS:L(key), kind = kind, icon = look and look.icon, height = W.HEIGHT.small, pad = PADS[kind], onClick = onClick,
+			tip = tip }))
+	end
+	local function Tip(key) return function() return NS:L(key) end end
+
+	-- barra della proposta (#186): the channel, Discard in words alone, the others outlined and one filled button, Send
+	local bar = Bar()
+	frame.bar = bar
+	frame.channelBtn = ChannelSelect(bar, "tip_channel", function(channel) NS.Gateway:SetChannel(channel) end, FillChannels)
+	frame.sendBtn = Btn(bar, "btn_send", "filled", nil, function()
 		NS.Gateway:PlayerAction(function() NS.Gateway:SendPending() end)
 	end)
-	frame.copyBtn = Btn(NS:L("btn_copy"), "ghost", function() NS.Gateway:CopyToChat() end)
-	W.Tooltip(frame.copyBtn, function() return NS:L("tip_copy") end)
-	frame.editBtn = Btn(NS:L("btn_edit"), "ghost", function() Narrator:Edit() end)
-	frame.anotherBtn = Btn(NS:L("btn_another"), "ghost", function() NS.Gateway:Reroll() end)
-	W.Tooltip(frame.anotherBtn, function() return NS:L("tip_another") end)
-	frame.discardBtn = Btn(NS:L("btn_discard"), "text", function() NS.Gateway:Discard() end)
+	frame.copyBtn = Btn(bar, "btn_copy", "outlined", Tip("tip_copy"), function() NS.Gateway:CopyToChat() end)
+	frame.editBtn = Btn(bar, "btn_edit", "outlined", nil, function() Narrator:Edit() end)
+	frame.anotherBtn = Btn(bar, "btn_another", "outlined", Tip("tip_another"), function() NS.Gateway:Reroll() end)
+	frame.discardBtn = Btn(bar, "btn_discard", "text", nil, function() NS.Gateway:Discard() end)
 
-	-- ADR 0060: the Share bar of a Bard piece, in the same place: the channel chip, Share (primary) and Stop (quiet)
-	local sb = CreateFrame("Frame", nil, frame)
-	sb:SetPoint("BOTTOMLEFT", PAD, 6)
-	sb:SetPoint("BOTTOMRIGHT", -8, 6)
-	sb:SetHeight(24)
-	sb:Hide()
+	-- ADR 0060: the Share bar of a Bard piece: the channel, Share (filled, with the `share` icon) and Stop in words alone
+	local sb = Bar()
 	frame.shareBar = sb
-	local srule = sb:CreateTexture(nil, "BORDER")
-	srule:SetPoint("TOPLEFT", ACCENT - PAD, 5)
-	srule:SetPoint("TOPRIGHT", 8, 5)
-	Theme.Line(srule)
-	Theme.Fill(srule, "border")
-	sb.chip = ChannelChip(sb, function() Narrator:CycleShareChannel() end)
-	sb.chip:SetPoint("LEFT", 0, 0)
-	W.Tooltip(sb.chip, function() return NS:L("tip_bard_channel") end)
-	sb.shareBtn = W.FlatButton(sb, NS:L("btn_share"), 60, 24, function() Narrator:ShareClick() end, "primary")
-	-- the Material Symbols `share` icon (ADR 0060, docs/third-party.md) before the label, in the primary button's ink
-	sb.shareIcon = W.Icon(sb.shareBtn, "share", 14, "on-accent", "OVERLAY")
-	sb.shareIcon:SetPoint("LEFT", sb.shareBtn, "LEFT", 9, 0)
-	sb.shareBtn.label:ClearAllPoints()
-	sb.shareBtn.label:SetPoint("CENTER", sb.shareBtn, "CENTER", 9, 0)
-	W.Tooltip(sb.shareBtn, function()
+	sb.channel = ChannelSelect(sb, "tip_bard_channel", function(channel) Narrator:SetShareChannel(channel) end)
+	sb.shareBtn = Btn(sb, "btn_share", "filled", function()
 		return NS:L(NS.Bard and NS.Bard:IsSharing() and "tip_share_next" or "tip_share")
-	end)
-	sb.stopBtn = W.FlatButton(sb, NS:L("btn_share_stop"), 60, 24, function()
+	end, function() Narrator:ShareClick() end, { icon = "share" })
+	sb.stopBtn = Btn(sb, "btn_share_stop", "text", Tip("tip_share_stop"), function()
 		NS.Bard:Stop("stop")
 		Narrator:Refresh()
-	end, "text")
-	OnBox(sb.stopBtn)
-	W.Tooltip(sb.stopBtn, function() return NS:L("tip_share_stop") end)
+	end)
+	-- the controls whose words follow the size of the text
+	frame.controls = { frame.channelBtn, frame.sendBtn, frame.copyBtn, frame.editBtn, frame.anotherBtn, frame.discardBtn, sb.channel,
+		sb.shareBtn, sb.stopBtn }
 
 	frame:SetScript("OnUpdate", function(self, dt)
-		local hovered = NS.Compat:IsMouseOver(self)
+		-- the open menu of the channel is part of the box
+		local hovered = NS.Compat:IsMouseOver(self) or frame.channelBtn:IsOpen() or sb.channel:IsOpen()
 		-- #177: the mouse over the box stops the proposal's waiting time too, not only the time line (#536: so does a pause)
 		NS.Gateway:SetHovered(hovered)
 		-- #536: a pause freezes the line, its time and its verses, and the waiting proposal: nothing moves, nothing expires,
@@ -1423,6 +1456,7 @@ local function Build()
 			Narrator.docked = false
 			NS.MainWindow:Dock()
 		end
+		Narrator:UpdateLayer()
 	end)
 	frame:HookScript("OnShow", function() Narrator:Avoid() end)
 

@@ -528,7 +528,7 @@ end
 function N:Allowed(explicit)
 	local db = NS.db
 	if not db or not db.enabled then return false, "disabled" end
-	if db.modules.npc == false or db.output.npcDialogues == false then return false, "module" end
+	if db.modules.npc == false then return false, "module" end
 	if not explicit then
 		if NS.paused then return false, "paused" end
 		if db.intensity <= 0 then return false, "silent" end

@@ -143,7 +143,7 @@ T.run("#182: the dialogue window's text size and opacity follow the panel, and t
 	F:Hide()
 end)
 
-T.run("UI-4: the NPC dialogue is on the theme: a Panel, the Badge that is always there, the NPC voice token, FlatButtons, no Esc", function()
+T.run("UI-4: the NPC dialogue is on the theme: a Panel, the Badge that is always there, the NPC voice token, tonal answers, no Esc", function()
 	Reset()
 	local F = NS.DialogueFrame
 	local Th = NS.Theme
@@ -160,17 +160,17 @@ T.run("UI-4: the NPC dialogue is on the theme: a Panel, the Badge that is always
 	T.eq(frame.openBtn.variant, "filled", "Listen is the filled button")
 	T.ok(frame.parts and frame.parts.fill and frame.parts.ring and frame.parts.shadow, "a Panel with a ring and a shadow")
 	T.ok(Is(frame.accent._s.colorTex, "voice-npc"), "the NPC's accent bar in the voice token")
-	-- a line with three answers: numbered FlatButtons of 24 units, never the game's button template
+	-- a line with three answers: numbered buttons of 32 units, never the game's button template
 	F:Render({ state = "opened", roleLabel = "Guard", name = "Tom", line = "Stay a while.",
 		choices = { { text = "Why?" }, { text = "Where?" }, { text = "Who?" } } })
 	for i = 1, 3 do
 		local b = frame.choiceButtons[i]
 		T.eq(b.variant, "tonal", "answer " .. i .. ": a tonal button")
-		T.ok(b:IsShown() and b:GetHeight() >= 24, "shown, 24 units")
-		T.ok(b.fill ~= nil and b.ring ~= nil and b.label ~= nil, "built by W.FlatButton")
+		T.ok(b:IsShown() and b:GetHeight() >= 32, "shown, 32 units")
+		T.ok(b.fill ~= nil and b.ring ~= nil and b.label ~= nil, "built by W.WideButton")
 	end
-	T.eq(frame.closeBtn.variant, "tonal", "Close is a button with a word")
-	T.ok(frame.closeBtn:GetHeight() >= 24 and frame.closeBtn:GetWidth() >= 24, "24 units")
+	T.ok(frame.closeBtn.variant == "text" and frame.closeBtn:GetText() ~= "", "Close is a button with a word")
+	T.ok(frame.closeBtn:GetHeight() >= 32 and frame.closeBtn:GetWidth() >= 32, "32 units")
 	-- the title is in the NPC voice's token (or text-1 where the voice would not read over a thin surface)
 	local title = frame.title._s.textColor
 	T.ok(Is(title, "voice-npc") or Is(title, "text-1"), "the title: the NPC voice or text-1")

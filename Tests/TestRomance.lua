@@ -101,7 +101,6 @@ local function Fresh()
 	NS.db.relations.attraction = true
 	for k in pairs(NS.db.modules) do NS.db.modules[k] = (k ~= "audio") end
 	NS.db.npcAlive.autoOffer = true
-	NS.db.output.npcDialogues = true
 	NS.db.output.privateNarrator = true
 	P.target, P.npc, P.party, P.group, P.raid, P.cinematic = nil, nil, nil, false, false, false
 	P.zone, P.subzone, P.combat, P.dead, P.hp, P.hpMax, P.resting = "Durotar", "", false, false, 100, 100, false

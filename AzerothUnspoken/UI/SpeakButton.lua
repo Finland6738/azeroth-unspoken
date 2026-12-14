@@ -1,7 +1,7 @@
 -- Azeroth Unspoken: pulsante "pronuncia", la conferma del Chat Gateway
--- UI-ECO UI-4: the NEBULA look: a round button (a disc in `surface-1` inside a ring, the addon's own quill icon from the
--- icon sheet, never the game's art), an accent ring and glow while a proposal waits, the addon's own tooltip
--- (W.Tooltip) and a Badge that says "Paused" in words. 36 units: a target well over the 24 minimum. Not tried in the client.
+-- The look (UI-4, UI-AC4): a round button of 36 units (a disc in `surface-1` inside a ring, the `ink_pen` of the atlas, never the game's
+-- art), an accent ring and glow while a proposal waits, the addon's own tooltip (a title, then what each click does) and a Badge that
+-- says "Paused" in words. Not tried in the client.
 -- UI-AC3: a right click opens a menu with the pages of the main window and the pause (#488), Shift and a left click pause at once
 -- (#490). A drag with the right button still moves the button: the client calls it a click only when the mouse did not move.
 local ADDON, NS = ...
@@ -109,14 +109,6 @@ function SpeakButton:TooltipLines()
 	return lines
 end
 
----The tooltip's text: the lines one under the other.
----@return string
-function SpeakButton:TooltipText()
-	local out = {}
-	for _, line in ipairs(self:TooltipLines()) do table.insert(out, line[1]) end
-	return table.concat(out, "\n")
-end
-
 local function CreateButton()
 	button = CreateFrame("Button", "AzerothUnspokenButton", UIParent)
 	button:SetSize(36, 36)
@@ -126,7 +118,7 @@ local function CreateButton()
 	button:RegisterForClicks("LeftButtonUp", "RightButtonUp")
 	button:RegisterForDrag("RightButton")
 
-	-- a ring and a disc (the sheet's `circle`, white, tinted by Paint), the pen of the atlas, a glow
+	-- a ring and a disc (`circle`, white, tinted by Paint), the pen of the atlas, a glow
 	button.ring = button:CreateTexture(nil, "BACKGROUND")
 	button.ring:SetTexture(Assets.textures.circle.path)
 	button.ring:SetAllPoints(button)
@@ -170,7 +162,7 @@ local function CreateButton()
 		NS.db.ui.buttonPos = { p, rp, x, y }
 	end)
 	-- the addon's own tooltip (W.Tooltip): what the click will do in the mode the player is in
-	W.Tooltip(button, function() return SpeakButton:TooltipText() end)
+	W.Tooltip(button, function() return SpeakButton:TooltipLines() end)
 	button:HookScript("OnEnter", function(self) self.hover = true; Paint() end)
 	button:HookScript("OnLeave", function(self) self.hover = false; Paint() end)
 	Motion.Press(button)

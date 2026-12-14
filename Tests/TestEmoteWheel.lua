@@ -460,7 +460,7 @@ T.run("slices, labels, sounds off, the cursor scale and the themes", function()
 	NS.db.ui.wheel.slices = 12
 	Wheel:Press()
 	local f = Wheel.frame
-	T.eq(f:GetWidth(), 2 * M.Radius(12), "twelve slices: a wider wheel")
+	T.ok(f:GetWidth() >= 2 * M.Radius(12) and f:GetWidth() <= 2 * Wheel.MAX_RADIUS, "twelve slices: a wider wheel")
 	MoveTo(-80, 0)
 	T.eq(Wheel.state.lit, 10, "left: slice 10 of 12")
 	Wheel:Cancel(true)
@@ -641,7 +641,7 @@ T.run("presets: save, switch, change one without the others, the next key, delet
 	-- one preset left: no name above the wheel
 	Reset()
 	Wheel:Press()
-	T.ok(not Wheel.frame.presetText:IsShown(), "a single preset: no name above the wheel")
+	T.ok(not Wheel.frame.preset:IsShown(), "a single preset: no name above the wheel")
 	Reset()
 end)
 

@@ -95,46 +95,37 @@ for id, c in pairs(CONSENTS) do
 	end)
 end
 
-T.run("#178: the warning is a confirmation dialog with explicit buttons, and its button is disabled while it is read", function()
+T.run("#178: the warning is a dialog with explicit buttons, and its button is disabled while it is read", function()
 	Reset()
-	local shown, hidden
-	StaticPopupDialogs = {}
-	StaticPopup_Show = function(name) shown = name end
-	StaticPopup_Hide = function(name) hidden = name end
-	for _, id in ipairs({ "auto", "share", "proximity", "trp3others" }) do
-		shown, hidden = nil, nil
+	for _, id in ipairs({ "auto", "share", "proximity", "trp3others", "romance_adult" }) do
 		T.eq(Consent:Ask(id), "asked", id .. ": asked")
-		local key = "AZEROTHUNSPOKEN_CONSENT_" .. id:upper()
-		T.eq(shown, key, id .. ": the dialog is shown")
-		local d = StaticPopupDialogs[key]
-		T.ok(d ~= nil and d.text == NS:L("consent_" .. (id == "trp3others" and "trp3" or id) .. "_text"), id .. ": the whole warning is the dialog's text")
-		T.ok(d.button1 == NS:L("consent_turn_on") and d.button2 == NS:L("consent_cancel"), id .. ": explicit buttons")
-		-- OnShow disables the confirm button until the pause is over
-		local enabled = true
-		local self = { button1 = { Disable = function() enabled = false end, Enable = function() enabled = true end }, IsShown = function() return true end }
-		d.OnShow(self)
-		T.ok(not enabled, id .. ": the confirm button is disabled while the warning is read")
+		local d = Consent:Dialog()
+		T.ok(d:IsVisible(), id .. ": the dialog is shown")
+		local whole = NS:L("consent_" .. (id == "trp3others" and "trp3" or id) .. "_text")
+		T.eq(d.title:GetText() .. "\n\n" .. d.text:GetText(), whole, id .. ": the whole warning, its first line as the title")
+		T.ok(d.confirm:GetText() == NS:L("consent_turn_on") and d.cancel:GetText() == NS:L("consent_cancel"), id .. ": explicit buttons")
+		T.ok(not d.confirm:IsEnabled() and d.note:GetText() == NS:L("consent_note_wait"), id .. ": Turn on is disabled while the warning is read, and it says so")
+		d.confirm:Click()
+		T.ok(Consent:IsOpen(id), id .. ": a click inside the pause is ignored, the question stays open")
 		Pause()
-		T.ok(enabled, id .. ": and enabled after the pause")
-		-- an accept that comes too early counts for nothing
+		T.ok(d.confirm:IsEnabled() and d.note:GetText() == NS:L("consent_note_ready"), id .. ": and enabled after the pause")
 		Consent:Cancel(id)
-		T.eq(hidden, key, id .. ": withdrawing hides the dialog")
+		T.ok(not d:IsShown(), id .. ": withdrawing hides the dialog")
 		Consent:Ask(id)
-		d = StaticPopupDialogs[key]
-		d.OnAccept()
-		T.ok(Consent:IsOpen(id), id .. ": an accept inside the pause is ignored, the question stays open")
 		Pause()
-		d.OnAccept()
-		T.ok(not Consent:IsOpen(id), id .. ": an accept after the pause confirms")
+		d.confirm:Click()
+		T.ok(not Consent:IsOpen(id) and not d:IsShown(), id .. ": an accept after the pause confirms")
 		Consent:Reset()
 	end
 	T.ok(NS.db.output.autoPublicSay, "the automatic consent was given through its dialog")
-	StaticPopupDialogs, StaticPopup_Show, StaticPopup_Hide = nil, nil, nil
+	local dialog = Consent.Dialog
+	Consent.Dialog = function() return nil end
 	-- without a dialog the whole warning goes to chat
 	Reset()
 	SENT = {}
 	Consent:Ask("auto")
-	T.ok(T.sentContains(NS:L("consent_auto_text"):sub(1, 40)), "no StaticPopup: the warning is in chat")
+	T.ok(T.sentContains(NS:L("consent_auto_text"):sub(1, 40)), "no dialog: the warning is in chat")
+	Consent.Dialog = dialog
 	T.ok(NS:L("consent_auto_text"):find("CHARACTER", 1, true) and NS:L("consent_auto_text"):find("everyone nearby", 1, true),
 		"it says the lines are posted in the character's name and seen by everyone nearby")
 end)
@@ -243,8 +234,8 @@ T.run("#188: the guide explains the language, the private narrator, the keys, th
 	local last = Wizard:NumberOfPages()
 	for _ = 1, last - 1 do w.next:Click() end
 	text = PageTexts(w)
-	for _, k in ipairs({ "wiz_key_speak", "wiz_key_pause", "wiz_key_reroll", "wiz_key_npc" }) do
-		T.ok(text:find(NS:L(k), 1, true), "the last page lists the key: " .. k)
+	for _, part in ipairs(Wizard.TOUR) do
+		T.ok(text:find(NS:L("wiz_tour_" .. part.id), 1, true) and text:find(NS:L("wiz_tour_" .. part.id .. "_text"), 1, true), "the last page presents: " .. part.id)
 	end
 	T.ok(text:find("Keybindings", 1, true), "it says where to bind the keys")
 	T.ok(text:find("speak button", 1, true) and text:find("beside the narrator box", 1, true), "it says where the speak button is")
@@ -461,7 +452,7 @@ T.run("#181, #377: no window covers a proposal nor is covered by it: the narrato
 		Gateway:SetMode("CONFIRM_TO_SEND")
 		Gateway:Propose({ text = "Let us go.", form = "say", event = "muse", speaker = "character" }, { player = "Garrosh" }, {})
 		T.ok(frame:IsShown() and Gateway:GetPending() ~= nil, "a proposal waits in the box")
-		T.eq(frame:GetFrameStrata(), "FULLSCREEN_DIALOG", "the box is above every window while it carries a proposal")
+		T.eq(frame:GetFrameStrata(), "MEDIUM", "#375: with no window of the addon open a proposal is an ordinary element, under the game's menu, popups and map")
 		resting = resting or { Windows.Rect(frame) }
 		open()
 		T.ok(not Narrator.crowded and Narrator.avoiding, name .. ": the box moved")
@@ -497,7 +488,7 @@ T.run("#181: the wizard's test line is visible, above the wizard", function()
 	test:Click()
 	T.ok(frame:IsShown(), "the line is shown")
 	T.ok(not Overlap(frame, w), "and not under the wizard")
-	T.eq(frame:GetFrameStrata(), "FULLSCREEN_DIALOG", "above the windows while the test line is on")
+	T.eq(frame:GetFrameStrata(), Windows.STRATA, "in the layer of the windows while the test line is on")
 	T.eq(Gateway:GetPending(), nil, "a test line is no proposal")
 	-- when the line is gone the box is a plain HUD element again
 	Narrator:Clear()
@@ -515,7 +506,7 @@ T.run("#181: where nothing is free around the guide the box still goes on top, a
 	big:SetSize(900, 768)
 	Windows:Avoid()
 	T.ok(Narrator.crowded and not Narrator.docked, "no free place is reported: only the main window has a strip for the box")
-	T.eq(frame:GetFrameStrata(), "FULLSCREEN_DIALOG", "the box is above the window")
+	T.ok(frame:GetFrameStrata() == Windows.STRATA and not big:IsToplevel(), "the box is in the layer of the window, which a click does not raise over it")
 	big:SetSize(w, h)
 	big:Hide()
 	Gateway:Discard()

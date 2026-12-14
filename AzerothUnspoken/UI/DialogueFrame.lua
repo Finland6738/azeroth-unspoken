@@ -9,15 +9,15 @@
 -- Il disegno viene da NPCAlive:View(); qui non c'è logica di dialogo.
 -- #182: the window follows the window scale, its text size and opacity are in the settings panel, and each text sits
 -- under the one above (the line under the title, the answers under the line), so nothing overlaps at large sizes.
--- #183: the answers are numbered and have keys (NPC answer 1-3 in Bindings.xml); every button is 24 units high.
--- UI-ECO UI-4: the NEBULA look: a rounded Panel surface in the `bg` token (its opacity is the setting, never under the
--- narrator's floor), the label "addon ambient dialogue" as a Badge that is always there, the NPC's title in the
--- voice-npc token, the answers as FlatButtons (primary for "Listen", secondary for the answers), a fade-in from NS.Motion.
--- It still has no Esc (ADR 0020). Not tried in the client.
+-- #183: the answers are numbered and have keys (NPC answer 1-5 in Bindings.xml); the key bound to one is written at its right end.
+-- The look (UI-4, UI-AC4): a card of radius 12 in the `bg` token with a shadow (its opacity is the setting, never under the narrator's
+-- floor), the label "addon ambient dialogue" as a Badge that is always there, the NPC's accent bar and title in the voice-npc token, the
+-- answers as tonal buttons (W.WideButton: the words take the lines they need, #495), one filled button ("Listen"), a fade-in from
+-- NS.Motion. The words of the buttons follow the size of the text (#503). It still has no Esc (ADR 0020). Not tried in the client.
 -- ADR 0061 (active romance, step R2): after the neutral answers up to two flirt answers (NPCAlive marks them `romance`):
--- a FlatButton of the kind `romance` (the romance voice on the ring and the label), the heart of the icon sheet 6 units
--- before the centred label, numbered 4 and 5 (keys NPC answer 4-5) and a tooltip that says what it is. The window grows
--- by one button for each (five at most). `F.ROMANCE` tells Systems/Romance.lua that the frame can draw them.
+-- the kind `romance` (the romance voice on the ring and the label), the filled heart before the words, numbered 4 and 5 (keys NPC
+-- answer 4-5) and a tooltip that says what it is. The window grows by one button for each (five at most). `F.ROMANCE` tells
+-- Systems/Romance.lua that the frame can draw them.
 local ADDON, NS = ...
 local W = NS.Widgets
 local Theme, Motion = NS.Theme, NS.Motion
@@ -26,13 +26,12 @@ local Theme, Motion = NS.Theme, NS.Motion
 local F = NS:RegisterModule("dialogue")
 NS.DialogueFrame = F
 
-local WIDTH = 380
-local MARGIN = 8
+local WIDTH = 420
+local MARGIN = 12
 local OVERLAP_PAD = 6
 local CHECK_EVERY = 0.5
 local NPC_TOKEN = Theme.VOICE_TOKENS.npc   -- the NPC voice of the narrator (#186)
 local ROMANCE_TOKEN = Theme.VOICE_TOKENS.romance   -- ADR 0061
-local HEART = 14            -- the heart before a flirt answer's label
 F.ROMANCE = true            -- ADR 0061: this frame draws flirt answers (Systems/Romance.lua asks before offering them)
 F.MAX_BUTTONS = 5           -- three neutral answers and two flirt answers
 
@@ -45,6 +44,11 @@ local frame
 local lastView
 
 local function Cfg() return NS.db.ui.dialogue end
+
+-- the surface is as opaque as the setting says, never under the narrator's floor (text-1 keeps 4.5:1); the text is not faded
+local function Alpha() return math.max(NS.Narrator and NS.Narrator:Floor() or 0.6, 0.85 * Cfg().alpha) end
+-- a colour drawn straight on that surface: one that would not read over the world gives way to another (#499)
+local function Ink(token, minimum) return NS.Narrator and NS.Narrator:Ink(token, Alpha(), minimum) or "text-1" end
 
 local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
 
@@ -150,12 +154,6 @@ function F:GetPlacement() return self.placed end
 ---------------------------------------------------------------------------
 -- Disegno
 ---------------------------------------------------------------------------
--- the size of a text the player chose (#182), in the typeface of its font object now: it follows the font setting (#470)
-local function SetSize(fs, size, fontId)
-	local path, _, flags = fs:GetFont()
-	fs:SetFont(Theme.FontPath(fontId) or path or STANDARD_TEXT_FONT, size, flags or "")
-end
-
 local function Title(view)
 	local role = view.roleLabel or ""
 	local name = view.name and view.name ~= "" and (" · " .. view.name) or ""
@@ -163,33 +161,32 @@ local function Title(view)
 	return role .. name .. tag
 end
 
-local HEADER_H = 36   -- #183: room for a 24-unit close button and the Badge
-local BUTTON_H = 24
-
 -- from the top: the header, the title, the line, then the answers, each under the one above (#182)
 local function Layout(buttons)
 	frame.shownButtons = buttons
-	local y = HEADER_H + 6 + math.ceil(frame.title:GetStringHeight() or 14) + 6
-	if frame.text:IsShown() then y = y + math.ceil(frame.text:GetStringHeight() or 14) + 8 end
+	local head = math.max(frame.closeBtn:GetHeight(), frame.badge:GetHeight()) + 8
+	frame.header:SetHeight(head)
+	frame.title:SetPoint("TOPLEFT", MARGIN, -(head + 8))
+	local y = head + 8 + math.ceil(frame.title:GetStringHeight() or 14) + 6
+	if frame.text:IsShown() then y = y + math.ceil(frame.text:GetStringHeight() or 14) + 10 end
 	for _, b in ipairs(buttons) do
 		b:ClearAllPoints()
 		b:SetPoint("TOPLEFT", frame, "TOPLEFT", MARGIN, -y)
 		b:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -MARGIN, -y)
 		b:Show()
-		y = y + b:GetHeight() + 4
+		y = y + b:GetHeight() + 6
 	end
-	frame:SetHeight(y + MARGIN)
+	frame:SetHeight(y - 6 + MARGIN)
 end
 
--- #502: an answer is never cut: a long one takes the lines it needs and its button grows with them, so the words are there without
--- the mouse. The heart of a flirt answer keeps its room on the left, the same on the right.
-local function FitAnswer(b)
-	local room = WIDTH - 2 * MARGIN - 24 - (b.romance and 2 * (HEART + 6) or 0)
-	b.label:SetWidth(0)
-	local long = (b.label:GetStringWidth() or 0) > room
-	b.label:SetWordWrap(long)
-	if long then b.label:SetWidth(room) end
-	b:SetHeight(math.max(BUTTON_H, long and math.ceil(b.label:GetStringHeight() or 0) + 10 or 0))
+-- the key bound to an answer, at the right end of its button ("SHIFT-1" as the client writes it); nothing without one
+local function ShowKey(b, n)
+	local key = NS.Compat.SafeCall("GetBindingKey", "AZEROTHUNSPOKEN_ANSWER" .. n)
+	local words = type(key) == "string" and key ~= "" and (NS.Compat.SafeCall("GetBindingText", key) or key) or ""
+	b.key:SetText(type(words) == "string" and words or "")
+	local room = b.key:GetText() ~= "" and math.ceil(b.key:GetStringWidth() or 0) + 12 or 0
+	b:SetTrail(room > 0 and b.key or nil, room)
+	b.key:SetShown(room > 0)
 end
 
 local function HideAllButtons()
@@ -225,13 +222,13 @@ function F:Render(view)
 			local b = frame.choiceButtons[i]
 			if b then
 				-- #183: the number is the key that answers (NPC answer 1-5)
-				b:SetText(i .. ". " .. c.text)
+				b.label:SetText(i .. ". " .. c.text)
 				-- ADR 0061: a flirt answer: its kind, the heart, a tooltip that says what it is; a neutral one is plain
 				b.romance, b.moment = c.romance == true, c.moment
-				b:SetStyle(b.romance and "romance" or "secondary")
-				b.heart:SetShown(b.romance)
+				b:SetKind(b.romance and "romance" or "tonal")
+				Theme.Text(b.key, b.romance and ROMANCE_TOKEN or "on-secondary-container")
+				b:SetLead(b.romance and "favorite" or nil, true)
 				b.auTip = b.romance and b.tipFn or nil
-				FitAnswer(b)
 				b.choiceIndex = i
 				table.insert(buttons, b)
 			end
@@ -250,12 +247,19 @@ end
 function F:ApplySettings(skipLayout)
 	if not frame then return end
 	local cfg = Cfg()
-	SetSize(frame.text, cfg.fontSize, "Body")
-	SetSize(frame.title, cfg.fontSize, "BodyMedium")
-	-- the surface is as opaque as the setting says, never under the narrator's floor (text-1 keeps 4.5:1); the text is not faded
-	local alpha = math.max(NS.Narrator and NS.Narrator:Floor() or 0.6, 0.85 * cfg.alpha)
-	Theme.Tint(frame.bg, "bg", alpha)
-	Theme.Text(frame.title, NS.Narrator and NS.Narrator:Ink(NPC_TOKEN, alpha) or "text-1")
+	W.SetFontSize(frame.text, "Body", cfg.fontSize)
+	W.SetFontSize(frame.title, "BodyMedium", cfg.fontSize)
+	for _, b in ipairs(frame.choiceButtons) do
+		W.SetFontSize(b.key, "MonoSmall", math.max(12, cfg.fontSize - 1))
+		if b.choiceIndex then ShowKey(b, b.choiceIndex) end
+		b:SetTextSize(cfg.fontSize)
+	end
+	for _, b in ipairs({ frame.openBtn, frame.endBtn, frame.closeBtn }) do b:SetTextSize(cfg.fontSize) end
+	frame.badge:SetTextSize(math.max(12, math.min(16, cfg.fontSize - 1)))   -- beside the button: the two fit at every size
+	Theme.Tint(frame.bg, "bg", Alpha())
+	Theme.Text(frame.title, Ink(NPC_TOKEN))
+	Theme.Fill(frame.accent, Ink(NPC_TOKEN, 3))
+	frame.closeBtn:Paint()
 	frame:SetAlpha(1)
 	W.ApplyScale(frame)
 	if not skipLayout and frame:IsShown() and frame.shownButtons then
@@ -336,12 +340,12 @@ local function Build()
 	local header = CreateFrame("Frame", nil, frame)
 	header:SetPoint("TOPLEFT", 0, 0)
 	header:SetPoint("TOPRIGHT", 0, 0)
-	header:SetHeight(HEADER_H)
+	header:SetHeight(40)
 	header:EnableMouse(true)
 	header:RegisterForDrag("LeftButton")
 	local rule = header:CreateTexture(nil, "BORDER")
-	rule:SetPoint("BOTTOMLEFT", header, "BOTTOMLEFT", MARGIN + 4, 0)
-	rule:SetPoint("BOTTOMRIGHT", header, "BOTTOMRIGHT", -(MARGIN + 4), 0)
+	rule:SetPoint("BOTTOMLEFT", header, "BOTTOMLEFT", MARGIN, 0)
+	rule:SetPoint("BOTTOMRIGHT", header, "BOTTOMRIGHT", -MARGIN, 0)
 	Theme.Line(rule)
 	Theme.Fill(rule, "border")
 	header:SetScript("OnDragStart", function()
@@ -358,17 +362,18 @@ local function Build()
 	frame.header = header
 
 	frame.badge = W.Badge(header, NS:L("npc_badge"), "accent")
-	frame.badge:SetPoint("LEFT", header, "LEFT", MARGIN + 6, 0)
-	-- #183: a 24-unit target with a word, not a small "x"
-	local close = W.FlatButton(header, NS:L("npc_btn_close"), 64, BUTTON_H, function() NS.NPCAlive:Close("closed") end, "secondary")
-	close:SetPoint("RIGHT", -MARGIN, 0)
-	W.Tooltip(close, function() return NS:L("npc_tip_close") end)
+	frame.badge:SetPoint("LEFT", header, "LEFT", MARGIN, 0)
+	-- #183: a button with a word, not a small "x"
+	local close = W.Button(header, { text = NS:L("npc_btn_close"), kind = "text", height = W.HEIGHT.small, pad = 8,
+		onClick = function() NS.NPCAlive:Close("closed") end, tip = function() return NS:L("npc_tip_close") end })
+	close.inkOn = Ink
+	close:SetPoint("RIGHT", -MARGIN + 4, 0)
 	W.Tooltip(header, function() return NS:L("npc_badge_tip") end)
 	frame.closeBtn = close
 
 	frame.title = Theme.NewText(frame, "BodyMedium", NPC_TOKEN)
-	frame.title:SetPoint("TOPLEFT", MARGIN + 6, -(HEADER_H + 6))
-	frame.title:SetPoint("TOPRIGHT", -MARGIN, -(HEADER_H + 6))
+	frame.title:SetPoint("TOPLEFT", MARGIN, -48)
+	frame.title:SetWidth(WIDTH - 2 * MARGIN)
 	frame.title:SetJustifyH("LEFT")
 
 	-- the line under the title, whatever the size of the text (#182)
@@ -382,26 +387,23 @@ local function Build()
 	frame.choiceButtons = {}
 	for i = 1, F.MAX_BUTTONS do
 		local index = i
-		local b = W.FlatButton(frame, "", WIDTH - 2 * MARGIN, BUTTON_H, function()
+		local b = W.WideButton(frame, { width = WIDTH - 2 * MARGIN, height = W.HEIGHT.small, onClick = function()
 			local ok, why = NS.NPCAlive:Choose(index)
 			if not ok and why then NS.NPCAlive:Explain("npc_refused_", why) end
-		end, "secondary")
-		-- ADR 0061: the heart of a flirt answer, 6 units before the centred label (hidden on a neutral answer)
-		b.heart = W.Icon(b, "favorite", HEART, ROMANCE_TOKEN, "OVERLAY", true)
-		b.heart:SetPoint("RIGHT", b.label, "LEFT", -6, 0)
-		b.heart:Hide()
+		end })
+		b.key = W.Text(b, "MonoSmall", "on-secondary-container", "RIGHT")
 		b.tipFn = function() return F.FlirtTip(b) end
 		W.Tooltip(b, b.tipFn)
 		b.auTip = nil   -- a neutral answer has no tooltip
 		b:Hide()
 		frame.choiceButtons[i] = b
 	end
-	frame.openBtn = W.FlatButton(frame, "", WIDTH - 2 * MARGIN, BUTTON_H, function()
+	frame.openBtn = W.Button(frame, { kind = "filled", width = WIDTH - 2 * MARGIN, onClick = function()
 		local ok, why = NS.NPCAlive:Open()
 		if not ok and why then NS.NPCAlive:Explain("npc_refused_", why) end
-	end, "primary")
+	end })
 	frame.openBtn:Hide()
-	frame.endBtn = W.FlatButton(frame, "", WIDTH - 2 * MARGIN, BUTTON_H, function() NS.NPCAlive:Close("finished") end, "secondary")
+	frame.endBtn = W.Button(frame, { width = WIDTH - 2 * MARGIN, height = W.HEIGHT.small, onClick = function() NS.NPCAlive:Close("finished") end })
 	frame.endBtn:Hide()
 
 	-- controllo leggero ogni mezzo secondo: se una finestra di Blizzard si apre sotto la nostra, ci si sposta

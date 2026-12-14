@@ -25,7 +25,7 @@ W.BADGE_ALPHA = 0.16   -- the tone of a badge's pill over its opaque base, in ev
 -- label: it runs again when the mode changes)
 local function BadgeWords(label)
 	local f = label:GetParent()
-	local more = floor((Theme.TextScaleOf(f) - 1) * 12 + 0.5)   -- the larger text of the main window (#503)
+	local more = f.points and max(0, f.points - 12) or floor((Theme.TextScaleOf(f) - 1) * 12 + 0.5)   -- the larger text of the main window (#503)
 	if f.tone == "count" then
 		label:SetText(label.auWords or "")
 		f:SetSize(min(34 + 2 * more, max(16 + more, ceil(label:GetStringWidth() or 0) + 8)), 16 + more)
@@ -63,6 +63,12 @@ function W.Badge(parent, text, tone)
 		Theme.Tint(self.ring, t)
 		Theme.Text(self.label, count and "on-error" or t)
 		self.label.auToken, self.label.auWords = t, words or ""
+		BadgeWords(self.label)
+	end
+	---Words of a size of their own (the NPC dialogue's, #503).
+	function f:SetTextSize(points)
+		self.points = points
+		W.SetFontSize(self.label, "Th", points)
 		BadgeWords(self.label)
 	end
 	function f:SetRing(shown) self.ring:SetShown(shown == true) end
@@ -987,7 +993,11 @@ W.DIALOG = { pad = 24, gap = 8, guard = 0.4 }
 ---cancels. The keyboard starts on Confirm, and on Cancel when the answer loses data (`danger`): an Enter meant for the chat never
 ---deletes anything. Enter counts after 0.4 s, so the press that opened the question does not answer it. A fight cancels the
 ---question as Cancel does (#379; W.CatchKeys says what the keys do during one). `:Open()`, `:Close()`, `.card`. opts: width, area (the
----region the card is in the middle of, when it is not the whole window).
+---region the card is in the middle of, when it is not the whole window), free (over the game world, with no window under it: no veil,
+---and the clicks around the card go to the game).
+---A question that must be read first (a consent, #178): `icon` before the title, `delay` seconds during which Confirm cannot be pressed
+---(not with Enter either), `note` the words that say so and `ready` the ones after it; `expires` seconds and it closes as Cancel does. The
+---timers belong to one question: they never touch the next one (#448).
 ---@param parent? table
 ---@param name? string the global name (the client's Esc, in a fight)
 ---@param opts? { width?: number, area?: table }
@@ -1000,8 +1010,8 @@ function W.Dialog(parent, name, opts)
 	d:Hide()
 	d:SetAllPoints(host)
 	d:SetFrameStrata("DIALOG")
-	d:EnableMouse(true)   -- the veil swallows the clicks, and the wheel: the list under it does not scroll
-	d:EnableMouseWheel(true)
+	d:EnableMouse(not opts.free)   -- the veil swallows the clicks, and the wheel: the list under it does not scroll
+	d:EnableMouseWheel(not opts.free)
 	d:SetScript("OnMouseWheel", function() end)
 	-- the veil has the shape of the window, its title bar included; a frame of its own fades it in (the opacity of the scrim and a
 	-- SetAlpha on the same texture would be one value in the client)
@@ -1009,6 +1019,7 @@ function W.Dialog(parent, name, opts)
 	d.veil:SetAllPoints(d)
 	d.veil.fill = Theme.Slice(d.veil, "rr_fill_12", "scrim", "BACKGROUND")
 	d.veil.fill:SetAllPoints(host.chrome and host.chrome.fill or d)
+	d.veil.fill:SetShown(not opts.free)
 	d.card = CreateFrame("Frame", nil, d)
 	d.card:SetFrameLevel((d:GetFrameLevel() or 1) + 2)
 	d.card:SetSize(width, 200)
@@ -1018,10 +1029,14 @@ function W.Dialog(parent, name, opts)
 	d.title = W.Text(d.card, "title-large", "text-1")
 	d.title:SetPoint("TOPLEFT", d.card, "TOPLEFT", D.pad, -D.pad)
 	d.title:SetWidth(width - 2 * D.pad)
+	d.icon = W.Icon(d.card, "info", 24, "accent-text")
+	d.icon:SetPoint("TOPLEFT", d.card, "TOPLEFT", D.pad, -D.pad)
 	d.text = W.Text(d.card, "BodyLarge", "text-2")
 	d.text:SetPoint("TOPLEFT", d.title, "BOTTOMLEFT", 0, -16)
 	d.text:SetWidth(width - 2 * D.pad)
 	d.text:SetJustifyV("TOP")
+	d.note = W.Text(d.card, "body-small", "text-1")
+	d.note:SetPoint("TOPLEFT", d.text, "BOTTOMLEFT", 0, -16)
 	d.confirm = W.Button(d.card, { kind = "filled", height = W.HEIGHT.button, onClick = function() d:Answer(true) end })
 	d.confirm:SetPoint("BOTTOMRIGHT", d.card, "BOTTOMRIGHT", -D.pad, D.pad)
 	d.cancel = W.Button(d.card, { kind = "outlined", height = W.HEIGHT.button, onClick = function() d:Answer(false) end })
@@ -1043,24 +1058,49 @@ function W.Dialog(parent, name, opts)
 	function d:Close() self:Hide() end
 	function d:Ask(q)
 		W.StopTyping()
+		-- a question that replaces one still open: the old one was not answered
+		local before = self.question
+		self.question = nil
+		if before and before.onCancel then before.onCancel() end
 		self.question = q
 		self.title:SetText(q.title or "")
 		self.text:SetText(q.text or "")
 		self.confirm:SetText(q.confirm or "")
 		self.cancel:SetText(q.cancel or "")
 		self.confirm:SetKind(q.danger and "danger" or "filled")
-		Focus(not q.danger)
+		self.confirm:SetEnabled(not q.delay)
+		Focus(not q.danger and not q.delay)
+		self.icon:SetShown(q.icon ~= nil)
+		if q.icon then self.icon:SetIcon(q.icon) end
+		self.note:SetText(q.note or "")
 		-- two long answers (an Italian one) make the card wider, never go out of it
 		local room = max(width, 2 * D.pad + self.confirm:GetWidth() + D.gap + self.cancel:GetWidth())
 		self.card:SetWidth(room)
-		self.title:SetWidth(room - 2 * D.pad)
+		local lead = q.icon and 36 or 0
+		self.title:ClearAllPoints()
+		self.title:SetPoint("TOPLEFT", self.card, "TOPLEFT", D.pad + lead, -D.pad)
+		self.title:SetWidth(room - 2 * D.pad - lead)
+		self.text:ClearAllPoints()
+		self.text:SetPoint("TOPLEFT", self.title, "BOTTOMLEFT", -lead, -16)
 		self.text:SetWidth(room - 2 * D.pad)
+		self.note:SetWidth(room - 2 * D.pad)
 		self.card:SetHeight(2 * D.pad + ceil(self.title:GetStringHeight() or 18) + 16 + ceil(self.text:GetStringHeight() or 0) + 24
-			+ W.HEIGHT.button)
+			+ (q.note and 16 + ceil(self.note:GetStringHeight() or 12) or 0) + W.HEIGHT.button)
 		self:Open()
+		if q.delay then
+			NS.Compat.After(q.delay, function()
+				if self.question ~= q then return end   -- another question by now, or none
+				self.confirm:SetEnabled(true)
+				if q.ready then self.note:SetText(q.ready) end
+			end)
+		end
+		if q.expires then
+			NS.Compat.After(q.expires, function() if self.question == q then self:Answer(false) end end)
+		end
 	end
 	-- the answer: Confirm, Cancel, or Esc and any other way the dialog closes (cancel)
 	function d:Answer(yes)
+		if yes and not self.confirm:IsEnabled() then return end
 		local q = self.question
 		self.question = nil
 		self:Hide()
@@ -1074,7 +1114,7 @@ function W.Dialog(parent, name, opts)
 		self.question = nil
 		if q and q.onCancel then q.onCancel() end
 	end)
-	local function Move() Focus(not d.onConfirm) end
+	local function Move() Focus(not d.onConfirm and d.confirm:IsEnabled()) end
 	W.CatchKeys(d, {
 		ESCAPE = function() d:Answer(false) end,
 		ENTER = function()

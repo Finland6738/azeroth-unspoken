@@ -338,26 +338,40 @@ function Gateway:DisplayFor(p)
 	return sent
 end
 
--- passa al canale successivo tra quelli disponibili (per le proposte in attesa)
----Cambia il canale della proposta in attesa.
+---The channels a proposal can take now, in the order of the menu and of the key (#491).
+---@return string[]
+function Gateway:Channels()
+	local out = {}
+	for _, c in ipairs({ "SAY", "EMOTE", "PARTY", "RAID", "GUILD", "INSTANCE_CHAT" }) do
+		if self:ChannelAvailable(c) then out[#out + 1] = c end
+	end
+	return out
+end
+
+---Cambia il canale della proposta in attesa (il menu del riquadro): non invia nulla.
+---@param channel string
+---@return boolean ok
+---@return string? channel
+function Gateway:SetChannel(channel)
+	local p = self:GetPending()
+	if not p or not self:ChannelAvailable(channel) then return false end
+	p.channel = channel
+	p.display = self:DisplayFor(p)
+	self:Changed()
+	return true, channel
+end
+
+-- passa al canale successivo tra quelli disponibili (il tasto assegnato)
 ---@return boolean ok
 ---@return string? channel
 function Gateway:CycleChannel()
 	local p = self:GetPending()
 	if not p then return false end
-	local list = { "SAY", "EMOTE", "PARTY", "RAID", "GUILD", "INSTANCE_CHAT" }
-	local start = 1
-	for i, c in ipairs(list) do if c == p.channel then start = i end end
-	for step = 1, #list do
-		local c = list[((start - 1 + step) % #list) + 1]
-		if self:ChannelAvailable(c) then
-			p.channel = c
-			p.display = self:DisplayFor(p)
-			self:Changed()
-			return true, c
-		end
-	end
-	return false
+	local list = self:Channels()
+	if #list == 0 then return false end
+	local at = 0
+	for i, c in ipairs(list) do if c == p.channel then at = i end end
+	return self:SetChannel(list[at % #list + 1])
 end
 
 ---------------------------------------------------------------------------

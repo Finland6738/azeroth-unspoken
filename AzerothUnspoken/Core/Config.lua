@@ -46,6 +46,9 @@ Config.TEXT_SIZES = { "normal", "large", "larger" }   -- UI-AC3 (#503): the text
 -- UI-AC1 (owner, 2026-12-14): how the narrator box marks the voice (ui.narrator.voiceMark): the bar along the left edge, a
 -- small square beside the name, a large square beside the text, or a band as tall as the box
 Config.VOICE_MARKS = { "bar", "small", "large", "band" }
+-- UI-AC4 (#504): how the emote wheel is used (ui.wheel.mode): held on its key, the release plays (the default); or opened with one press,
+-- then a click or a number key
+Config.WHEEL_MODES = { "hold", "press" }
 
 -- Byte massimi di un messaggio, per canale: la fonte unica del Chat Gateway (che taglia) e del validatore
 -- (che segnala le frasi troppo lunghe). SendChatMessage accetta 255 byte. PRIVATE non è un canale: è il
@@ -111,7 +114,6 @@ Config.CHAT_LIMITS = {
 
 ---@class AUOutputSettings
 ---@field privateNarrator boolean riquadro del narratore (false: ripiego sulla chat locale)
----@field npcDialogues boolean
 ---@field autoPublicSay boolean secondo consenso per l'invio automatico
 
 ---@class AURelationSettings
@@ -171,7 +173,6 @@ Config.defaults = {
 	},
 	output = {
 		privateNarrator = true,
-		npcDialogues = true,
 		autoPublicSay = false,   -- secondo consenso, necessario oltre alla modalità AUTO_ONLY_IF_ALLOWED
 	},
 	-- Chat Gateway (GDD §7.7)
@@ -303,6 +304,7 @@ Config.defaults = {
 			labels = true,
 			deadZone = 30,
 			holdDelay = 0,
+			mode = "hold",
 			sounds = true,
 			active = "default",
 			sets = {
@@ -371,6 +373,7 @@ Config.rules = {
 	["ui.wheel.slices"] = { min = 4, max = 12, integer = true },
 	["ui.wheel.deadZone"] = { min = 16, max = 80, integer = true },
 	["ui.wheel.holdDelay"] = { min = 0, max = 0.5 },
+	["ui.wheel.mode"] = { enum = Config.WHEEL_MODES },
 	["pacing.globalCooldownSeconds"] = { min = 0, max = 3600 },
 	["pacing.recentPhraseWindow"] = { min = 1, max = 200, integer = true },
 	["pacing.inCombat"] = { enum = Config.COMBAT_SETTINGS },

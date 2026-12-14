@@ -3,14 +3,14 @@
 -- It reopens with /au wizard. Pages:
 --   1 welcome and language (a live sample of the narrator) · 2 preset · 3 intensity · 4 style · 5 modules
 --   6 Total RP 3 (only when it is installed) · 7 what may reach chat and a test of the narrator
---   8 keys, the speak button and where the settings are
+--   8 every key and what it opens, with the key bound to it now, and where the settings are (#489)
 -- The pages are built once, the first time they are shown, and every text is set again on each render, so a change of
 -- language is followed everywhere. UI-AC2: the widgets of Azeroth Accord's kit: the step indicator is a row of numbered W.Tabs
 -- under the title bar (it navigates; the status badge says "step n of N" in words), the language a W.ChoiceList, the other
 -- answers W.ChoiceCards: a radio mark for a choice of one, a switch for what is on or off (#493). Every text is a Theme font
 -- with a token (no W.Adopt). The defaults the guide states are read from Config.defaults, never written twice.
 -- It opens after PLAYER_ENTERING_WORLD, outside combat. A consent (automatic sending, reading others' Total RP 3)
--- is asked in a confirmation dialog, never by a second click (Core/Consent.lua). The shell is W.Window (#187), like
+-- is asked in a dialog over the guide, never by a second click (Core/Consent.lua); Esc cancels the question and the guide stays (#452). The shell is W.Window (#187), like
 -- every other window; Esc does what Skip does (#174). The text of a consent is in the 12-unit font (#182).
 -- Every page lays its blocks out top-down (#179): each block sits under the one above it, measured with
 -- GetStringHeight() (a card with Card:Fit()), and the window grows when a page needs more than HEIGHT. Buttons are as
@@ -124,10 +124,12 @@ pages[1] = { title = "wiz_step_language", build = function(p)
 	bar:SetPoint("TOPLEFT", 0, -12)
 	bar:SetPoint("BOTTOMLEFT", 0, 12)
 	NS.Theme.Fill(bar, NS.Theme.VOICE_TOKENS.narrator)
+	local mark = W.Icon(box, NS.Assets.VOICE_ICONS.narrator, 16, NS.Theme.VOICE_TOKENS.narrator, "ARTWORK", true)
 	local voice = NS.Theme.NewText(box, "BodyMedium", NS.Theme.VOICE_TOKENS.narrator)
-	voice:SetPoint("TOPLEFT", 14, -8)
+	voice:SetPoint("TOPLEFT", 34, -8)
+	mark:SetPoint("RIGHT", voice, "LEFT", -4, 0)
 	local sample = NS.Theme.NewText(box, "Body", NS.Theme.VOICE_TOKENS.narrator)
-	sample:SetPoint("TOPLEFT", 14, -28)
+	sample:SetPoint("TOPLEFT", voice, "BOTTOMLEFT", -20, -4)
 	sample:SetWidth(INNER - 28)
 	sample:SetJustifyH("LEFT")
 	local label = Text(p, -134, "label")
@@ -159,7 +161,7 @@ pages[1] = { title = "wiz_step_language", build = function(p)
 		listSync = false
 		note:SetText(NS:L("wiz_language_help"))
 		-- the sample box grows with a sample that takes a second line
-		local boxH = math.max(52, 28 + math.ceil(sample:GetStringHeight() or 14) + 10)
+		local boxH = math.max(52, 8 + math.ceil(voice:GetStringHeight() or 14) + 4 + math.ceil(sample:GetStringHeight() or 14) + 10)
 		box:SetHeight(boxH)
 		return Flow({ { intro, gap = 12 }, { box, gap = 12 }, { label, gap = 6 }, { list, gap = 8 }, { note } })
 	end
@@ -360,25 +362,80 @@ pages[7] = { title = "wiz_step_chat", build = function(p)
 	end
 end }
 
--- 8: keys, the speak button, the settings
-local KEYS = { "speak", "pause", "reroll", "npc" }
+-- 8: every key and what it opens (#489), with the key bound to it now; then the commands and the defaults. Each one has the icon it has in
+-- the rest of the addon; `keys`: its bindings (Bindings.xml)
+local TOUR = {
+	{ id = "speak", icon = "ink_pen", keys = { "SPEAK" } },
+	{ id = "proposal", icon = "edit", keys = { "REROLL", "EDIT", "DISCARD", "CHANNEL" } },
+	{ id = "pause", icon = "pause", keys = { "PAUSE" } },
+	{ id = "history", icon = "history", keys = { "HISTORY" } },
+	{ id = "npc", icon = "forum", keys = { "NPC", "ANSWER1", "ANSWER2", "ANSWER3", "ANSWER4", "ANSWER5" } },
+	{ id = "wheel", icon = "mood", keys = { "WHEEL", "WHEEL_NEXT" } },
+	{ id = "journal", icon = "history_edu", keys = { "JOURNAL" } },
+	{ id = "relations", icon = "handshake", keys = { "RELATIONS" } },
+	{ id = "soul", icon = "psychology", keys = { "SOUL" } },
+	{ id = "settings", icon = "settings", keys = { "SETTINGS" } },
+	{ id = "bard", icon = "music_note", keys = {} },   -- no key: it speaks by itself
+}
+Wizard.TOUR = TOUR
+
+-- the keys bound to a part of the addon, as the client writes them; "" without one
+local function KeysOf(part)
+	local out = {}
+	for _, name in ipairs(part.keys) do
+		local key = NS.Compat.SafeCall("GetBindingKey", "AZEROTHUNSPOKEN_" .. name)
+		if type(key) == "string" and key ~= "" then
+			out[#out + 1] = tostring(NS.Compat.SafeCall("GetBindingText", key) or key)
+		end
+	end
+	return table.concat(out, ", ")
+end
+
 pages[8] = { title = "wiz_step_keys", build = function(p)
 	local head = Head(p, "wiz_step_keys")
-	local keys = Text(p, -30)
-	local where = Text(p, -140)
+	local intro = Text(p, -30)
+	local cells, half = {}, (INNER - 16) / 2
+	for i, part in ipairs(TOUR) do
+		local c = CreateFrame("Frame", nil, p)
+		c:SetSize(half, 48)
+		c.icon = W.Icon(c, part.icon, 20, "accent-text", "ARTWORK")
+		c.icon:SetPoint("TOPLEFT", c, "TOPLEFT", 0, 0)
+		c.name = W.Text(c, "BodyMedium", "text-1")
+		c.name:SetPoint("TOPLEFT", c, "TOPLEFT", 28, -1)
+		c.name:SetWidth(half - 28)
+		c.sub = W.Text(c, "Small", "text-2")
+		c.sub:SetPoint("TOPLEFT", c.name, "BOTTOMLEFT", 0, -2)
+		c.sub:SetWidth(half - 28)
+		cells[i] = c
+	end
+	p.cells = cells
+	local where = Text(p, -140, "small")
 	local defaults = Text(p, -214, "small")
 	local bind = W.Button(p, { height = W.HEIGHT.small, compact = true, icon = "keyboard", onClick = function() Wizard:OpenKeyBindings() end })
 	local options = W.Button(p, { height = W.HEIGHT.small, compact = true, icon = "settings", onClick = function() if NS.OpenSettings then NS.OpenSettings() end end })
 	return function()
 		head()
-		local lines = { NS:L("wiz_keys_intro") }
-		for _, k in ipairs(KEYS) do table.insert(lines, NS:L("wiz_key_" .. k)) end
-		keys:SetText(table.concat(lines, "\n"))
-		where:SetText(NS:L("wiz_where", Words(Defaults().ui.showButton)))
+		intro:SetText(NS:L("wiz_keys_intro"))
+		local rows = { { intro, gap = 12 } }
+		for i, c in ipairs(cells) do
+			local part = TOUR[i]
+			local key = KeysOf(part)
+			c.name:SetText(NS:L("wiz_tour_" .. part.id) .. (key ~= "" and "   " .. W.Hex("accent-text") .. key .. "|r" or ""))
+			c.sub:SetText(NS:L("wiz_tour_" .. part.id .. "_text"))
+			c:SetHeight(1 + math.ceil(c.name:GetStringHeight() or 14) + 2 + math.ceil(c.sub:GetStringHeight() or 12))
+			local row = math.floor((i - 1) / 2) + 2
+			rows[row] = rows[row] or { sep = 16, gap = 8 }
+			table.insert(rows[row], c)
+		end
+		where:SetText(NS:L("wiz_where"))
 		defaults:SetText(Wizard:DefaultsLine())
 		bind:SetText(NS:L("wiz_open_bindings"))
 		options:SetText(NS:L("wiz_open_settings"))
-		return Flow({ { keys, gap = 12 }, { where, gap = 10 }, { defaults, gap = 12 }, { bind, options, sep = 8 } })
+		rows[#rows].gap = 12
+		table.insert(rows, { where, gap = 6 })
+		table.insert(rows, { defaults, gap = 12 })
+		table.insert(rows, { bind, options, sep = 8 })
+		return Flow(rows)
 	end
 end }
 

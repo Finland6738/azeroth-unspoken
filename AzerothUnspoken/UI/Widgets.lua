@@ -112,6 +112,24 @@ function W.IsCut(fs)
 	return fs:IsTruncated() == true
 end
 
+---A text at a size of its own (the narrator's, the NPC dialogue's, #182), in the typeface its font id has now: the caller asks again when
+---the font setting changes (#470).
+---@param fs table a FontString, an EditBox or a ScrollingMessageFrame
+---@param fontId string
+---@param points number
+function W.SetFontSize(fs, fontId, points)
+	local path, _, flags = fs:GetFont()
+	fs:SetFont(Theme.FontPath(fontId) or path or STANDARD_TEXT_FONT, points, flags or "")
+end
+
+---The height of a control whose words are `points` high: `least` (32) until they need more.
+---@param points number
+---@param least? number
+---@return number
+function W.ControlHeight(points, least)
+	return max(least or 32, ceil(points * 1.25) + 14)
+end
+
 -- The picture of a result line, by its tone: done, careful and wrong are not told by the colour alone.
 W.TONE_ICONS = { ok = "check_circle", warn = "warning", err = "error" }
 
@@ -277,9 +295,11 @@ end
 
 ---A button. opts: text, kind (W.BUTTON_KINDS, "tonal"), icon (an icon of the atlas before the label), width (without it the
 ---button fits its text; with it the button is at least that wide), height (36; 40 in a dialog, 32 in a row), compact (12 at
----each side, for a button in a row), tip (a text or a function), onClick(self, button).
+---each side, for a button in a row), pad (the room at each side, instead of the kind's), tip (a text or a function), onClick(self, button).
 ---`:SetText`, `:GetText`, `:SetKind(kind)`, `:SetEnabled(on)`, `:SetFocused(on)` (the keyboard's button of a dialog: a ring
 ---around it, not a colour only), `:Fit()`. A longer label always makes the button wider: it is never cut.
+---`:SetTextSize(points)`: a label of that size, in a button that grows with it (#503: the narrator box and the NPC dialogue have a text
+---size of their own); the caller asks again when the font setting changes.
 ---`b.inkOn(token, minimum)`, when the caller sets it, gives the colour really used by a button without a fill: the narrator's
 ---translucent box replaces one that would not read over the world behind it (#499).
 ---@param parent table
@@ -303,6 +323,7 @@ function W.Button(parent, opts)
 	if opts.icon then b.icon = W.Icon(b, opts.icon, iconSize) end
 
 	local function pads(self)
+		if opts.pad then return opts.pad, opts.pad end
 		if opts.compact then return 12, 12 end
 		local pad = W.BUTTON_KINDS[self.variant].pad
 		return self.icon and min(pad, 16) or pad, pad
@@ -317,7 +338,12 @@ function W.Button(parent, opts)
 			self.icon:ClearAllPoints()
 			self.icon:SetPoint("RIGHT", self.label, "LEFT", -iconGap, 0)
 		end
-		self:SetWidth(max(opts.width or (opts.compact and 32 or 64), lead + extra + width_(self) + trail))
+		self:SetWidth(max(opts.width or ((opts.compact or opts.pad) and 32 or 64), lead + extra + width_(self) + trail))
+	end
+	function b:SetTextSize(points)
+		W.SetFontSize(self.label, "Button", points)
+		self:SetHeight(W.ControlHeight(points, height))
+		self:Fit()
 	end
 	function b:Paint()
 		local k = W.BUTTON_KINDS[self.variant]
@@ -384,23 +410,59 @@ function W.Button(parent, opts)
 	return b
 end
 
--- The names of the first kit, for the pieces that UI-AC4 rebuilds (the narrator's bar, the NPC dialogue, the romance popup).
-local OLD_KINDS = { primary = "filled", secondary = "tonal", ghost = "quiet" }
-
----The old call of W.Button, with a width the caller sets (`W.FitButton`, or its own layout).
+---A button as wide as its column, for an answer or a choice in words (the NPC dialogue, the options of the romance popup): the words start
+---at its left and take the lines they need, and the button grows with them (#495, #502: an answer is never cut). A W.Button with, besides its
+---opts: width (required), height (the least). `:SetLead(icon, filled)` puts an icon before the words (nil: none), `:SetTrail(region, room)`
+---keeps `room` points for a region of the caller at the right end; `:Resize(width)`.
 ---@param parent table
----@param text? string
----@param width number
----@param height? number
----@param onClick? fun(self: table, button: string)
----@param kind? string
+---@param opts table
 ---@return table button
-function W.FlatButton(parent, text, width, height, onClick, kind)
-	local b = W.Button(parent, { height = height or 24, kind = OLD_KINDS[kind or "secondary"] or kind, onClick = onClick, compact = true })
-	function b:Fit() end   -- as wide as the caller says
-	function b:SetStyle(k) self:SetKind(OLD_KINDS[k] or k) end
-	b.label:SetText(text or "")
-	b:SetWidth(width)
+function W.WideButton(parent, opts)
+	local least, pad, icon = opts.height or W.HEIGHT.dense, 16, 18
+	local b = W.Button(parent, { kind = opts.kind, height = least, width = opts.width, onClick = opts.onClick, tip = opts.tip })
+	b.label:SetJustifyH("LEFT")
+	b.label:SetWordWrap(true)
+	b.lead = W.Icon(b, "chat", icon, "text-1")
+	b.lead:SetPoint("LEFT", b, "LEFT", pad, 0)
+	b.lead:Hide()
+	local paint = b.Paint
+	function b:Paint()
+		paint(self)
+		Theme.Tint(self.lead, W.BUTTON_KINDS[self.variant].ink)
+	end
+	function b:Fit()
+		local left = pad + (self.lead:IsShown() and icon + 8 or 0)
+		local right = pad + (self.trailRoom or 0)
+		self.label:ClearAllPoints()
+		self.label:SetPoint("LEFT", self, "LEFT", left, 0)
+		self.label:SetWidth(max((self.auWidth or opts.width) - left - right, 1))
+		self:SetHeight(max(least, ceil(self.label:GetStringHeight() or 0) + 16))
+	end
+	function b:SetTextSize(points)
+		W.SetFontSize(self.label, "Button", points)
+		self:Fit()
+	end
+	function b:SetLead(name, filled)
+		if name then self.lead:SetIcon(name, filled) end
+		self.lead:SetShown(name ~= nil)
+		self:Fit()
+	end
+	function b:SetTrail(region, room)
+		self.trailRoom = region and room or nil
+		if region then
+			region:ClearAllPoints()
+			region:SetPoint("RIGHT", self, "RIGHT", -pad, 0)
+		end
+		self:Fit()
+	end
+	function b:Resize(width)
+		self.auWidth = width
+		self:SetWidth(width)
+		self:Fit()
+	end
+	b:SetWidth(opts.width)
+	b:SetText(opts.text)
+	b:Paint()
 	return b
 end
 
@@ -436,28 +498,33 @@ function W.IconButton(parent, opts)
 	return b
 end
 
----A button as wide as its label (#180), between `least` and `most` units, with `pad` around it (24 by default). A label wider than
----`most` is cut and the tooltip has it whole: only for the buttons of the romance popup (UI-AC4 rebuilds
----it). A W.Button fits itself and is never cut.
----@param b table a button made by W.FlatButton
----@param least number
----@param most number
----@param pad? number
----@return number width
-function W.FitButton(b, least, most, pad)
-	local want = width_(b) + (pad or 24)
-	local width = max(least, min(most, want))
-	b:SetWidth(width)
-	b.auClipped = want > most
-	b.label:SetWidth(b.auClipped and width - 8 or 0)
-	if b.auClipped and not b.auTipSet then
-		b.auTipSet = true
-		b:HookScript("OnEnter", function(self)
-			if self.auClipped and not self.auTip then W.ShowTip(self, self.label:GetText() or "") end
-		end)
-		b:HookScript("OnLeave", function(self) if self.auClipped and not self.auTip then W.HideTip() end end)
+---Places the shown `buttons` of a bar from its right end to the left, the main one first, and `lead` (a menu) at its left end. What does not
+---fit in `room` goes on a row above, so nothing is over anything else or cut, whatever the language and the size of the text (#468,
+---#503). Returns the height it takes, which the bar gets.
+---@param bar table
+---@param room number
+---@param buttons table[]
+---@param lead? table
+---@return number height
+function W.FlowEnd(bar, room, buttons, lead)
+	local gap, h, x, row = 6, 0, 0, 0
+	for _, b in ipairs(buttons) do if b:IsShown() then h = max(h, b:GetHeight()) end end
+	for _, b in ipairs(buttons) do
+		if b:IsShown() then
+			if x > 0 and x + b:GetWidth() > room then x, row = 0, row + 1 end
+			b:ClearAllPoints()
+			b:SetPoint("BOTTOMRIGHT", bar, "BOTTOMRIGHT", -x, row * (h + gap))
+			x = x + b:GetWidth() + gap
+		end
 	end
-	return width
+	if lead then
+		if x + lead:GetWidth() > room then row = row + 1 end
+		lead:ClearAllPoints()
+		lead:SetPoint("BOTTOMLEFT", bar, "BOTTOMLEFT", 0, row * (h + gap))
+	end
+	local height = (row + 1) * h + row * gap
+	bar:SetHeight(height)
+	return height
 end
 
 ---Places `items` (frames that have a width) left to right inside `width`, a new line when the next one does not fit. Lines are
@@ -802,6 +869,7 @@ function W.ResetPositions()
 		end
 		f.auMoved, f.auPlaced = nil, true
 	end
+	if NS.DialogueFrame then NS.DialogueFrame:ResetPosition() end   -- #454: the NPC dialogue is one of them
 	if NS.Windows and NS.Windows.Avoid then NS.Windows:Avoid() end
 end
 

@@ -646,9 +646,10 @@ end
 
 ---A choice of one among many, or of long words (#491: every value is one click away, forwards and backwards): a field 32 high that
 ---shows the chosen text and opens the menu. choices = { { id, text, note?, disabled? } }. opts: width, choices, value, onSelect(id),
----hint (shown while nothing is chosen), filter (a field to type in, over a long list: its hint), tip.
+---hint (shown while nothing is chosen), filter (a field to type in, over a long list: its hint), tip, fit (as wide as what it shows, for a
+---toolbar; a choice with `short` shows that while closed: "/s" for "/say").
 ---`:SetChoices(list)`, `:Select(id)` (silent: a redraw), `:Choose(id)` (as a click in the menu), `:Selected()`, `:GetText()`, `:Open()`,
----`:Close()`, `:IsOpen()`, `:SetEnabled(on)`, `:SetHint(text)`.
+---`:Close()`, `:IsOpen()`, `:SetEnabled(on)`, `:SetHint(text)`, `:SetTextSize(points)` as W.Button.
 ---@param parent table
 ---@param opts? table
 ---@return table select
@@ -659,11 +660,11 @@ function W.Select(parent, opts)
 	Box(sel)
 	sel.over = W.StateLayer(sel, "text-1", { fade = false })
 	sel.label = W.Text(sel, "Body", "text-1")
-	sel.label:SetPoint("LEFT", sel, "LEFT", 12, 0)
-	sel.label:SetPoint("RIGHT", sel, "RIGHT", -32, 0)
+	sel.label:SetPoint("LEFT", sel, "LEFT", opts.fit and 10 or 12, 0)
+	if not opts.fit then sel.label:SetPoint("RIGHT", sel, "RIGHT", -32, 0) end
 	if sel.label.SetWordWrap then sel.label:SetWordWrap(false) end
 	sel.arrow = W.Icon(sel, "chevron_right", 18, "text-2")
-	sel.arrow:SetPoint("RIGHT", sel, "RIGHT", -8, 0)
+	sel.arrow:SetPoint("RIGHT", sel, "RIGHT", opts.fit and -4 or -8, 0)
 	Motion.Rotate(sel.arrow, -math.pi / 2, 0)   -- the chevron of the atlas points right: down while closed
 	sel.choices = {}
 
@@ -673,7 +674,8 @@ function W.Select(parent, opts)
 	local function Paint()
 		local c = sel.value ~= nil and ChoiceOf(sel.value) or nil
 		local off = not sel:IsEnabled()
-		sel.label:SetText(c and c.text or opts.hint or "")
+		sel.label:SetText(c and (opts.fit and c.short or c.text) or opts.hint or "")
+		if opts.fit then sel:SetWidth(10 + ceil(sel.label:GetStringWidth() or 0) + 6 + sel.arrow:GetWidth()) end
 		Theme.Text(sel.label, (c or off) and "text-1" or "text-3")
 		sel.label:SetAlpha(off and W.DISABLED_ALPHA or 1)
 		Theme.Tint(sel.arrow, off and "text-1" or "text-2", off and W.DISABLED_ALPHA or nil)
@@ -681,6 +683,12 @@ function W.Select(parent, opts)
 		W.SetState(sel.over, W.StateOf(sel))
 	end
 	function sel:IsOpen() return Menu.Owner() == self end
+	function sel:SetTextSize(points)
+		W.SetFontSize(self.label, "Body", points)
+		self:SetHeight(W.ControlHeight(points))
+		self.arrow:SetSize(max(18, points + 4), max(18, points + 4))
+		Paint()
+	end
 	function sel:GetText() return self.label:GetText() end
 	function sel:Selected() return self.value end
 	function sel:SetHint(text)
