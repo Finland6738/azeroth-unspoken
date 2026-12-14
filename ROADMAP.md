@@ -93,7 +93,7 @@ UI-AC0 (docs only) is done. UI-AC1 starts after release 0.3.5.
 | **FX-8 Arcs, sharing and commands** | #387 B-34, #428 B-55, #415 B-48, #417 B-49, #456 B-69, #462 B-72, #477 M-07 | done (#548) |
 | **FX-9 Three UI bugs before the waves** | Moved here from UI-AC4 (owner, 2026-12-12), one PR each: #373 B-27 (the emote wheel), #367 B-24 (Enter in the first-run guide), #379 B-30 (the keyboard in combat) | done (#550, #551, #552) |
 | **Waves W32–W35** | One wave per session, in the order of `docs/content/WAVES.md`, after FX-9 (never while an FX step is open) | Done: W32 (the hunter), W33 (the priest), W34 (the rogue) and W35 (the warlock). Next: release 0.3.5 |
-| **Release 0.3.5** | The release PR (every `.toc`, CHANGELOG `[0.3.5]` with the "Upgrading from 0.3.4" notes for the LANG install, README status) and the GitHub release. Release PR open; waits for the owner's go; smoke test recommended (the install changed with LANG). | Sonnet · medium |
+| **Release 0.3.5** | The release PR (every `.toc`, CHANGELOG `[0.3.5]` with the "Upgrading from 0.3.4" notes for the LANG install, README status) and the GitHub release. Done: #559, published on 2026-12-14 as v0.3.5; the smoke test in the client is still to do (the install changed with LANG, #530). | Sonnet · medium |
 
 #### M7 Accord interface
 
