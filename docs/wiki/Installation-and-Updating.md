@@ -10,10 +10,10 @@ This page explains how to install Azeroth Unspoken, how to check that it loaded,
 
 ## Download
 
-The latest release is **0.3.5**, a development preview like the ones before it: each language is one folder, the content waves W23 to W35 are in, the findings of the review of 2026-12-06 are fixed in part, and the lines are still growing wave by wave. It has not been played through in game yet. To get it:
+The latest release is **0.3.6**, a development preview like the ones before it: the interface is new (one main window, three themes), the hunter has its own lines (wave W36), and the lines are still growing wave by wave. It has not been played through in game yet. To get it:
 
 1. Open the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases).
-2. Under the latest release, download **`AzerothUnspoken-<version>.zip`** (for example `AzerothUnspoken-0.3.5.zip`). It holds only the addon folders.
+2. Under the latest release, download **`AzerothUnspoken-<version>.zip`** (for example `AzerothUnspoken-0.3.6.zip`). It holds only the addon folders.
 3. Unzip the file somewhere on your computer, for example on your desktop.
 
 To try the newest lines before the next release, download the repository itself instead: open the [GitHub repository](https://github.com/Finland6738/azeroth-unspoken), click the green **Code** button, then **Download ZIP**. Only the `AzerothUnspoken` folders inside it go into the game.
@@ -22,7 +22,7 @@ To try the newest lines before the next release, download the repository itself 
 
 > **Note.** These are the folders of 0.3.5 and later. To update from 0.3.4 or earlier, read [Upgrading from 0.3.4 or earlier](#upgrading-from-034-or-earlier) first.
 
-1. Close the game, or stay on the character selection screen.
+1. Close the game completely (a new version may bring new files, which the client finds only when it starts).
 2. Open your game folder and go to `<WoW>\_forever_\Interface\AddOns`. Here `<WoW>` stands for the folder where World of Warcraft is installed on your computer. If the `AddOns` folder does not exist, create it.
 3. From the unzipped download, copy **every folder whose name starts with `AzerothUnspoken`** into `AddOns`. The addon is one download made of several folders, and it needs all of them:
    - **`AzerothUnspoken`**: the addon itself;
