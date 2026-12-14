@@ -3832,7 +3832,7 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 		"comincia una frase col tono di un'aula che non esiste più, ne perde la fine, e aspetta educatamente che torni.",
 	},
 	["cls.mage.muse.w37.ember.022"] = {
-		"Nani, umani e gnomi fanno una sola Alleanza e tre opinioni su a cosa serva un mago. I kaldorei ne hanno una quarta: a niente.",
+		"Nell'Alleanza hanno tutti un'opinione su a che cosa serva un mago. Quella dei kaldorei è breve: a niente.",
 		"I kaldorei combattono volentieri accanto a un mago, e ogni tanto controllano, come si fa con una pentola lasciata sul fuoco.",
 	},
 	["cls.mage.muse.w37.ember.023"] = {
@@ -3840,16 +3840,28 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 		"ripassa un discorsetto su quanto la magia sia sicurissima, nel tono che si riserva agli elfi della notte, e ne taglia la seconda metà.",
 	},
 	["cls.mage.muse.w37.ember.024"] = {
-		"Gli orchi si ricordano chi promise loro il potere, l'ultima volta. Quando si siede un mago, cercano la porta. La cercherei anch'io.",
-		"Nell'Orda i maghi sono rari. Gli orchi con la magia si sono scottati, i tauren non l'hanno mai voluta. Restano i troll, i morti e la pazienza.",
+		"Prima di parlarmi, i vecchi orchi mi guardano le maniche in cerca di fel. Io le allungo. Il diritto di guardare l'hanno pagato.",
+		"Agli orchi il potere l'hanno messo in mano una volta, ed è costato un mondo. Quando ne cerco, guardo chi lo regge dall'altro capo.",
 	},
 	["cls.mage.muse.w37.ember.025"] = {
 		"Nell'Orda a un mago danno un posto largo e un benvenuto breve. Porta qualcosa di utile.",
-		"Vuoi la fiducia di un orco? Porta secchi. A braccia.",
+		"Nell'Orda la fiducia si guadagna a secchi. Portati. A braccia.",
 	},
 	["cls.mage.muse.w37.ember.026"] = {
 		"tiene le mani bene in vista, una cortesia che nell'Orda conviene avere: dei warlock ci si ricorda bene.",
-		"parla adagio e mostra i palmi vuoti, come un mago impara a fare in mezzo agli orchi.",
+		"parla adagio e mostra i palmi vuoti, come un mago impara a fare in mezzo ai veterani dell'Orda.",
+	},
+	["cls.mage.muse.w37.ember.027"] = {
+		"sfiora la terra con due dita: una piccola cortesia verso spiriti che l'arcano in mano a un orco non l'avevano chiesto.",
+		"dice «arcano, non fel», col tono paziente di una risposta già data molte volte.",
+	},
+	["cls.mage.muse.w37.ember.028"] = {
+		"No, la stregoneria non c'entra. No, nessun demone. Sì, ne ho la certezza. Sì, guarda pure dietro di me.",
+		"Il braccio per l'ascia ce l'ho ancora, grazie. Ho trovato qualcosa che arriva più lontano.",
+	},
+	["cls.mage.muse.w37.ember.029"] = {
+		"I vecchi guerrieri i maghi se li ricordano dall'altra parte del campo. Mi raccontano dove cadeva il fuoco e poi, per onestà, che la mira era buona.",
+		"So canti da tamburo sulle asce, sui lupi, sui capi caduti. Sugli incantesimi, nessuno. Datemi tempo.",
 	},
 	["cls.mage.muse.w37.error.001"] = {
 		"Prova ad avere ragione a cena, ad alta voce, sul conto di un altro. Poi vedi chi ti passa il sale.",
@@ -6465,10 +6477,6 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 		"Me lo figuro lassù, il mago solitario, che prova un saluto nel caso qualcuno bussi.",
 		"Quarant'anni di gente che cambia strada. A un certo punto avrà pur comprato dei biscotti migliori.",
 	},
-	["cls.mage.muse.w37.tower.018"] = {
-		"alza una mano verso una finestra altissima che non c'è, e saluta, nel caso non l'abbia mai fatto nessuno.",
-		"fa ciao al vuoto, con un certo pudore, come si potrebbe salutare un mago che tutta la valle evita.",
-	},
 	["cls.mage.muse.w37.tower.019"] = {
 		"Le torri vuote non le deruba nessuno. I ragazzi arrivano alla porta e si ricordano di una commissione.",
 		"Luce nella torre o niente luce nella torre? C'è chi in paese discute su cosa sia peggio.",
@@ -6490,14 +6498,6 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 	["cls.mage.muse.w37.tower.023"] = {
 		"Gli alti elfi, ho sentito, avvertono la mancanza della magia come uno scalino che non c'è: ogni volta, nello stesso punto.",
 		"Perduta la loro grande fonte di magia, certi alti elfi si ammalarono per la mancanza. Lì ho dovuto interrompere la lettura.",
-	},
-	["cls.mage.muse.w37.tower.024"] = {
-		"Offri magia a un alto elfo. Misura quanto ci mette a dire no, grazie.",
-		"Attenzione a scherzare sulla magia con un alto elfo. A certi tavoli non si scherza nemmeno sulla birra.",
-	},
-	["cls.mage.muse.w37.tower.025"] = {
-		"accenna agli alti elfi e alla loro sete con molta delicatezza, come si parla di un parente che beve.",
-		"mormora qualcosa di certi elfi rimasti troppo a lungo senza magia, e si guarda per un po' i palmi aperti.",
 	},
 	["cls.mage.muse.w37.tower.026"] = {
 		"Kel'Thuzad aveva dei colleghi. Qualcuno gli sarà pur stato accanto a cena, e l'avrà trovato stanco. È a quel qualcuno che penso.",

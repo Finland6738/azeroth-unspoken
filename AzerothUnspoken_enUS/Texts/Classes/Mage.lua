@@ -3832,7 +3832,7 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 		"begins a sentence in the tone of some long-gone classroom, loses the end of it, and waits politely for it to come back.",
 	},
 	["cls.mage.muse.w37.ember.022"] = {
-		"Dwarves, humans and gnomes make one Alliance and three opinions on what a mage is for. The kaldorei hold a fourth: nothing.",
+		"Everybody in the Alliance has an opinion on what a mage is for. The kaldorei keep theirs short: nothing.",
 		"The kaldorei will fight beside a mage, and look in from time to time, as one does with a pot left on the boil.",
 	},
 	["cls.mage.muse.w37.ember.023"] = {
@@ -3840,16 +3840,28 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 		"rehearses a short speech on why magic is perfectly safe, in the tone one saves for night elves, and cuts the second half.",
 	},
 	["cls.mage.muse.w37.ember.024"] = {
-		"Orcs remember who promised them power the last time. When a mage sits down, they look for the door. I'd look for it too.",
-		"Mages are rare in the Horde. Orcs were burned by magic, tauren never wanted it. That leaves trolls, the dead, and patience.",
+		"Old orcs check my sleeves for fel before they'll talk to me. I hold them out. They've paid for the right to look.",
+		"Orcs were handed power once, and it cost them a world. When I reach for any, I look at who's holding the other end.",
 	},
 	["cls.mage.muse.w37.ember.025"] = {
 		"In the Horde a mage gets a wide seat and a short welcome. Bring something useful.",
-		"Want an orc's trust? Carry buckets. By hand.",
+		"In the Horde, trust is earned by the bucket. Carried. By hand.",
 	},
 	["cls.mage.muse.w37.ember.026"] = {
 		"keeps both hands in plain view, a courtesy worth having in the Horde, where warlocks are well remembered.",
-		"speaks slowly and shows empty palms, the way a mage learns to among orcs.",
+		"speaks slowly and shows empty palms, the way a mage learns to among the Horde's old soldiers.",
+	},
+	["cls.mage.muse.w37.ember.027"] = {
+		"touches two fingers to the ground, a small courtesy to spirits who never asked for an orc mage.",
+		"says 'arcane, not fel' in the patient tone of an answer given many times.",
+	},
+	["cls.mage.muse.w37.ember.028"] = {
+		"No, not a warlock. No, there's no demon. Yes, I'm sure. Yes, you may look behind me.",
+		"My axe arm is fine, thank you. I found something with a longer reach.",
+	},
+	["cls.mage.muse.w37.ember.029"] = {
+		"Old warriors remember mages from the other side of the field. They tell me where the fire fell and then, to be fair, that it was well aimed.",
+		"I know drum songs about axes, about wolves, about dead chieftains. None about a spell. Give me time.",
 	},
 	["cls.mage.muse.w37.error.001"] = {
 		"Be right at supper, out loud, about somebody else's sum. Then see who passes you the salt.",
@@ -6465,10 +6477,6 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 		"I picture that lonely wizard up there, practicing a greeting in case somebody knocks.",
 		"Forty years of people crossing the road. Surely at some point he bought better biscuits.",
 	},
-	["cls.mage.muse.w37.tower.018"] = {
-		"lifts a hand toward some very high window that isn't there, in greeting, in case nobody ever has.",
-		"waves at nothing, rather shyly, the way one might wave to a wizard the whole valley avoids.",
-	},
 	["cls.mage.muse.w37.tower.019"] = {
 		"Empty towers never get robbed. Boys get as far as the door and remember a chore.",
 		"Light in the tower, or no light in the tower? I've heard villagers argue over which is worse.",
@@ -6490,14 +6498,6 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 	["cls.mage.muse.w37.tower.023"] = {
 		"The high elves, I've heard, feel the lack of magic like a missing stair: every time, in the same place.",
 		"When their great fountain of magic was lost, some high elves fell ill for want of it. I had to stop reading for a while.",
-	},
-	["cls.mage.muse.w37.tower.024"] = {
-		"Offer a high elf magic. Time the polite no.",
-		"Careful joking about magic near a high elf. Certain tables don't joke about ale, either.",
-	},
-	["cls.mage.muse.w37.tower.025"] = {
-		"mentions the high elves and their thirst very gently, as one would a relative who drinks.",
-		"murmurs something about elves who went too long without magic, and looks for a while at {g:his|her} own open palms.",
 	},
 	["cls.mage.muse.w37.tower.026"] = {
 		"Kel'Thuzad had colleagues. Someone must have sat beside him at supper and thought he looked tired. That's the one I think about.",

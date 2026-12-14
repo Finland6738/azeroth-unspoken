@@ -21,17 +21,20 @@ per language**. [Review sheet](docs/content/reviews/W37.md).
 - **Added: the mage's first words of a fight** (`battle`, 446 intentions) in five: the plan of the first seconds, words said to the foe, the mind at the start, power gathering as a physical thing, and things going wrong.
 - **No line claims more than the event.** A thought may be asked for anywhere and at any moment, so none says where one is, at what hour or with whom. A battle line does not know the foe, how many there are, how far
   they stand, who began or which spell was cast. No line says that the character is a fire, frost or arcane mage, which weapon is carried or what is in the bag; no talent and no later spell is assumed.
-- **Who hears them.** 2,701 of the texts ask nothing but the class; 195 ask a level, the trainer level of the spell they name (conjured water 4 to portals 40) or 30 for a veteran; 48 a race, 10 a faction, and 20 leave out
-  the Forsaken, who have no heartbeat or sleep. A mage loads 2,936 to 2,942 of the 2,974, whatever the race (human, gnome, troll, Forsaken). The need model counts every line.
+- **Who hears them.** 2,695 of the texts ask nothing but the class; 195 ask a level, the trainer level of the spell they name (conjured water 4 to portals 40) or 30 for a veteran; 56 a race, 8 a faction, and 20 leave out
+  the Forsaken, who have no heartbeat or sleep. A mage loads 2,926 to 2,934 of the 2,974, whatever the race (human, gnome, troll, Forsaken, orc). The need model counts every line.
+- **Orc and Skyborne mages.** In WoW Forever both can be mages, so every line that asks only the class or the faction was read again for them: three texts about the Horde and the Alliance were rewritten, and eight texts now
+  belong to an orc mage, among a people wary of magic. No line asks for the race Skyborne, which the archive does not have yet, and the need model and the race tables are as before.
 - **More sober than W36:** at least one intention in four has no joke (more than half in the units on the pull of the craft and on power gathering), and animal comparisons are nearly absent.
 - **Short lines.** Every `battle` rule has a variant of at most 80 bytes in both languages; 410 of its 1,107 English texts are 40 bytes or less.
 - **Where they went:** all 1,207 in the `base_classes` source of `Texts/Classes/Mage.lua` in both languages. Loaded offline as the client does, a warlock gets none.
 - **Left out:** `npcd_flightmaster_open` of **Darnassus** (13) and **Undercity** (13): the pools cannot fire (the need model still asks for both).
 - **Gap after W37:** soft and strict 0; random gap **166,371** (was 169,345). **58 waves** left. The next row is the shaman (2,974); the mage's last 3,720 texts (`class, castOnSelf`) are in rows W06 and W07.
-- **Measured.** M2 pick 35.3 kinstr, as on `main` (its two characters are a warrior and a paladin; the same session with mages: 33.4 -> 36.3). `bench_pool` 1x 35.9 / 4x 36.9 / 16x 34.7 (0.97 times; gate 1.25).
-  `bench_scale`, main -> W37: memory 83.4 -> 84.1 MB, pick 25.0 -> 25.0 kinstr, B/rule at 10k 1,338 -> 1,338 and at 50k 1,170 -> 1,183. Twenty simulated hours with mage characters, seeds 1-5 (a wrapper outside the repository adds potions, bandages, Arcane Intellect and quests, which the bench does not play for them), first exact repetition
-  and repeated share: troll 9.1 -> 10.3 h (1.4% -> 1.3%), Forsaken 10.4 -> 11.8 h (1.3% -> 1.2%), human 10.5 -> 11.0 h (1.8% -> 1.5%), gnome 11.6 -> 10.2 h (1.2% -> 1.2%); all four 10.4 -> 10.8 h, 1.4% -> 1.3%. Among the
-  mage's own lines: 1,295 -> 2,174 spoken in the 20 runs (1,518 of them new), repeats 17 (1.31%) -> 8 (0.37%). What repeats first is still mostly the `muse` of the starting zones.
+- **Measured.** M2 pick 35.3 kinstr, as on `main` (its two characters are a warrior and a paladin; the same session with mages: 33.4 -> 38.3). `bench_pool` 1x 35.9 / 4x 36.9 / 16x 34.7 (0.97 times; gate 1.25).
+  `bench_scale`, main -> W37: memory 83.4 -> 84.1 MB, pick 25.0 -> 25.0 kinstr, B/rule at 10k 1,338 -> 1,338 and at 50k 1,170 -> 1,183. Twenty simulated hours with mage characters, seeds 1-5 (a wrapper outside the
+  repository adds potions, bandages, Arcane Intellect and quests, which the bench does not play for them), first exact repetition and repeated share: orc 8.0 -> 11.7 h (1.1% -> 1.0%), troll 9.1 -> 11.2 h (1.4% -> 1.2%),
+  Forsaken 10.4 -> 11.3 h (1.3% -> 0.8%), human 10.5 -> 12.2 h (1.8% -> 1.2%), gnome 11.6 -> 11.0 h (1.2% -> 1.3%); all five 9.9 -> 11.5 h, 1.4% -> 1.1%. Among the mage's own lines: 1,573 -> 2,723 spoken in the 25 runs
+  (1,863 of them new), repeats 17 (1.08%) -> 9 (0.33%). What repeats first is still mostly the `muse` of the starting zones.
 - **Tests:** counts: base intentions 47535, lines loaded 47542, `base_classes` 16028; README totals.
 
 ## [0.3.6] - 2026-12-14
