@@ -46,7 +46,7 @@ end
 ---@return string? page
 function Shell.Split(key)
 	if type(key) ~= "string" then return nil end
-	local dest, page = key:match("^([a-z]+):([%w_]+)$")
+	local dest, page = key:match("^([a-z]+):([a-z_]+)$")
 	if dest then return dest, page end
 	return key:match("^[a-z]+$"), nil
 end
