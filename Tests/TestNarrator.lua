@@ -1575,7 +1575,11 @@ T.run("UI-4: the speak button is the theme's: its own tooltip, a lit ring while 
 	NS.db.locale = "en"
 	local button = _G.AzerothUnspokenButton
 	T.ok(button:GetWidth() >= 24 and button:GetHeight() >= 24, "a target of 24 units or more")
-	T.ok(button.ring ~= nil and button.disc ~= nil and button.icon ~= nil, "a ring, a disc and the sheet's icon")
+	T.ok(button.ring ~= nil and button.disc ~= nil and button.logo ~= nil, "a ring, a disc and the addon's logo")
+	T.eq(button.logo._s.texture, NS.Assets.textures.logo_64.path, "the logo of 64 pixels, not the pen glyph")
+	-- the logo fills the disc but for a band of the disc's colour, which keeps it apart from a dark ring (#385)
+	T.ok(button.logo:GetWidth() >= 28 and button.logo:GetWidth() <= button.disc:GetWidth() - 2, "the logo fills the disc, with a band: " .. button.logo:GetWidth())
+	T.eq(button.logo._s.layer, "ARTWORK", "over the disc")
 	T.ok(button.scripts.OnEnter ~= nil, "mouse hooks")
 	-- the addon's own tooltip, not GameTooltip
 	local used = false
@@ -1594,25 +1598,36 @@ T.run("UI-4: the speak button is the theme's: its own tooltip, a lit ring while 
 		local r, g, b = NS.Theme.Color(token)
 		return c ~= nil and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6 and math.abs(c[3] - b) < 1e-6
 	end
-	T.ok(Is(button.icon._s.vertex, "text-3") and not button.glow:IsShown(), "quiet: a quiet icon, no glow")
+	local function Plain()   -- the logo is never tinted: white vertex, full alpha, never grey unless paused
+		local r, g, b, a = button.logo:GetVertexColor()
+		return r == 1 and g == 1 and b == 1 and a == 1 and not button.logo:IsDesaturated()
+	end
+	T.ok(Plain() and Is(button.ring._s.vertex, "outline") and not button.glow:IsShown(), "quiet: the outline ring, the logo in full colour, no glow")
+	button.scripts.OnEnter(button)
+	T.ok(Plain() and Is(button.ring._s.vertex, "accent") and not button.glow:IsShown(), "hover: the accent ring, the logo untouched, no glow")
+	button.scripts.OnLeave(button)
 	Gateway:SetMode("CONFIRM_TO_SEND")
 	Gateway:Propose(Rec("say", "character", "Andiamo."), CTX, {})
 	NS.UpdateButton()
-	T.ok(Is(button.ring._s.vertex, "accent") and Is(button.icon._s.vertex, "accent-text") and button.glow:IsShown(), "a proposal waits: accent ring, lit icon, glow")
+	T.ok(Is(button.ring._s.vertex, "accent") and Plain() and button.glow:IsShown(), "a proposal waits: accent ring, glow, the logo untouched")
 	-- the tooltip shows the waiting proposal and its channel
 	button.scripts.OnEnter(button)
 	T.ok(NS.Widgets.TipText():find("Andiamo.", 1, true) ~= nil, "the line: " .. NS.Widgets.TipText())
 	button.scripts.OnLeave(button)
 	-- the theme changes it without /reload
 	NS.Theme.Set("aurora")
-	T.ok(Is(button.icon._s.vertex, "accent-text"), "Aurora: the icon follows")
+	T.ok(Is(button.ring._s.vertex, "accent") and Plain(), "Aurora: the ring follows, the logo stays as it is")
 	NS.Theme.Set("nebula")
 	Gateway:Discard()
 	NS.UpdateButton()
 	-- paused: in words, under the button, whatever its dimming
 	Director:SetPaused(true)
 	T.ok(button.badge:IsShown() and button.badgeText:GetText() == "Paused", "Paused in words")
+	T.ok(Is(button.ring._s.vertex, "warn") and button.logo:IsDesaturated(), "paused: the warn ring and a grey logo, never a tint")
+	local r, g, b = button.logo:GetVertexColor()
+	T.ok(r == 1 and g == 1 and b == 1, "paused: still no tint on the logo")
 	Director:SetPaused(false)
+	T.ok(not button.logo:IsDesaturated(), "resumed: the logo in full colour again")
 	NS.db.locale = "it"
 end)
 

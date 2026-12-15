@@ -13,9 +13,9 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 A development preview on top of 0.3.6, with two things. **The Skyborne** (SKY-1, ADR 0066): the ninth people of WoW
 Forever is known on both sides, Zephras Isle is a place, the addon follows Forever's race and class table, and older lines
 were corrected so that they hold for every people. Their full voice comes with the next wave. **Content wave W37, the
-mage**, with lines for orc mages. The addon goes from 46,328 to **47,586 intentions** and from 110,438 to **113,514 texts
+mage**, with lines for orc mages. The speak button and the addon list show the addon's logo. The addon goes from 46,328 to **47,586 intentions** and from 110,438 to **113,514 texts
 per language**. Nothing of this has been tried in the game client yet: the checks are in
-[`docs/G1_checklist.md`](docs/G1_checklist.md) (SKY1).
+[`docs/G1_checklist.md`](docs/G1_checklist.md) (SKY1, LOGO).
 
 ### Upgrading from 0.3.6
 
@@ -29,6 +29,15 @@ per language**. Nothing of this has been tried in the game client yet: the check
 
 - **Saved data is kept:** settings, journal and relationships are in the game's `WTF` folder, and their format has not
   changed.
+
+### The addon's logo inside the speak button
+
+- **Changed: the speak button shows the addon's logo**, the round painting of the open scroll, in place of the `ink_pen` glyph: full colour, never tinted, inside a thin band of the disc. The state is in the ring and the glow as before:
+  the outline ring when quiet, the accent ring on hover, the accent ring and the glow while a proposal waits; paused, the `warn` ring, a grey logo (desaturated, not tinted), the button a little dimmer and the *Paused* badge.
+  The small `ink_pen` glyphs that name the button in the settings and the guide stay.
+- **Changed: the addon list shows the logo** (`## IconTexture` of `AzerothUnspoken.toc`) instead of the game's book icon.
+- Not tried in the game client: the look of the button at each UI scale and the icon in the addon list are in `docs/G1_checklist.md`.
+- Saved data is unchanged.
 
 ### SKY-1: the Skyborne race and Forever's race and class combinations (issue #572, ADR 0066)
 

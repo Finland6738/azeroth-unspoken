@@ -278,8 +278,8 @@ NS.db.ui.narrator.pos = {{ "BOTTOMLEFT", "BOTTOMLEFT", {x}, {y} }} NS.Narrator:A
 NS.Narrator.elapsed = 2 NS.Narrator:UpdateTimeLine() {code}""", "NS.Narrator:GetFrame()" + more, vision)
 
 
-# the Speak button beside the box
-BUTTON = ("local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('BOTTOMLEFT', UIParent, 'BOTTOMLEFT', %d, %d) NS.UpdateButton() ")
+# the Speak button beside the box; one client serves every scene, so the hover an earlier scene left on it is cleared
+BUTTON = ("local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('BOTTOMLEFT', UIParent, 'BOTTOMLEFT', %d, %d) b.hover = false NS.UpdateButton() ")
 
 
 def narrator_scene(lang, theme):
@@ -386,7 +386,7 @@ def small_scene(lang, theme):
 
 def menu_scene(lang, theme):
     """The right click of the Speak button."""
-    return ui(lang, theme, "local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('CENTER', UIParent, 'CENTER', -60, 80) b:Show() "
+    return ui(lang, theme, "local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('CENTER', UIParent, 'CENTER', -60, 80) b.hover = false NS.UpdateButton() "
               "NS.SpeakButton:ShowMenu()", "AzerothUnspokenButton, AzerothUnspokenMenu")
 
 
@@ -566,7 +566,7 @@ def paused_scene(lang, theme):
 def context_scene(lang, theme):
     """Where the box and the Speak button are on the screen of a new character (1200 x 800)."""
     return ui(lang, theme, "NS.Narrator:Present({ speaker = \"narrator\", display = %s }) NS.Narrator.elapsed = 2 NS.Narrator:UpdateTimeLine() "
-              "local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('BOTTOMLEFT', UIParent, 'BOTTOMLEFT', 830, 240) NS.UpdateButton()"
+              "local b = AzerothUnspokenButton b:ClearAllPoints() b:SetPoint('BOTTOMLEFT', UIParent, 'BOTTOMLEFT', 830, 240) b.hover = false NS.UpdateButton()"
               % lua(f"{PLAYER} {LINE[lang]}"), "NS.Narrator:GetFrame(), AzerothUnspokenButton")
 
 

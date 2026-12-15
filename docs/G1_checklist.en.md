@@ -1005,6 +1005,15 @@ You need a new Skyborne character (either faction), or a visit to Zephras Isle. 
 - **SKY1.6 · The racials.** Cast Walk on Air, Read Leyline or Skysight out of combat and in a fight. **Expect:** no line about a heal or a blessing (no racial has lines of its own).
 - **SKY1.7 · The new pairs.** On a Forsaken paladin, a dwarf shaman, a gnome priest, an orc mage, a troll warlock or a human hunter, play ten minutes. **Report:** any line that is false for you, word for word.
 
+## LOGO: the logo in the speak button
+
+Look only; tried only with the mock client.
+
+- **LOGO.1 · The button.** Look at the round speak button with *UI scale* at its lowest and highest, in the three themes. **Expected:** the addon's logo (the open scroll with the green wisp) fills the disc, sharp, in
+  its own colours; a thin band of the disc between the logo and the ring. Hover: the ring lights up. `/au mode confirm`, `/au greet`: lit ring and glow. `/au pause`: `warn` ring, grey logo, *Paused* under it.
+  **Report:** a blurred or cut logo, a colour over the logo, a button that disappears over a dark (Aurora) or light world.
+- **LOGO.2 · The addon list.** Open the addon list from the character screen. **Expected:** the round logo next to Azeroth Unspoken, not the game's book. **Report:** a green or empty square.
+
 ## Summary form (copy and fill in)
 
 ```
@@ -1092,4 +1101,5 @@ C0i voice and battle ... innkeeper sounds like herself? ___  too repetitive? ___
 C0j first picks ........ PickEntry mean/p95/max (ms) ______  loading slower? ___  KB ______
 BD Bard ................ colour ok? ___  /e by itself? ___  /s one click a verse? ___  never by itself? ___
 SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zone/subzone ______  continent zephras? ___  area? ___  NPC IDs ______  false lines? ______
+LOGO button ............ sharp? ___  true colours? ___  grey when paused? ___  seen over black (Aurora)? ___  logo in the addon list? ___
 ```

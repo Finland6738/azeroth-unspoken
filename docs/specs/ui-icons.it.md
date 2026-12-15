@@ -90,7 +90,7 @@ dimensione ottica 24. L'atlante è `Media/symbols.tga`, 512 per 512, celle di 48
 | `content_copy` |  | Copia (un passo ancora da fare: il gioco non lascia copiare un testo a un addon) | — |
 | `share` |  | Condividi un pezzo del Bardo | riquadro del narratore |
 | `star` | sì | Un preferito | canzoniere |
-| `ink_pen` |  | Il pulsante per parlare: una frase del tuo personaggio | pulsante per parlare, Impostazioni > Chat |
+| `ink_pen` |  | Il pulsante per parlare: una frase del tuo personaggio | Impostazioni > Chat, l'elenco dei tasti della guida (il pulsante stesso mostra il logo dell'addon) |
 | `pause` |  | Metti in pausa il narratore | riquadro del narratore, barra del titolo della finestra, Impostazioni > Narratore |
 | `play_arrow` |  | Riprendi il narratore | riquadro del narratore, barra del titolo della finestra |
 | `visibility_off` |  | Fuori dalla vista: nascondi il riquadro; un argomento da evitare | riquadro del narratore, pagina dell'anima |

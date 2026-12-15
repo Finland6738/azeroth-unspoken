@@ -168,6 +168,7 @@ return function(rootsCode)
 					e.slice = s.slice and s.slice[1]
 					if s.texCoord then e.u1, e.u2, e.v1, e.v2 = s.texCoord[1], s.texCoord[2], s.texCoord[3], s.texCoord[4] end
 					e.add = s.blend == "ADD"
+					e.grey = s.desaturated == true
 				end
 				e.rot = s.rotation
 			else
@@ -305,6 +306,8 @@ end""")
                 url = png_of(name, self.tmp)
                 if name.startswith(("logo", "nebula")):
                     style = box + "background:url('%s') center/100%% 100%%;opacity:%.3f;" % (url, alpha)
+                    if e.grey:
+                        style += "filter:grayscale(1);"   # SetDesaturated: the client's grey
                 elif e.slice:
                     style += "-webkit-mask-box-image:url('%s') %d fill/%dpx stretch;" % (url, e.slice, e.slice)
                 else:

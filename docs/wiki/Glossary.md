@@ -72,7 +72,7 @@ Words used in this manual and in the addon, in alphabetical order.
 
 **Proposal.** A line waiting for you to send, edit or discard it. Proposals wait 25 seconds.
 
-**Speak button / speak key.** The button (book icon) and key that send the waiting proposal, or ask for a new one.
+**Speak button / speak key.** The round button (with the addon's logo) and the key that send the waiting proposal, or ask for a new one.
 
 **Story Arc.** A small personal story of your character, with choices. See [[Story Arcs|Story-Arcs]].
 
