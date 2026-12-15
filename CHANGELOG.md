@@ -4,9 +4,38 @@ All notable changes to this project are recorded here.
 
 The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project intends to follow [semantic versioning](https://semver.org/) from version 1.0 onwards. Until then, 0.x versions may change in ways that are not backward compatible. The v2 data schema of the phrase packs (step S3) is now stable and described in [PACK_FORMAT.md](AzerothUnspoken/PACK_FORMAT.md), but it may still change before 1.0: any changes will be announced here.
 
-Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.8`, all development previews.
+Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.9`, all development previews.
 
 ## [Unreleased]
+
+## [0.3.9] - 2026-12-15
+
+A development preview on top of 0.3.8. It teaches the addon **the places WoW Forever adds** and gives most of them a voice
+(PLACES-1 and wave W39). The new zones **Riverglades**, **Shen'dralas** and **Mount Hyjal**, **Dalaran**, **Skywatcher
+Plateau** in Mulgore, twelve new dungeons, raids and the **Darkspear Islands** battleground are known by name, number and
+landmarks. **Deadwind Pass**, which had no line before, now has some. The **Riverglades, Shen'dralas, Dalaran, Deadwind
+Pass** and the seven dungeons up to level 55 have their full voice; **Mount Hyjal, Blackmaw Hold, The Shaper's Terrace, The
+Barrow Deeps, Hyjal Summit and the Darkspear Islands** have only the essential lines for now (the rest comes in wave W40).
+**Redridge Mountains and Duskwood are contested ground**, as the client's tables say, and 22 older lines the new places made
+false are corrected (Dalaran is no longer shut under its dome). The addon goes from 48,281 to **49,457 intentions** and from
+115,269 to **117,993 texts per language**. Nothing of this has been tried in the game client yet: the checks are in
+[`docs/G1_checklist.md`](docs/G1_checklist.md) (PL1, W39).
+
+### Upgrading from 0.3.8
+
+1. The folders are the same eight as in 0.3.8, but **twelve files were added** (none removed or renamed; against the tag
+   `v0.3.8` everything else is a changed file): `Riverglades.lua` and `DeadwindPass.lua` in `AzerothUnspoken_EasternKingdoms`,
+   `Shendralas.lua` and `MountHyjal.lua` in `AzerothUnspoken_Kalimdor`, and their texts, in English and in Italian, in
+   `AzerothUnspoken_enUS` and `AzerothUnspoken_itIT`. They are listed in the `.toc` files, which the game reads only at start:
+   **close the game completely before you copy** (a `/reload` is not enough), then start it again. Copy the new folders into
+   `Interface\AddOns` over the old ones, or delete every `AzerothUnspoken*` folder first: both work. Those who use the
+   optional 18+ pack install its 0.3.9 zip too.
+2. Those who skip 0.3.8 and come from **0.3.5 to 0.3.7** do the same: see the 0.3.7 and 0.3.8 notes below.
+3. Those who come from **0.3.4 or earlier** must still delete every `AzerothUnspoken*` folder first: see the
+   [0.3.5 notes](https://github.com/Finland6738/azeroth-unspoken/releases/tag/v0.3.5).
+
+- **Saved data is kept:** settings, journal and relationships are in the game's `WTF` folder, and their format has not
+  changed since 0.3.8 (`Tests/fixtures/saved-0.3.8.lua`, written by 0.3.8 itself, loads in this version).
 
 ### Content wave W39: the new places of Forever (part of issue #571)
 
@@ -5020,7 +5049,8 @@ Tools for the owner to run in the real client, so that the decisions D3 (memory 
 - A pack that registers a key that already exists (script, NPC, place, arc) replaces the base one without a warning ([#69](https://github.com/Finland6738/azeroth-unspoken/issues/69)).
 - License to be defined ([issue #2](https://github.com/Finland6738/azeroth-unspoken/issues/2)).
 
-[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.8...main
+[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.9...main
+[0.3.9]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.8...v0.3.9
 [0.3.8]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.7...v0.3.8
 [0.3.7]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.5...v0.3.6

@@ -2,7 +2,7 @@
 ## Title: Azeroth Unspoken: Italian
 ## Notes: Azeroth Unspoken in Italian: its interface, key binding names and lines (general, class, race and place). Untick this folder to remove the language: it leaves the language list, and without it the narrator has no Italian lines.
 ## Author: Finland6738
-## Version: 0.3.8
+## Version: 0.3.9
 ## Dependencies: AzerothUnspoken
 ## LoadOnDemand: 1
 ## X-AzerothUnspoken-Language: itIT
