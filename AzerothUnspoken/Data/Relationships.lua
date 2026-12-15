@@ -295,6 +295,8 @@ NS.Relationships:RegisterData({
 			{ zone = "Stonetalon Mountains", min = 15, max = 28 }, { zone = "Thousand Needles", min = 24, max = 37 },
 			{ zone = "Desolace", min = 30, max = 42 }, { zone = "Dustwallow Marsh", min = 35, max = 47 },
 			{ zone = "Feralas", min = 40, max = 52 }, { zone = "Tanaris", min = 40, max = 52 },
+			{ zone = "Riverglades", min = 36, max = 48 }, { zone = "Shen'dralas", min = 36, max = 48 },
+			{ zone = "Mount Hyjal", min = 55, max = 60 },
 		},
 	},
 

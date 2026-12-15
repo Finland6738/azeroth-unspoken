@@ -74,6 +74,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md) | The interface follows Azeroth Accord: Material 3 rules, three themes, colour vision and one main window | accepted (a plan, step UI-AC0 of #532; supersedes decisions 1 and 3 of 0058; nothing built or seen in game yet) |
 | [0065](0065-pause-freezes-the-narrator-and-resume-continues-the-same-line.md) | Pause freezes the narrator, and Resume continues the same line | accepted (step FX-5; amends 0003 and 0060; untested in game) |
 | [0066](0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md) | The Skyborne: one token, two orders, and one table of peoples | accepted (step SKY-1; amends 0048 and 0050; untested in game) |
+| [0067](0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md) | The places of Forever: one table, contested ground, and Dalaran by its name | accepted (step PLACES-1; amends 0048 and 0050; untested in game) |
 
 ## Pending decisions
 

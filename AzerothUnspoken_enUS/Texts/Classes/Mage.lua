@@ -702,7 +702,7 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 		"The glamorous part takes a second. The other ten years are spent arguing with a book.",
 	},
 	["cls.mage.muse.w06.008"] = {
-		"Dalaran sits under its dome, they say, mending itself behind the shield. I'd like to see it one day, even from the outside.",
+		"Dalaran has opened its dome, they say, with the mending only half done. I like a city that lets itself be seen in its work clothes.",
 		"The Kirin Tor are rebuilding, or so the scholars claim. A city of mages, broken by things stronger than mages. That thought keeps me humble.",
 		"Whatever happened at Dalaran, the books that survived must be worth more than gold. I'd give a great deal for an afternoon among them.",
 	},
@@ -6398,13 +6398,13 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 		"sets a foot down slowly, tests it for give, and only then trusts it with the rest.",
 	},
 	["cls.mage.muse.w37.tower.001"] = {
-		"The grass grows right up to Dalaran's dome, I'm told, and stops in one clean line. I'd like to know which side decided that.",
-		"Travelers lower their voices near Dalaran's dome. No sound comes out of it, so they stop offering any.",
-		"The farmers out by Dalaran plow around the dome the way others plow around a boulder. I find that oddly restful.",
+		"The grass grows right up to the edge of Dalaran's old dome, I'm told, and stops in one clean line. Nobody has told it the dome is open.",
+		"Travelers still lower their voices when they pass Dalaran. The dome has opened, and the habit has outlived it.",
+		"The farmers out by Dalaran still plow wide of the old dome's edge, the way others plow around a boulder. I find that oddly restful.",
 	},
 	["cls.mage.muse.w37.tower.002"] = {
-		"What does Dalaran do for deliveries? Somebody under that dome must have run out of candles.",
-		"A whole city shut in with its own experts. Imagine the arguments about the drains.",
+		"What did Dalaran do for deliveries, all those years? Somebody under that dome must have run out of candles.",
+		"Years shut in with nobody but experts. Imagine the arguments about the drains.",
 		"Mages mend Dalaran's roofs? Then they leak.",
 	},
 	["cls.mage.muse.w37.tower.003"] = {

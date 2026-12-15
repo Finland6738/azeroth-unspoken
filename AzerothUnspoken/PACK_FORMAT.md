@@ -526,7 +526,7 @@ Phrases with more conditions are more specific and receive a higher weight.
 | `instanceType` | `none`, `party`, `raid`, `pvp`, `arena`, `scenario` |
 | `group` | `solo`, `party`, `raid` |
 | `zone`, `subzone` | name of the zone or subzone, as it appears in the client (e.g. `"Duskwood"`) |
-| `mood` | zone atmosphere (none on Zephras Isle): `forest`, `dark`, `plains`, `mountain`, `snow`, `jungle`, `swamp`, `desert`, `fire`, `plague`, `ruin`, `coast`, `sacred`, `deep`, `city`, `town` |
+| `mood` | zone atmosphere (none on Zephras Isle, in Dalaran and in some dungeons of Forever): `forest`, `dark`, `plains`, `mountain`, `snow`, `jungle`, `swamp`, `desert`, `fire`, `plague`, `ruin`, `coast`, `sacred`, `deep`, `city`, `town` |
 | `time` | `dawn`, `day`, `dusk`, `night`: night is what the client says is night, dawn and dusk are the transition hours of the day (server time; the old fixed hours are the fallback) |
 | `hour` | range `{ 22, 4 }` (also across midnight) |
 | `dayTime` | `true` / `false`: the client says it is day / night (`C_DateAndTime.IsDayTime`). False for both when the client does not say |

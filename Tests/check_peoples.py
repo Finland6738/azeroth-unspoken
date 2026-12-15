@@ -5,7 +5,12 @@ check fails when one of the lists misses a people, or when the need model gives 
 Usage: python -I -X utf8 Tests/check_peoples.py   (exit code 1 if a check fails)
 
 When Blizzard changes a race or a class: change the table, run this check, follow what it says is missing.
+
+Since PLACES-1 (ADR 0067) it also keeps the list of places whole: the one table of the places is Data/Places.lua, and a
+zone or an instance that misses its number, its continent, its pack, its landmarks or its entry in the need model fails
+here. When Blizzard adds a place: write it in Data/Places.lua, run this check, follow what it says is missing.
 """
+import glob
 import os
 import re
 import sys
@@ -135,11 +140,110 @@ def docs_and_tests():
 
 key_token = r"\b([A-Z][A-Za-z]+)\s*="
 
+# zones the client gives no uiMapID of their own
+NO_MAP = {"Dalaran"}
+REGIONS = {"eastern": "EasternKingdoms", "kalimdor": "Kalimdor"}
+
+
+def none_missing(missing, msg):
+    missing = sorted(missing)
+    check(not missing, msg + ("" if not missing else ": missing " + ", ".join(missing)))
+
+
+def unique(pool, field, msg):
+    by = {}
+    for name, e in pool.items():
+        if e.get(field) is not None:
+            by.setdefault(e[field], []).append(name)
+    none_missing([" = ".join(sorted(v)) for v in by.values() if len(v) > 1], msg)
+
+
+def model_places(m):
+    """Every place a character of the need model can be in."""
+    out = set(m["endgame"]["world"][1])
+    for r in m["races"].values():
+        out |= {r["start"], r["capital"]} | set(r["next"])
+    for f in m["factions"].values():
+        out |= set(f["capitals"]) | {f["hub"]}
+        for route in list(f["routes"].values()) + [f["dungeons"]]:
+            for shares in route.values():
+                out |= set(shares)
+    for shares in list(m["dungeons"].values()) + [m["endgame"][k][1] for k in ("dungeons", "raids", "battlegrounds")]:
+        out |= set(shares)
+    return out
+
+
+def regional_packs():
+    """{area: the zones its packs name} of the two regional folders, and {area: region}."""
+    zones, region = {}, {}
+    for reg, folder in REGIONS.items():
+        for path in glob.glob(os.path.join(ROOT, "AzerothUnspoken_" + folder, "*.lua")):
+            src = read(path)
+            m = re.search(r'RegisterRegionalPack\("([a-z_]+)"', src)
+            if m:
+                region[m.group(1)] = reg
+                zones.setdefault(m.group(1), set()).update(re.findall(r'\bzone = "([^"]+)"', src))
+    return zones, region
+
+
+def places():
+    print("\nTHE PLACES (AzerothUnspoken/Data/Places.lua)")
+    data = need._call_table(ROOT, os.path.join("AzerothUnspoken", "Data", "Places.lua"), "RegisterPlaces")
+    zones, instances, subzones = data["zones"], data["instances"], data["subzones"]
+    names = set(zones) | set(instances)
+    check(len(zones) >= 51 and len(instances) >= 41, "%d zones and %d instances" % (len(zones), len(instances)))
+    none_missing([z for z, e in zones.items() if not e.get("map") and z not in NO_MAP], "every zone has its map number")
+    none_missing([z for z, e in instances.items() if not e.get("id") or e.get("kind") not in need.KINDS],
+                 "every instance has its number and its kind")
+    unique(dict(zones, **instances), "map", "no two places share a map number")
+    unique(instances, "id", "no two instances share a number")
+    none_missing([z for z, e in dict(zones, **instances).items() if not e.get("tags")], "every place has tags")
+    none_missing([z for z, e in zones.items() if (e.get("region") or e.get("continent")) not in REGIONS],
+                 "every zone has a continent, or the region of its packs")
+
+    packs, region = regional_packs()
+    none_missing([z for z, e in zones.items() if z not in packs.get(need.key(e.get("area") or z), ())],
+                 "the pack of its area speaks of every zone")
+    none_missing([z for z, e in zones.items() if region.get(need.key(e.get("area") or z)) not in
+                  (None, e.get("region") or e.get("continent"))], "and it is in the folder of its continent")
+
+    src = read("AzerothUnspoken", "Data", "Landmarks.lua")
+    marks = re.findall(r'\{ id = "([^"]+)", zone = "([^"]+)", subzone = "([^"]+)"', src)
+    ids = [m[0] for m in marks]
+    check(len(marks) == len(re.findall(r"^\t\{ id = ", src, re.M)) and len(set(ids)) == len(ids),
+          "%d landmarks, each with its own ID, its zone and its subzone" % len(marks))
+    none_missing({m[1] for m in marks} - set(zones), "every landmark stands in a zone of the table")
+    open_zones = {z for z, e in zones.items() if not e.get("capital")}
+    # Dalaran is a landmark itself, when the client gives it as a subzone of the Alterac Mountains
+    none_missing(open_zones - {m[1] for m in marks} - {m[2] for m in marks},
+                 "every zone outside the capitals has a landmark")
+    used = {x for path in glob.glob(os.path.join(ROOT, "AzerothUnspoken*", "**", "*.lua"), recursive=True)
+            for x in re.findall(r'\blandmark = "([a-z_]+\.[a-z_]+)"', read(path))}
+    none_missing(used - set(ids), "every landmark a line asks for exists")
+
+    m = need.load_model()
+    none_missing(names - model_places(m), "the need model goes through every place")
+    none_missing(model_places(m) - names, "and through no other")
+    jp = m["journey_places"]
+    flights = set(jp["none"]) | set(jp["elsewhere"]) | set(jp["elsewhere"].values()) | {z for v in jp["none_for"].values() for z in v}
+    none_missing(flights - set(zones), "the zones without flights are places of the table")
+    moods = need._call_table(ROOT, os.path.join("AzerothUnspoken", "Data", "Vocabulary.lua"), "RegisterZoneMoods")
+    none_missing(set(moods) - names, "every mood belongs to a place of the table")
+
+    guide = read("CONTRIBUTING.md")
+    i = guide.find("### The new places of Forever")
+    guide = guide[i:guide.find("\n### ", i + 5)] if i >= 0 else ""
+    new = {z for z, e in zones.items() if (e.get("map") or 9999) > 1500 and z != "Zephras Isle"} | \
+          {z for z, e in instances.items() if e.get("id", 0) > 2000}
+    none_missing([z for z in new if "`%s`" % z not in guide], "the guide for writers tells of every place Classic did not have")
+    none_missing([s for s, e in subzones.items() if not e.get("tags")], "every subzone of the table has tags")
+
 if __name__ == "__main__":
     table()
     model()
     folders()
     data()
     docs_and_tests()
-    print("\n" + ("PEOPLES: ALL CHECKS PASSED" if not FAILURES else "PEOPLES: %d CHECKS FAILED" % len(FAILURES)))
+    places()
+    print("\n" + ("PEOPLES AND PLACES: ALL CHECKS PASSED" if not FAILURES else "PEOPLES AND PLACES: %d CHECKS FAILED" % len(FAILURES)))
     sys.exit(1 if FAILURES else 0)

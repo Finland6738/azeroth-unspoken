@@ -91,8 +91,8 @@ AU:RegisterRegionalTexts("silverpineforest", "enUS", "eastern_silverpine", [==[
 		"pauses at the treeline above the lake, the water so still it seems painted onto the land.",
 	},
 	["slp.muse.08"] = {
-		"Across the lake, the violet dome over Dalaran glows like a bruise on the hills. The mages shut themselves in. Not all of them.",
-		"That purple glow beyond the water is Dalaran, sealed under its own spell. A city kept in a jar.",
+		"Across the lake stands Dalaran, out from under its dome at last. The mages shut themselves in for years. Not all of them.",
+		"Beyond the water is Dalaran. A city kept in a jar for years, and now somebody has lifted the lid.",
 	},
 	["slp.muse.09"] = {
 		"Dalaran mages in Ambermill, guarding something and telling no one what. In my experience that's never books about gardening.",

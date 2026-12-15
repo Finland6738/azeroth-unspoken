@@ -353,7 +353,9 @@
    "Mulgore",
    "Alterac Mountains",
    "Deadwind Pass",
-   "Zephras Isle"
+   "Zephras Isle",
+   "Shen'dralas",
+   "Dalaran"
   ],
   "none_for": {
    "alliance": [
@@ -856,8 +858,9 @@
    ],
    "dungeons": {
     "10-20": {
-     "Ragefire Chasm": 0.4,
-     "Wailing Caverns": 0.6
+     "Ragefire Chasm": 0.3,
+     "Wailing Caverns": 0.45,
+     "Ruins of Lordaeron": 0.25
     }
    },
    "routes": {
@@ -868,55 +871,68 @@
       "Thousand Needles": 0.25
      },
      "30-40": {
-      "Thousand Needles": 0.15,
-      "Desolace": 0.35,
-      "Dustwallow Marsh": 0.2,
-      "Stranglethorn Vale": 0.3
+      "Thousand Needles": 0.12,
+      "Desolace": 0.29,
+      "Dustwallow Marsh": 0.17,
+      "Stranglethorn Vale": 0.25,
+      "Shen'dralas": 0.12,
+      "Riverglades": 0.05
      },
      "40-50": {
-      "Tanaris": 0.3,
-      "Feralas": 0.3,
-      "Dustwallow Marsh": 0.1,
-      "Stranglethorn Vale": 0.15,
-      "Azshara": 0.15
+      "Tanaris": 0.23,
+      "Feralas": 0.23,
+      "Dustwallow Marsh": 0.08,
+      "Stranglethorn Vale": 0.11,
+      "Azshara": 0.11,
+      "Shen'dralas": 0.12,
+      "Riverglades": 0.12
      },
      "50-60": {
-      "Un'Goro Crater": 0.25,
-      "Felwood": 0.2,
-      "Azshara": 0.1,
-      "Winterspring": 0.2,
-      "Silithus": 0.1,
-      "Burning Steppes": 0.15
+      "Un'Goro Crater": 0.2,
+      "Felwood": 0.16,
+      "Azshara": 0.08,
+      "Winterspring": 0.16,
+      "Silithus": 0.08,
+      "Burning Steppes": 0.12,
+      "Mount Hyjal": 0.2
      }
     },
     "eastern": {
      "20-30": {
-      "Hillsbrad Foothills": 0.5,
-      "Stonetalon Mountains": 0.2,
-      "Ashenvale": 0.3
+      "Hillsbrad Foothills": 0.49,
+      "Stonetalon Mountains": 0.19,
+      "Ashenvale": 0.29,
+      "Dalaran": 0.03
      },
      "30-40": {
-      "Arathi Highlands": 0.3,
-      "Stranglethorn Vale": 0.35,
-      "Alterac Mountains": 0.1,
-      "Badlands": 0.1,
-      "Desolace": 0.15
+      "Arathi Highlands": 0.24,
+      "Stranglethorn Vale": 0.28,
+      "Alterac Mountains": 0.08,
+      "Badlands": 0.08,
+      "Desolace": 0.12,
+      "Riverglades": 0.12,
+      "Shen'dralas": 0.05,
+      "Dalaran": 0.03
      },
      "40-50": {
-      "The Hinterlands": 0.25,
-      "Stranglethorn Vale": 0.2,
-      "Badlands": 0.15,
-      "Swamp of Sorrows": 0.15,
-      "Tanaris": 0.15,
-      "Searing Gorge": 0.1
+      "The Hinterlands": 0.18,
+      "Stranglethorn Vale": 0.14,
+      "Badlands": 0.11,
+      "Swamp of Sorrows": 0.11,
+      "Tanaris": 0.11,
+      "Searing Gorge": 0.07,
+      "Riverglades": 0.2,
+      "Shen'dralas": 0.05,
+      "Deadwind Pass": 0.03
      },
      "50-60": {
-      "Searing Gorge": 0.05,
-      "Burning Steppes": 0.25,
-      "Western Plaguelands": 0.25,
-      "Eastern Plaguelands": 0.2,
-      "Blasted Lands": 0.1,
-      "Un'Goro Crater": 0.15
+      "Searing Gorge": 0.04,
+      "Burning Steppes": 0.21,
+      "Western Plaguelands": 0.21,
+      "Eastern Plaguelands": 0.17,
+      "Blasted Lands": 0.09,
+      "Un'Goro Crater": 0.13,
+      "Mount Hyjal": 0.15
      }
     }
    }
@@ -930,41 +946,50 @@
    ],
    "dungeons": {
     "10-20": {
-     "The Deadmines": 0.6,
-     "The Stockade": 0.2,
-     "Wailing Caverns": 0.2
+     "The Deadmines": 0.45,
+     "The Stockade": 0.15,
+     "Wailing Caverns": 0.15,
+     "The Hall of Thanes": 0.25
     }
    },
    "routes": {
     "eastern": {
      "20-30": {
-      "Redridge Mountains": 0.25,
-      "Duskwood": 0.4,
-      "Wetlands": 0.35
+      "Redridge Mountains": 0.24,
+      "Duskwood": 0.39,
+      "Wetlands": 0.34,
+      "Dalaran": 0.03
      },
      "30-40": {
-      "Arathi Highlands": 0.25,
-      "Stranglethorn Vale": 0.3,
-      "Hillsbrad Foothills": 0.15,
-      "Alterac Mountains": 0.1,
-      "Badlands": 0.1,
-      "Dustwallow Marsh": 0.1
+      "Arathi Highlands": 0.2,
+      "Stranglethorn Vale": 0.24,
+      "Hillsbrad Foothills": 0.12,
+      "Alterac Mountains": 0.08,
+      "Badlands": 0.08,
+      "Dustwallow Marsh": 0.08,
+      "Riverglades": 0.12,
+      "Shen'dralas": 0.05,
+      "Dalaran": 0.03
      },
      "40-50": {
-      "The Hinterlands": 0.25,
-      "Stranglethorn Vale": 0.2,
-      "Badlands": 0.1,
-      "Swamp of Sorrows": 0.15,
-      "Tanaris": 0.15,
-      "Searing Gorge": 0.15
+      "The Hinterlands": 0.18,
+      "Stranglethorn Vale": 0.14,
+      "Badlands": 0.07,
+      "Swamp of Sorrows": 0.11,
+      "Tanaris": 0.11,
+      "Searing Gorge": 0.11,
+      "Riverglades": 0.2,
+      "Shen'dralas": 0.05,
+      "Deadwind Pass": 0.03
      },
      "50-60": {
-      "Burning Steppes": 0.25,
-      "Western Plaguelands": 0.25,
-      "Eastern Plaguelands": 0.2,
-      "Blasted Lands": 0.1,
-      "Un'Goro Crater": 0.1,
-      "Searing Gorge": 0.1
+      "Burning Steppes": 0.2,
+      "Western Plaguelands": 0.21,
+      "Eastern Plaguelands": 0.17,
+      "Blasted Lands": 0.09,
+      "Un'Goro Crater": 0.09,
+      "Searing Gorge": 0.09,
+      "Mount Hyjal": 0.15
      }
     },
     "kalimdor": {
@@ -974,26 +999,31 @@
       "Wetlands": 0.3
      },
      "30-40": {
-      "Desolace": 0.3,
-      "Thousand Needles": 0.2,
-      "Dustwallow Marsh": 0.2,
-      "Stranglethorn Vale": 0.3
+      "Desolace": 0.24,
+      "Thousand Needles": 0.17,
+      "Dustwallow Marsh": 0.17,
+      "Stranglethorn Vale": 0.25,
+      "Shen'dralas": 0.12,
+      "Riverglades": 0.05
      },
      "40-50": {
-      "Tanaris": 0.3,
-      "Feralas": 0.3,
-      "Azshara": 0.15,
-      "Stranglethorn Vale": 0.15,
-      "Dustwallow Marsh": 0.1
+      "Tanaris": 0.23,
+      "Feralas": 0.23,
+      "Azshara": 0.11,
+      "Stranglethorn Vale": 0.11,
+      "Dustwallow Marsh": 0.08,
+      "Shen'dralas": 0.12,
+      "Riverglades": 0.12
      },
      "50-60": {
-      "Un'Goro Crater": 0.25,
-      "Felwood": 0.2,
-      "Winterspring": 0.2,
-      "Azshara": 0.1,
-      "Silithus": 0.1,
-      "Moonglade": 0.05,
-      "Burning Steppes": 0.1
+      "Un'Goro Crater": 0.2,
+      "Felwood": 0.16,
+      "Winterspring": 0.16,
+      "Azshara": 0.08,
+      "Silithus": 0.08,
+      "Moonglade": 0.04,
+      "Burning Steppes": 0.08,
+      "Mount Hyjal": 0.2
      }
     }
    }
@@ -1001,28 +1031,38 @@
  },
  "dungeons": {
   "20-30": {
-   "Shadowfang Keep": 0.3,
-   "Blackfathom Deeps": 0.3,
-   "Gnomeregan": 0.2,
-   "Razorfen Kraul": 0.2
+   "Shadowfang Keep": 0.23,
+   "Blackfathom Deeps": 0.23,
+   "Gnomeregan": 0.16,
+   "Razorfen Kraul": 0.16,
+   "Excavation Site: Wetlands": 0.15,
+   "City of Dalaran": 0.07
   },
   "30-40": {
-   "Scarlet Monastery": 0.6,
-   "Razorfen Downs": 0.2,
-   "Uldaman": 0.2
+   "Scarlet Monastery": 0.45,
+   "Razorfen Downs": 0.15,
+   "Uldaman": 0.15,
+   "City of Dalaran": 0.13,
+   "The Drowned City": 0.12
   },
   "40-50": {
-   "Zul'Farrak": 0.35,
-   "Maraudon": 0.3,
-   "Uldaman": 0.15,
-   "The Temple of Atal'Hakkar": 0.2
+   "Zul'Farrak": 0.27,
+   "Maraudon": 0.22,
+   "Uldaman": 0.11,
+   "The Temple of Atal'Hakkar": 0.15,
+   "Krol'dok Stronghold": 0.15,
+   "The Drowned City": 0.05,
+   "Alcaz Prison": 0.05
   },
   "50-60": {
-   "Blackrock Depths": 0.4,
-   "Dire Maul": 0.2,
-   "Stratholme": 0.2,
-   "Scholomance": 0.1,
-   "Blackrock Spire": 0.1
+   "Blackrock Depths": 0.34,
+   "Dire Maul": 0.16,
+   "Stratholme": 0.16,
+   "Scholomance": 0.08,
+   "Blackrock Spire": 0.08,
+   "Alcaz Prison": 0.06,
+   "Blackmaw Hold": 0.07,
+   "The Shaper's Terrace": 0.05
   }
  },
  "_endgame": "The 200 hours after level 60, by share of time; capitals: the home capital, the hub of the faction, the others.",
@@ -1036,43 +1076,49 @@
   "world": [
    0.2,
    {
-    "Winterspring": 0.2,
-    "Eastern Plaguelands": 0.2,
-    "Silithus": 0.2,
-    "Burning Steppes": 0.15,
-    "Felwood": 0.1,
-    "Western Plaguelands": 0.1,
-    "Un'Goro Crater": 0.05
+    "Winterspring": 0.14,
+    "Eastern Plaguelands": 0.15,
+    "Silithus": 0.15,
+    "Burning Steppes": 0.11,
+    "Felwood": 0.08,
+    "Western Plaguelands": 0.08,
+    "Un'Goro Crater": 0.04,
+    "Mount Hyjal": 0.25
    }
   ],
   "dungeons": [
    0.2,
    {
-    "Blackrock Spire": 0.3,
-    "Stratholme": 0.2,
-    "Scholomance": 0.2,
-    "Dire Maul": 0.15,
-    "Blackrock Depths": 0.15
+    "Blackrock Spire": 0.24,
+    "Stratholme": 0.16,
+    "Scholomance": 0.16,
+    "Dire Maul": 0.12,
+    "Blackrock Depths": 0.12,
+    "Blackmaw Hold": 0.1,
+    "The Shaper's Terrace": 0.1
    }
   ],
   "raids": [
    0.15,
    {
-    "Molten Core": 0.3,
-    "Onyxia's Lair": 0.1,
-    "Blackwing Lair": 0.2,
-    "Zul'Gurub": 0.15,
-    "Ruins of Ahn'Qiraj": 0.1,
-    "Ahn'Qiraj": 0.1,
-    "Naxxramas": 0.05
+    "Molten Core": 0.18,
+    "Onyxia's Lair": 0.07,
+    "Blackwing Lair": 0.13,
+    "Zul'Gurub": 0.1,
+    "Ruins of Ahn'Qiraj": 0.07,
+    "Ahn'Qiraj": 0.07,
+    "Naxxramas": 0.03,
+    "The Barrow Deeps": 0.15,
+    "Hyjal Summit": 0.2
    }
   ],
   "battlegrounds": [
    0.1,
    {
-    "Warsong Gulch": 0.35,
-    "Arathi Basin": 0.35,
-    "Alterac Valley": 0.3
+    "Warsong Gulch": 0.28,
+    "Arathi Basin": 0.28,
+    "Alterac Valley": 0.24,
+    "Darkspear Islands": 0.2
    }
   ]
  },
@@ -1147,5 +1193,6 @@
    }
   }
  },
- "_races": "token = the race as a condition writes it (UnitRace's token: the Undead are Scourge); next = the zones of the band 10-20. The Skyborne (SKY-1, ADR 0066) are two entries with one token, because the faction changes their classes and their road: both level on Zephras Isle to 12; Valanaar is a subzone of the isle, so their capital is the city their road leads to (the Alliance side Stormwind, the Horde side Orgrimmar). An assumption, not checked in game."
+ "_races": "token = the race as a condition writes it (UnitRace's token: the Undead are Scourge); next = the zones of the band 10-20. The Skyborne (SKY-1, ADR 0066) are two entries with one token, because the faction changes their classes and their road: both level on Zephras Isle to 12; Valanaar is a subzone of the isle, so their capital is the city their road leads to (the Alliance side Stormwind, the Horde side Orgrimmar). An assumption, not checked in game.",
+ "_places": "The places WoW Forever adds (PLACES-1, ADR 0067). The shares are hypotheses from the level ranges, not measures: Riverglades 33-54 in the client's group finder and 35-45 in its quests, reached on foot from the Eastern Kingdoms and by ship from Tanaris, so most of it on the eastern routes; Shen'dralas 35-45, on foot from Desolace, so most of it on the kalimdor routes; Mount Hyjal 55-60, then at 60 for its two raids; Dalaran a short visit on the eastern routes; Deadwind Pass a road one crosses. The old places keep their proportions in what is left. Dungeons by the levels of the guides; the Hall of Thanes is under Ironforge and counts for the Alliance only, the Ruins of Lordaeron are above the Undercity and count for the Horde only. Redridge Mountains and Duskwood are contested in Forever, but no route of the Horde goes through them (no town and no flight master of the Horde there): they have a need for the Alliance only. The later raids of Classic stay in the endgame although they open in later phases: a life of 400 hours reaches them. Skywatcher Plateau is a landmark of Mulgore, with no need of its own."
 }

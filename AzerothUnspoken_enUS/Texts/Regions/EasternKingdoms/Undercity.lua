@@ -523,7 +523,7 @@ AU:RegisterRegionalTexts("tirisfalglades", "enUS", "eastern_undercity", [==[
 		"That apothecary looked me over like an interesting ingredient. I'm leaving now.",
 	},
 	["und.muse.w05.049"] = {
-		"Some of the Forsaken mages studied in Dalaran while they still breathed. Now its walls sit behind a shield in the Alterac foothills, and they speak of it like an old love they won't name.",
+		"Some of the Forsaken mages studied in Dalaran while they still breathed. Its dome has opened, and nobody there asks after them. They speak of it like an old love they won't name.",
 		"Ask a Forsaken mage where the craft was learned and you'll sometimes get a long pause, then the name of a violet city that no longer lets them in.",
 	},
 	["und.muse.w05.050"] = {

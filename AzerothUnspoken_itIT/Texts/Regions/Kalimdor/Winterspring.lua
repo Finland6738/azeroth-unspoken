@@ -242,7 +242,7 @@ AU:RegisterRegionalTexts("winterspring", "itIT", "kalimdor_winterspring", [==[
 		"Il freddo di Winterspring è paziente. Entra prima negli stivali, poi nelle ginocchia, poi nell'umore.",
 	},
 	["wsp.h.muse.07"] = {
-		"I goblin di Everlook non scherzano su Darkwhisper Gorge. Ci fanno il nido i demoni, e nessuno che abbia qualcosa da vendere ci si avvicina.",
+		"I goblin di Everlook non scherzano su Darkwhisper Gorge. Ci fanno il nido i demoni, e la strada per l'Hyjal ci passa proprio in mezzo.",
 		"A sud, in questa terra, c'è una gola dove il freddo sa di zolfo. Demoni, a sentire tutti. Preferisco i grandi felini.",
 	},
 	["wsp.h.muse.08"] = {

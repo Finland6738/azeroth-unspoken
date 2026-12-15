@@ -1607,4 +1607,8 @@ AU:RegisterRegionalPack("mulgore", {
 		tags = { "curiosity:high" }, depth = { "literary", "elevated" },
 		theme = "landscape", motifs = { "grass" },
 		conditions = { zone = "Mulgore", indoors = false } },
+	["mul.landmark.pl1.001"] = { event = "landmark", speaker = "inner", styles = { "everyday" },
+		tags = {}, depth = { "natural", "literary" },
+		theme = "landscape", motifs = { "sky" },
+		conditions = { zone = "Mulgore", landmark = "mulgore.skywatcher_plateau" } },
 ]==])

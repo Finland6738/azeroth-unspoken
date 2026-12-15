@@ -707,8 +707,8 @@ NS:RegisterContextTexts("race:human", "itIT", "base_exploration", [==[
 		"I nostri primi incantatori impararono da mani elfiche, in una guerra contro i troll. Gli umani ci presero la mano in fretta, dicono i racconti. Troppo in fretta, secondo alcuni elfi ancora oggi.",
 	},
 	["race.human.muse.w08.029"] = {
-		"Dalaran si nasconde sotto una cupola viola tra le colline di Alterac. I maghi là dentro dicono che stanno ricostruendo. Tutti gli altri non dicono niente, e ci girano intorno.",
-		"Dalla strada, Dalaran sembra una bolla di sapone grande come una città. Se tenga il pericolo fuori o dentro, nessuno di cui mi fidi sa dirlo.",
+		"Dalaran ha aperto la sua cupola viola tra le colline di Alterac, e là sotto una città c'era davvero, riparata a metà. Quelli che conosco non dicono niente, e ci girano ancora intorno.",
+		"Per anni Dalaran è sembrata una bolla di sapone grande come una città. Adesso è aperta. Se la cupola tenesse il pericolo fuori o dentro, nessuno di cui mi fidi sa dirlo.",
 	},
 	["race.human.muse.w08.030"] = {
 		"A Kul Tiras pensano che chi non sa nuotare sia mezzo morto. Forse hanno ragione: il mondo è grande, e quasi tutto bagnato.",

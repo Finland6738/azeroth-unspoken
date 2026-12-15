@@ -165,6 +165,35 @@ A line with only `class` is spoken by **every** people of that class, so it must
 - A line with only `race = "Skyborne"` is also heard on the isle, by a character who never left it: one that says "down here", "back home" or "these people" writes `["not"] = { zone = "Zephras Isle" }`.
 - In Italian the name stays *Skyborne*, invariable, also as an adjective: "un elfo Skyborne", "gli Skyborne".
 
+### The new places of Forever
+
+What a line may say of each place WoW Forever adds ([ADR 0067](docs/adr/0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md), with the numbers, the levels and the sources). **Sure** = the client's tables; **told** = the wiki or a guide. Nothing was checked in game by us. `Tests/check_peoples.py` fails when a place of [`Data/Places.lua`](AzerothUnspoken/Data/Places.lua) misses its pack, a landmark, its need or its row here. A fact that is not in this table is not known: ask, or leave it out. No weather, colour, smell or tree of these places is known unless it is written here.
+
+| Place | Conditions and pack | What a line may say | What it may not |
+|---|---|---|---|
+| `Riverglades` | `eastern_riverglades`; contested, levels 33-54 | **Sure:** Farholde Keep (Alliance flights), Rog'mar (Horde flights), Powderfuse Port (both); Sunnyglade, Bolder'ok, farms and granges by name. **Told:** a great river through the middle, the sea to the east; goblins hold the port, with a ship to Tanaris; the Twilight's Hammer holds ruined Sunnyglade and digs for something; gnolls, boars, coyotes, vultures; the ogres of Bolder'ok are with the Horde now. Roads lead to the Badlands, Redridge, the Burning Steppes and the Swamp of Sorrows | who is winning; what the cult is looking for |
+| `Shen'dralas` | `kalimdor_shendralas`; contested, levels 35-45 | **Sure:** Valley of Bones, Evenshade's Overlook, Magram Front, Bristleback Retreat, Outcast Hideaway, Forlorn Gardens; no flight master, so no `journey`. **Told:** Highborne ruins of the Shen'dralar, southeast of Desolace, with old crystal pylons and spirits; Mordent Evenshade lives among them; Magram and Gelkis centaur, some of them necromancers, and Bristleback quilboar | that these Highborne, or those of Dire Maul, are the last; that it is a city in use |
+| `Mount Hyjal` | `kalimdor_mounthyjal`; contested, levels 55-60 | **Sure:** flight masters of both factions at the Summit of Eternity and in the Tainted Foothills; Shrine of Aviana, Elderwild, Malorne's Retreat, Cradle of Tranquility, Felblood Scar, Dae'gun, Mourning's Rest. **Told:** a forested mountain, recovering after Archimonde's defeat; one comes in from Winterspring, through Darkwhisper Gorge | that it is closed, or only a legend; what Nordrassil looks like from near |
+| `Dalaran` | `zone = "Dalaran", place = { instanceType = "none" }`, pack `eastern_alterac`; both factions | **Told:** the dome has opened and shows a city under repair; its guards are hostile to both factions at first, the Alliance and the Skyborne are let in sooner | that it is closed under its dome, or a ruin; that the speaker is welcome; its shops, its inn, a flight |
+| Skywatcher Plateau | `landmark = "mulgore.skywatcher_plateau"`, pack `kalimdor_mulgore` | **Sure:** a plateau of Mulgore. **Told:** people there have work for the Horde | who lives there |
+| `The Hall of Thanes` | dungeon, 13-20 | **Told:** old halls beneath the High Seat of Ironforge, ghosts | that nobody knows of it |
+| `Ruins of Lordaeron` | dungeon, 15-22 | **Sure:** King's Alley, Market Street, Lordaeron Graveyard, Lordamere Overlook. **Told:** undead hold the ruins above the Undercity | that the ruins are empty |
+| `Excavation Site: Wetlands` | dungeon, 26-33 | **Sure:** Lost Marsh, Stalker's Thicket, Lost Dig Site, Site of the Guardian. **Told:** entered from Whelgar's Excavation Site; a Relic Guardian at the end | |
+| `City of Dalaran` | dungeon, 28-35; write `zone = "City of Dalaran"` | **Told:** entered by the sewers, with a key; undead and loose magic in a city the Kirin Tor are still mending | |
+| `The Drowned City` | dungeon, 35-42 | **Sure:** Flooded Shrine, Deep Archives, Altar of the Serpent, Sunken Hollow. **Told:** a sunken troll city off Stranglethorn, entered under water | |
+| `Krol'dok Stronghold` | dungeon, 40-47 | **Told:** an ogre stronghold in the Riverglades, with the Twilight's Hammer inside | |
+| `Alcaz Prison` | dungeon, 48-55 | **Told:** under the keep of Alcaz Island, off Dustwallow Marsh; jailers and naga | who the prisoners are |
+| `Blackmaw Hold` | dungeon, 55-60 | **Sure:** Blackmaw Grove, Festering Grotto, Defiled Peak. **Told:** the hold of the Blackmaw furbolgs in Azshara | |
+| `The Shaper's Terrace` | dungeon, 58-60 | **Sure:** Verdant Plains, Crystalline Highlands, Botanical Grounds, Lost Tar Pits. **Told:** by the northern pylon of Un'Goro; giant reptiles | who made it, as a fact |
+| `The Barrow Deeps` | raid of 10, level 60 | **Sure:** Vault of Chains, Vor'danar Prison, Shimmering Cavern, Fungi Forest. **Told:** old druid dens under Mount Hyjal, once Illidan's prison | |
+| `Hyjal Summit` | raid of 20, level 60 | **Sure:** Southern Peaks, Verdant Labyrinth, The Undergrove, Dreambound Pinnacle. **Told:** the top of the mountain, with corrupted keepers of the wild | |
+| `Darkspear Islands` | battleground, from level 30 | **Sure:** storm-torn islands off the coast of Durotar, sacred to the Darkspear; the Alliance wants a foothold there | that they are the Echo Isles |
+
+- **The inside of a dungeon and the ground outside its door.** Ruins of Lordaeron, Excavation Site: Wetlands, Krol'dok Stronghold, Blackmaw Hold and The Shaper's Terrace are also the names of subzones. A line about the inside adds `place = { instanceType = "party" }`.
+- **Redridge Mountains and Duskwood are contested.** A line that greets Lakeshire or Darkshire as friends, or an orc as the enemy, writes `faction = "Alliance"`.
+- **Never count or list "all" the zones, dungeons, raids or battlegrounds**, and never write "the last", "the only" or "nobody has ever" about a place: Blizzard has announced more of them.
+- The names stay in English in Italian lines.
+
 ### Themes and motifs
 
 Every intention declares **one theme** and **zero to three motifs** (`theme = "loss", motifs = { "grave", "rain" }`), from the closed vocabularies of [`AzerothUnspoken/Data/Themes.lua`](AzerothUnspoken/Data/Themes.lua), where each theme has a one-line meaning. The engine uses them to keep the same idea and the same images from coming back too soon ([ADR 0029](docs/adr/0029-specificity-tiers-themes-motifs-and-category-quotas.md)); the validator rejects a name that is not in the lists. How to choose:

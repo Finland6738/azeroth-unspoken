@@ -1272,7 +1272,7 @@ NS:AddTexts("enUS", {
 	},
 	["faction.alliance.muse.w10.015"] = {
 		"Seven human kingdoms stood behind the first Alliance, with dwarves and elves besides. Count the banners from that list still flying and you'll have fingers to spare.",
-		"Lordaeron fallen, Alterac sold, Gilneas walled, Stromgarde in ruins, Dalaran under its dome. The first Alliance didn't lose a war; it lost its members one by one.",
+		"Lordaeron fallen, Alterac sold, Gilneas walled, Stromgarde in ruins, Dalaran shut away for years. The first Alliance didn't lose a war; it lost its members one by one.",
 	},
 	["faction.alliance.muse.w10.016"] = {
 		"At Light's Hope the Argent Dawn takes anyone who'll stand against the dead, Alliance and Horde alike. The Scourge has managed what no king could, and made both sides share a chapel.",

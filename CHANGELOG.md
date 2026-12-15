@@ -8,6 +8,21 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### PLACES-1: Forever's new zones, dungeons, raids and battleground (part of issue #571, ADR 0067)
+
+The addon was written for Classic's places. This step teaches it those WoW Forever adds, as data, and corrects the older lines they make false. The full voice of these places comes with the next content waves. Saved data is unchanged. Nothing was checked in the game client
+(checklist: [`docs/G1_checklist.md`](docs/G1_checklist.md), PL1).
+
+- **Added: the zones Riverglades** (map 2548), **Shen'dralas** (2652) **and Mount Hyjal** (2482), contested, with their landmarks and a pack each; **Dalaran**, whether the client calls it a zone or a subzone of the Alterac Mountains; **Skywatcher Plateau** in Mulgore.
+- **Added: the instances** The Hall of Thanes, Ruins of Lordaeron, Excavation Site: Wetlands, City of Dalaran, The Drowned City, Krol'dok Stronghold, Alcaz Prison, Blackmaw Hold, The Shaper's Terrace, The Barrow Deeps, Hyjal Summit and Darkspear Islands, by name and by number.
+- **Added: a small first voice** (33 intentions, 66 texts per language, author `ai-places1`): the Riverglades, Shen'dralas and Mount Hyjal 8 each, Dalaran 5, Deadwind Pass 3 (it had no line of its own), Skywatcher Plateau 1. [Review sheet](docs/content/reviews/PLACES-1.md). Totals: **48,314 intentions, 115,335 texts
+  per language**.
+- **Changed: Redridge Mountains and Duskwood are contested**, as in the client's tables (they were the Alliance's). Eight of their lines now ask for an Alliance character. NPCs who ask you to visit a place can name the three new zones.
+- **Changed: Marshal's Refuge** (Un'Goro Crater) is neutral ground, like the other towns of both factions: the line about a place where everyone is welcome can be said there.
+- **Fixed: older lines the new places make false.** 48,281 intentions scanned, about 970 read, 22 changed: 12 rewritten in both languages (Dalaran's dome has opened; Darkwhisper Gorge is the road to Hyjal; the Highborne of Dire Maul are not the last), 14 given a condition (4 had both).
+- **Changed: the need model** goes through every new place. Gaps per language: soft 485, strict 539, random 170,579; 60 waves. The first row of [WAVES.md](docs/content/WAVES.md) holds the new places.
+- **Added: a check of the places** in `Tests/check_peoples.py`: it fails when a zone or an instance misses its number, its pack, its landmarks, its need or its row in the guide for writers (CONTRIBUTING, *The new places of Forever*).
+
 ## [0.3.8] - 2026-12-15
 
 A development preview on top of 0.3.7. It gives **the Skyborne**, the ninth people of WoW Forever, their full voice

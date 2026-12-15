@@ -154,6 +154,78 @@ T.run("Place:Lookup: mapID verificato > nome > mapID non verificato", function()
 	T.eq(Place.Key(MakeSecret(), MakeSecret()), nil, "valori segreti: nessuna chiave")
 end)
 
+-- PLACES-1 (ADR 0067): the places WoW Forever adds, as the client tables name and number them
+T.run("PLACES-1: the new zones of Forever are known by name and by number, and belong to nobody", function()
+	Fresh()
+	for _, z in ipairs({ { "Riverglades", 2548, "eastern", "plains" }, { "Shen'dralas", 2652, "kalimdor", "ruin" },
+		{ "Mount Hyjal", 2482, "kalimdor", "mountain" }, { "Redridge Mountains", 1433, "eastern", "mountain" },
+		{ "Duskwood", 1431, "eastern", "dark" }, { "Deadwind Pass", 1430, "eastern", "dark" } }) do
+		P.zone, P.mapID, P.continentMap = z[1], z[2], z[3] == "eastern" and 1415 or 1414
+		local ctx = Ctx()
+		local p = ctx.place
+		T.eq(p.zoneName, z[1], z[1])
+		T.eq(p.continent, z[3], z[1] .. ": continent")
+		T.eq(ctx.mood, z[4], z[1] .. ": mood")
+		T.eq(p.territory, "contested", z[1] .. ": of neither faction, when the client does not say")
+		P.zone = "a name in another language"
+		T.eq(Ctx().place.zoneName, z[1], z[1] .. ": by its number")
+		T.eq(Place.zones[z[1]].verified, nil, z[1] .. ": not verified in game")
+	end
+	Fresh()
+end)
+
+T.run("PLACES-1: Dalaran, whether the client calls it a zone or a subzone of the Alterac Mountains", function()
+	Fresh()
+	local here = { zone = "Dalaran", place = { instanceType = "none" } }
+	P.zone, P.subzone, P.mapID, P.continentMap = "Dalaran", "", 1416, 1415
+	local ctx = Ctx()
+	T.eq(ctx.place.zoneName, "Dalaran", "as a zone: its own entry, not the one of the map")
+	T.eq(ctx.mood, nil, "no mood")
+	T.eq(ctx.place.area, "alteracmountains", "the pack of the Alterac Mountains")
+	T.ok(Engine.SafeMatch(here, ctx), "a line of Dalaran")
+	T.ok(not Engine.SafeMatch({ zone = "Alterac Mountains" }, ctx), "and no line of the snow around it")
+	P.zone, P.subzone = "Alterac Mountains", "Dalaran"
+	ctx = Ctx()
+	T.ok(Engine.SafeMatch(here, ctx), "as a subzone: the same line")
+	T.eq(ctx.landmark, "alterac.dalaran", "and the landmark")
+	-- the dungeon under the city has streets of the same name
+	P.zone, P.subzone, P.mapID = "City of Dalaran", "Dalaran", nil
+	P.instance, P.instanceType, P.instanceName, P.instanceID = true, "party", "City of Dalaran", 2959
+	ctx = Ctx()
+	T.eq(ctx.place.zoneName, "City of Dalaran", "the dungeon")
+	T.ok(not Engine.SafeMatch(here, ctx), "inside the dungeon the lines of the city are silent")
+	Fresh()
+end)
+
+T.run("PLACES-1: the new dungeons, raids and battleground, by name and by number", function()
+	Fresh()
+	for name, d in pairs({ ["The Hall of Thanes"] = { 3065, "party" }, ["Ruins of Lordaeron"] = { 2999, "party" },
+		["Excavation Site: Wetlands"] = { 2998, "party" }, ["City of Dalaran"] = { 2959, "party" },
+		["The Drowned City"] = { 2970, "party" }, ["Krol'dok Stronghold"] = { 3039, "party" },
+		["Alcaz Prison"] = { 2994, "party" }, ["Blackmaw Hold"] = { 2974, "party" },
+		["The Shaper's Terrace"] = { 3001, "party" }, ["The Barrow Deeps"] = { 3052, "raid" },
+		["Hyjal Summit"] = { 2981, "raid" }, ["Darkspear Islands"] = { 2997, "pvp" } }) do
+		P.zone, P.mapID = name, nil
+		P.instance, P.instanceType, P.instanceName, P.instanceID = true, d[2], name, d[1]
+		local p = Ctx().place
+		T.eq(p.zoneName, name, name)
+		T.eq(p.source, "name", name .. ": by name")
+		T.eq(Place.instances[name].kind, d[2], name .. ": kind")
+		P.zone, P.instanceName = "x", "x"
+		T.eq(Ctx().place.zoneName, name, name .. ": by its number")
+	end
+	-- the ruins above the Undercity have the dungeon's name, as a subzone: only the instance is the dungeon
+	Fresh()
+	P.zone, P.subzone, P.mapID = "Tirisfal Glades", "Ruins of Lordaeron", 1420
+	T.ok(not Engine.SafeMatch({ zone = "Ruins of Lordaeron", place = { instanceType = "party" } }, Ctx()), "outside its door")
+	-- the refuge of Un'Goro is neutral ground, the plateau of Mulgore a landmark
+	P.zone, P.subzone, P.mapID = "Un'Goro Crater", "Marshal's Refuge", 1449
+	T.ok(Engine.SafeMatch({ place = { tags = "neutral" } }, Ctx()), "Marshal's Refuge is neutral")
+	P.zone, P.subzone, P.mapID = "Mulgore", "Skywatcher Plateau", 1412
+	T.eq(Ctx().landmark, "mulgore.skywatcher_plateau", "Skywatcher Plateau")
+	Fresh()
+end)
+
 T.run("ctx.place senza API: tutto 'non lo so', nessun errore", function()
 	Fresh()
 	local saved = { C_Map = C_Map, C_PvP = C_PvP, GetInstanceInfo = GetInstanceInfo, UnitGroupRolesAssigned = UnitGroupRolesAssigned }

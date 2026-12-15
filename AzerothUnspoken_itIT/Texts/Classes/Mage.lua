@@ -702,7 +702,7 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 		"La parte spettacolare dura un secondo. Gli altri dieci anni li passi a litigare con un libro.",
 	},
 	["cls.mage.muse.w06.008"] = {
-		"Dalaran se ne sta sotto la sua cupola, si dice, a ripararsi dietro lo scudo. Un giorno vorrei vederla, anche solo da fuori.",
+		"Dalaran ha aperto la sua cupola, si dice, con le riparazioni ancora a metà. Mi piace una città che si fa vedere in abiti da lavoro.",
 		"Il Kirin Tor sta ricostruendo, o almeno così dicono gli studiosi. Una città di maghi, spezzata da cose più forti dei maghi. È un pensiero che mi tiene coi piedi per terra.",
 		"Qualunque cosa sia successa a Dalaran, i libri sopravvissuti devono valere più dell'oro. Darei molto per un pomeriggio in mezzo a loro.",
 	},
@@ -6398,13 +6398,13 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 		"posa un piede lentamente, saggia se cede, e solo allora gli affida il resto.",
 	},
 	["cls.mage.muse.w37.tower.001"] = {
-		"L'erba, mi dicono, cresce fino alla cupola di Dalaran e lì si ferma, in una riga netta. Mi piacerebbe sapere quale delle due parti l'ha deciso.",
-		"Chi passa accanto alla cupola di Dalaran abbassa la voce. Da dentro non esce un suono, e viene spontaneo ricambiare.",
-		"Pare che i contadini dalle parti di Dalaran arino intorno alla cupola come altrove si ara intorno a un masso. Chissà perché, mi dà pace.",
+		"L'erba, mi dicono, cresce fino al bordo della vecchia cupola di Dalaran e lì si ferma, in una riga netta. Nessuno le ha detto che la cupola è aperta.",
+		"Chi passa accanto a Dalaran abbassa ancora la voce. La cupola si è aperta, l'abitudine è rimasta.",
+		"Pare che i contadini dalle parti di Dalaran, arando, girino ancora al largo del bordo della cupola, come altrove si gira intorno a un masso. Chissà perché, mi dà pace.",
 	},
 	["cls.mage.muse.w37.tower.002"] = {
-		"E le consegne, a Dalaran, come fanno? Sotto quella cupola qualcuno avrà pur finito le candele.",
-		"Una città intera chiusa dentro con i propri esperti. Figurati le liti sulle fognature.",
+		"E le consegne, a Dalaran, tutti quegli anni, come le facevano? Sotto quella cupola qualcuno avrà pur finito le candele.",
+		"Anni chiusi dentro, e soltanto con degli esperti. Figurati le liti sulle fognature.",
 		"A Dalaran i tetti li riparano i maghi? Allora ci piove dentro.",
 	},
 	["cls.mage.muse.w37.tower.003"] = {

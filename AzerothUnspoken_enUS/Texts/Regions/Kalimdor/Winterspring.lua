@@ -242,7 +242,7 @@ AU:RegisterRegionalTexts("winterspring", "enUS", "kalimdor_winterspring", [==[
 		"Winterspring's cold is patient. It gets into the boots first, then the knees, then the mood.",
 	},
 	["wsp.h.muse.07"] = {
-		"The goblins of Everlook don't joke about Darkwhisper Gorge. Demons nest in it, and nobody with anything to sell goes near.",
+		"The goblins of Everlook don't joke about Darkwhisper Gorge. Demons nest in it, and the road to Hyjal runs straight through.",
 		"Somewhere in the south of this land there's a gorge where the cold smells of sulfur. Demons, by every account. I'd rather the cats.",
 	},
 	["wsp.h.muse.08"] = {

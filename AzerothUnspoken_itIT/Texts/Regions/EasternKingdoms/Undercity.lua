@@ -523,7 +523,7 @@ AU:RegisterRegionalTexts("tirisfalglades", "itIT", "eastern_undercity", [==[
 		"Quello speziale mi squadrava come un ingrediente interessante. Me ne vado.",
 	},
 	["und.muse.w05.049"] = {
-		"Alcuni maghi dei Reietti hanno studiato a Dalaran quando ancora respiravano. Ora le sue mura stanno dietro una barriera, ai piedi dell'Alterac, e ne parlano come di un vecchio amore che non nominano.",
+		"Alcuni maghi dei Reietti hanno studiato a Dalaran quando ancora respiravano. La cupola si è aperta, e di loro, laggiù, nessuno chiede. Ne parlano come di un vecchio amore che non nominano.",
 		"Chiedi a un mago dei Reietti dove ha imparato l'arte e a volte otterrai una lunga pausa, poi il nome di una città viola che non lo lascia più entrare.",
 	},
 	["und.muse.w05.050"] = {

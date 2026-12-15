@@ -1552,9 +1552,9 @@ NS:AddTexts("enUS", {
 		"Lordaeron fell and somebody still opened a shop the week after. That's the kind of stubborn I'm aiming for.",
 	},
 	["muse.w11.history.103"] = {
-		"Dalaran is rebuilding under a dome of violet light. Mages have never lacked confidence.",
-		"The mages raised a shining shield over the ruins of their city. Nobody outside quite knows what goes on in there, which is how mages like it.",
-		"A city of mages, flattened and rebuilt behind glowing walls. Some lessons just don't take.",
+		"Dalaran has opened its dome with the repairs still going on. Mages have never lacked confidence.",
+		"For years nobody outside knew what the mages were doing under that shield. Now it's open, and people still aren't sure. That's how mages like it.",
+		"A city of mages, flattened by magic and rebuilt by mages. Some lessons just don't take.",
 	},
 	["muse.w11.history.104"] = {
 		"After Quel'Thalas fell, its people scattered into a handful of lonely outposts. One bad year can turn a kingdom into a rumor.",

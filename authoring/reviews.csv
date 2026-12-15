@@ -36831,3 +36831,69 @@ id,intention_id,reviewer,verdict,note,date
 20261215T052945Z-ec81a0e1a4,race.skyborne.npcd_guard_directions.w38.top.001,owner,approved,"W38, approved by the wave session under the owner's rule of 2026-11-02",2026-12-15T05:29:45Z
 20261215T052945Z-f38dbe903f,race.gnome.heal.w38.top.015,owner,approved,"W38, approved by the wave session under the owner's rule of 2026-11-02",2026-12-15T05:29:45Z
 20261215T052945Z-f4e626d6a1,race.gnome.rezother.w38.top.002,owner,approved,"W38, approved by the wave session under the owner's rule of 2026-11-02",2026-12-15T05:29:45Z
+20261215T084125Z-011dda9b13,rvg.muse.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-015f1622f9,rvg.muse.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-04fac4106b,rvg.landmark.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-124b2071cf,dwd.muse.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-12dad539e5,dal.zone.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-13da662896,rvg.zone.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-14f5f8d2d8,hyj.zone.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-1daaf47951,hyj.zone.pl1.003,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-2104393b32,dwd.zone.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-2ac23613fb,hyj.muse.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-2eeeec224c,hyj.muse.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-2f625e206c,dal.muse.pl1.003,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-33b80c4b68,rvg.muse.pl1.003,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-3967141601,hyj.zone.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-3b94694037,dwd.muse.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-3bda5eb8eb,shd.muse.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-3c7b4cc28f,hyj.muse.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-49743a4da8,hyj.landmark.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-4e8cb47870,rvg.battle.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-54c0fe95ed,dal.muse.pl1.003,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-6025886f22,hyj.battle.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-6a05ffd3b8,rvg.landmark.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-6ba6ddf2fa,rvg.muse.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-71f2e92c55,dal.zone.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-74f70bea7d,shd.zone.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-75e5f6c7ec,hyj.muse.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-7942cb16c5,rvg.battle.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-7c4af0aa16,shd.muse.pl1.003,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-805e22aec9,hyj.zone.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-87cfc80c02,dal.zone.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-89afc5146d,mul.landmark.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-937d52338c,hyj.battle.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-949ec1ea3b,hyj.zone.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-9c31f7eeb2,shd.muse.pl1.003,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-9f04452ef8,shd.landmark.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-a0487637ed,rvg.muse.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-a2073c5258,shd.zone.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-a477baffe2,rvg.landmark.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-a58b4b4577,dwd.muse.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-a9823f70b7,rvg.muse.pl1.003,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-a9f95dac22,mul.landmark.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-aa739e5a07,shd.muse.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-aaea20b3d6,dal.muse.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-ab67bc1931,dal.muse.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-ad9f0db38c,shd.muse.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-b1077b88e5,shd.battle.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-ba39a84aa5,shd.landmark.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-bb618773d3,dal.muse.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-c9ff57d3cc,shd.zone.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-cb0147792b,hyj.zone.pl1.003,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-ceae522894,dwd.zone.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-d0364a0ea5,rvg.zone.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-d66ef76bde,hyj.muse.pl1.003,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-dcb08f2711,hyj.muse.pl1.003,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-dd9b0b43af,shd.muse.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-dd9e1ea248,shd.landmark.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-ddddea58d8,dwd.muse.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-e61766fae4,dal.muse.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-e65bc1aecc,hyj.landmark.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-e7d3de43b5,shd.landmark.pl1.002,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-e9f8c8cb56,dal.zone.pl1.002,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-ecce538770,rvg.zone.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-f39733dabd,shd.battle.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-f6d5157df5,rvg.landmark.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z
+20261215T084125Z-fabb2184f9,shd.zone.pl1.001,ai-places1,comment,,2026-12-15T08:41:25Z
+20261215T084125Z-ff460ab9b2,rvg.zone.pl1.001,owner,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02",2026-12-15T08:41:25Z

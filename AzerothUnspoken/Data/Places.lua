@@ -22,8 +22,8 @@ NS:RegisterPlaces({
 		-- Regni Orientali
 		["Elwynn Forest"] = { map = 1429, continent = "eastern", faction = "Alliance", tags = { "forest", "farmland" } },
 		["Westfall"] = { map = 1436, continent = "eastern", faction = "Alliance", tags = { "plains", "farmland", "coast" } },
-		["Redridge Mountains"] = { map = 1433, continent = "eastern", faction = "Alliance", tags = { "mountain", "wilds" } },
-		["Duskwood"] = { map = 1431, continent = "eastern", faction = "Alliance", tags = { "dark", "forest", "cursed" } },
+		["Redridge Mountains"] = { map = 1433, continent = "eastern", tags = { "mountain", "wilds" } },
+		["Duskwood"] = { map = 1431, continent = "eastern", tags = { "dark", "forest", "cursed" } },
 		["Dun Morogh"] = { map = 1426, continent = "eastern", faction = "Alliance", tags = { "snow", "mountain", "dwarven" } },
 		["Loch Modan"] = { map = 1432, continent = "eastern", faction = "Alliance", tags = { "mountain", "dwarven" } },
 		["Wetlands"] = { map = 1437, continent = "eastern", tags = { "swamp", "wilds" } },
@@ -42,6 +42,14 @@ NS:RegisterPlaces({
 		["Swamp of Sorrows"] = { map = 1435, continent = "eastern", tags = { "swamp", "ruin" } },
 		["Blasted Lands"] = { map = 1419, continent = "eastern", tags = { "fire", "wilds", "cursed" } },
 		["Stranglethorn Vale"] = { map = 1434, continent = "eastern", tags = { "jungle", "coast", "troll" } },
+		-- PLACES-1 (ADR 0067): the zones WoW Forever adds. Map numbers, names and "contested" from the client tables of
+		-- build 1.60.1.71427 (UiMap, AreaTable: no faction), not checked in game. Redridge and Duskwood above are
+		-- contested for the same table: in Classic they were the Alliance's.
+		["Riverglades"] = { map = 2548, continent = "eastern", tags = { "plains", "farmland", "coast" } },
+		-- Dalaran has no uiMapID: the client gives the map of the Alterac Mountains or none. Its name may come as the zone
+		-- or as a subzone of Alterac, and `zone = "Dalaran"` is true of both. It shares Alterac's area, so its lines are in
+		-- that pack. No mood: a city under repair is neither a city like the capitals nor a ruin.
+		["Dalaran"] = { continent = "eastern", area = "alteracmountains", tags = { "human", "arcane" } },
 		["Stormwind City"] = { map = 1453, continent = "eastern", faction = "Alliance", capital = true, area = "elwynnforest", tags = { "capital", "human", "port" } },
 		["Ironforge"] = { map = 1455, continent = "eastern", faction = "Alliance", capital = true, area = "dunmorogh", tags = { "capital", "dwarven", "mountain" } },
 		["Undercity"] = { map = 1458, continent = "eastern", faction = "Horde", capital = true, area = "tirisfalglades", tags = { "capital", "forsaken", "dark" } },
@@ -64,6 +72,8 @@ NS:RegisterPlaces({
 		["Moonglade"] = { map = 1450, continent = "kalimdor", tags = { "sacred", "forest" } },
 		["Silithus"] = { map = 1451, continent = "kalimdor", tags = { "desert", "cursed" } },
 		["Winterspring"] = { map = 1452, continent = "kalimdor", tags = { "snow", "mountain", "wilds" } },
+		["Shen'dralas"] = { map = 2652, continent = "kalimdor", tags = { "ruin", "elven" } },
+		["Mount Hyjal"] = { map = 2482, continent = "kalimdor", tags = { "mountain", "forest", "elven", "sacred" } },
 		["Orgrimmar"] = { map = 1454, continent = "kalimdor", faction = "Horde", capital = true, area = "durotar", tags = { "capital", "orcish", "desert" } },
 		["Thunder Bluff"] = { map = 1456, continent = "kalimdor", faction = "Horde", capital = true, area = "mulgore", tags = { "capital", "tauren", "plains" } },
 		["Darnassus"] = { map = 1457, continent = "kalimdor", faction = "Alliance", capital = true, area = "teldrassil", tags = { "capital", "elven", "sacred" } },
@@ -87,6 +97,12 @@ NS:RegisterPlaces({
 		["The Crossroads"] = { tags = { "town" } },
 		["Light's Hope Chapel"] = { tags = { "sacred", "neutral" } },
 		["Nijel's Point"] = { tags = { "town" } },
+		-- PLACES-1: the refuge of Un'Goro keeps both factions' flight masters (client table TaxiNodes); the port of the
+		-- Riverglades is the goblins', the other two are the Horde's and the Alliance's
+		["Marshal's Refuge"] = { tags = { "neutral" } },
+		["Powderfuse Port"] = { tags = { "port", "town", "neutral" } },
+		["Rog'mar"] = { tags = { "town" } },
+		["Farholde Keep"] = { tags = { "town" } },
 	},
 	instances = {
 		-- dungeon
@@ -109,7 +125,22 @@ NS:RegisterPlaces({
 		["Dire Maul"] = { id = 429, kind = "party", tags = { "ruin", "elven" } },
 		["Stratholme"] = { id = 329, kind = "party", tags = { "plague", "undead", "ruin" } },
 		["Scholomance"] = { id = 289, kind = "party", tags = { "dark", "undead" } },
+		-- PLACES-1 (ADR 0067): the dungeons of Forever, by the name and the number of the client table Map (not checked in
+		-- game). Five of them share their name with a subzone outside their door (Ruins of Lordaeron, Excavation Site:
+		-- Wetlands, Krol'dok Stronghold, Blackmaw Hold, The Shaper's Terrace): a line of the inside adds
+		-- `place = { instanceType = "party" }`.
+		["The Hall of Thanes"] = { id = 3065, kind = "party", tags = { "deep", "dwarven" } },
+		["Ruins of Lordaeron"] = { id = 2999, kind = "party", tags = { "ruin", "undead" } },
+		["Excavation Site: Wetlands"] = { id = 2998, kind = "party", tags = { "swamp", "wilds" } },
+		["City of Dalaran"] = { id = 2959, kind = "party", tags = { "human", "arcane" } },
+		["The Drowned City"] = { id = 2970, kind = "party", tags = { "ruin", "troll", "coast" } },
+		["Krol'dok Stronghold"] = { id = 3039, kind = "party", tags = { "wilds" } },
+		["Alcaz Prison"] = { id = 2994, kind = "party", tags = { "deep", "prison", "coast" } },
+		["Blackmaw Hold"] = { id = 2974, kind = "party", tags = { "wilds", "cursed" } },
+		["The Shaper's Terrace"] = { id = 3001, kind = "party", tags = { "wilds" } },
 		-- incursioni
+		["The Barrow Deeps"] = { id = 3052, kind = "raid", tags = { "deep", "elven", "prison" } },
+		["Hyjal Summit"] = { id = 2981, kind = "raid", tags = { "mountain", "elven" } },
 		["Molten Core"] = { id = 409, kind = "raid", tags = { "fire", "deep" } },
 		["Onyxia's Lair"] = { id = 249, kind = "raid", tags = { "fire", "dragon", "deep" } },
 		["Blackwing Lair"] = { id = 469, kind = "raid", tags = { "fire", "dragon" } },
@@ -120,6 +151,7 @@ NS:RegisterPlaces({
 		-- campi di battaglia
 		["Warsong Gulch"] = { id = 489, map = 1460, kind = "pvp", tags = { "battlefield", "forest" } },
 		["Arathi Basin"] = { id = 529, map = 1461, kind = "pvp", tags = { "battlefield", "farmland" } },
+		["Darkspear Islands"] = { id = 2997, map = 2524, kind = "pvp", tags = { "battlefield", "coast", "troll" } },
 		["Alterac Valley"] = { id = 30, map = 1459, kind = "pvp", tags = { "battlefield", "snow", "mountain" } },
 	},
 })

@@ -2096,6 +2096,22 @@ Serve un personaggio Skyborne nuovo (di una fazione qualsiasi), o una visita a Z
 - **SKY1.6 · Le capacità razziali.** Lancia Walk on Air, Read Leyline o Skysight fuori dal combattimento e in battaglia. **Atteso:** nessuna frase su una cura o una benedizione (nessuna razziale ha frasi sue).
 - **SKY1.7 · Le coppie nuove.** Con un paladino dei Reietti, uno sciamano nano, un sacerdote gnomo, un mago orco, uno stregone troll o un cacciatore umano, gioca dieci minuti. **Segnala:** ogni frase falsa per te, parola per parola.
 
+## PLACES-1: i posti nuovi di Forever (issue #571)
+
+Nessuno di questi dati è stato controllato in gioco da noi: mandali anche se va tutto bene. In ogni posto scrivi `/au place` e `/run print(C_Map.GetBestMapForUnit("player"), GetRealZoneText(), GetSubZoneText())`.
+
+- **PL1.1 · Le tre zone.** Riverglades, Shen'dralas, Mount Hyjal. **Atteso:** 2548, 2652, 2482; continente `eastern`, `kalimdor`, `kalimdor`; territorio conteso; `/au packs` dice area `riverglades`, `shendralas`, `mounthyjal`.
+  **Segnala:** tutti i valori, e i livelli dei nemici che incontri.
+- **PL1.2 · Dalaran.** Entra in città a piedi dalle Alterac Mountains. **Atteso:** il nome «Dalaran», come zona o come sottozona; `/au packs` area `alteracmountains`; all'arrivo, ogni tanto, una frase sulla cupola aperta. **Segnala:** quale delle due è, il numero
+  della mappa (1416 o nessuno), il territorio, se le guardie ti attaccano, la tua fazione e la tua razza; ogni frase su neve o vette dentro la città.
+- **PL1.3 · Città e punti di riferimento.** Entra a Farholde Keep o a Rog'mar, a Powderfuse Port, a Sunnyglade; nella Valley of Bones, a Evenshade's Overlook; al Summit of Eternity, allo Shrine of Aviana; a Skywatcher Plateau, a Mulgore; a Marshal's Refuge, a Un'Goro.
+  **Atteso:** `/au place` mostra il punto di riferimento; Powderfuse Port e Marshal's Refuge hanno il tag `neutral`. **Segnala:** un nome che il client scrive in un altro modo.
+- **PL1.4 · I voli.** **Atteso:** maestri di volo a Farholde Keep, Rog'mar, Powderfuse Port, Summit of Eternity e Tainted Foothills; nessuno a Shen'dralas e a Dalaran. **Segnala:** qualunque altro.
+- **PL1.5 · Dungeon, incursioni, campo di battaglia.** Dentro ognuno che visiti: `/run print(GetInstanceInfo())` e `/au place`. **Atteso:** Hall of Thanes 3065, Ruins of Lordaeron 2999, Excavation Site 2998, City of Dalaran 2959, Drowned City 2970,
+  Krol'dok Stronghold 3039, Alcaz Prison 2994, Blackmaw Hold 2974, Shaper's Terrace 3001, Barrow Deeps 3052, Hyjal Summit 2981, Darkspear Islands 2997. **Segnala:** il numero, il nome esatto, le sottozone; nella City of Dalaran, ogni frase della città di fuori.
+- **PL1.6 · Redridge e Duskwood.** Con un personaggio dell'Orda. **Atteso:** territorio conteso; nessuna frase che chiami tuo Lakeshire o Darkshire, o nemico un orco. **Segnala:** ogni frase così, parola per parola.
+- **PL1.7 · Le frasi di prima.** Con un mago, con un umano, a Silverpine o a Undercity. **Segnala:** ogni frase che mette ancora Dalaran sotto una cupola chiusa.
+
 ## W38: la voce degli Skyborne
 
 Provato solo con il client finto. Con uno Skyborne, meglio uno per ordine.
@@ -2284,6 +2300,7 @@ BD Bardo ............... colore ok? ___  /e da solo? ___  /s un clic per verso? 
 FX5 pausa .............. frase ferma? ___  stessa frase alla ripresa? ___  nulla in chat? ___  versi fermi? ___  dopo 10 minuti pulita? ___
 FX5 Bardo .............. pausa ferma la condivisione? ___  ritmo (s) ______  brano troppo lungo rifiutato? ___
 FX5 altro .............. testo lungo dall'inizio? ___  flirt: testo intero nel suggerimento? ___  canale non disponibile: automatico? ___  In chat <= 255? ___  testo a mano detto? ___
+PL1 posti nuovi ......... Riverglades ______  Shen'dralas ______  Hyjal ______  Dalaran zona o sottozona? ______  istanze ______  voli ______  frasi false? ______
 SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zona/sottozona ______  continente zephras? ___  area? ___  ID degli NPC ______  frasi false? ______
 LOGO pulsante .......... nitido? ___  colori veri? ___  grigio in pausa? ___  si vede su nero (Aurora)? ___  logo nell'elenco degli addon? ___
 ```

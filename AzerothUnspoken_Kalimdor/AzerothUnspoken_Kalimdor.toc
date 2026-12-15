@@ -33,3 +33,5 @@ UnGoroCrater.lua
 Silithus.lua
 Winterspring.lua
 Zephras.lua
+Shendralas.lua
+MountHyjal.lua

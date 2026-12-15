@@ -1185,10 +1185,10 @@ def need_report():
     check(md.startswith("# Content need") and "## By place" in md and "\r" not in md, "the Markdown report")
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, "WAVES.md")
-        packfiles.write(path, "# Waves\n\nintro\n\n%s\nold\n%s\n\n## How to run a wave\n" % (need.BEGIN, need.END))
+        packfiles.write(path, "# Waves\n\nintro\n\n%s\nthe table before this one\n%s\n\n## How to run a wave\n" % (need.BEGIN, need.END))
         need.write_waves(path, res)
         text = packfiles.read(path)
-        check("intro" in text and "## How to run a wave" in text and "old" not in text and "| W01 |" in text,
+        check("intro" in text and "## How to run a wave" in text and "the table before this one" not in text and "| W01 |" in text,
               "the table of WAVES.md is replaced between its markers, the text around it kept")
         with contextlib.redirect_stdout(io.StringIO()) as out:
             rc = cli.main(["--db", os.path.join(tmp, "a.sqlite"), "need", "--wave", "W01"])

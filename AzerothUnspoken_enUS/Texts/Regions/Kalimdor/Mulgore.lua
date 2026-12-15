@@ -1794,4 +1794,8 @@ AU:RegisterRegionalTexts("mulgore", "enUS", "kalimdor_mulgore", [==[
 		"lifts {g:his|her} head as the whole plain seems to change its mind about something, the grass taking on a new shade from end to end.",
 		"notices the herds in the distance turn their heads together, as if Mulgore had just said something only they could hear.",
 	},
+	["mul.landmark.pl1.001"] = {
+		"Skywatcher Plateau. The plains end, and the sky goes on without them.",
+		"Skywatcher Plateau. I look up at the sky first. It seems to be the custom.",
+	},
 ]==])

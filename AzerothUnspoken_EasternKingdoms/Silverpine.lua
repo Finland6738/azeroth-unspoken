@@ -89,7 +89,7 @@ AU:RegisterRegionalPack("silverpineforest", {
 		conditions = { zone = "Silverpine Forest" } },
 	["slp.muse.08"] = { event = "muse", speaker = "inner", styles = { "ancient", "intimate" },
 		tags = { "curiosity:high" }, depth = { "literary", "elevated" },
-		theme = "magic", motifs = { "light", "water" },
+		theme = "magic", motifs = { "water" },
 		conditions = { zone = "Silverpine Forest" } },
 	["slp.muse.09"] = { event = "muse", speaker = "inner", styles = { "ironic", "intimate" },
 		tags = { "irony:high", "curiosity:high" }, depth = { "natural", "literary" },

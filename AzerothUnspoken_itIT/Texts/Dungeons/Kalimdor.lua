@@ -34,7 +34,7 @@ AU:RegisterRegionalTexts("kalimdor", "itIT", "kalimdor_dungeons", [==[
 	},
 	["drm.muse.02"] = {
 		"Gli Shen'dralar vivono ancora nell'ala occidentale, nutrendosi di un demone che tengono in catene. A volte sopravvivere ha una brutta faccia.",
-		"Un ultimo pugno di highborne, tenuto in vita dal potere di un prigioniero che non osano liberare. Immol'thar paga ogni anno che durano.",
+		"Un pugno di highborne, tenuto in vita dal potere di un prigioniero che non osano liberare. Immol'thar paga ogni anno che durano.",
 	},
 	["drm.muse.03"] = {
 		"passa sotto un arco spezzato scolpito di foglie e di lune, la pietra ancora aggraziata sotto secoli di muschio.",
@@ -319,7 +319,7 @@ AU:RegisterRegionalTexts("kalimdor", "itIT", "kalimdor_dungeons", [==[
 	},
 	["drm.muse.w10.001"] = {
 		"Il principe Tortheldrin governa quel che resta degli Highborne, qui, e lo governa come chi sorveglia una camera blindata. Ogni pergamena è contata due volte.",
-		"Nell'ala ovest gli ultimi Highborne custodiscono i loro libri e i loro segreti. Vedrebbero bruciare Feralas piuttosto che spartire gli uni o gli altri.",
+		"Nell'ala ovest gli Highborne rimasti qui custodiscono i loro libri e i loro segreti. Vedrebbero bruciare Feralas piuttosto che spartire gli uni o gli altri.",
 		"Gli Shen'dralar non sono sopravvissuti al loro impero per fortuna. Ci sono riusciti aggrappandosi a ogni briciolo di potere, senza mai mollarlo.",
 	},
 	["drm.muse.w10.002"] = {

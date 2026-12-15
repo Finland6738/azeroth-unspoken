@@ -84,8 +84,8 @@ AU:RegisterRegionalTexts("alteracmountains", "enUS", "eastern_alterac", [==[
 		"A kingdom that changed sides and lost everything. The mountains look about as welcoming as that story.",
 	},
 	["alt.h.muse.02"] = {
-		"Down by Lordamere, Dalaran sits under its violet dome. The magi are hiding in there, or rebuilding. With magi it's hard to tell.",
-		"That violet dome on the lakeshore. Whatever the human wizards are doing under it, they want no visitors.",
+		"Down by Lordamere, Dalaran has opened its dome at last. Half of it is still being mended, and the magi are no fonder of callers.",
+		"For years there was only a violet dome on that shore. Now there are walls and roofs, and human wizards who want no visitors.",
 	},
 	["alt.h.muse.03"] = {
 		"Every cave up here has its yeti, every ruin its ogre, every village its thief. Alterac rents out everything.",
@@ -119,5 +119,25 @@ AU:RegisterRegionalTexts("alteracmountains", "enUS", "eastern_alterac", [==[
 	["alt.h.victory.02"] = {
 		"That's one less Crushridge. The mountain feels lighter already.",
 		"All that noise, all that size, and now flat on the ground. That's ogres for you.",
+	},
+	["dal.muse.pl1.001"] = {
+		"A city of mages, and still the repairs run late. I find that comforting.",
+		"How do you mend a city like this? Somebody must have a list. I'd hate to see how long it is.",
+	},
+	["dal.muse.pl1.002"] = {
+		"Dalaran came down once, all at once, and here it is, standing up again. Stubbornness must be a school of magic.",
+		"Everyone here reads faster than I do. I can feel it.",
+	},
+	["dal.muse.pl1.003"] = {
+		"Careful what you lean on. In this city it may be holding up a spell.",
+		"I'm only looking. Do they charge for looking?",
+	},
+	["dal.zone.pl1.001"] = {
+		"Dalaran. All that time under a dome, and what it needed was roofers.",
+		"Dalaran, with its dome open. I feel I ought to wipe my feet.",
+	},
+	["dal.zone.pl1.002"] = {
+		"looks up out of habit for a violet dome, and finds nothing between {g:himself|herself} and the weather.",
+		"eyes the mended walls of Dalaran, and the unmended ones, and keeps both hands where they can be seen.",
 	},
 ]==])

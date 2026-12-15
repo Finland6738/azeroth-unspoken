@@ -1272,7 +1272,7 @@ NS:AddTexts("itIT", {
 	},
 	["faction.alliance.muse.w10.015"] = {
 		"Dietro la prima Alleanza c'erano sette regni umani, più i nani e gli elfi. Conta le bandiere di quell'elenco che sventolano ancora: ti avanzano dita.",
-		"Lordaeron caduta, Alterac venduta, Gilneas murata, Stromgarde in rovina, Dalaran sotto la sua cupola. La prima Alleanza non ha perso una guerra: ha perso i suoi membri uno alla volta.",
+		"Lordaeron caduta, Alterac venduta, Gilneas murata, Stromgarde in rovina, Dalaran chiusa per anni sotto una cupola. La prima Alleanza non ha perso una guerra: ha perso i suoi membri uno alla volta.",
 	},
 	["faction.alliance.muse.w10.016"] = {
 		"A Light's Hope l'Argent Dawn accoglie chiunque sia disposto a opporsi ai morti, Alleanza e Orda allo stesso modo. Il Flagello è riuscito dove nessun re ce l'ha fatta: ha fatto dividere una cappella alle due parti.",

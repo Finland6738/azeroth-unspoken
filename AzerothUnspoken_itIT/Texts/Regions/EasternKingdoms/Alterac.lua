@@ -84,8 +84,8 @@ AU:RegisterRegionalTexts("alteracmountains", "itIT", "eastern_alterac", [==[
 		"Un regno che ha cambiato bandiera e ha perso tutto. Le montagne hanno l'aria accogliente quanto quella storia.",
 	},
 	["alt.h.muse.02"] = {
-		"Laggiù, presso il Lordamere, Dalaran se ne sta sotto la sua cupola viola. I maghi lì dentro si nascondono, o ricostruiscono. Con i maghi è difficile dirlo.",
-		"Quella cupola viola sulla riva del lago. Qualunque cosa facciano là sotto i maghi degli umani, non vogliono visite.",
+		"Laggiù, presso il Lordamere, Dalaran ha finalmente aperto la cupola. Metà è ancora da riparare, e ai maghi le visite non piacciono più di prima.",
+		"Per anni, su quella riva, c'era soltanto una cupola viola. Adesso ci sono mura e tetti, e maghi degli umani che non vogliono visite.",
 	},
 	["alt.h.muse.03"] = {
 		"Ogni grotta quassù ha il suo yeti, ogni rovina il suo ogre, ogni villaggio il suo ladro. Alterac affitta tutto.",
@@ -119,5 +119,25 @@ AU:RegisterRegionalTexts("alteracmountains", "itIT", "eastern_alterac", [==[
 	["alt.h.victory.02"] = {
 		"Un Crushridge in meno. La montagna sembra già più leggera.",
 		"Tanto rumore, tanta stazza, e adesso a terra. Gli ogre sono fatti così.",
+	},
+	["dal.muse.pl1.001"] = {
+		"Una città di maghi, e i lavori vanno a rilento lo stesso. Mi consola.",
+		"Come si ripara una città così? Qualcuno avrà un elenco. Non vorrei vedere quanto è lungo.",
+	},
+	["dal.muse.pl1.002"] = {
+		"Dalaran è crollata una volta, tutta insieme, ed eccola che si rialza. La testardaggine dev'essere una scuola di magia.",
+		"Qui leggono tutti più in fretta di me. Si sente.",
+	},
+	["dal.muse.pl1.003"] = {
+		"Attenzione a dove ci si appoggia. In questa città potrebbe reggere un incantesimo.",
+		"Guardo soltanto. Guardare si paga?",
+	},
+	["dal.zone.pl1.001"] = {
+		"Dalaran. Tanto tempo sotto una cupola, e quello che le serviva erano i muratori.",
+		"Dalaran, a cupola aperta. Mi viene da pulirmi le scarpe.",
+	},
+	["dal.zone.pl1.002"] = {
+		"alza gli occhi per abitudine in cerca di una cupola viola, e fra sé e il cielo non trova più niente.",
+		"osserva i muri riparati di Dalaran, e quelli ancora da riparare, e tiene le mani bene in vista.",
 	},
 ]==])

@@ -31,6 +31,8 @@ SearingGorge.lua
 Hinterlands.lua
 SwampOfSorrows.lua
 BlastedLands.lua
+Riverglades.lua
+DeadwindPass.lua
 BurningSteppes.lua
 EasternPlaguelands.lua
 Dungeons.lua

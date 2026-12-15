@@ -1552,9 +1552,9 @@ NS:AddTexts("itIT", {
 		"È caduto Lordaeron, e la settimana dopo qualcuno ha riaperto bottega lo stesso. È quel genere di testardaggine che cerco.",
 	},
 	["muse.w11.history.103"] = {
-		"Dalaran si ricostruisce sotto una cupola di luce viola. Ai maghi la fiducia in se stessi non è mai mancata.",
-		"I maghi hanno alzato uno scudo scintillante sulle rovine della loro città. Fuori nessuno sa bene cosa succeda là dentro, e ai maghi piace così.",
-		"Una città di maghi, rasa al suolo e ricostruita dietro mura luminose. Certe lezioni non attecchiscono.",
+		"Dalaran ha aperto la cupola con i lavori ancora in corso. Ai maghi la fiducia in se stessi non è mai mancata.",
+		"Per anni, da fuori, nessuno ha saputo che cosa facessero i maghi sotto quello scudo. Adesso è aperto, e nessuno ne è ancora sicuro. Ai maghi piace così.",
+		"Una città di maghi, rasa al suolo dalla magia e ricostruita dai maghi. Certe lezioni non attecchiscono.",
 	},
 	["muse.w11.history.104"] = {
 		"Dopo la caduta di Quel'Thalas, la sua gente si è dispersa in una manciata di avamposti solitari. Basta un anno cattivo per trasformare un regno in una diceria.",

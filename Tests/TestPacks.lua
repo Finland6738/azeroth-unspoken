@@ -335,6 +335,18 @@ T.run("SKY-1: Zephras Isle is on no continent, its pack is in the Kalimdor folde
 	T.eq(Packs.area, "durotar", "Durotar again")
 end)
 
+T.run("PLACES-1: the new zones of Forever have their own area and pack; Dalaran is in Alterac's (ADR 0067)", function()
+	for _, z in ipairs({ { "Riverglades", "riverglades", "eastern_riverglades" },
+		{ "Deadwind Pass", "deadwindpass", "eastern_deadwindpass" }, { "Dalaran", "alteracmountains", "eastern_alterac" },
+		{ "Shen'dralas", "shendralas", "kalimdor_shendralas" }, { "Mount Hyjal", "mounthyjal", "kalimdor_mounthyjal" } }) do
+		Travel(z[1])
+		T.eq(Packs.area, z[2], z[1] .. ": its area")
+		T.ok(Engine.packs[z[3]] ~= nil, z[1] .. ": its pack is built")
+	end
+	Travel("Durotar")
+	T.eq(Engine.packs.kalimdor_mounthyjal, nil, "dropped on leaving")
+end)
+
 T.run("C0: a folder that holds only some areas is loaded only there", function()
 	ADD_ADDON("MyAreaPack", { meta = { ["X-AzerothUnspoken-Region"] = "kalimdor",
 		["X-AzerothUnspoken-Areas"] = "Mulgore, the barrens" }, load = function()
@@ -557,7 +569,7 @@ T.run("C0b: the regional sources are kept as compact pieces that decode exactly"
 			if all:find("[==[\n" .. text .. "]==]", 1, true) then found = found + 1 end
 		end
 	end
-	T.eq(sources, 100, "the fifty rules files and the fifty English regional texts files are sources")
+	T.eq(sources, 108, "the fifty-four rules files and the fifty-four English regional texts files are sources")
 	T.eq(found, sources, "each source decodes to the exact text of its file")
 	T.ok(kept < whole * 0.6, ("the pieces are far smaller than the source (%d of %d bytes)"):format(kept, whole))
 	-- a source with no dictionary, or holding a code byte, is kept as written

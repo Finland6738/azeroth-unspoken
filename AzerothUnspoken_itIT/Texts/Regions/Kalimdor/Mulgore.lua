@@ -1794,4 +1794,8 @@ AU:RegisterRegionalTexts("mulgore", "itIT", "kalimdor_mulgore", [==[
 		"alza la testa mentre tutta la pianura sembra cambiare idea su qualcosa, e l'erba prende all'improvviso un'altra sfumatura.",
 		"nota le mandrie lontane voltare la testa tutte insieme, come se Mulgore avesse appena detto qualcosa che solo loro possono sentire.",
 	},
+	["mul.landmark.pl1.001"] = {
+		"Skywatcher Plateau. Le pianure finiscono, e il cielo continua senza di loro.",
+		"Skywatcher Plateau. Per prima cosa guardo il cielo. A quanto pare si usa così.",
+	},
 ]==])

@@ -34,7 +34,7 @@ AU:RegisterRegionalTexts("kalimdor", "enUS", "kalimdor_dungeons", [==[
 	},
 	["drm.muse.02"] = {
 		"The Shen'dralar still live in the west wing, feeding on a demon they keep chained. Survival has an ugly face sometimes.",
-		"A last handful of highborne, kept alive by the power of a prisoner they dare not free. Immol'thar pays for every year they last.",
+		"A handful of highborne, kept alive by the power of a prisoner they dare not free. Immol'thar pays for every year they last.",
 	},
 	["drm.muse.03"] = {
 		"walks beneath a broken arch carved with leaves and moons, the stone still graceful under centuries of moss.",
@@ -319,7 +319,7 @@ AU:RegisterRegionalTexts("kalimdor", "enUS", "kalimdor_dungeons", [==[
 	},
 	["drm.muse.w10.001"] = {
 		"Prince Tortheldrin rules what's left of the Highborne here, and rules it like a man guarding a vault. Every scroll is counted twice.",
-		"In the west wing the last of the Highborne keep their books and their secrets. They'd sooner see Feralas burn than share either.",
+		"In the west wing the Highborne who stayed keep their books and their secrets. They'd sooner see Feralas burn than share either.",
 		"The Shen'dralar didn't outlive their empire by luck. They did it by holding on to every scrap of power, and never letting go.",
 	},
 	["drm.muse.w10.002"] = {

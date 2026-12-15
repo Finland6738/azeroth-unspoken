@@ -55470,3 +55470,124 @@ id,date,author,action,intention_id,from_state,to_state,note
 20261215T052945Z-f5e049ed1f,2026-12-15T05:29:45Z,owner,approve,race.skyborne.npcd_trainer_open.w38.top.001,review,approved,"W38, approved by the wave session under the owner's rule of 2026-11-02"
 20261215T052945Z-fa4b010af6,2026-12-15T05:29:45Z,owner,approve,race.gnome.heal.w38.top.008,review,approved,"W38, approved by the wave session under the owner's rule of 2026-11-02"
 20261215T052945Z-fbb8c28cca,2026-12-15T05:29:45Z,owner,approve,race.gnome.heal.w38.top.015,review,approved,"W38, approved by the wave session under the owner's rule of 2026-11-02"
+20261215T084125Z-0028ba6430,2026-12-15T08:41:25Z,ai-places1,submit,hyj.zone.pl1.002,draft,review,
+20261215T084125Z-0033136323,2026-12-15T08:41:25Z,owner,approve,rvg.zone.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-00a1ab58b7,2026-12-15T08:41:25Z,owner,approve,shd.zone.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-00daf6c776,2026-12-15T08:41:25Z,ai-places1,add,dwd.zone.pl1.001,,draft,
+20261215T084125Z-010a47e21a,2026-12-15T08:41:25Z,ai-places1,add,shd.zone.pl1.002,,draft,
+20261215T084125Z-0413c79e2c,2026-12-15T08:41:25Z,ai-places1,edit,muse.w11.history.103,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-0719423eb3,2026-12-15T08:41:25Z,owner,approve,rvg.muse.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-0b07bf81f9,2026-12-15T08:41:25Z,ai-places1,add,shd.muse.pl1.001,,draft,
+20261215T084125Z-0b4f804d84,2026-12-15T08:41:25Z,ai-places1,add,dal.muse.pl1.001,,draft,
+20261215T084125Z-0e48343108,2026-12-15T08:41:25Z,ai-places1,edit,cls.mage.muse.w37.ember.018,approved,approved,PLACES-1 audit (#571): condition: a Forsaken may now be inside the city or its dungeon
+20261215T084125Z-11a060d79a,2026-12-15T08:41:25Z,ai-places1,submit,rvg.zone.pl1.002,draft,review,
+20261215T084125Z-1640c02d56,2026-12-15T08:41:25Z,ai-places1,submit,shd.landmark.pl1.001,draft,review,
+20261215T084125Z-17c53a8ce1,2026-12-15T08:41:25Z,ai-places1,edit,drm.muse.w10.001,approved,approved,PLACES-1 audit (#571): rewrite: not the last Highborne: there are others in Shen'dralas
+20261215T084125Z-18dffb5812,2026-12-15T08:41:25Z,ai-places1,add,shd.landmark.pl1.001,,draft,
+20261215T084125Z-1abb00332a,2026-12-15T08:41:25Z,ai-places1,submit,rvg.zone.pl1.001,draft,review,
+20261215T084125Z-1ba5822e3e,2026-12-15T08:41:25Z,ai-places1,add,dal.muse.pl1.003,,draft,
+20261215T084125Z-1cc9c92864,2026-12-15T08:41:25Z,owner,approve,hyj.muse.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-1fdc555d9d,2026-12-15T08:41:25Z,ai-places1,submit,mul.landmark.pl1.001,draft,review,
+20261215T084125Z-2411f9163f,2026-12-15T08:41:25Z,owner,approve,dal.muse.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-242ff7c5d8,2026-12-15T08:41:25Z,ai-places1,add,rvg.landmark.pl1.002,,draft,
+20261215T084125Z-2d6bf2da81,2026-12-15T08:41:25Z,owner,approve,hyj.battle.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-2ff17f3781,2026-12-15T08:41:25Z,ai-places1,add,shd.muse.pl1.002,,draft,
+20261215T084125Z-30117cbdc2,2026-12-15T08:41:25Z,ai-places1,submit,shd.zone.pl1.001,draft,review,
+20261215T084125Z-32136300b6,2026-12-15T08:41:25Z,ai-places1,add,rvg.zone.pl1.001,,draft,
+20261215T084125Z-35e8777aae,2026-12-15T08:41:25Z,ai-places1,submit,shd.battle.pl1.001,draft,review,
+20261215T084125Z-3f31bb7923,2026-12-15T08:41:25Z,owner,approve,shd.muse.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-41f24cfa59,2026-12-15T08:41:25Z,ai-places1,add,shd.landmark.pl1.002,,draft,
+20261215T084125Z-4391890dc4,2026-12-15T08:41:25Z,owner,approve,dal.zone.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-46d087db15,2026-12-15T08:41:25Z,owner,approve,hyj.zone.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-47ec8a3295,2026-12-15T08:41:25Z,ai-places1,edit,drm.muse.02,approved,approved,PLACES-1 audit (#571): rewrite: not the last Highborne: there are others in Shen'dralas
+20261215T084125Z-490cbec8a5,2026-12-15T08:41:25Z,owner,approve,shd.muse.pl1.003,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-4bf6849e75,2026-12-15T08:41:25Z,ai-places1,edit,rdg.lm.lakeshire.01,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-509183635b,2026-12-15T08:41:25Z,ai-places1,submit,dal.zone.pl1.002,draft,review,
+20261215T084125Z-524a143dc4,2026-12-15T08:41:25Z,owner,approve,dwd.zone.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-533a031197,2026-12-15T08:41:25Z,owner,approve,rvg.zone.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-543c4870ad,2026-12-15T08:41:25Z,ai-places1,edit,cls.mage.muse.w37.tower.002,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-5bd1a58318,2026-12-15T08:41:25Z,ai-places1,edit,rdg.victory.01,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-62083b665f,2026-12-15T08:41:25Z,ai-places1,add,shd.zone.pl1.001,,draft,
+20261215T084125Z-66a4ef20ae,2026-12-15T08:41:25Z,owner,approve,dwd.muse.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-6783189cfe,2026-12-15T08:41:25Z,ai-places1,add,rvg.zone.pl1.002,,draft,
+20261215T084125Z-6a134127b1,2026-12-15T08:41:25Z,owner,approve,dal.muse.pl1.003,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-6a451773d8,2026-12-15T08:41:25Z,owner,approve,hyj.muse.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-6a61c10c93,2026-12-15T08:41:25Z,ai-places1,submit,dal.muse.pl1.003,draft,review,
+20261215T084125Z-6ab48880f9,2026-12-15T08:41:25Z,owner,approve,dal.zone.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-6bed842f97,2026-12-15T08:41:25Z,owner,approve,shd.zone.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-6ce877ab9b,2026-12-15T08:41:25Z,ai-places1,add,dal.zone.pl1.002,,draft,
+20261215T084125Z-6da2f1cd2f,2026-12-15T08:41:25Z,ai-places1,add,hyj.muse.pl1.001,,draft,
+20261215T084125Z-711fb65e3f,2026-12-15T08:41:25Z,ai-places1,submit,rvg.muse.pl1.002,draft,review,
+20261215T084125Z-71bfe3dc0b,2026-12-15T08:41:25Z,ai-places1,add,hyj.zone.pl1.002,,draft,
+20261215T084125Z-74980dc83b,2026-12-15T08:41:25Z,owner,approve,dal.muse.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-752c0c0e84,2026-12-15T08:41:25Z,ai-places1,submit,rvg.landmark.pl1.001,draft,review,
+20261215T084125Z-754941252b,2026-12-15T08:41:25Z,ai-places1,add,rvg.muse.pl1.002,,draft,
+20261215T084125Z-75b3f43da7,2026-12-15T08:41:25Z,ai-places1,add,hyj.battle.pl1.001,,draft,
+20261215T084125Z-79e2e3b053,2026-12-15T08:41:25Z,ai-places1,add,dwd.muse.pl1.001,,draft,
+20261215T084125Z-7be5d3b7df,2026-12-15T08:41:25Z,ai-places1,edit,wsp.h.muse.07,approved,approved,PLACES-1 audit (#571): rewrite: the road to Mount Hyjal goes through Darkwhisper Gorge
+20261215T084125Z-8469ebbdf7,2026-12-15T08:41:25Z,ai-places1,add,hyj.landmark.pl1.001,,draft,
+20261215T084125Z-8669906790,2026-12-15T08:41:25Z,ai-places1,add,rvg.muse.pl1.001,,draft,
+20261215T084125Z-87107bf525,2026-12-15T08:41:25Z,ai-places1,submit,rvg.muse.pl1.001,draft,review,
+20261215T084125Z-878f477294,2026-12-15T08:41:25Z,owner,approve,shd.landmark.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-898525cb9e,2026-12-15T08:41:25Z,ai-places1,submit,shd.muse.pl1.001,draft,review,
+20261215T084125Z-8bade9425a,2026-12-15T08:41:25Z,ai-places1,submit,hyj.battle.pl1.001,draft,review,
+20261215T084125Z-8e172030df,2026-12-15T08:41:25Z,ai-places1,submit,rvg.muse.pl1.003,draft,review,
+20261215T084125Z-8e1c672ca7,2026-12-15T08:41:25Z,owner,approve,shd.battle.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-901a5af25a,2026-12-15T08:41:25Z,owner,approve,hyj.zone.pl1.003,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-9165b8b848,2026-12-15T08:41:25Z,ai-places1,submit,rvg.battle.pl1.001,draft,review,
+20261215T084125Z-95363acfed,2026-12-15T08:41:25Z,ai-places1,submit,hyj.landmark.pl1.001,draft,review,
+20261215T084125Z-a3ea77c06c,2026-12-15T08:41:25Z,ai-places1,add,rvg.muse.pl1.003,,draft,
+20261215T084125Z-a3fb74aba8,2026-12-15T08:41:25Z,ai-places1,submit,dal.muse.pl1.001,draft,review,
+20261215T084125Z-a50cf53984,2026-12-15T08:41:25Z,ai-places1,edit,race.nightelf.muse.w08.021,approved,approved,PLACES-1 audit (#571): condition: Mount Hyjal can be visited: one who stands there has seen it
+20261215T084125Z-a6260b503e,2026-12-15T08:41:25Z,ai-places1,edit,dsk.meet.guard.01,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-a8003d0ed0,2026-12-15T08:41:25Z,ai-places1,add,dal.zone.pl1.001,,draft,
+20261215T084125Z-ab17498a63,2026-12-15T08:41:25Z,ai-places1,edit,rdg.quest.04,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-ac444e68d4,2026-12-15T08:41:25Z,ai-places1,submit,shd.zone.pl1.002,draft,review,
+20261215T084125Z-ae831be722,2026-12-15T08:41:25Z,ai-places1,submit,rvg.landmark.pl1.002,draft,review,
+20261215T084125Z-b34e371666,2026-12-15T08:41:25Z,ai-places1,edit,alt.h.muse.02,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-b39d01d37f,2026-12-15T08:41:25Z,ai-places1,submit,dal.muse.pl1.002,draft,review,
+20261215T084125Z-b801cbbbd1,2026-12-15T08:41:25Z,owner,approve,rvg.landmark.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-b8547c0da0,2026-12-15T08:41:25Z,ai-places1,edit,cls.mage.muse.w06.008,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-bc768ebc90,2026-12-15T08:41:25Z,owner,approve,shd.landmark.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-bdc0f06a1f,2026-12-15T08:41:25Z,ai-places1,submit,hyj.zone.pl1.003,draft,review,
+20261215T084125Z-bde613ddd0,2026-12-15T08:41:25Z,owner,approve,rvg.muse.pl1.003,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-bf8801e240,2026-12-15T08:41:25Z,ai-places1,edit,dsk.landmark.darkshire.01,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-c01fd9a629,2026-12-15T08:41:25Z,ai-places1,edit,race.human.muse.w08.029,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-c08ee66488,2026-12-15T08:41:25Z,ai-places1,submit,shd.muse.pl1.003,draft,review,
+20261215T084125Z-c5536be5e1,2026-12-15T08:41:25Z,ai-places1,add,shd.muse.pl1.003,,draft,
+20261215T084125Z-c65a5cbfed,2026-12-15T08:41:25Z,ai-places1,submit,dwd.muse.pl1.001,draft,review,
+20261215T084125Z-c6b4b3f6d3,2026-12-15T08:41:25Z,ai-places1,submit,hyj.muse.pl1.001,draft,review,
+20261215T084125Z-c6fbdb190d,2026-12-15T08:41:25Z,owner,approve,rvg.landmark.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-c8c637d77c,2026-12-15T08:41:25Z,owner,approve,hyj.muse.pl1.003,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-ce065d075b,2026-12-15T08:41:25Z,ai-places1,submit,dwd.muse.pl1.002,draft,review,
+20261215T084125Z-cf4c006fcc,2026-12-15T08:41:25Z,ai-places1,edit,rdg.victory.03,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-d0acb649b6,2026-12-15T08:41:25Z,ai-places1,edit,cls.mage.muse.w37.tower.001,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-d0b759f16d,2026-12-15T08:41:25Z,ai-places1,add,dal.muse.pl1.002,,draft,
+20261215T084125Z-d3d9a1c934,2026-12-15T08:41:25Z,ai-places1,submit,dwd.zone.pl1.001,draft,review,
+20261215T084125Z-d570da02f7,2026-12-15T08:41:25Z,ai-places1,add,shd.battle.pl1.001,,draft,
+20261215T084125Z-d5b59ba9e8,2026-12-15T08:41:25Z,owner,approve,rvg.muse.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-d6a7fff355,2026-12-15T08:41:25Z,owner,approve,dwd.muse.pl1.002,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-d861e19fba,2026-12-15T08:41:25Z,ai-places1,add,hyj.zone.pl1.003,,draft,
+20261215T084125Z-da7432a315,2026-12-15T08:41:25Z,ai-places1,add,hyj.muse.pl1.002,,draft,
+20261215T084125Z-dd43411316,2026-12-15T08:41:25Z,ai-places1,add,rvg.battle.pl1.001,,draft,
+20261215T084125Z-dda1ebd552,2026-12-15T08:41:25Z,ai-places1,edit,faction.alliance.muse.w10.015,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-e0c43b911f,2026-12-15T08:41:25Z,owner,approve,shd.muse.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-e1b25330a4,2026-12-15T08:41:25Z,ai-places1,submit,hyj.muse.pl1.003,draft,review,
+20261215T084125Z-e2d05598ff,2026-12-15T08:41:25Z,ai-places1,add,mul.landmark.pl1.001,,draft,
+20261215T084125Z-e59d3f3055,2026-12-15T08:41:25Z,ai-places1,edit,rdg.battle.blackrock.01,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-e70d656da7,2026-12-15T08:41:25Z,ai-places1,add,dwd.muse.pl1.002,,draft,
+20261215T084125Z-e81dab7871,2026-12-15T08:41:25Z,ai-places1,submit,shd.muse.pl1.002,draft,review,
+20261215T084125Z-eb0751f157,2026-12-15T08:41:25Z,ai-places1,submit,dal.zone.pl1.001,draft,review,
+20261215T084125Z-ee2c00573a,2026-12-15T08:41:25Z,ai-places1,submit,hyj.muse.pl1.002,draft,review,
+20261215T084125Z-ee2f338cf7,2026-12-15T08:41:25Z,ai-places1,edit,rdg.quest.01,approved,approved,PLACES-1 audit (#571): condition: contested in Forever: a Horde character may be here
+20261215T084125Z-ee32563f1b,2026-12-15T08:41:25Z,owner,approve,hyj.landmark.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-ef8ec1f5b0,2026-12-15T08:41:25Z,ai-places1,add,hyj.zone.pl1.001,,draft,
+20261215T084125Z-f12319de06,2026-12-15T08:41:25Z,owner,approve,hyj.zone.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-f1bedc9e17,2026-12-15T08:41:25Z,ai-places1,edit,und.muse.w05.049,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-f3b7a7c5f1,2026-12-15T08:41:25Z,ai-places1,add,hyj.muse.pl1.003,,draft,
+20261215T084125Z-f503c7ec2c,2026-12-15T08:41:25Z,ai-places1,add,rvg.landmark.pl1.001,,draft,
+20261215T084125Z-f63354f8dd,2026-12-15T08:41:25Z,owner,approve,mul.landmark.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-f7027d7004,2026-12-15T08:41:25Z,owner,approve,rvg.battle.pl1.001,review,approved,"PLACES-1, approved by the session under the owner's rule of 2026-11-02"
+20261215T084125Z-fb4e3567e0,2026-12-15T08:41:25Z,ai-places1,edit,slp.muse.08,approved,approved,PLACES-1 audit (#571): rewrite: the dome of Dalaran has opened
+20261215T084125Z-fde7db758d,2026-12-15T08:41:25Z,ai-places1,submit,hyj.zone.pl1.001,draft,review,
+20261215T084125Z-ff72c5b30c,2026-12-15T08:41:25Z,ai-places1,submit,shd.landmark.pl1.002,draft,review,

@@ -1005,6 +1005,22 @@ You need a new Skyborne character (either faction), or a visit to Zephras Isle. 
 - **SKY1.6 · The racials.** Cast Walk on Air, Read Leyline or Skysight out of combat and in a fight. **Expect:** no line about a heal or a blessing (no racial has lines of its own).
 - **SKY1.7 · The new pairs.** On a Forsaken paladin, a dwarf shaman, a gnome priest, an orc mage, a troll warlock or a human hunter, play ten minutes. **Report:** any line that is false for you, word for word.
 
+## PLACES-1: the new places of Forever (issue #571)
+
+None of these facts was checked in game by us: send them even when all is well. In each place type `/au place` and `/run print(C_Map.GetBestMapForUnit("player"), GetRealZoneText(), GetSubZoneText())`.
+
+- **PL1.1 · The three zones.** Riverglades, Shen'dralas, Mount Hyjal. **Expect:** 2548, 2652, 2482; continent `eastern`, `kalimdor`, `kalimdor`; territory contested; `/au packs` names the area `riverglades`, `shendralas`, `mounthyjal`.
+  **Report:** every value, and the levels of the foes you meet.
+- **PL1.2 · Dalaran.** Walk into the city from the Alterac Mountains. **Expect:** the name "Dalaran", as the zone or as the subzone; `/au packs` area `alteracmountains`; on arrival now and then a line about the open dome. **Report:** which of the two it is, the
+  map number (1416 or none), the territory, whether the guards attack you, your faction and race; any line about snow or peaks inside the city.
+- **PL1.3 · The towns and landmarks.** Enter Farholde Keep or Rog'mar, Powderfuse Port, Sunnyglade; the Valley of Bones, Evenshade's Overlook; the Summit of Eternity, the Shrine of Aviana; Skywatcher Plateau in Mulgore; Marshal's Refuge in Un'Goro.
+  **Expect:** `/au place` shows the landmark; Powderfuse Port and Marshal's Refuge have the tag `neutral`. **Report:** a name the client writes in another way.
+- **PL1.4 · Flights.** **Expect:** flight masters at Farholde Keep, Rog'mar, Powderfuse Port, the Summit of Eternity and the Tainted Foothills; none in Shen'dralas and Dalaran. **Report:** any other.
+- **PL1.5 · Dungeons, raids, battleground.** Inside each one you visit: `/run print(GetInstanceInfo())` and `/au place`. **Expect:** Hall of Thanes 3065, Ruins of Lordaeron 2999, Excavation Site 2998, City of Dalaran 2959, Drowned City 2970,
+  Krol'dok Stronghold 3039, Alcaz Prison 2994, Blackmaw Hold 2974, Shaper's Terrace 3001, Barrow Deeps 3052, Hyjal Summit 2981, Darkspear Islands 2997. **Report:** the number, the exact name, the subzones; in the City of Dalaran, any line of the city outside.
+- **PL1.6 · Redridge and Duskwood.** With a Horde character. **Expect:** territory contested; no line that calls Lakeshire or Darkshire yours, or an orc your enemy. **Report:** any such line, word for word.
+- **PL1.7 · The older lines.** On a mage, a human, in Silverpine or in the Undercity. **Report:** any line that still puts Dalaran under a closed dome.
+
 ## W38: the voice of the Skyborne
 
 Tried only with the mock client. On a Skyborne, better one of each order.
@@ -1110,6 +1126,7 @@ C0h cast on self ....... potion + friend: line to the friend? ___  self heal + f
 C0i voice and battle ... innkeeper sounds like herself? ___  too repetitive? ___  battleground lines short? ___
 C0j first picks ........ PickEntry mean/p95/max (ms) ______  loading slower? ___  KB ______
 BD Bard ................ colour ok? ___  /e by itself? ___  /s one click a verse? ___  never by itself? ___
+PL1 new places .......... Riverglades ______  Shen'dralas ______  Hyjal ______  Dalaran zone or subzone? ______  instances ______  flights ______  false lines? ______
 SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zone/subzone ______  continent zephras? ___  area? ___  NPC IDs ______  false lines? ______
 LOGO button ............ sharp? ___  true colours? ___  grey when paused? ___  seen over black (Aurora)? ___  logo in the addon list? ___
 ```

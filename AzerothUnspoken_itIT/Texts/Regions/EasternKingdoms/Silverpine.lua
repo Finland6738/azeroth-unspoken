@@ -91,8 +91,8 @@ AU:RegisterRegionalTexts("silverpineforest", "itIT", "eastern_silverpine", [==[
 		"si sofferma al limite degli alberi sopra il lago, con l'acqua così immobile che sembra dipinta sulla terra.",
 	},
 	["slp.muse.08"] = {
-		"Oltre il lago, la cupola viola sopra Dalaran luccica come un livido sulle colline. I maghi si sono chiusi dentro. Non tutti, però.",
-		"Quel bagliore porpora al di là dell'acqua è Dalaran, sigillata sotto il suo stesso incantesimo. Una città sotto vetro.",
+		"Oltre il lago c'è Dalaran, finalmente fuori dalla sua cupola. Per anni i maghi si sono chiusi dentro. Non tutti, però.",
+		"Al di là dell'acqua c'è Dalaran. Una città tenuta per anni sotto vetro, e adesso qualcuno ha alzato il coperchio.",
 	},
 	["slp.muse.09"] = {
 		"Maghi di Dalaran ad Ambermill, a guardia di qualcosa senza dire a nessuno cosa. Per quel che ho visto, non sono mai manuali di giardinaggio.",

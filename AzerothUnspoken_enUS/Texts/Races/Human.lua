@@ -707,8 +707,8 @@ NS:RegisterContextTexts("race:human", "enUS", "base_exploration", [==[
 		"Our first spellcasters learned at elven hands, in a war against the trolls. Humans took to it quickly, the stories say. Too quickly, some elves still think.",
 	},
 	["race.human.muse.w08.029"] = {
-		"Dalaran hides under a violet dome in the hills of Alterac now. The mages inside say they're rebuilding. Everyone else says nothing and walks around it.",
-		"From the road, Dalaran looks like a soap bubble the size of a city. Whether it keeps danger out or in, nobody I trust will say.",
+		"Dalaran has opened its violet dome in the hills of Alterac, and there was a city under it after all, half mended. Everyone I know says nothing and still walks around it.",
+		"For years Dalaran looked like a soap bubble the size of a city. Now it's open. Whether the dome kept danger out or in, nobody I trust will say.",
 	},
 	["race.human.muse.w08.030"] = {
 		"In Kul Tiras they think anyone who can't swim is half-dead. They may be right; it's a big world and most of it is wet.",

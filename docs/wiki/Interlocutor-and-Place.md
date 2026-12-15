@@ -55,6 +55,10 @@ The narrator reads the game's **weather** (clear, rain, snow, storm, sand, fog),
 - If the game does not report the weather, the narrator says nothing about it.
 - Nothing here changes which phrase packs are loaded: those follow the continent (Zephras Isle, which is on neither, uses the Kalimdor folder), and the lines of a place are prepared for its **area** (the zone, or a capital with the zone around it) only while you are there. Subzones never change it.
 
+### The places WoW Forever adds
+
+The narrator knows the **Riverglades**, **Shen'dralas** and **Mount Hyjal**, **Dalaran** in the Alterac Mountains, **Skywatcher Plateau** in Mulgore, and the new dungeons, raids and battleground (the Hall of Thanes, the Ruins of Lordaeron, the Excavation Site in the Wetlands, the City of Dalaran, the Drowned City, Krol'dok Stronghold, Alcaz Prison, Blackmaw Hold, the Shaper's Terrace, the Barrow Deeps, Hyjal Summit, the Darkspear Islands). The zones and the city have a small first voice of their own; inside the new instances you hear the lines of dungeons, raids and battlegrounds, until the next content waves. **Redridge** and **Duskwood** are contested ground in Forever, and the narrator treats them so. None of this has been checked in the game client yet: if a place is not recognised, `/au place` shows what the client calls it, and that is worth [[a report|Reporting-Bugs-and-Feedback]].
+
 ### Instance types and rhythm
 
 The narrator adapts to the place:

@@ -26,6 +26,11 @@ NS:RegisterZoneMoods({
 	["Scholomance"] = "dark", ["Shadowfang Keep"] = "dark", ["Scarlet Monastery"] = "dark",
 	["Desolace"] = "ruin", ["Azshara"] = "ruin", ["Uldaman"] = "ruin", ["Dire Maul"] = "ruin",
 	["Darkshore"] = "coast",
+	-- PLACES-1 (ADR 0067). Without a mood, because none is surely true there: Dalaran and its dungeon, the Excavation
+	-- Site, the Drowned City, Krol'dok Stronghold, Blackmaw Hold, the Shaper's Terrace, Hyjal Summit
+	["Riverglades"] = "plains", ["Shen'dralas"] = "ruin", ["Mount Hyjal"] = "mountain",
+	["Ruins of Lordaeron"] = "ruin", ["Darkspear Islands"] = "coast",
+	["The Hall of Thanes"] = "deep", ["Alcaz Prison"] = "deep", ["The Barrow Deeps"] = "deep",
 	["Moonglade"] = "sacred",
 	["The Deadmines"] = "deep", ["Wailing Caverns"] = "deep", ["Gnomeregan"] = "deep",
 	["Maraudon"] = "deep", ["Razorfen Kraul"] = "deep", ["Razorfen Downs"] = "deep",
