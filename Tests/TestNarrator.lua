@@ -1599,8 +1599,8 @@ T.run("UI-4: the speak button is the theme's: its own tooltip, a lit ring while 
 		return c ~= nil and math.abs(c[1] - r) < 1e-6 and math.abs(c[2] - g) < 1e-6 and math.abs(c[3] - b) < 1e-6
 	end
 	local function Plain()   -- the logo is never tinted: white vertex, full alpha, never grey unless paused
-		local v = button.logo._s.vertex
-		return v ~= nil and v[1] == 1 and v[2] == 1 and v[3] == 1 and v[4] == 1 and not button.logo:IsDesaturated()
+		local r, g, b, a = button.logo:GetVertexColor()
+		return r == 1 and g == 1 and b == 1 and a == 1 and not button.logo:IsDesaturated()
 	end
 	T.ok(Plain() and Is(button.ring._s.vertex, "outline") and not button.glow:IsShown(), "quiet: the outline ring, the logo in full colour, no glow")
 	button.scripts.OnEnter(button)
@@ -1624,8 +1624,8 @@ T.run("UI-4: the speak button is the theme's: its own tooltip, a lit ring while 
 	Director:SetPaused(true)
 	T.ok(button.badge:IsShown() and button.badgeText:GetText() == "Paused", "Paused in words")
 	T.ok(Is(button.ring._s.vertex, "warn") and button.logo:IsDesaturated(), "paused: the warn ring and a grey logo, never a tint")
-	local v = button.logo._s.vertex
-	T.ok(v[1] == 1 and v[2] == 1 and v[3] == 1, "paused: still no tint on the logo")
+	local r, g, b = button.logo:GetVertexColor()
+	T.ok(r == 1 and g == 1 and b == 1, "paused: still no tint on the logo")
 	Director:SetPaused(false)
 	T.ok(not button.logo:IsDesaturated(), "resumed: the logo in full colour again")
 	NS.db.locale = "it"

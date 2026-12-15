@@ -29,7 +29,6 @@ local function Paint()
 	local lit = waiting or button.hover == true
 	-- #385: `outline` is 3:1 or more over a white and over a black world; paused, the ring has the badge's colour
 	Theme.Tint(button.ring, lit and "accent" or (NS.paused and "warn" or "outline"))
-	button.logo:SetVertexColor(1, 1, 1, 1)   -- full colour: the logo is never tinted
 	if button.logo.SetDesaturated then button.logo:SetDesaturated(NS.paused == true) end
 	Theme.GlowShow(button.glow, waiting)
 end
