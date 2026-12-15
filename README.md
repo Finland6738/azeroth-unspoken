@@ -14,7 +14,7 @@ A distinctive, mysterious narrative companion for World of Warcraft that calls b
 
 Azeroth Unspoken is an addon for **World of Warcraft: Forever** (Interface `16001`). It bundles a local narrative engine and a database of hand-written lines, in Italian and English, that react to places, events and what your character does: a new zone, a fight, a serious wound, a level gained, a greeting.
 
-> **Status: under development (version 0.3.6 in the `.toc`); features of milestones M0–M3 are written.** The code has only been exercised outside the game, against a simulated client. **No test in the real client has been done yet** (the [G1](docs/G1_checklist.md) checklist, in Italian: tests G1, G2 and G3, 108 numbered steps plus the R sections), so expect surprises. See [Project status](#project-status).
+> **Status: under development (version 0.3.7 in the `.toc`); features of milestones M0–M3 are written.** The code has only been exercised outside the game, against a simulated client. **No test in the real client has been done yet** (the [G1](docs/G1_checklist.md) checklist, in Italian: tests G1, G2 and G3, 108 numbered steps plus the R sections), so expect surprises. See [Project status](#project-status).
 >
 > The documentation is in English, except the in-game test checklist ([`docs/G1_checklist.md`](docs/G1_checklist.md)) and the original design specification ([`docs/Immersion_Director_GDD_v1.0.md`](docs/Immersion_Director_GDD_v1.0.md)), both in Italian.
 
@@ -81,7 +81,7 @@ Other clients (retail, Classic Era, etc.) are neither supported nor tested. The 
 
 ## Installation
 
-The latest release is **0.3.6**, a development preview like the ones before it. It brings a **new interface** (one main window, three themes, colour vision modes) and the content wave W36, the hunter (46,328 intentions, 110,438 variants per language). It has not been played through in game yet. The optional **18+ pack** of active romance stays a separate download from the GitHub release only, never on CurseForge.
+The latest release is **0.3.7**, a development preview like the ones before it. It brings the **Skyborne**, the new people of WoW Forever (both orders, Zephras Isle, Forever's race and class table), and the content wave W37, the mage (47,586 intentions, 113,514 variants per language). It has not been played through in game yet. The optional **18+ pack** of active romance stays a separate download from the GitHub release only, never on CurseForge.
 
 1. Download `AzerothUnspoken-<version>.zip` from the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases) and unzip it. It holds only the addon folders. (The latest development state is the repository itself: `Code` → `Download ZIP`, or `git clone https://github.com/Finland6738/azeroth-unspoken`.)
 2. Copy **every folder whose name starts with `AzerothUnspoken`** into `World of Warcraft\_forever_\Interface\AddOns\`: the addon (`AzerothUnspoken`), one folder per language, with everything in that language (`AzerothUnspoken_enUS`, `AzerothUnspoken_itIT`), and the two continents (`AzerothUnspoken_Kalimdor`, `AzerothUnspoken_EasternKingdoms`). The addon loads by itself only the language you chose and only the continent you are on, outside combat: you never pick a folder.
@@ -92,7 +92,7 @@ The `Tests`, `docs` and `archive` folders and the rest of the repository are not
 
 To update, delete every `AzerothUnspoken*` folder and copy the new ones (a new version can add or retire folders). Changing the language takes effect at once (the interface and the lines together); the previous language stays in memory until a reload, which the addon offers with a button. The languages offered are the language folders ticked in the AddOns list. Your settings live in `WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua` and, per character, in `AzerothUnspokenCharacterDB.lua`: they are left untouched.
 
-**Upgrading from 0.3.5:** close the game completely first (there are new files); the folders are the same and your settings are kept. **Upgrading from 0.3.4 or earlier** (from 0.3.5 each language is one folder): delete every `AzerothUnspoken*` folder, then extract the new zip; if you use the 18+ pack, install its new zip too. Your saved data is in `WTF` and is kept. If the four old folders of regional lines stay on disk they do no harm: the addon never loads them and names them once, so you can delete them.
+**Upgrading from 0.3.6 or 0.3.5:** close the game completely first (there are new files); the folders are the same and your settings are kept. **Upgrading from 0.3.4 or earlier** (from 0.3.5 each language is one folder): delete every `AzerothUnspoken*` folder, then extract the new zip; if you use the 18+ pack, install its new zip too. Your saved data is in `WTF` and is kept. If the four old folders of regional lines stay on disk they do no harm: the addon never loads them and names them once, so you can delete them.
 
 ## First launch
 
