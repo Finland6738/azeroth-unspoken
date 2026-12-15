@@ -127,7 +127,7 @@ Risks of M7:
 |---|---|---|
 | **SKY-1 The Skyborne and the new combinations** | Race, names, Zephras Isle, need model, audit of the lines already written, one table of peoples with its check ([ADR 0066](docs/adr/0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md), #572). Done on 2026-12-14; released with W37 in 0.3.7 on 2026-12-15. In-game checks: `docs/G1_checklist.md`, SKY1 | Opus, medium |
 | **SKY-2 The voice of the Skyborne (wave W38)** | Done on 2026-12-15: 695 intentions, 1,755 texts per language for the race, Zephras Isle and the small gaps of its row, and the culture of origin `skyborne` with the verse the owner approved (#572). It ships in 0.3.8 | as each wave |
-| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter), released in 0.3.6 on 2026-12-14, W37 (the mage), released with SKY-1 and the logo in the speak button in 0.3.7 on 2026-12-15, and W38 (the Skyborne and Zephras Isle, SKY-2). Next: release 0.3.8, then Forever's new places (#571), then the shaman (the first row of `docs/content/WAVES.md`) | as each wave says |
+| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter), released in 0.3.6 on 2026-12-14, W37 (the mage), released with SKY-1 and the logo in the speak button in 0.3.7 on 2026-12-15, and W38 (the Skyborne and Zephras Isle, SKY-2; the release PR for 0.3.8 is open). Next, after the release: Forever's new places (#571), then the shaman (the first row of `docs/content/WAVES.md`) | as each wave says |
 
 #### M9 New ideas and content 2
 

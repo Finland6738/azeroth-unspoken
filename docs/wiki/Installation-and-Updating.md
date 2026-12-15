@@ -10,10 +10,10 @@ This page explains how to install Azeroth Unspoken, how to check that it loaded,
 
 ## Download
 
-The latest release is **0.3.7**, a development preview like the ones before it: the Skyborne, the new people of WoW Forever, are known on both sides, the mage has many more lines (wave W37), and the lines are still growing wave by wave. It has not been played through in game yet. To get it:
+The latest release is **0.3.8**, a development preview like the ones before it: the Skyborne, the new people of WoW Forever, now have their full voice on both sides and on Zephras Isle (wave W38), and the lines are still growing wave by wave. It has not been played through in game yet. To get it:
 
 1. Open the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases).
-2. Under the latest release, download **`AzerothUnspoken-<version>.zip`** (for example `AzerothUnspoken-0.3.7.zip`). It holds only the addon folders.
+2. Under the latest release, download **`AzerothUnspoken-<version>.zip`** (for example `AzerothUnspoken-0.3.8.zip`). It holds only the addon folders.
 3. Unzip the file somewhere on your computer, for example on your desktop.
 
 To try the newest lines before the next release, download the repository itself instead: open the [GitHub repository](https://github.com/Finland6738/azeroth-unspoken), click the green **Code** button, then **Download ZIP**. Only the `AzerothUnspoken` folders inside it go into the game.

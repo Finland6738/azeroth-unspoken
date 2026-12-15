@@ -4,9 +4,37 @@ All notable changes to this project are recorded here.
 
 The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project intends to follow [semantic versioning](https://semver.org/) from version 1.0 onwards. Until then, 0.x versions may change in ways that are not backward compatible. The v2 data schema of the phrase packs (step S3) is now stable and described in [PACK_FORMAT.md](AzerothUnspoken/PACK_FORMAT.md), but it may still change before 1.0: any changes will be announced here.
 
-Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.7`, all development previews.
+Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.8`, all development previews.
 
 ## [Unreleased]
+
+## [0.3.8] - 2026-12-15
+
+A development preview on top of 0.3.7. It gives **the Skyborne**, the ninth people of WoW Forever, their full voice
+(wave W38, SKY-2): their own thoughts, fights, flights, quests, places and people met, for the **High Order** and the
+**Windshapers**, with lines of their own for each order, and what innkeepers, merchants, guards, trainers and flight masters
+say to them. **Zephras Isle** has its own lines for both factions and for visitors of every people. The Skyborne are the
+tenth **culture of origin** in the Soul, with a verse of their own (a parting said when the ashes are given to the wind).
+Small gaps of the gnomes, orcs, Forsaken and humans are filled, and seven older Skyborne lines are corrected. The addon goes
+from 47,586 to **48,281 intentions** and from 113,514 to **115,269 texts per language**. Nothing of this has been tried in
+the game client yet: the checks are in [`docs/G1_checklist.md`](docs/G1_checklist.md) (SKY1, W38).
+
+### Upgrading from 0.3.7
+
+1. The folders are the same eight as in 0.3.7, and **no file was added, removed or renamed**: against the tag `v0.3.7` the
+   only differences are changed files. A full restart of the client is therefore not needed, but closing the game before you
+   copy the files is the safe way, and the one to prefer. Copy the new folders into `Interface\AddOns` over the old ones, or
+   delete every `AzerothUnspoken*` folder first: both work. Those who use the optional 18+ pack install its 0.3.8 zip too.
+2. Those who skip 0.3.7 and come from **0.3.5 or 0.3.6** must close the game completely first, because 0.3.7 added files
+   (`Zephras.lua`, `Races/Skyborne.lua` and the island's texts): see the 0.3.7 notes below.
+3. Those who come from **0.3.4 or earlier** must still delete every `AzerothUnspoken*` folder first: see the
+   [0.3.5 notes](https://github.com/Finland6738/azeroth-unspoken/releases/tag/v0.3.5).
+
+- **Saved data is kept:** settings, journal and relationships are in the game's `WTF` folder, and their format has not
+  changed since 0.3.7 (`Tests/fixtures/saved-0.3.7.lua`, written by 0.3.7 itself, loads in this version).
+- **The Skyborne culture:** choose it on the Soul page or with `/au soul culture skyborne`. The choice works with the main
+  addon alone; its verse is in the optional `AzerothUnspoken_Versi` folder (in the main zip), which must be installed and
+  ticked to be heard.
 
 ### Content wave W38: the Skyborne and Zephras Isle (issue #572, SKY-2)
 
@@ -4957,7 +4985,8 @@ Tools for the owner to run in the real client, so that the decisions D3 (memory 
 - A pack that registers a key that already exists (script, NPC, place, arc) replaces the base one without a warning ([#69](https://github.com/Finland6738/azeroth-unspoken/issues/69)).
 - License to be defined ([issue #2](https://github.com/Finland6738/azeroth-unspoken/issues/2)).
 
-[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.7...main
+[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.8...main
+[0.3.8]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.7...v0.3.8
 [0.3.7]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.4...v0.3.5
