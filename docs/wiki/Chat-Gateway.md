@@ -69,7 +69,7 @@ When a proposal is waiting:
 
 ### The speak button
 
-The speak button is a small round button with a quill icon, in the colours of the current theme. It starts **beside the narrator box**, to its right. While a proposal waits it lights up; while the narrator is paused it is dimmed and **Paused** is written under it. Drag it with the right mouse button to move it; `/au button reset` puts it back. `/au button` shows or hides it (also **Show the button** in **Settings > Chat**).
+The speak button is a small round button with the addon's logo (the open scroll) inside a ring in the colours of the current theme. It starts **beside the narrator box**, to its right. The ring lights up under the mouse; while a proposal waits the ring lights up and glows; while the narrator is paused the ring turns amber, the logo grey, the button a little dimmer, and **Paused** is written under it. Drag it with the right mouse button to move it; `/au button reset` puts it back. `/au button` shows or hides it (also **Show the button** in **Settings > Chat**).
 
 - **Left click:** what the tooltip says, below.
 - **Shift and a left click:** pauses or resumes the narrator.

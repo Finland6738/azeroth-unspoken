@@ -1,7 +1,8 @@
 -- Azeroth Unspoken: pulsante "pronuncia", la conferma del Chat Gateway
--- The look (UI-4, UI-AC4): a round button of 36 units (a disc in `surface-1` inside a ring, the `ink_pen` of the atlas, never the game's
--- art), an accent ring and glow while a proposal waits, the addon's own tooltip (a title, then what each click does) and a Badge that
--- says "Paused" in words. Not tried in the client.
+-- The look (UI-4, UI-AC4): a round button of 36 units: the addon's own logo (`logo_64`, round, full colour, never tinted) fills the
+-- disc inside a ring, never the game's art; an accent ring and glow while a proposal waits, the accent ring on hover, the addon's own
+-- tooltip (a title, then what each click does) and, paused, a `warn` ring, a grey logo and a Badge that says "Paused" in words.
+-- Not tried in the client.
 -- UI-AC3: a right click opens a menu with the pages of the main window and the pause (#488), Shift and a left click pause at once
 -- (#490). A drag with the right button still moves the button: the client calls it a click only when the mouse did not move.
 local ADDON, NS = ...
@@ -18,17 +19,17 @@ local button
 
 -- accanto al riquadro del narratore (BOTTOM, 0, 240, largo 440), non più in mezzo allo schermo sopra il
 -- personaggio (UI-19, #189): chi ha già spostato il pulsante tiene la sua posizione
-SpeakButton.PAUSED_ALPHA = 0.9   -- #385: its icon and its edge keep 3:1 over any world (Tests/TestLayout.lua)
+SpeakButton.PAUSED_ALPHA = 0.9   -- #385: its edge keeps 3:1 over any world (Tests/TestLayout.lua)
 SpeakButton.DEFAULT_POS = { "BOTTOMLEFT", "BOTTOM", 236, 240 }
 
--- the ring, the icon and the glow follow the state: a proposal waits (accent ring, lit icon, glow) or not (quiet), and the
--- hover; the state is also in words in the tooltip, and "Paused" is a word under the button
+-- the ring and the glow follow the state: a proposal waits (accent ring, glow) or not (quiet), and the hover (accent ring); the logo
+-- is never tinted, only grey while paused; the state is also in words in the tooltip, and "Paused" is a word under the button
 local function Paint()
 	local waiting = button.waiting == true
 	local lit = waiting or button.hover == true
 	-- #385: `outline` is 3:1 or more over a white and over a black world; paused, the ring has the badge's colour
 	Theme.Tint(button.ring, lit and "accent" or (NS.paused and "warn" or "outline"))
-	Theme.Tint(button.icon, waiting and "accent-text" or (button.hover and "text-1" or "text-3"))
+	if button.logo.SetDesaturated then button.logo:SetDesaturated(NS.paused == true) end
 	Theme.GlowShow(button.glow, waiting)
 end
 
@@ -118,7 +119,7 @@ local function CreateButton()
 	button:RegisterForClicks("LeftButtonUp", "RightButtonUp")
 	button:RegisterForDrag("RightButton")
 
-	-- a ring and a disc (`circle`, white, tinted by Paint), the pen of the atlas, a glow
+	-- a ring and a disc (`circle`, white, tinted by Paint), the addon's logo over the disc, a glow
 	button.ring = button:CreateTexture(nil, "BACKGROUND")
 	button.ring:SetTexture(Assets.textures.circle.path)
 	button.ring:SetAllPoints(button)
@@ -127,8 +128,12 @@ local function CreateButton()
 	button.disc:SetPoint("TOPLEFT", button, "TOPLEFT", 2, -2)
 	button.disc:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", -2, 2)
 	Theme.Tint(button.disc, "surface-1")
-	button.icon = W.Icon(button, "ink_pen", 20, "text-3", "ARTWORK")
-	button.icon:SetPoint("CENTER", 0, 0)
+	-- the logo is already round: it fills the disc but for a band of 1 unit, 30 units (logo_64 is twice that at scale 1, sharp
+	-- at the larger UI scales); the band keeps the dark logo apart from a dark ring (Aurora's accent and warn) over a dark world (#385)
+	button.logo = button:CreateTexture(nil, "ARTWORK")
+	button.logo:SetTexture(Assets.textures.logo_64.path)
+	button.logo:SetPoint("TOPLEFT", button.disc, "TOPLEFT", 1, -1)
+	button.logo:SetPoint("BOTTOMRIGHT", button.disc, "BOTTOMRIGHT", -1, 1)
 	button.glow = Theme.Glow(button, "glow_s", "accent", { layer = "BACKGROUND", alpha = 0.5 })
 	button.glow:SetPoint("TOPLEFT", button, "TOPLEFT", -14, 14)
 	button.glow:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", 14, -14)

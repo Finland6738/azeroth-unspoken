@@ -8,6 +8,15 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### The addon's logo inside the speak button
+
+- **Changed: the speak button shows the addon's logo**, the round painting of the open scroll, in place of the `ink_pen` glyph: full colour, never tinted, inside a thin band of the disc. The state is in the ring and the glow as before:
+  the outline ring when quiet, the accent ring on hover, the accent ring and the glow while a proposal waits; paused, the `warn` ring, a grey logo (desaturated, not tinted), the button a little dimmer and the *Paused* badge.
+  The small `ink_pen` glyphs that name the button in the settings and the guide stay.
+- **Changed: the addon list shows the logo** (`## IconTexture` of `AzerothUnspoken.toc`) instead of the game's book icon.
+- Not tried in the game client: the look of the button at each UI scale and the icon in the addon list are in `docs/G1_checklist.md`.
+- Saved data is unchanged.
+
 ### SKY-1: the Skyborne race and Forever's race and class combinations (issue #572, ADR 0066)
 
 The addon was written for Classic's eight races. WoW Forever has a ninth people, the Skyborne, on both sides, and six combinations Classic never had: human hunters, dwarf shamans, gnome priests, orc mages, Forsaken paladins, troll

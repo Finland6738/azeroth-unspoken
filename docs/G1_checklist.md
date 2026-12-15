@@ -2096,6 +2096,15 @@ Serve un personaggio Skyborne nuovo (di una fazione qualsiasi), o una visita a Z
 - **SKY1.6 · Le capacità razziali.** Lancia Walk on Air, Read Leyline o Skysight fuori dal combattimento e in battaglia. **Atteso:** nessuna frase su una cura o una benedizione (nessuna razziale ha frasi sue).
 - **SKY1.7 · Le coppie nuove.** Con un paladino dei Reietti, uno sciamano nano, un sacerdote gnomo, un mago orco, uno stregone troll o un cacciatore umano, gioca dieci minuti. **Segnala:** ogni frase falsa per te, parola per parola.
 
+## LOGO: il logo nel pulsante per parlare
+
+Solo aspetto; provato solo con il client finto.
+
+- **LOGO.1 · Il pulsante.** Guarda il pulsante tondo per parlare con *Scala dell'interfaccia* al minimo e al massimo, nei tre temi. **Atteso:** il logo dell'addon (il rotolo aperto con il filo verde) riempie il disco, nitido,
+  con i suoi colori; un bordo sottile del disco tra il logo e l'anello. Passa il mouse: l'anello si accende. `/au mode confirm`, `/au greet`: anello acceso e alone. `/au pause`: anello `warn`, logo grigio, *In pausa* sotto.
+  **Segnala:** un logo sfocato o tagliato, un colore sul logo, un pulsante che sparisce su un mondo scuro (Aurora) o chiaro.
+- **LOGO.2 · L'elenco degli addon.** Apri l'elenco degli addon dalla schermata dei personaggi. **Atteso:** accanto ad Azeroth Unspoken il logo tondo, non il libro del gioco. **Segnala:** un quadrato verde o vuoto.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```
@@ -2266,6 +2275,7 @@ FX5 pausa .............. frase ferma? ___  stessa frase alla ripresa? ___  nulla
 FX5 Bardo .............. pausa ferma la condivisione? ___  ritmo (s) ______  brano troppo lungo rifiutato? ___
 FX5 altro .............. testo lungo dall'inizio? ___  flirt: testo intero nel suggerimento? ___  canale non disponibile: automatico? ___  In chat <= 255? ___  testo a mano detto? ___
 SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zona/sottozona ______  continente zephras? ___  area? ___  ID degli NPC ______  frasi false? ______
+LOGO pulsante .......... nitido? ___  colori veri? ___  grigio in pausa? ___  si vede su nero (Aurora)? ___  logo nell'elenco degli addon? ___
 ```
 
 Grazie. Con questi risultati sistemo ciò che il client vero ha smentito, prima di scrivere i prossimi pezzi (schema dati, Narrative Director).
