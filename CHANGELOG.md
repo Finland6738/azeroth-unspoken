@@ -4,9 +4,31 @@ All notable changes to this project are recorded here.
 
 The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) and the project intends to follow [semantic versioning](https://semver.org/) from version 1.0 onwards. Until then, 0.x versions may change in ways that are not backward compatible. The v2 data schema of the phrase packs (step S3) is now stable and described in [PACK_FORMAT.md](AzerothUnspoken/PACK_FORMAT.md), but it may still change before 1.0: any changes will be announced here.
 
-Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.6`, all development previews.
+Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspoken/releases). Each one has a zip with only the addon folders, built by `tools/package_release.py`. The first is `0.1.0` and the latest is `0.3.7`, all development previews.
 
 ## [Unreleased]
+
+## [0.3.7] - 2026-12-15
+
+A development preview on top of 0.3.6, with two things. **The Skyborne** (SKY-1, ADR 0066): the ninth people of WoW
+Forever is known on both sides, Zephras Isle is a place, the addon follows Forever's race and class table, and older lines
+were corrected so that they hold for every people. Their full voice comes with the next wave. **Content wave W37, the
+mage**, with lines for orc mages. The addon goes from 46,328 to **47,586 intentions** and from 110,438 to **113,514 texts
+per language**. Nothing of this has been tried in the game client yet: the checks are in
+[`docs/G1_checklist.md`](docs/G1_checklist.md) (SKY1).
+
+### Upgrading from 0.3.6
+
+1. Close the game completely: this version has new files (`Zephras.lua`, `Races/Skyborne.lua` and the island's texts),
+   and a `/reload` is not enough to be sure the client finds them.
+2. Copy the new folders into `Interface\AddOns` over the old ones, or delete every `AzerothUnspoken*` folder first: both
+   work. The folders are the same eight as in 0.3.6, and no file was removed or renamed. Those who use the optional 18+
+   pack install its 0.3.7 zip too.
+3. Those who come from **0.3.4 or earlier** must still delete every `AzerothUnspoken*` folder first: see the
+   [0.3.5 notes](https://github.com/Finland6738/azeroth-unspoken/releases/tag/v0.3.5).
+
+- **Saved data is kept:** settings, journal and relationships are in the game's `WTF` folder, and their format has not
+  changed.
 
 ### SKY-1: the Skyborne race and Forever's race and class combinations (issue #572, ADR 0066)
 
@@ -4903,7 +4925,8 @@ Tools for the owner to run in the real client, so that the decisions D3 (memory 
 - A pack that registers a key that already exists (script, NPC, place, arc) replaces the base one without a warning ([#69](https://github.com/Finland6738/azeroth-unspoken/issues/69)).
 - License to be defined ([issue #2](https://github.com/Finland6738/azeroth-unspoken/issues/2)).
 
-[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.6...main
+[Unreleased]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.7...main
+[0.3.7]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/Finland6738/azeroth-unspoken/compare/v0.3.3...v0.3.4
