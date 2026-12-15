@@ -378,7 +378,7 @@ and says what it is in three fields with closed vocabularies (`Data/Themes.lua`,
 
 **Cultures** (#124, [ADR 0044](../docs/adr/0044-songbook-recall-and-reading-frames-and-the-culture-of-origin.md)). The
 peoples of `culture:<people>` are declared in `literary.cultures` (`human`, `dwarf`, `gnome`, `kaldorei`, `queldorei`,
-`orc`, `troll`, `tauren`, `forsaken`; a pack may add one, with the interface key `culture_<people>`), and an undeclared
+`orc`, `troll`, `tauren`, `forsaken`, `skyborne`; a pack may add one, with the interface key `culture_<people>`), and an undeclared
 one is an error. The user chooses the culture of origin by hand in the character soul, never from race or class. A
 `culture:` piece weighs **x1.4** in the chosen culture, **x0.8** for another culture in a voice that is not the
 character's (`npc`, `narrator`), **0** for another culture in the first person (`inner`); with **no culture chosen it is

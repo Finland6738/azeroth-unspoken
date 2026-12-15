@@ -149,7 +149,7 @@ NS:RegisterPack({
 		-- them. `culture` is the factor of such a piece: `own` when it is the chosen culture, `heard` for another
 		-- culture in a voice that is not the character's (an NPC sings it, the narrator reads it), `other` for another
 		-- culture in the first person (the inner voice, the character). No culture chosen: no `culture:` piece at all
-		cultures = { "human", "dwarf", "gnome", "kaldorei", "queldorei", "orc", "troll", "tauren", "forsaken" },
+		cultures = { "human", "dwarf", "gnome", "kaldorei", "queldorei", "orc", "troll", "tauren", "forsaken", "skyborne" },
 		culture = { own = 1.4, heard = 0.8, other = 0 },
 		-- #122, #123 (ADR 0044): the recall of a piece the songbook confirms. `moments`: the events with which the
 		-- Director offers `lore_recall`; `minAge`: seconds since the piece was heard before it may come back; `learned`

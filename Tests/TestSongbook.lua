@@ -353,7 +353,7 @@ end)
 ---------------------------------------------------------------------------
 T.run("#124: the culture is chosen by hand, never deduced", function()
 	Fresh()
-	T.ok(Engine.CULTURES.dwarf and Engine.CULTURES.kaldorei and #Engine.CULTURE_ORDER == 9, "the cultures of Data/Themes.lua")
+	T.ok(Engine.CULTURES.dwarf and Engine.CULTURES.kaldorei and #Engine.CULTURE_ORDER == 10, "the cultures of Data/Themes.lua")
 	T.eq(Personality:Culture(), nil, "not chosen: none, whatever the race")
 	T.eq(Ctx().culture, nil, "the context has none")
 	for _, race in ipairs({ "Dwarf", "Orc", "NightElf" }) do

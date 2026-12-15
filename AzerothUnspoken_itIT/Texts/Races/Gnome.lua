@@ -343,6 +343,89 @@ NS:RegisterContextTexts("race:gnome", "itIT", "base_spells", [==[
 		"Pietra in mano. È l'unico aggeggio che ho in tasca che non mi viene voglia di smontare, soprattutto perché poi non funzionerebbe più.",
 		"La pietra si scalda e tira. Non ho idea di come funzioni, e per uno gnomo è il genere di magia più irritante che esista.",
 	},
+	["race.gnome.buff.w38.top.001"] = {
+		"Ecco, {target}. A vederlo non è granché, ma ci ho messo parecchio pensiero.",
+		"Portati dietro questo. Non pesa niente, e a me toglie una preoccupazione.",
+	},
+	["race.gnome.heal.w38.top.001"] = {
+		"Se sei una persona alta, {target}, chinati un po'. Se non lo sei, che sollievo: resta così.",
+		"Non serve inginocchiarsi, ci arrivo. È una vita che mi allungo per arrivare alle cose.",
+		"Alla mia altezza si impara molto sulle ginocchia. Le tue reggeranno, {target}.",
+	},
+	["race.gnome.heal.w38.top.002"] = {
+		"Luce, ecco qualcuno che merita il disturbo. Se fai presto, te ne renderò grazie.",
+		"Alla Luce chiedo le cose con parole semplici, il nome per primo: {target}. Lettere più lunghe non le sono mai servite.",
+		"Che arrivi in ogni punto che fa male, {target}, anche in quelli di cui non hai parlato.",
+	},
+	["race.gnome.heal.w38.top.003"] = {
+		"Ogni volta provo a cogliere l'istante in cui la Luce arriva. Ogni volta batto le ciglia. Ormai non me la prendo più, ma continuo a provarci.",
+		"Prima volevo sapere come funziona. Adesso mi chiedo piuttosto perché si prenda il disturbo, proprio con noi, e con tanta gentilezza.",
+		"Non pesa niente, in un barattolo non ci resta, e grazie a lei qualcuno soffre di meno. Ho letto di miracoli più magri in libri più grossi.",
+	},
+	["race.gnome.heal.w38.top.004"] = {
+		"Dalle mie parti non si chiede a chi tocca dare una mano. Ci si presenta con una lampada. Eccomi, dunque.",
+		"Tu lo faresti per me, {target}. E se non è così, ti prego, non dirmelo mentre mi concentro.",
+		"Una volta dei vicini l'hanno fatto per me, e avevano molto meno da dare. Resta dove sei.",
+	},
+	["race.gnome.heal.w38.top.005"] = {
+		"Quando perdemmo la città, a tanti di noi questo mancò. Ci penso ogni volta che qualcuno lo riceve in tempo.",
+		"Il giorno che perdemmo la città non c'erano abbastanza mani. Guardo le mie: sono piccole, e hanno da fare. È già qualcosa.",
+	},
+	["race.gnome.heal.w38.top.006"] = {
+		"si alza in punta di piedi senza accorgersene, le mani levate, e parla alla Luce con la voce bassa che si usa con un buon vicino.",
+		"si rimbocca le maniche fin sopra il gomito, due giri precisi per parte, e solo allora lascia che il chiarore si raccolga tra le mani.",
+		"segue la luce al lavoro muovendo appena le labbra, come si fa a scuola quando la lezione è quella preferita.",
+	},
+	["race.gnome.heal.w38.top.007"] = {
+		"Ecco, {target}. In ordine, senza confusione. I lavori lasciati storti non li sopporto.",
+		"Lascia che lo faccia per bene. Le cose fatte in fretta si fanno due volte, e a te toccherebbe sopportarle entrambe.",
+	},
+	["race.gnome.heal.w38.top.008"] = {
+		"Pizzica o fa il solletico? Ho sentito entrambe le versioni, {target}, e vorrei chiudere la questione.",
+		"Dimmi dov'è che smette prima di far male. No, non mi serve saperlo. È che mi piacerebbe tanto.",
+	},
+	["race.gnome.heal.w38.top.009"] = {
+		"Grazie a chi l'ha preparata. Posso suggerire un po' di menta?",
+		"Tutta d'un sorso. L'etichetta la leggo dopo, quando ormai non può più scoraggiarmi.",
+		"Puah. Sa di verde. Non di qualcosa di verde: di verde e basta.",
+	},
+	["race.gnome.heal.w38.top.010"] = {
+		"Qualcuno che non conoscerò mai è stato per ore davanti a una pentola bollente perché adesso io stessi meglio. Spero che l'abbiano pagato puntualmente.",
+		"Una bottiglina, e torna indietro una bella parte di me. Dopo la sciacquo sempre. Mi pare il minimo della cortesia.",
+	},
+	["race.gnome.heal.w38.top.011"] = {
+		"Di me ce n'è poco, ed è per questo che lo tengo con cura.",
+		"Va meglio. In uno gnomo c'è meno da curare che in tanti altri: è quasi un risparmio.",
+		"Sto bene. L'ho detto anche prima, ma adesso è quasi vero.",
+	},
+	["race.gnome.heal.w38.top.012"] = {
+		"Mi tremavano un po' le mani. Il lavoro l'hanno fatto lo stesso, e forse il coraggio è tutto qui.",
+		"Si allenta. Mi accorgo solo adesso di quanto facesse male. Bel modo di badare a me.",
+		"Prima io, poi quello che viene dopo. Ci ho messo un tempo imbarazzante a imparare quest'ordine.",
+	},
+	["race.gnome.heal.w38.top.013"] = {
+		"La mia gente ne ha passate tante perché io arrivassi fin qui. Curarmi quando serve è il meno che possa fare.",
+		"Persa la città, gli anziani passavano da ognuno di noi: ti fa male qualcosa? Sul serio? Me lo chiedo ancora adesso, con le loro voci.",
+	},
+	["race.gnome.heal.w38.top.014"] = {
+		"ripete sottovoce i nomi delle ossa, dalla testa ai piedi, finché il dolore non molla la presa.",
+		"per una volta tace, le piccole mani raccolte sul punto che duole, finché sulle guance non torna il colore.",
+		"si tira i vestiti sopra la parte guarita, due strattoni svelti, come si raddrizza una tovaglia dopo gli ospiti.",
+	},
+	["race.gnome.heal.w38.top.015"] = {
+		"No, nessuno stia in pena per me. Be', un pochino. Ecco, basta così.",
+		"Se resta la cicatrice, la voglio dritta. Ho un certo decoro.",
+	},
+	["race.gnome.rezother.w38.top.001"] = {
+		"Eccoti. Non parlare e non scusarti. Inspira, e poi fa' anche l'altra metà.",
+		"Rieccoti. Non è successo quasi niente, e si è sentita parecchio la tua mancanza.",
+		"Piano, piano. Vieni da molto lontano. Comincia dalle dita: di solito sono le prime a tornare.",
+	},
+	["race.gnome.rezother.w38.top.002"] = {
+		"La mia gente sa cosa vuol dire gridare dei nomi in una galleria buia e non sentire niente. Stavolta qualcuno ha risposto.",
+		"Ho chiesto indietro una persona. Una sola: so che altri aspettano. Nessuno ha preteso spiegazioni.",
+		"Non ho idea di come si faccia, e l'ho appena fatto io. Adesso che è finita mi tremano le ginocchia.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:gnome", "itIT", "base_life", [==[

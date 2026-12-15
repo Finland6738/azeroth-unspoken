@@ -692,7 +692,7 @@ NS:RegisterLanguage("it", {
 		soul_culture_unset = "solo i pezzi comuni",
 		culture_human = "Regni umani", culture_dwarf = "Rocche dei nani", culture_gnome = "Gnomi", culture_kaldorei = "Kaldorei",
 		culture_queldorei = "Quel'dorei", culture_orc = "Clan degli orchi", culture_troll = "Tribù dei troll", culture_tauren = "Tribù dei tauren",
-		culture_forsaken = "Reietti",
+		culture_forsaken = "Reietti", culture_skyborne = "Skyborne",
 		-- #122, #123: il canzoniere (solo identificatori e momenti, mai un testo)
 		song_tab = "Canzoniere",
 		song_note = "Versi, canti e iscrizioni che il personaggio ha sentito o letto: il canzoniere tiene quali e quando, le parole restano nel pacchetto. Un pezzo zittito non si dice più.",

@@ -82,8 +82,8 @@ def roundtrip():
     check(con.report["skipped"] == [], "no file is left out: no rules are computed by code any more (%s)" %
           sorted(str(s["pack_id"]) for s in con.report["skipped"]))
     check(con.execute("SELECT COUNT(*) FROM intention WHERE pack_id = 'base_arcs'").fetchone()[0] == 148 and
-          con.execute("SELECT COUNT(*) FROM intention WHERE pack_id = 'base_dialogues'").fetchone()[0] == 425,
-          "the 148 lines of the Story Arcs and the 425 of NPC Alive are archived (#143; 33 + 11 of the nemesis, N7 #219, + 8, N9 #221, + 83 generic in W15, + 13 in W16; 169 + 5 nickname openers, N5 #217, + 13 + 6 openers, N9 #221, + 84 said to the four races of W08, + 84 to the four of W09, + 42 said to each faction in W10, + 12 of the merchant in W15, + 10 generic in W16)")
+          con.execute("SELECT COUNT(*) FROM intention WHERE pack_id = 'base_dialogues'").fetchone()[0] == 446,
+          "the 148 lines of the Story Arcs and the 446 of NPC Alive are archived (#143; 33 + 11 of the nemesis, N7 #219, + 8, N9 #221, + 83 generic in W15, + 13 in W16; 169 + 5 nickname openers, N5 #217, + 13 + 6 openers, N9 #221, + 84 said to the four races of W08, + 84 to the four of W09, + 42 said to each faction in W10, + 12 of the merchant in W15, + 10 generic in W16, + 21 said to the Skyborne in W38)")
     ids = {r["id"] for r in con.execute("SELECT id FROM intention")}
     check(all(i in ids for i in ("zone.gen.01", "victory.long.01", "zone.durotar.01", "ctx.act.duel")),
           "rules with code (func), mixed tables and regional rules are all there")
@@ -541,8 +541,8 @@ def literary_content():
     print("LITERARY PIECES (#119, #120, #127, #128)")
     con = store.build_db(":memory:", ROOT, os.path.join(ROOT, "authoring"))
     ids = [r["id"] for r in con.execute("SELECT id FROM intention WHERE pack_id = 'versi' ORDER BY id")]
-    check(len(ids) == 43 and not any(i.startswith("versi.test.") for i in ids),
-          "the 43 pieces of the verses pack are archived; the lore_test twins are code and stay out (%d)" % len(ids))
+    check(len(ids) == 44 and not any(i.startswith("versi.test.") for i in ids),
+          "the 44 pieces of the verses pack are archived; the lore_test twins are code and stay out (%d)" % len(ids))
     r = store.get_rule(con, "versi.road.stanzas.01")
     check(r["genre"] == "song" and r["purpose"] == "accompany" and r["origin"] == "common" and r["kind"] == "stanzas" and
           r["show"] == 2, "genre, purpose, origin, kind and show are rule fields of their own columns")
@@ -565,11 +565,13 @@ def literary_content():
           "elw.lore.inn.rhyme.01", "org.lore.drag.song.01", "org.lore.honor.formula.01", "sw.lore.canal_song",
           "sw.lore.masons"]
     waiting = sorted(["versi.lament.ally.01", "versi.lament.npc.01", "versi.lament.pet.01", "versi.nemesis.song.01",
-                      "versi.nemesis.song.02", "versi.nemesis.song.03", "versi.road.stanzas.01"] + n9 + r5)
-    check(len(rows) == 51 and len(done) == 15 and not any(w in done for w in waiting),
+                      "versi.nemesis.song.02", "versi.nemesis.song.03", "versi.road.stanzas.01",
+                      # W38: the owner approved its two texts on 2026-12-15; the three steps are still to be marked
+                      "versi.culture.skyborne.01"] + n9 + r5)
+    check(len(rows) == 52 and len(done) == 15 and not any(w in done for w in waiting),
           "every piece has its editorial record (authoring/pieces.csv, seen through the view `piece`): the 15 of L0 reviewed, "
           "the song of stanzas (L3), the three songs of a nemesis's fall (N7), the three laments (N8), the 21 pieces of N9 "
-          "and the 8 of the trial slice (#102) waiting for the owner")
+          "the Skyborne parting of W38 and the 8 of the trial slice (#102) waiting for the owner")
     report = store.literary_report(con)
     check(report == [(w, "approved, but its review is not complete: metre, lore, originality pending") for w in waiting],
           "the only literary warnings of the repository: the new songs wait for the owner's review (%s)" % report[:5])
@@ -650,7 +652,7 @@ def literary_content():
               'kind = "stanzas", show = 1' in text, "the rule is written with its literary metadata and its stanza fields")
         check("{stanzas}" in packfiles.read(os.path.join(root, "AzerothUnspoken_Versi", "Texts_itIT.lua")),
               "its frame and stanzas are written in the texts of each language")
-        check("literary pieces: 36 warnings" in out.getvalue() and "originality pending" in out.getvalue(),
+        check("literary pieces: 37 warnings" in out.getvalue() and "originality pending" in out.getvalue(),
               "the export reports the literary warnings (here: the new songs of the repository wait for the owner's review)")
         check(store.roundtrip(root) == [], "the round trip of the exported folders is still an empty diff")
         check(lua_syntax_ok([os.path.join(root, "AzerothUnspoken_Versi", f) for f in ("Registry.lua", "Texts_enUS.lua")]) in

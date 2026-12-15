@@ -228,7 +228,7 @@ def check_pieces(lua, ns):
     check(inn and inn.speaker == "npc" and "npcd_innkeeper" in inn.event and inn.show == 1,
           "and an inn song of stanzas in the innkeeper's voice, one stanza a time (N9)")
     cultures = {str(r.origin)[len("culture:"):] for r in real if str(r.origin).startswith("culture:") and r.speaker == "inner"}
-    check(cultures == {"human", "dwarf", "gnome", "kaldorei", "queldorei", "orc", "troll", "tauren", "forsaken"},
+    check(cultures == {"human", "dwarf", "gnome", "kaldorei", "queldorei", "orc", "troll", "tauren", "forsaken", "skyborne"},
           f"every culture of origin has a piece in its own people's inner voice (#124, N9): {sorted(cultures)}")
 
 
@@ -350,7 +350,7 @@ def check_archive(lua, ns):
     import store  # noqa: E402 (tools/archive, on the path above)
     con = store.build_db(":memory:", ROOT, os.path.join(ROOT, "no-overlay"))
     ids = [r["id"] for r in con.execute("SELECT id FROM intention WHERE pack_id = 'versi' ORDER BY id")]
-    check(len(ids) == 43, f"the archive holds the 43 pieces (16 + 3 songs of a nemesis's fall, N7, + 3 laments, N8, + 21, N9) ({len(ids)})")
+    check(len(ids) == 44, f"the archive holds the 44 pieces (16 + 3 songs of a nemesis's fall, N7, + 3 laments, N8, + 21, N9, + 1, W38) ({len(ids)})")
     facts = lua.eval("""function(id)
         local out = {}
         for k in pairs(AzerothUnspoken.Validator.LiteraryFacts(AzerothUnspoken.Engine.byId[id])) do table.insert(out, k) end

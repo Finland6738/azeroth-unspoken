@@ -3285,4 +3285,12 @@ NS:AddTexts("itIT", {
 		"ricorda qualche detto kaldorei su quanto a lungo si ricordi un bosco, e prosegue con un po' più di cautela.",
 		"sembra rammentare un proverbio kaldorei sulla lunga memoria degli alberi, e va avanti con un tocco più gentile.",
 	},
+	["weather.clear.landmark.w38.top.001"] = {
+		"abbraccia {landmark} con lo sguardo, da un capo all'altro: per una volta l'aria non nasconde niente.",
+		"si ferma a guardare {landmark}: nell'aria limpida ogni contorno è netto, come tracciato a penna.",
+	},
+	["weather.clear.subzone_enter.w38.top.001"] = {
+		"{subzone}. Con un'aria così limpida, se sbaglio strada non ho scuse.",
+		"Ecco {subzone}. Il tempo sereno è sincero: insieme al resto mostra anche le crepe.",
+	},
 }, "base_exploration")

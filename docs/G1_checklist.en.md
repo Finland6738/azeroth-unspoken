@@ -1005,6 +1005,16 @@ You need a new Skyborne character (either faction), or a visit to Zephras Isle. 
 - **SKY1.6 · The racials.** Cast Walk on Air, Read Leyline or Skysight out of combat and in a fight. **Expect:** no line about a heal or a blessing (no racial has lines of its own).
 - **SKY1.7 · The new pairs.** On a Forsaken paladin, a dwarf shaman, a gnome priest, an orc mage, a troll warlock or a human hunter, play ten minutes. **Report:** any line that is false for you, word for word.
 
+## W38: the voice of the Skyborne
+
+Tried only with the mock client. On a Skyborne, better one of each order.
+
+- **W38.1 · On the isle.** Play half an hour on Zephras Isle. **Expect:** lines about the isle, some about home; never one that says "down here", counts you as a visitor, or names the other order as yours. **Report:** any line that is false, word for word: the isle's animals, buildings and shores were never seen by us.
+- **W38.2 · Arrivals.** Walk into Valanaar, a village, a pylon watchtower and the Ruins of Ban'aethal. **Expect:** now and then a line that names the place. **Report:** a name written differently by your client.
+- **W38.3 · A visitor.** Go there with another people. **Expect:** no line about home or childhood.
+- **W38.4 · Away.** On the ground with a Skyborne: people met, a flight, a quest, an inn. **Expect:** the isle is spoken of from afar; no line about another order's business.
+- **W38.5 · The culture.** `/au soul culture skyborne`, then `/au test lore_test` a few times with the Verses pack. **Expect:** the parting of the high isles, one verse a line. **Report:** a verse cut or out of the box.
+
 ## LOGO: the logo in the speak button
 
 Look only; tried only with the mock client.

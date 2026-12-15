@@ -68,7 +68,7 @@ culture is chosen by hand, never deduced from race (D17); the songbook keeps ids
 7. **The culture of origin** (#124, D17) is `personality.culture`, a field of the profile apart from the traits (an
    optional field: the profile stays version 2): no archetype sets it, Total RP 3 and the game layers never give it,
    race and class are never read, the neutral profile clears it. The cultures are data (`literary.cultures` in
-   `Data/Themes.lua`: human, dwarf, gnome, kaldorei, queldorei, orc, troll, tauren, forsaken), extendable by a pack;
+   `Data/Themes.lua`: human, dwarf, gnome, kaldorei, queldorei, orc, troll, tauren, forsaken; skyborne since wave W38, 2026-12-15), extendable by a pack;
    once some are declared, `origin = "culture:<people>"` must name one (validator and archive). The factor of a
    `culture:` piece is a weight hook `C` (`Personality.CultureFactor`, pure): **x1.4** for the chosen culture, **x0.8**
    for another culture in a voice that is not the character's (an NPC sings it, the narrator reads it), **0** for

@@ -444,6 +444,14 @@ NS:RegisterContextTexts("race:scourge", "itIT", "base_spells", [==[
 		"Una pietra che mi riporta a casa. Una volta anche la morte mi ha preso per mano: questa stretta è la più gentile delle due.",
 		"Una stretta alla pietra e le leghe svaniscono. Per chi una volta è uscito da una tomba, non è certo il viaggio più strano.",
 	},
+	["race.scourge.heal.w38.top.001"] = {
+		"Niente applausi. Ho solo rimesso a posto quello che stava per staccarsi.",
+		"Meglio. Per un po' ho avuto un dito che indicava la porta sbagliata.",
+	},
+	["race.scourge.heal.w38.top.002"] = {
+		"Si chiude. Credo che una volta piangessi per una scheggia. Ricordo meglio la scheggia di chi piangeva.",
+		"Nessun sollievo, solo meno danni. Ho cura di questo corpo come di una casa da cui la famiglia se n'è andata.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:scourge", "itIT", "base_life", [==[

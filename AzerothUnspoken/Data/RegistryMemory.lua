@@ -398,5 +398,9 @@ NS:RegisterPack({
 			tags = { "curiosity:mid", "calm" }, depth = { "natural" },
 			theme = "memory", motifs = { "mountain" },
 			conditions = { weather = "clear", repeatVisit = true, lastVisitBad = false } },
+		["mem.ret.skyborne.w38.001"] = { event = "memory_return", speaker = "inner", styles = { "intimate" },
+			tags = { "calm", "warm" }, depth = { "natural" },
+			theme = "memory", motifs = { "road" },
+			conditions = { race = "Skyborne", repeatVisit = true, ["not"] = { zone = "Zephras Isle" } } },
 	},
 })

@@ -343,6 +343,89 @@ NS:RegisterContextTexts("race:gnome", "enUS", "base_spells", [==[
 		"Stone in hand. It's the one gadget in my pocket I'm not tempted to take apart, mostly because it would never work again.",
 		"The stone warms and tugs. I have no idea how it works, which for a gnome is the most irritating kind of magic there is.",
 	},
+	["race.gnome.buff.w38.top.001"] = {
+		"There, {target}. It's not much to look at, but I put a good deal of thought into it.",
+		"Take this with you. It weighs nothing, and I'll worry less knowing you have it.",
+	},
+	["race.gnome.heal.w38.top.001"] = {
+		"Bend down a little if you're tall, {target}. If you aren't, how refreshing; stay just as you are.",
+		"Don't kneel, I can reach. I've been reaching for things all my life.",
+		"One learns a good deal about knees at my height. Yours will hold, {target}.",
+	},
+	["race.gnome.heal.w38.top.002"] = {
+		"Light, here is someone worth your trouble. I'd be obliged if you hurried.",
+		"I ask the Light plainly, with the name first: {target}. It has never needed a longer letter.",
+		"May it find every place that hurts, {target}, including the ones you haven't mentioned.",
+	},
+	["race.gnome.heal.w38.top.003"] = {
+		"Every time, I try to catch the moment the Light arrives. Every time, I blink. I've stopped minding, though I haven't stopped trying.",
+		"I used to want to know how it works. Now I mostly wonder why it goes to the trouble, for the likes of us, and so kindly.",
+		"It weighs nothing, it won't stay in a jar, and somebody hurts less because of it. I've read of thinner miracles in thicker books.",
+	},
+	["race.gnome.heal.w38.top.004"] = {
+		"Where I'm from you don't ask whose turn it is to help. You turn up with a lamp. So, here I am.",
+		"You'd do it for me, {target}. And if you wouldn't, please don't say so while I'm concentrating.",
+		"Neighbors did as much for me once, with far less to spare. Stay put.",
+	},
+	["race.gnome.heal.w38.top.005"] = {
+		"When we lost the city, a great many of us went without this. I think of them whenever somebody gets it in time.",
+		"There weren't enough hands, the day the city was lost. I look at mine: they're small, and they're busy. That's something.",
+	},
+	["race.gnome.heal.w38.top.006"] = {
+		"rises on tiptoe without noticing, both hands lifted, and speaks to the Light in the low voice one keeps for a good neighbor.",
+		"pushes {g:his|her} sleeves up past the elbow, two neat turns each, and only then lets the glow gather between {g:his|her} palms.",
+		"follows the light at its work with {g:his|her} lips barely moving, like a pupil at a lesson {g:he|she} has always loved.",
+	},
+	["race.gnome.heal.w38.top.007"] = {
+		"There, {target}. Tidy, and no fuss. I can't bear to leave a job crooked.",
+		"Let me do this properly. Rushed work gets done twice, and you'd have to sit through both.",
+	},
+	["race.gnome.heal.w38.top.008"] = {
+		"Does it tingle or does it tickle? I've heard both, {target}, and I'd like to settle it.",
+		"Tell me where it stops hurting first. No, I don't need to know. I'd just love to.",
+	},
+	["race.gnome.heal.w38.top.009"] = {
+		"My thanks to whoever brewed this. Might I suggest mint?",
+		"Down in one. I read the label afterward, when it can't put me off.",
+		"Ugh. It tastes green. Not of anything green, just green.",
+	},
+	["race.gnome.heal.w38.top.010"] = {
+		"Somebody I'll never meet stood for hours over a hot pot so that I could feel better now. I hope they were paid on time.",
+		"One little bottle, and a good part of me comes back. I always rinse them out after. It seems only polite.",
+	},
+	["race.gnome.heal.w38.top.011"] = {
+		"There isn't much of me, so I look after all of it.",
+		"That's better. A gnome has less to heal than most; it's practically thrift.",
+		"I'm all right. I said so before, too, but now it's nearly true.",
+	},
+	["race.gnome.heal.w38.top.012"] = {
+		"My hands shook a little. They did the job regardless, and perhaps that's all anyone means by brave.",
+		"It eases. Only now do I notice how much it hurt. That's a poor way to look after oneself.",
+		"First me, then whatever comes after. It took me an embarrassingly long time to learn that order.",
+	},
+	["race.gnome.heal.w38.top.013"] = {
+		"My people came through a great deal to get me this far. Closing a wound when I have one is the least I can do.",
+		"After we lost the city, the elders went round asking each of us: does it hurt anywhere, are you certain? I still ask myself in their voices.",
+	},
+	["race.gnome.heal.w38.top.014"] = {
+		"recites the names of the bones in a whisper, top to bottom, until the ache lets go.",
+		"is quiet for once, both small hands folded over the hurt, until the color comes back to {g:his|her} cheeks.",
+		"tugs {g:his|her} clothes straight over the mended place, twice, as one might a tablecloth after guests.",
+	},
+	["race.gnome.heal.w38.top.015"] = {
+		"No, nobody need fuss over me. Well, a little. There, that'll do.",
+		"If this leaves a scar, I want it straight. I do have standards.",
+	},
+	["race.gnome.rezother.w38.top.001"] = {
+		"There you are. Don't talk, don't apologize. Breathe in, and then do the other half.",
+		"Welcome back. You missed very little, and you were missed a great deal.",
+		"Easy, easy. You've been a long way off. Start with your fingers; they're usually the first to come home.",
+	},
+	["race.gnome.rezother.w38.top.002"] = {
+		"My people know what it is to call names down a dark tunnel and hear nothing. This time somebody answered.",
+		"I asked for one person back. Only one; I know others are waiting. Nobody made me explain.",
+		"I've no idea how it's done, and I'm the one who just did it. Now that it's over, my knees have gone weak.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:gnome", "enUS", "base_life", [==[

@@ -475,6 +475,10 @@ NS:RegisterContextTexts("race:human", "enUS", "base_spells", [==[
 		"Every human carries a little piece of some inn in a pocket. Mine is calling me toward a bed and a bowl of something hot.",
 		"Hearthstone in hand. An innkeeper is about to see a familiar face and reach for the ledger.",
 	},
+	["race.human.buff.w38.top.001"] = {
+		"Ready, or as near to it as anyone in my family ever got.",
+		"That's the sensible part done. Now for the rest of the plan, which I'm still working on.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:human", "enUS", "base_life", [==[

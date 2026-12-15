@@ -4,7 +4,7 @@ Now and then the narrator can offer something older than a passing thought: word
 
 ## Where they come from
 
-For now these pieces come from an optional pack, **Azeroth Unspoken - Verses** (the folder `AzerothUnspoken_Versi`, pack id `versi`). It holds 43 pieces (seven songs of a nemesis's fall, seven laments for a loss, a piece of each culture of origin, two short tales), each written in English and in Italian. Install it like any other pack: see [[Phrase Packs|Phrase-Packs]].
+For now these pieces come from an optional pack, **Azeroth Unspoken - Verses** (the folder `AzerothUnspoken_Versi`, pack id `versi`). It holds 44 pieces (seven songs of a nemesis's fall, seven laments for a loss, a piece of each culture of origin, two short tales), each written in English and in Italian. Install it like any other pack: see [[Phrase Packs|Phrase-Packs]].
 
 ## What they are like
 
@@ -118,7 +118,7 @@ Some hours after you heard a piece, at a quiet moment (resting at an inn, a long
 
 ## Your culture of origin
 
-In the [[character soul|Character-Soul-and-Total-RP-3]] you may choose the **culture of origin**: the people your character grew up among. Only your choice counts, never race or class: a human raised among the kaldorei can choose *Kaldorei*. A piece of that culture comes more often; a piece of another culture comes only from someone else's mouth (an innkeeper sings it), never as your character's own; with no culture chosen, only the pieces that belong to no culture are said. Every culture has at least one piece of its own: a plowing song of the human farms, a dwarven drinking song, a gnomish workshop rhyme, a kaldorei watch-song at moonrise, a verse of the quel'dorei exiles, an orcish marching chant, a troll saying of the tide, a tauren dawn blessing, a dry saying of the Forsaken; and some songs of a fall and laments belong to a people too. An innkeeper may also tell a tauren tale or repeat an orcish saying, which anyone with a culture chosen can hear.
+In the [[character soul|Character-Soul-and-Total-RP-3]] you may choose the **culture of origin**: the people your character grew up among. Only your choice counts, never race or class: a human raised among the kaldorei can choose *Kaldorei*. A piece of that culture comes more often; a piece of another culture comes only from someone else's mouth (an innkeeper sings it), never as your character's own; with no culture chosen, only the pieces that belong to no culture are said. Every culture has at least one piece of its own: a plowing song of the human farms, a dwarven drinking song, a gnomish workshop rhyme, a kaldorei watch-song at moonrise, a verse of the quel'dorei exiles, an orcish marching chant, a troll saying of the tide, a tauren dawn blessing, a dry saying of the Forsaken, a Skyborne parting for the dead; and some songs of a fall and laments belong to a people too. An innkeeper may also tell a tauren tale or repeat an orcish saying, which anyone with a culture chosen can hear.
 
 ## Turning them off
 

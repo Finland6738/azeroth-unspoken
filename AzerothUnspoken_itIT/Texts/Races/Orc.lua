@@ -412,6 +412,14 @@ NS:RegisterContextTexts("race:orc", "itIT", "base_spells", [==[
 		"Stringo la pietra e penso alla polvere rossa. È quanto di più simile un orco abbia a una preghiera che riceve sempre risposta.",
 		"La pietra tira. Certi orchi brontolano che camminare tempra il carattere. Sulla strada di casa non brontola nessuno.",
 	},
+	["race.orc.buff.w38.top.001"] = {
+		"I miei vecchi, prima di ogni marcia, li aizzavano alla furia. Io mi preparo in silenzio, per scelta mia. È una differenza pagata cara.",
+		"A questo posso provvedere da me. Il resto dipende dagli altri, e l'ho accettato.",
+	},
+	["race.orc.buff.w38.top.002"] = {
+		"Tieni, {target}. Se dopo questo finisci a terra, non sarà per mancanza di aiuto.",
+		"È forza, e te la do senza debiti. Ti chiedo solo di non sprecarla.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:orc", "itIT", "base_life", [==[

@@ -475,6 +475,10 @@ NS:RegisterContextTexts("race:human", "itIT", "base_spells", [==[
 		"Ogni umano si porta in tasca un pezzetto di qualche locanda. Il mio mi chiama verso un letto e una scodella di qualcosa di caldo.",
 		"La pietra del ritorno in mano. Un oste sta per vedere una faccia nota e allungare la mano verso il registro.",
 	},
+	["race.human.buff.w38.top.001"] = {
+		"A posto. O almeno, più a posto di così nella mia famiglia non si è mai visto nessuno.",
+		"La parte assennata è fatta. Adesso il resto del piano, che è ancora da decidere.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:human", "itIT", "base_life", [==[

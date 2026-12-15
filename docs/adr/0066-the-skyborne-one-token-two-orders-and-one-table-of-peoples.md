@@ -33,7 +33,7 @@ What we know, and how well:
 - No saved data changes. A memory of a place is kept by map number or by name, as for any zone.
 - Three names of the vocabulary and the first lines are written; the voice of the people is wave W38.
 - A Skyborne visiting the isle has the Kalimdor folder loaded, an Alliance one too, who then goes to the other continent: some sources in memory until `/reload`, as for any traveller.
-- **Not done: the culture of origin `skyborne`** ([ADR 0044](0044-songbook-recall-and-reading-frames-and-the-culture-of-origin.md)). A culture needs a verse of its own in the optional pack, and a verse is approved only after the owner's three review steps. Until then a Skyborne chooses no culture, or another people's.
+- **Not done: the culture of origin `skyborne`** ([ADR 0044](0044-songbook-recall-and-reading-frames-and-the-culture-of-origin.md)). A culture needs a verse of its own in the optional pack, and a verse is approved only after the owner's three review steps. Until then a Skyborne chooses no culture, or another people's. **Done in wave W38** (2026-12-15): the owner read both texts of the verse and approved them; `skyborne` is the tenth culture, with `versi.culture.skyborne.01`. As for the pieces of N9, the three steps of its editorial record (metre, lore, originality) are still to be marked by the owner.
 
 ## Alternatives considered
 

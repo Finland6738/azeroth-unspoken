@@ -687,7 +687,7 @@ NS:RegisterLanguage("en", {
 		soul_culture_unset = "only common pieces",
 		culture_human = "Human kingdoms", culture_dwarf = "Dwarven holds", culture_gnome = "Gnomish", culture_kaldorei = "Kaldorei",
 		culture_queldorei = "Quel'dorei", culture_orc = "Orcish clans", culture_troll = "Troll tribes", culture_tauren = "Tauren tribes",
-		culture_forsaken = "Forsaken",
+		culture_forsaken = "Forsaken", culture_skyborne = "Skyborne",
 		-- #122, #123: the songbook (ids and times only, never a text)
 		song_tab = "Songbook",
 		song_note = "Verses, songs and inscriptions your character heard or read: the songbook keeps which ones and when, the words stay in the pack. A muted piece is never said again.",

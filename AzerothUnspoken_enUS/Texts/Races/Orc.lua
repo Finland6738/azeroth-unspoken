@@ -412,6 +412,14 @@ NS:RegisterContextTexts("race:orc", "enUS", "base_spells", [==[
 		"I squeeze the stone and think of red dust. It is the closest thing an orc has to a prayer that always gets answered.",
 		"The stone pulls. Some orcs grumble that walking builds character. Nobody grumbles on the way home.",
 	},
+	["race.orc.buff.w38.top.001"] = {
+		"My elders were goaded into fury before every march. I make ready quietly, by my own choice. That difference was dearly bought.",
+		"This much I can see to myself. The rest depends on others, and I've made my peace with that.",
+	},
+	["race.orc.buff.w38.top.002"] = {
+		"Here, {target}. If you go down after this, it won't be for lack of help.",
+		"Strength, freely given. You owe me nothing. Just don't waste it.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:orc", "enUS", "base_life", [==[

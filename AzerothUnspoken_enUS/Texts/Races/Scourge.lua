@@ -444,6 +444,14 @@ NS:RegisterContextTexts("race:scourge", "enUS", "base_spells", [==[
 		"A stone that pulls me home. Death took me by the hand once, too; this grip is the gentler of the two.",
 		"One squeeze of the stone and the miles vanish. For someone who once walked out of a grave, it's hardly the strangest trip.",
 	},
+	["race.scourge.heal.w38.top.001"] = {
+		"Don't applaud. I only put back what was about to come off.",
+		"Better. One of my fingers was pointing at the wrong door for a while.",
+	},
+	["race.scourge.heal.w38.top.002"] = {
+		"It closes. I think I used to cry over splinters. I remember the splinter better than I remember the one who cried.",
+		"No relief, only less damage. I look after this body as one minds a house after the family has moved out.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:scourge", "enUS", "base_life", [==[

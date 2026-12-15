@@ -8,6 +8,29 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W38: the Skyborne and Zephras Isle (issue #572, SKY-2)
+
+The thirty-eighth content wave of [docs/content/WAVES.md](docs/content/WAVES.md), soft, strict and random need of its first row. **695 intentions, 1,755 texts per language**, fourteen parallel writer subagents (authors `ai-w38-<unit>`, Opus at medium
+effort), through the archive (drafts, `cli dups --state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). The addon goes from 47,586 to **48,281 intentions** and from 113,514 to **115,269 texts per language**.
+[Review sheet](docs/content/reviews/W38.md).
+
+- **Added: the voice of the Skyborne** (303 intentions, 762 texts, `race = "Skyborne"`, said anywhere): thoughts (household, craft, people left behind; living among people born on the ground), fights, heals and preparations, flights, quests, places, people met and known,
+  greetings, and what innkeepers, merchants, guards, trainers and flight masters say to them. 622 texts hold for both orders, 70 only for the **High Order** (notes, committees, examinations, the number nobody says about the pylons) and 70 only for the **Windshapers** (waiting without an answer,
+  rites, the spirits that went quiet).
+- **Added: Zephras Isle** (367 intentions, 932 texts, `zone = "Zephras Isle"`): 794 texts count for both factions, 69 more for each order. Most hold for any visitor; those about home ask for a Skyborne, those of a stranger ask for anybody else. Valanaar, the three villages, the two pylon watchtowers and
+  the Ruins of Ban'aethal have their lines of arrival.
+- **Added: small gaps of other peoples** (25 intentions, 61 texts): gnomes who heal others (there are gnome priests now), and a few of the Forsaken, humans, orcs and clear weather.
+- **Added: the culture of origin `skyborne`**, the tenth, with its verse (`versi.culture.skyborne.01`, a parting said when the ashes are given to the wind). The owner read both texts and approved them on 2026-12-15. Choose it in the Soul, or with `/au soul culture skyborne`.
+- **No line claims more than is known.** The facts about the people come only from ADR 0066 and CONTRIBUTING; anything else is about the person, or is said by a voice ("my aunt used to say"). No weather, no hour, no sea, no flight master on the isle; peoples are never counted. Wind, sky and falling, the cliche of
+  this people, are in one line in twenty-five.
+- **Fixed: seven lines of SKY-1.** Six that say "down here" or "at home" could be said by a Skyborne who was still on the isle: they now ask not to be there. The greeting to Valanaar was written for `subzone_enter`, an event that a known place never fires: it is a `landmark` line now.
+- **Gap after W38:** soft **0** (was 241), strict **0** (was 992), random **173,451** (was 175,996). **60 waves** left; the next row is the shaman.
+- **Measured** (`main` -> W38). M2 pick 32.5 -> 34.0 kinstr (gate 54.6). The same session on the isle with a Skyborne: a mage of the High Order 34.9 -> 31.6, a Windshaper shaman 38.0 -> 43.0 (p95 55.6 -> 66.1). `bench_pool` 1x 35.0 / 4x 35.8 / 16x 37.7 (1.08 times; gate 1.25).
+  `bench_scale`: memory 84.2 -> 85.1 MB, pick 25.0 -> 25.0 kinstr, bytes per rule 1,342 -> 1,331 at 10k and 1,165 -> 1,174 at 50k. Twenty simulated hours on the isle and in the city of each order, seeds 1-5 (a wrapper outside the repository): first exact repetition 10.0 -> 11.1 h (High Order) and 8.0 -> 13.4 h
+  (Windshapers), repeated share 0.84% -> 1.10% and 1.56% -> 0.81%. Among the lines of the people and of the isle: 103 -> 2,615 spoken in the ten runs, repeats 24.3% -> 1.4%, first one at 10.3 -> 13.1 h.
+- **Tests:** counts: base intentions 48281, lines loaded 48288, `base_combat` 2117, `base_context` 793, `base_dialogues` 446, `base_life` 133, 44 pieces of verse, 10 cultures; README totals.
+- Saved data is unchanged.
+
 ## [0.3.7] - 2026-12-15
 
 A development preview on top of 0.3.6, with two things. **The Skyborne** (SKY-1, ADR 0066): the ninth people of WoW

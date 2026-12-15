@@ -3285,4 +3285,12 @@ NS:AddTexts("enUS", {
 		"recalls some kaldorei saying about how long a forest remembers, and moves on a little more carefully.",
 		"seems to remember a kaldorei proverb about the long memory of trees, and goes on a touch more gently.",
 	},
+	["weather.clear.landmark.w38.top.001"] = {
+		"takes in {landmark} from one end to the other; for once there's nothing in the air to hide any of it.",
+		"stops to look at {landmark}, every outline as sharp in the clear air as if it had been drawn with a pen.",
+	},
+	["weather.clear.subzone_enter.w38.top.001"] = {
+		"{subzone}. With the air this clear, I'll have no excuse if I lose my way.",
+		"So that's {subzone}. Clear weather is honest: it shows the cracks along with everything else.",
+	},
 }, "base_exploration")

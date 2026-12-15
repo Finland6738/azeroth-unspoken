@@ -2096,6 +2096,16 @@ Serve un personaggio Skyborne nuovo (di una fazione qualsiasi), o una visita a Z
 - **SKY1.6 · Le capacità razziali.** Lancia Walk on Air, Read Leyline o Skysight fuori dal combattimento e in battaglia. **Atteso:** nessuna frase su una cura o una benedizione (nessuna razziale ha frasi sue).
 - **SKY1.7 · Le coppie nuove.** Con un paladino dei Reietti, uno sciamano nano, un sacerdote gnomo, un mago orco, uno stregone troll o un cacciatore umano, gioca dieci minuti. **Segnala:** ogni frase falsa per te, parola per parola.
 
+## W38: la voce degli Skyborne
+
+Provato solo con il client finto. Con uno Skyborne, meglio uno per ordine.
+
+- **W38.1 · Sull'isola.** Gioca mezz'ora a Zephras Isle. **Atteso:** frasi sull'isola, alcune su casa; mai una che dica «quaggiù», che ti tratti da forestiero o che ti attribuisca l'altro ordine. **Segnala:** ogni frase falsa, parola per parola: gli animali, gli edifici e i bordi dell'isola non li abbiamo mai visti.
+- **W38.2 · Gli arrivi.** Entra a Valanaar, in un villaggio, in una torre dei piloni e nelle Ruins of Ban'aethal. **Atteso:** ogni tanto una frase con il nome del luogo. **Segnala:** un nome che il tuo client scrive in un altro modo.
+- **W38.3 · Un visitatore.** Vacci con un altro popolo. **Atteso:** nessuna frase su casa o sull'infanzia.
+- **W38.4 · Lontano.** A terra con uno Skyborne: persone incontrate, un volo, una missione, una locanda. **Atteso:** dell'isola si parla da lontano; nessuna frase sugli affari dell'altro ordine.
+- **W38.5 · La cultura.** `/au soul culture skyborne`, poi `/au test lore_test` qualche volta con il pacchetto dei versi. **Atteso:** il congedo delle isole alte, un verso per riga. **Segnala:** un verso tagliato o fuori dal riquadro.
+
 ## LOGO: il logo nel pulsante per parlare
 
 Solo aspetto; provato solo con il client finto.

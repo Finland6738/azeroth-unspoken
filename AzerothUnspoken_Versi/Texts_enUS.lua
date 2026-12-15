@@ -137,6 +137,9 @@ AU:AddTexts("enUS", {
 	["versi.culture.queldorei.01"] = {
 		"A verse the exiles of the golden woods still say, when the light slants just so:\nThe leaves at home were gold all year;\nwe did not think them rare.\nNow every autumn, far from there,\nI see them everywhere.",
 	},
+	["versi.culture.skyborne.01"] = {
+		"A parting from the high isles, said when the ashes are given to the wind:\nThe wind that bore us all this way\nwill bear you farther still;\ngo light, and leave us here to say\nyour name upon the hill.",
+	},
 	["versi.culture.tauren.01"] = {
 		"A dawn blessing of the plains folk, said with a hand pressed flat to the ground:\nGrass, stand up; the sun has come.\nEarth, be patient with our feet.\nWind, go first and tell the herd\nwe walk softly where we meet.",
 	},

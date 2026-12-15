@@ -490,5 +490,13 @@ NS:RegisterPack({
 			tags = { "wry", "morality:pragmatic" }, depth = { "natural" },
 			theme = "humour", motifs = {},
 			conditions = {} },
+		["race.skyborne.levelup.w38.blade.001"] = { event = "levelup", speaker = "inner", styles = { "everyday", "intimate" },
+			tags = { "temperament:resolute", "warm" }, depth = { "natural" },
+			theme = "growth", motifs = {},
+			conditions = { race = "Skyborne" } },
+		["race.skyborne.levelup.w38.blade.002"] = { event = "levelup", speaker = "character", styles = { "ironic", "everyday" },
+			tags = { "temperament:cheerful", "irony:high" }, depth = { "natural" },
+			theme = "growth", motifs = {},
+			conditions = { race = "Skyborne" } },
 	},
 })

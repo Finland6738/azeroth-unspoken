@@ -137,6 +137,9 @@ AU:AddTexts("itIT", {
 	["versi.culture.queldorei.01"] = {
 		"Un verso che gli esuli dei boschi d'oro dicono ancora, quando la luce cade di sbieco:\nLe foglie a casa eran d'oro,\nnon parevano un tesoro;\nora, lontano, a ogni autunno\nle rivedo in ogni ramo.",
 	},
+	["versi.culture.skyborne.01"] = {
+		"Un congedo delle isole alte, detto quando si affidano le ceneri al vento:\nIl vento che ci porta\nti porterà più in là;\nva' lieve: qui sul colle\nil nome resterà.",
+	},
 	["versi.culture.tauren.01"] = {
 		"Una benedizione dell'alba della gente delle pianure, detta con una mano posata sul terreno:\nErba, alzati: è giunto il sole.\nTerra, porta i nostri piedi.\nVento, va' avanti, e alla mandria\ndi' che camminiamo lievi.",
 	},

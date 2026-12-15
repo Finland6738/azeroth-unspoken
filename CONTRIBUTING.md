@@ -161,7 +161,8 @@ A line with only `class` is spoken by **every** people of that class, so it must
 - `faction = "Alliance"`: the High Order, heirs of the magisters, arcane study, ley lines (Read Leyline). `faction = "Horde"`: the Windshapers, shamans of the wind, the skysight. The quarrel between the two is an old family matter, not hatred. Without `faction`, write only what both share.
 - Shared: the wind spirits went silent a few years ago, the pylons are failing, the other isles no longer answer; an elected council of elders; heirlooms kept in common and handed on; ashes given to the winds; stormapples, crab, hippogryph feathers. The cult of the Al'Aketh, who serve Al'Akir, is the enemy: never a word in its favour.
 - The greetings heard in the game ("Winds be with you") belong to a greeting, not to every line. Do not write wind into every sentence: at most one line in five.
-- Zephras Isle: `zone = "Zephras Isle"`, pack `kalimdor_zephras`, levels 1 to 12, both factions and every people may visit; no flight master (one leaves by skycutter), no weather known, no sea. Valanaar is a subzone. A visitor's line writes `["not"] = { race = "Skyborne" }`.
+- Zephras Isle: `zone = "Zephras Isle"`, pack `kalimdor_zephras`, levels 1 to 12, both factions and every people may visit; no flight master (one leaves by skycutter), no weather known, no sea. Valanaar is a subzone. A visitor's line writes `["not"] = { race = "Skyborne" }`. Valanaar, the villages, the two watchtowers and the Ruins of Ban'aethal are landmarks: their arrival is the event `landmark` with its ID, and a `subzone_enter` line for one of them never speaks.
+- A line with only `race = "Skyborne"` is also heard on the isle, by a character who never left it: one that says "down here", "back home" or "these people" writes `["not"] = { zone = "Zephras Isle" }`.
 - In Italian the name stays *Skyborne*, invariable, also as an adjective: "un elfo Skyborne", "gli Skyborne".
 
 ### Themes and motifs
