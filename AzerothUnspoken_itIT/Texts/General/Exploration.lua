@@ -3293,4 +3293,48 @@ NS:AddTexts("itIT", {
 		"{subzone}. Con un'aria così limpida, se sbaglio strada non ho scuse.",
 		"Ecco {subzone}. Il tempo sereno è sincero: insieme al resto mostra anche le crepe.",
 	},
+	["mood.coast.muse.w39.city.001"] = {
+		"Il mare ripete la stessa cosa da prima che ci fosse qualcuno ad ascoltare. Ho conosciuto gente così, e non ho sposato nessuno di loro.",
+		"Sulla costa ci vivrei, credo. Mi lamenterei del sale, e a chi viene in visita direi che non ci faccio caso.",
+	},
+	["mood.deep.subzone_enter.w39.city.001"] = {
+		"{subzone}. Chi gli ha dato un nome era quaggiù, in fondo come noi, e si è preso lo stesso la briga.",
+		"Me lo ripeto due volte, {subzone}, così lassù, quando lo racconterò, saprò almeno come chiamarlo.",
+	},
+	["mood.mountain.landmark.w39.city.001"] = {
+		"arriva a {landmark} con passo lento e uguale, come ci si presenta a chi ha più anni di noi.",
+		"si ferma poco prima di {landmark}, trova l'equilibrio, e soltanto allora alza gli occhi.",
+	},
+	["mood.mountain.muse.w39.city.001"] = {
+		"Chi vive in montagna ti spiega la strada con sopra e sotto. Ho provato a spiegarmi così la vita, e non è più chiara.",
+		"Quassù è difficile portare rancore. Pesa, e quasi tutti i miei li ha messi nel sacco qualcun altro.",
+	},
+	["mood.mountain.muse.w39.city.002"] = {
+		"In montagna, se chiedi quanto manca, rispondono sempre che è lì dietro. Non è una bugia. È antipatia.",
+		"Ho stabilito che questo è un tratto in piano. Non contraddirmi, ne ho bisogno.",
+	},
+	["mood.mountain.subzone_enter.w39.city.001"] = {
+		"{subzone}. Un nome che qualcuno avrà gridato da un versante all'altro finché non è rimasto.",
+		"E questo è {subzone}. Quassù non si spreca un nome per un posto dove non si sta in piedi. Un po' mi rassicura.",
+	},
+	["mood.plains.landmark.w39.city.001"] = {
+		"{landmark}! Lo vedo da così tanto che ormai mi sembra di conoscerlo.",
+		"In pianura un posto non ti sorprende: ti aspetta. Bene, {landmark}, eccomi qua.",
+	},
+	["mood.plains.muse.w39.city.001"] = {
+		"In pianura una discussione la vedi arrivare un'ora prima. C'è tutto il tempo di perderla come si deve.",
+		"Con tutto lo spazio che c'è, riesco comunque a incontrare l'unica persona a cui devo dei soldi.",
+	},
+	["mood.ruin.muse.w39.city.001"] = {
+		"In una terra di rovine finisco sempre per trovare un angolo in ordine, e per chiedermi chi lo tiene così, e per chi.",
+		"Di che cosa discutevano, l'ultima settimana? Spero di una sciocchezza. Una pentola prestata e mai resa.",
+	},
+	["time.night.muse.w39.city.001"] = {
+		"Di notte parlo molto meglio. Vinco liti intere, con anni di ritardo, e non c'è nessuno a darmi ragione.",
+		"Certe cose dette anni fa tornano di notte, educatissime, a chiedermi se le pensavo davvero.",
+	},
+	["weather.rain.muse.w39.city.001"] = {
+		"La pioggia trova nel mantello proprio il buco che il sarto giurava non ci fosse. Assumerei la pioggia e licenzierei il sarto.",
+		"C'è sempre una goccia che scende lungo il collo, con calma. Non la combatto più: abbiamo un accordo.",
+	},
 }, "base_exploration")

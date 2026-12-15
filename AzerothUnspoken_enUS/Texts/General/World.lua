@@ -6543,4 +6543,16 @@ NS:AddTexts("enUS", {
 		"As high as their regard goes. Everything after this is upkeep, and upkeep is the harder craft.",
 		"Nothing left to win with them, and plenty left to lose. An odd place to have arrived.",
 	},
+	["mood.mountain.journey.w39.city.001"] = {
+		"Up, from a place that was quite high enough already. The beast seems to think otherwise.",
+		"The slope lets go of us, and I find I'd grown fond of it. I hold the saddle with everything that can hold.",
+	},
+	["mood.plains.journey.w39.city.001"] = {
+		"Down, and my legs want to keep going. In country this flat there's nothing to tell them to stop.",
+		"The saddle let me go, the plain took me on, and for a few paces I walked like a sailor with good news.",
+	},
+	["mood.ruin.journey.w39.city.001"] = {
+		"We rise, and the broken walls close up into a plan. For a moment I can see what they meant to build.",
+		"Leaving is easy, with a saddle and a fare. Whoever lived among those walls had to do it on foot, carrying things.",
+	},
 }, "base_world")

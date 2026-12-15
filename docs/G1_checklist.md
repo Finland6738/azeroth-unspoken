@@ -2112,6 +2112,17 @@ Nessuno di questi dati è stato controllato in gioco da noi: mandali anche se va
 - **PL1.6 · Redridge e Duskwood.** Con un personaggio dell'Orda. **Atteso:** territorio conteso; nessuna frase che chiami tuo Lakeshire o Darkshire, o nemico un orco. **Segnala:** ogni frase così, parola per parola.
 - **PL1.7 · Le frasi di prima.** Con un mago, con un umano, a Silverpine o a Undercity. **Segnala:** ogni frase che mette ancora Dalaran sotto una cupola chiusa.
 
+## W39: la voce dei posti nuovi
+
+Provato solo con il client finto; nessuno di noi ha visto questi posti. Usa `/au place` quando una frase ti sorprende.
+
+- **W39.1 · Riverglades.** Giocaci un'ora, con tutte e due le fazioni se puoi. **Atteso:** frasi sul fiume, le fattorie, Sunnyglade, il porto; mai una parte presa che non sia la tua, mai chi sta vincendo. **Segnala:** ogni frase falsa, parola per parola (animali, luoghi, chi tiene che cosa).
+- **W39.2 · Shen'dralas.** Lo stesso fra le rovine. **Atteso:** con un elfo della notte o uno Skyborne, nessuna frase che guardi le rovine da straniero; nessuna frase su un volo da lì. **Segnala:** piloni, giardini, centauri o quilboar descritti male.
+- **W39.3 · Dalaran.** Entraci con un personaggio dell'Alleanza e con uno dell'Orda. **Atteso:** frasi di chi è appena tollerato; l'Alleanza ne ha alcune sue. **Segnala:** se queste frasi parlano davvero (dipende dal nome che dà il client), e ogni frase della città sentita nel dungeon City of Dalaran.
+- **W39.4 · Nemici per nome.** Combatti un cultista nelle Riverglades, un Magram, un Gelkis e un Bristleback a Shen'dralas. **Atteso:** ogni tanto una frase per loro. **Segnala:** i nomi esatti dei nemici: le frasi cercano «Twilight», «Magram», «Gelkis», «Bristleback».
+- **W39.5 · Dungeon e incursioni.** Uno qualunque dei nuovi. **Atteso:** nessuna frase che ti dica da solo o che conti il gruppo; dopo un boss, una frase con il suo nome. **Segnala:** una frase che nomina un posto dove non sei, o che parla fuori dalla porta di Ruins of Lordaeron, Excavation Site: Wetlands, Krol'dok Stronghold, Blackmaw Hold, The Shaper's Terrace.
+- **W39.6 · Darkspear Islands.** **Atteso:** frasi brevi. **Segnala:** se arriva mai una frase dopo lo scontro con un boss (quel campo di battaglia ne ha uno?).
+
 ## W38: la voce degli Skyborne
 
 Provato solo con il client finto. Con uno Skyborne, meglio uno per ordine.

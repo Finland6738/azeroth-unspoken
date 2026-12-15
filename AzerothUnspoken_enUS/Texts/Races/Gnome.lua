@@ -882,6 +882,10 @@ NS:RegisterContextTexts("race:gnome", "enUS", "base_exploration", [==[
 		"{subzone}. Someone remind me to measure this properly later.",
 		"{subzone}, is it? I'll want a proper look at how this place is put together before I go.",
 	},
+	["race.gnome.subzone_enter.w39.city.001"] = {
+		"{subzone}! I estimated I'd get here fourteen minutes ago. I shall be writing to the map.",
+		"So that's {subzone}. The scale is off by a thumb. One of mine, not a human one.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:gnome", "enUS", "base_social", [==[

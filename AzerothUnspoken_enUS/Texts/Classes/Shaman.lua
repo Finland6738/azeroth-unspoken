@@ -1823,4 +1823,8 @@ NS:RegisterContextTexts("class:shaman", "enUS", "base_classes", [==[
 		"The lightning made its case. You held out to the very end. Admirable, in its way.",
 		"The spirits made a strong argument. You lost it.",
 	},
+	["cls.shaman.muse.w39.city.001"] = {
+		"I ask the elements small things first. It's only manners. Nobody likes a stranger who begins with the great favor.",
+		"The fire I call on is generous and the water is patient. Neither of them has ever pretended to be mine.",
+	},
 ]==])

@@ -966,6 +966,10 @@ NS:RegisterContextTexts("race:human", "itIT", "base_exploration", [==[
 		"{subzone}. Mi chiedo com'era quando qui non c'era niente da temere. Gli umani se lo chiedono dappertutto.",
 		"{subzone}. Quasi ogni posto ha una storia che comincia con «prima della guerra». Sto in ascolto.",
 	},
+	["race.human.subzone_enter.w39.city.001"] = {
+		"{subzone}. Noi umani diamo un nome a ogni posto in cui ci fermiamo due volte. Mi piacerebbe sapere chi si fermò qui per primo.",
+		"Prima un nome sulla mappa, poi eccolo, e ci sono dentro anch'io. {subzone}. Aspetto sempre che qualcuno mi chieda che cosa voglio.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:human", "itIT", "base_social", [==[

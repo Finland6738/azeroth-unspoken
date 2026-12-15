@@ -955,6 +955,10 @@ NS:RegisterContextTexts("race:dwarf", "itIT", "base_exploration", [==[
 		"{subzone}. Ha l'aria del posto dove un nano assennato scaverebbe un pozzo, una galleria e una birreria, in nessun ordine particolare.",
 		"{subzone}. Qua sotto c'è una cantina che aspetta solo di essere scavata. Me lo sento.",
 	},
+	["race.dwarf.subzone_enter.w39.city.001"] = {
+		"{subzone}. La mia gente avrebbe prima inciso il nome nella pietra, e poi discusso del posto.",
+		"Un nome lo giudico da come starebbe su un architrave. {subzone}: ne ho visti scolpire di peggiori, e da mani migliori.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:dwarf", "itIT", "base_social", [==[

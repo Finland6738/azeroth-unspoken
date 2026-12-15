@@ -708,6 +708,14 @@ NS:RegisterContextTexts("race:skyborne", "enUS", "base_exploration", [==[
 		"The Grand Skyseer would find something wise to say about {subzone}. All I've got is: well, look at that.",
 		"So this is {subzone}. No vision led me here. I followed my feet, like everybody else.",
 	},
+	["race.skyborne.muse.w39.city.001"] = {
+		"I still talk to the wind out of courtesy. Some replies take longer than others, I tell myself.",
+		"Where I come from you learn early which way the air is leaning. I do it in my head while other people are talking to me.",
+	},
+	["race.skyborne.subzone_enter.w39.city.001"] = {
+		"{subzone}. I'd have drawn it on the map from above, and left out everything that matters.",
+		"On a map {subzone} is one word and a dot. I was raised to distrust dots. They're always bigger when you get down to them.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:skyborne", "enUS", "base_social", [==[

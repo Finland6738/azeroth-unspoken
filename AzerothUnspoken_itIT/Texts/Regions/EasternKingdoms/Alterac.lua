@@ -140,4 +140,291 @@ AU:RegisterRegionalTexts("alteracmountains", "itIT", "eastern_alterac", [==[
 		"alza gli occhi per abitudine in cerca di una cupola viola, e fra sé e il cielo non trova più niente.",
 		"osserva i muri riparati di Dalaran, e quelli ancora da riparare, e tiene le mani bene in vista.",
 	},
+	["dal.battle.w39.city.001"] = {
+		"Attenzione all'impalcatura!",
+		"Sbrighiamoci, prima che facciano la predica a tutti e due!",
+	},
+	["dal.battle.w39.city.002"] = {
+		"Città sbagliata. Persona sbagliata.",
+		"In queste strade ci sono passati i demoni! E tu chi saresti?",
+	},
+	["dal.battle.w39.city.003"] = {
+		"Quel selciato era nuovo!",
+		"Quel che rompiamo lo paghi tu!",
+	},
+	["dal.battle.w39.city.004"] = {
+		"Questo scrivitelo!",
+		"Ecco il capitolo che manca nei libri!",
+		"Questo non l'ho studiato. L'ho solo fatto tante volte.",
+	},
+	["dal.battle.w39.city.005"] = {
+		"Troppo rumore. A Dalaran anche i guai dovrebbero parlare piano.",
+		"Su questa faccenda ogni finestra avrà un'opinione.",
+	},
+	["dal.battle.w39.city.006"] = {
+		"Qui è già caduto abbastanza. Non sarò io ad aggiungere altro.",
+		"In questa città un tempo si è corso senza sapere dove. Io resto dove sono.",
+	},
+	["dal.battle.w39.city.007"] = {
+		"Ci sarà una regola, su questo. Tra poco la saprò.",
+		"Dopo vorranno sapere chi ha cominciato. Conviene che mi venga in mente qualcosa.",
+	},
+	["dal.battle.w39.city.008"] = {
+		"stringe i denti, e intanto prepara le scuse.",
+		"fa una smorfia per il baccano, e poi ne aggiunge parecchio.",
+		"si fa un po' di spazio col piede, con educazione. L'educazione finisce lì.",
+	},
+	["dal.battle.w39.city.009"] = {
+		"pianta i piedi a Dalaran come se qualcuno avesse detto di andarsene.",
+		"non dice una parola, e quel silenzio riempie tutta la strada.",
+	},
+	["dal.battle.w39.city.010"] = {
+		"E dire che mi comportavo così bene!",
+		"Mi hanno appena fatto entrare, e tu mi fai questo!",
+	},
+	["dal.battle.w39.city.011"] = {
+		"In questa città ci sono bambini. Che resti qui. Che resti su di me.",
+		"Avevo promesso che non avrei dato problemi. E ci credevo.",
+	},
+	["dal.battle.w39.city.012"] = {
+		"cerca con gli occhi qualcosa che non sia fresco di riparazione, e si batte lì accanto.",
+		"ci dà dentro, con ogni riguardo per la muratura e nessuno per il chiasso.",
+		"borbotta qualcosa sugli ospiti, e smette di esserlo.",
+	},
+	["dal.lowhp.w39.city.001"] = {
+		"Quei famosi incantesimi? Quando volete!",
+		"C'è un guaritore, o solo teorie?",
+	},
+	["dal.lowhp.w39.city.002"] = {
+		"Non cadere qui. Ci farebbero uno studio.",
+		"Se vado giù adesso, farò da esempio per anni.",
+	},
+	["dal.lowhp.w39.city.003"] = {
+		"Ecco quanto può farsi piccola una grande città. Larga come il mio prossimo errore.",
+		"La paura legge più svelta di me. È già alla fine.",
+	},
+	["dal.lowhp.w39.city.004"] = {
+		"Dalaran si è rialzata! Mi rialzo anch'io!",
+		"Per entrare ho dovuto chiedere! Adesso non mi butta fuori nessuno!",
+		"Non posso reggere. E reggo!",
+	},
+	["dal.lowhp.w39.city.005"] = {
+		"cede una pietra del selciato, e la successiva la nega.",
+		"trema dalle mani in su, e non molla la presa.",
+	},
+	["dal.muse.w39.city.001"] = {
+		"Qui mi guardano come chi legge per primo l'ultimo capitolo. Fate pure: la parte in mezzo non vi aiuterà.",
+		"Le guardie di Dalaran mi leggono da cima a fondo. Prima o poi qualcuna correggerà l'ortografia.",
+	},
+	["dal.muse.w39.city.002"] = {
+		"Undici regole finora, e le ho imparate tutte infrangendole. La dodicesima preferirei saperla per sentito dire.",
+		"In questa città una regola te la spiegano quando ormai l'hai scavalcata.",
+		"Ho cominciato a chiedere scusa in anticipo. Risparmio la strada a chi verrebbe a pretenderlo.",
+	},
+	["dal.muse.w39.city.003"] = {
+		"Qualcuno qui è morto a metà di una frase. Continuo a pensare a chi ne aspettava la fine.",
+		"La Terza Guerra ha svuotato queste strade. Chi è tornato a ricostruirle saprà ancora di chi era ogni soglia.",
+	},
+	["dal.muse.w39.city.004"] = {
+		"Quanti libri se ne sono andati con la caduta di Dalaran? Io ne ho perso uno solo, con un nome scritto dentro, e lo cerco ancora sugli scaffali degli altri.",
+		"Un muro lo rifai dal disegno. Per un libro bruciato serve chi se lo ricordi, e la gente ricorda i pezzi belli e il resto lo inventa.",
+	},
+	["dal.muse.w39.city.005"] = {
+		"A Dalaran ci sarà gente che sta da quarant'anni sulla stessa domanda. Il mio primato è un pomeriggio, con una pausa a metà.",
+		"Agli studiosi invidio una cosa sola: quando dicono di non sapere, sembra che se lo siano meritato.",
+	},
+	["dal.muse.w39.city.006"] = {
+		"La rifanno com'era, o come avrebbe dovuto essere? Io il primo anno l'avrei perso tutto in quella lite.",
+		"A una città intera tocca la bella copia. Avrei un paio di decisioni mie da allegare ai progetti.",
+		"Fosse per me, sposterei una scala e giurerei a tutti che è sempre stata lì.",
+	},
+	["dal.muse.w39.city.007"] = {
+		"Non credo che un mago possa sentire quello che penso. Però lo penso a bassa voce.",
+		"Ho pensato apposta una cosa molto villana sugli arcimaghi, per vedere chi si girava. Niente. Un po' mi dispiace.",
+		"Da un'ora penso soltanto alle carote, nel caso qualcuno ascolti. È più faticoso di quanto sembri.",
+	},
+	["dal.muse.w39.city.008"] = {
+		"La cupola teneva il mondo fuori da Dalaran, e loro dentro, gli uni con gli altri. Chissà quale delle due è stata più dura.",
+		"Anni al chiuso con le stesse facce, lo stesso lutto e le stesse quattro battute. Io avrei aperto per le battute.",
+	},
+	["dal.muse.w39.city.009"] = {
+		"Quella schiena dritta la conosco. Si sta così quando la casa non c'è più e i vicini guardano.",
+		"L'orgoglio l'hanno riparato prima delle mura. Nel mio piccolo l'ho fatto anch'io, e mi è costato un paio di amici.",
+	},
+	["dal.muse.w39.city.010"] = {
+		"si raddrizza, sbaglia postura, si raddrizza in un altro modo, e alla fine ha una faccia colpevole su una schiena impeccabile.",
+		"muove le labbra senza voce, e prova la risposta a una domanda che le guardie di Dalaran non hanno fatto.",
+	},
+	["dal.muse.w39.city.011"] = {
+		"strofina lo sporco di un palmo con l'altro, e ci guadagna due mani sporche.",
+		"compita sottovoce una parola lunga, arriva a metà, e torna indietro a prendere la rincorsa.",
+	},
+	["dal.muse.w39.city.012"] = {
+		"tace, come si tace dove un tempo si sono chiamati tanti nomi e non ha risposto nessuno.",
+		"china appena il capo, per una città intera di sconosciuti.",
+	},
+	["dal.muse.w39.city.013"] = {
+		"si acciglia su una domanda degna di un mago, la migliora due volte, e si accorge che ormai è un'altra domanda.",
+		"tiene fermo fermo un pensiero del tutto normale, caso mai qualcuno volesse controllarlo.",
+	},
+	["dal.muse.w39.city.014"] = {
+		"abbassa la voce senza accorgersene, come si fa accanto a chi sta guarendo.",
+		"si rimbocca le maniche fino al gomito, per abitudine, come se Dalaran potesse passare anche a {g:lui|lei} una pietra da portare.",
+	},
+	["dal.muse.w39.city.015"] = {
+		"Una domanda, se fossero gratis: un incantesimo che manca il bersaglio, poi dove va?",
+		"Chiedi a un mago se una cosa è sicura, e conta quanto ci mette a rispondere.",
+		"Se qui chiedere non costasse nulla, vorrei sapere che cosa sono così certi che toccherò.",
+	},
+	["dal.muse.w39.city.016"] = {
+		"Della magia mi fido come di un ponte: prima vorrei scambiare due parole con chi l'ha collaudato.",
+		"Quando uno studioso dice che non c'è alcun pericolo, io guardo dietro cosa si sono messi gli altri.",
+	},
+	["dal.muse.w39.city.017"] = {
+		"A Dalaran crederei a tutto. Perfino a un incantesimo steso ad asciugare tra due finestre, e a chi mi sgrida perché ci passo sotto.",
+		"Non chiedetemi che cosa c'è di strano in questa città. Ormai non distinguo più i lavori dagli esperimenti.",
+	},
+	["dal.muse.w39.city.018"] = {
+		"Chi divide le macerie, qui, le divide per strada. In una di quelle strade, secondo me, ci abitava.",
+		"Io avrei confuso due case già al secondo carro. In questa città c'è chi sta molto attento a non farlo.",
+	},
+	["dal.muse.w39.city.019"] = {
+		"Guardate pure. Mi ha squadrato gente più istruita di voi, e si sbagliava lo stesso.",
+		"Io, una spia? Una spia avrebbe le maniche più pulite, e qualche idea di dove portano le scale.",
+	},
+	["dal.muse.w39.city.020"] = {
+		"Perché hanno aperto? Scommetto su una cosa da poco. Qualcuno è sceso a guardare la farina, è risalito e non ha detto niente.",
+		"I portoni si aprono per motivi semplici. O l'orgoglio o l'olio per le lampade: secondo me qualcuno, qui, ha fatto due conti.",
+	},
+	["dal.muse.w39.city.021"] = {
+		"Facevo comodo, e mi hanno lasciato entrare. Mi chiedo come mi chiamerebbero il giorno che non servo a niente.",
+		"Essere utili è un benvenuto magro. Però ci ho campato anche altrove, e si conserva bene.",
+	},
+	["dal.muse.w39.city.022"] = {
+		"Nella Seconda Guerra Dalaran marciò con l'Alleanza. Le sue guardie se lo ricordano come ci si ricorda di un prestito.",
+		"C'è stata una guerra in cui Dalaran e l'Alleanza seppellirono i morti fianco a fianco. Dovrebbe valere più di un cenno. Forse di più non possono dare.",
+	},
+	["dal.muse.w39.city.023"] = {
+		"Ho fatto spuntare una moneta dall'orecchio di un bambino, in una città di maghi. Mi ha guardato con tanta bontà che quasi gli chiedevo scusa.",
+		"Una ragazzina di qui mi ha spiegato perché ero nel posto sbagliato. Con tanto di disegno. Aveva ragione lei.",
+	},
+	["dal.muse.w39.city.024"] = {
+		"si sistema il colletto, da ospite dell'ultimo momento a cui hanno detto che esiste un elenco.",
+		"prova un'espressione da persona istruita, la trova pesante, e torna a quella di tutti i giorni.",
+	},
+	["dal.muse.w39.city.025"] = {
+		"Entrare, sì. Accomodarmi, no. Sulla differenza sono stati chiarissimi.",
+		"Prima mi sospettavano, adesso non mi vedono. A Dalaran, mi dicono, per una promozione così di solito ci vuole un anno.",
+		"Mi hanno fatto un cenno. Tutti e due. Uno forse si stava sgranchendo il collo.",
+	},
+	["dal.muse.w39.city.026"] = {
+		"Una volta ho sentito due studiosi urlare per strada per una parola. Piccola, anche. Avrei pagato per sapere chi era in vantaggio.",
+		"Litigano perché sono arrabbiati, o si salutano così? Io dico buongiorno, e non funziona.",
+		"Due sapienti, una strada, nessun accordo. Ho detto che forse avevano ragione entrambi. Adesso su di me sono d'accordo.",
+	},
+	["dal.npc_meet.w39.city.001"] = {
+		"Questa guardia continua a osservarmi. Chissà chi è passato, l'ultima volta, e a chi hanno dato la colpa.",
+		"Dev'essere pesante, fare la guardia a una cosa già perduta una volta. Risponderò a tutto quello che mi chiede.",
+	},
+	["dal.npc_meet.w39.city.002"] = {
+		"Se brilla, non chiedo quanto costa. Se ronza, non chiedo proprio niente.",
+		"Volevo solo sapere il prezzo. Sento arrivare una teoria.",
+	},
+	["dal.npc_meet.w39.city.003"] = {
+		"Una stanza in cui niente cambi forma, se c'è.",
+		"C'è qualcosa che non devo toccare? Comincia dalla peggiore.",
+	},
+	["dal.npc_meet.w39.city.004"] = {
+		"Insegnami come a chi è duro di testa. Mi offendo dopo.",
+		"Spiegalo una volta per i sapienti, e poi una volta per me.",
+	},
+	["dal.npc_meet.w39.city.005"] = {
+		"ascolta con tutta la faccia, comprese le parti che non hanno capito.",
+		"lascia passare le parole lunghe, e annuisce con convinzione su quelle corte.",
+	},
+	["dal.quest_complete.w39.city.001"] = {
+		"Finora nessuno ha trovato un errore. A Dalaran credo che equivalga a un applauso.",
+		"Finito. Un solo lavoro in mezzo a gente orgogliosa, e l'orgoglio l'ho preso come un raffreddore.",
+	},
+	["dal.quest_complete.w39.city.002"] = {
+		"Una piccola cosa è come dovrebbe essere, e c'è di mezzo la mia mano. Questa me la tengo.",
+		"Dopo tutto quello che è crollato qui, restava da fare anche una cosa da poco, ed è fatta. Mi consola.",
+		"Nei loro libri non ci finirà. Ma io so dov'è.",
+	},
+	["dal.quest_complete.w39.city.003"] = {
+		"Il lavoro era la metà facile. Per capire che cosa volessero ho dato fondo a tutto il resto.",
+		"È fatta, e avrò capito due parole su tre. La terza, magari, era quella importante.",
+	},
+	["dal.quest_complete.w39.city.004"] = {
+		"Fatto. E ho chiesto perché solo due volte.",
+		"Ecco. Chi vuole controllare si metta in fila, con ordine.",
+		"Finito, e senza nemmeno una nota in fondo.",
+	},
+	["dal.quest_complete.w39.city.005"] = {
+		"Le mani sono sporche e il lavoro è finito. Una cosa senza l'altra non si può ordinare.",
+		"Sistemato. Chi l'ha chiesto può tornare a guardarmi dall'alto in basso.",
+	},
+	["dal.quest_complete.w39.city.006"] = {
+		"depenna l'incarico da un elenco tenuto a mente, e ricontrolla due volte, visto che siamo a Dalaran.",
+		"aspetta un poco, caso mai a Dalaran i lavori finiti prevedano un esame.",
+	},
+	["dal.quest_complete.w39.city.007"] = {
+		"a lavoro finito raddrizza la schiena, e per un momento non è meno {g:orgoglioso|orgogliosa} di chiunque altro a Dalaran.",
+		"lascia le mani aperte e inoperose, come i muratori quando il muro finalmente regge.",
+	},
+	["dal.quest_complete.w39.city.008"] = {
+		"Un favore in più sul mio piatto della bilancia. Mi piacerebbe credere che ho smesso di pesare.",
+		"A Dalaran ogni lavoro finito mi frutta qualche parola di conversazione. Ormai siamo quasi a una frase intera.",
+	},
+	["dal.quest_complete.w39.city.009"] = {
+		"Anche questa è fatta. Posso restare fino a cena?",
+		"Ancora uno così e dovranno imparare come mi chiamo.",
+		"Finito. Su, ditelo: pensavate che avrei rotto qualcosa.",
+	},
+	["dal.victory.w39.city.001"] = {
+		"A chi si denuncia una cosa così? E si bussa?",
+		"Se c'è una multa, vorrei che me la leggessero piano.",
+	},
+	["dal.victory.w39.city.002"] = {
+		"Una cosa va detta di Dalaran: rimbomba.",
+		"Quella crepa c'era già. Ci tengo che sia chiaro.",
+		"Prima che me lo chiedano: è stato breve, è stato rumoroso, e preferirei non tornarci sopra.",
+	},
+	["dal.victory.w39.city.003"] = {
+		"Di queste cose la città ne ha avute abbastanza. Adesso un po' di silenzio.",
+		"Fatto. E nessun muro ci ha rimesso.",
+	},
+	["dal.victory.w39.city.004"] = {
+		"Il primo pensiero è andato al selciato. Che cosa mi ha fatto, questa città?",
+		"Prima lo scontro, poi le domande. Per lo scontro avevo studiato di più.",
+		"Sto già componendo la mia versione. È corta, e ne esco con qualche centimetro in più.",
+	},
+	["dal.victory.w39.city.005"] = {
+		"Anche questa è finita qui, a Dalaran. Spero che a nessuno tocchi scriverla in fondo a tutte le altre.",
+		"Ho vinto. Qui una volta l'hanno detto anche i demoni. Su queste pietre la parola non ci sta bene.",
+	},
+	["dal.victory.w39.city.006"] = {
+		"Uno studioso chiederebbe che cosa ho imparato. Che a sinistra ho i riflessi lenti. Lo sapevo.",
+		"Non saprei spiegare come ho fatto. Qui, credo, è un'aggravante.",
+	},
+	["dal.victory.w39.city.007"] = {
+		"controlla se la muratura ha danni nuovi, ne trova uno, e ci si mette davanti.",
+		"si riordina i vestiti, poi i capelli, e per ultima la versione dei fatti.",
+	},
+	["dal.victory.w39.city.008"] = {
+		"resta un momento con le braccia lungo i fianchi, in attesa che Dalaran torni agli affari suoi.",
+		"col piede rimette a posto una pietra smossa, piano, e il piede lo lascia lì un po'.",
+	},
+	["dal.victory.w39.city.009"] = {
+		"Dite che mi hanno provocato. Con una parola più lunga.",
+		"E addio all'ospite discreto.",
+	},
+	["dal.victory.w39.city.010"] = {
+		"Hanno fatto entrare chi sa fare questo. Credo che lo sapessero. Credo che sia il motivo.",
+		"Speravo che mi aprissero per la compagnia. Pazienza. Questo almeno lo so fare.",
+	},
+	["dal.victory.w39.city.011"] = {
+		"si ricompone in fretta, e prepara una faccia adatta alle guardie, se mai arrivassero.",
+		"si ripulisce una manica, poi l'altra, e sembra quasi una persona da far entrare.",
+	},
 ]==])

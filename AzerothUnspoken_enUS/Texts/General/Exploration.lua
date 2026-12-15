@@ -3293,4 +3293,48 @@ NS:AddTexts("enUS", {
 		"{subzone}. With the air this clear, I'll have no excuse if I lose my way.",
 		"So that's {subzone}. Clear weather is honest: it shows the cracks along with everything else.",
 	},
+	["mood.coast.muse.w39.city.001"] = {
+		"The sea has been saying the same thing since before anybody was listening. I've known people like that, and married none of them.",
+		"I could live on a coast, I think. I'd complain about the salt, and I'd tell visitors I never notice it.",
+	},
+	["mood.deep.subzone_enter.w39.city.001"] = {
+		"{subzone}. Whoever named this was down here, as deep as we are, and still took the trouble.",
+		"I say {subzone} in my head twice, so I'll have something to call it when I'm telling this above.",
+	},
+	["mood.mountain.landmark.w39.city.001"] = {
+		"comes up to {landmark} at a slow, even pace, as one comes before someone older.",
+		"stops just short of {landmark}, gets {g:his|her} balance, and only then looks up.",
+	},
+	["mood.mountain.muse.w39.city.001"] = {
+		"Mountain people give directions by what's above and what's below. I've tried to think about my life that way, and it's no clearer.",
+		"It's hard to carry a grudge up here. They're heavy, and most of mine were packed by other people.",
+	},
+	["mood.mountain.muse.w39.city.002"] = {
+		"Ask anyone in the mountains how far it is, and they'll tell you it's just over there. They're not lying. They simply don't like you.",
+		"I've decided this counts as flat. Please don't argue, I need it.",
+	},
+	["mood.mountain.subzone_enter.w39.city.001"] = {
+		"{subzone}. It sounds like a name somebody shouted across a valley until it stuck.",
+		"So here's {subzone}. People up here don't waste a name on ground that can't be stood on. I'm reassured, a little.",
+	},
+	["mood.plains.landmark.w39.city.001"] = {
+		"{landmark}! I've been able to see it for so long that I feel we've already met.",
+		"On the plains a place doesn't surprise you. It waits. Well, {landmark}, here I am.",
+	},
+	["mood.plains.muse.w39.city.001"] = {
+		"Out on the plains you can watch an argument coming for an hour. It gives you time to lose it properly.",
+		"So much country, and I still manage to walk into the one person I owe money.",
+	},
+	["mood.ruin.muse.w39.city.001"] = {
+		"In a ruined country I always end up finding one tidy corner, and wondering who's keeping it, and for whom.",
+		"What did they argue about, the last week? Something silly, I hope. A borrowed pot.",
+	},
+	["time.night.muse.w39.city.001"] = {
+		"At night I'm a much better speaker. Whole quarrels, won years too late, and no one there to concede.",
+		"Things I said to people years ago come round at night, quite politely, and ask whether I meant them.",
+	},
+	["weather.rain.muse.w39.city.001"] = {
+		"Rain finds the one gap in a cloak that the tailor swore wasn't there. I'd like to hire the rain, and dismiss the tailor.",
+		"There's a drop that goes down the back of the neck and takes its time. I've stopped fighting it. We have an understanding.",
+	},
 }, "base_exploration")

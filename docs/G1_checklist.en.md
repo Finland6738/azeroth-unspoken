@@ -1021,6 +1021,17 @@ None of these facts was checked in game by us: send them even when all is well. 
 - **PL1.6 · Redridge and Duskwood.** With a Horde character. **Expect:** territory contested; no line that calls Lakeshire or Darkshire yours, or an orc your enemy. **Report:** any such line, word for word.
 - **PL1.7 · The older lines.** On a mage, a human, in Silverpine or in the Undercity. **Report:** any line that still puts Dalaran under a closed dome.
 
+## W39: the voice of the new places
+
+Tried only with the mock client; nobody of us has seen these places. Use `/au place` when a line surprises you.
+
+- **W39.1 · Riverglades.** Play an hour there, with each faction if you can. **Expect:** lines about the river, the farms, Sunnyglade, the port; never a side taken that is not yours, never who is winning. **Report:** any line that is false, word for word (animals, places, who holds what).
+- **W39.2 · Shen'dralas.** The same among the ruins. **Expect:** with a night elf or a Skyborne, no line that looks at the ruins as a foreigner; no line about a flight from there. **Report:** pylons, gardens, centaur or quilboar described wrongly.
+- **W39.3 · Dalaran.** Walk in with an Alliance and with a Horde character. **Expect:** lines of somebody barely tolerated; the Alliance has a few of its own. **Report:** whether these lines speak at all (it depends on the name the client gives), and any line heard in the dungeon City of Dalaran.
+- **W39.4 · Foes by name.** Fight a cultist in the Riverglades, a Magram, a Gelkis and a Bristleback in Shen'dralas. **Expect:** now and then a line for them. **Report:** the exact names of the foes: the lines look for "Twilight", "Magram", "Gelkis", "Bristleback".
+- **W39.5 · Dungeons and raids.** Any of the new ones. **Expect:** no line that says you are alone or counts the group; after a boss, a line with its name. **Report:** a line that names a place you are not in, or that speaks outside the door of Ruins of Lordaeron, Excavation Site: Wetlands, Krol'dok Stronghold, Blackmaw Hold, The Shaper's Terrace.
+- **W39.6 · Darkspear Islands.** **Expect:** short lines. **Report:** whether a line ever comes after a fight with a boss there (does the battleground have one?).
+
 ## W38: the voice of the Skyborne
 
 Tried only with the mock client. On a Skyborne, better one of each order.

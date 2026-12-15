@@ -1823,4 +1823,8 @@ NS:RegisterContextTexts("class:shaman", "itIT", "base_classes", [==[
 		"Il fulmine ha esposto le sue ragioni. Tu hai resistito fino alla fine. Ammirevole, a modo suo.",
 		"Gli spiriti hanno portato un argomento convincente. Tu l'hai perso.",
 	},
+	["cls.shaman.muse.w39.city.001"] = {
+		"Agli elementi chiedo prima le cose piccole. È educazione: a nessuno piace chi si presenta col favore grosso.",
+		"Il fuoco che chiamo è generoso, l'acqua è paziente. Nessuno dei due ha mai finto di essere mio.",
+	},
 ]==])

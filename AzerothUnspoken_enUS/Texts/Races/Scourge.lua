@@ -968,6 +968,10 @@ NS:RegisterContextTexts("race:scourge", "enUS", "base_exploration", [==[
 		"{subzone}. The ground here holds its dead the usual way, quietly. I nod to them as I pass. Professional courtesy.",
 		"{subzone}. Under my feet lie those who stayed put. I envy them a little, and pity them a little more.",
 	},
+	["race.scourge.subzone_enter.w39.city.001"] = {
+		"{subzone}. I may have passed through here, back when I had opinions about dinner. Nobody has mentioned it.",
+		"I try the name to see if it wakes anything. {subzone}. No. One more drawer, empty and very clean.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:scourge", "enUS", "base_social", [==[

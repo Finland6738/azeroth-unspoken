@@ -6543,4 +6543,16 @@ NS:AddTexts("itIT", {
 		"Più in alto di così la loro stima non arriva. Tutto quello che viene dopo è manutenzione, ed è il mestiere più difficile.",
 		"Niente più da vincere con loro, e parecchio da perdere. Uno strano punto d'arrivo.",
 	},
+	["mood.mountain.journey.w39.city.001"] = {
+		"Su, e dire che si partiva già abbastanza in alto. La bestia evidentemente la pensa in un altro modo.",
+		"Il pendio ci lascia andare, e scopro che gli volevo bene. Alla sella mi tengo con tutto quello che può tenere.",
+	},
+	["mood.plains.journey.w39.city.001"] = {
+		"A terra, e le gambe vorrebbero proseguire. In un paese così piatto, niente dice loro di fermarsi.",
+		"La sella mi ha lasciato, la pianura mi ha preso, e per qualche passo ho camminato come i marinai con una bella notizia.",
+	},
+	["mood.ruin.journey.w39.city.001"] = {
+		"Si sale, e i muri rotti si ricompongono in un disegno. Per un momento vedo che cosa volevano costruire.",
+		"Andarsene è facile, con una sella e il viaggio pagato. Chi abitava tra quei muri l'ha fatto a piedi, con la roba in braccio.",
+	},
 }, "base_world")

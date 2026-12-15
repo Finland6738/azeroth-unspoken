@@ -708,6 +708,14 @@ NS:RegisterContextTexts("race:skyborne", "itIT", "base_exploration", [==[
 		"La Grand Skyseer, su {subzone}, troverebbe parole profonde. A me viene soltanto: ma guarda un po'.",
 		"E così questo posto è {subzone}. Nessuna visione mi ha fatto da guida: ho seguito i piedi, come tutti.",
 	},
+	["race.skyborne.muse.w39.city.001"] = {
+		"Al vento parlo sempre, per cortesia. Mi dico che certe risposte ci mettono più di altre.",
+		"Dalle mie parti si impara presto da che parte pende l'aria. Io lo faccio a mente, mentre la gente mi parla.",
+	},
+	["race.skyborne.subzone_enter.w39.city.001"] = {
+		"{subzone}. Io l'avrei disegnato dall'alto, tralasciando tutto quello che conta.",
+		"Sulla mappa {subzone} è una parola e un puntino. Mi hanno insegnato a diffidare dei puntini: da vicino crescono sempre.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:skyborne", "itIT", "base_social", [==[

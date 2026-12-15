@@ -1677,4 +1677,341 @@ AU:RegisterRegionalTexts("eastern", "itIT", "eastern_dungeons", [==[
 		"si pulisce le mani su una grande foglia e alza lo sguardo verso la terrazza successiva.",
 		"si scosta dal caduto mentre la giungla torna a farsi sentire, prima gli insetti.",
 	},
+	["cod.muse.w39.low.001"] = {
+		"Tanta sapienza di sopra, e noi ci presentiamo dallo scarico.",
+		"Mi hanno fatto entrare da porte peggiori di uno scolo. Poche, e nessuna che volesse pure la chiave.",
+	},
+	["cod.muse.w39.low.002"] = {
+		"Qualcuno ha ceduto la chiave dei condotti. Non si dà via la chiave della propria cantina, a meno di non volerci più scendere.",
+		"Quella chiave era di qualcuno, prima. L'avrà fatta tintinnare nei momenti di noia, senza chiedersi in che mani sarebbe finita.",
+	},
+	["cod.muse.w39.low.003"] = {
+		"Tra i morti di quaggiù ci sarà forse qualche studente. Tutte quelle pagine, e l'esame ancora da dare.",
+		"Chissà se qualcuno dei morti, qui, ricorda ancora una riga di ciò che studiava. Spero che sia una riga bella.",
+	},
+	["cod.muse.w39.low.004"] = {
+		"si strofina l'avambraccio, dove la pelle ha preso a pizzicare, e gli dice con una certa gentilezza di comportarsi bene.",
+		"tende una mano, il palmo in giù, come chi in cucina prova la piastra, poi la mette al sicuro in tasca.",
+	},
+	["cod.muse.w39.low.005"] = {
+		"Niente rime, per favore. Dico sul serio. C'è troppa magia in giro senza padrone.",
+		"Se mi cambiano colore i capelli, ditemelo con tatto.",
+	},
+	["cod.muse.w39.low.006"] = {
+		"I maghi costruiscono verso l'alto, perché si veda da lontano. Poi però da qualche parte deve pur scolare.",
+		"Di una città orgogliosa si impara molto, da sotto. Per esempio che lava i calzini come tutte le altre.",
+	},
+	["cod.muse.w39.low.007"] = {
+		"Sopra la riparano, sotto la si contende ancora. Ho conosciuto persone che hanno vissuto così per anni.",
+		"Ci vuole coraggio a ridipingere una casa quando si sa che cosa c'è in cantina. Spero che arrivino in fondo.",
+	},
+	["cod.muse.w39.low.008"] = {
+		"Forse qualcuno dei morti, qui, è rimasto indietro perché altri potessero andarsene. Tenetelo a mente.",
+		"Chiunque fossero, qualcuno a cena gli teneva il posto. Comportiamoci come si deve.",
+	},
+	["cod.muse.w39.low.009"] = {
+		"prova a mezza voce una parola lunga, ha l'impressione che risponda, e l'altra metà se la tiene.",
+		"si tasta le tasche una per una, per accertarsi che le cose dentro abbiano sempre la stessa forma.",
+	},
+	["cod.muse.w39.low.010"] = {
+		"china il capo un momento, come chi arriva tardi alla lezione e lo sa.",
+		"si ferma ad ascoltare qualcosa al limite dell'udito, e prima di muoversi aspetta che abbia finito.",
+		"cammina con una mano un po' scostata dal fianco, casomai qualcuno avesse bisogno di prenderla.",
+	},
+	["drc.muse.w39.low.001"] = {
+		"Deep Archives. Tutto ciò che una città ha creduto degno di essere scritto, e nemmeno un filo per stenderlo ad asciugare.",
+		"Nascite, debiti, liti di confine: un archivio è fatto soprattutto di questo. Mi spiace per le liti. Qualcuno ci aveva messo tanto impegno.",
+	},
+	["drc.muse.w39.low.002"] = {
+		"Che una città possa affondare lo sapevo, come si sa un numero. Camminarci dentro è tutta un'altra faccenda.",
+		"Avranno fatto in tempo a portare via qualcosa? Lo chiedo a ogni rovina, e poi penso a che cosa avrei preso io.",
+	},
+	["drc.muse.w39.low.003"] = {
+		"Sopra la testa abbiamo il mare. Vi prego di avere solo pensieri gentili per il soffitto.",
+		"Quanto pesa il mare? No, non ditemelo. Ditemelo quando siamo fuori.",
+	},
+	["drc.muse.w39.low.004"] = {
+		"Altar of the Serpent. E io che speravo in una taverna.",
+		"Un serpente, un altare, acqua in abbondanza. Come si svolga la funzione credo di intuirlo.",
+	},
+	["drc.muse.w39.low.005"] = {
+		"Non conosco le preghiere che si dicevano in quel santuario. Mi sentirei meglio a sapere che cosa chiedevano.",
+		"Fissare l'altare di un altro popolo è maleducazione. Lo so, e lo fisso lo stesso.",
+	},
+	["drc.muse.w39.low.006"] = {
+		"preme un pollice dietro ciascun orecchio, muove la mascella di lato e aspetta che qualcosa si sblocchi.",
+		"alza gli occhi verso niente in particolare, e riprende a camminare un po' più in fretta.",
+	},
+	["drc.muse.w39.low.007"] = {
+		"strizza una manica, valuta l'altra, e la lascia gocciolare.",
+		"rovescia una tasca, e ne esce una quantità di mare che non ci si aspetterebbe.",
+	},
+	["drc.muse.w39.low.008"] = {
+		"Per chi ha pregato qui alla fine, spero che l'acqua sia stata gentile.",
+		"Niente battute al santuario, per favore. In posti così la gente ci porta i figli malati.",
+	},
+	["drc.muse.w39.low.009"] = {
+		"Anche il mio ricordo peggiore sta sul fondo di qualcosa. So più o meno dove. E nemmeno lì ci vado senza compagnia.",
+		"Certe cose le ho affondate apposta. A vedere quanto di questa città è rimasto, mi chiedo se fosse una buona idea.",
+	},
+	["drc.muse.w39.low.010"] = {
+		"si tocca la fronte e poi il petto, adagio, per una città che non può vederlo.",
+		"resta col viso rivolto in alto, come chi ascolta i vicini muoversi al piano di sopra.",
+		"parla agli altri sottovoce, quasi che l'intera città sommersa fosse una sola stanza di malati.",
+	},
+	["exs.muse.w39.low.001"] = {
+		"Chi l'ha sepolto ci ha messo una gran cura. Chi l'ha disseppellito aveva una scadenza.",
+		"Ci sono cose perse e cose messe via. Dubito che prima di scavare qualcuno abbia controllato di quali si trattasse.",
+	},
+	["exs.muse.w39.low.002"] = {
+		"Metà di questo fango è storia. L'altra metà ce l'ho addosso.",
+		"Ho più reperti io sui vestiti di quanti ne vedrà mai il museo.",
+	},
+	["exs.muse.w39.low.003"] = {
+		"Fare la guardia così a lungo che l'ordine sopravvive a chi l'ha dato. Non so se chiamarla fedeltà o solitudine.",
+		"Se c'è un guardiano che ancora veglia, quaggiù, chi avrebbe il cuore di dirgli che può smettere?",
+	},
+	["exs.muse.w39.low.004"] = {
+		"si gratta via la terra da sotto un'unghia, la esamina con interesse e se la pulisce sulla manica.",
+		"raccoglie dal fango un grumo promettente, dentro ci trova altro fango, e lo rimette giù con ogni riguardo.",
+	},
+	["exs.muse.w39.low.005"] = {
+		"Di chi è una reliquia: di chi l'ha fatta, di chi l'ha trovata o di chi riesce a portarla fuori? Ho un debole per la terza risposta.",
+		"A chi le ha fatte non si può chiedere, e a chi le trova di rado viene in mente. Sarà così che si riempiono i musei.",
+	},
+	["exs.muse.w39.low.006"] = {
+		"Chi scava e se ne va senza gli attrezzi o si è arricchito o si è spaventato. Voi che dite?",
+		"Se trovate una cazzuola, lasciatela dov'è. Mi piace pensare che il proprietario stia tornando a prenderla.",
+	},
+	["exs.muse.w39.low.007"] = {
+		"Con delicatezza. Qualunque cosa ci sia qui sotto, ce l'ha messa qualcuno a cui importava come.",
+		"Smuoviamo il meno possibile. Per conto nostro ne hanno già smosso abbastanza.",
+	},
+	["exs.muse.w39.low.008"] = {
+		"Nell'infanzia ho sepolto una scatola di latta, giurando di tornare a prenderla. Spero che non la trovi mai qualcuno col pennellino.",
+		"Tra mille anni, di me, che cosa capirebbero? Una fibbia, un dente malandato e una teoria completamente sbagliata.",
+	},
+	["exs.muse.w39.low.009"] = {
+		"si accovaccia e posa la punta delle dita a terra, come si sente la fronte a un bambino con la febbre.",
+		"abbassa la voce e la tiene bassa, come si fa accanto a una cosa di cui non si sa il nome.",
+	},
+	["exs.muse.w39.low.010"] = {
+		"Stalker's Thicket, Lost Marsh. Chi ha disegnato la mappa non sperava di attirare visitatori.",
+		"Lost Dig Site. Come si fa a smarrire una buca? L'ho chiesto due volte, e tutte e due le volte si è passati a parlare del pranzo.",
+		"Site of the Guardian. Apprezzo i nomi che avvertono con un certo anticipo.",
+	},
+	["hot.muse.w39.low.001"] = {
+		"Come ci si rivolge a un fantasma di rango superiore? A bassa voce, immagino, e tenendosi a qualche passo.",
+		"I titoli durano più di chi li porta, pare. Certi fantasmi pretendono ancora di essere annunciati.",
+	},
+	["hot.muse.w39.low.002"] = {
+		"Sopra queste sale un'intera città manda avanti il suo lavoro. Mi piace pensare che i morti la sentano, e che faccia loro compagnia.",
+		"Di sopra si decidono cose che non possono aspettare. Quaggiù c'è chi diceva lo stesso, e poi ha aspettato eccome.",
+	},
+	["hot.muse.w39.low.003"] = {
+		"Ai thane tocca una sala. A mia nonna è toccata una storia, raccontata male ogni inverno, e secondo me ci ha guadagnato lei.",
+		"Mi basterebbe il ricordo di una persona sola, una che mi abbia visto di cattivo umore. A una statua non si può chiedere tanto.",
+	},
+	["hot.muse.w39.low.004"] = {
+		"Schiena dritta, tutti quanti. Il trisnonno di qualcuno ci sta passando in rassegna.",
+		"Ai fantasmi si fa l'inchino? Io lo faccio. È gratis, e magari ci risparmia una discussione.",
+	},
+	["hot.muse.w39.low.005"] = {
+		"Nessuna offesa ai thane. Toccheremo lo stretto necessario, e del resto parleremo bene.",
+		"Pace a chi riposava qui prima di tutto questo chiasso. Cercheremo di aggiungerne il meno possibile.",
+	},
+	["hot.muse.w39.low.006"] = {
+		"si raddrizza il colletto, come si fa prima di essere ricevuti da una persona importante.",
+		"intreccia le mani dietro la schiena, come chi in visita si è già sentito dire una volta di non toccare.",
+	},
+	["hot.muse.w39.low.007"] = {
+		"comincia una frase con la voce di sempre e la finisce in un sussurro, per riguardo alla sala.",
+		"mormora alle pietre qualche parola cortese, di quelle che si dicono al funerale di uno sconosciuto.",
+	},
+	["hot.muse.w39.low.008"] = {
+		"Mi aspettavo fantasmi arrabbiati. A turbarmi è quell'aria ferita, come se fossimo piombati in una faccenda di famiglia.",
+		"La paura la so gestire. È la sensazione di essere qui senza invito, che mi fa venir voglia di chiedere scusa ogni momento.",
+	},
+	["hot.muse.w39.low.009"] = {
+		"Pensate a regnare lassù, con tutti i predecessori che origliano da sotto il pavimento.",
+		"Fosse mio, il trono di sopra, avrei speso qualcosa in più per il pavimento.",
+	},
+	["hot.muse.w39.low.010"] = {
+		"Vecchi signori, vecchi sgarbi. Scommetto che metà delle infestazioni nasce da un posto a tavola assegnato male.",
+		"I miei litigi di rado arrivano a fine settimana. Certi litigi di quaggiù, mi par di capire, sono sopravvissuti al funerale.",
+		"Quanto può durare una rabbia? Il mio rancore migliore l'ho perso dopo quattro anni, per pura mancanza di memoria.",
+	},
+	["krd.battle.w39.high.001"] = {
+		"La fine è vicina? Valla a chiamare!",
+		"Basta prediche, in questa casa!",
+		"La fine del mondo? Prego, prima tu.",
+	},
+	["krd.battle.w39.high.002"] = {
+		"Casa grande. C'è posto anche per questo.",
+		"Urla quanto ti pare, tanto qui si diventa sordi!",
+	},
+	["krd.battle.w39.high.003"] = {
+		"Vai a casa. Giurerò che qui non c'eri.",
+		"I miei amici escono di qui interi!",
+		"Puoi ancora andartene. Scegli adesso.",
+	},
+	["krd.battle.w39.high.004"] = {
+		"Che baccano. Trova il punto dove c'è silenzio, e lavora da lì.",
+		"Qui comanda la paura. Con me ha sbagliato indirizzo.",
+		"Urla meno. Guarda di più.",
+	},
+	["krd.battle.w39.high.005"] = {
+		"Vorrei credere a una scelta libera, da quella parte. Sarebbe più facile.",
+		"L'odio non serve. Mani, piedi, occhi.",
+	},
+	["krd.battle.w39.high.006"] = {
+		"attacca in perfetto silenzio, che in un posto così è quasi maleducazione.",
+		"rifiuta di farsi impressionare.",
+		"grida un insulto in quello che forse è ogresco.",
+	},
+	["krd.battle.w39.high.007"] = {
+		"si mette là dove servirà qualcuno.",
+		"tace di colpo, come tace una sala quando si alza il padrone di casa.",
+	},
+	["krd.muse.w39.high.001"] = {
+		"Per trent'anni ti danno dello stupido. Poi arriva un forestiero in tunica e ti dice: abbiamo scelto te. Io lo so cosa avrei fatto: gli avrei portato i bagagli.",
+		"Al culto non è servito mentire granché. È bastato lasciare che un ogre arrivasse in fondo alla frase.",
+		"Alla fine del mondo non ci si iscrive solo per cattiveria. Qualcuno, prima, deve averti offerto un posto a sedere.",
+	},
+	["krd.muse.w39.high.002"] = {
+		"Il culto annuncia la fine di tutto. Intanto, qua dentro, a qualcuno tocca comunque decidere cosa si mangia.",
+		"Scommetto che qui c'è chi mette sotto sale la carne per l'anno prossimo. I cuochi sono pessimi credenti.",
+	},
+	["krd.muse.w39.high.003"] = {
+		"In questa fortezza c'è qualcuno che parli a bassa voce?",
+		"Ho abitato accanto a una fucina. Aveva modi più garbati di questo posto.",
+		"Se vi sembra che urli, scusatemi. Con gli ogre si prende il vizio.",
+	},
+	["krd.muse.w39.high.004"] = {
+		"sente ridere qualcuno del gruppo, proprio qui, e si dimentica di tenere il broncio.",
+		"si ripete a mezza voce la battuta di un amico, che era brutta, e ne ride più del dovuto.",
+	},
+	["krd.muse.w39.high.005"] = {
+		"Una volta ho lavorato per uno che mi faceva paura. Mai un ritardo. E mai che gli abbia detto che il suo carro stava per perdere una ruota.",
+		"Con la paura si tiene in ordine una guarnigione: ciascuno al suo posto, e nessuno che riferisca ciò che ha visto.",
+		"Chi comanda coi pugni viene obbedito fin dove arriva il braccio. Chissà chi, qua dentro, l'ha misurato di nascosto.",
+	},
+	["krd.muse.w39.high.006"] = {
+		"Insomma, gli ogre credono di aver assunto i predicatori, e i predicatori di aver assunto gli ogre.",
+		"Provate a chiedere chi comanda a Krol'dok. Vorrei proprio sentire tutte e due le risposte.",
+		"In questa alleanza qualcuno si fa fregare. Io punterei su tutti e due.",
+	},
+	["krd.muse.w39.high.007"] = {
+		"A Bolder'ok hanno sentito lo stesso inno, e si sono alzati prima dell'ultima strofa. Avrei voluto vedere la faccia dei predicatori.",
+		"Stessi predicatori, stesse promesse, e quelli di Bolder'ok se ne sono andati. Chiederei volentieri quale parola è stata di troppo.",
+		"Anch'io ho frequentato cattive compagnie più del necessario. A Bolder'ok se ne sono accorti prima di me.",
+	},
+	["krd.muse.w39.high.008"] = {
+		"affronta un gradino tagliato per gambe da ogre, e lo sale a rate, salvando quel che può della dignità.",
+		"si misura con una porta fatta per gli ogre e, dopo averci pensato su, raddrizza la schiena.",
+	},
+	["krd.muse.w39.high.009"] = {
+		"La fine del mondo la prenderei più sul serio, se il discorso fosse più corto.",
+		"Tutti i profeti di sventura che ho conosciuto avevano già ordinato il vino per la settimana dopo.",
+		"Al Twilight's Hammer lascerei anche finire la predica, se credessi che ha una fine.",
+	},
+	["krd.muse.w39.high.010"] = {
+		"Bisogna essere molto stanchi per sperare nella fine di tutto. Ho avuto settimane così. Le mie sono passate.",
+		"Provo a odiare quelli in tunica, e mi ritrovo a pensare al giorno prima che si unissero al culto. Qualcosa era successo. Succede sempre qualcosa.",
+		"Vogliono che si fermi tutto. L'ho desiderato anch'io, una volta, accanto al letto di un malato. Una settimana dopo litigavo sul prezzo dei chiodi.",
+	},
+	["krd.muse.w39.high.011"] = {
+		"Un ogre con due teste può almeno sentire un secondo parere. Ho conosciuto capitani che non ci arrivavano.",
+		"Due teste su un paio di spalle. Quale delle due avrà convinto il culto? E l'altra, dopo, che cosa le avrà detto?",
+	},
+	["krd.muse.w39.high.012"] = {
+		"Restate dove vi sento. Vedervi non serve: mi basta la voce.",
+		"Se questo posto vi pesa, ditelo. Mi fermo più volentieri per questo che per una ferita.",
+	},
+	["krd.muse.w39.high.013"] = {
+		"Il mio vecchio maestro diceva che avevo la testa buona per portare pesi. Ricordo le parole esatte, quindi a qualcos'altro serviva.",
+		"Dico che gli ogre sono stupidi con molta sicurezza, per essere una persona che a un ogre non ha mai chiesto niente.",
+		"Conoscevo uno scalpellino largo come un granaio che faceva i conti più in fretta del mercante, e si guardava bene dal dirglielo.",
+	},
+	["krd.muse.w39.high.014"] = {
+		"si stringe agli altri senza dir nulla, finché le maniche si sfiorano.",
+		"rallenta per chi è rimasto indietro, e armeggia con una fibbia perché nessuno debba ringraziare.",
+		"tende una mano all'indietro senza guardare, trova il braccio di un amico, e prosegue.",
+	},
+	["krd.muse.w39.high.015"] = {
+		"Predichino pure la fine. Io ho impegni per dopo.",
+		"Ho promesso di ballare a un matrimonio. La fine del mondo si metta in coda.",
+	},
+	["krd.muse.w39.high.016"] = {
+		"ripete a fior di labbra una predica che non condivide, e intanto ne corregge la grammatica.",
+		"discute sottovoce con un predicatore che non c'è, vince, e se ne compiace.",
+	},
+	["krd.victory.w39.high.001"] = {
+		"Se qualcuno, qui, aveva fatto promesse, al momento di mantenerle non c'era.",
+		"Non so se credesse in qualcosa, e in che cosa. Mi consola che la domanda mi venga sempre.",
+		"È finita, e non sento né orgoglio né rimorso. Un minuto di pazienza: uno dei due arriva.",
+	},
+	["krd.victory.w39.high.002"] = {
+		"Il mondo non è finito. Ho controllato.",
+		"Metà di quelle urla erano mie. A voler essere onesti, più di metà.",
+	},
+	["krd.victory.w39.high.003"] = {
+		"Ecco. Adesso possiamo parlare normalmente?",
+		"Abbiamo vinto. Le mie orecchie lo sapranno per ultime.",
+		"Fine della predica. Domande?",
+	},
+	["krd.victory.w39.high.004"] = {
+		"Rispondetemi, uno per volta e con calma. Voglio sentire ogni voce.",
+		"Niente evviva. Ditemi solo che state bene.",
+	},
+	["krd.victory.w39.high.005"] = {
+		"abbassa la voce a poco a poco, come si fa con lo stoppino di una lucerna.",
+		"cerca la parola giusta per quello che è appena successo, poi si accontenta di una scrollata di spalle.",
+		"fa l'inventario: dita, denti, pazienza. C'è quasi tutto.",
+	},
+	["krd.victory.w39.high.006"] = {
+		"Per tutto il tempo ho teso l'orecchio agli altri. Mi ha aiutato più di quanto ammetterei.",
+		"Coraggio? Avevo da fare. Da fuori, immagino, sembra la stessa cosa.",
+	},
+	["rol.muse.w39.low.001"] = {
+		"Market Street. Ci si andava a brontolare sui prezzi, e per cena si era già a casa.",
+		"Market Street: un nome così qualunque. Chi l'ha scelto non pensava che un giorno sarebbe stato difficile da pronunciare.",
+	},
+	["rol.muse.w39.low.002"] = {
+		"Sono le perdite piccole a disarmarmi. Un taglio di capelli rimandato. Una lite su a chi toccasse stavolta.",
+		"A un regno caduto riesco a pensare senza fermarmi. Poi penso a un impiegato in ritardo al lavoro, e mi fermo.",
+	},
+	["rol.muse.w39.low.003"] = {
+		"Piano con la voce, se potete. Qui la gente aveva dei vicini di casa.",
+		"Camminate con garbo. Per qualcuno tutto questo era la strada di casa.",
+	},
+	["rol.muse.w39.low.004"] = {
+		"King's Alley. Secondo voi un re ci ha mai messo piede, o il nome era la battuta di un vicino?",
+		"Chi intitola un vicolo a un re? Qualcuno con una stanza da dare a pigione, direi.",
+	},
+	["rol.muse.w39.low.005"] = {
+		"accorcia il passo, e prosegue con l'andatura di chi segue una bara.",
+		"posa una mano aperta sul petto, per Lordaeron, e ce la lascia a lungo.",
+	},
+	["rol.muse.w39.low.006"] = {
+		"Dico il nome una volta, piano: Lordaeron. Una parola così non la si può lasciare alle mappe.",
+		"Ci vorrebbe un elenco di tutti quelli che abitavano qui. Leggerlo a voce alta prenderebbe un anno, e io resterei fino in fondo.",
+	},
+	["rol.muse.w39.low.007"] = {
+		"Ho un compito, e me lo tengo stretto con tutte e due le mani. Senza, non farei che piangere questa città.",
+		"Lavorare aiuta. Se resto con le mani in mano, tra queste rovine, finisce che mi metto ad ascoltarle.",
+	},
+	["rol.muse.w39.low.008"] = {
+		"A quelli di Lordaeron Graveyard è andata bene. Li ha sepolti gente che sapeva come si chiamavano.",
+		"Lordaeron Graveyard, un tempo, era il punto più triste della città. Pensateci un momento.",
+	},
+	["rol.muse.w39.low.009"] = {
+		"accenna una battuta, si guarda intorno, e la mette via per un altro posto.",
+		"si stringe i gomiti con le mani, e per un po' somiglia a chi sta aspettando notizie.",
+	},
+	["rol.muse.w39.low.010"] = {
+		"Qualche poeta scadente ci sarà stato, qui, e un fornaio per cui si litigava. Nei libri di storia non c'è finito niente di tutto questo.",
+		"Una panchina dove ci si dà appuntamento ce l'ha qualsiasi città. Continuo a chiedermi dove fosse quella di Lordaeron.",
+		"Lordamere Overlook. Lassù qualcuno avrà chiesto la mano di qualcuno. E qualcuno si sarà sentito dire di no.",
+	},
 ]==])

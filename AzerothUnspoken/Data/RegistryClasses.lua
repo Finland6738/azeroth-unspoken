@@ -64242,5 +64242,9 @@ NS:RegisterPack({
 			tags = { "topic:death" }, depth = { "natural", "literary" },
 			theme = "duty",
 			conditions = { class = "PALADIN", race = "Scourge" } },
+		["cls.shaman.muse.w39.city.001"] = { event = "muse", speaker = "inner", styles = { "intimate" },
+			tags = { "calm", "solemn" }, depth = { "natural" },
+			theme = "faith", motifs = { "earth" },
+			conditions = { class = "SHAMAN" } },
 	},
 })

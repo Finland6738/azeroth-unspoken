@@ -8,6 +8,26 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Content wave W39: the new places of Forever (part of issue #571)
+
+The thirty-ninth content wave, the first for the places of PLACES-1 (ADR 0067). Its pools were taken by name: the soft and strict need of every new place and the random need of Riverglades, Shen'dralas, Dalaran, Deadwind Pass and seven dungeons. **1,143 intentions, 2,658 texts per language**, fifteen parallel writer subagents
+(authors `ai-w39-<unit>`, Opus at medium effort), through the archive (drafts, `cli dups --state draft` with no exact or near duplicate, submit, sample, approve, export; round trip empty). The addon goes from 48,314 to **49,457 intentions** and from 115,335 to **117,993 texts per language**. [Review sheet](docs/content/reviews/W39.md).
+
+- **Added: the Riverglades** (437 intentions, 1,017 texts): the river and the farms, the person who crosses them, fights, quests, people met, flights, arrivals at the six known places. 951 texts hold for both factions, 33 only for the Alliance, 33 only for the Horde.
+- **Added: Shen'dralas** (291 intentions, 693 texts): the ruins and those who built them, the pylons, the person among them. 657 texts for both factions, 18 for each alone. What a stranger says of elven ruins is never said by a night elf or a Skyborne.
+- **Added: Dalaran** (68 intentions, 151 texts): 96 texts for anybody the guards barely tolerate, 55 for the Alliance, which is let in sooner. **Deadwind Pass** (26 intentions, 65 texts).
+- **Added: seven dungeons at their full need**: Krol'dok Stronghold 74 texts, Alcaz Prison 74, The Hall of Thanes, Ruins of Lordaeron, Excavation Site: Wetlands, City of Dalaran and The Drowned City 21 each.
+- **Added: a first voice for the high-level places**: Mount Hyjal 173 texts, Hyjal Summit 66, The Barrow Deeps 49, Blackmaw Hold 49, The Shaper's Terrace 49, Darkspear Islands 45 (all of 80 bytes or less, as a battleground wants). Their random need is for the next wave.
+- **Added: small gaps** (24 intentions, 48 texts): arrivals of eight peoples, a shaman's and a Skyborne's thought, mountains, plains, ruins, coasts, deep places, night and rain.
+- **No line claims more than is known.** Nobody of us has seen these places in the game: the facts come only from the guide in CONTRIBUTING (*The new places of Forever*), and everything else is about the person. No weather, no hour, nobody alone in a dungeon, no boss named.
+- **Changed: the guide for writers** has more facts for the Riverglades and Shen'dralas, read on warcraft.wiki.gg (told, not sure), who is at home where, and the length of the lines of Darkspear Islands.
+- **Gap after W39:** soft **0** (was 485), strict **0** (was 539), random **167,007** (was 170,579). **58 waves** left. The new places still want 3,596 texts of random need: Mount Hyjal 1,527, Hyjal Summit 527, Blackmaw Hold, The Shaper's Terrace and The Barrow Deeps 397 each, Darkspear Islands 351.
+- **Measured** (`main` -> W39). M2 pick 33.7 -> 36.3 kinstr (gate 54.6). The same session in the Riverglades: a human paladin 35.1 -> 39.5, an orc warrior 31.3 -> 39.5 (p95 56.1 -> 63.8 and 53.3 -> 61.5). `bench_pool` 1x 34.2 / 4x 35.7 / 16x 37.2 (1.09 times; gate 1.25).
+  `bench_scale`: memory 85.2 -> 87.1 MB, pick 25.0 -> 25.0 kinstr, bytes per rule 1,334 -> 1,311 at 10k and 1,164 -> 1,168 at 50k. Twenty simulated hours at level 40 through the Riverglades, Shen'dralas, Dalaran, Deadwind Pass and a capital, seeds 1-5 (a wrapper outside the repository): first exact repetition 8.6 -> 8.2 h
+  (Alliance) and 6.9 -> 12.2 h (Horde), repeated share 2.16% -> 1.22% and 1.86% -> 0.66%. Among the lines of the new places: 290 -> 2,476 spoken in the ten runs, repeats 22.1% -> 0.7%, first one at 9.3 -> 15.2 h.
+- **Tests:** counts: base intentions 49457, lines loaded 49464, `base_classes` 16059; README totals.
+- Saved data is unchanged.
+
 ### PLACES-1: Forever's new zones, dungeons, raids and battleground (part of issue #571, ADR 0067)
 
 The addon was written for Classic's places. This step teaches it those WoW Forever adds, as data, and corrects the older lines they make false. The full voice of these places comes with the next content waves. Saved data is unchanged. Nothing was checked in the game client

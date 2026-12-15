@@ -909,6 +909,10 @@ NS:RegisterContextTexts("race:troll", "enUS", "base_exploration", [==[
 		"rolls into {subzone} with that loose, swinging troll gait, as if the ground were a deck at sea.",
 		"takes the first steps into {subzone} slowly, one long hand trailing along whatever is nearest.",
 	},
+	["race.troll.subzone_enter.w39.city.001"] = {
+		"{subzone}. I say it slow, the way you say a stranger's name by his own fire.",
+		"First I ask who's buried here, then I ask where the food is. {subzone} gets no special treatment.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:troll", "enUS", "base_social", [==[

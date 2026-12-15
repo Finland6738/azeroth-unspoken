@@ -1677,4 +1677,341 @@ AU:RegisterRegionalTexts("eastern", "enUS", "eastern_dungeons", [==[
 		"wipes {g:his|her} hands on a broad leaf and looks up toward the next terrace.",
 		"steps back from the fallen as the jungle noise creeps back in, insects first.",
 	},
+	["cod.muse.w39.low.001"] = {
+		"All that learning upstairs, and we come calling by the drain.",
+		"I've been let in by worse doors than a sewer. Not many, and none of them wanted a key.",
+	},
+	["cod.muse.w39.low.002"] = {
+		"Somebody parted with a key to these sewers. People don't hand over their own cellar unless they've stopped wanting to go down there.",
+		"That key belonged to someone, before. They must have jingled it when they were bored, and never wondered who would have it next.",
+	},
+	["cod.muse.w39.low.003"] = {
+		"Some of the dead in here may have been students. All that reading, and the examination still to come.",
+		"I wonder if any of the dead down here can recall a line of what they studied. I hope it's a good line.",
+	},
+	["cod.muse.w39.low.004"] = {
+		"rubs a forearm where the skin has begun to prickle, and tells it, quite kindly, to behave.",
+		"holds out a hand, palm down, like a cook testing a stove, and then puts it safely in a pocket.",
+	},
+	["cod.muse.w39.low.005"] = {
+		"Nobody say anything that rhymes. I'm serious. There's too much loose magic about.",
+		"If my hair changes color, break it to me gently.",
+	},
+	["cod.muse.w39.low.006"] = {
+		"Wizards build upward, so that everybody can see. Then all of it has to drain somewhere.",
+		"You learn plenty about a proud city from underneath. Chiefly that it washes its socks like the rest of us.",
+	},
+	["cod.muse.w39.low.007"] = {
+		"They're mending the city above and fighting for it underneath. I've known people who lived that way for years.",
+		"It takes courage to repaint a house when you know what's in the cellar. I hope they finish the job.",
+	},
+	["cod.muse.w39.low.008"] = {
+		"Some of the dead here may have stayed behind so that others could leave. Bear that in mind.",
+		"Whoever they used to be, somebody once saved them a seat at supper. Let's be decent about this.",
+	},
+	["cod.muse.w39.low.009"] = {
+		"tries out a long word in an undertone, seems to hear it answer, and leaves the second half unsaid.",
+		"pats each pocket in turn, making sure that everything inside is the shape it was before.",
+	},
+	["cod.muse.w39.low.010"] = {
+		"bows {g:his|her} head for a moment, like a student who has come too late to the lecture and knows it.",
+		"goes still, listening to something at the very edge of hearing, and lets it finish before moving.",
+		"walks with one hand held a little out to the side, in case somebody should need to take it.",
+	},
+	["drc.muse.w39.low.001"] = {
+		"The Deep Archives. Everything a city thought worth writing down, and nowhere to hang it out to dry.",
+		"Births, debts, boundary quarrels: an archive is mostly that. I'm sorry for the quarrels. Somebody took such trouble over them.",
+	},
+	["drc.muse.w39.low.002"] = {
+		"That a city can sink I knew, the way one knows a number. Walking about in one is another matter.",
+		"Did they have time to carry anything out? I ask that of every ruin, and then I think about what I'd have carried.",
+	},
+	["drc.muse.w39.low.003"] = {
+		"There's a sea over our heads. I'd like everyone to think kindly of the ceiling.",
+		"How much does the sea weigh? No, don't tell me. Tell me when we're out.",
+	},
+	["drc.muse.w39.low.004"] = {
+		"Altar of the Serpent. I'd so hoped that was a tavern.",
+		"A serpent, an altar, a great deal of water. I believe I can guess how the service goes.",
+	},
+	["drc.muse.w39.low.005"] = {
+		"I don't know the prayers that were said at that shrine. I'd feel easier if I knew what they asked for.",
+		"It's poor manners to stare at another people's altar. I know that, and I stare.",
+	},
+	["drc.muse.w39.low.006"] = {
+		"presses a thumb behind each ear, works {g:his|her} jaw sideways, and waits for something to give.",
+		"looks up at nothing in particular, and walks on a little faster than before.",
+	},
+	["drc.muse.w39.low.007"] = {
+		"wrings out one sleeve, considers the other, and lets it drip.",
+		"turns out a pocket, and a surprising amount of sea comes with it.",
+	},
+	["drc.muse.w39.low.008"] = {
+		"Whoever prayed here at the end, I hope the water was gentle.",
+		"No jokes at the shrine, please. People carry sick children to places like that.",
+	},
+	["drc.muse.w39.low.009"] = {
+		"My worst memory lies at the bottom of something, too. I know roughly where. I don't go near it without company either.",
+		"There are things I sank on purpose. Seeing how much of this city has lasted, I wonder if it was a good plan.",
+	},
+	["drc.muse.w39.low.010"] = {
+		"touches {g:his|her} brow and then {g:his|her} chest, slowly, for a city that can't see it done.",
+		"stands with {g:his|her} face turned upward, like someone listening to neighbors move about on the floor above.",
+		"speaks to the others in a low voice, as though the whole drowned city were a single sickroom.",
+	},
+	["exs.muse.w39.low.001"] = {
+		"Whoever buried it took great care. Whoever dug it up had a schedule.",
+		"Some things are lost and some are put away. I doubt anyone checked, before the digging started, which sort this was.",
+	},
+	["exs.muse.w39.low.002"] = {
+		"Half of this mud is history. The other half is on me.",
+		"I'm wearing more of the dig than the museum will ever get.",
+	},
+	["exs.muse.w39.low.003"] = {
+		"To guard a thing so long that the order outlives whoever gave it. I can't tell if that's loyalty or loneliness.",
+		"If a guardian still keeps watch down here, who would have the heart to tell it that it may stop?",
+	},
+	["exs.muse.w39.low.004"] = {
+		"scrapes the dirt from under one fingernail, studies it with interest, and wipes it on {g:his|her} sleeve.",
+		"picks a promising lump out of the mud, finds more mud inside it, and puts it back with great care.",
+	},
+	["exs.muse.w39.low.005"] = {
+		"Who owns a relic: whoever made it, whoever found it, or whoever gets it out of here? I have a weakness for the third answer.",
+		"The makers can't be asked, and the finders seldom think of asking. I suppose that's how a museum gets filled.",
+	},
+	["exs.muse.w39.low.006"] = {
+		"Diggers who walk off without their tools have either got rich or got frightened. Any guesses?",
+		"If you come across a trowel, let it be. I like to think the owner is on the way back.",
+	},
+	["exs.muse.w39.low.007"] = {
+		"Gently, now. Whatever lies under all this was laid there by someone who cared how.",
+		"Let's disturb no more than we must. Plenty has been disturbed on our behalf already.",
+	},
+	["exs.muse.w39.low.008"] = {
+		"I buried a tin box when I was small, and swore to come back for it. I hope nobody with a little brush ever does.",
+		"What would they make of me, a thousand years on? One belt buckle, one bad tooth, and a completely wrong theory.",
+	},
+	["exs.muse.w39.low.009"] = {
+		"crouches and rests {g:his|her} fingertips on the ground, like someone feeling a child's forehead for fever.",
+		"lowers {g:his|her} voice and keeps it low, as people do near a thing they have no name for.",
+	},
+	["exs.muse.w39.low.010"] = {
+		"Stalker's Thicket, Lost Marsh. Whoever drew this map wasn't hoping for visitors.",
+		"The Lost Dig Site. How does one lose a hole? I've asked twice, and people start talking about lunch.",
+		"Site of the Guardian. I do appreciate a name that gives fair warning.",
+	},
+	["hot.muse.w39.low.001"] = {
+		"How do you address a ghost who outranks you? Softly, I suppose, and from a few paces off.",
+		"Titles outlive their owners, it seems. Some ghosts still expect to be announced.",
+	},
+	["hot.muse.w39.low.002"] = {
+		"A whole city goes about its work above these halls. I like to think the dead can hear it, and that it's a comfort.",
+		"Upstairs they're deciding things that can't wait. Down here lie people who said the same, and waited after all.",
+	},
+	["hot.muse.w39.low.003"] = {
+		"A thane gets a hall. My grandmother got one story, told badly every winter, and I think she had the better bargain.",
+		"I'd settle for being remembered by one person who knew me in a bad mood. That's a lot to ask of a statue.",
+	},
+	["hot.muse.w39.low.004"] = {
+		"Stand up straight, everyone. We're being inspected by somebody's great-great-grandfather.",
+		"Does one bow to a ghost? I'll bow. It's free, and it may save us an argument.",
+	},
+	["hot.muse.w39.low.005"] = {
+		"We mean the thanes no insult. We'll touch what we must, and speak well of the rest.",
+		"Peace to those who rested here before the noise started. We'll add as little to it as we can.",
+	},
+	["hot.muse.w39.low.006"] = {
+		"tugs {g:his|her} collar straight, as people do before being shown in to somebody important.",
+		"clasps both hands behind {g:his|her} back, like a visitor who has been told once already not to touch.",
+	},
+	["hot.muse.w39.low.007"] = {
+		"starts a sentence in an ordinary voice and ends it in a whisper, out of regard for the hall.",
+		"murmurs a few courteous words toward the stones, the kind one offers at the funeral of a stranger.",
+	},
+	["hot.muse.w39.low.008"] = {
+		"I was ready for angry ghosts. What unsettles me is how hurt they look, as if we'd walked in on a family matter.",
+		"Fear I can manage. It's this feeling of having come without an invitation that keeps making me want to apologize.",
+	},
+	["hot.muse.w39.low.009"] = {
+		"Imagine ruling up there, with every one of your predecessors listening through the floor.",
+		"If that were my throne upstairs, I'd have paid for a thicker floor.",
+	},
+	["hot.muse.w39.low.010"] = {
+		"Old lords, old slights. I'd wager half of any haunting is about who was seated next to whom.",
+		"My quarrels rarely last the week. Some of the ones down here, I gather, have lasted past the funeral.",
+		"How long can a person stay angry? I gave up my best grudge after four years, out of sheer bad memory.",
+	},
+	["krd.battle.w39.high.001"] = {
+		"The end is near? Go and fetch it!",
+		"This house has heard enough sermons!",
+		"The end of the world? After you.",
+	},
+	["krd.battle.w39.high.002"] = {
+		"Big house. Plenty of room for this.",
+		"Roar all you like, I've gone deaf in here!",
+	},
+	["krd.battle.w39.high.003"] = {
+		"Go home. I'll swear you were never here.",
+		"My friends leave here in one piece!",
+		"You can still leave. Choose now.",
+	},
+	["krd.battle.w39.high.004"] = {
+		"What a racket. Find the quiet spot in it, and work from there.",
+		"Fear gives the orders here. I never enlisted.",
+		"Shout less. Look more.",
+	},
+	["krd.battle.w39.high.005"] = {
+		"I'd like to think that one chose this freely. It would be easier.",
+		"No hatred needed. Hands, feet, eyes.",
+	},
+	["krd.battle.w39.high.006"] = {
+		"goes to it in perfect silence, which in this place is almost rude.",
+		"refuses to be impressed.",
+		"yells an insult in what may be Ogre.",
+	},
+	["krd.battle.w39.high.007"] = {
+		"takes the place where somebody will be needed.",
+		"goes quiet all at once, the way a hall does when the host stands up.",
+	},
+	["krd.muse.w39.high.001"] = {
+		"Tell someone he's stupid for thirty years. Then one day a stranger in a robe says: we chose you. I know what I'd have done. I'd have carried his bags.",
+		"The cult hardly needed to lie. It let an ogre get to the end of his sentence. Perhaps that was new to him.",
+		"Nobody signs up for the end of the world purely out of wickedness. Somebody must have asked them to sit down first.",
+	},
+	["krd.muse.w39.high.002"] = {
+		"The end of everything is coming, says the cult. And still, in this place, somebody has to decide what's for dinner.",
+		"I bet there's someone in here salting meat for next year. Cooks make poor believers.",
+	},
+	["krd.muse.w39.high.003"] = {
+		"Does anyone in this stronghold ever say a thing quietly?",
+		"I used to live beside a smithy. It had better manners than this place.",
+		"If I seem to be shouting, forgive me. One picks it up from ogres.",
+	},
+	["krd.muse.w39.high.004"] = {
+		"hears a friend laugh, here of all places, and loses the frown {g:he|she} came in with.",
+		"repeats a friend's poor joke in an undertone, and laughs at it more than it deserves.",
+	},
+	["krd.muse.w39.high.005"] = {
+		"I worked for someone I feared, once. I was never late, and I never told him his cart was about to lose a wheel.",
+		"Fear keeps a tidy garrison. Everyone at their post, and nobody reporting what they saw.",
+		"Rule by the fist, and you're obeyed as far as your arm goes. I wonder who in here has quietly measured it.",
+	},
+	["krd.muse.w39.high.006"] = {
+		"So the ogres think they hired the preachers, and the preachers think they hired the ogres.",
+		"Ask who's in charge of Krol'dok. I'd enjoy hearing both answers.",
+		"One of these allies is being cheated. My money's on both.",
+	},
+	["krd.muse.w39.high.007"] = {
+		"At Bolder'ok they heard the same hymn, and got up before the last verse. I'd like to have seen the preachers' faces.",
+		"Same preachers, same promises, and Bolder'ok left. I'd like to ask which word it was that did it.",
+		"I've kept bad company longer than was wise. The ones at Bolder'ok were quicker to see it than I was.",
+	},
+	["krd.muse.w39.high.008"] = {
+		"climbs a step cut for ogre legs, and takes it in two goes, with all the dignity available.",
+		"measures {g:himself|herself} against a doorway made for ogres and, after some thought, stands up straighter.",
+	},
+	["krd.muse.w39.high.009"] = {
+		"I'd respect the end of the world more if it came with a shorter speech.",
+		"Every prophet of doom I've met had wine on order for the following week.",
+		"I'd let the Twilight's Hammer finish the sermon, if I thought it had a finish.",
+	},
+	["krd.muse.w39.high.010"] = {
+		"You have to be very tired to hope for the end of everything. I've had weeks like that. Mine passed.",
+		"I try to hate the ones in robes, and I keep thinking of the day before they joined. Something had happened to them. Something always has.",
+		"They want it all to stop. I wished for that once, beside a sickbed. A week later I was arguing over the price of nails.",
+	},
+	["krd.muse.w39.high.011"] = {
+		"An ogre with two heads can at least get a second opinion. I've known captains who couldn't.",
+		"Two heads on one pair of shoulders. Which of them did the cult win over, and what did the other have to say about it?",
+	},
+	["krd.muse.w39.high.012"] = {
+		"Stay where I can hear you. I needn't see you, only hear you.",
+		"If this place gets to you, say so. I'd sooner stop for that than for a wound.",
+	},
+	["krd.muse.w39.high.013"] = {
+		"My old teacher said I had a good head for carrying loads. I still know his exact words, so it was good for something else too.",
+		"I call ogres stupid with great confidence, for someone who has never asked one a question.",
+		"I knew a stonecutter as wide as a barn who did sums faster than the merchant, and let the merchant think otherwise.",
+	},
+	["krd.muse.w39.high.014"] = {
+		"closes up on the others without a word, until sleeve brushes sleeve.",
+		"slows for whoever has fallen behind, and fusses with a buckle so that nobody need be grateful.",
+		"reaches back without looking, finds a friend's arm, and goes on.",
+	},
+	["krd.muse.w39.high.015"] = {
+		"Let them preach the end. I have plans for afterward.",
+		"I've promised to dance at a wedding. The end of the world will have to wait its turn.",
+	},
+	["krd.muse.w39.high.016"] = {
+		"mouths a sermon {g:he|she} doesn't agree with, correcting the grammar along the way.",
+		"argues in an undertone with some absent preacher, wins, and looks pleased about it.",
+	},
+	["krd.victory.w39.high.001"] = {
+		"If somebody in here made promises, they weren't around to keep them.",
+		"I don't know what that one believed in, if anything. I'm glad I still wonder.",
+		"It's over, and I'm neither proud nor sorry. Give me a minute. One of the two will turn up.",
+	},
+	["krd.victory.w39.high.002"] = {
+		"The world hasn't ended. I checked.",
+		"Half of that shouting was mine. More than half, if I'm honest.",
+	},
+	["krd.victory.w39.high.003"] = {
+		"There. Can we all talk normally now?",
+		"We won. My ears will be the last to hear of it.",
+		"Here ends the sermon. Any questions?",
+	},
+	["krd.victory.w39.high.004"] = {
+		"Answer me, each of you, and take your time. I want to hear every voice.",
+		"No cheering. Just tell me you're all right.",
+	},
+	["krd.victory.w39.high.005"] = {
+		"brings {g:his|her} voice down little by little, like the wick of a lamp.",
+		"looks for the right word for what just happened, and settles for a shrug.",
+		"takes an inventory: toes, teeth, temper. Most of it is there.",
+	},
+	["krd.victory.w39.high.006"] = {
+		"I kept listening for the others the whole way through. It helped more than I'd care to admit.",
+		"Brave? I was busy. I suppose from outside it looks the same.",
+	},
+	["rol.muse.w39.low.001"] = {
+		"Market Street. People grumbled about prices there, and were home in time for supper.",
+		"Market Street: such an everyday name. Nobody chose it thinking it would one day be hard to say.",
+	},
+	["rol.muse.w39.low.002"] = {
+		"It's the small losses that undo me. A haircut put off till later. An argument about whose turn it was.",
+		"I can think of a fallen kingdom and keep walking. Then I think of one clerk, late for work, and I have to stop.",
+	},
+	["rol.muse.w39.low.003"] = {
+		"Keep your voices down, if you can. People had neighbors here.",
+		"Tread kindly. All of this was somebody's way home.",
+	},
+	["rol.muse.w39.low.004"] = {
+		"King's Alley. Did a king ever set foot in it, do you think, or was the name some neighbor's joke?",
+		"Who names an alley after a king? Somebody with a room to let, I'd say.",
+	},
+	["rol.muse.w39.low.005"] = {
+		"shortens {g:his|her} stride, and goes on at the pace of people who follow a coffin.",
+		"lays a hand flat on {g:his|her} chest for Lordaeron, and leaves it there for some time.",
+	},
+	["rol.muse.w39.low.006"] = {
+		"I say the name once, quietly: Lordaeron. A word like that shouldn't be left to the maps.",
+		"There ought to be a list of everyone who lived here. It would take a year to read aloud, and I'd stay for all of it.",
+	},
+	["rol.muse.w39.low.007"] = {
+		"I came with a task, and I'm holding on to it with both hands. Without it I'd only stand here and grieve.",
+		"Work helps. Leave me idle in these ruins and I'll start listening to them.",
+	},
+	["rol.muse.w39.low.008"] = {
+		"The folk in Lordaeron Graveyard had it easy. They were buried by people who knew their names.",
+		"Lordaeron Graveyard used to be the saddest spot in the city. Think about that for a moment.",
+	},
+	["rol.muse.w39.low.009"] = {
+		"begins a joke, looks around, and puts it away for some other place.",
+		"holds {g:his|her} own elbows, and looks for a while like someone waiting for news.",
+	},
+	["rol.muse.w39.low.010"] = {
+		"There must have been bad poets here, and a baker people quarreled over. None of that got into the histories.",
+		"Any city has a bench where people wait for each other. I keep wondering where this one had it.",
+		"Lordamere Overlook. Somebody must have proposed there. Somebody must have been turned down.",
+	},
 ]==])

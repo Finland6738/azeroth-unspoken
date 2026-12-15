@@ -928,6 +928,10 @@ NS:RegisterContextTexts("race:nightelf", "itIT", "base_exploration", [==[
 		"si ferma al limite di {subzone}, la testa inclinata, separando i suoni uno a uno prima di fare un altro passo.",
 		"avanza adagio in {subzone} e lo misura con lo sguardo lungo e paziente che la sua gente riserva a ciò che intende ricordare.",
 	},
+	["race.nightelf.subzone_enter.w39.city.001"] = {
+		"{subzone}. Mi chiedo come si chiamasse prima, e chi ha smesso di usare quel nome, e se gli è dispiaciuto.",
+		"I nomi sono quasi tutti giovani. Con questo userò cortesia. {subzone}.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:nightelf", "itIT", "base_social", [==[

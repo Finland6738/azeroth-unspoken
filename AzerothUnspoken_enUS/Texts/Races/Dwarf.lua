@@ -955,6 +955,10 @@ NS:RegisterContextTexts("race:dwarf", "enUS", "base_exploration", [==[
 		"{subzone}. Looks like the sort of place where a sensible dwarf would sink a well, a shaft and a brewery, in no particular order.",
 		"{subzone}. Under here there's a cellar waiting to be dug. I can feel it.",
 	},
+	["race.dwarf.subzone_enter.w39.city.001"] = {
+		"{subzone}. My people would have cut the name in stone first and argued about the place afterward.",
+		"I judge a name by how it would sit on a lintel. {subzone}: I've seen worse ones carved, and by better masons.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:dwarf", "enUS", "base_social", [==[

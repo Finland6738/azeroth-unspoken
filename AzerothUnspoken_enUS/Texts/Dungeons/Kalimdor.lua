@@ -644,4 +644,630 @@ AU:RegisterRegionalTexts("kalimdor", "enUS", "kalimdor_dungeons", [==[
 		"shakes grass seed from {g:his|her} boots and searches the gulch for the flag.",
 		"bends over, one hand on {g:his|her} knee, eyes already on the far tunnel.",
 	},
+	["alc.battle.w39.low.001"] = {
+		"I'm only visiting!",
+		"You'll not put me behind a door!",
+	},
+	["alc.battle.w39.low.002"] = {
+		"Court is in session!",
+		"I'll hear your defense. Keep it brief!",
+	},
+	["alc.battle.w39.low.003"] = {
+		"That way out is mine!",
+		"You're standing between me and the way out. Reconsider.",
+	},
+	["alc.battle.w39.low.004"] = {
+		"I won't be kept!",
+		"Lock whatever you like. I walk out of here.",
+	},
+	["alc.battle.w39.low.005"] = {
+		"Hands free, legs free. There are people in here who'd give anything for that. Use them.",
+		"Both hands loose. Make them count.",
+	},
+	["alc.battle.w39.low.006"] = {
+		"These walls have heard enough shouting. I'll just work.",
+		"Quietly, then. Sounds travel in a prison.",
+	},
+	["alc.battle.w39.low.007"] = {
+		"Afraid. Fine. Fear pays attention.",
+		"I'd rather fall here than be locked away. Remember that, and move.",
+	},
+	["alc.battle.w39.low.008"] = {
+		"squares up like a door that nobody is going to open.",
+		"shakes both wrists loose, and begins.",
+	},
+	["alc.battle.w39.low.009"] = {
+		"lifts {g:his|her} chin, with the look of someone who has been held back long enough.",
+		"says one short word, and it isn't a plea.",
+	},
+	["alc.muse.w39.low.001"] = {
+		"A jailer with one key trusts the lock. A jailer with thirty has started to think about it.",
+		"Whoever keeps the key can't go home either. I wonder if that came up at the hiring.",
+	},
+	["alc.muse.w39.low.002"] = {
+		"Some of them may have earned it. That's what troubles me about a prison: through a door, everybody sounds innocent.",
+		"Guilty of what? It's a short question. I keep thinking someone here should be able to answer it.",
+	},
+	["alc.muse.w39.low.003"] = {
+		"I once kept to a room for a whole month. Nobody had locked it. I think of that more than I'd like, in here.",
+		"One unkind word, said to the right person at the wrong moment. I've been serving time for it ever since.",
+	},
+	["alc.muse.w39.low.004"] = {
+		"Cell doors have a handle on one side. It's worth checking, every so often, which side one is on.",
+		"Whenever a door shuts behind us I tell myself that it opened once, so it knows how.",
+	},
+	["alc.muse.w39.low.005"] = {
+		"The tide leaves a line, goes, returns and leaves another. Someone in a cell could keep a calendar by it.",
+		"I look for the high-water mark wherever I put my feet. Then I wonder if anyone ever explained it to the prisoners.",
+	},
+	["alc.muse.w39.low.006"] = {
+		"Jailers and naga under one roof. I'd give a silver to know who does the cooking.",
+		"What would a naga want with a prison? The sea is the biggest lock there is, and they were born holding the key.",
+	},
+	["alc.muse.w39.low.007"] = {
+		"A chain is quietest when the one who wears it has given up. I'd sooner hear it rattle.",
+		"The noise of a chain stays in your ears long after. I think it was designed with that in mind.",
+	},
+	["alc.muse.w39.low.008"] = {
+		"A prison, on an island, under a keep. Nobody goes to that much trouble over a chicken thief.",
+		"Put a cell this far from any road and you're hiding the question along with the prisoner.",
+	},
+	["alc.muse.w39.low.009"] = {
+		"What would I miss first, in a cell? Deciding things. Then gravel. I believe I'd miss gravel.",
+		"How long before one starts naming the stones? I'd name them after people who owe me money.",
+		"I'd make a dreadful prisoner. I'd apologize to the guards, and then I'd talk through their whole shift.",
+	},
+	["alc.muse.w39.low.010"] = {
+		"Whatever you do, don't let that door close. Any door. All of them.",
+		"Has anyone got something to wedge a door with? I'm not asking out of idle interest.",
+	},
+	["alc.muse.w39.low.011"] = {
+		"If there's anyone in here who can hear me: hold on. I can't promise you a thing. Hold on anyway.",
+		"Someone in these cells may have stopped expecting voices. So talk, all of you. Talk about anything.",
+	},
+	["alc.muse.w39.low.012"] = {
+		"You'd have to pay me well to be a jailer. You'd have to pay me double to be a kind one.",
+		"A jailer serves the same sentence as everybody else in here. He just gets to grumble louder.",
+	},
+	["alc.muse.w39.low.013"] = {
+		"Keep upstairs, cells downstairs. I've known families built on that plan.",
+		"I'd love to see the accounts for this place. Somebody signs for the chains, you know. Somebody orders the straw.",
+	},
+	["alc.muse.w39.low.014"] = {
+		"Don't ask me whether they deserve it. Ask whether anybody took the trouble to find out.",
+		"Punish someone, if you must. But do it where the rest of us can see you.",
+	},
+	["alc.muse.w39.low.015"] = {
+		"Everything down here is locked up except the sea.",
+		"With naga about, I'm polite to every puddle.",
+	},
+	["alc.muse.w39.low.016"] = {
+		"rubs one wrist and then the other, as though something had only lately been taken off them.",
+		"bends {g:his|her} fingers one by one, and seems glad to find them all at liberty.",
+	},
+	["alc.muse.w39.low.017"] = {
+		"counts {g:his|her} own paces in an undertone, loses the number, and begins over from one.",
+		"walks seven paces, turns, walks seven back, and stops dead on noticing it.",
+	},
+	["alc.muse.w39.low.018"] = {
+		"stops and listens, with the face of someone who has heard a familiar name through a wall.",
+		"says a soft good day to nobody in sight, and leaves a decent pause for the reply.",
+	},
+	["alc.muse.w39.low.019"] = {
+		"undoes {g:his|her} belt buckle, does it up, and looks easier for having had the choice.",
+		"pulls a loose thread from one cuff, judges its length, and tucks it away as a prisoner might.",
+	},
+	["alc.muse.w39.low.020"] = {
+		"walks on with {g:his|her} elbows held wide, taking up all the room {g:he|she} can.",
+		"stretches both arms out as far as they go, and is slow to bring them down.",
+	},
+	["alc.victory.w39.low.001"] = {
+		"It's done, and the walls are exactly where they were. A win feels smaller underground.",
+		"Quiet now. The sort of quiet you get when a lot of people are listening.",
+	},
+	["alc.victory.w39.low.002"] = {
+		"Guarding the place, or kept in it? I'd have liked to know that beforehand.",
+		"Did that one have any choice about being here? The question has come a little late.",
+	},
+	["alc.victory.w39.low.003"] = {
+		"That was loud. If this prison has a guardroom, we've just introduced ourselves.",
+		"If somebody down here writes up the disturbances, we've just given them a full page.",
+	},
+	["alc.victory.w39.low.004"] = {
+		"Judgment passed.",
+		"Case closed. Now, about that door.",
+		"The hearing's over. No appeals.",
+	},
+	["alc.victory.w39.low.005"] = {
+		"Enough. Whatever the sentence was, it ends here.",
+		"Let it lie. No one belongs to a jailer after that.",
+	},
+	["alc.victory.w39.low.006"] = {
+		"unclenches one hand, then the other, and gives each of them a moment.",
+		"listens to the echo until it has nowhere left to go.",
+	},
+	["alc.victory.w39.low.007"] = {
+		"works the stiffness out of {g:his|her} neck, and looks first of all for the way back.",
+		"studies the silence for a while, and does not seem convinced by it.",
+	},
+	["bdp.attack.w39.raid.001"] = {
+		"Down to the deepest cell!",
+		"Lights out!",
+	},
+	["bdp.battle.w39.raid.001"] = {
+		"Pick a cell and get in it!",
+		"We're visiting. We're not staying.",
+		"I do badly behind bars. Make way!",
+	},
+	["bdp.battle.w39.raid.002"] = {
+		"Calm. People get buried down here for less.",
+		"Deep under a mountain, and making all this noise. Wonderful.",
+	},
+	["bdp.battle.w39.raid.003"] = {
+		"Rest. It's long past time.",
+		"You've been down here too long. We'll be quick.",
+	},
+	["bdp.battle.w39.raid.004"] = {
+		"braces, and the noise runs off down the dark and comes back larger.",
+		"marks the way out with a single look, and turns to the fight.",
+	},
+	["bdp.encounter_end.w39.raid.001"] = {
+		"{encounter}. Over, and it should have been over an age ago.",
+		"No cheering for a moment. After that, by all means, cheer.",
+		"{encounter} is down. If there was a debt in this place, it's settled.",
+	},
+	["bdp.lowhp.w39.raid.001"] = {
+		"Not in a prison! Anywhere else!",
+		"Nobody is keeping me here!",
+	},
+	["bdp.lowhp.w39.raid.002"] = {
+		"So many lay down here. I'm staying up.",
+		"Eyes open. Say your own name. Eyes open.",
+	},
+	["bdp.muse.w39.raid.001"] = {
+		"Druids lay down in these dens and slept through whole ages. I wonder what they asked to be woken for.",
+		"Someone had to sit beside the sleepers, year after year. I've never heard a song about that one.",
+		"To lie down and trust that the world will be there afterward. I wouldn't trust it with my purse.",
+	},
+	["bdp.muse.w39.raid.002"] = {
+		"The hardest prison to keep must be the kind where the jailer is sorry.",
+		"Pity built this prison, the way I understand it. They couldn't kill him and they couldn't let him go, so they gave him years.",
+	},
+	["bdp.muse.w39.raid.003"] = {
+		"Ten thousand years in the dark, for Illidan. After the first hundred, who was still being punished, and for what?",
+		"I try to picture Illidan in his first year down here, when he must still have listened for the door.",
+	},
+	["bdp.muse.w39.raid.004"] = {
+		"runs a thumb around {g:his|her} own wrist, where a shackle would sit.",
+		"keeps both elbows close, like a visitor in a house where someone is ill.",
+	},
+	["bdp.muse.w39.raid.005"] = {
+		"Everyone looks ill by mushroom light. You a little more than the rest, but I blame the mushrooms.",
+		"Nobody touches the mushrooms. Nobody tastes the mushrooms. I'm looking at one person in particular.",
+	},
+	["bdp.muse.w39.raid.006"] = {
+		"Give someone a door to guard, forget to say until when, and this is what you get.",
+		"Did anybody ever come down and tell the jailers they could go home?",
+	},
+	["bdp.muse.w39.raid.007"] = {
+		"A place that holds one prisoner that long must pick up the habits. The pacing. The listening. The waiting for a mistake.",
+		"Stone wears down where a prisoner walks. Give it enough years, and the floor knows that stride better than a brother would.",
+	},
+	["bdp.muse.w39.raid.008"] = {
+		"Who names a room the Vault of Chains? Was the Vault of Slightly Fewer Chains already taken?",
+		"Picture the poor soul who had to count the links in the Vault of Chains, and then got asked to check.",
+	},
+	["bdp.muse.w39.raid.009"] = {
+		"stops talking halfway through a thought, waits, and gives the rest of it in a lower voice.",
+		"walks softly, then more softly still, and could not say out of respect for whom.",
+	},
+	["bdp.subzone_enter.w39.raid.001"] = {
+		"{subzone}. First I look for the way out, then I look at the rest.",
+		"{subzone}. A name that had time to run out of people to say it.",
+		"So we're in {subzone}. I had expected more noise.",
+	},
+	["bdp.threat.w39.raid.001"] = {
+		"I can wait. This place was built for it.",
+		"There are empty cells here. I'd hate to assign you one.",
+	},
+	["bdp.victory.w39.raid.001"] = {
+		"Whatever chain there was on that one, it's off now. I'd like to think so.",
+		"Silence. Down here silence was the punishment, so I say something, anything, out loud.",
+		"Over. In all those years there must have been one good day to end it gently.",
+	},
+	["bdp.victory.w39.raid.002"] = {
+		"There. Sentence served.",
+		"Released, effective immediately.",
+	},
+	["bdp.victory.w39.raid.003"] = {
+		"waits for the echo to finish, out of something like courtesy.",
+		"works the stiffness out of {g:his|her} hands, finger by finger, listening into the dark.",
+	},
+	["bmh.attack.w39.high.001"] = {
+		"Hate me for this one!",
+		"Enough! Let go!",
+	},
+	["bmh.battle.w39.high.001"] = {
+		"I'd rather talk. Wouldn't you?",
+		"Listen to me! Please!",
+		"Nobody has to fall here! Nobody!",
+	},
+	["bmh.battle.w39.high.002"] = {
+		"If there's mending to be done here, it won't be done in the next minute.",
+		"Quickly, then. Quick is kinder.",
+	},
+	["bmh.battle.w39.high.003"] = {
+		"shows an open palm first. Only then the other hand.",
+		"says sorry out loud, and begins.",
+	},
+	["bmh.battle.w39.high.004"] = {
+		"Sick or well, that one doesn't get past me.",
+		"Pity I have. Patience, no.",
+	},
+	["bmh.encounter_end.w39.high.001"] = {
+		"{encounter} is down. Hats off, those who have one.",
+		"It's done. I'd hoped to feel better about it.",
+		"Enough now, {encounter}. Rest.",
+	},
+	["bmh.lowhp.w39.high.001"] = {
+		"I can't hold this! Friends!",
+		"Help me! I'm too proud to say it twice!",
+	},
+	["bmh.lowhp.w39.high.002"] = {
+		"Think of something plain. Bread. Good. Now move.",
+		"My thoughts are slipping. Keep the small ones: left foot, right foot, out of the way.",
+	},
+	["bmh.muse.w39.high.001"] = {
+		"On my street there was a man who no longer knew his daughter. She went on laying his place at table. I think of her, among these furbolgs.",
+		"One ailing mind in a house is a grief. When it's the whole house, who is left to notice?",
+		"Do the Blackmaw know that something is wrong with them? I can't decide which answer I'd rather hear.",
+	},
+	["bmh.muse.w39.high.002"] = {
+		"Perhaps there's a cure. Perhaps some patient soul will find it next year, and I'll have to remember that I got here first.",
+		"Somebody wiser would have come to the Blackmaw with herbs and a great deal of time. I came in a hurry.",
+	},
+	["bmh.muse.w39.high.003"] = {
+		"begins to say something hard about the furbolgs, and ends by saying only their name.",
+		"finds a low, even voice and keeps to it, the one people use in a house where someone is ill.",
+	},
+	["bmh.muse.w39.high.004"] = {
+		"Blackmaw Grove, Festering Grotto, Defiled Peak. Put in that order, the names tell how an illness went.",
+		"Somebody loved that peak before it was the Defiled Peak. I wonder what they called it.",
+		"When you're small, any grotto is a kingdom. And then someone had to name this one the Festering Grotto.",
+	},
+	["bmh.muse.w39.high.005"] = {
+		"These furbolgs could be reasoned with, once. Tell yourselves that now and then. I do.",
+		"If my mind ever goes like this, talk to me first. Promise me. Talk first.",
+	},
+	["bmh.muse.w39.high.006"] = {
+		"Festering Grotto. I'd like a word with whoever thought it sounded worth a visit.",
+		"I've touched nothing, and I'd like to wash all the same.",
+		"One rule for grottoes that fester: if it looks soft, leave it be.",
+	},
+	["bmh.muse.w39.high.007"] = {
+		"inspects both palms, then the backs of them, and isn't satisfied with either side.",
+		"tries to recall everything {g:he|she} has touched lately, and gives up early on purpose.",
+	},
+	["bmh.muse.w39.high.008"] = {
+		"I keep looking for someone to be angry with over the Blackmaw, and all I find is the sick.",
+		"A whole people forgot how to talk to its neighbors. I've known villages that managed it in perfect health.",
+	},
+	["bmh.subzone_enter.w39.high.001"] = {
+		"{subzone}. Go gently. Somebody may have been happy here, before.",
+		"So this is {subzone}. I'd pictured it worse, and I'm a little ashamed of that.",
+		"Take a proper look at {subzone}. One day a furbolg in his right mind may ask me what was left.",
+	},
+	["bmh.threat.w39.high.001"] = {
+		"I walked in here feeling sorry. Don't cure me of it.",
+		"Step back while I still have pity to spare.",
+	},
+	["bmh.victory.w39.high.001"] = {
+		"Putting down, people call it. As if there were a shelf for it.",
+		"Was that an illness, or only somebody in our way? I'll be carrying that question out with me.",
+		"This one I won't be telling at the inn.",
+	},
+	["bmh.victory.w39.high.002"] = {
+		"No trophies. Leave everything as it lies.",
+		"Say something kind, one of you. Anything. I've run dry.",
+	},
+	["bmh.victory.w39.high.003"] = {
+		"stays bent double, hands on thighs, until whatever it was has passed.",
+		"sets {g:his|her} sleeves straight, very carefully, and for longer than sleeves require.",
+	},
+	["dsi.attack.w39.raid.001"] = {
+		"Back to the water!",
+		"Off this shore!",
+	},
+	["dsi.battle.w39.raid.001"] = {
+		"Hold here! Hold!",
+		"Close up! No gaps!",
+	},
+	["dsi.battle.w39.raid.002"] = {
+		"Go and argue with the waves!",
+		"I hope you can swim!",
+	},
+	["dsi.battle.w39.raid.003"] = {
+		"Forgive the noise, whoever rests here.",
+		"Find the others first. Be brave second.",
+	},
+	["dsi.battle.w39.raid.004"] = {
+		"plants both feet where others have prayed, and holds.",
+		"shouts for the others, and doesn't wait for an answer.",
+	},
+	["dsi.encounter_end.w39.raid.001"] = {
+		"{encounter}: done! Back to your places!",
+		"It's over! Cheer while you run!",
+		"That's finished! Who stayed behind to hold?",
+	},
+	["dsi.lowhp.w39.raid.001"] = {
+		"Here! Over here! Quickly!",
+		"That one hurt! Holding!",
+		"Don't give up this spot, even if I drop!",
+	},
+	["dsi.muse.w39.raid.001"] = {
+		"People prayed here. Now we shout directions over it.",
+		"Holy ground, and all of us marching on it in step.",
+		"I hope the spirits here can tell haste from disrespect.",
+	},
+	["dsi.muse.w39.raid.002"] = {
+		"The trouble with islands is all that sea in the middle.",
+		"Whoever planned this war can't swim.",
+		"So much water to cross, for so little land.",
+	},
+	["dsi.muse.w39.raid.003"] = {
+		"Two armies want these islands. No one asked the islands.",
+		"When it's over, this place will be owed an apology.",
+	},
+	["dsi.muse.w39.raid.004"] = {
+		"Which way? No, the other left!",
+		"Who's holding? I want to hear a loud yes.",
+		"I shouted left and you all went left. Now I'm worried.",
+	},
+	["dsi.muse.w39.raid.005"] = {
+		"Save some running for the way back.",
+		"Stay close. Islands are good at losing people.",
+	},
+	["dsi.muse.w39.raid.006"] = {
+		"touches two fingers to the ground, then to {g:his|her} forehead.",
+		"murmurs an apology to the ground, and gets ready to run on it.",
+	},
+	["dsi.muse.w39.raid.007"] = {
+		"points one way, looks the other, and points there too.",
+		"tightens every strap twice, then goes looking for one more.",
+	},
+	["dsi.subzone_enter.w39.raid.001"] = {
+		"{subzone}! Who's on guard? Anyone?",
+		"{subzone}. Heads low, feet quick.",
+		"Everyone to {subzone}! Oh. We're there.",
+	},
+	["dsi.threat.w39.raid.001"] = {
+		"There's plenty of sea. Pick a direction.",
+		"Off these islands. I'll ask once.",
+	},
+	["dsi.victory.w39.raid.001"] = {
+		"Done! Now run!",
+		"Don't stand there admiring it! Move!",
+		"Good! Which way now?",
+	},
+	["dsi.victory.w39.raid.002"] = {
+		"We won that one. I still feel I should lower my voice.",
+		"A fight on holy ground. I won't boast of it.",
+	},
+	["dsi.victory.w39.raid.003"] = {
+		"straightens up, turns toward the noise, and goes.",
+		"stoops to smooth the trampled ground with one hand.",
+	},
+	["hys.attack.w39.raid.001"] = {
+		"For the mountain!",
+		"Forgive me this!",
+		"Let go of this place!",
+	},
+	["hys.battle.w39.raid.001"] = {
+		"I'm sorry. Let's begin.",
+		"This mountain has buried enough!",
+		"We came to help. Don't make it harder!",
+	},
+	["hys.battle.w39.raid.002"] = {
+		"All together, and mind my toes!",
+		"Spread out! Leave the mountain some room!",
+	},
+	["hys.battle.w39.raid.003"] = {
+		"Make it short. No other mercy is left to give.",
+		"Hands, do this. I'll grieve later.",
+	},
+	["hys.battle.w39.raid.004"] = {
+		"Forget the size of the mountain. Look in front.",
+		"Too high up to feel brave. Fight frightened, then.",
+	},
+	["hys.battle.w39.raid.005"] = {
+		"goes in without a shout, as one goes to a duty no one envies.",
+		"says one short word, possibly sorry, and closes in.",
+	},
+	["hys.encounter_end.w39.raid.001"] = {
+		"{encounter}. Let it be a rest, and not only an end.",
+		"It's done. I'd give up every song about it to have come sooner.",
+	},
+	["hys.encounter_end.w39.raid.002"] = {
+		"{encounter} is up and we're down. Let's be honest: we weren't ready.",
+		"All of us, flat on the ground. I'd love to blame the climb.",
+	},
+	["hys.lowhp.w39.raid.001"] = {
+		"Not this close to the top!",
+		"Cover me! I didn't climb all this way for nothing!",
+	},
+	["hys.lowhp.w39.raid.002"] = {
+		"Others held here with less. Hold.",
+		"So this is how it felt on these slopes. Stay up.",
+		"A little longer. The whole battle was that, once: a little longer.",
+	},
+	["hys.muse.w39.raid.001"] = {
+		"The keepers of this mountain were never our enemies. I repeat it so that my hands will know it too.",
+		"We came to save the very thing we're hurting. I've turned that sentence over the whole way up, and it has no better side.",
+		"They were guarding the wild before anyone thought to thank them. If I must raise a hand to them, let me at least not enjoy it.",
+	},
+	["hys.muse.w39.raid.002"] = {
+		"All these people, and the mountain makes crumbs of us on its tablecloth.",
+		"At the bottom we were an army. Up here we've started standing closer together.",
+	},
+	["hys.muse.w39.raid.003"] = {
+		"The dead of this mountain bought a little time with everything they had. It was enough. I hope someone told them.",
+		"Some of those who climbed Hyjal knew they were only there to slow the enemy down. They climbed.",
+		"I try to walk as though every patch of ground up here had been somebody's last.",
+	},
+	["hys.muse.w39.raid.004"] = {
+		"Dreambound. I can't work out whether that's a knot or a destination.",
+		"If there's a dream tied to this peak, I'd like to know whose it is, and whether the dreamer kicks.",
+	},
+	["hys.muse.w39.raid.005"] = {
+		"The Verdant Labyrinth. Stay where I can see you, I'll stay where you can see me, and we'll get lost in company.",
+		"Left at the green part, then right at the other green part. Is anyone writing this down?",
+	},
+	["hys.muse.w39.raid.006"] = {
+		"looks up, then farther up, and loses hold of what {g:he|she} was saying.",
+		"stands a little straighter than usual, as in a hall where the elders are seated.",
+	},
+	["hys.muse.w39.raid.007"] = {
+		"I volunteered for this. That's the worst part: there's no one to blame.",
+		"If the top of the world needs a hand, I suppose it's our turn.",
+	},
+	["hys.muse.w39.raid.008"] = {
+		"says a few words, too low to tell whether they are a prayer or an apology.",
+		"lays an open palm on the ground, and stands up with earth on it.",
+		"lets the others pass, and stays a moment longer with the mountain.",
+	},
+	["hys.muse.w39.raid.009"] = {
+		"I keep telling the others I'm fine. None of them has asked.",
+		"I'm more afraid of doing this badly than of dying of it. I should worry about that, too.",
+	},
+	["hys.muse.w39.raid.010"] = {
+		"checks the same buckle for the third time, finds it fastened, and looks almost disappointed.",
+		"offers something around from a pocket, finds no takers, and puts it away with dignity.",
+	},
+	["hys.muse.w39.raid.011"] = {
+		"If one of them looks at you as though it knows better, remember that it used to.",
+		"Whatever got into the keepers up here, it never asked their leave. Hold on to that when we're finished.",
+		"No trophies from this mountain. Agreed?",
+	},
+	["hys.subzone_enter.w39.raid.001"] = {
+		"{subzone}. I'd been saving something solemn to say, and it's gone.",
+		"This is {subzone}, then. I catch myself asking permission.",
+	},
+	["hys.subzone_enter.w39.raid.002"] = {
+		"lets the talk die away at the edge of {subzone}, and goes in after the silence.",
+		"stops so short on entering {subzone} that whoever is behind walks into {g:him|her}.",
+	},
+	["hys.threat.w39.raid.001"] = {
+		"It's a long way down. I know a short one.",
+		"My patience stayed behind on the climb. You get what's left.",
+		"There are graves on this mountain. Step lightly, or step back.",
+	},
+	["hys.victory.w39.raid.001"] = {
+		"It's over. I look around for the relief, and must have dropped it somewhere on the climb.",
+		"If that one kept watch over this mountain once, I hope the mountain remembers.",
+		"We put a stop to it. I had wanted so much to put it right.",
+	},
+	["hys.victory.w39.raid.002"] = {
+		"Done. Who's missing? If you're missing, speak up.",
+		"Good. Nobody sit down, or we'll never get up.",
+		"The mountain's where we left it. I'd say that went well.",
+	},
+	["hys.victory.w39.raid.003"] = {
+		"looks on the end of it without triumph, and turns away in silence.",
+		"goes around to the others: a word here, a hand on an arm there.",
+	},
+	["hys.victory.w39.raid.004"] = {
+		"Gently, now. This was home to more than us.",
+		"No cheering. Not for this.",
+	},
+	["shp.attack.w39.high.001"] = {
+		"Catalog that!",
+		"Keep that for your collection!",
+	},
+	["shp.battle.w39.high.001"] = {
+		"Careful, all this belongs to somebody!",
+		"Off the grass!",
+		"Put me down as hard to collect!",
+	},
+	["shp.battle.w39.high.002"] = {
+		"We may be watched. Try to be interesting.",
+		"Watch for tar. Tar takes no sides.",
+	},
+	["shp.battle.w39.high.003"] = {
+		"Whoever planned this place made no plans for me.",
+		"Marvel later. Feet first.",
+	},
+	["shp.battle.w39.high.004"] = {
+		"abandons good manners all at once.",
+		"picks a patch of ground, adopts it, and means to keep it.",
+	},
+	["shp.encounter_end.w39.high.001"] = {
+		"{encounter} is down. Does someone replace that, or do we leave a message?",
+		"Done. Now quickly, before the gardener notices.",
+		"So that was {encounter}. I had a speech ready, and I used it all up shouting.",
+	},
+	["shp.lowhp.w39.high.001"] = {
+		"I refuse to become a fossil.",
+		"Up. Nobody is putting me under glass with a date beneath.",
+	},
+	["shp.lowhp.w39.high.002"] = {
+		"grips one wrist to stop it shaking, and stays.",
+		"gives ground, jaw set, with a hand stretched out toward nothing in particular.",
+	},
+	["shp.muse.w39.high.001"] = {
+		"Verdant Plains, Crystalline Highlands, Botanical Grounds. Wild country doesn't get names like those. Gardens do.",
+		"I keep wanting to ask permission, and I don't know whom to ask. That's what unsettles me most in this garden.",
+		"Whoever laid all this out left no name that I've seen. Modest, perhaps, or certain that no guest would be bold enough to ask.",
+	},
+	["shp.muse.w39.high.002"] = {
+		"Does anyone else have the feeling of being measured?",
+		"Stand up straight. If we end up in a collection, I want a good label.",
+		"If I'm the specimen, kindly write down that I was polite.",
+	},
+	["shp.muse.w39.high.003"] = {
+		"I'd forgotten I could stop and simply look. It has been years. I was so busy being useful.",
+		"I used to draw enormous lizards on everything, and be told to draw something real. I'd like those people here now.",
+	},
+	["shp.muse.w39.high.004"] = {
+		"straightens one cuff, then the other, like a guest in a very tidy house.",
+		"goes on tiptoe for some distance before noticing, then walks normally with enormous care.",
+	},
+	["shp.muse.w39.high.005"] = {
+		"The Lost Tar Pits. How does anyone lose a tar pit? It's usually the other way round.",
+		"If I fall in the tar, pull first and laugh later.",
+	},
+	["shp.muse.w39.high.006"] = {
+		"Order is restful until you ask what becomes of whatever doesn't fit. I've never fitted anywhere for long.",
+		"I've pulled up my share of weeds and never asked them a thing. In here I'm not sure which side of the hand I'm on.",
+		"Out there, Un'Goro eats whatever stands still. In here someone has trimmed the edges. I can't say which frightens me more.",
+	},
+	["shp.muse.w39.high.007"] = {
+		"An old trapper swore to me this is a nursery. For what, he wouldn't say.",
+		"A botanist I know says it's no garden, it's a larder. She'd been having a difficult year.",
+	},
+	["shp.muse.w39.high.008"] = {
+		"goes still before something beautiful, and for once doesn't ask what is wrong with it.",
+		"holds a hand close to a crystal without touching it, as one does with a candle lit by somebody else.",
+	},
+	["shp.subzone_enter.w39.high.001"] = {
+		"walks into {subzone} with both elbows tucked in, like a guest among porcelain.",
+		"enters {subzone} slowly, forgetting for once to look where {g:he|she} is treading.",
+		"comes into {subzone}, looks up, looks down, and says something short in the language of {g:his|her} childhood.",
+	},
+	["shp.threat.w39.high.001"] = {
+		"Move, or be pruned.",
+		"Everything has its place here. I can find yours.",
+	},
+	["shp.victory.w39.high.001"] = {
+		"If we're somebody's experiment, I hope that was the right result.",
+		"I may have trampled a garden that isn't mine, and it bothers me more than the fight.",
+		"We win, and what do I worry about? The flowerbeds. I must be getting soft.",
+	},
+	["shp.victory.w39.high.002"] = {
+		"If the owner comes by: it was like that when we got here.",
+		"Now nobody lean on anything. We've disturbed enough.",
+	},
+	["shp.victory.w39.high.003"] = {
+		"That one may have had its place in the arrangement. Now there's a gap, and we made it.",
+		"So much to look at, and all I saw for a while was an enemy. What a waste of eyes.",
+	},
 ]==])

@@ -914,6 +914,10 @@ NS:RegisterContextTexts("race:orc", "enUS", "base_exploration", [==[
 		"{subzone} at last. The road was long; an orc complains about that only after sitting down.",
 		"{subzone}. Sore feet, steady breath. An orc arrives on time, or arrives angry.",
 	},
+	["race.orc.subzone_enter.w39.city.001"] = {
+		"{subzone}. A name should tell you who fought there or who ate there. I'll find out which.",
+		"We once had names for places we can't walk to anymore. I say this one properly. {subzone}.",
+	},
 ]==])
 
 NS:RegisterContextTexts("race:orc", "enUS", "base_social", [==[
