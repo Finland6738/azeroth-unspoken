@@ -343,7 +343,7 @@ T.run("testi senza regola e perimetro del controllo", function()
 	T.ok(Has(full, "orphanText", "orfano.1"), "testo per una frase che non esiste")
 	local scoped = Validator:Run({ packs = { "base_combat" } })
 	T.ok(not Has(scoped, "orphanText"), "la prova su un solo pacchetto non guarda gli orfani")
-	T.eq(scoped.stats.packs, 1, "un solo pacchetto"); T.eq(scoped.stats.phrases, 2064, "le 2064 frasi di combattimento (139 + 63 della W01 + 42 della W02 + 46 della W04 + 193 delle razze della W08 + 185 delle razze della W09 + 97 della W10 + 561 generiche della W12 + 467 vittorie generiche della W13 + 203 battute generiche di salute bassa della W14 + 68 minacce generiche della W15)")
+	T.eq(scoped.stats.packs, 1, "un solo pacchetto"); T.eq(scoped.stats.phrases, 2067, "le 2067 frasi di combattimento (3 di SKY-1 + 139 + 63 della W01 + 42 della W02 + 46 della W04 + 193 delle razze della W08 + 185 delle razze della W09 + 97 della W10 + 561 generiche della W12 + 467 vittorie generiche della W13 + 203 battute generiche di salute bassa della W14 + 68 minacce generiche della W15)")
 	-- gli errori di un pacchetto non compaiono nel controllo di un altro
 	local r = Validate({ registry = { ["s.1"] = Good() } })
 	T.ok(Has(r, "noText", "s.1"), "il pacchetto con l'errore lo vede")
@@ -356,11 +356,11 @@ T.run("il database di base non ha né errori né avvisi", function()
 	for _, id in ipairs(Engine.packOrder) do
 		if id:sub(1, 5) == "base_" or Engine.packs[id].region then table.insert(packs, id) end
 	end
-	T.eq(#packs, 69, "venti pacchetti di base (quindici di frasi, con il romanticismo attivo di R3, cornici, vocabolario, temi e regia #90, il mondo di R3, le emozioni di R4, le situazioni composte #100 e i monologhi #99) e quarantanove regionali (#101; quattro della fetta di prova, #102; otto della W01; tredici della W02; diciassette della W03; cinque della W04)")
+	T.eq(#packs, 70, "venti pacchetti di base (quindici di frasi, con il romanticismo attivo di R3, cornici, vocabolario, temi e regia #90, il mondo di R3, le emozioni di R4, le situazioni composte #100 e i monologhi #99) e cinquanta regionali (Zephras Isle di SKY-1; #101; quattro della fetta di prova, #102; otto della W01; tredici della W02; diciassette della W03; cinque della W04)")
 	local r = Validator:Run({ packs = packs })
 	Clean(r, "database di base")
 	-- the 8 monologues (#99) have no texts of their own: their 23 parts have two variants each
-	T.eq(r.stats.phrases, 47535, "47535 frasi (+ 11 della nemesi, N7; + 23 del compagno animale e del lutto, N8; + 53 della seconda parte di N9; + 583 della fetta di prova, #102; + 1006 della W01; + 1110 della W02; + 1081 della W03; + 1223 della W04; + 1335 della W05; + 1226 della W06; + 1121 della W07; + 1259 della W08; + 1121 della W09; + 1093 della W10; + 1287 della W11; + 1263 della W12; + 1122 della W13; + 1138 della W14; + 1196 della W15; + 1223 della W16; + 1271 della W17; + 1320 della W18; + 1330 della W19; + 1319 della W20; + 1227 della W21; + 1214 della W22; + 133 del romanticismo attivo, R3; + 1304 della W23; + 1298 della W24; + 1260 della W25; + 1197 della W26; + 1071 della W27; + 1315 della W28; + 1347 della W29; + 1327 della W30; + 1317 della W31; + 1337 della W32; + 1330 della W33; + 1188 della W34; + 1233 della W35; + 1167 della W36; + 1207 della W37; + 94 rifiuti dello stesso sesso, ADR 0062)"); T.ok(r.stats.variants >= 4 * (1266 - 8), "almeno due varianti IT e due EN per frase")
+	T.eq(r.stats.phrases, 47586, "47586 frasi (SKY-1: + 51) (+ 11 della nemesi, N7; + 23 del compagno animale e del lutto, N8; + 53 della seconda parte di N9; + 583 della fetta di prova, #102; + 1006 della W01; + 1110 della W02; + 1081 della W03; + 1223 della W04; + 1335 della W05; + 1226 della W06; + 1121 della W07; + 1259 della W08; + 1121 della W09; + 1093 della W10; + 1287 della W11; + 1263 della W12; + 1122 della W13; + 1138 della W14; + 1196 della W15; + 1223 della W16; + 1271 della W17; + 1320 della W18; + 1330 della W19; + 1319 della W20; + 1227 della W21; + 1214 della W22; + 133 del romanticismo attivo, R3; + 1304 della W23; + 1298 della W24; + 1260 della W25; + 1197 della W26; + 1071 della W27; + 1315 della W28; + 1347 della W29; + 1327 della W30; + 1317 della W31; + 1337 della W32; + 1330 della W33; + 1188 della W34; + 1233 della W35; + 1167 della W36; + 1207 della W37; + 94 rifiuti dello stesso sesso, ADR 0062)"); T.ok(r.stats.variants >= 4 * (1266 - 8), "almeno due varianti IT e due EN per frase")
 end)
 
 T.run("/au validate", function()
@@ -368,7 +368,7 @@ T.run("/au validate", function()
 	local cmd = SlashCmdList.AZEROTHUNSPOKEN
 	cmd("validate base_combat")
 	local out = table.concat(SENT, "\n")
-	T.ok(out:find("Validatore: frasi 2064, pacchetti 1,", 1, true), "riepilogo: " .. out)
+	T.ok(out:find("Validatore: frasi 2067, pacchetti 1,", 1, true), "riepilogo: " .. out)
 	T.ok(out:find("errori 0, avvisi 0", 1, true), "senza problemi")
 	T.ok(out:find("Nessun problema trovato.", 1, true), "messaggio finale")
 	SENT = {}

@@ -8,7 +8,7 @@
 -- La prova si fa in gioco con `/au place`, che mostra mapID e instanceID letti dal client (docs/G1_checklist.md).
 --
 -- Campi: tags (atmosfera e temi), mood (atmosfera principale, come NS:RegisterZoneMoods), continent (kalimdor |
--- eastern), faction (chi governa il luogo: Alliance | Horde; assente = conteso o neutrale), capital (true),
+-- eastern | zephras), region (the region whose folder holds the packs, if it is not the continent: ADR 0066), faction (chi governa il luogo: Alliance | Horde; assente = conteso o neutrale), capital (true),
 -- kind (solo istanze: party | raid | pvp | arena), area (C0, ADR 0048: the area whose regional packs are built while
 -- the character is in the zone; absent = the zone's own name in lower-case letters, "Elwynn Forest" -> "elwynnforest";
 -- a capital shares the area of the zone around it). Le frasi chiedono i tag con `place = { tags = { ... } }`.
@@ -67,6 +67,12 @@ NS:RegisterPlaces({
 		["Orgrimmar"] = { map = 1454, continent = "kalimdor", faction = "Horde", capital = true, area = "durotar", tags = { "capital", "orcish", "desert" } },
 		["Thunder Bluff"] = { map = 1456, continent = "kalimdor", faction = "Horde", capital = true, area = "mulgore", tags = { "capital", "tauren", "plains" } },
 		["Darnassus"] = { map = 1457, continent = "kalimdor", faction = "Alliance", capital = true, area = "teldrassil", tags = { "capital", "elven", "sacred" } },
+		-- SKY-1 (ADR 0066): the floating island of the Skyborne, levels 1-12, open to both factions (a sanctuary in the
+		-- sources; the client says it). It belongs to neither continent, so its `continent` is its own and `region` says
+		-- which folder holds its packs. Map number from the client tables of build 1.60.1, not checked in game. No mood:
+		-- none of those the lines know (plains, mountain, forest...) is true of an island in the sky. Its capital,
+		-- Valanaar, is a subzone (Data/Landmarks.lua).
+		["Zephras Isle"] = { map = 2521, continent = "zephras", region = "kalimdor", tags = { "elven", "wilds" } },
 	},
 	-- sottozone con un'atmosfera propria: le città neutrali e i porti (i tag si aggiungono a quelli della zona)
 	subzones = {

@@ -1363,12 +1363,13 @@ function Engine:ReadOwn(force)
 	if self.ownRead and not force then return self.own end
 	self.ownRead, self.own = true, nil
 	if not self.OWN_ONLY then return nil end
-	local function Second(fn)
+	local function Second(fn, read)
 		if type(fn) ~= "function" then return nil end
-		local ok, _, token = pcall(fn, "player")
+		local ok, name, token, id = pcall(fn, "player")
+		if ok and read then token = read(name, token, id) end
 		return ok and Token(token) or nil
 	end
-	local class, race = Second(rawget(_G, "UnitClass")), Second(rawget(_G, "UnitRace"))
+	local class, race = Second(rawget(_G, "UnitClass")), Second(rawget(_G, "UnitRace"), NS.Compat and NS.Compat.RaceToken)
 	if class or race then self.own = { class = class, race = race } end
 	return self.own
 end

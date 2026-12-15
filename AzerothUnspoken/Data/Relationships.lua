@@ -195,6 +195,7 @@ NS.Relationships:RegisterData({
 		races = {
 			NightElf = { gain = 0.75, forget = 0.5 },
 			Draenei = { gain = 0.75, forget = 0.5 },
+			Skyborne = { gain = 0.85, forget = 0.5 },
 			BloodElf = { gain = 0.85, forget = 0.6 },
 			Dwarf = { gain = 0.9, forget = 0.75 },
 		},
@@ -337,6 +338,7 @@ NS.Relationships:RegisterData({
 			Scourge = { { id = "cold_hands", en = "Cold-Hands", it = "Mani Fredde" }, { id = "night_owl", en = "Night-Owl", it = { "Nottambulo", "Nottambula" } } },
 			Tauren = { { id = "tall_grass", en = "Tall-Grass", it = "Erba Alta" }, { id = "long_stride", en = "Long-Stride", it = "Passo Lungo" } },
 			Troll = { { id = "loose_tide", en = "Loose-Tide", it = "Marea Sciolta" }, { id = "quick_grin", en = "Quick-Grin", it = "Sorriso Lesto" } },
+			Skyborne = { { id = "cloud_walker", en = "Cloud-Walker", it = "Camminanuvole" }, { id = "kite", en = "Kite", it = "Aquilone" } },
 			BloodElf = { { id = "gilded", en = "Gilded", it = { "Dorato", "Dorata" } } },
 			Draenei = { { id = "far_star", en = "Far-Star", it = "Stella Lontana" } },
 		},

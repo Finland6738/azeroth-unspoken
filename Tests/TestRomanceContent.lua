@@ -40,8 +40,8 @@ local function Pool(event, want)
 	return out
 end
 
-T.run("romance R3: 227 rules in base_romance, by event", function()
-	T.eq(Count(RULES), 227, "227 intentions (133 of R3, 94 same-sex refusals of ADR 0062)")
+T.run("romance R3: 231 rules in base_romance, by event", function()
+	T.eq(Count(RULES), 231, "231 intentions (133 of R3, 98 same-sex refusals of ADR 0062)")
 	local by = {}
 	for _, p in pairs(RULES) do by[Event(p)] = (by[Event(p)] or 0) + 1 end
 	T.eq(by.npcd_romance_welcome, 32, "32 welcomes")
@@ -50,7 +50,7 @@ T.run("romance R3: 227 rules in base_romance, by event", function()
 	T.eq(by.npcd_romance_jealous_open, 11, "11 jealous openings")
 	T.eq(by.romance_scene, 32, "32 scenes")
 	T.eq(by.romance_inner, 20, "20 thoughts")
-	T.eq(by.npcd_romance_samesex, 86, "86 same-sex refusals (ADR 0062)")
+	T.eq(by.npcd_romance_samesex, 90, "90 same-sex refusals (ADR 0062)")
 	T.eq(by.npcd_romance_samesex_insist, 8, "8 firmer ones")
 end)
 

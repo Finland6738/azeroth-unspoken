@@ -27,6 +27,7 @@ for name in harness.LUA_TESTS:
 SCRIPTS = (
     ("check_docs.py", [ROOT]),
     ("check_rules.py", []),
+    ("check_peoples.py", []),
     ("check_privacy.py", []),
     ("check_user_block.py", []),
     ("check_media.py", []),

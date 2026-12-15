@@ -2914,7 +2914,7 @@ AU:RegisterRegionalPack("tirisfalglades", {
 	["und.muse.w25.shadowcult.018"] = { event = "muse", speaker = "character", styles = { "ceremonial" },
 		tags = { "temperament:resolute", "solemn", "topic:religion" }, depth = { "natural", "literary" },
 		theme = "faith", motifs = {},
-		conditions = { zone = "Undercity", race = "Scourge" } },
+		conditions = { zone = "Undercity", race = "Scourge", ["not"] = { class = "PALADIN" } } },
 	["und.muse.w25.shadowcult.019"] = { event = "muse", speaker = "inner", styles = { "intimate", "everyday" },
 		tags = { "calm", "melancholy", "topic:death" }, depth = { "natural", "literary" },
 		theme = "mortality", motifs = {},

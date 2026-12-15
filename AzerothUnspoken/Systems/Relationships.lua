@@ -3329,7 +3329,7 @@ function R:PickNickname(npcID, rec)
 	end
 	if #pool == 0 then
 		local _, class = Compat.SafeCall("UnitClass", "player")
-		local _, race = Compat.SafeCall("UnitRace", "player")
+		local _, race = Compat:UnitRace("player")
 		for _, e in ipairs(type(class) == "string" and cn.classes[class] or EMPTY) do table.insert(pool, e) end
 		for _, e in ipairs(type(race) == "string" and cn.races[race] or EMPTY) do table.insert(pool, e) end
 		for _, e in ipairs(cn.any) do table.insert(pool, e) end
@@ -4471,7 +4471,7 @@ local function InteractionNPC()
 	if not id then return nil end
 	local name = Compat.SafeCall("UnitName", "npc")
 	-- N2 (#214): the race token, if the client gives it for this NPC (the temperament's race factor)
-	local _, race = Compat.SafeCall("UnitRace", "npc")
+	local _, race = Compat:UnitRace("npc")
 	if type(race) ~= "string" or Compat.IsSecret(race) or not race:match("^[A-Za-z]+$") or #race > R.RACE_LEN then race = nil end
 	-- N3 (#215): its sex and whether it is humanoid (romance), kept for the session only
 	local sex, humanoid = R.Kin("npc")

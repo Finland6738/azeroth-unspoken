@@ -1226,7 +1226,7 @@ NS:AddTexts("enUS", {
 		"Each tavern of the Alliance keeps its own version of where the king went. I've stopped collecting them: none of them has a happy last page.",
 	},
 	["faction.alliance.muse.w10.004"] = {
-		"In Stormwind Keep a boy sits under a crown too large for him, and soldiers of four peoples take orders in his name. Bolvar Fordragon carries the weight; the boy carries the name.",
+		"In Stormwind Keep a boy sits under a crown too large for him, and soldiers of five peoples take orders in his name. Bolvar Fordragon carries the weight; the boy carries the name.",
 		"On paper the Alliance answers to a child king and a tired regent. I hope Bolvar Fordragon gets one unbroken sleep a year, and that the boy gets to be a boy now and then.",
 	},
 	["faction.alliance.muse.w10.005"] = {
@@ -1315,8 +1315,8 @@ NS:AddTexts("enUS", {
 		"Every few years some kingdom slams the door on the Alliance and swears it's for good. The door's still on its hinges; the Alliance is mostly made of doors like that.",
 	},
 	["faction.alliance.muse.w10.026"] = {
-		"Once the Alliance was human crowns, with dwarves and elves along for the war. This one is stranger: a boy king, a dwarf king, a high priestess and an exiled tinker, and a great deal of correspondence.",
-		"The Horde has one Warchief. We have Stormwind's regent, Ironforge's king, Darnassus's priestess and Gnomeregan's tinker, and a courier who has never once had a day off.",
+		"Once the Alliance was human crowns, with dwarves and elves along for the war. This one is stranger: a boy king, a dwarf king, a high priestess, an exiled tinker, scholars from the sky, and a great deal of correspondence.",
+		"The Horde has one Warchief. We have Stormwind's regent, Ironforge's king, Darnassus's priestess, Gnomeregan's tinker and the scholars of Zephras, and a courier who has never once had a day off.",
 	},
 	["faction.alliance.muse.w10.027"] = {
 		"Every people of the Alliance keeps a ledger: who came when the gates fell, who sent a letter instead. None of the ledgers balance, and we march together anyway.",
@@ -1335,7 +1335,7 @@ NS:AddTexts("enUS", {
 		"Wars are won by heroes in the songs and by clerks in the ledgers. The Alliance has more songs than clerks, and it shows.",
 	},
 	["faction.alliance.muse.w10.031"] = {
-		"Humans ask the Light, elves ask Elune, dwarves dig after their makers and gnomes check the sums. At an Alliance burial we all bow our heads at the same moment.",
+		"Humans ask the Light, night elves ask Elune, dwarves dig after their makers and gnomes check the sums. At an Alliance burial we all bow our heads at the same moment.",
 		"The Alliance has no single creed and needs none. A paladin, a priestess of the moon and a dwarf with a lantern can stand at one grave and mean the same thing.",
 	},
 	["faction.alliance.muse.w10.032"] = {
@@ -1344,11 +1344,11 @@ NS:AddTexts("enUS", {
 	},
 	["faction.alliance.muse.w10.033"] = {
 		"The Alliance posts its people far from where they were born: dwarves in elven forests, elves on human roads, gnomes anywhere with a workbench. Homesickness is the one thing all of us share.",
-		"In every Alliance garrison someone misses a different home: a mountain, a forest, a city of gears, a field of wheat. Put them together and you have the whole Alliance, aching.",
+		"In every Alliance garrison someone misses home: a mountain, a forest, a city of gears, a field of wheat, an isle in the sky. Put them together and you have the whole Alliance, aching.",
 	},
 	["faction.alliance.muse.w10.034"] = {
 		"An Alliance supper: human bread, dwarven cheese, elven fruit, and a gnomish gadget that heats it all slightly too much.",
-		"Four peoples, one pot. Nobody likes the stew, everybody eats it, and that's the Alliance in a bowl.",
+		"Five peoples, one pot. Nobody likes the stew, everybody eats it, and that's the Alliance in a bowl.",
 	},
 	["faction.alliance.muse.w10.035"] = {
 		"Stormwind lines its gate with stone heroes who went through the Dark Portal and stayed on the other side. The Alliance carves statues for the people it cannot fetch home.",
@@ -1399,7 +1399,7 @@ NS:AddTexts("enUS", {
 		"The Alliance was never one people. It's a promise to stand together, and I mean to keep my end of it.",
 	},
 	["faction.horde.muse.w10.001"] = {
-		"Four peoples, four ways of praying, one tongue for giving orders. Orcish is the only thing the whole Horde shares, and even that each people pronounces its own way.",
+		"Five peoples, five ways of praying, one tongue for giving orders. Orcish is the only thing the whole Horde shares, and even that each people pronounces its own way.",
 		"Tauren rumble it, trolls drawl it, the Forsaken rasp it, orcs bark it. Somehow everyone in the Horde understands the orders.",
 		"In the Horde, Orcish is the common tongue and nobody's mother tongue but the orcs'. The others learned it the way you learn a road: by walking it in company.",
 	},
@@ -1467,7 +1467,7 @@ NS:AddTexts("enUS", {
 	},
 	["faction.horde.muse.w10.016"] = {
 		"The Scourge holds the north of Lordaeron, and the Lich King's will moves every corpse in it. The Horde has a hundred quarrels with the Alliance, and one with the dead that it cannot lose.",
-		"When the Plaguelands come up at a Horde fire, the voices drop. Orc, troll, tauren or Forsaken, nobody wants to end up in that army.",
+		"When the Plaguelands come up at a Horde fire, the voices drop. Whatever people you were born to, nobody wants to end up in that army.",
 		"The Alliance is a rival. The Scourge is an ending. The Horde knows the difference, even when its loudest voices forget it.",
 	},
 	["faction.horde.muse.w10.017"] = {
@@ -1517,9 +1517,9 @@ NS:AddTexts("enUS", {
 		"hums a few bars of a marching tune from some Horde camp, then stops short, as if caught at it.",
 	},
 	["faction.horde.muse.w10.028"] = {
-		"Orc, troll, tauren, Forsaken. Sounds like the start of a joke. It's the start of an army.",
-		"Four peoples who'd never have shared a road, and now they argue over whose turn it is to cook. That's the Horde.",
-		"One banner, four peoples, and no two of them agree on the right marching pace. Somehow the army still arrives.",
+		"Orc, troll, tauren, Forsaken, and now a Skyborne. Sounds like the start of a joke. It's the start of an army.",
+		"Five peoples who'd never have shared a road, and now they argue over whose turn it is to cook. That's the Horde.",
+		"One banner, five peoples, and no two of them agree on the right marching pace. Somehow the army still arrives.",
 	},
 	["faction.horde.muse.w10.029"] = {
 		"The Horde asks a lot. Then again, it gave a lot first: a home, a name, a place in the line.",
@@ -1535,7 +1535,7 @@ NS:AddTexts("enUS", {
 	},
 	["faction.horde.muse.w10.032"] = {
 		"Wind riders in Kalimdor, bats in Lordaeron. The Horde travels on whatever beasts its peoples have tamed, and nobody asks the beasts for their opinion.",
-		"Every people brought something of its own to the pact. The orcs brought wolves, the trolls raptors, the tauren kodo, the Forsaken bony horses and a long patience.",
+		"The first peoples of the pact each brought something of their own. The orcs brought wolves, the trolls raptors, the tauren kodo, the Forsaken bony horses and a long patience.",
 	},
 	["faction.horde.muse.w10.033"] = {
 		"Every people in the Horde was hunted, enslaved or cursed by somebody. Maybe that's what binds it: everyone here knows what it is to be cornered.",

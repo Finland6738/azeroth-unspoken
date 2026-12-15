@@ -134,3 +134,24 @@ T.run("#6: con l'identità segreta le frasi si compongono lo stesso, senza il be
 	SECRET_UNITS = {}
 	P.target = nil
 end)
+
+-- SKY-1 (ADR 0066): two race IDs and one token; the faction tells the two orders of the Skyborne apart
+T.run("the Skyborne: one token for both orders, whatever the client calls them", function()
+	local token = NS.Compat.RaceToken
+	T.eq(token("High Order Skyborne", "Skyborne", 95), "Skyborne", "the Alliance's")
+	T.eq(token("Windshaper Skyborne", "Skyborne", 96), "Skyborne", "the Horde's")
+	T.eq(token("Elf", "Elf", 95), "Skyborne", "by the race ID, if the token were another")
+	T.eq(token("Windshaper Skyborne", "WindshaperSkyborne", nil), "Skyborne", "by the name, without an ID")
+	T.eq(token("Night Elf", "NightElf", 4), "NightElf", "the other peoples keep theirs")
+	T.eq(token(nil, nil, nil), nil, "nothing known")
+	local race, faction, sex, locale, real = P.race, P.faction, P.sex, NS.db.locale, UnitRace
+	P.race, P.faction, P.sex, NS.db.locale = "Skyborne", "Horde", 3, "it"
+	UnitRace = function() return "Windshaper Skyborne", "Skyborne", 96 end
+	local ctx = NS:BuildContext()
+	T.eq(ctx.race, "Skyborne", "the token of the conditions")
+	T.eq(ctx.raceLocal, "elfa Skyborne", "the name agrees in Italian")
+	NS.db.locale = "en"
+	T.eq(NS:BuildContext().raceLocal, "Skyborne", "and stays Skyborne in English")
+	UnitRace = real
+	P.race, P.faction, P.sex, NS.db.locale = race, faction, sex, locale
+end)

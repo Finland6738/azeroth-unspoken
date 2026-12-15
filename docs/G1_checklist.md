@@ -2081,6 +2081,21 @@ Solo aspetto, clic e tasti; provato solo con il client finto.
 - **AC4.11 · Gli spicchi della ruota.** **Atteso:** righe sottili dal centro al bordo tra le emote; lo spicchio sotto il mouse è colorato per intero, proprio tra le sue due righe, con 4, 8 e 12 fette; l'emote
   che esegui ha un segno tondo per un momento e anche la volta dopo. **Segnala:** righe tutte orizzontali, uno spicchio girato male o tagliato.
 
+## SKY-1: gli Skyborne e Zephras Isle (issue #572)
+
+Serve un personaggio Skyborne nuovo (di una fazione qualsiasi), o una visita a Zephras Isle. Nessuno di questi dati è stato controllato in gioco da noi: mandali anche se va tutto bene.
+
+- **SKY1.1 · La razza.** Con uno Skyborne: `/run print(UnitRace("player"))`. **Atteso:** «High Order Skyborne» o «Windshaper Skyborne», poi `Skyborne`, poi 95 o 96. **Segnala:** i tre valori. Poi `/au packs`: razza
+  `skyborne` nella riga delle sole frasi del personaggio.
+- **SKY1.2 · La mappa.** Su Zephras Isle: `/run print(C_Map.GetBestMapForUnit("player"), GetRealZoneText(), GetSubZoneText(), IsInInstance())` e `/au place`. **Atteso:** 2521, «Zephras Isle», la sottozona, false; `/au place` dice continente
+  `zephras`, territorio santuario. Ripeti a Valanaar e agli Skydocks. **Segnala:** tutti i valori; con un client in italiano, i nomi italiani.
+- **SKY1.3 · Il pacchetto dell'isola.** `/au packs` sull'isola: `kalimdor/zephrasisle`. `/au speak` qualche volta. **Atteso:** ogni tanto una frase sull'isola; mai una che ti dica a Kalimdor, in mare o a casa altrove.
+- **SKY1.4 · La partenza.** Prendi l'aeronave per Alterac (Alleanza) o Mulgore (Orda). **Atteso:** `/au packs` mostra la nuova area; nessun errore Lua. **Segnala:** se sull'aeronave esce una frase su un volo.
+- **SKY1.5 · Chi hai davanti.** Prendi come bersaglio un giocatore Skyborne e un NPC dell'isola: `/au who`. **Atteso:** razza Skyborne per il giocatore; Donaal Downbreeze, nella locanda di Valanaar, è un locandiere. **Segnala:** l'ID dell'NPC (lo
+  mostra `/au who`), anche di Ayessa Dawnsinger, Elaadrin Evengale, Talaanis Shadowsong.
+- **SKY1.6 · Le capacità razziali.** Lancia Walk on Air, Read Leyline o Skysight fuori dal combattimento e in battaglia. **Atteso:** nessuna frase su una cura o una benedizione (nessuna razziale ha frasi sue).
+- **SKY1.7 · Le coppie nuove.** Con un paladino dei Reietti, uno sciamano nano, un sacerdote gnomo, un mago orco, uno stregone troll o un cacciatore umano, gioca dieci minuti. **Segnala:** ogni frase falsa per te, parola per parola.
+
 ## Modulo riassuntivo (copia e compila)
 
 ```
@@ -2250,6 +2265,7 @@ BD Bardo ............... colore ok? ___  /e da solo? ___  /s un clic per verso? 
 FX5 pausa .............. frase ferma? ___  stessa frase alla ripresa? ___  nulla in chat? ___  versi fermi? ___  dopo 10 minuti pulita? ___
 FX5 Bardo .............. pausa ferma la condivisione? ___  ritmo (s) ______  brano troppo lungo rifiutato? ___
 FX5 altro .............. testo lungo dall'inizio? ___  flirt: testo intero nel suggerimento? ___  canale non disponibile: automatico? ___  In chat <= 255? ___  testo a mano detto? ___
+SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zona/sottozona ______  continente zephras? ___  area? ___  ID degli NPC ______  frasi false? ______
 ```
 
 Grazie. Con questi risultati sistemo ciò che il client vero ha smentito, prima di scrivere i prossimi pezzi (schema dati, Narrative Director).

@@ -954,7 +954,7 @@ NS:RegisterContextTexts("class:warlock", "itIT", "base_classes", [==[
 		"Non porto armature. Porto conseguenze.",
 	},
 	["cls.warlock.muse.w06.050"] = {
-		"Guarda chi pratica quest'arte: umani, gnomi, orchi, Reietti. Diversi come più non si potrebbe, e ognuno di noi ha voluto la stessa cosa pericolosa.",
+		"Guarda chi pratica quest'arte: umani, gnomi, orchi, troll, Reietti. Diversi come più non si potrebbe, e ognuno di noi ha voluto la stessa cosa pericolosa.",
 		"Al mestiere non importa in che corpo si nasca, né se si nasca due volte. A tutti fa la stessa domanda.",
 	},
 	["cls.warlock.muse.w06.051"] = {
@@ -3699,7 +3699,7 @@ NS:RegisterContextTexts("class:warlock", "itIT", "base_classes", [==[
 	},
 	["cls.warlock.muse.w35.chalk.004"] = {
 		"rovescia la fodera di una tasca, e una nuvoletta bianca se ne va di gran fretta.",
-		"si lascia cinque ditate bianche sulla manica e le guarda male, quasi fossero di un estraneo.",
+		"si lascia una fila di ditate bianche sulla manica e le guarda male, quasi fossero di un estraneo.",
 	},
 	["cls.warlock.muse.w35.chalk.005"] = {
 		"Per un cerchio servono un piolo, uno spago e nessuna opinione. Sono le opinioni a farlo diventare un uovo.",
@@ -3904,7 +3904,7 @@ NS:RegisterContextTexts("class:warlock", "itIT", "base_classes", [==[
 	["cls.warlock.muse.w35.cinder.016"] = {
 		"fa ripassare alla sinistra una serie di figure con le dita, si incaglia alla quarta, e riparte dalla prima.",
 		"piega all'indietro un dito dopo l'altro, con la cautela di un violinista che accorda.",
-		"intreccia le dita, le rovescia in fuori, e accoglie con favore dieci piccoli scrocchi.",
+		"intreccia le dita, le rovescia in fuori, e accoglie con favore una serie di piccoli scrocchi.",
 	},
 	["cls.warlock.muse.w35.cinder.017"] = {
 		"si massaggia l'attaccatura della mandibola con due dita e prova una vocale, senza voce.",
@@ -5511,7 +5511,7 @@ NS:RegisterContextTexts("class:warlock", "itIT", "base_classes", [==[
 	},
 	["cls.warlock.muse.w35.heir.003"] = {
 		"Orchi, umani ed elfi della notte hanno tenuto insieme il fianco dell'Hyjal, dopo essersi ammazzati con impegno. La Legion fa quest'effetto sui vicini. Altri meriti non gliene trovo.",
-		"C'è voluta la fine del mondo per mettere tre popoli sulla stessa montagna. Chissà se basterebbe un'occasione più modesta.",
+		"C'è voluta la fine del mondo per mettere tanti popoli sulla stessa montagna. Chissà se basterebbe un'occasione più modesta.",
 	},
 	["cls.warlock.muse.w35.heir.004"] = {
 		"Guarda come la Legion è arrivata su Azeroth, ogni volta: qualcuno che stava già qui le ha aperto la strada, e contava su una ricompensa.",

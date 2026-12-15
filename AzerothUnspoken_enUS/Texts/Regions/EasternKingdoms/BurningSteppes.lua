@@ -460,7 +460,7 @@ AU:RegisterRegionalTexts("burningsteppes", "enUS", "eastern_burningsteppes", [==
 	},
 	["bst.a.muse.w10.009"] = {
 		"A night elf would see a dead forest here, a dwarf a ruined forge, a gnome a broken machine. The Alliance sends them all just the same.",
-		"Humans, dwarves, gnomes, night elves: every people of the Alliance has someone in this valley, a long way from anything they'd call home.",
+		"Humans, dwarves, gnomes, elves: every people of the Alliance has someone in this valley, a long way from anything they'd call home.",
 	},
 	["bst.a.npc_meet.w10.001"] = {
 		"A sentry with a scarf over the face and eyes fixed north. The Vigil keeps nobody who looks away.",
@@ -567,7 +567,7 @@ AU:RegisterRegionalTexts("burningsteppes", "enUS", "eastern_burningsteppes", [==
 		"Distances lie out here. The air wavers over the hot ground, and the mountain never seems to come any closer, however long I walk.",
 	},
 	["bst.h.muse.w10.008"] = {
-		"Orc, troll, tauren, Forsaken: this far from home the Horde stops counting who's who and starts counting heads.",
+		"Orc, troll, tauren, whoever: this far from home the Horde stops counting who's who and starts counting heads.",
 		"A camp this small can't afford the old quarrels between the Horde's peoples. Everyone holds a spear, or a ladle, or both.",
 	},
 	["bst.h.muse.w10.009"] = {

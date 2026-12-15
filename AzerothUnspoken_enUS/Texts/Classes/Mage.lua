@@ -4193,7 +4193,7 @@ NS:RegisterContextTexts("class:mage", "enUS", "base_classes", [==[
 		"holds out an empty palm as though to ask, looks at it, and turns the gesture into an offer.",
 	},
 	["cls.mage.muse.w37.favor.049"] = {
-		"stretches ten tired fingers, treats each thumb to a little warmth, and lets them all lie idle.",
+		"stretches every tired finger, treats each thumb to a little warmth, and lets them all lie idle.",
 		"warms the left hand with the right, then the right with the left, scrupulously fair about it.",
 	},
 	["cls.mage.muse.w37.figure.001"] = {

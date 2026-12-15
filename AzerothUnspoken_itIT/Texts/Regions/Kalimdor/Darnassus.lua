@@ -371,7 +371,7 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 		"Ho riso forte sulla terrazza. Un gufo se n'è andato.",
 	},
 	["dar.muse.w05.014"] = {
-		"I kaldorei: gli ultimi arrivati nell'Alleanza, e di gran lunga il popolo più vecchio che ci sia dentro.",
+		"I kaldorei: arrivati tardi nell'Alleanza, e di gran lunga il popolo più vecchio che ci sia dentro.",
 		"Stormwind firma trattati. Darnassus ricorda il mondo di prima, quando non c'era niente da firmare.",
 	},
 	["dar.muse.w05.015"] = {
@@ -1073,7 +1073,7 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 	},
 	["dar.muse.w23.bench.008"] = {
 		"I kaldorei si siedono come se volessero restare per una stagione. Io mi siedo come chi aspetta da un momento all'altro una chiamata.",
-		"Quando un elfo si siede, stare seduti è tutto lo scopo. Quando mi siedo io, è solo una pausa fra due altre faccende.",
+		"Quando un kaldorei si siede, stare seduti è tutto lo scopo. Quando mi siedo io, è solo una pausa fra due altre faccende.",
 	},
 	["dar.muse.w23.bench.009"] = {
 		"trova posto sull'erba per rammendare una cinghia sfilacciata, ago in mano, e continua ad alzare gli occhi come aspettandosi un rimprovero.",
@@ -2766,8 +2766,8 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 		"Darnassus: fatta per passeggiare, da gente che non è mai arrivata in ritardo in vita sua.",
 	},
 	["dar.muse.w23.quip.002"] = {
-		"«Non lontano», detto da un elfo, è un'unità di misura che sto ancora imparando a convertire.",
-		"Quando un kaldorei dice che non è lontano, aggiungi un'ora e un ponte.",
+		"«Non lontano», detto da un kaldorei, è un'unità di misura che sto ancora imparando a convertire.",
+		"Quando qualcuno qui dice che non è lontano, aggiungi un'ora e un ponte.",
 	},
 	["dar.muse.w23.quip.003"] = {
 		"Qui è tutto incantevole. Scambierei un po' di incanto con un cartello.",
@@ -3959,7 +3959,7 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 	},
 	["dar.npc_meet.w23.asker.008"] = {
 		"Non so bene perché i kaldorei chiedano aiuto a chi viene da fuori con tanta facilità. Forse ne hanno troppo pochi da risparmiare, con Ashenvale che se ne prende così tanti.",
-		"Un elfo che chiede aiuto a qualcuno come me. Dice molto di quanto siano tirate le loro forze, e sanno che me ne sono {g:accorto|accorta}.",
+		"Un kaldorei che chiede aiuto a qualcuno come me. Dice molto di quanto siano tirate le loro forze, e sanno che me ne sono {g:accorto|accorta}.",
 	},
 	["dar.npc_meet.w23.asker.009"] = {
 		"Prima che cominci: sarà una storia lunga? Lo chiedo solo per trovare qualcosa a cui appoggiarmi.",
@@ -4195,7 +4195,7 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 	},
 	["dar.npc_meet.w23.wares.007"] = {
 		"Fammi vedere quello che dura di più. Le cose, con me, soffrono.",
-		"Cos'hai per chi consuma gli stivali più in fretta di quanto un elfo consumi gli anni?",
+		"Cos'hai per chi consuma gli stivali più in fretta di quanto un kaldorei consumi gli anni?",
 	},
 	["dar.npc_meet.w23.wares.008"] = {
 		"Tra la merce, mezzo nascosta, una coppa d'argento antico lavorata con motivi che ho visto solo sulle pietre spezzate di Darkshore. Non è in vendita, mi dicono con dolcezza, e la ricoprono.",
@@ -4348,8 +4348,8 @@ AU:RegisterRegionalTexts("teldrassil", "itIT", "kalimdor_darnassus", [==[
 		"lascia l'affare alle spalle camminando senza fretta, e solo a metà strada si accorge che è la città a dettare il passo.",
 	},
 	["dar.quest_complete.w23.afterward.004"] = {
-		"I ringraziamenti sono finiti e io sono ancora lì ad annuire. Qualcuno dovrebbe insegnarmi come si chiude un discorso con un elfo.",
-		"Grazie ricevute, compenso in tasca, e sono io a non sapere come chiudere. I kaldorei smettono di parlare e basta. È un dono.",
+		"I ringraziamenti sono finiti e io sono ancora lì ad annuire. Qualcuno dovrebbe insegnarmi come si chiude un discorso con un kaldorei.",
+		"Grazie ricevute, compenso in tasca, e sono io a non sapere come chiudere. Qui la gente smette di parlare e basta. È un dono.",
 		"Ho salutato due volte. Dall'altra parte, nemmeno una parola, e la partita l'ha vinta il silenzio.",
 	},
 	["dar.quest_complete.w23.afterward.005"] = {

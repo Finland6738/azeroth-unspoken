@@ -284,7 +284,7 @@ def need_shares(path=None):
         if d["layer"] in by_value:
             by_value[d["layer"]][d["value"]] = by_value[d["layer"]].get(d["value"], 0) + d["need_random"]
     resident = sum(v for k, v in by_layer.items() if k != "place")
-    tokens = {r.lower(): r for r in ("Human", "Dwarf", "Gnome", "NightElf", "Orc", "Scourge", "Tauren", "Troll")}
+    tokens = {r.lower(): r for r in ("Human", "Dwarf", "Gnome", "NightElf", "Orc", "Scourge", "Skyborne", "Tauren", "Troll")}
     return {"classes": [(v.upper(), w) for v, w in sorted(by_value["class"].items())],
             "classShare": by_layer["class"] / resident,
             "races": [(tokens.get(v, v), w) for v, w in sorted(by_value["race"].items())],

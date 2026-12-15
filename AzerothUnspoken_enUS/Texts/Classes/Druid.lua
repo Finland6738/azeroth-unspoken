@@ -1315,7 +1315,7 @@ NS:RegisterContextTexts("class:druid", "enUS", "base_classes", [==[
 		"A stream wins every argument with a rock eventually. It simply never stops making its point.",
 	},
 	["cls.druid.muse.w07.042"] = {
-		"Two peoples learned this craft from the same teacher, the stories say, and neither of them got the lesson wrong. That ought to mean more than it does.",
+		"Different peoples learned this craft from the same teacher, the stories say, and none of them got the lesson wrong. That ought to mean more than it does.",
 		"Hoof or bare foot, the same teacher showed us the way, so the elders say. The forest never cared which of us was listening.",
 	},
 	["cls.druid.muse.w07.043"] = {

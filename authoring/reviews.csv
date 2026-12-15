@@ -35339,3 +35339,105 @@ id,intention_id,reviewer,verdict,note,date
 20261214T205432Z-84fe2737c3,cls.mage.muse.w37.tutor.048,owner,approved,"W37, approved by the wave session under the owner's rule of 2026-11-02",2026-12-14T20:54:32Z
 20261214T205432Z-b13a0e4fd3,cls.mage.muse.w37.tutor.050,owner,approved,"W37, approved by the wave session under the owner's rule of 2026-11-02",2026-12-14T20:54:32Z
 20261214T205432Z-b2bd6c34bf,cls.mage.muse.w37.tutor.045,owner,approved,"W37, approved by the wave session under the owner's rule of 2026-11-02",2026-12-14T20:54:32Z
+20261214T203232Z-002c4d2cc6,race.skyborne.lowhp.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-0ae870d772,race.skyborne.battle.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-21d4e958a6,race.skyborne.muse.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-293dd8c613,race.skyborne.victory.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-2ba13d8eb6,race.skyborne.quest_complete.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-2f4e27e4c2,zep.zone.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-33b4568643,zep.zone.sky1.002,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-3c30964b6d,race.skyborne.farewell.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-412fc81d25,race.skyborne.muse.sky1.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-460f1bda9c,race.skyborne.quest_complete.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-47ba1f4d58,zep.muse.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-4afbf68ec3,race.skyborne.muse.sky1.003,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-5ae739e5e2,race.skyborne.greet.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-5faa84e5fc,rom.samesex.duty.skyborne.f,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-600807afda,race.skyborne.lowhp.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-62af7b25b3,rom.samesex.duty.skyborne.m,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-653f0e4406,zep.subzone_enter.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-656025e32a,zep.muse.sky1.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-66f3c65ff7,race.skyborne.victory.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-7391ec51c1,zep.muse.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-73f81f358c,race.skyborne.muse.sky1.004,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-7a89a0a841,rom.samesex.child.skyborne.f,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-836a71e7b4,rom.samesex.duty.skyborne.m,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-852a0888cc,race.skyborne.muse.sky1.004,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-8b331d7b1f,zep.subzone_enter.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-8e17f6ee27,zep.muse.sky1.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-930ab219d1,race.skyborne.battle.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-9a3411cc57,zep.muse.sky1.003,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-a3ef902306,zep.zone.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-a49c9d44f1,race.skyborne.muse.sky1.005,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-ac2ce1b5a5,race.skyborne.muse.sky1.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-b3cfac3659,zep.zone.sky1.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-b963076472,race.skyborne.muse.sky1.005,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-c1bcf0f8f4,race.skyborne.greet.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-d6f6ce611f,zep.muse.sky1.002,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-dbd088ad37,rom.samesex.child.skyborne.m,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-e9bc039b9c,rom.samesex.duty.skyborne.f,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-ef71733461,race.skyborne.muse.sky1.001,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-f2c0c84d1e,rom.samesex.child.skyborne.m,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-f2e90510b3,race.skyborne.muse.sky1.002,ai-sky1,comment,,2026-12-14T20:32:32Z
+20261214T203232Z-f7a8aeaa28,race.skyborne.farewell.sky1.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T203232Z-f9a7516de9,rom.samesex.child.skyborne.f,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:32:32Z
+20261214T204919Z-074ef8afcd,cls.paladin.heal.sky1.forsaken.002,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-0866669315,cls.paladin.lowhp.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-09642b905c,cls.paladin.battle.sky1.forsaken.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-0a518b5380,cls.paladin.lowhp.sky1.forsaken.004,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-0a7b91f16f,cls.paladin.muse.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-0d46adbe61,cls.paladin.heal.sky1.forsaken.003,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-0eacc1c501,cls.paladin.battle.sky1.forsaken.005,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-1ad02358d4,cls.paladin.quest_complete.sky1.forsaken.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-1f3e740a72,cls.paladin.muse.sky1.forsaken.005,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-220b6afb8c,cls.paladin.battle.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-2436584611,cls.paladin.battle.sky1.forsaken.003,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-30865111f5,cls.paladin.lowhp.sky1.forsaken.004,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-386a73dc29,cls.paladin.battle.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-3bfddd2ced,cls.paladin.lowhp.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-3c431d4ab9,cls.paladin.muse.sky1.forsaken.008,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-3d0e352a36,cls.paladin.heal.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-3edeb4c28d,cls.paladin.muse.sky1.forsaken.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-44a0df5dc4,cls.paladin.muse.sky1.forsaken.006,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-47e95542d8,cls.paladin.victory.sky1.forsaken.003,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-4b7ce83f01,cls.paladin.lowhp.sky1.forsaken.005,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-4f041877ce,cls.paladin.heal.sky1.forsaken.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-5642e14b38,cls.paladin.battle.sky1.forsaken.002,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-5922048e84,cls.paladin.threat.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-5a084b6da2,cls.paladin.muse.sky1.forsaken.008,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-5ef1e393ad,cls.paladin.lowhp.sky1.forsaken.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-60671bb0f7,cls.paladin.muse.sky1.forsaken.003,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-643a3d93ae,cls.paladin.victory.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-6a000496a2,cls.paladin.victory.sky1.forsaken.002,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-6c702ff07c,cls.paladin.muse.sky1.forsaken.005,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-6cb9d152e8,cls.paladin.muse.sky1.forsaken.007,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-6cd8edc47e,cls.paladin.victory.sky1.forsaken.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-6ff94f113e,cls.paladin.quest_complete.sky1.forsaken.002,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-747ec842ba,cls.paladin.rezother.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-7abe2fc61a,cls.paladin.battle.sky1.forsaken.004,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-85da357b85,cls.paladin.muse.sky1.forsaken.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-8c2944f386,cls.paladin.quest_complete.sky1.forsaken.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-8d2b6e6cb0,cls.paladin.battle.sky1.forsaken.005,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-915319ed59,cls.paladin.lowhp.sky1.forsaken.003,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-9473ac8ce5,cls.paladin.muse.sky1.forsaken.007,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-9556cd0877,cls.paladin.muse.sky1.forsaken.004,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-96f581bb15,cls.paladin.muse.sky1.forsaken.002,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-970503fe05,cls.paladin.lowhp.sky1.forsaken.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-9c9017a46f,cls.paladin.quest_complete.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-9e4b939ba8,cls.paladin.lowhp.sky1.forsaken.006,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-a140b1ece7,cls.paladin.lowhp.sky1.forsaken.005,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-a4eed9e78a,cls.paladin.rezother.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-b3142a3fa5,cls.paladin.muse.sky1.forsaken.006,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-bedac62cdb,cls.paladin.muse.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-c74cc9bd27,cls.paladin.lowhp.sky1.forsaken.002,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-c885936190,cls.paladin.lowhp.sky1.forsaken.006,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-c9c374dec2,cls.paladin.battle.sky1.forsaken.003,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-d0746f0ff1,cls.paladin.heal.sky1.forsaken.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-d3f9adc800,cls.paladin.battle.sky1.forsaken.004,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-d413992442,cls.paladin.victory.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-e0c59f11d9,cls.paladin.threat.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-e354ed9615,cls.paladin.quest_complete.sky1.forsaken.001,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-f44b0efd91,cls.paladin.muse.sky1.forsaken.004,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-f90c2e63eb,cls.paladin.heal.sky1.forsaken.001,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z
+20261214T204919Z-fdb7752521,cls.paladin.quest_complete.sky1.forsaken.003,ai-sky1,comment,,2026-12-14T20:49:19Z
+20261214T204919Z-ff7a67f5ec,cls.paladin.victory.sky1.forsaken.002,owner,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02",2026-12-14T20:49:19Z

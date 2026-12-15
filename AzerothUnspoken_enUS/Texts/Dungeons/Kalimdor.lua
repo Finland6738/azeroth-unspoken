@@ -350,7 +350,7 @@ AU:RegisterRegionalTexts("kalimdor", "enUS", "kalimdor_dungeons", [==[
 	["drm.muse.w10.007"] = {
 		"All the way through Feralas for a ruin full of ogres. The view had better be worth it.",
 		"Eldre'Thalas. I'd heard of it in stories. The stories left out the ogres.",
-		"Mind the steps. They were built for elves, and the elves had longer legs and more patience.",
+		"Mind the steps. Whoever built them had longer legs and more patience.",
 	},
 	["drm.muse.w10.008"] = {
 		"This was a jewel of Azshara's empire, a city of scholars far from the capital. Distance saved it when the rest went under the sea.",

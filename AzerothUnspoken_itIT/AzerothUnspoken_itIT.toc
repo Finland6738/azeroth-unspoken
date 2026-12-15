@@ -50,6 +50,7 @@ Texts\Races\Orc.lua
 Texts\Races\Scourge.lua
 Texts\Races\Tauren.lua
 Texts\Races\Troll.lua
+Texts\Races\Skyborne.lua
 Texts\Continents\Kalimdor.lua
 Texts\Continents\EasternKingdoms.lua
 Texts\Dungeons\Kalimdor.lua
@@ -75,6 +76,7 @@ Texts\Regions\Kalimdor\Felwood.lua
 Texts\Regions\Kalimdor\UnGoroCrater.lua
 Texts\Regions\Kalimdor\Silithus.lua
 Texts\Regions\Kalimdor\Winterspring.lua
+Texts\Regions\Kalimdor\Zephras.lua
 Texts\Regions\EasternKingdoms\Elwynn.lua
 Texts\Regions\EasternKingdoms\Stormwind.lua
 Texts\Regions\EasternKingdoms\DunMorogh.lua

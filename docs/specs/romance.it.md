@@ -645,8 +645,8 @@ costruiva:
 - **Le frasi** (`rom.samesex.*`, pacchetto `base_romance`, voce dell'NPC, livello 1, condizioni `sex`, `disposition`,
   `other.temperament`, `other.role`, `other.race`): per sesso e livello (sconosciuto: `neutral` e sotto; conoscente;
   amico; grande amico e legame profondo), per temperamento in due gruppi di livello, per mestiere; il desiderio di
-  figli e il dovere del popolo per sesso, per ogni popolo vivo di Classic (`Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`,
-  `Troll`, `Tauren`; pesi 1 e 0,6), i Reietti (`Scourge`) con ragioni loro e mai figli; le frasi più ferme per sesso
+  figli e il dovere del popolo per sesso, per ogni popolo vivo (`Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`,
+  `Troll`, `Tauren`, `Skyborne`; pesi 1 e 0,6), i Reietti (`Scourge`) con ragioni loro e mai figli; le frasi più ferme per sesso
   (ogni livello, da amico in su, da conoscente in giù). Parole del mondo, nessuna etichetta moderna, mai un rimprovero
   (il test controlla le parole dei figli e le etichette nelle due lingue).
 - **Dati salvati.** `relationships.version` 11 (12 da FX-1); `R.CleanRomance` tiene `samesex`, `ss`, `sst` e `ssc`.

@@ -490,7 +490,7 @@ NS.db.disabledPacks.sstest_insist = true
 
 local PACK = "base_romance"
 local SS, INSIST = "npcd_romance_samesex", "npcd_romance_samesex_insist"
-local LIVING = { Human = true, Dwarf = true, NightElf = true, Gnome = true, Orc = true, Troll = true, Tauren = true }
+local LIVING = { Human = true, Dwarf = true, NightElf = true, Gnome = true, Orc = true, Troll = true, Tauren = true, Skyborne = true }
 local LEVELS = { stranger = "neutral", acq = "acquaintance", friend = "friend", close = "close" }
 
 local RULES = {}
@@ -543,7 +543,7 @@ T.run("same sex content: the pools, by sex and level, both languages", function(
 		local ev = p.event or p.events[1]
 		by[ev] = (by[ev] or 0) + 1
 	end
-	T.eq(by[SS], 86, "86 refusals")
+	T.eq(by[SS], 90, "90 refusals")
 	T.eq(by[INSIST], 8, "8 firmer refusals")
 	for id, p in pairs(RULES) do
 		local w = p.when or {}
@@ -588,7 +588,7 @@ T.run("same sex content: children only with a living people, never for the Forsa
 			end
 		end
 		if race then
-			T.ok(LIVING[race] or race == "Scourge", id .. ": a Classic playable people: " .. race)
+			T.ok(LIVING[race] or race == "Scourge", id .. ": a playable people of Forever: " .. race)
 			T.eq(p.event or p.events[1], SS, id .. ": the people's lines are ordinary refusals")
 			local key = race .. ":" .. w.sex
 			if race == "Scourge" then forsaken[w.sex] = (forsaken[w.sex] or 0) + 1

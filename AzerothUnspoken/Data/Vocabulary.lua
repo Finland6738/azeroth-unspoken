@@ -109,6 +109,8 @@ NS:RegisterPack({
 			{ when = { race = "Scourge" }, it = "Per la Dama Oscura!", en = "For the Dark Lady!" },
 			{ when = { race = "Tauren" }, it = "Per la Madre Terra!", en = "For the Earth Mother!" },
 			{ when = { race = "Troll" }, it = "I Lanciascura non si piegano!", en = "The Darkspear do not bow!" },
+			{ when = { race = "Skyborne" }, it = "Per Zephras e per chi ancora vi abita!", en = "For Zephras, and all who still live there!" },
+			{ when = { race = "Skyborne" }, it = "Vento alle spalle!", en = "Wind at our backs!" },
 			{ it = "Avanti, e senza voltarsi!", en = "Onward, and do not look back!" },
 		},
 		-- un nemico chiamato per ciò che è: "{foe}"
@@ -143,6 +145,7 @@ NS:RegisterPack({
 			{ when = { race = "Scourge" }, tags = { "topic:religion" }, it = "della Dama Oscura", en = "of the Dark Lady" },
 			{ when = { race = "Tauren" }, tags = { "topic:religion" }, it = "della Madre Terra", en = "of the Earth Mother" },
 			{ when = { race = "Troll" }, tags = { "topic:religion" }, it = "dei Loa", en = "of the loa" },
+			{ when = { race = "Skyborne" }, tags = { "topic:religion" }, it = "dei venti", en = "of the winds" },
 			{ when = { class = "SHAMAN" }, tags = { "topic:religion" }, it = "degli spiriti", en = "of the spirits" },
 			{ when = { class = "DRUID", race = "Tauren" }, tags = { "topic:religion" }, it = "della Madre Terra", en = "of the Earth Mother" },
 		},

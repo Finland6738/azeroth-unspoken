@@ -1093,4 +1093,20 @@ NS:AddTexts("itIT", {
 		"Tra una lezione e l'altra, allora, una risposta veloce: amo le donne, non gli uomini. Ora rifammelo vedere, più lento.",
 		"Ho addestrato cento allievi senza mai mescolare le cose, e poi è alle donne che va il mio cuore. Allenati sodo: terrò d'occhio i tuoi progressi.",
 	},
+	["rom.samesex.child.skyborne.f"] = {
+		"Le tue parole sono gentili, ma il mio cuore pende verso gli uomini, e solo verso di loro. Voglio un marito, e una figlia che corra con il vento nei capelli.",
+		"No, mia cara. Spero in un uomo accanto a cui invecchiare, e in un bambino a cui insegnare dov'è il bordo.",
+	},
+	["rom.samesex.child.skyborne.m"] = {
+		"Mi commuove, davvero. Ma ho sempre amato soltanto le donne. Voglio una moglie, e un figlio con cui far volare il primo aquilone.",
+		"No, amico mio. È una donna che spero di avere sotto il mio tetto, e un bambino che ci dorma mentre fuori passa il vento.",
+	},
+	["rom.samesex.duty.skyborne.f"] = {
+		"Il mio cuore va agli uomini, non alle donne. E siamo un popolo piccolo, arrivato da poco in mezzo a tanti. Qualcuno deve crescere i figli che ricorderanno Zephras.",
+		"Amo gli uomini, e con uno di loro voglio dei figli. Gli anziani custodiscono le cose antiche per chi verrà dopo. Qualcuno dovrà pur venire, dopo.",
+	},
+	["rom.samesex.duty.skyborne.m"] = {
+		"Sono le donne che amo. E il nostro è un popolo piccolo: ogni culla vuota, a Zephras, si nota. Io ne voglio riempire una.",
+		"Mi hanno cresciuto per tramandare: un attrezzo, un canto, un nome. Amo le donne, e voglio figli e figlie a cui lasciarli.",
+	},
 }, "base_romance")

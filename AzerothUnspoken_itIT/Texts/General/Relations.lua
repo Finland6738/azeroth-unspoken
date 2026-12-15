@@ -1109,7 +1109,7 @@ NS:AddTexts("itIT", {
 		"Certi alleati lo sono sulla carta. Con {other} l'alleanza vera l'ho vista nel fango, quando contava.",
 	},
 	["faction.alliance.relation_player.w10.004"] = {
-		"{other}! Gli elfi sono rimasti in disparte da tutti per diecimila anni. A questa persona sono bastate poche buone strade per entrare tra i miei amici.",
+		"{other}! Gli elfi della notte sono rimasti in disparte da tutti per diecimila anni. A questa persona sono bastate poche buone strade per entrare tra i miei amici.",
 		"Darnassus sembra molto più vicina, con un'amicizia come quella di {other} lassù.",
 	},
 	["faction.alliance.relation_player.w10.005"] = {
@@ -1142,7 +1142,7 @@ NS:AddTexts("itIT", {
 	["faction.horde.relation_npc.w10.001"] = {
 		"{other}. Una faccia conosciuta con i colori dell'Orda. Il patto è enorme; facce così lo rendono abbastanza piccolo da viverci.",
 		"Ah, ancora {other}. L'Orda è fatta di moltissimi sconosciuti. Aiuta conoscerne qualcuno per nome.",
-		"{other}. Questa persona la conosco. In un'Orda di quattro popoli, essere ricordati è già un modo di essere accolti.",
+		"{other}. Questa persona la conosco. In un'Orda di cinque popoli, essere ricordati è già un modo di essere accolti.",
 	},
 	["faction.horde.relation_player.w10.001"] = {
 		"{other}. L'Orda rende alleati gli sconosciuti per decreto; questa fiducia, invece, l'ho scelta io.",

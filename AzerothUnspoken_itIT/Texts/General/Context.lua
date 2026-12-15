@@ -521,8 +521,8 @@ NS:AddTexts("itIT", {
 	},
 	["faction.alliance.npc_meet.w10.001"] = {
 		"Il registro sul banco: lo scarabocchio pesante di un nano, la calligrafia minuta e ordinata di uno gnomo, la grafia lunga e svolazzante di un elfo. L'Alleanza, firmata a inchiostro.",
-		"Scorri il registro di qualunque locanda dell'Alleanza e troverai quattro popoli che dormono sotto lo stesso tetto e si lamentano dello stesso spiffero.",
-		"Una locanda, quattro modi di russare dietro le pareti. Qualcuno l'ha chiamato il coro più sincero dell'Alleanza.",
+		"Scorri il registro di qualunque locanda dell'Alleanza e troverai cinque popoli che dormono sotto lo stesso tetto e si lamentano dello stesso spiffero.",
+		"Una locanda, cinque modi di russare dietro le pareti. Qualcuno l'ha chiamato il coro più sincero dell'Alleanza.",
 	},
 	["faction.alliance.npc_meet.w10.002"] = {
 		"Una stanza, un pasto caldo e le notizie dai fronti, nell'ordine in cui arrivano.",
@@ -603,7 +603,7 @@ NS:AddTexts("itIT", {
 	},
 	["faction.alliance.npc_meet.w10.020"] = {
 		"Monete coniate dai nani, contate dagli gnomi, spese dagli umani e guardate dagli elfi con educato stupore. Tutta l'economia dell'Alleanza in un solo caveau.",
-		"Ogni banca dell'Alleanza custodisce tesori di quattro popoli, e ognuno di quei popoli pensa che gli altri contino male.",
+		"Ogni banca dell'Alleanza custodisce tesori di cinque popoli, e ognuno di quei popoli pensa che gli altri contino male.",
 		"Risparmi chiusi dietro serrature dei nani, annotati da una mano gnomesca. Se mai l'Alleanza cadesse, il caveau sarebbe l'ultima cosa a restare in piedi.",
 	},
 	["faction.alliance.npc_meet.w10.021"] = {
@@ -711,7 +711,7 @@ NS:AddTexts("itIT", {
 	["faction.horde.npc_meet.w10.018"] = {
 		"Thrall. Un Capoguerra cresciuto fra i nemici, che ha scelto comunque la pace ovunque potesse trovarla. Davanti a lui l'Orda sta in piedi in un altro modo; anch'io.",
 		"Il Capoguerra in persona. Orchi, tauren, troll e Reietti rispondono tutti a quest'unica voce. Deve pesare più di qualunque martello.",
-		"Thrall, figlio di Durotan. Porta il Doomhammer, e con esso tutti e quattro i popoli dell'Orda. Faccio economia di parole.",
+		"Thrall, figlio di Durotan. Porta il Doomhammer, e con esso tutti i popoli dell'Orda. Faccio economia di parole.",
 	},
 	["faction.horde.npc_meet.w10.019"] = {
 		"Cairne Bloodhoof. Il più vecchio amico dell'Orda a Kalimdor, e la sua voce più calma. Davanti a lui mi accorgo di non avere niente di urgente da dire.",

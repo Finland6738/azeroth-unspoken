@@ -125,7 +125,9 @@ Risks of M7:
 
 | Step | What | Model / effort |
 |---|---|---|
-| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter), released in 0.3.6 on 2026-12-14, and W37 (the mage). Next: release 0.3.7, then W38, the shaman (the first row of `docs/content/WAVES.md`) | as each wave says |
+| **SKY-1 The Skyborne and the new combinations** | Race, names, Zephras Isle, need model, audit of the lines already written, one table of peoples with its check ([ADR 0066](docs/adr/0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md), #572). Done on 2026-12-14; it ships with W37 in 0.3.7. In-game checks: `docs/G1_checklist.md`, SKY1 | Opus, medium |
+| **SKY-2 The voice of the Skyborne (wave W38)** | The next wave after W37, first row of `docs/content/WAVES.md`: the race, Zephras Isle for both factions, in 0.3.8. Then the shaman. It may also bring the culture of origin `skyborne`, with a verse for the owner's review (#572) | as each wave |
+| **Waves W36–W45** | One wave per session, in the order of `docs/content/WAVES.md`; after each wave its release, with the number of the wave (W36 is 0.3.6). Done: W36 (the hunter), released in 0.3.6 on 2026-12-14, and W37 (the mage). Next: release 0.3.7, then W38, the Skyborne (SKY-2, the first row of `docs/content/WAVES.md`), then the shaman | as each wave says |
 
 #### M9 New ideas and content 2
 

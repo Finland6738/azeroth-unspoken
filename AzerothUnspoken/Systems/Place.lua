@@ -22,6 +22,7 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 ---@field mapID? integer uiMapID (C_Map.GetBestMapForUnit)
 ---@field mapName? string nome della mappa (C_Map.GetMapInfo)
 ---@field continent? string kalimdor | eastern | ...
+---@field region? string the region whose folder holds the packs of the zone, when it is not the continent (SKY-1, ADR 0066)
 ---@field area? string the area of the zone (C0, ADR 0048): the unit the regional packs are built and dropped by
 ---@field tags table<string, boolean> atmosfera e temi (zona, sottozona e istanza insieme)
 ---@field mood? string atmosfera principale (come ctx.mood)
@@ -141,6 +142,7 @@ local function CleanEntry(e)
 	out.capital = e.capital == true or nil
 	if out.capital then out.tags.capital = true; Place.TAGS.capital = true end
 	if type(e.continent) == "string" then out.continent = e.continent end
+	if type(e.region) == "string" then out.region = e.region end
 	if type(e.area) == "string" then out.area = Place.AreaKey(e.area) end
 	if e.kind == "party" or e.kind == "raid" or e.kind == "pvp" or e.kind == "arena" or e.kind == "scenario" then
 		out.kind = e.kind
@@ -366,6 +368,7 @@ function Place:Read(ctx)
 	if entry then
 		for t in pairs(entry.tags) do p.tags[t] = true end
 		p.continent = p.continent or entry.continent
+		p.region = entry.region
 		p.area = entry.area
 		p.capital = entry.capital
 		p.faction = entry.faction

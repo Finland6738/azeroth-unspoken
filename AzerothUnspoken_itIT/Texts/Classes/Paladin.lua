@@ -62,7 +62,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	},
 	["cls.paladin.attack.002"] = {
 		"Nel buio, e restaci!",
-		"La Luce ti trova, cosa morta. Ti troverà sempre.",
+		"La Luce ti trova, ovunque strisci. Ti troverà sempre.",
 	},
 	["cls.paladin.attack.003"] = {
 		"Giù il martello!",
@@ -730,7 +730,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 		"Salute. Non badare al bagliore: è quasi del tutto innocuo.",
 	},
 	["cls.paladin.heal.w07.001"] = {
-		"La Luce lavora sotto l'armatura, dove io non arrivo, e scalda i lividi a uno a uno.",
+		"La Luce lavora sotto l'armatura, dove io non arrivo, e cura i lividi a uno a uno.",
 		"Nessuna fibbia la ferma. La Luce scivola sotto l'armatura e trova ogni livido che non avevo contato.",
 		"Per questo non devo slacciare nemmeno una cinghia. La Luce entra sotto l'armatura come se conoscesse la strada.",
 	},
@@ -785,7 +785,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	},
 	["cls.paladin.heal.w07.013"] = {
 		"Certi giorni mi chiedo se la Luce risponda a me o solo all'abitudine di chiedere. Il taglio si chiude comunque.",
-		"Se sia grazia o solo esercizio, non sempre lo capisco. Il sangue si ferma, e ho smesso di aver bisogno di saperlo.",
+		"Se sia grazia o solo esercizio, non sempre lo capisco. La ferita si chiude, e ho smesso di aver bisogno di saperlo.",
 	},
 	["cls.paladin.heal.w07.014"] = {
 		"Il giuramento dice di proteggere chi non si regge in piedi. In questo momento sono io, e il giuramento non fa eccezioni.",
@@ -966,7 +966,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 		"Ogni ferita che chiudo è una che dovrà riaprire. Posso andare avanti più a lungo del mio avversario.",
 	},
 	["cls.paladin.heal.w07.056"] = {
-		"Non pretendo di capire la Luce. So che risponde quando sanguino, e per un soldato è fede sufficiente.",
+		"Non pretendo di capire la Luce. So che risponde quando ho una ferita, e per un soldato è fede sufficiente.",
 		"I sacerdoti possono discutere su cosa sia la Luce. In mezzo a uno scontro, è ciò che chiude il taglio.",
 	},
 	["cls.paladin.heal.w07.057"] = {
@@ -1237,7 +1237,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	["cls.paladin.lowhp.w07.006"] = {
 		"Luce, non ho finito. E nemmeno tu.",
 		"Tienimi, Luce. Io tengo te.",
-		"Luce, un po' di calore, se puoi. Io non ne ho più molto da dare.",
+		"Luce, un po' di forza, se puoi. Io non ne ho più molta da dare.",
 	},
 	["cls.paladin.lowhp.w07.007"] = {
 		"Il cuore mi batte nelle orecchie e in bocca sento il ferro. Va bene. Il corpo si lamenta, il giuramento no.",
@@ -1259,7 +1259,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	},
 	["cls.paladin.lowhp.w07.011"] = {
 		"Silenzio, là dentro. Troppo. Luce? Luce. Eccoti.",
-		"Per un battito non lo trovo, quel calore. Poi c'è, come una mano che trova il corrimano al buio.",
+		"Per un battito non la trovo, la Luce. Poi c'è, come una mano che trova il corrimano al buio.",
 	},
 	["cls.paladin.lowhp.w07.012"] = {
 		"Hai fatto sanguinare un paladino. Adesso vedrai quanto costa.",
@@ -1319,7 +1319,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 		"si ferma, sfiora con due dita il centro del pettorale e riparte, come se avesse saldato un piccolo conto.",
 	},
 	["cls.paladin.muse.w07.006"] = {
-		"La Luce non spinge mai. Aspetta come una forgia coperta di cenere, calda ogni volta che ci torno, senza mai trascinarmici.",
+		"La Luce non spinge mai. Aspetta come una forgia coperta di cenere, pronta ogni volta che ci torno, senza mai trascinarmici.",
 		"Nella Luce non c'è niente che mi forzi la mano. Resta solo accesa, e il cammino lo lascia a me.",
 	},
 	["cls.paladin.muse.w07.007"] = {
@@ -1813,7 +1813,7 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	},
 	["cls.paladin.rezother.w07.004"] = {
 		"Su. Morire non ti esonera dal resto del cammino.",
-		"Eccoti qua. La morte è una pessima compagnia comunque: dicono che non parli mai.",
+		"Eccoti qua. La morte è una pessima compagnia comunque: non parla mai.",
 	},
 	["cls.paladin.rezother.w07.005"] = {
 		"Non chiedo mai dove fossero. Non sono {g:sicuro|sicura} che la Luce vorrebbe farmelo sapere.",
@@ -2060,5 +2060,125 @@ NS:RegisterContextTexts("class:paladin", "itIT", "base_classes", [==[
 	["cls.paladin.victory.w07.044"] = {
 		"espira piano tra i denti stretti e scioglie la rigidità del braccio armato.",
 		"scuote il braccio armato e saggia la spalla con un cerchio prudente.",
+	},
+	["cls.paladin.battle.sky1.forsaken.001"] = {
+		"La Luce brucia anche me. La differenza è che io ci ho fatto l'abitudine!",
+		"Prima tu. Io ho già dato!",
+	},
+	["cls.paladin.battle.sky1.forsaken.002"] = {
+		"Ho giurato, e la tomba non mi ha liberato dal giuramento!",
+		"La morte sì, l'ho avuta. Il congedo no!",
+	},
+	["cls.paladin.battle.sky1.forsaken.003"] = {
+		"Quando la chiamerò farà male. Succede sempre. La chiamo lo stesso.",
+		"Il martello è freddo, le mie mani sono fredde, e la Luce no.",
+	},
+	["cls.paladin.battle.sky1.forsaken.004"] = {
+		"Sì, {g:un paladino non morto|una paladina non morta}. Ridi adesso, che dopo non hai tempo.",
+		"Ti stupisce? Ha stupito anche i sacerdoti.",
+	},
+	["cls.paladin.battle.sky1.forsaken.005"] = {
+		"alza lo scudo con dita grigie, e la Luce vi sale sibilando.",
+		"si rimette la mascella al suo posto, e lo scudo dove serve.",
+	},
+	["cls.paladin.heal.sky1.forsaken.001"] = {
+		"Guarisce come un marchio a fuoco. Non mi muovo e lascio fare.",
+		"La ferita si chiude, e tutto il resto protesta. In fondo è uno scambio onesto.",
+	},
+	["cls.paladin.heal.sky1.forsaken.002"] = {
+		"Ahi. Grazie. Ahi.",
+		"I punti di sutura non brillano, e non bruciano nemmeno così.",
+	},
+	["cls.paladin.heal.sky1.forsaken.003"] = {
+		"chiama la Luce su di sé e resta in piedi, ben dritto di schiena, finché non è finita.",
+		"chiude una mano sullo squarcio, e fra le dita sale un filo di fumo pallido.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.001"] = {
+		"Conosco questa strada. Sono {g:arrivato|arrivata} fino in fondo. Oggi non è il giorno di tornarci.",
+		"Non di nuovo. Una volta è bastata.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.002"] = {
+		"Ho visto di peggio. Ho visto il mio funerale.",
+		"Piano. Qualche pezzo è ancora quello originale.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.003"] = {
+		"Luce, con me te la sei già presa comoda una volta. Adesso dammene un po'.",
+		"Luce, brucia quello che vuoi, ma tienimi in piedi.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.004"] = {
+		"Il giuramento diceva fino alla morte. Nessuno ha scritto che cosa veniva dopo. E allora si continua.",
+		"Qualcosa si è allentato, e lo scudo è ancora alto. È lo scudo che conta.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.005"] = {
+		"si appoggia al martello, con il viso grigio, in silenzio, e non cade.",
+		"guarda il danno come si guarda un cancello rotto, e ci si rimette davanti.",
+	},
+	["cls.paladin.lowhp.sky1.forsaken.006"] = {
+		"Una buona preghiera, o un buon ago. Quello che arriva prima.",
+		"Il fianco sinistro non lo sento. Non ricordo nemmeno l'ultima volta che l'ho sentito.",
+	},
+	["cls.paladin.muse.sky1.forsaken.001"] = {
+		"Dicevano che la Luce non avrebbe mai risposto a una cosa come me. Risponde. Solo, non lo fa con dolcezza.",
+		"Ogni preghiera mi costa un po' di fumo. Lo prendo come prova che qualcuno ascolta.",
+	},
+	["cls.paladin.muse.sky1.forsaken.002"] = {
+		"Il giuramento è l'unica cosa mia che non si è guastata.",
+		"Di prima mi è rimasto poco. Un nome, un modo di tenere il martello, e l'abitudine di mettermi davanti agli altri.",
+	},
+	["cls.paladin.muse.sky1.forsaken.003"] = {
+		"L'armatura la lucido ogni settimana. Con la faccia ci ho rinunciato.",
+		"La gente sente dire «paladino» e ne cerca uno alle mie spalle.",
+	},
+	["cls.paladin.muse.sky1.forsaken.004"] = {
+		"Anche Arthas portava questa stessa Luce, e l'ha posata. Certe notti non mi serve altra predica.",
+		"A farci così è stato un paladino che si è spezzato. Vorrei che uno di noi fosse un paladino che non l'ha fatto.",
+	},
+	["cls.paladin.muse.sky1.forsaken.005"] = {
+		"Gli speziali dicono che è dolore sprecato. I sacerdoti dicono che mi passerà. Io dico che è il dovere di oggi, e poi quello di domani.",
+		"A Undercity nessuno mi chiede perché mi inginocchio. Mi girano intorno e basta, che è quasi una cortesia.",
+	},
+	["cls.paladin.muse.sky1.forsaken.006"] = {
+		"china il capo per una breve preghiera, e aspetta che il bruciore passi prima di rialzarlo.",
+		"rigira fra le mani grigie un libram ammaccato, e rilegge la stessa pagina.",
+	},
+	["cls.paladin.muse.sky1.forsaken.007"] = {
+		"Gli altri paladini promettono di servire fino alla morte. Io ho dovuto chiedere una formula nuova.",
+		"Una volta temevo di morire senza meritarmelo. Adesso mi resta da pensare soltanto al merito.",
+	},
+	["cls.paladin.muse.sky1.forsaken.008"] = {
+		"I vivi vanno protetti. E anche noialtri. Prima di alzare lo scudo non chiedo chi ho dietro.",
+		"Con le mani fredde la misericordia è più difficile. Ci riesco lo stesso.",
+	},
+	["cls.paladin.quest_complete.sky1.forsaken.001"] = {
+		"Fatto. Racconta pure che la promessa l'ha mantenuta {g:un paladino non morto|una paladina non morta}. Ci penseranno per settimane.",
+		"Finito. Non servono ringraziamenti: basta un passo indietro per l'odore.",
+	},
+	["cls.paladin.quest_complete.sky1.forsaken.002"] = {
+		"Un'altra promessa mantenuta. Pesano come quando ero in vita.",
+		"Una buona azione vale lo stesso, di chiunque siano le ossa che hanno fatto la strada.",
+	},
+	["cls.paladin.quest_complete.sky1.forsaken.003"] = {
+		"sente dire che il lavoro è finito, annuisce una volta, e sta già cercando la prossima cosa storta.",
+		"accoglie i ringraziamenti con un inchino rigido e un lieve scricchiolio.",
+	},
+	["cls.paladin.rezother.sky1.forsaken.001"] = {
+		"Torna, su. A te piacerà più che a me.",
+		"In piedi, e nemmeno freddo. Non hai idea della tua fortuna.",
+	},
+	["cls.paladin.threat.sky1.forsaken.001"] = {
+		"Guarda me! Faccio più paura, e ti sto più vicino!",
+		"Da questa parte! Non mi spaventi: il mio cadavere l'ho già conosciuto!",
+	},
+	["cls.paladin.victory.sky1.forsaken.001"] = {
+		"Resta giù. Te lo dice chi non l'ha fatto.",
+		"Riposa. Riposa sul serio. Dicono che sia bellissimo.",
+	},
+	["cls.paladin.victory.sky1.forsaken.002"] = {
+		"La Luce si spegne nel martello, e il dolore con lei. Mi manca di più la Luce.",
+		"È tornato il silenzio. Le mani mi fumano ancora un po'. Lo prendo per un amen.",
+	},
+	["cls.paladin.victory.sky1.forsaken.003"] = {
+		"resta a capo chino davanti a chi è caduto, come chi di quella strada sa qualcosa.",
+		"pulisce il martello, e si scuote dalle dita l'ultima Luce come acqua bollente.",
 	},
 ]==])

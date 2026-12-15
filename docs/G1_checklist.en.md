@@ -990,6 +990,21 @@ Only looks, clicks and keys; tried with the mock client only.
 - **AC4.11 · The slices of the wheel.** **Expect:** thin lines from the centre to the edge between the emotes; the whole slice under the mouse is coloured, exactly between its two lines, with 4, 8 and 12 slices; the emote
   you play has a round mark for a moment and the next time too. **Report:** lines all horizontal, a coloured slice that is turned the wrong way or cut.
 
+## SKY-1: the Skyborne and Zephras Isle (issue #572)
+
+You need a new Skyborne character (either faction), or a visit to Zephras Isle. None of these facts was checked in game by us: send them even when all is well.
+
+- **SKY1.1 · The race.** On a Skyborne: `/run print(UnitRace("player"))`. **Expect:** "High Order Skyborne" or "Windshaper Skyborne", then `Skyborne`, then 95 or 96. **Report:** the three values. Then `/au packs`:
+  race `skyborne` in the line of the lines of the character only.
+- **SKY1.2 · The map.** On Zephras Isle: `/run print(C_Map.GetBestMapForUnit("player"), GetRealZoneText(), GetSubZoneText(), IsInInstance())` and `/au place`. **Expect:** 2521, "Zephras Isle", the subzone, false; `/au place` says continent
+  `zephras`, territory sanctuary. Repeat in Valanaar and at the Skydocks. **Report:** every value; on a client in Italian, the Italian names.
+- **SKY1.3 · The pack of the isle.** `/au packs` on the isle: `kalimdor/zephrasisle`. `/au speak` a few times. **Expect:** now and then a line about the isle; never one that says you are in Kalimdor, at sea or at home elsewhere.
+- **SKY1.4 · Leaving.** Take the skycutter to Alterac (Alliance) or Mulgore (Horde). **Expect:** `/au packs` shows the new area; no Lua error. **Report:** if a line about a flight comes out on the skycutter.
+- **SKY1.5 · Someone else.** Target a Skyborne player and an NPC of the isle: `/au who`. **Expect:** race Skyborne for the player; Donaal Downbreeze, in the inn of Valanaar, is an innkeeper. **Report:** the NPC's ID (`/au who` shows it), also of
+  Ayessa Dawnsinger, Elaadrin Evengale, Talaanis Shadowsong.
+- **SKY1.6 · The racials.** Cast Walk on Air, Read Leyline or Skysight out of combat and in a fight. **Expect:** no line about a heal or a blessing (no racial has lines of its own).
+- **SKY1.7 · The new pairs.** On a Forsaken paladin, a dwarf shaman, a gnome priest, an orc mage, a troll warlock or a human hunter, play ten minutes. **Report:** any line that is false for you, word for word.
+
 ## Summary form (copy and fill in)
 
 ```
@@ -1076,4 +1091,5 @@ C0h cast on self ....... potion + friend: line to the friend? ___  self heal + f
 C0i voice and battle ... innkeeper sounds like herself? ___  too repetitive? ___  battleground lines short? ___
 C0j first picks ........ PickEntry mean/p95/max (ms) ______  loading slower? ___  KB ______
 BD Bard ................ colour ok? ___  /e by itself? ___  /s one click a verse? ___  never by itself? ___
+SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zone/subzone ______  continent zephras? ___  area? ___  NPC IDs ______  false lines? ______
 ```

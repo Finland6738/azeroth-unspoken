@@ -131,7 +131,7 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_orgrimmar", [==[
 		"Qualcuno fa la guardia perché noi altri possiamo contrattare. Un giorno dovrei ringraziare un grunt.",
 	},
 	["org.muse.peoples.01"] = {
-		"Orchi, troll, tauren, i Reietti: tutti in una città, tutti ad alzare la voce. Non dovrebbe funzionare, e invece funziona, quasi sempre.",
+		"Orchi, troll, tauren, Reietti, elfi portati dal vento: tutti in una sola città, e tutti ad alzare la voce. Non dovrebbe funzionare, e invece funziona, quasi sempre.",
 		"In banca sento quattro accenti in un solo respiro. L'Orda è una casa molto rumorosa.",
 		"Qui non siamo d'accordo quasi su niente, tranne le mura, e lo diciamo a gran voce. Forse basta.",
 	},
@@ -4725,7 +4725,7 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_orgrimmar", [==[
 	},
 	["org.muse.w18.hearth.013"] = {
 		"Pane, sale e un posto accanto al fuoco: la locanda dà lo stesso a ogni popolo dell'Orda, e a tutti fa pagare lo stesso. È una giustizia di cui mi fido.",
-		"Orco, troll, tauren o Reietto, alla locanda ci tocca la stessa scodella e la stessa occhiataccia. Tutti uguali davanti al mestolo.",
+		"Zanne, corna, cappucci o orecchie a punta, alla locanda ci tocca la stessa scodella e la stessa occhiataccia. Tutti uguali davanti al mestolo.",
 	},
 	["org.muse.w18.hearth.014"] = {
 		"scuote una borraccia accanto all'orecchio, non sente niente e parte alla ricerca del barile più vicino con l'aria di chi ha una missione.",
@@ -6583,7 +6583,7 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_orgrimmar", [==[
 		"Tre sciamani di tre popoli allo stesso fuoco, ognuno con le sue parole per gli spiriti, ognuno ad ascoltare quelle degli altri con pazienza perfetta. Se l'Orda ha un consiglio che non litiga mai, è quello.",
 	},
 	["org.muse.w18.truce.013"] = {
-		"Quattro popoli, un Capoguerra. Difficile da credere, più difficile da spezzare.",
+		"Cinque popoli, un Capoguerra. Difficile da credere, più difficile da spezzare.",
 		"Zanne diverse, corna diverse, una sola bandiera. Ecco l'Orda.",
 		"Zanne, corna, cappucci, un Capoguerra. In qualche modo regge.",
 	},
@@ -11200,7 +11200,7 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_orgrimmar", [==[
 		"resta {g:sospeso|sospesa} a metà frase mentre l'istruttore risponde a qualcun altro, poi viene {g:ripreso|ripresa} esattamente alla stessa sillaba.",
 	},
 	["org.npc_meet.w21.mentor.010"] = {
-		"Un maestro dell'Orda insegna a chiunque abbia la pazienza di ascoltare: orco, troll, tauren, Reietto. La lezione non chiede in che mani finisce.",
+		"Un maestro dell'Orda insegna a chiunque abbia la pazienza di ascoltare: orco, troll, tauren, Reietto, Skyborne. La lezione non chiede in che mani finisce.",
 		"A Orgrimmar lo stesso maestro si trova davanti un troll, poi un tauren, poi un Reietto, e cambia soltanto l'altezza dello sguardo. Ecco l'Orda, in piccolo.",
 	},
 	["org.npc_meet.w21.mentor.011"] = {
@@ -13746,7 +13746,7 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_orgrimmar", [==[
 		"Alle bende e alle mani pazienti, le cose più indaffarate della città dopo le incudini!",
 	},
 	["org.toast.w21.toast.007"] = {
-		"Agli orchi, ai troll, ai tauren e ai Reietti: quattro modi di dirlo, un solo boccale per farlo!",
+		"A ogni popolo di quest'Orda: cinque modi di dirlo, un solo boccale per dirlo!",
 		"Boccali in alto per l'Orda, tutta quanta, dalle corna più alte ai gomiti più ossuti!",
 		"A ogni popolo che cammina per queste strade sotto un solo stendardo. Bevete, tutti quanti!",
 	},

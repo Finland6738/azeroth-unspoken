@@ -1106,7 +1106,7 @@ NS:AddTexts("enUS", {
 		"Some allies are allies on paper. With {other} I saw the real thing, in the mud, when it counted.",
 	},
 	["faction.alliance.relation_player.w10.004"] = {
-		"{other}! The elves kept apart from everyone for ten thousand years. This one needed only a few good roads to become a friend.",
+		"{other}! The night elves kept apart from everyone for ten thousand years. This one needed only a few good roads to become a friend.",
 		"Darnassus feels a great deal closer with a friend like {other} in it.",
 	},
 	["faction.alliance.relation_player.w10.005"] = {
@@ -1139,7 +1139,7 @@ NS:AddTexts("enUS", {
 	["faction.horde.relation_npc.w10.001"] = {
 		"{other}. A familiar face in Horde colors. The pact is huge; faces like this one make it small enough to live in.",
 		"Ah, {other} again. The Horde is a great many strangers. It helps to know a few of them by name.",
-		"{other}. I know this one. In a Horde of four peoples, being remembered is its own kind of welcome.",
+		"{other}. I know this one. In a Horde of five peoples, being remembered is its own kind of welcome.",
 	},
 	["faction.horde.relation_player.w10.001"] = {
 		"{other}. The Horde makes allies of strangers by decree; this trust I chose myself.",

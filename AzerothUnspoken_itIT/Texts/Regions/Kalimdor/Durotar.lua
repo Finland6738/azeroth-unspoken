@@ -1492,7 +1492,7 @@ AU:RegisterRegionalTexts("durotar", "itIT", "kalimdor_durotar", [==[
 		"C'è sempre qualcuno che corre verso Orgrimmar con qualcosa di importante. Nessuno sembra mai correre nell'altra direzione.",
 	},
 	["dur.muse.w16.folk.015"] = {
-		"Orco, troll, tauren, Reietto: le porte di Durotar non chiedono quale. Vale più di qualsiasi campo verde.",
+		"Orco, troll, tauren, Reietto, elfo venuto dal cielo: le porte di Durotar non chiedono quale. Vale più dei campi verdi.",
 		"Chiunque tu sia, nell'Orda, a Durotar c'è un fuoco a cui sederti senza che nessuno ti chieda cosa fai qui.",
 		"La capitale dell'Orda sorge da questa polvere rossa, e ognuno dei suoi popoli può entrarci. Pochi posti sono così semplici.",
 	},

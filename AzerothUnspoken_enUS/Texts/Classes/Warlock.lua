@@ -954,7 +954,7 @@ NS:RegisterContextTexts("class:warlock", "enUS", "base_classes", [==[
 		"I don't wear armor. I wear consequences.",
 	},
 	["cls.warlock.muse.w06.050"] = {
-		"Look at who practices this art: humans, gnomes, orcs, the Forsaken. As different as can be, and every one of us wanted the same dangerous thing.",
+		"Look at who practices this art: humans, gnomes, orcs, trolls, the Forsaken. As different as can be, and every one of us wanted the same dangerous thing.",
 		"The craft doesn't care what body you were born in, or whether you were born twice. It puts the same question to all of us.",
 	},
 	["cls.warlock.muse.w06.051"] = {
@@ -3699,7 +3699,7 @@ NS:RegisterContextTexts("class:warlock", "enUS", "base_classes", [==[
 	},
 	["cls.warlock.muse.w35.chalk.004"] = {
 		"turns out a pocket lining, and a small white cloud leaves in a hurry.",
-		"leaves five pale fingerprints on one sleeve and frowns at them as though they were a stranger's.",
+		"leaves a row of pale fingerprints on one sleeve and frowns at them as though they were a stranger's.",
 	},
 	["cls.warlock.muse.w35.chalk.005"] = {
 		"To draw a circle you need a peg, a string and no opinions. It's the opinions that turn it into an egg.",
@@ -3904,7 +3904,7 @@ NS:RegisterContextTexts("class:warlock", "enUS", "base_classes", [==[
 	["cls.warlock.muse.w35.cinder.016"] = {
 		"puts the left hand through a run of finger shapes, sticks at the fourth, and goes back to the first.",
 		"bends each finger back in turn, with the care a fiddler gives to pegs.",
-		"laces {g:his|her} fingers, turns them inside out, and hears ten small cracks with approval.",
+		"laces {g:his|her} fingers, turns them inside out, and hears a run of small cracks with approval.",
 	},
 	["cls.warlock.muse.w35.cinder.017"] = {
 		"rubs the hinge of {g:his|her} jaw with two fingers and tries out a vowel, without sound.",
@@ -5511,7 +5511,7 @@ NS:RegisterContextTexts("class:warlock", "enUS", "base_classes", [==[
 	},
 	["cls.warlock.muse.w35.heir.003"] = {
 		"Orcs, humans and night elves held the slope of Hyjal side by side, after doing their best to kill one another. The Legion has that effect on neighbors. I can't find another kind word for it.",
-		"It took the end of the world to get three peoples onto one mountain. I wonder what a smaller occasion might manage.",
+		"It took the end of the world to get so many peoples onto one mountain. I wonder what a smaller occasion might manage.",
 	},
 	["cls.warlock.muse.w35.heir.004"] = {
 		"Look at how the Legion came to Azeroth, each time: somebody already here opened the way, and felt sure of a reward.",

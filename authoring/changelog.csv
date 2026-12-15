@@ -53107,3 +53107,280 @@ id,date,author,action,intention_id,from_state,to_state,note
 20261214T205432Z-80123152ff,2026-12-14T20:54:32Z,owner,approve,cls.mage.muse.w37.tutor.049,review,approved,"W37, approved by the wave session under the owner's rule of 2026-11-02"
 20261214T205432Z-cba8f97f16,2026-12-14T20:54:32Z,owner,approve,cls.mage.muse.w37.tutor.050,review,approved,"W37, approved by the wave session under the owner's rule of 2026-11-02"
 20261214T205432Z-cc88d5b5de,2026-12-14T20:54:32Z,owner,approve,cls.mage.muse.w37.tutor.046,review,approved,"W37, approved by the wave session under the owner's rule of 2026-11-02"
+20261214T203232Z-0015f8704c,2026-12-14T20:32:32Z,owner,approve,race.skyborne.muse.sky1.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-007484a856,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.victory.sky1.001,draft,review,
+20261214T203232Z-0145985170,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.victory.w07.042,approved,approved,"SKY-1 audit (#572): condition: alive, own sweat"
+20261214T203232Z-01464bccab,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.tongue.001,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-0165826ed7,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.heal.w07.221,approved,approved,SKY-1 audit (#572): condition: claims service to the Horde; a Dwarf is of the Alliance
+20261214T203232Z-020e590788,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.024,approved,approved,SKY-1 audit (#572): condition: senses the dead as something other
+20261214T203232Z-029de0b61d,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.002,approved,approved,"SKY-1 audit (#572): condition: warmth of own hands, painless Light"
+20261214T203232Z-06bbee6d61,2026-12-14T20:32:32Z,ai-sky1,submit,rom.samesex.child.skyborne.f,draft,review,
+20261214T203232Z-076654ae88,2026-12-14T20:32:32Z,ai-sky1,add,zep.zone.sky1.002,,draft,
+20261214T203232Z-0902f888ab,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.016,approved,approved,SKY-1 audit (#572): condition: painless warmth of the Light in the body
+20261214T203232Z-0a47a67fd0,2026-12-14T20:32:32Z,ai-sky1,edit,org.muse.peoples.01,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-0a777d144c,2026-12-14T20:32:32Z,owner,approve,rom.samesex.duty.skyborne.m,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-0bb53eff50,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.battle.w07.012,approved,approved,SKY-1 audit (#572): condition: a Dwarf shaman has no Warchief and does not look to Thrall
+20261214T203232Z-0c458ade1e,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.quest_complete.w07.010,approved,approved,SKY-1 audit (#572): condition: the Light as warmth behind the ribs
+20261214T203232Z-0faad650d6,2026-12-14T20:32:32Z,ai-sky1,edit,faction.horde.muse.w10.001,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-10cd2ac149,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.npc_meet.w10.020,approved,approved,SKY-1 audit (#572): rewrite: the Alliance has five peoples
+20261214T203232Z-10f170e5ce,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.victory.w07.025,approved,approved,SKY-1 audit (#572): condition: 'One more for the Horde'
+20261214T203232Z-116037733b,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.015,approved,approved,SKY-1 audit (#572): condition: the Alliance as own banner
+20261214T203232Z-1b0917a115,2026-12-14T20:32:32Z,ai-sky1,edit,buff.paladin.01,approved,approved,SKY-1 audit (#572): condition: blesses by Ironforge
+20261214T203232Z-1b36fc9cf7,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.victory.w07.021,approved,approved,SKY-1 audit (#572): condition: the Light as welcome warmth in the chest
+20261214T203232Z-1cacd559d2,2026-12-14T20:32:32Z,owner,approve,race.skyborne.farewell.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-1eef226a57,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.muse.w07.039,approved,approved,SKY-1 audit (#572): condition: speaks of Orgrimmar as a city the speaker has walked and admires
+20261214T203232Z-1f862c0f61,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.001,approved,approved,SKY-1 audit (#572): rewrite: the Light as comforting warmth
+20261214T203232Z-211325cc0f,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.044,approved,approved,"SKY-1 audit (#572): condition: own sleep, a Light that eases"
+20261214T203232Z-2354c32752,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.415,approved,approved,"SKY-1 audit (#572): condition: pales, loses own color"
+20261214T203232Z-236cf82646,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.npc_meet.w10.001,approved,approved,SKY-1 audit (#572): rewrite: the Alliance has five peoples
+20261214T203232Z-297931ce9a,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.muse.w10.004,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-2ad56ac559,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.grief.016,approved,approved,SKY-1 audit (#572): condition: 'my people have always known we'd die'
+20261214T203232Z-2f2a6b8a7b,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.015,approved,approved,SKY-1 audit (#572): condition: spits red
+20261214T203232Z-30a67e473b,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.057,approved,approved,SKY-1 audit (#572): condition: Stormwind throne as own politics
+20261214T203232Z-319dc854f0,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.071,approved,approved,"SKY-1 audit (#572): condition: the dead as other, fleeing the Light"
+20261214T203232Z-35fd467e58,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.rezother.w07.005,approved,approved,SKY-1 audit (#572): condition: wonders where the dead have been
+20261214T203232Z-36c8847f9c,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.004,approved,approved,SKY-1 audit (#572): condition: the edge of death seen only for others
+20261214T203232Z-38cef998bb,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.victory.w07.043,approved,approved,SKY-1 audit (#572): condition: the walking dead as such belong in a grave
+20261214T203232Z-3a50fe24c8,2026-12-14T20:32:32Z,owner,approve,race.skyborne.muse.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-3c6f929a7d,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w05.033,approved,approved,"SKY-1 audit (#572): condition: elves of a 10,000-year-old people: no mayfly, no young writing, no certain short span"
+20261214T203232Z-40a6b2a4cd,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.032,approved,approved,SKY-1 audit (#572): condition: own sleep
+20261214T203232Z-4392be8e33,2026-12-14T20:32:32Z,owner,approve,race.skyborne.muse.sky1.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-4633a14a2f,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.stranger.014,approved,approved,SKY-1 audit (#572): condition: speaker calls himself short-lived beside the elves
+20261214T203232Z-48f5efbce3,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.battle.w07.029,approved,approved,SKY-1 audit (#572): condition: the Light as comforting warmth
+20261214T203232Z-4960eb91c6,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.047,approved,approved,"SKY-1 audit (#572): condition: tavern talk against the Horde, heard from the Alliance side"
+20261214T203232Z-4ab1316dd2,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.016,approved,approved,"SKY-1 audit (#572): condition: the undead as others' ranks, never joined"
+20261214T203232Z-4b435612ff,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.muse.w07.045,approved,approved,SKY-1 audit (#572): rewrite: 'we' of the Horde; three shaman peoples are now four with the Skyborne
+20261214T203232Z-4dc1d78be2,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.muse.w10.034,approved,approved,SKY-1 audit (#572): rewrite: the Alliance has five peoples
+20261214T203232Z-4e21ed989e,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.007,approved,approved,SKY-1 audit (#572): condition: heartbeat and blood
+20261214T203232Z-4f53e3731b,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.019,approved,approved,SKY-1 audit (#572): condition: own breath and lungs
+20261214T203232Z-5223e1764e,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.battle.w07.028,approved,approved,"SKY-1 audit (#572): condition: ""your kind"", the chill of the dead"
+20261214T203232Z-5370396299,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.threat.w07.005,approved,approved,SKY-1 audit (#572): condition: threatens the undead as such
+20261214T203232Z-56014b731e,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.053,approved,approved,SKY-1 audit (#572): condition: own sweat and heat
+20261214T203232Z-565352db48,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.lowhp.sky1.001,,draft,
+20261214T203232Z-57d2a9db25,2026-12-14T20:32:32Z,owner,approve,race.skyborne.battle.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-581fd13cda,2026-12-14T20:32:32Z,ai-sky1,edit,dar.quest_complete.w23.gratitude.014,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-5a82b34a24,2026-12-14T20:32:32Z,owner,approve,zep.zone.sky1.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-5b1f1f6dc6,2026-12-14T20:32:32Z,ai-sky1,edit,drm.muse.w10.007,approved,approved,"SKY-1 audit (#572): rewrite: the speaker denies being an elf, in the Skyborne's ancestral city"
+20261214T203232Z-5e0664b68a,2026-12-14T20:32:32Z,ai-sky1,add,zep.zone.sky1.001,,draft,
+20261214T203232Z-5e270318b3,2026-12-14T20:32:32Z,ai-sky1,edit,org.muse.w18.hearth.013,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-5f3e834a1d,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.relation_player.w10.004,approved,approved,SKY-1 audit (#572): rewrite: not every elf of the Alliance is a night elf now
+20261214T203232Z-6017d4cfdb,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.muse.sky1.005,draft,review,
+20261214T203232Z-602957b5bc,2026-12-14T20:32:32Z,owner,approve,race.skyborne.muse.sky1.004,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-6032b964ca,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.muse.w10.026,approved,approved,"SKY-1 audit (#572): rewrite: the Alliance's leaders closed at four, without the High Order"
+20261214T203232Z-608d36bfbd,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.011,approved,approved,SKY-1 audit (#572): rewrite: the Light as warmth
+20261214T203232Z-61ed8b50cb,2026-12-14T20:32:32Z,owner,approve,race.skyborne.lowhp.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-63a4133ec3,2026-12-14T20:32:32Z,ai-sky1,submit,zep.muse.sky1.002,draft,review,
+20261214T203232Z-65a2bf7db1,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.quip.002,approved,approved,SKY-1 audit (#572): rewrite: sets the speaker apart from elves as such
+20261214T203232Z-65a98b4027,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.019,approved,approved,SKY-1 audit (#572): condition: Arthas only as a tale told to novices
+20261214T203232Z-65f732dfb6,2026-12-14T20:32:32Z,ai-sky1,submit,zep.zone.sky1.002,draft,review,
+20261214T203232Z-668fd4425e,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.019,approved,approved,"SKY-1 audit (#572): condition: own blood; ""a dead paladin protects nobody"""
+20261214T203232Z-6842a3cc57,2026-12-14T20:32:32Z,ai-sky1,add,rom.samesex.child.skyborne.m,,draft,
+20261214T203232Z-685b674f7f,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.muse.w07.006,approved,approved,"SKY-1 audit (#572): condition: 'our Warchief', follows Thrall"
+20261214T203232Z-68f8bfad5e,2026-12-14T20:32:32Z,ai-sky1,submit,rom.samesex.child.skyborne.m,draft,review,
+20261214T203232Z-6b07a56dfb,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.greet.sky1.001,,draft,
+20261214T203232Z-6c2a8addce,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w05.014,approved,approved,SKY-1 audit (#572): rewrite: the newest members are now the High Order
+20261214T203232Z-6da32847e8,2026-12-14T20:32:32Z,ai-sky1,edit,faction.horde.relation_npc.w10.001,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-6fa4f45695,2026-12-14T20:32:32Z,owner,approve,zep.muse.sky1.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-7336be8c68,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.muse.sky1.002,draft,review,
+20261214T203232Z-75faed8051,2026-12-14T20:32:32Z,ai-sky1,edit,dar.quest_complete.w23.onward.013,approved,approved,"SKY-1 audit (#572): condition: own city is noise, smoke, straight streets, across the sea"
+20261214T203232Z-767ecaa443,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.046,approved,approved,SKY-1 audit (#572): condition: the dead as people no more
+20261214T203232Z-794f39f308,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.battle.sky1.001,draft,review,
+20261214T203232Z-79b88c58f1,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.lowhp.w07.012,approved,approved,SKY-1 audit (#572): condition: claims the Horde's stubbornness as own
+20261214T203232Z-7c784f0f34,2026-12-14T20:32:32Z,ai-sky1,edit,dar.npc_meet.w23.watch.011,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-7c80286842,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.muse.sky1.001,,draft,
+20261214T203232Z-7cdee80d86,2026-12-14T20:32:32Z,ai-sky1,add,rom.samesex.child.skyborne.f,,draft,
+20261214T203232Z-7dc0ee900f,2026-12-14T20:32:32Z,owner,approve,zep.subzone_enter.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-7def6f3e1d,2026-12-14T20:32:32Z,ai-sky1,edit,dar.npc_meet.w23.watch.018,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-7e3eca9017,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.courtesy.019,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-7e5a96b4c0,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.victory.sky1.001,,draft,
+20261214T203232Z-8143179b86,2026-12-14T20:32:32Z,ai-sky1,edit,cls.druid.muse.w07.042,approved,approved,SKY-1 audit (#572): rewrite: closes the druids at two peoples
+20261214T203232Z-824056c0ec,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.muse.sky1.005,,draft,
+20261214T203232Z-833016bd82,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.sundering.014,approved,approved,SKY-1 audit (#572): condition: 'for me the way home is a road': home is a floating isle
+20261214T203232Z-83f41f4171,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.009,approved,approved,SKY-1 audit (#572): condition: the Light as warmth at the heart
+20261214T203232Z-87bb3d1b2e,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.bench.008,approved,approved,SKY-1 audit (#572): rewrite: sets the speaker apart from elves as such
+20261214T203232Z-87c4ebaf29,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.battle.w07.021,approved,approved,"SKY-1 audit (#572): condition: ""your kind"" to the undead"
+20261214T203232Z-87e3933a8c,2026-12-14T20:32:32Z,ai-sky1,add,zep.muse.sky1.001,,draft,
+20261214T203232Z-8977e53015,2026-12-14T20:32:32Z,owner,approve,rom.samesex.child.skyborne.f,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-89a210baf2,2026-12-14T20:32:32Z,ai-sky1,edit,cls.warlock.muse.w35.cinder.016,approved,approved,SKY-1 audit (#572): rewrite: ten fingers; trolls have three to a hand
+20261214T203232Z-8a3f075a41,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.052,approved,approved,SKY-1 audit (#572): condition: one day a mortal wound: first death
+20261214T203232Z-8bd9ba9528,2026-12-14T20:32:32Z,owner,approve,race.skyborne.quest_complete.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-8d5b29578a,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.013,approved,approved,SKY-1 audit (#572): rewrite: own blood running
+20261214T203232Z-900851864b,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.battle.sky1.001,,draft,
+20261214T203232Z-92b507fb37,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.rezother.w07.004,approved,approved,SKY-1 audit (#572): rewrite: death known only by hearsay
+20261214T203232Z-959b8d0493,2026-12-14T20:32:32Z,ai-sky1,add,zep.subzone_enter.sky1.001,,draft,
+20261214T203232Z-95dd072010,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.quest_complete.w07.013,approved,approved,SKY-1 audit (#572): condition: own hunger
+20261214T203232Z-9707b9c744,2026-12-14T20:32:32Z,owner,approve,rom.samesex.duty.skyborne.f,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-98374881c6,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.quest_complete.sky1.001,,draft,
+20261214T203232Z-9a85c6673b,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.006,approved,approved,SKY-1 audit (#572): rewrite: asks the Light for warmth
+20261214T203232Z-9c700d5e9d,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.023,approved,approved,SKY-1 audit (#572): condition: the undead cannot share a space with the Light
+20261214T203232Z-9dc52dac46,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.farewell.sky1.001,draft,review,
+20261214T203232Z-9e165284c5,2026-12-14T20:32:32Z,ai-sky1,submit,zep.muse.sky1.003,draft,review,
+20261214T203232Z-9e2c1fc588,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.419,approved,approved,SKY-1 audit (#572): condition: own breathing as a guide
+20261214T203232Z-9e46979dec,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.quest_complete.w07.008,approved,approved,SKY-1 audit (#572): condition: works for the Horde and its Warchief
+20261214T203232Z-9f787c939d,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.034,approved,approved,SKY-1 audit (#572): condition: own fever and sleep
+20261214T203232Z-a14ee7c35a,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.muse.w10.033,approved,approved,SKY-1 audit (#572): rewrite: 'the whole Alliance' closed at four homes
+20261214T203232Z-a383eecd3d,2026-12-14T20:32:32Z,ai-sky1,edit,faction.horde.muse.w10.016,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-a42a734d27,2026-12-14T20:32:32Z,ai-sky1,submit,zep.muse.sky1.001,draft,review,
+20261214T203232Z-a46d28fe05,2026-12-14T20:32:32Z,owner,approve,zep.zone.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-a7249b1a31,2026-12-14T20:32:32Z,owner,approve,race.skyborne.victory.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-a83260a7e4,2026-12-14T20:32:32Z,ai-sky1,submit,rom.samesex.duty.skyborne.f,draft,review,
+20261214T203232Z-a8e76b3f90,2026-12-14T20:32:32Z,ai-sky1,edit,dar.quest_complete.w23.afterward.004,approved,approved,SKY-1 audit (#572): rewrite: sets the speaker apart from elves as such
+20261214T203232Z-a996c22858,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.035,approved,approved,SKY-1 audit (#572): condition: body without scars
+20261214T203232Z-aa337ce59a,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.056,approved,approved,SKY-1 audit (#572): rewrite: own blood running
+20261214T203232Z-ab3131b4b3,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.003,approved,approved,SKY-1 audit (#572): condition: own blood running
+20261214T203232Z-ab48e66452,2026-12-14T20:32:32Z,ai-sky1,edit,cls.warlock.muse.w35.heir.003,approved,approved,"SKY-1 audit (#572): rewrite: 'three peoples' at Hyjal leaves out the Darkspear, the speaker's own people"
+20261214T203232Z-abde4840c3,2026-12-14T20:32:32Z,ai-sky1,add,zep.muse.sky1.002,,draft,
+20261214T203232Z-ade783325d,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.038,approved,approved,SKY-1 audit (#572): condition: has trained beside Ironforge paladins
+20261214T203232Z-ae78baeeb5,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.muse.w07.066,approved,approved,"SKY-1 audit (#572): condition: 'For the Horde', my arm for the Horde"
+20261214T203232Z-aecde28c9e,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.045,approved,approved,SKY-1 audit (#572): condition: the risen dead deserve only an end
+20261214T203232Z-b2489d14ee,2026-12-14T20:32:32Z,ai-sky1,edit,dar.npc_meet.w23.asker.008,approved,approved,SKY-1 audit (#572): rewrite: elf versus 'someone like me'
+20261214T203232Z-b25ad812e6,2026-12-14T20:32:32Z,ai-sky1,edit,sw.muse.w19.regent.016,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-b41eeedc02,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.muse.sky1.003,,draft,
+20261214T203232Z-b44501313a,2026-12-14T20:32:32Z,ai-sky1,edit,cls.mage.muse.w06.057,approved,approved,"SKY-1 audit (#572): condition: outsider's hearsay about the well, the queen and the Sundering; a Skyborne descends from those Highborne"
+20261214T203232Z-b461eb8fe8,2026-12-14T20:32:32Z,ai-sky1,edit,bst.a.muse.w10.009,approved,approved,SKY-1 audit (#572): rewrite: 'every people of the Alliance' closed without the Skyborne
+20261214T203232Z-b53227d6dd,2026-12-14T20:32:32Z,owner,approve,race.skyborne.greet.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-b5ba737eec,2026-12-14T20:32:32Z,ai-sky1,edit,org.npc_meet.w21.mentor.010,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-b7055b900d,2026-12-14T20:32:32Z,owner,approve,race.skyborne.muse.sky1.005,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-b958cb4ee9,2026-12-14T20:32:32Z,ai-sky1,edit,org.toast.w21.toast.007,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-bb48c8862e,2026-12-14T20:32:32Z,ai-sky1,edit,faction.alliance.muse.w10.031,approved,approved,SKY-1 audit (#572): rewrite: not every elf of the Alliance follows Elune
+20261214T203232Z-bbcaa02b1d,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.063,approved,approved,SKY-1 audit (#572): condition: own blood running
+20261214T203232Z-bdf1ee6791,2026-12-14T20:32:32Z,ai-sky1,edit,dur.muse.w16.folk.015,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-be5cb747a5,2026-12-14T20:32:32Z,ai-sky1,edit,org.muse.w18.truce.013,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-bedca30dde,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.heal.w07.213,approved,approved,SKY-1 audit (#572): condition: claims service to the Horde; a Dwarf is of the Alliance
+20261214T203232Z-c18236c1e6,2026-12-14T20:32:32Z,ai-sky1,submit,rom.samesex.duty.skyborne.m,draft,review,
+20261214T203232Z-c28cffa4cc,2026-12-14T20:32:32Z,ai-sky1,add,zep.muse.sky1.003,,draft,
+20261214T203232Z-c2ea5f8de6,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.029,approved,approved,SKY-1 audit (#572): condition: color returns to the face
+20261214T203232Z-c4c42b5b96,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.006,approved,approved,SKY-1 audit (#572): rewrite: the Light as warmth
+20261214T203232Z-c6e7796361,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.muse.sky1.002,,draft,
+20261214T203232Z-c7490d703e,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.tongue.005,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-cac704cf02,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.064,approved,approved,SKY-1 audit (#572): condition: deep breath checking the ribs
+20261214T203232Z-ce3a3bdbc8,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.muse.w07.077,approved,approved,"SKY-1 audit (#572): condition: a shaman's praise of the Horde from within, wrong for a Dwarf"
+20261214T203232Z-d1022766d0,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.muse.w07.037,approved,approved,SKY-1 audit (#572): condition: Stormwind cathedral as own church
+20261214T203232Z-d1b6c40642,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.victory.w07.016,approved,approved,SKY-1 audit (#572): condition: own sweat
+20261214T203232Z-d21a260297,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.buff.w07.013,approved,approved,SKY-1 audit (#572): condition: the Light as comforting warmth in oneself
+20261214T203232Z-d253abc68c,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.farewell.sky1.001,,draft,
+20261214T203232Z-d428a01ca2,2026-12-14T20:32:32Z,ai-sky1,add,race.skyborne.muse.sky1.004,,draft,
+20261214T203232Z-d60a77af07,2026-12-14T20:32:32Z,ai-sky1,edit,cls.warlock.muse.w06.050,approved,approved,SKY-1 audit (#572): rewrite: closed list of the warlock peoples left out the trolls
+20261214T203232Z-d9eaa5682a,2026-12-14T20:32:32Z,ai-sky1,edit,cls.shaman.muse.w07.038,approved,approved,"SKY-1 audit (#572): condition: 'I serve the Horde', oath to the Horde"
+20261214T203232Z-dfbd51defa,2026-12-14T20:32:32Z,ai-sky1,add,rom.samesex.duty.skyborne.m,,draft,
+20261214T203232Z-e29af7331f,2026-12-14T20:32:32Z,ai-sky1,submit,zep.zone.sky1.001,draft,review,
+20261214T203232Z-e306b362e7,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.037,approved,approved,SKY-1 audit (#572): condition: the Light as painless relief
+20261214T203232Z-e376b80ae5,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.attack.002,approved,approved,"SKY-1 audit (#572): rewrite: ""dead thing"" as an insult"
+20261214T203232Z-e37b49e5c7,2026-12-14T20:32:32Z,owner,approve,rom.samesex.child.skyborne.m,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-e39f5683ad,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.tongue.008,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-e55fdff9d5,2026-12-14T20:32:32Z,ai-sky1,edit,und.muse.w25.shadowcult.018,approved,approved,SKY-1 audit (#572): condition: a Forsaken paladin serves the Light: 'Light didn't come for us'
+20261214T203232Z-e7de84ae0e,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.muse.sky1.003,draft,review,
+20261214T203232Z-e7dfc90d41,2026-12-14T20:32:32Z,ai-sky1,edit,cls.warlock.muse.w35.chalk.004,approved,approved,SKY-1 audit (#572): rewrite: five fingerprints; trolls have three fingers to a hand
+20261214T203232Z-e7f169d8a1,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.heal.w07.045,approved,approved,SKY-1 audit (#572): condition: own blood running
+20261214T203232Z-e9261f4275,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.quest_complete.sky1.001,draft,review,
+20261214T203232Z-ea187dcdf2,2026-12-14T20:32:32Z,ai-sky1,add,rom.samesex.duty.skyborne.f,,draft,
+20261214T203232Z-eb761f70ff,2026-12-14T20:32:32Z,owner,approve,zep.muse.sky1.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-ed21a35bb2,2026-12-14T20:32:32Z,ai-sky1,edit,cls.pal.battle.01,approved,approved,SKY-1 audit (#572): condition: rot and the living against the dead: damns the speaker
+20261214T203232Z-efce73d8bb,2026-12-14T20:32:32Z,owner,approve,zep.muse.sky1.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T203232Z-f10e1a7484,2026-12-14T20:32:32Z,ai-sky1,edit,wsp.h.muse.w10.002,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-f23bbb4f14,2026-12-14T20:32:32Z,ai-sky1,edit,faction.horde.npc_meet.w10.018,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-f2a27b274d,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.lowhp.sky1.001,draft,review,
+20261214T203232Z-f446e6b5cd,2026-12-14T20:32:32Z,ai-sky1,edit,faction.horde.muse.w10.032,approved,approved,"SKY-1 audit (#572): rewrite: 'every people' closed at four, without the Skyborne"
+20261214T203232Z-f4500d5b29,2026-12-14T20:32:32Z,ai-sky1,edit,dar.npc_meet.w23.wares.007,approved,approved,SKY-1 audit (#572): rewrite: sets the speaker apart from elves as such
+20261214T203232Z-f5f4d8e7db,2026-12-14T20:32:32Z,ai-sky1,edit,org.muse.w18.mingle.009,approved,approved,SKY-1 audit (#572): condition: an old acquaintance of four peoples
+20261214T203232Z-f75b1304f4,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.greet.sky1.001,draft,review,
+20261214T203232Z-f7780a1d15,2026-12-14T20:32:32Z,ai-sky1,edit,tel.muse.w17.folk.001,approved,approved,SKY-1 audit (#572): condition: the Skyborne speak Darnassian
+20261214T203232Z-f796159ece,2026-12-14T20:32:32Z,ai-sky1,edit,faction.horde.muse.w10.028,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-f8e66b1486,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.muse.sky1.001,draft,review,
+20261214T203232Z-f90626cbd2,2026-12-14T20:32:32Z,ai-sky1,edit,bst.h.muse.w10.008,approved,approved,SKY-1 audit (#572): rewrite: a closed list of the peoples
+20261214T203232Z-f9a4961dad,2026-12-14T20:32:32Z,ai-sky1,submit,zep.subzone_enter.sky1.001,draft,review,
+20261214T203232Z-fa99079500,2026-12-14T20:32:32Z,ai-sky1,edit,dar.muse.w23.ancient.011,approved,approved,SKY-1 audit (#572): condition: the Skyborne descend from the Highborne: their own history told as news by a druid
+20261214T203232Z-fb0c527b55,2026-12-14T20:32:32Z,ai-sky1,submit,race.skyborne.muse.sky1.004,draft,review,
+20261214T203232Z-fc68d0345d,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.lowhp.w07.013,approved,approved,SKY-1 audit (#572): condition: death as a door never passed
+20261214T203232Z-ff38994e45,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.victory.w07.001,approved,approved,SKY-1 audit (#572): condition: own lungs and heart
+20261214T203232Z-ffb471fb7a,2026-12-14T20:32:32Z,ai-sky1,edit,cls.paladin.battle.w07.015,approved,approved,SKY-1 audit (#572): condition: serves the Alliance
+20261214T204919Z-00797cd83d,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.lowhp.sky1.forsaken.006,draft,review,
+20261214T204919Z-01288fbd74,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.heal.sky1.forsaken.001,,draft,
+20261214T204919Z-07c54b077b,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.004,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-08872789cd,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.threat.sky1.forsaken.001,,draft,
+20261214T204919Z-09c6ae4635,2026-12-14T20:49:19Z,owner,approve,cls.paladin.battle.sky1.forsaken.005,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-0aa87fd7b1,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.victory.sky1.forsaken.003,,draft,
+20261214T204919Z-0d6514681c,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.004,,draft,
+20261214T204919Z-0e5a2c20eb,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.lowhp.sky1.forsaken.002,,draft,
+20261214T204919Z-135c2a8d7d,2026-12-14T20:49:19Z,owner,approve,cls.paladin.battle.sky1.forsaken.004,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-14ea1d469f,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.quest_complete.sky1.forsaken.003,draft,review,
+20261214T204919Z-159f3a0063,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.001,,draft,
+20261214T204919Z-17a5d6d275,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.lowhp.sky1.forsaken.004,draft,review,
+20261214T204919Z-18a67700b6,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.quest_complete.sky1.forsaken.001,,draft,
+20261214T204919Z-19da3d14f7,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.threat.sky1.forsaken.001,draft,review,
+20261214T204919Z-1a649480ab,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.quest_complete.sky1.forsaken.002,,draft,
+20261214T204919Z-1c5356e540,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.victory.sky1.forsaken.001,draft,review,
+20261214T204919Z-1c69da9121,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.battle.sky1.forsaken.005,,draft,
+20261214T204919Z-1d0545d983,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.006,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-22828af116,2026-12-14T20:49:19Z,owner,approve,cls.paladin.heal.sky1.forsaken.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-2fea4e3fa9,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.002,,draft,
+20261214T204919Z-30a9b34671,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.battle.sky1.forsaken.004,draft,review,
+20261214T204919Z-31a3fd4609,2026-12-14T20:49:19Z,owner,approve,cls.paladin.battle.sky1.forsaken.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-32ee616695,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.001,draft,review,
+20261214T204919Z-33b2a4c800,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.battle.sky1.forsaken.001,,draft,
+20261214T204919Z-33cc62af07,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.battle.sky1.forsaken.004,,draft,
+20261214T204919Z-396257b4e7,2026-12-14T20:49:19Z,owner,approve,cls.paladin.lowhp.sky1.forsaken.006,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-3e9006b430,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.quest_complete.sky1.forsaken.003,,draft,
+20261214T204919Z-3ed2f2e448,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.heal.sky1.forsaken.002,,draft,
+20261214T204919Z-41e6fe0f48,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.battle.sky1.forsaken.003,,draft,
+20261214T204919Z-444cec26e1,2026-12-14T20:49:19Z,owner,approve,cls.paladin.threat.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-4ab7f2515d,2026-12-14T20:49:19Z,owner,approve,cls.paladin.rezother.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-4c83078d0b,2026-12-14T20:49:19Z,owner,approve,cls.paladin.battle.sky1.forsaken.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-4d432a0433,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.lowhp.sky1.forsaken.001,draft,review,
+20261214T204919Z-4d7729b84c,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.victory.sky1.forsaken.003,draft,review,
+20261214T204919Z-4d978f44a6,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.battle.sky1.forsaken.005,draft,review,
+20261214T204919Z-59e204f0c5,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.battle.sky1.forsaken.001,draft,review,
+20261214T204919Z-5b66f5ac43,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.003,,draft,
+20261214T204919Z-5f14531e55,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.006,draft,review,
+20261214T204919Z-685d92bd2c,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.lowhp.sky1.forsaken.004,,draft,
+20261214T204919Z-6affbcc2cd,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.heal.sky1.forsaken.003,,draft,
+20261214T204919Z-6c913bd3e8,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-6ea6e986f4,2026-12-14T20:49:19Z,owner,approve,cls.paladin.heal.sky1.forsaken.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-742c54b5fd,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.quest_complete.sky1.forsaken.001,draft,review,
+20261214T204919Z-7942817348,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.battle.sky1.forsaken.002,,draft,
+20261214T204919Z-79be6646b4,2026-12-14T20:49:19Z,owner,approve,cls.paladin.battle.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-8333c1a18d,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.007,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-844a5dd0f0,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.lowhp.sky1.forsaken.005,,draft,
+20261214T204919Z-85aec86ea5,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.victory.sky1.forsaken.001,,draft,
+20261214T204919Z-85fedc1c73,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-87d92d06db,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.lowhp.sky1.forsaken.001,,draft,
+20261214T204919Z-8863a9752b,2026-12-14T20:49:19Z,owner,approve,cls.paladin.victory.sky1.forsaken.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-8b077755d8,2026-12-14T20:49:19Z,owner,approve,cls.paladin.quest_complete.sky1.forsaken.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-8d8d58a713,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.battle.sky1.forsaken.003,draft,review,
+20261214T204919Z-8ec750ae31,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.victory.sky1.forsaken.002,,draft,
+20261214T204919Z-8ffada5dea,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.lowhp.sky1.forsaken.006,,draft,
+20261214T204919Z-91c3b802c3,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.003,draft,review,
+20261214T204919Z-96a3f96f25,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.006,,draft,
+20261214T204919Z-9d0a6d163d,2026-12-14T20:49:19Z,owner,approve,cls.paladin.victory.sky1.forsaken.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-a2e930e869,2026-12-14T20:49:19Z,owner,approve,cls.paladin.lowhp.sky1.forsaken.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-a4d3a67ae8,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.008,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-a91fea4ef6,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.005,,draft,
+20261214T204919Z-ac72e643a7,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.008,,draft,
+20261214T204919Z-acf82b7d8d,2026-12-14T20:49:19Z,owner,approve,cls.paladin.victory.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-b00befb85f,2026-12-14T20:49:19Z,owner,approve,cls.paladin.lowhp.sky1.forsaken.004,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-b4208741a3,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.victory.sky1.forsaken.002,draft,review,
+20261214T204919Z-b4f38be123,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.heal.sky1.forsaken.003,draft,review,
+20261214T204919Z-b63d7ebc4a,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.rezother.sky1.forsaken.001,,draft,
+20261214T204919Z-b6f018c404,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.heal.sky1.forsaken.002,draft,review,
+20261214T204919Z-b7f46046e6,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.lowhp.sky1.forsaken.003,draft,review,
+20261214T204919Z-b917e06544,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.heal.sky1.forsaken.001,draft,review,
+20261214T204919Z-bbe7fa7b84,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.002,draft,review,
+20261214T204919Z-bf0ff0cb92,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.rezother.sky1.forsaken.001,draft,review,
+20261214T204919Z-c0e382cb95,2026-12-14T20:49:19Z,owner,approve,cls.paladin.lowhp.sky1.forsaken.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-c82ad6edf7,2026-12-14T20:49:19Z,owner,approve,cls.paladin.heal.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-c8ab990cce,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.005,draft,review,
+20261214T204919Z-cd15b09ee3,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.005,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-cfb7895a4c,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.lowhp.sky1.forsaken.005,draft,review,
+20261214T204919Z-d338b6e448,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.007,draft,review,
+20261214T204919Z-d3da659eda,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.lowhp.sky1.forsaken.003,,draft,
+20261214T204919Z-d596625daf,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.battle.sky1.forsaken.002,draft,review,
+20261214T204919Z-db2aa83078,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.quest_complete.sky1.forsaken.002,draft,review,
+20261214T204919Z-dc4583cd9d,2026-12-14T20:49:19Z,ai-sky1,add,cls.paladin.muse.sky1.forsaken.007,,draft,
+20261214T204919Z-dc51716815,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.lowhp.sky1.forsaken.002,draft,review,
+20261214T204919Z-e79df843b1,2026-12-14T20:49:19Z,owner,approve,cls.paladin.muse.sky1.forsaken.002,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-ed945c99b7,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.008,draft,review,
+20261214T204919Z-f1971e97c1,2026-12-14T20:49:19Z,owner,approve,cls.paladin.quest_complete.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-f279f88982,2026-12-14T20:49:19Z,owner,approve,cls.paladin.quest_complete.sky1.forsaken.003,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-fa93bdeee3,2026-12-14T20:49:19Z,owner,approve,cls.paladin.lowhp.sky1.forsaken.001,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-fcbd9df49a,2026-12-14T20:49:19Z,owner,approve,cls.paladin.lowhp.sky1.forsaken.005,review,approved,"SKY-1, approved by the session under the owner's rule of 2026-11-02"
+20261214T204919Z-fe50db93b9,2026-12-14T20:49:19Z,ai-sky1,submit,cls.paladin.muse.sky1.forsaken.004,draft,review,

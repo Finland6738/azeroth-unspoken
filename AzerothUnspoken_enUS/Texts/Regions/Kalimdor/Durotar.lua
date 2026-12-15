@@ -1492,7 +1492,7 @@ AU:RegisterRegionalTexts("durotar", "enUS", "kalimdor_durotar", [==[
 		"Somebody's always running toward Orgrimmar with something important. Nobody ever seems to run the other way.",
 	},
 	["dur.muse.w16.folk.015"] = {
-		"Orc, troll, tauren, Forsaken: Durotar's gates don't ask which. That's worth more than green fields.",
+		"Orc, troll, tauren, Forsaken, elf from the sky: Durotar's gates don't ask which. That's worth more than green fields.",
 		"Whoever you are in the Horde, there's a fire in Durotar you can sit by without being asked your business.",
 		"The Horde's capital rises out of this red dust, and any of its peoples can walk in. Few places are that simple.",
 	},

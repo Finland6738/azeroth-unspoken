@@ -4193,7 +4193,7 @@ NS:RegisterContextTexts("class:mage", "itIT", "base_classes", [==[
 		"tende il palmo vuoto come per chiedere, lo guarda, e fa del gesto un'offerta.",
 	},
 	["cls.mage.muse.w37.favor.049"] = {
-		"distende dieci dita stanche, regala un po' di tepore a ciascun pollice e le lascia riposare.",
+		"distende tutte le dita stanche, regala un po' di tepore a ciascun pollice e le lascia riposare.",
 		"si scalda la sinistra con la destra, poi la destra con la sinistra, con scrupolosa equità.",
 	},
 	["cls.mage.muse.w37.figure.001"] = {

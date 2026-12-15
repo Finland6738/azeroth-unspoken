@@ -302,7 +302,16 @@ def parse_text_tables(path, src):
 CONTINENT_FOLDERS = {"Kalimdor": "kalimdor", "EasternKingdoms": "eastern"}
 CLASS_FILES = {"WARRIOR": "Warrior", "PRIEST": "Priest", "ROGUE": "Rogue", "PALADIN": "Paladin", "SHAMAN": "Shaman",
                "DRUID": "Druid", "WARLOCK": "Warlock", "HUNTER": "Hunter", "MAGE": "Mage"}
-RACE_FILES = ("Human", "Dwarf", "Gnome", "NightElf", "Orc", "Scourge", "Tauren", "Troll")
+
+
+def peoples():
+    """The playable peoples of WoW Forever, the one table of them (tools/archive/peoples.json, ADR 0066): name, token,
+    faction, start, classes."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "peoples.json"), encoding="utf-8") as f:
+        return json.load(f)["peoples"]
+
+
+RACE_FILES = tuple(sorted({p["token"] for p in peoples()}))
 
 
 def tree_region(rel):

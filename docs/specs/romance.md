@@ -612,7 +612,7 @@ The engine (`Systems/Romance.lua`, `NS.Romance`) follows this spec, with these d
 - **The lines** (`rom.samesex.*`, pack `base_romance`, NPC voice, tier 1, conditions `sex`, `disposition`,
   `other.temperament`, `other.role`, `other.race`): by sex and level (stranger: `neutral` and below; acquaintance;
   friend; close and bond), by temperament in two level groups, by role; a wish for children and the people's duty by
-  sex for each living Classic people (`Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`, `Troll`, `Tauren`; weights 1 and
+  sex for each living people (`Human`, `Dwarf`, `NightElf`, `Gnome`, `Orc`, `Troll`, `Tauren`, `Skyborne`; weights 1 and
   0.6), the Forsaken (`Scourge`) with reasons of their own and never children; the firmer lines by sex (any level,
   friend and above, acquaintance and below). In-world words, no modern labels, never a reproach (the test checks the
   words of children and the labels in both languages).

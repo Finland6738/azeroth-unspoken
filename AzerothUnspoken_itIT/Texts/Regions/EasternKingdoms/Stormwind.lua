@@ -4794,7 +4794,7 @@ AU:RegisterRegionalTexts("elwynnforest", "itIT", "eastern_stormwind", [==[
 	},
 	["sw.muse.w19.regent.016"] = {
 		"Qualunque cosa dicano Ironforge e Darnassus, quando serve una risposta l'Alleanza si volta ancora verso questa fortezza, e adesso la risposta ha la voce di Bolvar.",
-		"Quattro popoli nella nostra Alleanza, e nei momenti difficili tutti guardano a un reggente che quel compito non l'ha mai chiesto. Poteva andarci molto peggio.",
+		"Cinque popoli nella nostra Alleanza, e nei momenti difficili tutti guardano a un reggente che quel compito non l'ha mai chiesto. Poteva andarci molto peggio.",
 	},
 	["sw.muse.w19.ripple.001"] = {
 		"vede un ragazzino far rimbalzare un sasso piatto sul canale, tre salti e giù, e un barcaiolo di passaggio concedergli un serio cenno d'approvazione.",
