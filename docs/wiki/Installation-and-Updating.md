@@ -68,7 +68,7 @@ In the game's AddOns list, the language and continent folders are marked *Load o
 Enter the world with a character. You should see:
 
 - after a few seconds, the [[setup wizard|First-Run-Wizard]] (only the first time);
-- a small **speak button** with a book icon, a little below the centre of the screen (you can hide it, see [[Settings]]);
+- a small round **speak button** with the addon's logo, beside the narrator box (you can hide it, see [[Settings]]);
 - `/au` in the chat box prints the list of commands.
 
 Type `/au debug` to see a short diagnostic report: the addon version, your client and what the client allows the addon to do. See [[Troubleshooting]].

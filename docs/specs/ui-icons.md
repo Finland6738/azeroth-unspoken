@@ -90,7 +90,7 @@ inside a line of text, 32 over an empty table, 24 on the emote wheel.
 | `content_copy` |  | Copy (a step still to come: the game lets no addon copy a text by itself) | — |
 | `share` |  | Share a piece of the Bard | narrator box |
 | `star` | yes | A favourite | songbook |
-| `ink_pen` |  | The Speak button: a line of your character | Speak button, Settings > Chat |
+| `ink_pen` |  | The Speak button: a line of your character | Settings > Chat, the guide's list of keys (the button itself shows the addon's logo) |
 | `pause` |  | Pause the narrator | narrator box, title bar of the window, Settings > Narrator |
 | `play_arrow` |  | Resume the narrator | narrator box, title bar of the window |
 | `visibility_off` |  | Out of sight: hide the box; a topic to avoid | narrator box, soul page |

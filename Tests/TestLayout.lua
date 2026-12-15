@@ -360,16 +360,11 @@ T.run("UI-4: the voice colours and the narrator's texts keep their contrast in t
 			local ink = Narrator:Ink("text-2", alpha)
 			T.ok(Narrator.WorstContrast(ink, alpha) >= 4.5, ("%s: the muted words (%s) at %.2f"):format(id, ink, alpha))
 		end
-		-- the pieces of the box: the byte counter (on the editor's surface-2), the Paused badge, the speak button's icon
+		-- the pieces of the box: the byte counter (on the editor's surface-2), the channel chip
 		for _, pair in ipairs({ { "text-3", "surface-2", "byte counter" }, { "err", "surface-2", "byte counter, over the limit" },
 			{ "text-2", "surface-2", "channel chip" } }) do
 			local ratio = Th.Contrast(C(pair[1], id), Th.Over(C(pair[2], id), C("bg", id)))
 			T.ok(ratio >= 4.5, ("%s, %s: %s on %s %.2f"):format(id, pair[3], pair[1], pair[2], ratio))
-		end
-		for _, pair in ipairs({ { "text-3", "surface-1", "the speak button's quiet icon" }, { "accent-text", "surface-1", "its lit icon" } }) do
-			local surf = Th.Over(C(pair[2], id), C("bg", id))
-			local ratio = Th.Contrast(Th.Over(C(pair[1], id), surf), surf)
-			T.ok(ratio >= 3, ("%s, %s: %.2f"):format(id, pair[3], ratio))
 		end
 	end
 	Th.Apply(saved)
@@ -455,14 +450,15 @@ T.run("#385: the speak button and its Paused badge read over a white, a grey and
 		local pill = Over("warn", W.BADGE_ALPHA, { Th.Color("surface-1") })
 		T.ok(Th.Contrast({ Th.Color("warn") }, pill) >= 4.5, ("%s: Paused on its pill %.2f"):format(look, Th.Contrast({ Th.Color("warn") }, pill)))
 		for name, world in pairs({ white = { 1, 1, 1, 1 }, grey = { 0.5, 0.5, 0.5, 1 }, black = { 0, 0, 0, 1 } }) do
-			for _, paused in ipairs({ false, true }) do
+			-- quiet, paused, lit (hover or a waiting proposal): each ring keeps the button apart from the world
+			for _, state in ipairs({ { "outline", false }, { "warn", true }, { "accent", false } }) do
+				local token, paused = state[1], state[2]
 				local alpha = paused and NS.SpeakButton.PAUSED_ALPHA or 1
-				local ring = Over(paused and "warn" or "outline", alpha, world)
+				local ring = Over(token, alpha, world)
+				-- the logo (dark, never tinted) sits inside a band of the disc: the band keeps it apart from a dark ring
 				local disc = Over("surface-1", alpha, ring)
-				local icon = Th.Contrast(Over("text-3", alpha, disc), disc)
-				T.ok(icon >= 3, ("%s: the icon over %s, paused %s: %.2f"):format(look, name, tostring(paused), icon))
 				T.ok(Th.Contrast(ring, disc) >= 3 or Th.Contrast(ring, world) >= 3 or Th.Contrast(disc, world) >= 3,
-					("%s: the button stands out from %s, paused %s"):format(look, name, tostring(paused)))
+					("%s: the button (%s ring) stands out from %s"):format(look, token, name))
 			end
 		end
 	end)

@@ -532,6 +532,8 @@ function Widget:CreateTexture(_, layer, _, sub)
 end
 -- UI-ECO UI-2: what the theme sets on a region is kept, so a test can read the colour a theme gave it
 function Widget:SetVertexColor(r, g, b, a) self._s.vertex = { r, g, b, a or 1 } end
+function Widget:SetDesaturated(d) self._s.desaturated = d and true or nil end
+function Widget:IsDesaturated() return self._s.desaturated == true end
 function Widget:GetVertexColor() local c = self._s.vertex or { 1, 1, 1, 1 }; return c[1], c[2], c[3], c[4] end
 function Widget:SetColorTexture(r, g, b, a) self._s.colorTex = { r, g, b, a or 1 } end
 function Widget:SetTextColor(r, g, b, a) self._s.textColor = { r, g, b, a or 1 } end
