@@ -8,6 +8,10 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ## [Unreleased]
 
+### Changed
+
+- **Decision: shared code comes from azeroth-lib and a kit** (documents only, nothing changes in the addon): [ADR 0068](docs/adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) amends ADR 0058 and 0064, which ruled out a shared library.
+
 ## [0.3.9] - 2026-12-15
 
 A development preview on top of 0.3.8. It teaches the addon **the places WoW Forever adds** and gives most of them a voice

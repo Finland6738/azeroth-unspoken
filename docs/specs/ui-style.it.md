@@ -264,7 +264,8 @@ i bagliori e le animazioni sono previsioni fino ad allora.
 ## 4. La fonte: Azeroth Accord, e come si leggono le sezioni da 4 a 11
 
 L'interfaccia di Azeroth Unspoken (AU) è, da UI-AC1 in poi, l'interfaccia di **Azeroth Accord**, l'altro addon del proprietario per lo stesso
-client (Interface 16001, Lua 5.1). Accord si **legge soltanto**: non si modifica mai e non diventa una libreria condivisa. Le sue fonti:
+client (Interface 16001, Lua 5.1). Accord si **legge soltanto**: da qui non si modifica mai. La parte comune passa al kit condiviso quando il kit la contiene
+([ADR 0068](../adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md)). Le sue fonti:
 
 - nel repository fratello, clonato accanto a questo: `../azeroth-accord`; su GitHub: `Finland6738/azeroth-accord`;
 - le sue decisioni: ADR 0021 (il look della famiglia FDCP) e ADR 0027 (le regole di Material 3 adattate ad Accord);

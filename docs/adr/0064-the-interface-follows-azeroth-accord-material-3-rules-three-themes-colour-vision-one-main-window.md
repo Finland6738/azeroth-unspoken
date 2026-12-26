@@ -1,6 +1,7 @@
 # 0064. The interface follows Azeroth Accord: Material 3 rules, three themes, colour vision and one main window
 
 - Status: Accepted (a plan, step UI-AC0; nothing built yet, and nothing seen in the game client). Supersedes decisions 1 (separate windows) and 3 (two themes only) of [ADR 0058](0058-nebula-ecosystem-look-and-credits.md); the rest of 0058 stays
+- Decision 7 amended by [ADR 0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) (2026-12-26): shared code comes from azeroth-lib and the kit
 - Date: 2026-12-08 (owner decisions of 2026-12-08; tracking issue [#532](https://github.com/Finland6738/azeroth-unspoken/issues/532))
 
 ## Context

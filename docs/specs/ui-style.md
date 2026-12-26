@@ -267,7 +267,8 @@ shapes, the glows and the animations are predictions until then.
 ## 4. The source: Azeroth Accord, and how to read sections 4 to 11
 
 The interface of Azeroth Unspoken (AU) is, from UI-AC1 on, the interface of **Azeroth Accord**, the owner's other addon for the same client
-(Interface 16001, Lua 5.1). Accord is **read only**: never changed, never a shared library. Its sources:
+(Interface 16001, Lua 5.1). Accord is **read only**: never changed from here. The common part moves to the shared kit when the kit has it
+([ADR 0068](../adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md)). Its sources:
 
 - in the sister repository checked out next to this one: `../azeroth-accord`; on GitHub: `Finland6738/azeroth-accord`;
 - its decisions: ADR 0021 (the FDCP family look) and ADR 0027 (Material 3 rules adapted to Accord);

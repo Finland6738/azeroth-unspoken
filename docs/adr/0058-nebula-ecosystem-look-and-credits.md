@@ -2,6 +2,7 @@
 
 - Status: Accepted (a plan; nothing built yet, and nothing seen in the game client). Supersedes the flat bronze window look of [#187](https://github.com/Finland6738/azeroth-unspoken/issues/187), which has no ADR of its own
 - Superseded in part by [ADR 0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md) (2026-12-08): decision 1 (separate windows) and decision 3 (two themes only). Journal, Relationships, Soul, Settings and Info become one main window like Azeroth Accord's, and the themes are Nebula, Aurora and Accord. The rest of this ADR stays
+- Amended by [ADR 0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) (2026-12-26): shared code comes from azeroth-lib and the kit; the "no shared library" part no longer holds
 - Date: 2026-11-23 (owner's approval of the UI-ECO plan, step UI-0; tracking issue [#284](https://github.com/Finland6738/azeroth-unspoken/issues/284))
 
 ## Context
