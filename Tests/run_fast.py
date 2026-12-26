@@ -8,7 +8,7 @@ It runs what a code or documentation change can break, in minutes:
     that a failure, as in CI), the documentation, wiki, link, locale, theme, mockup, privacy, workflow and packaging
     checks, and the consistency of versions, numbers and the SavedVariables of releases (Tests/check_consistency.py).
 It does not replace Tests/run_tests.py: the whole suite (content counts, the validator, the benchmarks, the archive)
-still runs before a content wave or a release, and on every pull request in CI.
+still runs before a content wave or a release. No workflow runs either suite (ADR 0022).
 """
 import os
 import subprocess

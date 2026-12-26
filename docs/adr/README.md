@@ -75,7 +75,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0065](0065-pause-freezes-the-narrator-and-resume-continues-the-same-line.md) | Pause freezes the narrator, and Resume continues the same line | accepted (step FX-5; amends 0003 and 0060; untested in game) |
 | [0066](0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md) | The Skyborne: one token, two orders, and one table of peoples | accepted (step SKY-1; amends 0048 and 0050; untested in game) |
 | [0067](0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md) | The places of Forever: one table, contested ground, and Dalaran by its name | accepted (step PLACES-1; amends 0048 and 0050; untested in game) |
-| [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package (amends 0058 and 0064) | accepted (nothing adopted yet) |
+| [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package | accepted (amends 0058 and 0064; nothing adopted yet) |
 
 ## Pending decisions
 

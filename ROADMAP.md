@@ -24,15 +24,11 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 - **One step, one session, one PR.** A step groups issues that touch the same files, so two open PRs never edit the same code. One session runs at a time.
   - Exception: a docs-only or read-only session, such as a step 0 of a plan, may run beside a code step if it touches none of its files.
 - **The PR is opened when the step is done**, not before. Done means:
-  - the local suite is green for a code step (CI `Tests` counts for a content wave);
+  - the local suite is green: no workflow runs the tests (owner, 2026-12-26), so the PR says which suite ran, on which commit;
   - `check_docs`, `check_privacy` and, for anything that goes in the zip, `check_package` pass;
   - the docs are updated in the same PR (CONTRIBUTING §5.9).
 - **The PR closes its issues** (`Closes #N`, one line each). It names the issues it found already fixed, and the checks only the game client can do.
-- **Merge** as soon as:
-  - `Docs rule` is green;
-  - the last CI run on `main` is green.
-
-  Squash merge with the PR title. `Tests` on the PR is not awaited until 1.0 (owner, 2026-11-25), but a red run on `main` is fixed before any other merge.
+- **Merge** as soon as `Docs rule` is green and the local suite has passed on the last commit. Squash merge with the PR title.
 - **A content wave** is its own PR and runs only when no code step is open, so the CHANGELOG and the archive never conflict.
 
 ### When to release
@@ -69,7 +65,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 | **M8 Content 1** | one per wave, 0.3.6 to 0.4.5 | Waves W36–W45 | waves |
 | **M9 New ideas and content 2** | one per wave, 0.4.6 to 0.5.9 | The small new ideas of the review; waves W46–W59 | ID-1 … ID-3, waves |
 | **M10 Voices together** | with the next wave | Songs and poems review, resonance between addons, Social RP (old S10) | SR-1 … SR-3 |
-| **M11 Release 1.0** | **1.0.0** | In-game test pass, polish, the remaining ideas, `Tests` required again | V-1 … V-4 |
+| **M11 Release 1.0** | **1.0.0** | In-game test pass, polish, the remaining ideas, the whole local suite green | V-1 … V-4 |
 
 The order is a choice. M6 comes first because:
 - `main` already holds a changed install (LANG) and a privacy bug is open (#330), and both should reach players soon;
@@ -157,7 +153,7 @@ The owner asked for these after the last wave. Each starts with a plan the owner
 |---|---|---|
 | **V-1 In-game pass** (owner) | G1–G4, `docs/G1_checklist.md`, #530, the `in-game` issue of UI-AC5 (#566) and every issue still labelled `in-game`. What fails becomes issues | owner |
 | **V-2 Fixes from the pass** | One or more FX steps, grouped by file as above | per step |
-| **V-3 Polish** (old S12) | Profiling, manual, privacy, troubleshooting, Definition of Done. The last ideas, done or moved past 1.0 with the owner: #516 N-10, #517 N-11, #519 N-13, #523 N-17. `Tests` becomes required again on `main` | Sonnet · medium |
+| **V-3 Polish** (old S12) | Profiling, manual, privacy, troubleshooting, Definition of Done. The last ideas, done or moved past 1.0 with the owner: #516 N-10, #517 N-11, #519 N-13, #523 N-17. The whole local suite green on the release commit | Sonnet · medium |
 | **V-4 Release 1.0.0** | As above, with the smoke test | Sonnet · medium |
 
 The content target of old step S11 (1,000 intentions) is already exceeded by the waves.
@@ -188,7 +184,7 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 3. At the end, with the tests passing:
    - `git push -u origin <branch>`;
    - `gh pr create --base main`, with a title and description that summarize the step and what was not verified (the PR template has the checklist);
-   - wait for the required check `Docs rule` (until release 1.0, `Tests` is not waited for: check that the last CI run on `main` is green, and fix it first if it is not);
+   - wait for the required check `Docs rule` (no workflow runs the tests: they have passed locally at this point);
    - `gh pr merge --squash --delete-branch`, without asking for confirmation.
 4. After the merge, update the installation in `AddOns` with the files from `main`.
 5. Never `--force` on `main`, never rewrite already published history, never skip the hooks.
@@ -202,8 +198,9 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
   2. the affected documents: `docs/ARCHITECTURE.md`, an ADR (and the index) if a decision changed, `AzerothUnspoken/PACK_FORMAT.md` if the pack API changed, `README.md` and `README.it.md`, `docs/G1_checklist.md` if the behavior needs confirmation in game;
   3. **the affected wiki pages in `docs/wiki/`** for any user-visible change (commands, settings, defaults, behavior, privacy, troubleshooting).
 - **The wiki is never edited on GitHub.** `docs/wiki/` is the only source; the workflow `Wiki sync` publishes it on every merge to `main` that changes `docs/wiki/` (or by hand: Actions > Wiki sync > Run workflow). A change made in the browser is overwritten.
-- **CI must be green before merging.** The workflow `CI` (job `Tests`) runs the whole offline suite on every PR and on `main`; the workflow `Docs rule` (job `Docs rule`) fails a PR that changes `AzerothUnspoken/` or `AzerothUnspoken_Example/` without also changing `CHANGELOG.md` and at least one of `docs/` (wiki included), `README.md`, `README.it.md`, `AzerothUnspoken/PACK_FORMAT.md`. The label **`no-docs-needed`** skips the docs rule, only for pure refactors or tests. `main` is protected: `Docs rule` must pass, no force push, no deletion; no reviews are required. Until release 1.0, `Tests` (and the faster `Fast checks`) are not required status checks: the merge does not wait for them, and a red run on `main` is fixed before the next merge (owner, 2026-11-25).
-- If CI fails, fix the cause and push again; never merge red, never skip a check, never disable the protection from a session.
+- **The tests run locally, not on GitHub** (owner, 2026-12-26): no workflow runs `Tests/run_tests.py` or `Tests/run_fast.py`, on a push or on a pull request. The suite must have passed on the last commit before merging.
+- **`Docs rule` must be green before merging.** The workflow `Docs rule` (job `Docs rule`) fails a PR that changes `AzerothUnspoken/` or `AzerothUnspoken_Example/` without also changing `CHANGELOG.md` and at least one of `docs/` (wiki included), `README.md`, `README.it.md`, `AzerothUnspoken/PACK_FORMAT.md`. The label **`no-docs-needed`** skips the docs rule, only for pure refactors or tests. `main` is protected: `Docs rule` must pass, no force push, no deletion; no reviews are required.
+- If a check fails, local or on GitHub, fix the cause and push again; never merge red, never skip a check, never disable the protection from a session.
 
 ### Language
 

@@ -10,6 +10,7 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ### Changed
 
+- **The tests no longer run on GitHub** (repository only, nothing changes in the addon): the workflow `CI` is removed, so no push and no pull request starts the test suites. They run on the developer's machine before a merge ([ADR 0022](docs/adr/0022-automatic-rules-ci-docs-check-and-wiki-sync.md), amendment). The docs rule, the content report, the sign-off notice and the wiki sync stay.
 - **Decision: shared code comes from azeroth-lib and a kit** (documents only, nothing changes in the addon): [ADR 0068](docs/adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) amends ADR 0058 and 0064, which ruled out a shared library.
 
 ## [0.3.9] - 2026-12-15

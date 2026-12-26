@@ -55,7 +55,7 @@ def docs_rule():
         check(not ok, f"language and regional packs count as the addon (#85, #101): {path} alone fails")
     ok, msg = ev([code], ["bug", "no-docs-needed"])
     check(ok and "skipped" in msg, "label no-docs-needed: skipped")
-    ok, _ = ev(["Tests/TestSoul.lua", "tools/install_addon.py", ".github/workflows/ci.yml", "ROADMAP.md"], [])
+    ok, _ = ev(["Tests/TestSoul.lua", "tools/install_addon.py", ".github/workflows/docs-check.yml", "ROADMAP.md"], [])
     check(ok, "tests, tools, workflows and roadmap only: the rule does not apply")
     ok, _ = ev(["AzerothUnspoken/PACK_FORMAT.md"], [])
     check(ok, "the pack guide alone is documentation, not an addon change")
@@ -88,7 +88,7 @@ def workflows():
     for f in files:
         with open(f, encoding="utf-8", newline="") as fh:
             names[os.path.basename(f)] = fh.read()
-    for needed in ("ci.yml", "docs-check.yml", "wiki-sync.yml", "content-report.yml"):
+    for needed in ("docs-check.yml", "wiki-sync.yml", "content-report.yml"):
         check(needed in names, f"{needed} exists")
     for name, text in names.items():
         uses = re.findall(r"^\s*(?:-\s*)?uses:\s*(\S+)", text, re.MULTILINE)
@@ -97,11 +97,9 @@ def workflows():
             check(re.fullmatch(r"[\w.-]+/[\w./-]+@[0-9a-f]{40}", u) is not None, f"{name}: {u} is pinned to a commit")
         check(re.search(r"^permissions:", text, re.MULTILINE) is not None, f"{name}: declares permissions")
         check("\r" not in text, f"{name}: LF line endings")
-    ci = names.get("ci.yml", "")
-    check(re.search(r"^on:\n  pull_request:\n  push:\n    branches: \[main\]", ci, re.MULTILINE) is not None,
-          "ci.yml runs on pull requests and on pushes to main")
-    check("name: Tests" in ci and "AU_API_JSON" in ci and "Atraeau/WoW-Addons" in ci and "run_tests.py" in ci,
-          "ci.yml: job Tests, API dump cloned in the runner, full suite")
+    # the owner took the tests out of the workflows on 2026-12-26 (ADR 0022): they run on the developer's machine
+    for name, text in names.items():
+        check("run_tests.py" not in text and "run_fast.py" not in text, f"{name}: does not run the test suites")
     check(not os.path.exists(os.path.join(ROOT, "WoW-Addons")), "the API dump is not inside the repository")
     docs = names.get("docs-check.yml", "")
     check("name: Docs rule" in docs and "labeled" in docs and "check_pr_docs.py" in docs, "docs-check.yml: job Docs rule, re-runs on labels")

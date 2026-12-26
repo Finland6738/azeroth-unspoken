@@ -1,6 +1,6 @@
 # 0022. Automatic rules: CI, a docs check and the wiki sync
 
-- Status: Accepted
+- Status: Accepted, amended on 2026-11-25 and on 2026-12-26 (the tests left the workflows: point 1 no longer holds)
 - Date: 2026-10-29 (task R1)
 
 ## Context
@@ -22,6 +22,14 @@ Three GitHub Actions workflows, a PR template, and a protection of `main`.
 6. **Actions are pinned to a commit** (with the version in a comment), the workflows declare the least permissions they need, and no workflow runs code from a pull request with write access or secrets (`pull_request`, read-only token).
 
 **Amendment (owner, 2026-11-25): until release 1.0, `Tests` is not a required check.** The full suite took about 30 minutes on CI after W22, and every PR had already run it locally (about 26 minutes), so each content wave waited twice for the same tests. Now only `Docs rule` is required. `Tests` still runs on every PR and on every push to `main`. Before each merge, the last run on `main` must be green; a red run is fixed by the next PR before anything else. Before release 1.0, `Tests` becomes required again, and the release needs it green. What CI adds over the local run (a Linux random stream, `check_api.py` with the API dump) is therefore found at most one merge later, not before.
+
+**Amendment (owner, 2026-12-26): no workflow runs the tests.** `.github/workflows/ci.yml`, with its jobs `Tests` and `Fast checks`, is removed: nothing runs the suites on a push or on a pull request, and there is no manual run either. This replaces point 1 of the decision and the amendment above, the return of `Tests` as a required check before 1.0 included. `Docs rule`, `Wiki sync`, `Content coverage` and the advisory sign-off check stay: they do not run the suites, and `Docs rule` is still the one required check. `Tests/check_rules.py` fails if a workflow runs a suite again.
+
+What this costs, and what stands in for it:
+
+- The local run is the only proof, so the PR says which suite ran and on which commit. The whole suite takes from one to two and a half hours on a desktop, the fast one minutes.
+- Nobody runs the tests on Linux any more, where the random stream differs, nor on a clean machine: a test that passes only here stays hidden.
+- `check_api.py` needs the API dump ([ADR 0010](0010-forever-api-dump-as-reference.md)) on the developer's machine. Without it the check is skipped with a warning, unless `AU_REQUIRE_API=1` is set.
 
 ## Alternatives considered
 
