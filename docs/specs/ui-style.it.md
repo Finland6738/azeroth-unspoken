@@ -50,7 +50,7 @@ Che cosa si prende senza cambiarlo:
 FDCP ha una finestra principale con schede orizzontali (FDCP §6). AU **no**: tiene le sue finestre separate, perché il narratore deve restare
 visibile accanto ad esse e ogni finestra si apre da sola, con un comando o un pulsante
 ([#181](https://github.com/Finland6738/azeroth-unspoken/issues/181)). Ogni finestra è costruita da `W.Window` (il nome resta) sul guscio di FDCP:
-barra del titolo di 52 punti (il logo tondo di Azeroth Unspoken, `assets/logo-source.webp`, il nome della finestra in Orbitron, un sottotitolo mono, un chip di stato quando la finestra ne ha uno, il pulsante di chiusura), forma
+barra del titolo di 52 punti (il logo tondo di Azeroth Unspoken, `assets/logo-icon.jpg`, il nome della finestra in Orbitron, un sottotitolo mono, un chip di stato quando la finestra ne ha uno, il pulsante di chiusura), forma
 della finestra a 12 con il suo anello e l'ombra, trascinabile, trattenuta nello schermo, Esc la chiude, la scala delle finestre di
 [#182](https://github.com/Finland6738/azeroth-unspoken/issues/182). `Windows.lua` continua a impilarle, a portarle in primo piano e a spostare il narratore. Una finestra con
 sezioni usa le Schede (FDCP §3) *dentro* di sé, mai per contenere altre finestre. La posizione si ricorda per personaggio.

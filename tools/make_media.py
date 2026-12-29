@@ -19,7 +19,7 @@ file belongs to a theme. All files are 32-bit uncompressed TGA with power-of-two
   disc_256          256x256  filled circle, large: the emote wheel's disc and dead zone keep a sharp edge (ADR 0059)
   wedge_4..wedge_12 256x256  one slice of a wheel of 4 to 12, centred at the top: the slice under the mouse, turned to its place
   ring_256          256x256  2 px ring of the same circle: the edge of the emote wheel and of its dead zone
-  logo_256, logo_64          the addon's own logo from assets/logo-source.webp, with a round mask (full colour, never tinted)
+  logo_256, logo_64          the addon's own logo from assets/logo-icon.jpg, with a round mask (full colour, never tinted)
   nebula_dark_256, nebula_light_256   the NEBULA community logo with its word, from assets/nebula/nebula-logo-dark.png (Nebula,
                              the dark theme) and assets/nebula/nebula-logo-light.png (Aurora): the credits on Settings > Info.
                              Full colour, never tinted; the 512x492 art is centred on a transparent square (UI-ECO step UI-7)
@@ -36,6 +36,9 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "AzerothUnspoken", "Media")
 SS = 4   # supersampling
+# The square of assets/logo-icon.jpg (left, top, right, bottom) that the logo textures show: the picture without its empty
+# margin, wide enough that a round mask cuts nothing that matters.
+LOGO_CROP = (67, 44, 927, 904)
 # Files of Media/ this tool does not make (the glossy pill of Azeroth Guild Finder, through Azeroth Accord)
 COPIED = ("pill_fill", "pill_gloss", "pill_rim")
 
@@ -93,10 +96,10 @@ def radial(size):
 
 
 def logo_round(size):
-    """The addon's own logo (assets/logo-source.webp, no transparency) cut to a circle: the title bar and the credits show
+    """The addon's own logo drawn for small sizes (assets/logo-icon.jpg, no transparency) cut to a circle: the title bar and the credits show
     it round. Full colour, anti-aliased edge, never tinted."""
-    logo = Image.open(os.path.join(ROOT, "assets", "logo-source.webp")).convert("RGBA")
-    img = logo.resize((size, size), Image.LANCZOS)
+    logo = Image.open(os.path.join(ROOT, "assets", "logo-icon.jpg")).convert("RGBA")
+    img = logo.crop(LOGO_CROP).resize((size, size), Image.LANCZOS)
     img.putalpha(circle(size))
     return img
 

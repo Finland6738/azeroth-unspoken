@@ -50,7 +50,7 @@ What is taken over unchanged:
 FDCP has one main window with horizontal tabs (FDCP §6). AU does **not**: it keeps its separate windows, because the narrator
 has to stay visible beside them and each window is opened on its own by a command or a button
 ([#181](https://github.com/Finland6738/azeroth-unspoken/issues/181)). Each window is built by `W.Window` (the name stays) on the FDCP
-shell: the 52-point title bar (the addon's own round logo, `assets/logo-source.webp`, the window's name in Orbitron, a mono subtitle, a status chip when the
+shell: the 52-point title bar (the addon's own round logo, `assets/logo-icon.jpg`, the window's name in Orbitron, a mono subtitle, a status chip when the
 window has one, the close box), the 12-unit window shape with its ring and shadow, movable, clamped to the screen, Esc closes it, the window scale
 of [#182](https://github.com/Finland6738/azeroth-unspoken/issues/182). `Windows.lua` still stacks and raises them and moves the narrator out of the way. A window with
 sections uses Tabs (FDCP §3) *inside* itself, never to hold other windows. The position is remembered per character.

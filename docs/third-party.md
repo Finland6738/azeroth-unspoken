@@ -69,7 +69,7 @@ they are covered by GPL-3.0-or-later like the tool that makes them.
 
 ## The addon's own logo (`Media/logo_256.tga`, `Media/logo_64.tga`)
 
-Made by `tools/make_media.py` from `assets/logo-source.webp`, the addon's own logo (an open scroll with a green wisp rising
+Made by `tools/make_media.py` from `assets/logo-icon.jpg`, the addon's own logo drawn for small sizes (an open scroll with a green wisp rising
 from it), supplied by the repository owner, cut to a circle with an anti-aliased edge. It is a picture of the project and
 not part of the code: the GPL-3.0 of the code does not by itself grant a right to use the logo to present another project.
 
