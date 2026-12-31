@@ -445,7 +445,7 @@ local function DeepCopy(v)
 end
 Config.DeepCopy = DeepCopy
 
--- Aggiunge a saved ciò che manca rispetto a defaults, ricorsivamente.
+-- Aggiunge a saved ciò che manca rispetto a defaults, ricorsivamente (the saved files are filled by Store, in Config:Load).
 -- Non tocca i valori esistenti né le chiavi sconosciute.
 function Config.Merge(defaults, saved)
 	for k, v in pairs(defaults) do
@@ -573,9 +573,9 @@ Config.migrations = {
 		[3] = function() end,
 		-- 4: nessun cambiamento alle impostazioni (versione allineata a quella del personaggio, che cambia con S6)
 		[4] = function() end,
-		-- 5: nessun cambiamento alle impostazioni esistenti (le nuove, `relations` e il modulo, le aggiunge Merge)
+		-- 5: nessun cambiamento alle impostazioni esistenti (le nuove, `relations` e il modulo, le aggiunge Fill)
 		[5] = function() end,
-		-- 6: nessun cambiamento alle impostazioni esistenti (la nuova sezione `arcs` la aggiunge Merge)
+		-- 6: nessun cambiamento alle impostazioni esistenti (la nuova sezione `arcs` la aggiunge Fill)
 		[6] = function() end,
 		-- 7: nessun cambiamento alle impostazioni (versione allineata a quella del personaggio, che cambia con #86)
 		[7] = function() end,
@@ -587,7 +587,7 @@ Config.migrations = {
 		-- 2: nessun cambiamento ai dati del personaggio (versione allineata a quella globale)
 		[2] = function() end,
 		-- 3: personality (segnaposto vuoto fino a S4) diventa il profilo del Character Soul. Una tabella vuota o
-		-- rovinata parte dal profilo neutro; i campi che mancano li aggiunge Merge, i valori dei tratti li ripulisce
+		-- rovinata parte dal profilo neutro; i campi che mancano li aggiunge Fill, i valori dei tratti li ripulisce
 		-- Personality:Sanitize all'avvio.
 		[3] = function(db)
 			local p = db.personality
@@ -603,7 +603,7 @@ Config.migrations = {
 			if p.version == nil then p.version = 1 end
 		end,
 		-- 4: memories (segnaposto vuoto fino a S5) diventa la Living Memory. Una tabella vuota o rovinata riparte da zero;
-		-- i campi che mancano li aggiunge Merge e le voci malformate le scarta LivingMemory:Sanitize all'avvio.
+		-- i campi che mancano li aggiunge Fill e le voci malformate le scarta LivingMemory:Sanitize all'avvio.
 		[4] = function(db)
 			local m = db.memories
 			if type(m) ~= "table" then
@@ -616,7 +616,7 @@ Config.migrations = {
 			end
 			if m.version == nil then m.version = 1 end
 		end,
-		-- 5: relationships (assente prima di S6b) nasce vuoto con Merge. Una tabella rovinata riparte da zero; le voci
+		-- 5: relationships (assente prima di S6b) nasce vuoto con Fill. Una tabella rovinata riparte da zero; le voci
 		-- malformate le scarta Relationships:Sanitize all'avvio e i valori degli assi li riporta nei limiti.
 		[5] = function(db)
 			local r = db.relationships
@@ -630,7 +630,7 @@ Config.migrations = {
 			if type(r.version) ~= "number" then r.version = 1 end
 		end,
 		-- 6: arcs (segnaposto vuoto fino a S8) diventa lo stato dei Story Arcs. Una tabella vuota, rovinata o senza
-		-- `items` riparte da zero con Merge; la forma interna la ripulisce StoryArcs:Sanitize all'avvio.
+		-- `items` riparte da zero con Fill; la forma interna la ripulisce StoryArcs:Sanitize all'avvio.
 		[6] = function(db)
 			local a = db.arcs
 			if a == nil then return end
@@ -662,43 +662,6 @@ Config.migrations = {
 	},
 }
 
--- false se i dati vengono da una versione più nuova dell'addon (Load li usa su una copia, senza toccarli)
--- o se una migrazione fallisce
----Porta i dati alla versione corrente dello schema.
----@param db table
----@param kind "global"|"character"
----@return boolean ok false se i dati vengono da una versione più nuova o una migrazione fallisce
-function Config:Migrate(db, kind)
-	local current = self:SchemaOf(db)
-	if current > self.SCHEMA_VERSION then
-		NS.Diagnostics:Error("config", ("%s schemaVersion %s > %d"):format(kind, tostring(current), self.SCHEMA_VERSION))
-		return false
-	end
-	for v = current + 1, self.SCHEMA_VERSION do
-		local step = self.migrations[kind] and self.migrations[kind][v]
-		if step and not NS.Diagnostics:Guard("migrate:" .. kind .. ":" .. v, step, db) then return false end
-		db.schemaVersion = v
-	end
-	db.schemaVersion = self.SCHEMA_VERSION   -- anche quando non c'era nulla da fare (un valore non intero si normalizza)
-	return true
-end
-
----La versione dello schema di un file, come intero: un valore assente, non numerico, NaN, infinito o negativo conta 0
----(file rovinato, riparte dalle migrazioni, che sono idempotenti), uno frazionario si arrotonda per difetto (#51, #154).
----@param db table
----@return number version
-function Config:SchemaOf(db)
-	local n = tonumber(db.schemaVersion)
-	if not n or n ~= n or n < 0 or n == math.huge then return 0 end
-	return math.floor(n)
-end
-
----@param db table
----@return boolean newer i dati sono stati scritti da una versione dell'addon più nuova di questa
-function Config:IsNewerSchema(db)
-	return self:SchemaOf(db) > self.SCHEMA_VERSION
-end
-
 ---What earlier versions saved and nothing reads (#471, #485): the preset "social" becomes "custom" with the modules it
 ---had set, so the player keeps what they were playing with; the keys never read are removed. Idempotent, and not a schema
 ---migration: no data that anything reads changes, and a higher schemaVersion would make an older addon read the whole
@@ -717,73 +680,110 @@ function Config.Retire(settings, char)
 	if type(char.history) == "table" and next(char.history) == nil then char.history = nil end
 end
 
--- Dati di uno schema più nuovo (ad esempio dopo un ritorno a una versione precedente dell'addon) non si
--- modificano: né migrazione, né Merge, né Validate, che riporterebbero al predefinito i valori che questa
--- versione non conosce. Si lavora su una copia, scartata a fine sessione; il file salvato resta com'era.
+---------------------------------------------------------------------------
+-- Loading: AzerothLib-Store-1.0 opens the two files, migrates them and fills in the defaults (ADR 0069, step U3)
+---------------------------------------------------------------------------
+-- Opens a saved variable. Store migrates a copy and writes the file only when every step went well. Data of a newer schema,
+-- or whose migration failed, is worked on as a copy that is thrown away: the file stays as it was.
+---@param name string the saved variable
+---@param kind "global"|"character"
+---@return table store
+local function OpenSaved(name, kind)
+	local saved = _G[name]
+	-- a schemaVersion written as a text ("5") or with a fraction (8.5) counts as its whole part (#51, #154): for Store it
+	-- would be a damaged number, and data of a newer schema would be migrated again from 0. Anything else that is no
+	-- number of 0 or more is 0 (`unnumbered`): the migrations are idempotent
+	local written, n = nil, nil
+	if type(saved) == "table" then written, n = saved.schemaVersion, tonumber(saved.schemaVersion) end
+	if n and n >= 0 and n < math.huge then saved.schemaVersion = math.floor(n) end
+	local store = LibStub("AzerothLib-Store-1.0"):Open(name, { schema = Config.SCHEMA_VERSION, field = "schemaVersion",
+		unnumbered = 0, steps = Config.migrations[kind] })
+	if store.readOnly then saved.schemaVersion, store.data.schemaVersion = written, written end
+	if store.readOnly == "newer" then
+		NS.Diagnostics:Error("config", ("%s schemaVersion %s > %d"):format(kind, tostring(store.found), Config.SCHEMA_VERSION))
+	elseif store.readOnly then
+		NS.Diagnostics:Error("migrate:" .. kind, store.why or store.readOnly)
+	end
+	return store
+end
+
+-- Lists what Fill is about to replace, in the words of Validate: Store keeps its own list, but only up to 50 entries and
+-- without the values. A list (a default with a [1]) is given whole or not at all.
+local function NoteTypes(saved, defaults, prefix, issues)
+	for k, def in pairs(defaults) do
+		local path, v = prefix and (prefix .. "." .. k) or k, saved[k]
+		if v ~= nil and (type(v) ~= type(def) or (type(v) == "number" and (v ~= v or math.abs(v) == math.huge))) then
+			table.insert(issues, ("%s: %s -> %s"):format(path, tostring(v), tostring(def)))
+		elseif type(v) == "table" and def[1] == nil then
+			NoteTypes(v, def, path, issues)
+		end
+	end
+end
+
 ---Carica e prepara le impostazioni (NS.db) e i dati del personaggio (NS.cdb).
 ---@return AUSettings
 function Config:Load()
-	if type(AzerothUnspokenDB) ~= "table" then AzerothUnspokenDB = {} end
-	if type(AzerothUnspokenCharacterDB) ~= "table" then AzerothUnspokenCharacterDB = {} end
-	local g, c = AzerothUnspokenDB, AzerothUnspokenCharacterDB
-	self.readOnly = { global = self:IsNewerSchema(g), character = self:IsNewerSchema(c) }
-	self:Migrate(g, "global")   -- con dati più nuovi segnala in diagnostica e non cambia nulla
-	self:Migrate(c, "character")
+	local account, character = OpenSaved("AzerothUnspokenDB", "global"), OpenSaved("AzerothUnspokenCharacterDB", "character")
+	self.readOnly = { global = account.readOnly ~= nil, character = character.readOnly ~= nil }
+	self.readOnlyWhy = { global = account.readOnly, character = character.readOnly }   -- "newer" | "failed"
 
-	local settings = g.settings
-	if self.readOnly.global then
-		settings = DeepCopy(type(settings) == "table" and settings or {})
-	elseif type(settings) ~= "table" then
-		settings = {}
-		g.settings = settings
-	end
+	if type(account.data.settings) ~= "table" then account:Fill({ settings = {} }) end
+	local settings, char = account.data.settings, character.data
 	-- UI-ECO UI-2: a player who had turned the narrator's fades off (reduceMotion, #177) keeps that choice: the new
 	-- general setting `animations` starts off for them. Only when `animations` is not there yet, so it runs once.
 	local ui = settings.ui
 	if type(ui) == "table" and ui.animations == nil and type(ui.narrator) == "table" and ui.narrator.reduceMotion == true then
 		ui.animations = false
 	end
-	local char = c
-	if self.readOnly.character then char = DeepCopy(c) end
 	Config.Retire(settings, char)
-	Config.Merge(self.defaults, settings)
-	self.issues = self:Validate(settings)
+	self.issues = {}
+	NoteTypes(settings, self.defaults, nil, self.issues)
+	account:Fill({ settings = self.defaults })
+	-- the wheel's own preset is a list, which Fill leaves as it is: its missing slices are added here
+	Config.Merge(self.defaults.ui.wheel.sets.default, settings.ui.wheel.sets.default)
+	self:Validate(settings, nil, nil, self.issues)
 
 	-- a section written by a newer internal version of its module (personality, emotion, memories, relationships,
-	-- arcs) is neither completed nor validated: Merge and Validate would reset what this version does not know. The
+	-- arcs) is neither completed nor validated: Fill and Validate would reset what this version does not know. The
 	-- module sees it as it is and goes read-only (ADR 0006 §5, #154).
-	local newer = {}
+	local defaults, versions = DeepCopy(self.characterDefaults), {}
+	self.newerSections = {}
 	for key, def in pairs(self.characterDefaults) do
-		local saved = char[key]
-		if type(def) == "table" and type(def.version) == "number" and type(saved) == "table"
-			and type(saved.version) == "number" and saved.version > def.version and saved.version < math.huge then
-			newer[key], char[key] = saved, nil
+		local version, saved = def.version, char[key]
+		if version and type(saved) == "table" and type(saved.version) == "number" and saved.version > version
+			and saved.version < math.huge then
+			self.newerSections[key], defaults[key] = true, nil
+		elseif version then
+			versions[key], defaults[key].version = version, nil
 		end
 	end
-	Config.Merge(self.characterDefaults, char)
-	self:Validate(char, self.characterDefaults, "character", self.issues)
-	self.newerSections = {}
-	for key, saved in pairs(newer) do
-		char[key] = saved
-		self.newerSections[key] = true
+	NoteTypes(char, defaults, "character", self.issues)
+	character:Fill(defaults)
+	-- the version of a section is not a default to Fill: a damaged one is judged by Validate and by its module. A section
+	-- without one gets today's, as before Store
+	for key, version in pairs(versions) do
+		defaults[key].version = version
+		if char[key].version == nil then char[key].version = version end
 	end
+	self:Validate(char, defaults, "character", self.issues)
 	self.noticed = nil
 
 	NS.db, NS.cdb = settings, char
-	-- the account-level table, for the shared list of people (#114): data from a newer schema is not touched or used
-	NS.gdb = (not self.readOnly.global) and g or nil
+	-- the account-level table, for the shared list of people (#114): data that will not be saved is not touched or used
+	NS.gdb = (not self.readOnly.global) and account.data or nil
 	return settings
 end
 
 ---------------------------------------------------------------------------
--- Data from a newer version (#389): it is read and never written, so what changes in this session is lost. Say it
+-- Data that is not saved: from a newer version (#389), or whose migration failed (ADR 0069). It is read and never written,
+-- so what changes in this session is lost. Say it
 ---------------------------------------------------------------------------
 -- the parts in the order the notice names them
 Config.READ_ONLY_PARTS = { "settings", "character", "personality", "emotion", "memories", "relationships", "arcs",
 	"songbook", "sharedPlayers" }
 
----The parts of the saved data a newer version wrote: the whole settings or character file (schema), a section of the
----character (its internal version) or the account's shared list of people.
+---The parts of the saved data that are only read: the whole settings or character file (a newer schema, or a failed
+---migration), a section of the character (a newer internal version) or the account's shared list of people.
 ---@return string[] parts of Config.READ_ONLY_PARTS, empty when everything is saved as usual
 function Config:ReadOnlyParts()
 	local found = {}
@@ -804,13 +804,28 @@ function Config:ReadOnlyParts()
 	return out
 end
 
----The notice about data from a newer version, in the language in use; nil when everything is saved as usual.
+---Is a file read-only because its migration failed, and not because a newer version wrote it?
+---@param kind "global"|"character"
+---@return boolean
+function Config:MigrationFailed(kind)
+	local why = self.readOnlyWhy and self.readOnlyWhy[kind]
+	return why ~= nil and why ~= "newer"
+end
+
+---The notice about data that is not saved, in the language in use: one line for what could not be
+---migrated, one for what a newer version wrote (only this one is solved by an update). nil when everything is saved as usual.
 ---@return string?
 function Config:ReadOnlyNotice()
 	local parts = self:ReadOnlyParts()
 	if #parts == 0 then return nil end
-	for i, id in ipairs(parts) do parts[i] = NS:L("ro_part_" .. id) end
-	return NS:L("ro_notice", table.concat(parts, ", "))
+	local newer, failed, lines = {}, {}, {}
+	for _, id in ipairs(parts) do
+		local broken = (id == "settings" and self:MigrationFailed("global")) or (id == "character" and self:MigrationFailed("character"))
+		table.insert(broken and failed or newer, NS:L("ro_part_" .. id))
+	end
+	if #failed > 0 then table.insert(lines, NS:L("ro_notice_failed", table.concat(failed, ", "))) end
+	if #newer > 0 then table.insert(lines, NS:L("ro_notice", table.concat(newer, ", "))) end
+	return table.concat(lines, "\n")
 end
 
 ---Prints the notice once per session (login or /reload; the settings panel keeps showing it).

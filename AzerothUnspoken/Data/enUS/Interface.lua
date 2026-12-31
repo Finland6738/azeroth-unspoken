@@ -532,6 +532,7 @@ NS:RegisterLanguage("en", {
 		wheel_delete_confirm = "this deletes the preset \"%s\". To confirm, repeat the same command within %d seconds.",
 		init_failed = "the addon could not finish starting (%s). Type /au debug for the error.",
 		ro_notice = "your saved data comes from a newer version of Azeroth Unspoken. It is read but not changed: what you change here (%s) is lost at logout or /reload. Update the addon to keep it.",
+		ro_notice_failed = "your saved data could not be updated: an error stopped it. The saved data stays as it was, but what you change here (%s) is lost at logout or /reload. /au debug shows the error: please report it.",
 		ro_part_settings = "settings", ro_part_character = "this character's data", ro_part_personality = "soul",
 		ro_part_emotion = "emotions", ro_part_memories = "journal", ro_part_relationships = "relationships",
 		ro_part_arcs = "stories", ro_part_songbook = "songbook", ro_part_sharedPlayers = "shared list of people",

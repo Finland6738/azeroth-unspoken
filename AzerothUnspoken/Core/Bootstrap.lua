@@ -4,7 +4,7 @@
 ---@field version string
 ---@field db AUSettings impostazioni dell'account (AzerothUnspokenDB.settings)
 ---@field cdb table dati del personaggio (AzerothUnspokenCharacterDB)
----@field gdb? table account-level data (AzerothUnspokenDB: settings and sharedPlayers); nil when it comes from a newer schema
+---@field gdb? table account-level data (AzerothUnspokenDB: settings and sharedPlayers); nil when it is read-only (a newer schema, or a failed migration)
 ---@field paused boolean pausa immediata del narratore, solo di sessione
 ---@field Config AUConfig
 ---@field Gateway AUChatGateway
@@ -276,7 +276,7 @@ function NS:Initialize()
 			self.Diagnostics:Guard("init:" .. name, m.OnInit, m)
 		end
 	end
-	-- #389: data from a newer version is not saved; say it once the chat frame is there
+	-- #389: data from a newer version, or whose migration failed, is not saved; say it once the chat frame is there
 	self.EventBus:Subscribe("WORLD_ENTER", "readonly", function() NS.Config:NoticeReadOnly() end)
 end
 

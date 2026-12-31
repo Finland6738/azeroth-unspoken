@@ -13,6 +13,7 @@
 # --- libraries (third party, byte for byte from their tags: tools/fetch_libs.py, docs/third-party.md, ADR 0069) ---
 Libs\LibStub\LibStub.lua
 Libs\AzerothLib\AzerothLib-Jobs-1.0\AzerothLib-Jobs-1.0.lua
+Libs\AzerothLib\AzerothLib-Store-1.0\AzerothLib-Store-1.0.lua
 
 # --- nucleo ---
 Core\Bootstrap.lua

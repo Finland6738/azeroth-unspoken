@@ -1461,6 +1461,16 @@ punti da 9 a 12 sono la sua verifica: i numeri devono essere quelli di prima. Al
 - **Accesso.** Subito dopo l'accesso, `/au packs` due volte, a qualche secondo di distanza. **Atteso:** prima l'area, poi
   la codifica in sottofondo, che finisce da sola; nessun errore in `/au debug`.
 
+**U3 (ADR 0069): i dati salvati li carica la libreria condivisa.** Prima di cominciare, a gioco chiuso, copia altrove i
+file `AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `WTF`.
+
+- **Accesso con i tuoi dati.** Entra con un personaggio che ha già giocato. **Atteso:** impostazioni, diario, relazioni e
+  storie come prima; nessun avviso sui dati salvati; nessun errore e nessuna riga `config:` in `/au debug`.
+- **Uscita e rientro.** Cambia un'impostazione, fai `/reload`, poi esci ed entra. **Atteso:** la scelta resta.
+- **Ritorno indietro.** Con la 0.3.9 e gli stessi file. **Atteso:** tutto si legge e nessun avviso. Poi rimetti la nuova.
+- **Valore rovinato.** A gioco chiuso, nel file dell'account scrivi `["intensity"] = "molto"`. **Atteso:** intensità 50, una
+  riga `config: intensity` in `/au debug`; all'uscita `setAside` nel file contiene `"molto"`, una volta sola.
+
 **C0f (ADR 0053): solo le frasi del personaggio.** Mai provato nel client. L'addon tiene ora solo le frasi scritte per
 la classe e la razza del personaggio; le legge mentre si carica. (I punti 15 e 16, C0e, sono nella versione inglese.)
 

@@ -595,3 +595,236 @@ T.run("FX-4 #474: a failing startup step says so and does not silence the rest",
 	NS.db = db
 	NS.Diagnostics.errors = {}
 end)
+
+---------------------------------------------------------------------------
+-- Step U3 of the port to azeroth-lib (ADR 0069): AzerothLib-Store-1.0 loads the saved data
+---------------------------------------------------------------------------
+local function Text(v) return SERIALIZE(v) end
+local function Fresh()
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = nil, nil
+	Config:Load()
+end
+-- the files of a character that played: settings of an older schema that every step can still read, a person in the shared list
+local function Files(schema)
+	return { schemaVersion = schema, settings = { intensity = 61, output = { mode = "say" } },
+			sharedPlayers = { version = 1, players = { ["Aldric-Stormrage"] = { source = "user", user = { note = "n" } } } } },
+		{ schemaVersion = schema, memory = { uses = { some_line = 3 }, last = {}, recent = {}, lastTone = {}, variant = { gone = 1 } },
+			relationships = { version = 13, npcs = {}, players = { ["Eve-Stormrage"] = { user = { note = "e" }, seen = { first = 1, last = 2, count = 3 } } } } }
+end
+-- Runs fn while the migration step `n` of `kind` raises, in the middle of its work
+local function WithBrokenStep(kind, n, fn)
+	local steps = Config.migrations[kind]
+	local step = steps[n]
+	steps[n] = function(db)
+		if type(step) == "function" then step(db) end
+		db.halfDone, db.settings, db.memory = true, nil, nil
+		error("step boom")
+	end
+	local ok, err = pcall(fn)
+	steps[n] = step
+	T.ok(ok, ("%s step %d: %s"):format(kind, n, tostring(err)))
+end
+
+T.run("U3: a migration that fails leaves the saved file as it was, and nothing is written in that session", function()
+	for n = 1, Config.SCHEMA_VERSION do
+		for _, kind in ipairs({ "global", "character" }) do
+			local tag = kind .. " step " .. n .. ": "
+			AzerothUnspokenDB, AzerothUnspokenCharacterDB = Files(n - 1)
+			local g, c = AzerothUnspokenDB, AzerothUnspokenCharacterDB
+			local file = kind == "global" and g or c
+			local before = Text(file)
+			Diagnostics.errors = {}
+			WithBrokenStep(kind, n, function() Config:Load() end)
+			T.ok(AzerothUnspokenDB == g and AzerothUnspokenCharacterDB == c, tag .. "the same tables")
+			T.eq(Text(file), before, tag .. "the file is as it was")
+			T.eq(Config.readOnly.global, kind == "global", tag .. "readOnly.global")
+			T.eq(Config.readOnly.character, kind == "character", tag .. "readOnly.character")
+			T.eq(NS.gdb, kind == "character" and g or nil, tag .. "gdb only when the account data is written")
+			T.eq(#Diagnostics.errors, 1, tag .. "one error in /au debug")
+			local e = Diagnostics.errors[1] or {}
+			T.ok(e.module == "migrate:" .. kind and tostring(e.message):find("step " .. n .. ": ", 1, true)
+				and tostring(e.message):find("step boom", 1, true), tag .. "which names the step: " .. tostring(e.message))
+			-- the addon works, on a copy
+			T.ok(NS.db.modules.personal and NS.cdb.memory.uses and NS.cdb.halfDone == nil, tag .. "a usable copy of the old data")
+			T.eq(NS.db.intensity, 61, tag .. "the settings are read")
+			NS.db.intensity, NS.cdb.memory.uses.other, NS.cdb.relationships.players["Eve-Stormrage"].user.note = 5, 9, "changed"
+			T.eq(Text(file), before, tag .. "what changes in the session stays out of the file")
+			-- the next start, with the step repaired, migrates it
+			Config:Load()
+			T.ok(not Config.readOnly.global and not Config.readOnly.character, tag .. "the repaired step runs")
+			T.eq(file.schemaVersion, Config.SCHEMA_VERSION, tag .. "and the file reaches today's schema")
+			T.eq(NS.gdb, g, tag .. "gdb is back")
+		end
+	end
+	Diagnostics.errors = {}
+	Fresh()
+end)
+
+T.run("U3: a failed migration is said with its own reason, in the chat and by the relationships", function()
+	local R = NS.Relationships
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = Files(6)
+	WithBrokenStep("character", 7, function() Config:Load() end)
+	T.eq(table.concat(Config:ReadOnlyParts(), " "), "character", "the character's file")
+	local text = Config:ReadOnlyNotice()
+	T.eq(text, NS.languages.en.ui.ro_notice_failed:format("this character's data"), "the notice of a failed migration")
+	T.ok(not text:find("newer version", 1, true), "it does not send the player to an update")
+	SENT = {}
+	T.ok(Config:NoticeReadOnly() and Printed():find(text, 1, true), "printed: " .. Printed())
+	SENT = {}
+	T.ok(not Config:NoticeReadOnly() and Printed() == "", "once")
+	-- the relationships do not write either, and give the same reason
+	local readOnly = R.readOnly
+	R.readOnly = Config.readOnly.character
+	T.ok(not R:Enabled() and not R:Writable(), "the relationships are read-only")
+	T.eq(R:Status(), "read-only (failed migration)", "/au debug")
+	SENT = {}
+	R:Command("list")
+	T.ok(Printed():find(text, 1, true), "/au relationships: " .. Printed())
+	-- a newer version and a failure together: each file with its own reason
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = Files(6)
+	AzerothUnspokenDB.schemaVersion = 8
+	WithBrokenStep("character", 7, function() Config:Load() end)
+	T.eq(Config:ReadOnlyNotice(), NS.languages.en.ui.ro_notice_failed:format("this character's data") .. "\n"
+		.. NS.languages.en.ui.ro_notice:format("settings"), "two lines")
+	-- newer data keeps its words
+	AzerothUnspokenCharacterDB = { schemaVersion = 8 }
+	Config:Load()
+	T.eq(Config:ReadOnlyNotice(), NS.languages.en.ui.ro_notice:format("settings, this character's data"), "a newer version: as before")
+	T.eq(R:Status(), "read-only (newer data)", "/au debug, newer")
+	SENT = {}
+	R:Command("list")
+	T.ok(Printed():find(NS.languages.en.ui.rel_readonly, 1, true), "/au relationships, newer")
+	R.readOnly = readOnly
+	-- the account's file failed: the shared list is not used
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = Files(6)
+	WithBrokenStep("global", 7, function() Config:Load() end)
+	T.eq(table.concat(Config:ReadOnlyParts(), " "), "settings", "the account's file")
+	T.ok(not R:Sharing() and R:Shared(true) == nil and R:StartSharing() == "unavailable", "the shared list cannot be read or made")
+	Diagnostics.errors = {}
+	Fresh()
+end)
+
+T.run("U3: writable data is worked on in the tables of the saved files", function()
+	for schema = 0, Config.SCHEMA_VERSION do
+		AzerothUnspokenDB, AzerothUnspokenCharacterDB = Files(schema)
+		local g, c = AzerothUnspokenDB, AzerothUnspokenCharacterDB
+		Config:Load()
+		T.ok(AzerothUnspokenDB == g and NS.gdb == g and NS.db == g.settings, "schema " .. schema .. ": the account's")
+		T.ok(AzerothUnspokenCharacterDB == c and NS.cdb == c, "schema " .. schema .. ": the character's")
+	end
+	Fresh()
+	T.ok(NS.db == AzerothUnspokenDB.settings and NS.gdb == AzerothUnspokenDB and NS.cdb == AzerothUnspokenCharacterDB, "new files too")
+	-- the shape other releases read: these names, and nothing else at the top
+	local names = {}
+	for k in pairs(AzerothUnspokenDB) do table.insert(names, k) end
+	table.sort(names)
+	T.eq(table.concat(names, " "), "schemaVersion settings", "the names of the account's file")
+	T.eq(AzerothUnspokenCharacterDB.setAside, nil, "nothing is set aside in new files")
+end)
+
+T.run("U3: a schemaVersion written as a text or with a fraction counts as its whole part", function()
+	-- [what is in the file] = is it newer?
+	for _, case in ipairs({ { "8", true }, { "99", true }, { 8.5, true }, { " 9 ", true }, { "7", false }, { 7.9, false }, { "3", false } }) do
+		local tag = tostring(case[1]) .. ": "
+		AzerothUnspokenDB = { schemaVersion = case[1], settings = { intensity = 150, future = "x" } }
+		AzerothUnspokenCharacterDB = { schemaVersion = case[1], memory = { uses = {} }, future = "y" }
+		local g, c = Text(AzerothUnspokenDB), Text(AzerothUnspokenCharacterDB)
+		Config:Load()
+		T.ok(Config.readOnly.global == case[2] and Config.readOnly.character == case[2], tag .. "newer")
+		if case[2] then
+			T.ok(Text(AzerothUnspokenDB) == g and Text(AzerothUnspokenCharacterDB) == c, tag .. "the files are as they were, number included")
+		else
+			T.eq(AzerothUnspokenDB.schemaVersion, Config.SCHEMA_VERSION, tag .. "today's number")
+			T.eq(AzerothUnspokenDB.setAside, nil, tag .. "and nothing set aside")
+		end
+	end
+	-- "2" is schema 2: step 2 (output.mode) does not run again
+	AzerothUnspokenDB = { schemaVersion = "2", settings = { output = { autoPublicSay = true, mode = "say" } } }
+	Config:Load()
+	T.eq(NS.db.output.autoPublicSay, true, "a text number: the steps already done do not run")
+	Diagnostics.errors = {}
+	Fresh()
+end)
+
+T.run("U3: a value of the wrong type is kept aside once, reported as before, and the list has a limit", function()
+	AzerothUnspokenDB = { schemaVersion = 7, settings = { intensity = "much", ui = { narrator = "box" } } }
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, memory = "lost", memories = { version = "x", entries = 5 } }
+	Config:Load()
+	local g, c = AzerothUnspokenDB, AzerothUnspokenCharacterDB
+	T.ok(NS.db.intensity == 50 and NS.db.ui.narrator.duration == 8 and NS.cdb.memory.uses ~= nil, "the defaults are back")
+	local aside = {}
+	for _, list in ipairs({ g.setAside, c.setAside }) do
+		for _, x in ipairs(list) do aside[x.path] = x.value end
+	end
+	T.ok(aside["settings.intensity"] == "much" and aside["settings.ui.narrator"] == "box" and aside.memory == "lost"
+		and aside["memories.entries"] == 5, "what was there is kept")
+	local issues = table.concat(Config.issues, "\n")
+	T.eq(#Config.issues, 5, "every problem is reported: " .. issues)
+	for _, text in ipairs({ "intensity: much -> 50", "ui.narrator: box -> table", "character.memory: lost -> table",
+		"character.memories.entries: 5 -> table", "character.memories.version: x -> 3" }) do
+		T.ok(issues:find(text, 1, true), "in the words of before: " .. text)
+	end
+	T.ok(table.concat(Diagnostics:Report(), "\n"):find("config: intensity: much -> 50", 1, true), "in /au debug")
+	-- the next logins change nothing
+	local g1, c1 = Text(g), Text(c)
+	for i = 1, 3 do
+		Config:Load()
+		T.ok(Text(AzerothUnspokenDB) == g1 and Text(AzerothUnspokenCharacterDB) == c1, "login " .. i .. ": the files are the same")
+		T.eq(#Config.issues, 0, "login " .. i .. ": nothing to report")
+	end
+	-- the same damage again is kept once; many damages keep ten
+	g.settings.intensity = "much"
+	Config:Load()
+	T.eq(#g.setAside, 2, "the same value is not kept twice")
+	local wrong = 0
+	for _, section in ipairs({ "chat", "relations", "pacing", "modules" }) do
+		for k in pairs(Config.defaults[section]) do g.settings[section][k], wrong = {}, wrong + 1 end
+	end
+	Config:Load()
+	T.ok(wrong > 30 and #g.setAside == 10, "ten at most, of " .. wrong)
+	T.eq(#Config.issues, wrong, "and every one is reported")
+	Fresh()
+end)
+
+T.run("U3: files that are not tables, or empty, start again as before", function()
+	for _, bad in ipairs({ "text", 5, true, false }) do
+		AzerothUnspokenDB, AzerothUnspokenCharacterDB = bad, bad
+		Config:Load()
+		T.ok(NS.db == AzerothUnspokenDB.settings and NS.cdb == AzerothUnspokenCharacterDB and NS.gdb == AzerothUnspokenDB, tostring(bad) .. ": new tables")
+		T.ok(AzerothUnspokenDB.schemaVersion == 7 and NS.db.intensity == 50 and NS.cdb.memories.version == 3, tostring(bad) .. ": the defaults")
+	end
+	local g, c = {}, {}
+	AzerothUnspokenDB, AzerothUnspokenCharacterDB = g, c
+	Config:Load()
+	T.ok(AzerothUnspokenDB == g and AzerothUnspokenCharacterDB == c and g.settings.intensity == 50, "empty tables are used as they are")
+	for _, bad in ipairs({ "x", 5, false }) do
+		AzerothUnspokenDB = { schemaVersion = 7, settings = bad }
+		Config:Load()
+		T.ok(NS.db == AzerothUnspokenDB.settings and NS.db.intensity == 50, "settings " .. tostring(bad) .. ": the defaults")
+	end
+	Fresh()
+end)
+
+T.run("U3: sections of a newer version, and sections without a version", function()
+	local newer = { version = 99, entries = "future", unknown = { 1 } }
+	AzerothUnspokenDB = nil
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, memories = newer, arcs = { items = {} }, emotion = { version = 1, values = "bad" } }
+	local before = Text(newer)
+	Config:Load()
+	T.ok(NS.cdb.memories == newer and Text(newer) == before, "the module gets the very table, unchanged")
+	T.ok(Config.newerSections.memories and not Config.newerSections.arcs, "only that one is newer")
+	T.eq(#Config.issues, 1, "and is not a problem to report: " .. table.concat(Config.issues, "; "))
+	T.ok(type(NS.cdb.emotion.values) == "table" and NS.cdb.arcs.stats ~= nil, "the others are completed")
+	T.eq(NS.cdb.arcs.version, NS.StoryArcs.VERSION, "a section without a version: today's, as before")
+	-- an older version is not raised here: the module migrates it
+	AzerothUnspokenCharacterDB = { schemaVersion = 7, personality = { version = 1, traits = {} }, relationships = { version = 4 } }
+	Config:Load()
+	T.ok(NS.cdb.personality.version == 1 and NS.cdb.relationships.version == 4, "an old section is not marked as new")
+	-- the wheel's own preset gets back only the slices it does not have
+	AzerothUnspokenDB = { schemaVersion = 7, settings = { ui = { wheel = { sets = { default = { "BOW" }, mine = { "DANCE" } } } } } }
+	Config:Load()
+	local sets = NS.db.ui.wheel.sets
+	T.ok(sets.default[1] == "BOW" and sets.default[2] == "DANCE" and #sets.default == 12, "the default preset is completed")
+	T.eq(#sets.mine, 1, "a preset of the player is not")
+	Fresh()
+end)

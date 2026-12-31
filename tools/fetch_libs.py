@@ -25,6 +25,7 @@ LIBS = "AzerothUnspoken/Libs"
 AZEROTH_LIB_TAG = "v0.6.0"
 AZEROTH_LIB_MODULES = {
     "Jobs": "bcb18e5cbb1157bcd9486a1a9f7af78bd9a7fede1169ca38be9f68b00565c286",   # Core/Packs.lua: work spread over frames
+    "Store": "8f8660e2665b545c5fe920b9e3ffab4c0875e39d79f59a5490e1f8cdb505e5e7",  # Core/Config.lua: the saved data
 }
 # the library's LICENSE: it travels with the first module
 AZEROTH_LIB_LICENCE = "6e462e9d79733809bb015ebeed00be08fa0bf06d2325e60d6bd372a152fa4edc"

@@ -352,7 +352,7 @@ BUILD.general = function(b)
 		{ "opt_reload", function() NS.Packs:Reload() end, function() return NS:L("packs_reload_btn") end, kind = "filled", icon = "refresh" },
 		{ "opt_wizard", function() NS.Wizard:Open() end, icon = "school" },
 	})
-	b.Note("opt_readonly", function() return NS.Config:ReadOnlyNotice() or "" end, "Body", "warn")   -- #389: data of a newer version is not saved
+	b.Note("opt_readonly", function() return NS.Config:ReadOnlyNotice() or "" end, "Body", "warn")   -- #389: data of a newer version, or whose migration failed, is not saved
 
 	b.Card("opt_card_name", "badge")
 	b.Switch("opt_rpname", function() return NS.db.modules.totalRP3 == true end,

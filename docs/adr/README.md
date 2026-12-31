@@ -13,7 +13,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0003](0003-private-narrator-and-chat-gateway.md) | Private narrator and Chat Gateway: nothing is sent without a player action | accepted |
 | [0004](0004-total-rp-3-optional-with-adapter.md) | Total RP 3 optional, through an adapter | accepted |
 | [0005](0005-compat-secret-values-and-defensive-events.md) | Compat, secret values and defensive event registration | accepted |
-| [0006](0006-savedvariables-and-schema-versions.md) | SavedVariables and schema versions | accepted |
+| [0006](0006-savedvariables-and-schema-versions.md) | SavedVariables and schema versions | accepted (migrations and defaults run by *Store*, 0069) |
 | [0007](0007-offline-tests-with-lupa-and-mock.md) | Offline tests with lupa and a mock client | accepted |
 | [0008](0008-lf-line-endings.md) | LF line endings in all text files | accepted |
 | [0009](0009-git-flow-branch-pr-squash.md) | Git flow: one branch per step, pull request, squash merge | accepted |
@@ -76,7 +76,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0066](0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md) | The Skyborne: one token, two orders, and one table of peoples | accepted (step SKY-1; amends 0048 and 0050; untested in game) |
 | [0067](0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md) | The places of Forever: one table, contested ground, and Dalaran by its name | accepted (step PLACES-1; amends 0048 and 0050; untested in game) |
 | [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package | accepted (amends 0058 and 0064; adopted step by step with 0069) |
-| [0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) | The port to azeroth-lib takes Jobs and Store only, and the libraries are committed | accepted (applies 0068; U1 done: LibStub and the fetching tool; U2 done: *Jobs* runs the work spread over frames; untested in game) |
+| [0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) | The port to azeroth-lib takes Jobs and Store only, and the libraries are committed | accepted (applies 0068; U1 done: LibStub and the fetching tool; U2 done: *Jobs* runs the work spread over frames; U3 done: *Store* loads the saved data; untested in game) |
 
 ## Pending decisions
 

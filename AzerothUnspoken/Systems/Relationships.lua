@@ -5083,7 +5083,7 @@ end
 ---Riga per /au debug.
 ---@return string
 function R:Status()
-	if not self:Enabled() then return self.readOnly and "read-only (newer data)" or "off" end
+	if not self:Enabled() then return self.readOnly and (NS.Config:MigrationFailed("character") and "read-only (failed migration)" or "read-only (newer data)") or "off" end
 	local st = self:Stats()
 	local prox = Prox(self)
 	return ("%d NPCs, %d players, %d candidates; npcAuto %s, attraction %s, autoRegister %s; proximity %s (%d proposed, %d secret, %d throttled), shared list %s, GUID aid %s (%d mismatches%s)"):format(
@@ -5207,7 +5207,11 @@ function R:Command(rest)
 	local word, arg = rest:match("^([^ ]*) *(.-) *$")
 	word = NS.Lower(word or "")
 	if not self:Enabled() then
-		Say(self.readOnly and "rel_readonly" or "rel_off")
+		if self.readOnly and NS.Config:MigrationFailed("character") then
+			NS:Print(NS.Config:ReadOnlyNotice())   -- not a newer version: updating the addon does not help
+		else
+			Say(self.readOnly and "rel_readonly" or "rel_off")
+		end
 		return
 	end
 	if word == "" then

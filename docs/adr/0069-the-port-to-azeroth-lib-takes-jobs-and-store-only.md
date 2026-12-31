@@ -1,6 +1,6 @@
 # 0069. The port to azeroth-lib takes Jobs and Store only, and the libraries are committed
 
-- Status: Accepted (the owner's decision of 2026-12-31). Applies [ADR 0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) (point 6). Step U1 has brought LibStub and the fetching tool, step U2 *Jobs*; *Store* is still to come
+- Status: Accepted (the owner's decision of 2026-12-31). Applies [ADR 0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) (point 6). Step U1 has brought LibStub and the fetching tool, step U2 *Jobs*, step U3 *Store*
 - Date: 2026-12-31
 
 ## Context
@@ -53,6 +53,31 @@ What is different:
 - In a client without `debugprofilestop` there is one unit of work in a frame, and `/au packs` counts no frames. Before, a change was done in one frame.
 
 Compared offline, frame by frame, with the code before: one login and 24 changes of area, among them one in the middle of another and two stopped by a fight. The rules, their order, the texts, the index, the picks with a fixed seed, the folders loaded and the sources kept are identical. The frames and the CPU time grow by about 3% (login: 130 to 132 frames). The longest slice is the same: 4 to 6 ms, and about 45 ms in the one frame in which the client reads a continent's folder.
+
+## Step U3: Store (2026-12-31)
+
+`Config:Load` opens the two saved variables with `AzerothLib-Store-1.0`. `Config:Migrate`, `SchemaOf` and `IsNewerSchema` are gone. This is the first real use of *Store* in an addon.
+
+The files are the same: names, shape, `schemaVersion` 7, the same steps (`Config.migrations`). `NS.db`, `NS.cdb` and `NS.gdb` are still the tables of the saved files when the data is written, and `NS.gdb` is nil when the account's data is read-only for any reason.
+
+What stayed ours, and why:
+
+- **A number written as a text or with a fraction** (`"8"`, 8.5) counts as its whole part. For *Store* it is a damaged number, and `unnumbered = 0` would run every step again on data of a newer version. So `Config.lua` makes it whole before `Open`, and puts it back when the file is read-only.
+- **`Config.Retire` and the old `reduceMotion`** run between `Open` and `Fill`, `Validate` after `Fill`.
+- **The sections with a newer internal version** are left out of the defaults given to `Fill` and to `Validate`: their module gets them as they are.
+- **The `version` of a section** is not a default for `Fill`. A section without one gets today's afterwards, as before.
+- **The list of problems** (`Config.issues`) is made before `Fill`, in the words of before. *Store* keeps at most 50 problems and says the type, not the value.
+- **The wheel's own preset** is a list, and `Fill` does not complete a list. Its missing slices are added with `Config.Merge`, which stays for this and for the tests.
+
+What is different:
+
+- **A step that raises** leaves the file as it was. Nothing is saved in that session: `Config.readOnly` is set, the relationships do not write, and the next start tries again. `Config.readOnlyWhy` says `newer` or `failed`, and a second notice (`ro_notice_failed`) does not ask for an update. The error is in `/au debug`, and it also goes to the game's error handler.
+- **A missing step** is a failure. Before, it was skipped in silence.
+- **`setAside`**, a new key at the top of each file: the values `Fill` replaced because their type was wrong, a file that was not a table, and a damaged schema number. At most ten entries, the oldest goes out; the same value for the same path is kept once, so a login adds nothing. One entry has no limit of size. What `Validate` corrects (a range, a list of choices) and what a step or a module drops is not kept there, as before.
+- **An infinite number or NaN** becomes the default, not the nearest limit. The client does not save them.
+- **The wheel's own preset of the wrong type** is filled at load, not at first use.
+
+Compared offline with the code before, on the files of releases 0.2.1 to 0.3.8 and on two written by 0.3.9 with relationships, memories, arcs and shared people. Every opening compared both files, `NS.*`, the read-only state, the notice, the errors and the problems: 603 openings with other schema numbers and damaged files, 29,919 with one or more wrong values, 6,000 more with several finite wrong values. The only differences are the last two of the list above. 72 whole logins gave the same files. Release 0.3.9 reads what this version wrote and leaves the same file as this version does. Opening a file again changes nothing; a whole login lowers the anti-repetition counters, as before. With a step that raises, at every number and for each file, the saved file stayed as it was.
 
 ## Alternatives considered
 

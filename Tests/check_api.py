@@ -93,6 +93,7 @@ EXCEPTIONS = {
 # Una voce che finisce con "*" vale per tutto il prefisso. Ognuna dice perché è sicura (ripiego, controllo prima
 # dell'uso) o che va provata nel client (G1).
 OBJECTS = {
+    "AzerothUnspokenDB": "not a client global: the addon's own saved variable (its .toc). AzerothLib-Store-1.0 writes it, so no file of ours assigns it (ADR 0069, step U3)",
     "UIParent": "frame radice di FrameXML: esiste sempre; i frame dell'addon vi si ancorano",
     "GameTooltip": "oggetto di FrameXML: SetOwner/AddLine/SetText (non nel dump) si usano solo dentro OnEnter di un frame; DA PROVARE in G1",
     "DEFAULT_CHAT_FRAME": "frame di chat di FrameXML: NS:Print ripiega su print() se manca",

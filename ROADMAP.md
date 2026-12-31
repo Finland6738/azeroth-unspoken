@@ -169,7 +169,7 @@ format; no improvement, open issue, feature or interface change. One step at a t
 |---|---|---|
 | **U1 Foundation** | ADR 0069, `tools/fetch_libs.py`, `AzerothUnspoken/Libs/` with LibStub, the checks. No module loaded | done, not tried in the game |
 | **U2 Jobs** | The work spread over frames of `Core/Packs.lua` becomes *Jobs* | done, not tried in the game |
-| **U3 Store** | The loading and migration of saved data in `Core/Config.lua` become *Store* | to do |
+| **U3 Store** | The loading and migration of saved data in `Core/Config.lua` become *Store* | done, not tried in the game |
 | **U4 Close** | In-game checklist, final checks, report. The release waits for the owner | to do |
 
 ## Decisions already taken

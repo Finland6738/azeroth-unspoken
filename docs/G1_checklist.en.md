@@ -575,6 +575,16 @@ at most 4 ms per frame, outside combat.
 - **Login.** Right after the login, `/au packs` twice, some seconds apart. **Expected:** first the area, then the
   background encoding, which ends by itself; no error in `/au debug`.
 
+**U3 (ADR 0069): the shared library loads the saved data.** Before you start, with the game closed, copy the files
+`AzerothUnspokenDB.lua` and `AzerothUnspokenCharacterDB.lua` of the `WTF` folder somewhere else.
+
+- **Login with your data.** Enter with a character that has played. **Expected:** settings, journal, relationships and
+  stories as before; no notice about the saved data; no error and no `config:` line in `/au debug`.
+- **Out and in again.** Change a setting, `/reload`, then log out and in. **Expected:** the choice stays.
+- **The way back.** With 0.3.9 and the same files. **Expected:** everything is read, no notice. Then put the new one back.
+- **A damaged value.** With the game closed, write `["intensity"] = "much"` in the account's file. **Expected:** intensity 50, one
+  `config: intensity` line in `/au debug`; after the logout `setAside` in the file holds `"much"`, only once.
+
 **C0e (ADR 0052): a bounded pick.** Never run in the client either. A pick of an event with many lines now reads a
 sample of each level of specificity instead of every line, so its cost should not grow with the content waves.
 
