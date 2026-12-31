@@ -106,7 +106,7 @@ Please protect your privacy and that of other players. **Do not paste:**
 - whispers, chat logs or the text of other people's messages;
 - your **account name**: use `<account>`;
 - **folder paths** from your computer: use `<WoW>` for the game folder, as in `<WoW>\_forever_\Interface\AddOns`;
-- your saved-data files (`AzerothUnspokenDB.lua`, `AzerothUnspokenCharacterDB.lua`): they contain names and your private notes;
+- your saved-data files (the ones named `AzerothUnspoken.lua` in the `SavedVariables` folders): they contain names and your private notes;
 - passwords, emails or anything you would not post in public.
 
 Your own character's name is your choice; if in doubt, use `<character>`.

@@ -95,7 +95,7 @@ From 0.3.5 each language is one folder. Follow the steps above: delete every `Az
 ## Uninstall
 
 1. Delete every folder whose name starts with `AzerothUnspoken` from `AddOns`.
-2. If you also want to remove your saved data, delete the files `AzerothUnspokenDB.lua` and `AzerothUnspokenCharacterDB.lua` from the saved-data folders described in [[Privacy and Data|Privacy-and-Data]].
+2. If you also want to remove your saved data, delete the files named `AzerothUnspoken.lua` (one for the account, one for each character) from the saved-data folders described in [[Privacy and Data|Privacy-and-Data]].
 
 ## What you will see
 

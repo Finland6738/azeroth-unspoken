@@ -45,6 +45,7 @@ NS:RegisterLanguage("it", {
 		rel_auto_now = "registra da solo i giocatori: %s.", rel_attraction_now = "asse attrazione: %s.",
 		rel_reset_done = "relazioni azzerate (%d).", rel_reset_confirm = "questo cancella le relazioni (%s). Per confermare, ripeti lo stesso comando entro %d secondi.",
 		rel_remove_confirm = "questo elimina %s e tutto ciò che è registrato al riguardo. Per confermare, ripeti lo stesso comando entro %d secondi.",
+		rel_whose_confirm = "\"%s\" qui vale per %s, che è nella tua lista. Per scrivere lì, al posto di quello che c'era, ripeti lo stesso comando entro %d secondi. Per un'altra persona, aggiungila prima alla lista.",
 		rel_forget_confirm = "questo fa dimenticare ciò che è stato osservato di %s. Per confermare, ripeti lo stesso comando entro %d secondi.",
 		rel_guid_confirm = "questo dimentica ogni id di personaggio tenuto per riconoscere le persone. Per confermare, ripeti lo stesso comando entro %d secondi.",
 		values_rel_reset = "all, npcs, players, shared (senza parola: tutto)",

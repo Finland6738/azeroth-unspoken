@@ -123,7 +123,7 @@ L'addon deve accorgersi di zona, bersaglio, combattimento, morte e livello. Per 
    - **Cosa riportare:** valori tornati ai predefiniti (50 e "solo narratore privato").
 4. **Esci davvero dal gioco** (menu, "Esci dal gioco", non basta tornare alla selezione del personaggio) e riaprilo. Entra con lo stesso personaggio. Ripeti `/au intensity` e `/au mode`.
    - **Cosa aspettarti:** gli stessi valori.
-5. Cerca sul PC il file `AzerothUnspokenDB.lua`, di solito dentro `<WoW>\_forever_\WTF\Account\<NOME ACCOUNT>\SavedVariables\`. Un secondo file, `AzerothUnspokenCharacterDB.lua`, sta dentro la cartella del personaggio, sotto `...\WTF\Account\<NOME ACCOUNT>\<Reame>\<Personaggio>\SavedVariables\`.
+5. Cerca sul PC il file `AzerothUnspoken.lua`, di solito dentro `<WoW>\_forever_\WTF\Account\<NOME ACCOUNT>\SavedVariables\`. Un secondo file con lo stesso nome sta dentro la cartella del personaggio, sotto `...\WTF\Account\<NOME ACCOUNT>\<Reame>\<Personaggio>\SavedVariables\`.
    - **Cosa riportare:** se i due file esistono e dove sono. Non serve inviarli.
 6. Rimetti le impostazioni a posto: `/au intensity 50`, `/au depth literary`, `/au mode private`.
 
@@ -684,7 +684,7 @@ Nulla di questo è stato provato nel client vero. Serve una **capitale affollata
     - **Cosa riportare:** testo dell'avviso se si taglia o si sovrappone.
 - **R4b2.9 · Condividere.** Con il personaggio A aggiungi una persona e scrivi una nota; poi `/au relationships share all` per le persone che A aveva già. Esci e entra con il personaggio B (stesso account).
     - **Cosa aspettarti:** B vede le persone e le **scelte** di A (nota, assi, sentimenti) ma **non** gli incontri di A; il primo incontro di B con la persona crea i suoi. Una modifica fatta da B compare in A dopo il cambio di personaggio.
-    - **Cosa riportare:** se i dati dell'account si salvano e si ricaricano tra i personaggi (`AzerothUnspokenDB.lua`).
+    - **Cosa riportare:** se i dati dell'account si salvano e si ricaricano tra i personaggi (il file `AzerothUnspoken.lua` dell'account).
 - **R4b2.10 · Il pulsante delle scelte.** Nella scheda di una persona premi **Scelte: condivise** / **Scelte: questo personaggio**.
     - **Cosa aspettarti:** «questo personaggio» tiene una copia delle scelte e smette di seguire quelle condivise; «condivise» le rimette nell'account (sostituendo quelle che c'erano). Con la lista condivisa spenta il pulsante non c'è.
     - **Cosa riportare:** se il pulsante entra nella finestra e il testo è chiaro.
@@ -755,7 +755,7 @@ Prova con un personaggio che aveva già scelto una personalità prima di questa 
     - **Cosa aspettarti:** dopo la morte `/au emotion` mostra un umore preoccupato o malinconico, con «last cause death»; al ritorno la frase di richiamo **non** è allegra né scherzosa (niente «Ciao, alberi!»): parla con cautela, con determinazione o con amarezza. La riga **Emotion** di `/au debug` mostra le stesse emozioni.
     - **Cosa riportare:** le frasi del ritorno, e l'umore mostrato da `/au emotion` dopo la morte, al ritorno e dopo mezz'ora.
 - **R4.4 · La locanda e il tempo che passa.** Dopo la prova R4.3, entra in una locanda (`/au chance rest_enter 100`). Poi esci dal gioco e rientra dopo un'ora o più.
-    - **Cosa aspettarti:** alla locanda la tensione scende e l'umore diventa sereno; al nuovo accesso le emozioni veloci sono sparite e restano solo quelle lente (malinconia, nostalgia...), più deboli. Nel file salvato del personaggio (`AzerothUnspokenCharacterDB.lua`, sezione `emotion`) ci sono solo numeri e un orario, nessun testo.
+    - **Cosa aspettarti:** alla locanda la tensione scende e l'umore diventa sereno; al nuovo accesso le emozioni veloci sono sparite e restano solo quelle lente (malinconia, nostalgia...), più deboli. Nel file salvato del personaggio (`AzerothUnspoken.lua` nella sua cartella, sezione `emotion`) ci sono solo numeri e un orario, nessun testo.
     - **Cosa riportare:** `/au emotion` prima e dopo, e la sezione `emotion` del file salvato.
 - **R4.5 · Il carattere cambia l'umore.** Scegli l'archetipo `scholar` (molto stoico) e ripeti una morte; poi l'archetipo `avenger` (vendicativo) e ripetila.
     - **Cosa aspettarti:** lo stoico si agita meno (valori più bassi in `/au emotion`); il vendicativo si arrabbia di più (furious più alto) e può avere frasi più dure.
@@ -1462,7 +1462,7 @@ punti da 9 a 12 sono la sua verifica: i numeri devono essere quelli di prima. Al
   la codifica in sottofondo, che finisce da sola; nessun errore in `/au debug`.
 
 **U3 (ADR 0069): i dati salvati li carica la libreria condivisa.** Prima di cominciare, a gioco chiuso, copia altrove i
-file `AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `WTF`.
+file `AzerothUnspoken.lua` della cartella `WTF`: uno dell'account e uno per ogni personaggio, nelle cartelle `SavedVariables`.
 
 - **Accesso con i tuoi dati.** Entra con un personaggio che ha già giocato. **Atteso:** impostazioni, diario, relazioni e
   storie come prima; nessun avviso sui dati salvati; nessun errore e nessuna riga `config:` in `/au debug`.
@@ -1472,7 +1472,7 @@ file `AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `
   riga `config: intensity` in `/au debug`; all'uscita `setAside` nel file contiene `"molto"`, una volta sola.
 
 **U4 (ADR 0070): i nomi dei giocatori.** Prima di cominciare, a gioco chiuso, copia altrove i file
-`AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `WTF`. Serve un amico nel gruppo.
+`AzerothUnspoken.lua` della cartella `WTF`, come per U3. Serve un amico nel gruppo.
 
 - **Il tuo nome.** Subito dopo l'accesso `/au name both`, e di nuovo dopo dieci secondi. **Atteso:** nome e cognome tutte e
   due le volte. **Da riportare:** se la prima volta manca il cognome (arriva tardi), o se manca sempre.
@@ -1486,6 +1486,8 @@ file `AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `
   e nessun nome. `/reload`: non cambia più nulla.
 - **I comandi.** `/au relationships detail` con `Nome Cognome`, `Nome-Cognome`, tutto minuscolo, e solo `Nome`. **Atteso:** la
   stessa persona; con due persone dello stesso nome li elenca e chiede nome e cognome.
+- **Una nota per un'omonima.** In lista solo `Anna Stone`, con una nota; poi `/au relationships note Anna Bell ciao`.
+  **Atteso:** dice che vale per Anna Stone e chiede di ripetere; la nota resta. Con `Anna Stone altro` scrive subito.
 - **Le emote.** Con un'emote proposta per `/say`. **Atteso:** comincia con nome e cognome (`/au name first` per il solo nome).
 - **Ritorno indietro.** Con la 0.3.9 e gli stessi file. **Atteso:** le persone ci sono tutte, scritte `Nome-Cognome-Forever`,
   con le note. Poi rimetti la nuova. **Atteso:** la lista di prima.

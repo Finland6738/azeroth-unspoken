@@ -134,7 +134,7 @@ Same steps as the section **R4b2** of [G1_checklist.md](G1_checklist.md) (R4b2.1
 - **R4b2.6 · Secret identities.** Where the game hides names (a restricted instance, if you find one), with the option on. **Expect:** no line, no Lua error; `/au debug` counts the secret identities (**secret**) with no names. **Report:** any error and where.
 - **R4b2.7 · The limit.** Walk among several people **in your list** (if you have more than one). **Expect:** at most one proposal a minute and ten per session; someone already recognised costs nothing; `/reload` starts over. **Report:** whether 60 seconds feels too short or too long.
 - **R4b2.8 · Shared list: turning it on.** In the window press **Share with the account** (or `/au relationships share on`). **Expect:** a **warning** (privacy and role play) in a confirmation dialog and in the window; the button says "off, read first" and then "off, confirm"; only the second click, after a couple of seconds and within 30 (issue #178), turns it on. The window fits on screen with three rows of options. **Report:** the warning text if it is cut off or overlaps.
-- **R4b2.9 · Sharing.** With character A add a person and write a note; then `/au relationships share all` for the people A already had. Log in with character B (same account). **Expect:** B sees A's people and **choices** (note, axes, feelings) but **not** A's encounters; B's first meeting with the person creates its own. A change made by B shows in A after switching back. **Report:** whether the account data saves and reloads between characters (`AzerothUnspokenDB.lua`).
+- **R4b2.9 · Sharing.** With character A add a person and write a note; then `/au relationships share all` for the people A already had. Log in with character B (same account). **Expect:** B sees A's people and **choices** (note, axes, feelings) but **not** A's encounters; B's first meeting with the person creates its own. A change made by B shows in A after switching back. **Report:** whether the account data saves and reloads between characters (the account's `AzerothUnspoken.lua`).
 - **R4b2.10 · The choices button.** In a person's detail press **Choices: shared** / **Choices: this character**. **Expect:** "this character" keeps a copy of the choices and stops following the shared ones; "shared" puts them back in the account (replacing what was there). With the shared list off the button is absent. **Report:** whether the button fits in the window and the text is clear.
 - **R4b2.11 · Turning it off without losing anything.** `/au relationships share copy`, then `/au relationships share off`, then `/reload`. **Expect:** the character keeps its choices; the account file keeps the list (`sharedPlayers`); `share on` twice brings it back as it was. `/au relationships reset shared` erases it (with confirmation). **Report:** any data lost.
 
@@ -212,7 +212,7 @@ Test with a character that had chosen a personality before this version, if you 
     - **Expect:** after the death `/au emotion` shows a worried or melancholic mood, with "last cause death"; on the return the recall line is **not** cheerful or joking (no "Hello, trees!"): it is cautious, determined or bitter. The **Emotion** line of `/au debug` shows the same emotions.
     - **Report:** the lines of the return, and the mood `/au emotion` shows after the death, on the return and half an hour later.
 - **R4.4 · The inn and the passing time.** After R4.3, walk into an inn (`/au chance rest_enter 100`). Then log out and back in after an hour or more.
-    - **Expect:** at the inn the tension drops and the mood turns serene; at the new login the fast emotions are gone and only the slow ones (melancholy, nostalgia...) remain, weaker. In the character's saved file (`AzerothUnspokenCharacterDB.lua`, section `emotion`) there are only numbers and a time, no text.
+    - **Expect:** at the inn the tension drops and the mood turns serene; at the new login the fast emotions are gone and only the slow ones (melancholy, nostalgia...) remain, weaker. In the character's saved file (`AzerothUnspoken.lua` in its folder, section `emotion`) there are only numbers and a time, no text.
     - **Report:** `/au emotion` before and after, and the `emotion` section of the saved file.
 - **R4.5 · The character shapes the mood.** Choose the `scholar` archetype (very stoic) and die again; then the `avenger` archetype (vengeful) and die again.
     - **Expect:** the stoic is shaken less (lower values in `/au emotion`); the vengeful one gets angrier (higher furious) and may have harder lines.
@@ -576,7 +576,7 @@ at most 4 ms per frame, outside combat.
   background encoding, which ends by itself; no error in `/au debug`.
 
 **U3 (ADR 0069): the shared library loads the saved data.** Before you start, with the game closed, copy the files
-`AzerothUnspokenDB.lua` and `AzerothUnspokenCharacterDB.lua` of the `WTF` folder somewhere else.
+`AzerothUnspoken.lua` of the `WTF` folder somewhere else: one of the account and one for each character, in the `SavedVariables` folders.
 
 - **Login with your data.** Enter with a character that has played. **Expected:** settings, journal, relationships and
   stories as before; no notice about the saved data; no error and no `config:` line in `/au debug`.
@@ -585,8 +585,8 @@ at most 4 ms per frame, outside combat.
 - **A damaged value.** With the game closed, write `["intensity"] = "much"` in the account's file. **Expected:** intensity 50, one
   `config: intensity` line in `/au debug`; after the logout `setAside` in the file holds `"much"`, only once.
 
-**U4 (ADR 0070): the names of players.** Before you start, with the game closed, copy the files `AzerothUnspokenDB.lua` and
-`AzerothUnspokenCharacterDB.lua` of the `WTF` folder somewhere else. You need a friend in your group.
+**U4 (ADR 0070): the names of players.** Before you start, with the game closed, copy the files `AzerothUnspoken.lua` of
+the `WTF` folder somewhere else, as for U3. You need a friend in your group.
 
 - **Your name.** Right after the login `/au name both`, and again after ten seconds. **Expected:** name and surname both
   times. **Report:** whether the surname is missing the first time (it comes late), or always.
@@ -600,6 +600,8 @@ at most 4 ms per frame, outside combat.
   changed, and no name. `/reload`: nothing changes any more.
 - **The commands.** `/au relationships detail` with `Name Surname`, `Name-Surname`, all in lower case, and `Name` alone.
   **Expected:** the same person; with two people of one name it lists them and asks for name and surname.
+- **A note for a namesake.** Only `Anna Stone` in the list, with a note; then `/au relationships note Anna Bell hello`.
+  **Expected:** it says that Anna Stone is meant and asks to repeat; the note stays. With `Anna Stone other` it writes at once.
 - **The emotes.** With an emote proposed for `/say`. **Expected:** it begins with name and surname (`/au name first` for the
   first name alone).
 - **The way back.** With 0.3.9 and the same files. **Expected:** everybody is there, written `Name-Surname-Forever`, with

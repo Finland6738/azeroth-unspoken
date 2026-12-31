@@ -79,7 +79,7 @@ The people in the list, with their notes and choices, are the player's own work.
 - **More text before an emote.** With *both*, the default, the narrator and the emotes proposed outside `/emote` now begin with the name and the surname, where 0.3.9 wrote the first name.
 - **An old `Name-Realm` looks like a name and a surname** on Forever, and is converted as one. The key saved before stays in the copy.
 - **A name typed in lower case** is still a record of its own: a key keeps the letters it was given, as before.
-- **`note Anna Bell hello` when only Anna Stone is in the list** is read as a note for Anna, "Bell hello". The answer names the person. `remove`, `forget` and `set` use the whole text and refuse.
+- **`note Anna Bell hello` when only Anna Stone is in the list** is read as a note for Anna, "Bell hello": the addon cannot know that Bell is a surname. So `note`, `tags` and `label` with a first name alone ask for the same command again, naming the person, when they would replace what is there or when the name typed is that of someone met in this session (added on 2027-01-01, `AskWhose`). In the other cases they write, and the answer names the person. `remove`, `forget` and `set` use the whole text and refuse.
 - `Tests/check_user_block.py` allows two more functions: `KeepOldNames` and `ConvertNames` shape loaded data and add nothing the player did not write (ADR 0026).
 - **Not known until the game says so:** that `UnitName` and `UnitFullName` give the surname of *another* player in the same way, and when the own surname arrives. The [checklist](../G1_checklist.en.md) asks both.
 

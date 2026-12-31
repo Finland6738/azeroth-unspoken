@@ -391,4 +391,4 @@ There is no single "reset all settings" button. To start over:
 
 - **Back to safe chat:** `/au mode private`.
 - **One value:** set it again with its command or its row (the defaults are on this page).
-- **Everything, for all characters:** log out, delete `AzerothUnspokenDB.lua` from the account's saved-data folder, and log in again. The wizard opens again. See [[Privacy and Data|Privacy-and-Data]] and [[Troubleshooting]].
+- **Everything, for all characters:** log out, delete `AzerothUnspoken.lua` from the account's saved-data folder, and log in again. The wizard opens again. See [[Privacy and Data|Privacy-and-Data]] and [[Troubleshooting]].

@@ -5478,6 +5478,22 @@ local function SplitSubject(self, arg)
 	return kind, key, matches, rest or ""
 end
 
+---Without realms "Anna Bell a good healer" is read as "Anna" when Anna Bell is not in the list, and what follows would go to
+---Anna Stone. So the player is asked first, when it would replace what is written there, or when the name typed is that of
+---someone met in this session (ADR 0070). Nothing else is lost by a name read wrong: the answer says whose it is.
+---@param action string note | tags | label
+---@return boolean wait true: the player was asked, change nothing now
+local function AskWhose(self, action, arg, key, text)
+	local who, second = arg:match("^([^ ]+) +([^ ]+)")
+	if OwnRealm() or not who or select(2, R.NameParts(who)) or arg:sub(#who + 1):gsub("^ +", "") ~= text then return false end
+	local old = R.UserOf(self:Get("player", key))[action]
+	local met = MatchKey(self.candidates, who .. " " .. second)
+	if (old == nil or old == text) and not met then return false end
+	if NS.Consent:Repeated("relationships " .. action .. " " .. key .. " " .. text) then return false end
+	Say("rel_whose_confirm", who, R.ShownName(key), NS.Consent.REPEAT_SECONDS)
+	return true
+end
+
 ---The answer when nobody (or several people) matched: with several it lists them (at most five) and asks for the
 ---full name (#417).
 local function NotFound(text, matches)
@@ -5599,6 +5615,7 @@ function R:Command(rest)
 	elseif action == "note" or action == "tags" or action == "label" then
 		local kind, key, matches, text = SplitSubject(self, arg)
 		if not kind then NotFound(arg, matches); return end
+		if kind == "player" and AskWhose(self, action, arg, key, text) then return end
 		if action == "note" then self:SetNote(kind, key, text)
 		elseif action == "tags" then self:SetTags(kind, key, text)
 		else self:SetLabel(kind, key, text) end

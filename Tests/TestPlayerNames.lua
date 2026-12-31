@@ -273,9 +273,11 @@ T.run("names: the commands find a person in any form and any case", function()
 	Fresh()
 	Cmd("relationships add Anna Bell")
 	for i, form in ipairs({ "Anna Bell", "Anna-Bell", "Anna-Bell-Forever", "Anna", "anna bell", "ANNA-BELL", "anna", "Anna-Bell-Stormrage" }) do
-		Cmd("relationships note " .. form .. " note " .. i)
+		-- with the first name alone it asks before it replaces what is written there
+		local times = form:lower() == "anna" and 2 or 1
+		for _ = 1, times do Cmd("relationships note " .. form .. " note " .. i) end
 		T.eq(Note(ANNA), "note " .. i, "note, " .. form)
-		Cmd("relationships tags " .. form .. " healer, tag" .. i)
+		for _ = 1, times do Cmd("relationships tags " .. form .. " healer, tag" .. i) end
 		T.eq(table.concat(R:Get("player", ANNA).user.tags, "|"), "healer|tag" .. i, "tags, " .. form)
 		Cmd("relationships set " .. form .. " trust " .. (i * 10))
 		T.eq(R:Get("player", ANNA).user.axes.trust, i * 10, "set, " .. form)
@@ -562,6 +564,53 @@ T.run("names: the safety copy follows what the player does", function()
 		T.eq(Note(ANNA), "one", "a broken copy")
 		R:ForgetObservations(ANNA); R:ClearGuids(); R:Remove("player", ANNA)
 	end
+end)
+
+T.run("names: a note for someone who is not in the list does not replace the note of a namesake", function()
+	local STONE = "Anna-Stone-Forever"
+	local function User() return R:Get("player", STONE).user end
+	Fresh()
+	NS.Consent:Disarm()
+	Cmd("relationships add Anna Stone")
+	-- nothing to lose: it writes, and the answer says whose note it is
+	T.ok(Has(Cmd("relationships note Anna Met at the inn"), "Anna Stone"), "the answer names the person")
+	T.eq(Note(STONE), "Met at the inn", "an empty note is written at once")
+	Cmd("relationships tags Anna Stone healer"); Cmd("relationships label Anna Stone friend")
+	for _, c in ipairs({ { "note", "Bell hello" }, { "note", "bell hello" }, { "tags", "Bell singer" }, { "label", "Bell rival" } }) do
+		local out = Cmd(("relationships %s Anna %s"):format(c[1], c[2]))
+		T.ok(Has(out, "Anna Stone") and Has(out, "repeat the same command"), c[1] .. ": it asks and says whose: " .. out)
+		T.eq(Note(STONE), "Met at the inn", c[1] .. ": the note is safe")
+		T.eq(table.concat(User().tags, "|"), "healer", c[1] .. ": the tags are safe")
+		T.eq(User().label, "friend", c[1] .. ": the label is safe")
+	end
+	-- another text is another command; the same one again does it
+	Cmd("relationships note Anna one"); Cmd("relationships note Anna two")
+	T.eq(Note(STONE), "Met at the inn", "a different text asks again")
+	Cmd("relationships note Anna two")
+	T.eq(Note(STONE), "two", "the same command again writes it")
+	T.ok(not Has(Cmd("relationships note Anna two"), "repeat"), "the text that is there already loses nothing")
+	-- the whole name never asks
+	Cmd("relationships note anna stone three")
+	T.eq(Note(STONE), "three", "the whole name writes at once")
+	-- the name of someone met now is not a text for a namesake, also when there is nothing to lose
+	Cmd("relationships note Anna Stone")
+	T.eq(Note(STONE), nil, "emptied")
+	R:Propose("Anna Bell", "whisper")
+	T.ok(Has(Cmd("relationships note Anna Bell hello"), "Anna Stone"), "someone met: it asks")
+	T.eq(Note(STONE), nil, "and writes nothing")
+	Cmd("relationships add Anna Bell"); Cmd("relationships note Anna Bell hello")
+	T.eq(Note(ANNA), "hello", "once added, the note is hers")
+	T.eq(Note(STONE), nil, "and not of the other")
+	-- both languages have the question
+	for _, lang in ipairs({ "en", "it" }) do
+		NS.db.locale = lang
+		T.ok(Has(NS:L("rel_whose_confirm", "Anna", "Anna Stone", 30), "Anna Stone"), lang .. ": the question")
+	end
+	-- with realms the command is as before
+	Fresh(false)
+	Cmd("relationships add Aldric"); Cmd("relationships note Aldric one"); Cmd("relationships note Aldric two")
+	T.eq(Note("Aldric-Stormrage"), "two", "with realms the first name is the name")
+	Fresh()
 end)
 
 T.run("names: what release 0.3.9 adds under the old form is joined at the next login", function()

@@ -45,6 +45,7 @@ NS:RegisterLanguage("en", {
 		rel_auto_now = "register players by itself: %s.", rel_attraction_now = "attraction axis: %s.",
 		rel_reset_done = "relationships reset (%d).", rel_reset_confirm = "this erases the relationships (%s). To confirm, repeat the same command within %d seconds.",
 		rel_remove_confirm = "this removes %s and everything recorded about them. To confirm, repeat the same command within %d seconds.",
+		rel_whose_confirm = "\"%s\" is read here as %s, from your list. To write it there, in place of what you had, repeat the same command within %d seconds. For someone else, add them to the list first.",
 		rel_forget_confirm = "this forgets what was observed about %s. To confirm, repeat the same command within %d seconds.",
 		rel_guid_confirm = "this forgets every character id kept to recognise people. To confirm, repeat the same command within %d seconds.",
 		values_rel_reset = "all, npcs, players, shared (nothing means all)",

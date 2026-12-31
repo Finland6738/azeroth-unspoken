@@ -13,15 +13,15 @@ Azeroth Unspoken is built to respect your privacy and that of the people you pla
 
 ## What is stored
 
-The game saves addon data in its own saved-data folder (see [below](#where-the-files-are)). Azeroth Unspoken uses two files.
+The game saves addon data in its own saved-data folder (see [below](#where-the-files-are)). Azeroth Unspoken uses two files with the same name, `AzerothUnspoken.lua`, in two folders.
 
-**For your whole account** (`AzerothUnspokenDB.lua`):
+**For your whole account** (the file in the account's folder):
 
 - your [[settings|Settings]]: language, intensity, style, chat mode, modules, narrator box, and so on;
 - which phrase packs you turned off, your event probabilities and ignored spells;
 - **only if you turn on [[Share with the account|Relationships]]** (off by default): the **choices** you made about players (name, axes, label, feelings, note, tags, how you see them), shared by all your characters. Never what a character observed, never any text.
 
-**For each character** (`AzerothUnspokenCharacterDB.lua`):
+**For each character** (the file in the character's folder):
 
 - the list of lines recently used, so the narrator does not repeat itself;
 - where you put the windows and the narrator box and the size of the main window (as numbers), and which of its pages you saw last;
@@ -86,8 +86,8 @@ Your private notes, tags and own labels on relationships are **never** used in a
 On Windows, the game keeps saved data in:
 
 ```
-<WoW>\_forever_\WTF\Account\<account>\SavedVariables\AzerothUnspokenDB.lua
-<WoW>\_forever_\WTF\Account\<account>\<realm>\<character>\SavedVariables\AzerothUnspokenCharacterDB.lua
+<WoW>\_forever_\WTF\Account\<account>\SavedVariables\AzerothUnspoken.lua
+<WoW>\_forever_\WTF\Account\<account>\<realm>\<character>\SavedVariables\AzerothUnspoken.lua
 ```
 
 `<WoW>` is your game folder, `<account>` your account folder, `<realm>` and `<character>` the realm and character names. The game writes these files when you log out or reload the interface.
@@ -125,7 +125,7 @@ The commands that delete [[ask first|Commands#commands-that-delete]]: type the s
 ### Everything
 
 1. Log out of the game completely.
-2. Delete `AzerothUnspokenDB.lua` (all settings) and, for each character you want to reset, `AzerothUnspokenCharacterDB.lua`, from the folders shown above.
+2. Delete `AzerothUnspoken.lua` from the account's folder (all settings) and, for each character you want to reset, `AzerothUnspoken.lua` from the character's folder. Both folders are shown above.
 3. Log in again. The addon starts fresh and the wizard opens.
 
 Uninstalling the addon does not delete these files by itself: delete them as above if you want them gone.

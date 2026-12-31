@@ -20,6 +20,11 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 - **The tests no longer run on GitHub** (repository only, nothing changes in the addon): the workflow `CI` is removed, so no push and no pull request starts the test suites. They run on the developer's machine before a merge ([ADR 0022](docs/adr/0022-automatic-rules-ci-docs-check-and-wiki-sync.md), amendment). The docs rule, the content report, the sign-off notice and the wiki sync stay.
 - **Decision: shared code comes from azeroth-lib and a kit** (documents only, nothing changes in the addon): [ADR 0068](docs/adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) amends ADR 0058 and 0064, which ruled out a shared library.
 
+### Fixed
+
+- **A note no longer takes the place of a namesake's.** With only Anna Stone in the list, `/au relationships note Anna Bell hello` wrote "Bell hello" as Anna Stone's note and the old one was lost; the same for `tags` and `label`. Now, when only the first name fits and something would be replaced, or when the name is that of someone you have just met, the command says who is meant and asks you to repeat it within 30 seconds. With name and surname nothing changes. Not tried in the game.
+- **The guides name the saved files as they are on disk**: `AzerothUnspoken.lua`, one in the account's folder and one in each character's (documents only).
+
 ## [0.3.9] - 2026-12-15
 
 A development preview on top of 0.3.8. It teaches the addon **the places WoW Forever adds** and gives most of them a voice

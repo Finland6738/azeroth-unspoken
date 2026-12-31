@@ -425,7 +425,7 @@ Each switch says its state **in words**: *on*, *off*, and, for the two that ask 
 | `/au relationships guid on\|off\|clear` | **Tell namesakes apart**: on or off (on by default); `clear` forgets every stored character code |
 | `/au relationships reset [all\|npcs\|players\|shared]` | erases relationships (`shared`: the account's list); repeat within 30 s to confirm |
 
-A player's name can be `Anna Bell`, `Anna-Bell`, or `Anna` when only one person fits; when a short name fits several people the command lists them and asks for name and surname. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
+A player's name can be `Anna Bell`, `Anna-Bell`, or `Anna` when only one person fits; when a short name fits several people the command lists them and asks for name and surname. With `Anna` alone, a note, tags or a label that would replace what is there ask you to repeat the command, and say whose they are: so a text for an Anna who is not in your list does not take the place of another's. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
 
 ## Examples
 

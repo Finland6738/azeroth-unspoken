@@ -136,7 +136,7 @@ A line in the chat names the step that failed (`config`, `compat` or `events`). 
 - **Back to safe chat:** `/au mode private`.
 - **Redo the setup:** `/au wizard`.
 - **One setting:** set it again; the defaults are in the [[Settings Reference|Settings]].
-- **Everything:** log out, delete `AzerothUnspokenDB.lua` (and, if you want, `AzerothUnspokenCharacterDB.lua`) from the saved-data folders, and log in. See [[Privacy and Data|Privacy-and-Data]].
+- **Everything:** log out, delete `AzerothUnspoken.lua` from the account's saved-data folder (and, if you want, the one with the same name from each character's), and log in. See [[Privacy and Data|Privacy-and-Data]].
 
 ## The addon feels slow, or uses a lot of memory
 

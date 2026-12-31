@@ -272,7 +272,7 @@ Active romance needs the attraction axis (`/au relationships attraction on`). Se
 | `/au romance end` | Ends the romance with your beloved. [Asks first](#commands-that-delete). |
 | `/au romance why` | The parts of the last answer's score, to see why an NPC welcomed or refused. |
 
-A player's name can be `Anna Bell`, `Anna-Bell` or, when only one person fits, `Anna`; capital letters do not matter for someone already in the list. When a short name fits several people (two players called Anna, or two NPCs with one name) the command lists them and asks for `Name Surname` (for an NPC, `npc:` and its number) instead of choosing one. When you **add** someone, write the name as the game does: `/au relationships add Anna Bell`. An NPC is written `npc:` followed by its number, as shown by `/au relationships list`. See [[Relationships]].
+A player's name can be `Anna Bell`, `Anna-Bell` or, when only one person fits, `Anna`; capital letters do not matter for someone already in the list. With `Anna` alone, a note, tags or a label that would replace what is there ask you to repeat the command, and say whose they are: so a text for an Anna who is not in your list does not take the place of another's. When a short name fits several people (two players called Anna, or two NPCs with one name) the command lists them and asks for `Name Surname` (for an NPC, `npc:` and its number) instead of choosing one. When you **add** someone, write the name as the game does: `/au relationships add Anna Bell`. An NPC is written `npc:` followed by its number, as shown by `/au relationships list`. See [[Relationships]].
 
 ## Who and where
 
