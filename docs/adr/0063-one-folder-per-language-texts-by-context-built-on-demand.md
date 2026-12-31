@@ -284,6 +284,10 @@ One session and one pull request per step; `main` works and the whole suite pass
   - Key binding names follow the addon's language instead of the client's: a visible change for an Italian client with English chosen.
   - Nothing here has run in the client (§8).
 
+## Update: guard 2 is a job of AzerothLib-Jobs (step U2, 2026-12-31)
+
+[ADR 0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) replaces the scheduler that ran guard 2 (§4). The background encoding is now a job of `AzerothLib-Jobs-1.0` with a lower priority than a change of area. When it runs has not changed: after `Packs:Settle`, outside combat, after the change. The 4 ms of a frame are shared with the other addons that use *Jobs*. The measures above are those of the old scheduler.
+
 ## References
 
 - Issue #525 (tracking), #130 (D1, D3, D4), #82 (API probes), #138 (memory at scale); the review issues that touch the same files: #335, #391, #399, #484 (not fixed here).

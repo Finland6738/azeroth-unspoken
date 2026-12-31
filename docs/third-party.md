@@ -17,7 +17,7 @@ is changed, missing or unlisted, or is not in the package.
 | Library | Pinned tag | Source | Files shipped | Licence, as the library states it |
 |---|---|---|---|---|
 | **LibStub** | `Release-r1403` of Ace3 | <https://github.com/WoWUIDev/Ace3> | `LibStub/LibStub.lua` | public domain (its header). No other part of Ace3 is taken |
-| **azeroth-lib** | `v0.6.0` | <https://github.com/Finland6738/azeroth-lib> | none yet: *Jobs* comes in step U2, *Store* in U3, with the library's `LICENSE` | MIT, Copyright (c) 2026 Finland6738 |
+| **azeroth-lib** | `v0.6.0` | <https://github.com/Finland6738/azeroth-lib> | `AzerothLib/AzerothLib-Jobs-1.0/AzerothLib-Jobs-1.0.lua` (step U2) and `AzerothLib/LICENSE`; *Store* comes in step U3 | MIT, Copyright (c) 2026 Finland6738, `Libs/AzerothLib/LICENSE` |
 
 ## Fonts (`AzerothUnspoken/Media/Fonts/`)
 

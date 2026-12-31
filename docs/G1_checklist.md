@@ -1449,8 +1449,17 @@ un cambio di area lavora al massimo 4 ms per fotogramma, fuori dal combattimento
 13. **Memoria delle aree visitate.** Dopo più aree, `/au packs` riporta "sorgenti regionali conservate: N KB": annotalo
     con i KB di `/au prof`. "aree rilasciate" deve dire `-` (il limite di 32 MB non si raggiunge con il contenuto di
     oggi).
-14. **`debugprofilestop`.** Se `/au prof` dice che il client non ha `debugprofilestop`, i ms dei cambi sono quelli di
-    `os.clock` (meno precisi): annotalo.
+14. **`debugprofilestop`.** Se `/au prof` dice che il client non ha `debugprofilestop`, annotalo: la preparazione fa
+    allora un pezzetto per fotogramma (un'area nuova richiede minuti) e `/au packs` non conta i fotogrammi.
+
+**U2 (ADR 0069): i fotogrammi vengono dalla libreria condivisa.** La preparazione è ora un lavoro di AzerothLib-Jobs. I
+punti da 9 a 12 sono la sua verifica: i numeri devono essere quelli di prima. Altri due:
+
+- **Un altro addon al lavoro.** Con un addon che usa la stessa libreria (Azeroth Threatwarden 1.2.0 o successivo), avvia
+  un suo lavoro lungo e poi supera un confine. **Atteso:** nessuno scatto; le righe dell'area arrivano più tardi, tutte.
+  **Da riportare:** l'ultimo cambio in `/au packs` con e senza l'altro addon.
+- **Accesso.** Subito dopo l'accesso, `/au packs` due volte, a qualche secondo di distanza. **Atteso:** prima l'area, poi
+  la codifica in sottofondo, che finisce da sola; nessun errore in `/au debug`.
 
 **C0f (ADR 0053): solo le frasi del personaggio.** Mai provato nel client. L'addon tiene ora solo le frasi scritte per
 la classe e la razza del personaggio; le legge mentre si carica. (I punti 15 e 16, C0e, sono nella versione inglese.)

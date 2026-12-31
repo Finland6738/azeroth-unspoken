@@ -66,6 +66,10 @@ So the rule of ADR 0048 stays, now for this reason: **a continent's regional fol
 
 [ADR 0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) amends §1.4 and §4 from LANG-1 on. The regional texts of a language are read at login with the language folder, so every area's texts are a source that was never built until the character goes there. `Packs:Trim` released those first ("never built first"): with one folder that would silence areas never visited, so it will release only areas that were built and left; and the idle sources are encoded in the background after login (LANG-2), not only after a build. §4 (split the texts by area past about 10,000 entries per language) no longer applies to the texts of the download; ADR 0063 §4 gives the bound that replaces it.
 
+## Update: the frames come from AzerothLib-Jobs (step U2, 2026-12-31)
+
+[ADR 0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) replaces the scheduler of §2.1. `Packs:Step`, `Packs.Pause`, the hidden frame and the coroutine are gone: a change is a job of `AzerothLib-Jobs-1.0`. The 4 ms of a frame are shared with the other addons that use it. The rest of §2 stays as written: staging, one folder at a time with no pause inside the client's call, never in combat, a newer change in place of the one in progress. The measures of §3 are those of the old scheduler.
+
 ## Alternatives considered
 
 - **A packed file written by the exporter** (the sources encoded offline and committed in that form). The same memory at run time, but the files of the download would be unreadable in a diff, and the archive would have to decode and encode them; encoding at run time costs about 2 ms per 8 KB, once per area and session, after the area already speaks.

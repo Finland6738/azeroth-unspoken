@@ -743,13 +743,14 @@ end
 -- pieces = { piece, ... }, plain = { [i] = true: piece i kept as written }, kind = its dictionary ("rules" or the
 -- language), name = chunk name, bytes = bytes it keeps, released = true once the bound let it go }.
 Packs.PIECE = 4096        -- bytes of source in a piece, at least: a piece ends where an entry begins
-Packs.BUDGET_MS = 4       -- milliseconds of a frame a change of area may take, outside combat (math.huge: in one go)
+Packs.BUDGET_MS = 4       -- milliseconds of a frame this addon takes at most, outside combat, of the 4 that all the addons
+                          -- with Jobs share (math.huge: a change of area in one go)
 Packs.KEEP_KB = 32768     -- the bound: kilobytes of sources kept for the areas not built now (see Trim)
 Packs.released = {}       -- [key] = true: its sources were let go to keep the bound (its lines are back after /reload)
 Packs.used = {}           -- [key] = order of its last build: the least recently built are released first
 Packs.useSeq = 0
 Packs.job = nil           -- the change of area in progress (see Update)
-Packs.hold = 0            -- > 0 while a folder loads: a build never stops inside a call of the client
+Packs.hold = 0            -- > 0 while a folder loads or a builder runs: no pause inside a call of the client or a pcall
 
 local function Builders(region)
 	local b = Packs.builders[region]
@@ -819,6 +820,14 @@ local function Pause()
 	if pause then pause() end
 end
 
+-- runs a builder: whole, since Lua 5.1 cannot pause inside a pcall
+local function CallBuilder(fn)
+	Packs.hold = Packs.hold + 1
+	local ok, result = pcall(fn)
+	Packs.hold = Packs.hold - 1
+	return ok, result
+end
+
 -- cuts the next piece of a source: it ends where the first entry that begins PIECE bytes on begins. The piece is kept
 -- as written until Packs:Compact encodes it (after the build: the lines of a first visit are not delayed by it).
 local function Cut(S)
@@ -883,7 +892,7 @@ end
 -- loads (Packs:QueueEncode), and it runs only once the login is over (Packs:Settle), outside combat, at most BUDGET_MS of
 -- a frame, and never while a change of area runs (the change goes first; the job resumes after it). It halves what the
 -- areas not visited keep. A key being built is left to its change, which encodes its pieces at its end (Packs:Compact).
-Packs.encode = nil   -- the job: { co = coroutine, again = true: asked again while it runs, a new pass follows }
+Packs.encode = nil   -- the encoding asked for: { again = true: asked again while it runs, a new pass follows }
 Packs.encodeStats = { runs = 0, pieces = 0, ms = 0, frames = 0, max = 0 }
 
 ---Asks for the background encoding of the idle sources (a pass, or one more pass after the one running).
@@ -892,13 +901,11 @@ function Packs:QueueEncode()
 		self.encode.again = true
 		return
 	end
-	local e = {}
-	e.co = coroutine.create(function() Packs:EncodeIdle(e) end)
-	self.encode = e
-	self:Drive(true)
+	self.encode = {}
+	self:StartEncode()
 end
 
----The work of the background encoding (inside its coroutine): every source of a key not built, cut and encoded.
+---The work of the background encoding: every source of a key not built, cut and encoded.
 ---@param e table the job
 function Packs:EncodeIdle(e)
 	repeat
@@ -1160,7 +1167,7 @@ function Packs:BuildRules(region, builder, a)
 	-- C0: the key is an area or a continent; the pack keeps it as its `region` (the validator and the tests read it)
 	local ok, pack, order = true, nil, nil
 	if type(builder) == "function" then
-		ok, pack = pcall(builder)
+		ok, pack = CallBuilder(builder)
 	else
 		-- C0b: a new pack each time from the fields written outside the source, with the registry read from it; the ids of
 		-- each piece are sorted, and the pieces merged a little at a time (RegisterPack would sort them all at once)
@@ -1198,7 +1205,7 @@ function Packs:BuildTexts(region, lang, t)
 		self:ReadSource(t.src, function(map) NS:AddTexts(lang, map, t.pack) end)
 		return
 	end
-	local ok, map = pcall(t.fn)
+	local ok, map = CallBuilder(t.fn)
 	if not ok or type(map) ~= "table" then
 		NS.Diagnostics:Error("packs", ("region %s: a %s texts builder failed: %s"):format(region, lang, tostring(ok and "not a table" or map)))
 		return
@@ -1300,7 +1307,7 @@ end
 ---Follows the character: the region it is in and, C0, the area of its zone are built; every other region and area is
 ---dropped first, so a change never holds two areas at once. An unknown area (an instance, a zone outside the data)
 ---keeps the area that is built, until the character leaves the region. In combat it waits.
----C0b (ADR 0049): a change is a job spread over frames (Packs:Step, at most BUDGET_MS of a frame, never in combat):
+---C0b (ADR 0049): a change is a job spread over frames (Packs:Change, at most BUDGET_MS of a frame, never in combat):
 ---the areas left leave the selection at once and are freed, the folders are loaded, the new area is built out of the
 ---selection (Engine staging) and enters it whole at the end. Meanwhile the base lines speak as always. A change towards
 ---another place stops the one in progress at its last pause; what it built half-way is dropped by the new one.
@@ -1316,7 +1323,15 @@ function Packs:Update()
 	if InCombat() then return self:Defer("region") end
 	local job, lang = self.job, self:TextLang()
 	if job and job.region == self.region and job.area == self.area and job.lang == lang then return end
-	self.job = nil
+	self:CancelChange()
+	job = self:Plan()
+	if job then self:Change(job, self.BUDGET_MS == math.huge) end
+end
+
+---What a change towards the region and the area of now must drop and build. nil when all is as it must be.
+---@return table? job
+function Packs:Plan()
+	local lang = self:TextLang()
 	local want = { [self.region] = true }
 	if self.area then want[self.area] = true end
 	-- ADR 0063 §7: a key built in another language (a change of language) is dropped and built again in this one
@@ -1331,17 +1346,16 @@ function Packs:Update()
 		if key and (not a or Stale(a)) then table.insert(builds, key) end
 	end
 	if #drops == 0 and #builds == 0 then return end
-	job = { region = self.region, area = self.area, key = self.area or self.region, drops = drops, builds = builds,
-		lang = lang, steps = {}, t0 = Clock() }
-	job.co = coroutine.create(function() Packs:Run(job) end)
-	self.job = job
-	self:Step()
-	if self.job == job then self:Drive(true) end
+	local key, steps = self.area or self.region, {}
+	return { region = self.region, area = self.area, key = key, drops = drops, builds = builds, lang = lang, steps = steps,
+		change = { key = key, ms = 0, frames = 0, max = 0, steps = steps } }
 end
 
----The work of a change (inside the job's coroutine): drops, then the folders and the builds.
+---The work of a change: drops, then the folders and the builds.
 ---@param job table
 function Packs:Run(job)
+	-- Packs:Complete, when only the encoding at its end was left
+	if job.ready then return self:Compact() end
 	for _, key in ipairs(job.drops) do self:Drop(key) end
 	-- rules an abandoned change left waiting were dropped with their area just above: nothing is left to add
 	NS.Engine:EndStaging()
@@ -1354,63 +1368,122 @@ function Packs:Run(job)
 	self:Compact()
 end
 
--- the end of a frame's share of a change (Packs.Pause), math.huge outside Packs:Step, the clock of the step (the
--- client's debugprofilestop resolved once per step: Pause reads it after every entry) and the coroutine the step runs
--- (a change, or the background encoding)
-local deadline, tick, running = math.huge, Clock, nil
+---------------------------------------------------------------------------
+-- The work spread over frames: AzerothLib-Jobs-1.0 (ADR 0069)
+---------------------------------------------------------------------------
+-- Two works, each a job of its own: the change of area, which goes first, and the background encoding. Jobs gives them
+-- time in each frame out of the 4 ms that all the addons with Jobs share. Our own part here is Engine.Pause, set only
+-- while a slice of ours runs, the question about combat and the numbers of /au packs.
+local CHANGE, ENCODE = "change", "encode"
+-- the slice that runs: { co = its coroutine, yield = the pause of Jobs, stats = its numbers }
+local slice = nil
 
----Gives the frame back when its share is spent: Engine.Pause during a step. Only inside the coroutine the step runs,
----never while a folder loads (a pause inside a call of the client would be an error).
-function Packs.Pause()
-	if Packs.hold == 0 and running and tick() >= deadline and coroutine.running() == running then coroutine.yield() end
+-- one more slice in the numbers of a change (lastChange) or of the encoding (encodeStats)
+local function Measure(stats, ms)
+	stats.ms, stats.frames = stats.ms + ms, stats.frames + 1
+	if ms > stats.max then stats.max = ms end
+	if stats.steps then table.insert(stats.steps, ms) end
 end
 
--- the background encoding may run: the login is over and no change of area is running
-local function Encoding(self)
-	return self.encode ~= nil and self.settled and self.job == nil
+-- Engine.Pause during a slice: gives the frame back when its time is over. Never while a folder loads or a builder runs
+-- (Packs.hold), nor from a coroutine that is not the job's. It is nil again while the job waits.
+local function GiveWay()
+	local s = slice
+	if Packs.hold > 0 or coroutine.running() ~= s.co then return end
+	NS.Engine.Pause = nil
+	s.yield()
+	slice, NS.Engine.Pause = s, GiveWay
 end
 
----One frame of the change in progress, or else of the background encoding (guard 2): at most BUDGET_MS, never in
----combat (unless `force`, Packs:Complete).
----@param force? boolean
-function Packs:Step(force)
-	local job = self.job
-	local e = Encoding(self) and self.encode or nil
-	if not job and not e then return self:Drive(false) end
-	if not force and InCombat() then return end
-	local now = Compat.Resolve("debugprofilestop")
-	tick = type(now) == "function" and now or Clock
+-- a work that raised: reported, and the next one can start
+local function Failed(err, key)
+	NS.Engine.Pause = nil
+	if key == CHANGE then
+		local job = Packs.job
+		NS.Diagnostics:Error("packs", ("change of area %s failed: %s"):format(tostring(job and job.key), tostring(err)))
+		if job then Packs:Finish(job, false) end
+	else
+		NS.Diagnostics:Error("packs", ("encoding the idle sources failed: %s"):format(tostring(err)))
+		Packs:EndEncode()
+	end
+end
+
+-- hold: Jobs alone asks only InCombatLockdown
+local jobs = LibStub("AzerothLib-Jobs-1.0"):New(ADDON, { hold = InCombat, onError = Failed, quietErrors = true,
+	onMeasure = function(ms)
+		if slice then Measure(slice.stats, ms) end
+		slice = nil
+	end })
+
+-- a work whole, now, whatever it takes and also in combat: the client has no frames, or Packs:Complete
+local function Whole(key, stats, work)
 	local t0 = Clock()
-	deadline = force and math.huge or t0 + (self.BUDGET_MS or math.huge)
-	running = job and job.co or e.co
-	NS.Engine.Pause = Packs.Pause
-	local ok, err = coroutine.resume(running)
-	local dead = coroutine.status(running) == "dead"
-	NS.Engine.Pause, deadline, running = nil, math.huge, nil
-	local ms = Clock() - t0
-	if job then
-		table.insert(job.steps, ms)
-		if not ok then
-			NS.Diagnostics:Error("packs", ("change of area %s failed: %s"):format(tostring(job.key), tostring(err)))
-		end
-		if not ok or dead then self:Finish(job, ok) end
-		return
+	local ok, err = pcall(work)
+	Measure(stats, Clock() - t0)
+	if not ok then Failed(err, key) end
+end
+
+-- gives a work to Jobs. A change starts at once when the frame has room; the encoding in the next frame, so that a change
+-- asked for in this one goes first
+local function Spread(key, stats, work)
+	jobs:SetMaxMs(Packs.BUDGET_MS)
+	local handle = jobs:Run(function(yield)
+		if key == ENCODE then yield(0) end
+		slice = { co = coroutine.running(), yield = yield, stats = stats }
+		NS.Engine.Pause = GiveWay
+		work()
+		NS.Engine.Pause = nil
+	end, key, { priority = key == CHANGE and 1 or 0 })
+	if not handle then Whole(key, stats, work) end
+end
+
+---Starts a change, spread over frames or `whole`.
+---@param job table from Packs:Plan
+---@param whole? boolean
+function Packs:Change(job, whole)
+	self.job = job
+	local function Work()
+		Packs:Run(job)
+		Packs:Finish(job, true)
 	end
-	local st = self.encodeStats
-	st.frames, st.ms = st.frames + 1, st.ms + ms
-	if ms > st.max then st.max = ms end
-	if not ok then NS.Diagnostics:Error("packs", ("encoding the idle sources failed: %s"):format(tostring(err))) end
-	if not ok or dead then
-		if self.encode == e then self.encode = nil end
-		st.runs = st.runs + 1
-		self:Drive(false)
+	if whole then Whole(CHANGE, job.change, Work) else Spread(CHANGE, job.change, Work) end
+end
+
+---Stops the change in progress at its last pause.
+function Packs:CancelChange()
+	jobs:Cancel(CHANGE)
+	self.job = nil
+end
+
+local function EncodeWork()
+	Packs:EncodeIdle(Packs.encode)
+	Packs:EndEncode()
+end
+
+---Starts the background encoding asked for, once the login is over and no change of area runs.
+function Packs:StartEncode()
+	if self.encode and self.settled and not self.job and not jobs:Waiting(ENCODE) then
+		Spread(ENCODE, self.encodeStats, EncodeWork)
 	end
 end
 
----Ends the change in progress at once and, once the login is over, the background encoding (tests, tools, a client
----without frames).
+function Packs:EndEncode()
+	self.encode = nil
+	self.encodeStats.runs = self.encodeStats.runs + 1
+end
+
+---Ends the change in progress at once and, once the login is over, the background encoding (tests, tools). Jobs cannot
+---end a job before its time: it is cancelled, and what is left of its work is planned again and done whole.
 function Packs:Complete()
-	while self.job or Encoding(self) do self:Step(true) end
+	local job = self.job
+	if job then
+		self:CancelChange()
+		self:Change(self:Plan() or job, true)
+	end
+	if self.encode and self.settled then
+		jobs:Cancel(ENCODE)
+		Whole(ENCODE, self.encodeStats, EncodeWork)
+	end
 end
 
 -- the rules a pack registered
@@ -1423,6 +1496,9 @@ local function RuleCount(id)
 	return n
 end
 
+---The end of a change: its numbers for /au packs, the bound, then the encoding that waited for it.
+---@param job table
+---@param ok boolean false when it raised
 function Packs:Finish(job, ok)
 	if self.job ~= job then return end
 	self.job = nil
@@ -1431,18 +1507,16 @@ function Packs:Finish(job, ok)
 		NS.Engine:EndStaging()
 		for _, a in pairs(self.active) do a.building, a.dropping = nil, nil end
 	end
-	local rules, ms, max = 0, 0, 0
+	local rules = 0
 	for _, a in pairs(self.active) do
 		for _, id in ipairs(a.ids) do rules = rules + RuleCount(id) end
 	end
-	for _, s in ipairs(job.steps) do
-		ms = ms + s
-		if s > max then max = s end
-	end
-	self.lastChange = { key = job.key, ms = ms, frames = #job.steps, max = max, ready = job.ready,
-		dropped = #job.drops, built = #job.builds, rules = rules, steps = job.steps }
+	-- the slice that ends the change is added to these numbers when it is over (Measure)
+	local c = job.change
+	c.ready, c.dropped, c.built, c.rules = job.ready, #job.drops, #job.builds, rules
+	self.lastChange = c
 	self:Trim()
-	self:Drive(false)
+	self:StartEncode()
 end
 
 ---The bound on what visited areas keep (C0b, ADR 0049): when the sources of the keys built and then left pass KEEP_KB,
@@ -1505,24 +1579,6 @@ function Packs:SourceBytes()
 	return kept, idle
 end
 
----Shows or hides the frame whose OnUpdate runs Packs:Step: shown while a change runs or the background encoding may run
----(`on` asks for it; the frame is hidden only when neither has work). Without a frame (a client that cannot make one)
----the work is completed at once.
----@param on boolean
-function Packs:Drive(on)
-	on = self.job ~= nil or Encoding(self)
-	if not self.driver and on then
-		local create = Compat.Resolve("CreateFrame")
-		local ok, f = false, nil
-		if type(create) == "function" then ok, f = pcall(create, "Frame") end
-		if not ok or type(f) ~= "table" then return self:Complete() end
-		f:SetScript("OnUpdate", function() Packs:Step() end)
-		self.driver = f
-	end
-	if not self.driver then return end
-	if on then self.driver:Show() else self.driver:Hide() end
-end
-
 ---Builds every region in every language whose texts were registered (tests, tools such as the validator run offline):
 ---nothing is dropped afterwards.
 function Packs:ActivateAll()
@@ -1570,7 +1626,7 @@ function Packs:Settle()
 	NS.Engine:ForgetSkipped()
 	self:ReleaseContexts()
 	self.settled = true
-	self:Drive(true)
+	self:StartEncode()
 end
 
 ---Names of the folders loaded so far (for the memory of /au prof).

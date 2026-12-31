@@ -29,11 +29,11 @@ memory at login and after each change (after a full collection), the peak of a c
 collector stopped during the change), the time of a change (load, drop and build) and the picks in the last area.
 C0b (ADR 0049): --form source (the default) writes the areas as sources, the form of the download, and --form builder as
 builder functions (before C0b); --budget is Packs.BUDGET_MS, the share of a frame a change may take (0: in one go), and
---keep the bound Packs.KEEP_KB. A change is then Update and one Packs:Step per frame until it ends: the script reports
+--keep the bound Packs.KEEP_KB. A change is then Update and one frame of AzerothLib-Jobs at a time until it ends: the script reports
 the frames of a change and the addon time of each (the clock of the client, debugprofilestop, is the CPU time of
 the thread here: wall time on a busy machine counts other programs),
 apart for the frames that load a folder (the client reads its files in one call: once per area and session). The same
-script measures the engine before C0b (it has no Packs:Step: a change is one frame).
+script measures the engine before C0b (it has no Packs:Complete: a change is one frame).
 
 C0e (ADR 0052): --texts asks the projection by area in texts per language, the unit of the need model
 (docs/content/NEED.md), for one or more totals: each becomes entries at the mean texts per entry of the synthetic clones,
@@ -151,6 +151,12 @@ def cpu_clock():
         t1, c1 = time.perf_counter(), cycles()
         rate = max(rate, (c1 - c0) / ((t1 - t0) * 1000))
     return lambda: cycles() / rate
+
+
+def use_cpu_clock(lua):
+    """debugprofilestop becomes cpu_clock, inside a Lua function: AzerothLib-Jobs takes anything else for a client without
+    a clock, and then does one unit of work in a frame."""
+    lua.eval("function(clock) function debugprofilestop() return clock() end end")(cpu_clock())
 
 
 def memory_kb(lua):
@@ -308,8 +314,8 @@ def measure_areas(addon, total, resident, layout, picks, seed, form="source", bu
     G = lua.globals()
     # C0b: the clock of the client (debugprofilestop) is the CPU time of this thread here (cpu_clock), for the share of
     # a frame and its measure
-    G.debugprofilestop = cpu_clock()
-    old_engine = lua.eval("function() return AzerothUnspoken.Packs.Step == nil end")()
+    use_cpu_clock(lua)
+    old_engine = lua.eval("function() return AzerothUnspoken.Packs.Complete == nil end")()
     if not old_engine:
         lua.eval("function(b) AzerothUnspoken.Packs.BUDGET_MS = b end")(budget if budget > 0 else float("inf"))
         if keep_kb is not None:
@@ -386,7 +392,7 @@ def measure_areas(addon, total, resident, layout, picks, seed, form="source", bu
     resident_kb = memory_kb(lua)
     setup_s = time.perf_counter() - t0
 
-    # one change: Update, then a Packs:Step per frame until the change ends (C0b; before it, Update did it all), with
+    # one change: Update, then a frame of AzerothLib-Jobs at a time until the change ends (C0b; before it, Update did it all), with
     # the time of each frame and whether a folder was loaded in it
     step = lua.eval("""function(zone)
         collectgarbage("collect"); collectgarbage("collect")
@@ -400,7 +406,7 @@ def measure_areas(addon, total, resident, layout, picks, seed, form="source", bu
         frames[1], loads[1] = debugprofilestop() - t0, #LOAD_CALLS - n0
         while Packs.job do
             n0, t0 = #LOAD_CALLS, debugprofilestop()
-            Packs:Step()
+            JOBS_FRAME()
             table.insert(frames, debugprofilestop() - t0)
             table.insert(loads, #LOAD_CALLS - n0)
         end

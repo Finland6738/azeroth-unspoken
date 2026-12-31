@@ -56,7 +56,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0046](0046-companion-pet-grief-the-death-of-an-ally-and-letters-in-the-journal.md) | The companion pet, grief, the death of an ally, and letters in the journal | accepted |
 | [0047](0047-observed-guid-as-an-identity-aid-for-players.md) | The observed GUID as an identity aid for players | accepted (stability unconfirmed in game) |
 | [0048](0048-column-store-and-regional-packs-by-area.md) | A column store for the rules, and regional packs built and dropped by area | accepted (loading on a change of zone untested in game; folders of texts by area amended by 0063) |
-| [0049](0049-compact-area-sources-and-a-change-spread-over-frames.md) | Compact sources for the regional areas, and a change of area spread over frames | accepted (frames and memory untested in game; §4 and the order of `Trim` amended by 0063) |
+| [0049](0049-compact-area-sources-and-a-change-spread-over-frames.md) | Compact sources for the regional areas, and a change of area spread over frames | accepted (frames and memory untested in game; §4 and the order of `Trim` amended by 0063; the scheduler replaced by *Jobs*, 0069) |
 | [0050](0050-need-model-near-duplicates-and-content-waves.md) | A need model for the content, a near-duplicate check, and the content waves | accepted (offline tools; the rates are hypotheses) |
 | [0051](0051-tiers-mixed-by-share.md) | The tiers mixed by share, and data files under Lua's limit of constants | accepted (offline; the shares are hypotheses) |
 | [0052](0052-a-bounded-pick.md) | A bounded pick: large events sampled by tier, and the cost of a pick gated in instructions | accepted (offline tests and projections) |
@@ -70,13 +70,13 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0060](0060-the-bard-voice-and-sharing-a-piece.md) | The Bard voice: a box of its own colour for songs and verses, and a share the player asks for | accepted (offline; relaxes D16 only for an explicit share; untested in game: colour, icon, chat messages, pacing) |
 | [0061](0061-active-romance-flirt-answers-an-affinity-table-one-beloved-and-three-tone-tiers.md) | Active romance: flirt answers, an affinity table, one beloved and three tone tiers | accepted (design, step R0; built in R1-R4) |
 | [0062](0062-same-sex-flirts-an-npc-always-declines-in-its-own-words.md) | Same-sex flirts: an NPC always declines, in its own words | accepted (offline; amends 0037 and 0061; untested in game: `UnitSex` and `UnitRace` of a dialogue's NPC) |
-| [0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) | One folder per language, its texts split by context and built on demand | accepted (design and offline measures, step LANG-0; built in LANG-1 to LANG-4; amends 0025, 0048 and 0049; untested in game) |
+| [0063](0063-one-folder-per-language-texts-by-context-built-on-demand.md) | One folder per language, its texts split by context and built on demand | accepted (design and offline measures, step LANG-0; built in LANG-1 to LANG-4; amends 0025, 0048 and 0049; guard 2 run by *Jobs*, 0069; untested in game) |
 | [0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md) | The interface follows Azeroth Accord: Material 3 rules, three themes, colour vision and one main window | accepted (a plan, step UI-AC0 of #532; supersedes decisions 1 and 3 of 0058; decision 7 amended by 0068; nothing built or seen in game yet) |
 | [0065](0065-pause-freezes-the-narrator-and-resume-continues-the-same-line.md) | Pause freezes the narrator, and Resume continues the same line | accepted (step FX-5; amends 0003 and 0060; untested in game) |
 | [0066](0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md) | The Skyborne: one token, two orders, and one table of peoples | accepted (step SKY-1; amends 0048 and 0050; untested in game) |
 | [0067](0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md) | The places of Forever: one table, contested ground, and Dalaran by its name | accepted (step PLACES-1; amends 0048 and 0050; untested in game) |
-| [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package | accepted (amends 0058 and 0064; nothing adopted yet) |
-| [0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) | The port to azeroth-lib takes Jobs and Store only, and the libraries are committed | accepted (applies 0068; U1 done: LibStub and the fetching tool, no module loaded yet; untested in game) |
+| [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package | accepted (amends 0058 and 0064; adopted step by step with 0069) |
+| [0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) | The port to azeroth-lib takes Jobs and Store only, and the libraries are committed | accepted (applies 0068; U1 done: LibStub and the fetching tool; U2 done: *Jobs* runs the work spread over frames; untested in game) |
 
 ## Pending decisions
 

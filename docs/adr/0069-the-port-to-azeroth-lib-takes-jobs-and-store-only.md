@@ -1,6 +1,6 @@
 # 0069. The port to azeroth-lib takes Jobs and Store only, and the libraries are committed
 
-- Status: Accepted (the owner's decision of 2026-12-31). Applies [ADR 0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) (point 6). Step U1 has brought LibStub and the fetching tool; no module of `azeroth-lib` is loaded yet
+- Status: Accepted (the owner's decision of 2026-12-31). Applies [ADR 0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) (point 6). Step U1 has brought LibStub and the fetching tool, step U2 *Jobs*; *Store* is still to come
 - Date: 2026-12-31
 
 ## Context
@@ -31,6 +31,28 @@ Measured offline before the decision: the addon holds 28 MB after loading; *Jobs
 4. **The files are committed, byte for byte.** `tools/fetch_libs.py` holds one table with the repository, the tag, the files and their SHA-256. It downloads them into `AzerothUnspoken/Libs/` and refuses a file whose hash differs. `.gitattributes` tells git to convert nothing there. So `git archive`, the installer, the worktrees and the tests work without a network.
 5. **A check of our own code skips a file only when it is a pinned one.** A changed or unlisted file under `Libs/` is judged like our code, and `Tests/check_package.py` fails on it. The privacy check reads the libraries too, because they are published.
 6. **LibStub comes from the Ace3 tag `Release-r1403`**, alone: its header places it in the public domain.
+
+## Step U2: Jobs (2026-12-31)
+
+`Core/Packs.lua` has two works, and each is a job of `AzerothLib-Jobs-1.0`: the change of area and the background encoding of the idle sources. `Packs:Step`, `Packs:Drive`, `Packs.Pause`, the hidden frame and the two coroutines are gone.
+
+What stayed ours, and why:
+
+- **`Engine.Pause`** is the pause of *Jobs*, set only while a slice of ours runs. It is nil while the job waits, after it ends, raises or is cancelled.
+- **`Packs.hold`**: no pause while a folder loads. It now covers a pack's builder function too, which runs inside a `pcall`. Lua 5.1 cannot pause there. Before, a builder that registered texts by itself failed when the time of the frame ended inside it.
+- **Combat.** *Jobs* asks only `InCombatLockdown`. The addon's wider question (also `UnitAffectingCombat`) is its option `hold`. *Jobs* asks a held job again after half a second at most.
+- **Order.** The change has the higher priority. The encoding is given to *Jobs* only after `Packs:Settle`, and starts in the next frame, so the first area of a login goes first.
+- **`Packs.BUDGET_MS`** (4) is given as `maxMs`: it can only lower the limit that all the addons share. `math.huge` does a change whole; only the tests use it.
+- **`Packs:Complete`** (tests and tools). *Jobs* cannot end a job before its time. So the job is cancelled, and what is left is planned again and done whole, by the same functions. A newer change has always done the same with the one it replaces.
+- **Without frames** `Run` gives nil and the work is done whole, as before.
+
+What is different:
+
+- The 4 ms are shared. With another addon that takes all the time it can, a change needs about twice the frames.
+- After a fight that only `UnitAffectingCombat` reports, the work goes on within half a second, not in the next frame.
+- In a client without `debugprofilestop` there is one unit of work in a frame, and `/au packs` counts no frames. Before, a change was done in one frame.
+
+Compared offline, frame by frame, with the code before: one login and 24 changes of area, among them one in the middle of another and two stopped by a fight. The rules, their order, the texts, the index, the picks with a fixed seed, the folders loaded and the sources kept are identical. The frames and the CPU time grow by about 3% (login: 130 to 132 frames). The longest slice is the same: 4 to 6 ms, and about 45 ms in the one frame in which the client reads a continent's folder.
 
 ## Alternatives considered
 

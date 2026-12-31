@@ -563,8 +563,17 @@ at most 4 ms per frame, outside combat.
     fight (the frames in `/au packs` do not grow) and goes on afterwards.
 13. **Memory of the areas visited.** After several areas, `/au packs` shows "regional sources kept: N KB": note it with
     the KB of `/au prof`. "areas released" must say `-` (the 32 MB bound is not reached with today's content).
-14. **`debugprofilestop`.** If `/au prof` says the client has no `debugprofilestop`, the ms of the changes come from
-    `os.clock` (less precise): note it.
+14. **`debugprofilestop`.** If `/au prof` says the client has no `debugprofilestop`, note it: the preparation then does
+    one small piece in a frame (a new area takes minutes) and `/au packs` counts no frames.
+
+**U2 (ADR 0069): the frames come from the shared library.** The preparation is now a job of AzerothLib-Jobs. Points 9 to
+12 are its check: the numbers must be those of before. Two more:
+
+- **Another addon at work.** With an addon that uses the same library (Azeroth Threatwarden 1.2.0 or later), start a long
+  piece of its work, then cross a border. **Expected:** no stutter; the lines of the area arrive later, and all of them.
+  **Report:** the last change in `/au packs` with and without the other addon.
+- **Login.** Right after the login, `/au packs` twice, some seconds apart. **Expected:** first the area, then the
+  background encoding, which ends by itself; no error in `/au debug`.
 
 **C0e (ADR 0052): a bounded pick.** Never run in the client either. A pick of an event with many lines now reads a
 sample of each level of specificity instead of every line, so its cost should not grow with the content waves.

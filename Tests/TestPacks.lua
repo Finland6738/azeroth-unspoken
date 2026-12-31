@@ -615,7 +615,7 @@ T.run("C0b: a change of area is spread over frames and no pick sees a half-built
 	local full = Dump()
 	-- another area of Kalimdor (every zone of Kalimdor has an area pack of its own since W04)
 	Travel("Silithus")
-	Packs.BUDGET_MS = 0
+	Packs.BUDGET_MS = 0.001   -- one unit of work in a frame
 	Travel("Durotar")
 	T.ok(Packs.job ~= nil, "the change goes on in the next frames")
 	-- first the area left behind is dropped, over frames of its own; then Durotar is built in the staging
@@ -658,6 +658,318 @@ T.run("C0b: a change of area is spread over frames and no pick sees a half-built
 	Travel("Elwynn Forest")
 	T.eq(async, Dump(), "the same as Elwynn built in one go")
 	Travel("Durotar")
+end)
+
+---------------------------------------------------------------------------
+-- ADR 0069 (U2): the change of area and the background encoding are jobs of AzerothLib-Jobs
+---------------------------------------------------------------------------
+local JobsLib = LibStub("AzerothLib-Jobs-1.0")
+
+-- two small areas of Kalimdor, "tja" and "tjb", built from builders; At(area) is the character crossing the border
+local function WithAreas(fn)
+	Travel("Durotar")
+	Packs:Complete()
+	local place, budget, clock = Packs.CurrentPlace, Packs.BUDGET_MS, debugprofilestop
+	for _, key in ipairs({ "tja", "tjb" }) do
+		AzerothUnspoken:RegisterRegionalPack(key, function()
+			local registry = {}
+			for i = 1, 30 do registry[("%s.%02d"):format(key, i)] = { event = "zone", speaker = "inner", styles = { "ancient" } } end
+			return { id = "pack_" .. key, languages = { "enUS" }, registry = registry }
+		end)
+		local lines = {}
+		for i = 1, 30 do lines[i] = ('\t["%s.%02d"] = { "Line %d of %s." },\n'):format(key, i, i, key) end
+		AzerothUnspoken:RegisterRegionalTexts(key, "enUS", "pack_" .. key, table.concat(lines))
+	end
+	local function At(area)
+		ADVANCE(0.01)   -- another frame: Jobs asks GetTime
+		Packs.CurrentPlace = function() return "kalimdor", area end
+		Packs:Update()
+	end
+	Packs.BUDGET_MS = 0.001
+	local ok, err = pcall(fn, At)
+	P.combat, debugprofilestop = false, clock
+	Packs.CurrentPlace, Packs.BUDGET_MS = place, budget
+	Travel("Durotar")
+	Packs:Complete()
+	for _, key in ipairs({ "tja", "tjb" }) do
+		Packs.builders[key], Packs.used[key] = nil, nil
+		T.eq(Engine.packs["pack_" .. key], nil, key .. " is gone")
+	end
+	T.ok(ok, tostring(err))
+end
+
+T.run("ADR 0069: Engine.Pause is set only while a slice of ours runs, also when the job raises or is cancelled", function()
+	WithAreas(function(At)
+		T.eq(Engine.Pause, nil, "nothing runs")
+		local real, inside, unset = Engine.AddEntry, 0, 0
+		Engine.AddEntry = function(...)
+			if Engine.Pause then inside = inside + 1 else unset = unset + 1 end
+			return real(...)
+		end
+		At("tja")
+		T.eq(Engine.Pause, nil, "nil after the first slice")
+		while Packs.job do
+			UPDATE(0.016)
+			T.eq(Engine.Pause, nil, "nil between two slices")
+		end
+		T.ok(inside == 30 and unset == 0, "set in every slice of the build")
+		Engine.AddEntry = real
+		-- cancelled half-way: what waits never runs again
+		At("tjb")
+		for _ = 1, 20 do UPDATE(0.016) end
+		local old = Packs.job
+		At("tja")
+		T.ok(old ~= Packs.job and Packs.job ~= nil, "a newer change in place of the one in progress")
+		T.eq(Engine.Pause, nil, "nil after the cancel")
+		local steps = #old.steps
+		Frames()
+		T.eq(#old.steps, steps, "the change left never goes on")
+		T.eq(Engine.packs.pack_tjb, nil, "and leaves nothing built")
+		T.ok(Engine.byId["tja.30"] ~= nil and Engine.staging == nil, "the newer one ends")
+	end)
+end)
+
+T.run("ADR 0069: a change or an encoding that raises is reported, and the next one works", function()
+	WithAreas(function(At)
+		local errors, real, n = NS.Diagnostics.errors, Engine.AddEntry, 0
+		local before = #errors
+		Engine.AddEntry = function(...)
+			n = n + 1
+			if n == 10 then error("broken on purpose") end
+			return real(...)
+		end
+		At("tja")
+		Frames()
+		Engine.AddEntry = real
+		T.eq(#errors, before + 1, "one error in /au debug")
+		T.ok(errors[#errors].message:find("change of area tja failed: ", 1, true) ~= nil
+			and errors[#errors].message:find("broken on purpose", 1, true) ~= nil, "with the area and the reason")
+		T.eq(Engine.Pause, nil, "Engine.Pause restored")
+		T.ok(Packs.job == nil and Engine.staging == nil and not Packs.active.tja.building, "no change is stuck")
+		T.eq(Packs.lastChange.key, "tja", "the numbers of the change that failed")
+		At("tjb")
+		Frames()
+		T.ok(Engine.byId["tjb.30"] ~= nil and Engine.byId["tja.01"] == nil, "the next change works")
+		-- the encoding
+		local encode, runs = NS.Codec.Encode, Packs.encodeStats.runs
+		NS.Codec.Encode = function() error("no code") end
+		Packs:QueueEncode()
+		for _ = 1, 3 do UPDATE(0.016) end
+		NS.Codec.Encode = encode
+		T.ok(#errors == before + 2 and errors[#errors].message:find("encoding the idle sources failed: ", 1, true) ~= nil,
+			"one error for the encoding")
+		T.ok(Packs.encode == nil and Engine.Pause == nil and Packs.encodeStats.runs == runs + 1, "nothing is stuck")
+		Packs:QueueEncode()
+		T.ok(Packs.encode ~= nil, "asked again")
+		local limit = 0
+		while Packs.encode and limit < 100000 do UPDATE(0.016); limit = limit + 1 end
+		T.eq(Packs.builders.tja.texts.en[1].src.raw, nil, "and done")
+	end)
+end)
+
+T.run("ADR 0069: no pause while a folder loads or a builder runs; after a folder the frame is given back", function()
+	WithAreas(function(At)
+		local loads, inOne = 0, nil
+		ADD_ADDON("TestJobsFolder", { meta = { ["X-AzerothUnspoken-Region"] = "kalimdor", ["X-AzerothUnspoken-Areas"] = "tja" },
+			load = function()
+				loads = loads + 1
+				local texts = {}
+				for i = 1, 30 do texts[("tja.%02d"):format(i)] = { "From the folder." } end
+				AzerothUnspoken:AddTexts("enUS", texts, "pack_tja")
+				-- a builder that registers by itself, as an external pack may do
+				AzerothUnspoken:RegisterRegionalTexts("tja", "enUS", "pack_tja", function()
+					AzerothUnspoken:AddTexts("enUS", { ["tja.01"] = { "One." }, ["tja.02"] = { "Two." }, ["tja.03"] = { "Three." } }, "pack_tja")
+					return { ["tja.04"] = { "Four." } }
+				end)
+				inOne = true
+			end })
+		Packs:Discover()
+		local errors, jobErrors = #NS.Diagnostics.errors, 0
+		At("tja")
+		local n = 0
+		while loads == 0 and n < 100000 do UPDATE(0.016); n = n + 1 end
+		T.ok(loads == 1 and inOne, "the folder's files ran whole, in one call of the client")
+		T.eq(Packs.hold, 0, "and the guard is down again")
+		T.ok(Packs.job ~= nil and Engine.packs.pack_tja == nil, "the frame that loads a folder builds nothing")
+		Frames()
+		T.eq(#NS.Diagnostics.errors, errors, "no error: " .. tostring((NS.Diagnostics.errors[errors + 1] or {}).message))
+		local texts = table.concat(Engine.byId["tja.03"].text.en, "|") .. "|" .. table.concat(Engine.byId["tja.04"].text.en, "|")
+		T.ok(texts:find("Three.", 1, true) and texts:find("Four.", 1, true), "the builder ran whole: " .. texts)
+		Packs.catalog.TestJobsFolder, ADDONS.TestJobsFolder = nil, nil
+		for i, name in ipairs(ADDON_LIST) do if name == "TestJobsFolder" then table.remove(ADDON_LIST, i) break end end
+	end)
+end)
+
+T.run("ADR 0069: never in combat, also when only UnitAffectingCombat says so; the work goes on after it", function()
+	WithAreas(function(At)
+		local lockdown, affecting = InCombatLockdown, UnitAffectingCombat
+		for _, which in ipairs({ "InCombatLockdown", "UnitAffectingCombat" }) do
+			At("tjb")
+			Frames()
+			At("tja")
+			for _ = 1, 5 do UPDATE(0.016) end
+			local job = Packs.job
+			local steps = #job.steps
+			InCombatLockdown = function() return which == "InCombatLockdown" end
+			UnitAffectingCombat = function() return which == "UnitAffectingCombat" end
+			for _ = 1, 100 do UPDATE(0.016) end
+			T.eq(#job.steps, steps, which .. ": no slice in the fight")
+			-- another place in the fight: the change waits for its end
+			local deferred = Packs.stats.deferred
+			At("tjb")
+			T.ok(Packs.job == job and Packs.waiting == "region" and Packs.stats.deferred == deferred + 1, "it is put off")
+			Packs.waiting = nil
+			InCombatLockdown, UnitAffectingCombat = lockdown, affecting
+			local n = 0
+			while #job.steps == steps and n < 1000 do UPDATE(0.016); n = n + 1 end
+			T.ok(n <= 33, which .. (": it goes on within half a second (%d frames)"):format(n))
+			Frames()
+			T.ok(Engine.byId["tja.30"] ~= nil, "and ends")
+		end
+	end)
+end)
+
+T.run("ADR 0069: at the login the first area goes before the encoding; asked again while it runs, a new pass follows", function()
+	WithAreas(function(At)
+		At("tjb")
+		Frames()
+		local stats, S = Packs.encodeStats, Packs.builders.tja.texts.en[1].src
+		local function Encoded()
+			local n = 0
+			while Packs.encode and n < 100000 do UPDATE(0.016); n = n + 1 end
+			return n
+		end
+		Packs.settled = false
+		Packs:QueueEncode()
+		for _ = 1, 5 do UPDATE(0.016) end
+		T.ok(S.raw ~= nil and Packs.encode ~= nil, "no encoding before the end of the login")
+		-- WORLD_ENTER: Settle, then Update, in a frame with all its time
+		local pieces = stats.pieces
+		Packs.BUDGET_MS = 4
+		ADVANCE(0.01)
+		Packs:Settle()
+		T.eq(stats.pieces, pieces, "Settle leaves the frame to the change")
+		Packs.BUDGET_MS = 0.001
+		At("tja")
+		T.ok(Packs.job ~= nil, "the change runs")
+		while Packs.job do
+			T.eq(stats.pieces, pieces, "nothing is encoded before its end")
+			UPDATE(0.016)
+		end
+		Encoded()
+		T.eq(Packs.encode, nil, "then the encoding ends")
+		-- asked for while a change runs (a rules folder loaded)
+		At("tjb")
+		Packs:QueueEncode()
+		T.ok(Packs.job ~= nil and Packs.encode ~= nil, "both wait")
+		Frames()
+		Encoded()
+		T.eq(Packs.encode, nil, "it starts by itself after the change")
+		-- a source of a key the pass has left behind
+		local piece = Packs.PIECE
+		Packs.PIECE = 64
+		local line = '\t["t.pass.%d"] = { "A line of a place not visited yet, long enough for a piece." },\n'
+		local lines = {}
+		for i = 1, 20 do lines[i] = line:format(i) end
+		AzerothUnspoken:RegisterRegionalTexts("tzz", "enUS", "pack_tzz", table.concat(lines))
+		local runs = stats.runs
+		Packs:QueueEncode()
+		for _ = 1, 8 do UPDATE(0.016) end
+		T.ok(#Packs.builders.tzz.texts.en[1].src.pieces > 0 and Packs.encode ~= nil, "the pass is at the last key")
+		AzerothUnspoken:RegisterRegionalTexts("aaa", "enUS", "pack_aaa", line:format(1))
+		Packs:QueueEncode()
+		Encoded()
+		T.ok(Packs.builders.aaa.texts.en[1].src.raw == nil and stats.runs == runs + 1, "encoded by the same job, in a new pass")
+		Packs.PIECE, Packs.builders.aaa, Packs.builders.tzz = piece, nil, nil
+	end)
+end)
+
+T.run("ADR 0069: the numbers of a change are its slices, one in a frame, at most BUDGET_MS and one unit each", function()
+	WithAreas(function(At)
+		-- each look at the clock is 0.25 ms after the one before
+		local now = 0
+		debugprofilestop = function() now = now + 0.25; return now end
+		Packs.BUDGET_MS = 4
+		At("tja")
+		local frames = 0   -- the slice inside the event and the first OnUpdate are one frame
+		while Packs.job do UPDATE(0.016); frames = frames + 1 end
+		local c, sum, max = Packs.lastChange, 0, 0
+		for _, ms in ipairs(c.steps) do sum, max = sum + ms, math.max(max, ms) end
+		T.ok(frames > 5 and c.frames == frames and #c.steps == frames, ("frames: %d, counted %d"):format(frames, c.frames))
+		T.ok(math.abs(c.ms - sum) < 0.001 and c.max == max, "ms in all and the longest slice")
+		T.ok(c.max >= 3 and c.max <= 5, ("about 4 ms in a frame (%.2f)"):format(c.max))
+		T.ok(c.key == "tja" and c.ready <= frames and c.dropped >= 1 and c.built == 1 and c.rules > 0, "the other numbers")
+	end)
+end)
+
+T.run("ADR 0069: another addon that uses Jobs shares the frame: the change ends later, whole", function()
+	WithAreas(function(At)
+		local now = 0
+		debugprofilestop = function() now = now + 0.25; return now end
+		Packs.BUDGET_MS = 4
+		local function Count(area)
+			At(area)
+			local n = 0
+			while Packs.job do UPDATE(0.016); n = n + 1 end
+			return n
+		end
+		At("tjb")
+		Frames()
+		local alone = Count("tja")
+		At("tjb")
+		Frames()
+		local other = JobsLib:New("AnotherAddon"):Run(function(yield) while true do yield() end end)
+		local shared = Count("tja")
+		other:Cancel()
+		T.ok(shared > alone and shared <= alone * 3, ("%d frames alone, %d with another addon"):format(alone, shared))
+		T.ok(Engine.byId["tja.30"] ~= nil and #Engine.byId["tja.30"].text.en == 1, "the area is whole")
+	end)
+end)
+
+T.run("ADR 0069: a client without frames does the work whole, at once", function()
+	WithAreas(function(At)
+		local frame = JobsLib.frame
+		JobsLib.frame = nil
+		At("tja")
+		T.ok(Packs.job == nil and Engine.byId["tja.30"] ~= nil and #Engine.byId["tja.30"].text.en == 1, "the change ended in the call")
+		T.eq(Packs.lastChange.frames, 1, "one frame")
+		Packs:QueueEncode()
+		T.ok(Packs.encode == nil and Packs.builders.tjb.texts.en[1].src.raw == nil, "the encoding too")
+		T.eq(Engine.Pause, nil, "without Engine.Pause")
+		JobsLib.frame = frame
+	end)
+end)
+
+T.run("ADR 0069: Packs:Complete ends whatever is left, from every point of a change", function()
+	WithAreas(function(At)
+		local piece, S = Packs.PIECE, Packs.builders.tja.texts.en[1].src
+		local text = S.raw
+		Packs.PIECE = 64
+		-- a first visit from tjb: the source is as written, so its pieces are encoded at the end of the change
+		local function FirstVisit()
+			At("tjb")
+			Packs:Complete()
+			S.raw, S.pos, S.pieces, S.plain, S.bytes = text, 1, {}, {}, #text
+			At("tja")
+		end
+		FirstVisit()
+		local all = Frames()
+		local whole, ready = Dump(), Packs.lastChange.ready
+		T.ok(ready < all - 10, "the encoding of the pieces takes many frames")
+		for _, stop in ipairs({ 0, math.floor(ready / 3), math.floor(ready * 2 / 3), ready - 1, ready + 5 }) do
+			FirstVisit()
+			for _ = 1, stop do UPDATE(0.016) end
+			T.ok(Packs.job ~= nil, "still in progress")
+			Packs:Complete()
+			T.ok(Packs.job == nil and Packs.encode == nil and Engine.staging == nil, "nothing left after " .. stop .. " frames")
+			T.ok(Dump() == whole, "the same rules, texts and index after " .. stop .. " frames")
+			local left = 0
+			for i = 1, #S.pieces do if S.plain[i] == true then left = left + 1 end end
+			T.ok(S.raw == nil and left == 0, ("every piece is encoded (%d left)"):format(left))
+			T.eq(Packs.lastChange.key, "tja", "and the change is recorded")
+		end
+		Packs.PIECE = piece
+	end)
 end)
 
 ---------------------------------------------------------------------------
@@ -944,7 +1256,7 @@ T.run("LANG-2, guard 2: the idle sources are encoded in the background, over fra
 	end)
 	AzerothUnspoken:RegisterRegionalTexts("t_idle", "enUS", "t_idle_pack", text)
 	local S = Packs.builders.t_idle.texts.en[1].src
-	Packs.BUDGET_MS = 0
+	Packs.BUDGET_MS = 0.001   -- one unit of work in a frame
 	local frames0, pieces0 = Packs.encodeStats.frames, Packs.encodeStats.pieces
 	Packs:QueueEncode()
 	-- in combat it waits

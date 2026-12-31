@@ -909,7 +909,20 @@ end
 -- Profilo e sonda delle API (R0, #81 e #82). Ogni valore si cambia da un test; per provare un'API assente il test la
 -- mette a nil. Titoli, nomi e coordinate sono "dati personali" finti: il test controlla che non escano mai.
 MEMORY_KB = 6400
-function debugprofilestop() return os.clock() * 1000 end
+-- the client's clock counts microseconds; os.clock moves once in a millisecond on Windows, and AzerothLib-Jobs takes a
+-- clock that says the same twice for one that stands: every reading is a little above the one before
+local clockReads = 0
+function debugprofilestop()
+	clockReads = clockReads + 1
+	return os.clock() * 1000 + clockReads * 1e-6
+end
+-- one frame of AzerothLib-Jobs alone, for the benches: its own OnUpdate, without the addon's other frames and without the
+-- timers. Then the time moves on: what comes next is in another frame
+function JOBS_FRAME()
+	local f = LibStub("AzerothLib-Jobs-1.0").frame
+	if f and f.shown then f.scripts.OnUpdate(f, 0.016) end
+	now = now + 0.016
+end
 function UpdateAddOnMemoryUsage() end
 function GetAddOnMemoryUsage(name) if name == "AzerothUnspoken" then return MEMORY_KB end return 0 end
 Enum.WeatherType = { Clear = 0, Rain = 1, Snow = 2, Storm = 3 }

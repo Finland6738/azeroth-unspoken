@@ -440,7 +440,7 @@ function BENCH_COMPACT()
 	BENCH.compactMs = BENCH.compactMs + ms
 	return ms
 end
--- LANG-2, guard 2 of ADR 0063: the background encoding of the idle sources, one Packs:Step per frame while it may run
+-- LANG-2, guard 2 of ADR 0063: the background encoding of the idle sources, one frame of AzerothLib-Jobs at a time while it may run
 -- (the login is over, no change running); none before LANG-2. Returns its frames (CPU ms each)
 BENCH.encodeMs, BENCH.encodeFrames, BENCH.encodeMax = 0, 0, 0
 function BENCH_ENCODE()
@@ -448,7 +448,7 @@ function BENCH_ENCODE()
 	local frames = {}
 	while Packs.encode and Packs.settled and not Packs.job do
 		local t0 = clock()
-		Packs:Step()
+		JOBS_FRAME()
 		local ms = clock() - t0
 		frames[#frames + 1] = ms
 		BENCH.encodeMs, BENCH.encodeFrames = BENCH.encodeMs + ms, BENCH.encodeFrames + 1
@@ -474,7 +474,14 @@ function BENCH_MEM()
 	collectgarbage("collect"); collectgarbage("collect")
 	return collectgarbage("count")
 end
--- one change towards (region, area): Update, then one Packs:Step per frame until it ends
+-- AzerothLib-Jobs keeps coroutine.create when it loads: this one is there before it, and hooks when BENCH.hook asks
+local create = coroutine.create
+function coroutine.create(f)
+	local co = create(f)
+	if BENCH.hook then debug.sethook(co, BENCH.hook, "", 1000) end
+	return co
+end
+-- one change towards (region, area): Update, then one frame of AzerothLib-Jobs at a time until it ends
 function BENCH_CHANGE(region, area, peak)
 	local Packs = AzerothUnspoken.Packs
 	local before = BENCH_MEM()
@@ -484,14 +491,9 @@ function BENCH_CHANGE(region, area, peak)
 		if c > top then top = c end
 	end
 	-- a hook is per coroutine in Lua 5.1: the change runs in the job's coroutine, hooked when it is made
-	local create = coroutine.create
 	if peak then
 		debug.sethook(hook, "", 1000)
-		coroutine.create = function(f)
-			local co = create(f)
-			debug.sethook(co, hook, "", 1000)
-			return co
-		end
+		BENCH.hook = hook
 	end
 	BENCH.place = { region, area }
 	local frames, loads = {}, {}
@@ -500,7 +502,7 @@ function BENCH_CHANGE(region, area, peak)
 	frames[1], loads[1] = clock() - t0, #LOAD_CALLS - n0
 	while Packs.job do
 		n0, t0 = #LOAD_CALLS, clock()
-		Packs:Step()
+		JOBS_FRAME()
 		table.insert(frames, clock() - t0)
 		table.insert(loads, #LOAD_CALLS - n0)
 	end
@@ -508,7 +510,7 @@ function BENCH_CHANGE(region, area, peak)
 	BENCH_ENCODE()
 	if peak then
 		debug.sethook()
-		coroutine.create = create
+		BENCH.hook = nil
 		hook()
 	end
 	local kept, idle = Packs:SourceBytes()
@@ -530,7 +532,7 @@ function BENCH_SWITCH(lang)
 	local frames, rebuild, top = 0, 0, 0
 	while Packs.job do
 		local t = clock()
-		Packs:Step()
+		JOBS_FRAME()
 		local d = clock() - t
 		frames, rebuild = frames + 1, rebuild + d
 		if d > top then top = d end
@@ -565,7 +567,7 @@ def measure(dest, lang, own, policy, keep_kb, budget):
     lua = lua51.LuaRuntime(unpack_returned_tuples=True)
     lua.execute(open(os.path.join(HERE, "MockWoWAPI.lua"), encoding="utf-8").read())
     G = lua.globals()
-    G.debugprofilestop = B.cpu_clock()
+    B.use_cpu_clock(lua)
     lua.execute(BENCH_LUA)
     short = lang[:2]
     lua.execute(f'AzerothUnspokenDB = {{ schemaVersion = 7, settings = {{ locale = "{short}" }} }}')
