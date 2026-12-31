@@ -383,7 +383,7 @@ The whole suite takes from one to two and a half hours (the content counts, the 
 
 **No workflow runs the tests** (owner, 2026-12-26): GitHub runs neither suite, on a push or on a pull request, so your local run is the only proof. Say in the PR which tests or suite you ran, on which commit, and the result.
 
-**The two suites are the owner's choice** (owner, 2026-12-31): the maintainer's sessions run the checks and the test files their change touches, then ask the owner whether to run the whole suite, the fast one or neither. They never start `run_tests.py` or `run_fast.py` without a yes.
+**The two suites are the owner's choice** (owner, 2026-12-31): the maintainer's sessions run the checks and the test files their change touches, then ask the owner once whether to run the whole suite, the fast one or neither. They go on without waiting: no answer means neither. They never start `run_tests.py` or `run_fast.py` without a yes.
 
 To run one Lua test file while you write it, call `harness.run_lua_test("TestBard")` from a small script that imports `Tests/harness.py`.
 

@@ -33,7 +33,7 @@ What this costs, and what stands in for it:
 
 ## Update (2026-12-31): the suites are the owner's choice
 
-**The two suites are the owner's choice** (owner, 2026-12-31): the maintainer's sessions run the checks and the test files their change touches, then ask the owner whether to run the whole suite, the fast one or neither. They never start `run_tests.py` or `run_fast.py` without a yes. The PR says what ran. What is lost: without a suite, a change can break a part it does not seem to touch and reach `main` unseen, until somebody runs one.
+**The two suites are the owner's choice** (owner, 2026-12-31): the maintainer's sessions run the checks and the test files their change touches, then ask the owner once whether to run the whole suite, the fast one or neither. They go on without waiting: no answer means neither. They never start `run_tests.py` or `run_fast.py` without a yes. The PR says what ran. What is lost: without a suite, a change can break a part it does not seem to touch and reach `main` unseen, until somebody runs one.
 
 ## Alternatives considered
 
