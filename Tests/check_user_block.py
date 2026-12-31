@@ -18,6 +18,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import fetch_libs  # noqa: E402  (the third-party files, ADR 0069)
 
 # (file, top-level function) -> why it may write the user block
 ALLOWED = {
@@ -107,13 +109,14 @@ def scan_text(text, label):
 
 
 def lua_files():
+    third_party = fetch_libs.pinned()      # a library is not our code (ADR 0069)
     for folder in sorted(os.listdir(ROOT)):
         path = os.path.join(ROOT, folder)
         if not (folder.startswith("AzerothUnspoken") and os.path.isdir(path)):
             continue
         for base, _, files in os.walk(path):
             for f in sorted(files):
-                if f.endswith(".lua"):
+                if f.endswith(".lua") and fetch_libs.key(os.path.join(base, f)) not in third_party:
                     yield os.path.join(base, f)
 
 

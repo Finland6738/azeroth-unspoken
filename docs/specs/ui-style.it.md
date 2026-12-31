@@ -283,7 +283,7 @@ tre temi di Accord danno i colori e i caratteri. Le sezioni da 5 a 9 riportano l
 si fa, con il motivo. Dove una regola di Accord e un invariante dell'[ADR 0058](../adr/0058-nebula-ecosystem-look-and-credits.md) non vanno
 d'accordo, **vale la più severa** (testo di almeno 12 punti, contrasto in ogni tema, Esc, movimento ridotto, leggibilità del narratore).
 
-**Copiare il codice.** Il codice di Accord è GPL-3.0 dello stesso proprietario: un passo può copiare un file di Accord e adattarlo (`NS` per `ns`,
+**Copiare il codice.** Quello che `azeroth-lib` o il kit hanno già non si copia: si incorpora da lì ([ADR 0068](../adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md)). Per il resto, il codice di Accord è GPL-3.0 dello stesso proprietario: un passo può copiare un file di Accord e adattarlo (`NS` per `ns`,
 `W` e `NS.Widgets` per `Widgets`, i nomi globali `AzerothUnspoken...`, `AzerothUnspokenDB` e `AzerothUnspokenCharacterDB`, le chiavi di locale
 delle cartelle di lingua, ADR 0063). L'intestazione del file dice "Adapted from Azeroth Accord (`AzerothAccord/UI/...`), same owner, GPL-3.0 (ADR
 0064)", e il passo aggiunge il file a `docs/third-party.md`, come UI-ECO fece per FDCP. La pillola lucida è arrivata ad Accord da Azeroth Guild Finder

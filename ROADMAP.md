@@ -158,6 +158,20 @@ The owner asked for these after the last wave. Each starts with a plan the owner
 
 The content target of old step S11 (1,000 intentions) is already exceeded by the waves.
 
+## The port to azeroth-lib
+
+Decided by the owner on 2026-12-31 ([ADR 0069](docs/adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md)): of the eight modules
+only *Jobs* and *Store* are taken. It is only a port: the same behaviour for the player, the same saved data, the same pack
+format; no improvement, open issue, feature or interface change. One step at a time: each touches the `.toc`, the CHANGELOG and
+`docs/third-party.md`.
+
+| Step | What | State |
+|---|---|---|
+| **U1 Foundation** | ADR 0069, `tools/fetch_libs.py`, `AzerothUnspoken/Libs/` with LibStub, the checks. No module loaded | done, not tried in the game |
+| **U2 Jobs** | The work spread over frames of `Core/Packs.lua` becomes *Jobs* | to do |
+| **U3 Store** | The loading and migration of saved data in `Core/Config.lua` become *Store* | to do |
+| **U4 Close** | In-game checklist, final checks, report. The release waits for the owner | to do |
+
 ## Decisions already taken
 
 1. The engine and the narrative database stay separate.

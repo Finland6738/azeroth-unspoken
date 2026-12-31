@@ -2,10 +2,22 @@
 
 Azeroth Unspoken has a mixed licence: the code is GPL-3.0-or-later, the phrases and narrative data are all rights reserved,
 the example pack is MIT, the documents are CC BY 4.0 ([LICENSING.md](../LICENSING.md)). This page records where every
-font and picture that ships in the addon folder comes from and under which licence. It is the single place to update when
-one is added (UI-ECO step UI-1, [ADR 0058](adr/0058-nebula-ecosystem-look-and-credits.md)). The files are in
+library, font and picture that ships in the addon folder comes from and under which licence. It is the single place to update when
+one is added (UI-ECO step UI-1, [ADR 0058](adr/0058-nebula-ecosystem-look-and-credits.md)). The fonts and pictures are in
 `AzerothUnspoken/Media/`; the table of them is `AzerothUnspoken/UI/Assets.lua`; `Tests/check_media.py` fails when a file is
 missing from the table, when a path of the table has no file, or when a font family has no licence text.
+
+## Libraries (`AzerothUnspoken/Libs/`)
+
+The only third-party code. It is committed as it is at its tag, byte for byte, and never edited here
+([ADR 0069](adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md)). The table of `tools/fetch_libs.py` holds each file
+with its SHA-256; the tool downloads it, and `--check` compares without a network. `Tests/check_package.py` fails when a file
+is changed, missing or unlisted, or is not in the package.
+
+| Library | Pinned tag | Source | Files shipped | Licence, as the library states it |
+|---|---|---|---|---|
+| **LibStub** | `Release-r1403` of Ace3 | <https://github.com/WoWUIDev/Ace3> | `LibStub/LibStub.lua` | public domain (its header). No other part of Ace3 is taken |
+| **azeroth-lib** | `v0.6.0` | <https://github.com/Finland6738/azeroth-lib> | none yet: *Jobs* comes in step U2, *Store* in U3, with the library's `LICENSE` | MIT, Copyright (c) 2026 Finland6738 |
 
 ## Fonts (`AzerothUnspoken/Media/Fonts/`)
 

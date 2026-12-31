@@ -10,6 +10,9 @@
 ## X-Category: Roleplay
 ## X-License: GPL-3.0-or-later (code); phrases and narrative data: all rights reserved. See LICENSING.md
 
+# --- libraries (third party, byte for byte from their tags: tools/fetch_libs.py, docs/third-party.md, ADR 0069) ---
+Libs\LibStub\LibStub.lua
+
 # --- nucleo ---
 Core\Bootstrap.lua
 Core\Keywords.lua

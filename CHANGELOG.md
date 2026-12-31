@@ -10,6 +10,7 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ### Changed
 
+- **The port to azeroth-lib begins** (step U1; repository only, nothing changes for the player): LibStub is embedded in `AzerothUnspoken/Libs/`, committed byte for byte and pinned by SHA-256 in `tools/fetch_libs.py`; the checks of our own code leave it out, and the package check verifies it. No module of `azeroth-lib` is loaded yet: only *Jobs* and *Store* will be taken ([ADR 0069](docs/adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md)). Not tried in the game.
 - **The test suites are the owner's choice** (repository only, nothing changes in the addon): sessions run the tests of what they change and ask once about a whole suite, without waiting: no answer means no ([ADR 0022](docs/adr/0022-automatic-rules-ci-docs-check-and-wiki-sync.md)).
 - **A clearer logo in the game**: the scroll and its green wisp are drawn again for small sizes, with a plain background and less empty margin. You see it on the Speak button, in the list of addons and in the title bars. Not tried in the game.
 - **The tests no longer run on GitHub** (repository only, nothing changes in the addon): the workflow `CI` is removed, so no push and no pull request starts the test suites. They run on the developer's machine before a merge ([ADR 0022](docs/adr/0022-automatic-rules-ci-docs-check-and-wiki-sync.md), amendment). The docs rule, the content report, the sign-off notice and the wiki sync stay.

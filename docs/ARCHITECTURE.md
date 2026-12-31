@@ -91,6 +91,7 @@ Files are loaded in the order of the `.toc` (`AzerothUnspoken/AzerothUnspoken.to
 
 | Folder / file | Responsibility |
 |---|---|
+| **`Libs/`** | third-party code, listed first in the `.toc` and never edited here ([ADR 0069](adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md), [third-party.md](third-party.md)): LibStub. No module of `azeroth-lib` is loaded yet (*Jobs* and *Store* come next, [roadmap](../ROADMAP.md)) |
 | **`Core/Bootstrap.lua`** | the `NS` namespace; `NS.Lower`/`NS.Upper` (UTF-8-safe lowercase and uppercase, to be used instead of `string.lower`/`upper`); languages (`RegisterLanguage`, `NS:L`, `NS:Lang`); `NS:Print`; the module registry (`NS:RegisterModule`); on `ADDON_LOADED` it runs `NS:Initialize`: `Config:Load`, `Compat:Probe`, `EventBus:Start`, then the `OnInit` of every module, each isolated by `Diagnostics:Guard`; key binding names. |
 | **`Core/Compat.lua`** | the capability matrix (`AVAILABLE`, `MISSING`, `RESTRICTED`); `Query`, `SafeCall`, `IsSecret`, `Readable`; `After` and `Ticker` (the client's timers: a missing or raising `C_Timer` gives `false`/`nil`, never an error, #166); protected event registration; `GetBuildInfo` (recognizes Forever); restrictions (`C_RestrictedActions`); secret identities (`C_Secrets`); chat source and chat lockdown. |
 | **`Core/Diagnostics.lua`** | `Guard` (isolated execution with `xpcall`), the error log (at most 30, grouped), the `/au debug` report, a matrix per group. |

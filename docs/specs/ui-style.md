@@ -285,7 +285,7 @@ themes give the colours and the faces. Sections 5 to 9 port Accord's rules **ada
 reason. Where a rule of Accord and an invariant of [ADR 0058](../adr/0058-nebula-ecosystem-look-and-credits.md) disagree, **the stricter one
 wins** (text of at least 12 points, contrast in every theme, Esc, reduced motion, the narrator's legibility).
 
-**Copying code.** Accord's code is GPL-3.0 by the same owner: a step may copy a file of Accord and adapt it (`NS` for `ns`, `W` and
+**Copying code.** What `azeroth-lib` or the kit already has is not copied: it is embedded from there ([ADR 0068](../adr/0068-shared-code-comes-from-azeroth-lib-and-the-kit.md)). For the rest, Accord's code is GPL-3.0 by the same owner: a step may copy a file of Accord and adapt it (`NS` for `ns`, `W` and
 `NS.Widgets` for `Widgets`, `AzerothUnspoken...` global names, `AzerothUnspokenDB` and `AzerothUnspokenCharacterDB`, locale keys of the
 language folders, ADR 0063). The file's header says "Adapted from Azeroth Accord (`AzerothAccord/UI/...`), same owner, GPL-3.0 (ADR 0064)", and
 the step adds the file to `docs/third-party.md`, as UI-ECO did for FDCP. The glossy pill came to Accord from Azeroth Guild Finder (same owner,

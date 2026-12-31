@@ -197,3 +197,12 @@ T.run("se il controllo del Gateway sparisse, il mock fermerebbe comunque i canal
 	Gateway.CanSendWithoutAction = saved
 	P.group = false
 end)
+
+T.run("LibStub, the first file of the .toc, loads in the mock client and keeps a library (ADR 0069)", function()
+	T.ok(type(LibStub) == "table" and type(LibStub.NewLibrary) == "function", "the registry is there")
+	local lib = LibStub:NewLibrary("AzerothUnspokenTest-1.0", 2)
+	T.ok(type(lib) == "table", "a new library is registered")
+	T.eq(LibStub("AzerothUnspokenTest-1.0"), lib, "and found again")
+	T.eq(LibStub:NewLibrary("AzerothUnspokenTest-1.0", 1), nil, "an older copy does not replace it")
+	T.eq(LibStub:GetLibrary("NotThere-1.0", true), nil, "a missing library, silently")
+end)

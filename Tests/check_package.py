@@ -19,9 +19,15 @@ run_tests.py).
    AzerothUnspoken/Data/<lang>/*.lua of the interface), and the regional texts read at login with the largest regional
    rules folder stay under 75% of Packs.KEEP_KB.
 
+7. The third-party libraries (tools/fetch_libs.py, ADR 0069): the files under AzerothUnspoken/Libs/ are the pinned
+   bytes and nothing else is there, git tracks exactly them and converts nothing, the .toc lists their .lua before the
+   addon's own files, the main zip of HEAD and a local install (into a temporary AddOns folder) hold the same bytes,
+   and azeroth-lib's Comm is nowhere. The check itself reports a changed and an unknown file.
+
 Usage: python -I -X utf8 Tests/check_package.py. Exits with 1 if something fails.
 """
 import contextlib
+import hashlib
 import io
 import os
 import re
@@ -34,6 +40,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+import fetch_libs  # noqa: E402
 import install_addon  # noqa: E402
 import languages as tool_languages  # noqa: E402
 import package_release  # noqa: E402
@@ -224,6 +231,93 @@ def check_languages():
               f"75% of KEEP_KB ({0.75 * keep / 1048576:.0f} MB; above it, measure with /au prof before growing: ADR 0063)")
 
 
+def git_out(*args):
+    return subprocess.run(["git", "-C", ROOT, *args], check=True, capture_output=True).stdout.decode("utf-8")
+
+
+def installed_files():
+    """{path under AzerothUnspoken/Libs: bytes} after the installer ran into a temporary AddOns folder."""
+    tmp = tempfile.mkdtemp(prefix="au_install_")
+    before = os.environ.get("AU_ADDONS_DIR")
+    os.environ["AU_ADDONS_DIR"] = tmp      # never the real AddOns folder: the variable wins over tools/local.ini
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = install_addon.main([])
+        check(code == 0, "the installer copies and compares every folder (temporary AddOns folder)")
+        base = os.path.join(tmp, *fetch_libs.LIBS.split("/"))
+        return {os.path.relpath(os.path.join(d, n), tmp).replace(os.sep, "/"): fetch_libs.read(os.path.join(d, n))
+                for d, _, names in os.walk(base) for n in names}
+    finally:
+        if before is None:
+            del os.environ["AU_ADDONS_DIR"]
+        else:
+            os.environ["AU_ADDONS_DIR"] = before
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def check_libraries_can_fail():
+    """A changed byte, a missing file and a file nobody listed are each reported (on a copy)."""
+    tmp = tempfile.mkdtemp(prefix="au_libs_")
+    try:
+        shutil.copytree(os.path.join(ROOT, *fetch_libs.LIBS.split("/")), os.path.join(tmp, *fetch_libs.LIBS.split("/")))
+        first = sorted(fetch_libs.wanted())[0]
+        path = os.path.join(tmp, *first.split("/"))
+        data = fetch_libs.read(path)
+        with open(path, "wb") as f:
+            f.write(data.replace(b"\n", b"\r\n"))
+        check(any("not the pinned bytes" in p for p in fetch_libs.problems(tmp)), "self-test: changed line endings are reported")
+        check(fetch_libs.key(path) not in fetch_libs.pinned(tmp), "self-test: and the changed file is no longer skipped")
+        os.remove(path)
+        check(any("missing" in p for p in fetch_libs.problems(tmp)), "self-test: a missing file is reported")
+        write(tmp, fetch_libs.LIBS + "/Mine.lua", "-- ours\n")
+        check(any("unknown" in p for p in fetch_libs.problems(tmp)), "self-test: an unlisted file is reported")
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = fetch_libs.fetch(tmp, opener=lambda url: b"something else")
+        check(code == 1 and not os.path.exists(path), "self-test: a download with another SHA-256 writes nothing")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def check_libraries():
+    print("7) the third-party libraries")
+    table = fetch_libs.wanted()
+    found = fetch_libs.problems(ROOT)
+    check(not found, f"{fetch_libs.LIBS}: {len(table)} file(s), the pinned bytes and nothing else"
+          + ("" if not found else ": " + "; ".join(found)))
+    tracked = [f for f in git_out("ls-files", "-z", "--", fetch_libs.LIBS).split("\0") if f]
+    check(tracked == sorted(table), f"git tracks exactly them: {tracked}")
+    attrs = git_out("check-attr", "text", "--", *sorted(table)).splitlines()
+    check(len(attrs) == len(table) and all(line.endswith(": text: unset") for line in attrs),
+          "git converts no byte of them (.gitattributes: -text)")
+    check(not any("AzerothLib-Comm" in f for f in list(table) + fetch_libs.present(ROOT)),
+          "azeroth-lib's Comm is not there (ADR 0002)")
+    prefix = "AzerothUnspoken/"
+    files = toc("AzerothUnspoken")[1]
+    listed = [prefix + f for f in files if f.startswith("Libs/")]
+    lua = [f for f in table if f.endswith(".lua")]
+    check(sorted(listed) == sorted(lua) and files[:len(listed)] == [f[len(prefix):] for f in listed],
+          f"the .toc lists every library .lua, first: {listed}")
+    check(listed[:1] == [fetch_libs.LIBS + "/LibStub/LibStub.lua"], "LibStub is the first of them")
+
+    out_dir = tempfile.mkdtemp(prefix="au_libs_zip_")
+    try:
+        path = package_release.build(ROOT, "HEAD", out_dir)[0][0]
+        with zipfile.ZipFile(path) as z:
+            inside = sorted(n for n in z.namelist() if n.startswith(fetch_libs.LIBS + "/") and not n.endswith("/"))
+            check(inside == sorted(table), f"the main zip of HEAD holds them and no other file of Libs/ ({len(inside)})")
+            check(all(n in inside and hashlib.sha256(z.read(n)).hexdigest() == sha for n, (_, sha) in table.items()),
+                  "with the pinned bytes")
+            check(not any("AzerothLib-Comm" in n for n in z.namelist()), "and no Comm anywhere in the zip")
+    finally:
+        shutil.rmtree(out_dir, ignore_errors=True)
+
+    copied = installed_files()
+    check(sorted(copied) == sorted(table)
+          and all(n in copied and hashlib.sha256(copied[n]).hexdigest() == sha for n, (_, sha) in table.items()),
+          f"a local install holds them with the pinned bytes ({len(copied)})")
+    check_libraries_can_fail()
+
+
 def main():
     print("1) the split, in a throwaway repository")
     tmp = tempfile.mkdtemp(prefix="au_package_")
@@ -288,6 +382,7 @@ def main():
 
     check_retired()
     check_languages()
+    check_libraries()
 
     print(f"\nPackage check: {len(FAILURES)} failure(s).")
     return 1 if FAILURES else 0

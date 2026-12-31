@@ -76,6 +76,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0066](0066-the-skyborne-one-token-two-orders-and-one-table-of-peoples.md) | The Skyborne: one token, two orders, and one table of peoples | accepted (step SKY-1; amends 0048 and 0050; untested in game) |
 | [0067](0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md) | The places of Forever: one table, contested ground, and Dalaran by its name | accepted (step PLACES-1; amends 0048 and 0050; untested in game) |
 | [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package | accepted (amends 0058 and 0064; nothing adopted yet) |
+| [0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) | The port to azeroth-lib takes Jobs and Store only, and the libraries are committed | accepted (applies 0068; U1 done: LibStub and the fetching tool, no module loaded yet; untested in game) |
 
 ## Pending decisions
 

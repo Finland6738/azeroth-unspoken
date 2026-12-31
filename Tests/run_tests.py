@@ -9,6 +9,8 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from harness import *  # noqa: E402,F401,F403
 import harness  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
+import fetch_libs  # noqa: E402
 
 lua, NS = load_addon()
 Engine = NS.Engine
@@ -122,10 +124,11 @@ for d in ("natural", "literary", "elevated"):
 
 # i file dell'addon sono UTF-8 valido, senza BOM né carattere di sostituzione, con fine riga LF
 data_files = []
+third_party_ = fetch_libs.pinned()      # ADR 0069: our rules do not judge a library, byte for byte at its tag
 for folder in (ADDON, EXAMPLE, VERSI) + tuple(os.path.join(ROOT, d) for d in PACKS):
     for root, _, files in os.walk(folder):
         for f_ in files:
-            if f_.endswith((".lua", ".toc", ".xml", ".md")):
+            if f_.endswith((".lua", ".toc", ".xml", ".md")) and fetch_libs.key(os.path.join(root, f_)) not in third_party_:
                 data_files.append(os.path.join(root, f_))
 bad_files = []
 for path_ in data_files:

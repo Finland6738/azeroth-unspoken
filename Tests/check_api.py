@@ -30,6 +30,10 @@ Che cosa controlla:
   10. (#165) i nomi degli oggetti font scritti come stringhe (`"GameFontNormalLarge"`), elencati in FONTS.
 Ciò che si usa senza che il dump lo confermi e senza una voce motivata è un errore.
 
+Third-party files (Libs/, tools/fetch_libs.py, ADR 0069): a file that is byte for byte a pinned library is not judged,
+only the method names it defines are read (a call on a library object is not a client method). Any other file under
+Libs/ is judged like our own code.
+
 Codice di uscita: 0 = tutto presente (o file del dump assente: test SALTATO con un avviso), 1 = usi non spiegati.
 """
 import json
@@ -40,6 +44,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 DEFAULT_API = "../WoW-Addons/docs/api.json"
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import fetch_libs  # noqa: E402  (the third-party files, ADR 0069)
 
 
 def default_api_path():
@@ -70,6 +76,7 @@ LUA_GLOBALS = {
 # --- Eccezioni: usate dall'addon, assenti dal dump, e perché va bene ---------------------------------------
 # Una voce che finisce con "*" vale per tutto il prefisso.
 EXCEPTIONS = {
+    "LibStub": "not a client global: the library registry the addon embeds and lists first in its .toc (Libs/, ADR 0069)",
     "StaticPopupDialogs": "FrameXML: the table of the dialogs; Core/Packs.lua reads it through Compat.Resolve and falls back to a chat message and the settings button when it is missing (#85)",
     "Settings.*": "FrameXML (Lua): il pannello delle impostazioni non è in APIDocumentation; UI/SettingsFrame.lua controlla che esista prima di usarla",
     "SettingsPanel": "FrameXML: frame del pannello, sondato da Compat",
@@ -286,10 +293,11 @@ def collect(folders):
         table.setdefault(name, []).append((shown.replace("\\", "/"), line))
 
     files = []
+    third_party = fetch_libs.pinned()
     for folder in folders:
         for root, _, names in os.walk(folder):
             for f in sorted(names):
-                if f.endswith(".lua"):
+                if f.endswith(".lua") and fetch_libs.key(os.path.join(root, f)) not in third_party:
                     files.append(os.path.join(root, f))
     parsed = {}
     owned = set()
@@ -536,10 +544,11 @@ def scan_bytecode(folders):
     dump = lua.eval("function(src, name) local f, err = loadstring(src, name); if not f then return nil, err end; "
                     "return string.dump(f), false end")
     out = {"globals": {}, "setglobals": set(), "methods": {}, "strings": {}}
+    third_party = fetch_libs.pinned()
     for folder in folders:
         for rootdir, _, names in os.walk(folder):
             for n in sorted(names):
-                if not n.endswith(".lua"):
+                if not n.endswith(".lua") or fetch_libs.key(os.path.join(rootdir, n)) in third_party:
                     continue
                 path = os.path.join(rootdir, n)
                 try:
