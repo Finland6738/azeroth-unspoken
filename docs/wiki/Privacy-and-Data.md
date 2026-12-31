@@ -94,6 +94,14 @@ On Windows, the game keeps saved data in:
 
 > **Do not share these files publicly.** They contain your character names, the names of players you added and your private notes. If you turned on the shared list, the account file contains them too.
 
+### The copy of the old names
+
+Up to 0.3.9 a player was saved in more than one form (`Anna-Bell`, `Anna Bell`). A newer version saves everybody as `Anna-Bell-Forever` and joins the records of one person. Before it changes a person, it keeps **each record as it was**, under the key `oldNames` of the same file: your notes, tags and choices, and what the addon had observed. Nothing shows it, reads it aloud or sends it: it is there in case something was joined by mistake.
+
+- It stays **as long as that person is in your list**. There is no date on which it ends.
+- **Remove person**, **Forget everything**, `/au relationships reset` (`players` or `shared`), **Forget observations** and `/au relationships guid clear` do the same in the copy.
+- **Changing or emptying a note does not change its copy.** To erase an old note for good, remove the person and add them again.
+
 ## How to reset
 
 ### Inside the game

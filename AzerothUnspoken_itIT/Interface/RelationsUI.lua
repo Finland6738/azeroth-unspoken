@@ -40,7 +40,7 @@ NS:RegisterLanguage("it", {
 		rel_add_failed = "impossibile aggiungere '%s': %s.",
 		rel_why_bad_name = "nome non valido", rel_why_self = "sei tu", rel_why_limit = "lista piena",
 		rel_why_refused = "serve un'azione tua", rel_why_off = "relazioni spente", rel_why_exists = "già in lista",
-		rel_dismissed = "proposta scartata: %s.", rel_missing = "non trovato: '%s'.", rel_ambiguous = "'%s' corrisponde a più persone: %s. Scrivi il nome completo, Nome-Reame (un NPC: npc:<numero>).", rel_removed = "relazione eliminata: %s.",
+		rel_dismissed = "proposta scartata: %s.", rel_missing = "non trovato: '%s'.", rel_ambiguous = "'%s' corrisponde a più persone: %s. Scrivi il nome completo, Nome Cognome (un NPC: npc:<numero>).", rel_removed = "relazione eliminata: %s.",
 		rel_set_usage = "uso: /au relationships set <nome> <asse> <valore>. Assi: familiarity, trust, respect, affection, fear, loyalty, attraction.",
 		rel_auto_now = "registra da solo i giocatori: %s.", rel_attraction_now = "asse attrazione: %s.",
 		rel_reset_done = "relazioni azzerate (%d).", rel_reset_confirm = "questo cancella le relazioni (%s). Per confermare, ripeti lo stesso comando entro %d secondi.",
@@ -85,7 +85,7 @@ NS:RegisterLanguage("it", {
 		rel_delete_shared_tip = "La lista condivisa è accesa: togliere la persona la toglie dalla lista dell'account per tutti i tuoi personaggi.",
 		-- U1 (#171, #172, #180, #184): la scheda delle opzioni, il suggerimento delle righe, le caselle che salvano quando le lasci
 		rel_tab_options = "Opzioni", rel_opts_ask = "Chieste prima",
-		rel_add_hint = "Nome o Nome-Reame", rel_custom_hint = "o con parole tue",
+		rel_add_hint = "Nome Cognome", rel_custom_hint = "o con parole tue",
 		rel_col_source = "Origine",
 		rel_forget_dlg = "Dimenticare le osservazioni?",
 		rel_delete_dlg = "Rimuovere questa persona?",

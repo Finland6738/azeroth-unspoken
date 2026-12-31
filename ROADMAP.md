@@ -162,7 +162,7 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 
 Decided by the owner on 2026-12-31 ([ADR 0069](docs/adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md)): of the eight modules
 only *Jobs* and *Store* are taken. It is only a port: the same behaviour for the player, the same saved data, the same pack
-format; no improvement, open issue, feature or interface change. One step at a time: each touches the `.toc`, the CHANGELOG and
+format; no improvement, open issue, feature or interface change (U4 is the exception the owner asked for). One step at a time: each touches the `.toc`, the CHANGELOG and
 `docs/third-party.md`.
 
 | Step | What | State |
@@ -170,7 +170,8 @@ format; no improvement, open issue, feature or interface change. One step at a t
 | **U1 Foundation** | ADR 0069, `tools/fetch_libs.py`, `AzerothUnspoken/Libs/` with LibStub, the checks. No module loaded | done, not tried in the game |
 | **U2 Jobs** | The work spread over frames of `Core/Packs.lua` becomes *Jobs* | done, not tried in the game |
 | **U3 Store** | The loading and migration of saved data in `Core/Config.lua` become *Store* | done, not tried in the game |
-| **U4 Close** | In-game checklist, final checks, report. The release waits for the owner | to do |
+| **U4 Names** | Not a module: the owner's rule for all their addons. Players are shown as `Anna Bell`, saved as `Anna-Bell-Forever`, and the people already saved are converted ([ADR 0070](docs/adr/0070-names-of-players-shown-as-anna-bell-saved-as-anna-bell-forever.md)) | done, not tried in the game |
+| **U5 Close** | In-game checklist, final checks, report. The release waits for the owner | to do |
 
 ## Decisions already taken
 

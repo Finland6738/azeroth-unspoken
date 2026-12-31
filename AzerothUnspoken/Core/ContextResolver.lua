@@ -124,6 +124,21 @@ function NS.SplitName(name)
 	return name, nil
 end
 
+-- ADR 0070: the first name and the surname the client gives. WoW Forever gives the surname as the second result of UnitName;
+-- a name that holds both is split
+local function GameNameParts()
+	local name, second = SafeCall(UnitName, "player")
+	local first, last = NS.SplitName(name)
+	return first, last or (first and NS.CleanName(second))
+end
+
+---The character's name in the game, whole ("Tarin Vale"), never the Total RP 3 one: the titles of the exports.
+---@return string? nil when it cannot be read
+function NS:CharacterName()
+	local first, last = GameNameParts()
+	return last and (first .. " " .. last) or first
+end
+
 ---The first name and the surname of the character: from the Total RP 3 profile when the module is on and the profile
 ---has a first name (its first name is never split: it is what the user wrote in that field), else from the WoW name.
 ---@return string? first nil only when the WoW name cannot be read
@@ -132,7 +147,7 @@ function NS:PlayerNameParts()
 	local T = NS.TotalRP3
 	local rpFirst = T and NS.CleanName(T:GetFirstName())
 	if rpFirst then return rpFirst, NS.CleanName(T:GetLastName()) end
-	return NS.SplitName(SafeCall(UnitName, "player"))
+	return GameNameParts()
 end
 
 ---How the addon names the character before an emote (narrator, emote proposals outside /e, the /au test preview):

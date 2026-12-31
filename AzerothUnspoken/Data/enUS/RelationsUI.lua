@@ -40,7 +40,7 @@ NS:RegisterLanguage("en", {
 		rel_add_failed = "cannot add '%s': %s.",
 		rel_why_bad_name = "invalid name", rel_why_self = "that is you", rel_why_limit = "list is full",
 		rel_why_refused = "it needs an action of yours", rel_why_off = "relationships are off", rel_why_exists = "already in the list",
-		rel_dismissed = "suggestion dismissed: %s.", rel_missing = "not found: '%s'.", rel_ambiguous = "'%s' matches several: %s. Write the full name, Name-Realm (an NPC: npc:<number>).", rel_removed = "relationship deleted: %s.",
+		rel_dismissed = "suggestion dismissed: %s.", rel_missing = "not found: '%s'.", rel_ambiguous = "'%s' matches several: %s. Write the full name, Name Surname (an NPC: npc:<number>).", rel_removed = "relationship deleted: %s.",
 		rel_set_usage = "usage: /au relationships set <name> <axis> <value>. Axes: familiarity, trust, respect, affection, fear, loyalty, attraction.",
 		rel_auto_now = "register players by itself: %s.", rel_attraction_now = "attraction axis: %s.",
 		rel_reset_done = "relationships reset (%d).", rel_reset_confirm = "this erases the relationships (%s). To confirm, repeat the same command within %d seconds.",
@@ -85,7 +85,7 @@ NS:RegisterLanguage("en", {
 		rel_delete_shared_tip = "The shared list is on: removing the person removes them from the account's list for all your characters.",
 		-- U1 (#171, #172, #180, #184): the options tab, the row tooltip, the boxes that save when you leave them
 		rel_tab_options = "Options", rel_opts_ask = "Asked first",
-		rel_add_hint = "Name or Name-Realm", rel_custom_hint = "or your own words",
+		rel_add_hint = "Name Surname", rel_custom_hint = "or your own words",
 		rel_col_source = "Source",
 		rel_forget_dlg = "Forget the observations?",
 		rel_delete_dlg = "Remove this person?",

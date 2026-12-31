@@ -77,6 +77,7 @@ They exist to remember *why* the project is built a certain way, not only *how*.
 | [0067](0067-the-places-of-forever-one-table-contested-ground-and-dalaran.md) | The places of Forever: one table, contested ground, and Dalaran by its name | accepted (step PLACES-1; amends 0048 and 0050; untested in game) |
 | [0068](0068-shared-code-comes-from-azeroth-lib-and-the-kit.md) | Shared code comes from azeroth-lib and the kit, embedded in the package | accepted (amends 0058 and 0064; adopted step by step with 0069) |
 | [0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) | The port to azeroth-lib takes Jobs and Store only, and the libraries are committed | accepted (applies 0068; U1 done: LibStub and the fetching tool; U2 done: *Jobs* runs the work spread over frames; U3 done: *Store* loads the saved data; untested in game) |
+| [0070](0070-names-of-players-shown-as-anna-bell-saved-as-anna-bell-forever.md) | Names of players: shown as "Anna Bell", saved as "Anna-Bell-Forever" | accepted (step U4; amends 0018, 0026, 0030 and 0047; offline, untested in game) |
 
 ## Pending decisions
 

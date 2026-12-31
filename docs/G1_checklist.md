@@ -1471,6 +1471,25 @@ file `AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `
 - **Valore rovinato.** A gioco chiuso, nel file dell'account scrivi `["intensity"] = "molto"`. **Atteso:** intensità 50, una
   riga `config: intensity` in `/au debug`; all'uscita `setAside` nel file contiene `"molto"`, una volta sola.
 
+**U4 (ADR 0070): i nomi dei giocatori.** Prima di cominciare, a gioco chiuso, copia altrove i file
+`AzerothUnspokenDB.lua` e `AzerothUnspokenCharacterDB.lua` della cartella `WTF`. Serve un amico nel gruppo.
+
+- **Il tuo nome.** Subito dopo l'accesso `/au name both`, e di nuovo dopo dieci secondi. **Atteso:** nome e cognome tutte e
+  due le volte. **Da riportare:** se la prima volta manca il cognome (arriva tardi), o se manca sempre.
+- **Il cognome di un altro.** Fai gruppo con l'amico, poi `/run print(UnitName("party1"))` e
+  `/run print(UnitFullName("party1"))`. **Atteso:** nome e cognome, divisi da uno spazio. **Da riportare:** le due righe così
+  come sono, cambiando i nomi con altri inventati: il cognome di un altro giocatore non è mai stato provato.
+- **Una persona, una riga.** Con l'amico in gruppo, `/au relationships people`; poi fatti scrivere un sussurro, togli
+  l'amico dal gruppo e guarda di nuovo. **Atteso:** una sola proposta, con nome e cognome, e mai il tuo personaggio.
+- **La lista di prima.** Con i dati della 0.3.9, apri **Relazioni**. **Atteso:** tutte le persone, con nome e cognome; chi
+  c'era due volte è una riga sola con le due note, `prima / seconda`; in `/au debug` una riga con quanti nomi sono cambiati
+  e nessun nome. `/reload`: non cambia più nulla.
+- **I comandi.** `/au relationships detail` con `Nome Cognome`, `Nome-Cognome`, tutto minuscolo, e solo `Nome`. **Atteso:** la
+  stessa persona; con due persone dello stesso nome li elenca e chiede nome e cognome.
+- **Le emote.** Con un'emote proposta per `/say`. **Atteso:** comincia con nome e cognome (`/au name first` per il solo nome).
+- **Ritorno indietro.** Con la 0.3.9 e gli stessi file. **Atteso:** le persone ci sono tutte, scritte `Nome-Cognome-Forever`,
+  con le note. Poi rimetti la nuova. **Atteso:** la lista di prima.
+
 **C0f (ADR 0053): solo le frasi del personaggio.** Mai provato nel client. L'addon tiene ora solo le frasi scritte per
 la classe e la razza del personaggio; le legge mentre si carica. (I punti 15 e 16, C0e, sono nella versione inglese.)
 
@@ -1865,8 +1884,8 @@ Costruito e provato solo fuori dal gioco.
   su di lui. **Atteso:** il ruolo resta **oste**, anche dopo `/reload`.
 - **FX6.4 · La mezzanotte dei limiti (#487).** Dopo mezzanotte (ora locale) parla più volte con lo stesso PNG. **Atteso:** i
   limiti del giorno ripartono a mezzanotte locale, non all'una o alle due.
-- **FX6.5 · Il reame in caricamento (#422).** Entra in gioco e apri subito la lista delle persone. **Atteso:** le chiavi dei
-  giocatori del tuo reame hanno il nome del reame («Nome-Reame»), anche quelle create nei primi secondi.
+- **FX6.5 · Il reame in caricamento (#422).** Superata da U4 su Forever, che non ha reami. Entra in gioco e apri subito la
+  lista delle persone. **Atteso:** nome e cognome, anche per chi è stato aggiunto nei primi secondi.
 - **FX6.6 · Il famiglio ribattezzato (#426).** Da cacciatore, rinomina il famiglio mentre è fuori. **Atteso:** nella scheda il
   legame resta (stesse ore, stesso stadio) con il nuovo nome. Doma un'altra bestia di un'altra specie e dalle il vecchio nome:
   **Atteso:** un legame nuovo. **Segnala:** il GUID del famiglio (`/au debug`), per capire se il numero della specie è lì.
@@ -1918,9 +1937,9 @@ Costruito e provato solo fuori dal gioco.
   `/au relationships share all` dal primo e dal secondo. **Atteso:** la lista dell'account non supera 300 persone; il
   messaggio dice quante sono rimaste al personaggio; `/au relationships add` non risponde «limite» finché le persone sono
   meno di 300.
-- **FX8.4 · Omonimi di reami diversi (#417).** Aggiungi `Nome-RealmA` e `Nome-RealmB`, poi `/au relationships note Nome
+- **FX8.4 · Omonimi (#417, U4).** Aggiungi `Nome CognomeA` e `Nome CognomeB`, poi `/au relationships note Nome
   ciao` e `/au relationships remove Nome`. **Atteso:** il comando elenca i due e chiede il nome completo, senza scegliere
-  a caso; con `Nome-RealmA` funziona.
+  a caso; con `Nome CognomeA` funziona.
 - **FX8.5 · Il ruolo con l'interfaccia italiana (#456).** Con l'interfaccia in italiano: `/au talk role cuoco`.
   **Atteso:** l'errore elenca `innkeeper, merchant, guard, flightmaster, trainer, banker`, e `/au talk role innkeeper`
   funziona.
@@ -2332,6 +2351,7 @@ FX5 Bardo .............. pausa ferma la condivisione? ___  ritmo (s) ______  bra
 FX5 altro .............. testo lungo dall'inizio? ___  flirt: testo intero nel suggerimento? ___  canale non disponibile: automatico? ___  In chat <= 255? ___  testo a mano detto? ___
 PL1 posti nuovi ......... Riverglades ______  Shen'dralas ______  Hyjal ______  Dalaran zona o sottozona? ______  istanze ______  voli ______  frasi false? ______
 SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zona/sottozona ______  continente zephras? ___  area? ___  ID degli NPC ______  frasi false? ______
+U4 nomi ................ il tuo cognome subito? ___  UnitName("party1") ______  UnitFullName("party1") ______  una riga per persona? ___  note di prima? ___  0.3.9 e ritorno? ___
 LOGO pulsante .......... nitido? ___  colori veri? ___  grigio in pausa? ___  si vede su nero (Aurora)? ___  logo nell'elenco degli addon? ___
 ```
 

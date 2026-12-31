@@ -2,6 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-29 (step S6b; GDD §7.4, §10, §14; ADR 0004, 0005, 0014, 0015, 0016, 0017)
+- Amended by [ADR 0070](0070-names-of-players-shown-as-anna-bell-saved-as-anna-bell-forever.md) (2026-12-31): without realms the key of a player is `Name-Surname-Forever`, not `Name-Realm`
 - Amended by step FX-2 (2026-12-08, #331, #332, #343, #345, #413): the NPC of the last quest dialogue gets a quest only
   within 5 seconds of that dialogue closing and only if the dialogue did not show another quest (`GetQuestID`); a quest
   dialogue with no readable NPC (an object) clears it. Every window closes the interaction it opened (`TAXIMAP_CLOSED`,

@@ -585,6 +585,26 @@ at most 4 ms per frame, outside combat.
 - **A damaged value.** With the game closed, write `["intensity"] = "much"` in the account's file. **Expected:** intensity 50, one
   `config: intensity` line in `/au debug`; after the logout `setAside` in the file holds `"much"`, only once.
 
+**U4 (ADR 0070): the names of players.** Before you start, with the game closed, copy the files `AzerothUnspokenDB.lua` and
+`AzerothUnspokenCharacterDB.lua` of the `WTF` folder somewhere else. You need a friend in your group.
+
+- **Your name.** Right after the login `/au name both`, and again after ten seconds. **Expected:** name and surname both
+  times. **Report:** whether the surname is missing the first time (it comes late), or always.
+- **Another player's surname.** Group with the friend, then `/run print(UnitName("party1"))` and
+  `/run print(UnitFullName("party1"))`. **Expected:** name and surname with a space between them. **Report:** the two lines as
+  they are, with invented names in place of the real ones: the surname of another player was never tried.
+- **One person, one row.** With the friend in the group, `/au relationships people`; then have them whisper to you, leave
+  the group and look again. **Expected:** one suggestion, with name and surname, and never your own character.
+- **The list you had.** With the data of 0.3.9, open **Relationships**. **Expected:** everybody, with name and surname;
+  someone who was there twice is one row with both notes, `first / second`; in `/au debug` one line with how many names
+  changed, and no name. `/reload`: nothing changes any more.
+- **The commands.** `/au relationships detail` with `Name Surname`, `Name-Surname`, all in lower case, and `Name` alone.
+  **Expected:** the same person; with two people of one name it lists them and asks for name and surname.
+- **The emotes.** With an emote proposed for `/say`. **Expected:** it begins with name and surname (`/au name first` for the
+  first name alone).
+- **The way back.** With 0.3.9 and the same files. **Expected:** everybody is there, written `Name-Surname-Forever`, with
+  the notes. Then put the new one back. **Expected:** the list as before.
+
 **C0e (ADR 0052): a bounded pick.** Never run in the client either. A pick of an event with many lines now reads a
 sample of each level of specificity instead of every line, so its cost should not grow with the content waves.
 
@@ -1158,5 +1178,6 @@ C0j first picks ........ PickEntry mean/p95/max (ms) ______  loading slower? ___
 BD Bard ................ colour ok? ___  /e by itself? ___  /s one click a verse? ___  never by itself? ___
 PL1 new places .......... Riverglades ______  Shen'dralas ______  Hyjal ______  Dalaran zone or subzone? ______  instances ______  flights ______  false lines? ______
 SKY1 Skyborne .......... UnitRace ______  uiMapID ______  zone/subzone ______  continent zephras? ___  area? ___  NPC IDs ______  false lines? ______
+U4 names ............... your surname at once? ___  UnitName("party1") ______  UnitFullName("party1") ______  one row a person? ___  notes of before? ___  0.3.9 and back? ___
 LOGO button ............ sharp? ___  true colours? ___  grey when paused? ___  seen over black (Aurora)? ___  logo in the addon list? ___
 ```

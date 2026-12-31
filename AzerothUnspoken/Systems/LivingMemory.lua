@@ -1225,7 +1225,7 @@ end
 function LM:ExportText()
 	local lines = {}
 	local function Add(s) table.insert(lines, s) end
-	local who = (NS.cdb and NS.Compat.SafeCall("UnitName", "player")) or "?"
+	local who = (NS.cdb and NS:CharacterName()) or "?"
 	Add(NS:L("mem_export_title", who, Stamp(Now())))
 	local st = self:Stats()
 	Add("")

@@ -78,14 +78,16 @@ end
 
 ---C0h (ADR 0055): whether a cast of the character went to the character itself, from the target UNIT_SPELLCAST_SENT
 ---gave. No target (nil or "": a potion, a healthstone, a spell with no target) is a cast on oneself; the character's
----own name too (a self-cast heal or buff, with or without a friend targeted). nil = unknown (own name unreadable).
+---own name too (a self-cast heal or buff, with or without a friend targeted), with the surname or without (ADR 0070).
+---nil = unknown (own name unreadable).
 ---@param target string|nil
 ---@return boolean|nil
 function Triggers.CastOnSelf(target)
 	if target == nil or target == "" then return true end
 	local own = OwnName()
 	if own == nil then return nil end
-	return target == own
+	local R = NS.Relationships
+	return target == own or (R ~= nil and R.IsOwnKey(R.PlayerKey(target)))
 end
 
 ---L'evento di un gesto di NS.SELF_CASTS, o nil se per questa classe, in questo momento o su questo bersaglio non ne ha.

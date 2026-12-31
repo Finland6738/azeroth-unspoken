@@ -23,7 +23,7 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 ---@field kind? "npc"|"player"|"creature"
 ---@field secret? boolean l'identità è segreta: nessun altro campo
 ---@field name? string
----@field key? string "npc:<npcID>" | "player:<Nome-Reame>": chiave delle azioni
+---@field key? string "npc:<npcID>" | "player:<Nome-Cognome-Forever>": chiave delle azioni
 ---@field npcID? integer
 ---@field race? string token di gioco (Orc, Dwarf...)
 ---@field raceLocal? string nome mostrato (lingua dell'utente, o razza personalizzata di Total RP 3)
@@ -175,7 +175,7 @@ end
 -- Azioni recenti (solo sessione, solo eventi affidabili)
 ---------------------------------------------------------------------------
 ---@param kind "npc"|"player"
----@param id integer|string npcID o "Nome-Reame"
+---@param id integer|string npcID o la chiave di un giocatore (R.PlayerKey)
 ---@return string?
 function I.Key(kind, id)
 	if kind == "npc" and IsNumber(id) then return "npc:" .. math.floor(id) end
@@ -591,8 +591,7 @@ end
 ---@return boolean
 function I.EmoteIsForMe(text, target)
 	if type(target) == "string" and target ~= "" and not Compat.IsSecret(target) then
-		local me = Str(Compat.SafeCall("UnitName", "player"))
-		if me and NS.Lower(target:match("^[^-]+") or target) == NS.Lower(me) then return true end
+		if NS.Relationships and NS.Relationships.IsOwnKey(NS.Relationships.PlayerKey(target)) then return true end
 	end
 	return I.TextAddressesYou(text)
 end
@@ -601,8 +600,7 @@ EventBus:AddSource("CHAT_MSG_TEXT_EMOTE", { normalize = function(text, playerNam
 	if type(text) ~= "string" or Compat.IsSecret(text) then return nil end
 	if not I.EmoteIsForMe(text, target) then return nil end
 	local key = NS.Relationships and NS.Relationships.PlayerKey(playerName)
-	local own = NS.Relationships and NS.Relationships.PlayerKey(Compat.SafeCall("UnitName", "player"))
-	if not key or key == own then return nil end
+	if not key or NS.Relationships.IsOwnKey(key) then return nil end
 	return "OTHER_EMOTE", { name = key }, { key = key }
 end })
 
@@ -735,7 +733,7 @@ function I:Offer(key, kind)
 	NS.Director:Offer("other_action", { otherSubject = subject })
 end
 
----Rilegge i compagni di gruppo (chiavi "player:Nome-Reame"): servono a `inGroup` e all'azione `group`.
+---Rilegge i compagni di gruppo (chiavi "player:" e R.PlayerKey): servono a `inGroup` e all'azione `group`.
 function I:ScanGroup()
 	self.groupDirty = false
 	local keys, now = {}, GetTime()

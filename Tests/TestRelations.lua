@@ -2013,11 +2013,11 @@ T.run("FX-8 (#417): namesakes from different realms are never picked at random",
 	-- the short name matches both: the command asks for the full name and changes nothing
 	local out = Cmd("relationships note Mira hello")
 	T.ok(out:find("Mira-Azshara", 1, true) and out:find("Mira-Draenor", 1, true), "it lists both: " .. out)
-	T.ok(out:find("Name-Realm", 1, true), "and asks for the full name")
+	T.ok(out:find("Name Surname", 1, true), "and asks for the full name")
 	T.eq(R:Get("player", a).user.note, nil, "no note on the first")
 	T.eq(R:Get("player", b).user.note, nil, "none on the second")
 	out = Cmd("relationships remove Mira")
-	T.ok(out:find("Name-Realm", 1, true), "remove asks too")
+	T.ok(out:find("Name Surname", 1, true), "remove asks too")
 	T.ok(R:IsListed(a) and R:IsListed(b), "nobody removed")
 	for _ = 1, 3 do
 		Cmd("relationships tags Mira x")

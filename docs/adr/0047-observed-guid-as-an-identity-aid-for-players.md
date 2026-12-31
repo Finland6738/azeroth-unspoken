@@ -2,6 +2,7 @@
 
 - Status: Accepted (**GUID stability is not confirmed in game**: issue #111, the in-game identity tests, stays open for the owner; the design below works without it and is defensive about it)
 - Date: 2026-11-02 (issue #112, accepted as written by the owner in #130; owner decision of 2026-11-02 to finish the development without in-game test gates; [ADR 0026](0026-player-records-user-choices-apart-from-observations.md), [ADR 0030](0030-proximity-session-proposal-and-account-shared-list.md), [ADR 0005](0005-compat-secret-values-and-defensive-events.md))
+- Amended by [ADR 0070](0070-names-of-players-shown-as-anna-bell-saved-as-anna-bell-forever.md) (2026-12-31): without realms the key of a player is `Name-Surname-Forever`, not `Name-Realm`
 
 ## Context
 

@@ -2,6 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-10-30 (first part of the Player relationships milestone, tracking issue #131; issues #107, #108, #109, #106 and #110; decisions D11-D14 in #130; [ADR 0017](0017-living-memory-selective-memories-and-honest-recall.md) and [ADR 0018](0018-multi-axis-relations-automatic-npcs-and-user-chosen-players.md))
+- Amended by [ADR 0070](0070-names-of-players-shown-as-anna-bell-saved-as-anna-bell-forever.md) (2026-12-31): without realms the key of a player is `Name-Surname-Forever`, not `Name-Realm`
 
 ## Context
 

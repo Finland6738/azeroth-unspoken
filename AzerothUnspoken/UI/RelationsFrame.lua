@@ -230,7 +230,7 @@ local function BuildDetail(v)
 	sheet:EnableMouse(true)
 	frame.sheet = sheet
 	frame.dTitle, frame.dSummary = sheet.title, sheet.subtitle
-	if frame.dTitle.SetWordWrap then frame.dTitle:SetWordWrap(true) end   -- a long name with its realm takes two lines
+	if frame.dTitle.SetWordWrap then frame.dTitle:SetWordWrap(true) end   -- a long name takes two lines
 	frame.page = W.ScrollArea(sheet)
 	local body = frame.page.body
 	frame.cards = {}
@@ -531,10 +531,11 @@ local function DrawPeople(width)
 	local data = {}
 	for _, c in ipairs(R:IdentityList()) do
 		data[#data + 1] = { cand = c, source = "",
-			text = c.kind == "renamed" and NS:L("rel_id_renamed", c.key, c.newKey) or NS:L("rel_id_guid", c.key) }
+			text = c.kind == "renamed" and NS:L("rel_id_renamed", R.ShownName(c.key), R.ShownName(c.newKey))
+				or NS:L("rel_id_guid", R.ShownName(c.key)) }
 	end
 	for _, c in ipairs(R:Candidates()) do
-		data[#data + 1] = { cand = c, text = c.key, source = NS:L("rel_src_" .. c.source) }
+		data[#data + 1] = { cand = c, text = R.ShownName(c.key), source = NS:L("rel_src_" .. c.source) }
 	end
 	local t = frame.peopleTable
 	t:ClearAllPoints()
@@ -657,7 +658,10 @@ local function DrawSheet(rec, width)
 		sel:Select(value or "unknown")
 	end
 	frame.dNoteTitle:SetText(NS:L("rel_note"))
-	if not frame.dNote:HasFocus() then frame.dNote:SetText(user.note or "") end
+	if not frame.dNote:HasFocus() then
+		frame.dNote:SetMaxLetters(math.max(R.NOTE_LEN, #(user.note or "")))   -- a note joined from two records is longer (ADR 0070)
+		frame.dNote:SetText(user.note or "")
+	end
 	frame.dTagsTitle:SetText(NS:L("rel_tags"))
 	if not frame.dTags:HasFocus() then frame.dTags:SetText(user.tags and table.concat(user.tags, ", ") or "") end
 
@@ -754,8 +758,9 @@ end
 function RelationsFrame:AddPlayer(name)
 	local rec, why = R:AddPlayer(name, "user")
 	if rec and why ~= "exists" then
-		NS:Print(NS:L("rel_added", R.PlayerKey(name) or name))
-		Say("rel_toast_added", R.PlayerKey(name) or name)
+		local shown = R.ShownName(R.PlayerKey(name) or name)
+		NS:Print(NS:L("rel_added", shown))
+		Say("rel_toast_added", shown)
 		if frame then
 			frame.addBox:SetText("")
 			frame.addSaid:SetText("")
@@ -763,7 +768,8 @@ function RelationsFrame:AddPlayer(name)
 		self:Refresh()
 		return true
 	end
-	local said = NS:L(why == "exists" and "rel_exists" or "rel_add_failed", name, NS:L("rel_why_" .. tostring(why)))
+	local said = NS:L(why == "exists" and "rel_exists" or "rel_add_failed",
+		why == "exists" and R.ShownName(R.PlayerKey(name)) or name, NS:L("rel_why_" .. tostring(why)))
 	NS:Print(said)
 	-- #507: the reason stays on the page, under the field, until the name changes
 	if frame then
@@ -777,7 +783,7 @@ end
 function RelationsFrame:AnswerIdentity(key, yes)
 	if yes then
 		local ok, why = R:AcceptIdentity(key)
-		NS:Print(ok and NS:L("rel_id_accepted", key) or NS:L("rel_id_failed", key, NS:L("rel_id_why_" .. tostring(why))))
+		NS:Print(ok and NS:L("rel_id_accepted", R.ShownName(key)) or NS:L("rel_id_failed", R.ShownName(key), NS:L("rel_id_why_" .. tostring(why))))
 	else
 		R:KeepIdentity(key)
 	end

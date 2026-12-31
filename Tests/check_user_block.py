@@ -36,6 +36,8 @@ ALLOWED = {
     ("Systems/Relationships.lua", "R.MigrateV1"): "one-time move of version 1 data into the new shape",
     ("Systems/Relationships.lua", "CleanRecord"): "shapes loaded data: copies what the user chose, adds nothing",
     ("Systems/Relationships.lua", "CleanChoicesInto"): "shapes loaded data: copies what the user chose, adds nothing",
+    ("Systems/Relationships.lua", "KeepOldNames"): "shapes loaded data (ADR 0070): puts back a note of the user that an older release cut",
+    ("Systems/Relationships.lua", "ConvertNames"): "one-time shaping of loaded data (ADR 0070): the choices saved under two names of one person go together, adds nothing",
     ("Systems/Interlocutor.lua", "I:SetTrait"): "user action: the trait menus, /au who trait",
 }
 

@@ -59,7 +59,7 @@ local Engine, Traits, Compat = NS.Engine, NS.Traits, NS.Compat
 
 ---@alias AURelationKind "npc"|"player"
 
----@class AURelationRecord una relazione salvata (NPC: chiave npcID; giocatore: chiave "Nome-Reame")
+---@class AURelationRecord una relazione salvata (NPC: chiave npcID; giocatore: chiave di R.PlayerKey, "Name-Surname-Forever")
 ---Player records (version 2) hold the user's choices in `user` and the observations in `seen` (see AUPlayerUser and
 ---AUPlayerSeen); the fields below that the user chooses (axes, label, note, tags, traits, role) then live in `user`
 ---and first/last/count in `seen`. NPC records keep every field here.
@@ -143,6 +143,7 @@ R.MAX_PLAYERS = 300
 R.COUNTER_MAX = 1e6            -- a loaded counter (encounters, tally by kind, talks) is brought back to this (#156)
 R.MAX_CANDIDATES = 40          -- proposte in memoria (mai salvate)
 R.NOTE_LEN, R.LABEL_LEN, R.TAG_LEN, R.MAX_TAGS, R.NAME_LEN = 240, 24, 24, 6, 64
+R.JOINED_NOTE_LEN = 1000       -- the notes of two records of one person, one after the other (ADR 0070)
 R.SCAN_DELAY = 1               -- seconds between the last roster update and the group scan
 R.INTERACTION_SECONDS = 300    -- quanto resta "aperto" un dialogo con un NPC senza un evento di chiusura
 R.QUEST_SECONDS = 900          -- tra l'apertura di una quest e l'accettazione o la consegna
@@ -318,25 +319,97 @@ end
 ---B-52 (#422): forgets the realm read, so the next key asks the client again (a test, or a new login)
 function R.ForgetOwnRealm() ownRealm = nil end
 
----La chiave di un giocatore: "Nome-Reame" (il reame del proprio personaggio se manca).
+---ADR 0070: what stands for the realm in a saved name when the client gives none, as WoW Forever does.
+R.NO_REALM = "Forever"
+
+-- letters of any language and the apostrophe: a name, or a surname of one or more words
+local NAME, SURNAME = "^[A-Za-z\128-\255']+$", "^[A-Za-z\128-\255' ]+$"
+
+---A player's name split into first name, surname and what follows them (a realm, or "Forever"). The surname is after the
+---first space or hyphen, and it ends at the next hyphen. Nil when the text is not clearly a name; no surname when there is
+---only the first name ("Anna", "Anna-Forever").
+---@param text any
+---@return string? first
+---@return string? surname
+---@return string? tail
+function R.NameParts(text)
+	text = NS.CleanName(text)
+	if not text then return nil end
+	local first, rest = text:match("^([^ %-]+)[ %-](.+)$")
+	if not first then
+		first = text:match("^([^ %-]+)%-?$")
+		return first and first:match(NAME) and first or nil
+	end
+	local surname, tail = rest:match("^([^%-]+)%-(.*)$")
+	surname = NS.CleanName(surname or rest)
+	if not (surname and first:match(NAME) and surname:match(SURNAME)) then return nil end
+	if surname:lower() == R.NO_REALM:lower() and not tail then return first end
+	return first, surname, tail
+end
+
+---The key of a player, the one place that makes it (ADR 0070). Without realms (WoW Forever) "Name-Surname-Forever", the
+---same from a unit (the surname is the second result), from a chat sender ("Anna Bell") and from what is typed ("Anna Bell",
+---"Anna-Bell", "Anna-Bell-Forever"); a realm added after the surname is left out. Without a surname the key is the first
+---name alone: it is never guessed. With realms "Name-Realm" (the character's own realm when none is given).
+---A name so long that the whole key would pass NAME_LEN goes without "-Forever": a longer key would be dropped by 0.3.9.
+---Made again from a key, it gives the same key.
 ---@param name any
----@param realm? any
+---@param realm? any the second result of UnitFullName: the surname without realms
 ---@return string?
 function R.PlayerKey(name, realm)
 	if type(name) ~= "string" or Compat.IsSecret(name) or name == "" then return nil end
-	if name:find("-", 1, true) then
-		return Clip(name, R.NAME_LEN)
-	end
-	if type(realm) == "string" and not Compat.IsSecret(realm) and realm ~= "" then
-		return Clip(name .. "-" .. realm:gsub(" ", ""), R.NAME_LEN)
-	end
+	if type(realm) ~= "string" or Compat.IsSecret(realm) or realm == "" then realm = nil end
 	local own = OwnRealm()
-	return Clip(own and (name .. "-" .. own) or name, R.NAME_LEN)
+	if own then
+		if name:find("-", 1, true) then return Clip(name, R.NAME_LEN) end
+		return Clip(name .. "-" .. (realm and realm:gsub(" ", "") or own), R.NAME_LEN)
+	end
+	if realm and not name:find("[ %-]") then name = name .. " " .. realm end
+	local first, surname, tail = R.NameParts(name)
+	if not first then return NS.CleanName(Clip(NS.CleanName(name), R.NAME_LEN)) end
+	if not surname then return Clip(first, R.NAME_LEN) end
+	local key = first .. "-" .. surname
+	-- the form a name would have if Forever ever gave a realm: kept as it is
+	if tail and tail:match("%-" .. R.NO_REALM .. "$") then return Clip(key .. "-" .. tail, R.NAME_LEN) end
+	local whole = key .. "-" .. R.NO_REALM
+	return #whole <= R.NAME_LEN and whole or Clip(key, R.NAME_LEN)
 end
 
+---A player's key as it is shown: "Anna Bell" (ADR 0070). A saved name that could not be converted has its key after it, so
+---that two people of one name can be told apart. With realms the key itself, as before.
+---@param key any
+---@return string
+function R.ShownName(key)
+	key = tostring(key)
+	if OwnRealm() and not key:match("%-" .. R.NO_REALM .. "$") then return key end
+	local first, surname = R.NameParts(key)
+	if not first then return key end
+	local shown = surname and (first .. " " .. surname) or first
+	return R.PlayerKey(key) == key and shown or ("%s (%s)"):format(shown, key)
+end
+
+-- the character's own key: its surname is the second result of UnitName where there are no realms. Read each time: it may come late
 local function OwnKey()
-	local name = Compat.SafeCall("UnitName", "player")
-	return R.PlayerKey(name)
+	local name, surname = Compat.SafeCall("UnitName", "player")
+	return R.PlayerKey(name, surname)
+end
+
+---Is this the character's own key? Where there are no realms the first name alone ("Tarin") is the character too, as before.
+---With `maybe`, so is anyone of that first name while the client has not given the character's own surname, which may come
+---after the login: whoever could be the character is not suggested.
+---@param key any
+---@param maybe? boolean
+---@return boolean
+function R.IsOwnKey(key, maybe)
+	local own = OwnKey()
+	if not own or type(key) ~= "string" then return false end
+	if key == own then return true end
+	if OwnRealm() then return false end
+	local first, surname = R.NameParts(key)
+	local ownFirst, ownSurname = R.NameParts(own)
+	if not first or not ownFirst or first:lower() ~= ownFirst:lower() then return false end
+	if not surname or not ownSurname then return not surname or maybe == true end
+	return surname:lower() == ownSurname:lower()
 end
 
 ---A player GUID the addon may keep (#112): a string of the form Player-<server>-<id>, not secret, of a bounded length.
@@ -983,7 +1056,10 @@ end
 -- own) is not a person of its own: while the shared record is missing (the person was removed, sharing is off, or the
 -- account's list cannot be read) it is ignored, and loading drops it (#155).
 local function Dormant(self, key, rec)
-	return type(rec) == "table" and rec.via == "shared" and not OwnChoices(rec) and SharedPlayers(self)[key] == nil
+	if type(rec) ~= "table" or rec.via ~= "shared" or OwnChoices(rec) then return false end
+	-- ADR 0070: a record left under its old name (two people by their GUIDs) may have its shared one under the new name
+	local shared = SharedPlayers(self)
+	return shared[key] == nil and shared[R.PlayerKey(key) or key] == nil
 end
 
 -- this character's record of a person, unless it only lives on from the shared list that is gone
@@ -1003,7 +1079,7 @@ local function Claim(cr, sr)
 end
 
 ---Is the person in the list: in this character's, or (sharing on) in the account's?
----@param key string "Name-Realm"
+---@param key string of R.PlayerKey
 ---@return boolean
 function R:IsListed(key)
 	local d = self:Data()
@@ -1089,10 +1165,10 @@ local function CleanAxesInto(src, out)
 end
 
 -- what the user chose, besides the axes: label, feelings, note, tags, traits and role (S6c). Into `out`.
-local function CleanChoicesInto(src, out)
+local function CleanChoicesInto(src, out, noteLen)
 	out.label = CleanText(src.label, R.LABEL_LEN)
 	out.feeling = CleanFeelings(src.feeling)
-	out.note = CleanText(src.note, R.NOTE_LEN)
+	out.note = CleanText(src.note, noteLen or R.NOTE_LEN)
 	local tags = CleanTags(src.tags)
 	if #tags > 0 then out.tags = tags end
 	-- S6c: personalità e ruolo dell'interlocutore scelti dall'utente (o ruolo ricavato da un'interazione affidabile)
@@ -1244,7 +1320,7 @@ local function CleanRecord(rec, kind)
 		local axes = {}
 		CleanAxesInto(type(user.axes) == "table" and user.axes or EMPTY, axes)
 		if next(axes) then out.user.axes = axes end
-		CleanChoicesInto(user, out.user)
+		CleanChoicesInto(user, out.user, R.JOINED_NOTE_LEN)   -- NOTE_LEN is for what is typed (R:SetNote)
 		out.seen = CleanSeen(rec.seen)
 		out.name = CleanText(rec.name, R.NAME_LEN)
 		if rec.scope == "character" then out.scope = "character" end
@@ -1420,6 +1496,194 @@ function R:CleanTowns(towns)
 	return out, dropped
 end
 
+---------------------------------------------------------------------------
+-- ADR 0070: the people saved under an older form of the name become "Name-Surname-Forever"
+---------------------------------------------------------------------------
+-- It runs at every load and changes nothing the second time. There is no new version of the data: release 0.3.9 goes on
+-- working with it, and what it adds under the old form is joined here at the next load.
+-- `store.oldNames` is the safety copy, in this character's list and in the account's: { [new key] = { note?, { key, t, rec },
+-- ... } }, each record as it was before it changed. It stays as long as the person does.
+
+-- a deep comparison of two values from the saved data
+local function Same(a, b)
+	if type(a) ~= "table" or type(b) ~= "table" then return a == b end
+	for k, v in pairs(a) do if not Same(v, b[k]) then return false end end
+	for k in pairs(b) do if a[k] == nil then return false end end
+	return true
+end
+
+-- the new key of a saved one, when it is clearly a name and a surname and not in the new form yet
+local function NewKey(key)
+	local _, surname = R.NameParts(key)
+	local new = surname and R.PlayerKey(key)
+	return new ~= key and new or nil
+end
+
+-- the notes one after the other, each once
+local function JoinNotes(a, b)
+	if not a or not b or a:find(b, 1, true) then return a or b end
+	if b:find(a, 1, true) then return b end
+	return Clip(a .. " / " .. b, R.JOINED_NOTE_LEN)
+end
+
+-- what `b` has that `a` has not; the lists up to their limit
+local function JoinList(a, b, max)
+	if not a or not b then return a or DeepCopy(b) end
+	local has = {}
+	for _, v in ipairs(a) do has[v] = true end
+	for _, v in ipairs(b) do
+		if not has[v] and #a < max then table.insert(a, v) end
+	end
+	return a
+end
+
+---Joins the choices of a second record of one person to the first: a single choice of the first stays (an axis, the label, a
+---trait, the role), the second gives what the first has not; feelings and tags are joined, both notes are kept.
+local function JoinUser(user, from)
+	for _, field in ipairs({ "axes", "traits" }) do
+		for k, v in pairs(from[field] or EMPTY) do
+			user[field] = user[field] or {}
+			if user[field][k] == nil then user[field][k] = v end
+		end
+	end
+	user.label = user.label or from.label
+	if not user.role then user.role, user.roleSource = from.role, from.roleSource end
+	user.feeling = JoinList(user.feeling, from.feeling, R.FEELINGS_MAX)
+	user.tags = JoinList(user.tags, from.tags, R.MAX_TAGS)
+	user.note = JoinNotes(user.note, from.note)
+end
+
+-- the observations of two records of one person: added, first = the earliest, last = the latest, the last facts of both
+local function JoinSeen(seen, from)
+	if from.first > 0 and (seen.first <= 0 or from.first < seen.first) then seen.first = from.first end
+	seen.last = math.max(seen.last, from.last)
+	seen.count = math.min(seen.count + from.count, R.COUNTER_MAX)
+	for k, n in pairs(from.kinds) do seen.kinds[k] = math.min((seen.kinds[k] or 0) + n, R.COUNTER_MAX) end
+	for _, f in ipairs(from.facts) do table.insert(seen.facts, DeepCopy(f)) end
+	table.sort(seen.facts, function(a, b)
+		if a.t ~= b.t then return a.t < b.t end
+		return a.k < b.k
+	end)
+	while #seen.facts > R.FACTS do table.remove(seen.facts, 1) end
+	seen.guid = seen.guid or from.guid
+end
+
+-- one record out of the records of one person, the most trusted first (this character's list or the account's)
+local function JoinRecords(list)
+	local out = DeepCopy(list[1])
+	for i = 2, #list do
+		local rec = list[i]
+		JoinUser(out.user, rec.user)
+		if out.seen and rec.seen then JoinSeen(out.seen, rec.seen) end
+		for k in pairs(rec.noted or EMPTY) do
+			out.noted = out.noted or {}
+			out.noted[k] = true
+		end
+		out.scope = out.scope or rec.scope
+		-- one that stands on its own makes the person stand on its own
+		if not (out.via and rec.via) then out.via = nil end
+		if out.source ~= "user" then out.source = rec.source or out.source end
+	end
+	return out
+end
+
+---The safety copy follows the list: a person who is gone (removed here, or by an older release) is gone from it too. And a
+---joined note that release 0.3.9 cut to its own limit is put back whole. A person counts under an older form of the name
+---too: 0.3.9 can move them back to it, when the player says yes to its question about a new name.
+local function KeepOldNames(store)
+	if type(store.oldNames) ~= "table" then store.oldNames = nil return end
+	local here = {}
+	for key, rec in pairs(store.players) do
+		local new = NewKey(key) or key
+		local old = store.oldNames[new]
+		here[new] = true
+		if type(old) == "table" and type(old.note) == "string" and rec.user.note and rec.user.note ~= old.note
+			and rec.user.note == CleanText(old.note, R.NOTE_LEN) then
+			rec.user.note = old.note
+		end
+	end
+	for key, old in pairs(store.oldNames) do
+		if not here[key] or type(old) ~= "table" then store.oldNames[key] = nil end
+	end
+	if next(store.oldNames) == nil then store.oldNames = nil end
+end
+
+---Gives the people of a list their new key and joins the records of one person. The order of trust is fixed, the same in
+---every list: the new key, then "Name-Surname" (what the game gave for a unit), then the others in name order. Records with
+---different GUIDs are two people: they stay as they are, all of that name.
+---@param store { players: table<string, table>, oldNames?: table } cleaned records
+---@param shared? table this character's list only, with the shared list on: the account's, already converted
+---@return integer converted keys changed
+---@return integer joined records that went into another one
+---@return integer left records left as they were because their GUIDs differ
+local function ConvertNames(store, shared)
+	local converted, joined, left = 0, 0, 0
+	if OwnRealm() then return converted, joined, left end   -- "Name-Realm" and "Name-Surname" look the same
+	local people = {}
+	for key in pairs(store.players) do
+		local new = NewKey(key)
+		if new then people[new] = people[new] or {} end
+	end
+	for key in pairs(store.players) do
+		local list = people[NewKey(key) or key]
+		if list then table.insert(list, key) end
+	end
+	for new, keys in pairs(people) do
+		local first, surname = R.NameParts(new)
+		local function Rank(key) return key == new and 1 or (key == first .. "-" .. surname and 2 or 3) end
+		table.sort(keys, function(a, b)
+			if Rank(a) ~= Rank(b) then return Rank(a) < Rank(b) end
+			return a < b
+		end)
+		local guid, two, own = nil, false, false
+		for _, key in ipairs(keys) do
+			local rec = store.players[key]
+			local g = rec.seen and rec.seen.guid
+			two = two or (guid ~= nil and g ~= nil and g ~= guid)
+			guid, own = guid or g, own or OwnChoices(rec)
+		end
+		if two then
+			left = left + #keys - (keys[1] == new and 1 or 0)
+		else
+			store.oldNames = store.oldNames or {}
+			local old = store.oldNames[new] or {}
+			local since = type(old[#old]) == "table" and IsNumber(old[#old].t) and old[#old].t or 0
+			store.oldNames[new] = old
+			local list = {}
+			for i, key in ipairs(keys) do
+				local rec, kept = store.players[key], false
+				for _, e in ipairs(old) do kept = kept or (type(e) == "table" and e.key == key and Same(e.rec, rec)) end
+				if not kept then table.insert(old, { key = key, t = Now(), rec = DeepCopy(rec) }) end
+				list[i] = rec
+				if key ~= new then converted = converted + 1 end
+			end
+			joined = joined + #keys - 1
+			-- the character's own choices will hide the shared ones (ADR 0030): what this character saw until now under
+			-- another name of the person, from the account's list, is joined to them. Once: `since` is the last time it was done
+			for _, e in ipairs(own and shared and type(shared.oldNames) == "table" and shared.oldNames[new] or EMPTY) do
+				local rec = type(e) == "table" and IsNumber(e.t) and e.t > since and not OwnChoices(store.players[e.key])
+					and CleanRecord(e.rec, "player")
+				if rec then table.insert(list, { user = rec.user, via = "shared" }) end
+			end
+			local rec = JoinRecords(list)
+			for _, key in ipairs(keys) do store.players[key] = nil end
+			store.players[new] = rec
+			old.note = rec.user.note and #rec.user.note > R.NOTE_LEN and rec.user.note or nil
+		end
+	end
+	return converted, joined, left
+end
+
+local function SayNames(which, converted, joined, left)
+	if converted > 0 then
+		NS.Diagnostics:Error("relations", ("%d %snames saved as Name-Surname-%s; %d records joined to another of the same person")
+			:format(converted, which, R.NO_REALM, joined))
+	end
+	if left > 0 then
+		NS.Diagnostics:Error("relations", ("%d %snames left as they were: two people by their GUIDs"):format(left, which))
+	end
+end
+
 ---Ripulisce i dati salvati: scarta le voci malformate e riporta gli assi nei limiti.
 ---@return integer dropped
 function R:Sanitize()
@@ -1462,6 +1726,14 @@ function R:Sanitize()
 		if clean and key == k then players[key] = clean else dropped = dropped + 1 end
 	end
 	d.npcs, d.players = npcs, players
+	-- ADR 0070: the names, before anything that could drop one of two records of one person (the shared GUID below, the
+	-- limits). The account's list goes first, so the result does not depend on which character logs in first
+	dropped = dropped + self:SanitizeShared()
+	local converted, joined, left = 0, 0, 0
+	if not self.readOnly then
+		KeepOldNames(d)
+		converted, joined, left = ConvertNames(d, self:Sharing() and self:Shared() or nil)
+	end
 	-- active romance (ADR 0061): version 10 turns the vows of ADR 0037 into stages and keeps one beloved
 	if R.SanitizeRomance then dropped = dropped + R.SanitizeRomance(d, npcs, v) else d.beloved = nil end
 	-- #112: two people never share a GUID: in a file that says they do (hand edited, or copied) the first in name order
@@ -1500,11 +1772,12 @@ function R:Sanitize()
 	d.version = self.VERSION
 	-- il tetto vale anche per i dati caricati, non solo quando se ne aggiungono (#52)
 	self:CompactNPCs()
-	dropped = dropped + self:SanitizeShared()
 	-- what this load cleaned goes to /au debug (#155, #156)
 	local pruned = self:PruneShared()
 	local capped, over = self:CapPlayers()
+	if not self.readOnly then KeepOldNames(d) end
 	local Say = function(text) NS.Diagnostics:Error("relations", text) end
+	SayNames("", converted, joined, left)
 	if clamped > 0 then Say(("%d times or counters brought back inside their limits"):format(clamped)) end
 	if pruned > 0 then Say(("%d observation records of people who left the shared list dropped"):format(pruned)) end
 	if capped > 0 then Say(("%d players over the limit of %d dropped (those without choices first)"):format(capped, self.MAX_PLAYERS)) end
@@ -1620,6 +1893,10 @@ function R:SanitizeShared()
 			dropped = dropped + 1
 		end
 	end
+	-- ADR 0070: the names, before the limit
+	s.players = players
+	KeepOldNames(s)
+	SayNames("shared ", ConvertNames(s))
 	-- the account's list has the same limit, with or without sharing: a record without choices goes first
 	local list, count = {}, 0
 	for key, rec in pairs(players) do
@@ -1635,7 +1912,8 @@ function R:SanitizeShared()
 			NS.Diagnostics:Error("relations", ("%d shared players are over the limit of %d: they hold choices, so they were kept"):format(count - n - self.MAX_PLAYERS, self.MAX_PLAYERS))
 		end
 	end
-	s.players, s.version = players, self.SHARED_VERSION
+	KeepOldNames(s)
+	s.version = self.SHARED_VERSION
 	return dropped
 end
 
@@ -1665,7 +1943,7 @@ function R:DisplayName(kind, key)
 	if kind == "npc" then
 		return rec and rec.name or NS:L("rel_npc_unnamed", tonumber(key) or 0)
 	end
-	return tostring(key)
+	return R.ShownName(key)
 end
 
 ---Il sistema può cambiare i dati adesso?
@@ -2259,7 +2537,7 @@ end
 ---Aggiunge un giocatore alla lista. `source` "user" (azione dell'utente: pulsante, comando) oppure "auto" (solo con
 ---l'opzione "registra automaticamente chi incontro" accesa). Qualunque altra chiamata è rifiutata: un giocatore non
 ---entra mai in lista da solo.
----@param name string "Nome" o "Nome-Reame"
+---@param name string il nome, in ogni forma che R.PlayerKey legge
 ---@param source "user"|"auto"
 ---@return AURelationRecord? rec
 ---@return string? why bad_name | self | limit | refused | off | exists
@@ -2268,7 +2546,7 @@ function R:AddPlayer(name, source)
 	if source ~= "user" and not (source == "auto" and self:Setting("autoRegisterPlayers")) then return nil, "refused" end
 	local key = R.PlayerKey(CleanText(name, R.NAME_LEN))
 	if not key then return nil, "bad_name" end
-	if key == OwnKey() then return nil, "self" end
+	if R.IsOwnKey(key) then return nil, "self" end
 	local d = self:Data()
 	if self:IsListed(key) then return self:Get("player", key), "exists" end
 	if self:CountPlayers() >= self.MAX_PLAYERS then return nil, "limit" end
@@ -2296,11 +2574,12 @@ end
 function R:Propose(name, source)
 	if not self:Enabled() then return nil end
 	local key = R.PlayerKey(name)
-	if not key or key == OwnKey() then return nil end
+	if not key or R.IsOwnKey(key) then return nil end
 	if self:IsListed(key) then
 		self:Observe(key, ENCOUNTER_OF[source] or "group")
 		return key
 	end
+	if R.IsOwnKey(key, true) then return nil end
 	if self:Setting("autoRegisterPlayers") then
 		self:AddPlayer(key, "auto")
 		if ENCOUNTER_OF[source] then self:Observe(key, ENCOUNTER_OF[source]) end
@@ -2311,11 +2590,11 @@ end
 
 ---Puts a person who is not listed among this session's suggestions (memory only, never saved, never a record, whatever
 ---the option "register automatically" says). Used by Propose and by proximity (#113).
----@param key string "Name-Realm"
+---@param key string of R.PlayerKey
 ---@param source string where the suggestion comes from (rel_src_<source> names it)
 ---@return string? key nil if suggestions are off or the user dismissed the person
 function R:Suggest(key, source)
-	if not self:Setting("proposePlayers") or self.dismissed[key] then return nil end
+	if not self:Setting("proposePlayers") or self.dismissed[key] or R.IsOwnKey(key, true) then return nil end
 	local c = self.candidates[key]
 	if c then
 		c.t = Now()
@@ -3401,6 +3680,24 @@ local function LastFactOf(seen, kind)
 	return nil
 end
 
+-- the safety copy of the names (ADR 0070, ConvertNames) follows what the player does: a person removed leaves it, one who
+-- is renamed keeps it
+local function MoveOldName(store, key, new)
+	if type(store.oldNames) ~= "table" then return end
+	if new then store.oldNames[new] = store.oldNames[key] end
+	store.oldNames[key] = nil
+	if next(store.oldNames) == nil then store.oldNames = nil end
+end
+
+-- each record in the safety copy of one person, or of everybody (key = nil)
+local function EachOldName(store, key, fn)
+	for k, old in pairs(type(store.oldNames) == "table" and store.oldNames or EMPTY) do
+		for _, e in ipairs((key == nil or k == key) and type(old) == "table" and old or EMPTY) do
+			if type(e) == "table" and type(e.rec) == "table" then fn(e.rec) end
+		end
+	end
+end
+
 local function SessionTable(self, name)
 	local s = self.session
 	s[name] = s[name] or {}
@@ -3414,14 +3711,14 @@ end
 ---`count`.
 ---Before the first change of a session the previous state is kept (`session.prior`), so that conditions such as
 ---relDaysSince and relMetHere speak about the meeting before this one (#110).
----@param name any "Name" or "Name-Realm"
+---@param name any a name, in any form R.PlayerKey reads
 ---@param kind string an ENCOUNTERS or SHARED kind
 ---@return AURelationRecord? rec nil if the person is not listed
 ---@return boolean? isNew true if this was a new encounter (not one inside the gap)
 function R:Observe(name, kind)
 	if not self:Enabled() or not (R.ENCOUNTERS[kind] or R.SHARED[kind]) then return nil end
 	local key = R.PlayerKey(name)
-	if not key or key == OwnKey() then return nil end
+	if not key or R.IsOwnKey(key) then return nil end
 	local rec = self:CharRecord(key, true)
 	if not rec then return nil end
 	local seen = rec.seen
@@ -3470,7 +3767,7 @@ end
 ---decides: its budget, the moment and the chance may still leave it silent, and silence is a valid outcome. The
 ---observation was already recorded by the caller either way. This is not a way to public chat (ADR 0018, 0003): the
 ---line is for the private narrator, like every other event.
----@param key string "Name-Realm" of a listed player
+---@param key string the key (R.PlayerKey) of a listed player
 ---@return boolean offered
 function R:Recognize(key)
 	if not self:Enabled() or not NS.Director then return false end
@@ -3496,6 +3793,7 @@ function R:ForgetObservations(key)
 	-- a person listed only in the shared list has no observations of this character to forget
 	local rec = self:CharRecord(key)
 	if rec then rec.seen = { first = Now(), last = 0, count = 0, kinds = {}, facts = {} } end
+	EachOldName(self:Data(), key, function(old) old.seen = nil end)
 	local prior, done = self.session.prior, self.session.recognized
 	if prior then prior[key] = nil end
 	if done then done[key] = nil end
@@ -3506,7 +3804,7 @@ function R:ForgetObservations(key)
 end
 
 ---------------------------------------------------------------------------
--- The observed GUID as an identity aid (#112, ADR 0047). Identity stays "Name-Realm"; the GUID is kept next to it in
+-- The observed GUID as an identity aid (#112, ADR 0047). Identity stays the name (R.PlayerKey); the GUID is kept next to it in
 -- `seen.guid` and only ever used to ASK the user: the same name with another GUID may be another character, the same
 -- GUID under another name may be a rename. Nothing here changes a record by itself; the two user actions below
 -- (AcceptIdentity, KeepIdentity) do. A missing or secret GUID is unknown, and GUIDs are never shown, exported or sent.
@@ -3556,7 +3854,7 @@ local function PutIdentity(self, item)
 	items[item.key] = item
 	-- a private line (never chat), once per question, not in a fight: the question waits in the People tab either way
 	if Compat.SafeCall("UnitAffectingCombat", "player") ~= true then
-		NS:Print(NS:L("rel_id_notice", item.kind == "renamed" and NS:L("rel_id_renamed", item.key, item.newKey) or NS:L("rel_id_guid", item.key)))
+		NS:Print(NS:L("rel_id_notice", item.kind == "renamed" and NS:L("rel_id_renamed", R.ShownName(item.key), R.ShownName(item.newKey)) or NS:L("rel_id_guid", R.ShownName(item.key))))
 	end
 	return true
 end
@@ -3566,13 +3864,13 @@ end
 ---compared with the listed people's: the same GUID under another name suggests a rename (a merge) of the listed record.
 ---Both suggestions live in memory for this session and are shown in the People tab; nothing is changed until the user
 ---accepts. An unknown (nil, secret, malformed) GUID does nothing.
----@param key string "Name-Realm" of the person on the unit
+---@param key string the key (R.PlayerKey) of the person on the unit
 ---@param guid any what UnitGUID returned (R.UnitGuid already cleaned it; this cleans again)
 ---@return "stored"|"same"|"differs"|"renamed"|nil result
 function R:NoteGuid(key, guid)
 	if not self:Writable() or not self:Setting("guidAid") then return nil end
 	guid = R.CleanGuid(guid)
-	if not guid or type(key) ~= "string" or key == OwnKey() then return nil end
+	if not guid or type(key) ~= "string" or R.IsOwnKey(key) then return nil end
 	local st = GuidStat(self)
 	if st.off then return nil end
 	local holder = self:GuidHolder(guid)
@@ -3674,10 +3972,12 @@ function R:AcceptIdentity(key)
 	local moved = false
 	if d.players[key] then
 		d.players[new], d.players[key] = d.players[key], nil
+		MoveOldName(d, key, new)
 		moved = true
 	end
 	if shared and shared.players[key] then
 		shared.players[new], shared.players[key] = shared.players[key], nil
+		MoveOldName(shared, key, new)
 		moved = true
 	end
 	if not moved then return false, "gone" end
@@ -3721,6 +4021,7 @@ function R:ClearGuids()
 			n = n + 1
 		end
 	end
+	EachOldName(self:Data(), nil, function(old) if type(old.seen) == "table" then old.seen.guid = nil end end)
 	self.session.identity, self.session.identityKept = {}, {}
 	self:Changed()
 	return n
@@ -3826,7 +4127,8 @@ end
 function R:SetNote(kind, key, text)
 	local rec, user = Edit(self, kind, key)
 	if not rec then return false end
-	user.note = CleanText(text, self.NOTE_LEN)
+	-- ADR 0070: a note joined from two records is longer than one typed, and an edit does not cut it
+	user.note = CleanText(text, math.max(self.NOTE_LEN, #(user.note or "")))
 	self:Changed()
 	return true
 end
@@ -3909,10 +4211,14 @@ function R:Remove(kind, key)
 	elseif kind == "player" then
 		if not self:IsListed(key) then return false end
 		d.players[key] = nil
+		MoveOldName(d, key)
 		self:ForgetIdentity(key)
 		-- removing a person while the shared list is on removes them from the account's list too: they are the same list
 		local shared = self:Sharing() and self:Shared()
-		if shared then shared.players[key] = nil end
+		if shared then
+			shared.players[key] = nil
+			MoveOldName(shared, key)
+		end
 	else
 		return false
 	end
@@ -3938,7 +4244,7 @@ function R:Reset(what)
 	end
 	if what == "all" or what == "players" or what == nil then
 		for _ in pairs(d.players) do n = n + 1 end
-		d.players = {}
+		d.players, d.oldNames = {}, nil
 		self.session.identity, self.session.identityKept = {}, {}
 	end
 	-- the account's list is cleared only when asked for by name: "reset players" is this character's list
@@ -3946,7 +4252,7 @@ function R:Reset(what)
 		local shared = self:Shared()
 		if shared then
 			for _ in pairs(shared.players) do n = n + 1 end
-			shared.players = {}
+			shared.players, shared.oldNames = {}, nil
 		end
 	end
 	self:Changed()
@@ -4266,7 +4572,7 @@ function R:ScanGroup(announce)
 		if Compat.SafeCall("UnitExists", unit) == true and not Compat:IsUnitIdentitySecret(unit) then
 			local name, realm = Compat.SafeCall("UnitFullName", unit)
 			local key = R.PlayerKey(name, realm)
-			if key and key ~= OwnKey() then
+			if key and not R.IsOwnKey(key) then
 				-- #112: the GUID is an aid for the user's list: stored for a listed person, compared for the rest
 				self:NoteGuid(key, R.UnitGuid(unit))
 				local rec = self:Get("player", key)
@@ -4814,7 +5120,7 @@ local function Sighting(self, unit)
 	local name, realm = Compat.SafeCall("UnitFullName", unit)
 	if Compat.IsSecret(name) or Compat.IsSecret(realm) then p.secret = p.secret + 1; return nil end
 	local key = R.PlayerKey(name, realm)
-	if not key or key == OwnKey() then return nil end
+	if not key or R.IsOwnKey(key) then return nil end
 	return key
 end
 
@@ -5045,8 +5351,7 @@ end
 function R:ExportText()
 	local lines = {}
 	local function Add(s) table.insert(lines, s) end
-	local who = Compat.SafeCall("UnitName", "player") or "?"
-	Add(NS:L("rel_export_title", who, Stamp(Now())))
+	Add(NS:L("rel_export_title", NS:CharacterName() or "?", Stamp(Now())))
 	for _, section in ipairs({ { "player", "rel_filter_players" }, { "npc", "rel_filter_npcs" } }) do
 		local rows = self:Rows({ kind = section[1], sort = "name", desc = false })
 		Add("")
@@ -5100,7 +5405,25 @@ end
 local function Say(key, ...) NS:Print(NS:L(key, ...)) end
 
 
--- chi è "Nome": un giocatore della lista (con o senza reame) oppure "npc:ID". Più omonimi (reami diversi, o due NPC con
+-- which of these keys (a set) the text means: the key itself, any way to write the name (R.PlayerKey), or the first name when
+-- only one has it, whatever the case. Otherwise nil and the list of those it may mean
+local function MatchKey(keys, text)
+	if keys[text] then return text, EMPTY end
+	local key = R.PlayerKey(text)
+	if not key then return nil, EMPTY end
+	if keys[key] then return key, EMPTY end
+	local lower, matches = NS.Lower(text), {}
+	for k in pairs(keys) do
+		local low = NS.Lower(k)
+		if low == lower or low == NS.Lower(key) then return k, EMPTY end
+		if (low:match("^[^ %-]+") or low) == lower then table.insert(matches, k) end
+	end
+	if #matches == 1 then return matches[1], EMPTY end
+	table.sort(matches)
+	return nil, matches
+end
+
+-- chi è "Nome": un giocatore della lista (con o senza cognome o reame) oppure "npc:ID". Più omonimi (reami diversi, o due NPC con
 -- lo stesso nome) non si scelgono a caso (#417): nil e l'elenco delle chiavi tra cui scegliere
 local function FindSubject(self, text)
 	local id = text:match("^npc:(%d+)$") or text:match("^npc (%d+)$")
@@ -5109,20 +5432,13 @@ local function FindSubject(self, text)
 		if self:Get("npc", id) then return "npc", id end
 		return nil
 	end
-	local key = R.PlayerKey(text)
-	if key and self:Get("player", key) then return "player", key end
-	local lower = NS.Lower(text)
-	local d = self:Data()
-	local matches = {}
-	for k in pairs(PlayerKeys(self)) do
-		if NS.Lower(k) == NS.Lower(key or text) then return "player", k end
-		if NS.Lower(k:match("^[^-]+")) == lower then table.insert(matches, k) end
-	end
-	if #matches == 1 then return "player", matches[1] end
-	if #matches > 1 then
-		table.sort(matches)
+	local key, matches = MatchKey(PlayerKeys(self), text)
+	if key then return "player", key end
+	if #matches > 0 then
+		for i, k in ipairs(matches) do matches[i] = R.ShownName(k) end
 		return nil, nil, matches
 	end
+	local d, lower = self:Data(), NS.Lower(text)
 	local npcs = {}
 	for npcID, rec in pairs(d.npcs) do
 		if rec.name and NS.Lower(rec.name) == lower then table.insert(npcs, npcID) end
@@ -5136,8 +5452,34 @@ local function FindSubject(self, text)
 	return nil
 end
 
+---A person at the start of the arguments, and the rest: "Anna Bell a good healer". The name and the surname are tried first
+---(more words for a longer surname), and only a person of the list counts; else the first word is the name, as before.
+---@return AURelationKind? kind
+---@return integer|string? key
+---@return string[]? matches
+---@return string rest
+local function SplitSubject(self, arg)
+	local words, at = {}, 1
+	while #words < 4 do
+		local from, to = arg:find("[^ ]+", at)
+		if not from then break end
+		table.insert(words, to)
+		at = to + 1
+	end
+	for i = #words, 2, -1 do
+		local name = arg:sub(1, words[i])
+		-- a word after "Anna-Bell-Forever" is not a part of the name any more
+		local kind, key
+		if not name:find("%-[^%-]*%-.* ") then kind, key = FindSubject(self, name) end
+		if kind == "player" then return kind, key, nil, (arg:sub(words[i] + 1):gsub("^ +", "")) end
+	end
+	local who, rest = arg:match("^([^ ]+) *(.-)$")
+	local kind, key, matches = FindSubject(self, who or "")
+	return kind, key, matches, rest or ""
+end
+
 ---The answer when nobody (or several people) matched: with several it lists them (at most five) and asks for the
----full name, "Name-Realm" (#417).
+---full name (#417).
 local function NotFound(text, matches)
 	if matches and #matches > 1 then
 		local shown = {}
@@ -5229,36 +5571,40 @@ function R:Command(rest)
 	elseif action == "candidates" then
 		local list = self:Candidates()
 		if #list == 0 then Say("rel_no_candidates") end
-		for _, c in ipairs(list) do NS:Print(("  %s (%s)"):format(c.key, NS:L("rel_src_" .. c.source))) end
+		for _, c in ipairs(list) do NS:Print(("  %s (%s)"):format(R.ShownName(c.key), NS:L("rel_src_" .. c.source))) end
 	elseif action == "add" then
 		local rec, why = self:AddPlayer(arg, "user")
-		if rec and why ~= "exists" then Say("rel_added", R.PlayerKey(arg))
-		elseif why == "exists" then Say("rel_exists", arg)
+		if rec and why ~= "exists" then Say("rel_added", R.ShownName(R.PlayerKey(arg)))
+		elseif why == "exists" then Say("rel_exists", R.ShownName(R.PlayerKey(arg)))
 		else Say("rel_add_failed", arg, NS:L("rel_why_" .. tostring(why))) end
 	elseif action == "dismiss" then
-		local key = R.PlayerKey(arg)
-		if key and self:Dismiss(key) then Say("rel_dismissed", key) else Say("rel_missing", arg) end
+		local key, matches = MatchKey(self.candidates, arg)
+		if key and self:Dismiss(key) then Say("rel_dismissed", R.ShownName(key))
+		else
+			for i, k in ipairs(matches) do matches[i] = R.ShownName(k) end
+			NotFound(arg, matches)
+		end
 	elseif action == "remove" then
 		local kind, key, matches = FindSubject(self, arg)
+		local name = kind and self:DisplayName(kind, key)
 		if not kind then
 			NotFound(arg, matches)
 		elseif not NS.Consent:Repeated("relationships remove " .. kind .. ":" .. tostring(key)) then
-			Say("rel_remove_confirm", self:DisplayName(kind, key), NS.Consent.REPEAT_SECONDS)
+			Say("rel_remove_confirm", name, NS.Consent.REPEAT_SECONDS)
 		elseif self:Remove(kind, key) then
-			Say("rel_removed", arg)
+			Say("rel_removed", kind == "player" and name or arg)
 		else
 			Say("rel_missing", arg)
 		end
 	elseif action == "note" or action == "tags" or action == "label" then
-		local who, text = arg:match("^([^ ]+) *(.-)$")
-		local kind, key, matches = FindSubject(self, who or "")
+		local kind, key, matches, text = SplitSubject(self, arg)
 		if not kind then NotFound(arg, matches); return end
 		if action == "note" then self:SetNote(kind, key, text)
 		elseif action == "tags" then self:SetTags(kind, key, text)
 		else self:SetLabel(kind, key, text) end
 		NS:Print(Summary(self, kind, key))
 	elseif action == "set" then
-		local who, axisWord, value = arg:match("^([^ ]+) +([^ ]+) +(-?[%d%.]+)$")
+		local who, axisWord, value = arg:match("^(.-) +([^ ]+) +(-?[%d%.]+)$")
 		local axis = axisWord and AXIS_WORDS[NS.Lower(axisWord)]
 		local kind, key, matches = FindSubject(self, who or "")
 		if not kind then NotFound(arg, matches); return end
@@ -5269,11 +5615,10 @@ function R:Command(rest)
 		if kind then NS:Print(Summary(self, kind, key)) else NotFound(arg, matches) end
 	elseif action == "feeling" then
 		-- /au relationships feeling <name> <feeling> [<feeling>] [preset]  (none clears them)
-		local who, rest2 = arg:match("^([^ ]+) *(.-)$")
-		local kind, key, matches = FindSubject(self, who or "")
+		local kind, key, matches, rest2 = SplitSubject(self, arg)
 		if not kind then NotFound(arg, matches); return end
 		local list, preset, bad = {}, false, false
-		for w in NS.Lower(rest2 or ""):gmatch("[^ ,]+") do
+		for w in NS.Lower(rest2):gmatch("[^ ,]+") do
 			local id = FEELING_WORDS[w]
 			if w == "preset" then preset = true
 			elseif id then table.insert(list, id)
@@ -5290,9 +5635,9 @@ function R:Command(rest)
 		if kind ~= "player" then
 			NotFound(arg, matches)
 		elseif not NS.Consent:Repeated("relationships forget " .. key) then
-			Say("rel_forget_confirm", key, NS.Consent.REPEAT_SECONDS)
+			Say("rel_forget_confirm", R.ShownName(key), NS.Consent.REPEAT_SECONDS)
 		elseif self:ForgetObservations(key) then
-			Say("rel_forgot", arg)
+			Say("rel_forgot", R.ShownName(key))
 		else
 			Say("rel_missing", arg)
 		end
@@ -5345,14 +5690,13 @@ function R:Command(rest)
 		end
 	elseif action == "scope" then
 		-- /au relationships scope <name> shared|character
-		local who, word = arg:match("^([^ ]+) *(.-)$")
-		local what = word and SCOPE_WORDS[NS.Lower(word)]
-		local kind, key, matches = FindSubject(self, who or "")
+		local kind, key, matches, word = SplitSubject(self, arg)
+		local what = SCOPE_WORDS[NS.Lower(word)]
 		if kind ~= "player" then NotFound(arg, matches); return end
 		if not what then Say("rel_scope_usage"); return end
 		local ok, replaced = self:SetScope(key, what)
 		if ok then
-			Say(what == "shared" and "rel_scope_shared" or "rel_scope_character", key)
+			Say(what == "shared" and "rel_scope_shared" or "rel_scope_character", R.ShownName(key))
 			if replaced == true then Say("rel_scope_replaced") end
 		elseif replaced == "not_sharing" then Say("rel_share_needs_on")
 		elseif replaced == "limit" then Say("rel_scope_limit", self.MAX_PLAYERS)
@@ -5365,26 +5709,25 @@ function R:Command(rest)
 			local list = self:IdentityList()
 			if #list == 0 then Say("rel_id_none") end
 			for _, it in ipairs(list) do
-				NS:Print("  " .. (it.kind == "renamed" and NS:L("rel_id_renamed", it.key, it.newKey) or NS:L("rel_id_guid", it.key)))
+				NS:Print("  " .. (it.kind == "renamed" and NS:L("rel_id_renamed", R.ShownName(it.key), R.ShownName(it.newKey)) or NS:L("rel_id_guid", R.ShownName(it.key))))
 			end
 			if #list > 0 then Say("rel_id_usage") end
 			return
 		end
-		-- the person is named as in the list ("Aldric-Realm") or by the first name
-		local key, matches = nil, {}
-		local lower = NS.Lower(who or "")
-		for k in pairs(self.session.identity or EMPTY) do
-			if NS.Lower(k) == lower then key, matches = k, nil break end
-			if NS.Lower(k:match("^[^-]+") or k) == lower then table.insert(matches, k) end
+		-- the person is named as in the list or by the first name
+		local key, matches = MatchKey(self.session.identity or EMPTY, who or "")
+		if not key then
+			for i, k in ipairs(matches) do matches[i] = R.ShownName(k) end
+			NotFound(who, matches)
+			return
 		end
-		if not key and matches and #matches == 1 then key = matches[1] end
-		if not key then table.sort(matches or EMPTY); NotFound(who, matches); return end
+		local name = R.ShownName(key)
 		if what == "accept" then
 			local ok, why = self:AcceptIdentity(key)
-			if ok then Say("rel_id_accepted", key) else Say("rel_id_failed", key, NS:L("rel_id_why_" .. tostring(why))) end
+			if ok then Say("rel_id_accepted", name) else Say("rel_id_failed", name, NS:L("rel_id_why_" .. tostring(why))) end
 		else
 			self:KeepIdentity(key)
-			Say("rel_id_kept", key)
+			Say("rel_id_kept", name)
 		end
 	elseif action == "guid" then
 		-- /au relationships guid [on | off | clear]: the identity aid (#112). Off stops reading and storing GUIDs

@@ -149,13 +149,18 @@ local function Identity(u, value)
 	if value ~= nil and SECRET_UNITS[u] then return MakeSecret() end
 	return value
 end
-function UnitName(u) local t = Subject(u); return t and Identity(u, t.name) end
+-- WoW Forever (ADR 0070): P.forever = no realm, and a unit's `surname` is the second result of UnitName and UnitFullName
+function UnitName(u)
+	local t = Subject(u)
+	if not t then return nil end
+	return Identity(u, t.name), P.forever and Identity(u, t.surname) or nil
+end
 function UnitFullName(u)
 	local t = Subject(u)
 	if not t then return nil end
-	return Identity(u, t.name), Identity(u, t.realm)
+	return Identity(u, t.name), Identity(u, P.forever and t.surname or t.realm)
 end
-function GetNormalizedRealmName() return P.realm or "TestRealm" end
+function GetNormalizedRealmName() return P.forever and "" or P.realm or "TestRealm" end
 function UnitClass(u)
 	local t = Subject(u)
 	if not t then return nil end

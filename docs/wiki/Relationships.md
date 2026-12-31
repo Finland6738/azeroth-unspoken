@@ -303,9 +303,21 @@ How it works:
 - **Way back:** before turning it off, `/au relationships share copy` copies the shared choices into this character, so it keeps them. If you turn it off without copying, the shared list stays in the account, unused, and comes back if you turn it on again.
 - **Removing** a person while sharing is on removes them from the account's list, for all your characters, and every other character drops what it had noted about them only through the list when it next logs in. `/au relationships reset players` clears only this character's list; `/au relationships reset shared` clears the account's.
 
+## Names, and people saved by an older version
+
+On WoW Forever a player has a name and a surname, and the list shows both: **Anna Bell**. Someone whose surname the addon does not know is shown by the first name alone, and is not joined to anybody.
+
+Versions up to 0.3.9 could save the same person twice: once from your group, once from chat. At the first login with a newer version each character's list is put in order by itself, and the account's shared list too:
+
+- **two records of one person become one.** Both notes stay, one after the other (`first / second`); the meetings are added; tags and feelings are joined up to their limit; where both had a choice, such as the trust, the one of the person met in a group counts;
+- **two people stay two** when the game's code of each character says so. They are shown as `Anna Bell (Anna-Bell)` and `Anna Bell (Anna Bell)`, so that you can tell them apart;
+- **a copy of each record as it was** stays in the saved data as long as that person is in your list. See [[Privacy and Data|Privacy-and-Data#the-copy-of-the-old-names]].
+
+If you go back to 0.3.9, everything is still there, but it shows `Anna-Bell-Forever` and does not recognise that person when you meet them. What you write there is put together again when you update.
+
 ## Same name, new character; same person, new name (Tell namesakes apart)
 
-A person in your list is found by **name and realm**. A character deleted and recreated with the same name, or a rename, can fool that. So, for people **already in your list**, the addon also keeps the **code the game gives each character** (a `GUID`), read when they are in your group or your target. It is **never shown, exported or sent**: it lives only in your saved data, for that character, and is not shared with the account.
+A person in your list is found by **name and surname**. A character deleted and recreated with the same name, or a rename, can fool that. So, for people **already in your list**, the addon also keeps the **code the game gives each character** (a `GUID`), read when they are in your group or your target. It is **never shown, exported or sent**: it lives only in your saved data, for that character, and is not shared with the account.
 
 It is used to **ask you**, never to decide:
 
@@ -413,7 +425,7 @@ Each switch says its state **in words**: *on*, *off*, and, for the two that ask 
 | `/au relationships guid on\|off\|clear` | **Tell namesakes apart**: on or off (on by default); `clear` forgets every stored character code |
 | `/au relationships reset [all\|npcs\|players\|shared]` | erases relationships (`shared`: the account's list); repeat within 30 s to confirm |
 
-Names can be `Name` or `Name-Realm`; when a short name fits several people the command lists them and asks for the full one. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
+A player's name can be `Anna Bell`, `Anna-Bell`, or `Anna` when only one person fits; when a short name fits several people the command lists them and asks for name and surname. NPCs are written `npc:` plus their number, as shown by `/au relationships list`. The axis names are always the English ones: `familiarity`, `trust`, `respect`, `affection`, `fear`, `loyalty`, `attraction`.
 
 ## Examples
 
