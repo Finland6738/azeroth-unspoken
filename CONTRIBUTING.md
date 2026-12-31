@@ -373,7 +373,7 @@ python -m venv .venv
 .venv/Scripts/python -I -X utf8 Tests/run_tests.py AzerothUnspoken
 ```
 
-(On Linux and macOS: `.venv/bin/python`.) The command exits with code 1 if a check fails. **All checks must pass before a PR.**
+(On Linux and macOS: `.venv/bin/python`.) The command exits with code 1 if a check fails. **Every check you run must pass before a PR.**
 
 The whole suite takes from one to two and a half hours (the content counts, the validator, the benchmarks, the archive). While you work, run the **fast suite** (#397): `Tests/run_fast.py` is every Lua test file that does not read the content database, plus the API, documentation, link, wiki, locale, theme, mockup, privacy, workflow, packaging and consistency checks, in minutes.
 
@@ -381,7 +381,11 @@ The whole suite takes from one to two and a half hours (the content counts, the 
 .venv/Scripts/python -I -X utf8 Tests/run_fast.py AzerothUnspoken
 ```
 
-**No workflow runs the tests** (owner, 2026-12-26): GitHub runs neither suite, on a push or on a pull request, so your local run is the only proof. Say in the PR which suite you ran, on which commit, and the result. To run one Lua test file while you write it, call `harness.run_lua_test("TestBard")` from a small script that imports `Tests/harness.py`.
+**No workflow runs the tests** (owner, 2026-12-26): GitHub runs neither suite, on a push or on a pull request, so your local run is the only proof. Say in the PR which tests or suite you ran, on which commit, and the result.
+
+**The two suites are the owner's choice** (owner, 2026-12-31): the maintainer's sessions run the checks and the test files their change touches, then ask the owner whether to run the whole suite, the fast one or neither. They never start `run_tests.py` or `run_fast.py` without a yes.
+
+To run one Lua test file while you write it, call `harness.run_lua_test("TestBard")` from a small script that imports `Tests/harness.py`.
 
 How to add tests:
 
@@ -425,12 +429,12 @@ The full flow is in [ADR 0009](docs/adr/0009-git-flow-branch-pr-squash.md). In s
 
 1. **Branch** started from an up-to-date `main`: `step/sN-name` for steps, `docs/…` or `fix/…` for the rest.
 2. **Small commits, with messages in English** that say what and why.
-3. **Passing tests** before opening the PR (`Tests/run_tests.py`).
+3. **Passing tests** of what you changed before opening the PR; a whole suite only when the owner says yes ([section 6](#6-tests)).
    **Every step or fix PR updates, in the same PR: `CHANGELOG.md`, the affected docs and the affected wiki pages in `docs/wiki/`** ([section 5, point 9](#5-changing-the-code)). The PR template has the checklist.
 4. **Pull request to `main`**, with a title and description (in English) that summarize the change and **what has not been verified** (in particular everything that needs the real client).
 5. If it resolves an issue, write `Closes #N` in the description.
 6. **`Docs rule` must be green before merging** and the tests must have passed on your machine, then **squash merge**, with deletion of the branch (`gh pr merge --squash --delete-branch`). The checks are:
-   - **the tests**, run locally ([section 6](#6-tests)): the whole offline suite, including `check_api.py` and the docs, wiki and privacy checks. No workflow runs them;
+   - **the tests**, run locally ([section 6](#6-tests)): those of what you changed, with the docs, wiki and privacy checks, and a whole suite when the owner says yes. No workflow runs them;
    - **`Docs rule`**: a PR that changes `AzerothUnspoken/` or any other `AzerothUnspoken_*` folder (example, verses, language and regional packs) must also change `CHANGELOG.md` **and** at least one of `docs/` (wiki included), `README.md`, `README.it.md`, `AzerothUnspoken/PACK_FORMAT.md`. For a pure refactor or tests only, the owner or the session adds the label **`no-docs-needed`** and the check runs again.
    `main` is protected: `Docs rule` is required (administrators included), no reviews are required, no force push, no deletion. Never merge with a check that has already failed, local or on GitHub, and never disable a check on your own ([ADR 0022](docs/adr/0022-automatic-rules-ci-docs-check-and-wiki-sync.md)).
 7. **Never** `--force` on `main`, never rewrite published history, never skip hooks.

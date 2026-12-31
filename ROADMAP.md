@@ -24,11 +24,11 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 - **One step, one session, one PR.** A step groups issues that touch the same files, so two open PRs never edit the same code. One session runs at a time.
   - Exception: a docs-only or read-only session, such as a step 0 of a plan, may run beside a code step if it touches none of its files.
 - **The PR is opened when the step is done**, not before. Done means:
-  - the local suite is green: no workflow runs the tests (owner, 2026-12-26), so the PR says which suite ran, on which commit;
+  - the tests of what changed are green: no workflow runs them (owner, 2026-12-26), so the PR says which ran, on which commit. The owner was asked whether to run a whole suite too (owner, 2026-12-31);
   - `check_docs`, `check_privacy` and, for anything that goes in the zip, `check_package` pass;
   - the docs are updated in the same PR (CONTRIBUTING §5.9).
 - **The PR closes its issues** (`Closes #N`, one line each). It names the issues it found already fixed, and the checks only the game client can do.
-- **Merge** as soon as `Docs rule` is green and the local suite has passed on the last commit. Squash merge with the PR title.
+- **Merge** as soon as `Docs rule` is green and the tests chosen for the PR have passed on the last commit. Squash merge with the PR title.
 - **A content wave** is its own PR and runs only when no code step is open, so the CHANGELOG and the archive never conflict.
 
 ### When to release

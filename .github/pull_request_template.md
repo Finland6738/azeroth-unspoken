@@ -17,7 +17,7 @@ Every step or fix PR updates the CHANGELOG, the affected docs and the affected w
 ([CONTRIBUTING.md](../CONTRIBUTING.md), section 8). The wiki is never edited on GitHub: it is published from `docs/wiki/`.
 
 - [ ] **I have read and agree to the [Licensing of contributions](../CONTRIBUTING.md#licensing-of-contributions) in CONTRIBUTING.md** (required), and external contributors have signed off their commits (`git commit -s`, Developer Certificate of Origin).
-- [ ] The tests pass **on my machine**: `python -I -X utf8 Tests/run_tests.py AzerothUnspoken` (no workflow runs them: say here which suite ran and on which commit). While you work, `python -I -X utf8 Tests/run_fast.py AzerothUnspoken` runs the code and the documents in minutes.
+- [ ] The tests of what I changed pass **on my machine** (no workflow runs them: say here which ran and on which commit). A whole suite, `Tests/run_fast.py` (minutes) or `Tests/run_tests.py` (hours), is the owner's choice: say whether one ran.
 - [ ] `CHANGELOG.md` is updated, in the "Unreleased" section, in the group of this step or fix.
 - [ ] The docs are updated: `docs/ARCHITECTURE.md`, an ADR in `docs/adr/` if a decision changed (and the ADR index), `AzerothUnspoken/PACK_FORMAT.md` if the pack API changed, `README.md` **and** `README.it.md` for commands, numbers, privacy and status.
 - [ ] **The wiki pages in `docs/wiki/` are updated for any user-visible change** (commands, settings, defaults, behavior, privacy, troubleshooting).

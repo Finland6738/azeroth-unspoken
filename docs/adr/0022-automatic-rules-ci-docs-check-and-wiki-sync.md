@@ -31,6 +31,10 @@ What this costs, and what stands in for it:
 - Nobody runs the tests on Linux any more, where the random stream differs, nor on a clean machine: a test that passes only here stays hidden.
 - `check_api.py` needs the API dump ([ADR 0010](0010-forever-api-dump-as-reference.md)) on the developer's machine. Without it the check is skipped with a warning, unless `AU_REQUIRE_API=1` is set.
 
+## Update (2026-12-31): the suites are the owner's choice
+
+**The two suites are the owner's choice** (owner, 2026-12-31): the maintainer's sessions run the checks and the test files their change touches, then ask the owner whether to run the whole suite, the fast one or neither. They never start `run_tests.py` or `run_fast.py` without a yes. The PR says what ran. What is lost: without a suite, a change can break a part it does not seem to touch and reach `main` unseen, until somebody runs one.
+
 ## Alternatives considered
 
 - **Reviews required before merge.** There is nobody to review: the project is maintained by one person and automated sessions. Rejected; CI is the gate.
