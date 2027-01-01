@@ -26,6 +26,7 @@ Each open issue below belongs to one step. A step that finds an issue already fi
 - **The PR is opened when the step is done**, not before. Done means:
   - the tests of what changed are green: no workflow runs them (owner, 2026-12-26), so the PR says which ran, on which commit. The owner was asked whether to run a whole suite too (owner, 2026-12-31);
   - `check_docs`, `check_privacy` and, for anything that goes in the zip, `check_package` pass;
+  - `tools/kit.py check` passes (`tools/kit.py fetch` first, in a fresh working copy; [ADR 0071](docs/adr/0071-the-kit-enters-fetched-beside-the-addon-not-loaded-not-shipped.md));
   - the docs are updated in the same PR (CONTRIBUTING §5.9).
 - **The PR closes its issues** (`Closes #N`, one line each). It names the issues it found already fixed, and the checks only the game client can do.
 - **Merge** as soon as `Docs rule` is green and the tests chosen for the PR have passed on the last commit. Squash merge with the PR title.
@@ -157,6 +158,15 @@ The owner asked for these after the last wave. Each starts with a plan the owner
 | **V-4 Release 1.0.0** | As above, with the smoke test | Sonnet · medium |
 
 The content target of old step S11 (1,000 intentions) is already exceeded by the waves.
+
+## The refactor with azeroth-kit
+
+*Planned, not started: the owner opens it.* `azeroth-kit`, the common interface and tools of the owner's addons, has its first version, `v1.0.0`. It enters in two rounds
+([ADR 0071](docs/adr/0071-the-kit-enters-fetched-beside-the-addon-not-loaded-not-shipped.md)).
+
+- [x] **Round 1, the kit enters** (2027-01-01): fetched at its tag into `vendor/`, checked with `tools/kit.py check`, not loaded by the game and not in the package. Nothing changes for the player.
+- [ ] **Round 2, the refactor**: thirteen steps, KIT-1 to KIT-13, in [docs/roadmap-kit.md](docs/roadmap-kit.md), with what the player keeps, the memory, what is missing in the kit and the questions for the owner. Its
+  place: after Threatwarden and Accord and before the next wave, with no release in the middle (owner, 2027-01-01).
 
 ## The port to azeroth-lib
 

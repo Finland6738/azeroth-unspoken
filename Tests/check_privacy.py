@@ -28,7 +28,7 @@ ALLOWED_EMAIL = re.compile(r"@(?:users\.noreply\.github\.com|example\.(?:com|org
 ALLOWED_IN_FILE = {("AzerothUnspoken/Media/Fonts/Orbitron-OFL.txt", "matt" + "@" + "pixelspread.com")}
 # GitHub Actions runner paths in the workflows are not personal
 ALLOWED_PATH_TEXT = ("/home/runner/",)
-TEXT_EXTENSIONS = (".md", ".lua", ".toc", ".xml", ".py", ".yml", ".yaml", ".json", ".ini", ".txt", ".luarc", ".gitignore",
+TEXT_EXTENSIONS = (".md", ".lua", ".toc", ".xml", ".py", ".yml", ".yaml", ".json", ".ini", ".toml", ".txt", ".luarc", ".gitignore",
                    ".gitattributes")
 
 
@@ -39,7 +39,7 @@ def tracked_files():
     except Exception:
         found = []
         for base, dirs, files in os.walk(ROOT):
-            dirs[:] = [d for d in dirs if d not in (".git", ".venv", ".claude", "__pycache__")]
+            dirs[:] = [d for d in dirs if d not in (".git", ".venv", ".claude", "__pycache__", "vendor")]
             found += [os.path.relpath(os.path.join(base, f), ROOT).replace("\\", "/") for f in files]
         return found
 

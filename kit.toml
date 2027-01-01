@@ -1,0 +1,25 @@
+# What the tools of azeroth-kit need to know about this addon (ADR 0071; the entries are explained in tools/README.md of the kit).
+# No [allow] and no [skip] yet: the only commands used are `fetch` and `check`, and they have no exceptions.
+name = "Azeroth Unspoken"
+prefix = "AzerothUnspoken"
+# The folders of the main package. The 18+ pack, AzerothUnspoken_Romance18, is left out on purpose, as tools/package_release.py
+# does: it has a zip of its own and must never be in this one. Tests/check_package.py keeps the two lists the same.
+folders = [
+  "AzerothUnspoken",
+  "AzerothUnspoken_EasternKingdoms",
+  "AzerothUnspoken_Example",
+  "AzerothUnspoken_Kalimdor",
+  "AzerothUnspoken_Versi",
+  "AzerothUnspoken_enUS",
+  "AzerothUnspoken_itIT",
+]
+toc = [
+  "AzerothUnspoken/AzerothUnspoken.toc",
+  "AzerothUnspoken_EasternKingdoms/AzerothUnspoken_EasternKingdoms.toc",
+  "AzerothUnspoken_Example/AzerothUnspoken_Example.toc",
+  "AzerothUnspoken_Kalimdor/AzerothUnspoken_Kalimdor.toc",
+  "AzerothUnspoken_Versi/AzerothUnspoken_Versi.toc",
+  "AzerothUnspoken_enUS/AzerothUnspoken_enUS.toc",
+  "AzerothUnspoken_itIT/AzerothUnspoken_itIT.toc",
+]
+languages = ["enUS", "itIT"]

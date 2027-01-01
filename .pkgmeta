@@ -1,0 +1,7 @@
+# Read only by tools/kit.py (ADR 0071): where azeroth-kit is fetched and at which tag. It is NOT how the package is made: the
+# releases are built by tools/package_release.py, and no packager runs on this file. So it has no `package-as` and no `ignore`.
+# The third-party libraries that ship are not here: they are committed, and tools/fetch_libs.py pins them (ADR 0069).
+externals:
+  vendor/AzerothKit:
+    url: https://github.com/Finland6738/azeroth-kit
+    tag: v1.0.0

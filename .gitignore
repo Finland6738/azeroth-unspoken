@@ -20,5 +20,8 @@ tools/local.ini
 # generated authoring archive (tools/archive, ADR 0027)
 build/
 
-# the variable font of the icon atlas, downloaded by tools/make_icons.py and never shipped
+# the variable font of the icon atlas, downloaded by tools/make_icons.py and never shipped, and where tools/kit.py works
 tools/.cache/
+
+# azeroth-kit, fetched at the tag of .pkgmeta by tools/kit.py fetch: never committed, never shipped (ADR 0071)
+/vendor/

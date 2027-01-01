@@ -18,6 +18,7 @@ Every step or fix PR updates the CHANGELOG, the affected docs and the affected w
 
 - [ ] **I have read and agree to the [Licensing of contributions](../CONTRIBUTING.md#licensing-of-contributions) in CONTRIBUTING.md** (required), and external contributors have signed off their commits (`git commit -s`, Developer Certificate of Origin).
 - [ ] The tests of what I changed pass **on my machine** (no workflow runs them: say here which ran and on which commit). A whole suite, `Tests/run_fast.py` (minutes) or `Tests/run_tests.py` (hours), is the owner's choice: say whether one ran.
+- [ ] `python -I -X utf8 tools/kit.py check` passes (`tools/kit.py fetch` first, in a fresh working copy).
 - [ ] `CHANGELOG.md` is updated, in the "Unreleased" section, in the group of this step or fix.
 - [ ] The docs are updated: `docs/ARCHITECTURE.md`, an ADR in `docs/adr/` if a decision changed (and the ADR index), `AzerothUnspoken/PACK_FORMAT.md` if the pack API changed, `README.md` **and** `README.it.md` for commands, numbers, privacy and status.
 - [ ] **The wiki pages in `docs/wiki/` are updated for any user-visible change** (commands, settings, defaults, behavior, privacy, troubleshooting).

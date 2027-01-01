@@ -147,7 +147,7 @@ def anchors_of(path, cache={}):
 
 def check_links():
     print("\nLINK RELATIVI NEI FILE MARKDOWN")
-    skip = {".git", ".venv", "archive", "node_modules", ".claude"}
+    skip = {".git", ".venv", "archive", "node_modules", ".claude", "vendor"}   # vendor: the fetched kit (ADR 0071), not ours
     files = []
     for base, dirs, names in os.walk(ROOT):
         # le pagine del wiki si collegano per nome di pagina, non per percorso: le controlla check_wiki

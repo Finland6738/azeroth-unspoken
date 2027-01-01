@@ -24,7 +24,8 @@
   "workspace.ignoreDir": [
     "archive",
     ".venv",
-    "Tests"
+    "Tests",
+    "vendor"
   ],
   "workspace.library": [
     "../WoW-Addons/types"

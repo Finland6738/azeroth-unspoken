@@ -24,6 +24,12 @@ run_tests.py).
    addon's own files, the main zip of HEAD and a local install (into a temporary AddOns folder) hold the same bytes,
    and azeroth-lib's Comm is nowhere. The check itself reports a changed and an unknown file.
 
+8. The kit (ADR 0071): .pkgmeta names azeroth-kit alone, at a tag, in a folder outside the addon folders that git
+   ignores and tracks nothing of; kit.toml lists the folders of the main package (so not the 18+ pack), their .toc files
+   and the languages; no .toc and no .xml loads the kit; no zip of HEAD and no local install holds it or kit.toml. The same
+   result with the fetched copy and without it: whether the copy is the right one is the job of `tools/kit.py check`.
+   ROUND 2 (docs/roadmap-kit.md, steps KIT-1 and KIT-4) is the one that changes this section. Each rule is also tried on a bad example.
+
 Usage: python -I -X utf8 Tests/check_package.py. Exits with 1 if something fails.
 """
 import contextlib
@@ -42,6 +48,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import fetch_libs  # noqa: E402
 import install_addon  # noqa: E402
+import kit  # noqa: E402  (the copy of azeroth-kit, never edited here)
 import languages as tool_languages  # noqa: E402
 import package_release  # noqa: E402
 
@@ -115,6 +122,17 @@ def lua_files(folder):
 OLD_ROOT_FILES = ["Combat.lua", "Spells.lua", "Life.lua", "Exploration.lua", "Social.lua", "Classes.lua", "Soul.lua",
                   "Emotions.lua", "Memory.lua", "Relations.lua", "Context.lua", "World.lua", "Situations.lua",
                   "Monologues.lua", "Dialogues.lua", "Romance.lua", "Arcs.lua"]
+
+
+HEAD_ZIPS = []
+
+
+def head_zips():
+    """The zips of this repository at HEAD, built once for the sections that look inside them (main() deletes them)."""
+    if not HEAD_ZIPS:
+        HEAD_ZIPS.append(tempfile.mkdtemp(prefix="au_head_"))
+        HEAD_ZIPS.append(package_release.build(ROOT, "HEAD", HEAD_ZIPS[0]))
+    return HEAD_ZIPS[1]
 
 
 def check_licences(root, ref, out, label):
@@ -299,23 +317,93 @@ def check_libraries():
           f"the .toc lists every library .lua, first: {listed}")
     check(listed[:1] == [fetch_libs.LIBS + "/LibStub/LibStub.lua"], "LibStub is the first of them")
 
-    out_dir = tempfile.mkdtemp(prefix="au_libs_zip_")
-    try:
-        path = package_release.build(ROOT, "HEAD", out_dir)[0][0]
-        with zipfile.ZipFile(path) as z:
-            inside = sorted(n for n in z.namelist() if n.startswith(fetch_libs.LIBS + "/") and not n.endswith("/"))
-            check(inside == sorted(table), f"the main zip of HEAD holds them and no other file of Libs/ ({len(inside)})")
-            check(all(n in inside and hashlib.sha256(z.read(n)).hexdigest() == sha for n, (_, sha) in table.items()),
-                  "with the pinned bytes")
-            check(not any("AzerothLib-Comm" in n for n in z.namelist()), "and no Comm anywhere in the zip")
-    finally:
-        shutil.rmtree(out_dir, ignore_errors=True)
+    with zipfile.ZipFile(head_zips()[0][0]) as z:
+        inside = sorted(n for n in z.namelist() if n.startswith(fetch_libs.LIBS + "/") and not n.endswith("/"))
+        check(inside == sorted(table), f"the main zip of HEAD holds them and no other file of Libs/ ({len(inside)})")
+        check(all(n in inside and hashlib.sha256(z.read(n)).hexdigest() == sha for n, (_, sha) in table.items()),
+              "with the pinned bytes")
+        check(not any("AzerothLib-Comm" in n for n in z.namelist()), "and no Comm anywhere in the zip")
 
     copied = installed_files()
     check(sorted(copied) == sorted(table)
           and all(n in copied and hashlib.sha256(copied[n]).hexdigest() == sha for n, (_, sha) in table.items()),
           f"a local install holds them with the pinned bytes ({len(copied)})")
     check_libraries_can_fail()
+
+
+KIT_DIR = "vendor/AzerothKit"
+KIT_ONLY = {"kit.toml", ".pkgmeta", "kit.py", "kit.xml"}      # by name, lower case: never in a zip, wherever they are
+
+
+def kit_in(names):
+    """The paths (of a zip, or of an installed tree) that belong to the kit or to its tools."""
+    return [n for n in names if "azerothkit" in n.lower() or n.lower().rsplit("/", 1)[-1] in KIT_ONLY]
+
+
+def kit_loaded(text):
+    """The lines of a .toc or an .xml that name the kit, or a file outside the folder of the addon."""
+    lines = [line.strip() for line in text.splitlines() if not re.match(r"\s*#", line)]
+    return [line for line in lines if re.search(r"(?i)azerothkit|\bkit\.xml|vendor[\\/]|\.\.[\\/]", line)]
+
+
+def pkgmeta_problems(text):
+    """What is wrong in .pkgmeta: it must say where the kit is fetched, and nothing about a package."""
+    keys = re.findall(r"^([^\s#][^:]*):", text, re.M)
+    out = [] if keys == ["externals"] else [f"only `externals` may be there: {keys}"]
+    try:
+        externals = kit.parse_externals(text)
+    except kit.KitError as e:
+        return out + [str(e)]
+    if [(e.target, e.is_kit, e.path) for e in externals] != [(KIT_DIR, True, None)]:
+        out.append(f"only the kit, in {KIT_DIR}: {[e.target for e in externals]}")
+    return out + [f"{e.tag} is not a version of the kit" for e in externals if not kit.KIT_TAG.match(e.tag)]
+
+
+def check_kit():
+    print("8) the kit")
+    pkgmeta = open(os.path.join(ROOT, ".pkgmeta"), encoding="utf-8").read()
+    found = pkgmeta_problems(pkgmeta)
+    check(not found, ".pkgmeta: the kit alone, at a tag" + "".join("; " + p for p in found))
+    try:
+        settings = kit.read_settings(ROOT)
+    except kit.KitError as e:
+        check(False, str(e))
+        return
+    folders = install_addon.addon_folders()
+    adult = [d for d in folders
+             if package_release.is_adult(open(os.path.join(ROOT, d, d + ".toc"), encoding="utf-8").read())]
+    want = [d for d in folders if d not in adult]
+    check(settings.folders == want and ADULT in adult, f"kit.toml: the folders of the main package, without the 18+ pack ({len(want)})")
+    check(settings.toc == [f"{d}/{d}.toc" for d in want], "kit.toml: their .toc files")
+    check(settings.languages == [code for code, _, _ in tool_languages.LANGUAGES], f"kit.toml: the languages {settings.languages}")
+    check(KIT_DIR.split("/")[0] not in folders, f"{KIT_DIR} is outside every addon folder")
+    ignored = ("vendor/AzerothKit/Kit.xml", "tools/.cache/x", "tools/local.ini")
+    out = subprocess.run(["git", "-C", ROOT, "check-ignore", "--no-index", *ignored], capture_output=True, text=True).stdout
+    check(out.split() == list(ignored), f"git ignores the kit, the cache and local.ini: {out.split()}")
+    check(not git_out("ls-files", "--", "vendor"), "git tracks nothing of the kit")
+    bad = []
+    for path in git_out("ls-files", "-z", "--", *folders).split("\0"):
+        if path.lower().endswith((".toc", ".xml")):
+            bad += [f"{path}: {line}" for line in kit_loaded(open(os.path.join(ROOT, path), encoding="utf-8").read())]
+    check(not bad, "no .toc and no .xml loads the kit" + "".join("; " + b for b in bad))
+    for path, _, _ in head_zips():
+        with zipfile.ZipFile(path) as z:
+            bad = kit_in(z.namelist())
+        check(not bad, f"{os.path.basename(path)} holds nothing of the kit {bad[:3] or ''}")
+    bad = kit_in(rel for d in folders for base, _, names in os.walk(os.path.join(ROOT, d))
+                 for rel in (os.path.relpath(os.path.join(base, n), ROOT).replace(os.sep, "/") for n in names))
+    check(not bad, f"nothing of the kit in the folders the installer copies {bad[:3] or ''}")
+    # the rules themselves
+    for name in ("AzerothUnspoken/Libs/AzerothKit/UI/Theme.lua", "AzerothUnspoken/kit.toml", "AzerothUnspoken/UI/Kit.xml"):
+        check(kit_in([name]) == [name], f"self-test: {name} in a zip is reported")
+    for line in ("Libs\\AzerothKit\\Kit.xml", "..\\vendor\\AzerothKit\\Kit.xml", '<Include file="Kit.xml"/>'):
+        check(kit_loaded(line) == [line], f"self-test: {line} is reported")
+    check(not kit_loaded("# AzerothKit, later\nUI\\Theme.lua\n") and not kit_in(["AzerothUnspoken/UI/Theme.lua"]),
+          "self-test: a comment and a file of ours are not")
+    for changed, what in ((pkgmeta + "package-as: AzerothUnspoken\n", "a package name"),
+                          (re.sub(r"tag: \S+", "tag: main", pkgmeta), "a branch for a tag"),
+                          (pkgmeta.replace(KIT_DIR, "AzerothUnspoken/Libs/AzerothKit"), "another folder")):
+        check(pkgmeta_problems(changed), f"self-test: .pkgmeta with {what} is reported")
 
 
 def main():
@@ -372,17 +460,15 @@ def main():
 
     print("4) the licence texts in the zips of this repository")
     check(set(package_release.LICENCES) == {"LICENSE", "LICENSE-CONTENT.md", "LICENSING.md"}, "the three licence texts")
-    tmp = tempfile.mkdtemp(prefix="au_licences_")
     try:
-        out = package_release.build(ROOT, "HEAD", tmp)
-        check(len(out) >= 2, f"the main zip and the 18+ zip ({len(out)})")
-        check_licences(ROOT, "HEAD", out, "HEAD")
+        check(len(head_zips()) >= 2, f"the main zip and the 18+ zip ({len(head_zips())})")
+        check_licences(ROOT, "HEAD", head_zips(), "HEAD")
+        check_retired()
+        check_languages()
+        check_libraries()
+        check_kit()
     finally:
-        shutil.rmtree(tmp, ignore_errors=True)
-
-    check_retired()
-    check_languages()
-    check_libraries()
+        shutil.rmtree(HEAD_ZIPS[0], ignore_errors=True)
 
     print(f"\nPackage check: {len(FAILURES)} failure(s).")
     return 1 if FAILURES else 0

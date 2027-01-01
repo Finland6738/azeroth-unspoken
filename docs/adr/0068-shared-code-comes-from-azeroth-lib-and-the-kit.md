@@ -1,6 +1,6 @@
 # 0068. Shared code comes from azeroth-lib and the kit, embedded in the package
 
-- Status: Accepted (the owner's decision; nothing is adopted yet and the kit does not exist yet). Amends the "no shared library" part of the decision of [ADR 0058](0058-nebula-ecosystem-look-and-credits.md) and decision 7 of [ADR 0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md)
+- Status: Accepted (the owner's decision). Applied by [ADR 0069](0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) for the library, and by [ADR 0071](0071-the-kit-enters-fetched-beside-the-addon-not-loaded-not-shipped.md) for the kit, which has its first version, `v1.0.0`, since 2027-01-01 and is not loaded yet. Amends the "no shared library" part of the decision of [ADR 0058](0058-nebula-ecosystem-look-and-credits.md) and decision 7 of [ADR 0064](0064-the-interface-follows-azeroth-accord-material-3-rules-three-themes-colour-vision-one-main-window.md)
 - Date: 2026-12-26
 
 ## Context
@@ -13,7 +13,7 @@ On 2026-12-26 the owner's six addons were compared. The copies have drifted apar
 
 1. **Shared code comes from two repositories** ([azeroth-lib ADR 0003](https://github.com/Finland6738/azeroth-lib/blob/main/docs/adr/0003-one-library-for-everybody-one-kit-for-the-owners-addons.md)):
    - **`azeroth-lib`** (MIT), generic modules that run in the game, each a LibStub library: events, long messages, and in time timers, guarded calls, the player's identity, saved variables, long work and the error report;
-   - **the kit** (working name `azeroth-kit`, GPL-3.0), the interface of the family (theme engine, common themes, motion, widgets, media) and the development tools (mock client, checks, release scripts, workflows). Its interface files are embedded and run in this addon's own namespace, so another addon never changes the look of this one.
+   - **the kit** ([`azeroth-kit`](https://github.com/Finland6738/azeroth-kit), GPL-3.0), the interface of the family (theme engine, common themes, motion, widgets, media) and the development tools (mock client, checks, release scripts, workflows). Its interface files are embedded and run in this addon's own namespace, so another addon never changes the look of this one.
 2. **The addon stays independent.** Both are embedded at a fixed tag. The player installs nothing more, there is no load order between addons, and no addon comes to need another one because of them.
 3. **Our own code stays until its replacement is ready:** the module or the kit part is released, the tests of this addon pass with it, and one pull request makes the change. Only what the addon uses is embedded.
 4. **Until then the copies are valid.** A fix found in one copy is carried to the others by hand, and to the shared module when there is one. No new code is copied from another addon when the library or the kit already has it.
@@ -31,4 +31,4 @@ On 2026-12-26 the owner's six addons were compared. The copies have drifted apar
 - Positive: a fix is written and tested once, and the addons stop drifting apart.
 - Negative: this addon must raise its tag and be released to receive a fix, and moving to the shared code is work spread over many steps.
 - For `azeroth-lib` the newest copy embedded by any addon is the one that runs in the game, so its released functions must keep working.
-- Not verified in the game: nothing has been moved yet.
+- Not verified in the game: when this was written nothing had been moved.
