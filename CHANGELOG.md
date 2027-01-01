@@ -10,6 +10,7 @@ Releases are on the [Releases page](https://github.com/Finland6738/azeroth-unspo
 
 ### Changed
 
+- **A plan for the refactor of the inner code** (documents only, nothing changes in the addon): [docs/roadmap-code.md](docs/roadmap-code.md) says what is good already, what is wrong, with the measures, and nine steps that change nothing for the player. Not started.
 - **The roadmap says what is left for azeroth-lib** (documents only, nothing changes in the addon): nothing has to be done, and the interface kit is the next refactor.
 - **azeroth-lib is now taken at `v1.0.0`**, before `v0.6.0` (repository only, nothing changes in the addon): *Jobs* and *Store* are the same files, byte for byte, in all the versions between. Every release of the library goes into the addons that embed it.
 - **Players are named with name and surname** (step U4). On WoW Forever the list, the suggestions, the questions, the notices, the exports and the commands say `Anna Bell`; the saved data says `Anna-Bell-Forever`, the same from a unit, from chat and from what you type. The commands accept `Anna Bell`, `Anna-Bell` or `Anna` when only one person fits. Your own character is now known by its surname too: `/au name` *last* and *both* use it, so with *both* (the default) the narrator and the emotes proposed outside `/emote` begin with the name and the surname ([ADR 0070](docs/adr/0070-names-of-players-shown-as-anna-bell-saved-as-anna-bell-forever.md)). Not tried in the game.

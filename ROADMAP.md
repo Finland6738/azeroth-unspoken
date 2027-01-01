@@ -168,6 +168,11 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 - [ ] **Round 2, the refactor**: thirteen steps, KIT-1 to KIT-13, in [docs/roadmap-kit.md](docs/roadmap-kit.md), with what the player keeps, the memory, what is missing in the kit and what the owner decided. Its
   place: after Threatwarden and Accord and before the next wave, with no release in the middle (owner, 2027-01-01).
 
+## The refactor of the inner code
+
+*Planned, not started: the owner opens it.* Nine steps, CODE-1 to CODE-9, in [docs/roadmap-code.md](docs/roadmap-code.md): `Core/`, `Engine/` and `Systems/` only, with the same behaviour and the same saved data. It can be done while the kit waits
+for Threatwarden and Accord, one step at a time, and it has no release of its own.
+
 ## The port to azeroth-lib
 
 Decided by the owner on 2026-12-31 ([ADR 0069](docs/adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md)): of the eight modules
