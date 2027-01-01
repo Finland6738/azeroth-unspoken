@@ -22,7 +22,7 @@ LIBS = "AzerothUnspoken/Libs"
 
 # azeroth-lib (MIT): only the modules in use are shipped, each as the one .lua the .toc lists (no .xml). A module is
 # one line here, "Name": SHA-256 of AzerothLib-Name-1.0/AzerothLib-Name-1.0.lua at the tag.
-AZEROTH_LIB_TAG = "v0.6.0"
+AZEROTH_LIB_TAG = "v0.7.1"
 AZEROTH_LIB_MODULES = {
     "Jobs": "bcb18e5cbb1157bcd9486a1a9f7af78bd9a7fede1169ca38be9f68b00565c286",   # Core/Packs.lua: work spread over frames
     "Store": "8f8660e2665b545c5fe920b9e3ffab4c0875e39d79f59a5490e1f8cdb505e5e7",  # Core/Config.lua: the saved data
