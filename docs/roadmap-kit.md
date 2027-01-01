@@ -22,7 +22,7 @@
 | Part of ours | What becomes of it |
 |---|---|
 | `UI/Theme.lua`: engine, tokens, contrast, pixels, edges, type roles | **Replaced** by `Kit.Theme`. Tokens with another name: `ok`, `warn`, `err`, `on-error` are `success`, `warning`, `danger`, `on-danger`. The six `voice-*` are in the kit |
-| The themes Nebula, Aurora, Accord | **Replaced** by Nebula, Aurora, Comet. Nebula changes one colour of ours (`control-active`), Aurora one (`ok`, also in the blue-yellow mode). Comet is not Accord under another name: 30 of the 40 change (question 5) |
+| The themes Nebula, Aurora, Accord | **Replaced** by Nebula, Aurora, Comet. Nebula changes one colour of ours (`control-active`), Aurora one (`ok`, also in the blue-yellow mode). Comet is not Accord under another name: 30 of the 40 change ([below](#what-the-owner-decided)) |
 | The colour-vision modes `normal`, `rg`, `by` | **Replaced** by the palettes `standard`, `red-green`, `blue-yellow`. High contrast is new for the player |
 | `Theme.Cue` and `WithCue` (the sign beside a colour) | **Replaced** by the icons of the kit's outcomes (Badge, Alert, Message) |
 | Fonts: Outfit, JetBrains Mono, Orbitron | **Replaced**: the same families in the kit. *Easier to read* is new for the player |
@@ -86,7 +86,7 @@
 | `ui.vision`: `normal`, `rg`, `by` | `palette`: `standard`, `red-green`, `blue-yellow` |
 | `ui.neon`, `ui.animations` | `effects`, `animations` |
 | `ui.fontSource`: `addon`, `game` | `font`: `kit`, `game`; `readable` is a new value |
-| `ui.textSize`: `normal`, `large`, `larger` (100, 115, 130 %) | `textSize`: the same three. Today it counts in the main window only, in the kit everywhere: question 2 |
+| `ui.textSize`: `normal`, `large`, `larger` (100, 115, 130 %) | `textSize`: the same three. Today it counts in the main window only, in the kit everywhere: [decided](#what-the-owner-decided) |
 | `ui.windowScale`: 0.8 to 1.5, by 0.1 | `scale`: 80 to 150 %, by 10. A value between two steps takes the nearest |
 | `ui.narrator.fontSize` (12 to 28), `ui.dialogue.fontSize` (12 to 24) | the option `fontSize` and `Theme.Font(text, kind, points)`, from 12 to 34. Not seen in the game |
 | `ui.railLabels` | the variant of Nav: `side-menu` or `icons-only` |
@@ -154,16 +154,17 @@ Written here, to be asked there when the refactor opens:
 4. a page of text whose lines may have a date and buttons at their right;
 5. in `kit.toml`, a folder that ships in a package of its own, for the rule on documents and the check of the addon.
 
-## Questions for the owner
+## What the owner decided
 
-Already decided by the owner on 2027-01-01: the order is Threatwarden, Accord, Unspoken; no release of Unspoken before the kit is in; then the next wave, then 0.3.10.
+On 2027-01-01:
 
-| | Question | Proposed answer |
-|---|---|---|
-| 1 | The rule of the waves reads W40 = 0.4.0, and W40 will come out as 0.3.10. How do the numbers go on? | The next wave takes the next number: W41 is 0.3.11, and the line of the roadmap is corrected |
-| 2 | The size of the text will count in the narrator and the dialogue too, over the size chosen there. Is that wanted? | Yes, as in the other addons. For who had chosen 115 or 130 %, the two sizes are lowered once, as far as 12 allows, so that the words stay as large as they are |
-| 3 | About 2.2 MB more of memory, on 28: is it accepted? | Yes: it is the price of one interface for all the addons |
-| 4 | The download grows by about 1 MB, and by about 10.5 MB on the disk | Yes |
-| 5 | The theme Accord becomes Comet, and **the player will see it**: the texts, the borders and the outline go from a green tint to a beige one (`text-2` `#BFD6CB` to `#CFC5AE`, `outline` `#65867F` to `#86806C`), the gold is less yellow (`accent` `#D9B54E` to `#C89B58`), the ground is darker; the two colour-vision modes change too. The voices stay. Is it accepted? | Yes, one look for all the addons, but only after seeing the pictures of KIT-4 beside those of today |
-| 6 | High contrast and the easier font as new choices in the Settings | Yes, off at first |
-| 7 | The glossy button, which no window uses, is not in the kit | Delete it |
+- The order is Threatwarden, Accord, Unspoken. No release of Unspoken comes out before the kit is in; then the next wave, W40, and its release.
+- **The number of a release stays the number of its wave: W40 is 0.4.0.** The 0.3.10 named before does not come out.
+- The size of the text counts in the narrator and the dialogue too, over the size chosen there. For who had chosen 115 or 130 %, the two sizes are lowered once, as far as 12 allows, so that the words stay as large as they are.
+- About 2.2 MB more of memory and about 10.5 MB more on the disk are accepted. Each step writes the numbers before and after.
+- High contrast and the easier font are new choices in the Settings, off at first.
+
+Still to be seen, not asked again: the theme Accord becomes Comet, one look for all the addons, and **the player will see it** (`text-2` `#BFD6CB` to `#CFC5AE`, `outline` `#65867F` to `#86806C`, `accent` `#D9B54E` to `#C89B58`, a darker ground; the
+two colour-vision modes change too, the voices stay). The owner sees the pictures of KIT-4 beside those of today before it is merged.
+
+The glossy button, which no window uses and the kit does not have, is deleted.

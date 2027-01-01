@@ -42,7 +42,7 @@ The documentation describes only what exists on `main` or is planned in [ROADMAP
 | [review/REVIEW-2026-12-06.md](review/REVIEW-2026-12-06.md) (in Italian) | the code and documentation review of 2026-12-06 (step Q1, commit `b804d8f`): 77 bugs, 17 improvements, 20 UI/UX/accessibility findings, 17 new ideas; each finding is a GitHub issue with the label `review-2026-12-06` |
 | [REFERENCES.md](REFERENCES.md) | technical sources for WoW Forever and the API dump |
 | [../ROADMAP.md](../ROADMAP.md) | the plan to 1.0 (milestones, steps, releases), the decisions in force and the working rules |
-| [roadmap-kit.md](roadmap-kit.md) | the plan of the refactor with azeroth-kit, **planned, not started**: what becomes of each part of the interface and of the tools, the steps, what the player keeps, the questions for the owner |
+| [roadmap-kit.md](roadmap-kit.md) | the plan of the refactor with azeroth-kit, **planned, not started**: what becomes of each part of the interface and of the tools, the steps, what the player keeps, what the owner decided |
 | [roadmap-history.md](roadmap-history.md) | the log of the steps already done, moved out of the roadmap (S1-S12, UI-ECO, the emote wheel, the active romance, LANG, the content waves) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) | working rules, tests, Lua and EmmyLua style, git |
 

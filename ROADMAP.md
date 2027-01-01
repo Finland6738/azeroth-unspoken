@@ -165,7 +165,7 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 ([ADR 0071](docs/adr/0071-the-kit-enters-fetched-beside-the-addon-not-loaded-not-shipped.md)).
 
 - [x] **Round 1, the kit enters** (2027-01-01): fetched at its tag into `vendor/`, checked with `tools/kit.py check`, not loaded by the game and not in the package. Nothing changes for the player.
-- [ ] **Round 2, the refactor**: thirteen steps, KIT-1 to KIT-13, in [docs/roadmap-kit.md](docs/roadmap-kit.md), with what the player keeps, the memory, what is missing in the kit and the questions for the owner. Its
+- [ ] **Round 2, the refactor**: thirteen steps, KIT-1 to KIT-13, in [docs/roadmap-kit.md](docs/roadmap-kit.md), with what the player keeps, the memory, what is missing in the kit and what the owner decided. Its
   place: after Threatwarden and Accord and before the next wave, with no release in the middle (owner, 2027-01-01).
 
 ## The port to azeroth-lib
@@ -193,7 +193,7 @@ Read again on 2027-01-01, with the library at `v1.0.0`: **nothing has to be done
 | *Client* for the names of players (`SavedName`, `ShownName`) | small to medium, medium: they are the keys of saved people | not proposed: 15 of 24 written forms give the same saved name, every normal one among them, and our own code would stay for the others |
 | *Timers*, *Safe*, *Bus*, *Report*, *Comm* | – | no: [ADR 0069](docs/adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) says why |
 
-The next refactor is the interface kit, in its own turn after Threatwarden and Accord. Then, in this order: the next wave, the whole suite once with the code finished, and release 0.3.10, which waits for the library and the kit (owner, 2027-01-01). Before that suite two tests must be looked at, because they failed before the port too:
+The next refactor is the interface kit, in its own turn after Threatwarden and Accord. Then, in this order: the next wave, the whole suite once with the code finished, and its release, 0.4.0 for W40, which waits for the library and the kit (owner, 2027-01-01). Before that suite two tests must be looked at, because they failed before the port too:
 `TestNemesis` always and `TestWorld.lua:499` now and then; the cause is not known.
 
 ## Decisions already taken
