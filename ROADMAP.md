@@ -161,7 +161,7 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 
 ## The refactor with azeroth-kit
 
-*Planned, not started: the owner opens it.* `azeroth-kit`, the common interface and tools of the owner's addons, is taken at `v1.1.0` (the first was `v1.0.0`). It enters in two rounds
+*Planned, not started: the owner opens it.* `azeroth-kit`, the common interface and tools of the owner's addons, is taken at `v1.2.0` (the first was `v1.0.0`). It enters in two rounds
 ([ADR 0071](docs/adr/0071-the-kit-enters-fetched-beside-the-addon-not-loaded-not-shipped.md)).
 
 - [x] **Round 1, the kit enters** (2027-01-01): fetched at its tag into `vendor/`, checked with `tools/kit.py check`, not loaded by the game and not in the package. Nothing changes for the player.

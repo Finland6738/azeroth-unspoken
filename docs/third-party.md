@@ -21,7 +21,7 @@ is changed, missing or unlisted, or is not in the package.
 
 ## The kit (`vendor/AzerothKit/`, not shipped)
 
-**azeroth-kit** (<https://github.com/Finland6738/azeroth-kit>, same owner, GPL-3.0) is named in `.pkgmeta` at `v1.1.0`. It is fetched by `tools/kit.py`, never committed, not loaded by the game and in no
+**azeroth-kit** (<https://github.com/Finland6738/azeroth-kit>, same owner, GPL-3.0) is named in `.pkgmeta` at `v1.2.0`. It is fetched by `tools/kit.py`, never committed, not loaded by the game and in no
 package ([ADR 0071](adr/0071-the-kit-enters-fetched-beside-the-addon-not-loaded-not-shipped.md)). The one file of it that is committed is `tools/kit.py`, an exact copy. When the kit ships, its licence and those of its fonts and
 icons ship with it ([the plan](roadmap-kit.md)).
 
