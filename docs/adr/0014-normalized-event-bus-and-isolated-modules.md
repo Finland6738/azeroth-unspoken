@@ -6,6 +6,12 @@
   within the window of its *first* publication (a duplicate no longer moves the window), and the types of a state stream
   (`dedupState`: combat, life, zone, target, health) are duplicates only of the state they are already in, so the last
   state always wins. `AddSource` keeps one source per client event: a second one is refused with a diagnostic.
+- Amended by step CODE-4 (2027-01-02): the bus carries what happens in the game, and "redraw what you show" is not on it.
+  A system says that its data changed with `NS.Changes:Tell` (`Core/Changes.lua`), and the windows listen. Publishing
+  would put it in the queue when the change comes during a delivery (point 3), which is often, so the window would
+  be drawn later than the change; it would also make an envelope each time and fill the 25 events of `/au debug`.
+  Consequence: a system no longer names a window to draw it again. The narrator is the exception, because `Director` and
+  `ChatGateway` drive it.
 
 ## Context
 

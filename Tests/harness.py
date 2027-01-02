@@ -93,7 +93,7 @@ def load_addon(saved_global=None, saved_char=None, with_example=True, epoch=None
 
 
 # the Lua test files, in order; each runs in a runtime of its own (CONTRIBUTING, section 6)
-LUA_TESTS = ("TestMock", "TestUtil", "TestCompat", "TestConfig", "TestEventBus", "TestContext", "TestNames", "TestPlayerNames", "TestChatGateway", "TestNarrator", "TestWizardConsent", "TestWindows", "TestMainWindow",
+LUA_TESTS = ("TestMock", "TestUtil", "TestCompat", "TestConfig", "TestChanges", "TestEventBus", "TestContext", "TestNames", "TestPlayerNames", "TestChatGateway", "TestNarrator", "TestWizardConsent", "TestWindows", "TestMainWindow",
              "TestDirector", "TestNarrativeDirector", "TestSchema", "TestValidator", "TestSoul", "TestEmotion", "TestMemory", "TestRelations", "TestPlayers", "TestNPCLevels", "TestNPCRomance", "TestRomance", "TestRomanceFrame", "TestRomanceContent", "TestRomanceSameSex", "TestRomance18", "TestPromises", "TestFavours", "TestLocalReputation", "TestHostility", "TestNotices", "TestProximityShared",
              "TestOtherPlace", "TestLocale", "TestNPCAlive", "TestArcs", "TestCommands", "TestProfile", "TestProbeCombat", "TestContent", "TestScale",
              "TestSelection", "TestWorld", "TestDynamism", "TestKeyClaims", "TestPacks", "TestKeyboard", "TestKeyboardCombat", "TestLiterary",
@@ -116,6 +116,9 @@ def run_lua_test(name):
         run_file(lt, os.path.join(HERE, "SyntheticArchive.lua"), "SyntheticArchive.lua")
     if name == "TestRomance18":
         # R4: the 18+ pack is installed from the repository, like a player who downloads it from the GitHub release
+        lt.globals().REPO_ROOT = ROOT.replace("\\", "/")
+    if name == "TestChanges":
+        # CODE-4: the mechanism is tried on a second instance of its file, where nobody listens yet
         lt.globals().REPO_ROOT = ROOT.replace("\\", "/")
     if name == "TestPacks":
         # C0b: the regional files are read back to compare them with the pieces kept in memory

@@ -864,7 +864,7 @@ local function Notice(self, key, def)
 end
 
 local function Refresh()
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 end
 
 -- un flag narrativo per ogni stato raggiunto: le frasi e gli altri archi lo leggono con `remembered`

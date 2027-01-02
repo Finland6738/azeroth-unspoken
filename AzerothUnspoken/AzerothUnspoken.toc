@@ -21,6 +21,7 @@ Core\Util.lua
 Core\Keywords.lua
 Core\Compat.lua
 Core\Diagnostics.lua
+Core\Changes.lua
 Core\Config.lua
 Core\Consent.lua
 Core\EventBus.lua

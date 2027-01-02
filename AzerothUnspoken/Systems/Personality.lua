@@ -576,7 +576,7 @@ function Personality:SetCulture(name)
 	if name ~= nil and not (Personality.ValidCultureName(name) and Engine.CULTURES[name]) then return false end
 	self:Profile().culture = name
 	self:Refresh()
-	if NS.ProfileFrame then NS.ProfileFrame:Refresh() end
+	NS.Changes:Tell("soul")
 	return true
 end
 
@@ -592,8 +592,9 @@ end
 ---A pack declared new cultures (NS:RegisterLiterary): the window shows them.
 function Personality:CulturesChanged()
 	self:Refresh()
-	if NS.ProfileFrame and NS.ProfileFrame.Refresh then NS.ProfileFrame:Refresh() end
+	NS.Changes:Tell("soul")
 end
+NS.Changes:Listen("cultures", function() Personality:CulturesChanged() end)
 
 -- the voices that speak as the character: a piece of another culture in one of them would be the character's own
 local FIRST_PERSON = { inner = true, character = true }
@@ -913,7 +914,7 @@ function Personality:Command(rest)
 			end
 		end
 	end
-	if NS.ProfileFrame then NS.ProfileFrame:Refresh() end
+	NS.Changes:Tell("soul")
 end
 
 function Personality:OnInit()

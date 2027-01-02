@@ -447,7 +447,7 @@ function LM:Record(spec)
 	local s = self.session
 	table.insert(s.entries, e)
 	while #s.entries > self.MAX_SESSION do table.remove(s.entries, 1) end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 	return e, persisted
 end
 
@@ -611,7 +611,7 @@ function LM:Delete(id)
 			p.lastOutcome, p.badKind, p.badId = nil, nil, nil
 		end
 	end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 	return true
 end
 
@@ -644,7 +644,7 @@ function LM:SetPermanent(id, on)
 	e.perm = on or nil
 	e.pin = on or nil
 	if not on then self:Compact() end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 	return true
 end
 
@@ -673,7 +673,7 @@ function LM:ForgetPlace(zone)
 	if not m or not p then return false end
 	m.places[key] = nil
 	if self.current and self.current.key == key then self.current, self.visit = nil, nil end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 	return true
 end
 
@@ -714,7 +714,7 @@ function LM:Reset(what)
 		-- le visite finite male si sapevano da ricordi che non ci sono più
 		for _, p in pairs(m.places) do p.lastOutcome, p.badKind, p.badId = nil, nil, nil end
 	end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 	return true, removed
 end
 
@@ -735,7 +735,7 @@ function LM:SetFlag(name, source)
 	if not m.flags[name] then
 		m.flags[name] = { t = Now(), source = self.SOURCES[source] and source or "addon" }
 		self:CapFlags()
-		if NS.JournalFrame then NS.JournalFrame:Refresh() end
+		NS.Changes:Tell("journal")
 		-- un flag nuovo è un fatto per chi lo aspetta (gli archi di S9): sul bus passano solo il nome e chi l'ha messo, mai altro
 		if NS.EventBus and NS.EventBus.Publish then
 			NS.EventBus:Publish("MEMORY_FLAG", { name = name, source = m.flags[name].source },
@@ -753,7 +753,7 @@ function LM:ClearFlag(name)
 	name = NS.Lower(name)
 	if not m or not m.flags[name] then return false end
 	m.flags[name] = nil
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 	return true
 end
 
@@ -911,7 +911,7 @@ function LM:TakeBack(cur, p)
 		self.session.zoneSet[undo.key] = nil
 		self.session.zones = math.max(0, self.session.zones - 1)
 	end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("journal")
 end
 
 ---Il personaggio lascia la zona attuale. Uscire in combattimento o quasi morti è una fuga: la visita finisce male.

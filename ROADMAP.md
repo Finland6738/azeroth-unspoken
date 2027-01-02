@@ -176,7 +176,8 @@ for Threatwarden and Accord, one step at a time, and it has no release of its ow
 - [x] **CODE-1, the safety net** (2027-01-01): the two failing tests repaired, a tool that compares two versions, a check of layers and sizes. Nothing changes in the addon.
 - [x] **CODE-2, the common helpers** (2027-01-02): `Core/Util.lua`; the date and the clock of the session have two names. Nothing changes in the addon.
 - [x] **CODE-3, one gate for the notices** (2027-01-02): `Systems/Notices.lua`. The notices of a lament, a letter and a nemesis's song are now silent during a film and during a fight, like all the others (decided by the owner).
-- [ ] **CODE-4 to CODE-9**: not started.
+- [x] **CODE-4, windows listen** (2027-01-02): `Core/Changes.lua`. A system says what changed and the windows listen, instead of being called. Nothing changes for the player.
+- [ ] **CODE-5 to CODE-9**: not started.
 
 ## The port to azeroth-lib
 

@@ -16,7 +16,7 @@
 		"Systems/Interlocutor.lua": 921,
 		"Systems/LivingMemory.lua": 1373,
 		"Systems/NPCAlive.lua": 999,
-		"Systems/Personality.lua": 921,
+		"Systems/Personality.lua": 922,
 		"Systems/Relationships.lua": 5818,
 		"Systems/Romance.lua": 1614,
 		"Systems/StoryArcs.lua": 1692
@@ -48,28 +48,23 @@
 		"Core/SourceCodec.lua -> Engine": 1,
 		"Engine/NarrativeDirector.lua -> Systems": 5,
 		"Engine/Pacing.lua -> Systems": 2,
-		"Engine/PhraseRegistry.lua -> Systems": 3,
 		"Engine/RuleEngine.lua -> Systems": 10,
 		"Engine/Validator.lua -> Systems": 17,
 		"Integration/ChatGateway.lua -> UI": 29,
 		"Systems/Bard.lua -> UI": 2,
 		"Systems/Director.lua -> UI": 11,
-		"Systems/LivingMemory.lua -> UI": 20,
+		"Systems/LivingMemory.lua -> UI": 4,
 		"Systems/NPCAlive.lua -> UI": 2,
 		"Systems/Notices.lua -> UI": 3,
-		"Systems/Personality.lua -> UI": 9,
-		"Systems/Relationships.lua -> UI": 8,
+		"Systems/Personality.lua -> UI": 2,
+		"Systems/Relationships.lua -> UI": 4,
 		"Systems/Romance.lua -> UI": 4,
 		"Systems/Songbook.lua -> UI": 2,
-		"Systems/StoryArcs.lua -> UI": 4
+		"Systems/StoryArcs.lua -> UI": 2
 	},
 	"refresh": {
 		"Integration/ChatGateway.lua": 1,
-		"Systems/Director.lua": 1,
-		"Systems/LivingMemory.lua": 8,
-		"Systems/Personality.lua": 3,
-		"Systems/Relationships.lua": 2,
-		"Systems/StoryArcs.lua": 1
+		"Systems/Director.lua": 1
 	},
 	"replaced": {
 		"Relationships.OnInit": 1

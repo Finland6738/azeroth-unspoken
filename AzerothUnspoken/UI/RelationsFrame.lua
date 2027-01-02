@@ -722,6 +722,7 @@ Shell:Register({ id = "relations", label = "nav_relations", icon = "handshake", 
 
 ---Draws the page again, when it is on screen.
 function RelationsFrame:Refresh() Shell:Redraw("relations") end
+NS.Changes:Listen("relationships", function() RelationsFrame:Refresh() end)
 
 ---------------------------------------------------------------------------
 -- Actions (the same as the buttons: the tests and the commands call them directly)

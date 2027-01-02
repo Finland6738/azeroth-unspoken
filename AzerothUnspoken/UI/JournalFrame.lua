@@ -596,6 +596,7 @@ end })
 
 ---Draws the page again, when it is on screen.
 function JournalFrame:Refresh() Shell:Redraw("journal") end
+NS.Changes:Listen("journal", function() JournalFrame:Refresh() end)
 
 ---@return boolean
 function JournalFrame:IsOpen() return Shell:IsOn("journal") end

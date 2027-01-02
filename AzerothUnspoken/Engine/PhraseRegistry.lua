@@ -1845,7 +1845,7 @@ function NS:RegisterLiterary(def, packId)
 			added = true
 		end
 	end
-	if added and NS.Personality and NS.Personality.CulturesChanged then NS.Personality:CulturesChanged() end
+	if added then NS.Changes:Tell("cultures") end
 	for _, key in ipairs({ "own", "heard", "other" }) do
 		local v = type(def.culture) == "table" and def.culture[key]
 		if type(v) == "number" and v >= 0 and v < math.huge then Engine.CULTURE_FACTORS[key] = v end

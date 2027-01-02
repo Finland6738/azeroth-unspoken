@@ -1944,8 +1944,8 @@ function R:Writable()
 end
 
 function R:Changed()
-	if NS.RelationsFrame then NS.RelationsFrame:Refresh() end
-	if NS.JournalFrame then NS.JournalFrame:Refresh() end
+	NS.Changes:Tell("relationships")
+	NS.Changes:Tell("journal")   -- its pages name these people
 end
 
 ---------------------------------------------------------------------------

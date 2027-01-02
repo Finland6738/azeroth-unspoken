@@ -1,6 +1,6 @@
 # The refactor of the inner code
 
-***Open: CODE-1, CODE-2 and CODE-3 are done, the other steps are not started.*** Written on 2027-01-01 against `main` at `1dc77d7`, at the owner's request. It is a proposal: it comes from reading and measuring the code on the computer. Nothing was tried in the game. What CODE-1 measured again is in [its own section](#what-code-1-gave), with the corrections to the numbers below.
+***Open: CODE-1 to CODE-4 are done, the other steps are not started.*** Written on 2027-01-01 against `main` at `1dc77d7`, at the owner's request. It is a proposal: it comes from reading and measuring the code on the computer. Nothing was tried in the game. What CODE-1 measured again is in [its own section](#what-code-1-gave), with the corrections to the numbers below.
 
 **Goal:** the code of `Core/`, `Engine/` and `Systems/` is easier to read, to test and to extend, and the player notices nothing. The interface is not here: it has [its own plan, with azeroth-kit](roadmap-kit.md).
 
@@ -32,7 +32,7 @@ Measured on 2027-01-01. Lines include comments.
 | 3 | **One function of 757 lines** | `Validator:Run` in `Engine/Validator.lua`. The next longest in these folders is `R:RegisterData`, 260, in the file of problem 1 | A new check is added in the middle of a loop, and none can be tested alone |
 | 4 | **The engine knows the systems** | `Engine/Validator.lua` names seven of them (World, LivingMemory, Romance, Relationships, Director, NPCAlive, StoryArcs), `Engine/RuleEngine.lua` three, `Engine/PhraseRegistry.lua` one (Personality) | The engine should not know who uses it ([ADR 0001](adr/0001-engine-and-narrative-database-separated.md) asks it for the texts; the same reason holds here) |
 | 5 | **The same gate written seven times** | "May the private narrator show a notice now?" is in Companion, Nemesis, Romance, StoryArcs and three times in Relationships. They differ: the copies in Companion and Nemesis do not look at a fight or at a full-screen window | A new rule of the narrator must be written seven times. The difference may be meant or forgotten: nothing says which. **Solved by [CODE-3](#what-code-3-gave)**: one gate, and the owner decided that the two are like the others |
-| 6 | **Systems call the windows** | 14 direct calls of `JournalFrame:Refresh`, `ProfileFrame:Refresh` and `RelationsFrame:Refresh` in four systems | The logic must know which windows exist. `Config:Changed` already solves it for the settings: the windows listen |
+| 6 | **Systems call the windows** | 14 direct calls of `JournalFrame:Refresh`, `ProfileFrame:Refresh` and `RelationsFrame:Refresh` in four systems | The logic must know which windows exist. `Config:Changed` already solves it for the settings: the windows listen. **Solved by [CODE-4](#what-code-4-gave)**: they listen here too |
 | 7 | **Small helpers copied** | `IsNumber` in 10 files, `EMPTY` in 11, `Clamp` in 5. `Now` is in 11 files with **two meanings**: the date (`time`) in six, the clock of the session (`GetTime`) in five | Copying a line from one file to another can compare a date with a session clock, and no error appears |
 
 ## What is left alone, and why
@@ -61,7 +61,7 @@ Model and effort are proposals, looked at again when a step opens.
 | [x] | **CODE-1 The safety net** (2027-01-01) | Why `TestNemesis` always failed and `TestWorld.lua:499` now and then, and the two tests repaired; `Tests/compare_versions.py`, which plays the same sessions on two versions and compares them; `Tests/check_layers.py`, which counts who uses whom, the largest files and functions and the copies, with today's exceptions in a file whose numbers only go down. [What it gave](#what-code-1-gave). No file of the addon changed | characterization tests, layer check | high / low | Opus · high |
 | [x] | **CODE-2 Common helpers** (2027-01-02) | `Core/Util.lua` with the helpers of problem 7, each file keeping a local name for speed. The two clocks get two names, one for the date and one for the session. [What it gave](#what-code-2-gave) | – | medium / low | Sonnet · medium |
 | [x] | **CODE-3 One gate for the notices** (2027-01-02) | `Systems/Notices.lua` asks whether the private narrator may speak, and shows the notice. The rule is the same for everyone: no full-screen window, no fight. Only the level notice, held during a fight by its caller, does not ask about it. [What it gave](#what-code-3-gave) | Facade | high / low | Opus · medium |
-| [ ] | **CODE-4 Windows listen** | The systems say "the journal changed", "the relationships changed", "the soul changed"; the windows that are interested listen, as for the settings. The engine's one call to Personality (a new culture was registered) goes the same way. Opening a window from a command stays a call | Observer | medium / low | Opus · medium |
+| [x] | **CODE-4 Windows listen** (2027-01-02) | The systems say "the journal changed", "the relationships changed", "the soul changed"; the windows that are interested listen, as for the settings. The engine's one call to Personality (a new culture was registered) goes the same way. Opening a window from a command stays a call. [What it gave](#what-code-4-gave) | Observer | medium / low | Opus · medium |
 | [ ] | **CODE-5 Parts of the relationships** | A part (hostility, companion, romance, and those of the next steps) registers itself with what it has: start, cleaning of its data, context of the place, context of the person. The main file goes through the list in a fixed order. Each part also reads its own numbers from `Data/Relationships.lua`, so `R:RegisterData` gets shorter as the parts move. The replaced `OnInit` and the `if self.X` go away | Plug-in registry | high / medium | Opus · high |
 | [ ] | **CODE-6 Relationships, what is at the edge** | To files of their own, in `Systems/Relationships/`: texts and export, commands (a table of words and functions in place of one function of 216 lines), proximity, identity by GUID, the shared list | single responsibility, Command | high / low | Opus · medium |
 | [ ] | **CODE-7 Relationships, the stories** | Promises and oaths; towns, titles and rivals; favours and nicknames; levels and the slow romance: one file each, as parts of CODE-5 | single responsibility | high / medium | Opus · high |
@@ -240,6 +240,51 @@ The other lines that differ are the narrator's box, which shows what was there b
 | a favour asked without the question alone | `gates-people` | none |
 | the level notice asks about the fight | **does not see it**: the simulated client is out of the fight when the event comes | only the new one: **TestNPCLevels** |
 | the returned value lost | 4 sessions of 6 | **TestNotices**, TestNPCLevels, TestPromises, TestFavours, TestHostility, TestLocalReputation |
+
+## What CODE-4 gave
+
+`Core/Changes.lua` (`NS.Changes`, in the `.toc` before `Config.lua`) has two functions. A system calls `Tell("journal")` after its data has changed; a window calls `Listen("journal", fn)` when its file is loaded. The names are a closed list, and a wrong one is an error at once:
+
+| Name | Who says it | Who listens |
+|---|---|---|
+| `journal` | `LivingMemory` (8 places), `StoryArcs` (1, shared by nine callers), `Relationships` (1) | `UI/JournalFrame.lua` |
+| `relationships` | `Relationships` (`R:Changed`) | `UI/RelationsFrame.lua` |
+| `soul` | `Personality` (3) | `UI/ProfileFrame.lua` |
+| `cultures` | `Engine/PhraseRegistry.lua` (`NS:RegisterLiterary`) | `Personality:CulturesChanged`, which then says `soul` |
+
+**Why not what was there.**
+
+- **The bus.** It puts in a queue what is published during a delivery, and most changes come during one: the window would be drawn later than today, after other handlers. It also makes an envelope and two tables each time, and it would fill the 25 events that `/au debug` shows.
+- **`Config:OnChange`.** It has one list for everything: each change of the journal would draw all the windows again. `Changes` is the same few lines with one list for each name.
+
+**How it behaves.**
+
+- The listeners run at once, before `Tell` returns, in the order in which they came.
+- `R:Changed` says `relationships` and then `journal`, whose pages name the same people. The order of the two redraws is written there, and does not depend on the order of the files.
+- An error of a listener goes to `/au debug` as `changes:journal`, and the system and the other listeners go on. Before, such an error stopped the system that had called the window. An error in the drawing of a page was already caught by the window itself, and still is.
+- A listener that says the same name again does not start another round, as for the settings. No session ever does it.
+- A window that is not loaded does not listen, so nobody asks whether it is there.
+- A call makes no table and no function.
+
+**What stays a call, and why.** `Narrator:Refresh` in `Director:SetPaused` and in `Gateway:Changed`. The narrator is not a window that shows data that changed: it is the way out of these two files, which drive it step by step (`Clear`, `NotePause`, `NoteBlocked`, `ShowProposal`), and its `Refresh` also changes things: it lets a proposal go and closes the editor. In `SetPaused` it must come after the clock of the proposal and before the speak button and the title bar. A listener would hide one call of a series, and both files would name the narrator as before. Opening, closing and toggling a window from a command, and its export, are calls too.
+
+**The numbers** (`check_layers`): systems that redraw a window from 16 to 2; names of the interface in `Systems` and `Integration` from 94 to 65; names of a folder above in `Engine` from 37 to 34, in four files instead of five. `Personality.lua` has one line more, 922: the one that listens to `cultures`. Its number is raised by hand.
+
+**The proof.** The whole comparison with `main`, 25 sessions and 3,076 moves: the same. It reads the words of the windows, not how many times they are drawn, so it was played again on copies of both versions, not committed, that print each request to redraw a page: **4,258 requests, the same ones, in the same order and at the same moment**, 74 of them with the page on screen.
+
+**Twenty-four mistakes made on purpose**, one at a time, played on `redraws` and `redraws-stories` and through the new `Tests/TestChanges.lua`:
+
+| Mistake | The comparison | `TestChanges` |
+|---|---|---|
+| each of the 15 announcements taken away | all 15 | 14; not the place only crossed on the road (`LM:TakeBack`) |
+| each of the 4 listeners taken away | all 4 | all 4 |
+| the two redraws of the relationships swapped | **does not see it**: one page at a time is on screen | yes |
+| a listener may start another round | **does not see it**: none does | yes |
+| an error of a listener not stopped | **does not see it**: no window fails | yes |
+| an error of a listener not written down | **does not see it** | yes |
+| a function made at each call | **does not see it**: memory is not compared | yes |
+
+**For CODE-5.** A part that changes a bond calls `R:Changed()`, as today. A new window only listens. A new kind of change is a new name in the list of `Core/Changes.lua`. `Changes` is not the registry of the parts: what they answer (a context, a cleaning) needs an order and a result, and a listener gives neither.
 
 ## With the other plans
 

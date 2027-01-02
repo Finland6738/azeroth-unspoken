@@ -281,6 +281,7 @@ Shell:Register({ id = "soul", label = "nav_soul", icon = "psychology", build = B
 
 ---Draws the page again, when it is on screen.
 function ProfileFrame:Refresh() Shell:Redraw("soul") end
+NS.Changes:Listen("soul", function() ProfileFrame:Refresh() end)
 
 ---@return boolean
 function ProfileFrame:IsOpen() return Shell:IsOn("soul") end
