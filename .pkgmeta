@@ -4,4 +4,4 @@
 externals:
   vendor/AzerothKit:
     url: https://github.com/Finland6738/azeroth-kit
-    tag: v1.0.0
+    tag: v1.1.0

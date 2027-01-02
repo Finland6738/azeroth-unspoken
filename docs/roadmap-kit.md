@@ -13,6 +13,16 @@
 3. The look changes a little. The owner sees the new pictures of a step before it is merged.
 4. Each step runs the tests of what it touches. The whole suite runs once, with the code finished, before the release. Two tests that fail already are looked at before it ([the port to azeroth-lib](../ROADMAP.md#what-is-left-to-refactor-with-the-library)).
 
+## What `v1.1.0` changes for this plan
+
+Taken on 2027-01-02, after the plan was written; the rest of the page was read and measured on `v1.0.0`. None of it was tried in the game.
+
+- **A name in another alphabet** takes a font that draws it, when it is written with `Theme.SetText`: so the names of players are written with it, and a text is measured after it is written. For Korean, Chinese and Japanese and the rest, the addon takes the kit's other alphabets as one more external (9.1 MB on the disk, 5.0 in the download). The numbers below leave them out: to decide with KIT-5.
+- **The colour of what is on** is a new choice of the player, `activeColour`: teal at first, or the colour of the theme. With it come four new texts, in both languages (KIT-4).
+- **A family in a folder loaded when it is needed** is now possible, for the tables for example. The plan does not use it; it would change KIT-1.
+- **The mock client** can move the clock without running timers, say who listens to an event, end the animations and add a method to a type of widget. `EnableMouse` now gives back the clicks that `SetMouseClickEnabled(false)` took away (KIT-3).
+- Nothing [asked of the kit](#asked-of-the-kit) below came with it.
+
 ## What becomes of each part
 
 **Replaced** = the kit's takes its place. **Ours** = it stays, and why. **Missing** = asked of the kit first.
