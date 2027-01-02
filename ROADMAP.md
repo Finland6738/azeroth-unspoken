@@ -174,7 +174,8 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 for Threatwarden and Accord, one step at a time, and it has no release of its own.
 
 - [x] **CODE-1, the safety net** (2027-01-01): the two failing tests repaired, a tool that compares two versions, a check of layers and sizes. Nothing changes in the addon.
-- [ ] **CODE-2 to CODE-9**: not started.
+- [x] **CODE-2, the common helpers** (2027-01-02): `Core/Util.lua`; the date and the clock of the session have two names. Nothing changes in the addon.
+- [ ] **CODE-3 to CODE-9**: not started.
 
 ## The port to azeroth-lib
 

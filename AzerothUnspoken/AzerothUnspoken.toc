@@ -17,6 +17,7 @@ Libs\AzerothLib\AzerothLib-Store-1.0\AzerothLib-Store-1.0.lua
 
 # --- nucleo ---
 Core\Bootstrap.lua
+Core\Util.lua
 Core\Keywords.lua
 Core\Compat.lua
 Core\Diagnostics.lua

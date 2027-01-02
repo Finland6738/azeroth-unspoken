@@ -119,12 +119,12 @@ SA.log = {}                      -- ultimi passi: { id, from, to, how } per /au 
 
 local EMPTY = {}
 
-local function Now() return (time and time()) or 0 end
+local Now = NS.Util.EpochNow
 SA.Now = Now
 
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
+local IsNumber = NS.Util.IsNumber
 
-local function Clamp(v, lo, hi) return math.max(lo, math.min(hi, v)) end
+local Clamp = NS.Util.Clamp
 
 local function Has(list, value)
 	for _, v in ipairs(list or EMPTY) do

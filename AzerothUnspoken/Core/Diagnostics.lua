@@ -7,7 +7,7 @@ local MAX_ERRORS = 30
 Diagnostics.errors = {}     -- { module, message, stack, count, first, last }
 Diagnostics.trace = false   -- /au debug trace: stampa ogni evento normalizzato (solo per la sessione)
 
-local function Now() return (GetTime and GetTime()) or 0 end
+local Now = NS.Util.SessionNow
 
 function Diagnostics:Error(module, message, stack)
 	message = tostring(message)

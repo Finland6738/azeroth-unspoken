@@ -107,7 +107,7 @@ Traits.Define({ id = "role", kind = "choice", scope = "other", values = I.ROLES 
 -- i tratti del profilo dell'interlocutore, in ordine
 I.TRAITS = { "temperament", "morality", "goals", "speech", "role" }
 
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
+local IsNumber = NS.Util.IsNumber
 
 local function Str(v)
 	if type(v) ~= "string" or Compat.IsSecret(v) or v == "" then return nil end

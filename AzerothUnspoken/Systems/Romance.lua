@@ -95,11 +95,11 @@ Ro.flirtByKey = {}             -- [pack .. ":" .. id] = flirt
 Ro.session = { recent = {}, last = nil, breakup = nil }
 Ro.random = math.random        -- the random part (tests fix it)
 
-local EMPTY = {}
+local EMPTY = NS.Util.EMPTY
 
-local function Now() return (time and time()) or 0 end
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
-local function Clamp(v, lo, hi) return math.max(lo, math.min(hi, v)) end
+local Now = NS.Util.EpochNow
+local IsNumber = NS.Util.IsNumber
+local Clamp = NS.Util.Clamp
 local function SafeCall(...) return Compat.SafeCall(...) end
 
 ---------------------------------------------------------------------------

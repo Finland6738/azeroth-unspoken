@@ -13,7 +13,7 @@ local MAX_HOURS = 48      -- hourly buckets of interventions: the last one is "4
 local MAX_MEMORY = 24     -- memory samples kept
 local LOGIN_SAMPLE = 10   -- seconds after entering the world for the first memory sample
 
-local function Now() return (GetTime and GetTime()) or 0 end
+local Now = NS.Util.SessionNow
 
 ---------------------------------------------------------------------------
 -- Counters (bounded: they never grow with play time)

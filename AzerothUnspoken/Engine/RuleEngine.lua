@@ -162,7 +162,7 @@ local SUB_OPERATORS = {
 	end,
 }
 
-local EMPTY_SUB = {}
+local EMPTY_SUB = NS.Util.EMPTY
 
 MatchSub = function(when, obj, ctx, scope)
 	if type(when) ~= "table" then return false end

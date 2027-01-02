@@ -55,8 +55,8 @@ Emotion.styles = {}              -- [emotion] = { registers the narrator prefers
 Emotion.v, Emotion.t = {}, {}
 Emotion.cause = nil
 
-local function Now() return GetTime and GetTime() or 0 end
-local function IsNumber(x) return type(x) == "number" and x == x and x > -math.huge and x < math.huge end
+local Now = NS.Util.SessionNow
+local IsNumber = NS.Util.IsNumber
 
 ---@return boolean
 function Emotion:Enabled()

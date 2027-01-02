@@ -317,9 +317,7 @@ end
 local MAX_LOG = 100
 
 -- Un numero finito (non NaN, non infinito)
-local function Finite(v)
-	return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge
-end
+local Finite = NS.Util.IsNumber
 
 -- { [questID] = { ready, objDone, prog } }, il numero di missioni, quelle pronte; oppure nil se qualcosa non si legge
 -- (#166): una voce che il client non dà, nega o segna come segreta rende ignoto tutto il registro, non "zero missioni".

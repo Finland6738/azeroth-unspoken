@@ -232,23 +232,14 @@ Traits.RegisterScope("rel")   -- i tag delle frasi sulle relazioni: rel.relation
 ---------------------------------------------------------------------------
 -- Utilità
 ---------------------------------------------------------------------------
-local function Now() return (time and time()) or 0 end
+local Now = NS.Util.EpochNow
 
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
+local IsNumber = NS.Util.IsNumber
 
-local function Clamp(v, lo, hi) return math.max(lo, math.min(hi, v)) end
+local Clamp = NS.Util.Clamp
 
 -- taglia a n byte senza spezzare un carattere UTF-8
-local function Clip(s, n)
-	if type(s) ~= "string" then return nil end
-	if #s <= n then return s end
-	local cut = n
-	while cut > 0 do
-		local b = s:byte(cut + 1)
-		if b and b >= 0x80 and b < 0xC0 then cut = cut - 1 else break end
-	end
-	return s:sub(1, cut)
-end
+local Clip = NS.Util.ClipBytes
 
 -- testo libero dell'utente: senza caratteri di controllo, con gli spazi ripuliti, al massimo n byte
 local function CleanText(s, n)

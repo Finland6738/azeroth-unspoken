@@ -38,7 +38,7 @@ Engine.PUBLIC_SPEAKERS = { character = true, narrator = true }
 -- Una voce di vocabolario con un tag rigido (topic:, req:, not:) che il profilo del Character Soul esclude non si
 -- sceglie mai (#42): chi evita il sangue non sente «Sangue e tuono!» neanche dentro una frase che non ne parla.
 -- Contano solo i tag che escludono (fattore 0): quelli morbidi non cambiano il peso del vocabolario.
-local EMPTY = {}
+local EMPTY = NS.Util.EMPTY
 local function VocabExcluded(v, ctx)
 	if not NS.Traits or type(v.tags) ~= "table" or next(v.tags) == nil then return false end
 	return NS.Traits.Evaluate(v.tags, ctx.soul or EMPTY) == 0

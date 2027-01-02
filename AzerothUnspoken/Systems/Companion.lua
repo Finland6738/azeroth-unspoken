@@ -42,7 +42,7 @@ C.MAX_ACCRUE = 6         -- hours added at most in one step (a sleeping client, 
 C.LOG = 8
 
 local DAY = 86400
-local EMPTY = {}
+local EMPTY = NS.Util.EMPTY
 
 -- the data (Data/Relationships.lua, `companion`): the defaults hold when a value is missing or wrong
 C.config = {
@@ -60,9 +60,9 @@ C.config = {
 		roles = { innkeeper = true, merchant = true, trainer = true } },
 }
 
-local function Now() return (time and time()) or 0 end
-local function Clock() return (GetTime and GetTime()) or 0 end
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
+local Now = NS.Util.EpochNow
+local Clock = NS.Util.SessionNow
+local IsNumber = NS.Util.IsNumber
 local function Past(t) return math.min(t, Now()) end
 
 -- a readable name of the client, trimmed, at most NAME_LEN bytes; nil otherwise

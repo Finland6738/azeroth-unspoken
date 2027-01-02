@@ -26,7 +26,7 @@ Combat.NEAR_INDEX = 4       -- CheckInteractDistance index: 4 is the follow dist
 Combat.FRIENDLY = 5         -- UnitReaction 5 (friendly) and above is friendly, 4 neutral, below hostile
 Combat.HUMANOID_ID = 7      -- the id of "Humanoid" in UnitCreatureType's second value
 
-local function Now() return (GetTime and GetTime()) or 0 end
+local Now = NS.Util.SessionNow
 
 local function Set(list)
 	local t = {}

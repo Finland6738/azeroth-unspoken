@@ -285,9 +285,7 @@ local function Issue(pack, code, id, msg)
 end
 
 -- #436: a finite number (not NaN, not infinity)
-local function Finite(v)
-	return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge
-end
+local Finite = NS.Util.IsNumber
 Engine.Finite = Finite
 
 -- #357, #436: the weight and the cooldown of a rule, a frame or a vocabulary entry, checked the same way. A weight is a

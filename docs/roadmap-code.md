@@ -59,7 +59,7 @@ Model and effort are proposals, looked at again when a step opens.
 | | Step | What it does | Pattern | Use / risk | Model / effort |
 |---|---|---|---|---|---|
 | [x] | **CODE-1 The safety net** (2027-01-01) | Why `TestNemesis` always failed and `TestWorld.lua:499` now and then, and the two tests repaired; `Tests/compare_versions.py`, which plays the same sessions on two versions and compares them; `Tests/check_layers.py`, which counts who uses whom, the largest files and functions and the copies, with today's exceptions in a file whose numbers only go down. [What it gave](#what-code-1-gave). No file of the addon changed | characterization tests, layer check | high / low | Opus · high |
-| [ ] | **CODE-2 Common helpers** | `Core/Util.lua` with the helpers of problem 7, each file keeping a local name for speed. The two clocks get two names, one for the date and one for the session | – | medium / low | Sonnet · medium |
+| [x] | **CODE-2 Common helpers** (2027-01-02) | `Core/Util.lua` with the helpers of problem 7, each file keeping a local name for speed. The two clocks get two names, one for the date and one for the session. [What it gave](#what-code-2-gave) | – | medium / low | Sonnet · medium |
 | [ ] | **CODE-3 One gate for the notices** | One function asks whether the private narrator may speak, and shows the notice. Who calls it says whether a fight and a full-screen window count, **as today** | Facade | high / low | Opus · medium |
 | [ ] | **CODE-4 Windows listen** | The systems say "the journal changed", "the relationships changed", "the soul changed"; the windows that are interested listen, as for the settings. The engine's one call to Personality (a new culture was registered) goes the same way. Opening a window from a command stays a call | Observer | medium / low | Opus · medium |
 | [ ] | **CODE-5 Parts of the relationships** | A part (hostility, companion, romance, and those of the next steps) registers itself with what it has: start, cleaning of its data, context of the place, context of the person. The main file goes through the list in a fixed order. Each part also reads its own numbers from `Data/Relationships.lua`, so `R:RegisterData` gets shorter as the parts move. The replaced `OnInit` and the `if self.X` go away | Plug-in registry | high / medium | Opus · high |
@@ -163,6 +163,42 @@ It does not see what the windows look like (only their words and the names of th
 
 - `/au debug full` writes the address of a table (`table: 000001D1…`) for a setting repaired because it held a table. Cosmetic;
 - after going to the other language and back in the same session, `/au validate full` lists thousands of lines of the region (Orgrimmar, Durotar) as having no text. Before the change of language it lists none. The cause was not looked for.
+
+## What CODE-2 gave
+
+`Core/Util.lua` (`NS.Util`, in the `.toc` right after `Bootstrap.lua`) holds `IsNumber`, `Clamp`, `EpochNow` (the date, `time()`), `SessionNow` (the clock of the session, `GetTime()`), `ClipBytes` and `EMPTY`. The two clocks read their global at each call, as before, because the tests replace it. Each of the 19 files that changed keeps a local name (`local IsNumber = NS.Util.IsNumber`), so a call costs what it cost and the diff is one line for each copy. Public names stay: `LM.Now`, `SA.Now`, `Engine.Finite`.
+
+**What went.**
+
+| Copy | Files | How |
+|---|---|---|
+| `IsNumber` | 10 (Companion, Emotion, Hostility, Interlocutor, LivingMemory, Nemesis, NPCAlive, Relationships, Romance, StoryArcs) | One function. The two ways of writing it (`~= math.huge` and `> -math.huge`) give the same answer for every value: NaN fails `v == v`, and each infinity is on the wrong side of both forms |
+| `Finite` (the same function under another name) | 3 (PhraseRegistry, WeightedSelector, World) | `local Finite = NS.Util.IsNumber`. The `Finite` of `Probe` returns the number or nil, so it stays |
+| `Clamp` | 5 (Hostility, LivingMemory, Relationships, Romance, StoryArcs) | As written, `math.max(lo, math.min(hi, v))` |
+| `Now` as the date | 6 (Companion, Hostility, LivingMemory, Relationships, Romance, StoryArcs) | `EpochNow` |
+| `Now` as the clock of the session | 5 (Diagnostics, Probe, ProbeCombat, Profiler, Emotion) | `SessionNow` |
+| `Clock` (the clock of the session, under another name) | 3 (Companion, Hostility, Nemesis) | `SessionNow` |
+| `Clip` (cut at a byte count, whole UTF-8 characters) | 2 (LivingMemory, Relationships) | `ClipBytes`, the same body, compared by machine. The `Clip` of `ChatGateway` cuts to 255 and adds "...", so it stays |
+| `EMPTY` | 6 of 11 (TemplateRenderer, WeightedSelector, Companion, Hostility, NPCAlive, Romance), and the `EMPTY_SUB` of RuleEngine; the one of `Nemesis` was never used and is gone | `NS.Util.EMPTY` |
+
+**What stayed, and why.**
+
+- `EMPTY` in **Relationships, Interlocutor, Place and StoryArcs**. Each hands it to someone else: `ctx.relTraits`, `ctx.relFeelings` and `ctx.otherTraits` are fields of the context that every condition, and the hooks a pack may register, can reach; `Place.Traits` and `SA:Text` are returned by public functions. Nothing writes into any of them today (every use in the addon reads), but that is not proved for a pack's hook, so one shared table is not worth the risk. Because of it the shared `EMPTY` has **no** metatable that refuses a write: it would throw in the game for a write that is harmless today. CODE-5 to CODE-8 can share these four if they first give the two context fields their own empty table. `EMPTY_SET` and `EMPTY_LIST` of `PhraseRegistry` are another use (stored in the phrases, compared by identity when they are shared) and stay.
+- `InCombat`, `Trim`, `CleanText`, `CleanTags`, `Finite` of `Probe`, `Clock` of `Packs`, `Duration`, `InRange`, `Lower`, `Num` and `Str`: same name, not the same function. `Duration` (`Probe`, `Profiler`) is the one identical pair left; it is not in the list of the step.
+
+**The proof.** The whole comparison of 25 sessions and 3,076 moves: the same; the longer mode (`--long --seeds 2`, 30 sessions, 6,332 moves): the same. The Lua tests of every file that is not about content: no failure. The cost of a pick is the same instruction for instruction (`pick_kinstr` 36.313 before and after; the times 0.864 and 0.832 ms are the noise of a busy machine). The memory the addon holds after loading: 89,325.6 KB before, 89,316.5 KB after. `check_layers`: `IsNumber`, `Clamp` and both `Now` from 10, 5, 6 and 5 to 0; `EMPTY` from 11 to 4; `Relationships.lua` from 5,845 lines to 5,836, its local names unchanged (each helper is a local again).
+
+**Five mistakes made on purpose**, each played against `main`:
+
+| Mistake | Seen by |
+|---|---|
+| the two clocks swapped in `Relationships.lua` | the comparison, 22 of 25 sessions |
+| the same in `Emotion.lua` | the comparison, 9 sessions |
+| `Clamp` with the limits swapped | the comparison, 24 sessions |
+| NaN taken for a number | the comparison, one session only (`damaged`) |
+| `ClipBytes` cutting one byte short | **nothing**: not the comparison, not `TestMemory`, `TestRelations`, `TestPlayers`, `TestPromises`, `TestFavours` or `TestIdentity`. No session saves a text over its limit in a way that shows. The body was compared with both old copies by machine instead, and `Tests/TestUtil.lua`, added in review, now sees it, like a `Clamp` without its lower limit in `Util.lua` |
+
+**Swapped clocks, file by file.** The comparison sees them in Relationships, Emotion, Companion (both), Hostility (the date), LivingMemory, Romance and StoryArcs. It does **not** see them in `Diagnostics`, `Probe`, `ProbeCombat`, `Profiler` (no Lua test sees them either), nor in the `Clock` of `Hostility` and `Nemesis`. Read by eye: `Diagnostics` writes `first` and `last` and nothing reads them; `ProbeCombat`, `Profiler`, `Hostility` and `Nemesis` use their clock only against values that file wrote with the same clock; `Probe` subtracts `Profiler`'s start from its own clock once, in the text of the probe report. In all six the diff is the one line, `local Now = NS.Util.SessionNow` or `local Clock = NS.Util.SessionNow`, for the function they had.
 
 ## With the other plans
 

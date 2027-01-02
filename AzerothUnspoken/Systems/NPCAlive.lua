@@ -125,9 +125,9 @@ N.offered = {}             -- [npcID] = GetTime() dell'ultima offerta automatica
 N.log = {}                 -- transizioni dell'ultimo dialogo: { stato, motivo }
 N.seq = 0
 
-local EMPTY = {}
+local EMPTY = NS.Util.EMPTY
 
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
+local IsNumber = NS.Util.IsNumber
 
 local function Cfg() return NS.db and NS.db.npcAlive or EMPTY end
 

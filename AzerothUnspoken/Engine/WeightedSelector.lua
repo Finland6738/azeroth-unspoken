@@ -9,10 +9,10 @@ local ID, SHAPE, WHEN, STYLES, TAGS, THEME, MOTIFS, IMPURE = R.id, R.shape, R.wh
 local TX, TEXT_SPAN = Engine.TX, Engine.TEXT_SPAN
 
 local function Mem() return NS.cdb.memory end
-local EMPTY = {}
+local EMPTY = NS.Util.EMPTY
 local find = string.find
 
-local function Finite(n) return type(n) == "number" and n == n and n ~= math.huge and n ~= -math.huge end
+local Finite = NS.Util.IsNumber
 
 Engine.RECENT_MAX = 200   -- tetto di una lista di recenti caricata dal file (Remember ne tiene molte meno)
 Engine.COUNT_MAX = 1e6    -- tetto di un contatore di usi caricato dal file: un valore enorme non blocca una frase per sempre (#156)

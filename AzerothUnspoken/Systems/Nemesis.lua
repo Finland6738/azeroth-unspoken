@@ -44,10 +44,9 @@ N.config = {
 	song = "nemesis_song",           -- the event of the songs of a fall (the verses pack)
 }
 
-local EMPTY = {}
 
-local function Clock() return (GetTime and GetTime()) or 0 end
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
+local Clock = NS.Util.SessionNow
+local IsNumber = NS.Util.IsNumber
 
 -- a readable name of the client, trimmed, at most NAME_LEN bytes; nil otherwise
 local function Text(s)

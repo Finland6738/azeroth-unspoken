@@ -14,7 +14,7 @@ local AVAILABLE, MISSING, RESTRICTED = Compat.AVAILABLE, Compat.MISSING, Compat.
 local MAX_SAMPLES = 6     -- distinct samples kept per event
 local MAX_PAYLOAD = 4     -- payload values shown per event
 
-local function Now() return (GetTime and GetTime()) or 0 end
+local Now = NS.Util.SessionNow
 
 ---------------------------------------------------------------------------
 -- Showing values without personal data

@@ -3,25 +3,21 @@
 		"Systems/Relationships.lua": 21
 	},
 	"copies": {
-		"Clamp": 5,
-		"EMPTY": 11,
-		"IsNumber": 10,
-		"Now (the clock of the session)": 5,
-		"Now (the date)": 6
+		"EMPTY": 4
 	},
 	"files": {
 		"Core/Config.lua": 912,
 		"Core/Packs.lua": 1733,
-		"Engine/PhraseRegistry.lua": 2145,
+		"Engine/PhraseRegistry.lua": 2143,
 		"Engine/RuleEngine.lua": 985,
 		"Engine/Validator.lua": 1888,
 		"Engine/WeightedSelector.lua": 1670,
 		"Systems/Companion.lua": 937,
 		"Systems/Interlocutor.lua": 921,
-		"Systems/LivingMemory.lua": 1388,
+		"Systems/LivingMemory.lua": 1373,
 		"Systems/NPCAlive.lua": 999,
 		"Systems/Personality.lua": 921,
-		"Systems/Relationships.lua": 5845,
+		"Systems/Relationships.lua": 5836,
 		"Systems/Romance.lua": 1624,
 		"Systems/StoryArcs.lua": 1695
 	},

@@ -29,14 +29,14 @@ H.MAX_SIGNALS = 16      -- recent blows kept to find who struck first
 H.MAX_PLATES = 60       -- nameplate tokens looked at for witnesses ("nameplate1".."nameplate60")
 R.HOST_KINDS = { betrayal = true, neutral = true, host = true }   -- the rows of `hostility.word`
 
-local EMPTY = {}
+local EMPTY = NS.Util.EMPTY
 local DAY = 86400
 local NOT_A_BLOW = { HEAL = true, ENERGIZE = true }
 
-local function Now() return (time and time()) or 0 end
-local function Clock() return (GetTime and GetTime()) or 0 end
-local function IsNumber(v) return type(v) == "number" and v == v and v ~= math.huge and v ~= -math.huge end
-local function Clamp(v, lo, hi) return math.max(lo, math.min(hi, v)) end
+local Now = NS.Util.EpochNow
+local Clock = NS.Util.SessionNow
+local IsNumber = NS.Util.IsNumber
+local Clamp = NS.Util.Clamp
 local function Past(t) return math.min(t, Now()) end
 local function Counter(n) return math.min(math.max(0, math.floor(n)), R.COUNTER_MAX) end
 
