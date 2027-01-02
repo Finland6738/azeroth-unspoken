@@ -1,6 +1,6 @@
 # The refactor of the inner code
 
-***Planned, not started: the owner opens it.*** Written on 2027-01-01 against `main` at `1dc77d7`, at the owner's request. It is a proposal: it comes from reading and measuring the code on the computer. Nothing was changed and nothing was tried in the game.
+***Open: CODE-1 is done, the other steps are not started.*** Written on 2027-01-01 against `main` at `1dc77d7`, at the owner's request. It is a proposal: it comes from reading and measuring the code on the computer. Nothing was tried in the game. What CODE-1 measured again is in [its own section](#what-code-1-gave), with the corrections to the numbers below.
 
 **Goal:** the code of `Core/`, `Engine/` and `Systems/` is easier to read, to test and to extend, and the player notices nothing. The interface is not here: it has [its own plan, with azeroth-kit](roadmap-kit.md).
 
@@ -58,7 +58,7 @@ Model and effort are proposals, looked at again when a step opens.
 
 | | Step | What it does | Pattern | Use / risk | Model / effort |
 |---|---|---|---|---|---|
-| [ ] | **CODE-1 The safety net** | First, why `TestNemesis` always fails and `TestWorld.lua:499` now and then: without tests that pass there is nothing to lean on. Then a tool that plays the same sessions, with the same seed, on two versions of the code and compares the lines said, the saved files and the output of the commands (it can start from `Tests/trace_picks.py`). Then a check that lists who may use whom among the folders, and the largest file and function; today's exceptions are written in it and may only go down. No file of the addon changes | characterization tests, layer check | high / low | Opus · high |
+| [x] | **CODE-1 The safety net** (2027-01-01) | Why `TestNemesis` always failed and `TestWorld.lua:499` now and then, and the two tests repaired; `Tests/compare_versions.py`, which plays the same sessions on two versions and compares them; `Tests/check_layers.py`, which counts who uses whom, the largest files and functions and the copies, with today's exceptions in a file whose numbers only go down. [What it gave](#what-code-1-gave). No file of the addon changed | characterization tests, layer check | high / low | Opus · high |
 | [ ] | **CODE-2 Common helpers** | `Core/Util.lua` with the helpers of problem 7, each file keeping a local name for speed. The two clocks get two names, one for the date and one for the session | – | medium / low | Sonnet · medium |
 | [ ] | **CODE-3 One gate for the notices** | One function asks whether the private narrator may speak, and shows the notice. Who calls it says whether a fight and a full-screen window count, **as today** | Facade | high / low | Opus · medium |
 | [ ] | **CODE-4 Windows listen** | The systems say "the journal changed", "the relationships changed", "the soul changed"; the windows that are interested listen, as for the settings. The engine's one call to Personality (a new culture was registered) goes the same way. Opening a window from a command stays a call | Observer | medium / low | Opus · medium |
@@ -68,11 +68,101 @@ Model and effort are proposals, looked at again when a step opens.
 | [ ] | **CODE-8 Relationships, the data** | Shape, cleaning, migration and conversion of names in one file that touches nothing else. What is left in the main file: axes, labels, records, the context and the weight. It is the riskiest step, so it comes when the others have proved the net | Repository | high / **high** | Opus · high |
 | [ ] | **CODE-9 The validator as a list of checks** | `Validator:Run` becomes a loop over small named checks. The systems register the checks that are about them, and the engine stops naming them; `RuleEngine` gets its three closed lists the same way. Same messages, same order | Chain of checks, dependency inversion | medium / medium | Opus · high |
 
-**What it gives at the end:** no file of the relationships above about 900 lines, no function above about 150 but the pick of a line, one gate for the notices, no system that calls a window to refresh it, an engine that names no system. These are aims, not measures: each step writes what it really got.
+**What the nine steps give at the end:** no file of the relationships above about 900 lines, no function above about 150 but the pick of a line, one gate for the notices, no system that calls a window to refresh it, an engine that names no system. These are aims, not measures: each step writes what it really got.
 
 **Why the large file can be cut.** Of its 120 local names at the top of the file, 69 are used only in their own section. 43 are used in more than one, and the most used of these are the module itself and the helpers that CODE-2 moves out (`IsNumber`, `Now`, `EMPTY`, `Clamp`). About thirty are left, most of them used by two or three sections: they become the small private interface between the parts.
 
 **Order.** 1 first, always. 2, 3 and 4 are small and independent. 5 before 6, 7 and 8. 9 can be done at any time after 1. If only some are wanted, the best for their cost are **1, 3, 5 and 6**.
+
+## What CODE-1 gave
+
+**The two tests.** The addon was right and the tests were wrong. Both looked for a name (the nemesis, the inn) in the one line that came out, picked at random. Since wave W15 ([#273](https://github.com/Finland6738/azeroth-unspoken/pull/273)) some good lines leave the name out: 5 of the 16 that can open the story of a nemesis never say it, and 15 of the 77 that can greet that inn. So the test passed or failed by luck. The random numbers belong to the process, not to the test, so the luck depended on the tests run before. With the seed set before the scene, the test of the nemesis passed with 45 seeds of 80 and that of the inn with 43. Now `T.names` (in `Tests/MockWoWAPI.lua`) checks the line that came out against the variant picked, then **every** variant with the placeholder that could have come out there, in both languages. It is stricter than before and needs no luck. Three places of `TestCompanion` had the same weakness and use it too.
+
+**The comparison** (`Tests/compare_versions.py`; how to use it is in [CONTRIBUTING](../CONTRIBUTING.md#6-tests)). Twenty-five sessions with 3,076 moves: two factions, two languages, new characters, several characters of one account, saved files of old releases, damaged ones, ones over every limit and ones of a newer version, and packs wrong on purpose. Nothing is left to chance: the seed, the clock and the order of `pairs` are the tool's own, and the working copy against its own commit gives no difference, run after run. Five more sessions are in the longer mode (`--long`). One comparison costs about 120 seconds of processor time for each version, in two processes; the record of a commit is kept, so the next comparisons with it play only the working copy.
+
+**For CODE-3, the gates of the narrator.** Four sessions (`gates-*`) make each notice fall due in every state a gate may ask about: free, in a fight, under a full screen (a cinematic, a scene, and the two frames of `INVASIVE_FRAMES`, `CinematicFrame` and `MovieFrame`), paused, at intensity 0, with the private narrator off. What the seven copies do today, seen in the records:
+
+| Copy | What it says | In a cinematic | In a fight | Paused, intensity 0, narrator off |
+|---|---|---|---|---|
+| Companion | laments, letters | **said** | **said** | lost |
+| Nemesis | the song of a fall | **said** | waits for the end | lost |
+| Romance | jealousy, the end | lost | lost | lost |
+| StoryArcs | a story waits, a choice to make | lost | lost | lost |
+| Relationships, level | a new level | lost | held, said after it | lost |
+| Relationships, vow | the private vow | lost (the journal keeps it) | lost (the journal keeps it) | lost (the journal keeps it) |
+| Relationships, `NarratorFree` | promises, favours, nicknames | lost; a favour is not asked | lost; a favour is not asked | lost; a favour is not asked |
+
+**For CODE-4, the redraws.** `redraws` and `redraws-stories` change each thing with its window open and read the words after it, then again with the window closed.
+
+**For CODE-7, what is allowed only so often.** `allowances` goes over each limit: four notices of a level in a session, three held in a fight and one for each person, two favours asked in a session and three open. It also turns off the switches of the levels, the nicknames and the eternal grudge; `switched-off` does it for the others.
+
+**The proof.** One change at a time in a copy of the addon: every question taken from a gate or added to it, every one of the 16 redraws taken away, 33 conditions of what CODE-5 to CODE-9 move, and the sixteen changes of the first round. All are found but these, where nothing can be seen:
+
+- a fight asked by the gate of the **level notice** or by the one of **Nemesis**: who calls them already waits for the end of the fight, so the gate never runs in one;
+- the redraw after `/au stories on` and `off`, one of the nine places that share the one redraw of `StoryArcs`: no word of the page says whether the stories are on. The shared redraw and the other eight are found;
+- a question asked in two places, with only one of them taken away: the setting `npcAuto` in `R:Hostility`, the switch and the quota of the level notices, the switch of the nicknames. For the last three, both taken away together are found.
+
+`--coverage` counts the functions entered and the conditions (each part of an `and`, an `or`, a `not`, an `if`) that were both true and false in some session:
+
+| File | Functions entered | Conditions both true and false |
+|---|---|---|
+| `Systems/Relationships.lua` | 342 of 345 | 885 of 2,050 |
+| `Systems/Hostility.lua` | 61 of 61 | 144 of 339 |
+| `Systems/Companion.lua` | 77 of 79 | 121 of 316 |
+| `Systems/Romance.lua` | 94 of 97 | 253 of 603 |
+| `Systems/Nemesis.lua` | 37 of 38 | 38 of 152 |
+| `Systems/StoryArcs.lua` | 112 of 115 | 271 of 682 |
+| `Systems/LivingMemory.lua` | 81 of 83 | 175 of 494 |
+| `Systems/Personality.lua` | 37 of 43 | 74 of 240 |
+| `Systems/Emotion.lua` | 20 of 21 | 48 of 122 |
+| `Engine/Validator.lua` | 54 of 54 | 331 of 556 |
+| `Engine/RuleEngine.lua` | 116 of 116 | 178 of 313 |
+| **in all** | **1,031 of 1,052** | **2,518 of 5,867** |
+
+A function entered is not a function tried in every case, and a condition is the measure of it. Of the 3,349 conditions that were always the same, most are guards against what cannot come (a value of the wrong type after the cleaning, a number of the addon's own data out of range, a part of the addon not loaded, something the client hides). `--conditions` lists them all: **read the lines of the piece that moves before moving it.** What is left and is not a guard:
+
+- **CODE-6**: a player seen by proximity with the consent for other people's Total RP 3 profiles, or just after the option goes off; a GUID that changes too often to be trusted; "do not ask again" answered to a question about an identity; the commands of the shared list with the sharing off, that list over its limit or written by a newer version;
+- **CODE-7**: a promise made to one person and handed in to **another**; a city that recalls a broken oath when the notice cannot be shown; a favour when none fits, or to rest in a place without a name; a vow whose person is excluded from romance or no longer fits the label;
+- **the parts that CODE-5 registers**: in the companion, more griefs than a session allows, a pet's death on a flight path; in the romance, two flirts within the same hours, more flirts than a talk allows, refusals in a row, a beloved not close enough to be jealous; in the nemesis, one killed by the pet, one met again after the pause;
+- **CODE-9**: verses over the reading limit when recalled, a stanza out of its metre, a brace left open, and the last ranges of UTF-8;
+- **not moved by any step**: stories in a raid or a battleground and a line owed for too long, the journal with only its memories erased, and most of the ironic soul.
+
+The 21 functions never entered:
+
+- **nobody calls it in the addon**: `R.ForgetOwnRealm`, `R:AdjustAxis`, `R:ShareArmed` (the three left of the relationships), `Personality:IsNeutral`, `Personality:ExcludedBy`, `SA:State`, which only the tests use, and `Ro:Status`, which not even a test calls. To remove, or to give a caller, apart from the refactor;
+- **they report data written wrong inside the addon** (a flirt, an emotion): `TestRomance` and `TestEmotion` look at those;
+- **guards of events that only the addon starts**: the lament, the song of the nemesis, the inner voice of a romance;
+- **moments not played**: the journal's words for the bond of a pet, more memories or more waiting stories than are kept, a journal and a soul of the very first shape, the old consent of Total RP 3, an ironic soul, the conditions `soul` and `arcDone`.
+
+It does not see what the windows look like (only their words and the names of their icons), the sounds, the time and the memory: the benches do that. It plays the simulated client, not the game. And since it puts `pairs` in order, a change that only moves the order of a `pairs` loop is not seen: read those by eye.
+
+**The check of the layers** (`Tests/check_layers.py`, in both suites, 4 seconds). Its first numbers, in `Tests/layer_exceptions.json`:
+
+| What | Today | Step that lowers it |
+|---|---|---|
+| names of a folder above, in `Core` | 87 in 10 files, 46 of them `Packs.lua` naming the engine | – |
+| names of a folder above, in `Engine` | 37 in 5 files | 4, 9 |
+| names of the interface, in `Systems` and `Integration` | 113 in 12 files | 3, 4 |
+| a system that redraws a window | 16 | 4 |
+| a function of a module replaced by another file | 1 (`R.OnInit`) | 5 |
+| "is this part there?" in `Relationships.lua` | 21 | 5 |
+| files above 900 lines | 14, the largest 5,845 | 5 to 9 |
+| functions above 150 lines | 4: 757, 260, 216, 186 | 5, 6, 9 |
+| copies of `IsNumber`, `EMPTY`, `Clamp` | 10, 11, 5 | 2 |
+| `Now` as the date, as the clock of the session | 6, 5 | 2 |
+| copies of the narrator's gate | 7 | 3 |
+
+**Corrections to the table of the problems.** The measures were right but for these:
+
+- problem 2: the main file asks "is this part there?" **21** times, not sixteen;
+- problem 4: the engine names the systems in **five** files, not three. `NarrativeDirector.lua` and `Pacing.lua` read the chances, the cooldowns and the exceptional events of `Systems/Triggers.lua`. CODE-9 does not plan for them;
+- problem 5: the copy of the **level notice** does not look at a fight either, and there it is meant: its caller holds the notice until the fight is over. CODE-3 must keep it. The songs of a nemesis are like it: who sings them waits for the end of the fight;
+- problem 6: two more calls, `Narrator:Refresh`, in `Director.lua` and `ChatGateway.lua`.
+
+**Found on the way, to fix apart** (seen in the simulated client only):
+
+- `/au debug full` writes the address of a table (`table: 000001D1…`) for a setting repaired because it held a table. Cosmetic;
+- after going to the other language and back in the same session, `/au validate full` lists thousands of lines of the region (Orgrimmar, Durotar) as having no text. Before the change of language it lists none. The cause was not looked for.
 
 ## With the other plans
 

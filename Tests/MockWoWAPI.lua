@@ -1195,6 +1195,48 @@ function T.run(name, fn)
 	end
 	T.current = nil
 end
+-- CODE-1: does what the player reads name its subject? The line is picked at random, and a line (or one of its variants) may
+-- leave the name out: to look for the name in the one line that came out is a matter of luck. T.names plays the scene, checks the
+-- line that came out against the variant picked, and then every other variant that could have come out there, said or as an emote, in both languages: the
+-- ones with the placeholder must say the name, and there must be some.
+--   T.names(NS, event, "{other}", "Grimtusk", function() ... end, what) -> the record of the line picked
+function T.names(NS, event, token, name, scene, what)
+	local E = NS.Engine
+	local pick, rec, ctx = E.PickEntry, nil, nil
+	E.PickEntry = function(self, ev, c, f, composite)
+		local r = pick(self, ev, c, f, composite)
+		if r and ev == event then rec, ctx = r, c end
+		return r
+	end
+	local ok, err = pcall(scene)
+	E.PickEntry = pick
+	if not ok then error(err, 0) end
+	T.ok(rec ~= nil, what .. ": a line of " .. event .. " was picked")
+	if not rec then return nil end
+	local shown
+	for _, h in ipairs(NS.Narrator.history) do shown = shown or h.text:find(rec.text, 1, true) ~= nil end
+	T.ok(shown, what .. ": the line picked is the one shown: " .. rec.text)
+	local variants = E.byId[rec.id].text[NS:TextLang()]
+	local picked = variants and variants[rec.variant]
+	T.ok(picked == nil or not E.VariantText(picked):find(token, 1, true) or rec.text:find(name, 1, true) ~= nil, what .. ": the line picked says the name: " .. rec.text)
+	for _, lang in ipairs({ "en", "it" }) do
+		local n, wrong = 0, {}
+		for _, r in ipairs(E:Eligible(E.byEvent[event], lang, ctx, nil, time())) do
+			local p = E.Rule(r)
+			for i, v in ipairs(p.text[lang] or {}) do
+				local text = E.VariantText(v)
+				if text:find(token, 1, true) then
+					n = n + 1
+					local out = E:Render(text, lang, ctx)
+					if not (out and out:find(name, 1, true)) then table.insert(wrong, p.id .. "#" .. i .. ": " .. tostring(out)) end
+				end
+			end
+		end
+		T.ok(n > 0, ("%s: lines with %s could come out (%s)"):format(what, token, lang))
+		T.ok(#wrong == 0, ("%s: %d of %d lines do not say the name (%s): %s"):format(what, #wrong, n, lang, tostring(wrong[1])))
+	end
+	return rec
+end
 function T.sentContains(text)
 	for _, s in ipairs(SENT) do
 		if s:find(text, 1, true) then return true end

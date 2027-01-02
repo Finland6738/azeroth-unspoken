@@ -1,0 +1,86 @@
+{
+	"asked": {
+		"Systems/Relationships.lua": 21
+	},
+	"copies": {
+		"Clamp": 5,
+		"EMPTY": 11,
+		"IsNumber": 10,
+		"Now (the clock of the session)": 5,
+		"Now (the date)": 6
+	},
+	"files": {
+		"Core/Config.lua": 912,
+		"Core/Packs.lua": 1733,
+		"Engine/PhraseRegistry.lua": 2145,
+		"Engine/RuleEngine.lua": 985,
+		"Engine/Validator.lua": 1888,
+		"Engine/WeightedSelector.lua": 1670,
+		"Systems/Companion.lua": 937,
+		"Systems/Interlocutor.lua": 921,
+		"Systems/LivingMemory.lua": 1388,
+		"Systems/NPCAlive.lua": 999,
+		"Systems/Personality.lua": 921,
+		"Systems/Relationships.lua": 5845,
+		"Systems/Romance.lua": 1624,
+		"Systems/StoryArcs.lua": 1695
+	},
+	"functions": {
+		"Engine/Validator.lua Validator:Run": 757,
+		"Engine/WeightedSelector.lua Engine:PickOwn": 186,
+		"Systems/Relationships.lua R:Command": 216,
+		"Systems/Relationships.lua R:RegisterData": 260
+	},
+	"gate": {
+		"Systems/Companion.lua": 1,
+		"Systems/Nemesis.lua": 1,
+		"Systems/Relationships.lua": 3,
+		"Systems/Romance.lua": 1,
+		"Systems/StoryArcs.lua": 1
+	},
+	"layers": {
+		"Core/Compat.lua -> Integration": 2,
+		"Core/Config.lua -> Engine": 1,
+		"Core/Config.lua -> Systems": 4,
+		"Core/Consent.lua -> UI": 5,
+		"Core/ContextResolver.lua -> Integration": 1,
+		"Core/Diagnostics.lua -> Engine": 3,
+		"Core/Diagnostics.lua -> Integration": 2,
+		"Core/Diagnostics.lua -> Systems": 11,
+		"Core/Packs.lua -> Engine": 46,
+		"Core/Packs.lua -> Systems": 3,
+		"Core/Probe.lua -> UI": 2,
+		"Core/ProbeCombat.lua -> Systems": 3,
+		"Core/Profiler.lua -> Engine": 1,
+		"Core/Profiler.lua -> UI": 2,
+		"Core/SourceCodec.lua -> Engine": 1,
+		"Engine/NarrativeDirector.lua -> Systems": 5,
+		"Engine/Pacing.lua -> Systems": 2,
+		"Engine/PhraseRegistry.lua -> Systems": 3,
+		"Engine/RuleEngine.lua -> Systems": 10,
+		"Engine/Validator.lua -> Systems": 17,
+		"Integration/ChatGateway.lua -> UI": 29,
+		"Systems/Bard.lua -> UI": 2,
+		"Systems/Companion.lua -> UI": 3,
+		"Systems/Director.lua -> UI": 11,
+		"Systems/LivingMemory.lua -> UI": 20,
+		"Systems/NPCAlive.lua -> UI": 2,
+		"Systems/Nemesis.lua -> UI": 3,
+		"Systems/Personality.lua -> UI": 9,
+		"Systems/Relationships.lua -> UI": 18,
+		"Systems/Romance.lua -> UI": 7,
+		"Systems/Songbook.lua -> UI": 2,
+		"Systems/StoryArcs.lua -> UI": 7
+	},
+	"refresh": {
+		"Integration/ChatGateway.lua": 1,
+		"Systems/Director.lua": 1,
+		"Systems/LivingMemory.lua": 8,
+		"Systems/Personality.lua": 3,
+		"Systems/Relationships.lua": 2,
+		"Systems/StoryArcs.lua": 1
+	},
+	"replaced": {
+		"Relationships.OnInit": 1
+	}
+}

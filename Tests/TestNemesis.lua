@@ -265,10 +265,8 @@ T.run("an elite that kills the character becomes a nemesis", function()
 	T.ok(LM:HasFlag("arc_nemesis_marked"), "the arc's flag")
 	-- the line waits for the character to be alive
 	T.eq(Spoken("arc_open"), 0, "dead: silent")
-	Revive()
+	T.names(NS, "arc_open", "{other}", "Grimtusk", Revive, "the opening line")
 	T.eq(Spoken("arc_open"), 1, "alive: the opening line")
-	local h = Narrator.history[#Narrator.history]
-	T.ok(h and h.text:find("Grimtusk", 1, true), "the line names it: " .. tostring(h and h.text))
 	T.eq(ChatSent(), nil, "nothing in chat")
 	-- the death after the end of the fight still belongs to it (ADR 0035: linger)
 	KilledBy(Mob(70002, { cls = "rare" }), { late = true })
@@ -411,13 +409,13 @@ T.run("meeting a nemesis again: a line, not too often", function()
 	P.target = nil
 	FIRE("PLAYER_TARGET_CHANGED")
 	ADVANCE(1)
-	P.target = t
-	FIRE("PLAYER_TARGET_CHANGED")
-	ADVANCE(2)
+	T.names(NS, "nemesis_meet", "{other}", "Gravemaw", function()
+		P.target = t
+		FIRE("PLAYER_TARGET_CHANGED")
+		ADVANCE(2)
+	end, "the nemesis met again")
 	T.eq(Offered("nemesis_meet"), 1, "met again: a line offered")
 	T.eq(Spoken("nemesis_meet"), 1, "and spoken")
-	local h = Narrator.history[#Narrator.history]
-	T.ok(h and h.text:find("Gravemaw", 1, true), "it names the nemesis: " .. tostring(h and h.text))
 	P.target = nil
 	FIRE("PLAYER_TARGET_CHANGED")
 	ADVANCE(5)

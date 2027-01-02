@@ -43,7 +43,7 @@ The documentation describes only what exists on `main` or is planned in [ROADMAP
 | [REFERENCES.md](REFERENCES.md) | technical sources for WoW Forever and the API dump |
 | [../ROADMAP.md](../ROADMAP.md) | the plan to 1.0 (milestones, steps, releases), the decisions in force and the working rules |
 | [roadmap-kit.md](roadmap-kit.md) | the plan of the refactor with azeroth-kit, **planned, not started**: what becomes of each part of the interface and of the tools, the steps, what the player keeps, what the owner decided |
-| [roadmap-code.md](roadmap-code.md) | the plan of the refactor of the inner code, **planned, not started**: what is good, what is wrong, with the measures, and nine steps with the same behaviour |
+| [roadmap-code.md](roadmap-code.md) | the plan of the refactor of the inner code, **CODE-1 done, the rest not started**: what is good, what is wrong, with the measures, nine steps with the same behaviour, and what the first one gave |
 | [roadmap-history.md](roadmap-history.md) | the log of the steps already done, moved out of the roadmap (S1-S12, UI-ECO, the emote wheel, the active romance, LANG, the content waves) |
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) | working rules, tests, Lua and EmmyLua style, git |
 

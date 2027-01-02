@@ -45,7 +45,7 @@ def run_file(lua, path, name, *args):
 
 
 def load_addon(saved_global=None, saved_char=None, with_example=True, epoch=None, zone=None, packs="all", own=None,
-               client_locale=None):
+               client_locale=None, before=None):
     """Runtime nuovo: finta API, file nell'ordine del .toc con (ADDON, NS), ADDON_LOADED.
     saved_global/saved_char: SavedVariables come testo Lua (/reload: vedi SERIALIZE nel mock);
     epoch: ora del client (secondi), zone: zona in cui il personaggio entra nel mondo.
@@ -54,7 +54,8 @@ def load_addon(saved_global=None, saved_char=None, with_example=True, epoch=None
     Core/Packs.lua like in the client; "none" = folders not installed.
     client_locale: None = an English client; a code such as "deDE" or "itIT" makes GetLocale answer it (#484).
     own: None = every line of every class and race (a development install); (class, race) = the character, e.g.
-    ("MAGE", "Human"): only its lines are registered, as in the client (C0f, ADR 0053)."""
+    ("MAGE", "Human"): only its lines are registered, as in the client (C0f, ADR 0053).
+    before: a function(lua) called when the simulated client is ready and no file of the addon has run yet."""
     lua = lua51.LuaRuntime(unpack_returned_tuples=True)
     lua.execute(open(os.path.join(HERE, "MockWoWAPI.lua"), encoding="utf-8").read())
     if client_locale is not None:
@@ -69,6 +70,8 @@ def load_addon(saved_global=None, saved_char=None, with_example=True, epoch=None
         lua.execute("AzerothUnspokenDB = " + saved_global)
     if saved_char is not None:
         lua.execute("AzerothUnspokenCharacterDB = " + saved_char)
+    if before is not None:
+        before(lua)
     ns = lua.table()
     for f in toc_files(ADDON, ADDON_NAME):
         run_file(lua, os.path.join(ADDON, f.replace("\\", "/")), f, ADDON_NAME, ns)

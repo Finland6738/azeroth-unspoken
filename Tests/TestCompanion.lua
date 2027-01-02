@@ -310,12 +310,13 @@ end)
 T.run("companion: a warlock's demon; it keeps its own record", function()
 	Fresh()
 	P.class = "WARLOCK"
-	Call({ name = "Zhaldrix", guid = DEMON_GUID, family = "Imp" })
+	NS.db.chance.pet_call = 100      -- always said: here the words count, not the chance
+	T.names(NS, "pet_call", "{pet}", "Zhaldrix", function() Call({ name = "Zhaldrix", guid = DEMON_GUID, family = "Imp" }) end, "the demon called")
 	local _, rec = next(R:Data().pets)
 	T.eq(rec.kind, "demon", "a demon")
 	T.eq(C:Happiness(), nil, "a demon has no happiness")
+	NS.db.chance.pet_call = nil
 	T.eq(Offered("pet_call"), 1, "a call line")
-	if Spoken("pet_call") == 1 then T.ok(Said("Zhaldrix") ~= nil, "it names the demon") end
 end)
 
 T.run("companion: the bond grows with the hours together; a new stage speaks, a memorable one is written down", function()
@@ -401,11 +402,12 @@ T.run("grief: the pet's death is mourned once, after the fight, with a journal l
 	ADVANCE(2)
 	T.eq(#C.pending, 1, "the same death once")
 	P.combat = false
-	FIRE("PLAYER_REGEN_ENABLED")
-	ADVANCE(2)
+	T.names(NS, "pet_grief", "{pet}", "Fang", function()
+		FIRE("PLAYER_REGEN_ENABLED")
+		ADVANCE(2)
+	end, "the pet mourned")
 	T.eq(Offered("pet_grief"), 1, "after the fight: the grief")
 	T.eq(Spoken("pet_grief"), 1, "spoken")
-	T.ok(Said("Fang") ~= nil, "it names the pet")
 	T.eq(C:Pet(id).deaths, 1, "a death counted")
 	local e = Entries("grief_pet")
 	T.eq(#e, 1, "a journal line")
@@ -448,11 +450,12 @@ T.run("grief: an NPC the character was close to, found dead, once in a while; ne
 	Fresh()
 	local rec = Npc(4001, "Bartleby", "friend", 0, "innkeeper")
 	P.target = { name = "Bartleby", guid = Guid(4001), dead = true }
-	FIRE("PLAYER_TARGET_CHANGED")
-	ADVANCE(2)
+	T.names(NS, "npc_grief", "{other}", "Bartleby", function()
+		FIRE("PLAYER_TARGET_CHANGED")
+		ADVANCE(2)
+	end, "the NPC mourned")
 	T.eq(Offered("npc_grief"), 1, "mourned")
 	T.eq(Spoken("npc_grief"), 1, "spoken")
-	T.ok(Said("Bartleby") ~= nil, "it names the NPC")
 	T.ok(rec.mourned and time() - rec.mourned <= 3, "the time is kept")
 	local e = Entries("grief_npc")
 	T.eq(#e, 1, "a journal page")

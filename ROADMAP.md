@@ -170,8 +170,11 @@ The content target of old step S11 (1,000 intentions) is already exceeded by the
 
 ## The refactor of the inner code
 
-*Planned, not started: the owner opens it.* Nine steps, CODE-1 to CODE-9, in [docs/roadmap-code.md](docs/roadmap-code.md): `Core/`, `Engine/` and `Systems/` only, with the same behaviour and the same saved data. It can be done while the kit waits
+*Open.* Nine steps, CODE-1 to CODE-9, in [docs/roadmap-code.md](docs/roadmap-code.md): `Core/`, `Engine/` and `Systems/` only, with the same behaviour and the same saved data. It can be done while the kit waits
 for Threatwarden and Accord, one step at a time, and it has no release of its own.
+
+- [x] **CODE-1, the safety net** (2027-01-01): the two failing tests repaired, a tool that compares two versions, a check of layers and sizes. Nothing changes in the addon.
+- [ ] **CODE-2 to CODE-9**: not started.
 
 ## The port to azeroth-lib
 
@@ -198,8 +201,8 @@ Read again on 2027-01-01, with the library at `v1.0.0`: **nothing has to be done
 | *Client* for the names of players (`SavedName`, `ShownName`) | small to medium, medium: they are the keys of saved people | not proposed: 15 of 24 written forms give the same saved name, every normal one among them, and our own code would stay for the others |
 | *Timers*, *Safe*, *Bus*, *Report*, *Comm* | – | no: [ADR 0069](docs/adr/0069-the-port-to-azeroth-lib-takes-jobs-and-store-only.md) says why |
 
-The next refactor is the interface kit, in its own turn after Threatwarden and Accord. Then, in this order: the next wave, the whole suite once with the code finished, and its release, 0.4.0 for W40, which waits for the library and the kit (owner, 2027-01-01). Before that suite two tests must be looked at, because they failed before the port too:
-`TestNemesis` always and `TestWorld.lua:499` now and then; the cause is not known.
+The next refactor is the interface kit, in its own turn after Threatwarden and Accord. Then, in this order: the next wave, the whole suite once with the code finished, and its release, 0.4.0 for W40, which waits for the library and the kit (owner, 2027-01-01). The two tests that failed before the port too, `TestNemesis` always and
+`TestWorld.lua:499` now and then, are repaired (CODE-1): the tests were wrong, not the addon ([why](docs/roadmap-code.md#what-code-1-gave)).
 
 ## Decisions already taken
 

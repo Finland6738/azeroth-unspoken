@@ -493,10 +493,9 @@ T.run("landmark: by name, by distance, and the landmark event", function()
 	Reset()
 	NS:RegisterLandmarks({ { id = "test.inn", zone = "Mulgore", subzone = "The Test Inn", tags = { "inn" } } })
 	P.zone = "Mulgore"
-	EnterSubzone("The Test Inn")
+	T.names(NS, "landmark", "{landmark}", "The Test Inn", function() EnterSubzone("The Test Inn") end, "{landmark} is the name the client gives")
 	T.eq(Result("landmark"), "spoken", "the landmark event, not subzone_enter")
 	T.ok(not Offered("subzone_enter"), "one event for the moment")
-	T.ok(LastText():find("The Test Inn", 1, true), "{landmark} is the name the client gives: " .. LastText())
 	World.landmarks["test.inn"], World.bySubzone["the test inn"] = nil, nil
 	Reset()
 	P.zone = "Elwynn Forest"

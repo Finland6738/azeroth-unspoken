@@ -6,7 +6,8 @@ It runs what a code or documentation change can break, in minutes:
   * every Lua test file of Tests/ except the ones that read the whole content database (harness.CONTENT_LUA_TESTS);
   * the API check against the Forever dump (skipped with a warning when the dump is not there; AU_REQUIRE_API=1 makes
     that a failure, as in CI), the documentation, wiki, link, locale, theme, mockup, privacy, workflow and packaging
-    checks, and the consistency of versions, numbers and the SavedVariables of releases (Tests/check_consistency.py).
+    checks, the consistency of versions, numbers and the SavedVariables of releases (Tests/check_consistency.py), and the
+    layers and sizes of the code (Tests/check_layers.py).
 It does not replace Tests/run_tests.py: the whole suite (content counts, the validator, the benchmarks, the archive)
 still runs before a content wave or a release. No workflow runs either suite (ADR 0022).
 """
@@ -36,6 +37,7 @@ SCRIPTS = (
     ("check_mockups.py", []),
     ("check_package.py", []),
     ("check_consistency.py", [ADDON]),
+    ("check_layers.py", []),
 )
 print("\nSCRIPTS")
 api = subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.join(HERE, "check_api.py"), ADDON, EXAMPLE, VERSI]
