@@ -337,6 +337,22 @@ end)
 ---------------------------------------------------------------------------
 -- Oaths
 ---------------------------------------------------------------------------
+T.run("the promise notices: one that is not shown uses neither the quota nor a turn of its variants", function()
+	Fresh()
+	local cfg = R.config.promises
+	for _, state in ipairs({ "combat", "cinematic" }) do
+		P[state] = true
+		for _ = 1, cfg.perSession + 1 do T.eq(R:PromiseNotice("rel_oath_city_", "Goldshire"), false, state .. ": not shown") end
+		P[state] = false
+	end
+	for i = 1, cfg.perSession do
+		T.eq(R:PromiseNotice("rel_oath_city_", "Goldshire"), true, "shown: " .. i)
+		T.eq(LastNotice(), NS:L("rel_oath_city_" .. ((i - 1) % cfg.variants + 1), "Goldshire"), "the variants from the first: " .. i)
+	end
+	T.eq(R:PromiseNotice("rel_oath_city_", "Goldshire"), false, "the quota is used up by what was shown")
+	T.eq(#Notices(), cfg.perSession, "no more than the quota")
+end)
+
 T.run("a promise to a named Friend is an oath", function()
 	Fresh()
 	Friend(7001, "Marshal Dughan")

@@ -401,6 +401,8 @@ T.run("grief: the pet's death is mourned once, after the fight, with a journal l
 	FIRE("UNIT_PET", "player")
 	ADVANCE(2)
 	T.eq(#C.pending, 1, "the same death once")
+	T.eq(Laments(), 0, "no lament in the fight")
+	T.eq(#Notices(), 0, "no notice in the fight")
 	P.combat = false
 	T.names(NS, "pet_grief", "{pet}", "Fang", function()
 		FIRE("PLAYER_REGEN_ENABLED")
@@ -425,6 +427,22 @@ T.run("grief: the pet's death is mourned once, after the fight, with a journal l
 	ADVANCE(2)
 	T.eq(Offered("pet_grief"), 2, "dead on UNIT_PET (no death event): mourned")
 	T.eq(ChatSent(), nil, "nothing to chat")
+end)
+
+T.run("grief: under a film or cinematic the lament is kept in the songbook and its notice stays silent", function()
+	Fresh()
+	Call()
+	P.cinematic = true
+	P.pet.dead = true
+	FIRE("UNIT_DIED", PET_GUID)
+	ADVANCE(2)
+	T.eq(Laments(), 1, "the lament is in the songbook")
+	T.eq(#Entries("grief_pet"), 1, "the journal page is written")
+	T.eq(#Notices(), 0, "no notice under the cinematic")
+	P.cinematic = false
+	ADVANCE(60)
+	T.eq(#Notices(), 0, "nor after it: nothing was queued")
+	T.eq(Laments(), 1, "the lament is still there")
 end)
 
 T.run("grief: a demon gone a moment before its death event is mourned, not dismissed", function()
@@ -715,6 +733,23 @@ T.run("letters: a close NPC not met for weeks writes at login, kept in the journ
 	-- the NPC forgotten: the letter stays, from "an old friend"
 	R:Data().npcs[5001] = nil
 	T.ok(LM:Describe(last):find("an old friend", 1, true) ~= nil, "a forgotten writer")
+end)
+
+T.run("letters: one that comes in a fight or under a cinematic is a page of the journal, without a notice", function()
+	for _, state in ipairs({ "combat", "cinematic" }) do
+		Fresh()
+		Npc(5001, "Farley", "close", 30, "innkeeper")
+		P[state] = true
+		ENTER_GAME(true, false)
+		ADVANCE(C.LETTER_DELAY + 2)
+		T.eq(#Notices(), 0, state .. ": no notice")
+		P[state] = false
+		ADVANCE(60)
+		T.eq(#Notices(), 0, state .. ": nor after it")
+		local e = Entries("letter")
+		T.eq(#e, 1, state .. ": the letter is in the journal")
+		T.ok(e[1] and e[1].perm == true and LM:Describe(e[1]):find("Farley", 1, true) ~= nil, state .. ": kept, and it can be read")
+	end
 end)
 
 T.run("letters: the option off, the relationships off, or nobody close: no letter", function()

@@ -76,6 +76,9 @@ development without in-game tests: N8 is built on the API dump (build 70170: `UN
    (the roles of `letters.roles`: innkeeper, merchant, trainer, and since N9 (#221) guard and quest giver; else `any`) and a variant: the text (`rel_letter_<role>_<n>` in
    `Data/<lang>/RelationsUI.lua`) is read when the journal shows it, with the NPC's name from the record. A private
    notice says a letter is waiting. The option **Letters** (`relations.letters`, on) turns them off.
+   - *Amended by CODE-3 (2027-01-02, owner's decision):* the notices of points 6 and 7 are silent during a film or
+     cinematic and during a fight, like every other private notice (`Systems/Notices.lua`). The lament and the letter are
+     kept all the same.
 8. **Conditions and a placeholder.** `petMood` (`unhappy`, `content`, `happy`), `petStage` (the stages of the data),
    `petKind` (`beast`, `demon`) and `grief` (`pet`, `npc`, `ally`); `{pet}`, the pet's name (the pet out now, or the
    one a line is about). None needs a person.

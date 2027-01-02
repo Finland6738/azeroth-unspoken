@@ -125,7 +125,7 @@ They are in **Settings > Narrator**, with the [[intensity|Intensity-and-Depth]],
   (the theme's accent), which also shows the speak key when you have bound one and there is room for it. With a large text the buttons take two rows. The label says *proposal* and counts down the seconds it
   still waits. See [[Chat Gateway]].
 - While a proposal waits, it stays in the box: other lines (a thought, a story notice) go to the history at once, the label says how many (for example *+1 in history*), and they come to the box after you send or discard the proposal, or when it expires. A line kept waiting more than two minutes stays only in the history.
-- Now and then a discreet notice, for example when a [[personal story|Story-Arcs]] can begin. It stays as long as any other line and is kept in the history.
+- Now and then a discreet notice, for example when a [[personal story|Story-Arcs]] can begin. It stays as long as any other line and is kept in the history. Notices never come during a fight, a film or a cinematic, and one that could not be shown does not come later: what it was about is in its own place, a letter in the [[journal|Memory-and-Journal]], a lament or a nemesis's song in the [[songbook|Literary-Forms]]. Only a new level reached in a fight is told when the fight ends; a grief or a nemesis's fall in a fight waits for its end too, and its notice with it.
 
 ![Illustrative mockup: the narrator box in its four voices](../specs/mockups/au-narrator-voices-nebula-en.webp)
 

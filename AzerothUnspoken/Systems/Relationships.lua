@@ -2360,26 +2360,24 @@ function R:LevelChanged(npcID, rec, from, to)
 	self:ShowLevelNotice(notice)
 end
 
----Shows a level notice in the private narrator (Narrator:Notice: never chat), if the moment allows it: narrator on,
----intensity above 0, not paused, no invasive screen, the session quota and the NPC's quiet hours not used up.
+---Shows a level notice in the private narrator (NS.Notices: never chat), if the moment allows it and the session quota and
+---the NPC's quiet hours are not used up. R:LevelChanged holds it during a fight and R:FlushLevelNotices shows it on the
+---event that ends the fight, so the gate does not ask about the fight again (Notices:ShowAfterFight).
 ---@param n { npcID: integer, from: string, to: string }
 ---@return boolean shown
 function R:ShowLevelNotice(n)
-	local db = NS.db
 	if n.from == n.to or not self:Setting("levelNotices") then return false end
-	if not (db and NS.Narrator and NS.Narrator.Notice) or NS.paused or (db.intensity or 0) <= 0
-		or not db.output.privateNarrator then return false end
-	if Compat:InvasiveScreen() then return false end
 	local rec = self:Get("npc", n.npcID)
 	local ls, lv = LevelSession(self), self.config.levels
 	if not rec or ls.n >= lv.perSession or LevelQuiet(self, rec) then return false end
 	local a, b = self.dispositionById[n.from], self.dispositionById[n.to]
 	if not (a and b) then return false end
-	ls.n = ls.n + 1
-	rec.levelT = Now()
 	local variants = math.max(1, math.floor(lv.variants))
 	local key = (b.max > a.max and "rel_level_up_" or "rel_level_down_") .. ((rec.count or 0) % variants + 1)
-	NS.Narrator:Notice(NS:L(key, self:DisplayName("npc", n.npcID), self:DispositionName(n.from), self:DispositionName(n.to)))
+	if not NS.Notices:ShowAfterFight(key, self:DisplayName("npc", n.npcID), self:DispositionName(n.from),
+		self:DispositionName(n.to)) then return false end
+	ls.n = ls.n + 1
+	rec.levelT = Now()
 	return true
 end
 
@@ -2499,12 +2497,7 @@ function R:Vow(npcID, rec, popup)
 		NS.LivingMemory:Record({ kind = "relation_vow", tags = { "npc" }, source = "addon", perm = true,
 			zone = (self:Circumstances() or EMPTY).zone })
 	end
-	local db = NS.db
-	if db and NS.Narrator and NS.Narrator.Notice and not NS.paused and (db.intensity or 0) > 0
-		and db.output.privateNarrator and not Compat:InvasiveScreen()
-		and Compat.SafeCall("UnitAffectingCombat", "player") ~= true then
-		NS.Narrator:Notice(NS:L("rel_vow_" .. ((rec.count or 0) % v.variants + 1), self:DisplayName("npc", npcID)))
-	end
+	NS.Notices:Show("rel_vow_" .. ((rec.count or 0) % v.variants + 1), self:DisplayName("npc", npcID))
 	if self.RomanceVowed then self:RomanceVowed(npcID, rec) end
 	return true
 end
@@ -2723,29 +2716,19 @@ function R:Sworn(npcID, rec)
 	return b ~= nil and b.max >= band.max
 end
 
--- the private narrator can show a system notice now: on, intensity above 0, not paused, no invasive screen
-local function NarratorFree()
-	local db = NS.db
-	if not (db and NS.Narrator and NS.Narrator.Notice) or NS.paused or (db.intensity or 0) <= 0
-		or not db.output.privateNarrator then return false end
-	return not Compat:InvasiveScreen()
-end
-
 -- a system notice in the private narrator under an option, a session quota (`ss`: { n, turn }, `cfg.perSession`) and
 -- variants that take turns per prefix (`cfg.variants`); dropped, not held, in combat (N4 promises, N6 local notices)
 local function SessionNotice(self, option, ss, cfg, prefix, ...)
-	if not self:Setting(option) or not NarratorFree() then return false end
-	if Compat.SafeCall("UnitAffectingCombat", "player") == true then return false end
-	if ss.n >= cfg.perSession then return false end
-	ss.n = ss.n + 1
+	if not self:Setting(option) or ss.n >= cfg.perSession then return false end
 	local turn = (ss.turn[prefix] or 0) % math.max(1, math.floor(cfg.variants)) + 1
+	if not NS.Notices:Show(prefix .. turn, ...) then return false end
+	ss.n = ss.n + 1
 	ss.turn[prefix] = turn
-	NS.Narrator:Notice(NS:L(prefix .. turn, ...))
 	return true
 end
 
----A promise notice in the private narrator (Narrator:Notice: never chat), if the moment allows it: the option is on,
----the narrator is free, the character is not fighting (the notice is dropped, not held) and the session has room
+---A promise notice in the private narrator (NS.Notices: never chat), if the moment allows it: the option is on, the gate
+---is open (in a fight the notice is dropped, not held) and the session has room
 ---(`promises.perSession`). The variants of each kind take turns.
 ---@param prefix string the text key without its variant number (rel_promise_remind_...)
 ---@return boolean shown
@@ -3371,15 +3354,14 @@ local function FavourSession(self)
 	return s.favours
 end
 
--- a favour or nickname notice in the private narrator, if the moment allows it: the option on, the narrator free, not
--- in combat. The variants of each text take turns. Never chat.
+-- a favour or nickname notice in the private narrator, if the option is on and the moment allows it (NS.Notices). The
+-- variants of each text take turns. Never chat.
 local function FavourNotice(self, option, prefix, variants, ...)
-	if not self:Setting(option) or not NarratorFree() then return false end
-	if Compat.SafeCall("UnitAffectingCombat", "player") == true then return false end
+	if not self:Setting(option) then return false end
 	local fs = FavourSession(self)
 	local turn = (fs.turn[prefix] or 0) % math.max(1, math.floor(variants)) + 1
+	if not NS.Notices:Show(prefix .. turn, ...) then return false end
 	fs.turn[prefix] = turn
-	NS.Narrator:Notice(NS:L(prefix .. turn, ...))
 	return true
 end
 
@@ -3457,7 +3439,7 @@ function R:AskFavour(npcID, rec, source)
 	if not AtBand(self, rec, cf.band) then return nil end
 	local fs = FavourSession(self)
 	if fs.asked >= cf.perSession or self:OpenFavours() >= cf.max then return nil end
-	if not NarratorFree() or Compat.SafeCall("UnitAffectingCombat", "player") == true then return nil end
+	if not NS.Notices:Free() then return nil end
 	if math.random() >= cf.chance then return nil end
 	local role = self:Temper(npcID, rec, source).role
 	local list, places = {}, nil

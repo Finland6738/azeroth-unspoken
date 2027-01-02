@@ -1054,16 +1054,6 @@ local function Journal(kind, perm)
 		zone = (R:Circumstances() or EMPTY).zone })
 end
 
--- a private line of the narrator (never chat), only when the moment allows it
-local function Notice(text)
-	local db = NS.db
-	if not (db and NS.Narrator and NS.Narrator.Notice) or NS.paused or (db.intensity or 0) <= 0
-		or not db.output.privateNarrator or Compat:InvasiveScreen()
-		or SafeCall("UnitAffectingCombat", "player") == true then return false end
-	NS.Narrator:Notice(text)
-	return true
-end
-
 local function Apply(npcID, rec, source)
 	local temper = R:Temper(npcID, rec, source)
 	local got = R:Increment(rec, source, Now(), temper.gain)
@@ -1095,7 +1085,7 @@ end
 function Ro:Jealous(npcID, rec)
 	Apply(npcID, rec, "romance_jealous")
 	Journal(self.MEMORIES.jealous)
-	Notice(NS:L("rel_jealous_" .. ((rec.count or 0) % self.VARIANTS + 1), R:DisplayName("npc", npcID)))
+	NS.Notices:Show("rel_jealous_" .. ((rec.count or 0) % self.VARIANTS + 1), R:DisplayName("npc", npcID))
 end
 
 ---Is the beloved still jealous (the condition romanceJealous)?
@@ -1430,7 +1420,7 @@ function Ro:BreakUp()
 	if AxisValue(rec, "attraction") > c.attraction then rec.attraction = c.attraction end
 	Apply(b, rec, "romance_breakup")
 	Journal(self.MEMORIES.breakup, true)
-	Notice(NS:L("rel_breakup_" .. ((rec.count or 0) % self.VARIANTS + 1), R:DisplayName("npc", b)))
+	NS.Notices:Show("rel_breakup_" .. ((rec.count or 0) % self.VARIANTS + 1), R:DisplayName("npc", b))
 	R:Changed()
 	return true
 end

@@ -68,6 +68,8 @@ play becomes a new issue.
    mourns a fallen foe), attributed to a voice, written through the authoring archive with their metadata
    (genre, purpose, origin) and editorial records; their three review steps are the owner's. Without the verses pack
    there is no song, and the story still closes.
+   - *Amended by CODE-3 (2027-01-02, owner's decision):* the notice is silent during a film or cinematic, like every
+     other private notice (`Systems/Notices.lua`). The song is in the songbook all the same.
 9. **Saved data.** `arcs.version` 2: the items `"<id>#<npcID>"` (the NPC's id and name in `subject`, as `knownface`
    already did). Version 1 data is valid as it is; the number changes because an older addon would drop those items, so
    it now reads them only. A story never begun is dropped, the arcs come before the stories when the 100 items are

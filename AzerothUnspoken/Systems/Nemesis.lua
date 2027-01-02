@@ -341,13 +341,6 @@ end
 ---------------------------------------------------------------------------
 -- The song of the fall
 ---------------------------------------------------------------------------
--- a quiet private notice (never chat): only with the private narrator on and the addon speaking
-local function Notice(text)
-	local db = NS.db
-	if not (db and NS.Narrator and NS.Narrator.Notice) or NS.paused or db.intensity <= 0 or not db.output.privateNarrator then return end
-	NS.Narrator:Notice(text)
-end
-
 ---Chooses the song of a nemesis's fall: a literary piece of the event `song` (the verses pack) whose conditions hold for
 ---the story (ctx.arc: the arc, `from` the state it fell in), in the language, preferring one the songbook does not have.
 ---@param key string the story
@@ -390,7 +383,7 @@ function N:Sing(key, from)
 	local ok = Songbook:Add(id, "heard")
 	if not ok then return nil end
 	Log("song", select(2, NS.StoryArcs.SplitKey(key)))
-	Notice(NS:L("nemesis_song_notice", NS.StoryArcs:Title(key), (Songbook:Title(id))))
+	NS.Notices:Show("nemesis_song_notice", NS.StoryArcs:Title(key), (Songbook:Title(id)))
 	return id
 end
 

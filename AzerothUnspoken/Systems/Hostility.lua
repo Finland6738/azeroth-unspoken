@@ -258,7 +258,7 @@ local function HostSession(self)
 	return s.hostility
 end
 
----A hostility notice in the private narrator (Narrator:Notice: never chat): option `hostilityNotices`,
+---A hostility notice in the private narrator (NS.Notices: never chat): option `hostilityNotices`,
 ---`hostility.perSession` a session, never in combat (the notice of a fight comes once it is over).
 ---@param prefix string the text key without its variant number
 ---@return boolean shown

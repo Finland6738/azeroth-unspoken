@@ -1,6 +1,6 @@
 # The refactor of the inner code
 
-***Open: CODE-1 is done, the other steps are not started.*** Written on 2027-01-01 against `main` at `1dc77d7`, at the owner's request. It is a proposal: it comes from reading and measuring the code on the computer. Nothing was tried in the game. What CODE-1 measured again is in [its own section](#what-code-1-gave), with the corrections to the numbers below.
+***Open: CODE-1, CODE-2 and CODE-3 are done, the other steps are not started.*** Written on 2027-01-01 against `main` at `1dc77d7`, at the owner's request. It is a proposal: it comes from reading and measuring the code on the computer. Nothing was tried in the game. What CODE-1 measured again is in [its own section](#what-code-1-gave), with the corrections to the numbers below.
 
 **Goal:** the code of `Core/`, `Engine/` and `Systems/` is easier to read, to test and to extend, and the player notices nothing. The interface is not here: it has [its own plan, with azeroth-kit](roadmap-kit.md).
 
@@ -31,7 +31,7 @@ Measured on 2027-01-01. Lines include comments.
 | 2 | **Parts of it are attached by hand** | `Hostility`, `Companion` and `Romance` add functions to the same table. `Hostility` replaces `R.OnInit` with its own version that calls the old one. The main file asks `if self.RomanceContext then…`, `R.CleanFoe and R.CleanFoe(…)` in sixteen places | A new part must be added in four or five places of the main file, and a forgotten one is silent |
 | 3 | **One function of 757 lines** | `Validator:Run` in `Engine/Validator.lua`. The next longest in these folders is `R:RegisterData`, 260, in the file of problem 1 | A new check is added in the middle of a loop, and none can be tested alone |
 | 4 | **The engine knows the systems** | `Engine/Validator.lua` names seven of them (World, LivingMemory, Romance, Relationships, Director, NPCAlive, StoryArcs), `Engine/RuleEngine.lua` three, `Engine/PhraseRegistry.lua` one (Personality) | The engine should not know who uses it ([ADR 0001](adr/0001-engine-and-narrative-database-separated.md) asks it for the texts; the same reason holds here) |
-| 5 | **The same gate written seven times** | "May the private narrator show a notice now?" is in Companion, Nemesis, Romance, StoryArcs and three times in Relationships. They differ: the copies in Companion and Nemesis do not look at a fight or at a full-screen window | A new rule of the narrator must be written seven times. The difference may be meant or forgotten: nothing says which |
+| 5 | **The same gate written seven times** | "May the private narrator show a notice now?" is in Companion, Nemesis, Romance, StoryArcs and three times in Relationships. They differ: the copies in Companion and Nemesis do not look at a fight or at a full-screen window | A new rule of the narrator must be written seven times. The difference may be meant or forgotten: nothing says which. **Solved by [CODE-3](#what-code-3-gave)**: one gate, and the owner decided that the two are like the others |
 | 6 | **Systems call the windows** | 14 direct calls of `JournalFrame:Refresh`, `ProfileFrame:Refresh` and `RelationsFrame:Refresh` in four systems | The logic must know which windows exist. `Config:Changed` already solves it for the settings: the windows listen |
 | 7 | **Small helpers copied** | `IsNumber` in 10 files, `EMPTY` in 11, `Clamp` in 5. `Now` is in 11 files with **two meanings**: the date (`time`) in six, the clock of the session (`GetTime`) in five | Copying a line from one file to another can compare a date with a session clock, and no error appears |
 
@@ -60,7 +60,7 @@ Model and effort are proposals, looked at again when a step opens.
 |---|---|---|---|---|---|
 | [x] | **CODE-1 The safety net** (2027-01-01) | Why `TestNemesis` always failed and `TestWorld.lua:499` now and then, and the two tests repaired; `Tests/compare_versions.py`, which plays the same sessions on two versions and compares them; `Tests/check_layers.py`, which counts who uses whom, the largest files and functions and the copies, with today's exceptions in a file whose numbers only go down. [What it gave](#what-code-1-gave). No file of the addon changed | characterization tests, layer check | high / low | Opus · high |
 | [x] | **CODE-2 Common helpers** (2027-01-02) | `Core/Util.lua` with the helpers of problem 7, each file keeping a local name for speed. The two clocks get two names, one for the date and one for the session. [What it gave](#what-code-2-gave) | – | medium / low | Sonnet · medium |
-| [ ] | **CODE-3 One gate for the notices** | One function asks whether the private narrator may speak, and shows the notice. Who calls it says whether a fight and a full-screen window count, **as today** | Facade | high / low | Opus · medium |
+| [x] | **CODE-3 One gate for the notices** (2027-01-02) | `Systems/Notices.lua` asks whether the private narrator may speak, and shows the notice. The rule is the same for everyone: no full-screen window, no fight. Only the level notice, held during a fight by its caller, does not ask about it. [What it gave](#what-code-3-gave) | Facade | high / low | Opus · medium |
 | [ ] | **CODE-4 Windows listen** | The systems say "the journal changed", "the relationships changed", "the soul changed"; the windows that are interested listen, as for the settings. The engine's one call to Personality (a new culture was registered) goes the same way. Opening a window from a command stays a call | Observer | medium / low | Opus · medium |
 | [ ] | **CODE-5 Parts of the relationships** | A part (hostility, companion, romance, and those of the next steps) registers itself with what it has: start, cleaning of its data, context of the place, context of the person. The main file goes through the list in a fixed order. Each part also reads its own numbers from `Data/Relationships.lua`, so `R:RegisterData` gets shorter as the parts move. The replaced `OnInit` and the `if self.X` go away | Plug-in registry | high / medium | Opus · high |
 | [ ] | **CODE-6 Relationships, what is at the edge** | To files of their own, in `Systems/Relationships/`: texts and export, commands (a table of words and functions in place of one function of 216 lines), proximity, identity by GUID, the shared list | single responsibility, Command | high / low | Opus · medium |
@@ -80,7 +80,7 @@ Model and effort are proposals, looked at again when a step opens.
 
 **The comparison** (`Tests/compare_versions.py`; how to use it is in [CONTRIBUTING](../CONTRIBUTING.md#6-tests)). Twenty-five sessions with 3,076 moves: two factions, two languages, new characters, several characters of one account, saved files of old releases, damaged ones, ones over every limit and ones of a newer version, and packs wrong on purpose. Nothing is left to chance: the seed, the clock and the order of `pairs` are the tool's own, and the working copy against its own commit gives no difference, run after run. Five more sessions are in the longer mode (`--long`). One comparison costs about 120 seconds of processor time for each version, in two processes; the record of a commit is kept, so the next comparisons with it play only the working copy.
 
-**For CODE-3, the gates of the narrator.** Four sessions (`gates-*`) make each notice fall due in every state a gate may ask about: free, in a fight, under a full screen (a cinematic, a scene, and the two frames of `INVASIVE_FRAMES`, `CinematicFrame` and `MovieFrame`), paused, at intensity 0, with the private narrator off. What the seven copies do today, seen in the records:
+**For CODE-3, the gates of the narrator.** Four sessions (`gates-*`) make each notice fall due in every state a gate may ask about: free, in a fight, under a full screen (a cinematic, a scene, and the two frames of `INVASIVE_FRAMES`, `CinematicFrame` and `MovieFrame`), paused, at intensity 0, with the private narrator off. What the seven copies did before CODE-3, seen in the records:
 
 | Copy | What it says | In a cinematic | In a fight | Paused, intensity 0, narrator off |
 |---|---|---|---|---|
@@ -200,6 +200,47 @@ It does not see what the windows look like (only their words and the names of th
 
 **Swapped clocks, file by file.** The comparison sees them in Relationships, Emotion, Companion (both), Hostility (the date), LivingMemory, Romance and StoryArcs. It does **not** see them in `Diagnostics`, `Probe`, `ProbeCombat`, `Profiler` (no Lua test sees them either), nor in the `Clock` of `Hostility` and `Nemesis`. Read by eye: `Diagnostics` writes `first` and `last` and nothing reads them; `ProbeCombat`, `Profiler`, `Hostility` and `Nemesis` use their clock only against values that file wrote with the same clock; `Probe` subtracts `Profiler`'s start from its own clock once, in the text of the probe report. In all six the diff is the one line, `local Now = NS.Util.SessionNow` or `local Clock = NS.Util.SessionNow`, for the function they had.
 
+## What CODE-3 gave
+
+`Systems/Notices.lua` (`NS.Notices`, in the `.toc` after `Director.lua`) is the one place that asks whether the private narrator may show a notice now:
+
+- `Notices:Free()` is the question alone. A favour uses it: what nobody could hear is not asked;
+- `Notices:Show(key, ...)` asks, makes the words of the key and shows them, and returns whether they were shown;
+- `Notices:ShowAfterFight(key, ...)` is the same without the question about the fight, for the **level notice** only. Its caller holds it and shows it on the event that ends the fight, when the client may still say that the character is in one: asked there, the notice would be lost.
+
+The rule is one for everyone: the narrator is there and its box is on, not paused, intensity above 0, no film or cinematic, not in a fight. It is not in `UI/`, which the kit will rewrite: the question is about the moment, not about the box. It is not in the `Director` either, which picks lines, while a notice is a fixed text.
+
+**What went.** The seven copies; no eighth was found. `SessionNotice` and `FavourNotice` stay, because the option, the quota and the turns of the variants are theirs. Each caller now spends its quota, its turn and its quiet hours after the notice was shown, not before: with one question it cannot spend them for nothing. The words are made only when the gate is open, as before.
+
+**What changed for the player** (decided by the owner on 2027-01-02): the notices of a lament, a letter and a nemesis's song are silent during a film or cinematic and during a fight. They are not queued. The lament and the song are in the songbook, the letter is in the journal. In a fight only the letter really changes: griefs and songs already waited for its end, and still do, with their notice.
+
+**The proof.** The whole comparison with `main`, 25 sessions and 3,076 moves: two sessions differ. Their whole records, read with `diff`:
+
+| Session | Notices that are now silent |
+|---|---|
+| `gates-companion` | four laments and four letters, one for each full screen (cinematic, scene, `CinematicFrame`, `MovieFrame`), and one letter in a fight |
+| `gates-stories` | four songs of a nemesis, one for each full screen |
+
+The other lines that differ are the narrator's box, which shows what was there before instead of the notice, and its count of lines in the history. No saved field, no random draw and no decision of the Director differs. A copy, not committed, where those two callers ask as they did before is **the same** as `main` on all 25 sessions. So nothing else is hidden behind the first difference.
+
+`check_layers`: the copies of the gate from 7 to 1, the names of the interface in `Systems` and `Integration` from 113 to 94, `Relationships.lua` from 5,836 lines to 5,818. One exception is new, `Systems/Notices.lua -> UI` (3): it is the one place left that names the narrator for a notice.
+
+**Eleven mistakes made on purpose**, one at a time, each played on six sessions (the four `gates-*`, `allowances`, `friends`) and through the Lua tests of the modules touched. In bold the tests added by this step:
+
+| Mistake | The comparison | The Lua tests |
+|---|---|---|
+| the fight not asked | 5 sessions of 6 | **TestNotices**, TestPromises, TestFavours, TestHostility, TestLocalReputation, TestNPCRomance, **the letter in TestCompanion** |
+| the full screen not asked | the 4 `gates-*` | only the new ones: **TestNotices, TestNPCLevels, TestPromises, TestCompanion, TestNemesis** |
+| the pause not asked | the 4 `gates-*` | **TestNotices** and TestNPCLevels, TestPromises, TestFavours, TestHostility, TestLocalReputation, TestNPCRomance |
+| the intensity not asked | the 4 `gates-*` | **TestNotices**, TestNPCLevels, TestFavours, TestNPCRomance, TestArcs |
+| the narrator off not asked | the 4 `gates-*` | **TestNotices**, TestNPCLevels, TestHostility, TestNPCRomance |
+| quota and turn of `SessionNotice` used by a notice not shown | `gates-people` | TestPromises, TestLocalReputation |
+| quota and quiet hours of the level used by a notice not shown | `gates-people`, `allowances` | TestNPCLevels |
+| turn of a favour used by a notice not shown | `gates-people` | none |
+| a favour asked without the question alone | `gates-people` | none |
+| the level notice asks about the fight | **does not see it**: the simulated client is out of the fight when the event comes | only the new one: **TestNPCLevels** |
+| the returned value lost | 4 sessions of 6 | **TestNotices**, TestNPCLevels, TestPromises, TestFavours, TestHostility, TestLocalReputation |
+
 ## With the other plans
 
 - **With the kit.** The kit waits for Threatwarden and Accord ([its plan](roadmap-kit.md#what-the-owner-decided)), and works on `UI/`, the media, the tools and the mock client of the tests. These steps work on `Core/`, `Engine/` and `Systems/`, so they can be done **in that wait**, one at a time. CODE-4 adds a few lines to three windows, and KIT-9 finds them already listening. Two steps are never open together: when the kit's turn comes, the step that is open is finished first.
@@ -210,4 +251,4 @@ It does not see what the windows look like (only their words and the names of th
 ## Asked of the owner
 
 1. **Whether to open it, and how much of it**: all nine steps, only the four that give most, or only the kit.
-2. **Companion and Nemesis, in a fight.** The notice of a lament, of a letter and of a nemesis's song does not look at a full-screen window, as the others do. The refactor keeps it as it is. Whether it should be like the others is a small fix of its own, to decide after CODE-3.
+2. **Companion and Nemesis, in a fight.** The notice of a lament, of a letter and of a nemesis's song did not look at a full-screen window or at a fight, as the others do. **Answered on 2027-01-02:** every private notice stays silent during a film or cinematic and during a fight, these included. Done in [CODE-3](#what-code-3-gave).

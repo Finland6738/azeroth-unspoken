@@ -94,7 +94,7 @@ def load_addon(saved_global=None, saved_char=None, with_example=True, epoch=None
 
 # the Lua test files, in order; each runs in a runtime of its own (CONTRIBUTING, section 6)
 LUA_TESTS = ("TestMock", "TestUtil", "TestCompat", "TestConfig", "TestEventBus", "TestContext", "TestNames", "TestPlayerNames", "TestChatGateway", "TestNarrator", "TestWizardConsent", "TestWindows", "TestMainWindow",
-             "TestDirector", "TestNarrativeDirector", "TestSchema", "TestValidator", "TestSoul", "TestEmotion", "TestMemory", "TestRelations", "TestPlayers", "TestNPCLevels", "TestNPCRomance", "TestRomance", "TestRomanceFrame", "TestRomanceContent", "TestRomanceSameSex", "TestRomance18", "TestPromises", "TestFavours", "TestLocalReputation", "TestHostility", "TestProximityShared",
+             "TestDirector", "TestNarrativeDirector", "TestSchema", "TestValidator", "TestSoul", "TestEmotion", "TestMemory", "TestRelations", "TestPlayers", "TestNPCLevels", "TestNPCRomance", "TestRomance", "TestRomanceFrame", "TestRomanceContent", "TestRomanceSameSex", "TestRomance18", "TestPromises", "TestFavours", "TestLocalReputation", "TestHostility", "TestNotices", "TestProximityShared",
              "TestOtherPlace", "TestLocale", "TestNPCAlive", "TestArcs", "TestCommands", "TestProfile", "TestProbeCombat", "TestContent", "TestScale",
              "TestSelection", "TestWorld", "TestDynamism", "TestKeyClaims", "TestPacks", "TestKeyboard", "TestKeyboardCombat", "TestLiterary",
              "TestLiteraryMeta", "TestSongbook", "TestNemesis", "TestCompanion", "TestIdentity", "TestLayout", "TestAssets", "TestTheme", "TestWidgets", "TestEmoteWheel", "TestPopups", "TestBard", "TestClientLocale")

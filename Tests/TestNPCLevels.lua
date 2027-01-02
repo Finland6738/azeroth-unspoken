@@ -321,6 +321,35 @@ T.run("levels: never in combat, the notice waits for the end of the fight", func
 	T.eq(ChatSent(), nil, "never in chat")
 end)
 
+T.run("levels: the held notice comes out even if the client still says the fight goes on", function()
+	Fresh()
+	local rec = NearAcquaintance(1234, "Pip")
+	Narrator:ClearHistory()
+	P.combat = true
+	FIRE("PLAYER_REGEN_DISABLED")
+	Talk(1234, "Pip")
+	T.eq(#Notices(), 0, "nothing during the fight")
+	ADVANCE(20)
+	FIRE("PLAYER_REGEN_ENABLED")   -- UnitAffectingCombat still answers true here
+	T.eq(#Notices(), 1, "the event is enough")
+	T.ok(rec.levelT ~= nil, "and it counts")
+	P.combat = false
+end)
+
+T.run("levels: a notice that is not shown uses neither the quota nor the quiet hours", function()
+	Fresh()
+	local rec = NearAcquaintance(1234, "Pip")
+	Narrator:ClearHistory()
+	P.cinematic = true
+	for _ = 1, R.config.levels.perSession + 1 do
+		T.eq(R:ShowLevelNotice({ npcID = 1234, from = "neutral", to = "acquaintance" }), false, "not shown")
+	end
+	T.eq(rec.levelT, nil, "no quiet hours")
+	P.cinematic = false
+	T.eq(R:ShowLevelNotice({ npcID = 1234, from = "neutral", to = "acquaintance" }), true, "the next one is shown")
+	T.eq(#Notices(), 1, "one notice")
+end)
+
 T.run("levels: rare, and only when the narrator may speak", function()
 	Fresh()
 	-- a quota per session

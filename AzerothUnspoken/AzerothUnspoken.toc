@@ -51,6 +51,7 @@ Integration\ChatGateway.lua
 Systems\Personality.lua
 Systems\Emotion.lua
 Systems\Director.lua
+Systems\Notices.lua
 Systems\Triggers.lua
 Systems\World.lua
 Systems\Place.lua

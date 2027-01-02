@@ -12,14 +12,14 @@
 		"Engine/RuleEngine.lua": 985,
 		"Engine/Validator.lua": 1888,
 		"Engine/WeightedSelector.lua": 1670,
-		"Systems/Companion.lua": 937,
+		"Systems/Companion.lua": 928,
 		"Systems/Interlocutor.lua": 921,
 		"Systems/LivingMemory.lua": 1373,
 		"Systems/NPCAlive.lua": 999,
 		"Systems/Personality.lua": 921,
-		"Systems/Relationships.lua": 5836,
-		"Systems/Romance.lua": 1624,
-		"Systems/StoryArcs.lua": 1695
+		"Systems/Relationships.lua": 5818,
+		"Systems/Romance.lua": 1614,
+		"Systems/StoryArcs.lua": 1692
 	},
 	"functions": {
 		"Engine/Validator.lua Validator:Run": 757,
@@ -28,11 +28,7 @@
 		"Systems/Relationships.lua R:RegisterData": 260
 	},
 	"gate": {
-		"Systems/Companion.lua": 1,
-		"Systems/Nemesis.lua": 1,
-		"Systems/Relationships.lua": 3,
-		"Systems/Romance.lua": 1,
-		"Systems/StoryArcs.lua": 1
+		"Systems/Notices.lua": 1
 	},
 	"layers": {
 		"Core/Compat.lua -> Integration": 2,
@@ -57,16 +53,15 @@
 		"Engine/Validator.lua -> Systems": 17,
 		"Integration/ChatGateway.lua -> UI": 29,
 		"Systems/Bard.lua -> UI": 2,
-		"Systems/Companion.lua -> UI": 3,
 		"Systems/Director.lua -> UI": 11,
 		"Systems/LivingMemory.lua -> UI": 20,
 		"Systems/NPCAlive.lua -> UI": 2,
-		"Systems/Nemesis.lua -> UI": 3,
+		"Systems/Notices.lua -> UI": 3,
 		"Systems/Personality.lua -> UI": 9,
-		"Systems/Relationships.lua -> UI": 18,
-		"Systems/Romance.lua -> UI": 7,
+		"Systems/Relationships.lua -> UI": 8,
+		"Systems/Romance.lua -> UI": 4,
 		"Systems/Songbook.lua -> UI": 2,
-		"Systems/StoryArcs.lua -> UI": 7
+		"Systems/StoryArcs.lua -> UI": 4
 	},
 	"refresh": {
 		"Integration/ChatGateway.lua": 1,

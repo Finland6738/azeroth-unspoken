@@ -860,10 +860,7 @@ end
 
 -- un avviso discreto nel narratore (mai un messaggio in chat): solo se il momento è tranquillo
 local function Notice(self, key, def)
-	local db = NS.db
-	if not (db and NS.Narrator and NS.Narrator.Notice) or NS.paused or db.intensity <= 0 or not db.output.privateNarrator then return end
-	if Compat:InvasiveScreen() or Compat.SafeCall("UnitAffectingCombat", "player") == true then return end
-	NS.Narrator:Notice(NS:L(key, self:Title(def.id)))
+	NS.Notices:Show(key, self:Title(def.id))
 end
 
 local function Refresh()

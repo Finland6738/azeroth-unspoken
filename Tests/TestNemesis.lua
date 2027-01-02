@@ -522,6 +522,7 @@ T.run("the song waits for the end of the fight, and respects the literary settin
 	FIRE("PLAYER_REGEN_ENABLED")
 	ADVANCE(1)
 	T.ok(Songbook:Heard("nt.song.once") ~= nil, "after the fight, the song")
+	T.eq(#Notices(), 1, "and its notice")
 	-- the literary forms set to never: no song
 	NS.db.literary.frequency = "never"
 	local u = Mob(70061)
@@ -531,6 +532,21 @@ T.run("the song waits for the end of the fight, and respects the literary settin
 	T.eq(SA:State(Key(70061)), "RESOLVED", "the story closes anyway")
 	T.eq(Songbook:Heard("nt.song.long"), nil, "no song")
 	NS.db.literary.frequency = "rare"
+end)
+
+T.run("a fall under a film or cinematic: the song is in the songbook, its notice stays silent", function()
+	Fresh()
+	local t = Mob(70062)
+	KilledBy(t)
+	Revive()
+	P.cinematic = true
+	Slay(t, "me")
+	T.eq(SA:State(Key(70062)), "RESOLVED", "fallen")
+	T.ok(Songbook:Heard("nt.song.once") ~= nil, "the song is kept")
+	T.eq(#Notices(), 0, "no notice under the cinematic")
+	P.cinematic = false
+	ADVANCE(60)
+	T.eq(#Notices(), 0, "nor after it: nothing was queued")
 end)
 
 ---------------------------------------------------------------------------

@@ -308,15 +308,6 @@ local function Offer(event, extra)
 	NS.Director:Offer(event, extra)
 end
 
--- a quiet private notice (never chat): only with the private narrator on and the addon speaking
-local function Notice(text)
-	local db = NS.db
-	if not (db and NS.Narrator and NS.Narrator.Notice) or NS.paused or (db.intensity or 0) <= 0
-		or not db.output.privateNarrator then return false end
-	NS.Narrator:Notice(text)
-	return true
-end
-
 -- a page of the journal (no name, no text: tokens only)
 local function Journal(kind, tags, perm, importance)
 	if not (NS.LivingMemory and NS.LivingMemory.Record) then return nil end
@@ -384,7 +375,7 @@ function C:Lament(kind, extra)
 	local id = self:PickLament(kind, extra)
 	if not id or not Songbook:Add(id, "heard") then return nil end
 	Log("lament", kind)
-	Notice(NS:L("rel_lament_notice", (Songbook:Title(id))))
+	NS.Notices:Show("rel_lament_notice", (Songbook:Title(id)))
 	return id
 end
 
@@ -775,7 +766,7 @@ function C:Letters()
 		local v = math.random(math.max(1, math.floor(cfg.variants)))
 		w.rec.letter, d.letterT = now, now
 		Journal("letter", { "npc" .. w.npcID, role, "v" .. v }, true, 3)
-		Notice(NS:L("rel_letter_notice", w.rec.name))
+		NS.Notices:Show("rel_letter_notice", w.rec.name)
 		Log("letter", w.npcID)
 		n = n + 1
 	end

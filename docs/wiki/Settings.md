@@ -368,7 +368,7 @@ These rows are in **Relationships > Options**, in four cards: **NPCs**, **Player
 | Town notices | on | — | A short private line when word of you has reached a newcomer in a town, when a town gives you an honorary title (Friend of Goldshire), or when an NPC notices you grew close to their rival. Rare, never in combat, never in chat. The word and the titles are kept either way. |
 | Hostility notices | on | — | A short private line after a fight you started with an NPC (a grudge, a kill, a betrayal seen, guest-right broken) and when you come back to your hearth's town after a long journey. Never in combat, never in chat. |
 | Companion pet | on | — | Your hunter's or warlock's pet: a bond that grows with the hours together, a private thought when you call or dismiss it or its mood changes, and grief if it falls. Off, the bond is still counted. Narration only. |
-| Letters | on | — | An NPC you are close to and have not met for weeks may write you a letter: it waits in the journal and is announced at login. Never game mail, never chat. |
+| Letters | on | — | An NPC you are close to and have not met for weeks may write you a letter: it waits in the journal and is announced at login, unless you are in a fight or watching a cinematic. Never game mail, never chat. |
 
 **Asked first**
 
